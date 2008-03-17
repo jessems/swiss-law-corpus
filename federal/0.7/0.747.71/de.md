@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20071004-de-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20080318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20080318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 5. November 2007)
+(Stand am 16. April 2008)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -68,8 +68,9 @@ Weltfrieden und die internationale Sicherheit gefährden können»,
 eingedenk ferner dessen, dass die Resolution 40/61 «alle terroristischen Handlungen,
 Methoden und Praktiken, einschliesslich solcher, die die freundschaftlichen Beziehungen zwischen Staaten und ihre Sicherheit gefährden, gleich wo und von wem sie
 begangen werden, unmissverständlich als verbrecherisch verurteilt»,
-sowie eingedenk dessen, dass durch die Resolution 40/61 die Internationale Seeschifffahrts-Organisation aufgefordert wurde, «das Problem des an Bord von Schiffen oder gegen Schiffe verübten Terrorismus zu untersuchen, um Empfehlungen
-über geeignete Massnahmen abzugeben»,
+sowie eingedenk dessen, dass durch die Resolution 40/61 die Internationale Seeschifffahrtsorganisation aufgefordert wurde, «das Problem des an Bord von Schiffen
+oder gegen Schiffe verübten Terrorismus zu untersuchen, um Empfehlungen über
+geeignete Massnahmen abzugeben»,
 in Anbetracht der Resolution A. 584 (14) der Versammlung der Internationalen
 Seeschifffahrts-Organisation vom 20. November 1985, in der zur Ausarbeitung von
 Massnahmen zur Verhütung widerrechtlicher Handlungen aufgerufen wurde, welche
@@ -275,9 +276,9 @@ Schifffahrt
 
 beabsichtigt, verpflichtet ist, die Behörden des Empfangsstaats sofern praktisch
 durchführbar, nach Möglichkeit vor Einlaufen in das Küstenmeer des Empfangsstaats, von dieser Absicht sowie den Gründen dafür zu unterrichten.
-3. Der Empfangsstaat übernimmt die Person, sofern er nicht Gründe zu der Annahme hat, dass das Übereinkommen auf die Handlungen, die zu der Übergabe Anlass
-geben, nicht anwendbar ist, und verfährt in Übereinstimmung mit Artikel 7. Die
-Ablehnung der Übernahme ist mit einer Darstellung der Gründe zu versehen.
+3. Der Empfangsstaat übernimmt die Person, sofern er nicht Gründe zu der Annahme hat, dass das Übereinkommen auf die Handlungen, die zu der Übergabe
+Anlass geben, nicht anwendbar ist, und verfährt in Übereinstimmung mit Artikel 7.
+Die Ablehnung der Übernahme ist mit einer Darstellung der Gründe zu versehen.
 4. Der Flaggenstaat stellt sicher, dass der Kapitän seines Schiffes verpflichtet ist,
 das in seinem Besitz befindliche Beweismaterial, das sich auf die angebliche Straftat
 bezieht, den Behörden des Empfangsstaats zur Verfügung zu stellen.
@@ -313,8 +314,9 @@ der Seeschifffahrt
 2. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
 abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
 dem er keinen Auslieferungsvertrag hat, so steht es dem ersuchten Staat frei, dieses
-Übereinkommen als Rechtsgrundlage für die Auslieferung in bezug auf die in Artikel 3 genannten Straftaten anzusehen. Die Auslieferung unterliegt im übrigen den im
-Recht des ersuchten Vertragsstaats vorgesehenen Bedingungen.
+Übereinkommen als Rechtsgrundlage für die Auslieferung in Bezug auf die in
+Artikel 3 genannten Straftaten anzusehen. Die Auslieferung unterliegt im Übrigen
+den im Recht des ersuchten Vertragsstaats vorgesehenen Bedingungen.
 3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich die in Artikel 3 genannten Straftaten als der
 Auslieferung unterliegende Straftaten vorbehaltlich der im Recht des ersuchten
@@ -337,8 +339,7 @@ wahrgenommen werden können.
 Bestimmungen aller zwischen den Vertragsstaaten anwendbaren Auslieferungsverträge und -übereinkommen im Verhältnis zwischen den Vertragsstaaten geändert,
 soweit sie mit dem vorliegenden Übereinkommen unvereinbar sind.
 Art. 12
-1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in bezug auf die in Artikel 3 genannten Straftaten eingeleitet
-werden, einschliesslich der Hilfe bei der Beschaffung der ihnen zur Verfügung
+1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in Bezug auf die in Artikel 3 genannten Straftaten eingeleitet werden, einschliesslich der Hilfe bei der Beschaffung der ihnen zur Verfügung
 stehenden und für das Verfahren erforderlichen Beweismittel.
 2. Die Vertragsstaaten erfüllen ihre Verpflichtungen nach Absatz 1 im Einklang mit
 den zwischen ihnen bestehenden Verträgen über die gegenseitige Rechtshilfe. In
@@ -388,7 +389,7 @@ die nach Artikel 13 Absatz 2 getroffenen Massnahmen;
 
 c)
 
-die in bezug auf den Täter oder den Verdächtigen getroffenen Massnahmen
+die in Bezug auf den Täter oder den Verdächtigen getroffenen Massnahmen
 und insbesondere das Ergebnis eines Auslieferungsverfahrens oder eines
 anderen Verfahrens.
 
@@ -518,7 +519,7 @@ Geschehen zu Rom am 10. März 1988.
 
 Schifffahrt
 
-Geltungsbereich am 5. November 20075
+Geltungsbereich am 16. April 20085
 Vertragsstaaten
 
 Ratifikation
@@ -530,6 +531,7 @@ Afghanistan
 Ägypten*
 Albanien
 Algerien*
+Andorra
 Äquatorialguinea
 Argentinien*
 Armenien*
@@ -541,6 +543,7 @@ Bangladesch
 Barbados
 Belarus
 Belgien
+Benin
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -550,6 +553,7 @@ Bulgarien
 Burkina Faso
 Chile
 China*
+Cook-Inseln
 Costa Rica
 Dänemark*
 Deutschland
@@ -561,11 +565,8 @@ Estland
 Finnland
 Frankreich*
 Gambia
+Georgien
 Ghana
-Grenada
-Griechenland
-Guinea
-Guyana
 
 23. September 2003 B
 8. Januar
@@ -574,6 +575,8 @@ Guyana
 2002 B
 11. Februar
 1998 B
+17. Juli
+2006 B
 14. Januar
 2004 B
 17. August
@@ -594,6 +597,8 @@ Guyana
 4. Dezember 2002 B
 11. April
 2005
+31. August
+2006 B
 13. Februar
 2002 B
 28. Juli
@@ -610,6 +615,8 @@ Guyana
 1994
 20. August
 1991
+12. März
+2007 B
 25. März
 2003
 25. August
@@ -627,15 +634,9 @@ Guyana
 12. November 1998
 2. Dezember 1991
 1. November 1991 B
+11. August
+2006 B
 1. November 2002 B
-9. Januar
-2002 B
-11. Juni
-1993
-1. Februar
-2005 B
-2. Januar
-2003 B
 
 22. Dezember 2003
 8. April
@@ -643,6 +644,8 @@ Guyana
 17. September 2002
 12. Mai
 1998
+15. Oktober
+2006
 13. April
 2004
 15. November 1993
@@ -662,6 +665,7 @@ Guyana
 2002
 10. Juli
 2005
+29. November 2006
 14. Mai
 2002
 26. Oktober
@@ -679,6 +683,8 @@ Guyana
 1994
 1. März
 1992
+10. Juni
+2007
 23. Juni
 2003
 23. November 1995
@@ -698,14 +704,8 @@ Guyana
 1992
 1. März
 1992
+9. November 2006
 30. Januar
-2003
-9. April
-2002
-9. September 1993
-2. Mai
-2005
-2. April
 2003
 
 5
@@ -713,7 +713,7 @@ Guyana
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.747.71
 
@@ -727,6 +727,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Grenada
+Griechenland
+Guinea
+Guyana
 Honduras
 Indien*
 Irland
@@ -736,6 +740,7 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kanada
 Kap Verde
 Kasachstan
@@ -752,26 +757,29 @@ Liberia
 Libyen
 Liechtenstein
 Litauen
+Madagaskar
 Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko*
 Mikronesien
-Moldau
+Moldau*
 Monaco
-Mosambik*
-Myanmar*
-Namibia
-Nauru
-Neuseeland
-Nicaragua
-Niederlande
-Nigeria
-Norwegen
+Mongolei
+Montenegro
 
+9. Januar
+2002 B
+11. Juni
+1993
+1. Februar
+2005 B
+2. Januar
+2003 B
 17. Mai
 2005 B
 15. Oktober
@@ -789,6 +797,8 @@ Norwegen
 2000 B
 2. Juli
 2004 B
+18. August
+2006 B
 18. Juni
 1993
 3. Januar
@@ -814,12 +824,15 @@ Norwegen
 8. November 2002 B
 30. Januar
 2003 B
+15. September 2006
 29. April
 2002 B
 20. November 2001 B
 8. Januar
 2002
 29. November 1994 B
+17. Januar
+2008 B
 3. August
 2004 B
 7. August
@@ -832,24 +845,17 @@ Norwegen
 2005 B
 25. Januar
 2002 B
-8. Januar
-2003 B
-19. September 2003 B
-20. Juli
-2004 B
-11. August
-2005 B
-10. Juni
-1999
-4. Juli
-2007 B
-5. März
-1992
-24. Februar
-2004
-18. April
-1991
+22. November 2005
+3. Juni
+2006 N
 
+9. April
+2002
+9. September 1993
+2. Mai
+2005
+2. April
+2003
 15. August
 2005
 13. Januar
@@ -864,6 +870,7 @@ Norwegen
 1998
 28. September 2000
 30. September 2004
+16. November 2006
 16. September 1993
 3. April
 2003
@@ -891,6 +898,7 @@ Norwegen
 2003
 30. April
 2003
+14. Dezember 2006
 28. Juli
 2002
 18. Februar
@@ -899,6 +907,8 @@ Norwegen
 2002
 27. Februar
 1995
+16. April
+2008
 1. November 2004
 5. November 2007
 11. August
@@ -909,21 +919,10 @@ Norwegen
 2006
 25. April
 2002
-8. April
-2003
-18. Dezember 2003
-18. Oktober
-2004
-9. November 2005
-8. September 1999
-2. Oktober
-2007
+20. Februar
+2006
 3. Juni
-1992
-24. Mai
-2004
-1. März
-1992
+2006
 13
 
 0.747.71
@@ -937,6 +936,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mosambik*
+Myanmar*
+Namibia
+Nauru
+Neuseeland
+Nicaragua
+Niederlande
+Niger
+Nigeria
+Norwegen
 Oman
 Österreich
 Pakistan
@@ -952,6 +961,8 @@ Russland*
 Samoa
 Schweden
 Schweiz
+São Tomé und Príncipe
+Saudi-Arabien
 Senegal
 Serbien
 Seychellen
@@ -970,19 +981,26 @@ Syrien
 Tadschikistan
 Tansania
 Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien*
-Türkei*
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
 
+8. Januar
+2003 B
+19. September 2003 B
+20. Juli
+2004 B
+11. August
+2005 B
+10. Juni
+1999
+4. Juli
+2007 B
+5. März
+1992
+30. August
+2006 B
+24. Februar
+2004
+18. April
+1991
 24. September 1990 B
 28. Dezember 1989
 20. September 2000 B
@@ -1007,6 +1025,10 @@ Usbekistan
 13. September 1990
 12. März
 1993
+5. Mai
+2006 B
+2. Februar
+2006
 9. August
 2004 B
 10. Mai
@@ -1041,25 +1063,23 @@ Usbekistan
 2005 B
 10. März
 2003 B
-6. Dezember 2002 B
-27. Juli
-1989 B
-10. Dezember 2004 B
-6. März
-1998 B
-6. März
-1998
-8. Juni
-1999 B
-2. Dezember 2005 B
-11. November 2003 B
-21. April
-1994
-9. November 1989
-10. August
-2001 B
-25. September 2000 B
 
+8. April
+2003
+18. Dezember 2003
+18. Oktober
+2004
+9. November 2005
+8. September 1999
+2. Oktober
+2007
+3. Juni
+1992
+28. November 2006
+24. Mai
+2004
+1. März
+1992
 1. März
 1992
 1. März
@@ -1089,6 +1109,10 @@ Usbekistan
 1992
 10. Juni
 1993
+3. August
+2006
+3. Mai
+2006
 7. November 2004
 8. August
 2004
@@ -1122,6 +1146,72 @@ Usbekistan
 2005
 8. Juni
 2003
+
+14
+
+0.747.71
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien*
+Türkei*
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Vereinigte Arabische Emirate*
+Vereinigte Staaten
+Vereinigtes Königreich*
+Insel Man
+Vietnam*
+Zypern
+
+6. Dezember 2002 B
+27. Juli
+1989 B
+10. Dezember 2004 B
+6. März
+1998 B
+6. März
+1998
+8. Juni
+1999 B
+2. Dezember 2005 B
+11. November 2003 B
+21. April
+1994
+9. November 1989
+10. August
+2001 B
+25. September 2000 B
+18. Februar
+1999 B
+15. September 2005 B
+6. Dezember 1994
+3. Mai
+1991
+8. Februar
+1999
+12. Juli
+2002 B
+2. Februar
+2000 B
+
 6. März
 2003
 1. März
@@ -1143,42 +1233,6 @@ Usbekistan
 1992
 8. November 2001
 24. Dezember 2000
-
-14
-
-0.747.71
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
-der Seeschifffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Vanuatu
-Vereinigte Arabische Emirate*
-Vereinigte Staaten
-Vereinigtes Königreich*
-Insel Man
-Vietnam*
-Zypern
-
-18. Februar
-1999 B
-15. September 2005 B
-6. Dezember 1994
-3. Mai
-1991
-8. Februar
-1999
-12. Juli
-2002 B
-2. Februar
-2000 B
-
 19. Mai
 1999
 14. Dezember 2005
@@ -1196,10 +1250,9 @@ Zypern
 *
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 15
 
