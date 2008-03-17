@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2004-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20041216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20041216-fr-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080318-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 19751
 Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 10 mai 2005)
+(Etat le 18 mars 2008)
 
 Constitution
 Art. 1
@@ -103,9 +103,10 @@ toires adoptent les Statuts de l’Organisation et acceptent les obligations inh
 la qualité de Membre.
 3. Des territoires ou groupes de territoires peuvent devenir Membres associés de
 l’Organisation si leur candidature obtient l’approbation préalable de l’Etat Membre
-qui assume la responsabilité de leurs relations extérieures, lequel doit également déclarer, en leur nom, que ces territoires ou groupes de territoires adoptent les Statuts
-de l’Organisation et acceptent les obligations inhérentes à la qualité de Membre.
-L’Assemblée doit approuver ces candidatures à la majorité des deux tiers des Membres effectifs présents et votants, sous réserve que ladite majorité comprenne la majorité des Membres effectifs de l’Organisation.
+qui assume la responsabilité de leurs relations extérieures, lequel doit également
+déclarer, en leur nom, que ces territoires ou groupes de territoires adoptent les Statuts de l’Organisation et acceptent les obligations inhérentes à la qualité de Membre.
+L’Assemblée doit approuver ces candidatures à la majorité des deux tiers des Membres effectifs présents et votants, sous réserve que ladite majorité comprenne la
+majorité des Membres effectifs de l’Organisation.
 4. Lorsqu’un Membre associé de l’Organisation devient responsable de la conduite
 de ses relations extérieures, il a le droit de devenir Membre effectif de l’Organisation
 au moyen d’une déclaration formelle écrite, par laquelle il notifie au Secrétaire général qu’il adopte les Statuts de l’Organisation et qu’il accepte les obligations inhérentes à la qualité de Membre effectif.
@@ -121,7 +122,8 @@ affiliés de l’Organisation sous réserve que leur candidature à la qualité 
 soit présentée par écrit au Secrétariat général et qu’elle soit approuvée par l’Assemblée à la majorité des deux tiers des Membres effectifs présents et votants, sous
 réserve que ladite majorité comprenne la majorité des Membres effectifs de
 l’Organisation.
-4. Des organisations commerciales ou des associations qui s’occupent d’intérêts définis dans le paragraphe 1 ci-dessus, peuvent devenir Membres affiliés de l’Organisation, sous réserve que leur candidature à la qualité de Membre soit soumise par
+4. Des organisations commerciales ou des associations qui s’occupent d’intérêts
+définis dans le paragraphe 1 ci-dessus, peuvent devenir Membres affiliés de l’Organisation, sous réserve que leur candidature à la qualité de Membre soit soumise par
 écrit au Secrétaire général et appuyé par l’Etat sous la juridiction duquel le siège du
 candidat se trouve situé. Lesdites candidatures doivent être approuvées par
 l’Assemblée à la majorité des deux tiers des Membres effectifs présents et votants,
@@ -165,8 +167,9 @@ Art. 9
 1. L’Assemblée est l’organe suprême de l’Organisation; elle est composée de délégués représentant les Membres effectifs.
 2. Lors des sessions de l’Assemblée, les Membres effectifs et associés ne pourront
 se faire représenter par plus de cinq délégués, dont l’un sera nommé Chef de délégation par les Membres.
-3. Le Comité des Membres affiliés peut désigner jusqu’à concurrence de trois observateurs et chaque Membre affilié peut nommer un observateur pour participer aux
-travaux de l’Assemblée.
+3. Le Comité des Membres affiliés peut désigner jusqu’à concurrence de trois
+observateurs et chaque Membre affilié peut nommer un observateur pour participer
+aux travaux de l’Assemblée.
 Art. 10
 L’Assemblée se réunit en session ordinaire tous les deux ans et, également, en session extraordinaire lorsque les circonstances l’exigent. Les sessions extraordinaires
 peuvent être convoquées à la demande du Conseil ou de la majorité des Membres
@@ -287,9 +290,8 @@ Les fonctions du Conseil, outre celles qui lui sont par ailleurs conférées dan
 
 a)
 
-prendre, en consultation avec le Secrétaire général, toutes les mesures
-nécessaires, en exécution des décisions et des recommandations de
-l’Assemblée, et faire rapport à celle-ci;
+prendre, en consultation avec le Secrétaire général, toutes les mesures nécessaires, en exécution des décisions et des recommandations de l’Assemblée,
+et faire rapport à celle-ci;
 
 b)
 
@@ -342,7 +344,8 @@ du Conseil. Il soumet au Conseil des rapports sur les activités de l’Organisa
 comptes de gestion et le projet de programme général de travail ainsi que les propositions budgétaires de l’Organisation.
 3. Le Secrétaire général assure la représentation juridique de l’Organisation.
 Art. 24
-1. Le Secrétaire général nomme le personnel du Secrétariat, conformément au Règlement du personnel approuvé par l’Assemblée.
+1. Le Secrétaire général nomme le personnel du Secrétariat, conformément au
+Règlement du personnel approuvé par l’Assemblée.
 2. Le personnel de l’Organisation est responsable devant le Secrétaire général.
 3. La considération dominante dans le recrutement et la fixation des conditions
 d’emploi du personnel doit être la nécessité d’assurer à l’Organisation les services de
@@ -357,7 +360,9 @@ Industrie
 
 4. Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
 sollicitent ni n’acceptent d’instructions d’aucun gouvernement ni d’aucune autorité
-extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires internationaux et ne sont responsables qu’envers l’Organisation.
+extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur
+situation de fonctionnaires internationaux et ne sont responsables qu’envers
+l’Organisation.
 
 Budget et dépenses
 Art. 25
@@ -392,8 +397,10 @@ Chaque Membre effectif dispose d’une voix.
 Art. 29
 1. Sous réserve de dispositions contraires des présents Statuts, les décisions en toutes matières sont prises à l’Assemblée, à la majorité simple des Membres effectifs
 présents et votants.
-2. Pour les décisions sur des questions entraînant des obligations budgétaires et financières pour les Membres, ainsi que sur le lieu du siège de l’Organisation, et pour
-toute autre question que la majorité simple des Membres effectifs estime d’une importance particulière, la majorité des deux tiers des Membres effectifs présents et
+2. Pour les décisions sur des questions entraînant des obligations budgétaires et
+financières pour les Membres, ainsi que sur le lieu du siège de l’Organisation, et
+pour toute autre question que la majorité simple des Membres effectifs estime d’une
+importance particulière, la majorité des deux tiers des Membres effectifs présents et
 votants est nécessaire à l’Assemblée.
 Art. 30
 Les décisions du Conseil sont prises à la majorité simple des membres présents et
@@ -404,7 +411,9 @@ Capacité juridique, privilèges et immunités
 Art. 31
 L’Organisation possède la personnalité juridique.
 Art. 32
-L’Organisation bénéficie, sur le territoire des Etats Membres, des privilèges et immunités nécessaires à l’exercice de ses fonctions. Ces privilèges et immunités peuvent être définis par des accords conclus par l’Organisation.
+L’Organisation bénéficie, sur le territoire des Etats Membres, des privilèges et
+immunités nécessaires à l’exercice de ses fonctions. Ces privilèges et immunités
+peuvent être définis par des accords conclus par l’Organisation.
 
 Amendements
 Art. 33
@@ -447,7 +456,8 @@ Entrée en vigueur
 Art. 36
 Les présents Statuts entreront en vigueur cent vingt jours après que cinquante et un
 Etats dont les organismes officiels de tourisme sont Membres effectifs de l’UIOOT
-au moment de l’adoption des présents Statuts auront officiellement notifié au dépositaire provisoire leur approbation des Statuts et leur acceptation des obligations inhérentes à la qualité de Membre.
+au moment de l’adoption des présents Statuts auront officiellement notifié au dépositaire provisoire leur approbation des Statuts et leur acceptation des obligations
+inhérentes à la qualité de Membre.
 
 10
 
@@ -531,10 +541,13 @@ Règles de financement
 1. La période financière de l’Organisation est de deux ans.
 2. L’exercice financier correspond à la période comprise entre le 1er janvier et le
 31 décembre.
-3. Le budget est financé au moyen des contributions des Membres selon une méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de chaque
-pays, et au moyen d’autres recettes de l’Organisation.
+3. Le budget est financé au moyen des contributions des Membres selon une
+méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de
+chaque pays, et au moyen d’autres recettes de l’Organisation.
 4. Le budget sera formulé en dollars des Etats-Unis. La monnaie de paiement des
-contributions des Membres est le dollar des Etats-Unis. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour le paiement des contributions des Membres, jusqu’à concurrence du montant autorisé par l’Assemblée.
+contributions des Membres est le dollar des Etats-Unis. Toutefois, le Secrétaire
+général peut accepter d’autres monnaies pour le paiement des contributions des
+Membres, jusqu’à concurrence du montant autorisé par l’Assemblée.
 5. Un Fonds général est établi. Toutes les contributions effectuées en qualité de
 Membre conformément au par. 3, les ressources diverses et toute avance sur le
 Fonds de roulement seront créditées au Fonds général. Les dépenses d’administration et les dépenses relatives au programme général seront effectuées par le débit
@@ -576,9 +589,11 @@ l’Organisation se verra retirer le privilège dont bénéficient les Membres s
 forme de services et du droit de vote à l’Assemblée et au Conseil, si le montant de
 ses arriérés est égal ou supérieur à la contribution due par lui pour les deux années
 financières écoulées. A la demande du Conseil, l’Assemblée peut néanmoins autoriser ce Membre à participer au vote et à bénéficier des services de l’Organisation, si
-elle constate que le manquement est dû à des circonstances indépendantes de sa volonté.
+elle constate que le manquement est dû à des circonstances indépendantes de sa
+volonté.
 14. Un Membre qui se retire de l’Organisation aura l’obligation de payer la partie
-adéquate de sa contribution sur une base de prorata jusqu’à la date où son retrait devient effectif.
+adéquate de sa contribution sur une base de prorata jusqu’à la date où son retrait
+devient effectif.
 En calculant la répartition pour les Membres associés et affiliés, il sera tenu compte
 du caractère différent de leur qualité de Membre et des droits limités dont ils jouissent au sein de l’Organisation.
 Fait à Mexico le 27 septembre 1970.
@@ -603,29 +618,30 @@ Robert C. Lonati
 
 Organisation mondiale du tourisme – statuts
 
-Champ d’application 16 décembre 2004
+Champ d'application le 18 mars 20082
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afghanistan
 Afrique du Sud
 Albanie
 Algérie
-Allemagne
+Allemagne*
 Andorre
 Angola
 Arabie Saoudite
 Argentine
 Arménie
+Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bahreïn
 Bangladesh
+Bélarus
 Belgique
 Communauté flamandea
 Bénin
@@ -634,6 +650,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -647,13 +664,6 @@ Hong Konga b
 Macaoa c
 Chypre
 Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
-Croatie
-Cuba
 
 8 mai
 12 avril
@@ -665,10 +675,13 @@ Cuba
 17 juin
 13 juin
 24 septembre
+23 septembre
 22 décembre
 29 septembre
+24 mai
 29 septembre
 19 février
+9 juin
 
 1973
 1994
@@ -680,10 +693,13 @@ Cuba
 2002
 1972
 1997
+2004
 1975
 2001
+2005
 2001
 1975
+2005
 
 2 janvier
 12 avril
@@ -695,10 +711,13 @@ Cuba
 17 juin
 2 janvier
 24 octobre
+23 septembre
 22 décembre
 29 septembre
+24 mai
 29 septembre
 19 février
+14 juin
 
 1975
 1994
@@ -710,10 +729,13 @@ Cuba
 2002
 1975
 1997
+2004
 1975
 2001
+2005
 2001
 1975
+2005
 
 24 octobre
 31 décembre
@@ -722,6 +744,7 @@ Cuba
 5 juillet
 21 octobre
 11 juin
+29 novembre
 21 janvier
 16 mai
 30 octobre
@@ -735,13 +758,6 @@ Cuba
 8 avril
 4 septembre
 12 juin
-29 juillet
-20 janvier
-28 août
-15 janvier
-26 septembre
-5 juillet
-11 décembre
 
 1997
 1974
@@ -750,6 +766,7 @@ Cuba
 1993
 1995
 1974
+2007
 1976
 1975
 1974
@@ -763,13 +780,6 @@ Cuba
 1980
 1974
 1971
-1977
-1972
-1987
-1973
-1995
-1993
-1975
 
 24 octobre
 2 janvier
@@ -778,6 +788,7 @@ Cuba
 8 octobre
 21 octobre
 2 janvier
+29 novembre
 21 janvier
 16 mai
 2 janvier
@@ -791,13 +802,6 @@ Cuba
 17 septembre
 12 janvier
 2 janvier
-20 septembre
-2 janvier
-1er octobre
-2 janvier
-26 septembre
-8 octobre
-11 décembre
 
 1997
 1975
@@ -806,6 +810,7 @@ Cuba
 1993
 1995
 1975
+2007
 1976
 1975
 1975
@@ -819,13 +824,14 @@ Cuba
 1981
 1975
 1975
-1979
-1975
-1987
-1975
-1995
-1993
-1975
+
+2
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 15
 
 0.935.21
@@ -838,7 +844,14 @@ Ratification
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
 Côte d'Ivoire
+Croatie
+Cuba
 Djibouti
 Egypte
 El Salvador
@@ -875,15 +888,15 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
-Laos
-Lesotho
-Lettonie
-Liban
-Libye
-Lituanie
-Macédoine
 
+29 juillet
+20 janvier
+28 août
+15 janvier
+26 septembre
 5 mars
+5 juillet
+11 décembre
 30 mai
 21 mai
 10 décembre
@@ -891,7 +904,14 @@ Macédoine
 14 mars
 4 juillet
 
+1977
+1972
+1987
 1973
+1995
+1973
+1993
+1975
 1997
 1971
 1992
@@ -899,7 +919,14 @@ Macédoine
 1995
 1974
 
+20 septembre
 2 janvier
+1er octobre
+2 janvier
+26 septembre
+2 janvier
+8 octobre
+11 décembre
 24 octobre
 2 janvier
 8 octobre
@@ -907,6 +934,13 @@ Macédoine
 21 octobre
 2 janvier
 
+1979
+1975
+1987
+1975
+1995
+1975
+1993
 1975
 1997
 1975
@@ -944,13 +978,6 @@ Macédoine
 24 septembre
 2 septembre
 3 mars
-27 septembre
-11 juillet
-1er janvier
-18 juin
-21 avril
-26 septembre
-21 octobre
 
 2002
 1975
@@ -981,13 +1008,6 @@ Macédoine
 1971
 1993
 2003
-1973
-1980
-2005
-1974
-1977
-2003
-1995
 
 20 mai
 22 mai
@@ -1018,13 +1038,6 @@ Macédoine
 2 janvier
 8 octobre
 3 mars
-2 janvier
-17 septembre
-1er janvier
-2 janvier
-21 avril
-19 octobre
-21 octobre
 
 2002
 1975
@@ -1055,13 +1068,6 @@ Macédoine
 1975
 1993
 2003
-1975
-1981
-2005
-1975
-1977
-2003
-1995
 
 16
 
@@ -1077,6 +1083,13 @@ Ratification
 Déclaration de
 succession (S)
 
+Laos
+Lesotho
+Lettonie
+Liban
+Libye
+Lituanie
+Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -1090,16 +1103,19 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
 Nicaragua
 Niger
 Nigéria
+Oman
 Ouganda
 Ouzbékistan
 Pakistan
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Antilles néerlandaisesa
@@ -1111,17 +1127,14 @@ Portugal
 Madèrea
 Qatar
 République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Russie
-Rwanda
-Saint-Marin
-Saint-Siège
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
 
+27 septembre
+11 juillet
+1er janvier
+18 juin
+21 avril
+26 septembre
+21 octobre
 22 mai
 19 septembre
 6 août
@@ -1135,16 +1148,19 @@ Serbie-et-Monténégro
 2 septembre
 5 mai
 27 mars
+29 novembre
 21 octobre
 24 septembre
 14 mars
 4 octobre
 13 juillet
 22 septembre
+20 janvier
 12 décembre
 2 septembre
 2 avril
 17 octobre
+2 décembre
 26 juin
 10 mai
 19 février
@@ -1156,19 +1172,16 @@ Serbie-et-Monténégro
 21 novembre
 1er janvier
 29 septembre
-29 avril
-8 février
-13 septembre
-29 décembre
-6 juin
-20 juillet
-25 septembre
-9 décembre
-5 avril
-29 septembre
 
 Entrée en vigueur
 
+1973
+1980
+2005
+1974
+1977
+2003
+1995
 1975
 1991
 1974
@@ -1182,16 +1195,19 @@ Entrée en vigueur
 1993
 2000
 1990
+2007
 1995
 1997
 1972
 1991
 1978
 1971
+2004
 1974
 1993
 1971
 1996
+2005
 1992
 1976
 1979
@@ -1203,17 +1219,14 @@ Entrée en vigueur
 1994
 2002
 1995
-1975
-1993 S
-1974
-1975
-1975
-1971
-1973
-1983
-1972
-2001
 
+2 janvier
+17 septembre
+1er janvier
+2 janvier
+21 avril
+6 octobre
+21 octobre
 22 mai
 19 septembre
 2 janvier
@@ -1227,16 +1240,19 @@ Entrée en vigueur
 8 octobre
 1er janvier
 27 mars
+29 novembre
 21 octobre
 24 octobre
 2 janvier
 4 octobre
 20 septembre
 2 janvier
+1er juillet
 2 janvier
 8 octobre
 2 janvier
 17 octobre
+2 décembre
 26 juin
 10 mai
 5 septembre
@@ -1248,17 +1264,14 @@ Entrée en vigueur
 21 octobre
 1er janvier
 21 octobre
-29 avril
-1er janvier
-2 janvier
-29 décembre
-6 juin
-2 janvier
-2 janvier
-26 septembre
-2 janvier
-29 septembre
 
+1975
+1981
+2005
+1975
+1977
+2003
+1995
 1975
 1991
 1975
@@ -1272,16 +1285,19 @@ Entrée en vigueur
 1993
 2001
 1990
+2007
 1995
 1997
 1975
 1991
 1979
 1975
+2004
 1975
 1993
 1975
 1996
+2005
 1992
 1976
 1979
@@ -1293,16 +1309,6 @@ Entrée en vigueur
 1995
 2002
 1995
-1975
-1993
-1975
-1975
-1975
-1975
-1975
-1985
-1975
-2001
 17
 
 0.935.21
@@ -1315,6 +1321,17 @@ Ratification
 Déclaration de
 succession (S)
 
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Saint-Marin
+Saint-Siège
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1324,9 +1341,11 @@ Sri Lanka
 Suisse
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Tunisie
 Turkménistan
@@ -1339,6 +1358,17 @@ Yémen
 Zambie
 Zimbabwe
 
+29 avril
+8 février
+13 septembre
+25 novembre
+29 décembre
+6 juin
+20 juillet
+25 septembre
+9 décembre
+5 avril
+29 septembre
 4 octobre
 6 mai
 22 janvier
@@ -1347,6 +1377,17 @@ Zimbabwe
 5 décembre
 12 janvier
 
+1975
+1993 S
+1974
+2005
+1975
+1975
+1971
+1973
+1983
+1972
+2001
 1991
 1974
 1993 S
@@ -1356,9 +1397,11 @@ Zimbabwe
 1976
 
 11 août
+29 novembre
 2 février
 10 septembre
 22 mai
+2 décembre
 16 avril
 29 mai
 24 septembre
@@ -1372,9 +1415,11 @@ Zimbabwe
 30 juin
 
 1971
+2007
 1972
 1985
 1996
+2005
 1975
 1972
 1993
@@ -1389,9 +1434,23 @@ Zimbabwe
 
 a
 b
+c
+
+18
 
 Entrée en vigueur
 
+29 avril
+1er janvier
+2 janvier
+25 novembre
+29 décembre
+6 juin
+2 janvier
+2 janvier
+26 septembre
+2 janvier
+29 septembre
 4 octobre
 2 janvier
 1er janvier
@@ -1401,9 +1460,11 @@ Entrée en vigueur
 12 janvier
 1er octobre
 2 janvier
+29 novembre
 2 janvier
 26 septembre
 1er juin
+2 décembre
 16 avril
 2 janvier
 8 octobre
@@ -1416,6 +1477,17 @@ Entrée en vigueur
 2 janvier
 17 septembre
 
+1975
+1993
+1975
+2005
+1975
+1975
+1975
+1975
+1985
+1975
+2001
 1991
 1975
 1993
@@ -1425,9 +1497,11 @@ Entrée en vigueur
 1976
 1999
 1975
+2007
 1975
 1985
 1996
+2005
 1975
 1975
 1993
@@ -1440,10 +1514,8 @@ Entrée en vigueur
 1975
 1981
 
-Membre associé en application de l'art. 6, par. 2.
+Membre associé en application de l’art. 6, par. 2.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
 (RAS) de la République populaire de Chine.
-c A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
+A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
 de la République populaire de Chine.
-
-18
