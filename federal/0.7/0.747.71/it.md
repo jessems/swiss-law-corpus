@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convenzione del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20071004/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20071004-it-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20080318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20080318-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 28 settembre 19922
 Ratificata dalla Svizzera con strumento depositato il 12 marzo 1993
 Entrata in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 5 novembre 2007)
+(Stato 16 aprile 2008)
 
 Gli Stati Parte della presente Convenzione,
 tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite3 relativi al
@@ -530,7 +530,7 @@ Fatto a Roma il dieci marzo millenovecentottantotto.
 
 Navigazione
 
-Campo d’applicazione il 5 novembre 20075
+Campo d’applicazione il 16 aprile 20085
 Stati partecipanti
 
 Ratifica
@@ -539,17 +539,20 @@ Adesione (A)
 Afghanistan
 Albania
 Algeria*
+Andorra
+Arabia Saudita
 Argentina*
 Armenia*
 Australia
 Austria
 Azerbaigian
-Bahama
+Bahamas
 Bahrein
 Bangladesh
 Barbados
 Belarus
 Belgio
+Benin
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -557,8 +560,10 @@ Brasile
 Brunei
 Bulgaria
 Burkina Faso
+Cambogia
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Cipro
@@ -571,15 +576,12 @@ Dominica
 Ecuador
 Egitto*
 El Salvador
-Emirati Arabi Uniti*
-Estonia
-Filippine
-Finlandia
-Francia*
 
 23 settembre
 19 giugno
 11 febbraio
+17 luglio
+2 febbraio
 17 agosto
 8 settembre
 19 febbraio
@@ -591,6 +593,7 @@ Francia*
 6 maggio
 4 dicembre
 11 aprile
+31 agosto
 13 febbraio
 28 luglio
 14 settembre
@@ -598,8 +601,10 @@ Francia*
 4 dicembre
 8 luglio
 15 gennaio
+18 agosto
 18 giugno
 3 gennaio
+10 dicembre
 22 aprile
 20 agosto
 2 febbraio
@@ -612,11 +617,6 @@ Francia*
 10 marzo
 8 gennaio
 7 dicembre
-15 settembre
-15 febbraio
-6 gennaio
-12 novembre
-2 dicembre
 
 5
 
@@ -627,6 +627,8 @@ Entrata in vigore
 2003 A
 2002 A
 1998 A
+2006 A
+2006
 1993
 2005 A
 1993 A
@@ -638,6 +640,7 @@ Entrata in vigore
 1994 A
 2002 A
 2005
+2006 A
 2002 A
 2003
 2000 A
@@ -645,8 +648,10 @@ Entrata in vigore
 2003
 1999
 2004 A
+2006 A
 1993
 2003 A
+2004 A
 1994
 1991
 2000 A
@@ -659,15 +664,12 @@ Entrata in vigore
 2003
 1993
 2000 A
-2005 A
-2002 A
-2004
-1998
-1991
 
 22 dicembre
 17 settembre
 12 maggio
+15 ottobre
+3 maggio
 15 novembre
 6 settembre
 20 maggio
@@ -679,6 +681,7 @@ Entrata in vigore
 4 agosto
 4 marzo
 10 luglio
+29 novembre
 14 maggio
 26 ottobre
 13 dicembre
@@ -686,8 +689,10 @@ Entrata in vigore
 3 marzo
 6 ottobre
 14 aprile
+16 novembre
 16 settembre
 3 aprile
+10 marzo
 21 luglio
 1° marzo
 2 maggio
@@ -700,18 +705,15 @@ Entrata in vigore
 8 giugno
 8 aprile
 7 marzo
-14 dicembre
-16 maggio
-5 aprile
-10 febbraio
-1° marzo
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 2002
 1998
+2006
+2006
 1993
 2005
 1993
@@ -723,6 +725,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1994
 2002
 2005
+2006
 2002
 2003
 2000
@@ -730,8 +733,10 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2004
 1999
 2004
+2006
 1993
 2003
+2005
 1994
 1992
 2000
@@ -744,11 +749,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2003
 1993
 2001
-2005
-2002
-2004
-1999
-1992
 
 0.747.71
 
@@ -760,7 +760,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Emirati Arabi Uniti*
+Estonia
+Filippine
+Finlandia
+Francia*
 Gambia
+Georgia
 Germania
 Ghana
 Giamaica
@@ -776,6 +782,7 @@ Honduras
 India*
 Irlanda
 Islanda
+Isole Cook
 Isole Marshall
 Italia
 Kazakstan
@@ -789,23 +796,22 @@ Libia
 Liechtenstein
 Lituania
 Macedonia
+Madagascar
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
 Messico*
 Micronesia
-Moldova
-Monaco
-Mozambico*
-Myanmar*
-Namibia
-Nauru
-Nicaragua
-Nigeria
-Norvegia
 
+15 settembre
+15 febbraio
+6 gennaio
+12 novembre
+2 dicembre
 1° novembre
+11 agosto
 6 novembre
 1° novembre
 17 agosto
@@ -821,6 +827,7 @@ Norvegia
 15 ottobre
 10 settembre
 28 maggio
+12 marzo
 29 novembre
 26 gennaio
 24 novembre
@@ -834,25 +841,24 @@ Norvegia
 8 novembre
 30 gennaio
 7 agosto
+15 settembre
 29 aprile
 20 novembre
 8 gennaio
+17 gennaio
 3 agosto
 13 maggio
 10 febbraio
-11 ottobre
-25 gennaio
-8 gennaio
-19 settembre
-20 luglio
-11 agosto
-4 luglio
-24 febbraio
-18 aprile
 
 Entrata in vigore
 
+2005 A
+2002 A
+2004
+1998
+1991
 1991 A
+2006 A
 1990 A
 2002 A
 2005 A
@@ -868,6 +874,7 @@ Entrata in vigore
 1999 A
 2004 A
 2002 A
+2007 A
 1994 A
 1990
 2003 A
@@ -881,23 +888,22 @@ Entrata in vigore
 2002 A
 2003 A
 2007 A
+2006
 2002 A
 2001 A
 2002
+2008 A
 2004 A
 1994 A
 2003 A
-2005 A
-2002 A
-2003 A
-2003 A
-2004 A
-2005 A
-2007 A
-2004
-1991
 
+14 dicembre
+16 maggio
+5 aprile
+10 febbraio
 1° marzo
+1° marzo
+9 novembre
 1° marzo
 30 gennaio
 15 novembre
@@ -913,6 +919,7 @@ Entrata in vigore
 13 gennaio
 9 dicembre
 26 agosto
+10 giugno
 27 febbraio
 1° marzo
 22 febbraio
@@ -926,23 +933,22 @@ Entrata in vigore
 6 febbraio
 30 aprile
 5 novembre
+14 dicembre
 28 luglio
 18 febbraio
 8 aprile
+16 aprile
 1° novembre
 11 agosto
 11 maggio
-9 gennaio
-25 aprile
-8 aprile
-18 dicembre
-18 ottobre
-9 novembre
-2 ottobre
-24 maggio
-1° marzo
 
+2005
+2002
+2004
+1999
 1992
+1992
+2006
 1992
 2003
 2005
@@ -958,6 +964,7 @@ Entrata in vigore
 2000
 2004
 2002
+2007
 1995
 1992
 2004
@@ -971,21 +978,14 @@ Entrata in vigore
 2003
 2003
 2007
+2006
 2002
 2002
 2002
+2008
 2004
 1994
 2003
-2006
-2002
-2003
-2003
-2004
-2005
-2007
-2004
-1992
 13
 
 0.747.71
@@ -997,6 +997,18 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova*
+Monaco
+Mongolia
+Montenegro
+Mozambico*
+Myanmar*
+Namibia
+Nauru
+Nicaragua
+Niger
+Nigeria
+Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
@@ -1008,7 +1020,6 @@ Perù
 Polonia
 Portogallo*
 Qatar*
-Repubblica Ceca
 Regno Unito
 Isola di Man
 Romania
@@ -1017,6 +1028,7 @@ Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
 Santa Lucia
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1030,19 +1042,19 @@ Stati Uniti
 Sudafrica
 Sudan
 Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia*
-Turkmenistan
-Tuvalu
-Ucraina
 
+11 ottobre
+25 gennaio
+22 novembre
+3 giugno
+8 gennaio
+19 settembre
+20 luglio
+11 agosto
+4 luglio
+30 agosto
+24 febbraio
+18 aprile
 10 giugno
 24 settembre
 5 marzo
@@ -1054,7 +1066,6 @@ Ucraina
 25 giugno
 5 gennaio
 18 settembre
-10 dicembre
 3 maggio
 8 febbraio
 2 giugno
@@ -1063,6 +1074,7 @@ Ucraina
 9 ottobre
 18 maggio
 20 maggio
+5 maggio
 24 gennaio
 9 agosto
 10 maggio
@@ -1076,23 +1088,23 @@ Ucraina
 8 luglio
 22 maggio
 13 settembre
-12 marzo
-17 aprile
-12 agosto
-11 maggio
-10 marzo
-6 dicembre
-27 luglio
-6 marzo
-6 marzo
-8 giugno
-2 dicembre
-21 aprile
 
 14
 
 Entrata in vigore
 
+2005 A
+2002 A
+2005
+2006 S
+2003 A
+2003 A
+2004 A
+2005 A
+2007 A
+2006 A
+2004
+1991
 1999
 1990 A
 1992
@@ -1104,7 +1116,6 @@ Entrata in vigore
 1991
 1996 A
 2003 A
-2004 A
 1991
 1999
 1993 A
@@ -1113,6 +1124,7 @@ Entrata in vigore
 2001 A
 2004 A
 2004 A
+2006 A
 1989
 2004 A
 2004 A
@@ -1126,19 +1138,19 @@ Entrata in vigore
 2005 A
 2000 A
 1990
-1993
-2003
-2005
-2005 A
-2003 A
-2002 A
-1989 A
-1998 A
-1998
-1999 A
-2005 A
-1994
 
+9 gennaio
+25 aprile
+20 febbraio
+3 giugno
+8 aprile
+18 dicembre
+18 ottobre
+9 novembre
+2 ottobre
+28 novembre
+24 maggio
+1° marzo
 8 settembre
 1° marzo
 3 giugno
@@ -1150,7 +1162,6 @@ Entrata in vigore
 1° marzo
 4 aprile
 17 dicembre
-10 marzo
 1° marzo
 7 maggio
 31 agosto
@@ -1159,6 +1170,7 @@ Entrata in vigore
 7 gennaio
 16 agosto
 18 agosto
+3 agosto
 1° marzo
 7 novembre
 8 agosto
@@ -1172,19 +1184,19 @@ Entrata in vigore
 6 ottobre
 20 agosto
 1° marzo
-10 giugno
-16 luglio
-10 novembre
-9 agosto
-8 giugno
-6 marzo
-1° marzo
-4 giugno
-4 giugno
-6 settembre
-2 marzo
-20 luglio
 
+2006
+2002
+2006
+2006
+2003
+2003
+2004
+2005
+2007
+2006
+2004
+1992
 1999
 1992
 1992
@@ -1196,7 +1208,6 @@ Entrata in vigore
 1992
 1996
 2003
-2005
 1992
 1999
 1993
@@ -1205,6 +1216,7 @@ Entrata in vigore
 2002
 2004
 2004
+2006
 1992
 2004
 2004
@@ -1218,18 +1230,6 @@ Entrata in vigore
 2005
 2000
 1992
-1993
-2003
-2005
-2005
-2003
-2003
-1992
-1998
-1998
-1999
-2006
-1994
 
 0.747.71
 
@@ -1241,6 +1241,18 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchia*
+Turkmenistan
+Tuvalu
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -1249,6 +1261,18 @@ Vanuatu
 Vietnam*
 Yemen
 
+12 marzo
+17 aprile
+12 agosto
+11 maggio
+10 marzo
+6 dicembre
+27 luglio
+6 marzo
+6 marzo
+8 giugno
+2 dicembre
+21 aprile
 11 novembre
 9 novembre
 10 agosto
@@ -1261,6 +1285,18 @@ Yemen
 
 Entrata in vigore
 
+1993
+2003
+2005
+2005 A
+2003 A
+2002 A
+1989 A
+1998 A
+1998
+1999 A
+2005 A
+1994
 2003 A
 1989
 2001 A
@@ -1269,6 +1305,18 @@ Entrata in vigore
 2002 A
 2000 A
 
+10 giugno
+16 luglio
+10 novembre
+9 agosto
+8 giugno
+6 marzo
+1° marzo
+4 giugno
+4 giugno
+6 settembre
+2 marzo
+20 luglio
 9 febbraio
 1° marzo
 8 novembre
@@ -1277,6 +1325,18 @@ Entrata in vigore
 10 ottobre
 28 settembre
 
+1993
+2003
+2005
+2005
+2003
+2003
+1992
+1998
+1998
+1999
+2006
+1994
 2004
 1992
 2001
@@ -1286,10 +1346,10 @@ Entrata in vigore
 2000
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
-consultato sul sito Internet dell’Organizzazione internazionale marittima (IMO):
-http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU.
+Il testo in inglese può essere consultato sul sito Internet dell’Organizzazione
+internazionale marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 15
 

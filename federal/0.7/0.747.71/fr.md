@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2007-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20071004-fr-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20080318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20080318-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 5 novembre 2007)
+(Etat le 16 avril 2008)
 
 Les Etats Parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement de
@@ -515,7 +515,7 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d'application le 5 novembre 20074
+Champ d’application le 16 avril 20084
 Etats parties
 
 Ratification
@@ -526,6 +526,8 @@ Afrique du Sud
 Albanie
 Algérie*
 Allemagne
+Andorre
+Arabie Saoudite
 Argentine*
 Arménie*
 Australie
@@ -537,6 +539,7 @@ Bangladesh
 Barbade
 Bélarus
 Belgique
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -544,6 +547,7 @@ Brésil
 Brunéi
 Bulgarie
 Burkina Faso
+Cambodge
 Canada
 Cap-Vert
 Chili
@@ -557,16 +561,14 @@ Danemark*
 Djibouti
 Dominique
 Egypte*
-El Salvador
-Emirats arabes unis*
-Equateur
-Espagne
 
 23 septembre
 8 juillet
 19 juin
 11 février
 6 novembre
+17 juillet
+2 février
 17 août
 8 septembre
 19 février
@@ -578,6 +580,7 @@ Espagne
 6 mai
 4 décembre
 11 avril
+31 août
 13 février
 28 juillet
 14 septembre
@@ -585,6 +588,7 @@ Espagne
 4 décembre
 8 juillet
 15 janvier
+18 août
 18 juin
 3 janvier
 22 avril
@@ -598,10 +602,6 @@ Espagne
 9 juin
 31 août
 8 janvier
-7 décembre
-15 septembre
-10 mars
-7 juillet
 
 4
 
@@ -614,6 +614,8 @@ Entrée en vigueur
 2002 A
 1998 A
 1990 A
+2006 A
+2006
 1993
 2005 A
 1993 A
@@ -625,6 +627,7 @@ Entrée en vigueur
 1994 A
 2002 A
 2005
+2006 A
 2002 A
 2003
 2000 A
@@ -632,6 +635,7 @@ Entrée en vigueur
 2003
 1999
 2004 A
+2006 A
 1993
 2003 A
 1994
@@ -645,16 +649,14 @@ Entrée en vigueur
 2004 A
 2001 A
 1993
-2000 A
-2005 A
-2003
-1989
 
 22 décembre
 6 octobre
 17 septembre
 12 mai
 1er mars
+15 octobre
+3 mai
 15 novembre
 6 septembre
 20 mai
@@ -666,6 +668,7 @@ Entrée en vigueur
 4 août
 4 mars
 10 juillet
+29 novembre
 14 mai
 26 octobre
 13 décembre
@@ -673,6 +676,7 @@ Entrée en vigueur
 3 mars
 6 octobre
 14 avril
+16 novembre
 16 septembre
 3 avril
 21 juillet
@@ -686,16 +690,14 @@ Entrée en vigueur
 7 septembre
 29 novembre
 8 avril
-7 mars
-14 décembre
-8 juin
-1er mars
 
 2003
 2005
 2002
 1998
 1992
+2006
+2006
 1993
 2005
 1993
@@ -707,6 +709,7 @@ Entrée en vigueur
 1994
 2002
 2005
+2006
 2002
 2003
 2000
@@ -714,6 +717,7 @@ Entrée en vigueur
 2004
 1999
 2004
+2006
 1993
 2003
 1994
@@ -727,13 +731,9 @@ Entrée en vigueur
 2004
 2001
 1993
-2001
-2005
-2003
-1992
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime
 
@@ -746,11 +746,16 @@ Adhésion (A)
 
 Entrée en vigueur
 
+El Salvador
+Emirats arabes unis*
+Equateur
+Espagne
 Estonie
 Etats-Unis
 Finlande
 France*
 Gambie
+Géorgie
 Ghana
 Grèce
 Grenade
@@ -759,6 +764,7 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Inde*
 Irlande
@@ -778,26 +784,28 @@ Libye
 Liechtenstein
 Lituanie
 Macédoine
+Madagascar
 Mali
 Malte
 Maroc
 Maurice
+Mauritanie
 Mexique*
-Micronésie
-Moldova
-Monaco
-Mozambique*
-Myanmar*
-Namibie
-Nauru
-Nicaragua
 
+7 décembre 2000 A
+15 septembre 2005 A
+10 mars
+2003
+7 juillet
+1989
 15 février
 2002 A
 6 décembre 1994
 12 novembre 1998
 2 décembre 1991
 1er novembre 1991 A
+11 août
+2006 A
 1er novembre 2002 A
 11 juin
 1993
@@ -812,6 +820,8 @@ Nicaragua
 17 mai
 2005 A
 9 novembre 1989
+12 mars
+2007 A
 29 novembre 1994 A
 15 octobre
 1999 A
@@ -843,6 +853,7 @@ Nicaragua
 2003 A
 7 août
 2007 A
+15 septembre 2006
 29 avril
 2002 A
 20 novembre 2001 A
@@ -850,24 +861,18 @@ Nicaragua
 2002
 3 août
 2004 A
+17 janvier
+2008 A
 13 mai
 1994 A
-10 février
-2003 A
-11 octobre
-2005 A
-25 janvier
-2002 A
-8 janvier
-2003 A
-19 septembre 2003 A
-20 juillet
-2004 A
-11 août
-2005 A
-4 juillet
-2007 A
 
+7 mars
+2001
+14 décembre 2005
+8 juin
+2003
+1er mars
+1992
 16 mai
 2002
 6 mars
@@ -878,6 +883,7 @@ Nicaragua
 1992
 1er mars
 1992
+9 novembre 2006
 30 janvier
 2003
 9 septembre 1993
@@ -893,6 +899,8 @@ Nicaragua
 2005
 1er mars
 1992
+10 juin
+2007
 27 février
 1995
 13 janvier
@@ -925,6 +933,7 @@ Nicaragua
 30 avril
 2003
 5 novembre 2007
+14 décembre 2006
 28 juillet
 2002
 18 février
@@ -932,22 +941,10 @@ Nicaragua
 8 avril
 2002
 1er novembre 2004
+16 avril
+2008
 11 août
 1994
-11 mai
-2003
-9 janvier
-2006
-25 avril
-2002
-8 avril
-2003
-18 décembre 2003
-18 octobre
-2004
-9 novembre 2005
-2 octobre
-2007
 13
 
 0.747.71
@@ -959,6 +956,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Micronésie
+Moldova*
+Monaco
+Mongolie
+Monténégro
+Mozambique*
+Myanmar*
+Namibie
+Nauru
+Nicaragua
+Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
@@ -984,6 +992,7 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -992,19 +1001,18 @@ Slovaquie
 Slovénie
 Soudan
 Sri Lanka
-Suède
-Suisse
-Swaziland
-Syrie
-Tadjikistan
-Tanzanie
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie*
 
+10 février
+11 octobre
+25 janvier
+22 novembre
+3 juin
+8 janvier
+19 septembre
+20 juillet
+11 août
+4 juillet
+30 août
 24 février
 18 avril
 10 juin
@@ -1030,6 +1038,7 @@ Turquie*
 17 janvier
 9 octobre
 18 mai
+5 mai
 9 août
 10 mai
 24 janvier
@@ -1038,23 +1047,22 @@ Turquie*
 18 juillet
 22 mai
 4 septembre
-13 septembre
-12 mars
-17 avril
-24 mars
-12 août
-11 mai
-10 mars
-6 décembre
-27 juillet
-6 mars
-8 juin
-6 mars
 
 14
 
 Entrée en vigueur
 
+2003 A
+2005 A
+2002 A
+2005
+2006 S
+2003 A
+2003 A
+2004 A
+2005 A
+2007 A
+2006 A
 2004
 1991
 1999
@@ -1080,6 +1088,7 @@ Entrée en vigueur
 2002 A
 2001 A
 2004 A
+2006 A
 2004 A
 2004 A
 1989
@@ -1088,19 +1097,18 @@ Entrée en vigueur
 2003 A
 2000 A
 2000 A
-1990
-1993
-2003
-2003 A
-2005
-2005 A
-2003 A
-2002 A
-1989 A
-1998 A
-1999 A
-1998
 
+11 mai
+9 janvier
+25 avril
+20 février
+3 juin
+8 avril
+18 décembre
+18 octobre
+9 novembre
+2 octobre
+28 novembre
 24 mai
 1er mars
 8 septembre
@@ -1126,6 +1134,7 @@ Entrée en vigueur
 17 avril
 7 janvier
 16 août
+3 août
 7 novembre
 8 août
 1er mars
@@ -1134,19 +1143,18 @@ Entrée en vigueur
 16 octobre
 20 août
 3 décembre
-1er mars
-10 juin
-16 juillet
-22 juin
-10 novembre
-9 août
-8 juin
-6 mars
-1er mars
-4 juin
-6 septembre
-4 juin
 
+2003
+2006
+2002
+2006
+2006
+2003
+2003
+2004
+2005
+2007
+2006
 2004
 1992
 1999
@@ -1172,6 +1180,7 @@ Entrée en vigueur
 2002
 2002
 2004
+2006
 2004
 2004
 1992
@@ -1180,18 +1189,6 @@ Entrée en vigueur
 2003
 2000
 2000
-1992
-1993
-2003
-2003
-2005
-2005
-2003
-2003
-1992
-1998
-1999
-1998
 
 Répression d’actes illicites contre la sécurité de la navigation maritime
 
@@ -1200,6 +1197,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède
+Suisse
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie*
 Tuvalu
 Ukraine
 Uruguay
@@ -1207,6 +1216,18 @@ Vanuatu
 Vietnam*
 Yémen
 
+13 septembre
+12 mars
+17 avril
+24 mars
+12 août
+11 mai
+10 mars
+6 décembre
+27 juillet
+6 mars
+8 juin
+6 mars
 2 décembre
 21 avril
 10 août
@@ -1220,6 +1241,18 @@ Yémen
 
 Entrée en vigueur
 
+1990
+1993
+2003
+2003 A
+2005
+2005 A
+2003 A
+2002 A
+1989 A
+1998 A
+1999 A
+1998
 2005 A
 1994
 2001 A
@@ -1227,6 +1260,18 @@ Entrée en vigueur
 2002 A
 2000 A
 
+1er mars
+10 juin
+16 juillet
+22 juin
+10 novembre
+9 août
+8 juin
+6 mars
+1er mars
+4 juin
+6 septembre
+4 juin
 2 mars
 20 juillet
 8 novembre
@@ -1234,6 +1279,18 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
+1992
+1993
+2003
+2003
+2005
+2005
+2003
+2003
+1992
+1998
+1999
+1998
 2006
 1994
 2001
