@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2004-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20041216/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20041216-de-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19752
 Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 10. Mai 2005)
+(Stand am 18. März 2008)
 
 Gründung
 Art. 1
@@ -247,7 +247,8 @@ Genehmigung oder Ermächtigung zur Genehmigung des Abschlusses von
 Übereinkünften mit Regierungen und internationalen Organisationen;
 
 m) Genehmigung oder Ermächtigung zur Genehmigung des Abschlusses von
-Übereinkünften mit privaten Organisationen oder sonstigen privaten Rechtsträgern;
+Übereinkünften mit privaten Organisationen oder sonstigen privaten
+Rechtsträgern;
 n)
 
 Vorbereitung und Empfehlung von internationalen Übereinkünften über alle
@@ -335,7 +336,8 @@ Tätigkeit als notwendig erscheinen;
 
 g)
 
-Durchführung aller anderen Aufgaben, die ihm von der Versammlung übertragen werden.
+Durchführung aller anderen Aufgaben, die ihm von der Versammlung
+übertragen werden.
 
 Art. 20
 Zwischen den Tagungen der Versammlung und soweit Bestimmungen dieser Statuten nicht entgegenstehen, fasst der Rat die im Rahmen der Aufgaben und der finanziellen Mittel der Organisation notwendigen verwaltungsmässigen und fachlichen
@@ -414,16 +416,15 @@ der Versammlung über alle Angelegenheiten mit einfacher Mehrheit der anwesenden
 Mehrheit der anwesenden und abstimmenden Vollmitglieder für besonders wichtig
 hält, bedürfen der Zweidrittelmehrheit der anwesenden und abstimmenden Vollmitglieder.
 Art. 30
-Die Beschlüsse des Rates werden mit einfacher Mehrheit der anwesenden und
-abstimmenden Mitglieder gefasst; jedoch bedürfen Beschlüsse über Empfehlungen,
-die den Haushalt oder finanzielle Angelegenheiten betreffen, der Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder.
+Die Beschlüsse des Rates werden mit einfacher Mehrheit der anwesenden und abstimmenden Mitglieder gefasst; jedoch bedürfen Beschlüsse über Empfehlungen, die
+den Haushalt oder finanzielle Angelegenheiten betreffen, der Zweidrittelmehrheit
+der anwesenden und abstimmenden Mitglieder.
 
 Rechtspersönlichkeit, Vorrechte und Immunitäten
 Art. 31
 Die Organisation besitzt Rechtspersönlichkeit.
 Art. 32
-Die Organisation geniesst in den Hoheitsgebieten ihrer Mitgliedstaaten die Vorrechte und Immunitäten, derer sie zur Ausübung ihrer Tätigkeit bedarf. Diese Vorrechte
-und Immunitäten werden durch mit der Organisation zu schliessenden Übereinkünfte näher bestimmt.
+Die Organisation geniesst in den Hoheitsgebieten ihrer Mitgliedstaaten die Vorrechte und Immunitäten, derer sie zur Ausübung ihrer Tätigkeit bedarf. Diese Vorrechte und Immunitäten werden durch mit der Organisation zu schliessenden Übereinkünfte näher bestimmt.
 
 Änderungen
 Art. 33
@@ -617,14 +618,14 @@ Robert C. Lonati
 
 Weltorganisation für Tourismus – Statuten
 
-Geltungsbereich am 16. Dezember 2004
+Geltungsbereich am 18. März 20083
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -637,8 +638,11 @@ Argentinien
 Armenien
 Aserbaidschan
 Äthiopien
+Australien
+Bahamas
 Bahrain
 Bangladesch
+Belarus
 Belgien
 Region Flanderna
 Benin
@@ -647,6 +651,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -661,13 +666,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Fidschi
-Frankreich
-Gabun
-Gambia
-Georgien
-Ghana
 
 8. Mai
 1973
@@ -689,9 +687,14 @@ Ghana
 29. September 2001
 22. Mai
 1975
+23. September 2004
+24. Mai
+2005
 29. September 2001
 19. Februar
 1975
+9. Juni
+2005
 
 2. Januar
 1975
@@ -714,9 +717,14 @@ Ghana
 29. September 2001
 22. Mai
 1975
+23. September 2004
+24. Mai
+2005
 29. September 2001
 19. Februar
 1975
+14. Juni
+2005
 
 24. Oktober
 1997
@@ -731,6 +739,7 @@ Ghana
 1995
 11. Juni
 1974
+29. November 2007
 21. Januar
 1976
 16. Mai
@@ -755,17 +764,6 @@ Ghana
 11. Februar
 1975
 10. Dezember 1992
-14. März
-1995
-30. April
-1997
-31. Dezember 1975
-6. April
-1971
-6. Mai
-1975
-2. September 1993
-28. November 1972
 
 24. Oktober
 1997
@@ -781,6 +779,7 @@ Ghana
 1995
 2. Januar
 1975
+29. November 2007
 21. Januar
 1976
 16. Mai
@@ -807,19 +806,12 @@ Ghana
 1975
 8. Oktober
 1993
-21. Oktober
-1995
-24. Oktober
-1997
-31. Dezember 1975
-2. Januar
-1975
-6. Mai
-1975
-8. Oktober
-1993
-2. Januar
-1975
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 15
 
 0.935.21
@@ -832,8 +824,15 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Eritrea
+Fidschi
+Frankreich
+Gabun
+Gambia
+Georgien
+Ghana
 Griechenland
 Guatemala
 Guinea
@@ -871,14 +870,18 @@ Laos
 Lesotho
 Lettland
 Libanon
-Libyen
-Litauen
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
 
+14. März
+1995
+30. April
+1997
+31. Dezember 1975
+6. April
+1971
+6. Mai
+1975
+2. September 1993
+28. November 1972
 8. November 1972
 8. September 1993
 17. Juli
@@ -940,19 +943,20 @@ Mali
 2005
 18. Juni
 1974
-21. April
-1977
-26. September 2003
-22. Mai
-1975
-6. August
-1974
-19. September 1991
-10. Juni
-1980
-17. Juni
-1974
 
+21. Oktober
+1995
+24. Oktober
+1997
+31. Dezember 1975
+2. Januar
+1975
+6. Mai
+1975
+8. Oktober
+1993
+2. Januar
+1975
 2. Januar
 1975
 8. Oktober
@@ -1022,18 +1026,6 @@ Mali
 2005
 2. Januar
 1975
-21. April
-1977
-19. Oktober
-2003
-22. Mai
-1975
-2. Januar
-1975
-19. September 1991
-17. September 1981
-2. Januar
-1975
 
 16
 
@@ -1047,8 +1039,15 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Libyen
+Litauen
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
 Malta
 Marokko
 Mauretanien
@@ -1058,6 +1057,7 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -1067,9 +1067,11 @@ Arubaa
 Niederländische Antillena
 Niger
 Nigeria
+Oman
 Österreich
 Pakistan
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -1083,17 +1085,19 @@ Sambia
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
 
+21. April
+1977
+26. September 2003
+22. Mai
+1975
+6. August
+1974
+19. September 1991
+10. Juni
+1980
+17. Juni
+1974
 2. August
 1978
 7. Juli
@@ -1110,6 +1114,7 @@ Sri Lanka
 2000
 27. März
 1990
+29. November 2007
 21. Oktober
 1995
 24. September 1997
@@ -1126,11 +1131,14 @@ Sri Lanka
 13. Juli
 1978
 22. September 1971
+20. Januar
+2004
 22. Dezember 1975
 2. April
 1971
 17. Oktober
 1996
+2. Dezember 2005
 26. Juni
 1992
 30. Mai
@@ -1152,24 +1160,19 @@ Sri Lanka
 9. Dezember 1983
 17. Juni
 2002
-12. Januar
-1976
-5. April
-1972
-29. September 2001
-4. Oktober
-1991
-6. Mai
-1974
-30. Juni
-1981
-22. Januar
-1993 N
-28. September 1993
-4. Juli
-1974
-5. Dezember 1972
 
+21. April
+1977
+6. Oktober
+2003
+22. Mai
+1975
+2. Januar
+1975
+19. September 1991
+17. September 1981
+2. Januar
+1975
 2. August
 1978
 2. Januar
@@ -1188,6 +1191,7 @@ Sri Lanka
 2001
 27. März
 1990
+29. November 2007
 21. Oktober
 1995
 24. Oktober
@@ -1204,11 +1208,14 @@ Sri Lanka
 20. September 1979
 2. Januar
 1975
+1. Juli
+2004
 22. Dezember 1975
 2. Januar
 1975
 17. Oktober
 1996
+2. Dezember 2005
 26. Juni
 1992
 2. Januar
@@ -1232,24 +1239,6 @@ Sri Lanka
 26. September 1985
 17. Juni
 2002
-12. Januar
-1976
-2. Januar
-1975
-29. September 2001
-4. Oktober
-1991
-2. Januar
-1975
-17. September 1981
-1. Januar
-1993
-8. Oktober
-1993
-2. Januar
-1975
-2. Januar
-1975
 17
 
 0.935.21
@@ -1262,12 +1251,26 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
+Inkrafttreten
+
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
 Südafrika
 Sudan
 Swasiland
 Syrien
+Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tschad
 Tschechische Republik
@@ -1282,27 +1285,40 @@ Usbekistan
 Venezuela
 Vereinigte Staaten
 Puerto Ricoa
+Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+12. Januar
+1976
+5. April
+1972
+29. September 2001
+4. Oktober
+1991
+6. Mai
+1974
+30. Juni
+1981
+22. Januar
+1993 N
+28. September 1993
+4. Juli
+1974
+5. Dezember 1972
 12. April
-18. April
-
-a
-b
-
-In-Kraft-Treten
-
 1994
+18. April
 1975
-
 11. August
 1971
+29. November 2007
 2. Februar
 1972
 22. Mai
 1996
+2. Dezember 2005
 16. April
 1975
 10. September 1985
@@ -1322,6 +1338,24 @@ In-Kraft-Treten
 20. Juni
 1974
 
+12. Januar
+1976
+2. Januar
+1975
+29. September 2001
+4. Oktober
+1991
+2. Januar
+1975
+17. September 1981
+1. Januar
+1993
+8. Oktober
+1993
+2. Januar
+1975
+2. Januar
+1975
 12. April
 1994
 18. April
@@ -1330,10 +1364,12 @@ In-Kraft-Treten
 1999
 2. Januar
 1975
+29. November 2007
 2. Januar
 1975
 1. Juni
 1996
+2. Dezember 2005
 16. April
 1975
 26. September 1985
@@ -1359,6 +1395,7 @@ In-Kraft-Treten
 
 20. Mai
 2002
+25. November 2005
 26. März
 1981
 29. September 1995
@@ -1366,16 +1403,21 @@ In-Kraft-Treten
 
 20. Mai
 2002
+25. November 2005
 17. September 1981
 21. Oktober
 1995
 12. Januar
 1975
 
+a
+b
+c
+
+18
+
 Assoziiertes Mitglied nach Art. 6 Abs. 2
 Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China.
-c Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
+Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China.
-
-18
