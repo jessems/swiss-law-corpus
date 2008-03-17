@@ -3,3412 +3,797 @@ jurisdiction: "VD"
 number: "340.11.2"
 title: "RÈGLEMENT de la prison du Bois-Mermet à Lausanne"
 lang: "fr"
-version: "1988-03-11"
-source: "https://www.lexfind.ch/tolv/106311/fr"
+version: "2008-03-18"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.11.2?id=99c38932-871f-4e4e-a2cf-126f3a39e64b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20230"
-format: "pdf"
+format: "portal-html"
 ---
 
-* )  666007  )  -(  604       " -(#
+RÈGLEMENT
 
- 
-      ! 
-" #
-   
+de la prison du Bois-Mermet à Lausanne
 
- 
+(R-BM)
 
-   
+du 9 septembre 1977
 
-    
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-      
- 
+vu la loi du 18 septembre 1973 sur l'exécution des condamnations pénales et de la détention préventive{A}
 
-
+vu le préavis du Département de la justice, de la police et des affaires militaires{B}
 
-               
+arrête
 
-                 
+# Chapitre I Dispositions générales
 
-  
+###### Art. 1 Administration
 
- 
+<sup>1</sup> La prison du Bois-Mermet à Lausanne (ci-après, l'établissement) est placée sous l'autorité du Département de la justice, de la police et des affaires militaires[^1] (ci-après, le département).
 
-!
+###### Art. 2
 
-
+<sup>1</sup> Le département prescrit les mesures relatives à l'organisation intérieure et à l'administration de l'établissement; il en contrôle l'application.
 
-$%  &
-*  
+###### Art. 3
 
-'  ())
-*  
+<sup>1</sup> Il fixe le tarif de la détention.
 
-
+###### Art. 4
 
-"   !#$  % " &# '     ( 
+<sup>1</sup> Les relations entre le département et l'établissement sont assurées par le chef du service pénitentiaire.
 
-          &# '      ()
+###### Art. 5 …[^2]
 
-               
+###### Art. 6 …[^3]
 
-*  
-
+###### Art. 7 …[^4]
 
-"    
-  
- ,   )
+###### Art. 8 Affectation
 
-    %  *       %          +  
+<sup>1</sup> L'établissement reçoit:
 
-* 
-
+- des personnes appréhendées par la police judiciaire;
+- des personnes en détention préventive;
+- des hommes condamnés à une peine d'arrêts ou d'emprisonnement n'excédant pas 15 jours;
+- des femmes condamnées à une peine d'arrêts ou d'emprisonnement n'excédant pas 3 mois;
+- des personnes détenues en transfert dans le canton;
+- des personnes déplacées provisoirement d'un autre établissement.
 
--         )
+###### Art. 9 …[^5]
 
-* 
-
+###### Art. 10 …[^6]
 
-"                    .       )
+###### Art. 11 …[^7]
 
-*  +
-
+###### Art. 12 …[^8]
 
-,-.
+###### Art. 13 …[^9]
 
-"                 
+# Chapitre II Du personnel
 
-     )
+## Section I Généralités
 
-*  /
-
+###### Art. 14 Organisation
 
-" 
+<sup>1</sup> Le personnel de l'établissement comprend:
 
-*  0
-
+- le personnel de direction;
+- le personnel d'administration;
+- le personnel spécialisé: médecins, aumôniers, éducateurs, assistant social;
+- les agents pénitentiaires (ci-après, agents).
 
-    /.   0    1 2  )
+###### Art. 15
 
-1   2) 3
+<sup>1</sup> Les agents sont:
 
-"      0    3          )
+- le surveillant-chef;
+- le surveillant sous-chef;
+- les surveillants et surveillantes.
 
-*  4
-
+###### Art. 16
 
-          
+<sup>1</sup> Le département peut, à titre temporaire, confier à des gendarmes des fonctions d'agents.
 
-*55.  
+###### Art. 17 Statut
 
-"    4 5
-6     .     +
-6         +
-6  .
-   %    0   
-    7  +
-6  
-   %    0   
-     +
-6            +
-6                )
+<sup>1</sup> Le personnel est soumis à la loi sur le statut général des fonctions publiques cantonales (ci-après, le statut)[^10] , à ses dispositions d'application et au présent règlement.
 
-
+<sup>2</sup> Il est placé sous l'autorité du département.
 
- 9   
+###### Art. 18
 
-*  6
+<sup>1</sup> Les conditions de nomination, l'effectif et les fonction du personnel sont déterminés par le Conseil d'Etat.
 
-(      ) .)  
+###### Art. 19 Mission
 
-
+<sup>1</sup> Le présent règlement définit les missions des titulaires de chaque fonction.
 
-"        &# '  (    *  &# '  *( 3  0 5
-)  *     30   3   8       +
+###### Art. 20
 
-9)      ' 3  4      & )  ) 9 1::( +
-)          ' 3      & ) ;; 1::(+
-;)  *                & ) 9 ) 9       
- (!+
-7)  *         *  *      )
-*  
-
+<sup>1</sup> Les modalités d'exécution des tâches et des obligations du personnel font l'objet de cahiers des charges.
 
-" 3       
-     )
+<sup>2</sup> Les cahiers des charges sont établis, pour le directeur par le département, pour les autres fonctionnaires par le directeur avec l'approbation du département.
 
-*     %  
+###### Art. 21 Secret
 
-        
+<sup>1</sup> Les membres du personnel doivent garder le secret, sauf envers leurs supérieurs hiérarchiques, sur tout ce qui concerne les détenus et la sécurité de l'établissement.
 
- 
+###### Art. 22 Formation professionnelle
 
-*  
-
+<sup>1</sup> Le département pourvoit à la formation professionnelle du personnel.
 
-"     &# '   (        )
+###### Art. 23 Uniforme
 
-*  
+<sup>1</sup> Les agents reçoivent un uniforme dont le port durant le service est obligatoire.
 
-5 
+<sup>2</sup> Celui-ci est remis à titre de prêt et périodiquement renouvelé. Il doit être maintenu en bon état.
 
-
+<sup>3</sup> En cas de démission ou de renvoi d'un agent, celui-ci doit restituer le dernier uniforme reçu.
 
-" 3     *    0 
-           )
-9
+###### Art. 24 Logement et nourriture
 
-6
-6
+<sup>1</sup> Les membres du personnel habitent hors de l'établissement.
 
- %          *      
+<sup>2</sup> Toutefois pour assurer certains services, notamment la nuit et les jours fériés, ils logent à l'établissement et y prennent leurs repas, si les circonstances l'exigent.
 
-"              5
-   5       +
-   5   *)
+## Section II Le directeur
 
-*  
-
+###### Art. 25 Statut
 
-" 3
+<sup>1</sup> Le directeur répond de la direction générale de l'établissement envers le département.
 
-   % 0          
+###### Art. 26
 
-$%  &&
+<sup>1</sup> Il exerce sur le personnel et sur les détenus l'autorité que lui confèrent les dispositions légales et les décisions du département.
 
-' 
+###### Art. 27
 
- 
+<sup>1</sup> Il est compétent pour donner tous ordres généraux ou particuliers en application du présent règlement.
 
-   
+###### Art. 28 Mission
 
-*  
-
+<sup>1</sup> Le directeur a pour mission de:
 
-6
-6
-6
-6
+- organiser et contrôler la gestion de l'établissement;
+- diriger le personnel;
+- faire appliquer les dispositions réglementaires relatives à la garde des détenus et au régime de leur incarcération.
 
-      << 1::  
+###### Art. 29 Gestion, Finances
 
- )
+<sup>1</sup> Le directeur organise et contrôle, selon les instructions du département, la comptabilité générale de l'établissement et les comptes individuels des détenus.
 
-8( 
+###### Art. 30
 
-"        
-5
-      +
-      +
-    5   ,       +
- *      &# ' * ()
+<sup>1</sup> Il décide dans le cadre du budget, conformément aux directives du département, des dépenses nécessaires à l'exploitation de l'établissement.
 
-*  +
-
+<sup>2</sup> Tout paiement est soumis à son visa préalable.
 
-" *   5
-6    #. +
-6    #. +
-6        )
-*  /
-
+###### Art. 31
 
-"    
+<sup>1</sup> Il soumet au département toute proposition de dépenses non prévues au budget.
 
-*  0
+###### Art. 32
 
-  %   
+<sup>1</sup> Il établit le projet de budget annuel et le présente avec son préavis au département.
 
-     %  *
+###### Art. 33 Administration
 
-    * )
+<sup>1</sup> Le directeur surveille l'état d'entretien de l'établissement et la gestion de la cuisine.
 
-,
+###### Art. 34
 
-
+<sup>1</sup> Il propose au département l'engagement des nouveaux collaborateurs.
 
-"      %        *      3   &# '     (  % 
-         '*  )
-9
+<sup>2</sup> Il veille aux bonnes conditions de travail du personnel.
 
-- 
+<sup>3</sup> Il pourvoit à la fourniture, à l'entretien et au contrôle de l'équipement des agents.
 
-           )
+###### Art. 35
 
-*  4
-
+<sup>1</sup> Il organise et contrôle le travail des détenus.
 
-"                   
+###### Art. 36
 
-   1 2  )
+<sup>1</sup> Il assure les relations administratives avec le département auquel il rend compte chaque année de sa gestion.
 
-
+<sup>2</sup> Il établit les contacts nécessaires avec les autorités et les personnes concernées par la gestion de l'établissement et le régime appliqué aux détenus.
 
-< 3  2=).   
+###### Art. 37 Personnel, Service
 
-*  6
-
+<sup>1</sup> le directeur organise, coordonne et surveille l'activité des divers services.
 
-"
+###### Art. 38
 
-
+<sup>1</sup> Avec l'approbation du département il fixe:
 
- '*    
+- l'horaire journalier de travail;
+- les congés et les vacances.
 
-      .3  )
+###### Art. 39
 
-*  
-
+<sup>1</sup> Il est compétent pour ordonner des travaux occasionnels ou complémentaires.
 
-"
+###### Art. 40 Comportement
 
-     /.    *         .   . *)
+<sup>1</sup> Le directeur exige du personnel qu'il se conforme aux prescriptions du règlement, aux décisions du département et à ses propres instructions.
 
-9
+###### Art. 41
 
-" .   . *         
-          )
-*  
+<sup>1</sup> Il s'entretient aussi souvent que possible avec chacun des membres du personnel.
 
-                  
+###### Art. 42
 
-,.
+<sup>1</sup> Il organise périodiquement des rapports de service.
 
-
+###### Art. 43
 
-" 
-     *               .  .3    3   
-            )
-*  
-
+<sup>1</sup> Il fait établir un dossier personnel pour chacun de ses collaborateurs.
 
-:  5
+###### Art. 44 Formation professionnelle
 
-"    
+<sup>1</sup> Le directeur collabore avec le département:
 
-*  
+- à l'information en matière pénitentiaire du personnel spécialisé et du personnel d'administration;
+- à la formation professionnelle des agents.
 
-  %  
+###### Art. 45 Sanction
 
- 
+<sup>1</sup> Si un membre du personnel enfreint ses devoirs généraux ou particuliers, le directeur fait rapport au département avec son préavis.
 
-    )
+###### Art. 46 Détenus, Mesures de sûreté
 
-;5
+<sup>1</sup> Le directeur ordonne les mesures de sûreté nécessaires à la garde des détenus.
 
-
+###### Art. 47
 
-" *  4   
+<sup>1</sup> En cas d'évasion, il prévient immédiatement la police cantonale, et le juge s'il s'agit d'un prévenu.
 
-9
+<sup>2</sup> Il informe le département des circonstances de l'évasion; il lui propose toutes mesures et sanctions opportunes.
 
-1#    %   
+###### Art. 48 Discipline
 
-
+<sup>1</sup> Le directeur prend les dispositions nécessaires au maintien de la discipline parmi les détenus.
 
-2         *  #         
+<sup>2</sup> Au besoin, il peut requérir l'intervention de la police cantonale.
 
-*  
-
+###### Art. 49
 
-"
+<sup>1</sup> Il informe le département des incidents graves et lui propose toutes mesures et sanctions opportunes.
 
-           *  )
-0 
+###### Art. 50
 
- 3  ) -  0 
+<sup>1</sup> En cas de plainte d'un détenu, il agit conformément aux articles 245 à 249.
 
- 4)
+###### Art. 51 Régime
 
-(   
-
+<sup>1</sup> Le directeur prescrit les mesures nécessaires pour que les conditions de la détention soient conformes aux dispositions du règlement.
 
-    .   .       )
+###### Art. 52
 
-9
+<sup>1</sup> Il s'entretient individuellement avec les détenus chaque fois que les circonstances l'exigent.
 
-=           
-         * )
+###### Art. 53
 
-
+<sup>1</sup> Il fait établir pour chaque détenu un dossier personnel.
 
- 
+###### Art. 54 Décès
 
-*  +
-
+<sup>1</sup> En cas de décès d'un détenu, le directeur avise le médecin, le juge informateur de l'arrondissement de Lausanne, le département et la famille.
 
-      )
+<sup>2</sup> S'il s'agit d'un prévenu, il informe aussi le juge chargé de l'enquête.
 
-          * %      >
+###### Art. 55 Remplaçant
 
-
+<sup>1</sup> Le directeur est remplacé pendant ses absences par le surveillant-chef.
 
-
+<sup>2</sup> Il ne peut s'absenter plus de deux jours sans l'autorisation du département.
 
-,
+## Section III Le secrétaire
 
-"           *              )
+###### Art. 56 Statut
 
-*  /
-
+<sup>1</sup> Le secrétaire est directement subordonné au directeur.
 
--                3   '      *    
-    )
-*  0
-
+###### Art. 57 Mission générale
 
--  
+<sup>1</sup> Il exécute les tâches administratives qui lui sont confiées par le directeur.
 
-*  4
+###### Art. 58 Fonctions, Comptabilité
 
- 
+<sup>1</sup> Il est chargé notamment de:
 
-      *       
+- la tenue de la comptabilité de l'établissement, de la caisse et de l'inventaire;
+- l'établissement des notes de détention;
+- la préparation du projet du budget.
 
-  
+###### Art. 59 Administration
 
- '*  )
+<sup>1</sup> Il est responsable notamment de:
 
-
+- l'établissement et la tenue à jour des dossiers;
+- la conservation des pièces relatives à l'écrou;
+- l'établissement et l'envoi au département des documents qui le concernent.
 
-
+###### Art. 60 Remplaçant
 
-"       5
-6  *   ,  *       +
-6  *   +
-6    3     *      %  *       *       )
-*  6
+<sup>1</sup> Son remplaçant est désigné par le directeur.
 
- 7 :.
+## Section IV Les médecins
 
-
+###### Art. 61 Statut
 
-"     *   ,             
-
-    )
+<sup>1</sup> Les médecins attitrés de l'établissement sont désignés par le Conseil d'Etat.
 
-   *        
+###### Art. 62
 
-*  
-
+<sup>1</sup> Sous réserve de leur activité médicale, ils sont directement subordonnés au directeur et soumis au règlement de l'établissement.
 
--       *   
-     )
-9
+###### Art. 63
 
-=
+<sup>1</sup> Ils tiennent compte des tâches dévolues aux autres membres du personnel et aux agents.
 
-     %  
+###### Art. 64 Mission générale
 
-                 %    
+<sup>1</sup> Les médecins assurent aux détenus les soins médicaux nécessaires.
 
- )
+###### Art. 65 Fonction Médecin (médecine générale)
 
-
+<sup>1</sup> Le médecin procède aux examens prévus aux articles 201 et 202.
 
- 9   
+<sup>2</sup> Il donne et prescrit les soins et les médicaments nécessaires.
 
-*  
-
+<sup>3</sup> Il contrôle l'état de santé des détenus punis d'arrêts disciplinaires.
 
--         
+<sup>4</sup> En cas de décès survenu dans l'établissement, il fait les constatations et déclarations prescrites.
 
-      
+<sup>5</sup> Il organise et contrôle la pharmacie, ainsi que la distribution des médicaments.
 
-  * )
+###### Art. 66
 
-*  
-
+<sup>1</sup> Il propose ou, en cas d'urgence, ordonne le transfert en hôpital des détenus qui ne peuvent être examinés ou soignés dans l'établissement.
 
--    
+###### Art. 67
 
-  *   
+<sup>1</sup> Il s'assure que les installations et les instructions données répondent aux exigences de l'hygiène.
 
-* 
+<sup>2</sup> Il contrôle périodiquement la nourriture des détenus.
 
-*  
+###### Art. 68 Psychiatre
 
-
+<sup>1</sup> Le psychiatre donne les consultations prévues à l'article 203.
 
-   
+<sup>2</sup> Il prescrit les médicaments nécessaires et conseille les mesures qu'exige l'état du malade.
 
-      )
+###### Art. 69
 
-"                  *    )
+<sup>1</sup> Il propose ou, en cas d'urgence, ordonne le transfert à l'hôpital psychiatrique des détenus qui ne peuvent être examinés ou soignés à l'établissement.
 
-* 
-
+###### Art. 70 Dentiste
 
--
+<sup>1</sup> Le dentiste donne les soins dentaires qu'il juge indispensables et urgents.
 
-9
+###### Art. 71 Relations avec le directeur et avec le personnel
 
--          )
+<sup>1</sup> Les médecins sont les conseillers du directeur dans les domaines qui leur sont propres.
 
-
+<sup>2</sup> Ils le renseignent sur l'état de santé des détenus, lui signalent les cas de simulation de maladie ou d'accidents suspects et lui font toute proposition opportune.
 
--   %      %       ,  3    * )
+###### Art. 72
 
-       **        )
+<sup>1</sup> Ils collaborent entre eux, avec les autres membres du personnel spécialisé et avec les agents.
 
-*  +
-
+###### Art. 73 Relations avec l'extérieur
 
--  *   ,     )
+<sup>1</sup> Les médecins établissent les relations nécessaires notamment avec:
 
-*  /
-
+- les médecins d'autres prisons;
+- les médecins spécialistes dont l'intervention paraît nécessaire;
+- les médecins consultés, notamment le médecin personnel du détenu;
+- les médecins des hôpitaux ou des polycliniques où les détenus sont envoyés pour un examen ou un traitement.
 
--                3   
+###### Art. 74 Remplaçants
 
-9
+<sup>1</sup> Les remplaçants des médecins sont désignés par le département.
 
--                        *        
-*   3   )
+## Section V Les aumôniers
 
-*  0
-
+###### Art. 75 Statut
 
- .3    * )
+<sup>1</sup> Les aumôniers attitrés de l'établissement (un catholique et un protestant) sont désignés par le Conseil d'Etat après consultation des autorités ecclésiastiques.
 
-97 ,-.
+###### Art. 76
 
-     *             )
+<sup>1</sup> Sous réserve de l'autonomie nécessaire à l'exercice de leur ministère, ils sont directement subordonnés au directeur et soumis au règlement de l'établissement.
 
-*  4
-
+###### Art. 77
 
-           5
-6 .      +
-6  *   )
-*  6
-
+<sup>1</sup> Ils tiennent compte des tâches dévolues aux autres membres du personnel spécialisé et aux agents.
 
--  
+###### Art. 78 Mission générale
 
- 
+<sup>1</sup> Les aumôniers s'occupent des besoins spirituels des détenus.
 
-*  
+###### Art. 79
 
-$ 
+<sup>1</sup> Les aumôniers font aux détenus des visites individuelles, organisent les offices et les réunions prévues à l'article 200 et s'assurent de la transmission radiophonique régulière des services religieux.
 
-
+###### Art. 80
 
-       
+<sup>1</sup> En règle générale, leurs activités ont lieu hors de la présence d'un agent.
 
-"    *    3   
-    )
+###### Art. 81 Relations avec le directeur et avec le personnel
 
- 
+<sup>1</sup> Les aumôniers sont les conseillers du directeur dans le domaine qui leur est propre.
 
-   )
+<sup>2</sup> Ils le renseignent sur la situation des détenus et lui proposent toute mesure utile.
 
-    ?*           % 
+###### Art. 82
 
-*  
-
+<sup>1</sup> Ils collaborent entre eux, avec les autres membres du personnel spécialisé et avec les agents.
 
--      3    . 
+###### Art. 83 Relations avec l'extérieur
 
-
+<sup>1</sup> Les aumôniers établissent les relations nécessaires notamment avec:
 
-   )
+- les aumôniers d'autres prisons;
+- les ecclésiastiques de l'extérieur autorisés à visiter les détenus;
+- les ecclésiastiques desservant les paroisses de domicile des détenus;
+- les familles des détenus.
 
-*  
-
+###### Art. 84
 
--  *  3   
+<sup>1</sup> Ils peuvent renseigner les autorités ecclésiastiques dont ils dépendent sur leur activité.
 
-    )
+###### Art. 85 Autres confessions
 
-* 
-
+<sup>1</sup> Les ministres d'un autre culte peuvent être autorisés à visiter les détenus de leur religion conformément aux articles 220 et 221.
 
--      
+###### Art. 86 Remplaçants
 
-* 
-
+<sup>1</sup> Les remplaçants des aumôniers sont désignés par le département.
 
-   .       )
+## Section VI L'éducateur
 
-:  5
+###### Art. 87 Statut
 
-"             5
-6 %       '                  +
-6 %        * )
+<sup>1</sup> L'éducateur doit, en règle générale, être porteur du brevet pour l'enseignement dans les classes primaires.
 
-
+###### Art. 88
 
-< 3  2=).   
+<sup>1</sup> Il est directement subordonné au directeur.
 
-*  +
+###### Art. 89
 
-,. 
+<sup>1</sup> Il tient compte des tâches dévolues aux autres membres du personnel spécialisé et aux agents.
 
-
+###### Art. 90 Mission générale
 
-@  
-)
+<sup>1</sup> L'éducateur contribue à la formation et au développement intellectuels et physiques des détenus.
 
-         *           
+###### Art. 91 Fonctions
 
-*  /
+<sup>1</sup> L'éducateur est notamment chargé de:
 
-') 7
+- pourvoir l'enseignement des détenus;
+- conseiller les détenus dans le choix des cours par correspondance;
+- proposer et surveiller l'achat et la remise des livres, revues et journaux de la bibliothèque;
+- contrôler les journaux et revues envoyés de l'extérieur;
+- choisir les programmes de la radio;
+- organiser et diriger les exercices sportifs.
 
-
+###### Art. 92
 
-"      
+<sup>1</sup> Il s'entretient individuellement avec les détenus aussi souvent que leur situation l'exige.
 
-       
+<sup>2</sup> En règle générale, ces entretiens ont lieu hors de la présence d'un agent.
 
-  > )
-   A     %  *    )
+###### Art. 93 Relations avec le directeur et avec le personnel
 
-*  0
-
+<sup>1</sup> L'éducateur est le conseiller du directeur dans le domaine qui lui est propre.
 
-2   
+<sup>2</sup> Il le renseigne sur tout fait important et lui propose toute mesure utile.
 
-9
+###### Art. 94
 
--  
+<sup>1</sup> Il collabore avec les autres membres du personnel spécialisé et avec les agents.
 
- 
+###### Art. 95 Relations avec l'extérieur
 
-         *  * 
+<sup>1</sup> L'éducateur établit les relations nécessaires notamment avec:
 
-           +  
+- les éducateurs d'autres prisons;
+- les milieux enseignants.
 
-*  4
+###### Art. 96 Remplaçant
 
-   
+<sup>1</sup> Le remplaçant de l'éducateur est désigné par le directeur.
 
-)
+## Section VII L'assistant social
 
-     
+###### Art. 97 Statut
 
- )
+<sup>1</sup> L'assistant social attitré de l'établissement fait partie du personnel de la Société vaudoise de patronage (ci-après, le patronage) .
 
-'.
+<sup>2</sup> Il est désigné par son directeur et doit être agréé par le département.
 
-
+###### Art. 98
 
-"   
+<sup>1</sup> Sous réserve des dérogations ci-après, il est subordonné au directeur du patronage.
 
-9
+###### Art. 99
 
-    3          )
+<sup>1</sup> Il est soumis aux dispositions du règlement, aux décisions du département et aux instructions du directeur de l'établissement.
 
-       
+###### Art. 100
 
-      
+<sup>1</sup> Il tient compte des tâches dévolues aux autres membres du personnel spécialisé et aux agents.
 
-   )
+###### Art. 101 Mission générale et fonctions
 
-*  6
-
+<sup>1</sup> L'assistant social contribue à résoudre les problèmes matériels et moraux des détenus et de leur famille pendant la détention et en vue de la libération.
 
--  
+###### Art. 102
 
-         *   
+<sup>1</sup> En règle générale, les entretiens de l'assistant social avec les détenus ont lieu hors de la présence d'un agent.
 
-   
+###### Art. 103 Relations avec le directeur et avec le personnel
 
-     
+<sup>1</sup> L'assistant social est le conseiller du directeur dans le domaine qui lui est propre.
 
- )
+<sup>2</sup> Il le renseigne sur tout fait important et lui propose toute mesure utile.
 
-*  +
-
+###### Art. 104
 
-2         *  
+<sup>1</sup> Il collabore avec les autres membres du personnel spécialisé et avec les agents.
 
-*  +
-
+###### Art. 105 Relations avec l'extérieur
 
-     9;7 % 9;)
+<sup>1</sup> L'assistant social établit les relations nécessaires notamment avec:
 
-)(
+- les assistants sociaux d'autres prisons;
+- les autorités et les magistrats compétents;
+- les institutions à caractère social;
+- les familles des détenus.
 
-"   
-'*  )
+###### Art. 106 Remplaçant
 
-  
+<sup>1</sup> Le remplaçant de l'assistant social est désigné par le directeur du patronage; il doit être agréé par le département.
 
-     3           
+## Section VIII Le surveillant-chef
 
-     
+###### Art. 107 Statut
 
-*  +
-
+<sup>1</sup> Le surveillant-chef doit avoir subi avec succès les examens professionnels agréés ou organisés par le département.
 
--          .3  3     * )
+###### Art. 108
 
-*  +
-
+<sup>1</sup> Il est directement subordonné au directeur.
 
--    
+###### Art. 109
 
- .3    
+<sup>1</sup> Il tient compte des tâches dévolues au personnel spécialisé.
 
-*  +
+###### Art. 110
 
-').?
+<sup>1</sup> Il a autorité d'une part sur les autres agents et d'autre part sur les détenus.
 
- )
+###### Art. 111 Mission générale et fonctions
 
-
+<sup>1</sup> Le surveillant-chef a pour mission de:
 
-2   '         
-       )
-9
+- organiser et contrôler le service de l'établissement;
+- diriger l'activité des surveillants;
+- veiller à l'application des dispositions réglementaires relatives à la garde des détenus et au régime de leur incarcération.
 
-@ * 
+###### Art. 112 Service de l'établissement, Installations
 
-*  ++
+<sup>1</sup> Le surveillant-chef s'assure régulièrement du bon entretien du bâtiment.
 
-   
+<sup>2</sup> Il vérifie le fonctionnement des installations sanitaires et électriques, des appareils de défense contre l'incendie et des moyens de sécurité.
 
-  *  
+<sup>3</sup> Il contrôle les machines, le matériel et le mobilier.
 
-   * . *  30 )
+###### Art. 113 Trousseau
 
-@
+<sup>1</sup> Il pourvoit à l'entretien et à la distribution de la literie, de la lingerie et de l'habillement des détenus.
 
-
+###### Art. 114 Hygiène
 
-"     
+<sup>1</sup> Il donne les instructions nécessaires pour assurer l'hygiène personnelle des détenus, l'entretien de leurs vêtements et la propreté de leur cellule.
 
-         #. )
+###### Art. 115 Subsistance
 
-9
+<sup>1</sup> Il procède aux achats nécessaires à la nourriture des détenus.
 
--     
+<sup>2</sup> Il établit avec le responsable de la cuisine la liste des menus.
 
-               )
+<sup>3</sup> Il organise la distribution des repas et contrôle la qualité et la quantité de la nourriture.
 
-   
+<sup>4</sup> Il surveille l'organisation et l'utilisation du magasin.
 
- 
+###### Art. 116 Surveillants, Service
 
-*  +/
-
+<sup>1</sup> Le surveillant-chef organise et contrôle le service des surveillants.
 
-"                 )
+###### Art. 117 Comportement
 
-*  +0
-
+<sup>1</sup> Il exige des surveillants la stricte observation des prescriptions du règlement, des décisions du département et des ordres du directeur.
 
-,
+###### Art. 118
 
- ())
+<sup>1</sup> Il veille à ce que les surveillants aient une tenue correcte, qu'ils assurent la garde des détenus avec vigilance, qu'ils les traitent avec fermeté et qu'ils respectent leur dignité.
 
--    /.     3          )
+###### Art. 119
 
-       " 
+<sup>1</sup> Il fait aux surveillants toute remarque opportune hors de la présence des détenus.
 
-
-*  +4
+###### Art. 120
 
- 9   
+<sup>1</sup> Il signale au directeur tout manquement grave de la part d'un surveillant.
 
-:. 7 $ 3 )
+###### Art. 121 Formation professionnelle
 
-
+<sup>1</sup> Il collabore avec le directeur à la formation des surveillants.
 
--  . *  
- 5
-6     
-                +
-6           +
-6         * )
-*  +6
+###### Art. 122 Détenus, Ecrou
 
-*  
+<sup>1</sup> Le surveillant-chef contrôle la stricte application des dispositions du règlement relatives à l'écrou.
 
-
+###### Art. 123 Mesures de sûreté
 
--      
- 5
-6        %    +
-6      '   %  +
-6                3    )
-*  /
-
+<sup>1</sup> Il est responsable des mesures de sûreté nécessaires à la garde des détenus.
 
-@
+<sup>2</sup> Il veille à ce que ces derniers ne puissent pas communiquer avec l'extérieur.
 
-@ 
+<sup>3</sup> Il organise et surveille leurs déplacements à l'intérieur de l'établissement.
 
-4  *      )
+<sup>4</sup> S'il s'agit de prévenus, il prend toutes dispositions utiles pour éviter le danger de collusion.
 
- 
+###### Art. 124 Discipline
 
-
+<sup>1</sup> Il fait régner l'ordre et la tranquillité dans l'établissement.
 
-*  /
-
+<sup>2</sup> Si un détenu contrevient à la discipline, il l'admoneste ou invite le surveillant responsable à le faire.
 
-"
+<sup>3</sup> Dans les cas d'insubordination grave, il prend les mesures nécessaires pour isoler le détenu fautif et propose au directeur l'une des sanctions prévues par le règlement.
 
- 
+###### Art. 125 Régime
 
- 
+<sup>1</sup> Il s'assure que chaque détenu est placé dans la catégorie à laquelle il appartient.
 
-,
-          *   1 2  )
+<sup>2</sup> Il contrôle la tenue à jour des divers effectifs.
 
-*  /
-
+###### Art. 126
 
-@       
-    )
+<sup>1</sup> Il veille à l'application du régime prescrit par le règlement pour les diverses catégories de détenus, notamment en ce qui concerne les visites, la correspondance, les colis et les remises d'argent.
 
-                  '*  
+###### Art. 127
 
-*  /
-
+<sup>1</sup> Il signale tout cas pouvant motiver leur intervention au directeur, aux aumôniers, aux médecins, à l'éducateur et à l'assistant social.
 
--  
+###### Art. 128 Relations avec le directeur et avec le personnel spécialisé
 
-*  /
-
+<sup>1</sup> Le surveillant-chef renseigne le directeur sur tout fait important et lui propose toute mesure utile.
 
-  /.    
+###### Art. 129
 
-
+<sup>1</sup> Il collabore avec les membres du personnel spécialisé.
 
-      * )
+###### Art. 130 Remplaçant
 
- ())
+<sup>1</sup> Le surveillant-chef est remplacé pendant ses absences par le surveillant sous-chef.
 
-"
+## Section IX Le surveillant sous-chef
 
-       
+###### Art. 131 Statut
 
-*  /+
+<sup>1</sup> Le surveillant sous-chef doit avoir subi avec succès les examens professionnels agréés ou organisés par le département.
 
-:. 
+###### Art. 132
 
-  )
+<sup>1</sup> Il est directement subordonné au surveillant-chef.
 
-). "). ())#
+###### Art. 133
 
-
+<sup>1</sup> Il tient compte des tâches dévolues au personnel spécialisé.
 
-"
+###### Art. 134
 
-
+<sup>1</sup> Il a autorité d'une part sur les autres agents et d'autre part sur les détenus.
 
-'   
+###### Art. 135 Mission générale et fonctions
 
-    9B  9B9)
+<sup>1</sup> Le surveillant sous-chef seconde le surveillant-chef.
 
-9
+###### Art. 136
 
--  
+<sup>1</sup> Il reçoit de lui les instructions nécessaires, le renseigne sur tout fait important et lui propose toute mesure utile.
 
-     
+###### Art. 137
 
-    )
+<sup>1</sup> Il collabore avec les membres du personnel spécialisé.
 
-
+###### Art. 138 Remplaçant
 
--  ,           0    )
+<sup>1</sup> Le remplaçant du surveillant sous-chef est désigné par le surveillant-chef.
 
-;
+## Section X Les surveillants et surveillantes (ci-après: surveillants)
 
-2   '                   
+###### Art. 139 Statut
 
-7
+<sup>1</sup> Les surveillants sont placés sous l'autorité du surveillant-chef et du surveillant sous-chef.
 
--  *   ,  .
+###### Art. 140
 
-  3      
+<sup>1</sup> Ils exercent sur les détenus l'autorité nécessaire à l'accomplissement de leur mission.
 
-  )
+###### Art. 141 Mission générale
 
-  )
+<sup>1</sup> Les surveillants ont pour mission d'assurer la garde des détenus et d'observer les dispositions du règlement relatives au régime qui leur est applicable.
 
-*  //
-
+###### Art. 142 Garde des détenus
 
--       *       .,      3   0     * 
-    )
-*  /0
-
+<sup>1</sup> Les surveillants appliquent les mesures de sûreté nécessaires à la garde des détenus, conformément aux instructions de la direction.
 
--   3              *  .>*')
+###### Art. 143
 
-9
+<sup>1</sup> Ils contrôlent régulièrement les détenus confiés à leur garde.
 
--  ,  3         )
+###### Art. 144
 
-*  /4
+<sup>1</sup> Ils ne peuvent quitter leur service, même momentanément, sans s'assurer qu'ils sont remplacés.
 
-9A.% 
+###### Art. 145
 
-
+<sup>1</sup> Ils ne peuvent sortir de l'établissement sans l'autorisation du surveillant-chef ou de son remplaçant.
 
-" >.      
+###### Art. 146 Régime applicable aux détenus
 
-9
+<sup>1</sup> Les surveillants traitent les détenus avec fermeté et respectent leur dignité.
 
--
+###### Art. 147
 
-  
+<sup>1</sup> Ils ne s'entretiennent avec eux d'aucune affaire pénale en cours, quelle qu'elle soit.
 
- %   9B)
+###### Art. 148
 
-       
+<sup>1</sup> Ils ne se chargent pour eux d'aucune démarche hors celles que comporte le service de l'établissement.
 
-  3*   
+###### Art. 149
 
-)
+<sup>1</sup> Ils n'acceptent aucun don ni avantage. Ils ne font pas de commerce pour ou avec les détenus.
 
-
+###### Art. 150 Remplaçants
 
-< 3  2=).   
+<sup>1</sup> Les surveillants s'assistent ou se remplacent mutuellement de façon que le service de l'établissement soit toujours assuré.
 
-*  /6
-
+###### Art. 151
 
--       *      % .,   >. 3    3   0    
-* %     )
-*  0
-
+<sup>1</sup> Ceux qui sont empêchés d'assurer leur service doivent en informer immédiatement le directeur.
 
-'  
+# Chapitre III …[^11]
 
-"          3 *      * )
+# Chapitre IV Dispositions finales
 
-*  0
-
+###### Art. 256
 
-"
+<sup>1</sup> Le règlement des maisons d'arrêts, des prisons d'arrondissement, de district et de cercle, et des salles d'arrêts de commune du 11 janvier 1944 est abrogé.
 
-  -.  .   -.  
-             3  
+###### Art. 257
 
- )
+<sup>1</sup> Le Département de la justice, de la police et des affaires militaires[^1] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1978.
 
-9
-
--  *           *       
-         )
-
-       
-
-*  0
-
-
--          
-
-*  0
-
-
-6
-6
-6
-6
-
-         * )
-
-  -. 2= )
-
-"           
- 5
-    +
-           C  +
-     
-       +
-   .,     >3 8     >          )
-
-*  0
-
-
-
-
-" 
-
-@ 
-4  
-
-  
-
-*  0+
-
-  *       )
-
-  
-,
-
-
-
-"  ,          &  .3  
-         3)
-
-   (  *   1 2   '
-
-*  0/
-
-
-@         %    
-   '*       )
-
- '               
-
-*  00
-
-
--  
-
-*  04
-
-
-  /.    
-
-
-
-        * )
-
- ())
-
-"  ,            )
-
-*  06
-
-
-"  ,           *      
-       .3 *'     *)
-*  4
-
-
-2 '* *         .   
-
-*  4
-
-  * )
-
-  -.  .   -.  
-
-
-
-"  ,              3  
-
-9
-
--  *          
-
-   
-
- )
-
-   )
-
- %   9BB 
-
-
-
- 9   
-
-*  4
-
-
--          
-
-*  4
-
-
-6
-6
-6
-6
-
-
-
-         * )
-
-  -. 2= )
-
-"  ,           
- 5
-  ,    +
-  3        %     +
-  3           +
-     )
-
-*  4
-
-
--  *       3         )
-
-*  4+
-
-
-"
-99)
-
-*  .5
-        0     %        *  
-
-*  4/
-
-
-" 
-
-@ 
-4    ,   *       )
-
-  
-
-*  40
-
-
-
-
-
-
-,
-
-"     '* *  0    
-
-
-
- *    
-
-*  44
-
-
--             )
-
-*  46
-
-
--  
-
-  /.    
-
-*  6
-
- ())
-
-
-
-"     %  
-
-*  6
-
-
-6
-6
-6
-6
-6
-6
-
-
-
-    
-
-        * )
-
-     
-
-.>3   )
-
-:. 
-
-"    
- . * 5
-  *    +
-      .       +
-     .                .'3+
- ,      >     +
-.  * 
-   +
- *   *       )
-
-*  6
-
-
--            3     *)
-
-9
-
-2 '* *        .   
-
-*  6
-
-     99B 
-
-  * )
-
-  -.  .   -.  
-
-
-
-"             3  
-
-9
-
--  *    
-
-   
-
-   
-
-   )
-
- )
-
-  )
-
-
-
-< 3  2=).   
-
-*  6
-
-
--       
-
-*  6+
-
-
-
-         * )
-
-  -. 2= )
-
-
-
-"           
-6       +
-6   * )
-*  6/
-
-
-" 
-
- 5
-
-@
-4     *      )
-
-  
-
-*  60
-
-
-
-  
-
-,
-
-
-
-"          
-
- *( )
-
-9
-
--  *        0  *        )
-
-
-
-       @     * &# ' 
-
-*  64
-
-
-@     *  # '            *)
-
-*  66
-
-
--         '*                   
-    )
-*  
-
-
--  
-
-  /.    
-
-*  
-
- ())  5. 
-
-
-
-"      %   
-           )
-
-
-
-        * )
-
- ' 
-
-   
-
-       
-
-   
-
-*  
-
-
-2 '* *                .   
-
-*  
-
-  * )
-
-  -.  .   -.  
-
-
-
-"              3  
-
-9
-
--  *    
-
-   
-
-   
-
- )
-
-   )
-
-*  
-
-
--       
-
-*  +
-
-
-6
-6
-6
-6
-
-         * )
-
-  -. 2= )
-
-"            
-       +
-       *      +
-     %   '  +
-     )
-
-*  /
-
-
-
-
-" 
-
- 5
-
-@
-4      *        *+   0  *        )
-
-
-
- 9   
-
-  
-
-*  0
-
-
-  
-,
-
-"   #.      '   
-
-  *    *       )
-
-*  4
-
-
--             )
-
-*  6
-
-
--  
-
-  /.      )
-
-*  
-
-
--            *         )
-
-*  
-
- ())  5. 
-
-
-
-"   #.    5
-6  *   ,         +
-6  *       +
-6  %        *      %  *       *       )
-*  
-
-,-.  2) 3 7 &  
-
-
-
-"   #.   *'         /   )
-
-9
-
--                 3  
->    )
-
-
-
--  , 
-
-*  
-
-
-    
-
-  )
-
-
-
--   %     %             *    .     )
-
-*  
-
-
-. 
-
-         
-
-BA(?
-
--           .>*'            0     
-     )
-
-*  +
-
-,3 .
-
-
-
--
-
-9
-
--               
-
-
-
--  *           ,  3    3        )
-
-;
-
--    *      
-
-'  .    %        )
-
-*  /
-
-
-)
-
-*)
-
-,- 7 ,-.
-
-"   #.  *   ,       )
-
-*  0
-
-
-$ 
-
-- *             
-    )
-
-    '*              
-
-*  4
-
-
--  %  3           3    *      * 3 
-       3     * )
-
-
-
-< 3  2=).   
-
-*  6
-
-
--          3 
-
-  .   
-
-   )
-
-*  
-
-
-- *     
-
-*  
-
-
-:  5
-
--         %  
-
-*  
-
-
-3  *        )
-
-     )
-
-') 7 .
-
-"   #.  ,     
-
-*  
-
-       '*    %  )
-
-  > )
-
-
-
--     
-
-9
-
--  %  3      
-
-
-
--  *          %         )
-
-;
-
-@ * 
-
-*  
-
-   A     %  *    )
-
- 
-
- 
-
-3     )
-
-            *  )
-
-'.
-
-
-
--  *      3       )
-
-9
-
-@      %                 %   )
-
-
-
-       *    
-       '*  )
-*  +
-
-           
-
-     
-
-)(
-
-
-
--   3 .3   
-
-9
-
--  ,   %        )
-
-    *  % 3  
-
-  )
-
-*  /
-
-
--  %     *      '*       *      
-                * )
-
-   3
-
-*  0
-
-
-- *   
-  )
-*  4
-
-
-              ,  
-
- %    %
-
-  -.  .   -.   ).)
-
-"   #. *        
-
-   
-
-   
-
-   )
-
-*  6
-
-
--     
-
-*   
-
-
-*   
-
-     )
-
-@
-
-"   #.  
- 
-
-
-
-
-
-         #. )
-
-    
-,
-
-"   #.      '   
-
-  *    *       )
-
-
-
- 9   
-
-*   
-
-
--            #. )
-
-*  
-
-
--  
-
-  /.      )
-
-*  
-
-
--            *         )
-
-*   +
-
-
- ())  5. 
-
-"   #.     #. )
-
-*   /
-
-
-- 4          *    
-
-   
-
-   
-
-   )
-
-*   0
-
-
--     
-
-*   4
-
-
-" 
-
-
-
-     )
-
-@
-4    #.  *     #. )
-
- 
-
-*   6
-
-
-
-
-
-    
-
-  ! "   #
-
-,
-
-"    
-
-         #.     #. )
-
-*   
-
-
--             % 
-
-*   
-
-
-   
-
-)
-
- ())
-
-"          *              '*    
-*  3     )
-
-*   
-
-
-  ) 
-
-"    
-  )
-
-3 
-
-   A     %  *      
-
-       
-
-*  
-
-
--  , *'        %  * )
-
-*  
-
-
--   3    
-
-0 
-
-        3  
-
-)
-
-*   +
-
-
--                  #.    
-
-*   /
-
-
-)( .3 = ) 
-
-"          
-
-       * )
-
-*   0
-
-
--               3 3  )
-
-4 )
-
-
-
-< 3  2=).   
-
-*   4
-
-
--   . *
-
-     . .   3 
-
-          )
-
-*   6
-
-
--       *) -  
-
-*  +
-
-
-  
-
-       )
-
-@ 
-
-"        
-
-
-
-    ? 3             )
-
-*  +
-
-
-1 3  
-
-0.         
-
-$%  &&&
-
-' )( .3 = ) 
-
- 
-
-
-
-*  +
-
-&..) 
-
-
-
- 
-
-       )
-
-     0                *      
-
-  )
-
-*  +
-
-
-"       4   * 3  
-
-        )
-
-*  +
-
-
-2     0          
-
-  )
-
-*  ++
-
-
-6
-6
-6
-6
-
-"            *    8  0    
-        +
- *      3    +
-    3   +
-    .      )
-
- 5
-
-*  +/
-
-
-
-
-   0 
-
-       *     )
-
-*  +0
-
-
-"     %   
-
-*  +4
-
-      *    0 ) "  9   )
-
-:
-
-
-
-"       * .3  3         3   )
-
-9
-
-"    
-
-     3   )
-
-
-
-@ *  
-
- #     * )
-
-*  +6
-
-&-  2 )
-
-
-
-"         0    3  
-
-9
-
-1       *    +    *  * )
-
-
-
-@       *     
-
-          * )
-
-     )
-
-*  /
-
-
-"         
-
-9
-
-@ * 
-
-         )
-
-  *         *)
-
-
-
- 9   
-
-*  /
-
-
-@    
-
-  
-
-          
-
-   * %   )
-
-*  /
-
-
-"      *               )
-
-*  /
-
-
-'. A.
-
-=        0      ,  > 3     )
-
-*  /
-
-
-$   )C
-
-D 
-
-   ,      .3  )
-
-*  /+
-
-
-1 
-      5
-6       %           +
-6      3       +
-6      3         )
-*  //
-
-
-"
-
-'    0          )
-
-9
-
-@ *           *) 1# 
-                )
-*  /0
-
-3      
-
-    , %
-
-&-    
-
-
-
-" 3   3               %     * 3  *'  
-       0    3   > %     3  A 0        .>*')
-
-9
-
-"         0    >           
-
-
-
-"    . *      ) 2     *  3 
-
-;
-
-@ * 
-
-0  '*)
-  )
-
-     *   3    )
-
-*  /4
-
-
-" 3          0                   . *
-  3        )
-*  /6
-
-
-3) 
-
-     0 
-
-                *      
-
-  )
-
-*  0
-
-
-            #       *    8     0 
- 5
-6     .     +
-6   5           * 3  *+
-6    5   3             )
- 
-
-*  0
-
-  $ %$ 
- 
-
-
-
-"   4           +   
-       )
-
-9
-
--
-
-      )
-
-
-
-   3+  * 
-
-
-
-< 3  2=).   
-
-*  0
-
-(
-
-
-
-"    
-
-9
-
--   
-
-0   0                  )
-
-*  0
-
-1D  
-
-  %          .
-
- %          )
-
-
-
-"       0     ) -     %       0      *
- .*) "         .         )
-9
-
-" *  4       0     #0     )
-
-
-
-" *   
-
-*  0
-
-.      )
-
-(
-
-
-
-"    *    )
-
-9
-
-=           
-
-
-
-@ * 
-
-      
-
-)
-
-        *) "  7<   )
-
-*  0+
-
-
--     %                 3  )
-
-9
-
-"       
-    )
-
-  %     %     
-
-      
-
-
-
-*  0/
-
-
-"                  3      )
-
-9
-
-2                 A         
-                )
-
-  
-
- %  . * 
-
-*  00
-
-
-2      
-
-9
-
--      
-
-*  04
-
- 
-
-      
-
-
-
-      
-
-> )
-
-3   %  )
-
-BA(?
-
-
-
-"                    3    .>*'  
-      0           )
-9
-
-" *  4        
-
- '   )
-
-*  06
-
-
-@       0      %    0     
-  )
- 
-
-*  4
-
-
-  
-
-  .>*' 
-
-     
-
-
-
--
-
-      % 
-        )
-
-       
-
-*  4
-
-
-"            
-
-9
-
-@ * 
-
- )
-
-         *)
-
-  # 0    
-
-   
-
-
-
- 9   
-
-*  4
-
-
-"     0  3 
- 3   *)
-
-9
-
-"
-
-  
-
-           % 
-
-     
-
-     )
-
-*  4
-
-
-"           
-
-9
-
-@ * 
-
-  )
-
-                  *)
-
-*  4
-
-
-      
-
-9
-
-"          *) "  7<   )
-
-*  4+
-
-     
-
- 
-
-)
-
-9).
-
-
-
-"                    '         
-    )
-
-   
-
-*  4/
-
-
-"
-
-              
-
-   ,   )
-
-*  40
-
-
-" 3   
-' )
-
-9
-
-@ * 
-
-  # 0              *  
-
-   
-
-@ *     '*   0           3    
- *   A     )
-
-
-
-*  44
-
-0 
-
-   '   )
-
-
-
- 
-
-   
-
-  $  
-
-& ' $ 
-
- $
-
-   
-
-    %
-
- 
-
-(
-
-
-
-"              5
-6        *      +
-6    %    %       )
-9
-
-@ * 
-
-*  46
-
-           *)
-3 %?E
-
-
-
-"    
-
-9
-
--     ) =     >     )
-
-
-
-"   
-
-         .'3)
-
-*      
-
-       
-
-      )
-
-*  6
-
-
-"       ,    %             )
-
-*  6
-
-9
-
-
-
-@             ?     '  3 '           
-      3   . )
-
-9
-
-1 3    
-
- % 
-
-     )
-
-*  6
-
-
-"     *   4 3     
-         )
-
- 
-
-3      3 
-
-
-
-< 3  2=).   
-
-*  6
-
-
-"   
-
-
-
-9
-
-@ * 
-
-         *)
-
-*  6
-
-  
-
-   '              )
-
-, 
-
-
-
-@
-                              
-             *      )
-
-9
-
-@ * 
-
-*  6+
-
-           *)
-F=
-
-
-
-"           .            )
-
-9
-
-@ * 
-
-*  6/
-
-      *   )
-
-
-G 1
-
-
-
-"            .3 .     )
-
-9
-
-$>                
-
-        )
-
-
-
-@ *        *                0   
-3%    3E'      )
-*  60
-
-
-* . .
-
-"          )
-
-*  64
-
-* .  
-
-
-
-"      
-
-9
-
--           3)
-
- 
-
- '    ,          )
-
-*  66
-
-
--      *     )
-
-*  
-
-
--           
- , )
-9
-
-@ * 
-
-   *     *  
-
-           *)
-
-  
-
-*  
-
-  
-
- 
-
-
-
-, ())=
-
-
-
-"   
-
-9
-
-1     *  )
-
-
-
-"
-
- 3     
-
-         )
-
- '        3     )
-
-*  
-
-
-"   3           , 
-
-9
-
-"     
-
-*  
-
-)
-
-   , %        .>3  C   )
-
-, ).=
-
-
-
-"   3  .       >.          )
-
-9
-
-"     
-
-    %       
-
-   C * )
-
-
-
- 9   
-
-*  
-
-
-"                      *      * )
-
-*  +
-
- 
-
-
-
-"   4    
-
-9
-
--                 )
-
-*  /
-
-  
-
-    
-
-B  
-
-
-
-@     0           .  
-           
- )
-9
-
-         )
-
-@ * 
-
-    
-
-   
-
-           
-
-   
-
-  *)
-
-*  0
-
-
-"    5
-6          3   
-6      *)
-9
-
-@ >   * 
-
-      
-
-      +
-      
-
- )
-
-*  4
-
-
-              )
-
-*  6
-
-
-"   .      %  '*               )
-  
-
-*  
-
-  $ 
-
-
-
-  $ 
-
- $  
-
-
-
-() $  
-
-1 
-
-
-
-"            .        5
-6   5     +
-6  5    *)
-*  
-
-
-"         #.  
-
-  )
-
-*  
-
-
-"         
-
-9
-
-    
-
-  * )
-
-   '   0   )
-
-*  
-
-
-"     
-
-9
-
-"
-
- 
-
-   
-
-0  
-
-)
-
-    3   %           *)
-
-*  
-
-
-@   
-
-            %     )
-
-*  +
-
-
-1        5
-6    5      +
-6   5   *         )
-
-
-
-
-
-< 3  2=).   
-
-*  /
-
-1 
-
-
-
-                % *  '         +     
-        3               )
-*  0
-
-
-:       
-
-     3     * . *   %   )
-
-*  4
-
-
-       
-
-                 4   )
-
-*  6
-
-
-
-
-       '   0 
-
-*  
-
-      )
-
-..) E
-
-
-
-"     3 3  
-9< 9  9)
-
-   ,           *     9 %
-
-*  
-
-
-2 '* *     .   
-
-*  
-
-  * )
-
-')5
-
-
-
-"                       )
-
-9
-
--  0  
-
-         )
-
-*  
-
-
-"         .   
-
-9
-
-"     
-
-  
-
-  * )
-
-        *  .     )
-
-*  
-
-
-2         
-
-9
-
-@ * 
-
-*  +
-
-   
-
-      )
-   *)
-
-9   
-
-
-
-2      *     
-    '       *  )
-9
-
-6
-6
-
-    0    %     
-
-"          5
-   5       +
-  5   *)
-
-*  /
-
-$.
-
-
-
-"            )
-
-9
-
-2    #  0    )
-
-*  0
-
-
-             
-
-        )
-
-*  4
-
-
-"      ,5
-6    5     +
-6   ?5   *)
-9
-
-1 3  *    
-
-       +       
-
-)
-
-
-
-
-*  6
-
- 9   
-
-$
-
-
-
-"            &  *   
-   .*    +        ,)
-
- (    
-
-  
-
-*   
-
-
-2         
-
-      )
-
-9
-
-@ * 
-
-   *)
-
-   
-
-*   
-
-
-"                  
-
-*   
-
-       )
-
-7
-
-
-
-"                   
-  * )
-
-9
-
-"              
-
-
-
-"         *     %   0   FG   :/3)
-
-;
-
-"            
- )
-
- 0        
-
- '           
-> %    5  # 
-
-)
-
-      
-
-*  
-
-
-"     0                 ) "           
-   7  <9)
-*  
-
-
-
-
-"                  * )
-
-*   +
-
-
-
-$ 
-
-
-
-              
-        )
-*   /
-
-"   
-  )
-@ * 
-
- % 
-
- 2(
-
-
-
-9
-
-             
-
-   *     ) " 
-
-       
-
- 4      
-
-   , 
-
-  *)
-
-*   0
-
-
-"    >   * %            <<)
-  
-
-*   4
-
-
-  
-
-'.
-
-"           
-            )
-
- '*               *  
-
-*   6
-
-
-=       
-
-*   
-
-
-    )
-
-ED 
-
-"    '    %  30 +        3      ) -  0 
-  '#          )
-
-
-
-< 3  2=).   
-
-*   
-
-').
-
-
-
-@        3 >            )
-
-9
-
-@  
-
-     
-
-              )
-
-
-
-@         3 '          #       
-
-                            )
-;
-
-@ * 
-
-*   
-
-      
-
-  *   
-
-)
-
-9 
-
-
-
-"        *            8         *  * 
-   5
-6    5
-6     
-   .                  +
-6   0     3% .  )
-*  
-
-
-" .       
-
-9
-
-@     )
-
- 
-
-  *   0     3
-
- 
-
-    )
-
-*  
-
-
-" *    0                        
-
-                    )
-*   +
-
-  %  
-
-9 
-
-
-
-=   3     %        
-          )
-
-
-
-    
-
-      
-
-*   /
-
-
-"   
-
-' %  30 +  
-
-  #   
-
-  *      %   )
-
-*   0
-
-
-@     
-
-                     
-
-9
-
-"                 
- )
-
-  
-
-  
-
-  H  I)
-
- ) -   *    
-
-*   4
-
-
-"       
-
- )
-
-*   6
-
-9
-
-@ * 
-
-    *+ #   
-
-  
-
-)
-
-"        1::   )
-  
-
-*  +
-
-
-    
-
-"
-
-
-
-  
-
- 
-
-9)-  .
-          3      *   )
-
-*  +
-
-
-"    *    ,        
-     *)
-
-    3
-
-
-
- 9   
-
-*  +
-
-
-"
-
-9
-
--                    * )
-
-
-
-   
-
-               ,        * )
-
-*  +
-
-
-" *  
-  )
-*  +
-
-   *          3 *  
-
-   
-
-')   (  ).)
-
-
-
-" *      *             
-                      )
-*  ++
-
-   3   
-
- 0        
-
-: ) 
-
-
-
-D          .
-
-9
-
-2 
-
-     
-
-  )
-
-    ,  * )
-
-$%  &1
-
-'  5
-
-*  +/
-
-
-" '*     0  
-   ;;   *)
-
-                0   
-
-
-
-*  +0
-
-
-"                
-   *    )
-
-    . *    
-
- '*  3
-
-Historique des modifications (R-BM)
-
-340.11.2
-
-en vigueur
-Etat au 01.04.2004
-
-lien vers arborescence systématique
-actes liés
-
-Règlement de la prison du Bois-Mermet à Lausanne (R-BM)
-lien vers acte en vigueur
-
-du 09.09.1977
-
-340.11.2-01
-Art.
-196
-
-modif. en bloc le 25.09.1985
-
-(RA/FAO 1985 385)
-
-ev le 25.09.1985
-
-(RA/FAO 1977 231)
-
-(RA/FAO 1985 385)
-
-historique article
-
-Modification
-
-modif. en bloc le 06.03.1987
-
-(RA/FAO 1987 78)
-
-ev le 06.03.1987
-
-(RA/FAO 1987 78)
-
-Alinéa(s)
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Modification
-
-340.11.2-03
-Art.
-232
-
-Entrée en vigueur le 01.01.1978
-
-Alinéa(s)
-
-340.11.2-02
-Art.
-232
-234
-235
-
-(RA/FAO 1977 231)
-
-modif. en bloc le 11.03.1988
-
-(RA/FAO 1988 86)
-
-ev le 11.03.1988
-
-Alinéa(s)
-Modification
-
-historique article
-
-(RA/FAO 1988 86)
-
-340.11.2
-
-Tableau des commentaires (R-BM)
-
-en vigueur
-
-actes liés
-lien vers acte en vigueur
-
-Règlement de la prison du Bois-Mermet à Lausanne (R-BM)
-du 09.09.1977
-Préambule
-Comm. A : Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (RSV 340.01)
-Comm. B : Actuellement Département de la sécurité et de l'environnement
-
-Art. 1
-
-lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
-
-Art. 6
-
-lien vers article
-Comm. A : Actuellement règlement du 12.05.1999 pour le Conseil de surveillance des Maisons d'arrêts et de
-détention préventive, de la prison de La Tuillière et des Etablissements de la plaine de l'Orbe (RSV
-340.11.8)
-
-Art. 9
-
-lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 (RSV 312.01)
-Comm. B : Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
-
-Art. 13
-
-lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 (RSV 312.01)
-
-Art. 17
-
-lien vers article
-Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
-
-Art. 97
-
-lien vers article
-Comm. A : Actuellement Fondation vaudoise de probation
-
-Art. 244
-
-lien vers article
-Comm. A : Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (RSV 340.01)
-
-Art. 249
-
-lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 (RSV 312.01)
-
-Art. 257
-
-lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+[^1]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[^2]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 5; entrée en vigueur au 18.03.2008)
+[^3]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 6; entrée en vigueur au 18.03.2008)
+[^4]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 7; entrée en vigueur au 18.03.2008)
+[^5]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 9; entrée en vigueur au 18.03.2008)
+[^6]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 10; entrée en vigueur au 18.03.2008)
+[^7]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 11; entrée en vigueur au 18.03.2008)
+[^8]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 12; entrée en vigueur au 18.03.2008)
+[^9]: Historique: Modif. 4 du 16.01.2008 (Abrogation Art. 13; entrée en vigueur au 18.03.2008)
+[^10]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^11]: Historique: Modif. 4 du 16.01.2008 (Abrogation ; entrée en vigueur au 18.03.2008)
+[^12]: Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
+[^13]: Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (BLV 340.01)
