@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocollo del 1996 del 7 novembre 1996 alla Convenzione del 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con all.)"
 lang: "it"
-version: "2007-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20070210/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20070210-it-xml-2.xml"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20080318/it/xml/fedlex-data-admin-ch-eli-cc-2006-327-20080318-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Ratificato con strumenti depositati dalla Svizzera l’8 settembre 2000
 
 Entrato in vigore per la Svizzera il 24 marzo 2006
 
-(Stato 10 febbraio 2007)
+(Stato 18 marzo 2008)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -577,52 +577,58 @@ Le parti in causa facilitano i lavori del tribunale; a tal fine, conformemente a
 
 Il tribunale emana la sua sentenza entro cinque mesi dalla sua costituzione, a meno che non ritenga necessario prorogare questo termine, al massimo di altri cinque mesi. La sentenza deve essere motivata. Essa è definitiva e senza appello e viene comunicata al Segretario generale dell’Organizzazione che ne informa le Parti contraenti. Le parti in causa devono conformarvisi senza indugio.
 
-## Campo d’applicazione il 24 marzo 2006[^5]
+Campo d’applicazione il 18 marzo 2008
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Angola | 4 ottobre | 2001 A | 24 marzo | 2006 |
 | Arabia Saudita | 2 febbraio | 2006 A | 24 marzo | 2006 |
 | Australia | 4 dicembre | 2000 | 24 marzo | 2006 |
+| Barbados | 25 luglio | 2006 A | 24 agosto | 2006 |
 | Belgio | 13 febbraio | 2006 | 24 marzo | 2006 |
 | Bulgaria | 25 gennaio | 2006 A | 24 marzo | 2006 |
 | Canada | 15 maggio | 2000 A | 24 marzo | 2006 |
-| Danimarca<sup>a</sup> | 17 aprile | 1997 F | 24 marzo | 2006 |
-| [tab]Groenlandia | 29 ottobre | 1997 | 24 marzo | 2006 |
+| Cina<sup>*</sup> <sup>a</sup> | 29 settembre | 2006 A | 29 ottobre | 2006 |
+| Danimarca<sup>b</sup> | 17 aprile | 1997 F | 24 marzo | 2006 |
+| Groenlandia | 29 ottobre | 1997 | 24 marzo | 2006 |
 | Egitto | 26 maggio | 2004 A | 24 marzo | 2006 |
 | Francia | 7 gennaio | 2004 A | 24 marzo | 2006 |
 | Georgia | 18 aprile | 2000 A | 24 marzo | 2006 |
 | Germania | 16 ottobre | 1998 | 24 marzo | 2006 |
+| Giappone | 2 ottobre | 2007 A | 1° novembre | 2007 |
 | Irlanda | 26 aprile | 2001 A | 24 marzo | 2006 |
 | Islanda | 21 maggio | 2003 | 24 marzo | 2006 |
+| Italia | 13 ottobre | 2006 A | 12 novembre | 2006 |
+| Kenya | 14 gennaio | 2008 A | 13 febbraio | 2008 |
 | Lussemburgo | 21 novembre | 2005 A | 24 marzo | 2006 |
 | Messico | 22 febbraio | 2006 A | 24 marzo | 2006 |
-| Norvegia* | 16 dicembre | 1999 | 24 marzo | 2006 |
-| Nuova Zelanda<sup>b</sup> | 30 luglio | 2001 | 24 marzo | 2006 |
-| Regno Unito* | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Bermuda | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Guernesey | 19 ottobre | 2001 | 24 marzo | 2006 |
-| [tab]Isola di Man | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Isole Caimane | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich del Sud) | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Isole Vergini britanniche | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Jersey | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Montserrat | 15 dicembre | 1998 | 24 marzo | 2006 |
-| [tab]Sant’Elena e dipendenze<br>(Ascension e Tristan da Cunha) | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Norvegia<sup>*</sup> | 16 dicembre | 1999 | 24 marzo | 2006 |
+| Nuova Zelanda<sup>*</sup> | 30 luglio | 2001 | 24 marzo | 2006 |
+| Paesi Bassi | 24 settembre | 2008 | 24 ottobre | 2008 |
+| Regno Unito<sup>*</sup> | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Bermuda | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Guernesey | 19 ottobre | 2001 | 24 marzo | 2006 |
+| Isola di Man | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Isole Caimane | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Isole Falkland e dipendenze <br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Isole Vergini britanniche | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Jersey | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Montserrat | 15 dicembre | 1998 | 24 marzo | 2006 |
+| Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 15 dicembre | 1998 | 24 marzo | 2006 |
 | Saint Kitts e Nevis | 7 ottobre | 2004 A | 24 marzo | 2006 |
 | Spagna | 24 marzo | 1999 | 24 marzo | 2006 |
 | Sudafrica | 23 dicembre | 1998 A | 24 marzo | 2006 |
-| Svezia* | 16 ottobre | 2000 | 24 marzo | 2006 |
+| Suriname | 11 febbraio | 2007 A | 13 marzo | 2007 |
+| Svezia<sup>*</sup> | 16 ottobre | 2000 | 24 marzo | 2006 |
 | Svizzera | 8 settembre | 2000 | 24 marzo | 2006 |
 | Tonga | 18 settembre | 2003 A | 24 marzo | 2006 |
 | Trinidad e Tobago | 6 marzo | 2000 A | 24 marzo | 2006 |
 | Vanuatu | 18 febbraio | 1999 A | 24 marzo | 2006 |
-| * | Riserve e dichiarazioni.<br>I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure consultati presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |
-| <sup>a</sup> | Il protocollo non vale per le Isole Färöer. |  |  |  |
-| <sup>b</sup> | Il protocollo non vale per Tokelau. |  |  |  |
+| * | Riserve e dichiarazioni. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure consultati presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
+| <sup>a</sup> | Il Prot. non vale per la Regione amministrativa speciale (RAS) Macao. |  |  |  |
+| <sup>b</sup> | Il Prot. non vale per le Isole Färöer. |  |  |  |
 
 [^1]: RU 2006 2047
 [^2]: RS 0.814.287
 [^3]: RS 0.120
 [^4]: Agenzia Internazionale dell’Energia Atomica.
-[^5]: Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty
