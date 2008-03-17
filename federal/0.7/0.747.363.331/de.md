@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2004-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20041117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20041117-de-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20080318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20080318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in London am 17. Februar 1978
 Schweizerische Beitrittsurkunde hinterlegt am 1. April 1982
 In Kraft getreten für die Schweiz am 1. Juli 1982
 
-(Stand am 15. März 2005)
+(Stand am 14. April 2008)
 
 Die Vertragsparteien dieses Protokolls
 Als Vertragsparteien des am 1. November 1974 in London beschlossenen Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf
@@ -57,7 +57,7 @@ entsprechenden Ausgabe dieser Sammlung.
 SR 0.747.363.33
 3
 Der Text dieser Anlage und seiner Änderungen wird in der AS nicht veröffentlicht. Er
-kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern bezogen werden (siehe AS
 1987 930, 1993 2514).
 
 1
@@ -188,11 +188,11 @@ Geschehen zu London am 17. Februar 1978.
 
 4
 
-Schutz des menschlichen Lebens auf See – Prot. von 1978
-
 0.747.363.331
 
-Geltungsbereich des Protokolls am 17. November 2004
+Schutz des menschlichen Lebens auf See – Prot. von 1978
+
+Geltungsbereich des Protokolls am 14. April 20085
 Vertragsstaaten
 
 Ratifikation
@@ -221,9 +221,9 @@ Chile
 China
 Hongkonga
 Macaub
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
-Deutschland
+Deutschland*
 Dominica
 Estland
 Fidschi
@@ -236,11 +236,6 @@ Guinea
 Guyana
 Honduras
 Indien
-Indonesien
-Iran
-Irland
-Island
-Israel
 
 7. August
 7. Juni
@@ -279,13 +274,10 @@ Israel
 10. Dezember
 24. September
 3. April
-23. August
-31. August
-29. November
-6. Juli
-21. August
 
-In-Kraft-Treten
+5
+
+Inkrafttreten
 
 1986 B
 2004 B
@@ -324,11 +316,6 @@ In-Kraft-Treten
 1997 B
 1985 B
 1986 B
-1988 B
-2000 B
-1983 B
-1983 B
-1981 B
 
 7. November
 7. September
@@ -367,11 +354,6 @@ In-Kraft-Treten
 10. März
 24. Dezember
 3. Juli
-23. November
-30. November
-29. Februar
-6. Oktober
-21. November
 
 1986
 2004
@@ -410,118 +392,123 @@ In-Kraft-Treten
 1998
 1985
 1986
-1988
-2000
-1984
-1983
-1981
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
 5
 
 0.747.363.331
 
-Vertragsstaaten
-
 Seeschiffahrt
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Indonesien
+Iran
+Irland
+Island
+Israel
 Italien
-1. Oktober
+Jamaika
 Japan
-15. Mai
 Kambodscha
-28. November
 Kasachstan
-7. März
+Kiribati
 Kolumbien
-31. Oktober
 Komoren
-22. November
 Korea (Nord-)
-1. Mai
 Korea (Süd-)
-2. Dezember
 Kroatien
-27. Juli
 Kuba
-19. Juni
 Kuwait
-29. Juni
+Lettland
 Libanon
-29. November
 Liberia
-28. Oktober
 Libyen
-2. Juli
 Litauen
-4. Dezember
 Luxemburg
-14. Februar
 Malaysia
-19. Oktober
+Malediven
 Malta
-8. August
 Marokko
-30. Januar
 Marshallinseln
-26. April
 Mauretanien
-24. November
 Mexiko
-30. Juni
 Myanmar
-11. November
 Namibia
-27. November
 Neuseeland*
-23. Februar
 Niederlande
-8. Juli
 Aruba
-24. Dezember
 Niederländische Antillen
-8. Juli
 Nigeria
-13. November
 Norwegen
-25. März
 Oman
-25. April
 Österreich
-27. Mai
 Pakistan
-10. April
-Panama
-14. Juli
-Peru
-16. Juli
-Polen
-15. März
-Portugal
-7. November
-Russland
-12. Mai
-Samoa
-14. März
-St. Kitts und Nevis
-11. Juni
-St. Lucia
+
+23. August
+31. August
+29. November
+6. Juli
+21. August
+1. Oktober
+17. August
+15. Mai
+28. November
+7. März
+5. Februar
+31. Oktober
+22. November
+1. Mai
+2. Dezember
+27. Juli
+19. Juni
+29. Juni
+5. August
+29. November
+28. Oktober
+2. Juli
+4. Dezember
+14. Februar
+19. Oktober
 20. Mai
-St. Vincent und die Grenadinen 13. Juli
-São Tomé und Príncipe
-29. Oktober
-Saudi-Arabien
-2. März
+8. August
+30. Januar
+26. April
+24. November
+30. Juni
+11. November
+27. November
+23. Februar
+8. Juli
+24. Dezember
+8. Juli
+13. November
+25. März
+25. April
+27. Mai
+10. April
+
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
+1988 B
+2000 B
+1983 B
+1983 B
+1981 B
 1982 B
+2005 B
 1980 B
 1994 B
 1994 B
+2007 B
 1980 B
 2000 B
 1985 B
@@ -529,12 +516,14 @@ In-Kraft-Treten
 1992 N
 1992 B
 1979 B
+2005 B
 1983 B
 1980
 1981 B
 1991 B
 1991 B
 1983 B
+2005 B
 1986 B
 2001 B
 1988 B
@@ -551,22 +540,18 @@ In-Kraft-Treten
 1985 B
 1988 B
 1985 B
-1982 B
-1982 B
-1984
-1983 B
-1981 B
-1997 B
-2004
-2004 B
-1987 B
-1998 B
-1990 B
 
+23. November
+30. November
+29. Februar
+6. Oktober
+21. November
 1. Januar
+17. August
 1. Mai
 28. Februar
 7. Juni
+5. Mai
 1. Mai
 22. Februar
 1. August
@@ -574,12 +559,14 @@ In-Kraft-Treten
 8. Oktober
 19. September
 1. Mai
+5. November
 29. Februar
 1. Mai
 2. Oktober
 4. März
 14. Mai
 19. Januar
+20. August
 8. November
 30. April
 26. Juli
@@ -596,22 +583,18 @@ In-Kraft-Treten
 25. Juli
 27. August
 10. Juli
-14. Oktober
-16. Oktober
-15. Juni
-7. Februar
-12. August
-14. Juni
-11. September
-20. August
-13. Oktober
-29. Januar
-2. Juni
 
+1988
+2000
+1984
 1983
+1981
+1983
+2005
 1981
 1995
 1994
+2007
 1981
 2001
 1985
@@ -619,12 +602,14 @@ In-Kraft-Treten
 1991
 1992
 1981
+2005
 1984
 1981
 1981
 1992
 1991
 1984
+2005
 1986
 2001
 1988
@@ -641,17 +626,6 @@ In-Kraft-Treten
 1985
 1988
 1985
-1982
-1982
-1984
-1984
-1981
-1997
-2004
-2004
-1987
-1999
-1990
 
 Schutz des menschlichen Lebens auf See – Prot. von 1978
 
@@ -661,75 +635,99 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Singapur
-Slowakei
-Slowenien
-Spanien
-Südafrika
-Syrien
-Togo
-Tonga
-Tschechische Republik
-Tunesien
-Tuvalu
-Ukraine
-Ungarn
-Uruguay
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Bermudas
-Gibraltar
-Insel Man
-Kaimaninseln
-Vietnam
-Zypern
-
-21. Dezember
-1. April
-16. Januar
-27. April
-10. Mai
-1. Juni
-30. Januar
-12. November
-30. April
-11. Januar
-20. Juli
-19. Juli
-18. September
-19. Oktober
-6. August
-30. Juni
+Panama
+14. Juli
+Peru
 16. Juli
-3. Februar
+Polen
+15. März
+Portugal*
+7. November
+Rumänien
+14. Januar
+Russland
+12. Mai
+Samoa
+14. März
+St. Kitts und Nevis
+11. Juni
+St. Lucia
+20. Mai
+St. Vincent und die Grenadinen 13. Juli
+São Tomé und Príncipe
+29. Oktober
+Saudi-Arabien
+2. März
+Schweden
+21. Dezember
+Schweiz
+1. April
+Senegal
+16. Januar
+Serbien
+27. April
+Seychellen
+10. Mai
+Singapur
+1. Juni
+Slowakei
+30. Januar
+Slowenien
+12. November
+Spanien
 30. April
+Südafrika
+11. Januar
+Syrien
+20. Juli
+Togo
+19. Juli
+Tonga
+18. September
+Tschechische Republik
+19. Oktober
+Tunesien
+6. August
+Tuvalu
+30. Juni
+Ukraine
+16. Juli
+Ungarn
+3. Februar
+Uruguay
+30. April
+Vanuatu
 28. Juli
-15. Dezember
+Vereinigte Arabische Emirate 15. Dezember
+Vereinigte Staaten
 12. August
+Vereinigtes Königreich
 5. November
+Bermudas
 8. Juni
+Gibraltar
 1. November
+Insel Man
 9. April
+Kaimaninseln
 9. Mai
-12. Oktober
-11. Oktober
-
-*
-a
-
-b
 
 0.747.363.331
 
-In-Kraft-Treten
+Inkrafttreten
 
+1982 B
+1982 B
+1984
+1983 B
+2008 B
+1981 B
+1997 B
+2004
+2004 B
+1987 B
+1998 B
+1990 B
 1979
 1982 B
 1997 B
@@ -757,9 +755,19 @@ In-Kraft-Treten
 1988
 1985
 1988
-1992 B
-1985 B
 
+14. Oktober
+16. Oktober
+15. Juni
+7. Februar
+14. April
+12. August
+14. Juni
+11. September
+20. August
+13. Oktober
+29. Januar
+2. Juni
 1. Mai
 1. Juli
 16. April
@@ -787,9 +795,19 @@ In-Kraft-Treten
 1. Dezember
 1. Juli
 23. Juni
-12. Januar
-11. Januar
 
+1982
+1982
+1984
+1984
+2008
+1981
+1997
+2004
+2004
+1987
+1999
+1990
 1981
 1982
 1997
@@ -817,29 +835,52 @@ In-Kraft-Treten
 1988
 1985
 1988
-1993
-1986
-
-Erklärung siehe hiernach.
-Vom 25. Nov. 1981 bis zum 30. Juni 1997 war das Protokoll auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
-Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
-Protokoll seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Protokoll auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem
-20. Dez. 1999 auch in der SAR Macau anwendbar.
 
 7
 
 0.747.363.331
 
-Erklärung
-Neuseeland
-Das Protokoll gilt nicht für Tokelau.
+Seeschiffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vietnam
+Zypern
+
+12. Oktober
+11. Oktober
+
+*
+
+a
+
+b
 
 8
 
-Seeschiffahrt
+Inkrafttreten
+
+1992 B
+1985 B
+
+12. Januar
+11. Januar
+
+1993
+1986
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 25. Nov. 1981 bis zum 30. Juni 1997 war das Protokoll auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Protokoll seit dem 1. Juli
+1997 auch in der SAR Hongkong anwendbar.
+Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Protokoll auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine
+Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der
+SAR Macau anwendbar.

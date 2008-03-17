@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2004-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20041117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20041117-fr-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20080318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20080318-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à Londres le 17 février 1978
 Instrument d’adhésion déposé par la Suisse le 1er avril 1982
 Entré en vigueur pour la Suisse le 1er juillet 1982
 
-(Etat le 15 mars 2005)
+(Etat le 14 avril 2008)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention internationale1 de 1974 pour la sauvegarde de la vie
@@ -202,17 +202,18 @@ Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 
 Sauvegarde de la vie humaine en mer – Prot. de 1978
 
-Champ d’application du protocole le 17 novembre 2004
+Champ d’application le 14 avril 20084
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Albanie
 Algérie
-Allemagne
+Allemagne*
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -230,7 +231,7 @@ Brunéi
 Bulgarie
 Cambodge
 Chili
-Chine
+Chine*
 Hong Konga
 Macaob
 Chypre
@@ -238,7 +239,7 @@ Colombie
 Comores
 Corée (Nord)
 Corée (Sud)
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -247,9 +248,6 @@ Egypte
 Emirats arabes unis
 Espagne
 Estonie
-Etats-Unis
-Ethiopie
-Fidji
 
 11 janvier
 7 juin
@@ -289,9 +287,8 @@ Fidji
 15 décembre
 30 avril
 16 décembre
-12 août
-3 janvier
-28 juillet
+
+4
 
 Entrée en vigueur
 
@@ -333,9 +330,6 @@ Entrée en vigueur
 1983 A
 1980 A
 1991 A
-1980
-1986 A
-2004 A
 
 11 avril
 7 septembre
@@ -375,9 +369,6 @@ Entrée en vigueur
 15 mars
 1er mai
 16 mars
-1er mai
-3 avril
-28 octobre
 
 1982
 2004
@@ -417,9 +408,10 @@ Entrée en vigueur
 1984
 1981
 1992
-1981
-1986
-2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 5
 
 0.747.363.331
@@ -430,8 +422,12 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Etats-Unis
+Ethiopie
+Fidji
 Finlande
 France
 Ghana
@@ -450,15 +446,19 @@ Irlande
 Islande
 Israël
 Italie
+Jamaïque
 Japon
 Kazakhstan
+Kiribati
 Koweït
+Lettonie
 Liban
 Libéria
 Libye
 Lituanie
 Luxembourg
 Malaisie
+Maldives
 Malte
 Maroc
 Mauritanie
@@ -469,14 +469,10 @@ Nigéria
 Norvège
 Nouvelle-Zélande*
 Oman
-Pakistan
-Panama
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Pologne
 
+12 août
+3 janvier
+28 juillet
 30 avril
 21 décembre
 19 mai
@@ -495,15 +491,19 @@ Pologne
 6 juillet
 21 août
 1er octobre
+17 août
 15 mai
 7 mars
+5 février
 29 juin
+5 août
 29 novembre
 28 octobre
 2 juillet
 4 décembre
 14 février
 19 octobre
+20 mai
 8 août
 30 janvier
 24 novembre
@@ -514,18 +514,14 @@ Pologne
 25 mars
 23 février
 25 avril
-10 avril
-14 juillet
-8 juillet
-8 juillet
-24 décembre
-16 juillet
-15 mars
 
 6
 
 Entrée en vigueur
 
+1980
+1986 A
+2004 A
 1981 A
 1979
 1983 A
@@ -544,15 +540,19 @@ Entrée en vigueur
 1983 A
 1981 A
 1982 A
+2005 A
 1980 A
 1994 A
+2007 A
 1979 A
+2005 A
 1983 A
 1980
 1981 A
 1991 A
 1991 A
 1983 A
+2005 A
 1986 A
 2001 A
 1997 A
@@ -563,14 +563,10 @@ Entrée en vigueur
 1981 A
 1990 A
 1985 A
-1985 A
-1982 A
-1980
-1980
-1985
-1982 A
-1984
 
+1er mai
+3 avril
+28 octobre
 1er mai
 1er mai
 19 août
@@ -589,15 +585,19 @@ Entrée en vigueur
 6 octobre
 21 novembre
 1er janvier
+17 août
 1er mai
 7 juin
+5 mai
 1er mai
+5 novembre
 29 février
 1er mai
 2 octobre
 4 mars
 14 mai
 19 janvier
+20 août
 8 novembre
 30 avril
 24 février
@@ -608,14 +608,10 @@ Entrée en vigueur
 1er mai
 23 mai
 25 juillet
-10 juillet
-14 octobre
-1er mai
-1er mai
-1er janvier
-16 octobre
-15 juin
 
+1981
+1986
+2004
 1981
 1981
 1983
@@ -634,15 +630,19 @@ Entrée en vigueur
 1983
 1981
 1983
+2005
 1981
 1994
+2007
 1981
+2005
 1984
 1981
 1981
 1992
 1991
 1984
+2005
 1986
 2001
 1998
@@ -653,203 +653,241 @@ Entrée en vigueur
 1981
 1990
 1985
-1985
-1982
-1981
-1981
-1986
-1982
-1984
-
-0.747.363.331
 
 Sauvegarde de la vie humaine en mer – Prot. de 1978
+
+0.747.363.331
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
-
-Portugal
-7 novembre
-République tchèque
-19 octobre
-Royaume-Uni
-5 novembre
-Bermudes
-8 juin
-Gibraltar
-1er novembre
-Ile de Man
-9 avril
-Iles Cayman
-9 mai
-Russie
-12 mai
-Sainte-Lucie
-20 mai
-Saint-Kitts-et-Nevis
-11 juin
-Saint-Vincent-et-les Grenadines13 juillet
-Samoa
-14 mars
-Sao Tomé-et-Principe
-29 octobre
-Sénégal
-16 janvier
-Serbie-et-Monténégro
-27 avril
-Seychelles
-10 mai
-Singapour
-1er juin
-Slovaquie
-30 janvier
-Slovénie
-12 novembre
-Suède
-21 décembre
-Suisse
-1er avril
-Syrie
-20 juillet
-Togo
-19 juillet
-Tonga
-18 septembre
-Tunisie
-6 août
-Tuvalu
-30 juin
-Ukraine
-16 juillet
-Uruguay
-30 avril
-Vanuatu
-28 juillet
-Vietnam
-12 octobre
-*
-a
-
-b
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
-1983 A
-1993 S
-1979
-1988
-1988
-1985
-1988
-1981 A
-2004 A
-2004
-1987 A
-1997 A
-1998 A
-1997 A
-1992 S
-1988 A
-1984 A
-1995 S
-1992 S
-1979
-1982 A
-2001 A
-1989 A
-2003 A
-1980 A
-2004 A
-1992 A
-1979 A
-1982 A
-1992 A
+Pakistan
+Panama
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Pologne
+Portugal*
+République tchèque
+Roumanie
+Royaume-Uni
+Bermudes
+Gibraltar
+Ile de Man
+Iles Cayman
+Russie
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Singapour
+Slovaquie
+Slovénie
+Suède
+Suisse
+Syrie
+Togo
+Tonga
+Tunisie
+Tuvalu
+Ukraine
+Uruguay
 
-7 février
-1er janvier
-1er mai
-23 juin
-1er décembre
-1er juillet
-23 juin
-12 août
-20 août
-11 septembre
-13 octobre
-14 juin
-29 janvier
-16 avril
-1er mai
-10 août
-1er septembre
-1er janvier
-25 juin
-1er mai
-1er juillet
-20 octobre
+10 avril
+1985 A
+14 juillet
+1982 A
+8 juillet
+1980
+8 juillet
+1980
+24 décembre 1985
+16 juillet
+1982 A
+15 mars
+1984
+7 novembre 1983 A
 19 octobre
-18 décembre
-1er mai
-30 septembre
-16 octobre
-1er mai
-28 octobre
-12 janvier
-
-1984
-1993
-1981
+1993 S
+14 janvier
+2008 A
+5 novembre 1979
+8 juin
 1988
-1988
+1er novembre 1988
+9 avril
 1985
+9 mai
 1988
-1981
+12 mai
+1981 A
+11 juin
 2004
-2004
-1987
-1997
-1999
-1997
-1981
-1988
-1984
-1993
-1991
-1981
-1982
-2001
-1989
-2003
-1981
-2004
-1992
-1981
-1982
-1993
+20 mai
+2004 A
+13 juillet
+1987 A
+14 mars
+1997 A
+29 octobre
+1998 A
+16 janvier
+1997 A
+27 avril
+1992 S
+10 mai
+1988 A
+1er juin
+1984 A
+30 janvier
+1995 S
+12 novembre 1992 S
+21 décembre 1979
+1er avril
+1982 A
+20 juillet
+2001 A
+19 juillet
+1989 A
+18 septembre 2003 A
+6 août
+1980 A
+30 juin
+2004 A
+16 juillet
+1992 A
+30 avril
+1979 A
 
-Réserves et déclarations, voir ci-après.
-Du 25 nov. 1981 au 30 juin 1997, le prot. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997,
-la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 24 août 1999 au 19 déc. 1999, le prot. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 10 déc. 1999, le prot. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
+10 juillet
+1985
+14 octobre
+1982
+1er mai
+1981
+1981
+1er mai
+1er janvier
+1986
+16 octobre
+1982
+15 juin
+1984
+7 février
+1984
+1er janvier
+1993
+14 avril
+2008
+1981
+1er mai
+23 juin
+1988
+1er décembre 1988
+1er juillet
+1985
+23 juin
+1988
+12 août
+1981
+11 septembre 2004
+20 août
+2004
+13 octobre
+1987
+14 juin
+1997
+29 janvier
+1999
+16 avril
+1997
+1er mai
+1981
+10 août
+1988
+1er septembre 1984
+1er janvier
+1993
+25 juin
+1991
+1er mai
+1981
+1er juillet
+1982
+20 octobre
+2001
+19 octobre
+1989
+18 décembre 2003
+1er mai
+1981
+30 septembre 2004
+16 octobre
+1992
+1er mai
+1981
 
 7
 
 0.747.363.331
 
-Déclarations
-Nouvelle-Zélande
-Le protocole n’est pas applicable à Tokelau.
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Vanuatu
+Vietnam
+
+28 juillet
+12 octobre
+
+*
+
+a
+
+b
 
 8
 
-Navigation
+Entrée en vigueur
+
+1982 A
+1992 A
+
+28 octobre
+12 janvier
+
+1982
+1993
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation maritime internationale
+(OMI): http://www.imo.org (voir 'Legal') ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 24 août 1999 au 19 déc. 1999, le protocole était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 10 déc. 1999, le protocole est également applicable
+à la RAS Macao à partir du 20 déc. 1999.

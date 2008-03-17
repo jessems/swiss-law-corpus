@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2004-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20041117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20041117-it-pdf-a.pdf"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20080318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20080318-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Londra il 17 febbraio 1978
 Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982
 Entrato in vigore per la Svizzera il 1° luglio 1982
 
-(Stato 15 marzo 2005)
+(Stato 14 aprile 2008)
 
 Le Parti contraenti del presente Protocollo,
 Essendo Parti contraenti della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare, stipulata a Londra il 1° novembre 1974,2
@@ -57,7 +57,7 @@ Raccolta.
 RS 0.747.363.33
 3
 Il testo di questo allegato non è pubblicato nella RU. Si possono ottenere degli esemplari
-presso l'UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 1
 
@@ -176,7 +176,7 @@ Fatto a Londra il diciassette febbraio millenovecentosettantotto.
 
 Salvaguardia della vita umana in mare
 
-Campo d’applicazione del protocollo il 17 novembre 2004
+Campo d'applicazione il 14 aprile 20085
 Stati partecipanti
 
 Ratifica
@@ -202,6 +202,7 @@ Brasile
 Brunei
 Bulgaria
 Cambogia
+Ceca, Repubblica
 Cile
 Cina
 Hong Konga
@@ -219,12 +220,6 @@ Dominica
 Egitto
 Emirati Arabi Uniti
 Estonia
-Etiopia
-Figi
-Finlandia
-Francia
-Germania
-Ghana
 
 7 giugno
 3 novembre
@@ -244,6 +239,7 @@ Ghana
 23 ottobre
 2 novembre
 28 novembre
+19 ottobre
 15 luglio
 17 dicembre
 5 giugno
@@ -261,12 +257,8 @@ Ghana
 7 agosto
 15 dicembre
 16 dicembre
-3 gennaio
-28 luglio
-30 aprile
-21 dicembre
-6 giugno
-19 maggio
+
+5
 
 Entrata in vigore
 
@@ -288,6 +280,7 @@ Entrata in vigore
 1986 A
 1983 A
 1994 A
+1993 S
 1992 A
 1982 A
 1997
@@ -305,12 +298,6 @@ Entrata in vigore
 1986 A
 1983 A
 1991 A
-1986 A
-2004 A
-1981 A
-1979
-1980
-1983 A
 
 7 settembre
 3 febbraio
@@ -330,6 +317,7 @@ Entrata in vigore
 23 gennaio
 2 febbraio
 28 febbraio
+1° gennaio
 15 ottobre
 17 marzo
 1° luglio
@@ -347,12 +335,6 @@ Entrata in vigore
 7 novembre
 15 marzo
 16 marzo
-3 aprile
-28 ottobre
-1° maggio
-1° maggio
-1° maggio
-19 agosto
 
 2004
 1984
@@ -372,6 +354,7 @@ Entrata in vigore
 1987
 1984
 1995
+1993
 1992
 1983
 1997
@@ -389,12 +372,10 @@ Entrata in vigore
 1986
 1984
 1992
-1986
-2004
-1981
-1981
-1981
-1983
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 5
 
 0.747.363.331
@@ -408,6 +389,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Etiopia
+Figi
+Finlandia
+Francia
+Germania*
+Ghana
+Giamaica
 Giappone
 Grecia
 Grenada
@@ -424,13 +412,16 @@ Isole Marshall
 Israele
 Italia
 Kazakstan
+Kiribati
 Kuwait
+Lettonia
 Libano
 Liberia
 Libia
 Lituania
 Lussemburgo
 Malaysia
+Maldive
 Malta
 Marocco
 Mauritania
@@ -439,20 +430,14 @@ Myanmar
 Namibia
 Nigeria
 Norvegia
-Nuova Zelanda*
-Oman
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Perù
-Polonia
-Portogallo
-Regno Unito
-Bermuda
-Gibilterra
 
+3 gennaio
+28 luglio
+30 aprile
+21 dicembre
+6 giugno
+19 maggio
+17 agosto
 15 maggio
 17 luglio
 28 giugno
@@ -469,13 +454,16 @@ Gibilterra
 21 agosto
 1° ottobre
 7 marzo
+5 febbraio
 29 giugno
+5 agosto
 29 novembre
 28 ottobre
 2 luglio
 4 dicembre
 14 febbraio
 19 ottobre
+20 maggio
 8 agosto
 30 gennaio
 24 novembre
@@ -484,24 +472,18 @@ Gibilterra
 27 novembre
 13 novembre
 25 marzo
-23 febbraio
-25 aprile
-8 luglio
-8 luglio
-24 dicembre
-10 aprile
-14 luglio
-16 luglio
-15 marzo
-7 novembre
-5 novembre
-8 giugno
-1° novembre
 
 6
 
 Entrata in vigore
 
+1986 A
+2004 A
+1981 A
+1979
+1980
+1983 A
+2005 A
 1980 A
 1981 A
 2004 A
@@ -518,13 +500,16 @@ Entrata in vigore
 1981 A
 1982 A
 1994 A
+2007 A
 1979 A
+2005 A
 1983 A
 1980
 1981 A
 1991 A
 1991 A
 1983 A
+2005 A
 1986 A
 2001 A
 1997 A
@@ -533,20 +518,14 @@ Entrata in vigore
 2000 A
 1984 A
 1981 A
-1990 A
-1985 A
-1980
-1980
-1985
-1985 A
-1982 A
-1982 A
-1984
-1983 A
-1979
-1988
-1988
 
+3 aprile
+28 ottobre
+1° maggio
+1° maggio
+1° maggio
+19 agosto
+17 agosto
 1° maggio
 17 ottobre
 28 settembre
@@ -563,13 +542,16 @@ Entrata in vigore
 21 novembre
 1° gennaio
 7 giugno
+5 maggio
 1° maggio
+5 novembre
 29 febbraio
 1° maggio
 2 ottobre
 4 marzo
 14 maggio
 19 gennaio
+20 agosto
 8 novembre
 30 aprile
 24 febbraio
@@ -578,20 +560,14 @@ Entrata in vigore
 27 febbraio
 13 febbraio
 1° maggio
-23 maggio
-25 luglio
-1° maggio
-1° maggio
-1° gennaio
-10 luglio
-14 ottobre
-16 ottobre
-15 giugno
-7 février
-1° maggio
-23 giugno
-1° dicembre
 
+1986
+2004
+1981
+1981
+1981
+1983
+2005
 1981
 1981
 2004
@@ -608,13 +584,16 @@ Entrata in vigore
 1981
 1983
 1994
+2007
 1981
+2005
 1984
 1981
 1981
 1992
 1991
 1984
+2005
 1986
 2001
 1998
@@ -623,19 +602,6 @@ Entrata in vigore
 2001
 1985
 1981
-1990
-1985
-1981
-1981
-1986
-1985
-1982
-1982
-1984
-1984
-1981
-1988
-1988
 
 0.747.363.331
 
@@ -648,9 +614,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Nuova Zelanda*
+Oman
+Paesi Bassi
+Antille olandesi
+Aruba
+Pakistan
+Panama
+Perù
+Polonia
+Portogallo*
+Regno Unito
+Bermuda
+Gibilterra
 Isola di Man
 Isole Caimane
-Repubblica Ceca
+Romania
 Russia
 Saint Kitts e Nevis
 Saint Lucia
@@ -659,7 +640,7 @@ Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
 Siria
 Slovacchia
@@ -675,77 +656,97 @@ Tunisia
 Tuvalu
 Ucraina
 Ungheria
-Uruguay
-Vanuatu
-Vietnam
 
-9 aprile
-9 maggio
-19 ottobre
-12 maggio
-11 giugno
-20 maggio
-13 luglio
-14 marzo
-29 ottobre
-10 maggio
-16 gennaio
-27 aprile
-1° giugno
-20 luglio
-30 gennaio
-12 novembre
-30 aprile
-12 agosto
-11 gennaio
-21 dicembre
-1° aprile
-19 luglio
-18 settembre
-6 agosto
-30 giugno
-16 luglio
-3 febbraio
-30 aprile
-28 luglio
-12 ottobre
-
-Entrata in vigore
-
-1985
-1988
-1993 S
-1981 A
-2004
-2004 A
-1987 A
-1997 A
-1998 A
-1988 A
-1997 A
-1992 S
-1984 A
-2001 A
-1995 S
-1992 S
-1980 A
+23 febbraio
+1990 A
+25 aprile
+1985 A
+8 luglio
 1980
+8 luglio
+1980
+24 dicembre 1985
+10 aprile
+1985 A
+14 luglio
 1982 A
-1979
+16 luglio
 1982 A
-1989 A
-2003 A
-1980 A
+15 marzo
+1984
+7 novembre 1983 A
+5 novembre 1979
+8 giugno
+1988
+1° novembre 1988
+9 aprile
+1985
+9 maggio
+1988
+14 gennaio
+2008 A
+12 maggio
+1981 A
+11 giugno
+2004
+20 maggio
 2004 A
-1992 A
+13 luglio
+1987 A
+14 marzo
+1997 A
+29 ottobre
+1998 A
+10 maggio
+1988 A
+16 gennaio
+1997 A
+27 aprile
+1992 S
+1° giugno
+1984 A
+20 luglio
+2001 A
+30 gennaio
+1995 S
+12 novembre 1992 S
+30 aprile
+1980 A
+12 agosto
+1980
+11 gennaio
 1982 A
-1979 A
+21 dicembre 1979
+1° aprile
 1982 A
+19 luglio
+1989 A
+18 settembre 2003 A
+6 agosto
+1980 A
+30 giugno
+2004 A
+16 luglio
 1992 A
+3 febbraio
+1982 A
 
+23 maggio
+25 luglio
+1° maggio
+1° maggio
+1° gennaio
+10 luglio
+14 ottobre
+16 ottobre
+15 giugno
+7 febbraio
+1° maggio
+23 giugno
+1° dicembre
 1° luglio
 23 giugno
-1° gennaio
+14 aprile
 12 agosto
 11 settembre
 20 agosto
@@ -770,13 +771,23 @@ Entrata in vigore
 30 settembre
 16 ottobre
 3 maggio
-1° maggio
-28 ottobre
-12 gennaio
 
+1990
+1985
+1981
+1981
+1986
+1985
+1982
+1982
+1984
+1984
+1981
+1988
+1988
 1985
 1988
-1993
+2008
 1981
 2004
 2004
@@ -801,14 +812,49 @@ Entrata in vigore
 2004
 1992
 1982
+
+7
+
+0.747.363.331
+
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay
+Vanuatu
+Vietnam
+
+30 aprile
+28 luglio
+12 ottobre
+
+*
+
+Entrata in vigore
+
+1979 A
+1982 A
+1992 A
+
+1° maggio
+28 ottobre
+12 gennaio
+
 1981
 1982
 1993
 
-*
-
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
+consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
+(IMO): http://www.imo.org (vedi 'Legal') oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 5 giu. 1997, il protocollo è applicabile anche alla
@@ -819,16 +865,4 @@ diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Ci
 In virtù della dichiarazione cinese del 10 dic. 1999, il Protocollo è applicabile anche alla
 RAS Macao dal 20 dic. 1999.
 
-a
-
-7
-
-0.747.363.331
-
-Dichiarazioni
-Nuova Zelanda
-Il protocollo non s’applica a Tokelau.
-
 8
-
-Navigazione
