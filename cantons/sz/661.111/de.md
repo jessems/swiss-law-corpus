@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "661.111"
 title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-09-21"
-source: "https://www.lexfind.ch/tolv/83188/de"
+version: "2008-03-20"
+source: "https://www.lexfind.ch/tolv/83190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf-layout"
 ---
@@ -136,7 +136,9 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 - c) Reisekosten Fr. 3 000.--
 
-<sup>2</sup> Für folgende ausbildungsbedingten Ausgaben werden die nachstehenden Pauschalen pro Jahr angerechnet:
+<sup>2</sup> Für obligatorische Fremdsprachaufenthalte wird eine Pauschale von Fr. 500.- pro Woche angerechnet.
+
+<sup>3</sup> Für folgende ausbildungsbedingten Ausgaben werden die nachstehenden Pauschalen pro Jahr angerechnet:
 
 - a) Schulmaterial:
 
@@ -152,7 +154,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 |  | - bis 20-jährig | Fr. 1 800.-- |
 |  | - ab 20-jährig | Fr. 2 400.-- |
 
-<sup>3</sup> Für jedes Kind, zu dessen Unterhalt die auszubildende
+<sup>4</sup> Für jedes Kind, zu dessen Unterhalt die auszubildende
 
 | Person verpflichtet ist, werden angerechnet | Fr. | 4 000.-- |
 |---|---|---|
@@ -172,6 +174,13 @@ Fallen Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses an, wi
 
 <sup>2</sup> Für den Besuch ausländischer Ausbildungsstätten werden höhere Kosten nur dann angerechnet, wenn der Auslandaufenthalt zwingender Bestandteil einer in der Schweiz besuchten Ausbildung ist oder wenn die Ausbildungsmöglichkeit in der Schweiz nicht besteht.
 
+###### § 13a[^6] d) Obligatorische Fremdsprachaufenthalte
+
+Für obligatorische Fremdsprachaufenthalte wird die Pauschale berücksichtigt, wenn:
+
+- a) der Sprachaufenthalt innerhalb eines Jahres vor Aufnahme des Studiums oder während des Studiums absolviert wird, und
+- b) die Immatrikulationsbestätigung, die Aufnahmebestätigung der entsprechenden Sprachschule und deren Schulgeldquittung vorgewiesen werden.
+
 ###### § 14 Höhe der Stipendien
 
 Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
@@ -180,7 +189,7 @@ Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
 - b) Fr. 13 000.-- für Ausbildungen der Tertiär- und Quartärstufe;
 - c) Sie erhöhen sich für jedes in der Unterhaltspflicht der auszubildenden Person stehende Kind um Fr. 3 000.--.
 
-###### § 15[^6] Studiendarlehen
+###### § 15[^7] Studiendarlehen
 
 <sup>1</sup> Als Ergänzung zu Stipendien können Darlehen gewährt werden, wenn die Höhe des Stipendiums den ausgewiesenen Bedarf nicht zu decken vermag, auf Grund des berechneten Betrages kein Stipendium ausgerichtet werden kann, die vorausgesetzten Einnahmen aus anerkennenswerten Gründen nicht erzielt werden können oder die Beendigung der Ausbildung kurz bevor steht, die übliche Ausbildungsdauer aber bereits überschritten ist.
 
@@ -226,19 +235,19 @@ Das Amt für Berufsbildung entscheidet über die Gesuche um Ausbildungsbeiträge
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 19[^7] Übergangsbestimmung zur Änderung vom 11. September 2007
+###### § 19[^8] Übergangsbestimmung zur Änderung vom 11. September 2007 und vom 11. März 2008.
 
 Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach dem 1. Juli 2007 werden nach den geänderten Bestimmungen berechnet.
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^8] vom 28. Oktober 1986 wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^9] vom 28. Oktober 1986 wird aufgehoben.
 
 ###### § 21 Inkrafttreten
 
 <sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^9]
+<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^10]
 
 # Anhang 1
 
@@ -250,12 +259,13 @@ Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^
 
 Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 800.--.
 
-[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) und vom 11. September 2007 (GS 21-143).
+[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS 21-143) und vom 11. März 2008 (GS 22-2).
 [^2]: SRSZ 661.110.
 [^3]: Abs. 1 und Abs. 3 Bst. c in der Fassung vom 11. September 2007.
 [^4]: Abs. Bst. b in der Fassung vom 11. September 2007.
-[^5]: Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
-[^6]: Abs. 4 neue eingefügt am 29. Juni 2004.
-[^7]: Fassung vom 11. September 2007; Abs. 2 wird aufgehoben.
-[^8]: GS 17-607.
-[^9]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117) und vom 11. September 2007 am 21. September 2007 (Abl 2007 1706) in Kraft getreten.
+[^5]: Abs. 2 neu eingefügt am 11. März 2008; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+[^6]: Neu eingefügt am 11. März 2008.
+[^7]: Abs. 4 neue eingefügt am 29. Juni 2004.
+[^8]: Fassung vom 11. März 2008.
+[^9]: GS 17-607.
+[^10]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117), vom 11. September 2007 am 21. September 2007 (Abl 2007 1706) und vom 11. März 2008 am 20. März 2008 (Abl 2008 657) in Kraft getreten.
