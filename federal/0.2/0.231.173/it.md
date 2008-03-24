@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Convenzione del 21 maggio 1974 relativa alla distribuzione dei segnali portatori di programmi trasmessi via satellite"
 lang: "it"
-version: "2003-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20031118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20031118-it-pdf-a.pdf"
+version: "2008-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20080325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20080325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 2 marzo 2004)
+(Stato 25 marzo 2008)
 
 Gli Stati contraenti,
 constatando che l’utilizzazione di satelliti per la distribuzione di segnali portatori di
@@ -48,7 +48,7 @@ a trasmettere dei programmi;
 
 RU 1993 2725; FF 1989 III 413
 1
-Stabilito in virtù dell’articolo 12 paragrafo 2.
+Stabilito in virtù dell’art. 12 par. 2.
 2
 Art. 1 cpv. 1 lett. d del DF deL 4 giu. 1992 (RU 1993 2634).
 3
@@ -136,9 +136,10 @@ per impedire qualunque abuso di monopolio.
 Art. 8
 1. Fatta eccezione per le disposizioni dei paragrafi 2) e 3), non è ammessa alcuna
 riserva alla presente convenzione.
-2. Ciascuno Stato contraente, la cui legislazione nazionale, in vigore alla data del 21
-maggio 1974, lo preveda, può, mediante notifica scritta depositata presso il Segretario generale dell’Organizzazione delle Nazioni Unite, dichiarare che per la sua
-applicazione la condizione prevista all’articolo 2 paragrafo 1) («nel caso in cui
+2. Ciascuno Stato contraente, la cui legislazione nazionale, in vigore alla data del
+21 maggio 1974, lo preveda, può, mediante notifica scritta depositata presso il
+Segretario generale dell’Organizzazione delle Nazioni Unite, dichiarare che per la
+sua applicazione la condizione prevista all’articolo 2 paragrafo 1) («nel caso in cui
 l’organismo di origine appartenga ad un altro Stato contraente»), verrà considerata
 come sostituita dalla seguente condizione: «nel caso in cui i segnali emessi provengano dal territorio di un altro Stato contraente».
 3
@@ -236,7 +237,7 @@ Fatto a Bruxelles il 21 maggio 1974.
 
 Diritti d’autore
 
-Campo di applicazione della convenzione il 18 novembre 2003
+Campo d'applicazione 25 marzo 20085
 Stati partecipanti
 
 Ratifica
@@ -247,136 +248,175 @@ successione (S)
 Armenia
 Australia
 Austria
+Bahrein
 Bosnia e Erzegovina
 Costa Rica
 Croazia
 Germania*
 Giamaica
 Grecia
+Honduras
 Italia*
 Kenya
 Macedonia
 Marocco
 Messico
+Montenegro
 Nicaragua
+Oman
 Panama
 Perù
 Portogallo
+Ruanda
 Russia
-Serbia e Montenegro
+Serbia
+Singapore
 Slovenia
 Stati Uniti
 Svizzera
+Togo
 Trinidad e Tobago*
+Vietnam
 
 13 settembre
 26 luglio
 6 maggio
+1° febbraio
 12 gennaio
 25 marzo
 26 luglio
 25 maggio
 12 ottobre
 22 luglio
+7 gennaio
 7 aprile
 6 gennaio
 2 settembre
 31 marzo
 18 marzo
+23 ottobre
 1° dicembre
+18 dicembre
 25 giugno
 7 maggio
 11 dicembre
+25 aprile
 20 ottobre
 12 marzo
+27 gennaio
 3 novembre
 7 dicembre
 24 giugno
+10 marzo
 1° agosto
-
-*
-
-6
+12 ottobre
 
 Entrata in vigore
 
 1993 A
 1990 A
 1982
+2007 A
 1994 S
 1999 A
 1993 S
 1979
 1999 A
 1991 A
+2008 A
 1981
 1976
 1997 S
 1983
 1976
+2006 S
 1975 A
+2007 A
 1985 A
 1985 A
 1995 A
+2001 A
 1988 A
 2001 S
+2005 A
 1992 S
 1984
 1993
+2003 A
 1996 A
+2005 A
 
-13 dicembre
+13 dicembre 1993
 26 ottobre
-6 agosto
-6 marzo
-25 giugno
-8 ottobre
-25 agosto
-12 gennaio
-22 ottobre
-7 luglio
-25 agosto
-17 novembre
-30 giugno
-25 agosto
-25 agosto
-25 settembre
-7 agosto
-11 marzo
-20 gennaio
-27 aprile
-25 giugno
-7 marzo
-24 settembre
-1° novembre
-
-1993
 1990
+6 agosto
 1982
+1° maggio
+2007
+6 marzo
 1992
+25 giugno
 1999
+8 ottobre
 1991
+25 agosto
 1979
+12 gennaio
 2000
+22 ottobre
 1991
+7 aprile
+2008
+7 luglio
 1981
+25 agosto
 1979
-1991
+17 novembre 1991
+30 giugno
 1983
+25 agosto
 1979
+3 giugno
+2006
+25 agosto
 1979
+18 marzo
+2008
+25 settembre 1985
+7 agosto
 1985
-1985
+11 marzo
 1996
+25 luglio
+2001
+20 gennaio
 1989
+27 aprile
 1992
+27 aprile
+2005
+25 giugno
 1991
+7 marzo
 1985
-1993
-1996
+24 settembre 1993
+10 giugno
+2003
+1° novembre 1996
+12 gennaio
+2006
 
-Riserve e dichiarazioni vedi qui appresso
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet della Organizzazione mondiale della proprietà intellettuale:
-www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+*
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul Sito Internet della Organizzazione mondiale della proprietà
+intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+5
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+6

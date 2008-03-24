@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Übereinkommen vom 21. Mai 1974 über die Verbreitung der durch Satelliten übertragenen programmtragenden Signale"
 lang: "de"
-version: "2003-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20031118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20031118-de-pdf-a.pdf"
+version: "2008-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20080325/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20080325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 2. März 2004)
+(Stand am 25. März 2008)
 
 Die Vertragsstaaten,
 im Bewusstsein, dass die Verwendung von Satelliten für die Verbreitung programmtragender Signale sowohl im Umfang als auch in der geographischen Reichweite
@@ -116,8 +116,8 @@ oder,
 
 iii) falls es sich um das Hoheitsgebiet eines Vertragsstaats handelt, der nach der
 bestehenden Übung der Generalversammlung der Vereinten Nationen als
-Entwicklungsland angesehen wird, ein von den ausgestrahlten Signalen getragenes Programm tragen, vorausgesetzt, dass die Verbreitung ausschliesslich zu Zwecken des Unterrichts, einschliesslich der Erwachsenenbildung,
-oder der wissenschaftlichen Forschung geschieht.
+Entwicklungsland angesehen wird, ein von den ausgestrahlten Signalen
+getragenes Programm tragen, vorausgesetzt, dass die Verbreitung ausschliesslich zu Zwecken des Unterrichts, einschliesslich der Erwachsenenbildung, oder der wissenschaftlichen Forschung geschieht.
 Art. 5
 Kein Vertragsstaat ist verpflichtet, dieses Übereinkommen auf Signale anzuwenden,
 die vor dem Inkrafttreten dieses Übereinkommens für den betreffenden Staat ausgestrahlt worden sind.
@@ -141,18 +141,23 @@ Urheberrecht
 
 die Signale vom Hoheitsgebiet eines anderen Vertragsstaats aus ausgestrahlt werden» ersetzt angesehen werden.
 (3) a) Jeder Vertragsstaat, der am 21. Mal 1974 den Schutz hinsichtlich der
-Verbreitung von programmtragenden Signalen durch Draht, Kabel oder andere ähnliche Verbindungsmittel an einen öffentlichen Abonnentenkreis beschränkt oder ausschliesst, kann durch eine beim Generalsekretär der Vereinten Nationen zu hinterlegende schriftliche Notifikation erklären, dass er,
-soweit und solange seine innerstaatlichen Rechtsvorschriften den Schutz beschränken oder ausschliessen, dieses Übereinkommen auf solche Verbreitungen nicht anwenden wird.
+Verbreitung von programmtragenden Signalen durch Draht, Kabel oder
+andere ähnliche Verbindungsmittel an einen öffentlichen Abonnentenkreis
+beschränkt oder ausschliesst, kann durch eine beim Generalsekretär der Vereinten Nationen zu hinterlegende schriftliche Notifikation erklären, dass er,
+soweit und solange seine innerstaatlichen Rechtsvorschriften den Schutz
+beschränken oder ausschliessen, dieses Übereinkommen auf solche Verbreitungen nicht anwenden wird.
 b)
 
 Jeder Staat, der eine Notifikation nach Buchstabe a) hinterlegt hat, hat dem
 Generalsekretär der Vereinten Nationen jede Änderung seiner innerstaatlichen Rechtsvorschriften, durch die der Vorbehalt nach dem genannten
-Buchstaben unanwendbar oder in seiner Tragweite eingeschränkt wird, innerhalb von sechs Monaten nach ihrem Inkrafttreten schriftlich zu notifizieren.
+Buchstaben unanwendbar oder in seiner Tragweite eingeschränkt wird,
+innerhalb von sechs Monaten nach ihrem Inkrafttreten schriftlich zu notifizieren.
 
 Art. 9
 (1) Dieses Übereinkommen wird beim Generalsekretär der Vereinten Nationen
 hinterlegt. Es liegt bis zum 31. März 1975 für jeden Staat zur Unterzeichnung auf,
-der Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in Beziehung gebrachten Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder Vertragspartei des Statuts des Internationalen Gerichtshofs3 ist.
+der Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in
+Beziehung gebrachten Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder Vertragspartei des Statuts des Internationalen Gerichtshofs3 ist.
 (2) Dieses Übereinkommen bedarf der Ratifikation oder Annahme durch die Unterzeichnerstaaten. Es steht jedem der in Absatz 1 bezeichneten Staaten zum Beitritt
 offen.
 (3) Die Ratifikations-, Annahme- oder Beitrittsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -198,14 +203,14 @@ ii)
 
 die Hinterlegung von Ratifikations-, Annahme- oder Beitrittsurkunden;
 
-iii) den Tag des Inkrafttretens dieses Übereinkommens nach Artikel 10 Absatz
-1;
+iii) den Tag des Inkrafttretens dieses Übereinkommens nach Artikel 10 Absatz 1;
 iv) die Hinterlegung jeder Notifikation nach Artikel 2 Absatz 2 oder nach Artikel 8 Absatz 2 oder 3 sowie ihren Wortlaut;
 v)
 
 den Eingang der Notifikationen von Kündigungen.
 
-(4) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 9 Absatz 1 bezeichneten Staaten zwei beglaubigte Abschriften dieses Übereinkommens.
+(4) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 9
+Absatz 1 bezeichneten Staaten zwei beglaubigte Abschriften dieses Übereinkommens.
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Übereinkommen unterschrieben.
 Geschehen zu Brüssel am 21. Mai 1974.
@@ -217,19 +222,24 @@ Geschehen zu Brüssel am 21. Mai 1974.
 
 Urheberrecht
 
-Geltungsbereich des Übereinkommens am 18. November 2003
+Geltungsbereich des Übereinkommens am 25. März 20084
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Armenien
 Australien
+Bahrain
 Bosnien und Herzegowina
 Costa Rica
 Deutschland*
 Griechenland
+Honduras
 Italien*
 Jamaika
 Kenia
@@ -237,126 +247,152 @@ Kroatien
 Marokko
 Mazedonien
 Mexiko
+Montenegro
 Nicaragua
+Oman
 Österreich
 Panama
 Peru
 Portugal
+Ruanda
 Russland
 Schweiz
 Serbien und Montenegro
+Singapur
 Slowenien
+Togo
 Trinidad und Tobago*
 Vereinigte Staaten
+Vietnam
 
-13. September
+13. September 1993 B
 26. Juli
+1990 B
+1. Februar
+2007 B
 12. Januar
+1994 N
 25. März
+1999 B
 25. Mai
+1979
 22. Juli
+1991 B
+7. Januar
+2008 B
 7. April
+1981
 12. Oktober
+1999 B
 6. Januar
+1976
 26. Juli
+1993 N
 31. März
-2. September
+1983
+2. September 1997 N
 18. März
-1. Dezember
+1976
+23. Oktober
+2006 N
+1. Dezember 1975 B
+18. Dezember 2007 B
 6. Mai
+1982
 25. Juni
+1985 B
 7. Mai
-11. Dezember
+1985 B
+11. Dezember 1995 B
+25. April
+2001 B
 20. Oktober
+1988 B
 24. Juni
+1993
 12. März
-3. November
+2001 N
+27. Januar
+2005 B
+3. November 1992 N
+10. März
+2003 B
 1. August
-7. Dezember
+1996 B
+7. Dezember 1984
+12. Oktober
+2005 B
+
+13. Dezember 1993
+26. Oktober
+1990
+1. Mai
+2007
+6. März
+1992
+25. Juni
+1999
+25. August
+1979
+22. Oktober
+1991
+7. April
+2008
+7. Juli
+1981
+12. Januar
+2000
+25. August
+1979
+8. Oktober
+1991
+30. Juni
+1983
+17. November 1991
+25. August
+1979
+3. Juni
+2006
+25. August
+1979
+18. März
+2008
+6. August
+1982
+25. September 1985
+7. August
+1985
+11. März
+1996
+25. Juli
+2001
+20. Januar
+1989
+24. September 1993
+27. April
+1992
+27. April
+2005
+25. Juni
+1991
+10. Juni
+2003
+1. November 1996
+7. März
+1985
+12. Januar
+2006
 
 *
-
-6
-
-In-Kraft-Treten
-
-1993 B
-1990 B
-1994 N
-1999 B
-1979
-1991 B
-1981
-1999 B
-1976
-1993 N
-1983
-1997 N
-1976
-1975 B
-1982
-1985 B
-1985 B
-1995 B
-1988 B
-1993
-2001 N
-1992 N
-1996 B
-1984
-
-13. Dezember
-26. Oktober
-6. März
-25. Juni
-25. August
-22. Oktober
-7. Juli
-12. Januar
-25. August
-8. Oktober
-30. Juni
-17. November
-25. August
-25. August
-6. August
-25. September
-7. August
-11. März
-20. Januar
-24. September
-27. April
-25. Juni
-1. November
-7. März
-
-1993
-1990
-1992
-1999
-1979
-1991
-1981
-2000
-1979
-1991
-1983
-1991
-1979
-1979
-1982
-1985
-1985
-1996
-1989
-1993
-1992
-1991
-1996
-1985
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Eigentum: http://www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+6
