@@ -1,20 +1,20 @@
 ---
 jurisdiction: "NW"
 number: "826.121"
-title: "Sömmerungsvorschriften 2007"
+title: "Sömmerungsvorschriften 2008"
 lang: "de"
-version: "2007-04-20"
-source: "https://www.lexfind.ch/tolv/63794/de"
+version: "2008-03-27"
+source: "https://www.lexfind.ch/tolv/63795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12183"
 format: "pdf"
 ---
 
-826.121 Sömmerungsvorschriften 2007
-vom 20. April 2007 1
+826.121 Sömmerungsvorschriften 2008
+vom 11. März 2008 1
 Die Gesundheits- und Sozialdirektion von Nidwalden,
 gestützt auf Art. 32 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995 (TSV) 2 und auf Art. 3 des
 kantonalen Gesetzes über das Veterinärwesen vom 27. April 1969 3 , auf Antrag des Kantonstierarztes von Nidwalden,
-erlässt folgende Sömmerungsvorschriften für das Jahr 2007:
+erlässt folgende Sömmerungsvorschriften für das Jahr 2008:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -79,7 +79,7 @@ hat.
 
 Werden Medikamente auf Vorrat bezogen, muss mit dem Tierarzt eine Tierarzneimittelvereinbarung abgeschlossen
 werden. Wird eine Tierarzneimittelvereinbarung abgeschlossen, muss der Tierarzt im Sömmerungsbetrieb während
-der Sömmerungsperiode mindestens einen Betriebsbesuch durchführen (TAMV Art. 10, Anhang 1). Bei
+der Sömmerungsperiode mindestens einen Betriebsbesuch durchführen (Art. 10 und Anhang 1 TAMV) 4 . Bei
 Medikamenten, die auf Vorrat bezogen oder zurückgegeben werden, müssen folgende Aufzeichnungen in einer
 Inventarliste vorgenommen werden:
 a)
@@ -124,21 +124,22 @@ Aufgaben des für den Sömmerungsbetrieb verantwortlichen Tierhalters
 
 Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter bezeichnen. Der verantwortliche Tierhalter ist
 zuständig für folgende Punkte:
-–
+1.
 
 Er muss die vorgeschriebenen Begleitdokumente, Tierlisten und Zeugnisse von den Tierhaltern am Tag der Auffuhr
-einziehen und ein Tierverzeichnis gemäss Artikel 8 der TSV erstellen. Das Tierverzeichnis enthält die Zu- und
+einziehen und ein Tierverzeichnis gemäss Artikel 8 der TSV 2 erstellen. Das Tierverzeichnis enthält die Zu- und
 Abgänge, die Kennzeichen sowie die Belegungs- und Sprungdaten.
 
-–
+2.
 
 Er muss allfällige Mutationen während der Sömmerungsperiode im Tierverzeichnis nachführen.
 
-–
+3.
 
 Ende der Sömmerung:
+a)
 
-–
+B)
 
 Er gibt die beim Auftrieb mitgebrachten Begleitdokumente wieder zurück unter folgenden Bedingungen:
 –
@@ -149,21 +150,19 @@ Es findet keine Handänderung statt und die Tiere gehen wieder in den Ursprungsb
 
 Die Ziffern 4 und 5 des Begleitdokumentes treffen unverändert zu.
 
-–
+b)
 
-Er bestätigt dies auf dem wiederverwendeten Begleitdokument mit seiner Unterschrift, dem Datum und der Notiz:
-Ziffern 4 und 5 treffen unverändert zu.
+Er bestätigt dies auf dem wiederverwendeten Begleitdokument mit seiner Unterschrift, dem Datum und der
+Notiz: Ziffern 4 und 5 treffen unverändert zu.
 
-–
+c)
 
 Treffen diese Vorgaben nicht zu, muss er ein neues Begleitdokument ausfüllen.
 
-–
+d)
 
-Er führt Mutationen auf den Tierlisten nach, unterschreibt sie an der dafür vorgesehenen Stelle und gibt sie mit den
-Begleitdokumenten zurück.
-
-B)
+Er führt Mutationen auf den Tierlisten nach, unterschreibt sie an der dafür vorgesehenen Stelle und gibt sie
+mit den Begleitdokumenten zurück.
 
 Begleitdokument / Tierliste
 
@@ -175,24 +174,25 @@ Klauentiere, die zur Sömmerung an andere Standorte des gleichen Betriebes verst
 Begleitdokument, sofern sie nicht mit Klauentieren aus anderen Betrieben in Kontakt kommen.
 C) Melden von Tierbewegungen an die TVD;
 Markierung von neugeborenen Tieren
-In der Sömmerungsperiode 2007 müssen keine Tierbewegungen zum und vom Sömmerungsbetrieb an die
-Tierverkehrsdatenbank gemeldet werden (unter solche Sömmerungsbetriebe fallen nur Betriebe, die nur während der
-Sömmerung bewirtschaftet werden).
-Auch Tiere, die im Ausland gesömmert werden, müssen 2007 bei der Tierverkehrsdatenbank nicht ab- und wieder
-angemeldet werden.
-Die Tierhalter müssen hingegen folgende Vorschriften einhalten:
+Sämtliche Tierbewegungen von Tieren der Rindergattung zu Sömmerungsbetrieben, Hirtenbetrieben,
+Gemeinschaftsweidebetrieben und zur Sömmerung im Ausland müssen an die Tierverkehrsdatenbank gemeldet werden.
+Die Informationen der Tierverkehrsdatenbank zu den verschiedenen Meldearten- und -möglichkeiten sind zu beachten.
+Die Tiereigentümer müssen auch folgende Vorschriften einhalten:
 –
 
-Markierung von Klauentieren (Rinder, Schafe, Ziegen, Schweine), die während der Sömmerung geboren werden;
+Markierung von Klauentieren (Rinder, Schafe, Ziegen, Schweine), die während der Sömmerung geboren werden,
 
 –
 
-Geburtsmeldung von Kälbern an die TVD;
+Geburtsmeldung von Kälbern an die TVD,
 
 –
 
 Melden von Tierbewegungen der Rinder an die TVD bei Verkäufen, Zukäufen, Schlachtungen oder Verenden.
 
+Im März bzw. April 2008 werden alle Sömmerungs- sowie alle Ganzjahresbetriebe direkt von der Betreiberin der
+Tierverkehrsdatenbank detailliert über die Anforderungen betreffend das TVD-Meldewesen informiert. Diese
+Informationen werden ebenfalls in der April-Ausgabe des Bauernblattes OW/NW/UR publiziert.
 III.
 
 SCHUTZMASSNAHMEN RINDVIEH
@@ -201,8 +201,8 @@ SCHUTZMASSNAHMEN RINDVIEH
 
 Dassellarven: Alpbewirtschafterinnen und Alpbewirtschafter dürfen eigenes oder fremdes Rindvieh auf ihren
 Weiden nur zulassen, wenn es frei von vertilgbaren Larven der Dasselfliege ist. Das Auftreten der Dasselkrankheit
-ist dem Kantonstierarzt zu melden. Tiere, die in den Kantonen Wallis, Waadt, Freiburg, Neuenburg oder Jura
 
+ist dem Kantonstierarzt zu melden. Tiere, die in den Kantonen Wallis, Waadt, Freiburg, Neuenburg oder Jura
 gesömmert werden, sind dem Kantonstierarzt zu melden. Um ein Einschleppen der Dasselkrankheit zu verhindern,
 werden diese Tiere gemäss Weisung des Kantonstierarztes im Herbst vorbeugend behandelt.
 2.
@@ -216,19 +216,28 @@ Weiterverbreitung zu treffen, insbesondere die Frucht und die Nachgeburt nach de
 vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen
 Standplatz mehrmals gründlich zu reinigen.
 
+3.
+
+BVD: In Sömmerungsbetrieben, in denen Rinder aus verschiedenen Tierhaltungen gehalten werden oder Kontakt
+zu Rindern anderer Tierhaltungen möglich ist, dürfen Tiere der Rindergattung nur verbracht werden, wenn sie
+negativ auf BVD getestet und mit einer speziellen Ohrmarke gekennzeichnet wurden. Verlorene BVD Ohrmarken
+sind zu ersetzen oder ein Ausdruck des Tierdetails aus der Tierverkehrsdatenbank ist beizulegen. Die für die Alp
+verantwortlichen Tierhalter sowie deren Alppersonal haben Tiere ohne negativen BVD Test bei der Alpauffuhr
+zurückzuweisen.
+
 IV.
 
 SCHUTZMASSNAHMEN SCHAFE
 
 1.
 
-Räude: Es dürfen nur Schafe auf Alpen des Kantons Nidwalden aufgetrieben werden, die aus Herden stammen,
-bei denen kein Verdacht auf Schafräude besteht oder die nicht wegen Schafräude mittels Verfügung des
+Räude: Es dürfen nur Schafe auf Alpen des Kantons Nidwalden aufgetrieben werden, die aus Herden stammen, bei
+denen kein Verdacht auf Schafräude besteht oder die nicht wegen Schafräude mittels Verfügung des
 Kantonstierarztes gesperrt (Sperre 1. Grades) sind. Verdächtige Herden werden bei der Alpauffuhr
 zurückgewiesen. Eine vorbeugende Behandlung der Schafe vor der Sömmerung gegen die Räude wird empfohlen.
-Der Kantonstierarzt kann diese gebietsweise anordnen (Art. 238 Abs. 3 TSV). Das Alppersonal hat den geringsten
-Räudeverdacht (Juckreiz, Wollausfall) dem zuständigen Kontrolltierarzt zu melden, der eine Untersuchung
-vornimmt.
+Der Kantonstierarzt kann diese gebietsweise anordnen (Art. 238 Abs. 3 TSV 2 ). Das Alppersonal hat den
+geringsten Räudeverdacht (Juckreiz, Wollausfall) dem zuständigen Kontrolltierarzt zu melden, der eine
+Untersuchung vornimmt.
 
 2.
 
@@ -262,7 +271,7 @@ beizulegen.
 
 2.
 
-Aborte: Jeder Abort ist dem Kontrolltierarzt zu melden.
+Jeder Abort ist dem Kontrolltierarzt zu melden.
 
 VI.
 
@@ -282,17 +291,18 @@ haftbar gemacht werden.
 
 2.
 
-Die Sömmerungsvorschriften für das Jahr 2007 treten mit der Veröffentlichung im Amtsblatt in Kraft und ersetzen
-diejenigen des Jahres 2006.
+Die Sömmerungsvorschriften für das Jahr 2008 treten mit der Veröffentlichung im Amtsblatt in Kraft und ersetzen
+diejenigen des Jahres 2007.
 
 3.
 
 Beschwerden gegen diese Vorschriften können binnen 20 Tagen beim Regierungsrat eingereicht werden.
 
 Endnoten
+
 1
 
-A 2007, 607
+A 2008, 589
 
 2
 
