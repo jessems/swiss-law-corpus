@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/4273/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/4276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -1333,10 +1333,9 @@ Kenntnis.
 E. Entschädigungen der Ratsmitglieder
 § 87
 1
-Sitzungsgeld
-Die Mitglieder des Grossen Rates beziehen für die Teilnahme
-a) an Plenumssitzungen ein Sitzungsgeld von Fr. 100.–;
-b) an Kommissionssitzungen ein Sitzungsgeld von Fr. 150.–. 2)
+Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungsgeld
+Sitzungen des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld
+von Fr. 150.–. 2)
 2
 Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr
 als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der
@@ -1345,9 +1344,9 @@ Mitglieder des Grossen Rates vom 16. Dezember 1986 3) bleibt vorbehalten. 4)
 1) Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 82).
-2) Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005
+2) Fassung gemäss Dekret vom 8. Januar 2008, in Kraft seit 1. April 2008 (AGS
 
-(AGS 2005 S. 82).
+2008 S. 97).
 3) SAR 152.500
 4) Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002
 
@@ -1467,7 +1466,7 @@ Geschäftsordnung Grosser Rat
 Anhang 1
 (Anhang gemäss § 6 lit. e)
 Produktegruppe: Parlamentsdienst
-Übergeordneter Aufgabenbereich: Grossen Rats
+Übergeordneter Aufgabenbereich: Grosser Rat
 Beauftragte Instanz: Leitung Parlamentsdienst
 Stichworte zur Produktegruppe:
 Sicherstellen des Parlamentsbetriebs und seiner Administration; Betreiben der Protokolldienste für den Grossen Rat und seine Organe; Informieren der Öffentlichkeit über die Angelegenheiten und die Arbeit des
