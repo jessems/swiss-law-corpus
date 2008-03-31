@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ infusions, café, jus, sirops, limonades)
 
 817.022.111
 
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -124,10 +124,10 @@ Art. 3
 
 Définitions
 
-1 Le jus de fruits est du jus non fermenté mais fermentescible, obtenu par un procédé
+1 Le jus de fruits est du jus non fermenté mais fermentescible obtenu à partir de
 
-mécanique à partir de fruits sains et mûrs, frais ou conservés par le froid, et qui
-présente la couleur, l’arôme et la saveur caractéristiques des fruits dont il provient.
+fruits sains et mûrs, frais ou conservés par le froid, qui présente la couleur, l’arôme
+et la saveur caractéristiques des fruits dont il provient.6
 2 Le jus de fruits est également du jus obtenu à partir de jus de fruits concentré, dilué
 
 dans de l’eau potable et qui présente des caractéristiques organoleptiques et analytiques équivalentes à celles du jus de fruits visé à l’al. 1, obtenu à partir de fruits du
@@ -146,18 +146,26 @@ tamisage de la partie comestible du fruit entier ou pelé, sans élimination du 
 
 4
 5
+6
 
 2
 
 Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4975).
 RS 817.022.102
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 
 Boissons sans alcool
 
-Art. 4
+Art. 3a7
 
 817.022.111
+
+Traitements et substances autorisés
+
+Les traitements et les substances énumérés à l’annexe 1 sont autorisés pour les
+denrées alimentaires décrites à l’art. 3, al. 1 à 4.
+Art. 4
 
 Exigences
 
@@ -182,21 +190,21 @@ d.
 
 l’addition de dioxyde de carbone est admise.
 
-e.
-
-l’addition de sucre, de glucose ou de fructose est admise uniquement aux
-fins suivantes et jusqu’à concurrence des valeurs suivantes:
+e.8 l’addition de sucres est admise uniquement aux fins suivantes et jusqu’à
+concurrence des valeurs suivantes:
 1. en vue de corriger un manque naturel en sucres: au plus 15 g par litre
-(quantité exprimée en matière sèche),
-2. en vue d’obtenir un goût sucré: au plus 100 g par litre de jus (quantité
+(quantité exprimée en matière sèche);
+2. en vue d’obtenir un goût sucré: au plus 150 g par litre de jus (quantité
 exprimée en matière sèche); dans le cas du jus de citrons, de limettes,
 de bergamotes, de groseilles rouges ou blanches et de cassis, au plus
 200 g par litre;
+3. en vue à la fois de corriger un manque naturel en sucres et d’obtenir un
+goût sucré: au plus 150 g par litre; dans le cas du jus de citrons, de
+limettes, de bergamotes, de groseilles rouges ou blanches et de cassis:
+au plus 200 g par litre.
+f.9
 
-f.
-
-l’addition de sucre, de glucose ou de fructose est interdite dans le jus de
-pomme, le jus de poire et le jus de raisin;
+l’addition de sucres est interdite dans le jus de poire et le jus de raisin.
 
 g.
 
@@ -210,6 +218,11 @@ moyen des substances aromatiques volatiles récupérées lors de la concentratio
 2 Les jus de fruits concentrés, déshydratés et dilués, destinés à être remis directement
 
 au consommateur, doivent satisfaire aux exigences suivantes:
+
+7
+8
+9
+
 a.
 
 le jus de fruits concentré doit être réduit à la moitié au moins du volume du
@@ -218,6 +231,16 @@ jus de fruits de départ;
 b.
 
 les substances aromatiques récupérées lors de la concentration ou de la déshydratation doivent être restituées;
+
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+
+3
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
 
 c.
 
@@ -237,15 +260,9 @@ Dénomination spécifique
 de fruits doit en faire ressortir clairement la nature (p.ex. «mélange de jus de fruits»).
 La mention, dans l’ordre pondéral décroissant, des fruits utilisés est également
 admise (p.ex. «jus d’orange et d’abricot»).
-2 Les mélanges de jus de pomme et de jus de poire peuvent être dénommés «jus de
+2 Le jus de pomme, le jus de poire ou leur mélange peuvent être dénommés «jus de
 
-fruits à pépins» ou «cidre doux».
-3
-
-817.022.111
-
-Denrées alimentaires et divers objets usuels
-
+fruits à pépins» ou «cidre doux».10
 3 Dans
 
 le cas des jus de fruits auxquels des sucres ont été ajoutés à des fins
@@ -265,7 +282,13 @@ Art. 6
 Indications complémentaires
 
 Les indications requises à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005 sur
-l’étiquetage et la publicité des denrées alimentaires (OEDAl)6 doivent être complétées par les informations suivantes:
+l’étiquetage et la publicité des denrées alimentaires (OEDAl)11 doivent être complétées par les informations suivantes:
+
+10
+11
+
+4
+
 a.
 
 pour les produits qui contiennent plus de 2 g de dioxyde de carbone par litre:
@@ -276,6 +299,11 @@ b.
 pour le jus de fruits dilué: la teneur minimale en jus de fruits, en purée de
 fruits ou en mélange de ses composants, à proximité de la dénomination spécifique.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+RS 817.022.21
+
+Boissons sans alcool
+
 Section 2
 
 Nectar de fruits
@@ -284,36 +312,32 @@ Art. 7
 
 Définition
 
-Le nectar de fruits est une boisson non fermentée mais fermentescible, obtenue à
+817.022.111
+
+1 Le nectar de fruits est une boisson non fermentée mais fermentescible, obtenue à
+
 partir de jus de fruits, de jus de fruits concentré, de purée de fruits, de purée de fruits
 concentrée ou d’un mélange de ces produits, diluée dans de l’eau potable et additionnée de sucres.
+2 Les traitements et substances énumérés à l'annexe 1 sont autorisés pour la fabrica-
+
+tion.12
 Art. 8
 
 Exigences
 
 1 Selon la sorte de fruits utilisée, les produits finis doivent présenter les teneurs
 
-minimales en jus de fruits ou en purée de fruits définies à l’annexe.
+minimales en jus de fruits ou en purée de fruits définies à l’annexe 2.13
 2 L’addition de sucres est admise jusqu’à une proportion maximale de 20 % masse
 
 du produit fini. Les sucres peuvent être entièrement remplacés par du miel; dans ce
 cas, la proportion maximale est la même que pour les sucres.
-
-6
-
-4
-
-RS 817.022.21
-
-Boissons sans alcool
-
-817.022.111
-
 3 Les mélanges de nectar d’une ou de plusieurs sortes de fruits, éventuellement avec
 
 adjonction de jus ou de purée de fruits, sont admis. Dans ce cas, la somme des
 différents quotients (part de jus de fruits et de purée de fruits divisée par la teneur
-minimale indiquée du fruit correspondant selon l’annexe) doit être de 1 au moins.
+minimale indiquée du fruit correspondant selon l’annexe 2) doit être de 1 au
+moins.14
 4 L’addition de dioxyde de carbone est admise.
 
 Art. 9
@@ -326,7 +350,13 @@ Art. 10
 
 Indications complémentaires
 
-Les indications requises à l’art. 2 OEDAl7 doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 2 OEDAl15 doivent être complétées par les informations suivantes:
+
+12
+13
+14
+15
+
 a.
 
 pour les produits qui contiennent plus de 2 g de dioxyde de carbone par litre:
@@ -337,11 +367,22 @@ b.
 la teneur minimale en composants de fruits, à proximité de la dénomination
 spécifique.
 
+Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+RS 817.022.21
+
+5
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
+
 Chapitre 3
 
-Sirop, Sirop de fruits et sirop d’érable8
+Sirop, Sirop de fruits et sirop d’érable16
 
-Art. 119
+Art. 1117
 
 Définitions
 
@@ -361,31 +402,15 @@ obtenu par solubilisation à chaud ou à froid.
 4 Le sirop d’érable est obtenu par réduction de la sève de l’érable à sucre (Acer
 
 saccharum) ou d’autres espèces d’érables appropriées.
-
-7
-8
-9
-
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-
-5
-
-817.022.111
 Art. 12
-
-Denrées alimentaires et divers objets usuels
 
 Exigences
 
 1 La matière sèche soluble du sirop, du sirop de fruits et du sirop d’érable doit repré-
 
-senter au moins 60 % masse.10
+senter au moins 60 % masse.18
 2 Le sirop de fruits doit avoir une teneur en jus de fruits de 30 % masse au moins.
-3 ...11
+3 ...19
 
 Art. 13
 
@@ -396,7 +421,28 @@ Dénomination spécifique
 doit en faire ressortir clairement la nature (p.ex. «sirop de fruits mélangés»). La
 mention, dans l’ordre pondéral décroissant, des jus de fruits utilisés est également
 admise (p.ex. «sirop d’orange et d’abricot»).
-2 L’al. 1 est applicable par analogie au sirop au sens de l’art. 11, al. 1.12
+2 L’al. 1 est applicable par analogie au sirop au sens de l’art. 11, al. 1.20
+
+16
+17
+18
+19
+20
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4975).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+
+Boissons sans alcool
 
 Chapitre 4
 
@@ -405,6 +451,8 @@ Boissons de table à base de jus de fruits
 Art. 14
 
 Définition
+
+817.022.111
 
 Les boissons de table à base de jus de fruits sont des boissons obtenues par dilution
 de jus de fruits, de jus de fruits concentré ou de sirop de fruits dans de l’eau potable
@@ -430,24 +478,6 @@ Dénomination spécifique
 doit en faire ressortir clairement la nature (p.ex. «boisson de table aux jus de fruits»).
 La mention, dans l’ordre pondéral décroissant, des jus de fruits utilisés est également
 admise (p.ex. «boisson de table aux jus d’orange et d’abricot»).
-
-10
-11
-12
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4975).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-
-Boissons sans alcool
-
-817.022.111
-
 2 Si le produit est préparé avec une eau minérale naturelle, l’origine de celle-ci peut
 
 figurer dans la dénomination du produit. Toute mention des données analytiques
@@ -456,7 +486,7 @@ Art. 17
 
 Indications complémentaires
 
-Les indications requises à l’art. 2 OEDAl13 doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 2 OEDAl21 doivent être complétées par les informations suivantes:
 a.
 
 la proportion de jus de fruits dans le produit fini, en pour-cent masse, à
@@ -478,7 +508,16 @@ Définition
 La limonade (boisson rafraîchissante) est une boisson contenant ou non de l’acide
 carbonique, préparée à partir d’eau potable ou d’eau minérale naturelle et de jus de
 fruits ou d’arômes, avec ou sans addition de sucres, de caféine ou de quinine.
+21
+
+RS 817.022.21
+
+7
+
+817.022.111
 Art. 19
+
+Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -504,16 +543,6 @@ fique sera, par exemple, «limonade à l’arôme de citron». La dénomination 
 
 potable, la dénomination du produit peut comporter la mention «eau de table» (p.ex.
 «eau de table au jus de citron» ou «eau de table à l’arôme de citron»); l’origine de
-13
-
-RS 817.022.21
-
-7
-
-817.022.111
-
-Denrées alimentaires et divers objets usuels
-
 l’eau minérale peut figurer dans la dénomination du produit. Toute mention des
 données analytiques détaillées de l’eau minérale est interdite.
 4 La dénomination spécifique du produit contenant plusieurs jus de fruits ou arômes
@@ -528,13 +557,26 @@ Art. 21
 
 Indications complémentaires
 
-Les indications requises à l’art. 2 OEDAl14 doivent être complétées par les informations suivantes:
-a.15 dans le cas des produits contenant plus de 30 mg de caféine par litre: une
+Les indications requises à l’art. 2 OEDAl22 doivent être complétées par les informations suivantes:
+a.23 dans le cas des produits contenant plus de 30 mg de caféine par litre: une
 mention telle que «contient de la caféine», à proximité de la dénomination
 spécifique; dans le cas des boissons contenant généralement de la caféine, si
 la teneur est inférieure à 1 mg par litre, on l’indiquera à proximité de la dénomination spécifique (p.ex. par la mention «exempt de caféine»); si la teneur en caféine est supérieure à 150 mg/l, la mention visée à la let. a doit
 être «teneur élevée en caféine», suivie entre parenthèses de la déclaration de
 la teneur en caféine en mg/100 ml;
+22
+23
+
+8
+
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+
+Boissons sans alcool
+
+817.022.111
+
 b.
 
 dans le cas des boissons contenant de la quinine: une mention telle que
@@ -557,21 +599,7 @@ non, de lait partiellement écrémé, de lait écrémé, de babeurre, de petit-l
 sérum de lait dans de l’eau potable ou de l’eau minérale naturelle, avec addition
 éventuelle d’autres ingrédients tels que sucres, jus de fruits ou extraits de végétaux.
 Elles peuvent être claires ou troubles.
-
-14
-15
-
-8
-
-RS 817.022.21
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-
-Boissons sans alcool
-
 Art. 23
-
-817.022.111
 
 Exigences
 
@@ -596,13 +624,22 @@ Art. 25
 
 Indications complémentaires
 
-Les indications requises à l’art. 2 OEDAl16 doivent être complétées par les informations suivantes:
+Les indications requises à l’art. 2 OEDAl24 doivent être complétées par les informations suivantes:
 a.
+
+24
 
 la proportion, en pour-cent masse, de l’ingrédient de base utilisé dans le produit fini, à proximité de la dénomination spécifique (p.ex.: «25 % de sérum
 de lait»);
 
+RS 817.022.21
+
+9
+
+817.022.111
 b.
+
+Denrées alimentaires et divers objets usuels
 
 une mention telle que «contient du gaz carbonique» figurant à proximité de
 la dénomination spécifique dans le cas des produits additionnés de plus de
@@ -628,16 +665,7 @@ Exigences
 La poudre destinée à la préparation de boissons sans alcool peut contenir de
 l’hydrogénocarbonate de potassium ou de sodium permettant d’obtenir du dioxyde
 de carbone.
-16
-
-RS 817.022.21
-
-9
-
-817.022.111
 Art. 28
-
-Denrées alimentaires et divers objets usuels
 
 Dénomination spécifique
 
@@ -666,6 +694,13 @@ du légume, sans élimination du jus.
 4 Le concentré de jus de légumes est du jus de légumes dont on a retiré une partie de
 
 l’eau par un procédé physique.
+
+10
+
+Boissons sans alcool
+
+817.022.111
+
 5 Le jus de légumes déshydraté est du jus de légumes dont on a retiré pratiquement
 
 la totalité de l’eau par un procédé physique.
@@ -678,8 +713,6 @@ Art. 30
 Exigences
 
 1 Le jus de légumes doit satisfaire aux exigences suivantes:
-
-10
 
 a.
 
@@ -707,22 +740,11 @@ le mélange de différents jus de légumes est admis;
 e.
 
 les ingrédients suivants sont admis:
-
-Boissons sans alcool
-
-1.
-2.
-3.
-4.
-5.
-
-817.022.111
-
-sel comestible,
-sucres ou miel, jusqu’à 50 g par kilogramme au total,
-épices, herbes aromatiques et extraits obtenus à partir de ces produits,
-jus de fruits,
-petit-lait ou sérum de lait ayant subi une fermentation lactique, jusqu’à
+1. sel comestible,
+2. sucres ou miel, jusqu’à 50 g par kilogramme au total,
+3. épices, herbes aromatiques et extraits obtenus à partir de ces produits,
+4. jus de fruits,
+5. petit-lait ou sérum de lait ayant subi une fermentation lactique, jusqu’à
 100 g par kilogramme.
 
 2 Le concentré de jus de légumes et le jus de légumes dilué destinés à la remise
@@ -747,7 +769,12 @@ d.
 
 les dispositions de l’al. 1, let. d et e, sont applicables par analogie.
 
+11
+
+817.022.111
 Art. 31
+
+Denrées alimentaires et divers objets usuels
 
 Dénomination spécifique
 
@@ -771,46 +798,27 @@ Art. 32
 
 Indications complémentaires
 
-1 Les indications requises à l’art. 2 OEDAl17 doivent être complétées par les infor-
+1 Les indications requises à l’art. 2 OEDAl25 doivent être complétées par les infor-
 
 mations suivantes:
 a.
-
-17
 
 dans le cas du concentré de jus de légumes: le nombre de parties d’eau qu’il
 faut ajouter au concentré pour obtenir la densité initiale du jus; dans le cas
 des concentrés de jus de tomate, on peut aussi indiquer, en pour-cent masse,
 la teneur minimale de la matière sèche provenant des tomates ou utiliser les
 désignations suivantes:
-RS 817.022.21
-
-11
-
-817.022.111
-
-b.
-
-Denrées alimentaires et divers objets usuels
-
-1.
-
-«concentré simple»
-
-2.
-
-«concentré double»
-
-3.
-
-«concentré triple»
-
+1. «concentré simple»
 pour une teneur en matière sèche d’au moins
 12 % masse
+2. «concentré double»
 pour une teneur en matière sèche d’au moins
 24 % masse
+3. «concentré triple»
 pour une teneur en matière sèche d’au moins
 36 % masse;
+
+b.
 
 dans le cas du jus de légumes dilué: par la proportion de jus de légumes, en
 pour-cent masse, dans le produit fini, à proximité de la dénomination spécifique.
@@ -818,6 +826,16 @@ pour-cent masse, dans le produit fini, à proximité de la dénomination spécif
 2 La purée de tomates partiellement déshydratée peut être dénommée «purée de
 
 tomates» ou «concentré de tomates».
+
+25
+
+12
+
+RS 817.022.21
+
+Boissons sans alcool
+
+817.022.111
 
 Chapitre 9
 Boissons instantanées et boissons prêtes à la consommation
@@ -837,9 +855,9 @@ Art. 34
 
 Etiquetage
 
-1 Les indications requises à l’art. 2 OEDAl18 doivent être complétées par les infor-
+1 Les indications requises à l’art. 2 OEDAl26 doivent être complétées par les infor-
 
-mations suivantes:19
+mations suivantes:27
 a.
 
 la part de l’extrait, en pour-cent masse, ou, dans le cas des produits prêts à
@@ -849,37 +867,38 @@ b.
 
 une mention telle que «contient du gaz carbonique», à proximité de la dénomination spécifique, si le produit contient plus de 2 g de dioxyde de carbone par litre;
 
-c.20 une mention à proximité de la dénomination spécifique telle que «contient
+c.28 une mention à proximité de la dénomination spécifique telle que «contient
 de la caféine»; si le produit contient plus de 30 mg de caféine par litre; si la
-teneur en caféine est supérieure à 150 mg/l, la mention doit être «teneur élevée en caféine», suivie entre parenthèses de la déclaration de la teneur en ca-
+teneur en caféine est supérieure à 150 mg/l, la mention doit être «teneur élevée en caféine», suivie entre parenthèses de la déclaration de la teneur en caféine en mg/100 ml; sont exemptés de mention les produits dont la dénomination spécifique comprend le terme thé ou café.
+2 La représentation graphique d’ingrédients est admise même si les propriétés orga-
 
-18
-19
-20
+noleptiques sont obtenues essentiellement par adjonction d’arômes, pour autant que
+l’indication «à l’arôme de X» ou «au goût de X» figure dans le même champ visuel
+que la représentation graphique.29
 
-12
+26
+27
+28
+29
 
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4975).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4975).
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4975).
 
-Boissons sans alcool
+13
 
 817.022.111
 
-féine en mg/100 ml; sont exemptés de mention les produits dont la dénomination spécifique comprend le terme thé ou café.
-2 La représentation graphique d’ingrédients est admise même si les propriétés orga-
-
-noleptiques sont obtenues essentiellement par adjonction d’arômes, pour autant que
-l’indication «à l’arôme de X» ou «au goût de X» figure dans le même champ visuel
-que la représentation graphique.21
+Denrées alimentaires et divers objets usuels
 
 Chapitre 10
 Vermouth sans alcool, apéritif sans alcool,
 bitter (amer) sans alcool, cidre sans alcool, bière sans alcool,
-vin sans alcool, vin mousseux sans alcool22
+vin sans alcool, vin mousseux sans alcool30
 Section 1
 Vermouth sans alcool
 Art. 35
@@ -894,13 +913,13 @@ Exigences
 
 La teneur en extrait exempt de sucre doit être d’au moins 10 g par litre.
 
-Section 223
+Section 231
 
 ...
 
 Art. 37 à 40
 
-Section 324
+Section 332
 
 Apéritif sans alcool, bitter (amer) sans alcool
 
@@ -914,26 +933,7 @@ de plantes aromatiques ou d’arômes.
 2 Le bitter sans alcool (amer sans alcool) est une boisson selon l’al. 1 avec un goût
 
 amer.
-21
-22
-23
-24
-
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4975).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4975).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4975).
-
-13
-
-817.022.111
 Art. 42
-
-Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -942,7 +942,24 @@ Exigences
 que sucres, miel ou vin sans alcool.
 2 La teneur en extrait exempt de sucre doit être d’au moins 10 g par litre.
 
+30
+31
+32
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4975).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 4975).
+
+Boissons sans alcool
+
 Art. 42a
+
+817.022.111
 
 Dénominations spécifiques
 
@@ -956,7 +973,7 @@ sans alcool» ou «bitter ou amer exempt d’alcool».
 
 2 g de dioxyde de carbone par litre, une mention telle que «contient du gaz carbonique» doit figurer à proximité de la dénomination spécifique.
 
-Section 425
+Section 433
 
 ...
 
@@ -989,25 +1006,24 @@ Dénomination spécifique
 
 La dénomination spécifique est «cidre sans alcool», «cidre exempt d’alcool» ou
 «cidre désalcoolisé».
-
-25
-
-14
-
-Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4975).
-
-Boissons sans alcool
-
 Art. 50
-
-817.022.111
 
 Indications complémentaires
 
 Si le cidre sans alcool a été additionné de plus de 2 g de dioxyde de carbone par litre,
 une mention telle que «contient du gaz carbonique» doit figurer à proximité de la
 dénomination spécifique.
+
+33
+
+Abrogée par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 4975).
+
+15
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
 
 Section 6
 
@@ -1027,7 +1043,7 @@ Exigences
 2 La bière sans alcool doit satisfaire par analogie aux mêmes exigences que la bière
 
 en vertu de l’art. 41 de l’ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcoolisées26.
+alcoolisées34.
 Art. 53
 
 Dénomination spécifique
@@ -1035,7 +1051,7 @@ Dénomination spécifique
 La dénomination spécifique est «bière sans alcool», «bière exempte d’alcool» ou
 «bière désalcoolisée».
 
-Section 727
+Section 735
 
 Vin sans alcool, vin mousseux sans alcool
 
@@ -1059,24 +1075,26 @@ est admise.
 3 Les composants volatils soustraits au vin pendant la désalcoolisation peuvent lui
 
 être rajoutés en quantité équivalente à la teneur initiale.
+4 Au surplus, les exigences s’appliquant au vin en vertu de l’art. 6 de l’ordonnance
 
-26
-27
+du DFI du 23 novembre 2005 sur les boissons alcooliques36 sont applicables par
+analogie au vin sans alcool et au vin mousseux sans alcool.
+
+34
+35
+36
+
+16
 
 RS 817.022.110
 Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4975).
-
-15
+RS 817.022.110
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
+Boissons sans alcool
 
-4 Au surplus, les exigences s’appliquant au vin en vertu de l’art. 6 de l’ordonnance
-
-du DFI du 23 novembre 2005 sur les boissons alcooliques28 sont applicables par
-analogie au vin sans alcool et au vin mousseux sans alcool.
 Art. 53c
 
 Dénomination spécifique
@@ -1122,18 +1140,7 @@ Art. 56
 Définition
 
 Le café torréfié est du café vert grillé.
-
-28
-
-16
-
-RS 817.022.110
-
-Boissons sans alcool
-
 Art. 57
-
-817.022.111
 
 Exigences
 
@@ -1143,6 +1150,12 @@ de 5 % masse d’eau.
 2 Le café torréfié doit fournir au moins 22 % masse d’extrait hydrosoluble par rap-
 
 port à la matière sèche.
+
+17
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
 
 Section 3
 
@@ -1196,12 +1209,6 @@ Exigences
 
 féiné.
 
-17
-
-817.022.111
-
-Denrées alimentaires et divers objets usuels
-
 Section 5
 
 Extrait de café
@@ -1220,6 +1227,12 @@ Exigences
 1 Outre les substances insolubles technologiquement inévitables, l’extrait de café ne
 
 doit contenir que les composants solubles et aromatiques du café.
+18
+
+Boissons sans alcool
+
+817.022.111
+
 2 Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
 3 La teneur en matière sèche provenant du café doit être:
 
@@ -1266,10 +1279,6 @@ Exigences
 Les succédanés du café et les modificateurs du café doivent contenir au moins 95 %
 masse de matière sèche.
 
-18
-
-Boissons sans alcool
-
 Section 7
 
 Extrait de chicorée
@@ -1277,8 +1286,6 @@ Extrait de chicorée
 Art. 66
 
 Définition
-
-817.022.111
 
 L’extrait de chicorée (extrait de chicorée soluble, chicorée soluble, chicorée instantanée) est l’extrait obtenu exclusivement par extraction aqueuse à partir de chicorée
 torréfiée.
@@ -1296,8 +1303,12 @@ moins 95 % masse;
 b.
 
 pour l’extrait de chicorée en pâte: de 70 à 85 % masse;
+19
 
+817.022.111
 c.
+
+Denrées alimentaires et divers objets usuels
 
 pour l’extrait de chicorée sous forme liquide: de 25 à 55 % masse.
 
@@ -1332,12 +1343,6 @@ Exigences
 sèche.
 2 Les procédés d’hydrolyse avec adjonction d’acides ou de bases sont interdits.
 
-19
-
-817.022.111
-
-Denrées alimentaires et divers objets usuels
-
 Section 9
 
 Etiquetage
@@ -1362,10 +1367,20 @@ Indications complémentaires
 
 1 Dans le cas des extraits de café et de chicorée, les indications requises à l’art. 2
 
-OEDAl29 doivent être complétées par les informations suivantes:
+OEDAl37 doivent être complétées par les informations suivantes:
 a.
 
+37
+
+20
+
 pour les extraits correspondants: la mention «décaféiné» ou «sans caféine»;
+
+RS 817.022.21
+
+817.022.111
+
+Boissons sans alcool
 
 b.
 
@@ -1402,17 +1417,7 @@ Définition
 On entend par thé (thé vert et thé noir) les bourgeons et les jeunes feuilles de l’arbre
 à thé (Camellia sinensis L.) préparés selon le procédé usuel.
 
-29
-
-20
-
-RS 817.022.21
-
-Boissons sans alcool
-
 Art. 73
-
-817.022.111
 
 Exigences
 
@@ -1428,6 +1433,12 @@ Thé décaféiné
 Art. 74
 Le thé décaféiné ou sans caféine est un thé dont la teneur en caféine ne dépasse pas
 0,1 % masse.
+
+21
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
 
 Section 3
 
@@ -1473,21 +1484,25 @@ Exigences
 
 toxiques et dont l’effet n’est pas principalement pharmacologique sont admises pour
 la préparation d’infusions.
-21
-
-817.022.111
-
-Denrées alimentaires et divers objets usuels
-
 2 Seuls les fruits mentionnés à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
 
-sur les fruits, les légumes et leurs dérivés30 sont admis pour la préparation
+sur les fruits, les légumes et leurs dérivés38 sont admis pour la préparation
 d’infusions aux fruits. Au lieu du fruit entier, on peut utiliser des parties de celui-ci
 (p.ex. sa peau).
 3 Les mélanges de plantes à infusion, de fruits à infusion et de thé sont admis.
 
 L’addition de jus de fruits ou de jus de légumes ou de concentrés de ces jus est
 admise pour les colorer.
+
+38
+
+22
+
+RS 817.022.107
+
+817.022.111
+
+Boissons sans alcool
 
 Section 5
 
@@ -1528,31 +1543,28 @@ Etiquetage
 1 Une mention telle que «contient de la caféine» doit figurer à proximité de la déno-
 
 mination spécifique, et la teneur en caféine doit être indiquée en mg par 100 grammes.
-30
-
-22
-
-RS 817.022.107
-
-817.022.111
-
-Boissons sans alcool
-
 2 Dans le cas des denrées alimentaires qui contiennent du guarana comme ingrédient
 
 (p.ex. gomme à mâcher, articles de confiserie, barres), une mention telle que
 «contient de la caféine» doit être indiquée si la teneur en caféine du produit dépasse
 30 mg par ration journalière.
 
-Chapitre 13a31
-Art. 83a
+23
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
+
+Chapitre 13a39
+Art. 83a40
 
 Boisson à base de soja et boisson à base de céréales
 
 Boisson à base de soja
 
 La boisson à base de soja est obtenue par filtration ou décantation et par cuisson de
-l’extrait soluble de fèves de soja trempées et concassées.
+l’extrait soluble de fèves de soja trempées et concassées. Elle peut être acidifiée au
+moyen de microorganismes appropriés, inoffensifs pour la santé.
 Art. 83b
 
 Boisson à base de céréales
@@ -1561,7 +1573,8 @@ Boisson à base de céréales
 
 avec ou sans saccharification enzymatique, les enzymes ayant été désactivés avant la
 mise sur le marché. Elle peut être filtrée ou décantée et contenir d’autres ingrédients
-tels qu’huile comestible, sel comestible, maltodextrine et amidon.
+tels qu’huile comestible, sel comestible, maltodextrine et amidon. Elle peut être
+acidifiée au moyen de microorganismes appropriés, inoffensifs pour la santé.41
 2 La dénomination spécifique est «drink x», «drink à base de céréales x» ou «bois-
 
 son à base de x», où x signifie l’espèce de céréale. Si une boisson à base de céréales
@@ -1584,34 +1597,139 @@ Entrée en vigueur
 Art. 85
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-31
+39
+40
+41
+
+24
 
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4975).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 
-23
+Boissons sans alcool
 
 817.022.111
 
-Denrées alimentaires et divers objets usuels
-
-Disposition finale de la modification du 15 novembre 200632
+Disposition finale de la modification du 15 novembre 200642
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-32
+Disposition transitoire de la modification du 7 mars 200843
+Les denrées alimentaires concernées par la modification du 7 mars 2008 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien
+droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur jusqu’à
+épuisement des stocks.
 
-24
+42
+43
 
 RO 2006 4975
+RO 2008 1021
+
+25
 
 817.022.111
 
+Denrées alimentaires et divers objets usuels
+
+Annexe 144
+(art. 3a)
+
+Traitements et substances autorisés
+Les traitements et les substances ci-après sont autorisés pour les denrées alimentaires
+énumérées à l’art. 3, al. 1 à 4, et à l’art. 7:
+A. Traitements
+1.
+
+procédés mécaniques d’extraction,
+
+2.
+
+procédés physiques usuels et procédés d’extraction à l’eau (procédé «in
+line» – diffusion) de la partie comestible des fruits pour la fabrication des jus
+de fruits concentrés, à condition que les jus de fruits concentrés ainsi obtenus
+soient conformes aux exigences contenues dans l’art. 3, al. 1; le procédé
+d’extraction à l’eau de la partie comestible des fruits n’est pas autorisé pour
+le raisin,
+
+3.
+
+pour les jus de raisin issus de raisins traités par sulfitage à l’aide d’anhydride
+sulfureux, le désulfitage par des procédés physiques est autorisé à condition
+que la quantité totale de SO2 présente dans le produit fini n’excède pas
+10 mg/l.
+
+B. Substances
+
+44
+45
+
+26
+
+1.
+
+enzymes pectolitiques,
+
+2.
+
+enzymes protéolytiques,
+
+3.
+
+enzymes amylolithiques,
+
+4.
+
+gélatine alimentaire,
+
+5.
+
+tanins,
+
+6.
+
+bentonite,
+
+7.
+
+gel de silice,
+
+8.
+
+charbons,
+
+9.
+
+adjuvants de filtration et adjuvants de précipitation chimiquement inertes
+(par exemple perlites, diatomite lavée, cellulose, polyamides insolubles,
+polyvinylpyrrolidone, polystyrène) conformes au Règlement (CE)
+no 1935/2004 du 27 octobre 2004 concernant les matériaux et objets destinés
+à entrer en contact avec des denrées alimentaires (Règlement CE
+no 1935/2004)45,
+
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+JO L 338/4 du 13.11.2004, p. 4. Le texte de ce règlement peut être consulté ou commandé
+contre facture auprès de l'Office fédéral de la santé publique, 3003 Berne.
+
 Boissons sans alcool
 
-Annexe
+817.022.111
+
+10. adjuvants d’absorption chimiquement inertes conformes au Règlement (CE)
+no 1935/2004 et utilisés pour réduire les teneurs en naringine et en limonoïdes des jus d’agrumes sans modifier sensiblement les teneurs en glucosides
+limonoïdes, en acides, en sucres (y compris les oligosaccharides) ou en
+minéraux.
+
+27
+
+817.022.111
+
+Denrées alimentaires et divers objets usuels
+
+Annexe 246
 (art. 8, al. 1 et 3)
 
 Teneurs minimales en jus de fruits ou en purée de fruits
@@ -1622,83 +1740,94 @@ Fruits dont le jus acide n’est pas comestible en l’état:
 % masse (rapporté au produit fini)
 
 Fruits de la passion (Passiflora edulis)
-Narangilles (Solanum Quitoense)
-Cassis
-Groseilles blanches
-Groseilles rouges
-Groseilles à maquereau
-Fruits de l’argousier (Hippophaé)
-Prunelles
-Prunes
-Quetsches
-Fruits du sorbier
-Cynorhodons (fruits de Rosa sp.)
-Griottes
-Autres cerises
-Myrtilles
-Baies de sureau
-Framboises
-Abricots
-Fraises
-Mûres
-Airelles
-Coings
-Citrons et limettes
-Autres fruits de cette catégorie
-
 25
+Morelles de Quito (Solanum quitoense)
 25
+Cassis (Ribes nigrum)
 25
+Groseilles blanches (Ribes rubrum)
 25
+Groseilles rouges (Ribes rubrum)
 25
+Groseilles à maquereau (Ribes uva-crispa)
 30
-25
+Fruits de l’argousier (Hippophae elaeguacae, 25
+Hippophae rhamnoides)
+Prunelles (Prunus spinosa)
 30
+Prunes (Prunus domestica)
 30
+Quetsches (Prunus domestica)
 30
+Fruits du sorbes (Sorbus aucuparia)
 30
+Cynorhodons (fruits de rosa sp.)
 40
+Griottes (Prunus cerasus)
 35
+Autres cerises
 40
+Myrtilles (Vaccinium myrtillus,
 40
+Vaccinium corymbosum,
+Vaccinium angustifolium)
+Baies de sureau (Sambucus nigra,
 50
+Sambucus canadensis)
+Framboises (Rubus idaeus, Rubus strigosus) 40
+Abricots (Prunus armeniaca)
 40
+Fraises (Fragaria x ananassa,
 40
+Fragaria chiloensis x Fragaria virginiana)
+Mûres (Rubus sect. Rubus)
 40
-40
+Airelles rouges(Vaccinium macrocarpon,
 30
+Vaccinium oxycoccos)
+Coings (Cydonnia oblonga)
 50
+Citrons (Citrus limon, Citrus limonum) et
 25
+limettes (Citrus aurantifolia)
+Autres fruits de cette catégorie
 25
 
-25
+46
+
+28
+
+Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du
+7 mars 2008 (RO 2008 1021).
 
 817.022.111
-2
 
-Denrées alimentaires et divers objets usuels
+Boissons sans alcool
+
+2
 
 Fruits à faible teneur en acide ou ayant une grande quantité de pulpe, ou
 fruits très aromatiques dont le jus n’est pas comestible en l’état:
 % masse (rapporté au produit fini)
 
-Mangues
-Bananes
-Goyaves
-Papayes
-Litchis
-Azeroles
-Corossols (Annona Muricata)
-Cachimans (Annona Reticulata)
-Chérimoles
-Grenades
-Pommes cajou
-Prune d’Espagne (Spondias Purpurea)
-Imbus (Spondias Tuberosa Aroda)
+Mangues (Mangifera indica)
+Bananes (Musa acuminata,
+Musa paradisiaca)
+Goyaves (Psidium guajava)
+Papayes (Carica papaya)
+Litchis (Litchi chinensis)
+Azerolas (Malpighia sp)
+Corossols (Annona muricata)
+Cachimans (Annona reticulata)
+Chérimoles (Annona cherimola)
+Grenades (Punica granatum)
+Noix de cajou (Anacardium occidentale)
+Caya (Spondias purpurea)
+Imbus (Spondias tuberosa)
 Autres fruits de cette catégorie
+
 3
 
-35
 25
 25
 25
@@ -1710,24 +1839,31 @@ Autres fruits de cette catégorie
 25
 25
 25
-30
+25
+25
 25
 
 Fruits dont le jus est comestible en l’état:
 % masse (rapporté au produit fini)
 
-Pommes
-Poires
-Pêches
+Pommes (Malus domestica)
+Poires (Pyrus communis)
+Pêches (Prunus persica var. persica)
 Agrumes, sauf citrons et limettes
-Ananas
+Ananas (Ananas comosus, Ananas sativis)
 Autres fruits de cette catégorie
 
-26
+50
+50
+50
+50
+50
+50
 
-50
-50
-45
-50
-50
-50
+29
+
+817.022.111
+
+30
+
+Denrées alimentaires et divers objets usuels
