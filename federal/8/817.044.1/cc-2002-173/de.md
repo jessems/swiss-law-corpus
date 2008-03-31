@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS)"
 short: "VSS"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20070701-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.044.1
 
 (Spielzeugverordnung, VSS)
-vom 27. März 2002 (Stand am 1. Juli 2007)
+vom 27. März 2002 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 31 Absatz 5 und 43 Absatz 3 der Lebensmittel- und
@@ -149,8 +149,7 @@ Baumusterprüfung und Baumusterprüfungsbescheinigung
 
 1 Auf Grund einer Baumusterprüfung bescheinigt eine Konformitätsbewertungsstel-
 
-le, dass ein Spielzeugmuster den wesentlichen Sicherheitsanforderungen nach
-Anhang 2 entspricht.
+le, dass ein Spielzeugmuster den wesentlichen Sicherheitsanforderungen nach Anhang 2 entspricht.
 2 Die Herstellerin oder der Hersteller stellt bei einer Konformitätsbewertungsstelle
 
 den Antrag auf eine Baumusterprüfung. Der Antrag umfasst:
@@ -165,8 +164,7 @@ Herstellungsort;
 
 c.
 
-ausführliche Angaben zum Entwurf und zur Herstellung; ferner ist dem
-Antrag eine genügende Anzahl Musterexemplare des zur Fertigung vorgesehenen Spielzeugs beizufügen.
+ausführliche Angaben zum Entwurf und zur Herstellung; ferner ist dem Antrag eine genügende Anzahl Musterexemplare des zur Fertigung vorgesehenen Spielzeugs beizufügen.
 
 3 Die
 
@@ -182,8 +180,7 @@ stützt sich hierbei so weit wie möglich auf die harmonisierten Normen nach Art
 5 Sie kann weitere Musterexemplare anfordern.
 6 Entspricht
 
-das Muster den in Anhang 2 genannten wesentlichen Sicherheitsanforderungen, so stellt die Konformitätsbewertungsstelle eine Baumusterbescheinigung aus und übermittelt sie der Antragstellerin oder dem Antragsteller. Die
-Bescheinigung enthält die Ergebnisse der Prüfung, die gegebenenfalls an eine
+das Muster den in Anhang 2 genannten wesentlichen Sicherheitsanforderungen, so stellt die Konformitätsbewertungsstelle eine Baumusterbescheinigung aus und übermittelt sie der Antragstellerin oder dem Antragsteller. Die Bescheinigung enthält die Ergebnisse der Prüfung, die gegebenenfalls an eine
 sicherheitskonforme Verwendung geknüpften Bedingungen sowie die Beschreibungen und Skizzen des geprüften Spielzeugs.
 
 7 Verweigert eine Konformitätsbewertungsstelle die Ausstellung einer Baumuster-
@@ -255,6 +252,7 @@ Art. 11
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
+
 Übergangsbestimmung der Änderungen vom 15. November 200611
 Spielzeug nach Anhang 2 Ziffer II Ziffer 3 Buchstaben h und i darf noch bis zum
 16. Januar 2007 nach bisherigem Recht hergestellt und eingeführt sowie bis zum
@@ -359,8 +357,7 @@ Grundsätze
 Gefahren, die:
 a.
 
-auf die Gestaltung, Herstellung und Zusammensetzung des Spielzeugs
-zurückzuführen sind;
+auf die Gestaltung, Herstellung und Zusammensetzung des Spielzeugs zurückzuführen sind;
 
 b.
 
@@ -405,8 +402,7 @@ Spielzeugverordnung
 b.
 
 Ecken, vorstehende Stellen, Seile, Kabel, Befestigungen sowie bewegliche
-Teile von Spielzeug sind so zu gestalten, dass die Verletzungsgefahr so
-gering wie möglich ist.
+Teile von Spielzeug sind so zu gestalten, dass die Verletzungsgefahr so gering wie möglich ist.
 
 c.
 
@@ -421,15 +417,13 @@ Einschnürungs- oder Erstickungsgefahr entstehen lassen.
 
 e.
 
-Bei Spielzeug, das zum Tragen oder Halten eines Kindes über Wasser
-bestimmt ist, muss die Gefahr des Nachlassens der Schwimmfähigkeit oder
-des Haltes bei der für das Spielzeug empfohlenen Benutzungsart so gering
-wie möglich sein.
+Bei Spielzeug, das zum Tragen oder Halten eines Kindes über Wasser bestimmt ist, muss die Gefahr des Nachlassens der Schwimmfähigkeit oder des
+Haltes bei der für das Spielzeug empfohlenen Benutzungsart so gering wie
+möglich sein.
 
 f.
 
-Spielzeug, das einen geschlossenen Raum bildet, muss einen Ausgang
-haben, der ohne weiteres von innen geöffnet werden kann.
+Spielzeug, das einen geschlossenen Raum bildet, muss einen Ausgang haben, der ohne weiteres von innen geöffnet werden kann.
 
 g.
 
@@ -439,8 +433,8 @@ Bewegungsenergie des Spielzeugs angemessen sind. Sie müssen so beschaffen sein,
 
 h.
 
-Spielzeug mit Abschussvorrichtungen muss so beschaffen sein, dass die
-Gefahr der Verletzung durch Projektile oder durch die beim Abschuss entstandene Bewegungsenergie für die Benutzerinnen und Benutzer des Spielzeugs und für Dritte nicht unvertretbar gross ist.
+Spielzeug mit Abschussvorrichtungen muss so beschaffen sein, dass die Gefahr der Verletzung durch Projektile oder durch die beim Abschuss entstandene Bewegungsenergie für die Benutzerinnen und Benutzer des Spielzeugs
+und für Dritte nicht unvertretbar gross ist.
 
 i.
 
@@ -454,8 +448,7 @@ a.
 
 Spielzeug darf nur aus Stoffen zusammengesetzt sein, die:
 – bei direkter Einwirkung einer Flamme, eines Funkens oder einer anderen Feuerquelle nicht Feuer fangen;
-– schwer entflammbar sind (d.h. das Feuer muss erlöschen, sobald die
-externe Feuerquelle entfernt wird);
+– schwer entflammbar sind (d.h. das Feuer muss erlöschen, sobald die externe Feuerquelle entfernt wird);
 – nach dem Entflammen langsam brennen und nur eine langsame Ausbreitung des Feuers ermöglichen; oder
 – den Verbrennungsprozess verlangsamen.
 Die brennbaren Stoffe nach Buchstabe a dürfen keine Brandgefahr für andere im Spielzeug verwendete Stoffe bilden.
@@ -520,10 +513,7 @@ c.
 
 Das BAG kann den kantonalen Vollzugsbehörden bis zur Änderung dieser
 Verordnung durch das Eidgenössische Departement des Innern befristete
-Weisungen über die Beschränkung der biologischen Verfügbarkeit von
-weiteren Stoffen erteilen, sofern sofortige Massnahmen zum Schutz der
-Gesundheit erforderlich sind. Die Weisungen werden im Schweizerischen
-Handelsamtsblatt publiziert.
+Weisungen über die Beschränkung der biologischen Verfügbarkeit von weiteren Stoffen erteilen, sofern sofortige Massnahmen zum Schutz der Gesundheit erforderlich sind. Die Weisungen werden im Schweizerischen Handelsamtsblatt publiziert.
 
 d.
 
@@ -549,9 +539,7 @@ g.
 Die Vorschriften der Chemikalien-Risikoreduktions-Verordnung vom
 18. Mai 200517 bleiben vorbehalten.
 
-h.18 Spielzeug darf nicht mehr als 0,1 Massenprozent (Summengrenzwert)
-folgender Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP19),
-Dibutylphthalat (DBP20) und Benzylbutylphthalat (BBP21);
+h.18 Spielzeug darf nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP19), Dibutylphthalat (DBP20) und Benzylbutylphthalat (BBP21);
 i.22 Spielzeug, das von Kindern in den Mund genommen werden kann, darf nicht
 mehr als 0,1 Massenprozent (Summengrenzwert) folgender Phthalsäureester
 enthalten: Di-isononylphthalat (DINP23), Di-isodecylphthalat (DIDP24) und
@@ -579,8 +567,7 @@ darf höchstens 24 Volt betragen.
 
 b.
 
-Spielzeugteile, die mit einer Elektrizitätsquelle verbunden sind oder in
-Berührung gelangen können, welche einen Stromschlag verursachen kann,
+Spielzeugteile, die mit einer Elektrizitätsquelle verbunden sind oder in Berührung gelangen können, welche einen Stromschlag verursachen kann,
 müssen gut isoliert und mechanisch geschützt sein. Dasselbe gilt für Kabel
 und andere Leiter, durch die Elektrizität in die Spielzeugteile fliessen kann.
 
@@ -679,8 +666,7 @@ Sie müssen angeben, wie solche Gefahren vermieden werden können.
 b.
 
 Sofern erforderlich ist ein Mindestalter für Benutzerinnen oder Benutzer
-festzulegen und darauf hinzuweisen, dass das betreffende Spielzeug nur
-unter Aufsicht von Erwachsenen benutzt werden sollte.
+festzulegen und darauf hinzuweisen, dass das betreffende Spielzeug nur unter Aufsicht von Erwachsenen benutzt werden sollte.
 
 c.
 
@@ -715,9 +701,7 @@ c.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Buchstabe a gilt nicht für Spielzeug, das auf Grund seiner Funktionen,
-Abmessungen, Merkmale und Eigenschaften oder aus anderen Gründen
-offensichtlich nicht für Kinder unter 36 Monaten bestimmt ist.
+Buchstabe a gilt nicht für Spielzeug, das auf Grund seiner Funktionen, Abmessungen, Merkmale und Eigenschaften oder aus anderen Gründen offensichtlich nicht für Kinder unter 36 Monaten bestimmt ist.
 
 3. Spielzeug an Gerüsten
 Die Gebrauchsanweisung für Rutschbahnen, Hängeschaukeln, Ringe, Trapeze, Seile
@@ -738,8 +722,7 @@ Anweisungen für eine sachgerechte Montage;
 
 d.
 
-eine Bezeichnung derjenigen Teile, die bei falscher Montage zu einer
-Gefährdung der Gesundheit führen können.
+eine Bezeichnung derjenigen Teile, die bei falscher Montage zu einer Gefährdung der Gesundheit führen können.
 
 4. Funktionelles Spielzeug
 a.
@@ -748,8 +731,7 @@ Als funktionell gilt Spielzeug, das, häufig als verkleinertes Modell, die gleic
 
 b.
 
-Die Verpackung von funktionellem Spielzeug ist mit dem Vermerk «Achtung! Benutzung unter Aufsicht von Erwachsenen» zu versehen. Diese
-Angabe kann auch direkt auf dem Spielzeug angebracht werden.
+Die Verpackung von funktionellem Spielzeug ist mit dem Vermerk «Achtung! Benutzung unter Aufsicht von Erwachsenen» zu versehen. Diese Angabe kann auch direkt auf dem Spielzeug angebracht werden.
 
 c.
 
@@ -795,8 +777,7 @@ Schutzausrüstung zu benutzen» tragen.
 
 b.
 
-In der Gebrauchsanweisung für Rollbretter und Rollschuhe ist auf die
-Gefahr von Unfällen durch Sturz oder Zusammenstoss hinzuweisen. Zudem
+In der Gebrauchsanweisung für Rollbretter und Rollschuhe ist auf die Gefahr von Unfällen durch Sturz oder Zusammenstoss hinzuweisen. Zudem
 sind Angaben zur erforderlichen Schutzausrüstung (Schutzhelm, Handschuhe, Knieschützer, Ellbogenschützer usw.) zu machen.
 
 7. Wasserspielzeug
@@ -821,24 +802,31 @@ Fundstelle
 EG-Amtsblatt
 
 EN 71-1:2005
-Sicherheit von Spielzeug – Teil 1: Mechanische 2007/C127/02
-mit Änderung A3:2006
-und physikalische Eigenschaften*
-und Korrigendum AC:2006
-* In der Norm EN 71-1:2005 werden ausschliesslich die Risiken behandelt, die von (in der Norm
+Sicherheit von Spielzeug – Teil 1: Mechanische 2007/C 232/11
+mit Änderungen A3:2006 und physikalische Eigenschaften
+und A4:2007 und Korrigen- a), b), c)
+dum AC:2006
+a) In der Norm EN 71-1:2005 werden ausschliess- 2007/C 127/02
+lich die Risiken behandelt, die von (in der Norm
 als «kugelförmige, ovale oder ellipsoide
-Ge-genstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
+Gegenstände» definierten) Kleinbällen ausgehen, die zum Werfen, Schlagen, Treten,
 Fallenlassen oder Aufspringen vorgesehen oder
 bestimmt sind. Für Spielzeug mit Kleinbällen,
 die nicht in der Norm berücksichtigt sind, muss
 eine Baumusterprüfungsbescheinigung ausgestellt werden, bevor es in Verkehr gebracht
 wird.
-Tassen-, schalen- oder halbeiförmige zum Trinken
-vorgesehene Spielzeuge mit annähernd kreisrunden, ovalen oder elliptischen Öffnungen, wie
-Tassen von Spielzeug-Teeservices, können die
-Gesundheit von Kindern gefährden. Da diese
-Spielzeuge nicht unter die Norm fallen, muss für
-sie eine Baumusterprüfbescheinigung vorliegen.
+b) Tassen-, schalen- oder halbeiförmige zum
+2007/L 85/07
+Trinken vorgesehene Spielzeuge mit annähernd
+kreisrunden, ovalen oder elliptischen Öffnungen, wie Tassen von Spielzeug-Teeservices,
+können die Gesundheit von Kindern gefährden.
+Da diese Spielzeuge nicht unter die Norm fallen, muss für sie eine Baumusterprüfungsbescheinigung vorliegen.
+c) Für Geschossspielzeug mit Saugnäpfen trägt
+2007/L 96/18
+die im Abschnitt 4.17.1 (b) genannte
+Anforderung, nach der die Zugprüfung gemäss
+Abschnitt 8.4.2.3. durchgeführt wird, der von
+diesem Spielzeug ausgehenden Erstickungsgefahr nicht Rechnung.
 EN 71-2:2006
 Sicherheit von Spielzeug – Teil 2: Entflamm2006/C 258/07
 mit Berichtigung AC:2006 barkeit
@@ -849,30 +837,17 @@ mit Berichtigung AC:2002, bestimmter Elemente
 Änderung A1:2000
 und Berichtigung AC:2000
 EN 71-4:1990
-Sicherheit von Spielzeug – Teil 4: Experimentier- 2005/C 188/02
-mit Änderung A1:1998
+Sicherheit von Spielzeug – Teil 4: Experimentier- 2007/C 232/11
+mit Änderung A1:1998,
 kästen für chemische und ähnliche Versuche
-und A2:2003
-EN 71-5:1993
-Sicherheit von Spielzeug – Teil 5: Chemisches
-2005/C 188/02
-Spielzeug (Sets), ausgenommen Experimentiermit Änderung A1:2006
-kästen
-2006/C 258/07
-EN 71-6:1994
-Sicherheit von Spielzeug – Teil 6: Graphisches
-2005/C 188/02
-Symbol zur Kennzeichnung mit einem
-altersgruppenbezogenen Warnhinweis
-EN 71-7:2002
-Sicherheit von Spielzeug – Teil 7: Fingermal2005/C 188/02
+A2:2003 und A3:2007
 29
 30
 
 14
 
 Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 23. Nov. 2005 (AS 2005 6585).
-Fassung gemäss Ziff. I der V des BAG vom 19. Juni 2007 (AS 2007 2937).
+Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 1183).
 Die Texte dieser Normen, elektrotechnische ausgenommen, können bezogen werden beim
 Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
 8400 Winterthur; Telefon: 052 224 54 54, Fax: 052 224 54 74; www.snv.ch. Bezugsquelle für elektrotechnische Normen: Schweizerischer Elektrotechnischer Verein (SEV),
@@ -885,35 +860,44 @@ Spielzeugverordnung
 
 Nummer
 
-EN 71-8:2003
-mit Änderung A1:2006,
-
 Titel
-
-farben – Anforderungen und Prüfverfahren
-Sicherheit von Spielzeug – Teil 8: Schaukeln,
-Rutschen und ähnliches Aktivitätsspielzeug
-für den häuslichen Gebrauch (Innen- und
-Aussenbereich)
 
 Fundstelle
 EG-Amtsblatt
 
+EN 71-5:1993
+
+Sicherheit von Spielzeug – Teil 5: Chemisches
+Spielzeug (Sets), ausgenommen Experimentierkästen
+Sicherheit von Spielzeug – Teil 6: Graphisches
+Symbol zur Kennzeichnung mit einem
+altersgruppenbezogenen Warnhinweis
+Sicherheit von Spielzeug – Teil 7:
+Fingermalfarben – Anforderungen und
+Prüfverfahren
+Sicherheit von Spielzeug – Teil 8: Schaukeln,
+Rutschen und ähnliches Aktivitätsspielzeug
+für den häuslichen Gebrauch (Innen- und
+Aussenbereich)
+Elektrische Spielzeuge -Sicherheit)
+(IEC 62115 + A1:2004 [modifiziert])
+
+2005/C 188/02
+
+mit Änderung A1:2006
+EN 71-6:1994
+EN 71-7:2002
+EN 71-8:2003
+mit Änderung A1:2006,
+Änderung A2:2005
+EN 62115:2005
+
+2006/C 258/07
+2005/C 188/02
 2005/C 188/02
 2006/C 258/07
-
-Änderung A2:2005
-EN 62115:2005**
-**
-
 (pendent)
-Elektrische Spielzeuge -Sicherheit)
 2006/C 56/03
-(IEC 62115 + A1:2004 [modifiziert])
-Für die Konformitätsbewertung von elektrischem Spielzeug können bis
-2006/C 56/03
-zum 31.12.2007 noch die Norm EN 50088:1996 mit Änderungen A1:1996,
-A2:1997 und A3:2002 benutzt werden.
 
 15
 
