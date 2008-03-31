@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88201/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/88203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -32,8 +32,7 @@ Verantwortung
 1. Aufgaben des Kantons
 § 3
 1
-Der Kanton trifft Massnahmen zur Förderung und zum Schutz der
-Gesundheit.
+Der Kanton trifft Massnahmen zur Förderung und zum Schutz der Gesundheit.
 2
 Er kann sich an Vorsorgemassnahmen beteiligen oder sie mit Beiträgen
 unterstützen.
@@ -52,7 +51,7 @@ Gesundheitsfürsorge
 
 2004.
 
-2/2006
+2/2008
 
 1
 
@@ -116,7 +115,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2
 
-2/2006
+2/2008
 
 Gesundheitsgesetz
 
@@ -128,19 +127,17 @@ Das Departement für Finanzen und Soziales bezeichnet einen Kantonsarzt, einen K
 2
 Es bezeichnet die Amtsärzte sowie ihre Stellvertreter und regelt deren
 örtliche Zuständigkeit.
-3
-Das Departement für Inneres und Volkswirtschaft bezeichnet einen
-Kantonstierarzt sowie die amtlichen Tierärzte und ihre Stellvertreter.
+2)3 Das Departement für Inneres und Volkswirtschaft bezeichnet einen
+Kantonstierarzt sowie die amtlichen Tierärzte und ihre Stellvertreter. Es
+ist für die gesundheitspolizeiliche Aufsicht über die Tierärzte zuständig.
 § 9
 1
 Das zuständige Departement des Regierungsrates vollzieht dieses Gesetz
 sowie die weiteren gesetzlichen Bestimmungen im Bereich des Gesundheitswesens, soweit dies nicht Aufgabe anderer Instanzen ist. Ihm obliegen insbesondere:
 1. die Leitung und Koordination der staatlichen Tätigkeiten im Gesundheitswesen;
 2. die Abwehr von Gesundheitsgefährdungen;
-3. die Aufsicht über die Einrichtungen für Kranke, Verunfallte und
-andere Pflegebedürftige, die Laboratorien, die Ausbildungsstätten für
-Berufe des Gesundheitswesens und die in diesen Berufen tätigen
-Personen;
+3. die Aufsicht über die Einrichtungen für Kranke, Verunfallte und andere Pflegebedürftige, die Laboratorien, die Ausbildungsstätten für
+Berufe des Gesundheitswesens und die in diesen Berufen tätigen Personen;
 4. die Erteilung und der Entzug gesundheitspolizeilicher Bewilligungen.
 2
 Es kann einzelne Befugnisse auf Amtsärzte oder auf den Kantonschemiker übertragen.
@@ -157,8 +154,7 @@ Vollzug
 
 2. Aufgaben der Gemeinden
 § 10
-Die Gemeinden unterstützen die kantonalen Organe beim Vollzug der
-Gesundheitsgesetzgebung.
+Die Gemeinden unterstützen die kantonalen Organe beim Vollzug der Gesundheitsgesetzgebung.
 
 Mitwirkung
 
@@ -166,7 +162,11 @@ Mitwirkung
 
 27. September 2004, in Kraft gesetzt auf den 1. September 2005.
 
-2/2006
+2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+
+2008.
+
+2/2008
 
 3
 
@@ -197,8 +197,7 @@ Die Gemeinden können weitere Aufgaben im Bereich des Gesundheitswesens überneh
 1
 Der Vollzug ist Sache des Gemeinderates.
 2
-Durch das Organisationsreglement können bestimmte Befugnisse auf
-andere Gemeindeorgane übertragen werden.
+Durch das Organisationsreglement können bestimmte Befugnisse auf andere Gemeindeorgane übertragen werden.
 
 II. Berufe des Gesundheitswesens
 1. Allgemeine Bestimmungen
@@ -217,46 +216,40 @@ Unselbständig übt den Beruf aus, wer unter Aufsicht und Verantwortung
 einer Person gemäss Absatz 2 arbeitet.
 § 15 1)
 1
-Ärzte, Zahnärzte, Tierärzte und Apotheker bedürfen für die selbständige
-und unselbständige Berufsausübung einer Bewilligung.
+Ärzte, Zahnärzte, Chiropraktoren, Apotheker und Tierärzte bedürfen für
+die selbständige und unselbständige Berufsausübung einer Bewilligung.
 
-1) Fassung gemäss G vom 10. September 2003, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
-2004.
+2008.
 
 4
 
-2/2006
+2/2008
 
 Gesundheitsgesetz
 
 810.1
 
 Angehörige anderer Berufe des Gesundheitswesens wie Augenoptiker,
-Chiropraktoren, Dentalhygieniker, Drogisten, Ergotherapeuten, Hebammen, Leiter eines medizinischen Labors, Klinische Logopäden, Medizinische Masseure, Naturheilpraktiker, Pflegefachleute, Physiotherapeuten,
-Podologen, Psychotherapeuten oder Zahntechniker bedürfen für die
-selbständige Ausübung ihres Berufes einer Bewilligung.
-
+Dentalhygieniker, Drogisten, Ergotherapeuten, Hebammen, Leiter eines
+medizinischen Labors, Klinische Logopäden, Medizinische Masseure, Naturheilpraktiker, Pflegefachpersonen, Physiotherapeuten, Podologen, Psychotherapeuten oder Zahntechniker bedürfen für die selbständige Ausübung ihres Berufes einer Bewilligung.
 2
 
 § 16 1)
+1
 Einen selbständigen oder unselbständigen Beruf des Gesundheitswesens
-darf nur ausüben, wer über genügende Fachkenntnisse verfügt, einen
-guten Leumund geniesst und nicht unter schwerwiegenden gesundheitlichen Störungen leidet, welche eine einwandfreie Berufsausübung
-verunmöglichen.
-2
-Wer selbständig einen Beruf des Gesundheitswesens ausüben will, muss
-über geeignete Räume und Einrichtungen verfügen.
-1
-
+darf nur ausüben, wer über genügende Fachkenntnisse verfügt, einen guten Leumund geniesst und nicht unter schwerwiegenden gesundheitlichen
+Störungen leidet, welche eine einwandfreie Berufsausübung verunmöglichen.
+2)2 Wer selbständig einen Beruf des Gesundheitswesens ausüben will,
+muss über geeignete Räume und Einrichtungen verfügen. In begründeten
+Fällen kann das zuständige Departement Ausnahmen bewilligen.
 § 16a 1)
-1
-Wer für die Führung seiner Praxis oder Apotheke zum Beispiel wegen
-Ferien, Krankheit oder Unfall während mehr als vier Wochen eine Stellvertretung einsetzt, hat dies vorgängig dem Kantonsarzt oder dem Kantonsapotheker anzuzeigen.
+2)1 Wer für die Führung seiner Praxis oder Apotheke zum Beispiel wegen
+Ferien, Krankheit oder Unfall während mehr als vier Wochen eine Stellvertretung einsetzt, hat dies vorgängig dem Kantonsarzt, dem Kantonstierarzt oder dem Kantonsapotheker anzuzeigen.
 2
 Wer eine Praxisvertretung in selbständiger Berufsausübung für eine
-Dauer von über drei Monaten übernimmt, benötigt jeweils eine
-Bewilligung.
+Dauer von über drei Monaten übernimmt, benötigt jeweils eine Bewilligung.
 § 17
 Die Bewilligung zur Berufsausübung kann auf bestimmte oder unbestimmte Zeit entzogen werden,
 1. sofern eine Voraussetzung für die Erteilung der Bewilligung nicht
@@ -278,7 +271,11 @@ Berufsausübung
 
 2004.
 
-2/2006
+2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+
+2008.
+
+2/2008
 
 5
 
@@ -297,8 +294,9 @@ Wer im Gesundheitswesen tätig ist, hat über Tatsachen Verschwiegenheit
 zu wahren, die ihm auf Grund seines Berufes anvertraut oder von ihm
 wahrgenommen worden sind.
 2
-Vom Berufsgeheimnis kann der Patient, zur Wahrung schutzwürdiger
-Interessen auch der Vorsteher des Departementes befreien.
+Vom Berufsgeheimnis kann der Patient, zur Wahrung schutzwürdiger Interessen auch der Vorsteher des Departementes befreien.
+1)3 Personen, die der Geheimhaltungspflicht unterstehen, sind zur Durchsetzung von Forderungen aus dem Behandlungsverhältnis gegenüber der
+beauftragten Inkassostelle und den zuständigen Behörden vom Berufsgeheimnis befreit.
 1
 
 § 19
@@ -309,88 +307,84 @@ Strafverfolgungsbehörden zu melden.
 Feststellungen, die auf eine erhebliche Gefährdung der Bevölkerung
 hinweisen, sind einem Amtsarzt mitzuteilen.
 3
-Vorbehalten bleiben die Bestimmungen der Strafprozessordnung 1).
+Vorbehalten bleiben die Bestimmungen der Strafprozessordnung 2).
 § 20
 1
-Tarife von Berufsverbänden bedürfen der Genehmigung durch den
-Regierungsrat.
+Tarife von Berufsverbänden bedürfen der Genehmigung durch den Regierungsrat.
 2
 Zur Wahrung öffentlicher Interessen kann der Regierungsrat Tarife erlassen.
 
-2. Besondere Bestimmungen für Ärzte, Zahnärzte, Tierärzte
-und Apotheker
-Eidgenössisches
-oder eidgenössisch anerkanntes
-ausländisches
-Diplom
+2. Besondere Bestimmungen für Ärzte, Zahnärzte, Chiropraktoren, Apotheker und Tierärzte
+Bewilligungsvoraussetzungen
 
-§ 21 2)
+§ 21 1)
 Die Bewilligung zur selbständigen oder unselbständigen Berufsausübung
-als Arzt, Zahnarzt, Tierarzt oder Apotheker setzt das entsprechende eidgenössische oder eidgenössisch anerkannte ausländische Diplom voraus.
+als Arzt, Zahnarzt, Chiropraktor, Apotheker oder Tierarzt setzt das entsprechende eidgenössische oder eidgenössisch anerkannte Diplom voraus.
+Die Bewilligung zur selbständigen Berufsausübung richtet sich zudem
+nach Bundesrecht.
 
-1) 312.1
-2) Fassung gemäss G vom 10. September 2003, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
-2004.
+2008.
+
+2) 312.1
 
 6
 
-2/2006
+2/2008
 
 Gesundheitsgesetz
 
 § 22 1)
 1
-Lässt sich die ausreichende medizinische Versorgung nicht anders
-gewährleisten, kann ausnahmsweise dem Inhaber eines ausländischen
+Lässt sich die ausreichende medizinische Versorgung nicht anders gewährleisten, kann ausnahmsweise dem Inhaber eines ausländischen
 Fachausweises, auf den § 21 nicht anwendbar ist, die selbständige Berufsausübung bewilligt werden, sofern dessen Fachausweis dem eidgenössischen Diplom gleichwertig ist. Die Bewilligung kann befristet oder
 mit Auflagen oder Bedingungen verbunden werden.
-2
-Inhaber eines ausländischen Fachausweises, auf die § 21 nicht anwendbar ist, oder Studierende an schweizerischen Universitäten können eine
-befristete Bewilligung zur unselbständigen Berufsausübung erhalten,
+2)2 Inhaber eines ausländischen Fachausweises, auf die § 21 nicht
+anwendbar ist, oder Studierende an schweizerischen Universitäten können
+eine befristete Bewilligung zur unselbständigen Berufsausübung erhalten,
 sofern sie unter Aufsicht und Verantwortung eines Arztes, Zahnarztes,
-Tierarztes oder Apothekers arbeiten, der über ein eidgenössisches oder
-eidgenössisch anerkanntes ausländisches Diplom und eine Bewilligung
-zur selbständigen Berufsausübung für den Kanton verfügt.
-§ 23
+Chiropraktors, Apothekers oder Tierarztes arbeiten, der über die
+fachlichen Voraussetzungen gemäss § 21 und eine Bewilligung zur
+selbständigen Berufsausübung im Kanton verfügt.
+§ 23 2)
+Ärzte, Zahnärzte, Chiropraktoren, Apotheker und Tierärzte sind verpflichtet, in dringenden Fällen Beistand zu leisten.
+§ 23a 2)
 1
-Ärzte, Zahnärzte, Tierärzte und Apotheker sind verpflichtet, in dringenden Fällen Beistand zu leisten.
+Die kantonalen Standesorganisationen der Ärzte, Zahnärzte, Apotheker
+und Tierärzte haben für eine zweckmässige Organisation des Notfalldienstes zu sorgen.
 2
-Wer den Beruf selbständig ausübt, hat im Einzugsgebiet seiner Praxis
-oder Apotheke Wohnsitz zu nehmen und sich an einem Notfalldienst zu
-beteiligen.
-1)3 Der Regierungsrat regelt die Voraussetzungen zur Berufsausübung in
-Grenzgebieten.
-§ 24
-1
-Ärzte, Zahnärzte und Tierärzte, die ihren Beruf selbständig ausüben, sind
-befugt, eine Privatapotheke zu führen, sofern sie Gewähr für fachgerechte
-Lagerung, Überwachung und Abgabe der Heilmittel bieten.
-2
-Die Führung einer Privatapotheke bedarf einer Bewilligung. Diese
-berechtigt zur Abgabe von Heilmitteln an die eigenen Patienten.
+Ärzte, Zahnärzte, Apotheker und Tierärzte mit Bewilligung zur selbständigen oder unselbständigen Berufsausübung sind unabhängig von ihrer
+persönlichen Mitgliedschaft zur Beteiligung am Notfalldienst ihrer kantonalen Standesorganisation verpflichtet. Wer Notfalldienst leistet, hat den
+Aufenthaltsort während dieser Zeit so zu wählen, dass der Notfalldienst
+gewährleistet ist.
 3
-Vereinbarungen zwischen den beteiligten Berufsorganisationen über die
-Sortimentszuteilung an Privatapotheken bedürfen der Genehmigung des
-Departementes.
+Die Standesorganisationen regeln die sich aus dem Notfalldienst ergebenden Rechte und Pflichten. Sie können vom Notfalldienst entbinden
+und sowohl Mitglieder als auch Nichtmitglieder bei einer Entbindung zu
+zweckgebundenen Ersatzabgaben verpflichten.
+4
+Entscheide der Standesorganisationen über die Entbindung von der Notfalldienstpflicht und die Leistung von Ersatzabgaben können beim zuständigen Departement mit Rekurs angefochten werden.
 
 810.1
 
 Inhaber von übrigen Diplomen
 und Ausweisen
-sowie Studierende
+sowie
+Studierende
 
-Beistandspflicht,
-Notfalldienst, Berufsausübung in
-Grenzgebieten
+Beistandspflicht
 
-Privatapotheke
+Notfalldienst
 
 1) Fassung gemäss G vom 10. September 2003, in Kraft gesetzt auf den 1. Januar
 
 2004.
 
-2/2006
+2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+
+2008.
+
+2/2008
 
 7
 
@@ -398,8 +392,33 @@ Privatapotheke
 
 Gesundheitsgesetz
 
+5
+Der Regierungsrat und die Standesorganisationen können miteinander
+Leistungsvereinbarungen über den Notfalldienst abschliessen.
+
+Grenzgebiete
+
+Privatapotheke
+
+§ 23b 1)
+Der Regierungsrat regelt die Voraussetzungen zur Berufsausübung in
+Grenzgebieten.
+§ 24
+Ärzte, Zahnärzte und Tierärzte, die ihren Beruf selbständig ausüben, sind
+befugt, eine Privatapotheke zu führen, sofern sie Gewähr für fachgerechte
+Lagerung, Überwachung und Abgabe der Heilmittel bieten.
+2
+Die Führung einer Privatapotheke bedarf einer Bewilligung. Diese berechtigt zur Abgabe von Heilmitteln an die eigenen Patienten.
+3
+Vereinbarungen zwischen den beteiligten Berufsorganisationen über die
+Sortimentszuteilung an Privatapotheken bedürfen der Genehmigung des
+Departementes.
+1
+
 III. Heilmittel
 Bewilligungspflicht
+
+Vertriebsverbot
 
 § 25
 1
@@ -412,59 +431,74 @@ Bedingungen verbunden werden.
 Der Regierungsrat kann Ausnahmen von der Bewilligungspflicht festlegen. Er kann den Verkehr mit bestimmten Heilmitteln oder einzelne
 Vertriebsarten aus gesundheitspolizeilichen Gründen einschränken oder
 verbieten.
-
-Vertriebsverbot
-
 § 26
 Es ist verboten, Heilmittel, welche die Gesundheit gefährden können oder
 zu Täuschungen Anlass geben, in Verkehr zu bringen.
 
-Interkantonale
-Vereinbarungen
-über die Kontrolle der Heilmittel
+1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+
+2008.
+
+8
+
+2/2008
+
+810.1
+
+Gesundheitsgesetz
 
 § 27
 1
 Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die
 Kontrolle der Heilmittel abschliessen.
 2
-Für den Abschluss von Vereinbarungen, die Bestimmungen dieses
-Gesetzes widersprechen, ist der Grosse Rat zuständig.
+Für den Abschluss von Vereinbarungen, die Bestimmungen dieses Gesetzes widersprechen, ist der Grosse Rat zuständig.
+
+Interkantonale
+Vereinbarungen
+über die
+Kontrolle der
+Heilmittel
 
 IV. Einrichtungen für Kranke, Verunfallte und andere
 Pflegebedürftige
 1. Kantonale Einrichtungen
 § 28 1)
-
-Organisation
-
 § 29 1)
 Der Regierungsrat regelt Organisation und Betrieb von Einrichtungen des
 Gesundheitswesens, soweit der Kanton sie selbst betreibt.
-
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
-
-in Kraft gesetzt auf den 1. Januar 2000.
-
-8
-
-2/2006
-
-810.1
-
-Gesundheitsgesetz
-
 § 30 1)
 Der Regierungsrat legt auf gemeinsamen Antrag der Versicherer und kantonaler stationärer Einrichtungen, soweit der Kanton diese selbst betreibt,
 die Taxen fest. Diese decken nach Massgabe des Bundesgesetzes über die
 Krankenversicherung 2) 50 % der anrechenbaren Kosten je Patient oder
 Patientin oder je Versichertengruppe in der allgemeinen Abteilung.
 
+Organisation
+
 Taxen
+
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+
+in Kraft gesetzt auf den 1. Januar 2000.
+
+2) SR 832.10
+
+2/2008
+
+9
+
+810.1
+
+Gesundheitsgesetz
 
 § 31 1)
 
 2. Andere Einrichtungen
+Bewilligung
+
+Entzug der
+Bewilligung
+
 § 32
 1
 Errichtung und Betrieb kommunaler, regionaler oder privater Einrichtungen, namentlich von Krankenanstalten, Pflegeheimen oder medizinischen Instituten, bedürfen einer Bewilligung des Departementes.
@@ -477,61 +511,49 @@ sichergestellt ist;
 § 33
 Für den Entzug der Bewilligung gilt § 17 sinngemäss.
 
-Bewilligung
-
-Entzug der
-Bewilligung
-
-3. Patientenrechte in Einrichtungen des Kantons 3)
-§ 33a 3)
-1
-Der Patient ist in geeigneter und verständlicher Weise über die Diagnose, die geplanten Untersuchungen und Behandlungen mit Vor- und
-Nachteilen, die damit verbundenen Risiken und Folgen sowie über
-mögliche Alternativen zu informieren. Der Patient ist über den Therapieund Betreuungsplan in Kenntnis zu setzen.
-
+3. Patientenrechte in Einrichtungen des Kantons 2)
 Information,
 Zustimmung
-
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
-
-in Kraft gesetzt auf den 1. Januar 2000.
-
-2) SR 832.10
-3) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-
-2/2006
-
-9
-
-810.1
-
-Gesundheitsgesetz
-
-2
-Medizinische und pflegerische Massnahmen bedürfen der Zustimmung
-des Patienten.
 
 Vermutete
 Zustimmung
 
-Zwangsbehandlung
-
-Andere Freiheitsbeschränkungen
-
-§ 33b 1)
+§ 33a 2)
+1
+Der Patient ist in geeigneter und verständlicher Weise über die Diagnose,
+die geplanten Untersuchungen und Behandlungen mit Vor- und Nachteilen, die damit verbundenen Risiken und Folgen sowie über mögliche
+Alternativen zu informieren. Der Patient ist über den Therapie- und Betreuungsplan in Kenntnis zu setzen.
+2
+Medizinische und pflegerische Massnahmen bedürfen der Zustimmung
+des Patienten.
+§ 33b 2)
 1
 Kann sich in Notfällen die betroffene Person zu medizinischen und
 pflegerischen Massnahmen nicht äussern, wird Zustimmung zu diesen
 vermutet, wenn sie dringlich und unerlässlich sind, um eine unmittelbare
 und schwere Gefährdung des Lebens oder der Gesundheit abzuwenden.
 Die Information ist so bald als möglich nachzuholen.
-2
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+
+in Kraft gesetzt auf den 1. Januar 2000.
+
+2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+
+10
+
+2/2008
+
+Gesundheitsgesetz
+
+810.1
+
 Der urteilsunfähige Patient ist nach pflichtgemässem Ermessen zu
 behandeln, sofern eine Vertretung nicht vorliegt oder unzulässig ist. Die
 objektiven Umstände und der mutmassliche Wille des Patienten sind zu
 berücksichtigen.
+2
+
 § 33c 1)
-1
 Eine medizinische Behandlung gegen den Willen des Patienten ist nur
 zulässig, sofern er gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches 2) über die Fürsorgerische Freiheitsentziehung oder des
 Schweizerischen Strafgesetzbuches 3) über Massnahmen in eine Behandlungseinrichtung eingewiesen worden ist.
@@ -543,57 +565,33 @@ Massnahme erreicht werden kann.
 Verweigert ein Patient auch im weiteren Verlauf seines Aufenthaltes
 jegliche Behandlung, informiert die Einrichtung die einweisende Behörde.
 Diese überprüft den Einweisungsentscheid.
+1
+
 § 33d 1)
 Andere wesentliche Beschränkungen der persönlichen Freiheit, insbesondere des Briefverkehrs, der Urlaubsgewährung oder von Aussenkontakten
 dürfen gegen den Willen des Patienten nur angeordnet werden, wenn sie
 durch das therapeutische Ziel gerechtfertigt und notwendig sind.
+§ 33e 1)
+Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
+nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
+Patienten oder Dritter abzuwenden.
+
+Zwangsbehandlung
+
+Andere Freiheitsbeschränkungen
+
+Physischer
+Zwang
 
 1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
 2) SR 210
 3) SR 311.0
 
-10
+2/2008
 
-2/2006
-
-Gesundheitsgesetz
-
-§ 33e 1)
-Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
-nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
-Patienten oder Dritter abzuwenden.
-§ 33f 2)
-Der Regierungsrat erlässt die Ausführungsbestimmungen über die Rechte
-und Pflichten der Patienten in Einrichtungen des Kantons und insbesondere des Verbunds der kantonalen Krankenanstalten. Er kann Vorschriften
-über Patientenrechte auch für andere öffentliche, öffentlich subventionierte oder private Einrichtungen des Gesundheitswesens anwendbar erklären.
-§ 33g 1)
-1
-Der Regierungsrat wählt eine Fachkommission Psychiatrie. Er regelt
-deren Organisation und das Verfahren.
-2
-Die Fachkommission ist administrativ dem Departement unterstellt. Sie
-ist fachlich unabhängig und nicht weisungsgebunden.
-3
-Der Regierungsrat legt fest, in welchen Fällen der Beizug der Fachkommission obligatorisch ist.
-§ 33h 1)
-Die Fachkommission begutachtet ärztliche Berichte im Rahmen der
-Einweisung, der jährlichen Überprüfung und der Entlassung von zwangsweise eingewiesenen Patienten.
-2
-Sie begutachtet während der Betreuung in der Behandlungseinrichtung
-Anordnungen und Massnahmen, die gegen den Willen der Patienten
-getroffen werden.
-3
-Sie erstattet den nach den einschlägigen Bestimmungen in diesen Verfahren zuständigen Behörden Bericht und stellt Antrag.
-4
-Sie kann im Auftrag des Departementes auch in weiteren Fällen zur
-Begutachtung von ärztlichen Berichten und Massnahmen beigezogen
-werden.
-1
+11
 
 810.1
-
-Physischer
-Zwang
 
 Zuständigkeit
 
@@ -602,56 +600,79 @@ Psychiatrie
 
 Aufgaben
 
-1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-2) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
-
-in Kraft gesetzt auf den 1. Januar 2000.
-
-2/2006
-
-11
-
-810.1
-
 Palliative Care
 
 Gesundheitsgesetz
 
-§ 33i 1)
+§ 33f 1)
+Der Regierungsrat erlässt die Ausführungsbestimmungen über die Rechte
+und Pflichten der Patienten in Einrichtungen des Kantons und insbesondere des Verbunds der kantonalen Krankenanstalten. Er kann Vorschriften
+über Patientenrechte auch für andere öffentliche, öffentlich subventionierte oder private Einrichtungen des Gesundheitswesens anwendbar erklären.
+§ 33g 2)
+1
+Der Regierungsrat wählt eine Fachkommission Psychiatrie. Er regelt deren Organisation und das Verfahren.
+2
+Die Fachkommission ist administrativ dem Departement unterstellt. Sie
+ist fachlich unabhängig und nicht weisungsgebunden.
+3
+Der Regierungsrat legt fest, in welchen Fällen der Beizug der Fachkommission obligatorisch ist.
+§ 33h 2)
+1
+Die Fachkommission begutachtet ärztliche Berichte im Rahmen der
+Einweisung, der jährlichen Überprüfung und der Entlassung von zwangsweise eingewiesenen Patienten.
+2
+Sie begutachtet während der Betreuung in der Behandlungseinrichtung
+Anordnungen und Massnahmen, die gegen den Willen der Patienten getroffen werden.
+3
+Sie erstattet den nach den einschlägigen Bestimmungen in diesen Verfahren zuständigen Behörden Bericht und stellt Antrag.
+4
+Sie kann im Auftrag des Departementes auch in weiteren Fällen zur Begutachtung von ärztlichen Berichten und Massnahmen beigezogen werden.
+§ 33i 3)
 Unheilbar kranke und sterbende Menschen sollen mittels medizinischer
 und pflegerischer Palliativmassnahmen angemessen behandelt und betreut
 werden. Ihnen soll eine würdevolle Sterbebegleitung zukommen und ein
 würdevolles Abschiednehmen ermöglicht werden.
 
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+
+in Kraft gesetzt auf den 1. Januar 2000.
+
+2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+3) Fassung gemäss G vom 11. Mai 2005, in Kraft gesetzt auf den 1. Januar 2006.
+
+12
+
+2/2008
+
+810.1
+
+Gesundheitsgesetz
+
 V. Eingriffe an Verstorbenen
-Obduktion
-
-Organentnahme
-
 § 34
 Eine Obduktion darf vorgenommen werden, sofern der Verstorbene oder
 an seiner Stelle die nächsten Angehörigen nichts anderes verfügt haben.
 § 35
 1
 Um Kranke oder Verunfallte zu retten oder zu behandeln, dürfen einem
-Verstorbenen Gewebestücke oder Organe entnommen werden, sofern
-dieser oder an seiner Stelle die nächsten Angehörigen nichts anderes
-verfügt haben.
+Verstorbenen Gewebestücke oder Organe entnommen werden, sofern dieser oder an seiner Stelle die nächsten Angehörigen nichts anderes verfügt
+haben.
 2
-Ärzte, die den Patienten betreut oder dessen Tod festgestellt haben,
-dürfen bei der Entnahme oder Übertragung eines Organs nicht mitwirken.
+Ärzte, die den Patienten betreut oder dessen Tod festgestellt haben, dürfen bei der Entnahme oder Übertragung eines Organs nicht mitwirken.
+1)3 Unabhängige Instanz für die Zustimmung zur Entnahme von Geweben
+oder Zellen urteilsunfähiger oder unmündiger Personen ist die kantonale
+Ethikkommission. Gegen ihre ablehnenden Entscheide kann beim zuständigen Departement Rekurs erhoben werden.
+
+Obduktion
+
+Organentnahme
 
 VI. Bestattung
-Zuständigkeit
-
-Ort
-
 § 36
 Die Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens.
 § 37
 1
-Der Verstorbene wird auf einem Friedhof seiner Wohnsitzgemeinde
-bestattet.
+Der Verstorbene wird auf einem Friedhof seiner Wohnsitzgemeinde bestattet.
 2
 Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann
 die Bestattung auch in einer anderen Gemeinde erfolgen.
@@ -660,31 +681,41 @@ Hatte der Verstorbene keinen festen Wohnsitz oder kommt niemand für
 die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in
 jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
 
-1) Fassung gemäss G vom 11. Mai 2005, in Kraft gesetzt auf den 1. Januar 2006.
+Zuständigkeit
 
-12
+Ort
 
-2/2006
+1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+
+2008.
+
+2/2008
+
+13
 
 810.1
 
 Gesundheitsgesetz
 
+Art
+
 § 38
 Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder nicht die nächsten Angehörigen Erdbestattung verlangen.
-§ 39
-1
-In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
-2
-Wird der Verstorbene auswärts bestattet, hat die Wohnsitzgemeinde jene
-Kosten zu übernehmen, die bei Bestattung auf einem Friedhof der
-Gemeinde entstanden wären.
-
-Art
 
 Kosten
 
+1
+
+§ 39
+In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
+2
+Wird der Verstorbene auswärts bestattet, hat die Wohnsitzgemeinde jene
+Kosten zu übernehmen, die bei Bestattung auf einem Friedhof der Gemeinde entstanden wären.
+
 VII. Staatsbeiträge
+Bau- und
+Betriebsbeiträge
+
 § 40 1)
 2)1 Der Kanton kann Beiträge leisten an den Bau und die Ausstattung von
 Pflegeheimen, soweit für diese ein öffentliches Bedürfnis besteht.
@@ -703,9 +734,6 @@ stationärer Einrichtungen, namentlich mit Krankenanstalten oder medizinischen I
 Leistungen, die in den kantonalen Anstalten nicht oder nicht voll erbracht
 werden können. Der Grosse Rat beschliesst über die Beiträge im Voranschlag.
 
-Bau- und
-Betriebsbeiträge
-
 1) Fassung gemäss G vom 18. November 1992, in Kraft gesetzt auf den 1. März
 
 1993.
@@ -714,21 +742,39 @@ Betriebsbeiträge
 
 1998.
 
-2/2006
+14
 
-13
-
-810.1
+2/2008
 
 Gesundheitsgesetz
-
-Andere Beiträge
 
 § 41
 Der Kanton kann weitere Tätigkeiten von Gemeinden oder Privaten im
 Gesundheitswesen durch Beiträge unterstützen.
 
+810.1
+
+Andere Beiträge
+
 VIII. Straf- und Schlussbestimmungen
+§ 42 1)
+Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
+gegen Vollzugsbestimmungen verstösst, wird mit Busse bestraft.
+§ 43
+Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement zuzustellen.
+§ 44
+Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
+2
+Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
+1
+
+§ 45
+2)1 ...
+3)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
+dieses Gesetzes kann die betroffene oder eine ihr nahestehende Person
+innert 20 Tagen seit der Anordnung der Massnahme beim Departement
+Rekurs erheben.
+
 Strafbares
 Verhalten
 
@@ -738,52 +784,36 @@ Einziehung
 
 Rechtsmittel
 
-§ 42
-Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
-gegen Vollzugsbestimmungen verstösst, wird mit Haft oder Busse bestraft.
-§ 43
-Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur
-Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement
-zuzustellen.
-§ 44
-1
-Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder
-Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale
-Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
-2
-Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
-§ 45
-1)1 ...
-2)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
-dieses Gesetzes kann die betroffene oder eine ihr nahestehende Person
-innert 20 Tagen seit der Anordnung der Massnahme beim Departement
-Rekurs erheben.
+1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
-1) Fassung gemäss G über die Bewältigung von ausserordentlichen Lagen vom
+2008.
+
+2) Fassung gemäss G über die Bewältigung von ausserordentlichen Lagen vom
 
 27. September 2004, in Kraft gesetzt auf den 1. September 2005.
 
-2) Aufgehoben durch G betreffend die Änderung des G über die Verwaltungs-
+3) Aufgehoben durch G betreffend die Änderung des G über die Verwaltungs-
 
 rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
 1996, in Kraft gesetzt auf den 1. Januar 1997.
 
-14
+2/2008
 
-2/2006
-
-Gesundheitsgesetz
+15
 
 810.1
 
+Gesundheitsgesetz
+
 §§ 46 – 47 1)
-§ 48
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
 Inkrafttreten
 
+§ 48
+Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
+
 1) Aufhebung und Änderung bisherigen Rechtes, ABl. 1985, Seite 1090.
 
-2/2006
+16
 
-15
+2/2008
