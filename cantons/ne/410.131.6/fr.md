@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63327/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/63328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -20,6 +20,9 @@ d’actes dans le cadre de la réforme de la péréquation
 financière et de la répartition des tâches entre la
 Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
+
+Etat au
+1er avril 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -540,9 +543,15 @@ surveillance financière et pédagogique de l’office.
 Participation des
 parents
 
-Art. 37 Le montant de la participation équitable des parents aux frais de
+Art. 378) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 16 francs par jour, et à 8 francs par repas
 principal pour un externe.
+2
+
+En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
+la contribution aux frais de pension de la part de l’assurance-invalidité, les
+représentants légaux en versent l’intégralité à l’établissement qui l’accueille, au
+pro rata du nombre de jours de présence effectifs de l’enfant en internat.
 
 CHAPITRE 4
 Organismes formant des spécialistes
@@ -556,49 +565,52 @@ Dispositions transitoire et finales
 Disposition
 transitoire
 
-8
-
 Art. 39 L’office de l’assurance-invalidité assure le financement de la part des
 traitements effectués avant le 1er janvier 2008, le solde étant pris en charge par
 l’office.
+8)
+
+8
+
+Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1er avril 2008
 
 410.131.6
 Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 20068), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c9)
-Art. 5, al. 4, let. c (nouvelle)10)
-Art. 7a (nouveau)11)
+culture et des sports, du 18 octobre 20069), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c10)
+Art. 5, al. 4, let. c (nouvelle)11)
+Art. 7a (nouveau)12)
 2
 
 Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198912), est
+spécialisés pour enfants et adolescents du canton, du 29 mars 198913), est
 modifié comme suit:
-Article 3a (nouveau)13)
+Article 3a (nouveau)14)
 3
 
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198914), est modifié comme suit:
-Article 4a (nouveau)15)
+29 mars 198915), est modifié comme suit:
+Article 4a (nouveau)16)
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200516), est modifié comme suit:
-Article premier17)
-Art. 218)
-Art. 3, note marginale (nouvelle)19)
-Art. 420)
+L’arrêté concernant l’orthophonie, du 2 février 200517), est modifié comme suit:
+Article premier18)
+Art. 219)
+Art. 3, note marginale (nouvelle)20)
+Art. 421)
 
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199821), est modifié comme suit:
-Art. 41, al. 222)
+professions de la santé, du 2 mars 199822), est modifié comme suit:
+Art. 41, al. 223)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200023), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200024), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -614,26 +626,24 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+9)
 
 RSN 152.100.05
 Abrogés dans ledit R
-10)
-Texte inséré dans ledit R
 11)
 Texte inséré dans ledit R
 12)
-RSN 832.101
+Texte inséré dans ledit R
 13)
-Texte inséré dans ledit R
+RSN 832.101
 14)
-RSN 820.221
-15)
 Texte inséré dans ledit R
+15)
+RSN 820.221
 16)
-RSN 410.840
+Texte inséré dans ledit R
 17)
-Texte inséré dans ledit A
+RSN 410.840
 18)
 Texte inséré dans ledit A
 19)
@@ -641,11 +651,13 @@ Texte inséré dans ledit A
 20)
 Texte inséré dans ledit A
 21)
-RSN 801.100
+Texte inséré dans ledit A
 22)
-Texte inséré dans ledit R
+RSN 801.100
 23)
+Texte inséré dans ledit R
+24)
 RSN 410.106
-9)
+10)
 
 9
