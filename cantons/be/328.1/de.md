@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "328.1"
 title: "Dekret betreffend die Gebühren in Strafsachen"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/119496/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/119499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21656"
 format: "pdf"
 ---
@@ -121,9 +121,9 @@ Bei Voruntersuchungen mit geringem Aufwand kann die Minimalgebühr bis auf die H
 werden.
 
 III. Gebühren in Strafmandatsverfahren
-Art. 14 [Fassung vom 14. 12. 2004]
+Art. 14 [Fassung vom 5. 9. 2007]
 Gebühr im Strafmandatsverfahren
-Im Strafmandatsverfahren wird eine Gebühr von 30 bis 200 Taxpunkten erhoben.
+Im Strafmandatsverfahren wird eine Gebühr von 30 bis 500 Taxpunkten erhoben.
 Art. 15
 ... [Aufgehoben am 14. 12. 2004]
 Art. 16 [Fassung vom 14. 12. 2004]
@@ -142,10 +142,9 @@ Pauschalgebühr
 Taxpunkte
 a
 
-in Fällen der Gerichtspräsidentin
+in Fällen der Gerichtspräsidentin 50 bis 600 [Fassung vom 5. 9.
+2007]
 oder des Gerichtspräsidenten
-
-50 bis 300
 
 b
 
@@ -478,3 +477,5 @@ März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD) tret
 Januar 2007 in Kraft.
 17.1.2007 D
 BAG 07–24, in Kraft am 1. 2. 2007
+5.9.2007 D
+BAG 08–23, in Kraft am 1. 4. 2008
