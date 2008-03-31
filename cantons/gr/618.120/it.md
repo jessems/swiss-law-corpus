@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "it"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/51280/it"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/51282/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
@@ -61,38 +61,38 @@ spese derivanti dall'affidamento in custodia dei figli.
 
 Art.
 
-3
+3 4
 
 Forfait
 
 Il forfait per il sostentamento di una famiglia viene calcolato in base al numero dei membri della famiglia e ammonta per:
 1 persona
 
-fr. 982.–
+fr. 989.–
 
 2 persone
 
-fr. 1 503.–
+fr. 1 514.–
 
 3 persone
 
-fr. 1 827.–
+fr. 1 840.–
 
 4 persone
 
-fr. 2 101.–
+fr. 2 116.–
 
 5 persone
 
-fr. 2 376.–
+fr. 2 393.–
 
 per ogni persona supplementare
 
-fr. 275.–
+fr. 277.–
 
 Art.
 
-4
+4 5
 
 Fabbisogno complementare
 
@@ -100,27 +100,27 @@ Per far fronte alle spese che si presentano oltre al forfait, in base al numero 
 fabbisogno complementare per:
 1 persona
 
-fr. 233.–
+fr. 235.–
 
 2 persone
 
-fr. 438.–
+fr. 441.–
 
 3 persone
 
-fr. 591.–
+fr. 595.–
 
 4 persone
 
-fr. 744.–
+fr. 749.–
 
 5 persone
 
-fr. 847.–
+fr. 853.–
 
 per ogni persona supplementare
 
-fr. 102.–
+fr. 103.–
 
 Art.
 
@@ -131,6 +131,7 @@ Determinazione delle spese d'affitto
 1 Nel calcolo del minimo vitale deve essere considerato l'affitto effettivo di un appartamento adeguato alla grandezza
 
 dell'economia domestica della famiglia.
+
 2 Se il contratto d'affitto prevede un canone d'affitto chiaramente troppo basso, viene stabilito un canone d'affitto usuale
 
 per il luogo, in base alla grandezza dell'oggetto locato.
@@ -196,3 +197,11 @@ CSC 110.100
 3
 
 RS 823.21
+
+4
+
+Testo giusta DG dell'11 mar. 2008; entrato in vigore il 1° apr. 2008
+
+5
+
+Testo giusta DG dell'11 mar. 2008; entrato in vigore il 1° apr. 2008
