@@ -1,1050 +1,1206 @@
 ---
 jurisdiction: "FR"
 number: "822.0.21"
-title: "Verordnung über die Liste der Spitäler des Kantons Freiburg"
+title: "Verordnung über die Spitalliste des Kantons Freiburg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19169/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/19173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
 Verordnung
-vom 13. Dezember 2004
+vom 31. März 2008
 
-über die Liste der Spitäler des Kantons Freiburg
+über die Spitalliste des Kantons Freiburg
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 39 des Bundesgesetzes vom 18. März 1999 über
 die Krankenversicherung (KVG);
-gestützt auf den Artikel 2 der Verordnung des Bundesrats vom 12. April
-1995 über die Inkraftsetzung und Einführung des Bundesgesetzes vom 18.
-März 1994 über die Krankenversicherung;
+gestützt auf das Bundesgesetz vom 17. Juni 2005 über das
+Bundesverwaltungsgericht (VGG);
 gestützt auf den Artikel 2 des Ausführungsgesetzes vom 24. November
 1995 zum KVG (KVGG);
-gestützt auf die kantonale Spitalplanung vom August 1997;
-gestützt auf die Vereinbarung vom 5. Februar 1998 zwischen den
-Kantonen Freiburg und Waadt über das Interkantonale Spital der
-Broyeregion in Estavayer-le-Lac und Payerne;
-gestützt auf den Beschluss des Staatsrats vom 22. Dezember 1998 über die
-Liste der Spitäler des Kantons Freiburg sowie auf dessen Änderungen vom
-19. Dezember 2000;
-gestützt auf den Entscheid des Bundesrats vom 15. Mai 2002 über die
-Beschwerde des Kantonalverbandes freiburgischer Krankenversicherer
-gegen den Staatsrat des Kantons Freiburg in Sachen Liste der Spitäler des
-Kantons Freiburg, die zur Tätigkeit zu Lasten der obligatorischen
-Krankenpflegeversicherung zugelassen sind;
-gestützt auf die revidierten Empfehlungen der Schweizerischen Konferenz
-der Gesundheitsdirektorinnen und -direktoren vom 3. Mai 2002 über die
-Spitalplanung, die Spitalliste und die Pflegeheimliste nach Artikel 39
-KVG;
-gestützt auf den Bericht der Arbeitsgruppe «Zukünftiges Leistungsangebot
-im Spital des Seebezirks in Meyriez» vom Juli 2004;
-Gestütz auf den Beschluss des Staatsrats vom 7. Mai 2002 zur
-Genehmigung des Leistungsauftrags an das Daler-Spital für extrakorporale
-Lithotripsie-Behandlungen;
-
-1
-
-Liste der Spitäler des Kantons Freiburg – V
-
-822.0.21
-
-gestützt auf die Stellungnahme der für die Planung zuständigen
-Kommission;
+gestützt auf die Spitalplanung vom 31. März 2008;
+gestützt auf die Vereinbarung vom 5. Februar 1998 zwischen den Kantonen
+Freiburg und Waadt über das Interkantonale Spital der Broye;
+nach Einsicht in die Stellungnahme der Kommission für
+Gesundheitsplanung;
 in Erwägung:
 Nach Artikel 39 KVG sind Spitäler und andere Einrichtungen zugelassen,
-wenn sie unter anderem:
+wenn sie:
 – der von einem oder mehreren Kantonen gemeinsam aufgestellten
 Planung für eine bedarfsgerechte Spitalversorgung entsprechen, wobei
 private Trägerschaften angemessen in den Plan einzubeziehen sind;
 – auf der nach Leistungsaufträgen in Kategorien gegliederten Spitalliste
 des Kantons aufgeführt sind.
-Nach Artikel 2 der Verordnung des Bundesrats vom 12. April 1995 über
-die Inkraftsetzung und Einführung des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung mussten die Kantone bis zum 1. Januar
-1998 die Planung für eine bedarfsgerechte Spitalversorgung sowie die
-Listen nach Artikel 39 KVG erstellen.
-Die Spitalliste beruht auf der Spitalplanung, die im August 1997 vom
-Staatsrat verabschiedet und im September im Parlament behandelt wurde.
-Die erste Spitalliste vom 18. Dezember 1998 wurde am 19. Dezember
-2000 geändert und sieht eine regelmässige Anpassung an die schrittweise
-Einführung der neuen Spitalstrukturen vor, namentlich was die
-Leistungsaufträge und die Verringerung der Bettenzahl betrifft.
-In Berücksichtigung des Entscheids des Bundesrats vom 15. Mai 2002 zur
-Spitalliste des Kantons Freiburg nennt die vorliegende Liste für jedes
-Spital den Rechtsträger, die Rechtsstellung, die Pflegekategorie, die
-Leistungsaufträge und für alle Abteilungen zusammen die bewilligte
-Bettenzahl im Jahresdurchschnitt.
-Die Bettenzahl gemäss Liste wurde festgesetzt, indem die in Tagen
-ausgedrückte Tätigkeit, welche die Spitäler in den Jahren 2001, 2002 und
-2003 verzeichneten, die voraussichtliche Tätigkeit in den Jahren 2004 und
-2005 sowie die normativen Bettenbelegungsgrade berücksichtigt wurden.
-Nach der Rechtsprechung gelten die folgenden Ansätze für den
-Bettenbelegungsgrad: 85 % für Akutspitäler mit Notfallversorgung und
-90 % für solche ohne Notfallversorgung, 90 % für Behandlungs- und
-Rehabilitationszentren und 90 % für die psychiatrische Pflege.
+Die Spitalliste stützt sich auf den Spitalplanungsbericht vom 31. März
+2008.
+Gemäss der Rechtsprechung des Bundesrats im Zusammenhang mit
+Beschwerden gegen die Spitalplanung und die Spitalliste nennt die
+vorliegende Liste für jedes Spital den Rechtsträger, die Rechtsstellung, die
+Pflegekategorie, die Leistungsaufträge und für alle Abteilungen zusammen
+die Höchstzahl bewilligter Betten im Jahresdurchschnitt.
 Mit der Aufnahme in die Spitalliste gilt ein Spital als Leistungserbringer,
-der zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-zugelassen ist. Daraus folgt keine Verpflichtung der öffentlichen Hand, das
-Spital zu subventionieren. Die Finanzierung der Spitäler fällt
-ausschliesslich unter kantonales Recht. Gemäss KVG müssen die in der
-2
+der zur Tätigkeit zu Lasten der obligatorischen Krankenversicherung
+1
 
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
 822.0.21
 
-Liste aufgeführten Privatspitäler alle Patientinnen und Patienten
-aufnehmen, auch wenn sie nicht durch eine Zusatzversicherung gedeckt
-sind, und die Leistungen nach KVG werden vollumfänglich nach den
-Bestimmungen
-der
-obligatorischen
-Krankenpflegeversicherung
-übernommen.
-Zudem soll eine spezifische Studie zur Planung der Pflegeversorgung in
-den Privatspitälern ab dem ersten Halbjahr 2005 durchgeführt werden.
+zugelassen ist. Daraus folgt keine Verpflichtung der öffentlichen Hand, das
+Spital zu subventionieren oder eine finanzielle Beteiligung zu leisten.
+Gemäss KVG müssen die in der Liste aufgeführten Privatspitäler alle im
+Kanton wohnenden Patientinnen und Patienten aufnehmen, auch wenn sie
+nicht durch eine Zusatzversicherung gedeckt sind, und die Leistungen nach
+KVG werden vollumfänglich nach den Bestimmungen der obligatorischen
+Krankenpflegeversicherung übernommen.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-Die Liste der Spitäler des Kantons Freiburg wird im Anhang zu dieser
-Verordnung veröffentlicht.
+Die Liste der Spitäler des Kantons Freiburg wird festgesetzt und im
+Anhang wiedergegeben.
 Art. 2
-Der Beschluss vom 22. Dezember 1998 über die Liste der Spitäler des
-Kantons Freiburg (SGF 822.0.21) wird aufgehoben.
+Die Leistungsaufträge und die Bettenkapazitäten müssen nach dem Zeitplan
+angepasst werden, den der Spitalplanungsbericht vom 31. März 2008 für
+die Umsetzung vorsieht.
 Art. 3
-1 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-2 In Anwendung von Artikel 53 KVG kann sie innert 30 Tagen seit
+Die Verordnung vom 13. Dezember 2004 über die Liste der Spitäler des
+Kantons Freiburg (SGF 822.0.21) wird aufgehoben.
+Art. 4
+1 Diese Verordnung tritt am 1. April 2008 in Kraft.
+2 In Anwendung von Artikel 34 VGG kann sie innert dreissig Tagen ab
+
 Veröffentlichung der Mitteilung im Amtsblatt mit Beschwerde beim
-Bundesrat angefochten werden.
+Bundesverwaltungsgericht angefochten werden.
+
+2
+
+822.0.21
+
+Spitalliste des Kantons Freiburg – V
+
+ANHANG
+Liste der Spitäler des Kantons Freiburg
+1
+
+Akutpflegespitäler mit spezialisierter Versorgung
+
+1.1 freiburger spital (HFR), Standort Freiburg
+1.1.1 Rechtspersönlichkeit:
+
+Freiburger Spitalnetz (FSN)
+
+1.1.2 Rechtsform:
+
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
+
+1.1.3 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der öffentlichen Hand
+
+1.1.4 Leistungsaufträge:
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+Kardiologie, Gefässsystem
+Verdauungstrakt
+Gynäkologie
+Orthopädie, Rheumatologie
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
+Radiologie
+Anästhesiologie und Reanimation
+Krisenpsychiatrie
+Liaison-Psychiatrie
+Überwachungspflege
+
+Innere Medizin
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+(siehe Hinweise)
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Ja
+Ja
+Ja
+Ja
+Ja
+(siehe Hinweise)
+Ja
+Ja
+
+Chirurgie
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+(siehe Hinweise)
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Ja
+Ja
+Ja
+Ja
+Ja
+(siehe Hinweise)
+Ja
+Ja
 
 3
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
-ANHANG
-Liste der Spitäler des Kantons Freiburg
-
-1
-
-Akutpflegespitäler mit spezialisierter Versorgung
-
-1.1 Freiburger Spitalnetz (FSN), Standort Freiburg
-1.1.1 Rechtsform:
-
-selbständige öffentlich-rechtliche Anstalt
-
-1.1.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen
-Hand
-
-1.1.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-allgemeine Innere
-Medizin
-
-1.1.4 Bewilligte Betten
-im Jahresdurchschnitt
-333
-
-Kardiologie
-Pneumologie
-Gastroenterologie
-Nephrologie
-
-dazu
-Intensivpflege:
-12
-
-Neurologie
-Angiologie
-
-dazu
-
-Dermatologie
-
-Überwachungspflege:
-
-Onkologie
-
-6
-
-Infektiologie
-Hämatologie
-
-1.1.5 Hinweise
-Das Spital ist das
-Referenzspital des
-Kantons für alle
-spezialisierten
-Leistungen, die in
-den übrigen Spitälern
-nicht erteilt werden.
-Es stellt auch die
-spitalmedizinische
-Grundversorgung für
-den Saanebezirk
-sicher.
-Es erstellt eine Liste
-der Leistungen, die es
-nicht erteilt
-(Negativliste).
-
-Immunologie /
-Allergologie
-Endokrinologie
-Diabetologie
-
-4
-
-Liste der Spitäler des Kantons Freiburg – V
-
-Chirurgie
-
-allgemeine und viszerale
-Chirurgie
-orthopädische Chirurgie
-Neurochirurgie
-urologische Chirurgie
-pädiatrische Chirurgie
-thorakale Chirurgie
-Gefässchirurgie
-Handchirurgie
-plastische,
-rekonstruktive und
-ästhetische Chirurgie
-
-Pädiatrie
-
-allgemeine Pädiatrie
-pädiatrische
-Gastroenterologie
-
-822.0.21
-Die
-Intensivpflegeabteilung ist
-von der Schweizerischen
-Gesellschaft für
-Intensivmedizin (SGI)
-anerkannt.
-Das Spital behandelt
-Patientinnen und Patienten
-der Kategorien 1A, 1B, 2
-und 3 nach den Direktiven
-für die Anerkennung der
-Intensivpflegeabteilungen
-durch die SGI (sehr
-schwere, schwere und
-mässige
-Pflegearbeitsbelastung).
-
-Neonatologie
-(Neugeborene ab der 33.
-Schwangerschaftswoche)
-pädiatrische
-Überwachungspflege
-Gynäkologie
-und
-Geburtshilfe
-
-Gynäkologie
-Geburtshilfe
-Vorgeburtliche
-Diagnose
-Psychosomatik
-Senologie
-Gynäkologische
-Urologie
-Kolposkopie / LaserZentrum
-Onkologie
-
-5
-
-Liste der Spitäler des Kantons Freiburg – V
-
-822.0.21
-
-Ophtalmologie
-Oto-RhinoLaryngologie
-
-allgemeine Hals-NasenOhren-Behandlungen
-Onkologische Hals- und
-Gesichtschirurgie
-Kieferchirurgie
-Zahnchirurgie
-
-Radiologie
-
-allgemeine Radiologie
-Nuklearmedizin
-Radioonkologie
-
-Anästhesiologie
-und Reanimation
-
-Anästhesiologie und
-Reanimation
-Antalgie
-
-Überwachungspflege
 Intensivpflege
-Notfälle und
-pädiatrische
-Notfälle
-Rheumatologie,
-physikalische
-Medizin und
-Rehabilitation
-für Patienten in
-akuter und
-subakuter Phase
-Neurorehabilitation für
-Patienten in
-akuter und
-subakuter Phase
-LiaisonPsychiatrie
+Stationärer Notfalldienst
 
-6
+Ja
 
-822.0.21
+Ja
+Ja
 
-Liste der Spitäler des Kantons Freiburg – V
+1.1.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 324 Betten, plus 12 Betten für
+Intensivpflege und 8 Betten für Überwachungspflege, darunter 326 KVG-Betten.
+1.1.6 Hinweise
+Das Spital verfügt über einen spezifischen Dienst für die Versorgung pädiatrischer Fälle.
+Es ist das Referenzspital des Kantons für alle spezialisierten Leistungen, die in den übrigen
+Spitälern nicht angeboten werden.
+Es stellt auch die spitalmedizinische Grundversorgung für die Bevölkerung des Saanebezirks
+sicher.
+Die Leistungen der Orthopädie und der Rheumatologie beziehen die physikalische Medizin
+und Rehabilitation in akuter Phase ein.
+Die krisenpsychiatrischen Leistungen fallen unter die Verantwortung des Freiburger Netzes
+für die Pflege im Bereich psychische Gesundheit. Die entsprechenden Bettenkapazitäten (8
+Betten) sind jedoch integrierender Bestandteil der Bettenkapazitäten nach Ziffer 1.1.5.
+
 2
 
 Akutpflegespitäler mit Grundversorgung
 
-2.1 Freiburger Spitalnetz (FSN), Standort Riaz
-2.1.1 Trägerschaft:
+2.1 freiburger spital (HFR), Standort Riaz
+2.1.1 Rechtspersönlichkeit:
 
-selbständige öffentlich-rechtliche Anstalt
+Freiburger Spitalnetz (FSN)
 
-2.1.2 Stellung, Finanzierung:
+2.1.2 Rechtsform:
 
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
 
-2.1.3 Leistungsaufträge
-a) Spezialitäten
+2.1.3 Stellung, Finanzierung:
 
-b) Subspezialitäten
+öffentlich, subventioniert von der öffentlichen Hand
+
+2.1.4 Leistungsaufträge:
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
 
 Innere Medizin
+Ja
+Ja
+Ja
+Ja
 
-Leistungen auf den Gebieten allgemeine Innere Medizin, Kardiologie,
-Pneumologie, Gastroenterologie, Nephrologie, Rheumatologie, medizinische
-Onkologie.
+Kardiologie, Gefässsystem
 
-Chirurgie
+Ja
 
-Leistungen auf den Gebieten der orthopädischen und allgemeinen Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der Bauchchirurgie, die
-Weichteilchirurgie des Rumpfes und der Gliedmassen, die venöse Gefässchirurgie,
-die Unfallchirurgie und die Schockbehandlung.
-
-2.1.4 Bewilligte Betten im
-Jahresdurchschnitt
-
-2.1.5
-Hinweise
-
-92
-dazu
-Überwachungspflege:
-6
-
-Das Leistungsspektrum umfasst auch die ORL, die Ophtalmologie und die
-Urologie.
+Verdauungstrakt
 Gynäkologie
 
-Das Leistungsspektrum beschränkt sich auf die Behandlung häufiger Krankheiten
-und Unfälle.
+Ja
+Ja
 
+Orthopädie, Rheumatologie
+
+Ja
+
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
 Geburtshilfe
+Neonatologie
 
-Das Leistungsspektrum umfasst die Betreuung der schwangeren Frau mit
-normalem geburtshilflichem Risiko und deren Entbindung einschliesslich der
-Betreuung im Wochenbett.
+Ja
+Ja
+Ja
+Ja
+Ja
 
-Pädiatrie
+Chirurgie
+Nein
+Ja
+Ja
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Ja
+Ja
+(siehe Hinweise)
+Ja
+Nein
+Ja
+Ja
+Nein
 
-Pädiatrische Basisbetreuung
+4
 
+822.0.21
+
+Spitalliste des Kantons Freiburg – V
+
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
 Radiologie
-Anästhesiologie und
-Reanimation
+Anästhesiologie und Reanimation
+Krisenpsychiatrie
+Liaison-Psychiatrie
+Überwachungspflege
+Intensivpflege
+Stationärer Notfalldienst
+
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Nein
+
+Nein
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+
+2.1.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 88 Betten, plus 6 Betten für
+Überwachungspflege, darunter 89 KVG-Betten.
+2.1.6 Hinweise
+Der Leistungsauftrag für Herz- und Gefässchirurgie beschränkt sich ausschliesslich auf die
+Leistungen Venenligatur und Stripping sowie Revaskularisation der unteren Gliedmassen.
+Arthrodesen der Wirbelsäule und allgemeinere Eingriffe an Rücken und Hals sind aus dem
+Leistungsauftrag für orthopädische Chirurgie ausgeschlossen.
+Das Spital übernimmt pädiatrische Fälle in den verschiedenen Fachbereichen.
+
+2.2 Interkantonales Spital der Broye (HIB), Standort Payerne
+2.2.1 Rechtspersönlichkeit:
+
+Interkantonales Spital der Broye (HIB)
+
+2.2.2 Rechtsform:
+
+einfache Gesellschaft
+
+2.2.3 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der öffentlichen Hand
+
+2.2.4 Leistungsaufträge:
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+
+Innere Medizin
+Ja
+Nein
+Ja
+Ja
+
+Kardiologie, Gefässsystem
+
+Ja
+
+Verdauungstrakt
+Gynäkologie
+
+Ja
+Ja
+
+Chirurgie
+Nein
+Nein
+Nein
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Ja
+
+5
+
+822.0.21
+
+Spitalliste des Kantons Freiburg – V
+
+Orthopädie, Rheumatologie
+
+Ja
+
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
+Radiologie
+Anästhesiologie und Reanimation
+Krisenpsychiatrie
+Liaison-Psychiatrie
+Überwachungspflege
+Intensivpflege
+Stationärer Notfalldienst
+
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Ja
+
+Ja
+(siehe Hinweise)
+Ja
+Nein
+Ja
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Ja
+Ja
+
+2.2.5 Bettenkapazitäten
+Die Zahl der für den Freiburger Anteil bewilligten Betten im Jahresdurchschnitt beträgt 36
+Betten plus 3 Betten für Intensiv- und Überwachungspflege, darunter 37 KVG-Betten.
+2.2.6 Hinweise
+Der Leistungsauftrag für Herz- und Gefässchirurgie beschränkt sich ausschliesslich auf die
+Leistungen Venenligatur und Stripping sowie Revaskularisation der unteren Gliedmassen.
+Arthrodesen der Wirbelsäule und allgemeinere Eingriffe an Rücken und Hals sind aus dem
+Leistungsauftrag für orthopädische Chirurgie ausgeschlossen.
+Das Spital verfügt über einen spezifischen Dienst für die Versorgung pädiatrischer Fälle.
+Das freiburger spital, Standort Freiburg, ist das Referenzspital für die im interkantonalen
+Spital der Broye, Standort Payerne, hospitalisierten Patientinnen und Patienten der
+Broyeregion. Das universitäre Referenzspital ist das CHUV in Lausanne.
+
+6
+
+822.0.21
+
+Spitalliste des Kantons Freiburg – V
+
+2.3 freiburger spital (HFR), Standort Tafers
+2.3.1 Rechtspersönlichkeit:
+
+Freiburger Spitalnetz (FSN)
+
+2.3.2 Rechtsform:
+
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
+
+2.3.3 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der öffentlichen Hand
+
+2.3.4 Leistungsaufträge:
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+
+Innere Medizin
+Ja
+Nein
+Ja
+Ja
+
+Kardiologie, Gefässsystem
+
+Ja
+
+Verdauungstrakt
+Gynäkologie
+
+Ja
+Ja
+
+Orthopädie, Rheumatologie
+
+Ja
+
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
+Radiologie
+
+Ja
+Ja
+Ja
+Nein
+Nein
+Ja
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Nein
 
 Anästhesiologie und Reanimation
-Antalgie
 
+Krisenpsychiatrie
+Liaison-Psychiatrie
 Überwachungspflege
-Notfälle
+Intensivpflege
+Stationärer Notfalldienst
+
+Chirurgie
+Nein
+Nein
+Nein
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Nein
+Nein
+Nein
+Nein
+Nein
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
+Ja
+Nein
+Ja
 
 7
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
-2.2 Freiburger Spitalnetz (FSN), Standort Tafers
-2.2.1 Trägerschaft:
+2.3.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 61 Betten, plus 4 Betten für
+Überwachungspflege, darunter 61 KVG-Betten.
+2.3.6 Hinweise
+Der Leistungsauftrag für Herz- und Gefässchirurgie beschränkt sich ausschliesslich auf die
+Leistungen Venenligatur und Stripping sowie Revaskularisation der unteren Gliedmassen.
+Arthrodesen der Wirbelsäule und allgemeinere Eingriffe an Rücken und Hals sind aus dem
+Leistungsauftrag für orthopädische Chirurgie ausgeschlossen.
+Das Spital versorgt pädiatrische Fälle in den verschiedenen Fachbereichen.
 
-selbständige öffentlich-rechtliche Anstalt
+2.4 freiburger spital (HFR), Standort Meyriez
+2.4.1 Rechtspersönlichkeit:
 
-2.2.2 Stellung, Finanzierung:
+Freiburger Spitalnetz (FSN)
 
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
+2.4.2 Rechtsform:
 
-2.2.3 Leistungsaufträge
-a) Spezialitäten
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
 
-b) Subspezialitäten
+2.4.3 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der öffentlichen Hand
+
+2.4.4 Leistungsaufträge:
+
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+Kardiologie, Gefässsystem
+Verdauungstrakt
+Gynäkologie
+Orthopädie, Rheumatologie
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
+Radiologie
 
 Innere Medizin
-
-Leistungen auf den Gebieten allgemeine Innere Medizin,
-Kardiologie, Pneumologie, Gastroenterologie,
-Rheumatologie, medizinische Onkologie und Pädiatrie.
+(siehe Hinweise)
+Ja
+Nein
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Ja
+Ja
+Nein
+Ja
+Nein
+Nein
+Ja
+Nein
+Ja
 
 Chirurgie
-
-Leistungen auf den Gebieten orthopädische und allgemeine
-Chirurgie.
-
-2.2.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-67
-
-2.2.5 Hinweise
-
-Das Spital hat keine eigene
-Notfallstation. Es kann aber Notfälle
-übernehmen, soweit es über das
-erforderliche Personal und die nötige
-Ausrüstung verfügt.
-
-Die allgemeine Chirurgie umfasst den Grossteil der
-Bauchchirurgie, die Weichteilchirurgie des Rumpfes und der
-Gliedmassen, die venöse Gefässchirurgie, die Unfallchirurgie
-und die Schockbehandlung.
-Wenn nötig wird das Leistungsspektrum auf Gebiete wie
-Gynäkologie, ORL, Ophtalmologie, Urologie und Pädiatrie
-ausgeweitet.
-Radiologie
-Anästhesiologie und
-Reanimation
-
-Anästhesiologie und Reanimation
-Antalgie
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
 
 8
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
-
-2.3 Freiburger Spitalnetz (FSN), Standort Meyriez
-2.3.1 Trägerschaft:
-
-selbständige öffentlich-rechtliche Anstalt
-
-2.3.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-2.3.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Leistungen auf den Gebieten allgemeine Innere Medizin,
-Kardiologie, Pneumologie, Gastroenterologie,
-Rheumatologie, medizinische Onkologie und Pädiatrie.
-
-Chirurgie
-
-Leistungen auf den Gebieten der orthopädischen und
-allgemeinen Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der
-Bauchchirurgie, die Weichteilchirurgie des Rumpfes und der
-Gliedmassen, die venöse Gefässchirurgie, die Unfallchirurgie
-und die Schockbehandlung.
-Wenn nötig wird das Leistungsspektrum auf Gebiete wie
-ORL, Ophtalmologie, Urologie und Pädiatrie ausgeweitet.
-
-Gynäkologie
-
-Das Leistungsspektrum beschränkt sich auf die Behandlung
-häufiger Krankheiten und Unfälle.
-
-Radiologie
-Anästhesiologie und
-Reanimation
+Spitalliste des Kantons Freiburg – V
 
 Anästhesiologie und Reanimation
-Antalgie
+Krisenpsychiatrie
+Liaison-Psychiatrie
+Überwachungspflege
+Intensivpflege
 
-2.3.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-49
-bis zur Umsetzung
-der neuen Aufträge
-25
-ab der Umsetzung
-der neuen Aufträge
+Nein
+Nein
+Ja
+Nein
+Nein
 
-2.3.5 Hinweise
+Nein
+Nein
+Nein
+Nein
+Nein
 
-Das Spital hat keine eigene
-Notfallstation. Es kann aber Notfälle
-übernehmen, soweit es über das
-erforderliche Personal und die nötige
-Ausrüstung verfügt.
-Die Bettenzahl ist ab der Umsetzung
-der neuen Aufträge, spätestens aber
-per 1. Januar 2006 auf 25 festgesetzt.
-Bei Bedarf können 3 dieser Betten
-für die vorübergehende Aufnahme
-von Psychiatrie-Patientinnen und
--Patienten gemäss dem zukünftigen
-Konzept der ambulanten Psychiatrie
-eingesetzt werden.
-Im Rahmen seiner neuen Aufträge
-übernimmt das Spital leichte
-Akutpflegefälle und geplante
-Operationseingriffe. Nicht
-ausgeführt werden diese nachts, an
-Feiertagen und an Wochenenden.
+2.4.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 15 Betten, darunter 14 KVGBetten.
+2.4.6 Hinweise
+Das Spital versorgt pädiatrische Fälle in den verschiedenen Fachbereichen.
+In der inneren Medizin kann das Spital programmierte und unprogrammierte Fälle
+versorgen.
+
+2.5 Clinique Générale, Freiburg
+2.5.1 Rechtspersönlichkeit:
+
+Clinique Générale Garcia – Ste-Anne S.A.
+
+2.5.2 Rechtsform:
+
+Aktiengesellschaft
+
+2.5.3 Stellung, Finanzierung:
+
+privat, nicht subventioniert von der öffentlichen Hand
+
+2.5.4 Leistungsaufträge:
+Innere Medizin
+Neurologie
+
+Nein
+
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+
+Nein
+Ja
+Nein
+
+Kardiologie, Gefässsystem
+
+Nein
+
+Verdauungstrakt
+Gynäkologie
+Orthopädie, Rheumatologie
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+
+Chirurgie
+Ja
+(siehe Hinweise)
+Nein
+Ja
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
 
 9
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
-2.4 Interkantonales Spital der Broyeregion, in Payerne und Estavayer-le-Lac: Standort Payerne
-2.4.1 Trägerschaft:
+Spitalliste des Kantons Freiburg – V
 
-Einfache Gesellschaft abgeschlossen zwischen Gemeindeverband (FR) und Spitalverband der Spitalzone VII (VD)
-
-2.4.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-2.4.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Leistungen auf den Gebieten allgemeine Innere Medizin,
-Kardiologie, Pneumologie, Gastroenterologie,
-Rheumatologie, medizinische Onkologie und Pädiatrie.
-
-Chirurgie
-
-Leistungen auf den Gebieten der orthopädischen und
-allgemeinen Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der
-Bauchchirurgie, die Weichteilchirurgie des Rumpfes und
-der Gliedmassen, die venöse Gefässchirurgie, die
-Unfallchirurgie und die Schockbehandlung.
-Wenn nötig wird das Leistungsspektrum auf Gebiete wie
-ORL, Ophtalmologie, Urologie und Pädiatrie
-ausgeweitet.
-
-Gynäkologie
-
-Das Leistungsspektrum beschränkt sich auf die
-Behandlung häufiger Krankheiten und Unfälle.
-
-Geburtshilfe
-
-Das Leistungsspektrum umfasst die Betreuung der
-schwangeren Frau mit normalem geburtshilflichem
-Risiko und deren Entbindung einschliesslich der
-Betreuung im Wochenbett.
-
+Chemotherapie
+Strahlentherapie
 Radiologie
-
-2.4.4 Bewilligte Betten
-im Jahresdurchschnitt
-38
-dazu Intensiv- und
-Überwachungspflege:
-3
-
-2.4.5 Hinweise
-Gemäss der Vereinbarung vom 5.
-Februar 1998 zwischen den Kantonen
-Freiburg und Waadt über das
-Interkantonale Spital der Broyeregion
-in Estavayer-le-Lac und Payerne zählt
-der Standort Payerne insgesamt 100 ± 5
-Betten und 6 Betten für Intensiv- und
-Überwachungspflege. Die unter 2.4.4
-aufgeführte Bettenzahl betrifft nur die
-Freiburger Patientinnen und Patienten.
-Das Spital verfügt insgesamt über
-maximal 6 Betten für Intensiv- und
-Überwachungspflege (kumuliert), um
-der waadtländischen Definition eines
-Zonenspitals zu entsprechen. Die
-Intensivpflegestation ist nicht von der
-Schweizerischen Gesellschaft für
-Intensivmedizin (SGI) anerkannt. Das
-Spital behandelt Patientinnen und
-Patienten der Kategorien 2 und 3
-gemäss der SGI-Klassifikation (mittlere
-und mässige Pflegearbeitsbelastung).
-
-10
-
-Liste der Spitäler des Kantons Freiburg – V
-
-Anästhesiologie und
-Reanimation
-
 Anästhesiologie und Reanimation
-Antalgie
-
-Notfälle
+Krisenpsychiatrie
+Liaison-Psychiatrie
 Überwachungspflege
 Intensivpflege
 
+Ja
+Nein
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+
+Ja
+Nein
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+
+2.5.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 60 Betten, darunter 51 KVGBetten.
+2.5.6 Hinweise
+Kraniotomien sind aus dem Leistungsauftrag für neurologische Chirurgie ausgeschlossen.
+Der Leistungsauftrag für Herz- und Gefässchirurgie beschränkt sich ausschliesslich auf die
+Leistungen Venenligatur und Stripping sowie Revaskularisation der unteren Gliedmassen.
+Die Klinik versorgt pädiatrische Fälle in den verschiedenen Fachbereichen.
+Sie soll keinen Notfalldienst sicherstellen, kann aber unprogrammierte Fälle versorgen.
+
+2.6 Dalerspital, Freiburg
+2.6.1 Rechtspersönlichkeit:
+
+Dalerspital
+
+2.6.2 Rechtsform:
+
+anerkannte gemeinnützige privatrechtliche Stiftung
+
+2.6.3 Stellung, Finanzierung:
+
+privat, nicht subventioniert von der öffentlichen Hand
+
+2.6.4 Leistungsaufträge:
+Neurologie
+Ophtalmologie
+Oto-Rhino-Laryngologie, Stomatologie
+Pneumologie
+
+Innere Medizin
+Nein
+Ja
+Nein
+Nein
+
+Kardiologie, Gefässsystem
+
+Nein
+
+Verdauungstrakt
+Gynäkologie
+Orthopädie, Rheumatologie
+Dermatologie
+Endokrinologie
+Urologie, Nephrologie
+Geburtshilfe
+Neonatologie
+Hämatologie
+
+Ja
+Ja
+Nein
+Ja
+Nein
+Ja
+Ja
+Ja
+Nein
+
+Chirurgie
+Nein
+Ja
+Nein
+Nein
+Ja
+(siehe Hinweise)
+Ja
+Ja
+Nein
+Ja
+Ja
+Ja
+Ja
+Nein
+Nein
+
+10
+
 822.0.21
 
-Das Kantonsspital Bertigny in Freiburg
-ist das Referenzspital für die
-Broyeregion; in diesem Sinne erbringt es
-alle Leistungen, die nicht am Spital
-Payerne erhältlich sind und für die nicht
-die Dienste eines Universitätsspitals
-beansprucht werden müssen.
-Das Daler-Spital in Freiburg ist das
-Referenzspital für extrakorporale
-Lithotripsie nur für Freiburger
-Patientinnen und Patienten.
-Das universitäre Referenzspital ist das
-CHUV in Lausanne.
+Spitalliste des Kantons Freiburg – V
 
-2.5 St.-Anna-Klinik, Freiburg
-…
+Psychiatrie, Toxikologie, Vergiftungen
+Multiple oder schwere komplexe Traumatologie
+Verbrennungen
+Organtransplantationen
+Knochenmarktransplantationen
+Chemotherapie
+Strahlentherapie
+Radiologie
+Anästhesiologie und Reanimation
+Krisenpsychiatrie
+Liaison-Psychiatrie
+Überwachungspflege
+Intensivpflege
+
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Nein
+Ja
+Ja
+Nein
+Nein
+Nein
+Nein
+
+2.6.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 61 Betten, darunter 60 KVGBetten.
+2.6.6 Hinweise
+Der Leistungsauftrag für Herz- und Gefässchirurgie beschränkt sich ausschliesslich auf die
+Leistungen Venenligatur und Stripping sowie Revaskularisation der unteren Gliedmassen.
+Das Spital versorgt pädiatrische Fälle in den verschiedenen Fachbereichen.
+Es soll keinen Notfalldienst sicherstellen, kann aber unprogrammierte Fälle versorgen.
+
+3
+
+Behandlungs- und Rehabilitationszentren
+
+3.1 freiburger spital (HFR), Standort Châtel-Saint-Denis
+3.1.1 Rechtspersönlichkeit:
+
+Freiburger Spitalnetz (FSN)
+
+3.1.2 Rechtsform:
+
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
+
+3.1.3 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der öffentlichen Hand
+
+3.1.4 Leistungsaufträge:
+Rehabilitation
+Innere Medizin: Weiterbehandlung
+Innere Medizin: Geriatrie
+Neurorehabilitation
+Kardiovaskuläre Rehabilitation
+Respiratorische Rehabilitation
+Palliativpflege
+
+Ja
+Ja
+Ja
+Nein
+Nein
+Nein
+Ja
+(kantonaler Auftrag)
 
 11
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
-2.6 Clinique Générale Garcia – Sainte-Anne SA, in Freiburg
-2.6.1 Trägerschaft:
+3.1.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 45 Betten, darunter 42 KVGBetten.
+3.1.6 Hinweise
+–––
 
-Aktiengesellschaft
+3.2 freiburger spital (HFR), Standort Billens
+3.2.1 Rechtspersönlichkeit:
 
-2.6.2 Stellung, Finanzierung:
+Freiburger Spitalnetz (FSN)
 
-privat, nicht subventioniert
+3.2.2 Rechtsform:
 
-2.6.3 Leistungsaufträge
-a) Spezialitäten
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
 
-b) Subspezialitäten
+3.2.3 Stellung, Finanzierung:
 
-Innere Medizin
+öffentlich, subventioniert von der öffentlichen Hand
 
-Leistungen auf den Gebieten allgemeine Innere Medizin,
-Kardiologie, Angiologie, Pneumologie, Gastroenterologie,
-Rheumatologie, medizinische Onkologie und Pädiatrie.
+3.2.4 Leistungsaufträge:
+Rehabilitation
+Innere Medizin: Weiterbehandlung
+Innere Medizin: Geriatrie
+Neurorehabilitation
+Kardiovaskuläre Rehabilitation
+Respiratorische Rehabilitation
+Palliativpflege
 
-Chirurgie
+Ja
+Nein
+Nein
+Nein
+Ja
+(kantonaler Auftrag)
+Ja
+(kantonaler Auftrag)
+Nein
 
-Leistungen auf den Gebieten der orthopädischen und allgemeinen
-Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der
-Bauchchirurgie, die Weichteilchirurgie des Rumpfes und der
-Gliedmassen, die venöse Gefässchirurgie, die Unfallchirurgie und
-die Schockbehandlung, ORL und die Neurochirurgie.
-Wenn nötig wird das Leistungsspektrum auf Gebiete wie
-Ophtalmologie, Urologie und Pädiatrie erweitert.
+3.2.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 45 Betten, darunter 42 KVGBetten.
+3.2.6 Hinweise
+Die unter die kantonalen Aufträge fallenden Leistungen müssen in den beiden Amtssprachen
+des Kantons erteilt werden.
 
-Gynäkologie
-Geburtshilfe
+3.3 Interkantonales Spital der Broye (HIB), Standort Estavayer-leLac
+3.3.1 Rechtspersönlichkeit:
 
-Das Leistungsspektrum beschränkt sich auf die Behandlung
-häufiger Krankheiten und Unfälle.
-Das Leistungsspektrum umfasst die Betreuung der schwangeren
-Frau mit normalem geburtshilflichem Risiko und deren
-Entbindung einschliesslich der Betreuung im Wochenbett.
+Interkantonales Spital der Broye (HIB)
 
-Radiologie
-Anästhesiologie
-und Reanimation
+3.3.2 Rechtsform:
 
-Anästhesiologie und Reanimation
+einfache Gesellschaft
 
-2.6.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-85
+3.3.3 Stellung, Finanzierung:
 
-2.6.5 Hinweise
+öffentlich, subventioniert von der öffentlichen Hand
 
-Die Clinique Générale Garcia – SainteAnne SA führt ein Spital an 2
-Standorten.
+3.3.4 Leistungsaufträge:
+Rehabilitation
+Innere Medizin: Weiterbehandlung
+Innere Medizin: Geriatrie
+Neurorehabilitation
+Kardiovaskuläre Rehabilitation
 
-Antalgie
+Ja
+Ja
+Ja
+Nein
+Nein
 
 12
 
 822.0.21
 
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
-2.7 Daler-Spital, Freiburg
-2.7.1 Trägerschaft:
+Respiratorische Rehabilitation
+Palliativpflege
 
-Privatrechtliche, als gemeinnützig anerkannte Stiftung
+Nein
+Nein
 
-2.7.2 Stellung, Finanzierung:
+3.3.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 22 Betten, darunter 21 KVGBetten.
+3.3.6 Hinweise
+–––
 
-privat, nicht subventioniert mit der unter 2.7.5 vermerkten Ausnahme bis 31. Dezember 2005
+3.4 freiburger spital (HFR), Standort Meyriez
+3.4.1 Rechtspersönlichkeit:
 
-2.7.3 Leistungsaufträge
-a) Spezialitäten
+Freiburger Spitalnetz (FSN)
 
-b) Subspezialitäten
+3.4.2 Rechtsform:
 
-Innere Medizin
+Spital als integrierender Bestandteil des FSN, selbständige
+öffentlich-rechtliche Anstalt
 
-Leistungen auf den Gebieten allgemeine Innere Medizin, Kardiologie,
-Pneumologie, Gastroenterologie, Rheumatologie, medizinische Onkologie
-und Pädiatrie.
+3.4.3 Stellung, Finanzierung:
 
-Chirurgie
+öffentlich, subventioniert von der öffentlichen Hand
 
-Leistungen auf den Gebieten der orthopädischen und allgemeinen
-Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der Bauchchirurgie, die
-Weichteilchirurgie des Rumpfes und der Gliedmassen, die venöse
-Gefässchirurgie, die Unfallchirurgie, die Schockbehandlung, ORL, die
-Urologie, die plastische, rekonstruktive und ästhetische Chirurgie, die
-Handchirurgie und die Neurochirurgie.
-Wenn nötig wird das Leistungsspektrum auf Gebiete wie Pädiatrie
-ausgeweitet.
+3.4.4 Leistungsaufträge:
+Rehabilitation
+Innere Medizin: Weiterbehandlung
+Innere Medizin: Geriatrie
+Neurorehabilitation
+Kardiovaskuläre Rehabilitation
+Respiratorische Rehabilitation
+Palliativpflege
 
-Gynäkologie
+Ja
+Ja
+Ja
+Ja
+(kantonaler Auftrag)
+Nein
+Nein
+Ja
+(kantonaler Auftrag)
 
-Das Leistungsspektrum beschränkt sich auf die Behandlung häufiger
-Krankheiten und Unfälle.
-
-Geburtshilfe
-
-Das Leistungsspektrum umfasst die Betreuung der schwangeren Frau mit
-normalem geburtshilflichem Risiko und deren Entbindung einschliesslich
-der Betreuung im Wochenbett.
-
-Ophtalmologie
-
-2.7.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-52
-
-2.7.5 Hinweise
-
-Die stationäre
-Behandlung von
-Freiburger Patientinnen und
-Patienten mit
-extrakorporaler
-Lithotripsie wird
-vom Staat bis
-zum 31.
-Dezember 2005
-subventioniert.
-Das Daler-Spital
-betreibt das kantonale Lumbalgiezentrum in
-Zusammenarbeit
-mit dem
-Kantonsspital
-Bertigny,
-Freiburg.
-
-Extrakorporale Lithotripsie
+3.4.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 43 Betten, darunter 41 KVGBetten.
+3.4.6 Hinweise
+Die unter die kantonalen Aufträge fallenden Leistungen müssen in den beiden Amtssprachen
+des Kantons erteilt werden.
 
 13
 
-Liste der Spitäler des Kantons Freiburg – V
-
 822.0.21
 
-Lumbalgiebehandlung
-Radiologie
-Anästhesiologie und
-Reanimation
-
-Anästhesiologie und Reanimation
-Antalgie
-
-14
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
-
-3
-
-Behandlungs- und Rehabilitationszentren (BRZ)
-
-3.1 Freiburger Spitalnetz (FSN), Standort Billens
-3.1.1 Trägerschaft:
-
-selbständige öffentlich-rechtliche Anstalt
-
-3.1.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-3.1.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Innere Medizin für Patientinnen
-und Patienten in stabiler
-Krankheitsphase
-Geriatrische Medizin
-
-3.1.4 Bewilligte Betten im
-Jahresdurchschnitt
-35
-
-3.1.5 Hinweise
-Der Leistungsauftrag und die Zahl
-der bewilligten Betten werden ab der
-Einführung der neuen Abteilung für
-Alkoholkranke angepasst.
-
-Physikalische Medizin und einfache
-Rehabilitation
-
-15
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
-
-3.2 Freiburger Spitalnetz (FSN), Standort Châtel-Saint-Denis
-3.2.1 Trägerschaft:
-
-selbständige öffentlich-rechtliche Anstalt
-
-3.2.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-3.2.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Innere Medizin für Patientinnen
-und Patienten in stabiler
-Krankheitsphase
-
-3.2.4 Bewilligte Betten im
-Jahresdurchschnitt
-
-3.2.5 Hinweise
-
-45
-
-geriatrische Medizin
-Physikalische Medizin und einfache
-Rehabilitation
-Palliative Pflege und Schmerzbehandlung
-Respiratorische Rehabilitation
-
-16
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
-
-3.3 Interkantonales Spital der Broyeregion in Payerne und Estavayer-le-Lac: Standort Estavayer-le-Lac
-3.3.1 Trägerschaft:
-
-Einfache Gesellschaft abgeschlossen zwischen Gemeindeverband (FR) und Spitalverband der Spitalzone VII (VD)
-
-3.3.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-3.3.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Innere Medizin für Patientinnen
-und Patienten in stabiler
-Krankheitsphase
-
-Physikalische Medizin und einfache
-Rehabilitation
-
-3.3.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-22
-
-3.3.5 Hinweise
-
-Gemäss der Vereinbarung vom 5. Februar 1998
-zwischen den Kantonen Freiburg und Waadt
-über das Interkantonale Spital der Broyeregion
-in Estavayer-le- Lac und Payerne zählt der
-Standort Estavayer-le-Lac insgesamt 43 ± 3
-Betten. Die unter 3.3.4 aufgeführte Bettenzahl
-betrifft nur die Freiburger Patientinnen und
-Patienten.
-
-17
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
-
-3.4 Freiburger Spitalnetz (FSN), Standort Meyriez
-3.4.1 Trägerschaft:
-
-selbständige öffentlich-rechtliche Anstalt
-
-3.4.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-3.4.3 Leistungsaufträge
-a) Spezialitäten
-
-b) Subspezialitäten
-
-Innere Medizin
-
-Innere Medizin für Patientinnen
-und Patienten in stabiler
-Krankheitsphase
-
-Physikalische Medizin und einfache
-Rehabilitation
-
-3.4.4 Bewilligte
-Betten im
-Jahresdurchschnitt
-15
-ab der Umsetzung
-der neuen Aufträge
-
-3.4.5 Hinweise
-
-Die Gesamtzahl der Betten für das
-Behandlungs- und Rehabilitationszentrum und
-das Zentrum für Alterspsychiatrie ist auf 25
-festgesetzt. Die Verteilung dieser Betten wird
-nach der Einführung der neuen Aufträge
-angepasst.
-
-Geriatrie
-
-18
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
+Spitalliste des Kantons Freiburg – V
 
 4
 
-Spitäler für psychiatrische Pflege
+Psychiatrische Spitäler
 
-4.1 Kantonales Psychiatrisches Spital, in Marsens
-4.1.1 Rechtsform:
+4.1 Freiburger Netz für die Pflege im Bereich psychische Gesundheit
+(FPN), Standort Marsens
+4.1.1 Rechtspersönlichkeit:
 
-Selbständige öffentlich-rechtliche Anstalt
+Freiburger Netz für die Pflege im Bereich psychische
+Gesundheit (FPN)
 
-4.1.2 Stellung, Finanzierung:
+4.1.2 Rechtsform:
 
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
+Spital als integrierender Bestandteil des FPN, selbständige
+öffentlich-rechtliche Anstalt
 
-4.1.3 Leistungsaufträge
-a) Spezialitäten
+4.1.3 Stellung, Finanzierung:
 
-b) Subspezialitäten
+öffentlich, subventioniert von der öffentlichen Hand
 
-4.1.4 Bewilligte Betten im
-Jahresdurchschnitt
-
-4.1.5 Hinweise
-
-Psychiatrie
-Kinder- und Jugend-Psychiatrie
-
-190
-
-Alterspsychiatrie
-Suchtmittelabhängigkeit
-Alkoholkrankheit
-
-19
-
-822.0.21
-
-Liste der Spitäler des Kantons Freiburg – V
-
-4.2 Freiburger Spitalnetz (FSN), Standort Meyriez
-4.2.1 Trägerschaft:
-
-selbständige öffentlich-rechtliche Anstalt
-
-4.2.2 Stellung, Finanzierung:
-
-öffentlich, subventioniert von der Freiburger öffentlichen Hand
-
-4.2.3 Leistungsaufträge
-a) Spezialitäten
+4.1.4 Leistungsaufträge:
+Kinder- und Jugendpsychiatrie
+Erwachsenenpsychiatrie
 Alterspsychiatrie
 
-b) Subspezialitäten
+Ja
+Ja
+Ja
 
-4.2.4 Bewilligte Betten im
-Jahresdurchschnitt
-10
-ab der Umsetzung der
-neuen Aufträge
+4.1.5 Bettenkapazitäten
+Die Zahl der bewilligten Betten im Jahresdurchschnitt beträgt 185 Betten, davon 185 KVGBetten.
+4.1.6 Hinweise
+Die krisenpsychiatrischen Leistungen des freiburger spitals, Standort Freiburg, fallen unter
+die Verantwortung des Freiburger Netzes für die Pflege im Bereich psychische Gesundheit.
+Die entsprechenden Bettenkapazitäten (8 Betten) sind jedoch integrierender Bestandteil der
+unter Ziffer 1.1.5 aufgeführten Bettenkapazitäten des freiburger spitals – Standort Freiburg.
 
-4.2.5 Hinweise
-Die Gesamtbettenzahl für das Behandlungs- und
-Rehabilitationszentrum und das Zentrum für
-Alterspsychiatrie ist auf 25 festgesetzt. Die
-Verteilung dieser Betten wird nach der
-Einführung der neuen Aufträge angepasst.
-
-20
+14
