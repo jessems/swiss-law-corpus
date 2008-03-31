@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.21"
 title: "Statuten der Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/177.21-059.html"
+version: "2008-04-01"
+source: "https://zh.odat.ch/cc/177.21-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22727"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -540,42 +540,49 @@ Die Einnahmen der Versicherungskasse bestehen aus
 - c. den Beiträgen und freiwilligen Einmaleinlagen der Gemeinden und angeschlossenen Unternehmen,
 - d. den Erträgen der angelegten Kapitalien.
 
-*Beiträge der Versicherten*
+###### § 63[^14] Beiträge – a. Im Allgemeinen
 
-| § 63. <sup>1</sup>Die Alter | Versicherten leisten folgende Beiträge:<sup>[^4]</sup> Beiträge in % des versicherten Lohnes |  |  |
-|---|---|---|---|
-| Sparanteil | Risikoanteil | Total |  |
-| ab 24 bis unter 28 | 4,4 | 1,2 | 5,6 |
-| ab 28 bis unter 33 | 5,2 | 1,2 | 6,4 |
-| ab 33 bis unter 38 | 6,0 | 1,2 | 7,2 |
-| ab 38 bis unter 43 | 7,2 | 1,2 | 8,4 |
-| ab 43 bis unter 53 | 8,0 | 1,2 | 9,2 |
-| ab 53 bis unter 63 | 8,4 | 1,2 | 9,6 |
-| ab 63 bis 65 | 9,0 | – | 9,0 |
+<sup>1</sup> Die Beiträge der Versicherten und des Staates setzen sich aus je einem Sparanteil und einem Risikoanteil zusammen.
 
-<sup>2</sup> Die Risikoversicherten leisten einen Beitrag von 0,8% des versicherten Jahreslohnes.[^4]
+<sup>2</sup> Die Beiträge der Versicherten werden in zwölf monatlichen Teilbeträgen vom Lohn abgezogen.
 
-<sup>3</sup> Die Beitragspflicht erlischt mit dem Ende desjenigen Monats, in welchem der Rücktritt erfolgt oder der Tod eintritt, spätestens jedoch mit dem Ende des Monats, in welchem das 65. Altersjahr vollendet wird.
+<sup>3</sup> Die Beitragspflicht der Versicherten und des Staates erlischt mit dem Ende desjenigen Monats, in welchem der Rücktritt des Versicherten erfolgt oder sein Tod eintritt, spätestens jedoch mit dem Ende des Monats, in welchem er das 65. Altersjahr vollendet.
 
-<sup>4</sup> Die Beiträge werden in zwölf monatlichen Teilbeträgen vom Lohn abgezogen.[^4]
+###### § 64[^14] b. Sparanteil
 
-*Beiträge des Staates*
+Die Versicherten und der Staat leisten folgende Sparbeiträge:
 
-| § 64. <sup>1</sup>Der Alter | Staat leistet folgende Beiträge: Beiträge in % Sparanteil | 11 des versicherten Risikoanteil | Lohnes Total |
-|---|---|---|---|
-| ab 24 bis unter 28 | 6,6 | 1,8 | 8,4 |
-| ab 28 bis unter 33 | 7,8 | 1,8 | 9,6 |
-| ab 33 bis unter 38 | 9,0 | 1,8 | 10,8 |
-| ab 38 bis unter 43 | 10,8 | 1,8 | 12,6 |
-| ab 43 bis unter 53 | 12,0 | 1,8 | 13,8 |
-| ab 53 bis unter 63 | 12,6 | 1,8 | 14,4 |
-| ab 63 bis 65 | 9,0 | – | 9,0 |
+| Alter der Versicherten | Sparbeiträge in Versicherte | % des versicherten Lohnes Staat |
+|---|---|---|
+| ab 24 bis unter 28 | 4,4 | 6,6 |
+| ab 28 bis unter 33 | 5,2 | 7,8 |
+| ab 33 bis unter 38 | 6,0 | 9,0 |
+| ab 38 bis unter 43 | 7,2 | 10,8 |
+| ab 43 bis unter 53 | 8,0 | 12,0 |
+| ab 53 bis unter 63 | 8,4 | 12,6 |
+| ab 63 bis 65 | 9,0 | 9,0 |
 
-<sup>2</sup> Der Staat leistet für die Risikoversicherten einen Beitrag von
+###### § 64 c. Risikoanteil
 
-1,2% des versicherten Jahreslohnes.[^4]
+- a. [^15]
 
-<sup>3</sup> Die Beitragspflicht des Staates beginnt und endet mit der Beitragspflicht der versicherten Person.
+<sup>1</sup> Die Versicherten und der Staat leisten folgende Risikobeiträge:
+
+| Ausgaben in % der | Risikobeiträge in % des versicherten Lohnes |  |
+|---|---|---|
+| planmässigen Einnahmen | Versicherte | Staat |
+| a. 90 und mehr | 1,20 | 1,80 |
+| b. 85–89,9 | 1,14 | 1,71 |
+| c. 80–84,9 | 1,08 | 1,62 |
+| d. 70–79,9 | 0,98 | 1,47 |
+| e. 60–69,9 | 0,92 | 1,38 |
+| f. unter 60 | 0,84 | 1,26 |
+
+<sup>2</sup> Die Risikoversicherten gemäss § 48 leisten einen Beitrag von 0,8% des versicherten Jahreslohnes. Der Staat leistet für sie einen Beitrag von 1,2% des versicherten Jahreslohnes.
+
+<sup>3</sup> Die Risikobeiträge gemäss Abs. 1 werden jährlich auf Grund des Ergebnisses der tatsächlichen Schadenentwicklung bei den Invaliden- und Hinterbliebenenleistungen der aktiven Versicherten festgelegt.
+
+<sup>4</sup> Für die Ermittlung des Ergebnisses werden die planmässigen Einnahmen den Ausgaben der Risikoversicherung gegenüber gestellt. Die planmässigen Einnahmen setzen sich aus den Risikobeiträgen, berechnet nach den Höchstbeiträgen gemäss Abs. 1 lit. a, und dem Sparguthaben der verstorbenen aktiven Versicherten der vergangenen drei Jahre zusammen. Die Ausgaben bestehen aus dem Deckungskapital der neu entstandenen Invaliden- und Hinterbliebenenleistungen, dem Deckungskapital der Sparbeitragsbefreiung, den Kapitalleistungen und dem Saldo der Veränderungen von Rückstellungen für die Risiken im gleichen Zeitraum.
 
 ###### § 65 Verwendung der Kapitalerträge
 
@@ -655,7 +662,7 @@ Für Volksschullehrer und Pfarrer erbringen Staat und Gemeinde die Arbeitgeberle
 
 ###### § 72[^4] Anlage der Kapitalien
 
-Die Anlage der Kapitalien der Versicherungskasse richtet sich nach den Vorschriften des BVG[^2] und der BVV 2[^14].
+Die Anlage der Kapitalien der Versicherungskasse richtet sich nach den Vorschriften des BVG[^2] und der BVV 2[^16].
 
 ###### § 73 Verwaltungskommission
 
@@ -689,9 +696,9 @@ Im Geschäftsbericht des Regierungsrates und in der Staatsrechnung wird über di
 
 <sup>1</sup> Die Versicherungskasse ist gemäss Art. 57 BVG[^2] dem Sicherheitsfonds angeschlossen. Sie entrichtet dem Sicherheitsfonds die vom Bundesrat festgelegten Beiträge gemäss Art. 59 BVG[^2].
 
-<sup>2</sup> Für Versicherte, welche der Eintrittsgeneration gemäss BVG[^2] angehören und einen kleineren als vom Bundesrat festgelegten koordinierten Lohn[^4] beziehen, erbringt die Versicherungskasse mindestens die Leistungen gemäss Art. 21 und 22 BVV 2[^14].
+<sup>2</sup> Für Versicherte, welche der Eintrittsgeneration gemäss BVG[^2] angehören und einen kleineren als vom Bundesrat festgelegten koordinierten Lohn[^4] beziehen, erbringt die Versicherungskasse mindestens die Leistungen gemäss Art. 21 und 22 BVV 2[^16].
 
-<sup>3</sup> Die Versicherungskasse erbringt den vereinfachten Nachweis für die Sondermassnahmen gemäss Art. 46 BVV 2[^14].
+<sup>3</sup> Die Versicherungskasse erbringt den vereinfachten Nachweis für die Sondermassnahmen gemäss Art. 46 BVV 2[^16].
 
 ###### § 79 Zuständigkeiten
 
@@ -717,7 +724,8 @@ Im Geschäftsbericht des Regierungsrates und in der Staatsrechnung wird über di
 - d. Einspracheentscheide,
 - e. die Führung von Prozessen vor kantonalen und eidgenössischen Gerichten,
 - f. [^4] die Festsetzung der Zinssätze für die Verzinsung der Sparguthaben, der Zusatzguthaben und der Verzugszinse sowie der Verzinsung der Vorbezüge,
-- g. die Bewilligung des Rentenauskaufs.
+- g. die Bewilligung des Rentenauskaufs,
+- h. [^15] die jährliche Festsetzung der Risikobeiträge nach Massgabe von § 64 a.
 
 <sup>3</sup> Die Versicherungskasse ist zuständig für
 
@@ -750,7 +758,7 @@ Gegen Entscheide der Kassenorgane kann jede betroffene Person, die ein eigenes s
 
 <sup>4</sup> Bei Versicherten, die spätestens auf 31. Dezember 2004 altershalber zurücktreten, wird die Altersrente gemäss den Statuten vom 27. Januar 1988 ausgerichtet, falls diese höher ist als die nach den neuen Statuten berechnete. Generelle Lohnerhöhungen sowie Anstiege um insgesamt höchstens drei Erfahrungs- oder Leistungsstufen bis 31. Dezember 2004 werden in die Besitzstandrechnung gemäss Statuten vom 27. Januar 1988 eingebaut. Darüber hinausgehende Lohnerhöhungen werden aus der Besitzstandrechnung ausgeklammert. Änderungen des Beschäftigungsgrades auf 1. Januar 2000 oder später sowie freiwillige Einlagen zur Erhöhung des Sparguthabens auf 1. Januar 2000 oder später führen zur Aufhebung dieses Besitzstandes.[^4]
 
-###### § 82a[^15] Übergangsbestimmung bei Herabsetzung der Umwandlungssätze
+###### § 82a[^17] Übergangsbestimmung bei Herabsetzung der Umwandlungssätze
 
 <sup>1</sup> Auf 1. Januar 2002 wird jeder versicherten Person das am 31. Dezember 2001 vorhandene Sparguthaben nach folgender Tabelle erhöht:
 
@@ -774,7 +782,7 @@ Die Altersnachzahlungen, resultierend aus Eintritten vor dem 1. Januar 1989, ric
 
 ###### § 84 Inkrafttreten
 
-Diese Statuten unterliegen der Genehmigung[^16] durch den Kantonsrat. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^17]. Auf den gleichen Zeitpunkt werden die Statuten vom 27. Januar 1988 aufgehoben.
+Diese Statuten unterliegen der Genehmigung[^18] durch den Kantonsrat. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19]. Auf den gleichen Zeitpunkt werden die Statuten vom 27. Januar 1988 aufgehoben.
 
 # Anhang[^4]
 
@@ -818,7 +826,9 @@ Als Alter gilt die Differenz zwischen Kalenderjahr und Geburtsjahr.
 [^11]: Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 353). In Kraft seit 1. Januar 2005.
 [^12]: SR 831.42.
 [^13]: Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 353). In Kraft am 1. Juni 2007.
-[^14]: SR 831.441.1.
-[^15]: Eingefügt durch RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. September 2001.
-[^16]: Vom Kantonsrat genehmigt am 3. Februar 1997.
-[^17]: In Kraft seit 1. Januar 2000 (OS 54, 129 und OS 55, 194).
+[^14]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 63, 149; ABl 2007, 2018). In Kraft seit 1. April 2008.
+[^15]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 63, 149; ABl 2007, 2018). In Kraft seit 1. April 2008.
+[^16]: SR 831.441.1.
+[^17]: Eingefügt durch RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. September 2001.
+[^18]: Vom Kantonsrat genehmigt am 3. Februar 1997.
+[^19]: In Kraft seit 1. Januar 2000 (OS 54, 129 und OS 55, 194).
