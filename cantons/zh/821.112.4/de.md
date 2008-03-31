@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.4"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärungen des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich (Wiederinkraftsetzung, Verlängerung, Änderung und Allgemeinverbindlicherklärung)"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/121737/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/121740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21994"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Sitz in der Schweiz, aber ausserhalb des unter Ziffer II umschriebenen
 räumlichen Geltungsbereichs, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie die Voraussetzungen der Ziffern III–V erfüllen
 und im Geltungsbereich des GAV nach Ziffer II Arbeiten ausführen.
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -96,15 +96,15 @@ und der anschliessenden Publikation im Amtsblatt10 auf den Ersten
 des darauf folgenden Monats in Kraft11 und gilt, unter Vorbehalt der
 Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über
 die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen6 bis
-zum 31. März 200713.
+zum 31. März 200713, 14.
 
 1
 
 OS 60, 263.
-821.112.
-3 821.112.1.
-4 821.112.2.
-5 821.112.3.
+LS 821.112.
+3 LS 821.112.1.
+4 LS 821.112.2.
+5 LS 821.112.3.
 6 SR 221.215.311.
 7 SR 823.20.
 8 SR 823.201.
@@ -116,8 +116,9 @@ vom 1. April 2003 zum Gesamtarbeitsvertrag vom 31. März 1999 können bei der
 Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 8090 Zürich, bezogen werden.
 13 Verlängert bis 31. März 2008 (OS 62, 107).
+14 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 3
