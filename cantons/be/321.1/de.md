@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119862/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/119878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -1036,9 +1036,10 @@ a Grundsatz
 1 Die Zustellung schriftlicher Mitteilungen geschieht in der Regel durch die Post gemäss den
 
 Bestimmungen der Bundesgesetzgebung.
-2 Erscheint es zweckmässig, kann die Zustellung durch Angehörige der Kantonspolizei [Fassung vom 11.
+2 Erscheint es zweckmässig, kann die Zustellung durch die Polizeiorgane des Kantons und der
 
-3. 2007] erfolgen. Sie geschieht ohne besondere richterliche Anordnung zwischen 7 und 20 Uhr.
+Gemeinden [Fassung vom 11. 3. 2007] erfolgen. Sie geschieht ohne besondere richterliche Anordnung
+zwischen 7 und 20 Uhr.
 3 Ist die Adressatin oder der Adressat nicht anwesend, ist die Mitteilung verschlossen, adressiert und
 
 gegen Quittung Angehörigen oder Familiengenossen zu übergeben. Wird keine solche Person
@@ -1066,10 +1067,10 @@ c Zustelldomizil
 
 verhalten werden, schriftlich ein Zustelldomizil in der Untersuchungsregion, in der das Verfahren geführt
 wird, zu bezeichnen.
-2 Handelt es sich beim Domizil um eine Anwältin oder einen Anwalt beziehungsweise die Polizeiorgane
+2 Handelt es sich beim Domizil um eine Anwältin oder einen Anwalt beziehungsweise Dienststelle der
 
-des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] , ist eine Bestellung auch ausserhalb der
-Untersuchungsregion möglich. Das Einverständnis zur Domizilbestellung ist schriftlich zu bestätigen.
+Kantonspolizei [Fassung vom 11. 3. 2007] , ist eine Bestellung auch ausserhalb der Untersuchungsregion
+möglich. Das Einverständnis zur Domizilbestellung ist schriftlich zu bestätigen.
 
 3 Die das Zustelldomizil bezeichnende Person trägt die Verantwortung dafür, dass die Domizilträgerin
 
@@ -1821,9 +1822,10 @@ anhalten, ihre Identität feststellen und abklären, ob nach ihr, nach Fahrzeuge
 die sich in ihrem Gewahrsam befinden, gefahndet wird.
 2 Die Kantonspolizei [Fassung vom 11. 3. 2007] hat jede Person anzuhalten, die in ihrer Gegenwart eine
 
-strafbare Handlung verübt oder unmittelbar danach angetroffen wird. Bei Fluchtgefahr kann die Polizei
-ferner Personen anhalten, welche aufgrund eigener Wahrnehmung, erlassener Steckbriefe oder
-glaubwürdiger Mitteilung Dritter einer strafbaren Handlung verdächtig sind.
+strafbare Handlung verübt oder unmittelbar danach angetroffen wird. Bei Fluchtgefahr kann die
+Kantonspolizei [Fassung vom 11. 3. 2007] ferner Personen anhalten, welche aufgrund eigener
+Wahrnehmung, erlassener Steckbriefe oder glaubwürdiger Mitteilung Dritter einer strafbaren Handlung
+verdächtig sind.
 3 Die angehaltene Person muss auf Verlangen ihre Personalien angeben, Ausweispapiere vorlegen,
 
 Sachen in ihrem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und andere Behältnisse öffnen.
@@ -1864,7 +1866,6 @@ verweigert, zu Protokoll zu befragen.
 3 Anschliessend ist die festgenommene Person unverzüglich zu entlassen, sofern kein Fall gemäss Artikel
 
 174 vorliegt.
-
 4 Steckbrieflich Ausgeschriebene sind der ausschreibenden Stelle zuzuführen.
 
 Art. 174
@@ -1921,8 +1922,8 @@ Massnahmen erreichen lässt. Als solche kommen namentlich in Frage
 
 Untersuchungsbehörde befugt, die Verhaftung zu verfügen. Das Verfahren vor dem Haftgericht gemäss
 Artikel 184 und 185 entfällt.
-Art. 178
 
+Art. 178
 b Sicherheitsleistung
 1 Bei Fluchtgefahr kann der angeschuldigten Person eine Sicherheitsleistung dafür abgenommen werden,
 
@@ -1983,9 +1984,9 @@ unverzüglich abzunehmen. .
 
 Rechtsbeistandes gilt Artikel 174 Absatz 3 entsprechend. Die angeschuldigte Person ist zudem
 anzufragen, ob zusätzliche Stellen wie Arbeitgeberin oder Arbeitgeber sowie, falls es sich um
+
 ausländische Staatsangehörige handelt, das zuständige Konsulat zu orientieren sind. Liegt
 Kollusionsgefahr vor, kann die Benachrichtigung der Familienangehörigen und zusätzlicher Stellen
-
 während längstens 24 Stunden seit der Festnahme oder Verhaftung unterbleiben.
 Art. 183
 Weiteres Vorgehen
@@ -2048,9 +2049,9 @@ Untersuchungsbehörde zulässig.
 2 Besuche finden in Gegenwart der Gefängnisaufsicht oder einer andern von der Untersuchungsbehörde
 
 bezeichneten Person statt, sofern nicht ausdrücklich Ausnahmen gestattet werden. Besuche von
+
 Geistlichen sind in der Regel ohne Überwachung zu bewilligen, wenn der Untersuchungszweck es
 gestattet und ausserdem die angeschuldigte Person oder deren Familienangehörige es verlangen.
-
 3 Die Untersuchungsbehörde überwacht den schriftlichen Verkehr.
 4 Vorbehalten bleibt Artikel 246.
 
@@ -2110,6 +2111,7 @@ gemäss Artikel 182 durch. Nach Anhören der Parteien trifft es den Entscheid ge
 entscheidet nach Anhören der Parteien gemäss Artikel 190. Die Verfahrensleitung kann dem Haftgericht
 die Haftentlassung oder die Freilassung mit Ersatzmassnahmen beantragen.
 Art. 193
+
 b Nach der Beurteilung
 1 Wird eine verhaftete Person freigesprochen, ist sie vom urteilenden Gericht sofort freizulassen, sofern
 
@@ -2169,8 +2171,8 @@ diese Rechtsfolge sind angeschuldigte oder verurteilte Personen bei Erteilung de
 aufmerksam zu machen.
 II. Vorverfahren
 1. Einleitung des Verfahrens
-1.1 Strafanzeige
 
+1.1 Strafanzeige
 Art. 199
 Anzeigerecht
 1 Wer von einer von Amtes wegen zu verfolgenden Straftat Kenntnis erhält oder sich durch eine solche
@@ -2225,8 +2227,8 @@ Zweck des Ermittlungsverfahrens
 Das polizeiliche Ermittlungsverfahren bezweckt das Aufdecken von strafbaren Handlungen, das
 Feststellen des Sachverhalts, das Auffinden, Sicherstellen und Auswerten von Spuren und Beweismitteln
 sowie die Fahndung nach Tatverdächtigen und gegebenenfalls die Festnahme solcher Personen.
-Art. 205
 
+Art. 205
 Zuständigkeiten
 1 Die Durchführung des Ermittlungsverfahrens obliegt im Rahmen ihrer gesetzlichen Befugnisse der
 
@@ -2286,6 +2288,7 @@ nötig ist.
 2 Leistet eine Person einer Vorladung ohne zwingenden Grund keine Folge, können Angehörige der
 
 Kantonspolizei [Fassung vom 11. 3. 2007] ab Kaderstufe 3 die Vorführung anordnen. [Fassung vom 25. 6.
+
 2003]
 
 Art. 210
@@ -2339,10 +2342,10 @@ Verdeckte Ermittlung
 a Grundsatz
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann den Einsatz von eigenen Beamtinnen oder Beamten
 
-und sonstigen vertrauenswürdigen Personen, deren Zusammenarbeit mit der Polizei Dritten nicht bekannt
-ist, als verdeckte Ermittlung veranlassen (V-Leute), wenn Schwere oder Eigenart des begangenen oder
-vor der Ausführung stehenden Verbrechens oder Vergehens den Eingriff rechtfertigen und weniger
-einschneidende Massnahmen für die Strafverfolgung nicht ausreichen.
+und sonstigen vertrauenswürdigen Personen, deren Zusammenarbeit mit der Kantonspolizei [Fassung vom
+11. 3. 2007] Dritten nicht bekannt ist, als verdeckte Ermittlung veranlassen (V-Leute), wenn Schwere oder
+Eigenart des begangenen oder vor der Ausführung stehenden Verbrechens oder Vergehens den Eingriff
+rechtfertigen und weniger einschneidende Massnahmen für die Strafverfolgung nicht ausreichen.
 2 Über den Einsatz von V-Leuten entscheidet gestützt auf einen schriftlich begründeten Antrag die
 
 Polizeikommandantin oder der Polizeikommandant. Der Einsatz ist zeitlich zu befristen und darf die Dauer
@@ -2350,8 +2353,8 @@ von zwölf Monaten nicht übersteigen.
 3 Der Entscheid ist der Untersuchungsbehörde innert 24 Stunden zur Genehmigung zu unterbreiten. Wird
 
 die Genehmigung nicht erteilt, fällt der Einsatz dahin; allfällig bereits erzielte Ergebnisse dürfen nicht
-verwertet werden.
 
+verwertet werden.
 Art. 215
 b Verhalten
 1 Den V-Leuten ist es untersagt, den Tatentschluss hervorzurufen oder die Entscheidungsfreiheit der
@@ -2415,7 +2418,6 @@ sind der Untersuchungsbehörde zuzustellen.
 2 Das gleiche gilt für Strafanzeigen, die bei einer andern Strafverfolgungsbehörde eingegangen oder von
 
 dieser verfasst worden sind.
-
 1.3 Ordnungsbussen
 Art. 221
 Grundsatz
@@ -2471,8 +2473,8 @@ ist die Strafantrag stellende Person von der Pflicht zur Leistung der Sicherheit
 4 Sie kann den die Sicherheitsleistung anordnenden Entscheid in vollem Umfang oder der Höhe nach mit
 
 Rekurs an die Anklagekammer weiterziehen.
-Art. 227 [Fassung vom 20. 11. 2002]
 
+Art. 227 [Fassung vom 20. 11. 2002]
 Erledigung ohne Eröffnung
 a Nichteintreten auf Anzeigen
 Kommt die Untersuchungsbehörde, allenfalls nach Abklärungen gemäss Artikel 199 Absatz 3, zum
@@ -2520,8 +2522,8 @@ Die Staatsanwaltschaft kann die Untersuchungsbehörde anweisen,
 3. in den Fällen von Artikel 230 Ziffer 3 eine Voruntersuchung einzuleiten.
 Art. 233
 Vorgehen nach Eröffnung der Strafverfolgung
-Nach Eröffnung der gerichtlichen Strafverfolgung geht die Untersuchungsbehörde wie folgt vor:
 
+Nach Eröffnung der gerichtlichen Strafverfolgung geht die Untersuchungsbehörde wie folgt vor:
 1. In den Fällen, die in die Zuständigkeit des Kreisgerichts oder des Wirtschaftsstrafgerichts
 gehören, und ausnahmsweise auch in einzelrichterlichen Fällen leitet sie eine Voruntersuchung
 ein.
@@ -2576,8 +2578,8 @@ Strafverfolgung Aufträge zur Abklärung einzelner Sachverhalte erteilen.
 2 Die Untersuchungsbehörde kann, insbesondere in Verfahren mit einer grossen Zahl von Einzeldelikten,
 
 die Kantonspolizei [Fassung vom 11. 3. 2007] mit der Befragung von angeschuldigten Personen und andern
-Beteiligten beauftragen.
 
+Beteiligten beauftragen.
 3 Für derartige Befragungen gilt Artikel 208 sinngemäss, und es ist eine zweite Person für die
 
 Protokollführung beizuziehen. Für die Parteien und ihre Rechtsbeistände gelten die Teilnahmerechte
@@ -2635,7 +2637,6 @@ Untersuchungshandlungen beantragen.
 2 Die Rechtsbeistände sind befugt, die Untersuchungsakten einzusehen. Das gleiche Recht steht
 
 grundsätzlich auch den Parteien zu, die nicht durch eine Anwältin oder einen Anwalt verbeiständet sind.
-
 Diesfalls entscheidet die Untersuchungsbehörde, ob die Einsichtnahme unter Aufsicht zu erfolgen hat.
 3 Die Einsichtnahme darf nur verweigert werden, wenn Verdunkelungsgefahr besteht.
 
@@ -2799,8 +2800,8 @@ Art. 262 [Fassung vom 14. 12. 2004]
 Voraussetzungen
 1 Die Untersuchungsbehörde leitet das Strafmandatsverfahren ein, sofern sie die Verurteilung zu einer
 
-Busse, einer Geldstrafe bis zu 30 Tagessätzen, einer Freiheitsstrafe bis zu einem Monat oder die
-Strafbefreiung für geboten erachtet.
+Busse, einer Geldstrafe bis zu 90 Tagessätzen [Fassung vom 5. 9. 2007] , einer Freiheitsstrafe bis zu drei
+Monaten [Fassung vom 5. 9. 2007] oder die Strafbefreiung für geboten erachtet.
 2 Im Strafmandat kann zudem auf Einziehung gemäss den Artikeln 69 bis 72 StGB und Retention gemäss
 
 Artikel 117 EG ZGB erkannt werden.
@@ -2839,9 +2840,9 @@ getroffenen Anordnung unerlässlich oder durch das Bundesrecht vorgeschrieben is
 
 Art. 265a [Eingefügt am 14. 12. 2004]
 Gemeinnützige Arbeit
-1 Die Untersuchungsbehörde kann im Strafmandat mit Zustimmung der angeschuldigten Person statt auf
+1 Die Untersuchungsbehörde kann im Strafmandatsverfahren mit Zustimmung der angeschuldigten
 
-Busse oder Geldstrafe auf gemeinnützige Arbeit bis zu 120 Stunden erkennen.
+Person statt auf Busse oder Geldstrafe auf gemeinnützige Arbeit erkennen. [Fassung vom 5. 9. 2007]
 2 Liegt die Zustimmung noch nicht vor und erwägt die Untersuchungsbehörde für den Fall des Eingangs
 
 einer solchen Zustimmung die Anordnung gemeinnütziger Arbeit, so belehrt sie die angeschuldigte Person
@@ -4571,3 +4572,5 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 11.3.2007 G
 
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+5.9.2007 G
+BAG 08–22, in Kraft am 1. 4. 2008
