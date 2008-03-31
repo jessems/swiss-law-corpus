@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/813"
 title: "Hygieneverordnung des EDI vom 23. November 2005 (HyV)"
 short: "HyV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Hygieneverordnung des EDI
 817.024.1
 
 (HyV)
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 48 Absatz 1 Buchstaben a–d der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
@@ -60,9 +60,7 @@ Ausnahmen
 den Artikeln 7–20 zulassen für:
 a.
 
-Produzentinnen und Produzenten, die ausschliesslich selbst produzierte
-Primärprodukte direkt oder über lokale Einzelhandelsbetriebe in kleinen
-Mengen an Konsumentinnen und Konsumenten abgeben;
+Produzentinnen und Produzenten, die ausschliesslich selbst produzierte Primärprodukte direkt oder über lokale Einzelhandelsbetriebe in kleinen Mengen an Konsumentinnen und Konsumenten abgeben;
 
 AS 2005 6521
 1
@@ -133,8 +131,8 @@ genussfertige Lebensmittel, die:
 1. naturbelassen genussfertig sind,
 2. durch Reinigen, Waschen, Schälen, Lufttrocknen, Zerkleinern, Ansäuern, Gären, Reifen oder weitere biologische, chemische oder physikalische Behandlungen genussfertig gemacht worden sind, ohne dass sie
 eine abschliessende Hitzebehandlung erfahren haben,
-3. durch eine Hitzebehandlung (Art. 27) oder eine Behandlung wie
-Kochen, Braten, Backen, Frittieren, In-kochend-heisser-FlüssigkeitLösen genussfertig gemacht worden sind;
+3. durch eine Hitzebehandlung (Art. 27) oder eine Behandlung wie Kochen, Braten, Backen, Frittieren, In-kochend-heisser-Flüssigkeit-Lösen
+genussfertig gemacht worden sind;
 
 b.
 
@@ -146,8 +144,8 @@ Buchstabe a Ziffer 2 oder 3 genussfertig werden;
 c.
 
 Gebrauchsgegenstände.
-
-SR 901.1
+[AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1, 2006
+2197 Anhang Ziff. 122 2359 Art. 1. AS 2007 681 Anhang Ziff. I 2]
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5129).
 
@@ -252,10 +250,8 @@ Schutz vor Kontamination beinhaltet.
 
 d.
 
-Soweit erforderlich müssen geeignete, temperaturkontrollierte Bearbeitungsund Lagerräume von ausreichender Kapazität vorhanden sein, damit die
-Lebensmittel auf einer geeigneten Temperatur gehalten werden können und
-eine Überwachung beziehungsweise erforderlichenfalls die Registrierung
-der Temperatur möglich ist.
+Soweit erforderlich müssen geeignete, temperaturkontrollierte Bearbeitungsund Lagerräume von ausreichender Kapazität vorhanden sein, damit die Lebensmittel auf einer geeigneten Temperatur gehalten werden können und eine Überwachung beziehungsweise erforderlichenfalls die Registrierung der
+Temperatur möglich ist.
 
 e.
 
@@ -290,8 +286,7 @@ Besondere Vorschriften für Räume
 1 Räume,
 
 in denen Lebensmittel zubereitet, verarbeitet oder behandelt werden,
-müssen so konzipiert und angelegt sein, dass eine gute Lebensmittelhygiene gewährleistet ist und Kontaminationen während der Arbeitsgänge und zwischen den
-Arbeitsgängen vermieden werden.
+müssen so konzipiert und angelegt sein, dass eine gute Lebensmittelhygiene gewährleistet ist und Kontaminationen während der Arbeitsgänge und zwischen den Arbeitsgängen vermieden werden.
 
 2 Sie müssen insbesondere folgende Anforderungen erfüllen:
 
@@ -299,16 +294,15 @@ a.
 
 Die Bodenbeläge sind in einwandfreiem Zustand zu halten und müssen
 leicht zu reinigen und erforderlichenfalls zu desinfizieren sein. Sie müssen
-wasserundurchlässig, wasserabstossend und abriebfest sein und aus nichttoxischem Material bestehen. Gegebenenfalls müssen sie ein geeignetes
-Abflusssystem aufweisen. Die verantwortliche Person kann gegenüber der
-zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete Materialien geeignet sind.
+wasserundurchlässig, wasserabstossend und abriebfest sein und aus nichttoxischem Material bestehen. Gegebenenfalls müssen sie ein geeignetes Abflusssystem aufweisen. Die verantwortliche Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete
+Materialien geeignet sind.
 
 b.
 
 Die Wandflächen sind in einwandfreiem Zustand zu halten und müssen
 leicht zu reinigen und erforderlichenfalls zu desinfizieren sein. Sie müssen
-wasserundurchlässig, wasserabstossend und abriebfest sein und aus nichttoxischem Material bestehen sowie bis zu einer den jeweiligen Arbeitsvorgängen angemessenen Höhe glatte Flächen aufweisen. Die verantwortliche
-Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete Materialien geeignet sind.
+wasserundurchlässig, wasserabstossend und abriebfest sein und aus nichttoxischem Material bestehen sowie bis zu einer den jeweiligen Arbeitsvorgängen angemessenen Höhe glatte Flächen aufweisen. Die verantwortliche Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde
+nachweisen, dass andere verwendete Materialien geeignet sind.
 
 c.
 
@@ -326,8 +320,7 @@ e.
 
 Türen müssen leicht zu reinigen und erforderlichenfalls zu desinfizieren
 sein. Sie müssen entsprechend glatte und wasserabstossende Oberflächen
-haben. Die verantwortliche Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete Materialien
-geeignet sind.
+haben. Die verantwortliche Person kann gegenüber der zuständigen kantonalen Vollzugsbehörde nachweisen, dass andere verwendete Materialien geeignet sind.
 
 f.
 
@@ -415,8 +408,7 @@ Hygiene
 
 a.
 
-Es müssen geeignete Vorrichtungen (einschliesslich Vorrichtungen zum
-hygienischen Waschen und Trocknen der Hände sowie hygienisch einwandfreie sanitäre Anlagen und Umkleideräume) zur Verfügung stehen, damit die
+Es müssen geeignete Vorrichtungen (einschliesslich Vorrichtungen zum hygienischen Waschen und Trocknen der Hände sowie hygienisch einwandfreie sanitäre Anlagen und Umkleideräume) zur Verfügung stehen, damit die
 persönliche Hygiene gewährleistet ist.
 
 b.
@@ -431,9 +423,7 @@ Desinfizieren von Arbeitsgeräten und Ausrüstungen vorhanden sein.
 
 d.
 
-Müssen Lebensmittel gesäubert werden, so muss dafür Sorge getragen
-werden, dass die jeweiligen Arbeitsgänge unter hygienisch einwandfreien
-Bedingungen ablaufen können.
+Müssen Lebensmittel gesäubert werden, so muss dafür Sorge getragen werden, dass die jeweiligen Arbeitsgänge unter hygienisch einwandfreien Bedingungen ablaufen können.
 
 e.
 
@@ -471,11 +461,10 @@ Beförderung von Lebensmitteln dienen.
 3 Werden in Transportbehältern neben Lebensmitteln zusätzlich auch andere Waren
 oder werden darin verschiedene Lebensmittel gleichzeitig befördert, so sind diese
 Erzeugnisse erforderlichenfalls streng voneinander zu trennen.
-4 Lebensmittel,
+4 Lebensmittel, die in flüssigem, granulat- oder pulverförmigem Zustand als Mas-
 
-die in flüssigem, granulat- oder pulverförmigem Zustand als
-Massengut befördert werden, müssen in Transportbehältern befördert werden, die
-ausschliesslich der Beförderung von Lebensmitteln vorbehalten sind. Diese Transportbehälter sind in einer Amtssprache deutlich sichtbar und dauerhaft als ausschliessliches Beförderungsmittel für Lebensmittel anzuschreiben.
+sengut befördert werden, müssen in Transportbehältern befördert werden, die ausschliesslich der Beförderung von Lebensmitteln vorbehalten sind. Diese Transportbehälter sind in einer Amtssprache deutlich sichtbar und dauerhaft als
+ausschliessliches Beförderungsmittel für Lebensmittel anzuschreiben.
 
 7
 
@@ -503,9 +492,7 @@ Ausrüstungen
 die mit Lebensmitteln in Berührung kommen (Ausrüstungen), gelten folgende Vorschriften:
 a.
 
-Sie müssen zur Vermeidung einer Kontamination regelmässig gründlich
-gereinigt und erforderlichenfalls desinfiziert werden. Ausgenommen sind
-Einwegbehälter oder -verpackungen.
+Sie müssen zur Vermeidung einer Kontamination regelmässig gründlich gereinigt und erforderlichenfalls desinfiziert werden. Ausgenommen sind Einwegbehälter oder -verpackungen.
 
 b.
 
@@ -662,12 +649,10 @@ Art. 20
 
 Umhüllen und Verpacken von Lebensmitteln
 
-1 Umhüllungs-
+1 Umhüllungs- und Verpackungsmaterial darf keine Kontaminationsquelle für Le-
 
-und Verpackungsmaterial darf keine Kontaminationsquelle für
-Lebensmittel darstellen. Insbesondere wenn Metall oder Glas verwendet wird, ist
+bensmittel darstellen. Insbesondere wenn Metall oder Glas verwendet wird, ist
 sicherzustellen, dass das betreffende Behältnis sauber und nicht beschädigt ist.
-
 2 Umhüllungs- und Verpackungsmaterial muss so gelagert werden, dass es nicht
 
 kontaminiert werden kann.
@@ -703,7 +688,7 @@ Kranke oder verletzte Personen
 1 Personen, die akut an einer durch Lebensmittel übertragbaren Krankheit leiden, ist
 
 der Zugang zu Bereichen, in denen mit Lebensmitteln umgegangen wird, verboten.
-2 Für Personen, die nach der Genesung noch Erreger aussscheiden oder die eine
+2 Für Personen, die nach der Genesung noch Erreger ausscheiden oder die eine
 
 infizierte Wunde, eine Hautverletzung oder Ähnliches aufweisen, ist der Zugang zu
 Bereichen, in denen mit Lebensmitteln umgegangen wird, verboten, sofern nicht
@@ -788,11 +773,10 @@ nicht übersteigen.
 
 Zwischenprodukte, die zur industriellen oder gewerblichen Verarbeitung bestimmt
 sind.
-5 Tiefgefrorene
+5 Tiefgefrorene Produkte sind so aufzutauen, dass das Risiko der Entwicklung pa-
 
-Produkte sind so aufzutauen, dass das Risiko der Entwicklung
-pathogener Mikroorganismen oder die Bildung von Toxinen in den Lebensmitteln
-auf ein Mindestmass beschränkt wird. Sie müssen bei einer Temperatur auftauen, die
+thogener Mikroorganismen oder die Bildung von Toxinen in den Lebensmitteln auf
+ein Mindestmass beschränkt wird. Sie müssen bei einer Temperatur auftauen, die
 kein Gesundheitsrisiko birgt. Sofern Tauflüssigkeit ein Gesundheitsrisiko darstellt,
 muss diese abfliessen können. Aufgetaute Lebensmittel müssen so bearbeitet werden, dass das Risiko der Entwicklung pathogener Mikroorganismen oder der Bildung von Toxinen auf ein Mindestmass beschränkt wird.
 
@@ -829,8 +813,7 @@ sensorischen Eigenschaften der Lebensmittel möglichst wenig verändert werden.
 
 a.
 
-pasteurisiert, wenn sie auf mindestens 63 °C erhitzt und bei dieser oder
-höheren Temperaturen so lange gehalten werden, bis alle vegetativen pathogenen Keime abgetötet sind;
+pasteurisiert, wenn sie auf mindestens 63 °C erhitzt und bei dieser oder höheren Temperaturen so lange gehalten werden, bis alle vegetativen pathogenen Keime abgetötet sind;
 
 b.
 
@@ -909,8 +892,7 @@ die Arbeitsvorgänge ununterbrochen vorangehen;
 
 b.
 
-eine zeitliche Trennung zwischen den verschiedenen Produktionspartien
-gewährleistet ist; oder
+eine zeitliche Trennung zwischen den verschiedenen Produktionspartien gewährleistet ist; oder
 
 c.
 
@@ -1131,10 +1113,7 @@ Nach dem Auftauen darf es nicht wieder eingefroren werden.
 
 2. Abschnitt: Bearbeitete Mägen, Blasen und Därme
 Art. 34
-Bearbeitete Mägen, Blasen und Därme müssen auf die in Artikel 31 Absatz 1
-genannten Temperaturen abgekühlt und auf diesen gehalten werden. Wurden sie
-gesalzen, erhitzt oder getrocknet, so können sie bei Raumtemperatur aufbewahrt
-werden.
+Bearbeitete Mägen, Blasen und Därme müssen auf die in Artikel 31 Absatz 1 genannten Temperaturen abgekühlt und auf diesen gehalten werden. Wurden sie gesalzen, erhitzt oder getrocknet, so können sie bei Raumtemperatur aufbewahrt werden.
 
 3. Abschnitt: Gelatine und Kollagen
 Art. 35
@@ -1173,14 +1152,13 @@ und für 4 Sekunden bei 138–140 °C sterilisiert wird;
 b.
 
 andere Rohstoffe einer Säuren- oder Laugenbehandlung unterzogen und anschliessend ein- oder mehrmals abgespült werden; der pH-Wert ist entsprechend anzupassen; die Gelatine muss durch ein- oder mehrmaliges Erhitzen
-
+extrahiert und anschliessend durch Filtrieren gereinigt und sterilisiert werden.
 17
 
 817.024.1
 
 Lebensmittel und Gebrauchsgegenstände
 
-extrahiert und anschliessend durch Filtrieren gereinigt und sterilisiert werden.
 4 Andere Verfahren dürfen angewendet werden, wenn sie als gleichwertig beurteilt
 
 werden.
@@ -1215,7 +1193,7 @@ Häute und Felle, die mit Lauge oder Säure behandelt wurden.
 gewährleistet, dass die Rohstoffe einer Behandlung unterzogen werden, die das
 Waschen, eine pH-Anpassung unter Verwendung von Säure oder Lauge mit einem
 oder mehreren nachfolgenden Spülvorgängen sowie anschliessend ein Filtrieren und
-Extrudieren umfasst.
+Extrudieren umfasst. Bei der Herstellung niedermolekularen Kollagens aus Rohstoffen, die aus Nichtwiederkäuern gewonnen wurden, kann das Extrudieren entfallen.19
 4 Andere Verfahren dürfen angewendet werden, wenn sie als gleichwertig beurteilt
 
 werden.
@@ -1237,6 +1215,8 @@ Sammel- und Verarbeitungsbetriebe
 transportieren, müssen über Einrichtungen verfügen, die es ermöglichen, die Rohstoffe bei einer Temperatur von nicht mehr als 7 °C zu lagern.
 2 Verarbeitungsbetriebe müssen über Folgendes verfügen:
 
+19
+
 18
 
 a.
@@ -1246,6 +1226,8 @@ Kühleinrichtungen;
 b.
 
 einen Versandraum, es sei denn, der Betrieb versende ausgeschmolzene tierische Fette nur in Tankwagen;
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1167).
 
 817.024.1
 
@@ -1330,8 +1312,7 @@ die Räumlichkeiten nicht für andere Zwecke genutzt werden;
 
 b.
 
-Fahrzeuge mit Verbrennungsmotoren, deren Abgase die Qualität der
-Erzeugnisse beeinträchtigen könnten, keinen Zugang zu den Räumlichkeiten
+Fahrzeuge mit Verbrennungsmotoren, deren Abgase die Qualität der Erzeugnisse beeinträchtigen könnten, keinen Zugang zu den Räumlichkeiten
 haben;
 
 c.
@@ -1343,12 +1324,11 @@ Art. 41
 
 Frische Fischereierzeugnisse
 
-1 Gekühlte
+1 Gekühlte unverpackte Fischereierzeugnisse, die nicht unmittelbar nach ihrer An-
 
-unverpackte Fischereierzeugnisse, die nicht unmittelbar nach ihrer
-Ankunft im Bestimmungsbetrieb verteilt, versendet, zubereitet oder verarbeitet
-werden, müssen in geeigneten Anlagen in Eis gelagert werden. Neues Eis ist so oft
-wie nötig nachzufüllen.
+kunft im Bestimmungsbetrieb verteilt, versendet, zubereitet oder verarbeitet werden,
+müssen in geeigneten Anlagen in Eis gelagert werden. Neues Eis ist so oft wie nötig
+nachzufüllen.
 2 Verpackte frische Fischereierzeugnisse müssen auf Schmelzeistemperatur (nicht
 
 mehr als 2 °C) abgekühlt werden.
@@ -1362,11 +1342,10 @@ und Stücke nicht verunreinigt werden. Die Filets und Stücke dürfen nur währe
 für ihre Herstellung erforderlichen Zeit auf den Arbeitstischen verbleiben. Fertige
 Filets und Stücke müssen umhüllt und erforderlichenfalls verpackt und unverzüglich
 nach ihrer Herstellung gekühlt werden.
-5 Behältnisse
+5 Behältnisse für den Transport, den Versand oder die Lagerung von frischen Fi-
 
-für den Transport, den Versand oder die Lagerung von frischen
-Fischereierzeugnissen müssen wasserfest und so beschaffen sein, dass die Erzeugnisse nicht mit dem Schmelzwasser in Berührung bleiben.
-
+schereierzeugnissen müssen wasserfest und so beschaffen sein, dass die Erzeugnisse
+nicht mit dem Schmelzwasser in Berührung bleiben.
 6 Sind Fischereierzeugnisse zum Tiefgefrieren bestimmt, so müssen sie so rasch als
 
 möglich tiefgefroren und so gehalten werden. Die Lagerräume müssen mit Temperaturschreibern ausgestattet sein, deren Temperaturfühler im wärmsten Bereich des
@@ -1436,8 +1415,8 @@ Schmelzeistemperatur (nicht mehr als 2 °C) abgekühlt werden.
 b.
 
 Die Schalen müssen unter hygienisch einwandfreien Bedingungen und unter
-Vermeidung jeglicher Verunreinigung der Erzeugnisse entfernt werden.
-Geschieht dies von Hand, so muss das Personal auf sorgfältiges Händewaschen achten.
+Vermeidung jeglicher Verunreinigung der Erzeugnisse entfernt werden. Geschieht dies von Hand, so muss das Personal auf sorgfältiges Händewaschen
+achten.
 
 c.
 
@@ -1492,7 +1471,7 @@ kette aufrechterhalten bleiben. Beim Eintreffen am Bestimmungsort darf die Milch
 2 Von dieser Temperatur darf abgewichen werden, wenn die Milch innerhalb von
 
 zwei Stunden nach Ende des Melkvorgangs gesammelt oder verarbeitet wird.
-Art. 4719
+Art. 4720
 
 Abgabe von Rohmilch
 
@@ -1506,7 +1485,7 @@ Milchverarbeitungsbetriebe
 peratur von nicht mehr als 6 °C gekühlt und bis zur Verarbeitung auf dieser Temperatur gehalten werden.
 2 Die Milch darf auf einer höheren Temperatur gehalten werden, wenn:
 
-19
+20
 
 22
 
@@ -1543,10 +1522,10 @@ für Rahm: eine Keimzahl von weniger als 300 000 pro ml bei 30 °C.
 
 4 Die Werte nach Absatz 3 sind gemäss Referenzmethoden des Schweizerischen
 
-Lebensmittelbuches20 zu überprüfen.
+Lebensmittelbuches21 zu überprüfen.
 Art. 49
 
-Hitzebehandlung
+Behandlung22
 
 1 Milch gilt nur dann als genussfertig, wenn sie einer ausreichenden Behandlung
 
@@ -1560,15 +1539,14 @@ b.
 
 Ultrahocherhitzung nach Artikel 27 Absatz 2 Buchstabe b;
 
-c.21 Sterilisation nach Artikel 27 Absatz 2 Buchstabe c, sofern die Produkte nach
+c.23 Sterilisation nach Artikel 27 Absatz 2 Buchstabe c, sofern die Produkte nach
 einer Inkubation in verschlossenen Packungen bei 30 °C für 15 Tage oder
 bei 55 °C für 7 Tage oder nach Anwendung einer anderen Methode, die
 zeigt, dass eine geeignete Hitzebehandlung durchgeführt wurde, mikrobiologisch stabil sind;
 d.
 
 andere Behandlungen, die zu einer mindestens gleichwertigen Haltbarkeit
-und Hygienisierung wie die unter Buchstabe a genannten Behandlungen
-führen.
+und Hygienisierung wie die unter Buchstabe a genannten Behandlungen führen.
 
 2 Milch darf vor der Ultrahocherhitzung oder Sterilisation einer einmaligen Pasteuri-
 
@@ -1581,33 +1559,37 @@ berücksichtigt werden.
 
 mit geeigneten Verfahren sichergestellt sein, dass die Lebensmittelsicherheit jederzeit gewährleistet ist.
 
-20
 21
+22
+23
 
 In des AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
 3003 Bern.
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1167).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5129).
 
 23
 
 817.024.1
-Art. 50
 
 Lebensmittel und Gebrauchsgegenstände
 
+5 Rahm gilt nur dann als genussfertig, wenn er einer Hitzebehandlung gemäss Arti-
+
+kel 27 Absatz 2 unterzogen worden ist.24
+Art. 50
+
 Nachbehandlung hitzebehandelter Milch
 
-1 Genussfertige
+1 Genussfertige Milch muss unmittelbar nach der letzten Hitzebehandlung in ge-
 
-Milch muss unmittelbar nach der letzten Hitzebehandlung in
-geschlossene Behältnisse abgefüllt werden, die eine Kontamination verhindern. Das
+schlossene Behältnisse abgefüllt werden, die eine Kontamination verhindern. Das
 Verschlusssystem muss so konzipiert sein, dass deutlich zu erkennen und leicht
 nachzuprüfen ist, ob das betreffende Behältnis geöffnet wurde.
-
 2 Pasteurisierte Milch muss unmittelbar nach der Hitzebehandlung abgekühlt wer-
 
-den.22
+den.25
 3 Ultrahocherhitzte Milch und sterilisierte Milch dürfen keiner weiteren Nacherhit-
 
 zung unterzogen werden.
@@ -1622,32 +1604,39 @@ in Kollektivverpflegungsbetrieben, nur vorverpackt abgegeben werden.
 
 abgegeben werden, wenn durch das Abgabesystem (Behälter, Zapfstelle usw.) die
 kontaminationsfreie Entnahme der Milch sichergestellt ist. Die Abgabestelle ist verpflichtet, die Konsumentinnen und Konsumenten über die Haltbarkeit und die Aufbewahrungsbedingungen der Milch zu informieren.
-Art. 5223
+Art. 5226
+
+Kolostrum und Erzeugnisse auf Kolostrumbasis
+
+1 Für den Umgang mit Kolostrum und Erzeugnissen auf Kolostrumbasis sowie für
+
+die Verarbeitung und die Hitzebehandlung von Kolostrum und von Erzeugnissen auf
+Kolostrumbasis gelten die Artikel 46, 48 Absätze 1 und 2, 49 Absätze 1 und 3 sowie
+50 Absatz 1 sinngemäss.
+2 Wird Kolostrum nicht täglich abgeholt, so kann es nach dem Melken eingefroren
+
+werden. In diesem Falle muss es nach Annahme im Verarbeitungsbetrieb bis zur
+Verarbeitung gefroren bleiben.
 Art. 53
 
-Milch und Milchprodukte anderer Säugetierarten24
+Milch und Milchprodukte anderer Säugetierarten27
 
 1 Mit Ausnahme von Artikel 48 Absatz 3 gelten die Artikel 46–52 für Milch anderer
 
-Säugetierarten und für Milchprodukte aus solcher Milch sinngemäss.25
-2 Bei
+Säugetierarten und für Milchprodukte aus solcher Milch sinngemäss.28
 
-Milch, die aus produktionstechnischen Gründen keiner Wärmebehandlung
-unterzogen werden darf (z.B. Stutenmilch), muss die verantwortliche Person die
-Lebensmittelsicherheit durch eine dem Produkt angepasste Qualitätssicherung
-gewährleisten.
-
-22
-23
 24
 25
+26
+27
+28
 
 24
 
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1167).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5129).
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5129).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1167).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5129).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1656,6 +1645,13 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 817.024.1
 
 Hygiene
+
+2 Bei
+
+Milch, die aus produktionstechnischen Gründen keiner Wärmebehandlung
+unterzogen werden darf (z.B. Stutenmilch), muss die verantwortliche Person die
+Lebensmittelsicherheit durch eine dem Produkt angepasste Qualitätssicherung
+gewährleisten.
 
 9. Abschnitt: Eier und Eiprodukte
 Art. 54
@@ -1711,10 +1707,6 @@ mieden werden, insbesondere durch eine Trennung der Arbeitsgänge.
 
 werden. Das Zentrifugieren der leeren Schalen zur Gewinnung von Eiweissresten,
 die zum menschlichen Konsum bestimmt sind, ist verboten.
-4 Nach dem Aufschlagen sind alle Teile des Flüssigeis unverzüglich einer Behand-
-
-lung zu unterziehen, die mikrobiologische Gefahren ausschaltet oder auf ein
-annehmbares Mass reduziert. Unzulänglich behandelte Partien können im selben
 
 25
 
@@ -1722,8 +1714,11 @@ annehmbares Mass reduziert. Unzulänglich behandelte Partien können im selben
 
 Lebensmittel und Gebrauchsgegenstände
 
+4 Nach dem Aufschlagen sind alle Teile des Flüssigeis unverzüglich einer Behand-
+
+lung zu unterziehen, die mikrobiologische Gefahren ausschaltet oder auf ein annehmbares Mass reduziert. Unzulänglich behandelte Partien können im selben
 Betrieb unverzüglich erneut behandelt werden, sofern diese erneute Behandlung sie
-genusstauglich macht.26
+genusstauglich macht.29
 5 Eiweiss
 
 zur Herstellung von getrocknetem oder kristallisiertem Albumin, das
@@ -1744,14 +1739,14 @@ bleiben, sind auf eine Temperatur von nicht mehr als 4 °C abzukühlen.
 9 Gefrierprodukte müssen unmittelbar nach der Behandlung tiefgefroren werden.
 
 10. Abschnitt: Zusammengesetzte Lebensmittel
-Art. 5827
+Art. 5830
 Werden Ausgangsprodukte tierischer Herkunft zur Herstellung eines Lebensmittels
 verwendet, das auch Zutaten pflanzlicher Herkunft enthält (z.B. Ravioli), so müssen
 die Ausgangsprodukte tierischer Herkunft nach den besonderen Bestimmungen
-dieses Kapitels sowie der Verordnung des EDI vom 23. November 200528 über
+dieses Kapitels sowie der Verordnung des EDI vom 23. November 200531 über
 Lebensmittel tierischer Herkunft gewonnen und verarbeitet werden.
 
-Kapitel 5a:29
+Kapitel 5a:32
 Besondere Bestimmungen für die mikrobiologische Untersuchung und
 Probenahme
 Art. 58a
@@ -1761,17 +1756,13 @@ Verpflichtungen der verantwortlichen Person
 1 Die verantwortliche Person muss im Rahmen ihrer Selbstkontrolle alle notwen-
 
 digen Massnahmen treffen, um sicherzustellen, dass:
-a.
-
-26
-27
-28
 29
+30
+31
+32
 
 26
 
-die Prozesshygienekriterien für die Rohstoffe und Lebensmittel, die ihrer
-Kontrolle unterstehen, eingehalten werden;
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5129).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1784,11 +1775,14 @@ Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 
 
 Hygiene
 
+a.
+
+die Prozesshygienekriterien für die Rohstoffe und Lebensmittel, die ihrer
+Kontrolle unterstehen, eingehalten werden;
+
 b.
 
-die während der gesamten Haltbarkeitsdauer der Produkte geltenden
-Lebensmittelsicherheitskriterien unter vernünftigerweise vorhersehbaren
-Bedingungen für Vertrieb, Lagerung und Verwendung eingehalten werden.
+die während der gesamten Haltbarkeitsdauer der Produkte geltenden Lebensmittelsicherheitskriterien unter vernünftigerweise vorhersehbaren Bedingungen für Vertrieb, Lagerung und Verwendung eingehalten werden.
 
 2 Bei der Validierung oder Überprüfung des ordnungsgemässen Funktionierens ihrer
 
@@ -1803,11 +1797,10 @@ Mikrobiologische Untersuchung und Probenahme
 weisen, dass sie über funktionierende HACCP-gestützte Verfahren verfügt, so kann
 die Anzahl der nach den Anhängen 1 und 3 zu ziehenden Probeeinheiten verringert
 werden.
-2 Werden
+2 Werden die Untersuchungen speziell zur Bewertung der Akzeptabilität einer Le-
 
-die Untersuchungen speziell zur Bewertung der Akzeptabilität einer
-Lebensmittelpartie oder eines bestimmten Prozesses durchgeführt, so sind mindestens die in den Anhängen 1 und 3 aufgeführten Probenahmepläne einzuhalten.
-
+bensmittelpartie oder eines bestimmten Prozesses durchgeführt, so sind mindestens
+die in den Anhängen 1 und 3 aufgeführten Probenahmepläne einzuhalten.
 3 Die verantwortliche Person kann andere Probenahme- und Untersuchungsverfah-
 
 ren anwenden, wenn sie gegenüber der zuständigen Vollzugsbehörde nachweisen
@@ -1829,9 +1822,8 @@ angemessene Häufigkeit der Probenahme.
 betriebe angepasst werden, sofern die Sicherheit der Lebensmittel jederzeit gewährleistet ist.
 3 Die verantwortliche Person eines Lebensmittelbetriebs, der Hackfleisch, Fleisch-
 
-zubereitungen oder Separatorenfleisch herstellt, entnimmt mindestens einmal
-wöchentlich Proben zur mikrobiologischen Untersuchung. Der Tag der Probenahme
-ist wöchentlich zu ändern, um sicherzustellen, dass jeder Wochentag abgedeckt ist.
+zubereitungen oder Separatorenfleisch herstellt, entnimmt mindestens einmal wöchentlich Proben zur mikrobiologischen Untersuchung. Der Tag der Probenahme ist
+wöchentlich zu ändern, um sicherzustellen, dass jeder Wochentag abgedeckt ist.
 4 Diese Häufigkeit kann auf eine 14-tägige Untersuchung verringert werden:
 
 a.
@@ -1839,16 +1831,15 @@ a.
 für Untersuchungen auf E. coli und auf aerobe, mesophile Keime, sofern in
 sechs aufeinander folgenden Wochen befriedigende Ergebnisse erzielt wurden;
 
-b.
-
-für Untersuchungen auf Salmonella, sofern in 30 aufeinander folgenden
-Wochen befriedigende Ergebnisse erzielt wurden.
-
 27
 
 817.024.1
+b.
 
 Lebensmittel und Gebrauchsgegenstände
+
+für Untersuchungen auf Salmonella, sofern in 30 aufeinander folgenden
+Wochen befriedigende Ergebnisse erzielt wurden.
 
 5 Einzelhandelsbetriebe sind von den Verpflichtungen nach den Absätzen 3 und 4
 
@@ -1859,7 +1850,7 @@ Probenahme in Verarbeitungsbereichen und bei Ausrüstungen
 
 1 In den Verarbeitungsbereichen und bei den verwendeten Ausrüstungen sind Proben
 
-zu entnehmen, wenn dies notwendig ist, um die Einhaltung der Kriterien sicherzustellen. Bei diesen Probenahmen ist die ISO/DIN-Norm 1859330 als Referenzverfahren heranzuziehen.
+zu entnehmen, wenn dies notwendig ist, um die Einhaltung der Kriterien sicherzustellen. Bei diesen Probenahmen ist die ISO/DIN-Norm 1859333 als Referenzverfahren heranzuziehen.
 2 Lebensmittelbetriebe,
 
 die genussfertige Lebensmittel herstellen, die ein durch
@@ -1894,9 +1885,8 @@ mikrobiologischen Kontamination zu verhindern.
 gemäss Artikel 54 LGV vom Markt genommen oder zurückgerufen werden. Bereits
 in den Handel gebrachte Produkte, die noch nicht im Einzelhandel angelangt sind,
 können einer weiteren Verarbeitung unterzogen werden, welche die entsprechende
-Gefahr beseitigt. Diese Behandlung kann nur von einem Lebensmittelbetrieb durchgeführt werden, der nicht der Einzelhandelsebene angehört.
 
-30
+33
 
 28
 
@@ -1907,6 +1897,7 @@ Die technischen Normen können beim Bundesamt für Gesundheit, 3003 Bern, unentg
 
 Hygiene
 
+Gefahr beseitigt. Diese Behandlung kann nur von einem Lebensmittelbetrieb durchgeführt werden, der nicht der Einzelhandelsebene angehört.
 4 Vom Markt genommene oder zurückgerufene Produkte oder Lebensmittelpartien
 
 können für andere als die ursprünglich vorgesehenen Zwecke verwendet werden,
@@ -1928,7 +1919,7 @@ Art. 60
 
 Aufhebung bisherigen Rechts
 
-Die Hygieneverordnung vom 26. Juni 199531 wird aufgehoben.
+Die Hygieneverordnung vom 26. Juni 199534 wird aufgehoben.
 Art. 61
 
 Übergangsbestimmungen
@@ -1943,12 +1934,13 @@ Art. 62
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-Schlussbestimmung der Änderungen vom 15. November 200632
+
+Schlussbestimmung der Änderungen vom 15. November 200635
 Lebensmittel und Gebrauchsgegenstände dürfen noch bis zum 30. Juni 2007 nach
 bisherigem Recht hergestellt und gelagert werden. Sie dürfen noch bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
 
-31
-32
+34
+35
 
 [AS 1995 3445, 1998 321, 2000 368, 2002 839, 2004 543]
 AS 2006 5129
@@ -1956,8 +1948,23 @@ AS 2006 5129
 29
 
 817.024.1
-Anhang 133
-(Art. 3 Abs. 2 Bst. b, 5, 25 Abs. 2, 58a Abs. 2, 58b Abs. 1 und 2 sowie 58f Abs. 1 und 5)
+
+Lebensmittel und Gebrauchsgegenstände
+
+Übergangsbestimmungen der Änderung vom 7. März 200836
+Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
+entsprechen, dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt
+und hergestellt werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+36
+
+30
+
+AS 2008 1167
+
+817.024.1
+Anhang 137
+(Art. 3 Abs. 2 Bst. b, Art. 5, 25 Abs. 2, 58a Abs. 2, 58b Abs. 1 und 2 sowie 58f Abs. 1 und 5)
 
 In den Handel gebrachte Produkte während der Haltbarkeitsdauer
 
@@ -1967,17 +1974,17 @@ Geltungsbereich:
 
 Interpretation der Untersuchungsergebnisse:
 
-30
+31
 
-Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5129).
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1167).
 In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen, 3003 Bern.
 
-Referenzmethoden des Schweizerischen Lebensmittelbuches34
+Referenzmethoden des Schweizerischen Lebensmittelbuches38
 
 Methoden:
 
-33
-34
+37
+38
 
 nn
 KBE
@@ -1995,9 +2002,9 @@ Legende:
 
 Lebensmittelsicherheitskriterien, Grenzwerte
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene
 
-31
+32
 
 10
 
@@ -2017,35 +2024,36 @@ Lebensmittel und Gebrauchsgegenstände
 
 5
 
-– Genussfertige Lebensmittel, die die Vermehrung
+– Genussfertige Lebensmittel, welche die Vermehrung
 von Listeria monocytogenes begünstigen können
 
 Listeria monocytogenes
-
-nn in 25 g
-
-102 pro g
-
-nn in 25 g
-
-102 pro g
-
-Grenzwert KBE
-m=M
 
 c
 
 Probenahmeplan
 n
 
-– Genussfertige Lebensmittel, die die Vermehrung von
-Listeria monocytogenes nicht begünstigen können
+– Genussfertige Lebensmittel, welche die Vermehrung
+von Listeria monocytogenes nicht begünstigen können
 
 Produktegruppen/Produkt
 
 Mikroorganismen
 
-Hygiene
+Lebensmittel und Gebrauchsgegenstände
+
+nn in 25 g
+
+102 pro g
+
+nn in 25 g
+
+102 pro g
+
+m=M
+
+Grenzwert KBE
 
 Die verantwortliche Person
 muss nachweisen können,
@@ -2072,6 +2080,8 @@ Kategorie zugeordnet.
 Bemerkungen
 
 817.024.1
+
+0
 
 0
 0
@@ -2105,43 +2115,20 @@ Zusammensetzung ausgeschlossen ist
 – Speiseeis, ausser Produkte, bei denen das Salmonellenrisiko durch das Herstellungsverfahren oder die
 Zusammensetzung ausgeschlossen ist
 
-32
+33
 
 0
 
-1
 30
 
-– Trinkwasser
-– Getrocknete Säuglingsanfangsnahrung und getrocknete Lebensmittel für besondere medizinische
+– Getrocknete Säuglingsanfangsnahrung und
+getrocknete Lebensmittel für besondere medizinische
 Zwecke, die für Säuglinge unter sechs Monaten
 bestimmt sind
 
-Salmonella spp.
-
-0
-0
-
-nn in 25 g
-
-nn in 25 g
-
-nn in 25 g
-nn in 25 g
-nn in 25 g
-nn in 25 g
-
-nn in 25 g
-
-nn in 25 g
-
-nn in 5 l
-nn in 25 g
-
-Grenzwert KBE
-m=M
-
 c
+
+Salmonella spp.
 
 Probenahmeplan
 n
@@ -2150,7 +2137,26 @@ Produktegruppen/Produkt
 
 Mikroorganismen
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene
+
+nn in 25 g
+
+nn in 25 g
+
+nn in 25 g
+nn in 25 g
+nn in 25 g
+nn in 25 g
+
+nn in 25 g
+
+nn in 25 g
+
+nn in 25 g
+
+m=M
+
+Grenzwert KBE
 
 Dieses Kriterium gilt nur für
 Speiseeis unter Verwendung
@@ -2166,15 +2172,13 @@ Bemerkungen
 
 817.024.1
 
-33
+34
 
-35
+39
 
 SR 817.022.108
 
 Mikroorganismen
-
-Hygiene
 
 0
 0
@@ -2210,113 +2214,105 @@ Zustand bestimmt sind
 
 5
 
-nn in 10 g
-nn in 10 g
-
-nn in 25 g
-
-nn in 25 g
-nn in 25 g
-nn in 25 g
-
-nn in 25 g
-
-Grenzwert KBE
-m=M
-
 c
 
 Probenahmeplan
 n
 
-– Käse, Butter und Rahm aus Rohmilch oder Milch, die
-einer Hitzebehandlung unterhalb der Pasteurisierungstemperatur unterzogen wurde
+– Käse, Butter und Rahm, hergestellt aus Rohmilch oder
+aus Milch, die einer Hitzebehandlung unterhalb der
+Pasteurisierungstemperatur unterzogen worden ist
 
 Produktegruppen/Produkt
+
+Lebensmittel und Gebrauchsgegenstände
+
+nn in 10 g
+nn in 10 g
+
+nn in 25 g
+
+nn in 25 g
+nn in 25 g
+nn in 25 g
+
+nn in 25 g
+
+m=M
+
+Grenzwert KBE
 
 C = 0 für Produkte, die in
 Länder nach der Liste in
 Artikel 9a der Verordnung
 des EDI vom 23. November
-200535 über Lebensmittel
+200539 über Lebensmittel
 tierischer Herkunft exportiert
 werden.
 
 Ausgenommen Produkte,
-für die die verantwortliche
-Person zur Zufriedenheit der
-zuständigen Vollzugsbehörde
-nachweisen kann, dass auf
-Grund der Reifungszeit und
-des aw-Werts des Produkts
-kein Salmonellenrisiko
-besteht.
+für welche die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen
+kann, dass auf Grund der
+Reifungszeit und des
+aw-Werts des Produkts kein
+Salmonellenrisiko besteht.
 
 Bemerkungen
 
 817.024.1
-
-1
-
-– Trinkwasser
-
-– Kosmetika für Babys und für die Anwendung in
-Augennähe
-
-Thermotolerante
-Campylobacter spp.
-Pseudomonas aeruginosa
-
-34
-
-1
-
-– Lebende Muscheln, Stachelhäuter, Manteltiere und
-Meeresschnecken
-
-Escherichia coli
-
-1
-
-30
 
 – Getrocknete Säuglingsanfangsnahrung und
 getrocknete Lebensmittel für besondere medizinische
 Zwecke, die für Säuglinge unter sechs Monaten
 bestimmt sind
 
+– Lebende Muscheln, Stachelhäuter, Manteltiere und
+Meeresschnecken
+
+– Kosmetika für Babys und für die Anwendung in
+Augennähe
+
 Enterobacter sakazakii
 
-0
+Escherichia coli
+
+Pseudomonas aeruginosa
+
+35
+
+Produktegruppen/Produkt
+
+Mikroorganismen
+
+Hygiene
+
+1
+
+1
+
+30
 
 0
 
 0
 
 0
-
-101 pro g
-
-230 MPN/100 g
-Fleisch und
-Schalenflüssigkeit
-nn in 5 l
-
-nn in 10 g
-
-Grenzwert KBE
-m=M
 
 c
 
 Probenahmeplan
 n
 
-Produktegruppen/Produkt
+230 MPN/100 g
+Fleisch und
+Schalenflüssigkeit
+101 pro g
 
-Mikroorganismen
+nn in 10 g
 
-Lebensmittel und Gebrauchsgegenstände
+m=M
+
+Grenzwert KBE
 
 Dieses Kriterium muss nur
 eingehalten werden, wenn
@@ -2330,17 +2326,21 @@ Bemerkungen
 
 817.024.1
 
-Genussfertige Getränke aus Automaten
-
-Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5129).
+Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 5129). Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1167).
 In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen, 3003 Bern.
+
+40
+41
+
+36
+
+Genussfertige Getränke aus Automaten
 
 3
 
-36
-37
-
-35
+Auf Produkte mit fermentierten Zutaten
+kann der Wert für aerobe, mesophile Keime
+nicht angewendet werden.
 
 Patisseriewaren
 
@@ -2364,50 +2364,48 @@ Aerobe, mesophile Keime
 
 Schlagrahm
 
+Bemerkungen
+
 1
 
 Produkt
 
 Toleranzwert KBE
 
-Auf Produkte mit fermentierten Zutaten
-kann der Wert für aerobe, mesophile Keime
-nicht angewendet werden.
-
-Bemerkungen
+Trinkwasser, Mineralwasser, Quellwasser und Eis
 
 Liste B:
 
-Geltungsbereich:
-
 Untersuchungskriterien
 
-Trinkwasser, Mineralwasser, Quellwasser und Eis
+Von Einzelhandelsbetrieben hergestellte, verarbeitete oder zubereitete Produkte während ihrer
+Haltbarkeitsdauer. Die in Anhang 3 festgelegten Produkte bleiben vorbehalten, das heisst: in Anhang 3
+geregelte Produkte können nicht nach Untersuchungskriterien von Anhang 2 beurteilt werden.
 
 Liste A:
 
-Methoden:
+Geltungsbereich:
 
 A. Produktegruppen
 
-Referenzmethoden des Schweizerischen Lebensmittelbuches37
+Referenzmethoden des Schweizerischen Lebensmittelbuches41
 
-Von Einzelhandelsbetrieben hergestellte, verarbeitete oder zubereitete Produkte während ihrer
-Haltbarkeitsdauer. Die in Anhang 3 festgelegten Produkte bleiben vorbehalten.
-
-KBE
+Methoden:
 
 = koloniebildende Einheit
 
-817.024.1
-Anhang 236
+KBE
+
+Anhang 240
 (Art. 3 Abs. 2 Bst. b, 5, 25 Abs. 2 und 58a Abs. 2)
+
+817.024.1
 
 Legende:
 
 Lebensmittelsicherheitskriterien, Toleranzwerte
 
-Hygiene
+Lebensmittel und Gebrauchsgegenstände
 
 Genussfertige Produkte, die sich nicht A4
 oder A5 zuordnen lassen (Mischprodukte)
@@ -2441,7 +2439,7 @@ Untersuchungskriterien
 
 13
 
-36
+37
 
 Trinkwasser unbehandelt
 – an der Fassung
@@ -2478,7 +2476,7 @@ genussfertige Lebensmittel
 
 Produkt
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene
 
 100/ml
 nn/100 ml
@@ -2546,7 +2544,7 @@ Eis als Zusatz zu Speisen oder Getränken
 
 5
 
-37
+38
 
 Trinkwasser behandelt
 – nach der Behandlung
@@ -2556,7 +2554,7 @@ Trinkwasser behandelt
 
 Produkt
 
-Hygiene
+Lebensmittel und Gebrauchsgegenstände
 
 Aerobe, mesophile Keime
 Escherichia coli
@@ -2608,15 +2606,9 @@ Bemerkungen
 
 817.024.1
 
-817.024.1
-Anhang 338
-(Art. 3 Abs. 2 Bst. b, 5, 58a Abs. 2, 58b Abs. 1 und 2 sowie 58f Abs. 1 und 5)
-
-38
+39
 
 2
-
-M
 
 50/g
 
@@ -2624,7 +2616,14 @@ M
 
 500 000/g 5 000 000/g
 
-Eingefügt durch Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5129).
+Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die
+Haltbarkeitsdauer des Produkts weniger als
+24 Stunden beträgt.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl und
+Herkunft der Rohstoffe.
+
+Eingefügt durch Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 5129). Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1167).
 In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen, 3003 Bern.
 
 5
@@ -2633,8 +2632,10 @@ Escherichia coli
 
 2
 
-38
-39
+M
+
+42
+43
 
 5
 
@@ -2642,28 +2643,25 @@ Aerobe, mesophile Keime
 
 m
 
+Bemerkungen und Massnahmen im Fall unbefriedigender
+Ergebnisse
+
 Hackfleisch,
 Separatorenfleisch
 
 c
 
+Toleranzwerte KBE
+
 1
 
 n
 
-Toleranzwerte KBE
-
-Dieses Kriterium gilt nicht für auf Einzelhandelsebene erzeugtes Hackfleisch, sofern die
-Haltbarkeitsdauer des Produkts weniger als
-24 Stunden beträgt.
-Massnahmen zu den Punkten 1+2: Verbesserungen in der Herstellungshygiene und bei
-der Auswahl und Herkunft der Rohstoffe.
-
-Bemerkungen und Massnahmen im Fall unbefriedigender
-Ergebnisse
+Probenahmeplan
 
 Interpretation der Untersuchungsergebnisse
-Probenahmeplan
+
+Mikroorganismen
 
 Produkte am Ende des Herstellungsprozesses
 
@@ -2672,69 +2670,89 @@ als c/n Untersuchungen Werte ≥ m ergeben.
 
 Geltungsbereich:
 
-Mikroorganismen
-
-Referenzmethoden des Schweizerischen Lebensmittelbuches39
-
-Methoden:
-
 Produkt
 
-KBE
-n
-c
-nn
+Referenzmethoden des Schweizerischen Lebensmittelbuches43
 
-Legende:
+Methoden:
 
 = koloniebildende Einheit
 = Anzahl Probeeinheiten der Stichprobe
 = Anzahl Probeeinheiten, deren Werte zwischen m und M liegen dürfen
 = nicht nachweisbar
 
+KBE
+n
+c
+nn
+
+Anhang 342
+(Art. 3 Abs. 2 Bst. b, Art. 5, 58a Abs. 2, 58b Abs. 1 und 2 sowie 58f Abs. 1 und 5)
+
+817.024.1
+
+Legende:
+
 Prozesshygienekriterien, Toleranzwerte
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene
 
-Käse aus Milch oder
-Molke, die einer Hitzebehandlung unterzogen
-wurde
+Pasteurisierte Milch und
+sonstige pasteurisierte
+flüssige Milchprodukte
 
-Käse aus Rohmilch
+Käse, hergestellt aus Milch
+oder aus Molke, die einer
+Hitzebehandlung unterzogen worden ist
+
+Käse, hergestellt aus
+Rohmilch
+
+Käse, hergestellt aus
+Milch, die einer Hitzebehandlung unterhalb der
+Pasteurisierungstemperatur
+unterzogen worden ist
+
+3
 
 4
 
 5
 
-39
+6
+
+40
 
 Fleischzubereitungen
-Pasteurisierte Milch und
-sonstige pasteurisierte
-flüssige Milchprodukte
 
 2
-3
 
 Produkt
 
-Hygiene
+Koagulasepositive
+Staphylokokken
 
 Koagulasepositive
 Staphylokokken
 
 Escherichia coli
 
-Escherichia coli
 Enterobacteriaceae
+
+Escherichia coli
 
 Mikroorganismen
 
+Lebensmittel und Gebrauchsgegenstände
+
+5
+
 5
 
 5
 
 5
+
 5
 
 n
@@ -2744,32 +2762,44 @@ n
 2
 
 2
+
+2
+
 2
 
 c
 
 Probenahmeplan
 
+500/g
+
+100/g
+
 10 000/g
 
 100/g
 
-500/g
 < 1/ml
 
 m
 
 Toleranzwerte KBE
 
+1 000/g
+
 100 000/g
 
 1 000/g
 
-5 000/g
 5/ml
+
+5 000/g
 
 M
 
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl und
+Herkunft der Rohstoffe.
 Dieses Kriterium gilt nicht für Produkte, die zur
 weiteren Verarbeitung bestimmt sind.
 Massnahmen: Kontrolle der Wirksamkeit der
@@ -2784,49 +2814,117 @@ Rohstoffe.
 Dieses Kriterium gilt für den Zeitpunkt, in dem
 die Zahl der koagulasepositiven Staphylokokken voraussichtlich am höchsten ist, in der
 Regel nach dem Pressen.
-Massnahmen zu den Punkten 5–7: Verbesserungen in der Herstellungshygiene und bei der
-Auswahl der Rohstoffe. Wird der Wert von
-100 000 KBE/g überschritten, ist die Partie auf
-Staphylokokken-Enterotoxine zu untersuchen.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe. Wird der Wert von 100 000 KBE/g
+überschritten, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen.
+Dieses Kriterium gilt für den Zeitpunkt, in dem
+die Zahl der koagulasepositiven Staphylokokken voraussichtlich am höchsten ist, in der
+Regel nach dem Pressen.
 
 Bemerkungen und Massnahmen im Fall unbefriedigender
 Ergebnisse
 
 817.024.1
 
-40
-
-8
+41
 
 7
 
-6
-
-Käse aus Milch, die einer
-Hitzebehandlung unterhalb
-der Pasteurisierungstemperatur unterzogen wurde,
-und gereifter Käse aus
-Milch oder Molke, die
-pasteurisiert oder einer
+Gereifter Käse, hergestellt
+aus Milch oder aus Molke,
+die pasteurisiert oder einer
 Hitzebehandlung über der
 Pasteurisierungstemperatur
-unterzogen wurde
-Nicht gereifter Weichkäse
-(Frischkäse) aus Milch
-oder Molke, die pasteurisiert oder einer Hitzebehandlung über der
-Pasteurisierungstemperatur
-unterzogen wurde
-Butter und Rahm aus
-Rohmilch, die einer
-Hitzebehandlung unterhalb
-der Pasteurisierungstemperatur unterzogen wurde
+unterzogen worden ist
 
 Produkt
 
-Escherichia coli
+Hygiene
 
 Koagulasepositive
 Staphylokokken
+
+Mikroorganismen
+
+5
+
+n
+
+2
+
+c
+
+Probenahmeplan
+m
+
+100/g
+
+Toleranzwerte KBE
+
+1 000/g
+
+M
+
+Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der
+zuständigen Vollzugsbehörde nachweisen kann,
+dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe. Wird der Wert von 100 000 KBE/g
+überschritten, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen
+Dieses Kriterium gilt für den Zeitpunkt, in dem
+die Zahl der koagulasepositiven Staphylokokken voraussichtlich am höchsten ist, in der
+Regel nach dem Pressen.
+Dieses Kriterium gilt nicht, wenn die
+verantwortliche Person zur Zufriedenheit der
+zuständigen Vollzugsbehörde nachweisen kann,
+dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe. Wird der Wert von 100 000 KBE/g
+überschritten, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen.
+
+Bemerkungen und Massnahmen im Fall unbefriedigender
+Ergebnisse
+
+817.024.1
+
+Butter, hergestellt aus
+Rohmilch oder aus Milch,
+die einer Hitzebehandlung
+unterhalb der Pasteurisierungstemperatur unterzogen worden ist
+Rahm, hergestellt aus
+Rohmilch oder aus Milch,
+die einer Hitzebehandlung
+unterhalb der Pasteurisierungstemperatur unterzogen worden ist
+Milch- und Molkepulver
+
+9
+
+42
+
+11
+
+10
+
+Nicht gereifter Weichkäse
+(Frischkäse), hergestellt
+aus Milch oder aus Molke,
+die pasteurisiert oder einer
+Hitzebehandlung über der
+Pasteurisierungstemperatur
+unterzogen worden ist
+
+8
+
+Produkt
+
+Enterobacteriaceae
+
+Escherichia coli
+
+Escherichia coli
 
 Koagulasepositive
 Staphylokokken
@@ -2841,7 +2939,11 @@ Lebensmittel und Gebrauchsgegenstände
 
 5
 
+5
+
 n
+
+0
 
 2
 
@@ -2858,34 +2960,61 @@ m
 
 10/g
 
-100/g
+10/g
+
+10/g
 
 Toleranzwerte KBE
-
-100/g
-
-100/g
-
-1 000/g
-
 M
 
-Massnahmen: Verbesserungen in der Herstellungshygiene und bei der Auswahl der
+100/g
+
+100/g
+
+100/g
+
+Die Kriterien gelten nicht für Produkte, die zur
+weiteren Verarbeitung bestimmt sind.
+Massnahmen: Kontrolle der Wirksamkeit der
+Hitzebehandlung und Verhinderung einer
+erneuten Kontamination.
+
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
 Rohstoffe.
 
-Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass
-kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
-
-Dieses Kriterium gilt für den Zeitpunkt, in dem
-die Zahl der koagulasepositiven Staphylokokken voraussichtlich am höchsten ist, in der
-Regel nach dem Pressen.
-Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der zuständigen Vollzugsbehörde nachweisen kann, dass
-kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+Dieses Kriterium gilt nicht, wenn die verantwortliche Person zur Zufriedenheit der
+zuständigen Vollzugsbehörde nachweisen kann,
+dass kein Risiko einer Belastung mit Staphylokokken-Enterotoxinen besteht.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe. Wird der Wert von 100 000 KBE/g
+überschritten, ist die Partie auf Staphylokokken-Enterotoxine zu untersuchen.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe.
 
 Bemerkungen und Massnahmen im Fall unbefriedigender
 Ergebnisse
 
 817.024.1
+
+Eiprodukte
+
+Krebs- und Weichtiererzeugnisse gekocht, ohne
+Panzer bzw. Schale
+
+Vorzerkleinertes, genussfertiges Obst und Gemüse
+
+14
+
+15
+
+16
+
+43
+
+13
 
 Getrocknete Säuglingsanfangsnahrung und
 getrocknete Lebensmittel
@@ -2895,53 +3024,48 @@ Monaten bestimmt sind
 Speiseeis und vergleichbare gefrorene Produkte
 auf Milchbasis
 
-Eiprodukte
-
-Krebs- und Weichtiererzeugnisse gekocht, ohne
-Panzer bzw. Schale
-
-10
-
 12
-
-13
-
-41
-
-11
-
-Milch- und Molkepulver
-
-9
 
 Produkt
 
 Hygiene
 
-2
-2
-
 5
 
 Koagulasepositive
+Staphylokokken
+Escherichia coli
+5
+
+5
+
+5
+
+5
+
+10
+
+5
+
+n
 
 2
 
 2
 
-5
+2
 
-5
+2
 
-5
+2
 
 0
 
 2
-
-0
 
 c
+
+Probenahmeplan
 
 Escherichia coli
 
@@ -2949,22 +3073,10 @@ Enterobacteriaceae
 
 Enterobacteriaceae
 
-10
-
-5
+Enterobacteriaceae
 
 Koagulasepositive
 Staphylokokken
-
-Enterobacteriaceae
-
-5
-
-n
-
-Probenahmeplan
-
-Enterobacteriaceae
 
 Mikroorganismen
 
@@ -2974,9 +3086,9 @@ nn in 10 g
 
 10/g
 
-10/g
-
 M
+
+100/g
 
 100/g
 
@@ -2988,6 +3100,8 @@ M
 
 1 000/g
 
+1 000/g
+
 10/g
 
 10/g oder ml100/g oder ml
@@ -2996,20 +3110,24 @@ m
 
 Toleranzwerte KBE
 
+Stufe, für die das Kriterium gilt: während der
+Herstellung.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
+Rohstoffe.
+
 Dieses Kriterium gilt nur für Speiseeis unter
 Verwendung von Milchbestandteilen.
-Massnahmen: Verbesserungen in der Herstellungshygiene.
+Massnahmen: Verbesserungen in der
+Herstellungshygiene.
 Massnahmen: Kontrolle der Wirksamkeit der
 Hitzebehandlung und Verhinderung einer
 erneuten Kontamination.
-Massnahmen: Verbesserungen in der Herstellungshygiene
+Massnahmen: Verbesserungen in der
+Herstellungshygiene
 
-Die Kriterien gelten nicht für Produkte, die zur
-weiteren Verarbeitung bestimmt sind.
-Massnahmen: Kontrolle der Wirksamkeit der
-Hitzebehandlung und Verhinderung einer
-erneuten Kontamination.
-Massnahmen: Verbesserungen in der Herstellungshygiene. Wird der Wert von
+Massnahmen: Verbesserungen in der
+Herstellungshygiene. Wird der Wert von
 100 000 KBE/g überschritten, ist die Partie auf
 Staphylokokken-Enterotoxine zu untersuchen.
 Massnahmen: Verbesserungen in der Herstellungshygiene zur Minimierung der
@@ -3022,23 +3140,16 @@ Ergebnisse
 
 817.024.1
 
+44
+
+17
+
 Nicht pasteurisierte,
 genussfertige Obst- und
 Gemüsesäfte
 
-15
-
-42
-
-Vorzerkleinertes, genussfertiges Obst und Gemüse
-
-14
-
 Produkt
 
-Escherichia coli
-
-Staphylokokken
 Escherichia coli
 
 Mikroorganismen
@@ -3047,11 +3158,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 5
 
-5
-
 n
-
-2
 
 2
 
@@ -3062,11 +3169,7 @@ m
 
 100/g
 
-100/g
-
 Toleranzwerte KBE
-
-1 000/g
 
 1 000/g
 
@@ -3074,11 +3177,8 @@ M
 
 Stufe, für die das Kriterium gilt: während der
 Herstellung.
-Massnahmen: Verbesserungen in der Herstellungshygiene und bei der Auswahl der
-Rohstoffe.
-Stufe, für die das Kriterium gilt: während der
-Herstellung.
-Massnahmen: Verbesserungen in der Herstellungshygiene und bei der Auswahl der
+Massnahmen: Verbesserungen in der
+Herstellungshygiene und bei der Auswahl der
 Rohstoffe,
 
 Bemerkungen und Massnahmen im Fall unbefriedigender
