@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocole du 3 décembre 1982 en vue d'amender la convention relative aux zones humides d'importance internationale particulièrement comme habitats de la sauvagine (avec annexe)"
 lang: "fr"
-version: "2006-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20060908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20060908-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Paris le 3 décembre 1982
 Signé par la Suisse le 30 mai 19841
 Entré en vigueur pour la Suisse le 1er octobre 1986
 
-(Etat le 31 octobre 2006)
+(Etat le 1er avril 2008)
 
 Les Parties contractantes,
 Considérant que l’efficacité de la Convention relative aux zones humides d’importance internationale particulièrement comme habitats de la sauvagine adoptée à
@@ -164,7 +164,7 @@ Texte inséré dans la convention.
 
 Zones humides comme habitats de la sauvagine. Prot. d’amendement
 
-Champ d’application le le 8 septembre 20066
+Champ d’application le le 1er avril 20086
 Etats parties
 
 Ratification
@@ -209,9 +209,9 @@ Côte d’Ivoire
 Danemark
 Egypte
 El Salvador
+Emirats arabes unis
 Espagne
 Estonie
-Etats-Unis
 
 26 mai
 31 octobre
@@ -248,9 +248,9 @@ Etats-Unis
 3 décembre
 9 septembre
 22 janvier
+29 août
 27 mai
 29 mars
-18 décembre
 
 6
 
@@ -291,9 +291,9 @@ Entrée en vigueur
 1982 Si
 1988 A
 1999
+2007 A
 1987
 1994
-1986
 
 1er octobre
 29 février
@@ -330,9 +330,9 @@ Entrée en vigueur
 1er octobre
 9 septembre
 22 mai
+29 décembre
 27 mai
 29 juillet
-18 décembre
 
 1986
 1996
@@ -369,12 +369,12 @@ Entrée en vigueur
 1986
 1988
 1999
+2007
 1987
 1994
-1986
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -391,6 +391,7 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Etats-Unis
 Fidji
 Finlande
 France
@@ -404,6 +405,7 @@ Iles Marshall
 Inde
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
@@ -411,6 +413,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Lesotho
 Lettonie
 Libye
@@ -430,10 +433,8 @@ Monaco
 Mongolie
 Mozambique
 Myanmar
-Namibie
-Nicaragua
-Nigéria
 
+18 décembre
 11 avril
 15 mai
 26 juillet
@@ -447,6 +448,7 @@ Nigéria
 9 mars
 8 avril
 29 avril
+17 octobre
 15 novembre
 11 juin
 12 novembre
@@ -454,6 +456,7 @@ Nigéria
 7 octobre
 26 juin
 15 mars
+2 janvier
 1er juillet
 25 juillet
 5 avril
@@ -473,14 +476,12 @@ Nigéria
 8 décembre
 3 août
 17 novembre
-23 août
-30 juillet
-2 octobre
 
 6
 
 Entrée en vigueur
 
+1986
 2006 A
 1984
 1984
@@ -494,6 +495,7 @@ Entrée en vigueur
 1984 A
 1992 A
 1986 A
+2007 A
 1984 Si
 1986 Si
 1996
@@ -501,6 +503,7 @@ Entrée en vigueur
 1997 A
 1987 A
 1984 Si
+2007 A
 2004 A
 1995 A
 2000 A
@@ -520,10 +523,8 @@ Entrée en vigueur
 1997 A
 2004 A
 2004 A
-1995 A
-1997 A
-2000 A
 
+18 décembre
 11 août
 1er octobre
 1er octobre
@@ -537,6 +538,7 @@ Entrée en vigueur
 1er octobre
 8 août
 1er octobre
+17 février
 1er octobre
 1er octobre
 12 mars
@@ -544,6 +546,7 @@ Entrée en vigueur
 7 février
 26 juin
 1er octobre
+2 mai
 1er novembre
 25 novembre
 5 août
@@ -563,10 +566,8 @@ Entrée en vigueur
 8 avril
 3 décembre
 17 mars
-23 décembre
-30 novembre
-2 février
 
+1986
 2006
 1986
 1986
@@ -580,6 +581,7 @@ Entrée en vigueur
 1986
 1992
 1986
+2008
 1986
 1986
 1997
@@ -587,6 +589,7 @@ Entrée en vigueur
 1998
 1987
 1986
+2007
 2004
 1995
 2000
@@ -606,9 +609,6 @@ Entrée en vigueur
 1998
 2004
 2005
-1995
-1997
-2001
 
 0.451.451
 
@@ -623,6 +623,12 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Namibie
+23 août
+Nicaragua
+30 juillet
+Nigéria
+2 octobre
 Norvège
 3 décembre
 Nouvelle-Zélande
@@ -656,8 +662,8 @@ République dominicaine
 15 mai
 République tchèque
 26 mars
-Royaume-Uni
 19 avril
+Royaume-Uni*
 Akrotiri et Dhekelia
 28 juin
 Bermudes
@@ -693,15 +699,12 @@ Rwanda
 1er décembre
 Samoa
 6 octobre
-Sénégal
-15 mai
-Seychelles
-22 novembre
-Sierra Leone
-13 décembre
 
 Entrée en vigueur
 
+1995 A
+1997 A
+2000 A
 1982 Si
 1987 Si
 2001 A
@@ -725,6 +728,9 @@ Entrée en vigueur
 1998
 1984
 
+23 décembre
+30 novembre
+2 février
 1er octobre
 9 février
 8 février
@@ -749,6 +755,9 @@ Entrée en vigueur
 8 janvier
 1er octobre
 
+1995
+1997
+2001
 1986
 1987
 2002
@@ -804,25 +813,16 @@ Entrée en vigueur
 1992 A
 2005 A
 2004 A
-1985
-2004 A
-1999 A
 
 8 janvier
 11 février
 1er avril
 6 février
-1er octobre
-22 mars
-13 avril
 
 1999
 1992
 2006
 2005
-1986
-2005
-2000
 7
 
 0.451.451
@@ -838,6 +838,10 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
 Suède
@@ -853,6 +857,10 @@ Turquie
 Venezuela
 Zambie
 
+21 août
+15 mai
+22 novembre
+13 décembre
 31 mars
 13 avril
 3 mai
@@ -868,12 +876,17 @@ Zambie
 23 novembre
 28 août
 
+*
 a
 
 8
 
 Entrée en vigueur
 
+2006 A
+1985
+2004 A
+1999 A
 1993 S
 2004 A
 1984 Si
@@ -889,6 +902,10 @@ Entrée en vigueur
 1988 A
 1991 A
 
+21 décembre
+1er octobre
+22 mars
+13 avril
 1er janvier
 13 août
 1er octobre
@@ -904,6 +921,10 @@ Entrée en vigueur
 23 novembre
 28 décembre
 
+2006
+1986
+2005
+2000
 1993
 2004
 1986
@@ -919,6 +940,7 @@ Entrée en vigueur
 1988
 1991
 
+Les réserves et déclarations ne sont pas publiées au RO.
 Du 1er oct. 1986 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République

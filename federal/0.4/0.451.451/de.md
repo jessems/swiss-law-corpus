@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2006-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20060908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20060908-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Paris am 3. Dezember 1982
 Von der Schweiz unterzeichnet am 30. Mai 19842
 In Kraft getreten für die Schweiz am 1. Oktober 1986
 
-(Stand am 31. Oktober 2006)
+(Stand am 1. April 2008)
 
 Die Vertragsparteien,
 in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
@@ -51,7 +51,7 @@ Ohne Ratifikationsvorbehalt.
 3
 SR 0.451.45
 4
-Text eingefügt im genannten Übereink.
+Text eingefügt im genannten Übereink
 
 1
 
@@ -149,7 +149,7 @@ SR 0.120
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 8. September 20066
+Geltungsbereich am 1. April 20086
 Vertragsstaaten
 
 Ratifikation
@@ -195,8 +195,8 @@ Guinea-Bissau
 Honduras
 Indien
 Indonesien
+Irak
 Iran
-Irland
 
 9. September
 31. Oktober
@@ -234,8 +234,8 @@ Irland
 23. Juni
 9. März
 8. April
+17. Oktober
 29. April
-15. November
 
 6
 
@@ -279,8 +279,8 @@ Inkrafttreten
 1993 B
 1984 B
 1992 B
+2007 B
 1986 B
-1984 U
 
 9. September
 29. Februar
@@ -318,7 +318,7 @@ Inkrafttreten
 23. Oktober
 1. Oktober
 8. August
-1. Oktober
+17. Februar
 1. Oktober
 
 1988
@@ -357,11 +357,11 @@ Inkrafttreten
 1993
 1986
 1992
-1986
+2008
 1986
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http:// http://www.eda.admin.ch/vertraege).
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
 
@@ -374,6 +374,7 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Irland
 Island
 Israel
 Italien
@@ -383,6 +384,7 @@ Jordanien
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -414,9 +416,8 @@ Nicaragua
 Niederlande
 Aruba
 Niederländische Antillen
-Nigeria
-Norwegen
 
+15. November
 11. Juni
 12. November
 27. Juli
@@ -426,6 +427,7 @@ Norwegen
 20. März
 2. Juni
 18. Juli
+2. Januar
 18. Juni
 9. Februar
 18. Juni
@@ -456,6 +458,7 @@ Norwegen
 30. Juli
 12. Oktober
 
+1984 U
 1986 U
 1996
 1987
@@ -465,6 +468,7 @@ Norwegen
 2006 B
 1983 U
 2005
+2007
 1998 B
 1995 B
 1998 B
@@ -496,17 +500,14 @@ Norwegen
 1983
 
 12. Oktober
-2. Oktober
-3. Dezember
 
 1983
-2000 B
-1982 U
 
 0.451.451
 
 Inkrafttreten
 
+1. Oktober
 1. Oktober
 12. März
 27. Juli
@@ -516,6 +517,7 @@ Inkrafttreten
 20. Juli
 1. Oktober
 18. November
+2. Mai
 18. Oktober
 9. Juni
 18. Oktober
@@ -547,9 +549,8 @@ Inkrafttreten
 1. Oktober
 1. Oktober
 1. Oktober
-2. Februar
-1. Oktober
 
+1986
 1986
 1997
 1987
@@ -559,6 +560,7 @@ Inkrafttreten
 2006
 1986
 2005
+2007
 1998
 1995
 1998
@@ -590,8 +592,6 @@ Inkrafttreten
 1986
 1986
 1986
-2001
-1986
 5
 
 0.451.451
@@ -607,6 +607,8 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Nigeria
+Norwegen
 Österreich
 Pakistan
 Panama
@@ -630,6 +632,7 @@ Slowenien
 Spanien
 Südafrika
 Syrien
+São Tomé und Príncipe
 Tadschikistan
 Tansania
 Thailand
@@ -641,13 +644,14 @@ Türkei
 Ungarn
 Usbekistan
 Venezuela
+Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich
+Vereinigtes Königreich*
 Akrotiri und Dhekelia
 Bermudas
-Britisches Territorium im
-Indischen Ozean
 
+2. Oktober
+3. Dezember
 18. Dezember
 13. August
 26. November
@@ -671,6 +675,7 @@ Indischen Ozean
 27. Mai
 26. Mai
 5. März
+21. August
 18. Juli
 13. April
 13. Mai
@@ -682,11 +687,18 @@ Indischen Ozean
 28. August
 8. Oktober
 23. November
+29. August
 18. Dezember
 19. April
 28. Juni
 19. April
 
+6
+
+Inkrafttreten
+
+2000 B
+1982 U
 1992
 1985 B
 1990 B
@@ -710,6 +722,7 @@ Indischen Ozean
 1987
 1983 U
 1998 B
+2006
 2001 B
 2000 B
 1998
@@ -721,11 +734,14 @@ Indischen Ozean
 1986 B
 2001 B
 1988 B
+2007
 1986
 1984
 2002 B
 1984
 
+2. Februar
+1. Oktober
 18. Dezember
 1. Oktober
 26. November
@@ -749,6 +765,7 @@ Indischen Ozean
 27. Mai
 1. Oktober
 5. Juli
+21. Dezember
 18. November
 13. August
 13. September
@@ -760,11 +777,14 @@ Indischen Ozean
 1. Oktober
 8. Februar
 23. November
+29. Dezember
 18. Dezember
 1. Oktober
 28. Oktober
 1. Oktober
 
+2001
+1986
 1992
 1986
 1990
@@ -788,6 +808,7 @@ Indischen Ozean
 1987
 1986
 1998
+2006
 2001
 2000
 1998
@@ -799,22 +820,11 @@ Indischen Ozean
 1986
 2002
 1988
+2007
 1986
 1986
 2002
 1986
-
-8. September
-
-1998
-
-8. Januar
-
-1999
-
-6
-
-Inkrafttreten
 
 0.451.451
 
@@ -829,6 +839,9 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Britisches Territorium im
+8. September
+Indischen Ozean
 Falkland-Inseln und
 abhängige Gebiete (Südgeorgien und Südliche
 Sandwich-Inseln)
@@ -856,9 +869,16 @@ Turks- und Caicosinseln
 Zentralafrikanische Republik 5. Dezember
 Zypern
 11. Juli
+*
 a
 
 Inkrafttreten
+
+1998
+
+8. Januar
+
+1999
 
 1984
 1984
@@ -902,6 +922,8 @@ Inkrafttreten
 2006
 2001
 
+Vorbehalte und Erklärungen.
+Die Vorbehalt und Erklärungen werden in der AS nicht veröffentlicht.
 Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
 Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Prot. seit dem 1. Juli 1997
