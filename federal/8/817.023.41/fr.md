@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -78,7 +78,8 @@ ceinture, ne peuvent céder plus de 0,5 μg de nickel par cm2 et par semaine.
 2 Si les objets visés à l’al. 1 sont munis d’un revêtement, ce dernier doit être de
 
 qualité telle que la valeur limite ne soit pas dépassée en cas d’utilisation normale
-pendant une période d’au moins deux ans.
+pendant une période de deux ans. Cette exigence est contrôlée conformément à la
+norme technique fixée à l’annexe 1.4
 3 Les assemblages de tiges introduites dans les oreilles percées ou dans d’autres
 
 parties percées du corps humain ne peuvent céder plus de 0,2 μg de nickel par cm2 et
@@ -106,11 +107,13 @@ moins grande que celle du tatouage.
 tion, l’absence de tout organisme viable, y compris les virus.
 
 3
+4
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
 
 Objets destinés à entrer en contact avec le corps humain
 
@@ -135,9 +138,9 @@ mettre en danger la santé du consommateur lorsqu’elles sont utilisées confor
 à l’usage prévu.
 3 Sont interdits dans ces produits:
 
-a.4 les amines aromatiques énumérées à l’annexe 1 et les colorants azoïques ou
-pigments qui forment des amines aromatiques par réduction; l’art. 21 est
-applicable par analogie;
+a.5 les amines aromatiques énumérées à l’annexe 1a et les colorants azoïques ou
+les pigments énumérés à l’annexe 1a qui forment des amines aromatiques
+par réduction; l’art. 21 est applicable par analogie;
 b.
 
 les colorants énumérés à l’annexe 2;
@@ -145,7 +148,7 @@ les colorants énumérés à l’annexe 2;
 c.
 
 les colorants énumérés à l’annexe 2, colonnes 2 à 4, de l’ordonnance du DFI
-du 23 novembre 2005 sur les cosmétiques (OCos)5;
+du 23 novembre 2005 sur les cosmétiques (OCos)6;
 
 d.
 
@@ -154,7 +157,7 @@ les substances figurant à l’annexe 4 OCos;
 e.
 
 les substances visées à l’art. 5, let. g à i, de l’ordonnance du 18 mai 2005 sur
-les produits chimiques6;
+les produits chimiques7;
 
 f.
 
@@ -165,43 +168,46 @@ les substances aromatisantes et les substances parfumantes.
 contenir que les agents conservateurs admis à l’annexe 3 OCos pour les produits
 destinés à rester sur la peau. Sont applicables les concentrations maximales définies
 dans ladite annexe. Tout mélange des agents conservateurs mentionnés dans l’OCos
-est exclu.7
+est exclu.8
+Art. 6
 
-4
+Exigences s’appliquant à l’hygiène des couleurs de tatouage,
+des couleurs de maquillage permanent et des tiges de piercing9
+
+1 Les couleurs de tatouage et les couleurs de maquillage permanent doivent être
+
+fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la
+
 5
 6
 7
+8
+9
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
 RS 817.023.31
 RS 813.11
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
 
 3
 
 817.023.41
-Art. 6
 
 Denrées alimentaires et divers objets usuels
 
-Exigences s’appliquant à l’hygiène des couleurs de tatouage,
-des couleurs de maquillage permanent et des tiges de piercing8
-
-1 Les couleurs de tatouage et les couleurs de maquillage permanent doivent être
-
-fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la
-première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.9
+première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.10
 2 Les tiges de piercing doivent être stériles au moment de leur premier emploi.
 
-Art. 7
+Art. 711
 
-Exigences s’appliquant aux appareils et instruments utilisés
+Exigences concernant les appareils et les instruments utilisés
 pour le piercing, le tatouage et le maquillage permanent
 
-Les appareils et instruments utilisés pour le piercing, le tatouage et le maquillage
-permanent et qui entrent en contact avec la peau du consommateur doivent être stériles.
+Les appareils et les instruments, ou les parties de ceux-ci, utilisés pour le piercing, le
+tatouage et le maquillage permanent doivent être stériles dans la mesure où ils entrent en contact avec la peau des consommateurs.
 Art. 8
 
 Etiquetage des couleurs de tatouage, des couleurs de maquillage permanent et des bijoux piercing
@@ -214,13 +220,13 @@ a.
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
 conditionne ou remet de telles couleurs;
 
-b.10 la composition dans l’ordre décroissant de leur importance pondérale, selon
+b.12 la composition dans l’ordre décroissant de leur importance pondérale, selon
 une nomenclature usuelle (IUPAC, CAS ou CI);
 c.
 
 le lot;
 
-d.11 la date de durée de conservation minimale (avec mention du mois et de
+d.13 la date de durée de conservation minimale (avec mention du mois et de
 l’année) jusqu’à laquelle la couleur conserve ses caractéristiques spécifiques
 dans des conditions de conservation appropriées;
 e.
@@ -234,13 +240,6 @@ si nécessaire, les instructions et les précautions d’emploi.
 
 2 L’emballage des bijoux piercing doit porter les indications suivantes:
 
-8
-9
-10
-11
-
-4
-
 a.
 
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
@@ -250,10 +249,20 @@ b.
 
 les tiges de piercing doivent être désignées en tant que telles.
 
+3 Les informations visées aux al. 1 et 2 ainsi que la composition du matériau des bi-
+
+joux piercing doivent être communiquées sur demande au consommateur.
+
+10
+11
+12
+13
+
+4
+
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -261,12 +270,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 Objets destinés à entrer en contact avec le corps humain
 
-817.023.41
-
-3 Les informations visées aux al. 1 et 2 ainsi que la composition du matériau des bi-
-
-joux piercing doivent être communiquées sur demande au consommateur.
 Art. 9
+
+817.023.41
 
 Directives professionnelles
 
@@ -322,21 +328,19 @@ une mention précisant que:
 remise au consommateur,
 2. les lentilles de contact cosmétiques afocales ne sont pas conçues pour
 corriger un défaut de la vue,
-3. les lentilles de contact cosmétiques afocales peuvent diminuer l’ptitude
-à la conduite,
+3. les lentilles de contact cosmétiques afocales peuvent diminuer
+l’aptitude à la conduite,
 4. le port et la forme des lentilles de contact cosmétiques afocales doivent
 être régulièrement contrôlés par le spécialiste,
 5. les lentilles de contact cosmétiques afocales ne remplacent pas les lunettes de protection anti-solaire,
+6. seules doivent être utilisées les lentilles de contact cosmétiques afocales
+provenant d’emballages scellés et non endommagés.
+
 5
 
 817.023.41
 
 Denrées alimentaires et divers objets usuels
-
-6.
-
-seules doivent être utilisées les lentilles de contact cosmétiques afocales
-provenant d’emballages scellés et non endommagés.
 
 3 Les indications requises à l’al. 2 peuvent être remplacées par des pictogrammes
 
@@ -374,17 +378,30 @@ Section 4
 Objets usuels destinés aux nourrissons et aux enfants en bas âge
 Art. 13
 
-Champ d’application et définition12
+Champ d’application et définition14
 
 1 Les dispositions de la présente section s’appliquent aux objets usuels destinés aux
 
 nourrissons et aux enfants en bas âge jusqu’à 36 mois.
 2 Les «articles de puériculture» au sens de la présente section sont des produits
 
-destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.13
+destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.15
+Art. 1416
 
-12
-13
+Exigences s’appliquant aux articles de puériculture en général
+
+1 Les articles de puériculture ne peuvent contenir plus de 0,1 % masse (valeur limite
+
+totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP17), dibutyl
+phtalate (DBP18) et butyl benzyl phtalate (BBP19).
+
+14
+15
+16
+
+17
+18
+19
 
 6
 
@@ -392,24 +409,22 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 1er janv. 2007 (RO 2006 5121).
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du
+présent texte.
+No CAS 117-81-7; no Einecs 204-211-0
+No CAS 84-74-2; no Einecs 201-557-4
+No CAS 85-68-7; no Einecs 201-622-7
 
 Objets destinés à entrer en contact avec le corps humain
 
-Art. 1414
-
 817.023.41
 
-Exigences s’appliquant aux articles de puériculture en général
-
-1 Les articles de puériculture ne peuvent contenir plus de 0,1 % masse (valeur limite
-
-totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP15), dibutyl
-phtalate (DBP16) et butyl benzyl phtalate (BBP17).
 2 Les articles de puériculture qui peuvent être mis en bouche par les nourrissons et
 
 les enfants en bas âge ne peuvent contenir plus de 0,1 % masse (valeur limite totale)
-des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP18), di-isodecyl phtalate (DIDP19) et di-n-octyl phtalate (DNOP20).
-Art. 14a21
+des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP20), di-isodecyl phtalate (DIDP21) et di-n-octyl phtalate (DNOP22).
+Art. 14a23
 
 Tétines pour biberons et sucettes de puériculture
 
@@ -427,7 +442,7 @@ en caoutchouc.
 
 2 Leur teneur en zinc ne peut excéder 0,5 % masse.
 
-Art. 14b22
+Art. 14b24
 
 Bouteilles-biberons
 
@@ -443,37 +458,6 @@ Les objets usuels destinés aux nourrissons et enfants en bas âge sont présum�
 conformes aux exigences de sécurité lorsqu’ils satisfont aux normes énumérées à
 l’annexe 4.
 
-14
-
-15
-16
-17
-18
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du
-présent texte.
-No CAS 117-81-7; no Einecs 204-211-0
-No CAS 84-74-2; no Einecs 201-557-4
-No CAS 85-68-7; no Einecs 201-622-7
-No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
-No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
-No CAS 117-84-0; no Einecs 204.214-7
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
-
-7
-
-817.023.41
-
-Denrées alimentaires et divers objets usuels
-
 Section 5
 
 Inflammabilité et combustibilité des produits textiles
@@ -488,7 +472,27 @@ l’art. 42, al. 1, ODAlOUs.
 2 Elles ne s’appliquent pas aux vêtements de protection destinés à résister à des
 
 conditions thermiques particulières.
+
+20
+21
+22
+23
+24
+
+No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
+No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
+No CAS 117-84-0; no Einecs 204.214-7
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
+
+7
+
+817.023.41
 Art. 17
+
+Denrées alimentaires et divers objets usuels
 
 Définitions
 
@@ -539,14 +543,7 @@ rieure à 2 secondes.
 6 Pendant la durée normale d’utilisation du produit textile, les soins d’entretien ne
 
 doivent pas réduire de façon significative l’effet du traitement ignifuge.
-
-8
-
-Objets destinés à entrer en contact avec le corps humain
-
 Art. 19
-
-817.023.41
 
 Produits textiles difficilement inflammables
 
@@ -555,6 +552,8 @@ Produits textiles difficilement inflammables
 18 échantillons sur 20, la vitesse de propagation de flamme est nulle et que la durée
 de persistance de flamme n’est pas supérieure à 5 secondes. La distance endommagée ne doit pas dépasser 150 mm.
 2 Les vêtements de travail sont réputés «difficilement inflammables» lorsque:
+
+8
 
 a.
 
@@ -569,6 +568,8 @@ c.
 
 la durée d’incandescence est égale ou inférieure à 25 secondes;
 
+Objets destinés à entrer en contact avec le corps humain
+
 d.
 
 la distance endommagée n’excède pas 150 mm;
@@ -578,6 +579,8 @@ e.
 les matériaux d’essai ne fondent pas en gouttant.
 
 Art. 20
+
+817.023.41
 
 Méthodes d’essai
 
@@ -619,15 +622,32 @@ c.
 
 la paraphénylène-diamine.
 
+2 L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par
+
+l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques25.
+
+Section 726
+Cordons et cordons coulissants sur des vêtements d’enfants
+Art. 22a
+1 Les cordons et les cordons coulissants sur des vêtements destinés à des enfants
+
+jusqu’à l’âge de 14 ans doivent être conçus de telle sorte que le risque d’accrochage,
+d’étranglement ou de blessure soit le plus faible possible.
+25
+26
+
+RS 814.81
+Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+
 9
 
 817.023.41
 
 Denrées alimentaires et divers objets usuels
 
-2 L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par
+2 Les cordons et les cordons coulissants visés à l’al. 1 sont présumés conformes aux
 
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques23.
+exigences de sécurité lorsqu’ils satisfont aux normes mentionnées à l’annexe 8a.
 
 Chapitre 3
 
@@ -654,29 +674,82 @@ tant la raison sociale du fabricant ou sa marque déposée.
 
 d’allumettes à détacher, etc.) doivent être fabriqués à partir d’un matériau résistant
 afin de protéger les allumettes contre tout endommagement.
-Art. 25
+Art. 2527
 
 Briquets
 
-1 Le briquet est un dispositif servant à allumer une flamme grâce à une étincelle pro-
+1 Un briquet est un dispositif actionné manuellement en vue de produire une flamme
 
-duite en frottant une pierre à feu ou grâce à l’effet piézo-électrique.
-2 Le combustible peut être de l’essence ou du gaz liquide tel que propane ou butane.
-3 Les briquets sont présumés conformes aux exigences de sécurité lorsqu’ils satis-
+à partir d’étincelles provoquées par le frottement sur une pierre à briquet ou en
+utilisant les effets piézoélectriques. Ils servent en règle générale à allumer volontairement des articles pour fumeurs, tels que cigarettes, cigares ou pipes, ou des matériaux, tels que du papier ou des mèches.
+2 Les combustibles tels que l’essence ou du gaz liquide comme le propane ou le
 
-font aux normes énumérées à l’annexe 9.
+butane peuvent être utilisés.
+3 Les briquets doivent être pourvus d’une sécurité enfants conformément à l’al. 4.
+
+Sont exceptés les briquets rechargeables qui remplissent les conditions suivantes:
+
+27
+28
+
+10
+
+a.
+
+chaque briquet doit être accompagné d’une garantie écrite du fabricant d’une
+durée d’au moins deux ans conformément à la directive 1999/44/CE du
+25 mai 1999 du Parlement européen et du Conseil sur certains aspects de la
+vente et des garanties des biens de consommation28;
+
+b.
+
+les briquets sont conçus de manière à garantir une sécurité d’utilisation prévisible sur une durée de vie (y compris les réparations) d’au moins cinq ans
+et peuvent être réparés et rechargés sur toute leur durée de vie;
+
+c.
+
+les parties non consommables, mais susceptibles de s’user ou de cesser de
+fonctionner en usage continu après la période de garantie, sont accessibles
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+JO L 171 du 7.7.1999, p. 12
+
+Objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+
+en vue de leur remplacement ou de leur réparation dans un service aprèsvente ayant son siège en Suisse ou sur le territoire de la Communauté européenne.
+4 On entend par «briquet de sécurité enfants» un briquet conçu de manière à ne pas
+
+pouvoir, dans des conditions d’utilisation normales ou raisonnablement prévisibles,
+être allumé par des enfants de moins de 51 mois, notamment en raison de la force
+nécessaire pour le faire fonctionner ou en raison de sa conception, de la protection
+de son mécanisme d’allumage, de la complexité ou de la succession des opérations
+nécessaires à son allumage.
+5 Les briquets qui ressemblent à un autre objet attrayant pour un enfant ne peuvent
+être fabriqués, importés et remis. Ce sont par exemple:
+
+a.
+
+les briquets qui resssemblent à des personnages de dessins animés, à des
+jouets, pistolets, montres, téléphones, instruments de musique, véhicules, à
+de la nourriture, à des animaux, au corps humain ou à des parties du corps
+humain; ou
+
+b.
+
+qui jouent des notes de musique, clignotent ou comportent des parties mobiles, etc.
+
+6 Les briquets doivent satisfaire aux normes mentionnées à l’annexe 9.
+
 Art. 26
 
 Articles de farces et attrapes
 
 Les articles de farces et attrapes et les objets analogues ne peuvent contenir de
 substances en quantités telles qu’elles puissent présenter un danger pour la santé. Est
-notamment interdit l’emploi de:24
+notamment interdit l’emploi de:29
 
-23
-24
-
-10
+29
 
 a.
 
@@ -690,15 +763,8 @@ c.
 
 poudre de racine de l’ellébore vert (Helleborus viridis) et de l’ellébore noir
 (Helleborus niger);
-RS 814.81
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-
-Objets destinés à entrer en contact avec le corps humain
 
 d.
-
-817.023.41
 
 poudre de racine du vératre blanc (Veratrum album) et du vératre noir (Veratrum nigrum);
 
@@ -718,6 +784,15 @@ d’ammonium;
 h.
 
 esters volatils de l’acide bromacétique: bromoacétate de méthyle, bromoacétate d’éthyle, bromoacétate de propyle, bromoacétate de butyle.
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+
+11
+
+817.023.41
+
+Denrées alimentaires et divers objets usuels
 
 Chapitre 4
 
@@ -766,43 +841,89 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur la combustibilité25 est abrogée.
+L’ordonnance du 26 juin 1995 sur la combustibilité30 est abrogée.
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
-25
+
+Disposition transitoire de la modification du 15 novembre 200631
+Les objets visés aux art. 14, 14a et 14b peuvent encore être fabriqués et importés
+selon l’ancien droit jusqu’au 16 janvier 2007. Ils peuvent encore être remis aux
+consommateurs jusqu’au 31 mars 2008.
+
+30
+31
+
+12
 
 [RO 1995 3424, 2005 3389 ch. II 3]
+RO 2006 5121
 
-11
+Objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+
+Disposition transitoire de la modification du 7 mars 200832
+1 Les vêtements d’enfants peuvent encore être fabriqués et importés selon l’ancien
+
+droit jusqu’au 31 septembre 2008. Ils peuvent encore être remis aux consommateurs
+jusqu’au 31 mars 2009.
+2 Les
+
+briquets peuvent encore être remis aux consommateurs conformément à
+l’ancien droit jusqu’au 31 décembre 2008.
+
+32
+
+RO 2008 1161
+
+13
 
 817.023.41
 
 Denrées alimentaires et divers objets usuels
 
-Disposition transitoire de la modification du 15 novembre 200626
-Les objets visés aux art. 14, 14a et 14b peuvent encore être fabriqués et importés
-selon l’ancien droit jusqu’au 16 janvier 2007. Ils peuvent encore être remis aux
-consommateurs jusqu’au 31 mars 2008.
+Annexe 133
+(art. 2, al. 2)
 
-26
+Normes techniques s’appliquant à des objets munis
+d’un revêtement qui libère du nickel34
+Numéro
 
-12
+Titre
 
-RO 2006 5121
+Réf. JOCE
+
+SN EN 12472:2005
+
+Méthode de simulation de l’usure et de la
+corrosion pour la détermination du nickel libéré
+par des objets revêtus
+
+2007/C 60/02
+
+33
+34
+
+14
+
+Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
+fax 052 224 54 74; Internet: www.snv.ch).
 
 817.023.41
 
 Objets destinés à entrer en contact avec le corps humain
 
-Annexe 127
+Annexe 1a35
 (art. 5, al. 3, let. a)
 
 Liste des amines aromatiques interdites dans les couleurs
 de tatouage et les couleurs de maquillage permanent
-No CAS28
+No CAS36
 
 Numéro d’index
 
@@ -895,8 +1016,8 @@ o-anisidine
 2,6’-xylidine
 6-amino-2-éthoxynaphthalène
 
-27
-28
+35
+36
 
 612-022-00-3
 611-006-00-3
@@ -911,11 +1032,11 @@ o-anisidine
 612-091-00-X
 612-099-00-3
 
-Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+Anciennement annexe 1. Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006,
+en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-13
+15
 
 817.023.41
 
@@ -926,7 +1047,7 @@ Annexe 2
 
 Liste des colorants interdits dans les couleurs de tatouage
 et les couleurs de maquillage permanent
-Nom CI29
+Nom CI37
 
 N° CAS
 
@@ -1031,9 +1152,9 @@ Solvent Violet 9
 45170:1
 42555:1
 
-29
+37
 
-14
+16
 
 CI = Colour Index.
 
@@ -1059,7 +1180,7 @@ Solvent Yellow 3
 11020
 11160
 
-15
+17
 
 817.023.41
 
@@ -1069,7 +1190,7 @@ Annexe 3
 (art. 10, 11, al. 3, et 12, al. 1)
 
 Normes techniques s’appliquant aux lentilles
-de contact cosmétiques afocales30
+de contact cosmétiques afocales38
 N° de référence
 
 Titre
@@ -1083,9 +1204,9 @@ médicaux
 
 SN EN 980:2003
 
-30
+38
 
-16
+18
 
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
@@ -1098,7 +1219,7 @@ Annexe 4
 (art. 15)
 
 Normes techniques s’appliquant aux objets usuels destinés
-aux nourrissons et aux enfants en bas âge31
+aux nourrissons et aux enfants en bas âge39
 Numéro
 
 Titre
@@ -1131,7 +1252,7 @@ SN EN 12586:1999
 avec rectificatif AC:2002
 SN EN 14350-1:2004
 
-31
+39
 
 2004/C 100/04
 2004/C 100/04
@@ -1142,17 +1263,17 @@ Ces normes peuvent être commandées auprès du Centre suisse d’information po
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
 fax 052 224 54 74, Internet: www.snv.ch).
 
-17
+19
 
 817.023.41
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 532
+Annexe 540
 (art. 20, al. 1)
 
 Normes techniques pour la détermination de la résistance
-des produites textiles au feu33
+des produites textiles au feu41
 Numéro
 
 Titre
@@ -1173,10 +1294,10 @@ pour déterminer le comportement au feu des étoffes pour vêtements
 
 SN EN 1103:2005
 
-32
-33
+40
+41
 
-18
+20
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
@@ -1214,7 +1335,7 @@ d.
 
 fils et tissus destinés à être remis aux consommateurs.
 
-19
+21
 
 817.023.41
 
@@ -1397,7 +1518,7 @@ o-anisidine
 
 200-453-6
 
-20
+22
 
 612-137-00-9
 
@@ -1408,7 +1529,7 @@ Annexe 8
 (art. 21, al. 2)
 
 Normes techniques s’appliquant à la détermination
-des amines aromatiques34
+des amines aromatiques42
 Numéro
 
 Titre
@@ -1430,7 +1551,7 @@ accessibles par l’extraction des fibres
 EN 14362-2:2003
 avec rectificatif AC:2005
 
-34
+42
 
 Réf. JOCE
 
@@ -1442,32 +1563,74 @@ Ces normes peuvent être commandées auprès du Centre suisse d’information po
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
 fax 052 224 54 74, Internet: www.snv.ch).
 
-21
+23
 
 817.023.41
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 9
-(art. 25, al. 3)
+Annexe 8a43
+(art. 22a, al. 2)
 
-Normes techniques s’appliquant aux briquets35
+Autres normes techniques pour les textiles44
 Numéro
 
 Titre
 
 Réf. JOCE
 
-SN EN ISO 9994:2002
+SN EN 14682:2004
+
+Sécurité des vêtements d’enfants – Cordons et
+cordons coulissants – Spécifications
+
+2006/C 171/04
+
+43
+44
+
+24
+
+Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
+fax 052 224 54 74; Internet: www.snv.ch).
+
+Objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+Annexe 945
+(art. 25, al. 6)
+
+Normes techniques s’appliquant aux briquets46
+Numéro
+
+Titre
+
+Réf. JOCE
+
+SN EN ISO 9994:2006
+SN EN 13869:2002
 
 Briquets – Spécifications de sécurité
+Briquets – Briquets de sécurité enfants –
+Exigences de sécurité et méthodes d’essai
 
-2004/C 100/04
+2006/C 171/04
+2006/L 198/41
 
-35
+45
+46
 
-22
+Nouvelle teneur selon le ch. II al. 3 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
+fax 052 224 54 74; Internet: www.snv.ch).
 
-Ces normes peuvent être commandées auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
-fax 052 224 54 74, Internet: www.snv.ch).
+25
+
+817.023.41
+
+26
+
+Denrées alimentaires et divers objets usuels
