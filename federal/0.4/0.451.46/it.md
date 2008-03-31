@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2007-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20070425/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20070425-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19942
 Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
 Entrata in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 1° ottobre 2007)
+(Stato 1° aprile 2008)
 
 Le Parti contraenti,
 Riconoscendo che la fauna selvatica, nelle sue innumerevoli forme, costituisce un
@@ -1236,7 +1236,7 @@ Danaus plexippus
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 1° ottobre 20078
+Campo d’applicazione il 1° aprile 20088
 Stati partecipanti
 
 Ratifica
@@ -1271,18 +1271,18 @@ Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
+Cuba
 Danimarca a *
-Equador
 Egitto
+Equador
 Eritrea
 Filippine
 Finlandia
 Francia*
 Gambia
 Georgia
-Germania
 
 25 maggio
 31 agosto
@@ -1308,7 +1308,7 @@ Germania
 2001 A
 2005 A
 2006 A
-2007
+2007 A
 1990 A
 1991 A
 1991 A
@@ -1363,35 +1363,35 @@ Germania
 25 maggio
 7 gennaio
 17 luglio
+6 novembre
 5 agosto
-21 novembre
 11 febbraio
+21 novembre
 24 novembre
 15 novembre
 3 ottobre
 23 aprile
 14 dicembre
 15 marzo
-31 luglio
 
 1997
 2001
 1983 S
 1999 A
 1990 A
-2007
+2007 A
 2003
 2000 A
+2007 A
+1982
 1982
 2003
-1982
 2004 A
 1993
 1988 A
 1990
 2000 A
 2000 A
-1984
 
 1° luglio
 1997
@@ -1405,9 +1405,10 @@ Germania
 2003
 1° ottobre
 2000
+1° febbraio 2008
+1° novembre 1983
 1° novembre 1983
 1° febbraio 2004
-1° novembre 1983
 1° febbraio 2005
 1° febbraio 1994
 1° gennaio 1989
@@ -1417,8 +1418,6 @@ Germania
 2001
 1° giugno
 2000
-1° ottobre
-1984
 
 8
 
@@ -1427,7 +1426,7 @@ Germania
 Entrata in vigore
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.451.46
 
@@ -1440,6 +1439,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Germania
 Ghana
 Gibuti
 Giordania
@@ -1448,6 +1448,7 @@ Guinea
 Guinea-Bissau
 Honduras
 India
+Iran
 Irlanda
 Isole Cook
 Israele
@@ -1476,15 +1477,14 @@ Nuova Zelanda
 Paesi Bassi*
 Antille olandesi
 Pakistan
+Palau
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo
-Regno Unito*
-Isola di Man
-Romania
 
+31 luglio
 19 gennaio
 6 dicembre
 30 ottobre
@@ -1493,6 +1493,7 @@ Romania
 19 giugno
 9 gennaio
 4 maggio
+13 novembre
 5 agosto
 8 maggio
 17 maggio
@@ -1521,17 +1522,16 @@ Romania
 5 giugno
 5 giugno
 22 settembre
+20 novembre
 20 febbraio
 23 ottobre
 20 marzo
 1° febbraio
 21 gennaio
-23 luglio
-20 agosto
-14 aprile
 
 Entrata in vigore
 
+1984
 1988 A
 2003 A
 2000
@@ -1540,6 +1540,7 @@ Entrata in vigore
 1995 A
 2007 A
 1982
+2007 A
 1983
 2006 A
 1983 A
@@ -1568,15 +1569,15 @@ Entrata in vigore
 1981
 1981
 1987 A
+2007 A
 1989 A
 1998
 1997 A
 1996 A
 1981
-1985
-1992
-1998 A
 
+1° ottobre
+1984
 1° aprile
 1988
 1° novembre 2004
@@ -1590,6 +1591,7 @@ Entrata in vigore
 1° aprile
 2007
 1° novembre 1983
+1° febbraio 2008
 1° novembre 1983
 1° agosto
 2006
@@ -1630,6 +1632,7 @@ Entrata in vigore
 1° novembre 1983
 1° novembre 1983
 1° dicembre 1987
+1° febbraio 2008
 1° maggio
 1989
 1° gennaio 1999
@@ -1638,11 +1641,6 @@ Entrata in vigore
 1° maggio
 1996
 1° novembre 1983
-1° ottobre
-1985
-1° novembre 1992
-1° luglio
-1998
 23
 
 0.451.46
@@ -1656,11 +1654,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito*
+Isola di Man
+Romania
 Ruanda
 Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Siria*
 Slovacchia
 Slovenia
@@ -1680,11 +1682,15 @@ Ungheria
 Uruguay
 Uzbekistan
 
+23 luglio
+20 agosto
+14 aprile
 18 ottobre
 31 agosto
 22 luglio
 4 febbraio
 18 marzo
+11 dicembre
 31 marzo
 14 dicembre
 20 novembre
@@ -1712,11 +1718,15 @@ a
 
 Entrata in vigore
 
+1985
+1992
+1998 A
 2004 A
 2005 A
 2001 A
 2005 A
 1988 A
+2007 A
 2003
 1994 A
 1998 A
@@ -1736,6 +1746,11 @@ Entrata in vigore
 1990 A
 1998 A
 
+1° ottobre
+1985
+1° novembre 1992
+1° luglio
+1998
 1° giugno
 2005
 1° novembre 2005
@@ -1744,6 +1759,8 @@ Entrata in vigore
 2005
 1° giugno
 1988
+1° marzo
+2008
 1° luglio
 2003
 1° marzo
