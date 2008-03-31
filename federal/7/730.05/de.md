@@ -5,29 +5,30 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Gebühren und Aufsichtsabgaben des
-Bundesamtes für Energie
+Verordnung über Gebühren und Aufsichtsabgaben
+im Energiebereich
 
 730.05
 
-(Gebührenverordnung BFE, GebV-BFE)
-vom 22. November 2006 (Stand am 12. Dezember 2006)
+(GebV-En)1
+vom 22. November 2006 (Stand am 1. April 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19161,
-auf Artikel 24 des Energiegesetzes vom 26. Juni 19982,
-auf Artikel 83 des Kernenergiegesetzes vom 21. März 20033,
-auf Artikel 52 Absatz 2 Ziffer 4 des Rohrleitungsgesetzes vom 4. Oktober 19634,
-auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 19915 und
+gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19162,
+auf Artikel 24 des Energiegesetzes vom 26. Juni 19983,
+auf Artikel 83 des Kernenergiegesetzes vom 21. März 20034,
+auf Artikel 21 Absatz 5 und 28 des Stromversorgungsgesetzes vom 23. März 2007 5
+auf Artikel 52 Absatz 2 Ziffer 4 des Rohrleitungsgesetzes vom 4. Oktober 19636,
+auf Artikel 42 des Strahlenschutzgesetzes vom 22. März 19917 und
 auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19976,
+vom 21. März 19978,9
 verordnet:
+6F
 
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 1
@@ -41,35 +42,41 @@ a.
 
 des Bundesamtes für Energie (Bundesamt) und
 
-b.
+b.10
 
-der vom Bundesamt mit dem Vollzug betrauten Organisationen und Personen des öffentlichen und privaten Rechts (andere Vollzugsorgane).
+der im Bereich Energie mit dem Vollzug betrauten Organisationen und Personen des öffentlichen und privaten Rechts (andere Vollzugsorgane).
 
-2 Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie.
-3 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+2 Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie und Stromversor-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
-Art. 2
-
-Verzicht auf Gebühren
-
-Keine Gebühren werden erhoben für die Gewährung von Bundesbeiträgen.
+gung.11
 
 AS 2006 4889
 1
-SR 721.80
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
 2
-SR 730.0
+SR 721.80
 3
-SR 732.1
+SR 730.0
 4
-SR 746.1
+SR 732.1
 5
-SR 814.50
+SR 734.7
 6
-SR 172.010
+SR 746.1
 7
-SR 172.041.1
+SR 814.50
+8
+SR 172.010
+9
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+10
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+11
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
 
 1
 
@@ -77,6 +84,17 @@ SR 172.041.1
 
 Energie
 
+3 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200412.
+4 Vorbehalten bleiben die Artikel 23–25 der Energieverordnung vom 7. Dezember
+
+199813.14
+Art. 2
+
+Verzicht auf Gebühren
+
+Keine Gebühren werden erhoben für die Gewährung von Bundesbeiträgen.
 Art. 3
 
 Gebührenbemessung
@@ -89,8 +107,9 @@ Art. 4
 
 Gebührenermässigung und Gebührenerlass
 
-1 Das Bundesamt kann die Gebühren herabsetzen oder erlassen für:
+1 Das Bundesamt und andere Vollzugsorgane können die Gebühren herabsetzen oder
 
+erlassen für:15
 a.
 
 die Aufsicht über Stauanlagen, soweit diese der Gefahrenabwehr dienen;
@@ -104,8 +123,9 @@ c.
 die Förderung der internationalen oder regionalen Zusammenarbeit beim
 Austausch von Informationen.
 
-2 Es kann die Gebühren aus anderen wichtigen Gründen herabsetzen oder erlassen.
+2 Sie können die Gebühren aus anderen wichtigen Gründen herabsetzen oder erlas-
 
+sen.16
 Art. 5
 
 Gebührenzuschläge
@@ -125,40 +145,51 @@ an Sonn- und Feiertagen sowie während der Nacht geleistete Arbeitsstunden.
 2 Werden Arbeiten bei Dritten in Auftrag gegeben, so kann zusätzlich zu den Aus-
 
 lagen ein Verwaltungszuschlag von 20 Prozent der ordentlichen Gebühr in Rechnung gestellt werden.
-3 Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
-
-Art. 6
-
-Gebührenerhebung durch ein anderes Vollzugsorgan
-
-1 Überträgt das Bundesamt eine Aufgabe an ein anderes Vollzugsorgan, so stellt
-
-dieses Organ die Gebühren selbst in Rechnung, verfügt bei Streitigkeiten über die
-Rechnung und besorgt das Inkasso. Das Bundesamt kann bei der Übertragung einer
-Vollzugsaufgabe bestimmen, dass es die Gebühren selber in Rechnung stellt, insbesondere wenn das andere Vollzugsorgan zur Erhebung der Gebühr nicht in der Lage
-ist.
-2 Das Bundesamt und das andere Vollzugsorgan vereinbaren, welche Anteile der
-
-Gebührenerträge das andere Vollzugsorgan zur Deckung des eigenen Aufwands
-verwenden kann.
+12
+13
+14
+15
+16
 
 2
 
-Gebührenverordnung BFE
+SR 172.041.1
+SR 730.01
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
 
-Art. 7
+Gebühren und Aufsichtsabgaben im Energiebereich
 
 730.05
 
+3 Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
+
+Art. 617
+
+Gebührenerhebung durch ein anderes Vollzugsorgan
+
+1 Sind andere Vollzugsorgane als das Bundesamt mit dem Vollzug betraut, so stellen
+
+diese die Gebühren selbst in Rechnung, verfügen bei Streitigkeiten über die Rechnung und besorgen das Inkasso.
+2 Das Bundesamt kann bei der Übertragung einer Vollzugsaufgabe bestimmen, dass
+
+es die Gebühren selber in Rechnung stellt, insbesondere wenn das andere Vollzugsorgan zur Erhebung der Gebühr nicht in der Lage ist.
+3 Betraut das Bundesamt andere Vollzugsorgane mit dem Vollzug, vereinbaren diese
+
+zwei Parteien, welche Anteile der Gebührenerträge das andere Vollzugsorgan zur
+Deckung des eigenen Aufwands verwenden kann.
+Art. 718
+
 Erhebung von Aufsichtsgebühren und Aufsichtsabgaben
 
-1 Das Bundesamt oder ein vom Bundesamt beauftragtes Vollzugsorgan können vom
+1 Das Bundesamt oder ein anderes Vollzugsorgan können vom Gebührenpflichtigen
 
-Gebührenpflichtigen die Aufsichtsgebühren vierteljährlich erheben.
-2 Das Bundesamt kann vom Abgabepflichtigen die Aufsichtsabgaben vierteljährlich
-
-erheben.
-3 Die definitive Abrechnung erfolgt jeweils mit der vierten Teilrechnung.
+die Aufsichtsgebühren und vom Abgabepflichtigen die Aufsichtsabgaben vierteljährlich erheben.
+2 Die definitive Abrechnung erfolgt jeweils mit der vierten Teilrechnung.
 
 Art. 8
 
@@ -175,6 +206,9 @@ Gebühren im Bereich Wasserkraftnutzung
 
 1 Das Bundesamt erhebt Gebühren namentlich für:
 
+17
+18
+
 a.
 
 die Prüfung von Gesuchen über die Erteilung, Änderung, Erneuerung oder
@@ -188,6 +222,16 @@ c.
 
 Bewilligungen, Verfügungen sowie Dienstleistungen auf der Grundlage des
 Wasserrechtsgesetzes;
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+
+3
+
+730.05
+
+Energie
 
 d.
 
@@ -227,13 +271,7 @@ der Überwachungs- und Wehrreglemente.
 internationalen Werken werden die Aufsichtsgebühren entsprechend dem
 schweizerischen Anteil an der Wasserkraft bemessen; vorbehalten bleiben anders
 lautende staatsvertragliche Vereinbarungen.
-
-3
-
-730.05
 Art. 10
-
-Energie
 
 Gebühren im Bereich allgemeine Energie
 
@@ -257,14 +295,15 @@ Gebühren im Bereich Kernenergie
 
 1 Das Bundesamt erhebt Gebühren namentlich für:
 
+4
+
 a.
 
 Rahmen-, Bau- und Betriebsbewilligungen;
 
 b.
 
-Bewilligungen für den Umgang mit nuklearen Gütern oder radioaktiven
-Abfällen;
+Bewilligungen für den Umgang mit nuklearen Gütern oder radioaktiven Abfällen;
 
 c.
 
@@ -299,6 +338,10 @@ j.
 
 die Umsetzung, Überprüfung und Überwachung von Arbeiten im Zusammenhang mit dem Auswahlverfahren und dem Entsorgungsprogramm;
 
+Gebühren und Aufsichtsabgaben im Energiebereich
+
+730.05
+
 k.
 
 Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle;
@@ -309,8 +352,6 @@ Forschungsprojekte im Zusammenhang mit der Aufsicht über die Kernanlagen;
 
 m. die Aufsicht über die Kernanlagen.
 2 Die Aufsichtsaufgaben umfassen namentlich:
-
-4
 
 a.
 
@@ -344,8 +385,6 @@ h.
 
 Durchführung von Prognoserechnungen;
 
-Gebührenverordnung BFE
-
 i.
 
 Bearbeitung von Ereignissen und Befunden;
@@ -356,19 +395,15 @@ Lizenzierung des Personals von Kernanlagen.
 
 Art. 12
 
-730.05
-
 Aufsichtsabgaben im Bereich Kernenergie
 
 Die durch Gebühren nach Artikel 11 nicht gedeckten Kosten der Aufsichtsbehörde
-für die Beaufsichtigung der Kernanlagen werden durch eine Aufsichtsabgabe
-gedeckt. Sie umfasst namentlich:
+für die Beaufsichtigung der Kernanlagen werden durch eine Aufsichtsabgabe gedeckt. Sie umfasst namentlich:
 a.
 
 die Kosten für:
 1. die Mitwirkung in Kommissionen und internationalen Organisationen;
-2. das Verfolgen des Standes von Wissenschaft und Technik und der
-damit zusammenhängenden Aus- und Weiterbildung;
+2. das Verfolgen des Standes von Wissenschaft und Technik und der damit zusammenhängenden Aus- und Weiterbildung;
 3. die Konkretisierung und Weiterentwicklung der Aufsichtstätigkeit.
 
 b.
@@ -381,6 +416,40 @@ Art. 13
 Gebühren im Bereich Elektrizität
 
 Das Bundesamt erhebt Gebühren namentlich für die Erteilung von Plangenehmigungen.
+Art. 13a19
+
+Gebühren im Bereich Stromversorgung
+
+Das Bundesamt und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich für Verfügungen und Entscheide im Bereich der Stromversorgung.
+19
+
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+
+5
+
+730.05
+
+Energie
+
+Art. 13b20
+
+Aufsichtsabgabe im Bereich Stromversorgung
+
+Das Bundesamt und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die
+Kosten für die:
+a.
+
+Teilnahme am Forum der europäischen Regulatoren;
+
+b.
+
+Teilnahme an Arbeitsgruppen zu internationalen Aufgaben wie Engpassverfahren;
+
+c.
+
+Kontakte mit der Gruppe der europäischen Elektrizitäts- und GasRegulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
+
 Art. 14
 
 Gebühren im Bereich Rohrleitungen
@@ -404,7 +473,7 @@ Entscheide im Zusammenhang mit Bauvorhaben Dritter.
 a.
 
 die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung
-vom 2. Februar 20008 (RLV);
+vom 2. Februar 200021 (RLV);
 
 b.
 
@@ -419,20 +488,9 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 19859 über die Gebühren auf dem Gebiet der
+Die Verordnung vom 30. September 198522 über die Gebühren auf dem Gebiet der
 Kernenergie wird aufgehoben.
-8
-9
-
-SR 746.11
-[AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
-
-5
-
-730.05
 Art. 16
-
-Energie
 
 Änderung bisherigen Rechts
 
@@ -442,10 +500,18 @@ Art. 17
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+20
+21
+22
 
 6
 
-Gebührenverordnung BFE
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+SR 746.11
+[AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
+
+Gebühren und Aufsichtsabgaben im Energiebereich
 
 730.05
 Anhang 1
@@ -550,14 +616,14 @@ die in der Privatwirtschaft üblichen Ansätze für gleichwertige Arbeiten.
 
 8
 
-Gebührenverordnung BFE
+Gebühren und Aufsichtsabgaben im Energiebereich
 
 730.05
 Anhang 2
 (Art. 16)
 
 Änderung bisherigen Rechts
-1. Verordnung vom 3. Juli 200110
+1. Verordnung vom 3. Juli 200123
 über die Gebühren des Bundesamtes für Wasser und Geologie
 2. Abschnitt (Art. 8–11)
 Aufgehoben
@@ -568,7 +634,7 @@ Aufgehoben
 Anhang Ziff. 1–6
 Aufgehoben
 
-2. Energieverordnung vom 7. Dezember 199811
+2. Energieverordnung vom 7. Dezember 199824
 Gliederungstitel vor Art. 27
 ...
 Art. 27
@@ -576,8 +642,8 @@ Aufgehoben
 Art. 28 Sachüberschrift
 Aufgehoben
 
-10
-11
+23
+24
 
 SR 721.803. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 730.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
@@ -586,7 +652,7 @@ SR 730.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 730.05
 
-3. Verordnung vom 2. Februar 200012
+3. Verordnung vom 2. Februar 200025
 über das Plangenehmigungsverfahren für elektrische Anlagen
 Gliederungstitel vor Art. 16
 ...
@@ -595,11 +661,11 @@ Aufgehoben
 Art. 17 Sachüberschrift
 Aufgehoben
 
-4. Rohrleitungsverordnung vom 2. Februar 200013
+4. Rohrleitungsverordnung vom 2. Februar 200026
 Siebter Abschnitt (Art. 29–33)
 Aufgehoben
 
-5. Gebührenverordnung BUWAL vom 3. Juni 200514
+5. Gebührenverordnung BUWAL vom 3. Juni 200527
 Titel
 ...
 Ersetzen von Ausdrücken
@@ -611,9 +677,9 @@ Art. 8a
 Anhang Ziff. 1, 2a Bst. b und c und 8
 ...
 
-12
-13
-14
+25
+26
+27
 
 10
 

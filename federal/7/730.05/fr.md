@@ -5,31 +5,30 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de surveillance dans le domaine de l'énergie (Oémol-En)"
 short: "Oémol-En"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur les émoluments et les taxes de surveillance
-de l’Office fédéral de l’énergie
+Ordonnance sur les émoluments et les taxes de surveillance dans le domaine de l’énergie (Oémol-En)1
 
 730.05
 
-(Ordonnance sur les émoluments de l’OFEN, OEmol-OFEN)
-du 22 novembre 2006 (Etat le 12 décembre 2006)
+du 22 novembre 2006 (Etat le 1er avril 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 52a de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces
-hydrauliques1,
-vu l’art. 24 de la loi fédérale du 26 juin 1998 sur l’énergie2,
-vu l’art. 83 de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire3,
-vu l’art. 52, al. 2, ch. 4, de la loi fédérale du 4 octobre 1963 sur les installations de
-transport par conduites4,
-vu l’art. 42 de la loi fédérale du 22 mars 1991 sur la radioprotection5,
-vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration6,
+vu l’art. 52a de la loi du 22 décembre 1916 sur l’utilisation des forces hydrauliques2,
+vu l’art. 24 de la loi du 26 juin 1998 sur l’énergie3,
+vu l’art. 83 de la loi du 21 mars 2003 sur l’énergie nucléaire4,
+vu les art. 21, al. 5, et 28 de la loi du 23 mars 2007 sur l’approvisionnement en
+électricité 5,
+vu l’art. 52, al. 2, ch. 4 de la loi du 4 octobre 1963 sur les installations de transport
+par conduites6,
+vu l’art. 42 de la loi du 22 mars 1991 sur la radioprotection7,
+vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration8,9
 arrête:
+F
 
 Section 1
 
@@ -46,35 +45,37 @@ a.
 
 de l’Office fédéral de l’énergie (office), et
 
-b.
+b.10 des organisations et personnes de droit public ou privé chargées de l’exécution dans le domaine de l’énergie (autres organes d’exécution).
+2 Elle régit en outre les taxes de surveillance dans le domaine de l’énergie nucléaire
+et de l’approvisionnement en électricité.11
 
-des organisations et personnes de droit public ou privé chargées par l’office
-de l’exécution (autres organes d’exécution).
-
-2 Elle régit en outre les taxes de surveillance dans le domaine de l’énergie nucléaire.
-3 L’ordonnance générale du 8 septembre 2004 sur les émoluments7 s’applique pour
-autant que la présente ordonnance ne contienne aucune réglementation spéciale.
-
-Art. 2
-
-Renonciation aux émoluments
-
-Aucun émolument n’est perçu pour l’octroi de subventions fédérales.
 RO 2006 4889
 1
-RS 721.80
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
 2
-RS 730.0
+RS 721.80
 3
-RS 732.1
+RS 730.0
 4
-RS 746.1
+RS 732.1
 5
-RS 814.50
+RS 734.7
 6
-RS 172.010
+RS 746.1
 7
-RS 172.041.1
+RS 814.50
+8
+RS 172.010
+9
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+10
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+11
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
 
 1
 
@@ -82,6 +83,17 @@ RS 172.041.1
 
 Energie
 
+3 L’ordonnance générale du 8 septembre 2004 sur les émoluments12 s’applique pour
+
+autant que la présente ordonnance ne contienne aucune réglementation spéciale.
+4 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie13 sont réser-
+
+vés.14
+Art. 2
+
+Renonciation aux émoluments
+
+Aucun émolument n’est perçu pour l’octroi de subventions fédérales.
 Art. 3
 
 Calcul des émoluments
@@ -95,8 +107,10 @@ Art. 4
 
 Réduction ou remise des émoluments
 
-1 L’office peut réduire ou remettre les émoluments notamment pour:
+1 L’office
 
+et les autres organes d’exécution peuvent réduire les émoluments ou
+renoncer à en percevoir pour:15
 a.
 
 la surveillance d’ouvrages d’accumulation, pour autant qu’ils servent à limiter des risques;
@@ -110,8 +124,9 @@ c.
 la promotion de l’échange d’informations dans le cadre d’une coopération
 internationale ou régionale.
 
-2 Il peut réduire ou remettre les émoluments pour d’autres justes motifs.
+2 Ils peuvent réduire les émoluments ou renoncer à en percevoir pour d’autres justes
 
+motifs.16
 Art. 5
 
 Suppléments d’émoluments
@@ -119,6 +134,15 @@ Suppléments d’émoluments
 1 Un supplément s’élevant au maximum à 100 % de l’émolument de base peut être
 
 perçu pour:
+
+12
+13
+14
+15
+16
+
+2
+
 a.
 
 des décisions ou des prestations effectuées ou fournies en urgence sur
@@ -129,42 +153,48 @@ b.
 les heures de travail effectuées les dimanches et les jours fériés ainsi que
 pendant la nuit.
 
+RS 172.041.1
+RS 730.01
+Introduit par le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement en
+électricité (RS 734.71).
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+
+Emoluments et taxes de surveillance dans le domaine de l’énergie
+
+730.05
+
 2 Si des travaux sont confiés à des tiers, un supplément administratif de 20 % de
 
 l’émolument de base peut être facturé en sus des débours.
 3 Les suppléments d’émoluments doivent être motivés et indiqués séparément.
 
-Art. 6
+Art. 617
 
 Perception d’émoluments par un autre organe d’exécution
 
-1 Si l’office transfère une tâche à un autre organe d’exécution, ce dernier facture lui-
+1 Si des tâches d’exécution sont confiées à d’autres organes que l’office, ceux-ci
 
-même les émoluments, tranche dans les cas de contestations relatifs aux coûts et se
-charge de l’encaissement. L’office peut décider, au moment du transfert d’une tâche
-d’exécution, de se charger lui-même de la facturation des émoluments, notamment
-lorsque l’autre organe d’exécution n’est pas en mesure de les percevoir.
-2 L’office et l’autre organe d’exécution conviennent de la part des émoluments que
+facturent eux-mêmes les émoluments, tranchent dans les cas de contestation relatifs
+aux coûts et se chargent de l’encaissement.
+2 L’office peut décider, au moment du transfert d’une tâche d’exécution, de se
 
-ce dernier peut utiliser pour couvrir ses propres investissements.
-Art. 7
+charger lui-même de la facturation des émoluments, notamment lorsque l’autre
+organe d’exécution n’est pas en mesure de les percevoir.
+3 Si l’office charge un autre organe de l’exécution, il fixe de concert avec lui la part
+
+du produit des émoluments que l’organe en question peut affecter à la couverture de
+ses frais.
+Art. 718
 
 Perception d’émoluments et de taxes de surveillance
 
-1 L’office ou l’organe d’exécution mandaté par l’office peut percevoir trimestrielle-
+1 L’office ou un autre organe d’exécution peut prélever trimestriellement les émo-
 
-ment les émoluments de surveillance auprès de l’assujetti.
-
-2
-
-Ordonnance sur les émoluments de l'OFEN
-
-730.05
-
-2 L’office peut percevoir trimestriellement les taxes de surveillance auprès de l’assu-
-
-jetti.
-3 Le décompte final est établi en même temps que le quatrième décompte trimestriel.
+luments et les taxes de surveillance.
+2 Un décompte définitif est établi avec le quatrième décompte trimestriel.
 
 Art. 8
 
@@ -186,6 +216,9 @@ Emoluments dans le domaine des droits d’eau
 
 1 L’office perçoit des émoluments notamment pour:
 
+17
+18
+
 a.
 
 l’examen des demandes d’octroi, de modification, de renouvellement ou de
@@ -195,6 +228,17 @@ internationaux et à leurs compléments;
 b.
 
 les décisions relatives au retrait ou à la caducité de ces concessions;
+
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71).
+
+3
+
+730.05
+
+Energie
 
 c.
 
@@ -236,13 +280,7 @@ des consignes d’exploitation et de surveillance des ouvrages d’accumulation.
 3 Pour les aménagements internationaux, les émoluments de surveillance des ouvra-
 
 ges d’accumulation sont calculés proportionnellement aux parts de forces hydrauliques revenant à la Suisse; sont réservées les dispositions contraires des traités internationaux.
-
-3
-
-730.05
 Art. 10
-
-Energie
 
 Emoluments dans le domaine de l’énergie en général
 
@@ -264,6 +302,8 @@ Art. 11
 Emoluments dans le domaine de l’énergie nucléaire
 
 1 L’office perçoit des émoluments notamment pour:
+
+4
 
 a.
 
@@ -299,6 +339,10 @@ h.
 
 les expertises de projets;
 
+Emoluments et taxes de surveillance dans le domaine de l’énergie
+
+730.05
+
 i.
 
 l’organisation d’un service d’urgence interne et le service de piquet;
@@ -318,8 +362,6 @@ les projets de recherche liés à la surveillance des installations nucléaires;
 
 m. la surveillance des installations nucléaires.
 2 Les tâches de surveillance portent notamment sur:
-
-4
 
 a.
 
@@ -350,8 +392,6 @@ g.
 les prises de position relatives aux communications et à l’application des
 mesures;
 
-Ordonnance sur les émoluments de l'OFEN
-
 h.
 
 la réalisation de calculs pronostiques;
@@ -365,8 +405,6 @@ j.
 l’attribution de licences au personnel des installations nucléaires.
 
 Art. 12
-
-730.05
 
 Taxes de surveillance dans le domaine de l’énergie nucléaire
 
@@ -390,6 +428,43 @@ Art. 13
 Emoluments dans le domaine de l’électricité
 
 L’office perçoit des émoluments pour les approbations de plans.
+
+5
+
+730.05
+
+Energie
+
+Art. 13a19
+
+Emoluments dans le domaine de l’approvisionnement en électricité
+
+L’office et la Commission de l’électricité (ElCom) prélèvent des émoluments
+notamment pour leurs décisions dans le domaine de l’approvisionnement en électricité.
+Art. 13b20
+
+Taxe de surveillance dans le domaine de l’approvisionnement
+en électricité
+
+L’office et l’ElCom prélèvent la taxe de surveillance pour la collaboration avec les
+autorités étrangères. La taxe couvre en particulier les dépenses pour:
+a.
+
+la participation au forum des régulateurs européens,
+
+b.
+
+la participation à des groupes de travail sur des tâches internationales telles
+que les procédures à suivre en cas de congestion,
+
+c.
+
+les contacts avec le groupe des régulateurs européens de l’électricité et du
+gaz (ERGEG), avec certains régulateurs et avec la Commission européenne
+concernant des tâches internationales telles que l’élaboration de standards de
+sécurité, de procédures en cas de congestion et de compensation des coûts de
+transit.
+
 Art. 14
 
 Emoluments dans le domaine des installations de transport
@@ -411,12 +486,16 @@ les décisions liées aux projets de construction de tiers.
 
 2 L’Inspection fédérale des pipelines perçoit des émoluments notamment pour:
 
-8
+19
+20
+21
+
+6
 
 a.
 
 la surveillance technique de la construction selon l’art. 18 de l’ordonnance
-du 2 février 2000 sur les installations de transport par conduites (OITC)8;
+du 2 février 2000 sur les installations de transport par conduites (OITC)21;
 
 b.
 
@@ -426,13 +505,13 @@ c.
 
 la participation à la procédure d’approbation de plans.
 
+Introduit par le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement en
+électricité (RS 734.71).
+Introduit par le ch. 1 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement en
+électricité (RS 734.71).
 RS 746.11
 
-5
-
-730.05
-
-Energie
+Emoluments et taxes de surveillance dans le domaine de l’énergie
 
 Section 3
 
@@ -442,8 +521,10 @@ Art. 15
 
 Abrogation du droit en vigueur
 
+730.05
+
 L’ordonnance du 30 septembre 1985 sur les émoluments dans le domaine de
-l’énergie nucléaire9 est abrogée.
+l’énergie nucléaire22 est abrogée.
 Art. 16
 
 Modification du droit en vigueur
@@ -455,15 +536,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-9
-
-6
+22
 
 [RO 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 ch. II 43, 1999 15]
 
+7
+
 730.05
 
-Ordonnance sur les émoluments de l'OFEN
+Energie
 
 Annexe 1
 (art. 3, al. 1)
@@ -533,11 +614,11 @@ avec d’autres Etats
 Les frais encourus par la Division principale de la Sécurité des Installations Nucléaires, par l’office dans le domaine de la sûreté et de l’application des garanties (safeguards) et par la Commission fédérale de la sécurité des installations nucléaires ne
 sont pas inclus dans les présents tarifs et sont prélevés séparément.
 
-7
+8
 
 730.05
 
-Energie
+Emoluments et taxes de surveillance dans le domaine de l’énergie
 
 3. Emoluments dans le domaine des installations de transport par
 conduites
@@ -564,17 +645,18 @@ Les frais de l’Inspection fédérale des pipelines ne sont pas inclus dans les
 tarifs et sont prélevés séparément. Les calculs sont effectués sur la base des tarifs
 pratiqués habituellement dans l’économie privée pour des travaux équivalents.
 
-8
-
-Ordonnance sur les émoluments de l'OFEN
+9
 
 730.05
+
+Energie
+
 Annexe 2
 (art. 16)
 
 Modification du droit en vigueur
 1. Ordonnance du 3 juillet 2001 sur les émoluments
-de l’Office fédéral des eaux et de la géologie10
+de l’Office fédéral des eaux et de la géologie23
 Section 2 (art. 8 à 11)
 Abrogée
 Titre précédant l’art. 12
@@ -584,7 +666,7 @@ Abrogé
 Annexe, ch. 1 à 6
 Abrogés
 
-2. Ordonnance du 7 décembre 1998 sur l’énergie11
+2. Ordonnance du 7 décembre 1998 sur l’énergie24
 Titre précédant l’art. 27
 ...
 Art. 27
@@ -592,20 +674,20 @@ Abrogé
 Art. 28, titre
 Abrogé
 
+23
+24
+
 10
-11
 
 RS 721.803. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 730.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-9
+Emoluments et taxes de surveillance dans le domaine de l’énergie
 
 730.05
 
-Energie
-
 3. Ordonnance du 2 février 2000 sur la procédure d’approbation des
-plans des installations électriques12
+plans des installations électriques25
 Titre précédant l’art. 16
 ...
 Art. 16
@@ -614,11 +696,11 @@ Art. 17, titre
 Abrogé
 
 4. Ordonnance du 2 février 2000 sur les installations
-de transport par conduites13
+de transport par conduites26
 Section 7 (art. 29 à 33)
 Abrogée
 
-5. Ordonnance du 3 juin 2005 sur les émoluments de l’OFEFP14
+5. Ordonnance du 3 juin 2005 sur les émoluments de l’OFEFP27
 Titre
 ...
 Remplacement d’expressions
@@ -626,28 +708,21 @@ Remplacement d’expressions
 Préambule
 ...
 
-12
-13
-14
-
-10
+25
+26
+27
 
 RS 734.25. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 746.11
 RS 814.014. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
-Ordonnance sur les émoluments de l'OFEN
+11
 
 730.05
-
 Art. 8a
 ...
 Annexe, ch. 1, 2a, let. b et c, et 8
 ...
-
-11
-
-730.05
 
 12
 
