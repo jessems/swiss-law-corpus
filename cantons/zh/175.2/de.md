@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/122597/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/122600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer I a. Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit35
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 1
 
@@ -131,7 +131,7 @@ b. den weiteren am Verfahren Beteiligten;
 c.35 anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle Erledigung einer Angelegenheit berührt sind und ein
 schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben;
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 3
 
@@ -195,7 +195,7 @@ versäumten Rechtshandlung zehn Tage.35
 
 § 13. 1 Die Verwaltungsbehörden können für ihre Amtshandlun- VII. Kosten und
 gen Gebühren und Kosten auferlegen. Der Regierungsrat bezeichnet Parteientschädidie kostenpflichtigen Amtshandlungen und die hiefür zu erhebenden gung
-1. VerfahrensGebühren in einer Verordnung16.
+1. VerfahrensGebühren in einer Verordnung17.
 kosten und
 2 Mehrere am Verfahren Beteiligte tragen die Kosten in der Regel Kostenauflage
 entsprechend ihrem Unterliegen. Kosten, die ein Beteiligter durch
@@ -220,7 +220,7 @@ b. wenn er aus einem erledigten und nicht mehr weiterziehbaren
 Verfahren vor einer zürcherischen Verwaltungs- oder Gerichtsbehörde Kosten schuldet;
 c.34 wenn er als zahlungsunfähig erscheint.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 5
 
@@ -317,7 +317,7 @@ besondere finanzielle Auswirkungen hat.
 nung bei der Rekursinstanz schriftlich einzureichen.35
 2 Bei besonderer Dringlichkeit kann die anordnende Behörde die
 Rekursfrist auf fünf Tage abkürzen.35
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 7
 
@@ -419,7 +419,7 @@ bende Wirkung zu, so kann sie zwangsweise vollstreckt werden durch: Zwangsmittel
 a. Schuldbetreibung nach den Vorschriften des Bundesrechtes, wenn
 die Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet
 ist;
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 9
 
@@ -510,7 +510,7 @@ einer Kammer übertragen werden. Sind Entscheide des Regierungsrates angefochten
 § 39.42 1 Das Gesamtgericht besteht aus den vollamtlichen und VIII. Gesamtden teilamtlichen Mitgliedern. Dieses regelt organisatorische und per- gericht
 sonelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 11
 
@@ -614,7 +614,7 @@ Rechtsverletzung geltend gemacht werden.
 Unangemessenheit35
 
 * Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (OS 61, 480).
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 13
 
@@ -715,7 +715,7 @@ lich. Die Beratungen des Gerichtes finden unter Ausschluss der Parteien und der 
 2 Das Verwaltungsgericht kann die Öffentlichkeit aus wichtigen
 Gründen von den Verhandlungen ausschliessen.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 15
 
@@ -776,7 +776,7 @@ in Steuersachen
 I. Zuständigkeit
 
 § 72. Das Verwaltungsgericht ist in Steuersachen letzte Rekursund Beschwerdeinstanz nach den besonderen Bestimmungen der
-Steuergesetzgebung15.
+Steuergesetzgebung16.
 
 16
 
@@ -786,7 +786,7 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 § 73.35 Für Beschwerde, Rekurs und Revision sowie für deren II. Verfahren
 Wirkung, Verfahren und Entscheid gelten die Bestimmungen des
-Steuergesetzes15.
+Steuergesetzes16.
 
 D. Das Verwaltungsgericht als Personalgericht35
 § 74. 1 Mit Beschwerde können personalrechtliche Anordnungen I. Beschwerde
@@ -814,7 +814,7 @@ richtig fest oder sei nicht angemessen.
 einzige Instanz vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten und Körperschaften des kantonalen öffentlichen Rechts, einschliesslich der Schadenersatzforderungen, soweit
 nicht das Beschwerde- oder Disziplinarrekursverfahren offen steht.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 17
 
@@ -910,15 +910,15 @@ e. Ansprüche des Viehbesitzers gegen öffentliche Viehversicherungskassen;
 f.40
 g.35 Streitigkeiten über Rückforderungen von im Enteignungsverfahren abgetretenen Rechten;
 h.32 Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des
-Gemeinwesens nach dem Planungs- und Baugesetz17, dem Abfallgesetz19 und dem Einführungsgesetz zum Gewässerschutzgesetz18;
+Gemeinwesens nach dem Planungs- und Baugesetz18, dem Abfallgesetz20 und dem Einführungsgesetz zum Gewässerschutzgesetz19;
 i.28 Streitigkeiten der Elektrizitätswerke des Kantons Zürich mit den
 Wiederverkäufern über die Verteilung der elektrischen Energie
 im Absatzgebiet sowie mit Selbstversorgern über die Abnahme
-überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes20;
+überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes21;
 34
 k. Streitigkeiten aus verwaltungsrechtlichen Verträgen.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 19
 
@@ -994,26 +994,26 @@ es bestimmt.
 Anordnung aufhebt und eine neue erlässt.
 
 Fünfter Abschnitt: Die Ombudsperson35, 37
-§ 87. 1 Der Kantonsrat wählt die kantonale Ombudsperson und I. Wahl und
-ihre Ersatzleute für eine Amtsdauer von vier Jahren.37 Er bestimmt die BerichtZahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson37 erstattung
+§ 87. 1 Der Kantonsrat wählt die kantonale Ombudsperson und I. Wahl
+ihre Ersatzleute für eine Amtsdauer von vier Jahren.37 Er bestimmt die
+Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson37
 und die Entschädigung der Ersatzleute9.
 2 Ersatzleute amten nur, wenn die Ombudsperson37 ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
-3 Die Ombudsperson erstattet dem Kantonsrat jährlich Bericht
-über ihre Tätigkeit.56
+3 . . .58
+§ 87 a.57 1 Die Ombudsperson ist dem Gesetz über Controlling Controlling und
+und Rechnungslegung (CRG)15 und den Ausführungserlassen des Re- Rechnungslegung, Ausgagierungsrates zu diesem Gesetz unterstellt.
+benbewilligung
+2 Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat
+jährlich eine Übersicht über die Entwicklung der Leistungen und
+Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
+3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG15 gelten sinngemäss.
 § 88. 1 Der Kantonsrat bestimmt den Amtssitz der Ombudsper- II. Sitz und
 Organisation
 son9, 37.
 2 Die Ombudsperson37 bestellt ihre Kanzlei im Rahmen des vom
 Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die
 Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
-3 Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4
-KV2 in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr
-nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.55
-§ 89.56 1 Die Ombudsperson37 prüft, ob die Behörden nach Recht III. Aufgabenbereich
-und Billigkeit verfahren.
-1. Grundsatz
-
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 21
 
@@ -1021,13 +1021,21 @@ und Billigkeit verfahren.
 
 Verwaltungsrechtspflegegesetz (VRG)
 
-2
+3 Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4
+KV2 in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr
+nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.55
 
-Als Behörden gelten
+III. Aufgabenbereich
+1. Grundsatz
+
+§ 89.56 1 Die Ombudsperson37 prüft, ob die Behörden nach Recht
+und Billigkeit verfahren.
+2 Als Behörden gelten
 a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der
 unselbstständigen und der selbstständigen kantonalen Anstalten,
 ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
 b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
+
 2. Ausnahmen
 
 § 90. Der Überprüfung durch die Ombudsperson37 sind entzogen:
@@ -1059,19 +1067,16 @@ Bundes.
 4 Die Ombudsperson37 ist gegenüber Dritten und gegenüber dem
 Beschwerdeführer in gleichem Mass zur Geheimhaltung verpflichtet
 wie die betreffenden Behörden.
-
-3. Erledigung
-
-§ 93. Die Ombudsperson37 ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer Überprüfung kann sie
-a. dem Beschwerdeführer Rat für sein weiteres Verhalten erteilen;
-b. die Angelegenheit mit den Behörden besprechen;
-
 22
 
 Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+§ 93. Die Ombudsperson37 ist nicht befugt, Anordnungen zu tref- 3. Erledigung
+fen. Aufgrund ihrer Überprüfung kann sie
+a. dem Beschwerdeführer Rat für sein weiteres Verhalten erteilen;
+b. die Angelegenheit mit den Behörden besprechen;
 c. nötigenfalls eine schriftliche Empfehlung zuhanden der überprüften Behörde erlassen. Sie stellt diese Empfehlung auch der
 vorgesetzten Verwaltungsstelle, dem Beschwerdeführer und nach
 ihrem Ermessen weiteren Beteiligten und andern daran interessierten kantonalen Behörden zu.
@@ -1099,19 +1104,22 @@ Vorschriften früherer Gesetze und Verordnungen aufgehoben.
 von Gesetzen
 1. Grundsatz
 
-§ 96. Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 2. Gesetz über
-23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom die Streitigkeiten im
-23. Juni 1831 werden aufgehoben.
-Verwaltungsfach und über
-die Konflikte
-
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 23
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
+
+2. Gesetz über
+die Streitigkeiten im
+Verwaltungsfach und über
+die Konflikte
+
+§ 96. Das Gesetz über die Streitigkeiten im Verwaltungsfach vom
+23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom
+23. Juni 1831 werden aufgehoben.
 
 3. Einführungsgesetz zum
 Schweizerischen
@@ -1193,24 +1201,24 @@ LS 101.
 12 LS 271.
 13 LS 321.
 14 LS 413.30.
-15 LS 631.1; LS 632.1.
-16 LS 682; LS 681.
+15 LS 611.
 2
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 25
 
 175.2
-17
+16
 
 Verwaltungsrechtspflegegesetz (VRG)
 
-LS 700.1.
-LS 711.1.
-19 LS 712.1.
-20 LS 732.1.
-21 Obsolet, vgl. SR 954.1.
+LS 631.1; LS 632.1.
+LS 682; LS 681.
+18 LS 700.1.
+19 LS 711.1.
+20 LS 712.1.
+21 LS 732.1.
 22 SR 721.80.
 23 SR 832.10.
 24 Text siehe OS 40, 566 ff.
@@ -1249,9 +1257,7 @@ seit 1. Januar 1996 (OS 53, 46).
 41 Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von
 Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit
 1. Januar 2000 (OS 55, 496).
-42 Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
-vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-18
+17
 
 26
 
@@ -1259,9 +1265,11 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
-43
+42
 
-Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
+Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
+vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+43 Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
 44 Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
@@ -1289,7 +1297,11 @@ Kraft seit 1. Januar 2008.
 1. Januar 2008.
 56 Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit
 1. Januar 2008.
+57 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
+(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+58 Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 27
