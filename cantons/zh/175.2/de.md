@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/175.2-059.html"
+version: "2008-04-01"
+source: "https://zh.odat.ch/cc/175.2-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -688,13 +688,21 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 # Fünfter Abschnitt: Die Ombudsperson[^3][^22]
 
-###### § 87 I. Wahl und Berichterstattung
+###### § 87 I. Wahl
 
 <sup>1</sup> Der Kantonsrat wählt die kantonale Ombudsperson und ihre Ersatzleute für eine Amtsdauer von vier Jahren.[^22] Er bestimmt die Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson[^22] und die Entschädigung der Ersatzleute[^50].
 
 <sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^22] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-<sup>3</sup> Die Ombudsperson erstattet dem Kantonsrat jährlich Bericht über ihre Tätigkeit.[^51]
+<sup>3</sup> ...[^51]
+
+###### § 87a[^52] Controlling und Rechnungslegung, Ausgabenbewilligung
+
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^53] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+
+<sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
+
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^53] gelten sinngemäss.
 
 ###### § 88 II. Sitz und Organisation
 
@@ -702,9 +710,9 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Die Ombudsperson[^22] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
 
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^52] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^53]
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^54] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^55]
 
-###### § 89[^51] III. Aufgabenbereich – 1. Grundsatz
+###### § 89[^56] III. Aufgabenbereich – 1. Grundsatz
 
 <sup>1</sup> Die Ombudsperson[^22] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
 
@@ -757,7 +765,7 @@ Die Inanspruchnahme der Ombudsperson[^22] ist unentgeltlich.
 
 <sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.
 
-###### § 94a[^53] 5. Schweigepflicht
+###### § 94a[^55] 5. Schweigepflicht
 
 <sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 21 StPO[^15].
 
@@ -778,11 +786,11 @@ Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie d
 
 ###### § 97 3. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^54]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^57]
 
 ###### § 98 4. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^54]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^57]
 
 ###### § 99 5. Steuergesetze
 
@@ -792,7 +800,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 6. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^54]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^57]
 
 ###### § 101 II. Übergangsbestimmungen – 1. Anhängige Verfahren
 
@@ -872,9 +880,11 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^48]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
 [^49]: LS 732.1.
 [^50]: LS 176.1.
-[^51]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^52]: LS 101.
-[^53]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^54]: Text siehe OS 40, 566 ff.
-[^55]: Obsolet, vgl. SR 954.1.
-[^56]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^51]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^52]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^53]: LS 611.
+[^54]: LS 101.
+[^55]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^56]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^57]: Text siehe OS 40, 566 ff.
+[^58]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
