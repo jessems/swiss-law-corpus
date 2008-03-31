@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli alimenti speciali"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20070401-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sugli alimenti speciali
 
 817.022.104
 
-del 23 novembre 2005 (Stato 1° aprile 2007)
+del 23 novembre 2005 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5, e 27 capoverso 3 dell’ordinanza
@@ -40,10 +40,8 @@ a.
 corrispondono alle particolari esigenze nutrizionali di persone, le quali, per
 motivi di salute, necessitano di un’alimentazione di altro genere; oppure
 
-b.
-
-contribuiscono a conseguire determinati effetti fisiologico-nutrizionali.
-
+b.2 contribuiscono a conseguire determinati effetti fisiologico-nutrizionali o
+fisiologici.
 2 Sono considerati alimenti speciali:
 
 a.
@@ -52,8 +50,7 @@ gli alimenti poveri di lattosio o privi di lattosio (art. 5);
 
 b.
 
-gli alimenti poveri di sodio o di sale da cucina e molto poveri di sodio o di
-sale da cucina (art. 6);
+...3
 
 c.
 
@@ -67,29 +64,20 @@ e.
 
 gli alimenti privi di glutine (art. 9);
 
-f.
-
-gli alimenti a valore energetico ridotto o scarso (art. 10);
-
-g.
-
-gli alimenti a tenore ridotto di carboidrati (art. 11);
-
-h.
-
-gli alimenti privi di zucchero (art. 12);
-
+f.–h ...4
 i.
 
 gli alimenti adatti per diabetici (art. 13);
 
-j.
-
-gli alimenti arricchiti di proteine (art. 14);
-
 RU 2005 5953
 1
 RS 817.02
+2
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+3
+Abrogata dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+4
+Abrogate dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 1
 
@@ -97,10 +85,7 @@ RS 817.02
 
 Derrate alimentari e oggetti d'uso
 
-k.
-
-gli alimenti ricchi di fibre alimentari (art. 15);
-
+j.–k ...5
 l.
 
 gli alimenti per un’alimentazione mirante al controllo del peso (art. 16);
@@ -119,21 +104,21 @@ p.
 gli alimenti per persone con elevato fabbisogno nutritivo ed energetico
 (art. 20);
 
-q.2 gli alimenti dietetici a fini medici speciali (art. 20a);
-r.3
+q.6 gli alimenti dietetici a fini medici speciali (art. 20a);
+r.7
 
 gli alimenti contenenti estratti di malto (art. 21);
 
-s.4
+s.8
 
 gli integratori alimentari (art. 22);
 
-t.5
+t.9
 
 il lievito alimentare (art. 22a);
 
-u.6 le microalghe (art. 22b);
-v.7 le bevande speciali contenenti caffeina (art. 23).
+u.10 le microalghe e le alghe rosse calcaree (Maerl) (art. 22b);
+v.11 le bevande speciali contenenti caffeina (art. 23).
 Art. 3
 
 Requisiti
@@ -166,24 +151,25 @@ Caratterizzazione
 
 1 Oltre alle indicazioni secondo l’articolo 2 dell’ordinanza del DFI del 23 novembre
 
-20058 sulla caratterizzazione delle derrate alimentari (OCDerr) devono figurare:
-2
-3
-4
+200512 sulla caratterizzazione delle derrate alimentari (OCDerr) devono figurare:
 5
 6
 7
 8
+9
+10
+11
 
 2
 
-Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-Introdotta dal n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-RS 817.022.21
+Abrogate dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Nuovo testo giusta il n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
+Nuovo testo giusta il n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
+Nuovo testo giusta il n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
+Introdotta dal n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
+Introdotta dal n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065). Nuovo testo giusta il
+n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Introdotta dal n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
 
 817.022.104
 
@@ -199,26 +185,16 @@ b.
 
 la dichiarazione del valore nutritivo secondo gli articoli 22–29 OCDerr.
 
-2 Oltre alle indicazioni secondo il capoverso 1, può figurare la menzione «10 g di
-
-carboidrati (compresi i polialcoli) sono contenuti in X g oppure ml».9
+2 ...13
 3 Gli alimenti speciali possono essere caratterizzati con la menzione «dietetico». È
 
 fatta eccezione per gli alimenti per lattanti e gli alimenti di proseguimento nonché
 per gli alimenti per lo svezzamento a base di cereali e altre pappe di complemento.
-4 Gli
+4 e 5 ...14
+6 Sono ammesse le menzioni generali riguardanti la destinazione particolare e le
 
-alimenti speciali che contengono edulcoranti devono recare, accanto alla
-denominazione specifica, la menzione «con edulcorante(i)». Sui prodotti nei quali,
-oltre a edulcoranti, sono state aggiunte anche sorte di zuccheri, deve figurare una
-menzione come «con zucchero ed edulcorante(i)».
-
-5 Gli alimenti speciali che contengono dell’aspartame (E 951) o del sale di asparta-
-
-me-acesulfame (E 962) devono recare la menzione: «contiene una fonte di fenilanilina».
-6 Sono ammesse le menzioni generali alla destinazione particolare e alle speciali
-
-caratteristiche fisiologico-nutrizionali di un alimento speciale.
+speciali caratteristiche fisiologico-nutrizionali o fisiologiche di un alimento speciale
+che possono essere provate scientificamente.15
 
 Sezione 2: Disposizioni speciali
 Art. 5
@@ -236,48 +212,10 @@ b.
 
 al massimo di 2 g per 100 g di sostanza secca.
 
-2 Un alimento è considerato privo di lattosio, quando contiene meno dello 0,5 g di
+2 Un alimento è considerato privo di lattosio quando il prodotto pronto al consumo
 
-lattosio per 100 g o 100 ml di alimento pronto al consumo.10
-Art. 6
-
-Alimenti poveri di sodio o di sale da cucina e molto poveri di sodio o
-di sale da cucina
-
-1 Un alimento è considerato povero di sodio o povero di sale da cucina quando non
-
-contiene più di 0,12 g di sodio o di sale da cucina per 100 g di alimento pronto al
-consumo.
-
-9
-10
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-3
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
-2 I condimenti in polvere, i condimenti e la senape da tavola sono considerati poveri
-
-di sodio o di sale da cucina quando il loro tenore di sodio o l’equivalente tenore di
-sale da cucina non è superiore a 0,36 g per 100 g.
-3 Un alimento è considerato molto povero di sodio o molto povero di sale da cucina
-
-quando non contiene più di 0,04 g di sodio o di sale da cucina per 100 g di alimento
-pronto al consumo.
-4 I condimenti in polvere, i condimenti e la senape da tavola sono considerati molto
-
-poveri di sodio o di sale da cucina quando il loro tenore di sodio o l’equivalente
-tenore di sale da cucina non è superiore a 0,12 g per 100 g.
-5 Il tenore di sodio dell’alimento pronto al consumo deve essere indicato in grammi
-
-per 100 g o per 100 ml.11
+contiene meno di 0,1 g di lattosio per 100 g o 100 ml.16
+Art. 617
 Art. 7
 
 Surrogati di sale commestibile, sale dietetico
@@ -290,7 +228,27 @@ citrico, malico, tartarico, acetico, cloridrico od ortofosforico.
 3 Il tenore di sodio e di potassio dell’alimento pronto al consumo devono essere
 
 indicati in grammi per 100 g o per 100 ml.
+
+12
+13
+14
+15
+16
+17
+
+RS 817.022.21
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+3
+
+817.022.104
 Art. 8
+
+Derrate alimentari e oggetti d'uso
 
 Alimenti poveri di proteine
 
@@ -307,9 +265,9 @@ non supera 1 g per 100 g di sostanza secca.
 
 2 Le paste alimentari povere di proteine possono, a differenza delle paste alimentari
 
-ai sensi dell’ordinanza del DFI del 23 novembre 200512 concernenti i cereali, le
+ai sensi dell’ordinanza del DFI del 23 novembre 200518 concernenti i cereali, le
 leguminose, le proteine vegetali e i loro derivati, contenere anche una percentuale
-variabile di amido o fecola.13
+variabile di amido o fecola.19
 Art. 9
 
 Alimenti privi di glutine
@@ -319,117 +277,34 @@ Alimenti privi di glutine
 glutine (frumento, segale, avena, orzo, ecc.) è stata sostituita con una materia prima
 per sua natura priva di glutine (mais, miglio, riso, patate, grano saraceno, soia, ecc.)
 oppure con una materia prima privata di glutine.
-11
-12
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-RS 817.022.109
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
-
 2 Il contenuto di prolamina (gliadina) non deve superare 10 mg per 100 g di sostanza
 
 secca.
 3 Le paste alimentari prive di glutine possono, a differenza delle paste alimentari ai
 
-sensi dell’ordinanza del DFI del 23 novembre 200514 concernenti i cereali, le leguminose, le proteine vegetali e i loro derivati, essere fabbricate completamente o
-parzialmente con amido o fecola.15
+sensi dell’ordinanza del DFI del 23 novembre 200520 concernenti i cereali, le leguminose, le proteine vegetali e i loro derivati, essere fabbricate completamente o
+parzialmente con amido o fecola.21
 4
 
 Se le paste alimentari prive di glutine sono costituite prevalentemente da amido o
-fecola, ciò deve essere indicato nella denominazione specifica (ad es. pasta alimentare con amido).16
+fecola, ciò deve essere indicato nella denominazione specifica (ad es. pasta alimentare con amido).22
 
-Art. 10
-
-Alimenti a valore energetico ridotto e scarso
-
-1 Un alimento è considerato a valore energetico ridotto (ridotto in calorie) quando il
-
-valore energetico nel prodotto pronto al consumo è ridotto di almeno il 30 per cento
-rispetto all’alimento normale corrispondente.
-2 Un alimento è considerato a valore energetico scarso (povero di calorie) quando il
-
-valore energetico:
-a.
-
-nel prodotto pronto al consumo, rispetto all’alimento normale, è ridotto di
-almeno la metà; e
-
-b.
-
-comporta per 100 g di prodotto pronto al consumo al massimo 210 kJ
-(50 kcal) e per le bevande e le minestre al massimo 84 kJ (20 kcal) per
-100 ml.
-
-3 La riduzione del valore energetico non deve essere ottenuta mediante la riduzione
-
-del tenore di proteine.
-Art. 11
-
-Alimenti a tenore ridotto di carboidrati
-
-Un alimento è considerato a tenore ridotto di carboidrati quando il tenore di carboidrati assimilabili (compresi i polialcoli) nel prodotto pronto al consumo è ridotto
-nella misura seguente rispetto all’alimento normale corrispondente:17
-a.
-
-per il pane, i prodotti cotti al forno e quelli di biscotteria, nonché le paste
-alimentari: di almeno il 30 per cento;
-
-b.
-
-per le altre derrate alimentari; di almeno il 40 per cento.
-
-Art. 12
-
-Alimenti privi di zucchero
-
-1 Un alimento è considerato privo di zucchero quando:
-
-14
-15
-16
-17
-
-RS 817.022.109
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-5
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
-a.
-
-le sorte di zucchero, rispetto all’alimento normale corrispondente, sono state
-tralasciate ed eventualmente sostituite con edulcoranti; e
-
-b.
-
-quando il tenore di sorte di zucchero contenute naturalmente non è superiore
-a 1 g per 100 g di sostanza secca.
-
-2 Un’indicazione come «preserva i denti» o «amico dei denti» è ammessa solo
-
-quando la pertinente caratteristica è dimostrata mediante una perizia medico-dentaria.
+Art. 10 a 1223
 Art. 13
 
 Alimenti adatti per diabetici
 
 Gli alimenti adatti per diabetici devono soddisfare i seguenti requisiti:
+
+18
+19
+20
+21
+22
+23
+
+4
+
 a.
 
 il tenore di grasso non deve essere superiore a quello dell’alimento normale
@@ -439,7 +314,24 @@ b.
 
 non devono contenere i seguenti ingredienti:
 1. glucosio, sciroppo di glucosio, zucchero invertito e disaccaridi,
-2. maltodestrine, tranne quando sono usate come supporto e nella misura
+
+RS 817.022.109
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+RS 817.022.109
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+817.022.104
+
+Alimenti speciali
+
+2.
+
+maltodestrine, tranne quando sono usate come supporto e nella misura
 in cui la proporzione nel prodotto pronto al consumo è al massimo di
 2 per cento in massa;
 
@@ -452,45 +344,7 @@ d.
 
 al posto delle sostanze di cui alle lettere b e c possono essere aggiunti unicamente fruttosio, edulcoranti e polidestrosio.
 
-Art. 14
-
-Alimenti arricchiti di proteine
-
-1 Un alimento è considerato arricchito di proteine quando il tenore di proteine nel
-
-prodotto pronto al consumo è aumentato di almeno il 50 per cento rispetto all’alimento normale corrispondente.
-2 Il tenore di proteine deve essere aumentato con almeno 10 g di proteine equivalenti
-
-dal punto di vista fisiologico-nutrizionale per 100 g di sostanza secca.
-Art. 1518
-
-Alimenti ricchi di fibre alimentari
-
-1 Un alimento è considerato ricco di fibre alimentari quando:
-
-a.
-
-il tenore di fibre alimentari naturali o aggiunte (sostanze di zavorra) nel prodotto pronto al consumo è di almeno il 6 per cento in massa; e
-
-b.
-
-nella razione giornaliera sono contenuti almeno 6 g di tali fibre alimentari.
-
-2 Per le bevande ricche di fibre alimentari è sufficiente un tenore di 6 g nella razione
-
-giornaliera.
-
-18
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
-
+Art. 14 e 1524
 Art. 16
 
 Alimenti per un’alimentazione mirante al controllo del peso
@@ -526,7 +380,7 @@ b.
 per i prodotti sostitutivi di uno o più pasti: «pasto per un’alimentazione
 mirante al controllo del peso».
 
-6 In deroga all’articolo 29 OCDerr19, il valore energetico e il tenore di proteine,
+6 In deroga all’articolo 29 OCDerr25, il valore energetico e il tenore di proteine,
 
 carboidrati, lipidi e il tenore di ogni sale minerale e vitamina elencati nell’allegato 1
 vanno indicati in quantità specifica del prodotto pronto all’uso proposto per il consumo. Nel caso di prodotti sostitutivi di uno o più pasti, oltre all’indicazione del
@@ -534,13 +388,22 @@ tenore, l’indicazione relativa alle vitamine e ai sali minerali deve pure esse
 7 Oltre alle indicazioni specificate nell’articolo 4 capoverso 1, l’etichettatura dei
 
 prodotti in questione deve recare le menzioni seguenti:
-
-19
-
 a.
+
+24
+25
 
 se necessario, il modo d’uso corretto e una menzione sull’importanza della
 sua applicazione;
+
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+RS 817.022.21
+
+5
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -565,42 +428,45 @@ e.
 per i prodotti sostitutivi di uno o più pasti, l’indicazione relativa al fatto che
 avranno l’effetto desiderato solo nell’ambito di una dieta ipocalorica e che,
 in tale ambito, vanno integrati con altri alimenti.
-RS 817.022.21
-
-7
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
 
 8 Sono vietati riferimenti a un lasso di tempo entro il quale ci si può attendere un
 
 calo ponderale o all’entità di tale calo, nonché a una diminuzione della percezione
 dell’appetito o a un marcato aumento del senso di sazietà.
-Art. 17
+Art. 1726
 
-Alimenti per lattanti
+Alimenti per lattanti: definizione e requisiti
 
-1 Gli alimenti per lattanti sono derrate alimentari destinate all’alimentazione speciale
+1 Gli alimenti per lattanti sono derrate alimentari destinate alla particolare alimen-
 
-di lattanti sani (bambini di meno di 12 mesi) durante i primi da quattro a sei mesi di
-vita, che sono in grado di soddisfare da sole il fabbisogno nutritivo di tale categoria
-di persone.
-2 Agli alimenti per lattanti sono applicabili i seguenti requisiti:
+tazione di lattanti sani (bambini di meno di 12 mesi) durante i primi mesi di vita, che
+sono in grado di soddisfare da sole il fabbisogno nutritivo dei lattanti fino
+all’introduzione di adeguate pappe di complemento.
+2
+
+Un prodotto che non costituisce di per sé un alimento per lattanti ai sensi del capoverso 1 non può essere messo in commercio o distribuito come tale.
+
+3 Agli alimenti per lattanti sono applicabili i seguenti requisiti:
+
+26
+
+6
 
 a.
 
-la composizione deve soddisfare i requisiti di cui all’allegato 2;
+sono fabbricati con:
+1. le fonti proteiche definite nell’allegato 2 numero 2, e
+2. altri ingredienti, la cui idoneità alla particolare alimentazione dei lattanti sin dalla nascita è dimostrata da dati scientifici generalmente riconosciuti;
 
 b.
 
-sono fabbricati con le fonti proteiche menzionate nell’allegato 2 e, se del
-caso, con altri ingredienti, la cui idoneità alla particolare alimentazione dei
-lattanti sin dalla nascita è dimostrata da dati scientifici generalmente riconosciuti;
+la composizione deve soddisfare i requisiti di cui all’allegato 2;
 
 c.
 
-devono essere osservati i divieti e le limitazioni stabiliti nell’allegato 2;
+le fonti proteiche dell’alimentazione per lattanti a base di idrolizzati proteici
+del siero di latte che presentano un tenore proteico inferiore a 0,56 g/kJ
+(2,25 g/100 kcal) devono soddisfare le specificazioni di cui all’allegato 2a;
 
 d.
 
@@ -609,104 +475,223 @@ acqua potabile;
 
 e.
 
-per la fabbricazione possono essere aggiunte unicamente le sostanze nutritive di cui all’allegato 3.
-
-3 La
-
-denominazione specifica è «alimenti per lattanti». Gli alimenti per lattanti
-fabbricati esclusivamente con proteine del latte devono essere designati come «alimenti lattei per lattanti».
-
-4 Le indicazioni sull’imballaggio, l’etichetta o il prospetto allegato devono contenere
-
-le informazioni necessarie per l’impiego corretto. Oltre alle indicazioni di cui
-all’articolo 4 capoverso 1 bisogna menzionare:
-a.
-
-un’indicazione come «avvertimento importante», seguita da un cenno alla
-superiorità dell’allattamento al seno e dalla raccomandazione di usare il prodotto unicamente su consiglio di specialisti nel campo della medicina o
-dell’alimentazione oppure di altre persone competenti nella cura dei lattanti;
-
-b.
-
-per gli alimenti per lattanti non arricchiti con ferro, l’indicazione che il fabbisogno totale di ferro, nella somministrazione ai lattanti di oltre 4 mesi,
-deve essere coperto con altre fonti complementari;
-
-c.20 la quantità media di tutti i sali minerali e le vitamine dell’allegato 2 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di preparazione pronta al consumo;
-d.
-
-20
-
-8
-
-le istruzioni per la corretta preparazione dell’alimento, nonché un avvertimento sulle ripercussioni dannose alla salute di una preparazione inadeguata.
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
+per la fabbricazione possono essere aggiunte unicamente le sostanze nutritive di cui all’allegato 3. Se possono essere utilizzate anche come additivi, a
+queste sostanze si applicano i criteri di purezza di cui all’allegato 8 dell’orNuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 817.022.104
 
 Alimenti speciali
 
-5 Si può rinunciare all’indicazione della parte percentuale di vitamine e di sostanze
+dinanza del DFI del 23 novembre 200527 sugli additivi e, se questi mancano,
+si applicano i criteri di purezza riconosciuti dai servizi internazionali.
+4 L'idoneità come alimenti per lattanti dei seguenti prodotti deve essere dimostrata
 
-minerali della dose giornaliera raccomandata.
-6 Sull’imballaggio, sull’etichetta oppure sui prospetti allegati possono essere fatte
+da studi eseguiti in base alle raccomandazioni generalmente riconosciute emanate da
+cerchie specializzate relative alla pianificazione e all'esecuzione di tali studi:
+a. prodotti a base di proteine del latte di cui all’allegato 2 numero 22 con un
+tenore proteico compreso tra 0,45 g/100 kJ (1,8 g/100 kcal) e 0,5 g/100 kJ
+(2 g/100 kcal);
+b. prodotti a base di idrolizzati proteici di cui all’allegato 2 numero 23 con un
+tenore proteico compreso tra 0,45 g/100 kJ (1,8 g/100 kcal) e 0,56 g/100 kJ
+(2,25 g/100 kcal).
+Art. 17a28
 
-affermazioni pubblicitarie sulla particolare composizione di un alimento per lattanti
-unicamente nei casi contemplati dall’allegato 4 ed alle condizioni ivi fissate.
-7 L’imballaggio non deve recare né immagini né testi che idealizzano il prodotto; in
-particolare, non devono essere raffigurati bambini.
+Alimenti per lattanti: caratterizzazione
 
-Art. 18
+1 La denominazione specifica degli alimenti per lattanti è «alimenti per lattanti».
+2 Gli alimenti per lattanti che sono fabbricati esclusivamente a partire da proteine del
 
-Alimenti di proseguimento
+latte devono essere denominati «latte per lattanti».
+3 In aggiunta alle indicazioni previste secondo l’articolo 4 capoverso 1, le indica-
 
-1 Gli alimenti di proseguimento sono derrate alimentari destinate all’alimentazione
-
-speciale di lattanti sani di oltre quattro mesi di vita, costituenti il principale elemento
-liquido dell’alimentazione progressivamente diversificata di tale categoria di persone.
-2 Agli alimenti di proseguimento sono applicabili i seguenti requisiti:
-
+zioni che figurano sull’imballaggio o sull’etichetta devono contenere:
 a.
 
-la composizione deve soddisfare i requisiti di cui all’allegato 5;
+un’indicazione secondo cui il prodotto è idoneo alla particolare alimentazione dei lattanti sin dalla nascita, quando essi non sono allattati al seno;
 
 b.
 
-gli alimenti di proseguimento sono fabbricati con:
-1. le fonti proteiche menzionate nell’allegato 5, e
-2. se del caso, con altri ingredienti, la cui idoneità alla particolare alimentazione dei lattanti di età superiore a quattro mesi è dimostrata da dati
-scientifici generalmente riconosciuti;
+un’indicazione sulla quantità media di tutti i sali minerali e le vitamine di cui
+all’allegato 2 ed eventualmente della colina, dell’inositolo e della L-carnitina
+per 100 ml di preparazione pronta al consumo;
 
 c.
 
-devono essere osservati i divieti e le limitazioni stabiliti nell’allegato 5;
+le istruzioni per preparare, conservare e smaltire correttamente il prodotto,
+nonché un avvertimento sui pericoli per la salute di una preparazione e di
+una conservazione inadeguati;
 
 d.
 
-gli alimenti di proseguimento possono essere aggiunte unicamente le sostanze nutritive di cui all’allegato 3.
+le informazioni necessarie per l’impiego corretto del prodotto; queste devono essere formulate in modo tale da non scoraggiare l'allattamento al seno;
 
-3 La denominazione specifica è «alimento di proseguimento». Un alimento di proseguimento fabbricato esclusivamente con proteine del latte deve essere designato
-come «latte di proseguimento».
-4 Le indicazioni sull’imballaggio, sull’etichetta o sui prospetti allegati devono forni-
+e.
 
-re le informazioni necessarie per il corretto uso del prodotto. Oltre alle indicazioni
-secondo l’articolo 4 capoverso 1 devono figurare:
+un’indicazione come «avvertimento importante», seguita:
+1. da un’indicazione sulla superiorità dell’allattamento al seno rispetto agli
+alimenti per lattanti, e
+2. dalla raccomandazione di usare il prodotto unicamente su consiglio di
+specialisti indipendenti nel campo della medicina o dell’alimentazione
+oppure della cura dei lattanti e dei bambini in tenera età.
+
+4 L’indicazione sull’imballaggio o sull’etichetta può contenere la quantità media di
+
+sostanze nutritive elencate nell’allegato 3 per 100 ml di prodotto pronto al consumo,
+sempre che una tale indicazione non sia già stata apposta in base all’articolo 17a
+capoverso 3 lettera b.
+
+27
+28
+
+RS 817.022.31
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+7
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+5 Sull’imballaggio,
+
+sull’etichetta oppure sui prospetti allegati possono figurare
+indicazioni sul valore nutritivo e sulla salute unicamente nei casi contemplati
+dall’allegato 4 ed alle condizioni ivi fissate.
+
+6 L’impiego di termini quali «umanizzato», «maternizzato», «adattato» e analoghi è
+
+inammissibile.
+7 Gli alimenti per lattanti vanno caratterizzati in modo tale che il consumatore possa
+
+differenziarli chiaramente dagli alimenti di proseguimento.
+8 Sull’imballaggio, sull’etichetta e sui prospetti allegati non devono essere apposti né
+
+immagini né testi che idealizzino il prodotto; in particolare non possono esservi
+raffigurati bambini.
+9 I capoversi 3 lettere d ed e, nonché 5–8 si applicano per analogia anche al confe-
+
+zionamento, alla presentazione e alla pubblicità dei prodotti.
+Art. 17b29
+
+Alimenti per lattanti: obbligo di comunicazione
+
+1 Chi, in qualità di fabbricante o importatore, intende mettere in commercio un
+
+alimento per lattanti deve comunicarlo all’UFSP.
+2 Con la comunicazione va presentato un imballaggio o un'etichetta originali o le
+
+rispettive stampe laser.
+Art. 1830
+
+Alimenti di proseguimento: definizione e requisiti
+
+1 Gli alimenti di proseguimento sono derrate alimentari destinate alla particolare
+
+alimentazione dei lattanti sani di età superiore ai 6 mesi, successivamente all’introduzione di un’adeguata alimentazione complementare, e ai bambini in tenera età (tra
+1 e 3 anni) e costituiscono il principale elemento liquido dell’alimentazione progressivamente diversificata di questi lattanti.
+2 Agli alimenti di proseguimento si applicano i seguenti requisiti:
+
+29
+30
+31
+
+8
+
 a.
 
-l’indicazione che l’alimento deve costituire solo parte di una nutrizione mista e che esso non deve venir usato in sostituzione del latte materno durante i
-primi quattro mesi di vita;
+sono fabbricati con:
+1. le fonti proteiche definite nell’allegato 5 numero 2, e
+2. altri ingredienti, la cui idoneità alla particolare alimentazione dei lattanti di età superiore a 6 mesi e dei bambini in tenera età è dimostrata da
+dati scientifici riconosciuti;
 
-b.21 la quantità media di ogni sale minerale e di ogni vitamina di cui all’allegato 5 ed eventualmente di colina, inositolo, L-carnitina e taurina per 100 ml di
-preparato pronto al consumo;
+b.
+
+la composizione deve soddisfare i requisiti di cui all’allegato 5;
+
 c.
 
-21
+devono essere pronti al consumo dopo l’aggiunta di acqua potabile;
 
-le istruzioni per la corretta preparazione dell’alimento, nonché un avvertimento sulle ripercussioni dannose alla salute di una preparazione inadeguata.
+d.
 
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
+possono esservi aggiunte soltanto le sostanze nutritive di cui all’allegato 3.
+Se possono essere utilizzate anche come additivi, a queste sostanze si applicano i criteri di purezza di cui all’allegato 8 dell’ordinanza del DFI del
+23 novembre 200531 sugli additivi e, se questi mancano, si applicano i criteri
+di purezza riconosciuti dai servizi internazionali.
+
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+RS 817.022.21
+
+817.022.104
+
+Alimenti speciali
+
+Art. 18a32
+
+Alimenti di proseguimento: caratterizzazione
+
+1 La denominazione specifica degli alimenti di proseguimento è «alimento di prose-
+
+guimento».
+2 Gli alimenti di proseguimento fabbricati esclusivamente con proteine del latte
+
+devono essere denominati «latte di proseguimento».
+3 Oltre
+
+alle indicazioni di cui all’articolo 4 capoverso 1, sull’imballaggio o
+sull’etichetta occorre:
+a.
+
+indicare che il prodotto:
+1. è idoneo alla particolare alimentazione dei lattanti a partire da un’età di
+6 mesi almeno,
+2. deve costituire soltanto parte di un’alimentazione mista, e
+3. non deve venir utilizzato in sostituzione del latte materno durante i primi 6 mesi di vita;
+
+b.
+
+indicare che la decisione di iniziare con la pappa di complemento, anche nei
+casi in cui eccezionalmente tale alimentazione sia iniziata prima dei 6 mesi,
+va presa soltanto:
+1. su consiglio di specialisti indipendenti nel campo della medicina o
+dell’alimentazione oppure della cura dei lattanti e dei bambini in tenera
+età, e
+2. tenuto conto delle necessità di ciascun lattante per quanto concerne la
+crescita e lo sviluppo;
+
+c.
+
+indicare la quantità media di ogni sale minerale e di ogni vitamina di cui
+all’allegato 5 ed eventualmente della colina, dell’inositolo e della L-carnitina
+per 100 ml di preparato pronto al consumo;
+
+d.
+
+fornire istruzioni su come preparare, conservare e smaltire correttamente il
+prodotto, nonché un avvertimento sui pericoli per la salute di una preparazione e di una conservazione inadeguati;
+
+e.
+
+fornire le informazioni necessarie per l’impiego corretto del prodotto; queste
+devono essere formulate in modo tale da non scoraggiare l’allattamento al
+seno.
+
+4 Può inoltre essere indicata la quantità di sostanze nutritive di cui all’allegato 3 per
+
+100 ml di prodotto pronto al consumo sempre che tale indicazione non sia già fornita
+in applicazione del capoverso 3 lettera c.
+5 Oltre all’indicazione della quantità di vitamine e sali minerali può essere indicata
+la quota percentuale dei valori di riferimento di cui all’allegato 6.
+6 L'impiego di termini quali «umanizzato», «maternizzato», «adattato» e analoghi è
+
+inammissibile.
+7 Gli alimenti di proseguimento vanno caratterizzati in modo tale che il consumatore
+
+possa differenziarli chiaramente dagli alimenti per lattanti.
+32
+
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 9
 
@@ -714,10 +699,9 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
-5 Oltre alle indicazioni relative al tenore in vitamine e sali minerali, possono figurare
+8 I capoversi 3 lettera e, 6 e 7 si applicano per analogia anche al confezionamento,
 
-indicazioni espresse in percentuale dei valori di riferimento specificati nell’allegato 6, purché le quantità presenti siano pari ad almeno il 15 per cento dei valori di
-riferimento.
+alla presentazione e alla pubblicità dei prodotti.
 Art. 19
 
 Alimenti per lo svezzamento a base di cereali e altre pappe
@@ -726,7 +710,19 @@ di complemento per lattanti e bambini in tenera età
 1 Gli alimenti per lo svezzamento a base di cereali e le altre pappe di complemento
 
 per lattanti e bambini in tenera età sono alimenti che corrispondono alle particolari
-esigenze nutrizionali di lattanti e bambini sani in età compresa tra 4 mesi e 3 anni.
+esigenze nutrizionali di lattanti e bambini sani in età compresa tra 4 mesi e 3 anni:
+a.
+
+durante lo svezzamento dei lattanti;
+
+b.
+
+come pappa di complemento per bambini in tenera età; o
+
+c.
+
+per il loro graduale passaggio all’alimentazione normale.33
+
 2 Non è considerato pappa di complemento il latte destinato a lattanti e bambini in
 
 tenera età.
@@ -778,16 +774,20 @@ oligoelementi, valgono le quantità massime di cui all’allegato 10.
 7 Oltre alle indicazioni secondo l’articolo 4 capoverso 1, le indicazioni sull’imbal-
 
 laggio, l’etichetta o il prospetto allegato devono contenere le seguenti informazioni:
-a.
+33
 
 10
 
-una menzione che indichi a partire da quale età è possibile usare il prodotto,
-tenuto conto della sua composizione, della costituzione o di altre caratteristiche particolari;
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 817.022.104
 
 Alimenti speciali
+
+a.
+
+una menzione che indichi a partire da quale età è possibile usare il prodotto,
+tenuto conto della sua composizione, della costituzione o di altre caratteristiche particolari;
 
 b.
 
@@ -853,11 +853,6 @@ sostanze rilevanti per le persone con un elevato fabbisogno nutritivo o energeti
 devono tenere conto della perdita di sostanze nutritive caratteristica per queste
 persone. Le bevande contenenti elettroliti devono contenere i sali minerali più
 importanti presenti nel sudore, come sodio, potassio, calcio o magnesio.
-5 Nei preparati contenenti proteine e aminoacidi è permesso l’impiego di proteine
-
-animali o vegetali di alto valore biologico. Le miscele devono soddisfare i requisiti
-di cui all’allegato 11 numero II.
-6 I preparati combinati sono forme miste dei prodotti secondo i capoversi 3–5.
 
 11
 
@@ -865,6 +860,11 @@ di cui all’allegato 11 numero II.
 
 Derrate alimentari e oggetti d'uso
 
+5 Nei preparati contenenti proteine e aminoacidi è permesso l’impiego di proteine
+
+animali o vegetali di alto valore biologico. Le miscele devono soddisfare i requisiti
+di cui all’allegato 11 numero II.
+6 I preparati combinati sono forme miste dei prodotti secondo i capoversi 3–5.
 7 L’ammissibilità degli additivi e le loro quantità massime sono disciplinate negli
 
 allegati 12, 13 e 14.
@@ -872,14 +872,14 @@ allegati 12, 13 e 14.
 
 popolazione, il tenore di vitamine nella razione giornaliera può ammontare fino al
 300 per cento del tenore secondo l’allegato 13. Per la vitamina A è permesso soltanto un iperdosaggio fino al 200 per cento, per la vitamina D fino al 150 per cento
-della dose giornaliera raccomandata.22
+della dose giornaliera raccomandata.34
 9 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
-sostanze nutritive, elencati nell’allegato 14.23
+sostanze nutritive, elencati nell’allegato 14.35
 10 L’Ufficio federale della sanità pubblica (UFSP) può autorizzare, su richiesta,
 ulteriori additivi. Esso verifica l’ineccepibilità per la salute, l’idoneità, la caratterizzazione e la pubblicità degli additivi in questione. L’articolo 6 capoversi 1 e 4 ODerr
-è applicabile per analogia.24
-11 La denominazione specifica è retta dall’articolo 3 capoverso 3 lettera a OCDerr25.
+è applicabile per analogia.36
+11 La denominazione specifica è retta dall’articolo 3 capoverso 3 lettera a OCDerr37.
 12 Oltre alle indicazioni di cui all’articolo 4 capoverso 1, gli alimenti per persone con
 
 un elevato fabbisogno nutritivo o energetico devono comprendere:
@@ -891,13 +891,42 @@ b.
 
 le istruzioni per l’uso.
 
-13 La caratterizzazione e la pubblicità degli additivi sono rette dall’allegato 12.
+13 La caratterizzazione e la pubblicità degli additivi sono disciplinate
+dall’allegato 12, la denominazione delle vitamine, dei sali minerali e di altre sostanze nutritive dall’allegato 13.38
 14 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 di conservabilità.
 15 Le bevande con un’osmolarità di 250–340 mOsmol per litro possono essere
 designate come isotoniche.
+16 In alternativa agli articoli 26 capoverso 4 e 29 capoverso 3 OCDerr39, per gli
+alimenti di complemento possono essere indicati il valore energetico e il tenore di
+sostanze nutritive o componenti di sostanze nutritive, come pure le percentuali
+presenti nella razione giornaliera rispetto all’apporto giornaliero raccomandato.40
+34
+35
+36
+37
+38
+39
+40
 
-Art. 20a26
+12
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo del per. 2 e 3 giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal
+1° gen. 2007 (RU 2006 4919).
+RS 817.022.21
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+RS 817.022.21
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+817.022.104
+
+Alimenti speciali
+
+Art. 20a41
 
 Alimenti dietetici a fini medici speciali
 
@@ -907,33 +936,11 @@ alimenti dietetici destinati a fini medici speciali s’intendono alimenti che
 rispondono alle particolari esigenze nutrizionali delle persone seguenti:
 a.
 
-22
-23
-24
-25
-26
-
-12
-
 pazienti che presentano alterazioni, disturbi o disordini della capacità di
 assunzione, digestione, assorbimento, metabolismo o escrezione di alimenti
 comuni o di determinate sostanze nutritive ivi contenute (compresi i metaboliti);
 
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Nuovo testo del per. 2 e 3 giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal
-1° gen. 2007 (RU 2006 4919).
-RS 817.022.21
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-Alimenti speciali
-
 b.
-
-817.022.104
 
 pazienti che hanno esigenze nutrizionali diverse dettate da motivi medici alle
 quali non è possibile rispondere con una modifica del normale regime alimentare, altri alimenti speciali o una combinazione di entrambi.
@@ -978,25 +985,28 @@ alimento dietetico destinato a fini medici speciali che non soddisfa i requisiti
 all’allegato 14a, necessita di un’autorizzazione dell’UFSP. Quest’ultimo ne verifica
 l’ineccepibilità per la salute, l’idoneità, la caratterizzazione e la pubblicità.
 7 La denominazione specifica è «alimento dietetico a fini medici speciali».
-8 Oltre alle indicazioni secondo l’articolo 2 dell’OCDerr 27 devono figurare:
+41
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+13
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+8 Oltre alle indicazioni secondo l’articolo 2 dell’OCDerr 42 devono figurare:
 
 a.
-
-27
 
 l’indicazione del valore energetico disponibile, espresso in kJ e kcal, il tenore di proteine, carboidrati e lipidi, nonché l’indicazione del tenore medio di
 tutti i sali minerali e tutte le vitamine contenuti nel prodotto di cui
 all’allegato 14a, per 100 g o 100 ml di prodotto destinato alla vendita o, se
 del caso, per 100 g o 100 ml di prodotto pronto al consumo secondo le istruzioni del fabbricante; tale informazione può essere fornita anche per razione
 somministrata;
-RS 817.022.21
 
-13
-
-817.022.104
 b.
-
-Derrate alimentari e oggetti d'uso
 
 a scelta l’indicazione del tenore delle componenti di proteine, carboidrati e
 lipidi o di altre sostanze nutritive e dei relativi componenti, sempre che questa informazione sia necessaria per il corretto uso del prodotto, per 100 g o
@@ -1013,7 +1023,7 @@ d.
 informazioni sull’origine e la natura delle proteine o degli idrolisati proteici
 presenti nel prodotto;
 
-e.28 la menzione «Indicato per il regime alimentare di…» completata dal nome
+e.43 la menzione «Indicato per il regime alimentare di…» completata dal nome
 della malattia, del disturbo o dello stato patologico ai quali il prodotto è destinato;
 f.
 
@@ -1033,6 +1043,12 @@ via parenterale.
 9 L’imballaggio o l’etichetta deve recare le seguenti indicazioni, precedute dalla
 
 dicitura «Avvertenza importante» (o da una formulazione equivalente):
+
+42
+43
+
+14
+
 a.
 
 la menzione che il prodotto deve essere utilizzato sotto sorveglianza medica;
@@ -1051,6 +1067,13 @@ d.
 se del caso, la menzione che il prodotto può comportare rischi per la salute
 se consumato da persone che non presentano la malattia, il disturbo o lo stato patologico specifici ai quali il prodotto è destinato.
 
+RS 817.022.21
+Nuovo testo giusta il n. I dell’O del DFI del 16 mar. 2007 (RU 2007 1065).
+
+817.022.104
+
+Alimenti speciali
+
 Art. 21
 
 Alimenti contenenti estratti di malto
@@ -1065,22 +1088,12 @@ alla sostanza secca, e almeno 10 g di estratto di malto nella razione giornalier
 
 contengono latte e che devono essere mescolati con acqua, il tenore minimo di
 estratto di malto si riferisce alla sostanza secca senza i componenti del latte.
-28
-
-14
-
-Nuovo testo giusta il n. I dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
-
-817.022.104
-
-Alimenti speciali
-
 4 Gli alimenti contenenti estratto di malto possono contenere le vitamine e i sali
 
 minerali menzionati nell’allegato 13 nelle quantità ivi descritte.
 5 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
-sostanze nutritive, elencati nell’allegato 14.29
+sostanze nutritive, elencati nell’allegato 14.44
 6 Nel caso degli alimenti contenenti estratti di malto, la razione giornaliera deve
 
 essere indicata sull’imballaggio o sull’etichetta.
@@ -1088,16 +1101,25 @@ Art. 22
 
 Integratori alimentari
 
-1 Gli integratori alimentari sono prodotti che contengono vitamine,sali minerali o
+1 Gli
 
-altre sostanze in forma concentrata e servono a integrare alimentiche già contengono
-tali sostanze.
+integratori alimentari sono prodotti che contengono in forma concentrata
+vitamine, sali minerali o altre sostanze con specifico effetto alimentare o effetto
+fisiologico e servono a completare l’alimentazione con tali sostanze.45
+
 2 Essi sono offerti al consumo in forme farmaceutiche quali capsule, pastiglie, liqui-
 
-di o polveri.30
-3 Essi possono contenere soltanto le vitamine, i sali minerali e le altre sostanze
+di o polveri.46
+3 Possono contenere solo:
 
-menzionati nell’allegato 13.
+a.
+
+le vitamine, i sali minerali e le altre sostanze elencati nell’allegato 13;
+
+b.
+
+le derrate alimentari definite.47
+
 4 La razione giornaliera raccomandata deve contenere almeno il 30 per cento della
 
 dose giornaliera ammessa per gli adulti secondo l’allegato 13. Questo vale indipendentemente dal fatto che le vitamine, i sali minerali e le altre sostanze siano stati
@@ -1107,40 +1129,20 @@ aggiunti direttamente o provengano da ingredienti che li contengono naturalmente
 rispondere al fabbisogno fisiologico-nutrizionale specifico di determinati
 gruppi di popolazione, il tenore di vitamine nella razione giornaliera può raggiungere il 300 per cento di quanto indicato nell’allegato 13. Per la vitamina A è permesso
 soltanto un iperdosaggio fino al 200 per cento, per la vitamina D fino al 150 per
-cento della dose giornaliera raccomandata.31
+cento della dose giornaliera raccomandata.48
 
-6 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
-
-sostanze nutritive, elencati nell’allegato 14.32
-7 Oltre alle indicazioni di cui all’articolo 4 capoverso 1, gli integratori alimentari
-
-devono presentare:
-
-29
-30
-31
-32
-
-a.
-
-una menzione secondo cui il prodotto in oggetto è un integratore alimentare,
-
-b.
-
-una menzione secondo cui il prodotto in oggetto deve essere tenuto fuori
-dalla portata dei bambini,
-
-c.
-
-negli integratori alimentari contenenti selenio, una menzione secondo cui la
-dose giornaliera raccomandata di 50 µg di selenio non deve essere superata.
+44
+45
+46
+47
+48
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4919).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4919).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4919).
 
@@ -1150,7 +1152,24 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 
 Derrate alimentari e oggetti d'uso
 
-8 In deroga agli articoli 26 capoverso 4 e 29 capoverso 3 OCDerr33, per gli integrato-
+6 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
+
+sostanze nutritive, elencati nell’allegato 14.49
+7 Oltre alle indicazioni di cui all’articolo 4 capoverso 1, gli integratori alimentari
+
+devono presentare:
+a.
+
+una menzione secondo cui il prodotto in oggetto è un integratore alimentare,
+
+b.
+
+una menzione secondo cui il prodotto in oggetto deve essere tenuto fuori
+dalla portata dei bambini,
+
+c.50 l’avvertenza di non superare la dosa giornaliera raccomandata;
+d.51 una menzione secondo cui gli integratori alimentari non devono essere utilizzati in sostituzione di un’alimentazione variata.
+8 In deroga agli articoli 26 capoverso 4 e 29 capoverso 3 OCDerr52, per gli integrato-
 
 ri alimentari devono essere indicati, per una razione giornaliera, il valore energetico
 e il tenore di sostanze nutritive o componenti di sostanze nutritive, come pure le
@@ -1158,7 +1177,12 @@ percentuali della dose giornaliera raccomandata.
 9 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 
 di conservabilità.
-Art. 22a34
+10 La quantità di eventuali altre sostanze, aggiunte per motivi fisiologici o fisiolo-
+
+gico-alimentari, deve essere indicata nelle immediate vicinanze o nel medesimo
+campo visivo della caratterizzazione del valore nutrizionale o della caratterizzazione
+del valore nutrizionale per razione giornaliera.53
+Art. 22a54
 
 Lievito alimentare
 
@@ -1178,19 +1202,42 @@ al selenio).
 Il lievito alimentare può contenere le vitamine, i sali minerali e altre sostanze
 nutritive elencati nell’allegato 13 nelle quantità ivi indicate.
 
+49
+50
+51
+52
+53
+54
+
+16
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Introdotta dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+RS 817.022.21
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+
+817.022.104
+
+Alimenti speciali
+
 5
 
 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 sostanze nutritive, elencati nell’allegato 14.
-Art. 22b35
+Art. 22b55
 
-Microalghe
+Microalghe e alghe rosse calcaree56
 
 1 Le alghe del genere Clorella Chlorella vulgaris e Chlorella pyrenoidosa, sono
 
 alghe verdi unicellulari di dimensioni microscopiche (microalghe), adatte all’alimentazione.
 2 L’alga del genere Spirulina Spirulina platensis (Spirulina pacifica) è un’alga blu
 unicellulare di dimensione microscopica (microalga), adatta all’alimentazione.
+2bis Le alghe rosse calcaree (Maerl) sono le alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum o loro miscele.57
 3 Sull’imballaggio e sull’etichetta deve essere indicato il genere di alga. Se non
 
 esiste una denominazione usuale o se tale denominazione non è chiara, occorre indicare la denominazione latina del ceppo dell’alga.
@@ -1200,22 +1247,6 @@ modo mirato con vitamine o sali minerali, devono essere caratterizzate di conseg
 5 Le microalghe possono contenere le vitamine, i sali minerali e altre sostanze nutri-
 
 tive elencati nell’allegato 13 nelle quantità ivi indicate.
-33
-34
-35
-
-16
-
-RS 817.022.21
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-817.022.104
-
-Alimenti speciali
-
 6 Per la fabbricazione possono essere utilizzati soltanto i composti autorizzati delle
 
 sostanze nutritive, elencati nell’allegato 14.
@@ -1244,9 +1275,24 @@ sali minerali e anidride carbonica è permessa.
 nenti caffeina devono presentare:
 a.
 
+55
+56
+57
+
 una menzione che, a causa del maggiore contenuto di caffeina, le bevande
 dovrebbero essere consumate soltanto in quantità limitate e che non sono
 adatte a bambini, donne incinte e persone sensibili alla caffeina;
+
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+17
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -1264,7 +1310,7 @@ per 100 ml oppure la loro parte percentuale.
 
 5 Per quanto concerne le bevande speciali contenenti caffeina è permessa la deno-
 
-minazione specifica «energy drink».36
+minazione specifica «energy drink».58
 6 Nella caratterizzazione si deve precisare il tenore di vitamine alla fine del termine
 
 di conservabilità.
@@ -1275,30 +1321,29 @@ L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato at
 della scienza e della tecnica nonché al diritto dei più importanti partner commerciali
 della Svizzera.
 
-36
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-
-17
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 Sezione 4: Entrata in vigore
 Art. 25
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizione transitoria della modifica del 15 novembre 200637
+Disposizione transitoria della modifica del 15 novembre 200659
 Le derrate alimentari oggetto delle modifiche di cui alle cifre I e II possono essere
 importate, fabbricate e caratterizzate secondo il diritto previgente fino al 31 dicembre 2007. Possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
-37
+Disposizione transitoria della modifica del 7 marzo 200860
+Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+ordinanza possono essere importate, fabbricate e caratterizzate sino al 31 marzo
+2010 secondo il diritto anteriore. Possono essere consegnate ai consumatori fino a
+esaurimento delle scorte.
+58
+59
+60
 
 18
 
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4919).
 RU 2006 4919
+RU 2008 961
 
 817.022.104
 
@@ -1344,9 +1389,9 @@ Le prescrizioni al numero 21 si riferiscono a proteine il cui indice chimico
 corrisponde a quello delle seguenti proteine di riferimento della FAO/OMS
 (1985).
 
-38
+61
 
-Proteina di riferimento38
+Proteina di riferimento61
 
 g/100 g di proteina
 
@@ -1519,39 +1564,33 @@ Manganese
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 2
-(art. 17 cpv. 2 lett. a, b e c)
+Allegato 262
+(art. 17 cpv. 3 lett. a n. 1, b e c, cpv. 4 lett. a e b, art. 17a cpv. 3 lett. b)
 
 Requisiti della composizione di alimenti per lattanti
-Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo preparato
-secondo le istruzioni del fabbricante.
+Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo commercializzato come tale o preparato secondo le istruzioni del fabbricante.
 
 1
 
 Energia
 almeno
-250 kJ
+250 kJ/100 ml
 (60 kcal/100 ml)
 
 2
-
-Proteine
-
 21
 
-Definizioni
-
 al massimo
-315 kJ
-(75 kcal/100 ml)
+295 kJ/100 ml
+(70 kcal/100 ml)
 
-Tenore di proteine = tenore di azoto × 6,38 per le proteine di latte.
-Tenore di proteine = tenore di azoto × 6,25 per le proteine di soia, gli isolati
-di proteine di soia e gli idrolizzati parziali di proteine.
-L’indice chimico è il rapporto più basso tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido corrispondente della proteina di riferimento.
+Proteine
+Definizioni
+Tenore di proteine = Tenore di azoto × 6,25.
+
 22
 
-Alimenti per lattanti a base di proteine di latte
+Alimenti per lattanti a base di proteine del latte
 almeno
 0,45 g/100 kJ
 (1,8 g/100 kcal)
@@ -1560,38 +1599,59 @@ al massimo
 0,7 g/100 kJ
 (3 g/100 kcal)
 
+Ai prodotti con un tenore di proteine compreso tra 0,45 g/100 kJ
+(1,8 g/100 kcal) e 0,5 g/100 kJ (2 g/100 kcal) si applicano i requisiti di cui
+all’articolo 17 capoverso 4 lettera a.
 A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
 essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
-riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia possibile sommare i tenori di metionina e cistina.
-23
+riferimento (latte materno secondo il n. 26). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cistina, se il rapporto della metionina
+con la cistina non è maggiore di 2. È possibile sommare i tenori di fenilanina
+e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di
+2. Il rapporto tra metionina e cistina può essere maggiore di 2 ma al massimo
+uguale a 3, a condizione che l’idoneità del prodotto per le particolari esigenze alimentari dei lattanti sia stata dimostrata da studi adeguati eseguiti in
+base alle raccomandazioni riconosciute emanate da cerchie specializzate
+relative alla pianificazione e all’esecuzione di questo genere di studi.
 
-Alimenti per lattanti a base di idrolizzati parziali di proteine
-almeno
-0,56 g/100 kJ
-(2,25 g/100 kcal)
-
-al massimo
-0,7 g/100 kJ
-(3 g/100 kcal)
-
-A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
-essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
-riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia possibile sommare i tenori di metionina e cistina.
+62
 
 22
+
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 817.022.104
 
 Alimenti speciali
 
-Il rapporto di rendimento proteico (protein efficiency ratio, PER) e l’utilizzazione proteica netta (net protein utilisation, NPU) devono essere almeno
-uguali a quelli della caseina.
-Il tenore di taurina e di L-carnitina non devono essere inferiori rispettivamente a 10 μmol/100 kJ (42 μmol/100 kcal) e 1,8 μmol/100 kJ
-(7,5 μmol/100 kcal).
+23
+
+Alimenti per lattanti a base di idrolizzati di proteine
+almeno
+0,45 g/100 kJ
+(1,8 g/100 kcal)
+
+al massimo
+0,7 g/100 kJ
+(3 g/100 kcal)
+
+Ai prodotti con un tenore di proteine compreso tra 0,45 g/100 kJ
+(1,8 g/100 kcal) e 0,56 g/100 kJ (2,25 g/100 kcal) si applicano i requisiti di
+cui all’articolo 17 capoverso 4 lettera b.
+A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
+essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
+riferimento (latte materno secondo il n. 26). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cistina, se il rapporto della metionina
+con la cistina non è maggiore di 2. È possibile sommare i tenori di fenilanina
+e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di
+2. Il rapporto tra metionina e cistina può essere maggiore di 2 ma al massimo
+uguale 3, a condizione che l’idoneità del prodotto per le particolari esigenze
+alimentari dei lattanti sia stata dimostrata da studi adeguati eseguiti in base
+alle raccomandazioni riconosciute emanate da cerchie specializzate relative
+alla pianificazione e all’esecuzione di questo genere di studi.
+Il tenore di L-Carnitina deve essere di almeno 0,3 mg/100 kJ (1,2 mg/100
+kcal).
 24
 
-Alimenti per lattanti a base di proteine di soia o isolati di proteine di soia,
-soli o associati a proteine di latte
+Alimenti per lattanti a base di isolati di proteine di soia, soli o associati a
+proteine del latte
 almeno
 0,56 g/100 kJ
 (2,25 g/100 kcal)
@@ -1600,25 +1660,35 @@ al massimo
 0,7 g/100 kJ
 (3 g/100 kcal)
 
-Nel caso di alimenti per lattanti a base di proteine di soia disponibili sole o
-associate a proteine di latte devono essere utilizzati soltanto isolati di proteine di soia.
-L’indice chimico non è inferiore all’80 per cento in massa di quello della
-proteina di riferimento (latte materno, secondo il n. 26).
-A parità di valore energetico, l’alimento deve contenere una quantità disponibile di metionina almeno pari a quella della proteina di riferimento (latte
-materno, secondo il n. 26).
-Il tenore di L-carnitina non deve essere inferiore a 1,8 μmol/100 kJ
-(7,5 μmol/100 kcal).
+Per la fabbricazione di questi alimenti per lattanti devono essere utilizzati
+soltanto isolati di proteine di soia.
+A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
+essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
+riferimento (latte materno secondo il n. 26). In questo calcolo è tuttavia possibile sommare i tenori di metionina e cistina, se il rapporto della metionina
+con la cistina non è maggiore di 2. È possibile sommare i tenori di fenilanina
+e di tirosina, se il rapporto della tirosina con la fenilanina non è maggiore di
+2. Il rapporto tra metionina e cistina può essere maggiore di 2 ma al massimo
+uguale 3, a condizione che l’idoneità del prodotto per le particolari esigenze
+alimentari dei lattanti sia stata dimostrata da studi adeguati eseguiti in base
+alle raccomandazioni riconosciute emanate da cerchie specializzate relative
+alla pianificazione e all’esecuzione di questo genere di studi.
+Il tenore di L-Carnitina deve ammontare almeno a 0,3 mg/100 kJ
+(1,2 mg/100 kcal).
 25
 
 In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di
 migliorare il valore nutritivo delle proteine e unicamente nella proporzione
 necessaria a tale fine.
+23
 
+817.022.104
 26
 
-I tenori in aminoacidi delle proteine del latte materno sono i seguenti (in
-g/100g di proteina)39:
-Arginina
+Derrate alimentari e oggetti d'uso
+
+I tenori in aminoacidi essenziali e semiessenziali delle proteine di latte
+materno sono i seguenti:
+
 Cistina
 Istidina
 Isoleucina
@@ -1631,119 +1701,91 @@ Triptofano
 Tirosina
 Valina
 
-39
-
-3,8
-1,3
-2,5
-4,0
-8,5
-6,7
-1,6
-3,4
-4,4
-1,7
-3,2
-4,5
-
-Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine.
-Studi della FAO sulla nutrizione, n. 24, Roma 1970, art. 375 e 383.
-
-23
-
-817.022.104
-27
-
-I tenori in aminoacidi essenziali e semiessenziali del latte materno sono i
-seguenti:
-Arginino
-Cistina
-Istidina
-Isoleucina
-Leucina
-Lisina
-Metionina
-Fenilanina
-Treonina
-Triptofano
-Tiroxina
-Valina
-
 3
-
-Derrate alimentari e oggetti d'uso
 
 mg/100 kJ
 
 mg/100 kcal
 
-16
-6
-11
-17
-37
-29
-7
-15
-19
-7
-14
-19
+9
+10
+22
+40
+27
+5
+20
+18
+8
+18
+21
 
-69
-24
-45
-72
-156
-122
-29
-62
-80
-30
-59
-80
+38
+40
+90
+166
+113
+23
+83
+77
+32
+76
+88
+
+Taurina
+Se all’alimento per lattanti è aggiunta taurina, il suo tenore non deve superare 2,9 mg/100 kJ (12 mg/100 kcal).
+
+4
+
+Colina
+almeno
+1,7 mg/100 kJ
+(7 mg/100 kcal)
+
+5
 
 Lipidi
-Almeno
+almeno
 1,05 g/100 kJ
 (4,4 g/100 kcal)
 
-31
+51
 
 al massimo
-1,5 g/100 kJ
-(6,5 g/100 kcal)
+12 mg/100 kJ
+(50 mg/100 kcal)
+
+al massimo
+1,4 g/100 kJ
+(6,0 g/100 kcal)
 
 L’impiego delle seguenti sostanze è vietato:
 – olio di sesamo
 – olio di semi di cotone
 
-32
+52
 
-Acido laurinico
-Almeno
+Acido laurinico e acido miristinico
+almeno
 –
 
-33
-
-Acido miristinico
-Almeno
-–
-
-34
+24
 
 al massimo
-15 per cento in massa del tenore di grasso totale
+isolatamente o insieme: 20 per cento in massa del
+tenore di grasso totale
+
+817.022.104
+
+Alimenti speciali
+
+53
 
 Acido linoleico (sotto forma di gliceridi = linoleati)
-Almeno
+almeno
 70 mg/100 kJ
 (300 mg/100 kcal)
 
-35
-
-al massimo
-15 per cento in massa del tenore di grasso totale
+54
 
 al massimo
 285 mg/100 kJ
@@ -1751,108 +1793,138 @@ al massimo
 
 Il tenore di acido alfalinoleico non deve essere inferiore a 12 mg/100 kJ
 (50 mg/100 kcal).
-Il rapporto acido linoleico/acido alfalinoleico non deve essere inferiore a
-5 né superiore a 15.
+l rapporto acido linoleico/acido alfalinoleico non deve essere inferiore a 5 né
+superiore a 15.
 
-24
+55
 
-817.022.104
-
-Alimenti speciali
-
-36
-
-Il tenore di transacidi grassi non deve essere superiore al 4 per cento del
+Il tenore di transacidi grassi non deve essere superiore al 3 per cento del
 tenore di grassi totale.
 
-37
+56
 
 Il tenore di acido erucico non deve superare l’1 per cento del tenore di grassi
 totale.
 
-38
+57
 
 È permessa l’aggiunta di acidi grassi polinsaturi a lunga catena (atomi di
 carbonio 20 e 22). In questi casi, la loro parte rispetto al tenore di grassi totale non deve superare:
-381
-382
+571
+572
 
 1 per cento per gli acidi grassi-n-3 polinsaturi a lunga catena;
-2 per cento per gli acidi grassi-n-6 polinsaturi a lunga catena
-(1 per cento per gli acidi arachidonici).
+2 per cento per gli acidi grassi-n-6 polinsaturi a lunga catena (1 per
+cento per gli acidi arachidonici (20:4 n-6)).
 
-39
+Il tenore di acido eicosapentaenico (20:5 n-3) non deve essere superiore a
+quello dell’acido docosaesaenoico (22:6 n-3).
+Il tenore di acido docosaesaenoico (22:6 n-3) non deve essere superiore al
+tenore di acidi grassi-n-6 polinsaturi a lunga catena.
 
-Il tenore di acido eicosapentaenico (20:5 n-3) non può essere superiore a
-quello dell’acido docosaexaenico (22:6 n-3).
+6
 
-4
+Fosfolipidi
+Il tenore di fosfolipidi negli alimenti per lattanti non deve essere superiore a
+2 g/l.
 
-Carboidrati (Glucidi)
-Almeno
-1,7 g/100 kJ
-(7 g/100 kcal)
+7
 
-41
+Inositolo
+almeno
+1 mg/100 kJ
+(4 mg/100 kcal)
+
+8
+
+al massimo
+10 mg/100 kJ
+(40 mg/100 kcal)
+
+Carboidrati
+almeno
+2,2 g/100 kJ
+(9 g/100 kcal)
 
 al massimo
 3,4 g/100 kJ
 (14 g/100 kcal)
 
-Possono essere usati solo i seguenti carboidrati:
+25
+
+817.022.104
+81
+
+Derrate alimentari e oggetti d'uso
+
+Possono essere usati soltanto i seguenti carboidrati:
 – lattosio
 – maltosio
 – saccarosio
+– glucosio
 – maltodestrine
 – sciroppo di glucosio o sciroppo di glucosio disidratato
 – amido precotto (per natura senza glutine)
 – amido gelatinizzato (per natura senza glutine)
 
-42
+82
 
 Lattosio
-Almeno
-0,85 g/100 kJ
-(3,5 g/100 kcal)
+almeno
+1,1 g/100 kJ
+(4,5 g/100 kcal)
 
 al massimo
 –
 –
 
-Questa disposizione non si applica agli alimenti per lattanti nei quali le
-proteine di soia costituiscono oltre il 50 per cento in massa del tenore di proteine totale.
-43
+Questa disposizione non si applica agli alimenti per lattanti nei quali gli
+isolati di proteine di soia costituiscono oltre il 50 per cento in massa del
+tenore di proteine totale.
+83
 
 Saccarosio
-Almeno
-–
+Il saccarosio può essere aggiunto soltanto agli alimenti per lattanti a base di
+idrolizzati di proteine. Il saccarosio eventualmente aggiunto non deve superare il 20 per cento in massa del tenore totale di carboidrati.
 
-al massimo
-20 per cento in massa del tenore di carboidrati
-totale
+84
 
-25
+Glucosio
+Il glucosio può essere aggiunto soltanto agli alimenti per lattanti a base di
+idrolizzati di proteine. Il glucosio eventualmente aggiunto non deve superare
+0,5 g/100 kJ (2 g/100 kcal).
 
-817.022.104
-44
-
-Derrate alimentari e oggetti d'uso
+85
 
 Amido precotto e/o amido gelatinizzato
-Almeno
+almeno
 –
 
-al massimo
-2 g/100 ml e 30 per cento in massa del tenore di
-carboidrati totale
+9
 
-5
+al massimo
+2 g/100 ml e 30 per cento in massa del tenore
+totale di carboidrati
+
+Fruttoligosaccaridi e galattoligosaccaridi
+I fruttoligosaccaridi e i galattoligosaccaridi possono essere aggiunti agli
+alimenti per lattanti. Il loro tenore non deve superare 0,8 g/100 ml nella
+combinazione di 90 per cento di oligogalattosil-lattosio e 10 per cento di oligofruttosil-saccarosio a elevato peso molecolare.
+Possono essere utilizzate altre combinazioni e impiegati i tenori massimi di
+fruttoligosaccaridi e galattoligosaccaridi conformemente all'articolo 17
+capoverso 3 lettera a numero 2.
+
+26
+
+817.022.104
+
+Alimenti speciali
+
+10
+101
 
 Sali minerali
-
-51
-
-Alimenti a base di proteine di latte
+Alimenti per lattanti a base di proteine del latte o di idrolizzati di proteine
 per 100 kJ
 
 Sodio (mg)
@@ -1861,21 +1933,23 @@ Cloro (mg)
 Calcio (mg)
 Fosforo (mg)
 Magnesio (mg)
-Ferro (mg)40
+Ferro (mg)
 Zinco (mg)
 Rame (μg)
 Iodio (μg)
-Selenio (μg)41
+Selenio (μg)
+Manganese (μg)
+Fluoro (μg)
 
 per 100 kcal
 
-almeno
+Minimo
 
-al massimo
+Massimo
 
-Almeno
+Minimo
 
-al massimo
+Massimo
 
 5
 15
@@ -1883,23 +1957,27 @@ al massimo
 12
 6
 1,2
+0,07
 0,12
-0,12
-4,8
-1,2
+8,4
+2,5
+0,25
+0,25
 –
 
 14
-35
-29
-–
+38
+38
+33
 22
 3,6
+0,3
 0,36
-0,36
-19
-–
-0,7
+25
+12
+2,2
+25
+25
 
 20
 60
@@ -1907,81 +1985,118 @@ al massimo
 50
 25
 5
+0,3
 0,5
-0,5
-20
-5
+35
+10
+1
+1
 –
 
 60
-145
-125
-–
+160
+160
+140
 90
 15
+1,3
 1,5
-1,5
-80
-–
-3
+100
+50
+9
+100
+100
 
-Il rapporto calcio/fosforo deve essere compreso tra 1,2 e 2,0.
-52
+Il rapporto calcio/fosforo deve essere compreso tra 1,0 e 2,0.
+102
 
-Alimenti a base di proteine di soia, da sole o unitamente a proteine di latte
-Si applicano tutti i requisiti di cui al numero 51. Sono esclusi il ferro e lo
-zinco, per i quali si applicano i requisiti seguenti:
+Alimenti per lattanti a base di isolati di proteine di soia, soli o mescolati a
+proteine del latte
+Si applicano tutti i requisiti di cui al numero 101. Sono fatti salvi ferro e
+fosforo, per cui valgono i requisiti seguenti:
 per 100 kJ
 
 Ferro (mg)
-Zinco (mg)
+Fosforo (mg)
 
-40
-41
-
-26
+11
 
 per 100 kcal
 
-almeno
+Minimo
 
-al massimo
+Massimo
 
-Almeno
+Minimo
 
-al massimo
+Massimo
 
-0,25
-0,18
+0,12
+7,5
 
 0,5
-0,6
+25
 
-1
-0,75
+0,45
+30
 
 2
-2,4
-
-I valori limite valgono per gli alimenti arricchiti con ferro.
-I valori limite valgono per gli alimenti con aggiunta di selenio.
-
-817.022.104
-
-Alimenti speciali
-
-6
+100
 
 Vitamine
 per 100 kJ
+Minimo
 
-Vitamina A (μg-ER)42
-Vitamina D (μg)43
+Vitamina A (μg-RE)63
+14
+Vitamina D (μg)64
+0,25
+Vitamina B1 (tiamina) (μg) 14
+Vitamina B2 (riboflavina) (μg)19
+Niacina (μg)65
+72
+63
+64
+65
 
-Vitamina B1 (Tiamina) (μg)
-Vitamina B2 (Riboflavina)
-(μg)
-Niacina (mg-NE)44
+per 100 kcal
+Massimo
+
+Minimo
+
+Massimo
+
+43
+0,65
+72
+95
+375
+
+60
+1
+60
+80
+300
+
+180
+2,5
+300
+400
+1500
+
+ER = equivalente retinolo, tutti trans
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 UI di vitamina D
+Niacina preformata
+
+27
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+per 100 kJ
+Minimo
+
 Acido pantotenico (μg)
 Vitamina B6 (μg)
 Biotina (μg)
@@ -1989,97 +2104,79 @@ Acido folico (μg)
 Vitamina B12 (μg)
 Vitamina C (mg)
 Vitamina K (μg)
-Vitamina E (mg-α-ET)45
+Vitamina E (mg-α-TE)66
 
-7
+12
 
-47
+per 100 kcal
+Massimo
 
-almeno
-
-al massimo
-
-Almeno
-
-al massimo
-
-14
-0,25
-10
-14
-
-43
-0,65
-–
-–
-
-60
-1
-40
-60
-
-180
-2,5
-–
-–
-
-0,2
-–
-70
-–
+95
+475
 9
-–
+42
 0,4
-–
-1
-–
+1,8
+2,5
+12
 0,025
-–
-1,9
-–
+0,12
+2,5
+7,5
 1
-–
+6
 0,5/g
-–
-0,5/g di acidi
+1.2
+acidi grassi
 polinsaturi,
 espressi come
-acido linoleico, ma in
-nessun caso
-meno di
-0,1 mg/
+acido linoleico, corretto
+per tenere
+conto dei
+legami
+doppi67, ma
+in nessun
+caso inferiore
+a 0,1 mg/
 100 kJ
 disponibili
 
-0,8
-–
-300
-–
+Minimo
+
+Massimo
+
+400
+2000
 35
-–
+175
 1,5
-–
-4
-–
+7,5
+10
+50
 0,1
-–
-8
-–
+0,5
+10
+30
 4
-–
+25
 0,5/g
-–
-0,5/g di acidi
+5
+acidi grassi
 polinsaturi,
 espressi come
-acido linoleico ma in
-nessun caso
-meno di
-0,5 mg/
+acido linoleico, corretto
+per tenere
+conto dei
+legami
+doppi68, ma
+in nessun
+caso inferiore
+a 0,5 mg/
 100 kcal
 disponibili
 
-È permesso utilizzare i seguenti nucleotidi
+Nucleotidi
+Possono essere impiegati i seguenti nucleotidi:
 
 citidina-5’ monofosfato
 uridina-5’ monofosfato
@@ -2087,21 +2184,23 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-42
-43
-44
-45
-46
+66
+67
 
-per 100 kcal
+68
 
-al massimo46
+69
+70
 
-al massimo47
+28
 
-Mg/100 kJ
+Valore massimo69
 
-mg/100 kcal
+Valore massimo70
+
+(mg/100 kJ)
+
+(mg/100 kcal)
 
 0,60
 0,42
@@ -2115,23 +2214,83 @@ mg/100 kcal
 0,50
 1,00
 
-ER=equivalente retinolo, tutti trans.
-Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 U.I. di vitamina D.
-EN = equivalente niacina = mg acido nicotinico + mg triptofano/60.
-α-ET = equivalente d-α-tocoferolo.
+α-TE = equivalente d-α-tocoferolo
+0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
+1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
+(20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
+0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
+1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
+(20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 (5 mg/100 kcal).
 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 (5 mg/100 kcal).
 
-27
+817.022.104
+
+Alimenti speciali
+
+Allegato 2a71
+(art. 17 cpv. 3 lett. c)
+
+Specificazione relativa al tenore di proteine, alla fonte proteica e
+alla trasformazione delle proteine impiegate per la fabbricazione
+di alimenti per lattanti a base di idrolizzati proteici del siero di
+latte ottenuti da proteine del latte e con un tenore di proteine
+inferiore a 0,56 g/100 kJ (2,25 g/100 kcal)
+1
+
+Tenore di proteine
+Tenore di proteine = Tenore di azoto × 6,25.
+almeno
+0,44 g/100 kJ
+(1,86 g/100 kcal)
+
+2
+
+al massimo
+0,7 g/100 kJ
+(3 g/100 kcal)
+
+Fonte proteica
+Proteine di siero di latte dolce demineralizzato ottenute dal latte in seguito a
+precipitazione enzimatica delle caseine mediante impiego di chimosina e
+costituite dal:
+
+21
+
+63 per cento di isolato di proteine di siero di latte privo di glicomacropeptidi
+da caseina con:
+211 un tenore proteico minimo pari al 95 per cento di materia secca;
+212 una denaturazione delle proteine inferiore al 70 per cento; e
+213 un tenore massimo di ceneri del 3 per cento; e
+
+22
+
+37 per cento di concentrato proteico di siero del latte dolce con:
+221 un tenore proteico minimo pari all’87 per cento di materia secca;
+222 una denaturazione delle proteine inferiore al 70 per cento; e
+223 un tenore massimo di ceneri del 3,5 per cento.
+
+3
+
+Trasformazione delle proteine
+Processo di idrolisi in due fasi mediante impiego di un preparato di tripsina
+con una fase di trattamento termico (da 3 a 10 minuti tra 80 e 100 °C) tra le
+due fasi di idrolisi.
+
+71
+
+Introdotto dal n. III cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+29
 
 817.022.104
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 3
-(art. 17 cpv. 2 lett. e nonché art. 18 cpv. 2 lett. d)
+Allegato 372
+(art. 17 cpv. 3 lett. e, 17a cpv. 4, 18 cpv. 2 lett. d e art. 18a cpv. 4)
 
 Sostanze nutritive ammesse negli alimenti per lattanti e negli
 alimenti di proseguimento
@@ -2142,15 +2301,14 @@ Preparato vitaminico
 
 Vitamina A
 
-Acetato di retinale
-Palmitato di retinale
-Beta-carotene
+Retinolo acetato
+Retinolo palmitato
 Retinolo
 
 Vitamina D
 
-Vitamina D 2 (Ergocalciferolo)
-Vitamina D 3 (Colecalciferolo)
+Vitamina D2 (Ergocalciferolo)
+Vitamina D3 (Colecalciferolo)
 
 Vitamina B1
 
@@ -2170,7 +2328,7 @@ Acido nicotinico
 Vitamina B6
 
 Piridossina cloridrato
-Piridossina-5’-fosfato
+Piridossina-5’-fosfat
 
 Folati
 
@@ -2180,7 +2338,7 @@ Acido pantotenico
 
 D-Pantotenato di calcio
 D-Pantotenato di sodio
-Dexpantenolo (Pantotenolo)
+Dexpantenolo
 
 Vitamina B12
 
@@ -2196,13 +2354,28 @@ Vitamina C
 Acido L-ascorbico
 L-Ascorbato di sodio
 L-Ascorbato di calcio
-Acido 6-palmitoil-L-ascorbico (Palmitato di ascorbile)
+Acido 6-palmitil-L-ascorbico (Palmitato di ascorbile)
+(L-palmitato di ascorbile)
 Ascorbato di potassio
+
+72
+
+30
+
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+817.022.104
+
+Alimenti speciali
+
+Vitamina
+
+Preparato vitaminico
 
 Vitamina E
 
 D-alfa-Tocoferolo
-DL-alfa-Tocoferolo
+DL- alfa-Tocoferolo
 D-alfa-Tocoferilacetato
 DL-alfa-Tocoferilacetato
 
@@ -2210,14 +2383,8 @@ Vitamina K
 
 Fillochinone (Fitomenadione)
 
-28
-
-817.022.104
-
-Alimenti speciali
-
 2. Sali minerali
-Minerale
+Sali minerali
 
 Sali ammessi
 
@@ -2249,9 +2416,10 @@ Citrato ferroso
 Gluconato ferroso
 Lattato ferroso
 Solfato ferroso
-Citrato ferrico ammoniacale
+Citrato ferrico di ammonio
 Fumarato ferroso
-Difosfato ferrino
+Difosfato ferrico (pirofosfato ferrico)
+Ferro bisglicinato
 
 Rame (Cu)
 
@@ -2259,12 +2427,23 @@ Citrato rameico
 Gluconato rameico
 Solfato rameico
 Complesso rame-lisina
+Carbonato rameico
 
 Iodio (I)
 
 Ioduro di potassio
 Ioduro di sodio
 Iodato di potassio
+
+31
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+Sali minerali
+
+Sali ammessi
 
 Zinco (Zn)
 
@@ -2275,16 +2454,6 @@ Solfato di zinco
 Citrato di zinco
 Gluconato di zinco
 Ossido di zinco
-
-29
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
-Minerale
-
-Sali ammessi
 
 Manganese (Mn)
 
@@ -2310,7 +2479,7 @@ Potassio (K)
 Bicarbonato di potassio
 Carbonato di potassio
 Cloruro di potassio
-Citrato di potassio
+Citrati di potassio
 Gluconato di potassio
 Lattato di potassio
 Ortofosfato di potassio
@@ -2321,8 +2490,7 @@ Selenio (Se)
 Seleniato di sodio
 Seleniuro di sodio
 
-3 Aminoacidi e altri composti azotati
-L-Arginina e il suo cloridrato
+3. Aminoacidi e altri composti azotati
 L-Cistina e il suo cloridrato
 L-Istidina e il suo cloridrato
 L-Isoleucina e il suo cloridrato
@@ -2330,18 +2498,19 @@ L-Leucina e il suo cloridrato
 L-Lisina e il suo cloridrato
 L-Cisteina e il suo cloridrato
 L-Metionina
-L-Fenilalanina
-L-Treonina
-L-Triptofano
-L-Tirosina
-30
+L-Fenilanina
+32
 
 Alimenti speciali
 
 817.022.104
 
+L-Treonina
+L-Triptofano
+L-Tirosina
 L-Valina
 L-Carnitina e il suo cloridrato
+L-Carnitina-L-tartrato
 Taurina
 Citidina-5’-monofosfato e i suoi sali di sodio
 Uridina-5’-monofosfato e i suoi sali di sodio
@@ -2349,495 +2518,627 @@ Adenosina-5’-monofosfato e i suoi sali di sodio
 Guanosina-5’-monofosfato e i suoi sali di sodio
 Inosina-5’-monofosfato e i suoi sali di sodio
 
-4 Altre sostanze
+4. Altre sostanze
 Colina
 Cloruro di colina
 Citrato di colina
 Tartrato di colina
 Inositolo
 
-31
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 448
-(art. 17 cpv. 6)
-
-Criteri per la composizione di alimenti per lattanti
-che giustificano un’indicazione pubblicitaria corrispondente
-Indicazione pubblicitaria
-
-Condizioni che giustificano l’indicazione pubblicitaria
-
-1.
-
-Proteina «adattata»
-
-Il tenore di proteina è inferiore a 0,6 g/100 kJ
-2,5 g/100 kcal) e il rapporto proteine di siero
-del latte/caseina non è inferiore ad 1,0.
-
-2.
-
-Basso tenore di sodio
-
-Il tenore di sodio è inferiore a 9 mg/100 kJ
-(39 mg/100 kcal).
-
-3.
-
-Senza saccarosio
-
-Assenza di saccarosio.
-
-4.
-
-Unicamente lattosio
-
-Il lattosio è l’unico glucide presente.
-
-5.
-
-Senza lattosio
-
-Assenza di lattosio49.
-
-6.
-
-Arricchito con ferro
-
-Aggiunta di ferro.
-
-7.
-
-Riduzione del rischio di allergie a. Gli alimenti per lattanti devono soddisfare
-le disposizioni dell’Allegato 2, numero 22
-alle proteine del latte. In questo
-dell’ordinanza sugli alimenti speciali.
-contesto possono essere utilizzati
-La quantità di proteina che provoca la reaconcetti che si riferiscono a
-zione immunitaria deve essere provata
-termini come ipoallergico e
-mediante metodi di misura generalmente
-ipoantigenico.
-accettati e può costituire al massimo
-l’1 per cento delle sostanze azotate
-contenute nell’alimento.
-b. Nella descrizione occorre dichiarare che i
-lattanti che fossero allergici alle proteine
-intatte di cui l’alimento è composto non
-devono consumare quest’ultimo, a meno
-che test clinici general-mente riconosciuti
-non abbiano dimostrato la tollerabilità
-dell’alimento per lattanti in almeno il
-90 per cento dei casi (intervallo di
-confidenza 95 per cento) di lattanti ipersensibili alla proteina che compone
-l’idrolizzato.
-
-48
-49
-
-32
-
-Aggiornato dal n. II cpv. 1 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
-Se determinata con un metodo i cui limiti di rilevazione verranno stabiliti più tardi.
-
-Alimenti speciali
-
-Indicazione pubblicitaria
-
-817.022.104
-
-Condizioni che giustificano l’indicazione pubblicitaria
-
-c. Sugli animali, l’alimento per lattanti non
-dovrebbe provocare sensibilizzazione
-alcuna nei confronti delle proteine intatte
-di cui è costituito.
-d. A riprova delle presunte caratteristiche
-vanno presentati dati oggettivi e scientificamente validi.
-
 33
 
 817.022.104
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 5
-(art. 18 cpv. 2 lett. a, b e c)
+Allegato 473
+(art. 17a cpv. 5)
+
+Indicazioni nutrizionali e sulla salute per gli alimenti per lattanti
+e condizioni che giustificano un’indicazione pubblicitaria
+corrispondente
+1. Indicazioni nutrizionali
+Indicazione pubblicitaria
+
+Condizioni che giustificano l’indicazione pubblicitaria
+
+11 Unicamente lattosio
+
+Il lattosio è l’unico carboidrato presente.
+
+12 Assenza di lattosio
+
+Il tenore di lattosio non è superiore a
+2,5 mg/100 kJ (10 mg/100 kcal).
+
+13 Aggiunta di acidi grassi
+polinsaturi a lunga catena o
+indicazione nutrizionale
+equivalente relativa all'aggiunta
+di acido docosaesaenoico
+
+Il tenore di acido docosaesaenoico non è
+inferiore allo 0,2 % del tenore totale di acidi
+grassi.
+
+14 Indicazioni nutrizionali relative
+all'aggiunta dei seguenti
+ingredienti facoltativi:
+141 Taurina
+
+Aggiunta volontariamente con una
+concentrazione idonea alla particolare
+alimentazione dei lattanti e conforme alle
+condizioni di cui all’allegato 2
+
+142 Fruttoligosaccaridi e galattoligo- Aggiunti volontariamente con una
+saccaridi
+concentrazione idonea alla particolare
+alimentazione dei lattanti e conforme alle
+condizioni di cui all'allegato 2
+143 Nucleotidi
+
+73
+
+34
+
+Aggiunti volontariamente con una
+concentrazione idonea alla particolare
+alimentazione dei lattanti e conforme alle
+condizioni di cui all'allegato 2
+
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+Alimenti speciali
+
+817.022.104
+
+2. Indicazioni sulla salute (comprese le indicazioni relative alla
+riduzione di rischi di malattia)
+Indicazione pubblicitaria
+
+Condizioni che giustificano l’indicazione pubblicitaria
+
+21 Riduzione del rischio di allergia a. Gli alimenti per lattanti devono soddisfare
+le disposizioni di cui all’allegato 2 numero
+alle proteine del latte.
+22. La quantità di proteina che provoca la
+Questa indicazione sulla salute
+reazione immunitaria deve essere provata
+può comprendere nozioni che
+fanno riferimento a una riduzione mediante metodi di misura riconosciuti e
+può costituire al massimo l’1 per cento
+del potere allergenico o
+delle sostanze azotate contenute
+antigenico.
+nell’alimento.
+b. Nella caratterizzazione occorre dichiarare
+che l'alimento non deve essere consumato
+da lattanti che sono allergici alle proteine
+intatte di cui l’alimento è costituito, a
+meno che test clinici generalmente riconosciuti non abbiano dimostrato la tollerabilità dell’alimento per lattanti in almeno il
+90 per cento dei casi (intervallo di confidenza 95 %) di lattanti ipersensibili alla
+proteina che costituisce l’idrolizzato.
+c. Gli alimenti per lattanti, somministrati per
+via orale, non devono provocare una
+sensibilizzazione, negli animali, alle proteine intatte di cui sono costituiti.
+d. A riprova delle presunte caratteristiche
+vanno presentati dati oggettivi e scientificamente dimostrati.
+
+35
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 574
+(art. 18 cpv. 2 lett. a n. 1 e b nonché art. 18a cpv. 3 lett. c)
 
 Requisiti della composizione degli alimenti di proseguimento
-Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo preparato
-secondo le istruzioni del fabbricante.
+Osservazione: i valori indicati si riferiscono al prodotto pronto al consumo commercializzato come tale o preparato secondo le istruzioni del fabbricante.
 
 1
 
 Energia
-Almeno
+almeno
 250 kJ/100 ml
 (60 kcal/100 ml)
 
 2
 
 al massimo
-335 kJ/100 ml
-(80 kcal/100 ml)
+295 kJ/100 ml
+(70 kcal/100 ml)
 
 Proteine
-Tenore di proteine = tenore di azoto × 6,38 per le proteine del latte
-Tenore di proteine = tenore di azoto × 6,25 per le proteine di soia
-Almeno
-0,5 g/100 kJ
+Tenore di proteine = Tenore di azoto × 6,25.
+
+21
+
+Alimenti di proseguimento a base di proteine del latte
+almeno
+0,45 g/100 kJ
+(1,8 g/100 kcal)
+
+al massimo
+0,8 g/100 kJ
+(3,5 g/100 kcal)
+
+A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
+essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
+riferimento (latte materno secondo l’all. 2 n. 26). In questo calcolo è tuttavia
+possibile sommare i tenori di metionina e cistina se il rapporto fra metionina
+e cistina non è superiore a 3. È possibile sommare i tenori di fenilanina e di
+tirosina se il rapporto fra tirosina e fenilanina non è superiore a 2.
+22
+
+Alimenti di proseguimento a base di idrolizzati di proteine
+almeno
+0,56 g/100 kJ
 (2,25 g/100 kcal)
 
 al massimo
-1 g/100 kJ
-(4,5 g/100 kcal)
+0,8 g/100 kJ
+(3,5 g/100 kcal)
 
-L’indice chimico delle proteine presenti non è inferiore all’80 per cento in
-massa di quello della proteina di riferimento (caseina o latte materno), i cui
-tenori in aminoacidi sono i seguenti (g/100g di proteina)50:
+A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
+essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
+riferimento (latte materno secondo l’all. 2 n. 26). In questo calcolo è tuttavia
+possibile sommare i tenori di metionina e cistina se il rapporto fra metionina
+e cistina non è superiore a 3. È possibile sommare i tenori di fenilanina e di
+tirosina se il rapporto fra tirosina e fenilanina non è superiore a 2.
 
-Arginina
-Cistina
-Istidina
-Isoleucina
-Leucina
-Lisina
-Metionina
-Fenilalanina
-Treonina
-Triptofano
-Tirosina
-Valina
+74
 
-50
+36
 
-34
-
-Caseina
-
-Latte materno
-
-3,7
-0,3
-2,9
-5,4
-9,5
-8,1
-2,8
-5,2
-4,7
-1,6
-5,8
-6,7
-
-3,8
-1,3
-2,5
-4,0
-8,5
-6,7
-1,6
-3,4
-4,4
-1,7
-3,2
-4,5
-
-Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine. Studi
-della FAO sulla nutrizione, n. 14, Roma 1970, art. 375 e 383.
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
 817.022.104
 
 Alimenti speciali
 
-L’indice chimico è il rapporto più basso tra la quantità di ciascun aminoacido essenziale della proteina presente e la quantità di ciascun aminoacido corrispondente della proteina di riferimento.
-Per gli alimenti di proseguimento a base di proteine di soia, sole o unitamente a proteine del latte, possono essere impiegati solo isolati di proteine di
-soia.
-Per migliorare il valore nutritivo delle proteine impiegate, agli alimenti di
-proseguimento possono essere aggiunti aminoacidi, nella proporzione necessaria a tal fine.
-A parità di valore energetico, l’alimento pronto deve contenere una quantità
-disponibile di metionina pari a quella del latte materno (all. 2, n. 27).
+23
+
+Alimenti di proseguimento a base di isolati di proteine di soia, soli o associati a proteine del latte
+almeno
+0,56 g/100 kJ
+(2,25 g/100 kcal)
+
+al massimo
+0,8 g/100 kJ
+(3,5 g/100 kcal)
+
+Per la fabbricazione di questi alimenti di proseguimento devono essere
+utilizzati soltanto isolati di proteine di soia.
+A parità di valore energetico, l’alimento deve contenere tutti gli aminoacidi
+essenziali e semiessenziali in quantità almeno pari a quelle della proteina di
+riferimento (latte materno secondo l’all. 2 n. 26). In questo calcolo è tuttavia
+possibile sommare i tenori di metionina e cistina se il rapporto fra metionina
+e cistina non è superiore a 3. È possibile sommare i tenori di fenilanina e
+tirosina se il rapporto fra tirosina e fenilanina non è superiore a 2.
+24
+
+In tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di
+migliorare il valore nutritivo delle proteine e unicamente nella proporzione
+necessaria a tale fine.
 
 3
 
-Lipidi
-Almeno
-0,8 g/100 kJ
-(3,3 g/100 kcal)
+Taurina
+Il tenore della taurina eventualmente aggiunta all’alimento di proseguimento
+non deve superare 2,9 mg/100 kJ (12 mg/100 kcal).
 
-31
+4
+
+Lipidi
+almeno
+0,96 g/100 kJ
+(4,0 g/100 kcal)
+
+41
 
 al massimo
-1,5 g/100 kJ
-(6,5 g/100 kcal)
+1,4 g/100 kJ
+(6,0 g/100 kcal)
 
 L’impiego delle seguenti sostanze è vietato:
 – olio di sesamo
 – olio di semi di cotone
 
-32
+42
 
-Acido laurico
-Almeno
+Acido laurinico e acido miristinico
+almeno
 –
 
-33
-
-Acido miristico
-Almeno
-–
-
-34
-
-al massimo
-15 per cento in massa del tenore di grasso totale
-al massimo
-15 per cento in massa del tenore di grasso totale
+43
 
 Acido linoleico (sotto forma di gliceridi = linoleati)
-Almeno
+almeno
 70 mg/100 kJ
 (300 mg/100 kcal)
 
+44
+
 al massimo
-–
+isolatamente o insieme: 20 per cento in massa del
+tenore di grasso totale
+al massimo
+285 mg/100 kJ
+(1200 mg/100 kcal)
 
-Questo valore minimo si applica soltanto al latte di proseguimento con
-aggiunta di olio vegetale.
-35
-
-Il tenore di transacidi grassi non deve essere superiore al 4 per cento del
+Il tenore di transacidi grassi non deve essere superiore al 3 per cento del
 tenore di grassi totale.
+37
 
-36
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+45
 
 Il tenore di acido erucico non deve essere superiore all’1 per cento del tenore
 di grassi totale.
 
-35
+46
 
-817.022.104
+Il tenore di acido alfalinoleico non deve essere inferiore a 12 mg/100 kJ
+(50 mg/100 kcal).
+Il rapporto acido linoleico/acido alfalinoleico non deve essere inferiore a 5
+né superiore a 15.
 
-4
+47
 
-Derrate alimentari e oggetti d'uso
+È permessa l’aggiunta di acidi grassi polinsaturi a lunga catena (atomi di
+carbonio 20 e 22). In questi casi, la loro proporzione rispetto al tenore di
+grassi totale non deve superare:
+471
 
-Carboidrati (Glucidi)
-Almeno
-1,7 g/100 kJ
-(7 g/100 kcal)
+1 per cento per gli acidi grassi-n-3 polinsaturi a lunga catena;
+
+472
+
+2 per cento per gli acidi grassi-n-6 polinsaturi a lunga catena
+(1 per cento per gli acidi arachidonici (20:4 n-6)).
+
+Il tenore di acido eicosapentaenico (20:5 n-3) non può essere superiore a
+quello dell’acido docosaesaenoico (22:6 n-3).
+Il tenore di acido docosaesaenoico (22:6 n-3) non può essere superiore al
+tenore di acidi grassi-n-6 polinsaturi a lunga catena.
+
+5
+
+Fosfolipidi
+Il tenore di fosfolipidi negli alimenti di proseguimento non deve essere
+superiore a 2 g/l.
+
+6
+
+Carboidrati
+almeno
+2,2 g/100 kJ
+(9 g/100 kcal)
+
+61
+62
 
 al massimo
 3,4 g/100 kJ
 (14 g/100 kcal)
 
-41
-
-L’impiego di ingredienti contenenti glutine è vietato.
-
-42
-
+È vietato utilizzare additivi contenenti glutine.
 Lattosio
-Almeno
-0,45 g/100 kJ
-(1,8 g/100 kcal)
+almeno
+1,1 g/100 kJ
+(4,5 g/100 kcal)
 
 al massimo
 –
 
-La disposizione non si applica agli alimenti di proseguimento nei quali la
-parte di proteine di soia rappresenta più del 50 per cento in massa del tenore
-totale di proteine.
-43
+Questa disposizione non si applica agli alimenti di proseguimento nei quali
+le proteine di soia costituiscono oltre il 50 per cento in massa del tenore di
+proteine totale.
+63
 
 Saccarosio, fruttosio, miele
-Almeno
-–
-
-5
-
-Sali minerali
-
-51
-
-Ferro, iodio
-
-al massimo
-singolarmente o in totale: 20 per cento in massa
-del tenore totale di carboidrati.
-
-per 100 kJ
-
-Ferro (mg)
-Iodio (μg)
-
-per 100 kcal
-
 almeno
-
-al massimo
-
-almeno
-
-al massimo
-
-0,25
-1,2
-
-0,5
 –
 
-1
-5
-
-2
-–
-
-52
-
-Zinco
-
-521
-
-Alimenti di proseguimento fabbricati esclusivamente con latte
-Almeno
-0,12 mg/100 kJ
-(0,5 mg/100 kcal)
-
-522
-
-Alimenti di proseguimento contenenti proteine di soia, pure o miste a latte
-Almeno
-0,18 mg/100 kJ
-(0,75 mg/100 kcal)
-
-36
+38
 
 al massimo
-–
-
-al massimo
-–
+isolatamente o insieme: 20 per cento in massa del
+tenore totale di carboidrati
 
 817.022.104
 
 Alimenti speciali
 
-53
+Il miele deve essere trattato in modo da distruggere le spore di Clostridium
+botulinum.
+64
 
-Altri sali minerali
-Il loro tenore deve corrispondere almeno ai valori normalmente riscontrati
-nel latte, ridotto, eventualmente, nella stessa proporzione del tenore di proteine degli alimenti di proseguimento rispetto al tenore del latte. Fungono da
-riferimento i seguenti tenori di sali minerali:
+Glucosio
+Il glucosio può essere aggiunto soltanto agli alimenti di proseguimento a
+base di idrolizzati di proteine. Il glucosio eventualmente aggiunto non deve
+superare 0,5 g/100 kJ (2 g/100 kcal).
+
+7
+
+Fruttoligosaccaridi e galattoligosaccaridi
+I fruttoligosaccaridi e i galattoligosaccaridi possono essere aggiunti agli
+alimenti di proseguimento. In questo caso, il loro tenore non deve superare
+0,8 g/100 ml nella combinazione di 90 per cento di oligogalattosil-lattosio e
+10 per cento di oligofruttosil-saccarosio a elevato peso molecolare.
+Possono essere utilizzate altre combinazioni e impiegati i tenori massimi di
+fruttoligosaccaridi e galattoligosaccaridi conformemente all'articolo 18
+capoverso 2 lettera a numero 2.
+
+8
+81
+
+Sali minerali
+Alimenti di proseguimento a base di proteine del latte o di idrolizzati di
+proteine
+per 100 kJ
 
 Sodio (mg)
 Potassio (mg)
-Cloruro (mg)
+Cloro (mg)
 Calcio (mg)
 Fosforo (mg)
 Magnesio (mg)
+Ferro (mg)
+Zinco (mg)
 Rame (μg)
+Iodio (μg)
+Selenio (μg)
+Manganese (μg)
+Fluoro (μg)
 
-per 100 g di componenti
-solidi privi di grasso
+per 100 kcal
 
-per g di proteina
+Minimo
 
-550
-1680
-1050
-1350
-1070
-135
-225
+Massimo
 
+Minimo
+
+Massimo
+
+5
 15
-43
-28
+12
+12
+6
+1,2
+0,14
+0,12
+8,4
+2,5
+0,25
+0,25
+–
+
+14
+38
+38
+33
+22
+3,6
+0,5
+0,36
+25
+12
+2,2
+25
+25
+
+20
+60
+50
+50
+25
+5
+0,6
+0,5
 35
-28
-3,5
-6
+10
+1
+1
+–
 
-54
+60
+160
+160
+140
+90
+15
+2
+1,5
+100
+50
+9
+100
+100
 
-Il rapporto calcio/fosforo non deve superare 2,0.
+Negli alimenti di proseguimento il rapporto calcio/fosforo deve essere compreso tra 1,0 e 2,0.
+82
 
-6
+Alimenti di proseguimento a base di isolati di proteine di soia, soli o mescolati a proteine del latte
+
+39
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
+
+Si applicano tutti i requisiti di cui al numero 81. Sono fatti salvi ferro e
+fosforo, per cui valgono i requisiti seguenti:
+per 100 kJ
+
+Ferro (mg)
+Fosforo (mg)
+
+9
+
+per 100 kcal
+
+Minimo
+
+Massimo
+
+Minimo
+
+Massimo
+
+0,22
+7,5
+
+0,65
+25
+
+0,9
+30
+
+2,5
+100
 
 Vitamine
 per 100 kJ
-almeno
-
-Vitamina A (μg-ER)51
-Vitamina D (μg)52
-
-Vitamina C (mg)
-Vitamina E (mg-α-ET)53
-
-51
-52
-53
+Minimo
 
 per 100 kcal
-al massimo
+Massimo
 
+Vitamina A (μg-RE)75
 14
 43
 0,25
 0,75
-1,9
-–
+Vitamina D (μg)76
+Vitamina B1 (Tiamina) (μg)
+14
+72
+Vitamina B2 (Riboflavina) (μg) 19
+95
+72
+375
+Niacina (μg)77
+Acido pantotenico (μg)
+95
+475
+Vitamina B6 (μg)
+9
+42
+Biotina (μg)
+0,4
+1,8
+Acido folico (μg)
+2,5
+12
+Vitamina B12 (μg)
+0,025
+0,12
+Vitamina C (mg)
+2,5
+7,5
+Vitamina K (μg)
+1
+6
 0,5/g
-–
-di acidi grassi
+1,2
+Vitamina E (mg-α-TE)78
+acidi grassi
 polinsaturi,
-espressi come
-acido linoleico, ma in
-nessun caso
-meno di
+espressi
+come acido
+linoleico,
+corretto per
+tenere
+conto dei
+legami
+doppi79,ma
+in nessun
+caso
+inferiore a
 0,1 mg/
 100 kJ
 disponibili
+75
+76
+77
+78
+79
 
-almeno
+80
 
-al massimo
+40
+
+Minimo
+
+Massimo
 
 60
 180
 1
 3
-8
-–
+60
+300
+80
+400
+300
+1500
+400
+2000
+35
+175
+1,5
+7,5
+10
+50
+0,1
+0,5
+10
+30
+4
+25
 0,5/g
-–
-di acidi grassi
+5
+acidi grassi
 polinsaturi,
 espressi come
-acido linoleico, ma in
-nessun caso
-meno di
-0,5 mg/
+acido linoleico, corretto
+per tenere
+conto dei
+legami
+doppi80, ma
+in nessun
+caso inferiore
+a 0,5 mg/
 100 kcal
 disponibili
 
-ER = equivalente retinolo, tutti trans.
-Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 UI di vitamina D.
-α-ET = d-α-equivalente tocoferolo.
-
-37
+ER = equivalente retinolo, tutti trans
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 UI di vitamina D
+Niacina preformata
+α-TE = equivalente d-α-tocoferolo
+0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
+1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
+(20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
+0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
+1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
+(20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
 
 817.022.104
 
-7
+Alimenti speciali
 
-È permesso utilizzare i seguenti nucleotidi:
+10
+
+Nucleotidi
+Possono essere impiegati i seguenti nucleotidi:
 
 citidina-5’ monofosfato
 uridina-5’ monofosfato
@@ -2845,16 +3146,12 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-54
-55
+81
+82
 
-38
+Valore massimo81
 
-Derrate alimentari e oggetti d'uso
-
-al massimo54
-
-al massimo55
+Valore massimo82
 
 (mg/100 kJ)
 
@@ -2872,17 +3169,17 @@ al massimo55
 0,50
 1,00
 
-La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
-(5 mg/100 kcal).
-La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
-(5 mg/100 kcal).
+La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ (5 mg/100 kcal).
+La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ (5 mg/100 kcal).
+
+41
 
 817.022.104
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
-Allegato 6
-(art. 18 cpv. 5 ed art. 19 cpv. 10)
+Allegato 683
+(art. 18a cpv. 5 e 19 cpv. 10)
 
 Valori di riferimento per la caratterizzazione del valore nutritivo
 di derrate alimentari destinate a lattanti e bambini in tenera età
@@ -2892,58 +3189,89 @@ Valore di riferimento
 
 Vitamina A
 Vitamina D
+Vitamina E
+Vitamina K
 Vitamina C
-Vitamina B1 (tiamina)
-Vitamina B2 (riboflavina)
-Equivalente della niacina
+Vitamina B1 (Tiamina)
+Vitamina B2 (Riboflavina)
+Niacina
 Vitamina B6
 Folato
 Vitamina B12
+Acido pantotenico
+Biotina
 Calcio
+Fosforo
+Potassio
+Sodio
+Cloro
 Ferro
 Zinco
 Iodio
 Selenio
 Rame
+Magnesio
+Manganese
 
 (μg)
-(μg)
-(mg)
-(mg)
-(mg)
-(mg)
-(mg)
-(μg)
-(μg)
-(mg)
-(mg)
-(mg)
-(μg)
-(μg)
-(mg)
-
 400
-10
-25
+(μg)
+7
+(mg TE) 5
+12
+(μg)
+(mg)
+45
+(mg)
 0,5
+(mg)
+0,7
+(mg)
+7
+(mg)
+0,7
+125
+(μg)
+(μg)
 0,8
-9
-0,7
-100
-0,7
-400
-6
-4
-70
+(mg)
+3
 10
-0,4
+(μg)
+(mg)
+550
+(mg)
+550
+(mg)
+1000
+(mg)
+400
+(mg)
+500
+(mg)
+8
+(mg)
+5
+80
+(μg)
+20
+(μg)
+(mg)
+0,5
+(mg)
+80
+(mg)
+1,2
 
-39
+83
+
+42
+
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+Alimenti speciali
 
 817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 Allegato 7
 (art. 19 cpv. 5 lett. a e cpv. 7 lett. c)
 
@@ -2989,13 +3317,12 @@ aggiungere aminoacidi esclusivamente allo scopo di migliorare il valore
 nutritivo della miscela proteica e unicamente nella proporzione necessaria a
 tal fine.
 
-40
+43
 
 817.022.104
-
-Alimenti speciali
-
 25
+
+Derrate alimentari e oggetti d'uso
 
 Composizione degli aminoacidi nella caseina
 (g per 100 g di proteina)
@@ -3065,11 +3392,12 @@ totale di grasso;
 c. il tenore di acido linoleico (sotto forma di gliceridi = linoleati) deve
 raggiungere un valore compreso tra 70 mg/100 kJ (300 mg/100 kcal) e
 285 mg/100 kJ (1200 mg/100 kcal).
-41
+
+44
 
 817.022.104
 
-Derrate alimentari e oggetti d'uso
+Alimenti speciali
 
 5
 
@@ -3113,8 +3441,6 @@ Vitamina D (μg)[2]
 
 63
 
-42
-
 per 100 kcal
 
 almeno
@@ -3144,9 +3470,12 @@ vitamina D.
 I valori massimi riportati si applicano anche quando le vitamine A o D sono
 aggiunte ad altri alimenti per lo svezzamento a base di cereali.
 
-Alimenti speciali
+45
 
 817.022.104
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 8
 (art. 19 cpv. 5 lett. b e cpv. 7 lett. c)
 
@@ -3193,11 +3522,11 @@ inferiore a 0,5 g/100 kJ (2,2 g/100 kcal);
 d. il tenore totale di proteine di ogni tipo presenti nel prodotto non deve
 essere inferiore a 0,7 g/100 kJ (3 g/100 kcal).
 
-43
+46
+
+Alimenti speciali
 
 817.022.104
-
-Derrate alimentari e oggetti d'uso
 
 14
 
@@ -3253,12 +3582,11 @@ superiore a 1,4 g/100 kJ (6 g/100 kcal).
 In tutti gli altri prodotti il tenore totale di grasso proveniente da ogni fonte
 contenuto nel prodotto non deve essere superiore a 1,1 g/100 kJ (4,5 g/100
 kcal).
-
-44
-
-Alimenti speciali
+47
 
 817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 4
 
@@ -3291,7 +3619,7 @@ vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ
 
 Vitamina A
 Nel succo di verdura il tenore di vitamina A del prodotto finito non deve
-essere inferiore a 25 μg ER/100 kJ (100 μg ER/100 kcal)56. La vitamina A
+essere inferiore a 25 μg ER/100 kJ (100 μg ER/100 kcal)84. La vitamina A
 non può essere aggiunta ad altre pappe di complemento.
 
 53
@@ -3299,16 +3627,15 @@ non può essere aggiunta ad altre pappe di complemento.
 Vitamina D
 La vitamina D non può essere aggiunta ad altre pappe di complemento.
 
-56
+84
+
+48
 
 ER = equivalente retinolo, tutti trans.
 
-45
+Alimenti speciali
 
 817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 Allegato 9
 (art. 19 cpv. 5 lett. c, cpv. 9 e 10)
 
@@ -3344,11 +3671,11 @@ Dexpantenolo
 Folato
 Acido folico
 
-46
-
-Alimenti speciali
+49
 
 817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 Vitamina B12
 Cianocobalamina
@@ -3384,11 +3711,11 @@ L-triptofano
 L-tirosina
 L-valina
 
-47
+50
+
+Alimenti speciali
 
 817.022.104
-
-Derrate alimentari e oggetti d'uso
 
 3. Sali minerali (macroelementi e oligoelementi)
 Calcio
@@ -3431,12 +3758,9 @@ Saccarato ferrico (III)
 Difosfato ferrico di sodio
 Carbonato ferroso (II)
 
-48
-
-Alimenti speciali
+51
 
 817.022.104
-
 Rame
 Complesso rame-lisina
 Carbonato rameico (II)
@@ -3473,31 +3797,32 @@ Inositolo
 L-carnitina
 L-cloridrato di carnitina
 
-49
-
-817.022.104
+52
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 10
+817.022.104
+
+Alimenti speciali
+
+Allegato 1085
 (art. 19 cpv. 6)
 
 Quantità massime di vitamine, sali minerali e oligoelementi
 aggiunti ad alimenti per lo svezzamento a base di cereali e ad
-altre pappe di complemento per lattanti e bambini in tenera età
-Osservazione: i requisiti delle sostanze nutritive si riferiscono al prodotto consegnato ai consumatori pronto al consumo o preparato pronto al consumo in base alle
-istruzioni del fabbricante. Fanno eccezione potassio e calcio, nel cui caso i requisiti
-si riferiscono al prodotto destinato alla consegna ai consumatori.
+altri alimenti di complemento per lattanti e bambini in tenera età
+Osservazione: i requisiti delle sostanze nutritive si riferiscono al prodotto consegnato ai consumatori pronto al consumo o preparato per il consumo in base alle istruzioni del fabbricante. Fanno eccezione potassio e calcio, nel cui caso i requisiti si
+riferiscono al prodotto destinato alla consegna ai consumatori.
 Sostanza nutritiva
 
 Valore massimo per 100 kcal
 
-Vitamina A (μg ER)
+Vitamina A (μg RE)
 Vitamina D (μg)
-Vitamina E (mg α-ET)
+Vitamina E (mg α-TE)
 Vitamina C (mg)
-Vitamina B1 (tiamina) (mg)
-Vitamina B2 (riboflavina) (mg)
+Vitamina B1 (Tiamina) (mg)
+Vitamina B2 (Riboflavina) (mg)
 Niacina (mg NE)
 Vitamina B6 (mg)
 Acido folico (μg)
@@ -3541,19 +3866,23 @@ Manganese (mg)
 [5]
 [6]
 
-50
+In conformità con le disposizioni di cui agli allegati 7 e 8
+Valore massimo applicabile ai prodotti arricchiti di ferro
+Valore massimo applicabile alle pietanze a base di frutta, succhi e nettari di frutta e succhi
+di verdura
+Valore massimo applicabile alle derrate alimentari a base di cereali trasformate
+Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 3 lett. a e b
+Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 3 lett. d
 
-In conformità con le disposizioni degli allegati 5 e 6.
-Valore massimo applicabile ai prodotti arricchiti di ferro.
-Valore massimo applicabile ai piatti a base di frutta, succhi e nettari di frutta e succhi
-di verdura.
-Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
-Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 3 lettere a e b.
-Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 3 lettera d.
+85
+
+Nuovo testo giusta il n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+53
 
 817.022.104
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
 Allegato 11
 (art. 20 cpv. 3 e 5)
@@ -3614,11 +3943,11 @@ Al massimo 2 g per kg di peso corporeo
 al giorno, comprese le proteine assunte
 con la normale alimentazione.
 
-51
+54
 
-52
+55
 
-57
+86
 
 Aumento delle prestazioni
 di corta durata in ambito
@@ -3693,7 +4022,7 @@ aumento di peso.
 
 Osservazioni
 
-Allegato 1257
+Allegato 1286
 (art. 20 cpv. 7 e 13)
 
 Non può essere
@@ -3708,9 +4037,9 @@ Condizioni
 Sostanze permesse negli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
 (alimenti di complemento)
 
-Derrate alimentari e oggetti d'uso
+Alimenti speciali
 
-53
+56
 
 circa il doppio):
 L-lisina 700 mg
@@ -3724,8 +4053,8 @@ L-isoleucina 700 mg
 Fabbisogno minimo
 in mg per razione
 giornaliera o mg/100 g di giornaliero
-proteine
 (il fabbisogno ottimale è
+proteine
 
 Aminoacidi
 
@@ -3739,8 +4068,8 @@ Taurina
 L-glutamina
 L-glicina
 
-in mg per razione
 al massimo 2 g/giorno
+in mg per razione
 giornaliera
 in g per razione giornaliera al massimo 10 g/giorno
 in g per razione giornaliera al massimo 5 g/giorno
@@ -3770,7 +4099,7 @@ Caffeina
 
 Sostanza
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
 Menzione pubblicitaria
 
@@ -3793,9 +4122,9 @@ Osservazioni
 
 817.022.104
 
-Derrate alimentari e oggetti d'uso
+Alimenti speciali
 
-Allegato 1358
+Allegato 1387
 (art. 20 cpv. 7 e 8, 21 cpv. 4, 22 cpv. 3, 4 e 5, 22a cpv. 4 e 22b cpv. 5)
 
 Vitamine, sali minerali e altre sostanze nutritive
@@ -3869,9 +4198,7 @@ Cloro
 Altre sostanze nutritive
 Coenzima Q 10
 Isoflavoni
-58
-
-54
+87
 
 30 mg
 50 mg
@@ -3879,9 +4206,11 @@ Isoflavoni
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal
 1° gen. 2007 (RU 2006 4919).
 
+57
+
 817.022.104
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
 Vitamina/Minerale/Altra sostanza nutritiva
 
@@ -3903,16 +4232,16 @@ acidi grassi EPA + DHA
 
 a
 
-EPA: acido eicosapentaenoico; DHA: acido docosaesaenoico
+58
 
-55
+EPA: acido eicosapentaenoico; DHA: acido docosaesaenoico
 
 817.022.104
 
-Derrate alimentari e oggetti d'uso
+Alimenti speciali
 
-Allegato 1459
-(art. 20 cpv. 7 e 9, 20a cpv. 4, 21 cpv. 5, 22 cpv. 6, 22a cpv. 5 e 22b cpv. 6)
+Allegato 1488
+(art. 20 cpv. 7 e 9, 21 cpv. 5, 22 cpv. 6, 22a cpv. 5 e 22b cpv. 6)
 
 Composti autorizzati delle sostanze nutritive
 Categoria 1: Vitamine
@@ -3943,17 +4272,15 @@ Niacina
 Acido nicotinico
 Nicotinamide
 
-59
-
-56
+88
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 15 nov. 2006 (RU 2006 4919).
-Aggiornato dal n. II dell'O del DFI del 16 mar. 2007 (RU 2007 1065).
+Aggiornato dal n. II delle O del DFI del 16 mar. 2007 (RU 2007 1065) e dal n. III cpv. 3
+dell'O del DFI del 7 mar. 2008 (RU 2008 961).
 
-Alimenti speciali
+59
 
 817.022.104
-
 Acido pantotenico
 D-pantotenato di calcio
 D-pantotenato di sodio
@@ -3991,11 +4318,13 @@ Ossido
 Chelato di aminoacidi
 Pidolato
 
-57
-
-817.022.104
+60
 
 Derrate alimentari e oggetti d'uso
+
+Alimenti speciali
+
+817.022.104
 
 Magnesio
 Acetato
@@ -4040,12 +4369,9 @@ Ioduro di potassio
 Iodato di potassio
 Ioduro di sodio
 Iodato di sodio
-58
-
-Alimenti speciali
+61
 
 817.022.104
-
 Zinco
 Acetato
 Cloruro
@@ -4088,11 +4414,13 @@ Seleniato di sodio
 Selenito acido di sodio
 Selenito di sodio
 Lievito arricchito
-59
-
-817.022.104
+62
 
 Derrate alimentari e oggetti d'uso
+
+Alimenti speciali
+
+817.022.104
 
 Cromo (III) e i suoi esaidrati
 Cloruro
@@ -4135,43 +4463,46 @@ L-valina
 N-acetil-L-cisteina (soltanto per alimenti a fini medici speciali)
 N-acetil-L-metionina (soltanto per alimenti a fini medici speciali)
 
-60
-
-Alimenti speciali
-
-817.022.104
-
-Categoria 4: Altre sostanze
-Colina
-Cloruro di colina
-Bitartrato di colina
-Citrato di colina
-Inositolo
-Coenzima Q10
-Isoflavoni estratti da soia e/o trifoglio rosso
-Luteina estratta da tagetes
-Zeaxantina estratta da tagetes
-Licopina estratta da pomodori
-EPA da olio di pesce od olio di alga
-DHA da olio di pesce od olio di alga
-
-61
+63
 
 817.022.104
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 14a60
+Categoria 4: altre sostanze
+L-Carnitina
+L-cloridrato di carnitina
+L-Carnitina-L-Tartrato
+Monoidrato di creatina
+Colina
+Cloruro di colina
+Tartrato di colina
+Citrato di colina
+Coenzima Q10
+DHA da olio di pesce od olio di alga
+EPA da olio di pesce od olio di alga
+Inositolo
+Isoflavoni estratti da soia e/o trifoglio rosso
+Luteina estratta da tagete
+Licopina estratta da pomodori
+Omega – 3 – acidi grassi estratti da oli vegetali, oli di pesce e oli di alga
+Taurina
+Zeaxantina da tagete
+
+64
+
+Alimenti speciali
+
+817.022.104
+Allegato 14a89
 (art. 20a)
 
-Composizione essenziale degli alimenti dietetici destinati a fini
-medici speciali
+Composizione essenziale degli alimenti dietetici destinati
+a fini medici speciali
 Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati in
 quanto tali o ricostituiti secondo le istruzioni del fabbricante.
 
-60
-
-62
+89
 
 1.
 
@@ -4214,12 +4545,14 @@ Le vitamine e i sali minerali contenuti nei prodotti di cui all’articolo 20a
 capoverso 2 lettera c, diversi da quelli destinati specificatamente ai lattanti,
 non devono superare i valori massimi indicati nella tabella 2; sono fatte salve le modifiche di una o più sostanze nutritive, sempre che siano rese necessarie dalla destinazione specifica del prodotto.
 
-Introdotto dal n. II cpv. 3 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4919).
+Introdotto dal n. II cpv. 3 dell’O del DFI del 15 nov. 2006 (RU 2006 4919). Aggiornato
+dal n. III cpv. 3 dell'O del DFI del 7 mar. 2008 (RU 2008 961).
+
+65
 
 817.022.104
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
 Tabella 1
 
@@ -4383,184 +4716,129 @@ meno di 0,5 mg
 per 100 kcal
 disponibili
 
-63
-
-817.022.104
-
-Derrate alimentari e oggetti d'uso
-
 Sali minerali
-Per 100 kJ
-
-Per 100 kcal
-
-Minimo
-
-Massimo
-
-Minimo
-
-Massimo
+per 100 kJ
 
 Sodio (mg)
+Cloruro (mg)
+66
+
+per 100 kcal
+
+Minimo
+
+Massimo
+
+Minimo
+
+Massimo
 
 5
+12
 
 14
-
-20
-
-60
-
-Cloruro (mg)
-
-12
-
 29
 
+20
 50
 
+60
 125
-
-Potassio (mg)
-
-15
-
-35
-
-60
-
-145
-
-Calcio (mg)
-
-12
-
-60
-
-50
-
-250
-
-Fosforo (mg)a
-
-6
-
-22
-
-25
-
-90
-
-Magnesio (mg)
-
-1,2
-
-3,6
-
-5
-
-15
-
-Ferro (mg)
-
-0,12
-
-0,5
-
-0,5
-
-2
-
-Zinco (mg)
-
-0,12
-
-0,6
-
-0,5
-
-2,4
-
-Rame (μg)
-
-4,8
-
-29
-
-20
-
-120
-
-Iodio (μg)
-
-1,2
-
-8,4
-
-5
-
-35
-
-Selenio (μg)
-
-0,25
-
-0,7
-
-1
-
-3
-
-Manganese (mg)
-
-0,012
-
-0,05
-
-0,05
-
-0,2
-
-Cromo (μg)
-
-–
-
-2,5
-
-–
-
-10
-
-Molibdeno (μg)
-
-–
-
-2,5
-
-–
-
-10
-
-Fluoruro (mg)
-
-–
-
-0,05
-
-–
-
-0,2
-
-a
-
-64
-
-Il rapporto calcio/fosforo deve essere compreso tra 1,2 e 2,0.
 
 817.022.104
 
 Alimenti speciali
+
+per 100 kJ
+
+Potassio (mg)
+Calcio (mg)
+Fosforo (mg)a
+Magnesio (mg)
+Ferro (mg)
+Zinco (mg)
+Rame (μg)
+Iodio (μg)
+Selenio (μg)
+Manganese (μg)
+Cromo (μg)
+Molibdeno (μg)
+Fluoruro (mg)
+a
+
+per 100 kcal
+
+Minimo
+
+Massimo
+
+Minimo
+
+Massimo
+
+15
+12
+6
+1,2
+0,12
+0,12
+4,8
+1,2
+0,25
+0,25
+–
+–
+–
+
+35
+60
+22
+3,6
+0,5
+0,6
+29
+8,4
+0,7
+25
+2,5
+2,5
+0,05
+
+60
+50
+25
+5
+0,5
+0,5
+20
+5
+1
+1
+–
+–
+–
+
+145
+250
+90
+15
+2
+2,4
+120
+35
+3
+100
+10
+10
+0,2
+
+Il rapporto calcio/fosforo deve essere compreso tra 1,2 e 2,0
+
+67
+
+817.022.104
+
+Derrate alimentari e oggetti d'uso
 
 Tabella 2
 
@@ -4708,6 +4986,8 @@ caso meno di
 
 a
 
+68
+
 3
 0,5/g di acidi
 grassi polinsaturi espressi in
@@ -4719,11 +4999,9 @@ caso meno di
 
 Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
 
-65
-
 817.022.104
 
-Derrate alimentari e oggetti d'uso
+Alimenti speciali
 
 Sali minerali
 Per 100 kJ
@@ -4892,13 +5170,13 @@ Fluoruro (mg)
 
 a
 
-66
-
 Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
+
+69
 
 817.022.104
 
-Alimenti speciali
+Derrate alimentari e oggetti d'uso
 
 Allegato 15
 (art. 23 cpv. 3)
@@ -4927,10 +5205,4 @@ Vitamina B12
 2 mg
 0.002 mg
 
-67
-
-817.022.104
-
-68
-
-Derrate alimentari e oggetti d'uso
+70
