@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.104"
 title: "Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/95999/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/96001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18955"
 format: "pdf"
 ---
@@ -16,25 +16,28 @@ Beschluss
 über die Schulgelder, welche von Studenten der
 höheren Berufsfachschulen erhoben werden
 vom 28. Mai 2003
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Interkantonale Fachschulvereinbarung (FSV) vom 27. August
 1998;
 eingesehen das Gesetz zum Beitritt zur Interkantonalen Fachschulvereinbarung (FSV) vom 24. Mai 2002;
 auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
+Art. 11
 
-Art. 1
 Individuelles Schulgeld
+
 Das individuelle Schulgeld zulasten der Studenten der
 a) Schweizerischen Tourismusfachschule (STF), in Siders;
-b) Höheren Fachschule für Wirtschaftsinformatik (HFW), in Siders;
-c) Die Studiengänge (Mittelschule) der sozial-beruflichen Lehrer und der
-Kleinkinderzieher, die der Fachhochschule Wallis für Gesundheit und soziale Arbeit (HEVs2) angeschlossen sind,
+b) aufgehoben;
+c) die Studiengänge (Mittelschule) der sozial-beruflichen Lehrer und der
+Kleinkinderzieher, die der Fachhochschule Wallis für Gesundheit und soziale Arbeit (FHW-GS) angeschlossen sind,
 wird auf 1’000 Franken pro Jahr festgesetzt.
 Art. 2
-Weitere Beiträge
 1
+
+Weitere Beiträge
+
 Zusätzlich zu dem unter Art. 1 vorgesehenen Schulgeld für die erwähnten
 Schulen und Studiengänge bezahlen Studenten aus Kantonen, die der FSV
 nicht beigetreten sind, persönlich den jährlichen Beitrag für Studierende aus
@@ -104,3 +107,20 @@ Er wird im Amtsblatt veröffentlicht und tritt am 1. September 2003 in Kraft.
 So angenommen im Staatsrat zu Sitten, den 28. Mai 2003.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+B über die Schulgelder, welche von Studenten der
+höheren Berufsfachschulen erhoben werden vom
+28. Mai 2003
+1
+Änderung vom 28. Mai 2008: n.W.: Art. 1
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 2003, 290
+Abl. Nr. 24/2007
+
+1.9.2003
+1.4.2008
