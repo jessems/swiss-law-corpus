@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/28927/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/28932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Art. 1
 Der Oberamtmann
 Nebst den in Artikel 5 des Gesetzes vorgesehenen Befugnissen obliegt ihm
 folgendes:
-a) er inspiziert in seinem Bezirk die Feuerwehrkorps, das Material und die
-Einrichtungen zur Brandbekämpfung;
+a) er inspiziert in seinem Bezirk die Feuerwehrkorps, das Material und
+die Einrichtungen zur Brandbekämpfung;
 b) er ordnet periodisch regionale Feuerwehrübungen an;
 c) er beruft alljährlich im November oder Dezember alle Präsidenten der
 Feuerkommissionen und die Feuerwehrkommandanten des Bezirkes zu
@@ -58,8 +58,8 @@ e) er bewilligt die Inbetriebnahme von Aufzügen, Warenaufzügen und
 Fahrtreppen.
 Art. 2
 Der Gemeinderat
-Nebst den in Artikel 6 des Gesetzes vorgesehenen Befugnissen obliegt dem
-Gemeinderat folgendes:
+Nebst den in Artikel 6 des Gesetzes vorgesehenen Befugnissen obliegt
+dem Gemeinderat folgendes:
 a) er ernennt den Präsidenten und die Mitglieder der lokalen
 Feuerkommission;
 b) er beschafft das Material und die Einrichtungen zur Brandbekämpfung
@@ -158,11 +158,8 @@ Konzession vorgesehenen Bedingungen nicht mehr erfüllen.
 2 Für die Ausübung seiner Aufgaben verfügt es über Feuerinspektoren,
 deren Tätigkeitsgebiet von der Gebäudeversicherung festgelegt wird.
 Art. 6
-
 Das kantonale Inspektorat für elektrische Installationen
-
 1 Das kantonale Inspektorat für elektrische Installationen:
-
 a) führt die Kontrolle der Blitzableiter, Aufzüge, Warenaufzüge und
 Fahrtreppen durch;
 b) überwacht im Hinblick auf die Brandverhütung die Ausführung der
@@ -236,7 +233,7 @@ brandgefährdeten Räumen.
 unverzüglich die bedrohten Personen und die Feuerwehr zu alarmieren.
 Art. 9
 Feuerungsverbot
-Im Falle drohender Gefahr, verursacht durch defekte Installationen,
+1 Im Falle drohender Gefahr, verursacht durch defekte Installationen,
 gefährliche provisorische Installationen, Feuerungen in Räumen, in
 welchen leichtbrennbare Stoffe und Waren angehäuft sind, Kamine in
 schlechtem Zustand, spricht die lokale Feuerkommission das
@@ -256,8 +253,6 @@ vorschriftsgemäss befunden werden. An alle vom Verbot in Kenntnis
 gesetzten Organe ist davon Mitteilung zu machen. Das Grundbuchamt
 meldet allen Hypothekargläubigern die Aufhebung des Feuerungsverbotes.
 Allfällige Kosten gehen zu Lasten des Fehlbaren.
-1
-
 Art. 10
 
 Ordnung in den Gebäuden
@@ -360,6 +355,7 @@ b) 6 m, wenn eine Aussenwand eine brennbare, die andere eine nicht
 brennbare äusserste Schicht aufweist;
 c) 4 m, wenn beide Aussenwände eine nicht brennbare äusserste Schicht
 aufweisen.
+
 Art. 22
 b) Zur Grundstücksgrenze
 1 Von einem Gebäude zur Grundstücksgrenze ist mindestens folgender
@@ -528,8 +524,11 @@ von Maschinen, Behältern und dergleichen.
 Feuerpolizei und jene zur Regelung der Installation von Geräten zu
 verstehen.
 Art. 31
+
 c) Bewilligungsverfahren
+
 1 Vor Beginn der Arbeiten hat der Installateur dem kantonalen Inspektorat
+
 für elektrische Installationen folgende Unterlagen einzureichen:
 a) die technischen Angaben des Geräts;
 b) die Liste der Vorschriften, Normen oder Spezifikationen, die für das
@@ -607,6 +606,7 @@ Feuerpolizei – V
 
 die gemäss Bundesgesetzgebung mit der Kontrolle elektrischer Anlagen
 beauftragten Organe.
+
 Art. 430 Mangelhafte Installationen
 1 Das Inspektorat für elektrische Installationen zeigt den Eigentümern und
 den von der Bundesgesetzgebung vorgesehenen Kontrollorganen die von
@@ -660,11 +660,14 @@ Ausschreibung stattfinden.
 Art. 436a Berufshaftpflichtversicherung
 Die Versicherungssumme der Berufshaftpflichtversicherung
 mindestens 3 Millionen Franken betragen.
+Art. 437
 
 muss
 
-Art. 437 Unstimmigkeiten mit dem Kunden
+Unstimmigkeiten mit dem Kunden
+
 1 Bei Unstimmigkeiten mit einem Eigentümer oder einem Mieter kann die
+
 Gebäudeversicherung auf schriftliches und begründetes Gesuch hin
 ausnahmsweise die Verrichtung des Kaminfegerdienstes durch einen
 anderen Konzessionsinhaber anordnen.
@@ -679,8 +682,12 @@ Art. 439
 
 Verweigerung der Reinigung
 
-Art. 440 Obligatorische Kaminreinigung
+Art. 440
+
+Obligatorische Kaminreinigung
+
 1 Die Feuerungsanlagen für Raumheizung, Warmwasseraufbereitung und
+
 Kochzwecke werden gemäss der folgenden jährlichen Häufigkeit
 kontrolliert und gereinigt:
 a) Anlagen mit flüssigen Brennstoffen
@@ -755,6 +762,7 @@ Feuerpolizei – V
 
 Weisungen des Schweizerischen Vereins des Gas- und Wasserfaches
 (SVGW), die vorliegender Verordnung beigelegt sind.
+
 Art. 441 Öftere Kaminreinigung
 In besonders intensiv benützten Heizungsinstallationen werden im
 Einvernehmen mit dem Eigentümer oder Verwalter öftere Reinigungen
@@ -777,19 +785,22 @@ Die Gebäudeversicherung kann für Installationen, die nicht regelmässig
 benützt werden, nach Rücksprache mit dem Kaminfeger Reinigungen in
 grösseren Zeitabständen bewilligen.
 Art. 442a Kontrolle der Rauchkanäle vor der Inbetriebnahme
-1
 Alle Rauchkanäle müssen vor ihrer Inbetriebnahme vom
 Kaminfegermeister kontrolliert werden.
 2 Die der lokalen Feuerkommission übertragenen Kontrollaufgaben für die
 im Bau befindlichen Gebäude bleiben vorbehalten.
+1
+
 Art. 443 Werkzeug
-1 Der Kaminfegermeister hat seinen Angestellten das vollständige
+Der Kaminfegermeister hat seinen Angestellten das vollständige
 Werkzeug zur Verfügung zu stellen; dasselbe hat sich stets in
 einwandfreiem Zustand zu befinden; das Werkzeug ist der Bedeutung des
 Unternehmens anzupassen.
 2 Die Gebäudeversicherung kann dieses Werkzeug, das den Richtlinien des
 Schweizerischen Kaminfegermeister-Verbandes entsprechen muss,
 jederzeit kontrollieren.
+1
+
 Art. 444
 …
 
@@ -835,10 +846,16 @@ Art. 448 Untersuchungen
 Das Oberamt und die Gebäudeversicherung können den Kreiskaminfeger
 zu Kontrollen von Kamin- und Feuerungsinstallationen sowie zu
 Untersuchungen bei Kaminbränden oder bei Brandfällen beiziehen.
-Art. 449 Rechnungstellung
+Art. 449
+
+Rechnungstellung
+
 1 Die Rechnungen für Kaminfegerarbeiten müssen detailliert ausgefertigt
+
 werden.
+
 2 Hierfür sind die vom Kaminfeger-Verband des Kantons Freiburg gemäss
+
 den Weisungen der Gebäudeversicherung vorbereiteten und zur Verfügung
 gestellten Formulare zu benützen.
 3 Die Kaminfeger müssen den Kaminfegertarif auf sich tragen. Bei der
@@ -905,8 +922,12 @@ und Feuerwehrmänner.
 2 Der Mindestbestand eines Gemeindefeuerwehrkorps beträgt 25 Mann.
 3 Aus stichhaltigen Gründen kann die Gebäudeversicherung einen
 reduzierten Bestand gestatten.
-Art. 456 Kaderbeförderungsbedingungen
+Art. 456
+
+Kaderbeförderungsbedingungen
+
 1 Die Beförderung zu den verschiedenen Graden erfolgt unter folgenden
+
 Bedingungen:
 a) Unteroffizier: Besuch von Kaderkursen;
 b) Offizier: Besuch von Unteroffizierskursen und erfolgreiche
@@ -924,9 +945,11 @@ wenn er einen kantonalen Kommandantenkurs mit Erfolg besucht hat.
 3 Ein Kommandant kann erst dann zum Major befördert werden, wenn er
 mit Erfolg den Schweizerischen Instruktorenkurs besucht hat und wenn
 sein Bataillonsbestand über 150 Mitglieder aufweist.
-Art. 457 Ausnahme
-Der Präsident der kantonalen technischen Kommission trägt in Ausübung
-dieser Funktion den Majorsgrad.
+Art. 457
+…
+
+Ausnahme
+
 Art. 458 Ernennung des Kommandanten
 Der Kommandant wird vom Gemeinderat ernannt. Diese Ernennung kann
 nur
@@ -939,9 +962,14 @@ und
 der
 Gebäudeversicherung erfolgen. Der Kommandant wird vom Oberamtmann
 vereidigt.
-Art. 459 Ernennung des Kaders
+Art. 459
+
+Ernennung des Kaders
+
 1 Die Subalternoffiziere werden vom Gemeinderat ernannt auf Vorschlag
+
 des Stabes und nach Begutachtung durch die Feuerkommission.
+
 2 Die Unteroffiziere werden vom Stab ernannt.
 
 20
@@ -979,17 +1007,20 @@ befohlenen Dienstes ereigneten, dem Präsidenten der erwähnten Kasse,
 bzw. der Gebäudeversicherung, wenn es sich um Zivilpersonen handelt,
 welche freiwillig oder nach Aufgebot Hilfe leisteten.
 Art. 461 Polizeidienst
-1 Der Polizeidienst trifft die ersten Massnahmen zur Regelung des
+Der Polizeidienst trifft die ersten Massnahmen zur Regelung des
 Verkehrs bis zum Eintreffen der Gemeinde- oder Kantonspolizei.
 2 Er besorgt den Ordnungsdienst auf dem Brandplatz und verwehrt allen
 fremden Personen den Zutritt.
-Art. 462 Ausbildung
-Der Kantonale Feuerwehrverband organisiert, im Einvernehmen mit der
-Gebäudeversicherung, die Offiziers- und Spezialistenausbildung.
-Art. 463 Obligatorische Übungen
-1 In jeder Gemeinde sind jährlich mindestens drei Übungen mit dem
-Vollbestand zu organisieren, wovon eine Alarmübung.
-2 Zusätzlich sind zwei besondere Kaderübungen zu organisieren.
+1
+
+Art. 462
+
+Organisation der Ausbildung
+a) Im Allgemeinen
+Für die Ausbildung der Feuerwehrleute sind zuständig:
+a) die Kommandanten und die Kader der Feuerwehrkorps;
+b) die Gebäudeversicherung über das kantonale Feuerwehrinspektorat,
+das für diese Aufgabe über Feuerwehrinstruktoren verfügt.
 
 21
 
@@ -997,21 +1028,111 @@ Feuerpolizei – V
 
 731.0.11
 
-Art. 464 Teilnahmepflicht
-Das ganze Kader sowie alle Feuerwehrmänner mit einer Spezialfunktion
-haben die vom Kantonalen Feuerwehrverband und von den
-Bezirksverbänden organisierten Kurse zu besuchen.
-Art. 465 Feuerwehrkorps von privaten Unternehmen
+Art. 462a b) Aufgaben des kantonalen
+Feuerwehrinspektorats
+1 Das kantonale Feuerwehrinspektorat leitet die Ausbildung auf kantonaler
+Ebene.
+2 Es hat insbesondere folgende Aufgaben:
+a) Es legt die Ziele und die Organisation der Ausbildung fest.
+b) Es stellt die Infrastruktur für die Ausbildung und für die Übungen zur
+Verfügung.
+c) Es sorgt für die Rekrutierung, die Ausbildung und die Betreuung der
+Instruktoren.
+d) Es organisiert die kantonalen Ausbildungskurse.
+e) Es gewährleistet die Kontrolle der Ausbildung.
+f) Es verwaltet das entsprechende Budget.
+3 Es wird für die Erfüllung seiner Aufgaben durch eine kantonale
+Kommission
+sowie
+durch
+Bezirkskommissionen,
+die
+der
+Gebäudeversicherung administrativ zugewiesen sind, unterstützt.
+Art. 462b c) Kantonale Kommission
+Die kantonale Ausbildungskommission berät das kantonale
+Feuerwehrinspektorat im Bereich der Ausbildung und nimmt Stellung zu
+Projekten, die mit der Ausbildung zusammenhängen. Sie beteiligt sich
+durch ihre technische Subkommission an der Erarbeitung und Umsetzung
+von Konzepten, Weisungen und Programmen im Bereich der Ausbildung.
+2 Der Kommission gehören an:
+a) der kantonale Feuerwehrinspektor als Präsident;
+b) der stellvertretende kantonale Feuerwehrinspektor als Vizepräsident;
+c) die Präsidenten der Bezirkskommissionen;
+d) zwei Kommandanten von Feuerwehrkorps, die von den
+Feuerwehrkommandanten bezeichnet werden;
+e) zwei
+Kommandanten
+von
+Stützpunkten,
+die
+von
+den
+Stützpunktkommandanten bezeichnet werden;
+f) ein Vertreter des Freiburger Feuerwehrverbandes, der von diesem
+Verband bezeichnet wird.
+3 Die Kommission verfügt über eine technische Subkommission; dieser
+gehören an der stellvertretende kantonale Feuerwehrinspektor als Präsident
+1
+
+22
+
+Feuerpolizei – V
+
+731.0.11
+
+und vier Ausbildungsspezialisten, die von der Kommission bezeichnet
+werden.
+4 Die Amtsdauer der Mitglieder der Kommission und der technischen
+Subkommission beträgt vier Jahre.
+Art. 462c d) Bezirkskommissionen
+1 In jedem Bezirk besteht eine Ausbildungskommission, die bei der
+Umsetzung der Aufgaben des kantonalen Feuerwehrinspektorates
+mitwirkt. Sie kontrolliert die Ausbildung in den Feuerwehrkorps und
+organisiert die regionalen Kurse.
+2 Die Bezirkskommission setzt sich aus den Feuerwehrinstruktoren
+zusammen, die im Bezirk tätig sind. Das Präsidium wird von einem ihrer
+Mitglieder wahrgenommen, das für 4 Jahre auf Antrag der Kommission
+und
+nach
+Anhören
+des
+Oberamtmannes
+vom
+kantonalen
+Feuerwehrinspektor bezeichnet wird.
+Art. 463 Obligatorische Übungen
+In jeder Gemeinde sind jährlich mindestens drei Übungen mit dem
+Vollbestand zu organisieren, wovon eine Alarmübung.
+2 Zusätzlich sind zwei besondere Kaderübungen zu organisieren.
+1
+
+Art. 464 Obligatorische Kurse und Übungen
+Die Mitglieder der Feuerwehrkorps müssen an den Kursen und Übungen
+teilnehmen, zu denen sie aufgeboten werden.
+Art. 465
+
+Feuerwehrkorps von privaten Unternehmen
+
 1 Die Kader der privaten Betriebsfeuerwehren haben an kantonalen Kursen
+
 teilzunehmen.
 2 Die Feuerwehrkorps von privaten Unternehmen sind verpflichtet, jährlich
 mindestens eine Übung mit der Ortsfeuerwehr durchzuführen.
+
 Art. 466 Gemeindeverbände
 Die Gemeinden, welche einen gemeinsamen Brandbekämpfungsdienst
 organisieren, haben eine Vereinbarung gemäss Artikel 108 des Gesetzes
 über die Gemeinden zu treffen. Sie erstellen im übrigen ein Reglement, das
 dem Oberamtmann zur Genehmigung zu unterbreiten ist; dieser holt die
 Stellungnahme der Gebäudeversicherung ein.
+
+23
+
+Feuerpolizei – V
+
+731.0.11
+
 Art. 467 Stützpunkte
 Organisation, Ausrüstung, Ausbildung, Einsatz und Kostenverteilung der
 Stützpunkte sind in einem speziellen Reglement festgelegt.
@@ -1026,37 +1147,54 @@ Dem vorgängig an die Gebäudeversicherung zu richtenden
 Beitragsgesuch ist ein Stoffmuster beizufügen.
 3 Feuerwehrleute mit Spezialdienst (Elektriker, Polizei usw.) sind gemäss
 ihrer Funktion auszurüsten.
-Art. 469 Material
+Art. 469
+
+Material
+
 1 Jede Gemeinde soll mit dem von der Gebäudeversicherung als genügend
+
 befundenen Löschmaterial versehen sein.
+
 2 Die Feuerbekämpfungsmittel einer Gemeinde sollen deren Grösse und
+
 den vorhandenen Brandrisiken entsprechen.
-
-22
-
-Feuerpolizei – V
-
-731.0.11
 
 3 Das gesamte Korpsmaterial ist regelmässig zu kontrollieren und instand
 
 zu halten; der hiefür verantwortliche Feuerwehrmann ist
 Kommandanten zu bezeichnen.
 4 Ein nachgeführtes Materialverzeichnis ist im Lokal anzuschlagen.
+Art. 470
 
 vom
 
-Art. 470 Räume
+Räume
+
 1 Räume und Schuppen dürfen nur zum Einstellen des Feuerwehrmaterials
+
 verwendet werden.
-2 Standort und Ausbau der Räume müssen den Vorschriften der
+Standort und Ausbau der Räume müssen den Vorschriften der
 Gebäudeversicherung entsprechen.
-Art. 471 Wasserreserven
+
+2
+
+Art. 471
+
+Wasserreserven
+
 1 In jeder Gemeinde sind genügend Wasserreserven und Wasserbezugsorte
+
 bereitzustellen, welche der Grösse der Gemeinde und den Brandrisiken
 entsprechen.
 2 Der Gemeinderat ist hiefür und für das richtige Funktionieren der
 Einrichtungen verantwortlich. Werden die Wasserreserven als ungenügend
+
+24
+
+Feuerpolizei – V
+
+731.0.11
+
 befunden, so ordnet die Gebäudeversicherung im Einvernehmen mit dem
 Oberamtmann die notwendigen Massnahmen an.
 Art. 472 Kontrollen
@@ -1074,24 +1212,31 @@ Feuerwerk;
 – Beschluss vom 4. Oktober 1955 zum teilweisen Ausschluss aus der
 Elementarschadenversicherung der Schäden infolge Hochwasser am
 Neuenburger- und Murtensee;
+– Beschluss vom 9. Juli 1957 betreffend Abänderung der Artikel 95, 97,
+98 und 103 der Verordnung vom 9. April 1948, betreffend die Feuerund Baupolizei;
+– Beschluss vom 29. Dezember 1959 für die Abänderung des Artikels 23
+der Verordnung vom 9. April 1948, betreffend die Feuer- und
+Baupolizei;
+– Beschluss vom 20. Juli 1962 betreffend das Mähen des Schilfes in der
+Umgebung der Häuser an den Ufern des Neuenburger- und
+Murtensees;
+– Verordnung vom 28. November 1930 über die Lagerung flüssiger
+Brennstoffe, Garagen und Reparaturwerkstätten für Motorfahrzeuge;
+– Verordnung vom 30. Juni 1953 betreffend die Erstellung und den
+Betrieb von Ölfeuerungsanlagen und die Lagerung zugehöriger
+Heizöle;
+– Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
+Brand- und Elementarschäden bei Hochhäusern;
 
-23
+25
+
+731.0.11
 
 Feuerpolizei – V
 
 –
 
 –
-
-–
-
-–
-–
-
-–
-–
-
-–
 –
 –
 –
@@ -1100,23 +1245,8 @@ Feuerpolizei – V
 –
 –
 
-731.0.11
+–
 
-Beschluss vom 9. Juli 1957 betreffend Abänderung der Artikel 95, 97,
-98 und 103 der Verordnung vom 9. April 1948, betreffend die Feuerund Baupolizei;
-Beschluss vom 29. Dezember 1959 für die Abänderung des Artikels 23
-der Verordnung vom 9. April 1948, betreffend die Feuer- und
-Baupolizei;
-Beschluss vom 20. Juli 1962 betreffend das Mähen des Schilfes in der
-Umgebung der Häuser an den Ufern des Neuenburger- und
-Murtensees;
-Verordnung vom 28. November 1930 über die Lagerung flüssiger
-Brennstoffe, Garagen und Reparaturwerkstätten für Motorfahrzeuge;
-Verordnung vom 30. Juni 1953 betreffend die Erstellung und den
-Betrieb von Ölfeuerungsanlagen und die Lagerung zugehöriger
-Heizöle;
-Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
-Brand- und Elementarschäden bei Hochhäusern;
 Beschluss vom 30. Dezember 1960 zur Änderung und Ergänzung der
 Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
 Brand- und Elementarschäden bei Hochhäusern;
@@ -1137,24 +1267,21 @@ zum Gesetz vom 1. Februar 1949 betreffend Kino und Theater;
 Beschluss vom 27. Juni 1941 zur Änderung von Artikel 9 der
 Verordnung vom 12. 4. 1929 betreffend die Überwachung der
 elektrischen Hausinstallationen;
-
-24
-
-731.0.11
-
-Feuerpolizei – V
-
-–
-
 Beschluss vom 4. Oktober 1955 zur Änderung von Artikel 38 der
 Verordnung vom 30. 6. 1953 betreffend den Betrieb und die
 Installation von Ölfeuerungsanlagen.
 
 Art. 474 Inkrafttreten
-Diese Verordnung tritt am 1. Februar 1966 in Kraft. Sie ist im Amtsblatt zu
-veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
-Sonderdruck herauszugeben.
+Diese Verordnung tritt am 1. Februar 1966 in Kraft. Sie ist im Amtsblatt
+zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und
+im Sonderdruck herauszugeben.
 ⎯⎯⎯⎯⎯⎯⎯
+
+26
+
+Feuerpolizei – V
+
+731.0.11
 
 Anhang
 Anwendbare technische Vorschriften (vgl. Art. 20 Abs. 1 der
@@ -1191,12 +1318,6 @@ Sicherheitsstromversorgung, Ausgabe 2003
 2.10. Brandmeldeanlagen, Ausgabe 2003
 2.11. Gasmeldeanlagen, Ausgabe 2003
 2.12. Rauch- und Wärmeabzugsanlagen, Ausgabe 2003
-25
-
-Feuerpolizei – V
-
-731.0.11
-
 2.13. Blitzschutzanlagen, Ausgabe 2003
 2.14. Aufzugsanlagen, Ausgabe 2003
 2.15. Wärmetechnische Anlagen, Ausgabe 2003
@@ -1205,6 +1326,12 @@ Feuerpolizei – V
 2.18. Brennbare Flüssigkeiten, Ausgabe 2003
 2.19. Zulassungs- und Zertifizierungsverfahren
 2.20. Verzeichnis «Begriffe», Ausgabe 2003
+27
+
+Feuerpolizei – V
+
+731.0.11
+
 2.21. Verzeichnis «Weitere Bestimmungen», Ausgabe 2003
 B. Wesentliche Normen, Richtlinien und Leitsätze anderer
 Institutionen (nicht abschliessend)
@@ -1228,12 +1355,6 @@ Fahrtreppen und Fahrsteigen: SN EN 115, Ausgabe 1998.
 SN SEV 1000: 2000, 15. Januar 2000.
 10. Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen –
 Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge: SN EN 811, Ausgabe August 1998.
-26
-
-Feuerpolizei – V
-
-731.0.11
-
 11. Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen –
 Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge: SN EN
 81-2, Ausgabe 1998.
@@ -1248,6 +1369,12 @@ Schweizerischen
 Elektrotechnischen
 Vereins,
 Blitzschutzanlagen. SEW 41.4022, Ausgabe 1987.
+28
+
+Feuerpolizei – V
+
+731.0.11
+
 15. Leitsätze
 des
 Schweizerischen
@@ -1272,4 +1399,4 @@ Gasheizungsinstallationen, Ausgabe 1989.
 Diese Texte können bei den Sekretariaten der betreffenden Institutionen
 bezogen oder eingesehen werden.
 
-27
+29
