@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV1)2
-vom 17. Mai 1972 (Stand am 7. November 2006)
+vom 17. Mai 1972 (Stand am 1. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absatz 2, 4bis Absatz 2,
@@ -35,8 +35,7 @@ Die Bankenkommission legt ein öffentliches Verzeichnis der dem Gesetz unterstel
 Art. 2a4
 Als Banken im Sinne von Artikel 1 Absatz 1 des Gesetzes gelten Unternehmen, die
 hauptsächlich im Finanzbereich tätig sind und insbesondere:
-a.5 gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich
-dafür empfehlen, um damit auf eigene Rechnung eine unbestimmte Zahl von
+a.5 gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich dafür empfehlen, um damit auf eigene Rechnung eine unbestimmte Zahl von
 Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendwelche Art zu finanzieren, oder
 AS 1972 821
 1
@@ -62,7 +61,7 @@ Kredit
 
 b.
 
-sich in erheblichem Umfang bei mehreren nicht massgebend an ihnen beteiligten Banken refinanzieren, um damit auf eigene Rechnung eine unbestimmte Zahl von Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendwelche Art zu finanzieren, oder
+sich in erheblichem Umfang bei mehreren nicht massgebend an ihnen beteiligten Banken refinanzieren, um damit auf eigene Rechnung eine unbestimmte Zahl von Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendwelche Art zu finanzieren.
 
 c.
 
@@ -89,17 +88,9 @@ Rechts sowie Kassen, für die sie vollumfänglich haften, gewerbsmässig Publiku
 kumseinlagen entgegennimmt.
 3 Nicht als Einlagen gelten:
 
-6
-7
-8
-9
-
-2
-
 a.
 
-Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des
-Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
+Gelder, die eine Gegenleistung aus einem Vertrag auf Übertragung des Eigentums oder aus einem Dienstleistungsvertrag darstellen oder als Sicherheitsleistung übertragen werden;
 
 b.
 
@@ -107,13 +98,16 @@ Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Sc
 Funktion (Wertrechte), wenn die Gläubiger in einem dem Artikel 1156 des
 Obligationenrechts9 entsprechenden Umfang informiert werden;
 
-c.
-
-Habensaldi auf Kundenkonti von Effekten-, Devisen- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, welche einzig der
-Abwicklung von Kundengeschäften dienen, wenn dafür kein Zins bezahlt
-wird;
-
+c.10 Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, welche einzig der Abwicklung von Kundengeschäften dienen, wenn dafür kein Zins bezahlt wird;
 d.
+
+6
+7
+8
+9
+10
+
+2
 
 Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit
 einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen
@@ -125,12 +119,13 @@ Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 SR 220
+Fassung gemäss Ziff. I der V vom 14. März 2008 (AS 2008 1199).
 
 Banken und Sparkassen – V
 
 952.02
 
-25. Juni 198210 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge stehen.
+25. Juni 198211 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge stehen.
 4 Keine Publikumseinlagen sind Einlagen von:
 
 a.
@@ -146,10 +141,10 @@ c.
 
 institutionellen Anlegern mit professioneller Tresorerie;
 
-d.11
+d.12
 
-Einlegern bei Vereinen, Stiftungen oder Genossenschaften, sofern diese
-einen ideellen Zweck oder die gemeinsame Selbsthilfe verfolgen und in keiner Weise im Finanzbereich tätig sind; oder
+Einlegern bei Vereinen, Stiftungen oder Genossenschaften, sofern diese einen ideellen Zweck oder die gemeinsame Selbsthilfe verfolgen und in keiner
+Weise im Finanzbereich tätig sind; oder
 
 e.
 
@@ -157,27 +152,27 @@ Arbeitnehmern und Arbeitnehmerinnen sowie pensionierten Arbeitnehmern
 und Arbeitnehmerinnen bei ihrem Arbeitgeber.
 
 2. Bewilligung zum Geschäftsbetrieb
-Art. 412
+Art. 413
 1 Das in Artikel 3 Absatz 2 Buchstabe b des Gesetzes verlangte voll einbezahlte
 
-Mindestkapital muss mindestens 10 Millionen Franken betragen.13 Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine von der Bankenkommission anerkannte Revisionsstelle zu überprüfen; das gilt auch bei der Umwandlung eines bestehenden Unternehmens in eine
+Mindestkapital muss mindestens 10 Millionen Franken betragen.14 Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Umfang der Passiven durch eine von der Bankenkommission anerkannte Revisionsstelle zu überprüfen; das gilt auch bei der Umwandlung eines bestehenden Unternehmens in eine
 Bank.
 2 Wird ein bestehendes Unternehmen in eine Bank umgewandelt, so darf das voll
 
 einbezahlte Kapital weniger als 10 Millionen Franken betragen, wenn das bereinigte
 Kernkapital im Sinne des Artikels 23 der Eigenmittelverordnung vom 29. September
-200614 diesen Betrag erreicht. Die Bankenkommission entscheidet darüber im Einzelfall.15
+200615 diesen Betrag erreicht. Die Bankenkommission entscheidet darüber im Einzelfall.16
 3 In besonderen Fällen kann die Bankenkommission Ausnahmen gewähren, nament-
 
 lich sofern:
 a.
 
-10
 11
 12
 13
 14
 15
+16
 
 die Banken Teil einer zentralen Organisation bilden, welche ihre Verpflichtungen garantiert;
 
@@ -204,7 +199,7 @@ die zentrale Organisation und die angeschlossenen Banken die Vorschriften
 
 c.
 
-die Leitung der zentralen Organisation den angeschlossenen Banken verbindliche Weisungen erteilen kann.16
+die Leitung der zentralen Organisation den angeschlossenen Banken verbindliche Weisungen erteilen kann.17
 
 Art. 5
 1 Das Gegenrecht im Sinne von Artikel 3bis Absatz 1 des Gesetzes ist insbesondere
@@ -221,7 +216,7 @@ diese Banken im ausländischen Staat in der Ausübung ihrer Geschäftstätigkeit
 2 Für ständige Vertreter einer ausländischen Bank im Sinne von Artikel 3bis Absatz 1
 
 des Gesetzes ist das Gegenrecht gewährleistet, wenn schweizerische Banken im ausländischen Staat ständige Vertretungen mit gleichen Funktionen eröffnen können.
-Art. 617 18
+Art. 618 19
 1 In Bewilligungsgesuchen von neuen Banken sind Angaben über die mit der Ver-
 
 waltung und Geschäftsführung betrauten Personen nach Artikel 3 Absatz 2 Buchstabe c des Gesetzes sowie über die Inhaber einer qualifizierten Beteiligung nach
@@ -229,8 +224,7 @@ Artikel 3 Absatz 2 Buchstabe cbis des Gesetzes zu machen. Die Gesuche haben insb
 a.
 
 bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte
-Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, sowie einen unterzeichneten Lebenslauf, Referenzen und
-einen Strafregisterauszug;
+Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, sowie einen unterzeichneten Lebenslauf, Referenzen und einen Strafregisterauszug;
 
 b.
 
@@ -242,9 +236,9 @@ Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
 2 Gesuche um eine Zusatzbewilligung nach Artikel 3ter des Gesetzes und die Meldungen über qualifizierte Beteiligungen nach Artikel 3 Absätze 5 und 6 des Gesetzes
 müssen die in Absatz 1 verlangten Angaben enthalten.
 
-16
 17
 18
+19
 
 4
 
@@ -263,20 +257,19 @@ Banken und Sparkassen – V
 welche eine qualifizierte Beteiligung besitzen, müssen der Bankenkommission eine Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung
 oder treuhänderisch für Dritte erwerben und ob sie für diese Beteiligung Optionen
 oder ähnliche Rechte eingeräumt haben.
-Art. 6a19 20
+Art. 6a20 21
 
-1 Die
+1 Die Bank hat der Bankenkommission innert 60 Tagen nach Abschluss des Ge-
 
-Bank hat der Bankenkommission innert 60 Tagen nach Abschluss des
-Geschäftsjahres eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
-
+schäftsjahres eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
 2 Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller
+
 am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber
 dem Vorjahr.
 3 Über vorher nicht gemeldete Beteiligte sind zusätzlich die Angaben und Unterlagen
 
 nach Artikel 6 Absätze 1 und 3 beizufügen.
-Art. 6b21 22
+Art. 6b22 23
 1 Bevor eine Bank im Sinne von Artikel 3 Absatz 7 des Gesetzes im Ausland tätig
 
 wird, sind der Bankenkommission alle die zur Beurteilung der Tätigkeit nötigen
@@ -306,10 +299,10 @@ die Aufsichtsbehörde im Gastland.
 
 tätigkeit im Ausland sowie einen Wechsel der Revisionsstelle oder der Aufsichtsbehörde melden.
 
-19
 20
 21
 22
+23
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -328,8 +321,8 @@ Kredit
 Art. 7
 1 Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen
 
-oder Reglementen sachlich und geografisch genau umschreiben.23
-2 ...24
+oder Reglementen sachlich und geografisch genau umschreiben.24
+2 ...25
 3 Aufgabenkreis
 
 und geographischer Geschäftsbereich müssen den finanziellen
@@ -339,7 +332,7 @@ Möglichkeiten sowie der Verwaltungsorganisation entsprechen.
 
 ben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung,
 sofern die Bank Teil einer im Finanzbereich tätigen Gruppe bildet, welche einer
-angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.25
+angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.26
 Art. 8
 1 Wenn der Geschäftszweck oder der Geschäftsumfang ein besonderes Organ für die
 
@@ -351,7 +344,7 @@ Organs einer Bank darf der Geschäftsführung angehören.
 3 Die Bankenkommission kann in besonderen Fällen einer Bank eine an Bedingun-
 
 gen geknüpfte Ausnahme bewilligen.
-Art. 926
+Art. 927
 1 Die Bank sorgt für eine wirksame betriebsinterne Funktionentrennung zwischen
 
 Handel, Vermögensverwaltung und Abwicklung. Die Bankenkommission kann in
@@ -361,10 +354,10 @@ begründeten Einzelfällen Ausnahmen gestatten oder die Trennung weiterer Funkti
 und das Verfahren für die Bewilligung von risikobehafteten Geschäften in einem
 Reglement oder in internen Richtlinien. Sie muss insbesondere Markt-, Kredit-, Ausfall-, Abwicklungs-, Liquiditäts- und Imagerisiken sowie operationelle und rechtliche Risiken erfassen, begrenzen und überwachen.
 
-23
 24
 25
 26
+27
 
 6
 
@@ -393,7 +386,7 @@ Art. 10
 Die Privatbankiers haben die erforderlichen organisatorischen Bestimmungen in den
 Gesellschaftsvertrag oder in ein Reglement aufzunehmen.
 
-4.27 Gruppen- und Konglomeratsaufsicht
+4.28 Gruppen- und Konglomeratsaufsicht
 Art. 11
 
 Finanzbereich
@@ -414,7 +407,7 @@ qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehme
 
 Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der
 Tätigkeit im Finanzbereich gleichgestellt, sofern für sie nicht in dieser Verordnung
-oder in der Eigenmittelverordnung vom 29. September 200628 abweichende Regelungen vorgesehen sind.
+oder in der Eigenmittelverordnung vom 29. September 200629 abweichende Regelungen vorgesehen sind.
 Art. 12
 
 Wirtschaftliche Einheit und Beistandszwang
@@ -427,8 +420,8 @@ dieses auf andere Weise beherrscht.
 
 kann sich auch aufgrund anderer Umstände ergeben, insbesondere aufgrund:
 
-27
 28
+29
 
 a.
 
@@ -494,8 +487,7 @@ b.
 
 c.
 
-die mit ihrer Geschäftstätigkeit verbundenen Risiken angemessen erfasst,
-begrenzt und überwacht;
+die mit ihrer Geschäftstätigkeit verbundenen Risiken angemessen erfasst, begrenzt und überwacht;
 
 d.
 
@@ -533,8 +525,8 @@ Banken und Sparkassen – V
 952.02
 
 5. Liquidität
-Art. 1529
-Art. 1630
+Art. 1530
+Art. 1631
 
 Liquide Aktiven
 
@@ -549,7 +541,7 @@ b.
 
 Werte, welche die Nationalbank für geldpolitische Repogeschäfte zulässt;
 
-c.31 Schuldverschreibungen inländischer Schuldner, die an einem repräsentativen
+c.32 Schuldverschreibungen inländischer Schuldner, die an einem repräsentativen
 Markt gehandelt werden, mit Ausnahme von eigenen Schuldverschreibungen
 der Bank sowie solcher von Gesellschaften, die mit der Bank eine wirtschaftliche Einheit bilden;
 d.
@@ -563,8 +555,7 @@ werden;
 
 f.
 
-Schuldverschreibungen und Akzepte erstklassiger ausländischer Banken
-sowie andere gleichwertige Papiere, die innerhalb von sechs Monaten fällig
+Schuldverschreibungen und Akzepte erstklassiger ausländischer Banken sowie andere gleichwertige Papiere, die innerhalb von sechs Monaten fällig
 werden;
 
 g.
@@ -572,7 +563,7 @@ g.
 Edelmetalle (Gold, Silber, Platin, Palladium) und die innerhalb eines Monats
 fälligen Edelmetallguthaben, soweit ihnen nicht je entsprechende Verpflichtungen gegenüberstehen;
 
-h.32 Kontokorrent-Debitoren und die innerhalb eines Monats fälligen festen Vorschüsse, die durch Werte gemäss Buchstaben b und c gedeckt sind;
+h.33 Kontokorrent-Debitoren und die innerhalb eines Monats fälligen festen Vorschüsse, die durch Werte gemäss Buchstaben b und c gedeckt sind;
 i.
 
 ein Überschuss der zu verrechnenden liquiden Aktiven (Art. 16a) über die zu
@@ -585,10 +576,10 @@ Schweiz gesichert ist.
 3 Verpfändete liquide Aktiven müssen abgezogen werden, soweit sie einschliesslich
 
 der Deckungsmarge für bestehende Verpflichtungen haften.
-29
 30
 31
 32
+33
 
 Aufgehoben durch Ziff. I der V vom 24. März 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 2875).
@@ -605,17 +596,17 @@ Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 
 Kredit
 
-Art. 16a33
+Art. 16a34
 
-Zu verrechnende liquide Aktiven34
+Zu verrechnende liquide Aktiven35
 
 Zu verrechnen sind folgende liquide Aktiven, wenn sie innerhalb eines Monats fällig
-werden:35
+werden:36
 a.
 
 Bankendebitoren auf Sicht oder auf Zeit;
 
-b.36
+b.37
 
 Schuldverschreibungen, sofern nicht unter Artikel 16 angerechnet;
 
@@ -628,12 +619,12 @@ d.
 
 unter den sonstigen Aktiven bilanzierte Guthaben.
 
-Art. 1737
+Art. 1738
 
-Zu unterlegende kurzfristige Verbindlichkeiten38
+Zu unterlegende kurzfristige Verbindlichkeiten39
 
-Zu unterlegen sind folgende kurzfristige Verbindlichkeiten:39
-a.40 ein Überschuss der zu verrechnenden kurzfristigen Verbindlichkeiten
+Zu unterlegen sind folgende kurzfristige Verbindlichkeiten:40
+a.41 ein Überschuss der zu verrechnenden kurzfristigen Verbindlichkeiten
 (Art. 17a) über die zu verrechnenden liquiden Aktiven (Art. 16a);
 b.
 
@@ -645,14 +636,13 @@ c.
 15 Prozent der Einlagen auf Spar-, Depositen- und Einlageheften und
 -konten sowie ähnlichen Konten mit Rückzugsbeschränkung (ohne gebundene Vorsorgegelder).
 
-Art. 17a41
+Art. 17a42
 
-Zu verrechnende kurzfristige Verbindlichkeiten42
+Zu verrechnende kurzfristige Verbindlichkeiten43
 
 1 Zu verrechnen sind folgende kurzfristige Verbindlichkeiten, wenn sie innerhalb
 
-eines Monats fällig werden:43
-33
+eines Monats fällig werden:44
 34
 35
 36
@@ -663,6 +653,7 @@ eines Monats fällig werden:43
 41
 42
 43
+44
 
 10
 
@@ -721,16 +712,16 @@ unter den sonstigen Passiven bilanzierte Verbindlichkeiten.
 2 Die gegen Verpfändung liquider Aktiven eingegangenen kurzfristigen Verbind-
 
 lichkeiten (Art. 16 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht in die
-Verrechnung.44
-Art. 1845
+Verrechnung.45
+Art. 1846
 
-Unterlegungssatz, Meldepflicht und Konsolidierung46
+Unterlegungssatz, Meldepflicht und Konsolidierung47
 
 1 Die liquiden Aktiven (Art. 16) müssen ständig mindestens 33 Prozent der kurzfris-
 
 tigen Verbindlichkeiten (Art. 17) betragen. Für die Berechnung sind vorgängig
 liquide Aktiven nach Artikel 16a und kurzfristige Verbindlichkeiten nach Artikel 17a zu verrechnen. Der Saldo ergibt den Überschuss gemäss Artikel 16 Absatz 1
-Buchstabe i oder gemäss Artikel 17 Buchstabe a.47
+Buchstabe i oder gemäss Artikel 17 Buchstabe a.48
 2 Die Bank hat die Revisionsstelle zu unterrichten, wenn ihre auf Sicht lautenden und
 
 innerhalb eines Monats fälligen Verpflichtungen gegenüber einem Kunden oder
@@ -740,14 +731,14 @@ Buchstabe c sind dabei nur zum dort vorgesehenen Prozentsatz einzubeziehen. Verp
 werden als Einheit behandelt.
 3 Die Banken haben für eine angemessene Liquidität auf Stufe der Finanzgruppe und
 
-des Finanzkonglomerates entsprechend den Artikeln 6–12 der Eigenmittelverordnung vom 29. September 200648 zu sorgen.49
+des Finanzkonglomerates entsprechend den Artikeln 6–12 der Eigenmittelverordnung vom 29. September 200649 zu sorgen.50
 
-44
 45
 46
 47
 48
 49
+50
 
 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2875).
@@ -767,7 +758,7 @@ Fassung gemäss Anhang 7 Ziff. 1 Eigenmittelverordnung vom 29. Sept. 2006, in Kr
 
 Kredit
 
-Art. 1950
+Art. 1951
 
 Zusatzliquidität
 
@@ -785,7 +776,7 @@ der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Artikel 25 A
 b.
 
 der Einlagen nach Buchstabe a, die nach den Artikeln 37b des Gesetzes
-und 23 der Bankenkonkursverordnung vom 30. Juni 200551 privilegiert sind;
+und 23 der Bankenkonkursverordnung vom 30. Juni 200552 privilegiert sind;
 
 c.
 
@@ -801,7 +792,7 @@ Banken mit.
 
 nach Absatz 2 Buchstabe b zu meldenden Betrag in geeigneter Weise offen legen,
 wenn dies zum Schutz der nicht privilegierten Gläubiger als notwendig erscheint.
-Art. 2052
+Art. 2053
 
 Liquiditätsausweis
 
@@ -812,13 +803,13 @@ die Liquidität bei.
 
 kenkommission legt ein entsprechendes Formular fest.
 
-6.53 ...
+6.54 ...
 Art. 21−22
 
-50
 51
 52
 53
+54
 
 12
 
@@ -834,7 +825,7 @@ Banken und Sparkassen – V
 
 952.02
 
-7.54 Jahresrechnungen
+7.55 Jahresrechnungen
 Art. 23
 
 Inhalt
@@ -885,19 +876,17 @@ dies für eine möglichst zuverlässige Beurteilung der Vermögens-, Finanzund E
 e.
 
 die Bank eine oder mehrere Banken, Finanz- oder Immobiliengesellschaften
-mit Sitz im Ausland durch Stimmenmehrheit oder auf andere Weise
-beherrscht.
+mit Sitz im Ausland durch Stimmenmehrheit oder auf andere Weise beherrscht.
 
 5 Ein schweizerischer Bankkonzern, der als Teilkonzern in die Konzernrechnung
 
 einer Obergesellschaft einbezogen ist, muss unter Vorbehalt von Absatz 4 Buchstabe c keine besondere Konzernrechnung erstellen, wenn:
 a.
 
-54
+55
 
 die Konzernrechnung der Obergesellschaft nach den Bestimmungen dieser
-Verordnung oder gleichwertigen ausländischen Vorschriften erstellt und
-geprüft wird; und
+Verordnung oder gleichwertigen ausländischen Vorschriften erstellt und geprüft wird; und
 
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -1047,12 +1036,12 @@ Passiven
 2.7
 2.8
 2.9
-2.1055
+2.1056
 2.11
 2.12
 2.13
 2.14
-2.1556
+2.1557
 2.16
 2.17
 
@@ -1079,8 +1068,8 @@ abzüglich
 2.19
 2.20
 2.20.1
-55
 56
+57
 
 Verlustvortrag
 Jahresverlust
@@ -1470,8 +1459,7 @@ Domizilprinzip, sofern die Bank eine Bilanzsumme von wenigstens
 
 3.15
 
-Aufgliederung des Totals der Aktiven nach Ländern oder Ländergruppen, sofern das Auslandgeschäft wesentlich ist und die Bank eine
-Bilanzsumme von wenigstens 1 Milliarde Franken oder mehr als
+Aufgliederung des Totals der Aktiven nach Ländern oder Ländergruppen, sofern das Auslandgeschäft wesentlich ist und die Bank eine Bilanzsumme von wenigstens 1 Milliarde Franken oder mehr als
 50 Beschäftigte aufweist;
 
 3.15.1
@@ -1556,7 +1544,7 @@ und Aufwänden sowie zu wesentlichen Auflösungen von stillen Reserven, Reserven
 
 5.6
 
-Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts57); die Aufwertungen
+Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts58); die Aufwertungen
 sind zu begründen;
 
 5.7
@@ -1579,7 +1567,7 @@ Finanz- und Ertragslage des Bankkonzerns entspricht. Die ordnungsmässige Rechnu
 und 3.
 2 Bezüglich der Vorjahreszahlen gilt Artikel 24 Absatz 5.
 
-57
+58
 
 SR 220
 
@@ -1617,8 +1605,7 @@ Equity-Methode erfasst werden.
 
 6 Vorübergehende Beteiligungen sind nicht zu konsolidieren. Die Bilanzierung der
 
-nicht konsolidierten Beteiligungen hat zu Anschaffungswerten abzüglich der
-betriebsnotwendigen Abschreibungen zu erfolgen.
+nicht konsolidierten Beteiligungen hat zu Anschaffungswerten abzüglich der betriebsnotwendigen Abschreibungen zu erfolgen.
 Art. 25f
 
 Gliederung der Konzernbilanz
@@ -1732,10 +1719,9 @@ wie die übrigen Zwischenabschlüsse zu veröffentlichen ist.
 Banken mit einer Bilanzsumme von weniger als 5 Millionen Franken können sich
 darauf beschränken, ihre Geschäftsberichte und allfällige Zwischenabschlüsse am
 Schalter der Öffentlichkeit zur Einsicht zur Verfügung zu halten.
-4 Der
+4 Der Bankenkommission und der Schweizerischen Nationalbank sind je drei Ex-
 
-Bankenkommission und der Schweizerischen Nationalbank sind je drei
-Exemplare des Geschäftsberichtes und des Zwischenabschlusses einzusenden.
+emplare des Geschäftsberichtes und des Zwischenabschlusses einzusenden.
 Art. 27
 
 Fristen für die Veröffentlichung
@@ -1757,13 +1743,13 @@ sind die Richtlinien der Bankenkommission zu befolgen.
 2 Die
 
 Bankenkommission kann in ihren Richtlinien eine von den vorstehenden
-Bestimmungen abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des Publikums gewährleisten.58
+Bestimmungen abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des Publikums gewährleisten.59
 
-8.59 ...
+8.60 ...
 Art. 29
 
-58
 59
+60
 
 24
 
@@ -1781,7 +1767,7 @@ Absatz 1 des Gesetzes bestimmten Frist zurückbezahlt werden, wenn gleichzeitig 
 mindestens denselben Betrag andere Anteilscheine gezeichnet und voll einbezahlt
 werden.
 
-10.60 ...
+10.61 ...
 Art. 31–32
 
 11. Verpfändungsverträge
@@ -1801,14 +1787,13 @@ für die reportierten Pfandtitel das Eigentum an gleichen Titeln (nicht notwendi
 4 Lässt sich eine Bank von ihrem Schuldner für ihre Forderung zusätzlich Wechsel
 
 unterzeichnen, so hat sie bei der Verpfändung oder Rediskontierung dieser Wechsel
-dafür zu sorgen, dass gegenüber ihrem Schuldner keine höheren Forderungen
-begründet werden, als sie ihm gegenüber selber hat.
+dafür zu sorgen, dass gegenüber ihrem Schuldner keine höheren Forderungen begründet werden, als sie ihm gegenüber selber hat.
 
 12. Revisionsstellen und Revisionsverfahren
-Art. 3461
+Art. 3462
 
-60
 61
+62
 
 Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
@@ -1822,13 +1807,13 @@ Kredit
 Art. 35
 1 Als Revisionsstellen nach Artikel 20 des Gesetzes können nur anerkannt werden:
 
-a.62 Revisionsverbände, denen wenigstens zwölf Banken angeschlossen sind, und
+a.63 Revisionsverbände, denen wenigstens zwölf Banken angeschlossen sind, und
 die sich über eigene Mittel oder ein im Sinne von Artikel 870 Absatz 1 des
-Obligationenrechts63 durch besondere Urkunden ihrer Mitglieder verbrieftes,
+Obligationenrechts64 durch besondere Urkunden ihrer Mitglieder verbrieftes,
 bedingungsloses Garantiekapital von wenigstens 1 Million Franken ausweisen oder eine Kaution von 1 Million Franken leisten; sie müssen über ein organisatorisch selbständiges Inspektorat verfügen;
-b.64 Treuhand- und Revisionsgesellschaften in Form juristischer Personen, welche
+b.65 Treuhand- und Revisionsgesellschaften in Form juristischer Personen, welche
 ein einbezahltes Grund- oder Stammkapital von wenigstens 1 Million Franken ausweisen; Gesellschaften mit beschränkter Haftung müssen überdies
-wenigstens vier Gesellschafter zählen.65
+wenigstens vier Gesellschafter zählen.66
 2 Für ihre Anerkennung muss eine Revisionsstelle, neben den in Artikel 20 des
 
 Gesetzes umschriebenen, folgende zusätzliche Bedingungen erfüllen:
@@ -1837,19 +1822,19 @@ a.
 Die Organisation ihres Betriebes muss die sachgemässe und dauernde Erfüllung der Revisionsaufträge gewährleisten; sie ist in den Statuten bzw. dem
 Gesellschaftsvertrag oder in einem Reglement genau zu umschreiben.
 
-b.66 Die Mitglieder der Geschäftsführung müssen einen guten Ruf besitzen und
+b.67 Die Mitglieder der Geschäftsführung müssen einen guten Ruf besitzen und
 mehrheitlich über gründliche Kenntnisse im Revisions-, Bank-, Finanz- oder
 Rechtswesen verfügen.
-c.67 Die leitenden Revisoren müssen einen guten Ruf besitzen und sich durch ein
+c.68 Die leitenden Revisoren müssen einen guten Ruf besitzen und sich durch ein
 eidgenössisches Bücherexpertendiplom, ein gleichwertiges ausländisches
 Diplom oder auf andere Weise über eine gründliche Kenntnis des Bankgeschäfts und der Bankrevision ausweisen.
 
-62
 63
 64
 65
 66
 67
+68
 
 26
 
@@ -1879,8 +1864,7 @@ Banken und Sparkassen – V
 
 952.02
 
-f.68 Die Revisionsstelle muss über eine ihrer Geschäftstätigkeit angemessene
-Berufshaftpflichtversicherung verfügen.
+f.69 Die Revisionsstelle muss über eine ihrer Geschäftstätigkeit angemessene Berufshaftpflichtversicherung verfügen.
 3 Über
 
 die Anerkennung ausländischer oder ausländisch beherrschter Treuhandgesellschaften entscheidet die Bankenkommission nach freiem Ermessen. Sie ist
@@ -1897,8 +1881,8 @@ Art. 36
 
 einer Treuhandgesellschaft oder des Inspektorats eines Revisionsverbandes müssen
 von der zu prüfenden Bank und den mit ihr verbundenen Gesellschaften unabhängig
-sein.69
-2 ...70
+sein.70
+2 ...71
 3 Die Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge der zu
 
 prüfenden Bank noch sonstige Aufgaben übernehmen, die mit dem Prüfungsauftrag
@@ -1906,12 +1890,11 @@ unvereinbar sind.
 4 Die aus den Aufträgen einer Bank und der mit ihr verbundenen Unternehmungen
 
 unter normalen Verhältnissen zu erwartenden jährlichen Honorareinnahmen dürfen
-nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann Ausnahmen bewilligen.71
+nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann Ausnahmen bewilligen.72
 Art. 37
 1 Dem schriftlichen Gesuch um die Anerkennung als Revisionsstelle sind alle Unter-
 
-lagen beizulegen, aus denen sich die Erfüllung der in den Artikeln 35 und 36
-genannten Voraussetzungen ergibt.
+lagen beizulegen, aus denen sich die Erfüllung der in den Artikeln 35 und 36 genannten Voraussetzungen ergibt.
 2 Artikel 23quinquies Absatz 1 des Gesetzes wird auf die Revisionsstellen sinngemäss
 angewandt.
 
@@ -1919,10 +1902,10 @@ Art. 38
 Die von der Bankenkommission anerkannten Revisionsstellen sind verpflichtet,
 a.
 
-68
 69
 70
 71
+72
 
 der Bankenkommission jede Änderung der Statuten, Gesellschaftsverträge
 und Reglemente sowie jede personelle Änderung in der Zusammensetzung
@@ -1963,24 +1946,24 @@ sionsstelle mit der Prüfung der Jahresrechnung zu beauftragen.
 2 Die Bank holt die Zustimmung der Bankenkommission ein, bevor sie erstmals eine
 
 Revisionsstelle bezeichnet oder eine neue Revisionsstelle beauftragt. Die Bankenkommission verweigert die Zustimmung, wenn die vorgesehene Revisionsstelle
-unter den gegebenen Verhältnissen nicht Gewähr für eine ordnungsgemässe Revision bietet.72
+unter den gegebenen Verhältnissen nicht Gewähr für eine ordnungsgemässe Revision bietet.73
 3 Beabsichtigt die Bank, ihre Revisionsstelle zu wechseln, so hat sie die Gründe der
 
-Bankenkommission mitzuteilen.73
+Bankenkommission mitzuteilen.74
 4 Nimmt eine Revisionsstelle die Revision einer Bank nicht ordnungsgemäss vor, so
 
-kann die Bankenkommission von der Bank verlangen, dass sie zu Beginn des folgenden Rechnungsjahres eine andere Revisionsstelle mit der Prüfung ihrer Jahresrechnung beauftragt.74
+kann die Bankenkommission von der Bank verlangen, dass sie zu Beginn des folgenden Rechnungsjahres eine andere Revisionsstelle mit der Prüfung ihrer Jahresrechnung beauftragt.75
 5 Bei einem Wechsel der Revisionsstelle hat die Bank der neu gewählten Revisions-
 
-stelle den letzten Revisionsbericht zur Verfügung zu stellen.75
-Art. 4076
+stelle den letzten Revisionsbericht zur Verfügung zu stellen.76
+Art. 4077
 Die Revisionsstelle führt im Laufe des Rechnungsjahres unangemeldet Zwischenrevisionen durch.
 
-72
 73
 74
 75
 76
+77
 
 28
 
@@ -1995,7 +1978,7 @@ Banken und Sparkassen – V
 
 952.02
 
-Art. 40a77
+Art. 40a78
 1 Die interne Revision der Bank unterbreitet der Revisionsstelle ihre Berichte und
 
 erteilt ihr alle Auskünfte, die diese zur Erfüllung der Prüfungspflicht benötigt.
@@ -2037,7 +2020,7 @@ des Berichtes, eine Zusammenfassung der Beanstandungen und Vorbehalte wiederzuge
 3 Die Revisionsstelle hat die Aktiven und Passiven selbständig zu bewerten; die
 
 Bank muss dafür die erforderlichen Unterlagen zur Verfügung stellen.
-77
+78
 
 Eingefügt durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
@@ -2062,10 +2045,9 @@ a.
 
 Einhaltung der Voraussetzungen für die Bewilligung;
 
-b.78
+b.79
 
-Ordnungsmässigkeit der Jahres- und Konzernrechnung nach Form und
-Inhalt;
+Ordnungsmässigkeit der Jahres- und Konzernrechnung nach Form und Inhalt;
 
 c.
 
@@ -2086,13 +2068,11 @@ f.
 
 Risiken aus festen Termingeschäften;
 
-g.79
+g.80
 
-Umfang und ordnungsgemässe Behandlung der Treuhandgeschäfte; Angemessenheit des Schutzes der Treugeber vor dem Risiko der Verrechnung
-ihrer Guthaben mit Forderungen des Empfängers des Treuhandgeschäftes
-gegen die Bank;
+Umfang und ordnungsgemässe Behandlung der Treuhandgeschäfte; Angemessenheit des Schutzes der Treugeber vor dem Risiko der Verrechnung ihrer Guthaben mit Forderungen des Empfängers des Treuhandgeschäftes gegen die Bank;
 
-h.80 Einhaltung der Risikoverteilungsvorschriften;
+h.81 Einhaltung der Risikoverteilungsvorschriften;
 i.
 
 Kredite, die den Anforderungen von Artikel 4ter des Gesetzes nicht entsprechen;
@@ -2101,14 +2081,14 @@ k.
 
 Einhaltung des Mindestverhältnisses zwischen eigenen Mitteln und Verbindlichkeiten;
 
-l.81 Einhaltung der Mindestliquidität: Verpflichtungen, welche die Grenze nach
+l.82 Einhaltung der Mindestliquidität: Verpflichtungen, welche die Grenze nach
 Artikel 18 Absatz 2 übersteigen, sowie deren Angemessenheit im Hinblick
 auf die Risikoverteilung bei den kurzfristigen Verbindlichkeiten; Angemessenheit der Liquiditätsvorsorge im Konzern (Art. 18 Abs. 3);
 
-78
 79
 80
 81
+82
 
 30
 
@@ -2149,11 +2129,11 @@ Verordnung;
 
 r.
 
-...82
+...83
 
 s.
 
-...83
+...84
 
 Art. 45
 1 Der Revisionsbericht hat auch über folgende Punkte Aufschluss zu geben, soweit
@@ -2161,8 +2141,8 @@ Art. 45
 sie für die Beurteilung der Vermögens- und Ertragslage der Bank von Bedeutung
 sind:
 
-82
 83
+84
 
 a.
 
@@ -2256,7 +2236,7 @@ bei Kollektiv- und Kommanditgesellschaften einem der unbeschränkt haftenden Ges
 
 Artikel 21 Absatz 3 des Gesetzes zu erstatten, so hat sie den letzten Revisionsbericht
 beizulegen.
-Art. 47a84
+Art. 47a85
 1 Die
 
 Bankenkommission verlangt im Wechsel die Einsendung der Revisionsberichte.
@@ -2264,7 +2244,7 @@ Bankenkommission verlangt im Wechsel die Einsendung der Revisionsberichte.
 2 Bei Raiffeisenkassen kann die Bankenkommission davon absehen, die Revisions-
 
 berichte einzufordern.
-84
+85
 
 32
 
@@ -2277,7 +2257,7 @@ Banken und Sparkassen – V
 Art. 48
 1 Bei Banken mit eigener Rechtspersönlichkeit ist der Revisionsbericht unter den
 
-Mitgliedern des Organs für die Oberleitung, Aufsicht und Kontrolle sowie gegebenenfalls der obligationenrechtlichen85 Kontrollstelle in Umlauf zu setzen oder für
+Mitgliedern des Organs für die Oberleitung, Aufsicht und Kontrolle sowie gegebenenfalls der obligationenrechtlichen86 Kontrollstelle in Umlauf zu setzen oder für
 diese Organe zur Einsicht aufzulegen. Jedes Mitglied dieser Organe hat die Einsichtnahme unterschriftlich zu bestätigen. Der Revisionsbericht ist in einer Sitzung
 des Organs für die Oberleitung, Aufsicht und Kontrolle unter Protokollaufnahme zu
 besprechen.
@@ -2304,7 +2284,7 @@ Kostenvorschuss zu leisten.
 14. Eidgenössische Bankenkommission
 Art. 50
 
-Kommissionsmitglieder86
+Kommissionsmitglieder87
 
 1 Die
 
@@ -2316,8 +2296,8 @@ Amtsdauer der Mitglieder der Eidgenössischen Bankenkommission beträgt
 hen Entschädigungen, deren Höhe vom Bundesrat festgesetzt wird. Die Höhe der
 Entschädigungen trägt der Verantwortung und der Arbeitslast der Kommissionsmit-
 
-85
 86
+87
 
 SR 220
 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
@@ -2328,31 +2308,31 @@ Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 
 Kredit
 
-glieder Rechnung. Daneben erhalten die Kommissionsmitglieder Taggelder und Reiseentschädigungen nach der jeweils geltenden Verordnung.87
-Art. 50a88
+glieder Rechnung. Daneben erhalten die Kommissionsmitglieder Taggelder und Reiseentschädigungen nach der jeweils geltenden Verordnung.88
+Art. 50a89
 
-Kommissionspräsident89
+Kommissionspräsident90
 
 1 Der Präsident befasst sich mit den allgemeinen Fragen der Aufsicht. Er pflegt zu
 
 diesem Zweck die Beziehungen zu den Behörden des In- und Auslandes sowie zu
 den Gruppierungen der Banken, der Anlagefonds, der Börsen, der Effektenhändler
-und der Revisionsstellen.90
+und der Revisionsstellen.91
 2 Der
 
 Präsident leitet die Verhandlungen der Kommission und beaufsichtigt die
 Geschäftsführung des Sekretariates, ohne in der Regel in die Behandlung von Einzelfällen einzugreifen.
 Art. 51
 
-Personal des Sekretariats91
+Personal des Sekretariats92
 
 1 Der Bundesrat wählt nach Anhörung der Bankenkommission den Direktor und den
 
-stellvertretenden Direktor des Sekretariats der Bankenkommission.92
+stellvertretenden Direktor des Sekretariats der Bankenkommission.93
 2 Die Bankenkommission stellt das übrige Personal des Sekretariats an. Sie ist für die
 
 Begründung und Auflösung des Dienstverhältnisses der Angestellten zuständig. Die
-Bankenkommission kann ihre Befugnisse an das Sekretariat delegieren.93
+Bankenkommission kann ihre Befugnisse an das Sekretariat delegieren.94
 3 Das Dienstverhältnis des Personals des Sekretariats richtet sich nach der Personal-
 
 gesetzgebung des Bundes.
@@ -2360,15 +2340,14 @@ gesetzgebung des Bundes.
 
 fiziertem Personal mit Einwilligung des Eidgenössischen Finanzdepartements für
 einzelne Personen von der Klassifizierung einer Stelle abweichen und die Beförderung sowie das Anfangsgehalt frei festlegen, soweit die Arbeitsmarktverhältnisse
-dies erfordern. In diesen Fällen kommt die Verordnung vom 9. Dezember 199694
+dies erfordern. In diesen Fällen kommt die Verordnung vom 9. Dezember 199695
 über den öffentlichrechtlichen Arbeitsvertrag in der allgemeinen Bundesverwaltung
-zur Anwendung.95
+zur Anwendung.96
 5 Die
 
 Bankenkommission untersteht nicht den plafonierten Personalbezügen des
-Bundes.96
+Bundes.97
 
-87
 88
 89
 90
@@ -2378,6 +2357,7 @@ Bundes.96
 94
 95
 96
+97
 
 34
 
@@ -2395,11 +2375,11 @@ Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 
 Banken und Sparkassen – V
 
-Art. 51a97
+Art. 51a98
 
 952.02
 
-Aufgaben des Sekretariats98
+Aufgaben des Sekretariats99
 
 1 Das Sekretariat bereitet die Geschäfte der Kommission vor, stellt ihr Antrag und
 
@@ -2411,34 +2391,32 @@ Fällen an ihrer Stelle Verfügungen zu erlassen.
 
 Revisionsgesellschaften, den Fondsleitungen und Depotbanken sowie sonst Beteiligten direkt. Es führt das ganze Verwaltungsverfahren. Nötigenfalls führt es selbst
 Erhebungen bei Personen durch, denen das Gesetz, das Börsengesetz vom 24. März
-199599 oder das Anlagefondsgesetzes vom 18. März 1994100 Pflichten auferlegt.101
-Art. 51b102
+1995100 oder das Anlagefondsgesetzes vom 18. März 1994101 Pflichten auferlegt.102
+Art. 51b103
 
-Zeugeneinvernahmen103
+Zeugeneinvernahmen104
 
 Zur Einvernahme von Zeugen im Verwaltungsverfahren sind die dafür geeigneten
 Beamten des Sekretariates und die Mitglieder der Bankenkommission ermächtigt.
-Art. 52104
+Art. 52105
 
 Berichterstattung
 
-Die Bankenkommission verkehrt mit dem Bundesrat über das Eidgenössische
-Finanzdepartement und erstattet dem Bundesrat zu Handen der Bundesversammlung
+Die Bankenkommission verkehrt mit dem Bundesrat über das Eidgenössische Finanzdepartement und erstattet dem Bundesrat zu Handen der Bundesversammlung
 einen Jahresbericht. Der Bundesrat und das Eidgenössische Finanzdepartement
 können zusätzliche Spezialberichte verlangen.
 Art. 53
 
-Rechnungswesen105
+Rechnungswesen106
 
 1 Für das Rechnungswesen der Bankenkommission und ihres Sekretariats gelten die
 
 Erlasse über den Finanzhaushalt des Bundes.
 2 Die Bankenkommission kann in ihrem Budget einen Globalkredit nach Artikel 25
 
-Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 1990106 einstellen. Diesem
-darf sie Sach- und Personalausgaben belasten.107
+Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 1990107 einstellen. Diesem
+darf sie Sach- und Personalausgaben belasten.108
 
-97
 98
 99
 100
@@ -2448,8 +2426,9 @@ darf sie Sach- und Personalausgaben belasten.107
 104
 105
 106
-
 107
+
+108
 
 Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
 Eingeführt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
@@ -2473,9 +2452,9 @@ Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 
 Kredit
 
-Art. 54108
+Art. 54109
 
-Datenaustausch109
+Datenaustausch110
 
 1 Die Bankenkommission und die Schweizerische Nationalbank sind befugt, die von
 
@@ -2487,13 +2466,11 @@ statistisch zu bearbeiten.
 welche einzelne Kunden von Banken, von Effektenhändlern oder der
 Schweizerischen Nationalbank betreffen, dürfen nicht ausgetauscht werden.
 
-3 Ein
+3 Ein umfassender Informationsaustausch, welcher auch Daten im Sinne von Ab-
 
-umfassender Informationsaustausch, welcher auch Daten im Sinne von
-Absatz 2 einschliesst, ist zulässig, sofern dies zur Bewältigung einer Krise des
-Finanzmarktes oder eines einzelnen Instituts erforderlich ist.
+satz 2 einschliesst, ist zulässig, sofern dies zur Bewältigung einer Krise des Finanzmarktes oder eines einzelnen Instituts erforderlich ist.
 
-15.110 Einlagensicherung
+15.111 Einlagensicherung
 Art. 55
 
 Mitteilungspflicht
@@ -2511,7 +2488,7 @@ begründete Aussicht besteht, dass die angeordneten Schutzmassnahmen wieder aufg
 
 b.
 
-die nach Artikel 37b des Gesetzes und Artikel 23 der Bankenkonkursverordnung vom 30. Juni 2005111 privilegierten Forderungen von den angeordneten
+die nach Artikel 37b des Gesetzes und Artikel 23 der Bankenkonkursverordnung vom 30. Juni 2005112 privilegierten Forderungen von den angeordneten
 Schutzmassnahmen nicht betroffen sind.
 
 Art. 56
@@ -2526,15 +2503,15 @@ gen beträgt drei Monate.
 
 Absatz 1 nicht vollstreckbar ist.
 
-108
+109
 
 Aufgehoben durch Art. 17 Abs. 2 der V vom 4. Dez. 1978 über die Gebühren für die
 Beaufsichtigung der Banken und Anlagefonds [AS 1978 1902]. Fassung gemäss Ziff. I der
 V vom 21. Okt. 1998, in Kraft seit 1. Dez. 1998 (AS 1998 2646).
-109 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
-110 Aufgehoben durch Ziff. I der V vom 31. März 2004 (AS 2004 2777). Fassung gemäss
+110 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+111 Aufgehoben durch Ziff. I der V vom 31. März 2004 (AS 2004 2777). Fassung gemäss
 Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4849).
-111 SR 952.812.32
+112 SR 952.812.32
 
 36
 
@@ -2550,7 +2527,7 @@ Auszahlungsplan
 
 Untersuchungsbeauftragte (Beauftragter) erstellt einen Auszahlungsplan mit den aus
 den Büchern ersichtlichen Forderungen, die nach Artikel 37b des Gesetzes und
-Artikel 23 der Bankenkonkursverordnung vom 30. Juni 2005112 als privilegierte
+Artikel 23 der Bankenkonkursverordnung vom 30. Juni 2005113 als privilegierte
 Einlagen gelten und nicht nach Artikel 37a des Gesetzes befriedigt werden.
 2 Der Beauftragte ist nicht verpflichtet, die aufgrund der Bücher in den Auszah-
 
@@ -2574,12 +2551,11 @@ Art. 59
 Anspruch der Einleger
 
 Nach Ablauf der Frist nach Artikel 56 haben die Einleger gegenüber dem Träger der
-Einlagensicherung einen Anspruch auf Auszahlung ihrer nach Artikel 37h des
-Gesetzes gesicherten Einlagen.
-Art. 60-61113
+Einlagensicherung einen Anspruch auf Auszahlung ihrer nach Artikel 37h des Gesetzes gesicherten Einlagen.
+Art. 60-61114
 
-16. Schlussbestimmungen114
-Art. 62115
+16. Schlussbestimmungen115
+Art. 62116
 
 Übergangsbestimmungen der Änderung vom 30. September 2005
 
@@ -2589,15 +2565,15 @@ lende Zusatzliquidität nach Artikel 19 gestützt auf die für das Geschäftsjah
 den Bilanzpositionen nach Artikel 25 Absatz 1 Ziffer 2.3–2.5 ausgewiesenen Einlagen fest.
 2 Die Beträge nach Artikel 19 Absatz 2 sind erstmals für das Jahr 2006 zu melden.
 
-112
 113
+114
 
 SR 952.812.32
 Aufgehoben durch Ziff. I der V vom 31. März 2004, mit Wirkung seit 1. Juli 2004
 (AS 2004 2777).
-114 Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 4849).
 115 Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 4849).
+116 Fassung gemäss Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 
 37
@@ -2612,29 +2588,42 @@ verlängern oder einzelnen Banken eine Sonderregelung bewilligen.
 4 Die Revisionsstelle hat diese Beträge erstmals im Rahmen der Revision der Jahres-
 
 rechnung 2007 zu prüfen.
+Art. 62a117
+
+Übergangsbestimmungen der Änderung vom 14. März 2008
+
+1 Bestehende Devisenhändler, die aufgrund dieser Verordnungsänderung neu dem
+
+Gesetz unterstehen, haben sich innert dreier Monate ab Inkrafttreten bei der Aufsichtsbehörde zu melden.
+2 Sie müssen innert einem Jahr ab Inkrafttreten den Anforderungen des Gesetzes
+
+genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung dürfen sie ihre Tätigkeit fortführen.
+3 In besonderen Fällen kann die Aufsichtsbehörde die in diesem Artikel genannten
+
+Fristen erstrecken.
 Art. 63
 
-Inkrafttreten116
+Inkrafttreten118
 
 1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
-2 ...117
+2 ...119
 
-Schlussbestimmungen der Änderung vom 23. August 1989118
-Schlussbestimmungen der Änderung vom 4. Dezember 1989119
-Schlussbestimmungen der Änderung vom 12. Dezember 1994120
-Schlussbestimmungen der Änderung vom 29. November 1995121
-Schlussbestimmungen der Änderung vom 8. Dezember 1997122
+Schlussbestimmungen der Änderung vom 23. August 1989120
+Schlussbestimmungen der Änderung vom 4. Dezember 1989121
+Schlussbestimmungen der Änderung vom 12. Dezember 1994122
+Schlussbestimmungen der Änderung vom 29. November 1995123
 
-116
 117
 118
 119
 120
 121
 122
+123
 
 38
 
+Eingefügt durch Ziff. I der V vom 14. März 2008 (AS 2008 1199).
 Eingefügt durch Ziff. I der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4849).
 Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit 1. Jan. 2006
@@ -2647,18 +2636,17 @@ AS 1995 253. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 1. Jan. 2006 (AS 2005 4849).
 AS 1996 45. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
 1. Jan. 2006 (AS 2005 4849).
-AS 1998 16. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
-1. Jan. 2006 (AS 2005 4849).
 
 Banken und Sparkassen – V
 
 952.02
-Anhang I123
 
-123
+Schlussbestimmungen der Änderung vom 8. Dezember 1997124
 
-Aufgehoben durch Ziff. II der V vom 24. März 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 2875).
+124
+
+AS 1998 16. Aufgehoben durch Ziff. I der V vom 30. Sept. 2005, mit Wirkung seit
+1. Jan. 2006 (AS 2005 4849).
 
 39
 
@@ -2666,10 +2654,28 @@ Aufgehoben durch Ziff. II der V vom 24. März 2004, mit Wirkung seit 1. Jan. 200
 
 Kredit
 
-Anhang II124
+Anhang I125
 
-124
+125
 
 40
 
+Aufgehoben durch Ziff. II der V vom 24. März 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 2875).
+
+Banken und Sparkassen – V
+
+952.02
+Anhang II126
+
+126
+
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
+
+41
+
+952.02
+
+42
+
+Kredit
