@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/77273/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/77276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "pdf"
 ---
 
 511.11
 Gesetz über die Kantonspolizei
-Vom 23. September 1990 (Stand 1. Oktober 2007)
+Vom 23. September 1990 (Stand 1. April 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 19, 21, 71, 86 litera b, 92 und 93 der Kantonsverfassung vom 8. Juni 1986
@@ -556,44 +556,56 @@ d) die Voraussetzungen von § 32 vorliegen;
 e) sie vermisst wird.
 2
 Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
+bis 1
+
+§ 36 . ) Überwachung des Fernmeldeverkehrs
+Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss
+2
+der Bundesgesetzgebung ) zuständig.
 § 37. 7. Wegweisung und Fernhaltung
-1
 Die Kantonspolizei kann eine Person von einem Ort vorübergehend
 wegweisen oder fernhalten, wenn diese
 a) ernsthaft und unmittelbar gefährdet ist;
 b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung behindert;
+1
+
+________________
+1
+
+)
+)
+
+2
+
+bis
+
+§ 36 eingefügt am 7. November 2007.
+Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs
+vom 6. Oktober 2000 (BÜPF; SR 780.1).
+
+9
+
+511.11
 c) die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen
 hindert;
 d) Dritte (z.B. Passanten, Anwohner oder Geschäftsinhaber) belästigt,
 gefährdet oder unberechtigterweise an der bestimmungsmässigen
 1
 Nutzung des öffentlichen Raumes hindert. )
-
-________________
-1
-
-)
-
-§ 37 Absatz 1 Fassung vom 15. Mai 2007.
-
-9
-
-511.11
 2
-
 Die Wegweisung erfolgt formlos. In den Fällen von Buchstabe d) kann die
 Polizei die Fernhaltung bis längstens einen Monat schriftlich verfügen. §
 ter
-37 Absatz 1, Absatz 2 Buchstabe a und Absatz 4 gelten sinngemäss. Be1
+37 Absatz 1, Absatz 2 Buchstabe a und Absatz 4 gelten sinngemäss. Be2
 züglich Rechtsweg gilt § 50. )
 3
-Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fern2
+Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fern3
 haltung von Tieren und Gegenständen. )
 bis
 
 § 37 . 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b
 Abs. 4 ZGB)
-3
+4
 a) Grundsatz )
 1
 Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft
@@ -603,7 +615,7 @@ deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 10 
 Die Wegweisung und das Rückkehrverbot können sich auf weitere klar
 bezeichnete Orte beziehen, insbesondere auf den Arbeitsort oder den
 Schulort der gefährdeten Personen.
-ter 4
+ter 5
 
 § 37 . ) b) Verfügung
 1
@@ -627,17 +639,7 @@ b) welche Beratungs- und Opferhilfestellen zur Verfügung stehen;
 c) dass sie den Zivilrichter anrufen können;
 d) dass sie Strafantrag stellen können.
 4
-Die Kantonspolizei kann Wegweisung und Rückkehrverbot der Vormundschaftsbehörde des Wohnorts und des Aufenthaltsortes der weggewiesenen Person melden. Die Vormundschaftsbehörde prüft vormundschaftliche
-Massnahmen.
-quater 5
-
-§ 37
-. ) c) Vollzug
-1
-Die Kantonspolizei nimmt der weggewiesenen Person sämtliche Schlüssel
-bis
-zur Wohnung und zu andern Räumen nach § 37 ab.
-________________
+Die Kantonspolizei kann Wegweisung und Rückkehrverbot der Vormundschaftsbehörde des Wohnorts und des Aufenthaltsortes der weggewiese________________
 1
 
 )
@@ -652,22 +654,29 @@ ________________
 
 10
 
+§ 37 Absatz 1 Fassung vom 15. Mai 2007.
 § 37 Absatz 2 angefügt am 15. Mai 2007.
 § 37 Absatz 3 angefügt am 15. Mai 2007.
 bis
 § 37 Sachüberschrift Fassung vom 15. Mai 2007.
 ter
 § 37 eingefügt am 5. November 2003 Reform der Strafverfolgung.
-quater
-§ 37
-eingefügt am 5. November 2003 Reform der Strafverfolgung.
 
 511.11
-2
+nen Person melden. Die Vormundschaftsbehörde prüft vormundschaftliche
+Massnahmen.
+quater 1
 
+§ 37
+. ) c) Vollzug
+1
+Die Kantonspolizei nimmt der weggewiesenen Person sämtliche Schlüssel
+bis
+zur Wohnung und zu andern Räumen nach § 37 ab.
+2
 Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände
 des persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
-quinquies 1
+quinquies 2
 
 § 37
 . ) d) Rechtsmittel
@@ -682,7 +691,7 @@ Er begründet seinen Entscheid summarisch und eröffnet ihn den betroffenen Pers
 gegeben.
 4
 Die Anfechtung hat keine aufschiebende Wirkung.
-sexies 2
+sexies 3
 
 § 37 . ) e) Verlängerung
 1
@@ -711,19 +720,20 @@ c) wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch erfüllt
 3
 Einzelheiten, insbesondere über den Warnruf und den Warnschuss, regelt
 das Dienstreglement.
-4
-Die Kantonspolizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
-
 ________________
 1
 
 )
 )
-
+3
+)
 2
 
-quinquies
+quater
 
+§ 37
+eingefügt am 5. November 2003 Reform der Strafverfolgung.
+quinquies
 § 37
 eingefügt am 5. November 2003 Reform der Strafverfolgung.
 sexies
@@ -733,6 +743,10 @@ eingefügt am 5. November 2003 Reform der Strafverfolgung.
 11
 
 511.11
+4
+
+Die Kantonspolizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
+
 VI. Polizeiliche Daten
 § 40. I. Grundsatz
 Die Kantonspolizei führt die zur recht- und zweckmässigen Erfüllung ihrer
@@ -764,30 +778,26 @@ Fehlerhafte Aufzeichnungen sind von Amtes wegen zu berichtigen.
 2
 Der Betroffene kann beim Kommando die Berichtigung unrichtiger Aufzeichnungen beantragen.
 
+________________
+1
+
+)
+
+12
+
+§ 41 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
+
+511.11
 VII. Privatdetektive und private
 Sicherheitsunternehmen
 § 45. Bewilligungspflicht
 1
-Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewil2
+Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewil1
 ligung des Departementes des Innern ):
 a) der Schutz und die Überwachung von Personen;
 b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern,
 Werttransporten und dergleichen;
 c) Kontroll- und Verkehrsdienste;
-________________
-1
-
-)
-)
-
-2
-
-12
-
-§ 41 Fassung vom 21. Februar 2001 Informations- und Datenschutzgesetz.
-Infolge der Departementszusammenlegung von 1995 anderes Departement.
-
-511.11
 d) Betrieb von Alarmempfangszentralen;
 e) die Tätigkeit als Privatdetektiv.
 2
@@ -805,7 +815,7 @@ die Bewilligungsinhaber verpflichtet,
 a) der Kantonspolizei Auskunft über getroffene und geplante Massnahmen zu erteilen und besondere Vorkommnisse zu melden;
 b) alles zu unterlassen, was die Erfüllung der Aufgaben der Kantonspolizei beeinträchtigen könnte.
 2
-1
+2
 Das Departement des Innern) kann einem Privaten untersagen, seine
 Tätigkeit weiterzuführen, wenn die öffentliche Sicherheit und Ordnung
 dies erfordert.
@@ -813,7 +823,7 @@ dies erfordert.
 Der Bewilligungsinhaber hat alles zu unterlassen, was zu Verwechslungen
 mit Polizeiorganen führen könnte.
 § 48. Entzug der Bewilligung
-2
+3
 Das Departement des Innern ) kann die Bewilligung entziehen, wenn
 a) die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder
 nachträglich ein Verweigerungsgrund bekannt wird;
@@ -824,9 +834,12 @@ ________________
 
 )
 )
+)
 
 2
+3
 
+Infolge der Departementszusammenlegung von 1995 anderes Departement.
 Infolge der Departementszusammenlegung von 1995 anderes Departement.
 Infolge der Departementszusammenlegung von 1995 anderes Departement.
 
@@ -879,4 +892,5 @@ Inkrafttreten der Änderungen vom
 - 21. Februar 2001 am 1. Januar 2003;
 - 11. Mai 2004 am 1. September 2004;
 - 5. November 2003 am 1. August 2005;
-- 15. Mai 2007 am 1. Oktober 2007.
+- 15. Mai 2007 am 1. Oktober 2007;
+- 7. November 2007 am 1. April 2008.
