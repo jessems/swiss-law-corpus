@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/401"
 title: "Ordinanza del DFI del 22 giugno 2007 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd)"
 short: "OAdd"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20070701-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/401/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-401-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli additivi ammessi nelle derrate alimentari
 817.022.31
 
 (Ordinanza sugli additivi, OAdd)
-del 22 giugno 2007 (Stato 1° luglio 2007)
+del 22 giugno 2007 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 15 e 80 capoverso 9 dell’ordinanza del 23 novembre 20051
@@ -131,12 +131,8 @@ sanità pubblica (UFSP) può, su richiesta motivata, ammettere altri additivi e 
 le quantità massime per singole derrate alimentari. Esso limita la durata delle autorizzazioni.
 2 L’autorizzazione è concessa, se:
 
-a.
-
-si può dimostrare una sufficiente necessità tecnologica o organolettica e
-l’obiettivo previsto non può essere conseguito con altri metodi praticabili dal
-punto di vista economico e tecnologico;
-
+a.3 si può dimostrare una sufficiente necessità tecnologica o organolettica e l’obiettivo previsto non può essere conseguito con altri metodi praticabili dal
+punto di vista economico e tecnico;
 b.
 
 la dose proposta non presenta pericoli per la salute;
@@ -156,12 +152,19 @@ pertinenti prescrizioni europee per l’immissione in commercio.
 4 L’UFSP pubblica periodicamente sul Foglio ufficiale svizzero di commercio e in
 
 Internet:
+a.
+
+3
 
 2
 
-a.
-
 gli additivi autorizzati ai sensi del capoverso 1;
+
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1291).
+
+Ordinanza sugli additivi
+
+817.022.31
 
 b.
 
@@ -171,11 +174,7 @@ c.
 
 le derrate alimentari in cui sono impiegati additivi ai sensi delle lettere a o b.
 
-Ordinanza sugli additivi
-
 Art. 3
-
-817.022.31
 
 Additivi trasferiti e condizioni del trasferimento
 
@@ -243,16 +242,16 @@ conservati in quantità non superiore a 1 g per litro con sorbati (E 200-203), b
 6 I preparati di agenti lievitanti (lievito) possono contenere farina e amido in polvere
 
 come sostanze di supporto. La dose di lievito per 1 kg di farina deve sviluppare
-almeno 1500 cm3 di acido carbonico attivo e non può contenere un’eccedenza di
-idrogenocarbonato di sodio superiore a 3 g. 100 g di lievito devono sviluppare
-almeno 4500 cm3 di acido carbonico attivo.
-
 3
 
 817.022.31
-Art. 5
 
 Derrate alimentari e oggetti d'uso
+
+almeno 1500 cm3 di acido carbonico attivo e non può contenere un’eccedenza di
+idrogenocarbonato di sodio superiore a 3 g. 100 g di lievito devono sviluppare
+almeno 4500 cm3 di acido carbonico attivo.
+Art. 5
 
 Criteri di purezza
 
@@ -273,7 +272,7 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 20053 sugli additivi è abrogata.
+L’ordinanza del 23 novembre 20054 sugli additivi è abrogata.
 Art. 8
 
 Disposizioni transitorie
@@ -290,17 +289,25 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-3
+Disposizione transitoria della modifica del 7 marzo 20085
+Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto
+anteriore sino al 31 marzo 2009. Possono essere consegnate ai consumatori fino a
+esaurimento delle scorte.
+
+4
+5
 
 4
 
 [RU 2005 6191]
+RU 2008 1291
 
 817.022.31
 
 Ordinanza sugli additivi
 
-Allegato 1
+Allegato 16
 (art. 1 cpv. 1 lett. a)
 
 Lista degli additivi ammessi
@@ -337,20 +344,12 @@ Amaranto
 Ponceau 4R
 Eritrosina
 
-128
-
-Rosso 2G
-
 129
 131
 132
 133
 140
 141
-
-160d
-160e
-160f
 
 Rosso allura AC
 Blu patentato V
@@ -366,7 +365,22 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 Carbone vegetale
-Bruno FK
+
+142
+150a
+150b
+150c
+150d
+151
+153
+155
+160a
+160b
+160c
+160d
+160e
+160f
+
 Bruno HT
 Caroteni
 Annatto, bissina, norbissina
@@ -378,41 +392,26 @@ Estere dell’acido apocarotenoico
 
 161b
 161g
-162
-163
-170
-171
-172
-173
 
 Luteina
 Cantaxantina
+
+162
+163
+170
+
 Rosso di barbabietola
 Antociani
 Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Alluminio
 
-142
-150a
-150b
-150c
-150d
-151
-153
-154
-155
-160a
-160b
-160c
+6
 
 Osservazioni
 
 sono pure ammessi i pigmenti di alluminio preparati
 con questi coloranti
 CI Natural Yellow 3
-Riboflavina o lattoflavina (i), riboflavina-5’-fosfato
+Riboflavina o lattoflavina (i), riboflavina-5'-fosfato
 (ii)
 CI Food Yellow 4; FD&C Yellow 5
 CI Food Yellow 13
@@ -420,11 +419,11 @@ Giallo tramonto FCF; CI Food Yellow 3; FD&C
 Yellow 6
 Acido carminico, vari tipi di carminio
 Carmoisina, CI Food Red 3
-CI Food Red 9; non deve essere venduto direttamente al consumatore
+CI Food Red 9; non deve essere venduto
+direttamente al consumatore
 Rosso cocciniglia A, CI Food Red 7
 CI Food Red 14, FD&C Red 3; non deve essere
 venduto direttamente al consumatore
-CI Food Red 10; non deve essere venduto direttamente al consumatore
 CI Food Red 17, FD&C Red 40
 CI Food Blue 5
 Carminio d’indaco, CI Food Blue 1, FD&C 2
@@ -434,39 +433,39 @@ Complessi delle clorofille (i) e clorofilline (ii) con
 rame
 
 Nero PN
-non può essere venduto direttamente al consumatore
+
 Caroteni misti (i), beta-carotene (ii)
 non può essere venduto direttamente al consumatore
 
-beta-apo-8’-Carotenale (C30)
-Estere etilico dell’acido beta-apo-8’-carotenoico
+beta-apo-8'-Carotenale (C30)
+Estere etilico dell’acido beta-apo-8'-carotenoico
 (C30)
 non può essere venduto direttamente al consumatore
 Betanina
 
-non può essere venduto direttamente al consumatore
+Aggiornato dal n. II cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1291).
 
 5
 
 817.022.31
 
-Derrate alimentari e oggetti d'uso
-
 No E
 
 Additivo
 
-Osservazioni
-
+171
+172
+173
 174
 175
 180
 
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Alluminio
 Argento
 Oro
 Litolrubino BK
-
-non può essere venduto direttamente al consumatore
 
 b. Conservanti e antiossidanti
 200
@@ -545,7 +544,6 @@ Nitrito di sodio
 319
 320
 321
-586
 
 Nitrato di sodio
 Nitrato di potassio
@@ -563,14 +561,15 @@ Eritorbato di sodio
 butilidrochinone terziario
 Butilidrossianisolo
 Butilidrossitoluolo
-4-Esilresorcinolo
-
-1105
-
-Lisozima
 
 6
 
+Derrate alimentari e oggetti d'uso
+
+Osservazioni
+
+non può essere venduto direttamente al consumatore
+non può essere venduto direttamente al consumatore
 esclusi gi antiossidanti generalmente ammessi,
 contenuti nell’allegato 3
 
@@ -611,8 +610,12 @@ No E
 
 Additivo
 
+586
+1105
 –
 
+4-Esilresorcinolo
+Lisozima
 Etanolo
 
 Osservazioni
@@ -715,11 +718,8 @@ Citrati di potassio
 Citrati di calcio
 
 334
-335
-336
 
-Acido tartarico, L(+)Tartrati di sodio
-Tartrati di potassio
+Acido tartarico, L(+)-
 
 unicamente per scopi diversi dalla colorazione
 Acetato di sodio (i), diacetato di sodio (ii)
@@ -732,8 +732,6 @@ trisodico (iii)
 Citrato monopotassico (i), citrato tripotassico (ii)
 Citrato monocalcico (i), citrato dicalcico (ii), citrato
 tricalcico (iii)
-Tartrato monosodico (i), tartrato disodico (ii)
-Tartrato monopotassico (i), tartrato dipotassico (ii)
 
 7
 
@@ -747,14 +745,20 @@ Additivo
 
 Osservazioni
 
+335
+336
 337
 338
 339
 
+Tartrati di sodio
+Tartrati di potassio
 Tartrato di sodio e di potassio
 Acido ortofosforico
 Fosfati di sodio
 
+Tartrato monosodico (i), tartrato disodico (ii)
+Tartrato monopotassico (i), tartrato dipotassico (ii)
 Sale di Seignette
 
 340
@@ -848,7 +852,6 @@ Tristearato di poliossietilene
 sorbitano
 Pectine
 Fosfatidi di ammonio
-Acetato isobutirrico di saccarosio
 
 433
 434
@@ -856,7 +859,6 @@ Acetato isobutirrico di saccarosio
 436
 440
 442
-444
 
 8
 
@@ -891,40 +893,28 @@ No E
 
 Additivo
 
-Osservazioni
-
+444
 445
 
-Gomma ester
-
-450
-
-Esteri della glicerina della resina
+Acetato isobutirrico di saccarosio
+Esteri della glicerina della resina Gomma ester
 del legno
 Difosfati
-
-451
-
+Difosfato disodico (i), difosfato trisodico (ii),
+difosfato di tetrasodio (iii), difosfato di tetrapotassio
+(v), difosfato di dicalcio (vi), di-idrogenodifosfato di
+calcio (vii)
 Trifosfati
-
-452
-
+Trifosfato pentasodico (i), trifostato pentapotassico
+(ii)
 Polifosfati
-
-459
-460
-
+Polifostato di sodio (i), polifosfato di potassio (ii),
+polifosfato di sodio e calcio (iii), polifosfati di calcio
+(iv)
 Beta-ciclodestrina
 Cellulosa
-
-461
-462
-463
-464
-465
-466
-468
-
+Cellulosa microcristallina (i), cellulosa in polvere
+(ii)
 Metilcellulosa
 Etilcellulosa
 Idrossipropilcellulosa
@@ -969,8 +959,20 @@ Stearoil-2-lattilato di sodio
 Stearoil-2-lattilato di calcio
 Tartrato di stearile
 Monostearato di sorbitano
-Tristearato di sorbitano
 
+450
+
+451
+452
+459
+460
+461
+462
+463
+464
+465
+466
+468
 469
 470a
 470b
@@ -991,19 +993,8 @@ Tristearato di sorbitano
 482
 483
 491
-492
 
-Difosfato disodico (i), difosfato trisodico (ii),
-difosfato di tetrasodio (iii), difosfato di tetrapotassio
-(v), difosfato di dicalcio (vi), di-idrogenodifosfato di
-calcio (vii)
-Trifosfato pentasodico (i), trifostato pentapotassico
-(ii)
-Polifostato di sodio (i), polifosfato di potassio (ii),
-polifosfato di sodio e calcio (iii), polifosfati di calcio
-(iv)
-Cellulosa microcristallina (i), cellulosa in polvere
-(ii)
+Osservazioni
 
 9
 
@@ -1015,11 +1006,13 @@ No E
 
 Additivo
 
+492
 493
 494
 495
 500
 
+Tristearato di sorbitano
 Monolaurato di sorbitano
 Monooleato di sorbitano
 Monopalmitato di sorbitano
@@ -1082,7 +1075,6 @@ Carbonati di magnesio
 622
 623
 624
-625
 
 Acido cloridrico
 Cloruro di potassio
@@ -1138,8 +1130,6 @@ Diglutammato di calcio
 Glutammato di calcio
 Glutammato di monoammonio
 Glutammato di ammonio
-Diglutammato di magnesio
-Glutammato di magnesio
 
 10
 
@@ -1162,6 +1152,9 @@ No E
 
 Additivo
 
+Osservazioni
+
+625
 626
 627
 628
@@ -1193,6 +1186,7 @@ Additivo
 949
 950
 
+Diglutammato di magnesio
 Acido guanilico
 Guanilato disodico
 Guanilato dipotassico
@@ -1223,6 +1217,8 @@ Protossido di azoto
 Ossigeno
 Idrogeno
 Acesulfame K
+
+Glutammato di magnesio
 
 951
 953
@@ -1275,8 +1271,6 @@ Amido idrossipropilato
 Fosfato di diamido idrossipropilato
 Ottenilsuccinato di amido e sodio
 Amido acetilato ossidato
-
-Osservazioni
 
 Guanilato di sodio
 Guanilato di potassio
@@ -2880,7 +2874,7 @@ unicamente per aromi
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 6
+Allegato 67
 (art. 4 cpv. 4)
 
 Antiossidanti e conservanti ammessi negli aromi
@@ -2889,7 +2883,6 @@ No E
 Additivo
 
 Livello massimo
-nell’aroma
 
 Osservazioni
 
@@ -2905,27 +2898,63 @@ Acido sorbico
 211
 212
 213
+300
+301
+302
+304
+306
+307
+308
+309
 310
 
 Sorbato di potassio
+1.5 g/kg
 Sorbato di calcio
+1.5 g/kg
 Acido benzoico
+1.5 g/kg
 Benzoato di sodio
+1.5 g/kg
 Benzoato di potassio
+1.5 g/kg
 Benzoato di calcio
+1.5 g/kg
+Acido ascorbico
+BPF
+Ascorbato di sodio
+BPF
+Ascorbato di calcio
+BPF
+Esteri dell’acido ascorbico con BPF
+acidi grassi
+Estratti ricchi in tocoferoli
+BPF
+alfa-Tocoferolo
+BPF
+gamma-Tocoferolo
+BPF
+delta-Tocoferolo
+BPF
 Gallato di propile
-
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
 1 g/kg
 
-”
+unicamente per preparati di aromi
+contenenti acqua con un tenore
+alcolico < 12 % vol; solo o somma di
+E 200, 202, 203, 210, 211, 212, 213;
+espresso come acido libero; riferito al
+preparato di aromi
+''
+''
+''
+''
+''
+''
 
-”
+''
+
+''
 
 0.1 g/kg
 
@@ -2935,71 +2964,44 @@ Gallato di ottile
 
 1 g/kg
 
-”
+''
 
-”
-
-0,1 g/kg
-
-312
-
-Gallato di dodecile
-
-1 g/kg
-
-”
-
-”
+''
 
 0.1 g/kg
 
-unicamente per preparati di aromi
-contenenti acqua con un tenore
-alcolico < 12 % vol; solo o somma di
-E 200, 202, 203, 210, 211, 212, 213;
-espresso come acido libero; riferito al
-preparato di aromi
-”
-”
-”
-”
-”
-”
-unicamente per oli eterici; solo o
-somma di E 310, 311, 312, 319 e 320;
-riferito all’olio eterico; oltre agli
-antiossidanti ammessi secondo
-l’allegato 3
-unicamente per altri preparati di aromi
-che oli eterici; solo o somma di E 310,
-311 312; in combinazione con E 319 e
-320 applicabile solo proporzionalmente; riferito al preparato di aromi;
-oltre agli antiossidanti ammessi
-secondo l’allegato 3
-unicamente per oli eterici; solo o
-somma di E 310, 311, 312, 319 e 320;
-riferito all’olio eterico; oltre agli
-antiossidanti ammessi secondo
-l’allegato 3
-unicamente per altri preparati di aromi
-che oli eterici; solo o somma di E 310,
-311 312; in combinazione con E 319 e
-320 applicabile solo proporzionalmente; riferito al preparato di aromi;
-oltre agli antiossidanti ammessi
-secondo l’allegato 3
-unicamente per oli eterici; solo o
-somma di E 310, 311, 312, 319 e 320;
-riferito all’olio eterico; oltre agli
-antiossidanti ammessi secondo
-l’allegato 3
-unicamente per altri preparati di aromi
-che oli eterici; solo o somma di E 310,
-311 312; in combinazione con E 319 e
-320 applicabile solo proporzionalmente; riferito al preparato di aromi;
-oltre agli antiossidanti ammessi
-secondo l’allegato 3
+7
 
 24
+
+unicamente per oli eterici; solo o
+somma di E 310, 311, 312, 319 e 320;
+riferito all’olio eterico; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
+unicamente per altri preparati di aromi
+che oli eterici; solo o somma di E 310,
+311 312; in combinazione con E 319 e
+320 applicabile solo
+proporzionalmente; riferito al
+preparato di aromi; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
+unicamente per oli eterici; solo o
+somma di E 310, 311, 312, 319 e 320;
+riferito all’olio eterico; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
+unicamente per altri preparati di aromi
+che oli eterici; solo o somma di E 310,
+311 312; in combinazione con E 319 e
+320 applicabile solo
+proporzionalmente; riferito al
+preparato di aromi; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
+
+Nuovo testo giusta il n. II cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1291).
 
 817.022.31
 
@@ -3010,9 +3012,20 @@ No E
 Additivo
 
 Livello massimo
-nell’aroma
 
 Osservazioni
+
+312
+
+Gallato di dodecile
+
+1 g/kg
+
+''
+
+''
+
+0.1 g/kg
 
 319
 
@@ -3020,9 +3033,9 @@ butilidrochinone terziario
 
 1 g/kg
 
-”
+''
 
-”
+''
 
 0.2 g/kg
 
@@ -3032,12 +3045,61 @@ Butilidrossianisolo
 
 1 g/kg
 
-”
+''
 
-”
+''
 
 0.2 g/kg
 
+330
+331
+332
+333
+334
+335
+336
+337
+350
+351
+352
+354
+
+Acido citrico
+BPF
+Citrati di sodio
+BPF
+Citrati di potassio
+BPF
+Citrati di calcio
+BPF
+Acido tartarico, L(+)BPF
+Tartrati di sodio
+BPF
+Tartrati di potassio
+BPF
+Tartrato di sodio e di potassio BPF
+Malati di sodio
+BPF
+Malato di potassio
+BPF
+Malati di calcio
+BPF
+Tartrato di calcio
+BPF
+
+unicamente per oli eterici; solo o
+somma di E 310, 311, 312, 319 e 320;
+riferito all’olio eterico; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
+unicamente per altri preparati di aromi
+che oli eterici; solo o somma di E 310,
+311 312; in combinazione con E 319 e
+320 applicabile solo
+proporzionalmente; riferito al
+preparato di aromi; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
 unicamente per oli eterici; solo o
 somma di E 310, 311, 312, 319 e 320;
 riferito all’olio eterico; oltre agli
@@ -3046,9 +3108,11 @@ l’allegato 3
 unicamente per altri preparati di aromi
 che oli eterici; solo o somma di E 319
 e 320; in combinazione con E 310,
-311 e 312 applicabile solo proporzionalmente; riferito al preparato di
-aromi; oltre agli antiossidanti ammessi
-secondo l’allegato 3
+311 e 312 applicabile solo
+proporzionalmente; riferito al
+preparato di aromi; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
 unicamente per oli eterici; solo o
 somma di E 310, 311, 312, 319 e 320;
 riferito all’olio eterico; oltre agli
@@ -3057,9 +3121,11 @@ l’allegato 3
 unicamente per altri preparati di aromi
 che oli eterici; solo o somma di E 319
 e 320; in combinazione con E 310,
-311 e 312 applicabile solo proporzionalmente; riferito al preparato di
-aromi; oltre agli antiossidanti ammessi
-secondo l’allegato 3
+311 e 312 applicabile solo
+proporzionalmente; riferito al
+preparato di aromi; oltre agli
+antiossidanti ammessi secondo
+l’allegato 3
 
 25
 
@@ -3067,7 +3133,7 @@ secondo l’allegato 3
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 7
+Allegato 78
 (art. 1 cpv. 4 e 5, art. 3 cpv. 3, all. 3 e 4)
 
 Lista d’applicazione
@@ -3079,7 +3145,7 @@ Colonna «Quantità massime»
 1.1
 
 Le quantità massime rappresentano valori di tolleranza secondo l’articolo 10
-capoverso 3 lettera a della legge del 9 ottobre 19924 sulle derrate alimentari.
+capoverso 3 lettera a della legge del 9 ottobre 19929 sulle derrate alimentari.
 
 1.2
 
@@ -3117,23 +3183,28 @@ alimenti per lo svezzamento a base di cereali e in altre pappe di complemento pe
 a. gomma arabica (E 414) e biossido di silicio (E 551) da ingredienti che
 non contengono più di 150 g/kg di E 414 o più di 10 g/kg di E 551; il
 tenore restante di E 414 nel prodotto pronto al consumo non può superare i 10 mg/kg.
-b. Mannitolo (E 421) a condizione che serva quale supporto per la vitamina B12 (rapporto vitamina B12 : mannitolo non inferiore a 1:1000).
+b. Mannitolo (E 421) a condizione che serva quale supporto per la vitamina B12 (rapporto vitamina B12: mannitolo non inferiore a 1:1000).
 c. Ottenilsuccinato di amido e sodio (E 1450) risultante dall’aggiunta di
 preparati a base di vitamine o di preparati a base d’acidi grassi poliinsaturi; il prodotto finito non deve contenere più di 100 mg/kg E 1450
 derivanti da preparati a base di vitamine e di 1000 mg/kg E 1450 derivanti da preparati a base d’acidi grassi poliinsaturi.
-d. L’ascorbato di sodio (E 301) negli involucri degli ingredienti con acidi
-grassi polinsaturi è ammesso secondo la BPF; il tenore restante di E 301
-nel prodotto pronto al consumo non può superare 75 mg/l.
 
-4
+8
+9
 
 26
 
+Nuovo testo giusta il n. II cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1291).
 RS 817.0
 
 Ordinanza sugli additivi
 
+d.
+
 817.022.31
+
+L’ascorbato di sodio (E 301) negli involucri degli ingredienti con acidi
+grassi polinsaturi è ammesso secondo la BPF; il tenore restante di E 301
+nel prodotto pronto al consumo non può superare 75 mg/l.
 
 B. Abbreviazioni usate nella lista di applicazione
 BPF
@@ -3202,12 +3273,6 @@ Crostacei e molluschi lavorati
 Uova di pesce
 Uova, ovoprodotti
 Ovoprodotti
-Miele, pappa reale, polline di fiori
-Miele, pappa reale, polline di fiori
-Grassi e oli commestibili
-Grassi e oli, vegetali e animali
-Margarina, minarina, grassi da spalmare
-Margarina, tutti i tenori di materia grassa, minarina, grassi da spalmare
 
 02.12
 02.13
@@ -3231,12 +3296,6 @@ Margarina, tutti i tenori di materia grassa, minarina, grassi da spalmare
 05.05
 06
 06.01
-07
-07.01
-08
-08.01
-09
-09.01
 
 27
 
@@ -3248,10 +3307,24 @@ Posizione
 
 Derrata alimentare
 
+07
+07.01
+08
+08.01
+08.02
+09
+09.01
 10
 10.01
 11
 
+Miele, pappa reale, polline di fiori
+Miele, pappa reale, polline di fiori
+Grassi e oli commestibili
+Grassi e oli, vegetali e animali
+Analoghi del latte e della panna
+Margarina, minarina, grassi da spalmare
+Margarina, tutti i tenori di materia grassa, minarina, grassi da spalmare
 Maionese, salsa per insalata
 Maionese, maionese per insalata, salsa per insalata
 Estratto di carne, condimento, brodi di carne, consommé di carne, brodo di
@@ -3297,14 +3370,6 @@ Preparazioni di frutta e verdura (escluse le preparazioni menzionate
 specificamente)
 Frutta e verdura, candita, cristallizzata o glassata
 Conserve di frutta e verdura
-Frutta e verdura sott’ aceto, sott’olio o in salamoia
-Frutta essiccata
-Frutta con guscio
-Verdura essiccata
-Confettura, gelatina, marmellata, crema di marroni, prodotto da spalmare
-sul pane
-Confettura, gelatina, crema di marroni, marmellata e prodotto da spalmare sul
-pane a base di frutta
 
 11.01
 11.02
@@ -3345,12 +3410,6 @@ pane a base di frutta
 20.03
 20.04
 20.05
-20.06
-20.07
-20.08
-20.09
-21
-21.01
 
 28
 
@@ -3362,33 +3421,20 @@ Posizione
 
 Derrata alimentare
 
-21.02
-21.03
-21.04
-22
-22.01
-22.02
-22.03
+20.06
+20.07
+20.08
+20.09
+21
 
-27.01
-27.02
-28
-28.01
-28.02
-28.03
-28.04
-29
-29.01
-29.02
-29.03
-30
-30.01
-31
-31.01
-32
-32.01
-32.02
-
+Frutta e verdura sott’aceto, sott’olio o in salamoia
+Frutta essiccata
+Frutta con guscio
+Verdura essiccata
+Confettura, gelatina, marmellata, crema di marroni, prodotto da spalmare
+sul pane
+Confettura, gelatina, crema di marroni, marmellata e prodotto da spalmare sul
+pane a base di frutta
 Prodotto da spalmare sul pane non a base di frutta
 Marmellata di panetteria
 Confettura di latte
@@ -3432,21 +3478,17 @@ Bevande istantanee e bevande pronte
 Vermut e bevande simili, sidro, birra e vino senz’alcool
 Vermut, aperitivo e bitter senz’alcool
 Sidro senz’alcool
-
-32.03
-32.04
-33
-33.01
-34
-34.01
-
 Birra senz’alcool
 Vino e vino spumante senz’alcool
-Caffè, surrogati di caffè
-Caffè, surrogati di caffè
-Tè, mate, tè di erbe e di frutti
-Tè, mate, tè di erbe e di frutti
 
+21.01
+21.02
+21.03
+21.04
+22
+22.01
+22.02
+22.03
 22.04
 22.05
 22.06
@@ -3463,6 +3505,26 @@ Tè, mate, tè di erbe e di frutti
 26.01
 26.02
 27
+27.01
+27.02
+28
+28.01
+28.02
+28.03
+28.04
+29
+29.01
+29.02
+29.03
+30
+30.01
+31
+31.01
+32
+32.01
+32.02
+32.03
+32.04
 
 29
 
@@ -3474,9 +3536,17 @@ Posizione
 
 Derrata alimentare
 
+33
+33.01
+34
+34.01
 35
 35.01
 
+Caffè, surrogati di caffè
+Caffè, surrogati di caffè
+Tè, mate, tè di erbe e di frutti
+Tè, mate, tè di erbe e di frutti
 Vino e bevande contenenti vino
 Vino, vino spumante, vino frizzante, vino liquoroso, vino-mosto, mosto/succo
 d’uva pastorizzato in fase di fermentazione
@@ -3495,8 +3565,6 @@ Alimenti speciali
 Alimenti speciali in generale (esclusi i prodotti menzionati specificamente)
 Succedanei del sale commestibile
 Alimenti privi di glutine
-Alimenti a valore energetico ridotto o scarso
-Alimenti privi di zucchero e alimenti senz’aggiunta di zucchero
 Alimenti per un’alimentazione mirante al controllo del peso
 Alimenti per lattanti e alimenti di proseguimento
 Alimenti per lo svezzamento a base di cereali e altre pappe di complemento per
@@ -3507,10 +3575,14 @@ Integratori alimentari
 Bevande speciali contenenti caffeina
 Alimenti dietetici destinati a fini medici speciali (senza prodotti per lattanti e
 bambini in tenera età)
-Alimenti dietetici destinati a fini medici speciali per lattanti e bambini in
-tenera età
+Alimenti dietetici destinati a fini medici speciali per lattanti e bambini in tenera
+età
 Lievito alimentare
 Microalghe
+Alimenti a valore energetico ridotto o scarso
+Alimenti a valore energetico ridotto o scarso
+Alimenti privi di zucchero e alimenti senz’aggiunta di zucchero
+Alimenti privi di zucchero e alimenti senz’aggiunta di zucchero
 
 35.02
 36
@@ -3537,45 +3609,47 @@ Microalghe
 40.12
 40.13
 40.14
-40.15
-40.16
+41
+41.01
+42
+42.01
 
 30
 
-”
+''
 
 Formaggio maturato
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
 02.02
-”
+''
 
 31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
 100
 101
@@ -3596,18 +3670,18 @@ Formaggio maturato
 234
 338
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 02
 02.01
 
@@ -3617,19 +3691,19 @@ Latte
 Latte, tutti i tenori di
 338
 materia grassa
-”
+''
 339
-”
+''
 340
-”
+''
 341
-”
+''
 343
-”
+''
 450
-”
+''
 451
-”
+''
 452
 Prodotti di latte
 Formaggio non maturato 200
@@ -3709,80 +3783,80 @@ Additivo
 
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
 unicamente per mascarpone
 eccetto mozzarella; solo o somma di E 338, 339, 340, 341,
 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente per il formaggio a fette; unicamente solo
 cellulosa in polvere (E 460 ii)
 mozzarella: sono ammessi solo E260, 270, 330 e 575,
 secondo la BPF
 unicamente per crosta di formaggio commestibile
-”
+''
 
 UHT o sterilizzato; solo o somma di E 338, 339, 340, 341,
 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 32
 
@@ -3790,7 +3864,7 @@ Osservazioni
 104
 110
 120
-”
+''
 122
 124
 129
@@ -3800,33 +3874,33 @@ Osservazioni
 140
 141
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 160d
 160e
@@ -3834,7 +3908,7 @@ Osservazioni
 161b
 162
 
-”
+''
 160c
 
 160b
@@ -3855,12 +3929,12 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
 Estratto di paprica, capsantina,
 capsorubina
 Licopina
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 
@@ -3870,7 +3944,7 @@ Tartrazina
 Giallo chinolina
 Giallo arancio S
 Cocciniglia
-”
+''
 Azorubina
 Ponceau 4R
 Rosso allura AC
@@ -3929,14 +4003,14 @@ BPF
 
 Livello massimo
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 unicamente per formaggio stagionato arancione, giallo e
 biancastro e per crosta di formaggio commestibile
 unicamente per formaggio stagionato arancione, giallo e
@@ -3945,90 +4019,90 @@ unicamente per crosta di formaggio commestibile
 unicamente per formaggio stagionato arancione, giallo e
 biancastro e per crosta di formaggio commestibile
 unicamente per crosta di formaggio commestibile
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 unicamente per formaggio marmorizzato rosso
 unicamente per crosta di formaggio commestibile
 unicamente per formaggio marmorizzato rosso
 unicamente per crosta di formaggio commestibile
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 33
 
 163
 
-”
+''
 
-”
+''
 
 252
 280
@@ -4041,14 +4115,14 @@ Osservazioni
 
 239
 
-”
+''
 234
 235
 
-”
+''
 203
 
-”
+''
 202
 
 170
@@ -4074,14 +4148,14 @@ Nitrato di sodio
 
 Esametilentetramina
 
-”
+''
 Nisina
 Natamicina
 
-”
+''
 Sorbato di calcio
 
-”
+''
 Sorbato di potassio
 
 Carbonato di calcio
@@ -4131,21 +4205,22 @@ trattamento di superfici di taglio; non reperibile 5mm sotto
 la superficie
 unicamente per il trattamento superficiale di formaggio
 Provolone; quantità residua; espresso come formaldeide
-unicamente per formaggio a pasta extra dura, dura e semidura e formaggio a pasta molle con un tafs massimo di 690
-g/kg; dose massima nel latte destinato alla produzione di
-formaggi o quantità equivalente se addizionata dopo aver
+unicamente per formaggio a pasta extra dura, dura e
+semidura e formaggio a pasta molle con un tafs massimo di
+690 g/kg; dose massima nel latte destinato alla produzione
+di formaggi o quantità equivalente se addizionata dopo aver
 prelevato il siero e aggiunto acqua; solo o somma di E 251 e
 252; espressa come NaNO3
-”
+''
 unicamente per il trattamento di superficie
-”
-”
-”
+''
+''
+''
 unicamente per formaggio a fette o grattugiato
 
 unicamente per crosta di formaggio commestibile
-”
-”
+''
+''
 unicamente per formaggio preconfezionato a fette; solo o
 somma di E 200, 202 e 203; espresso come acido libero
 unicamente per il trattamento di superficie
@@ -4163,69 +4238,69 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Prodotti di formaggio
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02.03
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 34
 
 500
 
-”
+''
 
-”
+''
 
 104
 110
@@ -4334,25 +4409,26 @@ unicamente per preparati di formaggio fuso e preparati di
 formaggio fuso da spalmare; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-unicamente per formaggio a pasta extra dura, dura e semidura, affettato o grattugiato; solo o somma di E 551, 552, 553a,
-553b, 554, 555, 556 e 559
-”
-”
-”
-”
-”
-”
-”
+unicamente per formaggio a pasta extra dura, dura e
+semidura, affettato o grattugiato; solo o somma di E 551,
+552, 553a, 553b, 554, 555, 556 e 559
+''
+''
+''
+''
+''
+''
+''
 
 unicamente per formaggio di latte acidulato; unicamente
 carbonato acido di sodio (ii)
@@ -4361,64 +4437,64 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 35
 
 140
 141
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
 160e
 160f
@@ -4450,8 +4526,6 @@ Posizione Derrata alimentare
 
 Additivi
 
-Livello massimo
-
 BPF
 15 mg/kg
 
@@ -4463,6 +4537,13 @@ BPF
 BPF
 BPF
 100 mg/kg
+
+100 mg/kg
+
+BPF
+BPF
+
+Livello massimo
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -4478,7 +4559,7 @@ BPF
 BPF
 BPF
 
-Estratto di paprica, capsantina, capsorubina BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
 100 mg/kg
 
@@ -4495,11 +4576,9 @@ Caramello solfito-ammoniacale
 Nero brillante BN
 
 Clorofille, clorofilline
-BPF
-Complessi delle clorofille e clorofilline con BPF
-rame
+Complessi delle clorofille e clorofilline
+con rame
 Verde S
-100 mg/kg
 
 Additivo
 
@@ -4507,12 +4586,12 @@ unicamente per preparati di formaggio fuso e preparati di
 formaggio fuso da spalmare; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 eccetto formaggio fuso e formaggio fuso da spalmare
-”
-”
+''
+''
 
 unicamente per preparati di formaggio fuso e preparati di
 formaggio fuso da spalmare
@@ -4522,9 +4601,9 @@ formaggio fuso da spalmare; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 eccetto formaggio fuso e formaggio fuso da spalmare
-”
-”
-”
+''
+''
+''
 unicamente per preparati di formaggio fuso e preparati di
 formaggio fuso da spalmare; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
@@ -4536,57 +4615,57 @@ formaggio fuso da spalmare; solo o somma di E 100, 102,
 160d, 160e, 160f e 161b
 
 eccetto formaggio fuso e formaggio fuso da spalmare
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 36
 
@@ -4594,13 +4673,13 @@ Osservazioni
 172
 200
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
 339
 340
@@ -4615,15 +4694,15 @@ Osservazioni
 
 234
 
-”
+''
 
 203
 
-”
+''
 
 202
 
-”
+''
 
 No E
 
@@ -4644,15 +4723,15 @@ Acido ortofosforico
 
 Nisina
 
-”
+''
 
 Sorbato di calcio
 
-”
+''
 
 Sorbato di potassio
 
-”
+''
 
 Biossido di titanio
 Ossidi e idrossidi di ferro
@@ -4660,16 +4739,16 @@ Acido sorbico
 
 Additivo
 
-30 g/kg
-30 g/kg
-30 g/kg
-30 g/kg
-30 g/kg
-30 g/kg
-30 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
 10 g/kg
 
-30 g/kg
+20 g/kg
 
 12.5 mg/kg
 
@@ -4689,33 +4768,38 @@ BPF
 
 Livello massimo
 
-”
-”
+''
+''
 eccetto formaggio fuso e formaggio fuso da spalmare; da
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-unicamente per formaggio fuso e formaggio fuso da spalmare; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
+unicamente per formaggio fuso e formaggio fuso da
+spalmare; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
 eccetto formaggio fuso e formaggio fuso da spalmare; da
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-unicamente per formaggio fuso e formaggio fuso da spalmare; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
+unicamente per formaggio fuso e formaggio fuso da
+spalmare; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
 eccetto formaggio fuso e formaggio fuso da spalmare; da
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-unicamente per formaggio fuso e formaggio fuso da spalmare; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
-unicamente per formaggio fuso e formaggio fuso da spalmare
-unicamente per formaggio fuso e formaggio fuso da spalmare; solo o somma di E 338, 339, 340, 341, 343, 450, 451 e
-452; espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+unicamente per formaggio fuso e formaggio fuso da
+spalmare; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
+unicamente per formaggio fuso e formaggio fuso da
+spalmare
+unicamente per formaggio fuso e formaggio fuso da
+spalmare; solo o somma di E 338, 339, 340, 341, 343, 450,
+451 e 452; espresso come P2O5
+''
+''
+''
+''
+''
+''
+''
 unicamente per il formaggio fuso a fette o grattugiato; solo o
 somma di E 551, 552, 553a, 553b, 554, 555, 556 e 559
 
@@ -4723,53 +4807,53 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
+''
+''
 Panna
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 02.04
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
 37
 
@@ -4783,25 +4867,25 @@ Panna
 –
 –
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 473
 474
@@ -4864,7 +4948,7 @@ Silicato di sodio e alluminio
 Silicato di potassio e alluminio
 Silicato di calcio e alluminio
 Silicato di alluminio
-tutti gli additivi secondo l’allegato 3
+tutti gli additivi secondo l'allegato 3
 Estratti di aromi
 
 Additivo
@@ -4887,30 +4971,30 @@ BPF
 5 g/kg
 
 sterilizzato; solo o somma di E 473 e 474
-”
+''
 eccetto panna intera pastorizzata
 
 eccetto formaggio fuso, formaggio fuso da spalmare e
 miscele pronte per fondue
-”
-”
-”
-”
+''
+''
+''
+''
 past, UHT o sterile; solo o somma di E 338, 339, 340, 341,
 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 past, UHT o sterile
-”
-”
+''
+''
 past, UHT o sterile; solo o somma di E 338, 339, 340, 341,
 343, 450, 451 e 452; espresso come P2O5
-”
-”
+''
+''
 past, UHT o sterile
-”
+''
 
 BPF
 BPF
@@ -4919,13 +5003,13 @@ BPF
 BPF
 5 g/kg
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
@@ -4941,21 +5025,21 @@ Livello massimo
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 38
 
@@ -4984,45 +5068,45 @@ Livello massimo
 160b
 270
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Burro disidratato
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02.06
-”
-”
-”
+''
+''
+''
 
-”
+''
 
 Burro, preparati di burro, 160a
 frazioni di burro
-”
+''
 338
 
 No E
@@ -5058,7 +5142,7 @@ Livello massimo
 
 Acido ascorbico
 BPF
-Esteri dell’acido ascorbico con acidi grassi BPF
+Esteri dell'acido ascorbico con acidi grassi BPF
 Estratti ricchi in tocoferoli
 BPF
 alfa-Tocoferolo
@@ -5094,13 +5178,13 @@ Caroteni
 Additivo
 
 unicamente per prodotti previsti specialmente per cuocere o
-per arrostire o per la preparazione di salse d’arrosto
-”
-”
-”
-”
-”
-”
+per arrostire o per la preparazione di salse d'arrosto
+''
+''
+''
+''
+''
+''
 unicamente per prodotti per la preparazione professionale di
 derrate alimentari trattate termicamente e per prodotti
 previsti specialmente per cuocere o per arrostire o per la
@@ -5108,72 +5192,73 @@ preparazione di salse d’arrosto; solo o somma di E 310, 311,
 312, 319 e 320, incombinazione con E 321 applicabile solo
 proporzionalmente
 
-unicamente per burro acidulato o burro di panna acidula;
+unicamente per burro acidulato e burro di panna acidula;
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
-unicamente per burro acidulato o burro di panna acidula
+''
+''
+''
+''
+''
+''
+''
+unicamente per burro acidulato e burro di panna acidula
 unicamente per preparati di burro
-”
-”
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-Grasso lattiero da spalmare, burro mezzo grasso e
-tre quarti grasso
+Grasso lattiero da
+spalmare, burro mezzo
+grasso e tre quarti grasso
 Latte acidulato
 338
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
 02.07
 
 02.08
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 39
 
@@ -5183,17 +5268,17 @@ Latte acidulato
 320
 321
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 339
 340
@@ -5280,12 +5365,12 @@ Livello massimo
 
 unicamente se ricotto; solo o somma di E 338, 339, 340,
 341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 unicamente per prodotti per la preparazione professionale di
 derrate alimentari trattate termicamente e per prodotti
@@ -5294,32 +5379,32 @@ preparazione di salse d’arrosto
 sono ammessi gli stessi additivi come per i grassi da
 spalmare
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti per la preparazione professionale di
 derrate alimentari trattate termicamente e per prodotti
 previsti specialmente per cuocere o per arrostire o per la
 preparazione di salse d’arrosto; in combinazione con E 310,
 311, 312, 319 e 320applicabile solo proporzionalmente
 unicamente per prodotti previsti specialmente per cuocere o
-per arrostire o per la preparazione di salse d’arrosto
-”
-”
-”
-”
-”
+per arrostire o per la preparazione di salse d'arrosto
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 Latticello
 
 Latte acidulato, latte
@@ -5329,57 +5414,57 @@ latticello, ognuno con
 ingredienti aromatizzanti,
 bevande a base di latte o
 di prodotti lattieri
-”
+''
 101
-”
+''
 102
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 02.10
 
 02.11
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
 40
 
-”
-”
+''
+''
 
 452
 –
 200
 
-”
-”
+''
+''
 Latte acidificato
 
-”
-”
+''
+''
 02.09
 
 131
@@ -5463,7 +5548,7 @@ eccetto bevande con cioccolato
 eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
-”
+''
 eccetto bevande con cioccolato; somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b al massimo 150 mg/kg
@@ -5473,11 +5558,11 @@ eccetto bevande con cioccolato; solo o somma di E 100,
 eccetto bevande con cioccolato; somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b al massimo 150 mg/kg
-”
+''
 eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
-”
+''
 
 unicamente se fabbricato con panna pastorizzata acidificata
 mediante un processo di burrificazione
@@ -5485,68 +5570,66 @@ eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
 
-”
+''
 unicamente se ricotto
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 41
 
@@ -5555,15 +5638,15 @@ Osservazioni
 140
 141
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
 160e
 160f
@@ -5574,11 +5657,10 @@ Osservazioni
 171
 172
 
-160d
-
 160a
 160b
 160c
+160d
 
 153
 155
@@ -5596,54 +5678,6 @@ No E
 Posizione Derrata alimentare
 
 Additivi
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-
-Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Carbone vegetale
-Bruno HT
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
-
-Additivo
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-
-150 mg/kg
-
-BPF
-10 mg/kg
-BPF
 
 BPF
 50 mg/kg
@@ -5663,27 +5697,70 @@ BPF
 
 Livello massimo
 
+Apocarotenale
+Estere dell'acido apocarotenoico
+Luteina
+Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Caroteni
+BPF
+Annatto, bissina, norbissina
+10 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+150 mg/kg
+
+Carbone vegetale
+Bruno HT
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Additivo
+
+eccetto bevande con cioccolato
 eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 eccetto bevande con cioccolato
-”
-”
-”
-”
-
-eccetto bevande con cioccolato
+''
+''
+''
+''
 
 eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
 eccetto bevande con cioccolato
-”
-”
-”
+''
+''
+''
 eccetto bevande con cioccolato; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
@@ -5693,88 +5770,88 @@ eccetto bevande con cioccolato; somma di E 100, 102, 104,
 160e, 160f e 161b al massimo 150 mg/kg
 eccetto bevande con cioccolato
 
-”
-”
+''
+''
 eccetto bevande con cioccolato
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 42
 
 200
 
-”
+''
 
-”
+''
 
 343
 
-”
+''
 
 341
 
-”
+''
 
 340
 
-”
+''
 
 339
 
-”
+''
 
 202
 203
@@ -5793,19 +5870,19 @@ Derrate alimentari e oggetti d'uso
 
 Fosfati di magnesio
 
-”
+''
 
 Fosfati di calcio
 
-”
+''
 
 Fosfati di potassio
 
-”
+''
 
 Fosfati di sodio
 
-”
+''
 
 Sorbato di potassio
 Sorbato di calcio
@@ -5852,119 +5929,119 @@ Livello massimo
 unicamente per prodotti non trattati termicamente; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 unicamente per prodotti con frutta o aroma di frutta
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
 43
 
-”
+''
 
-”
+''
 
-”
+''
 
 473
 474
 475
 
-”
+''
 
 452
 
-”
+''
 
 451
 
-”
+''
 
 432
 433
@@ -5987,60 +6064,6 @@ Posizione Derrata alimentare
 
 Additivi
 
-Esteri di saccarosio con gli acidi grassi
-Sucrogliceridi
-Esteri poliglicerici degli acidi grassi
-
-”
-
-Polifosfati
-
-”
-
-Trifosfati
-
-”
-
-Monolaurato di poliossietilensorbitano
-Monooleato di poliossietilene sorbitano
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
-Tristearato di poliossietilene sorbitano
-Difosfati
-
-Adipato di sodio
-Adipato di potassio
-Acido succinico
-Gomma karaya
-Emicellulosa di soia
-
-Acido adipico
-
-”
-
-Additivo
-
-5 g/kg
-5 g/kg
-2 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
-
-3 g/kg
-
-2 g/kg
-
-3 g/kg
-3 g/kg
-3 g/kg
-3 g/kg
-3 g/kg
-3 g/kg
-
 1 g/kg
 1 g/kg
 6 g/kg
@@ -6053,52 +6076,103 @@ Additivo
 
 Livello massimo
 
+Esteri di saccarosio con gli acidi grassi
+Sucrogliceridi
+Esteri poliglicerici degli acidi grassi
+
+''
+
+Polifosfati
+
+''
+
+Trifosfati
+
+''
+
+5 g/kg
+5 g/kg
+2 g/kg
+
+2 g/kg
+
+3 g/kg
+
+2 g/kg
+
+3 g/kg
+
+2 g/kg
+
+Monolaurato di poliossietilensorbitano
+3 g/kg
+Monooleato di poliossietilene sorbitano
+3 g/kg
+Monopalmitato di poliossietilene sorbitano 3 g/kg
+Monostearato di poliossietilene sorbitano 3 g/kg
+Tristearato di poliossietilene sorbitano
+3 g/kg
+Difosfati
+3 g/kg
+
+Adipato di sodio
+Adipato di potassio
+Acido succinico
+Gomma karaya
+Emicellulosa di soia
+
+Acido adipico
+
+''
+
+Additivo
+
 unicamente per bevande a base di latte o di prodotti lattieri
 destinate alla vendita al dettaglio
 solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+''
+''
+''
+''
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-eccetto bevande; solo o somma di E 338, 339, 340, 341, 343,
-450, 451 e 452; espresso come P2O5
+eccetto bevande; solo o somma di E 338, 339, 340, 341,
+343, 450, 451 e 452; espresso come P2O5
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
 solo o somma di E 473 e 474
-”
+''
 
 unicamente per bevande con cioccolato o malto; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
 unicamente per prodotti con frutta o aroma di frutta; solo o
 somma di E 355, 356 e 357; espresso come acido libero
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
 44
 
@@ -6137,71 +6211,73 @@ Osservazioni
 –
 100
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Siero di latte, scotta
 Formaggio di siero di
 latte
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 02.12
 02.13
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+Livello massimo
 
 Riboflavine
 Giallo chinolina
@@ -6216,131 +6292,124 @@ Verde S
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
+BPF
+BPF
+BPF
+BPF
 
-Esteri del propilenglicole degli acidi grassi
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Esteri del propilenglicole degli acidi grassi 5 g/kg
 Stearoil-2-lattilato di sodio
+5 g/kg
 Stearoil-2-lattilato di calcio
+5 g/kg
 Tartrato di stearile
+5 g/kg
 Monostearato di sorbitano
+5 g/kg
 Tristearato di sorbitano
+5 g/kg
 Monolaurato di sorbitano
+5 g/kg
 Monooleato di sorbitano
+5 g/kg
 Monopalmitato di sorbitano
+5 g/kg
 Acesulfame K
+5 mg/kg
 Aspartame
+5 mg/kg
 Taumatina
+5 mg/kg
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
+BPF
 Aromatizzanti naturali
+BPF
 Aromatizzanti identici a quelli naturali
+BPF
 Etilvanillina
+100 mg/l
 Etilmaltolo
+50 mg/l
 tutti gli additivi secondo l’allegato 3
 Curcumina
+BPF
 
 Additivo
 
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
 unicamente per crosta di formaggio commestibile
 
-BPF
-
-BPF
-BPF
-BPF
-BPF
-
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
 unicamente per bevande
-”
-
-BPF
-BPF
-BPF
-100 mg/l
-50 mg/l
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+''
 
 solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente come esaltatore di sapidità
-”
-”
+''
+''
 
 solo o somma di E 481 e 482
-”
+''
 
 Osservazioni
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 mg/kg
-5 mg/kg
-5 mg/kg
-
-Livello massimo
-
 817.022.31
 
-”
+''
 Latte concentrato, tutti i
 tenori di materia grassa
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 02.14
 
-”
+''
 
-”
+''
 
 45
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 150d
 153
@@ -6361,47 +6430,47 @@ tenori di materia grassa
 330
 460
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 339
 
-”
+''
 
 301
 304
@@ -6421,33 +6490,31 @@ Additivi
 
 Livello massimo
 
+BPF
+BPF
+
 Fosfati di sodio
 
-”
-
-Ascorbato di sodio
-Esteri dell’acido ascorbico con acidi grassi
-Lecitine
-Citrati di sodio
-Citrati di potassio
-Acido ortofosforico
-
-Glucono-delta-lattone
-Acido ascorbico
+''
 
 1.5 g/kg
 
 1 g/kg
 
+Ascorbato di sodio
 BPF
+Esteri dell’acido ascorbico con acidi grassi BPF
+Lecitine
 BPF
+Citrati di sodio
 BPF
+Citrati di potassio
 BPF
-BPF
+Acido ortofosforico
 1.5 g/kg
 
-BPF
-BPF
+Glucono-delta-lattone
+Acido ascorbico
 
 Caramello solfito-ammoniacale
 BPF
@@ -6457,12 +6524,12 @@ Caroteni
 BPF
 Annatto, bissina, norbissina
 20 mg/kg
-Estratto di paprica, capsantina, capsorubina BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
 BPF
 Apocarotenale
 BPF
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 BPF
 Luteina
 BPF
@@ -6497,98 +6564,98 @@ sostanza secca superiore al 28 %; solo o somma di E 338,
 unicamente per il formaggio a fette; unicamente solo
 cellulosa in polvere (E 460 ii)
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 Latte in polvere, tutti i
 tenori di materia grassa
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 02.15
 
 46
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 301
 304
@@ -6598,28 +6665,28 @@ tenori di materia grassa
 509
 300
 
-”
+''
 
 452
 
-”
+''
 
 451
 
-”
+''
 
 407
 450
 
-”
+''
 
 343
 
-”
+''
 
 341
 
-”
+''
 
 340
 
@@ -6665,39 +6732,39 @@ Livello massimo
 
 Ascorbato di sodio
 BPF
-Esteri dell’acido ascorbico con acidi grassi BPF
+Esteri dell'acido ascorbico con acidi grassi BPF
 
 Carbonati di sodio
 Carbonati di potassio
 Cloruro di calcio
 Acido ascorbico
 
-”
+''
 
 Polifosfati
 
-”
+''
 
 Trifosfati
 
-”
+''
 
 Carragenina
 Difosfati
 
-”
+''
 
 Fosfati di magnesio
 
-”
+''
 
 Fosfati di calcio
 
-”
+''
 
 Fosfati di potassio
 
-”
+''
 
 Additivo
 
@@ -6713,8 +6780,8 @@ sostanza secca superiore al 28 %; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
 sostanza secca inferiore al 28 %; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-idrogencarbonato di sodio (ii)
-idrogencarbonato di potassio (ii)
+carbonato acido di sodio (ii)
+carbonato acido di potassio (ii)
 
 sostanza secca inferiore al 28 %; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
@@ -6735,60 +6802,61 @@ Osservazioni
 
 817.022.31
 
-”
+''
 451
 Trifosfati
-”
+''
 452
 Polifosfati
-”
+''
 500
 Carbonati di sodio
-”
+''
 501
 Carbonati di potassio
-”
+''
 509
 Cloruro di calcio
 Latte e prodotti di latte di altre specie di mammiferi
-”
+Latte e prodotti di latte di
+altre specie di mammiferi
 
 Carne e prodotti di carne
 Carne
 129
-”
+''
 133
-”
+''
 155
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 03
 03.01
 
 04
 04.01
-”
-”
+''
+''
 
 47
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 339
 340
@@ -6806,23 +6874,23 @@ Carne
 332
 338
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 Rosso allura AC
 Blu brillante FCF
@@ -6848,9 +6916,9 @@ Gallato di propile
 
 310
 
-”
+''
 
-”
+''
 
 Additivo
 
@@ -6891,8 +6959,8 @@ BPF
 Livello massimo
 
 unicamente per contrassegnare e stampigliare
-”
-”
+''
+''
 
 sono ammessi gli stessi additivi come per il latte vaccino e i
 prodotti di latte vaccino; eccezioni: nel burro fabbricato a
@@ -6902,91 +6970,91 @@ citrati di sodio (E 431) fino a 4 g/l
 
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-idrogencarbonato di sodio (ii)
-idrogencarbonato di potassio (ii)
+''
+''
+carbonato acido di sodio (ii)
+carbonato acido di potassio (ii)
 
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 
 unicamente per prodotti per distributori automatici; solo o
 somma di E 310, 311, 312, 319 e 320; riferito al tenore di
 materia grassa
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 48
 
@@ -6996,30 +7064,30 @@ Osservazioni
 213
 214
 215
+218
+219
 
-”
+''
 
 203
 
-”
+''
 
 202
 
-”
-
-162
-200
+''
 
 150b
 150c
 150d
 160a
 160c
+162
+200
 
-129
 150a
 
-128
+129
 
 120
 
@@ -7027,11 +7095,11 @@ Osservazioni
 
 Preparati di carne e
 prodotti a base di carne
-”
+''
 
 04.02
 
-”
+''
 
 No E
 
@@ -7039,73 +7107,9 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-p-Idrossibenzoato d’etile
-Etil-p-idrossibenzoato di sodio
-
-”
-
-Sorbato di calcio
-
-”
-
-Sorbato di potassio
-
-”
-
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Rosso di barbabietola
-Acido sorbico
-
-Rosso allura AC
-Caramello semplice
-
-Rosso 2G
-
-Cocciniglia
-
-Curcumina
-
-Additivo
-
 BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-
-1 g/kg
-
-BPF
-
-1 g/kg
-
-BPF
-
-BPF
-1 g/kg
-
-BPF
-BPF
-BPF
-20 mg/kg
-10 mg/kg
 
 25 mg/kg
-BPF
-
-20 mg/kg
 
 100 mg/kg
 
@@ -7113,38 +7117,100 @@ BPF
 
 Livello massimo
 
-”
-unicamente per farcitura di ravioli e prodotti affini; da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-unicamente per il trattamento di superficie di prodotti
-essiccati
-unicamente per farcitura di ravioli e prodotti affini; da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-unicamente per il trattamento di superficie di prodotti
-essiccati
-unicamente per farcitura di ravioli e prodotti affini; da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-unicamente per il trattamento di superficie di prodotti
-essiccati
-”
-”
-”
-”
-”
-”
+Acido benzoico
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+p-Idrossibenzoato d’etile
+Etil-p-idrossibenzoato di sodio
+p-Idrossibenzoato di metile
+Metil-p-Idrossibenzoato di sodio
+
+''
+
+Sorbato di calcio
+
+''
+
+Sorbato di potassio
+
+''
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+
+1 g/kg
+
+BPF
+
+1 g/kg
+
+BPF
+
+Caramello solfito-caustico
+BPF
+Caramello ammoniacale
+BPF
+Caramello solfito-ammoniacale
+BPF
+Caroteni
+20 mg/kg
+Estratto di paprica, capsantina, capsorubina10 mg/kg
+Rosso di barbabietola
+BPF
+Acido sorbico
+1 g/kg
+
+Caramello semplice
+
+Rosso allura AC
+
+Cocciniglia
+
+Curcumina
+
+Additivo
 
 unicamente per insaccati e carne macinata con una parte di
 materia vegetale o di cereali di almeno il 4 %
 unicamente per carne macinata con una parte di materia
 vegetale o di cereali di almeno il 4 %
-”
 unicamente per insaccati e carne macinata con una parte di
 materia vegetale o di cereali di almeno il 4 %
-”
-”
-”
+''
+''
+''
 unicamente per insaccati
-”
+''
+''
+unicamente per farcitura di ravioli e prodotti affini; da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per il trattamento di superficie di prodotti
+essiccati
+unicamente per farcitura di ravioli e prodotti affini; da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per il trattamento di superficie di prodotti
+essiccati
+unicamente per farcitura di ravioli e prodotti affini; da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per il trattamento di superficie di prodotti
+essiccati
+''
+''
+''
+''
+''
+''
+''
+''
 
 unicamente per insaccati
 
@@ -7152,59 +7218,53 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 49
 
-218
-219
 235
 
-”
-”
-”
+''
 
-”
-”
-”
+''
 
 251
 
-”
+''
 
-”
+''
 
 250
 
-”
+''
 
-”
+''
 
 249
 
@@ -7216,20 +7276,18 @@ Additivi
 
 Nitrato di sodio
 
-”
+''
 
-”
+''
 
 Nitrito di sodio
 
-”
+''
 
-”
+''
 
 Nitrito di potassio
 
-p-Idrossibenzoato di metile
-Metil-p-Idrossibenzoato di sodio
 Natamicina
 
 Additivo
@@ -7248,31 +7306,30 @@ Additivo
 
 150 mg/kg
 
-BPF
-BPF
 1 mg/dm2
 
 Livello massimo
 
-”
-”
 unicamente per il trattamento di superficie di insaccati
-salmistrati ed essiccati; non reperibile 5 mm sotto la superficie
+salmistrati ed essiccati; non reperibile 5 mm sotto la
+superficie
 unicamente per prodotti a base di carne, eccetto prosciutto
 crudo e prodotti affini; dose massima che può essere
 aggiunta durante la fabbricazione; solo o somma di E 249 e
 250; espressa come NaNO2
-unicamente per prodotti a base di carne sterilizzati
-(Fo > 3,00; il valore Fo 3 è equivalente a 3 minuti di trattamento termico a 121 gradi Celsius; dose massima che può
-essere aggiunta durante la fabbricazione; solo o somma di E
-249 e 250; espressa come NaNO2
+unicamente per prodotti a base di carne sterilizzati (Fo >
+3,00; il valore Fo 3 è equivalente a 3 minuti di trattamento
+termico a 121 gradi Celsius; dose massima che può essere
+aggiunta durante la fabbricazione; solo o somma di E 249 e
+250; espressa comeNaNO2
 unicamente per prosciutto crudo e prodotti affini; dose
 massima residua; solo o somma di E 249 e 250; espressa
 come NaNO2
-unicamente per prodotti a base di carne sterilizzati
-(Fo > 3,00; il valore Fo 3 è equivalente a 3 minuti di trattamento termico a 121 gradi Celsius; dose massima che può
-essere aggiunta durante la fabbricazione; solo o somma di E
-249 e 250; espressa comeNaNO2
+unicamente per prodotti a base di carne sterilizzati (Fo >
+3,00; il valore Fo 3 è equivalente a 3 minuti di trattamento
+termico a 121 gradi Celsius; dose massima che può essere
+aggiunta durante la fabbricazione; solo o somma di E 249 e
+250; espressa comeNaNO2
 unicamente per prodotti a base di carne, eccetto prosciutto
 crudo e prodotti affini; dose massima che può essere
 aggiunta durante la fabbricazione; solo o somma di E 249 e
@@ -7280,65 +7337,65 @@ aggiunta durante la fabbricazione; solo o somma di E 249 e
 unicamente per prosciutto crudo e prodotti affini; dose
 massima residua; solo o somma di E 249 e 250; espressa
 come NaNO2
-unicamente per prodotti a base di carne non trattati termicamente, eccetto prosciutto crudo, salame e prodotti affini;
-dose massima che può essere aggiunta durante la fabbricazione; solo o somma di E 251 e 252; espressa come NaNO3
+unicamente per prodotti a base di carne non trattati
+termicamente, eccetto prosciutto crudo, salame e prodotti
+affini; dose massima che può essere aggiunta durante la
+fabbricazione; solo o somma di E 251 e 252; espressa come
+NaNO3
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
 
 50
 
-”
+''
 
-”
+''
 
-”
+''
 
 316
-319
 
 311
 312
@@ -7350,13 +7407,13 @@ Osservazioni
 
 300
 
-”
+''
 
-”
+''
 
 252
 
-”
+''
 
 No E
 
@@ -7365,7 +7422,6 @@ Posizione Derrata alimentare
 Derrate alimentari e oggetti d'uso
 
 Eritorbato di sodio
-butilidrochinone terziario
 
 Gallato di ottile
 Gallato di dodecile
@@ -7377,20 +7433,19 @@ Gallato di propile
 
 Acido ascorbico
 
-”
+''
 
-”
+''
 
 Nitrato di potassio
 
-”
+''
 
-”
+''
 
 Additivo
 
 500 mg/kg
-200 mg/kg
 
 200 mg/kg
 200 mg/kg
@@ -7422,8 +7477,11 @@ unicamente per salame e prodotti affini; dose massima che
 può essere aggiunta durante la fabbricazione (senza aggiunta
 di E 249 o 250); solo o somma di E 251 e 252; espressa
 come NaNO3
-unicamente per prodotti a base di carne non trattati termicamente, eccetto prosciutto crudo, salame e prodotti affini;
-dose massima che può essere aggiunta durante la fabbricazione; solo o somma di E 251 e 252; espressa come NaNO3
+unicamente per prodotti a base di carne non trattati
+termicamente, eccetto prosciutto crudo, salame e prodotti
+affini; dose massima che può essere aggiunta durante la
+fabbricazione; solo o somma di E 251 e 252; espressa come
+NaNO3
 unicamente per prosciutto crudo (ottenuto mediante salatura
 per immersione o a secco) e prodotti affini; dose massima
 residua; solo o somma di E 251 e 252; espressa come
@@ -7434,103 +7492,96 @@ di E 249 o 250); solo o somma di E 251 e 252; espressa
 come NaNO3
 unicamente per preparazioni di carne macinata fresca,
 preconfezionate
-”
-”
+''
+''
 unicamente per carne secca; solo o somma di E 310, 311,
 312, 319 e 320; riferito al tenore di materia grassa
-”
-”
-unicamente per prodotti salmistrati e prodotti resi conservabili; solo o somma di E 315 e 316; espresso come acido
-libero
-”
-unicamente per carne secca; solo o somma di E 310, 311,
-312, 319 e 320; riferito al tenore di materia grassa
+''
+''
+unicamente per prodotti salmistrati e prodotti resi
+conservabili; solo o somma di E 315 e 316; espresso come
+acido libero
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-Gelatina
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-04.03
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
 51
 
-320
-330
+319
 
-”
-”
+''
 
-”
-”
-
-221
+''
 
 –
 –
 –
 –
 –
-220
 
 482
 553b
@@ -7554,20 +7605,20 @@ Gelatina
 333
 338
 
+320
+330
+
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
-Solfito di sodio
-
 Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti di trasformazione
 Aromatizzanti di affumicatura
-Biossido di zolfo
 
 Stearoil-2-lattilato di calcio
 Talco
@@ -7594,16 +7645,15 @@ Acido ortofosforico
 Butilidrossianisolo
 Acido citrico
 
+butilidrochinone terziario
+
 Additivo
 
-50 mg/kg
-
 BPF
 BPF
 BPF
 BPF
 BPF
-50 mg/kg
 
 4 g/kg
 BPF
@@ -7629,65 +7679,87 @@ BPF
 200 mg/kg
 BPF
 
+200 mg/kg
+
 Livello massimo
 
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-
-”
+unicamente per carne secca; solo o somma di E 310, 311,
+312, 319 e 320; riferito al tenore di materia grassa
+''
 unicamente per preparazioni di carne macinata fresca,
 preconfezionate
-”
-”
-”
-unicamente per prodotti a base di carne; solo o somma di
-E 338, 339, 340, 341, 343, 450, 451 e 452; espresso come
+''
+''
+''
+unicamente per prodotti a base di carne; solo o somma di E
+338, 339, 340, 341, 343, 450, 451 e 452; espresso come
 P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente per prodotti trattati termicamente; solo o somma
 di E 473 e 474; riferito al tenore di materia grassa
-”
+''
 unicamente per conserve a base di carne macinata o in
 cubetti; solo o somma di E 481 e 482
-”
+''
 unicamente per il trattamento di superficie di insaccati
 unicamente come esaltatore di sapidità
-eccetto preparazioni di carne macinata fresca preconfezionate
+eccetto preparazioni di carne macinata fresca
+preconfezionate
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
 
 52
+
+''
+''
 
 150a
 150b
 150c
-150d
-151
 
 142
 
@@ -7703,77 +7775,12 @@ Osservazioni
 140
 141
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-222
-”
-223
-”
-224
-”
-226
-”
-227
-”
-228
-”
-–
-Collagene
-Rivestimenti per prepara- 100
-zioni di carne e prodotti a
-base di carne
-”
 101
-”
 102
-
-No E
-
-”
-”
-”
-”
-”
-”
-”
-04.04
-04.05
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
 
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
 
 Giallo chinolina
 Giallo arancio S
@@ -7788,45 +7795,43 @@ Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
 Verde S
-BPF
-BPF
-BPF
-BPF
-500 mg/kg
-
-500 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-
-BPF
-500 mg/kg
-
-500 mg/kg
-
-Curcumina
 
 Riboflavine
 Tartrazina
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
+Curcumina
 
-Livello massimo
+100
 
+''
+''
+''
+''
+''
+''
+''
+''
+Collagene
+Rivestimenti per
+preparazioni di carne e
+prodotti a base di carne
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+04.04
+04.05
+
+Biossido di zolfo
+
+Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
@@ -7835,121 +7840,175 @@ Bisolfito di calcio
 Bisolfito di potassio
 tutti gli additivi secondo l’allegato 3
 
+220
+
+Gelatina
+
+04.03
+
 Additivo
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+221
+222
+223
+224
+226
+227
+228
+–
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+BPF
+BPF
+
+500 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+
+BPF
+500 mg/kg
+
+500 mg/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+
+50 mg/kg
+
+Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 sono ammessi gli stessi additivi come per la gelatina
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-”
-”
-”
-”
-”
-”
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 53
 
-153
-155
+150d
+151
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
 339
 340
 341
 343
 450
-451
-452
 
 202
 203
@@ -7969,10 +8028,12 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
+160d
+
+153
+155
 
 No E
 
@@ -7980,13 +8041,19 @@ Posizione Derrata alimentare
 
 Additivi
 
+BPF
+500 mg/kg
+
+BPF
+500 mg/kg
+
+Livello massimo
+
 Fosfati di sodio
 Fosfati di potassio
 Fosfati di calcio
 Fosfati di magnesio
 Difosfati
-Trifosfati
-Polifosfati
 
 Sorbato di potassio
 Sorbato di calcio
@@ -7997,7 +8064,7 @@ Metil-p-Idrossibenzoato di sodio
 Acido ortofosforico
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell'acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -8006,76 +8073,69 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+4 g/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+4 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+500 mg/kg
 
 Carbone vegetale
 Bruno HT
 
+Caramello solfito-ammoniacale
+Nero brillante BN
+
 Additivo
-
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-4 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-4 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-500 mg/kg
-
-BPF
-BPF
-
-BPF
-500 mg/kg
-
-Livello massimo
 
 unicamente per rivestimenti di gelatina di prodotti cotti,
 salmistrati o disseccati e Patè; solo o somma di E 200, 202,
 203, 214, 215, 218, 219; espresso come acido libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -8084,46 +8144,44 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 54
 
+451
+452
 –
 100
 101
@@ -8140,44 +8198,41 @@ Osservazioni
 140
 141
 
-”
+''
+''
+''
 Budelli commestibili
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
 04.06
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-160d
-160e
-160f
-161b
-162
-163
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 142
 150a
@@ -8190,6 +8245,11 @@ Budelli commestibili
 160a
 160b
 160c
+160d
+160e
+160f
+161b
+162
 
 No E
 
@@ -8197,118 +8257,104 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Livello massimo
+
+Trifosfati
+4 g/kg
+Polifosfati
+4 g/kg
 tutti gli additivi secondo l’allegato 3
 Curcumina
+BPF
 Riboflavine
+BPF
 Tartrazina
+BPF
 Giallo chinolina
+BPF
 Giallo arancio S
+BPF
 Cocciniglia
+BPF
 Azorubina
+BPF
 Ponceau 4R
+BPF
 Rosso allura AC
+BPF
 Blu patentato V
+BPF
 Indigotina
+BPF
 Blu brillante FCF
+BPF
 Clorofille, clorofilline
+BPF
 Complessi delle clorofille e clorofilline
+BPF
 con rame
 Verde S
+BPF
 Caramello semplice
+BPF
 Caramello solfito-caustico
+BPF
 Caramello ammoniacale
+BPF
 Caramello solfito-ammoniacale
+BPF
 Nero brillante BN
+BPF
 Carbone vegetale
+BPF
 Bruno HT
+BPF
 Caroteni
+BPF
 Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
+20 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+BPF
 Apocarotenale
-Estere dell’acido apocarotenoico
+BPF
+Estere dell'acido apocarotenoico
+BPF
 Luteina
+BPF
 Rosso di barbabietola
-Antociani
+BPF
 
 Additivo
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-20 mg/kg
-BPF
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-Livello massimo
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 55
 
@@ -8323,13 +8369,6 @@ Osservazioni
 203
 338
 
-162
-163
-170
-171
-172
-200
-
 150a
 150b
 150c
@@ -8337,52 +8376,82 @@ Osservazioni
 153
 160a
 160c
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-
-”
+162
+163
 170
-”
 171
-”
 172
-”
+200
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+163
+''
+170
+''
+171
+''
+172
+''
 –
-Preparazioni per impana- 101
-re derrate alimentari
-”
+Preparazioni per impanare101
+derrate alimentari
+''
 140
-”
+''
 141
 
 No E
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 04.07
 
 Posizione Derrata alimentare
 
 Additivi
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+
+Livello massimo
 
 Fosfati di sodio
 Fosfati di potassio
@@ -8395,24 +8464,49 @@ Sorbato di potassio
 Sorbato di calcio
 Acido ortofosforico
 
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+12 g/kg
+
+2 g/kg
+2 g/kg
+12 g/kg
+
 Clorofille, clorofilline
+BPF
 Complessi delle clorofille e clorofilline
+BPF
 con rame
 Caramello semplice
+BPF
 Caramello solfito-caustico
+BPF
 Caramello ammoniacale
+BPF
 Caramello solfito-ammoniacale
+BPF
 Carbone vegetale
+BPF
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
+BPF
 Antociani
+BPF
 Carbonato di calcio
+BPF
 Biossido di titanio
+BPF
 Ossidi e idrossidi di ferro
+BPF
 Acido sorbico
+2 g/kg
 
+Antociani
 Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
@@ -8421,91 +8515,54 @@ Riboflavine
 
 Additivo
 
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-12 g/kg
-
-2 g/kg
-2 g/kg
-12 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-
-BPF
-
-BPF
-BPF
-BPF
-
-Livello massimo
-
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
 
 56
 
@@ -8532,45 +8589,45 @@ Osservazioni
 333
 338
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 452
-”
+''
 900
-”
+''
 –
 Prodotti della pesca
 Pesci non lavorati (anche 300
 congelati o surgelati)
-”
+''
 301
-”
+''
 302
-”
+''
 315
 
 No E
 
-”
-”
-”
+''
+''
+''
 05
 05.01
 
@@ -8650,70 +8707,70 @@ Additivo
 unicamente per filetti di pesce congelati o surgelati; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per pesci congelati e surgelati e per scopi diversi
 dalla edulcorazione
-”
+''
 unicamente per filetti di pesce congelati o surgelati; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 unicamente per pesci congelati e surgelati e per scopi diversi
 dalla edulcorazione
-”
-”
+''
+''
 
 unicamente per pesci con pelle rossa, congelati e surgelati;
 solo o somma di E 315 e 316; espresso come acido libero
-”
+''
 
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 57
 
@@ -8721,32 +8778,32 @@ Osservazioni
 968
 100
 
-”
-”
+''
+''
 Pesci lavorati
 
-”
-”
+''
+''
 05.02
 
-”
+''
 
 120
 
-”
+''
 
 110
 
-”
+''
 
 104
 
-”
+''
 
 101
 102
 
-”
+''
 
 No E
 
@@ -8754,24 +8811,24 @@ Posizione Derrata alimentare
 
 Additivi
 
-”
+''
 
 Cocciniglia
 
-”
+''
 
 Giallo arancio S
 
-”
+''
 
 Giallo chinolina
 
-”
+''
 
 Riboflavine
 Tartrazina
 
-”
+''
 
 Xilitolo
 Eritritolo
@@ -8804,8 +8861,8 @@ BPF
 
 Livello massimo
 
-”
-”
+''
+''
 unicamente per paste di pesce e pesci affumicati; solo o
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -8842,79 +8899,79 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 58
 
 122
 
-”
+''
 
-”
+''
 
 140
 
-”
+''
 
 133
 
-”
+''
 
 132
 
 131
-”
+''
 
 129
-”
+''
 
-”
+''
 
 124
 
-”
+''
 
 No E
 
@@ -8924,25 +8981,25 @@ Derrate alimentari e oggetti d'uso
 
 Clorofille, clorofilline
 
-”
+''
 
 Blu brillante FCF
 
-”
+''
 
 Indigotina
 
 Blu patentato V
-”
+''
 
 Rosso allura AC
-”
+''
 
-”
+''
 
 Ponceau 4R
 
-”
+''
 
 Azorubina
 
@@ -8986,11 +9043,11 @@ somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 unicamente per Surimi; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
-”
+''
 unicamente per paste di pesce e pesci affumicati; solo o
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
+''
 unicamente per Surimi; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
@@ -9012,72 +9069,75 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
 
 59
 
 141
 
-”
+''
 
-”
+''
 
-160d
+''
 
 160a
 160b
 160c
+160d
 
-”
+''
 
 153
 155
 
-”
+''
 
 150a
 150b
@@ -9085,7 +9145,7 @@ Osservazioni
 150d
 151
 
-”
+''
 
 142
 
@@ -9094,39 +9154,6 @@ No E
 Posizione Derrata alimentare
 
 Additivi
-
-Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-”
-
-Carbone vegetale
-Bruno HT
-
-”
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-”
-
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
-
-Additivo
-
-100 mg/kg
-
-BPF
-10 mg/kg
-BPF
 
 500 mg/kg
 
@@ -9149,9 +9176,38 @@ BPF
 
 Livello massimo
 
-unicamente per paste di pesce e pesci affumicati; solo o
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+
+500 mg/kg
+
+Caroteni
+BPF
+Annatto, bissina, norbissina
+10 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/kg
+
+''
+
+Carbone vegetale
+Bruno HT
+
+''
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+''
+
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Additivo
 
 unicamente per Surimi; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
@@ -9160,9 +9216,9 @@ unicamente per paste di pesce e pesci affumicati; solo o
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per pesci affumicati, paste di pesce e Surimi
-”
-”
-”
+''
+''
+''
 unicamente per paste di pesce e pesci affumicati; solo o
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -9179,64 +9235,72 @@ unicamente per Surimi; solo o somma di E 100, 102, 104,
 unicamente per pesci affumicati, paste di pesce e Surimi
 unicamente per pesci affumicati
 unicamente per pesci affumicati, paste di pesce e Surimi
+unicamente per paste di pesce e pesci affumicati; solo o
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per Surimi; solo o somma di E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f e 161b
 
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
 60
 
-”
+160e
 
-”
+''
 
-”
+''
 
-”
+202
+
+''
 
 162
 163
@@ -9245,17 +9309,15 @@ Osservazioni
 172
 200
 
-”
+''
 
 161b
 
-”
+''
 
 160f
 
-”
-
-160e
+''
 
 No E
 
@@ -9263,7 +9325,9 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+Sorbato di potassio
+
+''
 
 Rosso di barbabietola
 Antociani
@@ -9272,21 +9336,21 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
-”
+''
 
 Luteina
 
-”
+''
 
-Estere dell’acido apocarotenoico
+Estere dell'acido apocarotenoico
 
-”
+''
 
 Apocarotenale
 
-”
-
 Additivo
+
+2 g/kg
 
 200 mg/kg
 
@@ -9309,13 +9373,8 @@ BPF
 
 100 mg/kg
 
-500 mg/kg
-
 Livello massimo
 
-unicamente per Surimi; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
 unicamente per paste di pesce e pesci affumicati; solo o
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -9335,14 +9394,17 @@ unicamente per Surimi; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
 unicamente per pesci affumicati, paste di pesce e Surimi
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti semiconservati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
 unicamente per pesci salati ed essiccati; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
+unicamente per prodotti semiconservati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
 
@@ -9350,73 +9412,73 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 61
 
-202
+''
 
-”
+''
 
-”
+''
+
+''
 
 213
 
-”
+''
 
 212
 
-”
+''
 
 211
 
-”
+''
 
 210
 
-”
+''
 
 203
-
-”
 
 No E
 
@@ -9424,32 +9486,30 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
 Benzoato di calcio
 
-”
+''
 
 Benzoato di potassio
 
-”
+''
 
 Benzoato di sodio
 
-”
+''
 
 Acido benzoico
 
-”
+''
 
 Sorbato di calcio
 
-”
-
-Sorbato di potassio
+''
 
 Additivo
 
-2 g/kg
-
 200 mg/kg
 
 2 g/kg
@@ -9469,12 +9529,11 @@ Additivo
 200 mg/kg
 
 2 g/kg
+
+200 mg/kg
 
 Livello massimo
 
-unicamente per prodotti semiconservati; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
 unicamente per pesci salati ed essiccati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
@@ -9503,6 +9562,9 @@ unicamente per pesci salati ed essiccati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
 unicamente per prodotti semiconservati; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
+unicamente per pesci salati ed essiccati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
 
@@ -9510,83 +9572,85 @@ Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 62
 
-”
+220
 
-”
+''
 
-”
+''
+
+''
 
 341
 
-”
+''
 
 340
 
-”
+''
 
 339
 
-”
+''
 
 316
 338
@@ -9603,25 +9667,25 @@ Osservazioni
 228
 251
 
-220
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+''
+
 Fosfati di calcio
 
-”
+''
 
 Fosfati di potassio
 
-”
+''
 
 Fosfati di sodio
 
-”
+''
 
 Eritorbato di sodio
 Acido ortofosforico
@@ -9640,10 +9704,10 @@ Nitrato di sodio
 
 Biossido di zolfo
 
-”
-
 Additivo
 
+1 g/kg
+
 5 g/kg
 
 1 g/kg
@@ -9670,33 +9734,28 @@ Additivo
 200 mg/kg
 200 mg/kg
 500 mg/kg
-
-200 mg/kg
 
 200 mg/kg
 
 Livello massimo
 
-unicamente per pesci salati ed essiccati; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
 unicamente per pesci delle specie gadidi salati ed essiccati;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente per aringhe e spratti marinati; dose massima che
 può essere aggiunta durante la fabbricazione; solo o somma
 di E 251 e 252; espressa come NaNO3
-”
+''
 unicamente per conserve e semiconserve; solo o somma di
 E 315 e 316; espresso come acido libero
-”
+''
 unicamente per paste di pesce; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per Surimi; solo o somma di E 338, 339, 340,
@@ -9711,108 +9770,110 @@ unicamente per Surimi; solo o somma di E 338, 339, 340,
 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per paste di pesce; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per Surimi; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+951
+''
+954
+''
+955
+''
+959
+''
+962
+''
+–
+''
+–
+''
+–
+''
+–
+''
+–
+''
+–
+Crostacei e molluschi non 220
+lavorati (anche congelati
+o surgelati)
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+05.03
 
 63
 
-”
+343
 
-”
+''
 
-”
+''
 
 950
-951
-954
-955
-959
-962
-–
-–
-–
-–
-–
-–
 
-”
+''
 
 452
 
-”
+''
 
 451
 
-”
+''
 
 385
 450
 
-”
-
-343
+''
 
 No E
 
@@ -9820,7 +9881,6 @@ Posizione Derrata alimentare
 
 Additivi
 
-Acesulfame K
 Aspartame
 Saccarina
 Sucralosio
@@ -9832,25 +9892,26 @@ Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti di trasformazione
 Aromatizzanti di affumicatura
+Biossido di zolfo
 
-”
+Acesulfame K
+
+''
 
 Polifosfati
 
-”
+''
 
 Trifosfati
 
-”
+''
 
 Calcio disodico EDTA
 Difosfati
 
-”
+''
 
 Fosfati di magnesio
-
-”
 
 Additivo
 
@@ -9859,12 +9920,14 @@ BPF
 BPF
 BPF
 BPF
+150 mg/kg
 
-200 mg/kg
 300 mg/kg
 160 mg/kg
 120 mg/kg
 30 mg/kg
+200 mg/kg
+
 200 mg/kg
 
 1 g/kg
@@ -9884,12 +9947,13 @@ BPF
 
 5 g/kg
 
-1 g/kg
-
 Livello massimo
 
-unicamente per Surimi; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+
 unicamente per paste di pesce; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per Surimi; solo o somma di E 338, 339, 340,
@@ -9907,68 +9971,67 @@ unicamente per paste di pesce; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per Surimi; solo o somma di E 338, 339, 340,
 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per conserve, semiconserve e marinate agrodolci
-”
-”
-”
-”
-”
+unicamente per conserve, semiconserve e marinate
+agrodolci
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 64
 
-220
+''
 
-Crostacei e molluschi
-non lavorati (anche
-congelati o surgelati)
+''
 
-05.03
+''
 
-”
+''
+
+''
 
 222
 
-”
+''
 
-”
+''
 
 221
 
-”
-
-”
+''
 
 No E
 
@@ -9976,28 +10039,24 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
+
+''
 
 Bisolfito di sodio
 
-”
+''
 
-”
+''
 
 Solfito di sodio
 
-”
+''
 
-”
-
-Biossido di zolfo
+''
 
 Additivo
 
-200 mg/kg
-
-150 mg/kg
-
 300 mg/kg
 
 200 mg/kg
@@ -10009,87 +10068,99 @@ Additivo
 200 mg/kg
 
 150 mg/kg
+
+300 mg/kg
+
+200 mg/kg
 
 Livello massimo
 
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 65
 
-”
+223
 
-”
+''
 
-”
+''
+
+''
 
 226
 
-”
+''
 
-”
+''
 
 224
 
-”
+''
 
-”
-
-223
+''
 
 No E
 
@@ -10097,28 +10168,24 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
 Solfito di calcio
 
-”
+''
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
-”
+''
 
 Metabisolfito di sodio
 
-”
-
 Additivo
 
-150 mg/kg
-
-300 mg/kg
-
 200 mg/kg
 
 150 mg/kg
@@ -10130,96 +10197,114 @@ Additivo
 150 mg/kg
 
 300 mg/kg
+
+200 mg/kg
+
+150 mg/kg
 
 Livello massimo
 
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-”
-”
+''
+''
+''
+''
+''
+''
 
 66
 
-”
+''
 
-”
+''
 
-”
+''
 
 300
 301
+302
+330
+331
+332
 
-”
+''
 
-”
+''
 
 228
 
-”
+''
 
-”
+''
 
 227
-
-”
 
 No E
 
@@ -10229,27 +10314,33 @@ Derrate alimentari e oggetti d'uso
 
 Acido ascorbico
 Ascorbato di sodio
+Ascorbato di calcio
+Acido citrico
+Citrati di sodio
+Citrati di potassio
 
-”
+''
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
 
-”
+''
 
 Bisolfito di calcio
 
-”
-
-”
+''
 
 Additivo
 
 BPF
 BPF
+BPF
+BPF
+BPF
+BPF
 
 300 mg/kg
 
@@ -10264,107 +10355,109 @@ BPF
 150 mg/kg
 
 300 mg/kg
-
-200 mg/kg
 
 Livello massimo
 
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con 80–120 unità; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con meno di 80 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con 80 - 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae con più di 120 unità; solo o somma di E
-220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 Crostacei e molluschi
 lavorati
 
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+
+''
+
+''
+''
+''
+''
 05.04
+
+''
+
+''
 
 67
 
-302
-330
-331
-332
 333
 338
 
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+
+101
+
+''
 
 965
 966
@@ -10394,6 +10487,10 @@ Posizione Derrata alimentare
 
 Additivi
 
+Riboflavine
+
+''
+
 Maltitolo, sciroppo di maltitolo
 Lattitolo
 Xilitolo
@@ -10416,14 +10513,14 @@ Fosfati di magnesio
 Calcio disodico EDTA
 Sorbitolo, sciroppo di sorbitolo
 
-Ascorbato di calcio
-Acido citrico
-Citrati di sodio
-Citrati di potassio
 Citrati di calcio
 Acido ortofosforico
 
 Additivo
+
+BPF
+
+250 mg/kg
 
 BPF
 BPF
@@ -10448,10 +10545,6 @@ BPF
 BPF
 
 BPF
-BPF
-BPF
-BPF
-BPF
 5 g/kg
 
 Livello massimo
@@ -10459,105 +10552,106 @@ Livello massimo
 unicamente per prodotti congelati o surgelati; solo o somma
 di E 338, 339, 340, 341, 343, 450, 451 e 452; espresso come
 P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti congelati o surgelati
 unicamente per prodotti congelati o surgelati e per scopi
 diversi dalla edulcorazione
-”
+''
 unicamente per prodotti congelati o surgelati; solo o somma
 di E 338, 339, 340, 341, 343, 450, 451 e 452; espresso come
 P2O5
-”
-”
+''
+''
 unicamente per crostacei; sotto forma di residui in polpa di
 crostacei
 unicamente per prodotti congelati o surgelati e per scopi
 diversi dalla edulcorazione
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per paste; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
+unicamente per crostacei cotti; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per paste e crostacei cotti
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 68
 
-”
+102
 
-”
+''
 
-”
+''
 
-”
+124
+
+''
 
 122
 
-”
+''
 
 120
 
-”
+''
 
 110
 
-”
+''
 
 104
 
-”
-
-101
-102
+''
 
 No E
 
@@ -10565,33 +10659,30 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+Ponceau 4R
+
+''
 
 Azorubina
 
-”
+''
 
 Cocciniglia
 
-”
+''
 
 Giallo arancio S
 
-”
+''
 
 Giallo chinolina
 
-”
+''
 
-Riboflavine
 Tartrazina
-
-”
 
 Additivo
 
-250 mg/kg
-
 100 mg/kg
 
 250 mg/kg
@@ -10608,17 +10699,14 @@ Additivo
 
 250 mg/kg
 
-BPF
 100 mg/kg
 
 250 mg/kg
+
+100 mg/kg
 
 Livello massimo
 
-unicamente per crostacei cotti; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-unicamente per paste e crostacei cotti
 unicamente per paste; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
@@ -10649,81 +10737,84 @@ unicamente per paste; solo o somma di E 100, 102, 104,
 unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
+unicamente per paste; solo o somma di E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
 69
 
-124
+''
 
-”
+''
 
-”
+''
+
+142
 
 140
 141
 
-”
+''
 
 133
 
-”
+''
 
 132
 
-”
+''
 
 131
 
-”
+''
 
 129
-
-”
 
 No E
 
@@ -10734,29 +10825,30 @@ Additivi
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
+Verde S
 
-”
+''
 
 Blu brillante FCF
 
-”
+''
 
 Indigotina
 
-”
+''
 
 Blu patentato V
 
-”
+''
 
 Rosso allura AC
 
-”
-
-Ponceau 4R
+''
 
 Additivo
 
+100 mg/kg
+
 BPF
 BPF
 
@@ -10777,14 +10869,13 @@ BPF
 100 mg/kg
 
 250 mg/kg
-
-100 mg/kg
 
 Livello massimo
 
 unicamente per paste; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
+
 unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
@@ -10813,77 +10904,82 @@ unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 unicamente per paste e crostacei cotti
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
 70
 
-142
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-160d
+160e
+
+''
 
 160a
 160c
+160d
 
-”
+''
 
 153
 155
 
-”
+''
 
 150a
 150b
@@ -10891,27 +10987,53 @@ Osservazioni
 150d
 151
 
-”
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+250 mg/kg
+
+BPF
+100 mg/kg
+
+250 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+100 mg/kg
+
+250 mg/kg
+
+Livello massimo
+
+''
+
+Apocarotenale
+
+''
+
+250 mg/kg
+
+100 mg/kg
+
+250 mg/kg
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+100 mg/kg
 
-”
+''
 
 Carbone vegetale
 Bruno HT
 
-”
+''
 
 Caramello semplice
 Caramello solfito-caustico
@@ -10919,55 +11041,17 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-”
-
-Verde S
+''
 
 Additivo
 
-250 mg/kg
-
-100 mg/kg
-
-BPF
-BPF
-
-250 mg/kg
-
-BPF
-100 mg/kg
-
-250 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
-
-Livello massimo
-
-unicamente per paste; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per crostacei cotti; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-
-unicamente per paste; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
 unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 unicamente per paste e crostacei cotti
-”
-”
-”
+''
+''
+''
 unicamente per paste; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
@@ -10982,65 +11066,81 @@ unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 unicamente per paste e crostacei cotti
-”
+''
+unicamente per paste; solo o somma di E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f e 161b
+unicamente per crostacei cotti; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per paste; solo o somma di E 100, 102, 104,
+110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
+160e, 160f e 161b
+unicamente per crostacei cotti; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
 71
 
-160e
+160f
 
-”
+''
 
-”
+''
+
+203
+
+''
 
 202
 
-”
+''
 
 162
 163
@@ -11049,15 +11149,11 @@ Osservazioni
 172
 200
 
-”
+''
 
 161b
 
-”
-
-160f
-
-”
+''
 
 No E
 
@@ -11065,9 +11161,13 @@ Posizione Derrata alimentare
 
 Additivi
 
+Sorbato di calcio
+
+''
+
 Sorbato di potassio
 
-”
+''
 
 Rosso di barbabietola
 Antociani
@@ -11076,19 +11176,19 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
-”
+''
 
 Luteina
 
-”
+''
 
 Estere dell’acido apocarotenoico
 
-”
-
-Apocarotenale
-
 Additivo
+
+2 g/kg
+
+6 g/kg
 
 2 g/kg
 
@@ -11109,18 +11209,8 @@ BPF
 
 100 mg/kg
 
-250 mg/kg
-
-100 mg/kg
-
 Livello massimo
 
-unicamente per paste; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per crostacei cotti; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
 unicamente per paste; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
@@ -11134,10 +11224,16 @@ unicamente per crostacei cotti; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 unicamente per paste e crostacei cotti
-”
-”
-”
-”
+''
+''
+''
+''
+unicamente per crostacei e molluschi cotti (anche in olio,
+salamoia, marinata, ecc); solo o somma di E 200, 202, 203,
+210, 211, 212 e 213; espresso come acido libero
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
 unicamente per crostacei e molluschi cotti (anche in olio,
 salamoia, marinata, ecc); solo o somma di E 200, 202, 203,
 210, 211, 212 e 213; espresso come acido libero
@@ -11152,461 +11248,203 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-”
+''
 
 72
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-213
-
-”
-
-212
-
-”
-
-211
-
-”
-
-210
-
-”
-
-203
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Benzoato di calcio
-
-”
-
-Benzoato di potassio
-
-”
-
-Benzoato di sodio
-
-”
-
-Acido benzoico
-
-”
-
-Sorbato di calcio
-
-”
-
-Additivo
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-1 g/kg
-
-6 g/kg
-
-2 g/kg
-
-6 g/kg
-
-Livello massimo
-
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-unicamente per crostacei e molluschi cotti (anche in olio,
-salamoia, marinata, ecc); solo o somma di E 200, 202, 203,
-210, 211, 212 e 213; espresso come acido libero
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-unicamente per crostacei e molluschi cotti (anche in olio,
-salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
-213; espresso come acido libero
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-unicamente per crostacei e molluschi cotti (anche in olio,
-salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
-213; espresso come acido libero
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-unicamente per crostacei e molluschi cotti (anche in olio,
-salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
-213; espresso come acido libero
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-unicamente per crostacei e molluschi cotti (anche in olio,
-salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
-213; espresso come acido libero
-unicamente per Crangon crangon e Crangon vulgaris cotti;
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-73
+''
 
 220
 
-”
+''
 
-”
+213
 
-”
+''
 
-”
+212
 
-”
+''
 
-221
+211
 
-”
+''
 
-”
-
-”
+210
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-”
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-”
-
-”
+Derrate alimentari e oggetti d'uso
 
 Biossido di zolfo
 
+''
+
+Benzoato di calcio
+
+''
+
+Benzoato di potassio
+
+''
+
+Benzoato di sodio
+
+''
+
+Acido benzoico
+
+''
+
 Additivo
 
-270 mg/kg
-
-180 mg/kg
-
-50 mg/kg
-
 135 mg/kg
 
-270 mg/kg
+6 g/kg
 
-180 mg/kg
+1 g/kg
 
-50 mg/kg
+6 g/kg
 
-135 mg/kg
+1 g/kg
+
+6 g/kg
+
+1 g/kg
+
+6 g/kg
+
+1 g/kg
+
+6 g/kg
 
 Livello massimo
 
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei e cefalopodi cotti (anche in olio,
-salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2; nella parte
-commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei e cefalopodi cotti (anche in olio,
-salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2; nella parte
-commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+unicamente per crostacei e molluschi cotti (anche in olio,
+salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
+213; espresso come acido libero
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+unicamente per crostacei e molluschi cotti (anche in olio,
+salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
+213; espresso come acido libero
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+unicamente per crostacei e molluschi cotti (anche in olio,
+salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
+213; espresso come acido libero
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+unicamente per crostacei e molluschi cotti (anche in olio,
+salamoia, marinata, ecc); solo o somma di E 210, 211, 212 e
+213; espresso come acido libero
+unicamente per Crangon crangon e Crangon vulgaris cotti;
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-74
+73
+
+''
+
+''
+
+''
 
 222
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+221
 
-”
+''
 
-223
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-Metabisolfito di sodio
-
-”
-
-”
-
-”
-
-Bisolfito di sodio
-
-Additivo
-
-270 mg/kg
-
-180 mg/kg
-
-135 mg/kg
-
-50 mg/kg
-
-270 mg/kg
-
-180 mg/kg
-
-135 mg/kg
-
-50 mg/kg
-
-Livello massimo
-
-unicamente per crostacei e cefalopodi cotti (anche in olio,
-salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2; nella parte
-commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei e cefalopodi cotti (anche in olio,
-salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2; nella parte
-commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-75
-
-224
-
-”
-
-”
-
-”
-
-”
-
-”
-
-226
-
-”
-
-”
-
-”
+''
 
 No E
 
@@ -11614,29 +11452,23 @@ Posizione Derrata alimentare
 
 Additivi
 
-”
+Bisolfito di sodio
 
-”
+''
 
-”
+''
 
-Solfito di calcio
+''
 
-”
+Solfito di sodio
 
-”
+''
 
-”
+''
 
-Metabisolfito di potassio
+''
 
 Additivo
-
-270 mg/kg
-
-180 mg/kg
-
-135 mg/kg
 
 50 mg/kg
 
@@ -11644,7 +11476,13 @@ Additivo
 
 180 mg/kg
 
+50 mg/kg
+
 135 mg/kg
+
+270 mg/kg
+
+180 mg/kg
 
 50 mg/kg
 
@@ -11654,82 +11492,88 @@ unicamente per crostacei e cefalopodi cotti (anche in olio,
 salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2; nella parte
 commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 unicamente per crostacei e cefalopodi cotti (anche in olio,
 salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2; nella parte
 commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei e cefalopodi cotti (anche in olio,
+salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2; nella parte
+commestibile
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-76
+74
 
-227
+''
 
-”
+''
 
-”
+''
 
-”
+224
 
-”
+''
 
-”
+''
 
-228
+''
 
-”
+223
 
-”
+''
 
-”
+''
 
 No E
 
@@ -11737,30 +11581,24 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+Metabisolfito di potassio
 
-”
+''
 
-”
+''
 
-Bisolfito di potassio
+''
 
-”
+Metabisolfito di sodio
 
-”
+''
 
-”
+''
 
-Bisolfito di calcio
+''
 
 Additivo
 
-270 mg/kg
-
-180 mg/kg
-
-135 mg/kg
-
 50 mg/kg
 
 270 mg/kg
@@ -11770,122 +11608,403 @@ Additivo
 135 mg/kg
 
 50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
 
 Livello massimo
 
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 unicamente per crostacei e cefalopodi cotti (anche in olio,
 salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2; nella parte
 commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
 unicamente per crostacei e cefalopodi cotti (anche in olio,
 salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2; nella parte
 commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con meno di 80 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con 80 - 120 unità; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
-unicamente per crostacei delle famiglie Penaeidae, Solenceridae e Aristeidae cotti con più di 120 unità; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2; nella parte commestibile
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+75
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+227
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
+226
 
-”
+''
 
-77
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+Bisolfito di calcio
+
+''
+
+''
+
+''
+
+Solfito di calcio
+
+''
+
+''
+
+''
+
+Additivo
+
+50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+Livello massimo
+
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei e cefalopodi cotti (anche in olio,
+salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2; nella parte
+commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei e cefalopodi cotti (anche in olio,
+salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2; nella parte
+commestibile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+76
+
+''
+
+''
+
+''
+
+''
 
 338
 
-”
+''
 
-”
+''
+
+''
+
+228
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+Acido ortofosforico
+
+''
+
+''
+
+''
+
+Bisolfito di potassio
+
+''
+
+''
+
+''
+
+Additivo
+
+1 g/kg
+
+5 g/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+50 mg/kg
+
+270 mg/kg
+
+180 mg/kg
+
+135 mg/kg
+
+Livello massimo
+
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei e cefalopodi cotti (anche in olio,
+salamoia, marinata, ecc.); solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2; nella parte
+commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con meno di 80 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con 80–120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per crostacei delle famiglie Penaeidae,
+Solenceridae e Aristeidae cotti con più di 120 unità; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; nella parte commestibile
+unicamente per prodotti congelati o surgelati e per paste;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per conserve; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+77
+
+339
+
+''
+
+''
+
+452
+
+''
 
 451
 
-”
+''
 
 385
 450
 
-”
+''
 
 343
 
-”
+''
 
 341
 
-”
+''
 
 340
 
-”
-
-339
-
-”
+''
 
 No E
 
@@ -11893,34 +12012,38 @@ Posizione Derrata alimentare
 
 Additivi
 
+Polifosfati
+
+''
+
 Trifosfati
 
-”
+''
 
 Calcio disodico EDTA
 Difosfati
 
-”
+''
 
 Fosfati di magnesio
 
-”
+''
 
 Fosfati di calcio
 
-”
+''
 
 Fosfati di potassio
 
-”
+''
 
 Fosfati di sodio
 
-”
-
-Acido ortofosforico
-
 Additivo
+
+5 g/kg
+
+1 g/kg
 
 5 g/kg
 
@@ -11945,17 +12068,8 @@ Additivo
 
 5 g/kg
 
-1 g/kg
-
-5 g/kg
-
 Livello massimo
 
-unicamente per prodotti congelati o surgelati e per paste;
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-unicamente per conserve; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per prodotti congelati o surgelati e per paste;
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
@@ -11985,86 +12099,92 @@ unicamente per conserve; solo o somma di E 338, 339, 340,
 unicamente per prodotti congelati o surgelati e per paste;
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
+unicamente per conserve; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per prodotti congelati o surgelati e per paste;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
 
 Osservazioni
 
 817.022.31
 
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Uova di pesce
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 05.05
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 78
 
-”
+''
 
-”
+''
 
-”
+''
 
 129
 131
 132
+133
+140
+141
 
 104
 110
@@ -12090,10 +12210,6 @@ Uova di pesce
 –
 100
 
-”
-
-452
-
 No E
 
 Posizione Derrata alimentare
@@ -12103,6 +12219,10 @@ Derrate alimentari e oggetti d'uso
 Rosso allura AC
 Blu patentato V
 Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
 
 Giallo chinolina
 Giallo arancio S
@@ -12128,17 +12248,16 @@ Aromatizzanti di trasformazione
 Aromatizzanti di affumicatura
 Curcumina
 
-”
-
-Polifosfati
-
-”
+''
 
 Additivo
 
 300 mg/kg
 300 mg/kg
 300 mg/kg
+300 mg/kg
+BPF
+BPF
 
 300 mg/kg
 300 mg/kg
@@ -12166,123 +12285,118 @@ BPF
 
 1 g/kg
 
-5 g/kg
-
-1 g/kg
-
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-unicamente per conserve; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per prodotti congelati o surgelati e per paste;
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
 unicamente per conserve; solo o somma di E 338, 339, 340,
 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per prodotti agro-dolci
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
 79
 
-133
-140
-141
+142
 
-”
-”
-”
+''
 
-”
-”
-”
+''
 
 202
 203
 210
+211
+212
+213
+284
+285
 
 160e
 160f
@@ -12294,10 +12408,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
+160d
 
 153
 155
@@ -12308,17 +12421,33 @@ Osservazioni
 150d
 151
 
-142
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+BPF
+300 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+300 mg/kg
+
+Livello massimo
+
 Sorbato di potassio
 Sorbato di calcio
 Acido benzoico
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+Acido borico
+Tetraborato di sodio
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -12329,11 +12458,30 @@ Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+4 g/kg
+4 g/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+300 mg/kg
 
 Carbone vegetale
 Bruno HT
@@ -12344,62 +12492,27 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
 Verde S
 
 Additivo
 
-2 g/kg
-2 g/kg
-2 g/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-300 mg/kg
-
-BPF
-BPF
-
-BPF
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-300 mg/kg
-
-300 mg/kg
-
-300 mg/kg
-BPF
-BPF
-
-Livello massimo
-
 unicamente per prodotti semiconservati; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
-”
-”
-”
+''
+''
+''
+''
+''
+''
+solo o somma di E 284 e 285; espresso come acido libero
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -12409,56 +12522,73 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-”
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
 
 80
 
-”
+''
 
-”
+''
+
+210
+211
+212
+
+''
 
 203
 
-”
+''
 
 202
 
+Acido benzoico
+Benzoato di sodio
+Benzoato di potassio
+
+''
+
 Sorbato di calcio
 
-”
+''
 
 Sorbato di potassio
 
-”
+''
 
 Acido sorbico
 
 200
 
-”
+''
 
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Acido borico
-Tetraborato di sodio
 Acido ascorbico
 Ascorbato di sodio
 Ascorbato di calcio
@@ -12472,11 +12602,6 @@ Aromatizzanti identici a quelli naturali
 Aromatizzanti di trasformazione
 Aromatizzanti di affumicatura
 
-211
-212
-213
-284
-285
 300
 301
 302
@@ -12490,43 +12615,33 @@ Aromatizzanti di affumicatura
 –
 –
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Uova, ovoprodotti
 Ovoprodotti
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 06
 06.01
 
@@ -12538,7 +12653,9 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-1 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 
 5 g/kg
 
@@ -12548,11 +12665,10 @@ Derrate alimentari e oggetti d'uso
 
 1 g/kg
 
-2 g/kg
-2 g/kg
-2 g/kg
-4 g/kg
-4 g/kg
+5 g/kg
+
+1 g/kg
+
 BPF
 BPF
 BPF
@@ -12583,71 +12699,80 @@ nonché uova cotte e sgusciate; solo o somma di E 200, 202,
 unicamente per prodotti essiccati, concentrati, congelati o
 surgelati; da solo o somma di E 200, 202 e 203; espresso
 come acido libero
-
-”
-”
-”
-solo o somma di E 284 e 285; espresso come acido libero
-”
+unicamente per uovo liquido (albume, tuorlo, uovo intero)
+nonché uova cotte e sgusciate; solo o somma di E 200, 202,
+203, 210, 211, 212 e 213; espresso come acido libero
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-
-”
+''
 521
 Solfato di alluminio e sodio
-”
+''
 522
 Solfato di alluminio e potassio
-”
+''
 523
 Solfato di alluminio e ammonio
-”
+''
 1505 Citrato di trietile
-”
+''
 –
 tutti gli additivi secondo l’allegato 3
 Miele, pappa reale, polline di fiori
-”
+''Miele, pappa reale,
 –
 tutti gli additivi secondo l’allegato 3
+polline di fiori
+Grassi e oli commestibili
+Grassi e oli, vegetali e
+100
+Curcumina
+animali
+''
+160a
+Caroteni
+''
+160b Annatto, bissina, norbissina
+''
+270
+Acido lattico
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 07
 07.01
 
 81
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+08
+08.01
+
+''
+
+''
 
 451
 452
@@ -12662,23 +12787,17 @@ tutti gli additivi secondo l’allegato 3
 343
 426
 
-210
-211
-212
-213
-338
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 Trifosfati
 Polifosfati
@@ -12693,19 +12812,17 @@ Fosfati di calcio
 Fosfati di magnesio
 Emicellulosa di soia
 
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
 Benzoato di calcio
 Acido ortofosforico
 
-”
+213
+338
 
-”
+''
+''
 
-”
-
-”
+''
+''
 
 Additivo
 
@@ -12714,6 +12831,12 @@ No E
 Posizione Derrata alimentare
 
 Additivi
+
+BPF
+10 mg/kg
+BPF
+
+BPF
 
 30 mg/kg
 30 mg/kg
@@ -12734,78 +12857,108 @@ BPF
 10 g/kg
 
 5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
 10 g/kg
 
-5 g/kg
-
 Livello massimo
+
+''
+''
+unicamente per prodotti previsti specialmente per cuocere o
+per arrostire o per la preparazione di salse d’arrosto (eccetto
+olio vergine e olio d’oliva)
+
+unicamente per grassi
 
 unicamente per pappa reale in compresse e polline di fiori in
 compresse
 
 unicamente per albume; solo o somma di E 520, 521, 522 e
 523; espresso come alluminio
-”
-”
-”
+''
+''
+''
 unicamente per albume in polvere e albume pastorizzato
 
-unicamente per uovo liquido (albume, tuorlo, uovo intero)
-nonché uova cotte e sgusciate; solo o somma di E 200, 202,
-203, 210, 211, 212 e 213; espresso come acido libero
-”
-”
-”
-”
+''
 unicamente per uovo liquido (albume, tuorlo, uovo intero);
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti disidrati, concentrati, congelati o
 surgelati
 unicamente per uovo liquido (albume, tuorlo, uovo intero);
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
 
 82
 
+300
+304
+306
+307
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
 322
+330
+331
+332
+333
+471
 
 311
 312
@@ -12817,49 +12970,21 @@ Osservazioni
 309
 310
 
-300
-304
-306
-307
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-
-Grassi e oli commestibili
-Grassi e oli, vegetali e
-100
-animali
-”
-160a
-”
-160b
-”
-270
-
 No E
-
-08
-08.01
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Livello massimo
+
 Lecitine
+Acido citrico
+Citrati di sodio
+Citrati di potassio
+Citrati di calcio
+Mono- e digliceridi degli acidi grassi
+alimentari
 
 Gallato di ottile
 Gallato di dodecile
@@ -12871,21 +12996,12 @@ gamma-Tocoferolo
 delta-Tocoferolo
 Gallato di propile
 
-Acido ascorbico
-Esteri dell’acido ascorbico con acidi grassi
-Estratti ricchi in tocoferoli
-alfa-Tocoferolo
-”
-
-Caroteni
-Annatto, bissina, norbissina
-Acido lattico
-
-Curcumina
-
-Additivo
-
 30 g/l
+BPF
+BPF
+BPF
+BPF
+10 g/l
 
 200 mg/kg
 200 mg/kg
@@ -12897,33 +13013,26 @@ BPF
 BPF
 200 mg/kg
 
+Acido ascorbico
 BPF
+Esteri dell'acido ascorbico con acidi grassi BPF
+Estratti ricchi in tocoferoli
 BPF
+alfa-Tocoferolo
 BPF
-BPF
+''
 200 mg/l
 
-BPF
-10 mg/kg
-BPF
+Additivo
 
-BPF
-
-Livello massimo
-
-”
-”
-unicamente per prodotti previsti specialmente per cuocere o
-per arrostire o per la preparazione di salse d’arrosto (eccetto
-olio vergine e olio d’oliva)
-”
+''
 eccetto olio vergine e olio d’oliva
-”
-”
+''
+''
 unicamente per l’olio d’oliva raffinato compreso l’olio di
 sansa d’oliva
 eccetto olio vergine e olio d’oliva
-”
+''
 unicamente per prodotti per la preparazione professionale di
 derrate alimentari trattate termicamente nonché per l’olio
 per arrostire (eccetto olio d’oliva di sansa d’oliva ), per il
@@ -12931,10 +13040,10 @@ grasso per arrostire e per l’olio di pesce, lo strutto, il grasso
 bovino, quello del pollame e il grasso ovino; solo o somma
 di E 310, 311, 312, 319 e 320; in combinazione con E 321
 applicabile solo proporzionalmente
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti per la preparazione professionale di
 derrate alimentari trattate termicamente, olio per arrostire
 (eccetto olio d’oliva di sansa d’oliva ), grasso per arrostire,
@@ -12942,118 +13051,95 @@ olio di pesce, strutto, grasso bovino, grasso del pollame e
 grasso ovino; in combinazione con E 310, 311, 312, 319 e
 320 applicabile solo proporzionalmente
 eccetto olio vergine e olio d’oliva
-
-unicamente per grassi
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+900
+''
+–
+''
+–
+''
+–
+Analoghi del latte e della 101
+panna
+''
+140
+''
+150a
+''
+150b
+''
+150c
+''
+150d
+''
+153
+''
+160a
+''
+160c
 
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+08.02
 
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
 83
 
-”
-”
-”
+''
 
-”
-900
-Dimetilpolisilossano
-”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-Margarina, minarina, grassi da spalmare
-Margarina, tutti i tenori di 100
-Curcumina
-materia grassa, minarina,
-grassi da spalmare
-”
-160a
-Caroteni
-”
-160b Annatto, bissina, norbissina
-”
-200
-Acido sorbico
+''
 
-”
-”
-”
-”
-09
-09.01
-
-203
-
-”
-
-202
-
-”
+162
+163
+171
+172
+338
 
 472c
 
-”
+''
 
-”
+''
 
-Sorbato di calcio
-
-”
-
-Sorbato di potassio
-
-”
-
-Acido citrico
-Citrati di sodio
-Citrati di potassio
-Citrati di calcio
-Mono- e digliceridi degli acidi grassi
-alimentari
-Esteri citrici di mono- e digliceridi degli
-acidi grassi
-
-330
-331
-332
-333
-471
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-Additivo
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
@@ -13061,6 +13147,714 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
+''
+
+Clorofille, clorofilline
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Carbone vegetale
+Caroteni
+Estratto di paprica, capsantina,
+capsorubina
+Rosso di barbabietola
+Antociani
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido ortofosforico
+
+Dimetilpolisilossano
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Riboflavine
+
+Esteri citrici di mono- e digliceridi degli
+acidi grassi
+
+Additivo
+
+50 g/kg
+
+30 g/kg
+
+BPF
+BPF
+BPF
+BPF
+5 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+10 mg/kg
+BPF
+BPF
+BPF
+BPF
+
+BPF
+
+Livello massimo
+
+''
+''
+''
+''
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+
+unicamente per preparati per la macchiatura di bevande
+
+''
+''
+''
+''
+''
+''
+
+unicamente per prodotti previsti specialmente per cuocere o
+per arrostire o per la preparazione di salse d’arrosto (eccetto
+olio vergine e olio d'oliva)
+unicamente per oli e grassi per fritture
+unicamente per oli e grassi aromatizzati
+''
+''
+unicamente per preparati per la macchiatura di bevande
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+84
+
+339
+
+''
+
+''
+
+343
+
+''
+
+''
+
+341
+
+''
+
+''
+
+340
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Fosfati di magnesio
+
+''
+
+''
+
+Fosfati di calcio
+
+''
+
+''
+
+Fosfati di potassio
+
+''
+
+''
+
+Fosfati di sodio
+
+Additivo
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+Livello massimo
+
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+85
+
+''
+
+''
+
+''
+
+''
+
+''
+
+451
+
+''
+
+''
+
+432
+433
+434
+435
+436
+450
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+50 g/kg
+
+30 g/kg
+
+Livello massimo
+
+''
+
+''
+
+Trifosfati
+
+''
+
+''
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+50 g/kg
+
+30 g/kg
+
+Monolaurato di poliossietilensorbitano
+5 g/kg
+Monooleato di poliossietilene sorbitano
+5 g/kg
+Monopalmitato di poliossietilene sorbitano 5 g/kg
+Monostearato di poliossietilene sorbitano 5 g/kg
+Tristearato di poliossietilene sorbitano
+5 g/kg
+Difosfati
+5 g/kg
+
+''
+
+''
+
+Additivo
+
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+solo o somma di E 432, 433, 434, 435 e 436
+''
+''
+''
+''
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+
+86
+
+452
+
+''
+
+''
+
+552
+
+482
+491
+492
+493
+494
+495
+551
+
+''
+481
+
+''
+
+468
+473
+''
+474
+''
+475
+''
+477
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+50 g/kg
+
+30 g/kg
+
+5 g/kg
+
+Livello massimo
+
+Silicato di calcio
+
+Stearoil-2-lattilato di calcio
+Monostearato di sorbitano
+Tristearato di sorbitano
+Monolaurato di sorbitano
+Monooleato di sorbitano
+Monopalmitato di sorbitano
+Biossido di silicio
+
+''
+Stearoil-2-lattilato di sodio
+
+''
+
+10 g/kg
+
+3 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+10 g/kg
+
+1 g/kg
+3 g/kg
+
+5 g/kg
+
+Carbossimetilcellulosa sodica reticolata
+5 g/kg
+Esteri di saccarosio con gli acidi grassi
+5 g/kg
+''
+20 g/kg
+Sucrogliceridi
+5 g/kg
+''
+20 g/kg
+Esteri poliglicerici degli acidi grassi
+5 g/kg
+''
+500 mg/kg
+Esteri del propilenglicole degli acidi grassi 30 g/kg
+
+''
+
+''
+
+Polifosfati
+
+Additivo
+
+eccetto preparati per la macchiatura di bevande e preparati
+per la macchiatura di bevande per distributori automatici;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per preparati per la macchiatura di bevande per
+distributori automatici; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per preparati per la macchiatura di bevande
+eccetto preparati per la macchiatura di bevande
+unicamente per preparati per la macchiatura di bevande
+eccetto preparati per la macchiatura di bevande
+unicamente per preparati per la macchiatura di bevande
+eccetto preparati per la macchiatura di bevande
+unicamente per preparati per la macchiatura di bevande
+unicamente per coperture frullate per dessert, esclusa la
+panna
+eccetto preparati per la macchiatura di bevande e coperture
+frullate per dessert, esclusa la panna
+unicamente per preparati per la macchiatura di bevande
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 481 e 482
+''
+solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
+''
+unicamente per preparati per la macchiatura di bevande;
+solo o somma di E 551, 552, 553a, 553b, 554, 555, 556 e
+559
+''
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+87
+
+''
+
+203
+
+''
+
+202
+
+''
+
+Sorbato di calcio
+
+''
+
+Sorbato di potassio
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+
+Additivo
+
+''
+553a
+Silicati di magnesio
+''
+553b Talco
+''
+554
+Silicato di sodio e alluminio
+''
+555
+Silicato di potassio e alluminio
+''
+556
+Silicato di calcio e alluminio
+''
+559
+Silicato di alluminio
+''
+–
+tutti gli additivi secondo l’allegato 3
+''
+–
+Estratti di aromi
+''
+–
+Aromatizzanti naturali
+''
+–
+Aromatizzanti identici a quelli naturali
+Margarina, minarina, grassi da spalmare
+Margarina, tutti i tenori di 100
+Curcumina
+materia grassa, minarina,
+grassi da spalmare
+''
+160a
+Caroteni
+''
+160b Annatto, bissina, norbissina
+''
+200
+Acido sorbico
+
+No E
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+09
+09.01
+
+Posizione Derrata alimentare
+
+Additivi
+
+2 g/kg
+
 1 g/kg
 
 2 g/kg
@@ -13075,18 +13869,16 @@ BPF
 
 BPF
 
-10 mg/kg
 BPF
 BPF
 BPF
 
-BPF
-
-BPF
-BPF
-BPF
-BPF
-10 g/l
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
 
 Livello massimo
 
@@ -13105,102 +13897,103 @@ acido libero
 unicamente per un tenore di materia grassa del 60 % o
 superiore; da solo o somma di E 200, 202 e 203; espresso
 come acido libero
+unicamente per un tenore di materia grassa inferiore al£
+60 %; da solo o somma di E 200, 202 e 203; espresso come
+acido libero
 
-unicamente per prodotti previsti specialmente per cuocere o
-per arrostire o per la preparazione di salse d’arrosto (eccetto
-olio vergine e olio d’oliva)
-unicamente per oli e grassi per fritture
-unicamente per oli e grassi aromatizzati
-”
-”
-
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+88
 
-”
-”
-”
-”
-”
+338
 
-84
+''
 
-”
-
-”
-
-”
+''
 
 477
 479b
 481
 482
 491
+492
+493
+494
 
 474
 475
@@ -13226,8 +14019,6 @@ Osservazioni
 
 339
 
-338
-
 No E
 
 Posizione Derrata alimentare
@@ -13245,8 +14036,6 @@ Derrate alimentari e oggetti d'uso
 5 g/kg
 
 5 g/kg
-
-2 g/kg
 
 Livello massimo
 
@@ -13266,6 +14055,12 @@ Stearoil-2-lattilato di sodio
 Stearoil-2-lattilato di calcio
 10 g/kg
 Monostearato di sorbitano
+10 g/kg
+Tristearato di sorbitano
+10 g/kg
+Monolaurato di sorbitano
+10 g/kg
+Monooleato di sorbitano
 10 g/kg
 
 Sucrogliceridi
@@ -13297,8 +14092,6 @@ Fosfati di sodio
 
 Acido ortofosforico
 
-”
-
 Additivo
 
 unicamente per un tenore di materia grassa del 41 % al
@@ -13306,33 +14099,33 @@ massimo
 unicamente per prodotti per cottura al forno
 unicamente per prodotti per fritture
 solo o somma di E 481 e 482
-”
+''
 solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
 
 unicamente per i prodotti previsti specialmente per cuocere;
 solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per grasso da spalmare; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
+''
+''
 unicamente per prodotti per cottura al forno; solo o somma
 di E 473 e 474
-”
+''
 
-unicamente per un tenore di materia grassa inferiore al
-60 %; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
 unicamente per grasso da spalmare; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
+''
+''
+''
 unicamente per un tenore di materia grassa del 41 % al
 massimo; tranne i grassi lattieri da spalmare
 
@@ -13340,73 +14133,82 @@ Osservazioni
 
 817.022.31
 
-”
+''
 –
-”
+''
 –
-”
+''
 –
-”
+''
 –
 Maionese, salsa per insalata
 Maionese, maionese per 100
 insalata, salsa per insalata
-”
+''
 101
-”
+''
 102
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+
+''
+''
+''
+''
 10
 10.01
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-85
+''
+
+89
+
+153
 
 150a
 150b
 150c
 150d
+151
 
 142
 
@@ -13422,26 +14224,17 @@ insalata, salsa per insalata
 140
 141
 
-492
-493
-494
 495
 959
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
 
 No E
 
@@ -13449,10 +14242,13 @@ Posizione Derrata alimentare
 
 Additivi
 
+Carbone vegetale
+
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
+Nero brillante BN
 
 Giallo chinolina
 Giallo arancio S
@@ -13467,10 +14263,14 @@ Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
 Verde S
+
+BPF
+
 BPF
 BPF
 BPF
 BPF
+500 mg/kg
 
 500 mg/kg
 
@@ -13501,9 +14301,6 @@ BPF
 BPF
 
 10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
 5 mg/kg
 
 Livello massimo
@@ -13513,9 +14310,6 @@ Estratti di aromi
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 
-Tristearato di sorbitano
-Monolaurato di sorbitano
-Monooleato di sorbitano
 Monopalmitato di sorbitano
 Neoesperidina DC
 
@@ -13526,23 +14320,23 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-”
-”
-”
-”
+''
 unicamente come esaltatore di sapidità; tranne i grassi
 lattieri da spalmare
 
@@ -13550,67 +14344,65 @@ Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+90
 
-”
+155
 
-86
+''
 
-151
+''
 
-”
+203
 
-”
-
-”
+''
 
 202
 
-”
+''
 
 160e
 160f
@@ -13622,13 +14414,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
-
-153
-155
+160d
 
 No E
 
@@ -13636,14 +14424,20 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+500 mg/kg
+
+Livello massimo
+
+Sorbato di calcio
+
+''
 
 Sorbato di potassio
 
-”
+''
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -13652,46 +14446,34 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+2 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+500 mg/kg
 
-Carbone vegetale
 Bruno HT
-
-Nero brillante BN
 
 Additivo
 
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-500 mg/kg
-
-BPF
-BPF
-
-BPF
-500 mg/kg
-
-500 mg/kg
-
-Livello massimo
-
 unicamente per un tenore di materia grassa inferiore al
 60 %; solo o somma di E 200, 202 e 203; espresso come
 acido libero; in caso di impiego combinato di E 210-213 la
@@ -13708,15 +14490,16 @@ unicamente per un tenore di materia grassa del 60 % o
 superiore; solo o somma di E 200, 202 e 203; espresso come
 acido libero; in caso di impiego combinato di E 210-213 la
 somma delle sostanze non può eccedere 1 g/kg
+unicamente per un tenore di materia grassa inferiore al
+60 %; solo o somma di E 200, 202 e 203; espresso come
+acido libero; in caso di impiego combinato di E 210-213 la
+somma delle sostanze non può eccedere 2 g/kg
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -13725,73 +14508,82 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-87
+91
 
-203
+''
 
-”
+''
 
-”
+''
+
+311
+312
+319
+320
 
 310
 
-”
+''
 
 213
 
-”
+''
 
 212
 
-”
+''
 
 211
 
-”
+''
 
 210
-
-”
 
 No E
 
@@ -13799,29 +14591,37 @@ Posizione Derrata alimentare
 
 Additivi
 
+Gallato di ottile
+Gallato di dodecile
+butilidrochinone terziario
+Butilidrossianisolo
+
 Gallato di propile
 
-”
+''
 
 Benzoato di calcio
 
-”
+''
 
 Benzoato di potassio
 
-”
+''
 
 Benzoato di sodio
 
-”
+''
 
 Acido benzoico
 
-”
-
-Sorbato di calcio
+''
 
 Additivo
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 
 200 mg/kg
 
@@ -13843,14 +14643,8 @@ Additivo
 
 1 g/kg
 
-2 g/kg
-
 Livello massimo
 
-unicamente per un tenore di materia grassa inferiore al
-60 %; solo o somma di E 200, 202 e 203; espresso come
-acido libero; in caso di impiego combinato di E 210-213 la
-somma delle sostanze non può eccedere 2 g/kg
 unicamente per un tenore di materia grassa del 60 % o
 superiore; solo o somma di E 200, 202 e 203; espresso come
 acido libero; in caso di impiego combinato di E 210-213 la
@@ -13881,88 +14675,88 @@ superiore; solo o somma di E 210, 211, 212 e 213; espresso
 come acido libero
 solo o somma di E 310, 311, 312, 319 e 320; riferito al
 tenore di materia grassa
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-88
+92
 
-311
-312
-319
-320
 338
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
 
 451
 452
@@ -13975,6 +14769,10 @@ Osservazioni
 493
 494
 495
+950
+951
+953
+954
 
 339
 340
@@ -13999,10 +14797,6 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
 5 g/kg
 
 Livello massimo
@@ -14018,6 +14812,10 @@ Tristearato di sorbitano
 Monolaurato di sorbitano
 Monooleato di sorbitano
 Monopalmitato di sorbitano
+Acesulfame K
+Aspartame
+Isomalt
+Saccarina
 
 5 g/kg
 5 g/kg
@@ -14030,6 +14828,10 @@ Monopalmitato di sorbitano
 5 g/kg
 5 g/kg
 5 g/kg
+350 mg/kg
+350 mg/kg
+BPF
+160 mg/kg
 
 Fosfati di sodio
 5 g/kg
@@ -14062,81 +14864,72 @@ Tristearato di poliossietilene sorbitano
 Difosfati
 5 g/kg
 
-Gallato di ottile
-Gallato di dodecile
-butilidrochinone terziario
-Butilidrossianisolo
 Acido ortofosforico
 
 Additivo
 
 solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 solo o somma di E 473 e 474
-”
+''
 emulsioni di grassi
 unicamente per salse per insalata
 solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-89
+93
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 11
 11.01
 
@@ -14148,218 +14941,225 @@ Livello massimo
 
 Osservazioni
 
-”
-950
-Acesulfame K
-350 mg/kg
-”
-951
-Aspartame
-350 mg/kg
-”
-953
-Isomalt
-BPF
-”
-954
-Saccarina
-160 mg/kg
-”
+817.022.31
+
+''
 955
 Sucralosio
 450 mg/kg
-”
+''
 959
 Neoesperidina DC
 50 mg/kg
-”
+''
 962
 Sale di aspartame-acesulfame
 350 mg/kg
-”
+''
 965
 Maltitolo, sciroppo di maltitolo
 BPF
-”
+''
 966
 Lattitolo
 BPF
-”
+''
 967
 Xilitolo
 BPF
-”
+''
 968
 Eritritolo
 BPF
-”
+''
 –
 tutti gli additivi secondo l’allegato 3
-”
+''
 –
 Estratti di aromi
 BPF
 unicamente per salse per insalata
-”
+''
 –
 Aromatizzanti naturali
 BPF
-”
-”
+''
+''
 –
 Aromatizzanti identici a quelli naturali
 BPF
-”
-”
+''
+''
 –
 Aromatizzanti di trasformazione
 BPF
-”
-”
+''
+''
 –
 Aromatizzanti di affumicatura
 BPF
-”
+''
 Estratto di carne, condimento, brodi di carne, consommé di carne, brodo di pesce, brodo, gelatina di carne, minestre e salse
 Condimento, condimento 101
 Riboflavine
 BPF
 in polvere, mescolanze di
 condimenti
-”
+''
 140
 Clorofille, clorofilline
 BPF
-”
+''
 141
 Complessi delle clorofille e clorofilline
 BPF
 con rame
-”
+''
 150a
 Caramello semplice
 BPF
-”
+''
 150b Caramello solfito-caustico
 BPF
-”
+''
 150c
 Caramello ammoniacale
 BPF
-”
+''
 150d Caramello solfito-ammoniacale
 BPF
-”
+''
 153
 Carbone vegetale
 BPF
-”
+''
 160a
 Caroteni
 BPF
-”
+''
 160c
-Estratto di paprica, capsantina,
-BPF
-capsorubina
-”
+Estratto di paprica, capsantina, capsorubinaBPF
+''
 162
 Rosso di barbabietola
 BPF
-”
+''
 163
 Antociani
 BPF
+''
+170
+Carbonato di calcio
+BPF
+''
+171
+Biossido di titanio
+BPF
+''
+172
+Ossidi e idrossidi di ferro
+BPF
+''
+310
+Gallato di propile
+200 mg/kg
+solo o somma di E 310, 311, 312, 319 e 320; riferito al
+tenore di materia grassa
 
 Posizione Derrata alimentare
 
 Additivi
 
-817.022.31
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+Brodo di carne,
+consommé di carne,
+brodo di pesce, brodi e
+minestre
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-–
-”
-–
-”
-–
-”
-–
-Brodo di carne, consom- 100
-mé di carne, brodo di
-pesce, brodi e minestre
-”
-101
-”
-102
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
+''
+''
+''
+''
 11.02
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-90
+94
 
-”
-”
+''
+''
 
-170
-171
-172
-310
+311
+312
+319
+320
+551
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 104
 110
 120
+122
+124
+129
+131
+
+101
+102
+
+–
+–
+–
+–
+100
 
 552
 553a
@@ -14370,12 +15170,6 @@ pesce, brodi e minestre
 559
 –
 
-311
-312
-319
-320
-551
-
 No E
 
 Posizione Derrata alimentare
@@ -14385,6 +15179,10 @@ Derrate alimentari e oggetti d'uso
 Giallo chinolina
 Giallo arancio S
 Cocciniglia
+Azorubina
+Ponceau 4R
+Rosso allura AC
+Blu patentato V
 
 Riboflavine
 Tartrazina
@@ -14410,16 +15208,15 @@ butilidrochinone terziario
 Butilidrossianisolo
 Biossido di silicio
 
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Gallato di propile
-
 Additivo
 
 50 mg/kg
 50 mg/kg
 50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
 
 BPF
 50 mg/kg
@@ -14443,40 +15240,37 @@ BPF
 200 mg/kg
 200 mg/kg
 30 g/kg
-
-BPF
-BPF
-BPF
-200 mg/kg
 
 Livello massimo
 
 unicamente per minestre; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 unicamente per minestre; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
 
-solo o somma di E 310, 311, 312, 319 e 320; riferito al
-tenore di materia grassa
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 551, 552, 553a, 553b, 554, 555, 556 e
 559
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 E 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630,
 631, 632, 633, 634 e 635 con BPF
 
@@ -14484,89 +15278,83 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+95
 
-”
-”
-”
-”
-”
-
-91
-
-122
-124
-129
-131
 132
 133
 140
 141
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
 160e
 160f
 161b
 162
 163
-
-160d
+170
+171
+172
 
 160a
 160c
+160d
 
 153
 155
@@ -14585,16 +15373,47 @@ Posizione Derrata alimentare
 
 Additivi
 
+BPF
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+50 mg/kg
+
+50 mg/kg
+
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+
+Livello massimo
+
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+50 mg/kg
 
 Carbone vegetale
 Bruno HT
@@ -14605,10 +15424,6 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Azorubina
-Ponceau 4R
-Rosso allura AC
-Blu patentato V
 Indigotina
 Blu brillante FCF
 Clorofille, clorofilline
@@ -14618,45 +15433,12 @@ Verde S
 
 Additivo
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-
-50 mg/kg
-
-BPF
-BPF
-
-BPF
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-50 mg/kg
-
-50 mg/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-
-Livello massimo
-
 unicamente per minestre; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 unicamente per minestre; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
@@ -14670,93 +15452,89 @@ unicamente per minestre; solo o somma di E 100, 102, 104,
 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
 160e, 160f e 161b
 
-”
-”
-”
-”
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-92
+96
 
-170
-171
-172
 200
 
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
 
 451
+452
+473
+474
 
 433
 434
@@ -14812,16 +15590,19 @@ Derrate alimentari e oggetti d'uso
 500 mg/l
 200 mg/kg
 
-BPF
-BPF
-BPF
 500 mg/l
 
 Livello massimo
 
 Trifosfati
+Polifosfati
+Esteri di saccarosio con gli acidi grassi
+Sucrogliceridi
 
 3 g/kg
+3 g/kg
+2 g/kg
+2 g/kg
 
 Monooleato di poliossietilene sorbitano
 1 g/kg
@@ -14853,98 +15634,101 @@ Benzoato di potassio
 Benzoato di calcio
 Gallato di propile
 
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
 Acido sorbico
 
 Additivo
 
 unicamente per minestre; solo o somma di E 432, 433, 434,
 435 e 436
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
+''
+''
+solo o somma di E 473 e 474
+''
 
 unicamente per prodotti liquidi, eccetto conserve; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acidi liberi
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 unicamente per prodotti secchi; solo o somma di E 310, 311,
 312, 319 e 320; riferito al tenore di materia grassa
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+97
 
-”
-”
-
-93
-
-452
-473
-474
 900
 –
 –
@@ -14955,45 +15739,36 @@ Osservazioni
 140
 141
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 Gelatina di carne
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 11.03
-”
-”
+''
+''
 
 211
 212
+213
+–
+–
+–
 
 202
 203
 210
-
-162
-163
-170
-171
-172
-200
 
 150a
 150b
@@ -15002,6 +15777,12 @@ Gelatina di carne
 153
 160a
 160c
+162
+163
+170
+171
+172
+200
 
 No E
 
@@ -15009,171 +15790,161 @@ Posizione Derrata alimentare
 
 Additivi
 
+Livello massimo
+
 Benzoato di sodio
 Benzoato di potassio
+Benzoato di calcio
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
 
 Sorbato di potassio
 Sorbato di calcio
 Acido benzoico
 
-Polifosfati
-Esteri di saccarosio con gli acidi grassi
-Sucrogliceridi
+BPF
+BPF
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+
+1 g/kg
+1 g/kg
+500 mg/kg
+
 Dimetilpolisilossano
+10 mg/kg
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
+BPF
 Aromatizzanti naturali
+BPF
 Aromatizzanti identici a quelli naturali
+BPF
 Aromatizzanti di trasformazione
+BPF
 Riboflavine
+BPF
 Clorofille, clorofilline
+BPF
 Complessi delle clorofille e clorofilline
+BPF
 con rame
 Caramello semplice
+BPF
 Caramello solfito-caustico
+BPF
 Caramello ammoniacale
+BPF
 Caramello solfito-ammoniacale
+BPF
 Carbone vegetale
+BPF
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
+BPF
 Antociani
+BPF
 Carbonato di calcio
+BPF
 Biossido di titanio
+BPF
 Ossidi e idrossidi di ferro
+BPF
 Acido sorbico
+1 g/kg
 
 Additivo
 
-500 mg/kg
-500 mg/kg
-
-1 g/kg
-1 g/kg
-500 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-3 g/kg
-2 g/kg
-2 g/kg
-10 mg/kg
-
-Livello massimo
-
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero
-”
-”
-
-”
-solo o somma di E 473 e 474
-”
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-94
+''
+''
+''
+''
+''
 
-213
-–
-–
-–
+''
+
+98
+
 –
 –
 100
 
-”
-”
-”
-”
-”
-”
+''
+''
 Salse, salsa di soia
 
-”
-”
-”
-”
-”
-”
+''
+''
 11.04
+
+153
 
 150a
 150b
 150c
 150d
+151
 
 142
 
@@ -15198,10 +15969,13 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Carbone vegetale
+
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
+Nero brillante BN
 
 Giallo chinolina
 Giallo arancio S
@@ -15220,10 +15994,6 @@ Verde S
 Riboflavine
 Tartrazina
 
-Benzoato di calcio
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti di trasformazione
 Curcumina
@@ -15231,26 +16001,6 @@ Curcumina
 Additivo
 
 BPF
-BPF
-BPF
-BPF
-
-500 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-
-BPF
-500 mg/kg
 
 BPF
 BPF
@@ -15258,6 +16008,25 @@ BPF
 BPF
 500 mg/kg
 
+500 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+
+BPF
+500 mg/kg
+
+BPF
+BPF
 500 mg/kg
 
 Livello massimo
@@ -15266,9 +16035,13 @@ eccetto salsa a base di pomodoro; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
 eccetto salsa a base di pomodoro
-”
-”
-”
+''
+''
+''
+eccetto salsa a base di pomodoro; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+eccetto salsa a base di pomodoro
 
 eccetto salsa a base di pomodoro; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
@@ -15277,85 +16050,87 @@ eccetto salsa a base di pomodoro
 eccetto salsa a base di pomodoro; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 eccetto salsa a base di pomodoro
-”
-
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-95
+99
 
-151
+155
 
-”
+''
 
-”
+''
+
+''
+
+''
 
 202
 
-”
+''
 
-”
+''
 
 160e
 160f
@@ -15367,13 +16142,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
-
-153
-155
+160d
 
 No E
 
@@ -15381,11 +16152,19 @@ Posizione Derrata alimentare
 
 Additivi
 
+500 mg/kg
+
+Livello massimo
+
+''
+
+''
+
 Sorbato di potassio
 
-”
+''
 
-”
+''
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -15397,57 +16176,52 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
+1 g/kg
 
-Carbone vegetale
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
+1 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+500 mg/kg
+
 Bruno HT
 
-Nero brillante BN
-
 Additivo
-
-2 g/kg
-
-1 g/kg
-
-1 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-500 mg/kg
-
-BPF
-BPF
-
-BPF
-500 mg/kg
-
-500 mg/kg
-
-Livello massimo
 
 eccetto salsa a base di pomodoro; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
-”
-”
-”
 eccetto salsa a base di pomodoro
-”
-”
-”
-”
+''
+eccetto salsa a base di pomodoro; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+''
+''
+''
+eccetto salsa a base di pomodoro
+''
+''
+''
+''
 unicamente per salse emulsionate con un tenore di materia
 grassa inferiore al 60 %; solo o somma di E 200, 202 e 203;
 espresso come acido libero
@@ -15460,84 +16234,86 @@ libero
 unicamente per salse emulsionate con un tenore di materia
 grassa inferiore al 60 %; solo o somma di E 200, 202 e 203;
 espresso come acido libero
-
-eccetto salsa a base di pomodoro; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-eccetto salsa a base di pomodoro
-eccetto salsa a base di pomodoro; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-eccetto salsa a base di pomodoro
-”
+unicamente per salse emulsionate con un tenore di materia
+grassa di al minimo 60 %; solo o somma di E 200, 202 e
+203; espresso come acido libero
+unicamente per salse non emulsionate; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+100
 
-”
-”
-”
-”
-”
-”
-”
+203
 
-96
+''
 
-”
+''
 
-”
-
-”
+433
 
 339
 340
@@ -15546,6 +16322,10 @@ Osservazioni
 385
 405
 416
+420
+421
+426
+432
 
 311
 312
@@ -15559,19 +16339,17 @@ Osservazioni
 213
 310
 
-”
+''
 
-”
-
-203
-
-”
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+Monooleato di poliossietilene sorbitano
 
 Fosfati di sodio
 Fosfati di potassio
@@ -15580,6 +16358,10 @@ Fosfati di magnesio
 Calcio disodico EDTA
 Alginato di propan-1,2-diolo
 Gomma karaya
+Sorbitolo, sciroppo di sorbitolo
+Mannitolo
+Emicellulosa di soia
+Monolaurato di poliossietilensorbitano
 
 Gallato di ottile
 Gallato di dodecile
@@ -15593,17 +16375,15 @@ Benzoato di potassio
 Benzoato di calcio
 Gallato di propile
 
-”
+''
 
-”
+''
 
 Sorbato di calcio
 
-”
-
-”
-
 Additivo
+
+5 g/kg
 
 5 g/kg
 5 g/kg
@@ -15612,6 +16392,10 @@ Additivo
 75 mg/kg
 8 g/kg
 10 g/kg
+BPF
+BPF
+30 g/kg
+5 g/kg
 
 200 mg/kg
 200 mg/kg
@@ -15631,20 +16415,15 @@ Additivo
 
 2 g/kg
 
-1 g/kg
-
-1 g/kg
-
 Livello massimo
 
 unicamente per salse emulsionate
+unicamente per salse emulsionate; solo o somma di E 432,
+433, 434, 435 e 436
+''
 
-unicamente per salse emulsionate con un tenore di materia
-grassa di al minimo 60 %; solo o somma di E 200, 202 e
-203; espresso come acido libero
-unicamente per salse non emulsionate; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
+unicamente per salse emulsionate
+
 unicamente per salse emulsionate con un tenore di materia
 grassa inferiore al 60 %; solo o somma di E 200, 202 e 203;
 espresso come acido libero
@@ -15654,104 +16433,98 @@ grassa di al minimo 60 %; solo o somma di E 200, 202 e
 unicamente per salse non emulsionate; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 310, 311, 312, 319 e 320; riferito al
 tenore di materia grassa
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per salse emulsionate
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+101
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+434
+435
+436
+450
 
-97
+''
+''
+''
+''
 
-420
-421
-426
-432
-
-”
-”
-”
-”
-
-”
-”
-”
-”
+''
+''
+''
+''
 
 492
 493
@@ -15770,6 +16543,9 @@ Osservazioni
 968
 –
 –
+–
+–
+–
 
 451
 452
@@ -15777,22 +16553,11 @@ Osservazioni
 474
 491
 
-433
-434
-435
-436
-450
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
-
-BPF
-BPF
-30 g/kg
-5 g/kg
 
 Livello massimo
 
@@ -15813,6 +16578,9 @@ Xilitolo
 Eritritolo
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti di trasformazione
 
 Trifosfati
 Polifosfati
@@ -15820,6 +16588,9 @@ Esteri di saccarosio con gli acidi grassi
 Sucrogliceridi
 Monostearato di sorbitano
 
+BPF
+BPF
+BPF
 BPF
 
 5 g/kg
@@ -15844,8 +16615,6 @@ BPF
 10 g/kg
 5 g/kg
 
-Monooleato di poliossietilene sorbitano
-5 g/kg
 Monopalmitato di poliossietilene sorbitano 5 g/kg
 Monostearato di poliossietilene sorbitano 5 g/kg
 Tristearato di poliossietilene sorbitano
@@ -15853,70 +16622,61 @@ Tristearato di poliossietilene sorbitano
 Difosfati
 5 g/kg
 
-Sorbitolo, sciroppo di sorbitolo
-Mannitolo
-Emicellulosa di soia
-Monolaurato di poliossietilensorbitano
-
 Additivo
 
-unicamente per salse emulsionate
-unicamente per salse emulsionate; solo o somma di E 432,
-433, 434, 435 e 436
-”
-”
-”
-”
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 solo o somma di E 473 e 474
-”
+''
 unicamente per salse emulsionate; solo o somma di E 491,
 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-98
+102
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 153
 
@@ -15965,38 +16725,29 @@ Verde S
 Riboflavine
 Tartrazina
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 101
 102
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
 Additivo
 
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-”
-–
-Aromatizzanti di trasformazione
 Spezie, sale commestibile, senape
 Spezie, preparazioni di 100
 Curcumina
@@ -16004,9 +16755,6 @@ spezie
 
 No E
 
-”
-”
-”
 12
 12.01
 
@@ -16041,19 +16789,15 @@ BPF
 
 500 mg/kg
 
-BPF
-BPF
-BPF
-
 Livello massimo
 
 unicamente per preparazioni di spezie; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per preparazioni di spezie
-”
-”
-”
+''
+''
+''
 unicamente per preparazioni di spezie; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
@@ -16066,89 +16810,89 @@ unicamente per preparazioni di spezie
 unicamente per preparazioni di spezie; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 unicamente per preparazioni di spezie
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-99
+103
 
 155
 
-”
+''
 
-”
+''
 
 221
 222
@@ -16156,6 +16900,7 @@ Osservazioni
 224
 226
 227
+228
 
 202
 203
@@ -16175,10 +16920,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
+160d
 
 No E
 
@@ -16186,12 +16930,17 @@ Posizione Derrata alimentare
 
 Additivi
 
+500 mg/kg
+
+Livello massimo
+
 Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
 Bisolfito di calcio
+Bisolfito di potassio
 
 Sorbato di potassio
 Sorbato di calcio
@@ -16202,7 +16951,7 @@ Benzoato di calcio
 Biossido di zolfo
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell'acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -16211,160 +16960,152 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+150 mg/kg
+
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+1 g/l
+150 mg/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/l
+
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+500 mg/kg
 
 Bruno HT
 
 Additivo
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-150 mg/kg
-
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-1 g/l
-150 mg/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/l
-
-500 mg/kg
-
-BPF
-BPF
-
-500 mg/kg
-
-Livello massimo
-
 unicamente per preparazioni di spezie; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
 unicamente per preparazioni di spezie
-”
-”
-”
-”
+''
+unicamente per preparazioni di spezie; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+unicamente per preparazioni di spezie
+''
+''
+''
+''
 unicamente per preparazioni di spezie; solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 unicamente per zenzero essiccato; solo o somma di E 220,
 221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-”
-”
-”
-”
-”
-”
-
-unicamente per preparazioni di spezie; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per preparazioni di spezie
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 Sale commestibile
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 Senape
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 12.02
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 12.03
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-100
+104
 
-228
 310
 
-”
-”
+''
 
-”
-”
+''
 
 104
 110
@@ -16376,6 +17117,7 @@ Senape
 132
 133
 140
+141
 
 101
 102
@@ -16413,6 +17155,8 @@ Blu patentato V
 Indigotina
 Blu brillante FCF
 Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
 
 Riboflavine
 Tartrazina
@@ -16434,7 +17178,6 @@ Estratti di aromi
 Aromatizzanti naturali
 Ferrocianuro di sodio
 
-Bisolfito di potassio
 Gallato di propile
 
 Additivo
@@ -16449,6 +17192,7 @@ Additivo
 300 mg/kg
 300 mg/kg
 BPF
+BPF
 
 BPF
 300 mg/kg
@@ -16470,119 +17214,114 @@ BPF
 200 mg/kg
 200 mg/kg
 
-150 mg/kg
 200 mg/kg
 
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-solo o somma di E 535, 536 e 538; espresso come ferrocianuro di potassio anidro
-”
-”
+solo o somma di E 535, 536 e 538; espresso come
+ferrocianuro di potassio anidro
+''
+''
 unicamente per sale commestibile con aggiunte speciali
-”
-”
-”
-”
+''
+''
+''
+''
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-”
 unicamente per preparazioni di spezie; solo o somma di
 E 310, 311, 312 e 320; riferito al tenore di materia grassa
-”
-”
-”
+''
+''
+''
 eccetto spezie
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+105
 
-”
+142
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-
-101
-
-141
-
-”
-
-”
+''
 
 202
 203
@@ -16590,6 +17329,7 @@ Osservazioni
 211
 212
 213
+220
 
 160e
 160f
@@ -16601,10 +17341,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
+160d
 
 153
 155
@@ -16615,13 +17354,24 @@ Osservazioni
 150d
 151
 
-142
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
+
+BPF
+300 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+300 mg/kg
+
+Livello massimo
 
 Sorbato di potassio
 Sorbato di calcio
@@ -16629,9 +17379,10 @@ Acido benzoico
 Benzoato di sodio
 Benzoato di potassio
 Benzoato di calcio
+Biossido di zolfo
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -16639,11 +17390,29 @@ Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+500 mg/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+300 mg/kg
 
 Carbone vegetale
 Bruno HT
@@ -16654,63 +17423,27 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Complessi delle clorofille e clorofilline
-con rame
 Verde S
 
 Additivo
 
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-300 mg/kg
-
-BPF
-BPF
-
-BPF
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-300 mg/kg
-
-300 mg/kg
-
-BPF
-
-Livello massimo
-
 solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
 espresso come acido libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+unicamente per la senape di Digione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -16725,85 +17458,85 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-102
+106
 
-220
+''
 
-”
+''
 
-”
+''
+
+''
 
 227
 
-”
+''
 
 226
 
-”
+''
 
 224
 
-”
+''
 
 223
 
-”
+''
 
 222
 
-”
+''
 
 221
-
-”
 
 No E
 
@@ -16811,36 +17544,34 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+''
+
 Bisolfito di calcio
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
-”
+''
 
 Bisolfito di sodio
 
-”
+''
 
 Solfito di sodio
 
-”
-
-Biossido di zolfo
+''
 
 Additivo
 
-500 mg/kg
-
 250 mg/kg
 
 500 mg/kg
@@ -16864,12 +17595,11 @@ Additivo
 250 mg/kg
 
 500 mg/kg
+
+250 mg/kg
 
 Livello massimo
 
-unicamente per la senape di Digione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
 eccetto senape di Digione; solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2
 unicamente per la senape di Digione; solo o somma di
@@ -16900,138 +17630,134 @@ eccetto senape di Digione; solo o somma di E 220, 221, 222,
 unicamente per la senape di Digione; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
+eccetto senape di Digione; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+
+''
+''
+
+107
+
+''
+''
+''
+''
+
+''
 420
 Sorbitolo, sciroppo di sorbitolo
-”
+''
 421
 Mannitolo
-”
+''
 950
 Acesulfame K
-”
+''
 951
 Aspartame
-”
+''
 953
 Isomalt
-”
+''
 954
 Saccarina
-”
+''
 955
 Sucralosio
-”
+''
 959
 Neoesperidina DC
-”
+''
 962
 Sale di aspartame-acesulfame
-”
+''
 965
 Maltitolo, sciroppo di maltitolo
-”
+''
 966
 Lattitolo
-”
+''
 967
 Xilitolo
-”
+''
 968
 Eritritolo
-”
+''
 –
 tutti gli additivi secondo l’allegato 3
-”
+''
 –
 Estratti di aromi
-”
+''
 –
 Aromatizzanti naturali
-”
+''
 –
 Aromatizzanti identici a quelli naturali
 Aceto di fermentazione, acido acetico commestibile
-”
-150a
+Aceto di fermentazione, 150a
 Caramello semplice
-”
+acido acetico
+commestibile
+''
 150b Caramello solfito-caustico
-”
+''
 150c
 Caramello ammoniacale
-”
+''
 150d Caramello solfito-ammoniacale
-”
+''
 220
 Biossido di zolfo
 
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 13
 13.01
-”
-”
-”
-”
-
-”
-”
-
-103
-
-”
-
-”
 
 221
 222
 
-”
+''
 
-228
+''
 
-”
-
-”
+''
 
 Solfito di sodio
 Bisolfito di sodio
 
-”
+''
 
 Bisolfito di potassio
 
-”
+228
 
-”
+''
 
-”
-
-”
+''
 
 Additivo
 
@@ -17047,8 +17773,9 @@ Additivi
 BPF
 BPF
 BPF
-BPF
 170 mg/l
+
+BPF
 
 BPF
 BPF
@@ -17072,22 +17799,19 @@ BPF
 
 500 mg/kg
 
-250 mg/kg
-
 Livello massimo
 
-eccetto aceto di vino
-”
-”
-”
+''
+''
+''
 unicamente per aceto di fermentazione; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-”
-”
+''
+''
 
-eccetto senape di Digione; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
+eccetto aceto di vino
+
 unicamente per la senape di Digione; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
@@ -17098,45 +17822,45 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-104
+108
 
-”
+''
 
-”
+''
 
 340
 
-”
+''
 
 339
 
-”
+''
 
-”
+''
 
 Fosfati di potassio
 
-”
+''
 
 Fosfati di sodio
 
-”
+''
 
 Solfito di sodio
 Bisolfito di sodio
@@ -17147,7 +17871,7 @@ Bisolfito di calcio
 Bisolfito di potassio
 Acido ortofosforico
 
-”
+''
 
 221
 222
@@ -17158,51 +17882,51 @@ Acido ortofosforico
 228
 338
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 Farina
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 14.02
 
 Additivo
 
-”
+''
 223
 Metabisolfito di sodio
-”
+''
 224
 Metabisolfito di potassio
-”
+''
 226
 Solfito di calcio
-”
+''
 227
 Bisolfito di calcio
-”
+''
 228
 Bisolfito di potassio
-”
+''
 –
 tutti gli additivi secondo l’allegato 3
-”
+''
 –
 Estratti di aromi
-”
+''
 –
 Aromatizzanti naturali
-”
+''
 –
 Aromatizzanti identici a quelli naturali
 Cereali, leguminose, prodotti di macinazione
@@ -17211,15 +17935,15 @@ Biossido di zolfo
 
 No E
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 14
 14.01
 
@@ -17262,13 +17986,13 @@ Livello massimo
 
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente per farina in miscela con lievito; solo o somma
 di E 338, 339, 340, 341, 343, 450, 451 e 452; espresso come
 P2O5
@@ -17285,98 +18009,98 @@ P2O5
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 Amido
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 14.03
 
-”
+''
 
-”
+''
 
-105
+109
 
 341
 
-”
+''
 
-”
+''
 
 221
 
-”
+''
 
 920
 220
 
-”
+''
 
 452
 
-”
+''
 
 451
 
-”
+''
 
 450
 
-”
+''
 
 343
 
-”
+''
 
 No E
 
@@ -17386,28 +18110,28 @@ Additivi
 
 Solfito di sodio
 
-”
+''
 
 L-Cisteina
 Biossido di zolfo
 
-”
+''
 
 Polifosfati
 
-”
+''
 
 Trifosfati
 
-”
+''
 
 Difosfati
 
-”
+''
 
 Fosfati di magnesio
 
-”
+''
 
 Fosfati di calcio
 
@@ -17481,89 +18205,89 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 Cereali da colazione
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 14.04
 
-106
+110
 
-”
+''
 
-”
+''
 
-”
+''
 
 101
 
-”
+''
 
 228
 
-”
+''
 
 227
 
-”
+''
 
 226
 
-”
+''
 
 224
 
-”
+''
 
 223
 
-”
+''
 
 222
 
@@ -17575,31 +18299,31 @@ Derrate alimentari e oggetti d'uso
 
 Riboflavine
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
 
 Bisolfito di calcio
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
-”
+''
 
 Bisolfito di sodio
 
-”
+''
 
 Additivo
 
@@ -17672,83 +18396,84 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-
-”
-”
-”
-
-107
+111
 
 120
 
-”
+''
 
-”
+''
 
 339
 340
 341
+343
 
 171
 172
@@ -17756,15 +18481,14 @@ Osservazioni
 
 170
 
-”
+''
 
 163
 
-”
-
-162
+''
 
 160c
+162
 
 160a
 160b
@@ -17785,9 +18509,27 @@ Posizione Derrata alimentare
 
 Additivi
 
+BPF
+25 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+
+BPF
+
+200 mg/kg
+
+Livello massimo
+
 Fosfati di sodio
 Fosfati di potassio
 Fosfati di calcio
+Fosfati di magnesio
 
 Biossido di titanio
 Ossidi e idrossidi di ferro
@@ -17795,15 +18537,32 @@ Acido ortofosforico
 
 Carbonato di calcio
 
-”
+''
 
 Antociani
 
-”
+''
 
-Estratto di paprica, capsantina,
-capsorubina
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+
+BPF
+BPF
+5 g/kg
+
+BPF
+
+200 mg/kg
+
+BPF
+
+200 mg/kg
+
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
+BPF
 
 Caroteni
 Annatto, bissina, norbissina
@@ -17822,43 +18581,6 @@ Cocciniglia
 
 Additivo
 
-5 g/kg
-5 g/kg
-5 g/kg
-
-BPF
-BPF
-5 g/kg
-
-BPF
-
-200 mg/kg
-
-BPF
-
-200 mg/kg
-
-BPF
-
-BPF
-
-BPF
-25 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-
-BPF
-
-200 mg/kg
-
-Livello massimo
-
 eccetto prodotti estrusi, gonfiati o aromatizzati con aroma di
 frutta
 unicamente per prodotti aromatizzati con aroma di frutta;
@@ -17869,13 +18591,14 @@ unicamente per prodotti aromatizzati con aroma di frutta;
 solo o somma di E 120, 162 e 163
 eccetto prodotti estrusi, gonfiati o aromatizzati con aroma di
 frutta
-”
-”
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
+''
+''
+''
+''
 
 unicamente per prodotti estrusi, gonfiati o aromatizzati con
 aroma di frutta
@@ -17887,56 +18610,60 @@ unicamente per prodotti aromatizzati con aroma di frutta;
 solo o somma di E 120, 162 e 163
 eccetto prodotti estrusi, gonfiati o aromatizzati con aroma di
 frutta
-”
+''
 
 Osservazioni
 
 817.022.31
 
-108
+112
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 15
 15.01
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 202
 203
 260
 261
+262
 
 Sorbato di potassio
 Sorbato di calcio
 Acido acetico
 Acetato di potassio
+Acetati di sodio
 
-”
+''
 202
 Sorbato di potassio
-”
+''
 203
 Sorbato di calcio
 Riso pronto per il
 426
 Emicellulosa di soia
-consumo e altri prodotti
-a base di riso
+consumo e altri prodotti a
+base di riso
 Pane, articoli di panetteria e articoli di biscotteria
 Pane normale (pane),
 200
 Acido sorbico
 pane speciale
 
-”
-”
+''
+''
 14.07
 
 481
@@ -17944,19 +18671,18 @@ pane speciale
 553b
 200
 
-”
-”
-”
+''
+''
+''
 Polenta
 
-”
-”
-”
+''
+''
+''
 14.06
 
-”
+''
 
-Fosfati di magnesio
 Difosfati
 Trifosfati
 Polifosfati
@@ -17979,49 +18705,46 @@ Acido sorbico
 
 Additivo
 
-”
-343
-”
+''
 450
-”
+''
 451
-”
+''
 452
-”
+''
 481
-”
+''
 482
-”
+''
 –
-”
+''
 –
-”
+''
 –
-”
+''
 –
-”
+''
 –
-”
+''
 –
 Cereali istantanei (cereali 471
 a cottura rapida)
-”
+''
 472a
 
 No E
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 14.05
 
 Posizione Derrata alimentare
@@ -18030,6 +18753,7 @@ Derrate alimentari e oggetti d'uso
 
 2 g/kg
 2 g/kg
+BPF
 BPF
 BPF
 
@@ -18058,113 +18782,110 @@ BPF
 5 g/kg
 5 g/kg
 5 g/kg
-5 g/kg
 
 Livello massimo
 
 unicamente per pane precotto e preconfezionato e per pane a
 fette preconfezionato; solo o somma di E 200, 202 e 203;
 espresso come acido libero
-”
-”
+''
+''
 
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
 unicamente per prodotti preconfezionati destinati alla
 vendita al dettaglio
 
 solo o somma di E 481 e 482
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
 solo o somma di E 481 e 482
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-109
+113
 
-262
 263
 270
 280
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
 300
 301
@@ -18173,28 +18894,29 @@ Osservazioni
 322
 325
 326
+327
 
-”
+''
 
-”
+''
 
 283
 
-”
+''
 
-”
+''
 
 282
 
-”
+''
 
-”
+''
 
 281
 
-”
+''
 
-”
+''
 
 No E
 
@@ -18226,7 +18948,6 @@ Additivi
 
 BPF
 BPF
-BPF
 3 g/kg
 
 Livello massimo
@@ -18237,37 +18958,38 @@ Ascorbato di sodio
 BPF
 Ascorbato di calcio
 BPF
-Esteri dell’acido ascorbico con acidi grassi BPF
+Esteri dell'acido ascorbico con acidi grassi BPF
 Lecitine
 BPF
 Lattato di sodio
 BPF
 Lattato di potassio
 BPF
+Lattato di calcio
+BPF
 
-”
+''
 
-”
+''
 
 Propionato di potassio
 
-”
+''
 
-”
+''
 
 Propionato di calcio
 
-”
+''
 
-”
+''
 
 Propionato di sodio
 
-”
+''
 
-”
+''
 
-Acetati di sodio
 Acetato di calcio
 Acido lattico
 Acido propionico
@@ -18303,69 +19025,72 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 Articoli di panetteria,
 articoli di panetteria di
 piccolo formato, articoli
 di biscotteria
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+
+''
+''
+''
+''
+''
 15.02
 
-”
-”
+''
+''
 
-”
+''
 
-110
+''
 
-”
+114
 
-327
+''
+
 471
 
-”
-”
+''
 
-”
-”
+''
 
-”
+104
+
+''
 
 101
 102
 
-”
+''
 
 481
 482
@@ -18388,75 +19113,73 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+Livello massimo
+
+Giallo chinolina
+
+''
 
 Riboflavine
 Tartrazina
 
-”
+''
 
-Lattato di calcio
+200 mg/kg
+
+500 mg/kg
+
+BPF
+200 mg/kg
+
+500 mg/kg
+
 Mono- e digliceridi degli acidi grassi
+BPF
 alimentari
-Esteri acetici di mono- e digliceridi degli
+Esteri acetici di mono- e digliceridi degli BPF
 acidi grassi
 Esterci tartarici di mono- e digliceridi
+BPF
 degli acidi grassi
-Esteri mono- e diacetiltartarici di mono- e
+Esteri mono- e diacetiltartarici di mono- e BPF
 digliceridi degli acidi grassi
 Esteri misti acetico-tartarici di mono- e
+BPF
 digliceridi degli acidi grassi
 Stearoil-2-lattilato di sodio
+3 g/kg
 Stearoil-2-lattilato di calcio
+3 g/kg
 Tartrato di stearile
+4 g/kg
 Etanolo
+12 g/kg
 tutti gli additivi secondo l’allegato 3
 Curcumina
+200 mg/kg
 
 Additivo
 
-500 mg/kg
-
-BPF
-200 mg/kg
-
-500 mg/kg
-
-200 mg/kg
-
-3 g/kg
-3 g/kg
-4 g/kg
-12 g/kg
-
-BPF
-
-BPF
-
-BPF
-
-BPF
-
-BPF
-BPF
-
-Livello massimo
-
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 unicamente per pane speciale; solo o somma di E 481 e 482
-”
+''
 unicamente per pane speciale
-”
+''
 eccetto pane normale
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
@@ -18466,64 +19189,64 @@ Osservazioni
 
 817.022.31
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-111
+115
 
-104
+''
 
-”
+''
 
-”
+''
+
+''
 
 129
 
 124
-”
+''
 
 122
-”
+''
 
-”
+''
 
 120
 
 110
-”
-
-”
+''
 
 No E
 
@@ -18531,35 +19254,27 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
 Rosso allura AC
 
 Ponceau 4R
-”
+''
 
 Azorubina
-”
+''
 
-”
+''
 
 Cocciniglia
 
 Giallo arancio S
-”
+''
 
-”
-
-Giallo chinolina
+''
 
 Additivo
 
-200 mg/kg
-
-50 mg/kg
-500 mg/kg
-
-50 mg/kg
-500 mg/kg
-
 500 mg/kg
 
 200 mg/kg
@@ -18567,102 +19282,128 @@ Additivo
 50 mg/kg
 500 mg/kg
 
+50 mg/kg
+500 mg/kg
+
 500 mg/kg
 
 200 mg/kg
+
+50 mg/kg
+500 mg/kg
+
+500 mg/kg
 
 Livello massimo
 
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-112
+''
 
-”
+''
+''
+''
 
-”
+116
 
-”
+131
+
+''
+
+''
+
+150a
+150b
+150c
+
+''
 
 142
 
 140
 141
 
-”
+''
 
 133
 
-”
+''
 
 132
 
-”
-
-131
+''
 
 No E
 
@@ -18670,27 +19411,37 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+
+''
+
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
-”
+''
 
 Blu brillante FCF
 
-”
+''
 
 Indigotina
 
-”
+''
 
 Blu patentato V
 
-”
-
 Additivo
 
+BPF
+BPF
+BPF
+
+500 mg/kg
+
 200 mg/kg
 
 BPF
@@ -18707,154 +19458,121 @@ BPF
 500 mg/kg
 
 200 mg/kg
-
-500 mg/kg
 
 Livello massimo
 
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato
-”
+''
+''
+
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-113
+117
 
-”
+150d
+151
 
-”
+''
+''
 
-”
+''
+''
 
-”
+''
 
-160d
+160e
+
+''
 
 160c
+160d
 
 160a
 160b
-”
+''
 
 153
 155
-”
+''
 
-”
-
-150a
-150b
-150c
-150d
-151
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Additivi
-
-”
-
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Caroteni
-Annatto, bissina, norbissina
-”
-
-Carbone vegetale
-Bruno HT
-”
-
-”
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-”
-
-Additivo
-
-500 mg/kg
-
-200 mg/kg
-
-BPF
 
 BPF
 10 mg/kg
@@ -18867,101 +19585,147 @@ BPF
 500 mg/kg
 
 BPF
-BPF
-BPF
-BPF
+200 mg/kg
+
+Livello massimo
+
+''
+
+Apocarotenale
+
+''
+
+500 mg/kg
+
 200 mg/kg
 
 500 mg/kg
 
-Livello massimo
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+200 mg/kg
 
+Caroteni
+Annatto, bissina, norbissina
+''
+
+Carbone vegetale
+Bruno HT
+''
+
+''
+
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Additivo
+
+''
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato
-”
-”
-”
+''
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato
+''
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato
+unicamente per articoli di panetteria di piccolo formato
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato
-”
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato
-”
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato
-unicamente per articoli di panetteria di piccolo formato
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
+''
+''
 
-114
+118
 
-160e
+160f
 
-”
+''
 
-”
+''
+
+221
+222
+
+202
+203
+220
 
 174
 175
+200
 
 173
 
@@ -18971,15 +19735,11 @@ Osservazioni
 171
 172
 
-”
+''
 
 161b
 
-”
-
-160f
-
-”
+''
 
 No E
 
@@ -18987,8 +19747,16 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Solfito di sodio
+Bisolfito di sodio
+
+Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
+
 Argento
 Oro
+Acido sorbico
 
 Alluminio
 
@@ -18998,22 +19766,26 @@ Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 
-”
+''
 
 Luteina
 
-”
+''
 
-Estere dell’acido apocarotenoico
-
-”
-
-Apocarotenale
+Estere dell'acido apocarotenoico
 
 Additivo
 
+50 mg/kg
+50 mg/kg
+
+2 g/kg
+2 g/kg
+50 mg/kg
+
 BPF
 BPF
+2 g/kg
 
 BPF
 
@@ -19022,10 +19794,6 @@ BPF
 BPF
 BPF
 BPF
-
-500 mg/kg
-
-200 mg/kg
 
 500 mg/kg
 
@@ -19040,94 +19808,120 @@ Livello massimo
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato; solo o somma di E 100, 102, 104,
-110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d,
-160e, 160f e 161b
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per articoli di panetteria di piccolo formato
-”
-”
-”
+''
+''
+''
 unicamente per prodotti da forno fine e per le coperture e
 per la decorazione di prodotti da forno fine
-unicamente per coperture e decorazioni di articoli di panetteria di piccolo formato
-”
-”
+unicamente per coperture e decorazioni di articoli di
+panetteria di piccolo formato
+''
+''
+unicamente per articoli di panetteria precotti e
+preconfezionati e per articoli di panetteria di piccolo
+formato con attività dell’acqua superiore a 0,65; solo o
+somma di E 200, 202 e 203; espresso come acido libero
+''
+''
+unicamente per biscotti secchi; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-115
+119
 
-200
+223
+224
+226
+227
+228
+280
 
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+
+356
+357
+405
+
+339
+340
+341
+343
+355
 
 311
 312
@@ -19142,24 +19936,21 @@ Osservazioni
 283
 297
 
-221
-222
-223
-224
-226
-227
-228
-280
-
-202
-203
-220
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
+
+Adipato di sodio
+Adipato di potassio
+Alginato di propan-1,2-diolo
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Acido adipico
 
 Gallato di ottile
 Gallato di dodecile
@@ -19174,8 +19965,6 @@ Propionato di calcio
 Propionato di potassio
 Acido fumarico
 
-Solfito di sodio
-Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
@@ -19183,13 +19972,17 @@ Bisolfito di calcio
 Bisolfito di potassio
 Acido propionico
 
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
-
-Acido sorbico
-
 Additivo
+
+2 g/kg
+2 g/kg
+2 g/kg
+
+20 g/kg
+20 g/kg
+20 g/kg
+20 g/kg
+2 g/kg
 
 200 mg/kg
 200 mg/kg
@@ -19209,125 +20002,123 @@ Additivo
 50 mg/kg
 50 mg/kg
 50 mg/kg
-50 mg/kg
-50 mg/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-50 mg/kg
-
 2 g/kg
 
 Livello massimo
 
-unicamente per articoli di panetteria precotti e preconfezionati e per articoli di panetteria di piccolo formato con attività
-dell’acqua superiore a 0,65; solo o somma di
-E 200, 202 e 203; espresso come acido libero
-”
-”
-unicamente per biscotti secchi; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 unicamente per articoli di panetteria di piccolo formato
 preconfezionati con attività dell’acqua superiore a 0,65; solo
 o somma di E 280, 281, 282, 283; espresso come acido
 libero
-”
-”
-”
+''
+''
+''
 unicamente per ripieni e coperture di articoli di panetteria di
 piccolo formato
 unicamente per preimpasti per articoli di panetteria di
 piccolo formato; solo o somma di E 310, 311, 312, 319 e
 320; riferito al tenore di materia grassa
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
+''
+''
+''
+''
+unicamente per ripieni e coperture di articoli di panetteria di
+piccolo formato; solo o somma di E 355, 356 e 357;
+espresso come acido libero
+''
+''
+unicamente per articoli di panetteria di piccolo formato
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-116
+''
+''
+''
 
-339
-340
-341
-343
-355
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+
+''
+
+''
+
+120
+
+''
+
+''
+
+''
+
+492
+
+''
+
+483
+491
+
+482
 
 474
 475
@@ -19349,211 +20140,202 @@ Osservazioni
 416
 426
 
-356
-357
-405
-”
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+3 g/kg
+
+5 g/kg
+10 g/kg
+
+5 g/kg
+
+Livello massimo
+
+20 g/kg
+20 g/kg
+10 g/kg
+
+Tristearato di sorbitano
+
+''
+
+Tartrato di stearile
+Monostearato di sorbitano
+
+Stearoil-2-lattilato di calcio
+
+10 g/kg
+
+5 g/kg
+
+4 g/kg
+10 g/kg
+
+5 g/kg
+
 Sucrogliceridi
+10 g/kg
 Esteri poliglicerici degli acidi grassi
-Esteri del propilenglicole degli acidi grassi
+10 g/kg
+Esteri del propilenglicole degli acidi grassi 5 g/kg
 Stearoil-2-lattilato di sodio
+5 g/kg
 
 Trifosfati
 Polifosfati
 Esteri di saccarosio con gli acidi grassi
 
 Monooleato di poliossietilene sorbitano
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
+3 g/kg
+Monopalmitato di poliossietilene sorbitano 3 g/kg
+Monostearato di poliossietilene sorbitano 3 g/kg
 Tristearato di poliossietilene sorbitano
+3 g/kg
 Difosfati
+20 g/kg
 
 Monolaurato di poliossietilensorbitano
 
 Gomma karaya
 Emicellulosa di soia
 
-Adipato di sodio
-Adipato di potassio
-Alginato di propan-1,2-diolo
-”
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Acido adipico
+''
 
 Additivo
 
-10 g/kg
-10 g/kg
-5 g/kg
-5 g/kg
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 491, 492, 493, 494 e 495
+unicamente per decorazioni e coperture di articoli di
+panetteria di piccolo formato; solo o somma di E 491, 492,
+493, 494 e 495
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 491, 492, 493, 494 e 495
 
-20 g/kg
-20 g/kg
-10 g/kg
-
-3 g/kg
-3 g/kg
-3 g/kg
-3 g/kg
-20 g/kg
-
-3 g/kg
-
-5 g/kg
-10 g/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-
-20 g/kg
-20 g/kg
-20 g/kg
-20 g/kg
-2 g/kg
-
-Livello massimo
-
-”
-”
-”
-”
-unicamente per ripieni e coperture di articoli di panetteria di
-piccolo formato; solo o somma di E 355, 356 e 357; espresso come acido libero
-”
-”
-unicamente per articoli di panetteria di piccolo formato
 unicamente per ripieni e coperture di articoli di panetteria di
 piccolo formato
-”
+''
 unicamente per articoli di panetteria di piccolo formato
 preconfezionati destinati alla vendita al dettaglio
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 473 e 474
-”
+''
 unicamente per articoli di panetteria di piccolo formato
-”
+''
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 481 e 482
+unicamente per articoli di panetteria di piccolo formato; solo
+o somma di E 481 e 483
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+121
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-117
-
-482
-
-”
-
-”
+''
 
 902
 903
+904
+–
+–
+–
+–
+–
+–
+–
+–
 
 901
 
 541
 
-”
+''
 
 495
 
-”
+''
 
 494
 
-”
+''
 
 493
-
-”
-
-492
-
-”
-
-483
-491
 
 No E
 
@@ -19563,38 +20345,47 @@ Additivi
 
 Cera candelilla
 Cera di carnauba
+Gommalacca
+Etanolo
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti artificiali
+Aromatizzanti di trasformazione
+Aromatizzanti di affumicatura
 
-Cera d’api
+Cera d'api
 
 Fosfato acido di sodio e alluminio
 
-”
+''
 
 Monopalmitato di sorbitano
 
-”
+''
 
 Monooleato di sorbitano
 
-”
+''
 
 Monolaurato di sorbitano
 
-”
-
-Tristearato di sorbitano
-
-”
-
-Tartrato di stearile
-Monostearato di sorbitano
-
-Stearoil-2-lattilato di calcio
+''
 
 Additivo
 
 BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
 200 mg/kg
+BPF
+6 g/kg
 
 BPF
 
@@ -19614,115 +20405,93 @@ BPF
 
 5 g/kg
 
-10 g/kg
-
-5 g/kg
-
-4 g/kg
-10 g/kg
-
-5 g/kg
-
 Livello massimo
 
+unicamente per decorazioni e coperture di articoli di
+panetteria di piccolo formato; solo o somma di E 491, 492,
+493, 494 e 495
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 491, 492, 493, 494 e 495
-unicamente per decorazioni e coperture di articoli di panetteria di piccolo formato; solo o somma di E 491, 492, 493,
-494 e 495
+unicamente per decorazioni e coperture di articoli di
+panetteria di piccolo formato; solo o somma di E 491, 492,
+493, 494 e 495
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 491, 492, 493, 494 e 495
-unicamente per decorazioni e coperture di articoli di panetteria di piccolo formato; solo o somma di E 491, 492, 493,
-494 e 495
+unicamente per decorazioni e coperture di articoli di
+panetteria di piccolo formato; solo o somma di E 491, 492,
+493, 494 e 495
 unicamente per articoli di panetteria di piccolo formato; solo
 o somma di E 491, 492, 493, 494 e 495
-unicamente per decorazioni e coperture di articoli di panetteria di piccolo formato; solo o somma di E 491, 492, 493,
-494 e 495
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 491, 492, 493, 494 e 495
-unicamente per decorazioni e coperture di articoli di panetteria di piccolo formato; solo o somma di E 491, 492, 493,
-494 e 495
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 491, 492, 493, 494 e 495
-unicamente per decorazioni e coperture di articoli di panetteria di piccolo formato; solo o somma di E 491, 492, 493,
-494 e 495
+unicamente per decorazioni e coperture di articoli di
+panetteria di piccolo formato; solo o somma di E 491, 492,
+493, 494 e 495
 unicamente per articoli di panetteria di piccolo formato;
 espresso come alluminio
 unicamente come agente di rivestimento per i piccoli articoli
 di panetteria di piccolo formato rivestiti di cioccolato
-”
-”
-
-unicamente per articoli di panetteria di piccolo formato; solo
-o somma di E 481 e 483
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-118
+''
 
-904
-–
-–
-–
-–
-–
-–
-–
-–
+''
+
+''
+
+''
+
+''
+
+''
+
+122
+
 100
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
 Spuntini
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
 15.03
+
+''
+
+110
+
+''
 
 104
 
-”
+''
 
 102
 
 101
 
-”
+''
 
 No E
 
@@ -19730,29 +20499,32 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+''
+
+Giallo arancio S
+
+''
+
 Giallo chinolina
 
-”
+''
 
 Tartrazina
 
 Riboflavine
 
-”
+''
 
-Gommalacca
-Etanolo
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Aromatizzanti artificiali
-Aromatizzanti di trasformazione
-Aromatizzanti di affumicatura
 Curcumina
 
 Additivo
 
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
 100 mg/kg
 
 200 mg/kg
@@ -19763,16 +20535,7 @@ BPF
 
 200 mg/kg
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
 100 mg/kg
-
-BPF
-6 g/kg
 
 Livello massimo
 
@@ -19798,62 +20561,72 @@ unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f e 161b
-
-”
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-119
-
-”
-
-”
-
-”
-
-124
-
-”
-
-122
-
-”
+123
 
 120
 
-”
+''
 
-110
+''
+
+''
+
+129
+
+''
+
+124
+
+''
+
+122
+
+''
 
 No E
 
@@ -19861,26 +20634,24 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
+Rosso allura AC
+
+''
+
 Ponceau 4R
 
-”
+''
 
 Azorubina
 
-”
+''
 
 Cocciniglia
 
-”
-
-Giallo arancio S
-
-”
-
 Additivo
 
-100 mg/kg
-
 200 mg/kg
 
 100 mg/kg
@@ -19894,14 +20665,12 @@ Additivo
 100 mg/kg
 
 200 mg/kg
+
+100 mg/kg
 
 Livello massimo
 
 unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f e 161b
@@ -19929,60 +20698,70 @@ unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
 160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-120
+''
 
-”
+''
 
-”
-
-”
-
-133
-
-”
-
-132
-
-”
+124
 
 131
 
-”
+''
 
-129
+''
+
+142
+
+141
+
+140
+
+''
+
+133
+
+''
+
+132
+
+''
 
 No E
 
@@ -19990,25 +20769,31 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Clorofille, clorofilline
+
+''
+
 Blu brillante FCF
 
-”
+''
 
 Indigotina
 
-”
+''
 
 Blu patentato V
 
-”
-
-Rosso allura AC
-
-”
-
 Additivo
 
-100 mg/kg
+200 mg/kg
+
+BPF
+
+BPF
 
 200 mg/kg
 
@@ -20021,8 +20806,6 @@ Additivo
 200 mg/kg
 
 100 mg/kg
-
-200 mg/kg
 
 Livello massimo
 
@@ -20030,6 +20813,7 @@ unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido, estrusi e espansi; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
+
 unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
 122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
@@ -20055,63 +20839,76 @@ cereali o amido, estrusi e espansi; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
 155, 160d, 160e, 160f e 161b
 unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f e 161b
+cereali o amido
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-121
+''
 
-”
+''
 
-”
+125
 
-”
+''
+
+''
+
+''
+
+''
+
+160b
+
+160a
+
+''
+
+155
 
 153
 
-”
+''
 
 150b
 150c
@@ -20120,23 +20917,25 @@ Osservazioni
 
 150a
 
-”
-
-142
-
-141
-
-140
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+''
+
+Annatto, bissina, norbissina
+
+Caroteni
+
+''
+
+Bruno HT
+
 Carbone vegetale
 
-”
+''
 
 Caramello solfito-caustico
 Caramello ammoniacale
@@ -20145,176 +20944,9 @@ Nero brillante BN
 
 Caramello semplice
 
-”
-
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
-
-Clorofille, clorofilline
-
-”
+''
 
 Additivo
-
-BPF
-
-100 mg/kg
-
-BPF
-BPF
-BPF
-200 mg/kg
-
-BPF
-
-100 mg/kg
-
-200 mg/kg
-
-BPF
-
-BPF
-
-200 mg/kg
-
-Livello massimo
-
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido
-”
-”
-”
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido
-
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido
-”
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-122
-
-155
-
-”
-
-”
-
-”
-
-160e
-
-”
-
-160d
-
-160c
-
-”
-
-160b
-
-160a
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Apocarotenale
-
-”
-
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-”
-
-Annatto, bissina, norbissina
-
-Caroteni
-
-”
-
-Bruno HT
-
-Additivo
-
-100 mg/kg
-
-200 mg/kg
-
-100 mg/kg
-
-200 mg/kg
-
-BPF
 
 10 mg/kg
 
@@ -20326,8 +20958,40 @@ BPF
 
 200 mg/kg
 
+BPF
+
+100 mg/kg
+
+BPF
+BPF
+BPF
+200 mg/kg
+
+BPF
+
+100 mg/kg
+
 Livello massimo
 
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido
+''
+''
+''
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido
 unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido, estrusi e espansi; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
@@ -20343,8 +21007,129 @@ cereali o amido, estrusi e espansi
 unicamente per prodotti salati, secchi a base di patate,
 cereali o amido (eccetto prodotti estrusi e espansi) nonché
 per prodotti salati a base di frutta con guscio
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+126
+
+160c
+
+''
+
+''
+
+''
+
+161b
+
+''
+
+160f
+
+''
+
+160e
+
+''
+
+160d
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Livello massimo
+
+''
+
+Luteina
+
+''
+
+Estere dell’acido apocarotenoico
+
+''
+
+Apocarotenale
+
+''
+
+Licopina
+
+100 mg/kg
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
+100 mg/kg
+
+200 mg/kg
+
+Estratto di paprica, capsantina, capsorubinaBPF
+
+Additivo
+
 unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido, estrusi e espansi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per prodotti salati, secchi, a base di patate,
+cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
+122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
+160f e 161b
 unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido, estrusi e espansi; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
@@ -20366,61 +21151,90 @@ Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+127
 
-”
-”
-”
-”
-”
+162
 
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-123
+311
+312
+319
+320
 
-160f
-
-”
-
-”
+221
+222
+223
+224
+226
+227
+228
+310
 
 215
 218
 219
+220
 
 202
 203
@@ -20432,23 +21246,30 @@ Osservazioni
 172
 200
 
-162
-
-”
-
-161b
-
-”
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+Gallato di ottile
+Gallato di dodecile
+butilidrochinone terziario
+Butilidrossianisolo
+
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Gallato di propile
+
 Etil-p-idrossibenzoato di sodio
 p-Idrossibenzoato di metile
 Metil-p-Idrossibenzoato di sodio
+Biossido di zolfo
 
 Sorbato di potassio
 Sorbato di calcio
@@ -20462,377 +21283,148 @@ Acido sorbico
 
 Rosso di barbabietola
 
-”
-
-Luteina
-
-”
-
-Estere dell’acido apocarotenoico
-
 Additivo
 
-300 mg/kg
-300 mg/kg
-300 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-BPF
-
-100 mg/kg
-
+200 mg/kg
+200 mg/kg
+200 mg/kg
 200 mg/kg
 
-100 mg/kg
-
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
 200 mg/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
+
+1 g/kg
+1 g/kg
+300 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+BPF
 
 Livello massimo
 
 unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido, estrusi e espansi; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
-cereali o amido; solo o somma di E 100, 102, 104, 110, 120,
-122, 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e,
-160f e 161b
-unicamente per prodotti salati, secchi, a base di patate,
 cereali o amido
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per prodotti a base di cereali o di patate; solo o
 somma di E 200, 202, 203, 214, 215, 218 e 219; espresso
 come acido libero
-”
-”
+''
+''
 unicamente per prodotti a base di cereali o di patate; solo o
 somma di E 214, 215, 218 e 219
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-124
-
-220
-
-”
-
-”
-
-451
-452
-481
-482
-901
-902
-903
-
-339
-340
-341
-343
-405
-416
-450
-
-311
-312
-319
-320
-338
-
-221
-222
-223
-224
-226
-227
-228
-310
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Trifosfati
-Polifosfati
-Stearoil-2-lattilato di sodio
-Stearoil-2-lattilato di calcio
-Cera d’api
-Cera candelilla
-Cera di carnauba
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Alginato di propan-1,2-diolo
-Gomma karaya
-Difosfati
-
-Gallato di ottile
-Gallato di dodecile
-butilidrochinone terziario
-Butilidrossianisolo
-Acido ortofosforico
-
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Gallato di propile
-
-Biossido di zolfo
-
-Additivo
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-BPF
-BPF
-200 mg/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-3 g/kg
-5 g/kg
-5 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-5 g/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-200 mg/kg
-
-50 mg/kg
-
-Livello massimo
-
+''
+''
+''
 unicamente per prodotti a base di cereali o di patate; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 unicamente per prodotti a base di cereali; solo o somma di
 E 310, 311, 312, 319 e 320; riferito al tenore di materia
 grassa
-”
-”
-”
-”
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
-unicamente per prodotti a base di cereali o di patate
-”
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-solo o somma di E 481 e 482
-”
-unicamente come agente di rivestimento
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Impasti
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-Paste alimentari
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 15.04
 
-”
-”
-”
+128
 
-”
-
-16
-16.01
-”
-”
-”
-”
-”
-”
-”
-
-125
-
-904
-950
-
-”
-”
-
-”
-”
-
-160a
-270
-300
-301
-322
-330
-334
 338
 
-–
+''
 
-202
-203
-–
+''
 
 951
 954
@@ -20847,11 +21439,248 @@ Paste alimentari
 –
 200
 
+451
+452
+481
+482
+901
+902
+903
+904
+950
+
+339
+340
+341
+343
+405
+416
+450
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Aspartame
+Saccarina
+Sucralosio
+Neoesperidina DC
+Sale di aspartame-acesulfame
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti di trasformazione
+Aromatizzanti di affumicatura
+Acido sorbico
+
+Trifosfati
+Polifosfati
+Stearoil-2-lattilato di sodio
+Stearoil-2-lattilato di calcio
+Cera d’api
+Cera candelilla
+Cera di carnauba
+Gommalacca
+Acesulfame K
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Alginato di propan-1,2-diolo
+Gomma karaya
+Difosfati
+
+Acido ortofosforico
+
+Additivo
+
+BPF
+BPF
+BPF
+BPF
+BPF
+0.6 g/kg
+
+500 mg/kg
+100 mg/kg
+200 mg/kg
+50 mg/kg
+500 mg/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+BPF
+BPF
+200 mg/kg
+BPF
+350 mg/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+3 g/kg
+5 g/kg
+5 g/kg
+
+5 g/kg
+
+Livello massimo
+
+da solo o somma di E 200, 202 e 203; espresso come acido
+libero; riferito all’impasto; oltre agli additivi ammessi nel
+prodotto cotto al forno derivatone
+
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+''
+''
+unicamente per prodotti a base di cereali o di patate
+''
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+solo o somma di E 481 e 482
+''
+unicamente come agente di rivestimento
+''
+''
+''
+unicamente per prodotti preconfezionati, salati e secchi,
+aromatizzati, a base di amido o frutta con guscio
+''
+''
+''
+''
+''
+
+Osservazioni
+
+817.022.31
+
+''
+
+Paste alimentari
+Paste alimentari
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+''
+
+''
+
+16
+16.01
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+''
+
+129
+
+202
+203
+–
+
+''
+''
+''
+
+''
+''
+''
+
+575
+–
+
+451
+452
+471
+
+450
+
+339
+340
+341
+343
+426
+
+160a
+270
+300
+301
+322
+330
+334
+338
+
+–
+
 No E
 
 Posizione Derrata alimentare
 
 Additivi
+
+Trifosfati
+Polifosfati
+Mono- e digliceridi degli acidi grassi
+alimentari
+Glucono-delta-lattone
+tutti gli additivi secondo l’allegato 3
+
+Difosfati
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Emicellulosa di soia
 
 Caroteni
 Acido lattico
@@ -20867,272 +21696,7 @@ Sorbato di potassio
 Sorbato di calcio
 Etanolo
 
-Aspartame
-Saccarina
-Sucralosio
-Neoesperidina DC
-Sale di aspartame-acesulfame
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Aromatizzanti di trasformazione
-Aromatizzanti di affumicatura
-Acido sorbico
-
-Gommalacca
-Acesulfame K
-
 Additivo
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-0.6 g/kg
-0.6 g/kg
-15 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-0.6 g/kg
-
-500 mg/kg
-100 mg/kg
-200 mg/kg
-50 mg/kg
-500 mg/kg
-
-BPF
-350 mg/kg
-
-Livello massimo
-
-eccetto paste alimentari secche e fresche
-eccetto paste alimentari secche
-”
-”
-”
-”
-”
-unicamente per tagliatelle; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
-
-da solo o somma di E 200, 202 e 203; espresso come acido
-libero; riferito all’impasto; oltre agli additivi ammessi nel
-prodotto cotto al forno derivatone
-”
-”
-riferito all’impasto; non deve più essere reperibile nel prodotto cotto al forno; oltre agli additivi ammessi nel prodotto
-cotto al forno derivatone
-unicamente se sono ammessi nel prodotto pronto per la
-cottura in forno
-
-”
-unicamente per prodotti preconfezionati, salati e secchi,
-aromatizzati, a base di amido o frutta con guscio
-”
-”
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-339
-340
-341
-343
-426
-
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-
-126
-
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
-
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
-Azorubina
-Ponceau 4R
-Rosso allura AC
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-17
-17.01
-17.02
-
-Difosfati
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Emicellulosa di soia
-
-Additivo
-
-Trifosfati
-Polifosfati
-Mono- e digliceridi degli acidi grassi
-alimentari
-”
-575
-Glucono-delta-lattone
-”
-–
-tutti gli additivi secondo l’allegato 3
-Tofu, tempeh ed altri prodotti a base di proteine vegetali
-Tofu, tempeh
-Prodotti a base di
-100
-Curcumina
-proteine vegetali
-(senza tofu e tempeh)
-”
-101
-Riboflavine
-”
-102
-Tartrazina
-
-451
-452
-471
-
-450
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-additivi non sono ammessi
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-100 mg/l
-BPF
-100 mg/l
-
-”
-eccetto paste alimentari secche e fresche
-
-”
-”
-”
-”
-unicamente per tagliatelle orientali preconfezionati pronti
-per il consumo destinati alla vendita al dettaglio
-unicamente per tagliatelle; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
-eccetto paste alimentari secche
-
-Osservazioni
 
 BPF
 
@@ -21148,104 +21712,84 @@ BPF
 2 g/kg
 10 g/kg
 
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+0.6 g/kg
+0.6 g/kg
+15 g/kg
+
 Livello massimo
+
+''
+eccetto paste alimentari secche e fresche
+
+eccetto paste alimentari secche e fresche
+eccetto paste alimentari secche
+''
+''
+''
+''
+''
+unicamente per tagliatelle; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+''
+''
+''
+''
+unicamente per tagliatelle orientali preconfezionati pronti
+per il consumo destinati alla vendita al dettaglio
+unicamente per tagliatelle; solo o somma di E 338, 339, 340,
+341, 343, 450, 451 e 452; espresso come P2O5
+''
+''
+eccetto paste alimentari secche
+
+''
+''
+riferito all’impasto; non deve più essere reperibile nel
+prodotto cotto al forno; oltre agli additivi ammessi nel
+prodotto cotto al forno derivatone
+unicamente se sono ammessi nel prodotto pronto per la
+cottura in forno
+
+Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-127
-
-142
-
-”
-
-”
-
-221
-222
-223
-224
-226
-227
-228
-959
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-220
-
-160d
+130
 
 160a
 160c
@@ -21259,20 +21803,265 @@ Livello massimo
 150d
 151
 
+142
+
+BPF
+100 mg/l
+
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+
+100 mg/l
+
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+
+BPF
+100 mg/l
+
+100 mg/l
+
+Livello massimo
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+
+Carbone vegetale
+Bruno HT
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
+Azorubina
+Ponceau 4R
+Rosso allura AC
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+''
+
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Additivo
+
+Tofu, tempeh ed altri prodotti a base di proteine vegetali
+Tofu, tempeh
+Prodotti a base di proteine 100
+Curcumina
+vegetali (senza tofu e
+tempeh)
+''
+101
+Riboflavine
+''
+102
+Tartrazina
+
 No E
+
+17
+17.01
+17.02
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+additivi non sono ammessi
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+Osservazioni
+
+817.022.31
+
+''
+''
+
+''
+''
+
+''
+''
+
+''
+''
+
+131
+
+''
+221
 Solfito di sodio
+''
+222
 Bisolfito di sodio
+''
+223
 Metabisolfito di sodio
+''
+224
 Metabisolfito di potassio
+''
+226
 Solfito di calcio
+''
+227
 Bisolfito di calcio
+''
+228
 Bisolfito di potassio
+''
+959
 Neoesperidina DC
+''
+–
+tutti gli additivi secondo l’allegato 3
+Bevanda a base di soia e bevanda a base di cereali
+Bevanda a base di soia
+Bevanda a base di cereali
+Creme e budini
+Creme e budini
+100
+Curcumina
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+18
+18.01
+18.02
+19
+19.01
+
+104
+110
+
+101
+102
+
+160e
+160f
+161b
+162
+163
+170
+171
+172
+220
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Giallo chinolina
+Giallo arancio S
+
+Riboflavine
+Tartrazina
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -21284,23 +22073,29 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Biossido di zolfo
 
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
 Licopina
 
-Carbone vegetale
-Bruno HT
+160d
 
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
+''
 
-Verde S
+''
 
 Additivo
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+150 mg/kg
+50 mg/kg
+
+BPF
+150 mg/kg
+
+150 mg/kg
 
 200 mg/l
 200 mg/l
@@ -21323,101 +22118,129 @@ BPF
 
 100 mg/l
 
-BPF
-BPF
-
-BPF
-100 mg/l
-
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-
-100 mg/l
-
 Livello massimo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 150 mg/kg
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+sono ammessi gli stessi additivi come nelle gazose
+''
 
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente come esaltatore di sapidità
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-128
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+
+132
+
+120
+
+''
+
+''
+
+160e
+160f
+161b
+
+160a
+160b
+160c
+160d
+
+153
+155
 
 150a
 150b
 150c
 150d
+151
 
 142
 
@@ -21432,15 +22255,62 @@ Osservazioni
 
 122
 
-120
+No E
 
-104
-110
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+50 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+150 mg/kg
+
+150 mg/kg
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+BPF
+BPF
+
+50 mg/kg
+150 mg/kg
+
+50 mg/kg
+
+150 mg/kg
+
+Livello massimo
+
+Apocarotenale
+Estere dell’acido apocarotenoico
+Luteina
+
+150 mg/kg
+150 mg/kg
+150 mg/kg
+
+Caroteni
+BPF
+Annatto, bissina, norbissina
+10 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+150 mg/kg
+
+Carbone vegetale
+Bruno HT
 
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
+Nero brillante BN
 
 Blu patentato V
 Indigotina
@@ -21457,196 +22327,94 @@ Azorubina
 
 Cocciniglia
 
-Giallo chinolina
-Giallo arancio S
-
-Riboflavine
-Tartrazina
-
-”
-”
-
-101
-102
-
-”
-”
-
-”
-”
-
 Additivo
 
-”
-–
-tutti gli additivi secondo l’allegato 3
-Bevanda a base di soia e bevanda a base di cereali
-Bevanda a base di soia
-Bevanda a base di cereali
-Creme e budini
-”
-100
-Curcumina
-
-No E
-
-”
-18
-18.01
-18.02
-19
-19.01
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-BPF
-BPF
-BPF
-BPF
-
-150 mg/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-
-50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
-
-BPF
-150 mg/kg
-
-150 mg/kg
-
-Livello massimo
-
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
 massimo 150 mg/kg
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
 massimo 150 mg/kg
-”
+''
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-sono ammessi gli stessi additivi come nelle gazose
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-129
+''
 
-151
+''
 
-”
+''
 
-”
+''
 
-340
+''
 
-”
+''
 
-339
+133
 
-”
-
-338
-
-297
-
-160e
-160f
-161b
 162
 163
 170
@@ -21654,14 +22422,45 @@ Osservazioni
 172
 234
 
-160d
+''
+''
+''
+''
+''
+''
 
-160a
-160b
-160c
+''
+''
+''
+''
+''
+''
 
-153
-155
+''
+
+355
+
+''
+
+343
+
+''
+
+341
+
+''
+
+340
+
+''
+
+339
+
+''
+
+338
+
+297
 
 No E
 
@@ -21669,21 +22468,32 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
+Acido adipico
+
+''
+
+Fosfati di magnesio
+
+''
+
+Fosfati di calcio
+
+''
+
 Fosfati di potassio
 
-”
+''
 
 Fosfati di sodio
 
-”
+''
 
 Acido ortofosforico
 
 Acido fumarico
 
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
 Rosso di barbabietola
 Antociani
 Carbonato di calcio
@@ -21691,18 +22501,21 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Nisina
 
-Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Carbone vegetale
-Bruno HT
-
-Nero brillante BN
-
 Additivo
+
+1 g/kg
+
+6 g/kg
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
 
 3 g/kg
 
@@ -21716,26 +22529,12 @@ Additivo
 
 4 g/kg
 
-150 mg/kg
-150 mg/kg
-150 mg/kg
 BPF
 BPF
 BPF
 BPF
 BPF
 3 mg/kg
-
-150 mg/kg
-
-BPF
-10 mg/kg
-BPF
-
-BPF
-50 mg/kg
-
-150 mg/kg
 
 Livello massimo
 
@@ -21753,89 +22552,110 @@ unicamente per prodotti in polvere; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
 eccetto prodotti in polvere; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
-massimo 150 mg/kg
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per prodotti in polvere; solo o somma di E 338,
+339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
+eccetto prodotti in polvere; solo o somma di E 338, 339,
+340, 341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per prodotti in polvere; solo o somma di E 338,
+339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
+eccetto prodotti in polvere; solo o somma di E 338, 339,
+340, 341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per prodotti in polvere; solo o somma di E 338,
+339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per prodotti simili a gelatine; solo o somma di
+E 355, 356 e 357; espresso come acido libero
+unicamente per prodotti con frutta o aroma di frutta e
+prodotti in polvere; solo o somma di E 355, 356 e 357;
+espresso come acido libero
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+134
 
-”
-”
-”
-”
-”
-”
-”
-”
+356
 
-130
+''
 
-”
+''
 
-”
+473
+474
+475
+477
 
-”
+''
+
+452
+
+''
+
+451
+
+''
 
 363
 405
@@ -21845,26 +22665,13 @@ Osservazioni
 434
 435
 436
+450
 
-”
+''
 
 357
 
-”
-
-356
-
-”
-
-355
-
-”
-
-343
-
-”
-
-341
+''
 
 No E
 
@@ -21880,21 +22687,35 @@ Derrate alimentari e oggetti d'uso
 
 6 g/kg
 
-1 g/kg
-
-6 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
 Livello massimo
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
+
+3 g/kg
+
+7 g/kg
+
+Esteri di saccarosio con gli acidi grassi
+5 g/kg
+Sucrogliceridi
+5 g/kg
+Esteri poliglicerici degli acidi grassi
+2 g/kg
+Esteri del propilenglicole degli acidi grassi 5 g/kg
+
+''
+
+Polifosfati
+
+''
+
+Trifosfati
+
+''
 
 Acido succinico
 6 g/kg
@@ -21910,230 +22731,24 @@ Monopalmitato di poliossietilene sorbitano 3 g/kg
 Monostearato di poliossietilene sorbitano 3 g/kg
 Tristearato di poliossietilene sorbitano
 3 g/kg
+Difosfati
+3 g/kg
 
-”
+''
 
 Adipato di potassio
 
-”
+''
 
 Adipato di sodio
-
-”
-
-Acido adipico
-
-”
-
-Fosfati di magnesio
-
-”
-
-Fosfati di calcio
-
-”
 
 Additivo
 
 solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
-
-unicamente per ripieni, glassature e le coperture
-
-unicamente per prodotti in polvere; solo o somma di E 338,
-339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-eccetto prodotti in polvere; solo o somma di E 338, 339,
-340, 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per prodotti in polvere; solo o somma di E 338,
-339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-eccetto prodotti in polvere; solo o somma di E 338, 339,
-340, 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per prodotti in polvere; solo o somma di E 338,
-339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per prodotti simili a gelatine; solo o somma di
-E 355, 356 e 357; espresso come acido libero
-unicamente per prodotti con frutta o aroma di frutta e
-prodotti in polvere; solo o somma di E 355, 356 e 357;
-espresso come acido libero
-unicamente per prodotti simili a gelatine; solo o somma di
-E 355, 356 e 357; espresso come acido libero
-unicamente per prodotti con frutta o aroma di frutta e
-prodotti in polvere; solo o somma di E 355, 356 e 357;
-espresso come acido libero
-unicamente per prodotti simili a gelatine; solo o somma di
-E 355, 356 e 357; espresso come acido libero
-unicamente per prodotti con frutta o aroma di frutta e
-prodotti in polvere; solo o somma di E 355, 356 e 357;
-espresso come acido libero
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-131
-
-450
-
-”
-
-”
-
-481
-482
-483
-491
-492
-493
-494
-495
-957
-–
-–
-–
-–
-–
-–
-
-473
-474
-475
-477
-
-”
-
-452
-
-”
-
-451
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Esteri di saccarosio con gli acidi grassi
-Sucrogliceridi
-Esteri poliglicerici degli acidi grassi
-Esteri del propilenglicole degli acidi
-grassi
-Stearoil-2-lattilato di sodio
-Stearoil-2-lattilato di calcio
-Tartrato di stearile
-Monostearato di sorbitano
-Tristearato di sorbitano
-Monolaurato di sorbitano
-Monooleato di sorbitano
-Monopalmitato di sorbitano
-Taumatina
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Etilvanillina
-Etilmaltolo
-
-”
-
-Polifosfati
-
-”
-
-Trifosfati
-
-”
-
-Difosfati
-
-Additivo
-
-solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
-unicamente come esaltatore di sapidità
-
-nella materia secca
-”
-
-BPF
-BPF
-BPF
-400 mg/kg
-200 mg/kg
-
-solo o somma di E 481 e 482
-”
-
+''
+''
+''
+''
 eccetto prodotti in polvere; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
 unicamente per prodotti in polvere; solo o somma di E 338,
@@ -22147,7 +22762,111 @@ eccetto prodotti in polvere; solo o somma di E 338, 339,
 unicamente per prodotti in polvere; solo o somma di E 338,
 339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
 solo o somma di E 473 e 474
-”
+''
+
+unicamente per ripieni, glassature e le coperture
+
+unicamente per prodotti simili a gelatine; solo o somma di
+E 355, 356 e 357; espresso come acido libero
+unicamente per prodotti con frutta o aroma di frutta e
+prodotti in polvere; solo o somma di E 355, 356 e 357;
+espresso come acido libero
+unicamente per prodotti simili a gelatine; solo o somma di
+E 355, 356 e 357; espresso come acido libero
+unicamente per prodotti con frutta o aroma di frutta e
+prodotti in polvere; solo o somma di E 355, 356 e 357;
+espresso come acido libero
+
+Osservazioni
+
+817.022.31
+
+''
+''
+''
+
+''
+''
+''
+
+135
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+902
+903
+904
+
+Cera candelilla
+Cera di carnauba
+Gommalacca
+
+BPF
+200 mg/kg
+BPF
+
+817.022.31
+
+unicamente per uva da tavola e litchi freschi; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; misurati nelle
+parti commestibili e espresso come SO2
+''
+''
+''
+''
+''
+''
+''
+unicamente per il trattamento di superficie di agrumi
+unicamente per il trattamento di superficie
+''
+unicamente per il trattamento di superficie di mele, ananas,
+pere, meloni, pesche e agrumi
+''
+''
+''
+
+nella materia secca
+''
+
+BPF
+BPF
+BPF
+400 mg/kg
+200 mg/kg
+10 mg/kg
+
+solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
+''
+unicamente come esaltatore di sapidità
+
+solo o somma di E 481 e 482
+''
 
 Osservazioni
 
@@ -22161,163 +22880,7 @@ Osservazioni
 5 g/kg
 5 mg/kg
 
-5 g/kg
-5 g/kg
-2 g/kg
-5 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
-
-7 g/kg
-
-3 g/kg
-
 Livello massimo
-
-817.022.31
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-
-”
-Frutta e verdura, cruda,
-più o meno pronta per
-essere cucinata
-”
-
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-
-”
-20.02
-
-”
-
-”
-
-132
-
-”
-
-220
-
-Frutta e verdura
-Frutta
-
-20
-20.01
-
-221
-
-”
-
-”
-
-914
-220
-
-912
-
-902
-903
-904
-905
-
-221
-222
-223
-224
-226
-227
-228
-445
-473
-474
-901
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-10 mg/kg
-
-Livello massimo
-
-Solfito di sodio
-
-”
-
-”
-
-Cera polietilenica ossidata
-Biossido di zolfo
-
-Esteri dell’acido montanico
-
-Cera candelilla
-Cera di carnauba
-Gommalacca
-Cera microcristallina
-
-800 mg/kg
-
-50 mg/kg
-
-300 mg/kg
-
-BPF
-800 mg/kg
-
-BPF
-
-BPF
-200 mg/kg
-BPF
-BPF
 
 Solfito di sodio
 10 mg/kg
@@ -22343,129 +22906,89 @@ BPF
 
 Biossido di zolfo
 
-Additivo
+220
 
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-
-unicamente per uva da tavola e litchi freschi; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; misurati nelle
-parti commestibili e espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-unicamente per il trattamento di superficie di agrumi
-unicamente per il trattamento di superficie
-”
-unicamente per il trattamento di superficie di mele, ananas,
-pere, meloni, pesche e agrumi
-”
-”
-”
-unicamente per il trattamento di superficie di avocadi,
-manghi, meloni, melograni
-unicamente per il trattamento di superficie di ananas, avocadi, manghi, meloni, melograni, agrumi
-”
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-133
-
-”
-
-”
-
-”
-
-”
-
-”
-
-226
-
-”
-
-”
-
-224
-
-”
-
-”
-
-223
-
-”
-
-”
-
+221
 222
+223
+224
+226
+227
+228
+445
+473
+474
+901
 
-”
+Stearoil-2-lattilato di sodio
+Stearoil-2-lattilato di calcio
+Tartrato di stearile
+Monostearato di sorbitano
+Tristearato di sorbitano
+Monolaurato di sorbitano
+Monooleato di sorbitano
+Monopalmitato di sorbitano
+Taumatina
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Etilvanillina
+Etilmaltolo
+
+481
+482
+483
+491
+492
+493
+494
+495
+957
+–
+–
+–
+–
+–
+–
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Frutta e verdura
+Frutta
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+20
+20.01
+
+Additivo
 
 No E
 
@@ -22473,185 +22996,95 @@ Posizione Derrata alimentare
 
 Additivi
 
-”
+''
 
-”
+''
+Frutta e verdura, cruda,
+più o meno pronta per
+essere cucinata
+''
 
-Solfito di calcio
+''
 
-”
+''
 
-”
+''
 
-Metabisolfito di potassio
+''
 
-”
+''
 
-”
+''
 
-Metabisolfito di sodio
+''
 
-”
+''
 
-”
+''
 
-Bisolfito di sodio
+''
 
-”
+''
 
-”
+''
+20.02
 
-Additivo
+''
 
-50 mg/kg
+''
 
-300 mg/kg
+''
 
-800 mg/kg
+''
 
-50 mg/kg
+''
 
-300 mg/kg
+''
 
-800 mg/kg
+''
 
-50 mg/kg
+''
 
-300 mg/kg
+''
 
-800 mg/kg
+''
 
-50 mg/kg
+136
 
-300 mg/kg
+''
 
-800 mg/kg
+905
 
-50 mg/kg
+''
 
-300 mg/kg
+''
 
-Livello massimo
+''
 
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di rafano; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per polpa di cipolla, di scalogno e aglio; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per patate pelate; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
+''
 
-Osservazioni
+223
 
-817.022.31
+''
 
-”
+''
 
-”
+222
 
-”
+''
 
-”
+''
 
-”
+221
 
-”
-296
-”
-300
-”
-301
-”
-302
-”
-330
-”
-331
-”
-332
-”
-333
-”
-440
-”
-509
-Preparazioni di frutta e 101
-verdura (escluse le
-preparazioni menzionate
-specificamente)
-”
-160a
-”
-200
+''
 
-”
+''
 
-”
+914
+220
 
-”
-
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-20.03
-
-134
-
-”
-”
-
-227
-
-”
-
-”
-
-”
-
-”
-
-228
-
-”
-
-”
+912
 
 No E
 
@@ -22659,8 +23092,207 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Caroteni
-Acido sorbico
+''
+
+''
+
+Metabisolfito di sodio
+
+''
+
+''
+
+Bisolfito di sodio
+
+''
+
+''
+
+Solfito di sodio
+
+''
+
+''
+
+Cera polietilenica ossidata
+Biossido di zolfo
+
+Esteri dell’acido montanico
+
+Cera microcristallina
+
+Additivo
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+BPF
+800 mg/kg
+
+BPF
+
+BPF
+
+Livello massimo
+
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+
+unicamente per il trattamento di superficie di avocadi,
+manghi, meloni, melograni
+unicamente per il trattamento di superficie di ananas,
+avocadi, manghi, meloni, melograni, agrumi
+''
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+
+137
+
+224
+
+''
+
+''
+
+296
+300
+301
+302
+330
+331
+
+''
+
+''
+
+228
+
+''
+
+''
+
+227
+
+''
+
+''
+
+226
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
 
 Acido malico
 Acido ascorbico
@@ -22668,40 +23300,51 @@ Ascorbato di sodio
 Ascorbato di calcio
 Acido citrico
 Citrati di sodio
-Citrati di potassio
-Citrati di calcio
-Pectine
-Cloruro di calcio
-Riboflavine
 
-”
+''
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
 
-”
+''
 
 Bisolfito di calcio
+
+''
+
+''
+
+Solfito di calcio
+
+''
+
+''
+
+Metabisolfito di potassio
 
 Additivo
 
 BPF
-2 g/kg
+BPF
+BPF
+BPF
+BPF
+BPF
 
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
+
+50 mg/kg
+
+300 mg/kg
+
+800 mg/kg
 
 50 mg/kg
 
@@ -22717,13 +23360,20 @@ BPF
 
 Livello massimo
 
-”
-unicamente per l’impasto di patate e le patate prearrostite;
-da solo o somma di E 200, 202 e 203; espresso come acido
-libero
-
-unicamente per prodotti a base di patate
-
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di rafano; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per polpa di cipolla, di scalogno e aglio; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per patate pelate; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
 unicamente per polpa di rafano; solo o somma di E 220,
 221, 222, 223, 224, 226, 227 e 228; espresso come SO2
 unicamente per polpa di cipolla, di scalogno e aglio; solo o
@@ -22744,527 +23394,72 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-”
-
-”
-
-”
-
-135
-
-”
-
-”
-
-”
-
-”
-
-203
-
-”
-
-”
-
-”
-
-202
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-Sorbato di calcio
-
-”
-
-”
-
-”
-
-Sorbato di potassio
-
-”
-
-”
-
-”
-
-Additivo
-
-1 g/kg
-
-2 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-1 g/kg
-
-Livello massimo
-
-unicamente per le salse a base di frutta, le preparazioni di
-frutti e di verdura (le conserve di concentrato di polpa, le
-spume, le composte, le insalate e i prodotti affini); da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-unicamente per le preparazioni a base di olive; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
-E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
-acidi liberi
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per l’impasto di patate e le patate prearrostite;
-da solo o somma di E 200, 202 e 203; espresso come acido
-libero
-unicamente per le salse a base di frutta, le preparazioni di
-frutti e di verdura (le conserve di concentrato di polpa, le
-spume, le composte, le insalate e i prodotti affini); da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-unicamente per le preparazioni a base di olive; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
-E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
-acidi liberi
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per l’impasto di patate e le patate prearrostite;
-da solo o somma di E 200, 202 e 203; espresso come acido
-libero
-unicamente per le salse a base di frutta, le preparazioni di
-frutti e di verdura (le conserve di concentrato di polpa, le
-spume, le composte, le insalate e i prodotti affini); da solo o
-somma di E 200, 202 e 203; espresso come acido libero
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-136
-
-”
-
-”
-
-”
-
-”
-
-220
-
-”
-
-213
-
-”
-
-212
-
-”
-
-211
-
-”
-
-210
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Biossido di zolfo
-
-”
-
-Benzoato di calcio
-
-”
-
-Benzoato di potassio
-
-”
-
-Benzoato di sodio
-
-”
-
-Acido benzoico
-
-”
-
-”
-
-Additivo
-
-100 mg/kg
-
-800 mg/l
-
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-0.5 g/kg
-
-1.5 g/kg
-
-1 g/kg
-
-Livello massimo
-
-unicamente per le preparazioni a base di olive; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
-E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
-acidi liberi
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per le preparazioni a base di olive; solo o
-somma di E 210, 211, 212 e 213; espresso come acido libero
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per le preparazioni a base di olive; solo o
-somma di E 210, 211, 212 e 213; espresso come acido libero
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per le preparazioni a base di olive; solo o
-somma di E 210, 211, 212 e 213; espresso come acido libero
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per le preparazioni a base di olive; solo o
-somma di E 210, 211, 212 e 213; espresso come acido libero
-unicamente per le insalate da «traiteur»; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
-liberi
-unicamente per il gelatinizzante liquido per la frutta e la
-pectina liquida per la vendita al consumatore finale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per le patate lavorate, gli impasti di patate e le
-farciture per pasticci a base di frutti; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-137
-
-”
-
-”
-
-”
-
-”
-
-”
-
-223
-
-”
-
-”
-
-222
-
-”
-
-”
-
-221
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-Metabisolfito di sodio
-
-”
-
-”
-
-Bisolfito di sodio
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-Additivo
-
-50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-800 mg/l
-
-50 mg/kg
-
-Livello massimo
-
-unicamente per i tipi di verdura bianchi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per il gelatinizzante liquido per la frutta e la
-pectina liquida per la vendita al consumatore finale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per le patate lavorate, gli impasti di patate e le
-farciture per pasticci a base di frutti; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per i tipi di verdura bianchi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per il gelatinizzante liquido per la frutta e la
-pectina liquida per la vendita al consumatore finale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per le patate lavorate, gli impasti di patate e le
-farciture per pasticci a base di frutti; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per i tipi di verdura bianchi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per il gelatinizzante liquido per la frutta e la
-pectina liquida per la vendita al consumatore finale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per le patate lavorate, gli impasti di patate e le
-farciture per pasticci a base di frutti; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per i tipi di verdura bianchi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
+''
 
 138
 
-224
+''
 
-”
+''
 
-”
+202
 
-228
+''
 
-”
+''
 
-”
+''
 
-227
+160a
+200
 
-”
+332
+333
+440
+509
+101
 
-”
+''
+''
+''
+''
+Preparazioni di frutta e
+verdura (escluse le
+preparazioni menzionate
+specificamente)
+''
+''
 
-226
+''
+''
+''
+''
+20.03
 
-”
-
-”
+''
+''
 
 No E
 
@@ -23272,25 +23467,493 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Bisolfito di potassio
+''
 
-”
+''
 
-”
+Sorbato di potassio
+
+''
+
+''
+
+''
+
+Caroteni
+Acido sorbico
+
+Citrati di potassio
+Citrati di calcio
+Pectine
+Cloruro di calcio
+Riboflavine
+
+Additivo
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+BPF
+2 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+
+Livello massimo
+
+''
+unicamente per l’impasto di patate e le patate prearrostite;
+da solo o somma di E 200, 202 e 203; espresso come acido
+libero
+unicamente per le salse a base di frutta, le preparazioni di
+frutti e di verdura (le conserve di concentrato di polpa, le
+spume, le composte, le insalate e i prodotti affini); da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per le preparazioni a base di olive; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
+E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
+acidi liberi
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per l’impasto di patate e le patate prearrostite;
+da solo o somma di E 200, 202 e 203; espresso come acido
+libero
+unicamente per le salse a base di frutta, le preparazioni di
+frutti e di verdura (le conserve di concentrato di polpa, le
+spume, le composte, le insalate e i prodotti affini); da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per le preparazioni a base di olive; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
+E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
+acidi liberi
+
+unicamente per prodotti a base di patate
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+139
+
+''
+
+''
+
+''
+
+213
+
+''
+
+212
+
+''
+
+211
+
+''
+
+210
+
+''
+
+''
+
+''
+
+203
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+Benzoato di calcio
+
+''
+
+Benzoato di potassio
+
+''
+
+Benzoato di sodio
+
+''
+
+Acido benzoico
+
+''
+
+''
+
+''
+
+Sorbato di calcio
+
+''
+
+Additivo
+
+0.5 g/kg
+
+1.5 g/kg
+
+0.5 g/kg
+
+1.5 g/kg
+
+0.5 g/kg
+
+1.5 g/kg
+
+0.5 g/kg
+
+1.5 g/kg
+
+1 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1.5 g/kg
+
+Livello massimo
+
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per l’impasto di patate e le patate prearrostite;
+da solo o somma di E 200, 202 e 203; espresso come acido
+libero
+unicamente per le salse a base di frutta, le preparazioni di
+frutti e di verdura (le conserve di concentrato di polpa, le
+spume, le composte, le insalate e i prodotti affini); da solo o
+somma di E 200, 202 e 203; espresso come acido libero
+unicamente per le preparazioni a base di olive; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; somma di
+E 210, 211, 212 e 213 al massimo 0,5 g/kg; espresso come
+acidi liberi
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per le preparazioni a base di olive; solo o
+somma di E 210, 211, 212 e 213; espresso come acido libero
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per le preparazioni a base di olive; solo o
+somma di E 210, 211, 212 e 213; espresso come acido libero
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per le preparazioni a base di olive; solo o
+somma di E 210, 211, 212 e 213; espresso come acido libero
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per le preparazioni a base di olive; solo o
+somma di E 210, 211, 212 e 213; espresso come acido libero
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+140
+
+''
+
+''
+
+''
+
+''
+
+''
+
+222
+
+''
+
+''
+
+221
+
+''
+
+''
+
+220
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+''
+
+Bisolfito di sodio
+
+''
+
+''
+
+Solfito di sodio
+
+''
+
+''
+
+Biossido di zolfo
+
+''
+
+Additivo
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+800 mg/l
+
+1.5 g/kg
+
+Livello massimo
+
+unicamente per le insalate da «traiteur»; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acidi
+liberi
+unicamente per il gelatinizzante liquido per la frutta e la
+pectina liquida per la vendita al consumatore finale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per le patate lavorate, gli impasti di patate e le
+farciture per pasticci a base di frutti; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per i tipi di verdura bianchi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per il gelatinizzante liquido per la frutta e la
+pectina liquida per la vendita al consumatore finale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per le patate lavorate, gli impasti di patate e le
+farciture per pasticci a base di frutti; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per i tipi di verdura bianchi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per il gelatinizzante liquido per la frutta e la
+pectina liquida per la vendita al consumatore finale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per le patate lavorate, gli impasti di patate e le
+farciture per pasticci a base di frutti; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per i tipi di verdura bianchi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+141
+
+223
+
+''
+
+''
+
+227
+
+''
+
+''
+
+226
+
+''
+
+''
+
+224
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
 
 Bisolfito di calcio
 
-”
+''
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
-”
+''
 
 Metabisolfito di potassio
+
+''
+
+''
+
+Metabisolfito di sodio
 
 Additivo
 
@@ -23355,65 +24018,59 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-139
+142
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-340
-
-”
+''
 
 339
 
-”
+''
 
 300
 301
@@ -23424,23 +24081,23 @@ Osservazioni
 333
 338
 
-”
+''
+
+''
+
+228
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-”
-
-Fosfati di potassio
-
-”
+Derrate alimentari e oggetti d'uso
 
 Fosfati di sodio
 
-”
+''
 
 Acido ascorbico
 Ascorbato di sodio
@@ -23451,17 +24108,17 @@ Citrati di potassio
 Citrati di calcio
 Acido ortofosforico
 
-”
+''
 
-”
+''
+
+Bisolfito di potassio
+
+''
+
+''
 
 Additivo
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
 
 5 g/kg
 
@@ -23480,6 +24137,12 @@ BPF
 
 100 mg/kg
 
+800 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
 Livello massimo
 
 unicamente per le patate lavorate, gli impasti di patate e le
@@ -23488,13 +24151,23 @@ farciture per pasticci a base di frutti; solo o somma di E 220,
 unicamente per i tipi di verdura bianchi; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
+unicamente per il gelatinizzante liquido per la frutta e la
+pectina liquida per la vendita al consumatore finale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per le patate lavorate, gli impasti di patate e le
+farciture per pasticci a base di frutti; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per i tipi di verdura bianchi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
 unicamente per composta di frutta
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 unicamente per prodotti a base di patate (quelli congelati,
 surgelati, refrigerati e seccati compresi) non ché le patate
 prefritte, congelate o surgelate; solo o somma di E 338, 339,
@@ -23506,70 +24179,54 @@ unicamente per prodotti a base di patate (quelli congelati,
 surgelati, refrigerati e seccati compresi) non ché le patate
 prefritte, congelate o surgelate; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per glassature di prodotti a base di verdura; solo
-o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-unicamente per prodotti a base di patate (quelli congelati,
-surgelati, refrigerati e seccati compresi) non ché le patate
-prefritte, congelate o surgelate; solo o somma di E 338, 339,
-340, 341, 343, 450, 451 e 452; espresso come P2O5
-unicamente per glassature di prodotti a base di verdura; solo
-o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
+''
+''
 
-140
+143
 
-341
+''
 
-”
+''
 
-”
-
-”
-
-451
-
-”
+''
 
 440
 450
@@ -23577,23 +24234,23 @@ Osservazioni
 405
 426
 
-”
+''
 
 343
 
-”
+''
+
+341
+
+''
+
+340
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-”
-
-Trifosfati
-
-”
+Additivi
 
 Pectine
 Difosfati
@@ -23601,21 +24258,21 @@ Difosfati
 Alginato di propan-1,2-diolo
 Emicellulosa di soia
 
-”
+''
 
 Fosfati di magnesio
 
-”
+''
 
 Fosfati di calcio
 
+''
+
+Fosfati di potassio
+
+''
+
 Additivo
-
-4 g/kg
-
-5 g/kg
-
-4 g/kg
 
 BPF
 5 g/kg
@@ -23631,6 +24288,12 @@ BPF
 
 5 g/kg
 
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
 Livello massimo
 
 unicamente per prodotti a base di patate preconfezionati
@@ -23640,6 +24303,7 @@ unicamente per prodotti a base di patate (quelli congelati,
 surgelati, refrigerati e seccati compresi) non ché le patate
 prefritte, congelate o surgelate; solo o somma di E 338, 339,
 340, 341, 343, 450, 451 e 452; espresso come P2O5
+
 unicamente per glassature di prodotti a base di verdura; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
@@ -23650,7 +24314,6 @@ prefritte, congelate o surgelate; solo o somma di E 338, 339,
 unicamente per glassature di prodotti a base di verdura; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-
 unicamente per prodotti a base di patate (quelli congelati,
 surgelati, refrigerati e seccati compresi) non ché le patate
 prefritte, congelate o surgelate; solo o somma di E 338, 339,
@@ -23670,118 +24333,96 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+
+''
+
+''
+
+''
 509
-”
+''
 950
-”
+''
 951
-”
+''
 954
-”
+''
 955
-”
+''
 959
-”
+''
 962
-”
+''
 –
-”
+''
 –
-”
+''
 –
-”
+''
 –
 Frutta e verdura, candita, 100
 cristallizzata o glassata
-”
+''
 101
-”
+''
 102
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 20.04
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+144
 
-141
+''
+''
 
-”
-”
+''
+
+''
+
+''
+
+104
+
+''
 
 452
 
-”
+''
 
-”
-
-131
-132
-133
-
-104
-110
-120
-122
-124
-127
-129
-
-”
+451
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-Blu patentato V
-Indigotina
-Blu brillante FCF
+Derrate alimentari e oggetti d'uso
 
 Giallo chinolina
-Giallo arancio S
-Cocciniglia
-Azorubina
-Ponceau 4R
-Eritrosina
-Rosso allura AC
 
 Riboflavine
 Tartrazina
@@ -23799,22 +24440,18 @@ Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Curcumina
 
-”
+''
 
 Polifosfati
 
+''
+
+Trifosfati
+
+''
+
 Additivo
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
 200 mg/kg
 
 BPF
@@ -23837,25 +24474,31 @@ BPF
 
 5 g/kg
 
+4 g/kg
+
+5 g/kg
+
+4 g/kg
+
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-unicamente per ciliege
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
+unicamente per glassature di prodotti a base di verdura; solo
+o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+unicamente per prodotti a base di patate (quelli congelati,
+surgelati, refrigerati e seccati compresi) non ché le patate
+prefritte, congelate o surgelate; solo o somma di E 338, 339,
+340, 341, 343, 450, 451 e 452; espresso come P2O5
+unicamente per glassature di prodotti a base di verdura; solo
+o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
 unicamente per prodotti a base di patate (quelli congelati,
 surgelati, refrigerati e seccati compresi) non ché le patate
 prefritte, congelate o surgelate; solo o somma di E 338, 339,
@@ -23865,97 +24508,95 @@ o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
 unicamente per composta di frutta
 unicamente per insalate da «traiteur»
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 eccetto composta di frutta
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+145
 
-”
-”
-”
-”
-”
+110
+120
+122
+124
+127
+129
 
-142
+''
+''
+''
+''
+''
+''
 
-140
-141
-
-”
-”
-
-”
-”
-
-202
-203
-210
-211
-212
+''
+''
+''
+''
+''
+''
 
 160e
 160f
@@ -23963,14 +24604,10 @@ Osservazioni
 162
 163
 170
-171
-172
-200
-
-160d
 
 160a
 160c
+160d
 
 153
 155
@@ -23983,17 +24620,43 @@ Osservazioni
 
 142
 
+131
+132
+133
+140
+141
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
 
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
+BPF
+200 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
+Livello massimo
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -24001,14 +24664,19 @@ Luteina
 Rosso di barbabietola
 Antociani
 Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido sorbico
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+BPF
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+200 mg/kg
 
 Carbone vegetale
 Bruno HT
@@ -24019,63 +24687,28 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
+Blu patentato V
+Indigotina
+Blu brillante FCF
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
+Giallo arancio S
+Cocciniglia
+Azorubina
+Ponceau 4R
+Eritrosina
+Rosso allura AC
+
 Additivo
 
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-200 mg/kg
-
-BPF
-BPF
-
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-200 mg/kg
-
-BPF
-BPF
-
-Livello massimo
-
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-”
-”
-”
-”
-”
-
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -24085,91 +24718,94 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+''
+''
+''
+''
+unicamente per ciliege
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
 Conserve di frutta e
 verdura
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 20.05
 
-”
-”
+146
 
-”
-”
-”
-”
-”
+171
+172
+200
 
-143
+''
+''
+''
 
-213
-220
-
-”
-”
-
-”
-”
-
-104
-110
-120
-122
-124
-
-101
-102
+''
+''
+''
 
 521
 522
@@ -24192,20 +24828,19 @@ verdura
 228
 481
 
+202
+203
+210
+211
+212
+213
+220
+
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
-Azorubina
-Ponceau 4R
-
-Riboflavine
-Tartrazina
+Derrate alimentari e oggetti d'uso
 
 Solfato di alluminio e sodio
 Solfato di alluminio e potassio
@@ -24228,19 +24863,19 @@ Bisolfito di calcio
 Bisolfito di potassio
 Stearoil-2-lattilato di sodio
 
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+Benzoato di sodio
+Benzoato di potassio
 Benzoato di calcio
 Biossido di zolfo
 
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido sorbico
+
 Additivo
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-BPF
-200 mg/kg
 
 BPF
 BPF
@@ -24264,121 +24899,117 @@ BPF
 2 g/kg
 
 1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
 100 mg/kg
+
+BPF
+BPF
+1 g/kg
 
 Livello massimo
 
 unicamente per conserve di frutti rossi; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per conserve di frutti rossi
-unicamente per conserve di frutti rossi; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
 
-”
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+''
+''
+''
+''
+''
+''
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 unicamente per mostarda di frutta; solo o somma di E 481 e
 482
-”
+''
 solo o somma di E 520, 521, 522 e 523; espresso come
 alluminio
-”
-”
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+147
 
-”
-”
+101
+102
 
-”
+''
+''
 
-”
-”
-
-144
-
-127
-”
-
-”
-”
-
-”
-”
-
-160e
-160f
-
-160d
-
-160a
-160c
+''
+''
 
 153
-155
 
 150a
 150b
@@ -24396,22 +25027,21 @@ Osservazioni
 
 129
 
+104
+110
+120
+122
+124
+127
+''
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
+Additivi
 
 Carbone vegetale
-Bruno HT
 
 Caramello semplice
 Caramello solfito-caustico
@@ -24429,21 +25059,20 @@ Verde S
 
 Rosso allura AC
 
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
+Azorubina
+Ponceau 4R
 Eritrosina
-”
+''
+
+Riboflavine
+Tartrazina
 
 Additivo
 
-200 mg/kg
-200 mg/kg
-
-200 mg/kg
-
 BPF
-BPF
-
-BPF
-200 mg/kg
 
 BPF
 BPF
@@ -24461,92 +25090,130 @@ BPF
 
 200 mg/kg
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 200 mg/kg
 150 mg/kg
+
+BPF
+200 mg/kg
 
 Livello massimo
 
 unicamente per conserve di frutti rossi; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
+unicamente per conserve di frutti rossi
+''
+''
+''
+unicamente per conserve di frutti rossi; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+unicamente per conserve di frutti rossi
 
-unicamente per conserve di frutti rossi; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per conserve di frutti rossi
-”
-”
-”
-unicamente per conserve di frutti rossi; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per conserve di frutti rossi
 unicamente per conserve di frutti rossi; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per conserve di frutti rossi
-”
-
+''
+''
+''
+''
+''
 unicamente per ciliege da cocktail
 unicamente per ciliege Bigarreaux in sciroppo e per
 cocktails di frutta
 unicamente per conserve di frutti rossi; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 unicamente per conserve di frutti rossi
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+148
 
-”
+155
 
-”
+''
 
-”
+''
 
-145
+223
 
+''
+
+222
+
+''
+
+221
+
+''
+
+160e
+160f
 161b
 162
 163
@@ -24555,68 +25222,34 @@ Osservazioni
 172
 220
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-226
-
-”
-
-224
-
-”
-
-223
-
-”
-
-222
-
-”
-
-221
-
-”
+160a
+160c
+160d
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Solfito di calcio
+200 mg/kg
 
-”
-
-Metabisolfito di potassio
-
-”
+Livello massimo
 
 Metabisolfito di sodio
 
-”
+''
 
 Bisolfito di sodio
 
-”
+''
 
 Solfito di sodio
 
-”
+''
 
+Apocarotenale
+Estere dell’acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -24624,16 +25257,6 @@ Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 Biossido di zolfo
-
-Additivo
-
-250 mg/kg
-
-100 mg/kg
-
-250 mg/kg
-
-100 mg/kg
 
 250 mg/kg
 
@@ -24648,6 +25271,8 @@ Additivo
 100 mg/kg
 
 200 mg/kg
+200 mg/kg
+200 mg/kg
 BPF
 BPF
 BPF
@@ -24655,24 +25280,32 @@ BPF
 BPF
 250 mg/kg
 
-Livello massimo
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+200 mg/kg
 
-”
+Bruno HT
+
+Additivo
+
+unicamente per conserve di frutti rossi; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per conserve di frutti rossi
-”
-”
-”
-”
-unicamente per limoni affettati; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per patate, ciliege a polpa bianca, frutta
-essiccata reidratata e litchi; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per limoni affettati; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per patate, ciliege a polpa bianca, frutta
-essiccata reidratata e litchi; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
+''
+unicamente per conserve di frutti rossi; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+unicamente per conserve di frutti rossi
+''
+''
+''
+''
 unicamente per limoni affettati; solo o somma di E 220, 221,
 222, 223, 224, 226, 227 e 228; espresso come SO2
 unicamente per patate, ciliege a polpa bianca, frutta
@@ -24695,73 +25328,69 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-146
+''
 
-”
+''
 
-”
+''
 
-”
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+149
+
+''
+
+''
+
+''
 
 260
 261
@@ -24774,30 +25403,28 @@ Osservazioni
 302
 325
 326
-327
-330
-331
-332
-333
-334
-335
-336
-337
-385
 
-”
+''
 
 228
 
-”
+''
 
 227
+
+''
+
+226
+
+''
+
+224
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
 
 Acido acetico
 Acetato di potassio
@@ -24810,25 +25437,24 @@ Ascorbato di sodio
 Ascorbato di calcio
 Lattato di sodio
 Lattato di potassio
-Lattato di calcio
-Acido citrico
-Citrati di sodio
-Citrati di potassio
-Citrati di calcio
-Acido tartarico, L(+)Tartrati di sodio
-Tartrati di potassio
-Tartrato di sodio e di potassio
-Calcio disodico EDTA
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
 
 Bisolfito di calcio
 
-”
+''
+
+Solfito di calcio
+
+''
+
+Metabisolfito di potassio
+
+''
 
 Additivo
 
@@ -24843,15 +25469,13 @@ BPF
 BPF
 BPF
 BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
+
+100 mg/kg
+
+250 mg/kg
+
+100 mg/kg
+
 250 mg/kg
 
 100 mg/kg
@@ -24866,8 +25490,16 @@ BPF
 
 Livello massimo
 
-unicamente per leguminose e carciofi
-
+unicamente per patate, ciliege a polpa bianca, frutta
+essiccata reidratata e litchi; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per limoni affettati; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per patate, ciliege a polpa bianca, frutta
+essiccata reidratata e litchi; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per limoni affettati; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
 unicamente per patate, ciliege a polpa bianca, frutta
 essiccata reidratata e litchi; solo o somma di E 220, 221,
 222, 223, 224, 226, 227 e 228; espresso come SO2
@@ -24886,50 +25518,39 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-
-”
-
-147
-
-202
-
-”
+150
 
 150a
 150b
 150c
 150d
 160a
-162
-163
-200
 
 140
 141
 
+327
+330
+331
+332
+333
+334
+335
+336
+337
+385
 509
 512
 575
@@ -24945,52 +25566,68 @@ Osservazioni
 –
 101
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Frutta e verdura
-sott’aceto, sott’olio
-o in salamoia
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Frutta e verdura sott'
+aceto, sott'olio o in
+salamoia
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 20.06
 
-”
-”
+''
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-Sorbato di potassio
-
-”
+Derrate alimentari e oggetti d'uso
 
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
@@ -25000,10 +25637,16 @@ Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
 Caroteni
-Rosso di barbabietola
-Antociani
-Acido sorbico
 
+Lattato di calcio
+Acido citrico
+Citrati di sodio
+Citrati di potassio
+Citrati di calcio
+Acido tartarico, L(+)Tartrati di sodio
+Tartrati di potassio
+Tartrato di sodio e di potassio
+Calcio disodico EDTA
 Cloruro di calcio
 Cloruro stannoso II
 Glucono-delta-lattone
@@ -25021,22 +25664,25 @@ Riboflavine
 
 Additivo
 
-1 g/kg
-
-2 g/kg
-
 BPF
 BPF
 BPF
 BPF
 BPF
-BPF
-BPF
-1 g/kg
 
 BPF
 BPF
 
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+250 mg/kg
 BPF
 25 mg/kg
 BPF
@@ -25054,159 +25700,154 @@ BPF
 
 Livello massimo
 
-”
-”
-”
-”
-”
-”
-”
-unicamente per olive; solo o somma di E 200, 202, 203, 210,
-211, 212 e 213; espresso come acido libero
-unicamente per verdura (senza olive); solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
-unicamente per olive; solo o somma di E 200, 202, 203, 210,
-211, 212 e 213; espresso come acido libero
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
 unicamente per verdura senza olive
 
 unicamente per conserve agro-dolci
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
 unicamente per asparagi bianchi; calcolato come stagno
+
+unicamente per leguminose e carciofi
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-148
+151
 
-”
+162
+163
+200
 
-”
+''
+''
+''
 
-”
-
-”
-
-220
-
-”
+''
+''
+''
 
 213
 
-”
+''
 
 212
 
-”
+''
 
 211
 
-”
+''
 
 210
 
-”
+''
 
 203
+
+''
+
+202
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-”
-
-Biossido di zolfo
-
-”
+Additivi
 
 Benzoato di calcio
 
-”
+''
 
 Benzoato di potassio
 
-”
+''
 
 Benzoato di sodio
 
-”
+''
 
 Acido benzoico
 
-”
+''
 
 Sorbato di calcio
 
-”
+''
+
+Sorbato di potassio
+
+''
+
+Rosso di barbabietola
+Antociani
+Acido sorbico
 
 Additivo
-
-100 mg/kg
-
-500 mg/kg
-
-2 g/kg
 
 0.5 g/kg
 
@@ -25228,13 +25869,35 @@ Additivo
 
 2 g/kg
 
+1 g/kg
+
+2 g/kg
+
+BPF
+BPF
+1 g/kg
+
 Livello massimo
 
+''
+''
+unicamente per olive; solo o somma di E 200, 202, 203,
+210, 211, 212 e 213; espresso come acido libero
 unicamente per verdura (senza olive); solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
-unicamente per olive; solo o somma di E 200, 202, 203, 210,
-211, 212 e 213; espresso come acido libero
+unicamente per olive; solo o somma di E 200, 202, 203,
+210, 211, 212 e 213; espresso come acido libero
+unicamente per verdura (senza olive); solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
+unicamente per olive; solo o somma di E 200, 202, 203,
+210, 211, 212 e 213; espresso come acido libero
+unicamente per verdura (senza olive); solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
+unicamente per olive; solo o somma di E 210, 211, 212 e
+213; espresso come acido libero
 unicamente per verdura (senza olive); solo o somma di
 E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
@@ -25250,125 +25913,109 @@ E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
 libero
 unicamente per olive; solo o somma di E 210, 211, 212 e
 213; espresso come acido libero
-unicamente per verdura (senza olive); solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
-unicamente per olive; solo o somma di E 210, 211, 212 e
-213; espresso come acido libero
-unicamente per verdura (senza olive); solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero
-unicamente per peperoni gialli in salamoia; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-eccetto olive e peperoni gialli in salamoia; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-149
+152
 
-221
+''
 
-”
+''
 
-”
+''
 
-227
-
-”
-
-226
-
-”
+''
 
 224
 
-”
+''
 
 223
 
-”
+''
 
 222
 
-”
+''
+
+221
+
+''
+
+220
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Bisolfito di calcio
-
-”
-
-Solfito di calcio
-
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
-”
+''
 
 Bisolfito di sodio
 
-”
+''
 
 Solfito di sodio
 
+''
+
+Biossido di zolfo
+
+''
+
 Additivo
 
-500 mg/kg
-
 100 mg/kg
 
 500 mg/kg
@@ -25388,9 +26035,14 @@ Additivo
 100 mg/kg
 
 500 mg/kg
+
+2 g/kg
 
 Livello massimo
 
+unicamente per verdura (senza olive); solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero
 unicamente per peperoni gialli in salamoia; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
@@ -25419,9 +26071,6 @@ unicamente per peperoni gialli in salamoia; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
 eccetto olive e peperoni gialli in salamoia; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per peperoni gialli in salamoia; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
 
@@ -25429,82 +26078,70 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-Frutta essiccata
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-20.07
+''
 
-”
-”
+''
 
-150
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-202
-203
+153
+
+226
+
+''
+
+''
 
 585
 950
 951
 954
-955
-959
-962
-–
-200
 
 339
 340
@@ -25517,28 +26154,26 @@ Frutta essiccata
 
 338
 
-”
+''
 
 228
+
+''
+
+227
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Sorbato di potassio
-Sorbato di calcio
+Additivi
 
 Lattato di ferro (II)
 Acesulfame K
 Aspartame
 Saccarina
-Sucralosio
-Neoesperidina DC
-Sale di aspartame-acesulfame
-tutti gli additivi secondo l’allegato 3
-Acido sorbico
 
 Fosfati di sodio
 Fosfati di potassio
@@ -25551,26 +26186,24 @@ Gluconato di ferro (II)
 
 Acido ortofosforico
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
+
+Bisolfito di calcio
+
+''
+
+Solfito di calcio
 
 Additivo
-
-1 g/kg
-1 g/kg
-
-1 g/kg
 
 150 mg/kg
 200 mg/kg
 300 mg/kg
 160 mg/kg
-180 mg/kg
-100 mg/kg
-200 mg/kg
 
 5 g/kg
 5 g/kg
@@ -25589,13 +26222,17 @@ Additivo
 
 100 mg/kg
 
+500 mg/kg
+
+100 mg/kg
+
+500 mg/kg
+
 Livello massimo
 
-solo o somma di E 200, 202 e 203; espresso come acido
-libero
-”
-”
-
+unicamente per peperoni gialli in salamoia; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
 eccetto olive e peperoni gialli in salamoia; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
@@ -25605,272 +26242,112 @@ SO2
 eccetto olive e peperoni gialli in salamoia; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-unicamente per prodotti della patata; solo o somma di E 338,
-339, 340, 341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+unicamente per peperoni gialli in salamoia; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+eccetto olive e peperoni gialli in salamoia; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per prodotti della patata; solo o somma di
+E 338, 339, 340, 341, 343, 450, 451 e 452; espresso come
+P2O5
+''
+''
+''
+''
+''
+''
+''
 unicamente per olive tinte di scuro; solo o somma di E 579 e
 585; espresso come ferro
-”
+''
 unicamente per prodotti agro-dolci
-”
-”
-”
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+154
 
-”
+955
+959
+962
+–
+200
 
-”
+''
+''
+''
+''
+Frutta essiccata
 
-”
-
-151
-
-220
-
-”
-
-”
-
-”
-
-”
-
-”
+''
+''
+''
+''
+20.07
 
 222
 
-”
+''
 
-”
+''
 
-”
+''
 
 221
 
-”
+''
 
-”
+''
 
-”
+''
 
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-”
-
-Bisolfito di sodio
-
-”
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-”
-
-”
-
-Biossido di zolfo
-
-Additivo
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-Livello massimo
-
-unicamente per albicocche, pesche, uva, prugne e fichi; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per banane; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
-unicamente per mele e pere; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per frutti altri che mele, pere, banane,
-albicocche, pesche, uva, prugne e fichi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per albicocche, pesche, uva, prugne e fichi; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per banane; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
-unicamente per mele e pere; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per frutti altri che mele, pere, banane,
-albicocche, pesche, uva, prugne e fichi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per albicocche, pesche, uva, prugne e fichi; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per banane; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
-unicamente per mele e pere; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per frutti altri che mele, pere, banane,
-albicocche, pesche, uva, prugne e fichi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-152
-
-223
-
-”
-
-”
-
-”
-
-”
-
-”
-
-226
-
-”
-
-”
-
-”
-
-224
-
-”
-
-”
-
-”
+202
+203
+220
 
 No E
 
@@ -25878,58 +26355,38 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+Bisolfito di sodio
 
-”
+''
 
-”
+''
 
-Solfito di calcio
+''
 
-”
+Solfito di sodio
 
-”
+''
 
-”
+''
 
-Metabisolfito di potassio
+''
 
-”
+Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
 
-”
-
-”
-
-Metabisolfito di sodio
+Sucralosio
+Neoesperidina DC
+Sale di aspartame-acesulfame
+tutti gli additivi secondo l’allegato 3
+Acido sorbico
 
 Additivo
 
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-500 mg/kg
-
-600 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-Livello massimo
-
+solo o somma di E 200, 202 e 203; espresso come acido
+libero
+''
+''
 unicamente per albicocche, pesche, uva, prugne e fichi; solo
 o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -25955,101 +26412,116 @@ SO2
 unicamente per albicocche, pesche, uva, prugne e fichi; solo
 o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-unicamente per banane; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
-unicamente per mele e pere; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per frutti altri che mele, pere, banane,
-albicocche, pesche, uva, prugne e fichi; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+1 g/kg
+1 g/kg
+2 g/kg
+
+''
+''
+''
 
 Osservazioni
 
+180 mg/kg
+100 mg/kg
+200 mg/kg
+
+Livello massimo
+
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-Frutta con guscio
+''
 
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-20.08
+''
 
-”
-”
+''
 
-”
-”
-”
+''
 
-153
+''
 
-227
+''
 
-”
+155
 
-”
+''
 
-104
-110
-120
+''
 
-101
-102
+''
 
-907
-–
-100
+226
 
-”
+''
 
-”
+''
 
-”
+''
 
-228
+224
 
-”
+''
 
-”
+''
 
-”
+''
+
+223
+
+''
+
+''
 
 No E
 
@@ -26057,44 +26529,32 @@ Posizione Derrata alimentare
 
 Additivi
 
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
+Solfito di calcio
 
-Riboflavine
-Tartrazina
+''
 
-Poli-1-decene idrogenato
-tutti gli additivi secondo l’allegato 3
-Curcumina
+''
 
-”
+''
 
-”
+Metabisolfito di potassio
 
-”
+''
 
-Bisolfito di potassio
+''
 
-”
+''
 
-”
+Metabisolfito di sodio
 
-”
+''
 
-Bisolfito di calcio
+''
+
+''
 
 Additivo
 
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-BPF
-100 mg/kg
-
-100 mg/kg
-
 2 g/kg
 
 500 mg/kg
@@ -26112,20 +26572,197 @@ BPF
 1 g/kg
 
 2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
 
 Livello massimo
 
-unicamente per prodotti salati; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-unicamente per prodotti salati
-unicamente per prodotti salati; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-”
-”
-”
+unicamente per banane; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per mele e pere; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per frutti altri che mele, pere, banane,
+albicocche, pesche, uva, prugne e fichi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per albicocche, pesche, uva, prugne e fichi; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per banane; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per mele e pere; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per frutti altri che mele, pere, banane,
+albicocche, pesche, uva, prugne e fichi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per albicocche, pesche, uva, prugne e fichi; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per banane; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per mele e pere; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per frutti altri che mele, pere, banane,
+albicocche, pesche, uva, prugne e fichi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per albicocche, pesche, uva, prugne e fichi; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
 
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+156
+
+''
+
+''
+
+''
+
+907
+–
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+''
+
+227
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Poli-1-decene idrogenato
+tutti gli additivi secondo l’allegato 3
+
+''
+
+''
+
+''
+
+Bisolfito di potassio
+
+''
+
+''
+
+''
+
+Bisolfito di calcio
+
+''
+
+''
+
+''
+
+Additivo
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+500 mg/kg
+
+600 mg/kg
+
+1 g/kg
+
+Livello massimo
+
+unicamente per banane; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per mele e pere; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per frutti altri che mele, pere, banane,
+albicocche, pesche, uva, prugne e fichi; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
 unicamente per albicocche, pesche, uva, prugne e fichi; solo
 o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -26154,89 +26791,71 @@ Osservazioni
 
 817.022.31
 
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
+''
 
-154
+157
 
-122
-124
-129
-131
-132
-133
-140
-141
+100
 
-”
-”
-”
-”
-”
-”
-”
-”
+Frutta con guscio
 
-”
-”
-”
-”
-”
-”
-”
-”
-
-160e
-160f
-161b
-162
-
-160d
+20.08
 
 160a
-160b
-160c
 
 153
 155
@@ -26249,22 +26868,28 @@ Osservazioni
 
 142
 
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
+
+101
+102
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
+Additivi
 
 Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
 
 Carbone vegetale
 Bruno HT
@@ -26275,6 +26900,9 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
 Azorubina
 Ponceau 4R
 Rosso allura AC
@@ -26286,17 +26914,13 @@ Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
+Riboflavine
+Tartrazina
+
+Curcumina
+
 Additivo
 
-100 mg/kg
-100 mg/kg
-100 mg/kg
-BPF
-
-100 mg/kg
-
-BPF
-10 mg/kg
 BPF
 
 BPF
@@ -26316,123 +26940,127 @@ BPF
 100 mg/kg
 100 mg/kg
 100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
 BPF
 BPF
+
+BPF
+100 mg/kg
+
+100 mg/kg
 
 Livello massimo
 
 unicamente per prodotti salati; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-”
-”
-”
+unicamente per prodotti salati
+''
+''
+''
+unicamente per prodotti salati; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+unicamente per prodotti salati
+unicamente per prodotti salati; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
 unicamente per prodotti salati
 
 unicamente per prodotti salati; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 unicamente per prodotti salati
-”
-”
-”
 unicamente per prodotti salati; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 unicamente per prodotti salati
-unicamente per prodotti salati; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-unicamente per prodotti salati
-”
-”
-
-”
-”
-”
-”
-”
-”
-unicamente per prodotti salati
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+158
 
-”
+160b
+160c
+160d
 
-”
+''
+''
+''
 
-”
+''
+''
+''
 
-155
-
-163
-170
-171
-172
-200
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-223
-
-”
-
-222
-
-”
+''
 
 221
 
-”
+''
 
 215
 218
@@ -26443,23 +27071,29 @@ Osservazioni
 203
 214
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Metabisolfito di sodio
+Livello massimo
 
-”
-
-Bisolfito di sodio
-
-”
+''
 
 Solfito di sodio
 
-”
+''
 
 Etil-p-idrossibenzoato di sodio
 p-Idrossibenzoato di metile
@@ -26468,58 +27102,73 @@ Biossido di zolfo
 
 Sorbato di potassio
 Sorbato di calcio
-p-Idrossibenzoato d’etile
+p-Idrossibenzoato d'etile
 
+Apocarotenale
+Estere dell' acido apocarotenoico
+Luteina
+Rosso di barbabietola
 Antociani
 Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+500 mg/kg
+
+50 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+50 mg/kg
+
+1 g/kg
+1 g/kg
+300 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+Annatto, bissina, norbissina
+10 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/kg
+
 Additivo
 
-50 mg/kg
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-50 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-50 mg/kg
-
-1 g/kg
-1 g/kg
-300 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-Livello massimo
-
-”
-”
-”
-”
+''
+''
+unicamente per prodotti salati; solo o somma di E 100, 102,
+104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
+160d, 160e, 160f e 161b
+''
+''
+''
+unicamente per prodotti salati
+''
+''
+''
+''
 unicamente per prodotti rivestiti; solo o somma di E 200,
 202, 203, 214, 215, 218 e 219; espresso come acido libero
-”
-”
+''
+''
 unicamente per prodotti rivestiti; solo o somma di E 214,
 215, 218 e 219
-”
-”
-”
+''
+''
+''
 unicamente per noci di cocco e prodotti marinati; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -26532,141 +27181,110 @@ espresso come SO2
 eccetto noci di cocco e prodotti marinati; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-unicamente per noci di cocco e prodotti marinati; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto noci di cocco e prodotti marinati; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per noci di cocco e prodotti marinati; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-156
+159
 
-”
+222
 
-”
+''
 
-”
-
-311
-312
-319
-320
-416
-
-310
-
-”
+''
 
 228
 
-”
+''
 
 227
 
-”
+''
 
 226
 
-”
+''
 
 224
+
+''
+
+223
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Gallato di ottile
-Gallato di dodecile
-butilidrochinone terziario
-Butilidrossianisolo
-Gomma karaya
-
-Gallato di propile
-
-”
+Additivi
 
 Bisolfito di potassio
 
-”
+''
 
 Bisolfito di calcio
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
+
+Metabisolfito di sodio
+
+''
+
+Bisolfito di sodio
 
 Additivo
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-10 g/kg
-
-200 mg/kg
+50 mg/kg
 
 500 mg/kg
 
@@ -26685,12 +27303,11 @@ Additivo
 50 mg/kg
 
 500 mg/kg
+
+50 mg/kg
 
 Livello massimo
 
-eccetto noci di cocco e prodotti marinati; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
 unicamente per noci di cocco e prodotti marinati; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -26715,94 +27332,87 @@ espresso come SO2
 eccetto noci di cocco e prodotti marinati; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-solo o somma di E 310, 311, 312, 319 e 320; riferito al
-tenore di materia grassa
-”
-”
-”
-”
+unicamente per noci di cocco e prodotti marinati; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto noci di cocco e prodotti marinati; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per noci di cocco e prodotti marinati; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 Verdura essiccata
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 20.09
-”
+''
 
-”
+''
 
-”
+160
 
-”
+''
 
-”
+''
 
-”
+''
 
-157
-
-901
-902
-903
-904
-950
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-
-222
-
-”
-
-221
-
-”
+''
 
 951
 954
@@ -26818,21 +27428,26 @@ Verdura essiccata
 100
 220
 
+311
+312
+319
+320
+416
+901
+902
+903
+904
+950
+
+310
+
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-”
-
-Bisolfito di sodio
-
-”
-
-Solfito di sodio
-
-”
+''
 
 Aspartame
 Saccarina
@@ -26848,21 +27463,22 @@ Aromatizzanti di affumicatura
 Curcumina
 Biossido di zolfo
 
+Gallato di ottile
+Gallato di dodecile
+butilidrochinone terziario
+Butilidrossianisolo
+Gomma karaya
 Cera d’api
 Cera candelilla
 Cera di carnauba
 Gommalacca
 Acesulfame K
 
+Gallato di propile
+
+''
+
 Additivo
-
-200 mg/kg
-
-400 mg/kg
-
-200 mg/kg
-
-400 mg/kg
 
 200 mg/kg
 
@@ -26880,180 +27496,180 @@ BPF
 50 mg/kg
 500 mg/kg
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+10 g/kg
 BPF
 BPF
 200 mg/kg
 BPF
 350 mg/kg
 
+200 mg/kg
+
+500 mg/kg
+
 Livello massimo
 
 unicamente come agente di rivestimento
-”
-”
-”
+''
+''
+''
 unicamente per prodotti preconfezionati, salati e secchi,
 aromatizzati
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 unicamente per prodotti lavorati
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 unicamente per granulati e fiocchi di patate
 unicamente per tipi di verdura bianchi e patate; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 unicamente per pomodori; solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per tipi di verdura bianchi e patate; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per pomodori; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
-unicamente per tipi di verdura bianchi e patate; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per pomodori; solo o somma di E 220, 221, 222,
-223, 224, 226, 227 e 228; espresso come SO2
+
+eccetto noci di cocco e prodotti marinati; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+solo o somma di E 310, 311, 312, 319 e 320; riferito al
+tenore di materia grassa
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-158
+''
 
-223
+''
 
-”
+161
 
-”
+221
 
-311
-312
-319
-320
-–
+''
 
-310
-
-”
+''
 
 228
 
-”
+''
 
 227
 
-”
+''
 
 226
 
-”
+''
 
 224
 
-”
+''
+
+223
+
+''
+
+222
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Gallato di ottile
-Gallato di dodecile
-butilidrochinone terziario
-Butilidrossianisolo
-tutti gli additivi secondo l’allegato 3
-
-Gallato di propile
-
-”
+Additivi
 
 Bisolfito di potassio
 
-”
+''
 
 Bisolfito di calcio
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
+''
+
+Bisolfito di sodio
+
+''
+
+Solfito di sodio
+
 Additivo
 
-25 mg/kg
-25 mg/kg
-25 mg/kg
-25 mg/kg
+400 mg/kg
 
-25 mg/kg
+200 mg/kg
+
+400 mg/kg
 
 200 mg/kg
 
@@ -27102,55 +27718,101 @@ somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 unicamente per pomodori; solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per patate; solo o somma di E 310, 311, 312,
-319 e 320
-”
-”
-”
-”
+unicamente per tipi di verdura bianchi e patate; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per pomodori; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per tipi di verdura bianchi e patate; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-159
+''
 
-202
-203
+162
+
+''
+
+''
+311
+Gallato di ottile
+25 mg/kg
+''
+312
+Gallato di dodecile
+25 mg/kg
+''
+319
+butilidrochinone terziario
+25 mg/kg
+''
+320
+Butilidrossianisolo
+25 mg/kg
+''
+–
+tutti gli additivi secondo l’allegato 3
+Confettura, gelatina, marmellata, crema di marroni, prodotto da spalmare sul pane
+Confettura, gelatina,
+100
+Curcumina
+BPF
+crema di marroni,
+marmellata e prodotto da
+spalmare sul pane a base
+di frutta
+''
+104
+Giallo chinolina
+100 mg/kg
+
+''
+''
+''
+''
+''
+21
+21.01
 
 161b
-162
-163
-200
-
-160d
 
 150a
 150b
@@ -27158,57 +27820,47 @@ Osservazioni
 150d
 160a
 160c
-
-Sorbato di potassio
-Sorbato di calcio
-
-Luteina
-Rosso di barbabietola
-Antociani
-Acido sorbico
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-1 g/kg
-1 g/kg
-
-100 mg/kg
-BPF
-BPF
-1 g/kg
-
-100 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-100 mg/kg
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-BPF
-BPF
-
-”
-”
-”
-”
-”
-”
+160d
 
 142
+
+110
+120
+124
+140
+141
+
+310
+
+''
+
+100 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+BPF
+BPF
+
+25 mg/kg
+
+Luteina
+
+100 mg/kg
+
+Caramello semplice
+BPF
+Caramello solfito-caustico
+BPF
+Caramello ammoniacale
+BPF
+Caramello solfito-ammoniacale
+BPF
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/kg
 
 Giallo arancio S
 Cocciniglia
@@ -27218,164 +27870,132 @@ Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
-”
+Gallato di propile
 
-110
-120
-124
-140
-141
+200 mg/kg
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+
+''
 
 Livello massimo
 
-”
-”
-”
-”
-”
+''
 
 Additivo
 
-Confettura, gelatina, marmellata, crema di marroni, prodotto da spalmare sul pane
-Confettura, gelatina,
-100
-Curcumina
-BPF
-crema di marroni,
-marmellata e prodotto
-da spalmare sul pane
-a base di frutta
-”
-104
-Giallo chinolina
-100 mg/kg
-
 No E
-
-21
-21.01
 
 Posizione Derrata alimentare
 
-Additivi
-
-eccetto prodotti extra e crema di marroni; solo o somma di
-E 104, 110, 120, 124, 142, 160d e 161b
-”
-eccetto prodotti extra e crema di marroni
-”
-unicamente per prodotti con una sostanza secca solubile
-inferiore al 65 %; solo o somma di E 200, 202, 203, 210,
-211, 212 e 213; espresso come acido libero
-”
-”
+Derrate alimentari e oggetti d'uso
 
 eccetto prodotti extra e crema di marroni; solo o somma di
 E 104, 110, 120, 124, 142, 160d e 161b
 eccetto prodotti extra e crema di marroni
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+eccetto prodotti extra e crema di marroni; solo o somma di
+E 104, 110, 120, 124, 142, 160d e 161b
+''
 
 eccetto prodotti extra e crema di marroni; solo o somma di
 E 104, 110, 120, 124, 142, 160d e 161b
-”
-”
-”
+''
+''
+''
 eccetto prodotti extra e crema di marroni
-”
+''
 
 eccetto prodotti extra e crema di marroni
+
+unicamente per pomodori; solo o somma di E 220, 221, 222,
+223, 224, 226, 227 e 228; espresso come SO2
+unicamente per patate; solo o somma di E 310, 311, 312,
+319 e 320
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-160
+163
 
-210
+162
+163
+200
 
-”
+''
+''
+''
 
-”
-
-401
-402
-403
-404
-406
+''
+''
+''
 
 221
 222
@@ -27394,24 +28014,21 @@ Osservazioni
 334
 335
 350
-400
 
 211
 212
 213
 220
 
+202
+203
+210
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Alginato di sodio
-Alginato di potassio
-Alginato d’ammonio
-Alginato di calcio
-Agar-agar
+Additivi
 
 Solfito di sodio
 Bisolfito di sodio
@@ -27429,23 +28046,22 @@ Citrati di sodio
 Citrati di calcio
 Acido tartarico, L(+)Tartrati di sodio
 Malati di sodio
-Acido alginico
 
 Benzoato di sodio
 Benzoato di potassio
 Benzoato di calcio
 Biossido di zolfo
 
+Sorbato di potassio
+Sorbato di calcio
 Acido benzoico
+
+Rosso di barbabietola
+Antociani
+Acido sorbico
 
 Additivo
 
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-
 50 mg/kg
 50 mg/kg
 50 mg/kg
@@ -27463,125 +28079,328 @@ BPF
 BPF
 BPF
 BPF
-10 g/kg
 
 0.5 g/kg
 0.5 g/kg
 0.5 g/kg
 50 mg/kg
 
+1 g/kg
+1 g/kg
 0.5 g/kg
+
+BPF
+BPF
+1 g/kg
 
 Livello massimo
 
-eccetto prodotti extra; solo o somma di E 400, 401, 402,
-403, 404, 406, 407, 410, 412, 415 e 418; espresso come
-acido libero
-”
-”
-”
-”
-eccetto prodotti extra; solo o somma di E 400, 401, 402,
-403, 404, 406, 407, 410, 412, 415 e 418
-
+eccetto prodotti extra e crema di marroni
+''
+unicamente per prodotti con una sostanza secca solubile
+inferiore al 65 %; solo o somma di E 200, 202, 203, 210,
+211, 212 e 213; espresso come acido libero
+''
+''
 unicamente per prodotti con una sostanza secca solubile
 inferiore al 65 %; solo o somma di E 210, 211, 212 e 213;
 espresso come acido libero
-”
-”
-”
+''
+''
+''
 eccetto prodotti extra; solo o somma di E 220, 221, 222,
 223, 224, 226, 227 e 228; espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-Prodotto da spalmare sul
-pane non a base di frutta
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-21.02
+''
+''
 
-161
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+164
+
+400
+
+''
+
+''
+
+966
+967
+968
+
+959
+965
+
+493
+509
+524
+900
+953
+
+440
+471
+
+421
 
 407
 410
 412
 415
 418
-440
-471
+420
 
-”
-”
-”
-”
-”
-”
-”
+401
+402
+403
+404
+406
 
-”
-”
-”
-”
-”
-”
-”
+No E
 
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Lattitolo
+Xilitolo
+Eritritolo
+
+Neoesperidina DC
+Maltitolo, sciroppo di maltitolo
+
+Pectine
+Mono- e digliceridi degli acidi grassi
+alimentari
+Monolaurato di sorbitano
+Cloruro di calcio
+Idrossido di sodio
+Dimetilpolisilossano
+Isomalt
+
+Mannitolo
+
+Carragenina
+Farina di semi di carrube
+Farina di semi di guar
+Gomma di xantano
+Gomma di gellano
+Sorbitolo, sciroppo di sorbitolo
+
+Alginato di sodio
+Alginato di potassio
+Alginato d'ammonio
+Alginato di calcio
+Agar-agar
+
+Acido alginico
+
+Additivo
+
+BPF
+BPF
+BPF
+
+5 mg/kg
+BPF
+
+25 mg/kg
+BPF
+BPF
+10 mg/kg
+BPF
+
+BPF
+BPF
+
+BPF
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+BPF
+
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+10 g/kg
+
+10 g/kg
+
+Livello massimo
+
+unicamente per crema di marroni; unicamente per scopi
+diversi dalla edulcorazione
+unicamente per gelatina come esaltatore di sapidità
+unicamente per crema di marroni; unicamente per scopi
+diversi dalla edulcorazione
+''
+''
+''
+
+unicamente per gelatina e marmellata
+eccetto prodotti extra
+''
+
+eccetto prodotti extra; solo o somma di E 400, 401, 402,
+403, 404, 406, 407, 410, 412, 415 e 418; espresso come
+acido libero
+''
+''
+''
+''
+eccetto prodotti extra; solo o somma di E 400, 401, 402,
+403, 404, 406, 407, 410, 412, 415 e 418
+''
+''
+''
+''
+''
+unicamente per crema di marroni; unicamente per scopi
+diversi dalla edulcorazione
+unicamente per crema di marroni;unicamente per scopi
+diversi dalla edulcorazione
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+–
+''
+–
+''
+–
+Prodotto da spalmare sul 100
+pane non a base di frutta
+''
 160a
+''
 160b
+''
 200
 
-–
-–
-–
-100
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+21.02
+
+''
+
+''
+
+''
+
+''
+
+''
+
+165
+
+''
+''
+''
 
 –
 
-493
-509
-524
-900
-959
+''
+
+''
+
+''
+
+203
+
+''
+
+202
+
+''
+
 –
 
 No E
@@ -27589,6 +28408,16 @@ No E
 Posizione Derrata alimentare
 
 Additivi
+
+''
+
+Sorbato di calcio
+
+''
+
+Sorbato di potassio
+
+''
 
 Caroteni
 Annatto, bissina, norbissina
@@ -27601,22 +28430,19 @@ Curcumina
 
 Aromatizzanti naturali
 
-Carragenina
-Farina di semi di carrube
-Farina di semi di guar
-Gomma di xantano
-Gomma di gellano
-Pectine
-Mono- e digliceridi degli acidi grassi
-alimentari
-Monolaurato di sorbitano
-Cloruro di calcio
-Idrossido di sodio
-Dimetilpolisilossano
-Neoesperidina DC
 Estratti di aromi
 
 Additivo
+
+1 g/kg
+
+2 g/kg
+
+1 g/kg
+
+2 g/kg
+
+1 g/kg
 
 BPF
 10 mg/kg
@@ -27629,19 +28455,6 @@ BPF
 
 BPF
 
-25 mg/kg
-BPF
-BPF
-10 mg/kg
-5 mg/kg
-BPF
-
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-10 g/kg
-BPF
 BPF
 
 Livello massimo
@@ -27649,8 +28462,22 @@ Livello massimo
 unicamente per un tenore di materia grassa inferiore al
 60 %; da solo o somma di E 200, 202 e 203; espresso come
 acido libero
+unicamente per un tenore di materia grassa del 60 % o
+superiore; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
+unicamente per un tenore di materia grassa inferiore al
+60 %; da solo o somma di E 200, 202 e 203; espresso come
+acido libero
+unicamente per un tenore di materia grassa del 60 % o
+superiore; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
+unicamente per un tenore di materia grassa inferiore al
+60 %; da solo o somma di E 200, 202 e 203; espresso come
+acido libero
+unicamente per un tenore di materia grassa del 60 % o
+superiore; da solo o somma di E 200, 202 e 203; espresso
+come acido libero
 
-unicamente per gelatina come esaltatore di sapidità
 unicamente per marmellata, gelatina-marmellata, confettura
 ai quattro frutti e prodotto da spalmare sul pane; per
 marmellata e gelatina-marmellata solo oli essenziali di
@@ -27660,114 +28487,133 @@ quelli dei frutti contenuti
 unicamente per confettura ai quattro frutti e prodotto da
 spalmare sul pane; gli aromi devono essere identici a quelli
 dei frutti contenuti
-”
-
-unicamente per gelatina e marmellata
-eccetto prodotti extra
-”
-
-”
-”
-”
-”
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
 
-”
+''
+''
+''
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+166
+
 405
-”
 475
-”
 476
-”
 481
-”
 482
-”
 491
-”
 492
-”
 493
-”
 494
-”
 495
-”
 –
-”
 –
-”
 –
-”
 –
-Marmellata di panetteria 100
+100
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Marmellata di panetteria
 
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 21.03
 
-”
-”
+131
+132
+133
+140
+141
 
-162
+122
+124
+129
 
-”
-
-”
-
-”
+104
+110
+120
 
 101
 102
-
-”
-
-203
-
-”
-
-202
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+
+Azorubina
+Ponceau 4R
+Rosso allura AC
+
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
 
 Riboflavine
 Tartrazina
@@ -27788,17 +28634,21 @@ Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Curcumina
 
-”
-
-Sorbato di calcio
-
-”
-
-Sorbato di potassio
-
-”
-
 Additivo
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+
+50 mg/kg
+50 mg/kg
+200 mg/kg
+
+200 mg/kg
+50 mg/kg
+200 mg/kg
 
 BPF
 200 mg/kg
@@ -27819,141 +28669,131 @@ BPF
 10 g/kg
 10 g/kg
 
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
-2 g/kg
-
-1 g/kg
-
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 unicamente per un tenore di materia grassa inferiore al 10 %
 solo o somma di E 481 e 482
-”
+''
 solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
-
-unicamente per un tenore di materia grassa del 60 % o
-superiore; da solo o somma di E 200, 202 e 203; espresso
-come acido libero
-unicamente per un tenore di materia grassa inferiore al
-60 %; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
-unicamente per un tenore di materia grassa del 60 % o
-superiore; da solo o somma di E 200, 202 e 203; espresso
-come acido libero
-unicamente per un tenore di materia grassa inferiore al
-60 %; da solo o somma di E 200, 202 e 203; espresso come
-acido libero
-unicamente per un tenore di materia grassa del 60 % o
-superiore; da solo o somma di E 200, 202 e 203; espresso
-come acido libero
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+167
 
-”
-”
-”
-”
+142
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-163
+211
+212
+213
+297
 
-104
-110
-120
-
-”
-”
-”
-
-”
-”
-”
+202
+203
+210
 
 160e
 160f
 161b
 162
 163
-
-160d
+170
+171
+172
+200
 
 153
 155
 160a
 160c
+160d
 
 150a
 150b
@@ -27961,36 +28801,69 @@ Osservazioni
 150d
 151
 
-142
-
-131
-132
-133
-140
-141
-
-122
-124
-129
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+
+Livello massimo
+
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+Acido fumarico
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+
 Apocarotenale
 Estere dell’acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido sorbico
+
+0.5 g/kg
+0.5 g/kg
+0.5 g/kg
+2.5 g/kg
+
+1 g/kg
+1 g/kg
+0.5 g/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
 
 Carbone vegetale
+BPF
 Bruno HT
+50 mg/kg
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+200 mg/kg
 
 Caramello semplice
 Caramello solfito-caustico
@@ -27998,166 +28871,127 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
 Verde S
-
-Azorubina
-Ponceau 4R
-Rosso allura AC
-
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
 
 Additivo
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-
-200 mg/kg
-
-BPF
-50 mg/kg
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-
-50 mg/kg
-50 mg/kg
-200 mg/kg
-
-200 mg/kg
-50 mg/kg
-200 mg/kg
-
-Livello massimo
+unicamente per prodotti con una sostanza secca solubile
+inferiore al 65 %; solo o somma di E 200, 202, 203, 210,
+211, 212 e 213; espresso come acido libero
+''
+''
+unicamente per prodotti con una sostanza secca solubile
+inferiore al 65 %; solo o somma di E 210, 211, 212 e 213;
+espresso come acido libero
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-”
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+Confettura di latte
 
-”
-”
-”
-”
-”
+''
+202
+''
+203
+''
+–
+''
+–
+''
+–
+''
+–
+Funghi commestibili e lievito
+Funghi commestibili
+220
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+21.04
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+22
+22.01
 
-”
-”
-”
-”
-”
+''
 
-164
+168
 
-170
-171
-172
-200
+338
 
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+
+221
 
 451
 452
 –
 –
 –
+–
+–
+200
 
 356
 357
@@ -28171,27 +29005,99 @@ Osservazioni
 343
 355
 
-211
-212
-213
-297
-338
-
-202
-203
-210
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+50 mg/kg
+
+50 mg/kg
+
+Biossido di zolfo
+
+Solfito di sodio
+
+BPF
+BPF
+BPF
+
+unicamente se congelati, surgelati o affettati; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+''
+
+unicamente estratto di vaniglia
+unicamente l'aroma di vaniglia
+''
+
+1 g/kg
+1 g/kg
+
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+''
+''
+solo o somma di E 355, 356 e 357; espresso come acido
+libero
+''
+''
+
+Osservazioni
+
+Sorbato di potassio
+Sorbato di calcio
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+
+2 g/kg
+2 g/kg
+
+2 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+2 g/kg
+
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+
+2 g/kg
+
+Livello massimo
+
+solo o somma di E 200, 202 e 203; espresso come acido
+libero
+''
+''
+
 Trifosfati
 Polifosfati
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
 Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti artificiali
+Acido sorbico
 
 Adipato di sodio
 Adipato di potassio
@@ -28205,177 +29111,52 @@ Fosfati di calcio
 Fosfati di magnesio
 Acido adipico
 
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Acido fumarico
 Acido ortofosforico
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido sorbico
 
 Additivo
 
-BPF
-BPF
-
-2 g/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-2 g/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-
-0.5 g/kg
-0.5 g/kg
-0.5 g/kg
-2.5 g/kg
-2 g/kg
-
-1 g/kg
-1 g/kg
-0.5 g/kg
-
-BPF
-BPF
-BPF
-1 g/kg
-
-Livello massimo
-
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
-solo o somma di E 355, 356 e 357; espresso come acido
-libero
-”
-”
-
-unicamente per prodotti con una sostanza secca solubile
-inferiore al 65 %; solo o somma di E 200, 202, 203, 210,
-211, 212 e 213; espresso come acido libero
-”
-”
-unicamente per prodotti con una sostanza secca solubile
-inferiore al 65 %; solo o somma di E 210, 211, 212 e 213;
-espresso come acido libero
-”
-”
-”
-
-Osservazioni
-
 817.022.31
 
-”
-202
-”
-203
-”
-–
-”
-–
-”
-–
-”
-–
-Funghi commestibili e lievito
-Funghi commestibili
-220
+''
+''
+''
+''
+''
+''
+''
+''
+Prodotti a base di funghi
+commestibili (esclusi i
+prodotti menzionati
+specificamente)
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Funghi, essiccati
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+22.03
 
-”
-”
-”
-”
-”
-”
-22
-22.01
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-22.02
+169
 
-”
-”
-”
-”
+''
+''
+''
 
-165
-
-–
-–
-200
-
-”
-”
-Confettura di latte
-
-”
-”
-21.04
-
-221
-222
-223
-224
-
-221
 222
 223
 224
@@ -28391,6 +29172,54 @@ Confettura di latte
 333
 220
 
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Funghi, essiccati
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+22.02
+
+221
+222
+223
+
+202
+203
+220
+
+221
+222
+223
+224
+226
+227
+228
+–
+200
+
 No E
 
 Posizione Derrata alimentare
@@ -28400,34 +29229,21 @@ Additivi
 Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
-Metabisolfito di potassio
 
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-100 mg/kg
-
-50 mg/kg
-
+Sorbato di potassio
+Sorbato di calcio
 Biossido di zolfo
 
 Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+tutti gli additivi secondo l’allegato 3
+Acido sorbico
+
 Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
@@ -28443,100 +29259,169 @@ Citrati di potassio
 Citrati di calcio
 Biossido di zolfo
 
-BPF
-BPF
-BPF
+Additivo
 
-unicamente se congelati, surgelati o affettati; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-”
-”
-”
-”
-”
-”
-”
-unicamente per prodotti congelati o surgelati
-”
-”
-”
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-
-unicamente estratto di vaniglia
-unicamente l’aroma di vaniglia
-”
+50 mg/kg
+50 mg/kg
+50 mg/kg
 
 1 g/kg
 1 g/kg
+50 mg/kg
 
-Osservazioni
-
-Sorbato di potassio
-Sorbato di calcio
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-
-BPF
-BPF
 1 g/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+100 mg/kg
 
 Livello massimo
 
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
 
-Aromatizzanti identici a quelli naturali
-Aromatizzanti artificiali
-Acido sorbico
+''
+''
+''
+''
+''
+''
+unicamente per prodotti congelati o surgelati
+''
+''
+''
+''
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
-Additivo
+Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 Funghi canditi,
 cristallizzati o glassati
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
 22.04
 
-166
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+170
+
+''
+''
+
+224
+226
+227
+228
+338
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+104
+110
+120
+122
+124
+129
+131
+132
+133
+140
+141
 
 101
+102
 
 451
 452
@@ -28550,69 +29435,27 @@ cristallizzati o glassati
 405
 450
 
-221
-222
-223
-224
-226
-227
-228
-338
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-
-”
-226
-”
-227
-”
-228
-”
-–
-Prodotti a base di funghi 200
-commestibili (esclusi i
-prodotti menzionati
-specificamente)
-”
-202
-”
-203
-”
-220
-
 No E
-
-”
-”
-”
-”
-22.03
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
+Azorubina
+Ponceau 4R
+Rosso allura AC
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+
 Riboflavine
+Tartrazina
 
 Trifosfati
 Polifosfati
@@ -28626,28 +29469,28 @@ Fosfati di magnesio
 Alginato di propan-1,2-diolo
 Difosfati
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
 Bisolfito di calcio
 Bisolfito di potassio
 Acido ortofosforico
 
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
-
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-tutti gli additivi secondo l’allegato 3
-Acido sorbico
-
 Additivo
 
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
+200 mg/kg
 BPF
+BPF
+
+BPF
+200 mg/kg
 
 200 mg/kg
 
@@ -28665,143 +29508,142 @@ BPF
 50 mg/kg
 50 mg/kg
 50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
 4 g/kg
+
+Livello massimo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-unicamente per glassature; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
+unicamente per glassature; solo o somma di E 338, 339,
+340, 341, 343, 450, 451 e 452; espresso come P2O5
+''
+''
 
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-unicamente per glassature; solo o somma di E 338, 339, 340,
-341, 343, 450, 451 e 452; espresso come P2O5
-”
-”
-”
-”
-
-solo o somma di E 200, 202 e 203; espresso come acido
-libero
-
-1 g/kg
-
-1 g/kg
-1 g/kg
-50 mg/kg
-
-”
-”
-”
+''
+''
+''
+''
+unicamente per glassature; solo o somma di E 338, 339,
+340, 341, 343, 450, 451 e 452; espresso come P2O5
+''
+''
+''
+''
 
 Osservazioni
 
-100 mg/kg
-100 mg/kg
-100 mg/kg
-
-Livello massimo
-
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+171
 
-”
-”
-”
-”
+142
 
-167
+''
 
-102
+''
 
-”
+221
 
-”
+202
+203
+210
+211
+212
+213
+220
 
 160e
 160f
 161b
 162
-
-160d
+163
+170
+171
+172
+200
 
 160a
 160c
+160d
 
 153
 155
@@ -28812,35 +29654,70 @@ Livello massimo
 150d
 151
 
-142
-
-104
-110
-120
-122
-124
-129
-131
-132
-133
-140
-141
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+BPF
+200 mg/kg
+
+BPF
+BPF
+BPF
+BPF
+200 mg/kg
+
+200 mg/kg
+
+Livello massimo
+
+Solfito di sodio
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+Biossido di zolfo
+
 Apocarotenale
 Estere dell’acido apocarotenoico
 Luteina
 Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido sorbico
+
+100 mg/kg
+
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+1 g/kg
+100 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+200 mg/kg
 
 Carbone vegetale
 Bruno HT
@@ -28851,66 +29728,27 @@ Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
-Azorubina
-Ponceau 4R
-Rosso allura AC
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
 Verde S
-
-Tartrazina
 
 Additivo
 
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-
-200 mg/kg
-
-BPF
-BPF
-
-BPF
-200 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-200 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-200 mg/kg
-BPF
-BPF
-
-200 mg/kg
-
-Livello massimo
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+''
+''
+''
+''
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -28920,114 +29758,67 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 Conserve di funghi
 commestibili
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 22.05
 
-168
-
-”
-”
-
-163
-170
-171
 172
-200
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-
-221
-222
-
-521
-522
-523
-–
-–
-–
-–
-220
-
-221
 222
 223
 224
@@ -29036,132 +29827,24 @@ commestibili
 228
 520
 
-202
-203
-210
-211
-212
-213
-220
+''
+''
+''
+''
+''
+''
+''
 
-No E
+''
+''
+''
+''
+''
+''
+''
 
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Solfito di sodio
-Bisolfito di sodio
-
-Solfato di alluminio e sodio
-Solfato di alluminio e potassio
-Solfato di alluminio e ammonio
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Biossido di zolfo
-
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Solfato di alluminio
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Biossido di zolfo
-
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido sorbico
-
-Additivo
-
-50 mg/kg
-50 mg/kg
-
-BPF
-BPF
-BPF
-50 mg/kg
-
-200 mg/kg
-200 mg/kg
-200 mg/kg
-
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-100 mg/kg
-200 mg/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-100 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-Livello massimo
-
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-”
-”
-”
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-solo o somma di E 520, 521, 522 e 523; espresso come
-alluminio
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-169
-
-”
-
-140
-
+221
+222
 223
 224
 226
@@ -29177,6 +29860,169 @@ Osservazioni
 302
 325
 326
+
+521
+522
+523
+–
+–
+–
+–
+220
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Acido acetico
+Acetato di potassio
+Acetati di sodio
+Acetato di calcio
+Acido lattico
+Acido ascorbico
+Ascorbato di sodio
+Ascorbato di calcio
+Lattato di sodio
+Lattato di potassio
+
+Solfato di alluminio e sodio
+Solfato di alluminio e potassio
+Solfato di alluminio e ammonio
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Biossido di zolfo
+
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Solfato di alluminio
+
+Additivo
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+BPF
+BPF
+50 mg/kg
+
+200 mg/kg
+200 mg/kg
+200 mg/kg
+
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+100 mg/kg
+200 mg/kg
+
+Livello massimo
+
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+solo o somma di E 520, 521, 522 e 523; espresso come
+alluminio
+''
+''
+''
+
+Osservazioni
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+173
+
+202
+203
+210
+211
+
+150a
+150b
+150c
+150d
+160a
+162
+163
+200
+
+140
+141
+
 327
 330
 331
@@ -29195,73 +30041,47 @@ Osservazioni
 –
 101
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Funghi sotto aceto,
+sott'olio o in salamoia
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 22.06
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Funghi sotto aceto,
-sott’olio o in salamoia
-”
+''
+''
 
 No E
 
@@ -29269,23 +30089,23 @@ Posizione Derrata alimentare
 
 Additivi
 
-Clorofille, clorofilline
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+Benzoato di sodio
 
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Acido acetico
-Acetato di potassio
-Acetati di sodio
-Acetato di calcio
-Acido lattico
-Acido ascorbico
-Ascorbato di sodio
-Ascorbato di calcio
-Lattato di sodio
-Lattato di potassio
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Caroteni
+Rosso di barbabietola
+Antociani
+Acido sorbico
+
 Lattato di calcio
 Acido citrico
 Citrati di sodio
@@ -29305,23 +30125,23 @@ Riboflavine
 
 Additivo
 
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+2 g/kg
+
+BPF
 BPF
 
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
 BPF
 BPF
 BPF
@@ -29342,116 +30162,127 @@ BPF
 
 Livello massimo
 
-”
-”
-”
-”
-”
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-Lievito
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+174
 
-”
-”
-”
-”
-”
-”
-”
-”
-22.07
-”
-”
-”
-”
+''
+''
+''
 
-170
+''
+''
+''
 
-141
+''
 
-”
-
-”
-
-221
-222
-223
-224
-226
-227
-228
-–
-491
-492
-493
-494
-495
+''
 
 202
 203
-210
-211
+220
+
+''
+221
+Solfito di sodio
+''
+222
+Bisolfito di sodio
+''
+223
+Metabisolfito di sodio
+''
+224
+Metabisolfito di potassio
+''
+226
+Solfito di calcio
+''
+227
+Bisolfito di calcio
+''
+228
+Bisolfito di potassio
+''
+tutti gli additivi secondo l’allegato 3
+Lievito
+491
+Monostearato di sorbitano
+''
+492
+Tristearato di sorbitano
+''
+493
+Monolaurato di sorbitano
+''
+494
+Monooleato di sorbitano
+''
+495
+Monopalmitato di sorbitano
+Sorte di zuccheri, prodotti da sorte di zuccheri, melassa
+Sorte di zuccheri, prodotti 200
+Acido sorbico
+da sorte di zuccheri
+
+''
+''
+''
+''
+''
+''
+''
+''
+22.07
+''
+''
+''
+''
+23
+23.01
+
+''
+
+''
+
+Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
+
+Benzoato di potassio
+Benzoato di calcio
+Biossido di zolfo
+
 212
 213
 220
 
-150a
-150b
-150c
-150d
-160a
-162
-163
-200
+''
+''
+''
+
+''
+''
+''
+
+Additivo
 
 No E
 
@@ -29459,210 +30290,6 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-tutti gli additivi secondo l’allegato 3
-Monostearato di sorbitano
-Tristearato di sorbitano
-Monolaurato di sorbitano
-Monooleato di sorbitano
-Monopalmitato di sorbitano
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Biossido di zolfo
-
-Complessi delle clorofille e clorofilline
-con rame
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Caroteni
-Rosso di barbabietola
-Antociani
-Acido sorbico
-
-Additivo
-
-BPF
-BPF
-BPF
-BPF
-BPF
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-2 g/kg
-
-BPF
-
-Livello massimo
-
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-”
-”
-”
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-171
-
-”
-
-”
-
-”
-
-222
-
-”
-
-”
-
-221
-
-”
-
-”
-
-”
-
-”
-
-Bisolfito di sodio
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-”
-
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
-
-”
-
-202
-203
-220
-
-”
-”
-”
-
-”
-”
-”
-
-Additivo
-
-Sorte di zuccheri, prodotti da sorte di zuccheri, melassa
-Sorte di zuccheri,
-200
-Acido sorbico
-prodotti da sorte di
-zuccheri
-
-No E
-
-23
-23.01
-
-Posizione Derrata alimentare
-
-Additivi
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
 10 mg/kg
 
 20 mg/kg
@@ -29672,6 +30299,24 @@ Additivi
 40 mg/kg
 
 1 g/kg
+
+BPF
+BPF
+BPF
+BPF
+BPF
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+
+2 g/kg
+2 g/kg
+50 mg/kg
 
 Livello massimo
 
@@ -29679,8 +30324,8 @@ unicamente per zucchero gelificante per la produzione di
 prodotti con una sostanza secca solubile < 65 %; solo o
 somma di E 200, 202, 203; espresso come acido libero;
 riferito al prodotto finale
-”
-”
+''
+''
 unicamente per fruttosio, il lattosio e zucchero di orzo; solo
 o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -29690,302 +30335,90 @@ espresso come SO2
 eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+
+''
+''
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-172
+175
 
-223
-
-”
-
-”
-
-”
-
-227
-
-”
-
-”
-
-226
-
-”
-
-”
-
-224
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Bisolfito di calcio
-
-”
-
-”
-
-Solfito di calcio
-
-”
-
-”
-
-Metabisolfito di potassio
-
-”
-
-”
-
-Metabisolfito di sodio
-
-Additivo
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-10 mg/kg
-
-20 mg/kg
-
-40 mg/kg
-
-Livello massimo
-
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per fruttosio, il lattosio e zucchero di orzo; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per sciroppo di glucosio, anche disidratato; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-”
-”
-”
-Melassa
-
-”
 221
-Solfito di sodio
-”
-222
-Bisolfito di sodio
-”
-223
-Metabisolfito di sodio
-”
+
+''
+
+''
+
+''
+
 224
-Metabisolfito di potassio
-”
-226
-Solfito di calcio
-”
-227
-Bisolfito di calcio
-”
-228
-Bisolfito di potassio
-”
-–
-tutti gli additivi secondo l’allegato 3
-”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-Articoli di confetteria e dolciumi
-Articoli di confetteria
-100
-Curcumina
-e dolciumi (esclusa
-gomma da masticare)
 
-”
+''
 
-”
-”
-”
-”
-23.02
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-24
-24.01
+223
 
-173
+''
 
-”
+''
 
-”
+222
 
-–
-–
-–
-–
-220
+''
 
-”
-
-”
-
-228
-
-”
-
-”
-
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Aromatizzanti artificiali
-Biossido di zolfo
-
-”
-
-”
-
-Bisolfito di potassio
-
-”
-
-”
-
-”
-
-”
-
-Additivo
+''
 
 No E
 
@@ -29993,25 +30426,218 @@ Posizione Derrata alimentare
 
 Additivi
 
-300 mg/kg
+''
+
+Metabisolfito di potassio
+
+''
+
+''
+
+Metabisolfito di sodio
+
+''
+
+''
+
+Bisolfito di sodio
+
+''
+
+''
+
+Solfito di sodio
+
+Additivo
+
+20 mg/kg
+
+40 mg/kg
+
+10 mg/kg
+
+20 mg/kg
+
+40 mg/kg
+
+10 mg/kg
+
+20 mg/kg
+
+40 mg/kg
+
+10 mg/kg
+
+20 mg/kg
+
+40 mg/kg
+
+Livello massimo
+
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+''
+
+176
+
+''
+
+''
+
+''
+
+–
+–
+–
+–
+
+''
+
+''
+
+228
+
+''
+
+''
+
+227
+
+''
+
+''
+
+226
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti artificiali
+
+''
+
+''
+
+Bisolfito di potassio
+
+''
+
+''
+
+Bisolfito di calcio
+
+''
+
+''
+
+Solfito di calcio
+
+''
+
+Additivo
 
 BPF
 BPF
 BPF
+BPF
 
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
-70 mg/kg
+10 mg/kg
 
-BPF
-BPF
-BPF
-BPF
-70 mg/kg
+20 mg/kg
+
+40 mg/kg
+
+10 mg/kg
+
+20 mg/kg
+
+40 mg/kg
 
 10 mg/kg
 
@@ -30023,10 +30649,24 @@ BPF
 
 Livello massimo
 
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-
+eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per fruttosio, il lattosio e zucchero di orzo; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per sciroppo di glucosio, anche disidratato; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
 eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -30040,270 +30680,127 @@ eccetto fruttosio, lattosio e maltosio e sciroppo di glucosio;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 unicamente per prodotti in compresse
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-”
-”
-
-”
-”
-
-174
-
-”
-
-”
-
-”
-
-124
-”
-
-122
-”
-
-”
-
-120
+177
 
 110
-”
 
-”
+''
 
 104
 
-”
+''
 
 101
 102
 
-No E
+''
+''
 
-Posizione Derrata alimentare
+''
+''
 
-Derrate alimentari e oggetti d'uso
+''
 
-Ponceau 4R
-”
+''
+221
+Solfito di sodio
+''
+222
+Bisolfito di sodio
+''
+223
+Metabisolfito di sodio
+''
+224
+Metabisolfito di potassio
+''
+226
+Solfito di calcio
+''
+227
+Bisolfito di calcio
+''
+228
+Bisolfito di potassio
+''
+–
+tutti gli additivi secondo l’allegato 3
+''
+''
+Estratti di aromi
+''
+''
+Aromatizzanti naturali
+''
+''
+Aromatizzanti identici a quelli naturali
+Articoli di confetteria e dolciumi
+Articoli di confetteria e 100
+Curcumina
+dolciumi (esclusa gomma
+da masticare)
+''
+''
+''
 
-Azorubina
-”
-
-”
-
-Cocciniglia
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+24
+24.01
 
 Giallo arancio S
-”
 
-”
+''
 
 Giallo chinolina
 
-”
+''
 
 Riboflavine
 Tartrazina
 
-”
+Biossido di zolfo
+
+220
+
+Melassa
+
+23.02
 
 Additivo
-
-50 mg/kg
-500 mg/kg
-
-50 mg/kg
-500 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-50 mg/kg
-500 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-BPF
-300 mg/kg
-
-500 mg/kg
-
-Livello massimo
-
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-175
-
-129
-
-”
-
-”
-
-150a
-
-”
-
-142
-
-140
-141
-
-”
-
-133
-
-”
-
-132
-
-”
-
-131
-
-”
 
 No E
 
@@ -30311,34 +30808,16 @@ Posizione Derrata alimentare
 
 Additivi
 
-Caramello semplice
+50 mg/kg
 
-”
+500 mg/kg
 
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
+300 mg/kg
 
-”
-
-Blu brillante FCF
-
-”
-
-Indigotina
-
-”
-
-Blu patentato V
-
-”
-
-Rosso allura AC
-
-Additivo
+500 mg/kg
 
 BPF
+300 mg/kg
 
 500 mg/kg
 
@@ -30346,22 +30825,17 @@ BPF
 
 BPF
 BPF
+BPF
 
-500 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
+70 mg/kg
 
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-300 mg/kg
+70 mg/kg
 
 Livello massimo
 
@@ -30371,6 +30845,13 @@ eccetto rivestimenti e decorazioni; solo o somma di E 100,
 unicamente per rivestimenti e decorazioni; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni
 
 eccetto rivestimenti e decorazioni; solo o somma di E 100,
 102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
@@ -30378,105 +30859,88 @@ eccetto rivestimenti e decorazioni; solo o somma di E 100,
 unicamente per rivestimenti e decorazioni; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
+''
 
-”
-”
-”
+''
+''
 
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
+''
 
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-176
+''
 
-150b
-150c
-150d
-151
+''
 
-”
-”
-”
-”
+178
 
-”
-”
-”
-”
+''
 
-160f
+''
 
-”
+''
 
-160e
+132
 
-”
+''
 
-160d
+131
 
-160a
-160b
-160c
+''
 
-153
-155
-”
+129
 
-”
+124
+''
+
+122
+''
+
+''
+
+120
 
 No E
 
@@ -30484,30 +30948,27 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Estere dell’acido apocarotenoico
+Indigotina
 
-”
+''
 
-Apocarotenale
+Blu patentato V
 
-”
+''
 
-Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
+Rosso allura AC
 
-Carbone vegetale
-Bruno HT
-”
+Ponceau 4R
+''
 
-”
+Azorubina
+''
 
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
+''
+
+Cocciniglia
+
+''
 
 Additivo
 
@@ -30521,8 +30982,175 @@ Additivo
 
 300 mg/kg
 
-BPF
-20 mg/kg
+50 mg/kg
+500 mg/kg
+
+50 mg/kg
+500 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+Livello massimo
+
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+
+''
+
+179
+
+''
+
+''
+
+''
+
+160a
+
+153
+155
+''
+
+''
+
+150a
+150b
+150c
+150d
+151
+
+''
+
+142
+
+140
+141
+
+''
+
+133
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+Caroteni
+
+Carbone vegetale
+Bruno HT
+''
+
+''
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+''
+
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+''
+
+Blu brillante FCF
+
+''
+
+Additivo
+
 BPF
 
 BPF
@@ -30534,27 +31162,23 @@ BPF
 BPF
 BPF
 BPF
+BPF
 300 mg/kg
 
+500 mg/kg
+
+300 mg/kg
+
+BPF
+BPF
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
 Livello massimo
-
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-
-unicamente per rivestimenti e decorazioni
 
 eccetto rivestimenti e decorazioni
 unicamente per rivestimenti e decorazioni; solo o somma di
@@ -30568,81 +31192,301 @@ unicamente per rivestimenti e decorazioni; solo o somma di
 E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
 
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-177
+''
 
-”
+''
 
-”
+''
 
-”
+''
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+180
+
+160b
+160c
+160d
+
+''
+''
+''
+
+''
+''
+''
+
+162
+163
+170
+171
+172
+173
+174
+175
+
+''
+
+161b
+
+''
+
+160f
+
+''
+
+160e
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Livello massimo
+
+Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Alluminio
+Argento
+Oro
+
+''
+
+Luteina
+
+''
+
+Estere dell’acido apocarotenoico
+
+''
+
+Apocarotenale
+
+''
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+Annatto, bissina, norbissina
+20 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+300 mg/kg
+
+Additivo
+
+unicamente per rivestimenti e decorazioni
+''
+''
+
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+eccetto rivestimenti e decorazioni; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per rivestimenti e decorazioni; solo o somma di
+E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
+142, 151, 155, 160d, 160e, 160f e 161b
+
+unicamente per rivestimenti e decorazioni
+
+Osservazioni
+
+817.022.31
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+181
+
+200
+
+''
+
+''
+
+432
+433
+434
+
+339
+340
+341
+343
+405
+426
 
 221
 222
 223
+224
+226
+227
+228
+297
+338
 
 202
 203
@@ -30656,29 +31500,67 @@ Osservazioni
 219
 220
 
-162
-163
-170
-171
-172
-173
-174
-175
-200
-
-”
-
-161b
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+1.5 g/kg
+10 g/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+50 mg/kg
+1 g/kg
+5 g/kg
+
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+0.3 g/kg
+0.3 g/kg
+0.3 g/kg
+0.3 g/kg
+50 mg/kg
+
+1.5 g/kg
+
+Livello massimo
+
+Monolaurato di poliossietilensorbitano
+1 g/kg
+Monooleato di poliossietilene sorbitano
+1 g/kg
+Monopalmitato di poliossietilene sorbitano 1 g/kg
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Alginato di propan-1,2-diolo
+Emicellulosa di soia
+
 Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Acido fumarico
+Acido ortofosforico
 
 Sorbato di potassio
 Sorbato di calcio
@@ -30692,387 +31574,122 @@ p-Idrossibenzoato di metile
 Metil-p-Idrossibenzoato di sodio
 Biossido di zolfo
 
-Rosso di barbabietola
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Alluminio
-Argento
-Oro
 Acido sorbico
 
-”
-
-Luteina
-
-”
-
 Additivo
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-0.3 g/kg
-0.3 g/kg
-0.3 g/kg
-0.3 g/kg
-50 mg/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-1.5 g/kg
-
-500 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-Livello massimo
-
-unicamente per rivestimenti e decorazioni
-”
-”
-solo o somma di E 200, 202, 203, 210, 211, 212, 213, 214,
-215, 218 e 219; espresso come acido libero
-”
-”
-”
-”
-”
-”
-solo o somma di E 214, 215, 218 e 219
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2; proveniente da sciroppo di glucosio
-”
-”
-”
-
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-eccetto rivestimenti e decorazioni; solo o somma di E 100,
-102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
-155, 160d, 160e, 160f e 161b
-unicamente per rivestimenti e decorazioni; solo o somma di
-E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
-142, 151, 155, 160d, 160e, 160f e 161b
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-178
-
-224
-226
-227
-228
-297
-338
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-451
-452
-473
-474
-475
-477
-481
-482
-491
-492
-493
-494
-495
-
-432
-433
-434
-435
-436
-450
-
-339
-340
-341
-343
-405
-426
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Trifosfati
-Polifosfati
-Esteri di saccarosio con gli acidi grassi
-Sucrogliceridi
-Esteri poliglicerici degli acidi grassi
-Esteri del propilenglicole degli acidi grassi
-Stearoil-2-lattilato di sodio
-Stearoil-2-lattilato di calcio
-Monostearato di sorbitano
-Tristearato di sorbitano
-Monolaurato di sorbitano
-Monooleato di sorbitano
-Monopalmitato di sorbitano
-
-Monolaurato di poliossietilensorbitano
-Monooleato di poliossietilene sorbitano
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
-Tristearato di poliossietilene sorbitano
-Difosfati
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Alginato di propan-1,2-diolo
-Emicellulosa di soia
-
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Acido fumarico
-Acido ortofosforico
-
-Additivo
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-1.5 g/kg
-10 g/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-50 mg/kg
-1 g/kg
-5 g/kg
-
-Livello massimo
-
-solo o somma di E 481 e 482
-”
-solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
 
 unicamente per dolciumi a base di sostanze gelatinose, ad
 eccezione delle coppette di gelatina
 solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-solo o somma di E 473 e 474
-”
+''
+''
 
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+solo o somma di E 200, 202, 203, 210, 211, 212, 213, 214,
+215, 218 e 219; espresso come acido libero
+''
+''
+''
+''
+''
+''
+solo o somma di E 214, 215, 218 e 219
+''
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2; proveniente da sciroppo di glucosio
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+182
 
-”
-”
-”
-”
+435
+436
+450
 
-”
+''
+''
+''
 
-”
-”
-
-179
-
-551
-
-”
-
-”
-
-–
-–
-
-–
-
-951
-957
-959
-1204
+''
+''
+''
 
 552
 553a
@@ -31088,23 +31705,29 @@ Osservazioni
 904
 905
 907
-950
+
+451
+452
+473
+474
+475
+477
+481
+482
+491
+492
+493
+494
+495
+551
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Estratti di aromi
-Aromatizzanti naturali
-
-tutti gli additivi secondo l’allegato 3
-
-Aspartame
-Taumatina
-Neoesperidina DC
-Pullulan
+Livello massimo
 
 Silicato di calcio
 Silicati di magnesio
@@ -31120,19 +31743,6 @@ Cera di carnauba
 Gommalacca
 Cera microcristallina
 Poli-1-decene idrogenato
-Acesulfame K
-
-Biossido di silicio
-
-Additivo
-
-BPF
-BPF
-
-2.5 g/kg
-10 mg/kg
-150 mg/kg
-BPF
 
 10 g/kg
 10 g/kg
@@ -31148,139 +31758,141 @@ BPF
 BPF
 BPF
 2 g/kg
-800 mg/kg
 
+Trifosfati
+5 g/kg
+Polifosfati
+5 g/kg
+Esteri di saccarosio con gli acidi grassi
+5 g/kg
+Sucrogliceridi
+5 g/kg
+Esteri poliglicerici degli acidi grassi
+2 g/kg
+Esteri del propilenglicole degli acidi grassi 5 g/kg
+Stearoil-2-lattilato di sodio
+5 g/kg
+Stearoil-2-lattilato di calcio
+5 g/kg
+Monostearato di sorbitano
+5 g/kg
+Tristearato di sorbitano
+5 g/kg
+Monolaurato di sorbitano
+5 g/kg
+Monooleato di sorbitano
+5 g/kg
+Monopalmitato di sorbitano
+5 g/kg
+Biossido di silicio
 10 g/kg
 
-Livello massimo
+Monostearato di poliossietilene sorbitano 1 g/kg
+Tristearato di poliossietilene sorbitano
+1 g/kg
+Difosfati
+5 g/kg
+
+Additivo
 
 unicamente come agente di rivestimento
-”
-”
-”
-”
-”
-unicamente per pasticche molli; in caso di impiego combinato di E 950, 951, 957 e 959 solo proporzionalmente;
-unicamente come esaltatore di sapidità
-”
-”
-”
-unicamente per microconfetti per rinfrescare l’alito sotto
-forma di "cartine"
-E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
-414, 415, 417, 418 e 440 non possono essere utilizzate nella
-produzione di coppette di gelatina definite (= dolciumi a
-base di sostanze gelatinose di consistenza solida, contenuti
-in coppette semirigide, destinati ad essere ingeriti in un
-unico boccone dopo essere stati proiettati in bocca
-esercitando una pressione sulla coppetta)
+''
+''
+''
+''
+''
 
+solo o somma di E 481 e 482
+''
+solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
+''
 unicamente per il trattamento di superficie; solo o somma di
 E 551, 552, 553a, 553b, 554, 555, 556 e 559
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+solo o somma di E 473 e 474
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
 
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-”
-
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-
-180
-
-–
-–
-100
-
-”
-”
+''
+''
+''
+''
 Gomma da masticare
 
-”
-”
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
 24.02
 
-153
-155
-160a
-160b
+''
+''
 
-150a
-150b
-150c
-150d
-151
+''
+''
+''
 
-142
+''
+''
+''
+
+''
+
+183
+
+950
+
+''
+
+''
 
 131
-132
-133
-140
-141
 
 122
 124
@@ -31293,30 +31905,26 @@ Gomma da masticare
 101
 102
 
+–
+–
+–
+–
+100
+
+–
+
+951
+957
+959
+1204
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Carbone vegetale
-Bruno HT
-Caroteni
-Annatto, bissina, norbissina
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
+Additivi
 
 Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
 
 Azorubina
 Ponceau 4R
@@ -31329,30 +31937,24 @@ Cocciniglia
 Riboflavine
 Tartrazina
 
+Estratti di aromi
+Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti artificiali
 Curcumina
 
+tutti gli additivi secondo l’allegato 3
+
+Aspartame
+Taumatina
+Neoesperidina DC
+Pullulan
+
+Acesulfame K
+
 Additivo
 
-BPF
-50 mg/kg
-BPF
-20 mg/kg
-
-BPF
-BPF
-BPF
-BPF
 300 mg/kg
-
-300 mg/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
 
 50 mg/kg
 50 mg/kg
@@ -31367,9 +31969,250 @@ BPF
 
 BPF
 BPF
+BPF
+BPF
 300 mg/kg
+
+2.5 g/kg
+10 mg/kg
+150 mg/kg
+BPF
+
+800 mg/kg
 
 Livello massimo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+E 110, 122, 124 e 155 solo al massimo 50 mg/kg
+
+unicamente per pasticche molli; in caso di impiego
+combinato di E 950, 951, 957 e 959 solo proporzionalmente;
+unicamente come esaltatore di sapidità
+''
+''
+''
+unicamente per microconfetti per rinfrescare l'alito sotto
+forma di «cartine»
+E 400, 401, 402, 403, 404, 406, 407, 407a, 410, 412, 413,
+414, 415, 417, 418 e 440 non possono essere utilizzate nella
+produzione di coppette di gelatina definite (= dolciumi a
+base di sostanze gelatinose di consistenza solida, contenuti
+in coppette semirigide, destinati ad essere ingeriti in un
+unico boccone dopo essere stati proiettati in bocca
+esercitando una pressione sulla coppetta)
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+184
+
+132
+133
+140
+141
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+202
+203
+210
+211
+
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+153
+155
+160a
+160b
+160c
+160d
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+BPF
+BPF
+BPF
+300 mg/kg
+
+300 mg/kg
+
+300 mg/kg
+300 mg/kg
+BPF
+BPF
+
+Livello massimo
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+Benzoato di sodio
+
+Apocarotenale
+Estere dell' acido apocarotenoico
+Luteina
+Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido sorbico
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+
+300 mg/kg
+300 mg/kg
+300 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1.5 g/kg
+
+Carbone vegetale
+BPF
+Bruno HT
+50 mg/kg
+Caroteni
+BPF
+Annatto, bissina, norbissina
+20 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+300 mg/kg
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Additivo
+
+solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
+espresso come acido libero
+''
+''
+''
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
 unicamente per rivestimenti e decorazioni
 
@@ -31379,105 +32222,15 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-E 110, 122, 124 e 155 solo al massimo 50 mg/kg
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+185
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-181
-
-160c
-
-”
-
-”
-
-202
-203
-210
-211
 212
 213
 297
@@ -31494,127 +32247,6 @@ Osservazioni
 343
 405
 416
-
-160e
-160f
-161b
-162
-163
-170
-171
-172
-200
-
-160d
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Acido fumarico
-Gallato di propile
-Gallato di ottile
-Gallato di dodecile
-butilidrochinone terziario
-Butilidrossianisolo
-Butilidrossitoluolo
-Acido ortofosforico
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Alginato di propan-1,2-diolo
-Gomma karaya
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido sorbico
-
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Additivo
-
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-2 g/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-400 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-5 g/kg
-5 g/kg
-
-300 mg/kg
-300 mg/kg
-300 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1.5 g/kg
-
-300 mg/kg
-
-BPF
-
-Livello massimo
-
-solo o somma di E 310, 311, 312, 319, 320 e 321
-”
-”
-”
-”
-”
-
-solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
-espresso come acido libero
-”
-”
-”
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-182
-
 432
 433
 434
@@ -31633,117 +32265,235 @@ Osservazioni
 493
 494
 495
-551
-552
-553a
-553b
-554
-555
-556
-559
-650
-900
-901
-902
-903
-904
-905
-907
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
 
+Livello massimo
+
+Benzoato di potassio
+1.5 g/kg
+Benzoato di calcio
+1.5 g/kg
+Acido fumarico
+2 g/kg
+Gallato di propile
+400 mg/kg
+Gallato di ottile
+400 mg/kg
+Gallato di dodecile
+400 mg/kg
+butilidrochinone terziario
+400 mg/kg
+Butilidrossianisolo
+400 mg/kg
+Butilidrossitoluolo
+400 mg/kg
+Acido ortofosforico
+BPF
+Fosfati di sodio
+BPF
+Fosfati di potassio
+BPF
+Fosfati di calcio
+BPF
+Fosfati di magnesio
+BPF
+Alginato di propan-1,2-diolo
+5 g/kg
+Gomma karaya
+5 g/kg
 Monolaurato di poliossietilensorbitano
+5 g/kg
 Monooleato di poliossietilene sorbitano
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
+5 g/kg
+Monopalmitato di poliossietilene sorbitano 5 g/kg
+Monostearato di poliossietilene sorbitano 5 g/kg
 Tristearato di poliossietilene sorbitano
+5 g/kg
 Difosfati
+BPF
 Trifosfati
+BPF
 Polifosfati
+BPF
 Esteri di saccarosio con gli acidi grassi
+10 g/kg
 Sucrogliceridi
+10 g/kg
 Esteri poliglicerici degli acidi grassi
+5 g/kg
 Stearoil-2-lattilato di sodio
+2 g/kg
 Stearoil-2-lattilato di calcio
+2 g/kg
 Monostearato di sorbitano
+5 g/kg
 Tristearato di sorbitano
+5 g/kg
 Monolaurato di sorbitano
+5 g/kg
 Monooleato di sorbitano
+5 g/kg
 Monopalmitato di sorbitano
+5 g/kg
+
+Additivo
+
+solo o somma di E 481 e 482
+''
+solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
+''
+
+solo o somma di E 473 e 474
+''
+
+solo o somma di E 432, 433, 434, 435 e 436
+''
+''
+''
+''
+
+solo o somma di E 310, 311, 312, 319, 320 e 321
+''
+''
+''
+''
+''
+
+''
+''
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+186
+
+''
+''
+
+''
+''
+
+104
+
+101
+102
+
+Giallo chinolina
+
+Riboflavine
+Tartrazina
+
+Curcumina
+
+100
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Gelato commestibile
+Gelato commestibile
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+25
+25.01
+
 Biossido di silicio
 Silicato di calcio
 Silicati di magnesio
@@ -31760,176 +32510,6 @@ Cera di carnauba
 Gommalacca
 Cera microcristallina
 Poli-1-decene idrogenato
-
-Additivo
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-BPF
-BPF
-BPF
-10 g/kg
-10 g/kg
-5 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-100 mg/kg
-BPF
-BPF
-1.2 g/kg
-BPF
-BPF
-2 g/kg
-
-Livello massimo
-
-unicamente per il trattamento di superficie
-”
-”
-”
-”
-”
-
-solo o somma di E 481 e 482
-”
-solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
-
-solo o somma di E 473 e 474
-”
-
-solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-”
-”
-
-”
-
-”
-
-”
-”
-
-”
-”
-”
-”
-
-”
-”
-
-”
-
-”
-
-”
-”
-
-”
-”
-”
-”
-
-183
-
-”
-”
-
-”
-”
-
-131
-132
-133
-140
-
-124
-129
-
-122
-
-120
-
-104
-110
-
-101
-102
-
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-
-Ponceau 4R
-Rosso allura AC
-
-Azorubina
-
-Cocciniglia
-
-Giallo chinolina
-Giallo arancio S
-
-Riboflavine
-Tartrazina
-
-Curcumina
-
-100
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Gelato commestibile
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-25
-25.01
-
 Acesulfame K
 
 Aspartame
@@ -31942,11 +32522,59 @@ Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 Aromatizzanti artificiali
 
+551
+552
+553a
+553b
+554
+555
+556
+559
+650
+900
+901
+902
+903
+904
+905
+907
 950
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Additivo
 
@@ -31964,22 +32592,9 @@ No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
 150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-
-50 mg/kg
-150 mg/kg
-
-50 mg/kg
-
-150 mg/kg
-
-150 mg/kg
-50 mg/kg
 
 BPF
 150 mg/kg
@@ -31996,131 +32611,119 @@ BPF
 150 mg/kg
 BPF
 
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/kg
+100 mg/kg
+BPF
+BPF
+1.2 g/kg
+BPF
+BPF
+2 g/kg
 800 mg/kg
 
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al massimo 150 mg/kg
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al massimo 150 mg/kg
-”
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
+unicamente per il trattamento di superficie
+''
+''
+''
+''
+''
 in caso di impiego combinato di E 950, 951, 957 e 959 solo
 proporzionalmente; unicamente come esaltatore di sapidità
-”
-”
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
 
-”
-”
-”
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-184
+''
+''
 
-141
+''
+''
+''
+''
 
-”
+187
 
-”
+110
 
-339
-340
-341
-343
+''
 
-160e
-160f
-161b
-162
-163
-170
-171
-172
-338
-
-160d
+''
 
 160a
 160b
 160c
+160d
 
 153
 155
@@ -32133,68 +32736,24 @@ Osservazioni
 
 142
 
+131
+132
+133
+140
+141
+
+124
+129
+
+122
+
+120
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido ortofosforico
-
-Caroteni
-Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Carbone vegetale
-Bruno HT
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
-
-Additivo
-
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-
-150 mg/kg
-150 mg/kg
-150 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/kg
-
-150 mg/kg
-
-BPF
-20 mg/kg
-BPF
+Additivi
 
 BPF
 50 mg/kg
@@ -32207,22 +32766,61 @@ BPF
 
 150 mg/kg
 
+150 mg/kg
+150 mg/kg
+150 mg/kg
 BPF
+BPF
+
+50 mg/kg
+150 mg/kg
+
+50 mg/kg
+
+150 mg/kg
+
+50 mg/kg
 
 Livello massimo
 
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
+Caroteni
+BPF
+Annatto, bissina, norbissina
+20 mg/kg
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+150 mg/kg
+
+Carbone vegetale
+Bruno HT
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Ponceau 4R
+Rosso allura AC
+
+Azorubina
+
+Cocciniglia
+
+Giallo arancio S
+
+Additivo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
 
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
@@ -32234,119 +32832,124 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 150 mg/kg
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 150 mg/kg
+''
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+
 Osservazioni
 
 817.022.31
 
-185
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-174
-175
-322
-330
-334
-414
-422
-440
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-451
-Trifosfati
-”
-452
-Polifosfati
-”
-473
-Esteri di saccarosio con gli acidi grassi
-”
-474
-Sucrogliceridi
-”
-477
-Esteri del propilenglicole degli acidi grassi
-”
-491
-Monostearato di sorbitano
-”
-492
-Tristearato di sorbitano
-”
-493
-Monolaurato di sorbitano
-”
-494
-Monooleato di sorbitano
-”
-495
-Monopalmitato di sorbitano
-”
-–
-tutti gli additivi secondo l’allegato 3
-”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-Cacao, cioccolato ed altri prodotti di cacao
-”
+188
+
+160e
+160f
+161b
+162
+163
 170
-Carbonato di calcio
+171
+172
+338
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-26
-26.01
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-Argento
-Oro
-Lecitine
-Acido citrico
-Acido tartarico, L(+)Gomma arabica
-Glicerolo
-Pectine
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-Alginato di propan-1,2-diolo
-Monolaurato di poliossietilensorbitano
-Monooleato di poliossietilene sorbitano
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
-Tristearato di poliossietilene sorbitano
-Difosfati
+451
+452
+473
+474
+477
+491
+492
+493
+494
+495
+–
+–
 
+339
+340
+341
+343
 405
 432
 433
@@ -32355,182 +32958,144 @@ Difosfati
 436
 450
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-Additivo
-
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
+150 mg/kg
+150 mg/kg
+150 mg/kg
 BPF
 BPF
 BPF
-5 g/kg
-5 g/kg
 BPF
 BPF
-BPF
-
-7%
-
-BPF
-BPF
-BPF
-
-1 g/kg
-1 g/kg
-5 g/kg
-5 g/kg
-3 g/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-500 mg/kg
-
-3 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
-1 g/kg
 1 g/kg
 
 Livello massimo
 
-unicamente come agente di rivestimento
+Trifosfati
+1 g/kg
+Polifosfati
+1 g/kg
+Esteri di saccarosio con gli acidi grassi
+5 g/kg
+Sucrogliceridi
+5 g/kg
+Esteri del propilenglicole degli acidi grassi 3 g/kg
+Monostearato di sorbitano
+500 mg/kg
+Tristearato di sorbitano
+500 mg/kg
+Monolaurato di sorbitano
+500 mg/kg
+Monooleato di sorbitano
+500 mg/kg
+Monopalmitato di sorbitano
+500 mg/kg
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+BPF
 
-unicamente come agente di rivestimento
+Fosfati di sodio
+1 g/kg
+Fosfati di potassio
+1 g/kg
+Fosfati di calcio
+1 g/kg
+Fosfati di magnesio
+1 g/kg
+Alginato di propan-1,2-diolo
+3 g/kg
+Monolaurato di poliossietilensorbitano
+1 g/kg
+Monooleato di poliossietilene sorbitano
+1 g/kg
+Monopalmitato di poliossietilene sorbitano 1 g/kg
+Monostearato di poliossietilene sorbitano 1 g/kg
+Tristearato di poliossietilene sorbitano
+1 g/kg
+Difosfati
+1 g/kg
 
-solo o somma di E 170, 500, 501, 503, 524, 525, 526, 527,
-528 e 530; riferito alla sostanza secca priva di grassi,
-espresso come carbonato di potassio
-unicamente per la decorazione di praline
-”
+Apocarotenale
+Estere dell’acido apocarotenoico
+Luteina
+Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido ortofosforico
+
+Additivo
 
 solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+''
+''
 
-unicamente per sorbetti e gelati all’acqua
-solo o somma di E 432, 433, 434, 435 e 436
-”
-”
-”
-”
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
+''
+''
+unicamente per sorbetti e gelati all’acqua
+solo o somma di E 432, 433, 434, 435 e 436
+''
+''
+''
+''
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
 solo o somma di E 473 e 474
-”
+''
+
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-901
-”
-902
-”
-903
-”
-904
-”
-–
-”
-–
-”
-–
-”
-–
-”
-–
-Prodotti per la prepara- 150a
-zione di bevande al cacao
-”
-150b
-”
-150c
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+189
 
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-26.02
-
-186
-
-”
-”
-
-442
-471
-
-”
-”
-
-”
-”
+''
 
 501
 503
@@ -32541,7 +33106,6 @@ zione di bevande al cacao
 527
 528
 530
-553b
 
 476
 492
@@ -32549,37 +33113,23 @@ zione di bevande al cacao
 
 472c
 
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Caramello solfito-caustico
-Caramello ammoniacale
-
-Cera d’api
-Cera candelilla
-Cera di carnauba
-Gommalacca
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Etilvanillina
-”
-Caramello semplice
-
 Carbonati di potassio
 Carbonati di ammonio
 Carbonati di magnesio
 Idrossido di sodio
 Idrossido di potassio
 Idrossido di calcio
-Idrossido d’ammonio
+Idrossido d'ammonio
 Idrossido di magnesio
 Ossido di magnesio
-Talco
 
+Argento
+Oro
+Lecitine
+Acido citrico
+Acido tartarico, L(+)Gomma arabica
+Glicerolo
+Pectine
 Fosfatidi di ammonio
 Mono- e digliceridi degli acidi grassi
 alimentari
@@ -32589,10 +33139,247 @@ Poliricinoleato di poliglicerolo
 Tristearato di sorbitano
 Carbonati di sodio
 
+''
+
+174
+175
+322
+330
+334
+414
+422
+440
+442
+471
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
 Additivo
+
+''
+–
+Aromatizzanti naturali
+''
+–
+Aromatizzanti identici a quelli naturali
+Cacao, cioccolato ed altri prodotti di cacao
+''
+170
+Carbonato di calcio
+
+No E
+
+''
+''
+26
+26.01
+
+Posizione Derrata alimentare
+
+Additivi
+
+7%
+7%
+7%
+7%
+7%
+7%
+7%
+7%
+7%
+
+5 g/kg
+10 g/kg
+7%
+
+BPF
 
 BPF
 BPF
+BPF
+5 g/kg
+5 g/kg
+BPF
+BPF
+BPF
+10 g/kg
+BPF
+
+7%
+
+BPF
+BPF
+
+Livello massimo
+
+unicamente per cioccolato e dolciumi a base di cacao
+''
+solo o somma di E 170, 500, 501, 503, 504, 524, 525, 526,
+527, 528 e 530; riferito alla sostanza secca priva di grassi,
+espresso come carbonato di potassio
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+unicamente come agente di rivestimento
+
+unicamente come agente di rivestimento
+
+solo o somma di E 170, 500, 501, 503, 524, 525, 526, 527,
+528 e 530; riferito alla sostanza secca priva di grassi,
+espresso come carbonato di potassio
+unicamente per la decorazione di praline
+''
+
+Osservazioni
+
+817.022.31
+
+''
+202
+Sorbato di potassio
+1 g/l
+''
+203
+Sorbato di calcio
+1 g/l
+''
+210
+Acido benzoico
+1 g/l
+''
+211
+Benzoato di sodio
+1 g/l
+''
+212
+Benzoato di potassio
+1 g/l
+''
+213
+Benzoato di calcio
+1 g/l
+''
+–
+tutti gli additivi secondo l’allegato 3
+Acqua potabile, acqua sorgiva, acqua minerale naturale ed artificiale, acqua gasata
+Acqua potabile, acqua
+sorgiva, acqua minerale
+naturale, acqua gasata
+Acqua minerale
+338
+Acido ortofosforico
+500 mg/l
+artificiale
+''
+339
+Fosfati di sodio
+500 mg/l
+''
+340
+Fosfati di potassio
+500 mg/l
+
+''
+''
+''
+''
+''
+''
+''
+27
+27.01
+
+190
+
+''
+''
+
+27.02
+
+''
+''
+''
+''
+
+150b
+150c
+150d
+200
+
+901
+902
+903
+904
+–
+–
+–
+–
+–
+150a
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Prodotti per la
+preparazione di bevande
+al cacao
+''
+''
+''
+''
+
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Acido sorbico
+
+Cera d’api
+Cera candelilla
+Cera di carnauba
+Gommalacca
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Etilvanillina
+''
+Caramello semplice
+BPF
+BPF
+BPF
+1 g/l
 
 BPF
 BPF
@@ -32605,51 +33392,60 @@ BPF
 100 mg/kg
 BPF
 
-7%
-7%
-7%
-7%
-7%
-7%
-7%
-7%
-7%
 BPF
 
-5 g/kg
-10 g/kg
-7%
+''
+''
+''
+''
+''
+''
+''
+''
+''
+26.02
 
-BPF
+Talco
 
-10 g/kg
-BPF
+553b
+
+''
 
 Livello massimo
 
-unicamente per cioccolato e dolciumi a base di cacao
-”
-solo o somma di E 170, 500, 501, 503, 504, 524, 525, 526,
-527, 528 e 530; riferito alla sostanza secca priva di grassi,
-espresso come carbonato di potassio
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+
+Additivo
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+
+unicamente per prodotti liquidi; solo o somma di E 200,
+202, 203, 210, 211, 212 e 213; espresso come acido libero
+''
+''
+''
+''
+''
+''
+
 unicamente come agente di rivestimento per prodotti in
 forma di confetti
-”
-”
-”
-”
+''
+''
+''
+''
 nessun aroma di cioccolato e di latte
-”
-”
+''
+''
 eccetto glassature all’acqua e glassature grasse
 unicamente per glassature all’acqua e glassature grasse
 
@@ -32657,149 +33453,137 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-187
+''
 
-202
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-28
-28.01
-”
+''
 
-27.02
+''
 
-”
-202
-Sorbato di potassio
-1 g/l
-”
-203
-Sorbato di calcio
-1 g/l
-”
+''
+
+''
+
+''
+
+191
+
+''
+
+''
+
+''
+
 210
-Acido benzoico
-1 g/l
-”
-211
-Benzoato di sodio
-1 g/l
-”
-212
-Benzoato di potassio
-1 g/l
-”
-213
-Benzoato di calcio
-1 g/l
-”
-–
-tutti gli additivi secondo l’allegato 3
-Acqua potabile, acqua sorgiva, acqua minerale naturale ed artificiale, acqua gasata
-Acqua potabile, acqua
-sorgiva, acqua minerale
-naturale, acqua gasata
-Acqua minerale
-338
-Acido ortofosforico
-500 mg/l
-artificiale
-”
-339
-Fosfati di sodio
-500 mg/l
-”
-340
-Fosfati di potassio
-500 mg/l
-”
+
+''
+
+203
+
+''
+
+202
+
+''
+
+''
 341
-Fosfati di calcio
-500 mg/l
-”
+''
 343
-Fosfati di magnesio
-500 mg/l
-”
+''
 450
-Difosfati
-500 mg/l
-”
+''
 451
-Trifosfati
-500 mg/l
-”
+''
 452
-Polifosfati
-500 mg/l
 Succo e nettare di frutta
 Succo di frutta
 170
-Carbonato di calcio
-BPF
-”
+''
 200
-Acido sorbico
-2 g/l
-
-Sorbato di potassio
-
-”
-
-2 g/l
-
-1 g/l
-
-BPF
-1 g/l
-
-”
-”
-”
-”
-”
-”
-”
-27
-27.01
-
-Caramello solfito-ammoniacale
-Acido sorbico
-
-150d
-200
-
-”
-”
-
-Livello massimo
-
-”
-”
-
-Additivo
 
 No E
+
+''
+''
+''
+''
+''
+28
+28.01
+''
 
 Posizione Derrata alimentare
 
 Additivi
+
+''
+
+Acido benzoico
+
+''
+
+Sorbato di calcio
+
+''
+
+Sorbato di potassio
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+2 g/l
+
+1 g/l
+
+BPF
+2 g/l
+
+Carbonato di calcio
+Acido sorbico
+
+''
+
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+
+Livello massimo
+
+Fosfati di calcio
+Fosfati di magnesio
+Difosfati
+Trifosfati
+Polifosfati
+
+Additivo
+
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
+come acido libero
+unicamente per succo di limone come aromatizzante; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
+come acido libero
 
 unicamente per succo d’uva
 unicamente per succo d’uva ad uso sacramentale; solo o
@@ -32811,97 +33595,93 @@ come acido libero
 unicamente per succo d’uva ad uso sacramentale; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
+unicamente per succo di limone come aromatizzante; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
+come acido libero
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
+come acido libero
+unicamente per succo di limone come aromatizzante; solo o
+somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
+come acido libero
 
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
-
-unicamente per prodotti liquidi; solo o somma di E 200, 202,
-203, 210, 211, 212 e 213; espresso come acido libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-188
-
-”
-
-”
-
-”
-
-”
-
-213
-
-”
-
-212
-
-”
+192
 
 211
 
-”
+''
 
-210
+''
 
-”
+''
 
-203
+221
+
+''
+
+''
+
+220
+
+''
+
+213
+
+''
+
+212
+
+''
 
 No E
 
@@ -32909,41 +33689,39 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
+
+Solfito di sodio
+
+''
+
+''
+
+Biossido di zolfo
+
+''
 
 Benzoato di calcio
 
-”
+''
 
 Benzoato di potassio
 
-”
+''
 
 Benzoato di sodio
 
-”
-
-Acido benzoico
-
-”
-
-Sorbato di calcio
-
-”
-
 Additivo
 
-1 g/l
+70 mg/l
 
-2 g/l
+350 mg/l
 
-1 g/l
+50 mg/l
 
-2 g/l
+350 mg/l
 
-1 g/l
-
-2 g/l
+70 mg/l
 
 1 g/l
 
@@ -32954,25 +33732,18 @@ Additivo
 2 g/l
 
 1 g/l
+
+2 g/l
 
 Livello massimo
 
-unicamente per succo di limone come aromatizzante; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
-come acido libero
 unicamente per succo d’uva ad uso sacramentale; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
 unicamente per succo di limone come aromatizzante; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
-come acido libero
-unicamente per succo di limone come aromatizzante; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
-come acido libero
-unicamente per succo d’uva ad uso sacramentale; solo o
+unicamente per succo d'uva ad uso sacramentale; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
 unicamente per succo di limone come aromatizzante; solo o
@@ -32985,77 +33756,87 @@ unicamente per succo di limone come aromatizzante; solo o
 somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
 come acido libero
 unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
-come acido libero
-unicamente per succo di limone come aromatizzante; solo o
-somma di E 200, 202, 203, 210, 211, 212 e 213; espresso
-come acido libero
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo di limone e di limetta; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’arancia, pompelmo, mela e
+ananasso da consumare sfuso nei servizi di ristorazione; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo di limone e di limetta; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-189
+193
 
-220
+''
 
-”
+''
 
-”
+''
+
+''
+
+''
+
+224
+
+''
+
+''
 
 223
 
-”
+''
 
-”
+''
 
 222
-
-”
-
-”
-
-221
-
-”
-
-”
 
 No E
 
@@ -33063,182 +33844,28 @@ Posizione Derrata alimentare
 
 Additivi
 
-Metabisolfito di sodio
+''
 
-”
-
-”
-
-Bisolfito di sodio
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-”
-
-Biossido di zolfo
-
-Additivo
-
-350 mg/l
-
-50 mg/l
-
-70 mg/l
-
-350 mg/l
-
-50 mg/l
-
-70 mg/l
-
-350 mg/l
-
-50 mg/l
-
-350 mg/l
-
-70 mg/l
-
-Livello massimo
-
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo di limone e di limetta; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’arancia, pompelmo, mela e
-ananasso da consumare sfuso nei servizi di ristorazione; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo di limone e di limetta; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo d’arancia, pompelmo, mela e
-ananasso da consumare sfuso nei servizi di ristorazione; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo di limone e di limetta; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo d’arancia, pompelmo, mela e
-ananasso da consumare sfuso nei servizi di ristorazione; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo di limone e di limetta; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-190
-
-”
-
-”
-
-”
-
-”
-
-227
-
-”
-
-”
-
-226
-
-”
-
-”
-
-224
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Bisolfito di calcio
-
-”
-
-”
-
-Solfito di calcio
-
-”
-
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
-”
+''
+
+Metabisolfito di sodio
+
+''
+
+''
+
+Bisolfito di sodio
+
+''
 
 Additivo
 
-70 mg/l
-
-350 mg/l
-
 50 mg/l
 
 70 mg/l
@@ -33254,12 +33881,13 @@ Additivo
 50 mg/l
 
 70 mg/l
+
+350 mg/l
+
+50 mg/l
 
 Livello massimo
 
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
 unicamente per succo d’arancia, pompelmo, mela e
 ananasso da consumare sfuso nei servizi di ristorazione; solo
 o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
@@ -33289,133 +33917,122 @@ di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
 unicamente per succo d’uva ad uso sacramentale; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo d’arancia, pompelmo, mela e
+ananasso da consumare sfuso nei servizi di ristorazione; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-Succo di frutta diluito
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-28.02
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-191
+''
 
-”
+''
+''
+''
+''
 
-”
+194
 
-”
+226
 
-222
+''
 
-”
-
-221
-
-”
+''
 
 296
 300
 330
 336
-440
-900
-220
 
-”
+''
 
-”
+''
 
 228
+
+''
+
+''
+
+227
+
+''
+
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
-
-Bisolfito di sodio
-
-”
-
-Solfito di sodio
-
-”
+Derrate alimentari e oggetti d'uso
 
 Acido malico
 Acido ascorbico
 Acido citrico
 Tartrati di potassio
-Pectine
-Dimetilpolisilossano
-Biossido di zolfo
 
-”
+''
 
-”
+''
 
 Bisolfito di potassio
 
-”
+''
+
+''
+
+Bisolfito di calcio
+
+''
+
+''
+
+Solfito di calcio
 
 Additivo
 
-25 mg/l
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
 3 g/l
 BPF
 3 g/l
 BPF
-3 g/l
-10 mg/l
-25 mg/l
 
 50 mg/l
 
@@ -33425,9 +34042,198 @@ BPF
 
 50 mg/l
 
+70 mg/l
+
+350 mg/l
+
+50 mg/l
+
+70 mg/l
+
+350 mg/l
+
 Livello massimo
 
 unicamente per succo d’uva
+
+unicamente per succo di limone e di limetta; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo d’arancia, pompelmo, mela e
+ananasso da consumare sfuso nei servizi di ristorazione; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo di limone e di limetta; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo d’arancia, pompelmo, mela e
+ananasso da consumare sfuso nei servizi di ristorazione; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo di limone e di limetta; solo o somma
+di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva ad uso sacramentale; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo d’arancia, pompelmo, mela e
+ananasso da consumare sfuso nei servizi di ristorazione; solo
+o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per succo d’ananas
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+195
+
+440
+900
+220
+
+''
+''
+Succo di frutta diluito
+
+''
+''
+28.02
+
+''
+
+226
+
+''
+
+224
+
+''
+
+223
+
+''
+
+222
+
+''
+
+221
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+Solfito di calcio
+
+''
+
+Metabisolfito di potassio
+
+''
+
+Metabisolfito di sodio
+
+''
+
+Bisolfito di sodio
+
+''
+
+Solfito di sodio
+
+''
+
+Pectine
+Dimetilpolisilossano
+Biossido di zolfo
+
+Additivo
+
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+3 g/l
+10 mg/l
+25 mg/l
+
+Livello massimo
+
 unicamente per succhi di ananasso e di frutto della passione
 unicamente per succo d’ananas
 unicamente per succhi di mela e di pera; solo o somma di
@@ -33443,90 +34249,106 @@ unicamente per succo d’uva; solo o somma di E 220, 221,
 unicamente per succhi di mela e di pera; solo o somma di
 E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-
-unicamente per succo d’arancia, pompelmo, mela e
-ananasso da consumare sfuso nei servizi di ristorazione; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo di limone e di limetta; solo o somma
-di E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per succhi di mela e di pera; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
 SO2
-unicamente per succo d’uva ad uso sacramentale; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo d’arancia, pompelmo, mela e
-ananasso da consumare sfuso nei servizi di ristorazione; solo
-o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per succo d’ananas
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per succhi di mela e di pera; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per succhi di mela e di pera; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+Nettare di frutta
 
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+28.03
 
-”
+''
+''
+''
+''
+''
+''
 
-”
+196
 
-”
+227
 
-”
+''
 
-”
+''
 
-”
+221
+222
+223
+224
+226
+227
 
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-192
-
-”
-
-”
-
-”
+220
 
 270
 296
@@ -33535,181 +34357,6 @@ Osservazioni
 327
 330
 331
-
-”
-
-228
-
-”
-
-227
-
-”
-
-226
-
-”
-
-224
-
-”
-
-223
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Acido lattico
-Acido malico
-Lattato di sodio
-Lattato di potassio
-Lattato di calcio
-Acido citrico
-Citrati di sodio
-
-”
-
-Bisolfito di potassio
-
-”
-
-Bisolfito di calcio
-
-”
-
-Solfito di calcio
-
-”
-
-Metabisolfito di potassio
-
-”
-
-Metabisolfito di sodio
-
-”
-
-Additivo
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
-25 mg/l
-
-10 mg/l
-
-Livello massimo
-
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per succhi di mela e di pera; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per succhi di mela e di pera; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per succhi di mela e di pera; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per succhi di mela e di pera; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per succhi di mela e di pera; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per succo d’uva; solo o somma di E 220, 221,
-222, 223, 224, 226, 227 e 228; espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-Nettare di frutta
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Concentrato di succo di
-frutta
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-28.03
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-28.04
-
-193
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
 332
 333
 334
@@ -33719,54 +34366,17 @@ frutta
 352
 440
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-
-221
-222
-223
-224
-226
-227
 228
-300
-440
 
-221
-222
-223
-224
-226
-227
-228
-270
-300
-330
-440
-220
-
-220
+''
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
 Solfito di sodio
 Bisolfito di sodio
@@ -33774,25 +34384,16 @@ Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
 Bisolfito di calcio
-Bisolfito di potassio
-Acido ascorbico
-Pectine
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
+Biossido di zolfo
+
 Acido lattico
-Acido ascorbico
+Acido malico
+Lattato di sodio
+Lattato di potassio
+Lattato di calcio
 Acido citrico
-Pectine
-Biossido di zolfo
-
-Biossido di zolfo
-
+Citrati di sodio
 Citrati di potassio
 Citrati di calcio
 Acido tartarico, L(+)Tartrato di sodio e di potassio
@@ -33801,33 +34402,32 @@ Malato di potassio
 Malati di calcio
 Pectine
 
+''
+
+Bisolfito di potassio
+
+''
+
+Bisolfito di calcio
+
 Additivo
 
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
-250 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+
+50 mg/l
+
 BPF
-3 g/l
-
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-5 g/l
 BPF
-5 g/l
-3 g/l
-250 mg/l
-
-50 mg/l
-
+BPF
+BPF
+BPF
+BPF
+BPF
 BPF
 BPF
 BPF
@@ -33837,7 +34437,200 @@ BPF
 BPF
 1 g/l
 
+10 mg/l
+
+25 mg/l
+
+10 mg/l
+
+25 mg/l
+
 Livello massimo
+
+unicamente per succhi diluiti di ananasso e di frutto della
+passione
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+
+unicamente per succhi di mela e di pera; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per succhi di mela e di pera; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per succo d’uva; solo o somma di E 220, 221,
+222, 223, 224, 226, 227 e 228; espresso come SO2
+
+Osservazioni
+
+817.022.31
+
+Sciroppo, bevanda da tavola, gazosa, polvere e concentrato per bevande
+Sciroppo, sciroppo di
+100
+Curcumina
+100 mg/l
+granatina, sciroppo di
+frutta
+''
+101
+Riboflavine
+BPF
+''
+102
+Tartrazina
+100 mg/l
+
+''
+''
+
+''
+
+''
+''
+
+''
+
+197
+
+''
+''
+
+120
+
+104
+110
+
+221
+222
+223
+224
+226
+227
+228
+300
+440
+
+Cocciniglia
+
+Giallo chinolina
+Giallo arancio S
+
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Acido ascorbico
+Pectine
+
+100 mg/l
+
+100 mg/l
+50 mg/l
+
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
+250 mg/l
+BPF
+3 g/l
+
+50 mg/l
+5 g/l
+BPF
+5 g/l
+3 g/l
+250 mg/l
+
+29
+29.01
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Bisolfito di potassio
+Acido lattico
+Acido ascorbico
+Acido citrico
+Pectine
+Biossido di zolfo
+
+228
+270
+300
+330
+440
+220
+
+''
+''
+''
+''
+''
+Concentrato di succo di
+frutta
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+Livello massimo
+
+''
+''
+''
+''
+''
+28.04
+
+Additivo
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+riferito alla bevanda pronta al consumo
+''
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 100 mg/l; riferito alla bevanda pronta al consumo
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+riferito alla bevanda pronta al consumo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+riferito alla bevanda pronta al consumo
 
 unicamente per concentrati di succo di ananasso e di frutto
 della passione; riferito al succo di frutta ricostituito
@@ -33845,67 +34638,97 @@ della passione; riferito al succo di frutta ricostituito
 unicamente per nettari di frutto della passione e di ananasso
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2; riferito al concentrato
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-unicamente per succhi diluiti di ananasso e di frutto della
-passione
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
 
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-194
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+''
+
+''
+''
+
+198
+
+122
+
+''
+
+''
+
+160e
+160f
+
+160a
+160c
+160d
+
+153
+155
 
 150a
 150b
 150c
+150d
+151
 
 142
 
@@ -33918,11 +34741,56 @@ Osservazioni
 124
 129
 
-122
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+50 mg/l
+
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+
+100 mg/l
+
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+
+50 mg/l
+100 mg/l
+
+50 mg/l
+
+Livello massimo
+
+Apocarotenale
+Estere dell’acido apocarotenoico
+
+100 mg/l
+100 mg/l
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/l
+
+Carbone vegetale
+Bruno HT
 
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
 
 Blu patentato V
 Indigotina
@@ -33937,188 +34805,89 @@ Rosso allura AC
 
 Azorubina
 
-Cocciniglia
-
-BPF
-BPF
-BPF
-
-100 mg/l
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-
-50 mg/l
-100 mg/l
-
-50 mg/l
-
-100 mg/l
-
-100 mg/l
-50 mg/l
-
-”
-
-120
-
-Giallo chinolina
-Giallo arancio S
-
-”
-
-104
-110
-
-”
-
-”
-”
-
-”
-”
-
-Livello massimo
-
-”
-”
-
 Additivo
 
-Sciroppo, bevanda da tavola, gazosa, polvere e concentrato per bevande
-100
-Curcumina
-100 mg/l
-Sciroppo, sciroppo di
-granatina, sciroppo di
-frutta
-”
-101
-Riboflavine
-BPF
-”
-102
-Tartrazina
-100 mg/l
-
-No E
-
-29
-29.01
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
 riferito alla bevanda pronta al consumo
+''
+''
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-riferito alla bevanda pronta al consumo
-”
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
 massimo 100 mg/l; riferito alla bevanda pronta al consumo
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-riferito alla bevanda pronta al consumo
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
-massimo 100 mg/l; riferito alla bevanda pronta al consumo
-”
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-riferito alla bevanda pronta al consumo
-”
-”
-”
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
 riferito alla bevanda pronta al consumo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+riferito alla bevanda pronta al consumo
+
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 100 mg/l; riferito alla bevanda pronta al consumo
+''
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
+riferito alla bevanda pronta al consumo
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
+199
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-
-”
-”
-”
-
-195
-
-150d
-151
-
-”
-”
-
-”
-”
-
-211
-212
-213
-
-202
-203
-210
-
-160e
-160f
 161b
 162
 163
@@ -34127,204 +34896,24 @@ Osservazioni
 172
 200
 
-160d
+''
+''
+''
+''
+''
+''
+''
 
-160a
-160c
-
-153
-155
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
-Antociani
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Acido sorbico
-
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Carbone vegetale
-Bruno HT
-
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Additivo
-
-150 mg/l
-150 mg/l
-150 mg/l
-
-300 mg/l
-300 mg/l
-150 mg/l
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-300 mg/l
-
-100 mg/l
-
-BPF
-BPF
-
-BPF
-50 mg/l
-
-BPF
-100 mg/l
-
-Livello massimo
-
-solo o somma di E 200, 202 e 203; in combinazione con
-E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
-acido libero; riferito allo sciroppo; proveniente dalla materia
-prima del frutto o dell’estratto
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero; riferito allo sciroppo; proveniente dalla materia prima
-del frutto o dell’estratto
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-riferito alla bevanda pronta al consumo
-”
-”
-”
-
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
-massimo 100 mg/l; riferito alla bevanda pronta al consumo
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b;
-riferito alla bevanda pronta al consumo
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-Toppings (sciroppi per
-frittelle, gelati ecc.) e
-prodotti simili
-”
-”
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-29.02
-
-”
-”
-”
-”
-”
-”
-
-196
-
-”
-”
-
-220
-
-”
-
-”
-
-104
-110
-120
-122
-124
-129
-
-101
-102
-
-–
-100
-
-–
-–
+''
+''
+''
+''
+''
+''
+''
 
 237
 238
-–
 –
 –
 
@@ -34337,33 +34926,25 @@ prodotti simili
 228
 236
 
+211
+212
+213
+220
+
+202
+203
+210
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Giallo chinolina
-Giallo arancio S
-Cocciniglia
-Azorubina
-Ponceau 4R
-Rosso allura AC
-
-Riboflavine
-Tartrazina
-
-Aromatizzanti identici a quelli naturali
-Curcumina
-
-Aromatizzanti naturali
-”
+Additivi
 
 Formiato di sodio
 Formiato di calcio
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
-”
 
 Solfito di sodio
 Bisolfito di sodio
@@ -34374,27 +34955,25 @@ Bisolfito di calcio
 Bisolfito di potassio
 Acido formico
 
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
 Biossido di zolfo
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+
+Luteina
+Rosso di barbabietola
+Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Acido sorbico
 
 Additivo
 
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-
-BPF
-500 mg/l
-
-BPF
-500 mg/l
-
-BPF
-BPF
-
-BPF
 BPF
 
 1 g/l
@@ -34409,128 +34988,361 @@ BPF
 40 mg/l
 1 g/l
 
+150 mg/l
+150 mg/l
+150 mg/l
 40 mg/l
+
+300 mg/l
+300 mg/l
+150 mg/l
+
+100 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+300 mg/l
 
 Livello massimo
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
+unicamente per sciroppo
 
-unicamente per sciroppo
-unicamente per sciroppo di agrumi; gli aromi devono
-provenire da agrumi
-unicamente per sciroppo
-unicamente per sciroppo di agrumi; gli aromi devono
-provenire da agrumi
-unicamente per sciroppo
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
+solo o somma di E 200, 202 e 203; in combinazione con
+E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
+acido libero; riferito allo sciroppo; proveniente dalla materia
+prima del frutto o dell’estratto
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero; riferito allo sciroppo; proveniente dalla materia
+prima del frutto o dell' estratto
+''
+''
+''
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2; riferito allo sciroppo
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 solo o somma di E 236, 237 e 238; espresso come acido
-libero; riferito allo sciroppo; proveniente dalla materia prima
-del frutto
-”
-”
+libero; riferito allo sciroppo; proveniente dalla materia
+prima del frutto
+''
+''
+
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+Toppings (sciroppi per
+frittelle, gelati ecc.) e
+prodotti simili
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
+''
+''
 
-”
+''
+29.02
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+200
 
-”
-”
+''
+''
 
-197
+–
 
+''
+
+''
+
+153
+
+150a
+150b
+150c
+150d
+151
+
+142
+
+104
+110
+120
+122
+124
+129
 131
 132
 133
 140
 141
 
-”
-”
-”
-”
-”
+101
+102
 
-”
-”
-”
-”
-”
+–
+100
+
+–
+–
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Carbone vegetale
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
+Azorubina
+Ponceau 4R
+Rosso allura AC
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Riboflavine
+Tartrazina
+
+Aromatizzanti identici a quelli naturali
+Curcumina
+
+Aromatizzanti naturali
+''
+
+''
+
+Additivo
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+500 mg/l
+
+500 mg/l
+
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+BPF
+BPF
+
+BPF
+500 mg/l
+
+BPF
+500 mg/l
+
+BPF
+BPF
+
+BPF
+
+Livello massimo
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+unicamente per sciroppo di agrumi; gli aromi devono
+provenire da agrumi
+unicamente per sciroppo
+unicamente per sciroppo di agrumi; gli aromi devono
+provenire da agrumi
+unicamente per sciroppo
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+Osservazioni
+
+817.022.31
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+
+201
+
+155
+
+''
+
+''
+
+339
+340
+341
+343
+450
+
+221
+222
+223
+224
+226
+227
+228
+338
 
 202
 203
+220
 
 160e
 160f
@@ -34542,21 +35354,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
-
-153
-155
-
-150a
-150b
-150c
-150d
-151
-
-142
+160d
 
 No E
 
@@ -34564,8 +35364,28 @@ Posizione Derrata alimentare
 
 Additivi
 
+500 mg/l
+
+Livello massimo
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Difosfati
+
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Acido ortofosforico
+
 Sorbato di potassio
 Sorbato di calcio
+Biossido di zolfo
 
 Apocarotenale
 Estere dell’acido apocarotenoico
@@ -34577,164 +35397,138 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+3 g/l
+
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+40 mg/l
+3 g/l
+
+1 g/l
+1 g/l
+40 mg/l
+
+500 mg/l
+500 mg/l
+500 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+1 g/l
+
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+500 mg/l
 
-Carbone vegetale
 Bruno HT
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
 
 Additivo
 
-1 g/l
-1 g/l
-
-500 mg/l
-500 mg/l
-500 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-1 g/l
-
-500 mg/l
-
-BPF
-BPF
-
-BPF
-500 mg/l
-
-BPF
-BPF
-BPF
-BPF
-500 mg/l
-
-500 mg/l
-
-500 mg/l
-500 mg/l
-500 mg/l
-BPF
-BPF
-
-Livello massimo
-
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-”
-”
-”
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Bevanda da tavola,
-gazosa, acqua da tavola
-”
-”
+''
 
-”
-”
+''
 
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-29.03
+''
 
-”
-”
+''
+''
 
-”
+''
+''
 
-198
+''
 
-”
-”
+''
 
-220
+''
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
+
+''
+''
+
+202
+
+150a
+150b
+
+142
+
+131
+132
+133
+140
+141
+
+124
+129
+
+122
 
 120
 
@@ -34744,11 +35538,6 @@ gazosa, acqua da tavola
 101
 102
 
-339
-340
-341
-343
-450
 451
 452
 –
@@ -34758,20 +35547,51 @@ gazosa, acqua da tavola
 –
 100
 
-221
-222
-223
-224
-226
-227
-228
-338
+''
+''
+''
+''
+''
+''
+''
+Bevanda da tavola,
+gazosa, acqua da tavola
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+29.03
+
+''
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+Caramello semplice
+Caramello solfito-caustico
+
+Blu patentato V
+Indigotina
+Blu brillante FCF
+Clorofille, clorofilline
+Complessi delle clorofille e clorofilline
+con rame
+Verde S
+
+Ponceau 4R
+Rosso allura AC
+
+Azorubina
 
 Cocciniglia
 
@@ -34781,11 +35601,6 @@ Giallo arancio S
 Riboflavine
 Tartrazina
 
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Difosfati
 Trifosfati
 Polifosfati
 tutti gli additivi secondo l’allegato 3
@@ -34795,18 +35610,23 @@ Aromatizzanti identici a quelli naturali
 Aromatizzanti artificiali
 Curcumina
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Acido ortofosforico
-
-Biossido di zolfo
-
 Additivo
+
+BPF
+BPF
+
+100 mg/l
+
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+
+50 mg/l
+100 mg/l
+
+50 mg/l
 
 100 mg/l
 
@@ -34824,331 +35644,105 @@ BPF
 
 3 g/l
 3 g/l
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-3 g/l
-
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-40 mg/l
-3 g/l
-
-40 mg/l
 
 Livello massimo
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
 somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
 massimo 100 mg/l
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 100 mg/l
+''
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
+203
 
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-
-199
-
-122
-
-”
-
-”
-
-160e
-160f
-161b
-162
-163
-
-160d
-
-160a
-160c
-
-153
-155
-
-150a
-150b
 150c
 150d
 151
 
-142
+''
+''
+''
 
-131
-132
-133
-140
-141
-
-124
-129
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Apocarotenale
-Estere dell’acido apocarotenoico
-Luteina
-Rosso di barbabietola
-Antociani
-
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-Carbone vegetale
-Bruno HT
-
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Blu patentato V
-Indigotina
-Blu brillante FCF
-Clorofille, clorofilline
-Complessi delle clorofille e clorofilline
-con rame
-Verde S
-
-Ponceau 4R
-Rosso allura AC
-
-Azorubina
-
-Additivo
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-
-100 mg/l
-
-BPF
-BPF
-
-BPF
-50 mg/l
-
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-
-100 mg/l
-
-100 mg/l
-100 mg/l
-100 mg/l
-BPF
-BPF
-
-50 mg/l
-100 mg/l
-
-50 mg/l
-
-Livello massimo
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
-massimo 100 mg/l
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
-massimo 100 mg/l
-”
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-200
-
-170
-171
-172
-200
-
-”
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-
-222
-
-”
-
-221
-
-”
+''
+''
+''
 
 211
 212
@@ -35159,21 +35753,37 @@ Osservazioni
 203
 210
 
+160e
+160f
+161b
+162
+163
+170
+171
+172
+200
+
+160a
+160c
+160d
+
+153
+155
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
 
-”
+BPF
+50 mg/l
 
-Bisolfito di sodio
+BPF
+BPF
+100 mg/l
 
-”
-
-Solfito di sodio
-
-”
+Livello massimo
 
 Benzoato di sodio
 Benzoato di potassio
@@ -35184,159 +35794,163 @@ Sorbato di potassio
 Sorbato di calcio
 Acido benzoico
 
+Apocarotenale
+Estere dell' acido apocarotenoico
+Luteina
+Rosso di barbabietola
+Antociani
 Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
+150 mg/l
+150 mg/l
+150 mg/l
+50 mg/l
+
+300 mg/l
+300 mg/l
+150 mg/l
+
+100 mg/l
+100 mg/l
+100 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+300 mg/l
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/l
+
+Carbone vegetale
+Bruno HT
+
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
 Additivo
-
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
-150 mg/l
-150 mg/l
-150 mg/l
-50 mg/l
-
-300 mg/l
-300 mg/l
-150 mg/l
-
-BPF
-BPF
-BPF
-300 mg/l
-
-Livello massimo
 
 solo o somma di E 200, 202 e 203; in combinazione con
 E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
 acido libero
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero
-”
-”
-”
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero
+''
+''
+''
 unicamente per bevande contenenti almeno 235 g/l di
 sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
 224, 226, 227 e 228; espresso come SO2
-eccetto bevande contenenti almeno 235 g/l di sciroppo di
-glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
-227 e 228; espresso come SO2; proveniente dal concentrato
-di succo di frutta
-unicamente per bevande contenenti almeno 235 g/l di
-sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
-224, 226, 227 e 228; espresso come SO2
-eccetto bevande contenenti almeno 235 g/l di sciroppo di
-glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
-227 e 228; espresso come SO2; proveniente dal concentrato
-di succo di frutta
-unicamente per bevande contenenti almeno 235 g/l di
-sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
-224, 226, 227 e 228; espresso come SO2
-eccetto bevande contenenti almeno 235 g/l di sciroppo di
-glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
-227 e 228; espresso come SO2; proveniente dal concentrato
-di succo di frutta
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+
+somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b al
+massimo 100 mg/l
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-201
+204
 
-223
+''
 
-”
+''
 
-”
+''
 
-228
-
-”
-
-227
-
-”
-
-226
-
-”
+''
 
 224
 
-”
+''
+
+223
+
+''
+
+222
+
+''
+
+221
 
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Bisolfito di potassio
-
-”
-
-Bisolfito di calcio
-
-”
-
-Solfito di calcio
-
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
+''
+
+Bisolfito di sodio
+
+''
+
+Solfito di sodio
+
+''
+
 Additivo
 
-50 mg/l
-
 20 mg/l
 
 50 mg/l
@@ -35352,12 +35966,11 @@ Additivo
 20 mg/l
 
 50 mg/l
+
+20 mg/l
 
 Livello massimo
 
-unicamente per bevande contenenti almeno 235 g/l di
-sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
-224, 226, 227 e 228; espresso come SO2
 eccetto bevande contenenti almeno 235 g/l di sciroppo di
 glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
 227 e 228; espresso come SO2; proveniente dal concentrato
@@ -35386,98 +35999,74 @@ di succo di frutta
 unicamente per bevande contenenti almeno 235 g/l di
 sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
 224, 226, 227 e 228; espresso come SO2
+eccetto bevande contenenti almeno 235 g/l di sciroppo di
+glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
+227 e 228; espresso come SO2; proveniente dal concentrato
+di succo di frutta
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-202
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
 
-474
-900
-999
-–
-–
-–
-–
+''
+''
+''
+''
+''
 
-451
-452
-473
+''
+''
+''
+
+205
+
+226
+
+''
+
+''
 
 356
 357
 363
-405
-444
-445
-450
 
 339
 340
@@ -35489,11 +36078,53 @@ Osservazioni
 297
 338
 
+''
+
+228
+
+''
+
+227
+
+''
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
+
+Adipato di sodio
+Adipato di potassio
+Acido succinico
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
+Acido adipico
+
+Dimetildicarbonato
+Acido fumarico
+Acido ortofosforico
+
+''
+
+Bisolfito di potassio
+
+''
+
+Bisolfito di calcio
+
+''
+
+Solfito di calcio
+
+Additivo
+
+10 g/l
+10 g/l
+3 g/l
 
 700 mg/l
 700 mg/l
@@ -35507,72 +36138,35 @@ Derrate alimentari e oggetti d'uso
 
 20 mg/l
 
+50 mg/l
+
+20 mg/l
+
+50 mg/l
+
+20 mg/l
+
+50 mg/l
+
 Livello massimo
 
-Sucrogliceridi
-Dimetilpolisilossano
-Estratto di quillaia
-tutti gli additivi secondo l’allegato 3
-Estratti di aromi
-Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-
-Trifosfati
-Polifosfati
-Esteri di saccarosio con gli acidi grassi
-
-BPF
-BPF
-BPF
-
-5 g/l
-10 mg/l
-200 mg/l
-
-700 mg/l
-700 mg/l
-5 g/l
-
-Adipato di sodio
-10 g/l
-Adipato di potassio
-10 g/l
-Acido succinico
-3 g/l
-Alginato di propan-1,2-diolo
-300 mg/l
-Acetato isobutirrico di saccarosio
-300 mg/l
-Esteri della glicerina della resina del legno 100 mg/l
-Difosfati
-700 mg/l
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Acido adipico
-
-Dimetildicarbonato
-Acido fumarico
-Acido ortofosforico
-
-”
-
-Additivo
-
-calcolato come estratto anidro
-
-unicamente per bevande torbide
-”
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-unicamente per bevande al cocco e alla mandorla; solo o
-somma di E 473 e 474
-”
-
+unicamente per bevande contenenti almeno 235 g/l di
+sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
+224, 226, 227 e 228; espresso come SO2
+eccetto bevande contenenti almeno 235 g/l di sciroppo di
+glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
+227 e 228; espresso come SO2; proveniente dal concentrato
+di succo di frutta
+unicamente per bevande contenenti almeno 235 g/l di
+sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
+224, 226, 227 e 228; espresso come SO2
+eccetto bevande contenenti almeno 235 g/l di sciroppo di
+glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
+227 e 228; espresso come SO2; proveniente dal concentrato
+di succo di frutta
+unicamente per bevande contenenti almeno 235 g/l di
+sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
+224, 226, 227 e 228; espresso come SO2
 eccetto bevande contenenti almeno 235 g/l di sciroppo di
 glucosio; solo o somma di E 220, 221, 222, 223, 224, 226,
 227 e 228; espresso come SO2; proveniente dal concentrato
@@ -35581,340 +36175,178 @@ quantità introdotta, quantità residua non rilevabile
 unicamente per polveri solubili per bevande con frutti
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per polveri solubili per bevande; solo o somma
 di E 355, 356 e 357; espresso come acido libero
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+206
 
-”
-”
-”
+''
+''
+''
+''
 
-203
+''
+474
+Sucrogliceridi
+''
+900
+Dimetilpolisilossano
+''
+999
+Estratto di quillaia
+''
+–
+tutti gli additivi secondo l’allegato 3
+''
+–
+Estratti di aromi
+''
+–
+Aromatizzanti naturali
+''
+–
+Aromatizzanti identici a quelli naturali
+Succo di verdura
+Succo di verdura
+–
+tutti gli additivi secondo l’allegato 3
+Bevande istantanee e bevande pronte
+Bevande istantanee e
+150a
+Caramello semplice
+bevande pronte
+''
+150b Caramello solfito-caustico
+''
+150c
+Caramello ammoniacale
+''
+150d Caramello solfito-ammoniacale
+''
+200
+Acido sorbico
 
-”
-”
-”
-”
-”
-
-356
-357
-363
-
-339
-340
-341
-343
-355
-
-338
+''
+''
+''
+''
+''
+''
+''
+30
+30.01
+31
+31.01
 
 211
 212
 213
-242
-297
-
-Adipato di sodio
-Adipato di potassio
-Acido succinico
-
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
-Acido adipico
-
-Acido ortofosforico
-
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Dimetildicarbonato
-Acido fumarico
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-
-”
-”
-”
-”
-”
 
 202
 203
 210
 
-”
-”
-”
-
-”
-”
-”
-
-Additivo
-
-Succo di verdura
-”
-–
-tutti gli additivi secondo l’allegato 3
-Bevande istantanee e bevande pronte
-”
-150a
-Caramello semplice
-”
-150b Caramello solfito-caustico
-”
-150c
-Caramello ammoniacale
-”
-150d Caramello solfito-ammoniacale
-”
-200
-Acido sorbico
-
-No E
-
-30
-30.01
-31
-31.01
-”
-”
-”
-”
-
-Posizione Derrata alimentare
-
-Additivi
-
-10 g/l
-10 g/l
-3 g/l
-
-2 g/kg
-2 g/kg
-2 g/kg
-2 g/kg
-10 g/l
-
-2 g/kg
-
-150 mg/l
-150 mg/l
-150 mg/l
-250 mg/l
-1 g/l
-
-300 mg/l
-300 mg/l
-150 mg/l
-
-BPF
-BPF
-BPF
-BPF
-300 mg/l
-
-Livello massimo
-
-unicamente per concentrati per l’aromatizzazione del caffè
-”
-”
-”
-solo o somma di E 200, 202 e 203; in combinazione con
-E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
-acido libero
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero
-”
-”
-”
-quantità introdotta, quantità residua non rilevabile
-unicamente per prodotti istantanei a base di tè, erbe, frutta o
-guarana
-unicamente per tè istantaneo e tè di erbe istantaneo; solo o
-somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
-unicamente per polvere a dissoluzione istantanea; solo o
-somma di E 355, 356 e 357; espresso come acido libero
-”
-”
-unicamente per polvere a dissoluzione istantanea
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-”
-
-”
-492
-Tristearato di sorbitano
-”
-493
-Monolaurato di sorbitano
-”
-494
-Monooleato di sorbitano
-”
-495
-Monopalmitato di sorbitano
-”
-–
-tutti gli additivi secondo l’allegato 3
-”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-”
-–
-Aromatizzanti di affumicatura
-”
-–
-Etilmaltolo
-Vermut e bevande simili, sidro, birra e vino senz’alcool
-Vermut, aperitivo e
-100
-Curcumina
-bitter senz’alcool
-”
-101
-Riboflavine
-”
-102
-Tartrazina
-”
-104
-Giallo chinolina
-”
-110
-Giallo arancio S
-”
-120
-Cocciniglia
-”
-122
-Azorubina
-
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-32
-32.01
-
-204
-
-”
-”
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-
-”
-481
-482
-491
-
-”
-474
-
 451
 452
 473
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-Stearoil-2-lattilato di sodio
-Stearoil-2-lattilato di calcio
-Monostearato di sorbitano
+Livello massimo
 
-”
-Sucrogliceridi
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
 
 Trifosfati
 Polifosfati
 Esteri di saccarosio con gli acidi grassi
 
-Difosfati
+150 mg/l
+150 mg/l
+150 mg/l
 
+300 mg/l
+300 mg/l
+150 mg/l
+
+BPF
+BPF
+BPF
+300 mg/l
+
+BPF
+
+BPF
+BPF
+BPF
+
+5 g/l
+10 mg/l
+200 mg/l
+
+700 mg/l
+700 mg/l
+5 g/l
+
+Alginato di propan-1,2-diolo
+300 mg/l
+Acetato isobutirrico di saccarosio
+300 mg/l
+Esteri della glicerina della resina del legno 100 mg/l
+Difosfati
+700 mg/l
+
+405
+444
+445
 450
 
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
 Additivo
 
@@ -35924,175 +36356,138 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
-100 mg/l
+''
+''
+''
+solo o somma di E 200, 202 e 203; in combinazione con
+E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
+acido libero
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero
+''
+''
+''
 
-100 mg/l
+unicamente per concentrati per l'aromatizzazione del caffè
 
-BPF
-BPF
-BPF
-BPF
-50 mg/l
+calcolato come estratto anidro
 
-500 mg/l
-500 mg/l
-500 mg/l
-500 mg/l
-
-10 g/l
-2 g/l
-2 g/l
-500 mg/l
-
-10 g/l
-1 g/l
-
-2 g/kg
-2 g/kg
-1 g/l
-
-2 g/kg
-
-Livello massimo
-
-eccetto Vermut analcolico; solo o somma di E 100, 101,
-102, 104, 110, 120, 122, 123, 124 e 129
-”
-”
-”
-”
-”
-”
-
-eccetto caffè e succedanei di caffè
-
-unicamente per tè istantaneo e tè di erbe istantaneo; solo o
-somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+unicamente per bevande torbide
+''
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-unicamente per bevande pronte a base di caffè o di succedanei di caffè in scatola; solo o somma di E 473 e 474
-unicamente per bevande calde; solo o somma di E 473 e 474
-unicamente per bevande pronte a base di caffè o di succedanei di caffè in scatola; solo o somma di E 473 e 474
-unicamente per bevande calde; solo o somma di E 473 e 474
-unicamente per bevande calde; solo o somma di E 481 e 482
-”
-unicamente per concentrati liquidi di tè, di tè di frutta e di tè
-di erbe; solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+unicamente per bevande al cocco e alla mandorla; solo o
+somma di E 473 e 474
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-205
+''
+''
+''
+''
+''
 
-123
-124
-129
-150a
-150b
-150c
-150d
-200
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+207
+
+242
+297
+
+''
+''
+
+''
+''
+
+492
+493
+494
+495
+
+''
+481
+482
+491
+
+''
+474
+
+451
+452
+473
+
+356
+357
+363
+450
 
 339
 340
 341
 343
+355
 
-221
-222
-223
-224
-226
-227
-228
-242
 338
-
-211
-212
-213
-220
-
-202
-203
-210
 
 No E
 
@@ -36100,60 +36495,247 @@ Posizione Derrata alimentare
 
 Additivi
 
+Tristearato di sorbitano
+Monolaurato di sorbitano
+Monooleato di sorbitano
+Monopalmitato di sorbitano
+
+''
+Stearoil-2-lattilato di sodio
+Stearoil-2-lattilato di calcio
+Monostearato di sorbitano
+
+''
+Sucrogliceridi
+
+Trifosfati
+Polifosfati
+Esteri di saccarosio con gli acidi grassi
+
+Adipato di sodio
+Adipato di potassio
+Acido succinico
+Difosfati
+
 Fosfati di sodio
 Fosfati di potassio
 Fosfati di calcio
 Fosfati di magnesio
+Acido adipico
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Dimetildicarbonato
 Acido ortofosforico
+
+Dimetildicarbonato
+Acido fumarico
+
+Additivo
+
+500 mg/l
+500 mg/l
+500 mg/l
+500 mg/l
+
+10 g/l
+2 g/l
+2 g/l
+500 mg/l
+
+10 g/l
+1 g/l
+
+2 g/kg
+2 g/kg
+1 g/l
+
+10 g/l
+10 g/l
+3 g/l
+2 g/kg
+
+2 g/kg
+2 g/kg
+2 g/kg
+2 g/kg
+10 g/l
+
+2 g/kg
+
+250 mg/l
+1 g/l
+
+Livello massimo
+
+quantità introdotta, quantità residua non rilevabile
+unicamente per prodotti istantanei a base di tè, erbe, frutta o
+guarana
+unicamente per tè istantaneo e tè di erbe istantaneo; solo o
+somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+''
+''
+unicamente per polvere a dissoluzione istantanea; solo o
+somma di E 355, 356 e 357; espresso come acido libero
+''
+''
+unicamente per polvere a dissoluzione istantanea
+unicamente per tè istantaneo e tè di erbe istantaneo; solo o
+somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+unicamente per bevande pronte a base di caffè o di
+succedanei di caffè in scatola; solo o somma di E 473 e 474
+unicamente per bevande calde; solo o somma di E 473 e 474
+unicamente per bevande pronte a base di caffè o di
+succedanei di caffè in scatola; solo o somma di E 473 e 474
+unicamente per bevande calde; solo o somma di E 473 e 474
+unicamente per bevande calde; solo o somma di E 481 e 482
+''
+unicamente per concentrati liquidi di tè, di tè di frutta e di tè
+di erbe; solo o somma di E 491, 492, 493, 494 e 495
+''
+''
+''
+''
+
+Osservazioni
+
+817.022.31
+
+''
+''
+''
+
+208
+
+211
+212
+213
 
 Benzoato di sodio
 Benzoato di potassio
 Benzoato di calcio
-Biossido di zolfo
 
 Sorbato di potassio
 Sorbato di calcio
 Acido benzoico
 
-Amaranto
-Ponceau 4R
-Rosso allura AC
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Acido sorbico
+''
+''
+''
+
+202
+203
+210
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
 
 Additivo
 
-700 mg/l
-700 mg/l
-700 mg/l
-700 mg/l
+''
+–
+tutti gli additivi secondo l’allegato 3
+''
+–
+Estratti di aromi
+''
+–
+Aromatizzanti naturali
+''
+–
+Aromatizzanti identici a quelli naturali
+''
+–
+Aromatizzanti di affumicatura
+''
+–
+Etilmaltolo
+Vermut e bevande simili, sidro, birra e vino senz’alcool
+Vermut, aperitivo e bitter 100
+Curcumina
+senz'alcool
+''
+101
+Riboflavine
+''
+102
+Tartrazina
+''
+104
+Giallo chinolina
+''
+110
+Giallo arancio S
+''
+120
+Cocciniglia
+''
+122
+Azorubina
+''
+123
+Amaranto
+''
+124
+Ponceau 4R
+''
+129
+Rosso allura AC
+''
+150a
+Caramello semplice
+''
+150b Caramello solfito-caustico
+''
+150c
+Caramello ammoniacale
+''
+150d Caramello solfito-ammoniacale
+''
+200
+Acido sorbico
 
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-50 mg/l
-250 mg/l
-700 mg/l
+No E
+
+''
+''
+''
+''
+''
+''
+32
+32.01
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
 
 150 mg/l
 150 mg/l
 150 mg/l
-50 mg/l
 
 300 mg/l
 300 mg/l
@@ -36162,139 +36744,128 @@ Additivo
 100 mg/l
 100 mg/l
 100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
+100 mg/l
 BPF
 BPF
 BPF
 BPF
 300 mg/l
+
+100 mg/l
+
+BPF
+BPF
+BPF
+BPF
+50 mg/l
 
 Livello massimo
 
 solo o somma di E 200, 202 e 203; in combinazione con
 E 210, 211, 212 e 213 al massimo 250 mg/l; espresso come
 acido libero
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero
-”
-”
-”
-unicamente per bevande contenenti almeno 235 g/l di
-sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
-224, 226, 227 e 228; espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-quantità introdotta, quantità residua non rilevabile
-solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
-espresso come P2O5
-”
-”
-”
-”
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero
+''
+''
+''
 
-”
-”
-”
+eccetto Vermut analcolico; solo o somma di E 100, 101,
+102, 104, 110, 120, 122, 123, 124 e 129
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+eccetto caffè e succedanei di caffè
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-Sidro senz’alcool
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+Sidro senz'alcool
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
 32.02
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
+209
 
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-206
-
-405
-450
-
-”
-”
-
-”
-”
-
-221
-222
-223
-224
-226
-227
-228
-
-202
-203
 220
 
-161b
-200
+''
+
+''
 
 474
 900
@@ -36306,30 +36877,33 @@ Sidro senz’alcool
 150b
 150c
 150d
-160a
-160c
 
 451
 452
 473
 
+339
+340
+341
+343
+405
+450
+
+221
+222
+223
+224
+226
+227
+228
+242
+338
+
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
-
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
+Additivi
 
 Sucrogliceridi
 Dimetilpolisilossano
@@ -36341,38 +36915,32 @@ Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Luteina
-Acido sorbico
 
 Trifosfati
 Polifosfati
 Esteri di saccarosio con gli acidi grassi
 
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
 Alginato di propan-1,2-diolo
 Difosfati
 
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Dimetildicarbonato
+Acido ortofosforico
+
+Biossido di zolfo
+
 Additivo
 
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-80 mg/l
-
-200 mg/l
-200 mg/l
-80 mg/l
-
-200 mg/l
-200 mg/l
-
-BPF
-BPF
 BPF
 BPF
 BPF
@@ -36388,124 +36956,135 @@ BPF
 700 mg/l
 5 g/l
 
+700 mg/l
+700 mg/l
+700 mg/l
+700 mg/l
 300 mg/l
 700 mg/l
 
-Livello massimo
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+50 mg/l
+250 mg/l
+700 mg/l
 
-solo o somma di E 200, 202 e 203; espresso come acido
-libero
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+50 mg/l
+
+Livello massimo
 
 calcolato come estratto anidro
 
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 unicamente per bevande a base di anice; solo o somma di
 E 473 e 474
-”
+''
+
+unicamente per bevande contenenti almeno 235 g/l di
+sciroppo di glucosio; solo o somma di E 220, 221, 222, 223,
+224, 226, 227 e 228; espresso come SO2
+''
+''
+''
+''
+''
+''
+''
+quantità introdotta, quantità residua non rilevabile
+solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
+espresso come P2O5
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-Birra senz’alcool
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-32.03
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-207
+210
 
-296
-300
+160a
+160c
+161b
+200
 
-”
-”
+''
+''
+''
+''
 
-”
-”
-
-221
-222
-223
-224
-226
-
-211
-212
-213
-220
+''
+''
+''
+''
 
 335
 336
@@ -36513,11 +37092,6 @@ Birra senz’alcool
 350
 351
 352
-150a
-150b
-150c
-150d
-210
 
 331
 332
@@ -36528,22 +37102,27 @@ Birra senz’alcool
 302
 330
 
+221
+222
+223
+224
+226
+227
+228
+296
+300
+
+202
+203
+220
+
 No E
 
 Posizione Derrata alimentare
 
-Additivi
+Derrate alimentari e oggetti d'uso
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Biossido di zolfo
+Livello massimo
 
 Tartrati di sodio
 Tartrati di potassio
@@ -36551,11 +37130,6 @@ Tartrato di sodio e di potassio
 Malati di sodio
 Malato di potassio
 Malati di calcio
-Caramello semplice
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Acido benzoico
 
 Citrati di sodio
 Citrati di potassio
@@ -36566,129 +37140,179 @@ Ascorbato di sodio
 Ascorbato di calcio
 Acido citrico
 
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
 Acido malico
 Acido ascorbico
 
+Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
+
+2.5 g/l
+2.5 g/l
+2.5 g/l
+BPF
+BPF
+BPF
+
+1 g/l
+1 g/l
+1 g/l
+2.5 g/l
+
+150 mg/l
+150 mg/l
+1 g/l
+
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+80 mg/l
+BPF
+150 mg/l
+
+200 mg/l
+200 mg/l
+80 mg/l
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Luteina
+200 mg/l
+Acido sorbico
+200 mg/l
+
 Additivo
-
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-20 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-20 mg/l
-
-2.5 g/l
-2.5 g/l
-2.5 g/l
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-
-1 g/l
-1 g/l
-1 g/l
-2.5 g/l
-
-150 mg/l
-150 mg/l
-1 g/l
-
-BPF
-150 mg/l
-
-Livello massimo
-
-unicamente per birra in fusto; solo o somma di E 210, 211,
-212 e 213; espresso come acido libero
-”
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
 
 solo o somma di E 300, 301 e 302; espresso come acido
 libero
-”
-”
-solo o somma di E 330, 331, 332 e 333; espresso come acido
+''
+''
+solo o somma di E 330, 331, 332 e 333; espresso come
+acido libero
+''
+''
+''
+solo o somma di E 334, 335, 336 e 337; espresso come
+acido libero
+''
+''
+''
+
+solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
-”
-solo o somma di E 334, 335, 336 e 337; espresso come acido
-libero
-”
-”
-”
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-221
-”
-222
-”
-223
-”
-224
-”
-226
-”
-227
-”
-228
-”
-242
-”
-270
-”
-300
-Caffè, surrogati di caffè
-”
-901
-”
-902
-”
-903
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-33
-33.01
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Vino e vino spumante
+senz'alcool
+''
+''
 
-208
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+32.04
+
+211
+
+''
+''
+
+150a
+150b
+150c
+150d
+210
+
+Birra senz'alcool
+''
+''
+''
+''
+
+32.03
+''
+''
+''
+''
 
 202
 203
-220
 
+221
+222
+223
+224
+226
 227
 228
 270
@@ -36705,107 +37329,25 @@ Caffè, surrogati di caffè
 962
 200
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Vino e vino spumante
-senz’alcool
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-32.04
-
-”
-”
-”
+211
+212
+213
+220
 
 No E
 
 Posizione Derrata alimentare
 
-Derrate alimentari e oggetti d'uso
+Additivi
 
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-250 mg/l
-BPF
-BPF
-BPF
-BPF
-200 mg/kg
-
-Cera d’api
-Cera candelilla
-Cera di carnauba
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-20 mg/l
-20 mg/l
-BPF
-BPF
-BPF
-BPF
-100 mg/l
-BPF
-350 mg/l
-600 mg/l
-80 mg/l
-250 mg/l
-10 mg/l
-350 mg/l
-200 mg/l
-
-Livello massimo
+Sorbato di potassio
+Sorbato di calcio
 
 Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Dimetildicarbonato
-Acido lattico
-Acido ascorbico
-
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
-
 Bisolfito di calcio
 Bisolfito di potassio
 Acido lattico
@@ -36822,138 +37364,331 @@ Neoesperidina DC
 Sale di aspartame-acesulfame
 Acido sorbico
 
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+Biossido di zolfo
+
+Caramello semplice
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Acido benzoico
+
 Additivo
 
-unicamente come agente di rivestimento per chicchi di caffè
-”
-”
+200 mg/l
+200 mg/l
+
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+20 mg/l
+BPF
+BPF
+BPF
+BPF
+100 mg/l
+BPF
+350 mg/l
+600 mg/l
+80 mg/l
+250 mg/l
+10 mg/l
+350 mg/l
+200 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+20 mg/l
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+Livello massimo
 
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
+
+unicamente per birra in fusto; solo o somma di E 210, 211,
+212 e 213; espresso come acido libero
+''
+''
+''
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
-quantità introdotta, quantità residua non rilevabile
-
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-209
+220
+
+''
+
+''
+221
+''
+222
+''
+223
+''
+224
+''
+226
+''
+227
+''
+228
+''
+242
+''
+270
+''
+300
+Caffè, surrogati di caffè
+Caffè, surrogati di caffè 901
+''
+902
+''
+903
+''
+904
+''
+–
+''
+–
+''
+–
+Tè, mate, tè di erbe e di frutti
+Tè, mate, tè di erbe e di 296
+frutti
+''
+330
+''
+334
+''
+–
+''
+–
+''
+–
+''
+–
+
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+33
+33.01
+''
+''
+''
+''
+''
+''
+34
+34.01
+
+212
+
+''
+''
+''
+''
+''
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+
+Acido malico
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+
+BPF
+BPF
+200 mg/kg
+BPF
+BPF
+BPF
+BPF
+
+Cera d’api
+Cera candelilla
+Cera di carnauba
+Gommalacca
+Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+
+Acido citrico
+Acido tartarico, L(+)Estratti di aromi
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+Aromatizzanti di affumicatura
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+250 mg/l
+BPF
+BPF
+
+200 mg/l
+
+Livello massimo
+
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Dimetildicarbonato
+Acido lattico
+Acido ascorbico
+
+Biossido di zolfo
+
+Additivo
+
+''
+''
+anche per loro estratti
+''
+''
+''
+
+unicamente per tè aromatizzati e loro estratti
+
+unicamente come agente di rivestimento per chicchi di caffè
+''
+''
+''
+anche per loro estratti
+''
+''
+
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
+quantità introdotta, quantità residua non rilevabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+213
+
+''
+
+''
+
+''
 
 202
 203
 220
 
-Sorbato di potassio
-Sorbato di calcio
-Biossido di zolfo
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-
-Additivo
-
-”
-904
-Gommalacca
-”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-Tè, mate, tè di erbe e di frutti
-”
-296
-Acido malico
-”
-330
-Acido citrico
-”
-334
-Acido tartarico, L(+)”
-–
-Estratti di aromi
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-”
-–
-Aromatizzanti di affumicatura
 Vino e bevande contenenti vino
 Vino, vino spumante,
 150a
-Caramello semplice
 vino frizzante, vino
 liquoroso, vino-mosto,
-mosto/succo d’uva
+mosto/succo d'uva
 pastorizzato in fase di
 fermentazione
-”
-150b Caramello solfito-caustico
-”
+''
+150b
+''
 150c
-Caramello ammoniacale
-”
-150d Caramello solfito-ammoniacale
-”
+''
+150d
+''
 170
-Carbonato di calcio
-”
+''
 174
-Argento
-”
+''
 175
-Oro
-”
+''
 200
-Acido sorbico
 
 No E
 
-”
-”
-”
-”
-34
-34.01
-”
-”
-”
-”
-”
-”
 35
 35.01
 
@@ -36961,172 +37696,61 @@ Posizione Derrata alimentare
 
 Additivi
 
-unicamente per vino liquoroso
+''
 
-BPF
+''
+
+''
+
+Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
+
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Carbonato di calcio
+Argento
+Oro
+Acido sorbico
+
+Caramello semplice
+
+Additivo
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
 
 200 mg/l
 200 mg/l
 400 mg/l
+
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+BPF
+
+Livello massimo
 
 unicamente per vino spumante e vino frizzante
-”
+''
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
+''
+''
 unicamente per vino dolce naturale; solo o somma di E 220,
 221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-
-”
-”
-”
-
-unicamente per tè aromatizzati e loro estratti
-”
-”
-anche per loro estratti
-”
-”
-”
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-
-”
-anche per loro estratti
-”
-”
-
-Osservazioni
-
-BPF
-BPF
-BPF
-BPF
-
-Livello massimo
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-210
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-221
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-”
-
-Solfito di sodio
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-Livello massimo
-
 unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+vino frizzante con un tenore di zucchero residuo di almeno 5
+g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
 228; espresso come SO2
 unicamente per vino rosso con un tenore di zucchero residuo
 di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
@@ -37136,521 +37760,72 @@ vino frizzante con un tenore di zucchero residuo inferiore a
 unicamente per vino rosso con un tenore di zucchero residuo
 inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
 226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
+
+''
+''
+''
+
+unicamente per vino liquoroso
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-211
-
-222
-
-”
-
-”
-
-”
-
-”
-
-”
-
-223
-
-”
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-”
-
-Metabisolfito di sodio
-
-”
-
-”
-
-”
-
-”
-
-Bisolfito di sodio
-
-Additivo
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-Livello massimo
-
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-212
-
-”
-
-”
-
-”
-
-”
-
-”
-
-226
-
-”
-
-”
-
-”
-
-”
-
-224
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-Solfito di calcio
-
-”
-
-”
-
-”
-
-”
-
-Metabisolfito di potassio
-
-”
-
-Additivo
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-Livello massimo
-
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-213
-
-”
-
-”
-
-”
-
-”
-
-228
-
-”
-
-”
-
-”
-
-”
-
-227
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-Bisolfito di potassio
-
-”
-
-”
-
-”
-
-”
-
-Bisolfito di calcio
-
-”
-
-”
-
-Additivo
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
-
-260 mg/l
-
-400 mg/l
-
-80 mg/l
-
-160 mg/l
-
-Livello massimo
-
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-unicamente per vino dolce naturale; solo o somma di E 220,
-221, 222, 223, 224, 226, 227 e 228; espresso come SO2
-unicamente per vino bianco e rosato (rosé), vino spumante e
-vino frizzante con un tenore di zucchero residuo di almeno
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espresso come SO2
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-242
-”
-296
-”
-300
-”
-330
-”
-334
-”
-336
-”
-353
-”
-354
-”
-501
-”
-1105
-Bevande contenenti vino 100
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-35.02
-
-”
-
-”
-
-”
+''
 
 214
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-101
+''
 
-”
+222
 
-”
+''
 
-”
+''
+
+''
+
+''
+
+221
 
 No E
 
@@ -37658,11 +37833,591 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
+
+''
+
+Bisolfito di sodio
+
+''
+
+''
+
+''
+
+''
+
+Solfito di sodio
+
+''
+
+Additivo
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+Livello massimo
+
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+215
+
+''
+
+''
+
+''
+
+''
+
+224
+
+''
+
+''
+
+''
+
+''
+
+223
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+Metabisolfito di potassio
+
+''
+
+''
+
+''
+
+''
+
+Metabisolfito di sodio
+
+''
+
+''
+
+Additivo
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+Livello massimo
+
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+216
+
+''
+
+''
+
+''
+
+227
+
+''
+
+''
+
+''
+
+''
+
+226
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Bisolfito di calcio
+
+''
+
+''
+
+''
+
+''
+
+Solfito di calcio
+
+''
+
+''
+
+''
+
+Additivo
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+Livello massimo
+
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+217
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+228
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+''
+
+Bisolfito di potassio
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+400 mg/l
+
+80 mg/l
+
+160 mg/l
+
+210 mg/l
+
+260 mg/l
+
+Livello massimo
+
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+unicamente per vino dolce naturale; solo o somma di E 220,
+221, 222, 223, 224, 226, 227 e 228; espresso come SO2
+unicamente per vino bianco e rosato (rosé), vino spumante e
+vino frizzante con un tenore di zucchero residuo di almeno
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espresso come SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
+vino frizzante con un tenore di zucchero residuo inferiore a
+5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
+228; espressocome SO2
+unicamente per vino rosso con un tenore di zucchero residuo
+inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
+226, 227 e 228; espresso come SO2
+unicamente per vino-mosto, succo d’uva o mosto d’uva
+pastorizzato in fase di fermentazione; solo o somma di
+E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
+SO2
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+218
+
+''
+
+''
+
+104
+
+''
+
+102
+
+''
+
+101
+
+''
+
+''
+242
+''
+296
+''
+300
+''
+330
+''
+334
+''
+336
+''
+353
+''
+354
+''
+501
+''
+1105
+Bevande contenenti vino 100
+
+No E
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+35.02
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Giallo chinolina
+
+''
+
+Tartrazina
+
+''
 
 Riboflavine
 
-”
+''
 
 Dimetildicarbonato
 Acido malico
@@ -37675,13 +38430,13 @@ Carbonati di potassio
 Lisozima
 Curcumina
 
-”
-
-”
-
-”
-
 Additivo
+
+100 mg/l
+
+200 mg/l
+
+100 mg/l
 
 BPF
 
@@ -37700,12 +38455,6 @@ BPF
 BPF
 500 mg/l
 100 mg/l
-
-80 mg/l
-
-160 mg/l
-
-210 mg/l
 
 Livello massimo
 
@@ -37722,140 +38471,6 @@ somma di E 100, 101, 102, 104, 110, 120, 122, 123, 124 e
 129; E 110 e 129; escluso per Americano
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra
-
-invece di E 296
-
-unicamente per vino rosso con un tenore di zucchero residuo
-di almeno 5 g/l, vino bianco e vino rosato, vino spumante e
-vino frizzante con un tenore di zucchero residuo inferiore a
-5 g/l; solo o somma di E 220, 221, 222, 223, 224, 226, 227 e
-228; espressocome SO2
-unicamente per vino rosso con un tenore di zucchero residuo
-inferiore a 5 g/l; solo o somma di E 220, 221, 222, 223, 224,
-226, 227 e 228; espresso come SO2
-unicamente per vino-mosto, succo d’uva o mosto d’uva
-pastorizzato in fase di fermentazione; solo o somma di
-E 220, 221, 222, 223, 224, 226, 227 e 228; espresso come
-SO2
-quantità introdotta, quantità residua non rilevabile
-invece di E 334; calcolato come acido tartarico
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-215
-
-102
-
-”
-
-”
-
-”
-
-122
-
-”
-
-120
-
-”
-
-110
-
-”
-
-104
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-Azorubina
-
-”
-
-Cocciniglia
-
-”
-
-Giallo arancio S
-
-”
-
-Giallo chinolina
-
-”
-
-Tartrazina
-
-Additivo
-
-200 mg/l
-
-100 mg/l
-
-200 mg/l
-
-100 mg/l
-
-200 mg/l
-
-100 mg/l
-
-200 mg/l
-
-100 mg/l
-
-200 mg/l
-
-100 mg/l
-
-Livello massimo
-
 unicamente per Bitter soda, Bitter vino e Americano; solo o
 somma di E 100, 101, 102, 104, 110, 120, 122, 123, 124 e
 129; E 110 e 129; escluso per Americano
@@ -37866,6 +38481,133 @@ e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 unicamente per Bitter soda, Bitter vino e Americano; solo o
 somma di E 100, 101, 102, 104, 110, 120, 122, 123, 124 e
 129; E 110 e 129; escluso per Americano
+
+invece di E 296
+
+quantità introdotta, quantità residua non rilevabile
+invece di E 334; calcolato come acido tartarico
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+219
+
+''
+
+''
+
+''
+
+124
+''
+
+''
+
+123
+
+''
+
+122
+
+''
+
+120
+
+''
+
+110
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+Ponceau 4R
+''
+
+''
+
+Amaranto
+
+''
+
+Azorubina
+
+''
+
+Cocciniglia
+
+''
+
+Giallo arancio S
+
+''
+
+Additivo
+
+100 mg/l
+200 mg/l
+
+100 mg/l
+
+30 mg/l
+
+200 mg/l
+
+100 mg/l
+
+200 mg/l
+
+100 mg/l
+
+200 mg/l
+
+100 mg/l
+
+200 mg/l
+
+Livello massimo
+
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
@@ -37890,69 +38632,92 @@ eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
 161b
+unicamente per vino aromatizzato; esclusi Bitter vino e
+Americano
+unicamente per Bitter soda, Bitter vino e Americano; solo o
+somma di E 100, 101, 102, 104, 110, 120, 122, 123, 124 e
+129; E 110 e 129; escluso per Americano
+''
+eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
+e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
+161b
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-216
+''
 
-123
+''
 
-”
+220
 
-”
+129
+
+''
+
+''
+
+160c
+
+160a
+
+155
+
+153
 
 150a
 150b
 150c
 150d
+151
 
 142
 
@@ -37963,14 +38728,7 @@ Osservazioni
 133
 140
 
-”
-
-129
-
-124
-”
-
-”
+''
 
 No E
 
@@ -37978,10 +38736,46 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+BPF
+
+200 mg/l
+
+BPF
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+
+BPF
+
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+
+200 mg/l
+
+100 mg/l
+
+Livello massimo
+
+Estratto di paprica, capsantina, capsorubinaBPF
+
+Caroteni
+
+Bruno HT
+
+Carbone vegetale
+
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
+Nero brillante BN
 
 Complessi delle clorofille e clorofilline
 con rame
@@ -37992,139 +38786,102 @@ Indigotina
 Blu brillante FCF
 Clorofille, clorofilline
 
-”
+''
 
 Rosso allura AC
 
-Ponceau 4R
-”
-
-”
-
-Amaranto
-
 Additivo
 
-BPF
-BPF
-BPF
-BPF
-
-200 mg/l
-
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-
-200 mg/l
-
-100 mg/l
-
-100 mg/l
-200 mg/l
-
-100 mg/l
-
-30 mg/l
-
-Livello massimo
+eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
+e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
+161b
+eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
+e Zurra
+eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
+e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
+124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
+161b
+eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
+e Zurra
+''
 
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
 161b
 
-unicamente per vino aromatizzato; esclusi Bitter vino e
-Americano
-unicamente per Bitter soda, Bitter vino e Americano; solo o
-somma di E 100, 101, 102, 104, 110, 120, 122, 123, 124 e
-129; E 110 e 129; escluso per Americano
-”
-eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
-e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
-161b
 unicamente per Bitter soda e Bitter vino; solo o somma di
 E 100, 101, 102, 104, 110, 120, 122, 123, 124 e 129
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
 161b
-”
-”
-”
+''
+''
+''
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
+''
+–
+Aromatizzanti naturali
+''
+–
+Aromatizzanti identici a quelli naturali
+Sidro, vino di frutti, idromele e bevande simili
+Sidro, sidro diluito, vino 100
+Curcumina
+di frutti, succhi di frutti a
+granelli in fase di
+fermentazione, bevande a
+base di sidro o di vino di
+frutti
+''
+101
+Riboflavine
+''
+102
+Tartrazina
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+36
+36.01
 
-”
-”
+221
 
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
 
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-”
-
-”
-”
-”
-”
-
-217
-
-151
-
-”
-
-”
+''
+''
 
 202
 203
@@ -38143,21 +38900,15 @@ Osservazioni
 161b
 162
 
-160d
+''
+''
+''
+''
 
-160c
-
-160a
-
-155
-
-153
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
+''
+''
+''
+''
 
 Sorbato di potassio
 Sorbato di calcio
@@ -38176,127 +38927,157 @@ Estere dell’acido apocarotenoico
 Luteina
 Rosso di barbabietola
 
-Estratto di paprica, capsantina,
-capsorubina
 Licopina
 
-Caroteni
+160d
 
-Bruno HT
+''
 
-Carbone vegetale
-
-Nero brillante BN
+''
 
 Additivo
 
-BPF
+No E
 
-200 mg/l
-200 mg/l
+Posizione Derrata alimentare
 
-BPF
-BPF
-200 mg/l
+Additivi
 
 BPF
-BPF
-
 200 mg/l
-200 mg/l
-200 mg/l
-BPF
 
 200 mg/l
 
+BPF
 BPF
 
 BPF
 
 200 mg/l
+200 mg/l
 
+BPF
+BPF
+200 mg/l
+
+BPF
+BPF
+
+200 mg/l
+200 mg/l
+200 mg/l
 BPF
 
 200 mg/l
 
 Livello massimo
 
+unicamente per bevande a base di sidro o vino di frutti
+unicamente per bevande a base di sidro o vino di frutti; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+unicamente per bevande a base di sidro o vino di frutti; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
 124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
 161b
-”
-”
-”
+''
+''
+''
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra
 eccetto Bitter soda, Bitter vino, Sangria, Clarea e Zurra
 eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
 e Zurra
-”
-”
+''
+''
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
-
-eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
-e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
-161b
-eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
-e Zurra
-eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
-e Zurra; solo o somma di E 100, 102, 104, 110, 120, 122,
-124, 129, 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e
-161b
-eccetto Bitter soda, Bitter vino, Americano, Sangria, Clarea
-e Zurra
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-218
+''
+''
+
+''
+
+''
+''
+''
+''
+''
+
+''
+''
+
+''
+''
+
+222
+
+104
+110
+
+''
+''
+
+''
+''
+
+160a
+160c
+
+153
+155
 
 150a
 150b
 150c
+150d
+151
 
 142
 
@@ -38312,9 +39093,52 @@ Osservazioni
 
 120
 
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+BPF
+200 mg/l
+
+BPF
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+
+BPF
+BPF
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+
+200 mg/l
+200 mg/l
+
+Livello massimo
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+
+Carbone vegetale
+Bruno HT
+
 Caramello semplice
 Caramello solfito-caustico
 Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
 
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
@@ -38333,191 +39157,119 @@ Cocciniglia
 Giallo chinolina
 Giallo arancio S
 
-”
-
-104
-110
-
-”
-”
-
-”
-”
-
-”
-”
-
 Additivo
 
-”
-–
-Aromatizzanti naturali
-”
-–
-Aromatizzanti identici a quelli naturali
-Sidro, vino di frutti, idromele e bevande simili
-Sidro, sidro diluito, vino 100
-Curcumina
-di frutti, succhi di frutti a
-granelli in fase di fermentazione, bevande a base di
-sidro o di vino di frutti
-”
-101
-Riboflavine
-”
-102
-Tartrazina
-
-No E
-
-”
-”
-36
-36.01
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-BPF
-BPF
-BPF
-
-200 mg/l
-
-BPF
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-
-200 mg/l
-200 mg/l
-
-BPF
-200 mg/l
-
-200 mg/l
-
-BPF
-BPF
-
-Livello massimo
-
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
 unicamente per bevande a base di sidro o vino di frutti
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
+
+unicamente per bevande a base di sidro o vino di frutti; solo
+o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
+132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+''
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per bevande a base di sidro o vino di frutti
-”
-
-unicamente per bevande a base di sidro o vino di frutti; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-eccetto vino aromatizzato
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
 
-”
-”
-”
+223
 
-”
-”
-”
-”
-”
-”
+160d
 
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
 
-219
-
-150d
-151
-
-”
-”
-
-”
-”
+301
+302
+330
 
 221
 222
 223
 224
 226
+227
+228
+296
+300
 
 202
 203
@@ -38534,25 +39286,25 @@ Osservazioni
 160f
 161b
 
-160d
-
-160a
-160c
-
-153
-155
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
+Ascorbato di sodio
+Ascorbato di calcio
+Acido citrico
+
 Solfito di sodio
 Bisolfito di sodio
 Metabisolfito di sodio
 Metabisolfito di potassio
 Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+Acido malico
+Acido ascorbico
 
 Sorbato di potassio
 Sorbato di calcio
@@ -38566,27 +39318,26 @@ Ossidi e idrossidi di ferro
 Acido sorbico
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
 Licopina
-
-Carbone vegetale
-Bruno HT
-
-Caramello solfito-ammoniacale
-Nero brillante BN
 
 Additivo
 
+150 mg/l
+150 mg/l
+1 g/l
+
 200 mg/l
 200 mg/l
 200 mg/l
 200 mg/l
 200 mg/l
+200 mg/l
+200 mg/l
+BPF
+150 mg/l
 
 200 mg/l
 200 mg/l
@@ -38603,123 +39354,132 @@ BPF
 200 mg/l
 200 mg/l
 
-200 mg/l
-
-BPF
-BPF
-
-BPF
-200 mg/l
-
-BPF
 200 mg/l
 
 Livello massimo
 
-unicamente per bevande a base di sidro o vino di frutti; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-unicamente per bevande a base di sidro o vino di frutti
-”
-”
-”
-”
-solo o somma di E 200, 202 e 203; espresso come acido
-libero
-”
-”
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-”
-”
-”
-”
-”
+solo o somma di E 300, 301 e 302; espresso come acido
+libero; per bevande a base di sidro o vino di frutti secondo la
+BPF
+''
+''
+solo o somma di E 330, 331, 332 e 333; espresso come
+acido libero; per bevande a base di sidro o vino di frutti
+secondo la BPF
 
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
 unicamente per bevande a base di sidro o vino di frutti
-unicamente per bevande a base di sidro o vino di frutti; solo
-o somma di E 100, 102, 104, 110, 120, 122, 124, 129, 131,
-132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+solo o somma di E 200, 202 e 203; espresso come acido
+libero
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+224
 
-”
+331
+332
+333
+334
 
-220
+''
+''
+''
+''
 
-227
-228
-296
-300
+''
+''
+''
+''
 
-”
-”
-”
-”
-
-”
-”
-”
-”
+474
+950
+951
+952
+954
+955
+959
+962
 
 451
+452
+473
 
 339
 340
@@ -38735,22 +39495,24 @@ Osservazioni
 337
 338
 
-331
-332
-333
-334
-
-301
-302
-330
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+Sucrogliceridi
+Acesulfame K
+Aspartame
+Ciclammato
+Saccarina
+Sucralosio
+Neoesperidina DC
+Sale di aspartame-acesulfame
+
 Trifosfati
+Polifosfati
+Esteri di saccarosio con gli acidi grassi
 
 Fosfati di sodio
 Fosfati di potassio
@@ -38771,18 +39533,20 @@ Citrati di potassio
 Citrati di calcio
 Acido tartarico, L(+)-
 
-Ascorbato di sodio
-Ascorbato di calcio
-Acido citrico
-
-Bisolfito di calcio
-Bisolfito di potassio
-Acido malico
-Acido ascorbico
-
 Additivo
 
+5 g/l
+350 mg/l
+600 mg/l
+250 mg/l
+80 mg/l
+250 mg/l
+30 mg/l
+350 mg/l
+
 1 g/l
+1 g/l
+5 g/l
 
 1 g/l
 1 g/l
@@ -38802,131 +39566,135 @@ BPF
 1 g/l
 1 g/l
 2.5 g/l
-
-150 mg/l
-150 mg/l
-1 g/l
-
-200 mg/l
-200 mg/l
-BPF
-150 mg/l
 
 Livello massimo
 
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
+''
+''
+unicamente per bevande a base di sidro o vino di frutti; solo
+o somma di E 473 e 474
+''
+unicamente per bevande a base di sidro o vino di frutti
+''
+''
+''
+''
+''
+''
 
-solo o somma di E 300, 301 e 302; espresso come acido
-libero; per bevande a base di sidro o vino di frutti secondo la
-BPF
-”
-”
-solo o somma di E 330, 331, 332 e 333; espresso come acido
-libero; per bevande a base di sidro o vino di frutti secondo la
-BPF
-”
-”
-”
-solo o somma di E 334, 335, 336 e 337; espresso come acido
-libero; per bevande a base di sidro o vino di frutti secondo la
-BPF
-”
-”
-”
+''
+''
+''
+solo o somma di E 334, 335, 336 e 337; espresso come
+acido libero; per bevande a base di sidro o vino di frutti
+secondo la BPF
+''
+''
+''
 unicamente per bevande a base di sidro o vino di frutti; solo
 o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+
+225
+
+–
+–
+–
+–
+101
+140
+141
+
+''
+''
+''
+''
 Idromele
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 36.02
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-”
+''
+''
 
 221
-
-452
-473
-
-”
-”
-
-”
-”
+222
+223
+224
+226
+227
+228
 
 202
+203
+220
 
 150a
 150b
@@ -38942,53 +39710,38 @@ Idromele
 172
 200
 
-474
-950
-951
-952
-954
-955
-959
-962
-–
-–
-–
-–
-101
-140
-141
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
-1 g/l
-5 g/l
-
 Livello massimo
 
+Solfito di sodio
+Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
+Solfito di calcio
+Bisolfito di calcio
+Bisolfito di potassio
+
 Sorbato di potassio
+Sorbato di calcio
+Biossido di zolfo
 
 200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
 
-Sucrogliceridi
-5 g/l
-Acesulfame K
-350 mg/l
-Aspartame
-600 mg/l
-Ciclammato
-250 mg/l
-Saccarina
-80 mg/l
-Sucralosio
-250 mg/l
-Neoesperidina DC
-30 mg/l
-Sale di aspartame-acesulfame
-350 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
 BPF
@@ -39015,7 +39768,7 @@ Carbone vegetale
 BPF
 Caroteni
 BPF
-Estratto di paprica, capsantina, capsorubina BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
 BPF
 Antociani
@@ -39029,103 +39782,64 @@ BPF
 Acido sorbico
 200 mg/l
 
-Polifosfati
-Esteri di saccarosio con gli acidi grassi
-
 Additivo
 
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
+''
+''
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+''
+''
+''
+''
+''
+''
+''
 
-”
-unicamente per bevande a base di sidro o vino di frutti; solo
-o somma di E 473 e 474
-”
-unicamente per bevande a base di sidro o vino di frutti
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Birra
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-37
-37.01
-”
-”
-”
-”
+''
 
-”
+''
+
+226
+
+''
+
+''
 
 222
 
-203
-220
+''
 
-”
-”
+221
 
-”
-”
+''
 
-”
+Bisolfito di sodio
+
+''
+
+Solfito di sodio
+
+''
 
 Caramello semplice
 Caramello solfito-caustico
@@ -39139,7 +39853,41 @@ Biossido di zolfo
 150d
 220
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+Birra
+Birra
+''
+''
+''
+''
+
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+37
+37.01
+''
+''
+''
+''
+
+Acido ortofosforico
 
 Fosfati di sodio
 Fosfati di potassio
@@ -39152,17 +39900,11 @@ Esteri di saccarosio con gli acidi grassi
 Sucrogliceridi
 tutti gli additivi secondo l’allegato 3
 
-Solfito di sodio
-Bisolfito di sodio
-Metabisolfito di sodio
-Metabisolfito di potassio
-Solfito di calcio
-Bisolfito di calcio
-Bisolfito di potassio
-Acido ortofosforico
+338
 
-Sorbato di calcio
-Biossido di zolfo
+''
+
+''
 
 Additivo
 
@@ -39177,20 +39919,17 @@ Additivo
 474
 –
 
-221
-222
-223
-224
-226
-227
-228
-338
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+50 mg/l
+
+20 mg/l
+
+50 mg/l
 
 20 mg/l
 
@@ -39210,17 +39949,7 @@ BPF
 5 g/l
 5 g/l
 
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
 1 g/l
-
-200 mg/l
-200 mg/l
 
 Livello massimo
 
@@ -39230,100 +39959,99 @@ espresso come SO2
 eccetto birra con fermentazione secondaria in fusto; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-
-”
+unicamente per birra con fermentazione secondaria in fusto;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
-”
-”
-”
-”
-”
+eccetto birra con fermentazione secondaria in fusto; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+unicamente per birra con fermentazione secondaria in fusto;
+solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 solo o somma di E 473 e 474
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-223
-
-221
-
-”
-
-”
+''
 
 227
 
-”
+''
+
+''
+
+''
+
+''
+
+228
+
+''
+
+227
+
+''
 
 226
 
-”
+''
 
 224
 
-”
+''
 
 223
-
-”
-
-222
-
-”
 
 No E
 
@@ -39331,32 +40059,30 @@ Posizione Derrata alimentare
 
 Additivi
 
+''
+
+Bisolfito di potassio
+
+''
+
 Bisolfito di calcio
 
-”
+''
 
 Solfito di calcio
 
-”
+''
 
 Metabisolfito di potassio
 
-”
+''
 
 Metabisolfito di sodio
 
-”
-
-Bisolfito di sodio
-
-”
-
-Solfito di sodio
+''
 
 Additivo
 
-50 mg/l
-
 20 mg/l
 
 50 mg/l
@@ -39376,12 +40102,11 @@ Additivo
 20 mg/l
 
 50 mg/l
+
+20 mg/l
 
 Livello massimo
 
-unicamente per birra con fermentazione secondaria in fusto;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
 eccetto birra con fermentazione secondaria in fusto; solo o
 somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
@@ -39411,111 +40136,58 @@ somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 unicamente per birra con fermentazione secondaria in fusto;
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
+espresso come SO2
+eccetto birra con fermentazione secondaria in fusto; solo o
+somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
 
 Osservazioni
 
 817.022.31
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
+''
+''
 Bevande spiritose
-”
+Bevande spiritose
 
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
+''
+''
 38
 38.01
 
-”
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
 
-224
-
-”
-
-”
-
-”
-
-102
-104
-
-Tartrazina
-Giallo chinolina
-
-Riboflavine
-
-Curcumina
-
-100
-
-101
-
-Aspartame
-Saccarina
-Sucralosio
-Neoesperidina DC
-Sale di aspartame-acesulfame
-
-Acido lattico
-Acido ascorbico
-Ascorbato di sodio
-Acido citrico
-Alginato di propan-1,2-diolo
-Gomma arabica
-Acesulfame K
-
-”
-
-Bisolfito di potassio
-
-”
-
-Additivo
-
-951
-954
-955
-959
-962
+228
 
 270
 300
@@ -39525,9 +40197,73 @@ Additivo
 414
 950
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-228
+''
+''
+''
+''
+''
+''
+''
+
+102
+104
+110
+120
+122
+123
+
+Tartrazina
+Giallo chinolina
+Giallo arancio S
+Cocciniglia
+Azorubina
+Amaranto
+
+Riboflavine
+
+Curcumina
+
+100
+
+101
+
+Aromatizzanti naturali
+Aromatizzanti identici a quelli naturali
+
+Aspartame
+Saccarina
+Sucralosio
+Neoesperidina DC
+Sale di aspartame-acesulfame
+Estratti di aromi
+
+Acido lattico
+Acido ascorbico
+Ascorbato di sodio
+Acido citrico
+Alginato di propan-1,2-diolo
+Gomma arabica
+Acesulfame K
+
+Additivo
+
+–
+–
+
+951
+954
+955
+959
+962
+–
 
 No E
 
@@ -39537,16 +40273,24 @@ Derrate alimentari e oggetti d'uso
 
 200 mg/l
 200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+30 mg/l
 
 BPF
 
 200 mg/l
+
+BPF
+BPF
 
 600 mg/l
 80 mg/l
 250 mg/l
 10 mg/l
 350 mg/l
+BPF
 
 BPF
 BPF
@@ -39556,96 +40300,93 @@ BPF
 BPF
 350 mg/l
 
-20 mg/l
-
-50 mg/l
-
-20 mg/l
-
 Livello massimo
+
+eccetto whisky, bevanda spiritosa di cereali, acquavite di
+vino, rum, brandy, acquavite di vinaccia, acquavite di frutta,
+bevanda spiritosa di frutta, grappa e assenzio
+''
+''
+''
+''
+''
+''
 
 eccetto whisky, bevanda spiritosa di cereali, acquavite di
 vino, rum, brandy, acquavite di vinaccia, acquavite di frutta,
 bevanda spiritosa di frutta, grappa e assenzio; solo o somma
 di E 100, 102, 104, 110, 120, 122, 124, 129, 131, 132, 133,
 142, 151, 155, 160d, 160e, 160f e 161b
-eccetto whisky, bevanda spiritosa di cereali, acquavite di
-vino, rum, brandy, acquavite di vinaccia, acquavite di frutta,
-bevanda spiritosa di frutta, grappa e assenzio
-”
-”
 
 unicamente per birra con un grado di acidità minimo di
 30 milliequivalenti (espresso come NaOH), birra scura, birra
 con 1,2 %vol. di alcool al massimo
-”
-”
-”
-”
-”
-
-eccetto birra con fermentazione secondaria in fusto; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-unicamente per birra con fermentazione secondaria in fusto;
-solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
-eccetto birra con fermentazione secondaria in fusto; solo o
-somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
-espresso come SO2
+''
+''
+''
+''
+''
+senza aromi di birra o di malto; l’aggiunta di aromi
+dev’essere menzionata nella denominazione specifica
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-225
+229
 
-110
-120
-122
-123
 124
 129
 131
@@ -39654,29 +40395,21 @@ Osservazioni
 140
 141
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 160d
 160e
@@ -39684,6 +40417,10 @@ Osservazioni
 161b
 162
 163
+170
+171
+172
+174
 
 153
 155
@@ -39705,29 +40442,61 @@ Posizione Derrata alimentare
 
 Additivi
 
+BPF
+BPF
+BPF
+200 mg/l
+
+200 mg/l
+BPF
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+
+Livello massimo
+
 Licopina
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
+Carbonato di calcio
+Biossido di titanio
+Ossidi e idrossidi di ferro
+Argento
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
+BPF
 
 Carbone vegetale
+BPF
 Bruno HT
+200 mg/l
 Caroteni
+BPF
 Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
+10 mg/l
+Estratto di paprica, capsantina, capsorubinaBPF
 
 Caramello solfito-caustico
 Caramello ammoniacale
 Caramello solfito-ammoniacale
 Nero brillante BN
 
-Giallo arancio S
-Cocciniglia
-Azorubina
-Amaranto
 Ponceau 4R
 Rosso allura AC
 Blu patentato V
@@ -39741,161 +40510,123 @@ Caramello semplice
 
 Additivo
 
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-BPF
-
-BPF
-200 mg/l
-BPF
-10 mg/l
-BPF
-
-BPF
-BPF
-BPF
-200 mg/l
-
-200 mg/l
-BPF
-
-200 mg/l
-200 mg/l
-200 mg/l
-30 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-BPF
-
-Livello massimo
-
-”
+''
 eccetto acquavite di frutta, bevanda spiritosa di frutta e
 assenzio
-”
-”
-”
+''
+''
+''
 eccetto whisky, bevanda spiritosa di cereali, acquavite di
 vino, rum, brandy, acquavite di vinaccia, acquavite di frutta,
 bevanda spiritosa di frutta, grappa e assenzio
-”
-”
-”
+''
+''
+''
 unicamente per liquori
 eccetto whisky, bevanda spiritosa di cereali, acquavite di
 vino, rum, brandy, acquavite di vinaccia, acquavite di frutta,
 bevanda spiritosa di frutta, grappa e assenzio
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+unicamente per liquori
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
 
-226
+230
 
-170
-171
-172
-174
 175
 338
 
-”
-”
-”
-”
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
 
 965
 966
+967
+968
+–
 
 482
 953
@@ -39941,16 +40672,15 @@ BPF
 10 g/l
 
 BPF
-BPF
-BPF
-BPF
-BPF
 1 g/l
 
 Livello massimo
 
 Maltitolo, sciroppo di maltitolo
 Lattitolo
+Xilitolo
+Eritritolo
+tutti gli additivi secondo l’allegato 3
 
 Stearoil-2-lattilato di calcio
 Isomalt
@@ -39962,6 +40692,8 @@ Sucrogliceridi
 Esteri poliglicerici degli acidi grassi
 Stearoil-2-lattilato di sodio
 
+BPF
+BPF
 BPF
 BPF
 
@@ -39991,130 +40723,122 @@ Fosfati di magnesio
 Alginato di propan-1,2-diolo
 Gomma karaya
 
-Carbonato di calcio
-Biossido di titanio
-Ossidi e idrossidi di ferro
-Argento
 Oro
 Acido ortofosforico
 
 Additivo
 
-”
-”
-”
-unicamente per liquori
-”
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per liquori emulsionati
-unicamente per liquori all’uovo e liquori con aggiunta di
+unicamente per liquori all'uovo e liquori con aggiunta di
 uovo
 unicamente per liquori; unicamente per scopi diversi dalla
 edulcorazione
-”
+''
 unicamente per bevande spiritose torbide con un tenore
 alcolico inferiore al 15 %
 unicamente per bevande spiritose torbide
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 solo o somma di E 473 e 474
-”
+''
 unicamente per liquori emulsionati
-unicamente per liquori emulsionati; solo o somma di E 481 e
-482
-”
+unicamente per liquori emulsionati; solo o somma di E 481
+e 482
+''
 unicamente per liquori; unicamente per scopi diversi dalla
 edulcorazione
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 –
-”
+''
 –
 Altre bevande alcoliche
-”
-100
+Altre bevande alcoliche 100
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
+''
+''
+''
+''
+
+''
+''
 39
 39.01
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-227
+''
+''
+''
+''
 
-967
-968
+231
+
 –
-–
 
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
 
 150a
 150b
+150c
+150d
 
 142
 
@@ -40125,12 +40849,13 @@ Altre bevande alcoliche
 140
 141
 
+124
+
 104
 110
 120
 122
 123
-124
 
 101
 102
@@ -40143,6 +40868,8 @@ Additivi
 
 Caramello semplice
 Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
 
 Rosso allura AC
 Blu patentato V
@@ -40153,16 +40880,16 @@ Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
+Ponceau 4R
+
 Giallo chinolina
 Giallo arancio S
 Cocciniglia
 Azorubina
 Amaranto
-Ponceau 4R
 
-Riboflavine
-Tartrazina
-
+BPF
+BPF
 BPF
 BPF
 
@@ -40174,13 +40901,14 @@ BPF
 200 mg/l
 BPF
 BPF
+
+200 mg/l
 
 200 mg/l
 200 mg/l
 200 mg/l
 200 mg/l
 30 mg/l
-200 mg/l
 
 BPF
 200 mg/l
@@ -40189,44 +40917,12 @@ BPF
 
 Curcumina
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-
-unicamente per bevande spiritose a base di frutti, vodka,
-bevande spiritose al ginepro, gin (le caratteristiche organolettiche delle bacche di ginepro devono restare percettibili),
-liquori, aperitivi, bitter e carvi (il sapore di cumino deve
-essere dominante)
-”
-”
-
-BPF
+Riboflavine
+Tartrazina
 
 BPF
 BPF
 
-”
-”
-
-Osservazioni
-
-BPF
 BPF
 
 Livello massimo
@@ -40234,93 +40930,120 @@ Livello massimo
 Aromatizzanti naturali
 Aromatizzanti identici a quelli naturali
 
-Xilitolo
-Eritritolo
-tutti gli additivi secondo l’allegato 3
 Estratti di aromi
 
 Additivo
 
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+''
+''
+''
+''
+
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
+
+unicamente per bevande spiritose a base di frutti, vodka,
+bevande spiritose al ginepro, gin (le caratteristiche
+organolettiche delle bacche di ginepro devono restare
+percettibili), liquori, aperitivi, bitter e carvi (il sapore di
+cumino deve essere dominante)
+''
+''
+
+Osservazioni
+
 817.022.31
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-228
+232
 
-150c
-150d
 151
 
-”
-”
-”
+''
 
-”
-”
-”
+''
 
 221
 222
+223
+224
 
 211
 212
@@ -40331,6 +41054,8 @@ Additivo
 203
 210
 
+200
+
 160e
 160f
 161b
@@ -40339,13 +41064,11 @@ Additivo
 170
 171
 172
-200
-
-160d
 
 160a
 160b
 160c
+160d
 
 153
 155
@@ -40356,8 +41079,17 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+BPF
+200 mg/l
+
+200 mg/l
+
+Livello massimo
+
 Solfito di sodio
 Bisolfito di sodio
+Metabisolfito di sodio
+Metabisolfito di potassio
 
 Benzoato di sodio
 Benzoato di potassio
@@ -40368,6 +41100,8 @@ Sorbato di potassio
 Sorbato di calcio
 Acido benzoico
 
+Acido sorbico
+
 Apocarotenale
 Estere dell’acido apocarotenoico
 Luteina
@@ -40376,79 +41110,68 @@ Antociani
 Carbonato di calcio
 Biossido di titanio
 Ossidi e idrossidi di ferro
-Acido sorbico
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+
+200 mg/l
+
+200 mg/l
+200 mg/l
+200 mg/l
+BPF
+BPF
+BPF
+BPF
+BPF
 
 Caroteni
+BPF
 Annatto, bissina, norbissina
-Estratto di paprica, capsantina,
-capsorubina
+10 mg/l
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+200 mg/l
 
 Carbone vegetale
 Bruno HT
 
-Caramello ammoniacale
-Caramello solfito-ammoniacale
 Nero brillante BN
 
 Additivo
 
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-
-200 mg/l
-200 mg/l
-200 mg/l
-BPF
-BPF
-BPF
-BPF
-BPF
-200 mg/l
-
-200 mg/l
-
-BPF
-10 mg/l
-BPF
-
-BPF
-200 mg/l
-
-BPF
-BPF
-200 mg/l
-
-Livello massimo
-
 solo o somma di E 200, 202 e 203; espresso come acido
 libero
-”
-”
-solo o somma di E 210, 211, 212 e 213; espresso come acido
-libero
-”
-”
-”
+''
+''
+solo o somma di E 210, 211, 212 e 213; espresso come
+acido libero
+''
+''
+''
 solo o somma di E 220, 221, 222, 223, 224, 226, 227 e 228;
 espresso come SO2
-”
-”
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -40460,84 +41183,78 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-229
+233
 
-223
-224
 226
 227
 228
 338
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
 451
 452
@@ -40579,8 +41296,6 @@ Additivi
 1 g/l
 300 mg/l
 
-200 mg/l
-200 mg/l
 200 mg/l
 200 mg/l
 200 mg/l
@@ -40635,8 +41350,6 @@ Fosfati di calcio
 Fosfati di magnesio
 Acetato isobutirrico di saccarosio
 
-Metabisolfito di sodio
-Metabisolfito di potassio
 Solfito di calcio
 Bisolfito di calcio
 Bisolfito di potassio
@@ -40644,80 +41357,79 @@ Acido ortofosforico
 
 Additivo
 
-”
-”
-”
-”
-”
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 unicamente per le bevande torbide con un tenore alcolico
 inferiore al 15 %
 unicamente per bevande torbide
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 solo o somma di E 473 e 474
-”
+''
 solo o somma di E 481 e 482
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+Succedanei del sale
+commestibile
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+40.02
 
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-230
+234
 
 339
 340
@@ -40726,13 +41438,7 @@ Osservazioni
 450
 451
 452
-
-162
-163
-170
-171
-172
-338
+535
 
 150a
 150b
@@ -40741,6 +41447,12 @@ Osservazioni
 153
 160a
 160c
+162
+163
+170
+171
+172
+338
 
 140
 141
@@ -40752,20 +41464,24 @@ Alimenti speciali in
 generale (esclusi i
 prodotti menzionati
 specificamente)
-”
-”
+''
+''
 
 40
 40.01
 
-”
-”
+''
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
+
+BPF
+
+Livello massimo
 
 Fosfati di sodio
 Fosfati di potassio
@@ -40774,2254 +41490,140 @@ Fosfati di magnesio
 Difosfati
 Trifosfati
 Polifosfati
+Ferrocianuro di sodio
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
+20 mg/kg
 
 Clorofille, clorofilline
+BPF
 Complessi delle clorofille e clorofilline
+BPF
 con rame
 Caramello semplice
+BPF
 Caramello solfito-caustico
+BPF
 Caramello ammoniacale
+BPF
 Caramello solfito-ammoniacale
+BPF
 Carbone vegetale
+BPF
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
+BPF
 Antociani
+BPF
 Carbonato di calcio
+BPF
 Biossido di titanio
+BPF
 Ossidi e idrossidi di ferro
+BPF
 Acido ortofosforico
+5 g/kg
 
 Riboflavine
 
 Additivo
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-5 g/kg
-
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-BPF
-
-BPF
-BPF
-
-BPF
-
-Livello massimo
-
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile; solo o
 somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-”
-
-Alimenti a valore
-energetico ridotto o
-scarso
-
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-”
-
-”
-”
-
-40.04
-
-”
-”
-”
-
-”
-”
-”
-”
-
-”
-”
-
-231
-
-281
-282
-
-211
-212
-213
-280
-
-202
-203
-210
-
-200
-
-412
-471
-
-536
-538
-410
-
-535
-
-Succedanei del sale
-commestibile
-”
-”
-Alimenti privi di glutine
-
-40.02
-
-”
-”
-40.03
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Propionato di sodio
-Propionato di calcio
-
-Benzoato di sodio
-Benzoato di potassio
-Benzoato di calcio
-Acido propionico
-
-Sorbato di potassio
-Sorbato di calcio
-Acido benzoico
-
-Farina di semi di guar
-Mono- e digliceridi degli acidi grassi
-alimentari
-Acido sorbico
-
-Ferrocianuro di potassio
-Ferrocianuro di calcio
-Farina di semi di carrube
-
-Ferrocianuro di sodio
-
-Additivo
-
-2 g/kg
-2 g/kg
-
-500 mg/kg
-500 mg/kg
-500 mg/kg
-2 g/kg
-
-1 g/kg
-1 g/kg
-500 mg/kg
-
-1 g/kg
-
-BPF
-BPF
-
-20 mg/kg
-20 mg/kg
-BPF
-
-20 mg/kg
-
-Livello massimo
-
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-”
-”
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di
-E 210, 211, 212 e 213; espresso come acido libero; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. inderoga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-”
-”
-”
-unicamente per pane; solo o somma di E 280, 281, 282 e
-283; espresso come acido libero; oltre agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-”
-”
-
+''
+''
+''
+''
+''
+''
+''
 solo o somma di E 535, 536 e 538; espresso come
 ferrocianuro di potassio anidro
-”
-”
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile
-”
-unicamente per paste alimentari
 
-Osservazioni
+''
+''
 
-817.022.31
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-232
-
-283
-420
-
-”
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-421
-950
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-”
-
-Mannitolo
-Acesulfame K
-
-Propionato di potassio
-Sorbitolo, sciroppo di sorbitolo
-
-Additivo
-
-500 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
-1.2 g/kg
-
-BPF
-350 mg/l
-
-2 g/kg
-BPF
-
-Livello massimo
-
-”
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti a base di cereali per la colazione
-con più del 15 % di fibre e almeno il 20 % di crusca; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di amido,
-articoli di panetteria di piccolo formato, confetture, gelatine,
-marmellate, prodotti da spalmare sul pane; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao, prodotti della confetteria in forma di
-tavoletta; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nellederrate alimentari normali di tipo comparabile
 
 Osservazioni
 
 817.022.31
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-
-”
-
-”
-
-233
-
-”
-
-”
-
-”
-
-”
-
-”
-
-951
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-Aspartame
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-1 g/kg
-
-1.7 g/kg
-
-25 mg/l
-2 g/kg
-
-25 mg/l
-
-110 mg/l
-
-350 mg/kg
-
-Livello massimo
-
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta, preparazioni di frutta e di
-verdura; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per minestre; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per birra; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-”
-unicamente per prodotti della confetteria a base di amido, di
-cacao o di frutta essiccata; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per articoli di panetteria di piccolo formato;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta, preparazioni di frutta e di
-verdura, confetture, gelatine, marmellate, prodotti da
-spalmare sul pane, prodotti a base di cereali per la colazione
-con più del15 % di fibre e almeno il 20 % di crusca; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-234
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-952
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-Ciclammato
-
-”
-
-”
-
-”
-
-Additivo
-
-250 mg/l
-
-500 mg/kg
-
-1 g/kg
-
-1.6 g/kg
-
-110 mg/l
-
-600 mg/l
-
-800 mg/kg
-
-Livello massimo
-
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per minestre; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per articoli di panetteria di piccolo formato;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per conserve di frutta, confetture, gelatine,
-marmellate; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti da spalmare sul pane; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-235
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-954
-
-953
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-”
-
-”
-
-Saccarina
-
-Isomalt
-
-”
-
-Additivo
-
-110 mg/l
-
-170 mg/kg
-
-200 mg/kg
-
-300 mg/kg
-
-500 mg/kg
-
-BPF
-
-250 mg/kg
-
-Livello massimo
-
-unicamente per dessert, preparazioni a base di latte e di
-prodotti lattieri, preparazioni di frutta e di verdura; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di cacao o di
-frutta essiccata; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti della confetteria a base di amido;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per conserve di frutta, le preparazioni di frutta e
-di verdura, confetture, gelatine, marmellate, prodotti da
-spalmare sul pane; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per articoli di panetteria di piccolo formato;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per minestre; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-236
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-955
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-Sucralosio
-
-”
-
-”
-
-Additivo
-
-400 mg/kg
-
-700 g/kg
-
-800 mg/kg
-
-1 g/kg
-
-80 mg/l
-
-100 mg/kg
-
-Livello massimo
-
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, gelato commestibile, prodotti a base di
-cereali per la colazione con più del 15 % di fibre e almeno il
-20 % di crusca; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di amido;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per articoli di panetteria di piccolo formato;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta, preparazioni di frutta e di
-verdura, confetture, gelatine, marmellate, prodotti da
-spalmare sul pane, prodotti a base di cereali per la colazione
-con più del15 % di fibre e almeno il 20 % di crusca; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-237
-
-”
-
-”
-
-”
-
-”
-
-”
-
-959
-
-957
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-Neoesperidina DC
-
-Taumatina
-
-”
-
-”
-
-Additivo
-
-100 mg/kg
-
-150 mg/kg
-
-50 mg/l
-
-50 mg/kg
-
-300 mg/kg
-
-320 mg/kg
-
-Livello massimo
-
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao, gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di latte o di
-prodotti lattieri, minestre; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per prodotti della confetteria a base di amido,
-articoli di panetteria di piccolo formato; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-238
-
-”
-
-”
-
-”
-
-”
-
-”
-
-962
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-Sale di aspartame-acesulfame
-
-”
-
-”
-
-”
-
-Additivo
-
-110 mg/l
-
-1 g/kg
-
-800 mg/kg
-
-10 mg/l
-
-30 mg/l
-
-50 mg/kg
-
-Livello massimo
-
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, gelato commestibile, conserve di frutta,
-preparazioni di frutta e di verdura, confetture, gelatine,
-marmellate, prodotti da spalmare sul pane, prodotti a base di
-cereali per la colazione con più del 15 % di fibre e almeno il
-20 % di crusca; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per bevande analcoliche a base di succo di frutta
-o di acqua aromatizzata, bevande istantanee e bevande
-pronte; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derratealimentari normali di tipo comparabile
-unicamente per birra; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti a base di cereali per la colazione
-con più del 15 % di fibre e almeno il 20 % di crusca,
-dolciumi a base di amido, prodotti da forno fine, gelatina, le
-gelatine, marmellate, confettura; oltre agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per minestre; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-966
-”
-967
-”
-968
-Alimenti privi di
-200
-zucchero e alimenti
-senz’aggiunta di zucchero
-
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-40.05
-
-239
-
-”
-
-”
-
-”
-
-965
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-Lattitolo
-Xilitolo
-Eritritolo
-Acido sorbico
-
-Maltitolo, sciroppo di maltitolo
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-BPF
-BPF
-BPF
-1 g/kg
-
-BPF
-
-25 mg/l
-
-500 mg/kg
-
-350 mg/kg
-
-350 mg/l
-
-Livello massimo
-
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte e di
-prodotti lattieri, conserve di frutta, preparazioni di frutta e di
-verdura; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per birra; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-”
-”
-”
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di E
-200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-240
-
-”
-
-”
-
-”
-
-”
-
-203
-
-”
-
-202
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Sorbato di calcio
-
-”
-
-Sorbato di potassio
-
-”
-
-Additivo
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-1 g/kg
-
-Livello massimo
-
-unicamente per marzapane e persipane; da solo o somma di
-E 200, 202 e 203; espresso come acido libero; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normalidi tipo comparabile
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di
-E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per marzapane e persipane; da solo o somma di
-E 200, 202 e 203; espresso come acido libero; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normalidi tipo comparabile
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di E
-200, 202, 203, 210, 211, 212 e 213; espresso come acido
-libero; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per marzapane e persipane; da solo o somma di
-E 200, 202 e 203; espresso come acido libero; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normalidi tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-”
-”
-”
-
-”
-”
-
-”
-
-”
-
-”
-
-241
-
-210
-
-”
-
-”
-
-”
-
-”
-
-950
-
-421
-927b
-
-212
-213
-420
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-Acesulfame K
-
-Mannitolo
-Carbammide
-
-Benzoato di potassio
-Benzoato di calcio
-Sorbitolo, sciroppo di sorbitolo
-
-Acido benzoico
-
-Additivo
-
-1.2 g/kg
-
-2 g/kg
-
-2.5 g/kg
-
-BPF
-30 g/kg
-
-500 mg/kg
-500 mg/kg
-BPF
-
-500 mg/kg
-
-Livello massimo
-
-unicamente per confetture, gelatine, marmellate e prodotti
-da spalmare sul pane a base di frutta; solo o somma di
-E 210, 211, 212 e 213; espresso come acido libero; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. inderoga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-”
-”
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-”
-unicamente per gomma da masticare; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per microconfetti per rinfrescare l’alito; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gomma da masticare, coni e cialdine per
-gelato; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti a base di cereali per la colazione
-con più del 15 % di fibre e almeno il 20 % di crusca; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-242
-
-”
-
-”
-
-”
-
-”
-
-951
-
-”
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-Aspartame
-
-”
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-5.5 g/kg
-
-6 g/kg
-
-350 mg/l
-
-350 mg/kg
-
-500 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
-Livello massimo
-
-unicamente per prodotti della confetteria a base di amido,
-prodotti da spalmare sul pane; oltre agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria (eccetto a base di
-amido); oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per microconfetti per rinfrescare l’alito; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gomma da masticare; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-243
-
-”
-
-”
-
-”
-
-”
-
-952
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-Ciclammato
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-500 mg/kg
-
-1 g/kg
-
-600 mg/l
-
-800 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-Livello massimo
-
-unicamente per prodotti della confetteria a base di cacao, di
-frutta essiccata o di amido, pastiglie rinfrescanti per la gola
-fortemente aromatizzate; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, prodotti della confetteria (eccetto a base di
-cacao, di frutta essiccata o di amido), conserve di frutta,
-prodotti da spalmare sul pane, prodotti a base di cereali per
-la colazione con più del 15 % di fibre e almeno il 20 % di
-crusca, Essoblaten; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per conserve di frutta; oltre agli additivi ammessi nelle derrate alimentari normali di tipo comparabile risp.
-in deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-unicamente per prodotti da spalmare sul pane; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-244
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-954
-
-953
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-Saccarina
-
-Isomalt
-
-”
-
-”
-
-Additivo
-
-500 mg/kg
-
-800 mg/kg
-
-1.2 g/kg
-
-3 g/kg
-
-BPF
-
-250 mg/kg
-
-250 mg/l
-
-Livello massimo
-
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte e di
-prodotti lattieri; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per microconfetti per rinfrescare l’alito; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gomma da masticare; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per coni e cialdine per gelato; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria (eccetto a base di
-amido); oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-245
-
-”
-
-”
-
-”
-
-”
-
-955
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-Sucralosio
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-3 g/kg
-
-2.4 g/kg
-
-80 mg/l
-
-100 mg/kg
-
-200 mg/kg
-
-300 mg/kg
-
-Livello massimo
-
-unicamente per prodotti della confetteria a base di amido;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per conserve di frutta, prodotti da spalmare sul
-pane; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, gelato commestibile, prodotti a base di
-cereali per la colazione con più del 15 % di fibre e almeno il
-20 % di crusca; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per microconfetti per rinfrescare l’alito; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gomma da masticare; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-246
-
-”
-
-”
-
-”
-
-957
-
-”
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-Taumatina
-
-”
-
-”
-
-”
-
-”
-
-”
-
-Additivo
-
-50 mg/kg
-
-300 mg/l
-
-320 mg/kg
-
-400 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
-Livello massimo
-
-unicamente per prodotti della confetteria a base di amido,
-pastiglie rinfrescanti per la gola fortemente aromatizzate;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria a base di frutta
-essiccata o di cacao, coni e cialdine per gelato, Essoblaten;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta, prodotti da spalmare sul
-pane, prodotti a base di cereali per la colazione con più del
-15 % di fibre e almeno il 20 % di crusca, Essoblaten; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria, gomma da
-masticare, gelato commestibile; oltre agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-247
-
-959
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Additivi
-
-”
-
-”
-
-”
-
-”
-
-”
-
-Neoesperidina DC
-
-Additivo
-
-30 mg/l
-
-50 mg/l
-
-50 mg/kg
-
-100 mg/kg
-
-150 mg/kg
-
-400 mg/kg
-
-Livello massimo
-
-unicamente per gomma da masticare, microconfetti per
-rinfrescare l’alito; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti della confetteria a base di amido;
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria (eccetto a base di
-amido); oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per i dessert, preparazioni a base di latte o di
-prodotti lattieri, gelato commestibile, conserve di frutta,
-prodotti da spalmare sul pane, coni e cialdine per gelato,
-prodotti a base di cereali per la colazione con più del 15 %
-di fibre e almeno il 20 % di crusca; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di latte o di
-prodotti lattieri; oltre agli additivi ammessi nelle derrate
-alimentari normali di tipo comparabile risp. in deroga agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per bevande analcoliche a base di succo di frutta
-o di acqua aromatizzata, bevande istantanee e bevande
-pronte; oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derratealimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-248
-
-962
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-No E
-
-Posizione Derrata alimentare
-
-Derrate alimentari e oggetti d'uso
-
-”
-
-”
-
-”
-
-”
-
-”
-
-”
-
-Sale di aspartame-acesulfame
-
-Additivo
-
-350 mg/l
-
-350 mg/kg
-
-500 mg/kg
-
-800 mg/kg
-
-1 g/kg
-
-2 g/kg
-
-2.5 g/kg
-
-Livello massimo
-
-unicamente per microconfetti per rinfrescare l’alito; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gomma da masticare; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti a base di cereali per la colazione
-con più del 15 % di fibre e almeno il 20 % di crusca,
-dolciumi a base di amido, confettura, Essoblaten; oltre agli
-additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per gelato commestibile; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per prodotti della confetteria (eccetto a base di
-amido); oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per dessert, preparazioni a base di latte o di
-prodotti lattieri, conserve di frutta; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-unicamente per bevande analcoliche a base di succo di
-frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
-bevande istantanee e bevande pronte; oltre agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-
-Osservazioni
-
-817.022.31
-
-”
-”
-”
-”
 
 Alimenti per
 100
-un’alimentazione mirante
+un'alimentazione mirante
 al controllo del peso
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-40.06
+40.04
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-249
+''
 
-965
+235
 
-”
+''
+''
 
-”
+''
+''
+
+141
 
 104
 110
@@ -43038,16 +41640,27 @@ al controllo del peso
 
 101
 
-966
-967
-968
-1204
+412
+471
+
+''
+536
+''
+538
+Alimenti privi di glutine 410
 
 No E
+
+''
+''
+40.03
 
 Posizione Derrata alimentare
 
 Additivi
+
+Complessi delle clorofille e clorofilline
+con rame
 
 Giallo chinolina
 Giallo arancio S
@@ -43064,17 +41677,19 @@ Tartrazina
 
 Riboflavine
 
+Farina di semi di guar
+Mono- e digliceridi degli acidi grassi
+alimentari
 Curcumina
 
-Lattitolo
-Xilitolo
-Eritritolo
-Pullulan
-
-Maltitolo, sciroppo di maltitolo
+Ferrocianuro di potassio
+Ferrocianuro di calcio
+Farina di semi di carrube
 
 Additivo
 
+BPF
+
 50 mg/kg
 50 mg/kg
 50 mg/kg
@@ -43094,21 +41709,13 @@ BPF
 
 BPF
 BPF
-BPF
-BPF
 
+20 mg/kg
+20 mg/kg
 BPF
 
 Livello massimo
 
-oltre agli additivi ammessi nelle derrate alimentari normali
-di tipo comparabile risp. in deroga agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile
-”
-”
-”
-unicamente per microconfetti per rinfrescare l’alito sotto
-forma di "cartine"
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b; oltre
 agli additivi ammessi nelle derrate alimentari normali di tipo
@@ -43122,66 +41729,79 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 agli additivi ammessi nelle derrate alimentari normali di tipo
 comparabile risp. in deroga agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
+''
+
+''
+''
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile
+''
+unicamente per paste alimentari
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
+''
 
-250
+236
 
-141
+142
 
-”
+''
 
-”
+''
+
+160e
 
 160c
+160d
 
 160a
 
@@ -43196,16 +41816,36 @@ Osservazioni
 
 150a
 
-142
-
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+
+50 mg/kg
+
+BPF
+
+BPF
+BPF
+BPF
+50 mg/kg
+
+BPF
+
+50 mg/kg
+
+Livello massimo
+
+Apocarotenale
+
+50 mg/kg
+
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+50 mg/kg
 
 Caroteni
 
@@ -43220,33 +41860,10 @@ Nero brillante BN
 
 Caramello semplice
 
-Complessi delle clorofille e clorofilline
-con rame
 Verde S
 
 Additivo
 
-BPF
-
-BPF
-
-50 mg/kg
-
-BPF
-
-BPF
-BPF
-BPF
-50 mg/kg
-
-BPF
-
-50 mg/kg
-
-BPF
-
-Livello massimo
-
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b; oltre
 agli additivi ammessi nelle derrate alimentari normali di tipo
@@ -43255,9 +41872,9 @@ derrate alimentari normali di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
-”
+''
+''
+''
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b; oltre
 agli additivi ammessi nelle derrate alimentari normali di tipo
@@ -43274,63 +41891,78 @@ derrate alimentari normali di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-
-”
+''
+solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
+131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-251
+237
 
-160d
+160f
+161b
+162
 
-”
+''
+''
+''
 
-”
+''
+''
+''
+
+339
+340
+341
+343
 
 202
 203
@@ -43348,16 +41980,16 @@ Osservazioni
 170
 171
 
-160e
-160f
-161b
-162
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
+
+Fosfati di sodio
+Fosfati di potassio
+Fosfati di calcio
+Fosfati di magnesio
 
 Sorbato di potassio
 Sorbato di calcio
@@ -43375,14 +42007,16 @@ Antociani
 Carbonato di calcio
 Biossido di titanio
 
-Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 
-Licopina
-
 Additivo
+
+5 g/kg
+5 g/kg
+5 g/kg
+5 g/kg
 
 1.5 g/kg
 1.5 g/kg
@@ -43402,26 +42036,17 @@ BPF
 
 50 mg/kg
 50 mg/kg
-50 mg/kg
 BPF
-
-50 mg/kg
 
 Livello massimo
 
-solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
-131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b; oltre
-agli additivi ammessi nelle derrate alimentari normali di tipo
-comparabile risp. in deroga agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile
-”
-”
-”
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
@@ -43432,79 +42057,80 @@ espresso come acido libero; oltre agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5; oltre agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
 
-”
+''
+''
 
-”
-”
-”
+''
 
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
 
-”
+''
+''
 
-252
+''
+''
 
-339
-340
-341
-343
+''
+
+238
+
 405
 
-”
-”
-”
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
+
+482
 
 477
+481
 
 474
 475
@@ -43528,31 +42154,28 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-5 g/kg
-5 g/kg
-
-5 g/kg
-5 g/kg
-5 g/kg
-
-1 g/kg
-1 g/kg
-1 g/kg
-5 g/kg
-
 BPF
 BPF
 1 g/kg
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
 1.2 g/kg
 
 Livello massimo
 
+5 g/kg
+5 g/kg
+
+5 g/kg
+5 g/kg
+5 g/kg
+
+Stearoil-2-lattilato di calcio
+
+2 g/kg
+
 Esteri del propilenglicole degli acidi grassi 1 g/kg
+Stearoil-2-lattilato di sodio
+2 g/kg
 
 Sucrogliceridi
 Esteri poliglicerici degli acidi grassi
@@ -43561,148 +42184,151 @@ Trifosfati
 Polifosfati
 Esteri di saccarosio con gli acidi grassi
 
-Monopalmitato di poliossietilene sorbitano
-Monostearato di poliossietilene sorbitano
+Monopalmitato di poliossietilene sorbitano 1 g/kg
+Monostearato di poliossietilene sorbitano 1 g/kg
 Tristearato di poliossietilene sorbitano
+1 g/kg
 Difosfati
+5 g/kg
 
 Sorbitolo, sciroppo di sorbitolo
 Mannitolo
 Monolaurato di poliossietilensorbitano
 
-Fosfati di sodio
-Fosfati di potassio
-Fosfati di calcio
-Fosfati di magnesio
 Alginato di propan-1,2-diolo
 
 Additivo
 
-”
-”
-”
-”
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
+''
+''
 solo o somma di E 432, 433, 434, 435 e 436; oltre agli
 additivi ammessi nelle derrate alimentari normali di tipo
 comparabile risp. in deroga agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile
-”
-”
-”
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5; oltre agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
-”
-”
+''
+''
 solo o somma di E 473 e 474; oltre agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
-”
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
+''
+solo o somma di E 481 e 482; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-
-”
+''
 951
-”
+''
 952
-”
+''
 953
-”
+''
 954
-”
+''
 955
-”
+''
 959
-”
+''
 962
-”
+''
 965
-”
+''
 966
-”
+''
 967
-”
+''
 968
-Alimenti per lattanti e ali- 270
-menti di proseguimento
-”
+Alimenti per lattanti e
+270
+alimenti di proseguimento
+''
 304
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-40.07
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+40.05
 
-”
-”
-”
+''
+''
+''
+''
+''
 
-253
+''
 
-”
+239
 
-481
+''
 
-”
+491
 
-”
+''
+
+''
+
+330
 
 306
 307
 308
+309
+322
 
 492
 493
 494
 495
 950
-
-482
-491
 
 No E
 
@@ -43729,22 +42355,27 @@ BPF
 5 g/kg
 450 mg/kg
 
-2 g/kg
 5 g/kg
 
-2 g/kg
-
 Livello massimo
+
+Acido citrico
 
 Estratti ricchi in tocoferoli
 alfa-Tocoferolo
 gamma-Tocoferolo
+delta-Tocoferolo
+Lecitine
+
+BPF
 
 10 mg/l
 10 mg/l
 10 mg/l
+10 mg/l
+1 g/l
 
-Esteri dell’acido ascorbico con acidi grassi 10 mg/l
+Esteri dell'acido ascorbico con acidi grassi 10 mg/l
 
 Aspartame
 Ciclammato
@@ -43765,103 +42396,91 @@ Monooleato di sorbitano
 Monopalmitato di sorbitano
 Acesulfame K
 
-Stearoil-2-lattilato di calcio
 Monostearato di sorbitano
-
-Stearoil-2-lattilato di sodio
 
 Additivo
 
 unicamente per alimenti di proseguimento; per alimenti per
 lattanti soltanto palmitato di L-ascorbile E 304 (i)
 solo o somma di E 306, 307, 308 e 309
-”
-”
+''
+''
+''
+se viene aggiunta più di una delle sostanze E 322, 471, 472c
+e 473, la loro quota viene ridotta percentualmente
 
-solo o somma di E 481 e 482; oltre agli additivi ammessi
-nelle derrate alimentari normali di tipo comparabile risp. in
-deroga agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile
-”
 solo o somma di E 491, 492, 493, 494 e 495; oltre agli
 additivi ammessi nelle derrate alimentari normali di tipo
 comparabile risp. in deroga agli additivi ammessi nelle
 derrate alimentari normali di tipo comparabile
-”
-”
-”
-”
+''
+''
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
 
-”
-”
+''
+''
 
-254
+''
+''
 
-RS 817.022.104
+''
 
-”
-”
+240
 
-”
-”
+331
 
-5
+''
 
-309
-322
+''
 
-”
-”
-
-”
-”
+472c
 
 440
 471
@@ -43879,9 +42498,6 @@ RS 817.022.104
 
 332
 
-330
-331
-
 No E
 
 Posizione Derrata alimentare
@@ -43891,6 +42507,8 @@ Derrate alimentari e oggetti d'uso
 Pectine
 Mono- e digliceridi degli acidi grassi
 alimentari
+Esteri citrici di mono- e digliceridi degli
+acidi grassi
 
 Farina di semi di carrube
 Farina di semi di guar
@@ -43905,13 +42523,11 @@ Acido ortofosforico
 
 Citrati di potassio
 
-Acido citrico
 Citrati di sodio
 
-delta-Tocoferolo
-Lecitine
-
 Additivo
+
+7.5 g/l
 
 5 g/l
 4 g/l
@@ -43929,113 +42545,107 @@ BPF
 
 2 g/l
 
-BPF
 2 g/l
-
-10 mg/l
-1 g/l
 
 Livello massimo
 
 solo o in combinazione con E 332; sodio e potassio non
-devono superare le valore dell’allegato 2 o 5 dell’O del DFI
-del 23 novembre 20055 sugli alimenti speciali
+devono superare le valore dell’allegato 2 o 5
+OR 817.022.104 (alimenti speciali)
 solo o in combinazione con E 331; sodio e potassio non
-devono superare le valore dell’allegato 2 o 5 dell’O del DFI
-del 23 nov. 20055 sugli alimenti speciali
+devono superare le valore dell’allegato 2 o 5
+OR 817.022.104 (alimenti speciali)
 il fosforo non deve superare il valore dell’allegato 2 o 5
-dell’O del DFI del 23 nov. 20055 sugli alimenti speciali
+OR 817.022.104 (alimenti speciali)
 solo o in combinazione con E 340; fosforo, sodio e potassio
-non devono superare le valore dell’allegato 2 o 5 dell’O del
-DFI del 23 nov. 20055 sugli alimenti speciali
+non devono superare le valore dell’allegato 2 o 5
+OR 817.022.104 (alimenti speciali)
 solo o in combinazione con E 339; fosforo, sodio e potassio
-non devono superare le valore dell’allegato 2 o 5 dell’O del
-DFI del 23 nov. 20055 sugli alimenti speciali
-unicamente per alimenti di proseguimento; se viene aggiunta
-più di una delle sostanze E 407, 410 e 412 la loro quota
-viene ridotta percentualmente
-”
-per alimenti per lattanti, a condizione che i prodotti contengano proteine parzialmente idrolizzate e che corrispondano
-alle condizioni stabilite nell’allegato 4 dell’O del DFI del
-23 nov. 20055 sugli alimenti speciali; se per gli alimenti di
+non devono superare le valore dell’allegato 2 o 5
+OR 817.022.104 (alimenti speciali)
+unicamente per alimenti di proseguimento; se viene
+aggiunta più di una delle sostanze E 407, 410 e 412 la loro
+quota viene ridotta percentualmente
+''
+per alimenti per lattanti, a condizione che i prodotti
+contengano proteine parzialmente idrolizzate e che
+corrispondano alle condizioni stabilite nell’allegato 4
+OR 817.022.104 (alimenti speciali); se per gli alimenti di
 proseguimento viene aggiunta piùdi una delle sostanze
 E 407, 410 e 412 la loro quota viene ridotta percentualmente
 unicamente per alimenti di proseguimento acidificati
 se viene aggiunta più di una delle sostanze E 322, 471, 472c
 e 473, la loro quota viene ridotta percentualmente
-
-”
-se viene aggiunta più di una delle sostanze E 322, 471, 472c
-e 473, la loro quota viene ridotta percentualmente
+unicamente per prodotti in polvere; se viene aggiunta più di
+una delle sostanze E 322, 471, 472c e 473, la loro quota
+viene ridotta percentualmente
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 –
-”
+''
 –
-Alimenti per lo svezza- 170
-mento a base di cereali e
-altre pappe di complemento per lattanti e
-bambini in tenera età
-”
+Alimenti per lo
+170
+svezzamento a base di
+cereali e altre pappe di
+complemento per lattanti
+e bambini in tenera età
+''
 260
-”
+''
 261
-”
+''
 262
-”
+''
 263
-”
+''
 270
-”
+''
 296
-”
+''
 300
 
-”
+''
 
-”
+''
 
-”
-”
-40.08
+''
 
-”
+''
+''
+40.06
 
-255
+''
 
-6
+''
 
-RS 817.022.104
+241
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
 
-472c
+''
 
-”
+301
 
-”
-
-”
+''
 
 473
-
-”
 
 No E
 
@@ -44043,7 +42653,9 @@ Posizione Derrata alimentare
 
 Additivi
 
-”
+Ascorbato di sodio
+
+''
 
 Acido acetico
 Acetato di potassio
@@ -44059,12 +42671,11 @@ Carbonato di calcio
 
 Esteri di saccarosio con gli acidi grassi
 
-”
-
-Esteri citrici di mono- e digliceridi degli
-acidi grassi
+''
 
 Additivo
+
+300 mg/kg
 
 200 mg/kg
 
@@ -44084,31 +42695,32 @@ BPF
 
 9 g/l
 
-7.5 g/l
-
 Livello massimo
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 unicamente per bevande, succhi e prodotti a base di frutta e
 di verdura; solo o somma di E 300, 301 e 302; espresso
 come acido libero
 unicamente per prodotti contenenti grassi a base di cereali,
-inclusi biscotti e fette biscottate; solo o somma di E 300, 301
-e 302; espresso come acido libero
+inclusi biscotti e fette biscottate; solo o somma di E 300,
+301 e 302; espresso come acido libero
+unicamente per bevande, succhi e prodotti a base di frutta e
+di verdura; solo o somma di E 300, 301 e 302; espresso
+come acido libero
 
 unicamente per la correzione del pH
 
-unicamente per prodotti in polvere; se viene aggiunta più di
-una delle sostanze E 322, 471, 472c e 473, la loro quota
-viene ridotta percentualmente
-unicamente per prodotti liquidi, a condizione che contengano proteine parzialmente idrolizzate, peptidi o amminoacidi e che corrispondano alle condizioni stabilite nell’allegato 4 dell’O del DFI del 23 novembre 20056 sugli alimenti
-speciali; se viene aggiunta più di una delle sostanze E 322,
-471, 472c e 473 la loro quota viene ridotta percentualmente
+unicamente per prodotti liquidi, a condizione che
+contengano proteine parzialmente idrolizzate, peptidi o
+amminoacidi e che corrispondano alle condizioni stabilite
+nell' allegato 4 OR 817.022.104 (alimenti speciali); se viene
+aggiunta più di una delle sostanze E 322, 471, 472c e 473 la
+loro quota viene ridotta percentualmente
 unicamente per prodotti con proteine idrolizzate, peptidi o
 amminoacidi; se viene aggiunta più di una delle sostanze
 E 322, 471, 472c e 473 la loro quota viene ridotta
@@ -44118,68 +42730,70 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
+242
 
-”
-”
+''
 
-256
+''
 
-301
-
-”
-
-”
+''
 
 335
 336
+338
+339
 
 334
 
@@ -44198,11 +42812,9 @@ Osservazioni
 
 304
 
-”
+''
 
 302
-
-”
 
 No E
 
@@ -44216,12 +42828,12 @@ Derrate alimentari e oggetti d'uso
 
 200 mg/kg
 
-300 mg/kg
-
 Livello massimo
 
 Tartrati di sodio
 Tartrati di potassio
+Acido ortofosforico
+Fosfati di sodio
 
 Acido tartarico, L(+)-
 
@@ -44240,6 +42852,8 @@ Citrati di calcio
 
 5 g/kg
 5 g/kg
+1 g/kg
+1 g/kg
 
 5 g/kg
 
@@ -44256,145 +42870,145 @@ BPF
 BPF
 BPF
 
-Esteri dell’acido ascorbico con acidi grassi 100 mg/kg
+Esteri dell'acido ascorbico con acidi grassi 100 mg/kg
 
-”
+''
 
 Ascorbato di calcio
 
-”
-
-Ascorbato di sodio
+''
 
 Additivo
 
 unicamente per la correzione del pH
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 unicamente per prodotti a base di frutta a basso contenuto di
 zucchero nonché per la correzione del pH
 unicamente per biscotti e fette biscottate; solo o somma di
 E 334, 335, 336, 354, 450 (i) e 575; espresso come acido
 libero
-”
-”
+''
+''
+unicamente per la correzione del pH
+unicamente per prodotti a base di cereali; solo o somma di
+E 339, 340 e 341; espresso come P2O5
 
+unicamente per prodotti contenenti grassi a base di cereali,
+inclusi biscotti e fette biscottate; solo o somma di E 300,
+301 e 302; espresso come acido libero
 unicamente per bevande, succhi e prodotti a base di frutta e
 di verdura; solo o somma di E 300, 301 e 302; espresso
 come acido libero
 unicamente per prodotti contenenti grassi a base di cereali,
-inclusi biscotti e fette biscottate; solo o somma di E 300, 301
-e 302; espresso come acido libero
-unicamente per bevande, succhi e prodotti a base di frutta e
-di verdura; solo o somma di E 300, 301 e 302; espresso
-come acido libero
-unicamente per prodotti contenenti grassi a base di cereali,
-inclusi biscotti e fette biscottate; solo o somma di E 300, 301
-e 302; espresso come acido libero
+inclusi biscotti e fette biscottate; solo o somma di E 300,
+301 e 302; espresso come acido libero
 unicamente per prodotti contenenti grassi a base di cereali,
 inclusi biscotti e fette biscottate, nonché per altri alimenti di
 complemento contenenti grassi; solo o somma di E 304,
 306, 307, 308 e 309
-”
-”
-”
-”
+''
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-257
+243
 
-338
-339
+340
+341
+''
+354
 
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
 
-”
+450
+
+''
 
 440
 
-”
+''
 
 415
 
-”
+''
 
 414
 
-”
+''
 
 412
 
-”
+''
 
 401
 402
@@ -44403,34 +43017,31 @@ Osservazioni
 
 400
 
-340
-341
-”
-354
-
 No E
 
 Posizione Derrata alimentare
 
 Additivi
 
-”
+Difosfati
+
+''
 
 Pectine
 
-”
+''
 
 Gomma di xantano
 
-”
+''
 
 Gomma arabica
 
-”
+''
 
 Farina di semi di guar
 
-”
+''
 
 Alginato di sodio
 Alginato di potassio
@@ -44441,13 +43052,12 @@ Acido alginico
 
 Fosfati di potassio
 Fosfati di calcio
-”
+''
 Tartrato di calcio
 
-Acido ortofosforico
-Fosfati di sodio
-
 Additivo
+
+5 g/kg
 
 20 g/kg
 
@@ -44479,25 +43089,19 @@ Additivo
 1 g/kg
 5 g/kg
 
-1 g/kg
-1 g/kg
-
 Livello massimo
 
-unicamente per la correzione del pH
-unicamente per prodotti a base di cereali; solo o somma di
-E 339, 340 e 341; espresso come P2O5
-”
-”
+''
+''
 unicamente per dessert a base di frutta; espresso come P2O5
 unicamente per biscotti e fette biscottate; solo o somma di
 E 334, 335, 336, 354, 450 (i) e 575; espresso come acido
 libero
 unicamente per dessert e budini; solo o somma di E 400,
 401, 402 e 404; espresso come acido libero
-”
-”
-”
+''
+''
+''
 eccetto alimenti privi di glutine a base di cereali; solo o
 somma di E 410, 412, 414, 415 e 440
 unicamente per alimenti privi di glutine a base di cereali;
@@ -44518,80 +43122,78 @@ eccetto alimenti privi di glutine a base di cereali; solo o
 somma di E 410, 412, 414, 415 e 440
 unicamente per alimenti privi di glutine a base di cereali;
 solo o somma di E 410, 412, 414, 415 e 440
+unicamente per biscotti e fette biscottate; unicamente
+E 450 (i); solo o somma di E 450, 334, 335, 336, 354 e 575
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+244
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+471
 
-258
+''
 
-450
-
-”
-
-”
+''
 
 1410
 1412
@@ -44621,8 +43223,6 @@ Osservazioni
 472b
 
 472a
-
-471
 
 No E
 
@@ -44661,8 +43261,6 @@ Idrossido di calcio
 Biossido di silicio
 Glucono-delta-lattone
 
-Difosfati
-
 Additivo
 
 50 g/kg
@@ -44696,86 +43294,80 @@ BPF
 
 5 g/kg
 
-5 g/kg
-
 Livello massimo
 
 unicamente come agente lievitante
-”
-”
+''
+''
 unicamente per la correzione del pH
-”
-”
-”
+''
+''
+''
 unicamente per prodotti secchi a base di cereali
 unicamente per biscotti e fette biscottate; solo o somma di
 E 334, 335, 336, 354, 450 (i) e 575
 solo o somma di E 1404, 1410, 1412, 1413, 1414, 1420,
 1422, 1450 e 1451
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-unicamente per biscotti e fette biscottate; unicamente E 450
-(i); solo o somma di E 450, 334, 335, 336, 354 e 575
 solo o somma di E 471, 472a, 472b e 472c
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+245
 
-”
+''
 
-259
-
-100
-
-Alimenti per persone
-con elevato fabbisogno
-nutritivo ed energetico
-
-40.09
+''
 
 104
 
-”
+''
 
 102
 
 101
 
-”
+''
+
+Alimenti per persone con 100
+elevato fabbisogno
+nutritivo ed energetico
 
 No E
+
+40.07
 
 Posizione Derrata alimentare
 
@@ -44783,13 +43375,13 @@ Additivi
 
 Giallo chinolina
 
-”
+''
 
 Tartrazina
 
 Riboflavine
 
-”
+''
 
 Curcumina
 
@@ -44809,10 +43401,10 @@ BPF
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -44821,14 +43413,13 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-oltre agli additivi ammessi nelle derrate alimentari
-normali di tipo comparabile risp. in deroga agli additivi
-ammessi nelle derrate alimentari normali di tipo
-comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -44837,10 +43428,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 
@@ -44848,35 +43439,35 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-260
+246
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 120
 
-”
+''
 
 110
 
@@ -44886,15 +43477,15 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
 
 Cocciniglia
 
-”
+''
 
 Giallo arancio S
 
-”
+''
 
 Additivo
 
@@ -44916,10 +43507,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -44928,10 +43519,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -44945,37 +43536,37 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-261
+247
 
 122
 
-”
+''
 
-”
+''
 
 129
 
-”
+''
 
 124
 
-”
+''
 
 No E
 
@@ -44985,11 +43576,11 @@ Additivi
 
 Rosso allura AC
 
-”
+''
 
 Ponceau 4R
 
-”
+''
 
 Azorubina
 
@@ -45007,10 +43598,10 @@ Additivo
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45019,10 +43610,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45031,10 +43622,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 
@@ -45042,35 +43633,35 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-262
+248
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 132
 
-”
+''
 
 131
 
@@ -45080,15 +43671,15 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
 
 Indigotina
 
-”
+''
 
 Blu patentato V
 
-”
+''
 
 Additivo
 
@@ -45110,10 +43701,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45122,10 +43713,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45139,50 +43730,50 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-263
+249
 
 133
 
-”
+''
 
-”
+''
 
 150b
 150c
 
 150a
 
-”
+''
 
 142
 
@@ -45190,7 +43781,7 @@ Osservazioni
 
 140
 
-”
+''
 
 No E
 
@@ -45203,7 +43794,7 @@ Caramello ammoniacale
 
 Caramello semplice
 
-”
+''
 
 Complessi delle clorofille e clorofilline
 con rame
@@ -45211,7 +43802,7 @@ Verde S
 
 Clorofille, clorofilline
 
-”
+''
 
 Blu brillante FCF
 
@@ -45236,10 +43827,10 @@ BPF
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45251,13 +43842,13 @@ di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
+''
+''
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45269,84 +43860,64 @@ di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-264
+250
 
 150d
 151
 
-”
-”
+''
+''
 
-”
-”
+''
+''
 
 160c
 
 160a
 
-”
+''
 
 155
 
 153
 
-”
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
-
-Estratto di paprica, capsantina,
-capsorubina
-
-Caroteni
-
-”
-
-Bruno HT
-
-Carbone vegetale
-
-”
-
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Additivo
-
-BPF
 
 BPF
 
@@ -45363,11 +43934,28 @@ BPF
 
 Livello massimo
 
-”
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+Estratto di paprica, capsantina, capsorubinaBPF
+
+Caroteni
+
+''
+
+Bruno HT
+
+Carbone vegetale
+
+''
+
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Additivo
+
+''
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45379,10 +43967,10 @@ di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45394,43 +43982,43 @@ di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-265
+251
 
 160d
 
-”
+''
 
-”
+''
 
 160f
 
-”
+''
 
 160e
 
-”
+''
 
 No E
 
@@ -45440,11 +44028,11 @@ Additivi
 
 Estere dell’acido apocarotenoico
 
-”
+''
 
 Apocarotenale
 
-”
+''
 
 Licopina
 
@@ -45462,10 +44050,10 @@ Additivo
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45474,10 +44062,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45486,10 +44074,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 
@@ -45497,45 +44085,45 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-”
+''
 
-”
-”
-”
+''
+''
+''
 
-266
+252
 
-”
+''
 
-”
+''
 
-”
+''
 
 420
 421
@@ -45549,7 +44137,7 @@ Osservazioni
 
 162
 
-”
+''
 
 161b
 
@@ -45571,11 +44159,11 @@ Biossido di titanio
 
 Rosso di barbabietola
 
-”
+''
 
 Luteina
 
-”
+''
 
 Additivo
 
@@ -45605,10 +44193,10 @@ unicamente per prodotti solidi; solo o somma di E 100, 102,
 derrate alimentari normali di tipo comparabile risp. in
 deroga agli additiviammessi nelle derrate alimentari normali
 di tipo comparabile
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b; oltre agli additivi ammessi nelle
-derrate alimentari normali di tipo comparabile risp. in
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
 unicamente per prodotti solidi; solo o somma di E 100, 102,
@@ -45620,15 +44208,15 @@ di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
+''
+''
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
+''
+''
 unicamente per prodotti solidi; oltre agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
@@ -45638,53 +44226,53 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-267
+253
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 954
 
 953
 
-”
+''
 
 952
 
-”
+''
 
 951
 
@@ -45694,21 +44282,21 @@ Posizione Derrata alimentare
 
 Additivi
 
-”
+''
 
 Saccarina
 
 Isomalt
 
-”
+''
 
 Ciclammato
 
-”
+''
 
 Aspartame
 
-”
+''
 
 Additivo
 
@@ -45766,79 +44354,77 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+
+''
+''
 Alimenti contenenti
 estratto di malto
-”
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-40.10
+''
+''
+''
+''
+''
 
-268
+''
+''
+40.08
 
-”
+254
 
 955
 
-”
+''
 
-”
+''
 
-140
+–
+–
+101
 
 966
 967
 968
 –
 –
-–
-–
-101
 
 965
 
 962
-”
+''
 
-”
+''
 
 959
 
-”
+''
 
 No E
 
@@ -45846,41 +44432,39 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-Clorofille, clorofilline
+Aromatizzanti identici a quelli naturali
+Etilvanillina
+Riboflavine
 
 Lattitolo
 Xilitolo
 Eritritolo
 Estratti di aromi
 Aromatizzanti naturali
-Aromatizzanti identici a quelli naturali
-Etilvanillina
-Riboflavine
 
 Maltitolo, sciroppo di maltitolo
 
 Sale di aspartame-acesulfame
-”
+''
 
-”
+''
 
 Neoesperidina DC
 
-”
+''
 
 Sucralosio
 
 Additivo
 
 BPF
+100 mg/kg
+BPF
 
 BPF
 BPF
 BPF
 BPF
-BPF
-BPF
-100 mg/kg
 BPF
 
 BPF
@@ -45914,7 +44498,7 @@ unicamente per prodotti liquidi; oltre agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
 normali di tipo comparabile
-”
+''
 unicamente per prodotti solidi; oltre agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile risp. in
 deroga agli additivi ammessi nelle derrate alimentari
@@ -45922,82 +44506,85 @@ normali di tipo comparabile
 oltre agli additivi ammessi nelle derrate alimentari normali
 di tipo comparabile risp. in deroga agli additivi ammessi
 nelle derrate alimentari normali di tipo comparabile
-”
-”
-”
+''
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 Integratori alimentari
 
-”
+''
 
-”
-”
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-40.11
+''
+''
+''
+''
+''
+''
+''
+40.09
 
-”
+''
 
-”
-”
+''
+''
 
-269
+255
 
+140
 141
 
-”
+''
+''
 
-”
+''
+''
 
 101
 102
 
-”
+''
 
 202
 203
@@ -46033,7 +44620,7 @@ Livello massimo
 Riboflavine
 Tartrazina
 
-”
+''
 
 Sorbato di potassio
 Sorbato di calcio
@@ -46058,8 +44645,11 @@ BPF
 3 g/l
 3 g/l
 
-Complessi delle clorofille e clorofilline con BPF
-rame
+Clorofille, clorofilline
+BPF
+Complessi delle clorofille e clorofilline
+BPF
+con rame
 Caramello semplice
 BPF
 Caramello solfito-caustico
@@ -46072,7 +44662,7 @@ Carbone vegetale
 BPF
 Caroteni
 BPF
-Estratto di paprica, capsantina, capsorubina BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Rosso di barbabietola
 BPF
 Antociani
@@ -46088,91 +44678,91 @@ Acido sorbico
 
 Additivo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 
 unicamente per prodotti liquidi; solo o somma di E 200, 202
 e 203; espresso come acido libero
-”
-”
+''
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-270
+256
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
 124
 
-”
+''
 
 122
 
-”
+''
 
 120
 
-”
+''
 
 110
 
-”
+''
 
 104
 
@@ -46182,27 +44772,27 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
-”
+''
 
 Ponceau 4R
 
-”
+''
 
 Azorubina
 
-”
+''
 
 Cocciniglia
 
-”
+''
 
 Giallo arancio S
 
-”
+''
 
 Giallo chinolina
 
-”
+''
 
 Additivo
 
@@ -46233,33 +44823,33 @@ Livello massimo
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
@@ -46268,82 +44858,82 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-271
+257
 
 129
 
-”
+''
 
-”
+''
 
 150a
 
-”
+''
 
 142
 
 140
 141
 
-”
+''
 
 133
 
-”
+''
 
 132
 
-”
+''
 
 131
 
-”
+''
 
 No E
 
@@ -46353,26 +44943,26 @@ Additivi
 
 Caramello semplice
 
-”
+''
 
 Clorofille, clorofilline
 Complessi delle clorofille e clorofilline
 con rame
 Verde S
 
-”
+''
 
 Blu brillante FCF
 
-”
+''
 
 Indigotina
 
-”
+''
 
 Blu patentato V
 
-”
+''
 
 Rosso allura AC
 
@@ -46405,34 +44995,34 @@ BPF
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
@@ -46441,128 +45031,85 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
-”
+''
+''
 
-”
+''
 
-”
-”
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
+''
 
-”
-”
+''
 
-”
+''
+''
+''
 
-”
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
-
-”
-
-272
+258
 
 150b
 150c
 150d
 151
 
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
-”
-”
+''
+''
+''
+''
 
 160f
 
-”
+''
 
 160e
 
-”
-
-160d
+''
 
 160a
 160c
+160d
 
-”
+''
 
 153
 155
 
-”
+''
 
 No E
 
 Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
-
-Estere dell’acido apocarotenoico
-
-”
-
-Apocarotenale
-
-”
-
-Caroteni
-Estratto di paprica, capsantina,
-capsorubina
-Licopina
-
-”
-
-Carbone vegetale
-Bruno HT
-
-”
-
-Caramello solfito-caustico
-Caramello ammoniacale
-Caramello solfito-ammoniacale
-Nero brillante BN
-
-Additivo
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-300 mg/kg
-
-100 mg/l
-
-BPF
-BPF
 
 300 mg/kg
 
@@ -46578,32 +45125,68 @@ BPF
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+Estere dell’acido apocarotenoico
+
+''
+
+Apocarotenale
+
+''
+
+100 mg/l
+
+300 mg/kg
+
+100 mg/l
+
+300 mg/kg
+
+Caroteni
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
+Licopina
+100 mg/l
+
+''
+
+Carbone vegetale
+Bruno HT
+
+''
+
+Caramello solfito-caustico
+Caramello ammoniacale
+Caramello solfito-ammoniacale
+Nero brillante BN
+
+Additivo
+
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
+unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
 
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-unicamente per prodotti solidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
-
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
@@ -46612,73 +45195,73 @@ Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-273
+259
 
-”
+''
 
-”
+''
 
-”
+''
 
 202
 203
@@ -46706,7 +45289,7 @@ Osservazioni
 172
 200
 
-”
+''
 
 161b
 
@@ -46742,11 +45325,11 @@ Biossido di titanio
 Ossidi e idrossidi di ferro
 Acido sorbico
 
-”
+''
 
 Luteina
 
-”
+''
 
 Additivo
 
@@ -46784,27 +45367,27 @@ BPF
 
 Livello massimo
 
-unicamente per prodotti liquidi; solo o somma di E 200, 202,
-203, 210, 211, 212 e 213; espresso come acido libero
-”
-”
-”
-”
-”
-”
+unicamente per prodotti liquidi; solo o somma di E 200,
+202, 203, 210, 211, 212 e 213; espresso come acido libero
+''
+''
+''
+''
+''
+''
 solo o somma di E 310, 311, 312, 319, 320 e 321
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
-unicamente per prodotti liquidi; solo o somma di E 100, 102,
-104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
-160d, 160e, 160f e 161b
+unicamente per prodotti liquidi; solo o somma di E 100,
+102, 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151,
+155, 160d, 160e, 160f e 161b
 unicamente per prodotti solidi; solo o somma di E 100, 102,
 104, 110, 120, 122, 124, 129, 131, 132, 133, 142, 151, 155,
 160d, 160e, 160f e 161b
@@ -46813,7 +45396,7 @@ Osservazioni
 
 817.022.31
 
-274
+260
 
 416
 420
@@ -46850,75 +45433,75 @@ Osservazioni
 904
 950
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 No E
 
@@ -46998,9 +45581,9 @@ Acesulfame K
 Additivo
 
 unicamente come agente di rivestimento
-”
-”
-”
+''
+''
+''
 unicamente per sciroppo e compresse da masticare
 
 unicamente per prodotti solidi
@@ -47009,38 +45592,38 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
+''
+''
+''
 
-”
-”
-”
+''
+''
+''
 
-275
+261
 
-”
-”
+''
+''
 951
-”
-”
+''
+''
 952
-”
-”
+''
+''
 953
 954
-”
-”
+''
+''
 955
-”
-”
+''
+''
 957
 959
-”
-”
+''
+''
 962
-”
-”
+''
+''
 965
 966
 967
@@ -47050,67 +45633,67 @@ Osservazioni
 1204
 1452
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 1521
 –
@@ -47126,28 +45709,28 @@ Polietilenglicole
 tutti gli additivi secondo l’allegato 3
 Estratti di aromi
 
-”
-”
+''
+''
 Aspartame
-”
-”
+''
+''
 Ciclammato
-”
-”
+''
+''
 Isomalt
 Saccarina
-”
-”
+''
+''
 Sucralosio
-”
-”
+''
+''
 Taumatina
 Neoesperidina DC
-”
-”
+''
+''
 Sale di aspartame-acesulfame
-”
-”
+''
+''
 Maltitolo, sciroppo di maltitolo
 Lattitolo
 Xilitolo
@@ -47197,10 +45780,10 @@ BPF
 Livello massimo
 
 unicamente per compresse, anche ricoperte
-”
+''
 unicamente per capsule o compresse, anche ricoperte
 unicamente per preparati incapsulati a base di vitamine negli
-integratori alimentari; riferito all’integratore alimentare
+integratori alimentari; riferito all' integratore alimentare
 
 unicamente per sciroppo e compresse da masticare
 unicamente per prodotti solidi
@@ -47209,7 +45792,7 @@ unicamente per sciroppo e compresse da masticare
 unicamente per prodotti solidi
 unicamente per prodotti liquidi
 unicamente per sciroppo e compresse da masticare
-”
+''
 unicamente per prodotti solidi
 unicamente per prodotti liquidi
 unicamente per sciroppo e compresse da masticare
@@ -47229,56 +45812,56 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
 
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
 
-”
+''
 
-276
+262
 
-”
-”
+''
+''
 
-40.13
+40.11
 
 153
 
@@ -47311,23 +45894,23 @@ Osservazioni
 –
 –
 
-”
-”
-”
-40.12
+''
+''
+''
+40.10
 
-”
-”
-”
+''
+''
+''
 Bevande speciali
 contenenti caffeina
 Alimenti dietetici
 destinati a fini medici
 speciali (senza prodotti
-per lattanti e bambini
-in tenera età)
-”
-”
+per lattanti e bambini in
+tenera età)
+''
+''
 
 No E
 
@@ -47409,15 +45992,15 @@ solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
 sono ammessi gli stessi additivi come per le gazose e in più
 gli aromi artificiali
@@ -47428,79 +46011,79 @@ Osservazioni
 
 817.022.31
 
-”
-”
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
 
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-
-”
-”
-”
-”
-”
-”
-”
-”
-”
-
-277
+263
 
 155
 
-”
+''
 
-”
+''
 
 339
 340
@@ -47511,6 +46094,7 @@ Osservazioni
 421
 432
 434
+435
 
 202
 203
@@ -47530,10 +46114,9 @@ Osservazioni
 172
 200
 
-160d
-
 160a
 160c
+160d
 
 No E
 
@@ -47541,15 +46124,46 @@ Posizione Derrata alimentare
 
 Additivi
 
+50 mg/kg
+
+Livello massimo
+
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+1.5 g/kg
+5 g/kg
+
+50 mg/kg
+50 mg/kg
+50 mg/kg
+BPF
+BPF
+BPF
+BPF
+BPF
+1.5 g/kg
+
 Fosfati di sodio
+5 g/kg
 Fosfati di potassio
+5 g/kg
 Fosfati di calcio
+5 g/kg
 Fosfati di magnesio
+5 g/kg
 Alginato di propan-1,2-diolo
+1.2 g/kg
 Sorbitolo, sciroppo di sorbitolo
+BPF
 Mannitolo
+BPF
 Monolaurato di poliossietilensorbitano
-Monopalmitato di poliossietilene sorbitano
+1 g/kg
+Monopalmitato di poliossietilene sorbitano 1 g/kg
+Monostearato di poliossietilene sorbitano 1 g/kg
 
 Sorbato di potassio
 Sorbato di calcio
@@ -47560,7 +46174,7 @@ Benzoato di calcio
 Acido ortofosforico
 
 Apocarotenale
-Estere dell’acido apocarotenoico
+Estere dell' acido apocarotenoico
 Luteina
 Rosso di barbabietola
 Antociani
@@ -47570,74 +46184,39 @@ Ossidi e idrossidi di ferro
 Acido sorbico
 
 Caroteni
-Estratto di paprica, capsantina,
-capsorubina
+BPF
+Estratto di paprica, capsantina, capsorubinaBPF
 Licopina
+50 mg/kg
 
 Bruno HT
 
 Additivo
 
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-1.2 g/kg
-BPF
-BPF
-1 g/kg
-1 g/kg
-
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-1.5 g/kg
-5 g/kg
-
-50 mg/kg
-50 mg/kg
-50 mg/kg
-BPF
-BPF
-BPF
-BPF
-BPF
-1.5 g/kg
-
-50 mg/kg
-
-BPF
-BPF
-
-50 mg/kg
-
-Livello massimo
-
 solo o somma di E 432, 433, 434, 435 e 436
-”
+''
+''
 
 solo o somma di E 200, 202, 203, 210, 211, 212 e 213;
 espresso come acido libero
-”
-”
-”
-”
-”
-”
+''
+''
+''
+''
+''
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
-”
-”
+''
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
-”
-”
-”
+''
+''
+''
 
 solo o somma di E 100, 102, 104, 110, 120, 122, 124, 129,
 131, 132, 133, 142, 151, 155, 160d, 160e, 160f e 161b
@@ -47646,78 +46225,76 @@ Osservazioni
 
 817.022.31
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-Alimenti dietetici
-destinati a fini medici
-speciali per lattanti e
-bambini in tenera età
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-”
-40.14
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
+''
 
-278
+264
 
-435
 436
 450
 
-”
-”
-”
+''
+''
 
-”
-”
-”
+''
+''
 
 451
 452
@@ -47745,7 +46322,9 @@ bambini in tenera età
 967
 968
 –
-401
+–
+–
+–
 
 No E
 
@@ -47753,162 +46332,140 @@ Posizione Derrata alimentare
 
 Derrate alimentari e oggetti d'uso
 
+1 g/kg
+5 g/kg
+
 Livello massimo
 
 Trifosfati
+5 g/kg
 Polifosfati
+5 g/kg
 Esteri di saccarosio con gli acidi grassi
+5 g/kg
 Sucrogliceridi
+5 g/kg
 Esteri poliglicerici degli acidi grassi
-Esteri del propilenglicole degli acidi grassi
+5 g/kg
+Esteri del propilenglicole degli acidi grassi 1 g/kg
 Stearoil-2-lattilato di sodio
+2 g/kg
 Stearoil-2-lattilato di calcio
+2 g/kg
 Monostearato di sorbitano
+5 g/kg
 Tristearato di sorbitano
+5 g/kg
 Monolaurato di sorbitano
+5 g/kg
 Monooleato di sorbitano
+5 g/kg
 Monopalmitato di sorbitano
+5 g/kg
 Acesulfame K
+450 mg/kg
 Aspartame
-Ciclammato
-Isomalt
-Saccarina
-Sucralosio
-Neoesperidina DC
-Sale di aspartame-acesulfame
-Maltitolo, sciroppo di maltitolo
-Lattitolo
-Xilitolo
-Eritritolo
-tutti gli additivi secondo l’allegato 3
-Alginato di sodio
-1 g/l
-
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-1 g/kg
-2 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-5 g/kg
-450 mg/kg
 1000 mg/kg
+Ciclammato
 400 mg/kg
+Isomalt
 BPF
+Saccarina
 200 mg/kg
+Sucralosio
 400 mg/kg
+Neoesperidina DC
 100 mg/kg
+Sale di aspartame-acesulfame
 450 mg/kg
+Maltitolo, sciroppo di maltitolo
 BPF
+Lattitolo
 BPF
+Xilitolo
 BPF
+Eritritolo
+BPF
+tutti gli additivi secondo l’allegato 3
+Estratti di aromi
+BPF
+Aromatizzanti naturali
+BPF
+Aromatizzanti identici a quelli naturali
 BPF
 
-Monostearato di poliossietilene sorbitano 1 g/kg
 Tristearato di poliossietilene sorbitano
-1 g/kg
 Difosfati
-5 g/kg
 
 Additivo
 
-unicamente per prodotti speciali a composizione adattata,
-necessari per trattare disordini del metabolismo e per
-l’alimentazione con sonda gastrica (a partire da 4 mesi)
-
 solo o somma di E 481 e 482
-”
+''
 solo o somma di E 491, 492, 493, 494 e 495
-”
-”
-”
-”
+''
+''
+''
+''
 
-”
-”
+''
 solo o somma di E 338, 339, 340, 341, 343, 450, 451 e 452;
 espresso come P2O5
-”
-”
+''
+''
 solo o somma di E 473 e 474
-”
+''
 
 Osservazioni
 
 817.022.31
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-Lievito alimentare
-Microalghe
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-”
+''
 
-40.15
-40.16
+''
 
-279
-
-RS 817.022.104
-
-”
-
-”
-
-7
-
-405
-
-”
-
-”
-
-–
-–
+265
 
 1450
 
 473
 
-”
+''
 
 472c
 
@@ -47924,14 +46481,25 @@ RS 817.022.104
 
 410
 
+405
+
+401
+
+Alimenti dietetici
+destinati a fini medici
+speciali per lattanti e
+bambini in tenera età
+''
+
+40.12
+
+''
+
 No E
 
 Posizione Derrata alimentare
 
 Additivi
-
-tutti gli additivi secondo l’allegato 3
-tutti gli additivi secondo l’allegato 3
 
 Ottenilsuccinato di amido e sodio
 
@@ -47941,7 +46509,7 @@ Mono- e digliceridi degli acidi grassi
 alimentari
 Esteri citrici di mono- e digliceridi degli
 acidi grassi
-”
+''
 
 Carbossimetilcellulosa sodica
 
@@ -47954,6 +46522,8 @@ Farina di semi di guar
 Farina di semi di carrube
 
 Alginato di propan-1,2-diolo
+
+Alginato di sodio
 
 Additivo
 
@@ -47979,24 +46549,30 @@ Additivo
 
 200 mg/l
 
+1 g/l
+
 Livello massimo
 
 unicamente per prodotti contenenti proteine idrolizzate,
 peptidi e amminoacidi
-unicamente per alimenti per lattanti e alimenti di proseguimento
+unicamente per alimenti per lattanti e alimenti di
+proseguimento
 
 unicamente nelle diete speciali per bambini in tenera età che
 soffrono di intolleranza al latte di vacca o di errori congeniti
 del metabolismo (a partire da 12 mesi)
-unicamente per prodotti destinati a ridurre il riflusso gastroesofageo (a partire dalla nascita)
-unicamente per preparati liquidi contenenti proteine idrolizzate, peptidi o amminoacidi conformemente alle condizioni
-previste nell’allegato 4 dell’O del DFI del 23 novembre
-20057 sugli alimenti speciali (a partire dalla nascita)
+unicamente per prodotti destinati a ridurre il riflusso
+gastroesofageo (a partire dalla nascita)
+unicamente per preparati liquidi contenenti proteine
+idrolizzate, peptidi o amminoacidi conformemente alle
+condizioni previste nell'allegato 4 OR 817.022.104 (alimenti
+speciali) (a partire dalla nascita)
 unicamente per prodotti a base di amminoacidi o peptidi per
 i pazienti che soffrono di malassorbimento delle proteine,
 menomazioni del tratto gastrointestinale o errori congeniti
 del metabolismo (a partire dalla nascita)
-unicamente per prodotti utilizzati in caso di disordini gastrointestinali (a partire dalla nascita)
+unicamente per prodotti utilizzati in caso di disordini
+gastrointestinali (a partire dalla nascita)
 unicamente per prodotti destinati al trattamento alimentare
 di scompensi congeniti del metabolismo (a partire dalla
 nascita)
@@ -48007,41 +46583,2178 @@ nascita)
 unicamente per prodotti venduti in forma liquida (a partire
 dalla nascita)
 
+unicamente per prodotti speciali a composizione adattata,
+necessari per trattare disordini del metabolismo e per
+l’alimentazione con sonda gastrica (a partire da 4 mesi)
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+266
+
+''
+''
+''
+''
+
+''
+''
+''
+''
+
+281
+
+211
+212
+213
+280
+
+Propionato di sodio
+
+Benzoato di sodio
+Benzoato di potassio
+Benzoato di calcio
+Acido propionico
+
+Sorbato di potassio
+Sorbato di calcio
+Acido benzoico
+
+''
+''
+''
+
+''
+''
+''
+
+202
+203
+210
+
+Lievito alimentare
+–
+tutti gli additivi secondo l’allegato 3
+Microalghe
+–
+tutti gli additivi secondo l’allegato 3
+Alimenti a valore energetico ridotto o scarso
+Alimenti a valore
+200
+Acido sorbico
+energetico ridotto o
+scarso
+
+40.13
+40.14
+41
+41.01
+
+Additivo
+
+''
+
+No E
+
+''
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+2 g/kg
+
+500 mg/kg
+500 mg/kg
+500 mg/kg
+2 g/kg
+
+1 g/kg
+1 g/kg
+500 mg/kg
+
+1 g/kg
+
+Livello massimo
+
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di E
+200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+''
+''
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di E
+210, 211, 212 e 213; espresso come acido libero; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. inderoga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+''
+''
+''
+unicamente per pane; solo o somma di E 280, 281, 282 e
+283; espresso come acido libero; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+''
+
+vanno applicate le medesime disposizioni relative agli
+additivi che nel caso degli alimenti per lattanti, degli
+alimenti di proseguimento, degli alimenti per lo
+svezzamento a base di cereali e delle altre pappe di
+complemento per lattanti o bambini in tenera età, ad
+eccezione delle sostanze E 401, 405, 410, 412, 415, 440,
+466, 471, 472c, 473 e 1450
+
+Osservazioni
+
+817.022.31
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+267
+
+282
+283
+420
+
+''
+''
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+421
+950
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+''
+
+Mannitolo
+Acesulfame K
+
+Propionato di calcio
+Propionato di potassio
+Sorbitolo, sciroppo di sorbitolo
+
+Additivo
+
+500 mg/kg
+
+800 mg/kg
+
+1 g/kg
+
+1.2 g/kg
+
+BPF
+350 mg/l
+
+2 g/kg
+2 g/kg
+BPF
+
+Livello massimo
+
+''
+''
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+''
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti a base di cereali per la colazione
+con più del 15 % di fibre e almeno il 20 % di crusca; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di amido,
+articoli di panetteria di piccolo formato, confetture, gelatine,
+marmellate, prodotti da spalmare sul pane; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao, prodotti della confetteria in forma di
+tavoletta; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nellederrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+
+''
+
+''
+
+268
+
+''
+
+''
+
+''
+
+''
+
+''
+
+951
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+''
+
+Aspartame
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+1 g/kg
+
+1.7 g/kg
+
+25 mg/l
+2 g/kg
+
+25 mg/l
+
+110 mg/l
+
+350 mg/kg
+
+Livello massimo
+
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta, preparazioni di frutta e di
+verdura; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per minestre; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per birra; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+''
+unicamente per prodotti della confetteria a base di amido, di
+cacao o di frutta essiccata; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per articoli di panetteria di piccolo formato;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta, preparazioni di frutta e di
+verdura, confetture, gelatine, marmellate, prodotti da
+spalmare sul pane, prodotti a base di cereali per la colazione
+con più del15 % di fibre e almeno il 20 % di crusca; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+269
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+952
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+Ciclammato
+
+''
+
+''
+
+''
+
+Additivo
+
+250 mg/l
+
+500 mg/kg
+
+1 g/kg
+
+1.6 g/kg
+
+110 mg/l
+
+600 mg/l
+
+800 mg/kg
+
+Livello massimo
+
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per minestre; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per articoli di panetteria di piccolo formato;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per conserve di frutta, confetture, gelatine,
+marmellate; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per prodotti da spalmare sul pane; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+270
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+954
+
+953
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+''
+
+''
+
+''
+
+Saccarina
+
+Isomalt
+
+''
+
+Additivo
+
+110 mg/l
+
+170 mg/kg
+
+200 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+BPF
+
+250 mg/kg
+
+Livello massimo
+
+unicamente per dessert, preparazioni a base di latte e di
+prodotti lattieri, preparazioni di frutta e di verdura; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di cacao o di
+frutta essiccata; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per prodotti della confetteria a base di amido;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per conserve di frutta, le preparazioni di frutta e
+di verdura, confetture, gelatine, marmellate, prodotti da
+spalmare sul pane; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per articoli di panetteria di piccolo formato;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per minestre; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+271
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+955
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+Sucralosio
+
+''
+
+''
+
+Additivo
+
+400 mg/kg
+
+700 g/kg
+
+800 mg/kg
+
+1 g/kg
+
+80 mg/l
+
+100 mg/kg
+
+Livello massimo
+
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, gelato commestibile, prodotti a base di
+cereali per la colazione con più del 15 % di fibre e almeno il
+20 % di crusca; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di amido;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per articoli di panetteria di piccolo formato;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta, preparazioni di frutta e di
+verdura, confetture, gelatine, marmellate, prodotti da
+spalmare sul pane, prodotti a base di cereali per la colazione
+con più del15 % di fibre e almeno il 20 % di crusca; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+272
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+959
+
+957
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+''
+
+''
+
+Neoesperidina DC
+
+Taumatina
+
+''
+
+''
+
+Additivo
+
+50 mg/kg
+
+100 mg/kg
+
+150 mg/kg
+
+50 mg/l
+
+50 mg/kg
+
+300 mg/kg
+
+320 mg/kg
+
+Livello massimo
+
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao, gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di latte o di
+prodotti lattieri, minestre; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per prodotti della confetteria a base di amido,
+articoli di panetteria di piccolo formato; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, gelato commestibile, conserve di frutta,
+preparazioni di frutta e di verdura, confetture, gelatine,
+marmellate, prodotti da spalmare sul pane, prodotti a base di
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+273
+
+''
+
+''
+
+''
+
+''
+
+''
+
+962
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+Sale di aspartame-acesulfame
+
+''
+
+''
+
+Additivo
+
+110 mg/l
+
+1 g/kg
+
+800 mg/kg
+
+10 mg/l
+
+30 mg/l
+
+Livello massimo
+
+cereali per la colazione con più del 15 % di fibre e almeno il
+20 % di crusca; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per bevande analcoliche a base di succo di frutta
+o di acqua aromatizzata, bevande istantanee e bevande
+pronte; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derratealimentari normali di tipo comparabile
+unicamente per birra; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti a base di cereali per la colazione
+con più del 15 % di fibre e almeno il 20 % di crusca,
+dolciumi a base di amido, prodotti da forno fine, gelatina, le
+gelatine, marmellate, confettura; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per minestre; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+274
+
+''
+
+''
+
+''
+
+966
+967
+968
+
+965
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Lattitolo
+Xilitolo
+Eritritolo
+
+Maltitolo, sciroppo di maltitolo
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+BPF
+BPF
+BPF
+
+BPF
+
+25 mg/l
+
+500 mg/kg
+
+350 mg/kg
+
+350 mg/l
+
+Livello massimo
+
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte e di
+prodotti lattieri, conserve di frutta, preparazioni di frutta e di
+verdura; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per birra; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+''
+''
+''
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+275
+
+''
+
+203
+
+''
+
+202
+
+Sorbato di calcio
+
+''
+
+Sorbato di potassio
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+Alimenti privi di zucchero e alimenti senz’aggiunta di zucchero
+Alimenti privi di
+200
+Acido sorbico
+zucchero e alimenti
+senz'aggiunta di zucchero
+
+No E
+
+42
+42.01
+
+Posizione Derrata alimentare
+
+Additivi
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+1 g/kg
+
+Livello massimo
+
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per marzapane e persipane; da solo o somma di
+E 200, 202 e 203; espresso come acido libero; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normalidi tipo comparabile
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per marzapane e persipane; da solo o somma di
+E 200, 202 e 203; espresso come acido libero; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normalidi tipo comparabile
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di
+E 200, 202, 203, 210, 211, 212 e 213; espresso come acido
+libero; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+''
+''
+
+''
+''
+
+''
+
+''
+
+''
+
+''
+''
+''
+
+''
+''
+
+''
+
+''
+
+276
+
+''
+
+''
+
+''
+
+''
+
+950
+
+421
+927b
+
+212
+213
+420
+
+210
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+Acesulfame K
+
+Mannitolo
+Carbammide
+
+Benzoato di potassio
+Benzoato di calcio
+Sorbitolo, sciroppo di sorbitolo
+
+Acido benzoico
+
+''
+
+Additivo
+
+2 g/kg
+
+2.5 g/kg
+
+BPF
+30 g/kg
+
+500 mg/kg
+500 mg/kg
+BPF
+
+500 mg/kg
+
+1 g/kg
+
+Livello massimo
+
+unicamente per marzapane e persipane; da solo o somma di
+E 200, 202 e 203; espresso come acido libero; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normalidi tipo comparabile
+unicamente per confetture, gelatine, marmellate e prodotti
+da spalmare sul pane a base di frutta; solo o somma di
+E 210, 211, 212 e 213; espresso come acido libero; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. inderoga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+''
+''
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+''
+unicamente per gomma da masticare; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per microconfetti per rinfrescare l'alito; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gomma da masticare, coni e cialdine per
+gelato; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+277
+
+''
+
+''
+
+''
+
+951
+
+''
+
+''
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+Aspartame
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+6 g/kg
+
+350 mg/l
+
+350 mg/kg
+
+500 mg/kg
+
+800 mg/kg
+
+1 g/kg
+
+1.2 g/kg
+
+Livello massimo
+
+unicamente per prodotti a base di cereali per la colazione
+con più del 15 % di fibre e almeno il 20 % di crusca; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di amido,
+prodotti da spalmare sul pane; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria (eccetto a base di
+amido); oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per microconfetti per rinfrescare l'alito; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+278
+
+''
+
+''
+
+''
+
+952
+
+''
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Ciclammato
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+1 g/kg
+
+600 mg/l
+
+800 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+5.5 g/kg
+
+Livello massimo
+
+unicamente per gomma da masticare; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di cacao, di
+frutta essiccata o di amido, pastiglie rinfrescanti per la gola
+fortemente aromatizzate; oltre agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, prodotti della confetteria (eccetto a base di
+cacao, di frutta essiccata o di amido), conserve di frutta,
+prodotti da spalmare sul pane, prodotti a base di cereali per
+la colazione con più del 15 % di fibre e almeno il 20 % di
+crusca, Essoblaten; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per conserve di frutta; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+279
+
+''
+
+''
+
+''
+
+''
+
+''
+
+954
+
+953
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+Saccarina
+
+Isomalt
+
+''
+
+''
+
+''
+
+Additivo
+
+800 mg/kg
+
+1.2 g/kg
+
+3 g/kg
+
+BPF
+
+250 mg/kg
+
+250 mg/l
+
+500 mg/kg
+
+Livello massimo
+
+unicamente per prodotti da spalmare sul pane; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte e di
+prodotti lattieri; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per microconfetti per rinfrescare l'alito; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gomma da masticare; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per coni e cialdine per gelato; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+280
+
+''
+
+''
+
+''
+
+955
+
+''
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Sucralosio
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+2.4 g/kg
+
+80 mg/l
+
+100 mg/kg
+
+200 mg/kg
+
+300 mg/kg
+
+500 mg/kg
+
+Livello massimo
+
+unicamente per prodotti della confetteria (eccetto a base di
+amido); oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per prodotti della confetteria a base di amido;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per conserve di frutta, prodotti da spalmare sul
+pane; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, gelato commestibile, prodotti a base di
+cereali per la colazione con più del 15 % di fibre e almeno il
+20 % di crusca; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per microconfetti per rinfrescare l’alito; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+281
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Additivo
+
+300 mg/l
+
+320 mg/kg
+
+400 mg/kg
+
+800 mg/kg
+
+1 g/kg
+
+3 g/kg
+
+Livello massimo
+
+unicamente per gomma da masticare; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di amido,
+pastiglie rinfrescanti per la gola fortemente aromatizzate;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria a base di frutta
+essiccata o di cacao, coni e cialdine per gelato, Essoblaten;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta, prodotti da spalmare sul
+pane, prodotti a base di cereali per la colazione con più del
+15 % di fibre e almeno il 20 % di crusca, Essoblaten; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+282
+
+957
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+959
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+''
+
+''
+
+''
+
+''
+
+Neoesperidina DC
+
+Taumatina
+
+Additivo
+
+50 mg/l
+
+50 mg/kg
+
+100 mg/kg
+
+150 mg/kg
+
+400 mg/kg
+
+50 mg/kg
+
+Livello massimo
+
+unicamente per prodotti della confetteria, gomma da
+masticare, gelato commestibile; oltre agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile risp. in
+deroga agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile
+unicamente per gomma da masticare, microconfetti per
+rinfrescare l'alito; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per prodotti della confetteria a base di amido;
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria (eccetto a base di
+amido); oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per i dessert, preparazioni a base di latte o di
+prodotti lattieri, gelato commestibile, conserve di frutta,
+prodotti da spalmare sul pane, coni e cialdine per gelato,
+prodotti a base di cereali per la colazione con più del 15 %
+di fibre e almeno il 20 % di crusca; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per bevande analcoliche a base di latte o di
+prodotti lattieri; oltre agli additivi ammessi nelle derrate
+alimentari normali di tipo comparabile risp. in deroga agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+283
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+''
+
+962
+
+No E
+
+Posizione Derrata alimentare
+
+Additivi
+
+''
+
+''
+
+''
+
+''
+
+''
+
+Sale di aspartame-acesulfame
+
+''
+
+Additivo
+
+350 mg/kg
+
+500 mg/kg
+
+800 mg/kg
+
+1 g/kg
+
+2 g/kg
+
+2.5 g/kg
+
+30 mg/l
+
+Livello massimo
+
+unicamente per bevande analcoliche a base di succo di frutta
+o di acqua aromatizzata, bevande istantanee e bevande
+pronte; oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derratealimentari normali di tipo comparabile
+unicamente per microconfetti per rinfrescare l'alito; oltre
+agli additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gomma da masticare; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti a base di cereali per la colazione
+con più del 15 % di fibre e almeno il 20 % di crusca,
+dolciumi a base di amido, confettura, Essoblaten; oltre agli
+additivi ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per gelato commestibile; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+unicamente per prodotti della confetteria (eccetto a base di
+amido); oltre agli additivi ammessi nelle derrate alimentari
+normali di tipo comparabile risp. in deroga agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile
+unicamente per dessert, preparazioni a base di latte o di
+prodotti lattieri, conserve di frutta; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+
+Osservazioni
+
+817.022.31
+
+''
+
+''
+''
+''
+''
+
+''
+
+''
+''
+''
+''
+
+284
+
+''
+
+''
+
+''
+
+966
+967
+968
+1204
+
+965
+
+No E
+
+Posizione Derrata alimentare
+
+Derrate alimentari e oggetti d'uso
+
+Lattitolo
+Xilitolo
+Eritritolo
+Pullulan
+
+Maltitolo, sciroppo di maltitolo
+
+''
+
+Additivo
+
+BPF
+BPF
+BPF
+BPF
+
+BPF
+
+350 mg/l
+
+Livello massimo
+
+unicamente per bevande analcoliche a base di succo di
+frutta, di latte, di prodotti lattieri o di acqua aromatizzata,
+bevande istantanee e bevande pronte; oltre agli additivi
+ammessi nelle derrate alimentari normali di tipo
+comparabile risp. in deroga agli additivi ammessi nelle
+derrate alimentari normali di tipo comparabile
+oltre agli additivi ammessi nelle derrate alimentari normali
+di tipo comparabile risp. in deroga agli additivi ammessi
+nelle derrate alimentari normali di tipo comparabile
+''
+''
+''
+unicamente per microconfetti per rinfrescare l’alito sotto
+forma di «cartine»
+
 Osservazioni
 
 817.022.31
 
 817.022.31
-
-Derrate alimentari e oggetti d'uso
-
 Allegato 8
 (art. 5 cpv. 2)
 
 Criteri di purezza specifici per gli additivi
 Gli additivi devono soddisfare i criteri di purezza specifici stabiliti nelle seguenti
 direttive CE (stato al 1° luglio 2007):
+
+10
+11
+12
+
 a.
 
-direttiva 95/31/CE della Commissione, del 5 luglio 19958, che stabilisce i
+direttiva 95/31/CE della Commissione, del 5 luglio 199510, che stabilisce i
 requisiti di purezza specifici per gli edulcoranti per uso alimentare;
 
 b.
 
-direttiva 95/45/CE della Commissione, del 26 luglio 19959, che stabilisce i
+direttiva 95/45/CE della Commissione, del 26 luglio 199511, che stabilisce i
 requisiti di purezza specifici per le sostanze coloranti per uso alimentare;
 
 c.
 
-direttiva 96/77/CE della Commissione del 2 dicembre 199610, che stabilisce
+direttiva 96/77/CE della Commissione del 2 dicembre 199612, che stabilisce
 i requisiti di purezza specifici per gli additivi alimentari diversi dai coloranti
 e dagli edulcoranti.
-
-8
-9
-10
-
-280
 
 GU L 178 del 28.7.1995, pag. 1 (modificata l’ultima volta dalla direttiva 2006/128/CE,
 GU L 346 del 9.12.2006, pag. 6)
@@ -48049,3 +48762,11 @@ GU L 226 del 22.9.1995, pag. 1 (modificata l’ultima volta dalla direttiva 2006
 GU L 82 del 21.3.2006, pag. 10)
 GU L 339 del 30.12.1996, pag. 1 (modificata l’ultima volta dalla direttiva 2006/129/CE,
 GU L 346 del 9.12.2006, pag. 15)
+
+285
+
+817.022.31
+
+286
+
+Derrate alimentari e oggetti d'uso
