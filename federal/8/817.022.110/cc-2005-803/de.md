@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Verordnung des EDI vom 23. November 2005 über alkoholische Getränke"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20070401-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.110
 
-vom 23. November 2005 (Stand am 1. April 2007)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 sowie 27 Absatz 3
@@ -218,32 +218,20 @@ Lebensmittel und Gebrauchsgegenstände
 7 Likörwein ist Wein mit einem Alkoholgehalt von mindestens 15 und höchstens
 
 22 Volumenprozent, hergestellt aus Traubenmost, in Gärung stehendem Traubenmost oder Wein, durch Zugabe von Wein oder Destillat aus getrockneten Weintrauben oder neutralem Weinalkohol.
-8 Schiller («Schillerwein») ist Wein aus blauen und weissen Trauben der 1. Katego-
+8 Schiller («Schillerwein») ist Wein aus blauen und weissen Trauben der Klasse
 
-rie, die aus derselben Parzelle stammen und gemeinsam verarbeitet wurden.
-Art. 7
+«Weine mit kontrollierter Ursprungsbezeichnung» (KUB/AOC), die aus derselben
+Parzelle stammen und gemeinsam verarbeitet wurden.7
+Klassierung und Herstellung von Schweizer Weinen
 
-Weinkategorien
+Art. 78
 
-1 Weine werden in drei Kategorien eingeteilt:
+1 Die Klassierung von Schweizer Weinen erfolgt gemäss Artikel 63 Absatz 1 des
 
-a.
+Landwirtschaftsgesetzes vom 29. April 19989.
+2 Zur Herstellung von Schweizer Weinen müssen die der jeweiligen Klassierung
 
-Kategorie 1: Weine mit kontrollierter Ursprungsbezeichnung;
-
-b.
-
-Kategorie 2: Weine mit Herkunftsbezeichnung;
-
-c.
-
-Kategorie 3: Weine ohne kontrollierte Ursprungs- oder Herkunftsbezeichnung.
-
-2 Zur
-
-Herstellung von Schweizer Weinen müssen die der jeweiligen Kategorie
-entsprechenden Traubenmoste nach Artikel 64 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19987 verwendet werden.
-
+entsprechenden Trauben oder Traubenmoste verwendet werden.
 Art. 8
 
 Anforderungen
@@ -270,44 +258,63 @@ Kohlendioxid zur Herstellung von Schaum- und Perlweinen mit zugegebener Kohlens�
 
 weins um höchstens 1,5 Volumenprozent und durch die Zugabe der Versanddosage
 um höchstens 0,5 Volumenprozent erhöht werden.
-Art. 9
+Art. 910
 
 Sachbezeichnung
 
-1 Für Weine der Kategorie 1 kann an Stelle der Sachbezeichnung «Wein» der geo-
+1 Für Schweizer Weine muss anstelle der Sachbezeichnung «Wein» die Bezeichnung
 
-grafische Ursprung verwendet werden.
-2 Wein der Kategorie 2 muss die Sachbezeichnung «Tafelwein» tragen, ergänzt
+der Klasse verwendet werden, der sie angehören.
+2 Auf Schweizer Weinen der Klasse «Weine mit kontrollierter Ursprungsbezeich-
 
-durch die Angabe der geografischen Herkunft. Zusätzlich kann auf die Farbe des
-Weines hingewiesen werden. Als Sachbezeichnung zulässig ist ebenfalls «Landwein», ergänzt durch die Angabe der geografischen Herkunft, wenn die Trauben-
+nung» (KUB/AOC) muss zusätzlich der jeweilige geografische Ursprung angegeben
+werden.
+3 Auf
+
+Schweizer Weinen der Klasse «Landwein» muss zusätzlich die jeweilige
+geografische Herkunft angegeben werden.
 
 7
+8
+9
+10
 
 4
 
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
 SR 910.1
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
 
 Alkoholische Getränke
 
 817.022.110
 
-produktion einer Mengenbeschränkung nach Artikel 14 Absatz 3 der Weinverordnung vom 7. Dezember 19988 unterstellt ist.
-3 Wein der Kategorie 3 muss die Sachbezeichnung «Wein» tragen. Sie kann ergänzt
+4 Auf
 
-werden durch die Angabe der Farbe des Weines. Zusätzliche Angaben, wie Angaben
-über Ursprung, Herkunft, Rebsorte oder Jahrgang, sind verboten. Artikel 10
-Absatz 1 Buchstabe c bleibt vorbehalten.9
-4 Wurde Perlwein oder Schaumwein Kohlendioxid zugegeben, so lautet die Sachbe-
+Schweizer Weinen der Klasse «Tafelwein» muss zusätzlich «Schweizer»
+angegeben werden. Zusätzliche Angaben, wie Angaben über Ursprung, Herkunft,
+Weinsorte oder Jahrgang, sind verboten.
 
-zeichnung «Perlwein mit zugegebener Kohlensäure» bzw. «Schaumwein mit zugegebener Kohlensäure».
-5 Ausländischer Wein, der eine geschützte Ursprungsbezeichnung oder eine andere
-gemäss einer ausländischen Gesetzgebung geschützte Bezeichnung trägt, muss bei
+5 Wurde Perlwein oder Schaumwein Kohlendioxid zugegeben, so lautet die Sach-
+
+bezeichnung «Perlwein mit zugegebener Kohlensäure» bzw. «Schaumwein mit
+zugegebener Kohlensäure».
+6 Ausländischer
+
+Wein, der eine geschützte Ursprungsbezeichnung (GUB/AOP,
+KUB/AOC usw.) oder eine andere gemäss seiner jeweiligen ausländischen Gesetzgebung geschützte Bezeichnung trägt («Landwein», «Tafelwein» usw.), muss bei
 der Abgabe bezüglich Sachbezeichnung dieser ausländischen Gesetzgebung entsprechen.
 
+7 Weine, die nicht in den vorstehenden Absätzen aufgeführt sind, dürfen nur die
+
+Sachbezeichnung «Wein» tragen. Sie kann ergänzt werden durch die Angabe der
+Farbe des Weines. Zusätzliche Angaben, wie Angaben über Ursprung, Herkunft,
+Rebsorte oder Jahrgang, sind verboten. Artikel 10 Absatz 1 Buchstabe c bleibt
+vorbehalten.
 Art. 10
 
-Kennzeichnung10
+Kennzeichnung11
 
 1 Auf der Etikette müssen folgende Angaben angebracht werden:
 
@@ -329,7 +336,7 @@ Produzenten ersichtlich ist;
 
 d.
 
-die Angaben nach Artikel 2 Absatz 1 Buchstaben i, n, o und q der Verordnung des EDI vom 23. November 200511 über die Kennzeichnung und
+die Angaben nach Artikel 2 Absatz 1 Buchstaben i, n, o und q der Verordnung des EDI vom 23. November 200512 über die Kennzeichnung und
 Anpreisung von Lebensmitteln (LKV);
 
 e.
@@ -340,20 +347,12 @@ eine Konzentration von mehr als 10 mg SO2 pro Kilogramm oder Liter aufweisen.
 2 Die Angaben müssen im gleichen Sichtfeld angebracht werden, ausser jene nach
 
 Artikel 2 Absatz 1 Buchstabe q LKV und nach Artikel 10 Absatz 1 Buchstabe e
-dieser Verordnung.12
-3 Die Angabe des Jahrganges ist erlaubt, wenn der Wein zu mindestens 85 Prozent
+dieser Verordnung.13
 
-aus Trauben des angegebenen Jahrganges besteht. Zugaben nach Artikel 12 Absatz 1
-werden nicht mitberechnet.
-8
-9
-10
 11
 12
+13
 
-SR 916.140
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4967).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
 SR 817.022.21
@@ -366,11 +365,16 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
+3 Die Angabe des Jahrganges ist erlaubt, wenn der Wein zu mindestens 85 Prozent
+
+aus Trauben des angegebenen Jahrganges besteht. Zugaben nach Anhang 1 Kapitel I
+Ziffer 25 werden nicht mitberechnet.14
 4 Die Angabe von einer oder mehreren Traubensorten ist gestattet, wenn mindestens
 
-85 Prozent des Weines von den angegebenen Traubensorten stammen. Zugaben
-nach Artikel 12 Absatz 1 werden nicht mitberechnet. Werden mehrere Traubensorten erwähnt, so muss die Angabe in mengenmässig absteigender Reihenfolge
-gemacht werden.
+85 Prozent des Weines von den angegebenen Traubensorten stammen. Werden
+mehrere Traubensorten erwähnt, so muss die Angabe in mengenmässig absteigender
+Reihenfolge gemacht werden. Zugaben nach Anhang 1 Kapitel I Ziffer 25 werden
+nicht mitberechnet.15
 5 Bei Schaumwein sind die Angaben nach Artikel 2 LKV, entsprechend den Rest-
 
 zuckergehalten im Liter, zu ergänzen durch die Hinweise:
@@ -439,62 +443,63 @@ bei mehr als 45 g.
 
 7 Werden Eichenspäne im Sinne von Anhang 1 Ziffer 27 verwendet, so ist jeder
 
-Hinweis auf einen Holzbehälter wie Barrique oder Fass ausgeschlossen.13
+Hinweis auf einen Holzbehälter wie Barrique oder Fass ausgeschlossen.16
 Art. 11
 
 Entfärben
 
 Das Entfärben von Rotwein und Roséwein ist verboten.
-Art. 1214
-Art. 13
+Art. 1217
+Art. 1318
 
 Verschnitt
 
 1 Verschnitt ist das Mischen von Trauben, Traubenmost oder Wein verschiedenen
 
 Ursprungs oder verschiedener Herkunft.
-2 Verboten ist:
-
-13
 14
+15
+16
+17
+18
 
 6
 
-a.
-
-der Verschnitt von Schweizer Wein der Kategorien 1 und 2 mit ausländischem Wein;
-
-b.
-
-der Verschnitt von ausländischem Wein der Kategorien 1 und 2.
-
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4967).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
 
 Alkoholische Getränke
 
 817.022.110
 
+2 Schweizer Wein mit
+
+KUB/AOC, Schweizer Landwein und Schweizer Tafelwein
+dürfen nicht aus einem Verschnitt mit ausländischem Wein entstehen.
+
 3 Für den Verschnitt von Schweizer Wein mit Schweizer Wein gilt:
 
 a.
 
-Wein der Kategorie 1 darf insgesamt bis höchstens 10 Prozent mit Weinen
-gleicher Farbe verschnitten werden.
+Wein mit KUB/AOC darf insgesamt bis höchstens 10 Prozent mit Weinen
+gleicher Farbe verschnitten werden;
 
 b.
 
-Wein der Kategorie 2 darf insgesamt bis höchstens 15 Prozent mit Weinen
-gleicher Farbe verschnitten werden.
+Landwein darf insgesamt bis höchstens 15 Prozent mit Weinen gleicher Farbe verschnitten werden.
 
-4 Wein der Kategorie 3 darf beliebig verschnitten werden.
-5 Ausländischer Wein, der eine geschützte Ursprungsbezeichnung oder eine andere
-gemäss einer ausländischen Gesetzgebung geschützte Bezeichnung trägt, muss bei
-der Abgabe bezüglich Verschnitt dieser ausländischen Gesetzgebung entsprechen.
+4 Ausländischer Wein, der eine geschützte Ursprungsbezeichnung oder eine andere
+gemäss der massgeblichen ausländischen Gesetzgebung geschützte Bezeichnung
+trägt, muss bei der Abgabe bezüglich Verschnitt dieser ausländischen Gesetzgebung
+entsprechen.
+5 Andere Weine dürfen beliebig verschnitten werden.
 
-2. Abschnitt:15
+2. Abschnitt:19
 Teilweise vergorener Traubenmost, Sauser, teilweise vergorener
 Traubensaft
 Art. 14
@@ -519,7 +524,7 @@ Art. 16
 
 Die Angabe des Alkoholgehaltes ist für nicht pasteurisierten Sauser durch «alkoholhaltig» zu ersetzen.
 
-3. Abschnitt:16 Weinhaltige Getränke
+3. Abschnitt:20 Weinhaltige Getränke
 Art. 17
 
 Aromatisierte weinhaltige Getränke
@@ -528,11 +533,8 @@ Aromatisierte weinhaltige Getränke
 
 mit natürlichen oder naturidentischen Aromastoffen, Aromaextrakten, Gewürzen,
 Kräutern oder anderen geschmacksgebenden Lebensmitteln aromatisiert wurden.
-2 Sie können nach Artikel 56 gesüsst werden und dürfen weitere Zutaten enthalten.
-3 Sie dürfen mit keinerlei Art Alkohol versetzt werden; ausgenommen ist Zurra.
-
-15
-16
+19
+20
 
 Ursprünglicher Abschnitt 3.
 Ursprünglicher Abschnitt 4.
@@ -543,6 +545,8 @@ Ursprünglicher Abschnitt 4.
 
 Lebensmittel und Gebrauchsgegenstände
 
+2 Sie können nach Artikel 56 gesüsst werden und dürfen weitere Zutaten enthalten.
+3 Sie dürfen mit keinerlei Art Alkohol versetzt werden; ausgenommen ist Zurra.
 4 Der Gehalt an Wein im Enderzeugnis muss mindestens 50 Massenprozent betra-
 
 gen.
@@ -680,10 +684,10 @@ a.
 
 Apfel- oder Birnensaft;
 
-b.17 Zuckerarten für die Nachgärung zur Herstellung von Obstschaumwein;
+b.21 Zuckerarten für die Nachgärung zur Herstellung von Obstschaumwein;
 c.
 
-17
+21
 
 Kohlendioxid.
 
@@ -801,7 +805,7 @@ Art. 29
 Definition
 
 1 Kernobstsaft im Gärstadium ist teilweise vergorener Obstwein.
-2 Er muss einen Alkoholgehalt von weniger als 3 Volumenprozent aufweisen.18
+2 Er muss einen Alkoholgehalt von weniger als 3 Volumenprozent aufweisen.22
 
 Art. 30
 
@@ -830,7 +834,7 @@ Fruchtwein ist ein alkoholisches Getränk aus frisch gepressten oder physikalisc
 haltbar gemachten Beeren- oder Fruchtsäften, mit Ausnahme von Apfel-, Birnenund Traubensaft, das durch eine teilweise oder vollständige alkoholische Gärung
 gewonnen wird.
 
-18
+22
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
@@ -851,10 +855,7 @@ prozent Beeren- oder Fruchtsaft enthalten.
 3 Der Alkoholgehalt muss mindestens 3 Volumenprozent betragen.
 4 Gestattet ist nach der Gärung die Zugabe von:
 
-a.
-
-Beeren- oder Fruchtsaft sowie von Zuckerarten;
-
+a.23 Beeren- oder Fruchtsaft;
 b.
 
 Zuckerarten;
@@ -874,7 +875,7 @@ Sachbezeichnung
 Kohlendioxidgehalt mindestens 4 g pro Liter beträgt.
 2 Wurde Fruchtwein Kohlendioxid zugegeben und beträgt der gesamte Kohlendi-
 
-oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «…19Schaumwein mit zugegebener Kohlensäure».
+oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «…24Schaumwein mit zugegebener Kohlensäure».
 Art. 35
 
 Übrige Kennzeichnung
@@ -882,7 +883,7 @@ Art. 35
 1 Wurde der Fruchtwein aus verdünntem Beeren- oder Fruchtsaft hergestellt, so
 
 muss der Anteil des Saftes in Massenprozent unmittelbar bei der Sachbezeichnung
-wie folgt angegeben werden: «aus …20 % …21-saft».
+wie folgt angegeben werden: «aus …25 % …26-saft».
 2 Artikel 24 gilt sinngemäss.
 
 5. Abschnitt: Getränke aus Obst- oder Fruchtwein
@@ -896,12 +897,14 @@ Aromen zugegeben werden.
 Gehalt an Obst- oder Fruchtwein im Enderzeugnis muss mindestens
 50 Massenprozent betragen.
 
-19
-20
-21
+23
+24
+25
+26
 
 12
 
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1017).
 Frucht- oder Beerenart
 Mindestgehalt an Frucht- oder Beerensaft
 Frucht- oder Beerenart
@@ -1260,7 +1263,7 @@ werden. Ausgenommen ist Obstbrand.
 ten, färbenden Stoffen und natürlichen oder naturidentischen Aromastoffen.
 4 Der Gesamtextrakt der Süssung oder der Zugabe von Bonificateuren darf höchs-
 
-tens 10 g pro Liter betragen.22
+tens 10 g pro Liter betragen.27
 
 2. Abschnitt:
 Besondere Bestimmungen zu den einzelnen Spirituosenkategorien
@@ -1273,7 +1276,7 @@ Branntwein
 weniger als 86 Volumenprozent oder durch erneute Destillation des vorgängig
 erzeugten Weindestillates zu weniger als 86 Volumenprozent gewonnen wird.
 
-22
+27
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
@@ -1294,7 +1297,7 @@ Weinbrand (Brandy)
 
 1 Weinbrand (Brandy) ist eine Spirituose, die ausschliesslich aus Branntwein mit
 
-oder ohne Zusammenstellung mit Weindestillat gewonnen wird.23
+oder ohne Zusammenstellung mit Weindestillat gewonnen wird.28
 2 Das Weindestillat muss zu weniger als 94,8 Volumenprozent destilliert sein und
 
 darf mit seinem Alkoholgehalt 50 Prozent des Alkoholgehalts des Enderzeugnisses
@@ -1323,7 +1326,7 @@ Tresterbrand (Trester, Marc), Grappa
 
 Traubentrester entweder durch Wasserdampf oder durch Destillation mit möglichem
 Zusatz von Wasser oder Trub gewonnen wird. Das Destillat muss zu weniger als
-86 Volumenprozent destilliert sein. Eine erneute Destillation auf denselben Alkoholgehalt ist zulässig.24
+86 Volumenprozent destilliert sein. Eine erneute Destillation auf denselben Alkoholgehalt ist zulässig.29
 2 Tresterbrand muss einen Gehalt an flüchtigen Bestandteilen von mindestens 1,4 g
 
 pro Liter reinem Alkohol aufweisen.
@@ -1335,8 +1338,8 @@ pro Liter reinem Alkohol aufweisen.
 
 Mesolcina oder Puschlav aus Trauben der betreffenden Region hergestellt wird.
 
-23
-24
+28
+29
 
 18
 
@@ -1363,7 +1366,7 @@ Getreidespirituose, Getreidebrand
 1 Getreidespirituose ist eine Spirituose, die ausschliesslich durch Destillation aus
 
 vergorener Getreidemaische gewonnen wird und die organoleptischen Merkmale der
-Ausgangsstoffe aufweist.25
+Ausgangsstoffe aufweist.30
 2 Getreidebrand ist eine Getreidespirituose, die durch Destillieren zu weniger als
 
 95 Volumenprozent aus vergorener Getreidemaische gewonnen wird und die die
@@ -1377,7 +1380,7 @@ Whisky (Whiskey)
 Getreidemaische gewonnen wird, welche durch die in ihr enthaltenen Malzamylasen
 mit oder ohne andere natürliche Enzyme verzuckert und mit Hefe vergoren ist. Die
 Maische muss zu weniger als 94,8 Volumenprozent so destilliert worden sein, dass
-das Destillationserzeugnis das Aroma und den Geschmack der verwendeten Ausgangsstoffe aufweist.26
+das Destillationserzeugnis das Aroma und den Geschmack der verwendeten Ausgangsstoffe aufweist.31
 2 Whisky (Whiskey) muss während mindestens drei Jahren in Holzfässern mit einem
 
 Fassungsvermögen von höchstens 700 Litern gereift sein.
@@ -1409,8 +1412,8 @@ Obstspirituose
 
 alkohol landwirtschaftlichen Ursprungs oder in Destillate landwirtschaftlichen
 Ursprungs oder in einen Brand nach diesem Kapitel gewonnen wird.
-25
-26
+30
+31
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
@@ -1547,9 +1550,9 @@ bleiben.
 schliesslich durch die erneute Destillation von Ethylalkohol landwirtschaftlichen
 Ursprungs von angemessener Qualität mit den gewünschten organoleptischen
 Merkmalen und unter Zusatz von Wacholderbeeren und anderen natürlichen pflanzlichen Stoffen hergestellt wird.
-5 Destillierter Gin muss folgenden Mindestanforderungen genügen:27
+5 Destillierter Gin muss folgenden Mindestanforderungen genügen:32
 
-27
+32
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
@@ -1639,7 +1642,7 @@ Alkoholische Getränke
 
 817.022.110
 
-Art. 7728
+Art. 7733
 Art. 78
 
 Likör
@@ -1691,7 +1694,7 @@ für Eierlikör und Likör mit Eizusatz: 150 g pro Liter;
 
 e.
 
-für «…29-crème»: 250 g pro Liter;
+für «…34-crème»: 250 g pro Liter;
 
 f.
 
@@ -1701,17 +1704,17 @@ für Cassiscrème: 400 g pro Liter.
 
 landwirtschaftlichen Ursprungs gewonnen wird und insbesondere hochwertiges
 Eigelb, Eiweiss und Zucker oder Honig enthält. Das Enderzeugnis muss mindestens
-140 g Eigelb pro Liter enthalten.30
+140 g Eigelb pro Liter enthalten.35
 6 Likör mit Eizusatz ist eine Spirituose, die aus Ethylalkohol landwirtschaftlichen
 
 Ursprungs gewonnen wird und insbesondere hochwertiges Eigelb, Eiweiss und
 Zucker oder Honig enthält. Das Enderzeugnis muss mindestens 70 g Eigelb pro Liter
-enthalten.31
+enthalten.36
 
-28
-29
-30
-31
+33
+34
+35
+36
 
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 1. Jan. 2007(AS 2006 4967).
@@ -1817,7 +1820,7 @@ c.
 
 Der Zuckergehalt darf 100 g pro Liter nicht übersteigen.
 
-4 ...32
+4 ...37
 5 Anis ist eine Spirituose mit Anis, deren charakteristisches Aroma ausschliesslich
 
 von Sternanis (Illicium verum), Anis (Pimpinella anisum) oder Fenchel (Foeniculum
@@ -1835,14 +1838,14 @@ Sachbezeichnung
 2 Spirituosen, die die Anforderungen einer spezifischen Kategorie nicht erfüllen,
 
 dürfen die entsprechende Sachbezeichnung nicht tragen. Sie müssen als «Spirituose»
-oder «alkoholisches Getränk» bezeichnet werden.33
+oder «alkoholisches Getränk» bezeichnet werden.38
 3 Folgende Spirituosen dürfen ihre entsprechende Sachbezeichnung nicht tragen,
 
-wenn sie gemischt wurden:34
+wenn sie gemischt wurden:39
 
-32
-33
-34
+37
+38
+39
 
 a.
 
@@ -1984,8 +1987,8 @@ Alkoholische Getränke
 
 Spirituose ihren endgültigen Charakter erhalten hat, im genannten geografischen
 Gebiet stattgefunden haben. Die Bestimmungen der GUB/GGA-Verordnung vom
-28. Mai 199735 bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich
-nach Artikel 14 LKV36.
+28. Mai 199740 bleiben vorbehalten. Die Angabe des Produktionslandes richtet sich
+nach Artikel 14 LKV41.
 3 In
 
 der Kennzeichnung von Ethylalkohol oder Destillat landwirtschaftlichen
@@ -1994,7 +1997,7 @@ wenn der Alkohol ausschliesslich aus diesem Ausgangsstoff gewonnen worden ist.
 
 4 Bei Spirituosen nach den Artikeln 57–64 und 66–76 muss das Verzeichnis der
 
-Zutaten nicht angegeben werden.37
+Zutaten nicht angegeben werden.42
 5 Auf der Etikette der Verschnitte nach Artikel 82 Absatz 3 darf nur ausserhalb der
 
 Sachbezeichnung auf eine Spirituosenkategorie Bezug genommen werden. Nach der
@@ -2025,9 +2028,9 @@ Art. 85
 sen, die eine geschützte Ursprungsbezeichnung oder eine andere geschützte
 Bezeichnung gemäss einer ausländischen Gesetzgebung tragen, nur als Originalerzeugnisse aus dem angegebenen Ursprungsgebiet in den Handel gebracht werden.
 
-35
-36
-37
+40
+41
+42
 
 SR 910.12
 SR 817.022.21
@@ -2042,7 +2045,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 2 Bezüglich der Kennzeichnung ausländischer Spirituosen bleiben die Bestimmun-
 
-gen der LKV38 vorbehalten.
+gen der LKV43 vorbehalten.
 
 6. Kapitel: Übrige alkoholische Getränke
 Art. 86
@@ -2065,12 +2068,12 @@ Art. 88
 
 Sachbezeichnung
 
-Die Sachbezeichnung richtet sich nach Artikel 3 LKV39.
+Die Sachbezeichnung richtet sich nach Artikel 3 LKV44.
 Art. 89
 
 Übrige Kennzeichnung
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV40 sind im gleichen Sichtfeld wie die
+Zusätzlich zu den Angaben nach Artikel 2 LKV45 sind im gleichen Sichtfeld wie die
 Sachbezeichnung anzugeben:
 a.
 
@@ -2091,9 +2094,9 @@ Art. 90
 Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
 Schweiz an.
 
-38
-39
-40
+43
+44
+45
 
 28
 
@@ -2110,7 +2113,7 @@ Art. 91
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EDI vom 27. März 200241 über die zulässigen önologischen
+Die Verordnung des EDI vom 27. März 200246 über die zulässigen önologischen
 Verfahren und Behandlungen wird aufgehoben.
 Art. 92
 
@@ -2120,10 +2123,10 @@ Art. 92
 
 und aromatisierte Weine, aromatisierte weinhaltige Getränke und
 aromatisierte weinhaltige Cocktails, die nach Anhang 8 des Abkommens vom
-21. Juni 199942 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
+21. Juni 199947 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
 geschützt sind und die bis zum 30. Juni 2002 hergestellt, gekennzeichnet und aufgemacht wurden, dürfen von Kleinhändlern im Sinne von Artikel 39 Absatz 4 des
-Alkoholgesetzes vom 21. Juni 193243 bis zur Erschöpfung der Bestände abgegeben
-werden, sofern sie dem bisherigen Recht gemäss der Änderung vom 14. Juni 199944
+Alkoholgesetzes vom 21. Juni 193248 bis zur Erschöpfung der Bestände abgegeben
+werden, sofern sie dem bisherigen Recht gemäss der Änderung vom 14. Juni 199949
 der Lebensmittelverordnung vom 1. März 1995 entsprechen.
 2 Schweizer Rotwein und Schweizer Roséwein der Kategorien 1 und 2 dürfen bis
 
@@ -2143,10 +2146,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-41
-42
-43
-44
+46
+47
+48
+49
 
 [AS 2002 665, 2004 1107]
 SR 0.916.026.81
@@ -2159,21 +2162,29 @@ SR 680
 
 Lebensmittel und Gebrauchsgegenstände
 
-Schlussbestimmung der Änderung vom 15. November 200645
+Schlussbestimmung der Änderung vom 15. November 200650
 Die von den Änderungen nach den Ziffern I und II betroffenen alkoholischen
 Getränke dürfen noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung
 der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
 
-45
+Übergangsbestimmung der Änderung vom 7. März 200851
+Weine, die aus der Weinernte 2008 oder früheren Weinernten hervorgegangen sind
+und die den Änderungen vom 7. März 2008 dieser Verordnung nicht entsprechen,
+dürfen noch nach bisherigem Recht hergestellt und gekennzeichnet werden. Sie
+dürfen noch bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
+
+50
+51
 
 30
 
 AS 2006 4967
+AS 2008 1017
 
 Alkoholische Getränke
 
 817.022.110
-Anhang 146
+Anhang 152
 (Art. 5 Abs. 1)
 
 Zulässige önologische Verfahren und Behandlungen
@@ -2243,10 +2254,11 @@ Weins 2 g/l nicht übersteigt;
 
 Klärung durch einen oder mehrere der folgenden önologischen Stoffe:
 
-46
+52
 
-Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 4967) und I der V
-des EDI vom 16. März 2007 (AS 2007 1067).
+Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 4967), I der V des
+EDI vom 16. März 2007 (AS 2007 1067) und II der V des EDI vom 7. März 2008 (AS
+2008 1017).
 
 31
 
@@ -2353,12 +2365,11 @@ II. Grenzen und Bedingungen bestimmter önologischer Verfahren
 1. Anreicherungsprozesse
 1 Durch die Zugabe von konzentriertem Traubenmost oder rektifiziertem konzent-
 
-riertem Traubenmost darf das ursprüngliche Volumen um höchstens 8 % erhöht
-werden.
-2 Durch die Anreicherung darf der Alkoholgehalt von Schweizer Weinen der Kate-
+riertem Traubenmost darf das ursprüngliche Volumen um höchstens 8 Prozent
+erhöht werden.
+2 Durch die Anreicherung darf der Alkoholgehalt von Schweizer Landwein und
 
-gorien 2 und 3 bei Weisswein nicht über 12 Volumenprozent und bei Rosé- und
-Rotwein nicht über 12,5 Volumenprozent steigen. Dabei darf der Alkoholgehalt
+Schweizer Tafelwein bei Weisswein nicht über 12 Volumenprozent und bei Roséund Rotwein nicht über 12,5 Volumenprozent steigen. Dabei darf der Alkoholgehalt
 jedoch höchstens um 2,5 Volumenprozent erhöht werden.
 3 Die Anreicherung gilt nicht als Verschnitt.
 4 Jeder der Anreicherungsprozesse schliesst die Anwendung der anderen aus.
@@ -2565,7 +2576,7 @@ Nicht nachweisbar
 
 Alkoholische Getränke
 
-Anhang 647
+Anhang 653
 (Art. 55 Abs. 1)
 
 Mindestalkoholgehalt von Spirituosen
@@ -2627,7 +2638,7 @@ Eierlikör
 
 14,0 %
 
-47
+53
 
 Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
