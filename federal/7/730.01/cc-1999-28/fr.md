@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordonnance du 7 décembre 1998 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur l’énergie
 730.01
 
 (OEne)
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+du 7 décembre 1998 (Etat le 1er avril 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, de la loi du 26 juin 1998 sur l’énergie (loi, LEne)1,
@@ -193,7 +193,7 @@ l’appendice 4.
 
 Section 2
 Attestation du type de production et de l’origine de l’électricité
-Art. 1d
+Art. 1d(ancien)
 
 Contenu de l’attestation
 
@@ -226,6 +226,69 @@ avec les normes internationales.
 3 L’attestation selon l’al. 1 peut être utilisée pour remplir l’obligation d’information
 
 selon l’art. 1b.
+Art. 1d (nouveau5 Attestation d’origine
+1 Quiconque produit de l’électricité et l’injecte dans le réseau peut faire procéder au
+
+relevé du courant injecté par un laboratoire d’évaluation de la conformité accrédité
+pour ce domaine (émetteur) et faire établir des attestations d’origine par ce laboratoire.
+2 Quiconque produit de l’électricité et l’injecte dans le réseau en vertu de l’art. 7a de
+
+la loi ou en vertu de conventions entre producteurs et gestionnaires de réseau au titre
+des augmentations de capacités visées à l’art. 7b, al. 1, de la loi est tenu de charger
+un émetteur de faire le relevé du courant injecté.
+3 Les émetteurs établissent une attestation d’origine concernant notamment:
+
+a.
+
+la quantité d’électricité produite;
+
+b.
+
+les agents énergétiques utilisés pour produire cette électricité;
+
+c.
+
+la période et le lieu de la production.
+
+4 L’attestation
+
+d’origine établie pour l’électricité issue d’énergies renouvelables
+visée à l’art. 7a de la loi ne peut pas faire l’objet d’un commerce ni être transmise.
+
+5 L’émetteur doit interdire toute utilisation ultérieure de l’attestation d’origine:
+
+a.
+
+si elle doit servir au marquage du courant au sens de l’art. 1a;
+
+b.
+
+si elle est établie comme document écrit ou comme document électronique;
+ou
+
+c.
+
+si elle est retransmise électroniquement à l’étranger.
+
+6 Le Département de l’environnement, des transports, de l’énergie et de la communi-
+
+cation (département) peut fixer en détail les exigences auxquelles doit répondre
+l’attestation d’origine. Il peut définir des exigences supplémentaires aux fins d’harmonisation avec les normes internationales.
+7 Il est possible d’utiliser l’attestation d’origine pour satisfaire à l’obligation d’infor-
+
+mer prévue à l’art. 1b.
+
+5
+
+4
+
+Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement
+en électricité (RS 734.71). Seuls les al. 1 et 5 de cet art. sont en vigueur.
+
+730.01
+
+Ordonnance
+
 Art. 1e
 
 Procédure d’essai
@@ -276,13 +339,7 @@ Surplus d’énergie et énergie régulièrement produite
 aucun besoin propre sur le lieu de production.
 2 L’énergie offerte par les producteurs indépendants est réputée produite régulière-
 
-ment lorsqu’il est possible de prévoir, avec une marge d’erreur acceptable, la quantité d’énergie injectée, la fréquence et la durée de l’injection, ou que ces trois carac4
-
-730.01
-
-Ordonnance
-
-téristiques font l’objet d’un contrat entre le producteur indépendant et l’entreprise
+ment lorsqu’il est possible de prévoir, avec une marge d’erreur acceptable, la quantité d’énergie injectée, la fréquence et la durée de l’injection, ou que ces trois caractéristiques font l’objet d’un contrat entre le producteur indépendant et l’entreprise
 chargée de l’approvisionnement de la collectivité.
 Art. 4
 
@@ -292,6 +349,12 @@ Rétribution conforme aux prix du marché
 
 l’entreprise chargée de l’approvisionnement de la collectivité aurait dû consentir
 pour acquérir de l’énergie de même valeur.
+5
+
+730.01
+
+Energie
+
 2 Le producteur indépendant paie les prestations requises (en particulier la régulation
 
 du réseau, y compris l’adaptation à la consommation). S’il injecte du courant de
@@ -304,7 +367,7 @@ Centrales hydrauliques
 1 La limite de puissance de 1 MW pour les centrales hydrauliques figurant à l’art. 7,
 
 al. 4, de la loi, se réfère à la puissance brute. Celle-ci se calcule conformément à
-l’art. 51 de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques5.
+l’art. 51 de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques6.
 2 Plusieurs petites centrales hydrauliques appartenant à un producteur indépendant et
 
 qui forment une unité économique et géographique sont considérées comme une
@@ -312,7 +375,7 @@ seule installation.
 3 La rétribution de l’électricité produite par une centrale hydraulique d’une puis-
 
 sance supérieure à 1 MW se fonde sur les prix du marché pour une énergie équivalente (art. 4).
-Art. 5a6
+Art. 5a7
 
 Remboursement des surcoûts
 
@@ -330,21 +393,7 @@ documents nécessaires à l’entreprise requérante.
 
 litiges relatifs au remboursement des surcoûts. Elle communique ses décisions à
 l’organisme indépendant.
-
-5
-6
-
-RS 721.80
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-
-5
-
-730.01
-
-Energie
-
-Art. 5b7
+Art. 5b8
 
 Report des surcoûts
 
@@ -355,7 +404,24 @@ pour ses coûts. Ces coûts comprennent les surcoûts remboursés et les frais d
 
 tants des réseaux sous-jacents. Ces derniers peuvent reporter les coûts sur les
 consommateurs finaux.
-Art. 5c8
+
+6
+7
+8
+
+6
+
+RS 721.80
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+
+730.01
+
+Ordonnance
+
+Art. 5c9
 
 Rapport
 
@@ -366,7 +432,7 @@ Commission
 
 1 Le département nomme une commission réunissant des représentants de la Confé-
 
-dération, des cantons, de l’économie énergétique et des producteurs indépendants.9
+dération, des cantons, de l’économie énergétique et des producteurs indépendants.10
 2 La commission conseille l’office et les cantons sur les questions relatives aux con-
 
 ditions de raccordement des producteurs indépendants. L’office règle les détails.
@@ -381,20 +447,10 @@ Procédure d’expertise énergétique
 
 1 Les installations, véhicules et appareils fabriqués en série figurant dans les appen-
 
-dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.10
+dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.11
 2 Le département peut, en se conformant aux normes internationales harmonisées, et,
 
-le cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:11
-
-7
-8
-9
-
-10
-11
-
-6
-
+le cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:12
 a.
 
 les valeurs de consommation à déterminer pour chaque mode de fonctionnement ;
@@ -407,19 +463,6 @@ les documents que le requérant doit présenter pour la procédure d’expertise
 c.
 
 les méthodes d’expertise, de mesure et de calcul à appliquer;
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-Nouvelle teneur selon le ch. II 4 de l’O du 12 sept. 2007 concernant l'abrogation et
-l'adaptation d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-
-730.01
-
-Ordonnance
 
 d.
 
@@ -436,7 +479,28 @@ les contrôles incombant aux autorités cantonales et fédérales.
 3 Pour chaque expertise, les services compétents rédigent un rapport (al. 2, let. e) à
 
 l’adresse du requérant.
-Art. 812
+
+9
+10
+
+11
+12
+
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+Nouvelle teneur selon le ch. II 4 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+
+7
+
+730.01
+
+Energie
+
+Art. 813
 Art. 9
 
 Valeurs-cibles de consommation
@@ -480,19 +544,7 @@ donnés dans une langue officielle ou en anglais.
 présentées pendant une période de dix ans suivant la production de l’installation ou
 de l’appareil. En cas de fabrication en série, le délai commence à courir au moment
 de la production du dernier exemplaire.
-
-12
-
-Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005
-(RO 2004 4709).
-
-7
-
-730.01
-
-Energie
-
-Art. 1113
+Art. 1114
 
 Indications sur la consommation de carburant, les émissions de CO2,
 l’information sur le filtre à particules et les propriétés des appareils
@@ -503,8 +555,20 @@ reils soumis à la procédure d’expertise énergétique en vertu de l’art. 7
 indiquer la consommation d’énergie. Doivent être indiqués en outre:
 a.
 
+13
+14
+
+8
+
 les émissions de CO2 pour les automobiles et la présence ou non d’un filtre à
 particules pour le carburant diesel;
+Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4709).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
+
+730.01
+
+Ordonnance
 
 b.
 
@@ -549,11 +613,6 @@ ligne de la politique énergétique de la Confédération et des cantons.
 2 En collaboration avec les cantons et les organisations privées concernées, l’office
 
 élabore les instruments d’exécution de la loi et de la présente ordonnance, en particulier des recommandations:
-
-13
-
-8
-
 a.
 
 sur le mode de calcul et la détermination du prix payé aux producteurs indépendants (art. 7, al. 2 à 4, LEne);
@@ -562,12 +621,6 @@ b.
 
 sur les conditions de raccordement des producteurs indépendants (art. 2,
 al. 1).
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
-
-730.01
-
-Ordonnance
 
 Art. 13
 
@@ -590,6 +643,12 @@ l’office.
 
 spécialisés à tous les échelons, la formation et le perfectionnement des spécialistes
 de l’énergie, notamment par les moyens suivants:
+9
+
+730.01
+
+Energie
+
 a.
 
 élaboration d’une offre de cours pour la formation et le perfectionnement;
@@ -615,7 +674,7 @@ Recherche, développement et démonstration
 
 1 L’encouragement de la recherche fondamentale, de la recherche appliquée et du
 
-développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche14.
+développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche15.
 2 Les installations pilotes et de démonstration ainsi que les projets pilotes et de
 
 démonstration dans le domaine de l’énergie bénéficient, après consultation du canton concerné, d’un soutien :
@@ -641,16 +700,6 @@ milieux intéressés.
 
 3 L’al. 2 est applicable par analogie au soutien d’analyses et d’essais sur le terrain.
 
-14
-
-RS 420.1
-
-9
-
-730.01
-
-Energie
-
 Art. 15
 
 Utilisation de l’énergie et des rejets de chaleur
@@ -675,8 +724,18 @@ elles ont un rôle important à jouer dans l’introduction d’une technologie.
 
 a.
 
+15
+
+10
+
 est conforme à la politique énergétique de la Confédération et à l’état de la
 technique;
+
+RS 420.1
+
+730.01
+
+Ordonnance
 
 b.
 
@@ -729,12 +788,6 @@ Contributions globales
 
 visant à soutenir les mesures conformes à l’art. 13 de la loi, lorsque le canton en
 question:
-10
-
-730.01
-
-Ordonnance
-
 a.
 
 possède une base légale pour le soutien d’au moins une mesure conforme à
@@ -748,14 +801,25 @@ c.
 
 ne soumet pas l’autorisation des mesures selon l’art. 13 de la loi à des conditions exagérément sévères.
 
-2 ...15
+2 ...16
 3 Des contributions globales sont également accordées aux cantons qui s’associent à
 
 d’autres dans l’exécution d’un programme commun.
+
+16
+
+Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+
+11
+
+730.01
+
+Energie
+
 4 Les cantons adressent à l’office, pour le 31 mars de l’année suivante, un rapport
 
 relatif à l’exécution de leur programme, qui donne des renseignements appropriés
-sur:16
+sur:17
 a.
 
 les économies d’énergie attendues et réalisées grâce au programme ainsi que
@@ -793,10 +857,6 @@ Teneur des requêtes
 
 cations et les pièces nécessaires à la vérification des conditions légales, techniques et
 économiques ainsi que des conditions d’exploitation, en particulier:
-
-15
-16
-
 a.
 
 le nom du requérant ou de son entreprise;
@@ -816,15 +876,6 @@ d.
 les coûts, avec indication des apports de tiers et des contributions attendues
 de la Confédération.
 
-Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-
-11
-
-730.01
-
-Energie
-
 2 Les requêtes des cantons relatives aux contributions globales doivent contenir tou-
 
 tes les données et tous les documents nécessaires à l’examen des conditions légales,
@@ -834,7 +885,20 @@ a.
 une description du programme promotionnel cantonal et l’indication des
 bases légales correspondantes;
 
-b.17 le montant du crédit cantonal accordé ou proposé et de la contribution globale attendue de la Confédération;
+b.18 le montant du crédit cantonal accordé ou proposé et de la contribution globale attendue de la Confédération;
+
+17
+18
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+
+730.01
+
+Ordonnance
+
 c.
 
 le cercle des bénéficiaires des aides financières et la part des aides financières réservées aux mesures privées;
@@ -882,16 +946,6 @@ d’une requête relative à une aide financière liée à un objet.
 
 effectués.
 
-17
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-
-730.01
-
-Ordonnance
-
 Chapitre 5
 
 Exécution et analyse des effets
@@ -900,18 +954,28 @@ Art. 21
 
 Exécution
 
-1 Les cantons exécutent, avec l’assistance de l’office, les art. 2 à 5b.18
+1 Les cantons exécutent, avec l’assistance de l’office, les art. 2 à 5b.19
 2
 
 L’office exécute les autres dispositions de la présente ordonnance. Dans la mesure
 du possible, l’exécution des art. 7 à 11 est intégrée aux procédures d’expertise et aux
 mesures exigées pour la commercialisation des installations, des véhicules et des
+
+19
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
+
+13
+
+730.01
+
+Energie
+
 appareils. Ce sont en particulier les dispositions relatives aux gaz d’échappement des
 installations et des véhicules.
-
 3 Les cantons et l’office coordonnent l’exécution.
 
-Art. 21a19
+Art. 21a20
 
 Laboratoires d’essai et d’évaluation de la conformité
 
@@ -920,7 +984,7 @@ Laboratoires d’essai et d’évaluation de la conformité
 ou des attestations doivent:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation20;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation21;
 
 b.
 
@@ -941,7 +1005,7 @@ Contrôles subséquents et mesures
 
 report des surcoûts ainsi que les installations et appareils mis en circulation satisfont
 aux prescriptions de la présente ordonnance. Dans ce but, il teste des échantillons et
-examine les indications motivées d’irrégularités.21
+examine les indications motivées d’irrégularités.22
 2 L’office est autorisé à exiger la documentation et les informations nécessaires à la
 preuve de la conformité, à prélever des échantillons et à ordonner des tests.
 3 Au cas où la personne qui met en circulation les installations ou les appareils ne
@@ -949,25 +1013,6 @@ preuve de la conformité, à prélever des échantillons et à ordonner des test
 présenterait pas, ou ne présenterait pas dans leur intégralité, les documents exigés au
 terme du délai imparti par l’office, ce dernier peut ordonner une expertise énergétique. La personne qui a mis en circulation l’objet en cause supporte les coûts de
 l’expertise.
-
-18
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-
-13
-
-730.01
-
-Energie
-
 4 Lorsqu’il ressort des contrôles ou de l’expertise que les prescriptions de la présente ordonnance ont été violées, l’office décide des mesures appropriées. Il peut
 interdire d’autres mises en circulation, ordonner le retrait, la mise sous séquestre ou
 la confiscation et publier les mesures ordonnées.
@@ -980,6 +1025,22 @@ Organisations privées
 
 sente ordonnance, après consultation des cantons, doivent s’autofinancer. Dans les
 limites de ses attributions, l’office peut les dédommager entièrement ou partiellement pour certaines tâches convenues. Le dédommagement est alors conforme aux
+20
+21
+22
+
+14
+
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+
+730.01
+
+Ordonnance
+
 dispositions en vigueur dans l’administration fédérale relatives à l’engagement d’experts et à l’attribution de mandats.
 2 La collaboration avec des organisations privées doit apporter à la Confédération et
 
@@ -1039,12 +1100,6 @@ les prestations fournies.
 2 Lorsqu’il examine le degré de conformité aux objectifs, il tient compte de la situa-
 
 tion conjoncturelle, de l’évolution des prix et de l’effet d’autres mesures.
-14
-
-730.01
-
-Ordonnance
-
 3 Les parties au contrat peuvent chacune exiger une adaptation du mandat de presta-
 
 tions, en particulier des objectifs et des délais fixés, en cas de modifications importantes, échappant à leur responsabilité, par rapport aux conditions générales selon
@@ -1054,6 +1109,13 @@ l’al. 2.
 organisations privées mandatées, les objectifs du mandat de prestations ne peuvent
 pas être atteints dans les délais, il peut résilier avec effet immédiat le contrat de
 prestations après un avertissement écrit resté sans effet.
+
+15
+
+730.01
+
+Energie
+
 Art. 26
 
 Analyse des effets
@@ -1070,34 +1132,37 @@ documents nécessaires à cette analyse.
 
 Chapitre 6
 
-Dispositions pénales22
+Dispositions pénales23
 
-Art. 2723
-Art. 2824
+Art. 2724
+Art. 2825
 
-...25
+...26
 
 Conformément à l’art. 28 de la loi, sera puni quiconque aura, intentionnellement ou
 par négligence:
-
-22
-23
-24
-25
-26
-
 a.
 
 mis en circulation de façon illicite des installations et des appareils (art. 10);
 
-b.26
-
-négligé d’indiquer ou indiqué de façon illicite (art. 11):
+b.27 négligé d’indiquer ou indiqué de façon illicite (art. 11):
 1. pour les installations, les véhicules et les appareils, la consommation
 d’énergie,
 2. pour les automobiles, en sus du ch. 1, les émissions de CO2 et les données concernant le filtre à particules pour le carburant diesel,
 3. pour les appareils mentionnés à l’art. 11, al. 1, let. b à d, en sus du ch. 1,
 les effets qui y sont mentionnés;
+c.28 négligé de remplir l’obligation de marquage (art. 1a);
+d.29 négligé de remplir l’obligation d’information (art. 1b).
+
+23
+24
+25
+26
+27
+28
+29
+
+16
 
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
 l’OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05).
@@ -1107,21 +1172,20 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
 Abrogé par le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 avec effet au 1er janv. 2007 (RS 730.05).
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
-
-15
+Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
 
 730.01
 
-Energie
-
-c.27 négligé de remplir l’obligation de marquage (art. 1a);
-d.28 négligé de remplir l’obligation d’information (art. 1b).
+Ordonnance
 
 Chapitre 7
 
 Dispositions finales
 
-Art. 2929
+Art. 2930
 Art. 30
 
 Abrogation du droit en vigueur
@@ -1129,12 +1193,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 22 janvier 1992 sur l’énergie30;
+l’ordonnance du 22 janvier 1992 sur l’énergie31;
 
 b.
 
 l’ordonnance du 18 décembre 1995 sur la réduction de la consommation
-spécifique de carburant des automobiles31.
+spécifique de carburant des automobiles32.
 
 Art. 31
 
@@ -1145,120 +1209,14 @@ Entrée en vigueur
 1999.
 2 L’art. 17 entre en vigueur le 1er janvier 2000.
 
-27
-28
-29
 30
 31
+32
 
-16
-
-Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
 Abrogé par le ch. IV 19 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
 [RO 1996 108, 1998 1796 art. 1 ch. 10]
-
-730.01
-
-Ordonnance
-
-Appendice 1.132
-(art. 7, al. 1, 10, al. 1 à 4, 11, al. 1 et 3, 21a, al. 1, let. c)
-
-Exigences applicables à la commercialisation des chauffe-eau,
-réservoirs d’eau chaude et accumulateurs de chaleur
-1.
-
-Champ d’application
-
-1.1
-
-Les chauffe-eau, réservoirs d’eau chaude et accumulateurs de chaleur ayant
-une contenance de 30 à 2000 l d’eau, équipés d’une isolation thermique
-d’usine ou préfabriquée, sont soumis à une procédure d’expertise énergétique.
-
-1.2
-
-Les chauffe-eau, réservoirs d’eau chaude et accumulateurs isolés sur place,
-les chauffe-eau à circulation ou à réservoir directement chauffés au gaz, les
-raccordements (pompes, armatures, etc.) entre générateurs de chaleur et les
-installations ainsi que les appareils mentionnés au ch. 1.1 ne sont soumis à
-aucune procédure d’expertise énergétique.
-
-2.
-2.1
-
-Exigences applicables à la mise en circulation
-Les installations et appareils mentionnés au ch. 1.1 ne peuvent être commercialisés que s’ils satisfont aux critères ci-après:
-Capacité nominalea)
-
-Déperdition maximale
-admissible
-(kWh/24 h)
-
-Capacité nominalea)
-
-Déperdition maximale
-admissible
-(kWh/24 h)
-
-30
-50
-80
-100
-120
-150
-200
-300
-400
-500
-600
-
-0,75
-0,90
-1,1
-1,3
-1,4
-1,6
-2,1
-2,6
-3,1
-3,5
-3,8
-
-700
-800
-900
-1000
-1100
-1200
-1300
-1500
-2000
-
-4,1
-4,3
-4,5
-4,7
-4,8
-4,9
-5,0
-5,1
-5,2
-
-a
-
-32
-
-Pour les capacités intermédiaires, procéder à une interpolation linéaire.
-La contenance réelle ne doit pas être de plus de 5 % inférieure à la capacité
-nominale.
-
-Mis à jour selon le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2411).
 
 17
 
@@ -1266,96 +1224,7 @@ Mis à jour selon le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2411).
 
 Energie
 
-2.2
-
-Ces valeurs s’appliquent à des installations et appareils n’ayant pas plus de
-2 conduites. Pour chaque conduite supplémentaire, les déperditions peuvent
-s’accroître d’une valeur située entre 0,1 et 0,3 kWh par 24 h.
-
-2.3
-
-La mesure est soumise aux conditions suivantes:
-a. température moyenne de l’eau 65 °C;
-b. température ambiante 20 °C;
-c. pas de soutirage d’eau;
-d. appareil entièrement rempli d’eau.
-
-3.
-
-Déclaration de conformité
-La déclaration de conformité doit donner les indications suivantes:
-a. nom et adresse du producteur ou de son représentant domicilié en
-Suisse;
-b. description du chauffe-eau, du réservoir d’eau chaude ou de l’accumulateur de chaleur;
-c. déclaration selon laquelle l’appareil en question satisfait aux critères
-indiqués au ch. 2;
-d. nom et adresse de la personne qui signe la déclaration de conformité
-pour le producteur ou pour son représentant domicilié en Suisse.
-
-4.
-
-Documents techniques
-La documentation technique doit donner les indications suivantes:
-a. description générale du chauffe-eau, du réservoir d’eau chaude ou de
-l’accumulateur de chaleur;
-b. projets, croquis et plans de production, en particulier de pièces, sousgroupes de montage et circuits de commutation;
-c. descriptions et explications nécessaires pour comprendre les croquis et
-plans ainsi que le fonctionnement du produit;
-d. liste des normes entièrement ou partiellement appliquées et description
-des solutions adoptées pour satisfaire aux exigences du ch. 2;
-e. résultats des calculs et des vérifications faites;
-f. procès-verbaux d’expertise propres ou rédigés par des tiers.
-
-18
-
-730.01
-
-Ordonnance
-
-5.
-
-Marquage
-Les installations et appareils qui répondent aux critères de commercialisation
-figurant dans la présente ordonnance doivent être munis, par les soins du
-producteur ou de l’importateur, au moins des indications suivantes, bien
-visibles:
-a. producteur ou entreprise distributrice;
-b. désignation du modèle;
-c. capacité nominale en litres;
-d. déperditions de chaleur en kWh/24 h.
-
-6.
-
-Organisme d’essai
-L’office reconnaît un organisme d’essai (art. 21a, al. 1, let. c) lorsque
-celui-ci:
-a. est franc de tout intérêt commercial, financier ou autre qui pourrait
-nuire aux résultats de l’expertise;
-b. emploie du personnel suffisamment formé et expérimenté;
-c. dispose de locaux et d’équipements appropriés;
-d. entretient son propre système de documentation;
-e. fait en sorte que les données dignes de protection restent secrètes.
-
-7.
-
-Disposition transitoire
-Les installations et appareils commercialisés avant l’entrée en vigueur de la
-présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie33.
-L’art. 10, al. 2, ne s’applique pas aux installations et appareils mentionnés au
-ch. 1.1 pour lesquels a été délivrée une admission conforme à l’ordonnance
-du 22 janvier 1992 sur l’énergie.
-
-33
-
-[RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
-
-19
-
-730.01
-
-Energie
-
-Appendice 1.2 34
+Appendice 1.2 33
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences applicables à la commercialisation des réfrigérateurs,
@@ -1381,7 +1250,7 @@ pas dans le champ d’application du présent appendice.
 Exigences applicables à la mise dans le commerce
 Les conditions de mise dans le commerce correspondent à la directive
 96/57/CE du Parlement européen et du Conseil, du 3 septembre 1996,
-concernant les exigences en matière de rendement énergétique des réfrigérateurs, congélateurs et appareils combinés électriques à usage ménager35.
+concernant les exigences en matière de rendement énergétique des réfrigérateurs, congélateurs et appareils combinés électriques à usage ménager34.
 
 3.
 
@@ -1396,11 +1265,11 @@ a. le nom et l’adresse du producteur ou de son représentant domicilié en
 Suisse;
 b. une description de l’appareil;
 
+33
+
 34
 
-35
-
-20
+18
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le
 ch. I al. 1 de l’O du 19 nov. 2003 (RO 2003 4747), le ch. II al. 1 de l’O du 10 nov. 2004
@@ -1458,22 +1327,22 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits36; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits35; et
 b. la directive 94/2/CE de la Commission, du 21 janvier 1994, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des réfrigérateurs,
 
-36
+35
 
 JO L 297 du 13/10/1992, p. 16
 
-21
+19
 
 730.01
 
 Energie
 
-des congélateurs et des appareils combinés électriques à usage ménager37 dans la version de la directive 2003/66/CE.
+des congélateurs et des appareils combinés électriques à usage ménager36 dans la version de la directive 2003/66/CE.
 7.2
 
 8.
@@ -1485,9 +1354,9 @@ Disposition transitoire
 Les appareils non conformes au présent appendice doivent être retirés du
 marché le 31 décembre 2002 au plus tard.
 
-37
+36
 
-22
+20
 
 JO L 45 du 17.2.1994, p.1, modifié par la directive 2003/66CE (JO L 170 du 9.7.2003,
 p.10). Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
@@ -1496,14 +1365,225 @@ auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
 ou du Centre suisse d’information sur les règles techniques (switec),
 Mühlebachstr. 54, 8008 Zurich.
 
+730.01
+
+Ordonnance
+
+Appendice 2.137
+(art. 7, al. 1, 10, al. 1 à 4, 11, al. 1 et 3, 21a, al. 1, let. c)
+
+Exigences applicables à la commercialisation des chauffe-eau,
+réservoirs d’eau chaude et accumulateurs de chaleur
+1.
+
+Champ d’application
+
+1.1
+
+Les chauffe-eau, réservoirs d’eau chaude et accumulateurs de chaleur ayant
+une contenance de 30 à 2000 l d’eau, équipés d’une isolation thermique
+d’usine ou préfabriquée, sont soumis à une procédure d’expertise énergétique.
+
+1.2
+
+Les chauffe-eau, réservoirs d’eau chaude et accumulateurs de chaleur spécialement conçus pour utiliser l’énergie solaire ou la chaleur ambiante ne sont
+soumis à aucune procédure d’expertise énergétique. Ils doivent toutefois
+satisfaire aux exigences applicables à la mise en circulation (ch. 2.1 et 2.2).
+Le respect de ces exigences doit être attesté. Le département règle les
+détails.
+
+1.3
+
+Les chauffe-eau, réservoirs d’eau chaude et accumulateurs isolés sur place,
+les chauffe-eau à circulation ou à réservoir directement chauffés au gaz, les
+raccordements (pompes, armatures, etc.) entre générateurs de chaleur et les
+installations ainsi que les appareils mentionnés au ch. 1.1 ne sont soumis à
+aucune procédure d’expertise énergétique.
+
+2.
+2.1
+
+37
+
+Exigences applicables à la mise en circulation
+Les installations et appareils mentionnés au ch. 1.1 et 1.2 ne peuvent être
+commercialisés que s’ils satisfont aux critères ci-après:
+Capacité nominalea)
+
+Déperdition maximale
+admissible
+(kWh/24 h)
+
+Capacité nominalea)
+
+Déperdition maximale
+admissible
+(kWh/24 h)
+
+30
+50
+80
+100
+120
+150
+200
+300
+
+0,75
+0,90
+1,1
+1,3
+1,4
+1,6
+2,1
+2,6
+
+700
+800
+900
+1000
+1100
+1200
+1300
+1500
+
+4,1
+4,3
+4,5
+4,7
+4,8
+4,9
+5,0
+5,1
+
+Anciennement appendice 1.1. Mis à jour selon le ch. II al. 1 de l’O du 9 juin 2006 (RO
+2006 2411) et le ch. 2 de l'annexe à l'O du 14 mars 2008 sur l'approvisionnement en
+électricité (RS 734.71).
+
+21
+
+730.01
+
+Energie
+
+Capacité nominalea)
+
+Déperdition maximale
+admissible
+(kWh/24 h)
+
+Capacité nominalea)
+
+Déperdition maximale
+admissible
+(kWh/24 h)
+
+400
+500
+600
+
+3,1
+3,5
+3,8
+
+2000
+
+5,2
+
+a
+
+Pour les capacités intermédiaires, procéder à une interpolation linéaire.
+La contenance réelle ne doit pas être de plus de 5 % inférieure à la capacité
+nominale.
+
+2.2
+
+Ces valeurs s’appliquent à des installations et appareils n’ayant pas plus de
+2 conduites. Pour chaque conduite supplémentaire, les déperditions peuvent
+s’accroître d’une valeur située entre 0,1 et 0,3 kWh par 24 h.
+
+2.3
+
+Pour les installations et appareils mentionnés au ch. 1.1, la mesure est soumise aux conditions suivantes::
+a. température moyenne de l’eau 65 °C;
+b. température ambiante 20 °C;
+c. pas de soutirage d’eau;
+d. appareil entièrement rempli d’eau.
+
+3.
+
+Déclaration de conformité
+La déclaration de conformité doit donner les indications suivantes:
+a. nom et adresse du producteur ou de son représentant domicilié en
+Suisse;
+b. description du chauffe-eau, du réservoir d’eau chaude ou de l’accumulateur de chaleur;
+c. déclaration selon laquelle l’appareil en question satisfait aux critères
+indiqués au ch. 2;
+d. nom et adresse de la personne qui signe la déclaration de conformité
+pour le producteur ou pour son représentant domicilié en Suisse.
+
+4.
+
+Documents techniques
+La documentation technique doit donner les indications suivantes:
+a. description générale du chauffe-eau, du réservoir d’eau chaude ou de
+l’accumulateur de chaleur;
+b. projets, croquis et plans de production, en particulier de pièces, sousgroupes de montage et circuits de commutation;
+c. descriptions et explications nécessaires pour comprendre les croquis et
+plans ainsi que le fonctionnement du produit;
+
+22
+
 Ordonnance
 
 730.01
-Appendice 2.138
+
+d.
+
+liste des normes entièrement ou partiellement appliquées et description
+des solutions adoptées pour satisfaire aux exigences du ch. 2;
+résultats des calculs et des vérifications faites;
+procès-verbaux d’expertise propres ou rédigés par des tiers.
+
+e.
+f.
+
+5.
+
+Marquage
+Les installations et appareils qui répondent aux critères de commercialisation
+figurant dans la présente ordonnance doivent être munis, par les soins du
+producteur ou de l’importateur, au moins des indications suivantes, bien
+visibles:
+a. producteur ou entreprise distributrice;
+b. désignation du modèle;
+c. capacité nominale en litres;
+d. déperditions de chaleur en kWh/24 h.
+
+6.
+
+Organisme d’essai
+L’office reconnaît un organisme d’essai (art. 21a, al. 1, let. c) lorsque
+celui-ci:
+a. est franc de tout intérêt commercial, financier ou autre qui pourrait
+nuire aux résultats de l’expertise;
+b. emploie du personnel suffisamment formé et expérimenté;
+c. dispose de locaux et d’équipements appropriés;
+d. entretient son propre système de documentation;
+e. fait en sorte que les données dignes de protection restent secrètes.
+
+7.
+
+Disposition transitoire
+Les installations et appareils commercialisés avant l’entrée en vigueur de la
+présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie38.
+L’art. 10, al. 2, ne s’applique pas aux installations et appareils mentionnés au
+ch. 1.1 pour lesquels a été délivrée une admission conforme à l’ordonnance
+du 22 janvier 1992 sur l’énergie.
 
 38
 
-Abrogé par le ch. II al. 1 de l’O du 4 sept. 2002 (RO 2002 3005).
+[RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
 
 23
 
@@ -1517,7 +1597,7 @@ Appendices 2.2 et 2.339
 
 24
 
-Abrogés par le ch. II al. 2 de l’O du 7 déc. 2001 (RO 2002 181).
+Abrogés par le ch. 2 al. 2 de l'O du 7 déc. 2001 (RO 2002 181).
 
 730.01
 
