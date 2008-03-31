@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.104"
 title: "Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden"
 lang: "fr"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/95999/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/96001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18955"
 format: "pdf"
 ---
@@ -13,23 +13,22 @@ format: "pdf"
 -1-
 
 Arrêté
-concernant les taxes et contributions à charge
-des étudiants des filières et écoles supérieures
-spécialisées
+concernant les taxes et contributions à charge des
+étudiants des filières et écoles supérieures spécial isées
 du 28 mai 2003
-
+______________________________________________________________
 Le Conseil d'Eat du Canton du Valais
 vu l’Accord intercantonal sur les écoles supérieures spécialisées (AESS), du
 27 août 1998;
 vu la loi d’adhésion à l’Accord intercantonal sur les écoles supérieures spécialisées, du 24 mai 2002;
 sur la proposition du département de l'éducation, de la culture et du sport,
 arrête:
-Article premier Taxe individuelle d’écolage
+Article premier1 Taxe individuelle d’écolage
 La taxe individuelle d’écolage à charge des étudiants des écoles et filières
 suivantes:
-a) L’École suisse de tourisme (EST), à Sierre;
-b) L’École supérieure d’informatique de gestion (ESIS), à Sierre;
-c) Les filières ES (école supérieure) de maître socio-professionnel et
+a) l’École suisse de tourisme (EST), à Sierre;
+b) abrogé;
+c) les filières ES (école supérieure) de maître socio-professionnel et
 d’éducateur de la petite enfance, rattachées à la Haute école spécialisée
 santé-social Valais (HEVs2),
 est fixée à 1’000 francs par an.
@@ -98,3 +97,23 @@ Il est publié au Bulletin officiel pour entrer en vigueur le 1er septembre 2003
 Ainsi arrêté en Conseil d'Etat, à Sion, le 28 mai 2003.
 Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
 Le chancelier d'État: Henri v. Roten
+
+417.104
+-3Intitulé et modifications
+A concernant les taxes et contributions à
+charge des étudiants des filières et écoles
+supérieures spécialisées du 28 mai 2003
+1
+modification du 28 mai 2008: n.t.: art. 1
+a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
+
+Publication
+
+RO/VS 2003, 22
+BO No 24/2008
+
+Entrée
+en vigueur
+
+1.4.2000
+1.4.2008
