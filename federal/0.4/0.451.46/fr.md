@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convention du 23 juin 1979 sur la conservation des espèces migratrices appartenant à la faune sauvage (avec annexes)"
 lang: "fr"
-version: "2007-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20070425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20070425-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19941
 Instrument d’adhésion déposé par la Suisse le 7 avril 1995
 Entrée en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 1er octobre 2007)
+(Etat le 1er avril 2008)
 
 Les Parties contractantes,
 Reconnaissant que la faune sauvage, dans ses formes innombrables, constitue un
@@ -1290,7 +1290,7 @@ Danaidae
 
 Danaus plexippus
 
-Champ d'application le 1er octobre 200711
+Champ d’application le 1er avril 200811
 Etats parties
 
 Ratification
@@ -1326,9 +1326,9 @@ Communauté européenne
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa-Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
-Danemark* a
+Cuba
 
 27 septembre
 25 mai
@@ -1356,7 +1356,7 @@ Danemark* a
 2005 A
 1984
 2006 A
-2007
+2007 A
 1990 A
 1991 A
 1991 A
@@ -1416,15 +1416,15 @@ Danemark* a
 25 mai
 7 janvier
 17 juillet
-5 août
+6 novembre
 
 1983 S
 1999 A
 1990 A
-2007
+2007 A
 2003
 2000 A
-1982
+2007 A
 
 1er novembre 1983
 1er janvier
@@ -1435,7 +1435,8 @@ Danemark* a
 1er juillet
 2003
 1er octobre 2000
-1er novembre 1983
+1er février
+2008
 
 11
 
@@ -1444,7 +1445,7 @@ Danemark* a
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Conservation des espèces migratrices appartenant à la faune sauvage
 
@@ -1455,6 +1456,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark* a
 Djibouti
 Egypte
 Equateur
@@ -1472,6 +1474,7 @@ Honduras
 Hongrie
 Iles Cook
 Inde
+Iran
 Irlande
 Israël
 Italie
@@ -1497,9 +1500,8 @@ Niger
 Nigéria
 Norvège*
 Nouvelle-Zélande
-Ouganda
-Ouzbékistan
 
+5 août
 6 décembre
 11 février
 21 novembre
@@ -1517,6 +1519,7 @@ Ouzbékistan
 12 juillet
 8 mai
 4 mai
+13 novembre
 5 août
 17 mai
 26 août
@@ -1542,13 +1545,12 @@ Ouzbékistan
 15 octobre
 30 mai
 7 juillet
-16 mai
-12 juin
 
 0.451.46
 
 Entrée en vigueur
 
+1982
 2003 A
 1982
 2003
@@ -1566,6 +1568,7 @@ Entrée en vigueur
 1983 A
 2006 A
 1982
+2007 A
 1983
 1983 A
 1983
@@ -1591,44 +1594,45 @@ Entrée en vigueur
 1986 A
 1985
 2000 A
-2000
-1998 A
 
+1er novembre 1983
 1er novembre 2004
 1er novembre 1983
-1er février
 2004
-2005
 1er février
+1er février
+2005
 1er mai
 1985
-1er janvier
 1989
+1er janvier
 1er juillet
 1990
 1er août
 2001
-1er juin
 2000
-1988
+1er juin
 1er avril
+1988
 1er octobre 1999
-1er août
 1993
+1er août
 1er septembre 1995
 1er avril
 2007
 1er novembre 1983
-2006
 1er août
+2006
 1er novembre 1983
+2008
+1er février
 1er novembre 1983
 1er novembre 1983
 1er novembre 1983
 1er mars
 2001
-2006
 1er mai
+2006
 1er mai
 1999
 1er juillet
@@ -1646,8 +1650,8 @@ Entrée en vigueur
 1er novembre 1993
 1er juin
 2004
-1er juillet
 1998
+1er juillet
 1er avril
 2001
 1er juin
@@ -1659,9 +1663,6 @@ Entrée en vigueur
 1er août
 1985
 1er octobre 2000
-1er août
-2000
-1er septembre 1998
 23
 
 0.451.46
@@ -1675,7 +1676,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Ouganda
+Ouzbékistan
 Pakistan
+Palaos
 Panama
 Paraguay
 Pays-Bas*
@@ -1692,6 +1696,7 @@ Rwanda
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -1708,7 +1713,10 @@ Tunisie
 Ukraine
 Uruguay
 
+16 mai
+12 juin
 22 septembre
+20 novembre
 20 février
 23 octobre
 5 juin
@@ -1725,6 +1733,7 @@ Uruguay
 31 août
 22 juillet
 18 mars
+11 décembre
 4 février
 14 décembre
 20 novembre
@@ -1748,7 +1757,10 @@ a
 
 Entrée en vigueur
 
+2000
+1998 A
 1987 A
+2007 A
 1989 A
 1998
 1981
@@ -1765,6 +1777,7 @@ Entrée en vigueur
 2005 A
 2001 A
 1988 A
+2007 A
 2005 A
 1994 A
 1998 A
@@ -1781,7 +1794,12 @@ Entrée en vigueur
 1999 A
 1990 A
 
+1er août
+2000
+1er septembre 1998
 1er décembre 1987
+2008
+1er février
 1er mai
 1989
 1er janvier
@@ -1807,10 +1825,12 @@ Entrée en vigueur
 1er décembre 2001
 1er juin
 1988
-1er août
-2005
-1995
 1er mars
+2008
+2005
+1er août
+1er mars
+1995
 1er février
 1999
 1er février
@@ -1837,4 +1857,4 @@ Entrée en vigueur
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
 en anglais pourront être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-La Convention n'est pas applicable au Groenland et aux îles Feroé
+La Convention n’est pas applicable au Groenland et aux îles Feroé
