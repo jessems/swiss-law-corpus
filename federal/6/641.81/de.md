@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070501-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.81
 
 (Schwerverkehrsabgabegesetz, SVAG)
-vom 19. Dezember 1997 (Stand am 1. Mai 2007)
+vom 19. Dezember 1997 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies, 36quater, 36sexies der Bundesverfassung und
@@ -123,7 +123,11 @@ und Nutzen von gemeinwirtschaftlichen Leistungen des Schwerverkehrs.
 3 Die Berechnung der externen Kosten und Nutzen des Schwerverkehrs wird peri-
 
 odisch nachgeführt. Sie muss dem jeweiligen Stand der wissenschaftlichen Erkenntnisse entsprechen.
+Art. 8
 
+Tarif
+
+1 Der Bundesrat legt den Tarif der Abgabe wie folgt fest:
 4
 
 2
@@ -133,13 +137,7 @@ in Kraft seit 1. Jan. 2001 (SR 740.1).
 
 Schwerverkehrsabgabegesetz
 
-Art. 8
-
 641.81
-
-Tarif
-
-1 Der Bundesrat legt den Tarif der Abgabe wie folgt fest:
 
 a.
 
@@ -276,6 +274,26 @@ Schwerverkehrsabgabegesetz
 rechtskräftigen Verfügungen der Abgabeforderung sind vollstreckbaren
 gerichtlichen Urteilen im Sinne der Artikel 80 ff. des Bundesgesetzes vom 11. April
 18898 über Schuldbetreibung und Konkurs gleichgestellt.
+Art. 14a9
+
+Verweigerung und Entzug von Fahrzeugausweis
+und Kontrollschildern
+
+Der Fahrzeugausweis und die Kontrollschilder werden verweigert oder entzogen,
+wenn:
+a.
+
+die Abgabe nicht bezahlt und der Halter erfolglos gemahnt worden ist;
+
+b.
+
+Vorauszahlungen, Sicherheitsleistungen und Sicherungsmassnahmen nicht
+erfolgt sind und der Halter erfolglos gemahnt worden ist;
+
+c.
+
+das Fahrzeug nicht mit dem vorgeschriebenen Erfassungsgerät zur Abgabeerhebung ausgerüstet ist.
+
 Art. 15
 
 Verjährung
@@ -307,10 +325,25 @@ mit dem Vollzug dieses Gesetzes betrauten Behörden auf Ersuchen alle erforderli
 
 eine Widerhandlung wahrnehmen oder von einer solchen Kenntnis erhalten, sind
 verpflichtet, sie der für die Veranlagung zuständigen Behörde anzuzeigen.
+
+8
+9
+
+SR 281.1
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der
+Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
+1. April 2008 (AS 2008 765 767; BBl 2006 9539).
+
+5
+
+641.81
+
+Steuern
+
 4 Die Gewährung der Amtshilfe in Strafsachen zwischen Bundes- und kantonalen
 
-Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 19749 über
-das Verwaltungsstrafrecht.
+Behörden richtet sich nach Artikel 30 des Bundesgesetzes vom 22. März 197410
+über das Verwaltungsstrafrecht.
 Art. 17
 
 Erlass der Abgabe
@@ -323,19 +356,7 @@ Härte bedeuten würde, die geschuldeten Beträge ganz oder teilweise erlassen.
 
 schriftlich begründet bei der zuständigen Behörde eingereicht werden. Der Entscheid
 dieser Behörde kann an die Eidgenössische Oberzolldirektion weitergezogen werden.
-
-8
-9
-
-SR 281.1
-SR 313.0
-
-5
-
-641.81
 Art. 18
-
-Steuern
 
 Statistik
 
@@ -348,7 +369,7 @@ Art. 19
 wiesen und verbleibt zu zwei Dritteln beim Bund.
 2 Der Bund verwendet seinen Anteil am Reinertrag vorab zur Finanzierung der
 
-Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung10 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im
+Eisenbahngrossprojekte nach Artikel 23 der Übergangsbestimmungen der Bundesverfassung11 sowie zum Ausgleich der von ihm getragenen ungedeckten Kosten im
 Zusammenhang mit dem Strassenverkehr.
 3 Die Kantone verwenden ihren Anteil am Reinertrag vorab für den Ausgleich der
 
@@ -356,6 +377,12 @@ von ihnen getragenen ungedeckten Kosten im Zusammenhang mit dem Strassenverkehr.
 4 Bei der Verteilung des Anteils der Kantone nach Absatz 1 sind die besonderen
 
 Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen. Im übrigen berechnet sich die Verteilung der Beiträge an die Kantone nach:
+
+10
+11
+
+6
+
 a.
 
 der Länge der dem Motorfahrzeugverkehr geöffneten Strassen;
@@ -372,6 +399,13 @@ d.
 
 der steuerlichen Belastung des Motorfahrzeugverkehrs.
 
+SR 313.0
+[AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
+
+Schwerverkehrsabgabegesetz
+
+641.81
+
 6. Abschnitt: Strafbestimmungen und Rechtsmittel
 Art. 20
 
@@ -385,19 +419,7 @@ macht, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten
 Abgabe oder des unrechtmässigen Vorteils bestraft. Bei fahrlässiger Begehung
 beträgt die Busse bis zum Dreifachen der hinterzogenen oder gefährdeten Abgabe
 oder des unrechtmässigen Vorteils. Vorbehalten bleiben die Artikel 14–16 des
-Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
-10
-11
-
-6
-
-[AS 1999 741]. Siehe heute Art. 196 Ziff. 12 der BV vom 18. April 1999 (SR 101).
-SR 313.0
-
-Schwerverkehrsabgabegesetz
-
-641.81
-
+Bundesgesetzes vom 22. März 197412 über das Verwaltungsstrafrecht. Die Mindestbusse beträgt 100 Franken.
 2 Kann der gefährdete oder hinterzogene Abgabebetrag nicht genau ermittelt werden,
 
 so wird er geschätzt.
@@ -405,22 +427,46 @@ so wird er geschätzt.
 4 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Gefährdung oder Hinter-
 
 ziehung der Abgabe und einer durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese ist angemessen zu erhöhen.
-Art. 21
+5 Nicht
 
-Andere strafbare Handlungen
+bestraft wird, wer den Anhänger am ordnungsgemäss funktionierenden
+Erfassungsgerät des Zugfahrzeugs fahrlässig nicht deklariert.13
+Art. 2114
 
-Die Artikel 14–17 des Bundesgesetzes vom 22. März 197412 über das Verwaltungsstrafrecht sind auch im kantonalen Verfahren anwendbar.
-Art. 22
+Art. 2215
 
-Strafverfolgung
+Strafverfolgung durch die Zollverwaltung
 
-1 Die Strafverfolgung und Beurteilung von Widerhandlungen, die inländische Fahr-
+Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197416 über das
+Verwaltungsstrafrecht durch die Eidgenössische Zollverwaltung verfolgt und beurteilt.
 
-zeuge betreffen, ist Sache der Kantone.
-2 Widerhandlungen, die ausländische Fahrzeuge betreffen, werden nach dem Bun-
+12
+13
 
-desgesetz vom 22. März 197413 über das Verwaltungsstrafrecht durch die Eidgenössische Zollverwaltung verfolgt und beurteilt.
+14
+
+15
+
+16
+
+SR 313.0
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der
+Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
+1. April 2008 (AS 2008 765 767; BBl 2006 9539).
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung
+der Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, mit Wirkung
+seit 1. April 2008 (AS 2008 765 767; BBl 2006 9539).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der
+Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
+1. April 2008 (AS 2008 765 767; BBl 2006 9539).
+SR 313.0
+
+7
+
+641.81
 Art. 23
+
+Steuern
 
 Rechtsmittel
 
@@ -432,33 +478,12 @@ angefochten werden.
 
 innerhalb von 30 Tagen bei der Eidgenössischen Oberzolldirektion angefochten
 werden.
-3 Gegen
+3 Gegen erstinstanzliche Veranlagungsverfügungen der Eidgenössischen Oberzoll-
 
-erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von
-30 Tagen Einsprache erhoben werden; ausgenommen sind Verfügungen über die
-Sicherstellung.14
-
+direktion kann innerhalb von 30 Tagen Einsprache erhoben werden.17
 4 Im Übrigen richtet sich der Rechtsschutz nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.15
-
-12
-13
-14
-15
-
-SR 313.0
-SR 313.0
-Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-7
-
-641.81
-
-Steuern
+über die Bundesrechtspflege.18
 
 7. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -467,8 +492,8 @@ Aufhebung bisherigen Rechts
 
 1 Auf die Abgabe nach Artikel 21 der Übergangsbestimmungen der Bundesverfas-
 
-sung16 wird, gestützt auf dessen Absatz 8, verzichtet.
-2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199417 wird mit dem
+sung19 wird, gestützt auf dessen Absatz 8, verzichtet.
+2 Die Schwerverkehrsabgabe-Verordnung vom 26. Oktober 199420 wird mit dem
 Inkrafttreten des Gesetzes aufgehoben.
 
 Art. 25
@@ -476,20 +501,10 @@ Art. 25
 Übergangsbestimmung
 
 Bis zum Inkrafttreten einer Verfassungsgrundlage für die Abgabeverwendung im
-Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung18 verwendet.
-Art. 26
+Sinn von Artikel 19 Absatz 2 wird der Ertrag der Abgabe nach Vorgabe von Artikel 36quater der Bundesverfassung21 verwendet.
 
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 200119
-Artikel 11 Absatz 2: 1. Februar 200020
-Artikel 23: 1. April 200021
-
-16
 17
+
 18
 19
 20
@@ -497,11 +512,44 @@ Artikel 23: 1. April 200021
 
 8
 
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 über Massnahmen zur Verbesserung der
+Verfahren im Bereich der leistungsabhängigen Schwerverkehrsabgabe, in Kraft seit
+1. April 2008 (AS 2008 765 767; BBl 2006 9539).
+Fassung gemäss Anhang Ziff. 56 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 [AS 1994 1099, 1999 741]. Siehe heute Art. 196 Ziff. 2 der BV vom 18. April 1999
 (SR 101).
 [AS 1994 2509, 1995 4425 Anhang 1 Ziff. II 12, 1998 1796 Art. 1 Ziff. 19,
 1999 1750 3585]
 [AS 1994 1096]. Siehe heute Art. 85 der BV vom 18. April 1999 (SR 101).
+
+Schwerverkehrsabgabegesetz
+
+Art. 26
+
+641.81
+
+Referendum und Inkrafttreten
+
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 200122
+Artikel 11 Absatz 2: 1. Februar 200023
+Artikel 23: 1. April 200024
+
+22
+23
+24
+
 Abs. 1 der V vom 6. März 2000 (AS 2000 1169).
 BRB vom 23. Dez. 1999 (AS 2000 105).
 Abs. 2 der V vom 6. März 2000 (AS 2000 1169).
+
+9
+
+641.81
+
+10
+
+Steuern
