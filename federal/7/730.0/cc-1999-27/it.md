@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 13 giugno 2006)
+del 26 giugno 1998 (Stato 1° aprile 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -231,7 +231,7 @@ Art. 8
 
 Impianti, veicoli e apparecchi prodotti in serie
 
-1 Il Consiglio federale può emanare prescrizioni concernenti:
+1 Il Consiglio federale emana prescrizioni concernenti:7
 
 a.
 
@@ -249,10 +249,11 @@ prodotti in serie.
 zioni (Dipartimento) può convenire valori mirati di consumo con i produttori o gli
 importatori allo scopo di ridurre il consumo energetico specifico di impianti, veicoli e
 apparecchi prodotti in serie il cui consumo di energia non è trascurabile.
-3 Se non è stata adottata alcuna convenzione, il Consiglio federale può emanare valori
+3 Se non è stata adottata alcuna convenzione o i valori mirati di consumo convenuti
 
-mirati di consumo e, se questi non sono rispettati, prescrivere le esigenze applicabili
-alla commercializzazione di tali impianti, veicoli e apparecchi.
+non sono rispettati, il Consiglio federale può prescrivere le esigenze applicabili alla
+commercializzazione di tali impianti, veicoli e apparecchi. Esso emana simili esigenze per gli apparecchi dal consumo elettrico considerevole, ampiamente diffusi e
+tecnicamente aggiornati, nonché per il consumo standby.8
 4 Al posto delle esigenze relative alla commercializzazione, il Consiglio federale può
 
 introdurre strumenti economici.
@@ -266,11 +267,17 @@ devono rispettare le prescrizioni della presente legge concernenti la collaboraz
 con l’economia.
 
 6
+7
+8
 
 4
 
 Nuovo testo giusta il n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore
 dal 1° gen. 2005 (RS 732.1).
+Nuovo testo giusta il n. 2 dell'all. alla L sull’approvvigionamento elettrico del
+23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7; RU 2008 775).
+Nuovo testo giusta il n. 2 dell'all. alla L sull’approvvigionamento elettrico del
+23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7; RU 2008 775).
 
 730.0
 
@@ -591,7 +598,7 @@ Protezione giuridica
 
 1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-rali sull’amministrazione della giustizia federale.7
+rali sull’amministrazione della giustizia federale.9
 2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
 
 (art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
@@ -604,7 +611,7 @@ L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti d
 federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
 delle sue disposizioni d’applicazione.
 
-7
+9
 
 Nuovo testo giusta il n. 69 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
@@ -624,7 +631,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 19308 sull’espropriazione. Essi prevedono che:
+del 20 giugno 193010 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -638,7 +645,7 @@ dall’espropriazione.
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
 
-Capitolo 7:9 Disposizione penale
+Capitolo 7:11 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -646,7 +653,7 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis. 10 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
+abis. 12 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
 5bis);
 b.
 
@@ -662,20 +669,20 @@ dichiarata punibile oppure contravviene a una decisione che gli è stata notific
 2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
 3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
 
-alla legge federale del 22 marzo 197411 sul diritto penale amministrativo. L’autorità
+alla legge federale del 22 marzo 197413 sul diritto penale amministrativo. L’autorità
 competente è l’Ufficio federale.
-
-8
-9
 
 10
 11
+
+12
+13
 
 10
 
 RS 711
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
-chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
 LF del 13. dic. 2002 (RU 2006 3459).
 Introdotta dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
 1° gen. 2005 (RS 732.1).
@@ -690,7 +697,7 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 14 dicembre 199012 sull’impiego parsimonioso e razionale
+Il decreto federale del 14 dicembre 199014 sull’impiego parsimonioso e razionale
 dell’energia è abrogato.
 Art. 30
 
@@ -699,11 +706,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:13 1° gennaio 1999
+Data dell’entrata in vigore:15 1° gennaio 1999
 L’articolo 15 entra in vigore il 1° gennaio 2000.
 
-12
-13
+14
+15
 
 [RU 1991 1018]
 DCF del 7 dic. 1998 (RU 1999 206).

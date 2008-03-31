@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Loi du 26 juin 1998 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie
 730.0
 
 (LEne)
-du 26 juin 1998 (Etat le 13 juin 2006)
+du 26 juin 1998 (Etat le 1er avril 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies et 24octies de la constitution1,
@@ -243,7 +243,7 @@ Art. 8
 
 Installations, véhicules et appareils produits en série
 
-1 Le Conseil fédéral peut édicter des prescriptions concernant:
+1 Le Conseil fédéral édicte des dispositions sur:7
 
 a.
 
@@ -259,10 +259,11 @@ la procédure d’essai des installations, véhicules et appareils produits en s
 communication (département) peut convenir des valeurs-cibles de consommation
 avec les producteurs et les importateurs dans le but de réduire la consommation spécifique d’énergie des installations, véhicules et appareils produits en série et dont la
 consommation d’énergie n’est pas négligeable.
-3 Si aucune convention n’est adoptée, le Conseil fédéral peut édicter des valeurs-
+3 Si aucune convention n’est adoptée ou si les valeurs-cibles de consommation qui
 
-cibles de consommation et, si celles-ci ne sont pas respectées, prescrire les exigences
-applicables à la mise sur le marché de tels installations, véhicules et appareils.
+ont été convenues ne sont pas respectées, le Conseil fédéral peut prescrire les exigences applicables à la mise sur le marché de tels installations, véhicules et appareils. Il formule de telles exigences pour les appareils dont la consommation
+d’électricité est importante, qui sont largement utilisés et techniquement au point,
+ainsi que pour la consommation en mode de veille.8
 4 En lieu et place d’exigences relatives à la mise sur le marché, le Conseil fédéral
 
 peut introduire des instruments économiques.
@@ -275,6 +276,26 @@ la technique et aux développements internationaux.
 
 respecter les dispositions de la présente loi concernant la collaboration avec les
 milieux économiques.
+6
+7
+
+8
+
+4
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
+Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 23 mars 2007 sur
+l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RS 734.7;
+RO 2008 775
+Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 23 mars 2007 sur
+l’approvisionnement en électricité, en vigueur depuis le 1er avril 2008 (RS 734.7;
+RO 2008 775
+
+730.0
+
+Loi
+
 Art. 9
 
 Bâtiments
@@ -283,18 +304,6 @@ Bâtiments
 
 utilisation économe et rationnelle de l’énergie ainsi que le recours aux énergies
 renouvelables.
-
-6
-
-4
-
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
-nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
-
-730.0
-
-Loi
-
 2 Ils édictent des dispositions sur l’utilisation économe et rationnelle de l’énergie
 
 dans les bâtiments neufs et existants. Ils tiennent compte de l’état de la technique et
@@ -346,17 +355,17 @@ a.
 
 des installations et des projets pilotes et de démonstration;
 
-b.
-
-des essais dans le terrain et des analyses visant à tester et à apprécier des
-techniques énergétiques, à évaluer des mesures de politique énergétique ou à
-recueillir les données nécessaires à ces travaux.
-
 5
 
 730.0
 
 Energie
+
+b.
+
+des essais dans le terrain et des analyses visant à tester et à apprécier des
+techniques énergétiques, à évaluer des mesures de politique énergétique ou à
+recueillir les données nécessaires à ces travaux.
 
 Art. 13
 
@@ -409,11 +418,6 @@ Contributions globales
 
 de chaleur (art. 13), la Confédération peut allouer aux cantons un montant global
 annuel. Elle ne soutient des projets isolés dans ce domaine qu’à titre exceptionnel.
-2 Des montants globaux sont accordés aux cantons qui ont mis sur pied leurs propres
-
-programmes d’encouragement des mesures favorisant l’utilisation économe et
-rationnelle de l’énergie ainsi que le recours aux agents renouvelables et la récupération des rejets de chaleur. Au moins 50 % du montant global accordé à un canton
-donné sont réservés à la promotion de mesures prises par des particuliers.
 
 6
 
@@ -421,6 +425,11 @@ donné sont réservés à la promotion de mesures prises par des particuliers.
 
 Loi
 
+2 Des montants globaux sont accordés aux cantons qui ont mis sur pied leurs propres
+
+programmes d’encouragement des mesures favorisant l’utilisation économe et
+rationnelle de l’énergie ainsi que le recours aux agents renouvelables et la récupération des rejets de chaleur. Au moins 50 % du montant global accordé à un canton
+donné sont réservés à la promotion de mesures prises par des particuliers.
 3 Le montant global ne peut dépasser le crédit annuel libéré par le canton pour la
 
 réalisation du programme. Il se calcule d’après l’importance de ce crédit et l’efficacité du programme promotionnel du canton.
@@ -481,18 +490,17 @@ e.
 
 convenir de programmes visant à promouvoir l’utilisation économe et
 rationnelle de l’énergie ainsi que le recours aux énergies indigènes renouvelables, et de la réalisation de ces programmes;
+7
+
+730.0
+
+Energie
 
 f.
 
 servir d’intermédiaire, notamment par l’information, les conseils et le cautionnement, pour le financement par des tiers d’installations destinées à la
 production peu polluante ainsi qu’à l’utilisation économe et rationnelle
 d’énergie;
-
-7
-
-730.0
-
-Energie
 
 g.
 
@@ -553,6 +561,13 @@ sente loi et leur contribution aux objectifs fixés à l’art. 1.
 
 nelles et en particulier celui des contributions financières, puis il fait rapport à
 l’Assemblée fédérale.
+
+8
+
+730.0
+
+Loi
+
 Art. 21
 
 Obligation de renseigner
@@ -564,12 +579,6 @@ renseignements requis pour préparer et réaliser les mesures ainsi que pour en 
 2 Les personnes concernées fournissent les documents nécessaires aux autorités et
 
 leur garantissent l’accès à leurs installations pendant les heures de travail normales.
-8
-
-730.0
-
-Loi
-
 Art. 22
 
 Traitement de données personnelles
@@ -609,11 +618,23 @@ Voies de recours
 
 1 La procédure et les voies de recours sont régies par les dispositions générales de la
 
-procédure fédérale.7
+procédure fédérale.9
 2 Les litiges portant sur le décompte des frais de chauffage et d’eau chaude (art. 9,
 
 al. 3) relèvent des tribunaux civils. Dans les litiges entre bailleurs et locataires, la
 procédure de contestation est régie par le droit du bail.
+
+9
+
+Nouvelle teneur selon le ch. 69 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+9
+
+730.0
+
+Energie
+
 Art. 26
 
 Recours des autorités
@@ -632,21 +653,10 @@ l’utilisation de la géothermie ou d’hydrocarbures ou à la récupération d
 chaleur, les cantons peuvent procéder à des expropriations ou déléguer ce droit à des
 tiers.
 
-7
-
-Nouvelle teneur selon le ch. 69 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-9
-
-730.0
-
-Energie
-
 2 Les
 
 cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur
-l’expropriation8. Ils prévoient que:
+l’expropriation10. Ils prévoient que:
 a.
 
 le gouvernement cantonal tranche les points litigieux qui n’ont pas été réglés
@@ -662,23 +672,44 @@ cantons, le droit fédéral en matière d’expropriation est applicable.
 
 Chapitre 7
 
-Disposition pénale9
+Disposition pénale11
 
 Art. 28
 1 Sera puni de l’emprisonnement ou d’une amende de 40 000 francs au plus qui-
 
-conque aura, intentionnellement:10
+conque aura, intentionnellement:12
 a.
 
 enfreint les dispositions relatives aux installations, aux véhicules et aux
 appareils prévues à l’art. 8;
 
-abis.11 enfreint les dispositions relatives au marquage distinctif de l’électricité
+abis.13 enfreint les dispositions relatives au marquage distinctif de l’électricité
 (art. 5bis);
 b.
 
+10
+11
+
+12
+13
+
+10
+
 refusé de donner les informations demandées par l’autorité en vertu de
 l’art. 21 ou aura fourni des renseignements erronés;
+
+RS 711
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
+nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
+Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
+en vigueur depuis le 1er janv. 2005 (RS 732.1).
+
+730.0
+
+Loi
 
 c.
 
@@ -689,31 +720,8 @@ prévue dans le présent art.
 2 Si l’auteur agit par négligence, il sera puni d’une amende jusqu’à 10 000 francs.
 3 Les infractions commises contre la présente loi sont poursuivies et jugées confor-
 
-mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif12.
+mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif14.
 L’autorité compétente est l’office.
-
-8
-9
-
-10
-11
-12
-
-10
-
-RS 711
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
-nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
-Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
-en vigueur depuis le 1er janv. 2005 (RS 732.1).
-RS 313.0
-
-730.0
-
-Loi
 
 Chapitre 8
 
@@ -723,7 +731,7 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 14 décembre 199013 pour une utilisation économe et rationnelle
+L’arrêté fédéral du 14 décembre 199015 pour une utilisation économe et rationnelle
 de l’énergie est abrogé.
 Art. 30
 
@@ -732,12 +740,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:14 1er janvier 1999
+Date de l’entrée en vigueur:16 1er janvier 1999
 Art. 15: 1er janvier 2000
 
-13
 14
+15
+16
 
+RS 313.0
 [RO 1991 1018]
 ACF du 7 décembre 1998 (RO 1999 206)
 
