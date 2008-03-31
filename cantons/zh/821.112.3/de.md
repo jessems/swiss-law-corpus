@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.3"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2003 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und zur Zusatzvereinbarung vom 1. April 2001/ 1. April 2002"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/130143/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/130145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23139"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze 
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -71,14 +71,14 @@ und der anschliessenden Publikation im Amtsblatt7 auf den Ersten des
 darauf folgenden Monats in Kraft8 und gilt, unter Vorbehalt der Artikel
 17 und 18 des Bundesgesetzes über die Allgemeinverbindlicherklärung
 von Gesamtarbeitsverträgen vom 28. September 19565, analog zum
-Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 200510.
+Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 200510, 11.
 
 1
 
 OS 60, 97.
-821.112.
-3 821.112.1.
-4 821.112.2.
+LS 821.112.
+3 LS 821.112.1.
+4 LS 821.112.2.
 5 SR 221.215.311.
 6 Vom Bund genehmigt am 19. Februar 2004.
 7 Publiziert im Amtsblatt Nr. 12 vom 19. März 2004, Seite 339.
@@ -88,6 +88,7 @@ vom 1. April 2003 zum Gesamtarbeitsvertrag vom 31. März 1999 können bei der
 Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 8090 Zürich, bezogen werden.
 10 Verlängert bis 31. März 2008 (OS 62, 107).
+11 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
 2
