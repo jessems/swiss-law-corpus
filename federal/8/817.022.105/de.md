@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Verordnung des EDI vom 23. November 2005 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über Speiseöl, Speisefett und daraus hergestellte
 Erzeugnisse
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -45,11 +45,15 @@ Mayonnaise und Salatmayonnaise;
 
 e.
 
-Salatsauce.
+Salatsauce;
+
+f.2
+
+Milch- und Rahmanaloge.
 
 2 Sie gilt nicht für Milchfette und daraus hergestellte Erzeugnisse; für sie gilt die
 
-Verordnung des EDI vom 23. November 20052 über Lebensmittel tierischer Herkunft.
+Verordnung des EDI vom 23. November 20053 über Lebensmittel tierischer Herkunft.
 
 2. Abschnitt: Speiseöl
 Art. 2
@@ -58,11 +62,12 @@ Definition
 
 Speiseöl ist Öl tierischen oder pflanzlichen Ursprungs, dessen vorwiegende Bestandteile die Glycerinester der natürlichen Fettsäuren sind. Es ist bei Raumtemperatur
 flüssig.
-
 AS 2005 6009
 1
 SR 817.02
 2
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
+3
 SR 817.022.108
 
 1
@@ -108,6 +113,25 @@ d.
 «schonend raffiniert», wenn das Öl unter milden Bedingungen raffiniert
 wurde.
 
+4 Rohstoffe, die zur Zubereitung von Fischöl für den menschlichen Verzehr verwen-
+
+det werden, müssen folgenden Anforderungen genügen:
+a.
+
+Sie müssen aus Fischereierzeugnissen stammen, die für genusstauglich befunden worden sind.
+
+b.
+
+Sie müssen von Betrieben einschliesslich Fischereifahrzeugen stammen, die
+gemäss Artikel 13 LGV zugelassen sind.
+
+c.
+
+Sie müssen vor der Verarbeitung hygienisch einwandfrei befördert und gelagert werden.4
+
+5 Die Summe der Trans-Fettsäuren darf 2 g pro 100 g pflanzliches Speiseöl nicht
+
+überschreiten.5
 Art. 4
 
 Sachbezeichnung
@@ -121,6 +145,18 @@ Sachbezeichnung kann bei Speiseölmischungen auch durch Nennung der
 verschiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig
 angegeben werden, z. B. «Olivenöl mit 15 Prozent Sesamöl».
 
+4
+5
+
+2
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
+
+817.022.105
+
 3 Aromatisierte Speiseöle müssen in der Sachbezeichnung einen Hinweis auf die
 Aromatisierung enthalten (z. B. «mit Kräutern» oder «mit Trüffel-Aroma»).
 
@@ -129,8 +165,6 @@ Art. 5
 Übrige Kennzeichnung
 
 1 Speiseöl darf gekennzeichnet werden als:
-
-2
 
 a.
 
@@ -142,10 +176,6 @@ b.
 
 «vierge» oder «extra vierge», wenn es die entsprechenden Anforderungen
 nach Anhang 1 erfüllt.
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
-
-817.022.105
 
 2 Ganz oder teilweise gehärtetes Öl muss als solches bezeichnet werden (z. B. «Son-
 
@@ -187,34 +217,44 @@ b.
 aus Fettgewebe oder Knochen bestehen, die möglichst frei von Blutspuren
 und Verunreinigungen sind.
 
-3 Beim Ausschmelzen ist der Gebrauch von Lösungsmitteln verboten.
-4 Ausgeschmolzene tierische Fette müssen die Anforderungen nach Anhang 2 erfül-
+3 Beim Ausschmelzen der tierischen Fette ist der Gebrauch von Lösungsmitteln
 
-len.
-5 Speisefett darf mit geschmacksgebenden Zutaten wie Gewürzen oder Kräutern
+verboten.6
 
-sowie mit Aromen aromatisiert werden.
-Art. 8
+6
 
-Sachbezeichung
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
 
-1 Speisefettmischungen müssen als «Kochfett» oder «Speisefett» bezeichnet werden.
-
-Bei ausschliesslicher Verwendung von pflanzlichen oder tierischen Fetten ist die
-Bezeichnung «Pflanzenfett» bzw. «tierisches Fett» zulässig.
-2 Für tierisches Fett, das durch Aussschmelzen von Schweinefettgewebe gewonnen
-
-wurde, ist die Bezeichnung «Schmalz» zu lässig.
-3 Die Sachbezeichnung kann bei Speisefettmischungen auch durch Nennung der
-
-verschiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig
-angegeben werden.
 3
 
 817.022.105
 
 Lebensmittel und Gebrauchsgegenstände
 
+4 Ausgeschmolzene tierische Fette müssen die Anforderungen nach Anhang 2 erfül-
+
+len.
+5 Speisefett darf mit geschmacksgebenden Zutaten wie Gewürzen oder Kräutern
+
+sowie mit Aromen aromatisiert werden.
+6 Die Summe der Trans-Fettsäuren darf 2 g pro 100 g pflanzliches Speisefett nicht
+
+überschreiten.7
+Art. 8
+
+Sachbezeichnung
+
+1 Speisefettmischungen müssen als «Kochfett» oder «Speisefett» bezeichnet werden.
+
+Bei ausschliesslicher Verwendung von pflanzlichen oder tierischen Fetten ist die
+Bezeichnung «Pflanzenfett» bzw. «tierisches Fett» zulässig.
+2 Für tierisches Fett, das durch Ausschmelzen von Schweinefettgewebe gewonnen
+
+wurde, ist die Bezeichnung «Schmalz» zu lässig.
+3 Die Sachbezeichnung kann bei Speisefettmischungen auch durch Nennung der
+
+verschiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig
+angegeben werden.
 4 Aromatisierte Speisefette müssen in der Sachbezeichnung einen Hinweis auf die
 
 Aromatisierung enthalten.
@@ -246,8 +286,16 @@ Anforderungen
 1 Der Fettgehalt muss betragen:
 
 a.
+7
+
+4
 
 in Margarine: mindestens 800 g pro Kilogramm;
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
+
+817.022.105
 
 b.
 
@@ -279,13 +327,6 @@ Sachbezeichnung
 
 rine», «Minarine» oder «Streichfett» sind entsprechend dem jeweiligen Fettgehalt
 nach Artikel 11 Absatz 1 zu verwenden.
-
-4
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
-
-817.022.105
-
 2 Bei
 
 Streichfetten ist die Sachbezeichnung mit der Angabe des Fettgehaltes in
@@ -313,12 +354,23 @@ Art. 13
 1 Zusätzlich
 
 zu den Angaben nach Artikel 2 der Verordnung des EDI vom
-23. November 20053 über die Kennzeichnung und Anpreisung von Lebensmitteln ist
+23. November 20058 über die Kennzeichnung und Anpreisung von Lebensmitteln ist
 der Fettgehalt in Prozenten anzugeben.
 
 2 Auf die Zugabe eines bestimmten Fettes oder Öles (z.B. Sonnenblumenöl) darf nur
 
 hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
+
+8
+
+SR 817.022.21
+
+5
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Margarine, Minarine und Streichfett mit mehr als 0,5 Massenprozent Speisesalz
 
 sind als «gesalzen» zu bezeichnen. Der Salzgehalt ist im Verzeichnis der Zutaten in
@@ -337,9 +389,6 @@ Art. 15
 Anforderungen
 
 Der Anteil Speiseöl muss mindestens betragen:
-
-3
-
 a.
 
 in Mayonnaise: 70 Massenprozent;
@@ -347,14 +396,6 @@ in Mayonnaise: 70 Massenprozent;
 b.
 
 in Salatmayonnaise: 50 Massenprozent.
-
-SR 817.022.21
-
-5
-
-817.022.105
-
-Lebensmittel und Gebrauchsgegenstände
 
 6. Abschnitt: Salatsauce
 Art. 16
@@ -375,6 +416,35 @@ Anforderungen
 
 Salatsaucen müssen mindestens 1 Massenprozent Essigsäure in Form von Gärungsessig oder mindestens 1 Massenprozent organische Säuren (Weinsäure, Zitronensäure, Milchsäure), bezogen auf die wässrige Phase, enthalten.
 
+6a. Abschnitt:9 Milch- und Rahmanaloge
+Art. 17a
+
+Definition
+
+1 Milch- und Rahmanaloge sind Öl-in-Wasser-Emulsionen aus Wasser, Speiseölen
+
+und/oder Speisefetten mit weiteren Zutaten wie Milch, Milchprodukten, stärkehaltigen Erzeugnissen (z. B. Mehl, Stärke aus Getreide oder Kartoffeln) und Zuckerarten. Sie können mit gesundheitlich unbedenklichen geeigneten Mikroorganismen
+gesäuert werden.
+9
+
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 993).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
+
+817.022.105
+
+2 Kaffeeweisser sind Milchanaloge, denen das Wasser grösstenteils entzogen wurde
+
+oder die aus Zutaten gemäss Absatz 1 ohne Verwendung von Wasser hergestellt
+sind.
+Art. 17b
+
+Kennzeichnung
+
+Die Sachbezeichnung ist entsprechend der Zweckbestimmung und der Herstellungsart zu wählen.
+
 7. Abschnitt: Anpassung der Anhänge
 Art. 18
 Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
@@ -384,15 +454,39 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 19
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Schlussbestimmung der Änderungen vom 15. Nov. 20064
+Schlussbestimmung der Änderungen vom 15. Nov. 200610
 Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
 zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-4
+Übergangsbestimmungen der Änderung vom 7. März 200811
+1 Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
 
-6
+entsprechen, dürfen noch bis zum 31. März 2009 nach bisherigem Recht abgegeben
+werden.
+2 Fischöl, das der Änderung vom 7. März 2008 dieser Verordnung nicht entspricht,
+
+darf bis 31. März 2009 aus Betrieben in Drittländern eingeführt werden, die vor
+Inkrafttreten der Verordnung (EG) Nr. 1664/2006 der Kommission vom
+6. November 200612 zur Änderung der Verordnung (EG) Nr. 2074/2005 hinsichtlich
+der Durchführungsmassnahmen für gewisse zum Verzehr bestimmte Erzeugnisse
+10
+11
+12
 
 AS 2006 4941
+AS 2008 993
+ABl L 320 vom 18.11.2006, S. 13
+
+7
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
+tierischen Ursprungs und zur Aufhebung bestimmter Durchführungsmassnahmen zu
+diesem Zweck zugelassen wurden.
+
+8
 
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse
 
@@ -415,13 +509,13 @@ c.
 
 bei als «extra vierge» bezeichnetem Olivenöl: 3,55 ml NaOH (1 mol/l).
 
-7
+9
 
 817.022.105
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 25
+Anhang 213
 (Art. 7 Abs. 4 und 9 Abs. 1)
 
 Anforderungen an tierische Fette
@@ -461,10 +555,9 @@ anderes
 Schweinefett zum
 Verfeinern
 
-SpeiseFette
-fette
-zum Ver(Speisefeinern
-fettmischungen)
+Speisefette Fette
+(Speisezum Verfettmifeinern
+schungen)
 
 Schmalz
 
@@ -524,9 +617,9 @@ Normal
 2
 3
 
-5
+13
 
-8
+10
 
 Normal
 
