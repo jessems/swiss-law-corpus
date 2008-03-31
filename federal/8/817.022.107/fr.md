@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes, les confitures et produits similaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et produits similaires1
 
 817.022.107
 
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -84,7 +84,7 @@ Définition
 humaine.
 RO 2005 6033
 1
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 2
 RS 817.02
@@ -208,8 +208,8 @@ les fines herbes.
 
 3 Font également partie des légumes les algues (vertes, brunes, rouges) habituelle-
 
-ment préparées comme des légumes ou consommées en tant que tels, à l’exception
-des micro-algues telles que Spirulina ou Chlorella.3
+ment préparées comme des légumes ou consommées en tant que telles, à l’exception
+des micro-algues telles que Spirulina ou chlorella et des algues rouges calcaires.3
 Art. 6
 
 Exigences
@@ -251,9 +251,9 @@ indiquer la dénomination latine complète de la souche d’algue.
 3
 4
 
-Introduit par le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006 (RO 2006 4945). Nouvelle teneur
+selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1007).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
 3
@@ -403,7 +403,7 @@ les fruits de la passion: 60 g.
 
 5
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
 5
@@ -476,9 +476,9 @@ marrons ne peut être inférieure à 380 g.
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
 Fruits, légumes, confitures et produits similaires
@@ -538,7 +538,7 @@ c.
 dans les denrées alimentaires définies aux art. 11, 13 et 15: vanille et extraits
 de vanille;
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 RS 817.022.31
 
@@ -605,15 +605,15 @@ soumis à des traitements de déshydratation autres que la lyophilisation.14
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
-Introduite par le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+Introduite par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4945).
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
 Fruits, légumes, confitures et produits similaires
@@ -678,7 +678,7 @@ l’indication du nombre de fruits utilisés.16
 16
 
 RS 817.022.21
-Nouvelle teneur selon le ch. I de l'O du DFI du 15 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4945).
 
 9

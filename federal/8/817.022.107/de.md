@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Verordnung des EDI vom 23. November 2005 über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über Obst, Gemüse, Konfitüre und konfitüreähnliche
 Produkte1
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -193,7 +193,7 @@ Küchenkräuter.
 3 Gemüse sind auch Algen (Grün-, Braun- und Rotalgen), welche üblicherweise wie
 
 Gemüse zubereitet oder als solche verzehrt werden, ausgenommen Mikroalgen wie
-Spirulina oder Chlorella.3
+Spirulina oder Chlorella und kalziumhaltige Rotalgen.3
 Art. 6
 
 Anforderungen
@@ -217,10 +217,9 @@ wenn es gewaschen wurde: gut abgetropft sein.
 müssen bei der Abgabe an die Konsumentinnen und Konsumenten
 sortenrein und möglichst frei von Erdbesatz sein.
 
-3 Das
+3 Das Beschweren von frischem Gemüse mit Wasser ist verboten. Nicht als Be-
 
-Beschweren von frischem Gemüse mit Wasser ist verboten. Nicht als
-Beschweren gilt das handelsübliche, ausschliesslich zur Frischhaltung erforderliche
+schweren gilt das handelsübliche, ausschliesslich zur Frischhaltung erforderliche
 Befeuchten.
 Art. 74
 
@@ -236,8 +235,8 @@ keine handelsübliche Bezeichnung oder ist sie nicht eindeutig, so muss die voll
 3
 4
 
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4945).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4945). Fassung
+gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1007).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4945).
 
@@ -362,8 +361,7 @@ mindestens 350 g Pulpe oder Mark beziehungsweise Saft oder wässrige Auszüge
 verwendet werden.
 4 Abweichend von Absatz 3 gelten für:
 
-a.5 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn,
-Hagebutten und Quitten: 250 g;
+a.5 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und Quitten: 250 g;
 b.
 
 Ingwer: 150 g;
@@ -392,8 +390,7 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-a.6 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn,
-Hagebutten und Quitten: 350 g;
+a.6 schwarze Johannisbeeren, rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und Quitten: 350 g;
 b.
 
 Ingwer: 250 g;
@@ -467,10 +464,9 @@ Brotaufstrich
 1 Brotaufstrich ist ein Lebensmittel aus Zutaten wie Fruchtmus, Fruchtsaftkonzentrat
 
 oder Nusspaste, das sich auf Grund seiner Konsistenz zum Aufstrich auf Brot eignet.
-2 Nicht
+2 Nicht darunter fallen Lebensmittel, die bereits unter einer Sachbezeichnung um-
 
-darunter fallen Lebensmittel, die bereits unter einer Sachbezeichnung
-umschrieben sind.
+schrieben sind.
 Art. 18
 
 Bäckereimarmelade
@@ -490,8 +486,7 @@ Art. 20
 Folgende Zutaten sind erlaubt:
 a.
 
-zu den Lebensmitteln nach Artikel 11 Absätze 2, 3 und 5 sowie nach den
-Artikeln 13 und 15:
+zu den Lebensmitteln nach Artikel 11 Absätze 2, 3 und 5 sowie nach den Artikeln 13 und 15:
 1. Trinkwasser,
 2. Speiseöl und -fett zur Verhütung von Schaumbildung,
 3. Honig, Zuckermelasse oder brauner Zucker,
@@ -499,8 +494,7 @@ Artikeln 13 und 15:
 Kräuter, Gewürze,
 5. andere Zutaten, sofern sie den Geschmack beeinflussen;
 
-b.8 zu den Lebensmitteln nach den Artikeln 11, 13 und 15: flüssiges Pektin
-gemäss Artikel 1 Absatz 6 Buchstabe b der Zusatzstoffverordnung vom
+b.8 zu den Lebensmitteln nach den Artikeln 11, 13 und 15: flüssiges Pektin gemäss Artikel 1 Absatz 6 Buchstabe b der Zusatzstoffverordnung vom
 23. November 20059;
 c.
 
@@ -525,8 +519,7 @@ Quitten hergestellt sind: Schalen von Zitrusfrüchten und Blätter von Pelargoni
 
 e.10 zu Konfitüre extra, Konfitüre einfach, Gelée extra und Gelée einfach, die aus
 anderen Früchten hergestellt sind: Zitrussaft;
-f.11 zu Konfitüre einfach und Gelée einfach, die aus Erdbeeren, Himbeeren,
-Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
+f.11 zu Konfitüre einfach und Gelée einfach, die aus Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
 g.12 zu Konfitüre extra und Konfitüre einfach, die aus Hagebutten, Erdbeeren,
 Himbeeren, Stachelbeeren, roten Johannisbeeren, Rhabarber oder Pflaumen
 hergestellt sind: Saft aus roten Früchten;
@@ -594,8 +587,7 @@ Art. 22
 1 Für Konfitüre einfach, Konfitüre extra, Gelée einfach, Gelée extra, Marmelade,
 
 Gelée-Marmelade und Maronencrème gilt: Wird ihnen eine Zutat nach Artikel 20
-Buchstaben a Ziffern 4–5, c, d oder e in einer Menge zugegeben, dass der
-Geschmack beeinflusst wird, so ist in der Sachbezeichnung auf diese Zutaten hinzuweisen.
+Buchstaben a Ziffern 4–5, c, d oder e in einer Menge zugegeben, dass der Geschmack beeinflusst wird, so ist in der Sachbezeichnung auf diese Zutaten hinzuweisen.
 2 Zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23. No-
 
 vember 200515 über die Kennzeichnung und Anpreisung von Lebensmitteln sind
@@ -605,17 +597,15 @@ a.
 ein Hinweis wie «hergestellt aus … g Früchten je 100 g Fertigprodukt», bei
 Verwendung von:
 1. Fruchtpulpe, -mark, -saft und wässrigen Auszügen zur Herstellung von
-Konfitüre extra, Konfitüre einfach, Gelée extra, Gelée einfach und
-Maronencrème, sofern erforderlich nach Abzug des Gewichtes des für
-die Zubereitung der wässrigen Auszüge verwendeten Wassers,
+Konfitüre extra, Konfitüre einfach, Gelée extra, Gelée einfach und Maronencrème, sofern erforderlich nach Abzug des Gewichtes des für die
+Zubereitung der wässrigen Auszüge verwendeten Wassers,
 2. Zitrusfrüchten zur Herstellung von Marmelade;
 
 b.
 
 die Angabe «Gesamtzuckergehalt: … g je 100 g», wobei die angegebene
-Zahl den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes
-darstellt; bei der refraktometrischen Bestimmung ist eine Abweichung von
-±3 Massenprozent zulässig;
+Zahl den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes darstellt; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3
+Massenprozent zulässig;
 
 c.
 
@@ -628,14 +618,12 @@ kann auf diese Angabe verzichtet werden.
 
 a.
 
-Aprikosen, die in Konfitüre einfach verwendet werden und andern Trocknungsverfahren als der Gefriertrocknung unterzogen worden sind: als
-«getrocknete Aprikosen»;
+Aprikosen, die in Konfitüre einfach verwendet werden und andern Trocknungsverfahren als der Gefriertrocknung unterzogen worden sind: als «getrocknete Aprikosen»;
 
 b.
 
 Randensaft, der Gelée einfach oder Konfitüre einfach aus Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen zugegeben wird:
-als «Randensaft zur Verstärkung der Farbe» oder mit einer ähnlichen
-Bezeichnung.
+als «Randensaft zur Verstärkung der Farbe» oder mit einer ähnlichen Bezeichnung.
 
 4 Die Sachbezeichnung ist mit der Angabe der verwendeten Früchte in absteigender
 
