@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Ordinanza del 27 ottobre 2004 sui prodotti del tabacco e gli articoli per fumatori con succedanei del tabacco (Ordinanza sul tabacco, OTab)"
 short: "OTab"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20070101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ con succedanei del tabacco
 817.06
 
 (Ordinanza sul tabacco, OTab)
-del 27 ottobre 2004 (Stato 12 dicembre 2006)
+del 27 ottobre 2004 (Stato 1° aprile 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2 e 37 della legge del 9 ottobre 19921 sulle derrate
@@ -235,12 +235,10 @@ gli edulcoranti di cui all’allegato 1 sezione c numero 1 dell’ordinanza
 del DFI del 23 novembre 20058 sugli additivi (OAdd) ad eccezione del
 sucralosio E 955 e del sale di aspartame-acesulfame E 962;
 
-b.
-
-sostanze umidificanti: in una quantità totale non superiore al 10 per cento in
-massa; sono autorizzate: glicerina, sorbitolo, glicole 1,2-propilenico, glicole
-1,3-butilenico, glicole trietilenico, acido ortofosforico ed acido alfaglicerofosforico ed i loro sali di sodio, potassio, calcio e magnesio;
-
+b.9 sostanze umidificanti: in una quantità totale non superiore al 10 per cento in
+massa e al 60 per cento in massa nel tabacco per pipe ad acqua; sono autorizzate: glicerina, sorbitolo, glicole 1,2-propilenico, glicole 1,3-butilenico,
+glicole trietilenico, acido ortofosforico e acido alfa-glicerofosforico e i loro
+sali di sodio, potassio, calcio e magnesio;
 c.
 
 sostanze sbiancanti le ceneri ed acceleranti la combustione: sono autorizzati
@@ -264,7 +262,7 @@ di sodio fino ad 1 g/kg,
 – acido benzoico ed i suoi sali di sodio, potassio e calcio, acido sorbico ed i suoi sali di potassio e di calcio, esteri etilico e propilico
 dell’acido p-idrossi- benzoico ed i loro sali di sodio fino a 5 g/kg
 – 2(tiazolil-4-)-2 benzimidazolo e acido formico fino a 1,5 g/kg,
-3.9 per tabacco per pipe ad acqua:
+3.10 per tabacco per pipe ad acqua:
 – acido priopionico fino a 5 g/kg;
 
 e.
@@ -276,24 +274,24 @@ dispersioni acquose di acetato di polivinile e di copolimeri di acetato di poliv
 
 secca del prodotto finito, non deve superare il 25 per cento in massa nelle sigarette,
 nei sigari e negli altri articoli per fumatori, l’80 per cento in massa nel tabacco per
-pipe ad acqua ed il 30 per cento in massa negli altri prodotti del tabacco; non si tiene
-conto di eventuali involucri in materiali estranei al tabacco.10
 8
 9
 10
 
 4
 
-RS 817.022.31
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l'O del DFI del 22 giu. 2007 sugli
+additivi ammessi nelle derrate alimentari (RS 817.022.31).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1187).
 Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5161).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5161).
 
 817.06
 
 O sul tabacco
 
+pipe ad acqua ed il 30 per cento in massa negli altri prodotti del tabacco; non si tiene
+conto di eventuali involucri in materiali estranei al tabacco.11
 3 Su domanda motivata, l’UFSP può autorizzare altre sostanze. L’autorizzazione
 
 deve essere limitata nel tempo e pubblicata sul Foglio ufficiale svizzero di commercio.
@@ -308,7 +306,7 @@ estratto di legno blu, di legno giallo, di grani di Persia, di succo di liquiriz
 umato di sodio e di estratto di mallo di noci.
 2 Possono inoltre venir usati a tale scopo i coloranti ammessi nelle derrate alimentari
 
-conformemente all’Allegato 1 sezione a dell’ordinanza del 27 marzo 200211 sugli
+conformemente all’Allegato 1 sezione a dell’ordinanza del 27 marzo 200212 sugli
 additivi (OAdd).
 Art. 8
 
@@ -339,7 +337,7 @@ misurato da un laboratorio di analisi che per questo settore specifico:
 a.
 
 è accreditato in Svizzera conformemente alle disposizioni dell’ordinanza del
-17 giugno 199612 sull’accreditamento e sulla designazione;
+17 giugno 199613 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -355,20 +353,15 @@ non riconosciuto in virtù del capoverso 1 ha valore di prova se può essere acc
 con verosimiglianza che:
 a.
 
+11
+12
+13
+
 le procedure d’esame o di valutazione della conformità applicate soddisfano
 le esigenze svizzere; e che
 
-b.
-
-l’organismo estero dispone di qualifiche equivalenti a quelle richieste in
-Svizzera.
-
-3 Le misurazioni devono essere eseguite conformemente alle norme scientifiche e
-
-tecniche riconosciute.
-11
-12
-
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5161).
 [RU 2002 1201, 2004 1843 3039, 2005 1065. RU 2005 6191 art. 7]. Vedi ora l’O del DFI
 del 23 nov. 2005 (RS 817.022.31).
 RS 946.512
@@ -376,9 +369,16 @@ RS 946.512
 5
 
 817.06
+b.
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
 
+l’organismo estero dispone di qualifiche equivalenti a quelle richieste in
+Svizzera.
+
+3 Le misurazioni devono essere eseguite conformemente alle norme scientifiche e
+
+tecniche riconosciute.
 4 L’UFSP pubblica nel Foglio federale e nel Manuale delle derrate alimentari un
 
 elenco delle norme tecniche atte a concretare le esigenze poste ai metodi di misurazione, con indicazione del titolo nonché del riferimento e dell’ente presso cui possono essere ottenute.
@@ -428,26 +428,19 @@ Obbligo di caratterizzazione
 
 Al momento della consegna al consumatore, sui pacchetti dei prodotti del tabacco
 devono figurare le seguenti indicazioni:
-a.13 la denominazione specifica di cui all’articolo 2 capoverso 1 lettera a della
-OCDerr14;
-
-13
-14
 
 6
-
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
-RS 817.022.21
 
 817.06
 
 O sul tabacco
 
+a.14 la denominazione specifica di cui all’articolo 2 capoverso 1 lettera a della
+OCDerr15;
 b.
 
 la designazione della ditta secondo l’articolo 16 capoverso 1 lettera b della
-legge federale del 21 marzo 196915 sull’imposizione del tabacco oppure il
+legge federale del 21 marzo 196916 sull’imposizione del tabacco oppure il
 numero dell’impegno di garanzia (revers) assegnato dalla Direzione generale
 delle dogane;
 
@@ -484,9 +477,15 @@ a.
 
 b.
 
-«Il fumo danneggia gravemente te e chi ti sta intorno.».16
+«Il fumo danneggia gravemente te e chi ti sta intorno.».17
 
 Le avvertenze complementari sono le seguenti:
+
+14
+15
+16
+17
+
 a.
 
 «I fumatori muoiono prima.»;
@@ -535,18 +534,10 @@ k.
 l.
 
 «Il fumo invecchia la pelle.»;
-
-m. «Il fumo può danneggiare lo sperma e diminuisce la fertilità.»;
-n.
-15
-16
-17
-
-«Il fumo contiene benzene, nitrosammine, formaldeide e acido cianidrico.».17
-
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
+RS 817.022.21
 RS 641.31
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5161).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5161).
 
@@ -555,6 +546,11 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 817.06
 
 Polizia degli alimenti e degli oggetti d'uso e consumo
+
+m. «Il fumo può danneggiare lo sperma e diminuisce la fertilità.»;
+n.
+
+«Il fumo contiene benzene, nitrosammine, formaldeide e acido cianidrico.».18
 
 4 Le avvertenze si alternano in modo da comparire con la stessa frequenza sui pac-
 
@@ -569,7 +565,7 @@ internet) destinate alla prevenzione del tabagismo.
 6 Ogni pacchetto di prodotti del tabacco senza combustione deve recare la seguente
 
 avvertenza: «Questo prodotto del tabacco può nuocere alla tua salute e provoca
-dipendenza.».18
+dipendenza.».19
 Art. 13
 
 Posizione, forma e lingua delle indicazioni
@@ -611,16 +607,13 @@ su ogni imballaggio esterno utilizzato per la vendita al dettaglio, esclusi i
 sovraimballaggi trasparenti.
 
 2 L’avvertenza complementare deve essere riportata sul lato posteriore del pacchetto.
-3 L’avvertenza generale deve coprire almeno il 35 per cento, l’avvertenza comple-
-
-mentare almeno il 50 per cento della superficie di ciascun lato.
-4 Le avvertenze non devono essere apposte in un punto nel quale potrebbero venir
-
-distrutte o rimosse all’apertura del pacchetto.
 18
+19
 
 8
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5161).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5161).
 
@@ -628,6 +621,12 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 200
 
 O sul tabacco
 
+3 L’avvertenza generale deve coprire almeno il 35 per cento, l’avvertenza comple-
+
+mentare almeno il 50 per cento della superficie di ciascun lato.
+4 Le avvertenze non devono essere apposte in un punto nel quale potrebbero venir
+
+distrutte o rimosse all’apertura del pacchetto.
 5 Se il lato più visibile di un pacchetto di prodotti del tabacco diversi dalle sigarette
 
 ha dimensioni superiori ai 75 cm2, le avvertenze devono avere una superficie minima di 26,25 cm2 su ogni lato.
@@ -652,12 +651,8 @@ c.
 
 separato visivamente dalle altre lingue ufficiali;
 
-d.
-
-contornato da un bordo nero con spessore minimo di 3 mm e massimo di
-4 mm, che non interferisca in alcun modo con la leggibilità dell’avvertenza o
-dell’informazione fornita.
-
+d.20 contornato da un bordo nero con uno spessore minimo di 3 mm e massimo
+di 4 mm, che non interferisca in alcun modo con la leggibilità dell’avvertenza o dell’informazione fornita; sui prodotti del tabacco di cui all’articolo 12 capoverso 6 non dev’essere apposto alcun bordo.
 2 Per la combinazione delle avvertenze complementari e
 
 delle illustrazioni, il DFI
@@ -680,7 +675,17 @@ Esse devono escludere ogni possibilità di inganno quanto alla natura, alla prov
 nomi, marche, immagini ed elementi figurativi (per es. «light», «ultra-light» o
 «mild») suscettibili di dare l’impressione che un determinato prodotto del tabacco
 sia meno nocivo di altri.
+
+20
+
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1187).
+
+9
+
+817.06
 Art. 18
+
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Pubblicità rivolta ai giovani
 
@@ -694,11 +699,6 @@ nei luoghi frequentati principalmente da giovani;
 b.
 
 su giornali, riviste o altre pubblicazioni destinati principalmente ai giovani;
-9
-
-817.06
-
-Polizia degli alimenti e degli oggetti d'uso e consumo
 
 c.
 
@@ -734,8 +734,8 @@ Art. 20
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 1° marzo 199519 sul tabacco è abrogata.
-2 L’ordinanza del 1° marzo 199520 concernente gli emolumenti per il controllo delle
+1 L’ordinanza del 1° marzo 199521 sul tabacco è abrogata.
+2 L’ordinanza del 1° marzo 199522 concernente gli emolumenti per il controllo delle
 
 derrate alimentari è modificata come segue:
 Allegato lett. B n. 4
@@ -754,15 +754,8 @@ tore secondo il diritto previgente fino al 30 aprile 2007.
 
 illustrazioni giusta l’articolo 12 capoverso 5 soltanto a partire dalla data stabilita a
 tal fine nella corrispondente ordinanza del DFI.
-4 Gli elenchi di cui all’articolo 10 vanno inoltrati all’UFSP per la prima volta entro il
-30 settembre 2005.
-5 Le autorizzazioni rilasciate conformemente al diritto previgente per articoli per
-
-fumatori con succedanei del tabacco devono essere oggetto di una domanda di
-rinnovo entro il 31 ottobre 2005. Fino a quando è presa la decisione in merito
-
-19
-20
+21
+22
 
 10
 
@@ -773,6 +766,12 @@ rinnovo entro il 31 ottobre 2005. Fino a quando è presa la decisione in merito
 
 O sul tabacco
 
+4 Gli elenchi di cui all’articolo 10 vanno inoltrati all’UFSP per la prima volta entro il
+30 settembre 2005.
+5 Le autorizzazioni rilasciate conformemente al diritto previgente per articoli per
+
+fumatori con succedanei del tabacco devono essere oggetto di una domanda di
+rinnovo entro il 31 ottobre 2005. Fino a quando è presa la decisione in merito
 all’autorizzazione, detti prodotti possono essere consegnati ai consumatori conformemente al diritto previgente.
 Art. 22
 

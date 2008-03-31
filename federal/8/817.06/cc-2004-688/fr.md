@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Ordonnance du 27 octobre 2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (Ordonnance sur le tabac, OTab)"
 short: "OTab"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des succédanés de tabac destinés à être fumés
 817.06
 
 (Ordonnance sur le tabac, OTab)
-du 27 octobre 2004 (Etat le 12 décembre 2006)
+du 27 octobre 2004 (Etat le 1er avril 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, et 37, de la loi fédérale du 9 octobre 1992
@@ -237,24 +237,22 @@ Police des denrées alimentaires et de divers objets usuels
 3.
 4.
 
-8
-9
-
-4
-
 les sucres, le miel et les épices, ainsi que toute autre partie inoffensive
 des plantes et leurs extraits,
 les édulcorants au sens de l’annexe 1, section c, ch. 1, de l’ordonnance
 du DFI du 23 novembre 2005 sur les additifs (OAdd)8, à l’exception du
 sucralose E955 et du sel d’aspartame-acésulfame E962;
 
-b.
+b.9 agents humectants: en quantité totale ne dépassant pas 10 % masse, et 60 %
+masse s’il s’agit de tabac pour pipe à eau; les agents humectants autorisés
+sont: glycérol, sorbitol, 1,2-propylèneglycol, 1,3-butylèneglycol, triéthylèneglycol, acide orthophosphorique et acide alphaglycérophosphorique et leurs
+sels de sodium, de potassium, de calcium et de magnésium;
 
-agents humectants: en quantité totale ne dépassant pas 10 % masse; les
-agents humectants autorisés sont: glycérol, sorbitol, 1,2-propylèneglycol,
-1,3-butylèneglycol, triéthylèneglycol, acide orthophosphorique et acide
-alphaglycérophosphorique et leurs sels de sodium, de potassium, de calcium
-et de magnésium;
+8
+9
+10
+
+4
 
 c.
 
@@ -282,10 +280,12 @@ ester éthylique ou propylique de l’acide parahydroxybenzoïque et
 ses sels de sodium, jusqu’à 5 g par kilogramme chacun
 – 2(thiazolyl-4-)-2-benzimidazole et acide formique, jusqu’à 1,5 g
 par kilogramme chacun,
-3.9 pour le tabac pour pipe à eau:
+3.10 pour le tabac pour pipe à eau:
 – acide propionique jusqu’à 5 g par kilogramme;
 
-RS 817.022.31
+[RO 2005 6191. RO 2007 2997 art. 7]. Voir actuellement l'O du 22 juin 2007
+(RS 817.022.31).
+Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1187).
 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5161).
 
@@ -304,7 +304,7 @@ hydroxypropylguar et glyoxal; en outre, pour les colles d’enveloppes: dispersi
 sèche du produit fini, ne peut dépasser 25 % masse dans les cigarettes, les cigares et
 les articles similaires pour fumeurs, 80 % masse dans le tabac pour pipe à eau et
 30 % masse dans les autres produits du tabac; les enveloppes en matériaux étrangers
-au tabac ne sont pas prises en compte.10
+au tabac ne sont pas prises en compte.11
 3 Sur demande motivée, l’OFSP peut autoriser d’autres substances. L’autorisation
 
 est limitée dans le temps et publiée dans la Feuille officielle suisse du commerce.
@@ -319,7 +319,7 @@ de petites quantités d’extrait de bois de campêche, de bois jaune, de baies 
 2 En
 
 outre, les colorants admis dans les denrées alimentaires conformément à
-l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)11,
+l’annexe 1, section a, de l’ordonnance du 27 mars 2002 sur les additifs (OAdd)12,
 peuvent être utilisés pour égaliser la coloration.
 Art. 8
 
@@ -349,12 +349,12 @@ Laboratoire d’essais et méthodes de mesure
 cigarettes doivent être réalisées par un laboratoire d’essais:
 a.
 
-10
 11
 12
+13
 
 accrédité en Suisse selon les dispositions de l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation12;
+sur l’accréditation et la désignation13;
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5161).
@@ -454,10 +454,10 @@ Indications obligatoires
 
 Lors de la remise au consommateur, chaque unité de conditionnement de produits du
 tabac doit porter les indications suivantes:
-a.13 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl14;
+a.14 la dénomination spécifique visée à l’art. 2, al. 1, let. a, OEDAl15;
 b.
 
-la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac15 ou le numéro de revers
+la raison sociale du fabricant au sens de l’art. 16, al. 1, let. b, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac16 ou le numéro de revers
 attribué par la Direction générale des douanes;
 
 c.
@@ -497,9 +497,9 @@ b.
 
 3 Les mises en garde complémentaires sont les suivantes:
 
-13
 14
 15
+16
 
 a.
 
@@ -659,11 +659,12 @@ c.
 
 séparé, de manière visuelle, des autres langues officielles;
 
-d.
+d.17
 
-entouré d’un cadre noir, d’une épaisseur minimale de 3 mm et maximale de
-4 mm, n’interférant en aucune façon avec le texte de la mise en garde ou de
-l’information donnée.
+entouré d’un cadre noir, d’une épaisseur de 3 mm au minimum et de 4 mm
+au maximum, n’interférant en aucune façon avec le texte de la mise en garde
+ou de l’information donnée; aucun cadre ne doit figurer sur les produits du
+tabac selon l’art. 12, al. 6.
 
 2 Pour la combinaison des mises en garde complémentaires et des illustrations, le
 
@@ -680,7 +681,9 @@ Protection contre la tromperie
 
 1 Les dénominations, les indications et les illustrations figurant sur l’emballage ou
 
-utilisées dans les annonces ou la publicité pour les produits du tabac doivent correspondre aux faits. Elles ne doivent pas induire en erreur quant à la nature, à la provenance, à la fabrication, à la composition, au mode de production ou aux effets.
+utilisées dans les annonces ou la publicité pour les produits du tabac doivent corres17
+
+Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1187).
 
 9
 
@@ -688,6 +691,7 @@ utilisées dans les annonces ou la publicité pour les produits du tabac doivent
 
 Police des denrées alimentaires et de divers objets usuels
 
+pondre aux faits. Elles ne doivent pas induire en erreur quant à la nature, à la provenance, à la fabrication, à la composition, au mode de production ou aux effets.
 2 Toute mention publicitaire suggérant un quelconque effet bénéfique des produits
 
 du tabac sur la santé est interdite.
@@ -748,12 +752,12 @@ Art. 20
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 1er mars 1995 sur le tabac16 est abrogée.
+1 L’ordonnance du 1er mars 1995 sur le tabac18 est abrogée.
 2 L’ordonnance du 1er mars 1995 concernant les émoluments perçus pour le contrôle
-des denrées alimentaires17 est modifiée comme suit:
+des denrées alimentaires19 est modifiée comme suit:
 
-16
-17
+18
+19
 
 10
 

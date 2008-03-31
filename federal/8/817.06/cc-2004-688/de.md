@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV)"
 short: "TabV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Tabakersatzstoffen
 817.06
 
 (Tabakverordnung, TabV)
-vom 27. Oktober 2004 (Stand am 12. Dezember 2006)
+vom 27. Oktober 2004 (Stand am 1. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2 und 37 des Lebensmittelgesetzes
@@ -59,8 +59,7 @@ Tabak: Blätter, Blatt- oder Rippenstücke der Tabakpflanzen Nicotiana tabacum L
 
 b.
 
-Rohtabak: Tabak, der lediglich getrocknet, fermentiert oder in anderer
-industrieüblicher Weise behandelt worden ist;
+Rohtabak: Tabak, der lediglich getrocknet, fermentiert oder in anderer industrieüblicher Weise behandelt worden ist;
 
 AS 2004 4533
 1
@@ -206,8 +205,7 @@ a.6 Geschmackgebende Zutaten: gesamthaft bis zu 15 Massenprozent, in
 Schnitt- und Rollentabak bis zu 20 Massenprozent, in Wasserpfeifentabak
 bis zu 70 Massenprozent; als geschmackgebende Zutaten gelten:
 1. Aromen nach Anhang 3 Ziffer 24 der Verordnung des EDI vom
-23. November 20057 über die Kennzeichnung und Anpreisung von
-Lebensmitteln (LKV),
+23. November 20057 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV),
 2. Folia liatris; der Gesamtgehalt an Cumarin darf 0,1 Massenprozent
 nicht übersteigen,
 3. Zuckerarten, Honig und Gewürze sowie andere unschädliche Pflanzenbestandteile und deren Extrakte,
@@ -230,18 +228,14 @@ Lebensmittelpolizei und Gebrauchsgegenstände
 Süssungsmittel nach Anhang 1 Abschnitt c Ziffer 1 der Zusatzstoffverordnung vom 23. November 20058 (ZuV) mit Ausnahme von E955
 Sucralose und E962 Aspartam-Acesulfamsalz;
 
-b.
-
-Feuchthaltemittel: gesamthaft bis zu 10 Massenprozent; zulässig sind
-Glycerin, Sorbit, 1,2-Propylenglycol, 1,3-Butylenglycol, Triethylenglycol,
-Ortho-Phosphorsäure und alpha-Glycerinphosphorsäure sowie deren Natrium-, Kalium-, Calcium- und Magnesiumsalze;
-
+b.9 Feuchthaltemittel: gesamthaft bis zu 10 Massenprozent beziehungsweise in
+Wasserpfeifentabak bis zu 60 Massenprozent; zulässig sind Glycerin, Sorbit,
+1,2-Propylenglycol, 1,3-Butylenglycol, Triethylenglycol, Ortho-Phosphorsäure und alpha-Glycerinphosphorsäure sowie deren Natrium-, Kalium-,
+Kalzium- und Magnesiumsalze;
 c.
 
-Weissbrand- und Flottbrandmittel: zulässig sind Aluminiumhydroxid,
-Aluminiumoxid, Aluminiumsilikate, Aluminiumsulfat, Alaun, Kieselsäure,
-Talkum, Magnesiumoxid, Titandioxid, Kohlen-, Essig-, Apfel-, Zitronen-,
-Wein-, Milch- und Ameisensäure und deren Natrium-, Kalium-, Calciumund Magnesiumsalze sowie Ammonium-, Natrium-, Kalium-, Calcium- und
+Weissbrand- und Flottbrandmittel: zulässig sind Aluminiumhydroxid, Aluminiumoxid, Aluminiumsilikate, Aluminiumsulfat, Alaun, Kieselsäure, Talkum, Magnesiumoxid, Titandioxid, Kohlen-, Essig-, Apfel-, Zitronen-,
+Wein-, Milch- und Ameisensäure und deren Natrium-, Kalium-, Kalziumund Magnesiumsalze sowie Ammonium-, Natrium-, Kalium-, Kalzium- und
 Magnesiumphosphate, Ammoniumchlorid und Ammoniumsulfat; zusätzlich
 Kaliumnitrat für Zigarren und Schnitttabak;
 
@@ -250,16 +244,16 @@ d.
 Konservierungsmittel, wobei bei einer kombinierten Anwendung die Summe
 der einzelnen Quotienten aus Zusatzmenge durch Höchstmenge nicht grösser als 1 sein darf:
 1. für Zigaretten:
-– Benzoesäure und deren Natrium-, Kalium- und Calciumsalze und
-Sorbinsäure und deren Kalium- und Calciumsalze, je bis zu 3 g pro
-Kilogramm
+– Benzoesäure und deren Natrium-, Kalium- und Kalziumsalze und
+Sorbinsäure und deren Kalium- und Kalziumsalze, je bis zu 3 g
+pro Kilogramm
 – p-Hydroxybenzoesäureethylester und -propylester und ihre Natriumsalze, je bis zu 1 g pro Kilogramm,
 2. für Zigarren, Schnitt-, Rollen- und rekonstituierten Tabak:
-– Benzoesäure und deren Natrium-, Kalium- und Calciumsalze, Sorbinsäure und deren Kalium- und Calciumsalze und p-Hydroxybenzoesäureethylester oder -propylester und ihre Natriumsalze, je
+– Benzoesäure und deren Natrium-, Kalium- und Kalziumsalze, Sorbinsäure und deren Kalium- und Kalziumsalze und p-Hydroxybenzoesäureethylester oder -propylester und ihre Natriumsalze, je
 bis zu 5 g pro Kilogramm
 – 2(Thiazolyl-4-)-2-benzimidazol und Ameisensäure, je bis zu 1,5 g
 pro Kilogramm,
-3.9 für Wasserpfeifentabak:
+3.10 für Wasserpfeifentabak:
 – Propionsäure bis zu 5 g pro Kilogramm;
 
 e.
@@ -269,12 +263,15 @@ Anhang 3 ZuV sowie Gelatine, Shellak, Kollodium, Ethylcellulose, Acetylcellulose
 
 2 Der Anteil der Stoffe nach Absatz 1 Buchstaben a–e darf gesamthaft in Zigaretten,
 
-Zigarren und ähnlichen Raucherwaren höchstens 25 Massenprozent, in Wasserpfeifentabak höchstens 80 Massenprozent und in den übrigen Tabakerzeugnissen höchstens 30 Massenprozent betragen, bezogen auf die Trockensubstanz des Enderzeug8
+Zigarren und ähnlichen Raucherwaren höchstens 25 Massenprozent, in Wasserpfei8
 9
+10
 
 4
 
-SR 817.022.31
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
+(SR 817.022.31).
+Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5161).
 
@@ -282,11 +279,10 @@ Tabakverordnung
 
 817.06
 
-nisses; allfällige Umhüllungen aus tabakfremden Materialien werden nicht mitgerechnet.10
-3 Das
+fentabak höchstens 80 Massenprozent und in den übrigen Tabakerzeugnissen höchstens 30 Massenprozent betragen, bezogen auf die Trockensubstanz des Enderzeugnisses; allfällige Umhüllungen aus tabakfremden Materialien werden nicht mitgerechnet.11
+3 Das BAG kann auf begründetes Gesuch hin weitere Stoffe zulassen. Die Bewilli-
 
-BAG kann auf begründetes Gesuch hin weitere Stoffe zulassen. Die
-Bewilligung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
+gung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
 Art. 7
 
 Mattierung von Zigarren
@@ -294,11 +290,10 @@ Mattierung von Zigarren
 1 Die Trocken- und die Feuchtmattierung von Zigarren und ähnlichen Erzeugnissen
 
 zur Egalisierung und Betonung der Farbrichtung sind gestattet mit Tabakstaub und
-mit geringen Mengen Blauholzextrakt, Gelbholzextrakt, Kreuzbeerenextrakt,
-Lakritzensaft, Natriumhumat und Nussschalenextrakt.
+mit geringen Mengen Blauholzextrakt, Gelbholzextrakt, Kreuzbeerenextrakt, Lakritzensaft, Natriumhumat und Nussschalenextrakt.
 2 Zur Mattierung können zudem die nach Anhang 1 Abschnitt a der Zusatzstoffver-
 
-ordnung vom 27. März 200211 (ZuV) für Lebensmittel zugelassenen Farbstoffe
+ordnung vom 27. März 200212 (ZuV) für Lebensmittel zugelassenen Farbstoffe
 verwendet werden.
 Art. 8
 
@@ -328,7 +323,7 @@ Teer-, Nikotin- und Kohlenmonoxidgehalt der Zigaretten muss von einer
 Prüfstelle gemessen werden, welche für den Fachbereich:
 a.
 
-in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199612 akkreditiert ist;
+in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert ist;
 
 b.
 
@@ -344,13 +339,11 @@ ist.
 
 die nicht nach Absatz 1 anerkannt ist, gilt als Nachweis, wenn glaubhaft dargelegt
 werden kann, dass:
-a.
 
-10
 11
 12
+13
 
-die angewandten Prüf- oder Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5161).
 [AS 2002 1201, 2004 1843 3039, 2005 1065. AS 2005 6191 Art. 7]. Siehe heute die
@@ -360,9 +353,14 @@ SR 946.512
 5
 
 817.06
-b.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+a.
+
+die angewandten Prüf- oder Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
+
+b.
 
 die ausländische Stelle über eine gleichwertige Qualifikation wie die in der
 Schweiz geforderte verfügt.
@@ -399,8 +397,7 @@ c.
 Liste 3 der hinzugefügten Stoffe in tabakfreien Bestandteilen: Die Liste ist
 nach Erzeugnisart und Alphabet geordnet und enthält alle Zusatzstoffe, die
 den tabakfreien Bestandteilen (z. B. Papier, Klebstoffe, Filter) beigefügt
-werden; anzugeben ist die höchste Menge, in welcher der Stoff in einem
-Erzeugnis verwendet wird;
+werden; anzugeben ist die höchste Menge, in welcher der Stoff in einem Erzeugnis verwendet wird;
 
 d.
 
@@ -417,6 +414,12 @@ sind.
 öffentlichung geeigneten elektronischen Form jährlich spätestens bis zum 30. September zu übermitteln.
 4 Das BAG macht die Angaben der Öffentlichkeit zugänglich.
 
+6
+
+Tabakverordnung
+
+817.06
+
 4. Abschnitt: Kennzeichnung von Tabakerzeugnissen
 Art. 11
 
@@ -424,16 +427,10 @@ Kennzeichnungspflicht
 
 Packungen von Tabakerzeugnissen müssen bei der Abgabe an Konsumentinnen und
 Konsumenten folgende Angaben aufweisen:
-6
-
-Tabakverordnung
-
-817.06
-
-a.13 die Sachbezeichnung nach Artikel 2 Absatz 1 Buchstabe a der LKV14;
+a.14 die Sachbezeichnung nach Artikel 2 Absatz 1 Buchstabe a der LKV15;
 b.
 
-die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 196915 über die Tabakbesteuerung oder die von der
+die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 196916 über die Tabakbesteuerung oder die von der
 Oberzolldirektion zugeteilte Reversnummer;
 
 c.
@@ -475,9 +472,9 @@ Schaden zu.».
 
 3 Die ergänzenden Warnhinweise lauten:
 
-13
 14
 15
+16
 
 a.
 
@@ -515,6 +512,15 @@ h.
 i.
 
 «Rauchen führt zu Krebs der Mundhöhle.»;
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+SR 817.022.21
+SR 641.31
+
+7
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 j.
 
@@ -528,15 +534,6 @@ k.
 l.
 
 «Rauchen lässt Ihre Haut altern.»;
-Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
-SR 817.022.21
-SR 641.31
-
-7
-
-817.06
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 m. «Rauchen kann das Sperma schädigen und schränkt die Fruchtbarkeit ein.»;
 n.
@@ -588,6 +585,9 @@ Ort und Grösse der Warnhinweise
 
 allgemeine Warnhinweis und der Warnhinweis nach Artikel 12 Absatz 6
 müssen angebracht werden:
+
+8
+
 a.
 
 auf der am ehesten ins Auge fallenden Breitseite der Packung; und
@@ -596,6 +596,10 @@ b.
 
 auf jeder im Einzelhandelsverkauf verwendeten Mehrfachverpackung, ausser auf einer durchsichtigen Hülle.
 
+Tabakverordnung
+
+817.06
+
 2 Der ergänzende Warnhinweis muss auf der anderen Breitseite angebracht werden.
 3 Der allgemeine Warnhinweis muss mindestens 35 Prozent, der ergänzende Warn-
 
@@ -603,13 +607,6 @@ hinweis mindestens 50 Prozent der Fläche der jeweiligen Breitseite einnehmen.
 4 Die Warnhinweise dürfen nicht an einer Stelle angebracht sein, an der sie beim
 
 Öffnen der Packung zerstört oder entfernt werden.
-
-8
-
-Tabakverordnung
-
-817.06
-
 5 Ist eine Verpackung von anderen Tabakerzeugnissen als Zigaretten an der am
 
 ehesten ins Auge fallenden Breitseite grösser als 75 cm2, so müssen die Warnhinweise eine Fläche von mindestens 26,25 cm2 auf jeder Breitseite aufweisen.
@@ -634,11 +631,8 @@ c.
 
 optisch getrennt von den anderen Amtssprachen;
 
-d.
-
-umrandet mit einem schwarzen Rahmen von mindestens 3 mm und höchstens 4 mm Breite, der in keiner Weise die Lesbarkeit des Warnhinweises
-oder sonstiger Angaben beeinträchtigt.
-
+d.17 umrandet mit einem schwarzen Rahmen von mindestens 3 mm und höchstens 4 mm Breite, der in keiner Weise die Lesbarkeit des Warnhinweises
+oder sonstiger Angaben beeinträchtigt; auf Tabakerzeugnissen nach Artikel 12 Absatz 6 muss kein Rahmen angebracht werden.
 2 Das EDI kann für die Kombinationen der ergänzenden Warnhinweise mit Abbil-
 
 dungen von den Gestaltungsanforderungen bei der Schriftfarbe und der Ausrichtung
@@ -662,7 +656,16 @@ Gesundheit beziehen, sind verboten.
 
 erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei
 (z.B. «leicht», «ultraleicht» oder «mild»), dürfen auf der Verpackung von Tabakerzeugnissen nicht verwendet werden.
+17
+
+Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
+
+9
+
+817.06
 Art. 18
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 An Jugendliche gerichtete Werbung
 
@@ -673,12 +676,7 @@ a.
 
 an Orten, wo sich hauptsächlich Jugendliche aufhalten;
 
-9
-
-817.06
 b.
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 in Zeitungen, Zeitschriften oder andern Publikationen, die hauptsächlich für
 Jugendliche bestimmt sind;
@@ -702,8 +700,7 @@ Tabakersatzstoffen an Jugendliche;
 
 g.
 
-an Kultur-, Sport- oder anderen Veranstaltungen, die hauptsächlich von
-Jugendlichen besucht werden.
+an Kultur-, Sport- oder anderen Veranstaltungen, die hauptsächlich von Jugendlichen besucht werden.
 
 Art. 19
 
@@ -717,8 +714,8 @@ Art. 20
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Tabakverordnung vom 1. März 199516 wird aufgehoben.
-2 Die Verordnung vom 1. März 199517 über die Gebühren für die Lebensmittel-
+1 Die Tabakverordnung vom 1. März 199518 wird aufgehoben.
+2 Die Verordnung vom 1. März 199519 über die Gebühren für die Lebensmittel-
 
 kontrolle wird wie folgt geändert:
 Anhang Bst. B Ziff. 4
@@ -733,6 +730,19 @@ innen und Konsumenten abgegeben werden.
 2 Andere Tabakerzeugnisse als Zigaretten dürfen bis zum 30. April 2007 nach bis-
 
 herigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+
+18
+19
+
+10
+
+[AS 1995 1659, 1998 148]
+[AS 1995 1759, 2002 679 Ziff. I und II, 2004 1115. AS 2005 5451 Anhang 2 Ziff. I 8]
+
+Tabakverordnung
+
+817.06
+
 3 Die ergänzenden Warnhinweise müssen mit Farbfotografien oder anderen Abbil-
 
 dungen nach Artikel 12 Absatz 5 erst ab dem Zeitpunkt kombiniert werden, der in
@@ -744,19 +754,6 @@ der entsprechenden Verordnung des EDI dafür bestimmt wird.
 
 Für Raucherwaren mit Tabakersatzstoffen, die nach bisherigem Recht bewilligt
 worden sind, muss bis zum 31. Oktober 2005 um eine neue Bewilligung ersucht
-
-16
-17
-
-10
-
-[AS 1995 1659, 1998 148]
-[AS 1995 1759, 2002 679 Ziff. I und II, 2004 1115. AS 2005 5451 Anhang 2 Ziff. I 8]
-
-Tabakverordnung
-
-817.06
-
 werden. Bis zum Entscheid über die Bewilligung dürfen sie nach bisherigem Recht
 an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 22
