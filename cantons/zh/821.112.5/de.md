@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.5"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärungen der Zusatzvereinbarung vom 1. April 2005 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/131642/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/131644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23428"
 format: "pdf"
 ---
@@ -39,8 +39,12 @@ Zu den Berufsarbeiten des Gipsers gehören: Wand-, Decken- und
 Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze und Stuckaturen, Sanieren von Bauten und Schützen
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
+V. Die allgemein verbindlich erklärten Bestimmungen gelten für
+alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
+und Arbeitnehmer (einschliesslich Lehrlingen) der in Ziffern III und
+IV aufgeführten Betriebe oder Betriebsteile. Ausgenommen sind:
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -48,10 +52,6 @@ Einflüsse und gefährliche Werkstoffe.
 
 Zusatzvereinbarung GAV Gipsergewerbe
 
-V. Die allgemein verbindlich erklärten Bestimmungen gelten für
-alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
-und Arbeitnehmer (einschliesslich Lehrlingen) der in Ziffern III und
-IV aufgeführten Betriebe oder Betriebsteile. Ausgenommen sind:
 a. das kaufmännische Personal,
 b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
 Geschäftsführer und Laufpoliere),
@@ -70,7 +70,8 @@ VII. Dieser Beschluss tritt nach der Genehmigung durch den Bund6
 und der anschliessenden Publikation im Amtsblatt7 auf den Ersten des
 darauf folgenden Monates in Kraft8 und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die
 Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen3 bis zum
-31. März 20079.
+31. März 20079, 11.
+
 1
 
 OS 62, 105.
@@ -86,6 +87,7 @@ LS 821.112.
 vom 1. April 2005 zum Gesamtarbeitsvertrag vom 31. März 1999 können bei der
 Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 8090 Zürich, bezogen werden.
+11 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
 2
