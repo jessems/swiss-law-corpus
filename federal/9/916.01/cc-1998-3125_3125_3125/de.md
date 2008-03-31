@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080301-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. März 2008)
+vom 7. Dezember 1998 (Stand am 1. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -924,8 +924,8 @@ der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der V vom 1. März 2006 (AS 2006
 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11 der V vom 28.
 Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff.
 II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov.
-2007 (AS 2007 6225), Ziff. I der V des BLW vom 22. Jan. 2008 (AS 2008 327) und der
-V des EVD vom 22. Febr. 2008 (AS 2008 711).
+2007 (AS 2007 6225), Ziff. I der V des EVD vom 22. Febr. 2008 (AS 2008 711) und der
+V des BLW vom 20. März 2008 (AS 2008 1593).
 
 15
 
@@ -2269,7 +2269,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.35
 0.00
-0.00
+2.00 *
 0.00
 0.00
 4.00
@@ -2363,7 +2363,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.35
 0.00
-1.00 *
+1.00
 3.00
 4.85
 
@@ -2440,7 +2440,7 @@ Tarif-Nr. Zollansatz
 0.95
 0.00
 2.00
-1.00 *
+1.00
 
 916.01
 
@@ -2623,19 +2623,19 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
-1.00 *
+1.00
 3.00
 1.00
-1.00 *
+1.00
 4.00
-1.00 *
+1.00
 11.00
-0.00 *
+0.00
 2.00
 7.00
 82.70
 0.00
-0.00
+5.00 *
 0.00
 0.00
 10.35
@@ -2675,7 +2675,7 @@ Tarif-Nr. Zollansatz
 12.00
 20.00
 0.00
-1.00 *
+0.00 *
 0.00
 0.00
 0.00
@@ -2864,7 +2864,7 @@ Tarif-Nr. Zollansatz
 13.00
 5.00
 13.00
-0.00 *
+0.00
 5.00
 60.90
 10.00
@@ -3030,7 +3030,7 @@ Tarif-Nr. Zollansatz
 0.00
 2.00
 0.00
-163.55 *
+163.55
 18.00
 0.00
 
