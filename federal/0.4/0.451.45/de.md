@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2006-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20060908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20060908-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1976
 In Kraft getreten für die Schweiz am 16. Mai 1976
 
-(Stand am 31. Oktober 2006)
+(Stand am 1. April 2008)
 
 Die Vertragsparteien,
 in der Erkenntnis der wechselseitigen Abhängigkeit des Menschen und seiner Umwelt;
@@ -354,7 +354,7 @@ Schweiz seit 1. Okt. 1986 (SR 0.451.451).
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 8. September 200613
+Geltungsbereich am 1. April 200813
 Vertragsstaaten
 
 Ratifikation
@@ -523,7 +523,7 @@ Inkrafttreten
 16. Januar
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http:// http://www.eda.admin.ch/vertraege).
 
 1996
 1984
@@ -583,6 +583,7 @@ Guinea
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -595,6 +596,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Kenia
 Kolumbien
 Komoren
@@ -616,8 +618,6 @@ Mali
 Malta
 Marokko
 Marshallinseln
-Mauretanien
-Mauritius
 
 22. Februar
 21. August
@@ -626,6 +626,7 @@ Mauritius
 23. Juni
 1. Oktober
 8. April
+17. Oktober
 23. Juni
 15. November
 2. Dezember
@@ -638,6 +639,7 @@ Mauritius
 20. März
 15. Januar
 18. Juli
+2. Januar
 5. Juni
 18. Juni
 9. Februar
@@ -659,8 +661,6 @@ Mauritius
 30. September
 20. Juni
 13. Juli
-22. Oktober
-30. Mai
 
 Inkrafttreten
 
@@ -671,6 +671,7 @@ Inkrafttreten
 1993 B
 1981 B
 1992 B
+2007
 1975
 1984
 1977 B
@@ -683,6 +684,7 @@ Inkrafttreten
 2006 B
 1981 B
 2005 B
+2007
 1990 B
 1998 B
 1995 B
@@ -704,8 +706,6 @@ Inkrafttreten
 1988 B
 1980 U
 2004 B
-1982 B
-2001
 
 22. Juni
 21. Dezember
@@ -714,6 +714,7 @@ Inkrafttreten
 23. Oktober
 1. Februar
 8. August
+17. Februar
 21. Dezember
 15. März
 2. April
@@ -726,6 +727,7 @@ Inkrafttreten
 20. Juli
 15. Mai
 18. November
+2. Mai
 5. Oktober
 18. Oktober
 9. Juni
@@ -747,8 +749,6 @@ Inkrafttreten
 30. September
 20. Oktober
 13. November
-22. Februar
-30. September
 
 1988
 1975
@@ -757,6 +757,7 @@ Inkrafttreten
 1993
 1982
 1992
+2008
 1975
 1985
 1978
@@ -769,6 +770,7 @@ Inkrafttreten
 2006
 1981
 2005
+2007
 1990
 1998
 1995
@@ -790,8 +792,6 @@ Inkrafttreten
 1988
 1980
 2004
-1983
-2001
 9
 
 0.451.45
@@ -807,11 +807,14 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -846,15 +849,15 @@ Senegal
 Serbien
 Sierra Leone
 Slowakei
-Slowenien
-Spanien
-Sri Lanka
 
+22. Oktober
+30. Mai
 4. April
 4. Juli
 20. Juni
 20. August
 8. Dezember
+26. April
 3. August
 17. November
 23. August
@@ -889,19 +892,19 @@ Sri Lanka
 3. Juli
 13. Dezember
 31. März
-5. November
-4. Mai
-15. Juni
 
 10
 
 Inkrafttreten
 
+1982 B
+2001
 1995 N
 1986 B
 2000 B
 1997
 1997 B
+2007
 2004 B
 2004 B
 1995 B
@@ -936,15 +939,15 @@ Inkrafttreten
 2001 N
 1999 B
 1993 N
-1992 N
-1982 B
-1990 B
 
+22. Februar
+30. September
 17. September
 4. November
 20. Oktober
 20. Dezember
 8. April
+3. Juni
 3. Dezember
 17. März
 23. Dezember
@@ -979,15 +982,15 @@ Inkrafttreten
 27. April
 13. April
 1. Januar
-25. Juni
-4. September
-15. Oktober
 
+1983
+2001
 1991
 1986
 2000
 1997
 1998
+2006
 2004
 2005
 1995
@@ -1022,9 +1025,6 @@ Inkrafttreten
 1992
 2000
 1993
-1991
-1982
-1990
 
 0.451.45
 
@@ -1039,6 +1039,12 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Slowenien
+5. November
+Spanien
+4. Mai
+Sri Lanka
+15. Juni
 Südafrika
 12. März
 Sudan
@@ -1047,6 +1053,8 @@ Suriname
 22. Juli
 Syrien
 5. März
+São Tomé und Príncipe
+21. August
 Tadschikistan
 18. Juli
 Tansania
@@ -1073,6 +1081,7 @@ Uruguay
 22. Mai
 Usbekistan
 8. Oktober
+Vereinigte Arabische Emirate 29. August
 Vereinigte Staaten
 18. Dezember
 Vereinigtes Königreich
@@ -1106,21 +1115,17 @@ Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 5. Januar
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-5. Januar
-Turks- und Caicosinseln
-5. Januar
-Vietnam
-20. September
 
 Inkrafttreten
 
+1992 N
+1982 B
+1990 B
 1975 U
 2005 B
 1985 B
 1998 B
+2006
 2001 B
 2000 B
 1998 U
@@ -1134,6 +1139,7 @@ Inkrafttreten
 1979 B
 1984 B
 2001 B
+2007
 1986
 1976
 2002 B
@@ -1141,10 +1147,14 @@ Inkrafttreten
 1976
 1991
 
+25. Juni
+4. September
+15. Oktober
 21. Dezember
 7. Mai
 22. November
 5. Juli
+21. Dezember
 18. November
 13. August
 13. September
@@ -1158,6 +1168,7 @@ Inkrafttreten
 11. August
 22. September
 8. Februar
+29. Dezember
 18. Dezember
 5. Mai
 28. Oktober
@@ -1165,10 +1176,14 @@ Inkrafttreten
 5. Mai
 15. Juni
 
+1991
+1982
+1990
 1975
 2005
 1985
 1998
+2006
 2001
 2000
 1998
@@ -1182,6 +1197,7 @@ Inkrafttreten
 1979
 1984
 2002
+2007
 1986
 1976
 2002
@@ -1224,25 +1240,13 @@ Inkrafttreten
 5. Mai
 
 1976
-
-1976
-1976
-1988 B
-
-5. Mai
-5. Mai
-20. Januar
-
-1976
-1976
-1989
 11
 
 0.451.45
 
-Natur- und Heimatschutz
-
 Vertragsstaaten
+
+Natur- und Heimatschutz
 
 Ratifikation
 Beitritt (B)
@@ -1251,24 +1255,39 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+5. Januar
+Turks- und Caicosinseln
+5. Januar
+Vietnam
+20. September
 Zentralafrikanische Republik
-Zypern
-
 5. Oktober
+Zypern
 11. Juli
-
 a
 
 12
 
 Inkrafttreten
 
+1976
+1976
+1988 B
 2005 B
 2001 B
 
+5. Mai
+5. Mai
+20. Januar
 5. April
 11. November
 
+1976
+1976
+1989
 2006
 2001
 
