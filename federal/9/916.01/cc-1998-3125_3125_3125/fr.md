@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080301-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er mars 2008)
+du 7 décembre 1998 (Etat le 1er avril 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -988,8 +988,8 @@ du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889)
 le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
 le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
-14 nov. 2007 (RO 2007 6225), le ch. I de l’O de l’OFAG du 22 janv. 2008 (RO 2008 327)
-et le ch. I de l'O du DFE du 22 fév. 2008 (RO 2008 711).
+14 nov. 2007 (RO 2007 6225), le ch. I de l’O du DFE du 22 fév. 2008 (RO 2008 711) et
+le ch. I de l'O de l'OFAG du 20 mars 2008 (RO 2008 1593).
 
 916.01
 
@@ -2234,13 +2234,6 @@ douane
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
 0505.9011
 0511.9919
 0713.1011
@@ -2343,6 +2336,10 @@ du tarif
 1008.9033
 1008.9071
 
+Droit de
+douane
+[1]
+
 11.00
 0.00
 0.00
@@ -2356,7 +2353,7 @@ du tarif
 0.00
 0.35
 0.00
-0.00
+2.00 *
 0.00
 0.00
 4.00
@@ -2376,6 +2373,20 @@ du tarif
 12.00
 0.00
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 0511.9110
 0709.9091
@@ -2411,10 +2422,6 @@ du tarif
 1008.9034
 1101.0051
 
-Droit de
-douane
-[1]
-
 0.00
 1.00
 1.25
@@ -2447,14 +2454,7 @@ douane
 0.00
 0.35
 0.00
-1.00 *
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
+1.00
 
 0511.9911
 0712.9070
@@ -2719,19 +2719,19 @@ douane
 
 0.00
 2.00
-1.00 *
+1.00
 3.00
 1.00
-1.00 *
+1.00
 4.00
-1.00 *
+1.00
 11.00
-0.00 *
+0.00
 2.00
 7.00
 82.70
 0.00
-0.00
+5.00 *
 0.00
 0.00
 10.35
@@ -2771,7 +2771,7 @@ douane
 12.00
 20.00
 0.00
-1.00 *
+0.00 *
 0.00
 
 Numéro
@@ -2783,6 +2783,10 @@ douane
 
 Numéro
 du tarif
+
+Droit de
+douane
+[1]
 
 1102.2020
 1103.1111
@@ -2955,12 +2959,8 @@ du tarif
 1214.9019
 1501.0022
 
-Droit de
-douane
-[1]
-
 2.00
-1.00 *
+1.00
 6.00
 10.00
 4.00
@@ -2968,7 +2968,7 @@ douane
 13.00
 5.00
 13.00
-0.00 *
+0.00
 5.00
 60.90
 10.00
@@ -3029,6 +3029,24 @@ douane
 
 Numéro
 du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 1501.0023
 1503.0010
@@ -3117,10 +3135,6 @@ du tarif
 3505.2010
 3823.1910
 
-Droit de
-douane
-[1]
-
 0.00
 0.00
 15.00
@@ -3146,23 +3160,9 @@ douane
 0.00
 2.00
 0.00
-163.55 *
+163.55
 18.00
 0.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 1502.0012
 1504.2010
