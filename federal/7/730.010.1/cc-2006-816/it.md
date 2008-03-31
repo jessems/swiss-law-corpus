@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordinanza del DATEC del 24 novembre 2006 sulla prova del metodo di produzione e dell'origine dell'elettricità (Ordinanza sulla garanzia di origine, OGO)"
 short: "OGO"
 lang: "it"
-version: "2006-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20061220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20061220-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e dell’origine dell’elettricità
 
 730.010.1
 
-del 24 novembre 2006 (Stato 19 dicembre 2006)
+del 24 novembre 2006 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
@@ -32,18 +32,15 @@ Oggetto
 zione e dell’origine dell’elettricità (garanzia di origine).
 2 Essa disciplina inoltre la procedura di registrazione, di rilascio, di sorveglianza
 
-della trasmissione e di cancellazione della garanzia di origine.
+della trasmissione e di blocco della garanzia d’origine.2
 Art. 2
 
 Garanzia di origine
 
-1 Chi produce elettricità e la immette in rete (produttore) può fare rilevare l’elettrici-
+1 ...3
+2 Il periodo di produzione determinante per la registrazione dell’elettricità prodotta e
 
-tà prodotta e immessa in rete da un organismo di valutazione della conformità (organismo di rilascio) accreditato per questo settore e fare rilasciare da esso una garanzia
-di origine.
-2 Il periodo di produzione determinante non è inferiore a un mese civile e non supera
-
-un anno civile.
+immessa in rete è pari a un mese civile, un trimestre o un anno civile.4
 3 La garanzia di origine comprende, in particolare:
 
 a.
@@ -75,6 +72,12 @@ pompaggio;
 RU 2006 5361
 1
 RS 730.01
+2
+Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+3
+Abrogato dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+4
+Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
 
 1
 
@@ -100,7 +103,10 @@ Dati dell’impianto
 fare registrare il corrispondente impianto di produzione dall’organismo di rilascio.
 2 La base per la registrazione dell’impianto è costituita dai dati di cui all’articolo 2
 
-capoverso 3 lettere c–f. I dati devono essere certificati da un organismo di valutazione della conformità (auditor) accreditato per questo settore.
+capoverso 3 lettere c–f. I dati devono essere certificati da un organismo di valutazione della conformità (auditor) accreditato per questo settore. Per gli impianti
+con una potenza di allacciamento inferiore a 30 kVA e per gli impianti che dispongono di un contratto ai sensi dell’articolo 28a della legge del 26 giugno 19985
+sull’energia, è sufficiente una certificazione da parte dell’esercente del punto di
+misurazione, a condizione che sia giuridicamente distinto dal produttore.6
 3 Il
 
 produttore deve comunicare immediatamente all’organismo di rilascio ogni
@@ -125,31 +131,57 @@ c.
 
 da parte dell’auditor.
 
-2 Nel caso di centrali ad accumulazione con pompaggio, deve essere comunicata
-
-anche la quantità di elettricità utilizzata per il funzionamento delle pompe. L’UFE
-emana direttive in merito a ulteriori particolari.
+2 ...7
 3 Nel caso di impianti che, per la produzione di elettricità, utilizzano diversi vettori
 
 energetici (impianti ibridi), devono essere comunicate anche le quote dei diversi
 vettori energetici.
 4 I dati di produzione devono essere comunicati all’organismo di rilascio al più tardi:
 
-2
-
 a.
+
+5
+6
+7
+
+2
 
 entro la fine del mese successivo, in caso di rilevamento mensile;
 
-b.
-
-entro la fine di aprile dell’anno successivo, in caso di rilevamento non mensile.
+RS 730.0
+Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Abrogato dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
 
 Prova del metodo di produzione e dell’origine dell’elettricità
 
-Art. 5
-
 730.010.1
+
+b.8 entro la fine del trimestre successivo, in caso di rilevamento trimestrale;
+c.9 entro la fine di aprile dell’anno successivo, in caso di rilevamento annuale.
+Art. 4a10
+
+Determinazione della quantità di elettricità prodotta nel caso
+dell’impiego di pompe
+
+1 Se un impianto idroelettrico impiega pompe per disporre dell’acqua necessaria alla
+
+futura produzione di elettricità, la quantità di elettricità prodotta dev’essere calcolata
+come segue: la quantità di elettricità impiegata per azionare le pompe, moltiplicata
+per un rendimento dell’83 per cento, va dedotta dalla quantità di elettricità immessa.
+2 Devono inoltre essere dedotti eventuali saldi negativi risalenti al periodo prece-
+
+dente.
+3 Se, nella media annuale, il rendimento è inferiore all’83 per cento, il produttore
+
+può chiedere all’UFE l’applicazione di un valore meno elevato. Egli deve dimostrare
+tale valore in uno studio condotto da un organismo indipendente. Il valore dev’essere tale che, al momento della registrazione delle garanzie d’origine, sia presa in
+considerazione in ogni caso soltanto la quantità di elettricità riconducibile agli
+affluenti naturali.
+4 Il
+
+produttore può decidere autonomamente dell’impiego di un rendimento più
+elevato.
+Art. 5
 
 Organismo di rilascio
 
@@ -158,8 +190,8 @@ Organismo di rilascio
 rilascio delle garanzie di origine.
 2 Amministra una banca dati con tutti i dati necessari per il rilevamento e la gestione
 
-dei dati nonché per la registrazione, il rilascio, la sorveglianza della trasmissione e la
-cancellazione delle garanzie di origine.
+dei dati, nonché per la registrazione, il rilascio, la sorveglianza della trasmissione e il
+blocco delle garanzie d’origine.11
 3 Per ogni kWh, registra nella banca dati una garanzia di origine.
 4 Su richiesta, rilascia garanzie di origine come documento scritto o elettronico con
 
@@ -168,16 +200,29 @@ firma elettronica.
 6 Assicura che per ciascuna quantità di elettricità certificata con una determinata
 
 garanzia di origine non siano rilasciate altre garanzie di origine.
-7 Cancella la garanzia di origine dalla banca dati quando tale garanzia è utilizzata per
-
-l’etichettatura dell’elettricità conformemente all’articolo 1a OEn oppure è rilasciata
-come documento scritto o elettronico conformemente al capoverso 4.
-8 Assicura che per le garanzie di origine trasmesse all’estero in forma elettronica sia
-
-impedito un ulteriore uso in Svizzera.
+7 e 8 ...12
 9 Svolge tutte queste attività a costi ragionevoli e in modo trasparente. L’UFE sorve-
 
 glia e controlla queste attività nonché i costi che esse generano. L’organismo di
+
+8
+9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Introdotta dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Introdotto dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Abrogati dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+
+3
+
+730.010.1
+
+Energia
+
 rilascio mette a disposizione dell’UFE tutta la documentazione e le informazioni
 necessarie a tale scopo.
 Art. 6
@@ -193,10 +238,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 dicembre 2006.
 
-3
-
-730.010.1
-
 4
-
-Energia

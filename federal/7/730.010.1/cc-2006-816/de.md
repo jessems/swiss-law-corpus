@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Verordnung des UVEK vom 24. November 2006 über den Nachweis der Produktionsart und der Herkunft von Elektrizität (Herkunftsnachweis-Verordnung, HKNV)"
 short: "HKNV"
 lang: "de"
-version: "2006-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20061220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20061220-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und der Herkunft von Elektrizität
 
 730.010.1
 
-vom 24. November 2006 (Stand am 19. Dezember 2006)
+vom 24. November 2006 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -32,18 +32,16 @@ Gegenstand
 und der Herkunft von Elektrizität (Herkunftsnachweis) fest.
 2 Sie regelt im Weiteren die Verfahren für Erfassung, Ausstellung, Überwachung der
 
-Weitergabe und Löschung des Herkunftsnachweises.
+Weitergabe und Sperrung des Herkunftsnachweises.2
 Art. 2
 
 Herkunftsnachweis
 
-1 Wer Elektrizität produziert und ins Netz einspeist (Produzent), kann durch eine für
+1 ... 3
+2 Der massgebende Produktionszeitraum für die Erfassung der produzierten und ins
 
-diesen Fachbereich akkreditierte Konformitätsbewertungsstelle (Ausstellerin) die
-produzierte und ins Netz eingespeiste Elektrizität erfassen und dafür einen Herkunftsnachweis ausstellen lassen.
-2 Der massgebende Produktionszeitraum beträgt mindestens einen Kalendermonat
-
-und höchstens ein Kalenderjahr.
+Netz eingespeisten Elektrizität beträgt einen Kalendermonat, ein Quartal oder ein
+Kalenderjahr.4
 3 Der Herkunftsnachweis umfasst insbesondere:
 
 a.
@@ -60,8 +58,7 @@ die Bezeichnung der Energieträger, die zur Produktion der Elektrizität eingese
 
 d.
 
-die Angaben zur Identifikation der Produktionsanlage, insbesondere
-Bezeichnung, Standort, Datum der Inbetriebnahme, Datum der neusten Konzessionserteilung bei Wasserkraftwerken, Name und Adresse des Betreibers;
+die Angaben zur Identifikation der Produktionsanlage, insbesondere Bezeichnung, Standort, Datum der Inbetriebnahme, Datum der neusten Konzessionserteilung bei Wasserkraftwerken, Name und Adresse des Betreibers;
 
 e.
 
@@ -73,6 +70,12 @@ handelt;
 AS 2006 5361
 1
 SR 730.01
+2
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+3
+Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+4
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
 
 1
 
@@ -95,12 +98,12 @@ Anlagedaten
 1 Ein Produzent, der Herkunftsnachweise ausstellen lassen will, muss zuvor die
 
 entsprechende Produktionsanlage von der Ausstellerin erfassen lassen.
-2 Grundlage
+2 Grundlage für die Erfassung der Anlage bilden die Angaben nach Artikel 2 Ab-
 
-für die Erfassung der Anlage bilden die Angaben nach Artikel 2
-Absatz 3 Buchstaben c–f. Die Angaben müssen durch eine für diesen Fachbereich
-akkreditierte Konformitätsbewertungsstelle (Auditor) beglaubigt werden.
-
+satz 3 Buchstaben c–f. Die Angaben müssen durch eine für diesen Fachbereich
+akkreditierte Konformitätsbewertungsstelle (Auditor) beglaubigt werden. Eine
+Beglaubigung durch die Betreiberin der Messstelle reicht für Anlagen mit einer
+Anschlussleistung von weniger als 30 kVA und für Anlagen mit bestehenden Verträgen nach Artikel 28a des Energiegesetzes vom 26. Juni 19985, sofern die Betreiberin vom Produzenten rechtlich entflochten ist.6
 3 Der Produzent muss der Ausstellerin jede Änderung der Anlagedaten der betref-
 
 fenden Produktionsanlage unverzüglich melden.
@@ -125,10 +128,7 @@ c.
 
 durch den Auditor.
 
-2 Bei Pumpspeicherkraftwerken muss zusätzlich die für den Pumpbetrieb eingesetzte
-
-Elektrizitätsmenge mitgeteilt werden. Das BFE erlässt Richtlinien über weitere
-Einzelheiten.
+2 ... 7
 3 Bei Anlagen, die zur Produktion von Elektrizität verschiedene Energieträger ein-
 
 setzen (Hybridanlagen), müssen zusätzlich die Anteile der verschiedenen Energieträger mitgeteilt werden.
@@ -138,10 +138,52 @@ a.
 
 bei monatlicher Erfassung jeweils bis Ende des Folgemonats;
 
-b.
+b.8
 
-bei nichtmonatlicher Erfassung jeweils bis Ende April des Folgejahres.
+bei quartalsweiser Erfassung jeweils bis Ende des Folgequartals;
 
+c.9 bei jährlicher Erfassung jeweils bis Ende April des Folgejahres.
+5
+6
+7
+8
+9
+
+2
+
+SR 730.0
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Eingefügt durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+
+Nachweis der Produktionsart und Herkunft von Elektrizität
+
+Art. 4a10
+
+730.010.1
+
+Bestimmung der produzierten Elektrizitätsmenge beim Einsatz
+von Pumpen
+
+1 Setzt ein Wasserkraftwerk Pumpen ein, um Wasser für die spätere Elektrizitäts-
+
+erzeugung zur Verfügung zu stellen, so muss die produzierte Elektrizitätsmenge wie
+folgt berechnet werden: Die für den Pumpbetrieb aufgewendete Elektrizitätsmenge
+ist mit einem Wirkungsgrad von 83 Prozent zu multiplizieren und das Ergebnis von
+der eingespeisten Elektrizitätsmenge abzuziehen.
+2 Allfällige negative Resultate aus der Vorperiode müssen zusätzlich abgezogen
+
+werden.
+3 Ist der Wirkungsgrad im Jahresdurchschnitt geringer als 83 Prozent, so kann der
+
+Produzent beim BFE die Verwendung eines tieferen Wirkungsgrades beantragen.
+Dazu muss er den tieferen Wert mit einer von unabhängiger Stelle durchgeführten
+Studie nachweisen. Der Wert muss so hoch angesetzt sein, dass bei der Erfassung
+der Herkunftsnachweise in jedem Fall nur diejenige Elektrizitätsmenge berücksichtigt wird, die auf die natürlichen Zuflüsse zurückzuführen ist.
+4 Über die Verwendung eines höheren Wirkungsgrads kann der Produzent selbst
+
+entscheiden.
 Art. 5
 
 Ausstellerin
@@ -149,14 +191,7 @@ Ausstellerin
 1 Die Ausstellerin erfasst und bewirtschaftet die für die Erfassung und Ausstellung
 
 des Herkunftsnachweises notwendigen Daten.
-2 Sie führt eine Datenbank mit allen Angaben, die für die Erfassung und Bewirtschaftung der Daten sowie die Erfassung, Ausstellung, Überwachung der Weitergabe und Löschung der Herkunftsnachweise notwendig sind.
-
-2
-
-Nachweis der Produktionsart und Herkunft von Elektrizität
-
-730.010.1
-
+2 Sie führt eine Datenbank mit allen Angaben, die für die Erfassung und Bewirtschaftung der Daten sowie die Erfassung, Ausstellung, Überwachung der Weitergabe und Sperrung der Herkunftsnachweise notwendig sind.11
 3 Sie muss für jede kWh einen Herkunftsnachweis in der Datenbank erfassen.
 4 Sie stellt auf Verlangen Herkunftsnachweise als schriftliches oder als elektroni-
 
@@ -167,20 +202,26 @@ Schweiz.
 6 Sie stellt sicher, dass für die mit einem bestimmten Herkunftsnachweis beschei-
 
 nigte Elektrizitätsmenge keine weiteren Herkunftsnachweise ausgestellt werden.
-7 Sie
-
-muss den Herkunftsnachweis in der Datenbank löschen, wenn er für die
-Stromkennzeichnung gemäss Artikel 1a EnV verwendet oder als schriftliches oder
-elektronisches Dokument nach Absatz 4 ausgestellt wird.
-
-8 Sie stellt sicher, dass Herkunftsnachweise, welche elektronisch ins Ausland wei-
-
-tergegeben werden, für die weitere Verwendung in der Schweiz gesperrt sind.
+7 und 8 ... 12
 9 Sie führt alle Tätigkeiten kostengünstig und transparent durch. Das BFE überwacht
 
 und kontrolliert diese Tätigkeiten sowie die anfallenden Kosten. Die Ausstellerin
 muss dem BFE alle dafür notwendigen Unterlagen und Informationen zur Verfügung stellen.
+
+10
+11
+12
+
+Eingefügt durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Fassung gemäss Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+Aufgehoben durch Ziff. I der V des UVEK vom 18. März 2008 (AS 2008 1221).
+
+3
+
+730.010.1
 Art. 6
+
+Energie
 
 Übergangsbestimmung
 
@@ -192,10 +233,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 20. Dezember 2006 in Kraft.
 
-3
-
-730.010.1
-
 4
-
-Energie
