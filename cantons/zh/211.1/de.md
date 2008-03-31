@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/211.1-059.html"
+version: "2008-04-01"
+source: "https://zh.odat.ch/cc/211.1-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -345,7 +345,7 @@ Das Obergericht stellt den Generalsekretär, dessen Stellvertreter, die Gerichts
 
 <sup>1</sup> Das Obergericht entscheidet als Zivilgericht über die nach dem Gesetz zulässigen Berufungen, Rekurse und Nichtigkeitsbeschwerden gegen Entscheide der Arbeitsgerichte, der Mietgerichte, der Bezirksgerichte und der Schiedsgerichte sowie gegen Entscheide der Einzelrichter am Bezirksgericht, am Mietgericht und am Arbeitsgericht. Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes[^12], sofern die Streitigkeit ein privatrechtliches Arbeitsverhältnis betrifft.[^13]
 
-<sup>2</sup> Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss Bundesgesetz über das Urheberrecht und verwandte Schutzrechte[^33] sowie gemäss Bundesgesetz über den Schutz von Topographien von Halbleitererzeugnissen[^34]. Über Begehren im Sinne von § 222 Ziffern 2 und 3 ZPO[^35] entscheidet der Präsident oder ein von ihm bezeichnetes Mitglied als Einzelrichter im summarischen Verfahren.
+<sup>2</sup> Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss Bundesgesetz über das Urheberrecht und verwandte Schutzrechte[^33] sowie gemäss Bundesgesetz über den Schutz von Topographien von Halbleitererzeugnissen[^34]. Über Begehren im Sinne von § 222 Ziffern 2 und 3 ZPO[^23] entscheidet der Präsident oder ein von ihm bezeichnetes Mitglied als Einzelrichter im summarischen Verfahren.
 
 <sup>3</sup> Erreicht in Streitigkeiten um vermögensrechtliche Ansprüche der Streitwert Fr. 30 000, können die Parteien, bevor die Klage beim Bezirksgericht oder beim Einzelrichter im beschleunigten Verfahren rechtshängig wird, schriftlich vereinbaren, dass an deren Stelle das Obergericht als erste Instanz zu entscheiden hat.[^14]
 
@@ -353,14 +353,14 @@ Das Obergericht stellt den Generalsekretär, dessen Stellvertreter, die Gerichts
 
 <sup>1</sup> Das Obergericht behandelt die Strafsachen, welche die Strafprozessordnung[^27] ihm zuweist.
 
-<sup>2</sup> Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über die Internationale Rechtshilfe[^36].
+<sup>2</sup> Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über die Internationale Rechtshilfe[^35].
 
 ###### § 44a[^22] d. Als Rechtsmittelinstanz gegen Entscheide von Verwaltungsbehörden
 
 Das Obergericht behandelt Rekurse gegen
 
-- 1. familienrechtliche Entscheide der Bezirksräte (§ 56 b EG zum ZGB[^23]);
-- 2. Verfügungen der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB[^23]).
+- 1. familienrechtliche Entscheide der Bezirksräte (§ 56 b EG zum ZGB[^36]);
+- 2. Verfügungen der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB[^36]).
 
 ###### § 45 Besondere Jugendkammer
 
@@ -468,7 +468,7 @@ Das Obergericht wählt mit der Bestellung seiner Kammern die von ihm abzuordnend
 - 2. alle im Bundesgesetz über die Anlagefonds[^44] vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
 - 3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz[^45].
 
-<sup>2</sup> Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung[^35] entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
+<sup>2</sup> Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung[^23] entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
 
 ###### § 62 b. Handelsgeschäfte
 
@@ -500,7 +500,7 @@ Wenn mehrere Personen gemeinsam klagen wollen oder gemeinsam eingeklagt werden s
 
 <sup>1</sup> Das Kassationsgericht besteht aus mindestens sieben Mitgliedern. Der Kantonsrat kann diese Zahl erhöhen. Er bestimmt die Zahl der Ersatzrichter.
 
-<sup>2</sup> Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die Mitglieder und die Ersatzrichter des Kassationsgerichts.[^36]
+<sup>2</sup> Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die Mitglieder und die Ersatzrichter des Kassationsgerichts.[^35]
 
 ###### § 67[^32] Besetzung
 
@@ -798,7 +798,7 @@ Braucht ein Einzelrichter wegen des Ausstands einen ausserordentlichen Stellvert
 
 <sup>2</sup> Die Beschwerde ist schriftlich einzureichen und hat einen Antrag und eine Begründung zu enthalten. Wenn sie sich nicht sofort als unbegründet erweist, wird sie dem betroffenen Gericht oder Angestellten[^11] zur Vernehmlassung und weitern beteiligten Personen zur schriftlichen Beantwortung zugestellt.
 
-<sup>3</sup> Der Sachverhalt wird von Amtes wegen untersucht. Im Übrigen finden die Vorschriften der Zivilprozessordnung[^35], insbesondere über das Beweisverfahren, sinngemäss Anwendung.
+<sup>3</sup> Der Sachverhalt wird von Amtes wegen untersucht. Im Übrigen finden die Vorschriften der Zivilprozessordnung[^23], insbesondere über das Beweisverfahren, sinngemäss Anwendung.
 
 ###### § 110 Weiterzug
 
@@ -1516,9 +1516,17 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 
 <sup>1</sup> Die Verwaltungskommission der Gerichte bereitet die Geschäfte des Plenarausschusses vor und stellt diesem Antrag.
 
-<sup>2</sup> Sie besorgt den Verkehr mit dem Kantonsrat und dem Regierungsrat in Geschäften, welche die kantonale Justiz als Ganzes betreffen, sowie im Zusammenhang mit dem Voranschlag.
+<sup>2</sup> Sie besorgt den Verkehr mit dem Kantonsrat und dem Regierungsrat in Geschäften, welche die kantonale Justiz als Ganzes betreffen.[^65]
 
 <sup>3</sup> Sie kann bei Einstimmigkeit zu Geschäften, namentlich zu Gesetzesentwürfen, welche für die kantonale Justiz als Ganzes von Bedeutung sind, Stellung nehmen.
+
+###### § 217[^66] Controlling und Rechnungslegung, Ausgabenbewilligung
+
+<sup>1</sup> Die Gerichte sind dem Gesetz über Controlling und Rechnungslegung (CRG)[^67] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+
+<sup>2</sup> Das Obergericht, das Kassationsgericht, das Verwaltungsgericht und das Sozialversicherungsgericht führen je eine eigene Rechnung. Sie unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss der Rechnung.
+
+<sup>3</sup> Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^67] gelten sinngemäss.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 46, 209 und GS II, 3.
@@ -1542,7 +1550,7 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 [^20]: SR 281.1.
 [^21]: Fassung gemäss G vom 7. Dezember 1986 (OS 50, 111). In Kraft seit 1. Juli 1987 (OS 50, 115).
 [^22]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
-[^23]: LS 230.
+[^23]: LS 271.
 [^24]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^25]: SR 311.0.
 [^26]: Fassung gemäss Gewaltschutzgesetz vom 19. Juni 2006 (OS 61, 445; ABl 2005, 762). In Kraft seit 1. April 2007.
@@ -1554,8 +1562,8 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 [^32]: Fassung gemäss EG zum Opferhilfegesetz vom 25. Juni 1995 (OS 53, 225). In Kraft seit 1. Januar 1996 (OS 53, 251).
 [^33]: SR 231.1.
 [^34]: SR 231.2.
-[^35]: LS 271.
-[^36]: SR 351.1.
+[^35]: SR 351.1.
+[^36]: LS 230.
 [^37]: LS 212.51.
 [^38]: Fassung gemäss G vom 3. März 1991 (OS 51, 456). In Kraft seit 1. Januar 1992 (OS 51, 460).
 [^39]: SR 232.14.
@@ -1584,12 +1592,14 @@ Gerichtsübergreifende Justizverwaltungsorgane sind:
 [^62]: LS 211.11; LS 211.12; LS 323.1.
 [^63]: Fassung gemäss Gesetz über die Verzugszinsen für öffentlichrechtliche Forderungen vom 17. Juni 2002 (OS 57, 277; ABl 2001, 1308). In Kraft seit 1. Juli 2003 (OS 58, 80).
 [^64]: Eingefügt durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^65]: Eingefügt durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit 1. Januar 1985 (OS 49, 140).
-[^66]: Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit 1. Januar 1985 (OS 49, 140).
-[^67]: Eingefügt durch V über die gerichtliche Beurteilung im Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
-[^68]: Eingefügt durch G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
-[^69]: Eingefügt durch G vom 12. März 1995 (OS 53, 165). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^70]: Eingefügt durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
-[^71]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^72]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^73]: Aufgehoben durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+[^65]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^66]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^67]: LS 611.
+[^68]: Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit 1. Januar 1985 (OS 49, 140).
+[^69]: Eingefügt durch V über die gerichtliche Beurteilung im Personen- und Familienrecht vom 17. März 1993 (OS 52, 410).
+[^70]: Eingefügt durch G vom 12. Juni 1994 (OS 52, 809). In Kraft seit 1. Januar 1995 (OS 52, 989).
+[^71]: Eingefügt durch G vom 12. März 1995 (OS 53, 165). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^72]: Eingefügt durch G vom 24. September 1995 (OS 53, 271). In Kraft seit 1. Januar 1996 (OS 53, 301).
+[^73]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+[^74]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^75]: Aufgehoben durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
