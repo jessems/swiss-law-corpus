@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convention du 2 février 1971 relative aux zones humides d'importance internationale particulièrement comme habitats des oiseaux d'eau"
 lang: "fr"
-version: "2006-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20060908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20060908-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 juin 19752
 Instrument de ratification déposé par la Suisse le 16 janvier 1976
 Entrée en vigueur pour la Suisse le 16 mai 1976
 
-(Etat le 31 octobre 2006)
+(Etat le 1er avril 2008)
 
 Les Parties contractantes,
 Reconnaissant l’interdépendance de l’homme et de son environnement,
@@ -363,7 +363,7 @@ lequel exemplaire sera confié au Dépositaire qui en délivrera des copies cert
 conformes à toutes les Parties contractantes.17
 (Suivent les signatures)
 
-Champ d’application le 8 septembre 200618
+Champ d’application le 1er avril 200818
 Etats parties
 
 Ratification
@@ -518,7 +518,7 @@ Entrée en vigueur
 Nouvelle teneur selon l’art. 2 du prot. du 3 déc. 1982, en vigueur pour la Suisse depuis le
 1er oct. 1986 (RS 0.451.451).
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.451.45
 
@@ -549,6 +549,7 @@ Croatie
 Danemark
 Djibouti
 El Salvador
+Emirats arabes unis
 Equateur
 Espagne
 Estonie
@@ -568,13 +569,12 @@ Iles Marshall
 Inde
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
 Italie
 Jamaïque
-Japon
-Jordanie
 
 18 juillet
 27 juillet
@@ -592,6 +592,7 @@ Jordanie
 2 septembre
 22 novembre
 22 janvier
+29 août
 7 septembre
 4 mai
 29 mars
@@ -611,13 +612,12 @@ Jordanie
 1er octobre
 8 avril
 23 juin
+17 octobre
 15 novembre
 2 décembre
 12 novembre
 14 décembre
 7 octobre
-17 juin
-10 janvier
 
 Entrée en vigueur
 
@@ -637,6 +637,7 @@ Entrée en vigueur
 1977 A
 2002 A
 1999
+2007 A
 1990 A
 1982 A
 1994
@@ -656,13 +657,12 @@ Entrée en vigueur
 1981 A
 1992 A
 1975
+2007 A
 1984
 1977 A
 1996
 1976
 1997 A
-1980 A
-1977 A
 
 18 novembre
 27 novembre
@@ -680,6 +680,7 @@ Entrée en vigueur
 2 janvier
 22 mars
 22 mai
+29 décembre
 7 janvier
 4 septembre
 29 juillet
@@ -699,13 +700,12 @@ Entrée en vigueur
 1er février
 8 août
 21 décembre
+17 février
 15 mars
 2 avril
 12 mars
 14 avril
 7 février
-17 octobre
-10 mai
 
 2005
 1981
@@ -723,6 +723,7 @@ Entrée en vigueur
 1978
 2003
 1999
+2007
 1991
 1982
 1994
@@ -742,13 +743,12 @@ Entrée en vigueur
 1982
 1992
 1975
+2008
 1985
 1978
 1997
 1977
 1998
-1980
-1977
 9
 
 0.451.45
@@ -764,6 +764,9 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Japon
+Jordanie
+Kazakhstan
 Kenya
 Lesotho
 Lettonie
@@ -785,6 +788,7 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -802,11 +806,10 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
 
+17 juin
+10 janvier
+2 janvier
 5 juin
 1er juillet
 25 juillet
@@ -828,6 +831,7 @@ Philippines
 20 juin
 20 août
 8 décembre
+26 avril
 3 août
 17 novembre
 23 août
@@ -845,15 +849,14 @@ Philippines
 16 mars
 7 juin
 23 mai
-23 mai
-1er janvier
-30 mars
-8 juillet
 
 10
 
 Entrée en vigueur
 
+1980 A
+1977 A
+2007 A
 1990 A
 2004 A
 1995 A
@@ -875,6 +878,7 @@ Entrée en vigueur
 2000 A
 1997
 1997 A
+2007 S
 2004 A
 2004 A
 1995 A
@@ -892,11 +896,10 @@ Entrée en vigueur
 1993 A
 1995
 1980
-1980
-1986
-1992
-1994 A
 
+17 octobre
+10 mai
+2 mai
 5 octobre
 1er novembre
 25 novembre
@@ -918,6 +921,7 @@ Entrée en vigueur
 20 octobre
 20 décembre
 8 avril
+3 juin
 3 décembre
 17 mars
 23 décembre
@@ -935,11 +939,10 @@ Entrée en vigueur
 16 juillet
 7 octobre
 23 septembre
-23 septembre
-1er janvier
-30 mars
-8 novembre
 
+1980
+1977
+2007
 1990
 2004
 1995
@@ -961,6 +964,7 @@ Entrée en vigueur
 2000
 1997
 1998
+2006
 2004
 2005
 1995
@@ -978,10 +982,6 @@ Entrée en vigueur
 1993
 1995
 1980
-1980
-1986
-1992
-1994
 
 0.451.45
 
@@ -996,6 +996,14 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Antilles néerlandaises
+23 mai
+Aruba
+1er janvier
+Pérou
+30 mars
+Philippines
+8 juillet
 Pologne
 22 novembre
 Portugal
@@ -1029,8 +1037,8 @@ Iles Falkland et dépendances
 Sandwich du Sud)
 5 janvier
 Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
 5 janvier
+Henderson et Pitcairn)
 Iles Turques et Caïques
 5 janvier
 Iles Vierges britanniques
@@ -1043,8 +1051,8 @@ Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)
 5 janvier
 Territoire britannique de
-l’Océan Indien
 8 septembre
+l’Océan Indien
 Russie
 11 octobre
 Rwanda
@@ -1053,6 +1061,8 @@ Sainte-Lucie
 19 février
 Samoa
 6 octobre
+Sao Tomé-et-Principe
+21 août
 Sénégal
 11 juillet
 Serbie
@@ -1063,19 +1073,13 @@ Slovaquie
 31 mars
 Slovénie
 5 novembre
-Soudan
-7 janvier
-Sri Lanka
-15 juin
-Suède
-5 décembre
-Suisse
-16 janvier
-Suriname
-22 juillet
 
 Entrée en vigueur
 
+1980
+1986
+1992
+1994 A
 1977 A
 1980
 2005 A
@@ -1091,6 +1095,10 @@ Entrée en vigueur
 1992
 1976
 
+23 septembre
+1er janvier
+30 mars
+8 novembre
 22 mars
 24 mars
 5 avril
@@ -1106,6 +1114,10 @@ Entrée en vigueur
 1er octobre
 5 mai
 
+1980
+1986
+1992
+1994
 1978
 1981
 2006
@@ -1156,48 +1168,36 @@ Entrée en vigueur
 2005 A
 2002 A
 2004 A
+2006 A
 1977 A
 2001 S
 1999 A
 1993 S
 1992 S
-2005 A
-1990 A
-1974 Si
-1976
-1985 A
 
 8 janvier
 11 février
 1er avril
 19 juin
 6 février
+21 décembre
 11 novembre
 27 avril
 13 avril
 1er janvier
 25 juin
-7 mai
-15 octobre
-21 décembre
-16 mai
-22 novembre
 
 1999
 1977
 2006
 2002
 2005
+2006
 1977
 1992
 2000
 1993
 1991
-2005
-1990
-1975
-1976
-1985
 11
 
 0.451.45
@@ -1213,6 +1213,11 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
 Syrie
 Tadjikistan
 Tanzanie
@@ -1226,6 +1231,11 @@ Uruguay
 Vietnam
 Zambie
 
+7 janvier
+15 juin
+5 décembre
+16 janvier
+22 juillet
 5 mars
 18 juillet
 13 avril
@@ -1245,6 +1255,11 @@ a
 
 Entrée en vigueur
 
+2005 A
+1990 A
+1974 Si
+1976
+1985 A
 1998 A
 2001 A
 2000 A
@@ -1258,6 +1273,11 @@ Entrée en vigueur
 1988 A
 1991 A
 
+7 mai
+15 octobre
+21 décembre
+16 mai
+22 novembre
 5 juillet
 18 novembre
 13 août
@@ -1271,6 +1291,11 @@ Entrée en vigueur
 20 janvier
 28 décembre
 
+2005
+1990
+1975
+1976
+1985
 1998
 2001
 2000
