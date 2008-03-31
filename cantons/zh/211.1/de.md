@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125435/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/125438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Anstalten und Stiftungen des privaten und öffentlichen Rechts;
 3. dauernde Leitungs- und Beratungsfunktionen für kommunale,
 kantonale, schweizerische und ausländische Interessengruppen;
 4. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 1
 
@@ -85,8 +85,8 @@ a. Erkenntnisverfahren
 Gericht zuständig ist, endgültig zivilrechtliche Streitigkeiten, deren
 Streitwert Fr. 500 nicht übersteigt.
 2 Er entscheidet ohne Rücksicht auf den Streitwert endgültig die
-Streitigkeiten gemäss Art. 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen vom 24. Juni 190229 und
-Art. 15 des Bundesgesetzes über die Enteignung vom 20. Juni 193027.
+Streitigkeiten gemäss Art. 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen vom 24. Juni 190230 und
+Art. 15 des Bundesgesetzes über die Enteignung vom 20. Juni 193028.
 
 b. Sühnverfahren
 
@@ -132,7 +132,7 @@ Arbeitsverhältnis zwischen Arbeitgeber und Arbeitnehmer, zwischen
 Verleiher und Arbeitnehmer, Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittler und Stellensuchendem sowie Klagen
 von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes2. Ausgenommen sind Streitigkeiten zwischen dem Personal des Bundes, des
 Kantons und der Gemeinden und seinen Arbeitgebern.60
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 3
 
@@ -189,7 +189,7 @@ Gerichtsverfassungsgesetz (GVG)
 keiten der Einzelrichter bei den Bezirksgerichten gemäss §§ 22 und 23
 alle Streitigkeiten aus Miet- und Pachtverhältnissen für Wohn- und
 Geschäftsräume sowie Streitigkeiten aus landwirtschaftlicher Pacht
-gemäss Art. 17 Abs. 2, 26, 28 und 48 des Bundesgesetzes über die landwirtschaftliche Pacht16.
+gemäss Art. 17 Abs. 2, 26, 28 und 48 des Bundesgesetzes über die landwirtschaftliche Pacht17.
 2 Das Mietgericht beurteilt Nichtigkeitsbeschwerden gegen prozessleitende Entscheide der Schlichtungsbehörde sowie gegen deren Endentscheide, die nicht in der Sache selbst erfolgen.
 3 Mit den Klagen betreffend Streitigkeiten aus Miet- und Pachtverhältnissen über Wohn- und Geschäftsräume können Nebenbegehren
 verbunden werden über Sachen, die der Vermieter zusammen mit diesen Räumen dem Mieter zum Gebrauch überlässt.
@@ -200,7 +200,7 @@ beim Entscheid über die Anfechtung der Kündigung oder die Erstreckung des Miet
 5 Die Parteien sind berechtigt, in die Zuständigkeit des Mietgerichts
 fallende Streitigkeiten durch schriftliche Vereinbarung vor die ordentlichen Gerichte oder, wenn die Voraussetzungen erfüllt sind, vor
 das Arbeitsgericht, das Handelsgericht oder, unter Vorbehalt von
-Art. 274 c OR15, ein Schiedsgericht zu bringen. Der Ausschluss des
+Art. 274 c OR16, ein Schiedsgericht zu bringen. Der Ausschluss des
 Mietgerichts kann jedoch nicht zum voraus vereinbart werden. Die ordentlichen Gerichte oder, wenn die Voraussetzungen erfüllt sind, das
 Arbeitsgericht oder das Handelsgericht werden zuständig, wenn der
 Beklagte nicht rechtzeitig die Einrede der Unzuständigkeit erhebt.
@@ -215,7 +215,7 @@ einem oder mehreren Mitgliedern.
 § 20. Als Gerichtsschreiber amtet ein Kanzleibeamter des Be- Gerichtsschreiber
 zirksgerichts.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 5
 
@@ -232,35 +232,35 @@ Fr. 20 000 übersteigt. Die Entscheide sind endgültig, wenn ein Streitwert von 
 2 In Personenstands- und familienrechtlichen Verfahren entscheidet der Einzelrichter über:
 1. Klagen auf Feststellung des Personen- und Familienstandes sowie
 auf Anfechtung des Kindesverhältnisses;
-2.72 Klagen auf Ungültigkeit der Ehe (Art. 106 und 108 ZGB13) und
+2.72 Klagen auf Ungültigkeit der Ehe (Art. 106 und 108 ZGB14) und
 Ungültigkeit der eingetragenen Partnerschaft (Art. 9 und 10 des
-Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]14);
+Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]15);
 3.72 gemeinsame Scheidungs- und Trennungsbegehren (Art. 111, 112
-und 117 ZGB13) sowie gemeinsame Begehren auf gerichtliche
-Auflösung der eingetragenen Partnerschaft (Art. 29 PartG14);
+und 117 ZGB14) sowie gemeinsame Begehren auf gerichtliche
+Auflösung der eingetragenen Partnerschaft (Art. 29 PartG15);
 72
 4. Klagen auf Scheidung und Trennung der Ehe (Art. 114, 115 und
-117 ZGB13) sowie auf gerichtliche Auflösung der eingetragenen
-Partnerschaft (Art. 30 PartG14);
+117 ZGB14) sowie auf gerichtliche Auflösung der eingetragenen
+Partnerschaft (Art. 30 PartG15);
 72
 5. Klagen auf Ergänzung oder Änderung von Entscheiden, soweit
 sie die Folgen einer Scheidung, Trennung oder Ungültigerklärung
 der Ehe oder einer gerichtlichen Auflösung oder Ungültigerklärung der eingetragenen Partnerschaft betreffen, unter Vorbehalt
 der Zuständigkeit der Vormundschaftsbehörde gemäss Art. 134
-Abs. 3 und 4 ZGB13;
+Abs. 3 und 4 ZGB14;
 72
-6. Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB13) oder zur Eintragung der Partnerschaft (Art. 3 Abs. 2 PartG14).
+6. Klagen der entmündigten Person auf Zustimmung zur Eheschliessung (Art. 94 Abs. 2 ZGB14) oder zur Eintragung der Partnerschaft (Art. 3 Abs. 2 PartG15).
 
 b. Beschleunigtes Verfahren
 
 § 22.45 1 Der Einzelrichter entscheidet im beschleunigten Verfahren ohne Rücksicht auf den Streitwert die nachstehenden Betreibungsund Konkursstreitigkeiten:
 1.
 2. Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284
-SchKG24) und Klagen Dritter, welche auf Grund von Art. 273
-OR15 die Herausgabe von Retentionsgegenständen verlangen;
-3. Widerspruchsklagen (Art. 107, 108 SchKG24) sowie Klagen über
+SchKG25) und Klagen Dritter, welche auf Grund von Art. 273
+OR16 die Herausgabe von Retentionsgegenständen verlangen;
+3. Widerspruchsklagen (Art. 107, 108 SchKG25) sowie Klagen über
 die Lasten auf einer zu versteigernden Liegenschaft (Art. 140
-Abs. 2 SchKG24);
+Abs. 2 SchKG25);
 
 6
 
@@ -269,15 +269,15 @@ Gerichtsverfassungsgesetz (GVG)
 211.1
 
 4.72 Klagen über den Anschluss von Ehegatten, eingetragenen Partnerinnen und Partnern, Kindern, Mündeln, Verbeiständeten und
-Pfründern an eine Pfändung (Art. 111 SchKG24) sowie Einsprachen des Ehegatten, der eingetragenen Partnerin oder des
+Pfründern an eine Pfändung (Art. 111 SchKG25) sowie Einsprachen des Ehegatten, der eingetragenen Partnerin oder des
 eingetragenen Partners und von Kindern des Schuldners gegen
 die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
-5. Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplans (Art. 148, 157 SchKG24);
+5. Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplans (Art. 148, 157 SchKG25);
 6. Klagen auf Bestreitung oder Feststellung neuen Vermögens
-(Art. 265 a Abs. 4 SchKG24);
+(Art. 265 a Abs. 4 SchKG25);
 7. Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplans im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251, 321
-SchKG24);
-8. Negative Feststellungsklage gemäss Art. 85 a SchKG24.
+SchKG25);
+8. Negative Feststellungsklage gemäss Art. 85 a SchKG25.
 2 Die Entscheide im beschleunigten Verfahren sind endgültig,
 wenn der Streitwert Fr. 800034 nicht übersteigt.
 § 22 a.56 Der Einzelrichter entscheidet im einfachen und raschen c. Einfaches
@@ -285,12 +285,12 @@ und rasches
 Verfahren
 Verfahren
 1. im Rahmen der fürsorgerischen Freiheitsentziehung über Begehren um gerichtliche Beurteilung der Einweisung, der Ablehnung
-des Entlassungsgesuches, der Zurückbehaltung oder der Rückversetzung in die Anstalt (Art. 314 a, 397 a–397 f, 405 a, 406 ZGB13
-und § 117 i EG zum ZGB9);
+des Entlassungsgesuches, der Zurückbehaltung oder der Rückversetzung in die Anstalt (Art. 314 a, 397 a–397 f, 405 a, 406 ZGB14
+und § 117 i EG zum ZGB10);
 2. Klagen auf Festsetzung und Änderung von Unterhaltsbeiträgen an
-das Kind (Art. 279 und 286 Abs. 2 und 3 ZGB13);
+das Kind (Art. 279 und 286 Abs. 2 und 3 ZGB14);
 3. Klagen aus der Pflicht zur Verwandtenunterstützung (Art. 329
-ZGB13).
+ZGB14).
 § 23. 1 Der Einzelrichter behandelt die im summarischen Verfah- d. Summariren zu erledigenden Geschäfte sowie die Rechtshilfebegehren in Zivil- sches Verfahren
 und Rechtshilfe
 und Ehrverletzungssachen.
@@ -300,7 +300,7 @@ dringliche Verfügungen erlassen.
 halt der Zuständigkeit einer anderen richterlichen Behörde
 1.63 Übertretungen;
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 7
 
@@ -311,9 +311,9 @@ Gerichtsverfassungsgesetz (GVG)
 2.69 erstinstanzlich Verbrechen und Vergehen, wenn eine Freiheitsstrafe von höchstens sechs Monaten, eine Geldstrafe von höchstens 180 Tagessätzen oder die Leistung gemeinnütziger Arbeit,
 allenfalls verbunden mit einer Busse, beantragt wird und er auch
 bei Anordnung einer Gesamtstrafe im Sinne von Art. 46 Abs. 1
-StGB25 keine schwerere Strafe für angemessen hält.
+StGB26 keine schwerere Strafe für angemessen hält.
 2 Der Einzelrichter darf jedoch keine Massnahme im Sinne von
-Art. 59 Abs. 3, Art. 61 und Art. 64 StGB25 anordnen.69
+Art. 59 Abs. 3, Art. 61 und Art. 64 StGB26 anordnen.69
 3 Hält er eine Strafe oder Massnahme für angezeigt, die er nicht
 aussprechen darf, so überweist er die Akten dem Bezirksgericht. Eine
 Rückweisung findet nicht statt.
@@ -330,11 +330,11 @@ regelt seinen Einsatz in einer Verordnung.
 3 Das Obergericht kann den Einzelrichter in seiner Funktion als
 Haftrichter auch als Ersatzrichter für das ganze Kantonsgebiet einsetzen.
 4 Der Haftrichter des Bezirksgerichts Zürich entscheidet, wo das
-Bundesrecht12 die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht.
+Bundesrecht13 die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht.
 
 g. Friedensbürgschaft37
 
-§ 25.69 Die Friedensbürgschaft (Art. 66 StGB25) kann von jedem
+§ 25.69 Die Friedensbürgschaft (Art. 66 StGB26) kann von jedem
 Gericht bei der Beurteilung von Verbrechen und Vergehen angeordnet werden. Kommt sie als selbstständige Massnahme in Betracht, ist
 der Einzelrichter dafür zuständig.
 F. Die Bezirksgerichte
@@ -388,7 +388,7 @@ gerichts, wenn der Angeklagte zur Zeit der Tat das zwanzigste Alters- Geschworen
 Angehörigen anderer Altersstufen verübt wurde und eine Abtrennung
 unzweckmässig wäre.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 9
 
@@ -469,7 +469,7 @@ dem Gesetz zulässigen Berufungen, Rekurse und Nichtigkeitsbeschwer- Zivilgerich
 den gegen Entscheide der Arbeitsgerichte, der Mietgerichte, der Bezirksgerichte und der Schiedsgerichte sowie gegen Entscheide der Einzelrichter am Bezirksgericht, am Mietgericht und am Arbeitsgericht.
 Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2, sofern die Streitigkeit ein privatrechtliches Arbeitsverhältnis betrifft.60
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 11
 
@@ -478,9 +478,9 @@ Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide 
 Gerichtsverfassungsgesetz (GVG)
 
 2 Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss
-Bundesgesetz über das Urheberrecht und verwandte Schutzrechte17
+Bundesgesetz über das Urheberrecht und verwandte Schutzrechte18
 sowie gemäss Bundesgesetz über den Schutz von Topographien von
-Halbleitererzeugnissen18. Über Begehren im Sinne von § 222 Ziffern 2
+Halbleitererzeugnissen19. Über Begehren im Sinne von § 222 Ziffern 2
 und 3 ZPO10 entscheidet der Präsident oder ein von ihm bezeichnetes
 Mitglied als Einzelrichter im summarischen Verfahren.
 3 Erreicht in Streitigkeiten um vermögensrechtliche Ansprüche der
@@ -495,7 +495,7 @@ Strafgericht
 § 44.44 1 Das Obergericht behandelt die Strafsachen, welche die
 Strafprozessordnung11 ihm zuweist.
 2 Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über
-die Internationale Rechtshilfe26.
+die Internationale Rechtshilfe27.
 
 d. Als Rechtsmittelinstanz
 gegen Entscheide von
@@ -567,7 +567,7 @@ begehren und Erläuterungsgesuche entscheidet der Gerichtshof.
 besorgt. Im Falle der Verhinderung eines Kanzleibeamten des Obergerichts kann als Gerichtsschreiber des Geschworenengerichts ein Gerichtsschreiber oder Substitut eines Bezirksgerichts bezeichnet werden.
 § 55.37
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 Das Obergericht bestimmt Zeit und Ort der Sitzungen.
 
@@ -581,7 +581,7 @@ Zuständigkeit
 Gerichtsverfassungsgesetz (GVG)
 
 § 56.44 Das Geschworenengericht beurteilt folgende Verbrechen
-und Vergehen des Schweizerischen Strafgesetzbuches25:
+und Vergehen des Schweizerischen Strafgesetzbuches26:
 1. vorsätzliche Tötung . . . . . . . . . . . . . . . . . . . Art. 111
 2. Mord . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Art. 112
 3. Totschlag . . . . . . . . . . . . . . . . . . . . . . . . . . . . Art. 113
@@ -633,13 +633,13 @@ Gerichtsverfassungsgesetz (GVG)
 
 § 61.44 1 Das Handelsgericht entscheidet ohne Rücksicht auf den Zuständigkeit
 Streitwert und die Eintragung der Parteien im Handelsregister
-a. Aus Bundes1. alle in den Bundesgesetzen betreffend die Erfindungspatente21, die recht
-gewerblichen Muster und Modelle20, den Schutz von Marken und
-Herkunftsangaben19, den Sortenschutz22 sowie die Kartelle und
-ähnliche Organisationen23 vorgesehenen oder den Gebrauch einer
+a. Aus Bundes1. alle in den Bundesgesetzen betreffend die Erfindungspatente22, die recht
+gewerblichen Muster und Modelle21, den Schutz von Marken und
+Herkunftsangaben20, den Sortenschutz23 sowie die Kartelle und
+ähnliche Organisationen24 vorgesehenen oder den Gebrauch einer
 Geschäftsfirma betreffenden Zivilklagen;
-2. alle im Bundesgesetz über die Anlagefonds30 vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
-3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz28.
+2. alle im Bundesgesetz über die Anlagefonds31 vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
+3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz29.
 2 Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung10 entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
 § 62. 1 Das Handelsgericht entscheidet alle Zivilprozesse zwischen b. HandelsParteien, die als Firmen im Handelsregister eingetragen sind, sofern geschäfte
 sich der Streit auf das von einer Partei betriebene Gewerbe oder auf
@@ -663,7 +663,7 @@ schriftlich vereinbaren, dass
 Zuständigkeit des Handelsgerichts ausreichenden Streitwert anstelle des Bezirksgerichts, des Arbeitsgerichts, des Mietgerichts
 oder des Einzelrichters im beschleunigten Verfahren vom Handelsgericht behandelt werden sollen, auch wenn im Übrigen nicht alle
 Voraussetzungen nach § 62 gegeben sind;
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 15
 
@@ -688,7 +688,7 @@ Bestand
 § 66. 1 Das Kassationsgericht besteht aus mindestens sieben Mitgliedern. Der Kantonsrat kann diese Zahl erhöhen. Er bestimmt die
 Zahl der Ersatzrichter.
 2 Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die
-Mitglieder und die Ersatzrichter des Kassationsgerichts.26
+Mitglieder und die Ersatzrichter des Kassationsgerichts.27
 
 Besetzung
 
@@ -726,7 +726,7 @@ L. Ergänzende Vorschriften
 Rechtsprechung neue Aufgaben, so kann der Kantonsrat unter den Kantonsrates
 bestehenden Behörden die zuständige Instanz bestimmen.
 § 71. Der Regierungsrat kann im Rahmen von Art. 397bis Abs. 1 Kompetenz des
-lit. d StGB25 durch Verordnung Vorschriften erlassen, die sich auch auf Regierungsrates
+lit. d StGB26 durch Verordnung Vorschriften erlassen, die sich auch auf Regierungsrates
 die Zuständigkeit beziehen, soweit der Bundesrat keine Bestimmungen aufstellt.
 
 II. Abschnitt: Bestand und Zuständigkeit der Strafverfolgungsbehörden63
@@ -752,7 +752,7 @@ Verbrechen
 2. bei Privatstrafklagen von besonderen Untersuchungsrichtern, die und Vergehen
 durch die Gerichte bezeichnet werden.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 17
 
@@ -792,7 +792,7 @@ Soziale
 Betreuung
 
 § 79.69 Die für das Justizwesen zuständige Direktion stellt die
-soziale Betreuung im Sinne von Art. 96 StGB25 sicher.
+soziale Betreuung im Sinne von Art. 96 StGB26 sicher.
 B. Die Staatsanwaltschaften63
 
 Organisation
@@ -848,7 +848,7 @@ Regierungsrat zu bestimmenden Anzahl von Oberstaatsanwälten.
 2 Der Amtssitz der Oberstaatsanwaltschaft ist Zürich.
 3 Der Regierungsrat erlässt für die Organisation und Geschäftsführung der Oberstaatsanwaltschaft eine Verordnung.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 19
 
@@ -937,7 +937,7 @@ Auftrag gegeben hat;
 4. wenn er von einer Partei oder einem Dritten im Zusammenhang
 mit dem Verfahren ein Geschenk oder einen andern ihm nicht gebührenden Vorteil annahm oder sich versprechen liess.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 21
 
@@ -1033,7 +1033,7 @@ Grunde liegt.
 erhobenen oder damals als unzulässig oder unbegründet verworfenen
 Rügen tritt die Kassationsinstanz in der gleichen Sache nicht mehr ein.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 23
 
@@ -1115,9 +1115,9 @@ a. Im Kanton
 Bewilligung der zuständigen ausserkantonalen Behörde. Die Amts- des Kantons
 handlungen erfolgen nach zürcherischem Recht, soweit nicht das am
 Ort ihrer Vornahme geltende Recht seine Beachtung verlangt.
-2 Für Strafsachen bleibt Art. 355 StGB25 vorbehalten.
+2 Für Strafsachen bleibt Art. 355 StGB26 vorbehalten.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 25
 
@@ -1134,7 +1134,7 @@ Amtshandlungen
 § 114. 1 Behörden anderer Kantone haben für Amtshandlungen
 auf dem Gebiet des Kantons Zürich in Zivilsachen eine Bewilligung
 des Obergerichtspräsidenten einzuholen. In Strafsachen erteilt der
-Obergerichtspräsident den Gerichten und der Leitende Oberstaatsanwalt den Untersuchungs- und Strafvollzugsbehörden anderer Kantone die Bewilligung nach Art. 355 StGB25.63
+Obergerichtspräsident den Gerichten und der Leitende Oberstaatsanwalt den Untersuchungs- und Strafvollzugsbehörden anderer Kantone die Bewilligung nach Art. 355 StGB26.63
 2 Mit Zustimmung der zuständigen Bundesbehörde können auch
 Amtshandlungen ausländischer Behörden bewilligt werden, wenn
 wichtige Gründe es erfordern und nicht schutzwürdige Interessen der
@@ -1150,7 +1150,7 @@ wenn die Rechtshilfehandlung in den Aufgabenbereich der zürcherischen Gerichte 
 Behörden gegenüber bleibt § 116 vorbehalten.
 2 Die Rechtshilfe kann von der Leistung eines Kostenvorschusses
 oder einer Kostengutsprache abhängig gemacht werden. Vorbehalten
-bleibt Art. 354 StGB25.
+bleibt Art. 354 StGB26.
 
 c. Besondere
 Bestimmungen
@@ -1216,7 +1216,7 @@ Wirkung von Rechtsmitteln entscheiden sowie bei Rückzug, Anerkennung oder Vergl
 4 Erhebt eine Partei innert zehn Tagen von der schriftlichen Mitteilung an Einsprache, entscheidet das Gericht; die Einsprache soll
 kurz begründet werden.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 27
 
@@ -1310,9 +1310,9 @@ Entscheide sind bei allen Gerichten öffentlich, am Obergericht und am Verhandlu
 Kassationsgericht auch die Urteilsberatungen. Bild- und Tonaufnahmen sind unzulässig.
 2 Nicht öffentlich sind die Prozesse in Familienrechtssachen sowie
 solche in Anwendung des Partnerschaftsgesetzes vom 18. Juni 2004
-(PartG)14.72
+(PartG)15.72
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 29
 
@@ -1399,7 +1399,7 @@ eine Hilfsperson führen lassen.56
 4 Die schriftliche Zusammenfassung der Ergebnisse der Kinderanhörung gemäss § 141 Abs. 2 erfolgt durch die Person, welche die
 Anhörung durchgeführt hat.55
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 31
 
@@ -1502,7 +1502,7 @@ beglaubigt.
 § 154. 1 Die Ausfertigung des Protokolls bildet Beweis für die Beweiskraft und
 Berichtigung
 Richtigkeit der darin enthaltenen Verurkundungen.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 33
 
@@ -1561,7 +1561,7 @@ c. als Dispositiv:
 den Entscheid in der Sache selbst, die Festsetzung der Gebühren sowie den Entscheid über die Tragung der Kosten
 und der Entschädigung;
 10 a.72 bei einer Ehescheidung oder Ehetrennung oder bei der
-Auflösung einer eingetragenen Partnerschaft die Vereinbarung über die Scheidungs-, Trennungs- oder Auflösungsfolgen sowie die Angaben gemäss Art. 143 ZGB13 über die
+Auflösung einer eingetragenen Partnerschaft die Vereinbarung über die Scheidungs-, Trennungs- oder Auflösungsfolgen sowie die Angaben gemäss Art. 143 ZGB14 über die
 Unterhaltsbeiträge;
 11.
 die Personen und Amtsstellen, denen der Entscheid mitgeteilt wird;
@@ -1587,7 +1587,7 @@ bei Zirkulationsbeschlüssen das Datum, an welchem die Zirkulation beendet war;
 3. die Bezeichnung von Anklagebehörde, Geschädigtem und Angeklagtem, bei diesem mit Angabe der vollständigen Personalien und Adresse, der militärischen Verhältnisse sowie gegebenenfalls des Vormundes oder Beistandes und der über den
 Angeklagten verhängten Untersuchungs- und Sicherheitshaft;
 4. die Bezeichnung der Parteivertreter;
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 35
 
@@ -1671,7 +1671,7 @@ auf den übrigen Akten der Einleger anzugeben.
 vollständige Ausfertigung zu den Akten genommen, falls das Protokoll
 nur das Dispositiv enthält. Die Endentscheide werden zudem chronologisch geordnet in besondern Spruchbüchern gesammelt.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 37
 
@@ -1763,7 +1763,7 @@ der Zustellung
 Bescheinigung zugestellt.
 § 181. Eine Partei hat Änderungen ihres gewöhnlichen Aufent- Adresshaltsortes während einer Untersuchung oder eines gerichtlichen Ver- änderungen
 fahrens unverzüglich anzuzeigen. Unterlässt sie dies, sind Zustellungen an die letztbekannte Adresse rechtswirksam.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 39
 
@@ -1857,7 +1857,7 @@ Verwaltungsstelle gerichtet sind, gelten als rechtzeitig eingegangen.
 2 Die Weiterleitung an die zuständige Stelle erfolgt von Amtes
 wegen.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 41
 
@@ -1952,7 +1952,7 @@ auferlegten Kosten und Ordnungsbussen.
 gemeinsame Verordnung ihr Rechnungswesen ganz oder teilweise
 zusammenfassen.56
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 43
 
@@ -1974,7 +1974,7 @@ Rechnung fällig. Vorbehalten bleiben der Barbezug oder die Vorauszahlung, wo di
 die Stundung und Ratenzahlung in begründeten Fällen.
 2 Nach Ablauf der Zahlungsfrist wird der Schuldner gemahnt. Ab
 Datum der Mahnung schuldet er Verzugszins von 5%.
-3 Gerichtskostenforderungen unterliegen der zehnjährigen Verjährung gemäss dem Obligationenrecht15.
+3 Gerichtskostenforderungen unterliegen der zehnjährigen Verjährung gemäss dem Obligationenrecht16.
 
 Kostenbeschwerde
 
@@ -2043,7 +2043,7 @@ beratender Stimme teil.
 4 Die Einberufung des Plenarausschusses erfolgt auf Beschluss der
 Verwaltungskommission durch deren Präsidenten.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 45
 
@@ -2092,7 +2092,8 @@ c. Verwaltungskommission
 
 § 216.48 1 Die Verwaltungskommission der Gerichte bereitet die
 Geschäfte des Plenarausschusses vor und stellt diesem Antrag.
-2 Sie besorgt den Verkehr mit dem Kantonsrat und dem Regierungsrat in Geschäften, welche die kantonale Justiz als Ganzes betreffen, sowie im Zusammenhang mit dem Voranschlag.
+2 Sie besorgt den Verkehr mit dem Kantonsrat und dem Regierungsrat in Geschäften, welche die kantonale Justiz als Ganzes betreffen.75
+3 Sie kann bei Einstimmigkeit zu Geschäften, namentlich zu Gesetzesentwürfen, welche für die kantonale Justiz als Ganzes von Bedeutung sind, Stellung nehmen.
 
 46
 
@@ -2100,7 +2101,15 @@ Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
-3 Sie kann bei Einstimmigkeit zu Geschäften, namentlich zu Gesetzesentwürfen, welche für die kantonale Justiz als Ganzes von Bedeutung sind, Stellung nehmen.
+§ 217.74 1 Die Gerichte sind dem Gesetz über Controlling und Controlling und
+Rechnungslegung (CRG)12 und den Ausführungserlassen des Regie- Rechnungslegung, Ausgarungsrates zu diesem Gesetz unterstellt.
+benbewilligung
+2 Das Obergericht, das Kassationsgericht, das Verwaltungsgericht
+und das Sozialversicherungsgericht führen je eine eigene Rechnung.
+Sie unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie
+einen Bericht über ihre Tätigkeit mit Einschluss der Rechnung.
+3 Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat
+gleichgestellt. §§ 19–25 des CRG12 gelten sinngemäss.
 
 1
 
@@ -2115,38 +2124,37 @@ LS 151.
 9 LS 230.
 10 LS 271.
 11 LS 321.
-12 SR 142.20.
-13 SR 210.
-14 SR 211.231.
-15 SR 220.
-16 SR 221.213.2.
-17 SR 231.1.
-18 SR 231.2.
-19 SR 232.11.
-20 SR 232.12.
-21 SR 232.14.
-22 SR 232.16.
-23 SR 251.
-24 SR 281.1.
-25 SR 311.0.
-26 SR 351.1.
-27 SR 711.
-28 SR 732.44.
-29 SR 734.0.
-30 SR 951.31.
+12 LS 611.
+13 SR 142.20.
+14 SR 210.
+15 SR 211.231.
+16 SR 220.
+17 SR 221.213.2.
+18 SR 231.1.
+19 SR 231.2.
+20 SR 232.11.
+21 SR 232.12.
+22 SR 232.14.
+23 SR 232.16.
+24 SR 251.
 2
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 47
 
 211.1
-31
+25
 
 Gerichtsverfassungsgesetz (GVG)
 
-Eingefügt durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
-1. Januar 1985 (OS 49, 140).
+SR 281.1.
+SR 311.0.
+27 SR 351.1.
+28 SR 711.
+29 SR 732.44.
+30 SR 734.0.
+31 SR 951.31.
 32 Fassung gemäss Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
 1. Januar 1985 (OS 49, 140).
 33 Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit
@@ -2180,13 +2188,7 @@ Kraft seit 1. Januar 1996 (OS 53, 251).
 1999 (OS 55, 62).
 49 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
 1999 (OS 55, 62).
-50 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
-1. Juli 1999 (OS 55, 62).
-51 Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von
-Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434; ABl 1999, 531). In
-Kraft seit 1. Januar 2000 (OS 55, 496).
-52 Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte
-vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+26
 
 48
 
@@ -2194,9 +2196,16 @@ Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
-53
+50
 
-Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
+Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
+1. Juli 1999 (OS 55, 62).
+51 Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von
+Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434; ABl 1999, 531). In
+Kraft seit 1. Januar 2000 (OS 55, 496).
+52 Eingefügt durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte
+vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+53 Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
 vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
 54 Aufgehoben durch G über die Wahl von teilamtlichen Mitgliedern der Gerichte vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
 55 Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und
@@ -2231,29 +2240,33 @@ seit 1. November 2001 (OS 56, 728).
 67 Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom
 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2006 (OS 60,
 252).
-68 Aufgehoben durch Polizeiorganisationsgesetz vom 29. November 2004 (OS 60,
+
+1. 4. 08 - 60
+
+49
+
+211.1
+68
+
+Gerichtsverfassungsgesetz (GVG)
+
+Aufgehoben durch Polizeiorganisationsgesetz vom 29. November 2004 (OS 60,
 463; ABl 2003, 263). In Kraft seit 1. Januar 2006.
 69 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 70 Fassung gemäss G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS
 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
-
-1. 1. 08 - 59
-
-49
-
-211.1
-71
-
-Gerichtsverfassungsgesetz (GVG)
-
-Fassung gemäss Gewaltschutzgesetz vom 19. Juni 2006 (OS 61, 445; ABl 2005,
+71 Fassung gemäss Gewaltschutzgesetz vom 19. Juni 2006 (OS 61, 445; ABl 2005,
 762). In Kraft seit 1. April 2007.
 72 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 73 Fassung gemäss G über die Anpassung der Zivil- und Strafrechtspflege an das
 Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In
 Kraft seit 1. Januar 2008.
+74 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
+(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+75 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006
+(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 
 50
