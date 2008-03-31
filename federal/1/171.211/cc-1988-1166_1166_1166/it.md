@@ -4,8 +4,8 @@ sr: "171.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordinanza dell'Assemblea federale del 18 marzo 1988 concernente la legge sulle indennità parlamentari"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20050101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente la legge sulle indennità parlamentari1
 
 171.211
 
-del 18 marzo 1988 (Stato 8 febbraio 2005)
+del 18 marzo 1988 (Stato 1° aprile 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 14 della legge del 18 marzo 19882 sulle indennità parlamentari (LI),3
@@ -30,8 +30,7 @@ Art. 35
 2 L’indennità di pernottamento è versata per ogni pernottamento tra due giorni di
 
 seduta consecutivi. Non è versata se il parlamentare abita in un raggio di 25 chilometri (distanza con un mezzo di trasporto pubblico).
-3 Per le attività all’estero, l’indennità per il vitto e quella di pernottamento ammontano complessivamente a 370 franchi il giorno.7 La Delegazione amministrativa
-dell’Assemblea federale può stabilire indennità più elevate:
+3 Per le attività all’estero, l’indennità per il vitto e quella di pernottamento ammontano complessivamente a 370 franchi il giorno.7 La Delegazione amministrativa dell’Assemblea federale può stabilire indennità più elevate:
 
 a.
 
@@ -60,19 +59,19 @@ Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore
 2
 RS 171.21
 3
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 4
-Abrogati giusta il n. I dell’O dell’Ass. fed del 21 giu. 2002
-(RU 2002 3632; FF 2002 3570 3591).
+Abrogati giusta il n. I dell’O dell’Ass. fed del 21 giu. 2002 (RU 2002 3632;
+FF 2002 3570 3591).
 5
 Nuovo testo giusta il n. I dell’O dell’Ass. fed del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3632 3634; FF 2002 3570 3591).
 6
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 7
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 8
 Nuovo testo giusta il n. I dell’O dell’Ass. fed del 21 giu. 2002, in vigore dal 1° dic. 2002
@@ -85,8 +84,7 @@ b.
 
 Assemblea federale
 
-un importo corrispondente al prezzo pagato dalla Confederazione per
-l’abbonamento generale.
+un importo corrispondente al prezzo pagato dalla Confederazione per l’abbonamento generale.
 
 2 Al parlamentare che viaggia con il proprio veicolo a motore sono rimborsate le
 
@@ -108,8 +106,7 @@ class;
 
 b.
 
-per gli altri viaggi: il prezzo di un biglietto ferroviario di prima classe a
-partire dalla frontiera svizzera.
+per gli altri viaggi: il prezzo di un biglietto ferroviario di prima classe a partire dalla frontiera svizzera.
 
 Art. 59
 
@@ -149,7 +146,7 @@ Nuovo testo giusta il n. I dell’O dell’Ass.fed del 21 giu. 2002, in vigore d
 (RU 2002 3632 3634; FF 2002 3570 3591).
 Nuovo testo giusta il n. I dell’O dell’Ass.fed del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3632 3634; FF 2002 3570 3591).
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 
 Indennità parlamentari - O
@@ -175,8 +172,7 @@ parlamentare finanzia tale indennità in ragione di un quarto.
 versata come segue:
 a.
 
-se il parlamentare lascia il Parlamento prima dei 60 anni, il suo avere è
-trasferito all’istituto di libero passaggio da lui designato;
+se il parlamentare lascia il Parlamento prima dei 60 anni, il suo avere è trasferito all’istituto di libero passaggio da lui designato;
 
 b.
 
@@ -218,7 +214,7 @@ massimo della rendita di vecchiaia annua secondo l’articolo 34 della legge fed
 14
 15
 
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 RS 831.40
 Introdotto dal n. I dell’O dell’Ass. fed. del 13 dic. 2002, in vigore dal 1° dic. 2003
@@ -251,8 +247,7 @@ in corso e l’anno di nascita.
 3 Se il parlamentare esercita un’attività indipendente, sono computate le prestazioni
 
 versate da istituti di previdenza professionale o da forme di previdenza individuale
-vincolata riconosciute (pilastro 3a). Le prestazioni di rendita sono prese in
-considerazione al loro valore capitalizzato.
+vincolata riconosciute (pilastro 3a). Le prestazioni di rendita sono prese in considerazione al loro valore capitalizzato.
 4 L’ordine dei beneficiari è retto dall’articolo 15 capoversi 1 lettera b e 2 dell’ordi-
 
 nanza del 3 ottobre 199419 sul libero passaggio nella previdenza professionale per la
@@ -281,10 +276,9 @@ un anticipo di 30 000 franchi al minimo per le spese di ospedalizzazione.
 2 Le prestazioni dell’assicurazione di cui al capoverso 1 vengono ridotte in ragione
 
 dell’ammontare delle prestazioni fornite dall’assicurazione personale del parlamentare contro le malattie e gli infortuni.
-3 Il
+3 Il diritto del parlamentare alle prestazioni sussiste direttamente nei confronti del-
 
-diritto del parlamentare alle prestazioni sussiste direttamente nei confronti
-dell’assicurazione.
+l’assicurazione.
 
 16
 17
@@ -299,7 +293,7 @@ Introdotto dal n. I dell’O dell’Ass. fed. del 13 dic. 2002, in vigore dal 1�
 (RU 2003 3665 3668; FF 2002 6323 6243).
 RS 831.10
 RS 831.425
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
 
 Indennità parlamentari - O
@@ -349,18 +343,16 @@ Art. 1025
 
 Contributi ai gruppi parlamentari
 
-Il contributo di base è di 92 000 franchi e il contributo per membro di 17 000 franchi.
-Art. 11
-
-Spese di rappresentanza e periti
-
-1 I presidenti dei due Consigli amministrano il credito per le spese di rappresentanza.
+Il contributo di base è di 94 50026 franchi e il contributo per membro di 17 50027
+franchi.
 
 21
 22
 23
 24
 25
+26
+27
 
 Introdotto dal n. I dell’O dell’Ass. fed. del 13 dic. 2002, in vigore dal 1° dic. 2003
 (RU 2003 3665 3668; FF 2002 6323 6243).
@@ -369,22 +361,31 @@ Introdotto dal n. I dell’O dell’Ass. fed. del 13 dic. 2002, in vigore dal 1�
 RS 831.10
 Nuovo testo giusta il n. I dell’O dell’Ass.fed del 6 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2481; FF 2000 4863 4868).
-Nuovo testo giusta il n. I dell'O dell'Ass. fed. dell'8 ott. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. dell’8 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2005 713 716; FF 2004 1287 1297).
+Nuovo contributo giusta il n. I dell'O dell'Ass. fed. del 20 mar. 2008 (RU 2008 1217 1218;
+FF 2008 109 121).
+Nuovo contributo giusta il n. I dell'O dell'Ass. fed. del 20 mar. 2008 (RU 2008 1217 1218;
+FF 2008 109 121).
 
 5
 
 171.211
+Art. 11
 
 Assemblea federale
 
-2 I periti e le altre persone consultate dalle commissioni ricevono di norma la stessa
+Spese di rappresentanza e periti
 
-indennità dei parlamentari, sempreché non diano informazioni nel loro proprio interesse. Per perizie e consulenza peritale permanente è convenuta per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e dell’importanza del
-mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali.
-L’Ufficio può stabilire altre indennità, segnatamente per periti stranieri e in casi
-speciali.
-Art. 1226
+1 I presidenti dei due Consigli amministrano il credito per le spese di rappresentanza.
+2 I periti e le altre persone consultate dalle commissioni e dalle delegazioni ricevono
+
+di norma la stessa indennità dei parlamentari, sempreché non diano informazioni nel
+loro proprio interesse.28 Per perizie e consulenza peritale permanente è convenuta
+per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e
+dell’importanza del mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali. La Delegazione amministrativa può stabilire altre indennità,
+segnatamente per periti stranieri e in casi speciali.29
+Art. 1230
 
 Restrizioni
 
@@ -397,25 +398,31 @@ o di dimissioni nel corso dell’anno parlamentare.
 
 partecipa ai lavori consiliari e commissionali per un trimestre o più e la sua assenza
 non è dovuta a malattia o infortunio.
-Art. 1327
+Art. 1331
 
 Referendum e entrata in vigore
 
-1 Il presente decreto28, di obbligatorietà generale, non sottostà al referendum in virtù
+1 Il presente decreto32, di obbligatorietà generale, non sottostà al referendum in virtù
 
 dell’articolo 14 capoverso 1 della legge del 18 marzo 1988 sulle indennità parlamentari.
-2 Esso entra in vigore simultaneamente alla legge del 18 marzo 198829 sulle indennità parlamentari.
+2 Esso entra in vigore simultaneamente alla legge del 18 marzo 198833 sulle indennità parlamentari.
 
-26
-27
 28
 29
+30
+31
+32
+33
 
 6
 
+Nuovo testo giusta il n. I dell’O dell’Ass.fed del 20 mar. 2008 (RU 2008 1219;
+FF 2008 109 121).
+Nuovo testo del per. giusta il n. I dell’O dell’Ass.fed del 20 mar. 2008 (RU 2008 1219;
+FF 2008 109 121).
 Nuovo testo giusta il n. I dell’O dell’Ass.fed del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3632 3634; FF 2002 3570 3591).
 Nuovo testo giusta il n. I dell’O dell’Ass.fed del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3632 3634; FF 2002 3570 3591).
-Ora: O dell’Ass. fed. (art. 163 cpv. 1 Cost. - RS 101).
+Ora: O dell’Ass. fed. (art. 163 cpv. 1 Cost. – RS 101).
 Questa L è entrata in vigore il 1° lug. 1988.
