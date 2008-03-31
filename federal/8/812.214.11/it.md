@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° gennaio 2008)
+del 9 novembre 2001 (Stato 1° aprile 2008)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -33,15 +33,13 @@ Farmacopea
 Per farmacopea si intendono le seguenti edizioni:
 a.
 
-Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067;
+Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067 e il supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077;
 
 b.
 
 Pharmacopoea Helvetica, 10a edizione (Ph. Helv. 10), del maggio 20068 e il
 supplemento 10.1 alla Pharmacopoea Helvetica del giugno 20078.
 
-Art. 1a9 Farmacopee riconosciute
-Le farmacopee designate nell’allegato della presente ordinanza o le loro parti specialmente designate sono riconosciute dall’Istituto.
 RU 2001 3008
 1
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
@@ -56,8 +54,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
 6
-Nuovo testo giusta il n. I dell’O dell’Istituto del 13 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4535).
+Nuovo testo giusta il n. I dell’O dell’Istituto del 7 dic. 2007, in vigore dal 1° apr. 2008
+(RU 2008 555).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
@@ -69,22 +67,27 @@ Istituto svizzero per gli agenti terapeutici.
 Edita da Swissmedic, Istituto svizzero per gli agenti terapeutici, può essere ottenuta
 presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle condizioni previste
 dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazioni (RS 172.041.11).
-9
-Introdotto dal n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
-fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
 
 1
 
 812.214.11
-Art. 2
 
 Sostanze terapeutiche
+
+Art. 1a9 Farmacopee riconosciute
+Le farmacopee designate nell’allegato della presente ordinanza o le loro parti specialmente designate sono riconosciute dall’Istituto.
+Art. 2
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+9
+
 2
+
+Introdotto dal n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
+fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
 
 Emanazione della farmacopea e riconoscimento di altre farmacopee
 
