@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/76744/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/76746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den Rechtsschutz in
 Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 15. November 1970 (Stand 1. August 2005)
+Vom 15. November 1970 (Stand 1. April 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 37 Absatz 6, 40 und 41 der Kantonsverfassung vom
@@ -36,20 +36,24 @@ III. Behörden
 1
 Behörden im Sinne des § 2 sind:
 a) die Verwaltungsbehörden des Kantons und der Gemeinden;
-b) die kantonalen Schätzungskommissionen, das Verwaltungsgericht, das
+b) die kantonale Schätzungskommission, das Verwaltungsgericht, das
 Versicherungsgericht, das Kantonale Steuergericht und weitere durch
 1
 die Gesetzgebung bezeichnete Verwaltungsgerichtsbehörden. )
 2
-Sind einzelne Beamte oder Amtsstellen verfügungsberechtigt, so gelten
-sie als Behörde.
+Sind einzelne Beamte, Angestellte oder Amtsstellen verfügungsberech2
+tigt, so gelten sie als Behörde. )
 
 ________________
 1
 
 )
+)
 
-§ 3 Absatz 1 Buchstabe b Fassung vom 24. Juni 2004.
+2
+
+§ 3 Absatz 1 Buchstabe b Fassung vom 5. Dezember 2007.
+§ 3 Absatz 2 Fassung vom 5. Dezember 2007.
 
 1
 
@@ -97,9 +101,7 @@ vorbehalten. )
 III. Fristen
 1. Im allgemeinen
 1
-Alle Fristen enden am letzten Tag um 24 Uhr. Ist der letzte Tag der Frist
-ein Samstag, Sonntag oder staatlich anerkannter Feiertag, so endet sie am
-________________
+Fristen, die nach Tagen oder anderen Zeiteinheiten bestimmt sind, beginnen an dem Tag zu laufen, der auf ihre Eröffnung oder auf das auslö________________
 1
 
 )
@@ -109,39 +111,89 @@ ________________
 § 8 Absatz 2 Fassung vom 7. Februar 1999 RVOG.
 
 124.11
-nächstfolgenden Werktag. Diesen Tagen sind der 2. Januar, der Ostermontag und der Pfingstmontag gleichgestellt.
-Eingaben, die den Poststempel des letzten Tages tragen, gelten als rechtzeitig eingereicht. Wird eine Eingabe innerhalb der Frist irrtümlich bei
-einer anderen Amtsstelle eingereicht, so gilt die Frist als eingehalten.
-2
+1
 
+sende Ereignis folgt. ) Alle Fristen enden am letzten Tag um 24 Uhr. Ist der
+letzte Tag der Frist ein Samstag, Sonntag oder staatlich anerkannter Feiertag, so endet sie am nächstfolgenden Werktag. Diesen Tagen sind der 2.
+Januar, der Ostermontag und der Pfingstmontag gleichgestellt.
+2
+Eine Frist gilt als eingehalten, wenn die Eingabe spätestens am letzten
+Tag der Frist bei der Behörde eingereicht oder zu deren Handen der
+schweizerischen Post übergeben wird. Wird eine Eingabe innerhalb der
+Frist einer unzuständigen solothurnischen Verwaltungs- oder Gerichtsbe2
+hörde eingereicht, so gilt die Frist als eingehalten. )
 § 10. 2. Erstreckung
 1
 Behördlich gesetzte Fristen können aus zureichenden Gründen erstreckt
 werden, sofern vor Ablauf darum nachgesucht wird.
+1bis
+Die gleiche Frist darf nur ausnahmsweise mehr als einmal erstreckt
+3
+werden. )
 2
 Wird die Erstreckung abgelehnt, so ist eine kurze Nachfrist zu setzen.
+bis 4
+
+§ 10 . ) 3. Wiederherstellung
+1
+Eine nicht eingehaltene Frist kann auf Gesuch hin wiederhergestellt werden, wenn der Gesuchsteller oder sein Vertreter unverschuldet abgehalten
+worden ist, innert der Frist zu handeln.
+2
+Das Gesuch um Wiederherstellung ist schriftlich und begründet innert
+zehn Tagen seit Wegfall des Hindernisses einzureichen. Innert derselben
+Frist muss zudem die versäumte Rechtshandlung nachgeholt werden.
 § 11. IV. Rechtshilfe
 1
 Verwaltungs- und Verwaltungsgerichtsbehörden sind unter sich zur
 Rechtshilfe verpflichtet.
 2
 Die Gewährung von Auskünften aus Steuerakten beurteilt sich nach der
-1
+5
 Steuer- und der Finanzausgleichsgesetzgebung ).
 3
 Besondere Bestimmungen über die Auskunfts- und Anzeigepflicht und
 über Aussagen vor Gericht bleiben vorbehalten.
 4
 Bei Anständen über die Rechtshilfe findet § 7 sinngemäss Anwendung.
-bis 2
+bis 6
 
 § 11 . ) V. Parteistellung
 Im Verwaltungs- und Verwaltungsgerichtsverfahren ist Partei, wer durch
 eine zu erlassende Verfügung oder einen Entscheid berührt werden kann.
 Vorbehalten bleibt die Parteistellung im verwaltungsgerichtlichen Klageverfahren.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
 3
 
+§ 9 Absatz 1 erster Satz vorangefügt am 5. Dezember 2007.
+§ 9 Absatz 2 Fassung vom 5. Dezember 2007.
+bis
+§ 10 Absatz 1 eingefügt am 5. Dezember 2007.
+bis
+§ 10 eingefügt am 5. Dezember 2007.
+Eingefügt durch § 89 Buchstabe b FAG vom 2. Dezember 1984; GS 89, 584.
+bis
+§ 11 eingefügt durch § 36 DelG vom 5. April 1981; GS 88, 683.
+
+3
+
+124.11
+1
+
 § 12. ) VI. Legitimation
+1
 Zur Verwaltungs- und Verwaltungsgerichtsbeschwerde ist legitimiert,
 wer durch eine Verfügung oder einen Entscheid berührt wird und ein
 schutzwürdiges Interesse an deren Aufhebung oder Änderung hat.
@@ -151,51 +203,80 @@ andere Personen des öffentlichen Rechts zur Beschwerde legitimiert, wenn
 sie ein schutzwürdiges eigenes Interesse an deren Aufhebung oder Änderung haben.
 3
 Besondere Legitimationsbestimmungen bleiben vorbehalten.
-1
+2
 
-§ 13. VII. Vertretung
+§ 13. ) VII. Vertretung
+1. Im allgemeinen
 1
 Die an einem Verwaltungs- oder Verwaltungsgerichtsverfahren beteiligten Parteien können sich, soweit nicht persönliches Erscheinen erforderlich
 ist, vertreten lassen.
 2
 Zur Vertretung der Gemeinden ist der Gemeinderat befugt; er kann diese
-Befugnis generell oder im Einzelfall an ein anderes Gemeindeorgan dele-
+Befugnis generell oder im Einzelfall an ein anderes Gemeindeorgan delegieren. Die Gemeinden können in der Gemeindeordnung oder in einem
+3
+allgemein-verbindlichen Reglement eine andere Ordnung vorschreiben. )
+3
+Zur Vertretung anderer Personen des öffentlichen Rechts ist das leitende
+4
+Organ befugt. )
+4
+Das Vertretungsverhältnis ist durch schriftliche Vollmacht auszuweisen.
+Der im kantonalen Anwaltsregister eingetragene Rechtsanwalt und der
+gesetzliche Vertreter bedürfen keines Ausweises. Die Behörde ist berech5
+tigt, eine schriftliche Vollmacht zu verlangen. )
+5
+Die Aktuare und Sekretäre von Spezialverwaltungsgerichten sowie ihre
+Stellvertreter werden als Parteivertreter in Verfahren im Zuständigkeitsbe6
+reich des Gerichts, dem sie angehören, nicht zugelassen. )
+bis 7
 
+§ 13 . ) 2. Obligatorische Vertretung
+1
+Treten in einer Sache mehr als zehn Parteien mit kollektiven oder individuellen Eingaben auf, um gleiche Interessen wahrzunehmen, so kann die
+Behörde verlangen, dass sie für das Verfahren einen oder mehrere Vertreter bestellen.
+2
+Kommen sie dieser Aufforderung innert angemessener Frist nicht nach,
+so bezeichnet die Behörde einen oder mehrere Vertreter.
+3
+Die Verfügungen, die aufgrund von Absatz 1 und 2 erlassen werden, sind
+nicht selbständig anfechtbar.
+4
+Die Behörde legt die Entschädigung der obligatorischen Vertreter nach
+pflichtgemässem Ermessen fest. Entschädigt werden die nachgewiesenen
+Auslagen und bei Personen, die berufsmässig Personen vor Gericht vertreten, der notwendige Arbeitsaufwand. Die Entschädigung und allfällige
 ________________
 1
 
 )
 )
 )
-
+4
+)
+5
+)
+6
+)
+7
+)
 2
 3
 
-Eingefügt durch § 89 Buchstabe b FAG vom 2. Dezember 1984; GS 89, 584.
-bis
-§ 11 eingefügt durch § 36 DelG vom 5. April 1981; GS 88, 683.
-§ 12 Fassung nach § 36 DelG.
+4
 
-3
+§ 12 Fassung nach § 36 DelG.
+§ 13 Sachüberschrift Fassung vom 5. Dezember 2007.
+§ 13 Absatz 2 Fassung nach § 36 DelG vom 5. April 1981; GS 88, 683.
+§ 13 Absatz 3 Fassung nach § 36 DelG vom 5. April 1981; GS 88, 683.
+§ 13 Absatz 4 Fassung vom 5. Dezember 2007.
+§ 13 Absatz 5 eingefügt am 4. Mai 1997.
+bis
+§ 13 eingefügt am 5. Dezember 2007.
 
 124.11
-gieren. Die Gemeinden können in der Gemeindeordnung oder in einem
-1
-allgemein-verbindlichen Reglement eine andere Ordnung vorschreiben. )
-3
-Zur Vertretung anderer Personen des öffentlichen Rechts ist das leitende
-2
-Organ befugt. )
-4
-Das Vertretungsverhältnis ist durch schriftliche Vollmacht auszuweisen.
-Der zur Berufsausübung zugelassene Anwalt und der gesetzliche Vertreter
-bedürfen keines Ausweises; die Behörde ist berechtigt, eine schriftliche
-3
-Vollmacht zu verlangen. )
-5
-Die Aktuare und Sekretäre von Spezialverwaltungsgerichten sowie ihre
-Stellvertreter werden als Parteivertreter in Verfahren im Zuständigkeitsbe4
-reich des Gerichts, dem sie angehören, nicht zugelassen. )
+weitere Kosten der obligatorischen Vertretung werden nach den Regeln
+über die Verfahrenskosten (§ 37 Abs. 2) verlegt. Dies gilt auch für das
+Verwaltungsverfahren vor erster Instanz. Das Gemeinwesen, dem die Behörde angehört, zahlt die Entschädigung an die obligatorischen Vertreter
+aus.
 3. Titel
 
 Das Verfahren vor den Verwaltungsbehörden
@@ -214,47 +295,44 @@ Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären,
 so steht den Departementen und den Oberamtmännern das Recht zur
 Zeugeneinvernahme zu. § 18 bleibt vorbehalten.
 2
-Die Einvernahme hat durch einen Beamten der Departemente oder durch
-den Oberamtmann unter Beizug eines Protokollführers nach den Vorschriften der Zivilprozessordnung zu erfolgen.
+Die Einvernahme hat durch einen Angestellten der Departemente oder
+durch den Vorsteher des Oberamtes unter Beizug eines Protokollführers
+1
+nach den Vorschriften der Zivilprozessordnung zu erfolgen. )
 § 17. 3. Ergänzende Bestimmungen
 1
 Für das Beweisverfahren und die vorsorgliche Beweissicherung, insbesondere die Zeugnispflicht, das Zeugnisverweigerungsrecht, die Urkundenedition, den Augenschein, die Sachverständigen und die Sanktionen bei
+Nichtbefolgung von Pflichten im Beweisverfahren gelten sinngemäss die
+entsprechenden Bestimmungen der Zivilprozessordnung.
+2
+Gegen strafrechtliche Sanktionen kann beim Verwaltungsgericht Be2
+schwerde geführt werden. )
+§ 18. 4. Vorbehalt
+Die Beweisvorschriften der Steuergesetzgebung und des Verantwortlichkeitsgesetzes bleiben vorbehalten.
 ________________
 1
 
 )
 )
-)
-4
-)
+
 2
-3
 
-4
+§ 16 Absatz 2 Fassung vom 5. Dezember 2007.
+§ 17 Absatz 2 eingefügt am 4. Mai 1997.
 
-§ 13 Absatz 2 Fassung nach § 36 DelG vom 5. April 1981; GS 88, 683.
-§ 13 Absatz 3 Fassung nach § 36 DelG vom 5. April 1981; GS 88, 683.
-§ 13 Absatz 4 Fassung vom 12. Juni 1994; GS 93, 118.
-§ 13 Absatz 5 eingefügt am 4. Mai 1997.
+5
 
 124.11
-Nichtbefolgung von Pflichten im Beweisverfahren gelten sinngemäss die
-entsprechenden Bestimmungen der Zivilprozessordnung.
-Gegen strafrechtliche Sanktionen kann beim Verwaltungsgericht Be1
-schwerde geführt werden. )
-2
-
-§ 18. 4. Vorbehalt
-Die Beweisvorschriften der Steuergesetzgebung und des Verantwortlichkeitsgesetzes bleiben vorbehalten.
 § 19.
 
 III. Verfügungen und Entscheide
 1. Grundsatz
-1
 Die Behörde verfügt oder entscheidet über die Verwaltungssache, mit
 der sie befasst ist.
 2
 Verfügungen und Entscheide sind als solche zu bezeichnen und im vorgeschriebenen Verfahren zu eröffnen.
+1
+
 § 20. 2. Begriff
 Verfügungen und Entscheide sind Anordnungen von Behörden im Einzelfalle, die sich auf öffentliches Recht des Kantons oder des Bundes stützen
 und zum Gegenstand haben:
@@ -274,28 +352,49 @@ Verzug schriftlich zu bestätigen.
 3
 Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publiziert werden; die Bestimmungen der Zivilprozessordnung sind sinngemäss
 anwendbar.
+bis 1
+
+bis
+
+§21 . )3 . Verzicht auf eine Begründung
+Auf die Begründung von Verfügungen und Entscheiden kann verzichtet
+werden, wenn
+a) unbestrittenen Begehren voll entsprochen wird;
+b) die Eröffnung durch amtliche Publikation erfolgt;
+c) den Parteien und den anderen Beteiligten am Verfahren angezeigt
+wird, dass sie innert zehn Tagen seit Zustellung des Dispositivs schriftlich eine Begründung verlangen können. Die Rechtsmittelfrist beginnt
+mit der Zustellung der Begründung erneut zu laufen.
 § 22. 4. Abänderung und Widerruf
-1
 Verfügungen und Entscheide können durch die zuständige Behörde oder
 die Aufsichtsbehörde abgeändert oder widerrufen werden, falls sich die
-Verhältnisse geändert haben oder wichtige öffentliche Interessen dies
-erfordern.
+Verhältnisse geändert haben oder, sofern Rückkommensgründe bestehen,
+2
+überwiegende Interessen dies erfordern. )
 2
 Vorbehalten bleiben Verfügungen und Entscheide, die nach besonderen
 Vorschriften oder der Natur der Sache nach nicht oder nur unter erschwerten Voraussetzungen widerrufen werden können.
-3
-Entsteht dem aus einer Verfügung oder einem Entscheid Berechtigten
-zufolge des Widerrufes ein Schaden, so hat er Anspruch auf Entschädi________________
+1
+
+________________
 1
 
 )
+)
 
-§ 17 Absatz 2 eingefügt am 4. Mai 1997.
+2
 
-5
+6
+
+bis
+
+§ 21 eingefügt am 5. Dezember 2007.
+§ 22 Absatz 1 Fassung vom 5. Dezember 2007.
 
 124.11
-gung, sofern er im Hinblick auf die Verfügung oder den Entscheid gutgläubig Aufwendungen getätigt und den Widerruf nicht verursacht hat.
+3
+
+Entsteht dem aus einer Verfügung oder einem Entscheid Berechtigten
+zufolge des Widerrufes ein Schaden, so hat er Anspruch auf Entschädigung, sofern er im Hinblick auf die Verfügung oder den Entscheid gutgläubig Aufwendungen getätigt und den Widerruf nicht verursacht hat.
 4
 Für die Geltendmachung und die Verjährung von Entschädigungsansprüchen sind die entsprechenden Bestimmungen des Verantwortlichkeitsgesetzes anwendbar.
 
@@ -304,6 +403,7 @@ B. Rechte und Pflichten der Parteien
 
 I. Rechtliches Gehör
 1. Anhörung
+1
 Die Parteien sind vor Erlass einer Verfügung oder eines Entscheides anzuhören; sie haben das Recht, sich schriftlich zur Sache zu äussern und an
 den Beweisvorkehren teilzunehmen.
 2
@@ -311,8 +411,6 @@ Die vorgängige Anhörung kann bei Dringlichkeit unterbleiben; sie ist
 möglichst bald nachzuholen.
 3
 In nichtstreitigen Fällen und im Verfahren zur Festsetzung von Nebensteuern kann sie gänzlich unterbleiben.
-1
-
 § 24. 2. Akteneinsicht
 1
 Den Parteien steht das Recht der Akteneinsichtnahme zu.
@@ -339,21 +437,21 @@ Die Parteien sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirke
 Ist das persönliche Erscheinen einer Partei unerlässlich, so ist sie schriftlich
 vorzuladen. Im Weigerungsfalle kann polizeiliche Vorführung angeordnet
 werden.
-§ 27. III. Beweisanträge
-1
-Den Parteien steht das Recht zu, über die von der Behörde selbst angeordneten Beweisvorkehren hinaus weitere Beweisanträge zu stellen.
+
 ________________
 1
 
 )
 
-6
-
 § 24 Absatz 3 eingefügt am 22. September 1996.
 
-124.11
-2
+7
 
+124.11
+§ 27. III. Beweisanträge
+1
+Den Parteien steht das Recht zu, über die von der Behörde selbst angeordneten Beweisvorkehren hinaus weitere Beweisanträge zu stellen.
+2
 Werden sie abgelehnt, so können sie im Beschwerdeverfahren erneuert
 werden.
 § 28. IV. Wiedererwägung
@@ -381,8 +479,40 @@ in allen Fällen auch Unangemessenheit geltend gemacht werden. )
 3
 
 § 31. ... )
-§ 32. IV. Beschwerdefrist
+bis 4
+
+bis
+
+§ 31 . ) Il . Neue Vorbringen
 1
+Mit der Beschwerde dürfen keine neuen Begehren vorgebracht werden.
+Hingegen sind neue tatsächliche Behauptungen und die Bezeichnung
+neuer Beweismittel, wenn sie mit dem Streitgegenstand zusammenhängen, bis zum Schluss des Beweisverfahrens erlaubt.
+2
+Die Behörde auferlegt derjenigen Partei, die neue Vorbringen verspätet
+ins Verfahren einbringt, die daraus entstehenden Mehrkosten, wenn sie
+ein Verschulden trifft.
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+8
+
+Fassung nach § 89 Buchstabe c FAG vom 2. Dezember 1984; GS 89, 584.
+§ 30 Absatz 2 Fassung durch § 36 DelG vom 5. April 1981; GS 88, 683.
+§ 31 aufgehoben durch § 36 DelG.
+bis
+§ 31 eingefügt am 5. Dezember 2007.
+
+124.11
+§ 32. IV. Beschwerdefrist
 Beschwerden in Verwaltungssachen jeder Art sind innert 10 Tagen seit
 Zustellung der angefochtenen Verfügung oder des Entscheides bei der
 oberen Instanz einzureichen. Die besonderen Beschwerdefristen der Steuergesetzgebung bleiben vorbehalten.
@@ -394,23 +524,8 @@ erhielt.
 Wird der Erlass einer Verfügung oder eines Entscheides verweigert oder
 ungebührlich verzögert, so kann jederzeit wegen Rechtsverweigerung
 oder Rechtsverzögerung Beschwerde geführt werden.
-________________
 1
 
-)
-)
-)
-
-2
-3
-
-Fassung nach § 89 Buchstabe c FAG vom 2. Dezember 1984; GS 89, 584.
-§ 30 Absatz 2 Fassung durch § 36 DelG vom 5. April 1981; GS 88, 683.
-§ 31 aufgehoben durch § 36 DelG.
-
-7
-
-124.11
 § 33. V. Beschwerdeschrift
 1
 Die Beschwerde ist schriftlich bei der Beschwerdeinstanz einzureichen.
@@ -418,22 +533,63 @@ Sie soll einen Antrag und eine Begründung enthalten.
 2
 Genügt die Beschwerdeschrift den Anforderungen nicht, so ist eine angemessene Frist zur Verbesserung anzusetzen unter Androhung des Nichteintretens im Unterlassungsfalle.
 3
-§ 52 Absatz 2 ist sinngemäss anwendbar.
-§ 34. VI. Vernehmlassung und Aktenüberweisung
 1
+... )
+§ 34. VI. Vernehmlassung und Aktenüberweisung
 Stellt sich die Beschwerde nicht zum vornherein als unzulässig oder unbegründet dar, so ist sie der Vorinstanz und allfälligen weiteren Beteiligten, die durch das Beschwerdebegehren betroffen werden, zur Vernehmlassung zuzustellen.
 2
 Soweit nötig, kann ein weiterer Schriftenwechsel angeordnet werden.
 3
 Mit der Vernehmlassung hat die Vorinstanz die Akten zu überweisen.
+1
+
+bis 2
+
+bis
+
+§ 34 . ) VI . Rücknahme; neue Verfügung und neuer Entscheid
+1
+Angefochtene Verfügungen und Entscheide können von der Vorinstanz
+bis zu ihrer Vernehmlassung zurückgenommen werden.
+2
+Die Vorinstanz eröffnet eine neue Verfügung oder einen neuen Entscheid ohne Verzug den Parteien und den anderen Verfahrensbeteiligten
+und setzt die Beschwerdeinstanz darüber in Kenntnis.
+3
+Die Beschwerdeinstanz setzt die Behandlung der Beschwerde fort, soweit
+diese durch die neue Verfügung oder den neuen Entscheid der Vorinstanz
+nicht gegenstandslos geworden ist.
 § 35. VII. Entscheid
 1
 Die Verwaltungsbehörden sind an die Beschwerdebegehren nicht gebunden. Zum Nachteil der Beteiligten darf die angefochtene Verfügung oder
 der Entscheid nur abgeändert werden, soweit dies die Beschwerdebegehren verlangen oder wenn die Voraussetzungen des § 22 (Abänderung und
 Widerruf) gegeben sind.
+
+________________
+1
+
+)
+)
+
+2
+
+§ 33 Absatz 3 aufgehoben am 5. Dezember 2007.
+bis
+§ 34 eingefügt am 5. Dezember 2007.
+
+9
+
+124.11
+1bis
+
+Soweit sich aus der Gesetzgebung oder der Natur der Streitsache nichts
+anderes ergibt, sind die tatbeständlichen und rechtlichen Verhältnisse im
+1
+Zeitpunkt des Beschwerdeentscheides massgebend. )
 2
 Die besonderen Vorschriften der Steuergesetzgebung bleiben vorbehalten.
-§ 36. VIII. Aufschiebende Wirkung
+2
+
+§ 36. ) VIII. Aufschiebende Wirkung und vorsorgliche Massnahmen
 1
 Der Beschwerde kommt aufschiebende Wirkung zu.
 2
@@ -442,29 +598,27 @@ sofort in Kraft setzen.
 3
 Wird Beschwerde eingereicht, so hat die Beschwerdeinstanz, bei Kollegialbehörden ihr Vorsitzender, unter den gleichen Voraussetzungen über
 die aufschiebende Wirkung zu entscheiden.
-bis 1
+4
+Nach Einreichung der Beschwerde kann die Beschwerdeinstanz von Amtes wegen oder auf Begehren andere vorsorgliche Massnahmen anordnen,
+um einen tatsächlichen oder rechtlichen Zustand einstweilen unverändert
+zu erhalten. Können vorsorgliche Massnahmen einen erheblichen Schaden
+bewirken, so kann die Partei, die das Begehren gestellt hat, unter Androhung des Nichteintretens verpflichtet werden, innert angemessener Frist
+3
+Sicherheiten zu leisten. )
+bis 4
 
 § 36 . ) IX. Regierungsrat als Beschwerdeinstanz
-1
 Im Beschwerdeverfahren vor dem Regierungsrat stellt das instruierende
-Departement dem Regierungsrat Antrag; es übt bis zum Entscheid die dem
+Departement dem Regierungsrat Antrag. Es übt bis zum Entscheid die dem
 Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus. Dieses
-Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen wird; es entscheidet in diesem Fall über Kosten und Parteientschädigung.
+Departement schreibt das Verfahren ab, wenn die Beschwerde zurückgezogen, von der Gegenpartei anerkannt, durch Vergleich erledigt oder
+gegenstandslos wird. Es entscheidet in diesen Fällen über Kosten und
+5
+Parteientschädigung. )
 2
 Der Regierungsrat beurteilt Beschwerden gegen Verfügungen des instruierenden Departementes nach Absatz 1.
-
-________________
 1
 
-)
-
-8
-
-bis
-
-§ 36 eingefügt am 7. Februar 1999 RVOG.
-
-124.11
 D. Kosten und Entschädigungen
 § 37. I. Kosten
 1
@@ -473,10 +627,39 @@ erster Instanz unentgeltlich.
 2
 Für das Beschwerdeverfahren sind die Grundsätze des Verwaltungsgerichtsverfahrens analog anwendbar. Den am Verfahren beteiligten Behörden werden in der Regel keine Verfahrenskosten auferlegt.
 3
-Parteien, welche die unentgeltliche Rechtspflege beanspruchen können,
+6
+... )
+________________
 1
-sind auf Gesuch hin von der Kostenauflage zu befreien. )
+
+)
+)
+3
+)
 4
+)
+5
+)
+6
+)
+2
+
+10
+
+bis
+
+§ 35 Absatz 1 eingefügt am 5. Dezember 2007.
+§ 36 Sachüberschrift Fassung vom 5. Dezember 2007.
+§ 36 Absatz 4 angefügt am 5. Dezember 2007.
+bis
+§ 36 eingefügt am 7. Februar 1999 RVOG.
+bis
+§ 36 Absatz 1 Fassung vom 5. Dezember 2007.
+§ 37 Absatz 3 aufgehoben am 5. Dezember 2007.
+
+124.11
+4
+
 Für die Gebührenansätze gelten der kantonale Gebührentarif und die
 Gebührentarife der Gemeinden.
 § 38. II. Vorschuss
@@ -485,8 +668,9 @@ Für Beweismassnahmen kann ein Vorschuss verlangt werden. Wird er
 nicht geleistet, so sind die Massnahmen nur soweit durchzuführen, als das
 öffentliche Interesse dies erfordert.
 2
-Im Beschwerdeverfahren kann die Sicherstellung der Kosten verlangt
-werden.
+Im Beschwerdeverfahren kann die Bevorschussung oder Sicherstellung
+der Verfahrenskosten verlangt werden unter Androhung des Nichteintretens im Unterlassungsfalle. Wird die verlangte Bevorschussung oder Sicherstellung nicht oder nicht fristgerecht geleistet, wird auf die Beschwer1
+de nicht eingetreten. )
 3
 Die besonderen Vorschriften der Steuergesetzgebung bleiben vorbehalten.
 § 39. III. Parteientschädigung
@@ -495,6 +679,53 @@ dem Regierungsrat können Parteientschädigungen zugesprochen werden,
 wofür die Bestimmungen des kantonalen Gebührentarifs über die Prozessparteien sinngemäss anwendbar sind. Den am Verfahren beteiligten
 Behörden werden in der Regel keine Parteientschädigungen zugesprochen
 oder auferlegt.
+bis 2
+
+§ 39 . ) IV. Solidarische Haftbarkeit
+Mehrere Personen auf einer Parteiseite (Streitgenossen) tragen die ihnen
+gemeinsam auferlegten Kosten und Parteientschädigungen unter solidarischer Haftbarkeit zu gleichen Teilen, soweit in der Verfügung oder im
+Entscheid nichts anderes bestimmt wird.
+ter 3
+
+§ 39 . ) V. Unentgeltliche Rechtspflege und unentgeltlicher
+Rechtsbeistand
+Für die unentgeltliche Rechtspflege und den unentgeltlichen Rechtsbei4
+stand gelten die Bestimmungen der Zivilprozessordnung ) sinngemäss. Die
+sich daraus ergebenden Kosten trägt in der Regel der Kanton, soweit sie in
+Verfahren vor Verwaltungsbehörden des Kantons anfallen, und die betroffene Gemeinde, soweit sie in Verfahren vor den Verwaltungsbehörden der
+Gemeinde anfallen.
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 38 Absatz 2 Fassung vom 5. Dezember 2007.
+bis
+§ 39 eingefügt am 5. Dezember 2007.
+ter
+§ 39 eingefügt am 5. Dezember 2007.
+BGS 221.1.
+
+11
+
+124.11
+1
+
+E. Elektronischer Rechtsverkehr )
+quater 2
+
+§ 39
+. ) Elektronischer Rechtsverkehr
+Der Regierungsrat kann in einer Verordnung den elektronischen Rechtsverkehr zwischen Verwaltungsbehörden und Parteien regeln. Er kann
+insbesondere Bestimmungen über die Anforderungen an die Rechtsschriften, die Zustellungen, die Einhaltung von Fristen und die Haftung beim
+elektronischen Rechtsverkehr erlassen.
 4. Titel
 
 Die Verwaltungsgerichtsbarkeit
@@ -502,29 +733,18 @@ A. Organisation
 § 40. 1. Verwaltungsgerichtsbehörden
 1
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
-a) die kantonalen Schätzungskommissionen nach dem Einführungsgesetz
-zum Zivilgesetzbuch und nach dem Wasserrechtsgesetz;
+3
+a) die kantonale Schätzungskommission; )
 b) das Verwaltungsgericht;
 c) das Versicherungsgericht;
-________________
-1
-
-)
-
-§ 37 Absatz 3 Fassung vom 12. Juni 1994; GS 93, 118.
-
-9
-
-124.11
-1
-
+4
 d) das Kantonale Steuergericht );
-2
+5
 e) ... )
 f) weitere durch die Gesetzgebung bezeichnete Verwaltungsgerichtsbehörden.
 2
 Bestand und Wahl richten sich nach dem Gesetz über die Gerichtsorganisation und nach der Spezialgesetzgebung.
-3
+6
 
 §§ 41-46. ... )
 
@@ -533,12 +753,40 @@ B. Zuständigkeit
 Die Zuständigkeit der Verwaltungsgerichtsbehörden beurteilt sich nach
 dem Gesetz über die Gerichtsorganisation und nach der Spezialgesetzgebung.
 
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+12
+
+Titel eingefügt am 5. Dezember 2007.
+quater
+§ 39
+eingefügt am 5. Dezember 2007.
+§ 40 Absatz 1 Buchstabe a Fassung vom 5. Dezember 2007.
+Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+§ 40 Buchstabe e aufgehoben am 24. Juni 2004.
+§§ 41-46 aufgehoben durch § 117 Absatz 2 Buchstabe c GO vom 13. März 1977;
+GS 87, 195.
+
+124.11
 C. Allgemeine Vorschriften über das Verfahren vor den
 Verwaltungsgerichtsbehörden
 § 48. I. Öffentlichkeit
 1
-Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenom4
-5
+Die Verhandlungen vor den Verwaltungsgerichtsbehörden, ausgenom1
+2
 men vor dem Kantonalen Steuergericht ), sind öffentlich ); die Urteilsberatungen sind geheim.
 2
 Die Verwaltungsgerichtsbehörden können anordnen, dass die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden, falls dies aus Gründen der öffentlichen Ordnung oder der Sittlichkeit oder des Schutzes der
@@ -551,36 +799,7 @@ Die Spezialgesetzgebung bleibt vorbehalten.
 § 50. III. Klageeinreichung und Rechtsmittel
 1
 Die zulässigen Klagen und Rechtsmittel sind bei der zuständigen Verwaltungsgerichtsbehörde einzureichen.
-________________
-1
-
-)
-)
-)
-
 2
-3
-
-4
-
-)
-)
-
-5
-
-10
-
-Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
-§ 40 Buchstabe e aufgehoben am 24. Juni 2004.
-§§ 41-46 aufgehoben durch § 117 Absatz 2 Buchstabe c GO vom 13. März 1977;
-GS 87, 195.
-Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985.
-Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungsleistungen und Versicherungsbeiträge nur die Parteien den Verhandlungen beiwohnen. Diese Regelung hat auch für das entsprechende kantonale Verfahren Geltung. Genehmigung des BR unter diesem Vorbehalt am 12. März
-1971.
-
-124.11
-2
-
 Bei der Eröffnung von Verfügungen, Entscheiden und Urteilen, die an
 eine Verwaltungsgerichtsbehörde weitergezogen werden können, ist auf
 das Rechtsmittel, die Rechtsmittelfrist und die zuständige Behörde hinzuweisen.
@@ -596,49 +815,76 @@ Die Verwaltungsgerichtsbehörden sind nicht an die Beweisanträge der
 Parteien gebunden. Sie können von Amtes wegen Beweiserhebungen
 anordnen.
 2
-Das Vorbringen neuer Tatsachen und Beweismittel ist bis zum Beginn der
-Urteilsberatung zulässig. Durch verspätetes Vorbringen entstandene
-Mehrkosten sind dem Antragsteller aufzuerlegen, sofern ihn ein Verschulden trifft.
-§ 53. 2. Beweismittel
-Der Beweis wird durch Zeugen, Urkunden, Augenschein, Sachverständige
-und Parteibefragung geleistet.
+Neue tatsächliche Behauptungen und die Bezeichnung neuer Beweismittel sind, wenn sie mit dem Streitgegenstand zusammenhängen, bis zum
+bis
+Schluss des Beweisverfahrens erlaubt. § 31 Absatz 2 ist sinngemäss an3
+wendbar. )
+4
+
+§ 53. ) 2. Beweismittel
+Der Beweis wird durch Zeugen, Urkunden, Augenschein, Sachverständige,
+Parteibefragung, schriftliche Auskünfte und Auskunftspersonen geleistet.
+________________
+1
+
+)
+)
+
+2
+
+3
+
+)
+)
+
+4
+
+Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985.
+Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungsleistungen und Versicherungsbeiträge nur die Parteien den Verhandlungen beiwohnen. Diese Regelung hat auch für das entsprechende kantonale Verfahren Geltung. Genehmigung des BR unter diesem Vorbehalt am 12. März
+1971.
+§ 52 Absatz 2 Fassung vom 5. Dezember 2007.
+§ 53 Fassung vom 5. Dezember 2007.
+
+13
+
+124.11
 § 54. 3. Vorsorgliche Beweisaufnahmen und Beweissicherungen
 Die Verwaltungsgerichtsbehörden sowie die Instruktionsrichter können
 von sich aus oder auf Antrag einer Partei vorsorgliche Beweisaufnahmen
 und Beweissicherungen durchführen.
-§ 55. 4. Beweiserhebungen
-Die Beweise werden in der Regel durch das Gericht selbst abgenommen.
-Beweiserhebungen, die nur mit Schwierigkeiten vom Gericht durchgeführt
-werden können, nehmen der Instruktionsrichter oder eine Delegation des
-Gerichtes vor.
-§ 56. 5. Verweis auf die Zivilprozessordnung
 1
+
+§ 55. ) 4. Beweiserhebungen
+Die Beweise können durch das Gericht, eine Delegation des Gerichtes oder
+durch den Instruktionsrichter abgenommen werden. Sie werden durch das
+Gericht selbst abgenommen, soweit dies vom übergeordneten Recht oder
+von einer Partei ausdrücklich verlangt wird.
+§ 56. 5. Verweis auf die Zivilprozessordnung
 Die Parteibefragung, die Pflicht, Urkunden vorzulegen, die Zeugnispflicht, die Durchführung des Zeugenverhörs, der Augenschein, der Sachverständigenbeweis und die schriftlichen Auskünfte richten sich nach den
 Vorschriften der Zivilprozessordnung.
 2
 Die besonderen Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
+1
+
 § 57. VI. Säumnisfolgen
 Bleiben Parteien im Instruktions- oder Beweisverfahren oder an der
 Hauptverhandlung trotz gehöriger Vorladung aus, so wird aufgrund der
 Akten verfügt und entschieden.
-
-11
-
-124.11
 § 58.
 
 VII. Sinngemässe Anwendung der ZPO; Vorbehalt der
 Spezialgesetzgebung
+1
 Soweit nicht anderes bestimmt ist, finden auf das Verfahren vor den
 Verwaltungsgerichtsbehörden die Vorschriften der Zivilprozessordnung
 sinngemäss Anwendung.
 2
 Die besonderen Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
-1
+2
 
-§ 59. VIII. Aufbewahrung von Akten
+§ 59. ) VIII. Aufbewahrung von Akten
 Die Akten der Verwaltungsprozesse und Beschwerdeentscheide werden
-von der betreffenden Verwaltungsgerichtsbehörde, diejenigen der kantonalen Schätzungskommissionen vom Verwaltungsgericht aufbewahrt.
+von der betreffenden Verwaltungsgerichtsbehörde aufbewahrt.
 
 D. Verwaltungsgerichtliche Klage
 § 60. I. Klageanhebung
@@ -648,6 +894,21 @@ und des Streitgegenstandes anhängig gemacht werden.
 2
 Der Präsident oder der Instruktionsrichter kann auf Begehren einer Partei
 oder von sich aus einen Sühneversuch durchführen.
+
+________________
+1
+
+)
+)
+
+2
+
+14
+
+§ 55 Fassung vom 5. Dezember 2007.
+§ 59 Fassung vom 5. Dezember 2007.
+
+124.11
 1
 
 § 61. ) II. Rechtsschriftenwechsel
@@ -659,17 +920,17 @@ Einreichung der Antwort eine Replik und Duplik zulassen.
 Die Rechtsschriften müssen ein Rechtsbegehren und eine Begründung
 enthalten.
 3
-Vor der Kantonalen Schätzungskommission findet in der Regel kein
-Rechtsschriftenwechsel statt.
+2
+... )
 § 62. III. Beweisverfügung
-1
 Nach Durchführung des Schriftenwechsels erlässt der Präsident oder der
 Instruktionsrichter mit oder ohne Parteiverhandlung die Beweisverfügung.
 2
-Im Verfahren vor den kantonalen Schätzungskommissionen werden die
-Parteien regelmässig zu einem Augenschein vorgeladen.
-§ 63. IV. Hauptverhandlung
+3
+... )
 1
+
+§ 63. IV. Hauptverhandlung
 Die Hauptverhandlung findet in sinngemässer Anwendung der Vorschriften der Zivilprozessordnung statt.
 2
 Zur Begründung ihrer Anträge erhält jede Partei einmal das Wort. Ausnahmsweise kann das Wort ein zweites Mal erteilt werden.
@@ -678,18 +939,9 @@ Die Urteilsfällung kann, nach Anhören der Parteien, verschoben werden.
 4
 Der Entscheid wird in der Regel mündlich eröffnet; das begründete Urteil
 wird schriftlich zugestellt.
-
-________________
 1
 
-)
-
-12
-
-§ 61 Fassung vom 4. Mai 1997.
-
-124.11
-bis 1
+bis 4
 
 bis
 
@@ -704,6 +956,26 @@ War eine Partei in entschuldbarer Weise verhindert, an der Hauptverhandlung teil
 Dem Begehren ist stattzugeben, sofern anzunehmen ist, dass das Wegbleiben der Partei das Urteil beeinflusst hat.
 1
 
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+§ 61 Fassung vom 4. Mai 1997.
+§ 61 Absatz 3 aufgehoben am 5. Dezember 2007.
+§ 62 Absatz 2 Fassung vom 5. Dezember 2007.
+bis
+§ 63 eingefügt am 12. Juni 1994; GS 93, 118.
+
+15
+
+124.11
 E. Verwaltungsgerichtsbeschwerde
 § 66. I. Zulässigkeit
 Die Beschwerde ist zulässig gegen Entscheide und Verfügungen, durch die
@@ -713,45 +985,61 @@ von erheblichem Nachteil sind, sind Hauptentscheiden gleichgestellt.
 Die Beschwerdefrist beträgt 10 Tage seit Eröffnung der Verfügung oder
 des Entscheides. Besondere Fristen des Bundesrechtes und der kantonalen
 Steuergesetzgebung bleiben vorbehalten.
-§ 68. III. Einreichung und Begründung
+1
+
+§ 68. III. Einreichung und Begründung; neue Vorbringen )
 1
 Die Beschwerde ist schriftlich einzureichen und mit einem Antrag zu
 versehen; sie ist zu begründen; die Beweismittel sind anzugeben.
 2
-Beschwerdeschriften, die diesen Erfordernissen nicht genügen, sind an
-den Beschwerdeführer unter Fristansetzung zur Ergänzung zurückzuweisen.
+Genügt die Beschwerdeschrift den Anforderungen nicht, so ist eine angemessene Frist zur Verbesserung anzusetzen unter Androhung des Nicht2
+eintretens im Unterlassungsfalle. )
 3
-§ 52 Absatz 2 ist sinngemäss anwendbar.
+Mit der Beschwerde dürfen keine neuen Begehren vorgebracht werden.
+Hingegen sind neue tatsächliche Behauptungen und die Bezeichnung
+neuer Beweismittel, wenn sie mit dem Streitgegenstand zusammenhänbis
+gen, bis zum Schluss des Beweisverfahrens erlaubt. § 31 Absatz 2 ist sinn3
+gemäss anwendbar. )
 § 69. IV. Vernehmlassung und Akteneinsendung
-1
 Die Beschwerdeschrift wird der Behörde, deren Verfügung oder Entscheid angefochten wird, zur Akteneinsendung und allfälligen Vernehmlassung zugestellt. Dritten Beteiligten ist Gelegenheit zur Stellungnahme
 zu bieten.
+1bis
+bis
+4
+§ 34 ist sinngemäss anwendbar. )
 2
 Der Instruktionsrichter oder die Verwaltungsgerichtsbehörde kann einen
 weiteren Schriftenwechsel anordnen.
+3
+Dem Beschwerdeführer ist, soweit nötig, Gelegenheit zu geben, zu neuen
+Vorbringen oder Beweismitteln der Vernehmlassung schriftlich Stellung zu
+nehmen.
+1
 
 ________________
 1
 
 )
-
-bis
-
-§ 63 eingefügt am 12. Juni 1994; GS 93, 118.
-
-13
-
-124.11
+)
+)
+4
+)
+2
 3
 
-Dem Beschwerdeführer ist, soweit nötig, Gelegenheit zu geben, zu neuen
-Vorbringen oder Beweismitteln der Vernehmlassung schriftlich Stellung zu
-nehmen.
+16
+
+§ 68 Sachüberschrift Fassung vom 5. Dezember 2007.
+§ 68 Absatz 2 Fassung vom 5. Dezember 2007.
+§ 68 Absatz 3 Fassung vom 5. Dezember 2007.
+bis
+§ 69 Absatz 1 eingefügt am 5. Dezember 2007.
+
+124.11
 § 70. V. Aufschiebende Wirkung
 Einer Beschwerde kommt aufschiebende Wirkung nur zu, wenn der Präsident oder der Instruktionsrichter sie verfügt. Im Steuerverfahren kommt
 1
 ihr von Gesetzes wegen aufschiebende Wirkung zu. )
-
 § 71. VI. Hauptverhandlung
 Bei Disziplinarbeschwerden findet eine mündliche Verhandlung statt. In
 allen übrigen Fällen entscheiden die Verwaltungsgerichtsbehörden aufgrund der Akten; sie können, auf Antrag oder von Amtes wegen, eine
@@ -782,6 +1070,7 @@ Revisionsbegehren ist schriftlich bei der Verwaltungsgerichtsbehörde einzureich
 § 75. III. Verfahren
 Offensichtlich unbegründete Revisionsbegehren werden aufgrund der
 Akten entschieden. Im übrigen gelten die Vorschriften der Zivilprozessordnung.
+
 ________________
 1
 
@@ -794,14 +1083,14 @@ ________________
 
 3
 
-14
-
 Nach Art. 97 Absatz 1 AHVG erwachsen die Verfügungen der Ausgleichskasse
 und die Entscheide der kantonalen Rekursinstanzen in Rechtskraft, sofern gegen diese keine Beschwerde erhoben oder eine solche abgewiesen worden ist. §
 70 VRG ist daher in diesen Beschwerdesachen nicht anwendbar. Das gleiche gilt
 nach Art. 30 Absatz 4 KUVG für Streitigkeiten auf dem Gebiet der Krankenversicherung. Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
 § 71 Satz 2 Fassung vom 12. Juni 1994; GS 93, 118.
 Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
+
+17
 
 124.11
 G. Unentgeltliche Rechtspflege, unentgeltlicher
@@ -815,7 +1104,10 @@ Ordnungsbussen )
 Für die unentgeltliche Rechtspflege und den unentgeltlichen Rechtsbei3
 stand gelten die Bestimmungen der Zivilprozessordnung ) sinngemäss.
 § 77. II. Gerichts- und Parteikosten
-Die Gerichts- und Parteikosten werden nach den Grundsätzen der Zivilprozessordnung den Parteien auferlegt.
+Die Gerichts- und Parteikosten werden nach den Grundsätzen der Zivilprozessordnung den Parteien auferlegt. Den am verwaltungsgerichtlichen
+Beschwerdeverfahren beteiligten Behörden werden in der Regel keine
+Verfahrenskosten auferlegt und keine Parteientschädigungen zugespro4
+chen oder auferlegt. )
 § 78. III. Parteientschädigung
 Die Parteientschädigung ist in sinngemässer Anwendung des Gebührentarifs festzusetzen.
 § 79. IV. Ordnungsbusse
@@ -825,22 +1117,16 @@ den Bestimmungen der Zivilprozessordnung auferlegt werden.
 
 H. Besondere Bestimmungen für das Verfahren vor dem
 Versicherungsgericht
-4
+5
 
 § 80. ) Verordnung des Kantonsrates
 Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in
-5
-einer Verordnung ).
 6
+einer Verordnung ).
+7
 
 §§ 81 und 82. ... )
-5. Titel
 
-Vollstreckung
-§ 83. I. Grundsatz
-Verfügungen und Entscheide in Verwaltungssachen sind vollstreckbar,
-sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn einem
-Rechtsmittel keine aufschiebende Wirkung zukommt.
 ________________
 1
 
@@ -853,33 +1139,53 @@ ________________
 )
 6
 )
+7
+)
 2
 3
+
+18
 
 Titel Fassung vom 12. Juni 1994; GS 93, 118.
 § 76 Fassung vom 12. Juni 1994.
 BGS 221.1.
+§ 77 zweiter Satz angefügt am 5. Dezember 2007.
 § 80 Fassung nach Ziff. II/4 Änderung GO vom 28. Juni 1987; GS 90, 892.
 BGS 125.922.
 §§ 81 und 82 aufgehoben durch Ziff. II/4 Änderung GO vom 28. Juni 1987.
 
-15
-
 124.11
-§ 84. II. Zuständigkeit
+5. Titel
+
+Vollstreckung
+§ 83. I. Grundsatz
+Verfügungen und Entscheide in Verwaltungssachen sind vollstreckbar,
+sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn einem
+Rechtsmittel keine aufschiebende Wirkung zukommt.
 1
-Die Vollstreckung erfolgt durch den örtlich zuständigen Oberamtmann.
+
+§ 84. ) II. Zuständigkeit
+1
+Die Vollstreckung erfolgt durch die Vollstreckungsbehörde.
 2
-1
-... )
+Vollstreckungsbehörde ist der Vorsteher des örtlich zuständigen Oberamtes.
 § 85. III. Geld- und Sicherheitsleistungen
 Auf Geldzahlung oder Sicherheitsleistung lautende Verfügungen und
 Entscheide stehen vollstreckbaren gerichtlichen Urteilen gleich.
-§ 86. IV. Sonstige Leistungen
-In allen anderen Fällen erlässt der Oberamtmann einen Vollstreckungsbefehl. Darin werden die zur Herstellung des verfügungs- oder entscheidgemässen Zustandes nötigen und geeigneten Massnahmen angeordnet. Der
-Oberamtmann ist berechtigt, Verfügungen unter Hinweis auf Artikel 292
-des Schweizerischen Strafgesetzbuches zu erlassen, Ersatzvornahme auf
-Kosten des Pflichtigen anzuordnen oder polizeiliche Zwangsmittel in Anspruch zu nehmen.
+2
+
+§ 86. ) IV. Sonstige Leistungen
+1
+In allen anderen Fällen erlässt die Vollstreckungsbehörde einen Vollstrekkungsbefehl. Darin werden die zur Herstellung des verfügungs- und entscheidgemässen Zustandes nötigen und geeigneten Massnahmen angeordnet. Die Vollstreckungsbehörde ist berechtigt, Verfügungen unter
+Hinweis auf Artikel 292 des Schweizerischen Strafgesetzbuches zu erlassen,
+Ersatzvornahme auf Kosten des Pflichtigen anzuordnen oder polizeiliche
+Zwangsmittel in Anspruch zu nehmen.
+2
+Die Vollstreckungsbehörde kann von den um Vollstreckung ersuchenden
+Parteien, mit Ausnahme der hoheitlich handelnden Verwaltungen von
+Kanton und Gemeinden, die Bevorschussung oder Sicherstellung der Kosten des Vollstreckungsverfahrens verlangen. Wird die verlangte Bevorschussung oder Sicherstellung nicht geleistet, wird das Vollstreckungsverfahren eingestellt.
+3
+Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungsverfahrens.
 § 87. V. Fristansetzung
 Sieht der Vollstreckungsbefehl das Handeln Pflichtiger oder Dritter vor, so
 ist eine angemessene Frist einzuräumen.
@@ -889,16 +1195,31 @@ Absatz 2 dieses Gesetzes einen nach dem anwendbaren öffentlichen Recht
 rechtswidrigen Zustand fest, so ordnet sie, falls sie in der Sache zuständig
 ist, die Wiederherstellung des rechtmässigen Zustandes auf Kosten des
 Fehlbaren oder Verantwortlichen an. Andernfalls erstattet sie der zuständigen Behörde Meldung.
+________________
+1
+
+)
+)
+
+2
+
+§ 84 Fassung vom 5. Dezember 2007.
+§ 86 Fassung vom 5. Dezember 2007.
+
+19
+
+124.11
 § 89. VII. Rechtsmittel
+1
 Gegen Vollstreckungsbefehle und gegen Anordnungen nach §§ 86 und
-88 ist innert 10 Tagen die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht zulässig.
+88 kann innert zehn Tagen seit Eröffnung Beschwerde beim Verwaltungsgericht eingereicht werden. Die Beschwerde muss schriftlich erhoben
+werden; sie muss einen Antrag und eine Begründung enthalten; die Beweismittel sind anzugeben. Fehlen diese Erfordernisse, wird auf die Be1
+schwerde nicht eingetreten. )
 2
 Zur Begründung kann Unzuständigkeit der verfügenden Behörde, fehlende Vollstreckbarkeit oder Nichtübereinstimmung des Vollstreckungsbefehls mit der Verfügung geltend gemacht werden.
 3
 Der Beschwerde kommt aufschiebende Wirkung zu, sofern der Präsident
 oder der Instruktionsrichter nicht anders verfügt.
-1
-
 § 90. VIII. Ersatzvornahme
 1
 Ist Ersatzvornahme auf Kosten des Pflichtigen angeordnet worden, so
@@ -906,22 +1227,11 @@ sind die Kostenverfügungen einem vollstreckbaren Urteil gleichgestellt.
 2
 Für die Kosten der Ersatzvornahme steht dem vollstreckenden Gemeinwesen ein gesetzliches Pfandrecht im Sinne von § 284 des Gesetzes über
 die Einführung des Schweizerischen Zivilgesetzbuches zu.
-
-________________
-1
-
-)
-
-16
-
-§ 84 Absatz 2 aufgehoben am 4. Mai 1997.
-
-124.11
 6. Titel
 
 Schlussbestimmungen
 A. Änderung des Gesetzes über die Gerichtsorganisation
-1
+2
 
 § 91. ... )
 
@@ -930,6 +1240,20 @@ B. Änderung weiterer Erlasse
 In § 4 des Gesetzes über die Trinkerfürsorge vom 3. Juni 1938 sind die
 Worte «den Regierungsrat» zu ersetzen durch «das Departement des Innern».
 
+________________
+1
+
+)
+)
+
+2
+
+20
+
+§ 89 Absatz 1 Fassung vom 5. Dezember 2007.
+Aufgehoben durch § 117 Absatz 2 Buchstabe c GO.
+
+124.11
 C. Aufhebung von Gesetzen, Verordnungen und weiteren
 Erlassen
 § 93. Aufhebung
@@ -954,16 +1278,6 @@ h) §§ 17-19 des Gesetzes vom 20. Juni 1954 über die Versorgung und
 Verwahrung in Arbeitsanstalten;
 i) Kantonsratsbeschluss vom 27. November 1917/29. März 1960 über
 Organisation und Verfahren des Kantonalen Versicherungsgerichtes;
-________________
-1
-
-)
-
-Aufgehoben durch § 117 Absatz 2 Buchstabe c GO.
-
-17
-
-124.11
 k) Verordnung des Kantonsrates vom 29. November 1949 über die
 kantonale Rechtspflege in Militärversicherungssachen;
 bis
@@ -977,7 +1291,26 @@ Verwaltungsgerichts- und Vollstreckungsverfahren werden nach den Bestimmungen de
 § 95. II. Inkrafttreten
 Das Gesetz tritt nach Annahme durch das Volk in dem vom Regierungsrat
 zu bestimmenden Zeitpunkt in Kraft.
+
+21
+
+124.11
+E. Übergangsbestimmungen
+zur Gesetzesänderung vom
 1
+5. Dezember 2007 )
+2
+
+§ 96. ) Übergangsbestimmungen
+1
+Auf Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, sind
+grundsätzlich die neuen Bestimmungen anwendbar.
+2
+Auf das Beschwerdeverfahren vor derjenigen Beschwerdeinstanz, die bei
+Inkrafttreten dieses Gesetzes mit der Beschwerde befasst ist, sind die neuen Bestimmungen über die Verbesserung der Beschwerdeschrift und über
+die neuen Vorbringen nicht anwendbar. Insoweit bleiben die Bestimmungen des alten Rechts anwendbar.
+
+3
 
 Inkrafttreten am 1. April 1971. )
 
@@ -985,9 +1318,16 @@ ________________
 1
 
 )
+)
+)
 
-18
+2
+3
 
+22
+
+Titel eingefügt am 5. Dezember 2007.
+§ 96 eingefügt am 5. Dezember 2007.
 Inkrafttreten der Änderungen vom:
 - 12. Juni 1994 am 1. August 1994;
 - 22. September 1996 am 1. April 1997;
@@ -995,4 +1335,5 @@ Inkrafttreten der Änderungen vom:
 bis
 - 7. Februar 1999 RVOG / § 36 am 1. August 1999;
 - 7. Februar 1999 RVOG / § 8 Absatz 2 am 1. August 2000;
-- 24. Juni 2004 am 1. August 2005.
+- 24. Juni 2004 am 1. August 2005;
+- 5. Dezember 2007 am 1. April 2008.
