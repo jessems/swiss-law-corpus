@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/813"
 title: "Ordinanza del DFI del 23 novembre 2005 sui requisiti igienici (ORI)"
 short: "ORI"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20070101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/813/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-813-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI sui requisiti igienici
 817.024.1
 
 (ORI)
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 1° agosto 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 48 capoverso 1 lettere a–d dell’ordinanza del 23 novembre 20051
@@ -145,7 +145,8 @@ c.
 
 oggetti d’uso.
 
-RS 901.1
+[RU 1997 2995, 2000 179 187, 2002 290 2504, 2003 267, 2004 3439, 2006 2197 2359.
+RU 2007 681 all. n. I 2].
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5129).
 
@@ -1211,7 +1212,8 @@ pelli e pellicce trattate con soluzioni alcaline o acidi.
 
 materie prime siano sottoposte a un trattamento di lavaggio, di adeguamento del pH
 mediante soluzioni alcaline o acidi, seguito da uno o più risciacqui, filtrazione ed
-estrusione.
+estrusione. È consentito non eseguire la fase dell'estrusione nella fabbricazione di
+collagene a basso peso molecolare da materie prime ricavate da non ruminanti.28
 4 Possono essere utilizzati altri procedimenti, a condizione che siano considerati
 
 equivalenti.
@@ -1256,16 +1258,19 @@ Trattamento delle materie prime
 ciccioli devono essere trasportate e immagazzinate fino al momento della loro fusione in condizioni igieniche ineccepibili e a una temperatura interna non superiore a
 7 °C. Le materie prime possono essere immagazzinate e trasportate senza refrigerazione, purché siano sottoposte a fusione entro 12 ore dal giorno in cui sono state
 prodotte.
-2 I ciccioli ottenuti a una temperatura non superiore a 70 °C devono essere conser-
-
-vati:
+28
 
 18
+
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
 
 817.024.1
 
 Igiene
 
+2 I ciccioli ottenuti a una temperatura non superiore a 70 °C devono essere conser-
+
+vati:
 a.
 
 a una temperatura non superiore a 7 °C per al massimo 24 ore; o
@@ -1476,7 +1481,7 @@ latte non deve superare la temperatura di 10 °C.
 2 È possibile derogare a queste temperature, se il latte è raccolto o trasformato entro
 
 due ore dalla fine della mungitura.
-Art. 4728
+Art. 4729
 
 Consegna di latte crudo
 
@@ -1505,7 +1510,7 @@ ciò è necessario per ragioni tecnologiche e la sicurezza delle derrate aliment
 
 a garantire che prima della trasformazione siano osservati i seguenti valori di tolleranza:
 
-28
+29
 
 22
 
@@ -1530,14 +1535,14 @@ Igiene
 
 4 I valori di cui al capoverso 3 vanno verificati sulla base di metodi di riferimento
 
-del Manuale svizzero delle derrate alimentari29.
+del Manuale svizzero delle derrate alimentari30.
 Art. 49
 
-Trattamento termico
+Trattamento31
 
 1 Il latte è considerato pronto per il consumo soltanto se è stato sottoposto a un
 
-trattamento sufficiente. È considerato tale:30
+trattamento sufficiente. È considerato tale:32
 a.
 
 il riscaldamento a una temperatura minima di 72 °C durante 15 secondi o
@@ -1549,7 +1554,7 @@ b.
 il riscaldamento a temperatura ultra alta ai sensi dell’articolo 27 capoverso 2
 lettera b;
 
-c.31 la sterilizzazione ai sensi dell’articolo 27 capoverso 2 lettera c, purché la
+c.33 la sterilizzazione ai sensi dell’articolo 27 capoverso 2 lettera c, purché la
 stabilità microbiologica dei prodotti dopo un periodo d’incubazione di
 15 giorni a 30 °C o di 7 giorni a 55 °C in un recipiente chiuso o dopo che sia
 stato applicato un altro metodo in grado di dimostrare un trattamento termico
@@ -1568,7 +1573,31 @@ osservati i requisiti di cui all’articolo 27 e ci si deve attenere al procedim
 
 aziende che fabbricano prodotti a base di latte crudo, l’applicazione di
 adeguati procedimenti deve garantire costantemente la sicurezza delle derrate alimentari.
+
+5 La panna è considerata pronta per il consumo soltanto se è stata sottoposta a un
+trattamento termico conformemente all’articolo 27 capoverso 2.34
+
+30
+31
+32
+33
+34
+
+Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
+
+23
+
+817.024.1
 Art. 50
+
+Derrate alimentari e oggetti d'uso
 
 Trattamento di latte precedentemente sottoposto a trattamento
 termico
@@ -1578,29 +1607,11 @@ termico
 deve essere versato in contenitori chiusi, per evitare contaminazioni. Il sistema di
 chiusura deve essere concepito in modo da poter riconoscere e verificare facilmente
 se il contenitore è stato aperto.
-
-29
-30
-31
-
-Non pubblicato nella RU. Può essere richiesto presso l’UFCL, Vendita di pubblicazioni
-federali, 3003 Berna.
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-
-23
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
 2 Immediatamente
 
 dopo il trattamento termico, il latte pastorizzato deve essere
 
-raffreddato.32
+raffreddato.35
 3 Il latte riscaldato a temperatura ultra alta e il latte sterilizzato non devono più
 essere sottoposti a un nuovo riscaldamento.
 
@@ -1615,19 +1626,46 @@ gnati preimballati; fa eccezione il latte destinato a esercizi pubblici e mense 
 
 di mescita (recipiente, rubinetto ecc, ) garantisce un prelievo privo di contaminazioni. Il punto di consegna è tenuto a informare i consumatori sulla conservabilità del
 latte e sulle relative condizioni.
-Art. 5233
+Art. 5236
+
+Colostro e prodotti a base di colostro
+
+1 Gli articoli 46, 48 capoversi 1 e 2, 49 capoversi 1 e 3 nonché 50 capoverso 1 si
+
+applicano per analogia all’utilizzazione, alla trasformazione e al trattamento termico
+di colostro e di prodotti a base di colostro.
+2 Se non è raccolto quotidianamente, il colostro può essere surgelato dopo la mungi-
+
+tura. In questo caso una volta giunto nell’azienda di trasformazione deve rimanere
+surgelato fino alla sua trasformazione.
 Art. 53
 
 Latte e prodotti di latte di altri mammiferi
 
 1 Gli articoli 46–52, eccettuato l’articolo 48 capoverso 3, sono applicabili per analo-
 
-gia al latte di altri mammiferi e ai prodotti derivati.34
+gia al latte di altri mammiferi e ai prodotti derivati.37
 2 Nel caso di latte che, per motivi tecnici legati alla produzione, non può essere
 
 sottoposto a trattamento termico (p. es. latte di giumenta), il responsabile deve
 garantire la sicurezza delle derrate alimentari mediante una garanzia di qualità
 adeguata al prodotto.
+
+35
+36
+37
+
+24
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+817.024.1
+
+Igiene
 
 Sezione 9: Uova e ovoprodotti
 Art. 54
@@ -1645,23 +1683,6 @@ temperatura deve essere mantenuta, nella misura del possibile, costante.
 3 Le uova devono essere consegnate al consumatore entro 21 giorni dalla deposi-
 
 zione.
-32
-33
-34
-
-24
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
-(RU 2006 5129).
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-
-817.024.1
-
-Igiene
-
 Art. 55
 
 Aziende di lavorazione delle uova
@@ -1703,8 +1724,15 @@ albumi destinati al consumo umano.
 4 Dopo la rottura, ogni parte dell’uovo liquido deve essere sottoposta al più presto a
 
 un trattamento per eliminare i rischi microbiologici o per ridurli a un livello accettabile. Una partita il cui trattamento sia stato insufficiente può essere sottoposta
+
+25
+
+817.024.1
+
+Derrate alimentari e oggetti d'uso
+
 immediatamente a un nuovo trattamento nella stessa azienda, purché sia in questo
-modo resa idonea al consumo.35
+modo resa idonea al consumo.38
 5 L’albume destinato alla fabbricazione di albumina in polvere o cristallizzata sotto-
 
 posta a successivo trattamento termico non deve essere trattato ai sensi del capoverso 4.
@@ -1720,17 +1748,6 @@ privati degli zuccheri, purché tale processo sia eseguito al più presto.
 8 Gli ovoprodotti che non siano stati stabilizzati per la conservazione a temperatura
 
 ambiente devono essere refrigerati a una temperatura non superiore a 4 °C.
-35
-
-Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-
-25
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
 9 I prodotti da congelare devono essere surgelati immediatamente dopo il tratta-
 
 mento.
@@ -1740,10 +1757,10 @@ Art. 58
 Se per la produzione di una derrata alimentare sono utilizzati prodotti di base di
 origine animale contenenti anche ingredienti di origine vegetale (p. es. ravioli), i
 prodotti di base di origine animale devono essere ottenuti e trasformati secondo le
-disposizioni speciali del presente capitolo e dell’ordinanza del 23 novembre 200536
+disposizioni speciali del presente capitolo e dell’ordinanza del 23 novembre 200539
 sulle derrate alimentari di origine animale.
 
-Capitolo 5a37
+Capitolo 5a40
 Disposizioni speciali per l’analisi e la campionatura microbiologici
 Art. 58a
 
@@ -1754,7 +1771,23 @@ Obblighi del responsabile
 controllo autonomo, affinché:
 a.
 
+38
+39
+40
+
+26
+
 i criteri di igiene del processo siano rispettati per le materie prime e le derrate alimentari sottoposte al suo controllo;
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+RS 817.022.108
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5129).
+
+Igiene
+
+817.024.1
 
 b.
 
@@ -1778,20 +1811,6 @@ HACCP.
 
 partita di derrate alimentari o di un determinato processo, occorre rispettare almeno i
 piani di campionatura di cui agli allegati 1 e 3.
-
-36
-37
-
-26
-
-RS 817.022.108
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5129).
-
-817.024.1
-
-Igiene
-
 3 Il responsabile può applicare altre procedure di campionatura e di analisi se può
 
 dimostrare all’autorità di esecuzione competente che tali procedure forniscono
@@ -1832,13 +1851,18 @@ soddisfacenti per 30 settimane consecutive.
 5 Le aziende di commercio al dettaglio sono esonerate dagli obblighi di cui ai capo-
 
 versi 3 e 4.
+27
+
+817.024.1
 Art. 58d
+
+Derrate alimentari e oggetti d'uso
 
 Campionatura nelle aree di trasformazione e delle attrezzature
 
 1 Se necessario per verificare il rispetto dei criteri, sono prelevati campioni dalle aree
 
-di trasformazione e dalle attrezzature utilizzate, impiegando come metodo di riferimento la norma ISO/DIN 1859338.
+di trasformazione e dalle attrezzature utilizzate, impiegando come metodo di riferimento la norma ISO/DIN 1859341.
 2 Le aziende del settore alimentare che fabbricano derrate alimentari pronte per il
 
 consumo che possono presentare un rischio per la salute umana dovuto a Listeria
@@ -1846,22 +1870,10 @@ monocytogenes, prelevano campioni nelle aree di lavorazione e dalle attrezzature
 utilizzate per individuare la presenza di Listeria monocytogenes nell’ambito del loro
 piano di campionatura.
 3 Le aziende del settore alimentare che fabbricano alimenti in polvere per lattanti o
-derrate alimentari in polvere a fini medici speciali destinate a bambini di età inferio38
-
-Le norme tecniche sono consultabili gratuitamente presso l’Ufficio federale della sanità
-pubblica, 3003 Berna oppure possono essere ordinate dietro pagamento presso
-l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur o
-all’indirizzo www.snv.ch.
-
-27
-
-817.024.1
-
-Derrate alimentari e oggetti d'uso
-
-re ai sei mesi che possono comportare un rischio da Enterobacter sakazakii tengono
+derrate alimentari in polvere a fini medici speciali destinate a bambini di età inferiore ai sei mesi che possono comportare un rischio da Enterobacter sakazakii tengono
 sotto sorveglianza, nell’ambito del loro piano di campionatura, le aree di lavorazione
 e le attrezzature utilizzate per individuare la presenza di enterobatteriacee.
+
 Art. 58e
 
 Analisi delle tendenze
@@ -1892,6 +1904,19 @@ utilizzati per scopi diversi da quelli a cui erano destinati inizialmente, purch
 uso non comporti un rischio per la salute umana o animale, sia stato deciso
 nell’ambito delle procedure basate sui principi del metodo HACCP e sia autorizzato
 dall’autorità di esecuzione competente.
+41
+
+28
+
+Le norme tecniche sono consultabili gratuitamente presso l’Ufficio federale della sanità
+pubblica, 3003 Berna oppure possono essere ordinate dietro pagamento presso
+l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur o
+all’indirizzo www.snv.ch.
+
+817.024.1
+
+Igiene
+
 5 Se i risultati relativi ai criteri di igiene del processo sono insoddisfacenti, vanno
 
 adottate le misure previste nell’allegato 3
@@ -1903,18 +1928,11 @@ Adeguamento degli allegati
 
 L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati alla presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei più
 importanti partner commerciali della Svizzera.
-
-28
-
-817.024.1
-
-Igiene
-
 Art. 60
 
 Diritto previgente: abrogazione
 
-L’ordinanza sui requisiti igienici del 26 giugno 199539 è abrogata.
+L’ordinanza sui requisiti igienici del 26 giugno 199542 è abrogata.
 Art. 61
 
 Disposizioni transitorie
@@ -1929,34 +1947,41 @@ Art. 62
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
-Disposizione finale della modifica del 15 novembre 200640
+Disposizione finale della modifica del 15 novembre 200643
 Le derrate alimentari e gli oggetti d’uso possono ancora essere fabbricati secondo il
 diritto previgente fino al 30 giugno 2007. Possono essere consegnati ai consumatori
 fino a esaurimento delle scorte.
+Disposizioni transitorie della modifica del 7 marzo 200844
+Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+ordinanza possono essere importate e fabbricate secondo il diritto anteriore sino al
+31 marzo 2009. Possono essere consegnate ai consumatori fino a esaurimento delle
+scorte.
 
-39
-40
+42
+43
+44
 
 [RU 1995 3445, 1998 321, 2000 368, 2002 839, 2004 543]
 RU 2006 5129
+RU 2008 1167
 
 29
 
 Prodotti immessi sul mercato durante il loro periodo di conservabilità
 
-Il risultato è insoddisfacente se più di c/n analisi rilevano un valore ≥ M (valore limite).
+Il risultato è insoddisfacente, se più di c/n analisi rivelano un valore ≥ M (valore limite).
 
 Campo d’applicazione:
 
-Interpretazione dei
-risultati delle analisi
+Interpretazione dei risultati
+delle analisi:
 
 30
 
-Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
 Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
-Metodi di riferimento del Manuale svizzero delle derrate alimentari42
+metodi di riferimento del Manuale svizzero delle derrate alimentari46
 
 Metodi:
 
@@ -1974,12 +1999,12 @@ c
 
 Legenda:
 
-41
-42
+45
+46
 
 817.024.1
-Allegato 141
-(art. 3 cpv. 2 lett. b, 5, 25 cpv. 2, 58a cpv. 2, 58b cpv. 1 e 2, 58f cpv. 1 e 5)
+Allegato 145
+(art. 3 cpv. 2 lett. b, art. 5, 25 cpv. 2, 58a cpv. 2, 58b cpv. 1 e 2 nonché 58f cpv. 1 e 5)
 
 Criteri di sicurezza delle derrate alimentari, valori limite
 
@@ -1989,45 +2014,30 @@ Derrate alimentari e oggetti d'uso
 
 Salmonella spp.
 
-– Derrate alimentari pronte per il consumo che possono
-favorire il moltiplicarsi di Listeria monocytogenes
-
-Listeria monocytogenes
+30
 
 10
 
-1
-30
-
-– Alimenti per lattanti e alimenti di proseguimento, pronti
-o meno per il consumo
-
-– Acqua potabile
-
+– Alimenti per lattanti e alimenti di proseguimento,
+pronti o meno per il consumo
 – Alimenti in polvere per lattanti e derrate alimentari in
 polvere a fini medici speciali destinate a lattanti di età
-inferiore ai 6 mesi
-
-5
-
-0
-0
-
-0
-
-0
+inferiore ai sei mesi
 
 0
 
 5
 
-– Derrate alimentari pronte per il consumo che non favoriscono il moltiplicarsi di Listeria monocytogenes
+0
+
+0
+
+0
 
 0
 
 5
 
-nr in 5 l
 nr in 25 g
 
 nr in 25 g
@@ -2040,12 +2050,34 @@ nr in 25 g
 
 m=M
 
+5
+
+– Derrate alimentari pronte per il consumo che possono
+favorire il moltiplicarsi di Listeria monocytogenes
+
+Listeria monocytogenes
+
+Valore limite UFC
+
+c
+
+Piano di campionatura
+n
+
+– Derrate alimentari pronte per il consumo che non
+favoriscono il moltiplicarsi di Listeria monocytogenes
+
+Fase di preparazione/prodotti
+
+Microorganismi
+
+Igiene
+
 Tale criterio deve essere
 rispettato soltanto se il
 criterio di igiene del processo
 per questo tipo di alimento
-rileva la presenza di
-Enterobacteriaceae.
+rileva la presenza di Enterobacteriaceae.
 
 Il responsabile deve essere in
 grado di dimostrare che il
@@ -2059,165 +2091,177 @@ in grado di dimostrare che il
 prodotto non supererà il
 limite di 100 ufc/g durante il
 periodo di conservabilità.
-I prodotti con pH ≤ 4,4 o aw ≤
-0,92, i prodotti con pH ≤ 5,0
-e aw ≤ 0,94 e i prodotti con
-un periodo di conservabilità
-inferiore a cinque giorni sono
-attribuiti automaticamente a
-questa categoria.
+I prodotti con pH ≤ 4,4 o
+aw ≤ 0,92, i prodotti con
+pH ≤ 5,0 e aw ≤ 0,94 e i
+prodotti con un periodo di
+conservabilità inferiore a
+cinque giorni sono attribuiti
+automaticamente a questa
+categoria.
 
 Osservazioni
 
-c
-
-n
-
-Valore limite UFC
-
-Fase di preparazione/Prodotti
-
-Microrganismi
-
-Piano di campionatura
-
 817.024.1
-
-Igiene
 
 32
 
-– Latte in polvere, siero di latte in polvere
+Microorganismi
+
+– Latte in polvere e siero di latte in polvere
 – Gelatina e collagene
 
-– Derrate alimentari pronte per il consumo a base di uova
-crude, eccettuati i prodotti per i quali il procedimento
-di trasformazione o la composizione del prodotto
-permettono di escludere il rischio di salmonella
-– Molluschi bivalvi vivi ed echinodermi, tunicati e
-gasteropodi marini vivi
-– Crostacei e molluschi cotti
 – Semi germogliati pronti per il consumo
 – Frutta e verdura pretagliata pronta per il consumo
-– Succhi di frutta e di verdura non pastorizzati pronti per il
-consumo
-– Ovoprodotti, eccettuati i prodotti per i quali il procedimento di fabbricazione o la composizione del prodotto
-permettono di escludere il rischio di salmonella
-– Gelati, eccettuati i prodotti per i quali il procedimento di
-fabbricazione o la composizione del prodotto
+– Succhi di frutta e di verdura non pastorizzati e pronti
+per il consumo
+– Ovoprodotti, eccettuati i prodotti per i quali il
+procedimento di fabbricazione o la composizione del
+prodotto permettono di escludere il rischio di
+salmonella
+– Gelati, eccettuati i prodotti per i quali il procedimento
+di fabbricazione o la composizione del prodotto
 permettono di escludere il rischio di salmonella
 – Formaggi, burro o panna ottenuti da latte crudo o da
-latte sottoposto a trattamento termico a una temperatura
-inferiore a quella della pastorizzazione;
-0
-0
-0
-0
-0
-0
-0
+latte sottoposto a trattamento termico a una
+temperatura inferiore a quella della pastorizzazione
 
-5
-5
-5
-5
-5
-5
-5
+– Derrate alimentari pronte per il consumo a base di
+uova crude, eccettuati i prodotti per i quali il procedimento di trasformazione o la composizione del prodotto permettono di escludere il rischio di salmonella
+- Molluschi bivalvi vivi ed echinodermi, tunicati e
+gasteropodi marini vivi
+– Crostacei e molluschi cotti
 
-0
-0
+Fase di preparazione/prodotti
 
-0
-
-5
-
-5
-5
-
-0
-
-5
-
-c
-
-nr in 25 g
-nr in 25 g
-
-nr in 25 g
-
-nr in 25 g
-
-nr in 25 g
-
-nr in 25 g
-nr in 25 g
-nr in 25 g
-nr in 25 g
-
-nr in 25 g
-
-nr in 25 g
+Derrate alimentari e oggetti d'uso
 
 m=M
 
+0
+0
+0
+0
+0
+
+0
+0
+
+5
+5
+5
+5
+5
+
+5
+5
+
+0
+0
+
+0
+
+5
+
+5
+5
+
+0
+
+5
+
+nr in 25 g
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+nr in 25 g
+nr in 25 g
+nr in 25 g
+
+nr in 25 g
+
+nr in 25 g
+
 Valore limite UFC
+
+c
+
+Piano di campionatura
+n
 
 Tale criterio si applica
 soltanto ai gelati contenenti
-ingredienti a base di latte
+ingredienti a base di latte.
 Ad eccezione dei prodotti per
 i quali il responsabile può
-dimostrare, con soddisfazione dell’autorità di esecuzione
+dimostrare, con soddisfazione
+dell’autorità di esecuzione
 competente, che grazie al
-tempo di maturazione e
-all’aw del prodotto, non vi è
-rischio di contaminazione da
+tempo di maturazione e all’aw
+del prodotto, non vi è rischio
+di contaminazione da
 salmonella.
 
 Osservazioni
 
-n
-
-Piano di campionatura
-
-Microrganismi
-
-Fase di preparazione/Prodotti
-
 817.024.1
-
-Derrate alimentari e oggetti d'uso
-
-33
-
-RS 817.022.108
 
 – Cosmetici per bimbi e cosmetici da applicarsi in
 prossimità degli occhi
 
 Pseudomonas aeruginosa
 
-43
+33
 
-– Acqua potabile
+RS 817.022.108
 
-1
-
-1
-
-1
-
-Molluschi bivalvi vivi ed echinodermi, tunicati e
+– Molluschi bivalvi vivi ed echinodermi, tunicati e
 gasteropodi marini vivi
 
+Escherichia coli
+
+47
+
+– Alimenti in polvere per lattanti e derrate alimentari in
+polvere a fini medici speciali destinate a lattanti di età
+inferiore ai sei mesi
+
+– Prodotti a base di carne destinati a essere consumati
+crudi, eccettuati i prodotti per i quali il procedimento
+di fabbricazione o la composizione del prodotto
+permettono di escludere il rischio di salmonella
+– Carne macinata, preparati di carne destinati a essere
+consumati crudi
+– Carni separate meccanicamente
+– Carne macinata e preparati di carne di ogni specie
+destinate a essere consumate cotte; prodotti a base di
+carne di pollame destinati a essere consumati cotti
+
+Fase di preparazione/prodotti
+
+Enterobacter sakazakii
+
+Microorganismi
+
+Igiene
+
+m=M
+
 0
 1
 
 5
 5
 
-0
+1
+
+1
 
 0
 
@@ -2235,36 +2279,10 @@ gasteropodi marini vivi
 
 5
 
-– Alimenti in polvere per lattanti e derrate alimentari in
-polvere a fini medici speciali destinate a lattanti di età
-inferiore ai sei mesi
-
-Campylobacter spp.
-Thermotolerante
-
-Escherichia coli
-
-Enterobacter sakazakii
-
-– Prodotti a base di carne destinati a essere consumati
-crudi, eccettuati i prodotti per i quali il procedimento di
-fabbricazione o la composizione del prodotto
-permettono di escludere il rischio di salmonella
-– Carne macinata, preparati di carne destinati a essere
-consumati crudi
-– Carni separate meccanicamente
-– Carne macinata e preparati di carne di ogni specie
-destinate a essere consumate cotte; prodotti a base di
-carne di pollame destinati a essere consumati cotti
-
-c
-
-101 per g
-
 230 MPN/100 g
 di carne e liquido
 intravalvare
-nr in 5 l
+101 per g
 
 nr in 10 g
 
@@ -2274,16 +2292,21 @@ nr in 10 g
 nr in 25 g
 
 nr in 25 g
-
-m=M
 
 Valore limite UFC
 
+c
+
+Piano di campionatura
+n
+
 C = 0 per i prodotti esportati
-nei Paesi elencati nell’articolo 9a dell’ordinanza del
-DFI del 23 novembre 200543
-sulle derrate alimentari di
-origine animale.
+nei Paesi elencati
+nell’articolo 9a
+dell’ordinanza del DFI del
+23 novembre 200547 sulle
+derrate alimentari di origine
+animale.
 Tale criterio deve essere
 rispettato soltanto se il
 criterio di igiene del processo
@@ -2295,29 +2318,23 @@ costituito da almeno
 
 Osservazioni
 
-n
-
-Piano di campionatura
-
-Microrganismi
-
-Fase di preparazione/Prodotti
-
 817.024.1
 
-Igiene
+Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006 (RU 2006 5129). Aggiornato dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
+Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+
+48
+49
+
+34
 
 Bevande da distributori automatici
 
-Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
-Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
-
 3
 
-44
-45
-
-34
+Per i prodotti con ingredienti fermentati non
+è possibile applicare il valore relativo ai
+germi aerobi mesofili.
 
 Articoli di pasticceria
 
@@ -2339,39 +2356,29 @@ Escherichia coli
 Stafilococchi a coagulasi positiva
 Germi aerobi, mesofili
 
-Panna montata
-
 Valore di tolleranza
 UFC
 
-Per i prodotti con ingredienti fermentati non
-è possibile applicare il valore relativo ai
-germi aerobi mesofili.
-
-Osservazioni
-
-Acqua potabile, acqua minerale, acqua sorgiva e ghiaccio
-
-Elenco B:
+Panna montata
 
 Criteri d’analisi
-
-Prodotti fabbricati, trasformati o preparati dal rivenditore al dettaglio durante il loro periodo
-di conservabilità. Sono fatti salvi i prodotti di cui all’allegato 3.
 
 1
 
 Prodotto
 
-817.024.1
-Allegato 244
-(art. 3 cpv. 2 lett. b, 5, 25 cpv. 2 e 58a cpv. 2)
-
-Elenco A:
-
 A. Categorie di prodotto
+Osservazioni
+
+Elenco A: Prodotti fabbricati, trasformati o preparati dal rivenditore al dettaglio durante il loro periodo
+di conservabilità. Sono fatti salvi i prodotti di cui all’allegato 3, ciò significa che i prodotti disciplinati
+nell’allegato 3 non possono essere controllati con i criteri d’analisi dell’allegato 2.
 
 Campo d’applicazione:
+
+Elenco B: Acqua potabile, acqua minerale, acqua sorgiva e ghiaccio
+
+Metodi di riferimento del Manuale svizzero delle derrate alimentari49
 
 Metodi:
 
@@ -2379,7 +2386,10 @@ Metodi:
 
 UFC
 
-Metodi di riferimento del Manuale svizzero delle derrate alimentari45
+Allegato 248
+(art. 3 cpv. 2 lett. b, art. 5, 25 cpv. 2 e 58a cpv. 2)
+
+817.024.1
 
 Legenda:
 
@@ -2596,26 +2606,48 @@ Osservazioni
 
 37
 
-500 000/g
-
-Introdotto dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5129).
-Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
-
 2
 
-46
-47
+50/g
+
+500/g
+
+500 000/g 5 000 000/g
+
+Questo criterio non si applica alla carne
+macinata prodotta al dettaglio quando la
+conservabilità del prodotto è inferiore a 24 ore.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime.
+
+Osservazioni e misure in caso di risultati insoddisfacenti
+
+Introdotto dal n. II dell’O del DFI del 15 nov. 2006 (RU 2006 5129). Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 7 mar. 2008 (RU 2008 1167).
+Non pubblicato nella RU; è disponibile presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 5
 
+Escherichia coli
+
+2
+
+M
+
+50
+51
+
+5
+
+Germi aerobi, mesofili
+
 m
 
-Carne macinata, carni separa- Germi aerobi, mesofili
-te meccanicamente
+Valore di tolleranza UFC
+
+Carne macinata,
+carni separate meccanicamente
 
 c
-
-Valore di tolleranza UFC
 
 1
 
@@ -2623,33 +2655,21 @@ n
 
 Piano di campionatura
 
-5 000 000/g
+Interpretazione dei risultati
+dell'analisi
 
-M
-
-Tale criterio non si applica alla carne
-macinata prodotta al dettaglio quando la
-conservabilità del prodotto è inferiore a
-24 ore.
-
-Osservazioni e azioni in caso di risultati
-insoddisfacenti
-
-Il risultato è insoddisfacente quando almeno un’analisi rileva un valore ≥ M o quando più di c/n analisi rilevano
-valori ≥ m.
-
-Interpretazione dei
-risultati della analisi
-
-Microrganismi
+Microorganismi
 
 Prodotti alla fine del processo di fabbricazione
+
+Il risultato è insoddisfacente quando almeno un’analisi rileva un valore≥ M o quando più di c/n analisi rilevano
+valori ≥ m.
 
 Campo d’applicazione:
 
 Prodotto
 
-Metodi di riferimento del Manuale svizzero delle derrate alimentari47
+Metodi di riferimento del Manuale svizzero delle derrate alimentari51
 
 Metodi:
 
@@ -2663,8 +2683,8 @@ n
 c
 nr
 
-Allegato 346
-(art. 3 cpv. 2 lett. b, 5, 58a cpv. 2, 58b cpv. 1 e 2 e 58f cpv. 1 e 5)
+Allegato 350
+(art. 3 cpv. 2 lett. b, art. 5, 58a cpv. 2, 58b cpv. 1 e 2 nonché 58f cpv. 1 e 5)
 
 817.024.1
 
@@ -2682,9 +2702,14 @@ Formaggi a base di latte o
 siero di latte sottoposto a
 trattamento termico
 
+Formaggi a base di latte
+crudo
+
 3
 
 4
+
+5
 
 38
 
@@ -2696,15 +2721,16 @@ Prodotto
 
 Derrate alimentari e oggetti d'uso
 
+Stafilococchi a coagulasi
+positiva
+
 Escherichia coli
 
 Enterobacteriaceae
 
 Escherichia coli
 
-Escherichia coli
-
-Microrganismi
+Microorganismi
 
 5
 
@@ -2713,8 +2739,6 @@ Microrganismi
 5
 
 5
-
-n
 
 2
 
@@ -2727,20 +2751,19 @@ n
 c
 
 Piano di campionatura
+n
 
-m
+500/g
+
+10 000/g
 
 100/g
 
 < 1/ml
 
-500/g
+m
 
-50/g
-
-Valore di tolleranza UFC
-
-500/g
+100 000/g
 
 1 000/g
 
@@ -2750,79 +2773,69 @@ Valore di tolleranza UFC
 
 M
 
-Tale criterio non si applica ai prodotti
-destinati a essere ulteriormente
-trasformati.
-Azione: controllo dell’efficacia del
-trattamento termico, prevenzione della
-ricontaminazione e verifica della qualità
-delle materie prime.
-Tale criterio si applica al momento in cui
-si prevede che il numero di E. coli sia più
-elevato, in genere dopo la compressione.
-Azione: miglioramento delle condizioni
-igieniche durante la fabbricazione e della
-scelta delle materie prime.
+Valore di tolleranza UFC
 
-Azioni per i punti 1+ 2: miglioramento
-delle condizioni igieniche durante la
-fabbricazione e della scelta delle materie
-prime.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime.
+Questo criterio non si applica ai prodotti
+destinati a essere ulteriormente trasformati.
+Misure: controllo dell’efficacia del trattamento
+termico, prevenzione della ricontaminazione e
+verifica della qualità delle materie prime.
+Questo criterio si applica nel momento in cui si
+prevede che il numero di E. coli raggiunga il
+livello massimo, in genere dopo la
+compressione.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime.
+Questo criterio si applica nel momento in cui si
+prevede che il numero di stafilococchi a
+coagulasi positiva raggiunga il livello massimo,
+in genere dopo la compressione.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime. Se si
+rilevano valori superiori a 100 000 ufc/g, la
+partita di formaggio deve essere sottoposta alle
+prove sulle enterotossine stafilococciche.
 
-Osservazioni e azioni in caso di risultati
-insoddisfacenti
+Osservazioni e misure in caso di risultati insoddisfacenti
 
 817.024.1
 
-39
+Formaggi stagionati a base
+di latte o siero di latte
+sottoposto a pastorizzazione o a trattamento
+termico a una temperatura
+superiore a quella della
+pastorizzazione
 
 7
 
+39
+
 Formaggi a base di latte
-Stafilococchi a coagulasi
-sottoposto a trattamento
-positiva
-termico a una temperatura
-inferiore a quella della
-pastorizzazione e formaggi
-stagionati a base di latte o
-siero di latte sottoposto a
-pastorizzazione o a trattamento termico a una temperatura
-più elevata di quella della
-pastorizzazione
-Formaggi a pasta molle non Stafilococchi a coagulasi
-stagionati (formaggi freschi) positiva
-a base di latte o siero di latte
-sottoposto a pastorizzazione o
-a trattamento termico a una
-temperatura più elevata di
+che è stato sottoposto a un
+trattamento termico a una
+temperatura inferiore a
 quella della pastorizzazione
 
 6
-
-Stafilococchi a coagulasi
-positiva
-
-Formaggi a base di latte
-crudo
-
-Microrganismi
-
-5
 
 Prodotto
 
 Igiene
 
-5
+Stafilococchi a coagulasi
+positiva
+
+Stafilococchi a coagulasi
+positiva
+
+Microorganismi
 
 5
 
 5
-
-n
-
-2
 
 2
 
@@ -2831,89 +2844,81 @@ n
 c
 
 Piano di campionatura
-
-10/g
-
-100/g
-
-10 000/g
+n
 
 m
 
-Valore di tolleranza UFC
+100/g
 
 100/g
 
 1 000/g
 
-100 000/g
+1 000/g
 
 M
 
-Tale criterio non si applica, se il responsabile è in grado di dimostrare, con
-soddisfazione delle autorità di esecuzione
-competenti, che il prodotto non presenta
-un rischio per quanto concerne
-l’enterotossina stafilococcica.
+Valore di tolleranza UFC
 
-Tale criterio si applica al momento in cui
-si prevede che il numero di stafilococchi
-a coagulasi positiva sia più elevato,
-in genere dopo la compressione.
-Azione per i punti 5–7: miglioramento
-delle condizioni igieniche durante la
-fabbricazione e della scelta delle materie
-prime. Se si rilevano valori superiori a
-100 000 ufc/g, la partita di formaggio
-deve essere sottoposta alle prove sulle
-enterotossine stafilococciche.
-Tale criterio si applica al momento in cui
-si prevede che il numero di stafilococchi
-a coagulasi positiva sia più elevato,
-in genere dopo la compressione.
-Tale criterio non si applica, se il responsabile è in grado di dimostrare, con
-soddisfazione delle autorità di esecuzione
-competenti, che il prodotto non presenta
-un rischio per quanto concerne
-l’enterotossina stafilococcica.
+Questo criterio si applica al momento in cui si
+prevede che il numero di stafilococchi a
+coagulasi positiva sia più elevato, in genere
+dopo la compressione.
+Questo criterio non si applica, se il responsabile
+è in grado di dimostrare, con soddisfazione
+delle autorità di esecuzione competenti, che il
+prodotto non presenta un rischio di contaminazione con l’enterotossina stafilococcica.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime. Se si
+rilevano valori superiori a 100 000 ufc/g, la
+partita di formaggio deve essere sottoposta alle
+prove sulle enterotossine stafilococciche.
+Questo criterio si applica al momento in cui si
+prevede che il numero di stafilococchi a
+coagulasi positiva sia più elevato, in genere
+dopo la compressione.
+Questo criterio non si applica, se il responsabile
+è in grado di dimostrare, con soddisfazione
+delle autorità di esecuzione competenti, che il
+prodotto non presenta un rischio di contaminazione con l’enterotossina stafilococcica.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e miglioramento della scelta delle materie prime. Se si
+rilevano valori superiori a 100 000 ufc/g, la
+partita di formaggio deve essere sottoposta alle
+prove sulle enterotossine stafilococciche.
 
-Osservazioni e azioni in caso di risultati
-insoddisfacenti
+Osservazioni e misure in caso di risultati insoddisfacenti
 
 817.024.1
 
-40
-
-Gelati e dessert a base di
-latte congelati
-
-11
-
-Enterobacteriaceae
-
-Alimenti in polvere per
-Enterobacteriaceae
-lattanti e derrate alimentari in
-polvere a fini medici speciali
-destinate a lattanti di età
-inferiore ai 6 mesi
-
-Stafilococchi a coagulasi
-positiva
-
-Burro e panna a base di latte Escherichia coli
-crudo sottoposto a trattamento termico a una
+Burro a base di latte crudo
+o di latte sottoposto a
+trattamento termico a una
 temperatura inferiore a
 quella della pastorizzazione
-Enterobacteriaceae
+Panna a base di latte crudo
+o di latte sottoposto a
+trattamento termico a una
+temperatura inferiore a
+quella della pastorizzazione
 Latte in polvere e siero di
 latte in polvere
 
-Microrganismi
+9
+
+40
+
+11
 
 10
 
-9
+Formaggi a pasta molle
+non stagionati (formaggi
+freschi) a base di latte o
+siero di latte sottoposto a
+pastorizzazione o a trattamento termico a una
+temperatura più elevata di
+quella della pastorizzazione
 
 8
 
@@ -2921,107 +2926,110 @@ Prodotto
 
 Derrate alimentari e oggetti d'uso
 
+Enterobacteriaceae
+
 5
 
-10
+5
 
-2
+5
+
+Escherichia coli
+
+Escherichia coli
+
+5
 
 0
 
 2
 
-0
-
-5
-
-5
+2
 
 2
 
 c
 
-5
-
+Piano di campionatura
 n
 
-Piano di campionatura
+Stafilococchi a coagulasi
+positiva
 
+Microorganismi
 m
 
 10/g
 
-nr in 10 g
-
 10/g
 
 10/g
 
 10/g
-
-Valore di tolleranza UFC
 
 M
 
-100/g
+Valore di tolleranza UFC
 
 100/g
 
 100/g
 
-Tali criteri non si applicano ai prodotti
+100/g
+
+Questi criteri non si applicano ai prodotti
 destinati a essere ulteriormente trasformati.
-Azione: controllo dell’efficacia del
-trattamento termico e prevenzione della
-ricontaminazione.
-Azione: miglioramento delle condizioni
-igieniche durante la produzione. Se si
-rilevano valori superiori ai 100 000 ufc/g,
-la partita di formaggio deve essere
-sottoposta alle prove sulle enterotossine
-stafilococciche.
-Azione: miglioramento delle condizioni
-igieniche durante la fabbricazione per
-ridurre la contaminazione. Se in una delle
-unità campionarie sono rilevate enterobatteriacee, la partita deve essere sottoposta alla ricerca di E. sakazakii e Salmonella.
-Tale criterio si applica soltanto ai gelati
-contenenti ingredienti a base di latte.
-Azione: miglioramento delle condizioni
-igieniche durante la produzione.
+Misure: controllo dell’efficacia del trattamento
+termico e prevenzione della ricontaminazione.
 
-Azione: miglioramento delle condizioni
-igieniche durante la fabbricazione e della
-scelta delle materie prime.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e della scelta
+delle materie prime.
 
-Osservazioni e azioni in caso di risultati
-insoddisfacenti
+Questo criterio non si applica, se il responsabile
+è in grado di dimostrare, con soddisfazione
+delle autorità di esecuzione competenti, che il
+prodotto non presenta un rischio di contaminazione con l’enterotossina stafilococcica.
+Misure: miglioramento delle condizioni igieniche durante la fabbricazione e miglioramento
+della scelta delle materie prime. Se si rilevano
+valori superiori a 100 000 ufc/g, la partita di
+formaggio deve essere sottoposta alle prove
+sulle enterotossine stafilococciche.
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione e della scelta
+delle materie prime.
+
+Osservazioni e misure in caso di risultati insoddisfacenti
 
 817.024.1
 
-Succhi di frutta e di verdura Escherichia coli
-non pastorizzati (pronti per il
-consumo)
+Gelati e dessert a base di
+latte congelati
 
-15
+Ovoprodotti
 
-41
+Prodotti a base di crostacei
+e molluschi cotti e
+sgusciati
 
-14
-
-Prodotti a base di crostacei e Escherichia coli
-molluschi cotti e sgusciati
-Stafilococchi a coagulasi
-positiva
-Frutta e verdura pretagliata Escherichia coli
+Frutta e verdura pretagliata
 (pronta per il consumo)
 
 13
 
-Enterobacteriaceae
+14
 
-Ovoprodotti
+15
 
-Microrganismi
+16
+
+41
+
+Alimenti in polvere per
+lattanti e derrate alimentari
+in polvere a fini medici
+speciali destinate a lattanti
+di età inferiore ai sei mesi
 
 12
 
@@ -3031,30 +3039,54 @@ Igiene
 
 5
 
-2
-
-2
-
-2
-
-5
+Stafilococchi a coagulasi
+positiva
+Escherichia coli
 5
 
+5
+
+5
+
+5
+
+10
+
+5
+
 2
+
+2
+
+2
+
+2
+
+2
+
+0
 
 2
 
 c
 
-5
-
-5
-
+Piano di campionatura
 n
 
-Piano di campionatura
+Escherichia coli
 
-100/g
+Enterobacteriaceae
+
+Enterobacteriaceae
+
+Enterobacteriaceae
+
+Stafilococchi a coagulasi
+positiva
+
+Microorganismi
+
+10/g
 
 100/g
 
@@ -3062,13 +3094,11 @@ Piano di campionatura
 
 1/g
 
-10/g o ml
+M
 
-m
+100/g
 
-Valore di tolleranza UFC
-
-1 000/g
+100/g
 
 1 000/g
 
@@ -3078,32 +3108,95 @@ Valore di tolleranza UFC
 
 100/g o ml
 
-M
+nr in 10 g
 
-Fase a cui si applica il criterio: durante il
+10/g
+
+10/g o ml
+
+m
+
+Valore di tolleranza UFC
+
+Fase di applicazione del criterio: durante il
 processo di lavorazione.
-Azione: miglioramento delle condizioni
-igieniche durante la fabbricazione e della
-scelta delle materie prime.
-Fase a cui si applica il criterio: durante il
-processo di fabbricazione.
-Azione: miglioramento delle condizioni
-igieniche durante la fabbricazione e della
-scelta delle materie prime.
+Misure: miglioramenti delle condizioni
+igieniche durante la fabbricazione e della scelta
+delle materie prime.
 
-Azione: Controllo dell’efficacia del
-trattamento termico e prevenzione della
-ricontaminazione.
-Azione: miglioramento delle condizioni
+Misure: miglioramento delle condizioni igieniche durante la fabbricazione. Se si rilevano
+valori superiori a 100 000 ufc/g, la partita di
+formaggio deve essere sottoposta alle prove
+sulle enterotossine stafilococciche.
+Misure: miglioramento delle condizioni igieniche durante la fabbricazione per ridurre la
+contaminazione. Se in una delle unità campionarie sono rilevate enterobacteriacee, la partita
+deve essere sottoposta alla ricerca di E. sakazakii e Salmonella.
+Questo criterio si applica soltanto ai gelati
+contenenti ingredienti a base di latte
+Misure: miglioramento delle condizioni
+igieniche durante la fabbricazione.
+Misure: controllo dell’efficacia del trattamento
+termico e prevenzione della ricontaminazione .
+Misure: miglioramento delle condizioni
 igieniche durante la fabbricazione.
 
-Osservazioni e azioni in caso di risultati
-insoddisfacenti
-
-817.024.1
+Osservazioni e misure in caso di risultati insoddisfacenti
 
 817.024.1
 
 42
+
+17
+
+Succhi di frutta e di
+verdura non pastorizzati
+(pronti per il consumo)
+
+Prodotto
+
+Derrate alimentari e oggetti d'uso
+
+Escherichia coli
+
+Microorganismi
+
+5
+
+2
+
+c
+
+Piano di campionatura
+n
+
+m
+
+100/g
+
+1 000/g
+
+M
+
+Valore di tolleranza UFC
+
+Fase di applicazione del criterio: durante il
+processo di lavorazione.
+Misure: miglioramenti delle condizioni
+igieniche durante la fabbricazione e della scelta
+delle materie prime.
+
+Osservazioni e misure in caso di risultati insoddisfacenti
+
+817.024.1
+
+Igiene
+
+817.024.1
+
+43
+
+817.024.1
+
+44
 
 Derrate alimentari e oggetti d'uso
