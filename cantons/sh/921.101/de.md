@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "921.101"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74128/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/74131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14675"
 format: "pdf"
 ---
@@ -282,9 +282,13 @@ c)
 20 % der Kosten der vom Kanton anerkannten Weiterbildungskurse für Waldeigentümerinnen und Waldeigentümer;
 
 2 Finanzhilfen gemäss Art. 39 KwaG in Verbindung mit Art. 39 b KWaG betragen 60 % der anrechenbaren Kosten. 6)
-3 Die Beiträge an den Bau von Holzenergienutzungsanlagen richten sich nach der mit Holz erzeugten Energiemenge pro Jahr. Der maximale
-Ansatz beträgt Fr. 50.-- pro MWh. An dazugehörende Fernwärmenetze wird zusätzlich ein Beitrag von Fr. 10.-- pro MWh entrichtet. 4)
+3 Beiträge an den Bau von Energienutzungsanlagen richten sich nach der mit Holz erzeugten Energiemenge. Beiträge werden nur ausgerichtet,
+wenn die Grenzwerte für Staub < 50 mg/m3 eingehalten werden. Der maximale Ansatz beträgt für Neuanlagen mit Grenzwert für Staub < 20
+mg/m3 Fr. 140.-- pro MWh und für Neuanlagen mit Grenzwert für Staub 20 - 50 mg/m3 Fr. 100.-- pro MWh. Der maximale Ansatz gilt bis zu
 
+einer Nutzenergie von 500 MWh. Bei einer Nutzenergie von 500 - 1'000 MWh beträgt der Beitrag 50 % des maximalen Ansatzes und über 1'000
+MWh beträgt der Beitrag 25 % des maximalen Ansatzes. An dazugehörende Fernwärmenetze wird zusätzlich ein Beitrag von Fr. 30.-- pro MWh
+entrichtet. 7)
 § 23
 Bemessung der Beiträge
 1 Die Beiträge gemäss § 21 Abs. 2 an den öffentlichen Wald werden abgestuft nach der wirtschaftlichen Leistungsfähigkeit des Empfängers. Sie
@@ -326,6 +330,7 @@ Die Forstreviere der Gemeinden Altdorf, Bibern, Buch, Büttenhardt, Dörflingen,
 Rhein, Stetten und Thayngen.
 5 Der Kantonsforstmeister bzw. die Kantonsforstmeisterin betreut den 2. Forstkreis.
 § 26
+
 Kantonsforstbe-trieb
 
 Der Kantonsforstbetrieb umfasst den Wald im Eigentum des Kantons. Der Kantonsforstbetrieb ist dem Kantonsforstmeister bzw. der
@@ -400,3 +405,5 @@ Februar 2005 (Amtsblatt 2004, S. 1689).
 Januar 2008 (Amtsblatt 2007, S. 1807).
 6) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am 1. Januar
 2008 (Amtsblatt 2007, S. 1807).
+7) Fassung gemäss RRB vom 18. März 2008, in Kraft getreten am 1. April 2008
+(Amtsblatt 2008, S. 397, S. 456).
