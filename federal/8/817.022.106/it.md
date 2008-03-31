@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i funghi commestibili e il lievito"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20060101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente i funghi commestibili e il lievito
 
 817.022.106
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza del
@@ -92,21 +92,12 @@ come tali o come derrate alimentari pronte per la cottura.
 
 pati e maturi, affinché possano essere identificati senza particolare dispendio.
 
-Sezione 2: Lista positiva e autorizzazioni
+Sezione 2: Lista positiva2
 Art. 3
 1 Come funghi commestibili sono ammessi unicamente i funghi elencati nell’alle-
 
 gato 1.
-2 L’Ufficio
-
-federale della sanità pubblica (UFSP) può autorizzare, su domanda
-motivata, altre specie di funghi e determinarne le forme commerciali. Gli articoli 5
-capoversi 3 e 4 e 6 capoversi 1, 2 e 4 ODerr si applicano per analogia.
-
-3 Il titolare dell’autorizzazione comunica all’UFSP, di propria iniziativa e senza
-
-indugio, nuove conoscenze sulle specie di funghi per quanto concerne eventuali
-pericoli per la salute.
+2 e 3 ...3
 
 Sezione 3: Requisiti particolari
 Art. 4
@@ -123,10 +114,7 @@ a.
 
 funghi troppo maturi, stagionati troppo a lungo o alterati;
 
-b.
-
-funghi ammuffiti o danneggiati da insetti, lumache o bruchi;
-
+b.4 funghi ammuffiti o danneggiati da insetti o bruchi;
 c.
 
 funghi le cui parti danneggiate non possono essere asportate.
@@ -136,28 +124,30 @@ funghi le cui parti danneggiate non possono essere asportate.
 consumatori, unicamente a una pulitura meccanica secca della superficie.
 4 Per il trasporto e la consegna ai consumatori, i funghi commestibili freschi devono
 
-essere posti in imballaggi piani in modo da non essere danneggiati o sporcati.
+essere sistemati in modo tale da essere aerati.5
+
+2
+3
+4
+5
 
 2
 
-Funghi commestibili e lievito
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
 
-Art. 5
+Funghi commestibili e lievito
 
 817.022.106
 
-Funghi commestibili surgelati
-
-La specie dei funghi commestibili surgelati deve essere chiaramente riconoscibile,
-anche quando essi sono tagliati.
+Art. 56
 Art. 6
 
 Funghi commestibili secchi
 
-1 I funghi commestibili secchi devono essere consegnati ai consumatori unicamente
-
-separati secondo la loro specie.
-2 I funghi commestibili secchi non devono essere mescolati con altri ingredienti.
+1 e 2 ...7
 3 I funghi commestibili secchi devono rimanere riconoscibili macroscopicamente.
 4 La parte dei frammenti di funghi che attraversano un setaccio a maglie di 5 (±0,25)
 
@@ -177,19 +167,12 @@ c.
 
 funghi Shiitake secchi: 13 per cento in massa.
 
-Art. 7
+Art. 78
 
-Granulato di funghi e polvere di funghi
+Polvere di funghi e granulato di funghi
 
-1 Il granulato di funghi e la polvere di funghi devono essere ottenuti unicamente da
-
-funghi commestibili menzionati nella colonna C.1 dell’allegato 1.
-2 Possono essere consegnati ai consumatori unicamente separati secondo la loro
-
-specie e non mescolati con altri ingredienti.
-3 Devono essere immagazzinati al riparo dall’umidità.
-4 Il tenore d’acqua non deve superare il 9 per cento in massa.
-
+Il tenore d’acqua della polvere di funghi non deve superare il 9 per cento in massa e
+quello del granulato di funghi il 13 per cento in massa.
 Art. 8
 
 Funghi commestibili in conserve umide
@@ -203,51 +186,42 @@ sale da cucina;
 
 b.
 
-additivi ammessi secondo l’ordinanza del 23 novembre 20052 sugli additivi.
+additivi ammessi secondo l’ordinanza del 23 novembre 20059 sugli additivi.
 
-Art. 9
-
-Paste di funghi
-
-1 Le paste di funghi devono essere ottenute solo con funghi commestibili menzionati
-
-nella colonna C.3 dell’allegato 1.
-2 È vietato ottenere paste di funghi con miscele di funghi commestibili.
-
-2
-
-RS 817.022.31
-
-3
-
-817.022.106
-
-Derrate alimentari e oggetti d'uso
-
-3 Alle paste di funghi preimballate non devono essere aggiunti ingredienti che non
-
-provengono da funghi commestibili, eccettuati il sale da cucina e l’olio commestibile.
-Art. 10
-
-Masse per guarnitura a base di funghi
-
-1 Per la preparazione di masse per guarnitura a base di funghi devono essere impie-
-
-gati unicamente funghi commestibili menzionati nelle colonne C.3 e C.4 dell’allegato 1.
-2 La produzione di masse per guarnitura a base di funghi commestibili misti è vietata.
-
+Art. 9 e 1010
 Art. 11
 
 Succo di tartufi
 
 1 Il «succo di tartufi» è un estratto liquido, che viene ottenuto alla prima sterilizza-
 
-zione dei tartufi interi oppure di parti di tartufi delle specie Tuber melanosporum e
-Tuber brumale.
+zione dei tartufi interi oppure di parti di tartufi delle specie Tuber che figurano
+nell’allegato 1.11
 2 È permessa un’aggiunta di sale da cucina (non superiore al 5 per cento in massa),
 
 di spezie o di acquavite.
+
+6
+7
+8
+9
+10
+11
+
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l'O del DFI del 22 giu. 2007 sugli
+additivi ammessi nelle derrate alimentari (RS 817.022.31).
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+
+3
+
+817.022.106
 Art. 12
+
+Derrate alimentari e oggetti d'uso
 
 Estratti di funghi e concentrati di funghi
 
@@ -257,40 +231,16 @@ potabile o grassi commestibili. Essi possono essere conservati con sale da cucin
 2 Per concentrati di funghi s’intendono estratti di funghi commestibili concentrati
 
 fino a consistenza viscosa, con eventuale aggiunta di sale da cucina come conservante.
-3 Per concentrati secchi di funghi si intendono i prodotti di essiccazione di estratti di
+3 a 6 ...12
 
-funghi commestibili.
-4 Gli estratti di funghi, i concentrati di funghi e i concentrati secchi di funghi devono
-
-essere ottenuti unicamente con funghi commestibili coltivati di cui alla colonna A
-dell’allegato 1 e con funghi commestibili selvatici controllati di cui alle colonne B.1
-e B.2 dell’allegato 1.
-5 Il tenore di sale da cucina degli estratti e dei concentrati di funghi non deve supe-
-
-rare il 20 per cento in massa.
-6 Il tenore di sale da cucina dei concentrati secchi di funghi non deve superare il
-
-5 per cento in massa e il loro tenore di acqua non deve superare il 9 per cento in
-massa.
 Art. 13
 
 Derrate alimentari con funghi commestibili pronte per la cottura
 
-1 Per le derrate alimentari contenenti funghi commestibili, devono essere impiegati
+1 ...13
+2 Nella preparazione di funghi commestibili per le derrate alimentari pronte per la
 
-solo funghi commestibili coltivati di cui all’allegato 1, colonna A, oppure funghi
-commestibili selvatici controllati di cui alle colonne B.1 e C.1–C.4 dell’allegato 1.
-
-4
-
-Funghi commestibili e lievito
-
-817.022.106
-
-2 Nella preparazione di funghi commestibili per le derrate alimentari pronte per
-
-la cottura valgono per analogia i requisiti dell’articolo 2 capoverso 4 nonché gli
-articoli 4–10.
+cottura valgono per analogia i requisiti dell’articolo 2 capoverso 4 nonché gli articoli 4–8.14
 Art. 14
 
 Funghi commestibili preimballati
@@ -327,26 +277,32 @@ Denominazione specifica
 1 Sui contenitori e gli imballaggi di funghi commestibili deve figurare la denomina-
 
 zione della specie. Se non esiste una denominazione della specie nella lingua ufficiale oppure se essa non è chiara, deve essere indicata la denominazione latina.
-2 Possono essere designati come «tartufo» esclusivamente i funghi del genere Tuber
 
-elencati nell’allegato 1, colonne B.1–C.4.
-3 Nel caso dei funghi commestibili preimballati consegnati esclusivamente come
+12
+13
+14
 
-cappelli interi, la denominazione specifica è «cappelli di X» (X = nome della specie).
-4 La denominazione specifica delle masse per guarnitura a base di funghi è: «massa
+4
 
-per guarnitura a base di X» (X = nome della specie). La parte di funghi nella massa
-per guarnitura deve essere indicata in percentuale in massa accanto alla denominazione specifica.
-5 La denominazione specifica degli estratti e dei concentrati di funghi è: «estratto di
+Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
 
-X», «concentrato di X» oppure «concentrato secco di X» (X = nome della specie).
-
-5
+Funghi commestibili e lievito
 
 817.022.106
-Art. 17
 
-Derrate alimentari e oggetti d'uso
+1bis Possono essere designati come «funghi porcini» le cinque specie Boletus aereus,
+Boletus aestivalis (Boletus reticulatus), Boletus edulis, Boletus mamorensis e Boletus pinophilus. Se una di queste specie è indicata come denominazione specifica,
+essa sola deve essere presente.15
+2 ...16
+3 Nel caso dei funghi commestibili preimballati consegnati esclusivamente come
+cappelli interi, la denominazione specifica è «cappelli di X» (X = nome della specie).
+4 ...17
+5 La denominazione specifica degli estratti e dei concentrati di funghi è: «estratto di
+
+X» o «concentrato di X» (X = nome della specie).18
+Art. 17
 
 Ulteriore caratterizzazione
 
@@ -357,10 +313,8 @@ a.
 
 l’indicazione «preparato con funghi secchi» per i prodotti preparati con funghi commestibili secchi;
 
-b.
-
-l’azienda produttrice per i funghi commestibili freschi coltivati.
-
+b.19 la denominazione «fungo coltivato» o «fungo commestibile coltivato » per i
+funghi commestibili freschi coltivati.
 2 Le derrate alimentari tartufate devono essere caratterizzate come segue:
 
 a.
@@ -376,11 +330,29 @@ quota di tartufi è di almeno 1 per cento in massa, riferita al prodotto finito.
 
 riferito al prodotto finito, non devono essere designate con denominazioni che
 ricordino i tartufi.
-4 Sugli imballaggi delle conserve umide prevalentemente a base di miscele di fun-
+4 ...20
 
-ghi commestibili devono figurare i singoli nomi delle specie contenute e
-l’indicazione in percentuale della loro quantità, riferita al peso dei funghi sgocciolati. Si tiene conto del margine di errore di cui all’articolo 20 capoverso 1
-dell’ordinanza dell’8 giugno 19984 sulle dichiarazioni.
+15
+16
+17
+18
+3
+19
+20
+
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+RS 817.022.21
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+
+5
+
+817.022.106
+
+Derrate alimentari e oggetti d'uso
 
 Capitolo 3: Lievito
 Art. 18
@@ -403,19 +375,7 @@ che deve essere reidratato prima dell’uso.
 la preparazione dell’impasto, è mescolato in forma secca direttamente con la farina.
 5 Il lievito liquido è lievito di panetteria con elevato tenore di acqua.
 
-3
-4
-
-6
-
-RS 817.022.21
-RS 941.281
-
-Funghi commestibili e lievito
-
 Art. 19
-
-817.022.106
 
 Requisiti
 
@@ -440,6 +400,12 @@ L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato at
 della tecnica e della scienza nonché al diritto dei più importanti partner commerciali
 della Svizzera.
 
+6
+
+Funghi commestibili e lievito
+
+817.022.106
+
 Capitolo 5: Disposizioni finali
 Art. 21
 
@@ -449,9 +415,17 @@ L’ordinanza del 26 giugno 19955 sui funghi commestibili è abrogata.
 Art. 22
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
+Disposizioni transitorie della modifica del 7 marzo 200821
+Le derrate alimentari interessate dalle modifiche del 7 marzo 2008 della presente
+ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto
+anteriore ancora sino al 31 marzo 2009. Possono essere consegnate ai consumatori
+fino a esaurimento delle scorte.
+
 5
+21
 
 [RU 1995 3337, 1997 1483, 2002 781]
+RU 2008 995
 
 7
 
@@ -459,134 +433,105 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1
-(art. 3 cpv. 1, 7 cpv. 1, 9 cpv. 1, 10 cpv. 1, 12 cpv. 4, 13 cpv. 1 e 16 cpv. 2)
+Allegato 122
+(art. 3 e 11 cpv. 1)
 
 Lista dei funghi ammessi come funghi commestibili
 (lista positiva)
-Osservazioni relative alla lista positiva:
-1.
-
-Sono ammessi al commercio (all’ingrosso, al minuto) i funghi commestibili
-delle colonne A, B.1 e C.1-C.4.
-
-2.
-
-Sono ammessi alla vendita diretta al banco (mercato settimanale) unicamente i funghi commestibili della colonna B.2.
-
-3.
-
-Le denominazioni delle colonne significano:
+Osservazioni relative alla lista positiva
 A
 Funghi commestibili ammessi alla coltivazione
-B.1 e B.2
-Funghi commestibili che possono essere venduti freschi
-C.1
-Funghi commestibili che possono essere venduti secchi
-C.2
-Funghi commestibili che possono essere venduti surgelati
-C.3
-Funghi commestibili che possono essere venduti in conserva
-e masse per la guarnitura
-C.4
-Funghi ammessi unicamente in masse per la guarnitura
-
-4.
-
+B
+Funghi commestibili ammessi soltanto se coltivati
+C
+Non sono ammessi ovoli chiusi
+D
+Fungo ammesso se sbollentato o essiccato
 Sono idonei al consumo privato i funghi commestibili selvatici freschi che
-figurano alle colonne B.1 e B.2 nonché altri funghi secondo il disciplinamento cantonale e il livello di conoscenza del controllore ufficiale di funghi.
-
+figurano nella presente lista nonché altri funghi secondo il disciplinamento
+cantonale e il livello di conoscenza del controllore ufficiale di funghi.
 Nome latino
+
+Agaricus
+Agaricus arvensis Schaeff.:
+Fr.
+Agaricus augustus Fr.
+Agaricus bisporus
+(J.E. Lange) Pilát
+(et varietates)
+Agaricus blazei Murrill
+Agaricus campestris L.
+Agaricus haemorrhoidarius Schulzer
+Agaricus silvaticus
+Schaeff.
+Agaricus silvicola (Vittad.)
+Peck
+Agaricus urinascens
+(Jul. Schäff. &
+F.H. Møller) Singer
+
+Sinonimi del nome latino
+
+Spesso considerato
+come sinonimo
+dell’Agaricus silvaticus
 
 Nome italiano
 
-Agaricus
-Agarici
-aestivalis (Moell.) Moell.
-arvensis Schff.: Fr.
-augustus Fr.
-bisporus (Lge.) Sing.
-coltivato, bianco e bruno,
-(et varietates)
+Champignon, Agarico
+Prataiolo
+
+A
+
+Prataiolo maestoso
+Prataiolo coltivato,
 Champignon
-campester (L.) Fr.
-haemorrhoidarius Kalchbr.:
-Schulz.
-macrosporus (Moell.: Schff.)
+
+A
+
+Agarico blazei
+Prataiolo
+
+B
+
+Agarico dei boschi,
+Prataiolo maggiore
+Prataiolo maggiore
+Agaricus macrosporus
+(Moell et Schaeff.)
 Pilat
-silvaticus Schff.: Secr.
-Prataiolo maggiore
-silvicola (Vitt.) Sacc.
-Prataiolo maggiore
+Agaricus albertii Bon
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-X
-
-x
-
-X
-
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
+Prataiolo
 
 Agrocybe
-aegerita (Brig.) Sing.
+Agrocybe cylindracea
+(DC) Gillet
 
-Piopparello
+Agrocybe aegerita
+(Brig.) Sing.
 
-Amanita
-caesarea (Scop.: Fr.) Pers.
-rubescens Pers.: Fr.
+Pioppino, Piopparello.
 
-Ovolo buono
-Tignosa vinata
+Albatrellus
+Albatrellus ovinus
+(Schaeff.) Kotl.& Pouzar
 
-x
-x
+Scutiger ovinus
+(Schaeff.) Murrill
 
-Armillariella
-mellea (Vahl: Fr.) Karst.
-
-Chiodino
-
-x
+22
 
 8
 
-x
+Osservazioni
 
-X
+Poliporo
+Poliporo ovino
 
-x
+Nuovo testo giusta il n. II dell'O del DFI del 7 mar. 2008 (RU 2008 995).
 
-x
+A
 
 817.022.106
 
@@ -594,188 +539,113 @@ Funghi commestibili e lievito
 
 Nome latino
 
+Sinonimi del nome latino
+
 Nome italiano
 
+Amanita
+Amanita caesarea (Scop.)
+Pers.
+Amanita rubescens Pers.
+
+Amanita
+Ovolo buono
+
+Armillaria
+Armillaria mellea (Vahl)
+P. Kumm. agg.
+
+Armillaria
+Chiodino
+
 Auricularia
-polytrichia (Mont.) Sacc.
-Boletus
-aereus Bull.: Fr.
-appendiculatus Schff.
-edulis Bull.: Fr.
-erythropus (Fr.: Fr.) Krombholz
-mamorensis Redeuilh
-pinophilus Pilat et Dermek
-reticulatus Schff.
+Auricularia auricula-judae
+(Fr.) Quél.
+Auricularia polytricha
+(Mont.) Sacc.
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Porcino nero,
-Boleto bronzeo
-
-x
-
-Porcino, Boleto edule
-
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-Boleto pinicola
-Porcino, Boleto edule
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-Calocybe
-gambosa (Fr.) Singer
-
-Prugnolo, Spinarolo
-
-x
-
-Calvatia
-utriformis (Bull.: Pers.) Jaap
-
-Vescia areolata
-
-x
+Hirneola auriculajudae (L.) Berk.
 
 Cantharellus
-cibarius (Fr.)
-cinereus Pers.: Fr.
-tubaeformis (Fr.)
-xanthopus (Pers.) Duby
-
-Gallinaccio
-
-x
-x
-x
-
-Cenococcum
-geophylum Fr.
-
-x
-
-x
-
+Cantharellus aurora
+(Batsch) Kuyper
+Cantharellus cibarius Fr.
+Cantharellus cinereus
+Pers.
+Cantharellus tubaeformis
+(Bull.) Fr.
 Chroogomphus
-helveticus (Sing.) Moser
-rutilus (Schff.: Fr.) O.K.
-Miller
-Clitocybe
-geotropa (Bull.: Fr.) Quél.
-gibba (Pers.: Fr.) Kummer
-odora (Bull.: Fr.) Kummer
-Clitopilus
-prunulus (Scop.: Fr.)
-Kummer
-Coprinus
-comatus (Müll.: Fr.) Pers.
-comatus (forma ovatus)
-(Scop.: Fr.) Fr.
-Cortinarius
-praestans (Cord.) Gill.
+Chroogomphus helveticus
+(Singer) M.M. Moser
 
-x
-x
-x
-x
+Orecchio di Giuda
 
-x
-x
+D
 
-Agarico geotropo
-Agarico imbutiforme,
-Imbutino
+A
+A
 
-x
-x
+Boletus reticulatus
+Schaeff.
 
-Prugnolo bastardo,
-Falso prugnolo
+Porcino
+Porcino nero, Porcino
+bronzeo, Bronzino
+Boleto estivo, Boleto
+reticolato
+Boleto appendicolato
+Porcino, Boleto edule
+Boleto dal piede rosso
 
-x
+Boletus pinicola
+(Vittad.)
 
-Agarico chiomato
+Calocybe
+Calocybe gambosa (Fr.)
+Singer
+Calvatia
+Calvatia utriformis (Bull.)
+Jaap
 
-Cortinario prestante
+C
 
-x
+Tignosa vinata
 
-x
+Boletus
+Boletus aereus Bull.
+Boletus aestivalis (Paulet)
+Fr.
+Boletus appendiculatus
+Schaeff.
+Boletus edulis Bull.
+Boletus erythropus Pers.
+Boletus mamorensis
+Redeuilh
+Boletus pinophilus Pilat et
+Dermek
 
-x
+Osservazioni
 
-x
-x
+Boleto pinicola, Boleto
+dei pini
+Prugnolo, Fungo di
+San Giorgio, Spinarolo
 
-x
+Handkea utriformis
+(Bull.) Kreisel
+Cantharellus lutescens
+(Pers.: Fr.) Fr.
+Cantharellus xanthopus
+(Pers.) Duby
 
-x
-
-x
-
-x
+Vescia areolata
+Cantarello
+Finferla, Cantarello
+giallo
+Gallinaccio
+Cantarello a tromba
+Gomfidio
+Gomfidio elvetico
 
 9
 
@@ -783,189 +653,109 @@ x
 
 Nome latino
 
-Craterellus
-cornucopioides (L.: Fr.)
-Pers.
-
 Derrate alimentari e oggetti d'uso
+
+Sinonimi del nome latino
 
 Nome italiano
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Osservazioni
 
-Corno dell’abbondanza,
+Chroogomphus rutilus
+(Schaeff.) O. K. Mill.
+Clitocybe
+Clitocybe geotropa (Bull.)
+Quél.
+
+Clitocibe
+Agarico geotropo
+
+Clitopilus
+Clitopilus prunulus (Scop.)
+P. Kumm.
+
+Prugnolo
+Prugnolo bastardo,
+Falso prugnolo
+
+Coprinus
+Coprinus comatus (forma
+ovatus) (O.F. Müll.) Pers.
+
+Coprino
+Agarico chiomato
+
+Cortinarius
+Cortinarius praestans
+Cordier
+
+Cortinario
+Cortinario prestante
+
+Craterellus
+Craterellus cornucopioides
+(L.) Pers.
+
+Craterello
+Corno
+dell’abbondanza,
 Trombetta dei morti
 
-x
-
-x
-
 Dendropolyporus
-umbellatus (Pers.: Fr.) Jül.
+Dendropolyporus
+umbellatus (Pers.) Jülich
 
-x
+Grifola umbellata
 
-Disciotis
-venosa (Pers.: Fr.) Boud.
-
-x
-
-x
-
-x
-
-x
-
-Fistulina
-hepatica (Schff.: Fr.) Wit.
-
-Lingua di bue
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 Flammulina
-velutipes (Curt.: Fr.) Sing.
+Flammulina velutipes
+(Curtis) Singer
 
 Agarico vellutato
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 Gomphidius
-glutinosus (Schff.: Fr.) Fr.
+Gomphidius glutinosus
+(Schaeff.) Fr.
 
-Gonfidio glutinoso
+B
 
-x
+Gonfidio glutinoso,
+Chiodello
 
 Gomphus
-clavatus (Pers.: Fr.) Gray
+Gomphus clavatus (Pers.:
+Fr.) Gray
 
-x
-
-x
+Cantarello violetto
 
 Grifola
-frondosa (Dicks.: Fr.) Gray
+Grifola frondosa (Dicks.)
+Gray
 
 Griffone, Fungo reale
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 Hericium
-erinaceus (Bull.: Fr.) Pers.
+Hericium erinaceus (Bull.)
+Pers.
 
-Pom Pom bianco
+Pom pom bianco
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Hirneola
-auricula-judae (Bull.: Fr.)
-Berkeley
-
-Orecchio di Giuda
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+B
 
 Hydnum
-repandum L.: Fr.
-var. rufescens Fr.
-
-Steccherino dorato
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-Hygrocybe
-coccinea (Schff.: Fr.) Kummer
-lacmus (Schum.) Orten et
-Watling
-pratensis (Pers.: Fr.) Murrill
-punicea (Fr.: Fr.) Kummer
-virginea (Wulf.: Fr.) Orten et
-Watling
-Hygrophorus
-agathosmus (Fr.) Fr.
-camarophyllus (Alb.+Schw.:
-Fr.) Dumée et al.
+Hydnum repandum L.
+Hydnum rufescens Pers.
 
 10
 
-x
-x
-Igroforo punicea
-
-Igroforo odoroso
-
-x
-x
-x
-
-x
-x
-
-x
+Idnacea
+Steccherino dorato
 
 817.022.106
 
@@ -973,181 +763,110 @@ Funghi commestibili e lievito
 
 Nome latino
 
-Nome italiano
+Sinonimi del nome latino
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-discoideus (Pers.: Fr.) Fr.
-hypothejus (Fr.: Fr.) Fr.
-marzuolus (Fr.) Bres.
-nemoreus (Pers.: Fr.) Fr.
-pudorinus (Fr.) Fr.
-pustulatus (Pers.: Fr.) Fr.
-tephroleucus (Pers.: Fr.) Fr.
-
-x
-
+Hygrophorus
+Hygrophorus marzuolus
+(Fr.) Bres.
 Kuehneromyces
-mutabilis (Schff.: Fr.)
-Sing.+Smith
+Kuehneromyces mutabilis
+(Schaeff.) Singer &
+A.H. Sm.
 Laccaria
-amethystina (Hudson) Cke.
-laccata (Scop.: Fr.) Cke.
-Lactarius
-deliciosus (L.) Gray
-deterrimus Gröger
-ligniotus Fr. in Lindblad
-picinus Fr. ss. Quél.
-salmonicolor Heim+Lecl.
-sanguifluus Fr.
-semisanguifluus Heim+Lecl.
-volemus (Fr.) Fr.
+Laccaria amethystea
+(Bull.) Murrill
+Laccaria bicolor (Maire)
+P.D. Orton
+Laccaria laccata (Scop.)
+Fr.
 
-x
+Leccinum
+Leccinum aurantiacum
+(Bull.) Gray
+Leccinum carpini
+(R. Schulz) M.M. Moser
+ex D.A. Reid
+Leccinum duriusculum
+(Schulzer) Singer
+Leccinum scabrum (Bull.
+Gray
+Leccinum versipelle
+(Fr. & Hök) Snell
+Lentinula
+Lentinula edodes (Berk.)
+Pegler
 
-x
+Osservazioni
 
+Dormiente, Fungo
+marzuolo
+Pholiota mutabilis
+(Schaeff.) P. Kumm.
+
+Laccaria amethystina
+Cooke
+
+Famigliola gialla
+
+B
+
+Laccaria
 Agarico color ametista
+
 Agarico laccato
 
-Lentinula
-edodes (Berk.) Pegler
-Lepista
-flaccida (Sowerby: Fr.) Pat.
-irina (Fr.) Bigelow
-nuda (Fr.: Fr.) Cke.
-paneolus (Fr.) Karsten
-saeva (Fr.) Orton
-sordida (Schum.: Fr.) Sing.
-Lycoperdon
-perlatum Pers.
+Lactarius
+Lactarius deliciosus (L.)
+Gray
+Lactarius deterrimus
+Gröger
+Lactarius lignyotus Fr.
+Lactarius picinus Fr
+Lactarius salmonicolor
+R. Heim & Leclair
+Lactarius sanguifluus
+(Paulet) Fr.
+Lactarius semisanguifluus
+R. Heim & Leclair
+Lactarius volemus (Fr.) Fr.
+Langermannia
+Langermannia gigantea
+(Batsch) Rostk
 
-x
+Nome italiano
 
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
+Lattario
+Fungo del sangue,
+Lapacendro buono
 Lattario scadente
+Lattario color lignite
+
+Fungo del sangue
 
 Peveraccio giallo
+Calvatia gigantea
+(Batsch) Lloyd
 
-Langermannia
-gigantea (Batsch: Pers.)
-Rostkov.
-Leccinum
-carpini (Schulz in Michael)
-Moser: Reid
-duriusculum (Schulz. in Fr.)
-Sing.
-rufum (Schff.) Kreisel
-scabrum (Bull.: Fr.) Gray
-versipelle (Fr. in Fr. et Hök)
-Snell
+Vescia gigante, Vescia
+di lupo gigante
 
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-Boleto scabro,
-Porcinello grigio
-
-x
-x
+Leccinum rufum
+(Schaeff.).) Kreisel
 
 Porcinello rosso
-Boleto scabro, Porcinello
-Boleto rufo
+Boleto scabro,
+Porcinello grigio
+Albatrello, Porcinello
+grigio
+Boleto scabro,
+Porcinello
+
+Lentinus edodes (Berk.)
+Singer
 
 Shiitake
 
-Agarico violetto
-
-Vescia minore
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
+A
 
 11
 
@@ -1155,187 +874,108 @@ x
 
 Nome latino
 
+Lepista
+Lepista irina (Fr.) H.E.
+Bigelow
+Lepista nuda (Bull.) Cooke
+Lepista saeva (Fr.)
+P.D. Orton
+
 Derrate alimentari e oggetti d'uso
 
-Nome italiano
+Sinonimi del nome latino
 
-Lyophyllum
-decastes (Fr.: Fr.) Sing.
-fumosum (Pers.: Fr.) Orton
-ulmarium (Bull.: Fr.) Kühn.
+Lyophyllum fumosum
+(Pers.) P.D. Orton
+Lyophyllum ulmarium
+(Bull.) Kühner
 Macrolepiota
-procera (Scop: Fr.) Sing.
-rachodes (Vitt.) Sing.
-rickenii (Vel.) Bellu et
-Lanzoni
-Marasmius
-oreades (Bolt.: Fr.) Fr.
+Macrolepiota procera
+(Scop.) Singer
+Macrolepiota rhacodes
+(Vittad.) Singer
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Lepista personata (Fr.)
+Cooke
 
-x
+Agarico violetto
 
-x
+Lyophyllum loricatum
+(Fr.) Kuehner
+Lyophyllum aggregatum (Schaeff.) Kühner
+Hypsizygus ulmarius
+(Bull.) Redhead, Hypsizygus tessulatus
 
-Mazza di tamburo, Parasole
+Macrolepiota rachodes
+Chlorophyllum rhacodes (Vittad.) Vellinga
 
-Pholiota
-nameco (T. Ito) Ito+Imai
-Pleurotus
-cornucopiae (Paul: Pers.)
-Rolland
-eryngii (DC.: Fr.) Quél. ssp.
-nebrodensis (Inz.) Sacc.
-ostreatus (Jacq.: Fr.)
-Kummer (et varietates)
-Pseudoclitocybe
-cyathiformis (Bull.: Fr.)
-Sing.
-Ramaria
-botrytis (Pers.: Fr.) Ricken
-Rhizopogon
-roseolus (Corda ) Th. Fries
+A
 
-12
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
+Mazza di tamburo,
+Parasole
+Agarico racode
 
 Gambasecca
 
-x
-
-Melanoleuca
-brevipes (Bull.: Fr.) Pat.
-cognata (Fr.) K.+M.
-grammopodia (Bull.: Fr.)
-Pat.
-melaleuca (Pers.: Fr.) Murr.
-subalpina (Britz.)
-Brsky.+Stangl.
-Morchella
-conica Pers.
-= elata Fr. (et varietates)
-esculenta (L.: Fr.) Pers.
+Morchella elata Fr.
 (et varietates)
-semilibera DC.
-= gigas (Batsch.: Fr.) Pers.
+Morchella gigas
+(Batsch: Fr.) Pers.
 (et varietates)
-
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-Spugnola conica
-
-x
-
-x
-
-x
-
-x
-
-x
 
 Spugnola
+Spugnola conica
+Spugnola
+Spugnola minore
 
-x
+Pholiota
+Pholiota nameko (T. Itô)
+S. Ito & S. Imai
 
-x
+Foliota
 
-x
+Pleurotus
+Pleurotus cornucopiae
+(Paulet) Rolland
 
-x
+Pleuroto
 
-x
+12
 
-x
+A
 
-x
+Licoperdo
+Vescia minore
+Vescia piriforme
 
-x
+Marasmius
+Marasmius oreades
+(Bolton) Fr.
+Morchella
+Morchella conica
+Krombh..
+Morchella esculenta (L.:
+Fr.) Pers. (et varietates)
+Morchella semilibera
+DC.: Fr.
 
-x
+Osservazioni
 
-x
+Agarico a odore di iris
 
-x
-x
+Lycoperdon
+Lycoperdon perlatum Pers.
+Lycoperdon pyriforme
+Schaeff.
+Lyophyllum
+Lyophyllum decastes (Fr.)
+Singer
 
-x
+Nome italiano
 
-x
+B
 
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Foliotta coltivata
-
-x
-
-x
-x
+B
 
 817.022.106
 
@@ -1343,179 +983,97 @@ Funghi commestibili e lievito
 
 Nome latino
 
+Sinonimi del nome latino
+
+Pleurotus eryngii
+(DC.: Fr.) Gillet
+Pleurotus ostreatus
+(Jacq.: Fr.) P. Kumm.
+(et varietates)
+
 Nome italiano
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Cardoncello, Cardarello
+Gelone, Agarico
+Ostreato, Orecchione
 
-Rhodocybe
-gemina (Fr.) Kuiper et
-Noordeloos
 Rozites
-caperatus (Pers.: Fr.) Karst.
+Rozites caperatus (Pers.)
+P. Karst.
+
+Foliota grinzosa
+
 Russula
-aurea Pers.
-cyanoxoantha (Schff.) Fr.
-integra (L.) Fr.
-mustelina Fr.
-olivacea (Schff.) Fr.
-vesca Fr.
-virescens (Schff.) Fr.
-Sarcodon
-imbricatus (L.: Fr.) Karst.
-Skutiger
-confluens (Alb.+Schw.: Fr.)
-Bond. et Singer
-ovinus (Schff.: Fr.)
-Murrill
+Russula cyanoxantha
+(Schaeff.) Fr.
+Russula integra L. Fr.
+Russula mustelina Fr.
+Russula vesca Fr.
+Russula virescens
+(Schaeff.) Fr.
 
-x
-
-Foliotta grinzosa
-
-x
-
-Russola aurata
 Colombina iridescente,
 Russola maggiore
-
-x
-x
-x
-x
-x
-x
-x
-
+Russola buona
 Russola mustelina
-Russola olivacea
 Russola edule
-Russola verdeggiante
+Colombina verde
+
+Sarcodon
+Sarcodon imbricatus
+(L.: Fr.) P. Karst.
+
 Steccherino bruno
 
-x
-
-Poliporo ovino
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 Sparassis
-brevipes Krombholz
-crispa (Wulfen in Jacquin)
+Sparassis brevipes
+Krombh.
+Sparassis crispa (Wulfen)
 Fr.
 
-x
-x
+B
+A
 
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
+A
+A
 
 Stropharia
-rugosoannulata Farlow
-in Murr.
+Stropharia rugosoannulata
+Farl. ex Murrill.
+Suillus
+Suillus bovinus (Pers.)
+Roussel
+Suillus collinitus (Fr.)
+O.Kuntze
+Suillus granulatus (L.)
+Roussel
+Suillus grevillei (Klotsch)
+Singer
+Suillus luteus ((L.) Roussel
 
-x
+Osservazioni
 
-x
+Strofaria
 
-x
+Suillus flavus (With.)
+Singer
 
-x
+A
 
-x
-
-x
-
-Boleto granuloso, Pinarello
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-Boleto elegante, Laricino
+Boleto granuloso,
+Pinarello
+Boleto elegante,
+Laricino
 Boleto giallo, Pinarello
 
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-Suillus
-bovinus (L.: Fr.) Roussel
-granulatus (L.: Fr.)
-O. Kuntze
-grevillei (Klotsch) Sing.
-luteus (L.: Fr.) Roussel
 Terfezia
-arenaria (Moris) Trappe
-boudieri Chat.
-pfeilii Hennings
+Terfezia arenaria (Moris)
+Trappe
+Terfezia boudieri Chatin.
 Tremella
-fuciformis Berk.
+Tremella fuciformis Berk.
 
-x
-
-x
-x
-x
-x
-
-x
-
-x
-x
-x
-x
+B
 
 13
 
@@ -1524,126 +1082,97 @@ x
 Nome latino
 
 Tricholoma
-columbetta (Fr.) Kummer
-matsutake Ito.+Imai
-portentosum (Fr.) Quél.
+Tricholoma matsutake
+(S. Ito & S. Imai) Singer
+
+Tricholoma portentosum
+(Fr.) Quél.
 Tuber
-aestivum Vitt.
-f. uncinatum (Chat.) Montecchi et Borelli
+Tuber aestivum Vittad.
+Tuber borchii Vittad.
+Tuber brumale Vittad.
+Tuber indicum Cooke &
+Massee
+Tuber magnatum Pico
+Tuber melanosporum
+Vittad.
 
 Derrate alimentari e oggetti d'uso
 
-Nome italiano
+Sinonimi del nome latino
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Tricholoma caligatum
+(Viv.) Ricken;
+Tricholoma nauseosum
+(Blytt) Kytövuori;
+Tricholoma dulciolens
+Kytövuori
 
-x
-x
+Tuber albidum Pico
+Tuber himalayense
+Zhang & Minter
 
-x
-
-Tartufo nero d’estate
-
-x
-
-Ustilago
-maydis Fr.
-
-x
-
+Tuber mesentericum
+Vittad.
+Tuber uncinatum Chatin
 Verpa
-bohemica (Krombholz)
-Schroeter
+Verpa bohemica
+(O.F. Müll.) Sw.
 Volvariella
-esculenta (Massee) Sing.
+Volvariella esculenta
+(Massee) Singer
 Xerocomus
-badius (Fr.: Fr.) Kühner:
-Gilb..
-chrysenteron (Bull.) Quél.
-f. rubellus Oolbekkink
-subtomentosus (L.: Fr.)
-Quél.
+Xerocomus badius (Fr.)
+Kühner
+Xerocomus chrysenteron
+(Bull.) Quél.
+Xerocomus subtomentosus
+(L.) Fr.
 
 14
 
-x
+Nome italiano
 
+Tricoloma
 Matsutake
 
-x
+Osservazioni
+
+B
+
+Tricoloma portentoso
+Tartufo
+Tartufo nero d’estate
+Bianchetto, Marzuolo,
+Marzaiuolo
+Tartufo invernale
+Tartufo d’Alba
+Tartufo nero di Norcia
+e Spoleto, Tartufo nero
+pregiato
+Tartufo nero ordinario,
+Tartufo di Bagnoli
+Tartufo uncinato
+Verpa
+
+Volvariella volvacea
+(Bull.) Singer
+
+B
+
 Boleto baio
-
+Boleto a carne dorata
 Boleto subtomentoso
-
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
 
 817.022.106
 
 Funghi commestibili e lievito
 
-Allegato 2
+Allegato 223
 (art. 15)
 
 Tolleranze di difetti dei funghi
-Osservazione: tutte i dati valgono quali valori massimi in percento in massa sul lotto
+Osservazione: tutti i dati valgono quali valori massimi in percento in massa sul lotto
 esaminato.
 Forme commerciali
 
@@ -1663,13 +1192,11 @@ visibili a
 occhio
 nudo
 
-Funghi forati da vermi
+Funghi
+forati da
+vermi
 
 Totale
-
-Di cui con
-gravi
-dannib)
 
 Funghi commestibili freschi
 – coltivati
@@ -1677,7 +1204,7 @@ Funghi commestibili freschi
 – selvatici
 1
 
-8c)
+8b)
 0,3
 
 –
@@ -1687,10 +1214,7 @@ Funghi commestibili freschi
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Funghi commestibili
 surgelati
@@ -1710,10 +1234,7 @@ surgelati
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Funghi commestibili
 essiccati
@@ -1733,13 +1254,8 @@ essiccati
 2
 
 0,5
-–
-
-d)
 
 2
-
-–
 
 –
 
@@ -1762,10 +1278,7 @@ d)
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Granulati e polveri di
 funghi
@@ -1773,17 +1286,22 @@ Funghi in conserve umide,
 comprese le paste di funghi
 – coltivati
 – selvatici
+
+d)
+
 a)
 b)
 c)
 d)
 
-–
-
 impurità di provenienza vegetale
-quattro o più fori per fungo
 compreso il composto aderente
-differenza fino al 15 percento di difettoi totali
+genere Boletus (porcini)
+differenza fino al 15 per cento dei difetti totali
+
+23
+
+Nuovo testo giusta il n. II dell'O del DFI del 7 mar. 2008 (RU 2008 995).
 
 15
 

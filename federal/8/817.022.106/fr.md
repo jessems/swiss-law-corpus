@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les champignons comestibles et la levure"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20060101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les champignons comestibles et la levure
 
 817.022.106
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -104,21 +104,13 @@ identifiés.
 
 Section 2
 
-Liste positive et autorisations
+Liste positive2
 
 Art. 3
 1 Seuls les champignons énumérés à l’annexe 1 sont admis comme champignons
 
 comestibles.
-2 L’Office fédéral de la santé publique (OFSP) peut, sur demande motivée, autoriser
-
-d’autres espèces de champignons et en déterminer la forme de commercialisation.
-Les dispositions des art. 5, al. 3 et 4, et 6, al. 1, 2 et 4, ODAlOUs sont applicables
-par analogie.
-3 Le détenteur de l’autorisation doit communiquer à l’OFSP, spontanément et sans
-
-délai, toute nouvelle connaissance concernant d’éventuels effets nocifs sur la santé
-que pourrait présenter l’espèce concernée.
+2 et 3 ...3
 
 Section 3
 
@@ -134,47 +126,44 @@ espèce; ils doivent être propres et non chargés d’eau.
 2 Les champignons comestibles ne sont pas considérés comme frais et ne peuvent
 
 pas être remis au consommateur dans les cas suivants:
-
-2
-
 a.
 
 lorsqu’ils ont atteint un stade de maturité avancé, ont été entreposés trop
 longtemps ou sont endommagés;
 
-b.
-
-lorsqu’ils sont moisis, piqués par des insectes ou des vers, ou rongés par les
-limaces;
-
+b.4 lorsqu’ils sont moisis, ou piqués par des insectes ou des vers;
 c.
 
 lorsque les endroits piqués ne peuvent pas être coupés et enlevés.
+
+3 Les champignons frais destinés à la remise au consommateur peuvent être nettoyés
+
+par un procédé mécanique, mais uniquement à sec et en surface.
+
+2
+3
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
 
 Champignons comestibles et levure
 
 817.022.106
 
-3 Les champignons frais destinés à la remise au consommateur peuvent être nettoyés
-
-par un procédé mécanique, mais uniquement à sec et en surface.
 4 Pour le transport et pour la remise au consommateur, les champignons frais doivent
+être disposés dans des contenants perméables à l’air.5
 
-être disposés dans des récipients plats de manière à éviter qu’ils ne soient endommagés ou salis.
-Art. 5
-
-Champignons surgelés
-
-Les différentes espèces de champignons surgelés doivent rester aisément reconnaissables, même à l’état coupé.
+Art. 56
 Art. 6
 
 Champignons séchés
 
-1 Les champignons séchés ne peuvent être remis au consommateur qu’après avoir
-
-été triés par espèce.
-2 Ils ne peuvent être mélangés à d’autres ingrédients.
-3 Chaque espèce doit rester macroscopiquement reconnaissable.
+1 et 2 ...7
+3 Les champignons séchés doivent rester macroscopiquement reconnaissables.8
 4 La part en fragments de champignons passant à travers un tamis à mailles de
 
 5 (±0,25) mm (débris de champignons) ne peut dépasser 6 % masse.
@@ -191,29 +180,18 @@ champignons séchés à l’air: 12 % masse;
 c.
 
 champignons Shiitake séchés: 13 % masse.
+Poudres de champignons et granulés de champignons
 
-Art. 7
+Art. 79
 
-Granulés de champignons et poudres de champignons
-
-1 Les granulés de champignons et les poudres de champignons ne peuvent être
-
-fabriqués qu’à partir des champignons figurant dans la colonne C.1 de l’annexe 1.
-2 Ils ne peuvent être remis au consommateur qu’après avoir été triés par espèce et
-
-que s’ils ne sont pas mélangés à d’autres ingrédients.
-3 Ils doivent être entreposés à l’abri de l’humidité.
-4 Leur teneur en eau ne peut dépasser 9 % masse.
-
+La teneur en eau des poudres de champignons ne peut dépasser 9 % masse; celle des
+granulés de champignons ne peut dépasser 13 % masse.
 Art. 8
 
 Champignons en conserve
 
 Sont exclusivement admis pour le blanchiment des champignons destinés à être mis
 en conserve:
-
-2
-
 a.
 
 le sel comestible;
@@ -221,50 +199,42 @@ le sel comestible;
 b.
 
 les additifs admis conformément à l’ordonnance du 23 novembre 2005 sur
-les additifs2.
+les additifs10.
 
-RS 817.022.31
-
-3
-
-817.022.106
-Art. 9
-
-Denrées alimentaires et divers objets usuels
-
-Pâtes de champignons
-
-1 Les pâtes de champignons ne peuvent être fabriquées qu’à partir des champignons
-
-comestibles figurant dans la colonne C.3 de l’annexe 1.
-2 Il est interdit de fabriquer de la pâte à partir d’un mélange de champignons comes-
-
-tibles.
-3 A l’exception du sel comestible et de l’huile comestible, il est interdit d’ajouter des
-
-ingrédients ne provenant pas de champignons comestibles aux pâtes de champignons
-préemballées.
-Art. 10
-
-Masses à garnir à base de champignons
-
-1 Seuls
-
-les champignons comestibles figurant dans les colonnes C.3 et C.4 de
-l’annexe 1 peuvent être employés pour la fabrication de masses à garnir à base de
-champignons.
-
-2 Il est interdit de fabriquer de la masse à garnir à base de champignons à partir d’un
-
-mélange de champignons comestibles.
+Art. 9 et 1011
 Art. 11
 
 Jus de truffes
 
-1 Le «jus de truffes» est le liquide extrait par stérilisation de truffes entières ou en
+1 Le «jus de truffes» est le liquide extrait lors de la première stérilisation de truffes
 
-morceaux des espèces Tuber melanosporum ou Tuber brumale, lors de la première
-ébullition.
+entières ou en morceaux des espèces Tuber visées à l’annexe 1.12
+
+5
+6
+7
+8
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+[RO 2005 6191. RO 2007 2977 art. 7]. Voir actuellement l'O du 22 juin 2007
+(RS 817.022.31).
+Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+
+3
+
+817.022.106
+
+Denrées alimentaires et divers objets usuels
+
 2 L’adjonction de sel comestible (au maximum 5 % masse), d’épices ou d’eau-de-vie
 
 est admise.
@@ -279,42 +249,17 @@ par adjonction de sel comestible.
 2 Les concentrés de champignons sont des extraits de champignons comestibles
 rendus conservables par concentration jusqu’à obtention d’un liquide visqueux, avec
 adjonction éventuelle de sel comestible.
-3 Les
-
-poudres de concentrés de champignons sont obtenues par dessiccation
-d’extraits de champignons comestibles.
-
-4 Les extraits de champignons, les concentrés de champignons et les poudres de
-
-concentrés de champignons ne peuvent être fabriqués qu’à partir de champignons
-comestibles cultivés (annexe 1, colonne A) ou à partir de champignons comestibles
-sauvages contrôlés (annexe 1, colonnes B1 et B2).
-5 La teneur en sel comestible des extraits et des concentrés de champignons ne peut
-
-excéder 20 % masse.
-6 Les poudres de concentrés de champignons ne peuvent avoir une teneur en sel
-
-comestible supérieure à 5 % masse, ni une teneur en eau supérieure à 9 % masse.
-
-4
-
-Champignons comestibles et levure
+3 à 6 ...13
 
 Art. 13
 
-817.022.106
-
 Mets pré-cuisinés contenant des champignons
 
-1 Pour la préparation de mets pré-cuisinés contenant des champignons, seuls peuvent
-
-être utilisés les champignons comestibles cultivés visés à l’annexe 1, colonne A, et
-les champignons comestibles sauvages contrôlés visés à l’annexe 1, colonnes B.1 et
-C.1 à C.4.
+1 ...14
 2 La préparation des champignons comestibles destinés à entrer dans la composition
 
-d’un met pré-cuisiné doit satisfaire, par analogie, aux exigences de l’art. 2, al. 4, et
-des art. 4 à 10.
+d’un met pré-cuisiné doit satisfaire, par analogie, aux exigences des art. 2, al. 4, et 4
+à 8.15
 Art. 14
 
 Champignons préemballés
@@ -343,6 +288,18 @@ Tolérances
 Les champignons comestibles commercialisés à titre professionnel doivent respecter
 les tolérances fixées à l’annexe 2.
 
+13
+14
+15
+
+4
+
+Abrogés par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+
+Champignons comestibles et levure
+
 Section 4
 
 Etiquetage
@@ -351,46 +308,38 @@ Art. 16
 
 Dénomination spécifique
 
+817.022.106
+
 1 Les récipients et les emballages contenant des champignons comestibles doivent
 
 porter le nom de l’espèce. Si une telle désignation n’existe pas dans une langue
 officielle ou qu’elle n’est pas claire, on indiquera la dénomination latine.
-2 Seuls les champignons du genre Tuber figurant dans les colonnes B.1 à C.4 de
-
-l’annexe 1 peuvent porter la dénomination «truffes».
+1bis Les espèces Boletus aereus, Boletus aestivalis (Boletus reticulatus), Boletus
+edulis, Boletus mamorensis et Boletus pinophilus peuvent porte la dénomination
+«cèpe». Si une de ces espèces est indiquée comme dénomination spécifique, seule
+cette espèce peut être remise au consommateur.16
+2 ...17
 3 La dénomination spécifique des champignons préemballés en chapeaux entiers est
 
 «Chapeau de X» (X = nom de l’espèce).
-4 La dénomination spécifique des masses à garnir à base de champignons est «Masse
-
-à garnir à base de X» (X = nom de l’espèce). La part de champignons dans la masse
-à garnir doit être indiquée en pour-cent masse à côté de la dénomination spécifique.
+4 ...18
 5 La dénomination spécifique des extraits de champignons et des concentrés de
 
-champignons est «Extrait de X», «Concentré de X» ou «Poudre de concentré de X»
-(X = nom de l’espèce).
-5
-
-817.022.106
+champignons est «Extrait de X» ou «Concentré de X» (X = nom de l’espèce).19
 Art. 17
-
-Denrées alimentaires et divers objets usuels
 
 Indications complémentaires
 
 1 Les indications requises à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005
 
-sur l’étiquetage et la publicité des denrées alimentaires3 doivent être complétées par
+sur l’étiquetage et la publicité des denrées alimentaires20 doivent être complétées par
 les informations suivantes:
 a.
 
 dans le cas des produits à base de champignons séchés: une mention telle
 que «fabriqué à partir de champignons séchés»;
 
-b.
-
-dans le cas des champignons comestibles cultivés frais: la mention du producteur.
-
+b.21 dans le cas des champignons comestibles cultivés frais: la mention «champignon de culture» ou «champignon cultivé».
 2 Les denrées alimentaires contenant des truffes doivent être étiquetées comme suit:
 
 a.
@@ -407,12 +356,29 @@ b.
 
 rapport au produit fini ne peuvent porter d’indication suggérant la présence de
 truffes.
-4 L’emballage des conserves contenant principalement un mélange de champignons
+4 ...22
 
-doit être étiqueté avec le nom de toutes les espèces entrant dans la composition du
-mélange ainsi qu’avec l’indication de la quantité en pour-cent masse, rapportée au
-poids égoutté. On tiendra compte des tolérances prévues à l’art. 20, al. 1, de
-l’ordonnance du 8 juin 1998 sur les déclarations4.
+16
+17
+18
+19
+20
+21
+22
+
+Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+RS 817.022.21
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+Abrogé par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 995).
+
+5
+
+817.022.106
+
+Denrées alimentaires et divers objets usuels
 
 Chapitre 3
 
@@ -439,19 +405,7 @@ ment, qui peut être ajoutée directement à l’état sec à la farine, lors de
 de la pâte.
 5 La levure de boulangerie liquide est une levure à forte teneur en eau.
 
-3
-4
-
-6
-
-RS 817.022.21
-RS 941.281
-
-Champignons comestibles et levure
-
 Art. 19
-
-817.022.106
 
 Exigences
 
@@ -472,9 +426,13 @@ Chapitre 4
 Modification des annexes
 
 Art. 20
-L’OFSP adapte régulièrement les annexes de la présente ordonnance selon
-l’évolution des connaissances scientifiques et techniques et des législations des
-principaux partenaires commerciaux de la Suisse.
+L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente
+ordonnance selon l’évolution des connaissances scientifiques et techniques et des
+législations des principaux partenaires commerciaux de la Suisse.
+
+6
+
+Champignons comestibles et levure
 
 Chapitre 5
 
@@ -484,16 +442,26 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur les champignons5 est abrogée.
+817.022.106
+
+L’ordonnance du 26 juin 1995 sur les champignons23 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-5
+Disposition transitoire de la modification du 7 mars 200824
+Les denrées alimentaires concernées par la modification de la présente ordonnance
+peuvent encore être importées, fabriquées et déclarées selon l’ancien droit jusqu’au
+31 mars 2009. Elles peuvent être remises aux consommateurs jusqu’à épuisement
+des stocks.
+
+23
+24
 
 [RO 1995 3337, 1997 1483, 2002 781, 2004 1099]
+RO 2008 995
 
 7
 
@@ -501,127 +469,110 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 1
-(art. 3, al. 1, 7, al. 1, 9, al. 1, 10, al. 1, 12, al. 4, 13, al. 1, et 16, al. 2)
+Annexe 125
+(art. 3 et 11, al. 1)
 
 Liste des champignons admis comme champignons comestibles
 (liste positive)
 Remarques:
-1.
-
-Seuls les champignons comestibles des colonnes A, B.1 et C.1 à C.4 sont
-admis à la commercialisation en gros ou au détail.
-
-2.
-
-Seuls les champignons comestibles de la colonne B.2 sont admis à la vente
-directe (marchés hebdomadaires).
-
-3.
-
-L’en-tête des colonnes correspond au libellé suivant:
 A
-Champignons comestibles qui peuvent être cultivés;
-B.1/B.2 Champignons comestibles qui peuvent être remis à l’état frais au
-consommateur;
-C.1
-Champignons comestibles qui peuvent être remis à l’état séché au
-consommateur;
-C.2
-Champignons comestibles qui peuvent être remis à l’état surgelé au
-consommateur;
-C.3
-Champignons comestibles qui peuvent entrer dans la composition
-des conserves et masses à garnir;
-C.4
-Champignons comestibles qui ne peuvent être utilisés que dans les
-masses à garnir.
+B
+C
+D
 
-4.
+Champignons comestibles qui peuvent être cultivés
+Champignons cultivés uniquement
+Pas d’oeufs de champignons fermés
+Champignons comestibles qui ont été blanchis ou séchés
 
-Se prêtent à la consommation personnelle les champignons comestibles sauvages frais indiqués aux colonnes B.1 et B.2, de même que d’autres champignons selon les réglementations cantonales ou selon les connaissances de
-l’expert en champignons.
-
+Se prêtent à la consommation personnelle les champignons comestibles sauvages frais selon cette annexe, de même que d’autres champignons selon les
+réglementations cantonales ou selon les connaissances de l’expert en champignons.
 Nom latin
 
-Nom français
-
 Agaricus
+Agaricus arvensis Schaeff.:
+Fr.
+Agaricus augustus Fr.
+Agaricus bisporus (J.E.
+Lange) Pilát (et varietates)
+Agaricus blazei Murrill
+Agaricus campestris L.
+Agaricus haemorrhoidarius
+Schulzer
+Agaricus silvaticus Schaeff.
+Agaricus silvicola (Vittad.)
+Peck
+Agaricus urinascens
+(Jul. Schäff. & F.H. Møller)
+Singer
+
+Synonyme nom latin
+
 Agaric
-aestivalis (Moell.) Moell.
-d’été
-arvensis Schff.: Fr.
-des jachères
-augustus Fr.
-majestueux
-bisporus (Lge.) Sing.
-cultivé, Champ. de Paris,
-(et varietates)
+Agaric des jachères
+Agaric auguste
+Champignon de Paris,
 blanc et brun
-campester (L.) Fr.
-champêtre
-haemorrhoidarius Kalchbr.:
-sanguinolent
-Schulz.
-macrosporus (Moell.:
-à grande spore
-Schff.)
+souvent pris comme
+synonyme d’Agaricus
+silvaticus
+
+Agaricus macrosporus
+(Moell et Schaeff.)
 Pilat
-silvaticus Schff.: Secr.
-des forêts
-silvicola (Vitt.) Sacc.
-des bois
+Agaricus albertii Bon
+
 Agrocybe
-aegerita (Brig.) Sing.
+Agrocybe cylindracea (DC)
+Gillet
+
+Agrocybe aegerita
+(Brig.) Sing.
+
+Albatrellus
+Albatrellus ovinus
+(Schaeff.) Kotl.& Pouzar
+
+Scutiger ovinus
+(Schaeff.) Murill
+
+Amanita
+Amanita caesarea (Scop.)
+Pers.
+25
 
 8
 
-Pholiote
-du peuplier
+Nom français
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Agaric champêtre
+Agaric sanguinolent
 
-x
+Remarques
 
-x
+A
+A
+B
 
-x
+Agaric des forêts,
+Agaric des bois, Agaric
+silvicole, Agaric anisé
+Agaric à grandes
+spores, Agaric boule de
+neige
+Agrocybe
+Agrocybe du peuplier
 
-x
+A
 
-x
-x
-x
-x
+Polypore
+Polypore des brebis
+Amanite
+Amanite des Césars
 
-x
+Nouvelle teneur selon le ch. II de l'O du DFI du 7 mars 2008 (RO 2008 995).
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
+C
 
 817.022.106
 
@@ -629,414 +580,234 @@ Champignons comestibles et levure
 
 Nom latin
 
+Synonyme nom latin
+
 Nom français
 
-Amanita
-caesarea (Scop.: Fr.) Pers.
-rubescens Pers.: Fr.
+Remarques
 
-Amanite
-des Césars
-vineuse, Golmotte
+Amanita rubescens Pers.
 
-x
-x
+Amanite vineuse
+(Golmotte)
 
-Armillariella
-mellea (Vahl: Fr.) Karst.
+Armillaria
+Armillaria mellea (Vahl)
+P. Kumm. agg.
 
 Armillaire
-couleur de miel
+Armillaire couleur de
+miel
 
-x
+D
+
+Auriculaire
+Oreille de Judas
+
+A
 
 Auricularia
-polytrichia (Mont.) Sacc.
+Auricularia auricula-judae
+(Fr.) Quél.
+Auricularia polytricha
+(Mont.) Sacc.
+
+Hirneola auriculajudae (L.) Berk.
+
 Boletus
-aereus Bull.: Fr.
-appendiculatus Schff.: Fr.
-edulis Bull.: Fr.
-erythropus (Fr.: Fr.)
-Krombholz
-mamorensis Redeuilh
-pinophilus Pilat et Dermek
-reticulatus Schff.
+Boletus aereus Bull.
+Boletus aestivalis (Paulet)
+Fr.
+Boletus appendiculatus
+Schaeff.
+Boletus edulis Bull.
+Boletus erythropus Pers.
+Boletus mamorensis
+Redeuilh
+Boletus pinophilus Pilat et
+Dermek
+
+Boletus reticulatus
+Schaeff.
+
+Cantharellus
+Cantharellus aurora
+(Batsch) Kuyper
+Cantharellus cibarius Fr.
+Cantharellus cinereus Pers.
+Cantharellus tubaeformis
+(Bull.) Fr.
+Chroogomphus
+Chroogomphus helveticus
+(Singer) M.M. Moser
+Chroogomphus rutilus
+(Schaeff.) O. K. Mill.
+
+A
+
+Bolet
+Tête de nègre, Cèpe
+bronzé
+Cèpe d’été, Cèpe
+réticulé
+Bolet appendiculé
+Cèpe de Bordeaux
+
+Boletus pinicola
+(Vittad.)
+
 Calocybe
-gambosa (Fr.) Singer
+Calocybe gambosa (Fr.)
+Singer
+Calvatia
+Calvatia utriformis (Bull.)
+Jaap
 
 Oreille de bois poilue
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-x
-
-Bolet
-tête de nègre
-appendiculé
-comestible, Cèpe de
-Bordeaux
-à pied rouge
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-de Mamora (Maroc)
+Bolet à pied rouge
+Cèpe de Mamora
+(Maroc)
 Cèpe des pins
-Cèpe d’été
+Calocybe
+Tricholome de la
+Saint-Georges
 
-x
-x
-x
+Handkea utriformis
+(Bull.) Kreisel
+Cantharellus lutescens
+(Pers.: Fr.) Fr.
+Cantharellus xanthopus (Pers.) Duby
 
-Tricholome
-de la Saint-Georges
-
-x
-x
-x
-x
-
-Calvatia
-Vesse de loup
-utriformis (Bull.: Pers.) Jaap
-en forme d’outre
-
-x
-
-Cantharellus
-cibarius (Fr.)
-cinereus Pers.: Fr.
-tubaeformis (Fr.)
-xanthopus (Pers.) Duby
-
+Calvatie
+Calvatie en forme
+d’outre
 Chanterelle
+Chanterelle jaunissante
+
+Chanterelle commune,
 Girolle
-cendrée
-d’automne
-modeste
-
-Cenococcum
-geophylum Fr.
-
-Cenococcum
-
-Chroogomphus
-helveticus (Sing.) Moser
-rutilus (Schff.: Fr.)
-O. K. Miller
-
+Chanterelle cendrée,
+Chanterelle grise
+Chanterelle en tube
 Gomphide
-helvétique
-rutilant
-
-x
-x
-
-Clitocybe
-geotropa (Bull.: Fr.) Quél.
-gibba (Pers.: Fr.) Kummer
-odora (Bull.: Fr.) Kummer
-
-Clitocybe
-Tête de Moine
-en entonnoir
-anisé
-
-x
-x
-x
-
-Meunier
-
-x
-
-Clitopilus
-prunulus (Scop.: Fr.)
-Kummer
-
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
+Gomphide helvétique
+Gomphide rutilant
 
 9
 
 817.022.106
 
+Nom latin
+
 Denrées alimentaires et divers objets usuels
 
-Nom latin
+Synonyme nom latin
 
 Nom français
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Clitocybe
+Clitocybe geotropa (Bull.)
+Quél.
+
+Clitocybe
+Tête de moine
+
+Clitopilus
+Clitopilus prunulus (Scop.)
+P. Kumm.
+
+Meunier
+
+Remarques
 
 Coprinus
-comatus (Müll.: Fr.) Pers.
-comatus (forma ovatus)
-(Scop.:Fr.) Fr.
+Coprinus comatus (forma
+ovatus) (O.F. Müll.) Pers.
 
 Coprin
-chevelu
-chevelu, cultivé
-
-x
+Coprin chevelu
 
 Cortinarius
-praestans (Cord.) Gill.
+Cortinarius praestans
+Cordier
 
 Cortinaire
-éminent
+Cortinaire remarquable
 
 Craterellus
-cornucopioides (L.: Fr.)
-Pers.
+Craterellus cornucopioides
+(L.) Pers.
 
-x
-
-x
-x
-
-x
-
-x
+Craterelle
+Corne d’abondance,
+Trompette de la mort
 
 Dendropolyporus
-umbellatus (Pers.: Fr.) Jül.
-
-Polypore en ombelle
-
-x
-
-Disciotis
-venosa (Pers.: Fr.) Boud.
-
-Pézize veinée
-
-x
-
-Fistulina
-hepatica (Schff.: Fr.) Wit.
-
-Langue de bœuf
-Collybie
-à pied velouté
-
-Gomphidius
-glutinosus (Schff.: Fr.) Fr.
-
-Gomphide
-glutineux
-
-Gomphus
-clavatus (Pers.: Fr.) Gray
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Corne d’abondance
-
-Flammulina
-velutipes (Curt.: Fr.) Sing.
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Chanterelle violette
-
-x
-
-x
-
-Grifola
-frondosa (Dicks.: Fr.) Gray
+Dendropolyporus umbellatus (Pers.) Jülich
 
 Polypore
-en touffe
+Polypore en ombelle
 
-x
+Flammulina
+Flammulina velutipes
+(Curtis) Singer
 
-x
+Collybie
+Collybie à pied velouté A
 
-x
+Gomphidius
+Gomphidius glutinosus
+(Schaeff.) Fr.
 
-x
+Gomphide
+Gomphide glutineux
 
-x
+Gomphus
+Gomphus clavatus (Pers.:
+Fr.) Gray
 
-x
+B
+
+A
+
+Chanterelle violette,
+Chanterelle en massue
+
+Grifola
+Grifola frondosa (Dicks.)
+Gray
+
+Polypore
+Polypore en touffes
+
+A
 
 Hericium
-erinaceus (Bull.: Fr.) Pers.
+Hericium erinaceus (Bull.)
+Pers.
 
-Hydne
-hérisson, Pom Pom blanc
+Hericium
+Hydne hérisson, Pom
+Pom blanc
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-Hirneola
-auricula-judae (Bull.: Fr.)
-Berkeley
-
-Oreille de Judas
+B
 
 Hydnum
-repandum L.: Fr.
-var. rufescens Fr.
+Hydnum repandum L..
+Hydnum rufescens Pers.
 
 Hydne
-Pied de mouton
-Pied de mouton roux
+Pied-de-mouton
+Hydne roussissant,
+Pied-de-mouton roux
 
-Hygrocybe
-coccinea (Schff.: Fr.)
-Kummer
-lacmus (Schum.) Orten et
-Watling
+Hygrophorus
+Hygrophorus marzuolus
+(Fr.) Bres.
 
 Hygrophore
-écarlate
-
-x
-
-gris-violacé
-
-x
+Hygrophore de mars
 
 10
 
@@ -1046,419 +817,247 @@ Champignons comestibles et levure
 
 Nom latin
 
-Nom français
-
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-pratensis (Pers.: Fr.) Murrill
-punicea (Fr.: Fr.) Kummer
-virginea (Wulf.: Fr.) Orten
-et Watling
-
-blanc de neige
-rouge-ponceau
-des prés
-
-x
-x
-x
-
-Hygrophorus
-agathosmus (Fr.) Fr.
-camarophyllus
-(Alb.+Schw.:
-Fr.) Dumée et al.
-discoideus (Pers.: Fr.) Fr.
-hypothejus (Fr.: Fr.) Fr.
-marzuolus (Fr.) Bres.
-nemoreus (Pers.: Fr.) Fr.
-pudorinus (Fr.) Fr.
-pustulatus (Pers. Fr.) Fr.
-tephroleucus (Pers.: Fr.) Fr.
-
-Hygrophore
-à odeur agréable
-des chèvres
-
-x
-x
-
-discoïde
-à lames soufre
-de mars
-des bois
-pudibond
-pustulé
-blanc-cendré
-
-x
-x
-x
-x
-x
-x
-x
-
 Kuehneromyces
-mutabilis (Schff.: Fr.)
-Sing.+Smith
-
-Pholiote
-changeante
-
+Kuehneromyces mutabilis
+(Schaeff.) Singer &
+A.H. Sm.
 Laccaria
-amethystina (Hudson) Cke.
-laccata (Scop.: Fr.) Cke.
+Laccaria amethystea (Bull.)
+Murrill
+Laccaria bicolor (Maire)
+P.D. Orton
+Laccaria laccata (Scop.)
+Fr.
 
-Laccaria
-améthyste
-laqué
+Synonyme nom latin
 
-Lactarius
-deliciosus (L.) Gray
-deterrimus Gröger
-ligniotus Fr. in Lindblad
-picinus Fr. ss. Quél.
-salmonicolor Heim+Lecl.
-sanguifluus Fr.
-semisanguifluus
-Heim+Lecl.
-volemus (Fr.) Fr.
+Pholiota mutabilis
+(Schaeff.) P. Kumm.
+
+Laccaria amethystina
+Cooke
+
+Laccaire
+Laccaire améthyste
+Laccaire bicolore
+
+Lactaire de l’épicéa
+Lactaire couleur de
+suie
+Lactaire couleur de
+poix
+Lactaire couleur
+saumon, Lactaire du
+sapin
+Lactaire sanguin
+
+Lactarius salmonicolor
+R. Heim & Leclair
+Lactarius sanguifluus
+(Paulet) Fr.
+Lactarius semisanguifluus
+R. Heim & Leclair
+Lactarius volemus (Fr.) Fr.
+
+Lentinula
+Lentinula edodes (Berk.)
+Pegler
+
+B
 
 Lactaire
-délicieux
-des épicéas
-couleur de suie
-fumé
-couleur saumon
-sanguin
-à demi-sanguin
+Lactaire délicieux
 
-x
-x
-x
-x
-x
-x
-x
+Lactarius picinus Fr
 
-x
-x
-x
-x
-x
-x
-x
+Leccinum
+Leccinum aurantiacum
+(Bull.) Gray
+Leccinum carpini (R.
+Schulz) M.M. Moser ex
+D.A. Reid
+Leccinum duriusculum
+(Schulzer) Singer
+Leccinum scabrum
+(Bull. Gray
+Leccinum versipelle
+(Fr. & Hök) Snell
 
-x
-x
-x
-x
-x
-x
-x
+Pholiote
+Pholiote changeante
 
-x
-x
-x
-x
-x
-x
-x
+Remarques
 
-x
-x
-x
-x
-x
-x
-x
+Laccaire laqué
 
-à lait abondant
-
-x
-
-x
-
-x
-
-x
-
-x
+Lactarius
+Lactarius deliciosus (L.)
+Gray
+Lactarius deterrimus
+Gröger
+Lactarius lignyotus Fr.
 
 Langermannia
-gigantea (Batsch: Pers.)
-Rostkov.
+Langermannia gigantea
+(Batsch) Rostk.
+
+Nom français
+
+Lactaire semisanguin
+Lactaire à lait
+abondant, Vachette
+Calvatia gigantea
+(Batsch) Lloyd
+Leccinum rufum
+(Schaeff.) Kreisel
 
 Vesse de loup
-géante
+Vesse de loup géante
+Bolet
+Bolet orangé
+Bolet des charmes
+Bolet des peupliers
+Bolet rude
+Bolet roux, Bolet
+roussissant
 
-x
-
-x
+Lentinus edodes
+(Berk.) Singer
 
 Shiitake
 
-x
-
-x
-x
-
-x
-
-Leccinum
-Bolet
-carpini (Schulz in Michael)
-rude des charmes
-Moser: Reid
-duriusculum (Schulz. in Fr.)
-à pied dur
-Sing.
-rufum (Schff.) Kreisel
-orangé
-scabrum (Bull.: Fr.) Gray
-du bouleau
-versipelle (Fr. in Fr. et Hök)
-rude à squames noires
-Snell
-Lentinula
-edodes (Berk.) Pegler
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 11
 
 817.022.106
 
-Denrées alimentaires et divers objets usuels
-
 Nom latin
 
-Nom français
-
 Lepista
-flaccida (Sowerby: Fr.) Pat.
-irina (Fr.) Bigelow
+Lepista irina (Fr.)
+H.E. Bigelow
+Lepista nuda (Bull.) Cooke
+Lepista saeva (Fr.)
+P.D. Orton
+
+Denrées alimentaires et divers objets usuels
+
+Synonyme nom latin
 
 Lépiste
-tachée
-à odeur d’iris,
-Tricholome à odeur d’iris
-Pied bleu
-guttulée
-à pied violet
-sordide
-
-nuda (Fr.: Fr.) Cke.
-paneolus (Fr.) Karsten
-saeva (Fr.) Orton
-sordida (Schum.: Fr.) Sing.
-
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-x
-x
-x
-
-x
-
-x
-x
-x
-x
+Lépiste à odeur d’iris,
+Tricholome à odeur
+d’iris
+Tricholome nu, Pied
+bleu
+Lepista personata (Fr.)
+Lépiste à pied violet
+Cooke
 
 Lycoperdon
-perlatum Pers.
-
-Vesse de loup
-perlée
-
-x
-
+Lycoperdon perlatum Pers.
+Lycoperdon pyriforme
+Schaeff.
 Lyophyllum
-decastes (Fr.: Fr.) Sing.
-fumosum (Pers.: Fr.) Orton
-ulmarium (Bull.: Fr.) Kühn
+Lyophyllum decastes (Fr.)
+Singer
+Lyophyllum fumosum
+(Pers.) P.D. Orton
+Lyophyllum ulmarium
+(Bull.) Kühner
+Macrolepiota
+Macrolepiota procera
+(Scop.) Singer
+Macrolepiota rhacodes
+(Vittad.) Singer
 
-Tricholome
-agrégé
-enfumé
+Morchella esculenta
+(L.: Fr.) Pers. (et varietates)
+Morchella semilibera
+DC.: Fr.
+
+Lyophyllum loricatum
+(Fr.) Kuehner
+Lyophyllum aggregatum (Schaeff.) Kühner
+
+A
+
+Hypsizygus ulmarium
+(Bull.) Redhead,
+Hypsizygus tessulatus
+
+Lyophylle
+Lyophylle aggrégé,
+Tricholome aggrégé,
+Tricholome en touffe
+Lyophylle enfumé
 Pleurote d’orme
 
-x
-x
-x
-
-Macrolepiota
-procera (Scop: Fr.) Sing.
-rachodes (Vitt.) Sing.
-rickenii (Vel.) Bellu et
-Lanzoni
+A
 
 Lépiote
-élevée
-déguenillée
-gracile
+Lépiote élevée,
+Coulemelle
+Macrolepiota rachodes
+Lépiote déguenillée
+Chlorophyllum
+rhacodes (Vittad.)
+Vellinga
+Marasme
+Marasme des oréades
 
-Marasmius
-oreades (Bolt.: Fr.) Fr.
+Morchella elata Fr.
+(et varietates)
+Morchella gigas
+(Batsch: Fr.) Pers.
+(et varietates)
 
-x
-
-x
-
-x
-
-Melanoleuca
-Mélanoleuca
-brevipes (Bull.: Fr.) Pat.
-à pied court
-cognata (Fr.) K.+M.
-apparenté
-grammopodia (Bull.: Fr.)
-à pied strié
-Pat.
-melaleuca (Pers.: Fr.) Murr.
-blanc et noir
-subalpina (Britz.)
-de montagne
-Brsky.+Stangl.
 Morille
-conique
+Morille conique
+Morille commune
+Morille semi-libre,
+Morillon
 
 Pholiota
-nameco (T. Ito) Ito+Imai
+Pholiota nameko (T. Itô)
+S. Ito & S. Imai
 
 Pholiote
-nameco
-nameco, cultivé
-Pleurote
-Corne d’abondance
+Pholiote cultivée
 
 Pleurotus
-cornucopiae (Paul.: Pers.)
-Rolland
+Pleurotus cornucopiae
+(Paulet) Rolland
+Pleurotus eryngii (DC.: Fr.)
+Gillet
+
+Pleurote
+Pleurote corne
+d’abondance
+Pleurote du panicaut
 
 12
 
-x
+Remarques
 
-x
+Vesse de loup
+Vesse de loup perlée
+Vesse de loup en forme
+de poire
 
-x
-
-x
-
-x
-
-x
-x
-x
-
-Mousseron
-
+Marasmius
+Marasmius oreades
+(Bolton) Fr.
 Morchella
-conica Pers.
-= elata Fr. (et varietates)
-esculenta (L.: Fr.) Pers.
-(et varietates)
-semilibera DC.
-= gigas (Batsch: Fr.) Pers.
-(et varietates)
+Morchella conica Krombh.
 
-x
+Nom français
 
-x
-x
-x
-x
-x
-x
+B
 
-x
-
-x
-
-x
-
-x
-
-x
-
-commune
-
-x
-
-x
-
-x
-
-x
-
-x
-
-semi-libre
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+B
+B
 
 817.022.106
 
@@ -1466,451 +1065,226 @@ Champignons comestibles et levure
 
 Nom latin
 
-eryngii (DC.: Fr.) Quél. ssp.
-nebrodensis (Inz.) Sacc.
-ostreatus (Jacq.: Fr.)
-Kummer (et varietates)
-Pseudoclitocybe
-cyathiformis (Bull.: Fr.)
-Sing.
-Ramaria
-botrytis (Pers.: Fr.) Ricken
+Synonyme nom latin
+
+Pleurotus ostreatus
+(Jacq.: Fr.) P. Kumm.
+(et varietates)
 
 Nom français
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-du panicaut
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-en forme d’huître
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Clytocybe
-en coupe
-
-x
-
-Clavaire en forme de
-chou-fleur
-
-x
-
-Rhizopogon
-roseolus (Corda) Th. Fries
-
-Rhizopogon
-rosâtre (jaunâtre)
-
-Rhodocybe
-gemina (Fr.) Kuiper et
-Noordeloos
-
-Rhodocybe
-tronqué
-
-x
+Pleurote en forme
+d’huître
 
 Rozites
-caperatus (Pers.: Fr.) Karst.
+Rozites caperatus (Pers.)
+P. Karst.
 
-Pholiote
-ridée
+Remarques
 
-x
+A
+
+Pholiote ridée
 
 Russula
-aurea Pers.
-cyanoxantha (Schff.) Fr.
-integra (L.) Fr.
-mustelina Fr.
-olivacea (Schff.) Fr.
-vesca Fr.
-virescens (Schff.) Fr.
+Russula cyanoxantha
+(Schaeff.) Fr.
+Russula integra L. Fr.
+Russula mustelina Fr.
+Russula vesca Fr.
+Russula virescens
+(Schaeff.) Fr.
 
 Russule
-dorée
-charbonnière
-intègre
-couleur de belette
-olivacée
-comestible
-verdoyante
-
-x
-x
-x
-x
-x
-x
-x
+Russule charbonnière
 
 Sarcodon
-imbricatus (L.: Fr.) Karst.
+Sarcodon imbricatus
+(L.: Fr.) P. Karst.
 
-x
-
-Epervier écailleux,
-Sacordon imbriqué
-
-x
-
-Skutiger
-Polypore
-confluens (Alb.+Schw.: Fr.)
-confluent
-Bond. et Singer
-ovinus (Schff.: Fr.)
-des brebis
-Murrill
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Sarcodon
+Sarcodon imbriqué,
+Ecailleux, Epervier
 
 Sparassis
-brevipes Krombholz
-crispa (Wulfen in Jacquin)
+Sparassis brevipes
+Krombh.
+Sparassis crispa (Wulfen)
 Fr.
 
 Sparassis
-laminé
-crépu
+Sparassis laminé
 
-x
-x
+A
 
-x
-x
+Sparassis crépu
 
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
+A
 
 Stropharia
-rugosoannulata Farlow
-in Murr.
+Stropharia rugosoannulata
+Farl. ex Murrill.
 
 Strophaire
-cultivé
+Strophaire à anneau
+rugueux
 
-x
+A
 
-x
+Suillus
+Suillus bovinus (Pers.)
+Roussel
+Suillus collinitus (Fr.)
+O.Kuntze
+Suillus granulatus (L.)
+Roussel
+Suillus grevillei (Klotsch)
+Singer
+Suillus luteus ((L.) Roussel
 
-x
+Bolet
+Bolet des bouviers
 
-x
+A
 
-x
+Russule intègre
+Russule belette
+Russule comestible
+Russule verdoyante
 
-x
+Bolet à base rosée,
+Bolet à mycélium rosé
+Bolet granulé
+Suillus flavus (With.)
+Singer
+
+Bolet élégant
+Bolet jaune, Nonnette
+voilée, bolet beurré
+
+Terfezia
+Terfezia arenaria (Moris)
+Trappe
+Terfezia boudieri Chatin.
+
+Terfèze
+Terfèze du Lion
+
+Tremella
+Tremella fuciformis Berk.
+
+Trémelle
+Trémelle en fuseau
+
+Terfèze de Boudier
+B
 
 13
 
 817.022.106
 
-Denrées alimentaires et divers objets usuels
-
 Nom latin
 
-Nom français
-
-Suillus
-bovinus (L.: Fr.) Roussel
-granulatus (L.: Fr.)
-O. Kuntze
-grevillei (Klotsch) Sing.
-luteus (L.: Fr.) Roussel
-
-Bolet
-des bouviers
-granulé
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-élégant
-beurré, jaune
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-Terfezia
-arenaria (Moris) Trappe
-boudieri Chat.
-pfeilii Hennings
-
-Terfèze
-du Lion
-de Boudier
-
-x
-x
-x
-
-x
-x
-x
-
-Tremella
-fuciformis Berk.
-
-Trémelle
-en fuseau
-
-x
-
-x
-
 Tricholoma
-columbetta (Fr.) Kummer
-matsutake Ito + Imai
+Tricholoma matsutake
+(S. Ito & S. Imai) Singer
 
-Tricholome
-blanche colombe
-Matsutake; champignon
-des pins japonais
-prétentieux
+Tricholoma portentosum
+(Fr.) Quél.
 
-x
-x
+Denrées alimentaires et divers objets usuels
 
-x
+Synonyme nom latin
 
-Truffe
-d’été
-de Bourgogne
+Tricholoma caligatum
+(Viv.) Ricken;
+Tricholoma nauseosum
+(Blytt) Kypövuori;
+Tricholoma dulciolens
+Kypövuori
 
-x
-
-x
-
-blanche commune
-
-x
-
-d’automne
-blanche du Piémont,
-des Seigneurs
-noire, du Périgord
-
-portentosum (Fr.) Quél.
 Tuber
-aestivum Vitt.
-f. uncinatum (Chat.)
-Montecchi et Borelli
-albidum Pico
-(syn.: Tuber borchii Vitt.)
-brumale Vitt.
-magnatum (Pico) Vitt.
-melanosporum Vitt.
-Ustilago
-maydis Fr.
+Tuber aestivum Vittad.
+Tuber borchii Vittad.
+
+Tuber albidum Pico
+
+Tuber brumale Vittad.
+Tuber indicum
+Cooke & Massee
+Tuber magnatum Pico
+
+Tuber himalayense
+Zhang et Minter
+
+Tuber melanosporum
+Vittad.
+Tuber mesentericum Vittad.
+Tuber uncinatum Chatin
 Verpa
-bohemica (Krombholz)
-Schroeter
-
-Charbon du maïs
-
-x
-
-x
-
-Verpe de Bohême
-
+Verpa bohemica
+(O.F. Müll.) Sw.
 Volvariella
-esculenta (Massee) Sing.
-
-Volvaire
-comestible
-
+Volvariella esculenta
+(Massee) Singer
 Xerocomus
-badius (Fr.: Fr.) Kühner:
-Gilb.
-chrysenteron (Bull.) Quél.
-f. rubellus Oolbekkink
-subtomentosus (L.: Fr.)
-Quél
-
-Bolet
-bai
+Xerocomus badius (Fr.)
+Kühner
+Xerocomus chrysenteron
+(Bull.) Quél.
+Xerocomus subtomentosus
+(L.) Fr.
 
 14
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Nom français
 
-à chair jaune
-multicolore
-subtomenteux
+Remarques
 
-x
+Tricholome
+Tricholome Matsutake, B
+Tricholome chaussé,
+Champignon des pins
+japonais
+Tricholome prétentieux
+Truffe
+Truffe d’été, Truffe de
+la Saint-Jean, Truffe
+blanche d’été
+Truffe blanche
+commune, Blanquette
+Truffe d’hiver, Truffe
+brumale
+Truffe de Chine, Truffe
+d’Asie
+Truffe blanche du
+Piémont, Truffe
+d’Albe, Truffe des
+Seigneurs
+Truffe noire, Truffe
+noire du Périgord,
+Truffe du Périgord
+Truffe mésentérique
+Truffe de Bourgogne
+Verpe de Bohême
 
-x
-x
-x
+Volvariella volvacea
+(Bull.) Singer
 
-x
-x
-x
+Volvaire
+Volvaire comestible
+Bolet
+Bolet bai
+Bolet à chair jaune
+Bolet subtomenteux
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
+B
 
 817.022.106
 
 Champignons comestibles et levure
 
-Annexe 2
+Annexe 226
 (art. 15)
 
 Défauts de qualité tolérés dans les champignons
@@ -1933,14 +1307,10 @@ moisis,
 visible à
 l’oeil nu
 
-Champignons véreux
+Champignons
+véreux
 
 Total
-
-Dont
-champignons
-très
-avariésb)
 
 Champignons comestibles
 frais
@@ -1950,7 +1320,7 @@ frais
 0,5
 1
 
-8c)
+8b)
 0,3
 
 –
@@ -1960,10 +1330,7 @@ frais
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Champignons comestibles
 surgelés
@@ -1983,10 +1350,7 @@ surgelés
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Champignons comestibles
 séchés
@@ -2005,9 +1369,6 @@ séchés
 2
 2
 
-0,5
-–
-
 d)
 
 2
@@ -2019,11 +1380,6 @@ d)
 –
 
 –
-
-–
-
-0,2
-0,2
 
 0,02
 0,02
@@ -2035,28 +1391,33 @@ d)
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Granulés et poudres de
 champignons
-Conserves de champignons, y compris pâtes de
-champignons
+
+Conserves de champignons,
+y compris pâtes de champignons
 – cultivés
+0,2
 – sauvages
+0,2
+
+0,5
+
 a)
 b)
 c)
 d)
 
-–
-
 impuretés de provenance végétale
-au moins quatre piqûres de vers par champignon
 y compris le compost adhérent
+espèces du genre Boletus
 jusqu’à concurrence de 15 % de la totalité des défauts
+
+26
+
+Nouvelle teneur selon le ch. II de l'O du DFI du 7 mars 2008 (RO 2008 995).
 
 15
 

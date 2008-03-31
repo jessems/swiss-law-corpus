@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Verordnung des EDI vom 23. November 2005 über Speisepilze und Hefe"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20060101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.106
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -87,23 +87,15 @@ bleiben die Bestimmungen über bewilligungspflichtige Verfahren nach Artikel 20 
 3 Verarbeitete Speisepilze sind Lebensmittel aus frischen oder haltbar gemachten
 
 Speisepilzen, welche zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder
-Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen
-Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
+Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
 4 Speisepilze, die zum Konsum abgegeben werden, müssen genügend ausgewachsen
 
 und ausgereift sein, sodass sie ohne besonderen Aufwand identifiziert werden können.
 
-2. Abschnitt: Positivliste und Bewilligungen
+2. Abschnitt: Positivliste2
 Art. 3
 1 Als Speisepilze sind nur die in Anhang 1 aufgeführten Pilze zulässig.
-2 Das Bundesamt für Gesundheit (BAG) kann auf begründeten Antrag hin weitere
-
-Pilzarten bewilligen und deren Handelsformen bestimmen. Artikel 5 Absätze 3 und
-4 und 6 Absätze 1, 2 und 4 LGV gelten sinngemäss.
-3 Die Inhaberin oder der Inhaber der Bewilligung hat dem BAG neue Erkenntnisse
-
-über die Pilzart bezüglich möglicher Gesundheitsgefährdungen unaufgefordert und
-unverzüglich zu melden.
+2 und 3 ... 3
 
 3. Abschnitt: Besondere Anforderungen
 Art. 4
@@ -120,11 +112,7 @@ a.
 
 sie überreif, überlang gelagert oder beschädigt sind;
 
-b.
-
-sie von Schimmel oder von Insekten-, Schnecken- oder Madenfrass befallen
-sind;
-
+b.4 sie von Schimmel oder von Insekten- oder Madenfrass befallen sind;
 c.
 
 sich die gestochenen Stellen nicht ausschneiden lassen.
@@ -134,29 +122,31 @@ sich die gestochenen Stellen nicht ausschneiden lassen.
 nur einer trockenen, mechanischen Reinigung der Oberfläche unterzogen werden.
 4 Für den Transport und die Abgabe an Konsumentinnen und Konsumenten müssen
 
-frische Speisepilze in flachen Gebinden so gelagert werden, dass sie nicht beschädigt oder beschmutzt werden.
+frische Speisepilze luftdurchlässig gelagert werden.5
+
+2
+3
+4
+5
 
 2
 
-Speisepilze und Hefe
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
 
-Art. 5
+Speisepilze und Hefe
 
 817.022.106
 
-Tiefgekühlte Speisepilze
-
-Tiefgekühlte Speisepilze müssen in ihrer Art, auch in geschnittener Form, klar
-erkennbar bleiben.
+Art. 56
 Art. 6
 
 Getrocknete Speisepilze
 
-1 Getrocknete Speisepilze dürfen nur nach Arten getrennt an Konsumentinnen und
-
-Konsumenten abgegeben werden.
-2 Sie dürfen nicht mit anderen Zutaten vermischt werden.
-3 Sie müssen in ihrer Art makroskopisch erkennbar bleiben.
+1 und 2 ... 7
+3 Getrocknete Speisepilze müssen in ihrer Art makroskopisch erkennbar bleiben.8
 4 Der Anteil an Pilzteilen, der ein Sieb von 5 (±0,25) mm Maschenweite passiert
 
 (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
@@ -175,19 +165,12 @@ c.
 
 getrocknete Shiitake-Pilze: 13 Massenprozent.
 
-Art. 7
+Art. 79
 
-Pilzgranulat und Pilzpulver
+Pilzpulver und Pilzgranulat
 
-1 Pilzgranulat und Pilzpulver dürfen nur aus Speisepilzen hergestellt werden, die in
-
-Anhang 1 Spalte C.1 genannt sind.
-2 Sie dürfen nur nach Arten getrennt und nicht mit anderen Zutaten vermischt an
-
-Konsumentinnen und Konsumenten abgegeben werden.
-3 Sie sind vor Feuchtigkeit geschützt zu lagern.
-4 Der Wassergehalt darf 9 Massenprozent nicht überschreiten.
-
+Der Wassergehalt darf bei Pilzpulver 9 Massenprozent und bei Pilzgranulat
+13 Massenprozent nicht überschreiten.
 Art. 8
 
 Speisepilze in Nasskonserven
@@ -199,52 +182,44 @@ Speisesalz;
 
 b.
 
-die gemäss Zusatzstoffverordnung vom 23. November 20052 zugelassenen
+die gemäss Zusatzstoffverordnung vom 23. November 200510 zugelassenen
 Zusatzstoffe.
 
-Art. 9
-
-Pilzpasten
-
-1 Pilzpasten dürfen nur aus Speisepilzen hergestellt werden, die in Anhang 1 Spal-
-
-te C.3 genannt sind.
-2 Die Herstellung von Pasten aus gemischten Speisepilzen ist verboten.
-
-2
-
-SR 817.022.31
-
-3
-
-817.022.106
-
-Lebensmittel und Gebrauchsgegenstände
-
-3 Vorverpackten Pilzpasten dürfen, ausser Kochsalz und Speiseöl, keine Zutaten
-
-beigemischt werden, die nicht von Speisepilzen stammen.
-Art. 10
-
-Garniermassen auf Pilzbasis
-
-1 Für Garniermassen auf Pilzbasis dürfen nur Speisepilze verwendet werden, die in
-
-Anhang 1 Spalten C.3 und C.4 genannt sind.
-2 Die Herstellung von Garniermassen auf Pilzbasis aus gemischten Speisepilzen ist
-
-verboten.
+Art. 9 und 1011
 Art. 11
 
 Jus de truffes
 
 1 «Jus de truffes» ist der flüssige Extrakt, der durch das erstmalige Sterilisieren von
 
-ganzen Trüffeln oder Trüffelteilen der Arten Tuber melanosporum und Tuber brumale entsteht.
+ganzen Trüffeln oder Trüffelteilen der Tuber-Arten gemäss Anhang 1 entsteht.12
 2 Der Zusatz von Kochsalz (höchstens 5 Massenprozent), Gewürzen oder Brannt-
 
 wein ist erlaubt.
+
+6
+7
+8
+9
+10
+11
+12
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
+(SR 817.022.31).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+
+3
+
+817.022.106
 Art. 12
+
+Lebensmittel und Gebrauchsgegenstände
 
 Pilzextrakte und Pilzkonzentrate
 
@@ -254,36 +229,17 @@ Speisepilzen. Sie können mit Kochsalz haltbar gemacht werden.
 2 Pilzkonzentrate sind Auszüge von Speisepilzen, die durch Eindicken bis zu einem
 
 zähflüssigen Zustand, auch unter Verwendung von Kochsalz, haltbar gemacht worden sind.
-3 Pilztrockenkonzentrate sind Trockenprodukte aus Auszügen von Speisepilzen.
-4 Pilzextrakte, Pilzkonzentrate und Pilztrockenkonzentrate dürfen nur aus kultivier-
+3−6 ... 13
 
-ten Speisepilzen nach Anhang 1 Spalte A und aus kontrollierten wild gewachsenen
-Speisepilzen nach Anhang 1 Spalten B.1 und B.2 hergestellt werden.
-5 Bei Pilzextrakten und Pilzkonzentraten darf der Kochsalzgehalt nicht mehr als
-
-20 Massenprozent betragen.
-6 Bei Pilztrockenkonzentraten darf der Kochsalzgehalt nicht mehr als 5 Massen-
-
-prozent, der Wassergehalt nicht mehr als 9 Massenprozent betragen.
 Art. 13
 
 Küchenfertige Lebensmittel mit Speisepilzen
 
-1 Für küchenfertige Lebensmittel, die Speisepilze enthalten, dürfen nur kultivierte
-
-Speisepilze nach Anhang 1 Spalte A oder kontrollierte wild gewachsene Pilze nach
-Anhang 1 Spalten B.1 und C.1–C.4 verwendet werden.
+1 ... 14
 2 Für die Zubereitung von Speisepilzen für küchenfertige Lebensmittel gelten die
 
-Anforderungen von Artikel 2 Absatz 4 sowie die Artikel 4–10 sinngemäss.
-
-4
-
-Speisepilze und Hefe
-
+Anforderungen von Artikel 2 Absatz 4 sowie die Artikel 4–8 sinngemäss.15
 Art. 14
-
-817.022.106
 
 Vorverpackte Speisepilze
 
@@ -319,20 +275,35 @@ Sachbezeichnung
 
 es keine amtssprachliche Bezeichnung für die Pilzart oder ist sie nicht eindeutig, so
 muss die lateinische Bezeichnung angegeben werden.
-2 Als «Trüffel» dürfen nur die in Anhang 1 Spalten B.1–C.4 aufgeführten Pilze der
+1bis Als «Steinpilz» dürfen die fünf Arten Boletus aereus, Boletus aestivalis (Boletus
 
-Gattung Tuber bezeichnet werden.
+reticulatus), Boletus edulis, Boletus mamorensis und Boletus pinophilus bezeichnet
+13
+14
+15
+
+4
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+
+Speisepilze und Hefe
+
+817.022.106
+
+werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese
+Art vorhanden sein.16
+2 ... 17
 3 Bei
 
 vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden,
 lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
 
-4 Die Sachbezeichnung von Garniermassen auf Pilzbasis lautet: «Garniermasse auf
+4 ... 18
+5 Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt»
 
-Basis von X» (X = Pilzart). Der Pilzanteil in der Garniermasse ist in Massenprozenten neben der Sachbezeichnung anzugeben.
-5 Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt»,
-
-«X-Konzentrat» oder «X-Trockenkonzentrat» (X = Pilzart).
+oder «X-Konzentrat» (X = Pilzart).19
 Art. 17
 
 Übrige Kennzeichnung
@@ -340,28 +311,14 @@ Art. 17
 1 Zusätzlich
 
 zu den Angaben nach Artikel 2 der Verordnung des EDI vom
-23. November 20053 über die Kennzeichnung und Anpreisung von Lebensmitteln
+23. November 200520 über die Kennzeichnung und Anpreisung von Lebensmitteln
 sind anzugeben:
-
-3
-
 a.
 
-ein Hinweis wie «aus getrockneten Pilzen hergestellt» bei Produkten aus
-getrockneten Pilzen;
+ein Hinweis wie «aus getrockneten Pilzen hergestellt» bei Produkten aus getrockneten Pilzen;
 
-b.
-
-der Produktionsbetrieb bei kultivierten frischen Speisepilzen.
-
-SR 817.022.21
-
-5
-
-817.022.106
-
-Lebensmittel und Gebrauchsgegenstände
-
+b.21 die Bezeichnung «Kulturpilz» oder «kultivierter Speisepilz» bei kultivierten
+frischen Speisepilzen.
 2 Getrüffelte Lebensmittel sind wie folgt zu kennzeichnen:
 
 a.
@@ -370,17 +327,14 @@ a.
 
 b.
 
-«getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der
-Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt, beträgt.
+«getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt,
+beträgt.
 
 3 Lebensmittel, deren Anteil an Trüffeln weniger als 1 Massenprozent, bezogen auf
 
 das Endprodukt, beträgt, dürfen nicht mit einem besonderen Hinweis auf Trüffel
 gekennzeichnet werden.
-4 Auf Verpackungen von Nasskonserven mit gemischten Pilzen als Hauptbestandteil
-
-müssen alle enthaltenen Pilzarten einzeln und mit der Gehaltsangabe in Massenprozent, bezogen auf die Pilzeinwaage, deklariert werden. Es gelten die Fehlergrenzen
-nach Artikel 20 Absatz 1 der Deklarationsverordnung vom 8. Juni 19984.
+4 ... 22
 
 3. Kapitel: Hefe
 Art. 18
@@ -390,6 +344,28 @@ Definitionen
 1 Backhefe ist obergärige Kulturhefe (Saccharomyces cerevisiae und deren Hybri-
 
 den), die zur Teiglockerung verwendet wird.
+16
+17
+18
+19
+20
+21
+22
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+
+5
+
+817.022.106
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Presshefe ist von Wasser teilweise befreite Backhefe. Sie muss eine homogene,
 
 feuchte, teigartige oder bröcklige Masse von graugelblicher Farbe bilden, darf sich
@@ -417,17 +393,6 @@ enthalten. Der Wassergehalt darf 75 Massenprozent nicht übersteigen.
 
 von Instanttrockenhefe mindestens 93 Massenprozent betragen.
 3 Der Wassergehalt von Flüssighefe darf 80 Massenprozent nicht überschreiten.
-
-4
-
-6
-
-SR 941.281
-
-Speisepilze und Hefe
-
-817.022.106
-
 4 Hefeextrakt,
 
 der als solcher an Konsumentinnen und Konsumenten abgegeben
@@ -436,24 +401,39 @@ wird, darf nicht mehr als 25 Massenprozent Wasser und nicht mehr als 15 Massenpr
 
 4. Kapitel: Anpassung der Anhänge
 Art. 20
-Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
-Schweiz an.
+Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
+dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 
 5. Kapitel: Schlussbestimmungen
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 19955 über Speisepilze wird aufgehoben.
+Die Verordnung vom 26. Juni 199523 über Speisepilze wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-5
+23
+
+6
 
 [AS 1995 3337, 1997 1483, 2002 781, 2004 1099]
+
+Speisepilze und Hefe
+
+817.022.106
+
+Übergangsbestimmungen der Änderung vom 7. März 200824
+Die von den Änderungen vom 7. März 2008 dieser Verordnung betroffenen Lebensmittel dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt,
+hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
+Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+24
+
+AS 2008 995
 
 7
 
@@ -461,122 +441,97 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1
-(Art. 3 Abs. 1, 7 Abs. 1, 9 Abs. 1, 10 Abs. 1, 12 Abs. 4, 13 Abs. 1 und 16 Abs. 2)
+Anhang 125
+(Art. 3 und 11 Abs. 1)
 
 Liste der als Speisepilze zulässigen Pilze (Positivliste)
 Bemerkungen zur Positivliste
-1.
-
-Für den Handel (Grosshandel, Detailhandel) sind die Speisepilze der Spalten A, B.1 und C.1–C.4 zugelassen.
-
-2.
-
-Für den direkten Verkauf am Marktstand (Wochenmarkt) sind nur die Speisepilze der Spalte B.2 zugelassen.
-
-3.
-
-Die Spaltenbezeichnungen bedeuten:
 A
-Speisepilze, die kultiviert werden dürfen;
-B.1 und B.2 Speisepilze, die frisch abgegeben werden dürfen;
-C.1
-Speisepilze, die getrocknet abgegeben werden dürfen;
-C.2
-Speisepilze, die tiefgekühlt abgegeben werden dürfen;
-C.3
-Speisepilze, die in Nasskonserven und Garniermassen
-abgegeben werden dürfen;
-C.4
-Speisepilze, die nur in Garniermassen abgegeben werden
-dürfen.
+B
+C
+D
 
-4.
+Speisepilze, die kultiviert werden dürfen
+Speisepilze, nur aus Kultur stammend
+Keine geschlossenen Pilzeier
+Pilz muss blanchiert oder getrocknet sein
 
-Für den Eigenkonsum eignen sich die wild gewachsenen frischen Speisepilze der Spalten B.1 und B.2 sowie weitere Pilze nach kantonaler Regelung
-und nach Kenntnisstand des amtlichen Pilzkontrolleurs oder der amtlichen
-Pilzkontrolleurin.
-
+Für den Eigenkonsum eignen sich die wild gewachsenen frischen Speisepilze dieser Liste sowie weitere Pilze nach kantonaler Regelung und nach
+Kenntnisstand des amtlichen Pilzkontrolleurs oder der amtlichen Pilzkontrolleurin.
 Pilzname lateinisch
 
-Pilzname deutsch
-
 Agaricus
+Agaricus arvensis
+Schaeff.: Fr.
+Agaricus augustus Fr.
+Agaricus bisporus
+(J.E. Lange) Pilát
+(et varietates)
+Agaricus blazei Murrill
+Agaricus campestris L.
+Agaricus haemorrhoidarius Schulzer
+Agaricus silvaticus
+Schaeff.
+Agaricus silvicola (Vittad.)
+Peck
+Agaricus urinascens
+(Jul. Schäff. &
+F.H. Møller) Singer
+
+Synonyme Pilznamen lateinisch
+
 Champignons, Egerlinge
-aestivalis (Moell.) Moell.
-Sommerarvensis Schff.: Fr.
-Schaf-, Weisser Anisaugustus Fr.
-Riesenbisporus (Lge.) Sing.
-weisser und brauner Zucht(et varietates)
-campester (L.) Fr.
-Wiesen-, Feldhaemorrhoidarius Kalchbr.:
-Grosser Wald-, BlutSchulz.
-macrosporus (Moell.: Schff.)
-Grossporiger
+Schafchampignon,
+Weisser AnisChampignon, Gemeiner Anis-Champignon
+Riesen-Champignon
+Weisser und Brauner
+Zucht-Champignon,
+Zweispor-Champignon
+Mandel-Champignon,
+Mandel-Egerling
+Wiesen-Champignon,
+Feld-Champignon
+Wird oft als Synonym
+Grosser Waldvon Agaricus silvaticus
+Champignon, Blutangesehen
+Champignon
+Kleiner oder Blasser
+Wald-Champignon
+Dünnfleischiger AnisChampignon
+Agaricus macrosporus
+Grosssporiger
+(Moell et Schaeff.)
+Champignon
 Pilat
-silvaticus Schff.: Secr.
-Waldsilvicola (Vitt.) Sacc.
-Dünnfleischiger AnisAgrocybe
-aegerita (Brig.) Sing.
+Agaricus albertii Bon
 
-Ackerlinge, Erdschüpplinge
-Südlicher
+Agrocybe
+Agrocybe cylindracea
+(DC) Gillet
 
-Amanita
-caesarea (Scop.: Fr.) Pers.
-rubescens Pers.: Fr.
-
-Wulstlinge
-Kaiserling
-Perlpilz
+25
 
 8
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Pilzname deutsch
 
-x
+Agrocybe aegerita
+(Brig.) Sing.
 
-x
+Ackerlinge,
+Erdschüpplinge
+Südlicher Ackerling
 
-x
+Fassung gemäss Ziff. II der V des EDI vom 7. März 2008 (AS 2008 995).
 
-x
+Bemerkungen
 
-x
-x
-x
-x
+A
 
-x
+A
+B
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-
-x
-x
-x
+A
 
 817.022.106
 
@@ -584,408 +539,226 @@ Speisepilze und Hefe
 
 Pilzname lateinisch
 
+Albatrellus
+Albatrellus ovinus
+(Schaeff.) Kotl.& Pouzar
+
+Synonyme Pilznamen lateinisch
+
+Scutiger ovinus
+(Schaeff.) Murrill
+
 Pilzname deutsch
 
-Armillariella
-mellea (Vahl: Fr.) Karst.
+Porlinge
+Schafporling
 
+Amanita
+Amanita caesarea (Scop.)
+Pers.
+Amanita rubescens Pers.
+
+Wulstlinge
+Kaiserling
+
+Armillaria
+Armillaria mellea (Vahl)
+P. Kumm. agg.
+
+Hallimasch
+Honiggelber
 Hallimasch
 
 Auricularia
-polytrichia (Mont.) Sacc.
+Auricularia auricula-judae
+(Fr.) Quél.
+Auricularia polytricha
+(Mont.) Sacc.
 
-Vielhaariges Judasohr
+Hirneola auriculajudae (L.) Berk.
 
-Boletus
-aereus Bull.: Fr.
-appendiculatus Schff.
-edulis Bull.: Fr.
-erythropus (Fr.: Fr.) Krombholz
-mamorensis Redeuilh
-pinophilus Pilat et Dermek
-reticulatus Schff.
+Boletus reticulatus
+Schaeff.
 
-A B.1 B.2 C.1 C.2 C.3 C.4
-
-x
-x
-
-Röhrlinge
-Schwarzer Steinpilz,
-Weisser Bronzeröhrling
-Gelber Bronzeröhrling
-Herren-, Steinpilz
-Schusterpilz
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-Marokkanischer
-Kiefernsteinpilz
-Sommersteinpilz
-
-x
-x
-x
+Boletus pinicola
+(Vittad.)
 
 Calocybe
-gambosa (Fr.) Singer
+Calocybe gambosa (Fr.)
+Singer
+Calvatia
+Calvatia utriformis (Bull.)
+Jaap
+Cantharellus
+Cantharellus aurora
+(Batsch) Kuyper
 
+Ohrlappenpilz
+Judasohr
+Vielhaariges Judasohr
+
+Boletus erythropus Pers.
+Boletus mamorensis
+Redeuilh
+Boletus pinophilus Pilat et
+Dermek
+
+C
+
+Perlpilz
+
+Boletus
+Boletus aereus Bull.
+Boletus aestivalis (Paulet)
+Fr.
+Boletus appendiculatus
+Schaeff.
+Boletus edulis Bull.
+
+Bemerkungen
+
+D
+
+A
+A
+
+Röhrlinge
+Schwarzhütiger Steinpilz,
+Bronzeröhrling
+Sommer-Steinpilz
+Anhängsel-Röhrling,
+Gelber Bronzeröhrling
+Steinpilz, Herrenpilz,
+Fichten-Steinpilz
+Flockenstieliger
+Hexenröhrling
+Marokkanischer
+Steinpilz
+Kiefern-Steinpilz
 Schönköpfe
 Maipilz, Mairitterling
 
-x
-
-Calvatia
-utriformis (Bull.: Pers.) Jaap
+Handkea utriformis
+(Bull.) Kreisel
+Cantharellus lutescens
+(Pers.: Fr.) Fr.
+Cantharellus xanthopus (Pers.) Duby
 
 Bauchpilze
-Getäfelter Grossstäublig
-
-x
-
-Cantharellus
-cibarius (Fr.)
-cinereus Pers.: Fr.
-tubaeformis (Fr.)
-xanthopus (Pers.) Duby
-
-Leistlinge
-Eierschwamm, Pfifferling
-Grauer Leistling
-Trompetenpfifferling
-Gelbe Kraterelle
-
-Cenococcum
-geophylum Fr.
-
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-
-Chroogomphus
-helveticus (Sing.) Moser
-rutilus (Schff.: Fr.) O. K.
-Miller
-
-Gelbfüsse
-Helvetischer
-Kupferroter, Schmierling
-
-x
-x
-
-Clitocybe
-geotropa (Bull.: Fr.) Quél.
-gibba (Pers.: Fr.) Kummer
-odora (Bull.: Fr.) Kummer
-
-Trichterlinge
-Mönchskopf
-Ockerbrauner
-Anis-
-
-x
-x
-x
-
-Clitopilus
-prunulus (Scop.: Fr.)
-Kummer
-Coprinus
-comatus (Müll.: Fr.) Pers.
-comatus (forma ovatus)
-(Scop.: Fr.) Fr.
-
-Mehlräsling, Mehlpilz
-Tintlinge
-Schopf-, EierSchopf-, gezüchtete
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
+Hasenstäubling
+Leistlinge, Pfifferlinge
+Starkriechender
+Pfifferling, Gelbe
+Kraterelle, Goldstieliger Leistling
 
 9
 
 817.022.106
 
+Pilzname lateinisch
+
+Cantharellus cibarius Fr.
+Cantharellus cinereus
+Pers.
+Cantharellus tubaeformis
+(Bull.) Fr.
+
 Lebensmittel und Gebrauchsgegenstände
 
-Pilzname lateinisch
+Synonyme Pilznamen lateinisch
 
 Pilzname deutsch
 
+Bemerkungen
+
+Eierschwamm,
+Pfifferling
+Grauer Leistling
+Trompeten-Pfifferling,
+Durchbohrter Leistling
+
+Chroogomphus
+Chroogomphus helveticus
+(Singer) M.M. Moser
+Chroogomphus rutilus
+(Schaeff.) O. K. Mill.
+
+Gelbfüsse
+Filziger Gelbfuss
+
+Clitocybe
+Clitocybe geotropa (Bull.)
+Quél.
+
+Trichterlinge
+Mönchskopf
+
+Clitopilus
+Clitopilus prunulus (Scop.)
+P. Kumm.
+
+Räslinge
+Mehl-Räsling
+
+Coprinus
+Coprinus comatus (forma
+ovatus) (O.F. Müll.) Pers.
+
+Tintlinge
+Schopf-Tintling
+
 Cortinarius
-praestans (Cord.) Gill.
+Cortinarius praestans
+Cordier
 
 Schleierlinge
 Schleiereule
 
 Craterellus
-cornucopioides (L.: Fr.)
-Pers.
+Craterellus cornucopioides
+(L.) Pers.
+
+Trompeten
+Herbst-Trompete,
+Toten-Trompete
+
 Dendropolyporus
-umbellatus (Pers.: Fr.) Jül.
+Dendropolyporus umbellatus (Pers.) Jülich
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Eichhasen
+Eichhase, Gemeiner
+Eichhase
 
-x
-
-Herbst-, Totentrompete
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Eichhase,
-ästiger Büschelporling
-
-x
-
-Disciotis
-venosa (Pers.: Fr.) Boud.
-
-Aderbecherling
-
-x
-
-Fistulina
-hepatica (Schff.: Fr.) Wit.
-
-Ochsenzunge, Leberpilz
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 Flammulina
-velutipes (Curt.: Fr.) Sing.
+Flammulina velutipes
+(Curtis) Singer
 
-Samtfussrübling
+Samtfussrüblinge
+Gemeiner Samtfussrübling, Winterrübling
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 Gomphidius
-glutinosus (Schff.: Fr.) Fr.
+Gomphidius glutinosus
+(Schaeff.) Fr.
 
 Schmierlinge, Gelbfüsse
-Grosser, Kuhmaul
+Grosser Schmierling,
+Kuhmaul
 
 Gomphus
-clavatus (Pers.: Fr.) Gray
-Grifola
-frondosa (Dicks.: Fr.) Gray
-Hericium
-erinaceus (Bull.: Fr.) Pers.
-Hirneola
-auricula-judae (Bull.: Fr.)
-Berkeley
-
-Schweinsohr
-
-x
-
-x
-
-Klapperschwamm,
-Laubporling
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Igelstachelbart, weisser Pom
-Pom
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Judasohr
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-Hydnum
-repandum L.: Fr.
-var. rufescens Fr.
-
-Stachel-, Stoppelpilze
-Semmelstoppelpilz
-Rötender, Rostroter
-
-Hygrocybe
-coccinea (Schff.: Fr.)
-Kummer
-lacmus (Schum.) Orten et
-Watling
-pratensis (Pers.: Fr.) Murrill
-punicea (Fr.: Fr.) Kummer
-virginea (Wulf.: Fr.) Orten
-et Watling
-
-Saftlinge
-Kirschroter
+Gomphus clavatus
+(Pers.: Fr.) Gray
 
 10
 
-x
+Kupferroter Gelbfuss
 
-x
+Schweinsohr
 
-Violettgrauer
-
-x
-
-OrangeGrösster
-Glasigweisser
-
-x
-x
-x
+B
 
 817.022.106
 
@@ -993,371 +766,207 @@ Speisepilze und Hefe
 
 Pilzname lateinisch
 
+Synonyme Pilznamen lateinisch
+
+Grifola
+Grifola frondosa (Dicks.)
+Gray
+
 Pilzname deutsch
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Klapperschwamm
 
+Hericium
+Hericium erinaceus (Bull.)
+Pers.
+
+Stachelbart
+Igel-Stachelbart
+
+Hydnum
+Hydnum repandum L.
+
+Stachel-, Stoppelpilze
+Gelblicher Semmelstoppelpilz
+Rötlicher Semmelstoppelpilz
+
+Hydnum rufescens Pers.
 Hygrophorus
-Schnecklinge
-agathosmus (Fr.) Fr.
-Wohlriechender
-camarophyllus (Alb.+Schw.:
-Russbrauner
-Fr.) Dumée et al.
-discoideus (Pers.: Fr.) Fr.
-Braunscheibiger
-hypothejus (Fr.: Fr.) Fr.
-Frostmarzuolus (Fr.) Bres.
-März-, Schneepilz
-nemoreus (Pers.: Fr.) Fr.
-Waldpudorinus (Fr.) Fr.
-Orangepustulatus (Pers.: Fr.) Fr.
-Schwarzpunktierter
-tephroleucus (Pers.: Fr.) Fr.
-Aschgrauer
+Hygrophorus marzuolus
+(Fr.) Bres.
 Kuehneromyces
-mutabilis (Schff.: Fr.)
-Sing.+Smith
+Kuehneromyces mutabilis
+(Schaeff.) Singer & A.H.
+Sm.
+
+Laccaria bicolor (Maire)
+P.D. Orton
+Laccaria laccata (Scop.)
+Fr.
+Lactarius
+Lactarius deliciosus
+(L.) Gray
+Lactarius deterrimus
+Gröger
+Lactarius lignyotus Fr.
+Lactarius picinus Fr
+Lactarius salmonicolor
+R. Heim & Leclair
+Lactarius sanguifluus
+(Paulet) Fr.
+Lactarius semisanguifluus
+R. Heim & Leclair
+Lactarius volemus (Fr.) Fr.
+
+A
+
+B
+
+Schnecklinge
+März-Schneckling
+
+Pholiota mutabilis
+(Schaeff.) P. Kumm.
+
 Laccaria
-amethystina (Hudson) Cke.
-laccata (Scop.: Fr.) Cke.
+Laccaria amethystea
+(Bull.) Murrill
+
+Bemerkungen
+
+Laccaria amethystina
+Cooke
 
 Stockschwämmchen
 
-x
-x
+B
 
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-Riesenbovist
-
-Sägeblättlinge
-Shiitake-Pilz
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-
-Leccinum
-Rauhfüsse
-carpini (Schulz in Michael)
-Hainbuchpilz
-Moser: Reid
-duriusculum (Schulz.: in Fr.)
-PappelSing.
-rufum (Schff.) Kreisel
-Espenrotkappe, Kapuziner
-scabrum (Bull.: Fr.) Gray
-Birkenpilz
-versipelle (Fr. in Fr. et Hök)
-Birkenrotkappe
-Snell
-Lentinula
-edodes (Berk.) Pegler
-
-x
-
-Bläulinge, Lacktrichterlinge
-Violetter, Amethistblauer
-Rötlicher, Roter
-
-Lactarius
+Bläulinge,
+Lacktrichterlinge
+Violetter Lacktrichterling, Amethystfarbiger
+Lacktrichterling
+Zweifarbiger
+Lacktrichterling
+Rötlicher Lacktrichterling
 Milchlinge
-deliciosus (L.) Gray
-Echter, Edelreizker
-deterrimus Gröger
-Bitterer, Fichtenreizker
-ligniotus Fr. in Lindblad
-Mohrenkopf
-picinus Fr. ss. Quél.
+Edel-Reizker
+Fichten-Reizker
+MohrenkopfMilchling
 Pechschwarzer
-salmonicolor Heim+Lecl.
-Lachsreizker
-sanguifluus Fr.
-Blutreizker
-semisanguifluus Heim+Lecl.
-Halbblutreizker
-volemus (Fr.) Fr.
-Milchbrätling
-Langermannia
-gigantea (Batsch: Pers.)
-Rostkov.
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Milchling
+Lachs-Reizker
+Weinroter KiefernReizker
+Spangrüner KiefernReizker
+Brätling
 
 11
 
 817.022.106
 
-Lebensmittel und Gebrauchsgegenstände
-
 Pilzname lateinisch
 
-Pilzname deutsch
-
+Langermannia
+Langermannia gigantea
+(Batsch) Rostk..
+Leccinum
+Leccinum aurantiacum
+(Bull.) Gray
+Leccinum carpini
+(R. Schulz) M.M. Moser
+ex D.A. Reid
+Leccinum duriusculum
+(Schulzer) Singer
+Leccinum scabrum (Bull.
+Gray
+Leccinum versipelle (Fr. &
+Hök) Snell
+Lentinula
+Lentinula edodes (Berk.)
+Pegler
 Lepista
+Lepista irina (Fr.) H.E.
+Bigelow
+Lepista nuda (Bull.) Cooke
+Lepista saeva (Fr.) P.D.
+Orton
 
-Rötelritterlinge,
--trichterlinge
-Fuchsiger Trichterling
-Veilchenritterling
-Violetter Ritterling
-Horngrauer Ritterling
-Maskenritterling
-Fleischbrauner Ritterling
+Lebensmittel und Gebrauchsgegenstände
 
-flaccida (Sowerby: Fr.) Pat.
-irina (Fr.) Bigelow
-nuda (Fr.: Fr.) Cke.
-paneolus (Fr.) Karsten
-saeva (Fr.) Orton
-sordida (Schum.: Fr.) Sing.
-Lycoperdon
-perlatum Pers.
+Synonyme Pilznamen lateinisch
 
-Stäublinge
-Flaschen
+Calvatia gigantea
+(Batsch) Lloyd
+Leccinum rufum
+(Schaeff.).) Kreisel
 
-Lyophyllum
-decastes (Fr.: Fr.) Sing.
-fumosum (Pers.: Fr.) Orton
-
-Raslinge
-Büschelritterling
-Frostritterling, Grauer
-KnäuelUlmen-
-
-ulmarium (Bull.: Fr.) Kühn.
-Macrolepiota
-procera (Scop.: Fr.) Sing.
-rachodes (Vitt.) Sing.
-rickenii (Vel.) Bellu et
-Lanzoni
-
-Riesenschirmlinge
-Grosser, Parasol
-Rötender, SafranSpitzwarziger
-
-Marasmius
-oreades (Bolt.: Fr.) Fr.
-
-Schwindlinge
-Nelken-, Feld-
-
-Melanoleuca
-brevipes (Bull.: Fr.) Pat.
-cognata (Fr.) K.+M.
-grammopodia (Bull.: Fr.)
-Pat.
-melaleuca (Pers.: Fr.) Murr.
-subalpina (Britz.)
-Brsky.+Stangl.
-
-Weichritterlinge
-Kurzstieliger
-Frühlings-, FalberRillstieliger
-
-Morchella
-conica Pers.
-= elata Fr. (et varietates)
-esculenta (L.: Fr.) Pers.
-(et varietates)
-semilibera DC.
-= gigas (Batsch: Fr.) Pers.
-(et varietates)
-
-Morcheln
-Spitze Glocken-
-
-Pholiota
-nameco (T. Ito) Ito+Imai
-
-Schüpplinge, Flämmlinge
-Klebriger Schüppling,
-Namekotakepilz,
-gezüchtetes, chinesisches,
-japanisches Stockschwämmchen
+Lyophyllum fumosum
+(Pers.) P.D. Orton
+Lyophyllum ulmarium
+(Bull.) Kühner
 
 12
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Bemerkungen
 
-x
+Riesenbovist
+Rauhstielröhrling
+Espen-Rotkappe
+HainbuchenRauhstielröhrling
+(Brauner) PappelRauhstielröhrling
+Birkenpilz, BirkenRauhstielröhrling
+Birken-Rotkappe,
+Heide-Rotkappe
 
-x
+Lentinus edodes
+(Berk.) Singer
 
-x
-x
-x
-x
-x
-x
-x
-x
+Shiitakepilz
+Shiitake-Pilz
 
-x
+Rötelritterlinge
+VeilchenRötelritterling
+Violetter Rötelritterling, Nackter Rötelritterling
+Lepista personata (Fr.)
+MaskennCooke
+Rötelritterling, Lilastiel-Rötelritterling
 
-x
+Lycoperdon
+Lycoperdon perlatum Pers.
+Lycoperdon pyriforme
+Schaeff.
+Lyophyllum
+Lyophyllum decastes (Fr.)
+Singer
 
-x
-x
+Pilzname deutsch
 
-x
+A
 
-x
+A
 
-x
+Stäublinge
+Flaschen-Stäubling
+Birnen-Stäubling
 
-x
+Lyophyllum loricatum
+(Fr.) Kuehner
+Lyophyllum aggregatum (Schaeff.) Kühner
 
-x
+Hypsizygus ulmarius
+(Bull.) Redhead,
+Hypsizygus tessulatus
 
-x
+Raslinge, Graublätter
+Ockerbrauner BüschelRasling, Büscheliger
+Rasling, Geselliger
+Rasling, Gepanzerter
+Rasling, Knochpeliger
+Rasling
+Frost-Rasling
+Ulmen-Rasling,
+Buchenpilz, ShimejiPilz
 
-x
-x
-x
-
-x
-
-x
-x
-x
-x
-
-Gemeiner
-Almen-
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Speise-
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Glocken-, Mützenmorchel
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
+A
 
 817.022.106
 
@@ -1365,440 +974,297 @@ Speisepilze und Hefe
 
 Pilzname lateinisch
 
-Pilzname deutsch
+Macrolepiota
+Macrolepiota procera
+(Scop.) Singer
+Macrolepiota rhacodes
+(Vittad.) Singer
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Synonyme Pilznamen lateinisch
+
+Pholiota
+Pholiota nameko (T. Itô)
+S. Ito & S. Imai
 
 Pleurotus
-cornucopiae (Paul.: Pers.)
-Rolland
-eryngii (DC.: Fr.) Quél. ssp.
-nebrodensis (Inz.) Sacc.
-ostreatus (Jacq.: Fr.)
-Kummer (et varietates)
+Pleurotus cornucopiae
+(Paulet) Rolland
+Pleurotus eryngii
+(DC.: Fr.) Gillet
+Pleurotus ostreatus
+(Jacq.: Fr.) P. Kumm.
+(et varietates)
+Rozites
+Rozites caperatus (Pers.)
+P. Karst.
+Russula
+Russula cyanoxantha
+(Schaeff.) Fr.
+Russula integra L. Fr.
+Russula mustelina Fr.
+Russula vesca Fr.
+Russula virescens
+(Schaeff.) Fr.
+
+Bemerkungen
+
+Riesenschirmlinge
+Parasolpilz, Riesenschirmling
+Macrolepiota rachodes
+SafranChlorophyllum rhacoRiesenschirmling
+des (Vittad.) Vellinga
+
+Marasmius
+Marasmius oreades
+(Bolton) Fr.
+Morchella
+Morchella conica
+Krombh..
+Morchella esculenta (L.:
+Fr.) Pers. (et varietates)
+Morchella semilibera DC.:
+Fr.
+
+Pilzname deutsch
+
+Schwindlinge
+Nelken-Schwindling,
+Feld-Schwindling
+Morchella elata Fr.
+(et varietates)
+Morchella gigas
+(Batsch: Fr.) Pers.
+(et varietates)
+
+Morcheln
+Spitzmorchel
+Speise-Morchel
+Halbfreie Morchel,
+Käppchen-Morchel
+Schüpplinge,
+Flämmlinge
+Klebriger Schüppling,
+Namekotakepilz,
+japanisches Stockschwämmchen
+
+B
 
 Seitlinge
-Rillstieliger
+Rillstieliger Seitling
 
-x
+B
 
-x
+Kräuter-Seitling
 
-x
+B
 
-x
+Austern-Seitling,
+Taubenblauer Seitling
 
-x
-
-x
-
-Kräuter-
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Austern-
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Pseudoclitocybe
-cyathiformis (Bull.: Fr.)
-Sing.
-
-Gabeltrichterlinge
-Kaffeebrauner
-
-x
-
-Ramaria
-botrytis (Pers.: Fr.) Ricken
-
-Korallen
-Hahnenkammähnliche
-
-x
-
-Rhizopogon
-roseolus (Corda) Th. Fries
-
-rötliche Wurzeltrüffel
-
-Rhodocybe
-gemina (Fr.) Kuiper et
-Noordeloos
-
-x
-
-Tellerlinge, Bitterlinge
-Würziger Tellerritterling
-
-x
-
-Rozites
-caperatus (Pers.: Fr.) Karst.
+A
 
 Zigeuner, Reifpilz
-
-x
-
-Russula
-aurea Pers.
-cyanoxantha (Schff.) Fr.
-integra (L.) Fr.
-mustelina Fr.
-olivacea (Schff.) Fr.
-vesca Fr.
-virescens (Schff.) Fr.
-
 Täublinge
-GoldFrauenBrauner LederWieselOlivbrauner
-Fleischroter SpeiseGefelderter Grün-
-
-x
-x
-x
-x
-x
-x
-x
-
-Sarcodon
-imbricatus (L.: Fr.) Karst.
-
-Habichts-, Rehpilz
-
-Skutiger
-confluens (Alb.+Schw.: Fr.)
-Bond. et Singer
-ovinus (Schff.: Fr.)
-Murrill
-Sparassis
-brevipes Krombholz
-crispa (Wulfen in Jacquin)
-Fr.
-Stropharia
-rugosoannulata Farlow
-in Murr.
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Porlinge
-Semmel-
-
-x
-
-x
-
-Schaf-
-
-x
-
-x
-
-Breitblättrige Glucke
-Krause Glucke, Fette Henne
-Träuschlinge
-Rotbrauner Riesen-,
-Braunkappe
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Frauen-Täubling
+Brauner LederTäubling
+Wiesel-Täubling
+Fleischroter SpeiseTäubling
+Grüngefelderter
+Täubling
 
 13
 
 817.022.106
 
+Pilzname lateinisch
+
 Lebensmittel und Gebrauchsgegenstände
 
-Pilzname lateinisch
+Synonyme Pilznamen lateinisch
+
+Sarcodon
+Sarcodon imbricatus
+(L.: Fr.) P. Karst.
 
 Pilzname deutsch
 
+Bemerkungen
+
+Habichtspilz
+
+Sparassis
+Sparassis brevipes
+Krombh.
+Sparassis crispa (Wulfen)
+Fr.
+
+Glucken
+Breitblättrige Glucke
+
+A
+
+Krause Glucke
+
+A
+
+Stropharia
+Stropharia rugosoannulata
+Farl. ex Murrill.
+
+Träuschlinge
+Rotbrauner
+Riesen-Träuschling
+
+A
+
 Suillus
-bovinus (L.: Fr.) Roussel
-granulatus (L.: Fr.) O.
-Kuntze
-grevillei (Klotsch) Sing.
-luteus (L.: Fr.) Roussel
+Suillus bovinus (Pers.)
+Roussel
+Suillus collinitus (Fr.)
+O.Kuntze
+Suillus granulatus (L.)
+Roussel
+Suillus grevillei (Klotsch)
+Singer
+Suillus luteus ((L.) Roussel
 
 Schmierröhrlinge
-KuhKörnchen-, Schmerling
+Kuh-Röhrling
 
-A B.1 B.2 C.1 C.2 C.3 C.4
+Suillus flavus (With.)
+Singer
 
-GoldButterpilz
+Ringloser Butterröhrling
+Körnchen-Röhrling,
+Schmerling
+Gold-Röhrling
+Butterpilz, Butterröhrling
 
 Terfezia
-arenaria (Moris) Trappe
-boudieri Chat.
-pfeilii Hennings
+Terfezia arenaria (Moris)
+Trappe
+Terfezia boudieri Chatin.
 
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
+Wüstentrüffel
+Elegante Wüstentrüffel
 
 Tremella
-fuciformis Berk.
+Tremella fuciformis Berk.
 
 Zitterlinge
-Spindelförmiger, Weisser
+Spindelförmiger
+Zitterling, Weisser
+Zitterling, Silberohr
 
-Tricholoma
-columbetta (Fr.) Kummer
-matsutake Ito+Imai
+B
 
 Ritterlinge
-Seidiger
-Krokodilritterling,
-Matsutake
-Schwarzfaseriger
+Krokodil-Ritterling,
+Matsutake-Ritterling
 
-x
-x
+B
 
-x
+Tricholoma
+Tricholoma matsutake
+(S. Ito & S. Imai) Singer
 
-Trüffel
-SommerHerbst-
-
-x
-
-x
-
-x
-
-portentosum (Fr.) Quél.
+Tricholoma portentosum
+(Fr.) Quél.
 Tuber
-aestivum Vitt.
-f. uncinatum (Chat.) Montecchi et Borelli
-albidum Pico
-(syn.: Tuber borchii Vitt.)
-brumale Vitt.
-magnatum (Pico) Vitt.
-melanosporum Vitt.
-Ustilago
-maydis Fr.
-
-WinterPiemont-, AlbaPerigordMaispilz
-
-Verpa
-bohemica (Krombholz)
-Schroeter
-
-Verpel
-Böhmische, Runzel-
-
-Volvariella
-esculenta (Massee) Sing.
-
-Scheidlinge
-Reisstroh-
-
-Xerocomus
-Filzröhrlinge
-badius (Fr.: Fr.) Kühner:
-MaronenGilb.
-chrysenteron (Bull.) Quél.
-Rotfussf. rubellus Oolbekkink
-Blutroter
-subtomentosus (L.: Fr.) Quél.
-Ziegenlippe
+Tuber aestivum Vittad.
+Tuber borchii Vittad.
 
 14
 
-x
+Boudiers Wüstentrüffel
 
-x
+Tricholoma caligatum
+(Viv.) Ricken;
+Tricholoma nauseosum
+(Blytt) Kytövuori;
+Tricholoma dulciolens
+Kytövuori
 
-x
+Tuber albidum Pico
 
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
+Schwarzfaseriger
+Ritterling
+Trüffel
+Sommer-Trüffel
+Weisslicher Trüffel,
+Weisse Frühlingstrüffel
 
 817.022.106
 
 Speisepilze und Hefe
 
-Anhang 2
+Pilzname lateinisch
+
+Tuber brumale Vittad.
+Tuber indicum Cooke &
+Massee
+Tuber magnatum Pico
+
+Synonyme Pilznamen lateinisch
+
+Tuber himalayense
+Zhang & Minter
+
+Tuber melanosporum
+Vittad.
+Tuber mesentericum
+Vittad.
+Tuber uncinatum Chatin
+Verpa
+Verpa bohemica
+(O.F. Müll.) Sw.
+Volvariella
+Volvariella esculenta
+(Massee) Singer
+Xerocomus
+Xerocomus badius (Fr.)
+Kühner
+Xerocomus chrysenteron
+(Bull.) Quél.
+Xerocomus subtomentosus
+(L.) Fr.
+
+Pilzname deutsch
+
+Bemerkungen
+
+Winter-Trüffel
+Chinesische Trüffel
+Piemont-Trüffel, AlbaTrüffel
+Perigord-Trüffel, Echte
+schwarze Trüffel
+Teer-Trüffel, PetrolTrüffel, BagnoliTrüffel
+Herbst-Trüffel,
+Burgunder Trüffel
+Verpel
+Böhmische Verpel,
+Runzel-Verpel
+
+Volvariella volvacea
+(Bull.) Singer
+
+Scheidlinge
+Reisstroh-Scheidling
+
+B
+
+Filzröhrlinge
+Maronen-Röhrling
+Rotfuss-Röhrling
+Ziegenlippe
+
+15
+
+817.022.106
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 226
 (Art. 15)
 
 Fehlertoleranzen für Pilze
@@ -1810,8 +1276,9 @@ Mineralische
 Verunreinigung
 
 Organische Verkohlte
-Verunreioder angenigunga)
-kohlte
+Verunreioder
+nigunga)
+angekohlte
 Pilze
 
 Verschimmelte
@@ -1820,20 +1287,18 @@ blossem
 Auge
 sichtbar
 
-Madig perforierte Pilze
+Madig
+perforierte
+Pilze
 
 Total
-
-davon
-schwere
-Beschädigungenb)
 
 Frische Speisepilze
 – aus Kulturen stammende 0,5
 – wild gewachsene
 1
 
-8c)
+8b)
 0,3
 
 –
@@ -1843,10 +1308,7 @@ Frische Speisepilze
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Tiefgefrorene Speisepilze
 – aus Kulturen stammende 0,2
@@ -1863,10 +1325,7 @@ Tiefgefrorene Speisepilze
 –
 
 1
-6
-
-0,5
-2
+6/10c)
 
 Getrocknete Speisepilze
 – aus Kulturen stammende 2
@@ -1882,14 +1341,9 @@ Getrocknete Speisepilze
 2
 2
 
-0,5
-–
-
 d)
 
 Pilzgranulat und Pilzpulver 2
-
-–
 
 –
 
@@ -1915,27 +1369,22 @@ inkl. Pilzpasten
 –
 
 1
-6
+6/10c)
 
 0,5
-2
 
 a)
 b)
 c)
 d)
 
-–
-
 Verunreinigungen pflanzlicher Herkunft
-vier und mehr Einstiche pro Pilz
 inkl. anhaftender Kompost
+Gattung Boletus (Steinpilze)
 Differenz zu 15 Prozent Gesamtfehler
 
-15
+26
 
-817.022.106
+Fassung gemäss Ziff. II der V des EDI vom 7. März 2008 (AS 2008 995).
 
 16
-
-Lebensmittel und Gebrauchsgegenstände
