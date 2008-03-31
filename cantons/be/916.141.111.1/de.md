@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.111.1"
 title: "Direktionsverordnung über den Rebbau"
 lang: "de"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/130544/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/130555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23197"
 format: "pdf"
 ---
@@ -21,61 +21,80 @@ beschliesst:
 I. Flächeninventar
 Art. 1 [Fassung vom 27. 1. 1999]
 Rebbaukataster [Fassung vom 27. 1. 1999]
-1 Die Abteilung Direktzahlungen und Rebbau (ADR) führt den Rebbaukataster im Sinne der
+1 Die Fachstelle für Rebbau [Fassung vom 28. 1. 2008] führt den Rebbaukataster im Sinne der
 
-eidgenössischen Verordnung vom 7. Dezember 1998 über den Rebbau und die Einfuhr von Wein [SR
-916.140] (Weinverordnung).
+eidgenössischen Verordnung vom 14. November 2007 [Fassung vom 28. 1. 2008] über den Rebbau und die
+Einfuhr von Wein [SR 916.140] (Weinverordnung).
 2 Der Rebbaukataster gibt Aufschluss über
 
 a
-b
-c
-d
-e
-f
 
 den Namen der Bewirtschafterin oder des Bewirtschafters,
+
+b
+
 den Namen der Eigentümerin oder des Eigentümers,
+
+c
+
 die Standortgemeinde,
+
+d
+
 die Parzellennummer,
+
+e
+
 den Flurnamen der Parzelle gemäss Grundbuch,
-die Rebfläche in m 2 ,
+
+f
+
+die Rebfläche in m2,
 
 g
-h
-i
-j
-k
 
 die Rebsorten und deren Flächenanteile,
+
+h
+
 die für die Rebfläche zulässigen Weinbezeichnungen,
+
+i
+
 gegebenenfalls den Ausschluss der Rebfläche von der gewerblichen Weinerzeugung,
+
+j
+
 das Pflanzjahr und
+
+k
+
 die Steil- und Terrassenlagen mit 30 und mehr Prozent natürlicher Geländeneigung.
 
-3 Rebflächen von höchstens 400 m 2 , deren Produkte ausschliesslich dem privaten Eigengebrauch der
+3 Rebflächen von höchstens 400 m2, deren Produkte ausschliesslich dem privaten Eigengebrauch der
 
 Bewirtschafterin oder des Bewirtschafters dienen, werden nicht in den Rebbaukataster aufgenommen.
 Art. 2 [Fassung vom 27. 1. 1999]
 Meldepflicht
-Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, der ADR jährlich die Angaben nach Artikel 1
-Absatz 2 innert der jeweils von ihr gesetzten Frist mitzuteilen.
+Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, der Abteilung Direktzahlungen [Fassung vom
+28. 1. 2008] jährlich die Angaben nach Artikel 1 Absatz 2 innert der jeweils von ihr gesetzten Frist
+mitzuteilen.
 II. Kontrolle
 Art. 3
 Zuckergehalt
 1 Wer Trauben verarbeitet, ist verpflichtet, den Zuckergehalt zu messen.
-2 Ungemessene Traubenposten oder deren Saft dürfen nicht mit Traubenposten oder deren Saft vermischt
+2 Ungemessene Traubenposten oder deren Saft dürfen nicht mit Traubenposten oder deren Saft
 
-werden, die bereits gemessen wurden.
+vermischt werden, die bereits gemessen wurden.
 3 Die Messung erfolgt mit dem Refraktometer.
 4 Wer zur Vornahme der Messung verpflichtet ist, ist für deren Genauigkeit verantwortlich.
 
 Art. 4
+
 Berechnungsmethode
 1 Zwecks Ermittlung des Mindestzuckergehaltes ist es unter Vorbehalt von Absatz 3 zulässig, rechnerisch
 
 auf den Durchschnitt der gesamten Menge des aus einer Parzelle stammenden Traubengutes abzustellen.
-
 2 Als Parzelle gilt dabei die zusammenhängende Fläche, welche von der gleichen Bewirtschafterin oder
 
 vom gleichen Bewirtschafter bewirtschaftet wird.
@@ -132,34 +151,42 @@ Kontrollblatt
 1 Für die gesetzlich vorgesehenen Eintragungen in das Kontrollblatt ist das amtliche Formular zu
 
 verwenden.
-2 Die ADR [Fassung vom 27. 1 .1999] kann die Produzentinnen oder Produzenten von dieser Pflicht
+2 Die Fachstelle für Rebbau [Fassung vom 28. 1. 2008] kann die Produzentinnen oder Produzenten von
 
-entbinden, wenn dies die administrative Bearbeitung der Daten nicht erschwert.
+dieser Pflicht entbinden, wenn dies die administrative Bearbeitung der Daten nicht erschwert.
 3 Zusätzlich zu den gesetzlich vorgesehenen Angaben muss das Kontrollblatt mit einem entsprechenden
 
 Hinweis versehen sein, wenn der erfasste Traubenposten für sich alleine genommen den erforderlichen
 Mindestzuckergehalt zwar nicht erzielt, rechnerisch aufgrund der Bestimmung von Artikel 4 den
-
 Anforderungen jedoch genügt.
 4 Die Kontrollblätter sind den amtlichen Kontrollorganen abzugeben, oder, falls dies nicht möglich ist, der
 
-ADR [Fassung vom 27. 1. 1999] vorbehältlich einer anderen Anordnung bis spätestens 31. Oktober
-einzusenden.
+Fachstelle für Rebbau [Fassung vom 28. 1. 2008] vorbehältlich einer anderen Anordnung bis spätestens 31.
+Oktober einzusenden.
 Art. 10
 Unterstützungspflicht
-Die Produzentinnen und Produzenten haben die amtlichen Kontrollorgane bei der Ausübung ihrer Tätigkeit
-zu unterstützen.
+Die Produzentinnen und Produzenten haben die amtlichen Kontrollorgane bei der Ausübung ihrer
+Tätigkeit zu unterstützen.
 III. Berufsorganisationen
-Art. 11
-Die Wahrnehmung der gesetzlichen Rechte und Pflichten der Berufsorganisationen obliegt in der
+Art. 11 [Fassung vom 28. 1. 2008]
+1 Die Wahrnehmung der gesetzlichen Rechte und Pflichten der Berufsorganisationen obliegt in der
+
 Produktionsregion Bielersee der Rebgesellschaft Bielersee und in der Produktionsregion Thunersee der
 Rebgesellschaft Thunersee.
+2 In der Produktionsregion Übriges Kantonsgebiet nimmt die Rebgesellschaft Thunersee die gesetzlichen
+
+Rechte und Pflichten in Bezug auf die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung
+wahr.
 IV. Inkrafttreten
 Art. 12
-Diese Direktionsverordnung tritt zusammen mit dem Gesetz über den Rebbau in Kraft [1. 8. 1996] .
+Diese Direktionsverordnung tritt zusammen mit dem Gesetz über den Rebbau in Kraft [1. 8. 1996].
 Bern, 29. Mai 1996
 Die Volkswirtschaftsdirektorin: Zölch
 Anhang
-29. Mai 1996 DV BAG 96-48, in Kraft am 1. 8. 1996
+29.Mai1996 DV
+BAG 96–48, in Kraft am 1. 8. 1996
 Änderungen
-27. 1. 1999 V BAG 99-23, in Kraft am 1. 4. 1999
+27. 1. 1999 DV
+BAG 99–23, in Kraft am 1. 4. 1999
+28.1.2008 DV
+BAG 08–19, in Kraft am 1. 4. 2008
