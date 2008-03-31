@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/127948/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/127952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22826"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Jugendstrafrechtspflege (JStV)
 (vom 29. November 2006)1
 Der Regierungsrat,
-gestützt auf §§ 92 und 93 GVG2 sowie § 38 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)5,
+gestützt auf §§ 92 und 93 GVG2 sowie § 38 des Straf- und Justizvollzugsgesetzes vom 19. Juni 2006 (StJVG)6,
 beschliesst:
 
 1. Abschnitt: Allgemeines
@@ -26,7 +26,7 @@ Jugendstaatsanwaltschaft und der Jugendanwaltschaften
 a. bei der Untersuchung und Beurteilung von Straftaten Jugendlicher,
 b. bei der Untersuchung und Beurteilung von Straftaten nach vollendetem 18. Altersjahr im Sinne von § 367 Abs. 2 StPO3,
 c. beim Vollzug von Schutzmassnahmen und Strafen gemäss § 33
-StJVG5.
+StJVG6.
 § 2. Direktion im Sinne dieser Verordnung ist die Direktion der Zuständige
 Direktion
 Justiz und des Innern.
@@ -42,7 +42,7 @@ Zusammena. der Leitenden Jugendstaatsanwältin oder dem Leitenden Jugend- setzun
 staatsanwalt,
 b. der Jugendstaatsanwältin oder dem Jugendstaatsanwalt,
 
-1. 1. 07 - 55
+1. 4. 08 - 60
 
 1
 
@@ -132,7 +132,7 @@ im ganzen Kanton.
 Jugendstaatsanwalt bestimmt den Einsatzort der Jugendanwältinnen
 und Jugendanwälte sowie der weiteren Mitarbeitenden der Jugendanwaltschaften.
 
-1. 1. 07 - 55
+1. 4. 08 - 60
 
 3
 
@@ -145,7 +145,7 @@ Auftrag
 § 13. Die Jugendanwaltschaften erfüllen die in ihre Zuständigkeit
 fallenden Untersuchungs- und Vollzugsaufgaben. Sie beachten dabei
 Schutz und Erziehung der Jugendlichen im Sinne von Art. 2 Abs. 1 des
-Jugendstrafgesetzes vom 20. Juni 2003 (JStG)6 sowie die Vollzugsziele
+Jugendstrafgesetzes vom 20. Juni 2003 (JStG)7 sowie die Vollzugsziele
 gemäss § 32 und wahren die öffentliche Sicherheit.
 
 Aufgaben
@@ -180,21 +180,28 @@ oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaft
 c. Sozialarbeiterinnen und
 Sozialarbeiter
 
-§ 16. 1 Die Sozialarbeiterinnen und Sozialarbeiter
-a. klären die persönlichen Verhältnisse ab,
-b. beraten, begleiten und betreuen die oder den Jugendlichen und weitere Personen während des Untersuchungs- und Vollzugsverfahrens,
-einschliesslich der Begleitung im Sinne von Art. 27 Abs. 5 JStG6,
-c. führen Interventionen zur Senkung des Rückfallrisikos bei jugendlichen Straftätern durch,
-d. führen die Aufsicht im Sinne von Art. 12 JStG6, die persönliche
-Betreuung im Sinne von Art. 13 JStG6 und die Bewährungshilfe im
-Sinne von Art. 29 Abs. 3 und Art. 35 Abs. 2 JStG6,
+a.
+b.
+
+c.
+d.
+
 4
+
+§ 16. 1 Die Sozialarbeiterinnen und Sozialarbeiter
+klären die persönlichen Verhältnisse ab,
+beraten, begleiten und betreuen die oder den Jugendlichen und weitere Personen während des Untersuchungs- und Vollzugsverfahrens,
+einschliesslich der Begleitung im Sinne von Art. 27 Abs. 5 JStG7,
+führen Interventionen zur Senkung des Rückfallrisikos bei jugendlichen Straftätern durch,
+führen die Aufsicht im Sinne von Art. 12 JStG7, die persönliche
+Betreuung im Sinne von Art. 13 JStG7 und die Bewährungshilfe im
+Sinne von Art. 29 Abs. 3 und Art. 35 Abs. 2 JStG7,
 
 Verordnung über die Jugendstrafrechtspflege (JStV)
 
 322
 
-e. planen den Vollzug der Schutzmassnahmen sowie der vorsorglichen Schutzmassnahmen im Sinne von Art. 5 JStG6 und überwachen ihn, soweit nicht die Jugendanwältinnen oder die Jugendanwälte zuständig sind.
+e. planen den Vollzug der Schutzmassnahmen sowie der vorsorglichen Schutzmassnahmen im Sinne von Art. 5 JStG7 und überwachen ihn, soweit nicht die Jugendanwältinnen oder die Jugendanwälte zuständig sind.
 2 Sie erfüllen die weiteren ihnen von der Leitenden Jugendanwältin
 oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaft
 übertragenen Aufgaben.
@@ -221,7 +228,7 @@ Jugendanwältin oder dem Leitenden Jugendanwalt oder der Jugendstaatsanwaltschaf
 kann das Kanzleipersonal den Jugendanwältinnen oder Jugendanwälten sowie den Sozialarbeiterinnen oder Sozialarbeitern zur Zusammenarbeit zuweisen.
 4 Die Jugendstaatsanwaltschaft kann Kanzleiaufgaben der Jugendanwaltschaften ganz oder teilweise bei sich oder bei einer Jugendanwaltschaft zusammenlegen.
 
-1. 1. 07 - 55
+1. 4. 08 - 60
 
 5
 
@@ -263,7 +270,7 @@ Aufgaben
 § 22. 1 Bei schweren Straftaten nimmt die Fachkommission zu
 den ihr vorgelegten, für die öffentliche Sicherheit wesentlichen Entscheiden der Jugendanwaltschaften in Untersuchungs- und Vollzugsverfahren Stellung.
 2 Die Fachkommission erfüllt zudem die Aufgaben als Kommission
-im Sinne von Art. 28 Abs. 3 JStG6.
+im Sinne von Art. 28 Abs. 3 JStG7.
 
 Ergänzende
 Bestimmungen
@@ -275,7 +282,7 @@ E. Externe Zusammenarbeit
 Behörden des
 Zivilrechts
 
-§ 24. Behörden des Zivilrechts im Sinne von Art. 20 JStG6 sind
+§ 24. Behörden des Zivilrechts im Sinne von Art. 20 JStG7 sind
 die Vormundschaftsbehörden.
 
 6
@@ -302,7 +309,7 @@ sätze der Zusammenarbeit und kann Leistungsvereinbarungen abschliessen.
 
 3. Abschnitt: Untersuchung
 § 28. Liegen bei Taten vor dem vollendeten 10. Altersjahr im Taten vor dem
-Sinne von Art. 4 JStG6 Anzeichen dafür vor, dass das Kind besondere vollendeten
+Sinne von Art. 4 JStG7 Anzeichen dafür vor, dass das Kind besondere vollendeten
 Hilfe benötigt, benachrichtigt die Jugendanwaltschaft oder die Polizei 10. Altersjahr
 direkt die zuständige Vormundschaftsbehörde unter Beilage der
 Akten.
@@ -314,10 +321,10 @@ kann und die Jugendlichen stattdessen von der Polizei belehrt und 15. Altersjahr
 ermahnt werden können.
 2 Die Jugendanwältin oder der Jugendanwalt kann die Untersuchung im ordentlichen Verfahren durchführen.
 § 30. Die Jugendstaatsanwaltschaft bezeichnet jene Untersu- Schriftliches
-chungen, die gestützt auf Art. 39 Abs. 3 JStG6 im schriftlichen Verfah- Verfahren
+chungen, die gestützt auf Art. 39 Abs. 3 JStG7 im schriftlichen Verfah- Verfahren
 ren durchgeführt werden können.
 
-1. 1. 07 - 55
+1. 4. 08 - 60
 
 7
 
@@ -326,8 +333,9 @@ Mediationsverfahren
 
 Verordnung über die Jugendstrafrechtspflege (JStV)
 
-§ 31. 1 Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen, denen Aufträge für Mediationsverfahren im Sinne
-von Art. 8 JStG6 erteilt werden können.
+§ 31. 1 Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen nach § 1 Abs. 2 Satz 2 der Verordnung über die
+Strafmediation4, denen Aufträge für Mediationsverfahren im Sinne
+von Art. 8 JStG7 erteilt werden können.8
 2 Sie erlässt die nötigen Weisungen.
 
 4. Abschnitt: Vollzug
@@ -351,7 +359,7 @@ Begleitperson
 bei Freiheitsentzug
 
 § 34. 1 Die Jugendanwaltschaft bezeichnet die Begleitperson im
-Sinne von Art. 27 Abs. 5 JStG6.
+Sinne von Art. 27 Abs. 5 JStG7.
 2 Aufwendungen, die der Begleitperson bei der Ausübung ihrer
 Tätigkeit erwachsen, können vergütet werden.
 
@@ -362,7 +370,7 @@ Auflage
 
 § 35. 1 Die Bemessung der Kosten und Gebühren erfolgt auf
 Grund von § 388 StPO3 und der Verordnung über die Gebühren- und
-Kostenansätze im Jugendstrafverfahren vom 1. Dezember 19934.
+Kostenansätze im Jugendstrafverfahren vom 1. Dezember 19935.
 2 Bei Anordnungen nach § 380 StPO3 werden Auslagen, die keine
 Vollzugskosten sind, insbesondere die Kosten der amtlichen Verteidigung und der Gutachten, als Untersuchungskosten behandelt.
 3 Sieht die Jugendanwältin oder der Jugendanwalt in einer Verfügung von der Auflage der ganzen, bestimmter oder eines Teils der
@@ -373,7 +381,6 @@ Bezug
 § 36. Die Jugendanwaltschaften und die Jugendstaatsanwaltschaft
 können rechtskräftige Verfügungen zum Bezug der Kosten und der
 Ordnungsbussen an die Gerichtskasse der ersten Instanz überweisen.
-
 8
 
 Verordnung über die Jugendstrafrechtspflege (JStV)
@@ -384,7 +391,7 @@ Verordnung über die Jugendstrafrechtspflege (JStV)
 sprochene Entschädigung ist durch die Jugendanwaltschaften zu entrichten.
 
 B. Vollzugskosten
-§ 38. Der Kanton trägt die Strafvollzugskosten, vorbehältlich des StrafvollzugsBeitrags von Verurteilten im Sinne von § 36 StJVG5. Die Verurteilten kosten
+§ 38. Der Kanton trägt die Strafvollzugskosten, vorbehältlich des StrafvollzugsBeitrags von Verurteilten im Sinne von § 36 StJVG6. Die Verurteilten kosten
 oder die Eltern tragen alle anderen Kosten während des Strafvollzugs.
 § 39. 1 Als Massnahmevollzugskosten gelten alle Aufwendungen, Massnahmedie beim Vollzug von Schutzmassnahmen sowie ihrer vorsorglichen vollzugskosten
 Anordnung anfallen, namentlich
@@ -394,7 +401,7 @@ c. die Kosten notwendiger erzieherischer und therapeutischer Begleitung, Betreuu
 d. die Kosten ärztlicher und dringender zahnärztlicher Behandlung.
 2 Der Kanton trägt die Massnahmevollzugskosten, vorbehältlich
 der Ersatzleistungen von Verurteilten und ihrer Eltern im Sinne von
-§ 37 StJVG5. Die Verurteilten oder die Eltern tragen alle anderen Kosten während des Massnahmevollzugs.
+§ 37 StJVG6. Die Verurteilten oder die Eltern tragen alle anderen Kosten während des Massnahmevollzugs.
 
 C. Gemeinsame Bestimmungen
 § 40. 1 Die Jugendanwaltschaft klärt die finanziellen Verhältnisse Abklärung der
@@ -410,7 +417,7 @@ d. den Antrag auf Ersatzleistungen an die Massnahmevollzugskosten.
 StPO3 und beim Vollzug von Schutzmassnahmen ab, ob Versicherungsleistungen, Schulbeiträge, Stipendien und weitere Beiträge, auf welche
 die Verurteilten einen Rechtsanspruch haben, zur Kostendeckung verwendet werden können.
 
-1. 1. 07 - 55
+1. 4. 08 - 60
 
 9
 
@@ -443,9 +450,12 @@ von den Jugendanwaltschaften geprüft und durch die Jugendstaatsanwaltschaft zur
 OS 61, 468; Begründung siehe ABl 2006, 1761.
 LS 211.1.
 3 LS 321.
-4 LS 322.1.
-5 LS 331.
-6 SR 311.1.
+4 LS 321.6.
+5 LS 322.1.
+6 LS 331.
+7 SR 311.1.
+8 Fassung gemäss RRB vom 5. März 2008 (OS 63, 106; ABl 2008, 410). In Kraft
+seit 1. April 2008.
 2
 
 10
