@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convenzione del 2 febbraio 1971 sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2006-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20060908/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20060908-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1976
 Entrata in vigore per la Svizzera il 16 maggio 1976
 
-(Stato 31 ottobre 2006)
+(Stato 1° aprile 2008)
 
 Le Parti contraenti,
 Riconosciuta l’interdipendenza dell’Uomo e del suo ambiente,
@@ -46,11 +46,11 @@ cui profondità, a bassa marea, non eccede i sei metri.
 2. Giusta la presente Convenzione, sono acquatici e palustri gli uccelli che dipendono ecologicamente dalle zone umide.
 
 RU 1976 1139; FF 1974 II 541
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 Art. 1 cpv. 1 del DF del 19 giu. 1975 (RS 451.41).
-1
 
 1
 
@@ -358,7 +358,7 @@ Nuovo testo giusta l’art. 2 del Prot. del 3 dic. 1982, in vigore per la Svizze
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione l'8 settembre 200614
+Campo di'applicazione il 1° aprile 200814
 Stati partecipanti
 
 Ratifica
@@ -393,6 +393,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -401,10 +402,6 @@ Cipro
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
 
 31 ottobre
 4 novembre
@@ -431,6 +428,7 @@ Côte d'Ivoire
 20 marzo
 15 gennaio
 18 luglio
+26 marzo
 13 giugno
 27 luglio
 31 marzo
@@ -439,10 +437,6 @@ Côte d'Ivoire
 18 giugno
 9 febbraio
 18 giugno
-18 gennaio
-28 marzo
-27 dicembre
-27 febbraio
 
 14
 
@@ -475,6 +469,7 @@ Entrata in vigore
 2006 A
 1981 A
 2005 A
+1993 S
 1990 A
 1981 A
 1992 A
@@ -483,10 +478,6 @@ Entrata in vigore
 1998 A
 1995 A
 1998 A
-1996 A
-1997 A
-1991
-1996 A
 
 29 febbraio
 4 marzo
@@ -513,6 +504,7 @@ Entrata in vigore
 20 luglio
 15 maggio
 18 novembre
+1° gennaio
 13 ottobre
 27 novembre
 31 luglio
@@ -521,10 +513,9 @@ Entrata in vigore
 18 ottobre
 9 giugno
 18 ottobre
-18 maggio
-28 luglio
-27 aprile
-27 giugno
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1996
 1984
@@ -551,6 +542,7 @@ Entrata in vigore
 2006
 1981
 2005
+1993
 1990
 1981
 1992
@@ -559,13 +551,6 @@ Entrata in vigore
 1998
 1995
 1998
-1996
-1997
-1992
-1996
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.451.45
 
@@ -581,10 +566,16 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
 Croazia
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Figi
 Filippine
@@ -605,28 +596,25 @@ Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda
 Islanda
 Isole Marshall
 Israele
 Italia
+Kazakstan
 Kenya
-Lesotho
-Lettonia
-Liberia
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Malaysia
 
+18 gennaio
+28 marzo
+27 dicembre
+27 febbraio
 19 novembre
 2 settembre
+15 maggio
 7 settembre
 22 gennaio
+29 agosto
 29 marzo
 11 aprile
 8 luglio
@@ -647,30 +635,27 @@ Malaysia
 1° ottobre
 8 aprile
 23 giugno
+17 ottobre
 15 novembre
 2 dicembre
 13 luglio
 12 novembre
 14 dicembre
+2 gennaio
 5 giugno
-1° luglio
-25 luglio
-2 luglio
-5 aprile
-6 agosto
-20 agosto
-15 aprile
-4 aprile
-25 settembre
-14 novembre
-10 novembre
 
 Entrata in vigore
 
+1996 A
+1997 A
+1991
+1996 A
 1992 S
 1977 A
+2002 A
 1990 A
 1999
+2007 A
 1994
 2006 A
 1994 A
@@ -691,94 +676,93 @@ Entrata in vigore
 1981 A
 1992 A
 1975
+2007 A
 1984
 1977 A
 2004 A
 1996
 1976
+2007 A
 1990 A
-2004 A
-1995 A
-2003 A
-2000 A
-1991 A
-1993 A
-1998
-1995 S
-1998 A
-1996 A
-1994
 
+18 maggio
+28 luglio
+27 aprile
+27 giugno
 8 ottobre
-1991
 2 gennaio
-1978
+15 settembre
 7 gennaio
-1991
 22 maggio
-1999
+29 dicembre
 29 luglio
-1994
 11 agosto
-2006
-8 novembre 1994
-21 dicembre 1975
+8 novembre
+21 dicembre
 30 aprile
-1987
 16 gennaio
-1997
 25 giugno
-1976
 22 giugno
-1988
 7 febbraio
-1998
 17 ottobre
-1980
 22 marzo
-2003
 10 maggio
-1977
-21 dicembre 1975
+21 dicembre
 26 ottobre
-1990
 18 marzo
-1993
 2 ottobre
-2003
 23 ottobre
-1993
-1° febbraio 1982
+1° febbraio
 8 agosto
-1992
-21 dicembre 1975
+21 dicembre
+17 febbraio
 15 marzo
-1985
 2 aprile
-1978
-13 novembre 2004
+13 novembre
 12 marzo
-1997
 14 aprile
-1977
+2 maggio
 5 ottobre
-1990
-1° novembre 2004
-25 novembre 1995
-2 novembre 2003
-5 agosto
-2000
-6 dicembre 1991
-20 dicembre 1993
-15 agosto
-1998
-17 settembre 1991
-25 gennaio
-1999
-14 marzo
+
+1996
 1997
-10 marzo
-1995
+1992
+1996
+1991
+1978
+2002
+1991
+1999
+2007
+1994
+2006
+1994
+1975
+1987
+1997
+1976
+1988
+1998
+1980
+2003
+1977
+1975
+1990
+1993
+2003
+1993
+1982
+1992
+1975
+2008
+1985
+1978
+2004
+1997
+1977
+2007
+1990
+
 9
 
 0.451.45
@@ -794,6 +778,17 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Lesotho
+Lettonia
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
+Malaysia
 Mali
 Malta
 Marocco
@@ -803,6 +798,7 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -821,22 +817,18 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia
-Portogallo
-Regno Unito
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)
 
+1° luglio
+25 luglio
+2 luglio
+5 aprile
+6 agosto
+20 agosto
+15 aprile
+4 aprile
+25 settembre
+14 novembre
+10 novembre
 25 maggio
 30 settembre
 20 giugno
@@ -846,6 +838,7 @@ Sandwich del Sud)
 20 giugno
 20 agosto
 8 dicembre
+26 aprile
 3 agosto
 17 novembre
 23 agosto
@@ -864,14 +857,22 @@ Sandwich del Sud)
 16 marzo
 7 giugno
 30 marzo
-22 novembre
-24 novembre
-5 gennaio
-28 giugno
-15 febbraio
-5 gennaio
-5 gennaio
 
+10
+
+Entrata in vigore
+
+2004 A
+1995 A
+2003 A
+2000 A
+1991 A
+1993 A
+1998
+1995 S
+1998 A
+1996 A
+1994
 1987 A
 1988 A
 1980 F
@@ -881,6 +882,7 @@ Sandwich del Sud)
 2000 A
 1997
 1997 A
+2007 S
 2004 A
 2004 A
 1995 A
@@ -899,115 +901,64 @@ Sandwich del Sud)
 1993 A
 1995
 1992
-1977 A
-1980
-1976
-2002 A
-1991
-1976
-1976
 
-25 settembre
-30 settembre
-20 ottobre
-22 febbraio
-30 settembre
-4 novembre
-20 ottobre
-20 dicembre
-8 aprile
-3 dicembre
-17 marzo
-23 dicembre
-17 aprile
-30 novembre
-30 agosto
-2 febbraio
-21 dicembre
-13 dicembre
-23 settembre
-23 settembre
-1° gennaio
-23 novembre
-18 febbraio
-26 novembre
-16 luglio
-7 ottobre
-30 marzo
-22 marzo
-24 marzo
-5 maggio
-28 ottobre
-15 giugno
-5 maggio
-5 maggio
-
-1987
-1988
-1980
-1983
-2001
-1986
+1° novembre 2004
+25 novembre 1995
+2 novembre 2003
+5 agosto
 2000
-1997
+6 dicembre 1991
+20 dicembre 1993
+15 agosto
 1998
-2004
-2005
-1995
-1988
-1997
-1987
-2001
-1975
-1976
-1980
-1980
-1986
-1976
-2003
-1990
-1993
-1995
-1992
-1978
-1981
-1976
-2002
-1991
-1976
-1976
-
-5 gennaio
-8 settembre
-1° giugno
-5 gennaio
-
-1976
-1998
-1992
-1976
-
-5 maggio
-8 gennaio
-1° ottobre
-5 maggio
-
-1976
+17 settembre 1991
+25 gennaio
 1999
+14 marzo
+1997
+10 marzo
+1995
+25 settembre 1987
+30 settembre 1988
+20 ottobre
+1980
+22 febbraio
+1983
+30 settembre 2001
+4 novembre 1986
+20 ottobre
+2000
+20 dicembre 1997
+8 aprile
+1998
+3 giugno
+2006
+3 dicembre 2004
+17 marzo
+2005
+23 dicembre 1995
+17 aprile
+1988
+30 novembre 1997
+30 agosto
+1987
+2 febbraio
+2001
+21 dicembre 1975
+13 dicembre 1976
+23 settembre 1980
+23 settembre 1980
+1° gennaio 1986
+23 novembre 1976
+18 febbraio
+2003
+26 novembre 1990
+16 luglio
+1993
+7 ottobre
+1995
+30 marzo
 1992
-1976
-
-5 gennaio
-
-1976
-
-5 maggio
-
-1976
-
-10
-
-Entrata in vigore
 
 0.451.45
 
@@ -1023,6 +974,33 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Polonia
+22 novembre
+Portogallo
+24 novembre
+Regno Unito
+5 gennaio
+Akrotiri e Dhekelia
+28 giugno
+Anguilla
+15 febbraio
+Bermuda
+5 gennaio
+Gibilterra
+5 gennaio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+5 gennaio
+Guernesey
+8 settembre
+Isola di Man
+1° giugno
+Isole Caimane
+5 gennaio
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+5 gennaio
 Isole Turche e Caicos
 5 gennaio
 Isole Vergini britanniche
@@ -1038,10 +1016,6 @@ Territorio britannico dell'Oceano
 Indiano
 Rep. Centrafricana
 5 ottobre
-Repubblica Ceca
-26 marzo
-Repubblica Dominicana
-15 maggio
 Romania
 21 maggio
 Ruanda
@@ -1052,6 +1026,8 @@ Saint Lucia
 19 febbraio
 Samoa
 6 ottobre
+São Tomé e Príncipe
+21 agosto
 Senegal
 11 luglio
 Serbia
@@ -1068,53 +1044,61 @@ Spagna
 4 maggio
 Sri Lanka
 15 giugno
-Stati Uniti
-18 dicembre
-Sudafrica
-12 marzo
-Sudan
-7 gennaio
-Suriname
-22 luglio
-Svezia
-5 dicembre
-Svizzera
-16 gennaio
-Tagikistan
-18 luglio
-Tanzania
-13 aprile
-Thailandia
-13 maggio
-Togo
-4 luglio
-Trinidad e Tobago
-21 dicembre
-Tunisia
-24 novembre
-Turchia
-13 luglio
-Uganda
-4 marzo
-Ungheria
-11 aprile
-Uruguay
-22 maggio
-Uzbekistan
-8 ottobre
 
 Entrata in vigore
 
+1977 A
+1980
+1976
+2002 A
+1991
+1976
+1976
+
+22 marzo
+24 marzo
+5 maggio
+28 ottobre
+15 giugno
+5 maggio
+5 maggio
+
+1978
+1981
+1976
+2002
+1991
+1976
+1976
+
+1976
+1998
+1992
+1976
+
+5 maggio
+8 gennaio
+1° ottobre
+5 maggio
+
+1976
+1999
+1992
+1976
+
+1976
 1976
 1991
 1976
 1976
 
 5 maggio
+5 maggio
 15 giugno
 5 maggio
 5 maggio
 
+1976
 1976
 1991
 1976
@@ -1128,13 +1112,12 @@ Entrata in vigore
 
 1998
 2005 A
-1993 S
-2002 A
 1991 A
 2005 A
 1976
 2002 A
 2004 A
+2006 A
 1977 A
 2001 S
 1999 A
@@ -1143,6 +1126,102 @@ Entrata in vigore
 1992 S
 1982 A
 1990 A
+
+8 gennaio
+5 aprile
+21 settembre
+1° aprile
+11 febbraio
+19 giugno
+6 febbraio
+21 dicembre
+11 novembre
+27 aprile
+13 aprile
+5 luglio
+1° gennaio
+25 giugno
+4 settembre
+15 ottobre
+
+1999
+2006
+1991
+2006
+1977
+2002
+2005
+2006
+1977
+1992
+2000
+1998
+1993
+1991
+1982
+1990
+
+11
+
+0.451.45
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Stati Uniti
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vietnam
+Zambia
+
+18 dicembre
+12 marzo
+7 gennaio
+22 luglio
+5 dicembre
+16 gennaio
+18 luglio
+13 aprile
+13 maggio
+4 luglio
+21 dicembre
+24 novembre
+13 luglio
+4 marzo
+11 aprile
+22 maggio
+8 ottobre
+20 settembre
+28 agosto
+
+a
+
+12
+
+Entrata in vigore
+
 1986
 1975 F
 2005 A
@@ -1160,24 +1239,9 @@ Entrata in vigore
 1979 A
 1984 A
 2001 A
+1988 A
+1991 A
 
-8 gennaio
-5 aprile
-1° gennaio
-15 settembre
-21 settembre
-1° aprile
-11 febbraio
-19 giugno
-6 febbraio
-11 novembre
-27 aprile
-13 aprile
-5 luglio
-1° gennaio
-25 giugno
-4 settembre
-15 ottobre
 18 dicembre
 21 dicembre
 7 maggio
@@ -1195,24 +1259,9 @@ Entrata in vigore
 11 agosto
 22 settembre
 8 febbraio
+20 gennaio
+28 dicembre
 
-1999
-2006
-1993
-2002
-1991
-2006
-1977
-2002
-2005
-1977
-1992
-2000
-1998
-1993
-1991
-1982
-1990
 1986
 1975
 2005
@@ -1230,39 +1279,6 @@ Entrata in vigore
 1979
 1984
 2002
-11
-
-0.451.45
-
-Protezione della natura e del paesaggio
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Vietnam
-Zambia
-
-20 settembre
-28 agosto
-
-a
-
-12
-
-Entrata in vigore
-
-1988 A
-1991 A
-
-20 gennaio
-28 dicembre
-
 1989
 1991
 
