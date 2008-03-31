@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20070401-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les boissons alcooliques1
 
 817.022.110
 
-du 23 novembre 2005 (Etat le 1er avril 2007)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -227,30 +227,21 @@ Denrées alimentaires et divers objets usuels
 d’au plus 22 % volume, obtenu à partir de moût de raisin, de moût de raisin en cours
 de fermentation ou de vin, par addition de vin ou de distillat de raisins secs ou
 d’alcool neutre d’origine vinique.
-8 Le Schiller est un vin obtenu à partir de raisins rouges et blancs de la catégorie 1,
+8 Le Schiller est un vin obtenu à partir de raisins rouges et blancs issus de la classe
+AOC, provenant de la même parcelle et vinifiés ensemble.8
 
-provenant de la même parcelle et vinifiés ensemble.
-Art. 7
+Art. 79
 
-Catégories de vins
+Classement et production des vins suisses
 
-1 Les vins sont classés en trois catégories:
+1 Le classement des vins suisses se fonde sur l’art. 63, al. 1, de la loi du 29 avril
 
-a.
+1998 sur l’agriculture10.
+1
 
-catégorie 1: vins avec appellation d’origine contrôlée;
+2 Pour la production de vins suisses, il y a lieu d’utiliser des raisins ou des moûts de
 
-b.
-
-catégorie 2: vins avec indication de provenance;
-
-c.
-
-catégorie 3: vins sans appellation d’origine contrôlée ni indication de provenance.
-
-2 Pour la production de vins suisses, il y a lieu d’utiliser les moûts de raisin correspondants à ces catégories, conformément à l’art. 64, al. 1, de la loi du 29 avril 1998
-sur l’agriculture8.
-
+raisin correspondant à ce classement.
 Art. 8
 
 Exigences
@@ -276,45 +267,54 @@ du dioxyde de carbone pour la production de vin mousseux ou de vin pétillant ad
 
 menter de plus de 1,5 % volume sous l’effet de l’addition de liqueur de tirage, et de
 plus de 0,5 % volume sous l’effet de l’addition de liqueur d’expédition.
-Art. 9
+Art. 911
 
 Dénomination spécifique
 
-1 Sur les vins de la catégorie 1 peut figurer l’origine géographique au lieu de la
+1 Les vins suisses doivent porter, au lieu de la dénomination spécifique «vin», le
 
-dénomination spécifique «vin».
-2 Les vins de la catégorie 2 doivent porter la dénomination spécifique «vin de table»,
+nom de la classe à laquelle ils appartiennent.
+2 Sur les vins suisses de la classe «Appellation d’origine contrôlée» doit figurer en
 
-complétée par l’indication de la provenance géographique. Cette mention peut être
-complétée par l’indication de la couleur du vin. La dénomination spécifique «vin de
-pays», complétée par l’indication de la provenance géographique, est également
-admise si la production du raisin est soumise à une limitation de la production en
-vertu de l’art. 14, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin9.
+plus l’origine géographique correspondante.
+3 Sur les vins suisses de la classe «vin de pays» doit figurer en plus l’indication de la
+
+provenance géographique correspondante.
+4
+
+Sur les vins suisses de la classe «vin de table» doit figurer en plus l’indication
+«suisse». Est interdite toute autre mention relative à l’origine, à la provenance, au
+cépage ou au millésime.
+
 8
 9
+10
+11
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
 RS 910.1
-RS 916.140
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
 
 Boissons alcooliques
 
 817.022.110
 
-3 Les vins de la catégorie 3 doivent porter la dénomination spécifique «vin». Cette
+5 Si du dioxyde de carbone a été ajouté à du vin pétillant ou perlé ou à du vin mous-
 
-mention peut être complétée par l’indication de la couleur du vin. Est interdite toute
-autre mention relative à l’origine, à la provenance, au cépage ou au millésime.
-L’art. 10, al. 1, let. c est réservé.10
-4 Si du dioxyde de carbone a été ajouté à du vin pétillant ou perlé ou à du vin mous-
+seux, la dénomination spécifique sera ainsi libellée: «vin pétillant gazéifié», «vin
+perlé gazéifié» ou «vin mousseux gazéifié».
+6 Les vins étrangers qui portent une appellation d’origine protégée (AOP, AOC, etc.)
 
-seux, la dénomination spécifique sera ainsi libellée: «vin pétillant gazéifié» ou «vin
-perlé gazéifié» et «vin mousseux gazéifié».
-5 Les vins étrangers qui portent une appellation d’origine protégée ou une autre
+ou une autre dénomination («Vin de pays», «Vin de table», etc.) protégée par leur
+législation respective doivent, lors de leur remise, satisfaire aux exigences de cette
+législation étrangère en ce qui concerne la dénomination spécifique.
+7 Les vins autres que ceux énumérés aux al. précédents ne peuvent porter que la
 
-dénomination protégée par une législation étrangère doivent, lors de leur remise et
-en ce qui concerne la dénomination spécifique, satisfaire aux exigences de la législation étrangère en question.11
+dénomination spécifique «vin». Cette mention peut être complétée par l’indication
+de la couleur du vin. Est interdite toute autre mention relative à l’origine, à la provenance, au cépage ou au millésime. L’art. 10, al. 1, let. c, est réservé.
 Art. 10
 
 Etiquetage12
@@ -351,26 +351,22 @@ et 10, al. 1, let. e, de la présente ordonnance doivent figurer dans le même c
 visuel.15
 3 L’indication de l’année de récolte n’est admise que si le vin est issu à 85 % au
 
-moins de raisins récoltés dans l’année mentionnée. Les adjonctions visées à l’art. 12,
-al. 1, ne sont pas prises en considération.
+moins de raisins récoltés dans l’année mentionnée. Les adjonctions visées à
+l’annexe 1, chap. I, ch. 25, ne sont pas prises en considération.16
 
-10
-11
 12
 13
 14
 15
+16
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4967).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4967).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 4967).
 RS 817.022.21
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
 
 5
 
@@ -380,8 +376,9 @@ Denrées alimentaires et divers objets usuels
 
 4 L’indication du nom d’un ou de plusieurs cépages n’est admise que si le vin est
 
-issu à 85 % au moins du ou des cépages mentionnés. Les adjonctions visées à
-l’art. 12, al. 1, ne sont pas prises en considération. Si plusieurs cépages sont mentionnés, ils le seront dans l’ordre décroissant de leur importance pondérale.
+issu à 85 % au moins du ou des cépages mentionnés. Si plusieurs cépages sont
+mentionnés, ils le seront dans l’ordre décroissant de leur importance pondérale. Les
+adjonctions visées à l’annexe 1, chap. I, ch. 25, ne sont pas prises en considération.17
 5 Dans le cas du vin mousseux, les indications requises à l’art. 2 OEDAl doivent être
 
 complétées, selon la teneur en sucre résiduel par litre, par les mentions suivantes:
@@ -451,39 +448,37 @@ supérieure à 45 g.
 
 7 En cas d’utilisation de morceaux de chêne au sens du ch. 27 de l’annexe 1, toute
 
-mention faisant allusion à un récipient en bois, tel que barrique ou fût, est exclue.16
+mention faisant allusion à un récipient en bois, tel que barrique ou fût, est exclue.18
 Art. 11
 
 Décoloration
 
 La décoloration des vins rouges et des vins rosés est interdite.
-Art. 1217
-Art. 13
+Art. 1219
+Art. 1320
 
 Coupage
 
 1 Le coupage consiste à mélanger entre eux des raisins, des moûts de raisin ou des
 
 vins d’origines ou de provenances différentes.
-2 Sont interdits:
+2 Les vins suisses portant une AOC, les vins de pays suisses et les vins de table
 
-16
+suisses ne peuvent résulter d’un coupage avec du vin étranger.
+
 17
+18
+19
+20
 
 6
 
-a.
-
-le coupage des vins suisses des catégories 1 et 2 avec du vin étranger;
-
-b.
-
-le coupage des vins étrangers des catégories 1 et 2.
-
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4967).
 Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1017).
 
 Boissons alcooliques
 
@@ -494,21 +489,20 @@ Boissons alcooliques
 vantes:
 a.
 
-les vins de la catégorie 1 peuvent être coupés avec des vins de même couleur
-jusqu’à concurrence de 10 %;
+les vins portant une AOC peuvent être coupés avec des vins de même couleur jusqu’à concurrence de 10 %;
 
 b.
 
-les vins de la catégorie 2 peuvent être coupés avec des vins de même couleur
-jusqu’à concurrence de 15 %.
+les vins de pays peuvent être coupés avec des vins de même couleur jusqu’à
+concurrence de 15 %.
 
-4 Les vins de la catégorie 3 peuvent être coupés à volonté.
-5 Les vins étrangers qui portent une appellation d’origine protégée ou une autre
+4 Les vins étrangers qui portent une appellation d’origine protégée ou une autre
 
-dénomination protégée par une législation étrangère doivent, lors de leur remise,
-satisfaire aux exigences de la législation étrangère applicable au coupage.
+dénomination protégée par leur législation respective doivent, lors de leur remise,
+satisfaire aux exigences de cette législation étrangère en ce qui concerne le coupage.
+5 Les autres vins peuvent être coupés à volonté.
 
-Section 218
+Section 221
 Moût de raisin en cours de fermentation, bourru, jus de raisin
 en cours de fermentation
 Art. 14
@@ -528,15 +522,15 @@ ou «moût de raisin partiellement fermenté».
 2 La dénomination spécifique doit être complétée par l’indication de la provenance
 
 géographique.
-Art. 1619
+Art. 1622
 
 Indications complémentaires
 
 Dans le cas du bourru non pasteurisé, l’indication de la teneur en alcool doit être
 remplacée par la mention «contient de l’alcool».
 
-18
-19
+21
+22
 
 Anciennement Section 3.
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -548,7 +542,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 Denrées alimentaires et divers objets usuels
 
-Section 320
+Section 323
 
 Boissons à base de vin
 
@@ -607,7 +601,7 @@ aromatisées avec des arômes naturels ou identiques aux naturels, des préparat
 
 2 Sont admises l’édulcoration au sens de l’art. 56 et l’addition d’autres ingrédients.
 
-20
+23
 
 8
 
@@ -704,7 +698,7 @@ de jus de pomme ou de jus de poire;
 
 Denrées alimentaires et divers objets usuels
 
-b.21 de sucres pour la seconde fermentation nécessaire à l’obtention de cidre
+b.24 de sucres pour la seconde fermentation nécessaire à l’obtention de cidre
 mousseux;
 c.
 
@@ -782,7 +776,7 @@ Exigences
 1 La teneur en cidre du produit fini doit être d’au moins 70 % masse.
 2 La teneur en alcool doit être supérieure à 2 % volume.
 3 Est admise l’adjonction:
-21
+24
 
 10
 
@@ -826,7 +820,7 @@ Définition
 1 Le jus de fruits à pépins en cours de fermentation est du cidre partiellement fer-
 
 menté.
-2 Il doit avoir une teneur en alcool inférieure à 3 % volume.22
+2 Il doit avoir une teneur en alcool inférieure à 3 % volume.25
 
 Art. 30
 
@@ -847,7 +841,7 @@ Dans le cas du jus de fruits à pépins non pasteurisé en cours de fermentation
 l’indication de la teneur en alcool éthylique doit être remplacée par la mention
 «contient de l’alcool».
 
-22
+25
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4967).
@@ -903,19 +897,19 @@ Dénomination spécifique
 de carbone obtenue par fermentation naturelle est de 4 g par litre au moins.
 2 Si l’on a ajouté du dioxyde de carbone au vin de fruits et que la teneur totale en
 
-dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de …23 additionné de gaz carbonique».
+dioxyde de carbone est égale ou supérieure à 4 g par litre, la dénomination spécifique sera «vin mousseux de …26 additionné de gaz carbonique».
 Art. 35
 
 Indications complémentaires
 
 1 Si le vin de fruits a été obtenu à partir d’un jus de baies ou d’un jus de fruits dilué,
 
-la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de …24 % de jus de …25».
+la part de jus doit figurer, en pour-cent masse, à proximité immédiate de la dénomination spécifique, de la manière suivante: «obtenu à partir de …27 % de jus de …28».
 2 L’art. 24 est applicable par analogie.
 
-23
-24
-25
+26
+27
+28
 
 12
 
@@ -1306,7 +1300,7 @@ Denrées alimentaires et divers objets usuels
 4 L’extrait
 
 total, après édulcoration ou adjonction de bonificateurs, ne doit pas
-dépasser 10 g par litre.26
+dépasser 10 g par litre.29
 
 Section 2
 Dispositions particulières s’appliquant aux diverses catégories
@@ -1329,7 +1323,7 @@ Brandy
 
 1 Le brandy est une boisson spiritueuse obtenue exclusivement à partir d’eaux-de-vie
 
-de vin, assemblées ou non avec un distillat de vin.27
+de vin, assemblées ou non avec un distillat de vin.30
 2 Le distillat de vin doit être distillé à moins de 94,8 % volume et sa teneur en alcool
 
 ne doit pas excéder 50 % de la teneur en alcool du produit fini.
@@ -1349,8 +1343,8 @@ Eau-de-vie de bière
 d’un distillat de bière fraîche, contenant moins de 86 % volume d’alcool.
 2 Le distillat doit avoir conservé les propriétés organoleptiques de la bière.
 
-26
-27
+29
+30
 
 18
 
@@ -1372,7 +1366,7 @@ Eau-de-vie de marc de raisin, marc, grappa
 vement à partir de marcs de raisin fermentés, par entraînement à la vapeur ou par
 distillation, avec adjonction éventuelle d’eau ou de lie. Le distillat doit être distillé à
 moins de 86 % volume d’alcool. La redistillation au même titre alcoométrique est
-admise.28
+admise.31
 2 L’eau-de-vie de marc de raisin doit avoir une teneur en substances volatiles d’au
 
 moins 1,4 g par litre d’alcool pur.
@@ -1397,7 +1391,7 @@ Boisson spiritueuse de céréales, eau-de-vie de céréales
 1 La boisson spiritueuse de céréales est une boisson spiritueuse obtenue exclusive-
 
 ment par distillation d’un moût fermenté de céréales, présentant des propriétés
-organoleptiques provenant des matières premières utilisées.29
+organoleptiques provenant des matières premières utilisées.32
 2 L’eau-de-vie de céréales est une boisson spiritueuse de céréales obtenue par distil-
 
 lation à moins de 95 % volume d’un moût fermenté de céréales, présentant des
@@ -1411,14 +1405,14 @@ Whisky (whiskey)
 lation d’un moût de céréales, saccharifié par la diastase du malt qu’il contient, avec
 ou sans autres enzymes naturelles, fermenté sous l’action de la levure, et distillé à
 moins de 94,8 % volume, de telle sorte que le produit de la distillation ait un arôme
-et un goût provenant des matières premières distillées.30
+et un goût provenant des matières premières distillées.33
 2 Le whisky (whiskey) doit être vieilli pendant au moins trois ans dans des fûts en
 
 bois d’une capacité inférieure ou égale à 700 l.
 
-28
-29
-30
+31
+32
+33
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4967).
@@ -1491,12 +1485,12 @@ Eau-de-vie de marc de fruit
 
 par fermentation et distillation de marc de fruit, à l’exclusion du marc de raisins, et
 distillée à moins de 86 % volume. La redistillation à ce même titre alcoométrique est
-admise.31
+admise.34
 2 Elle doit avoir une teneur en substances volatiles d’au moins 2,0 g par litre d’alcool
 
 pur.
 
-31
+34
 
 20
 
@@ -1595,7 +1589,7 @@ aromatisantes. Le goût de genièvre doit être prédominant.
 nue exclusivement par redistillation d’un alcool éthylique d’origine agricole de
 qualité appropriée ayant les propriétés organoleptiques voulues en présence de baies
 de genièvre et d’autres produits végétaux naturels.
-5 Le gin distillé doit satisfaire aux exigences minimales suivantes:32
+5 Le gin distillé doit satisfaire aux exigences minimales suivantes:35
 
 a.
 
@@ -1647,7 +1641,7 @@ aromatisation d’alcool éthylique d’origine agricole avec du carvi (Carum ca
 D’autres arômes naturels ou identiques aux naturels ainsi que des préparations
 aromatisantes peuvent être utilisés en complément. Le goût de carvi doit rester
 prédominant.
-32
+35
 
 22
 
@@ -1683,7 +1677,7 @@ e.
 
 l’extrait sec ne peut dépasser 1,5 g par 100 ml.
 
-Art. 7733
+Art. 7736
 Art. 78
 
 Liqueur
@@ -1720,8 +1714,8 @@ déterminée (cognac aux œufs, liqueur de kirsch, liqueur d’eau-de-vie de poi
 
 sucre inverti. Par dérogation à cette prescription, les valeurs suivantes sont valables:
 
-33
-34
+36
+37
 
 a.
 
@@ -1741,7 +1735,7 @@ pour la liqueur à base d’œufs et la liqueur aux œufs: 150 g par litre;
 
 e.
 
-pour la «crème de …34»: 250 g par litre;
+pour la «crème de …37»: 250 g par litre;
 
 f.
 
@@ -1762,12 +1756,12 @@ Denrées alimentaires et divers objets usuels
 
 obtenue à partir d’alcool éthylique d’origine agricole, qui contient notamment du
 jaune d’œuf de qualité, du blanc d’œuf et du sucre ou du miel. La teneur minimale
-en jaune d’œuf doit être de 140 g par litre de produit fini.35
+en jaune d’œuf doit être de 140 g par litre de produit fini.38
 6 La liqueur aux œufs est une boisson spiritueuse obtenue à partir d’alcool éthylique
 
 d’origine agricole, qui contient notamment du jaune d’œuf de qualité, du blanc
 d’œuf et du sucre ou du miel. La teneur minimale en jaune d’œuf doit être de 70 g
-par litre de produit fini.36
+par litre de produit fini.39
 Art. 79
 
 Apéritif, amer (bitter)
@@ -1818,8 +1812,8 @@ verum), d’anis vert (Pimpinella anisum), de fenouil (Foeniculum vulgare) ou de
 toute autre plante qui contient le même constituant aromatique principal, par l’un des
 procédés suivants:
 
-35
-36
+38
+39
 
 24
 
@@ -1870,7 +1864,7 @@ c.
 
 la teneur en sucre doit être inférieure à 100 g par litre.
 
-4 ...37
+4 ...40
 5 L’anis est une boisson spiritueuse anisée dont l’arôme caractéristique provient
 
 exclusivement de l’anis étoilé (Illicium verum), de l’anis vert (Pimpinella anisum)
@@ -1894,10 +1888,10 @@ boisson spiritueuse correspondante.
 2 Les boissons spiritueuses qui ne répondent pas aux exigences d’une des catégories
 
 spécifiques ne peuvent pas porter le nom de la catégorie correspondante. Elles
-doivent être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolique».38
+doivent être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolique».41
 
-37
-38
+40
+41
 
 Abrogé par le ch. I de l’O du DFI du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4967).
@@ -1912,7 +1906,7 @@ Denrées alimentaires et divers objets usuels
 
 3 En cas de mélange, les boissons spiritueuses suivantes ne peuvent plus porter leur
 
-dénomination spécifique:39
+dénomination spécifique:42
 a.
 
 eau-de-vie de vin;
@@ -1965,7 +1959,7 @@ m. absinthe.
 4 L’eau-de-vie de fruit porte la dénomination «eau-de-vie de» suivie du nom du fruit
 
 utilisé (par ex. «eau-de-vie de mirabelles», «eau-de-vie de prunes»). Elle peut être
-également dénommée «wasser», ce terme étant associé du nom du fruit utilisé.40
+également dénommée «wasser», ce terme étant associé du nom du fruit utilisé.43
 5 Lorsque deux ou plusieurs espèces de fruits sont distillées ensemble, le produit est
 
 dénommé «eau-de-vie de fruits». Cette dénomination spécifique peut être complétée
@@ -1976,8 +1970,8 @@ par le nom de chacune des espèces dans l’ordre décroissant des quantités mi
 les eaux-de-vie suivantes, la dénomination «eau-de-vie de …» peut être
 remplacée par le nom du fruit:
 
-39
-40
+42
+43
 
 26
 
@@ -2050,15 +2044,15 @@ se contredisent ou prêtent à confusion.
 
 cours de laquelle la boisson spiritueuse a acquis son caractère définitif doit s’être
 déroulée dans la région indiquée. Les dispositions de l’ordonnance du 28 mai 1997
-sur les AOP et les IGP41 sont réservées. L’indication du pays de production est régie
-par l’art. 14 OEDAl42.
+sur les AOP et les IGP44 sont réservées. L’indication du pays de production est régie
+par l’art. 14 OEDAl45.
 3 Lorsque l’étiquetage indique la matière première utilisée pour la fabrication de
 
 l’alcool éthylique ou du distillat d’origine agricole, l’alcool ou le distillat doit être
 obtenu exclusivement à partir de cette matière première.
 4 La liste des ingrédients n’est pas obligatoire sur l’étiquette des boissons spiritueu-
 
-ses visées aux art. 57 à 64 et 66 à 76. 43
+ses visées aux art. 57 à 64 et 66 à 76. 46
 5 Sur l’étiquette des boissons spiritueuses visées à l’art. 82, al. 3, les mentions se
 
 référant à des catégories de boissons spiritueuses ne sont admises qu’en dehors de la
@@ -2067,9 +2061,9 @@ dénomination spécifique. Le cas échéant, elles doivent être précédées de
 en œuvre.
 6 L’édulcoration ou l’adjonction de bonificateurs doit figurer sur l’étiquette.
 
-41
-42
-43
+44
+45
+46
 
 RS 910.12
 RS 817.022.21
@@ -2111,7 +2105,7 @@ marché que comme produits d’origine provenant de la région indiquée.
 2 Pour
 
 l’étiquetage des boissons spiritueuses étrangères, les dispositions de
-l’OEDAl44 sont réservées.
+l’OEDAl47 sont réservées.
 
 Chapitre 6
 
@@ -2138,10 +2132,10 @@ Art. 88
 
 Dénomination spécifique
 
-La dénomination spécifique est régie par l’art. 3 OEDAl45.
+La dénomination spécifique est régie par l’art. 3 OEDAl48.
 
-44
-45
+47
+48
 
 28
 
@@ -2156,7 +2150,7 @@ Art. 89
 
 Indications complémentaires
 
-En sus des indications visées à l’art. 2 OEDAl46, les indications suivantes doivent
+En sus des indications visées à l’art. 2 OEDAl49, les indications suivantes doivent
 figurer dans le même champ visuel que la dénomination spécifique:
 a.
 
@@ -2176,7 +2170,7 @@ Chapitre 7
 
 Modification des annexes
 
-Art. 9047
+Art. 9050
 L’OFSP adapte régulièrement les annexes de la présente ordonnance à l’évolution
 des connaissances scientifiques et techniques, et aux législations des principaux
 partenaires commerciaux de la Suisse.
@@ -2190,7 +2184,7 @@ Art. 91
 Abrogation du droit en vigueur
 
 L’ordonnance du DFI du 27 mars 2002 sur les pratiques et traitements oenologiques
-autorisés48 est abrogée.
+autorisés51 est abrogée.
 Art. 92
 
 Dispositions transitoires
@@ -2198,18 +2192,18 @@ Dispositions transitoires
 1 Les boissons spiritueuses et les vins aromatisés, les boissons aromatisées à base de
 
 vin et les cocktails aromatisés à base de vin qui sont protégés en vertu de l’annexe 8
-de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles49 et qui ont été fabriqués, étiquetés
+de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles52 et qui ont été fabriqués, étiquetés
 et emballés jusqu’au 30 juin 2002 peuvent être remis par les détaillants au sens de
-l’art. 39, al. 4, de la loi du 21 juin 1932 sur l’alcool50 jusqu’à épuisement des stocks,
+l’art. 39, al. 4, de la loi du 21 juin 1932 sur l’alcool53 jusqu’à épuisement des stocks,
 pour autant qu’ils soient conformes à l’ancien droit et à l’ordonnance du 1er mars
-1995 sur les denrées alimentaires dans sa forme révisée du 14 juin 199951.
+1995 sur les denrées alimentaires dans sa forme révisée du 14 juin 199954.
 
-46
-47
-48
 49
 50
 51
+52
+53
+54
 
 RS 817.022.21
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -2246,21 +2240,26 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition finale de la modification du 15 novembre 200652
+Disposition finale de la modification du 15 novembre 200655
 Les boissons alcooliques touchées par les modifications des chiffres I et II peuvent
 être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 décembre
 2007. Elles peuvent être remises aux consommateurs jusqu’à épuisement des stocks.
 
-52
+Disposition transitoire de la modification du 7 mars 200856
+Les vins issus des vendanges 2008 ou antérieures à 2008 et non conforme aux modifications du 7 mars 2008 de la présente ordonnance peuvent être élaborés et étiquetés selon l’ancien droit. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
+
+55
+56
 
 30
 
 RO 2006 4967
+RO 2008 1017
 
 Boissons alcooliques
 
 817.022.110
-Annexe 153
+Annexe 157
 (art. 5, al. 1)
 
 Pratiques et traitements oenologiques admis, et leurs limites
@@ -2318,15 +2317,16 @@ l’emploi d’anhydride carbonique, d’argon ou d’azote, soit seuls, soit co
 11. l’addition d’anhydride carbonique, à condition que la teneur finale en anhydride carbonique du vin traité ne soit pas supérieure à 2 g/l;
 12. la clarification au moyen d’une ou de plusieurs des substances à usage œnologique suivantes:
 a. gélatine alimentaire,
-b. colle de poisson,
-53
+57
 
-Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 4967) et le ch. I de
-l'O du DFI du 16 mars 2007 (RO 2007 1067).
+Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 4967), le ch. I de l’O
+du DFI du 16 mars 2007 (RO 2007 1067) et le ch. II de l'O du DFI du 7 mars 2008
+(RO 2008 1017).
 
 31
 
 817.022.110
+b.
 c.
 d.
 e.
@@ -2337,6 +2337,7 @@ i.
 
 Denrées alimentaires et divers objets usuels
 
+colle de poisson,
 caséine et caséinate de potassium,
 ovoprotéines, protéines lactiques, protéines végétales,
 bentonite,
@@ -2383,11 +2384,11 @@ II. Limites et conditions de certaines pratiques oenologiques
 1 L’adjonction de moût de raisin concentré ou de moût de raisin concentré rectifié ne
 
 doit pas contribuer à augmenter le volume initial de plus de 8 %.
-2 La teneur en alcool des vins suisses des catégories 2 et 3 ne doit pas, sous l’effet de
+2 La teneur en alcool des vins de pays et des vins de table suisses ne doit pas, sous
 
-l’enrichissement, dépasser 12 % en volume pour les vins blancs et 12,5 % volume
-pour les vins rosés et rouges. La teneur en alcool ne doit toutefois pas, sous l’effet de
-l’enrichissement, augmenter de plus de 2,5 % volume.
+l’effet de l’enrichissement, dépasser 12 % volume pour les vins blancs et 12,5 %
+volume pour les vins rosés et rouges. La teneur en alcool ne doit toutefois pas, sous
+l’effet de l’enrichissement, augmenter de plus de 2,5 % volume.
 3 L’enrichissement n’est pas considéré comme coupage.
 4 Chacune des opérations d’enrichissement exclut le recours aux autres.
 
@@ -2589,13 +2590,13 @@ non détectable
 
 Boissons alcooliques
 
-Annexe 654
+Annexe 658
 (art. 55, al. 1)
 
 Titre alcoométrique volumique (teneur en alcool) des boissons
 spiritueuses
 
-54
+58
 
 a.
 
