@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2007-11-01"
-source: "https://zh.odat.ch/cc/611-059.html"
+version: "2008-04-01"
+source: "https://zh.odat.ch/cc/611-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -575,14 +575,24 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 - e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^11]: . . .[^6]
 - f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^12]: . . .[^6]
 
+# Übergangsbestimmungen
+
+zum Inkraftsetzungsbeschluss vom 12. März 2008 (
+
+OS 63, 134)
+
+Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
+
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
+
 [^1]: OS 62, 354.
 [^2]: ABl 2004, 89.
-[^3]: Noch nicht in Kraft.
+[^3]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^4]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
 [^5]: LS 131.1.
 [^6]: Text siehe OS 62, 354.
 [^7]: LS 132.2.
-[^8]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420).
+[^8]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
 [^9]: LS 171.1.
 [^10]: LS 175.2.
 [^11]: LS 211.1.
