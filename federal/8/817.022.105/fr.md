@@ -4,15 +4,15 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.105
 Ordonnance du DFI
 sur les huiles et graisses comestibles et leurs dérivés
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -47,11 +47,15 @@ mayonnaise et mayonnaise à salade;
 
 e.
 
-sauce à salade.
+sauce à salade;
+
+f.2
+
+succédanés de lait et de crème.
 
 2 Elle ne s’applique pas aux matières grasses lactiques ni à leurs dérivés; ces denrées
 
-sont régies par l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale2.
+sont régies par l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires d’origine animale3.
 
 Section 2
 
@@ -69,6 +73,8 @@ RO 2005 6009
 1
 RS 817.02
 2
+Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
+3
 RS 817.022.108
 
 1
@@ -112,6 +118,26 @@ d.
 «raffinée avec ménagement», si l’huile a été raffinée dans des conditions
 douces.
 
+4 Les matières premières utilisées lors de la préparation d’huile de poisson destinée à
+
+la consommation humaine doivent:
+a.
+
+être issues de produits de la pêche qui ont été jugés propres à la consommation humaine;
+
+b.
+
+provenir d’établissements, y compris de navires, autorisés conformément à
+l’art. 13 ODAlOUs;
+
+c.
+
+être transportées et entreposées dans des conditions hygiéniques jusqu’à leur
+traitement.4
+
+5 La somme des acides gras trans ne doit pas être supérieure à 2 g pour 100 g d’huile
+
+comestible végétale.5
 Art. 4
 
 Dénomination spécifique
@@ -123,6 +149,18 @@ dénomination «huile végétale» est admise lorsque le mélange est constitué
 
 différentes matières premières utilisées, pour autant que leur teneur respective soit
 indiquée, par exemple «huile d’olive avec 15 % d’huile de sésame».
+4
+5
+
+2
+
+Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
+Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
+
+Huiles et graisses comestibles et leurs dérivés
+
+817.022.105
+
 3 La dénomination spécifique des huiles comestibles aromatisées doit mettre en
 
 relief l’aromatisation (p. ex. «aux herbes» ou «à l’arôme de truffe»).
@@ -132,8 +170,6 @@ Indications complémentaires
 
 1 L’huile comestible peut porter l’indication complémentaire:
 
-2
-
 a.
 
 «pressée à froid», «battue à froid», «native», «native extra», «à l’état naturel», «non raffinée», «vaporisée avec ménagement» ou «raffinée avec ménagement» si elle répond aux exigences visées à l’art. 3, al. 3;
@@ -142,11 +178,8 @@ b.
 
 «vierge» ou «extra vierge» si elle répond aux exigences visées à l’annexe 1.
 
-Huiles et graisses comestibles et leurs dérivés
-
-817.022.105
-
 2 L’huile totalement ou partiellement hydrogénée doit être désignée comme telle
+
 (p. ex. «huile de tournesol hydrogénée» ou «huile comestible partiellement hydrogénée»).
 3 L’al. 2 s’applique par analogie à l’huile utilisée comme ingrédient.
 
@@ -188,11 +221,25 @@ b.
 consistant en des tissus adipeux ou des os contenant le moins possible de
 sang et d’impuretés.
 
-3 L’emploi de dissolvants au cours de la fonte est interdit.
+3 L’emploi de dissolvants pour fondre des graisses animales est interdit.6
 4 Les graisses animales fondues doivent satisfaire aux exigences de l’annexe 2.
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
+
+3
+
+817.022.105
+
+Denrées alimentaires et divers objets usuels
+
 5 La graisse comestible peut être aromatisée au moyen d’ingrédients sapides tels
 
 qu’épices ou herbes aromatiques ou au moyen d’arômes.
+6 La somme des acides gras trans ne doit pas être supérieure à 2 g pour 100 g de
+
+graisse comestible végétale.7
 Art. 8
 
 Dénomination spécifique
@@ -204,13 +251,6 @@ sont admises lorsque les mélanges sont constitués exclusivement de graisses v�
 2 La dénomination «saindoux» est admise pour les graisses animales fondues obte-
 
 nues à partir des tissus adipeux des porcins.
-
-3
-
-817.022.105
-
-Denrées alimentaires et divers objets usuels
-
 3 Les mélanges de graisses comestibles peuvent aussi être désignés par l’indication
 
 des différentes matières premières utilisées, pour autant que leur teneur respective
@@ -243,7 +283,18 @@ animales.
 2 Ces mélanges peuvent contenir d’autres ingrédients tels que lait, matière grasse
 
 lactique ou produits laitiers (éventuellement acidifiés au moyen de ferments lactiques), ovoproduits, protéines, amidon, sel comestible ou sucres.
+
+7
+
+4
+
+Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
+
+Huiles et graisses comestibles et leurs dérivés
+
 Art. 11
+
+817.022.105
 
 Exigences
 
@@ -276,14 +327,7 @@ par 100 g de matière grasse.
 3 La teneur en sel comestible ne doit pas excéder 0,5 %, excepté pour la margarine
 
 salée, la minarine salée et les matières grasses salées à tartiner.
-
-4
-
-Huiles et graisses comestibles et leurs dérivés
-
 Art. 12
-
-817.022.105
 
 Dénomination spécifique
 
@@ -309,14 +353,20 @@ mées «margarine végétale», «minarine végétale», «matière grasse vég�
 exclusivement à partir de graisses d’origine végétale, compte tenu toutefois d’une
 marge de tolérance technique de 2 % masse de graisse d’origine animale, rapportée à
 la teneur totale en matière grasse.
+
+5
+
+817.022.105
 Art. 13
+
+Denrées alimentaires et divers objets usuels
 
 Indications complémentaires
 
 1 La teneur en matière grasse doit être indiquée en pour-cent, en sus des indications
 
 visées à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la
-publicité des denrées alimentaires3.
+publicité des denrées alimentaires8.
 2 L’adjonction d’une graisse ou d’une huile définie (p. ex. huile de tournesol) ne
 
 peut être mentionnée que si l’ingrédient utilisé n’a pas été hydrogéné ni transesterifié.
@@ -337,16 +387,7 @@ La mayonnaise et la mayonnaise à salade sont des préparations obtenues à part
 d’huile comestible, d’œufs de poule (œuf entier ou jaune d’œuf) et de vinaigre de
 fermentation, qui peuvent être additionnées de sel comestible, d’épices, de moutarde
 et d’autres ingrédients tels que sucres ou jus de citron.
-3
-
-RS 817.022.21
-
-5
-
-817.022.105
 Art. 15
-
-Denrées alimentaires et divers objets usuels
 
 Exigences
 
@@ -381,6 +422,36 @@ Exigences
 Les sauces à salade doivent contenir au moins 1 % masse d’acide acétique sous
 forme de vinaigre de fermentation ou au moins 1 % masse d’acides organiques
 (acide tartrique, acide citrique, acide lactique), rapportés à la phase aqueuse.
+8
+
+6
+
+RS 817.022.21
+
+Huiles et graisses comestibles et leurs dérivés
+
+817.022.105
+
+Section 6a9 Succédanés de lait et de crème
+Art. 17a
+
+Définition
+
+1 Les succédanés de lait et de crème sont des émulsions d’huile dans l’eau, compo-
+
+sées d’eau, d’huiles et/ou de graisses comestibles et d’autres ingrédients comme le
+lait, les produits laitiers, les produits contenant de l’amidon (p. ex. farine, amidon
+provenant de céréales ou de pommes de terre) et les sucres. Ils peuvent être acidifiés
+au moyen de microorganismes appropriés, inoffensifs pour la santé.
+2 Les blanchisseurs de café sont des succédanés de lait, desquels l’eau a été retirée
+
+en majeure partie ou qui sont fabriqués sans eau, à partir d’ingrédients visés à l’al. 1.
+Art. 17b
+
+Etiquetage
+
+La dénomination spécifique doit être choisie en fonction de la destination et du type
+de fabrication.
 
 Section 7
 
@@ -398,20 +469,16 @@ Entrée en vigueur
 Art. 19
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-6
-
-Huiles et graisses comestibles et leurs dérivés
-
-817.022.105
-
-Dispositions finales de la modification du 15 novembre 20064
+Dispositions finales de la modification du 15 novembre 200610
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-4
+9
+10
 
+Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 993).
 RO 2006 4941
 
 7
@@ -420,14 +487,35 @@ RO 2006 4941
 
 Denrées alimentaires et divers objets usuels
 
+Disposition transitoire de la modification du 7 mars 200811
+1 Les denrées alimentaires non conformes à la modification du 7 mars 2008 de la
+présente ordonnance peuvent encore être remises jusqu’au 31 mars 2009 selon
+l’ancien droit.
+2 L’huile de poisson non conforme à la modification du 7 mars 2008
+
+de la présente
+ordonnance, provenant d’exploitations dans les pays tiers qui ont reçu une autorisation à cet effet avant l’entrée en vigueur du Règlement (CE) No 1664/2006 de la
+Commission du 6 novembre 200612 modifiant le règlement (CE) no 2074/2005 en ce
+qui concerne les mesures d’application relatives à certains produits d’origine animale destinés à la consommation humaine et abrogeant certaines mesures
+d’application peut être importée jusqu’au 31 mars 2009.
+
+11
+12
+
+8
+
+RO 2008 993
+JO L 320 du 18.11.2006, p. 13
+
+817.022.105
+
+Huiles et graisses comestibles et leurs dérivés
+
 Annexe 1
 (art. 3, al. 1 et art. 5, al. 1, let. b)
 
 Exigences s’appliquant à l’huile comestible
 Le degré d’acidité ne doit pas dépasser par 100 g d’huile:
-
-8
-
 a.
 
 dans l’huile comestible: 10 ml NaOH (1 mol/l);
@@ -441,11 +529,13 @@ c.
 dans l’huile d’olive portant l’indication «extra vierge»: 3,55 ml NaOH
 (1 mol/l).
 
+9
+
 817.022.105
 
-Huiles et graisses comestibles et leurs dérivés
+Denrées alimentaires et divers objets usuels
 
-Annexe 25
+Annexe 213
 (art. 7, al. 4, et art. 9, al. 1)
 Ruminants
 
@@ -557,7 +647,9 @@ a
 b
 c
 
-5
+13
+
+10
 
 Graisses animales comestibles fondues obtenues par la fonte à basse température de
 graisses fraîches du coeur, de la crépine et des reins des bovins et de graisses provenant
@@ -567,11 +659,3 @@ Indice de peroxyde (meq O2/kg)
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4941).
-
-9
-
-817.022.105
-
-10
-
-Denrées alimentaires et divers objets usuels
