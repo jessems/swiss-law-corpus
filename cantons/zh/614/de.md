@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/121919/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/121924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "pdf"
 ---
@@ -16,35 +16,34 @@ Finanzkontrollgesetz
 Finanzkontrollgesetz
 (vom 30. Oktober 2000)1, 2
 I. Stellung und Organisation der Finanzkontrolle
-§ 1. Die Finanzkontrolle ist das oberste Finanzaufsichtsorgan des Stellung
-Kantons. Sie unterstützt
-a) den Kantonsrat bei der Ausübung der Oberaufsicht über Verwaltung und Rechtspflege,
-b) den Regierungsrat, seine Direktionen, die Staatskanzlei, die obersten kantonalen Gerichte und die selbstständigen öffentlichrechtlichen Anstalten bei der Ausübung der Dienstaufsicht über die
+§ 1. 1 Die Finanzkontrolle ist das oberste Finanzaufsichtsorgan Stellung
+des Kantons. Sie unterstützt
+a. den Kantonsrat bei der Ausübung der Oberaufsicht über Verwaltung und Rechtspflege,
+b. den Regierungsrat, seine Direktionen, die Staatskanzlei, die obersten kantonalen Gerichte und die selbstständigen öffentlichrechtlichen Anstalten bei der Ausübung der Dienstaufsicht über die
 Verwaltung.
-Die Finanzkontrolle ist administrativ der Geschäftsleitung des
+2 Die Finanzkontrolle ist administrativ der Geschäftsleitung des
 Kantonsrates zugeordnet.
-Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie
+3 Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie
 ist in ihrer Prüfungstätigkeit Verfassung und Gesetz sowie allgemein
 anerkannten Grundsätzen der Revision verpflichtet. Sie legt jährlich
 ein Revisionsprogramm fest und bringt dieses der Geschäftsleitung
 und der Finanzkommission des Kantonsrates, dem Regierungsrat, den
 obersten kantonalen Gerichten und den obersten Organen der selbstständigen öffentlichrechtlichen Anstalten zur Kenntnis.
-§ 2. Der Finanzaufsicht durch die Finanzkontrolle unterliegen Aufsichtsbereich
+§ 2. 1 Der Finanzaufsicht durch die Finanzkontrolle unterliegen Aufsichtsbereich
 vorbehältlich § 3 sowie spezialgesetzlicher Regelungen:
-a) das Rechnungswesen des Kantonsrates und der Ombudsperson,
-b) die kantonale Verwaltung,
-c) die Justizverwaltung,
-d) die öffentlichrechtlichen Anstalten des Kantons,
-e) Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt,
-f) Organisationen und Personen, die kantonale Leistungen gestützt
+a. das Rechnungswesen des Kantonsrates und der Ombudsperson,
+b. die kantonale Verwaltung,
+c. die Justizverwaltung,
+d. die öffentlichrechtlichen Anstalten des Kantons,
+e. Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt,
+f. Organisationen und Personen, die kantonale Leistungen gestützt
 auf das Staatsbeitragsgesetz4 empfangen.
-Die Finanzaufsicht über die Gemeinden richtet sich nach dem
+2 Die Finanzaufsicht über die Gemeinden richtet sich nach dem
 Gemeindegesetz3.
-Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach
-Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle
-eingerichtet ist.
+3 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
+nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist.
 
-1. 7. 01 - 33
+1. 4. 08 - 60
 
 1
 
@@ -52,41 +51,42 @@ eingerichtet ist.
 
 Finanzkontrollgesetz
 
-Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen. Die Revisionstätigkeit bei
+4 Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen. Die Revisionstätigkeit bei
 Organisationen und Personen, die kantonale Leistungen gestützt auf
 das Staatsbeitragsgesetz4 empfangen, erfolgt in Absprache mit den für
 die Überwachung dieser Leistungen zuständigen Direktionen.
+
 Ausnahmen
 
-§ 3. Die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Sozialversicherungsanstalt des Kantons Zürich unterliegen nicht der Finanzaufsicht der Finanzkontrolle, die Gebäudeversicherung nur soweit, als sie im Rahmen des
-Staatsbeitragsgesetzes4 finanzielle Leistungen ausrichtet.
+§ 3. Die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Sozialversicherungsanstalt des Kantons Zürich
+unterliegen nicht der Finanzaufsicht der Finanzkontrolle, die Gebäudeversicherung nur soweit, als sie im Rahmen des Staatsbeitragsgesetzes4 finanzielle Leistungen ausrichtet.
 
 Begleitender
 Ausschuss
 
-§ 4. Es wird ein Begleitender Ausschuss gebildet aus
-a) einem Mitglied der Geschäftsleitung des Kantonsrates,
-b) einem Mitglied der Finanzkommission des Kantonsrates,
-c) einem Mitglied des Regierungsrates,
-d) einer Vertretung der obersten kantonalen Gerichte,
-e) zwei von den übrigen Mitgliedern gewählten Fachpersonen.
-Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung
+§ 4. 1 Es wird ein Begleitender Ausschuss gebildet aus
+a. einem Mitglied der Geschäftsleitung des Kantonsrates,
+b. einem Mitglied der Finanzkommission des Kantonsrates,
+c. einem Mitglied des Regierungsrates,
+d. einer Vertretung der obersten kantonalen Gerichte,
+e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
+2 Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung
 der obersten kantonalen Gerichte wird durch den Plenarausschuss der
 obersten kantonalen Gerichte gemäss § 212 GVG5 gewählt.
-Der Ausschuss konstituiert sich selbst; er überträgt einer der beiden Fachpersonen den Vorsitz. Bei Abstimmungen stimmt die oder
+3 Der Ausschuss konstituiert sich selbst; er überträgt einer der beiden Fachpersonen den Vorsitz. Bei Abstimmungen stimmt die oder
 der Vorsitzende mit. Bei gleichgeteilten Stimmen gilt derjenige Antrag
 als angenommen, für den die oder der Vorsitzende gestimmt hat.
-Die Geschäftsleitung des Kantonsrates regelt die Entschädigung
+4 Die Geschäftsleitung des Kantonsrates regelt die Entschädigung
 der Mitglieder des Ausschusses und bezeichnet dessen Sekretariat.
 
 Leitung
 
-§ 5. Die Finanzkontrolle wird von einer in Revisionsfragen ausgewiesenen Fachperson geleitet. Sie wird in der höchsten Lohnklasse
+§ 5. 1 Die Finanzkontrolle wird von einer in Revisionsfragen ausgewiesenen Fachperson geleitet. Sie wird in der höchsten Lohnklasse
 für kantonale Angestellte eingereiht.
-Der Regierungsrat wählt die Leiterin oder den Leiter der Finanzkontrolle nach Anhörung des Begleitenden Ausschusses auf eine
+2 Der Regierungsrat wählt die Leiterin oder den Leiter der Finanzkontrolle nach Anhörung des Begleitenden Ausschusses auf eine
 Amtsdauer von sechs Jahren. Wiederwahl ist zulässig. Die Wahl bedarf
 der Genehmigung durch den Kantonsrat.
-Die Leistungen der Leiterin oder des Leiters der Finanzkontrolle
+3 Die Leistungen der Leiterin oder des Leiters der Finanzkontrolle
 werden alle zwei Jahre durch den Begleitenden Ausschuss beurteilt.
 Der Ausschuss entscheidet über Beförderungen. Der Entscheid ist
 endgültig.
@@ -97,36 +97,34 @@ Finanzkontrollgesetz
 
 614
 
-Der Begleitende Ausschuss kann dem Regierungsrat bei erheblicher Amtspflichtverletzung oder fachlichem Ungenügen die Abberufung der Leiterin oder des Leiters vor Ablauf der Amtsdauer
+4 Der Begleitende Ausschuss kann dem Regierungsrat bei erheblicher Amtspflichtverletzung oder fachlichem Ungenügen die Abberufung der Leiterin oder des Leiters vor Ablauf der Amtsdauer
 beantragen. Die Abberufung bedarf der Genehmigung durch den
 Kantonsrat.
-§ 6. Das Personalrecht des Kantons findet auf die Leiterin oder Personal
+
+§ 6. 1 Das Personalrecht des Kantons findet auf die Leiterin oder Personal
 den Leiter sowie das Personal der Finanzkontrolle Anwendung.
 Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom
 Kantonsrat erlassene abweichende Regelungen auf Grund der besonderen Stellung der Finanzkontrolle.
-Die Leiterin oder der Leiter der Finanzkontrolle ist für Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen
-des vom Kantonsrat genehmigten Voranschlags zuständig. Sie oder er
-hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.
+2 Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im
+Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie
+oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.8
 § 7. Die Finanzkontrolle kann Sachverständige beiziehen, sofern Beizug
 die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert von Sachoder mit ihrem ordentlichen Personal nicht gewährleistet werden kann. verständigen
-§ 8. Für die Haushaltführung der Finanzkontrolle gilt die Finanz- Haushalthaushaltsgesetzgebung6 soweit dieses Gesetz keine besonderen Vor- führung
-schriften enthält.
-Die Finanzkontrolle ist bezüglich Ausgabenkompetenzen einer
-Direktion des Regierungsrates gleichgestellt. Übersteigen Ausgaben
-die Zuständigkeit der Finanzkontrolle, sind sie auf Antrag der Geschäftsleitung vom Kantonsrat zu bewilligen.
-Kreditüberschreitungen der Finanzkontrolle bewilligt die Geschäftsleitung.
-§ 9. Die Finanzkontrolle erstellt einen Entwurf zu ihrem Global- Voranschlag
-budget, den der Regierungsrat unverändert in seinen Entwurf zum
-Voranschlag übernimmt.
+§ 8.8 1 Die Finanzkontrolle ist dem Gesetz über Controlling und HaushaltRechnungslegung (CRG)6 und den Ausführungserlassen des Regie- führung
+rungsrates zu diesem Gesetz unterstellt.
+2 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG6 gelten sinngemäss.
+§ 9.8 Die Finanzkontrolle führt eine eigene Rechnung. Sie unter- Controlling und
+breitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung Rechnungsder Leistungen und Finanzen, einen Budgetentwurf sowie die Rech- legung
+nung.
 § 10. Die Finanzkontrolle stellt den öffentlichrechtlichen An- Verrechnung
-stalten des Kantons sowie Organisationen im Sinn von § 15 Abs. 1 lit. der Leistungen
-f für ihre Aufwendungen zu marktüblichen Ansätzen Rechnung.
+stalten des Kantons sowie Organisationen im Sinn von § 15 Abs. 1 lit. f der Leistungen
+für ihre Aufwendungen zu marktüblichen Ansätzen Rechnung.
 § 11. Der Begleitende Ausschuss beauftragt eine externe Revi- Revisionsstelle
 sionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
 § 12. Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, Geschäftsverkehr
 die ihrer Finanzaufsicht unterstehen.
 
-1. 7. 01 - 33
+1. 4. 08 - 60
 
 3
 
@@ -151,31 +149,30 @@ III. Aufgaben
 Allgemeine
 Aufgaben
 
-§ 15. Die Finanzkontrolle ist insbesondere zuständig für:
-a) die Prüfung des Finanzhaushalts auf allen Stufen des Vollzugs des
-Voranschlags,
-b) die Prüfung der Staatsrechnung, der separaten Rechnungen der
-Amtsstellen, der Anstalten und Betriebe des Kantons,
-c) die Prüfung der internen Kontrollsysteme,
-d) die Vornahme von Systemprüfungen und Projektprüfungen,
-e) Prüfungen im Auftrage des Bundes,
-f) Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
-Die Finanzkontrolle wird bei der Erarbeitung von Vorschriften
-über den Zahlungsdienst, die Haushalts- und Inventarführung und bei
-der Entwicklung und Abnahme von Systemen des Rechnungswesens
-beigezogen.
+§ 15.8 1 Die Finanzkontrolle ist insbesondere zuständig für:
+a. die Prüfung des Finanzhaushalts auf allen Stufen des Vollzugs des
+Budgets,
+b. die Prüfung der Jahresrechnung und der konsolidierten Rechnung,
+der Rechnungen der Leistungsgruppen sowie der separaten Rechnungen von Behörden, Anstalten und Betrieben des Kantons,
+c. die Prüfung der internen Kontrollsysteme,
+d. die Vornahme von Systemprüfungen und Projektprüfungen,
+e. Prüfungen im Auftrage des Bundes,
+f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
 
 Besondere
 Aufträge
 und Beratung
 
-§ 16. Parlamentarische Untersuchungskommissionen, die Finanzkommission, der Regierungsrat, die Direktionen, die Staatskanzlei, die
+§ 16. 1 Parlamentarische Untersuchungskommissionen, die Finanzkommission, der Regierungsrat, die Direktionen, die Staatskanzlei, die
 obersten kantonalen Gerichte und die selbstständigen öffentlichrechtlichen Anstalten können der Finanzkontrolle zur Unterstützung ihrer
 Oberaufsicht oder Dienstaufsicht besondere Prüfungsaufträge erteilen
 und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
-Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird. Aufträge
+2 Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird. Aufträge
 von Parlamentarischen Untersuchungskommissionen können nicht
 abgelehnt werden.
+3 Gegen die Ablehnung kann die auftragerteilende Stelle innert
+zehn Tagen beim Begleitenden Ausschuss Beschwerde erheben. Der
+Begleitende Ausschuss entscheidet endgültig.
 
 4
 
@@ -183,35 +180,34 @@ Finanzkontrollgesetz
 
 614
 
-Gegen die Ablehnung kann die auftragerteilende Stelle innert
-zehn Tagen beim Begleitenden Ausschuss Beschwerde erheben. Der
-Begleitende Ausschuss entscheidet endgültig.
-
 IV. Berichterstattung und Beanstandungen
-§ 17. Die Finanzkontrolle teilt der geprüften Stelle die Ergebnisse Berichtihrer Prüfung schriftlich mit. Bei Feststellung wesentlicher Mängel wird erstattung
-auch die betroffene Direktion, die Staatskanzlei, die betroffene Justizverwaltung oder die operative Gesamtleitung der betroffenen selbstständigen öffentlichrechtlichen Anstalt in gleicher Weise orientiert.
-Die Ergebnisse der Prüfung der Staatsrechnung werden der
+§ 17. 1 Die Finanzkontrolle teilt der geprüften Stelle die Ergeb- Berichtnisse ihrer Prüfung schriftlich mit. Bei Feststellung wesentlicher Mängel erstattung
+wird auch die betroffene Direktion, die Staatskanzlei, die betroffene
+Justizverwaltung oder die operative Gesamtleitung der betroffenen
+selbstständigen öffentlichrechtlichen Anstalt in gleicher Weise orientiert.
+2 Die Ergebnisse der Prüfung der Staatsrechnung werden der
 Finanzkommission und dem Regierungsrat mitgeteilt, die Ergebnisse
 der Prüfung der Jahresrechnung der selbstständigen öffentlichrechtlichen Anstalten auch der Anstalt und der zuständigen Direktion.
-Lassen Feststellungen der Finanzkontrolle ein sofortiges Handeln
+3 Lassen Feststellungen der Finanzkontrolle ein sofortiges Handeln
 als geboten erscheinen, informiert die Finanzkontrolle unverzüglich
 die vorgesetzte Instanz der geprüften Stelle.
-Bei der Prüfung von Organisationen und Personen ausserhalb der
+4 Bei der Prüfung von Organisationen und Personen ausserhalb der
 kantonalen Verwaltung werden die Ergebnisse der Prüfung sowohl
 diesen als auch der für den Verkehr mit den geprüften Organisationen
 und Personen zuständigen Stelle der kantonalen Verwaltung oder der
 obersten kantonalen Gerichte mitgeteilt.
-Bei besonderen Aufträgen im Sinn von § 16 erfolgt die Berichterstattung nur an die geprüfte und die auftraggebende Stelle.
+5 Bei besonderen Aufträgen im Sinn von § 16 erfolgt die Berichterstattung nur an die geprüfte und die auftraggebende Stelle.
 § 18. Die Finanzkontrolle orientiert die Finanzkommission und Semesterden Begleitenden Ausschuss sowie, soweit sie davon betroffen sind, berichte
 den Regierungsrat, die obersten kantonalen Gerichte und die obersten
 Organe der selbstständigen öffentlichrechtlichen Anstalten semesterweise über ihre Prüftätigkeit. Die Orientierung erfolgt erst, wenn die
 Stellungnahmen im Sinn von § 19 Abs. 2 vorliegen oder die Frist zu
 ihrer Einreichung unbenutzt abgelaufen ist.
-§ 19. Werden unwesentliche Mängel, insbesondere Fehler for- Beanstanmeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle dungen
+§ 19. 1 Werden unwesentliche Mängel, insbesondere Fehler for- Beanstanmeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle dungen
 auf, innert dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
-Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle
+2 Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle
 der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
-1. 7. 01 - 33
+
+1. 4. 08 - 60
 
 5
 
@@ -226,28 +222,28 @@ Beanstandungen
 behoben, werden keine Massnahmen zu seiner Behebung eingeleitet
 oder erstattet sie bei wesentlichen Mängeln innert der dreimonatigen
 Frist keinen Bericht,
-a) entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die
+a. entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die
 Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren, auf Antrag der Finanzkontrolle der Regierungsrat, das betroffene oberste kantonale Gericht oder das oberste Organ der
 betroffenen selbstständigen öffentlichrechtlichen Anstalt über die
 notwendigen Massnahmen,
-b) kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berühren, diese formell
+b. kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berühren, diese formell
 feststellen und eine Weisung erlassen.
 
 Anfechtung
 von Weisungen
 
-§ 21. Die geprüfte Stelle kann gegen Weisungen der Finanzkontrolle innert dreissig Tagen Beschwerde erheben.
-Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat. Der Rechtsdienst der Staatskanzlei ist für die Behandlung der Beschwerden zuständig. Betrifft der
+§ 21. 1 Die geprüfte Stelle kann gegen Weisungen der Finanzkontrolle innert dreissig Tagen Beschwerde erheben.
+2 Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat. Der Rechtsdienst der Staatskanzlei ist für die Behandlung der Beschwerden zuständig. Betrifft der
 Entscheid die Staatskanzlei, so wird die Beschwerde durch die Direktion der Justiz und des Innern behandelt.
-Für geprüfte Stellen der Rechtspflege erhebt das betroffene
+3 Für geprüfte Stellen der Rechtspflege erhebt das betroffene
 oberste kantonale Gericht Beschwerde beim Plenarausschuss der Gerichte gemäss § 212 GVG5. Die Beschwerde wird durch die Präsidentin
 oder den Präsidenten behandelt. Betrifft die Beschwerde deren oder
 dessen Gericht, durch die Vizepräsidentin oder den Vizepräsidenten.
-Für geprüfte Stellen selbstständiger öffentlichrechtlicher Anstalten erhebt deren operative Gesamtleitung Beschwerde beim obersten
+4 Für geprüfte Stellen selbstständiger öffentlichrechtlicher Anstalten erhebt deren operative Gesamtleitung Beschwerde beim obersten
 Organ der Anstalt.
-Die Beschwerdeentscheide sind abschliessend. Die beschwerdeführende Direktion oder das beschwerdeführende oberste kantonale
+5 Die Beschwerdeentscheide sind abschliessend. Die beschwerdeführende Direktion oder das beschwerdeführende oberste kantonale
 Gericht tritt beim Entscheid in den Ausstand.
-Beschwerdeentscheide werden den am Verfahren Beteiligten und
+6 Beschwerdeentscheide werden den am Verfahren Beteiligten und
 der Finanzkommission schriftlich und begründet mitgeteilt.
 
 Tätigkeitsbericht
@@ -262,21 +258,23 @@ Finanzkontrollgesetz
 614
 
 V. Verfahren
-§ 23. Ergeben sich Hinweise auf eine strafbare Handlung, meldet Strafbare
-die Finanzkontrolle dies der zuständigen Direktion, dem betroffenen Handlungen
-obersten kantonalen Gericht oder der operativen Gesamtleitung der
-betroffenen selbstständigen öffentlichrechtlichen Anstalt. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
-Werden keine ausreichenden Massnahmen ergriffen, informiert
+§ 23. 1 Ergeben sich Hinweise auf eine strafbare Handlung, mel- Strafbare
+det die Finanzkontrolle dies der zuständigen Direktion, dem betroffe- Handlungen
+nen obersten kantonalen Gericht oder der operativen Gesamtleitung
+der betroffenen selbstständigen öffentlichrechtlichen Anstalt. Die
+informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
+2 Werden keine ausreichenden Massnahmen ergriffen, informiert
 die Finanzkontrolle den Regierungsrat über die von ihr entdeckten
 Hinweise.
 § 24. Bis zur endgültigen Erledigung einer Beanstandung und so- Laufende
 lange eine Untersuchung der Finanzkontrolle nicht abgeschlossen ist, Verfahren
 dürfen ohne Zustimmung der Finanzkontrolle weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, die Gegenstand
 des Verfahrens bilden.
-§ 25. Beschlüsse und Verfügungen des Kantonsrates, des Regie- Dokumentation
-rungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und und Datender Amtsstellen sowie der selbstständigen öffentlichrechtlichen An- zugriff
+§ 25. 1 Beschlüsse und Verfügungen des Kantonsrates, des Regie- Dokumentation
+rungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und und
+der Amtsstellen sowie der selbstständigen öffentlichrechtlichen An- Datenzugriff
 stalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
-Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der
+2 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der
 Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus
 den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders
 schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart
@@ -289,7 +287,7 @@ er auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen A
 § 27. Mängel von wesentlicher finanzieller Bedeutung sind auf Anzeigepflicht
 dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
-1. 7. 01 - 33
+1. 4. 08 - 60
 
 7
 
@@ -301,24 +299,31 @@ VI. Schlussbestimmungen
 Änderung bisherigen Rechts
 
 § 28. Die nachstehenden Gesetze werden wie folgt geändert:
-a) Das Staatsbeitragsgesetz vom 1. April 1990: . . .7
-b) Das Wahlgesetz vom 4. September 1983: . . .7
-c) Das Haftungsgesetz vom 14. September 1969: . . .7
-d) Das Kantonsratsgesetz vom 5. April 1981: . . .7
-e) Das Gesetz betreffend die Organisation und Geschäftsordnung des
+Das Staatsbeitragsgesetz vom 1. April 1990: . . .7
+Das Wahlgesetz vom 4. September 1983: . . .7
+Das Haftungsgesetz vom 14. September 1969: . . .7
+Das Kantonsratsgesetz vom 5. April 1981: . . .7
+Das Gesetz betreffend die Organisation und Geschäftsordnung des
 Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .7
-f) Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .7
-g) Das Finanzhaushaltsgesetz vom 2. September 1979: . . .7
+f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .7
+g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .7
+a.
+b.
+c.
+d.
+e.
 
 1
 
 OS 56, 465.
 In Kraft seit 1. Juli 2001 (OS 56, 500).
-3 131.1.
-4 132.2.
-5 211.1.
-6 611.
+3 LS 131.1.
+4 LS 132.2.
+5 LS 211.1.
+6 LS 611.
 7 Text siehe OS 56, 472 ff.
+8 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006
+(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 2
 
 8
