@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/19340/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/19342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
 
-a) die Ersatzrichter des Kantonsgerichtes;
-b) die Ersatzrichter, die Beisitzer und die Ersatzbeisitzer des
-Verwaltungsgerichts;
+a) die Ersatzrichter, die Beisitzer und die Ersatzbeisitzer des
+Kantonsgerichts;
+b) …
 c) die Richter und die Ersatzrichter der Bezirksgerichte, unter Einschluss
 der Vormundschaftskammern, sofern sie nicht vollamtliche
 Behördemitglieder oder Staatsangestellte sind;
