@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/77409/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/77411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. Juni 2007)
+Vom 13. März 1977 (Stand 1. April 2008)
 
 Der Kantonsrat von Solothurn
 1
@@ -2171,6 +2171,8 @@ Staatsanwaltschaft oder auf die Jugendanwaltschaft zu, ist der Regierungsrat zum
 Elfter Titel
 
 Aufsicht, Berichterstattung, Rechtssetzung
+und
+elektronischer Rechtsverkehr4)
 I. Aufsichtsbehörden und Beschwerdeführung
 § 103. 1. Amtsgerichtspräsident
 1
@@ -2180,10 +2182,9 @@ Protokolle zu prüfen und allenfalls Weisungen zu erteilen haben.
 Die Amtsgerichtspräsidenten haben den Friedensrichtern mindestens
 zweimal pro Wahlperiode allgemeine Rechtskenntnisse zu vermitteln. Die
 Friedensrichter sind gehalten, an diesen Versammlungen teilzunehmen.
-4
+5
 
 § 104. ... )
-
 ________________
 1
 
@@ -2191,6 +2192,8 @@ ________________
 )
 )
 4
+)
+5
 )
 2
 3
@@ -2201,6 +2204,7 @@ ________________
 § 102 Absatz 1 Fassung vom 23. Juni 2004.
 bis
 § 102 Fassung vom 5. November 2003.
+Titel Fassung vom 5. Dezember 2007 VRG.
 § 104 aufgehoben am 5. November 2003.
 
 125.12
@@ -2383,21 +2387,13 @@ soweit nicht andere Organe zuständig sind. )
 ... )
 7
 
-§ 116. ... )
-Zwölfter Titel
+IV. Elektronischer Rechtsverkehr )
+8
 
-Übergangs- und Schlussbestimmungen
-§ 117. 1. Aufhebung von Vorschriften
-1
-Mit dem Inkrafttreten des neuen Gesetzes sind alle damit im Widerspruch stehenden früheren Erlasse aufgehoben.
-2
-Namentlich sind aufgehoben:
-a) das Gesetz über die Gerichtsorganisation vom 5. März 1961;
-b) die §§ 37, 38, 45-56 des Gesetzes über das kantonale Strafrecht und die
-Einführung des Schweizerischen Strafgesetzbuches vom 14. September
-1941;
-c) §§ 41-46, 91 des Gesetzes über den Rechtsschutz in Verwaltungssachen
-vom 15. November 1970;
+§ 116. ) Elektronischer Rechtsverkehr
+Das Obergericht kann in einer Verordnung den elektronischen Rechtsverkehr zwischen Gerichten und Parteien regeln. Es kann insbesondere Bestimmungen über die Anforderungen an die Rechtsschriften, die Zustellungen, die Einhaltung von Fristen und die Haftung beim elektronischen
+Rechtsverkehr erlassen.
+
 ________________
 1
 
@@ -2414,7 +2410,8 @@ ________________
 )
 )
 )
-
+8
+)
 6
 7
 
@@ -2425,11 +2422,26 @@ ________________
 1989; GS 91, 464.
 § 115 Absatz 1 Fassung vom 23. Juni 2004.
 § 115 Absatz 2 aufgehoben am 23. Juni 2004.
-§ 116 aufgehoben am 5. November 2003.
+Titel eingefügt am 5. Dezember 2007 VRG.
+§ 116 Fassung vom 5. Dezember 2007 VRG.
 
 33
 
 125.12
+Zwölfter Titel
+
+Übergangs- und Schlussbestimmungen
+§ 117. 1. Aufhebung von Vorschriften
+1
+Mit dem Inkrafttreten des neuen Gesetzes sind alle damit im Widerspruch stehenden früheren Erlasse aufgehoben.
+2
+Namentlich sind aufgehoben:
+a) das Gesetz über die Gerichtsorganisation vom 5. März 1961;
+b) die §§ 37, 38, 45-56 des Gesetzes über das kantonale Strafrecht und die
+Einführung des Schweizerischen Strafgesetzbuches vom 14. September
+1941;
+c) §§ 41-46, 91 des Gesetzes über den Rechtsschutz in Verwaltungssachen
+vom 15. November 1970;
 d) § 80 des Gesetzes über die direkte Staats- und Gemeindesteuer vom
 29. Januar 1961;
 e) § 54 des Gesetzes über die Rechte am Wasser vom 27. September 1959;
@@ -2454,7 +2466,12 @@ Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Prozesse finde
 2
 Bereits erhobene Rechtsmittel sind von der nach bisherigem Recht zuständigen Instanz zu beurteilen, auch wenn dies nach neuem Recht nicht
 möglich wäre.
+
+34
+
+125.12
 3
+
 Die Übergangsbestimmungen zur Gesetzesänderung vom 5. November
 2003 (Reform der Strafverfolgung) sind in der Strafprozessordnung enthal1
 ten. )
@@ -2472,6 +2489,14 @@ der bisher nach altem Recht zuständigen Behörde weitergeführt.
 2
 Verfahren, die bei Inkrafttreten dieses Gesetzes bei der FinanzausgleichsRekurskommission, der Rekurs-Schätzungskommission in Gebäudeversicherungssachen oder bei der Kantonalen Landwirtschaftlichen Rekurskommission hängig sind, werden dem Verwaltungsgericht zur Weiterbehandlung
 überwiesen, wenn die Hauptverhandlung noch nicht stattgefunden hat.
+§ 123. 7. Anstände
+Das Obergericht hat allfällige Anstände über die Anwendung des alten
+oder neuen Rechts zu entscheiden.
+§ 124. 8. Bisher gewählte Beamte
+Für die bei Inkrafttreten im Amte stehenden Funktionäre gelten die Wählbarkeitsbestimmungen der bisherigen Gesetze.
+§ 125. 9. Änderung des Streitwertes
+Der Kantonsrat ist befugt, die in diesem Gesetz festgelegten Streitwerte in
+angemessenen Zeitabständen den Änderungen des Geldwertes anzupassen.
 
 ________________
 1
@@ -2481,21 +2506,13 @@ ________________
 
 2
 
-34
-
 § 122 Absatz 3 angefügt am 5. November 2003.
 bis
 § 122 eingefügt am 23. Juni 2004.
 
+35
+
 125.12
-§ 123. 7. Anstände
-Das Obergericht hat allfällige Anstände über die Anwendung des alten
-oder neuen Rechts zu entscheiden.
-§ 124. 8. Bisher gewählte Beamte
-Für die bei Inkrafttreten im Amte stehenden Funktionäre gelten die Wählbarkeitsbestimmungen der bisherigen Gesetze.
-§ 125. 9. Änderung des Streitwertes
-Der Kantonsrat ist befugt, die in diesem Gesetz festgelegten Streitwerte in
-angemessenen Zeitabständen den Änderungen des Geldwertes anzupassen.
 § 126. 10. Inkrafttreten
 Dieses Gesetz tritt nach Annahme durch das Volk auf den vom Regierungs1
 rat zu bestimmenden Zeitpunkt in Kraft. )
@@ -2507,6 +2524,8 @@ ________________
 1
 
 )
+
+36
 
 Inkrafttreten der Änderungen vom:
 - 5. April 1981 am 1. Januar 1982;
@@ -2538,6 +2557,5 @@ gilt § 122;
 - 16. Mai 2006 am 1. Januar 2007;
 - 28. Juni 2006 am 1. Januar 2007;
 - 6. Dezember 2006 am 1. Mai 2007;
-- 31. Januar 2007 am 1. Juni 2007.
-
-35
+- 31. Januar 2007 am 1. Juni 2007;
+- 5. Dezember 2007 am 1. April 2008.
