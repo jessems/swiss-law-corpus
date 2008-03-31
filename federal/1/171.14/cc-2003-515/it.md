@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20031201-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 14 ottobre 2003)
+del 20 giugno 2003 (Stato 1° aprile 2008)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -40,6 +40,7 @@ che la Camera ha preso atto delle comunicazioni dei Cantoni relative
 all’elezione dei suoi membri, i neoeletti prestano giuramento o promessa solenne. I
 deputati rieletti senza interruzione del mandato sono dispensati dal giuramento o
 dalla promessa.
+
 2 All’atto del giuramento tutti i presenti in aula e sulle tribune si alzano.
 3 Il presidente invita il segretario della Camera a dar lettura della formula di giura-
 
@@ -99,11 +100,10 @@ d.
 rappresenta la Camera verso l’esterno.
 
 2 Se il presidente è impedito o, eccezionalmente, interviene nel merito, la presidenza
-
 è assunta dal primo o, in subordine, dal secondo vicepresidente.
 3 Se entrambi i vicepresidenti sono anch’essi impediti, la presidenza nella Camera è
-assunta, nell’ordine, da:
 
+assunta, nell’ordine, da:
 a.
 
 un deputato ex presidente; se i deputati ex presidenti sono più d’uno, da
@@ -125,6 +125,7 @@ svolgono assieme al presidente i compiti che la legge assegna al Consiglio di
 presidenza.
 
 5 Le decisioni del Consiglio di presidenza richiedono il consenso di almeno due
+
 membri.
 
 2
@@ -154,8 +155,7 @@ di uno scrutatore supplente;
 
 d.
 
-di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea
-federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
+di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
 non sono rappresentati nell’Ufficio secondo le lettere a–c.
 
 2 In seno all’Ufficio si applicano le norme procedurali previste per le commissioni.
@@ -199,18 +199,16 @@ stabilisce il piano annuale delle sedute delle commissioni;
 
 g.
 
-elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo
-diversa disposizione della legge;
+elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo diversa disposizione della legge;
 
 h.
 
-accerta il risultato di elezioni e votazioni; in caso di impedimento dello
-scrutatore e del suo supplente, il presidente può avvalersi della collaborazione di altri deputati;
+accerta il risultato di elezioni e votazioni; in caso di impedimento dello scrutatore e del suo supplente, il presidente può avvalersi della collaborazione di
+altri deputati;
 
 i.
 
-esamina se vi siano o se siano sorte incompatibilità secondo l’articolo 14
-lettere b–f LParl e se del caso propone alla Camera di accertarle;
+esamina se vi siano o se siano sorte incompatibilità secondo l’articolo 14 lettere b–f LParl e se del caso propone alla Camera di accertarle;
 
 j.
 
@@ -218,6 +216,7 @@ tratta le altre questioni concernenti l’organizzazione e la procedura della
 Camera.
 
 2 Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio
+
 sente i presidenti delle commissioni.
 
 3
@@ -227,6 +226,7 @@ sente i presidenti delle commissioni.
 Assemblea federale
 
 3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera
+
 g e propone di eleggere un altro deputato, la questione è sottoposta per decisione alla
 Camera.
 
@@ -248,11 +248,10 @@ Commissioni permanenti
 8. Commissione dei trasporti e delle telecomunicazioni (CTT),
 9. Commissione dell’economia e dei tributi (CET),
 10. Commissione delle istituzioni politiche (CIP),
-11. Commissione degli affari giuridici (CAG),
-12. Commissione delle costruzioni pubbliche (CCP).
-2 La Commissione delle costruzioni pubbliche consta di cinque membri; tutte le
+11. Commissione degli affari giuridici (CAG).
+12. ...3
+2 Le commissioni permanenti constano di 13 membri.4
 
-altre, di tredici.
 Art. 8
 
 Commissioni speciali
@@ -266,20 +265,28 @@ Delegazioni
 Salvo diversa disposizione di una legge o di un’ordinanza dell’Assemblea federale,
 alle delegazioni, permanenti e no, si applicano per analogia le disposizioni sulle
 commissioni della legge sul Parlamento e del presente regolamento.
+
+3
+4
+
+4
+
+Abrogato dal n. I della Dec. del CS del 20 mar. 2008 (RU 2008 1215;
+FF 2008 1585 1587).
+Nuovo testo giusta il n. I della Dec. del CS del 20 mar. 2008 (RU 2008 1215;
+FF 2008 1585 1587).
+
+Regolamento del Consiglio degli Stati
+
 Art. 10
+
+171.14
 
 Commissione del programma di legislatura
 
 Nella prima sessione di ogni legislatura è istituita una commissione speciale incaricata dell’esame preliminare del rapporto del Consiglio federale sul programma di
 legislatura.
-
-4
-
-Regolamento del Consiglio degli Stati
-
 Art. 11
-
-171.14
 
 Sottocommissioni
 
@@ -330,9 +337,9 @@ manenti è di due anni. L’immediata rielezione alla stessa funzione è esclusa
 3 La durata del mandato dei membri di una commissione speciale corrisponde a
 
 quella dell’attività della commissione medesima.
-4 In tutte le commissioni, i membri uscenti in corso di mandato sono immediata-
+4 In tutte le commissioni, i membri uscenti in corso di mandato sono immediatamen-
 
-mente sostituiti.
+te sostituiti.
 Art. 14
 
 Supplenza
@@ -340,6 +347,13 @@ Supplenza
 1 Un membro di una commissione può farsi sostituire a una seduta o a singoli giorni
 
 di seduta.
+
+5
+
+171.14
+
+Assemblea federale
+
 2 Se un membro di una commissione lascia il Consiglio degli Stati, il suo gruppo
 
 parlamentare può designare un subentrante fino all’attribuzione definitiva del seggio
@@ -352,12 +366,6 @@ indugio alla segreteria della commissione.
 membri della Commissione della gestione e delle commissioni parlamentari
 d’inchiesta e delle loro sottocommissioni non possono farsi sostituire.
 
-5
-
-171.14
-
-Assemblea federale
-
 5 Un membro di una sottocommissione può farsi sostituire solo da un membro della
 
 commissione plenaria.
@@ -369,11 +377,15 @@ Informazione del pubblico
 
 scritto o oralmente sui risultati sostanziali dei lavori della commissione.
 2 L’informazione verte di norma sulle decisioni più importanti, con indicazione dei
-rapporti di voto e degli argomenti principali sostenuti nelle deliberazioni.
-3 I partecipanti alla seduta devono astenersi dal rilasciare dichiarazioni prima dell’informazione ufficiale da parte della commissione.
-4 Rimangono confidenziali le informazioni sulla posizione assunta dai singoli partecipanti e su come essi hanno votato, eccetto ch’essi sottopongano alla Camera una
-proposta di minoranza.
 
+rapporti di voto e degli argomenti principali sostenuti nelle deliberazioni.
+3 I partecipanti alla seduta devono astenersi dal rilasciare dichiarazioni prima del-
+
+l’informazione ufficiale da parte della commissione.
+4 Rimangono confidenziali le informazioni sulla posizione assunta dai singoli parte-
+
+cipanti e su come essi hanno votato, eccetto ch’essi sottopongano alla Camera una
+proposta di minoranza.
 Art. 16
 
 Relazione alla Camera
@@ -381,9 +393,9 @@ Relazione alla Camera
 1 Per ogni oggetto in deliberazione la commissione designa un relatore che riferirà
 
 alla Camera sulle sue deliberazioni e proposte.
-2 La commissione
+2 La
 
-può presentare alla Camera un rapporto scritto. Un rapporto
+commissione può presentare alla Camera un rapporto scritto. Un rapporto
 scritto va in ogni caso presentato quando un altro documento esplicativo ufficiale
 non sia disponibile.
 
@@ -398,6 +410,9 @@ Esame preliminare
 1 Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati prelimi-
 
 narmente dalle commissioni di merito; sono eccettuati:
+
+6
+
 a.
 
 gli interventi parlamentari dei deputati;
@@ -410,6 +425,10 @@ c.
 
 le mozioni d’ordine;
 
+Regolamento del Consiglio degli Stati
+
+171.14
+
 d.
 
 le dichiarazioni del Consiglio federale;
@@ -419,17 +438,10 @@ e.
 gli altri oggetti in deliberazione designati dalla legge o dal presente regolamento.
 
 2 Le commissioni sentono i Cantoni, a loro richiesta, in merito all’applicabilità degli
-
 atti legislativi dell’Assemblea federale.
 3 Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la com-
 
 missione di merito o la Camera lo decide.
-6
-
-Regolamento del Consiglio degli Stati
-
-171.14
-
 4 Le domande di soppressione dell’immunità di un deputato o di un magistrato od
 
 altre richieste analoghe sono esaminate preliminarmente dalla Commissione degli
@@ -457,8 +469,8 @@ verificati dal presidente della Camera sotto il profilo della legalità formale.
 
 avviene soltanto a richiesta. Se la deliberazione concerne le due Camere, il presidente consulta il presidente del Consiglio nazionale.
 3 Se il presidente dichiara inammissibile un oggetto in deliberazione, l’autore può
-appellarsi all’Ufficio. La decisione dell’Ufficio è definitiva.
 
+appellarsi all’Ufficio. La decisione dell’Ufficio è definitiva.
 Art. 20
 
 Trasmissione alla Camera dei risultati dell’esame preliminare
@@ -470,10 +482,15 @@ federale devono essere trasmessi ai deputati il più tardi quattordici giorni pr
 trattazione in prima lettura nella Camera, ma in ogni caso almeno una settimana
 prima dell’inizio della sessione; sono eccettuati i progetti e disegni trattati dalle due
 Camere nella stessa sessione (art. 85 LParl).
-2 Se i documenti di cui al capoverso 1 non pervengono per
+2 Se i documenti di cui al capoverso 1 non pervengono per tempo ai deputati,
 
-tempo ai deputati,
 l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
+
+7
+
+171.14
+
+Assemblea federale
 
 Sezione 2: Oggetti in deliberazione e loro trattazione
 a. Iniziative parlamentari e interventi
@@ -483,14 +500,7 @@ Presentazione
 
 Un deputato può presentare per scritto un’iniziativa o un intervento durante una
 seduta della Camera.
-
-7
-
-171.14
-
 Art. 22
-
-Assemblea federale
 
 Motivazione
 
@@ -514,10 +524,11 @@ Trattazione nella Camera
 
 ordinaria successiva a quella in cui sono stati presentati.
 2 L’intervento parlamentare materialmente connesso a un oggetto pendente dinanzi
+
 alla Camera può essere trattato con esso.
 3 L’interpellante può dichiarare di essere o no soddisfatto della risposta data dal
-Consiglio federale.
 
+Consiglio federale.
 Art. 25
 
 Cofirmatari
@@ -525,8 +536,9 @@ Cofirmatari
 1 Le iniziative parlamentari e gli interventi possono essere firmati da più deputati.
 
 Ne è considerato autore il primo firmatario.
-2 L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirmatari.
+2 L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirma-
 
+tari.
 Art. 26
 
 Trattazione urgente
@@ -534,12 +546,9 @@ Trattazione urgente
 1 Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
 2 La dichiarazione d’urgenza compete all’Ufficio.
 3 Le interpellanze urgenti devono essere presentate il più tardi all’inizio della terza
+
 seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso
 della stessa sessione.
-4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
-
-della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
-della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
 
 8
 
@@ -547,21 +556,25 @@ Regolamento del Consiglio degli Stati
 
 171.14
 
+4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
+
+della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
+della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
 b. Dichiarazioni
 Art. 27
 
 Dichiarazioni del Consiglio degli Stati
 
-1 Su proposta scritta di un deputato o di una commissione, la Camera può fare
+1 Su proposta scritta di un deputato o di una commissione, la Camera può fare dichi-
 
-dichiarazioni su importanti avvenimenti o problemi concernenti la politica estera o la
+arazioni su importanti avvenimenti o problemi concernenti la politica estera o la
 politica interna.
 2 La Camera può decidere di aprire una discussione su un progetto di dichiarazione.
 
 Può accettare il progetto, respingerlo o rinviarlo alla commissione.
 3 Il progetto di dichiarazione è tolto dal ruolo se non viene trattato nella sessione in
-corso o in quella successiva.
 
+corso o in quella successiva.
 Art. 28
 
 Dichiarazioni del Consiglio federale
@@ -610,6 +623,12 @@ b.
 
 i nomi degli oratori;
 
+9
+
+171.14
+
+Assemblea federale
+
 c.
 
 le proposte;
@@ -617,12 +636,6 @@ le proposte;
 d.
 
 il risultato di votazioni ed elezioni;
-
-9
-
-171.14
-
-Assemblea federale
 
 e.
 
@@ -642,9 +655,7 @@ Il presidente accerta se la Camera è in numero legale:
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei
-deputati conformemente all’articolo 159 capoverso 3 della Costituzione
-federale3;
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale5;
 
 b.
 
@@ -655,8 +666,9 @@ Art. 32
 Presenza
 
 1 Il presidente apre la seduta. Dopo di che, si procede all’appello nominale.
-2 I deputati impediti di partecipare alla seduta ne informano possibilmente in anticipo il segretario della Camera.
+2 I deputati impediti di partecipare alla seduta ne informano possibilmente in antici-
 
+po il segretario della Camera.
 Art. 33 Abito decoroso
 Le persone presenti in aula vestono in modo decoroso.
 Art. 34
@@ -684,9 +696,8 @@ Art. 35
 Domanda e concessione della parola
 
 1 Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
-2 Chi intende prendere la parola si annuncia al presidente.
 
-3
+5
 
 10
 
@@ -696,6 +707,7 @@ Regolamento del Consiglio degli Stati
 
 171.14
 
+2 Chi intende prendere la parola si annuncia al presidente.
 3 Il presidente dà la parola nell’ordine seguente:
 
 a.
@@ -715,8 +727,8 @@ ai deputati.
 
 parola appena la chiedono.
 6 I deputati ricevono la parola indipendentemente dall’ordine in cui è stata chiesta
-allorché intendono presentare una mozione d’ordine o fare una dichiarazione personale.
 
+allorché intendono presentare una mozione d’ordine o fare una dichiarazione personale.
 Art. 36
 
 Dichiarazioni personali
@@ -738,10 +750,9 @@ Art. 38
 
 Proposte
 
-1 Le
+1 Le proposte vanno presentate per scritto al presidente, di norma prima della discus-
 
-proposte vanno presentate per scritto al presidente, di norma prima della
-discussione dell’oggetto in deliberazione cui si riferiscono.
+sione dell’oggetto in deliberazione cui si riferiscono.
 2 Il presidente verifica la legalità formale delle proposte pervenutegli.
 3 Le proposte sono sottoposte all’esame preliminare della commissione di merito se
 
@@ -755,20 +766,19 @@ Mozioni d’ordine
 
 dopo aver ascoltato una breve motivazione della proposta stessa e di un’eventuale
 controproposta.
-3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sotto-
+3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sottoposto a una nuova deliberazione.
 
-posto a una nuova deliberazione.
-Art. 40
-
-Chiusura della discussione
-
-Il presidente dichiara chiusa la discussione quando non è più chiesta la parola.
 11
 
 171.14
 
 Assemblea federale
 
+Art. 40
+
+Chiusura della discussione
+
+Il presidente dichiara chiusa la discussione quando non è più chiesta la parola.
 Art. 41
 
 Messa a punto del testo
@@ -792,10 +802,10 @@ Astensione dal voto e motivazione del voto
 
 1 Nessun deputato è obbligato a votare.
 2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
-disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale4, ogni deputato può motivare brevemente il suo voto o la
-sua astensione.
 
+disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
+della Costituzione federale6, ogni deputato può motivare brevemente il suo voto o la
+sua astensione.
 Art. 44
 
 Espressione del voto
@@ -810,8 +820,8 @@ Accertamento del risultato
 festo.
 2 I voti e le astensioni sono conteggiati in ogni caso:
 
-4
-5
+6
+7
 
 12
 
@@ -826,7 +836,7 @@ nelle votazioni finali;
 c.
 
 nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale5.
+conformemente all’articolo 159 capoverso 3 della Costituzione federale7.
 
 RS 101
 RS 101
@@ -902,7 +912,6 @@ accedere alle tribune in caso di forte affollamento.
 13
 
 171.14
-
 Art. 48
 
 Assemblea federale
@@ -915,9 +924,11 @@ ogni segno di approvazione o disapprovazione. Riprese e registrazioni visive o
 sonore sono permesse soltanto con l’autorizzazione dei Servizi del Parlamento.
 2 Il presidente fa allontanare dall’aula le persone non autorizzate ad accedervi.
 3 Il presidente fa allontanare dall’aula o dalla tribuna del pubblico anche le persone
+
 che, pur autorizzate ad accedervi benché non siano deputati, persistono, nonostante
 richiamo, a comportarsi in modo indecoroso o a turbare l’ordine.
 4 Se l’ordine in aula o sulle tribune non può essere ripristinato immediatamente, il
+
 presidente sospende la seduta.
 
 Capitolo 5: Disposizioni finali
@@ -925,7 +936,7 @@ Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 19866 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 19868 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -933,7 +944,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-6
+8
 
 14
 
