@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "rm"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/51280/rm"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/51282/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ ils custs per l'assistenza dals uffants ordaifer la famiglia.
 
 Art.
 
-3
+3 4
 
 Basegn fundamental
 
@@ -69,31 +69,31 @@ Il basegn fundamental per ils custs da viver d'ina famiglia vegn calculà tenor 
 commembers da famiglia ed importa per:
 1 persuna
 
-fr. 982.–
+fr. 989.–
 
 2 persunas
 
-fr. 1 503.–
+fr. 1 514.–
 
 3 persunas
 
-fr. 1 827.–
+fr. 1 840.–
 
 4 persunas
 
-fr. 2 101.–
+fr. 2 116.–
 
 5 persunas
 
-fr. 2 376.–
+fr. 2 393.–
 
 per mintga ulteriura persuna
 
-fr. 275.–
+fr. 277.–
 
 Art.
 
-4
+4 5
 
 Basegn cumplementar
 
@@ -101,27 +101,27 @@ Per finanziar ils custs che surpassan il basegn fundamental vegn fixà in basegn
 dumber da commembras e da commembers da famiglia e che importa per:
 1 persuna
 
-fr. 233.–
+fr. 235.–
 
 2 persunas
 
-fr. 438.–
+fr. 441.–
 
 3 persunas
 
-fr. 591.–
+fr. 595.–
 
 4 persunas
 
-fr. 744.–
+fr. 749.–
 
 5 persunas
 
-fr. 847.–
+fr. 853.–
 
 per mintga ulteriura persuna
 
-fr. 102.–
+fr. 103.–
 
 Art.
 
@@ -132,7 +132,6 @@ Fixaziun dals custs da locaziun
 1 Per calcular ils bains necessaris per viver sto vegnir resguardà il tschains da locaziun effectiv per in'abitaziun che
 
 correspunda a la grondezza dal tegnairchasa da la famiglia.
-
 2 Sch'il contract da locaziun cuntegna in tschains da locaziun ch'è evidentamain memia bass, vegn fixà in tschains da
 
 locaziun d'usit local che correspunda a la grondezza da l'object da locaziun.
@@ -201,3 +200,11 @@ DG 110.100
 3
 
 CS 823.21
+
+4
+
+versiun tenor CR 11 da mars 2008; entrà en vigur il 11 d'avrigl 2008
+
+5
+
+versiun tenor CR dals 11 da mars 2008; entrà en vigur il 1. d'avrigl 2008
