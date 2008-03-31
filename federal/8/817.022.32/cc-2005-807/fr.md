@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20060101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’addition de substances essentielles
 ou physiologiquement utiles aux denrées alimentaires
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 18, al. 2, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -23,27 +23,32 @@ Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance définit les conditions s’appliquant à l’addition de substan-
+1 La présente ordonnance définit les conditions s’appliquant à l’addition de sub-
 
-ces essentielles ou physiologiquement utiles telles que vitamines ou sels minéraux
-aux denrées alimentaires, ainsi que les modalités d’étiquetage et de publicité qui s’y
-rapportent.
+stances essentielles ou physiologiquement utiles telles que vitamines, sels minéraux
+et autres substances aux denrées alimentaires, ainsi que les modalités d’étiquetage et
+de publicité qui s’y rapportent.2
 2 L’utilisation de substances essentielles ou physiologiquement utiles à titre d’addi-
 
 tifs est régie par les dispositions de l’ordonnance du 23 novembre 2005 sur les
-additifs2.
-Art. 2
+additifs3.
+Art. 24
 
-Principe
+Adjonctions admises et non admises
 
-1 Les vitamines et les sels minéraux énumérés à l’annexe 1 peuvent être ajoutés aux
+1 Les vitamines, sels minéraux et autres substances énumérés à l’annexe 1 peuvent
 
-denrées alimentaires dans le but d’en maintenir ou d’en améliorer la valeur nutritive
-ou pour des raisons de santé publique.
-2 Les associations de vitamines et de sels minéraux énumérés à l’annexe 2 sont
+être ajoutés aux denrées alimentaires dans le but d’en maintenir ou d’en améliorer la
+valeur nutritive ou pour des raisons de santé publique.
+2 Les
 
-admises.
-3 Les dispositions spécifiques s’appliquant aux diverses catégories de denrées ali-
+associations de vitamines, sels minéraux et autres substances énumérés à
+l’annexe 2 sont admises.
+
+3 Des vitamines, sels minéraux et autres substances ne peuvent être ajoutés aux
+
+denrées alimentaires énumérées à l’annexe 4.
+4 Les dispositions spécifiques s'appliquant aux diverses catégories de denrées ali-
 
 mentaires sont réservées.
 Art. 3
@@ -52,12 +57,16 @@ Quantités maximales admises
 
 L’adjonction des substances doit être calculée de telle manière que la ration quotidienne fixée à l’annexe 3 n’excède pas l’apport journalier recommandé pour les
 adultes selon l’annexe 1.
-
 RO 2005 6345
 1
 RS 817.02
 2
-RS 817.022.31
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+3
+[RO 2005 6191. RO 2007 2997 art. 7]. Voir actuellement l'O du 22 juin 2007
+(RS 817.022.31).
+4
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 
 1
 
@@ -97,13 +106,43 @@ Etiquetage
 1 Toute addition de substances essentielles ou physiologiquement utiles à une denrée
 
 alimentaire doit être signalée dans la liste des ingrédients de la denrée alimentaire.
-2 La teneur en vitamines déclarée ne doit pas être supérieure à l’apport journalier
+1bis Les denrées alimentaires auxquelles ont été ajoutés des vitamines, des sels miné-
 
-recommandé, même en cas de surdosage au sens de l’art. 4.
-3 Dans le cas des aliments spéciaux et des compléments alimentaires, l’étiquetage
+raux ou d’autres substances doivent obligatoirement porter un étiquetage nutritionnel
+au sens des art. 22 à 29 de l’ordonnance du DFI du 23 novembre 2005 sur
+l’étiquetage et la publicité des denrées alimentaires5. Fait exception l'utilisation de
+sel comestible/sel de cuisine/sel iodé ou de sel comestible/sel de cuisine/sel fluoré.6
+2 La
 
-doit mentionner la teneur en vitamines au terme du délai de conservation.
-4 Le sel iodé ou fluoré doit être déclaré comme tel.
+teneur en vitamines déclarée ne peut être supérieure à l’apport journalier
+recommandé dans la ration journalière, même en cas de surdosage au sens de l’art.
+4.7
+
+3 Dans le cas des aliments d’appoint et des compléments alimentaires, l’étiquetage
+
+doit mentionner la teneur en vitamines au terme du délai de conservation.8
+4 Le sel comestible iodé ou fluoré doit être désigné par la mention «Sel comesti-
+
+ble/Sel de cuisine/Sel iodé» ou «Sel comestible/Sel de cuisine/Sel fluoré».9
+
+5
+6
+7
+8
+9
+
+2
+
+RS 817.022.21
+Introduit par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+
+Addition de substances essentielles ou physiologiquement utiles
+
+817.022.32
+
 5 Pour le sel comestible, les mentions suivantes sont admises:
 
 a.
@@ -130,25 +169,27 @@ et la publicité correspondante.
 3 La procédure d’autorisation, la durée de l’autorisation et sa révocation sont régies
 
 par analogie par les art. 5, al. 3 et 4, et art. 6, al. 1, 2 et 4, ODAlOUs.
-
-2
-
-Addition de substances essentielles ou physiologiquement utiles
-
-Art. 8
-
-817.022.32
+Art. 810
 
 Modification des annexes
 
-L’OFSP adapte régulièrement les annexes de la présente ordonnance selon
-l’évolution des connaissances scientifiques et techniques et des législations des
-principaux partenaires commerciaux de la Suisse.
+L’OFSP adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse. Il tient compte dans ce cadre des décisions de l’Autorité européenne de sécurité des aliments (EFSA).
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+Disposition transitoire de la modification du 7 mars 200811
+Les denrées alimentaires non conformes aux prescriptions énoncées dans la modification du 7 mars 2008 de la présente ordonnnace peuvent être importées, fabriquées
+et étiquetées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être remises
+au consommateur jusqu’à épuisement des stocks.
+
+10
+11
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1049).
+RO 2008 1049
 
 3
 
@@ -156,16 +197,17 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 1
+Annexe 112
 (art. 2, al. 1, art. 3)
 
-Vitamines et sels minéraux admis,
+Vitamines, sels minéraux et autres substances admis,
 apports journaliers recommandés pour les adultes
-Nutriments
+Substance
 
 Apport journalier
 recommandé aux adultes
 
+Vitamines
 Vitamine A
 β-carotène (provitamine A)
 Vitamine D
@@ -173,20 +215,13 @@ Vitamine E
 Vitamine C
 Vitamine K
 Vitamine B1 (Thiamine)
-Vitamine B2 (Riboflavine)
+Vitamin B2 (Riboflavine)
 Niacine (vitamine PP)
 Vitamine B6
 Acide folique/folacine
 Vitamine B12
 Biotine
 Acide pantothénique
-Calcium
-Phosphore
-Fer
-Magnésium
-Zinc
-Iode
-Sélénium
 
 800 μg
 4,8 mg
@@ -202,23 +237,61 @@ Sélénium
 1 μg
 150 μg
 6 mg
-800 mg
-800 mg
-14 mg
-300 mg
-15 mg
-150 μg
-50 μg
+
+Sels minéraux
+Calcium
+Phosphore
+Fer
+Magnésium
+Zinc
+Iode
+Sélénium
+
+800
+800
+14
+300
+15
+150
+50
+
+Autres substances
+Acides gras:
+Acide linoléique
+6,0
+Acide alpha-linolénique
+1,2
+Acides gras oméga-3
+1,7
+Acide eicosapentanoïque et acide docosa- 0,5
+hexanoïque réunis (EPA + DHA)
+12
 
 4
+
+mg
+mg
+mg
+mg
+mg
+μg
+μg
+
+g
+g
+g
+g
+
+Nouvelle teneur selon le ch. III al. 1 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 
 Addition de substances essentielles ou physiologiquement utiles
 
 817.022.32
-Annexe 2
+Annexe 213
 (art. 2, al. 2)
 
-Associations admises de vitamines et de sels minéraux
+Associations admises de vitamines, sels minéraux et
+autres substances
 Catégorie 1: Vitamines
 Vitamine A
 Rétinol
@@ -226,15 +299,14 @@ Acétate de rétinyl
 Palmitate de rétinyl
 Bêta-carotène
 Vitamine D
-Vitamine D3 (= cholécalciférol)
-Vitamine D2 (= ergocalciférol)
+Vitamine D3 (cholécalciférol)
+Vitamine D2 (ergocalciférol)
 Vitamine E
 D-alpha-tocophérol
 DL-alpha-tocophérol
 Acétate de D-alpha-tocophérol
 Acétate de DL-alpha-tocophérol
 Succinate acide de D-alpha-tocophérol
-Succinate de D-alpha-tocophéryl polyéthylène glycol 1000
 Vitamine K
 Phylloquinone (phytoménadione)
 Vitamine B1
@@ -246,14 +318,18 @@ Riboflavine-5-phosphate de sodium
 Niacine
 Acide nicotinique
 Nicotinamide
-Acide pantothénique
-D-pantothénate de calcium
-D-pantothénate de sodium
-D-pantothénol
+
+13
+
+Nouvelle teneur selon le ch. III al. 1 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
 
 5
 
 817.022.32
+Acide pantothénique
+D-pantothénate de calcium
+D-pantothénate de sodium
+D-panthénol
 Vitamine B6
 Chlorhydrate de pyridoxine
 Pyridoxine-5-phosphate
@@ -269,7 +345,7 @@ Vitamine C
 Acide L-ascorbique
 L-ascorbate de sodium
 L-ascorbate de calcium
-Ascorbate de potassium
+L-ascorbate de potassium
 L-ascorbyl 6-palmitate
 
 Catégorie 2: Sels minéraux
@@ -283,16 +359,8 @@ Lactate
 Orthophosphates
 Hydroxyde
 Oxyde
-Chélate d’acides aminés
-Pidolate
-Magnésium
-Acétate
-Carbonate
-Chlorure
-Citrates
-Gluconate
-Glycérophosphate
-Orthophosphates
+Sulfate
+
 6
 
 Denrées alimentaires et divers objets usuels
@@ -301,12 +369,18 @@ Addition de substances essentielles ou physiologiquement utiles
 
 817.022.32
 
+Magnésium
+Acétate
+Carbonate
+Chlorure
+Citrates
+Gluconate
+Glycérophosphate
+Orthophosphates
 Lactate
 Hydroxyde
 Oxyde
 Sulfate
-Chélate d’acides aminés
-Pidolate
 Fer
 Carbonate de fer
 Citrate de fer
@@ -319,9 +393,6 @@ Sulfate de fer
 Diphosphate de fer (pyrophosphate de fer)
 Saccharate de fer
 Fer élémentaire (carbonylé + électrolytique + réduit à l’hydrogène)
-Hydroxyde ferreux
-Pidolate ferreux
-Chélate d’acides aminés
 Iode
 Iodure de potassium
 Iodate de potassium
@@ -336,18 +407,27 @@ Lactate
 Oxyde
 Carbonate
 Sulfate
-Chélate d’acides aminés
-Sélénium
-Sélénate de sodium
-Hydrogénosélénite de sodium
-Sélénite de sodium
-Levure enrichie
 
 7
 
 817.022.32
+Sélénium
+Sélénate de sodium
+Hydrogénosélénite de sodium
+
+Catégorie 3: Autres substances
+Acides gras
+Huiles végétales
+Huiles de poisson
+Huiles d’algue
+
+8
 
 Denrées alimentaires et divers objets usuels
+
+817.022.32
+
+Addition de substances essentielles ou physiologiquement utiles
 
 Annexe 3
 (art. 3)
@@ -389,9 +469,6 @@ analogues
 50
 30
 10
-
-8
-
 30
 100
 40
@@ -409,3 +486,31 @@ analogues
 150
 25
 300
+
+9
+
+817.022.32
+
+Denrées alimentaires et divers objets usuels
+
+Annexe 414
+(art. 2, al. 3)
+
+Liste des denrées alimentaires ne pouvant faire l’objet d’une
+addition de vitamines, de sels minéraux ou d’autres substances
+Les denrées alimentaires énumérées ci-après ne peuvent faire l’objet d’une addition
+de vitamines, de sels minéraux ou d’autres substances:
+
+14
+
+10
+
+1.
+
+fruits, légumes, viande, y compris volaille, et poisson;
+
+2.
+
+boissons titrant plus de 1,2 % en volume d’alcool.
+
+Introduite par le ch. III al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1049).
