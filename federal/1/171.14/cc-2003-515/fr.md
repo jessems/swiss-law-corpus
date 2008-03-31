@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20031201-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -251,18 +251,18 @@ Commissions permanentes
 
 1 Le conseil compte les commissions permanentes suivantes:
 
-1. Commission des finances (CdF);
-2. Commission de gestion (CdG);
-3. Commission de politique extérieure (CPE);
-4. Commission de la science, de l’éducation et de la culture (CSEC);
-5. Commission de la sécurité sociale et de la santé publique (CSSS);
+1. Commission des finances (CdF),
+2. Commission de gestion (CdG),
+3. Commission de politique extérieure (CPE),
+4. Commission de la science, de l’éducation et de la culture (CSEC),
+5. Commission de la sécurité sociale et de la santé publique (CSSS),
 6. Commission de l’environnement, de l’aménagement du territoire et de
-l’énergie (CEATE);
-7. Commission de la politique de sécurité (CPS);
-8. Commission des transports et des télécommunications (CTT);
-9. Commission de l’économie et des redevances (CER);
-10. Commission des institutions politiques (CIP);
-11. Commission des affaires juridiques (CAJ);
+l’énergie (CEATE),
+7. Commission de la politique de sécurité (CPS),
+8. Commission des transports et des télécommunications (CTT),
+9. Commission de l’économie et des redevances (CER),
+10. Commission des institutions politiques (CIP),
+11. Commission des affaires juridiques (CAJ),
 12. ...3
 2 Chaque commission permanente est composée de treize membres.4
 
@@ -778,19 +778,18 @@ Motion d’ordre
 1 Lorsqu’une motion d’ordre est déposée, le conseil l’examine généralement sur-le-
 
 champ.
+2 Lorsqu’une proposition de renvoi est déposée, le conseil se prononce sans discus-
 
+sion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de les développer brièvement.
 11
 
 171.14
 
 Assemblée fédérale
 
-2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
+3 Lorsque le conseil approuve une proposition de renvoi, il réexamine l’article ou le
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.6
-3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
-
-le chapitre concerné. 7
+chapitre concerné.
 Art. 40
 
 Clôture de la discussion
@@ -823,7 +822,7 @@ Abstention et motivation du vote
 
 avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
 vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution8.
+députés, conformément à l’art. 159, al. 3, de la Constitution6.
 Art. 44
 
 Mode de scrutin
@@ -836,22 +835,11 @@ Détermination du résultat
 1 Lorsque le résultat d’un vote est évident, il n’est pas nécessaire de procéder au dé-
 
 nombrement des voix.
+2 Les voix et les abstentions sont toujours comptées:
 
 6
-7
-8
 
 12
-
-RO 2009 6919
-RO 2009 6919
-RS 101
-
-Règlement du Conseil des Etats
-
-171.14
-
-2 Les voix et les abstentions sont toujours comptées:
 
 a.
 
@@ -861,11 +849,17 @@ b.
 
 lorsqu’il s’agit d’un vote final;
 
+RS 101
+
+Règlement du Conseil des Etats
+
 c.
+
+171.14
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution9.
+la Constitution7.
 
 Art. 46
 
@@ -926,7 +920,8 @@ nes qui leur sont réservées.
 
 salle du conseil et aux salles adjacentes est réservé aux personnes visées à al. 1, let. a
 à d. Les tribunes sont évacuées.
-9
+
+7
 
 RS 101
 
@@ -966,7 +961,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 198610 est abrogé.
+Le règlement du Conseil des Etats du 24 septembre 19868 est abrogé.
 Art. 50
 
 Entrée en vigueur
@@ -974,7 +969,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-10
+8
 
 14
 
