@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2007-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20070425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20070425-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19941
 Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995
 In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 1. Oktober 2007)
+(Stand am 1. April 2008)
 
 Die Vertragsparteien –
 in der Erkenntnis, dass wildlebende Tiere in ihren zahlreichen Erscheinungsformen
@@ -1251,7 +1251,7 @@ Danaus plexippus
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 1. Oktober 200711
+Geltungsbereich am 1. April 200811
 Vertragsstaaten
 
 Ratifikation
@@ -1280,7 +1280,7 @@ China*
 Hongkong
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemarka*
 Deutschland
 Dschibuti
@@ -1298,7 +1298,7 @@ Guinea
 Guinea-Bissau
 Honduras
 Indien
-Irland
+Iran
 
 11. Februar
 1982
@@ -1309,7 +1309,7 @@ Irland
 28. April
 2006 B
 4. Juli
-2007
+2007 B
 10. Oktober
 1991 B
 26. Juni
@@ -1356,7 +1356,7 @@ Irland
 8. Mai
 2006 B
 25. Mai
-2007
+2007 B
 7. Januar
 2003
 5. August
@@ -1405,8 +1405,7 @@ Irland
 2007 B
 4. Mai
 1982
-5. August
-1983
+13. November 2007 B
 
 1. November 1983
 1. Januar
@@ -1427,14 +1426,15 @@ Irland
 1. April
 2007
 1. November 1983
-1. November 1983
+1. Februar
+2008
 
 11
 
 22
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http:// http://www.eda.admin.ch/vertraege).
 
 0.451.46
 
@@ -1449,6 +1449,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Irland
 Israel
 Italien
 Jordanien
@@ -1459,6 +1460,7 @@ Kenia
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Kroatien
+Kuba
 Lettland
 Liberia
 Libyen
@@ -1482,6 +1484,7 @@ Nigeria
 Norwegen*
 Österreich
 Pakistan
+Palau
 Panama
 Paraguay
 Peru
@@ -1490,10 +1493,9 @@ Polen
 Portugal
 Ruanda
 Rumänien
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
 
+5. August
+1983
 17. Mai
 1983 B
 26. August
@@ -1512,6 +1514,7 @@ Saudi-Arabien
 1990 B
 17. Juli
 2000 B
+6. November 2007 B
 26. April
 1999 B
 13. August
@@ -1556,6 +1559,7 @@ Saudi-Arabien
 28. März
 2005 B
 22. September 1987 B
+20. November 2007 B
 20. Februar
 1989 B
 23. Oktober
@@ -1571,12 +1575,8 @@ Saudi-Arabien
 2004 B
 14. April
 1998 B
-31. August
-2005 B
-22. Juli
-2001 B
-17. Dezember 1990 B
 
+1. November 1983
 1. November 1983
 1. November 1983
 1. März
@@ -1593,6 +1593,8 @@ Saudi-Arabien
 1. September 1990
 1. Oktober
 2000
+1. Februar
+2008
 1. Juli
 1999
 1. Dezember 2004
@@ -1628,6 +1630,8 @@ Saudi-Arabien
 1. Juli
 2005
 1. Dezember 1987
+1. Februar
+2008
 1. Mai
 1989
 1. Januar
@@ -1643,10 +1647,6 @@ Saudi-Arabien
 2005
 1. Juli
 1998
-1. November 2005
-1. Dezember 2001
-1. März
-1991
 23
 
 0.451.46
@@ -1662,9 +1662,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Slowakei
 Slowenien
@@ -1688,12 +1692,18 @@ Vereinigtes Königreich*
 Insel Man
 Zypern
 
+31. August
+2005 B
+22. Juli
+2001 B
+17. Dezember 1990 B
 9. Juni
 1983
 7. April
 1995 B
 18. März
 1988 B
+11. Dezember 2007
 4. Februar
 2005 B
 14. Dezember 1994 B
@@ -1733,11 +1743,17 @@ Zypern
 2. August
 2001
 
+1. November 2005
+1. Dezember 2001
+1. März
+1991
 1. November 1983
 1. Juli
 1995
 1. Juni
 1988
+1. März
+2008
 1. August
 2005
 1. März
@@ -1777,10 +1793,12 @@ Zypern
 
 *
 
+a
+
+24
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Übereinkommen gilt nicht für Grönland und Färöer.
-
-24
+Das Übereinkommen gilt nicht für Grönland und Färöer.
