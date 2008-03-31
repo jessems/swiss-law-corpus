@@ -4,8 +4,8 @@ sr: "817.022.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/807"
 title: "Ordinanza del DFI del 23 novembre 2005 sull'aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20060101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/807/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-807-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sull’aggiunta di sostanze essenziali o fisiologicamente utili
 a derrate alimentari
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -22,68 +22,60 @@ alimentari e gli oggetti d’uso (ODerr),
 ordina:
 
 Art. 1
-
 Oggetto e campo d’applicazione
-
-1 La presente ordinanza disciplina l’aggiunta di sostanze essenziali o fisiologica-
-
-mente utili come vitamine o sali minerali a derrate alimentari nonché la loro caratterizzazione e le menzioni pubblicitarie.
+1 La presente ordinanza disciplina l’aggiunta alle derrate alimentari di sostanze
+essenziali o fisiologica-mente utili come vitamine, sali minerali e altre sostanze,
+nonché la loro caratterizzazione e le menzioni pubblicitarie.2
 2 Per l’utilizzo di sostanze essenziali o fisiologicamente utili come additivi sono
-
-applicabili le disposizioni dell’ordinanza del 23 novembre 20052 sugli additivi.
-Art. 2
-
-Principio
-
+applicabili le disposizioni dell’ordinanza del 23 novembre 20053 sugli additivi.
+Aggiunte permesse e vietate
+Art. 24
 1 Per conservare o migliorare il valore nutritivo oppure per tutelare la salute della
-
-popolazione, è permesso aggiungere alle derrate alimentari le vitamine e i sali minerali che figurano nell’allegato 1.
-2 Sono ammessi i composti di vitamine e sali minerali secondo l’allegato 2.
-3 Sono fatte salve le disposizioni relative alle singole derrate alimentari.
-
+popolazione, è permesso aggiungere alle derrate alimentari le vitamine, i sali minerali e le altre sostanze che figurano nell’allegato 1.
+2 Sono ammessi i composti di vitamine, sali minerali e altre sostanze secondo
+l’allegato 2.
+3 È vietato aggiungere vitamine, sali minerali e altre sostanze alle derrate alimentari
+che figurano nell’allegato 4.
+4 Sono fatte salve le disposizioni concernenti le singole derrate alimentari.
 Art. 3
-
 Quantità massima ammessa
-
 L’aggiunta di sostanze deve essere dosata in modo che la dose giornaliera raccomandata per gli adulti secondo l’allegato 1 non sia superata nella razione giornaliera
 secondo l’allegato 3.
 Art. 4
-
 Dosaggio in eccesso
-
 Affinché sia possibile compensare le perdite di vitamine durante il deposito, il tenore
 iniziale di ogni vitamina nella razione giornaliera può essere al massimo del 300 per
 cento della dose giornaliera raccomandata. Per la vitamina A è permesso solo un
-dosaggio in eccesso fino al 200 per cento della dose giornaliera raccomandata, per la
-vitamina D fino al 150 per cento della dose giornaliera raccomandata.
 
 RU 2005 6345
 1
 RS 817.02
 2
-RS 817.022.31
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+3
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l'O del DFI del 22 giu. 2007 sugli
+additivi ammessi nelle derrate alimentari (RS 817.022.31).
+4
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
 1
 
 817.022.32
-Art. 5
 
 Derrate alimentari e oggetti d'uso
 
+dosaggio in eccesso fino al 200 per cento della dose giornaliera raccomandata, per la
+vitamina D fino al 150 per cento della dose giornaliera raccomandata.
+Art. 5
 Aggiunte al sale commestibile e all’acqua potabile
-
 1 Al sale commestibile possono essere aggiunti fluoruri, ioduri o iodati, sempre che
-
 ciò sia indicato per motivi di salute pubblica.
 2 Il sale commestibile cui sono aggiunti fluoruri, ioduri o iodati deve contenere
-
 250 mg di fluoruro, calcolato come fluoro, o 20–30 mg di ioduro o iodato, calcolato
 come iodio, per kg.
-3 All’acqua potabile possono essere aggiunti fluoruri, sempre che ciò sia indicato per
-
-motivi di salute pubblica.
+3 All’acqua potabile possono essere aggiunti fluoruri, sempre che ciò sia indicato
+per motivi di salute pubblica.
 4 L’acqua potabile cui sono stati aggiunti fluoruri può contenere al massimo 1 mg di
-
 fluoruro per litro, calcolato come fluoro.
 Art. 6
 
@@ -92,14 +84,27 @@ Caratterizzazione
 1 Nell’elenco degli ingredienti della derrata alimentare deve essere indicata l’aggiun-
 
 ta di sostanze essenziali o fisiologicamente utili a derrate alimentari.
-2 Il tenore di vitamine riportato non può essere superiore alla dose giornaliera rac-
+1bis Le derrate alimentari alle quali sono aggiunti vitamine, sali minerali o altre
 
-comandata, anche in caso di dosaggio eccessivo secondo l’articolo 4.
+sostanze devono obbligatoriamente recare una caratterizzazione del valore nutritivo
+conformemente agli articoli 22–29 dell’ordinanza del DFI del 23 novembre 20055
+sulla caratterizzazione e la pubblicità delle derrate alimentari. È eccettuato l’utilizzo
+di sale commestibile, sale da cucina o sale iodato oppure di sale commestibile, sale
+da cucina o sale fluorato.6
+2 Il tenore di vitamine indicato non può essere superiore alla dose giornaliera raccomandata nella razione giornaliera, anche nel caso di un dosaggio in eccesso secondo
+l’articolo 4.7
 3 Per quanto concerne gli alimenti di complemento e gli integratori alimentari, deve
-
 essere indicato il tenore di vitamine alla fine del termine di conservabilità.
-4 Il sale da cucina iodato o fluorato deve essere designato come tale.
+4 Il sale commestibile iodato o fluorato deve essere designato come «sale commestibile/sale da cucina/sale iodato» oppure come «sale commestibile/sale da cucina/sale
+fluorato».8
 5 Per quanto riguarda il sale da cucina sono ammesse le seguenti indicazioni:
+
+5
+6
+7
+8
+
+2
 
 a.
 
@@ -110,38 +115,44 @@ b.
 
 per il sale da cucina fluorato: «Il fluoro agisce contro la carie dentale».
 
-Art. 7
-
-Autorizzazione di sostanze in singoli casi
-
-1 L’Ufficio federale della sanità pubblica (UFSP) può autorizzare su richiesta ulte-
-
-riori sostanze essenziali o fisiologicamente utili oltre a quelle menzionate nell’allegato 1.
-2 L’UFSP verifica l’ineccepibilità per la salute, l’idoneità allo scopo, la caratterizza-
-
-zione e le menzioni pubblicitarie degli additivi in questione.
-3 Per la procedura di autorizzazione si applicano per analogia gli articoli 5 capover-
-
-si 3 e 4 e articolo 6 capoversi 1, 2 e 4 ODerr.
-Art. 8
-
-Adeguamento degli allegati
-
-L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato della
-scienza e della tecnica, nonché al diritto dei più importanti partner commerciali della
-Svizzera.
-
-2
+RS 817.022.21
+Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
 Aggiunta di sostanze essenziali o fisiologicamente utili
 
-Art. 9
-
 817.022.32
 
+Art. 7
+Autorizzazione di sostanze in singoli casi
+1 L’Ufficio federale della sanità pubblica (UFSP) può autorizzare su richiesta ulteriori sostanze essenziali o fisiologicamente utili oltre a quelle menzionate nell’allegato 1.
+2 L’UFSP verifica l’ineccepibilità per la salute, l’idoneità allo scopo, la caratterizzazione e le menzioni pubblicitarie delle aggiunte in questione.9
+3 Per la procedura di autorizzazione si applicano per analogia gli articoli 5 capoversi 3 e 4 e 6 capoversi 1, 2 e 4 ODerr.10
+Art. 811
+Adeguamento degli allegati
+L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato della
+scienza e della tecnica, nonché al diritto dei più importanti partner commerciali della
+Svizzera. A tal fine tiene conto delle decisioni dell’Autorità europea per la sicurezza
+alimentare (European Food Safety Authority, EFSA).
+Art. 9
 Entrata in vigore
-
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+Disposizione transitoria della modifica del 7 marzo 200812
+Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto
+anteriore fino al 31 marzo 2010. Possono essere consegnate ai consumatori fino a
+esaurimento delle scorte.
+
+9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+RU 2008 1049
 
 3
 
@@ -149,17 +160,19 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1
-(art. 2 cpv. 1, art. 3)
+Allegato 113
+(art. 2 cpv. 1 e art. 3)
 
-Vitamine e sali minerali ammessi e dosi giornaliere
-raccomandate per adulti
+Vitamine, sali minerali e altre sostanze ammessi
+e dosi giornaliere raccomandate per adulti
 Sostanza
 
-Dose giornaliera raccomandata per adulti
+Dose giornaliera
+raccomandata per adulti
 
+Vitamine
 Vitamina A
-β- carotene (provitamina A)
+Β-Carotene (provitamina A)
 Vitamina D
 Vitamina E
 Vitamina C
@@ -172,13 +185,6 @@ Acido folico/folacina
 Vitamina B12
 Biotina
 Acido pantotenico
-Calcio
-Fosforo
-Ferro
-Magnesio
-Zinco
-Iodio
-Selenio
 
 800 μg
 4,8 mg
@@ -194,23 +200,61 @@ Selenio
 1 μg
 150 μg
 6 mg
-800 mg
-800 mg
-14 mg
-300 mg
-15 mg
-150 μg
-50 μg
+
+Sali minerali
+Calcio
+Fosforo
+Ferro
+Magnesio
+Zinco
+Iodio
+Selenio
+
+800
+800
+14
+300
+15
+150
+50
+
+Altre sostanze
+Acidi grassi:
+Acido linoleico
+6.0
+Acido alfalinoleico
+1,2
+Acidi grassi omega-3
+1,7
+Somma dell’acido eicosapentaenoico e
+0,5
+dell’acido docosaesaenoico (EPA + DHA)
+13
 
 4
+
+mg
+mg
+mg
+mg
+mg
+μg
+μg
+
+g
+g
+g
+g
+
+Nuovo testo giusta il n. III cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
 Aggiunta di sostanze essenziali o fisiologicamente utili
 
 817.022.32
-Allegato 2
+Allegato 214
 (art. 2 cpv. 2)
 
-Composti di vitamine e di sali minerali ammessi
+Composti ammessi di vitamine, sali minerali e altre sostanze
 Categoria 1: Vitamine
 Vitamina A
 Retinolo
@@ -218,15 +262,14 @@ Acetato di retinile
 Palmitato di retinile
 Beta-carotene
 Vitamina D
-Vitamina D3 (= colecalciferolo)
-Vitamina D2 (= ergocalciferolo)
+Vitamina D3 (colecalciferolo)
+Vitamina D2 (ergocalciferolo)
 Vitamina E
 D-alfa-tocoferolo
 DL-alfa-tocoferolo
 D-alfa-tocoferilacetato
 DL-alfa-tocoferilacetato
 D-alfa-tocoferil succinato
-D-alfa-tocoferil polietilenglicol-1000 succinato
 Vitamina K
 Fillochinone (fitomenadione)
 Vitamina B1
@@ -239,15 +282,18 @@ Niacina
 Acido nicotinico
 Nicotinamide
 Acido pantotenico
-D-Pantotenato di calcio
-D-Pantotenato di sodio
+D-pantotenato di calcio
+D-pantotenato di sodio
 Dexpantenolo
+Vitamina B6
+Piridossina cloridrato
+14
+
+Nuovo testo giusta il n. III cpv. 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
 
 5
 
 817.022.32
-Vitamina B6
-Piridossina cloridrato
 Piridossina-5’-fosfato
 Dipalmitato di piridossina
 Acido folico
@@ -256,15 +302,15 @@ Vitamina B12
 Cianocobalamina
 Idrossocobalamina
 Biotina
-D-Biotina
+D-biotina
 Vitamina C
 Acido L-ascorbico
-L-Ascorbato di sodio
-L-Ascorbato di calcio
-Ascorbato di potassio
-6-palmitoil-L-ascorbico
+L-ascorbato di sodio
+L-ascorbato di calcio
+L-ascorbato di potassio
+6-palmitato di L-ascorbile
 
-Categoria 2: sali minerali
+Categoria 2: Sali minerali
 Calcio
 Carbonato
 Cloruro
@@ -275,16 +321,20 @@ Lattato
 Sali dell’acido ortofosforico
 Idrossido
 Ossido
-Amminoacido chelato
-Pidolato
+Solfato
 Magnesio
 Acetato
 Carbonato
 Cloruro
-Sali di acido citrico
+Sali dell’acido citrico
 Gluconato
 Glicerofosfato
 Sali dell’acido ortofosforico
+Lattato
+Idrossido
+Ossido
+Solfato
+
 6
 
 Derrate alimentari e oggetti d'uso
@@ -293,27 +343,18 @@ Aggiunta di sostanze essenziali o fisiologicamente utili
 
 817.022.32
 
-Lattato
-Idrossido
-Ossido
-Solfato
-Aminoacido chelato
-Pidolato
 Ferro
 Carbonato di ferro
 Citrato ferroso
 Citrato ferrico ammoniacale
 Gluconato ferroso
 Fumarato ferroso
-Fosfato ferrico di sodio
+Difosfato ferrico di sodio
 Lattato ferroso
 Solfato ferroso
 Difosfato ferrico (pirofosfato ferrico)
 Saccarato ferrico
-Ferro elementare (carbonil + elettrolitico + idrogeno-ridotto)
-Idrossido di ferro
-Pidolato ferroso
-Aminocido chelato
+Ferro elementare (Carbonil + elettrolitico + idrogeno-ridotto)
 Iodio
 Ioduro di potassio
 Iodato di potassio
@@ -328,12 +369,16 @@ Lattato
 Ossido
 Carbonato
 Solfato
-Aminoacido chelato
 Selenio
 Selenato di sodio
-Selenito acidio di sodio
-Selenite di sodio
-Lievito arricchito
+Selenito acido di sodio
+Selenito di sodio
+
+Categoria 3: Altre sostanze
+Acidi grassi
+Oli vegetali
+Oli di pesce
+Oli di alghe
 
 7
 
@@ -341,7 +386,7 @@ Lievito arricchito
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 3
+Allegato 315
 
 (art. 3)
 
@@ -382,6 +427,8 @@ Tè, tè di erbe e tè di frutti nonché bevande calde simili
 30
 10
 
+15
+
 8
 
 30
@@ -401,3 +448,36 @@ Tè, tè di erbe e tè di frutti nonché bevande calde simili
 150
 25
 300
+
+Nuovo testo giusta il n. IIII cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+
+Aggiunta di sostanze essenziali o fisiologicamente utili
+
+817.022.32
+Allegato 416
+(art. 2 cpv. 3)
+
+Elenco delle derrate alimentari a cui non devono essere aggiunti
+vitamine, sali minerali o altre sostanze
+Alle seguenti derrate alimentari non devono essere aggiunti vitamine, sali minerali o
+altre sostanze:
+
+16
+
+1.
+
+frutta, verdure, carne compreso il pollame e pesce;
+
+2.
+
+bevande con un tenore alcolico superiore a 1,2 per cento in volume.
+
+Introdotto dal n. III cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1049).
+
+9
+
+817.022.32
+
+10
+
+Derrate alimentari e oggetti d'uso
