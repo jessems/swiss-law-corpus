@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "922.101"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/74226/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/74227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14697"
 format: "pdf"
 ---
@@ -20,7 +20,10 @@ Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom
 über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 15. Juni 1992 (Kantonales Jagdgesetz, JG) 3),
 verordnet:
 
-I. Reviere und Verpachtung
+I.
+
+Reviere und Verpachtung
+
 § 1
 Einteilung der Reviere
 1 Die Jagdpachtverträge enthalten die genaue Umschreibung der Reviergebiete.
@@ -67,8 +70,8 @@ einzureichen.
 3 Ebenso sind ihr alle im Laufe der Pachtperiode eintretenden Änderungen im Pachtverhältnis zur Kenntnis zu bringen.
 
 § 5
-Finanzielle Beteiligung
 
+Finanzielle Beteiligung
 1 Die Weiterverpachtung eines Reviers oder einzelner Teile desselben, überhaupt jede finanzielle Mitbeteiligung von andern Personen als den
 
 eingetragenen Pächtern und Pächterinnen, ist untersagt.
@@ -84,7 +87,10 @@ richten sich nach Art. 13 Abs. 2 JG.
 
 Neuverpachtung; bereits bezahlter Pachtzins wird nicht zurückerstattet.
 
-II. Einschränkungen in der Jagdausübung
+II.
+
+Einschränkungen in der Jagdausübung
+
 § 7
 Jagdausweis
 1 Jagdpässe enthalten die Personalien des Inhabers oder der Inhaberin und die Angaben über Ort und Dauer der Gültigkeit.
@@ -137,12 +143,17 @@ zuständige Departement Ausnahmen bewilligen. 5)
 Schutz des Grundbesitzes
 1 Ohne Bewilligung der Besitzer und Besitzerinnen darf die Jagd nicht ausgedehnt werden auf:
 
-a) Wohn- und Wirtschaftsgebäude und deren nächste Umgebung, Park und Gartenanlagen inbegriffen;
-b) Grundstücke, die in ihrem ganzen Umfang so eingefriedet sind, dass sie nur durch verschliessbare Türen betreten werden können;
-c) Getreide- und Gemüsepflanzungen vor beendigter Ernte und auf Baumschulen.
-2 Weinberge sind im Sommer und Herbst bis nach Beendigung der Weinlese für die Jagd geschlossen; Treibjagden dürfen in denselben nicht
-abgehalten werden.
+a)
+b)
+c)
 
+Wohn- und Wirtschaftsgebäude und deren nächste Umgebung, Park und Gartenanlagen inbegriffen;
+Grundstücke, die in ihrem ganzen Umfang so eingefriedet sind, dass sie nur durch verschliessbare Türen betreten werden können;
+Getreide- und Gemüsepflanzungen vor beendigter Ernte und auf Baumschulen.
+
+2 Weinberge sind im Sommer und Herbst bis nach Beendigung der Weinlese für die Jagd geschlossen; Treibjagden dürfen in denselben nicht
+
+abgehalten werden.
 § 13
 Jagdbare Tierarten und Jagdzeiten
 1 Die jagdbaren Arten und Jagdzeiten werden für das ganze Gebiet des Kantons wie folgt festgelegt:
@@ -182,7 +193,7 @@ Schutz während der Setz- und Brutzeit
 Während der Setz- und Brutzeit dürfen bis zur Selbständigkeit der Jungtiere die für ihre Aufzucht notwendigen Elterntiere nicht erlegt werden,
 auch wenn es sich um jagdbare Tiere handelt.
 § 15
-Verbot der Sonn-tags- und Nachtjagd
+Verbot der Sonntags- und Nachtjagd
 
 Die Jagdausübung zur Nachtzeit auf Schwarzwild, Dachs, Fuchs und Marder ist mit Verwendung eines Zielfernrohrs und bei klarer Ansprache
 gestattet. Die kantonale Jagdbehörde kann in besonderen Fällen die Verwendung von künstlichen Lichtquellen für die Nachtjagd zulassen.
@@ -236,7 +247,6 @@ wildernden Katzen (§ 17 Abs. 4) und Vögeln erlaubt.
 7 Die Verwendung verbotener Hilfsmittel kann durch die kantonale Jagdbehörde bewilligt werden, wenn die Voraussetzungen von Art. 3 JSV
 
 erfüllt sind.
-
 § 18
 Hundehaltung und Verhaltensregeln
 1 Für Treibjagden dürfen folgende spur- und fährtenlaute Hunde verwendet werden:
@@ -260,7 +270,7 @@ die Verwarnung der Eigentümer mehrmals erfolglos geblieben ist.
 4 Wildernde Katzen dürfen von den Jagdberechtigten im Wald entschädigungslos abgeschossen werden
 
 § 19
-Nachsuche; Wild- folgeabkommen
+Nachsuche; Wildfolgeabkommen
 1 Die Jagdgesellschaften sind verpflichtet, eine Nachsuche mit einem im kantonalen Verzeichnis eingetragenen Hund durchzuführen bzw.
 
 durchführen zu lassen, wenn nicht zweifelsfrei feststeht, dass das beschossene Tier unverletzt ist.
@@ -279,7 +289,7 @@ Verletztes und ausgebrochenes Wild
 
 entschädigungslos abgeschossen werden.
 § 21
-Haltung und Aus-setzen von Tieren
+Haltung und Aussetzen von Tieren
 1 Einfangen, Handel, Einfuhr, Durchfuhr, Ausfuhr, Haltung und Aussetzen geschützter Tiere richten sich nach den einschlägigen
 
 bundesrechtlichen Vorschriften. Soweit kantonale Bewilligungen vorgesehen sind, werden sie unter Beachtung der Bestimmungen der
@@ -407,7 +417,7 @@ praxisorientiert ausgestaltet sein.
 
 abschliessen.
 § 33
-Erlöschen des Fä-higkeitsausweises
+Erlöschen des Fähigkeitsausweises
 1 Der Fähigkeitsausweis verliert seine Gültigkeit, wenn der Inhaber oder die Inhaberin die Jagd länger als acht Jahre nicht mehr ausübt.
 2 Bestehen bei einem Inhaber oder einer Inhaberin eines Fähigkeitsausweises begründete Zweifel am Vorhandensein der erforderlichen
 
@@ -422,9 +432,8 @@ Jagdpässe
 
 a)
 
-für Mitglieder einer Jagdgesellschaft und Jagdaufsichtsorgane:
-mit Wohnsitz im Kanton
-Fr. 70.-ohne Wohnsitz im Kanton
+für Mitglieder einer Jagdgesellschaft und Jagdaufsichtsorgane: mit Wohnsitz im Kanton
+ohne Wohnsitz im Kanton
 Fr. 150.--
 
 b)
@@ -436,29 +445,41 @@ ohne Wohnsitz im Kanton
 pro Jahr
 Fr. 100.-Fr. 200.--
 
+Fr.
+
+70.--
+
 pro Tag
 Fr. 30.-Fr. 50.--
 
 2 Ein Tagesjagdpass berechtigt zur Jagdausübung an zwei aufeinanderfolgenden Jagdtagen in einem oder zwei Revieren.
 3 Für nicht oder nur teilweise benützte Jagdpässe besteht kein Anspruch auf Rückvergütung von Gebühren.
 
-§ 35
+§ 35 12)
 Jägerprüfung
 
 Für die Prüfung ist folgende Gebühr zu entrichten:
 a)
 
 Kandidaten und Kandidatinnen mit Wohnsitz im Kanton
-ganze Prüfung
-Fr. 150.-Nachprüfung pro Fach
-Fr. 40.--
+Fr. 350.--
+
+Nachprüfung pro Fach
+
+Fr. 100.--
 
 b)
 
+ganze Prüfung
+
 Kandidaten und Kandidatinnen ohne Wohnsitz im Kanton
 ganze Prüfung
-Fr. 400.-Nachprüfung pro Fach
-Fr. 150.--
+
+Fr. 600.--
+
+Nachprüfung pro Fach
+
+Fr. 200.--
 
 VII. Übergangs- und Schlussbestimmungen
 § 36
@@ -518,3 +539,5 @@ Amtsblatt 1993, S. 307; Rechtsbuch 1964, Nr. 255
 2002 (Amtsblatt 2001, S. 1835).
 11) Eingefügt durch RRB vom 27. November 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1835).
+12) Fassung gemäss RRB vom 12. Februar 2008, in Kraft getreten am 1. April
+2008 (Amtsblatt 2008, S. 208).
