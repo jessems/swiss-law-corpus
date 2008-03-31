@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.10"
 title: "Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe"
 lang: "de"
-version: "2000-04-01"
-source: "https://www.lexfind.ch/tolv/96621/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/96623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19039"
 format: "pdf"
 ---
@@ -13,37 +13,36 @@ format: "pdf"
 -1-
 
 Gesetz
-zur Standortbestimmung und Beteiligung
-der Standortgemeinden für die kantonalen
-Schulen der tertiären Stufe
+zur Standortbestimmung und Beteiligung der
+Standortgemeinden für die kantonalen Schulen
+der tertiären Stufe
 vom 11. November 1999
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 27, Absätze 4 und 5 der Kantonsverfassung;
 eingesehen Artikel 94 des Gesetzes vom 4. Juli 1962 über das öffentliche Unterrichtswesen;
 auf Antrag des Staatsrates,
 verordnet:
-Art. 1
+Art. 11
 Ziel und Gegenstand
 1
-Vorliegendes Gesetz legt die Standorte folgender Schulen fest:
-– der Höheren Pädagogischen Lehranstalt Wallis (HPL-VS),
-– der Fachhochschule Wallis (FH-Wallis) mit der angeschlossenen Ingenieurschule (IS) und der Fachhochschule für Wirtschaft (FHW),
-– der Schweizerischen Tourismusfachschule (STF) und
-– der Höheren Fachschule für Wirtschaftsinformatik (HFW).
+Das vorliegende Gesetz legt die Standorte folgender Schulen fest:
+– der Pädagogischen Hochschule Wallis (PH-VS),
+– der Fachhochschule Wallis mit den Bereichen Ingenieurwissenschaften und
+Wirtschaft & Dienstleistungen,
+– der Schweizerischen Tourismusfachschule (STF).
 2
 Das Gesetz regelt die Beteiligung der Standortgemeinden.
 Art. 2
-Standort der HPL-VS
+Standort der PH-VS
 1
-Die deutschsprachige Abteilung der HPL-VS hat ihren Sitz in Brig-Glis.
+Die deutschsprachige Abteilung der PH-VS hat ihren Sitz in Brig-Glis.
 2
-Die französischsprachige Abteilung der HPL-VS hat ihren Sitz in StMaurice.
+Die französischsprachige Abteilung der PH-VS hat ihren Sitz in St-Maurice.
 Art. 3
-
-Standort der Schweizerischen Tourismusfachschule (STF) und der
-Höheren Fachschule für Wirtschaftsinformatik (HFW)
-Die STF und die HFW haben ihren Standort in Siders.
+Standort der Schweizerischen Tourismusfachschule (STF)
+Die STF hat ihren Standort in Siders.
 Art. 4
 Standort der FH-VS
 1
@@ -73,8 +72,7 @@ Informatikmaterial, Instrumente, Maschinen, Möbel, Mobiliar, Fahrzeuge;
 c) gegebenenfalls die Mietkosten für die Räumlichkeiten.
 3
 Die Beteiligung der Standortgemeinden an den unter Absatz 2 aufgezählten
-Kosten beträgt 20 Prozent für die Schulen der FH-Wallis, die Höhere Fachschule für Wirtschaftsinformatik (HFW), die Tourismusfachschule (STF) und
-die Höhere Pädagogische Lehranstalt (HPL-VS).
+Kosten beträgt 20 Prozent für die Schulen der FH-Wallis, die Tourismusfachschule (STF) und die Höhere Pädagogische Lehranstalt (PH-VS).
 Art. 6
 Beitrag an die Betriebskosten
 1
@@ -82,8 +80,7 @@ Die Standortgemeinden beteiligen sich an den Bruttolohnkosten (Soziallastenantei
 Lehrpersonals nebst Direktion.
 2
 Die Beteiligung der Standortgemeinden an den unter Absatz 1 aufgezählten
-Kosten beträgt zehn Prozent für die Schulen der FH-Wallis, die Höhere Fachschule für Wirtschaftsinformatik (HFW), die Tourismusfachschule (STF) und
-die Höhere Pädagogische Lehranstalt (HPL-VS).
+Kosten beträgt zehn Prozent für die Schulen der FH-Wallis, die Tourismusfachschule (STF) und die Höhere Pädagogische Lehranstalt (PH-VS).
 3
 Der Beitrag der Standortgemeinde übersteigt drei Prozent der Nettosteuereinnahmen des Jahres vor der Berechnung nicht.
 Art. 7
@@ -122,6 +119,20 @@ Inkrafttreten. Der Zeitpunkt kann je nach Schule und Standortgemeinde verschiede
 So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 11. November 1999.
 Die Präsidentin des Grossen Rates: Marie-Paule Zufferey-Ravaz
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
+Titel und Änderungen
+G zur Standortbestimmung und Beteiligung der
+Standortgemeinden für die kantonalen Schulen
+der tertiären Stufe vom 11. November 1999
 1
+Änderung vom 8. November 2007: n.W.: Art. 1
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Inkrafttreten am 1. April 2000.
+Publikation
+
+In Kraft
+
+GS/VS 2000, 21
+Abl. Nr. 49/2007
+
+1.4.2000
+1.4.2008
