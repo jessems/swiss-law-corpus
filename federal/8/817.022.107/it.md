@@ -4,8 +4,8 @@ sr: "817.022.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/800"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20070101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/800/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-800-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e i prodotti simili alle confetture1
 
 817.022.107
 
-del 23 novembre 2005 (Stato 12 dicembre 2006)
+del 23 novembre 2005 (Stato 1° aprile 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -190,8 +190,8 @@ erbette da cucina.
 
 3 Per verdura si intendono anche le alghe (verdi, marroni e rosse) che abitualmente si
 
-preparano o si consumano come la verdura, ad eccezione delle microalghe quali la
-Spirulina o la Clorella.3
+preparano o si consumano come verdure, ad eccezione delle microalghe quali la
+Spirulina o la Clorella e delle alghe rosse calcaree.3
 Art. 6
 
 Requisiti
@@ -238,8 +238,8 @@ cui conservabilità e idoneità al deposito sono incrementate mediante adeguati 
 3
 4
 
-Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4945).
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006 (RU 2006 4945). Nuovo testo giusta il
+n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1007).
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4945).
 
