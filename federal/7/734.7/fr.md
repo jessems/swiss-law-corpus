@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 1er janvier 2008)
+du 23 mars 2007 (Etat le 1er avril 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -1027,15 +1027,27 @@ Référendum et entrée en vigueur
 abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur
 de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 20087
-Art. 21 et 22: 15 juillet 2007
-Art. 7 et 13 al. 1 2 et 3 let. b et ch. 2 de l’annexe: ultérieurement
+Date de l’entrée en vigueur7: 1er janv. 2008
+Art. 21 et 22: 15 juillet 20078
+Ch. 2 de l'annexe (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur
+l’énergie): 1er avril 20089
+Ch. 2 de l'annexe (art. 7a, al. 2 et 3, de la modification de la loi sur l’énergie):
+1er mai 200810
+Les art. 13 al. 1, 2, et le ch. 2 de l'annexe (dispositions restantes): 1er janvier 200911
 
 6
 7
+8
+9
+10
+11
 
 RS 711
 O du 28 nov. 2007 (RO 2007 6827, 2008 45)
+RO 2007 3425 3439
+O du 14 mars 2008 (RO 2008 775)
+O du 14 mars 2008 (RO 2008 775)
+O du 14 mars 2008 (RO 2008 775)
 
 15
 
@@ -1050,11 +1062,11 @@ Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
 1. Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur
-ajoutée8
+ajoutée12
 Art. 27
 ...
 
-2. Loi du 26 juin 1998 sur l’énergie9
+2. Loi du 26 juin 1998 sur l’énergie13
 Art. 1, al. 3 à 5
 3 La production annuelle moyenne d’électricité provenant d’énergies renouvelables
 
@@ -1082,20 +1094,21 @@ Sécurité de l’approvisionnement
 1 S’il apparaît que l’approvisionnement de la Suisse en électricité n’est pas suffi-
 
 samment garanti à long terme, la Confédération et les cantons créent en temps voulu
-et dans le cadre de leurs compétences respectives les conditions permettant de mettre
-à disposition des capacités de production si possible en Suisse. Ils veillent à ce que:
-8
-9
+
+12
+13
 
 16
 
 RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0
+RS 730.0. La modification de l'art. 8 al. 1 (phrase introductive) et de l'al. 3 mentionnée cidessous est insérée dans ladite loi.
 
 Approvisionnement en électricité
 
 734.7
 
+et dans le cadre de leurs compétences respectives les conditions permettant de mettre
+à disposition des capacités de production si possible en Suisse. Ils veillent à ce que:
 a.
 
 les processus et les opérations requises soient menés rapidement;
@@ -1160,16 +1173,16 @@ c.
 
 la durée de la rétribution couvrant les coûts, compte tenu de l’amortissement;
 
-d.
-
-l’augmentation périodique de capacité pour la photovoltaïque, compte tenu
-de l’évolution des coûts;
-
 17
 
 734.7
 
 Energie
+
+d.
+
+l’augmentation périodique de capacité pour la photovoltaïque, compte tenu
+de l’évolution des coûts;
 
 e.
 
@@ -1233,6 +1246,10 @@ d’électricité provenant d’énergies renouvelables. Le Conseil fédéral r�
 
 18
 
+Approvisionnement en électricité
+
+734.7
+
 a.
 
 l’augmentation des capacités issues d’énergies renouvelables;
@@ -1240,10 +1257,6 @@ l’augmentation des capacités issues d’énergies renouvelables;
 b.
 
 les critères régissant la remise et la négociation de certificats;
-
-Approvisionnement en électricité
-
-734.7
 
 c.
 
@@ -1256,12 +1269,7 @@ le versement de montants compensatoires pour le cas où l’augmentation des
 capacités issues d’énergies renouvelables n’est pas suffisante et où les certificats ne peuvent être présentés.
 
 Art. 8, al. 1, phrase introductive, et al. 3
-1 Le Conseil fédéral édicte des dispositions sur:
-3 Si aucune convention n’est adoptée ou si les valeurs-cibles de consommation qui
-
-ont été convenues ne sont pas respectées, le Conseil fédéral peut prescrire les exigences applicables à la mise sur le marché de tels installations, véhicules et appareils. Il formule de telles exigences pour les appareils dont la consommation
-d’électricité est importante, qui sont largement utilisés et techniquement au point,
-ainsi que pour la consommation en mode de veille.
+...
 Art. 9, al. 2 et 3
 2 Les cantons édictent des dispositions sur l’utilisation économe et rationnelle de
 
@@ -1306,17 +1314,16 @@ Supplément sur les coûts de transport des réseaux à haute tension
 1 La société nationale du réseau de transport perçoit un supplément sur les coûts de
 
 transport des réseaux à haute tension pour financer:
+a.
+
+les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
+al. 1, et 28a, al. 1;
 
 19
 
 734.7
 
 Energie
-
-a.
-
-les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
-al. 1, et 28a, al. 1;
 
 b.
 
@@ -1352,7 +1359,7 @@ Titre précédant l’art. 15c
 Chapitre 4a Conventions internationales
 Art. 15c
 Sous réserve de l’art. 7a, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration10, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
+du gouvernement et de l’administration14, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
 Art. 19, al. 1, 1re phrase
 1 Les cantons exécutent les art. 6 et 9; la Confédération les soutient dans cette tâche.
 
@@ -1364,7 +1371,8 @@ présente loi et fait rapport à l’Assemblée fédérale sur les résultats ob
 situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
 ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
 requises.
-10
+
+14
 
 20
 
@@ -1390,7 +1398,7 @@ Dispositions transitoires relatives à la modification du 23 mars 2007
 
 pendants pour la reprise d’électricité produite par des installations utilisant des
 énergies renouvelables, les conditions de raccordement au sens de l’art. 7 dans sa
-version du 26 juin 199811 sont applicables jusqu’au 31 décembre 2035 pour les
+version du 26 juin 199815 sont applicables jusqu’au 31 décembre 2035 pour les
 installations hydroélectriques et jusqu’au 31 décembre 2025 pour toutes les autres
 installations.
 2 S’agissant des contrats au sens de l’al. 1 qui portent sur la reprise de l’électricité
@@ -1399,7 +1407,7 @@ produite par les centrales hydrauliques, la Commission de l’électricité peut
 dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
 manifeste entre le prix de reprise et les coûts de production.
 
-3. Loi du 24 juin 1902 sur les installations électriques12
+3. Loi du 24 juin 1902 sur les installations électriques16
 Art. 15, al. 2
 ...
 Art. 15a
@@ -1411,8 +1419,8 @@ Art. 44
 Art. 55
 ...
 
-11
-12
+15
+16
 
 RO 1999 197
 RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1421,13 +1429,13 @@ RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 
 734.7
 
-4. Loi du 24 mars 1995 sur les bourses13
+4. Loi du 24 mars 1995 sur les bourses17
 Art. 2, let. b
 ...
 Art. 2a
 ...
 
-13
+17
 
 22
 

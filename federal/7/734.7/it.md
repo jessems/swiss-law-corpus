@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080101-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° gennaio 2008)
+del 23 marzo 2007 (Stato 1° aprile 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -956,11 +956,16 @@ referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 1
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
 Data dell’entrata in vigore: 1° gennaio 20087
 Art. 21 e 22: 15 luglio 2007
-Art. 7, 13 cpv. 1, 2, 3 lett. b e n. 2 dell’all.: ulteriormente
+N. 2 dell'all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 20088
+N. 2 dell'all. (art. 7a cpv. 2 e 3): 1° maggio 2008
+Art. 13 cpv. 1 e 2; n. 2 dell'all. (rimanenti disposizioni): 1° gennaio 2009
+Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
 7
+8
 
 O del 28 nov. 2007 (RU 2007 6827, 2008 45).
+O del 14 mar. 2008 (RU 2008 775).
 
 15
 
@@ -974,11 +979,11 @@ Allegato
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge del 2 settembre 19998 sull’IVA
+1. Legge del 2 settembre 19999 sull’IVA
 Art. 27
 ...
 
-2. Legge del 26 giugno 19989 sull’energia
+2. Legge del 26 giugno 199810 sull’energia
 Art. 1 cpv. 3–5
 3 La generazione annua media di elettricità a partire da energie rinnovabili deve
 
@@ -1007,8 +1012,8 @@ Sicurezza dell’approvvigionamento
 
 cientemente assicurato a lungo termine, nel quadro delle loro competenze la Confederazione e i Cantoni creano tempestivamente le condizioni necessarie affinché si
 possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano che:
-8
 9
+10
 
 16
 
@@ -1173,13 +1178,10 @@ d.
 i pagamenti sostitutivi, qualora le quantità aggiuntive non possano essere
 raggiunte o i certificati non possano essere esibiti.
 
-Art. 8 cpv. 1, frase introduttiva, e 3
-1 Il Consiglio federale emana prescrizioni concernenti:
-3 Se non è stata adottata alcuna convenzione o i valori mirati di consumo convenuti
+Art. 8 cpv. 1, frase introduttiva, e 311
+1 ...
+3 ...
 
-non sono rispettati, il Consiglio federale può prescrivere le esigenze applicabili alla
-commercializzazione di tali impianti, veicoli e apparecchi. Esso emana simili esigenze per gli apparecchi dal consumo elettrico considerevole, ampiamente diffusi e
-tecnicamente aggiornati, nonché per il consumo standby.
 Art. 9 cpv. 2 e 3
 2 I Cantoni emanano disposizioni sull’impiego parsimonioso e razionale dell’energia
 
@@ -1222,16 +1224,13 @@ Supplementi sui costi di trasporto delle reti ad alta tensione
 1 La società di rete riscuote un supplemento sui costi di trasporto delle reti ad alta
 
 tensione per finanziare:
+
+11
+
 a.
 
 i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
 elettricità secondo gli articoli 7a capoverso 1 e 28a capoverso 1;
-
-19
-
-734.7
-
-Energia
 
 b.
 
@@ -1240,6 +1239,13 @@ i costi dei bandi di gara di cui all’articolo 7a capoverso 3;
 c.
 
 le perdite da fideiussione secondo l’articolo 15a capoverso 1.
+Le modifiche qui appresso sono inserite nella L menzionata.
+
+19
+
+734.7
+
+Energia
 
 2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Que-
 
@@ -1261,7 +1267,7 @@ Titolo prima dell’art. 15c
 
 Capitolo 4a: Convenzioni internazionali
 Art. 15c
-Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 199710
+Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 199712
 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
 concludere convenzioni internazionali che rientrano nel campo d’applicazione della
 presente legge.
@@ -1276,8 +1282,13 @@ sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungime
 obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
 essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
 necessari.
+Art. 25 cpv. 1bis
+1bis Le controversie concernenti le condizioni di raccordo per gli impianti di genera-
 
-10
+zione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
+sono giudicate dalla Commissione dell’energia elettrica.
+
+12
 
 20
 
@@ -1287,10 +1298,6 @@ Approvvigionamento elettrico
 
 734.7
 
-Art. 25 cpv. 1bis
-1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
-sono giudicate dalla Commissione dell’energia elettrica.
-
 Capitolo 8: Disposizioni finali
 Art. 28a
 
@@ -1299,7 +1306,7 @@ Disposizioni transitorie della modifica del 23 marzo 2007
 1 Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti
 
 per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili, le
-condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199811 si applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri impianti
+condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199813 si applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri impianti
 sino al 31 dicembre 2025.
 2 Per quanto concerne i contratti secondo il capoverso 1 che regolano il ritiro di elet-
 
@@ -1307,7 +1314,7 @@ tricità proveniente da centrali idroelettriche, la Commissione dell’energia e
 può, nel singolo caso, ridurre adeguatamente la rimunerazione se tra il prezzo di
 ripresa e i costi di produzione vi è una sproporzione evidente.
 
-3. Legge del 24 giugno 190212 sugli impianti elettrici
+3. Legge del 24 giugno 190214 sugli impianti elettrici
 Art. 15 cpv. 2
 ...
 Art. 15a
@@ -1319,26 +1326,24 @@ Art. 44
 Art. 55
 ...
 
-11
-12
+4. Legge del 24 marzo 199515 sulle borse
+Art. 2 lett. b
+...
+
+13
+14
+15
 
 RU 1999 197
 RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
 
 21
 
 734.7
-
-4. Legge del 24 marzo 199513 sulle borse
-Art. 2 lett. b
-...
 Art. 2a
 ...
 
-13
-
 22
-
-RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Energia

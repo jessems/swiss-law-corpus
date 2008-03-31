@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 734.7
 
 (Stromversorgungsgesetz, StromVG)
-vom 23. März 2007 (Stand am 1. Januar 2008)
+vom 23. März 2007 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung1,
@@ -184,7 +184,9 @@ erforderlichen Qualität und zu angemessenen Tarifen liefern können.
 
 anderen Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro
 Verbrauchsstätte.
-3 Die Betreiber der Verteilnetze legen in ihren Netzgebieten für feste Endverbraucher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach
+3 Die Betreiber der Verteilnetze legen in ihren Netzgebieten für feste Endverbrau-
+
+cher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach
 Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
 4 Zur Festlegung des Tarifbestandteils für die Netznutzung gelten die Artikel 14
 
@@ -214,11 +216,13 @@ ihrem Netzgebiet den Endverbrauchern mit einem Jahresverbrauch von weniger als
 keinen Gebrauch machen, jederzeit die gewünschte Menge an Elektrizität mit der
 erforderlichen Qualität zu angemessenen Tarifen liefern können.
 2 Die Betreiber der Verteilnetze legen in ihren Netzgebieten für Endverbraucher
+
 nach Absatz 1 mit gleichartiger Verbrauchscharakteristik, die von der gleichen
 Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die
 Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach
 Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
 3 Zur Festlegung des Tarifbestandteils der Netznutzung gelten die Artikel 14 und 15.
+
 Für den Tarifbestandteil der Energielieferung hat der Netzbetreiber eine Kostenträgerrechnung zu führen.
 4 Der Bundesrat regelt die Einzelheiten, insbesondere die Vertragsmodalitäten.
 
@@ -944,13 +948,18 @@ dieses Gesetzes durch einen dem fakultativen Referendum unterstehenden Bundesbes
 Absatz 3 Buchstabe a und 29 Absatz 1 Buchstabe a aufgehoben.
 Datum des Inkrafttretens: 1. Januar 20087
 Art. 21 und 22: 15. Juli 2007
-Art. 7, 13 Abs. 1, 2 und 3 Bst. b sowie die Ziff. 2 des Anhangs: zu einem späteren Zeitpunkt
+Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 20088
+Anhang Ziff. 2 (Art. 7a Abs. 2 und 3): 1. Mai 2008
+Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
+Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
 
 6
 7
+8
 
 SR 711
-Art. 1 der V vom 28. Nov. 2007 (AS 2007 6827, 2008 45).
+V vom 28. Nov. 2007 (AS 2007 6827, 2008 45)
+V vom 14. März 2008 (AS 2008 775)
 
 15
 
@@ -964,11 +973,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Mehrwertsteuergesetz vom 2. September 19998
+1. Mehrwertsteuergesetz vom 2. September 19999
 Art. 27
 …
 
-2. Energiegesetz vom 26. Juni 19989
+2. Energiegesetz vom 26. Juni 199810
 Art. 1 Abs. 3–5
 3 Die durchschnittliche Jahreserzeugung von Elektrizität aus erneuerbaren Energien
 
@@ -996,8 +1005,8 @@ Versorgungssicherheit
 
 nicht genügend gesichert ist, schaffen Bund und Kantone im Rahmen ihrer Zuständigkeiten zeitgerecht die Voraussetzungen, dass möglichst im Inland Produktionskapazitäten bereitgestellt werden können. Sie stellen sicher, dass:
 a.
-8
 9
+10
 
 16
 
@@ -1155,14 +1164,8 @@ Stromversorgungsgesetz
 
 734.7
 
-Art. 8 Abs. 1 Einleitungssatz und Abs. 3
-1 Der Bundesrat erlässt Vorschriften über:
-3 Kommt keine Vereinbarung zustande oder werden die vereinbarten Verbrauchs-
-
-Zielwerte nicht erreicht, so kann der Bundesrat Anforderungen für das Inverkehrbringen derartiger Anlagen, Fahrzeuge und Geräte vorschreiben. Für Geräte, die
-in erheblichem Ausmass Elektrizität verbrauchen, eine breite Anwendung finden
-und technisch ausgereift sind, sowie für den Standby-Verbrauch, erlässt er solche
-Anforderungen.
+Art. 8 Abs. 1 Einleitungssatz und 311
+...
 Art. 9 Abs. 2 und 3
 2 Die Kantone erlassen Vorschriften über die sparsame und rationelle Energienut-
 
@@ -1221,6 +1224,14 @@ der Verluste aus Bürgschaften nach Artikel 15a Absatz 1.
 2 Die Netzgesellschaft kann den Zuschlag auf die Betreiber der unterliegenden Netze
 
 überwälzen. Diese können den Zuschlag auf die Endverbraucher überwälzen.
+3 Der Zuschlag darf für Endverbraucher, deren Elektrizitätskosten mehr als 10 Pro-
+
+zent der Bruttowertschöpfung ausmachen, höchstens 3 Prozent der Elektrizitätskosten betragen. Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die
+durch den Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden,
+einen Maximalsatz vorsehen.
+11
+
+Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 19
 
@@ -1228,11 +1239,6 @@ der Verluste aus Bürgschaften nach Artikel 15a Absatz 1.
 
 Energie
 
-3 Der Zuschlag darf für Endverbraucher, deren Elektrizitätskosten mehr als 10 Pro-
-
-zent der Bruttowertschöpfung ausmachen, höchstens 3 Prozent der Elektrizitätskosten betragen. Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die
-durch den Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden,
-einen Maximalsatz vorsehen.
 4 Die Summe der Zuschläge darf 0,6 Rappen pro kWh auf dem Endverbrauch pro
 
 Jahr nicht überschreiten; davon sind mindestens 0,5 Rappen für die Einspeisevergütung nach Artikel 7a reserviert. Die Summe der laufenden Bürgschaften und der auf
@@ -1247,7 +1253,7 @@ Gliederungstitel vor Art. 15c
 4a. Kapitel: Internationale Vereinbarungen
 Art. 15c
 Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 Regierungs- und
-Verwaltungsorganisationsgesetz vom 21. März 199710 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+Verwaltungsorganisationsgesetz vom 21. März 199712 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 Art. 19 Abs. 1 erster Satz
 1 Die Kantone vollziehen die Artikel 6 und 9; sie werden dabei vom Bund unter-
 
@@ -1259,10 +1265,12 @@ zes und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie den
 Stand zur Erreichung der in Artikel 1 genannten Ziele. Zeichnet sich ab, dass die
 Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.
 Art. 25 Abs. 1bis
-1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
+1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energie-
+
+erzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
 und 28a) beurteilt die Elektrizitätskommission.
 
-10
+12
 
 20
 
@@ -1280,7 +1288,7 @@ Art. 28a
 1 Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten
 
 für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen,
-gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199811
+gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199813
 für Wasserkraftwerke bis zum 31. Dezember 2035 und für alle übrigen Anlagen bis
 zum 31. Dezember 2025.
 2 Die Elektrizitätskommission kann bei Verträgen nach Absatz 1, welche die Ab-
@@ -1289,7 +1297,7 @@ nahme von Elektrizität aus Wasserkraftwerken regeln, in Einzelfällen die Verg�
 angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein
 offensichtliches Missverhältnis besteht.
 
-3. Elektrizitätsgesetz vom 24. Juni 190212
+3. Elektrizitätsgesetz vom 24. Juni 190214
 Art. 15 Abs. 2
 …
 Art. 15a
@@ -1301,8 +1309,8 @@ Art. 44
 Art. 55
 …
 
-11
-12
+13
+14
 
 AS 1999 197
 SR 734.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1311,13 +1319,13 @@ SR 734.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 734.7
 
-4. Börsengesetz vom 24. März 199513
+4. Börsengesetz vom 24. März 199515
 Art. 2 Bst. b
 …
 Art. 2a
 …
 
-13
+15
 
 22
 
