@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/98110/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/98113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 Loi
 sur les communes
 du 5 février 2004
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 chiffre 1, 42 alinéa 1 et 75 alinéas 3 et 4 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
+sur la prop osition du Conseil d'Etat,
 ordonne:
 Article premier Champ d'application
 1
@@ -562,7 +562,7 @@ des fonctions et l'organisation de la commission.
 Les commissions présentent un rapport au conseil municipal. Ce rapport n'a
 aucune portée impérative.
 5
-Pour autant que la législation ne l'exclue pas, les règlements d'organisation
+Pour autant que la législation ne l'exclue pas, les règl ements d'organisation
 peuvent fixer la délégation de compétences à une commission.
 
 Sous-section 6: Instances de révision
@@ -616,11 +616,10 @@ La commune bourgeoisiale est administrée par le conseil municipal, au cas
 où l'assemblée bourgeoisiale n'a pas élu de conseil bourgeoisial.
 2
 Dans ce cas, l'assemblée bourgeoisiale nomme au début de la période administrative une commission composée de bourgeois.
-Art. 521
-Conseil bourgeoisial séparé
+Art. 521,3 Conseil bourgeoisial séparé
 Dans l’année de renouvellement des autorités communales, mais au plus tard
-six mois avant la date des élections, le cinquième des citoyens habiles à voter
-en matière bourgeoisiale peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. Le conseil municipal fait
+le 1er mai de l’année électorale, le cinquième des citoyens habiles à voter en
+matière bourgeoisiale peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. Le conseil municipal fait
 établir la liste électorale des bourgeois et prépare la votation et les élections
 subséquentes, conformément à la législation régissant les élections et les votations.
 Art. 53
@@ -821,7 +820,7 @@ L'autorité examine sans retard la pétition et lui donne la suite jugée utile,
 moins qu'elle ne doive la déclarer irrecevable.
 2
 Les pétitionnaires ou leur représentant sont informés de la suite donnée à la
-pétit ion.
+pétition.
 3
 La décision ne peut faire l'objet d'un recours ordinaire. Demeurent réservés
 les dispositions des lois particulières et le recours de droit public au Tribunal
@@ -1305,7 +1304,7 @@ de l'assemblée des délégués et du comité, la procédure de leurs délibéra
 i) la procédure de dissolution, ainsi que les conditions à observer pour le
 retrait d'un membre;
 j) la répartition du patrimoine de l'association lors de sa dissolution, au cas où
-cette répartition se fait d'une manière différente de celle des bénéfices;
+cette répartit ion se fait d'une manière différente de celle des bénéfices;
 k) les conditions d'adhésion d'une nouvelle commune;
 l) les modalités d'information des communes membres et des citoyens: budget, rapport annuel, publication des décisions, publicité des procès-verbaux
 de l'organe législatif de l'association;
@@ -1345,8 +1344,8 @@ Les délégués peuvent être révoqués par l'autorité qui les a nommés.
 Art. 122 Référendum facultatif
 1
 Sont soumises au référendum facultatif les décisions concernant:
-a) les modifications essentielles des statuts, définies par les statuts euxmêmes;
-b) les dépenses nettes supérieures au montant fixé par les statut s.
+a) les modifications essentielles des statuts, définies par el s statuts euxmêmes;
+b) les dépenses nettes supérieures au montant fixé par les statuts.
 2
 Les actes soumis au référendum sont affichés au pilier public des communes
 concernées avec la mention du délai référendaire et du lieu de dépôt de la demande et des signatures.
@@ -1710,6 +1709,8 @@ L sur les droits politiques du 13.5.2004: n.t.: art. 52
 2
 modification du 14 septembre 2005: a.: art. 148;
 n.t.: art. 7, 17, 31, 35, 50, 68, 114, 146
+3
+modification du 12 décembre 2007: n.t.: art. 52
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -1720,6 +1721,8 @@ RO/VS 2004, 31
 1.7.2004
 RO/VS 2004, 31
 1.1.2005
-BO No 39/2005
+RO/VS 2006, 2
+BO No 51/2007
 
 1.2.2006
+1.4.2008

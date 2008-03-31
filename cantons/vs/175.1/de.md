@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/98110/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/98113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Gemeindegesetz
 vom 5. Februar 2004
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Ziffer 1, 42 Absatz 1 und 75 Absätze 3
 und 4 der Kantonsverfassung;
@@ -26,7 +26,7 @@ Geltungsbereich
 Das vorliegende Gesetz findet, unter Vorbehalt gegenteiliger Bestimmungen
 der Spezialgesetzgebung, Anwendung auf folgende öffentlichrechtliche Körperschaften, nachstehend als «öffentlichrechtliche Körperschaften» bezeichnet:
 a) die Einwohnergemeinden;
-b) die Burgerge meinden.
+b) die Burgergemeinden.
 2
 Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
 der Funktion in gleicher Weise für Mann oder Frau.
@@ -374,8 +374,7 @@ Die Kommission erstattet dem Generalrat anlässlich der Budget- und Rechnungsver
 Art. 312
 Befugnisse
 1
-Der Generalrat hat die gleichen Befugnisse, die vom Artikel 17 des vorliegenden Gesetzes und durch die Spezialgesetzgebung der Urversammlung
-übertragen werden.
+Der Generalrat hat die gleichen Befugnisse, die vom Artikel 17 des vorliegenden Gesetzes und durch die Spezialgesetzgebung der Urversammlung übertragen werden.
 2
 Er ist überdies für die Genehmigung des Steuerkoeffizienten und der Nachtragskredite zuständig, sofern diese letzteren die in der budgetierten Rubrik
 vorgesehene Ausgabe um 10% übersteigen.
@@ -581,7 +580,7 @@ a) die Verleihung des Burgerrechts im Sinne der Gesetzgebung über das Burgerrec
 b) die Verleihung des Ehrenburgerrechts;
 c) die Nachführung des Verzeichnisses der Burger;
 d) die Verwaltung ihres Vermögens;
-e) die Erbringung von Dienstleistungen und die Entrichtung der von den Sp ezialgesetzen festgesetzten Beiträge;
+e) die Erbringung von Dienstleistungen und die Entrichtung der von den Sp ezialgesetzen festgesetzten Beiträge ;
 f) die Verwirklichung, im Rahmen ihrer Möglichkeiten, von Werken öffentlichen Nutzens.
 2
 Die Grundsätze der Verwaltung und Nutzung des Burgervermögens werden
@@ -602,13 +601,12 @@ Fehlen eines Burgerrates
 Sofern die Burgerversammlung keinen Burgerrat gewählt hat, wird die Burgergemeinde vom Rat der Einwohnergemeinde verwaltet.
 2
 In diesem Fall ernennt die Burgerversammlung zu Beginn der Verwaltungsperiode eine aus Burgern zusammengesetzte Kommission.
-Art. 521
-Getrennter Burgerrat
-Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber sechs Monate vor dem Datum der Wahlen, kann ein Fünftel der Mitglieder der Burgerversammlung bei der Gemeindekanzlei ein Begehren einreichen, welches die
-Bildung eines getrennten Burgerrates verlangt. Der Gemeinderat lässt die
-Stimmliste der Burger erstellen und bereitet gemäss der Gesetzgebung über
-die Wahlen und Abstimmungen die Abstimmung und die darauf folgenden
-Wahlen vor.
+Art. 521,3 Getrennter Burgerrat
+Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai
+des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, welches die Bildung
+eines getrennten Burgerrates verlangt. Der Gemeinderat lässt die Stimmliste
+der Burger erstellen und bereitet gemäss der Gesetzgebung über die Wahlen
+und Abstimmungen die Abstimmung und die darauf folgenden Wahlen vor.
 
 175.1
 - 13 Art. 53
@@ -1256,7 +1254,7 @@ Die Artikel 75 und 84 dieses Gesetzes sind anwendbar.
 175.1
 - 26 -
 
-3. Abs chnitt Gemeindeverband
+3. Abschnitt Gemeindeverband
 Art. 116 Grundsatz
 1
 Die Gemeinden haben die Möglichkeit, sich zusammen zu schliessen, um
@@ -1323,7 +1321,7 @@ Beschlussfassungsorgan in der Gemeinde.
 Unter Vorbehalt gegenteiliger Bestimmung in den Statuten, werden die Beschlüsse mit einfachem Mehr der anwesenden Mitglieder gefasst.
 Art. 121 Dauer der Mandate
 1
-Die Delegierten werden für die Dauer der Verwaltungsperiode bezeichnet.
+Die Delegi erten werden für die Dauer der Verwaltungsperiode bezeichnet.
 2
 Die Delegierten können von der Behörde, die sie ernannt hat, abberufen werden.
 Art. 122 Fakultatives Referendum
@@ -1471,7 +1469,7 @@ bedeutenden Fusion gegeben haben;
 c) wenn eine Gemeinde nicht mehr in der Lage ist, das Funktionieren der
 Institutionen zu gewährleisten, namentlich dann, wenn sie die freigewordenen Ämter aufgrund der beschränkten Einwohnerzahl nicht wiederbesetzen kann.
 
-3. Abschnitt: Fusionsve rfahren
+3. Abschnitt: Fusionsverfahren
 Art. 136 Grundsatz
 1
 Der Grosse Rat kann nach Anhören der Beteiligten die Zahl und die Grenzen
@@ -1693,19 +1691,29 @@ Titel und Änderungen
 
 Publikation
 
+In Kraft
+
 Gemeindegesetz vom 5. Februar 2004
-SGS/VS 2004, 25
 1
 G über die politischen Rechte vom 13. Mai 2004:
 n.W.: Art. 52
-SGS/VS 2004, 74
 2
 Änderung vom 14. September 2005: a.: Art. 148;
 n.W.: Art. 7, 17, 31, 35, 50, 68, 114, 146
-Abl. Nr. 39/2005
+3
+Änderung vom 12. Dezember 2007: n.W.: Art. 52
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-In Kraft
+GS/VS 2004, 25
+
 1.7.2004
+
+GS/VS 2004, 74
+
 1.1.2005
+
+GS/VS 2006, 3
+Abl. Nr. 51/2007
+
 1.2.2006
+1.4.2008
