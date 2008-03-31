@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)"
 short: "LDAl"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.0
 
 (Loi sur les denrées alimentaires, LDAl)1
-du 9 octobre 1992 (Etat le 13 juin 2006)
+du 9 octobre 1992 (Etat le 1er avril 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 32ter, 64 et 69bis de la constitution2,3
@@ -488,20 +488,29 @@ et faciles à nettoyer.
 2 Le Conseil fédéral fixe les dimensions minimales et désigne les locaux et les ins-
 
 tallations nécessaires en fonction de la nature et du volume des abattages.
-3 Les plans de construction et de transformation des grands abattoirs doivent être
+3 et 4 ...16
 
-approuvés par la Confédération, ceux des autres abattoirs par le canton.
-4 Quiconque exploite un abattoir doit être en possession d’une autorisation délivrée
+Art. 17a17
 
+Autorisation d’exploitation et obligation d’annoncer
+
+1 Les entreprises qui fabriquent, traitent ou entreposent des denrées alimentaires
+
+d’origine animale doivent être titulaires d’une autorisation d’exploitation délivrée
 par le canton.
-Art. 17a16
+2 Les entreprises actives dans le domaine des denrées alimentaires doivent annoncer
 
-Fabrication, transformation et entreposage de denrées alimentaires
-d’origine animale
+leurs activités à l’autorité d’exécution cantonale.
+3 Le Conseil fédéral peut prévoir des dérogations pour:
 
-Les établissements dans lesquels des denrées alimentaires d’origine animale sont
-fabriquées, transformées ou entreposées doivent être titulaires d’une autorisation
-d’exploiter délivrée par le canton. Le Conseil fédéral peut prévoir des dérogations.
+a.
+
+les entreprises dont les activités relèvent de la production primaire;
+
+b.
+
+les entreprises dont les activités présentent un faible risque pour la sécurité
+alimentaire.
 
 Section 4
 
@@ -517,6 +526,22 @@ doivent être conformes à la réalité.
 2 La publicité pour les denrées alimentaires ainsi que leur présentation et leur embal-
 
 lage ne doivent pas tromper le consommateur.
+
+16
+17
+
+Abrogés par le ch. I de la LF du 5 oct. 2007, avec effet au 1er avril 2008 (RO 2008 785
+788; FF 2006 6027).
+Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2002 775; FF 1999 5440). Nouvelle
+teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+7
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 3 Sont réputées trompeuses notamment les indications et les présentations propres à
 
 susciter chez le consommateur de fausses idées sur la fabrication, la composition, la
@@ -529,17 +554,6 @@ Imitation et confusion
 1 Les denrées alimentaires ne doivent pas être imitées à des fins de tromperie, ni
 
 fabriquées, traitées, distribuées, désignées ou prônées de manière à induire en erreur.
-16
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2006
-(RO 2002 775, 2005 5449; FF 1999 5440).
-
-7
-
-817.0
-
-Denrées alimentaires et divers objets usuels
-
 2 Les marchandises qui ne sont pas des denrées alimentaires ne doivent pas être
 
 entreposées, distribuées, désignées ou présentées de manière à pouvoir être confondues avec des denrées alimentaires.
@@ -554,7 +568,7 @@ Obligation de renseigner et désignation
 
 1 Quiconque distribue des denrées alimentaires renseigne, sur demande, l’acquéreur
 
-sur leur provenance (pays de production), leur dénomination spécifique et leur composition (ingrédients) ainsi que sur les indications prescrites à l’art. 21.17
+sur leur provenance (pays de production), leur dénomination spécifique et leur composition (ingrédients) ainsi que sur les indications prescrites à l’art. 21.18
 2 Quiconque distribue des denrées alimentaires préemballées doit indiquer sur l’em-
 
 ballage des informations concernant la dénomination spécifique et la composition
@@ -579,10 +593,21 @@ peut édicter des prescriptions particulières concernant la désignation des me
 mentaires:
 a.
 
+18
+
+8
+
 pour protéger la santé, notamment celle des personnes particulièrement
 exposées;
 
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur les entraves
+techniques au commerce, en vigueur depuis le 1er juillet 1996 (RS 946.51).
+
+Loi sur les denrées alimentaires
+
 b.
+
+817.0
 
 pour empêcher la tromperie, notamment dans les secteurs où les consommateurs peuvent très facilement être abusés du fait de la marchandise ou de la
 nature du commerce.
@@ -595,14 +620,6 @@ ajoutées des substances considérées comme vitales ou physiologiquement utiles
 
 alimentaires déclarées comme provenant de modes de culture spécifique (production
 intégrée, biologique, notamment); il peut s’agir de la reconnaissance d’une homologation de droit privé.
-17
-
-8
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 6 oct. 1995 sur les entraves
-techniques au commerce, en vigueur depuis le 1er juillet 1996 (RS 946.51).
-
-Loi sur les denrées alimentaires
 
 Chapitre 3
 Section 1
@@ -613,8 +630,6 @@ Principes
 Art. 22
 
 Méthodes d’analyse
-
-817.0
 
 1 Le Conseil fédéral établit des recommandations sur la façon d’analyser et d’appré-
 
@@ -629,25 +644,60 @@ parties du Manuel des denrées alimentaires, notamment les méthodes de référe
 qui y sont fixées.
 Art. 23
 
-Autocontrôle18
+Autocontrôle19
 
 1 Quiconque fabrique, traite, distribue, importe ou exporte des denrées alimentaires,
 
 des additifs et des objets usuels, doit veiller, dans le cadre de ses activités, à ce que
 les marchandises soient conformes aux exigences légales. Il est tenu de les analyser
 ou de les faire analyser, selon les règles de la bonne pratique de fabrication.
-2 Le contrôle officiel ne libère pas de l’autocontrôle.19
+2 Le contrôle officiel ne libère pas de l’autocontrôle.20
+2bis Quiconque constate que des denrées alimentaires ou des objets usuels qu’il a
+importés, fabriqués, transformés, traités ou distribués peuvent présenter un danger
+pour la santé doit veiller à ce qu’il n’en résulte aucun dommage pour les consommateurs. Si ces denrées alimentaires ou objets usuels ne se trouvent plus sous son
+contrôle immédiat, il doit informer sans délai les autorités d’exécution compétentes
+et collaborer avec elles.21
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+9
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 3 Le Conseil fédéral règle les conditions auxquelles on peut renoncer à l’analyse
 
 dans un cas précis.
-4 Les détenteurs d’animaux ou les acquéreurs d’animaux de boucherie informent
+4 Les détenteurs et les acquéreurs d’animaux de boucherie doivent informer le vété-
 
-l’inspecteur ou le contrôleur des viandes si un animal a eu des maladies ou s’il a été
-traité avec des médicaments.
+rinaire officiel ou l’auxiliaire officiel si un animal a eu des maladies ou s’il a été
+traité avec des médicaments.22
 5 Le
 
 Conseil fédéral peut définir la documentation à fournir en relation avec
-l’autocontrôle.20
+l’autocontrôle.23
+
+Art. 23a24
+
+Traçabilité
+
+1 La traçabilité des denrées alimentaires, des animaux destinés à la fabrication de
+
+denrées alimentaires et de toute autre substance destinée à être incorporée dans des
+denrées alimentaires ou susceptible de l’être doit être assurée à toutes les étapes de
+la fabrication, de la transformation et de la distribution.
+2 Des systèmes et des procédures permettant de fournir les informations pertinentes
+
+aux autorités lorsqu’elles en font la demande doivent être mis en place.
 
 Section 2
 
@@ -662,23 +712,6 @@ Inspection et prélèvement d’échantillons
 usuels, les locaux, les installations, les véhicules, les procédés de fabrication, les
 animaux, les plantes, les minéraux et les terrains utilisés à des fins agricoles, ainsi
 que les conditions d’hygiène; le contrôle se fait en règle générale par sondage.
-18
-19
-20
-
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-
-9
-
-817.0
-
-Denrées alimentaires et divers objets usuels
-
 2 Les organes de contrôle peuvent prélever des échantillons et consulter au besoin
 
 les bulletins de livraison, les recettes et les documents de contrôle.
@@ -694,6 +727,24 @@ Droits et devoirs du fabricant et du commerçant
 alimentaires, des additifs et des objets usuels doit seconder gratuitement les organes
 de contrôle dans l’accomplissement de leurs tâches et fournir les renseignements
 nécessaires.
+
+22
+23
+24
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+Loi sur les denrées alimentaires
+
+817.0
+
 2 Quiconque fait l’abattage d’animaux, doit mettre gratuitement à la disposition de
 
 l’inspecteur ou du contrôleur des viandes les locaux, les installations et le personnel
@@ -707,7 +758,7 @@ Art. 26
 
 Inspection des animaux avant et après l’abattage
 
-1 Après l’abattage, l’inspecteur ou le contrôleur des viandes examine la viande:
+1 Après l’abattage, le vétérinaire officiel ou l’auxiliaire officiel examine la viande:25
 
 a.
 
@@ -731,8 +782,6 @@ la procédure de contrôle des volailles.
 
 4 Il peut prévoir:
 
-10
-
 a.
 
 l’inspection des animaux avant l’abattage;
@@ -745,11 +794,7 @@ c.
 
 des exceptions pour la chasse.
 
-Loi sur les denrées alimentaires
-
-Art. 26a21
-
-817.0
+Art. 26a26
 
 Contrôle des denrées alimentaires d’origine animale
 
@@ -762,6 +807,10 @@ Contestations
 1 Lorsque les organes de contrôle constatent que les exigences légales ne sont pas
 
 remplies, ils prononcent une contestation. Celle-ci peut porter sur:
+
+25
+26
+
 a.
 
 les denrées alimentaires, les additifs ou les objets usuels;
@@ -773,6 +822,16 @@ les conditions d’hygiène;
 c.
 
 les locaux, les installations ou les véhicules;
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+
+11
+
+817.0
+
+Denrées alimentaires et divers objets usuels
 
 d.
 
@@ -815,8 +874,6 @@ Marchandises contestées
 
 1 Les organes de contrôle décident si les marchandises contestées:
 
-21
-
 a.
 
 peuvent être utilisées, assorties ou non de charges;
@@ -829,15 +886,6 @@ c.
 
 doivent être confisquées, puis rendues inoffensives, utilisées ou éliminées de
 façon inoffensive, aux frais des intéressés.
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-
-11
-
-817.0
-
-Denrées alimentaires et divers objets usuels
 
 2 Les organes de contrôle peuvent obliger les intéressés à élucider les causes des
 
@@ -853,7 +901,14 @@ contrôle. En cas d’inobservation répétée des charges, les organes de contr
 
 refoulées ou remises, pour complément d’enquête, au contrôle cantonal des denrées
 alimentaires compétent.
+
+12
+
+Loi sur les denrées alimentaires
+
 Art. 29
+
+817.0
 
 Autres contestations
 
@@ -892,10 +947,6 @@ infractions aux prescriptions du droit sur les denrées alimentaires.
 responsable et lui infliger un avertissement. Dans ce cas, on renoncera à toute autre
 peine.
 
-12
-
-Loi sur les denrées alimentaires
-
 Chapitre 4
 Section 1
 
@@ -905,8 +956,6 @@ Confédération
 Art. 32
 
 Importation, transit et exportation
-
-817.0
 
 1 La Confédération exécute la présente loi en ce qui concerne l’importation, le transit
 
@@ -922,7 +971,13 @@ légales.
 3 Elle peut laisser au contrôle cantonal des denrées alimentaires le soin d’exécuter
 
 certains contrôles et de prendre des décisions définitives.
+
+13
+
+817.0
 Art. 33
+
+Denrées alimentaires et divers objets usuels
 
 Interdiction d’importer
 
@@ -960,14 +1015,7 @@ Surveillance et coordination
 2 Elle coordonne les mesures d’exécution prises par les cantons ainsi que leur activi-
 
 té dans le domaine de l’information, lorsqu’il existe un intérêt national.
-
-13
-
-817.0
-
-Denrées alimentaires et divers objets usuels
-
-3 A cet effet elle peut:22
+3 A cet effet elle peut:27
 
 a.
 
@@ -983,12 +1031,33 @@ c.
 dans des situations extraordinaires, ordonner aux cantons certaines mesures
 d’exécution.
 
-4 Le service fédéral compétent effectue des essais en coopération avec les laboratoi-
+4 Le service fédéral compétent peut:
 
-res cantonaux aux fins d’uniformiser et d’harmoniser les méthodes d’analyse.
+27
+28
+
+14
+
+a.
+
+désigner des laboratoires de référence pour l’analyse des denrées alimentaires et des objets usuels;
+
+b.
+
+coordonner et soutenir les essais interlaboratoires effectués par les laboratoires cantonaux; il peut également procéder lui-même à des essais en collaboration avec les laboratoires cantonaux.28
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+Loi sur les denrées alimentaires
+
+817.0
+
 5 Le Conseil fédéral coordonne l’exécution de la présente loi, de la loi du 15 décem-
 
-bre 2000 sur les produits thérapeutiques23, de la loi du 29 avril 1998 sur l’agriculture24 et de la loi du 1er juillet 1966 sur les épizooties25.26
+bre 2000 sur les produits thérapeutiques29, de la loi du 29 avril 1998 sur l’agriculture30 et de la loi du 1er juillet 1966 sur les épizooties31.32
 Art. 37
 
 Dispositions d’exécution du Conseil fédéral
@@ -996,7 +1065,7 @@ Dispositions d’exécution du Conseil fédéral
 1 Le Conseil fédéral arrête les dispositions d’exécution.
 2 Il peut déléguer aux offices fédéraux concernés la compétence d’édicter des dispo-
 
-sitions de nature principalement technique ou administrative.27
+sitions de nature principalement technique ou administrative.33
 Art. 38
 
 Collaboration internationale
@@ -1013,28 +1082,7 @@ internationales, et reconnaître des services de contrôle et des certificats é
 butions que lui donne la présente loi.
 4 Les services fédéraux collaborent avec les institutions et organes spécialisés natio-
 
-naux et internationaux.
-
-22
-23
-24
-25
-26
-27
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-RS 812.21
-RS 910.1
-RS 916.40
-Introduit par le ch. II 5 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-
-Loi sur les denrées alimentaires
+naux et internationaux. Ils assument les tâches imposées par la collaboration internationale; ils transmettent notamment les informations nécessaires, assurent l’assistance administrative et participent aux inspections officielles.34
 
 Section 2
 
@@ -1044,8 +1092,6 @@ Art. 39
 
 Prescriptions cantonales
 
-817.0
-
 Les cantons édictent leurs prescriptions d’exécution et les communiquent aux autorités fédérales.
 Art. 40
 
@@ -1054,9 +1100,33 @@ Contrôle des denrées alimentaires
 1 Les cantons exécutent la présente loi dans la mesure où la Confédération n’est pas
 
 compétente et pourvoient au contrôle des denrées alimentaires à l’intérieur du pays.
+
+29
+30
+31
+32
+33
+34
+
+RS 812.21
+RS 910.1
+RS 916.40
+Introduit par le ch. II 5 de l’annexe à la loi du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
+(RO 2002 775 776; FF 1999 5440).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+15
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 2 Ils instituent à cet effet un chimiste cantonal, un vétérinaire cantonal, ainsi que le
 
-nombre nécessaire d’inspecteurs et de contrôleurs des denrées alimentaires, d’inspecteurs et de contrôleurs des viandes.
+nombre nécessaire d’inspecteurs et de contrôleurs des denrées alimentaires, de vétérinaires officiels et d’auxiliaires officiels.35
 3 Les cantons règlent les tâches de ces organes de contrôle dans les limites de la pré-
 
 sente loi; ils peuvent confier des tâches spéciales de contrôle à d’autres autorités
@@ -1065,11 +1135,11 @@ d’exécution.
 
 Il coordonne l’activité des laboratoires ainsi que celle des inspecteurs et contrôleurs
 des denrées alimentaires qui lui sont subordonnés.
-5 Le vétérinaire cantonal ou un vétérinaire désigné par le canton, ayant les qualifi-
+5 Le vétérinaire cantonal ou un vétérinaire désigné par le canton et ayant les qualifi-
 
-cations requises, dirige le contrôle dans le domaine de la détention et de l’abattage
-du bétail. Il coordonne l’activité des inspecteurs et contrôleurs des viandes qui lui
-sont subordonnés. Les cantons peuvent en outre le charger de contrôler la transformation de la viande.
+cations requises dirige le contrôle dans le domaine de la détention et de l’abattage du
+bétail. Il coordonne l’activité des vétérinaires officiels et des auxiliaires officiels qui
+lui sont subordonnés. Les cantons peuvent en outre le charger de contrôler la transformation de la viande.36
 6 Les cantons gèrent des laboratoires spécialisés dans l’analyse des échantillons. Ils
 
 peuvent se grouper pour gérer des laboratoires communs. Ils peuvent également
@@ -1083,6 +1153,36 @@ Formation et formation continue
 Conseil fédéral pour les fonctions qui leur sont assignées.
 2 Les cantons pourvoient à la formation et à la formation continue de ces personnes.
 
+Art. 41a37
+
+Commissions d’examens
+
+1 Le département compétent nomme des commissions d’examens pour l’organisa-
+
+tion des examens auxquels sont soumises les personnes qui exercent des fonctions
+dans le cadre de l’exécution de la présente loi.
+2 Les commissions d’examens notifient les résultats des examens par voie de déci-
+
+sion.
+3 Le Conseil fédéral peut déléguer aux cantons la compétence d’organiser les exa-
+
+mens pour les personnes exerçant des fonctions spécifiques dans le cadre de l’exécution de la présente loi.
+
+35
+36
+37
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+Loi sur les denrées alimentaires
+
 Section 3
 
 Prescriptions spéciales d’exécution
@@ -1091,15 +1191,10 @@ Art. 42
 
 Obligation de garder le secret
 
-Toutes les personnes chargées d’exécuter la présente loi sont soumises à l’obligation
-de garder le secret.
-
-15
-
 817.0
 
-Denrées alimentaires et divers objets usuels
-
+Toutes les personnes chargées d’exécuter la présente loi sont soumises à l’obligation
+de garder le secret.
 Art. 43
 
 Mise en garde publique
@@ -1113,6 +1208,38 @@ des distributeurs ou des vendeurs, ainsi que des organisations de consommateurs.
 3 Lorsque la population de plusieurs cantons est menacée, il incombe aux autorités
 fédérales de publier des informations et des recommandations.
 
+Art. 43a38
+
+Collaboration de tiers
+
+1 La Confédération et les cantons peuvent déléguer à des tiers, notamment des entre-
+
+prises ou des organisations, des tâches liées au contrôle officiel, ou créer des organisations appropriées à cet effet.
+2 Pour exercer leur activité, les tiers doivent être:
+
+a.
+
+accrédités en vertu du droit fédéral;
+
+b.
+
+reconnus par la Suisse en vertu d’un accord international;
+
+c.
+
+reconnus ou habilités à un autre titre par le droit fédéral.
+
+3 L’autorité compétente définit les tâches et les compétences qu’elle délègue aux
+
+tiers. Ceux-ci ne sont pas habilités à ordonner des mesures.
+4 Le Conseil fédéral et les cantons peuvent autoriser les tiers mandatés à percevoir
+
+des émoluments pour les tâches qu’ils accomplissent en vertu de la présente loi.
+5 La collaboration de tiers est soumise à la surveillance des pouvoirs publics. Les
+
+tiers doivent rendre compte à l’autorité de leur gestion et de leur comptabilité pour
+les activités relevant de cette collaboration.
+
 Chapitre 5
 
 Financement
@@ -1123,6 +1250,17 @@ Répartition des tâches
 
 La Confédération et les cantons assument les frais d’exécution de la présente loi
 dans leurs domaines respectifs de compétence.
+38
+
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+17
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 Art. 45
 
 Emoluments
@@ -1132,10 +1270,9 @@ Emoluments
 est exempt d’émoluments.
 2 Des émoluments sont perçus pour:
 
-a.
-
-l’inspection des animaux avant et après l’abattage;
-
+a.39 l’inspection des animaux avant et après l’abattage, pour autant qu’elle vise à
+mettre en œuvre la présente loi;
+abis.40 les contrôles des établissements de découpe;
 b.
 
 les contrôles effectués par les autorités de la Confédération;
@@ -1149,7 +1286,8 @@ d.
 des prestations et des contrôles spéciaux, non effectués d’office et ayant
 occasionné plus de travail que les contrôles habituels;
 
-e.28 les autorisations, excepté celles qui sont délivrées au titre de l’art. 17a.
+e.41 les autorisations, y compris les autorisations d’exploitation attribuées aux
+abattoirs et aux établissements de découpe; les autres autorisations d’exploitation au sens de l’art. 17a, al. 1, ne sont pas soumises à émolument.
 3 Le Conseil fédéral fixe les émoluments perçus pour les contrôles effectués par les
 
 autorités de la Confédération et le cadre tarifaire des émoluments cantonaux.
@@ -1161,30 +1299,45 @@ Pesage des animaux abattus
 Art. 46
 Le Conseil fédéral règle le mode de pesage des animaux abattus.
 
-28
-
-16
-
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
-(RO 2002 775 776; FF 1999 5440).
-
-Loi sur les denrées alimentaires
-
 Chapitre 7
 Section 1
 
 Dispositions pénales et voies de droit
-Dispositions pénales29
+Dispositions pénales42
 
 Art. 47
 
 Délits
 
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+
+niaire quiconque, intentionnellement:43
+
+39
+40
+41
+42
+
+43
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+
+Loi sur les denrées alimentaires
+
 817.0
 
-1 Sera puni de l’emprisonnement ou de l’amende quiconque aura, intentionnelle-
-
-ment:
 a.
 
 fabriqué, traité, entreposé, transporté ou distribué des produits nutritifs de
@@ -1204,30 +1357,35 @@ présumé, ils mettent la santé en danger;
 
 d.
 
-...30
+...44
 
 e.
 
 importé ou exporté des denrées alimentaires et des objets usuels dangereux
 pour la santé.
 
-2 La peine sera l’emprisonnement jusqu’à cinq ans ou l’amende, si le délinquant a
+2 La peine sera une peine privative de liberté de cinq ans au plus ou une peine pécu-
 
-agi par métier ou dans un dessein de lucre.
-3 La peine sera l’emprisonnement jusqu’à six mois ou l’amende, si le délinquant a
+niaire si le délinquant a agi par métier ou dans un dessein de lucre.45
+3 La peine sera une peine pécuniaire de 180 jours-amende au plus si le délinquant a
 
-agi par négligence.
+agi par négligence.46
+4 Le respect de l’obligation d’informer visée à l’art. 23, al. 2bis, peut constituer un
+
+motif de réduction de peine.47
 Art. 48
 
 Contraventions
 
-1 Sera puni des arrêts ou de l’amende jusqu’à 20 000 francs quiconque aura, inten-
+1 Sera puni d’une amende de 40 000 francs au plus quiconque aura, intentionnelle-
 
-tionnellement ou par négligence:
+ment:48
 
-29
-
-30
+44
+45
+46
+47
+48
 
 a.
 
@@ -1250,25 +1408,29 @@ e.
 
 abattu sans droit des animaux en dehors des abattoirs autorisés;
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+f.
+
+soustrait à l’examen, par les organes de contrôle, des denrées alimentaires,
+des additifs, des objets usuels, des locaux, des installations, des véhicules et
 Abrogée par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
 (RO 2005 971 972; FF 2004 1333 1343).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
 
-17
+19
 
 817.0
 
 Denrées alimentaires et divers objets usuels
 
-f.
-
-soustrait à l’examen, par les organes de contrôle, des denrées alimentaires,
-des additifs, des objets usuels, des locaux, des installations, des véhicules et
 des procédés de fabrication, ainsi que des animaux, des plantes, des minéraux ou des terrains utilisés pour la fabrication de denrées alimentaires,
 empêché ou entravé ce contrôle;
-
 g.
 
 fabriqué, traité, entreposé, transporté ou distribué des denrées alimentaires,
@@ -1294,7 +1456,13 @@ l.
 enfreint les restrictions, fondées sur la présente loi, concernant la publicité
 en faveur des boissons alcooliques ou du tabac;
 
-m. enfreint les prescriptions relatives au mode de pesage des animaux abattus.
+m. enfreint les prescriptions relatives au mode de pesage des animaux abattus;
+n.49 enfreint les dispositions relatives à l’autorisation d’exploitation ou à
+l’obligation d’annoncer au sens de l’art. 17a, à l’autocontrôle au sens de
+l’art. 23, al. 1, à l’obligation d’informer au sens de l’art. 23, al. 2bis, let. a, ou
+à la traçabilité au sens de l’art. 23a.
+1bis Quiconque a agi par négligence sera puni d’une amende de 20 000 francs au
+plus.50
 2 La tentative et la complicité sont punissables.
 3 Dans les cas de peu de gravité, on pourra renoncer à une poursuite pénale et à une
 
@@ -1303,7 +1471,7 @@ Art. 49
 
 Infractions commises dans une entreprise, faux dans les titres
 
-Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif31
+Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif51
 s’appliquent également, dans le domaine régi par le droit sur les denrées alimentaires, aux autorités cantonales.
 Art. 50
 
@@ -1315,32 +1483,28 @@ surveillance dévolue à la Confédération peut obliger les autorités cantonal
 2 L’Administration des douanes poursuit et juge les infractions aux prescriptions,
 
 fondées sur la présente loi, relatives à l’importation, au transit et à l’exportation.
-3 Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la
 
-loi fédérale du 9 mars 1978 sur la protection des animaux32, à la loi fédérale du
-1er octobre 1925 sur les douanes33, à la loi du 1er juillet 1966 sur les épizooties34, à la
-loi du 20 juin 1986 sur la chasse35 ou à la loi du 14 décembre 1973 sur la pêche36,
-31
-32
-33
-34
-35
-36
+49
+50
+51
 
-18
+20
 
+Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
+Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
+(RO 2008 785 788; FF 2006 6027).
 RS 313.0
-RS 455
-RS 631.0
-RS 916.40
-RS 922.0
-[RO 1975 2345 2589, 1985 660, 1992 186. RO 1991 2259 art. 27 ch. 1].
-Actuellement «la loi fédérale du 21 juin 1991 sur la pêche» (RS 923.0).
 
 Loi sur les denrées alimentaires
 
 817.0
 
+3 Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la
+
+loi fédérale du 9 mars 1978 sur la protection des animaux52, à la loi fédérale du
+1er octobre 1925 sur les douanes53, à la loi du 1er juillet 1966 sur les épizooties54, à la
+loi du 20 juin 1986 sur la chasse55 ou à la loi du 14 décembre 1973 sur la pêche56,
 poursuivie par l’Administration des douanes, la peine encourue pour l’infraction la
 plus grave sera appliquée; cette peine pourra être augmentée de façon appropriée.
 4 Les cantons confèrent aux organes d’exécution du contrôle des denrées alimentai-
@@ -1372,11 +1536,39 @@ de recours selon le droit cantonal.
 2 Ils instituent une autorité de recours appelée à vérifier si les décisions prises par
 
 leurs organes d’exécution, y compris le pouvoir d’appréciation de ceux-ci, sont conformes à la présente loi.
-Art. 5437
+Art. 5457
 
 Procédure fédérale
 
 Sauf disposition contraire de la présente loi, la procédure d’opposition et la procédure de recours sont régies par les dispositions générales de la procédure fédérale.
+
+52
+53
+
+54
+55
+56
+57
+
+RS 455
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
+ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art.
+41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+Actuellement «la loi du 18 mars 2005» (RS 631.0).
+RS 916.40
+RS 922.0
+[RO 1975 2345 2589, 1985 660, 1992 186. RO 1991 2259 art. 27 ch. 1].
+Actuellement «la loi fédérale du 21 juin 1991 sur la pêche» (RS 923.0).
+Nouvelle teneur selon le ch. 94 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+21
+
+817.0
+
+Denrées alimentaires et divers objets usuels
+
 Art. 55
 
 Délais
@@ -1388,18 +1580,6 @@ trôle des denrées alimentaires est de dix jours (art. 24, 28 à 30).
 3 Le délai de recours contre les décisions prises dans le cadre de l’inspection des
 
 animaux avant et après l’abattage est de cinq jours (art. 26, 28 et 30).
-
-37
-
-Nouvelle teneur selon le ch. 94 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-19
-
-817.0
-
-Denrées alimentaires et divers objets usuels
-
 Art. 56
 
 Effet suspensif et mesures provisionnelles
@@ -1442,50 +1622,48 @@ Art. 58
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+58
+59
+60
+
+22
+
 a.
 
 la loi du 8 décembre 1905 sur le commerce des denrées alimentaires et de
-divers objets usuels38;
+divers objets usuels58;
 
 b.
 
-la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe39;
+la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe59;
 
 c.
 
-la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel40.
-
-Art. 59
-
-Modification du droit en vigueur
-
-1. La loi du 9 mars 1978 sur la protection des animaux41 est modifiée
-comme il suit:
-Art. 32, al. 2 et 2bis
-...
-
-38
-39
-40
-41
-
-20
+la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel60.
 
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404]
 [RS 4 687]
 [RS 4 711]
-RS 455. La modifications mentionnée ci-dessous est insérée dans ladite loi.
 
 Loi sur les denrées alimentaires
 
+Art. 59
+
 817.0
 
-2. La loi du 1er juillet 1966 sur les épizooties42 est modifiée comme il suit:
+Modification du droit en vigueur
+
+1. La loi du 9 mars 1978 sur la protection des animaux61 est modifiée
+comme il suit:
+Art. 32, al. 2 et 2bis
+...
+2. La loi du 1er juillet 1966 sur les épizooties62 est modifiée comme il suit:
 Art. 10b
 ...
 Art. 52, al. 2 et 2bis
 ...
-3. La loi du 3 octobre 1951 sur l’agriculture43 est modifiée comme il suit:
+3. La loi du 3 octobre 1951 sur l’agriculture63 est modifiée comme il suit:
 Art. 39a
 ...
 Art. 47, al. 3
@@ -1502,21 +1680,14 @@ Disposition transitoire
 
 Le Conseil fédéral peut restreindre la publicité en faveur des boissons alcooliques et
 du tabac destinée spécialement aux jeunes, jusqu’à ce que des dispositions particulières soient introduites dans la présente loi. Les restrictions à la réclame fixées par
-la loi fédérale du 21 juin 1991 sur la radio et la télévision44 sont réservées.
-Art. 61
+la loi fédérale du 21 juin 1991 sur la radio et la télévision64 sont réservées.
+61
+62
+63
 
-Référendum et entrée en vigueur
+64
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er juillet 199545
-42
-43
-
-44
-45
-
+RS 455. La modifications mentionnée ci-dessous est insérée dans ladite loi.
 RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 931 942, 1979 2060,
@@ -1526,12 +1697,23 @@ appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art
 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15. RO 1998 3033
 annexe let. c].
 RS 784.40
-ACF du 1er mars 1995 (RO 1995 1489)
 
-21
+23
 
 817.0
-
-22
+Art. 61
 
 Denrées alimentaires et divers objets usuels
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er juillet 199565
+
+65
+
+24
+
+ACF du 1er mars 1995 (RO 1995 1489)

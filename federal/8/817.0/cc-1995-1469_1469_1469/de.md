@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 817.0
 
 (Lebensmittelgesetz, LMG)
-vom 9. Oktober 1992 (Stand am 20. Juni 2006)
+vom 9. Oktober 1992 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 32ter, 64 und 69bis der Bundesverfassung1,2
@@ -459,19 +459,28 @@ nigen sein.
 2 Der Bundesrat bestimmt die Mindestgrösse sowie die erforderlichen Räume und
 
 Einrichtungen je nach Art und Umfang der Schlachtungen.
-3 Die Pläne für die Errichtung oder Veränderung von Grossschlachtanlagen müssen
+3 und 4 ...14
 
-vom Bund, die Pläne für die Errichtung oder Veränderung der übrigen Schlachtanlagen vom Kanton genehmigt werden.
-4 Wer eine Schlachtanlage betreibt, braucht eine Betriebsbewilligung des Kantons.
+Art. 17a15
 
-Art. 17a14
+Bewilligungs- und Meldepflicht
 
-Herstellung, Verarbeitung und Lagerung von Lebensmitteln
-tierischer Herkunft
+1 Betriebe, die Lebensmittel tierischer Herkunft herstellen, behandeln oder lagern,
 
-Betriebe, in denen Lebensmittel tierischer Herkunft hergestellt, verarbeitet oder
-gelagert werden, bedürfen einer Betriebsbewilligung des Kantons. Der Bundesrat
-kann Ausnahmen vorsehen.
+bedürfen einer Betriebsbewilligung des Kantons.
+2 Andere Betriebe, welche mit Lebensmitteln umgehen, müssen ihre Tätigkeit der
+
+kantonalen Vollzugsbehörde melden.
+3 Der Bundesrat kann Ausnahmen vorsehen für Betriebe:
+
+a.
+
+die im Bereich der Primärproduktion tätig sind; oder
+
+b.
+
+in denen Tätigkeiten ausgeübt werden, die für die Lebensmittelsicherheit ein
+geringes Risiko darstellen.
 
 4. Abschnitt: Täuschung bei Lebensmitteln
 Art. 18
@@ -488,24 +497,27 @@ menten nicht täuschen.
 
 Konsumenten falsche Vorstellungen über Herstellung, Zusammensetzung, Beschaffenheit, Produktionsart, Haltbarkeit, Herkunft, besondere Wirkungen und Wert des
 Lebensmittels zu wecken.
+14
+15
+
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 2007, mit Wirkung seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2002 775; BBl 1999 6128).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008 (AS 2008
+785 788; BBl 2006 6337).
+
+7
+
+817.0
 Art. 19
+
+Lebensmittel und Gebrauchsgegenstände
 
 Nachahmung und Verwechslung
 
 1 Lebensmittel dürfen nicht zur Täuschung nachgeahmt oder in täuschender Weise
 
 hergestellt, behandelt, abgegeben, gekennzeichnet oder angepriesen werden.
-14
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2006
-(AS 2002 775, 2005 5449; BBl 1999 6128).
-
-7
-
-817.0
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Waren, die keine Lebensmittel sind, dürfen nicht so gelagert, abgegeben, gekenn-
 
 zeichnet oder angepriesen werden, dass sie mit Lebensmitteln verwechselt werden
@@ -519,7 +531,7 @@ Auskunftspflicht und Bezeichnung
 1 Wer Lebensmittel abgibt, informiert Abnehmer auf Verlangen über ihre Herkunft
 
 (Produktionsland), ihre Sachbezeichnung und Zusammensetzung (Zutaten) sowie
-über die weiteren nach Artikel 21 vorgeschriebenen Angaben.15
+über die weiteren nach Artikel 21 vorgeschriebenen Angaben.16
 2 Wer vorverpackte Lebensmittel abgibt, informiert auf der Packung über die Sach-
 
 bezeichnung und Zusammensetzung in mengenmässig absteigender Reihenfolge.
@@ -555,9 +567,8 @@ werden (Vitamine, Spuren- und Mengenelemente).
 4 Der Bundesrat legt die Voraussetzungen fest, denen die Lebensmittel entsprechen
 
 müssen, wenn sie mit dem Hinweis auf die spezifischen Anbauarten (insbesondere
-integrierter, biologischer Anbau) angepriesen werden; es kann sich um die Anerkennung privatrechtlicher Zulassungskriterien handeln.
 
-15
+16
 
 8
 
@@ -567,6 +578,8 @@ Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
 Lebensmittelgesetz
 
 817.0
+
+integrierter, biologischer Anbau) angepriesen werden; es kann sich um die Anerkennung privatrechtlicher Zulassungskriterien handeln.
 
 3. Kapitel: Lebensmittelkontrolle
 1. Abschnitt: Grundsätze
@@ -594,16 +607,48 @@ abgibt, einführt oder ausführt, muss im Rahmen seiner Tätigkeit dafür sorgen
 die Waren den gesetzlichen Anforderungen entsprechen. Er muss sie entsprechend
 der «Guten Herstellungspraxis» untersuchen oder untersuchen lassen.
 2 Die amtliche Kontrolle entbindet ihn nicht von der Pflicht zur Selbstkontrolle.
+2bis Wer feststellt, dass von ihm eingeführte, hergestellte, verarbeitete, behandelte
+oder abgegebene Lebensmittel oder Gebrauchsgegenstände die Gesundheit gefährden können, muss sicherstellen, dass die Konsumentinnen und Konsumenten nicht
+geschädigt werden. Befinden sich die Lebensmittel oder Gebrauchsgegenstände
+nicht mehr unter der unmittelbaren Kontrolle der betreffenden Person, so muss diese
+unverzüglich die zuständige Vollzugsbehörde informieren und mit dieser zusammenarbeiten.17
 3 Der
 
 Bundesrat regelt, unter welchen Voraussetzungen im Einzelfall von einer
 Untersuchung abgesehen werden kann.
 
-4 Tierhalter oder Abnehmer von Schlachttieren informieren den Fleischinspektor
+4 Halter und Abnehmer von Schlachttieren müssen den amtlichen Tierarzt oder den
 
-oder -kontrolleur, wenn beim Tier Gesundheitsstörungen aufgetreten sind oder wenn
-es mit Arzneimitteln behandelt worden ist.
-5 Der Bundesrat kann die Dokumentation der Selbstkontrolle regeln.16
+amtlichen Fachassistenten informieren, wenn bei einem Tier Gesundheitsstörungen
+aufgetreten sind oder wenn ein Tier mit Arzneimitteln behandelt worden ist.18
+5 Der Bundesrat kann die Dokumentation der Selbstkontrolle regeln.19
+
+17
+18
+19
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
+(AS 2002 775 776; BBl 1999 6128).
+
+9
+
+817.0
+Art. 23a20
+
+Lebensmittel und Gebrauchsgegenstände
+
+Rückverfolgbarkeit
+
+1 Lebensmittel, der Lebensmittelherstellung dienende Tiere sowie alle Stoffe, die
+
+dazu bestimmt sind oder von denen erwartet werden kann, dass sie in ein Lebensmittel verarbeitet werden, müssen über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar sein.
+2 Es müssen Systeme und Verfahren eingerichtet werden, damit den Behörden auf
+
+deren Verlangen die nötigen Auskünfte erteilt werden können.
 
 2. Abschnitt: Durchführung der Kontrolle
 Art. 24
@@ -622,18 +667,6 @@ Rezepturen und Kontrollunterlagen Einblick nehmen.
 3 Sie können im Rahmen ihrer Aufgabe während der üblichen Betriebszeit Grund-
 
 stücke, Betriebe, Räume und Fahrzeuge betreten.
-
-16
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
-
-9
-
-817.0
-
-Lebensmittel und Gebrauchsgegenstände
-
 Art. 25
 
 Rechte und Pflichten der Hersteller und Händler
@@ -658,9 +691,23 @@ Art. 26
 
 Schlachttier- und Fleischuntersuchung
 
-1 Der Fleischinspektor oder -kontrolleur untersucht nach der Schlachtung das Fleisch
+1 Der amtliche Tierarzt oder der amtliche Fachassistent untersucht nach der Schlach-
 
-von:
+tung das Fleisch von:21
+20
+21
+
+10
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+
+Lebensmittelgesetz
+
+817.0
+
 a.
 
 Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung;
@@ -695,7 +742,7 @@ c.
 
 Ausnahmen für die Jagd.
 
-Art. 26a17
+Art. 26a22
 
 Kontrolle von Lebensmitteln tierischer Herkunft
 
@@ -708,15 +755,6 @@ Beanstandungen
 1 Mit der Beanstandung stellen die Kontrollorgane fest, dass gesetzliche Anforde-
 
 rungen nicht erfüllt sind. Sie kann sich erstrecken auf:
-17
-
-10
-
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
-
-Lebensmittelgesetz
-
 a.
 
 Lebensmittel, Zusatzstoffe oder Gebrauchsgegenstände;
@@ -737,8 +775,6 @@ e.
 
 Tiere, Pflanzen, Mineralstoffe oder landwirtschaftlich genutzte Böden.
 
-817.0
-
 2 Eine Beanstandung erfolgt insbesondere, wenn Grenz- oder Toleranzwerte über-
 
 schritten sind.
@@ -757,6 +793,16 @@ soweit erkennbar den Anforderungen des Bestimmungslandes nicht entsprechen.
 
 5 Die Kontrollorgane können Waren, die offensichtlich gesundheitsgefährdend sind,
 bei der Durchfuhr beanstanden.
+22
+
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
+(AS 2002 775 776; BBl 1999 6128).
+
+11
+
+817.0
+
+Lebensmittel und Gebrauchsgegenstände
 
 3. Abschnitt: Massnahmen
 Art. 28
@@ -791,13 +837,7 @@ die Auflagen wiederholt missachtet werden, können die Kontrollorgane die Beseit
 
 oder an die zuständige kantonale Lebensmittelkontrolle für weitere Abklärungen
 überwiesen werden.
-
-11
-
-817.0
 Art. 29
-
-Lebensmittel und Gebrauchsgegenstände
 
 Andere Beanstandungen
 
@@ -828,7 +868,14 @@ men.
 4 Beschlagnahmte Waren, die sich nicht aufbewahren lassen, werden unter Berück-
 
 sichtigung der Interessen der Betroffenen verwertet oder beseitigt.
+
+12
+
+Lebensmittelgesetz
+
 Art. 31
+
+817.0
 
 Anzeige und Verwarnung
 
@@ -856,14 +903,7 @@ Lebensmitteln zu verhindern, die den gesetzlichen Anforderungen nicht entspreche
 3 Er kann bestimmte Kontrollen und den abschliessenden Entscheid der kantonalen
 
 Lebensmittelkontrolle überlassen.
-
-12
-
-Lebensmittelgesetz
-
 Art. 33
-
-817.0
 
 Einfuhrverbot
 
@@ -894,7 +934,13 @@ Vollzug in der Armee
 In ortsfesten Anlagen, die von der Armee benützt werden, vollzieht der Bund die
 Lebensmittelkontrolle soweit möglich durch die kantonalen Vollzugsorgane. Im
 Übrigen sorgt die Armee selbst dafür, dass die Anforderungen dieses Gesetzes eingehalten werden. Der Bundesrat regelt das Verfahren und die Zuständigkeit.
+
+13
+
+817.0
 Art. 36
+
+Lebensmittel und Gebrauchsgegenstände
 
 Aufsicht und Koordination
 
@@ -902,7 +948,7 @@ Aufsicht und Koordination
 2 Er koordiniert die Vollzugsmassnahmen der Kantone und ihre Informationstätig-
 
 keit, soweit ein gesamtschweizerisches Interesse besteht.
-3 Er kann zu diesem Zweck:18
+3 Er kann zu diesem Zweck:23
 
 a.
 
@@ -916,42 +962,29 @@ c.
 
 bei ausserordentlichen Verhältnissen bestimmte Vollzugsmassnahmen gegenüber den Kantonen anordnen.
 
-4 Die
+4 Die zuständige Bundesstelle kann:
 
-zuständige Bundesstelle führt zur Vereinheitlichung und Abstimmung der
-Untersuchungsmethoden Ringversuche mit den kantonalen Laboratorien durch.
+a.
+
+für die Untersuchung von Lebensmitteln und Gebrauchsgegenständen Referenzlaboratorien bezeichnen;
+
+b.
+
+die Ringversuche der kantonalen Laboratorien koordinieren und unterstützen; sie kann mit den kantonalen Laboratorien auch eigene Ringversuche
+durchführen.24
 
 5 Der Bundesrat koordiniert den Vollzug dieses Gesetzes, des Heilmittelgesetzes
 
-vom 15. Dezember 200019, des Landwirtschaftsgesetzes vom 29. April 199820 und
-des Tierseuchengesetzes vom 1. Juli 196621.22
-18
-19
-20
-21
-22
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
-SR 812.21
-SR 910.1
-SR 916.40
-Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
-
-13
-
-817.0
+vom 15. Dezember 200025, des Landwirtschaftsgesetzes vom 29. April 199826 und
+des Tierseuchengesetzes vom 1. Juli 196627.28
 Art. 37
-
-Lebensmittel und Gebrauchsgegenstände
 
 Ausführungsvorschriften des Bundesrates
 
 1 Der Bundesrat erlässt die Ausführungsvorschriften.
 2 Er kann den Erlass von Vorschriften vorwiegend technischer oder administrativer
 
-Natur auf die in der Sache zuständigen Bundesämter übertragen.23
+Natur auf die in der Sache zuständigen Bundesämter übertragen.29
 Art. 38
 
 Internationale Zusammenarbeit
@@ -964,13 +997,41 @@ Empfehlungen und Aussenhandelsbeziehungen.
 2 Er kann im Rahmen dieses Gesetzes Normen über Lebensmittel und Gebrauchs-
 
 gegenstände für anwendbar erklären, die von internationalen Organisationen empfohlen werden, sowie ausländische Prüfstellen und Zeugnisse anerkennen.
+23
+24
+25
+26
+27
+28
+29
+
+14
+
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
+(AS 2002 775 776; BBl 1999 6128).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+SR 812.21
+SR 910.1
+SR 916.40
+Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
+1. Jan. 2002 (SR 812.21).
+Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
+(AS 2002 775 776; BBl 1999 6128).
+
+Lebensmittelgesetz
+
+817.0
+
 3 Er kann im Rahmen der Befugnisse, die ihm dieses Gesetz erteilt, völkerrechtliche
 
 Verträge abschliessen.
 4 Die
 
 Bundesstellen arbeiten mit nationalen und internationalen Fachstellen und
-Institutionen zusammen.
+Institutionen zusammen. Sie nehmen die durch die internationale Zusammenarbeit
+bedingten Aufgaben wahr; namentlich erstatten sie die notwendigen Meldungen,
+leisten Amtshilfe und beteiligen sich an amtlichen Inspektionen.30
 
 2. Abschnitt: Kantone
 Art. 39
@@ -988,8 +1049,8 @@ Lebensmittelkontrolle
 sorgen für die Lebensmittelkontrolle im Inland.
 2 Sie setzen dazu einen Kantonschemiker, einen Kantonstierarzt sowie die notwen-
 
-dige Anzahl Lebensmittelinspektoren, Fleischinspektoren, Lebensmittelkontrolleure
-und Fleischkontrolleure ein.
+dige Anzahl Lebensmittelinspektoren, Lebensmittelkontrolleure, amtliche Tierärzte
+und amtliche Fachassistenten ein.31
 3 Die Kantone regeln die Aufgaben dieser Kontrollorgane im Rahmen dieses Geset-
 
 zes; sie können weiteren Vollzugsbehörden besondere Kontrollaufgaben übertragen.
@@ -999,27 +1060,31 @@ diniert die Tätigkeit der ihm unterstellten Laboratorien, Lebensmittelinspektor
 Lebensmittelkontrolleure.
 5 Der Kantonstierarzt oder ein vom Kanton eingesetzter Tierarzt, der die Anforde-
 
-rungen erfüllt, leitet die Kontrolle im Bereich der Tierhaltung und der Schlachtung.
-Er koordiniert die Tätigkeit der ihm unterstellten Fleischinspektoren und Fleisch-
-
-23
-
-14
-
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
-
-Lebensmittelgesetz
-
-817.0
-
-kontrolleure. Die Kantone können ihn überdies mit der Kontrolle der Verarbeitung
-des Fleisches beauftragen.
+rungen erfüllt, leitet die Kontrollen im Bereich der Tierhaltung und der Schlachtung.
+Er koordiniert die Tätigkeit der ihm unterstellten amtlichen Tierärzte und amtlichen
+Fachassistenten. Die Kantone können ihn überdies mit der Kontrolle der Verarbeitung des Fleisches beauftragen.32
 6 Zur Untersuchung der Proben betreiben die Kantone hiefür spezialisierte Laborato-
 
 rien. Die Kantone können sich zur Führung gemeinsamer Laboratorien zusammenschliessen. Sie können auch geeignete private Laboratorien mit der Untersuchung
 von Proben beauftragen.
+
+30
+31
+32
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+
+15
+
+817.0
 Art. 41
+
+Lebensmittel und Gebrauchsgegenstände
 
 Aus- und Weiterbildung
 
@@ -1027,6 +1092,20 @@ Aus- und Weiterbildung
 
 ligen Funktionen festgelegten Anforderungen erfüllen.
 2 Die Kantone sorgen für ihre Aus- und Weiterbildung.
+
+Art. 41a33
+
+Prüfungskommissionen
+
+1 Das zuständige Departement ernennt Prüfungskommissionen, welche die Prüfun-
+
+gen der Personen durchführen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.
+2 Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfü-
+
+gung.
+3 Der Bundesrat kann die Durchführung von Prüfungen von Personen, die bestimmte
+
+Funktionen beim Vollzug dieses Gesetzes wahrnehmen, an die Kantone delegieren.
 
 3. Abschnitt: Besondere Vollzugsvorschriften
 Art. 42
@@ -1051,6 +1130,52 @@ oder Verkäufer sowie die Konsumentenorganisationen an.
 3 Ist die Bevölkerung mehrerer Kantone gefährdet, so obliegen die Information und
 
 die Abgabe von Empfehlungen den Bundesbehörden.
+Art. 43a34
+
+Mitarbeit Dritter
+
+1 Bund und Kantone können Dritten, namentlich Unternehmen und Organisationen,
+
+Aufgaben im Zusammenhang mit den amtlichen Kontrollen übertragen oder zu
+diesem Zwecke geeignete Organisationen schaffen.
+2 Die Dritten müssen für ihre Tätigkeit:
+
+33
+34
+
+16
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+
+Lebensmittelgesetz
+
+817.0
+
+a.
+
+nach Bundesrecht akkreditiert sein;
+
+b.
+
+von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
+sein; oder
+
+c.
+
+durch das Bundesrecht anderweitig ermächtigt oder anerkannt sein.
+
+3 Die zuständige Behörde umschreibt die Aufgaben und Befugnisse, die sie den
+
+Dritten überträgt. Diese können keine Massnahmen verfügen.
+4 Der Bundesrat und die Kantone können die beauftragten Dritten ermächtigen, für
+
+ihre Tätigkeit im Rahmen dieses Gesetzes Gebühren in Rechnung zu stellen.
+5 Die Mitarbeit Dritter steht unter staatlicher Aufsicht. Die Dritten haben der Behör-
+
+de über ihre Geschäfts- und Rechnungsführung im Bereich der Mitwirkung Rechenschaft abzulegen.
 
 5. Kapitel: Finanzierung
 Art. 44
@@ -1065,19 +1190,10 @@ Gebühren
 1 Soweit das Gesetz nichts anderes bestimmt, ist die Lebensmittelkontrolle gebüh-
 
 renfrei.
-
-15
-
-817.0
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Gebühren werden erhoben für:
 
-a.
-
-die Schlachttier- und Fleischuntersuchung;
-
+a.35 die Schlachttier- und Fleischuntersuchung, soweit sie dem Zweck dieses Gesetzes dient;
+abis.36 die Kontrollen von Zerlegebetrieben;
 b.
 
 Kontrollen, die von den Bundesbehörden durchgeführt werden;
@@ -1092,7 +1208,27 @@ besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
 durchgeführt worden sind und einen Aufwand verursacht haben, der über die
 übliche Kontrolltätigkeit hinausgeht;
 
-e.24 Bewilligungen, ausgenommen Bewilligungen nach Artikel 17a.
+e.37 Bewilligungen, einschliesslich Betriebsbewilligungen für Schlachtanlagen
+und Zerlegebetriebe; die übrigen Betriebsbewilligungen nach Artikel 17a
+Absatz 1 sind gebührenfrei.
+
+35
+36
+37
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+
+17
+
+817.0
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Der Bundesrat setzt die Gebühren für die Kontrolle durch Bundesbehörden fest
 
 und bestimmt den Rahmen für die kantonalen Gebühren.
@@ -1102,20 +1238,14 @@ Art. 46
 Der Bundesrat regelt die Ermittlung des Schlachtgewichts.
 
 7. Kapitel: Strafbestimmungen und Rechtsschutz
-1. Abschnitt: Strafbestimmungen25
+1. Abschnitt: Strafbestimmungen38
 Art. 47
 
 Vergehen
 
-1 Mit Gefängnis oder Busse wird bestraft, wer vorsätzlich:
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-24
-25
-
-26
-
-16
-
+lich:39
 a.
 
 Nahrungsmittel so herstellt, behandelt, lagert, transportiert oder abgibt, dass
@@ -1133,37 +1263,51 @@ Gebrauchsgegenstände so herstellt, behandelt, lagert, transportiert oder abgibt
 
 d.
 
-...26
+...40
 
 e.
 
 gesundheitsgefährdende Lebensmittel und Gebrauchsgegenstände ein- oder
 ausführt.
-Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
-(AS 2002 775 776; BBl 1999 6128).
+
+2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Freiheits-
+
+strafe bis zu fünf Jahren oder Geldstrafe.41
+3 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.42
+
+38
+
+39
+40
+41
+42
+
+18
+
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 2005
 (AS 2005 971 972; BBl 2004 1455 1465).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
 
 Lebensmittelgesetz
 
 817.0
 
-2 Handelt der Täter gewerbsmässig oder aus Gewinnsucht, so ist die Strafe Gefäng-
+4 Die Erfüllung der Informationspflicht nach Artikel 23 Absatz 2bis kann als Strafmilderungsgrund berücksichtigt werden.43
 
-nis bis zu fünf Jahren oder Busse.
-3 Handelt der Täter fahrlässig, ist die Strafe Gefängnis bis zu sechs Monaten oder
-
-Busse.
 Art. 48
 
 Übertretungen
 
-1 Mit Haft oder Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich oder
+1 Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:44
 
-fahrlässig:
 a.
 
 den Vorschriften über den hygienischen Umgang mit Lebensmitteln zuwiderhandelt;
@@ -1212,22 +1356,38 @@ l.
 
 den auf dieses Gesetz gestützten Werbebeschränkungen für alkoholische Getränke oder Tabak und andere Raucherwaren zuwiderhandelt;
 
-m. den Vorschriften über die Ermittlung des Schlachtgewichts zuwiderhandelt.
+m. den Vorschriften über die Ermittlung des Schlachtgewichts zuwiderhandelt;
+n. 45 den Vorschriften über die Bewilligungs- und Meldepflicht nach Artikel 17a,
+die Selbstkontrolle nach Artikel 23 Absatz 1, die Informationspflicht nach
+
+43
+44
+45
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+
+19
+
+817.0
+
+Lebensmittel und Gebrauchsgegenstände
+
+Artikel 23 Absatz 2bis Buchstabe a oder die Rückverfolgbarkeit nach Artikel 23a zuwiderhandelt.
+1bis Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.46
 2 Versuch und Gehilfenschaft sind strafbar.
 3 In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet
 
 werden.
-
-17
-
-817.0
 Art. 49
-
-Lebensmittel und Gebrauchsgegenstände
 
 Widerhandlungen in Geschäftsbetrieben, Urkundenfälschung
 
-Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197427
+Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197447
 gelten im Bereich des Lebensmittelrechts auch für die kantonalen Behörden.
 Art. 50
 
@@ -1242,9 +1402,9 @@ Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.
 3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
 Zollverwaltung zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom
-9. März 197828, das Zollgesetz vom 1. Oktober 192529, das Tierseuchengesetz vom
-1. Juli 196630, das Jagdgesetz vom 20. Juni 198631 oder das Bundesgesetz vom
-14. Dezember 197332 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
+9. März 197848, das Zollgesetz vom 1. Oktober 192549, das Tierseuchengesetz vom
+1. Juli 196650, das Jagdgesetz vom 20. Juni 198651 oder das Bundesgesetz vom
+14. Dezember 197352 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 4 Die Kantone verleihen den Vollzugsorganen der Lebensmittelkontrolle die Eigen-
 
 schaft von Beamten der gerichtlichen Polizei.
@@ -1253,6 +1413,35 @@ Art. 51
 Verfahrenskosten
 
 Der Verurteilte trägt die Verfahrenskosten, einschliesslich der Kosten des Verwaltungsverfahrens.
+
+46
+47
+48
+49
+
+50
+51
+52
+
+20
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. April 2008
+(AS 2008 785 788; BBl 2006 6337).
+SR 313.0
+SR 455
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002
+248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007
+1411 Art. 131 Abs. 1]. Heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+SR 916.40
+SR 922.0
+[AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III, 1992 1860 Art. 75 Ziff. 1.
+AS 1991 2259 Art. 27 Ziff. 1]. Heute: das BG vom 21. Juni 1991 (SR 923.0).
+
+Lebensmittelgesetz
+
+817.0
 
 2. Abschnitt: Rechtsschutz
 Art. 52
@@ -1270,28 +1459,7 @@ Recht im Rahmen dieses Gesetzes.
 2 Sie setzen eine Beschwerdeinstanz ein, die Verfügungen, einschliesslich des Er-
 
 messens ihrer Vollzugsorgane, nach diesem Gesetz überprüfen kann.
-27
-28
-29
-30
-31
-32
-
-18
-
-SR 313.0
-SR 455
-SR 631.0
-SR 916.40
-SR 922.0
-[AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III, 1992 1860 Art. 75 Ziff. 1.
-AS 1991 2259 Art. 27 Ziff. 1]. Siehe heute das BG vom 21. Juni 1991 (SR 923.0).
-
-Lebensmittelgesetz
-
-Art. 5433
-
-817.0
+Art. 5453
 
 Bundesrechtspflege
 
@@ -1328,8 +1496,19 @@ Die Körperschaft haftet für den Schaden, wenn ihre Behörde beim Vollzug diese
 Gesetzes widerrechtlich:
 a.
 
+53
+
 einen Entscheid über die vorsorglichen Massnahmen getroffen hat (Art. 30
 und 56);
+
+Fassung gemäss Anhang Ziff. 94 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+21
+
+817.0
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -1353,42 +1532,49 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-33
-34
-
-das Bundesgesetz vom 8. Dezember 190534 betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
-Fassung gemäss Anhang Ziff. 94 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
-
-19
-
-817.0
-
-Lebensmittel und Gebrauchsgegenstände
+das Bundesgesetz vom 8. Dezember 190554 betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 
 b.
 
-das Bundesgesetz vom 24. Juni 191035 betreffend das Absinthverbot;
+das Bundesgesetz vom 24. Juni 191055 betreffend das Absinthverbot;
 
 c.
 
-das Bundesgesetz vom 7. März 191236 betreffend das Verbot von Kunstwein
+das Bundesgesetz vom 7. März 191256 betreffend das Verbot von Kunstwein
 und Kunstmost.
 
 Art. 59
 
 Änderung bisherigen Rechts
 
-1. Das Tierschutzgesetz vom 9. März 197837 wird wie folgt geändert:
+1. Das Tierschutzgesetz vom 9. März 197857 wird wie folgt geändert:
 Art. 32 Abs. 2 und 2bis
 ...
-2. Das Tierseuchengesetz vom 1. Juli 196638 wird wie folgt geändert:
+2. Das Tierseuchengesetz vom 1. Juli 196658 wird wie folgt geändert:
 Art. 10b
 ...
 Art. 52 Abs. 2 und 2bis
 ...
-3. Das Landwirtschaftsgesetz vom 3. Oktober 195139 wird wie folgt geändert:
+
+54
+55
+56
+57
+58
+
+22
+
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
+[BS 4 658]
+[BS 4 682]
+SR 455. Text eingefügt im genannten Gesetz.
+SR 916.40. Text eingefügt im genannten Gesetz.
+
+Lebensmittelgesetz
+
+817.0
+
+3. Das Landwirtschaftsgesetz vom 3. Oktober 195159 wird wie folgt geändert:
 Art. 39a
 ...
 Art. 47 Abs. 3
@@ -1399,38 +1585,14 @@ Art. 71 Abs. 1
 ...
 Art. 73
 ...
-
-35
-36
-37
-38
-39
-
-20
-
-[BS 4 658]
-[BS 4 682]
-SR 455. Text eingefügt im genannten Gesetz.
-SR 916.40. Text eingefügt im genannten Gesetz.
-[AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
-Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang
-Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611,
-1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11,
-1994 28, 1995 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190,
-1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
-
-Lebensmittelgesetz
-
 Art. 60
-
-817.0
 
 Übergangsbestimmung
 
 Bis zum Erlass besonderer Bestimmungen über Werbebeschränkungen in diesem
 Gesetz kann der Bundesrat die Werbung für alkoholische Getränke und für Tabak,
 welche sich speziell an die Jugend richtet, einschränken. Vorbehalten bleiben die
-Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199140 über Radio und
+Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199160 über Radio und
 Fernsehen.
 Art. 61
 
@@ -1439,18 +1601,26 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199541
+Datum des Inkrafttretens: 1. Juli 199561
 
-40
-41
+59
 
+60
+61
+
+[AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
+Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang
+Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611,
+1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1571 2080 Anhang Ziff. 11,
+1994 28, 1995 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 1997 1187 1190,
+1998 1822 Art. 15. AS 1998 3033 Anhang Bst. c]
 SR 784.40
 BRB vom 1. März 1995 (AS 1995 1487)
 
-21
+23
 
 817.0
 
-22
+24
 
 Lebensmittel und Gebrauchsgegenstände
