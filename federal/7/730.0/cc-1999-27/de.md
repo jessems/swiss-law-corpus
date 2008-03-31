@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Energiegesetz vom 26. Juni 1998 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energiegesetz
 730.0
 
 (EnG)
-vom 26. Juni 1998 (Stand am 13. Juni 2006)
+vom 26. Juni 1998 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies und 24octies der Bundesverfassung1,
@@ -222,7 +222,7 @@ Art. 8
 
 Serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
 
-1 Der Bundesrat kann Vorschriften erlassen über:
+1 Der Bundesrat erlässt Vorschriften über:7
 
 a.
 
@@ -238,9 +238,12 @@ Fahrzeuge und Geräte.
 
 kation (Departement) kann mit den Herstellern oder Importeuren Verbrauchs-Zielwerte vereinbaren zur Reduktion des spezifischen Energieverbrauchs von serienmässig hergestellten Anlagen, Fahrzeugen und Geräten, die in erheblichem Ausmass
 Energie verbrauchen.
-3 Kommt keine Vereinbarung zustande, so kann der Bundesrat Verbrauchs-Zielwerte
+3 Kommt keine Vereinbarung zustande oder werden die vereinbarten Verbrauchs-
 
-erlassen und, sofern diese nicht erreicht werden, Anforderungen für das Inverkehrbringen derartiger Anlagen, Fahrzeuge und Geräte vorschreiben.
+Zielwerte nicht erreicht, so kann der Bundesrat Anforderungen für das Inverkehrbringen derartiger Anlagen, Fahrzeuge und Geräte vorschreiben. Für Geräte, die
+in erheblichem Ausmass Elektrizität verbrauchen, eine breite Anwendung finden
+und technisch ausgereift sind, sowie für den Standby-Verbrauch, erlässt er solche
+Anforderungen.8
 4 Der Bundesrat kann anstelle von Anforderungen für das Inverkehrbringen markt-
 
 wirtschaftliche Instrumente einführen.
@@ -252,6 +255,24 @@ Ziele marktwirtschaftlicher Instrumente sind dem Stand der Technik und den inter
 6 Bei allen Massnahmen des Bundesrates nach den Absätzen 1–5 sind die Vor-
 
 schriften dieses Gesetzes über die Zusammenarbeit mit der Wirtschaft zu beachten.
+
+6
+7
+8
+
+4
+
+Fassung gemäss Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
+seit 1. Jan. 2005 (SR 732.1).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetz vom 23. März 2007, in Kraft
+seit 1. April 2008 (SR 734.7; AS 2008 775).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetz vom 23. März 2007, in Kraft
+seit 1. April 2008 (SR 734.7; AS 2008 775).
+
+730.0
+
+Gesetz
+
 Art. 9
 
 Gebäudebereich
@@ -264,17 +285,6 @@ Energien.
 
 bauten und bestehenden Gebäuden. Dabei berücksichtigen sie den Stand der Technik
 und vermeiden ungerechtfertigte technische Handelshemmnisse.
-6
-
-4
-
-Fassung gemäss Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2005 (SR 732.1).
-
-730.0
-
-Gesetz
-
 3 Sie erlassen insbesondere Vorschriften über die verbrauchsabhängige Heiz- und
 
 Warmwasserkostenabrechnung in Neubauten.
@@ -324,8 +334,12 @@ b.
 
 Feldversuche und Analysen, die der Erprobung und Beurteilung von Energietechniken, der Evaluation von energiepolitischen Massnahmen oder der
 Erfassung der erforderlichen Daten dienen.
+5
 
+730.0
 Art. 13
+
+Energie
 
 Energie- und Abwärmenutzung
 
@@ -337,12 +351,6 @@ zur sparsamen und rationellen Energienutzung;
 b.
 
 zur Nutzung erneuerbarer Energien;
-
-5
-
-730.0
-
-Energie
 
 c.
 
@@ -389,18 +397,18 @@ erneuerbaren Energien und Abwärme. Mindestens 50 Prozent des einem Kanton
 zugesprochenen Globalbeitrages sind zur Förderung von Massnahmen Privater
 reserviert.
 
-3 Die Globalbeiträge dürfen den vom Kanton zur Durchführung des Programms
-
-bewilligten jährlichen Kredit nicht überschreiten. Ihre Höhe richtet sich nach Massgabe des kantonalen Kredits und der Wirksamkeit des kantonalen Förderprogramms.
-4 Die Kantone erstatten dem Bundesamt jährlich Bericht, insbesondere über die
-
-Wirksamkeit und die Auswirkungen des durchgeführten Programms und die Verwendung der zur Verfügung gestellten finanziellen Mittel.
 6
 
 730.0
 
 Gesetz
 
+3 Die Globalbeiträge dürfen den vom Kanton zur Durchführung des Programms
+
+bewilligten jährlichen Kredit nicht überschreiten. Ihre Höhe richtet sich nach Massgabe des kantonalen Kredits und der Wirksamkeit des kantonalen Förderprogramms.
+4 Die Kantone erstatten dem Bundesamt jährlich Bericht, insbesondere über die
+
+Wirksamkeit und die Auswirkungen des durchgeführten Programms und die Verwendung der zur Verfügung gestellten finanziellen Mittel.
 5 Die jährlich nicht verwendeten finanziellen Mittel sind dem Bund zurückzuerstat-
 
 ten. Anstelle einer Rückerstattung kann das Bundesamt den Übertrag zugunsten des
@@ -458,19 +466,18 @@ g.
 Vereinbarung von Zielen für die Entwicklung des Energieverbrauchs von
 Grossverbrauchern.
 
-2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone können Vereinbarun-
-
-gen durch die Vorgabe mengenmässiger Ziele und entsprechender Fristen fördern.
-3 Die Organisationen arbeiten bei der Erfüllung ihrer Aufgaben mit den zuständigen
-
-Behörden des Bundes und der Kantone sowie mit weiteren betroffenen Organisationen zusammen.
-
 7
 
 730.0
 
 Energie
 
+2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone können Vereinbarun-
+
+gen durch die Vorgabe mengenmässiger Ziele und entsprechender Fristen fördern.
+3 Die Organisationen arbeiten bei der Erfüllung ihrer Aufgaben mit den zuständigen
+
+Behörden des Bundes und der Kantone sowie mit weiteren betroffenen Organisationen zusammen.
 Art. 18
 
 Leistungsauftrag und Aufsicht der öffentlichen Hand
@@ -527,9 +534,6 @@ Auskunftspflicht
 
 Verkehr bringt oder betreibt, muss den Bundesbehörden die Auskünfte erteilen,
 welche für die Vorbereitung, die Durchführung und die Untersuchung der Wirksamkeit der Massnahmen erforderlich sind.
-2 Den Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es
-
-ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Anlagen zu ermöglichen.
 
 8
 
@@ -537,6 +541,9 @@ ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Anlagen zu ermö
 
 Gesetz
 
+2 Den Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es
+
+ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Anlagen zu ermöglichen.
 Art. 22
 
 Bearbeitung von Personendaten
@@ -573,7 +580,7 @@ Rechtspflege
 
 1 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestim-
 
-mungen über die Bundesrechtspflege.7
+mungen über die Bundesrechtspflege.9
 2 Streitigkeiten im Zusammenhang mit der Abrechnung der Heiz- und Warmwasser-
 
 kosten (Art. 9 Abs. 3) beurteilt das Zivilgericht. Bei Mietverhältnissen gilt das
@@ -585,16 +592,8 @@ Behördenbeschwerde
 Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in
 Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des
 eidgenössischen Rechts zu ergreifen.
-Art. 27
 
-Enteignung
-
-1 Für das Erstellen von Anlagen zur Gewinnung von Geothermie und Kohlenwasser-
-
-stoffen oder zur Nutzung von Abwärme, welche im öffentlichen Interesse stehen,
-können die Kantone enteignen oder dieses Recht Dritten übertragen.
-
-7
+9
 
 Fassung gemäss Anhang Ziff. 69 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -602,10 +601,17 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 9
 
 730.0
+Art. 27
 
 Energie
 
-2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 19308
+Enteignung
+
+1 Für das Erstellen von Anlagen zur Gewinnung von Geothermie und Kohlenwasser-
+
+stoffen oder zur Nutzung von Abwärme, welche im öffentlichen Interesse stehen,
+können die Kantone enteignen oder dieses Recht Dritten übertragen.
+2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193010
 über die Enteignung für anwendbar erklären. Sie sehen vor, dass:
 
 a.
@@ -622,7 +628,7 @@ genau bestimmen lassen.
 
 das eidgenössische Enteignungsrecht.
 
-7. Kapitel: Strafbestimmung9
+7. Kapitel: Strafbestimmung11
 Art. 28
 1 Mit Haft oder Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -631,7 +637,7 @@ a.
 Vorschriften über serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
 verletzt (Art. 8);
 
-abis.10 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
+abis.12 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
 b.
 
 von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 21);
@@ -645,22 +651,14 @@ an ihn gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 3 Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet
 
-sich nach dem Bundesgesetz vom 22. März 197411 über das Verwaltungsstrafrecht.
+sich nach dem Bundesgesetz vom 22. März 197413 über das Verwaltungsstrafrecht.
 Zuständige Behörde ist das Bundesamt.
-
-8. Kapitel: Schlussbestimmungen
-Art. 29
-
-Aufhebung bisherigen Rechts
-
-Der Energienutzungsbeschluss vom 14. Dezember 199012 wird aufgehoben.
-
-8
-9
 
 10
 11
+
 12
+13
 
 10
 
@@ -671,12 +669,17 @@ von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 Eingefügt durch Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
 seit 1. Jan. 2005 (SR 732.1).
 SR 313.0
-[AS 1991 1018]
 
 730.0
 
 Gesetz
 
+8. Kapitel: Schlussbestimmungen
+Art. 29
+
+Aufhebung bisherigen Rechts
+
+Der Energienutzungsbeschluss vom 14. Dezember 199014 wird aufgehoben.
 Art. 30
 
 Referendum und Inkrafttreten
@@ -684,11 +687,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:13 1. Januar 1999
+Datum des Inkrafttretens:15 1. Januar 1999
 Artikel 15: 1. Januar 2000
 
-13
+14
+15
 
+[AS 1991 1018]
 BRB vom 7. Dez. 1998 (AS 1999 206).
 
 11
