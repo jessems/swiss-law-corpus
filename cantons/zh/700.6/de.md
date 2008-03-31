@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/128997/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/129000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen
 sowie im Geltungsbereich einer anderen Schutzanordnung oder
 eines Ortsbild- oder Denkmalschutzinventars;
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 1
 
@@ -130,7 +130,7 @@ j.
 Umweltverträglichkeitsbericht;
 k. Begründung für allfällige Ausnahmegesuche;
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 3
 
@@ -219,7 +219,7 @@ fügung zusammen.14
 überwiesen, welche sie zusammen mit ihrem eigenen Beschluss eröffnet. Ist keine Bewilligung der örtlichen Baubehörde nötig, erfolgt die
 Eröffnung durch die kantonale Leitstelle.14
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 5
 
@@ -304,7 +304,7 @@ gang des Gesuches, sobald die Unterlagen vollständig sind.
 2 Mit der Eingangsbestätigung wird den Gesuchstellenden und den
 weiteren Stellen das Datum bekannt gegeben, an welchem die Behandlungsfrist von 30 Tagen endet.
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 7
 
@@ -367,7 +367,7 @@ halten.
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen
 bei.
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 9
 
@@ -407,6 +407,8 @@ Kraft seit 1. Januar 2006.
 seit 1. Mai 2006.
 17 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 317; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+18 Fassung gemäss RRB vom 12. Dezember 2007 (OS 63, 1; ABl 2007, 2376). In
+Kraft seit 1. April 2008.
 2
 
 10
@@ -449,7 +451,7 @@ Beurteilung die abgekürzte Behandlungsfrist von 30 Tagen gemäss § 19 BVV gilt
 innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen auf Grund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 11
 
@@ -476,21 +478,14 @@ Bauverfahrensverordnung (BVV)
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
 
-Beantragende
-Stelle
+1.
 
-Zum Entscheid
-zuständige Stelle
+Bauten und Anlagen in besonderer Lage14
 
-§
-8
+1.1
 
-§
-19
-
-1. Bauten und Anlagen in besonderer Lage14
-1.1 an Staatsstrassen und Nationalstrassen
-1.1.1 an bestehenden oder geplanten Staatsstrassen TBA
+an Staatsstrassen und Nationalstrassen
+1.1.1 an bestehenden oder geplanten Staatsstrassen
 und an Routen für Ausnahmetransporte
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich der Übereinstimmung mit den
@@ -506,87 +501,118 @@ des Strassenkörpers allgemein
 (Reklamen bedürfen keiner kantonalen
 strassenpolizeilichen Beurteilung)
 1.1.2 innerhalb von Projektierungszonen oder
-TBA
 Baulinien für Nationalstrassen
 1.1.3 mit Beanspruchung von kantonalem
-TBA
 öffentlichem Grund
-1.2 ausserhalb der Bauzonen
+ausserhalb der Bauzonen
 1.2.1 in Landwirtschafts-, Freihalte- und
-GS
 Reservezonen (unter Vorbehalt
 von 1.2.3 und 1.2.4)
-1.2.2 im Wald oder im Bereich einer RodungsALN
-bewilligung (vor der Festsetzung einer
-(Fachstelle)9
+1.2.2 im Wald oder im Bereich einer Rodungsbewilligung (vor der Festsetzung einer
 Nutzungszone)
 1.2.317 in Naturschutzgebieten, im Nahbereich von
-ALN
-Ufervegetation und im Bereich von Lebens(Fachstelle)
-räumen geschützter Pflanzen und Tiere
+Ufervegetation und im Bereich von Lebensräumen geschützter Pflanzen und Tiere
 1.2.4 Ausführung von Bodenrekultivierungen
-ALN
 (einschliesslich Geländeveränderungen)
-(Fachstelle)
-1.3 im Waldabstandsbereich
+im Waldabstandsbereich
 innerhalb der Waldabstandslinie bzw.
-ALN
-wo keine solche festgesetzt ist, innerhalb eines (Fachstelle)9
+wo keine solche festgesetzt ist, innerhalb eines
 Waldabstandes von 15 m
-1.4 im Bereich von Natur- und Heimatschutzobjekten
+im Bereich von Natur- und Heimatschutzobjekten
 1.4.1 im Geltungsbereich einer überkommunalen
 Schutzanordnung oder im Geltungsbereich
 eines überkommunalen Inventars betreffend
 1.4.1.1 – Naturschutz (inkl. Bundesinventare der
-ALN
-Hoch- und Flachmoore und der Auengebiete) (Fachstelle)9
+Hoch- und Flachmoore und der Auengebiete)
 1.4.1.2 – Landschaftsschutz im Geltungsbereich
-GS
 einer überkommunalen Schutzanordnung
 1.4.1.3 – Landschaftsschutz im Geltungsbereich
-ARV
 eines überkommunalen Inventars
 1.4.1.4 – Ortsbildschutz (ausser in den Städten
-ARV
 Zürich und Winterthur)
 1.4.1.5 – Denkmalpflege
-ARV15
 1.4.1.6 – Archäologie
+
+1.2
+
+1.3
+
+1.4
+
+1. 4. 08 - 60
+
+Beantragende
+Stelle
+
+Zum Entscheid
+zuständige Stelle
+
+TBA
+
+Baudirektion
+
+x
+
+TBA
+
+Baudirektion
+
+x
+
+TBA
+
+Baudirektion
+
+GS
+
+Baudirektion
+
+ALN
+(Fachstelle)9
+
+ALN9
+
+ALN
+(Fachstelle)
+
+ALN
+
+ALN
+(Fachstelle)
+
+ALN
+
+ALN
+(Fachstelle)9
+
+ALN9
+
+ALN
+(Fachstelle)9
+GS
+
+ALN9
+
+x
+
+Baudirektion
+
+x
+
+ARV
+
+Baudirektion
+
+x
+
+ARV
+
+Baudirektion
+
+x
+
 ARV15
-
-1. 10. 06 - 54
-
-Baudirektion
-
-x
-
-Baudirektion
-
-x
-
-Baudirektion
-
-Baudirektion
-ALN9
-ALN
-ALN
-ALN9
-
-ALN9
-
-x
-
-Baudirektion
-
-x
-
-Baudirektion
-
-x
-
-Baudirektion
-
-x
+ARV15
 
 Baudirektion
 Baudirektion
@@ -595,15 +621,27 @@ x
 
 13
 
+§
+8
+
+§
+19
+
 700.6
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
 1.4.2
 
+1.5
+
+1.6
+
+1.7
+
 im Nahbereich von Ufervegetation und
 im Bereich von Lebensräumen geschützter
 Pflanzen und Tiere, soweit bekannt
-1.5 in Bezug auf Grundwasser
+in Bezug auf Grundwasser
 1.5.1 in einer Grundwasserschutzzone, sofern
 kein Schutzzonenreglement vorliegt oder
 das Schutzzonenreglement eine kantonale
@@ -612,7 +650,7 @@ Grundwasserschutzareal
 1.5.2 Nutzung des Grundwassers
 (wasserrechtliches Konzessionsverfahren)
 1.5.3 Einbauten in Grundwasserträger
-1.6 in Bezug auf Oberflächengewässer
+in Bezug auf Oberflächengewässer
 1.6.1 im Gewässerabstandsbereich oder im
 Bereich von Baulinien für Fluss- und
 Bachkorrektionen (Um- und Neubauten)
@@ -627,7 +665,7 @@ und -einleitung in Industrie und Gewerbe
 1.6.3.3 – Nutzung zur Bewässerung
 1.6.4 Vorhaben auf Konzessionsland (Zürichsee)
 1.6.5 in einem Hochwassergefahrenbereich
-1.7 in Bezug auf belastete Standorte und Altlastenverdachtsflächen
+in Bezug auf belastete Standorte und Altlastenverdachtsflächen
 1.7.1 in einem Perimeter gemäss Kataster der
 belasteten Standorte oder Altlastenverdachtsflächen-Kataster
 
@@ -697,6 +735,8 @@ Bauverfahrensverordnung (BVV)
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
 
+2.
+
 Beantragende
 Stelle
 
@@ -706,8 +746,11 @@ zuständige Stelle
 §
 8
 
-2. Bauten und Anlagen mit besonderer Art der Abwasserbeseitigung14
-2.1 Bauten und Anlagen mit Einleitung in Oberflächengewässer
+Bauten und Anlagen mit besonderer Art der Abwasserbeseitigung14
+
+2.1
+
+Bauten und Anlagen mit Einleitung in Oberflächengewässer
 2.1.1 von verschmutztem Abwasser (inkl. KlärAWEL
 anlageablauf) und Niederschlagswasser von
 industriellen und gewerblichen Bauten
@@ -732,30 +775,22 @@ vorliegt oder das Schutzzonenreglement
 eine kantonale Bewilligung vorschreibt,
 Versickerungen in einem Grundwasserareal
 sowie in belasteten Standorten und Altlastenverdachtsflächen
-2.3 Bauten und Anlagen mit stetiger Zuleitung von nicht
-AWEL
+2.3 Bauten und Anlagen mit stetiger Zuleitung von nicht AWEL
 verschmutztem Abwasser (Fremdwasser) in eine ARA (Fachstelle)
-2.4 Bauten und Anlagen in Industrie- und GewerbeAWEL
+2.418 Bauten und Anlagen in Industrie- und GewerbeAWEL
 betrieben mit sehr umweltrelevanten Prozessen
 (mit Industrieabwasser, Umschlagplätzen für wassergefährdende Flüssigkeiten, Löschwasser-Rückhaltevorrichtungen)
-2.5 Lagerung und Umschlag von wassergefährdenden
+2.518 Lagerung und Umschlag von wassergefährdenden
+AWEL
 Flüssigkeiten
-(ausser in den Städten Zürich und Winterthur)
-2.5.1 Lagerbehälter (Tanks und Gebindelager)
-und Betriebsanlagen
-2.5.1.1 – ab 450 Litern bis 250 m3 Inhalt
-AWEL
-(ausgenommen Tanks für Heiz- und Dieselöl (Fachstelle)
-3
-bis 4 m : nur Meldepflicht)
-2.5.1.2 – Grosstanks über 250 m3 Inhalt
-AWEL
+(Fachstelle)
+(ausser in der Stadt Zürich)
 2.6 Häusliche Abwasserentsorgung mittels einer KleinAWEL
 Abwasserreinigungsanlage oder durch Abtransport
 (Fachstelle)
 auf eine zentrale Abwasserreinigungsanlage
 
-1. 10. 06 - 54
+1. 4. 08 - 60
 
 Baudirektion
 
@@ -779,20 +814,17 @@ Baudirektion
 
 *
 
-AWEL/
+AWEL
 Baudirektion
 
 *
 
-Baudirektion
 AWEL/
 Baudirektion
+
+*
 
 15
-
-*
-
-*
 
 §
 19
@@ -808,32 +840,43 @@ Stelle
 Zum Entscheid
 zuständige Stelle
 
-§
-8
+3.
 
-§
-19
+Bauten und Anlagen mit besonderen Problemen hinsichtlich Lärmschutz
 
-3. Bauten und Anlagen mit besonderen Problemen hinsichtlich Lärmschutz
-3.1 ortsfeste Anlagen der Industrie, des Gewerbes und
+3.1
+
+ortsfeste Anlagen der Industrie, des Gewerbes und
 der Landwirtschaft gemäss Art. 2 Abs. 1 LSV, die
 beim Betrieb Aussenlärm erzeugen, bezüglich ihrer
 Übereinstimmung mit den Vorschriften über den
 Lärmschutz (ausserhalb der Städte Zürich und
 Winterthur)
-3.2 Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
+Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
 verbleiben.
 Hinsichtlich Fluglärm ist in Gemeinden mit einem
 von der Baudirektion festgesetzten Plan über das
 überwiegende Interesse gemäss Art. 31 Abs. 2 LSV
 für Vorhaben in den bezeichneten Gebieten keine
 kantonale Zustimmung im Einzelfall mehr einzuholen.10
-3.3 Vorhaben an geplanten (neuen oder wesentlich
+Vorhaben an geplanten (neuen oder wesentlich
 geänderten)
 – National- und Staatsstrassen
 – Strassen mit überkommunaler Bedeutung
 in den Städten Zürich und Winterthur
 – Eisenbahnanlagen
+
+3.2
+
+3.3
+
+4.
+
+§
+8
+
+§
+19
 
 AWA
 (Fachstelle)9
@@ -852,9 +895,14 @@ Baudirektion
 
 x
 
-4. Bauten und Anlagen mit besonderen Problemen hinsichtlich Luftreinhaltung
+Bauten und Anlagen mit besonderen Problemen hinsichtlich Luftreinhaltung
 und Energie14
-4.1 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV der
+
+4.1
+
+Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV der
+AWEL
+Baudirektion
 Industrie und des Gewerbes (ausserhalb der Städte
 Zürich und Winterthur) mit erheblichen Auswirkungen
 bezüglich ihrer Übereinstimmung mit den Vorschriften
@@ -867,25 +915,18 @@ Bereiche:
 – Lebensmittelverarbeitung
 – Steine und Erden
 4.212 Grossfeuerungsanlagen (über 1000 kW
+AWEL
+Baudirektion
 Feuerungswärmeleistung), stationäre Verbrennungsmotoren, Feststofffeuerungen
 mit einer Feuerungswärmeleistung über 70 kW
 und Anlagen für das Verbrennen von Abfällen
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung und bezüglich§ 30 a Abs. 2 und § 48 BBV I4
 4.3 Landwirtschaftliche Tierhaltung
-
-16
-
-AWEL
-
-Baudirektion
-
-AWEL
-
-Baudirektion
-
 GS (Fachstelle Baudirektion
 ALN)
+
+16
 
 *
 
@@ -898,9 +939,6 @@ Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
 
 5.
-
-Beantragende
-Stelle
 
 Zum Entscheid
 zuständige Stelle
@@ -935,15 +973,14 @@ AWEL
 (Fachstelle)
 AWEL
 (Fachstelle)
-AWEL
-(Fachstelle)
 
 AWEL
 
 *
 
 AWEL/
-Baudirektion
+Baudirektion/
+Regierungsrat
 AWEL/
 Baudirektion
 
@@ -966,15 +1003,19 @@ Zürich und Winterthur
 5.4.1 Kompostieranlagen mit einer Behandlungskapazität von mehr als 100 t pro Jahr
 5.4.2 andere Abfallanlagen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr
 5.5 Entgegennahme von Sonderabfällen
-5.6
-
-Erdwärmenutzung (Erdsonden und Erdregister)
+5.618 Erdwärmenutzung
 
 5.7
 
+Beantragende
+Stelle
+
 Sondierbohrungen und Pumpversuche
 
-1. 10. 06 - 54
+1. 4. 08 - 60
+
+AWEL
+(Fachstelle)
 
 Baudirektion
 
