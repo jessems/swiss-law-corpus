@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.222"
 title: "Verordnung über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/120032/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/120035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21735"
 format: "pdf"
 ---
@@ -21,17 +21,21 @@ Schuldbetreibung und Konkurs (EGSchKG [BSG 281.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 
-Art. 1
+Art. 1 [Fassung vom 19. 12. 2007]
 Zweck
-Diese Verordnung regelt die Ausbildung im Bereich Betreibungs- und Konkurswesen sowie zugehörige
+1 Diese Verordnung regelt die Ausbildung im Bereich Betreibungs- und Konkurswesen sowie zugehörige
+
 Fachbereiche, um ein optimales Angebot zu gewährleisten und den Interessierten die Möglichkeit zu
 geben, sich auf die Erlangung des eidgenössischen Fähigkeitsausweises vorzubereiten (Art. 5 EGSchKG
 [BSG 281.1]).
+2 Sie legt fest, welche Angestellten welchen eidgenössischen Ausweistyp besitzen müssen.
+
 Art. 2
 Ausbildungsobligatorium
 1 Folgende Angestellte der regionalen Betreibungs- und Konkursämter sowie deren Dienststellen müssen
 
-den Fähigkeitsausweis gemäss Artikel 5 Absatz 2 EGSchKG besitzen:
+einen eidgenössischen Fähigkeitsausweis mit Vertiefungsrichtung Betreibungswesen oder Konkurswesen
+besitzen (Art. 5 Abs. 2 EGSchKG): [Einleitungssatz Fassung vom 19. 12. 2007]
 a
 
 die Vorsteherinnen und Vorsteher der vier regionalen Betreibungs- und Konkursämter,
@@ -67,6 +71,7 @@ Art. 4
 1 Die beiden Ausbildungskommissionen bestehen je aus mindestens einer Oberrichterin oder einem
 
 Oberrichter, allen Ausbilderinnen und Ausbildern sowie einer Vertretung der Justiz-, Gemeinde- und
+
 Kirchendirektion. Mitglieder der einen Kommission können auch in die andere gewählt werden.
 2 Die Amtsdauer beträgt vier Jahre. Sie endet automatisch mit der Niederlegung der jeweiligen Funktion.
 
@@ -126,10 +131,10 @@ Taxpunkte für die Module 4, 5 sowie die weiteren von der Ausbildungskommission 
 
 Besuch der Module oder einer entsprechenden externen Ausbildung zurückerstatten.
 Art. 10
+
 Entschädigung
 Die Kommissionsmitglieder sowie die Referentinnen und Referenten in den Ausbildungskursen beziehen
 die folgenden Entschädigungen:
-
 a
 
 Ausbildung:
@@ -166,3 +171,6 @@ Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 15. Januar 2007
 Anhang
 20.12.2006 V
 BAG 07–22, in Kraft am 1. 3. 2007
+Änderungen
+19.12.2007 V
+BAG 08–15, in Kraft am 1. 4. 2008
