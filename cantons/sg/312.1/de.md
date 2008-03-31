@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/80419/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/80421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "pdf"
 ---
@@ -136,30 +136,50 @@ melden.
 2
 Sie können für befristete Stellvertretungen zugelassen werden.
 
+1bis. Osteopath10
+Fähigkeitszeugnis
+Art. 15bis.11
+1 Als schweizerisches Fähigkeitszeugnis gilt der Ausweis der
+
+Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und direktoren über die bestandene interkantonale Fachprüfung für Osteopathen.
+
+Befugnisse
+Art. 15ter.12
+1 Der Osteopath behandelt nach eigener osteopathischer Diagnose mit Hilfe
+osteopathischer Techniken und Manipulationen Gewebezustände, die sich in
+Einschränkungen der Beweglichkeit und funktionellen Störungen des
+Organismus äussern.
+2
+Er darf keine anderen Interventionen vornehmen, keine Arzneimittel
+verschreiben, abgeben oder verabreichen und keine radiologischen Verfahren
+anwenden.
+3 Er verweist den Patienten an einen Arzt, einen Zahnarzt oder einen
+Chiropraktor, wenn der Zustand eine ärztliche oder chiropraktische
+Untersuchung oder Behandlung erfordert.
+
 2. Drogist
 Fähigkeitszeugnis
 Art. 16.
-1
-Als schweizerisches Fähigkeitszeugnis für die verantwortliche Leitung einer
-
+1 Als schweizerisches Fähigkeitszeugnis für die verantwortliche Leitung einer
 Drogerie gilt der Ausweis über die bestandene höhere eidgenössische
 Fachprüfung für Drogisten.
-
 Betriebsbewilligung
 Art. 17.
-1 Der Betrieb einer Drogerie bedarf einer Bewilligung des
-Kantonsapothekers10.
+1
+Der Betrieb einer Drogerie bedarf einer Bewilligung des
+Kantonsapothekers13.
 2
 Diese lautet auf den verantwortlichen Drogisten und ist nicht übertragbar.
 Pläne
 Art. 18.
-1
-Pläne für Neubau oder Umbau einer Drogerie bedürfen der Genehmigung
-des Kantonsapothekers11.
-2 Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
+1 Pläne für Neubau oder Umbau einer Drogerie bedürfen der Genehmigung
+des Kantonsapothekers14.
+2
+Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
 Räume
 Art. 19.
-1 Eine Drogerie muss folgende Räume aufweisen:
+1
+Eine Drogerie muss folgende Räume aufweisen:
 a) einen Verkaufsraum;
 b) einen Arbeitsraum mit fliessendem Wasser;
 c) Vorratsräume;
@@ -187,12 +207,13 @@ Art. 22.
 a) führt Wasser-, Wärme- und Elektrotherapien durch;
 b) betreibt Heilgymnastik und Heilmassage;
 c) wendet andere physikalische Heilmethoden an, die nicht dem Arzt oder
-dem Chiropraktiker vorbehalten sind.
+dem Chiropraktor vorbehalten sind.
 Anwendung von Heilmitteln
 Art. 23.
 1
 Der Physiotherapeut darf die in der Physiotherapie gebräuchlichen
-Heilapparate einsetzen und die notwendigen Arzneimittel12 zum äusseren
+
+Heilapparate einsetzen und die notwendigen Arzneimittel15 zum äusseren
 Gebrauch am Patienten anwenden.
 
 4. Ergotherapeut
@@ -206,14 +227,12 @@ ambulante Ergotherapie oder in einem ergotherapeutischen Dienst eines
 Spitals oder einer Klinik nachweist.
 Tätigkeitsbereich
 Art. 25.
-1
-Der Ergotherapeut führt nach ärztlicher Anordnung Behandlungen an
+1 Der Ergotherapeut führt nach ärztlicher Anordnung Behandlungen an
 körperlich oder geistig Kranken oder Behinderten durch, die darauf
 ausgerichtet sind, dessen körperliche und geistige Selbständigkeit zu
 verbessern oder zu erhalten.
 
 5. Hebamme
-
 Fähigkeitszeugnis
 Art. 26.
 1
@@ -234,11 +253,11 @@ b) bereitet Schwangere auf die Geburt vor;
 c) leitet Geburten;
 d) pflegt Wöchnerinnen und Neugeborene.
 2
-Sie darf vom Kantonsapotheker 13 bewilligte Arzneimittel 14 ohne ärztliche
+Sie darf vom Kantonsapotheker 16 bewilligte Arzneimittel 17 ohne ärztliche
 Verordnung anwenden.
 Berufspflichten
 a) Grundsatz
-Art. 28.15
+Art. 28.18
 1
 Die Hebamme zieht einen Arzt bei, wenn während der Schwangerschaft, der
 Geburt oder des Wochenbettes Komplikationen auftreten. Sie kann Patienten
@@ -246,57 +265,59 @@ in Notfällen in ein Spital einweisen.
 2
 Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich
 dem Arzt.
-3 Sie benachrichtigt bei Totgeburten den Amtsarzt.
+3
+Sie benachrichtigt bei Totgeburten den Amtsarzt.
 b) Fortbildung
 Art. 29.
 1
 Hebammen, die ihren Beruf im Kanton ausüben, müssen alle fünf Jahre den
 vom Gesundheitsdepartement festgelegten Fortbildungkurs besuchen.
-2
-Das Gesundheitsdepartement kann Hebammen zu zusätzlichen
+2 Das Gesundheitsdepartement kann Hebammen zu zusätzlichen
 Kursbesuchen verpflichten.
 Gemeinden
 Art. 30.
 1
 Die politische Gemeinde gewährleistet für ihr Gemeindegebiet den Einsatz
 einer Hebamme.
-2 Sie stellt, soweit erforderlich, eine Gemeindehebamme an.
+2
+Sie stellt, soweit erforderlich, eine Gemeindehebamme an.
 3
 Sie erlässt einen Tarif für die Verrichtungen der Hebamme.
 
 6. Pflegefachleute und Organisationen der Krankenpflege und Hilfe zu
-Hause16
+Hause19
 Pflegefachleute
 a) Zulassungserfordernisse
-Art. 31.17
-1
-Als Pflegefachleute werden zugelassen, wer sich ausweist über:
+Art. 31.20
+
+1 Als Pflegefachleute werden zugelassen, wer sich ausweist über:
+
 a) ein vom Schweizerischen Roten Kreuz anerkanntes Diplom einer Schule
 für Gesundheits- und Krankenpflege, oder ein nach dem Bundesgesetz
-über die Berufsbildung vom 13. Dezember 200218 anerkanntes Diplom;
+über die Berufsbildung vom 13. Dezember 200221 anerkanntes Diplom;
 b) eine wenigstens zweijährige praktische Erfahrung bei Pflegefachleuten,
 die nach dieser Verordnung zugelassen sind, oder in einem Spital oder
 einer Organisation der Krankenpflege und Hilfe zu Hause unter der
 Leitung von Pflegefachleuten, welche die Zulassungserfordernisse dieser
 Verordnung erfüllen.
+
 b) Tätigkeitsbereich
-Art. 32.19
+Art. 32.22
 1
 Die Pflegefachleute nehmen Massnahmen der Abklärung und Beratung, der
 Untersuchung und der Behandlung oder der Grundpflege nach Art. 7 Abs. 2
-der Krankenpflege-Leistungsverordnung vom 29. September 199520 vor.
+der Krankenpflege-Leistungsverordnung vom 29. September 199523 vor.
 2
 Nicht bewilligungspflichtig ist:
-a) die Tätigkeit in einem Spital 21, einem Betagten- oder Altersheim22 oder
+a) die Tätigkeit in einem Spital 24, einem Betagten- oder Altersheim25 oder
 für eine Organisation der Hilfe und Pflege zu Hause;
 b) die Pflege von Familienangehörigen.
 Organisation der Krankenpflege und Hilfe zu Hause
-
 a) Betriebsbewilligung
-Art. 32bis.23
+Art. 32bis.26
 1
 Wer eine Organisation der Krankenpflege und Hilfe zu Hause mit
-Angeboten aus dem Tätigkeitsbereich von Pflegefachleuten24 betreibt, bedarf
+Angeboten aus dem Tätigkeitsbereich von Pflegefachleuten27 betreibt, bedarf
 einer Betriebsbewilligung, wenn keine Leistungsvereinbarung mit einer
 politischen Gemeinde vorliegt.
 2 Die Betriebsbewilligung wird erteilt, wenn:
@@ -304,9 +325,9 @@ a) die leitende Pflegeperson die Zulassungserfordernisse für die
 Pflegefachleute nach dieser Verordnung erfüllt;
 b) wenigstens die Hälfte des Pflegepersonals einschliesslich der leitenden
 Pflegeperson über ein vom Schweizerischen Roten Kreuz oder ein nach
-dem Bundesgesetz über die Berufsbildung vom 13. Dezember 200225
+dem Bundesgesetz über die Berufsbildung vom 13. Dezember 200228
 anerkanntes Diplom verfügt; Fähigkeitsausweise nach dem Bundesgesetz
-über die Berufsbildung vom 13. Dezember 200226 von Hauspflegerinnen,
+über die Berufsbildung vom 13. Dezember 200229 von Hauspflegerinnen,
 Betagtenbetreuerinnen oder Fachangestellten Gesundheit sowie vom
 Schweizerischen Roten Kreuz anerkannte Fähigkeitsausweise von
 Krankenpflegerinnen können zur Hälfte als Diplomabschluss angerechnet
@@ -320,7 +341,7 @@ Franken je Einzelfall vorliegt.
 3
 Die Betriebsbewilligung wird für längstens fünf Jahre erteilt.
 b) Bedarfsabklärung
-Art. 32ter.27
+Art. 32ter.30
 1 Bevor die Organisation der Krankenpflege und Hilfe zu Hause Leistungen
 erbringt, klärt sie den Bedarf mit einem vom Spitex Verband Kanton
 St.Gallen anerkannten Instrument ab.
@@ -328,7 +349,7 @@ St.Gallen anerkannten Instrument ab.
 Sie erstellt mit der zu betreuenden Person und ihrem Umfeld eine
 Pflegeplanung.
 c) Berichterstattung und Statistik
-Art. 32quater.28
+Art. 32quater.31
 1
 Die Organisation der Krankenpflege und Hilfe zu Hause erstattet dem
 Gesundheitsdepartement jährlich Bericht über ihre Tätigkeit. Der Bericht
@@ -342,9 +363,10 @@ Die Organisation der Krankenpflege und Hilfe zu Hause liefert dem Spitex
 Verband Kanton St. Gallen jährlich nach seinen Vorgaben auf ihre Kosten
 den Grunddatensatz für die Spitex-Statistik.
 
-6bis. Psychotherapeut29
+6bis. Psychotherapeut32
+
 Zulassungserfordernisse
-Art. 32a.30
+Art. 32a.33
 1
 Zugelassen wird, wer sich ausweist über:
 a) einen Studienabschluss in Psychologie als Hauptfach oder in einer
@@ -366,18 +388,18 @@ Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die
 Ausbildung hat die vertiefte Anwendung der gewählten Methoden auf die
 eigene Person sowie auf andere Personen unter fachlicher Kontrolle zu
 umfassen.
-
 Sonderbewilligung während der Ausbildung
-Art. 32b.31
+Art. 32b.34
 1
 Absolventen einer Ausbildung nach Art. 32a lit. a dieser Verordnung kann
 bewilligt werden, im Rahmen der Ausbildung nach Art. 32a lit. d dieser
 Verordnung bei einem zur selbständigen Berufsausübung zugelassenen
 Psychotherapeuten unter dessen Verantwortung tätig zu sein.
-2 Die Bewilligung wird für längstens fünf Jahre erteilt. Sie kann entzogen
+2
+Die Bewilligung wird für längstens fünf Jahre erteilt. Sie kann entzogen
 werden, wenn die Tätigkeit zu Beanstandungen Anlass gibt.
 Fachkommission Psychotherapeuten
-Art. 32c.32
+Art. 32c.35
 1
 Die Fachkommission Psychotherapeuten besteht aus sechs Mitgliedern. Ihr
 gehören an:
@@ -387,21 +409,20 @@ c) zwei Psychotherapeuten.
 2 Das Gesundheitsdepartement bestimmt die Spezialärzte und die
 Psychotherapeuten nach Anhören der kantonalen Berufsorganisationen und
 bezeichnet den Vorsitzenden.
-3
-Die Fachkommission wird vor der Erteilung von Bewilligungen angehört
+3 Die Fachkommission wird vor der Erteilung von Bewilligungen angehört
 und nimmt zu Fragen der Berufsausübung der Psychotherapeuten Stellung.
 Befugnisse und Berufspflicht
-Art. 32d.33
-1
-Der Psychotherapeut kann nach eigener Diagnose Leiden behandeln, bei
+Art. 32d.36
+1 Der Psychotherapeut kann nach eigener Diagnose Leiden behandeln, bei
 denen Psychotherapie fachlich angezeigt ist.
-2 Er verweist den Patienten an einen Arzt, wenn ärztliche Abklärung oder
+2
+Er verweist den Patienten an einen Arzt, wenn ärztliche Abklärung oder
 Behandlung erforderlich ist.
 
-6ter. Psychologe34
+6ter. Psychologe37
 Zulassung
 a) Erfordernisse
-Art. 32e.35
+Art. 32e.38
 1
 Zugelassen wird, wer sich ausweist über:
 a) einen Studienabschluss in Psychologie als Hauptfach oder in einer
@@ -414,14 +435,18 @@ psychopathologischen Zustände umfassende Weiterbildung in direktem,
 fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern,
 Jugendlichen und Erwachsenen.
 b) Fachkommission Psychologen
-Art. 32f. 36
-1 Die Fachkommission besteht aus acht Mitgliedern. Ihr gehören an:
+Art. 32f. 39
+1
+Die Fachkommission besteht aus acht Mitgliedern. Ihr gehören an:
+
 a) die Mitglieder der Fachkommission Psychotherapeuten;
 b) zwei vom Gesundheitsdepartement bestimmte klinische Psychologen.
 2 Sie wird vor der Erteilung von Bewilligungen angehört.
+
 Befugnisse
-Art. 32g.37
-1 Der Psychologe ist zur psychologischen Beratung und zur
+Art. 32g.40
+1
+Der Psychologe ist zur psychologischen Beratung und zur
 psychodiagnostischen Beurteilung bei seelischen Krankheiten und seelischen
 Gesundheitsstörungen berechtigt.
 2
@@ -432,13 +457,11 @@ Behandlung erforderlich ist.
 7. Zahntechniker
 Fähigkeitszeugnis
 Art. 33.
-1
-Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
+1 Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
 nach den Vorschriften des Bundesamtes für Industrie, Gewerbe und Arbeit.
 Tätigkeitsbereich
 Art. 34.
 1 Der Zahntechniker betreibt ein zahntechnisches Laboratorium und führt
-
 technische Arbeiten aus, die ihm vom Zahnarzt zugewiesen werden.
 2
 Er darf keine Verrichtungen an Patienten vornehmen.
@@ -472,13 +495,14 @@ Verantwortung des Bewilligungsinhabers durchführen.
 9. Fachmann für Hörhilfen und Orthopädist
 Zulassungserfordernis
 Art. 39.
-1 Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
+1
+Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
 nach den Vorschriften des Bundesamtes für Industrie, Gewerbe und Arbeit.
 Tätigkeitsbereich
 Art. 40.
 1
 Der Fachmann für Hörhilfen und der Orthopädist fertigen und passen Geräte
-und Heilvorrichtungen38 an.
+und Heilvorrichtungen41 an.
 
 10. Fusspfleger
 Zulassungserfordernis
@@ -486,55 +510,44 @@ Art. 41.
 1 Zugelassen wird, wer:
 a) sich über eine dreijährige Ausbildung bei einem vom Berufsverband
 anerkannten Fachlehrer oder einer vom Gesundheitsdepartement
+
 anerkannten Ausbildungsstätte ausweist;
 b) die Prüfung vor einer vom Gesundheitsdepartement gewählten
 Prüfungskommission von zwei Ärzten und einem Fusspfleger besteht.
-2
-Das Gesundheitsdepartement kann gleichwertige Ausbildungen anerkennen.
+2 Das Gesundheitsdepartement kann gleichwertige Ausbildungen anerkennen.
+
 Tätigkeitsbereich
 Art. 42.
 1 Der Fusspfleger behandelt Hühneraugen, Schwielen, Verhornungen und
 Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel.
-2
-Er bringt am Fuss Wund- und Druckschutzverbände an und betreibt
+2 Er bringt am Fuss Wund- und Druckschutzverbände an und betreibt
 Fussmassage und Fussgymnastik.
 3
-Er darf Fussstützen abgeben, die als Heilvorrichtungen 39 registriert sind.
+Er darf Fussstützen abgeben, die als Heilvorrichtungen 42 registriert sind.
 
-11. Naturheilpraktiker40
+11. Naturheilpraktiker43
 Zulassung
-Art. 42a.41
-1 Zugelassen wird, wer:
-a) sich über den Abschluss einer Ausbildung zu einem medizinischen Beruf
-oder zu einem anderen Beruf der Gesundheitspflege ausweist;
-b) ein Praktikum von wenigstens drei Monaten bei einem Naturheilpraktiker
-absolviert hat;
-c) die Prüfung für Naturheilpraktiker bestanden hat.
-
-2 Das Gesundheitsdepartement erlässt ein Prüfungsreglement.
-3
-
-Es kann Prüfungen anderer Kantone anerkennen.
-
+Art.42a.44
+1 Zugelassen wird, wer eine der folgenden Voraussetzungen erfüllt:
+a) die bestandene eidgenössische höhere Fachprüfung im Berufsfeld der
+Alternativmedizin;
+b) die bestandene Prüfung der Schulprüfungs- und AnerkennungsKommission der Naturärztevereinigung der Schweiz;
+c) die bestandene Prüfung bei der Schweizerischen Berufsorganisation für
+Traditionelle Chinesische Medizin;
+d) die bestandene Prüfung beim Verein Schweizerische Homöopathie
+Prüfung;
+e) die Registrierung beim Erfahrungsmedizinischen Register.
+2 Das Gesundheitsdepartement kann weitere Qualitätslabel oder Prüfungen
+von gesamtschweizerischen tätigen Institutionen oder Verbänden anerkennen.
 Tätigkeit
 a) zulässige
-Art. 42b.42
-1
-Der Naturheilpraktiker berät Personen mit körperlichen oder seelischen
-Gesundheitsstörungen.
-2 Er behandelt Personen insbesondere in Anwendung folgender Verfahren:
-a) Phytotherapie;
-b) physikalische Anwendungen (Licht, Wasser, Luft, Erde, Wärme, Kälte,
-Bewegung und Ruhe);
-c) Diäten, Ernährungsberatung;
-d) homöopathische Beratung und Behandlung.
-3
-Das Gesundheitsdepartement bewilligt die Ausübung der Akupunktur, wenn
-der Naturheilpraktiker über die nötigen Kenntnisse verfügt.
+Art. 42b.45
+1 Der Naturheilpraktiker wendet die Therapiemethode oder die
+Methodengruppe an, über deren Registrierung oder bestandene Prüfung er
+sich bei der Erteilung der Bewilligung ausgewiesen hat.
 b) unzulässige
-Art. 42c.43
-1
-Dem Naturheilpraktiker sind untersagt:
+Art. 42c.46
+1 Dem Naturheilpraktiker sind untersagt:
 a) chirurgische Eingriffe;
 b) geburtshilfliche Verrichtungen;
 c) Manipulationen an der Wirbelsäule;
@@ -544,91 +557,58 @@ f) Behandlung von Geschlechtskrankheiten und anderen übertragbaren
 Krankheiten;
 g) Elektrotherapien.
 Pflichten
-Art. 42d.44
-1 Der Naturheilpraktiker überweist den Patienten einem Arzt, wenn der
+Art. 42d.47
+1
+Der Naturheilpraktiker überweist den Patienten einem Arzt, wenn der
 Zustand des Patienten eine ärztliche Abklärung oder Behandlung erfordert.
 2 Er benachrichtigt den Kantonsarzt, wenn er Anzeichen einer
 anzeigepflichtigen Krankheit wahrnimmt.
-3
-Er führt seine Praxis in geeigneten und zweckmässig eingerichteten
+3 Er führt seine Praxis in geeigneten und zweckmässig eingerichteten
 Räumen.
 
 IV. Schlussbestimmungen
 Bestehende Bewilligungen
 Art. 43.
-1 Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten
+1
+Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten
 bis zu deren Ablauf.
-2
-Für die Ermächtigung zur Abgabe und Anwendung von Heilmitteln ist dem
+2 Für die Ermächtigung zur Abgabe und Anwendung von Heilmitteln ist dem
 Gesundheitsdepartement innert dreier Monate nach Vollzugsbeginn dieser
-Verordnung ein Gesuch einzureichen.45
+Verordnung ein Gesuch einzureichen.48
 Neu der Bewilligungspflicht unterstellte Berufe
 Art. 44.
-1 Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten
+1
+Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten
+
 Beruf ausüben will, hat innert dreier Monate nach Vollzugsbeginn dieser
 Verordnung beim Gesundheitsdepartement um die Bewilligung
 nachzusuchen.
-2 Das Gesundheitsdepartement kann die Bewilligung bei langjähriger und
+2
+Das Gesundheitsdepartement kann die Bewilligung bei langjähriger und
 klagloser Berufsausübung erteilen, auch wenn die Ausbildung den
 Vorschriften dieser Verordnung nicht entspricht.
+
 Aufhebung bisherigen Rechts
 Art. 45.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a) die Verordnung über die Ärzte, die Zahnärzte und die medizinischen
-Hilfsberufe vom 17. Dezember 195546;
-b) die Hebammenordnung vom 28. November 1961 47;
-c) die Verordnung über das Krankenpflegepersonal vom 7. Juni 1951 48;
+Hilfsberufe vom 17. Dezember 195549;
+b) die Hebammenordnung vom 28. November 1961 50;
+c) die Verordnung über das Krankenpflegepersonal vom 7. Juni 1951 51;
 d) die Verordnung über den Verkehr mit Heilmitteln und mit Giften, die
-Apotheken und die Drogerien vom 17. Dezember 195549.
+Apotheken und die Drogerien vom 17. Dezember 195552.
 Vollzugsbeginn
 Art. 46.
-
 1 Diese Verordnung wird ab 1. März 1982 angewendet.
 
-Schlussbestimmungen des Nachtrags vom 9. Juli 198550
-II.
-1. Wer nach Vollzugsbeginn dieses Nachtrags weiterhin als Psychotherapeut
-oder Psychologe selbständig tätig sein will, hat innert sechs Monaten nach
-Vollzugsbeginn dieses Nachtrags beim Gesundheitsdepartement um die
-Bewilligung nachzusuchen.
-2. Entspricht die Ausbildung des Gesuchstellers zum Psychotherapeuten
-nicht den Vorschriften dieser Verordnung, so kann die Bewilligung unter
-der Bedingung erteilt werden, dass der Gesuchsteller:
-a) der weniger als vier Jahre vor Vollzugsbeginn dieses Nachtrags als
-selbständiger Psychotherapeut hauptberuflich tätig gewesen ist, innert
-dreier Jahre nach Bewilligungserteilung die Voraussetzungen nach Art.
-32a lit. b und d dieser Verordnung erfüllt;
-b) der länger als vier Jahre vor Vollzugsbeginn dieses Nachtrags als
-selbständiger Psychotherapeut hauptberuflich tätig gewesen ist, innert
-dreier Jahre nach Bewilligungserteilung die Voraussetzungen nach Art.
-32a lit. d dieser Verordnung erfüllt oder eine Serie von Kontrollsitzungen
-bei anerkannten Fachleuten der entsprechenden Therapierichtung
-nachweist.
-3. Entspricht die Ausbildung des Gesuchstellers zum Psychologen nicht den
-Vorschriften dieser Verordnung, so kann die Bewilligung unter der
-Bedingung erteilt werden, dass der Gesuchsteller:
-a) der weniger als vier Jahre vor Vollzugsbeginn dieses Nachtrags als
-selbständiger Psychologe hauptberuflich tätig gewesen ist, innert dreier
-Jahre nach Bewilligungserteilung die Voraussetzungen nach Art. 32e lit. b
-und c dieser Verordnung erfüllt;
-b) der länger als vier Jahre vor Vollzugsbeginn dieses Nachtrags als
-selbständiger Psychologe hauptberuflich tätig gewesen ist, innert dreier
-Jahre nach Bewilligungserteilung die Voraussetzungen nach Art. 32e lit. c
-dieser Verordnung erfüllt.
-
-Schlussbestimmungen des III. Nachtrags vom 30. August 200551
-III.
-1. Wer nach Vollzugsbeginn dieses Erlasses weiterhin eine Organisation der
-Krankenpflege und Hilfe zu Hause betreiben will, ersucht innert drei
-Monaten nach Vollzugsbeginn dieses Erlasses beim
-Gesundheitsdepartement um die Bewilligung.
-2. Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen für
-Gemeindeschwestern und Gemeindepflegerinnen gelten weiter.
-
-1 nGS 17-6; 24-49. In Vollzug ab 1. März 1982. Geändert durch Nachtrag
-vom 9. Juli 1985, nGS 20-57; II. Nachtrag vom 20. Dezember 1994, nGS 3010; Abschnitt II Ziff. 14 des VII. Nachtrags zur EDBO-MS vom 15. Januar
-1996, nGS 31-31 (sGS 143.4); III. Nachtrag vom 30. August 2005, nGS 4070; Abschnitt II Ziff. 2 des V. Nachtrags zur VEnAe vom 6. Dezember 2005,
-nGS 41-6 (sGS 311.5).
+1 nGS 17-6; nGS 24-49; nGS 30-11. In Vollzug ab 1.März 1982. Geändert
+durch Nachtrag vom 9. Juli 1985, nGS 20-57; II. Nachtrag vom 20. Dezember
+1994, nGS 30-10; Abschnitt II Ziff. 14 des VII. Nachtrags zur EDBO-MS
+vom 15. Januar 1996, nGS 31-31 (sGS 143.4); III. Nachtrag vom 30. August
+2005, nGS 40-70; Abschnitt II Ziff. 2 des V. Nachtrags zur VEnAe vom
+6. Dezember 2005, nGS 41-6 (sGS 311.5); IV. Nachtrag vom 8. Januar 2008,
+nGS 43-9.
 2 sGS 311.1.
 3 V über die Ausübung der medizinischen Berufe, sGS 312.0.
 4 Art. 4 des Regulativs über die Ausführung der interkantonalen
@@ -640,52 +620,53 @@ Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
 Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
 9 Art. 1 des Regulativs über die Ausführung der interkantonalen
 Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-10 Geändert durch VII. Nachtrag zur EDBO-MS.
-11 Geändert durch VII. Nachtrag zur EDBO-MS.
-12 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
+10 Eingefügt durch IV. Nachtrag.
+11 Eingefügt durch IV. Nachtrag.
+12 Eingefügt durch IV. Nachtrag.
 13 Geändert durch VII. Nachtrag zur EDBO-MS.
-
-14 Art. 1bis des Regulativs über die Ausführung der interkantonalen
+14 Geändert durch VII. Nachtrag zur EDBO-MS.
+15 Art. 1bis des Regulativs über die Ausführung der interkantonalen
 Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-15 Geändert durch V. Nachtrag zur VEnAe.
-16 Fassung gemäss III. Nachtrag.
-17 Fassung gemäss III. Nachtrag.
-18 SR 412.10.
+16 Geändert durch VII. Nachtrag zur EDBO-MS.
+17 Art. 1bis des Regulativs über die Ausführung der interkantonalen
+Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
+18 Geändert durch V. Nachtrag zur VEnAe.
 19 Fassung gemäss III. Nachtrag.
-20 eidg Krankenpflege-Leistungsverordnung, SR 832.112.31.
-21 Art. 51 GesG, sGS 311.1; V über den Betrieb privater Einrichtungen des
+20 Fassung gemäss III. Nachtrag.
+21 SR 412.10.
+22 Fassung gemäss III. Nachtrag.
+23 eidg Krankenpflege-Leistungsverordnung, SR 832.112.31.
+24 Art. 51 GesG, sGS 311.1; V über den Betrieb privater Einrichtungen des
 Gesundheitswesens, sGS 325.11.
-22 V über private Betagten- und Pflegeheime vom 3. Februar 2004, sGS
+25 V über private Betagten- und Pflegeheime vom 3. Februar 2004, sGS
 381.18.
-23 Eingefügt durch III. Nachtrag.
-24 Art. 32 Abs. 1.
-25 SR 412.10.
-26 SR 412.10.
-27 Eingefügt durch III. Nachtrag.
-28 Eingefügt durch III. Nachtrag.
-29 Eingefügt durch Nachtrag.
-30 Eingefügt durch Nachtrag.
-31 Eingefügt durch Nachtrag.
+26 Eingefügt durch III. Nachtrag.
+27 Art. 32 Abs. 1.
+28 SR 412.10.
+29 SR 412.10.
+30 Eingefügt durch III. Nachtrag.
+31 Eingefügt durch III. Nachtrag.
 32 Eingefügt durch Nachtrag.
 33 Eingefügt durch Nachtrag.
 34 Eingefügt durch Nachtrag.
 35 Eingefügt durch Nachtrag.
 36 Eingefügt durch Nachtrag.
+
 37 Eingefügt durch Nachtrag.
-38 Art. 4 des Regulativs über die Ausführung der interkantonalen
+38 Eingefügt durch Nachtrag.
+39 Eingefügt durch Nachtrag.
+40 Eingefügt durch Nachtrag.
+41 Art. 4 des Regulativs über die Ausführung der interkantonalen
 Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-39 Art. 4 des Regulativs über die Ausführung der interkantonalen
+42 Art. 4 des Regulativs über die Ausführung der interkantonalen
 Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-40 Eingefügt durch II. Nachtrag.
-41 Eingefügt durch II. Nachtrag.
-42 Eingefügt durch II. Nachtrag.
 43 Eingefügt durch II. Nachtrag.
-44 Eingefügt durch II. Nachtrag.
-45 Vgl. Art. 7 dieser V.
-46 bGS 2, 23; nGS 3, 208; nGS 4, 152; nGS 12-9 (sGS 312.1).
-47 nGS 11-56 (sGS 312.3).
-48 bGS 2, 47 (sGS 312.53).
-49 bGS 2, 81 (sGS 314.3).
-50 nGS 20-57.
-51 nGS 20-57.
+44 Fassung gemäss IV. Nachtrag.
+45 Fassung gemäss IV. Nachtrag.
+46 Eingefügt durch II. Nachtrag.
+47 Eingefügt durch II. Nachtrag.
+48 Vgl. Art. 7 dieser V.
+49 bGS 2, 23; nGS 3, 208; nGS 4, 152; nGS 12-9 (sGS 312.1).
+50 nGS 11-56 (sGS 312.3).
+51 bGS 2, 47 (sGS 312.53).
+52 bGS 2, 81 (sGS 314.3).
