@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.6"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2006 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und die Verlängerung der Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich sowie der Zusatzvereinbarungen vom 1. April 2001 / 1. April 2002 / 1. April 2003 und vom 22. Juni 2004"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/131657/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/131659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23431"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ B. I. Die im Amtsblatt Nr. 50 vom 15. Dezember 2006 veröffentlichten Bestimmung
 Gesamtarbeitsvertrag für das Gipsergewerbe der Stadt Zürich vom
 31. März 19992 werden allgemein verbindlich erklärt.13
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -88,7 +88,7 @@ C. Dieser Beschluss tritt nach Genehmigung durch den Bund10 und
 der anschliessenden Publikation im Amtsblatt11 auf den Ersten des
 darauf folgenden Monats in Kraft12 und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die
 Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen7 bis zum
-31. März 2008.
+31. März 200814.
 
 1
 
@@ -108,8 +108,9 @@ LS 821.112.
 vom 1. April 2006 zum Gesamtarbeitsvertrag vom 31. März 1999 können bei der
 Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 8090 Zürich, bezogen werden.
+14 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 3
