@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080301-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er mars 2008)
+du 27 janvier 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -158,17 +158,17 @@ BUT
 0,00
 231,90
 
-86,95
-141,15
-546,30
+208,75
+198,60
+597,30
 
 0,00
 30,00
-80,00
+60,00
 
-86,95
-171,15
-626,30
+208,75
+228,60
+657,30
 
 4
 
@@ -183,14 +183,13 @@ BUT
 
 0,00
 30,00
-311,90
+291,90
 
 (e monde = c monde + d )
 
 Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2006
 (RO 2006 4131), du 27 mars 2007 (RO 2007 1303), du 14 mai 2007 (RO 2007 2415),
-du 31 juillet 2007 (RO 2007 3779), du 27 sept. 2007 (RO 2007 4647), du 31 janv. 2008
-(RO 2008 439) et du 29 fév. 2008 (RO 2008 689).
+du 31 janv. 2008 (RO 2008 439) et du 31 mars 2008 (RO 2008 1759).
 RS 632.10 annexe
 Ch. 1 de l’annexe de l’O du DFE du 7.12.1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
@@ -269,11 +268,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-417,90
+295,20
 
 =
 
-250,00
+607,40
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -304,11 +303,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-383,80
+359,10
 
 =
 
-–279,10
+–253,40
 
 Autres exportations
 
@@ -335,11 +334,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-765,10
+800,60
 
 =
 
-–111,10
+81,80
 
 3
 
@@ -451,12 +450,12 @@ ex
 82.95a
 156.73
 43.23
-40.90
-40.90
-40.90
-40.90
-40.90
-40.90
+26.50
+26.50
+26.50
+26.50
+26.50
+26.50
 28.80
 37.37c
 37.19c

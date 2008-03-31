@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080301-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. März 2008)
+vom 27. Januar 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -159,21 +159,21 @@ BUT
 0.00
 231.90
 
-86.95
-141.15
-546.30
+208.75
+198.60
+597.30
 
 0.00
 30.00
-80.00
+60.00
 
 0.00
 30.00
-311.90
+291.90
 
-86.95
-171.15
-626.30
+208.75
+228.60
+657.30
 
 EU
 
@@ -181,17 +181,18 @@ EU
 
 5
 6
+
 7
 
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), 28. Sept. 2006
-(AS 2006 4131), 27. März 2007 (AS 2007 1303), 14. Mai 2007 (AS 2007 2415), 31. Juli
-2007 (AS 2007 3779), 27. Sept. 2007 (AS 2007 4647), 31. Jan. 2008 (AS 2008 439) und
-29. Febr. 2008 (AS 2008 689).
+(AS 2006 4131), 27. März 2007 (AS 2007 1303), 14. Mai 2007 (AS 2007 2415), 31. Jan.
+2008 (AS 2008 439) und 31. März 2008 (AS 2008 1759).
 SR 632.10 Anhang
-Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
-Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
+Ziff. 1 des Anhangs zur Verordnung des EVD vom 7. Dez. 1998 über die Höhe
+der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver
+(SR 916.350.21).
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972 (SR 0.632.401.2).
 
 632.111.723.1
@@ -263,11 +264,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-417.90
+295.20
 
 =
 
-250.00
+607.40
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -300,11 +301,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-383.80
+359.10
 
 =
 
-–279.10
+–253.40
 
 Andere Ausfuhren
 
@@ -332,11 +333,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-765.10
+800.60
 
 =
 
-–111.10
+81.80
 
 3
 
@@ -454,12 +455,12 @@ nach anderen Ländern
 82.95a
 156.73
 43.23
-40.90
-40.90
-40.90
-40.90
-40.90
-40.90
+26.50
+26.50
+26.50
+26.50
+26.50
+26.50
 28.80
 37.37c
 37.19c
@@ -518,7 +519,7 @@ nach anderen Ländern
 
 18.89c
 53.55c
-25.55c
+22.55c
 8.69c
 11.00c
 11.00c
@@ -542,8 +543,7 @@ Schweiz – EU für Weichweizenmehl gemäss Prot. Nr. 2 über
 bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom
 22. Juli 1972 (SR 0.632.401.2).
 Für Waren, die zu einem reduzierten Zollansatz eingeführt
-worden sind, entspricht der Ausfuhrbeitragsansatz dem
-reduzierten Zollansatz.
+worden sind, entspricht der Ausfuhrbeitragsansatz dem reduzierten Zollansatz.
 In Sirupform
 15.95
 
