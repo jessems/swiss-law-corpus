@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "136.12"
 title: "Tarif über die Entschädigungen der Rechtsbeistände bei der unentgeltlichen Rechtspflege in Zivil- und Strafsachen und bei der Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/27793/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/27795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5953"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1
 Strafsachen wird auf Grund des Arbeitsaufwands sowie des Umfangs und
 des Schwierigkeitsgrads der Angelegenheit festgesetzt.
 2 Wird die Entschädigung auf Grund einer detaillierten Kostenliste
-festgesetzt, so beträgt der Stundenansatz 170 Franken.
+festgesetzt, so beträgt der Stundenansatz 180 Franken.
 Art. 2
 1 Die
 
@@ -63,6 +63,7 @@ amtlichen Rechtsbeistände (SGF 136.12) wird aufgehoben.
 Art. 5
 1 Dieser Tarif tritt am 1. Juli 2000 in Kraft.
 2
+
 Er wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
 
