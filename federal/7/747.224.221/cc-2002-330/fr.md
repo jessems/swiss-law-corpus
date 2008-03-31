@@ -4,15 +4,15 @@ sr: "747.224.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/330"
 title: "Règlement du 19 avril 2002 relatif à la délivrance des patentes du Rhin supérieur"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20080101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/330/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-330-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 747.224.221
 Règlement
 relatif à la délivrance des patentes du Rhin supérieur
-du 19 avril 2002 (Etat le 1er janvier 2008)
+du 19 avril 2002 (Etat le 1er avril 2008)
 Entré en vigueur le 1er juillet 20021
 
 Chapitre 1
@@ -238,7 +238,6 @@ Le candidat doit en outre être titulaire d’un certificat d’opérateur radio
 sens de l’annexe 5 de l’Arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure
 
 8
-
 9
 
 4
@@ -250,8 +249,8 @@ a.8 est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
 conformément aux annexes B1 et B2 par un médecin désigné par les
 Ports Rhénans Suisses. La présentation d’un certificat d’aptitude selon
-le règlement du 28 novembre 1996 relatif à la délivrance des patentes
-du Rhin9 est également valable;
+le règlement du 31 mai 2007 des patentes pour la navigation sur le
+Rhin9 est également valable;
 b. n’a pas commis de délits dans la navigation, que son comportement
 antérieur permet de présumer une conduite sûre d’un bateau et qu’il est
 apte au commandement d’un équipage;
@@ -265,24 +264,22 @@ l’examen prévu à cet effet.
 
 Le temps de navigation doit avoir été effectué à bord de bateaux dont la
 conduite nécessite la grande ou la petite patente du Rhin supérieur ou la
-grande ou la petite patente du Rhin selon le règlement du 28 novembre 1996
-relatif à la délivrance des patentes du Rhin. 180 jours de navigation effective
-en navigation intérieure comptent pour un an de temps de navigation.
-365 jours consécutifs comptent, au maximum, pour 180 jours de navigation
-effective.
+grande ou la petite patente du Rhin selon le règlement du 31 mai 2007 des
+patentes pour la navigation sur le Rhin. 180 jours de navigation effective en
+navigation intérieure comptent pour un an de temps de navigation. 365 jours
 
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 RS 747.224.121
 
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
 
+consécutifs comptent, au maximum, pour 180 jours de navigation effective.10
 Est pris en compte comme temps de navigation selon le ch. 1 que le candidat
 n’est pas tenu d’effectuer en tant que matelot, matelot garde-moteur ou maître-matelot:
-a.10 jusqu’à concurrence de deux ans au maximum, le temps de formation
+a.11 jusqu’à concurrence de deux ans au maximum, le temps de formation
 des personnes titulaires d’une attestation agréée par les Ports Rhénans
 Suisses et certifiant qu’elles ont accompli avec succès une formation
 professionnelle dans le domaine de la navigation intérieure comprenant
@@ -306,7 +303,6 @@ cours des deux années précédant le dépôt de la demande.
 Art. 2.02
 
 10
-
 11
 
 12
@@ -323,31 +319,30 @@ d’un bateau motorisé.
 2.
 
 Le candidat est réputé apte lorsqu’il:
-a.11 est physiquement et psychiquement en mesure d’être conducteur d’un
+a.12 est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
 conformément aux annexes B1 et B2 par un médecin désigné par les
 Ports Rhénans Suisses. La présentation d’un certificat d’aptitude selon
-le règlement du 28 novembre 1996 relatif à la délivrance des patentes
-du Rhin12 est également valable;
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
 (RO 2007 7069).
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
-RS 747.224.121
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 
 5
 
 747.224.221
+
 b.
 c.
 
-14
+Navigation sur le Rhin
 
-6
-
+le règlement du 31 mai 2007 des patentes pour la navigation sur le
+Rhin13 est également valable;
 n’a pas commis de délits dans le domaine de la navigation, que son
 comportement antérieur permet de présumer une conduite sûre d’un
 bateau et qu’il est apte au commandement d’un équipage;
@@ -356,14 +351,11 @@ connaissance suffisante des règlements et de la voie navigable, notamment du se
 sont considérées comme remplies lorsque le candidat a réussi l’examen
 prévu à cet effet.
 
-3.
-
-Le temps de navigation doit avoir été effectué à bord de bateaux dont la
+3.14 Le temps de navigation doit avoir été effectué à bord de bateaux dont la
 conduite nécessiterait la grande ou la petite patente du Rhin supérieur ou la
-grande ou la petite patente du Rhin selon le règlement du 28 novembre 1996
-relatif à la délivrance des patentes du Rhin. 180 jours de navigation effective
-en navigation intérieure comptent pour un an de temps de navigation.
-
+grande ou la petite patente du Rhin selon le règlement du 31 mai 2007 des
+patentes pour la navigation sur le Rhin. 180 jours de navigation effective en
+navigation intérieure comptent pour un an de temps de navigation.
 4.
 
 Le candidat doit en outre avoir parcouru comme suit, en tant que matelot,
@@ -380,8 +372,11 @@ cours des deux années précédant le dépôt de la demande.
 Art. 2.03
 
 13
+14
+15
+16
 
-Navigation sur le Rhin
+6
 
 Patente de sport du Rhin supérieur
 
@@ -393,25 +388,28 @@ moins et être réputé apte.
 2.
 
 Le candidat est réputé apte lorsqu’il:
-a.13 est physiquement et psychiquement en mesure d’être conducteur d’un
+a.15 est physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
 conformément aux annexes B1 et B2 par un médecin désigné par les
 Ports Rhénans Suisses. La présentation d’un certificat d’aptitude selon
-le règlement du 28 novembre 1996 relatif à la délivrance des patentes
-du Rhin14 est également valable;
-b. n’a pas commis de délits dans le domaine de la navigation et que son
-comportement antérieur permet de présumer une conduite sûre d’un
-bateau;
+le règlement du 31 mai 2007 des patentes pour la navigation sur le
+Rhin16 est également valable;
 
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
+RS 747.224.121
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 RS 747.224.121
 
 Délivrance des patentes du Rhin supérieur
 
+b.
 c.
 
+n’a pas commis de délits dans le domaine de la navigation et que son
+comportement antérieur permet de présumer une conduite sûre d’un
+bateau;
 est qualifié, à savoir qu’il dispose des aptitudes et connaissances nécessaires, aussi dans le domaine nautique, ainsi que d’une connaissance
 suffisante des règlements et de la voie navigable, notamment du secteur
 pour lequel la patente est demandée. Les conditions sont considérées
@@ -434,20 +432,19 @@ Les voyages ne sont pris en considération que lorsque la personne est âgée
 de 15 ans au moins.
 
 Art. 2.04
+1.
 
-15
+17
 
 747.224.221
 
 Patente de l’administration pour le Rhin supérieur
 
-1.
-
 Le candidat à la patente de l’administration pour le Rhin supérieur doit:
 a. être âgé de 21 ans au moins;
 b. appartenir à une autorité de police ou de douane, à une autre autorité ou
 à un service d’incendie suisse agréé;
-c.15 être physiquement et psychiquement en mesure d’être conducteur d’un
+c.17 être physiquement et psychiquement en mesure d’être conducteur d’un
 bateau. L’aptitude doit être attestée par un certificat médical délivré
 conformément aux annexes B1 et B2 par un médecin désigné par les
 Ports Rhénans Suisses;
@@ -459,13 +456,6 @@ e. avoir exercé pratiquement, pendant trois ans au moins, la navigation
 intérieure, dont au moins trois mois au cours de la dernière année;
 f. avoir parcouru le secteur du Rhin entre Bâle (pont «Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k. 149.22) à bord de
 bateaux d’une longueur de 15 m ou plus au moins seize fois au cours
-des dix années précédant le dépôt de la demande, dont au moins trois
-fois dans chaque sens au cours des trois dernières années.
-
-2.
-
-Le service dont dépend le candidat doit avoir délivré un certificat attestant
-que celui-ci remplit les exigences visées au ch. 1, let. b, e et f.
 
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
@@ -474,9 +464,17 @@ relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er 
 7
 
 747.224.221
-Art. 2.05
 
 Navigation sur le Rhin
+
+des dix années précédant le dépôt de la demande, dont au moins trois
+fois dans chaque sens au cours des trois dernières années.
+2.
+
+Le service dont dépend le candidat doit avoir délivré un certificat attestant
+que celui-ci remplit les exigences visées au ch. 1, let. b, e et f.
+
+Art. 2.05
 
 Justification des temps de navigation et des secteurs parcourus
 
@@ -487,7 +485,7 @@ Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route, p.k. 149.22) et le
 temps de navigation doivent être justifiés au moyen d’un livret de service
 dûment rempli et contrôlé, selon le modèle de l’annexe F ou au moyen d’un
 livre de bord dûment rempli, selon le modèle de l’annexe E du règlement de
-visite des bateaux du Rhin du 18 mai 199416.
+visite des bateaux du Rhin du 18 mai 199418.
 
 2.
 
@@ -513,30 +511,26 @@ Chapitre 3
 
 Procédures d’admission et d’examen
 
-Art. 3.0117
+Art. 3.0119
 
 Commission d’examen
 
 Les Ports Rhénans Suisses instituent une commission d’examen. Celle-ci se compose d’un président appartenant aux Ports Rhénans Suisses et d’au moins un examinateur titulaire de la patente du type demandé ou de la grande patente du Rhin
 supérieur.
 Art. 3.02
+1.20
+
+18
+19
+
+20
+
+8
 
 Demande
 
-1.18 Le candidat à une patente du Rhin supérieur ou à une extension de la patente
+Le candidat à une patente du Rhin supérieur ou à une extension de la patente
 du Rhin supérieur doit adresser aux Ports Rhénans Suisses une demande
-d’admission à l’examen et de délivrance de la patente du Rhin supérieur
-comprenant les indications suivantes:
-a. nom et prénom(s), date de naissance, lieu de naissance, adresse;
-b. type de la patente demandée;
-c. secteur du Rhin pour lequel la patente est demandée.
-
-16
-17
-
-18
-
-8
 
 RS 747.224.131
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
@@ -550,9 +544,14 @@ Délivrance des patentes du Rhin supérieur
 
 747.224.221
 
-2.19 La demande doit être accompagnée des pièces suivantes:
+d’admission à l’examen et de délivrance de la patente du Rhin supérieur
+comprenant les indications suivantes:
+a. nom et prénom(s), date de naissance, lieu de naissance, adresse;
+b. type de la patente demandée;
+c. secteur du Rhin pour lequel la patente est demandée.
+2.21 La demande doit être accompagnée des pièces suivantes:
 a. une photographie d’identité récente;
-b.20 un certificat médical conforme à l’annexe B2 ne datant pas de plus de
+b.22 un certificat médical conforme à l’annexe B2 ne datant pas de plus de
 trois mois. S’il subsiste un doute sur l’aptitude physique et psychique,
 les Ports Rhénans Suisses peuvent exiger la présentation de certificats
 additionnels de médecins spécialisés;
@@ -561,36 +560,28 @@ accomplis;
 d. une copie de la carte d’identité ou du passeport;
 e. si nécessaire, une copie du certificat d’opérateur radio au sens de
 l’annexe 5 de l’Arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
-2bis.21 A la place du certificat médical visé à l’annexe B2, la preuve de l’aptitude
+2bis.23 A la place du certificat médical visé à l’annexe B2, la preuve de l’aptitude
 physique et psychique peut être apportée par l’un des documents suivants,
 reconnus par les Ports Rhénans Suisses:
-a. un certificat de capacité valable, pour lequel s’appliquent au minimum
+a.24 un certificat de capacité valable, pour lequel s’appliquent au minimum
 les mêmes exigences que celles fixées aux annexes B1 et B2 et à
-l’art. 4.01 du règlement du 28 novembre 1996 relatif à la délivrance des
-patentes du Rhin22, ou
+l’art. 2.19 du règlement du 31 mai 2007 des patentes pour la navigation
+sur le Rhin25, ou
 b. un certificat médical ne datant pas de plus de trois mois, établi conformément aux exigences minimales fixées aux annexes B1 et B2.
 3.
+
+21
+22
+
+23
+
+24
+25
 
 L’exigence relative à l’aptitude visée aux art. 2.01, ch. 2, let. b, 2.02, ch. 2,
 let. b, ou 2.03, ch. 2, let. b, est considérée comme remplie lorsque le candidat présente à la Direction de la navigation rhénane de Bâle:
 a. un extrait, en bonne et due forme, de son casier judiciaire, ou
 b. un document équivalent.
-Les personnes dont le domicile ne relève pas du champ d’application du présent règlement doivent présenter le document correspondant, établi en bonne
-et due forme en vertu du droit applicable à leur domicile. Ces documents ne
-doivent pas dater de plus de six mois.
-
-4.
-
-19
-20
-
-21
-
-22
-
-Si la grande ou la petite patente du Rhin supérieur doit être étendue à l’autre
-secteur, il suffit d’accompagner la demande de la copie de la patente et de la
-justification des voyages effectués.
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
 1er avril 2004 (RO 2004 1255).
@@ -601,6 +592,8 @@ Introduit par le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
 1er avril 2004 (RO 2004 1255). Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22
 nov. 2007 sur les adaptations en relation avec la création des Ports Rhénans Suisses, en
 vigueur depuis le 1er janv. 2008 (RO 2007 7069).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 RS 747.224.121
 
 9
@@ -609,25 +602,33 @@ RS 747.224.121
 
 Navigation sur le Rhin
 
+Les personnes dont le domicile ne relève pas du champ d’application du présent règlement doivent présenter le document correspondant, établi en bonne
+et due forme en vertu du droit applicable à leur domicile. Ces documents ne
+doivent pas dater de plus de six mois.
+4.
+
+Si la grande ou la petite patente du Rhin supérieur doit être étendue à l’autre
+secteur, il suffit d’accompagner la demande de la copie de la patente et de la
+justification des voyages effectués.
 Lorsqu’une patente du Rhin supérieur doit être étendue à un autre type de
 patente du Rhin supérieur, la Direction de la navigation rhénane de Bâle
 n’est pas tenue d’exiger une nouvelle présentation du certificat visé au ch. 2,
 let. b, ni du document visé au ch. 3 ci-dessus.
-5.23 Lorsqu’une patente du Rhin supérieur doit être étendue à un autre type de
+
+5.26 Lorsqu’une patente du Rhin supérieur doit être étendue à un autre type de
 patente du Rhin supérieur, les Ports Rhénans Suisses ne sont pas tenus
 d’exiger une nouvelle présentation du certificat visé au ch. 2, let. b, ni du
 document visé au ch. 3 ci-dessus.
-Art. 3.0324
-1.
+Art. 3.0327
 
 Le candidat est autorisé à passer l’examen s’il remplit les exigences visées
 aux art. 2.01, 2.02 ou 2.03, à l’exception des ch. 2, let. c, ainsi que les conditions visées à l’art. 3.02. Si le certificat médical conclut à une aptitude restreinte, le candidat est néanmoins autorisé à passer l’examen. Dans ce cas,
 les Ports Rhénans Suisses peuvent lier l’octroi de la patente à des conditions
 devant être mentionnées dans cette dernière. Si l’aptitude est attestée par la
-présentation d’un certificat valable selon le règlement du 28 novembre 1996
-relatif à la délivrance des patentes du Rhin25 et si ce certificat est assorti de
+présentation d’un certificat valable selon le règlement du 31 mai 2007 des
+patentes pour la navigation sur le Rhin28 et si ce certificat est assorti de
 conditions en raison d’une aptitude restreinte, la validité de la patente est
-limitée par lesdites conditions. Le refus de la demande doit être motivé.
+limitée par lesdites conditions.29 Le refus de la demande doit être motivé.
 
 2.
 
@@ -637,33 +638,25 @@ pas les exigences visées à l’art. 2.01, ch. 2, let. b, à l’art. 2.02, ch.
 l’expiration d’un délai d’un mois au minimum (délai d’opposition).
 
 Art. 3.04
+1.
 
-23
+26
 
-24
+27
 
-25
+28
+29
 
 10
 
 Admission
 
-Examen
-
 1.
+
+Examen
 
 Le candidat doit prouver à la commission d’examen que, conformément au
 programme d’examen de l’annexe C, il:
-a. maîtrise suffisamment les prescriptions relatives à la conduite des
-bateaux, a acquis les connaissances nautiques et techniques nécessaires
-à la conduite sûre de ces derniers, dispose des capacités professionnelles requises et connaît les principes de base de la prévention des accidents;
-b. connaît suffisamment le secteur en question.
-
-2.
-
-Compte tenu des exigences relatives au temps de navigation visées à
-l’art. 2.01, ch. 1, et à l’art. 2.02, ch. 1, l’examen nécessaire pour l’obtention
-de la grande patente du Rhin supérieur ou de la petite patente du Rhin supé-
 
 Introduit par le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en relation
 avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
@@ -672,14 +665,30 @@ Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adap
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
 (RO 2007 7069).
 RS 747.224.121
+Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 21 déc. 2007, en vigueur
+depuis le 1er avril. 2008 (RO 2008 777).
 
 Délivrance des patentes du Rhin supérieur
 
+a.
+
+b.
+
 747.224.221
 
-rieur est théorique; l’examen nécessaire pour l’obtention de la patente de
+maîtrise suffisamment les prescriptions relatives à la conduite des
+bateaux, a acquis les connaissances nautiques et techniques nécessaires
+à la conduite sûre de ces derniers, dispose des capacités professionnelles requises et connaît les principes de base de la prévention des accidents;
+connaît suffisamment le secteur en question.
+
+2.
+
+Compte tenu des exigences relatives au temps de navigation visées à
+l’art. 2.01, ch. 1, et à l’art. 2.02, ch. 1, l’examen nécessaire pour l’obtention
+de la grande patente du Rhin supérieur ou de la petite patente du Rhin supérieur est théorique; l’examen nécessaire pour l’obtention de la patente de
 sport du Rhin supérieur ou de la patente de l’administration pour le Rhin
 supérieur est composé d’une partie théorique et d’une partie pratique.
+
 3.
 
 Les raisons d’un échec éventuel sont communiquées au candidat. La commission d’examen peut lier la participation à une nouvelle session d’examen
@@ -689,7 +698,7 @@ Art. 3.05
 
 Dispenses et extensions
 
-1.26
+1.30
 
 Le candidat qui a réussi l’examen final d’une formation professionnelle peut
 être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont fait l’objet d’un examen reconnu comme équivalent par les
@@ -700,13 +709,18 @@ Ports Rhénans Suisses.
 Le titulaire d’un certificat de conduite visé à l’art. 1.03, ch. 3, peut être dispensé de la partie de l’examen pour la patente de sport du Rhin supérieur
 portant sur les connaissances nautiques.
 
-3.27 Pour l’obtention d’une patente du Rhin supérieur, le titulaire d’un certificat
+3.31 Pour l’obtention d’une patente du Rhin supérieur, le titulaire d’un certificat
 de conduite valable délivré par un Etat riverain du Rhin ou la Belgique
 ou d’un autre certificat de capacité reconnu comme équivalent par les
 Ports Rhénans Suisses doit remplir les conditions d’admission visées à
 l’art. 3.03. Lors de l’examen, il ne doit toutefois justifier que de la connaissance des règlements et dispositions en vigueur sur le secteur du Rhin entre
 Bâle (pont «Mittlere Rheinbrücke», p.k. 166.64) et Rheinfelden (pont-route,
 p.k. 149.22).
+
+30
+
+31
+
 4.
 
 Sur demande, le titulaire d’une patente de l’administration pour le Rhin
@@ -716,26 +730,8 @@ supérieur obtient sans examen une patente de sport du Rhin supérieur.
 
 Le titulaire d’une patente du Rhin supérieur qui demande un autre type de
 patente du Rhin supérieur selon l’art. 1.04 ou l’extension de sa patente à un
-autre secteur peut être dispensé de la partie de l’examen portant sur les connaissances et aptitudes qui ont déjà été testées avant l’octroi de la patente du
-Rhin supérieur.
+autre secteur peut être dispensé de la partie de l’examen portant sur les con-
 
-Art. 3.06
-1.28
-
-26
-
-27
-
-28
-
-Délivrance et extension des patentes du Rhin supérieur
-
-Si le candidat a réussi l’examen, les Ports Rhénans Suisses lui délivrent la
-patente du Rhin supérieur correspondante, selon le modèle de l’annexe A.
-
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
 (RO 2007 7069).
@@ -746,19 +742,31 @@ relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er 
 11
 
 747.224.221
-2.
 
 Navigation sur le Rhin
+
+naissances et aptitudes qui ont déjà été testées avant l’octroi de la patente du
+Rhin supérieur.
+Art. 3.06
+
+Délivrance et extension des patentes du Rhin supérieur
+
+1.32
+
+Si le candidat a réussi l’examen, les Ports Rhénans Suisses lui délivrent la
+patente du Rhin supérieur correspondante, selon le modèle de l’annexe A.
+
+2.
 
 Les conditions visées à l’art. 3.03, ch. 1, ou les restrictions visées aux
 art. 1.03, ch. 2, et 5.02, ch. 3, doivent être mentionnées sur la patente.
 
-3.29 En cas de détérioration ou de perte d’une patente du Rhin supérieur, les
+3.33 En cas de détérioration ou de perte d’une patente du Rhin supérieur, les
 Ports Rhénans Suisses établissent, sur demande, un duplicata désigné
 comme tel. Le titulaire doit faire une déclaration de perte aux Ports Rhénans
 Suisses. Toute patente détériorée ou retrouvée doit être remise aux Ports
 Rhénans Suisses ou leur être présentée en vue de son annulation.
-Art. 3.0730
+Art. 3.0734
 
 Frais
 
@@ -770,11 +778,21 @@ Chapitre 4
 
 Contrôle et retrait des patentes du Rhin supérieur
 
-Art. 4.0131
+Art. 4.0135
 
 Contrôle de l’aptitude physique et psychique
 
 1.
+
+32
+
+33
+
+34
+
+35
+
+12
 
 Le titulaire de la grande patente du Rhin supérieur, de la petite patente du
 Rhin supérieur ou de la patente de sport du Rhin supérieur doit renouveler la
@@ -782,25 +800,10 @@ preuve de son aptitude physique et psychique en présentant aux Ports Rhénans S
 datant pas de plus de trois mois:
 a. tous les cinq ans entre l’âge de 50 ans et de 65 ans;
 b. tous les ans à partir de 65 ans.
-Il peut aussi justifier de son aptitude physique et psychique auprès d’une
-autre autorité compétente des pays riverains du Rhin ou de la Belgique.
-Cette autorité transmettra les documents aux Ports Rhénans Suisses.
 
-2.
-
-29
-
-30
-
-31
-
-12
-
-Indépendamment du ch. 1 ci-dessus, les Ports Rhénans Suisses peuvent, lorsqu’ils ont des doutes quant à l’aptitude physique et psychique du titulaire
-d’une patente du Rhin supérieur, exiger la présentation d’un certificat médical délivré conformément à l’annexe B2 et attestant l’aptitude physique et
-psychique du titulaire. Le titulaire n’en supporte les frais que dans le cas où
-les doutes étaient justifiés.
-
+Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
 (RO 2007 7069).
@@ -813,18 +816,25 @@ relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er 
 
 Délivrance des patentes du Rhin supérieur
 
+747.224.221
+
+Il peut aussi justifier de son aptitude physique et psychique auprès d’une
+autre autorité compétente des pays riverains du Rhin ou de la Belgique.
+Cette autorité transmettra les documents aux Ports Rhénans Suisses.
+2.
+
+Indépendamment du ch. 1 ci-dessus, les Ports Rhénans Suisses peuvent, lorsqu’ils ont des doutes quant à l’aptitude physique et psychique du titulaire
+d’une patente du Rhin supérieur, exiger la présentation d’un certificat médical délivré conformément à l’annexe B2 et attestant l’aptitude physique et
+psychique du titulaire. Le titulaire n’en supporte les frais que dans le cas où
+les doutes étaient justifiés.
+
 3.
 
 Si le certificat médical conclut à une aptitude restreinte, les Ports Rhénans
 Suisses peuvent assortir la patente de conditions qui doivent y être inscrites.
 L’art. 3.03, ch. 1, 4e phrase, s’applique par analogie.
 
-Art. 4.0232
-
-33
-
-Suspension de la validité de la patente du Rhin supérieur
-
+Art. 4.0236
 1.
 
 La validité de la patente du Rhin supérieur est suspendue:
@@ -838,11 +848,13 @@ de la preuve de l’aptitude physique et psychique, si le titulaire ne fournit p
 Dans le cas visé au ch. 1, let. a, ci-dessus, la patente du Rhin supérieur doit
 être remise aux Ports Rhénans Suisses, afin qu’ils la conservent en dépôt.
 
-Art. 4.0333
+Art. 4.0337
 
-32
+36
 
-747.224.221
+37
+
+Suspension de la validité de la patente du Rhin supérieur
 
 Retrait de la patente du Rhin supérieur
 
@@ -864,6 +876,19 @@ La patente du Rhin supérieur perd sa validité au moment du retrait. La
 patente invalidée doit être remise sans délai aux Ports Rhénans Suisses ou
 être présentée à ceux-ci pour annulation.
 
+Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
+Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
+
+13
+
+747.224.221
+
+Navigation sur le Rhin
+
 4.
 
 Lors du retrait, les Ports Rhénans Suisses peuvent décider:
@@ -878,30 +903,20 @@ Une fois que le candidat a déposé sa demande en vue de l’obtention d’une
 nouvelle patente du Rhin supérieur, les Ports Rhénans Suisses peuvent le
 dispenser de tout ou partie de l’examen.
 
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
-
-13
-
-747.224.221
 Art. 4.04
-
-Navigation sur le Rhin
+1.38
 
 Confiscation de patentes du Rhin supérieur
 
-1.34 En cas de présomption sérieuse du retrait (art. 4.03) d’une patente du Rhin
+En cas de présomption sérieuse du retrait (art. 4.03) d’une patente du Rhin
 supérieur ou de la suspension de sa validité (art. 4.02, ch. 1, let. a), les Ports
 Rhénans Suisses peuvent ordonner la confiscation provisoire de cette
 patente.
-2.35 Une patente du Rhin supérieur provisoirement confisquée doit être remise
+
+2.39 Une patente du Rhin supérieur provisoirement confisquée doit être remise
 sans délai aux Ports Rhénans Suisses, à l’autorité compétente allemande ou
 au tribunal compétent avec indication des motifs de confiscation.
-3.36 Les Ports Rhénans Suisses, après avoir été informée de la décision de
+3.40 Les Ports Rhénans Suisses, après avoir été informée de la décision de
 confiscation, rendent immédiatement leur décision relative à la suspension
 ou au retrait de la patente du Rhin supérieur. Si un tribunal est compétent, il
 rend sa décision conformément aux prescriptions nationales. En cas de décision visée à la phrase 1 ou 2, la décision de confiscation équivaut à une décision conformément à l’art. 4.02, ch. 1, let. a.
@@ -920,30 +935,19 @@ Art. 5.01
 
 Validité des patentes de batelier pour le Rhin supérieur
 
-34
+1.
 
-35
+38
 
-36
+39
+
+40
 
 14
-
-1.
 
 Les patentes de batelier pour le Rhin supérieur délivrées conformément aux
 prescriptions applicables jusqu’à l’entrée en vigueur du présent règlement ou
 dont la validité a été prorogée en vertu desdites prescriptions restent valables
-dans la mesure fixée par lesdites prescriptions jusqu’au premier renouvellement de la justification de l’aptitude physique et psychique.
-
-2.
-
-Les dispositions de l’art. 4.01 relatives au contrôle de l’aptitude physique et
-psychique sont applicables aux titulaires de patentes de batelier pour le Rhin
-supérieur visées au ch. 1 ci-dessus. Toutefois, le quotient à l’anomaloscope
-peut être compris entre 0,7 et 3,0. Les titulaires d’une patente de batelier
-pour le Rhin supérieur qui, à l’entrée en vigueur du présent règlement, ont
-atteint l’âge visé à l’art. 4.01, ch. 1, let. a, doivent renouveler la preuve de
-leur aptitude physique et psychique d’ici à la prochaine échéance de renouvellement prescrite. Lors du premier renouvellement de la preuve de
 
 Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
 relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
@@ -959,8 +963,19 @@ relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er 
 
 Délivrance des patentes du Rhin supérieur
 
+dans la mesure fixée par lesdites prescriptions jusqu’au premier renouvellement de la justification de l’aptitude physique et psychique.
+2.
+
+Les dispositions de l’art. 4.01 relatives au contrôle de l’aptitude physique et
+psychique sont applicables aux titulaires de patentes de batelier pour le Rhin
+supérieur visées au ch. 1 ci-dessus. Toutefois, le quotient à l’anomaloscope
+peut être compris entre 0,7 et 3,0. Les titulaires d’une patente de batelier
+pour le Rhin supérieur qui, à l’entrée en vigueur du présent règlement, ont
+atteint l’âge visé à l’art. 4.01, ch. 1, let. a, doivent renouveler la preuve de
+leur aptitude physique et psychique d’ici à la prochaine échéance de renouvellement prescrite. Lors du premier renouvellement de la preuve de
 l’aptitude physique et psychique, il leur est délivré une patente conforme au
 modèle de l’annexe A.
+
 3.
 
 Les dispositions des art. 4.02 et 4.03 sont applicables aux patentes du Rhin
@@ -989,8 +1004,8 @@ Petite patente de batelier
 pour le Rhin supérieur
 Patente de bâtiment de police Æ
 pour le Rhin supérieur
-Æ
 Patente de bâtiment des
+Æ
 douanes pour le Rhin supérieur
 Patente de bâtiment des
 Æ
@@ -999,8 +1014,7 @@ le Rhin supérieur
 Patente de sport pour
 Æ
 le Rhin supérieur
-
-37
+2.
 
 Grande patente du Rhin supérieur
 Petite patente du Rhin supérieur
@@ -1013,14 +1027,17 @@ pour le Rhin supérieur
 Patente de sport du Rhin
 supérieur
 
-2.
-
 Une patente de batelier pour le Rhin supérieur valable peut être échangée
 contre une patente du Rhin supérieur valable pour le même secteur, conformément au tableau du ch. 1 ci-dessus.
 
+15
+
+747.224.221
 3.
 
-a.37 Toute personne prouvant, avant le 1er juillet 2003, qu’avant l’entrée en
+Navigation sur le Rhin
+
+a.41 Toute personne prouvant, avant le 1er juillet 2003, qu’avant l’entrée en
 vigueur du présent règlement, elle a conduit un bateau de plaisance
 d’une longueur supérieure à 15 m obtient sur demande, sans examen,
 une patente de sport du Rhin supérieur pour la conduite de bateaux de
@@ -1031,37 +1048,32 @@ association membre d’une fédération de sports nautiques reconnue.
 b. Toute personne prouvant, avant le 1er juillet 2003, qu’avant l’entrée en
 vigueur du présent règlement elle a conduit un autre bateau d’une longueur supérieure à 15 m, obtient sur demande et sans examen une petite
 patente pour la conduite de bateaux dont le déplacement est inférieur à
-
-Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
-relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
-
-15
-
-747.224.221
-
-Navigation sur le Rhin
-
 15 m3. A titre de preuve, il suffit de fournir une attestation délivrée par
 l’autorité compétente dans le secteur qui sera parcouru.
+
 Art. 5.03
 
 Prise en compte des temps de navigation
 
 Les temps de navigation et les voyages effectués avant l’entrée en vigueur du présent règlement sont pris en compte conformément aux prescriptions antérieures.
 
+41
+
 16
+
+Nouvelle teneur selon le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
 
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
-Annexe A38
+Annexe A42
 
-38
+42
 
-Abrogée par le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en relation
-avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
+Nouvelle teneur selon le ch. II de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 
 17
 
@@ -1069,7 +1081,7 @@ avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 200
 
 Navigation sur le Rhin
 
-Annexe B139
+Annexe B143
 
 Exigences minimales d’aptitude pour les candidats à une patente
 du Rhin supérieur
@@ -1122,7 +1134,7 @@ maximum pour «small»).
 
 Pas de doubles images. En cas de monophtalmie: motilité normale de l’œil valide.
 
-39
+43
 
 18
 
@@ -1193,7 +1205,7 @@ l’exécution de la tâche;
 
 Navigation sur le Rhin
 
-Annexe B240
+Annexe B244
 (Modèle)
 Service médical du travail
 
@@ -1294,7 +1306,7 @@ a
 
 A vérifier uniquement en cas de doute. Exigences et méthodes de contrôle: voir annexe B1
 
-40
+44
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 20 janv. 2004, en vigueur depuis le
 1er avril 2004 (RO 2004 1255).
@@ -1855,13 +1867,13 @@ x
 Délivrance des patentes du Rhin supérieur
 
 747.224.221
-Annexe D41
+Annexe D45
+(modèle)
 
-41
+45
 
-Abrogée par le ch. I 10 de l’O du DETEC du 22 nov. 2007 sur les adaptations en relation
-avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
-(RO 2007 7069).
+Nouvelle teneur selon le ch. II de l’O du DETEC du 21 déc. 2007, en vigueur depuis le
+1er avril. 2008 (RO 2008 777).
 
 25
 
