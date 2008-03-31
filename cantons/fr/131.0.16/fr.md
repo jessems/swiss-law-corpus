@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/19340/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/19342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -38,15 +38,16 @@ Indemnités des membres non permanents
 Art. 1
 1 Sont membres non permanents des autorités judiciaires, au sens du
 présent arrêté :
-a) les juges suppléants du Tribunal cantonal ;
+
 1
 
 Autorités judiciaires, indemnités des membres – A
 
 131.0.16
 
-b) les juges suppléants, les assesseurs et les assesseurs-suppléants du
-Tribunal administratif ;
+a) les juges suppléants, les assesseur-e-s et les assesseur-e-s suppléants du
+Tribunal cantonal ;
+b) …
 c) les juges et les juges suppléants des tribunaux d’arrondissement, y
 compris des chambres des tutelles, en tant qu’ils ne sont pas magistrats
 ou collaborateurs à plein temps ;
