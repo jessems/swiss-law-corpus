@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordonnance du DETEC du 24 novembre 2006 sur l'attestation du type de production et de l'origine de l'électricité (OAOr)"
 short: "OAOr"
 lang: "fr"
-version: "2006-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20061220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20061220-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et de l’origine de l’électricité
 
 730.010.1
 
-du 24 novembre 2006 (Etat le 19 décembre 2006)
+du 24 novembre 2006 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -32,19 +32,16 @@ Objet
 duction et de l’origine de l’électricité (garantie d’origine).
 2 Elle règle par ailleurs la procédure d’enregistrement, d’établissement, de surveil-
 
-lance de la transmission et de suppression de la garantie d’origine.
+lance de la transmission et de blocage de la garantie d’origine.2
 Art. 2
 
 Garantie d’origine
 
-1 Quiconque produit de l’électricité et l’injecte dans le réseau (producteur) peut faire
+1 ...3
+2 La période de production déterminante pour la saisie de la quantité d’électricité
 
-enregistrer l’électricité produite et injectée dans le réseau par un laboratoire
-d’évaluation de la conformité accrédité pour ce domaine (émetteur) et faire établir
-une garantie d’origine pour l’électricité en question.
-2 La période de production déterminante est d'au moins un mois civil et d'au maxi-
-
-mum une année civile.
+produite et injectée dans le réseau est d’un mois civil, d’un trimestre ou d’une année
+civile.4
 3 La garantie d’origine comprend notamment:
 
 a.
@@ -65,6 +62,22 @@ les indications permettant d’identifier l’installation de production, notamm
 octroi de la concession pour les centrales hydroélectriques, le nom et
 l’adresse de l’exploitant;
 
+RO 2006 5361
+1
+RS 730.01
+2
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+3
+Abrogé par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+4
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+
+1
+
+730.010.1
+
+Energie
+
 e.
 
 les données techniques de l’installation de production, notamment le type de
@@ -72,16 +85,7 @@ l’installation, la puissance électrique et, pour les centrales hydroélectriq
 également l’indication précisant s’il s’agit d’une centrale au fil de l’eau ou
 d’une centrale par accumulation avec ou sans pompage;
 
-RO 2006 5361
-1
-RS 730.01
-
-1
-
-730.010.1
 f.
-
-Energie
 
 les indications permettant d’identifier le point d’injection de l’électricité
 dans le réseau par le producteur et le point de mesure, notamment l’exploitant et le contrôle officiel du point de mesure, le numéro d’identification, le
@@ -101,7 +105,11 @@ enregistrer l’installation de production correspondante par l’émetteur.
 2 Les indications visées à l’art. 2, al. 3, let. c à f, constituent la base de l’enregistre-
 
 ment de l’installation. Elles doivent être certifiées par un laboratoire d’évaluation de
-la conformité accrédité pour ce domaine (auditeur).
+la conformité accrédité pour ce domaine (auditeur). Pour les installations dont la
+puissance de raccordement est inférieure à 30 kVA et pour les installations qui font
+déjà l’objet de contrats au sens de l’art. 28a de la loi du 26 juin 1998 sur l’énergie5,
+une attestation de l’exploitant de la station de mesure suffit, à condition que ce
+dernier soit juridiquement distinct du producteur.6
 3 Le producteur doit annoncer immédiatement à l’émetteur toute modification des
 
 données de l’installation de production concernée.
@@ -125,61 +133,96 @@ c.
 
 par l’auditeur.
 
-2 Pour les centrales à accumulation par pompage, le volume d’électricité utilisé pour
-
-faire fonctionner les pompes doit aussi être annoncé. L’office édicte des directives
-réglant les autres détails.
+2 ...7
 3 Pour les installations qui utilisent différents agents énergétiques pour produire de
 
 l’électricité (installations hybrides), la part des différents agents énergétiques doit
 aussi être communiquée.
 4 Les données de production doivent être communiquées à l’émetteur au plus tard:
 
+5
+6
+7
+
 2
 
-a.
-
-à la fin du mois suivant pour les enregistrements mensuels;
-
-b.
-
-à la fin du mois d’avril de l’année suivante pour les enregistrements non
-mensuels.
+RS 730.0
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Abrogé par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
 
 Attestation du type de production et de l'origine de l'électricité
 
-Art. 5
+a.
 
 730.010.1
+
+à la fin du mois suivant pour les enregistrements mensuels;
+
+b.8 à la fin du trimestre suivant pour les enregistrements trimestriels;
+c.9 à la fin du mois d’avril de l’année suivante pour les enregistrements annuels.
+Art. 4a10
+
+Comment déterminer la quantité d’électricité produite en cas de
+recours au pompage-turbinage
+
+1 Lorsqu’une centrale hydraulique recourt au pompage pour disposer d’eau en vue
+
+d’une future production d’électricité, la quantité d’électricité produite est calculée de
+la manière suivante: la quantité d’électricité utilisée pour actionner les pompes,
+multipliée par un coefficient d’efficacité de 83 %, est déduite de la quantité
+d’électricité injectée.
+2 Un éventuel solde négatif de la période précédente est aussi déduit.
+3 Si le coefficient d’efficacité est inférieur à 83 % en moyenne annuelle, le produc-
+
+teur peut demander à l’OFEN l’application d’une valeur moins élevée. Celle-ci aura
+été établie par une étude émanant d’un organisme indépendant. Elle devra être assez
+élevée pour que la saisie des garanties d’origine ne porte jamais que sur la quantité
+d’électricité imputable à des sources naturelles.
+4 Le producteur peut en tout temps appliquer un coefficient d’efficacité plus élevé.
+
+Art. 5
 
 Emetteur
 
 1 L’émetteur saisit et gère les données nécessaires à l’enregistrement et à l’établisse-
 
 ment de la garantie d’origine.
-2 Il gère une base de données contenant toutes les indications nécessaires à l’enre-
+2 Il gère une base de données contenant toutes les indications nécessaires à l’en-
 
-gistrement et à la gestion des données ainsi qu’à l’enregistrement, à l’établissement,
-à la surveillance de la transmission et à la suppression des garanties d’origine.
+registrement et à la gestion des données ainsi qu’à l’enregistrement, à l’établissement, à la surveillance de la transmission et au blocage des garanties d’origine.11
 3 Il est tenu d’enregistrer, pour chaque kWh, une garantie d’origine dans une base de
 
 données.
-4 Il établit, sur demande, une garantie d'origine par écrit ou sous la forme d’un
+4 Il établit, sur demande, une garantie d’origine par écrit ou sous la forme d’un
 
 document électronique avec signature électronique.
 5 Il contrôle la transmission en Suisse des garanties d’origine qu’il a enregistrées.
 6 Il assure qu’aucune autre garantie d’origine n’est établie pour le volume d’électri-
 
 cité qu’il a certifié par une garantie d’origine donnée.
-7 Il est tenu de supprimer la garantie d’origine de la base de données lorsqu’elle est
-
-utilisée pour le marquage de l’électricité conformément à l’art. 1a OEne ou lorsqu’elle est établie sous forme de document écrit ou électronique en vertu de l’al. 4.
-8 Il veille à ce que tout usage ultérieur en Suisse d’une garantie d’origine transmise à
-
-l’étranger par voie électronique soit rendu impossible.
+7 et 8 ...12
 9 Il exerce l’ensemble de ses activités à un coût raisonnable et de manière transpa-
 
 rente. L’office surveille et contrôle ces activités ainsi que les coûts engendrés.
+
+8
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Introduite par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Introduit par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+Abrogés par le ch. I de l'O du DETEC du 18 mars 2008 (RO 2008 1221).
+
+3
+
+730.010.1
+
+Energie
+
 L’émetteur est tenu de mettre à la disposition de l’office tous les documents et toutes
 les informations nécessaires à cette fin.
 Art. 6
@@ -194,10 +237,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 décembre 2006.
 
-3
-
-730.010.1
-
 4
-
-Energie
