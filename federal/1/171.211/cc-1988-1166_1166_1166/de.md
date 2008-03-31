@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)"
 short: "VPRG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20050101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Parlamentsressourcengesetz
 171.211
 
 (VPRG)1
-vom 18. März 1988 (Stand am 8. Februar 2005)
+vom 18. März 1988 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 14 des Parlamentsressourcengesetzes vom 18. März 19882
@@ -177,8 +177,7 @@ Rat aus, so wird das Guthaben auf eine vom Ratsmitglied bezeichnete Freizügigke
 
 b.
 
-Scheidet ein Ratsmitglied zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr aus dem Rat aus, so wird das Guthaben fällig und als
-Alterskapital ausbezahlt. Sofern das Ratsmitglied weiterhin erwerbstätig ist,
+Scheidet ein Ratsmitglied zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr aus dem Rat aus, so wird das Guthaben fällig und als Alterskapital ausbezahlt. Sofern das Ratsmitglied weiterhin erwerbstätig ist,
 kann das Guthaben als Austrittsleistung an die Vorsorgeeinrichtung überwiesen werden, bei welcher es versichert ist.
 
 c.
@@ -237,9 +236,8 @@ leistung.
 2 Das Todesfallkapital entspricht dem Höchstbetrag der jährlichen Altersrente nach
 
 Artikel 34 AHVG18 multipliziert mit der Anzahl Jahre, die sich aus der Differenz
-zwischen dem 65. Altersjahr und dem Alter am Todestag ergibt. Das Alter am
-Todestag ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und
-dem Geburtsjahr.
+zwischen dem 65. Altersjahr und dem Alter am Todestag ergibt. Das Alter am Todestag ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und dem
+Geburtsjahr.
 3 Für Selbstständigerwerbende werden Leistungen von Vorsorgeeinrichtungen der
 
 beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge
@@ -254,7 +252,6 @@ Krankheit und Unfall im Ausland
 1 Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines
 
 Ratsmitgliedes im Ausland anlässlich einer parlamentarischen Tätigkeit die folgenden Mindestleistungen erbringt:
-a.
 
 14
 15
@@ -265,8 +262,6 @@ a.
 20
 
 4
-
-mindestens 30 000 Franken für die Kosten der Rückführung in die Schweiz;
 
 Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3665 3668; BBl 2002 7082 7102).
@@ -282,6 +277,10 @@ Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 
 V der BVers zum Parlamentsressourcengesetz
 
 171.211
+
+a.
+
+mindestens 30 000 Franken für die Kosten der Rückführung in die Schweiz;
 
 b.
 
@@ -365,20 +364,21 @@ Art. 1025
 
 Fraktionsbeiträge
 
-Der Grundbeitrag beträgt 92 000 Franken, der Beitrag pro Mitglied 17 000 Franken.
+Der Grundbeitrag beträgt 94 500 Franken26, der Beitrag pro Mitglied 17 500 Franken27.
 Art. 11
 
 Repräsentationsauslagen und Experten
 
 1 Die Ratspräsidenten verwalten den Kredit für die Repräsentationsauslagen.
-2 Die von den Kommissionen beigezogenen Experten und Auskunftspersonen erhal-
 
-ten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht
-im eigenen Interesse Auskunft erteilen. Für Gutachten und ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung festgelegt, die dem
-Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung
-trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt.
-Das Büro kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.
-Art. 1226
+2 Die von den Kommissionen und Delegationen beigezogenen Experten und Aus-
+
+kunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.28 Für Gutachten und
+ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung
+festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen
+berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen
+festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.29
+Art. 1230
 
 Einschränkungen
 
@@ -391,15 +391,6 @@ entsprechend angepasst.
 
 ein Ratsmitglied während eines Quartals oder länger aus andern als aus Krankheitsoder Unfallgründen nicht an den Arbeiten seines Rates und der Kommissionen
 teilnimmt.
-Art. 1327
-
-Referendum und Inkrafttreten
-
-1 Dieser Beschluss ist allgemeinverbindlich28; er untersteht jedoch auf Grund von
-
-Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198829 nicht dem
-Referendum.
-2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198830 in Kraft.
 
 25
 26
@@ -412,10 +403,46 @@ Referendum.
 
 Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2005 713 715; BBl 2004 1485 1497).
+Beitrag gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217 1218; BBl
+2008 149 161).
+Beitrag gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217 1218; BBl
+2008 149 161).
+Fassung gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1219 1220;
+BBl 2008 149 161).
+Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008
+(AS 2008 1219 1220; BBl 2008 149 161).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3632 3634; BBl 2002 4001 4006).
+
+V der BVers zum Parlamentsressourcengesetz
+
+Art. 1331
+
+171.211
+
+Referendum und Inkrafttreten
+
+1 Dieser Beschluss ist allgemeinverbindlich32; er untersteht jedoch auf Grund von
+
+Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 198833 nicht dem
+Referendum.
+2 Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 198834 in Kraft.
+
+31
+32
+33
+34
+
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3632 3634; BBl 2002 4001 4006).
-Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV - SR 101).
+Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV – SR 101).
 Heute: Parlamentsressourcengesetz.
 Dieses BG ist am 1. Juli 1988 in Kraft getreten.
+
+7
+
+171.211
+
+8
+
+Bundesversammlung

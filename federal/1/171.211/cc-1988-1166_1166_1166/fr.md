@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordonnance de l'Assemblée fédérale du 18 mars 1988 relative à la loi sur les moyens alloués aux parlementaires (OMAP)"
 short: "OMAP"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20050101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance de l’Assemblée fédérale
 relative à la loi sur les moyens alloués aux parlementaires
 (OMAP)1
-du 18 mars 1988 (Etat le 8 février 2005)
+du 18 mars 1988 (Etat le 1er avril 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 14 de la loi du 18 mars 1988 sur les moyens alloués aux parlementaires
@@ -52,7 +52,7 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vi
 2
 RS 171.21
 3
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 4
 Abrogés par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3632;
@@ -61,10 +61,10 @@ FF 2002 3715 3737).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
 6
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 7
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 
 1
@@ -103,7 +103,9 @@ de l’Assemblée fédérale décide du versement de ce montant et de son import
 fournit les billets de train ou d’avion nécessaires. Si le député préfère organiser luimême son déplacement, la Confédération lui rembourse:
 a.
 
-concernant les déplacements qu’il peut effectuer au moyen d’un avion de ligne: la moitié du prix payé par la Confédération pour un billet en classe affaires;
+concernant les déplacements qu’il peut effectuer au moyen d’un avion de
+ligne: la moitié du prix payé par la Confédération pour un billet en classe
+affaires;
 
 b.
 
@@ -163,7 +165,8 @@ Contribution au titre de la prévoyance
 
 1 La contribution au titre de la prévoyance équivaut chaque année à 16 % du montant
 
-limite supérieur prévu à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)13. Le député finance lui-même un quart de cette contribution.
+limite supérieur prévu à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)13. Le député
+finance lui-même un quart de cette contribution.
 2 La prestation de la caisse de pensions affiliée, au sens de l’art. 7, al. 3, LMAP, est
 versée comme suit:
 
@@ -203,9 +206,9 @@ obligations prévues par la LPP en matière de cotisations.
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 RS 831.40
 
@@ -257,7 +260,6 @@ Maladie et accidents à l’étranger
 
 survenant à l’étranger dans le cadre d’une activité parlementaire, fournit au député
 les prestations minimales suivantes:
-a.
 
 14
 15
@@ -269,8 +271,6 @@ a.
 
 4
 
-30 000 francs au minimum pour les frais de rapatriement en Suisse;
-
 Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur depuis le
 1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
 RS 831.20
@@ -279,17 +279,20 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 13 déc. 2002, en vigueur d
 1er déc. 2003 (RO 2003 3665 3668; FF 2002 6597 6617).
 RS 831.10
 RS 831.425
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
 
 O de l'Ass. féd. relative à la loi sur les moyens alloués aux parlementaires
 
 171.211
 
+a.
+
+30 000 francs au minimum pour les frais de rapatriement en Suisse;
+
 b.
 
-100 000 francs au minimum pour les frais de traitement médical et
-d’hospitalisation;
+100 000 francs au minimum pour les frais de traitement médical et d’hospitalisation;
 
 c.
 
@@ -328,10 +331,10 @@ Aide transitoire
 
 vieillesse prévue à l’art. 34 LAVS23.
 2 Le revenu d’un député visé à l’art. 8a, al. 1, let. a, de la loi du 18 mars 1988 sur les
+
 moyens alloués aux parlementaires est calculé d’après l’indemnité annuelle et la
 somme moyenne des indemnités journalières versées aux députés au cours de l’année
 civile précédente.
-
 Art. 9
 
 Suppléments pour les présidents et les vice-présidents des conseils
@@ -339,11 +342,7 @@ Suppléments pour les présidents et les vice-présidents des conseils
 1 Le supplément s’élève à 40 000 francs pour les présidents et à 10 000 francs pour
 
 les vice-présidents.24
-2 Le supplément est réputé couvrir les dépenses et les frais qu’ils assument dans
 
-l’exercice de leur mandat. Ils reçoivent une indemnité spéciale lorsqu’ils participent
-à des séances à l’étranger ou qu’ils accompagnent des délégations parlementaires
-étrangères en Suisse.
 21
 22
 23
@@ -360,13 +359,19 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2000, en vig
 5
 
 171.211
-Art. 1025
 
 Assemblée fédérale
 
+2 Le supplément est réputé couvrir les dépenses et les frais qu’ils assument dans
+
+l’exercice de leur mandat. Ils reçoivent une indemnité spéciale lorsqu’ils participent
+à des séances à l’étranger ou qu’ils accompagnent des délégations parlementaires
+étrangères en Suisse.
+Art. 1025
+
 Contributions aux groupes
 
-Le montant de base s’élève à 92 000 francs, celui par député à 17 000 francs.
+Le montant de base s’élève à 94 500 francs, celui par député à 17 500 francs26.
 Art. 11
 
 Frais de représentation; experts
@@ -374,12 +379,15 @@ Frais de représentation; experts
 1 Les présidents des conseils gèrent le crédit destiné à couvrir les frais de représenta-
 
 tion.
-2 Les experts et autres personnes consultés par les commissions reçoivent en règle
+1 Les experts et autres personnes consultés par les commissions ou les délégations
+reçoivent en règle générale les mêmes indemnités que les députés, à moins qu’ils ne
+donnent des renseignements dans leur propre intérêt.27 Les honoraires versés pour
+des expertises et des consultations régulières sont fixés par contrat écrit; il est tenu
+compte en l’occurrence du travail effectif, des difficultés rencontrées et de
+l’importance du mandat donné. Les tarifs comparables des associations professionnelles sont pris en considération. La Délégation administrative peut fixer d’autres
+indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.28
 
-générale les mêmes indemnités que les députés, à moins qu’ils ne donnent des renseignements dans leur propre intérêt. Les honoraires versés pour des expertises et des
-consultations régulières sont fixés par contrat écrit; il est tenu compte en l’occurrence du travail effectif, des difficultés rencontrées et de l’importance du mandat
-donné. Les tarifs comparables des associations professionnelles sont pris en considération. Le Bureau peut fixer d’autres indemnités, notamment pour les experts étrangers, ainsi que dans des cas spéciaux.
-Art. 1226
+Art. 1229
 
 Restrictions
 
@@ -393,33 +401,57 @@ adaptées en conséquence.
 façon équitable lorsque le député, pour un motif autre que la maladie ou l’accident,
 n’a pas participé aux travaux du conseil ou des commissions durant un trimestre au
 moins.
-Art. 1327
-
-Référendum; entrée en vigueur
-
-1 Le présent arrêté est de portée générale28; toutefois, en vertu de l’art. 14, al. 1, de la
-
-loi du 18 mars 1988 sur les indemnités parlementaires29, il n’est pas sujet au référendum.
-2 Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités
-
-parlementaires30.
 
 25
 26
 27
 28
 29
-30
 
 6
 
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 8 oct. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 8 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 713 715; FF 2004 1363 1375).
+Nouveaux montants selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1217
+1218; FF 2008 117 129)
+Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008 (RO 2008 1219 1220;
+FF 2008 117 129).
+Nouvelle teneur de la phrase selon le ch. I de l'O de l'Ass. féd. du 20 mars 2008
+(RO 2008 1219 1220; FF 2008 117 129).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
+
+O de l'Ass. féd. relative à la loi sur les moyens alloués aux parlementaires
+
+Art. 1330
+
+171.211
+
+Référendum; entrée en vigueur
+
+1 Le présent arrêté est de portée générale31; toutefois, en vertu de l’art. 14, al. 1, de la
+
+loi du 18 mars 1988 sur les indemnités parlementaires32, il n’est pas sujet au référendum.
+2 Il entre en vigueur en même temps que la loi du 18 mars 1988 sur les indemnités
+
+parlementaires33.
+
+30
+31
+32
+33
+
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er déc. 2002 (RO 2002 3632 3634; FF 2002 3715 3737).
-Actuellement "O de l’Ass. féd." (art. 163, al. 1, Cst. - RS 101).
-Actuellement "loi sur les moyens alloués aux parlementaires".
-Actuellement "loi sur les moyens alloués aux parlementaires". Cette loi est entrée en
+Actuellement «O de l’Ass. féd.» (art. 163, al. 1, Cst. – RS 101).
+Actuellement «loi sur les moyens alloués aux parlementaires».
+Actuellement «loi sur les moyens alloués aux parlementaires». Cette loi est entrée en
 vigueur le 1er juillet 1988.
+
+7
+
+171.211
+
+8
+
+Assemblée fédérale
