@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20070501-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des poids lourds liée aux prestations
 641.81
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
-du 19 décembre 1997 (Etat le 1er mai 2007)
+du 19 décembre 1997 (Etat le 1er avril 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies, 36quater et 36sexies de la constitution, ainsi que l’art. 23
@@ -283,7 +283,7 @@ créance douanière s’applique par analogie.7
 Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur
 depuis le 1er janv. 2001 (RS 740.1).
 RS 631.0
-Nouvelle teneur selon le ch. 11 de l'annexe à la loi du 18 mars 2005 sur les douanes,
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 18 mars 2005 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Redevance sur le trafic des poids lourds - LF
@@ -294,6 +294,26 @@ Redevance sur le trafic des poids lourds - LF
 
 jugements exécutoires au sens des art. 80 ss de la loi fédérale du 11 avril 1889 sur la
 poursuite pour dettes et la faillite8.
+Art. 14a9
+
+Refus et retrait du permis de circulation et des plaques de contrôle
+
+Le permis de circulation et les plaques de contrôle sont refusés ou retirés lorsque:
+a.
+
+la redevance poids lourds n’a pas été payée et que le détenteur a été mis en
+demeure sans effet;
+
+b.
+
+le paiement anticipé et la fourniture de sûretés ou de garanties ne sont pas
+effectués et le détenteur a été mis en demeure sans effet;
+
+c.
+
+le véhicule n’est pas équipé de l’instrument de mesure prescrit qui permet la
+perception de la redevance.
+
 Art. 15
 
 Prescription
@@ -330,7 +350,24 @@ dénoncer à l’autorité de taxation.
 4 L’assistance
 
 judiciaire entre les autorités fédérales et cantonales se fonde sur
-l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif9.
+l’art. 30 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif10.
+
+8
+9
+
+10
+
+RS 281.1
+Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur
+depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+RS 313.0
+
+5
+
+641.81
+
+Impôts
+
 Art. 17
 
 Remise de la redevance
@@ -349,17 +386,6 @@ Statistique
 
 Les données relatives au kilométrage peuvent être utilisées à des fins statistiques
 dans le respect de la protection des données.
-8
-9
-
-RS 281.1
-RS 313.0
-
-5
-
-641.81
-
-Impôts
 
 Section 5
 
@@ -372,7 +398,7 @@ que les deux autres tiers restent acquis à la Confédération.
 2 La part de la Confédération au produit net est destinée en premier lieu au finance-
 
 ment des grands projets ferroviaires, au sens de l’art. 23 des dispositions transitoires
-de la constitution fédérale10, ainsi qu’à la couverture des coûts non couverts du trafic
+de la constitution fédérale11, ainsi qu’à la couverture des coûts non couverts du trafic
 routier qu’elle supporte.
 3 Les cantons utilisent en priorité leur part au produit net pour couvrir leurs dépenses
 
@@ -382,6 +408,11 @@ dans le domaine des coûts non couverts du trafic routier.
 sera tenu compte des répercussions les plus lourdes de la redevance sur les régions
 de montagnes et les régions périphériques. La répartition s’opère pour le reste en
 fonction des critères suivants:
+
+11
+
+6
+
 a.
 
 la longueur du réseau des routes ouvertes au trafic motorisé;
@@ -398,6 +429,11 @@ d.
 
 l’imposition des véhicules à moteur.
 
+[RS 1 3; RO 1999 742]. Actuellement «l’art. 196 ch. 12 de la cst. du 18 avril 1999»
+(RS 101).
+
+Redevance sur le trafic des poids lourds - LF
+
 Section 6
 
 Dispositions pénales et voies de droit
@@ -406,6 +442,8 @@ Art. 20
 
 Fraude ou mise en péril de la redevance
 
+641.81
+
 1 Celui qui, intentionnellement, soustrait ou met en péril la redevance, se procure ou
 
 procure à un tiers un avantage illicite, compromet la procédure de taxation légale,
@@ -413,48 +451,27 @@ obtient indûment un avantage ou un remboursement ou communique des informations
 jusqu’à cinq fois le montant de la redevance soustraite ou mise en péril ou de
 l’avantage illicitement obtenu. En cas de négligence, l’amende va jusqu’à trois fois
 le montant de la redevance soustraite ou mise en péril ou de l’avantage illicite. Les
-art. 14 à 16 du droit pénal administratif du 22 mars 197411 sont réservés. L’amende
+art. 14 à 16 du droit pénal administratif du 22 mars 197412 sont réservés. L’amende
 se monte à 100 francs au moins.
 2 Si le montant soustrait ou mis en péril ne peut pas être établi avec certitude, il sera
 
 procédé à une estimation d’office.
 3 La tentative et la complicité sont punissables.
-
-10
-11
-
-6
-
-[RS 1 3; RO 1999 742]. Actuellement «l’art. 196 ch. 12 de la cst. du 18 avril 1999»
-(RS 101).
-RS 313.0
-
-Redevance sur le trafic des poids lourds - LF
-
-641.81
-
 4 Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance
 
 et une infraction à d’autres dispositions fédérales régissant des redevances poursuivies par l’Administration des douanes ou une infraction douanière, c’est la peine
 applicable à l’infraction la plus grave qui est prononcée; celle-ci sera aggravée
 proportionnellement.
-Art. 21
+5 Celui qui, par négligence, n’introduit pas les données relatives à sa remorque dans
 
-Autres infractions
-
-Les art. 14 à 17 du droit pénal administratif du 22 mars 197412 sont également
-applicables dans le cas de la procédure cantonale.
-Art. 22
+l’instrument de mesure de son véhicule tracteur n’est pas punissable si cet instrument fonctionne dûment.13
+Art. 2114
+Art. 2215
 
 Poursuite pénale
 
-1 La poursuite et le jugement d’infractions impliquant des véhicules suisses incom-
-
-bent aux autorités cantonales.
-2 L’Administration fédérale des douanes poursuit et juge les infractions impliquant
-
-des véhicules étrangers conformément à la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif13.
+L’Administration fédérale des douanes poursuit et juge les infractions conformément
+à la loi fédérale du 22 mars 1974 sur le droit pénal administratif16.
 Art. 23
 
 Voies de droit
@@ -463,35 +480,41 @@ Voies de droit
 
 instance cantonale peut faire l’objet d’un recours auprès de la Direction générale des
 douanes dans un délai de 30 jours.
-2 Dans la mesure où l’exécution incombe aux autorités douanières, la décision du
-
-Bureau des douanes peut faire l’objet d’un recours auprès de la Direction générale
-des douanes dans un délai de 30 jours.
-3 Les décisions rendues en première instance par la Direction générale des douanes,
-
-à l’exception des demandes de sûretés, sont sujettes à opposition dans un délai de
-30 jours.14
-4 Au surplus, les voies de droit sont régies par les dispositions générales de la procé-
-
-dure fédérale.15
-
 12
 13
+
 14
+
 15
 
+16
+
 RS 313.0
+Introduit par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en vigueur
+depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+Abrogé par le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, avec effet au
+1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer
+les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en
+vigueur depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
 RS 313.0
-Nouvelle teneur selon le ch. 56 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 56 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 7
 
 641.81
 
 Impôts
+
+2 Dans la mesure où l’exécution incombe aux autorités douanières, la décision du
+
+Bureau des douanes peut faire l’objet d’un recours auprès de la Direction générale
+des douanes dans un délai de 30 jours.
+3 Les décisions de taxation rendues en première instance par la Direction générale
+
+des douanes sont sujettes à opposition dans un délai de 30 jours.17
+4 Au surplus, les voies de droit sont régies par les dispositions générales de la procé-
+
+dure fédérale.18
 
 Section 7
 
@@ -503,16 +526,16 @@ Abrogation du droit en vigueur
 
 1 La redevance prévue à l’art. 21 des dispositions transitoires de la constitution
 
-fédérale16 est supprimée conformément à l’al. 8 de cette disposition.
+fédérale19 est supprimée conformément à l’al. 8 de cette disposition.
 2 L’entrée en vigueur de la loi entraîne l’abrogation de l’ordonnance du 26 octobre
 
-199417 réglant la redevance sur le trafic des poids lourds.
+199420 réglant la redevance sur le trafic des poids lourds.
 Art. 25
 
 Disposition transitoire
 
 Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par
-l’art. 36quater de la constitution fédérale18.
+l’art. 36quater de la constitution fédérale21.
 Art. 26
 
 Référendum et entrée en vigueur
@@ -520,19 +543,27 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur: 1er janvier 200119
-Art. 11 al. 2: 1er février 200020
-Art. 23: 1er avril 200021
+Entrée en vigueur: 1er janvier 200122
+Art. 11 al. 2: 1er février 200023
+Art. 23: 1er avril 200024
 
-16
 17
+
 18
 19
 20
 21
+22
+23
+24
 
 8
 
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 sur des mesures visant à améliorer
+les procédures liées à une redevance sur le trafic des poids lourds liée aux prestations, en
+vigueur depuis le 1er avril 2008 (RO 2008 765 767; FF 2006 9029).
+Nouvelle teneur selon le ch. 56 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 [RS 1 3; RO 1994 1100, 1999 742]. Actuellement «l’art. 196 ch. 2 de la cst. du
 18 avril 1999» (RS 101).
 [RO 1994 2509, 1998 1796 art. 1 ch. 19, 1999 1750 3585. RO 2000 98 art. 24 al. 2 1169]
