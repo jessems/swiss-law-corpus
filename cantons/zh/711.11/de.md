@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "711.11"
 title: "Verordnung über den Gewässerschutz"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/122384/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/122387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22082"
 format: "pdf"
 ---
@@ -22,45 +22,32 @@ Schutz der Gewässer gegen Verunreinigung5,
 beschliesst:
 
 I. Zuständigkeiten
-a.
-b.
-
-c.
-d.
-
-e.
-f.
-
-a.
-b.
-
-c.
-d.
-
-§ 1.17 Dem Regierungsrat steht insbesondere zu:
+§ 1.14 Dem Regierungsrat steht insbesondere zu:
 Regierungsrat
-die Festsetzung des kantonalen Sanierungsplanes,
-die Anweisung an Gemeinden zur Erstellung und zum Unterhalt
+a. die Festsetzung des kantonalen Sanierungsplanes,
+b. die Anweisung an Gemeinden zur Erstellung und zum Unterhalt
 öffentlicher Abwasseranlagen sowie die Anordnung technischer
 Verbesserungen an solchen,
-der Entscheid über Streitigkeiten zwischen Gemeinden betreffend
-grenzüberschreitende Abwasseranlagen,
-im Rahmen seiner finanzrechtlichen Kompetenzen der Entscheid
-über die Zusicherung von Subventionen für Anlagen zur Siedlungsentwässerung und Abwasserreinigung sowie für andere Massnahmen des Gewässerschutzes, wie Anschaffungen der Gemeinden
-zur Bekämpfung von Gewässerverschmutzungen bei Schadenfällen,
-die Öffentlicherklärung privater Abwasserbeseitigungsanlagen,
+c. der Entscheid über Streitigkeiten zwischen Gemeinden betreffend grenzüberschreitende Abwasseranlagen,
+d. im Rahmen seiner finanzrechtlichen Kompetenzen der Entscheid
+über die Zusicherung von Subventionen für Anlagen zur
+Siedlungsentwässerung und Abwasserreinigung sowie für andere
+Massnahmen des Gewässerschutzes, wie Anschaffungen der Gemeinden zur Bekämpfung von Gewässerverschmutzungen bei
+Schadenfällen,
+e. die Öffentlicherklärung privater Abwasserbeseitigungsanlagen,
+f.
 die Bezeichnung der Art und der Beschaffenheit der Abwässer,
-welche in öffentliche Kanalisationen eingeleitet werden dürfen.
-§ 2.17 Der Baudirektion steht insbesondere zu:
+welche in öffentliche Kanalisationen eingeleitet werden dürfen,
+g.18 die Erteilung von Bewilligungen für Anlagen zur Nutzung der
+Erdwärme mit einer Bohrtiefe von mehr als 1000 Metern.
+§ 2.19 Der Baudirektion steht insbesondere zu:
 Baudirektion
-die Antragstellung an den Regierungsrat für Entscheide, die in
+a. die Antragstellung an den Regierungsrat für Entscheide, die in
 dessen Befugnis stehen,
-Anordnungen bei Säumnis der Gemeinden hinsichtlich ihrer in der
-Bundesgesetzgebung über den Gewässerschutz8, im Einführungsgesetz zum Gewässerschutzgesetz5 und in den dazugehörigen Verordnungen sowie im Sanierungsplan begründeten Obliegenheiten,
-der Erlass organisatorischer und technischer Weisungen und Richtlinien,
-der Entscheid über die Pflicht zur Sicherheitsleistung,
+b. Anordnungen bei Säumnis der Gemeinden hinsichtlich ihrer in der
+Bundesgesetzgebung über den Gewässerschutz7, im Einführungsgesetz zum Gewässerschutzgesetz5 und in den dazugehörigen Verordnungen sowie im Sanierungsplan begründeten Obliegenheiten,
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 1
 
@@ -68,33 +55,32 @@ der Entscheid über die Pflicht zur Sicherheitsleistung,
 
 Verordnung über den Gewässerschutz
 
+c. der Erlass organisatorischer und technischer Weisungen und Richtlinien,
+d. der Entscheid über die Pflicht zur Sicherheitsleistung,
 e. die Genehmigung der Siedlungsentwässerungsverordnung der
 Gemeinden,
 f. die Verbindlicherklärung von im Sanierungsplan festgelegten Terminen und der Erlass von Anordnungen zur Behebung bestehender
 Missstände, wenn die im Sanierungsplan vorgesehenen Massnahmen
 sich als ungenügend erweisen oder wenn eine raschere Verwirklichung geboten ist,
 g. die Genehmigung der generellen Entwässerungspläne der Gemeinden,
-h. die Festsetzung der Grundwasserschutzareale und der Zonen A, B
-und C sowie die Erstellung und Nachführung der Gewässerschutzkarte,
+h. die Festsetzung der Grundwasserschutzareale, der Gewässerschutzbereiche Au und Ao und der Zuströmbereiche Zu und Zo sowie die
+Erstellung und Nachführung der Gewässerschutzkarte,
 i. der Erlass befristeter Verbote, Massnahmen zu treffen, welche die
 Verwirklichung einer Schutzzone verunmöglichen oder beeinträchtigen könnten,
-k. die Erteilung von Bewilligungen für Anlagen gemäss § 20 mit mehr
-als 500 000 Litern Inhalt pro Tank,
-l. die Erteilung der eidgenössischen Bewilligung zur Ausführung von
-Revisionsarbeiten an Tankanlagen,
-m. die Bewilligung, Kiesgruben anzulegen oder aufzufüllen sowie Sand
+j. die Bewilligung, Kiesgruben anzulegen oder aufzufüllen sowie Sand
 oder anderes Material abzubauen,
-n. im Rahmen ihrer finanzrechtlichen Kompetenzen der Entscheid
+k. im Rahmen ihrer finanzrechtlichen Kompetenzen der Entscheid
 über die Zusicherung von Subventionen für Anlagen zur Siedlungsentwässerung und Abwasserreinigung sowie für andere Massnahmen des Gewässerschutzes, wie Anschaffungen der Gemeinden
 zur Bekämpfung von Gewässerverschmutzungen bei Schadenfällen,
-o. Anordnungen betreffend das Rechengut von Wasserwerken,
-p. der Entscheid im Einspracheverfahren gegen Verfügungen des
-Amtes für Abfall, Wasser, Energie und Luft17.
+l. Anordnungen betreffend das Rechengut von Wasserwerken,
+m. der Entscheid im Einspracheverfahren gegen Verfügungen des
+Amtes für Abfall, Wasser, Energie und Luft14,
+n. die Erteilung von Bewilligungen für Anlagen zur Nutzung der Erdwärme mit einer Bohrtiefe von 400 bis 1000 Metern.
 Amt für Abfall,
 Wasser, Energie
 und Luft
 
-§ 3.17 1 Dem Amt für Abfall, Wasser, Energie und Luft17 steht insbesondere zu:
+§ 3.19 1 Dem Amt für Abfall, Wasser, Energie und Luft14 steht insbesondere zu:
 a. die Vorbereitung der vom Regierungsrat und von der Baudirektion
 zu treffenden Entscheide und Anordnungen sowie die Aufsicht
 über deren Durchführung,
@@ -128,8 +114,7 @@ Beseitigung der Abwässer,
 l. die Ausarbeitung und Nachführung des kantonalen Sanierungsplanes,
 m. die Bewilligung für jede andere Art der Abwasserentsorgung als
 der Kanalisationsanschluss, die Erstellung von Einzelreinigungsanlagen sowie die Vorbehandlung und Ableitung von Industrieabwasser, soweit nicht gemäss § 3 a die Gemeinden zuständig sind,
-n. die Erteilung von Bewilligungen für Anlagen gemäss § 20, soweit
-nicht die Baudirektion zuständig ist,
+n. die Erteilung von Bewilligungen für Anlagen gemäss §§ 20 und 21,
 o. die Anordnung von Massnahmen zur Anpassung von Tank- und
 Gebindelagern an die eidgenössischen und kantonalen Vorschriften,
 p. die Bewilligung für Bauten im Grundwasser und temporäre
@@ -140,7 +125,7 @@ Massnahmen, Aufschüttungen und Abgrabungen an solchen,
 s. die Zustimmung zu Vorhaben, für die eine Subvention beantragt
 wird,
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 3
 
@@ -153,18 +138,19 @@ t. im Rahmen seiner finanzrechtlichen Kompetenzen der Entscheid
 zur Bekämpfung von Gewässerverschmutzungen bei Schadenfällen,
 u. der Entscheid über die Festsetzung und Ausrichtung von Subventionen,
 v. die Erteilung von Bewilligungen gemäss § 15 Abs. 5 des Einführungsgesetzes zum Gewässerschutzgesetz5,
-w. die Führung des Industrie- und Gewerbekatasters sowie des Katasters der Abwassereinleitungen in Oberflächengewässer.
+w. die Führung des Industrie- und Gewerbekatasters sowie des Katasters der Abwassereinleitungen in Oberflächengewässer,
+x. die Erteilung von Bewilligungen für Anlagen zur Nutzung der Erdwärme mit einer Bohrtiefe von weniger als 400 Metern.
 2 Der Regierungsrat kann Befugnisse des Amtes für Abfall, Wasser,
-Energie und Luft17, insbesondere jene nach lit. b, e, n und o, ganz oder
+Energie und Luft14, insbesondere jene nach lit. b, e, n und o, ganz oder
 teilweise an Gemeinden übertragen, wenn diese über ausgewiesene
 Fachstellen und die erforderlichen technischen Dienste verfügen.
 Gemeinden
 
-§ 3 a.16 1 Den Gemeinden obliegt:
+§ 3 a.13 1 Den Gemeinden obliegt:
 a. die Bewilligung für Versickerungen von Niederschlags- und Sickerwasser und für das Einleiten von nicht verschmutztem Abwasser
 aus Liegenschaften, Wegen, Erschliessungs- und Sammelstrassen
 in Oberflächengewässer mittels Rohrleitungen bis 200 mm Durchmesser,
-b. die Zustimmung nach Art. 17 Gewässerschutzgesetz8 zur Baubewilligung für ausserhalb der Bauzonen gelegene Grundstücke,
+b. die Zustimmung nach Art. 17 Gewässerschutzgesetz7 zur Baubewilligung für ausserhalb der Bauzonen gelegene Grundstücke,
 c. die Bewilligung der Industrieabwasserentsorgung,
 d. die Bewilligung für das Verlegen von Sicker- und Drainageleitungen über dem höchsten Grundwasserspiegel,
 e. die Bewilligung von Hofdüngerlageranlagen von Landwirtschaftsund Intensivtierhaltungsbetrieben,
@@ -175,8 +161,6 @@ Energie und Luft.
 Gemeinden für die Erteilung der Bewilligungen zuständig, wenn
 a. in den Fällen von Abs. 1 lit. a–c Industrie- und Gewerbebetriebe
 mit sehr umweltrelevanten Prozessen betroffen sind,
-b. in den Fällen von Abs. 1 lit. a überdies bei übergeordneten Infrastrukturanlagen, bei Bauten in Grundwasserschutzarealen, in provisorischen Grundwasserschutzzonen, an belasteten Standorten oder
-auf Altlastenverdachtsflächen.
 
 4
 
@@ -184,6 +168,8 @@ Verordnung über den Gewässerschutz
 
 711.11
 
+b. in den Fällen von Abs. 1 lit. a überdies bei übergeordneten Infrastrukturanlagen, bei Bauten in Grundwasserschutzarealen, in provisorischen Grundwasserschutzzonen, an belasteten Standorten oder
+auf Altlastenverdachtsflächen.
 § 4. 1 Der Regierungsrat wählt die nötigen Gewässerschutzinspek- Gewässerschutztoren; ihnen obliegt die Überwachung der Gewässer ihres Kreises, die inspektoren
 Verbindung mit den Behörden und Kontrollorganen der Gemeinden,
 die Aufsicht über den Vollzug der Gewässerschutzvorschriften und der
@@ -193,15 +179,15 @@ sind vom Statthalter ins Handgelübde zu nehmen.
 2 Die Inspektoren ziehen weitere Fachorgane bei, wenn dies zur
 Feststellung von Gefährdungen sowie der Art und des Ausmasses der
 Verschmutzung von Gewässern und ihrer Ursachen erforderlich ist.
-§ 5.13 Das Amt für Abfall, Wasser, Energie und Luft17 setzt sich Zusammenbei der Behandlung ihm zufallender Geschäfte, die den Aufgabenkreis arbeit
+§ 5.11 Das Amt für Abfall, Wasser, Energie und Luft14 setzt sich Zusammenbei der Behandlung ihm zufallender Geschäfte, die den Aufgabenkreis arbeit
 anderen
 anderer kantonaler Stellen berühren und deren Mitarbeit erfordern, mit
 Amtsstellen
 mit diesen in Verbindung. Andere Amtsstellen leiten rechtzeitig die
-Zusammenarbeit mit dem Amt für Abfall, Wasser, Energie und Luft17
+Zusammenarbeit mit dem Amt für Abfall, Wasser, Energie und Luft14
 in die Wege, wenn von ihnen geplante Massnahmen den Gewässerschutz berühren.
 § 6. Dem Gewässerschutzlaboratorium des Amtes für Abfall, Gewässerschutzlaboratorium
-Wasser, Energie und Luft obliegt17
+Wasser, Energie und Luft obliegt14
 a. die regelmässige Untersuchung der ober- und unterirdischen
 Gewässer sowie der öffentlichen und privaten Abwasseranlagen,
 einschliesslich derjenigen der Industrie und des Gewerbes,
@@ -214,9 +200,8 @@ Abfallstoffen,
 e. Untersuchungen für die zuständigen kantonalen und kommunalen
 Stellen sowie die naturwissenschaftliche Beratung in Fragen des
 Gewässerschutzes.
-§ 7.18
-
-1. 4. 07 - 56
+§ 7.15
+1. 4. 08 - 60
 
 5
 
@@ -224,16 +209,16 @@ Gewässerschutzes.
 
 Verordnung über den Gewässerschutz
 
-II. Abwasserreinigung17
+II. Abwasserreinigung14
 Aufgaben der
 Gemeinden
 a. Planungspflicht
 
-§ 8.17 Die Gemeinden erstellen einen generellen Entwässerungsplan für das gesamte Gemeindegebiet. Bei Änderungen des Bauzonenplanes ist der generelle Entwässerungsplan gleichzeitig anzupassen und der Baudirektion zur Genehmigung vorzulegen.
+§ 8.14 Die Gemeinden erstellen einen generellen Entwässerungsplan für das gesamte Gemeindegebiet. Bei Änderungen des Bauzonenplanes ist der generelle Entwässerungsplan gleichzeitig anzupassen und der Baudirektion zur Genehmigung vorzulegen.
 
 b. Baupflicht
 
-§ 9.17 1 Die Gemeinden sind verantwortlich für:
+§ 9.14 1 Die Gemeinden sind verantwortlich für:
 a. den systematischen Ausbau des Kanalnetzes mit den dazugehörenden Spezialbauwerken nach Massgabe des generellen Entwässerungsplanes,
 b. den Bau und Ausbau der zentralen Abwasserreinigungsanlagen,
 c. den Bau der öffentlichen Sanierungsleitungen ausserhalb des Baugebietes.
@@ -250,7 +235,7 @@ c. Beiträge und
 Gebühren für
 Sanierungsleitungen
 
-§ 9 a.16 1 Die Gemeinden können von den Grundeigentümern,
+§ 9 a.13 1 Die Gemeinden können von den Grundeigentümern,
 die für die Bewerbung ihrer Bauten und Anlagen auf einen Anschluss
 an die Sanierungsleitung angewiesen sind, einen Beitrag verlangen.
 Die Gemeinde bemisst den Beitrag im Einzelfall nach Massgabe des
@@ -280,15 +265,15 @@ abzuleitender Abwässer. Sie kontrolliert die von Bundes- oder kantonalen Stelle
 behoben werden können, dem zuständigen Gewässerschutzinspektor
 zu melden.
 3 Die mit diesen Aufgaben beauftragten Funktionäre sind namentlich zu bezeichnen und dem Amt für Abfall, Wasser, Energie und
-Luft17 bei jeder Änderung bekanntzugeben.
-§ 12.18
-§ 13.17 1 Gesuche um Bewilligung von Vorkehren im Sinne von Gesuchs§§ 8, 15 und 20 des Einführungsgesetzes zum Gewässerschutzgesetz5 unterlagen
+Luft14 bei jeder Änderung bekanntzugeben.
+§ 12.15
+§ 13.14 1 Gesuche um Bewilligung von Vorkehren im Sinne von Gesuchs§§ 8, 15 und 20 des Einführungsgesetzes zum Gewässerschutzgesetz5 unterlagen
 sind mit einem vollständigen Projektdossier im Doppel der zuständigen Behörde einzureichen.
 2 Bevor die Bewilligung rechtskräftig ist, darf der Gesuchsteller mit
 keinerlei Vorbereitungs- oder Bauarbeiten zur Verwirklichung des
 Vorhabens beginnen.
-§§ 13 a–13 c.18
-§ 14.17 1 Das öffentliche Kanalnetz dient der Aufnahme der Ab- Anforderungen
+§§ 13 a–13 c.15
+§ 14.14 1 Das öffentliche Kanalnetz dient der Aufnahme der Ab- Anforderungen
 wässer innerhalb des Einzugsbereichs des generellen Entwässerungs- an die
 Abwasserplanes. Vorbehalten bleibt Abs. 2.
 beschaffenheit
@@ -296,14 +281,14 @@ beschaffenheit
 zentrale Abwasserreinigungsanlage oder die Gewässer schädigen oder
 den Betrieb der Abwasseranlagen übermässig erschweren könnten,
 sind vor ihrer Einleitung in die Kanalisation auf Kosten des Verursachers am Anfallort in geeigneter Weise vorzubehandeln.
-§ 15.18
-§ 16.17 1 Tierische Jauche, die Abwässer aus Mistwürfen sowie LandwirtschaftSilo- und Brennereiabwässer dürfen weder direkt oder indirekt einem liche Abwässer
+§ 15.15
+§ 16.14 1 Tierische Jauche, die Abwässer aus Mistwürfen sowie LandwirtschaftSilo- und Brennereiabwässer dürfen weder direkt oder indirekt einem liche Abwässer
 öffentlichen Gewässer zugeführt noch den Kanalisationen zugeleitet
 werden. Sie sind in geschlossenen Gruben zu sammeln und gemäss
-dem Gewässerschutzgesetz8 landwirtschaftlich so zu verwerten, dass
+dem Gewässerschutzgesetz7 landwirtschaftlich so zu verwerten, dass
 öffentliche Interessen nicht beeinträchtigt werden.
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 7
 
@@ -317,7 +302,7 @@ Betrieben und Intensivtierhaltungen ist eine Bewilligung der Gemeinde
 erforderlich. Die Richtlinien des Bundesamtes für Umwelt, Wald und
 Landschaft über die Bemessung und Gestaltung der Hofdüngerlageranlagen sind zu beachten.
 
-§ 17.12
+§ 17.10
 Kontrollmassnahmen
 
 § 18. 1 Die Aufsichtsorgane und Sachverständigen des Gewässerschutzes nehmen, soweit die Erfüllung ihrer Aufgabe den Zutritt zu
@@ -329,24 +314,24 @@ besonderer Umstände ein anderes Vorgehen notwendig machen.
 zur Verschwiegenheit über die in Erfüllung ihrer Aufgabe gemachten
 Wahrnehmungen verpflichtet, insbesondere auch, soweit sie Berufsund Fabrikationsgeheimnisse betreffen.
 
-III. Anlagen13
-Grundlagen
+III. Anlagen mit wassergefährdenden Flüssigkeiten19
+Anlagen
 
-§ 19.13 1 Für das Erstellen, Erweitern, Ändern oder Anpassen und
-für den Betrieb von Lageranlagen, Umschlagplätzen, Betriebsanlagen
-und Kreisläufen sind folgende Bestimmungen und Richtlinien massgebend:
-a. die Verordnung über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF)9 vom 28. September 1981,
-b. die Technischen Tankvorschriften (TTV) vom 21. Juni 1990,
-c. Weisungen der Baudirektion,
-d. ergänzende Bedingungen, welche vom Amt für Abfall, Wasser,
-Energie und Luft17 festgesetzt werden,
-e. die jeweils geltenden Carbura-Richtlinien.
-2 Die Art der zu treffenden Schutzmassnahmen richtet sich nach
-der für den Standort der Anlage massgebenden Gewässerschutzzone
-S, A, B oder C im Sinne der VWF9.
-3 Vorbehalten bleiben die Bestimmungen des übrigen einschlägigen Rechts, so namentlich jene über die Feuerpolizei, den Zivilschutz,
-die Arbeit in Industrie, Gewerbe und Handel und den Umgang mit
-Giften.
+§ 19.19 1 Als Anlagen mit wassergefährdenden Flüssigkeiten
+gelten Lageranlagen (Tankanlagen und Gebindelager), Kreisläufe,
+Betriebsanlagen und Umschlagplätze.
+2 Nicht unter die Vorschriften dieses Abschnitts fallen Abwasseranlagen und Anlagen zur Lagerung und technischen Aufbereitung von
+Hofdünger.
+
+Bewilligungsund Meldepflichten in
+Grundwasserschutzzonen
+und -arealen
+
+§ 20.19 1 Soweit die Gewässerschutzgesetzgebung des Bundes Anlagen mit wassergefährdenden Flüssigkeiten in Grundwasserschutzzonen und -arealen zulässt, bedarf das Erstellen oder Ändern von
+Anlagen in diesen Bereichen einer Bewilligung.
+2 Von der Bewilligungspflicht ausgenommen sind Lageranlagen
+mit einem Nutzvolumen von höchstens 450 Litern in der Grundwasserschutzzone S3. Deren Erstellung ist zu melden.
+3 Das Ausserbetriebsetzen bewilligungs- oder meldepflichtiger Anlagen ist zu melden.
 
 8
 
@@ -354,36 +339,43 @@ Verordnung über den Gewässerschutz
 
 711.11
 
-§ 20. 1 Das Erstellen, Erweitern, Ändern oder Anpassen von An- Bewilligungslagen mit über 450 Litern Nutzvolumen, einschliesslich das Anbringen pflicht,
-von baulichen und apparativen Vorrichtungen, sowie die Genehmi- Zuständigkeit
-gung der Sammelstellen der Gemeinden für Rückstände aus wassergefährdenden Stoffen und von Anlagen zur Erdwärmenutzung bedürfen einer Bewilligung des Amtes für Abfall, Wasser, Energie und
-Luft17. Für die Bewilligung von Lager- und Betriebsanlagen mit mehr
-als 500 000 Litern Inhalt pro Tank ist die Baudirektion zuständig.15
-2 Vorbehalten bleiben Verfügungen und Auflagen anderer beteiligter Amtsstellen, so namentlich der Feuerpolizei, der Gebäudeversicherung, des Zivilschutzes und des Arbeitnehmerschutzes.17
-§ 21. 1 Gesuche um die Erteilung von Bewilligungen sind dem BewilligungsGemeinderat oder einer von der Gemeinde besonders bezeichneten gesuch
-Verwaltungsabteilung einzureichen.
-2 Das Gesuch und die dazugehörigen Pläne müssen die notwendigen Angaben gemäss Art. 37 Abs. 3 VWF9 enthalten.13
-3 Dem Gesuch sind beizulegen:
-a. Situationsplan (Katasterplan) im Massstab 1 : 500 oder 1 : 1000,
+§ 21.19 1 In den Gewässerschutzbereichen Au und Ao sowie den BewilligungsZuströmbereichen Zu und Zo bedarf das Erstellen oder Ändern von und Meldein
+Lageranlagen für Stoffe der Wassergefährdungsklasse 1 mit mehr als pflichten
+Gewässerschutz2000 Litern Nutzvolumen pro Tank sowie von Umschlagplätzen für und Zuströmbereichen
+wassergefährdende Flüssigkeiten einer Bewilligung.
+2 Das Erstellen oder Ändern anderer Lageranlagen mit einem
+Nutzvolumen von mehr als 450 Litern ist zu melden.
+3 Das Ausserbetriebsetzen bewilligungs- oder meldepflichtiger Anlagen ist zu melden.
+§ 22.19 1 Das Erstellen oder Ändern von Lageranlagen ausserhalb Meldepflicht
+besonders gefährdeter Bereiche mit einem Nutzvolumen von mehr als ausserhalb
+besonders
+450 Litern ist zu melden.
+gefährdeter
+2 Das Ausserbetriebsetzen solcher Anlagen ist zu melden.
+Bereiche
+§ 23.19 1 Bewilligungsgesuche im Sinne von §§ 20 und 21 sind dem Bewilligungsgesuche
+Amt für Abfall, Wasser, Energie und Luft einzureichen.
+2 Bewilligungsgesuche über das Erstellen oder Ändern von Anlagen
+müssen die erforderlichen Angaben enthalten, so namentlich:
+a. Situationsplan im Massstab 1:500 oder 1: 1000,
 b. Grundrisse und Schnitte in geeignetem Massstab mit Massangaben,
-c. Detailzeichnungen, welche über die Konstruktion der wichtigsten
-Teile sowie die Anordnung und Wirkungsweise der Sicherheitsvorrichtungen genügende Auskunft geben,
-d. für Stahlbetontanks sowie für Tankanlagen in Gebäude-, Anbauoder Betonspezialkellern sind die Armierungspläne mit Eisenliste,
-für Anlagen über 50 000 Liter Nutzinhalt ausserdem die statische
-Berechnung einzureichen.
-§ 22. 1 Den Gemeindebehörden obliegt die Prüfung der Gesuche Bewilligungsauf ihre Übereinstimmung mit den Vorschriften gemäss § 19 und auf verfahren
-die Vollständigkeit der Eingabeakten gemäss § 21. Gemeinden ohne
-eigene Fachstelle können hiezu private Fachleute beiziehen.
-2 Der Gemeinderat oder die besonders bezeichnete Verwaltungsabteilung prüft die Gesuche und reicht sie mit den Unterlagen und
-ihrem Antrag dem Amt für Abfall, Wasser, Energie und Luft17 ein.
-§ 23.13 1 Die Bewilligung erlischt, wenn die Ausführung der An- Geltungsdauer
-lage nicht innert zwei Jahren, von der Rechtskraft der Bewilligung an einer
-gerechnet, begonnen und sodann ohne erhebliche Unterbrechung Bewilligung
+c. bei Tanks mit einem Nutzvolumen von mehr als 2000 Litern:
+Detailzeichnungen, die über die Konstruktion der wichtigsten Teile
+sowie die Anordnung und Wirkungsweise der Sicherheitsvorrichtungen genügend Auskunft geben.
+§ 24.19 1 Die Bewilligung erlischt, wenn die Ausführung der An- Geltungsdauer
+lage nicht innert zweier Jahre, von der Rechtskraft der Bewilligung an einer Bewilligerechnet, begonnen und sodann ohne erhebliche Unterbrechung gung
 durchgeführt wird.
 2 Soll eine Anlage im Zusammenhang mit dem Neu- oder Umbau
-eines Gebäudes erstellt oder geändert werden, so erlischt die Bewilligung gleichzeitig mit der Baubewilligung.
+eines Gebäudes erstellt oder geändert werden, erlischt die Bewilligung
+gleichzeitig mit der Baubewilligung.
+§ 25.19 1 Das Amt für Abfall, Wasser, Energie und Luft sorgt Abnahme
+dafür, dass eine Fachperson eine Abnahmekontrolle für erstellte oder und Inbetriebnahme bewilligeänderte bewilligungspflichtige Anlagen durchführt.
+gungspflichtiger
+2 Die Fachperson erstellt ein Abnahmeprotokoll zuhanden des Anlagen
+Anlageinhabers sowie des Amtes für Abfall, Wasser, Energie und
+Luft.
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 9
 
@@ -391,51 +383,61 @@ eines Gebäudes erstellt oder geändert werden, so erlischt die Bewilligung glei
 
 Verordnung über den Gewässerschutz
 
-Abnahme
-der Anlagen
+3 Die Anlagen dürfen erst nach erfolgter Abnahme in Betrieb
+genommen werden. Bei Tankanlagen vermerkt die Fachperson die
+Betriebsfreigabe in einem Tankkontrollheft, das vom Amt für Abfall,
+Wasser, Energie und Luft abgegeben wird.
 
-§ 24. 1 Die Erstellung, Erweiterung, Änderung oder Anpassung
-von Tankanlagen und Gebindelagern ist durch die gemäss § 22 für die
-Prüfung der Bewilligungsgesuche zuständigen Stellen der Gemeinden
-zu überwachen.
-2 Neue oder geänderte Tankanlagen und Gebindelager dürfen erst
-nach erfolgter Abnahme durch die Gemeinden in Betrieb genommen
-werden. Die Betriebsfreigabe ist im Tankkontrollheft durch den
-Kontrollbeamten zu vermerken. Über das Ergebnis der Abnahme ist
-dem Amt für Abfall, Wasser, Energie und Luft17 ein Rapport einzureichen. Das Amt für Abfall, Wasser, Energie und Luft17 kann sich die
-Befugnis zur Abnahme von Anlagen anlässlich der Erteilung der
-Bewilligung vorbehalten.
-3 Für die Prüfung und Abnahme der Anlagen sind die Technischen
-Tankvorschriften des Eidgenössischen Departements des Innern massgebend.
+Meldung
+und Inbetriebnahme meldepflichtiger
+Anlagen
 
-Pflichten
-der Eigentümer
-a. Unterhalt,
-Kontrolle usw.
+§ 26.19 1 Das fachgerechte Erstellen oder Ändern meldepflichtiger Anlagen ist dem Amt für Abfall, Wasser, Energie und Luft durch
+eine Fachperson zu bescheinigen.
+2 Tankanlagen dürfen erst nach Vorliegen des Tankkontrollhefts in
+Betrieb genommen werden.
 
-§ 25. Die Eigentümer sind zum einwandfreien Unterhalt ihrer
-Anlagen verpflichtet. Sie haben dafür zu sorgen, dass nach Weisung des
-Amtes für Abfall, Wasser, Energie und Luft17 die erforderlichen
-Schutzvorrichtungen angebracht und die in der VWF9 und dieser Verordnung vorgesehenen Revisionen, Kontrollen und Reparaturen
-durchgeführt werden. Alle betrieblichen Vorkommnisse sind in ein
-Tankkontrollheft, welches bei der Tankanlage aufzubewahren ist, einzutragen.
+Unterhalt und
+Eigenkontrolle
 
-b. Schadensfälle
+§ 27.19 1 Die Anlageinhaber unterhalten ihre Anlagen einwandfrei. Sie sorgen dafür, dass Schutzvorrichtungen nach dem Stand der
+Technik angebracht und die erforderlichen Revisionen, Kontrollen
+und Reparaturen durchgeführt werden.
+2 Alle betrieblichen Vorkommnisse sind im Tankkontrollheft einzutragen, das bei der Tankanlage aufzubewahren ist.
 
-§ 26.13 Schäden, die an einer Anlage festgestellt werden, sind dem
-Gemeinderat oder den besonders bezeichneten Verwaltungsabteilungen
-zuhanden des Amtes für Abfall, Wasser, Energie und Luft17 zu melden.
-Bei Schadenereignissen oder unmittelbarer Gefährdung der ober- und
-unterirdischen Gewässer ist unverzüglich die Polizei zu benachrichtigen,
-welche die Meldung gemäss Alarmplan (§ 43) weiterleitet. Der Eigentümer einer schadhaften Anlage hat diese auf seine Kosten nach
-Weisung des Amtes für Abfall, Wasser, Energie und Luft17 ohne Aufschub instandstellen oder allenfalls ersetzen zu lassen. Für die Neuerstellung der Anlage ist eine Bewilligung gemäss §§ 20 ff. dieser Verordnung einzuholen.
+Tankkataster
 
-c. Vorsorgliche
-Massnahmen
+§ 28.19 Das Amt für Abfall, Wasser, Energie und Luft führt über
+die bewilligungs- und meldepflichtigen Anlagen einen Kataster. Die
+Stadt Zürich kann über die Anlagen auf ihrem Gebiet ein eigenes
+Katasterwerk führen.
 
-§ 27. Lassen der Betrieb oder die Kontrollen auf einen mangelhaften Allgemeinzustand schliessen oder ist die Betriebssicherheit nicht
-mehr gewährleistet, insbesondere wenn eine Undichtigkeit zu befürchten ist, so muss die Tankanlage unverzüglich auf Kosten des Eigentümers einer Revision unterzogen werden. Dem Amt für Abfall,
-Wasser, Energie und Luft17 ist hierüber Meldung zu erstatten.
+Überwachung
+durch den
+Kanton
+
+§ 29.19 1 Das Amt für Abfall, Wasser, Energie und Luft sorgt für
+die Überwachung der bewilligungs- und meldepflichtigen Anlagen.
+2 Dem Amt für Abfall, Wasser, Energie und Luft sowie den von
+ihm beauftragten Kontrollpersonen ist jederzeit Zutritt zu den Anlagen und Einsicht in das Tankkontrollheft zu gewähren.
+
+Sanierung von
+Anlagen mit
+besonderem
+Gefährdungspotenzial
+
+§ 30.19 Tankanlagen, die in einem besonders gefährdeten Bereich
+(Grundwasserschutzzone oder -areal, Gewässerschutzbereich Au und
+Ao, Zuströmbereich Zu und Zo) liegen und über kein Schutzbauwerk
+verfügen, müssen vom Inhaber der Anlage saniert werden. Das Amt
+für Abfall, Wasser, Energie und Luft kann den Inhaber von der Sanierungspflicht befreien, wenn dieser nachweist, dass die Anlage keine
+besondere Gefahr für die Gewässer bildet.
+
+Ausführungsvorschriften
+
+§ 31.19 Die Baudirektion kann Vorschriften über die erforderlichen Schutzvorrichtungen, die Anforderungen an die Eigenkontrolle,
+das Meldeverfahren und die Überwachung und Abnahme der Anlagen
+erlassen sowie technische Normen und Branchenlösungen als verbindlich erklären.
 
 10
 
@@ -443,72 +445,64 @@ Verordnung über den Gewässerschutz
 
 711.11
 
-§ 28. Das Amt für Abfall, Wasser, Energie und Luft17 führt über Tankkataster
-sämtliche Anlagen gemäss § 20 Abs. 1 und 2 einen Kataster, mit
-Ausnahme der Städte Zürich und Winterthur, die ein eigenes Katasterwerk führen.13 Die Gemeinden und die Grundbuchämter sind
-verpflichtet, dem Amt für Abfall, Wasser, Energie und Luft17 die zur
-Nachführung notwendigen Mutationen (z. B. Handänderungen, Änderungen von Strassenbezeichnungen, Assekuranznummern usw.) zu
-melden. Das Amt für Abfall, Wasser, Energie und Luft17 stellt den
-Gemeinden zuhanden ihrer Kontrollbeamten jeweils einen neuesten
-Ausdruck des Katasters ihres Gebietes zur Verfügung.
-§ 29. Das Amt für Abfall, Wasser, Energie und Luft17 kontrolliert Kontrolle
-und überwacht die bestehenden Anlagen.13 Diese Aufgabe kann unter a. Zuständigkeit
-Beibehaltung der Aufsichtsbefugnisse an Gemeindebehörden übertragen werden; diese haben besondere Feststellungen und Vorkommnisse dem Amt für Abfall, Wasser, Energie und Luft17 zu melden, das
-allenfalls erforderliche Massnahmen anordnet.
-§ 30.13 1 Bei jeder Anlage ist das vom Amt für Abfall, Wasser, b. Durchführung
-Energie und Luft17 übergebene Kontrollheft aufzubewahren.
-2 Den Kontrollbeamten des Amtes für Abfall, Wasser, Energie und
-Luft17 und der Gemeinden ist jederzeit Zutritt zu den Anlagen und
-Einsicht in das Kontrollheft zu gestatten.
-§ 31. Das Amt für Abfall, Wasser, Energie und Luft17 führt nach Instruktion
-Bedarf Instruktionskurse für die von den Gemeindebehörden ernannten der GemeindeKontrollKontrollbeamten durch.
-beamten
-§ 32.13 1 Die Anforderungen an Tankwagenführer richten sich Umschlag von
-nach der Verordnung über die Beförderung gefährlicher Güter auf der Lagerprodukten
-Strasse vom 17. April 19857.
+§ 32.19 1 Die Anforderungen an Tankwagenführer richten sich Umschlag von
+nach den Vorschriften des Bundes über die Beförderung gefährlicher Lagerprodukten
+Güter auf der Strasse.
 2 Die Lieferanten sind für die sachgemässe Auffüllung der Tanks
-verantwortlich. Der Umschlag von Lagerprodukten ist mit aller Sorgfalt durchzuführen; insbesondere muss der Füllvorgang mittelgrosser
-Tanks (von 2000 bis 500 000 Liter) mit der Abfüllsicherung überwacht
-werden.
-3 Tankanlagen dürfen nur nach erfolgter Meldung an den Hauseigentümer oder an dessen Stellvertreter aufgefüllt werden.
+verantwortlich. Der Umschlag von wassergefährdenden Stoffen ist mit
+aller Sorgfalt durchzuführen; insbesondere muss der Füllvorgang mit
+der Abfüllsicherung überwacht werden.
+3 Tankanlagen dürfen nur nach erfolgter Meldung an den Gebäudeeigentümer oder an dessen Stellvertreter aufgefüllt werden.
 4 Tankanlagen dürfen nicht aufgefüllt werden, wenn:
-– der Lieferant keinen Zutritt zu den Messeinrichtungen hat,
-– der Flüssigkeitsstand im Tank nicht überwacht werden kann,
-– kein Tankkontrollheft vorliegt,
-– für das Auffüllen keine ausreichende Beleuchtung vorhanden ist,
-
-1. 4. 07 - 56
-
-11
-
-711.11
-–
-–
-–
-Einträge mit
-Tankkontrollheft
-
-Verordnung über den Gewässerschutz
-
-die Tankanlage offensichtlich Mängel aufweist,
-das Leckanzeigesystem Alarm anzeigt,
-der Fühler der Abfüllsicherung defekt ist.
-
-§ 33. Die Lieferanten sind verpflichtet, in das Tankkontrollheft
-die folgenden Angaben einzutragen:
+a. der Lieferant keinen Zutritt zu den Messeinrichtungen hat,
+b. der Flüssigkeitsstand im Tank nicht überwacht werden kann,
+c. kein Tankkontrollheft vorliegt,
+d. für das Auffüllen keine ausreichende Beleuchtung vorhanden ist,
+e. die Tankanlage offensichtlich Mängel aufweist,
+f. das Leckanzeigesystem Alarm anzeigt,
+g. der Fühler der Abfüllsicherung defekt ist.
+§ 33. Die Lieferanten sind verpflichtet, in das Tankkontrollheft Einträge mit
+Tankkontrolldie folgenden Angaben einzutragen:
+heft
 – das Datum der Auffüllung,
 – den Flüssigkeitsstand gemäss Messstab vor der Einfüllung,
 – die Menge und die Art des eingefüllten Produktes,
 – allfällige Überfüllungen oder Mängel,
 – die Unterschrift des Überbringers des Lagergutes.
+§ 34.18 Die Inhaber von Kreisläufen mit Kältemitteln oder SchutzmassnahWärmeträgern sorgen dafür, dass diejenigen Kältemittel und Wärme- men bei Kreisträger verwendet werden, die das Wasser möglichst wenig gefährden. läufen
 
-IV. Schadendienste, insbesondere Öl-/Chemiewehr13
-§§ 34–49.20
+IV. Anlagen zur Erdwärmenutzung19
+§ 35.18
 
-V. Subventionen17
+Die Nutzung der Erdwärme bedarf einer Bewilligung.
+
+Bewilligungspflicht
+
+§ 36.18 1 Die Erdwärmesondenkarte legt fest, an welchen Stellen Erdwärmesondenkarte
+im Kanton Erdwärmesonden erstellt werden dürfen.
+2 Sie ist öffentlich und wird durch das Amt für Abfall, Wasser,
+Energie und Luft laufend auf den neusten Stand gebracht.
+
+1. 4. 08 - 60
+
+11
+
+711.11
+Ausführungsvorschriften
+
+Verordnung über den Gewässerschutz
+
+§ 37.18 1 Die Baudirektion kann Vorschriften über die einzureichenden Unterlagen, die erforderlichen Schutzvorrichtungen, die
+Anforderungen an die Eigenkontrolle und die Überwachung und
+Abnahme von Anlagen zur Erdwärmenutzung erlassen sowie technische Normen als verbindlich erklären.
+2 Für Anlagen von untergeordneter Bedeutung kann die Baudirektion von der Bewilligungspflicht nach § 35 auf dem Verordnungsweg
+befreien oder ein Meldeverfahren vorsehen.
+§§ 38–49.17
+
+V. Subventionen14
 Grundsatz
 
-§ 50.17 Gesuche um Subventionen an die Kosten der Erstellung
+§ 50.14 Gesuche um Subventionen an die Kosten der Erstellung
 von Anlagen zur Siedlungsentwässerung und Abwasserreinigung, an
 andere Massnahmen des Gewässerschutzes, wie Anschaffungen zur
 Bekämpfung von Gewässerverunreinigungen, Ausbildungskosten der
@@ -518,13 +512,23 @@ Wasser, Energie und Luft einzureichen.
 Anforderungen
 an Gesuche
 
-§ 51.17 1 Den Gesuchen sind die Beschreibung des Vorhabens mit
+§ 51.14 1 Den Gesuchen sind die Beschreibung des Vorhabens mit
 einem Bericht samt den erforderlichen Berechnungen, das Terminprogramm, der Kostenvoranschlag, die für die Beurteilung des Vorhabens notwendigen Pläne und der Kreditbeschluss mit Angabe der
 Kostenträger beizulegen. Für UVP-pflichtige Anlagen sind überdies
 der Umweltverträglichkeitsbericht sowie der Prüfbericht und die
 Bewilligung im massgeblichen Verfahren beizufügen. Die Unterlagen
 sind im Doppel einzureichen.
 2 Für Ausbildungskurse ist das Kursprogramm im Doppel einzureichen.
+3 Auf Subventionsgesuche für Anlagen zur Siedlungsentwässerung
+und Abwasserreinigung wird nur eingetreten, wenn ein aktueller genereller Entwässerungsplan vorliegt.
+
+Einreichung
+der Gesuche
+
+§ 52.14 1 Mit den Bauarbeiten und den anderen Massnahmen darf
+erst begonnen werden, wenn die Subvention zugesichert ist. Nachträglich gestellte Gesuche werden in der Regel abgelehnt.
+2 Das Amt für Abfall, Wasser, Energie und Luft kann einem vorzeitigen Baubeginn oder einer vorzeitigen Anschaffung beim Vorliegen
+wichtiger Gründe ausnahmsweise zustimmen.
 
 12
 
@@ -532,15 +536,7 @@ Verordnung über den Gewässerschutz
 
 711.11
 
-3 Auf Subventionsgesuche für Anlagen zur Siedlungsentwässerung
-und Abwasserreinigung wird nur eingetreten, wenn ein aktueller genereller Entwässerungsplan vorliegt.
-
-§ 52.17 1 Mit den Bauarbeiten und den anderen Massnahmen darf Einreichung
-erst begonnen werden, wenn die Subvention zugesichert ist. Nachträg- der Gesuche
-lich gestellte Gesuche werden in der Regel abgelehnt.
-2 Das Amt für Abfall, Wasser, Energie und Luft kann einem vorzeitigen Baubeginn oder einer vorzeitigen Anschaffung beim Vorliegen
-wichtiger Gründe ausnahmsweise zustimmen.
-§ 53.17 1 Das Amt für Abfall, Wasser, Energie und Luft prüft die Prüfung
+§ 53.14 1 Das Amt für Abfall, Wasser, Energie und Luft prüft die Prüfung
 Eingaben auf Bedürfnis, Zweckmässigkeit und Wirtschaftlichkeit. Es der Gesuche
 stellt insbesondere fest, ob die geplante Anlage oder die anderen
 Massnahmen den in kantonalen Richtplänen, Planungskonzepten und
@@ -548,7 +544,7 @@ Normalien festgelegten Grundsätzen entsprechen. Es veranlasst die
 nötigen Änderungen und Ergänzungen.
 2 Bei der Zusicherung wird in der Regel die voraussichtliche Höhe
 der Subvention bekannt gegeben.
-§ 54.17 Ein gewichtiges öffentliches Interesse im Sinne von § 46 Öffentliches
+§ 54.14 Ein gewichtiges öffentliches Interesse im Sinne von § 46 Öffentliches
 des Einführungsgesetzes zum Gewässerschutz5 liegt insbesondere dann Interesse
 vor, wenn
 a. hochrangige Rechtsgüter, wie öffentliche Gesundheit, Entsorgungssicherheit oder Umweltqualität gefährdet sind,
@@ -557,13 +553,20 @@ notwendige Anlagen gefunden wird,
 c. sich eine staatliche Förderung beim Einsatz neuer Technologien
 aufdrängt,
 d. die Gebühren im Vergleich mit anderen Gemeinden unverhältnismässig hoch ausfallen würden.
-§ 55.18
-§ 56.19
-§ 57.17 An die Kosten der Förderung der beruflichen Aus- und Aus- und
+§ 55.15
+§ 56.16
+§ 57.14 An die Kosten der Förderung der beruflichen Aus- und Aus- und
 Weiterbildung der mit der Siedlungswasserwirtschaft betrauten Perso- Weiterbildung
 nen können Subventionen bis zu 75% der beitragsberechtigten Ausgaben gewährt werden.
+§§ 58–60.15
+§ 61.17
+§ 62.14 Übersteigt die Subvention zusammen mit weiteren Staats- Beitragsbeiträgen, die auf Grund von kantonalen Gesetzen oder Verordnun- begrenzung
+gen beansprucht werden können, 75% der anrechenbaren Kosten, so
+wird sie entsprechend herabgesetzt.
+§§ 63–66.15
+§ 67.12
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 13
 
@@ -571,35 +574,32 @@ nen können Subventionen bis zu 75% der beitragsberechtigten Ausgaben gewährt w
 
 Verordnung über den Gewässerschutz
 
-§§ 58–60.18
-§ 61.20
-Beitragsbegrenzung
-
-§ 62.17 Übersteigt die Subvention zusammen mit weiteren Staatsbeiträgen, die auf Grund von kantonalen Gesetzen oder Verordnungen beansprucht werden können, 75% der anrechenbaren Kosten, so
-wird sie entsprechend herabgesetzt.
-§§ 63–66.18
-§ 67.14
-
 VI. Schlussbestimmungen
 Zuwiderhandlungen
 
 § 68. Übertretungen dieser Verordnung sowie der gestützt darauf
 erlassenen Ausführungsvorschriften und Verfügungen werden nach den
-Vorschriften des Einführungsgesetzes zum Gewässerschutzgesetz5 bestraft. Die Strafbestimmungen des Gewässerschutzgesetzes8, des Schweizerischen Strafgesetzbuches6 und des Einführungsgesetzes zum Gewässerschutzgesetz5 bleiben vorbehalten.
+Vorschriften des Einführungsgesetzes zum Gewässerschutzgesetz5 bestraft. Die Strafbestimmungen des Gewässerschutzgesetzes7, des Schweizerischen Strafgesetzbuches6 und des Einführungsgesetzes zum Gewässerschutzgesetz5 bleiben vorbehalten.
 
 Gebühren
 
-§ 69.17 Für Bewilligungen und Kontrollen auf Grund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19934 und
+§ 69.14 Für Bewilligungen und Kontrollen auf Grund dieser Verordnung werden Staatsgebühren nach Massgabe der Gebührenordnung zum Vollzug des Umweltrechts vom 3. November 19934 und
 Schreibgebühren nach Massgabe der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 19663 bzw. der Verordnung über die
 Gebühren der Gemeindebehörden vom 8. Dezember 19662 erhoben.
 
 Inkrafttreten
 
 § 70. Diese Verordnung tritt nach ihrer Veröffentlichung im
-Amtsblatt und nach der Genehmigung durch den Bundesrat11 auf den
-vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft10. Auf den
+Amtsblatt und nach der Genehmigung durch den Bundesrat9 auf den
+vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft8. Auf den
 gleichen Zeitpunkt werden die Verordnung über Tankanlagen und Gebindelager vom 15. Oktober 1970, die Verordnung über die Organisation und die Obliegenheiten auf dem Gebiete des Gewässerschutzes
 vom 6. Juni 1968 und die Verordnung über Abwasser- und Kehrichtaufbereitungsanlagen vom 26. September 1968 aufgehoben.
+
+Übergangsbestimmung zur Änderung vom 12. Dezember 2007
+(OS 63, 2)
+Alle im Zeitpunkt des Inkrafttretens der Änderung vom 12. Dezember 2007 bestehenden einwandigen erdverlegten Tankanlagen sind
+unabhängig von ihrem Standort alle fünf Jahre durch eine Fachperson
+zu kontrollieren. Die Inhaber solcher Anlagen haben diese bis spätestens 31. Dezember 2014 zu sanieren oder ausser Betrieb zu setzen.
 
 14
 
@@ -607,7 +607,7 @@ Verordnung über den Gewässerschutz
 
 711.11
 
-Anhang18
+Anhang15
 
 1
 
@@ -617,29 +617,29 @@ LS 681.
 4 LS 710.2.
 5 LS 711.1.
 6 SR 311.0.
-7 SR 741.621.
-8 SR 814.20.
-9 SR 814.202.
-10 In Kraft seit 1. Juli 1975.
-11 Vom Bundesrat genehmigt am 5. Juni 1975.
-12 Aufgehoben durch RRB vom 12. November 1986 (OS 50, 99).
-13 Fassung gemäss RRB vom 12. November 1986 (OS 50, 99).
-14 Aufgehoben durch RRB vom 28. August 1991 (OS 51, 742). In Kraft seit 1. Januar
+7 SR 814.20.
+8 In Kraft seit 1. Juli 1975.
+9 Vom Bundesrat genehmigt am 5. Juni 1975.
+10 Aufgehoben durch RRB vom 12. November 1986 (OS 50, 99).
+11 Fassung gemäss RRB vom 12. November 1986 (OS 50, 99).
+12 Aufgehoben durch RRB vom 28. August 1991 (OS 51, 742). In Kraft seit 1. Januar
 1991.
-15 Fassung gemäss RRB vom 21. Oktober 1992 (OS 52, 284). In Kraft seit 1. Januar
-1993.
-16 Eingefügt durch RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
+13 Eingefügt durch RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
 2005.
-17 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
+14 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
 2005.
-18 Aufgehoben durch RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
+15 Aufgehoben durch RRB vom 14. Juni 2005 (OS 60, 237). In Kraft seit 1. Juli
 2005.
-19 Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März
+16 Aufgehoben durch RRB vom 1. Februar 2006 (OS 61, 66). In Kraft seit 1. März
 2006.
-20 Aufgehoben durch RRB vom 28. Februar 2007 (OS 62, 85; ABl 2007, 380). In
+17 Aufgehoben durch RRB vom 28. Februar 2007 (OS 62, 85; ABl 2007, 380). In
 Kraft seit 1. April 2007.
+18 Eingefügt durch RRB vom 12. Dezember 2007 (OS 63, 2; ABl 2007, 2376). In
+Kraft seit 1. April 2008.
+19 Fassung gemäss RRB vom 12. Dezember 2007 (OS 63, 2; ABl 2007, 2376). In
+Kraft seit 1. April 2008.
 2
 
-1. 4. 07 - 56
+1. 4. 08 - 60
 
 15
