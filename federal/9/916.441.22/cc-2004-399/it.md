@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/399"
 title: "Ordinanza del 23 giugno 2004 concernente l'eliminazione dei sottoprodotti di origine animale (OESA)"
 short: "OESA"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20070701-it-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20080401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ origine animale
 916.441.22
 
 (OESA1)
-del 23 giugno 2004 (Stato 1° luglio 2007)
+del 23 giugno 2004 (Stato 1° aprile 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 1, 10a, 22 e 53 della legge del 1° luglio 19662
@@ -56,7 +56,7 @@ male.
 
 a.
 
-rifiuti di cucina e dei pasti;
+...4
 
 b.
 
@@ -70,10 +70,6 @@ d.
 
 prodotti apicoli;
 
-e.
-
-prodotti del metabolismo non provenienti da macelli;
-
 RU 2004 3079
 1
 RU 2005 709
@@ -81,25 +77,48 @@ RU 2005 709
 RS 916.40
 3
 RS 814.01
+4
+Abrogata dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
 
 1
 
 916.441.22
-f.
 
 Agricoltura
 
+e.
+
+prodotti del metabolismo non provenienti da macelli;
+
+f.
+
 sottoprodotti di origine animale contaminati radioattivamente, che sottostanno alla legislazione sulla radioprotezione;
 
-g.4 sottoprodotti di origine animale designati come rifiuti speciali nell’elenco
-dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 20055
+g.5 sottoprodotti di origine animale designati come rifiuti speciali nell’elenco
+dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 20056
 sul traffico di rifiuti.
+2bis Essa si applica ai resti alimentari soltanto se questi ultimi:
+
+a.
+
+provengono da mezzi di trasporto impiegati nel traffico transfrontaliero;
+
+b.
+
+sono destinati all’alimentazione animale; oppure
+
+c.
+
+sono destinati a essere utilizzati in un impianto di produzione di biogas o di
+compostaggio, salvo che provengano dalle economie domestiche private e
+vengano consegnati alla raccolta pubblica dei rifiuti organici.7
+
 3 I sottoprodotti di origine animale che sono organismi geneticamente modificati o
 
 patogeni, che sono stati oggetto di esami di diagnostica medico-microbiologica,
 oppure provenienti da animali geneticamente modificati o trattati con organismi
 geneticamente modificati o patogeni, sottostanno inoltre all’ordinanza del 25 agosto
-19996 sull’impiego confinato.
+19998 sull’impiego confinato.
 4 Sono fatte salve le disposizioni particolari concernenti la lotta contro le epizoozie,
 
 nonché l’importazione, il transito e l’esportazione di sottoprodotti di origine animale.
@@ -109,13 +128,39 @@ Art. 3
 
 Definizioni
 
-1 Sono considerati sottoprodotti di origine animale i corpi di animali nonché le
+1 Sono considerati sottoprodotti di origine animale i corpi di animali, le carcasse di
 
-carcasse di animali e i prodotti di origine animale non destinati ad essere utilizzati
-come derrate alimentari; interi o in parti, greggi o trasformati.
+animali e i prodotti di origine animale non destinati all’uso alimentare, nonché i resti
+alimentari, interi o in parti, greggi o trasformati.9
 2 Sono considerati corpi di animali gli animali morti, nati morti o che non sono stati
 
 uccisi per la produzione di carne.
+2bis Sono considerati resti alimentari i resti di cucina e di ristorazione provenienti da
+
+installazioni in cui si producono derrate alimentari per il consumo immediato quali
+ristoranti, imprese di catering e cucine, incluse le cucine centralizzate e le cucine
+domestiche. I resti alimentari sono considerati greggi finché non vengono trasformati con uno dei metodi di cui all’allegato 4.10
+5
+6
+7
+8
+9
+10
+
+2
+
+Nuovo testo giusta il n. II 9 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
+in vigore dal 1° gen. 2006 (RS 814.610).
+RS 814.610
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+RS 814.912
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
 3 Sono considerati prodotti del metabolismo l’urina nonché il contenuto del rumine,
 
 dello stomaco e dell’intestino risultanti dalla macellazione.
@@ -124,6 +169,11 @@ dello stomaco e dell’intestino risultanti dalla macellazione.
 to, la trasformazione, la valorizzazione, l’incenerimento e il sotterramento di sottoprodotti di origine animale.
 5 Sono considerati impianti le installazioni utilizzate per la trasformazione, la valorizzazione e l’incenerimento. Fanno eccezione centri di raccolta, veicoli di trasporto
 e contenitori, come pure macelli e aziende del settore alimentare.
+6 Sono considerati impianti di produzione di biogas gli impianti professionali in cui
+
+si eliminano biologicamente i sottoprodotti di origine animale in condizioni anaerobiche.11
+7 Sono considerati impianti di compostaggio gli impianti professionali in cui si
+eliminano biologicamente i sottoprodotti di origine animale in condizioni aerobiche.12
 
 Art. 4
 
@@ -131,11 +181,11 @@ Sottoprodotti di origine animale della categoria 1
 
 I sottoprodotti di origine animale della categoria 1 sono:
 
-4
-5
-6
-
-2
+11
+12
+13
+14
+15
 
 a.
 
@@ -144,28 +194,13 @@ corpi di animali o parti di essi;
 b.
 
 carcasse di animali o parti di esse:
-
-Nuovo testo giusta il n. II 9 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
-in vigore dal 1° gen. 2006 (RS 814.610).
-RS 814.610
-RS 814.912
-
-Eliminazione dei sottoprodotti di origine animale
-
-1.
-2.
-3.
-4.
-
-916.441.22
-
-in cui è stata accertata la presenza di un’encefalopatia spongiforme trasmissibile,
-a cui il materiale a rischio specificato giusta gli articoli 179d e 180c
-dell’ordinanza del 27 giugno 19957 sulle epizoozie non è stato asportato,
-di animali a cui sono state somministrate sostanze vietate ai sensi
-dell’ordinanza del 22 dicembre 20008 concernente l’impiego di medicinali per animali destinati alla produzione di derrate alimentari,
-in cui sono stati constatati superamenti dei valori limite ai sensi
-dell’ordinanza del 26 giugno 19959 sulle sostanze estranee e sui componenti;
+1. in cui è stata accertata la presenza di un’encefalopatia spongiforme trasmissibile,
+2. a cui il materiale a rischio specificato giusta gli articoli 179d e 180c
+dell’ordinanza del 27 giugno 199513 sulle epizoozie non è stato asportato,
+3. di animali a cui sono state somministrate sostanze vietate ai sensi
+dell’ordinanza del 22 dicembre 200014 concernente l’impiego di medicinali per animali destinati alla produzione di derrate alimentari,
+4. in cui sono stati constatati superamenti dei valori limite ai sensi
+dell’ordinanza del 26 giugno 199515 sulle sostanze estranee e sui componenti;
 
 c.
 
@@ -179,12 +214,24 @@ e.
 
 sostanze solide separate dalle acque reflue nei macelli per bovini, ovini e
 caprini;
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+RS 916.401
+[RU 2001 17. RU 2005 6043 art. 85 n. 1]. Vedi ora l’O del DFI del 23 nov. 2005 sulle
+derrate alimentari di origine animale (RS 817.022.108).
+RS 817.021.23
 
+3
+
+916.441.22
 f.
 
-prodotti finiti provenienti da impianti a bassa capacità di trasformazione ai
-sensi dell’articolo 29.
+Agricoltura
 
+prodotti finiti provenienti da impianti a bassa capacità di trasformazione ai
+sensi dell’articolo 29;
+
+g.16 resti alimentari provenienti da mezzi di trasporto impiegati nel traffico transfrontaliero (resti alimentari provenienti dall’estero).
 Art. 5
 
 Sottoprodotti di origine animale della categoria 2
@@ -218,30 +265,11 @@ Sottoprodotti di origine animale della categoria 3
 I sottoprodotti di origine animale della categoria 3 sono:
 a.
 
-7
-8
-9
-
 carcasse di animali o parti di esse non appartenenti alle categorie 1 e 2 e che
 dal controllo delle carni sono state dichiarate:
+1. commestibili ma non destinate ad essere utilizzate come derrate alimentari, oppure
+2. non commestibili, ma che non presentano segni di una malattia trasmissibile all’uomo o agli animali;
 
-RS 916.401
-[RU 2001 17. RU 2005 6043 art. 85 n. 1]. Vedi ora l’O del DFI del 23 nov. 2005 sulle
-derrate alimentari di origine animale (RS 817.022.108).
-RS 817.021.23
-
-3
-
-916.441.22
-
-Agricoltura
-
-1.
-
-commestibili ma non destinate ad essere utilizzate come derrate alimentari, oppure
-non commestibili, ma che non presentano segni di una malattia trasmissibile all’uomo o agli animali;
-
-2.
 b.
 
 carcasse di conigli domestici, pollame domestico e selvaggina di allevamento biungulata o parti di esse, non appartenenti alle categorie 1 e 2,
@@ -256,8 +284,23 @@ che non presentano segni di una malattia trasmissibile all’uomo o agli animali
 d.
 
 sottoprodotti di origine animale di materiale greggio commestibile, risultanti
-dalla fabbricazione di derrate alimentari.
+dalla fabbricazione di derrate alimentari;
 
+e.17 derrate alimentari di origine animale o contenenti prodotti di origine animale, ad eccezione dei resti alimentari, che non sono più destinate al con16
+17
+
+4
+
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
+sumo umano ma non rappresentano un rischio per la salute umana né per
+quella animale;
+f.18 resti alimentari diversi da quelli menzionati all’articolo 4 lettera g (resti alimentari provenienti dalla Svizzera).
 Art. 7
 
 Sottoprodotti di origine animale mescolati e non attribuiti
@@ -304,14 +347,9 @@ Autorizzazione
 1 Chi elimina sottoprodotti di origine animale deve essere titolare di un’autoriz-
 
 zazione.
-
-4
-
-Eliminazione dei sottoprodotti di origine animale
-
-916.441.22
-
 2 Non è necessaria un’autorizzazione per:
+
+18
 
 a.
 
@@ -332,8 +370,25 @@ d.
 la raccolta e l’immagazzinamento intermedio dei sottoprodotti di origine
 animale provenienti dal proprio macello;
 
-e.10 la consegna e l’acquisto di sottoprodotti di origine animale greggi della categoria 3 e di corpi di animali greggi o parti di essi nonché il loro utilizzo
-come alimenti per carnivori.
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+5
+
+916.441.22
+
+Agricoltura
+
+e.19 la consegna e l’acquisto di sottoprodotti di origine animale greggi della categoria 3 e di corpi di animali greggi o parti di essi nonché il loro utilizzo
+come alimenti per carnivori;
+f.20 l’utilizzo di sottoprodotti di origine animale a fini diagnostici, didattici e di
+ricerca, nonché a fini tassidermici e per la produzione di trofei;
+g.21 la raccolta e l’immagazzinamento intermedio di resti alimentari nel luogo in
+cui sono prodotti;
+h.22 l’utilizzo di resti alimentari nell’economia domestica in cui sono prodotti;
+i.23 l’incenerimento di resti alimentari in impianti di incenerimento dei rifiuti,
+salvo che provengano dal traffico aereo transfrontaliero;
+j.24 la valorizzazione di resti alimentari in impianti di biogas o di compostaggio
+nella cui area non si trova un’azienda di allevamento di animali.
 3 Le domande per il rilascio di un’autorizzazione vanno inoltrate all’autorità cantonale competente. Quest’ultima rilascia l’autorizzazione e assegna ad ogni titolare un
 numero di controllo.
 
@@ -365,25 +420,46 @@ origine animale non soggetta ad autorizzazione ai sensi dell’articolo 9 capove
 3 Le schede d’accompagnamento sono rilasciate dallo speditore dei sottoprodotti di
 
 origine animale.
+19
+20
+21
+22
+23
+24
+
+6
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
 4 Le schede d’accompagnamento devono essere conservate per tre anni. Gli organi
 
 competenti di Confederazione e Cantoni devono poter consultare i documenti in
 qualsiasi momento.
-
-10
-
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-5
-
-916.441.22
-
-Agricoltura
-
 5 Le esigenze concernenti l’identificazione e le schede d’accompagnamento figurano
 
 nell’allegato 1.
+Art. 11a25
+
+Raccolta, immagazzinamento intermedio, trasporto e identificazione
+dei resti alimentari
+
+1 Gli articoli 10 e 11 si applicano soltanto ai resti alimentari provenienti dall’estero
+
+prodotti nell’ambito del traffico aereo transfrontaliero.
+2 Per tutti gli altri resti alimentari si applicano, per quanto riguarda la raccolta,
+
+l’immagazzinamento intermedio, il trasporto e l’identificazione, soltanto i requisiti
+relativi ai veicoli e ai contenitori di cui all’allegato 1 cifra 2.
 Art. 12
 
 Trasformazione dei sottoprodotti di origine animale
@@ -414,11 +490,15 @@ mediante sterilizzazione a pressione conformemente all’allegato 4, seguita:
 1. da incenerimento, o
 2. da uno sfruttamento energetico precedente l’incenerimento.
 
-2 Corpi di animali e parti di essi possono essere utilizzati allo stato greggio per
+2 I corpi di animali e parti di essi possono essere utilizzati allo stato greggio per
 
-alimentare animali da zoo, animali da pelliccia e pesci di allevamento come pure
-uccelli necrofagi, a condizione che non presentino segni di una malattia trasmissibile
-all’uomo o agli animali. Fanno eccezione corpi e parti di:
+alimentare animali carnivori, pesci di allevamento e uccelli necrofagi, a condizione
+che non presentino segni di una malattia trasmissibile all’uomo o agli animali.26
+Fanno eccezione corpi e parti di:
+
+25
+26
+
 a.
 
 ruminanti;
@@ -431,37 +511,29 @@ c.
 
 animali da compagnia;
 
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+7
+
+916.441.22
+
+Agricoltura
+
 d.
 
-animali a cui sono state somministrate sostanze vietate ai sensi dell’ordinanza del 22 dicembre 200011 concernente l’impiego di medicinali per animali destinati alla produzione di derrate alimentari, oppure in cui sono stati
+animali a cui sono state somministrate sostanze vietate ai sensi dell’ordinanza del 22 dicembre 200027 concernente l’impiego di medicinali per animali destinati alla produzione di derrate alimentari, oppure in cui sono stati
 constatati superamenti dei valori limite ai sensi dell’ordinanza del 26 giugno
-199512 sulle sostanze estranee e sui componenti;
+199528 sulle sostanze estranee e sui componenti;
 
 e.
 
 animali che potrebbero essere contaminati radioattivamente.
 
-3 I sottoprodotti di origine animale della categoria 1 che non contengono materiale a
+3 I sottoprodotti di origine animale della categoria 1 possono essere utilizzati a fini
 
-rischio specificato ai sensi degli articoli 179d und 180c dell’ordinanza del 27 giugno
-199513 sulle epizoozie possono essere utilizzati a fini diagnostici, didattici o di
-ricerca nonché per la produzione di trofei. I sottoprodotti di origine animale della
-11
-12
-13
-
-6
-
-[RU 2001 17. RU 2005 6043 art. 85 n. 1].Vedi ora l’O del DFI del 23 nov. 2005 sulle
-derrate alimentari di origine animale (RS 817.022.108).
-RS 817.021.23
-RS 916.401
-
-Eliminazione dei sottoprodotti di origine animale
-
-916.441.22
-
-categoria 1 che contengono il materiale a rischio specificato summenzionato possono essere utilizzati a tali scopi soltanto con l’autorizzazione dell’Ufficio federale.
+diagnostici, didattici e di ricerca, nonché a fini tassidermici e per la produzione di
+trofei.29
 Art. 14
 
 Eliminazione dei sottoprodotti di origine animale della categoria 2
@@ -510,7 +582,22 @@ masticare per animali o prodotti tecnici;
 
 2 Le esigenze concernenti i metodi di trasformazione figurano nell’allegato 4.
 
+27
+28
+29
+
+8
+
+[RU 2001 17. RU 2005 6043 art. 85 n. 1].Vedi ora l’O del DFI del 23 nov. 2005 sulle
+derrate alimentari di origine animale (RS 817.022.108).
+RS 817.021.23
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
 Art. 16
+
+916.441.22
 
 Sotterramento dei sottoprodotti di origine animale
 
@@ -531,12 +618,7 @@ c.
 corpi di animali morti o uccisi in seguito ad un’epizoozia o ad una catastrofe
 naturale, e che non possono essere eliminati in un impianto;
 
-7
-
-916.441.22
 d.
-
-Agricoltura
 
 singoli animali di piccola taglia pesanti fino a dieci chilogrammi, in terreno
 privato;
@@ -552,13 +634,14 @@ le interiora della selvaggina.
 2 Le esigenze concernenti i luoghi previsti per il sotterramento di corpi di animali di
 
 cui al capoverso 1 lettere b, c ed e figurano nell’allegato 5.
-Art. 1714
+Art. 1730
 
-Eliminazione dei residui di incenerimento
+Eliminazione dei residui di incenerimento e di fermentazione
 
-L’eliminazione dei residui di incenerimento è disciplinata dalla legislazione in
-materia di protezione dell’ambiente, in particolare dall’ordinanza tecnica sui rifiuti
-del 10 dicembre 199015 e dall’ordinanza del 22 giugno 200516 sul traffico di rifiuti.
+L’eliminazione dei residui di incenerimento provenienti da impianti di incenerimento, di biogas e di compostaggio è disciplinata dalla legislazione in materia di protezione dell’ambiente e in materia di agricoltura, in particolare dall’ordinanza tecnica
+del 10 dicembre 199031 sui rifiuti, dall’ordinanza del 22 giugno 200532 sul traffico di
+rifiuti, dall’ordinanza del 18 maggio 200533 sulla riduzione dei rischi inerenti ai
+prodotti chimici e dall’ordinanza del 10 gennaio 200134 sui concimi.
 
 Sezione 4:
 Utilizzazione di sottoprodotti di origine animale per
@@ -567,20 +650,34 @@ Art. 18
 
 In generale
 
-1 Ad eccezione dei pesci, gli animali non possono essere alimentati con proteine
+1 A eccezione dei pesci, gli animali non possono essere alimentati con proteine
 
 derivate da animali della loro stessa specie. Il foraggiamento con prodotti a base di
-sangue, latte, uova e i loro sottoprodotti non rientra nel divieto summenzionato.17
+sangue, latte, prodotti a base di latte, colostro, gelatina, proteine idrolizzate, fosfato
+bi- e tricalcico, collagene, uova e loro sottoprodotti nonché resti alimentari non
+rientra nel divieto summenzionato.35
 2 Gli animali la cui carne è ammessa come derrata alimentare non possono essere
 
 alimentati con i prodotti seguenti:
+30
+31
+32
+33
+34
+35
 
-14
-15
-16
-17
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+RS 814.600
+RS 814.610
+RS 814.81
+RS 916.171
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
 
-8
+9
+
+916.441.22
+
+Agricoltura
 
 a.
 
@@ -611,17 +708,6 @@ g.
 
 grumi di ossa da foraggio;
 
-Nuovo testo giusta il n. II 9 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
-in vigore dal 1° gen. 2006 (RS 814.610).
-RS 814.600
-RS 814.610
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-Eliminazione dei sottoprodotti di origine animale
-
-916.441.22
-
 h.
 
 grasso estratto da parti della carcassa che presentano segni di una malattia
@@ -631,9 +717,9 @@ i.
 
 alimenti per animali che contengono componenti di cui alle lettere a–h.
 
-3 ...18
+3 ...36
 
-Art. 18a19
+Art. 18a37
 
 Prodotti a base di sangue
 
@@ -674,21 +760,29 @@ g.
 nell’azienda di fabbricazione si tiene un registro delle aggiunte di prodotti a
 base di sangue; e
 
-h.
+h.38 l’utilizzo e la conservazione di foraggio che contiene prodotti a base di sangue avviene soltanto in effettivi in cui non vi sono ruminanti.
+36
+37
+38
 
-l’utilizzo e la conservazione di foraggio che contiene prodotti a base di sangue avviene soltanto in aziende in cui non vi sono ruminanti.
+10
 
-Art. 18b20
+Abrogato dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
+Art. 18b39
+
+916.441.22
 
 Farina di pesce
 
 La farina di pesce può essere utilizzata come componente di alimenti per suini,
 pollame e pesce se:
-
-18
-19
-20
-
 a.
 
 l’azienda di fabbricazione è stata notificata alla Stazione federale di ricerche
@@ -698,19 +792,22 @@ b.
 
 è tenuto un registro delle aggiunte di farina di pesce.
 
-Abrogato dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
+Art. 18c40
 
-9
+Resti alimentari provenienti dalla Svizzera
 
-916.441.22
+I resti alimentari provenienti dalla Svizzera possono essere utilizzati come componenti di alimenti per suini e pollame se:
+a.
+
+sono raccolti e trasformati in impianti che soddisfano le disposizioni degli
+allegati 2 e 3 oppure sono valorizzati nell’economia domestica privata in cui
+sono stati prodotti; e
+
+b.
+
+sono stati trasformati conformemente all’allegato 4 cifra 39a.
+
 Art. 19
-
-Agricoltura
 
 Alimentazione dei ruminanti
 
@@ -721,20 +818,20 @@ essere utilizzati per alimentare ruminanti.
 
 dotti di origine animale trasformati ai sensi dell’articolo 18 capoverso 2; fanno
 eccezione i residui di farina di pesce.
-Art. 20
+Art. 2041
 
 Alimentazione dei suini
 
-Per alimentare suini possono essere utilizzati:
+Per alimentare i suini possono essere utilizzati:
 a.
 
-pesci morti e parti di essi, che non presentano segni di una malattia trasmissibile all’uomo o agli animali, dopo il trattamento di cui all’articolo 43
-dell’ordinanza del 27 giugno 199521 sulle epizoozie;
+alimenti liquidi derivati da sottoprodotti di origine animale della categoria 3
+che sono stati sottoposti a sterilizzazione a pressione conformemente
+all’allegato 4;
 
 b.
 
-alimenti liquidi derivati da sottoprodotti di origine animale della categoria 3
-dopo sterilizzazione a pressione conformemente all’allegato 4.
+resti alimentari provenienti dalla Svizzera e prodotti di cui all’articolo 6 lettera e che sono stati sottoposti al trattamento di cui all’allegato 4 cifra 39a.
 
 Art. 21
 
@@ -744,33 +841,37 @@ derrata alimentare
 1 Per alimentare animali la cui carne non è ammessa come derrata alimentare, pos-
 
 sono essere utilizzati:
-a.
 
-sottoprodotti di origine animale della categoria 3 greggi o trasformati conformemente all’allegato 4;
+39
+40
+41
 
+Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+11
+
+916.441.22
+
+Agricoltura
+
+a.42 sottoprodotti di origine animale della categoria 3 greggi o trasformati conformemente all’allegato 4;
 b.
 
-sottoprodotti di origine animale della categoria 3 crudi idonei al consumo;
+...43
 
-c.22
-
-dopo sterilizzazione a pressione conformemente all’allegato 4, i prodotti
+c.44 dopo sterilizzazione a pressione conformemente all’allegato 4, i prodotti
 enumerati all’articolo 18 capoverso 2, a condizione che:
 1. siano fabbricati con sottoprodotti di origine animale della categoria 3;
 2. provengano da impianti che producono esclusivamente alimenti per
 animali la cui carne non è ammessa come derrata alimentare e
 3. vengano immagazzinati sfusi soltanto in locali distinti e siano trasportati separatamente.
-
 1bis In deroga al capoverso 1 lettera c, i prodotti enumerati all’articolo 18 capo-
 
 verso 2 possono essere utilizzati per alimentare animali non ammessi come derrate
 alimentari anche senza la sterilizzazione a pressione, purché:
-
-21
-22
-
-10
-
 a.
 
 vengano trasportati esclusivamente in contenitori appositi;
@@ -781,19 +882,11 @@ siano trasportati direttamente dall’impianto di trasformazione di sottoprodott
 
 c.
 
-soddisfino le norme microbiologiche di cui all’allegato 4 numero 39.23
-RS 916.401
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
+soddisfino le norme microbiologiche di cui all’allegato 4 numero 39.45
 
-Eliminazione dei sottoprodotti di origine animale
+2 Per alimentare animali carnivori e uccelli necrofagi possono essere utilizzati anche
 
-916.441.22
-
-2 Per alimentare animali da zoo e animali da pelliccia, come pure uccelli necrofagi
-
-possono essere utilizzati tutti i sottoprodotti di origine animale della categoria 3 allo
-stato greggio, nonché i corpi di animali e le parti di essi ammessi ai sensi dell’articolo 13 capoverso 2.
+i corpi di animali o parti di essi ammessi a tale scopo secondo l’articolo 13 capoverso 2.46
 3 Carcasse di animali della categoria 3 o parti di esse, munite dell’indicazione del
 
 controllo delle carni: «non commestibile, senza segni di una malattia trasmissibile
@@ -803,23 +896,42 @@ Art. 22
 
 Alimentazione dei pesci
 
-1 Pesci morti e parti di essi, che non presentano segni di una malattia trasmissibile
-
-all’uomo o agli animali dopo il trattamento di cui all’articolo 43 dell’ordinanza del
-27 giugno 199524 sulle epizoozie possono essere utilizzati per alimentare pesci.
+1 ...47
 2 L’articolo 21 capoversi 1 lettera a e 2 è applicabile per analogia all’alimentazione
 
 dei pesci.
+
+42
+43
+44
+45
+46
+47
+
+12
+
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Abrogata dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5217).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Abrogato dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
 
 Sezione 5: Impianti
 Art. 23
 
 Condizioni
 
-1 ...25
+1 ...48
 2 Per l’esercizio di un impianto per l’eliminazione di sottoprodotti di origine animale
 
-è necessaria un’autorizzazione del Cantone.26
+è necessaria un’autorizzazione del Cantone.49
 3 Sono fatte salve ulteriori autorizzazioni o procedure di verifica previste dal diritto
 
 federale o cantonale.
@@ -837,32 +949,18 @@ Esigenze relative agli impianti
 
 ad un macello o ad un’azienda del settore alimentare, essi devono trovarsi in una
 parte distinta dell’edificio; gli impianti devono essere separati dalla pubblica via.
-23
-24
-25
-26
-
-Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-RS 916.401
-Abrogato dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
-(RU 2007 2711).
-Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-
-11
-
-916.441.22
-
-Agricoltura
-
 3 Ogni impianto è autorizzato ad eliminare soltanto una determinata categoria di
 sottoprodotti di origine animale e non può avere alcun legame tramite i suoi locali o
 il suo esercizio con impianti destinati ad altre categorie.
 4 I requisiti in materia di edifici, attrezzature ed esercizio degli impianti figurano
 
 negli allegati 2 e 3.
-Art. 25 a 2727
+5 L’autorità cantonale può autorizzare deroghe ai requisiti elencati negli allegati 2 e
+
+3 nei casi in cui sia dimostrato che non si possono diffondere agenti patogeni e che è
+garantita la tutela dell’ambiente. In particolare deve essere garantita la separazione
+tra le fasi di lavorazione sporche e quelle pulite e deve essere esclusa una contaminazione dei sottoprodotti di origine animale trasformati.50
+Art. 25 a 2751
 Art. 28
 
 Autorizzazione d’esercizio
@@ -870,7 +968,26 @@ Autorizzazione d’esercizio
 1 L’autorità cantonale rilascia l’autorizzazione d’esercizio se l’impianto soddisfa i
 
 requisiti posti dalla presente ordinanza e dal diritto federale, in particolare dalla
-legislazione in materia di protezione dell’ambiente.28
+legislazione in materia di protezione dell’ambiente.52
+48
+49
+50
+51
+
+Abrogato dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
+(RU 2007 2711).
+Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Abrogati dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
+(RU 2007 2711).
+
+13
+
+916.441.22
+
+Agricoltura
+
 1bis Nell’autorizzazione d’esercizio essa stabilisce:
 
 a.
@@ -881,13 +998,10 @@ b.
 
 la categoria di sottoprodotti di origine animale ammessa;
 
-c.
-
-la capacità di eliminazione massima; e
-
+c.53 la capacità di esercizio massima ammessa sulla base della capacità di trasporto, di ricezione, di immagazzinamento e di trasformazione tecnica;
 d.
 
-le condizioni e gli oneri.29
+le condizioni e gli oneri.54
 
 2 L’autorizzazione d’esercizio è valida per dieci anni al massimo. Essa è rinnovata
 
@@ -903,16 +1017,9 @@ e destinatari, sia notificata entro il 31 gennaio dell’anno successivo all’a
 cantonale.
 5 Essa può essere revocata, qualora:
 
-27
-28
-29
-30
-
-12
-
 a.
 
-...30
+...55
 
 b.
 
@@ -927,35 +1034,45 @@ d.
 
 le inadempienze non siano state risolte entro il termine stabilito.
 
-Abrogati dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
-(RU 2007 2711).
-Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-Introdotto dal n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-Abrogata dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
-(RU 2007 2711).
-
-Eliminazione dei sottoprodotti di origine animale
-
 Art. 29
-
-916.441.22
 
 Impianti a bassa capacità di trasformazione
 
-1 Impianti fabbricati in serie, in cui non possono essere eliminati più di 100 kg di
+1 Gli impianti a bassa capacità di trasformazione fabbricati in serie possono essere
 
-sottoprodotti di origine animale al giorno, possono essere offerti o venduti soltanto
-se sono autorizzati dall’Ufficio federale.
+offerti o venduti soltanto se sono stati autorizzati dall’Ufficio federale.56
 2 Il fabbricante svizzero o l’importatore indirizza all’Ufficio federale la domanda
 
 con la documentazione necessaria alla valutazione.
 3 Se l’impianto soddisfa i requisiti di sicurezza in materia di prevenzione dei rischi
 
 di epizoozie, l’Ufficio federale rilascia l’autorizzazione e la pubblica nel «Bollettino
-dell’Ufficio federale di veterinaria»31.
+dell’Ufficio federale di veterinaria»57.
 4 Per l’esercizio dell’impianto è necessaria un’autorizzazione del Cantone.
+
+52
+53
+54
+55
+56
+57
+
+14
+
+Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+Abrogata dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
+(RU 2007 2711).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Ottenibile presso l’Ufficio federale di veterinaria, 3003 Berna
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
 5 Sono fatte salve ulteriori autorizzazioni o procedure di verifica previste dal diritto
 
 federale o cantonale.
@@ -991,17 +1108,7 @@ dibili circostanze straordinarie, l’eliminazione di sottoprodotti di origine a
 delle categorie 1 e 2 non possa più avvenire negli impianti a ciò destinati, il veterinario cantonale può consentire l’eliminazione in un impianto autorizzato per la categoria 3. Se l’impianto in questione riprende a eliminare esclusivamente sottoprodotti di
 origine animale della categoria 3, deve rinnovare l’autorizzazione d’esercizio ai
 sensi dell’articolo 28.
-
-31
-
-Ottenibile presso l’Ufficio federale di veterinaria, 3003 Berna
-
-13
-
-916.441.22
 Art. 32
-
-Agricoltura
 
 Provvedimenti ordinati dall’Ufficio federale
 
@@ -1027,6 +1134,12 @@ Autocontrollo
 
 mentare e attuare permanentemente una procedura di controllo conforme ai principi
 del sistema di analisi di rischio e della sorveglianza dei punti critici di controllo.
+15
+
+916.441.22
+
+Agricoltura
+
 2 I competenti organi di controllo di Confederazione e Cantoni devono sempre poter
 
 consultare la documentazione. I documenti devono essere conservati per tre anni.
@@ -1043,26 +1156,13 @@ Controlli ufficiali
 
 1 I Cantoni sorvegliano l’eliminazione dei sottoprodotti di origine animale. Essi
 
-controllano gli impianti almeno una volta all’anno.32
+controllano gli impianti almeno una volta all’anno.58
 2 L’Ufficio federale emana direttive tecniche concernenti la sorveglianza del tratta-
 
 mento termico dei sottoprodotti di origine animale.
 3 Il controllo della produzione e della messa in commercio di alimenti per animali è
 
-disciplinato dall’ordinanza del 26 maggio 199933 sugli alimenti per animali.
-
-32
-33
-
-14
-
-Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-RS 916.307
-
-Eliminazione dei sottoprodotti di origine animale
-
-916.441.22
+disciplinato inoltre dall’ordinanza del 26 maggio 199959 sugli alimenti per animali.60
 
 Sezione 7: Responsabilità dell’eliminazione
 Art. 35
@@ -1072,10 +1172,10 @@ Eliminazione da parte del proprietario
 1 Chi macella animali o trasforma carne a titolo professionale è tenuto ad eliminare o
 
 a fare eliminare i sottoprodotti di origine animale da lui prodotti.
-2 Chi fa eliminare sottoprodotti di origine animale da terzi è tenuto a dimostrare al
+2 Chi affida a terzi l’eliminazione dei sottoprodotti di origine animale, ad eccezione
 
-Cantone, presentando accordi scritti, che l’eliminazione è garantita per almeno due
-anni. Gli accordi contengono dati concernenti le quantità e le condizioni di recesso.
+dei resti alimentari, è tenuto a dimostrare al Cantone, presentando accordi scritti, che
+l’eliminazione è garantita per almeno due anni. Gli accordi contengono dati concernenti le quantità e le condizioni di recesso.61
 3 In caso di necessità, il Cantone può chiudere un macello o un’azienda del settore
 
 alimentare se non è garantita un’eliminazione dei sottoprodotti di origine animale
@@ -1083,14 +1183,31 @@ conforme alle prescrizioni.
 4 Tutti gli altri proprietari di sottoprodotti di origine animale, che non sono in grado
 
 di provvedere alla loro eliminazione, devono consegnarli al centro di raccolta designato dal Cantone.
+
+58
+59
+60
+61
+
+16
+
+Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+RS 916.307
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+Eliminazione dei sottoprodotti di origine animale
+
 Art. 36
+
+916.441.22
 
 Eliminazione da parte del Cantone
 
-1 Il Cantone è responsabile dell’eliminazione dei sottoprodotti di origine animale
+1 La responsabilità per l’eliminazione dei sottoprodotti di origine animale non risul-
 
-non risultanti dalla macellazione o della trasformazione della carne effettuate a titolo
-professionale.
+tanti dalla macellazione o dalla trasformazione della carne effettuate a titolo professionale spetta al Cantone; i resti alimentari costituiscono un’eccezione.62
 2I
 
 Cantoni che non gestiscono impianti propri garantiscono l’eliminazione dei
@@ -1125,29 +1242,36 @@ Esportazione dei sottoprodotti di origine animale
 1 Chi esporta sottoprodotti di origine animale deve essere in grado di eliminarli
 
 anche in Svizzera in un impianto autorizzato all’eliminazione di sottoprodotti di
-origine animale della categoria corrispondente, nel caso in cui il Paese di destinazio-
-
-15
-
-916.441.22
-
-Agricoltura
-
-ne ne limitasse o vietasse l’importazione. Sono fatte salve le convenzioni internazionali concernenti l’eliminazione transfrontaliera dei rifiuti.
+origine animale della categoria corrispondente, nel caso in cui il Paese di destinazione ne limitasse o vietasse l’importazione. Sono fatte salve le convenzioni internazionali concernenti l’eliminazione transfrontaliera dei rifiuti.
 2 È necessario provare mediante una garanzia scritta di presa a carico che, in caso di
 
 restrizioni all’importazione, i sottoprodotti di origine animale possono essere eliminati in Svizzera. Una garanzia di presa a carico può essere rilasciata solo e fintanto
 che l’impianto dispone di riserve di capacità. Queste ultime corrispondono alla
 differenza tra la capacità di eliminazione fissata nell’autorizzazione d’esercizio e la
-quantità totale annua effettivamente eliminata.34
-3 Per le pelli e i pelami immagazzinabili nonché per i sottoprodotti di origine anima-
+quantità totale annua effettivamente eliminata.63
+3 Per le pelli e i pelami immagazzinabili, per i resti alimentari e per i sottoprodotti di
 
-le che sono stati sottoposti a sterilizzazione a pressione non è necessaria nessuna
-garanzia di presa a carico.
+origine animale che sono stati sottoposti a sterilizzazione a pressione non è necessaria la garanzia di presa a carico.64
+
+62
+63
+64
+
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+
+17
+
+916.441.22
+
+Agricoltura
+
 4 Per
 
 il resto, l’esportazione dei sottoprodotti di origine animale è disciplinata
-dall’articolo 77 dell’ordinanza del 20 aprile 198835 concernente l’importazione, il
+dall’articolo 77 dell’ordinanza del 20 aprile 198865 concernente l’importazione, il
 transito e l’esportazione di animali e prodotti animali.
 Art. 40
 
@@ -1179,27 +1303,13 @@ necessario al mantenimento di uno stabilimento la cui esistenza risulti indispen
 per l’esecuzione degli oneri spettanti al Cantone in materia di eliminazione. Gli
 stabilimenti di eliminazione che beneficiano di tale indennità non possono eliminare
 i sottoprodotti di origine animale di macelli e aziende del settore alimentare ad un
-34
-35
-
-16
-
-Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
-art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
-3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
-2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora
-l’O del 18 apr. 2004 concernente l’importazione, il transito e l’esportazione di animali e
-prodotti animali (RS 916.443.10)
-
-Eliminazione dei sottoprodotti di origine animale
-
-916.441.22
-
 prezzo inferiore rispetto a quello praticato dagli stabilimenti di eliminazione che non
 ricevono alcun finanziamento statale.
 3 Lo stabilimento di eliminazione deve:
+
+65
+
+18
 
 a.
 
@@ -1214,6 +1324,17 @@ c.
 in relazione ai costi d’eliminazione, comunicare annualmente l’ammontare a
 carico dei Cantoni o di fornitori privati.
 
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4,
+2006 3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora
+l’O del 18 apr. 2004 concernente l’importazione, il transito e l’esportazione di animali e
+prodotti animali (RS 916.443.10)
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
 Sezione 8: Disposizioni finali
 Art. 42
 
@@ -1224,12 +1345,12 @@ Art. 43
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 3 febbraio 199336 concernente l’eliminazione dei rifiuti di origine
+1 L’ordinanza del 3 febbraio 199366 concernente l’eliminazione dei rifiuti di origine
 
 animale è abrogata.
 2 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 1° marzo 199537 sull’igiene delle carni:
+1. Ordinanza del 1° marzo 199567 sull’igiene delle carni:
 Modifica di un’espressione (art. 9, 30, 33, 38, 40, all. 1.2, 1.3) :
 ...
 Art. 4 cpv. 6 lett. b
@@ -1240,35 +1361,36 @@ Allegato 1.1 cifre 9 e 10
 ...
 Disposizioni transitorie della modifica del 23 giugno 2004
 ...
-
-36
-37
-
-[RU 1993 920, 1996 1215 n. II, 1998 1575 all. n. 2, 1999 1523 all. n. 2, 2001 259 n. II
-1337 all. n. 4 , 2002 4325 art. 5]
-[RU 1995 1666, 1998 1575, 1999 1523, 2003 4955 art. 5, 2004 4057 all. 3 n. 2.
-RU 2005 5493 all. n. I]
-
-17
-
-916.441.22
-
-Agricoltura
-
-2. Ordinanza tecnica sui rifiuti, del 10 dicembre 199038:
+2. Ordinanza tecnica sui rifiuti, del 10 dicembre 199068:
 Art. 16 cpv. 2
 ...
 Art. 30
 ...
 Art. 32 cpv. 2, lett. d
 ...
+
+66
+67
+68
+
+[RU 1993 920, 1996 1215 n. II, 1998 1575 all. n. 2, 1999 1523 all. n. 2, 2001 259 n. II
+1337 all. n. 4 , 2002 4325 art. 5]
+[RU 1995 1666, 1998 1575, 1999 1523, 2003 4955 art. 5, 2004 4057 all. 3 n. 2.
+RU 2005 5493 all. n. I]
+RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+19
+
+916.441.22
 Art. 44
+
+Agricoltura
 
 Disposizioni transitorie
 
 1 Fino al 31 dicembre 2007, ai suini possono essere somministrati alimenti liquidi
 
-contenenti proteine di origine suina (art. 18 cpv. 1 e 20 cpv. 1 lett. b).39
+contenenti proteine di origine suina (art. 18 cpv. 1 e 20 cpv. 1 lett. b).69
 2 Entro
 
 il 31 dicembre 2004, devono essere rilasciate nuove autorizzazioni
@@ -1281,25 +1403,32 @@ entro il 31 gennaio dell’anno successivo (art. 28 cpv. 4).
 d’eliminazione esistenti devono adeguarsi alle prescrizioni concernenti le schede
 d’accompagnamento (art. 11 cpv. 2–5) e i requisiti degli impianti (art. 24), nonché
 alle disposizioni in materia di autocontrollo (art. 33).
+4 Dopo l’entrata in vigore della modifica del 7 marzo 200870 gli impianti in cui si
+
+producono alimenti liquidi devono essere adeguati ai requisiti edilizi (all. 2 cifra
+241) entro 12 mesi, gli impianti di produzione di biogas e di compostaggio entro
+24 mesi.71
 Art. 45
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2004.
 
-38
-39
+69
+70
+71
 
-18
+20
 
-RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
+RU 2008 1189
+Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-Allegato 140
+Allegato 172
 (art. 10, 11 e 21)
 
 Prescrizioni per la raccolta, l’immagazzinamento
@@ -1353,12 +1482,12 @@ un determinato sottoprodotto di origine animale trasformato.
 I contenitori per sottoprodotti di origine animale non possono essere usati
 per carcasse di animali e prodotti della macellazione destinati ad essere utilizzati come derrate alimentari.
 
-40
+72
 
-Aggiornato giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 
-19
+21
 
 916.441.22
 
@@ -1411,7 +1540,7 @@ d. peso del materiale;
 e. uso previsto;
 f. nome, indirizzo e numero di controllo dello stabilimento di destinazione.
 
-20
+22
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -1474,14 +1603,14 @@ l’intrusione di uccelli e roditori come pure per combattere gli insetti.
 I centri di raccolta devono disporre di un sistema di evacuazione delle acque
 reflue igienicamente ineccepibile.
 
-21
+23
 
 916.441.22
 
 Agricoltura
 
-Allegato 2
-(art. 24)
+Allegato 273
+(art. 18c e 24)
 
 Requisiti degli impianti di eliminazione dei
 sottoprodotti di origine animale
@@ -1538,7 +1667,11 @@ materiale di origine animale. I dispositivi per il pretrattamento consistono in
 sistemi in grado di garantire che le particelle solide nelle acque reflue non
 abbiano dimensioni superiori ad 1 mm (= lunghezza dei lati).
 
-22
+73
+
+24
+
+Aggiornato dal n. II dell'O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -1600,7 +1733,7 @@ corpi di animali infetti.
 Le acque reflue provenienti dalla zona «sporca» dell’impianto devono poter
 essere raccolte e, in caso di epizoozia, sterilizzate.
 
-23
+25
 
 916.441.22
 
@@ -1614,13 +1747,13 @@ Requisiti degli impianti di incenerimento
 
 I sottoprodotti di origine animale devono essere inceneriti in modo che i resti
 possano venir eliminati conformemente all’ordinanza tecnica sui rifiuti, del
-10 dicembre 199041.
+10 dicembre 199074.
 
 222
 
 Dal profilo edilizio, tecnico e gestionale, gli impianti devono essere concepiti in modo da evitare la propagazione di agenti patogeni; per il resto essi
 sono disciplinati dagli articoli 38–42 dell’ordinanza tecnica sui rifiuti, del
-10 dicembre 199042 e dall’ordinanza del 16 dicembre 1985 contro l’inquinamento atmosferico.
+10 dicembre 1990 e dall’ordinanza del 16 dicembre 1985 contro l’inquinamento atmosferico.
 
 23
 
@@ -1630,38 +1763,56 @@ impianti di compostaggio
 231
 
 Devono essere soddisfatti i requisiti di cui agli articoli 43–45 dell’ordinanza
-tecnica sui rifiuti, del 10 dicembre 1990, come pure quelli di cui all’allegato
-4.5 dell’ordinanza del 9 giugno 198643 sulle sostanze. Inoltre, sono determinanti le direttive e le raccomandazioni concernenti i concimi a base di rifiuti
-emanate dalle competenti stazioni di ricerche Agroscope.
+tecnica del 10 dicembre 199075 sui rifiuti e quelli di cui all’allegato 2.6
+dell’ordinanza del 18 maggio 200576 concernente la riduzione dei rischi inerenti ai prodotti chimici.
 
 232
 
-I requisiti generali di cui alla cifra 1 non si applicano agli impianti di produzione di biogas e agli impianti di compostaggio che trasformano pelli, pelami, pellicce, corna, setole, piume o peli della categoria 3. Una contaminazione del prodotto finito va evitata mediante provvedimenti di tipo edilizio o
-gestionale.
+I requisiti generali di cui alla cifra 1 non si applicano agli impianti di produzione di biogas e agli impianti di compostaggio che trasformano pelli, pelami, pellicce, corna, setole, piume o peli della categoria 3 o prodotti del
+metabolismo. Una contaminazione del prodotto finito deve essere evitata
+mediante provvedimenti di tipo edilizio o gestionale.
 
 233
 
 L’Ufficio federale può prescrivere agli impianti delle capacità e quantità
 minime.
 
-41
-42
-43
-
 24
 
+Requisiti degli impianti sulla cui area si trova un’azienda
+di allevamento di animali
+
+241
+
+Se sulla stessa area di un impianto si trova un’azienda di allevamento di
+animali da reddito, nelle vie di accesso e di uscita occorre adottare provvedimenti edilizi e gestionali atti a separare il settore appartenente all’azienda.
+
+242
+
+Gli animali da reddito non possono venire in contatto né direttamente né
+indirettamente con i veicoli e i contenitori usati per il trasporto di sottoprodotti di origine animale greggi.
+
+243
+
+È consentito il trasporto della merce igienizzata secondo l’allegato 4
+cifre 12, 342 o 39a al settore della produzione di energia o di alimenti per
+animali tramite un sistema chiuso di condotte o tubi.
+
+74
+75
+76
+
+26
+
 RS 814.600
 RS 814.600
-[RU 1986 1254, 1988 911, 1989 270 2420, 1991 1981 2653, 1992 364 1749, 1994 678,
-1995 1491 art. 440 n. 2 4425 all. 1 n. II 14 5505, 1997 697, 1998 2009 2863 all. 5 n. 3,
-1999 39 1362 2045 all. 2 n. 3, 2000 703 II9 1949 art. 22 cpv. 2, 2001 522 all. n. 2 1758
-3294 II6, 2003 940 1345 5421 II2, 2004 3209 4037 I7. RU 2005 2695 I1]
+RS 814.81
 
 Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-Allegato 344
-(art. 24)
+Allegato 377
+(art. 18c e 24)
 
 Prescrizioni per l’esercizio degli impianti di eliminazione dei
 sottoprodotti di origine animale
@@ -1719,12 +1870,12 @@ trattamento termico o raccolto e sottoposto a nuova trasformazione.
 I prodotti trasformati devono essere eliminati in modo da impedirne la
 ricontaminazione.
 
-44
+77
 
-Aggiornato giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell'O
+del 7 mar. 2008 (RU 2008 1189).
 
-25
+27
 
 916.441.22
 
@@ -1783,17 +1934,17 @@ odori.
 33
 
 I requisiti di cui alla cifra 13 non si applicano agli impianti di produzione di
-biogas e agli impianti di compostaggio che trasformano pelli, pelami, pellicce, corna, setole, piume o peli della categoria 3. Una contaminazione del
-prodotto finito va evitata mediante provvedimenti di tipo edilizio o gestionale.
+biogas e agli impianti di compostaggio che trasformano pelli, pelami, pellicce, corna, setole, piume o peli della categoria 3 o prodotti del metabolismo.
+Una contaminazione del prodotto finito deve essere evitata mediante provvedimenti di tipo edilizio o gestionale.
 
-26
-
-916.441.22
+28
 
 Eliminazione dei sottoprodotti di origine animale
 
-Allegato 445
-(art. 12–15, 18a, 20 e 21 cpv. 1 e 1bis)
+916.441.22
+
+Allegato 478
+(art. 12–15, 18a, 18c, 20 e 21 cpv. 1 e 1bis)
 
 Metodi di trasformazione dei sottoprodotti di origine animale
 1
@@ -1849,12 +2000,12 @@ Il grasso di mammiferi deve essere scaldato a 133 °C per 20 minuti.
 I grassi fusi di ruminanti devono essere purificati in modo che le impurità
 insolubili residue totali non superino lo 0,15 percento in peso.
 
-45
+78
 
-Aggiornato giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell'O del
+7 mar. 2008 (RU 2008 1189).
 
-27
+29
 
 916.441.22
 313
@@ -1882,8 +2033,7 @@ della massa.
 
 323
 
-Gli articoli da masticare per animali devono essere sottoposti, durante la
-trasformazione, a un trattamento termico in grado di distruggere gli organismi patogeni.
+Gli articoli da masticare per animali devono essere sottoposti a un trattamento in grado di distruggere gli organismi patogeni.
 
 33
 
@@ -1898,23 +2048,59 @@ se prima della loro trasformazione ulteriore sono stati sottoposti per almeno
 34
 
 Valorizzazione in impianti di produzione di biogas e
-in impianti di compostaggio
-Prima o durante la valorizzazione in un impianto di produzione di biogas o
-di compostaggio, il materiale della categoria 3 deve essere sottoposto a sterilizzazione a pressione conformemente alla cifra 12. Fanno eccezione pelli,
-pelami, pellicce, zoccoli, corna, setole, piume e peli, se prima o durante la
-fermentazione o il compostaggio, sotto forma di particelle di 12 mm al massimo sono stati sottoposti per almeno 1 ora a trattamento termico con una
-temperatura al centro della massa di 70 °C. Per le piume è ammessa anche
-una calcinatura con calce spenta ad una concentrazione del 2–5 percento.
-Possono essere autorizzati anche altri metodi di trasformazione di cui sia
-provata un’efficacia igienica equiparabile.
+di compostaggio
 
-28
+341
+
+Prima o durante la valorizzazione in un impianto di produzione di biogas o
+di compostaggio, il materiale della categoria 3 deve essere sottoposto a sterilizzazione a pressione conformemente alla cifra 12.
+
+342
+
+È escluso dall’obbligo di sterilizzazione a pressione il materiale della categoria 3 che fermenta in un impianto di depurazione e successivamente viene
+portato all’incenerimento mediante un sistema chiuso.
+
+343
+
+Pelli, pelami, pellicce, zoccoli, corna, setole, piume e peli, i resti alimentari
+provenienti dalla Svizzera e i prodotti di cui all’articolo 6 lettera e sono
+esclusi dall’obbligo di sterilizzazione a pressione se prima o durante la fermentazione o il compostaggio sono stati sottoposti per almeno un’ora, sotto
+forma di particelle di 12 mm al massimo, a un trattamento termico con una
+temperatura interna di 70 °C.
+
+30
 
 Eliminazione dei sottoprodotti di origine animale
 
-35
-
 916.441.22
+
+344
+
+Per i resti alimentari è ammesso, al posto del trattamento termico di cui alla
+cifra 343, un processo di fermentazione termofilo a 53 °C per una durata di
+almeno 24 ore.
+
+345
+
+Per le piume è anche ammessa, al posto del trattamento termico di cui alla
+cifra 343, una calcinatura con calce spenta ad una concentrazione del 2–5
+per cento.
+
+346
+
+Possono essere autorizzati anche altri metodi di trasformazione, purché la
+loro efficacia igienica sia equivalente. La prova comprende una valutazione
+del rischio relativa al pericolo costituito dalle materie prime, una definizione
+delle condizioni di trasformazione e una validazione attestante che viene
+raggiunta la seguente riduzione complessiva del rischio:
+a. in caso di processi termici e chimici, una riduzione di 5 unità log10 per i
+batteri non sporigeni e i virus non termoresistenti nonché una riduzione
+di 3 unità log10 per i virus termoresistenti, qualora questi ultimi siano
+risultati essere un pericolo rilevante;
+b. in caso di processi chimici, una riduzione di 3 unità log10 per gli stadi di
+parassiti in grado di sopravvivere.
+
+35
 
 Gelatina
 La gelatina deve essere prodotta mediante un processo tale da assicurare che
@@ -1939,7 +2125,16 @@ a. esposizione dei materiali a un pH superiore a 11 per più di 3 ore a una
 temperatura superiore a 80 °C e successivamente ad un trattamento
 termico di oltre 140 °C per 30 minuti a una pressione maggiore di 3,6
 bar; oppure
-b. esposizione dei materiali a un pH compreso tra 1 e 2, poi a un pH superiore a 11, seguita da un trattamento termico a una temperatura di
+
+31
+
+916.441.22
+
+Agricoltura
+
+b.
+
+esposizione dei materiali a un pH compreso tra 1 e 2, poi a un pH superiore a 11, seguita da un trattamento termico a una temperatura di
 140 °C per 30 minuti a una pressione di 3 bar.
 
 37
@@ -1963,12 +2158,6 @@ d’ingresso da 65 °C a 325 °C e una temperatura di uscita compresa fra
 Se il fosfato bicalcico viene ottenuto da ossa sgrassate, queste ultime devono
 essere state dichiarate commestibili dal controllo delle carni.
 
-29
-
-916.441.22
-
-Agricoltura
-
 38
 
 Fosfato tricalcico
@@ -1989,13 +2178,23 @@ Questi prodotti devono essere fabbricati mediante un metodo che garantisca
 il rispetto delle seguenti norme microbiologiche:
 a. Clostridium perfringens: assenza in 1 g (campioni di materiale prelevati
 direttamente dopo il trattamento termico);
-b. Salmonella spp.: assenza in 25 g: n=5, c=0, m=0, M=0 (campioni di
+
+32
+
+Eliminazione dei sottoprodotti di origine animale
+
+b.
+c.
+
+39a
+
+916.441.22
+
+Salmonella spp.: assenza in 25 g: n=5, c=0, m=0, M=0 (campioni di
 materiale prelevati durante o al termine dell’immagazzinamento presso
 l’azienda di trasformazione);
-c. Enterobacteriaceae: n=5, c=2, m=10, M=300 in 1 g (campioni di materiale prelevati durante o al termine dell’immagazzinamento presso
+Enterobacteriaceae: n=5, c=2, m=10, M=300 in 1 g (campioni di materiale prelevati durante o al termine dell’immagazzinamento presso
 l’azienda di trasformazione).
-
-30
 
 n
 m
@@ -2022,9 +2221,15 @@ numero di campioni nei quali il contenuto batterico può essere compreso fra
 m e M; il campione è ancora considerato accettabile se il numero di batteri
 contenuto negli altri campioni è uguale o inferiore a m.
 
-Eliminazione dei sottoprodotti di origine animale
+Resti alimentari destinati all’alimentazione animale
+I resti alimentari utilizzati come alimenti per animali devono essere sottoposti a un trattamento la cui efficacia corrisponda a quella di un riscaldamento a temperatura di ebollizione per almeno 20 minuti.
+
+33
 
 916.441.22
+
+Agricoltura
+
 Allegato 5
 (art. 16 cpv. 2)
 
@@ -2063,7 +2268,7 @@ freatico ed essere ricoperti con uno strato di terra di almeno 1,2 m.
 
 Se vengono sotterrate grandi quantità di corpi di animali, il luogo deve
 essere scelto negli altri ambiti designati dal Cantone secondo l’articolo 29
-capoverso 1 dell’ordinanza del 28 ottobre 199846 sulla protezione delle
+capoverso 1 dell’ordinanza del 28 ottobre 199879 sulla protezione delle
 acque. Il luogo deve essere recintato durante due anni e non può essere utilizzato.
 
 23
@@ -2071,16 +2276,15 @@ acque. Il luogo deve essere recintato durante due anni e non può essere utilizz
 I cimiteri per animali devono essere recintati o delimitati adeguatamente in
 altro modo dall’ambiente circostante.
 
-46
+79
+
+34
 
 RS 814.201
 
-31
+Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-
-Agricoltura
-
 Allegato 6
 (art. 33 cpv. 4)
 
@@ -2115,4 +2319,10 @@ Le prescrizioni necessarie per la sicurezza dell’eliminazione devono essere
 note ai collaboratori. Il responsabile dello stabilimento deve applicarle e
 verificarne l’adempimento.
 
-32
+35
+
+916.441.22
+
+36
+
+Agricoltura
