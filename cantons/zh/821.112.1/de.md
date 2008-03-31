@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.1"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2001 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich"
 lang: "de"
-version: "2001-11-01"
-source: "https://www.lexfind.ch/tolv/125533/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/125536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22490"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer der in Ziffern III und IV aufgeführten Betriebe und
 Betriebsteile. Ausgenommen sind:
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -68,12 +68,12 @@ und der anschliessenden Publikation im Amtsblatt5 auf den Ersten des
 darauf folgenden Monats in Kraft6 und gilt, unter Vorbehalt der Artikel
 17 und 18 des Bundesgesetzes über die Allgemeinverbindlicherklärung
 von Gesamtarbeitsverträgen vom 28. September 19563, analog zum
-Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 20058.
+Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 20058, 9.
 
 1
 
 OS 56, 805.
-821.112.
+LS 821.112.
 3 SR 221.215.311.
 4 Vom Bund genehmigt am 5. Oktober 2001.
 5 Publiziert im Amtsblatt Nr. 42 vom 19. Oktober 2001, Seite 1267.
@@ -81,6 +81,7 @@ OS 56, 805.
 7 Die allgemein verbindlich erklärten Bestimmungen des Gesamtarbeitsvertrages vom 31. März 1999 können bei der Kantonalen Drucksachen- und
 Materialzentrale (KDMZ), Räffelstrasse 32, 8090 Zürich, bezogen werden.
 8 Verlängert bis 31. März 2008 (OS 62, 107).
+9 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
 2
