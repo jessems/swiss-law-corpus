@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "322"
 title: "Verordnung über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/322-055.html"
+version: "2008-04-01"
+source: "https://zh.odat.ch/cc/322-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22826"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -266,7 +266,7 @@ Die Jugendstaatsanwaltschaft bezeichnet jene Untersuchungen, die gestützt auf A
 
 ###### § 31 Mediationsverfahren
 
-<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen, denen Aufträge für Mediationsverfahren im Sinne von Art. 8 JStG[^5] erteilt werden können.
+<sup>1</sup> Die Jugendstaatsanwaltschaft bezeichnet die Organisationen und Personen nach § 1 Abs. 2 Satz 2 der Verordnung über die Strafmediation[^6], denen Aufträge für Mediationsverfahren im Sinne von Art. 8 JStG[^5] erteilt werden können.[^7]
 
 <sup>2</sup> Sie erlässt die nötigen Weisungen.
 
@@ -294,7 +294,7 @@ Ziele des Vollzugs von Schutzmassnahmen und Strafen sind die Vermeidung von Rüc
 
 ###### § 35 Bemessung und Auflage
 
-<sup>1</sup> Die Bemessung der Kosten und Gebühren erfolgt auf Grund von § 388 StPO[^4] und der Verordnung über die Gebühren- und Kostenansätze im Jugendstrafverfahren vom 1. Dezember 1993[^6].
+<sup>1</sup> Die Bemessung der Kosten und Gebühren erfolgt auf Grund von § 388 StPO[^4] und der Verordnung über die Gebühren- und Kostenansätze im Jugendstrafverfahren vom 1. Dezember 1993[^8].
 
 <sup>2</sup> Bei Anordnungen nach § 380 StPO[^4] werden Auslagen, die keine Vollzugskosten sind, insbesondere die Kosten der amtlichen Verteidigung und der Gutachten, als Untersuchungskosten behandelt.
 
@@ -361,4 +361,6 @@ Die Kostenrechnungen für Haft, Freiheitsentzug und persönliche Leistung sowie 
 [^3]: LS 331.
 [^4]: LS 321.
 [^5]: SR 311.1.
-[^6]: LS 322.1.
+[^6]: LS 321.6.
+[^7]: Fassung gemäss RRB vom 5. März 2008 (OS 63, 106; ABl 2008, 410). In Kraft seit 1. April 2008.
+[^8]: LS 322.1.
