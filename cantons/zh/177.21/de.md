@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.21"
 title: "Statuten der Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127201/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/127205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22727"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ steht, das Arbeitsverhältnis11 aufgelöst wird oder der Lohn11 die Höhe Versic
 des minimalen Lohnes11 gemäss BVG3 voraussichtlich für längere Zeit
 unterschreitet.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 1
 
@@ -149,7 +149,7 @@ vollziehen, wenn die dienstlichen Verhältnisse es zulassen.
 3 Austritte aus der Versicherungskasse ab vollendetem 60. Altersjahr werden immer als Altersrücktritte behandelt. Die Geltendmachung
 einer Freizügigkeitsleistung ist ausgeschlossen.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 3
 
@@ -269,7 +269,7 @@ wird für jeden Monat vor dem 63. Altersjahr um 1/6% gekürzt.
 2 Bei Entlassung nach dem vollendeten 63. Altersjahr wird die
 Altersrente gemäss § 15 berechnet.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 5
 
@@ -359,7 +359,7 @@ Erwerbs60% des letzten versicherten Lohnes11.
 
 invalidenrente
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 7
 
@@ -441,7 +441,7 @@ Mitteilung, wird die Rente entsprechend dem mutmasslichen Verdienst gekürzt ode
 geführt, kann die Versicherungskasse die Leistungen herabsetzen,
 entziehen oder verweigern.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 9
 
@@ -530,7 +530,7 @@ Anspruch bis zum Abschluss der Ausbildung, längstens bis zur Vollendung des 25.
 § 40.11 Verstirbt eine versicherte Person, ohne dass die Versiche- Vorausrungskasse Alters-, Hinterbliebenen- oder Invalidenleistungen bzw. setzungen
 Leistungen wegen unverschuldeter Entlassung erbringen musste, wird und Höhe
 eine Todesfallsumme von 120% des letzten versicherten Lohnes, höchstens aber das Sparguthaben im Zeitpunkt des Todes ausgerichtet.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 11
 
@@ -611,7 +611,7 @@ Vorbezug.
 § 47.14 1 Die versicherte Person kann den vorbezogenen Betrag Rückzahlung
 jederzeit bis zum erklärten Altersrücktritt zurückzahlen. Die Rückzahlung kann in einem Betrag oder in mehreren Teilbeträgen erfolgen.
 Eine Teilrückzahlung hat mindestens Fr. 20 000 zu betragen.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 13
 
@@ -697,7 +697,7 @@ der einfachen Mindestaltersrente der AHV beträgt, wird die Rente
 durch eine Kapitalabfindung ausgekauft.
 2 Unter besonderen Umständen kann der Rentenauskauf in weiteren Fällen bewilligt werden.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 15
 
@@ -780,141 +780,137 @@ c. den Beiträgen und freiwilligen Einmaleinlagen der Gemeinden
 und angeschlossenen Unternehmen,
 d. den Erträgen der angelegten Kapitalien.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 17
 
 177.21
-Beiträge der
-Versicherten
-
-§ 63.
 
 Statuten der Versicherungskasse für das Staatspersonal
-1
 
-Alter
-
-Die Versicherten leisten folgende Beiträge:11
-Beiträge in % des versicherten Lohnes
-Sparanteil
-Risikoanteil
-Total
-
-ab 24 bis unter 28
-4,4
-1,2
-5,6
-ab 28 bis unter 33
-5,2
-1,2
-6,4
-ab 33 bis unter 38
-6,0
-1,2
-7,2
-ab 38 bis unter 43
-7,2
-1,2
-8,4
-ab 43 bis unter 53
-8,0
-1,2
-9,2
-ab 53 bis unter 63
-8,4
-1,2
-9,6
-ab 63 bis 65
-9,0
-–
-9,0
-2 Die Risikoversicherten leisten einen Beitrag von 0,8% des versicherten Jahreslohnes.11
-3 Die Beitragspflicht erlischt mit dem Ende desjenigen Monats, in
-welchem der Rücktritt erfolgt oder der Tod eintritt, spätestens jedoch
-mit dem Ende des Monats, in welchem das 65. Altersjahr vollendet
-wird.
-4 Die Beiträge werden in zwölf monatlichen Teilbeträgen vom
-Lohn abgezogen.11
 Beiträge
-des Staates
+a. Im Allgemeinen
 
-§ 64.
-Alter
+§ 63.19 1 Die Beiträge der Versicherten und des Staates setzen sich
+aus je einem Sparanteil und einem Risikoanteil zusammen.
+2 Die Beiträge der Versicherten werden in zwölf monatlichen Teilbeträgen vom Lohn abgezogen.
+3 Die Beitragspflicht der Versicherten und des Staates erlischt mit
+dem Ende desjenigen Monats, in welchem der Rücktritt des Versicherten erfolgt oder sein Tod eintritt, spätestens jedoch mit dem Ende des
+Monats, in welchem er das 65. Altersjahr vollendet.
+
+b. Sparanteil
+
+§ 64.19
+beiträge:
+
+c. Risikoanteil
+
+Die Versicherten und der Staat leisten folgende Spar-
+
+Alter der Versicherten
+
+Sparbeiträge in % des versicherten Lohnes
+Versicherte
+Staat
+
+ab 24 bis unter 28
+ab 28 bis unter 33
+ab 33 bis unter 38
+ab 38 bis unter 43
+ab 43 bis unter 53
+ab 53 bis unter 63
+ab 63 bis 65
+
+4,4
+5,2
+6,0
+7,2
+8,0
+8,4
+9,0
+
+§ 64 a.18
+beiträge:
 
 1
 
-Der Staat leistet folgende Beiträge:11
-Beiträge in % des versicherten Lohnes
-Sparanteil
-Risikoanteil
-Total
+Die Versicherten und der Staat leisten folgende Risiko-
 
-ab 24 bis unter 28
+Ausgaben in % der
+planmässigen Einnahmen
+
+a.
+b.
+c.
+d.
+e.
+f.
+
 6,6
-1,8
-8,4
-ab 28 bis unter 33
 7,8
-1,8
-9,6
-ab 33 bis unter 38
 9,0
-1,8
 10,8
-ab 38 bis unter 43
-10,8
-1,8
-12,6
-ab 43 bis unter 53
 12,0
-1,8
-13,8
-ab 53 bis unter 63
 12,6
-1,8
-14,4
-ab 63 bis 65
 9,0
-–
-9,0
-2 Der Staat leistet für die Risikoversicherten einen Beitrag von
-1,2% des versicherten Jahreslohnes.11
-3 Die Beitragspflicht des Staates beginnt und endet mit der Beitragspflicht der versicherten Person.
-Verwendung der
-Kapitalerträge
 
-§ 65. 1 Die Erträge auf den angelegten Kapitalien dienen in erster
-Linie der Verzinsung der Sparguthaben und der technischen Verzinsung des Deckungskapitals der laufenden Renten.
-2 Verbleibende Ertragsüberschüsse werden nach folgenden Prioritäten verwendet:
-a. Zur Erhöhung des Zinssatzes auf den Sparguthaben, falls dies auf
-Grund der Überprüfung der zu erwartenden Altersleistungen
-notwendig ist.
+Risikobeiträge in % des versicherten Lohnes
+Versicherte
+Staat
+
+90 und mehr
+1,20
+1,80
+85–89,9
+1,14
+1,71
+80–84,9
+1,08
+1,62
+70–79,9
+0,98
+1,47
+60–69,9
+0,92
+1,38
+unter 60
+0,84
+1,26
+2 Die Risikoversicherten gemäss § 48 leisten einen Beitrag von
+0,8% des versicherten Jahreslohnes. Der Staat leistet für sie einen
+Beitrag von 1,2% des versicherten Jahreslohnes.
+3 Die Risikobeiträge gemäss Abs. 1 werden jährlich auf Grund des
+Ergebnisses der tatsächlichen Schadenentwicklung bei den Invalidenund Hinterbliebenenleistungen der aktiven Versicherten festgelegt.
+4 Für die Ermittlung des Ergebnisses werden die planmässigen Einnahmen den Ausgaben der Risikoversicherung gegenüber gestellt. Die
+planmässigen Einnahmen setzen sich aus den Risikobeiträgen, berechnet nach den Höchstbeiträgen gemäss Abs. 1 lit. a, und dem Sparguthaben der verstorbenen aktiven Versicherten der vergangenen drei
+Jahre zusammen. Die Ausgaben bestehen aus dem Deckungskapital
 
 18
 
 Statuten der Versicherungskasse für das Staatspersonal
 
-b.
-c.
-d.
-
-e.11
-
-f.10
-
 177.21
 
-Zur Dotierung der technischen Rückstellungen, insbesondere der
+der neu entstandenen Invaliden- und Hinterbliebenenleistungen, dem
+Deckungskapital der Sparbeitragsbefreiung, den Kapitalleistungen
+und dem Saldo der Veränderungen von Rückstellungen für die Risiken
+im gleichen Zeitraum.
+§ 65. 1 Die Erträge auf den angelegten Kapitalien dienen in erster Verwendung der
+Linie der Verzinsung der Sparguthaben und der technischen Ver- Kapitalerträge
+zinsung des Deckungskapitals der laufenden Renten.
+2 Verbleibende Ertragsüberschüsse werden nach folgenden Prioritäten verwendet:
+a. Zur Erhöhung des Zinssatzes auf den Sparguthaben, falls dies auf
+Grund der Überprüfung der zu erwartenden Altersleistungen
+notwendig ist.
+b. Zur Dotierung der technischen Rückstellungen, insbesondere der
 Rückstellung für die Zunahme der Lebenserwartung.
-Zur Verminderung eines versicherungstechnischen Fehlbetrags.
-Zur Errichtung einer Schwankungsreserve für die Kapitalanlagen. Die Höhe dieser Reserve wird auf Grund der Risikostruktur
+c. Zur Verminderung eines versicherungstechnischen Fehlbetrags.
+d. Zur Errichtung einer Schwankungsreserve für die Kapitalanlagen. Die Höhe dieser Reserve wird auf Grund der Risikostruktur
 des Anlageportefeuilles festgelegt.
-Zur Errichtung einer Reserve für die Verzinsung der Sparguthaben. Die maximale Höhe dieser Reserve wird vom Experten
+e.11 Zur Errichtung einer Reserve für die Verzinsung der Sparguthaben. Die maximale Höhe dieser Reserve wird vom Experten
 für berufliche Vorsorge festgelegt.
-Zur zusätzlichen Verzinsung der Sparguthaben und zur Erhöhung
+f.10 Zur zusätzlichen Verzinsung der Sparguthaben und zur Erhöhung
 der laufenden Renten.
-
 § 65 a.11 1 Der Regierungsrat kann beschliessen, dass die Sparbei- Beitragsträge und die Risikobeiträge des Staates und der angeschlossenen übernahme
 Arbeitgeber sowie der Versicherten gemäss §§ 63 und 64 ganz oder
 teilweise von der Versicherungskasse übernommen werden, wenn
@@ -928,16 +924,8 @@ müssen bis zum Höchstansatz gemäss Empfehlung des InvestmentControllers dotie
 c. Der Deckungsgrad der Versicherungskasse darf nicht unter 100%
 fallen.
 d. Die Zulagen auf den laufenden Renten müssen durch versicherungsmässige Rückstellungen vollständig gedeckt sein.
-2 Der Staat und die angeschlossenen Arbeitgeber einerseits und die
-versicherten Personen anderseits sind durch die Übernahme nach
-Massgabe ihres Beitragsaufkommens gleichermassen zu entlasten.
-3 Über die Übernahme der Beiträge wird nach Vorliegen des Jahresergebnisses des Vorjahres auf Grund einer Beurteilung der finanziellen Lage der Versicherungskasse beschlossen. Die Übernahme darf
-nur mit dem Einverständnis des Experten für berufliche Vorsorge beschlossen werden.
-§ 66. 1 Der Überbrückungszuschuss an Invalidenrentner im Sinne Finanzierung
-von § 23 geht bis zum AHV-Rücktrittsalter zu Lasten der Versiche- des Überbrückungsrungskasse.
-zuschusses
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 19
 
@@ -945,6 +933,17 @@ zuschusses
 
 Statuten der Versicherungskasse für das Staatspersonal
 
+2 Der Staat und die angeschlossenen Arbeitgeber einerseits und die
+versicherten Personen anderseits sind durch die Übernahme nach
+Massgabe ihres Beitragsaufkommens gleichermassen zu entlasten.
+3 Über die Übernahme der Beiträge wird nach Vorliegen des Jahresergebnisses des Vorjahres auf Grund einer Beurteilung der finanziellen Lage der Versicherungskasse beschlossen. Die Übernahme darf
+nur mit dem Einverständnis des Experten für berufliche Vorsorge beschlossen werden.
+
+Finanzierung
+des Überbrückungszuschusses
+
+§ 66. 1 Der Überbrückungszuschuss an Invalidenrentner im Sinne
+von § 23 geht bis zum AHV-Rücktrittsalter zu Lasten der Versicherungskasse.
 2 Der Überbrückungszuschuss an Altersrentner im Sinne von § 17
 wird von der versicherten Person und vom Staat im Verhältnis von
 1 : 1,5 finanziert.
@@ -980,18 +979,18 @@ Alter 63 abbezahlt ist. Die monatlichen Raten werden durch den Staat
 vom Lohn abgezogen.11
 3 Die versicherten Personen sind berechtigt, Einlagen zur Erhöhung des Sparguthabens zu leisten. Das Sparguthaben darf dadurch
 die Ansätze gemäss Tabelle im Anhang nicht übersteigen. Die Einlagen sind in einem Betrag zu entrichten.
+20
+
+Statuten der Versicherungskasse für das Staatspersonal
+
+177.21
+
 4 Hat eine versicherte Person auf einen Zeitpunkt vor dem 63. Altersjahr den Altersrücktritt erklärt oder ist sie auf einen solchen Zeitpunkt altershalber entlassen worden, kann sie eine Einlage in der
 Höhe leisten, dass sie die gleiche Altersrente erhält, die sie im Rücktrittsalter 63 erhalten hätte.
 5 Eine versicherte Person, die einen Vorbezug für Wohneigentumsförderung getätigt hat, kann eine freiwillige Einlage gemäss Abs. 2–4
 erst leisten, wenn der Vorbezug zurückbezahlt ist.
 6 In besonderen Fällen, namentlich im Rahmen von Sozialplänen,
 kann sich der Staat am Einkauf gemäss Abs. 2–4 beteiligen.
-
-20
-
-Statuten der Versicherungskasse für das Staatspersonal
-
-177.21
 
 § 70. 1 Zur Wahrung des langfristigen finanziellen Gleichgewichts Finanzielles
 sind ausreichende Schwankungsreserven und technische Rückstellun- Gleichgewicht
@@ -1017,18 +1016,8 @@ missionsmitglieder wird auf Antrag der Personalverbände gewählt,
 wobei die Angestellten von angeschlossenen Arbeitgebern angemessen
 zu berücksichtigen sind. Bei der Wahl der übrigen Mitglieder sind das
 Obergericht und die angeschlossenen Arbeitgeber zu berücksichtigen.
-§ 74. 1 Der Experte für berufliche Vorsorge darf nicht Versicher- Experte
-für berufliche
-ter der Versicherungskasse sein.
-Vorsorge
-2 Der Experte für berufliche Vorsorge begutachtet versicherungstechnische Fragen und prüft, ob
-a. die Versicherungskasse jederzeit Sicherheit dafür bietet, dass sie
-ihre Verpflichtungen erfüllen kann, namentlich durch Prüfung der
-versicherungstechnischen Bilanz,
-b. die statutarischen versicherungstechnischen Bestimmungen über
-die Leistungen und die Finanzierung den gesetzlichen Vorschriften
-entsprechen,
-1. 1. 08 - 59
+
+1. 4. 08 - 60
 
 21
 
@@ -1036,9 +1025,22 @@ entsprechen,
 
 Statuten der Versicherungskasse für das Staatspersonal
 
+Experte
+für berufliche
+Vorsorge
+
+§ 74. 1 Der Experte für berufliche Vorsorge darf nicht Versicherter der Versicherungskasse sein.
+2 Der Experte für berufliche Vorsorge begutachtet versicherungstechnische Fragen und prüft, ob
+a. die Versicherungskasse jederzeit Sicherheit dafür bietet, dass sie
+ihre Verpflichtungen erfüllen kann, namentlich durch Prüfung der
+versicherungstechnischen Bilanz,
+b. die statutarischen versicherungstechnischen Bestimmungen über
+die Leistungen und die Finanzierung den gesetzlichen Vorschriften
+entsprechen,
 c. Massnahmen ergriffen werden müssen, um das durchschnittliche
 Niveau der erwarteten Altersleistungen zu erhalten, namentlich
 durch Prüfung des Berichtes über die Entwicklung der Sparguthaben.
+
 Kontrollstelle
 
 § 75. Die kantonale Finanzkontrolle prüft jährlich die Geschäftsführung, das Rechnungswesen und die Vermögensanlagen der Versicherungskasse.
@@ -1068,9 +1070,18 @@ die Sondermassnahmen gemäss Art. 46 BVV 24.
 Zuständigkeiten
 
 § 79. 1 Der Regierungsrat ist zuständig für
-die Festsetzung des Koordinationsabzuges,
-die Genehmigung der versicherungstechnischen Grundlagen,
-die Genehmigung zur Beteiligung des Staates an Einmaleinlagen,
+a. die Festsetzung des Koordinationsabzuges,
+b.11 die Genehmigung der versicherungstechnischen Grundlagen,
+c. die Genehmigung zur Beteiligung des Staates an Einmaleinlagen,
+
+22
+
+Statuten der Versicherungskasse für das Staatspersonal
+
+177.21
+
+d.
+
 die Feststellung des Vorhandenseins und des Grades der Invalidität von Mitgliedern des Regierungsrates, des Obergerichts, des
 Verwaltungsgerichts, des Kassationsgerichts, des Sozialversicherungsgerichts und des Ombudsmannes,
 e. die Festsetzung der Zulagen auf Versicherungsleistungen,
@@ -1083,20 +1094,7 @@ i.
 den Erlass der Vollziehungsbestimmungen,
 j.
 die Verteilung von Ertragsüberschüssen,
-a.
-b.11
-c.
-d.
-
-22
-
-Statuten der Versicherungskasse für das Staatspersonal
-
-177.21
-
-k.
-
-die Festlegung der Massnahmen, falls dies zur Erhaltung der erwarteten Altersleistungen notwendig ist oder falls der Fehlbetrag
+k. die Festlegung der Massnahmen, falls dies zur Erhaltung der erwarteten Altersleistungen notwendig ist oder falls der Fehlbetrag
 gemäss § 70 Abs. 2 überschritten wird.
 2 Die Finanzdirektion ist zuständig für
 a. die Bewilligung von Ausnahmen von der Beitrittspflicht,
@@ -1106,33 +1104,41 @@ d. Einspracheentscheide,
 e. die Führung von Prozessen vor kantonalen und eidgenössischen
 Gerichten,
 f.11 die Festsetzung der Zinssätze für die Verzinsung der Sparguthaben, der Zusatzguthaben und der Verzugszinse sowie der Verzinsung der Vorbezüge,
-g. die Bewilligung des Rentenauskaufs.
+g. die Bewilligung des Rentenauskaufs,
+h.18 die jährliche Festsetzung der Risikobeiträge nach Massgabe von
+§ 64 a.
 3 Die Versicherungskasse ist zuständig für
 a. die Aufnahme von Personen in die Versicherungskasse,
 b. die Festsetzung der Versicherungsleistungen,
 c. die Festsetzung der Freizügigkeitsleistungen,
 d. die Information der Versicherten.
 
-VII. Rechtspflege
-§ 80. Gegen Entscheide der Kassenorgane kann jede betroffene Einsprache
-Person, die ein eigenes schützenswertes Interesse an der Aufhebung
-oder Änderung des Entscheides hat, innert 30 Tagen nach Zustellung
-des Entscheides bei der Finanzdirektion Einsprache erheben.
-
-VIII. Übergangs- und Schlussbestimmungen
-§ 81. 1 Diese Statuten finden keine Anwendung auf die vor dem Bisherige
-Inkrafttreten dieser Statuten eingetretenen Versicherungsfälle. Auf Rentenbezüger
-diese Versicherungsfälle finden diejenigen Statuten Anwendung, welche im Zeitpunkt des Versicherungsfalles in Kraft standen.
-2 Beim Tod von Invaliden- und Altersrentnern ist mit Bezug auf die
-Hinterbliebenenleistungen der Beginn der Invaliden- bzw. Altersrente
-der massgebliche Zeitpunkt.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 23
 
 177.21
 
 Statuten der Versicherungskasse für das Staatspersonal
+
+VII. Rechtspflege
+Einsprache
+
+§ 80. Gegen Entscheide der Kassenorgane kann jede betroffene
+Person, die ein eigenes schützenswertes Interesse an der Aufhebung
+oder Änderung des Entscheides hat, innert 30 Tagen nach Zustellung
+des Entscheides bei der Finanzdirektion Einsprache erheben.
+
+VIII. Übergangs- und Schlussbestimmungen
+Bisherige
+Rentenbezüger
+
+§ 81. 1 Diese Statuten finden keine Anwendung auf die vor dem
+Inkrafttreten dieser Statuten eingetretenen Versicherungsfälle. Auf
+diese Versicherungsfälle finden diejenigen Statuten Anwendung, welche im Zeitpunkt des Versicherungsfalles in Kraft standen.
+2 Beim Tod von Invaliden- und Altersrentnern ist mit Bezug auf die
+Hinterbliebenenleistungen der Beginn der Invaliden- bzw. Altersrente
+der massgebliche Zeitpunkt.
 
 Übergangsbestimmung
 für bisherige
@@ -1154,50 +1160,42 @@ Statuten.
 27. Januar 1988 ausgerichtet, falls diese höher ist als die nach den
 neuen Statuten berechnete. Generelle Lohnerhöhungen sowie Anstiege um insgesamt höchstens drei Erfahrungs- oder Leistungsstufen
 bis 31. Dezember 2004 werden in die Besitzstandrechnung gemäss Statuten vom 27. Januar 1988 eingebaut. Darüber hinausgehende Lohnerhöhungen werden aus der Besitzstandrechnung ausgeklammert.
-Änderungen des Beschäftigungsgrades auf 1. Januar 2000 oder später
-sowie freiwillige Einlagen zur Erhöhung des Sparguthabens auf 1. Januar 2000 oder später führen zur Aufhebung dieses Besitzstandes.11
-
-Übergangsbestimmung bei
-Herabsetzung
-der Umwandlungssätze
-
-§ 82 a.9 1 Auf 1. Januar 2002 wird jeder versicherten Person das
-am 31. Dezember 2001 vorhandene Sparguthaben nach folgender
-Tabelle erhöht:
-Alter im Zeitpunkt der Erhöhung
-
-Erhöhung in % des vorhandenen Sparguthabens
-
-ab 24 bis unter 28
-ab 28 bis unter 33
-ab 33 bis unter 38
-ab 38 bis unter 43
-ab 43 bis unter 48
-ab 48 bis unter 53
-ab 53 bis unter 58
-ab 58 bis unter 63
-ab 63
-
-1,0
-2,0
-3,0
-4,0
-5,0
-6,0
-7,0
-8,0
-8,4
-
 24
 
 Statuten der Versicherungskasse für das Staatspersonal
 
 177.21
 
+Änderungen des Beschäftigungsgrades auf 1. Januar 2000 oder später
+sowie freiwillige Einlagen zur Erhöhung des Sparguthabens auf 1. Januar 2000 oder später führen zur Aufhebung dieses Besitzstandes.11
+§ 82 a.9 1 Auf 1. Januar 2002 wird jeder versicherten Person das Übergangsam 31. Dezember 2001 vorhandene Sparguthaben nach folgender bestimmung bei
+Herabsetzung
+Tabelle erhöht:
+der UmwandAlter im Zeitpunkt der Erhöhung
+
+Erhöhung in % des vorhandenen Sparguthabens lungssätze
+
+ab 24 bis unter 28
+1,0
+ab 28 bis unter 33
+2,0
+ab 33 bis unter 38
+3,0
+ab 38 bis unter 43
+4,0
+ab 43 bis unter 48
+5,0
+ab 48 bis unter 53
+6,0
+ab 53 bis unter 58
+7,0
+ab 58 bis unter 63
+8,0
+ab 63
+8,4
 2 Vom 1. September 2001 bis 31. Dezember 2001 dürfen keine freiwilligen Einlagen gemäss § 69 geleistet werden, ausser die versicherte
 Person trete 2001 aus der Versicherungskasse aus oder werde 2001
 pensioniert.
-
 § 83. Die Altersnachzahlungen, resultierend aus Eintritten vor Übergangsdem 1. Januar 1989, richten sich nach den Statuten vom 8. März 1972. bestimmungen
 für die Altersnachzahlung
 
@@ -1214,7 +1212,18 @@ LS 177.201.
 6 Vom Kantonsrat genehmigt am 3. Februar 1997.
 7 Eingefügt durch RRB vom 23. September 1998 (OS 55, 60).
 8 In Kraft seit 1. Januar 2000 (OS 54, 129 und OS 55, 194).
-9 Eingefügt durch RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. September 2001.
+2
+
+1. 4. 08 - 60
+
+25
+
+177.21
+9
+
+Statuten der Versicherungskasse für das Staatspersonal
+
+Eingefügt durch RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. September 2001.
 10 Eingefügt durch RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. Januar
 2002.
 11 Fassung gemäss RRB vom 13. Juni 2001 (OS 57, 55). In Kraft seit 1. Januar
@@ -1231,11 +1240,12 @@ LS 177.201.
 In Kraft seit 1. Januar 2008.
 17 Fassung gemäss RRB vom 29. November 2006 (OS 62, 459; ABl 2006, 1696).
 In Kraft seit 1. Januar 2008.
-2
+18 Eingefügt durch RRB vom 24. Oktober 2007 (OS 63, 149; ABl 2007, 2018). In
+Kraft seit 1. April 2008.
+19 Fassung gemäss RRB vom 24. Oktober 2007 (OS 63, 149; ABl 2007, 2018). In
+Kraft seit 1. April 2008.
 
-1. 1. 08 - 59
-
-25
+26
 
 177.21
 
@@ -1349,4 +1359,6 @@ Höchstansatz
 
 Als Alter gilt die Differenz zwischen Kalenderjahr und Geburtsjahr.
 
-26
+1. 4. 08 - 60
+
+27
