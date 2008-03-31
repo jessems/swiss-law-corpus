@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für das Gipsergewerbe der Stadt Zürich"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/121698/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/121699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21986"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze 
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 1
 
@@ -52,10 +52,10 @@ V. Die allgemein verbindlich erklärten Bestimmungen gelten für
 alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer der in Ziffern III und IV aufgeführten Betriebe
 oder Betriebsteile. Ausgenommen sind:
-a) das kaufmännische Personal,
-b) Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
-c) Lehrlinge,
-d) Berufschauffeure.
+a. das kaufmännische Personal,
+b. Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
+c. Lehrlinge,
+d. Berufschauffeure.
 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
 unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
 VI. Die nachfolgenden, allgemein verbindlich erklärten Bestimmungen gelten auch für Arbeitgeber und Arbeitgeberinnen mit Sitz im
@@ -83,7 +83,7 @@ im Amtsblatt5 vollständig publiziert. In die Gesetzessammlung werden
 der Beschluss vollständig und die allgemein verbindlich erklärten Bestimmungen (Anhang) durch Verweis aufgenommen. Er tritt nach der
 Publikation auf den Ersten des darauf folgenden Monats in Kraft6 und
 gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom
-28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen3, bis 31. März 20058.
+28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen3, bis 31. März 20058, 9.
 
 1
 
@@ -96,8 +96,9 @@ SR 220.
 7 Die allgemein verbindlich erklärten Bestimmungen des Gesamtarbeitsvertrages vom 31. März 1999 können bei der Kantonalen Drucksachen- und
 Materialzentrale (KDMZ), Räffelstrasse 32, 8090 Zürich, bezogen werden.
 8 Verlängert bis 31. März 2008 (OS 62, 107).
+9 Verlängert bis 31. März 2009 (OS 63, 96).
 2
 
-1. 7. 07 - 57
+1. 4. 08 - 60
 
 3
