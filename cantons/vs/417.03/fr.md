@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "fr"
-version: "2001-11-01"
-source: "https://www.lexfind.ch/tolv/94303/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/94304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 fixant le traitement du personnel des écoles
 de formation professionnelle supérieure
 du 17 novembre 1988
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 41, chiffre 4 et 42 de la Constitution cantonale;
 vu les articles 93 et 94 de la loi du 4 juillet 1962 sur l'instruction publique;
@@ -24,15 +24,14 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Section 1: Dispositions générales
-Article premier3,4 Champ d'application
+Article premier3,4,5 Champ d'application
 1
 La présente loi fixe le plan de classement du corps enseignant, respectivement du corps professoral des écoles de formation professionnelle supérieure
 suivantes:
 CFPS: Centre de formation pédagogique et sociale, à Sion
 EST: Ecole suisse de tourisme, à Sierre
-ESIS: Ecole supérieure d’informatique, à Sierre
 HES-Valais: Haute école spécialisée Valais, à Sion et Sierre
-HEP: Haute école pédagogique, à St-Maurice et Brigue.
+HEP-VS: Haute école pédagogique valaisanne, à St-Maurice et Brigue.
 2
 Elle fixe également le plan de classement de la direction générale de la HESValais.
 3
@@ -287,7 +286,7 @@ Minimum
 d’expérience
 
 Maximum
-(20 parts
+(20 part s
 d’expérience)
 
 151 814.–
@@ -428,7 +427,7 @@ Le président du Grand Conseil: Wilhelm Schnyder
 Les secrétaires: Antoine Burrin, Peter Amherd
 
 417.03
--8Intitulé et modifications
+-8Intitulé e t modifications
 L fixant le traitement du corps enseignant
 des écoles de formation professionnelle
 supérieure en Valais du 17 novembre 1988
@@ -447,6 +446,8 @@ modification du 20 juin 1995: n.: art. 2bis,
 modification du 27 septembre 2000: a.: art.
 19, 23; n.: art. 25; n.t.: art. 1, 2, 2ter, 3, 3b, 3c,
 4, 8, 12, 16, 17, 18, 20, 21, 22
+5
+modification du 8 novembre 2007: n.t.: art. 1
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 Publication
@@ -468,7 +469,9 @@ RO/VS 1995, 43
 
 1.1.1996
 
-BO No 46/2000
+RO/VS 2001, 26
+BO No 49/2007
 
 1.3.2001
 1.11.2001
+1.4.2008
