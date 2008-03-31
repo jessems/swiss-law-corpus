@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gesetz über das Gemeindewesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126169/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/126173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ zugeteilt werden soll.
 der Gemeindeeinteilung oder wird durch sie die Zahl der Gemeinden
 vermehrt, so erfolgt sie durch Gesetz.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 1
 
@@ -137,7 +137,7 @@ dahin zurückkehren und dieses Entscheidungsrecht innerhalb Jahresfrist vom Tage
 2 Auswärts wohnende Bürger, deren Bürgergemeinde gänzlich unter andere Gemeinden aufgeteilt wird, haben das Recht, zu erklären,
 welcher dieser Gemeinden sie angehören wollen. Machen sie von
 diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 3
 
@@ -234,7 +234,7 @@ aufheben. Ebenso sind die Oberbehörden befugt, ihre Genehmigung
 zu widerrufen, sofern sich Übelstände zeigen, insbesondere wenn die
 Zivilgemeinden die ihnen übertragenen Aufgaben nicht in angemessener Weise erfüllen oder wenn sie ungebührlich belastet werden.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 5
 
@@ -330,7 +330,7 @@ dem Gemeinderat zurückgegeben werden.
 wenn die Zurückhaltung der Ausweisschriften bundesrechtlich zulässig
 oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 7
 
@@ -415,7 +415,7 @@ anderen schweizerischen Gemeinde niederlassen, einen Heimatschein der Schriften
 aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
 erhält von dieser einen Heimatausweis.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 9
 
@@ -504,7 +504,7 @@ Akten sind den Stimmberechtigten zwei Wochen vor der Versammlung zur Einsicht au
 2 Die Gemeindeversammlung soll zeitlich so angesetzt werden,
 dass der Besuch dem grössten Teil der Stimmberechtigten möglich ist
 und dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 11
 
@@ -598,7 +598,7 @@ Antrag verbleibt. Über diesen wird gemäss Absatz 4 abgestimmt.
 4 Ein Antrag gilt als angenommen, wenn er mehr zustimmende als
 ablehnende Stimmen auf sich vereinigt.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 13
 
@@ -699,7 +699,7 @@ den Antrag mündlich in der Versammlung.
 4 Die Gemeindevorsteherschaft kann der Versammlung einen Gegenvorschlag in der Form des ausgearbeiteten Entwurfes unterbreiten.
 5 Der Initiant oder die Mehrheit der Mitglieder des Initiativkomitees können die Initiative bis zum Beschluss der Gemeindeversammlung über das Initiativbegehren zurückziehen.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 15
 
@@ -788,7 +788,7 @@ Gemeindebeamten in ihre Aufgaben eingeführt werden.
 oder seines Vertreters, des neuen Beamten und eines Vertreters der
 Gemeindevorsteherschaft. Erfolgt ein Wechsel im Amt des Gemeindeschreibers oder des leitenden Beamten für den Gemeindehaushalt,
 wirkt auch ein Vertreter des Bezirksrats mit.26
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 17
 
@@ -886,7 +886,7 @@ besondere Protokolle führen.26
 Sitzung und über die in der Zwischenzeit getroffenen Präsidialverfügungen und Zirkularbeschlüsse zum Zwecke der Genehmigung verlesen oder aufgelegt.
 3 . . .23
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 19
 
@@ -981,7 +981,7 @@ miteinander vereinigt, so wird nur eine Schulpflege gewählt.
 3 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, bestellt die politische Gemeinde eine Schulpflege, der ein vom
 Gemeinderat bezeichnetes Mitglied des Gemeinderates von Amtes
 wegen angehören muss.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 21
 
@@ -1065,7 +1065,7 @@ wohner zählen, können durch die Gemeindeordnung im Rahmen der Gemeinden
 folgenden Bestimmungen die Gemeindeversammlung aufheben und
 deren Befugnisse einem Grossen Gemeinderat übertragen, soweit sie
 nicht den Stimmberechtigten vorbehalten bleiben.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 23
 
@@ -1167,7 +1167,7 @@ a. die Abstimmung über eine Grundsatzfrage, die für die Behörden Abstimmungsg
 verbindlich sind,
 b. die zusätzliche Abstimmung über einzelne Punkte einer Vorlage,
 c. die zusätzliche Abstimmung über eine Variante zu einzelnen Punkten der Vorlage,
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 25
 
@@ -1252,7 +1252,7 @@ Prüfung der Rechnung und des Geschäftsberichtes.
 § 106.26 Die Verhandlungen des Grossen Gemeinderates sind III. Öffentöffentlich, und die Beschlüsse werden öffentlich bekanntgemacht. Aus lichkeit
 wichtigen Gründen kann die Öffentlichkeit der Verhandlungen aufgehoben werden.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 27
 
@@ -1346,7 +1346,7 @@ Bezirksschulpflege zu richten.
 § 115.19 Die Anträge der Fürsorgebehörde, welche der Grosse D. FürsorgeGemeinderat zu behandeln hat, gehen an den Gemeinderat, der sie mit behörde
 seinem Antrag weiterleitet.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 29
 
@@ -1431,10 +1431,11 @@ Angaben über zukünftige Investitionen beschränken.
 § 119.26 1 Die Gemeindeordnung bestimmt, welche Ausgaben B. Ausgabendurch die Gemeindeversammlung, die Stimmberechtigten an der Urne, bewilligung
 den Grossen Gemeinderat, allenfalls unter Vorbehalt des fakultativen
 Referendums, und durch die Gemeindebehörden bewilligt werden.
-2 Die §§ 24−26 und 28 des Finanzhaushaltsgesetzes11 finden sinngemäss Anwendung.
+2 . . .67
 § 120.26 1 Übersteigt eine Ausgabe den bewilligten Betrag, ohne C. Kreditüberdass sich dies notwendig aus der Sache ergibt, ist eine Ergänzung der schreitung
 Bewilligung einzuholen.
-1. 1. 08 - 59
+
+1. 4. 08 - 60
 
 31
 
@@ -1528,7 +1529,7 @@ tenrahmen gegliedert. Die Gemeinden können den Voranschlag überdies gemäss de
 wenn der Ausfall durch Eigenkapital oder durch Vorfinanzierungen
 gedeckt ist.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 33
 
@@ -1570,13 +1571,7 @@ wenn sie im Voranschlag eingestellt sind.
 G. Bilanzfehlbetrag
 
 § 138.26 Ein Bilanzfehlbetrag ist innert längstens fünf Jahren abzuschreiben.
-
-H. Anwendung
-des Finanzhaushaltsgesetzes
-
-§ 139.52 Für die Haushaltführung der Gemeinden im Allgemeinen finden die §§ 2 und 5–8, für die Rechnungsführung die §§ 9 Abs. 1
-Satz 1 und Abs. 2, 10–12, 14, 15 Abs. 2–5, 16, 17, 22, 23 und 33 a des
-Finanzhaushaltsgesetzes11 Anwendung.
+§ 139.67
 
 34
 
@@ -1615,7 +1610,7 @@ Direktion48 Kenntnis zu geben.
 2 Bei Wahrnehmung pflichtwidrigen oder saumseligen Verhaltens
 hat der Bezirksrat über die fehlbaren Behördemitglieder oder Gemeindebeamten Ordnungsstrafen zu verhängen und nötigenfalls gegen sie Strafanzeige zu erstatten.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 35
 
@@ -1707,7 +1702,7 @@ Folge haben oder wenn sie Rücksichten der Billigkeit in ungebührlicher Weise v
 3 Im Übrigen richtet sich die Beschwerde nach den Bestimmungen
 des zweiten Abschnittes des Verwaltungsrechtspflegegesetzes6.
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 37
 
@@ -1799,7 +1794,7 @@ das Aufsichtsrecht über die in Betracht kommenden Schulen eingeräumt werden so
 erproben, sind die Gemeinden ermächtigt, in der Gemeindeordnung Verwaltungsführung
 für befristete Versuchsprojekte Kompetenzzuweisungen vorzunehmen, die von den Bestimmungen des vierten und fünften Titels des
 Gemeindegesetzes abweichen.
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 39
 
@@ -1809,13 +1804,208 @@ Gemeindegesetz
 
 2 Die Gemeinden erstatten der für das Gemeindewesen zuständigen Direktion48 periodisch Bericht über den Verlauf und die Auswertung der Versuchsprojekte.
 
-§§ 165−167.
+Übergangsbestimmung
+Finanzhaushaltsrecht
+Gemeinden
+
+§ 165.66 Bis zum Erlass einer neuen gesetzlichen Regelung über
+den Finanzhaushalt der Gemeinden gelten für die Gemeinden die folgenden Bestimmungen des Finanzhaushaltsgesetzes vom 2. September
+197911, davon §§ 24–26 und 28 sinngemäss:
+
+Grundsätze
+
+§ 2. Die Haushaltführung richtet sich nach den Grundsätzen
+der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und nach
+dem Verbot der Zweckbindung von Hauptsteuern.
+
+Verbot der
+Zweckbindung
+von Hauptsteuern
+
+§ 5. Zur Deckung einzelner Ausgaben über Spezialfonds oder
+unmittelbar zur Abschreibung bestimmter Ausgaben dürfen keine
+festen Anteile der Einkommens- und Vermögenssteuern der natürlichen Personen, der Ertrags- und Kapitalsteuern der juristischen
+Personen sowie der Erbschafts- und Schenkungssteuern verwendet
+werden.
+
+Tragbarkeit
+
+§ 6. Ausgabenbedürfnisse sind auf ihre Notwendigkeit und
+Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer
+Dringlichkeit vorzunehmen.
+
+Wirtschaftlichkeit
+
+§ 7. Für jedes Vorhaben ist jene Variante zu wählen, welche
+bei gegebener Zielsetzung die wirtschaftlich günstigste Lösung
+gewährleistet.
+
+Verursacherfinanzierung
+
+§ 8. Die Nutzniesser besonderer Leistungen haben in der
+Regel die zumutbaren Kosten zu tragen, wobei insbesondere auf
+die sozialen und wirtschaftlichen Verhältnisse Rücksicht zu nehmen ist.
+
+Grundsätze
+
+§ 9. 1 Die Rechnungsführung vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Haushalt, das Vermögen und die Schulden.
+2 Für die Rechnungsführung gelten folgende Grundsätze: Jährlichkeit, Klarheit, Vollständigkeit, Brutto- und Sollverbuchung
+sowie qualitative, quantitative und zeitliche Bindung der im Voranschlag eingestellten Beträge und Vorherigkeit des Voranschlags.
+
+Bestandesrechnung
+
+§ 10. Die Bestandesrechnung enthält die Vermögenswerte
+und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+40
+
+Gemeindegesetz
+
+131.1
+
+§ 11. 1 Die Aktiven setzen sich zusammen aus dem Finanz- Aktiven
+und dem Verwaltungsvermögen, den Vorschüssen an Spezialfonds
+sowie dem allfälligen Bilanzfehlbetrag.
+2 Das Finanzvermögen besteht aus jenen Vermögenswerten, die
+ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
+3 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die
+unmittelbar der öffentlichen Aufgabenerfüllung dienen. Es sind
+dies insbesondere die Investitionen und die Investitionsbeiträge.
+4 Der Bilanzfehlbetrag besteht aus der das Vermögen übersteigenden Summe des Fremdkapitals und den Verpflichtungen für
+Spezialfonds.
+§ 12. 1 Die Passiven setzen sich zusammen aus dem Fremd- Passiven
+kapital, den Verpflichtungen für Spezialfonds und dem allfälligen
+Eigenkapital.
+2 Das Fremdkapital umfasst die Schulden, die Rückstellungen
+und die transitorischen Passiven.
+3 Das Eigenkapital besteht aus jenem Vermögen, das die
+Summe der Verpflichtungen übersteigt.
+§ 14. Bürgschaften und sonstige Garantien sowie Pfandbe- Eventualstellungen zu Gunsten Dritter werden in einem Zusatz zur Bilanz verpflichtungen
+aufgeführt.
+§ 15. 1 Bei Übertragungen vom Finanz- ins Verwaltungsver- Bewertungsmögen wird diesem neben dem Beschaffungs- oder Herstellungs- grundsätze
+wert eine angemessene Verzinsung belastet. Der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen.
+2 Verluste oder Veräusserungsgewinne aus dem vorsorglichen
+Landerwerb für Spezialfonds sind diesen zu belasten oder gutzuschreiben.
+3 Vermögenswerte, die für die öffentliche Aufgabenerfüllung
+nicht mehr benötigt werden, sind zum Restbuchwert vom Verwaltungs- ins Finanzvermögen zu übertragen.
+4 Die Veräusserung von Vermögenswerten an Dritte erfolgt
+zum Verkehrswert, sofern damit keine öffentlichen Interessen verbunden sind.
+§ 16. 1 Die Verwaltungsrechnung enthält die der öffentlichen Verwaltungsrechnung
+Aufgabenerfüllung dienenden Ausgaben und Einnahmen.
+2 Als Ausgabe gilt die Verwendung von Finanzvermögen zur
+Erfüllung öffentlicher Aufgaben.
+
+1. 4. 08 - 60
+
+41
+
+131.1
+
+Gemeindegesetz
+3
+
+Einnahmen sind:
+a. die Finanzvorfälle, welche das Reinvermögen vermehren oder
+die Fehldeckung vermindern,
+b. die Verwertung von Verwaltungsvermögen,
+c. die Leistungen Dritter an die Schaffung von Verwaltungsvermögen,
+d. die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
+Laufende
+Rechnung
+
+§ 17. Die Laufende Rechnung enthält den Aufwand und den
+Ertrag einer Rechnungsperiode. Diese verändern das Eigenkapital
+oder den Bilanzfehlbetrag.
+
+Interne
+Verrechnungen
+
+§ 22. 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Amtsstellen.
+2 Interne Verrechnungen sind vorzunehmen, wenn sie für die
+genauere Rechnungsstellung gegenüber Dritten und Spezialfonds,
+für die Sicherstellung der wirtschaftlicheren Aufgabenerfüllung
+oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
+
+Investitionsrechnung
+
+§ 23. Die Investitionsrechnung enthält jene Finanzvorfälle,
+die bedeutende eigene oder subventionierte Vermögenswerte mit
+mehrjähriger Nutzungsdauer schaffen.
+
+Verpflichtungskredit
+
+§ 24. 1 Der Verpflichtungskredit gibt die Ermächtigung, bis zu
+einer bestimmten Summe für einen bestimmten Zweck finanzielle
+Verpflichtungen einzugehen. Er ist insbesondere anzufordern für
+Ausgaben, deren Abwicklung sich über mehrere Jahre erstreckt.
+2 Der Verpflichtungskredit ist insbesondere für Investitionen,
+Betriebs- und Investitionsbeiträge sowie Eventualverpflichtungen
+einzuholen.
+3 Verpflichtungskredite werden als Objekt-, Rahmen- und
+Zusatzkredite bewilligt.
+4 Die jährlichen Fälligkeiten sind brutto im Voranschlag einzustellen.
+5 Ein Verpflichtungskredit kann netto beschlossen werden,
+wenn die Beiträge Dritter in ihrer Höhe rechtskräftig zugesichert
+sind oder wenn er vorbehältlich bestimmter Leistungen Dritter
+bewilligt wird.
+6 Die Begehren für Verpflichtungskredite sind dem Kantonsrat
+mit einem erläuternden Bericht zu unterbreiten, wenn sie dem
+fakultativen oder obligatorischen Finanzreferendum unterstellt
+sind oder vom Kantonsrat beschlossen werden.
+
+42
+
+Gemeindegesetz
+
+131.1
+
+7 Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist
+oder das Vorhaben aufgegeben wird. Der Kantonsrat kürzt oder
+hebt Verpflichtungskredite für aufgegebene oder wesentlich reduzierte Vorhaben auf, sofern der Verpflichtungskredit vom Volk
+oder vom Kantonsrat bewilligt worden ist und die Reduktion
+betragsmässig die Grenze des fakultativen Finanzreferendums
+übersteigt. In den übrigen Fällen ist der Regierungsrat zuständig.
+8 Der Verpflichtungskredit ist unverzüglich nach Abschluss des
+Vorhabens abzurechnen.
+
+§ 25. Der Objektkredit ist ein Verpflichtungskredit für ein Objektkredit
+Einzelvorhaben.
+§ 26. 1 Der Rahmenkredit ist ein Verpflichtungskredit für ein Rahmenkredit
+Programm.
+2 Der Kantonsrat oder der Regierungsrat entscheidet über die
+Aufteilung in einzelne Objektkredite. Diese dürfen nur beschlossen werden, wenn die Projekte ausführungsreif und allfällige
+Folgekosten ermittelt sind.
+§ 28. 1 Mit dem Voranschlagskredit ermächtigt der Kantons- Voranschlagsrat den Regierungsrat, die Verwaltungsrechnung für den bezeich- kredit
+neten Zweck bis zum festgelegten Betrag zu belasten.
+2 Für voraussehbare Ausgaben, für die bei der Beschlussfassung
+über den Voranschlag die rechtskräftige Bewilligung des Volkes
+oder des Kantonsrates noch aussteht, sind die Kredite mit einem
+Sperrvermerk aufzunehmen. Sie bleiben gesperrt, bis die Rechtsgrundlage in Kraft ist.
+§ 33 a. 1 Der Regierungsrat kann für bestimmte Amtsstellen, Globalbudget
+Anstalten und Betriebe Globalbudgets in den Antrag zum Voran- und -rechnung
+schlag aufnehmen. Die zu bewilligenden Aufwendungen und Erträge oder deren Saldos sind gesamthaft oder für einzelne Bereiche
+festzusetzen und die zu erbringenden Leistungen zu umschreiben.
+2 Die Rechnung zu den Globalbudgets umfasst auch einen
+Rechenschaftsbericht über die erbrachten Leistungen.
+3 Die Differenz zwischen dem Voranschlag und der Rechnung
+kann ganz oder teilweise zurückgestellt oder mit Rückstellungen
+gedeckt werden.
+4 Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Sie unterliegt der Genehmigung durch den Kantonsrat, soweit die Vorschriften den externen Voranschlag betreffen.
+
+1. 4. 08 - 60
+
+43
+
+131.1
+
+Gemeindegesetz
+
+§§ 166 und 167.
 IV. Inkrafttreten des
 Gesetzes
 
 § 168. Dieses Gesetz tritt nach der Annahme durch die Stimmberechtigten an dem auf die amtliche Veröffentlichung des Erwahrungsbeschlusses des Kantonsrates folgenden Tag in Kraft.
 
-40
+44
 
 131.1
 
@@ -1823,7 +2013,7 @@ Gemeindegesetz
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2008
+Stand 1. April 2008
 
 Die politischen Gemeinden14
 
@@ -1891,9 +2081,9 @@ Bubikon
 Dürnten
 Fischenthal
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-41
+45
 
 131.1
 
@@ -1980,7 +2170,7 @@ Dachsen
 Dorf
 Feuerthalen
 
-42
+46
 
 131.1
 
@@ -2060,7 +2250,7 @@ Aussersihl
 Enge
 Fraumünster
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
 Friesenberg
 Hard
@@ -2073,7 +2263,7 @@ Sihlfeld
 Wiedikon
 Wollishofen
 
-43
+47
 
 131.1
 
@@ -2162,7 +2352,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-44
+48
 
 131.1
 
@@ -2244,9 +2434,9 @@ Berg a. I.
 Buch a. I.
 Dorf
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-45
+49
 
 131.1
 
@@ -2310,7 +2500,7 @@ Winterthur
 umfassend die französisch sprechenden Glieder der
 evangelisch-reformierten Landeskirche in den staatlichen Bezirken Hinwil, Pfäffikon, Winterthur, Andelfingen und Bülach.
 
-46
+50
 
 Gemeindegesetz
 
@@ -2393,9 +2583,9 @@ Küsnacht-Erlenbach42 Zollikon
 Die christkatholische Kirchgemeinde Zürich
 umfassend den ganzen Kanton
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-47
+51
 
 131.1
 
@@ -2454,7 +2644,7 @@ Wädenswil
 Bezirk Horgen
 Hütten
 
-48
+52
 
 Hirzel
 Oberrieden
@@ -2541,9 +2731,9 @@ WangenBrüttisellen
 
 Bezirk Uster
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-49
+53
 
 131.1
 Primarschulgemeinden
@@ -2594,7 +2784,7 @@ Rickenbach
 Schlatt
 Turbenthal
 
-50
+54
 
 Elgg
 Elsau-Schlatt
@@ -2664,9 +2854,9 @@ Trüllikon
 Truttikon
 Volken
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-51
+55
 
 Mit der politischen
 Gemeinde verbundene vereinigte
@@ -2745,7 +2935,7 @@ Stadel
 Steinmaur
 Weiach
 
-52
+56
 
 Dällikon
 Niederweningen
@@ -2789,9 +2979,9 @@ OetwilWeiningen
 Geroldswil
 Unterengstringen
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-53
+57
 
 131.1
 
@@ -2827,7 +3017,7 @@ LS 141.11.
 8 LS 236.1.
 2
 
-54
+58
 
 Gemeindegesetz
 
@@ -2877,9 +3067,9 @@ seit 1. Januar 1991 (OS 51, 350).
 51, 851). In Kraft seit 1. Juli 1992 (OS 52, 23).
 10
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-55
+59
 
 131.1
 35
@@ -2930,7 +3120,7 @@ seit 1. Januar 2002 (OS 57, 93).
 57 Eingefügt durch G über die politischen Rechte vom 17. November 2003
 (OS 59, 69; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
 
-56
+60
 
 Gemeindegesetz
 
@@ -2954,7 +3144,11 @@ seit 1. April 2005 (OS 60, 67).
 1. Januar 2008.
 65 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
+66 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
+(OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+67 Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 
-1. 1. 08 - 59
+1. 4. 08 - 60
 
-57
+61
