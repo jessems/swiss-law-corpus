@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordonnance du 17 mai 1972 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.02
 
 (Ordonnance sur les banques, OB1)2
-du 17 mai 1972 (Etat le 7 novembre 2006)
+du 17 mai 1972 (Etat le 1er avril 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4, al. 2, 4bis, al. 2, 6, al. 5, 20, al. 1, 21, al. 1, 23, al. 4,
@@ -93,13 +93,6 @@ accepter des dépôts du public à titre professionnel.
 professionnel au sens de la loi.
 3 Ne sont pas considérés comme des dépôts:
 
-6
-7
-8
-9
-
-2
-
 a.
 
 les fonds reçus en contrepartie d’un contrat de transfert de propriété ou de
@@ -110,11 +103,16 @@ b.
 les emprunts par obligations et les autres obligations émises sous une forme
 standardisée et diffusées en grand nombre ou les droits ayant la même fonction (droits-valeurs), lorsque les créanciers sont informés de manière équivalente aux prescriptions prévues par l’art. 1156 du code des obligations9;
 
-c.
+c.10 les soldes en compte de clients auprès de négociants en valeurs mobilières
+ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients, lorsqu’aucun intérêt n’est accordé sur les comptes;
 
-les soldes en compte de clients auprès de négociants en valeurs mobilières,
-en devises ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients,
-lorsqu’aucun intérêt n’est accordé sur les comptes;
+6
+7
+8
+9
+10
+
+2
 
 Abrogée par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses (RS 954.11).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
@@ -122,6 +120,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
 RS 220
+Nouvelle teneur selon le ch. I de l'O du 14 mars 2008 (RO 2008 1199).
 
 Banques et caisses d’épargne – O
 
@@ -132,7 +131,7 @@ d.
 les fonds dont l’acceptation est liée de manière indissoluble à un contrat
 d’assurance sur la vie, à la prévoyance professionnelle ou à d’autres formes
 reconnues de prévoyance au sens de l’art. 82 de la loi fédérale du 25 juin
-198210 sur la prévoyance professionnelle vieillesse, survivants et invalidité.
+198211 sur la prévoyance professionnelle vieillesse, survivants et invalidité.
 
 4 Ne sont pas considérés comme des dépôts du public les fonds provenant:
 
@@ -151,7 +150,7 @@ c.
 
 d’investisseurs institutionnels dont la trésorerie est gérée à titre professionnel;
 
-d.11 des déposants auprès des associations, fondations ou sociétés coopératives
+d.12 des déposants auprès des associations, fondations ou sociétés coopératives
 qui poursuivent un but idéal ou d’entraide mutuelle et qui ne sont en aucune
 manière actives dans le domaine financier, ou
 e.
@@ -162,25 +161,25 @@ auprès de celle-ci.
 2. Autorisation pour la banque d’exercer son activité
 Art. 4
 1 Le capital minimum entièrement libéré, prescrit à l’art. 3, al. 2, let. b, de la loi, doit
-s’élever à 10 millions de francs au moins.12 Lorsque la fondation a lieu par apports
+s’élever à 10 millions de francs au moins.13 Lorsque la fondation a lieu par apports
 en nature, la valeur des actifs apportés et le montant des passifs repris doivent être
 vérifiés par un organe de révision agréé par la Commission des banques; il en sera
 de même en cas de transformation d’une entreprise en banque.
 2 En cas de transformation d’une entreprise existante en banque, le capital libéré
 
 peut être inférieur à 10 millions de francs si le total des fonds propres de base selon
-l’art. 23 de l’ordonnance du 29 septembre 2006 sur les fonds propres13 atteint au
-moins ce montant. La Commission des banques décide dans chaque cas d’espèce.14
+l’art. 23 de l’ordonnance du 29 septembre 2006 sur les fonds propres14 atteint au
+moins ce montant. La Commission des banques décide dans chaque cas d’espèce.15
 3 Dans des cas particuliers, la Commission des banques peut autoriser des excep-
 
 tions, notamment:
 a.
 
-10
 11
 12
 13
 14
+15
 
 lorsque les banques sont affiliées à un organisme central qui garantit leurs
 engagements;
@@ -207,7 +206,7 @@ risques sur une base consolidée, et
 
 c.
 
-lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.15
+lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.16
 
 Art. 5
 1 La réciprocité prévue à l’art. 3bis, al. 1, de la loi est assurée en particulier lorsque:
@@ -226,7 +225,7 @@ applicables aux banques étrangères établies en Suisse.
 
 al. 1, de la loi, la réciprocité est assurée lorsque des banques suisses peuvent ouvrir
 dans l’Etat étranger des représentations permanentes assumant des fonctions identiques.
-Art. 616
+Art. 617
 1 Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent conte-
 
 nir des indications sur les personnes chargées d’administrer et de gérer la banque au
@@ -249,8 +248,8 @@ d’éventuelles procédures judiciaires et administratives, pendantes ou termin
 2 Les demandes d’autorisation complémentaires selon l’art. 3ter de la loi et les communications concernant la détention de participations qualifiées, conformément à
 l’art. 3, al. 5 et 6, de la loi, doivent contenir les informations prévues à l’al. 1.
 
-15
 16
+17
 
 4
 
@@ -267,7 +266,7 @@ Banques et caisses d’épargne – O
 
 rent la participation pour leur propre compte ou à titre fiduciaire pour le compte de
 tiers et s’ils ont accordé sur celle-ci des options ou autres droits de même nature.
-Art. 6a17
+Art. 6a18
 1 La banque annonce l’état des participations qualifiées à la Commission des ban-
 
 ques dans les 60 jours suivant la date de clôture des comptes annuels.
@@ -278,7 +277,7 @@ actionnaires détenant des participations qualifiées à la date de clôture ain
 3 Les informations prévues à l’art. 6, al. 1 et 3, doivent en outre être fournies en ce
 
 qui concerne les actionnaires qui n’ont pas été annoncés auparavant.
-Art. 6b18
+Art. 6b19
 1 Avant d’être active à l’étranger selon l’art. 3, al. 7, de la loi, la banque communi-
 
 que à la Commission des banques toutes les informations nécessaires à l’appréciation de cette activité, notamment:
@@ -310,13 +309,13 @@ de l’activité ainsi que tout changement de réviseur et d’autorité de surv
 Art. 7
 1 La banque doit définir de façon précise le champ et le rayon géographique de ses
 
-activités dans ses statuts, ses contrats de société ou ses règlements.19
-2 ...20
+activités dans ses statuts, ses contrats de société ou ses règlements.20
+2 ...21
 
-17
 18
 19
 20
+21
 
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
@@ -337,7 +336,7 @@ ressources financières et à l’organisation administrative de la banque.
 4 La direction effective de la banque doit se situer en Suisse. Sont réservées les
 
 directives générales et les décisions relatives à la surveillance du groupe, lorsque la
-banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.21
+banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.22
 Art. 8
 1 Si la nature ou l’ampleur des opérations exige la création d’un organe responsable
 
@@ -349,7 +348,7 @@ lance et du contrôle d’une banque ne peut faire partie de la direction.
 3 Dans des cas spéciaux, la Commission des banques peut accorder une exception en
 
 la subordonnant à certaines conditions.
-Art. 922
+Art. 923
 1 La banque veille sur le plan interne à une séparation efficace des fonctions entre le
 
 négoce, la gestion de fortunes et l’exécution des transactions. La commission des
@@ -370,8 +369,8 @@ banque de l’obligation d’instituer un organe interne de révision.
 Art. 10
 Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un
 règlement les dispositions afférentes à l’organisation de leur établissement.
-21
 22
+23
 
 6
 
@@ -384,7 +383,7 @@ Banques et caisses d’épargne – O
 
 952.02
 
-4.23 Surveillance des groupes et des conglomérats
+4.24 Surveillance des groupes et des conglomérats
 Art. 11
 
 Domaine financier
@@ -403,7 +402,7 @@ actives dans le domaine financier (société holding).
 
 2 L’activité en qualité d’entreprise d’assurances (domaine des assurances) est assimi-
 
-lée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 29 septembre 2006 sur les fonds propres24 ne prévoit pas de prescriptions
+lée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 29 septembre 2006 sur les fonds propres25 ne prévoit pas de prescriptions
 dérogatoires.
 Art. 12
 
@@ -449,8 +448,8 @@ sociétés du groupe financier au sens de l’art. 11, al. 1, qui sont actives d
 domaine financier. La surveillance des conglomérats englobe de surcroît les sociétés
 du groupe au sens de l’art. 11, al. 2.
 
-23
 24
+25
 
 Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
 en vigueur depuis le 1er janv. 2007 (RS 952.03).
@@ -523,16 +522,16 @@ dispose d’une société d’audit reconnue, indépendante et compétente.
 les conglomérats financiers.
 
 5. Liquidités
-Art. 1525
-Art. 1626
+Art. 1526
+Art. 1627
 
 Actifs disponibles
 
 1 Sont réputés actifs disponibles (liquidités) selon l’art. 4 de la loi, pour leur valeur
 
 comptable:
-25
 26
+27
 
 8
 
@@ -553,7 +552,7 @@ b.
 les valeurs admises en pension (opérations «repos») par la Banque nationale
 dans le cadre de la politique monétaire;
 
-c.27 les titres de créance de débiteurs domestiques négociés sur un marché représentatif, à l’exception des propres titres de la banque et des sociétés formant
+c.28 les titres de créance de débiteurs domestiques négociés sur un marché représentatif, à l’exception des propres titres de la banque et des sociétés formant
 avec elle une entité économique;
 d.
 
@@ -561,16 +560,16 @@ les valeurs admises au réescompte, en nantissement (lombard) ou en pension
 («opérations repos») par la banque centrale étrangère du pays où est
 implantée une succursale;
 
-e.28 les titres de créance d’Etats étrangers et d’autres collectivités de droit public
+e.29 les titres de créance d’Etats étrangers et d’autres collectivités de droit public
 négociés sur un marché représentatif;
-f.29 les titres de créance et les acceptations de banques étrangères de premier
+f.30 les titres de créance et les acceptations de banques étrangères de premier
 ordre ainsi que d’autres titres équivalents jusqu’à six mois d’échéance;
 g.
 
 les métaux précieux (or, argent, platine, palladium) et les avoirs en métaux
 précieux jusqu’à un mois d’échéance, sous déduction des engagements respectifs correspondants;
 
-h.30 les comptes courants débiteurs et les avances à terme fixe jusqu’à un mois
+h.31 les comptes courants débiteurs et les avances à terme fixe jusqu’à un mois
 d’échéance, garantis par des valeurs selon les let. b et c;
 i.
 
@@ -587,10 +586,10 @@ assuré.
 rence des engagements existants pour lesquels ils répondent, y compris la marge de
 couverture.
 
-27
 28
 29
 30
+31
 
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
@@ -607,16 +606,16 @@ Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1
 
 Crédit
 
-Art. 16a31
+Art. 16a32
 
-Actifs disponibles à compenser32
+Actifs disponibles à compenser33
 
-Les actifs disponibles suivants, jusqu’à un mois d’échéance, doivent être compensés:33
+Les actifs disponibles suivants, jusqu’à un mois d’échéance, doivent être compensés:34
 a.
 
 les avoirs en banque à vue ou à terme;
 
-b.34
+b.35
 
 les titres de créance, dans la mesure où ils ne sont pas pris en compte selon
 l’art. 16;
@@ -632,15 +631,14 @@ d.
 
 les avoirs figurant sous «autres actifs».
 
-Art. 1735
+Art. 1736
 
-Engagements à court terme devant être couverts36
+Engagements à court terme devant être couverts37
 
-Les engagements à court terme suivants doivent être couverts:37
-a.38 l’excédent des engagements à court terme à compenser (art. 17a) sur les
+Les engagements à court terme suivants doivent être couverts:38
+a.39 l’excédent des engagements à court terme à compenser (art. 17a) sur les
 actifs disponibles à compenser (art. 16a);
 
-31
 32
 33
 34
@@ -648,6 +646,7 @@ actifs disponibles à compenser (art. 16a);
 36
 37
 38
+39
 
 10
 
@@ -681,15 +680,15 @@ Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1e
 
 Banques et caisses d’épargne – O
 
-Art. 17a39
+Art. 17a40
 
 952.02
 
-Engagements à court terme à compenser40
+Engagements à court terme à compenser41
 
 1 Les engagements à court terme suivants, jusqu’à un mois d’échéance, doivent être
 
-compensés:41
+compensés:42
 a.
 
 les engagements en banque à vue ou à terme;
@@ -718,16 +717,16 @@ les engagements figurant sous «autres passifs».
 2 Les dettes contractées contre nantissement d’actifs disponibles (art. 16, al. 3) peu-
 
 vent être déduites au préalable du montant des engagements à court terme et
-n’entrent pas dans cette compensation.42
-Art. 1843
+n’entrent pas dans cette compensation.43
+Art. 1844
 
-Taux de couverture, obligation d’annoncer et consolidation44
+Taux de couverture, obligation d’annoncer et consolidation45
 
 1 Les actifs disponibles (art. 16) doivent constamment représenter au moins 33 %
 
 des engagements à court terme (art. 17). Pour le calcul, il faut tout d’abord compenser les actifs disponibles selon l’art. 16a et les engagements à court terme selon
 l’art. 17a. Le solde correspond à l’excédent au sens de l’art. 16, al. 1, let. i, ou de
-l’art. 17, let. a.45
+l’art. 17, let. a.46
 2 La banque est tenue d’avertir l’organe de révision lorsque ses engagements à vue et
 
 jusqu’à un mois d’échéance envers un client ou une banque excédent 10 % de
@@ -737,13 +736,13 @@ taux prévu à ce même article. Les engagements à l’égard de sociétés jur
 indépendantes et de personnes physiques qui, en raison de leurs liens, concentrent en
 leurs mains plus de 50 % du capital sont considérés comme formant une seule entité.
 
-39
 40
 41
 42
 43
 44
 45
+46
 
 Introduit par le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1988 106).
@@ -769,8 +768,8 @@ Crédit
 3 Les banques doivent veiller à disposer d’une liquidité adéquate dans le groupe
 
 financier et dans le conglomérat financier au sens des art. 6 à 12 de l’ordonnance du
-29 septembre 2006 sur les fonds propres46.47
-Art. 1948
+29 septembre 2006 sur les fonds propres47.48
+Art. 1949
 
 Liquidités complémentaires
 
@@ -789,7 +788,7 @@ pour la fin de chaque exercice;
 b.
 
 des dépôts inscrits au bilan selon la let. a et qui sont privilégiés selon les
-art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite bancaire49;
+art. 37b de la loi et 23 de l’ordonnance du 30 juin 2005 sur la faillite bancaire50;
 
 c.
 
@@ -807,7 +806,7 @@ banque.
 
 publie de manière appropriée le montant à annoncer selon l’al. 2, let. b, si cela parait
 nécessaire à la protection des créanciers non privilégiés.
-Art. 2050
+Art. 2051
 
 Etat de liquidité
 
@@ -818,11 +817,11 @@ pect des dispositions relatives à la liquidité.
 
 banques élabore le formulaire prévu à cet effet.
 
-46
 47
 48
 49
 50
+51
 
 12
 
@@ -839,10 +838,10 @@ Banques et caisses d’épargne – O
 
 952.02
 
-6.51 ...
+6.52 ...
 Art. 21 à 22
 
-7.52 Comptes annuels
+7.53 Comptes annuels
 Art. 23
 
 Eléments constitutifs
@@ -874,8 +873,8 @@ qui occupent moins de 50 personnes sont libérés de l’obligation de dresser d
 comptes consolidés.
 4 Les comptes consolidés doivent néanmoins être établis si:
 
-51
 52
+53
 
 a.
 
@@ -1585,10 +1584,10 @@ provisions devenus libres.
 5.6
 
 Réévaluations au sein de l’actif immobilisé au plus à concurrence de la
-valeur d’acquisition (art. 665 à 665a CO53); les réévaluations doivent
+valeur d’acquisition (art. 665 à 665a CO54); les réévaluations doivent
 être motivées.
 
-53
+54
 
 RS 220
 
@@ -1802,17 +1801,17 @@ observées.
 2 La Commission des banques peut admettre dans ses directives que l’établissement
 
 de comptes s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins
-équivalente.54
+équivalente.55
 
 8. Taux d’intérêt des obligations de caisse
-Art. 2955
+Art. 2956
 
 9. Dispositions particulières régissant les banques coopératives
 Art. 30
 Les parts dénoncées de banques coopératives peuvent être remboursées avant le
 délai prévu à l’art. 12, al. 1, de la loi, si d’autres parts, d’un montant au moins équivalent, sont souscrites et entièrement libérées au même moment.
 
-10. ...56
+10. ...57
 Art. 31 et 32
 
 11. Contrats de nantissement
@@ -1821,9 +1820,9 @@ Art. 33
 
 mettre en nantissement le gage qu’elle a reçu doit veiller à ce qu’aucun droit, en
 particulier aucun droit de rétention, ne soit constitué au profit de tiers pour un montant dépassant celui dont elle est elle-même créancière à l’égard de son débiteur
-54
 55
 56
+57
 
 Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
 Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
@@ -1848,7 +1847,7 @@ réescompte, à ce qu’on ne puisse faire valoir contre le débiteur des droits
 à ceux qu’elle possède elle-même.
 
 12. Organes de révision et contrôle
-Art. 3457
+Art. 3458
 Art. 35
 1 Peuvent seuls être agréés comme organes de révision au sens de l’art. 20 de la loi:
 
@@ -1856,13 +1855,13 @@ a.
 
 les syndicats de révision groupant au moins douze banques qui disposent de
 fonds propres, qui justifient d’un capital de garantie d’au minimum un million de francs disponible en tout temps et attesté par des titres justificatifs de
-leurs membres au sens de l’art. 870, al. 1, du code des obligations58 ou qui
+leurs membres au sens de l’art. 870, al. 1, du code des obligations59 ou qui
 fournissent une caution d’un million de francs; ces syndicats doivent disposer d’un service d’inspection autonome;
 
 b.
 
 les sociétés fiduciaires et de révision qui sont des personnes morales et qui
-possèdent un capital social libéré d’au moins un million de francs; les sociétés à responsabilité limitée doivent en outre être composées d’au moins quatre associés.59
+possèdent un capital social libéré d’au moins un million de francs; les sociétés à responsabilité limitée doivent en outre être composées d’au moins quatre associés.60
 
 2 Pour être agréé, un organe de révision doit, outre celles qui sont prescrites à
 
@@ -1873,13 +1872,13 @@ son organisation doit garantir l’exécution experte et régulière des mandats
 qui lui sont confiés; elle doit au surplus être réglée en détail dans les statuts
 ou le contrat de société ou dans un règlement;
 
-b.60 les membres de la direction doivent jouir d’une bonne réputation et disposer,
+b.61 les membres de la direction doivent jouir d’une bonne réputation et disposer,
 pour la plupart, de connaissances approfondies de la révision, de la technique bancaire, du domaine financier ou du droit;
 
-57
 58
 59
 60
+61
 
 26
 
@@ -1894,7 +1893,7 @@ Banques et caisses d’épargne – O
 
 952.02
 
-c.61 les réviseurs responsables doivent jouir d’une bonne réputation et être en
+c.62 les réviseurs responsables doivent jouir d’une bonne réputation et être en
 possession d’un diplôme fédéral d’expert comptable ou d’un titre étranger
 équivalent, ou justifier d’une autre manière de connaissances approfondies
 de la technique et de la révision bancaire;
@@ -1912,7 +1911,7 @@ révision de cinq banques au minimum totalisant ensemble un bilan d’au
 moins 300 millions de francs. La Commission des banques fixe un délai
 approprié pour la réalisation de cette condition.
 
-f.62 l’organe de révision doit disposer d’une assurance responsabilité professionnelle adaptée à ses activités.
+f.63 l’organe de révision doit disposer d’une assurance responsabilité professionnelle adaptée à ses activités.
 3 La reconnaissance des sociétés fiduciaires étrangères ou en mains étrangères est
 
 laissée à la libre appréciation de la Commission des banques, qui peut subordonner
@@ -1927,8 +1926,8 @@ Art. 36
 
 société fiduciaire et l’inspection d’un syndicat de révision ne doivent avoir aucune
 attache avec la banque dont ils assurent la révision ni avec les sociétés qui lui sont
-liées.63
-2 ...64
+liées.64
+2 ...65
 3 L’organe de révision ne doit pas se charger de travaux d’administration ou de
 
 comptabilité pour la banque dont il assure la révision ni accepter d’autres fonctions
@@ -1936,12 +1935,12 @@ incompatibles avec le mandat qui lui a été confié.
 4 Les honoraires annuels que l’organe de révision touchera en vertu de mandats qui
 
 lui auront été confiés par une banque ou une entreprise liée à cette banque ne doivent
-normalement pas dépasser 10 % de l’ensemble de ses honoraires annuels; la Commission des banques peut autoriser des exceptions à cette règle.65
-61
+normalement pas dépasser 10 % de l’ensemble de ses honoraires annuels; la Commission des banques peut autoriser des exceptions à cette règle.66
 62
 63
 64
 65
+66
 
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
@@ -1998,17 +1997,17 @@ agréé chargé de réviser leurs comptes annuels.
 
 pour la première fois un organe de révision ou de faire appel à un nouvel organe de
 révision. La commission refusera son agrément si l’organe prévu ne présente pas
-toute garantie, dans les conditions données, d’une révision selon les règles.66
+toute garantie, dans les conditions données, d’une révision selon les règles.67
 3 La banque qui a l’intention de changer d’organe de révision est tenue d’en commu-
 
-niquer les motifs à la Commission des banques.67
+niquer les motifs à la Commission des banques.68
 4 Si la révision d’une banque n’a pas été faite dans les règles, la Commission des
 
-banques peut obliger l’établissement contrôlé à confier, au début de l’exercice suivant, l’examen de ses comptes annuels à un autre organe de révision.68
+banques peut obliger l’établissement contrôlé à confier, au début de l’exercice suivant, l’examen de ses comptes annuels à un autre organe de révision.69
 
-66
 67
 68
+69
 
 28
 
@@ -2025,10 +2024,10 @@ Banques et caisses d’épargne – O
 
 5 La banque qui change d’organe de révision est tenue de présenter le dernier rapport
 
-de révision au nouveau mandataire.69
-Art. 4070
+de révision au nouveau mandataire.70
+Art. 4071
 En cours d’exercice, l’organe externe de révision effectuera à l’improviste des contrôles intermédiaires.
-Art. 40a71
+Art. 40a72
 1 L’organe interne de révision de la banque soumet ses rapports à l’organe externe
 
 de révision et il lui fournit tous les renseignements dont ce dernier a besoin pour
@@ -2057,9 +2056,9 @@ petits établissements hypothécaire et les petites caisses d’épargne à cara
 forfaitaire ou une durée déterminée.
 3 La Commission des banques publiera les tarifs qu’elle a approuvés.
 
-69
 70
 71
+72
 
 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
@@ -2098,16 +2097,16 @@ en outre, fixer l’ampleur de la révision et du rapport y afférent, ainsi que
 sur lesquels ils doivent porter.
 Art. 44
 Dans son rapport, l’organe de révision s’exprimera clairement sur chacun des points
-suivants, en donnant au besoin des indications chiffrées:72
+suivants, en donnant au besoin des indications chiffrées:73
 a.
 
 le respect des conditions requises pour l’autorisation;
 
-b.73 L’établissement correct des comptes annuels et des comptes de groupe, tant
+b.74 L’établissement correct des comptes annuels et des comptes de groupe, tant
 du point de vue formel que sur le fond;
 
-72
 73
+74
 
 30
 
@@ -2138,10 +2137,10 @@ Banques et caisses d’épargne – O
 
 952.02
 
-g.74 l’ampleur et l’exécution correcte des opérations fiduciaires; l’adéquation de
+g.75 l’ampleur et l’exécution correcte des opérations fiduciaires; l’adéquation de
 la protection du fiduciant par rapport au risque de compensation de ses
 avoirs avec des créances du bénéficiaire envers la banque;
-h.75 le respect des dispositions relatives à la répartition des risques;
+h.76 le respect des dispositions relatives à la répartition des risques;
 i.
 
 les crédits qui ne répondent pas aux prescriptions de l’art. 4ter de la loi;
@@ -2150,7 +2149,7 @@ k.
 
 l’observation de la part minimale des fonds propres dans les engagements;
 
-l.76
+l.77
 
 l’observation de la liquidité minimale; les engagements qui dépassent le
 seuil fixé à l’art. 18, al. 2, ainsi que leur adéquation en regard de la répartition des risques en matière d’engagements à court terme; l’adéquation des
@@ -2181,23 +2180,23 @@ de l’art. 17 de la loi et de l’art. 33 de la présente ordonnance;
 
 r.
 
-...77
+...78
 
 s.
 
-...78.
+...79.
 
 Art. 45
 1 Le rapport de révision renseignera également sur les points suivants, en tant qu’ils
 
 permettent d’apprécier la situation financière et la rentabilité de la banque:
-a.79 la couverture des dettes chirographaires de la banque par les actifs disponibles;
-74
+a.80 la couverture des dettes chirographaires de la banque par les actifs disponibles;
 75
 76
 77
 78
 79
+80
 
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 1989 (RO 1989 2542).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1996
@@ -2298,7 +2297,7 @@ indéfiniment responsables.
 3 Lorsque l’organe de révision se voit amené, en vertu de l’art. 21, al. 3, de la loi, à
 
 en référer à la Commission des banques, il lui adresse son dernier rapport de révision.
-Art. 47a80
+Art. 47a81
 1 La Commission des banques demandera que les rapports de révision lui soient
 
 remis selon une périodicité qu’il lui appartient de fixer.
@@ -2309,7 +2308,7 @@ Art. 48
 1 Les banques dotées de la personnalité juridique doivent faire circuler leur rapport
 
 de révision parmi les membres de l’organe responsable de la direction supérieure, de
-la surveillance et du contrôle ainsi que, le cas échéant, parmi les membres de l’organe de contrôle prescrit par le code des obligations81 ou mettre ce rapport à la disposition de ces organes pour consultation. Chaque membre de ces organes est tenu
+la surveillance et du contrôle ainsi que, le cas échéant, parmi les membres de l’organe de contrôle prescrit par le code des obligations82 ou mettre ce rapport à la disposition de ces organes pour consultation. Chaque membre de ces organes est tenu
 d’attester par sa signature qu’il a pris connaissance du rapport. Le rapport de révision doit être discuté au cours d’une séance de l’organe responsable de la direction
 supérieure, de la surveillance et du contrôle; il sera tenu un procès-verbal de la
 séance.
@@ -2317,7 +2316,7 @@ séance.
 
 rale qu’après que les membres de l’organe responsable de la direction supérieure, de
 la surveillance et du contrôle, ainsi que ceux de l’organe de contrôle prévu par le
-code des obligations82 ont pris connaissance, conformément à l’al. 1, du rapport de
+code des obligations83 ont pris connaissance, conformément à l’al. 1, du rapport de
 révision relatif à l’exercice précédent. Si le rapport de révision concernant l’exercice
 qui vient d’être clos est déjà établi, les membres des organes précités doivent en
 prendre également connaissance avant de soumettre les comptes de cet exercice à
@@ -2331,9 +2330,9 @@ Art. 49
 
 doit, en règle générale, être établi par l’organe de révision qui a contrôlé les comptes
 du dernier exercice.
-80
 81
 82
+83
 
 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
@@ -2354,7 +2353,7 @@ la banque doit, sur demande, faire une avance de frais.
 14. Commission fédérale des banques
 Art. 50
 
-Commissaires83
+Commissaires84
 
 1 La durée du mandat des membres de la Commission fédérale des banques est de
 
@@ -2363,34 +2362,33 @@ quatre ans.
 
 tés qui sont fixées par le Conseil fédéral. Le montant des indemnités tient compte
 des responsabilités et du volume de travail des commissaires. Les commissaires touchent en outre les indemnités journalières et les indemnités de déplacement prévues
-par l’ordonnance y relative.84
-Art. 50a85
+par l’ordonnance y relative.85
+Art. 50a86
 
-Président de la commission86
+Président de la commission87
 
 1 Le président traite les questions d’ordre général que pose la surveillance. A cet
 
 effet, il assure le contact avec les autorités suisses et étrangères, ainsi qu’avec les
 groupements de banques, de fonds de placement, de bourses, de négociants en
-valeurs mobilières et d’organes de révision.87
+valeurs mobilières et d’organes de révision.88
 2 Le président dirige les délibérations de la commission et surveille la gestion du
 
 secrétariat sans s’immiscer, en règle générale, dans l’examen des cas.
 Art. 51
 
-Personnel du secrétariat88
+Personnel du secrétariat89
 
 1 Le Conseil fédéral nomme le directeur et le directeur suppléant du secrétariat après
 
-avoir consulté la Commission des banques.89
+avoir consulté la Commission des banques.90
 2 La Commission des banques engage les autres employés du secrétariat. Elle est
 
-compétente pour établir et résilier les rapports de service des employés. La Commission des banques peut déléguer ses compétences au secrétariat.90
+compétente pour établir et résilier les rapports de service des employés. La Commission des banques peut déléguer ses compétences au secrétariat.91
 3 Les rapports de service du personnel du secrétariat sont régis par la législation
 
 applicable au personnel de la Confédération.
 
-83
 84
 85
 86
@@ -2398,6 +2396,7 @@ applicable au personnel de la Confédération.
 88
 89
 90
+91
 
 34
 
@@ -2422,13 +2421,13 @@ banques peut, avec l’accord du Département fédéral des finances, s’écart
 classification d’un poste et statuer librement sur la promotion et le salaire initial de
 certaines personnes, pour autant que la situation du marché de l’emploi l’exige. En
 pareil cas, l’ordonnance du 9 décembre 1996 sur les contrats de travail de droit
-public dans l’administration générale de la Confédération91 est applicable.92
+public dans l’administration générale de la Confédération92 est applicable.93
 5 Le personnel de la Commission des banques n’est pas soumis au plafonnement de
 
-la rétribution du personnel.93
-Art. 51a94
+la rétribution du personnel.94
+Art. 51a95
 
-Tâches du secrétariat95
+Tâches du secrétariat96
 
 1 Le secrétariat prépare les dossiers de la commission, à laquelle il fait des proposi-
 
@@ -2441,15 +2440,15 @@ décisions relatives aux cas de moindre importance.
 valeurs mobilières, les organes de révision, les directions de fonds, les banques de
 dépôt et les autres personnes intéressées. Il mène toute la procédure administrative.
 Au besoin, il enquête lui-même auprès des personnes soumises à la loi fédérale sur
-les banques et les caisses d’épargne96, à la loi du 24 mars 199597 sur les bourses ou à
-la loi fédérale du 18 mars 199498 sur les fonds de placement.99
-Art. 51b100
+les banques et les caisses d’épargne97, à la loi du 24 mars 199598 sur les bourses ou à
+la loi fédérale du 18 mars 199499 sur les fonds de placement.100
+Art. 51b101
 
-Audition de témoins101
+Audition de témoins102
 
 Les fonctionnaires compétents du secrétariat et les membres de la Commission des
 banques sont autorisés à procéder à l’audition de témoins dans le cadre de la procédure administrative.
-Art. 52102
+Art. 52103
 
 Remise de rapport
 
@@ -2457,31 +2456,34 @@ La Commission des banques traite avec le Conseil fédéral par l’intermédiair
 Département fédéral des finances et remet un rapport annuel au Conseil fédéral à
 l’intention de l’Assemblée fédérale. Le Conseil fédéral et le Département fédéral des
 finances peuvent demander des rapports spéciaux complémentaires.
-91
 92
 93
 94
+95
+96
+97
+98
+99
+100
+101
+102
+103
 
 [RO 1997 3. RO 2001 2197 annexe ch. I 9]
 Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 Introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
-95
 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-96
 RS 952.0
-97
 RS 954.1
-98
 RS 951.31
-99
 Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
 depuis le 1er fév. 1997 (RS 954.11).
-100 Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
+Introduit par le ch. I de l’O du 14 janv. 1976, en vigueur depuis le 1er avril 1976
 (RO 1976 91).
-101 Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
-102 Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Tit. introduit par le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
+Nouvelle teneur selon le ch. I de l’O du 4 oct. 1999 (RO 1999 2891).
 
 35
 
@@ -2490,18 +2492,18 @@ Art. 53
 
 Crédit
 
-Comptes103
+Comptes104
 
 1 Les comptes de la Commission des banques et de son secrétariat sont soumis aux
 
 dispositions qui régissent les finances de la Confédération.
 2 La Commission des banques peut faire figurer dans son budget un crédit global au
 
-sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la Confédération104. Elle peut mettre des dépenses de biens et services et de personnel à la
-charge de ce crédit.105
-Art. 54106
+sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la Confédération105. Elle peut mettre des dépenses de biens et services et de personnel à la
+charge de ce crédit.106
+Art. 54107
 
-Echange de données107
+Echange de données108
 
 1 La Commission des banques et la Banque nationale suisse sont autorisées à échan-
 
@@ -2516,7 +2518,7 @@ banque, d’un négociant en valeurs mobilières ou de la Banque nationale suiss
 est autorisé dans la mesure où il est nécessaire pour surmonter une crise du système
 financier ou d’un établissement particulier.
 
-15.108 Garantie des dépôts
+15.109 Garantie des dépôts
 Art. 55
 
 Devoir de communication
@@ -2526,14 +2528,14 @@ Devoir de communication
 prononcé de mesures protectrices au sens de l’art. 26, al. 1, let. e à h, de la loi ou
 l’ouverture de la faillite bancaire au sens de l’art. 33 de la loi et l’informe des dernières données communiquées selon l’art. 19, al. 2, let. b et c.
 
-103
 104
-
 105
-106
 
+106
 107
+
 108
+109
 
 36
 
@@ -2563,7 +2565,7 @@ seront levées, ou
 b.
 
 les créances privilégiées au sens des art. 37b de la loi et 23 de l’ordonnance
-du 30 juin 2005 sur la faillite bancaire109 ne sont pas affectées par les mesures protectrices ordonnées.
+du 30 juin 2005 sur la faillite bancaire110 ne sont pas affectées par les mesures protectrices ordonnées.
 
 Art. 56
 
@@ -2584,7 +2586,7 @@ Plan de remboursement
 
 nommé par la Commission des banques dresse un plan de remboursement comprenant les créances inscrites dans les livres de la banque qui sont considérées comme
 dépôts privilégiés au sens des art. 37b de la loi et 23 de l’ordonnance du 30 juin
-2005 sur la faillite bancaire110 et ne sont pas remboursées selon l’art. 37a de la loi.
+2005 sur la faillite bancaire111 et ne sont pas remboursées selon l’art. 37a de la loi.
 2 Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans
 
 le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
@@ -2610,8 +2612,8 @@ Droits des déposants
 A l’échéance du délai fixé à l’art. 56, les déposants disposent envers l’organisme de
 garantie des dépôts d’un droit au remboursement de leurs dépôts garantis au sens de
 l’art. 37h de la loi.
-109
 110
+111
 
 RS 952.812.32
 RS 952.812.32
@@ -2622,10 +2624,10 @@ RS 952.812.32
 
 Crédit
 
-Art. 60 et 61111
+Art. 60 et 61112
 
-16. Dispositions finales112
-Art. 62113
+16. Dispositions finales113
+Art. 62114
 
 Dispositions transitoires de la modification du 30 septembre 2005
 
@@ -2642,25 +2644,35 @@ décider d’un régime spécial pour certaines banques.
 4 La société d’audit doit vérifier ces montants la première fois dans le cadre de la
 
 révision des comptes annuels 2007.
+Art. 62a115
+
+Dispositions transitoires de la modification du 14 mars 2008
+
+1 Les négociants en devises en exercice qui seront soumis désormais à la loi doivent
+
+s’annoncer auprès de l’autorité de surveillance dans un délai de trois mois à compter
+de l’entrée en vigueur de la présente modification de l’ordonnance.
+2 Ils doivent, dans un délai d’un an à compter de l’entrée en vigueur, satisfaire aux
+
+exigences de la loi et déposer une requête en autorisation. Ils peuvent continuer leur
+activité jusqu’à ce que l’autorité de surveillance ait rendu sa décision.
+3 L’autorité
+
+de surveillance peut, dans des cas particuliers, prolonger les délais
+mentionnés dans le présent article.
 Art. 63
 
-Entrée en vigueur114
+Entrée en vigueur116
 
 1 La présente ordonnance entre en vigueur le 1er juillet 1972.
-2 ...115
+2 ...117
 
-Dispositions finales de la modification du 1er décembre 1980116
-Dispositions finales de la modification du 23 août 1989117
-Dispositions finales de la modification du 4 décembre 1989118
-
-111
 112
 113
 114
 115
 116
 117
-118
 
 38
 
@@ -2670,32 +2682,41 @@ Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1
 (RO 2005 4849).
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
+Introduit par le ch. I de l'O du 14 mars 2008 (RO 2008 1199).
 Introduit par le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
 Abrogé par le ch. I de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
-(RO 2005 4849).
-RO 1980 1814. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
-(RO 2005 4849).
-RO 1989 1772. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
-(RO 2005 4849).
-RO 1989 2542. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
 
 Banques et caisses d’épargne – O
 
 952.02
 
-Dispositions finales de la modification du 12 décembre 1994119
-Dispositions transitoires de la modification du 29 novembre 1995120
-Dispositions finales de la modification du 8 décembre 1997121
+Dispositions finales de la modification du 1er décembre 1980118
+Dispositions finales de la modification du 23 août 1989119
+Dispositions finales de la modification du 4 décembre 1989120
+Dispositions finales de la modification du 12 décembre 1994121
+Dispositions transitoires de la modification du 29 novembre 1995122
+Dispositions finales de la modification du 8 décembre 1997123
 
+118
 119
+120
+121
+122
+123
 
+RO 1980 1814. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+(RO 2005 4849).
+RO 1989 1772. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+(RO 2005 4849).
+RO 1989 2542. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+(RO 2005 4849).
 RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-120 RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-121 RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
 
 39
@@ -2704,9 +2725,9 @@ RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1e
 
 Crédit
 
-Annexe I122
+Annexe I124
 
-122
+124
 
 40
 
@@ -2716,9 +2737,9 @@ Abrogée par le ch. II de l’O du 24 mars 2004, avec effet au 1er janv. 2005
 Banques et caisses d’épargne – O
 
 952.02
-Annexe II123
+Annexe II125
 
-123
+125
 
 Abrogée par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
 
