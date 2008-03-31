@@ -3,13 +3,13 @@ jurisdiction: "GR"
 number: "618.120"
 title: "Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/51280/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/51282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9727"
 format: "pdf"
 ---
 
-618.120 Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer - und Asylgesetzgebung
+618.120 Ausführungsbestimmungen zur Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung
 (ABzGVVzAAG)
 Gestützt auf Art. 38 der Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes 1 sowie auf Art. 45
 Abs. 1 der Kantonsverfassung 2
@@ -61,7 +61,7 @@ Kosten für die Fremdbetreuung der Kinder.
 
 Art.
 
-3
+3 4
 
 Grundbedarf
 
@@ -69,31 +69,31 @@ Der Grundbedarf für den Lebensunterhalt einer Familie wird nach der Anzahl Fami
 für:
 1 Person
 
-Fr. 982.–
+Fr. 989.–
 
 2 Personen
 
-Fr. 1 503.–
+Fr. 1 514.–
 
 3 Personen
 
-Fr. 1 827.–
+Fr. 1 840.–
 
 4 Personen
 
-Fr. 2 101.–
+Fr. 2 116.–
 
 5 Personen
 
-Fr. 2 376.–
+Fr. 2 393.–
 
 pro weitere Person
 
-Fr. 275.–
+Fr. 277.–
 
 Art.
 
-4
+4 5
 
 Ergänzungsbedarf
 
@@ -101,27 +101,27 @@ Zur Bestreitung der über den Grundbedarf hinaus anfallenden Kosten wird gemesse
 ein Ergänzungsbedarf festgelegt für:
 1 Person
 
-Fr. 233.–
+Fr. 235.–
 
 2 Personen
 
-Fr. 438.–
+Fr. 441.–
 
 3 Personen
 
-Fr. 591.–
+Fr. 595.–
 
 4 Personen
 
-Fr. 744.–
+Fr. 749.–
 
 5 Personen
 
-Fr. 847.–
+Fr. 853.–
 
 pro weitere Person
 
-Fr. 102.–
+Fr. 103.–
 
 Art.
 
@@ -132,7 +132,6 @@ Festlegung der Mietkosten
 1 Bei der Berechnung des Lebensbedarfs ist der tatsächliche Mietzins einer der Haushaltsgrösse der Familie
 
 entsprechenden Wohnung einzubeziehen.
-
 2 Enthält der Mietvertrag einen offensichtlich untersetzten Mietzins, wird ein der Grösse des Mietobjektes entsprechender
 
 ortsüblicher Mietzins festgelegt.
@@ -162,7 +161,7 @@ Art.
 
 8
 
-Lohngestehungs-kosten
+Lohngestehungskosten
 
 1 Als Lohngestehungskosten werden pro erwerbstätige Person pauschal 250 Franken bei Vollzeitbeschäftigung
 
@@ -199,3 +198,11 @@ BR 110.100
 3
 
 SR 823.21
+
+4
+
+Fassung gemäss RB vom 11. März 2008; am 1. April 2008 in Kraft getreten.
+
+5
+
+Fassung gemäss RB vom 11. März 2008; am 1. April 2008 in Kraft getreten.
