@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.111"
 title: "Rebbauverordnung"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/100873/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/100877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19669"
 format: "pdf"
 ---
@@ -14,30 +14,33 @@ format: "pdf"
 
 Rebbauverordnung (RebV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 3, 21 und 24 des Gesetzes vom 13. September 1995 über den Rebbau [BSG
-916.141.1] (RebG),
+gestützt auf Artikel 1 Absatz 2, Artikel 21 Absatz 3 und Artikel 24 des Gesetzes vom 13. September 1995
+über den Rebbau (RebG) [BSG 916.141.1], [Ingress Fassung vom 23. 1. 2008]
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-Art. 1
+Art. 1 [Fassung vom 23. 1. 2008]
 Bielerseeregion [Fassung vom 27. 11. 2002]
-Die Verwendung von Bezeichnungen für Weine der Kategorie 1 aus der Produktionsregion Bielersee
-richtet sich nach dem Reglement der Rebgesellschaft Bielersee über die kontrollierten
-Ursprungsbezeichnungen.
+Die Verwendung von Bezeichnungen für Weine mit kontrollierter Ursprungsbezeichnung aus der
+Produktionsregion Bielersee richtet sich nach dem Reglement über die kontrollierten
+Ursprungsbezeichnungen (KUR) [BSG 916.141.112] der Rebgesellschaft Bielersee.
 Art. 2 [Fassung vom 27. 11. 2002]
 Thunerseeregion
 1 In der Produktionsregion Thunersee gelten nebst den in Artikel 2 Absatz 2 RebG [BSG 916.141.1]
 
 genannten auch sämtliche weiteren Gemeinden mit Seeanstoss und bewilligter Rebfläche als
 Rebbaugemeinden.
-2 Weine aus der Produktionsregion Thunersee müssen zu 100 Prozent aus Traubengut hergestellt
+2 Die Verwendung von Bezeichnungen für Weine mit kontrollierter Ursprungsbezeichnung aus dieser
 
-werden, das aus dem Rebgebiet jener Ortschaft stammt, deren Namen sie tragen.
+Produktionsregion richtet sich nach dem AOC-Reglement der Rebgesellschaft Thunersee [BSG
+916.141.114]. [Fassung vom 23. 1. 2008]
 Art. 3 [Fassung vom 27. 11. 2002]
 Übriges Kantonsgebiet
 1 Als weitere Produktionsregion wird das übrige Kantonsgebiet bezeichnet.
-2 Weine aus dieser Produktionsregion müssen zu 100 Prozent aus Traubengut hergestellt werden, das
+2 Die Verwendung von Bezeichnungen für Weine mit kontrollierter Ursprungsbezeichnung aus dieser
 
-aus dem Rebgebiet jener Ortschaft stammt, deren Namen sie tragen.
+Produktionsregion richtet sich nach dem AOC-Reglement der Rebgesellschaft Thunersee. [Fassung vom
+23. 1. 2008]
+
 Art. 4
 ... [Aufgehoben am 27. 1. 1999]
 Art. 5
@@ -59,8 +62,8 @@ liegen.
 3 Als rationell nicht bewirtschaftbar gelten Parzellen oder Parzellenteile, bei denen eine maschinelle
 
 Bewirtschaftung durch die Steilheit, durch Mauern oder infolge anderer Umstände verunmöglicht wird.
-Art. 7
 
+Art. 7
 Beschlüsse der Berufsorganisationen
 1 Die Berufsorganisationen teilen ihre Beschlüsse rechtsetzenden Inhalts innert zehn Tagen seit
 
@@ -117,8 +120,8 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 22. April 1987 über den Rebbau und
 2. Reglement vom 24. September 1957 über die obligatorische Weinlesekontrolle.
-Art. 11
 
+Art. 11
 Inkrafttreten
 Diese Verordnung tritt zusammen mit dem Gesetz über den Rebbau in Kraft.
 Bern, 29. Mai 1996
@@ -135,3 +138,7 @@ BAG 99–22, in Kraft am 1. 1. 1999
 BAG 03–6, in Kraft am 1. 2. 2003
 25.5.2005 V
 BAG 05–57, in Kraft am 1. 9. 2005
+23.1.2008 V
+BAG 08–18, in Kraft am 1. 4. 2008
+Übergangsbestimmung
+Weine bis und mit Jahrgang 2007 dürfen nach bisherigem Recht bezeichnet werden.
