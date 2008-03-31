@@ -5,18 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20050101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-171.21
 Bundesgesetz
 über Bezüge und Infrastruktur der Mitglieder
-der eidgenössischen Räte und über die Beiträge an die
-Fraktionen
+der eidgenössischen Räte und über die Beiträge
+an die Fraktionen
+
+171.21
+
 (Parlamentsressourcengesetz, PRG)1
-vom 18. März 1988 (Stand am 8. Februar 2005)
+vom 18. März 1988 (Stand am 1. April 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 79 und 83 der Bundesverfassung2,
@@ -38,16 +40,16 @@ Art. 25
 
 Jahreseinkommen für Vorbereitung der Ratsarbeit
 
-Die Ratsmitglieder erhalten für die Vorbereitung der Ratsarbeit ein Jahreseinkommen von 24 000 Franken.
-Art. 36
+Die Ratsmitglieder erhalten für die Vorbereitung der Ratsarbeit ein Jahreseinkommen von 25 000 Franken6.
+Art. 37
 
 Taggeld
 
 1 Für jeden Arbeitstag, an dem ein Ratsmitglied an Sitzungen seines Rates, einer
 
 Kommission oder Delegation, seiner Fraktion oder deren Vorstand teilnimmt, sowie
-für jeden Arbeitstag, an dem es im Auftrag des Ratspräsidenten oder einer Kommission eine besondere Aufgabe erfüllt, wird ihm als Einkommen ein Taggeld von
-400 Franken ausbezahlt.
+für jeden Arbeitstag, an dem es im Auftrag des Ratspräsidenten oder einer Kommis-
+
 AS 1988 1162
 1
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
@@ -64,6 +66,9 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006). Siehe auch Art. 15a hiernach.
 6
+Jahreseinkommen gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217;
+BBl 2008 149 161).
+7
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
 
@@ -73,27 +78,30 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 
 Bundesversammlung
 
+sion eine besondere Aufgabe erfüllt, wird ihm als Einkommen ein Taggeld von
+425 Franken8 ausbezahlt.
 2 Kann ein Ratsmitglied wegen Krankheit oder Unfall an einer Sitzung nicht teil-
 
 nehmen, so hat es Anspruch auf einen angemessenen Ersatz für das entgangene
-Taggeld.7
+Taggeld.9
 3 Während
 
 eines Mutterschaftsurlaubs wird der Parlamentarierin das entgangene
 Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs ist Artikel 35a
-des Arbeitsgesetzes vom 13. März 19648 sinngemäss anwendbar.9
+des Arbeitsgesetzes vom 13. März 196410 sinngemäss anwendbar.11
 
-Art. 3a10
+Art. 3a12
 
 Jahresentschädigung für Personal- und Sachausgaben
 
-Die Ratsmitglieder erhalten eine Jahresentschädigung von 30 000 Franken als Beitrag zur Deckung der Personal- und Sachausgaben, die der Erfüllung ihres parlamentarischen Mandates dienen.
+Die Ratsmitglieder erhalten eine Jahresentschädigung von 31 250 Franken13 als
+Beitrag zur Deckung der Personal- und Sachausgaben, die der Erfüllung ihres parlamentarischen Mandates dienen.
 Art. 4
 
 Mahlzeiten- und Übernachtungsentschädigung
 
 Die Ratsmitglieder erhalten eine Mahlzeiten- und eine Übernachtungsentschädigung.
-Art. 511
+Art. 514
 
 Reiseentschädigung
 
@@ -104,23 +112,26 @@ Art. 6
 Distanzentschädigung
 
 Die Ratsmitglieder, die weit von Bern entfernt wohnen und lange Reisezeiten benötigen, erhalten eine Distanzentschädigung.
-Art. 6a12
+Art. 6a15
 
 Betreuungszulage
 
 Die Ratsmitglieder erhalten eine volle Betreuungszulage gemäss der Gesetzgebung
 über das Bundespersonal. Betreuungszulagen, die das Ratsmitglied oder der andere
 Elternteil aus einer anderen Tätigkeit erhalten, werden angerechnet.
-
-7
 8
 9
 10
 11
 12
+13
+14
+15
 
 2
 
+Taggeld gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217; BBl 2008
+149 161).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3661 3663; BBl 2002 7082 7102).
 SR 822.11
@@ -128,6 +139,8 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3661 3663; BBl 2002 7082 7102).
 Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
+Jahresentschädigung gemäss Ziff. I der V der BVers vom 20. März 2008 (AS 2008 1217;
+BBl 2008 149 161).
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3629 3631; BBl 2002 4001 4006).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
@@ -135,7 +148,7 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 
 Parlamentsressourcengesetz
 
-Art. 713
+Art. 716
 
 171.21
 
@@ -149,7 +162,7 @@ Vorsorge für Alter, Invalidität und Tod.
 a.
 
 an eine vom Ratsmitglied bezeichnete Vorsorgeeinrichtung im Sinne des
-Bundesgesetzes vom 25. Juni 198214 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; oder
+Bundesgesetzes vom 25. Juni 198217 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; oder
 
 b.
 
@@ -166,7 +179,7 @@ Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge im Falle von
 Selbständigerwerbenden beziehen können.
 5 Die Verordnung der Bundesversammlung regelt die Einzelheiten.
 
-Art. 815
+Art. 818
 
 Kranken- und Unfallversicherung
 
@@ -179,18 +192,18 @@ Tätigkeit in der Schweiz ist Sache des Ratsmitgliedes.
 
 Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von
 der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen
-werden. Die Verordnung der Bundesversammlung vom 18. März 198816 zum Parlamentsressourcengesetz regelt die Einzelheiten.
-Art. 8a17
+werden. Die Verordnung der Bundesversammlung vom 18. März 198819 zum Parlamentsressourcengesetz regelt die Einzelheiten.
+Art. 8a20
 
 Überbrückungshilfe
 
 1 Ein Ratsmitglied kann eine Überbrückungshilfe geltend machen, wenn es:
 
-13
-14
-15
 16
 17
+18
+19
+20
 
 a.
 
@@ -264,7 +277,7 @@ Für Repräsentationsauslagen der Räte, der Ratspräsidenten und der Kommission
 für die Wahrung der Beziehungen zu den ausländischen Parlamenten, für die Tätigkeit in internationalen parlamentarischen Organisationen und für den Beizug von
 Experten und Auskunftspersonen werden die erforderlichen Kredite auf dem Weg
 des Voranschlages eingeräumt.
-Art. 1418
+Art. 1421
 
 Ausführung des Gesetzes
 
@@ -272,7 +285,7 @@ Ausführung des Gesetzes
 
 lung geregelt.
 
-18
+21
 
 4
 
@@ -295,8 +308,8 @@ Art. 15
 
 Aufhebung des bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 197219 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197220 zum Taggeldergesetz werden aufgehoben.
-Art. 15a21
+Das Bundesgesetz vom 17. März 197222 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197223 zum Taggeldergesetz werden aufgehoben.
+Art. 15a24
 
 Übergangsbestimmung zu Artikel 2
 
@@ -309,22 +322,22 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Juli 1988 in Kraft.
 
-Schlussbestimmung der Änderung vom 13. Dezember 200222
-Ratsmitglieder, die gemäss Artikel 723 des Parlamentsressourcengesetzes vom
-18. März 1988 in der Fassung vom 4. Oktober 199624 Anspruch auf einen Beitrag an
+Schlussbestimmung der Änderung vom 13. Dezember 200225
+Ratsmitglieder, die gemäss Artikel 726 des Parlamentsressourcengesetzes vom
+18. März 1988 in der Fassung vom 4. Oktober 199627 Anspruch auf einen Beitrag an
 ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
-19
-20
-21
 22
 23
 24
+25
+26
+27
 
 [AS 1972 1488, 1981 1602, 1983 1940]
 [AS 1972 1492, 1983 1442 1940 Ziff. II]
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Jan. 2004 bis 31. Dez.
-2007 (AS 2003 5007; BBl 2003 5615).
+Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft bis 31. Dez. 2007
+(AS 2003 5007; BBl 2003 5615).
 AS 2003 3661 3663; BBl 2002 7082 7102
 Diese Bestimmung hat heute eine neue Fassung.
 AS 1997 539 540; BBl 1996 III 129 140
