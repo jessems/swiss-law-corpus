@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/809"
 title: "Verordnung des EDI vom 23. November 2005 über Bedarfsgegenstände"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.023.21
 
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 34 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
@@ -60,9 +60,7 @@ Bedarfsgegenstände aufgrund ihrer Beschaffenheit offensichtlich dafür bestimmt
 sind, mit Lebensmitteln in Berührung zu kommen.
 3 Die Angaben nach Absatz 1 können auch auf der Verpackung, einer Etikette oder
 
-einem Schild, das sich bei der Abgabe in unmittelbarer Nähe des Bedarfsgegenstandes befindet, angebracht werden. Die Angabe nach Absatz 1 Buchstabe c darf
-jedoch nur dann auf einem Schild angebracht werden, wenn sie aus technischen
-Gründen nicht direkt auf dem Bedarfsgegenstand angebracht werden kann.
+einem Schild, das sich bei der Abgabe in unmittelbarer Nähe des Bedarfsgegenstandes befindet, angebracht werden. Die Angabe nach Absatz 1 Buchstabe c darf jedoch nur dann auf einem Schild angebracht werden, wenn sie aus technischen Gründen nicht direkt auf dem Bedarfsgegenstand angebracht werden kann.
 
 AS 2005 6363
 1
@@ -264,10 +262,10 @@ ständen bedarf der Bewilligung des BAG.
 nachweisen kann, dass das Endprodukt den in Artikel 34 Absatz 1 LGV genannten
 Anforderungen genügt.
 3 Das BAG veröffentlicht die Bewilligung im Schweizerischen Handelsamtsblatt.
-4 Betriebseigene, einheitliche Produktionsabfälle dürfen zur Herstellung von
-Bedarfsgegenständen verwendet werden, wenn das Endprodukt den in Artikel 34
-Absatz 1 LGV genannten Anforderungen genügt.
+4 Betriebseigene, einheitliche Produktionsabfälle dürfen zur Herstellung von Be-
 
+darfsgegenständen verwendet werden, wenn das Endprodukt den in Artikel 34
+Absatz 1 LGV genannten Anforderungen genügt.
 Art. 11
 
 Kunststoffüberzüge, -lackierungen und -beschichtungen
@@ -290,8 +288,8 @@ Art. 12
 
 Mitteilungspflicht
 
-Wer Kunststoffe herstellt, verarbeitet oder importiert, muss dem BAG neue
-Erkenntnisse über gesundheitsschädigende Eigenschaften dieser Stoffe unaufgefordert und unverzüglich mitteilen.
+Wer Kunststoffe herstellt, verarbeitet oder importiert, muss dem BAG neue Erkenntnisse über gesundheitsschädigende Eigenschaften dieser Stoffe unaufgefordert
+und unverzüglich mitteilen.
 
 4. Abschnitt: Bedarfsgegenstände aus Zellglasfolien (Cellophan)
 Art. 13
@@ -398,8 +396,8 @@ Art. 19
 
 Mitteilungspflicht
 
-Wer Zellglasfolien herstellt, verarbeitet oder einführt, muss dem BAG neue
-Erkenntnisse über gesundheitsschädigende Eigenschaften dieser Stoffe unaufgefordert und unverzüglich mitteilen.
+Wer Zellglasfolien herstellt, verarbeitet oder einführt, muss dem BAG neue Erkenntnisse über gesundheitsschädigende Eigenschaften dieser Stoffe unaufgefordert
+und unverzüglich mitteilen.
 
 5. Abschnitt:
 Bedarfsgegenstände aus Keramik, Glas, Email und ähnlichen
@@ -475,8 +473,7 @@ Art. 25
 
 Paraffine und Wachse
 
-Paraffine und Wachse, die zur Herstellung der unmittelbaren Verpackung von
-Lebensmitteln dienen, müssen:
+Paraffine und Wachse, die zur Herstellung der unmittelbaren Verpackung von Lebensmitteln dienen, müssen:
 a.
 
 den Anforderungen der Pharmacopoea Helvetica, editio septima3, entsprechen;
@@ -552,8 +549,7 @@ die Toxikologie eines Stoffes;
 
 b.
 
-die Art und die Konzentration der Stoffe, die in das Lebensmittel oder in
-lebensmittelsimulierende Prüfflüssigkeiten migrieren können;
+die Art und die Konzentration der Stoffe, die in das Lebensmittel oder in lebensmittelsimulierende Prüfflüssigkeiten migrieren können;
 
 c.
 
@@ -582,6 +578,114 @@ die Gute Herstellungspraxis hergestellt und verwendet werden.
 
 Grenzwerte nicht überschritten werden.
 
+8b. Abschnitt:6 Verpackungstinten
+Art. 26e
+
+Geltungsbereich
+
+1 Die Bestimmungen dieses Abschnitts gelten für Verpackungstinten als spezifische
+
+Bestandteile von Bedarfsgegenständen.
+2 Die Bestimmungen dieses Abschnitts gelten nicht, wenn:
+
+6
+
+a.
+
+die Verpackungstinten-Schicht in direkten Kontakt mit Lebensmitteln gelangt;
+
+b.
+
+eine Migration der Stoffe aus den Verpackungstinten in die Lebensmittel
+aufgrund der Beschaffenheit der Bedarfsgegenstände unmöglich ist;
+
+c.
+
+das Auslaufen der Stoffe oder ihr Entweichen als Gas ausgeschlossen werden kann.
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1061).
+
+9
+
+817.023.21
+Art. 26f
+
+Lebensmittel und Gebrauchsgegenstände
+
+Definitionen
+
+1 Verpackungstinten sind Zubereitungen aus Druckfarben und Drucklacken, die zur
+
+Bedruckung der Oberfläche von Bedarfsgegenständen bestimmt sind, die nicht in
+direkte Berührung mit den Lebensmitteln kommt.
+2 Sie werden namentlich aus Bindemitteln, Farbstoffen, Pigmenten, Weichmachern,
+
+Lösungsmitteln, Trockenstoffen sowie weiteren Additiven hergestellt und durch ein
+geeignetes Druck- oder Lackierverfahren auf die Bedarfsgegenstände aufgebracht.
+3 In ihrem fertigen Zustand sind Verpackungstinten-Schichten dünne Schichten aus
+
+trockener oder erhärteter Drucktinte oder Druckfarbe auf der Oberfläche Bedarfsgegenstände.
+Art. 26g
+
+Zulässige Stoffe
+
+Verpackungstinten dürfen nur aus den in Anhang 1 Listen I und II sowie in Anhang 6 aufgeführten Stoffen unter Einhaltung der dort genannten Voraussetzungen
+hergestellt werden.
+Art. 26h
+
+Meldepflicht für weitere Stoffe
+
+1 Die Verwendung aller weiteren Stoffe, die nicht in den Listen I und II nach An-
+
+hang 1 aufgeführt sind, muss dem BAG von der zuständigen Person gemeldet werden.
+2 Der
+
+Meldung ist ein Dossier beizulegen, das insbesondere folgende Angaben
+umfasst:
+a.
+
+die Toxikologie der Stoffe;
+
+b.
+
+die in das Lebensmittel oder in lebensmittelsimulierende Prüfflüssigkeiten
+migrierenden Stoffe;
+
+c.
+
+die Methoden zur spurenanalytischen Bestimmung der Stoffe;
+
+d.
+
+die technische Notwendigkeit der Anwendung der Stoffe.
+
+3 Das BAG legt die Anwendungsbedingungen für die gemeldeten Stoffe fest und
+
+informiert die Vollzugsbehörden über die Anmeldung jedes neuen Stoffes.
+Art. 26i
+
+Anforderungen
+
+1 Unter normalen, vorhersehbaren Bedingungen dürfen Beschichtungen aus Ver-
+
+packungstinten die darin enthaltenen Stoffe nur in Mengen, die gesundheitlich
+unbedenklich sind und keine inakzeptable Veränderung der Zusammensetzung oder
+der organoleptischen Eigenschaften der Lebensmittel herbeiführen, an Lebensmittel
+abgeben.
+2 Bei den Stoffen nach Absatz 1 dürfen die in Anhang 6 beziehungsweise Anhang 1
+
+aufgeführten Migrationsgrenzwerte nicht überschritten werden.
+3 Verpackungstinten
+
+müssen nach den branchenüblichen Leitfäden für die Gute
+Herstellungs- und Druckpraxis hergestellt und verwendet werden.
+
+10
+
+Bedarfsgegenstände
+
+817.023.21
+
 9. Abschnitt: Anpassung der Anhänge
 Art. 27
 Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
@@ -593,48 +697,47 @@ Art. 28
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-6
-7
-
 1.
 
-Kunststoffverordnung vom 26. Juni 19956;
+Kunststoffverordnung vom 26. Juni 19957;
 
 2.
 
-Verordnung vom 26. Juni 19957 über Zellglasfolien.
+Verordnung vom 26. Juni 19958 über Zellglasfolien.
 
-[AS 1995 3350, 1998 613, 2004 503, 2005 3389 Ziff. II 1]
-[AS 1995 3373]
-
-9
-
-817.023.21
 Art. 29
-
-Lebensmittel und Gebrauchsgegenstände
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-Schlussbestimmung der Änderung vom 15. Nov. 20068
+
+Schlussbestimmung der Änderung vom 15. November 20069
 Bedarfsgegenstände aus Silikon nach dem 8a. Abschnitt können noch bis zum
 31. Januar 2007 nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und
 an die Konsumentinnen und Konsumenten abgegeben werden.
 
-8
+Übergangsbestimmungen zur Änderung vom 7. März 200810
+Verpackungstinten nach dem 8b. Abschnitt können noch bis zum 31. März 2010
+nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und an die Konsumentinnen und Konsumenten abgegeben werden.
 
+7
+8
+9
 10
 
+[AS 1995 3350, 1998 613, 2004 503, 2005 3389 Ziff. II 1]
+[AS 1995 3373]
 AS 2006 4989
+AS 2008 1061
+
+11
 
 817.023.21
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 19
-(Art. 7, 9 Abs. 2–4 und 16 Abs. 3)
+Anhang 111
+(Art. 7, 9 Abs. 2–4, 16 Abs. 3, 26g und 26i Abs. 2)
 
 Kunststoffe, die bestimmungsgemäss mit Lebensmitteln
 in Berührung kommen dürfen, und Anforderungen
@@ -679,22 +782,22 @@ von Polymeren direkt beeinflussen (z.B. Katalysatoren).
 
 Ebenfalls zulässig sind die Salze (Doppelsalze und saure Salze eingeschlossen) des Aluminiums, Ammoniums, Calciums, Eisens, Magnesiums, Kaliums, Natriums und Zinks der zulässigen Säuren, Phenole oder Alkohole; die
 Bezeichnung «… Säure(n), Salze» erscheint in der Liste, wenn die zugehörige(n) freie(n) Säure(n) nicht aufgeführt ist (sind). In diesen Fällen bedeutet
-der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Calciums,
-Eisens, Magnesiums, Kaliums, Natriums und des Zinks».
-
-9
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4989).
+der Begriff «Salze» «Salze des Aluminiums, Ammoniums, Calciums, Eisens, Magnesiums, Kaliums, Natriums und des Zinks».
 
 11
 
-817.023.21
+12
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 15. Nov. 2006 (AS 2006 4989). Bereinigt
+gemäss Ziff. II 1 der V des EDI vom 7. März 2008 (AS 2008 1061).
+
+Bedarfsgegenstände
+
 2.4
 
 3
 
-Lebensmittel und Gebrauchsgegenstände
+817.023.21
 
 Die Additive nach Ziffer 2.1 dürfen die in Liste II dieses Anhangs aufgeführten Grenzwerte nicht überschreiten. Sie müssen hinsichtlich Reinheitskriterien von guter technischer Qualität sein und müssen den besonderen
 Anforderungen nach Liste III dieses Anhangs genügen.
@@ -745,11 +848,11 @@ Für Substanzen, die einer Substanzgruppe mit gleicher Grundstruktur zugeordnet 
 als Gruppengrenzwert, wenn mehrere Substanzen der Gruppe gleichzeitig
 eingesetzt werden. Solche Grenzwerte sind in den Listen mit dem Buchstaben «T» (total) hinter dem Zahlenwert gekennzeichnet.
 
-12
+13
 
 817.023.21
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3.7
 
@@ -762,23 +865,22 @@ b. Die Grenzwerte der freien Säuren müssen eingehalten werden.
 3.8
 
 Stoffe, die in Materialien und Gegenständen enthalten sind, müssen den
-spezifischen Migrationsgrenzwerten (SML) oder den höchstzulässigen Restgehalten der Stoffe (QM) entsprechen. Sind für einen Stoff beide Werte vorhanden, so findet der QM nur dann Anwendung, wenn der SML nicht
-bestimmt werden kann.
+spezifischen Migrationsgrenzwerten (SML) oder den höchstzulässigen Restgehalten der Stoffe (QM) entsprechen. Sind für einen Stoff beide Werte vorhanden, so findet der QM nur dann Anwendung, wenn der SML nicht bestimmt werden kann.
 
 3.9
 
 Die Kontrolle der Einhaltung der Migrationsgrenzwerte erfolgt gemäss den
-im Schweizerischen Lebensmittelbuch (Ausgabe 2002)10 aufgeführten Verfahren. Die Migrationswerte können auch mittels Anwendung allgemein
-anerkannter, auf wissenschaftlichen Daten beruhender Diffusionsmodelle
-bestimmt werden. Der Nachweis einer Nicht-Konformität eines Materials
-oder eines Gegenstands muss experimentell bestätigt werden.
+im Schweizerischen Lebensmittelbuch (Ausgabe 2002)12 aufgeführten Verfahren. Die Migrationswerte können auch mittels Anwendung allgemein anerkannter, auf wissenschaftlichen Daten beruhender Diffusionsmodelle bestimmt werden. Der Nachweis einer Nicht-Konformität eines Materials oder
+eines Gegenstands muss experimentell bestätigt werden.
 
 4
 
 Bedeutung der verwendeten Abkürzungen
 Die in den Listen verwendeten Abkürzungen haben folgende Bedeutung:
 
-10
+12
+
+14
 
 DL
 FP
@@ -839,8 +941,6 @@ analytische Toleranz eingeschlossen
 In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
 3003 Bern.
 
-13
-
 2
 CAS Nr.
 
@@ -887,7 +987,7 @@ Acrylic acid, tert-butyl ester
 Acrylic acid, dicyclopentenyl ester
 Acrylic acid, dodecyl ester
 
-14
+15
 
 817.023.21
 
@@ -933,7 +1033,7 @@ Teil A: Liste der Monomere und sonstigen Ausgangsstoffe
 
 I
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 002035-75-8
 
@@ -948,7 +1048,7 @@ N-(2-Aminoethyl)-beta-alanine, sodium salt
 3-Aminopropyltriethoxysilane
 11-Aminoundecanoic acid
 
-15
+16
 
 000140-88-5
 000103-11-7
@@ -991,7 +1091,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 5
 
@@ -1038,7 +1138,7 @@ Bemerkungen
 
 817.023.21
 
-16
+17
 
 007664-41-7
 000123-99-9
@@ -1064,7 +1164,7 @@ Benzoic acid
 Benzyl alcohol
 Bicyclo[2.2.1]hept-2-ene
 Bis(4-aminocyclohexyl)methane
-N,N'-Bis[4-(ethoxycarbonyl)phenyl]-1,4,5,8-naphthalene-tetracarboxydiimide
+N,N’-Bis[4-(ethoxycarbonyl)phenyl]-1,4,5,8-naphthalene-tetracarboxydiimide
 1,3-Bis(2-hydroxyethoxy)benzene
 Bis(2-hydroxyethyl) ether
 2,2-Bis(hydroxymethyl)-1-butanol
@@ -1094,7 +1194,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 1,8
 
@@ -1115,7 +1215,7 @@ Grenzwert der Migration
 (mg/kg)
 
 s. Dipropyleneglycol
-s. Dicyclohexylmethane-4,4'-diisocyanate
+s. Dicyclohexylmethane-4,4’-diisocyanate
 
 s. list III.5
 
@@ -1185,7 +1285,7 @@ Caprolactone
 Caprylic acid
 Carbon monoxide
 
-17
+18
 
 2
 CAS Nr.
@@ -1193,7 +1293,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 QMA = n.d. (DL = 0,02 mg/6 dm2)
 Comonomer for polymeric additive
@@ -1201,7 +1301,7 @@ Comonomer for polymeric additive
 QM = 1 mg/kg in FP (e.a. epoxy, MW = 43)
 QMA = 0,05 mg/6 dm2
 
-s. 4,4'-Dihydroxydiphenyl sulphone
+s. 4,4’-Dihydroxydiphenyl sulphone
 w. borate salts
 SML = n.d. or QM = 1 mg/kg in FP
 
@@ -1280,7 +1380,7 @@ n-Decanoic acid
 1,6-Diaminohexane
 2,4-Diamino-6-phenyl-1,3,5-triazine
 
-18
+19
 
 2
 CAS Nr.
@@ -1288,7 +1388,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 0,05
 
@@ -1349,31 +1449,31 @@ Bemerkungen
 000127-63-9
 
 1,4-Dichlorobenzene
-4,4'-Dichlorodiphenyl sulphone
-Dicyclohexylmethane-4,4'-diisocyanate
+4,4’-Dichlorodiphenyl sulphone
+Dicyclohexylmethane-4,4’-diisocyanate
 Diethyleneglycol
 Diethylenetriamine
-4,4'-Difluorobenzophenone
+4,4’-Difluorobenzophenone
 1,2-Dihydroxybenzene
 1,3-Dihydroxybenzene
 1,4-Dihydroxybenzene
-4,4'-Dihydroxybenzophenone
-4,4'-Dihydroxybiphenyl
-4,4'-Dihydroxydiphenyl sulphone
+4,4’-Dihydroxybenzophenone
+4,4’-Dihydroxybiphenyl
+4,4’-Dihydroxydiphenyl sulphone
 Dimethylaminoethanol
-3,3'-Dimethyl-4,4'-diaminodicyclohexyl methane
-3,3'-Dimethyl-4,4'-diisocyanatobiphenyl
+3,3’-Dimethyl-4,4’-diaminodicyclohexyl methane
+3,3’-Dimethyl-4,4’-diisocyanatobiphenyl
 2,6-Dimethylphenol
 2,2-Dimethyl-1,3-propanediol
 1,3-Dioxolane
 Dipentaerythritol
 Diphenyl carbonate
-Diphenylether-4,4'-diisocyanate
-Diphenylmethane-2,4'-diisocyanate
-Diphenylmethane-4,4'-diisocyanate
+Diphenylether-4,4’-diisocyanate
+Diphenylmethane-2,4’-diisocyanate
+Diphenylmethane-4,4’-diisocyanate
 Diphenyl sulphone
 
-19
+20
 
 2
 CAS Nr.
@@ -1381,7 +1481,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 
@@ -1453,7 +1553,7 @@ Bemerkungen
 
 Dipropyleneglycol
 Divinylbenzene
-N,N'-Divinyl-2-imidazolidinone
+N,N’-Divinyl-2-imidazolidinone
 n-Dodecanedioic acid
 1-Dodecene
 Epichlorohydrin
@@ -1476,7 +1576,7 @@ Fumaric acid
 Glucose
 Glutaric acid
 
-20
+21
 
 2
 CAS Nr.
@@ -1484,7 +1584,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 15 (T)
 
@@ -1575,7 +1675,7 @@ Isophthalic acid
 Isophthalic acid, dimethyl ester
 Isoprene
 
-21
+22
 
 2
 CAS Nr.
@@ -1583,7 +1683,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 5
 0,05
@@ -1675,7 +1775,7 @@ Methacrylic acid, isobutyl ester
 Methacrylic acid, isopropyl ester
 Methacrylic acid, methyl ester
 
-22
+23
 
 2
 CAS Nr.
@@ -1683,7 +1783,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 4
 Bemerkungen
@@ -1733,7 +1833,7 @@ Grenzwert der Migration
 000098-83-9
 025513-64-8
 
-4,4'-Methylenebis(3-chloro-2,6-diethylaniline)
+4,4’-Methylenebis(3-chloro-2,6-diethylaniline)
 1,4-(Methylenedioxy)butane
 N-Methylolacrylamide
 
@@ -1748,7 +1848,7 @@ Myristic acid
 2,6-Naphthalenedicarboxylic acid
 2,6-Naphthalenedicarboxylic acid, dimethyl ester
 
-23
+24
 
 000868-77-9
 002177-70-0
@@ -1785,7 +1885,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 5
 0,05
@@ -1867,7 +1967,7 @@ Octadecyl isocyanate
 1-Octene
 Oleic acid
 Oxalic acid
-4,4'-Oxybis(benzenesulphonyl azide)
+4,4’-Oxybis(benzenesulphonyl azide)
 Palmitic acid
 Pentaerythritol
 1-Pentanol
@@ -1883,7 +1983,7 @@ Phosphorous acid, triethyl ester
 Phthalic acid
 o-Phthalic acid
 
-24
+25
 
 2
 CAS Nr.
@@ -1891,7 +1991,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 n.d. (DL = 0,02, a.t.i.)
 
@@ -1961,7 +2061,7 @@ Resin acids and Rosin acids
 Resorcinol
 Resorcinol diglycidyl ether
 
-25
+26
 
 Polyethyleneglycol
 Polypropyleneglycol
@@ -1984,7 +2084,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 0,05 (e.a. Pyromellitic
 acid)
@@ -2061,7 +2161,7 @@ Syrups, hydrolysed starch, hydrogenated
 Terephthalic acid
 Terephthalic acid dichloride
 
-26
+27
 
 2
 CAS Nr.
@@ -2069,7 +2169,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 7,5
 7,5 (T) (e.a. Terephthalic
@@ -2119,7 +2219,7 @@ Terephthalic acid, dimethyl ester
 Tetraethyleneglycol
 Tetrafluoroethylene
 Tetrahydrofuran
-N,N,N',N'-Tetrakis(2-hydroxypropyl)ethylenediamine
+N,N,N’,N’-Tetrakis(2-hydroxypropyl)ethylenediamine
 2,4-Toluene diisocyanate
 2,6-Toluene diisocyanate
 2,4-Toluene diisocyanate, dimer
@@ -2139,7 +2239,7 @@ Tripropyleneglycol
 
 Urea
 
-27
+28
 
 2
 CAS Nr.
@@ -2147,7 +2247,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 5 (T)
 5 (T)
@@ -2231,7 +2331,7 @@ Dicyclopentadiene
 N-Methylolmethacrylamide
 Vinylpyrrolidone
 
-28
+29
 
 2
 CAS Nr.
@@ -2255,9 +2355,9 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
-29
+30
 
 5
 
@@ -2318,7 +2418,7 @@ Name bzw. chemische Bezeichnung des Stoffes
 
 II
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 817.023.21
 
@@ -2368,7 +2468,7 @@ Behenamide
 Behenic acid
 Bentonite
 
-30
+31
 
 2
 CAS Nr.
@@ -2376,7 +2476,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 s. list III.11
 s. list III.11
@@ -2415,7 +2515,7 @@ Bis(4-ethylbenzylidene)sorbitol
 1,1-Bis(2-hydroxy-3,5-di-tert-butylphenyl)ethane
 Bis(methylbenzylidene)sorbitol
 
-31
+32
 
 110553-27-0
 010043-11-5
@@ -2440,7 +2540,7 @@ Benzoic acid, ethyl ester
 Benzoic acid, methyl ester
 Benzoic acid, propyl ester
 2,5-Bis(5-tert-butyl-2-benzoxazolyl)thiophene
-N,N'-Bis-(3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionyl)hydrazide
+N,N’-Bis-(3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionyl)hydrazide
 Bis(2,6-di-tert-butyl-4-methylphenyl)pentaerythritol diphosphite
 Bis(2,4-di-tert-butylphenyl)pentaerythritol diphosphite
 Bis(2,4-dicumylphenyl)pentaerythritol diphosphite
@@ -2450,7 +2550,7 @@ Bis(2,4-dicumylphenyl)pentaerythritol diphosphite
 Boron nitride
 Butane
 1,4-Butanediol
-4,4'-Butylidene-bis(6-tert-butyl-3-methylphenyl-ditridecylphosphite)
+4,4’-Butylidene-bis(6-tert-butyl-3-methylphenyl-ditridecylphosphite)
 
 2
 CAS Nr.
@@ -2458,7 +2558,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 0,05
 6
@@ -2490,7 +2590,7 @@ Bemerkungen
 
 817.023.21
 
-32
+33
 
 009004-34-6
 009004-36-8
@@ -2547,7 +2647,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 15 (T)
 
@@ -2565,7 +2665,7 @@ Bemerkungen
 2
 CAS Nr.
 
-33
+34
 
 Cristobalite
 014464-46-1
@@ -2604,7 +2704,7 @@ Diethyleneglycol
 000111-46-6
 1,4-Dihydroxybenzene
 000123-31-9
-4,4'-Dihydroxybenzophenone
+4,4’-Dihydroxybenzophenone
 000611-99-4
 2,4-Dimethyl-6-(1-methylpentadecyl)phenol
 134701-20-5
@@ -2614,7 +2714,7 @@ Dimethyl sulphoxide
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 30 (T)
 0,6
@@ -2640,7 +2740,7 @@ Bemerkungen
 
 817.023.21
 
-34
+35
 
 118337-09-0
 
@@ -2673,19 +2773,19 @@ cis-11-Eicosenamide
 Erucamide
 Erucic acid
 Ethanol
-2-Ethoxy-2'-ethyloxanilide
+2-Ethoxy-2’-ethyloxanilide
 Ethylcarboxymethylcellulose
 Ethylcellulose
-N,N'-Ethylenebisoleamide
-N,N'-Ethylenebispalmitamide
-N,N'-Ethylenebisstearamide
+N,N’-Ethylenebisoleamide
+N,N’-Ethylenebispalmitamide
+N,N’-Ethylenebisstearamide
 Ethylenediaminetetraacetic acid
 Ethyleneglycol
-Ethylene-N-palmitamide-N'-stearamide
+Ethylene-N-palmitamide-N’-stearamide
 Ethylhydroxyethylcellulose
 Ethylhydroxymethylcellulose
 Ethylhydroxypropylcellulose
-2,2'-Ethylidenebis(4,6-di-tert-butylphenyl) fluorophosphonite
+2,2’-Ethylidenebis(4,6-di-tert-butylphenyl) fluorophosphonite
 Fats and oils, from animal or vegetable food sources
 Fats and oils, hydrogenated, from animal or vegetable food sources
 
@@ -2695,7 +2795,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 6
 
@@ -2716,7 +2816,7 @@ Bemerkungen
 
 817.023.21
 
-35
+36
 
 000064-18-6
 000110-17-8
@@ -2758,7 +2858,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -2780,7 +2880,7 @@ Bemerkungen
 n-Hexanoic acid
 Huntite (natural calcium magnesium carbonate)
 
-36
+37
 
 45
 
@@ -2828,14 +2928,14 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 4
 Bemerkungen
 
 817.023.21
 
-37
+38
 
 007647-01-0
 012072-90-1
@@ -2858,15 +2958,15 @@ Hydrotalcite (Mg/Al carbonate complex)
 4-Hydroxybenzoic acid, methyl ester
 4-Hydroxybenzoic acid, propyl ester
 2-[2-Hydroxy-3,5-bis(1,1-dimethylbenzyl)phenyl]benzotriazole
-2-(2'-Hydroxy-3'-tert-butyl-5'-methylphenyl)-5-chloro-benzotriazole
-2-(2'-Hydroxy-3',5'-di-tert-butylphenyl)-5-chlorobenzotriazole
+2-(2’-Hydroxy-3’-tert-butyl-5’-methylphenyl)-5-chloro-benzotriazole
+2-(2’-Hydroxy-3’,5’-di-tert-butylphenyl)-5-chlorobenzotriazole
 Hydroxyethylcellulose
 1-(2-Hydroxyethyl)-4-hydroxy-2,2,6,6-tetramethyl piperidine-succinic
 acid, dimethyl ester, copolymer
 Hydroxyethylmethylcellulose
 Hydroxyethyl starch
 Hydroxymethylcellulose
-2-(2'-Hydroxy-5'-methylphenyl)benzotriazole
+2-(2’-Hydroxy-5’-methylphenyl)benzotriazole
 2-Hydroxy-4-n-octyloxybenzophenone
 Hydroxypropylcellulose
 Hydroxypropyl starch
@@ -2892,7 +2992,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 30 (T)
 6 (T)
@@ -2918,7 +3018,7 @@ Bemerkungen
 
 817.023.21
 
-38
+39
 
 008001-39-6
 001332-58-7
@@ -2952,7 +3052,7 @@ Malonic acid
 Mannitol
 Methylcarboxymethylcellulose
 Methylcellulose
-2,2'-Methylenebis(4-methyl-6-tert-butylphenol)
+2,2’-Methylenebis(4-methyl-6-tert-butylphenol)
 Methylethylcellulose
 Methylhydroxymethylcellulose
 Methylhydroxypropylcellulose
@@ -2975,7 +3075,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 1,5
 
@@ -2992,59 +3092,61 @@ Bemerkungen
 
 817.023.21
 
-2
-CAS Nr.
+40
 
-39
+002682-20-4
+012001-26-2
+001317-33-5
 
 2-Methyl-4-isothiazolin-3-one
-002682-20-4
 Mica
-012001-26-2
 Molybdenum disulphide
-001317-33-5
 Montanic acids (purified) and/or their esters with ethyleneglycol and/or
 with 1,3-butanediol and/or glycerol
 Montan wax
-008002-53-7
 Myristic acid
-000544-63-8
 7-[2H-Naphtho-(1,2-D)triazol-2-yl]-3-phenylcoumarin
-000333-62-8
 Nepheline syenite
-037244-96-5
-2,2',2"-Nitrilo(triethyl-tris(3,3',5,5'-tetra-tert-butyl-1,1'-biphenyl-2,2'080410-33-9
-diyl)phosphite
+2,2’,2"-Nitrilo(triethyl-tris(3,3’,5,5’-tetra-tert-butyl-1,1’-biphenyl-2,2’diyl)phosphite
 Octadecyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate
-002082-79-3
 Oleamide
-000301-02-0
 Oleic acid
-000112-80-1
 Oleyl alcohol
-000143-28-2
 Oxalic acid
-000144-62-7
-2,2'-Oxamidobis[ethyl-3-(3,5-di-tert-butyl-4-hydroxyphenyl)-propionate]070331-94-1
+2,2’-Oxamidobis[ethyl-3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
 Ozokerite
-012198-93-5
 Palmitic acid
-000057-10-3
 Palmitoleic acid
-000373-49-9
 Pectin
-009000-69-5
 Pentaerythritol
+Pentaerythritol-tetrakis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
+012198-93-5
+000057-10-3
+000373-49-9
+009000-69-5
 000115-77-5
-Pentaerythritol-tetrakis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)006683-19-8
-propionate]
-Pentane
-000109-66-0
+006683-19-8
+
+002082-79-3
+000301-02-0
+000112-80-1
+000143-28-2
+000144-62-7
+070331-94-1
+
+008002-53-7
+000544-63-8
+000333-62-8
+037244-96-5
+080410-33-9
+
+2
+CAS Nr.
 
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 6
 
@@ -3062,7 +3164,7 @@ Bemerkungen
 
 817.023.21
 
-40
+41
 
 Polyesters of 1,2-propanediol and/or 1,3- and/or 1,4-butanediol
 and/or polypropyleneglycol with adipic acid, which can be end-capped
@@ -3078,10 +3180,11 @@ Polyethyleneglycol sorbitan monopalmitate
 Polyethyleneglycol sorbitan monostearate
 Polyethyleneglycol sorbitan trioleate
 Polyethyleneglycol sorbitan tristearate
-Polyglycerol ricinoleate
 
+000109-66-0
 007664-38-2
 
+Pentane
 Phosphoric acid
 Phosphoric acid, mono- and di-n-alkyl (C16 and C18) esters
 Phosphorous acid, bis(2,4-di-tert-butyl-6-methylphenyl)ethyl ester
@@ -3099,7 +3202,6 @@ Polydimethylsiloxane (Mw > 6800)
 009005-67-8
 009005-70-3
 009005-71-4
-029894-35-7
 
 025322-68-3
 061788-85-0
@@ -3119,7 +3221,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 0,05
 
@@ -3148,8 +3250,10 @@ Bemerkungen
 2
 CAS Nr.
 
-41
+42
 
+Polyglycerol ricinoleate
+029894-35-7
 Polyoxyalkyl(C2-C4)dimethylpolysiloxane
 Polyphosphoric acids
 008017-16-1
@@ -3158,7 +3262,7 @@ Polypropyleneglycol
 Poly[6-[(1,1,3,3-tetramethylbutyl)amino]-1,3,5-triazine-2,4-diyl]071878-19-8
 [2,2,6,6-tetramethyl-4-piperidyl)-imino]hexamethylene[(2,2,6,6tetramethyl-4-piperidyl) imino]
 Poly-[[6-[N-(2,2,6,6-tetramethyl-4-piperidinyl)-n-butylamino]-1,3,5192268-64-7
-triazine-2,4-diyl][2,2,6,6-tetramethyl-4-piperidinyl)imino]-1,6-hexanediyl-[(2,2,6,6-tetramethyl-4-piperidinyl)imino)]-alpha-[N,N,N',N'-tetrabutyl-N"-(2,2,6,6-tetramethyl-4-piperidinyl)-N"-[6-(2,2,6,6-tetramethyl4-piperidinylamino)-hexyl]-[1,3,5-triazine-2,4,6-triamine]-omegaN,N,N',N'-tetrabutyl-1,3,5-triazine-2,4-diamine]
+triazine-2,4-diyl][2,2,6,6-tetramethyl-4-piperidinyl)imino]-1,6-hexanediyl-[(2,2,6,6-tetramethyl-4-piperidinyl)imino)]-alpha-[N,N,N’,N’-tetrabutyl-N"-(2,2,6,6-tetramethyl-4-piperidinyl)-N"-[6-(2,2,6,6-tetramethyl4-piperidinylamino)-hexyl]-[1,3,5-triazine-2,4,6-triamine]-omegaN,N,N’,N’-tetrabutyl-1,3,5-triazine-2,4-diamine]
 Potassium bromide
 007758-02-3
 Potassium hydroxide
@@ -3185,13 +3289,11 @@ Propionic acid
 001330-80-9
 1,2-Propyleneglycol monopalmitate
 029013-28-3
-1,2-Propyleneglycol monostearate
-001323-39-3
 
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 5
 
@@ -3205,8 +3307,11 @@ Bemerkungen
 
 817.023.21
 
-42
+43
 
+001323-39-3
+
+1,2-Propyleneglycol monostearate
 Propylhydroxyethylcellulose
 Propylhydroxymethylcellulose
 Propylhydroxypropylcellulose
@@ -3230,15 +3335,6 @@ Silicates, natural, silanated
 Silicic acid
 Silicic acid, lithium magnesium sodium salt
 Silicic acid, silylated
-Silicon carbide
-
-1
-Name bzw. chemische Bezeichnung des Stoffes
-
-Lebensmittel und Gebrauchsgegenstände
-
-000409-21-2
-
 001343-98-2
 053320-86-8
 
@@ -3261,6 +3357,11 @@ Lebensmittel und Gebrauchsgegenstände
 2
 CAS Nr.
 
+1
+Name bzw. chemische Bezeichnung des Stoffes
+
+Bedarfsgegenstände
+
 0,6 (e.a. Lithium)
 
 3
@@ -3277,10 +3378,12 @@ Bemerkungen
 
 817.023.21
 
-43
+44
 
+000409-21-2
 007631-86-9
 
+Silicon carbide
 Silicon dioxide
 Silicon dioxide, silanated
 Sodium bromide
@@ -3304,9 +3407,6 @@ Starch, hydrolysed
 Stearamide
 Stearic acid
 Stearic acid, esters with ethyleneglycol
-Stearoylbenzoylmethane
-058446-52-9
-
 007647-15-6
 001310-73-2
 000110-44-1
@@ -3334,7 +3434,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 30
 
@@ -3351,12 +3451,12 @@ Bemerkungen
 
 817.023.21
 
-44
+45
 
 Tragacanth gum
 Triethyleneglycol
-Triethyleneglycol bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]
 
+058446-52-9
 005793-94-2
 000110-15-6
 000126-13-6
@@ -3366,6 +3466,7 @@ Triethyleneglycol bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]
 014807-96-6
 000087-69-4
 
+Stearoylbenzoylmethane
 Stearoyl-2-lactylic acid, calcium salt
 Succinic acid
 Sucrose acetate isobutyrate
@@ -3375,11 +3476,11 @@ Sulphuric acid
 Talc
 Tartaric acid
 Taurine salts
-Terephthalic acid, diester with 2,2'-methylenebis(4-methyl-6-tertbutylphenol)
+Terephthalic acid, diester with 2,2’-methylenebis(4-methyl-6-tertbutylphenol)
 Tetraethyleneglycol
-Tetrakis(2,4-di-tert-butylphenyl)-4,4'-biphenylylene diphosphonite
-N,N,N',N'-Tetrakis(2-hydroxypropyl)ethylenediamine
-4,4'-Thiobis(6-tert-butyl-3-methylphenol)
+Tetrakis(2,4-di-tert-butylphenyl)-4,4’-biphenylylene diphosphonite
+N,N,N’,N’-Tetrakis(2-hydroxypropyl)ethylenediamine
+4,4’-Thiobis(6-tert-butyl-3-methylphenol)
 Thiodiethanol bis(3-(3,5-di-tert-butyl-4-hydroxyphenyl) propionate)
 Thiodipropionic acid, didodecyl ester
 Thiodipropionic acid, dioctadecyl ester
@@ -3397,7 +3498,6 @@ alpha-Tocopherol
 010191-41-0
 009000-65-1
 000112-27-6
-036443-68-2
 
 057569-40-1
 
@@ -3407,9 +3507,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
-
-9
+Bedarfsgegenstände
 
 0,48
 2,4
@@ -3430,13 +3528,34 @@ Bemerkungen
 
 817.023.21
 
-45
+46
+
+011138-66-2
+020427-58-1
+001314-13-2
+001314-98-3
+
+013983-17-0
+
+5
+6
 
 000122-20-3
 000077-99-6
 001709-70-2
 027676-62-6
 
+25 (T) (e.a. Zinc)
+25 (T) (e.a. Zinc)
+25 (T) (e.a. Zinc)
+
+5
+
+9
+
+036443-68-2
+
+Triethyleneglycol bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]
 Triisopropanolamine
 1,1,1-Trimethylolpropane
 1,3,5-Trimethyl-2,4,6-tris(3,5-di-tert-butyl-4-hydroxybenzyl)-benzene
@@ -3451,12 +3570,10 @@ Xanthan gum
 Zinc hydroxide
 Zinc oxide
 Zinc sulphide
-011138-66-2
-020427-58-1
-001314-13-2
-001314-98-3
 
-013983-17-0
+3
+Grenzwert der Migration
+(mg/kg)
 
 2
 CAS Nr.
@@ -3464,20 +3581,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
-
-25 (T) (e.a. Zinc)
-25 (T) (e.a. Zinc)
-25 (T) (e.a. Zinc)
-
-5
-
-5
-6
-
-3
-Grenzwert der Migration
-(mg/kg)
+Lebensmittel und Gebrauchsgegenstände
 
 s. list III.14
 
@@ -3490,7 +3594,7 @@ Bemerkungen
 
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 III
 
@@ -3573,14 +3677,13 @@ Novolak-Glycidylether (NOGE), einschliesslich 2,2-Bis(4-hydroxyphenyl)methan-bis
 
 Die Verwendung von NOGE für die Herstellung von Konserveninnenbeschichtungen ist verboten. Der Einsatz von NOGE bei anderen Verwendungen unterliegt keinen Einschränkungen, sofern die allgemeinen
 Anforderungen nach Artikel 34 LGV eingehalten werden.
-
-46
+47
 
 817.023.21
 
-Bedarfsgegenstände
-
 6
+
+Lebensmittel und Gebrauchsgegenstände
 
 Aromatische Amine
 Bedarfsgegenstände dürfen primäre aromatische Amine (ausgedrückt als
@@ -3653,25 +3756,26 @@ b. Arsen
 0,01 Massenprozent
 c. Barium
 0,01 Massenprozent
-d. Cadmium11
+d. Cadmium13
 0,01 Massenprozent
-e. Chrom(III)12
+e. Chrom(III)14
 0,10 Massenprozent
 
-11
-12
+13
+14
+
+48
 
 Siehe Ziff. 9.6
 Chrom(VI)-Pigmente dürfen nicht verwendet werden.
 
-47
-
 817.023.21
+
+Bedarfsgegenstände
+
 f.
 g.
 h.
-
-Lebensmittel und Gebrauchsgegenstände
 
 Blei
 Quecksilber
@@ -3752,12 +3856,11 @@ a. Gehalt an mineralischen Kohlenwasserstoffen mit weniger als
 25 Kohlenstoffen: nicht mehr als 5 Massenprozent;
 b. Viskosität von mindestens 11 × 10–6 m2/s (11 Centistokes) bei 100 °C;
 c. mittleres Molekulargewicht von mindestens 500.
-
-48
-
-Bedarfsgegenstände
+49
 
 817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 14.2
 
@@ -3812,13 +3915,13 @@ Die Summe der Migrationswerte für Acrylsäureester darf den angegebenen
 Wert (6 mg/kg) nicht überschreiten, ausgenommen sind Ester mit einer
 tieferen Einschränkung.
 
-49
+50
 
-817.023.21
+Bedarfsgegenstände
 
 18
 
-Lebensmittel und Gebrauchsgegenstände
+817.023.21
 
 Methacrylsäureester
 Die Summe der Migrationswerte für Methacrylsäureester darf den angegebenen Wert (6 mg/kg) nicht überschreiten, ausgenommen sind Ester mit
@@ -3860,12 +3963,11 @@ Analyse
 Mindestens 98 % Poly(3-D-Hydroxybutyrat-co-3-D-hydroxyvalerianat),
 ermittelt nach Hydrolyse als Mischung von 3-D-Hydroxybuttersäure und
 3-D-Hydroxyvaleriansäure.
-
-50
-
-Bedarfsgegenstände
+51
 
 817.023.21
+
+Lebensmittel und Gebrauchsgegenstände
 
 Beschreibung
 Nach Isolierung weisses bis cremefarbenes Pulver.
@@ -3906,11 +4008,11 @@ N,N-Bis[4-(ethoxycarbonyl)phenyl]-1,4,5,8-naphthalintetracarboxydiimide
 Reinheit > 98,1 Massenprozent. Nur als Comonomer (max. 4 %) für
 Polyester (PET, PBT) zu verwenden.
 
-51
+52
 
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 Anhang 2
 (Art. 16 Abs. 1 und 3)
@@ -3920,9 +4022,7 @@ und Einschränkungen
 Erläuterungen zu den Listen
 1.
 
-Die in diesem Anhang angegebenen Prozentsätze beziehen sich auf das
-Gewicht und sind im Verhältnis zur Menge wasserfreier Zellglasfolie
-berechnet.
+Die in diesem Anhang angegebenen Prozentsätze beziehen sich auf das Gewicht und sind im Verhältnis zur Menge wasserfreier Zellglasfolie berechnet.
 
 2.
 
@@ -3945,8 +4045,7 @@ Nicht mehr als insgesamt 27 Prozent (m/m)
 [=Diethylenglykol]
 
 Nur für zu beschichtendes Zellglas und für
-die Verpackung von nicht feuchten
-Lebensmitteln, d. h. die kein physikalisch
+die Verpackung von nicht feuchten Lebensmitteln, d. h. die kein physikalisch
 freies Wasser an der Oberfläche aufweisen.
 Mit einem Gehalt an Mono- und Diethylenglykol von insgesamt höchstens
 30 mg/kg des Lebensmittels, das mit Folie
@@ -3978,11 +4077,11 @@ als 1 Prozent (m/m)
 – Triethylenglykol
 – Harnstoff
 
-52
+53
 
 817.023.21
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Bezeichnung
 
@@ -4019,13 +4118,13 @@ Stärkemehl
 Stärke und Stärkemehl
 – Amylose
 
-53
+54
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenstände
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -4056,22 +4155,22 @@ und 4000
 – Natriumpropionat
 Zweite Gruppe
 
-– Alkyl-(C8–C18)benzolsulfonat,
-Natriumsalz
-
-54
-
 Die Gesamtmenge der Substanzen darf
 1 mg/dm2 der unbeschichteten Folie nicht
 überschreiten. Von jeder einzelnen Substanz oder Substanzgruppe darf nicht mehr
 als 0,2 mg/dm2 der unbeschichteten Folie
 (oder eine geringere Menge, sofern angegeben) vorhanden sein.
 
+– Alkyl-(C8–C18)benzolsulfonat,
+Natriumsalz
+
+55
+
 817.023.21
 
-Bedarfsgegenstände
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -4119,13 +4218,13 @@ mg/dm2 der unbeschichteten Folie
 Freies Melamin: nicht mehr als 0,3 mg/dm2
 der unbeschichteten Folie
 
-55
+56
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenstände
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -4160,11 +4259,11 @@ Ethanol, Guanidin, Tetraethylenpentamin
 Freies Formaldehyd: nicht mehr als
 0,5 mg/dm2 der unbeschichteten Folie
 
-56
+57
 
 817.023.21
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Bezeichnung
 
@@ -4180,11 +4279,11 @@ nicht überschreiten.
 Speiseölen und Polyethylenoxid
 – Laurylsulfat des Monoethanolamins
 
-57
+58
 
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 Anhang 3
 (Art. 16 Abs. 2)
@@ -4195,9 +4294,7 @@ zulässig sind, und dazugehörige Einschränkungen
 Erläuterungen zu den Listen
 1.
 
-Die in diesem Anhang angegebenen Prozentsätze beziehen sich auf das
-Gewicht und sind im Verhältnis zur Menge wasserfreier Zellglasfolie
-berechnet.
+Die in diesem Anhang angegebenen Prozentsätze beziehen sich auf das Gewicht und sind im Verhältnis zur Menge wasserfreier Zellglasfolie berechnet.
 
 2.
 
@@ -4245,13 +4342,13 @@ Disproportionierungsprodukte und
 deren Ester mit Methyl-, Ethyl- und
 polyvalenten C2–C6-Alkoholen
 oder Gemische dieser Alkohole
-58
+59
 
 817.023.21
 
-Bedarfsgegenstände
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -4286,14 +4383,14 @@ Lebensmitteln
 – Di-n-hexylazelat
 – Dicyclohexylphthalat
 
+60
+
 Nicht mehr als 4,0 mg/dm2 des Lacks auf
 der Berührungsfläche mit den Lebensmitteln
 
-59
-
 817.023.21
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 Bezeichnung
 
@@ -4344,13 +4441,13 @@ ungesättigter Fettsäuren mit gerader
 Kohlenstoffzahl C8–C20 und Ricinolsäure, mit geradkettigen Ethyl-,
 Butyl-, Amyl- und Oleylalkoholen
 
-60
+61
 
 817.023.21
 
-Bedarfsgegenstände
-
 Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
 
 Einschränkungen
 
@@ -4382,21 +4479,18 @@ der Berührungsfläche mit den Lebensmitteln
 [=Butylhydroxyanisol, =BHA]
 
 Nicht mehr als 0,06 mg/dm2 des Lacks
-auf der Berührungsfläche mit den
-Lebensmitteln
+auf der Berührungsfläche mit den Lebensmitteln
 
 – 2,6-Di-tert-butyl-4-methylphenol
 [=Butylhydroxytoluol, =BHT]
 
 Nicht mehr als 0,06 mg/dm2 des Lacks
-auf der Berührungsfläche mit den
-Lebensmitteln
+auf der Berührungsfläche mit den Lebensmitteln
 
 – Di-n-Octylzinn-bis-(2ethylhexyl)maleat
 
 Nicht mehr als 0,06 mg/dm2 des Lacks
-auf der Berührungsfläche mit den
-Lebensmitteln
+auf der Berührungsfläche mit den Lebensmitteln
 
 5. Lösungsmittel
 
@@ -4407,13 +4501,13 @@ Die Gesamtmenge der Substanzen darf
 – Butylacetat
 – Ethylacetat
 – Isobutylacetat
-61
+62
 
 817.023.21
 
-Bezeichnung
+Bedarfsgegenstände
 
-Lebensmittel und Gebrauchsgegenstände
+Bezeichnung
 
 Einschränkungen
 
@@ -4433,15 +4527,14 @@ Einschränkungen
 – Tetrahydrofuran
 – Toluol
 
-62
-
 Nicht mehr als 0,06 mg/dm2 des Lacks
-auf der Berührungsfläche mit den
-Lebensmitteln
+auf der Berührungsfläche mit den Lebensmitteln
+
+63
 
 817.023.21
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 4
 (Art. 20)
@@ -4452,6 +4545,8 @@ Materialien
 1.
 
 2.
+
+64
 
 Die Teile von Bedarfsgegenständen aus Keramik, Glas, Email und ähnlichen
 Materialien, die mit Lebensmitteln in Kontakt kommen, dürfen während
@@ -4501,13 +4596,10 @@ Bst. b und c) des Behälters allein bezogen. Für die Beurteilung gelten die
 Grenzwerte in mg/dm2 oder mg/l, wie sie in Ziff. 1 für den entsprechenden
 Behälter festgelegt sind.
 
-63
+Bedarfsgegenstände
 
 817.023.21
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 513
+Anhang 515
 (Art. 26g und 26i Abs. 3)
 
 Bedarfsgegenstände aus Silikon, die bestimmungsgemäss
@@ -4533,18 +4625,18 @@ Erläuterungen zu den Listen
 2. In der Liste in Teil B sind Stoffe aufgeführt, die nicht zur Verwendung im Kontakt mit Lebensmitteln evaluiert wurden. Bis zum Entscheid über die Aufnahme in
 Teil A können diese Stoffe weiterhin verwendet werden, sofern die Anforderungen
 von Artikel 34 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung
-vom 23. November 200514 erfüllt sind.
+vom 23. November 200516 erfüllt sind.
 
-13
-14
-
-64
+15
+16
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, in Kraft seit
 1. Jan. 2007 (AS 2006 4989).
 SR 817.02
 
 65
+
+66
 
 3. Additive
 Acetic acid
@@ -4594,7 +4686,7 @@ CAS no
 Liste der zulässigen Stoffe für die Herstellung von Bedarfsgegenständen aus Silikon
 Teil A: Evaluierte Stoffe
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 6
 
@@ -4607,7 +4699,7 @@ Valeur limite de migration
 
 817.023.21
 
-66
+67
 
 Dodecylbenzenesulphonic acid
 
@@ -4664,7 +4756,7 @@ CAS no
 1
 Désignation
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 30
 
@@ -4733,7 +4825,7 @@ Iron oxide
 Lauric acid
 Magnesium hydroxide
 
-67
+68
 
 2
 CAS no
@@ -4741,7 +4833,7 @@ CAS no
 1
 Désignation
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 30 (T) w. Diethyleneglycol
 3 (T) w. Diethyleneglycol monobutyl ether
@@ -4756,7 +4848,7 @@ Valeur limite de migration
 
 817.023.21
 
-68
+69
 
 061791-12-6
 009004-99-3
@@ -4814,7 +4906,7 @@ CAS no
 1
 Désignation
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 42
 
@@ -4832,7 +4924,7 @@ Valeur limite de migration
 
 817.023.21
 
-69
+70
 
 009005-67-8
 009005-71-4
@@ -4888,7 +4980,7 @@ CAS no
 1
 Désignation
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 QM = 1 mg/kg in FP
 
@@ -4898,7 +4990,7 @@ Valeur limite de migration
 
 817.023.21
 
-70
+71
 
 1. Ausgangsstoffe
 3,3-Bis[(dimethylvinylsilyl)oxy]-1,5-divinyl-1,1,5,5-tetramethyl-trisiloxane
@@ -4951,7 +5043,7 @@ CAS no
 1
 Désignation
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -4971,7 +5063,7 @@ Valeur limite de migration
 
 817.023.21
 
-71
+72
 
 067923-07-3
 
@@ -5027,7 +5119,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5035,7 +5127,7 @@ Grenzwert der Migration
 
 817.023.21
 
-72
+73
 
 104780-66-7
 102782-61-6
@@ -5091,7 +5183,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5099,7 +5191,7 @@ Grenzwert der Migration
 
 817.023.21
 
-73
+74
 
 068952-00-1
 068440-81-3
@@ -5158,7 +5250,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5175,7 +5267,7 @@ N-(2-Aminoethyl)-3-(aminopropyl)dimethoxymethylsilane
 N-(2-Aminoethyl)-3-aminopropyltriethoxysilane
 N-(2-Aminoethyl)-3-aminopropyltrimethoxysilane
 
-74
+75
 
 068607-77-2
 068037-87-6
@@ -5224,7 +5316,7 @@ Tetraethoxysilane, reaction products with chlorodimethylsilane
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5282,7 +5374,7 @@ Dibutyltin dicocoate
 Dibutyltin dilaurate
 Dibutyltin oxide
 
-75
+76
 
 2
 CAS Nr.
@@ -5290,7 +5382,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5298,7 +5390,7 @@ Grenzwert der Migration
 
 817.023.21
 
-76
+77
 
 073018 55-0
 
@@ -5353,7 +5445,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5361,7 +5453,7 @@ Grenzwert der Migration
 
 817.023.21
 
-77
+78
 
 001185-55-3
 022984-54-9
@@ -5418,7 +5510,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5426,7 +5518,7 @@ Grenzwert der Migration
 
 817.023.21
 
-78
+79
 
 067774-74-7
 068411-30-3
@@ -5483,7 +5575,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5494,7 +5586,7 @@ Grenzwert der Migration
 2
 CAS Nr.
 
-79
+80
 
 Alkyl(C8-C14)sulphuric acid, ammonium salt
 090583-10-1
@@ -5545,7 +5637,7 @@ Dimethyl(cocoalkyl)benzylammonium chloride
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5602,7 +5694,7 @@ Hydrocarbons, saturated, C9-C12 (b.p. 140–220 °C)
 Hydrogen peroxide
 Iron, C3-C13-carboxylate naphthenate complexes
 
-80
+81
 
 2
 CAS Nr.
@@ -5610,7 +5702,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5668,7 +5760,7 @@ Octamethylcyclotetrasiloxane, reaction products with silica
 Paraffin oil
 Paraffin waxes and hydrocarbon waxes
 
-81
+82
 
 2
 CAS Nr.
@@ -5676,7 +5768,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5684,7 +5776,7 @@ Grenzwert der Migration
 
 817.023.21
 
-82
+83
 
 028188-24-1
 000375-73-5
@@ -5740,7 +5832,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5748,7 +5840,7 @@ Grenzwert der Migration
 
 817.023.21
 
-83
+84
 
 Poly(ethylene propylene butylene)glycol monoalkyl (C4-Cl8) ethers
 Poly(ethylene propylene)glycol
@@ -5778,7 +5870,7 @@ tris(oxy)]tris-
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 056275-01-5
 073891-93-7
@@ -5812,7 +5904,7 @@ Grenzwert der Migration
 
 817.023.21
 
-84
+85
 
 110775-80-9
 
@@ -5867,7 +5959,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5878,7 +5970,7 @@ Grenzwert der Migration
 2
 CAS Nr.
 
-85
+86
 
 Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with
 153890-18-7
@@ -5902,8 +5994,8 @@ Siloxanes and silicones, dimethyl, methyl octadecyl
 067762-83-8
 Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl
 067762-95-2
-Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl,
 150678-61-8
+Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl,
 [[dimethyl[2-7-oxabicyclo[4.1.0]hept-3-yl)-ethyl] sily]oxy] terminated
 Siloxanes and silicones, dimethyl, methyl phenethyl
 067762-82-7
@@ -5925,7 +6017,7 @@ Siloxanes and silicones, dimethyl, reaction products with polyethylsilane and si
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -5936,7 +6028,7 @@ Grenzwert der Migration
 2
 CAS Nr.
 
-86
+87
 
 Siloxanes and silicones, dimethyl, reaction products with silica
 067762-90-7
@@ -5959,7 +6051,7 @@ Siloxanes and silicones, methyl hydrogen, methyl alkyl
 Siloxanes and silicones, methyl hydrogen, methyl octyl
 068554-69-8
 Siloxanes and silicones, methyl hydrogen, reaction products with 3-chloro-1068440-89-1
-propene, 1-decene and 4,4'-methylenebis[2,6-bis-(1,1-dimethyl-ethyl)phenol
+propene, 1-decene and 4,4’-methylenebis[2,6-bis-(1,1-dimethyl-ethyl)phenol
 Siloxanes and silicones, methyl hydrogen, reaction products with polyethylene118577-98-3
 glycol monoacetate allyl ether
 Siloxanes and silicones, methyl phenyl
@@ -5982,7 +6074,7 @@ Tetrahydronaphthalene
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Lebensmittel und Gebrauchsgegenstände
+Bedarfsgegenstände
 
 3
 Grenzwert der Migration
@@ -5990,7 +6082,7 @@ Grenzwert der Migration
 
 817.023.21
 
-87
+88
 
 000104-15-4
 000102-71-6
@@ -6029,7 +6121,7 @@ CAS Nr.
 1
 Name bzw. chemische Bezeichnung des Stoffes
 
-Bedarfsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3
 Grenzwert der Migration
@@ -6039,6 +6131,2807 @@ Grenzwert der Migration
 
 817.023.21
 
-88
+Bedarfsgegenstände
+
+Anhang 617
+(Art. 26g und 26i)
+
+Listen der zulässigen Stoffe für die Herstellung
+von Verpackungstinten, und Anforderungen an diese Stoffe
+Erläuterungen zu den Listen
+Die in Teil B der Listen aufgeführten Stoffe wurden keiner offiziell anerkannten
+wissenschaftlichen Prüfung (etwa durch das wissenschaftliche Gremium der EFSA)
+unterzogen.
+Die Anwendung dieser Stoffe ist zulässig, wenn kein Übergang von diesen Stoffen
+in Lebensmittel oder Lebenmittelsimulantien festgestellt werden kann. Der entsprechende Nachweis kann durch eine Berechnung des Typs «Extremfall» oder durch
+einen praktischen Versuch erbracht werden.
+Die Stoffe in Teil B der Listen dürfen in einem Migrationstest mit der niedrigstmöglichen Konzentration, bei der ein Stoff anhand einer validierten Analysenmethode
+festgestellt werden kann, nicht nachweisbar sein. Die Nachweisgrenze hängt von der
+Beschaffenheit des Stoffes ab; dieser als Konzentration ausgedrückte Grenzwert darf
+in jedem Fall 0,01 mg/kg Lebensmittel oder Lebensmittelsimulans nicht überschreiten (analytische Toleranz eingeschlossen). Für Verbindungen, die einer Verbindungsgruppe mit ähnlicher Toxikologie oder ähnlicher Grundstruktur zugeordnet
+werden können (z.B.: Isomere), gilt dieser Grenzwert als Gruppengrenzwert.
+
+17
+
+Eingefügt durch Ziff. II 2 der V des EDI vom 7. März 2008 (AS 2008 1061).
+
+89
+
+000108-05-4
+000079-10-7
+000141-32-2
+000140-88-5
+000096-33-3
+000124-04-9
+002855-13-2
+000123-99-9
+000065-85-0
+000080-05-7
+001675-54-3
+000110-63-4
+000071-36-3
+000098-54-4
+000123-72-8
+000105-60-2
+009004-36-8
+009004-39-1
+000108-39-4
+000095-48-7
+000106-44-5
+
+Acetic acid, vinyl ester
+Acrylic acid
+Acrylic acid, n-butyl ester
+Acrylic acid, ethyl ester
+Acrylic acid, methyl ester
+Adipic acid
+1-Amino-3-aminomethyl-3,5,5-trimethyl-cyclohexane
+Azelaic acid
+Benzoic acid
+2,2-Bis(4-hydroxyphenyl)propane
+2,2-Bis(4-hydroxyphenyl)propane bis(2,3-epoxypropyl) ether (= BADGE)
+1,4-Butanediol
+1-Butanol
+4-tert-Butylphenol
+Butyraldehyde
+Caprolactam
+Cellulose acetate butyrate
+Cellulose acetate propionate
+m-Cresol
+o-Cresol
+p-Cresol
+
+90
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+I. Liste der Bindemittel (Monomere)
+Teil A: evaluierte Stoffe
+
+Lebensmittel und Gebrauchsgegenstände
+
+15
+
+0,05
+
+0,6
+s. annex 1 list III. 5
+5
+
+6
+
+12
+6 (T) s. annex 1
+6 (T) s. annex 1
+6 (T) s. annex 1
+6 (T) s. annex 1
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000091-76-9
+000111-46-6
+000126-30-7
+000101-68-8
+000106-89-8
+009004-57-3
+000107-15-3
+000107-21-1
+000050-00-0
+000110-17-8
+000056-81-5
+000124-09-4
+000629-11-8
+000109-53-5
+004098-71-9
+000121-91-5
+008001-26-1
+000110-16-7
+000108-31-6
+000079-41-4
+000097-88-1
+000097-63-2
+000080-62-6
+000067-56-1
+
+2,4-Diamino-6-phenyl-1,3,5-triazine
+Diethyleneglycol
+2,2-Dimethyl-1,3-propanediol
+Diphenylmethane 4,4''-diisocyanate
+Epichlorohydrin
+Ethylcellulose
+Ethylenediamine
+Ethyleneglycol
+Formaldehyde
+Fumaric acid
+Glycerol
+Hexamethylenediamine
+1,6-Hexanediol
+Isobutyl vinyl ether
+1-Isocyanato-3-isocyanatomethyl-3,5,5-trimethyl-cyclohexane
+Isophthalic acid
+Linseed oil
+Maleic acid
+Maleic anhydride
+Methacrylic acid
+Methacrylic acid, butyl ester
+Methacrylic acid, ethyl ester
+Methacrylic acid, methyl ester
+Methanol
+
+91
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+30 (T) w. Maleic anhydride
+30 (T) w. Maleic acid (e.a. Maleic acid)
+6 (T) s. annex 1
+6 (T) s. annex 1
+6 (T) s. annex 1
+6 (T) s. annex 1
+
+2,4
+0,05
+QM = 5 mg/kg in FP
+QM (T) = 1 mg/kg (e.a all NCO groups)
+5
+
+12
+30 (T) w. Diethyleneglycol
+15
+
+QMA = 5 mg/6 dm2
+30 (T) w. Ethyleneglycol
+0,05
+QM (T) = 1 mg/kg (e.a all NCO groups)
+QM = 1 mg/kg in FP
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000098-83-9
+009004-70-0
+000057-10-3
+000115-77-5
+000108-95-2
+000085-44-9
+025322-68-3
+025322-69-4
+000057-55-6
+008050-09-7
+008050-31-5
+008050-26-8
+008001-22-7
+000100-42-5
+08001-21-6
+000100-21-0
+026471-62-5
+000108-78-1
+000077-99-6
+000057-13-6
+000075-01-4
+
+alpha-Methylstyrene
+Nitrocellulose
+Palmitic acid
+Pentaerythritol
+Phenol
+Phthalic anhydride
+Polyethyleneglycol
+Polypropyleneglycol
+1,2-Propanediol
+Rosin
+Rosin, ester with glycerol
+Rosin, ester with pentaerythritol
+Soybean oil
+Styrene
+Sunflower oil
+Terephthalic acid
+Toluene diisocyanate
+2,4,6-Triamino-1,3,5-triazine
+1,1,1-Trimethylolpropane
+Urea
+Vinyl chloride
+
+92
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+ND (DL = 0,01 mg/kg) or QM = 1 mg/kg in FP
+
+7,5
+QM (T) = 1 mg/kg (e.a.all NCO groups)
+30
+6
+
+0,05
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+93
+
+000109-92-2
+001687-30-5
+000085-42-7
+000688-84-6
+000107-25-5
+051728-26-8
+015625-89-5
+
+000108-94-1
+000542-92-7
+000077-73-6
+
+000098-86-2
+057472-68-1
+026570-48-9
+068901-05-3
+042978-66-5
+053814-24-7
+
+Acetophenone
+Acrylic acid, diester with dipropyleneglycol
+Acrylic acid, diester with polyethyleneglycol
+Acrylic acid, diester with tripropyleneglycol
+
+2,2-Bis(4-hydroxyphenyl)propane-epichlorohydrin copolymer diacrylate
+p-Cresol, styrenated
+Cyclohexanone
+1,3-Cyclopentadiene
+Dicyclopentadiene
+Drying oils
+Drying oil acids
+Epoxides, cycloaliphatic
+Ethyl vinyl ether
+Hexahydrophthalic acid
+Hexahydrophthalic anhydride
+Methacrylic acid, 2-ethylhexyl ester
+Methyl vinyl ether
+Pentaerythritol ethoxylate tetraacrylate
+1,1,1-Trimethylolpropane triacrylate
+Vegetable oil acids, dimers
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Teil B: nicht evaluierte Stoffe
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+94
+
+000123-86-4
+000141-78-6
+000067-64-1
+000103-23-1
+
+Acetic acid, butyl ester
+Acetic acid, ethyl ester
+Acetone
+Adipic acid, bis(2-ethylhexyl) ester
+Alkyl(C8-C22)sulphonic acid
+Aluminium hydroxide
+Ammonia
+Benzoic acid
+Benzoic acid, butyl ester
+Benzyl alcohol
+Bis(4-aminocyclohexyl)methane
+2,5-Bis(5-tert-butyl-2-benzoxazolyl)thiophene
+1-Butanol
+Calcium hydroxide
+Caprylic acid
+Carbonic acid, calcium sait
+Carboxymethylcellulose, sodium salt
+Castor oil
+Cellulose acetate butyrate
+Citric acid
+Citric acid, triethyl ester
+021645-51-2
+007664-41-7
+000065-85-0
+000136-60-7
+000100-51-6
+001761-71-3
+007128-64-5
+000071-36-3
+001305-62-0
+000124-07-2
+000471-34-1
+009004-32-4
+008001-79-4
+009004-36-8
+000077-92-9
+000077-93-0
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+II. Liste der Additive
+Teil A: evaluierte Stoffe
+
+Lebensmittel und Gebrauchsgegenstände
+
+0,05
+0,6
+
+18
+6
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+009004-53-9
+000128-37-0
+000111-46-6
+000112-34-5
+000111-90-0
+000108-01-0
+015571-58-1
+025265-71-8
+027176-87-0
+000112-84-5
+000064-17-5
+009004-57-3
+000060-00-4
+000107-21-1
+000111-76-2
+000056-81-5
+025395-31-7
+025637-84-7
+025496-72-4
+001323-38-2
+000102-76-1
+000060-01-5
+
+Dextrin
+2,6-Di-tert-butyl-p-cresol (= BHT)
+Diethyleneglycol
+Diethyleneglycol monobutyl ether
+
+Diethyleneglycol monoethyl ether
+
+Dimethylaminoethanol
+Di-n-octyltin bis(2-ethylhexyl mercaptoacetate)
+Dipropyleneglycol
+Dodecylbenzenesulphonic acid
+Erucamide
+Ethanol
+Ethylcellulose
+Ethylenediaminetetraacetic acid
+Ethyleneglycol
+Ethyleneglycol monobutyl ether
+
+Glycerol
+Glycerol diacetate
+Glycerol dioleate
+Glycerol monooleate
+Glycerol monoricinoleate
+Glycerol triacetate
+Glycerol tributyrate
+
+95
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+30 (T) w. Diethyleneglycol
+3 (T) sum with
+CAS 000112-34-5 and CAS 000111-90-0
+
+30
+
+3
+30 (T) w. Ethyleneglycol
+3 (T) sum with
+CAS 000111-90-0 and CAS 000111-76-2
+3 (T) sum with
+CAS 000112-34-5 and CAS 000111-76-2
+18
+0,006 (e.a. Sn)
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000122-32-7
+000139-44-6
+036653-82-4
+009004-62-0
+009032-42-2
+002440-22-4
+000106-14-9
+001332-58-7
+000138-22-7
+008062-15-5
+006904-78-5
+008001-26-1
+001309-48-4
+000110-16-7
+009004-67-5
+000078-93-3
+009004-65-3
+000108-10-1
+002682-20-4
+000141-43-5
+027107-89-7
+052270-44-7
+009004-70-0
+
+Glycerol trioleate
+Glycerol tris(12-hydroxystearate)
+Hexadecanol
+Hydroxyethylcellulose
+Hydroxyethylmethylcellulose
+2-(2'''-Hydroxy-5'''-methylphenyl)benzotriazole
+12-Hydroxystearic acid
+Kaolin
+Lactic acid, butyl ester
+Lignosulphonic acid
+Linoleic acid, manganese salt
+Linseed oil
+Magnesium oxide
+Maleic acid
+Methylcellulose
+Methyl ethyl ketone
+Methylhydroxypropylcellulose
+Methyl isobutyl ketone
+2-Methyl-4-isothiazolin-3-one
+Monoethanolamine
+Mono-n-octyltin tris(2-ethylhexyl mercaptoacetate)
+Neodecanoic acid, cobalt(II) salt
+
+Nitrocellulose
+
+96
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+5
+ND (DL = 0,02 mg/kg, a.t.i.)
+0,05
+1,2 (e.a. Sn)
+0,05 (T) (e.a. all Co salts)
+0,05 (e.a. Neodecanoic acid)
+
+5
+
+30 (T) w. Maleic anhydride
+
+0,24
+0,6 (T) (e.a. all Mn salts)
+
+30
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+97
+
+Polyethyleneglycol
+Polyethyleneglycol dioleate
+Polyethyleneglycol monoalkyl(C16-C18) ether
+Polyethyleneglycol sorbitan trioleate
+Polyethylene wax
+Polypropyleneglycol
+1,2-Propanediol
+1-Propanol
+2-Propanol
+Resin acids and rosin acids
+
+000112-92-5
+006700-85-2
+006535-19-9
+000301-02-0
+000112-80-1
+000057-10-3
+006683-19-8
+001241-94-7
+000084-74-2
+
+1-Octadecanol
+n-Octanoic acid, cobalt salt
+n-Octanoic acid, manganese salt
+Oleamide
+Oleic acid
+Palmitic acid
+Pentaerythritol tetrakis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
+Phosphoric acid, diphenyl 2-ethylhexyl ester
+Phthalic acid, dibutyl ester
+Phthalic acid, diesters with primary, saturated C8-C10 branched alcohols
+containing more than 60% C9
+Phthalic acid, diesters with primary, saturated C9-C11 branched alcohols
+containing more than 90% C10
+Polydimethylsiloxane
+009016-00-6
+063148-62-9
+025322-68-3
+009005-07-6
+068439-49-6
+009005-70-3
+009002-88-4
+025322-69-4
+000057-55-6
+000071-23-8
+000067-63-0
+073138-82-6
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+0,05
+
+9 (T) w. C8-C10 esters
+
+2,4
+0.3
+9 (T) w. C9-C11 esters
+
+0,05 (T) (e.a. all Co salts)
+0,6 (T) (e.a. all Mn salts)
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+008050-09-7
+065997-06-0
+065997-13-9
+008050-15-5
+008052-10-6
+000109-43-3
+001335-30-4
+001344-00-9
+007631-86-9
+001302-42-7
+001338-43-8
+026266-57-9
+008001-22-7
+008013-07-8
+000057-11-4
+003353-05-7
+000126-13-6
+007664-93-9
+007727-43-7
+014807-96-6
+000109-99-9
+000123-28-4
+013463-67-7
+000112-70-9
+
+Rosin
+Rosin, hydrogenated
+Rosin, hydrogenated, ester with glycerol
+Rosin, hydrogenated, ester with methanol
+Rosin tall oil
+Sebacic acid, dibutyl ester
+Silicic acid, aluminium salt
+Silicic acid, aluminium sodium salt
+Silicon dioxide
+Sodium aluminate
+Sorbitan monooleate
+Sorbitan monopalmitate
+Soybean oil
+Soybean oil, epoxidized
+Stearic acid
+Stearic acid, manganese salt
+Sucrose acetate isobutyrate
+Sulphuric acid
+Sulphuric acid, barium salt
+Talc
+Tetrahydrofuran
+Thiodipropionic acid, didodecyl ester
+Titanium dioxide
+1-Tridecanol
+
+98
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+0,6
+5
+
+1 (e.a. Ba)
+
+0,6 (T) (e.a. all Mn salts)
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000112-27-6
+024800-44-0
+000057-13-6
+
+Triethyleneglycol
+Tripropyleneglycol
+Urea
+Waxes, refined, derived from petroleum based or synthetic hydrocarbon feedstocks
+
+99
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+s. annex 1 list III.14
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+071328-93-3
+068214-33-5
+068214-32-4
+068214-35-7
+068214-18-6
+000127-25-3
+054839-24-6
+000110-19-0
+000108-21-4
+000108-65-6
+000109-60-4
+000140-04-5
+000140-03-4
+068409-81-4
+067701-02-4
+067701-06-8
+085736-49-8
+085186-88-5
+068154-28-9
+063117-82-8
+029300-12-7
+025135-39-1
+
+Abietic acid, 2-hydroxy-3-sulphopropyl ester, sodium salt
+Abietic acid, fumaric acid adduct, polymer with glycerol
+Abietic acid, fumaric acid adduct, polymer with pentaerythritol
+Abietic acid, maleic anhydride adduct, polymer with glycerol
+Abietic acid, maleic anhydride adduct, polymer with pentaerythritol
+Abietic acid, methyl ester
+Acetic acid, ethoxyisopropyl ester
+Acetic acid, isobutyl ester
+Acetic acid, isopropyl ester
+Acetic acid, 2-methoxyisopropyl ester
+Acetic acid, propyl ester
+Acetylricinoleic acid, butyl ester
+Acetylricinoleic acid, methyl ester
+Acids, fatty, C6–C19, branched, cobalt(II) salts
+Acids, fatty, C14–C18
+Acids, fatty, C14–Cl8 and C16–CI8 unsaturated
+Acids, fatty, C14–C18 and C16–Cl8 unsaturated, esters with ethyleneglycol
+Acids, fatty, C16–C18 and C18 unsaturated, esters with sorbitol
+Acids, fatty, C18, butyl esters
+Acrylamide – acrylic acid – ammonium acrylate, copolymer
+Acrylamide – acrylonitrile – ethyl acrylate, copolymer
+Acrylic acid – ethyl acrylate – methyl methacrylate, copolymer
+
+100
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Teil B: nicht evaluierte Stoffe
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+101
+
+025085-34-1
+029383-53-7
+058394-64-2
+003089-55-2
+068526-86-3
+067774-74-7
+068989-00-4
+066455-29-6
+068955-19-1
+068649-05-8
+000124-68-5
+002634-33-5
+104133-71-3
+
+Acrylic acid – styrene, copolymer
+Acrylonitrile – butadiene – itaconic acid – styrene, copolymer
+Adipic acid, benzyl 2-ethylhexyl ester
+Adipic acid, benzyl octyl ester
+Alcohols, C11–C14-iso, C13-rich
+Alkyl(C10–C13)benzene
+Alkyl(CI 0–Cl 6)benzyldimethylammonium chloride
+Alkyl(C12–C14)dimethylbetaines
+Alkyl(C12–C18)sulphuric acid, sodium salt
+3-Aminobutyric acid, N-coco alkyl derivatives
+2-Amino-2-methyl-1-propanol
+1,2-Benzisothiazolin-3-one
+Benzoic acid – ethylene oxide – formaldehyde – 4-nonylphenol – disodium
+sulphosuccinate, copolymer
+1,4-Bis(3-aminopropyl)piperazine
+4,4'-Bis[[1-[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo]-1,1'-biphenyl2,2'-disulphonic acid
+1, 3-Bis[(2-ethylhexyl)oxy]propane-2-sodium sulphate
+2,3-Bis[(2-ethylhexyl)oxy]propane-1-sodium sulphate
+Bis(hydrogenated tallow alkyl)dimethylammonium chloride
+N,N-Bis(2-hydroxyethyl)(cocoalkyl)amine
+N, N -Bis(2-hydroxyethyl)oleamide
+N,N-Bis(2-hydroxyethyl)(tallow alkyl)amine
+Bis(isopropoxy)aluminium mono(acetylacetonate)
+Bis(isopropoxy)titanium bis(acetylacetonate)
+062174-79-2
+083721-45-3
+061789-80-8
+061791-31-9
+000093-83-4
+061791-44-4
+016324-24-6
+017927-72-9
+
+007209-38-3
+078952-69-9
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+013879-32-8
+026635-93-8
+000078-92-2
+005131-66-8
+003622-84-2
+001907-65-9
+000098-73-7
+004197-69-7
+068648-78-2
+000096-48-0
+000592-35-8
+008002-33-3
+068187-77-9
+068187-76-8
+068604-22-8
+026172-55-4
+004132-10-9
+001793-10-8
+061788-46-3
+061788-93-0
+061788-90-7
+061789-18-2
+061789-19-3
+068140-01-2
+
+Bis(phenoxyethyl)formal
+N,N-Bis(polyoxyethylene)oleylamine
+2-Butanol
+1-Butoxy-2-propanol
+N-Butylbenzenesulphonamide
+N-Butyl-p-toluenesulphonamide
+p-tert-Butylbenzoic acid
+2-Butylhydroquinone
+Butyraldehyde – vinyl acetate – vinyl alcohol, copolymer
+gamma-Butyrolactone
+Carbamic acid, butyl ester
+Castor oil, sulphated
+Castor oil, sulphated, ammonium salt
+Castor oil, sulphated, sodium salt
+Castor oil, suIphurized
+5-Chloro-2-methyl-4-isothiazolin-3-one
+Citric acid, tricyclohexyl ester
+Citric acid, triisopentyl ester
+Coco alkyl amines
+(Coco alkyl)dimethyl amines
+(Coco alkyl)dimethyl amines, N-oxides
+(Coco alkyl)trimethylammonium chloride
+Coconut oil fatty acid amide
+Coconut oil fatty acid N-[3-(dimethylamino)-propion-amide]
+
+102
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+2
+CAS-Nr.
+
+103
+
+Coconut oil fatty acid monoethanolamide
+068140-00-1
+Coconut oil fatty acid monoethanolamide, ethoxylated
+068425-44-5
+Copper (phthalimidomethyl)phthalocyanine
+042739-64-0
+Copper phthalocyanine, sulphonated
+068037-36-5
+Copper phthalocyanine, sulphonated, compound with dodecylamine
+073455-75-1
+Crotonic acid - vinyl acetate, copolymer
+025609-89-6
+Cyanamide, reaction products with carbon dioxide, ethylene oxide and octadecyl amine 070693-20-8
+Cyclohexane
+000110-28-7
+N-Cyclohexyl-p-toluenesulphonamide
+000080-30-8
+2-Decyl-1-hydroxyethyl-2-imidazoline
+046911-70-0
+Dehydroabietylamine
+001446-61-3
+Dibutylnaphthalenesulphonic acid, sodium salt
+025417-20-3
+Diethyldiphenylurea
+000085-98-3
+Diethyleneglycol dibenzoate
+000120-55-8
+Diethyleneglycol dipelargonate
+000106-01-4
+Diethyleneglycol monohexyl ether
+000112-59-4
+Diethyleneglycol monomethyl ether
+000111-77-3
+Dihydroabietic acid, methyl ester
+067893-02-1
+Dihydroabietyl alcohol
+026266-77-3
+2,2-Dimethoxy-2-phenylacetophenone
+024650-42-8
+4-Dimethylaminobenzoic acid, ethyl ester
+010287-53-3
+Dimethyl(cocoalkyl)benzylammonium chloride
+061789-71-7
+Dimethyldioctadecylammonium chloride
+000107-64-2
+3,5-Dimethylhexyn-3-ol
+000107-54-0
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+104
+
+082199-01-7
+004196-89-8
+003332-27-2
+034590-94-8
+064742-13-8
+064742-52-5
+064742-54-7
+064742-47-8
+064742-55-8
+064742-56-9
+064741-96-4
+064741-88-4
+064741-91-9
+109037-68-5
+
+1,6-Dimethylnaphthalenesulphonic acid, sodium salt - formaldehyde, copolymer
+2,2-Dimethyl-1,3-propanediol dibenzoate
+N,N-Dimethyltetradecylamine N-oxide
+Dipropyleneglycol monomethyl ether
+Distillates (petroleum), acid-treated middle
+Distillates (petroleurn), hydrotreated heavy naphthenic
+Distillates (petroleurn), hydrotreated heavy paraffinic
+Distillates (petroleurn), hydrotreated light
+Distillates (petroleurn), hydrotreated light paraffinic
+Distillates (petroleurn), solvent-dewaxed light paraffinic
+Distillates (petroleurn), solvent-refined heavy naphthenic
+Distillates (petroleurn), solvent-refined heavy paraffinic
+Distillates (petroleurn), solvent-refined middle
+N,N'-Ditallow alkyl[1,2-ethanediylbis(imino-3,1-propane- diyl)]-diamines,
+ethoxylated propoxylated
+n-Dodecylamine
+1-Ethoxy-2-propanol
+3-Ethoxypropionic acid, ethyl ester
+Ethylenediamine – ethylene oxide – propylene oxide, copolymer
+Ethylene oxide – formaldehyde – nonylphenol, copolymer
+2-Ethylhexanoic acid
+2-Ethylhexanoic acid, calcium salt
+2-Ethylhexanoic acid, cerium salt
+2-Ethylhexanoic acid, cobalt(II) salt
+000124-22-1
+001569-02-4
+000763-69-9
+052503-47-6
+055845-06-2
+000149-57-5
+000136-51-6
+024593-34-8
+000136-52-7
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+105
+
+015956-58-8
+061788-37-2
+022464-99-9
+029759-19-1
+001077-56-1
+000080-39-7
+008047-99-2
+009084-06-4
+036290-04-7
+104376-68-3
+
+2-Ethylhexanoic acid, manganese salt
+2-Ethylhexanoic acid, rare earth salts
+2-Ethylhexanoic acid, zirconium salt
+2-Ethylhexyl epoxystearate
+N-Ethyl-o-toluenesulphonamide
+N-Ethyl-p-toluenesulphonamide
+N-Ethyltoluenesulphonamide
+Formaldehyde – naphthalenesulphonic acid, copolymer, sodium salt
+Formaldehyde – 2-naphthalenesulphonic acid, copolymer, sodium salt
+Formaldehyde, reaction products with branched nonylphenol and cyclohexylamine,
+ethoxylated
+Formaldehyde – toluenesulphonamide, copolymer
+Fumaric acid, dibutyl ester
+Furfurol
+Glutaric acid, dimethyl ester
+Glycerol – pentaerythritoI – phthalic anhydride, copolymer
+Glycerol tribenzoate
+Glycerol triricinoleate
+2-(8-Heptadecenyl)-2-imidazoline-1-ethanol
+Hexadecyltrimethylammonium chloride
+Heptane, branched and linear
+N,N,N',N',N",N"-Hexakis(methoxymethyl)-2,4,6-triamino-1,3,5-triazine
+Hexyleneglycol
+4-Hydroxybenzoic acid, 2-ethylhexyl ester
+001338-51-8
+000105-75-9
+000098-00-0
+001119-40-0
+061215-87-0
+000614-33-5
+002540-54-7
+000095-38-5
+000112-02-7
+092045-32-4
+003089-11-0
+000107-41-5
+005153-25-3
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+002809-21-4
+034375-28-5
+000123-42-2
+000078-83-1
+025154-85-2
+006846-50-0
+025265-77-4
+053988-05-9
+084777-61-7
+000078-59-1
+003944-37-4
+005495-84-1
+027458-92-0
+064742-81-0
+000097-64-3
+063697-00-7
+068512-34-5
+008016-11-3
+091722-72-4
+067746-08-1
+068458-91 3
+000105-76-0
+014234-82-3
+001330-76-3
+
+1 -Hydroxyethane-1, 1 -diphosphonic acid
+N-Hydroxy-N-methylethanolamine
+4-Hydroxy-4-methyl-2-pentanone
+Isobutanol
+Isobuyl vinyl ether - vinyl chloride, copolymer
+Isobutyric acid, diester with 2,2,4-trimethyl-1,3-pentanediol
+Isobutyric acid, monoester with 2,2,4-trimethyl-1,3-pentanediol
+Isononanoic acid, calcium salt
+Isooctanoic acid, calcium salt
+Isophorone
+2-Isopropoxy-1-propanol
+2-Isopropylthioxanthone
+Isotridecanol
+Kerosine (petroleum), hydrodesulphurized
+Lactic acid, ethyl ester
+Lactic acid, isopropyl ester
+Lignosulphonic acid, sodium salt, sulphomethylated
+Linseed oil, epoxidized
+Linseed oil, maleated, monoethyl ester, ammonium salt
+Linseed oil, polymerized
+Linseed oil, polymer with adipic acid, isophthalic acid and trimethylolpropane
+Maleic acid, dibutyl ester
+Maleic acid, diisobutyl ester
+Maleic acid, diisooctyl ester
+
+106
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+002915-53-9
+038638-76-5
+068440-42-6
+002517-43-3
+000107-70-0
+000107-98-2
+000583-60-8
+000137-20-2
+000872-50-4
+061791-42-2
+064741-65-7
+064742-82-1
+064742-48-9
+064742-49-0
+061789-36-4
+061789-51-3
+001336-93-2
+039049-04-2
+005064-31-3
+002687-94-7
+000112-90-3
+000142-77-8
+010402-16-1
+042254-63-7
+
+Maleic acid, dioctyl ester
+Maleic anhydride – pentaerythritol – phthalic anhydride, copolymer
+Menhaden oil, polymerized, oxidized
+3-Methoxy-1-butanol
+4-Methoxy-4-methyl-2-pentanone
+1-Methoxy-2-propanol
+2-Methylcyclohexanone
+N-Methyl-N-oleoyltaurine, sodium salt
+N-Methylpyrrolidone
+N-Methyl-N-(2-sulphoethyl)cocoacylamines, sodium salt
+Naphtha (petroleum), heavy alkylate
+Naphtha (petroleum), hydrodesulphurized heavy
+Naphtha (petroleum), hydrotreated heavy
+Naphtha (petroleum), hydrotreated light
+Naphthenic acids, calcium salts
+Naphthenic acids, cobalt salts
+Naphthenic acid, manganese salts
+Neodecanoic acid, zirconium salt
+Nitrilotriacetic acid, trisodium salt
+N-Octyl-2-pyrrolidinone
+Oleamine
+Oleic acid, butyl ester
+Oleic acid, copper salt
+Oleic acid, heptyl ester
+
+107
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000142-15-4
+005420-17-7
+010460-00-1
+007173-62-8
+000540-10-3
+008012-95-1
+064771-72-8
+000078-22-8
+004196-86-5
+064742-16-1
+000092-84-2
+029761-21-5
+000078-40-0
+000126-71-6
+000078-42-2
+000101-02-0
+000085-71-2
+009003-01-4
+009003-03-6
+009003-04-7
+063148-69-6
+068891-38-3
+009086-52-6
+061791-14-8
+
+Oleic acid, 2-sulphoethyl ester, sodium salt
+Oleic acid, tetrahydrofurfuryl ester
+Oleylarmmoniurn acetate
+N-Oleyl-1,3-diaminopropane
+Palmitic acid, hexadecyl ester
+Paraffin oil
+Paraffins (petroleum), n-C5-C20
+Pentaerythritol monoricinoleate
+Pentaerythritol tetrabenzoate
+Petroleum hydrocarbon resins
+Phenothiazine
+Phosphoric acid, diphenyl isodecyl ester
+Phosphoric acid, triethyl ester
+Phosphoric acid, triisobutyl ester
+Phosphoric acid, tris(2-ethylhexyl) ester
+Phosphorous acid, triphenyl ester
+Phthalic acid, mixed esters with ethyl glycolate and methanol
+Polyacrylic acid
+Polyacrylic acid, ammonium salt
+Polyacrylic acid, sodium salt
+Polyesters of polyhydric alcohols
+Polyethyleneglycol alkyl(C12-C14) ether, sodium sulphate
+Polyethyleneglycol bis(1-phenylethyl)phenyl ether
+Polyethyleneglycol cocoamine
+
+108
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+109
+
+Polyethyleneglycol 2,4,6-tri-tert-butylphenyl ether
+Polyethyleneglycol 2,4,6-tris(isobutyl)phenyl ether sodium sulphate
+Polyethyleneglycol tris[1-(methylphenyl)ethyl]phenyl ether
+Polyethyleneglycol 2,4,6-tris(1-phenylethyl)phenyl ether
+Polyethyleneimine
+Polyethyleneimine, reaction products with 1,2-dichloro-ethane
+Poly(ethylene propylene)glycol
+
+009014-93-1
+068439-50-9
+068920-66-1
+068511-37-5
+068585-34-2
+
+Polyethyleneglycol dinonylphenyl ether
+Polyethyleneglycol ethers of C12-C14 alcohols
+Polyethyleneglycol ethers of alcohols, C16-C18 and C18 unsaturated
+Polyethyleneglycol ethers of C12-C14 alcohols, phosphates
+Polyethyleneglycol ethers of C10-Cl6 alcohols, sodium sulphates
+Polyethyleneglycol ether of 2,2-bis(4-hydroxyphenyl)-propane
+Polyethyleneglycol ethers of N-(tallow alkyl)-trimethylenediamines
+Polyethyleneglycol ether of tallow fatty alcohol
+Polyethyleneglycol hexadecyl ether
+Polyethyleneglycol isotridecyl ether
+Polyethyleneglycol nonylphenyl ether
+Polyethyleneglycol 4-nonylphenyl ether
+Polyethyleneglycol nonylphenyl ether, ammonium salt
+Polyethyleneglycol nonylphenyl ether, branched
+Polyethyleneglycol nonylphenyl phosphate
+Polyethyleneglycol octylphenyl ether
+061790-85-0
+061791-28-4
+009004-95-9
+009043-30-5
+009016-45-9
+026027-38-3
+009051-57-4
+068412-54-4
+051811-79-1
+009002-93-1
+009036-19-5
+026636-37-3
+109909-39-9
+073297-33-3
+070559-25-0
+009002-98-6
+068130-97-2
+009003-11-6
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+110
+
+068551-13-3
+011111-34-5
+009038-95-3
+027924-99-8
+
+Poly(ethylene propylene)glycol ethers of C12–C15 alcohols
+Poly(ethylene propylene)glycol ether of ethylenediaminetetrapropanol
+Poly(ethylene propylene)glycol monobutyl ether
+Poly(12-hydroxystearic acid)
+Poly(12-hydroxystearic acid), calcium salt
+Poly(2-methyl-1,3-butadiene), phenol-modified
+Polypropyleneglycol – toluene diisocyanate, copolymer
+Polyurethanes
+Polyvinyl acetate
+Polyvinylbutyrals
+Poly(vinyl ethyl ether)
+Propylene carbonate
+Propyleneglycol monobutyl ether
+1,2-Propyleneglycol monoricinoleate
+Resin acids and rosin acids, barium salts
+Resin acids and rosin acids, hydrogenated, calcium salts
+Resin acids and rosin acids, polymerised, glycerol esters
+Resin acids and rosin acids, strontium salts
+Ricinoleic acid, butyl ester
+Ricinoleic acid, 2-hydroxyethyl ester
+Ricinoleic acid, methyl ester
+Rosin amines
+Rosin, dimerized, calcium salt
+Rosin, disproportionated
+009003-20-7
+063148-65-2
+025104-37-4
+000108-32-7
+029387-86-8
+026402-31-3
+068188-14-7
+068554-12-1
+068475-37-6
+068152-78-3
+000151-13-3
+000106-17-2
+000141-24-2
+061790-47-4
+068648-50-0
+008050-09-7
+
+068071-29-4
+009057-91-4
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+065997-04-8
+068201-58-1
+065997-11-7
+068333-69-7
+008050-28-0
+065997-05-9
+068152-68-1
+065997-07-1
+083137-13-7
+000122-62-3
+064742-96-7
+064742-89-8
+064742-88-7
+052551-46-9
+001333-71-7
+066071-86-1
+067700-65-6
+066070-60-8
+000123-95-5
+010119-53-6
+000646-13-9
+090459-62-4
+000160-65-0
+
+Rosin, ethoxylated, ammonium salt
+Rosin, fumarated
+Rosin, fumarated, polymer with formaldehyde
+Rosin, fumarated, polymer with pentaerythritol
+Rosin, maleated, polymer with pentaerythritol
+Rosin, maleic acid-modified
+Rosin, polymerized
+Rosin, polymer with 2,2-bis(4-hydroxyphenyl)propane and formaldehyde
+Rosin, polymer with formaldehyde
+Rosin, reaction products with acrylic acid
+Sebacic acid, bis(2-ethylhexyl) ester
+Solvent naphtha (petroleurn), heavy aliphatic
+Solvent naphtha (petroleurn), light aliphatic
+Solvent naphtha (petroleurn), medium aliphatic
+Sorbitol tetraoleate
+Sorbitol trioleate
+Soybean oil, polymer with isophthalic acid and penta-erythritol
+Soybean oil, polymer with isophthalic acid and trimethyl-olpropane
+Soybean oil, polymer with pentaerythritol and phthalic anhydride
+Stearic acid, butyl ester
+Stearic acid, cerium salt
+Stearic acid, isobutyl ester
+Stearic acid, reaction products with diethylenetriamine, dimethyl sulphate-quaternized
+Succinic acid, dimethyl ester
+
+111
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+112
+
+012738-64-6
+068608-26-4
+000577-11-7
+091845-13-5
+061789-01-3
+061788-72-5
+068334-13-4
+068333-78-8
+068410-37-7
+061790-31-6
+061790-33-8
+061788-45-2
+061791-55-7
+067875-36-9
+
+Sucrose benzoate
+Sulphonic acids, petroleum, sodium salts
+Sulphosuccinic acid, bis(2-ethylhexyl) ester, sodium salt
+Tall oil fatty acids, compounds with N-oleyl-1,3-diaminopropane
+Tall oil fatty acids, epoxidized, 2-ethylhxyl esters
+Tall oil fatty acids, epoxidized, octyl esters
+Tall oil fatty acids, 2-ethylhexyl esters
+Tall oil fatty acids, isooctyl esters
+Tall oil fatty acids, polymers with isophthalic acid, pentaerythritol and tall oil
+Tallow alkyl amides, hydrogenated
+Tallow alkyl amines
+Tallow alkyl amines, hydrogenated
+N-(Tallow alkyl)trimethylenediamine
+Terephthalic acid, polymer with 2,2-dimethyl-1,3-propanediol, dodecanedioic acid,
+1,6-hexanediol and trimethylolpropane
+1-Tetradecanol phosphate
+Tetraethyleneglycol bis(2-ethylhexanoate)
+Tetraethyleneglycol diheptanoate
+2,4,7,9-Tetramethyl-5-decyne-4,7-diol
+2,5,8,11-Tetramethyl-6-dodecyne-5,8-diol
+o-Toluenesulphonamide
+p-Toluenesulphonamide
+Toluenesulphonamide
+p-Toluenesulphonic acid
+069029-24-9
+018268-70-7
+070729-68-9
+000126-86-3
+068227-33-8
+000088-19-7
+000070-55-3
+001333-07-9
+000104-15-4
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+113
+
+000080-40-0
+000077-90-7
+000102-71-6
+010277-04-0
+000077-89-4
+000094-28-0
+000111-21-7
+000120-56-9
+025176-75-4
+000106-10-5
+000106-06-9
+068583-52-8
+001528-48-9
+036631-30-8
+053894-23-8
+000089-04-3
+025498-49-1
+009003-22-9
+
+p-Toluenesulphonic acid, ethyl ester
+Tributyl acetylcitrate
+Triethanolamine
+Triethanolamine monooleate
+Triethyl acetylcitrate
+Triethyleneglycol bis(2-ethylhexanoate)
+Triethyleneglycol diacetate
+Triethyleneglycol dibenzoate
+Triethyleneglycol dihexanoate
+Triethyleneglycol dioctanoate
+Triethyleneglycol dipelargonate
+Triethyleneglycol, mixed diesters with decanoic acid and octanoic acid
+Trimellitic acid, triheptyl ester
+Trimellitic acid, triisodecyl ester
+Trimellitic acid, triisononyl ester
+Trimellitic acid, trioctyl ester
+Tripropyleneglycol monomethyl ether
+Vinyl acetate – vinyl chloride, copolymer
+Waxes (paraffinic), refined, derived from petroleum based or synthetic hydrocarbon
+feedstocks
+White mineral oil
+Zirconium oxide
+008042-47-5
+001314-23-4
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+3
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+007576-65-0
+000128-80-3
+000082-38-2
+020749-68-2
+000081-48-1
+004702-90-3
+001333-86-4
+012227-89-3
+000147-14-8
+000147-14-8
+000147-14-8
+000147-14-8
+000147-14-8
+000147-14-8
+000574-93-6
+014038-43-8
+057455-37-5
+000081-77-6
+035869-64-8
+001328-53-6
+001330-37-6
+
+Disperse Yellow 54
+Solvent Green 3
+Solvent Red 111
+Solvent Red 135
+Solvent Violet 13
+Solvent Yellow 93
+Pigment Black 7
+Pigment Black 11
+Pigment Blue 15
+Pigment Blue 15:1
+Pigment Blue 15:2
+Pigment Blue 15:3
+Pigment Blue 15:4
+Pigment Blue 15:6
+Pigment Blue 16
+Pigment Blue 27
+Pigment Blue 29
+Pigment Blue 60
+Pigment Brown 23
+Pigment Green 7
+Pigment Green 37
+
+114
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+III. Liste der Farbstoffe und Pigmente
+Teil A: evaluierte Stoffe
+
+Lebensmittel und Gebrauchsgegenstände
+
+47020
+61565
+60505
+564120
+60725
+48160
+77266
+77499
+74160
+74160
+74160
+74160
+74160
+74160
+74100
+77510
+77007
+69800
+20060
+74260
+74255
+
+3
+C.I.-Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+007429-90-5
+007440-50-8
+003468-63-1
+012236-62-3
+004424-06-0
+072102-84-2
+084632-50-8
+006041-94-7
+002425-85-6
+002814-77-9
+006410-41-9
+006410-32-8
+007023-61-2
+015782-05-5
+001103-39-5
+017852-99-2
+005281-04-9
+001309-37-1
+006535-46-2
+016043-40-6
+005280-78-4
+005280-68-2
+004948-15-6
+003905-19-9
+
+Pigment Metal 1
+Pigment Metal 2
+Pigment Orange 5
+Pigment Orange 36
+Pigment Orange 43
+Pigment Orange 64
+Pigment Orange 71
+Pigment Red 2
+Pigment Red 3
+Pigment Red 4
+Pigment Red 5
+Pigment Red 12
+Pigment Red 48:2
+Pigment Red 48:3
+Pigment Red 49:2
+Pigment Red 52:1
+Pigment Red 57:1
+Pigment Red 101
+Pigment Red 112
+Pigment Red 122
+Pigment Red 144
+Pigment Red 146
+Pigment Red 149
+Pigment Red 166
+
+115
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+77000
+77400
+12075
+11780
+71105
+12760
+561200
+12310
+12120
+12085
+12490
+12385
+15865:2
+15865:3
+15630:2
+15860:1
+15850:1
+77491
+12370
+73915
+20735
+12485
+71137
+20730
+
+3
+C.I.-Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+002786-76-7
+002379-74-0
+003089-17-6
+031778-10-6
+082643-43-4
+052238-92-3
+088949-33-1
+001047-16-1
+006358-30-1
+012225-08-0
+057971-98-9
+002379-75-1
+001345-05-7
+013463-67-7
+007727-43-7
+001332-73-6
+010101-41-4
+002512-29-0
+006486-23-3
+005979-28-2
+051274-00-1
+008007-18-9
+012286-66-7
+005580-57-4
+
+Pigment Red 170
+Pigment Red 181
+Pigment Red 202
+Pigment Red 208
+Pigment Red 214
+Pigment Red 242
+Pigment Red 264
+Pigment Violet 19
+Pigment Violet 23
+Pigment Violet 32
+Pigment Violet 37
+Pigment Violet 38
+Pigment White 5
+Pigment White 6
+Pigment White 21
+Pigment White 24
+Pigment White 25
+Pigment Yellow 1
+Pigment Yellow 3
+Pigment Yellow 16
+Pigment Yellow 42
+Pigment Yellow 53
+Pigment Yellow 62
+Pigment Yellow 93
+
+116
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+12475
+73360
+73907
+12514
+–
+20067
+561300
+73900
+51319
+12517
+51345
+73395
+77115
+77891
+77120
+77002
+77231
+11680
+11710
+20040
+77492
+77788
+13940
+20710
+
+3
+C.I.-Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+005280-80-8
+005590-18-1
+079953-85-8
+030125-47-4
+036888-99-0
+077465-46-4
+077804-81-0
+
+Pigment Yellow 95
+Pigment Yellow 110
+Pigment Yellow 128
+Pigment Yellow 138
+Pigment Yellow 139
+Pigment Yellow 155
+Pigment Yellow 180
+
+117
+
+2
+CAS-Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+21290
+
+20034
+56280
+20037
+56300
+56298
+
+3
+C.I.-Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+000129-17-9
+003536-49-0
+004368-56-3
+071872-19-0
+004129-84-4
+001934-21-0
+000587-98-4
+005601-29-6
+003521-06-0
+002787-91-9
+003943-82-6
+003251-84-1
+000989-38-8
+000081-88-9
+002390-63-8
+006359-45-1
+006358-36-7
+006428-31-5
+006473-13-8
+001330-38-7
+012222-04-7
+028407-37-6
+
+Acid Blue 1
+Acid Blue 3
+Acid Blue 62
+Acid Blue 317
+Acid Violet 17
+Acid Yellow 23
+Acid Yellow 36
+Acid Yellow 129
+Basic Blue 1
+Basic Blue 3
+Basic Blue 5
+Basic Blue 55
+Basic Red 1
+Basic Violet 10
+Basic Violet 11
+Basic Violet 16
+Basic Yellow 37
+Direct Black 19
+Direct Black 22
+Direct Blue 86
+Direct Blue 199
+Direct Blue 218
+
+118
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Teil B: nicht evaluierte Stoffe
+
+Lebensmittel und Gebrauchsgegenstände
+
+42025
+51004
+42140
+44044
+45160
+45170
+45175
+48013
+41001
+35255
+35435
+74180
+74190
+24401
+
+42650
+19140
+13065
+
+42045
+42051
+62045
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+11227
+60756
+73300
+61100
+11855
+
+213328-78-0
+031482-56-1
+017418-58-5
+000522-75-8
+000128-95-0
+002832-40-8
+027425-55-4
+003844-45-9
+
+119
+
+27885
+27905
+24890
+40000
+29000
+29025
+29042
+13965
+
+006227-14-1
+005489-77-0
+003051-11-4
+001325-37-7
+008005-52-5
+003214-47-9
+067969-87-3
+072705-26-1
+
+42090
+
+40002/40003
+29156
+27680
+29160
+28160
+
+203210-48-4
+001325-35-5
+006598-63-6
+006227-02-7
+003441-14-3
+002610-11-9
+
+Direct Blue 301
+Direct Orange 15
+Direct Orange 102
+Direct Red 16
+Direct Red 23
+Direct Red 81
+Direct Red 262
+Direct Violet 9
+Direct Violet 51
+Direct Yellow 4
+Direct Yellow 11
+Direct Yellow 44
+Direct Yellow 50
+Direct Yellow 118
+Direct Yellow 157
+Disperse Blue 355
+Disperse Blue 359
+Disperse Orange 25
+Disperse Red 60
+Disperse Red 364
+Disperse Violet 1
+Disperse Yellow 3
+Disperse Yellow 82
+Food Blue 2
+
+3
+C.I. Nr.
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+003536-49-0
+004553-89-3
+003567-69-9
+002611-82-7
+000915-67-3
+002783-94-0
+001934-21-0
+016823-51-1
+012238-09-4
+149315-83-3
+070210-21-8
+070161-14-7
+070616-89-6
+070210-20-7
+064181-81-3
+070210-46-7
+061951-82-4
+171172-56-8
+140876-11-5
+132579-39-6
+050662-99-2
+006539-67-9
+004197-25-5
+012237-22-8
+
+Food Blue 5
+Food Brown 3
+Food Red 3
+Food Red 7
+Food Red 9
+Food Yellow 3
+Food Yellow 4
+Reactive Blue 5
+Reactive Blue 7
+Reactive Blue 238
+Reactive Orange 5
+Reactive Orange 12
+Reactive Orange 13
+Reactive Red 24
+Reactive Red 43
+Reactive Red 45
+Reactive Red 120
+Reactive Red 220
+Reactive Red 228
+Reactive Red 235
+Reactive Yellow 2
+Reactive Yellow 3
+Solvent Black 3
+Solvent Black 27
+
+120
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+18972
+13245
+26150
+
+18209
+25810
+
+18270
+18208
+
+18279
+
+42051
+20285
+14720
+16255
+16185
+15985
+19140
+61205:1
+74460
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+012237-23-9
+061901-87-9
+032517-36-5
+061931-53-1
+094765-62-5
+006786-83-0
+001328-54-7
+017354-14-2
+003861-73-2
+061725-69-7
+037229-23-5
+012226-78-7
+012237-24-0
+061725-72-2
+061901-89-1
+061725-74-4
+061725-75-5
+061116-28-7
+061969-45-7
+071872-85-0
+013463-42-8
+010127-28-3
+061725-76-6
+061813-62-5
+
+Solvent Black 28
+Solvent Black 29
+Solvent Black 34
+Solvent Black 35
+Solvent Black 45
+Solvent Blue 4
+Solvent Blue 25
+Solvent Blue 35
+Solvent Blue 37
+Solvent Blue 44
+Solvent Blue 45
+Solvent Blue 67
+Solvent Blue 70
+Solvent Brown 28
+Solvent Brown 35
+Solvent Brown 37
+Solvent Brown 42
+Solvent Brown 43
+Solvent Brown 44
+Solvent Brown 58
+Solvent Orange 5
+Solvent Orange 6
+Solvent Orange 11
+Solvent Orange 25
+
+121
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+18745:1
+18736:1
+
+44045:1
+74350
+61554
+13390
+
+12195 + 12197
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+061901-91-5
+013011-62-6
+012237-30-8
+013463-42-8
+061969-46-8
+052256-37-8
+016294-75-0
+006925-69-5
+110342-29-5
+050926-68-6
+033270-70-1
+000085-83-6
+003176-79-2
+061725-78-8
+000509-34-2
+061725-81-3
+061901-92-6
+061901-93-7
+053802-03-2
+012237-26-2
+012237-27-3
+012227-55-3
+012239-74-6
+012271-00-0
+
+Solvent Orange 41
+Solvent Orange 45
+Solvent Orange 54
+Solvent Orange 56
+Solvent Orange 59
+Solvent Orange 62
+Solvent Orange 63
+Solvent Orange 78
+Solvent Orange 99
+Solvent Red 7
+Solvent Red 8
+Solvent Red 24
+Solvent Red 25
+Solvent Red 35
+Solvent Red 49
+Solvent Red 89
+Solvent Red 91
+Solvent Red 92
+Solvent Red 109
+Solvent Red 118
+Solvent Red 119
+Solvent Red 122
+Solvent Red 124
+Solvent Red 125
+
+122
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+12715
+26105
+26110
+16260 + 45170:1
+
+12714
+68550
+564100
+
+18745:1
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+123
+
+061969-48-0
+061725-84-6
+061725-85-7
+069899-68-9
+164251-88-1
+
+Solvent Red 127
+Solvent Red 130
+Solvent Red 132
+Solvent Red 160
+Solvent Red 195
+Solvent Red 233
+Solvent Violet 2
+Solvent Violet 8
+Solvent Violet 24
+Solvent Yellow 16
+Solvent Yellow 18
+Solvent Yellow 19
+Solvent Yellow 21
+Solvent Yellow 25
+Solvent Yellow 29
+Solvent Yellow 32
+Solvent Yellow 43
+Solvent Yellow 44
+Solvent Yellow 48
+Solvent Yellow 56
+Solvent Yellow 62
+Solvent Yellow 79
+Solvent Yellow 81
+Solvent Yellow 82
+061725-86-8
+052080-58-7
+061725-87-9
+004314-14-1
+006407-78-9
+010343-55-2
+005601-29-6
+037219-73-1
+006706-82-7
+061931-84-8
+019125-99-6
+002478-20-8
+061725-88-0
+002481-94-9
+061901-95-9
+012237-31-9
+012227-56-4
+012227-67-7
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+11021
+
+21230
+48045
+561930
+56200
+
+12700
+12740
+13900:1
+
+77301
+16055 + 45170
+42535:1
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+012239-75-7
+061116-27-6
+061931-55-3
+061969-51-5
+144246-02-6
+109945-04-2
+104244-10-2
+001325-87-7
+058569-23-6
+006417-46-5
+001324-76-1
+082338-76-9
+014154-42-8
+006992-11-6
+211502-16-8
+001325-75-3
+014302-13-7
+003520-72-7
+006505-28-8
+015793-73-4
+012236-64-5
+063467-26-5
+052846-56-7
+006448-95-9
+
+Solvent Yellow 83
+Solvent Yellow 83:1
+Solvent Yellow 88
+Solvent Yellow 89
+Solvent Yellow 135
+Solvent Yellow 146
+Solvent Yellow 162
+Pigment Blue 1
+Pigment Blue 19
+Pigment Blue 56
+Pigment Blue 61
+Pigment Blue 62
+Pigment Blue 79
+Pigment Brown 25
+Pigment Brown 41
+Pigment Green 1
+Pigment Green 36
+Pigment Orange 13
+Pigment Orange 16
+Pigment Orange 34
+Pigment Orange 38
+Pigment Orange 46
+Pigment Orange 62
+Pigment Red 22
+
+124
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+42040:1
+74265
+21110
+21160
+21115
+12367
+15602
+11775
+12315
+
+42595:2
+42750:1
+42800
+42765:1
+42595:4
+741300
+12510
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+006471-49-4
+007585-41-3
+005280-66-0
+001103-38-4
+002092-56-0
+005160-02-1
+012224-98-5
+080083-40-5
+075627-12-2
+068310-07-6
+085959-61-1
+063022-06-0
+001332-25-8
+068227-78-1
+012237-63-7
+012225-06-8
+099402-80-9
+061951-98-2
+061847-48-1
+061932-63-6
+107397-16-0
+084632-65-5
+036968-27-1
+
+Pigment Red 23
+Pigment Red 48:1
+Pigment Red 48:4
+Pigment Red 49:1
+Pigment Red 53
+Pigment Red 53:1
+Pigment Red 81
+Pigment Red 81:1
+Pigment Red 81:2
+Pigment Red 81:3
+Pigment Red 81:4
+Pigment Red 81:5
+
+Pigment Red 102
+
+Pigment Red 147
+Pigment Red 169
+Pigment Red 176
+Pigment Red 184
+Pigment Red 185
+Pigment Red 188
+Pigment Red 210
+Pigment Red 211
+Pigment Red 254
+Pigment Red 266
+
+125
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+56110
+12474
+
+12355
+15865:1
+15865:4
+15630:1
+15585
+15585:1
+45160
+45160:3
+45161:1
+45161:2
+45161:5
+45160:4
+77015
+77491
+77538
+12433
+45160:2
+12515
+12487
+12516
+12467
+12477
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+067990-05-0
+001326-03-0
+001326-04-1
+001325-82-2
+010101-66-3
+012237-62-6
+064070-98-0
+001314-13-2
+001314-98-3
+000471-34-1
+001318-74-7
+012001-26-2
+014807-96-6
+007631-86-9
+001657-16-5
+004106-67-6
+006358-85-6
+005102-83-0
+005468-75-7
+004531-49-1
+006358-37-8
+006358-31-2
+022094-93-5
+005567-15-7
+
+Pigment Red 269
+Pigment Violet 1
+Pigment Violet 2
+Pigment Violet 3
+Pigment Violet 16
+Pigment Violet 27
+Pigment Violet 39
+Pigment White 4
+Pigment White 7
+Pigment White 18
+Pigment White 19
+Pigment White 20
+Pigment White 26
+Pigment White 27
+Pigment Yellow 4
+Pigment Yellow 5
+Pigment Yellow 12
+Pigment Yellow 13
+Pigment Yellow 14
+Pigment Yellow 17
+Pigment Yellow 55
+Pigment Yellow 74
+Pigment Yellow 81
+Pigment Yellow 83
+
+126
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Lebensmittel und Gebrauchsgegenstände
+
+12466
+45170:2
+45175:1
+42535:2
+77742
+42535:3
+42555:2
+77947
+77975
+77220
+77005
+77019
+77718
+77811
+11665
+11600
+21090
+21100
+21095
+21105
+21096
+11741
+21127
+21108
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+012225-18-2
+069771-45-5
+090268-23-8
+068610-86-6
+025157-64-6
+031837-42-0
+078952-72-4
+090268-24-9
+076199-85-4
+023792-68-9
+082199-12-0
+
+Pigment Yellow 97
+Pigment Yellow 111
+Pigment Yellow 126
+Pigment Yellow 127
+Pigment Yellow 150
+Pigment Yellow 151
+Pigment Yellow 174
+Pigment Yellow 176
+Pigment Yellow 185
+Pigment Yellow 188
+Pigment Yellow 194
+
+127
+
+2
+CAS Nr.
+
+1
+Bezeichnung
+
+Bedarfsgegenstände
+
+11767
+11745
+21101
+21102
+12764
+13980
+21098
+21103
+56290
+21094
+11785
+
+3
+C.I. Nr.
+
+4
+Migrationsgrenzwert
+(mg/kg)
+
+817.023.21
+
+817.023.21
+
+128
 
 Lebensmittel und Gebrauchsgegenstände
