@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2008)
+vom 7. Dezember 1998 (Stand am 1. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -56,6 +56,11 @@ f.
 erneuerbare Energien: Wasserkraft, Sonnenenergie, Geothermie, Umgebungswärme, Windenergie und Biomasse (insbesondere Holz, ohne Abfälle
 in Kehrichtverbrennungsanlagen und Deponien);
 
+g.
+
+Abwärme: nach dem Stand der Technik nicht vermeidbare Wärmeverluste,
+die aus Energieumwandlungs- oder chemischen Prozessen (u. a. Kehrichtverbrennungsanlagen) entstehen, ausgenommen Heizwärme aus Anlagen,
+
 AS 1999 207
 1
 SR 730.0
@@ -65,15 +70,11 @@ SR 946.51
 1
 
 730.01
-g.
 
 Energie
 
-Abwärme: nach dem Stand der Technik nicht vermeidbare Wärmeverluste,
-die aus Energieumwandlungs- oder chemischen Prozessen (u. a. Kehrichtverbrennungsanlagen) entstehen, ausgenommen Heizwärme aus Anlagen,
 welche die gekoppelte Erzeugung von elektrischer und thermischer Energie
 als primäre und gleichrangige Ziele haben;
-
 h.3 Wärme-Kraft-Kopplung: gleichzeitige Nutzung von Kraft und Wärme aus
 dem Umwandlungsprozess von Brennstoff in Gasturbinen, Dampfturbinen,
 Verbrennungsmotoren, Brennstoffzellen und anderen thermischen Anlagen.
@@ -89,17 +90,14 @@ und Geräten;
 k.
 
 Verbrauchs-Zielwerte: die nach einem energietechnischen Prüfverfahren
-ermittelteten Werte über den spezifischen Energieverbrauch, die von
-bestimmten Anlagen, Fahrzeugen und Geräten nicht überschritten werden
-sollen;
+ermittelteten Werte über den spezifischen Energieverbrauch, die von bestimmten Anlagen, Fahrzeugen und Geräten nicht überschritten werden sollen;
 
 l.
 
 Pilotanlagen und -projekte: Anlagen, Fahrzeuge und Geräte sowie entsprechende Projekte, die der technischen Erprobung von Systemen dienen und
 die Erfassung von neuen wissenschaftlichen oder technischen Daten ermöglichen;
 
-m. Demonstrationsanlagen und -projekte: Anlagen, Fahrzeuge und Geräte
-sowie entsprechende Projekte, die der Markterprobung dienen und vor allem
+m. Demonstrationsanlagen und -projekte: Anlagen, Fahrzeuge und Geräte sowie entsprechende Projekte, die der Markterprobung dienen und vor allem
 die wirtschaftliche Beurteilung einer allfälligen Markteinführung ermöglichen;
 n.
 
@@ -107,8 +105,7 @@ n.
 
 2
 
-private Organisationen: Wirtschaftsverbände, energiepolitische und energietechnische Organisationen, Verkehrsverbände, Konsumenten- sowie
-Umweltorganisationen.
+private Organisationen: Wirtschaftsverbände, energiepolitische und energietechnische Organisationen, Verkehrsverbände, Konsumenten- sowie Umweltorganisationen.
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 
@@ -196,7 +193,7 @@ Energie
 
 2. Abschnitt:
 Nachweis der Produktionsart und der Herkunft von Elektrizität
-Art. 1d
+Art. 1d (alt)
 
 Inhalt des Nachweises
 
@@ -222,6 +219,61 @@ nach Absatz 1 regeln. Es kann zur Angleichung an internationale Normen zusätzli
 3 Der Nachweis nach Absatz 1 kann zur Erfüllung der Informationspflicht nach
 
 Artikel 1b verwendet werden.
+Art. 1d5 (neu) Herkunftsnachweis
+1 Wer Elektrizität produziert und ins Netz einspeist, kann durch eine für diesen
+
+Fachbereich akkreditierte Konformitätsbewertungsstelle (Ausstellerin) die eingespeiste Elektrizität erfassen und dafür Herkunftsnachweise ausstellen lassen.
+2 Wer Elektrizität produziert und nach Artikel 7a oder gestützt auf Verträge zwi-
+
+schen Produzenten und Netzbetreibern im Rahmen der Zubaumengen nach Artikel 7b Absatz 1 des Gesetzes ins Netz einspeist, muss durch eine Ausstellerin die
+eingespeiste Elektrizität erfassen lassen.
+3 Ausstellerinnen stellen einen Herkunftsnachweis aus insbesondere über:
+
+a.
+
+die produzierte Elektrizitätsmenge;
+
+b.
+
+die Energieträger, welche zur Produktion der Elektrizität eingesetzt wurden;
+
+c.
+
+den Zeitraum und den Ort der Produktion.
+
+4 Herkunftsnachweise für Elektrizität aus erneuerbaren Energien nach Artikel 7a des
+
+Gesetzes dürfen nicht gehandelt und nicht weitergegeben werden.
+5 Die Ausstellerin muss den Herkunftsnachweis für die weitere Verwendung sper-
+
+ren, wenn er:
+a.
+
+für die Stromkennzeichnung nach Artikel 1a verwendet wird;
+
+b.
+
+als schriftliches oder elektronisches Dokument ausgestellt wird; oder
+
+c.
+
+elektronisch ins Ausland weitergegeben wird.
+
+6 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
+
+kation (Departement) kann die Einzelheiten der Anforderungen an den Herkunfts5
+
+4
+
+Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71). Von diesem Art. sind nur die Abs. 1 und 5 in Kraft.
+
+730.01
+
+Verordnung
+
+nachweis regeln. Es kann zur Angleichung an internationale Normen zusätzliche
+Anforderungen festlegen.
 Art. 1e
 
 Prüfverfahren
@@ -253,13 +305,6 @@ ergreifen, um störende und gefährliche Wirkungen im Netz zu vermeiden.
 
 lichen Energieversorgung verpflichtet, die Energieerzeugungsanlagen der unabhängigen Produzenten mit dem Netz so zu verbinden, dass die Einspeisung und der
 Bezug von Energie sichergestellt sind. Die Kosten für die Erstellung der dazu notwendigen Erschliessungsleitungen gehen zu Lasten des unabhängigen Produzenten.
-
-4
-
-730.01
-
-Verordnung
-
 6 Die unabhängigen Produzenten erstatten dem von der Einspeisung betroffenen
 
 Unternehmen der öffentlichen Energieversorgung und dem Bundesamt für Energie
@@ -276,7 +321,13 @@ Energie, für die am Ort der Produktionsstätte kein Eigenbedarf besteht.
 erzeugt, wenn Energiemenge, Zeitperiode und Zeitdauer der Einspeisung innerhalb
 einer angemessenen Bandbreite vorhersehbar sind oder wenn Energiemenge, Zeitperioden und Zeitdauer der Einspeisung Gegenstand des Vertrages zwischen dem
 betroffenen Unternehmen der öffentlichen Energieversorgung und dem unabhängigen Produzenten sind.
+
+5
+
+730.01
 Art. 4
+
+Energie
 
 Marktorientierte Bezugspreise
 
@@ -294,7 +345,7 @@ Wasserkraftwerke
 1 Die in Artikel 7 Absatz 4 des Gesetzes enthaltene Leistungsgrenze von 1 MW für
 
 Wasserkraftwerke bezieht sich auf die Bruttoleistung. Für deren Berechnung gilt
-Artikel 51 des Wasserrechtsgesetzes vom 22. Dezember 19165.
+Artikel 51 des Wasserrechtsgesetzes vom 22. Dezember 19166.
 2 Mehrere
 
 kleine Wasserkraftwerke eines unabhängigen Produzenten, die wirtschaftlich und örtlich eine Einheit bilden, gelten als eine Anlage.
@@ -302,7 +353,7 @@ kleine Wasserkraftwerke eines unabhängigen Produzenten, die wirtschaftlich und 
 3 Bei Elektrizität, die aus Wasserkraftwerken mit einer Bruttoleistung über 1 MW
 
 gewonnen wird, richtet sich die Vergütung nach den marktorientierten Bezugspreisen für gleichwertige Energie (Art. 4).
-Art. 5a6
+Art. 5a7
 
 Erstattung der Mehrkosten
 
@@ -311,19 +362,6 @@ Erstattung der Mehrkosten
 Mehrkosten gilt die Differenz zwischen der Vergütung des unabhängigen
 Produzenten nach Artikel 7 Absatz 3 oder 4 des Gesetzes und dem marktorientierten
 Bezugspreis.
-
-5
-6
-
-SR 721.80
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-5
-
-730.01
-
-Energie
 
 2 Die Betreiberinnen der Übertragungsnetze bezeichnen gemeinsam eine unabhän-
 
@@ -335,7 +373,7 @@ wendigen Unterlagen vom antragstellenden Unternehmen einzufordern.
 4 Über Streitigkeiten aus der Erstattung der Mehrkosten entscheidet die vom Kanton
 
 nach Artikel 7 Absatz 6 des Gesetzes bestimmte Behörde. Diese teilt der unabhängigen Stelle ihre Entscheide mit.
-Art. 5b7
+Art. 5b8
 
 Überwälzung der Mehrkosten
 
@@ -343,11 +381,27 @@ Art. 5b7
 
 vergüten. Diese umfassen die erstatteten Mehrkosten und die Vollzugskosten der
 unabhängigen Stelle.
+6
+7
+8
+
+6
+
+SR 721.80
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+730.01
+
+Verordnung
+
 2 Die Netzbetreiberinnen dürfen die Kosten nach Absatz 1 auf die Betreiberinnen der
 
 unterliegenden Netze überwälzen. Diese dürfen die Kosten auf die Endverbraucher
 überwälzen.
-Art. 5c8
+Art. 5c9
 
 Berichterstattung
 
@@ -359,7 +413,7 @@ Kommission
 
 1 Das Departement ernennt eine Kommission aus Vertretern des Bundes, der Kan-
 
-tone, der Energiewirtschaft und der unabhängigen Produzenten.9
+tone, der Energiewirtschaft und der unabhängigen Produzenten.10
 2 Die Kommission berät das Bundesamt und die Kantone in Fragen über Anschluss-
 
 bedingungen für unabhängige Produzenten. Das Bundesamt regelt die Einzelheiten.
@@ -372,33 +426,11 @@ Energietechnisches Prüfverfahren
 1 Die in den Anhängen aufgeführten, serienmässig hergestellten Anlagen, Fahrzeuge
 
 und Geräte, die in erheblichem Ausmass Energie verbrauchen, unterliegen dem
-energietechnischen Prüfverfahren.10
-
-7
-8
-9
-
-10
-
-6
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Fassung gemäss Ziff. II 4 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-
-730.01
-
-Verordnung
-
+energietechnischen Prüfverfahren.11
 2 Das Departement kann unter Berücksichtigung international harmonisierter, gege-
 
 benenfalls nationaler Normen und nach Anhörung anerkannter Fachorganisationen
-festlegen:11
+festlegen:12
 a.
 
 die zu ermittelnden Verbrauchswerte bei den massgebenden Betriebsarten;
@@ -426,7 +458,28 @@ die Kontrollaufgaben eidgenössischer und kantonaler Behörden.
 3 Die Prüfstellen verfassen über jede Prüfung einen Bericht (Abs. 2 Bst. e) zuhanden
 
 des Gesuchstellers.
-Art. 812
+9
+10
+
+11
+12
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Fassung gemäss Ziff. II 4 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
+von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+7
+
+730.01
+
+Energie
+
+Art. 813
 Art. 9
 
 Verbrauchs-Zielwerte
@@ -450,9 +503,6 @@ Anforderungen für das Inverkehrbringen
 Anhängen 1.1 ff. festgelegt.
 2 Wer Anlagen und Geräte nach den Anhängen 1.1 ff. in Verkehr bringt, muss:
 
-11
-12
-
 a.
 
 eine Konformitätserklärung vorlegen können, aus welcher hervorgeht, dass
@@ -460,20 +510,8 @@ die in den Anhängen festgelegten Anforderungen erfüllt werden;
 
 b.
 
-technische Unterlagen zur Verfügung halten, welche es dem Bundesamt
-erlauben, die Einhaltung der in den Anhängen festgelegten Anforderungen
-zu überprüfen.
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4709).
-
-7
-
-730.01
-
-Energie
+technische Unterlagen zur Verfügung halten, welche es dem Bundesamt erlauben, die Einhaltung der in den Anhängen festgelegten Anforderungen zu
+überprüfen.
 
 3 Konformitätserklärungen und technische Unterlagen müssen in einer schweizeri-
 
@@ -486,7 +524,7 @@ erteilt werden.
 Jahren seit der Herstellung der Anlage oder des Gerätes vorgelegt werden können.
 Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars
 zu laufen.
-Art. 1113
+Art. 1114
 
 Angabe des Energieverbrauchs, der CO2-Emissionen, der
 Information zum Partikelfilter sowie der Geräteeigenschaften
@@ -496,9 +534,19 @@ Information zum Partikelfilter sowie der Geräteeigenschaften
 technischen Prüfverfahren unterliegen, anbietet oder in Verkehr bringt, muss deren
 Energieverbrauch angeben. Zusätzlich anzugeben sind bei:
 a.
+13
+14
 
-Personenwagen die CO2-Emissionen und bei Diesel als Treibstoff die
-Angabe, ob ein Partikelfilter vorhanden ist;
+8
+
+Personenwagen die CO2-Emissionen und bei Diesel als Treibstoff die Angabe, ob ein Partikelfilter vorhanden ist;
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4709).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
+
+730.01
+
+Verordnung
 
 b.
 
@@ -532,17 +580,6 @@ Information und Beratung
 von Veranstaltungen und der Herausgabe von Veröffentlichungen zur Information
 und Beratung unterstützt. Die Unterstützung solcher Tätigkeiten setzt voraus, dass
 sie der Energiepolitik von Bund und Kantonen entsprechen.
-
-13
-
-8
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
-
-730.01
-
-Verordnung
-
 2 Das Bundesamt erarbeitet zusammen mit den Kantonen und betroffenen privaten
 
 Organisationen Vollzugshilfen zum Gesetz und zu dieser Verordnung, insbesondere
@@ -586,6 +623,11 @@ Erarbeitung von Aus- und Weiterbildungsangeboten;
 b.
 
 Bereitstellung von Lehrmitteln und Unterrichtshilfen;
+9
+
+730.01
+
+Energie
 
 c.
 
@@ -605,18 +647,14 @@ Forschung, Entwicklung und Demonstration
 1 Die
 
 Förderung der Grundlagenforschung, angewandten Forschung und forschungsnahen Entwicklung neuer Energietechnologien im Rahmen von Mehrjahresprogrammen richtet sich nach den Artikeln 23–25 des Forschungsgesetzes vom
-7. Oktober 198314.
+7. Oktober 198315.
 
 2 Pilot- und Demonstrationsanlagen sowie -projekte im Energiebereich werden nach
 
 Anhörung des Standortkantons unterstützt, sofern:
-
-14
-
 a.
 
-sie der sparsamen und rationellen Energieverwendung oder der Nutzung
-erneuerbarer Energien dienen;
+sie der sparsamen und rationellen Energieverwendung oder der Nutzung erneuerbarer Energien dienen;
 
 b.
 
@@ -626,14 +664,8 @@ genügend gross sind;
 c.
 
 das Projekt der Energiepolitik des Bundes entspricht; und
-SR 420.1
 
-9
-
-730.01
 d.
-
-Energie
 
 die gewonnenen Resultate der Öffentlichkeit zugänglich sind und interessierten Kreisen bekannt gemacht werden.
 
@@ -661,6 +693,10 @@ für die Einführung einer Technologie wichtig sind.
 
 2 Die Unterstützung wird nur gewährt, wenn eine Massnahme:
 
+15
+
+10
+
 a.
 
 der Energiepolitik des Bundes und dem Stand der Technik entspricht;
@@ -676,6 +712,12 @@ die Funktion der allenfalls genutzten Gewässer nicht wesentlich beeinträchtigt
 d.
 
 ohne Unterstützung nicht wirtschaftlich ist.
+
+SR 420.1
+
+730.01
+
+Verordnung
 
 3 Die Unterstützung von Massnahmen zur Nutzung der Wasserkraft beschränkt sich
 
@@ -694,9 +736,6 @@ Art. 16
 Objektgebundene Finanzhilfen
 
 Objektgebundene Finanzhilfen werden an Massnahmen nach Artikel 13 des Gesetzes geleistet, wenn das Projekt den Anforderungen von Artikel 15 entspricht und:
-
-10
-
 a.
 
 dessen Realisierung von nationalem Interesse und für die Energiepolitik des
@@ -705,10 +744,6 @@ Bundes von grosser Bedeutung ist; oder
 b.
 
 das Projekt auf dem Gebiet mehrerer Kantone liegt.
-
-730.01
-
-Verordnung
 
 Art. 17
 
@@ -730,7 +765,7 @@ c.
 
 die Bewilligung von Massnahmen nach Artikel 13 des Gesetzes nicht unverhältnismässig erschwert.
 
-2 ...15
+2 ...16
 3 Globalbeiträge
 
 werden auch an Kantone geleistet, die zusammen mit anderen
@@ -738,8 +773,12 @@ Kantonen ein gemeinsames Programm durchführen.
 
 4 Die Kantone erstatten dem Bundesamt bis zum 31. März des Nachfolgejahres
 
-Bericht über das durchgeführte Programm.16 Der Bericht hat angemessene Auskunft
+Bericht über das durchgeführte Programm.17 Der Bericht hat angemessene Auskunft
 zu geben über:
+
+16
+17
+
 a.
 
 die mit dem Programm erwarteten und erzielten Energieeinsparungen und
@@ -747,8 +786,16 @@ den Anteil der erneuerbaren Energien und der Abwärme am Energieverbrauch;
 
 b.
 
-die mit dem Programm erwarteten und ausgelösten Investitionen unter
-Berücksichtigung allfälliger Mitnahmeeffekte;
+die mit dem Programm erwarteten und ausgelösten Investitionen unter Berücksichtigung allfälliger Mitnahmeeffekte;
+
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+
+11
+
+730.01
+
+Energie
 
 c.
 
@@ -773,27 +820,13 @@ Inhalt der Gesuche
 
 und Unterlagen enthalten, die für die Überprüfung der gesetzlichen, technischen,
 betrieblichen und wirtschaftlichen Voraussetzungen erforderlich sind, insbesondere:
-
-15
-16
-
 a.
 
 Name bzw. Firma des Gesuchstellers;
 
 b.
 
-Liste der Kantone und Gemeinden, auf deren Gebiet die vorgesehenen
-Arbeiten geplant sind;
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-
-11
-
-730.01
-
-Energie
+Liste der Kantone und Gemeinden, auf deren Gebiet die vorgesehenen Arbeiten geplant sind;
 
 c.
 
@@ -812,7 +845,7 @@ a.
 
 Beschreibung des kantonalen Förderprogramms unter Angabe der entsprechenden Rechtsgrundlagen;
 
-b.17 Höhe des bewilligten oder beantragten kantonalen Kredits und des vom
+b.18 Höhe des bewilligten oder beantragten kantonalen Kredits und des vom
 Bund erwarteten Globalbeitrages;
 c.
 
@@ -831,6 +864,16 @@ Einreichung der Gesuche und Stellungnahme der Kantone
 
 mindestens zwei Monate vor Baubeginn bzw. vor Beginn der Projektausführung
 einzureichen.
+18
+
+12
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+
+730.01
+
+Verordnung
+
 2 Die Gesuche um Globalbeiträge des Bundes sind dem Bundesamt bis spätestens
 
 31. Oktober des Vorjahres einzureichen.
@@ -857,16 +900,6 @@ Finanzhilfen und Globalbeiträge eine beratende Kommission einsetzen und Sachver
 Förderprogramms und nennt die Auflagen und Bedingungen, die mit der Verfügung
 verbunden sind. Sie legt die Form der Finanzhilfe, den Beitragssatz, den Höchstbetrag, die allenfalls anrechenbaren Kosten, den Zeitpunkt der Fälligkeit sowie eine
 allfällige Verzinsung und Rückzahlung fest.
-17
-
-12
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-
-730.01
-
-Verordnung
-
 4 Das Bundesamt eröffnet die Verfügung dem Gesuchsteller und orientiert bei Gesu-
 
 chen um objektgebundene Finanzhilfen die Kantone über den Entscheid.
@@ -877,14 +910,14 @@ Art. 21
 
 Vollzug
 
-1 Die Kantone vollziehen mit Unterstützung des Bundesamtes die Artikel 2–5b.18
+1 Die Kantone vollziehen mit Unterstützung des Bundesamtes die Artikel 2–5b.19
 2 Das Bundesamt vollzieht die übrigen Bestimmungen dieser Verordnung. Soweit
 
 möglich erfolgt der Vollzug der Artikel 7–11 zusammen mit sachverwandten Prüfverfahren und Anforderungen für das Inverkehrbringen von Anlagen, Fahrzeugen
 und Geräten. Dazu gehören insbesondere die Bestimmungen über Abgasemmissionen von Anlagen und Fahrzeugen.
 3 Die Kantone und das Bundesamt koordinieren den Vollzug.
 
-Art. 21a19
+Art. 21a20
 
 Prüf- und Konformitätsbewertungsstellen
 
@@ -892,10 +925,24 @@ Prüf- und Konformitätsbewertungsstellen
 
 und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen
 ausstellen, müssen:
+
+19
+20
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+13
+
+730.01
+
+Energie
+
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199620 akkreditiert sein;
+199621 akkreditiert sein;
 
 b.
 
@@ -918,26 +965,7 @@ Nachträgliche Kontrolle und Massnahmen
 
 nung, Erstattung und Überwälzung von Mehrkosten sowie die in Verkehr gebrachten
 Anlagen und Geräte den Vorschriften dieser Verordnung entsprechen. Es führt zu
-diesem Zweck Stichproben durch und verfolgt begründete Hinweise auf Unregelmässigkeiten.21
-
-18
-19
-20
-21
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-SR 946.512
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-13
-
-730.01
-
-Energie
-
+diesem Zweck Stichproben durch und verfolgt begründete Hinweise auf Unregelmässigkeiten.22
 2 Das Bundesamt ist befugt, die für den Nachweis der Konformität erforderlichen
 
 Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen zu
@@ -964,6 +992,20 @@ Beauftragten.
 
 dere fachliche, zeitliche und finanzielle Vorteile gegenüber dem herkömmlichen
 Vollzug bringen.
+
+21
+22
+
+14
+
+SR 946.512
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+730.01
+
+Verordnung
+
 3 Dem Bundesamt obliegt die Aufsicht; es koordiniert die Tätigkeiten der beauftrag-
 
 ten privaten Organisationen.
@@ -975,8 +1017,6 @@ Inhalt des Leistungsauftrages
 
 Organisation nach Artikel 23 für einen bestimmten Bereich spezifische Ziele, Programme oder einzelne Aufgaben vor.
 2 Im Leistungsauftrag sind insbesondere zu regeln:
-
-14
 
 a.
 
@@ -1009,10 +1049,6 @@ g.
 
 Sanktionen bei Nichterfüllung des Leistungsauftrages.
 
-730.01
-
-Verordnung
-
 Art. 25
 
 Überprüfung, Änderung und Sanktionen bei Nichterfüllung
@@ -1040,6 +1076,13 @@ Untersuchung der Auswirkungen
 1 Das Departement erstattet dem Bundesrat im Rhythmus von mindestens sechs Jah-
 
 ren Bericht über die Wirkung der Förderungsmassnahmen, insbesondere der finanziellen Beiträge, und beantragt, wenn nötig, die entsprechenden Änderungen.
+
+15
+
+730.01
+
+Energie
+
 2 Das Bundesamt kann im Rahmen der Untersuchung der Auswirkungen der Mass-
 
 nahmen des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
@@ -1047,21 +1090,45 @@ nahmen des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
 
 erforderlichen Daten und Unterlagen zur Verfügung.
 
-6. Kapitel: Strafbestimmungen22
-Art. 2723
-Art. 2824
+6. Kapitel: Strafbestimmungen23
+Art. 2724
+Art. 2825
 
-...25
+...26
 
 Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
 a.
 
-22
+Anlagen und Geräte unrechtmässig in Verkehr bringt (Art. 10);
+
+b.27
+
+nicht oder unrechtmässig angibt (Art. 11):
+1. bei Anlagen, Fahrzeugen und Geräten den Energieverbrauch,
+2. bei Personenwagen zusätzlich zu Ziffer 1 die CO2-Emissionen und bei
+Diesel als Treibstoff die Angabe zum Partikelfilter,
+3. bei Geräten nach Artikel 11 Absatz 1 Buchstabe b–d zusätzlich zu Ziffer 1 die dort genannten Wirkungen;
+
+c.28 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
+d.29 die Informationspflicht nicht erfüllt (Art. 1b).
+
+7. Kapitel: Schlussbestimmungen
+Art. 2930
+Art. 30
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
 23
 24
 25
+26
+27
+28
+29
+30
 
-Anlagen und Geräte unrechtmässig in Verkehr bringt (Art. 10);
+16
 
 Fassung gemäss Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
 in Kraft seit 1. Jan. 2007 (SR 730.05).
@@ -1070,35 +1137,25 @@ mit Wirkung seit 1. Jan. 2007 (SR 730.05).
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 Aufgehoben durch Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
 mit Wirkung seit 1. Jan. 2007 (SR 730.05).
-
-15
+Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Aufgehoben durch Ziff. IV 19 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 730.01
 
-Energie
+Verordnung
 
-b.26 nicht oder unrechtmässig angibt (Art. 11):
-1. bei Anlagen, Fahrzeugen und Geräten den Energieverbrauch,
-2. bei Personenwagen zusätzlich zu Ziffer 1 die CO2-Emissionen und bei
-Diesel als Treibstoff die Angabe zum Partikelfilter,
-3. bei Geräten nach Artikel 11 Absatz 1 Buchstabe b–d zusätzlich zu Ziffer 1 die dort genannten Wirkungen;
-c.27 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
-d.28 die Informationspflicht nicht erfüllt (Art. 1b).
-
-7. Kapitel: Schlussbestimmungen
-Art. 2929
-Art. 30
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
 a.
 
-die Energienutzungsverordnung vom 22. Januar 199230;
+die Energienutzungsverordnung vom 22. Januar 199231;
 
 b.
 
-die Verordnung vom 18. Dezember 199531 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
+die Verordnung vom 18. Dezember 199532 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
 
 Art. 31
 
@@ -1107,114 +1164,11 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
 2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
 
-26
-27
-28
-29
-30
 31
-
-16
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Aufgehoben durch Ziff. IV 19 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
-[AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
-
-730.01
-
-Verordnung
-
-Anhang 1.132
-(Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3, 21a Abs. 1 Bst. c)
-
-Anforderungen für das Inverkehrbringen
-von Wassererwärmern, Warmwasser- und Wärmespeichern
-1
-
-Geltungsbereich
-
-1.1
-
-Wassererwärmer, Warmwasser- und Wärmespeicher mit einem Speicherinhalt von 30 l bis und mit 2000 l Wasser, die mit einer werkseitigen oder
-vorfabrizierten Wärmedämmung versehen sind, unterliegen einem energietechnischen Prüfverfahren.
-
-1.2
-
-Keinem energietechnischen Prüfverfahren unterliegen platzgedämmte Wassererwärmer, Warmwasser- und Wärmespeicher, Durchfluss-Wassererwärmer, direkt befeuerte Gas-Speicherwassererwärmer sowie die Verbindungen (Pumpen, Armaturen usw.) zwischen Wärmeerzeugern und den
-in Ziffer 1.1 aufgeführten Anlagen und Geräten.
-
-2
-2.1
-
-Anforderungen für das Inverkehrbringen
-Die unter Ziffer 1.1 aufgeführten Anlagen und Geräte dürfen nur in Verkehr
-gebracht werden, wenn sie die folgenden Anforderungen erfüllen:
-Nenninhalt in Literna
-
-max. zulässige Wärmeverluste in kWh in 24 h
-
-Nenninhalt in Litern
-
-max. zulässige Wärmeverluste in kWh in 24 h
-
-30
-50
-80
-100
-120
-150
-200
-300
-400
-500
-600
-
-0,75
-0,90
-1,1
-1,3
-1,4
-1,6
-2,1
-2,6
-3,1
-3,5
-3,8
-
-700
-800
-900
-1000
-1100
-1200
-1300
-1500
-2000
-
-4,1
-4,3
-4,5
-4,7
-4,8
-4,9
-5,0
-5,1
-5,2
-
-a
-
 32
 
-Zwischengrössen sind linear zu interpolieren.
-Der tatsächliche Inhalt darf den Nenninhalt um max. 5 % unterschreiten.
-
-Bereinigt durch Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2411).
+[AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
+[AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
 
 17
 
@@ -1222,100 +1176,7 @@ Bereinigt durch Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2411).
 
 Energie
 
-2.2
-
-Die maximal zulässigen Wärmeverluste gelten für Anlagen und Geräte mit
-höchstens zwei wasserführenden Rohrstutzen. Für jeden weiteren wasserführenden Rohrstutzen erhöhen sie sich um je 0,1 kWh in 24 Stunden bis
-maximal 0,3 kWh in 24 Stunden.
-
-2.3
-
-Die Messung erfolgt unter folgenden Bedingungen:
-a. mittlere Wassertemperatur 65 °C;
-b. Umgebungstemperatur 20 °C;
-c. keine Wasserentnahme;
-d. vollständig mit Wasser gefülltes Gerät.
-
-3
-
-Konformitätserklärung
-Die Konformitätserklärung muss folgende Angaben enthalten:
-a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
-b. Beschreibung des Wassererwärmers, Warmwasser- oder Wärmespeichers;
-c. Erklärung, dass der Wassererwärmer, Warmwasser- oder Wärmespeicher die Anforderungen nach Ziffer 2 erfüllt;
-d. Namen und Adresse der Person, welche die Konformitätserklärung für
-den Hersteller oder seinen in der Schweiz niedergelassenen Vertreter
-unterzeichnet.
-
-4
-
-Technische Unterlagen
-Die technischen Unterlagen müssen folgende Angaben enthalten:
-a. eine allgemeine Beschreibung des Wassererwärmers, Warmwasseroder Wärmespeichers;
-b. die Entwürfe, Fertigungszeichnungen und -pläne, insbesondere von
-Bauteilen, Montageuntergruppen und Schaltkreisen;
-c. die Beschreibungen und Erläuterungen, die zum Verständnis der
-genannten Zeichnungen und Pläne sowie der Funktionsweise der
-Erzeugnisse erforderlich sind;
-d. eine Liste der allenfalls ganz oder teilweise angewandten Normen
-sowie eine Beschreibung der zur Erfüllung der Anforderungen nach
-Ziffer 2 gewählten Lösungen;
-e. die Ergebnisse der Konstruktionsberechnungen und Prüfungen;
-f. die eigenen oder durch Dritte erstellten Prüfberichte.
-
-18
-
-730.01
-
-Verordnung
-
-5
-
-Kennzeichnung
-Anlagen und Geräte, die die Anforderungen für das Inverkehrbringen nach
-dieser Verordnung erfüllen, müssen vom Hersteller oder Importeur an sichtbarer Stelle mit mindestens folgenden Angaben gekennzeichnet werden:
-a. Hersteller oder Vertriebsfirma;
-b. Typenbezeichnung;
-c. Nenninhalt in Litern;
-d. Wärmeverluste in kWh/24 h.
-
-6
-
-Prüfstelle
-Das Bundesamt anerkennt eine Stelle als Prüfstelle (Art. 21a Abs. 1 Bst. c),
-wenn diese:
-a. frei ist von jeglichen kommerziellen, finanziellen und anderen Einflüssen, welche die Prüfungsergebnisse beeinträchtigen könnten;
-b. ausreichend geschultes und erfahrenes Personal einsetzt;
-c. über geeignete Räumlichkeiten und Einrichtungen verfügt;
-d. ein geeignetes Dokumentationssystem unterhält;
-e. sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes
-Interesse besteht, geheim gehalten werden.
-
-7
-
-Übergangsregelung
-
-7.1
-
-Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199233.
-
-7.2
-
-Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen
-und Geräte, für die eine Zulassung nach der Energienutzungsverordnung
-vom 22. Januar 1992 erteilt worden ist.
-
-33
-
-[AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
-
-19
-
-730.01
-
-Energie
-
-Anhang 1. 234
+Anhang 1. 233
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1, 21a Abs. 1 Bst. c)
 
 Anforderungen an das Inverkehrbringen von netzbetriebenen
@@ -1327,8 +1188,7 @@ Geltungsbereich
 
 1.1
 
-Dieser Anhang gilt für netzbetriebene elektrische Haushaltskühl-, Tiefkühlund Gefriergeräte (nachfolgend Kühl- und Gefriergeräte genannt) sowie
-deren Kombinationen.
+Dieser Anhang gilt für netzbetriebene elektrische Haushaltskühl-, Tiefkühlund Gefriergeräte (nachfolgend Kühl- und Gefriergeräte genannt) sowie deren Kombinationen.
 
 1.2
 
@@ -1340,7 +1200,7 @@ vom Anwendungsbereich dieses Anhangs ausgenommen.
 Anforderungen für das Inverkehrbringen
 Die Voraussetzungen für das Inverkehrbringen entsprechen der Richtlinie
 96/57/EG des Europäischen Parlaments und des Rates vom 3. September
-199635 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
+199634 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
 
 3.
 
@@ -1355,11 +1215,11 @@ Die Konformitätserklärung muss folgende Angaben enthalten:
 a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
 b. eine Beschreibung des Gerätes;
 
+33
+
 34
 
-35
-
-20
+18
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747), Ziff. II 1 der V vom
@@ -1391,12 +1251,8 @@ Die technischen Unterlagen müssen folgende Angaben enthalten:
 a. eine allgemeine Beschreibung des Gerätes;
 b. die Entwürfe, Fertigungszeichnungen und –pläne, insbesondere von
 Bauteilen, Montageuntergruppen und Schaltkreisen;
-c. die Beschreibungen und Erläuterungen, die zum Verständnis der
-genannten Zeichnungen und Pläne sowie der Funktionsweise der
-Erzeugnisse erforderlich sind;
-d. eine Liste der ganz oder teilweise angewandten Normen sowie eine
-Beschreibung der zur Erfüllung der Anforderungen nach Ziffer 2
-gewählten Lösungen;
+c. die Beschreibungen und Erläuterungen, die zum Verständnis der genannten Zeichnungen und Pläne sowie der Funktionsweise der Erzeugnisse erforderlich sind;
+d. eine Liste der ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung der Anforderungen nach Ziffer 2 gewählten Lösungen;
 e. die Ergebnisse der Konstruktionsberechnungen und Prüfungen;
 f. die eigenen oder durch Dritte erstellten Prüfberichte.
 
@@ -1410,9 +1266,9 @@ b. ausreichend geschultes und erfahrenes Personal einsetzt;
 c. über geeignete Räumlichkeiten und Einrichtungen verfügt;
 d. ein geeignetes Dokumentationssystem unterhält;
 e. sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes
-Interesse besteht, geheimgehalten werden.
+Interesse besteht, geheim gehalten werden.
 
-21
+19
 
 730.01
 
@@ -1424,12 +1280,11 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 7.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199236 über
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199235 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199437 zur
+b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199436 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltskühl- und -gefriergeräte
 sowie deren Kombinationen in der Fassung der Richtlinie 2003/66/EG.
@@ -1445,10 +1300,10 @@ der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleit
 Übergangsregelung
 Geräte, die die Anforderungen dieses Anhanges nicht erfüllen, sind spätestens bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
+35
 36
-37
 
-22
+20
 
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 45 vom 17.2.1994, S. 1, geändert durch die Richtlinie 2003/66/EG (ABl. L 170
@@ -1462,11 +1317,206 @@ technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
-Anhang 2.138
+Anhang 2.137
+(Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3, 21a Abs. 1 Bst. c)
+
+Anforderungen für das Inverkehrbringen
+von Wassererwärmern, Warmwasser- und Wärmespeichern
+1
+
+Geltungsbereich
+
+1.1
+
+Wassererwärmer, Warmwasser- und Wärmespeicher mit einem Speicherinhalt von 30 l bis und mit 2000 l Wasser, die mit einer werkseitigen oder
+vorfabrizierten Wärmedämmung versehen sind, unterliegen einem energietechnischen Prüfverfahren.
+
+1.2
+
+Speziell für die Nutzung mit Sonnenenergie und Umgebungswärme konstruierte Wassererwärmer, Warmwasser- und Wärmespeicher unterliegen
+keinem energietechnischen Prüfverfahren. Sie müssen jedoch die Anforderungen für das Inverkehrbringen (Ziffern 2.1 und 2.2) erfüllen. Die Einhaltung dieser Anforderungen muss nachgewiesen werden. Das Departement
+regelt die Einzelheiten.
+
+1.3
+
+Keinem energietechnischen Prüfverfahren unterliegen platzgedämmte Wassererwärmer, Warmwasser- und Wärmespeicher, Durchfluss-Wassererwärmer, direkt befeuerte Gas-Speicherwassererwärmer sowie die Verbindungen (Pumpen, Armaturen usw.) zwischen Wärmeerzeugern und den
+in Ziffer 1.1 aufgeführten Anlagen und Geräten.
+
+2
+2.1
+
+37
+
+Anforderungen für das Inverkehrbringen
+Die unter Ziffer 1.1 und 1.2 aufgeführten Anlagen und Geräte dürfen nur in
+Verkehr gebracht werden, wenn sie die folgenden Anforderungen erfüllen:
+Nenninhalt in Literna
+
+max. zulässige Wärmeverluste in kWh in 24 h
+
+Nenninhalt in Litern
+
+max. zulässige Wärmeverluste in kWh in 24 h
+
+30
+50
+80
+100
+120
+150
+200
+300
+400
+
+0,75
+0,90
+1,1
+1,3
+1,4
+1,6
+2,1
+2,6
+3,1
+
+700
+800
+900
+1000
+1100
+1200
+1300
+1500
+2000
+
+4,1
+4,3
+4,5
+4,7
+4,8
+4,9
+5,0
+5,1
+5,2
+
+Ursprünglich Anhang 1.1. Bereinigt durch Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS
+2006 2411) und Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+
+21
+
+730.01
+
+Energie
+
+Nenninhalt in Literna
+
+max. zulässige Wärmeverluste in kWh in 24 h
+
+500
+600
+
+3,5
+3,8
+
+a
+
+Nenninhalt in Litern
+
+max. zulässige Wärmeverluste in kWh in 24 h
+
+Zwischengrössen sind linear zu interpolieren.
+Der tatsächliche Inhalt darf den Nenninhalt um max. 5 % unterschreiten.
+
+2.2
+
+Die maximal zulässigen Wärmeverluste gelten für Anlagen und Geräte mit
+höchstens zwei wasserführenden Rohrstutzen. Für jeden weiteren wasserführenden Rohrstutzen erhöhen sie sich um je 0,1 kWh in 24 Stunden bis
+maximal 0,3 kWh in 24 Stunden.
+
+2.3
+
+Die Messung erfolgt für die unter Ziffer 1.1 aufgeführten Anlagen und
+Geräte unter folgenden Bedingungen:
+a. mittlere Wassertemperatur 65 °C;
+b. Umgebungstemperatur 20 °C;
+c. keine Wasserentnahme;
+d. vollständig mit Wasser gefülltes Gerät.
+
+3
+
+Konformitätserklärung
+Die Konformitätserklärung muss folgende Angaben enthalten:
+a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
+b. Beschreibung des Wassererwärmers, Warmwasser- oder Wärmespeichers;
+c. Erklärung, dass der Wassererwärmer, Warmwasser- oder Wärmespeicher die Anforderungen nach Ziffer 2 erfüllt;
+d. Namen und Adresse der Person, welche die Konformitätserklärung für
+den Hersteller oder seinen in der Schweiz niedergelassenen Vertreter
+unterzeichnet.
+
+4
+
+Technische Unterlagen
+Die technischen Unterlagen müssen folgende Angaben enthalten:
+a. eine allgemeine Beschreibung des Wassererwärmers, Warmwasseroder Wärmespeichers;
+b. die Entwürfe, Fertigungszeichnungen und -pläne, insbesondere von
+Bauteilen, Montageuntergruppen und Schaltkreisen;
+c. die Beschreibungen und Erläuterungen, die zum Verständnis der genannten Zeichnungen und Pläne sowie der Funktionsweise der Erzeugnisse erforderlich sind;
+
+22
+
+Verordnung
+
+730.01
+
+d.
+
+eine Liste der allenfalls ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung der Anforderungen nach Ziffer
+2 gewählten Lösungen;
+die Ergebnisse der Konstruktionsberechnungen und Prüfungen;
+die eigenen oder durch Dritte erstellten Prüfberichte.
+
+e.
+f.
+
+5
+
+Kennzeichnung
+Anlagen und Geräte, die die Anforderungen für das Inverkehrbringen nach
+dieser Verordnung erfüllen, müssen vom Hersteller oder Importeur an sichtbarer Stelle mit mindestens folgenden Angaben gekennzeichnet werden:
+a. Hersteller oder Vertriebsfirma;
+b. Typenbezeichnung;
+c. Nenninhalt in Litern;
+d. Wärmeverluste in kWh/24 h.
+
+6
+
+Prüfstelle
+Das Bundesamt anerkennt eine Stelle als Prüfstelle (Art. 21a Abs. 1 Bst. c),
+wenn diese:
+a. frei ist von jeglichen kommerziellen, finanziellen und anderen Einflüssen, welche die Prüfungsergebnisse beeinträchtigen könnten;
+b. ausreichend geschultes und erfahrenes Personal einsetzt;
+c. über geeignete Räumlichkeiten und Einrichtungen verfügt;
+d. ein geeignetes Dokumentationssystem unterhält;
+e. sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes
+Interesse besteht, geheim gehalten werden.
+
+7
+
+Übergangsregelung
+
+7.1
+
+Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199238.
+
+7.2
+
+Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen
+und Geräte, für die eine Zulassung nach der Energienutzungsverordnung
+vom 22. Januar 1992 erteilt worden ist.
 
 38
 
-Aufgehoben durch Ziff. II Abs. 1 der V vom 4. Sept. 2002 (AS 2002 3005).
+[AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
 
 23
 
@@ -1528,8 +1578,7 @@ Fassung der Richtlinie 96/89/EG der Kommission vom 17. Dezember
 
 Wer Haushaltswaschmaschinen in Verkehr bringt, muss dafür sorgen, dass
 die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
-auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt,
-Bedienungsanleitung usw.) erscheint.
+auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 40
 
@@ -1595,8 +1644,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199245 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1608,8 +1656,7 @@ Energieetikettierung für elektrische Haushaltswäschetrockner.
 
 Wer Haushaltswäschetrockner in Verkehr bringt, muss dafür sorgen, dass
 die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
-auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt,
-Bedienungsanleitung usw.) erscheint.
+auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 3.
 
@@ -1683,8 +1730,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199248 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1968,8 +2014,7 @@ Wer einen neuen Personenwagen anbietet, muss zudem die EnergieeffizienzKategorie
 
 2.2.2
 
-Die Energieeffizienz-Kategorie eines Fahrzeuges wird mit Hilfe einer
-Bewertungszahl bestimmt; diese wird nach der folgenden Formel berechnet,
+Die Energieeffizienz-Kategorie eines Fahrzeuges wird mit Hilfe einer Bewertungszahl bestimmt; diese wird nach der folgenden Formel berechnet,
 und auf die zweite Stelle nach dem Komma gerundet:
 mv
 Bewertungszahl = k * -----------------m0 + mF e
@@ -2018,8 +2063,7 @@ Verordnung
 0,654 kg/m3 für Erdgas CNG61.
 
 Die Fahrzeuge werden entsprechend ihrer Bewertungszahl in eine der sieben
-Energieeffizienz-Kategorien A, B, C, D, E, F, G gemäss den folgenden
-Bedingungen eingeteilt:
+Energieeffizienz-Kategorien A, B, C, D, E, F, G gemäss den folgenden Bedingungen eingeteilt:
 A:
 
 Bewertungszahlen unterhalb einer Bewertungszahl BWZA/B,
@@ -3000,14 +3044,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199264 über die
 Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
 b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200265 zur
-Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
-Energieetikettierung für Elektrobacköfen.
+Durchführung der Richtlinie 92/75/EWG des Rates betreffend die Energieetikettierung für Elektrobacköfen.
 
 2.2
 
@@ -3077,8 +3119,7 @@ Angabe des Energieverbrauchs und Kennzeichnung
 
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199267 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
