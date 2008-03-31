@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96569/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/96571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -49,10 +49,10 @@ Die Übergabe durch Vermittlung der Post ist jedoch unzulässig, wenn das
 Gesetz eine bestimmte Uhrzeit festsetzt.
 3
 Unter Vorbehalt anders lautender Gesetzesbestimmungen, wird bei der Berechnung der Frist der Tag, an dem sie zu laufen beginnt, nicht mitgezählt.
+Fällt der letzte Tag der Frist auf einen Samstag, einen Sonntag oder einen
 
 160.1
--2Fällt der letzte Tag der Frist auf einen Samstag, einen Sonntag oder einen
-Feiertag, endet die Frist am darauf folgenden Werktag. Im Übrigen gelten die
+-2Feiertag, endet die Frist am darauf folgenden Werktag. Im Übrigen gelten die
 Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 Art. 4
 Berechnung des absoluten Mehrs
@@ -141,13 +141,12 @@ Ausschluss von den politischen Rechten
 1
 Von der Ausübung der politischen Rechte ist ausgeschlossen, wer wegen
 Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) entmündigt wurde.
-
-160.1
--42
-
+2
 Die Vormundschaftsbehörden benachrichtigen die Wohnsitzgemeinden über
 die in Anwendung des Artikels 369 ZGB verfügten Entmündigungen. Die
-Gemeinde informiert im Bedarfsfall den für die Führung des Stimmregisters
+
+160.1
+-4Gemeinde informiert im Bedarfsfall den für die Führung des Stimmregisters
 der Burgergemeinde verantwortlichen Vorsteher.
 Art. 15
 Wählbarkeit
@@ -155,7 +154,7 @@ Unter Vorbehalt anders lautender Verfassungs- oder Gesetzesbestimmungen
 ist jeder schweizerische Stimmbürger in die öffentlichen Ämter wählbar.
 
 2. Abschnitt: Stimmregister
-Art. 16
+Art. 161
 Grundsatz
 1
 In jeder Gemeinde und in jeder Burgerschaft haben die betreffenden Räte
@@ -168,10 +167,17 @@ Es wird in alphabetischer Reihenfolge erstellt und enthält folgende Angaben:
 a) die Namen, Vornamen und den Heimatort jedes Stimmbürgers und dessen
 Geburtsdatum;
 b) das Datum der Hinterlegung der Schriften im Sinn von Artikel 10.
-Art. 17
+4
+Der Staatsrat kann die Schaffung eines kantonalen Stimmregisters beschliessen. Er erlässt auf dem Verordnungsweg die notwendigen Bestimmungen. Er
+kann insbesondere die Gemeinden verpflichten, bei der Erstellung dieses Registers zusammenzuarbeiten, die Änderungen einzutragen und diese dem Kanton mitzuteilen.
+Art. 171
 Unterstützung durch elektronische Mittel
+1
 Sofern die Einhaltung der Bestimmungen des vorliegenden Gesetzes gewährleistet ist, dürfen die Gemeinden das Stimmregister mittels elektronischer
 Datenverarbeitung erstellen.
+2
+Zur Erstellung des kantonalen Stimmregisters kann der Staatsrat eine EDVLösung vorschreiben, die einheitlich ist oder die einen elektronischen Datentransfer zum Kanton ermöglicht. Die anfallenden Kosten der vom Staatsrat für
+alle Gemeinden verbindlich vorgeschriebenen EDV-Lösungen gehen zu Lasten des Kantons. Die Detailbestimmungen werden vom Staatsrat in einer Verordnung geregelt.
 Art. 18
 Nachführung
 1
@@ -184,7 +190,10 @@ des Urnengangs erhalten werden.
 Der Gemeinderat überwacht die Führung des Stimmregisters und kontrolliert
 es mindestens einmal pro Jahr. Vor jedem Urnengang vergewissert er sich, ob
 die Eintragungen und Streichungen vorgenommen worden sind.
-3
+
+160.1
+-53
+
 Die örtlichen politischen Parteien können auf schriftliches Gesuch hin das
 Stimmregister in Kopie oder auf Datenträger erhalten. Der Gemeinderat kann
 die Vergütung der Kosten verlangen.
@@ -192,10 +201,7 @@ Art. 19
 Einsprachen
 1
 Die Einsprachen gegen das Stimmregister müssen begründet beim Gemeinderat erhoben werden.
-
-160.1
--52
-
+2
 Sie können jederzeit von jedem Stimmbürger der Gemeinde erhoben werden,
 gleich ob es einen Bürger betrifft, dessen Eintragung in das Register verweigert oder zugelassen wurde.
 3
@@ -236,19 +242,19 @@ Stimmkarte
 1
 Der Gemeinderat kann die permanente oder nicht permanente Stimmkarte
 einführen.
-2
+
+160.1
+-62
+
 Wird von dieser Möglichkeit Gebrauch gemacht, kann die Stimmabgabe in
 diesen Gemeinden in der Regel nur durch Vorweisung der Stimmkarte erfolgen.
 
-160.1
--6-
-
 3. Abschnitt: Ausübung des Stimmrechts; Erleichterungen
-Art. 25
+Art. 251
 Grundsatz
 1
 Der Stimmbürger stimmt ab, indem er sich persönlich an die Urnen seines
-politischen Wohnsitzes begibt oder indem er brieflich abstimmt.
+politischen Wohnsitzes begibt oder indem er brieflich oder durch Hinterlegung auf der Gemeinde abstimmt.
 2
 Der Staatsrat kann im Falle von höherer Gewalt wie Epidemien, Katastrophen, Störungen der öffentlichen Ordnung durch Volksauflauf, Kriegsereignisse usw. oder falls die Urnenabstimmung unmöglich ist oder erheblich
 schwierig geworden ist, anstelle von Urnengängen generell die briefliche
@@ -256,33 +262,38 @@ Stimmabgabe für den ganzen Kanton oder für gewisse Bezirke oder für gewisse G
 3
 In ausserordentlichen Fällen kann der Staatsrat die briefliche Stimmabgabe
 in einer bestimmten Gemeinde untersagen.
-Art. 26
-Briefliche Stimmabgabe
+Art. 261
+Arten der Stimmabgabe
 1
-Statt seinen Stimmzettel persönlich in die Urne zu legen, kann der Stimmbürger ab Erhalt des Stimmmaterials brieflich stimmen.
+Statt seinen Stimmzettel persönlich in die Urne zu legen, kann der Stimmbürger ab Erhalt des Stimmmaterials stimmen, sei es brieflich oder durch Hinterlegung auf der Gemeinde.
 2
 Im Fall der brieflichen Stimmabgabe muss die Sendung über die Post an das
 Wahlbüro vor Schluss des Urnengangs gelangen. Die Versandkosten gehen zu
 Lasten des Stimmbürgers.
 3
-Die Gemeinden müssen die Hinterlegung des Übermittlungsumschlags direkt
-auf der Gemeindekanzlei bis zum Freitag, der dem Urnengang voraus geht, um
-17 Uhr zulassen. Die Zeiten, während denen diese Hinterlegung erfolgen
-kann, sind den Bürgern mit der Anzeige der Einberufung der Urversammlung
-bekannt zu geben.
-4
 Wer brieflich abstimmt, kann dies aus irgendeinem Ort in der Schweiz oder
-des Auslandes machen. Mit Ausnahme der Sendung an die registrierten Auslandschweizer sind die Gemeinden nicht gehalten, das Stimmmaterial an den
-Aufenthaltsort im Ausland zuzustellen.
+des Auslandes machen. Mit Ausnahme der Zustellung an die registrierten
+Auslandschweizer sind die Gemeinden nicht verpflichtet, das Stimmmaterial
+an den Aufenthaltsort im Ausland zuzustellen.
+4
+Die Gemeinden müssen die Hinterlegung des Übermittlungsumschlags direkt
+auf der Gemeindekanzlei bis zum Freitag, der dem Urnengang vorausgeht, um
+17 Uhr ermöglichen und verfügen dazu über eine Urne, die zuvor in Anwesenheit von mindestens drei Mitgliedern des Auszählungsbüros, welche die
+politischen Parteien oder Gruppierungen angemessen repräsentieren, versiegelt wurde. Die Zeiten, während denen diese Hinterlegung erfolgen kann, sind
+den Bürgern mit der Anzeige der Einberufung zur Urversammlung bekannt zu
+geben.
 5
 Der Staatsrat erlässt auf dem Verordnungsweg die Bestimmungen über die
-Anwendungsmodalitäten der brieflichen Stimmabgabe.
+Anwendungsmodalitäten der brieflichen Stimmabgabe und der Stimmabgabe
+durch Hinterlegung auf der Gemeinde.
 Art. 27
 Stimmabgabe Betagter, Kranker oder Behinderter
 Stimmbürger, die durch Gebrechlichkeiten verhindert sind, die zur Ausübung
 ihres Stimmrechts erforderlichen Handlungen selbst vorzunehmen, können
 sich an ihrem Wohnort, Aufenthaltsort oder im Stimmlokal durch eine Person
-ihrer Wahl verbeiständen lassen. Diese muss das Stimmgeheimnis wahren.
+
+160.1
+-7ihrer Wahl verbeiständen lassen. Diese muss das Stimmgeheimnis wahren.
 Art. 28
 Elektronische Stimmabgabe
 1
@@ -291,9 +302,7 @@ begrenzen.
 2
 Er setzt auf dem Verordnungsweg die Gültigkeitsvoraussetzungen der
 Stimmabgaben und die Ungültigkeitsgründe fest. Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Auszählung sämtlicher Stimmabgaben und Stimmen müssen sichergestellt und jede Gefahr von Missbrauch ausgeschlossen sein.
-
-160.1
--7Art. 29
+Art. 29
 Stimmabgabe mittels Vollmacht
 Die Stimmabgabe mittels Vollmacht ist untersagt.
 
@@ -332,7 +341,9 @@ Abstimmungssonntag zu öffnen.
 In den Gemeinden, in denen sektionsweise gestimmt wird, kann die vorzeitige Öffnung vom Samstag auf das Hauptbüro beschränkt werden.
 3
 Vorbehalten bleiben die Spezialbestimmungen betreffend die eidgenössischen Abstimmungen und Wahlen.
-Art. 33
+
+160.1
+-8Art. 33
 Dauer des Urnengangs
 1
 An den Tagen des Urnengangs (Samstag und Sonntag) sind die Abstimmungsbüros während mindestens einer Stunde geöffnet.
@@ -342,9 +353,6 @@ Art. 34
 Schluss des Urnengangs
 Am Sonntag wird der Urnengang spätestens um zwölf Uhr geschlossen. In
 den Gemeinden, in denen sektionsweise abgestimmt wird, kann der Gemeinderat beschliessen, dass die Sektionsbüros früher als das Hauptbüro schliessen.
-
-160.1
--8-
 
 2. Kapitel: Vorbereitung des Urnengangs
 1. Abschnitt: Wahlbüros
@@ -376,7 +384,9 @@ vertretene politische Parteien oder Gruppierungen. Diese können Kandidaturen vo
 3
 Der Rat ersetzt ein verhindertes Mitglied, indem er nach Möglichkeit eine
 Person ernennt, die der gleichen politischen Partei oder Gruppierung angehört.
-Art. 38
+
+160.1
+-9Art. 38
 Amtspflicht
 Niemand darf sich weigern, als Mitglied eines Wahlbüros zu amten, ausser bei
 Vorliegen eines wichtigen Grundes (Krankheit, lang andauernde Abwesenheit, usw.). Die Verweigerung, das Nichterscheinen oder eine ungerechtfertigte Verspätung wird mit einer vom Gemeinderat auszusprechenden Busse bis
@@ -387,9 +397,7 @@ Der Gemeinderat kann eine Entschädigung für die Mitglieder der Büros beschlie
 Art. 40
 Befugnis
 Die Wahlbüros üben die Polizeibefugnisse in den ihnen übertragenen Aufgaben aus.
-
-160.1
--9Art. 41
+Art. 41
 Entscheid
 Jedes Büro fällt seine Entscheide sofort mit der Mehrheit der anwesenden
 Mitglieder. Der Präsident stimmt mit und fällt bei Stimmengleichheit den
@@ -421,11 +429,13 @@ Abstimmungssaal eine oder mehrere Stimmkabinen ein, wo die Stimmzettel
 zur Auswahl aufliegen und durch welche sich der Stimmbürger zur Urne begeben muss.
 2
 Die Gemeindebehörde sorgt dafür, dass die Wahlzettel und die amtlichen
-Stimmzettel sowie die Weisungen auf dem Gebiete der Wahlen und Abstimmungen in den Lokalen zur Verfügung des Wahlbüros stehen; dasselbe gilt
+
+160.1
+- 10 Stimmzettel sowie die Weisungen auf dem Gebiete der Wahlen und Abstimmungen in den Lokalen zur Verfügung des Wahlbüros stehen; dasselbe gilt
 für die Formulare der Wahlprotokolle und das notwendige Schreib-, Versiegelungs- und Verpackungsmaterial.
 
 3. Abschnitt: Urnen
-Art. 45
+Art. 451
 Urnen
 1
 In jedem Wahlbüro und gegebenenfalls in jeder Sektion werden geeignete
@@ -435,9 +445,9 @@ Für jeden Urnengang wird eine eigene Urne aufgestellt.
 3
 Die Urne muss mit einer klaren und gut lesbaren Bezeichnung bezüglich des
 Gegenstandes des Urnengangs versehen sein.
-
-160.1
-- 10 Art. 46
+4
+Die für die briefliche Stimmabgabe und für die Stimmabgabe durch Hinterlegung auf der Gemeinde bestimmten Urnen sind ab Versand des Stimmmaterials an die Stimmbürger zu versiegeln.
+Art. 46
 Aufsicht
 Die Urnen müssen ständig beaufsichtigt werden.
 
@@ -467,6 +477,9 @@ Berichtigung von Tatsachenwidrigkeiten
 Der Staatsrat kann ausnahmsweise und unter Beachtung des Grundsatzes der
 Verhältnismässigkeit die während einer Abstimmungskampagne vorgebrachten Tatsachenwidrigkeiten berichtigen.
 
+160.1
+- 11 -
+
 2. Abschnitt: Kommunale Abstimmungen
 Art. 50
 Kommunale Bestimmungen
@@ -481,10 +494,7 @@ Art. 52
 Wahlzettel
 1
 Für die kantonalen Wahlen erstellt der Kanton auf seine Kosten die Wahlzettel jeder gültig hinterlegten Liste sowie einen leeren amtlichen Wahlzettel.
-Die kandidierenden Personen und die Listenunterzeichner müssen jedoch die-
-
-160.1
-- 11 se Kosten unter Solidarhaft rückvergüten:
+Die kandidierenden Personen und die Listenunterzeichner müssen jedoch diese Kosten unter Solidarhaft rückvergüten:
 a) beim Majorzsystem, wenn die Stimmen der Person mit der grössten Stimmenzahl auf der Liste nicht fünf Prozent der Gesamtzahl der Stimmenden
 erreichen;
 b) beim Proporzsystem, wenn die von der Liste erhaltenen Stimmen nicht
@@ -511,31 +521,36 @@ Die politischen Parteien oder Gruppierungen dürfen keine Wahlzettel drucken.
 Art. 54
 Verteilung an die Gemeinden
 1
-Die amtlichen Wahlzettel, die Erläuterungen oder die Botschaften des Staatsrates, gegebenenfalls die Empfehlungen des Grossen Rates, sind vom Kanton
+Die amtlichen Wahlzettel, die Erläuterungen oder die Botschaften des Staats-
+
+160.1
+- 12 rates, gegebenenfalls die Empfehlungen des Grossen Rates, sind vom Kanton
 an die Gemeinden zu verteilen.
 2
 Die Erläuterungen oder Botschaften, sowie gegebenenfalls die Empfehlungen des Grossen Rates, werden elektronisch veröffentlicht (Internet).
-Art. 55
+Art. 551
 Versand an die Stimmbürger
 1
 Vor jeder Wahl oder Abstimmung adressieren die Gemeinden persönlich an
 jeden Stimmbürger:
 a) einen Stimmzettel oder, im Fall von Wahlen, ein Exemplar jedes gedruckten Wahlzettels sowie einen leeren amtlichen Wahlzettel;
 b) die Erläuterung bei einer Wahl;
-c) die erläuternde Botschaft des Staatsrates oder die Empfehlungen des Grossen Rates bei einer Abstimmung;
+c) die Abstimmungstexte sowie die erläuternde Botschaft des Staatsrats oder
+die Empfehlungen des Grossen Rates bei einer Abstimmung;
 d) einen Übermittlungsumschlag;
 e) so viele Stimmkuverts wie es organisierte Urnengänge gibt;
 f) gegebenenfalls die Stimmkarte.
-
-160.1
-- 12 2
-
+2
 Der Stimmbürger, der das Stimmmaterial nicht erhalten hat, kann es auf der
 Gemeindekanzlei verlangen.
-Art. 56
+Art. 561
 Frist
-Die Gemeinden sorgen dafür, dass alle Dokumente jedem Stimmbürger mindestens 15 Tage vor der Wahl oder Abstimmung zugestellt werden. Diese
-Frist wird für die zweiten Wahlgänge auf fünf Tage herabgesetzt.
+1
+Die Gemeinden sorgen dafür, dass alle Stimmbürger spätestens 15 Tage vor
+der Wahl oder Abstimmung alle Dokumente erhalten. Diese Frist wird für die
+zweiten Wahlgänge auf fünf Tage herabgesetzt.
+2
+Finden am gleichen Tag eine eidgenössische und eine kantonale Abstimmung statt, erfolgt die Zustellung des Abstimmungsmaterials an die Stimmbürger gleichzeitig gemäss den bundesrechtlichen Fristen.
 Art. 57
 Sprache
 Jeder Stimmbürger darf verlangen, dass er das Stimmmaterial in einer der
@@ -548,16 +563,18 @@ an die Gemeinden gehen zu Lasten des Kantons. Die Kosten der Zustellung an
 die Stimmbürger gehen zu Lasten der Gemeinden.
 
 2. Abschnitt: Kommunale Wahlen und Abstimmungen
-Art. 59
+Art. 591
 Kommunale Wahlen und Abstimmungen
 1
 Artikel 55 des vorliegenden Gesetzes gilt für die kommunalen Wahlen und
 Abstimmungen, die im geheimen Wahlgang gemäss den Artikeln 30 und folgende des vorliegenden Gesetzes stattfinden. Er ist nicht anwendbar auf organisierte Stimmabgaben während dem Ablauf einer Urversammlung oder die
 dieser unmittelbar nachfolgen.
 2
-Die Wahlzettel werden jedem Stimmbürger mindestens 15 Tage vor den
-Wahlen zugestellt. Für die Wahlen, die am dritten Dezembersonntag stattfinden (Generalrat, Präsident und Vizepräsident), wird diese Frist auf 10 Tage
-herabgesetzt.
+Die Stimmbürger erhalten die Wahlzettel spätestens 15 Tage vor den Wah-
+
+160.1
+- 13 len. Für die Wahlen im zweiten Wahlgang und die Ergänzungswahlen wird
+diese Frist jedoch auf fünf Tage herabgesetzt.
 
 5. Kapitel: Ablauf des Urnengangs
 1. Abschnitt: Sicherheitsmassnahmen
@@ -575,9 +592,7 @@ Kantonspolizei, anfordern.
 2
 Das Wahlbüro wacht besonders darüber, dass der Zugang zur Urne ständig
 frei ist und der Stimmbürger keinem Druck ausgesetzt ist.
-
-160.1
-- 13 Art. 61
+Art. 61
 Kontrolle der Urne
 1
 Vor dem Urnengang wird die Urne vom Präsidenten des Büros geöffnet,
@@ -606,9 +621,12 @@ Je nach Art der Stimmabgabe schreibt das Büro:
 a) den Namen jedes Stimmenden in ein Verzeichnis;
 b) sammelt die nicht permanenten Stimmkarten ein;
 c) kontrolliert die Nummer der permanenten Stimmkarte und hält diese
-schriftlich fest.
-4
+
+160.1
+- 14 schriftlich fest.
 Der Staatsrat ist befugt, andere Stimmkontrollen (Magnetkarte usw.) zu gestatten.
+4
+
 Art. 64
 Fehlende Stimmkarte
 Die im Stimmregister eingetragene Person, die nicht in der Lage ist, ihre
@@ -627,9 +645,7 @@ Kontrolle eines Mitglieds des Büros in die Urne legt.
 3
 Der Stimmbürger, der nicht in der Lage ist, zu lesen oder zu schreiben, kann
 sich von einer Person seiner Wahl bis in die Stimmkabine begleiten lassen.
-
-160.1
-- 14 Art. 66
+Art. 66
 Art der Stimmabgabe
 1
 Zur Ausübung des Stimmrechts dürfen nur die amtlichen Stimm- und Wahlzettel verwendet werden. Diese dürfen nur handschriftlich ausgefüllt oder
@@ -658,7 +674,9 @@ In den Gemeinden mit mehr als 200 Stimmbürgern kann sich das Auszählbüro in H
 2
 Das Hilfsbüro unterbreitet die strittigen Fälle dem Hauptbüro, das allein für
 deren Beurteilung zuständig ist.
-Art. 69
+
+160.1
+- 15 Art. 69
 Auszählung nach Sektionen
 Für die Abstimmungen kann die Auszählung des Urnengangs durch das Sektionsbüro erfolgen. Für die Wahlen kann der Staatsrat ausnahmsweise die
 Auszählung durch das Sektionsbüro bewilligen.
@@ -679,21 +697,14 @@ Person ernennt, die der gleichen politischen Partei oder Gruppierung angehört.
 Jede politische Partei oder Gruppierung kann einen Vertreter bezeichnen, um
 den Auszählungshandlungen beizuwohnen. Das Gesuch muss mindestens drei
 Tage vor Urnenöffnung erfolgen.
-
-160.1
-- 15 Art. 71
-
+Art. 71
 Amtspflicht, Entschädigung
-
 Die Artikel 38 und 39 des vorliegenden Gesetzes sind anwendbar.
 
 2. Abschnitt: Auszählungshandlungen
 Art. 72
-
 Zusammenkunft des Büros
-
 1
-
 Das Auszählbüro versammelt sich am Tag des Urnengangs unmittelbar nach
 dessen Schluss im zu diesem Zweck vorgesehenen Lokal. Die Auszählungshandlungen sind nicht öffentlich. Zutritt haben einzig die vom Büro bezeichneten Mitglieder sowie die angemeldeten Parteivertreter.
 2
@@ -703,21 +714,23 @@ vermischt bevor die Auszählung begonnen werden kann.
 3
 Der Gemeinderat kann die Mitglieder des Auszählbüros vor dem Tage des
 Urnengangs zu einer Instruktionssitzung einberufen.
-Art. 73
-
+Art. 731
 Teilauszählung
-
-Für die eidgenössischen und kantonalen Wahlen und Abstimmungen kann das
-Auszählbüro vor Schluss des Urnengangs eine Teilauszählung vornehmen; so
-kann es die Zählung der Stimmkuverts vornehmen, die aus vorgezogenen
-Urnengängen oder von brieflichen Stimmabgaben kommen. Die Stimmkuverts dürfen jedoch nicht vor der tatsächlichen Schliessung des Urnengangs
-geöffnet werden.
-Art. 74
-
-Elektronische Auszählung
-
 1
+Für alle eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen nimmt das Auszählbüro vor der Öffnung der Wahlbüros eine
+Teilauszählung vor.
+2
+Die Verordnung bestimmt die Modalitäten der Teilauszählung, insbesondere
+die getrennte Zählung der brieflichen Stimmabgaben und der Stimmabgaben
+durch Hinterlegung auf der Gemeinde.
+3
+Die Stimmkuverts dürfen indes nicht vor der tatsächlichen Schliessung des
+Urnengangs geöffnet werden.
 
+160.1
+- 16 Art. 74
+Elektronische Auszählung
+1
 Der Staatsrat kann die Gemeinden ermächtigen, technische oder elektronische Mittel für die Ermittlung der Ergebnisse des Urnengangs zu verwenden.
 2
 Die Auszählung der Wahlen und Abstimmungen kann auf der Grundlage
@@ -727,15 +740,10 @@ Abstimmungen betrifft.
 3
 Der Staatsrat kann ein für alle Gemeinden einheitliches elektronisches Auszählsystem zur Verfügung stellen oder in Absprache mit dem Gemeindeverband vorschreiben.
 Art. 75
-
 Reihenfolge im Ablauf der Auszählung
-
 Soweit es nur ein Auszählbüro gibt, schreitet dieses zuerst zur Auszählung der
 eidgenössischen Wahlen und Abstimmungen, dann zu den kantonalen und
 schliesslich zu den kommunalen Wahlen und Abstimmungen.
-
-160.1
-- 16 -
 
 3. Abschnitt: Ermittlung und Feststellung der Resultate
 Art. 76
@@ -748,7 +756,7 @@ befinden;
 c) zur Öffnung der Stimmkuverts, zur Feststellung der Anzahl Stimmzettel,
 zu deren Nummerierung bei Wahlen, wobei die sich doppelt in einem
 Stimmkuvert befindenden Stimmzettel sofort aneinander zu heften sind;
-d) zur Bestimmung der leeren, ungültigen und gültigen Stimmzettel;
+d) zur Bestimmung der leeren, ungü ltigen und gültigen Stimmzettel;
 e) zur Bestimmung der Anzahl ja und nein bei Abstimmungen, der Anzahl
 Kandidatenstimmen jeder kandidierenden Person, gegebenenfalls der Anzahl der von jeder hinterlegten Listen erzielten Stimmen sowie der Anzahl
 der leeren Stimmen.
@@ -763,7 +771,9 @@ d) wenn sie handschriftlich, aber nicht auf dem amtlichen Stimmzettel ausgefüll
 e) wenn das gleiche Stimmkuvert mehrere Stimmzettel beinhaltet, die nicht
 identisch sind und die gleiche Wahl oder Abstimmung betreffen; sind die
 Stimmzettel identisch, so wird nur einer von ihnen als gültig erklärt; beinhaltet das Stimmkuvert einen gültigen und einen leeren amtlichen Stimmzettel, so wird letzterer nicht in Betracht gezogen;
-f) wenn sie gedruckt sind und nicht mit einer offiziellen hinterlegten Liste
+
+160.1
+- 17 f) wenn sie gedruckt sind und nicht mit einer offiziellen hinterlegten Liste
 übereinstimmen;
 g) wenn mit Listenbezeichnung oder Listennummer alle offiziell vorgeschlagenen kandidierenden Personen gestrichen sind;
 h) wenn sie nicht erlauben, den Willen des Stimmbürgers klar festzustellen;
@@ -778,9 +788,7 @@ n) wenn sie sich in nicht den Vorschriften entsprechenden Übermittlungsumschlä
 Die Stimmkuverts, welche keinen Stimmzettel enthalten, werden einem ungültigen Stimmzettel gleichgestellt.
 3
 Vorbehalten bleiben die für die elektronische Stimmabgabe eigenen Ungültigkeitsgründe.
-
-160.1
-- 17 Art. 78
+Art. 78
 Leere Stimmzettel
 Leer sind jene Stimmzettel, die keinen Namen einer kandidierenden Person
 oder keine Antwort auf die gestellte Frage enthalten. Enthält ein Stimmzettel
@@ -803,7 +811,9 @@ und entscheidet zweifelhafte oder strittige Fälle.
 Nach Beendigung der Auszählung unterschreiben die Mitglieder der Hilfsbüros die Zählbogen und übermitteln diese zusammen mit den Stimmzetteln an
 das Hauptbüro, welches ebenfalls die Zählbogen unterschreibt, erstellt das
 summarische Wahlprotokoll und schreitet zu dessen Zusammenfassung.
-Art. 81
+
+160.1
+- 18 Art. 81
 Auszählung nach Sektionen
 1
 Ist ein Sektionsbüro zur getrennten Auszählung der Ergebnisse des Urnengangs ermächtigt, so wird sein Präsident vom Präsidenten des Hauptbüros
@@ -819,10 +829,7 @@ vom zuständigen Departement erlassen werden.
 Art. 83
 Protokoll
 Das Wahl- oder Abstimmungsprotokoll ist gemäss den vom zuständigen Departement herausgegebenen Weisungen und Mustern zu erstellen; es wird
-verlesen und anlässlich der Sitzung von den Mitgliedern des Büros unter-
-
-160.1
-- 18 zeichnet. Das Protokoll gibt für jeden Urnengang die detaillierten Ergebnisse
+verlesen und anlässlich der Sitzung von den Mitgliedern des Büros unterzeichnet. Das Protokoll gibt für jeden Urnengang die detaillierten Ergebnisse
 der Stimmenauszählung und der vorgenommenen Handlungen an.
 Art. 84
 Feststellung der Resultate
@@ -852,7 +859,9 @@ Wahlen und Abstimmungen sowie für die kommunalen Wahlen.
 Für die eidgenössischen und kantonalen Wahlen und Abstimmungen sind die
 Resultate der Staatskanzlei sofort telefonisch oder mit einem andern vom
 Staatsrat vorgeschriebenen oder erlaubten Mittel bekannt zu geben.
-Art. 86
+
+160.1
+- 19 Art. 86
 Bekanntgabe der Resultate
 1
 Die Resultate der eidgenössischen und kantonalen Wahlen und Abstimmungen werden den Medien von der Staatskanzlei sogleich nach deren Feststellung mitgeteilt.
@@ -867,9 +876,7 @@ Die Resultate der eidgenössischen und kantonalen Wahlen und Abstimmungen werden
 2
 Für die kommunalen Wahlen und Abstimmungen kann der Gemeinderat
 zusätzliche Mittel der Bekanntmachung beschliessen.
-
-160.1
-- 19 Art. 88
+Art. 88
 Aufbewahrung und Übermittlung des Stimmmaterials
 1
 Die Stimmzettel, das Verzeichnis der Stimmenden, die Auszählbogen sowie
@@ -901,7 +908,9 @@ Art. 91
 Stimmabgabe
 1
 Der Stimmbürger bedient sich des amtlichen Stimmzettels, der ihm vor der
-Abstimmung zugestellt wurde oder der sich in den Stimmkabinen befindet.
+
+160.1
+- 20 Abstimmung zugestellt wurde oder der sich in den Stimmkabinen befindet.
 2
 Der Staatsrat kann auf dem Verordnungsweg andere Formen der Stimmabgabe, namentlich durch elektronische Mittel, bewilligen.
 Art. 92
@@ -919,10 +928,7 @@ Für die Beantwortung der dritten Frage ist der Stimmbürger aufgerufen, seine A
 ankreuzt.
 4
 Die Mehrheit wird für jede Frage getrennt berechnet.
-
-160.1
-- 20 5
-
+5
 Falls sowohl die Initiative als auch der Gegenentwurf von der erforderlichen
 Mehrheit angenommen wurden, ist das Resultat der Antworten auf die dritte
 Frage entscheidend. Es tritt jener Text in Kraft, der bei dieser Frage am meisten Stimmen der Stimmbürger erhält.
@@ -945,8 +951,11 @@ Tage vor dem Datum des Urnengangs an. Der Gemeinderat kann zusätzliche
 Mittel zur Information der Bürger beschliessen.
 Art. 95
 Initiative und Referendum
-Die zulässigen Initiativen sowie die zustande gekommenen Referendumsbegehren müssen innert der Frist von sechs Monaten seit Inkrafttreten des Zulässigkeitsentscheids beziehungsweise der Feststellung ihres Zustandekommens der Abstimmung unterbreitet werden.
-Art. 96
+Die zulässigen Initiativen sowie die zustande gekommenen Referendumsbegehren müssen innert der Frist von sechs Monaten seit Inkrafttreten des Zulässigkeitsentscheids beziehungsweise der Feststellung ihres Zustandekommens
+der Abstimmung unterbreitet werden.
+
+160.1
+- 21 Art. 96
 Stimmabgabe
 Artikel 91 des vorliegenden Gesetzes ist anwendbar.
 
@@ -961,9 +970,7 @@ kantonalen Angelegenheiten.
 Die Initiativ- und Referendumsrechte in eidgenössischen Angelegenheiten
 sind in der Bundesgesetzgebung über die politischen Rechte und durch die
 kantonale Ausführungsgesetzgebung geregelt.
-
-160.1
-- 21 Art. 98
+Art. 98
 Fristen
 Die Unterschriften, welche eine Initiative oder ein Referendum begleiten,
 müssen innert den vorgeschriebenen Fristen auf der Staatskanzlei vor 17 Uhr
@@ -993,7 +1000,10 @@ a) die politische Gemeinde, in der die Unterzeichner im Stimmregister eingetrage
 b) den Text von Artikel 100 des vorliegenden Gesetzes.
 Art. 102 Herunterladen der Unterschriftenliste
 Wer eine von der Staatskanzlei elektronisch zur Verfügung gestellte Liste zur
-Unterzeichnung herunterlädt, ist dafür verantwortlich, dass sie allen gesetzlichen Formerfordernissen genügt.
+Unterzeichnung herunterlädt, ist dafür verantwortlich, dass sie allen gesetzli-
+
+160.1
+- 22 chen Formerfordernissen genügt.
 Art. 103 Bestätigung der Stimmberechtigung
 1
 Der Gemeindepräsident bestätigt, dass die Unterzeichner stimmberechtigt
@@ -1007,10 +1017,7 @@ Frist dem Gemeindepräsidenten zur Bescheinigung der Stimmberechtigung
 zuzustellen.
 3
 Die Bescheinigung muss unentgeltlich gewährt werden, datiert sein, die Zahl
-der gültigen Unterschriften in Zahlen und Worten enthalten sowie vom Ge-
-
-160.1
-- 22 meindepräsidenten unterschrieben und innert einer Frist von acht Tagen dem
+der gültigen Unterschriften in Zahlen und Worten enthalten sowie vom Gemeindepräsidenten unterschrieben und innert einer Frist von acht Tagen dem
 Absender zurückgegeben werden.
 4
 Ist der Gemeindepräsident nicht in der Lage, die Unterschriften fristgemäss
@@ -1045,7 +1052,9 @@ c) die Unterschriften, die auf Unterschriftenlisten stehen, welche nach Ablauf
 der Frist eingereicht wurden.
 3
 Im Falle offensichtlicher Nachlässigkeit kann der Staatsrat oder das von ihm
-bezeichnete Departement die Gemeinden auffordern, das Bescheinigungsverfahren zu wiederholen, sofern das Zustandekommen davon abhängt. Das für
+
+160.1
+- 23 bezeichnete Departement die Gemeinden auffordern, das Bescheinigungsverfahren zu wiederholen, sofern das Zustandekommen davon abhängt. Das für
 die Anerkennung der Stimmberechtigung der Unterzeichner massgebende
 Datum entspricht jenem, an dem die Unterschriftenliste zum ersten Mal zur
 Bescheinigung eingereicht wurde.
@@ -1053,9 +1062,6 @@ Bescheinigung eingereicht wurde.
 Diese Kontrollhandlungen können selbst nach Ablauf der Frist für die Einreichung der Unterschriften vorgenommen werden.
 Art. 106 Rechtsmittel
 Der Entscheid des Staatsrates über das Zustandekommen oder das Nichtzustandekommen eines Referendumsbegehrens oder einer Initiative kann innerhalb von 30 Tagen nach seiner Veröffentlichung beim Grossen Rat angefochten werden.
-
-160.1
-- 23 -
 
 3. Kapitel: Initiativrecht
 Art. 107 Vorprüfung
@@ -1083,7 +1089,9 @@ d) eine vorbehaltslose Rückzugsklausel, wonach die Mehrheit der Mitglieder
 des Initiativkomitees zum Rückzug der Initiative befugt ist.
 Art. 109 Bevollmächtigter
 Das Initiativkomitee bezeichnet einen Bevollmächtigten, der in seinem Namen handelt und dem die offiziellen Mitteilungen rechtsgültig zugestellt werden.
-Art. 110 Einreichung der Listen
+
+160.1
+- 24 Art. 110 Einreichung der Listen
 1
 Das Komitee reicht die bescheinigten Unterschriftenlisten der Staatskanzlei
 in einem einzigen Mal ein und innert der Frist von einem Jahr.
@@ -1102,9 +1110,6 @@ werden.
 3
 Der Staatsrat prüft, ob der Rückzug der Initiative unter ordnungsgemässen
 Bedingungen erfolgte.
-
-160.1
-- 24 -
 
 4. Kapitel: Referendumsrecht
 Art. 112 Veröffentlichung
@@ -1127,7 +1132,9 @@ Die Wahl der Mitglieder des Staatsrats und des Ständerats findet als Listenwahl
 Das absolute Mehr wird für jeden Kandidaten, aufgrund der Zahl der gültigen Wahlzettel berechnet.
 3
 Wahlkreis ist der gesamte Kanton.
-Art. 115 Wählbarkeit in den Ständerat
+
+160.1
+- 25 Art. 115 Wählbarkeit in den Ständerat
 Wählbar in den Ständerat ist jeder Schweizer Stimmbürger, der seinen Wohnsitz im Kanton hat. Der Verlust der kantonalen Stimmberechtigung hat den
 Mandatsverlust zur Folge.
 Art. 116 Wählbarkeit in den Staatsrat
@@ -1142,9 +1149,6 @@ Der Wohnsitzwechsel nach einer ersten Wahl fällt nicht mehr in Betracht.
 3
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Unvereinbarkeiten.
 
-160.1
-- 25 -
-
 2. Kapitel: Erster Wahlgang
 Art. 117 Listenhinterlegung
 1
@@ -1154,24 +1158,29 @@ Montag vor der Wahl um 17 Uhr gegen Empfangsbestätigung bei der Staatskanzlei h
 2
 Die Staatskanzlei veröffentlicht die hinterlegten Listen mit den Namen der
 kandidierenden Personen ohne Verzug im Amtsblatt.
-Art. 118 Listeninhalt
+Art. 1181 Listeninhalt
 1
-Jede Liste muss von mindestens 50 Stimmbürgern im Namen einer politischen Partei oder Gruppierung unterzeichnet sein. Sie muss einen Vertreter
+Jede Liste muss von mindestens 100 Stimmbürgern im Namen einer politischen Partei oder Gruppierung unterzeichnet sein. Sie muss einen Vertreter
 und einen Stellvertreter angeben. Andernfalls gilt der Erstunterzeichner der
 Liste als ihr Vertreter und der Folgende als Stellvertreter. Die Liste der Listenunterzeichner muss von einer Bescheinigung einer Gemeinde des Kantons
 über deren Stimmberechtigung begleitet sein.
 2
 Die Liste der Kandidaten muss von einer Bescheinigung einer Gemeinde
-über deren Stimmberechtigung und von einer unterzeichneten Kandidaturannahmeerklärung begleitet sein. Sie darf nicht mehr Namen enthalten als Kandidaten zu wählen sind. Die Kandidaturen, die nicht von der Bescheinigung
-oder der Annahmeerklärung begleitet sind, sowie die nicht wählbaren oder die
-überzähligen Personen, werden von der Staatskanzlei von Amtes wegen gestrichen.
+über deren Stimmberechtigung und von einer unterzeichneten Kandidaturannahme-Erklärung begleitet sein. Die kommunale Bescheinigung für jeden
+Listenunterzeichner und jeden Kandidaten muss vor der Listenhinterlegung
+eingeholt werden. Die Kandidatenliste darf nicht mehr Namen enthalten als
+Kandidaten zu wählen sind. Die Kandidaturen, die nicht von der Bescheinigung oder Annahmeerklärung begleitet sind, sowie die nicht wählbaren oder
+die überzähligen Personen, werden von der Staatskanzlei von Amtes wegen
+gestrichen.
 3
 Eine Person darf nur auf einer Liste stehen und darf nach der Hinterlegung
 der Liste ihre Kandidatur nicht mehr ablehnen.
 4
 Der Vertreter der Liste darf diese nach deren Hinterlegung nur dann ändern,
 wenn eine Person nicht mehr wählbar geworden ist. Auf jeden Fall kann keine
-Veränderung der Liste nach Ablauf der Hinterlegungsfrist erfolgen (Montag
+
+160.1
+- 26 Veränderung der Liste nach Ablauf der Hinterlegungsfrist erfolgen (Montag
 der fünften Woche um 17 Uhr).
 Art. 119 Mehrfache Unterschriften
 1
@@ -1185,9 +1194,7 @@ Eine Unterschrift kann nach der Listenhinterlegung nicht zurückgezogen werden.
 Art. 121 Einsichtnahme in die Listen
 Die Stimmbürger des Kantons können von den Listen der Kandidaturen und
 den Namen der Listenunterzeichner auf der Staatskanzlei Kenntnis nehmen.
-
-160.1
-- 26 Art. 122 Wahlzettel
+Art. 122 Wahlzettel
 1
 Ein Wahlzettel kann nicht mehr Namen enthalten als Personen zu wählen
 sind.
@@ -1215,7 +1222,10 @@ Art. 125 Fehlen einer Liste
 1
 Wurde im ersten Wahlgang keine Liste hinterlegt, so dürfen die Stimmbürger für jede wählbare Person stimmen.
 2
-Die Personen, die das absolute Mehr erreicht haben, müssen ihre Wahl ausdrücklich annehmen. Diese Erklärung muss der Staatskanzlei am Montag nach
+Die Personen, die das absolute Mehr erreicht haben, müssen ihre Wahl aus-
+
+160.1
+- 27 drücklich annehmen. Diese Erklärung muss der Staatskanzlei am Montag nach
 der Wahl spätestens bis zwölf Uhr gemacht werden. Das Fehlen der Erklärung
 bedeutet den Verzicht. Wurden nicht alle Sitze bestellt, so findet ein zweiter
 Wahlgang statt.
@@ -1225,40 +1235,47 @@ am Montag Mittag bekannt gegeben, und danach in der nächsten Nummer des
 Amtsblatts veröffentlicht.
 
 3. Kapitel: Zweiter Wahlgang
-Art. 127 Stichwahl
+Art. 1271 Stichwahl
 1
 Wenn im ersten Wahlgang nicht alle zu wählenden Kandidaten das absolute
 Mehr erreicht haben, findet ein zweiter Wahlgang (Stichwahl) statt.
 2
-Neue Kandidaturen können vorgeschlagen werden. Kandidaten für die
-Staatsratswahlen dürfen nur jene Personen sein, die die Wählbarkeitsvoraussetzungen gemäss Art. 52 der Kantonsverfassung erfüllen (Vertretung der
-
-160.1
-- 27 Bezirke und der verfassungsmässigen Regionen).
+Am zweiten Wahlgang können jene Kandidaten teilnehmen, die im ersten
+Wahlgang nicht gewählt wurden und mindestens acht Prozent der gültigen
+Stimmen erhalten haben. Überdies können die Listen, auf denen ein Kandidat
+figuriert, der mindestens acht Prozent der gültigen Stimmen erhalten hat:
+a) einen oder mehrere neue Kandidaten enthalten;
+b) die Ersetzung eines oder mehrerer Kandidaten vorsehen.
+Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die
+Wählbarkeitsvoraussetzungen gemäss Artikel 52 der Kantonsverfassung erfüllen (Vertretung der Bezirke und der verfassungsmässigen Regionen).
 3
 Im zweiten Wahlgang ist einzig das einfache Mehr erforderlich. Bei Stimmengleichheit entscheidet das Los (Art. 84).
 4
 Die Stichwahl findet am zweiten Sonntag nach dem ersten Wahlgang statt.
-Art. 128 Listenhinterlegung
+Art. 1281 Listenhinterlegung
 1
 Die Listen der Kandidaturen müssen spätestens am Dienstag, welcher auf
 den ersten Wahlgang folgt, um 17 Uhr bei der Staatskanzlei gegen Empfangsbescheinigung hinterlegt sein. Sie müssen von mindestens 50 Stimmbürgern
 unterzeichnet und für jeden Listenunterzeichner und Kandidaten von einer
 Bescheinigung einer Gemeinde über die Stimmberechtigung, sowie von einer
-von den Kandidaten unterschriebenen Kandidaturannahmeerklärung begleitet
-sein.
+von den Kandidaten unterschriebenen Kandidaturannahme-Erklärung begleitet sein. Die kommunale Bescheinigung muss vor der Listenhinterlegung eingeholt werden.
 2
 Eine Liste darf nicht mehr Kandidatennamen aufweisen als Mitglieder zu
-wählen sind. Die Kandidaturen, die nicht von einer Bestätigung einer Gemeinde über die Stimmberechtigung und von der Annahmeerklärung begleitet sind, sowie die nicht wählbaren oder überzähligen Personen werden von
-der Staatskanzlei von Amtes wegen gestrichen.
+wählen sind. Die Kandidaturen, die nicht von einer Bestätigung einer Gemeinde über die Stimmberechtigung und von der Annahmeerklärung begleitet
+sind, sowie die nicht wählbaren oder überzähligen Personen werden von der
+Staatskanzlei von Amtes wegen gestrichen.
 3
 Die Kandidaten von zwei oder mehreren Listen können einstimmig übereinkommen, auf ein und demselben Wahlzettel zu stehen. Diese Annahme muss
 spätestens am Dienstag nach dem ersten Wahlgang um 18 Uhr schriftlich gegenüber der Staatskanzlei erklärt werden.
-4
+
+160.1
+- 28 4
+
 Im Übrigen sind die Artikel 117 bis 123 anwendbar.
+
 Art. 129 Stille Wahl
 Wenn die Zahl der Kandidaturen für die Stichwahl gleich oder tiefer ist als die
-Zahl der zu verteilenden Mandate, so werden alle Kandidaten vom Staats-rat
+Zahl der zu verteilenden Mandate, so werden alle Kandidaten vom Staatsrat
 ohne Urnengang als gewählt erklärt. Verbleiben noch Mandate zu verteilen,
 wird die Stichwahl nur für diese letzteren aufrechterhalten und die Stimmbürger können für jede wählbare Person stimmen.
 Art. 130 Fehlen einer Liste
@@ -1276,10 +1293,7 @@ Art. 131 Stimmabgabe
 1
 Der Stimmbürger übt sein Stimmrecht aus, indem er sich entweder eines
 gedruckten Wahlzettels, oder eines leeren amtlichen Wahlzettels bedient.
-
-160.1
-- 28 2
-
+2
 Benutzt er einen gedruckten Wahlzettel, kann er ihn von Hand verändern,
 indem er den Namen einzelner Kandidaten streicht, oder darauf den Namen
 anderer Kandidaten schreibt.
@@ -1304,7 +1318,9 @@ Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach
 oben.
 2
 Enthält der Wahlzettel mehrere parallele Kolonnen, beginnt das Büro mit der
-Streichung des letzten Namens der Kolonne rechts und fährt in aufsteigender
+
+160.1
+- 29 Streichung des letzten Namens der Kolonne rechts und fährt in aufsteigender
 Richtung in dieser Kolonne weiter; falls notwendig, macht das Büro in gleicher Weise weiter für die folgenden Kolonnen und zwar von rechts nach links.
 Die auf der Seite der senkrechten Kolonnen eingetragenen Namen werden an
 erster Stelle ebenfalls von rechts beginnend gestrichen.
@@ -1324,10 +1340,7 @@ Kantonsverfassung.
 2
 Der Staatsrat setzt in einem Beschluss, der im Amtsblatt veröffentlicht wird,
 die jedem Bezirk und Halbbezirk nach jeder eidgenössischen Volkszählung
-zugeteilte Anzahl Sitze fest, sobald die Ergebnisse dieser Volkszählung amt-
-
-160.1
-- 29 lich veröffentlicht sind.
+zugeteilte Anzahl Sitze fest, sobald die Ergebnisse dieser Volkszählung amtlich veröffentlicht sind.
 
 2. Kapitel: Wahlsystem
 Art. 136 Proporzvertretung
@@ -1348,6 +1361,9 @@ getrennten Wahlkreis, sowohl für die Verteilung der Sitze unter die Bezirke
 als auch für die Wahl der Mitglieder des Grossen Rates.
 3
 Die Wahl findet in den Gemeinden statt.
+
+160.1
+- 30 -
 
 3. Kapitel: Liste der Kandidaturen
 Art. 138 Listenhinterlegung
@@ -1372,9 +1388,7 @@ vorkommen. Überzählige Namen werden gestrichen.
 2
 Kein Name darf gleichzeitig auf der Liste der Abgeordneten und jener der
 Ersatzpersonen vorkommen. Ist dies der Fall wird er von der Liste der Ersatzpersonen gestrichen.
-
-160.1
-- 30 Art. 141 Mehrfache Kandidaturen
+Art. 141 Mehrfache Kandidaturen
 1
 Mehrfache Kandidaturen sind untersagt.
 2
@@ -1392,7 +1406,9 @@ Stellvertreter.
 3
 Der Vertreter hat das Recht und die Pflicht, im Namen der Listenunterzeichner alle notwendigen Erklärungen, die geeignet sind, auftretende Schwierigkeiten zu beseitigen, in rechtsverbindlicher Weise abzugeben. Die Beschlüsse
 der Listenunterzeichner werden mit dem absoluten Mehr gefasst.
-Art. 143 Mehrfache Unterschriften
+
+160.1
+- 31 Art. 143 Mehrfache Unterschriften
 1
 Niemand darf mehr als eine Kandidatenliste unterzeichnen.
 2
@@ -1414,9 +1430,7 @@ streicht die nicht wählbaren Kandidaten und setzt dem Vertreter der Listenunter
 Amtes wegen unter Vorbehalt von überzähligen Kandidaturen ausgeschieden
 wurden, Vervollständigung oder Berichtigung der Kandidatenbezeichnung
 oder Änderung des Listennamens, damit diese nicht mit den Listen anderer
-
-160.1
-- 31 politischen Parteien verwechselt werden kann.
+politischen Parteien verwechselt werden kann.
 2
 Die zur Ersetzung vorgeschlagenen Personen müssen schriftlich erklären,
 dass sie ihre Kandidatur annehmen. Ohne gegenteilige Angabe des Vertreters
@@ -1439,7 +1453,10 @@ Art. 148 Endgültige Listen
 Die endgültig erstellten Listen der Kandidaturen bilden die offiziellen Listen.
 2
 Jede Liste wird durch den Präfekten mit einer Ordnungsnummer nach der
-Reihenfolge ihrer Vorlegung versehen. Die Ordnungsnummer bildet integrierenden Bestandteil der Liste.
+Reihenfolge ihrer Vorlegung versehen. Die Ordnungsnummer bildet integrie-
+
+160.1
+- 32 renden Bestandteil der Liste.
 3
 Die Präfekten übermitteln die Listen an das zuständige Departement zum
 Druck und zu ihrer Veröffentlichung im Amtsblatt mit ihrer Bezeichnung und
@@ -1467,10 +1484,7 @@ durch eine andere Bezeichnung oder eine andere Ordnungsnummer ersetzen.
 4
 Man kann nur für Kandidaten stimmen, die auf einer im Wahlkreis gültig
 hinterlegten Liste stehen.
-
-160.1
-- 32 5
-
+5
 Kumulieren ist nicht zulässig und der Name eines Kandidaten, der mehr als
 einmal auf dem gleichen Wahlzettel aufgeführt ist, zählt nur als eine Kandidatenstimme.
 6
@@ -1491,7 +1505,9 @@ Die Namen, die auf keiner Liste stehen, werden nicht berücksichtigt. Die auf
 sie entfallenden Stimmen zählen jedoch als Zusatzstimmen, sofern der Wahlzettel die Bezeichnung einer Liste oder eine Ordnungsnummer trägt und mindestens den Namen einer gültig hinterlegten Kandidatur beinhaltet.
 4
 Trägt ein Wahlzettel mehr Namen als zu wählende Mitglieder, streicht das
-Wahlbüro die überzähligen, indem es mit den Namen auf der Rückseite des
+
+160.1
+- 33 Wahlbüro die überzähligen, indem es mit den Namen auf der Rückseite des
 Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. Enthält der
 Wahlzettel mehrere parallele Kolonnen, beginnt das Büro mit der Streichung
 der letzten Namen der Kolonne rechts und fährt in aufsteigender Richtung in
@@ -1516,9 +1532,7 @@ Der Präfekt und die Gemeindepräsidenten bilden das Zentralbüro des Bezirks.
 2
 Das Büro trifft sich spätestens am Vormittag des Montags, der der Wahl
 folgt und schreitet zum Zusammenzug der Resultate, zur Verteilung der Sitze
-
-160.1
-- 33 auf die Listen. Es erstellt getrennt das Wahlprotokoll der Abgeordneten und
+auf die Listen. Es erstellt getrennt das Wahlprotokoll der Abgeordneten und
 der Ersatzpersonen seines Bezirks.
 Art. 154 Quorum
 Die Listen, die nicht acht Prozent der Summe der Parteistimmen erreicht haben, sind von der Verteilung ausgeschlossen. Die Stimmen der ausgeschlossenen Listen werden jedoch für die Bestimmung des Quotienten berücksichtigt.
@@ -1536,7 +1550,9 @@ Sind noch nicht alle Mandate verteilt, so werden die verbliebenen einzeln
 und nacheinander nach folgenden Regeln zugeteilt:
 a) die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl
 der ihr bereits zugeteilten Sitze geteilt;
-b) der nächste Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist;
+
+160.1
+- 34 b) der nächste Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist;
 c) haben mehrere Listen aufgrund des gleichen Quotienten den gleichen Anspruch auf den nächsten Sitz, so erhält jene unter diesen Listen den nächsten Sitz, welche bei der Teilung nach Artikel 155 Absatz 2 den grössten
 Rest erzielte;
 d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht der
@@ -1558,9 +1574,7 @@ Werden einer Liste mehr Sitze zugeteilt als sie Kandidaten aufführt, so werden 
 Stimmengleichheit.
 4
 Gibt es keine Ersatzpersonen mehr, sind die Listenunterzeichner der betreffenden Liste berechtigt, auf Verlangen des Staatsrates eine Liste der Kandidaturen vorzulegen. Diese muss von der Mehrheit der Unterzeichner genehmigt
-
-160.1
-- 34 werden. Dasselbe Verfahren gilt, wenn einer Liste der Ersatzpersonen mehr
+werden. Dasselbe Verfahren gilt, wenn einer Liste der Ersatzpersonen mehr
 Sitze zugeteilt werden, als sie Kandidaten enthält.
 5
 Die so ermittelten Personen gelten als in stiller Wahl gewählt.
@@ -1581,13 +1595,15 @@ vorliegenden Gesetzes gestrichen.
 3
 Gewählt sind die Personen, welche die grösste Stimmenzahl erhalten haben
 (relatives Mehr). Im Falle von Stimmengleichheit entscheidet das Los.
-Art. 159 Hinterlegung einer einzigen Liste
+
+160.1
+- 35 Art. 159 Hinterlegung einer einzigen Liste
 1
 Liegt nur eine einzige hinterlegte Liste vor, sind alle Kandidaten dieser Liste
 ohne Urnengang gewählt.
 2
 Ist die Zahl der Kandidaten dieser Liste kleiner als die Zahl der zu bestellenden Sitze, findet an dem für den ordentlichen Urnengang vorgesehenen Datum
-eine Ergänzungswahl nach dem Majorzsystem statt. Gewählt sind die Personen mit der grössten Zahl erhaltener Stimmen (relatives Mehr). Im Falle von
+eine Ergänzungswahl nach dem Majorzsy stem statt. Gewählt sind die Personen mit der grössten Zahl erhaltener Stimmen (relatives Mehr). Im Falle von
 Stimmengleichheit entscheidet das Los.
 Art. 160 Vakanz während der Amtsdauer
 1
@@ -1606,9 +1622,7 @@ gewählt erklärt.
 Gibt es keine zusätzliche Kandidaten oder Ersatzpersonen, ist Artikel 157
 Absätze 4 bis 6 anwendbar. Es findet keine Ersatzwahl statt, wenn die Erneuerung des Grossen Rats innert zwölf Monaten stattfindet. Für die Behebung der
 Vakanz einer Ersatzperson wird keine Ergänzungswahl organisiert.
-
-160.1
-- 35 Art. 161 Rücktritt
+Art. 161 Rücktritt
 1
 Die Abgeordneten und Ersatzpersonen, die zurücktreten, müssen hierüber
 den Staatsrat schriftlich in Kenntnis setzen, der die für deren Ersetzung notwendigen Massnahmen gemäss den vorstehenden Bestimmungen trifft.
@@ -1627,15 +1641,20 @@ entscheidet das Los.
 Art. 163 Wahl des Verfassungsrats
 Die Bestimmungen über die Grossratswahlen gelten für die Wahl der Mitglieder des Verfassungsrats (Art. 103 KV).
 
+160.1
+- 36 -
+
 7. Titel: Gemeindewahlen
 1. Kapitel: Gemeindebehörden
 1. Abschnitt: Urversammlung
-Art. 164 Grundsatz
+Art. 1641 Datum der Gemeindewahlen
+Der Staatsrat legt auf dem Beschlussweg das Datum der Wahlen der Gemeinde- und Burgerbehörden fest, grundsätzlich auf den zweiten Oktobersonntag.
+Art. 164bis1 Grundsatz
 In jeder Gemeinde bildet die Versammlung der Bürger, die im Besitze der
 politischen Rechte sind, die Urversammlung, deren Befugnisse in der Verfassung und in den Gesetzen festgesetzt sind.
 
 2. Abschnitt: Generalrat
-Art. 165 Einsetzung, Aufhebung
+Art. 1651 Einsetzung, Aufhebung
 1
 Jede Gemeinde mit einer Bevölkerung von mehr als 700 Einwohnern setzt
 einen Generalrat ein, sobald die Mehrheit der Urversammlung es beschliesst.
@@ -1644,34 +1663,31 @@ Zu diesem Zweck wird die Urversammlung einberufen, sofern mindestens
 ein Fünftel der Stimmbürger diese schriftlich verlangen. In Gemeinden mit
 mehr als 5’000 Einwohnern ist dieses Begehren von zehn Prozent der Stimmbürger zu stellen.
 3
-Dieses Begehren ist im Jahr der Erneuerung der Gemeindebehörden, spätestens aber sechs Monate vor dem für die Wahlen festgesetzten Datum dem
-Gemeinderat zu unterbreiten. Wird das Begehren als rechtmässig befunden, so
-ist es spätestens zwei Monate vor den Wahlen dem Stimmvolk zu unterbreiten.
-
-160.1
-- 36 4
-
+Dieses Begehren ist im Jahr der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, dem Gemeinderat zu unterbreiten. Wird
+das Begehren als rechtmässig befunden, so ist es spätestens am 30. Juni dem
+Stimmvolk zu unterbreiten.
+4
 Die Einberufung des Stimmvolkes erfolgt in üblicher Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 5
 Die für die Einsetzung des Generalrats vorgeschriebenen Formen und Fristen
 sind auch für dessen Aufhebung anwendbar.
 Art. 166 Organisation
 Der Generalrat bestellt sein Büro, das sich aus dem Präsidenten, dem Vizepräsidenten, einem Sekretär und mindestens zwei Stimmenzählern zusammensetzt, selber.
-Art. 167 Wahl
+Art. 1671 Wahl
 1
-Der Generalrat wird am dritten Dezembersonntag für eine Amtszeit von vier
-Jahren gewählt und tritt das Amt am ersten Tag des auf seine Wahl folgenden
-Jahres an.
+Der Generalrat wird für eine Amtszeit von vier Jahren gewählt und tritt das
+Amt am ersten Tag des auf seine Wahl folgenden Jahres an.
 2
-Er wird nach dem Proporzsystem gewählt. Das Majorzsystem kann jedoch
-unter den Voraussetzungen des vorliegenden Gesetzes verlangt werden (Art.
-207).
+Er wird nach dem Proporzsystem gewählt.
 Art. 168 Wählbarkeit, Rücktritt
 1
 Jeder Schweizer Stimmbürger, der das Stimmrecht auf Gemeindeebene besitzt, ist in das Amt eines Generalrats wählbar.
 2
 Der Verlust der Stimmberechtigung hat den Mandatsverlust zur Folge.
-3
+
+160.1
+- 37 3
+
 Niemand ist gehalten, das Amt eines Mitglieds des Generalrats anzunehmen.
 Der Rücktritt von diesem Amt ist an keine Voraussetzung gebunden.
 4
@@ -1685,7 +1701,7 @@ Der Gemeinderat besteht aus mindestens 3 und höchstens 15 Mitgliedern,
 von denen einer Präsident und einer Vizepräsident ist.
 2
 Die Zahl der Mitglieder des Gemeinderats muss immer ungerade sein.
-Art. 170 Änderung der Zahl der Ratsmitglieder
+Art. 1701 Änderung der Zahl der Ratsmitglieder
 1
 Jedes Begehren um Änderung der Zahl der Mitglieder des Gemeinderats
 kann von mindestens einem Fünftel der Stimmbürger, vom Generalrat oder
@@ -1693,14 +1709,12 @@ vom betreffenden Gemeinderat selbst gestellt werden. Das Begehren muss die
 gewünschte Zahl der Ratsmitglieder nennen.
 2
 Das Begehren der Stimmbürger muss im Verlaufe des Jahres, in dem die
-Erneuerung der Gemeindebehörden stattfindet, spätestens jedoch sechs Monate vor dem für die Wahl festgesetzten Datums schriftlich beim Gemeindepräsidenten eingereicht werden. Das Begehren der Räte muss innert der gleichen
-Frist gestellt werden.
-
-160.1
-- 37 3
-
-Werden die Begehren als rechtmässig befunden, so sind sie bis spätestens
-zwei Monate vor den Wahlen dem Stimmvolk vorzulegen.
+Erneuerung der Gemeindebehörden stattfindet, spätestens jedoch am 1. Mai
+des Wahljahres schriftlich beim Gemeindepräsidenten eingereicht werden.
+Das Begehren der Räte muss innert der gleichen Frist gestellt werden.
+3
+Werden die Begehren als rechtmässig befunden, so sind sie bis spätestens am
+30. Juni dem Stimmvolk vorzulegen.
 4
 Die Einberufung der Stimmberechtigten erfolgt in üblicher Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 Art. 171 Modalitäten der Stimmabgabe
@@ -1708,10 +1722,10 @@ Art. 171 Modalitäten der Stimmabgabe
 Sind mehrere Begehren gestellt worden, so hat sich der Stimmbürger gleichzeitig über jedes einzelne von ihnen auszusprechen.
 2
 Erreichen mehrere Vorschläge das absolute Mehr, so gilt jener als angenommen, der am meisten Stimmen erhält.
-Art. 172 Wahl
+Art. 1721 Wahl
 1
-Der Gemeinderat wird am ersten Sonntag im Dezember gewählt und tritt
-sein Amt am ersten Tag des auf seine Wahl folgenden Jahres an.
+Der Gemeinderat, der alle vier Jahre gewählt wird, tritt sein Amt am ersten
+Tag des auf seine Wahl folgenden Jahres an.
 2
 Er wird entweder nach dem Proporzsystem (Art. 193 bis 198) oder nach dem
 Majorzsystem (Art. 199 bis 205) mit obligatorischer Listenhinterlegung gewählt.
@@ -1722,7 +1736,9 @@ Art. 174 Amtszwang, Rücktritt
 1
 Kein in der Gemeinde wohnhafter Stimmbürger kann sich weigern, während
 vier Jahren als Gemeinderat zu amten, ausser es liegen wirklich festgestellte
-berechtigte Gründe für eine Ausnahme vor. Ein Gewählter kann sich nicht auf
+
+160.1
+- 38 berechtigte Gründe für eine Ausnahme vor. Ein Gewählter kann sich nicht auf
 die Anzahl Amtsjahre berufen, um seinen Rücktritt zu begehren, bevor der
 Zeitraum, für den er gewählt wurde, abgelaufen ist.
 2
@@ -1730,31 +1746,27 @@ Das zuständige Departement kann jederzeit bei Vorliegen von wichtigen und
 in gehöriger Form festgestellten Gründen den unterbreiteten Rücktritt annehmen.
 
 4. Abschnitt: Präsident und Vizepräsident
-Art. 175 Wahl
+Art. 1751 Wahl
 1
-Der Präsident und der Vizepräsident der Gemeinde werden alle vier Jahre am
-dritten Dezembersonntag gewählt.
+Der Präsident und der Vizepräsident der Gemeinde, die alle vier Jahre gewählt werden, treten ihr Amt am ersten Tag des auf ihre Wahl folgenden Jahres an.
 2
-Der Präsident und der Vizepräsident treten ihr Amt am ersten Tag des auf
-ihre Wahl folgenden Jahres an.
-3
 Die Wahl des Präsidenten und des Vizepräsidenten der Gemeinde findet
-nach dem Majorzsystem statt (Art. 199 bis 205), mit obligatorischer
-Listenhinterlegung.
+nach dem Majorzsystem mit obligatorischer Listenhinterlegung (Art. 199 bis
+205) statt.
+3
+Aufgehoben
 Art. 176 Wählbarkeit
 Wählbar in das Amt eines Präsidenten und eines Vizepräsidenten der Gemeinde sind die Mitglieder des Gemeinderats.
-
-160.1
-- 38 Art. 177 Amtszwang, Rücktritt
+Art. 177 Amtszwang, Rücktritt
 Ein Gemeinderat kann sich nicht weigern, das Amt eines Präsidenten oder
 eines Vizepräsidenten während vier Jahren zu übernehmen. Im Übrigen ist
 Artikel 174 des vorliegenden Gesetzes anwendbar.
 
 5. Abschnitt: Richter und Vizerichter
-Art. 178 Wahl
+Art. 1781 Wahl
 1
-Der Richter und der Vizerichter der Gemeinde werden alle vier Jahre am
-ersten Dezembersonntag gewählt.
+Der Richter und der Vizerichter der Gemeinde, die alle vier Jahre gewählt
+werden, treten ihr Amt am ersten Tag des auf ihre Wahl folgenden Jahres an.
 2
 Die Wahl des Richters und des Vizerichters findet nach dem Majorzsystem
 statt (Art. 199 bis 205) mit obligatorischer Listenhinterlegung.
@@ -1768,7 +1780,9 @@ Gemeinde anzunehmen. Bei Annahme führt der Gewählte sein Amt bis zum
 Ende seiner Amtszeit aus, ausser bei Krankheit oder Wohnortswechsel.
 2
 Das zuständige Departement kann jederzeit bei Vorliegen von wichtigen und
-in gehöriger Form festgestellten Gründen den unterbreiteten Rücktritt annehmen.
+
+160.1
+- 39 in gehöriger Form festgestellten Gründen den unterbreiteten Rücktritt annehmen.
 Art. 181 Bildung von interkommunalen Kreisen
 1
 Zwei oder mehrere Gemeinden können mittels einer von der Gemeindelegislative angenommenen und vom Staatsrat genehmigten Vereinbarung einen
@@ -1784,10 +1798,7 @@ anwendbar.
 2. Kapitel: Burgerbehörden
 1. Abschnitt: Burgerversammlung
 Art. 182 Grundsatz
-In jeder Burgergemeinde bildet die Versammlung der Burger, die das Stimm-
-
-160.1
-- 39 recht gemäss Artikel 13 des vorliegenden Gesetzes innehaben, die Burgerversammlung, deren Befugnisse durch die Verfassung und die Gesetze festgesetzt
+In jeder Burgergemeinde bildet die Versammlung der Burger, die das Stimmrecht gemäss Artikel 13 des vorliegenden Gesetzes innehaben, die Burgerversammlung, deren Befugnisse durch die Verfassung und die Gesetze festgesetzt
 sind.
 
 2. Abschnitt: Burgerrat
@@ -1796,13 +1807,13 @@ Art. 183 Zusammensetzung
 In den Gemeinden mit einem getrennten Burgerrat, setzt sich dieser aus mindestens drei und höchstens neun Mitgliedern zusammen.
 2
 Der Zahl der Mitglieder des Burgerrats muss immer ungerade sein.
-Art. 184 Bildung eines getrennten Burgerrats
+Art. 1841 Bildung eines getrennten Burgerrats
 1
-Im Jahr der Erneuerung der Gemeindebehörden, spätestens aber sechs Monate vor den Wahlen, kann ein Fünftel der in Burgerangelegenheiten stimmberechtigten Bürger (Art. 13 Abs. 1 lit. b) auf der Gemeindekanzlei ein Gesuch
-hinterlegen, mit dem die Bildung eines getrennten Burgerrats verlangt wird.
-Das Gesuch muss die Zahl der gewünschten Burgerräte nennen.
+Im Jahr der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai
+des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten stimmberechtigten Bürger (Art. 13 Abs. 1 lit. b) auf der Gemeindekanzlei ein Gesuch hinterlegen, mit dem die Bildung eines getrennten Burgerrats verlangt wird. Das
+Gesuch muss die gewünschte Zahl der Burgerräte nennen.
 2
-Die Abstimmung hat spätestens zwei Monate vor den Wahlen stattzufinden
+Die Abstimmung hat spätestens am 30. Juni desselben Jahres stattzufinden
 und die Mehrheit der Stimmenden entscheidet, ob sie einen getrennten Rat
 wählen will.
 3
@@ -1810,54 +1821,52 @@ Ist die Trennung der beiden Räte einmal beschlossen, so bleibt sie bis zum
 gegenteiligen Beschluss der stimmberechtigten Burger aufrechterhalten. Das
 Verfahren gemäss den Absätzen 1 und 2 ist anwendbar.
 4
-Bei der Bildung eines Burgerrats wird dessen Wahl vom Gemeinderat organisiert. Dieser besorgt die Verwaltung der Burgerangelegenheiten bis zum
+Bei der Bildung eines Burgerrats wird dessen Wahl vom Gemeinderat orga-
+
+160.1
+- 40 nisiert. Dieser besorgt die Verwaltung der Burgerangelegenheiten bis zum
 Amtsantritt des Burgerrats am ersten Tag des auf seine Wahl folgenden Jahres.
-Art. 185 Änderung der Zahl der Ratsmitglieder
+Art. 1851
+
+Änderung der Zahl der Ratsmitglieder
+
 1
+
 Jedes Begehren auf Änderung der Zahl der Mitglieder des Burgerrats kann
 von einem Fünftel der Bürger, die in Burgerangelegenheiten stimmberechtigt
 sind (Art. 13 Abs. 1 lit. b) oder vom Burgerrat selber gestellt werden. Das
 Begehren muss die gewünschte Zahl der Ratsmitglieder nennen.
 2
 Das Begehren der Bürger muss im Verlauf des Jahres der Erneuerung der
-Burgerbehörden, spätestens aber sechs Monate vor den Wahlen, schriftlich
-beim Burgerpräsidenten eingereicht werden. Das Begehren des Rats muss
-innert derselben Frist erfolgen.
+Burgerbehörden, spätestens aber am 1. Mai des Wahljahres, schriftlich beim
+Burgerpräsidenten eingereicht werden. Das Begehren des Rats muss innert
+derselben Frist erfolgen.
 3
-Werden die Begehren als rechtmässig erkannt, so sind sie spätestens zwei
-Monate vor den Wahlen den Burgern zur Genehmigung vorzulegen.
+Werden die Begehren als rechtmässig erkannt, so sind sie spätestens am 30.
+Juni desselben Jahres den Burgern zur Genehmigung vorzulegen.
 4
 Die Einberufung der stimmberechtigten Burger erfolgt in der ordentlichen
 Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 Art. 186 Modalitäten der Stimmabgabe
 Artikel 171 ist anwendbar.
-
-160.1
-- 40 Art. 187
+Art. 1871
 
 Wahl
 
 1
 
-Der Burgerrat wird am ersten Dezembersonntag gewählt und tritt sein Amt
-am ersten Tag des auf seine Wahl folgenden Jahres an.
+Der Burgerrat, der alle vier Jahre gewählt wird, tritt sein Amt am ersten Tag
+des auf seine Wahl folgenden Jahres an.
 2
 Der Burgerrat wird entweder nach dem Proporzsystem (Art. 193 bis 198)
 oder nach dem Majorzsystem (Art. 199 bis 205) mit obligatorischer Listenhinterlegung gewählt.
 3
 Bei der Bildung eines getrennten Burgerrats gilt das Proporzsystem.
-Art. 188
-
-Wählbarkeit
-
+Art. 188 Wählbarkeit
 Alle Burger, ob in der Burgergemeinde wohnhaft oder nicht, sind in das Amt
 eines Burgerrats wählbar.
-Art. 189
-
-Amtszwang, Rücktritt
-
+Art. 189 Amtszwang, Rücktritt
 1
-
 Kein in der Gemeinde wohnhafter Burger kann sich weigern, während vier
 Jahren als Burgerrat zu amten, ausser es liegen wirklich festgestellte berechtigte Gründe für eine Ausnahme vor. Der Gewählte kann sich nicht auf die
 Anzahl der Amtsjahre berufen, um seinen Rücktritt zu begehren, bevor der
@@ -1866,29 +1875,27 @@ Zeitraum, für den er gewählt wurde, abgelaufen ist.
 Das zuständige Departement kann jederzeit bei Vorliegen von wichtigen und
 in gehöriger Form festgestellten Gründen den unterbreiteten Rücktritt annehmen.
 
+160.1
+- 41 -
+
 3. Abschnitt: Präsident und Vizepräsident
-Art. 190 Wahl
+Art. 1901 Wahl
 1
-Der Präsident und der Vizepräsident der Burgergemeinde werden alle vier
-Jahre am dritten Dezembersonntag gewählt.
+Der Präsident und der Vizepräsident der Burgergemeinde, die alle vier Jahre
+gewählt werden, treten ihr Amt am ersten Tag des auf ihre Wahl folgenden
+Jahres an.
 2
-Der Präsident und der Vizepräsident treten ihr Amt am ersten Tag des auf
-ihre Wahl folgenden Jahres an.
-3
 Die Wahl des Präsidenten und des Vizepräsidenten der Gemeinde findet
-nach dem Majorzsystem statt (Art. 199 bis 205) mit obligatorischer Listenhinterlegung.
+nach dem Majorzsystem mit obligatorischer Listenhinterlegung (Art. 199 bis
+205) statt.
+3
+Aufgehoben
 Art. 191 Wählbarkeit
 Wählbar in das Amt eines Präsidenten und eines Vizepräsidenten der Burgergemeinde sind die Mitglieder des Burgerrats.
-Art. 192
-
-Amtszwang, Rücktritt
-
+Art. 192 Amtszwang, Rücktritt
 Ein Burgerrat kann sich nicht weigern, das Amt eines Präsidenten oder eines
 Vizepräsidenten der Burgergemeinde während vier Jahren zu übernehmen. Im
 Übrigen ist Artikel 189 des vorliegenden Gesetzes anwendbar.
-
-160.1
-- 41 -
 
 3. Kapitel: Wahlsystem
 1. Abschnitt: Proporzsystem
@@ -1912,7 +1919,9 @@ der Listen auf dem Postweg oder mit anderen Mitteln (Fax, elektronisch) ist
 nicht zulässig.
 2
 Diese Umschläge werden ungeöffnet spätestens am darauf folgenden Tag
-dem zu einer Sitzung versammelten Rat übermittelt. Die Listen der Kandidaturen werden sodann öffentlich und können auf der betreffenden Gemeindekanzlei eingesehen werden.
+
+160.1
+- 42 dem zu einer Sitzung versammelten Rat übermittelt. Die Listen der Kandidaturen werden sodann öffentlich und können auf der betreffenden Gemeindekanzlei eingesehen werden.
 3
 Die Hinterlegung der Liste ist im Namen der politischen Partei oder Gruppierung in den Gemeinden mit mehr als 1’000 Stimmbürgern von mindestens
 zehn und in Gemeinden von 1’000 und weniger Stimmbürgern von mindestens fünf in der Gemeinde wohnhaften Stimmbürgern zu unterzeichnen. Liegt
@@ -1929,9 +1938,7 @@ Mehrfache Kandidaturen sind untersagt.
 2
 Der Kandidat, dessen Namen auf mehr als einer Liste steht, muss sich
 schriftlich für eine unter ihnen entscheiden. Andernfalls schreitet der betreffende Rat zur Losziehung.
-
-160.1
-- 42 Art. 197 Listenbereinigung
+Art. 197 Listenbereinigung
 1
 Jede politische Partei oder Gruppierung gibt die Bezeichnung oder den Titel
 ihrer Liste anlässlich der Hinterlegung bei der Kanzlei an. Die so festgehaltene Bezeichnung wird ausschliessliches Eigentum der politischen Partei oder
@@ -1957,32 +1964,45 @@ Kandidaturen am dritten Montag vor der Wahl im öffentlichen Anschlagkasten ansc
 Diese Listen müssen oben eine Ordnungsnummer, die der Reihenfolge ihrer
 Hinterlegung entspricht, tragen.
 
+160.1
+- 43 -
+
 2. Abschnitt: Majorzsystem
-Art. 199 Einfaches Mehr
+Art. 1991 Berechnung des Mehrs
 1
-Für die Wahl der Gemeinde- und Burgerräte, der Präsidenten und Vizepräsidenten der Munizipal- und Burgergemeinden, wie auch der Richter und Vizerichter, nach dem Majorzsystem gilt das einfache Mehr.
+Für die Wahl der Gemeinde- und Burgerräte, der Präsidenten und Vizepräsidenten wie auch der Richter und Vizerichter nach dem Majorzsystem gilt das
+absolute Mehr im ersten Wahlgang und das relative Mehr im zweiten Wahlgang.
 2
-Gewählt sind bis zur Anzahl der zu bestellenden Sitze derjenige beziehungsweise diejenigen, welche die grösste Anzahl Stimmen erhalten haben.
-Haben zwei Kandidaten die gleiche Anzahl Stimmen erhalten, so entscheidet
-das Los.
-Art. 200 Kandidatenlisten
+Das absolute Mehr wird gemäss Artikel 4 Absatz 1 des vorliegenden Gesetzes bestimmt. Es wird für jeden Kandidaten separat berechnet. Übersteigt die
+Zahl der Kandidaten, welche das absolute Mehr erreicht haben, die Zahl der
+zu besetzenden Sitze, gelten jene als gewählt, welche die grösste Anzahl
+Stimmen auf sich vereinigt haben.
+3
+Im zweiten Wahlgang sind bis zur Anzahl der zu besetzenden Sitze derjenige
+beziehungsweise diejenigen gewählt, welche die grösste Anzahl Stimmen
+erhalten haben.
+4
+Haben zwei Kandidaten die gleiche Anzahl Stimmen im ersten oder im zweiten Wahlgang erhalten, entscheidet das Los.
+Art. 2001 Kandidatenlisten
 1
 Die Wahl nach dem Majorzsystem findet mit amtlicher Listenhinterlegung
-statt.
+statt. Die Listen dürfen nicht mehr Kandidaten aufweisen als Mitglieder zu
+wählen sind.
 2
-Die Kandidatenlisten, mit oder ohne Bezeichnung, müssen bei der Gemeindekanzlei spätestens bis zu folgenden Terminen hinterlegt werden:
-a) für die Generalrats-, Gemeinderats- und Burgerratswahlen: spätestens am
-vierten Montag vor den Wahlen um 18 Uhr;
+Im ersten Wahlgang müssen die Kandidatenlisten, mit oder ohne Bezeichnung, bei der Gemeindekanzlei spätestens bis zu folgenden Terminen hinterlegt werden:
+a) für die Gemeinderats- und Burgerratswahlen, die Wahl des Gemeinderichters- und des Vizerichters: spätestens am vierten Montag vor den Wahlen
+um 18 Uhr;
 b) für die Präsidenten- und Vizepräsidentenwahlen: am Montag, der auf die
-Gemeinderatswahlen folgt, spätestens um 18 Uhr; die hinterlegten Listen
-müssen von den Kandidaten unterzeichnet sein und spätestens am darauf
-folgenden Tag im öffentlichen Anschlagkasten publiziert werden.
-
-160.1
-- 43 3
-
+Gemeinderats- bzw. Burgerratswahlen folgt, spätestens um 18 Uhr.
+Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet
+sein und spätestens am darauf folgenden Tag im öffentlichen Anschlagkasten
+publiziert werden.
+3
+Im zweiten Wahlgang müssen die vorgängig von den Kandidaten unterzeichneten Kandidatenlisten, mit oder ohne Bezeichnung, spätestens am
+Dienstag, der dem ersten Wahlgang folgt, um 18 Uhr, auf der Gemeindekanzlei hinterlegt sein. Die hinterlegten Listen müssen spätestens am Tag darauf
+im öffentlichen Anschlagkasten angeschlagen werden. Neue Kandidaten dürfen vorgeschlagen werden.
+4
 Im Übrigen gelten die Artikel 194 bis 198.
-
 Art. 201 Stimmabgabe
 1
 Der Stimmbürger übt sein Stimmrecht aus, indem er sich entweder eines
@@ -1991,7 +2011,10 @@ gedruckten Wahlzettels, oder eines leeren amtlichen Wahlzettels bedient.
 Benutzt er einen gedruckten Wahlzettel, so kann er ihn von Hand verändern,
 indem er den Namen einzelner Kandidaten streicht, oder darauf den Namen
 anderer Kandidaten schreibt.
-3
+
+160.1
+- 44 3
+
 Es ist untersagt, den Namen des gleichen Kandidaten mehr als einmal auf die
 gleiche Liste zu setzen. Die Wiederholung eines Namens gilt als nicht geschrieben.
 4
@@ -2002,8 +2025,12 @@ gültig.
 Art. 202 Anzahl Stimmen
 Der Stimmbürger verfügt über so viele Stimmen wie es Sitze zu besetzen hat.
 Alle an wählbare Personen abgegebenen Stimmen werden berücksichtigt.
-Art. 203 Bereinigung der Stimmen
+Art. 203
+
+Bereinigung der Stimmen
+
 1
+
 Trägt ein Wahlzettel mehr Namen als es zu wählende Kandidaten hat, so
 streicht das Wahlbüro die überzähligen, indem es mit den Namen auf der
 Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach
@@ -2017,46 +2044,50 @@ erster Stelle ebenfalls von rechts beginnend gestrichen.
 3
 Trägt der Wahlzettel bei der Wahl eines einzigen Mitgliedes einer Behörde
 mehr als einen Namen, so ist er ungültig.
-Art. 204 Fehlen von Listen
+Art. 204
+
+Fehlen von Listen
+
 1
+
 Wurde keine Liste hinterlegt, so können die Stimmbürger für jede wählbare
 Person stimmen.
 2
 Gewählt sind bis zur Anzahl der zu bestellenden Sitze derjenige beziehungsweise diejenigen, welche die grösste Anzahl Stimmen erhalten haben.
 Haben zwei Kandidaten die gleiche Anzahl Stimmen erhalten, so entscheidet
 das Los.
-Art. 205 Stille Wahl
+Art. 205
 1
+
+Stille Wahl
+
 Wurde nur eine einzige Liste hinterlegt, so sind alle Kandidaten dieser Liste
 ohne Urnengang gewählt. Dasselbe gilt, wenn die Zahl der Kandidaten aller
 Listen gleich oder kleiner ist als die Zahl der zu besetzenden Sitze.
-
-160.1
-- 44 2
-
+2
 Ist die Anzahl Kandidaten kleiner als die Anzahl der zu besetzenden Sitze, so
 erfolgt eine Ergänzungswahl nach dem Majorzsystem ohne Listenhinterlegung an dem für den ordentlichen Wahlgang vorgesehenen Datum. Gewählt
 sind die Personen, welche am meisten Stimmen (relatives Mehr) erhalten haben. Im Falle von Stimmengleichheit entscheidet das Los.
 
+160.1
+- 45 -
+
 3. Abschnitt: Wechsel des Wahlsystems
-Art. 206 Begehren auf Einführung des Proporzsystems
+Art. 2061 Begehren auf Einführung des Proporzsystems
 1
-Ein Fünftel der Stimmbürger können verlangen, dass die nächsten Gemeindewahlen nach dem Proporzsystem durchgeführt werden.
+In den Gemeinden mit weniger als 1’500 Einwohnern beziehungsweise
+wohnsässigen Burgern kann ein Fünftel der Stimmberechtigten einen Wechsel
+des Wahlsystems verlangen.
 2
-Das Proporzsystem gilt als eingeführt, sobald das Begehren als rechtmässig
-erklärt wurde.
-Art. 207 Begehren auf Einführung des Majorzsystems
+Unter Einwohnern versteht man die schweizerische Wohnbevölkerung am
+31. Dezember, der dem Begehren vorangeht.
+Art. 2071
+Aufgehoben
+Art. 2081 Verfahren
 1
-In den Gemeinden oder Burgerschaften, in denen die letzten Wahlen nach
-dem Proporzsystem durchgeführt wurden, befragt der Gemeinde- oder Burgerrat spätestens zwei Monate vor den Wahlen die Stimmbürger, sofern mindestens ein Fünftel der Stimmbürger das Majorzsystem beantragen.
-2
-Gemäss Artikel 87 der Kantonsverfassung ist das Majorzsystem angenommen, wenn die Versammlung dies mit Vierfünftelmehrheit beschliesst.
-Art. 208 Verfahren
-1
-Die in den Artikeln 206 und 207 vorgesehenen Begehren müssen in der
-Form der Petition, die mindestens den Namen eines Vertreters und eines
-Stellvertreters beinhaltet, im Jahr der Erneuerung der Gemeindebehörden,
-spätestens aber sechs Monate vor dem Datum der periodischen Wahlen, gegen
+Das Begehren muss in der Form der Petition, die mindestens den Namen
+eines Vertreters und eines Stellvertreters beinhaltet, im Jahr der Erneuerung
+der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, gegen
 Empfangsbescheinigung bei der Gemeinde- oder Burgerkanzlei hinterlegt
 sein.
 2
@@ -2065,6 +2096,14 @@ Die Unterschriften können nach Hinterlegung der Petition nicht mehr zurückgezo
 Das Begehren wird dem Gemeinde- oder Burgerrat unterbreitet, der beschliesst, ob die vom Gesetz geforderten Voraussetzungen erfüllt werden, und
 teilt sogleich seinen Beschluss sowohl dem Vertreter der Petition wie auch
 den Stimmbürgern mittels Anschlag am öffentlichen Anschlagkasten mit.
+Art. 208bis1 Entscheid
+1
+Wird das Begehren um Wechsel des Wahlsystems vom Gemeinderat als
+rechtmässig befunden, befragt dieser die Stimmbürger (Urnenabstimmung)
+spätestens am 30. Juni.
+2
+Gemäss Artikel 87 der Kantonsverfassung ist der Systemwechsel angenommen, wenn dies die Versammlung mit der Mehrheit der gültigen Stimmzettel
+beschliesst.
 
 4. Kapitel: Besondere Fälle, Vakanz und Rücktritt
 Art. 209 Vakanz
@@ -2075,12 +2114,12 @@ dass die Gesamterneuerung der Behörden innert sechs Monaten erfolgt.
 Der Gemeinderat kann im letzten Jahr der Verwaltungsperiode auf die Besetzung einer Funktion verzichten, wenn die Ersetzung eine Volksabstimmung
 erfordert. Ein Fünftel der Stimmberechtigten kann indes die Durchführung
 eines solchen Urnengangs verlangen.
-
-160.1
-- 45 Art. 210 Ergänzungswahlen beim Majorzsystem
+Art. 210 Ergänzungswahlen beim Majorzsystem
 1
 Den Ergänzungswahlen beim Majorzsystem geht die obligatorische Hinterlegung der Liste der Kandidaturen bei der Gemeindekanzlei spätestens am
-zweiten Dienstag, welcher der Wahl vorausgeht, um 18 Uhr, voraus.
+
+160.1
+- 46 zweiten Dienstag, welcher der Wahl vorausgeht, um 18 Uhr, voraus.
 2
 Im Übrigen finden die Bestimmungen über die Wahl im Majorzsystem Anwendung.
 Art. 211 Ergänzungswahlen beim Proporzsystem
@@ -2123,12 +2162,13 @@ Beschwerde gegen eine kantonale und kommunale Wahl oder
 Abstimmung
 1
 Eine Beschwerde kann eingereicht werden beim Staatsrat gegen die Gesetzmässigkeit einer kommunalen Wahl oder Abstimmung und beim Grossen Rat
-
-160.1
-- 46 über die Staatskanzlei gegen die Gesetzmässigkeit einer kantonalen Wahl oder
+über die Staatskanzlei gegen die Gesetzmässigkeit einer kantonalen Wahl oder
 Abstimmung.
 2
-Die Beschwerde muss innert drei Tagen nach Bekanntwerden des Beschwerdegrundes, spätestens aber am dritten Tage seit der Veröffentlichung der Resultate mittels eingeschriebenem Brief hinterlegt werden (Art. 87).
+Die Beschwerde muss innert drei Tagen nach Bekanntwerden des Beschwer-
+
+160.1
+- 47 degrundes, spätestens aber am dritten Tage seit der Veröffentlichung der Resultate mittels eingeschriebenem Brief hinterlegt werden (Art. 87).
 3
 Die Beschwerde hat alle Tatsachen und Gründe, auf die sie sich stützt, anzugeben. Mit der Beschwerde muss unter Verfallstrafe ein Betrag von 500
 Franken hinterlegt werden.
@@ -2161,11 +2201,12 @@ Die Vergehen gegen den Volkswillen werden nach Massgabe des Schweizerischen Stra
 Art. 221 Disziplinarische Massnahmen
 1
 Der Staatsrat kann den Mitgliedern der kommunalen Behörden, den kommunalen Beamten und Angestellten sowie den Mitgliedern der Wahlbüros, welche die ihnen vom vorliegenden Gesetz und seinen Ausführungsbestimmungen auferlegten Amtspflichten vorsätzlich oder grobfahrlässig verletzen, eine
+Busse bis höchstens 5’000 Franken erteilen.
+2
+Die administrativen Strafverfahren werden vom Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege sowie von der Strafprozess-
 
 160.1
-- 47 Busse bis höchstens 5’000 Franken erteilen.
-2
-Die administrativen Strafverfahren werden vom Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege sowie von der Strafprozessordnung geregelt.
+- 48 ordnung geregelt.
 
 9. Titel: Schluss- und Übergangsbestimmungen
 Art. 222 Änderung geltenden Rechts
@@ -2203,17 +2244,21 @@ Monate vor dem Datum der Wahlen, kann ein Fünftel der Mitglieder der
 Burgerversammlung bei der Gemeindekanzlei ein Begehren einreichen,
 welches die Bildung eines getrennten Burgerrates verlangt. Der Gemeinderat lässt die Stimmliste der Burger erstellen und bereitet gemäss der Gesetzgebung über die Wahlen und Abstimmungen die Abstimmung und die
 darauf folgenden Wahlen vor.
-
-160.1
-- 48 Art. 223 Aufhebung geltenden Rechts
+Art. 223 Aufhebung geltenden Rechts
 Das Gesetz über die Wahlen und Abstimmungen vom 17. Mai 1972 und die
 Verordnung zur Festsetzung der Anwendungsmodalitäten der brieflichen
 Stimmabgabe vom 17. April 1996 sind aufgehoben.
-Art. 224 Übergangsbestimmung
+
+160.1
+- 49 Art. 224 Übergangsbestimmung
+1
 Während einer Frist von drei Jahren ab Inkrafttreten dieses Gesetzes gilt die
 Pflicht zur Hinterlegung des Heimatscheins nicht für Burger, die in ihrer Burgergemeinde wohnhaft sind und für die kein Heimatschein ausgestellt wurde.
 Nach Ablauf dieser Frist verfügen nur jene Bürger über das Stimmrecht, die
 ihren Heimatschein hinterlegt haben.
+2
+Die Begehren um Wechsel des Wahlsystems, die unter altem Recht gestellt
+wurden, werden nach dem neuen Recht behandelt.
 Art. 225 Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt der Genehmigung durch den Bund.
@@ -2222,13 +2267,31 @@ Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt.
 3
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 4
-Der Staatsrat setzt das Datum des Inkrafttretens fest.1
+Der Staatsrat setzt das Datum des Inkrafttretens fest.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 13. Mai
 2004.
 Der Präsident des Grossen Rates: Patrice Clivaz
 Der Chef des Parlamentsdienstes: Claude Bumann
-1
+Titel und Änderungen
 
-In-Kraft-Treten am 1. Januar 2005
+Publikation
+
+G über die politischen Rechte vom 13. Mai 2004
+GS/VS 2004, 74
+1
+Änderung vom 12. Dezember 2007: a.: Art. 207; n.:
+Art. 164bis, 208bis; n.W.: Art. 16, 17, 25, 26, 45, 55,
+56, 59, 73, 118, 127, 128, 164, 165, 167, 170, 172,
+175, 178, 184, 185, 187, 190, 199, 200, 206, 208,
+224
+Abl. Nr. 51/2007
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+In Kraft
+1.1.2005
+
+1.4.2008
 
 Durch die Bundeskanzlei genehmigt am 21. Oktober 2004
+Die Änderungen vom 12. Dezember 2007 wurden von der Bundeskanzlei am
+20. März 2008 genehmigt

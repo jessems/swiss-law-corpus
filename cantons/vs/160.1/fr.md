@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96569/fr"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/96571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur les droits politiques
 du 13 mai 2004
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 34, 39 et 136 de la Constitution fédérale et les articles 30 à 35,
 52, 84 à 88, 92 et 100 à 107 de la Constitution cantonale;
@@ -67,7 +67,7 @@ Section 1: De la qualité de citoyens
 Art. 5
 Citoyenneté
 1
-Est citoyen actif, aux termes de la Constitution, toute personne de nationalité
+Est citoyen actif, aux termes de la Constitution, toute p ersonne de nationalité
 suisse âgée de 18 ans révolus, domiciliée dans une commune du canton, qui
 jouit de ses droits politiques et ne les exerce pas dans une autre commune.
 2
@@ -105,7 +105,7 @@ Le délai fixé aux articles 8 et 9 court du jour du dépôt de l’acte d’ori
 -3Art. 11
 Domicile politique
 1
-Peuvent en part iculier se constituer un domicile politique qui ne correspond
+Peuvent en particulier se constituer un domicile politique qui ne correspond
 pas au domicile tel que défini par le droit civil :
 a) les personnes sous tutelle;
 b) les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants;
@@ -154,7 +154,7 @@ tout citoyen suisse est éligible aux fonctions publiques.
 -4-
 
 Section 2: Du registre électoral
-Art. 16
+Art. 161
 Principe
 1
 Il est tenu un registre électoral dans chaque commune et dans chaque bourgeoisie, par le secrétaire communal ou un préposé désigné par le conseil
@@ -162,13 +162,25 @@ communal. Ce registre est public.
 2
 Dans ce registre sont inscrits tous les citoyens qui ont le droit de vote.
 3
-Il est établi par ordre alphabétique et il contient les indications suivantes :
+Il est établi par ordre alphabétique et il contient les indications suivantes:
 a) les noms, prénoms et origine de chaque citoyen et sa date de naissance;
 b) la date du dépôt des légitimations au sens de l’article 10.
-Art. 17
+4
+Le Conseil d’Etat peut ordonner l’établissement d’un registre cantonal des
+électeurs. Il édicte, par voie d’ordonnance, les dispositions nécessaires. Il
+peut, en particulier, charger les communes de collaborer à l’établissement de
+ce registre, d’enregistrer les mutations et de les communiquer au canton.
+Art. 171
 Support informatique
-Dans la mesure où le respect des dispositions de la présente loi est garanti, les
-communes peuvent établir le registre électoral sur support informatique.
+1
+Dans la mesure où le respect des dispositions de la présente loi est garanti,
+les communes peuvent établir le registre électoral sur support informatique.
+2
+Pour l’établissement du registre cantonal des électeurs, le Conseil d’Etat peut
+imposer un support informatique uniforme ou permettant le transfert informatique des données au canton. Les frais induits par les supports informatiques
+imposés obligatoirement par le Conseil d'Etat à toutes les communes sont à la
+charge du canton. Les dispositions de détail sont réglées par le Conseil d'Etat
+dans une ordonnance.
 Art. 18
 Tenue à jour
 1
@@ -191,7 +203,10 @@ l'appui, au conseil communal.
 2
 Elles peuvent être déposées en tout temps, par tout citoyen de la commune,
 qu'il s'agisse d'une personne dont l'inscription au registre électoral a été refusée ou admise.
-3
+
+160.1
+-53
+
 Toutefois, dans les 30 jours qui précèdent les élections périodiques fédérales,
 cantonales ou communales, le citoyen ne peut former une réclamation contre
 l'inscription ou la radiation d'autres citoyens. Il en est de même des partis politiques habilités à recourir.
@@ -205,9 +220,7 @@ d'Etat.
 2
 Le recours est déposé dans les trois jours dès la notification de la décision du
 conseil communal. Le Conseil d'Etat prononce et notifie sa décision si possible avant la votation ou l'élection.
-
-160.1
--5Art. 21
+Art. 21
 Carence du conseil communal
 1
 Si le conseil communal tarde à se prononcer ou à communiquer sa décision,
@@ -233,44 +246,48 @@ Le conseil communal peut introduire la carte civique permanente ou non.
 S'il est fait usage de cette faculté, le vote dans ces communes ne peut avoir
 lieu, en règle générale, que sur présentation de la carte civique.
 
-Section 3: De l’exercice du droit de vote; facilités
-Art. 25
+Section 3: De l’exercice du dr oit de vote; facilités
+Art. 251
 Principe
 1
 Le citoyen exerce son droit de vote soit en se rendant en personne aux urnes
-au lieu de son domicile politique, soit par correspondance.
+au lieu de son domicile politique, soit par correspondance, soit par dépôt à la
+commune.
 2
 Le Conseil d’Etat peut ordonner de manière générale le vote par correspondance pour tout le canton ou pour certains districts ou encore pour certaines communes en lieu et place du scrutin aux urnes en cas de force majeure,
-tels les épidémies, les catastrophes, les troubles de l'ordre public par agitation,
+
+160.1
+-6tels les épidémies, les catastrophes, les troubles de l'ordre public par agitation,
 événements de guerre, etc., ou lorsque le scrutin aux urnes est impossible ou
 rendu considérablement difficile.
 3
 Dans des cas exceptionnels, le Conseil d’Etat peut supprimer le vote par
 correspondance dans une commune déterminée.
-Art. 26
+Art. 261
+
 Vote par correspondance
+
 1
+
 Au lieu de déposer personnellement son bulletin dans l'urne, le citoyen peut
-voter par correspondance dès qu'il a reçu le matériel de vote.
+voter, dès qu'il a reçu le matériel de vote, soit par correspondance, soit par
+dépôt à la commune.
 2
 En cas de vote par correspondance, l'envoi doit parvenir au bureau électoral,
 par l’intermédiaire de la poste, avant la clôture du scrutin. Les frais d’envoi
 sont à la charge du citoyen.
 3
-Les communes doivent permettre le dépôt de l’enveloppe de transmission
-directement auprès du secrétariat communal, jusqu’au vendredi précédant le
-
-160.1
--6scrutin, à 17 heures. Les heures au cours desquelles ce dépôt peut être effectué
-sont portées à la connaissance des citoyens avec l'avis de convocation de l'assemblée primaire.
-4
 Celui qui vote par correspondance peut le faire de n'importe quel endroit de
 Suisse ou de l'étranger. A l’exception de l’envoi aux Suisses de l’étranger
 enregistrés, les communes ne sont pas tenues d’acheminer le matériel de vote
 au lieu de résidence à l’étranger.
+4
+Les communes doivent permettre le dépôt de l’enveloppe de transmission
+directement auprès du secrétariat communal qui aménage une urne préalablement scellée en présence d’au moins trois membres du bureau de dépouillement représentant équitablement les partis ou groupements politiques, jusqu’au vendredi précédant le scrutin, à 17 heures. Les heures au cours desquelles ce dépôt peut être effectué sont portées à la connaissance des citoyens avec
+l'avis de convocation de l'assemblée primaire.
 5
 Le Conseil d'Etat édicte, par voie d'ordonnance, les dispositions fixant les
-modalités du vote par correspondance.
+modalités du vote par correspondance et de dépôt à la commune.
 Art. 27
 Vote des personnes âgées, malades ou handicapées
 Les personnes que des infirmités empêchent d'accomplir elles-mêmes les actes
@@ -290,11 +307,17 @@ Art. 29
 Vote par procuration
 Le vote par procuration est interdit.
 
+160.1
+-7-
+
 Titre II: Du scrutin
 Chapitre 1: Organisation du scrutin
 Art. 30
+
 Date du scrutin
+
 1
+
 Les élections et votations populaires ont lieu aux dates fixées par la Constitution, par la loi ou par les autorités.
 2
 Pour les élections et les votations fédérales et cantonales, ces dates sont portées à la connaissance des citoyens par un arrêté du Conseil d'Etat, publié au
@@ -304,21 +327,24 @@ avant une élection.
 Le conseil communal affiche au pilier public, au moins 20 jours à l’avance,
 la date des élections et des votations communales.
 Art. 31
+
 Convocation du corps électoral
+
 1
+
 En exécution de l’arrêté du Conseil d’Etat ou de la décision du conseil communal, le président de la commune convoque le corps électoral, par avis affiché au pilier public, 20 jours au moins avant la date du scrutin.
-
-160.1
--72
-
+2
 La publication indique les jours et les heures d’ouverture du scrutin ainsi que
 l'ordre des opérations électorales. L’ouverture d’un scrutin ne peut avoir lieu
 après 20 heures.
 3
 Les citoyens sont convoqués pour un dimanche matin.
 Art. 32
+
 Ouverture avancée des bureaux de vote
+
 1
+
 Le conseil communal doit obligatoirement ouvrir les bureaux de vote le samedi qui précède le scrutin.
 2
 Dans les communes votant par section, l’ouverture anticipée du samedi peut
@@ -327,17 +353,25 @@ Dans les communes votant par section, l’ouverture anticipée du samedi peut
 Sont réservées les dispositions spéciales régissant les élections et votations
 fédérales.
 Art. 33
+
 Durée du scrutin
+
 1
+
 Les jours du scrutin (samedi et dimanche), les bureaux de vote sont ouverts
 pendant une heure au moins.
 2
 L’ouverture totale du bureau principal de vote est de trois heures au moins
 dans les communes de plus de 4’000 citoyens actifs.
 Art. 34
+
 Clôture du scrutin
+
 Le dimanche le scrutin est clos à douze heures au plus tard. Dans les communes votant par sections, le conseil communal peut décider que les bureaux de
 section ferment plus tôt que le bureau principal.
+
+160.1
+-8-
 
 Chapitre 2: Préparation du scrutin
 Section 1: Bureaux électoraux
@@ -357,9 +391,7 @@ du bureau de section et muni des signatures de tous les membres de ce dernier.
 Ce pli est remis personnellement, sous la responsabilité du président du bureau de section, au président du bureau principal pour être ouvert et dépouillé
 en même temps que le scrutin général. Demeurent réservés les articles 69 et
 81.
-
-160.1
--8Art. 37
+Art. 37
 Désignation
 1
 Le conseil communal désigne le président, le secrétaire et les membres des
@@ -388,7 +420,9 @@ Art. 41
 Décision
 Chaque bureau prend ses décisions immédiatement à la majorité des membres
 présents. Le président prend part au vote et départage en cas d’égalité.
-Art. 42
+
+160.1
+-9Art. 42
 Procès-verbal
 1
 Les opérations et les décisions du bureau électoral sont consignées dans un
@@ -408,9 +442,7 @@ suffrages ou à entraver le libre exercice du droit de vote sont interdites dans
 bâtiment électoral.
 3
 Lors d'élections ou de votations simultanées, les bureaux de vote sont clairement signalés.
-
-160.1
--9Art. 44
+Art. 44
 Isoloirs
 1
 Les autorités communales veillent à assurer le secret et l’absolue liberté de
@@ -422,7 +454,7 @@ L'autorité communale veille à ce que les bulletins de vote et les bulletins
 électoraux officiels ainsi que les exemplaires des directives en matière d'élections et de votations soient à la disposition du bureau électoral dans les locaux; il en va de même des formules pour procès-verbaux et du matériel nécessaire pour écrire, sceller et emballer.
 
 Section 3: Urnes
-Art. 45
+Art. 451
 Urnes
 1
 Les urnes adéquates sont mises à disposition dans chaque bureau électoral et,
@@ -432,9 +464,15 @@ Il est établi une urne particulière pour chaque scrutin.
 3
 L’urne doit être munie d’une indication claire et bien visible quant à l’objet
 du scrutin.
+4
+Les urnes destinées au vote par correspondance ou par dépôt à la commune
+doivent être scellées dès l'envoi du matériel de vote aux citoyens.
 Art. 46
 Surveillance
 Les urnes sont surveillées en permanence.
+
+160.1
+- 10 -
 
 Chapitre 3: Information des citoyens avant un scrutin
 Section 1: Votations cantonales
@@ -459,9 +497,7 @@ arguments des auteurs de l'initiative.
 Art. 49
 Rectification de faits erronés
 Le Conseil d'Etat peut, à titre exceptionnel et dans le respect du principe de la
-
-160.1
-- 10 proportionnalité, rectifier des faits erronés énoncés au cours de la campagne
+proportionnalité, rectifier des faits erronés énoncés au cours de la campagne
 qui précède une votation.
 
 Section 2: Votations communales
@@ -482,11 +518,13 @@ Bulletins électoraux
 1
 Pour les élections cantonales le canton établit, à ses frais, les bulletins de
 vote de chaque liste valablement déposée ainsi qu’un bulletin blanc officiel.
-Toutefois, les personnes candidates et les signataires de liste doivent rembourser ces frais solidairement entre eux :
+Toutefois, les personnes candidates et les signataires de liste doivent rembourser ces frais solidairement entre eux:
 a) en système majoritaire, lorsque les suffrages obtenus par la personne ayant
 recueilli le plus grand nombre de voix sur la liste n'atteignent pas cinq
 pour-cent du nombre total des votants;
-b) en système de la représentation proportionnelle, lorsque les suffrages obtenus par la liste n'atteignent pas cinq pour-cent de la totalité des suffrages
+
+160.1
+- 11 b) en système de la représentation proportionnelle, lorsque les suffrages obtenus par la liste n'atteignent pas cinq pour-cent de la totalité des suffrages
 exprimés.
 2
 Les mandataires de listes peuvent obtenir au prix coûtant, auprès de la Chancellerie d'Etat, des bulletins imprimés supplémentaires. Les partis ou groupements politiques ne peuvent pas en imprimer eux-mêmes.
@@ -504,9 +542,6 @@ aux électeurs.
 Les partis ou groupements politiques ne sont pas autorisés à imprimer des
 bulletins.
 
-160.1
-- 11 -
-
 Chapitre 4: Matériel de vote
 Section 1: Elections et votations cantonales
 Art. 54
@@ -517,7 +552,7 @@ d’Etat, le cas échéant les recommandations du Grand Conseil, sont distribué
 aux communes par le canton.
 2
 Les notices ou messages explicatifs, ainsi que, le cas échéant, les recommandations du Grand Conseil sont publiés sur support informatique (Internet).
-Art. 55
+Art. 551
 Envoi aux citoyens
 1
 Avant chaque élection ou votation, les communes adressent personnellement
@@ -525,18 +560,27 @@ Avant chaque élection ou votation, les communes adressent personnellement
 a) un bulletin de vote ou, en cas d’élection, un exemplaire de chaque bulletin
 imprimé ainsi qu’un bulletin blanc officiel;
 b) la notice explicative lors d’une élection;
-c) le message explicatif du Conseil d’Etat ou la recommandation du Grand
-Conseil, lors d’une votation;
+c) les textes soumis au vote ainsi que le message explicatif du Conseil d’Etat
+ou la recommandation du Grand Conseil, lors d’une votation;
 d) une enveloppe de transmission;
 e) autant d’enveloppes de vote qu’il y a de scrutins organisés;
 f) le cas échéant, la carte civique.
 2
 Le citoyen qui n’a pas reçu le matériel de vote peut le demander au secrétariat communal.
+
+160.1
+- 12 1
+
 Art. 56
 Délai
-Les communes veillent à ce que l’ensemble des documents soient distribués à
-tous les citoyens au moins 15 jours avant l’élection ou la votation. Ce délai est
-réduit à cinq jours pour les deuxièmes tours de scrutin.
+1
+Les communes veillent à ce que tous les citoyens reçoivent l’ensemble des
+documents au plus tard 15 jours avant l’élection ou la votation. Ce délai est
+réduit à cinq jours pour les seconds tours de scrutin.
+2
+Lorsqu’une votation fédérale et une votation cantonale ont lieu le même jour,
+l’envoi du matériel de vote aux citoyens est effectué simultanément, selon les
+délais prévus par le droit fédéral.
 Art. 57
 Langue
 Chaque citoyen peut exiger de recevoir le matériel de vote dans l’une des
@@ -549,21 +593,16 @@ communes sont à la charge du canton. Les frais d'expédition aux citoyens
 incombent aux communes.
 
 Section 2: Elections et votations communales
-Art. 59
+Art. 591
 Elections et votations communales
 1
 L’article 55 de la présente loi est applicable aux élections et votations communales qui ont lieu au scrutin secret selon les articles 30 et suivants de la
 présente loi. Il n’est pas applicable aux scrutins organisés pendant le déroulement d'une assemblée primaire ou qui la suivent directement.
+2
+Les citoyens reçoivent les bulletins de vote au plus tard 15 jours avant le
+scrutin. Toutefois, pour les élections du second tour et les élections de remplacement, ce délai est réduit à cinq jours.
 
-160.1
-- 12 2
-
-Les bulletins de vote sont distribués aux citoyens au moins 15 jours avant le
-scrutin. Toutefois, pour les élections se déroulant le troisième dimanche de
-décembre (conseil général, président, vice-président), ce délai est réduit à 10
-jours.
-
-Chapitre 5: Déroulement du scrutin
+Chapitre 5 : Déroulement du scrutin
 Section 1: Mesures de sécurité
 Art. 60
 Police des opérations électorales
@@ -577,7 +616,9 @@ Art. 61
 Contrôle de l'urne
 1
 Avant le scrutin, l'urne est ouverte par le président du bureau afin de faire
-constater à tous les membres du bureau qu'elle est vide; elle est ensuite refermée par le président qui ne l'ouvre qu'au moment du dépouillement ou de la
+
+160.1
+- 13 constater à tous les membres du bureau qu'elle est vide; elle est ensuite refermée par le président qui ne l'ouvre qu'au moment du dépouillement ou de la
 mise sous pli après un scrutin partiel.
 2
 Les bureaux électoraux prennent, sous la responsabilité de leur président, les
@@ -599,12 +640,10 @@ dont il vérifie la validité.
 Si la personne ne répond pas à ces conditions, l'accès au scrutin lui est interdit, à moins qu'il ne s'agisse d'une erreur manifeste ou d'une omission. Toute
 décision du bureau est mentionnée au procès-verbal.
 3
-Suivant le mode de scrutin en vigueur, le bureau :
+Suivant le mode de scrutin en vigueur, le bureau:
 a) inscrit le nom de chaque votant sur un registre;
 b) recueille la carte civique non permanente;
-
-160.1
-- 13 c) contrôle le numéro de la carte civique permanente et en prend note par
+c) contrôle le numéro de la carte civique permanente et en prend note par
 écrit.
 4
 Le Conseil d'Etat est habilité à autoriser d'autres modes de contrôle (carte
@@ -632,6 +671,9 @@ Pour l'exercice du droit de vote, seuls les bulletins de vote et les bulletins
 2
 Les dispositions spéciales régissant le vote électronique demeurent réservées.
 
+160.1
+- 14 -
+
 Chapitre 6: Dépouillement du scrutin
 Section 1: Bureaux de dépouillement
 Art. 67
@@ -653,9 +695,7 @@ qui se réunissent dans les mêmes locaux que le bureau principal.
 2
 Le bureau auxiliaire soumet les cas litigieux au bureau principal, seul habilité
 à trancher.
-
-160.1
-- 14 Art. 69
+Art. 69
 Dépouillement par section
 Pour les votations, le dépouillement du scrutin peut être effectué par le bureau
 de section. Pour les élections, le Conseil d’Etat peut exceptionnellement autoriser le dépouillement par le bureau de section.
@@ -684,9 +724,10 @@ Art. 72
 Réunion du bureau
 1
 Le bureau de dépouillement se réunit le jour du scrutin, immédiatement après
-la clôture de celui-ci, dans le local prévu à cet effet. Les opérations de
-dépouillement ne sont pas publiques. Seuls y ont accès les membres désignés
-du bureau ainsi que les mandataires agréés.
+
+160.1
+- 15 la clôture de celui-ci, dans le local prévu à cet effet. Les opérations de dépouillement ne sont pas publiques. Seuls y ont accès les membres désignés du
+bureau ainsi que les mandataires agréés.
 2
 Lorsqu’une commune vote par section et que le dépouillement est centralisé,
 les urnes sont transportées, sous la responsabilité du président du bureau de
@@ -695,14 +736,18 @@ elles sont descellées. Le contenu des urnes de tous les bureaux de vote est
 mélangé avant que le dépouillement ne puisse commencer.
 3
 Le conseil communal peut convoquer les membres du bureau de dépouillement à une séance d'instruction avant le jour du scrutin.
-Art. 73
+Art. 731
 Dépouillement partiel
-Pour les élections et votations fédérales et cantonales, le bureau de dépouillement peut procéder à un dépouillement partiel, avant la clôture du scrutin; il
-peut ainsi procéder au comptage des enveloppes de vote provenant des scrutins avancés ou provenant des votes par correspondance. Les enveloppes de
-vote ne doivent cependant pas être ouvertes avant la clôture effective du scrutin.
-
-160.1
-- 15 Art. 74
+1
+Pour toutes les élections et votations fédérales, cantonales et communales, le
+bureau de dépouillement procède, avant l’ouverture des bureaux de vote, à un
+dépouillement partiel.
+2
+L’ordonnance fixe les modalités du dépouillement partiel, en particulier le
+dénombrement séparé des votes par correspondance et par dépôt à la commune.
+3
+Les enveloppes de vote ne doivent cependant pas être ouvertes avant la clôture effective du scrutin.
+Art. 74
 Dépouillement informatisé
 1
 Le Conseil d’Etat peut autoriser les communes à utiliser des moyens techniques ou informatiques pour établir les résultats des scrutins.
@@ -723,19 +768,21 @@ communales.
 Section 3: Etablissement et constatation des résultats
 Art. 76
 Détermination du résultat
-Les résultats des élections et votations sont déterminés par le bureau de dépouillement. Après l’ouverture des urnes, celui-ci procède :
+Les résultats des élections et votations sont déterminés par le bureau de dépouillement. Après l’ouverture des urnes, celui-ci procède:
 a) au comptage des enveloppes contenues dans l’urne, leur nombre devant
 correspondre au nombre de votants;
 b) à l’élimination des bulletins qui ne sont pas insérés dans une enveloppe;
 c) à l’ouverture des enveloppes de vote, au constat du nombre de bulletins, à
-leur numérotation lors des élections, les bulletins contenus à double dans
+
+160.1
+- 16 leur numérotation lors des élections, les bulletins contenus à double dans
 une enveloppe étant immédiatement agrafés entre eux;
 d) à la détermination des bulletins blancs, nuls et valables;
 e) à la détermination du nombre de oui et de non en cas de votation, à la détermination du nombre de suffrages nominatifs obtenus par chaque personne candidate, le cas échéant du nombre de suffrages obtenus par chacune des listes déposées ainsi que du nombre des suffrages blancs.
 Art. 77
 Bulletins de vote nuls
 1
-Les bulletins de vote sont nuls :
+Les bulletins de vote sont nuls:
 a) s’ils ne sont pas insérés dans les enveloppes officielles;
 b) s’ils contiennent des remarques portant atteinte à l’honneur ou sont marqués de signes;
 c) s'ils sont remplis ou modifiés autrement qu’à la main;
@@ -744,9 +791,7 @@ e) si, la même enveloppe renferme plusieurs bulletins qui ne sont pas identique
 f) s’ils sont imprimés et différents d’une liste officiellement déposée;
 g) si, avec dénomination ou numéro de liste, toutes les personnes candidates
 officiellement présentées sont biffées;
-
-160.1
-- 16 h) s’ils ne permettent pas de déterminer clairement la volonté du citoyen;
+h) s’ils ne permettent pas de déterminer clairement la volonté du citoyen;
 i) si, s'agissant de l'élection d'un seul membre d'une autorité, ils comportent
 plus d'un nom;
 j) si, en scrutin majoritaire, ils comportent plus de noms imprimés qu'il n’y a
@@ -775,7 +820,9 @@ ou les données informatiques, les enveloppes de transmission, les enveloppes
 de vote non-conformes, les enveloppes vides, les bulletins nuls, les bulletins
 blancs et les bulletins valables; ce matériel est mis sous pli cacheté et signé
 par le président et le secrétaire du bureau de dépouillement. Un exemplaire du
-procès-verbal du scrutin est joint à ces pièces.
+
+160.1
+- 17 procès-verbal du scrutin est joint à ces pièces.
 Art. 80
 Bureaux auxiliaires
 1
@@ -796,9 +843,7 @@ le dépouillement terminé, pour faire la récapitulation générale. Cette réc
 2
 Un double du procès-verbal de chaque bureau est annexé au procès-verbal
 général.
-
-160.1
-- 17 Art. 82
+Art. 82
 Instructions
 Les opérations de dépouillement des élections périodiques fédérales, cantonales et communales font l’objet d’instructions spéciales édictées par le département compétent.
 Art. 83
@@ -819,13 +864,16 @@ du Grand Conseil.
 3
 Les intéressés sont convoqués.
 
+160.1
+- 18 -
+
 Section 4: Transmission, communication et publication des
 résultats
 Art. 85
 Transmission des résultats
 1
 Une fois le résultat du vote constaté, le président du bureau de dépouillement
-fait parvenir immédiatement un double du procès-verbal :
+fait parvenir immédiatement un double du procès-verbal:
 a) au président de la commune pour les élections et votations communales;
 b) au préfet du district pour les élections du Grand Conseil;
 c) au département compétent pour les élections et votations fédérales, pour
@@ -842,9 +890,7 @@ Les résultats des élections et votations fédérales et cantonales sont commun
 Les résultats des élections et votations communales sont portés à la connaissance des citoyens par affichage au pilier public sitôt après avoir été constatés
 par le bureau de dépouillement, le soir même du scrutin. Le président de la
 commune en assume la responsabilité.
-
-160.1
-- 18 Art. 87
+Art. 87
 Publication des résultats
 1
 Les résultats des élections et votations fédérales et cantonales sont publiés
@@ -871,7 +917,10 @@ Le Conseil d’Etat fixe la date des scrutins cantonaux.
 2
 Les votations cantonales doivent avoir lieu, autant que possible, le même
 jour que les votations fédérales.
-3
+
+160.1
+- 19 3
+
 Le Conseil d’Etat, par un arrêté publié dans le Bulletin officiel, convoque le
 corps électoral au plus tard dans le courant de la quatrième semaine qui précède le jour du scrutin.
 Art. 90
@@ -892,15 +941,12 @@ Initiative et contre-projet
 1
 L’initiative et le contre-projet sont soumis au vote du peuple en même temps.
 2
-Trois questions figurent sur le bulletin de vote :
-1. Acceptez-vous l’initiative populaire ?
-2. Acceptez-vous le contre-projet ?
+Trois questions figurent sur le bulletin de vote:
+1. Acceptez-vous l’initiative populaire?
+2. Acceptez-vous le contre-projet?
 3. Si l’initiative et le contre-projet obtiennent la majorité requise, lequel des
-deux textes doit entrer en vigueur : l’initiative ou le contre-projet ?
-
-160.1
-- 19 3
-
+deux textes doit entrer en vigueur: l’initiative ou le contre-projet?
+3
 Pour la réponse à la troisième question, le citoyen est appelé à marquer son
 choix en cochant sur le bulletin la case correspondante.
 4
@@ -926,7 +972,9 @@ même temps qu’un scrutin fédéral ou cantonal.
 2
 Il affiche sa décision au pilier public au moins 20 jours avant la date du scrutin. Le conseil communal peut décider des moyens complémentaires
 d’information des citoyens.
-Art. 95
+
+160.1
+- 20 Art. 95
 Initiative et référendum
 Les initiatives recevables ainsi que les demandes de référendum qui ont abouti
 doivent être soumises au vote dans le délai de six mois dès l'entrée en force de
@@ -945,9 +993,7 @@ matière cantonale.
 2
 Les droits d'initiative et de référendum en matière fédérale sont régis par la
 législation fédérale sur les droits politiques et la législation cantonale d'application.
-
-160.1
-- 20 Art. 98
+Art. 98
 Délais
 Les signatures accompagnant une initiative ou une demande de référendum
 doivent être déposées dans les délais prescrits auprès de la Chancellerie d'Etat,
@@ -974,7 +1020,9 @@ Les listes des signatures doivent être établies par commune et contenir les
 indications suivantes:
 a) la commune politique où les signataires sont inscrits au registre électoral;
 b) le texte de l'article 100 de la présente loi.
-Art. 102 Liste téléchargée
+
+160.1
+- 21 Art. 102 Liste téléchargée
 Quiconque télécharge une liste à faire signer mise à disposition par la Chancellerie d'Etat doit s'assurer qu'elle satisfait à toutes les exigences formelles
 prévues par la loi.
 Art. 103 Attestation de la qualité de citoyen
@@ -991,16 +1039,14 @@ municipalité et être retournée dans un délai de huit jours à l'expéditeur.
 4
 Lorsque le président de la municipalité n'est pas en mesure de donner son
 attestation dans le délai requis, il le mentionne sur la liste en indiquant la date
-
-160.1
-- 21 de réception de celle-ci.
+de réception de celle-ci.
 5
 L'attestation peut être donnée collectivement pour plusieurs listes. Dans ce
 cas, elle indique le nombre de listes et le nombre de signatures auxquels elle
 se rapporte.
 Art. 104 Refus de l'attestation
 1
-L'attestation est refusée lorsque :
+L'attestation est refusée lorsque:
 a) le nom du signataire ne figure pas au registre électoral le jour où la liste a
 été présentée pour attestation;
 b) le signataire n'est pas identifiable;
@@ -1025,7 +1071,9 @@ c) les signatures qui figurent sur des listes déposées après l'échéance des
 En cas de négligence manifeste, le Conseil d'Etat ou le département qu'il
 désigne peut inviter les municipalités à reprendre la procédure d'attestation si
 l'aboutissement en dépend. La date déterminante pour reconnaître la capacité
-électorale des signataires correspond alors à celle où la liste des signatures a
+
+160.1
+- 22 électorale des signataires correspond alors à celle où la liste des signatures a
 été remise la première fois pour attestation.
 4
 Ces opérations peuvent être effectuées même après l'échéance du délai de
@@ -1043,9 +1091,7 @@ puis être annoncée à la Chancellerie d'Etat avant la récolte des signatures.
 2
 La Chancellerie d'Etat vérifie que la liste à signer satisfait aux exigences de
 la présente loi. Elle peut modifier le titre d'une initiative qui induit en erreur,
-
-160.1
-- 22 contient des éléments de publicité ou prête à confusion. En cas de contestation, le Conseil d'Etat tranche en dernière instance cantonale.
+contient des éléments de publicité ou prête à confusion. En cas de contestation, le Conseil d'Etat tranche en dernière instance cantonale.
 3
 Après cet examen, le titre et le texte de l'initiative, dans les deux langues,
 sont publiés au Bulletin officiel. Le délai pour la récolte des signatures y est
@@ -1070,7 +1116,9 @@ Le comité dépose les listes des signatures attestées, en une seule fois, à l
 Chancellerie d'Etat dans un délai d'une année.
 2
 Le délai court dès la publication au Bulletin officiel du texte de l'initiative.
-Art. 111 Retrait
+
+160.1
+- 23 Art. 111 Retrait
 1
 L'initiative peut être retirée dans les 30 jours qui suivent la publication de la
 décision du Grand Conseil soumettant l'initiative au vote du peuple.
@@ -1087,11 +1135,9 @@ Art. 112 Publication
 Les actes soumis au référendum sont publiés au Bulletin officiel avec, le cas
 échéant, la mention du délai référendaire.
 Art. 113 Liste des signatures
-Outre les exigences formulées à l'article 101 de la présente loi, la liste des
+Outre les exi gences formulées à l'article 101 de la présente loi, la liste des
 signatures doit renfermer:
-
-160.1
-- 23 a) la désignation de l'acte soumis au référendum avec la date à laquelle il a été
+a) la désignation de l'acte soumis au référendum avec la date à laquelle il a été
 adopté par le Grand Conseil;
 b) l'échéance du délai pour le dépôt des signatures;
 c) la mention que la demande de référendum ne peut être retirée.
@@ -1116,7 +1162,10 @@ Les règles d'éligibilité sont fixées par l'article 52 de la Constitution can
 les personnes candidates du premier ou du second tour selon leur domicile à
 l’ultime jour prévu pour le dépôt de la liste du premier tour. Un changement
 de domicile ultérieur n'entre pas en ligne de compte.
-2
+
+160.1
+- 24 2
+
 Le changement de domicile après une première élection n’est plus pris en
 considération.
 3
@@ -1131,20 +1180,19 @@ proposées, le cinquième lundi qui précède l'élection, à 17 heures au plus 
 2
 La Chancellerie d’Etat publie, sans délai, dans le Bulletin officiel, les listes
 déposées et les noms des personnes candidates.
-Art. 118 Contenu de la liste
+Art. 1181 Contenu de la liste
 1
-Chaque liste doit être signée par 50 citoyens au moins au nom d’un parti ou
-d’un groupement politique. Elle doit désigner un mandataire et un suppléant.
+Chaque liste doit être signée par 100 citoyens au moins au nom d'un parti ou
+d'un groupement politique. Elle doit désigner un mandataire et un suppléant.
 A défaut, le premier signataire de la liste est considéré comme mandataire et
-
-160.1
-- 24 le suivant comme suppléant.
+le suivant comme suppléant.
 2
 La liste des candidats est accompagnée d’une attestation de leur qualité de
-citoyen d’une commune et d’une déclaration d’acceptation de candidature
-signée. Elle ne peut renfermer plus de noms que de candidats à élire. Les candidatures qui ne sont pas accompagnées de l’attestation ou de la déclaration
-d’acceptation, ainsi que les personnes inéligibles ou en surplus sont biffées
-d’office par la Chancellerie d’Etat.
+citoyens d’une commune et d’une déclaration d’acceptation de candidature
+signée. L’attestation communale pour chaque signataire et candidat doit être
+obtenue avant le dépôt de la liste. Celle-ci ne peut renfermer plus de noms que
+de candidats à élire. Les candidatures qui ne sont pas accompagnées de
+l’attestation ou de la déclaration d’acceptation, ainsi que les personnes inéligibles ou en surplus sont biffées d’office par la Chancellerie d’Etat.
 3
 Une personne ne peut figurer que sur une seule liste et elle ne peut décliner
 sa candidature après le dépôt de la liste.
@@ -1163,7 +1211,9 @@ Art. 120 Retrait de signature
 Une signature ne peut être retirée après le dépôt de la liste.
 Art. 121 Consultation des listes
 Les citoyens du canton peuvent prendre connaissance des listes de candidatures et des noms des signataires auprès de la Chancellerie d'Etat.
-Art. 122 Bulletins électoraux
+
+160.1
+- 25 Art. 122 Bulletins électoraux
 1
 Un bulletin électoral ne peut porter plus de noms que de personnes à élire.
 2
@@ -1181,10 +1231,7 @@ blancs officiels sont valables.
 Art. 124 Désignation des élus
 1
 Au premier tour de scrutin, sont élues les personnes qui ont obtenu la majorité absolue.
-
-160.1
-- 25 2
-
+2
 Si le premier tour de scrutin donne la majorité absolue à plus de personnes
 qu’il n’y a de sièges à pourvoir, celles qui ont obtenu le plus de suffrages sont
 élues, à concurrence du nombre de sièges disponibles.
@@ -1202,25 +1249,33 @@ Art. 126 Proclamation des résultats
 Les résultats du premier tour sont proclamés par la Chancellerie d'Etat, le lundi à midi au plus tard, puis publiés dans le prochain numéro du Bulletin officiel.
 
 Chapitre 3: Second tour de scrutin
-Art. 127 Scrutin de ballottage
+Art. 1271 Scrutin de ballottage
 1
 Lorsqu'un nombre insuffisant de candidats a obtenu la majorité absolue au
 premier tour, un deuxième tour (scrutin de ballottage) est organisé.
 2
-De nouvelles candidatures peuvent être proposées. Pour l’élection du Conseil
-d’Etat, ne peuvent être candidates que les personnes qui remplissent les conditions d’éligibilité au sens de l’article 52 Cst. cant. (représentation des régions
-et des districts).
+Peuvent participer au second tour de scrutin les candidats non élus au premier tour et ayant obtenu huit pour cent des suffrages valables au moins. En
+outre, les listes dont l'un des candidats a obtenu huit pour cent des suffrages
+valables au moins peuvent:
+
+160.1
+- 26 a) présenter un ou plusieurs nouveaux candidats;
+b) remplacer un ou plusieurs candidats.
+Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personnes
+qui remplissent les conditions d'éligibilité au sens de l'article 52 Cst. cant.
+(représentation des régions et des districts).
 3
 Au second tour, seule la majorité simple est exigée. En cas d'égalité, on procède à un tirage au sort (art. 84).
 4
 Le scrutin de ballottage a lieu le deuxième dimanche qui suit le premier tour.
-Art. 128 Dépôt des listes
+Art. 1281 Dépôt des listes
 1
 Les listes de candidatures doivent être déposées à la Chancellerie d'Etat,
 contre reçu, le mardi qui suit le premier tour de scrutin, à 17 heures au plus
 tard. Elles doivent être signées par 50 citoyens au moins et accompagnées,
 pour chaque signataire et candidat, d'une attestation de la qualité de citoyens
-d'une commune ainsi que d'une déclaration d'acceptation de candidature signée par les candidats.
+d'une commune ainsi que d'une déclaration d'acceptation de candidature signée par les candidats. L’attestation communale doit être obtenue avant le
+dépôt de la liste.
 2
 Une liste ne peut renfermer plus de noms de candidats que de membres à
 élire. Les candidatures qui ne sont pas accompagnées d’une attestation de la
@@ -1230,20 +1285,24 @@ d’Etat.
 3
 Les candidats de deux ou plusieurs listes peuvent convenir à l’unanimité de
 figurer sur un seul et même bulletin. Cet accord doit être donné par écrit à la
-
-160.1
-- 26 Chancellerie d'Etat le mardi qui suit le premier tour du scrutin, à 18 heures au
+Chancellerie d'Etat le mardi qui suit le premier tour du scrutin, à 18 heures au
 plus tard.
 4
 Pour le surplus les articles 117 à 123 sont applicables.
-Art. 129 Election tacite
+Art. 129
+
+Election tacite
+
 Si le nombre de candidatures au scrutin de ballottage est égal ou inférieur au
 nombre de mandats à repourvoir, tous les candidats sont proclamés élus, sans
 scrutin, par le Conseil d'Etat. S’il reste des mandats à repourvoir, le scrutin de
 ballottage n’est maintenu que pour ces derniers et les citoyens peuvent voter
 pour toute personne éligible.
-Art. 130 Absence de liste
+Art. 130
 1
+
+Absence de liste
+
 Si aucune liste n’a été déposée au second tour, les citoyens peuvent voter
 pour toute personne éligible.
 2
@@ -1253,6 +1312,9 @@ suit l’élection. L’absence de déclaration signifie renonciation.
 3
 En cas de renonciation, il est procédé à une élection complémentaire
 conformément à l’article 134.
+
+160.1
+- 27 -
 
 Chapitre 4: Modalités de vote
 Art. 131 Expression du vote
@@ -1282,43 +1344,32 @@ Si un bulletin porte plus de noms qu'il y a de personnes à élire, le bureau
 verso du bulletin. La radiation s'opère de bas en haut.
 2
 Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau commence par biffer le dernier nom de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau procède de la même façon pour les
-colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des co-
-
-160.1
-- 27 lonnes perpendiculairement aux lignes et aux noms, sont biffés en premier
+colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux noms, sont biffés en premier
 lieu, en commençant également par la droite.
 
 Chapitre 5: Elections complémentaires
-Art. 134
-
-Elections complémentaires
-
+Art. 134 Elections complémentaires
 Le Conseil d’Etat fixe la date des élections complémentaires. Celles-ci ont
 lieu conformément aux articles 114 à 133. Toutefois, au premier tour, s'il n'y a
 qu'un seul candidat pour un seul mandat à repourvoir, ce candidat est proclamé élu, sans scrutin, par le Conseil d'Etat.
 
 Titre VI: Election du Grand Conseil
 Chapitre premier: Répartition des sièges entre les districts
-Art. 135
-
-Répartition des sièges entre les districts
-
+Art. 135 Répartition des sièges entre les districts
 1
-
 La répartition des sièges entre les districts a lieu conformément à l’article 84
 de la Constitution cantonale.
 2
 Par voie d’arrêté publié dans le Bulletin officiel, le Conseil d’Etat fixe le
-nombre de sièges attribués à chaque district et demi-district après chaque recensement fédéral de la population, dès que les résultats de ce recensement
+nombre de sièges attribués à chaque district et demi-district après chaque re-
+
+160.1
+- 28 censement fédéral de la population, dès que les résultats de ce recensement
 sont officiellement publiés.
 
 Chapitre 2: Système d’élection
-Art. 136
-
-Représentation proportionnelle
-
+Art. 136 Représentation proportionnelle
 1
-
 Les députés et les députés-suppléants sont élus directement par le peuple
 selon le système de la représentation proportionnelle.
 2
@@ -1327,22 +1378,16 @@ vote.
 3
 Sous peine de nullité, la liste doit renfermer au moins la candidature d’un
 député et d’un député-suppléant.
-Art. 137
+Art. 137 Arrondissement électoral
 1
-
-Arrondissement électoral
-
 Le district est la circonscription électorale pour l’élection du Grand Conseil.
+2
 Les demi-districts de Rarogne-Oriental et de Rarogne-Occidental constituent
 chacun une circonscription électorale distincte, aussi bien pour la répartition
 des sièges entre les districts que pour l’élection des membres du Grand
 Conseil.
 3
 L’élection a lieu dans les communes.
-2
-
-160.1
-- 28 -
 
 Chapitre 3: Liste des candidatures
 Art. 138 Dépôt des listes
@@ -1366,7 +1411,9 @@ y figurer plus d’une fois. Les noms en surnombre sont biffés.
 2
 Aucun nom ne peut figurer à la fois sur la liste des députés et sur celle des
 députés-suppléants. Si tel est le cas, il est biffé de la liste des députéssuppléants.
-Art. 141 Candidatures multiples
+
+160.1
+- 29 Art. 141 Candidatures multiples
 1
 Les candidatures multiples sont interdites.
 2
@@ -1394,9 +1441,7 @@ Nul ne peut signer plus d'une liste de candidats.
 Toute infraction à cette règle entraîne la nullité des signatures.
 3
 Toute signature annulée peut être remplacée dans les 48 heures.
-
-160.1
-- 29 Art. 144 Retrait de signature
+Art. 144 Retrait de signature
 Un citoyen ne peut retirer sa signature après le dépôt de la liste.
 Art. 145 Retrait de liste
 Une liste ne peut être retirée après son dépôt.
@@ -1415,7 +1460,9 @@ confondue avec les listes des autres partis politiques.
 Les personnes proposées à titre de remplacement doivent confirmer par écrit
 qu’elles acceptent leur candidature. Sauf indication contraire du mandataire
 des signataires, les candidatures de remplacement sont portées à la fin des
-listes.
+
+160.1
+- 30 listes.
 3
 Si un défaut n’est pas supprimé dans le délai imparti, la liste est déclarée
 nulle. Lorsque le défaut n’affecte qu’une candidature, seul le nom du candidat
@@ -1440,9 +1487,7 @@ impression et de leur publication dans le Bulletin officiel avec leur dénominat
 4
 Cette publication a lieu dans le Bulletin officiel, le deuxième vendredi qui
 précède le scrutin ou au plus tard le mercredi avant le scrutin.
-
-160.1
-- 30 Art. 149 Interdiction d’apparentement
+Art. 149 Interdiction d’apparentement
 Les listes déposées ne peuvent être apparentées.
 
 Chapitre 4: Modalités de vote
@@ -1466,7 +1511,9 @@ même bulletin ne compte que pour un seul suffrage nominatif.
 6
 Les modifications, adjonctions ou suppressions doivent être faites à la main.
 Si la dénomination de la liste et le numéro d’ordre ne concordent pas, la dénomination est déterminante.
-Art. 151 Validité des suffrages, suffrages complémentaires et blancs
+
+160.1
+- 31 Art. 151 Validité des suffrages, suffrages complémentaires et blancs
 1
 Le citoyen dispose d'autant de suffrages qu'il y a de députés et de suppléants
 à élire dans le district.
@@ -1489,10 +1536,7 @@ colonne de droite et continue en remontant cette colonne; s'il le faut, le burea
 procède de la même façon pour les colonnes suivantes, de droite à gauche. Les
 noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux
 noms, sont biffés en premier lieu, en commençant également par la droite.
-
-160.1
-- 31 5
-
+5
 Les bulletins qui portent la dénomination d'une liste, mais ne contiennent
 aucun des noms des candidats présentés dans l'arrondissement électoral, sont
 des bulletins nuls.
@@ -1514,7 +1558,9 @@ Il établit, de manière séparée, le procès-verbal de l’élection des dépu
 députés-suppléants de son district.
 Art. 154 Quorum
 Les listes qui n'ont pas atteint huit pour cent du total des suffrages de parti
-sont éliminées de la répartition. Les suffrages des listes éliminées sont toutefois comptés pour la détermination du quotient.
+
+160.1
+- 32 sont éliminées de la répartition. Les suffrages des listes éliminées sont toutefois comptés pour la détermination du quotient.
 Art. 155 Première répartition des sièges
 1
 Le nombre total des suffrages de parti est divisé par le nombre, plus un, des
@@ -1533,9 +1579,7 @@ restants revient à la liste qui a obtenu le plus grand reste après la division
 prévue à l’article 155 alinéa 2;
 d) si plusieurs listes ont obtenu ce plus grand reste, le premier des sièges restants revient à la liste qui a obtenu le plus grand nombre de suffrages de
 parti;
-
-160.1
-- 32 e) si plusieurs listes ont obtenu ce même plus grand nombre de suffrages de
+e) si plusieurs listes ont obtenu ce même plus grand nombre de suffrages de
 parti, le premier des sièges restants revient à la liste dont le candidat a obtenu le plus grand nombre de suffrages;
 f) si, enfin, plusieurs candidats se trouvent dans cette situation, c’est le sort
 qui décide.
@@ -1561,6 +1605,9 @@ Les personnes ainsi désignées sont tacitement élues.
 Si les signataires de la liste des candidats ne font pas usage de leur droit, une
 élection complémentaire a lieu à la date fixée par le Conseil d’Etat.
 
+160.1
+- 33 -
+
 Chapitre 6: Cas particuliers, vacance, démission et Constituante
 Art. 158 Absence de liste déposée
 1
@@ -1582,79 +1629,58 @@ Lorsque le nombre de candidats de cette liste est inférieur au nombre de siège
 la date prévue pour le scrutin ordinaire. Sont élues les personnes ayant obtenu
 le plus grand nombre de suffrages (majorité relative). En cas d'égalité de voix,
 c'est le sort qui décide.
-
-160.1
-- 33 Art. 160
-
-Vacance en cours de période
-
+Art. 160 Vacance en cours de période
 1
-
 Les sièges qui deviennent vacants au cours de la législature restent acquis à
 la liste à laquelle ils ont été attribués.
 2
-
 En conséquence, le Conseil d'Etat proclame comme député le premier des
 viennent-ensuite de cette liste. En cas d'égalité de suffrages, le sort décide.
 3
-
 Si la liste à laquelle ce mandat a été attribué n'a pas de viennent-ensuite, le
 Conseil d'Etat proclame député le suppléant dans l'ordre des suffrages obtenus.
 4
-
 En cas de décès, d'inéligibilité ou de désistement, du premier des viennent
 ensuite ou du député-suppléant, celui qui vient immédiatement après est proclamé élu.
 5
-
 S'il n'y a pas de candidat supplémentaire ou de député-suppléant, l’article
 157 alinéas 4 à 6 est applicable. Il n’est pas procédé à une élection complémentaire si le renouvellement du Grand Conseil intervient dans les douze
 mois. Il n’est pas organisé d’élection complémentaire pour remplacer un
 député-suppléant.
-Art. 161
-
-Démission
-
+Art. 161 Démission
 1
-
 Les députés et les députés-suppléants qui démissionnent doivent en aviser,
 par écrit, le Conseil d'Etat, qui prend les mesures nécessaires à leur remplacement, conformément aux dispositions qui précèdent.
 2
-
 Le Conseil d’Etat pourvoit d’office au remplacement de député considéré
 comme démissionnaire au sens de l’article 10 de la loi sur l'organisation des
 Conseils et les rapports entre les pouvoirs.
-Art. 162
 
-Election complémentaire
-
+160.1
+- 34 Art. 162 Election complémentaire
 1
-
 Lors d’une élection complémentaire, chaque citoyen peut voter pour
 n’importe quelle personne éligible. Il dispose d’autant de suffrages qu’il y a
 de sièges à repourvoir.
 2
-
 L’élection a lieu, à la date fixée par le Conseil d’Etat, selon le système majoritaire, à la majorité relative, sans dépôt de liste. La personne qui a obtenu le
 plus de suffrages est élue. En cas d’égalité, le sort décide.
-Art. 163
-
-Election de la constituante
-
+Art. 163 Election de la constituante
 Les dispositions régissant l’élection des députés sont applicables à celle des
 membres de la constituante (art. 103 Cst. Cant.).
 
-160.1
-- 34 -
-
-Titre VII : Elections communales
+Titre VII: Elections communales
 Chapitre 1: Autorités municipales
 Section 1: Assemblée primaire
-Art. 164 Principe
+Art. 1641 Date des élections communales
+Le Conseil d’Etat fixe, par voie d’arrêté, la date d’élection des autorités municipales et bourgeoisiales, en principe le deuxième dimanche du mois
+d’octobre.
+Art. 164bis1 Principe
 Dans chaque commune, l'assemblée des citoyens jouissant de leurs droits politiques constitue l'assemblée primaire dont les compétences sont fixées par la
 Constitution et les lois.
 
 Section 2: Conseil général
-Art. 165 Constitution, suppression
+Art. 1651 Constitution, suppression
 1
 Toute commune dont la population est supérieure à 700 habitants institue un
 conseil général, si la majorité de l'assemblée primaire le décide.
@@ -1663,25 +1689,23 @@ Cette assemblée est convoquée à cet effet, lorsque le cinquième au moins des
 citoyens en fait la demande par écrit. Dans les communes de plus de 5’000
 habitants, le dixième des citoyens est exigé.
 3
-Cette demande est présentée au conseil municipal, dans l’année de renouvellement des autorités municipales, mais au plus tard six mois avant la date
-fixée pour les élections. Si la demande est reconnue régulière, elle est soumise
-au corps électoral au plus tard deux mois avant les élections.
+Cette demande est présentée au conseil municipal, dans l’année de renouvellement des autorités municipales, mais au plus tard le 1er mai de l’année électorale. Si la demande est reconnue régulière, elle est soumise au corps électoral au plus tard le 30 juin.
 4
 La convocation du corps électoral est annoncée en la forme ordinaire par une
 publication faite au moins 20 jours à l’avance.
 5
 Les formes et les délais prescrits pour l'institution du conseil général sont
 également applicables à sa suppression.
-Art. 166 Organisation
+
+160.1
+- 35 Art. 166 Organisation
 Le conseil général constitue lui-même son bureau qui est composé d'un président, d'un vice-président, d'un secrétaire et de deux scrutateurs au moins.
-Art. 167 Election
+Art. 1671 Election
 1
-Le conseil général est élu, pour une période de quatre ans, le troisième dimanche de décembre et entre en fonction le premier jour de l’année qui suit
-son élection.
+Le conseil général, élu pour une période de quatre ans, entre en fonction le
+premier jour de l’année qui suit son élection.
 2
-Il est élu selon le système de la représentation proportionnelle. Le système
-majoritaire peut toutefois être demandé aux conditions de la présente loi (art.
-207).
+Il est élu selon le système de la représentation proportionnelle.
 Art. 168 Eligibilité, démission
 1
 Tout citoyen suisse ayant le droit de vote sur le plan communal est éligible
@@ -1691,10 +1715,7 @@ La perte de la qualité de citoyen entraîne celle du bénéfice de l’électio
 3
 Nul n'est tenu d'accepter les fonctions de membre du conseil général. La
 démission de cette fonction n’est soumise à aucune condition.
-
-160.1
-- 35 4
-
+4
 Le conseil municipal pourvoit au remplacement de tout membre du conseil
 général démissionnaire ou devenu inéligible.
 
@@ -1705,7 +1726,7 @@ Le conseil municipal se compose de 3 membres au moins et de 15 au plus,
 dont un président et un vice-président.
 2
 Le nombre des membres du conseil municipal doit toujours être impair.
-Art. 170 Changement du nombre de conseillers
+Art. 1701 Changement du nombre de conseillers
 1
 Toute demande de changement dans le nombre des membres du conseil municipal peut être faite par le cinquième des citoyens au moins, par le conseil
 général ou par le conseil municipal lui-même. La demande doit préciser le
@@ -1713,10 +1734,10 @@ nombre souhaité de membres du conseil.
 2
 La demande des citoyens doit être présentée, par écrit, au président de la
 commune au cours de l'année de renouvellement des autorités municipales,
-mais au plus tard six mois avant la date fixée pour l'élection. La demande des
-conseils doit intervenir dans ce même délai.
+mais au plus tard le 1er mai de l’année électorale. La demande des conseils
+doit intervenir dans ce même délai.
 3
-Si les demandes sont reconnues régulières, elles sont soumises au corps électoral au plus tard deux mois avant les élections.
+Si les demandes sont reconnues régulières, elles sont soumises au corps électoral au plus tard le 30 juin.
 4
 La convocation des citoyens est annoncée en la forme ordinaire par une publication faite au moins 20 jours à l’avance.
 Art. 171 Modalités de vote
@@ -1725,10 +1746,14 @@ Lorsque plusieurs demandes sont déposées, le citoyen est invité à se prononc
 2
 Au cas où plusieurs propositions obtiennent la majorité absolue, celle qui
 obtient le plus de suffrages est réputée acceptée.
+
+160.1
+- 36 1
+
 Art. 172 Election
 1
-Le conseil municipal est élu le premier dimanche de décembre et entre en
-fonction le premier jour de l’année qui suit son élection.
+Le conseil municipal, élu chaque quatre ans, entre en fonction le premier jour
+de l’année qui suit son élection.
 2
 Il est élu soit selon le système proportionnel (art. 193 à 198), soit selon le
 système majoritaire (art. 199 à 205) avec dépôt de listes obligatoire.
@@ -1739,24 +1764,20 @@ Art. 174 Obligation de fonctionner, démission
 Aucun citoyen domicilié dans la commune ne peut refuser, pendant quatre
 ans, la fonction de conseiller municipal, à moins qu'il n'ait des motifs légitimes d'exemption bien constatés. L’élu ne peut se prévaloir du nombre d'années de ses fonctions pour présenter sa démission avant l'expiration du terme
 pour lequel il a été élu.
-
-160.1
-- 36 2
-
+2
 Le département compétent peut, dans tous les cas, pour des motifs majeurs et
 dûment constatés, agréer la démission présentée.
 
 Section 4: Président et vice-président
-Art. 175 Election
+Art. 1751 Election
 1
-Le président et le vice-président de la municipalité sont élus, chaque quatre
-ans, le troisième dimanche de décembre.
+Le président et le vice-président de la municipalité, élus chaque quatre ans,
+entrent en fonction le premier jour de l’année qui suit leur élection.
 2
-Le président et le vice-président entrent en fonction le premier jour de
-l’année qui suit leur élection.
-3
 L’élection du président et du vice-président de la municipalité a lieu selon le
 système majoritaire (art. 199 à 205) avec dépôt de listes obligatoire.
+3
+Abrogé
 Art. 176 Eligibilité
 Sont éligibles à la fonction de président ou de vice-président de la municipalité les membres du conseil municipal.
 Art. 177 Obligation de fonctionner, démission
@@ -1764,14 +1785,16 @@ Un conseiller municipal ne peut refuser la fonction de président ou de vicepré
 est applicable.
 
 Section 5: Juge et vice-juge
-Art. 178 Election
+Art. 1781 Election
 1
-Le juge et le vice-juge de la commune municipale sont élus, chaque quatre
-ans, le premier dimanche de décembre.
+Le juge et le vice-juge de la commune municipale, élus chaque quatre ans,
+entrent en fonction le premier jour de l’année qui suit leur élection.
 2
 L’élection du juge et du vice-juge a lieu selon le système majoritaire (art.
 199 à 205) avec dépôt de listes obligatoire.
-Art. 179 Eligibilité
+
+160.1
+- 37 Art. 179 Eligibilité
 Tout citoyen suisse est éligible à la fonction de juge ou de vice-juge. Le domicile dans le canton, le cercle ou la commune n'est pas exigé.
 Art. 180 Obligation de fonctionner, démission
 1
@@ -1785,9 +1808,7 @@ Art. 181 Constitution de cercles intercommunaux
 1
 Deux ou plusieurs communes peuvent, par une convention acceptée par le
 législatif communal et homologuée par le Conseil d’Etat, créer un cercle judiciaire intercommunal au sens de l’article 62 de la Constitution cantonale. La
-
-160.1
-- 37 décision du législatif communal doit intervenir au plus tard deux mois avant
+décision du législatif communal doit intervenir au plus tard deux mois avant
 les élections.
 2
 Dans ce cas, le cercle constitue une unique circonscription électorale pour
@@ -1810,44 +1831,44 @@ Dans les communes qui ont institué un conseil bourgeoisial séparé, celui-ci
 se compose de trois membres au moins et de neuf au plus.
 2
 Le nombre des membres du conseil bourgeoisial doit toujours être impair.
-Art. 184 Institution d’un conseil bourgeoisial séparé
+Art. 1841 Institution d’un conseil bourgeoisial séparé
 1
 Dans l’année de renouvellement des autorités communales, mais au plus tard
-six mois avant la date des élections, le cinquième des citoyens habiles à voter
-en matière bourgeoisiale (art. 13 al. 1 lit. b) peut déposer, au greffe municipal,
+le 1er mai de l’année électorale, le cinquième des citoyens habiles à voter en
+matière bourgeoisiale (art. 13 al. 1 lit. b) peut déposer, au greffe municipal,
 une requête demandant la création d'un conseil bourgeoisial séparé. La demande doit mentionner le nombre de conseillers bourgeoisiaux souhaité.
 2
-La votation a lieu au plus tard deux mois avant les élections et la majorité
-des votants décide si elle veut nommer un conseil bourgeoisial séparé.
+La votation a lieu au plus tard le 30 juin de cette même année et la majorité
+
+160.1
+- 38 des votants décide si elle veut nommer un conseil bourgeoisial séparé.
 3
 La séparation des deux conseils une fois acquise est maintenue jusqu'à décision contraire des citoyens bourgeois. La procédure des alinéas 1 et 2 est applicable.
 4
 Lors de la formation d'un conseil bourgeoisial, l'élection de celui-ci est organisée par le conseil municipal. Celui-ci assume la gestion des affaires bourgeoisiales jusqu’à l’entrée en fonction du conseil bourgeoisial fixée au premier jour de l’année qui suit son élection.
-Art. 185 Changement du nombre de conseillers
+Art. 1851 Changement du nombre de conseillers
 1
 Toute demande de changement dans le nombre des membres du conseil
 bourgeoisial peut être faite par le cinquième des citoyens habiles à voter en
 matière bourgeoisiale (art. 13 al. 1 lit. b) ou par le conseil bourgeoisial luimême. La demande doit préciser le nombre souhaité de membres du conseil
 bourgeoisial.
-
-160.1
-- 38 2
-
+2
 La demande des citoyens doit être présentée par écrit, au président de la
-bourgeoisie au cours de l'année de renouvellement des autorités bourgeoisiales, mais au plus tard six mois avant la date fixée pour l'élection. La demande
-du conseil bourgeoisial doit intervenir dans ce même délai.
+bourgeoisie au cours de l'année de renouvellement des autorités bourgeoisiales, mais au plus tard le 1er mai de l’année électorale. La demande du conseil
+bourgeoisial doit intervenir dans ce même délai.
 3
 Si les demandes sont reconnues régulières, elles sont soumises à
-l’approbation des citoyens bourgeois au plus tard deux mois avant les élections.
+l’approbation des citoyens bourgeois au plus tard le 30 juin de cette même
+année.
 4
 La convocation des citoyens bourgeois est annoncée en la forme ordinaire
 par une publication faite au moins 20 jours à l’avance.
 Art. 186 Modalités de vote
 L’article 171 est applicable.
-Art. 187 Election
+Art. 1871 Election
 1
-Le conseil bourgeoisial est élu le premier dimanche de décembre et entre en
-fonction le premier jour de l’année qui suit son élection.
+Le conseil bourgeoisial, élu chaque quatre ans, entre en fonction le premier
+jour de l’année qui suit son élection.
 2
 Le conseil bourgeoisial est élu soit selon le système proportionnel (art. 193 à
 198), soit selon le système majoritaire (art. 199 à 205) avec dépôt de listes
@@ -1862,24 +1883,24 @@ Art. 189 Obligation de fonctionner, démission
 Tout bourgeois domicilié dans la commune ne peut refuser, pendant quatre
 ans, la fonction de conseiller bourgeoisial, à moins qu'il n'ait des motifs légitimes d'exemption bien constatés. L’élu ne peut se prévaloir du nombre d'années de ses fonctions pour présenter sa démission avant l'expiration du terme
 pour lequel il a été élu.
-2
+
+160.1
+- 39 2
+
 Le département compétent peut, dans tous les cas, pour des motifs majeurs et
 dûment constatés, agréer la démission présentée.
 
 Section 3: Président et vice-président
-Art. 190 Election
+Art. 1901 Election
 1
-Le président et le vice-président de la bourgeoisie sont élus, chaque quatre
-ans, le troisième dimanche de décembre.
+Le président et le vice-président de la bourgeoisie, élus chaque quatre ans,
+entrent en fonction le premier jour de l’année qui suit leur élection.
 2
-Le président et le vice-président entrent en fonction le premier jour de
-l’année qui suit leur élection.
-3
 L’élection du président et du vice-président de la bourgeoisie a lieu selon le
 système majoritaire (art. 199 à 205) avec dépôt de listes obligatoire.
-
-160.1
-- 39 Art. 191 Eligibilité
+3
+Abrogé
+Art. 191 Eligibilité
 Sont éligibles à la fonction de président ou de vice-président de la bourgeoisie
 les membres du conseil bourgeoisial.
 Art. 192 Obligation de fonctionner, démission
@@ -1895,7 +1916,6 @@ représentation proportionnelle s’appliquent par analogie à l’élection du 
 général et des conseils communaux, dans les communes où ces élections se
 déroulent selon le système proportionnel.
 2
-
 En particulier sont applicables les dispositions régissant les signataires et les
 mandataires de listes (art. 142), les signatures multiples et leur retrait (art. 143
 et 144), le retrait de liste (art. 145), l’interdiction de l’apparentement (art.
@@ -1913,7 +1933,9 @@ remise des listes par voie postale ou par d’autres moyens (fax ou informatique
 2
 Ces plis sont transmis, non ouverts, au conseil concerné réuni en séance, au
 plus tard le lendemain. Les listes de candidats deviennent alors publiques et
-peuvent être consultées auprès du greffe communal intéressé.
+
+160.1
+- 40 peuvent être consultées auprès du greffe communal intéressé.
 3
 Le dépôt de la liste est signé par dix citoyens au moins, domiciliés dans la
 commune, au nom du parti ou du groupement politique, dans les communes
@@ -1924,9 +1946,7 @@ est considéré comme mandataire du parti.
 Chaque parti politique peut porter dans la liste un nombre de candidats égal
 au nombre de sièges à repourvoir; les candidats désignés en surplus, à la fin de
 la liste, sont retranchés d'office.
-
-160.1
-- 40 Art. 195 Candidatures forcées
+Art. 195 Candidatures forcées
 Un citoyen ne peut être contraint de figurer sur une liste d'un parti politique.
 Sur sa demande, il est rayé d'office de la liste.
 Art. 196 Candidatures multiples
@@ -1957,28 +1977,42 @@ Ces listes doivent porter en tête un numéro d'ordre, établi selon le rang de
 leur présentation.
 
 Section 2: Système majoritaire
-Art. 199 Majorité relative
+Art. 1991 Calcul de la majorité
 1
 L’élection au système majoritaire des conseils communaux, des présidents,
-des vice-présidents, des juges et vice-juges a lieu à la majorité relative.
-2
-Sont élus jusqu’à concurrence du nombre de sièges à repourvoir celui, respectivement ceux qui ont obtenu le plus grand nombre de suffrages. Si deux
-candidats élus obtiennent le même nombre de suffrages, le sort décide.
-Art. 200 Listes des candidats
-1
-L’élection au système majoritaire a lieu avec dépôt officiel de listes.
-2
-Les listes des candidats, avec ou sans dénomination, doivent être déposées au
-greffe communal:
-a) pour le conseil général, le conseil communal, le juge et le vice-juge, au plus
-tard le quatrième lundi qui précède l’ouverture du scrutin jusqu’à 18 heu-
+des vice-présidents, des juges et des vice-juges a lieu à la majorité absolue au
 
 160.1
-- 41 res;
-b) pour le président et le vice-président, le lundi qui suit l’élection du conseil
-communal à 18 heures au plus tard; les listes déposées doivent être signées
-par les candidats et affichées au pilier public au plus tard le lendemain.
+- 41 premier tour et à la majorité relative au second tour.
+2
+La majorité absolue est déterminée conformément à l’article 4 alinéa 1 de la
+présente loi. Elle est calculée séparément pour chaque candidat. Si le nombre
+de candidats qui ont obtenu la majorité absolue dépasse celui des mandats à
+repourvoir, ceux qui ont obtenu le plus grand nombre de voix sont élus.
 3
+Au second tour, sont élus jusqu’à concurrence du nombre de sièges à repourvoir celui, respectivement ceux qui ont obtenu le plus grand nombre de suffrages.
+4
+Si deux candidats élus obtiennent le même nombre de suffrages au premier
+ou au second tour, le sort décide.
+Art. 2001 Listes des candidats
+1
+L’élection au système majoritaire a lieu avec dépôt officiel de listes. Cellesci ne peuvent renfermer plus de candidats que de membres à élire.
+2
+Au premier tour, les listes des candidats, avec ou sans dénomination, doivent
+être déposées au greffe communal:
+a) pour le conseil communal, le juge et le vice-juge, au plus tard le quatrième
+lundi qui précède l’ouverture du scrutin jusqu’à 18 heures;
+b) pour le président et le vice-président, le lundi qui suit l’élection du conseil
+communal à 18 heures au plus tard.
+Les listes déposées doivent être signées préalablement par les candidats et
+affichées au pilier public au plus tard le lendemain.
+3
+Au second tour, les listes de candidats, avec ou sans dénomination, doivent
+être préalablement signées par les candidats et déposées au greffe communal
+le mardi qui suit le premier tour, à 18 heures au plus tard. Les listes déposées
+doivent être affichées au pilier public au plus tard le lendemain. De nouveaux
+candidats peuvent être proposés.
+4
 Pour le surplus, les articles 194 à 198 sont applicables.
 Art. 201 Expression du vote
 1
@@ -1999,7 +2033,10 @@ Le citoyen dispose d’autant de suffrages qu’il y a de sièges à repourvoir.
 les suffrages accordés à des personnes éligibles sont pris en compte.
 Art. 203 Epuration des votes
 1
-Si un bulletin porte plus de noms qu'il y a de candidats à élire, le bureau électoral biffe ceux qui sont de trop en commençant par les noms inscrits au verso
+Si un bulletin porte plus de noms qu'il y a de candidats à élire, le bureau élec-
+
+160.1
+- 42 toral biffe ceux qui sont de trop en commençant par les noms inscrits au verso
 du bulletin. La radiation s'opère de bas en haut.
 2
 Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau commence par biffer le dernier de la colonne de droite et continue en remontant
@@ -2015,82 +2052,105 @@ Si aucune liste n’a été déposée, les citoyens peuvent voter pour toute per
 2
 Sont élus jusqu’à concurrence du nombre de sièges à repourvoir celui, respectivement ceux qui ont obtenu le plus grand nombre de suffrages. Si deux
 candidats élus obtiennent le même nombre de suffrages, le sort décide.
-Art. 205
-Election tacite
+Art. 205 Election tacite
 1
 S'il n'y a qu'une seule liste déposée, tous les candidats de cette liste sont élus
 sans scrutin. Il en est de même si le nombre des candidats de toutes les listes
 est égal ou inférieur au nombre de sièges à repourvoir.
 2
-Lorsque le nombre de candidats est inférieur au nombre de sièges à repour-
-
-160.1
-- 42 voir, une élection complémentaire, au système majoritaire sans dépôt de listes,
+Lorsque le nombre de candidats est inférieur au nombre de sièges à repourvoir, une élection complémentaire, au système majoritaire sans dépôt de listes,
 a lieu à la date prévue pour le scrutin ordinaire. Sont élues les personnes ayant
 obtenu le plus grand nombre de suffrages (majorité relative). En cas d'égalité
 de voix, c'est le sort qui décide.
 
-Section 3: Changement de système
-Art. 206 Demande du système proportionnel
+Section 3: Changement de système électoral
+Art. 2061 Demande du système proportionnel
 1
-Un cinquième des citoyens peuvent demander que les élections subséquentes
-communales se déroulent selon le système de la représentation proportionnelle.
+Dans les communes de moins de 1’500 habitants, respectivement bourgeois
+domiciliés, un cinquième des citoyens peut demander un changement du sy stème d’élection.
 2
-Le système proportionnel est considéré comme acquis dès que la demande a
-été jugée régulière.
-Art. 207 Demande du système majoritaire
+Par habitants, il faut comprendre la population suisse de résidence au 31
+décembre précédent la demande.
+Art. 2071
+Abrogé
+Art. 2081 Procédure
 1
-Dans les communes ou les bourgeoisies où les dernières élections se sont
-déroulées selon le principe de la représentation proportionnelle, si le système
-majoritaire est demandé par le cinquième au moins des citoyens, le conseil
-communal consulte les citoyens au plus tard deux mois avant les élections.
-2
-Conformément à l’article 87 de la Constitution cantonale, le système majoritaire est adopté si l'assemblée le décide à la majorité des quatre cinquièmes.
-Art. 208 Procédure
-1
-Les demandes prévues aux articles 206 et 207 doivent être déposées, contre
-reçu, sous forme de pétition renfermant au moins le nom d’un mandataire et
-d’un suppléant, au greffe municipal ou bourgeoisial, dans l’année de renouvellement des autorités communales, mais au plus tard six mois avant la date des
-élections périodiques.
+La demande doit être déposée, contre reçu, sous forme de pétition renfermant
+au moins le nom d’un mandataire et d’un suppléant, au greffe municipal ou
+bourgeoisial, dans l’année de renouvellement des autorités communales, mais
+au plus tard le 1er mai de l’année électorale.
 2
 Les signatures ne peuvent plus être retirées après le dépôt de la pétition.
-3
+
+160.1
+- 43 3
+
 La demande est soumise au conseil communal qui décide si les conditions
 exigées par la loi ont été remplies et communique aussitôt sa décision au
 mandataire de la pétition ainsi qu’aux citoyens par affichage au pilier public.
+Art. 208bis1
+
+Décision
+
+1
+
+Si la demande de changement du système électoral est reconnue régulière par
+le conseil communal, celui-ci consulte les citoyens (vote à l’urne) au plus tard
+le 30 juin.
+2
+
+Conformément à l’article 87 de la Constitution cantonale, le changement de
+système est adopté si l'assemblée le décide à la majorité des bulletins valables.
 
 Chapitre 4: Cas particuliers, vacance et démission
-Art. 209 Vacance
+Art. 209
+
+Vacance
+
 1
+
 Il est pourvu, à bref délai, à toute vacance d’une fonction communale, à
 moins que le renouvellement intégral des autorités n’intervienne dans les six
 mois.
 2
+
 Dans la dernière année de la période administrative, le conseil communal
 peut renoncer à repourvoir une fonction si le remplacement nécessite un scrutin populaire. Le cinquième des citoyens peut toutefois demander
 l’organisation d’un tel scrutin.
-Art. 210 Elections de remplacement en système majoritaire
-1
-Les élections de remplacement, en système majoritaire, sont précédées d’un
+Art. 210
 
-160.1
-- 43 dépôt de liste obligatoire de candidature au greffe communal, au plus tard le
+Elections de remplacement en système majoritaire
+
+1
+
+Les élections de remplacement, en système majoritaire, sont précédées d’un
+dépôt de liste obligatoire de candidature au greffe communal, au plus tard le
 deuxième mardi qui précède l’élection à 18 heures.
 2
+
 Pour le surplus, les dispositions régissant l’élection au système majoritaire
 sont applicables.
-Art. 211 Elections de remplacement en système proportionnel
+Art. 211
+
+Elections de remplacement en système proportionnel
+
 1
+
 En système proportionnel le siège vacant reste acquis au parti politique auquel il a été attribué.
 2
+
 Le conseil communal proclame élu le premier candidat non élu de la liste de
 ce parti. A défaut de candidat supplémentaire, il impartit aux signataires de
 cette liste un délai de 20 jours pour présenter une candidature. Le candidat
 ainsi désigné est proclamé élu tacitement.
 3
+
 Si les signataires ne font pas usage de leur droit dans le délai imparti ou si
 une majorité d’entre eux ne peut se rallier à une candidature, une élection
 complémentaire a lieu selon l’article 210.
+
+160.1
+- 44 -
 
 Titre VIII: Actes préparatoires, procédure de recours et
 dispositions pénales
@@ -2115,9 +2175,7 @@ cantonale.
 2
 Le recours doit être déposé par lettre signature dans les trois jours qui suivent
 la découverte du motif, mais au plus tard le troisième jour dès la publication
-
-160.1
-- 44 des résultats (art. 87).
+des résultats (art. 87).
 3
 Le recours indique tous les faits et motifs à l'appui. Il doit être accompagné
 d'un dépôt de 500 francs, à peine de déchéance.
@@ -2134,7 +2192,9 @@ Lorsqu'une élection ou votation est annulée, le Conseil d'Etat fixe la date de
 nouvelles opérations et ordonne les mesures nécessaires à cet effet.
 3
 Les décisions du Conseil d'Etat rendues sur la base de l'article 215 alinéa 1
-de la présente loi peuvent faire l'objet d'un recours au Tribunal cantonal.
+
+160.1
+- 45 de la présente loi peuvent faire l'objet d'un recours au Tribunal cantonal.
 Art. 218 Renvoi
 Sous réserve des dispositions spéciales de la présente loi, les dispositions cantonales régissant la procédure et juridiction administratives sont applicables.
 Art. 219 Recours en matière fédérale
@@ -2154,30 +2214,26 @@ devoirs de fonction que leur imposent la présente loi et ses dispositions d'app
 Les procédures pénales administratives sont régies par la loi sur la procédure
 et juridiction administrative ainsi que par les dispositions du code de procédure pénale.
 
-160.1
-- 45 -
-
 Titre IX: Dispositions finales et transitoires
 Art. 222 Modification du droit en vigueur
 1
 La loi d’application de la loi fédérale sur les droits politiques est modifiée
 comme il suit:
-Art. 2
-Vote par correspondance
+Art. 2 Vote par correspondance
 1
 Au lieu de déposer personnellement son bulletin dans l’urne, le citoyen
 peut voter par correspondance dès qu'il a reçu le matériel de vote.
 2
 Les modalités du vote par correspondance sont réglées par la législation
 cantonale.
-Art. 4
-Envoi des bulletins et des textes
+Art. 4 Envoi des bulletins et des textes
 Les communes font parvenir à chaque citoyen de la commune, au plus tôt
 quatre semaines avant le jour de la votation mais au plus tard trois semaines avant cette date, les documents qui lui permettent d’exprimer valablement son vote (un bulletin de vote; une enveloppe de transmission; une
 enveloppe de vote; le cas échéant, la carte civique) ainsi que les textes
 soumis à la votation et les explications y relatives.
-Art. 5
-Ouverture des bureaux
+
+160.1
+- 46 Art. 5 Ouverture des bureaux
 1
 Les jours du scrutin (samedi et dimanche), les bureaux de vote sont ouverts pendant une heure au moins.
 2
@@ -2202,14 +2258,13 @@ Art. 223 Abrogation du droit en vigueur
 Sont abrogées la loi sur les élections et les votations du 17 mai 1972 et
 l’ordonnance fixant les modalités d’application du vote par correspondance du
 17 avril 1996.
-
-160.1
-- 46 Art. 224 Disposition transitoire
-Pendant un délai de trois ans dès l'entrée en vigueur de la présente loi,
-l'obligation de déposer l'acte d'origine ne vise pas les bourgeois domiciliés
-dans leur commune bourgeoisiale et pour lesquels aucun acte d'origine n'a été
-établi. A l’échéance de ce délai, seuls les citoyens qui ont déposé leur acte
-d'origine disposent du droit de vote.
+Art. 2241 Disposition transitoire
+1
+Pendant un délai de trois ans dès l'entrée en vigueur de la présente loi, l'obligation de déposer l'acte d'origine ne vise pas les bourgeois domiciliés dans
+leur commune bourgeoisiale et pour lesquels aucun acte d'origine n'a été établi. A l’échéance de ce délai, seuls les citoyens qui ont déposé leur acte d'origine disposent du droit de vote.
+2
+Les demandes de changement du système électoral déposées sous l’empire
+de l’ancien droit sont traitées conformément au nouveau droit.
 Art. 225 Entrée en vigueur
 1
 La présente loi est soumise à l’approbation de la Confédération.
@@ -2223,8 +2278,27 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le
 13 mai 2004.
 Le président du Grand Conseil: Patrice Clivaz
 Le chef du Service parlementaire: Claude Bumann
-1
 
-Entrée en vigueur le 1er janvier 2005
+160.1
+- 47 Intitulé et modifications
+L sur les droits politiques du 13 mai 2004
+1
+modification du 12 décembre 2007: a.: art. 207; n.:
+art. 164bis, 208bis; n.t.: art. 16, 17, 25, 26, 45, 55,
+56, 59, 73, 118, 127, 128, 164, 165, 167, 170, 172,
+175, 178, 184, 185, 187, 190, 199, 200, 206, 208, 224
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée en
+vigueur
+RO/VS 2004, 71
+1.1.2005
+
+BO No 51/2007
+
+1.4.2008
 
 Approuvé par la Chancellerie fédérale le 21 octobre 2004
+Les modifications du 12 décembre 2007 ont été approuvées par la Chancellerie fédérale le 20 mars 2008
