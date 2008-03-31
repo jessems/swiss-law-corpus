@@ -3,15 +3,42 @@ jurisdiction: "BL"
 number: "211.91"
 title: "Verordnung über das Fundwesen und das Verwertungswesen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/16056/de"
+version: "2008-04-01"
+source: "https://www.lexfind.ch/tolv/16058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3742"
 format: "pdf"
 ---
 
+1
+Erlasstitel
+
+Verordnung
+über das Fundwesen und das Verwertungswesen
+
+SGS-Nr.
+
 211.91
 
-1
+GS-Nr.
+
+36.0236
+
+Erlass-Datum
+
+17. Juli 2007
+
+In Kraft seit
+
+1. August 2007
+
+Inkrafttreten der
+letzten Änderung
+
+1. April 2008
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+211.91
 
 Verordnung
 über das Fundwesen und das Verwertungswesen
@@ -20,7 +47,7 @@ Vom 17. Juli 2007
 GS 36.0236
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 19841 , § 124 Absatz 2 des Gesetzes vom
+Kantonsverfassung vom 17. Mai 1984 1 , § 124 Absatz 2 des Gesetzes vom
 16. November 2006 2 über die Einführung des Zivilgesetzbuches (EG ZGB), § 2
 Absatz 3 des Einführungsgesetzes vom 19. September 1996 3 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG), § 33 Absatz 3 des Polizeigesetzes vom 28. November 1996 4 (PolG) sowie gestützt auf § 102 Absatz 3 des
 Gesetzes vom 3. Juni 1999 5 betreffend die Strafprozessordnung (StPO), beschliesst:
@@ -43,12 +70,27 @@ e. die Vernichtung und Entsorgung nicht verwertbarer Güter.
 Die Volkswirtschafts- und Sanitätsdirektion bezeichnet die Meldestelle für
 verlorene Tiere.
 
-211.91
+1
+2
+3
+4
+5
+
+GS 29.276, SGS 100
+GS 36.153, SGS 211
+GS 32.753, SGS 233
+GS 32.778, SGS 700
+GS 33.825, SGS 251
+
+81 - 1.9.2008
 
 2
 
+211.91
+
 §2
 Gemeinsame Datenbank der beteiligten Behörden
+1
 Die Betreibungs- und Konkursämter erfassen die Fahrnis und die Polizei die
 Fundsachen in einer gemeinsamen Datenbank, wenn sie diese dem Fundbüro
 oder Verwertungsdienst zur Aufbewahrung und Verwertung übergeben.
@@ -62,7 +104,24 @@ Güter in Verbindung stehenden Personendaten bekannt zu geben.
 Fundbüro und Verwertungsdienst bearbeiten die Geschäftsfälle betreffend
 Verwahrung und Verwertung der übergebenen Güter in der gemeinsamen Datenbank.
 
-1
+3
+
+211.91
+
+a. Kleingegenstände: 20 Fr. ;
+b. übrige Gegenstände: 100 Fr. ;
+c. Gegenstände mit mehr als 100 kg Gewicht oder mehr als 1 m 3 Volumen oder
+mit aufwändiger Lagerung: Zeitaufwand nach Stundenansatz gemäss Absatz 4.
+2
+
+Für die Verwahrung von sichergestellten, beschlagnahmten und eingezogenen
+Gütern werden folgende Gebühren erhoben:
+a. Zeitaufwand nach Stundenansatz gemäss Absatz 4;
+b. für Autos: gedeckter Platz 125 Fr. pro Monat, ungedeckter Platz 25 Fr. pro
+Monat;
+c. Lagerraum Kategorie A (Standardlagerraum, beheizt): 5.50 Fr. pro Ablagefach in der Grösse von 0,5 m 2 pro Monat;
+d. Lagerraum Kategorie B (Lagerhalle, unbeheizt): 100 Fr. pro m2 pro Jahr.
+3
 
 §3
 Verwertung und Entsorgung
@@ -91,60 +150,20 @@ Der freihändige Verkauf von Gütern an Mitarbeitende, die der Personalgesetzgeb
 2
 Dem Personal des Fundbüros und des Verwertungsdienstes ist der freihändige
 Erwerb von Gütern sowohl für sich selbst als auch für Dritte untersagt.
+
 1
 
 §5
 Gebühren
+1
 Im Fundwesen hat die Eigentümerin oder der Eigentümer oder die Finderin oder
 der Finder bei Aushändigung der Fundsache an sie oder ihn folgende Gebühren
-
-1
-
-1
-2
-3
-4
-5
-
-GS 29.276, SGS 100
-GS 36.153, SGS 211
-GS 32.753, SGS 233
-GS 32.778, SGS 700
-GS 33.825, SGS 251
-
-79 - 1.9.2007
-
+zu entrichten:
 1
 
 SR 281.1
 
-79 - 1.9.2007
-
-211.91
-
-4
-
-zu entrichten:
-a. Kleingegenstände: 20 Fr. ;
-b. übrige Gegenstände: 100 Fr. ;
-c. Gegenstände mit mehr als 100 kg Gewicht oder mehr als 1 m 3 Volumen oder
-mit aufwändiger Lagerung: Zeitaufwand nach Stundenansatz gemäss Absatz 4.
-
-2
-
-3
-
-2
-
-Für die Verwahrung von sichergestellten, beschlagnahmten und eingezogenen
-Gütern werden folgende Gebühren erhoben:
-a. Zeitaufwand nach Stundenansatz gemäss Absatz 4;
-b. für Autos: gedeckter Platz 125 Fr. pro Monat, ungedeckter Platz 25 Fr. pro
-Monat;
-c. Lagerraum Kategorie A (Standardlagerraum, beheizt): 5.50 Fr. pro Ablagefach in der Grösse von 0,5 m 2 pro Monat;
-d. Lagerraum Kategorie B (Lagerhalle, unbeheizt): 100 Fr. pro m 2 pro Jahr.
-
-3
+81 - 1.9.2008
 
 Für die Verwertung von sichergestellten, beschlagnahmten und eingezogenen
 Gütern wird eine Gebühr nach dem Zeitaufwand erhoben. Der Stundenansatz
@@ -164,6 +183,7 @@ Auslagen wie externe Verwahrung, Abklärungen, Expertisen oder andere
 Beanspruchung Externer werden zusätzlich in Rechnung gestellt.
 §6
 Fundsachen auf öffentlichem Boden
+1
 Fundsachen, die auf öffentlichem Boden verloren gehen, werden bei jedem
 Polizeiposten entgegengenommen.
 2
@@ -172,16 +192,30 @@ Die Polizei erfasst die Fundanzeige und die Verlustanzeige in der gemeinsamen Da
 Die Polizei übergibt unter Vorbehalt von Absatz 4 die Fundsachen dem Fundbüro zur Verwahrung und Verwertung.
 4
 Offensichtlich wertlose oder defekte Fundsachen entsorgt die Polizei.
+§7
+Herrenlose Fahrräder, Motorfahrräder und Motorräder
+Herrenlose Fahrräder, Motorfahrräder und Motorräder werden durch die Polizei
+eingesammelt und dem Fundbüro zur Verwahrung und Verwertung übergeben.
+2
+Nach Ablauf von drei Monaten seit der Verwahrung werden die herrenlosen
+Fahrräder, Motorfahrräder und Motorräder verwertet, sofern sich keine Eigentü-
+
 1
+
+81 - 1.9.2008
+
+4
 
 211.91
 
-Nach Ablauf von drei Monaten seit der Verwahrung werden die herrenlosen
-Fahrräder, Motorfahrräder und Motorräder verwertet, sofern sich keine Eigentümerin oder kein Eigentümer meldet.
-3
+merin oder kein Eigentümer meldet.
 Der Erlös verfällt der Staatskasse.
+
+3
+
 §8
 Fundsachen in öffentlichen Gebäuden oder Anstalten
+1
 Fundsachen, die in öffentlichen Gebäuden oder Anstalten verloren gehen,
 werden durch deren Hausherrin oder Hausherr bzw. Nutzerin oder Nutzer verwahrt und der Finderin oder dem Finder ausgehändigt.
 2
@@ -195,8 +229,6 @@ Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die
 Fundsache verwertet.
 5
 Der Erlös verfällt der Staatskasse.
-1
-
 §9
 Fundsachen in öffentlichen Verkehrsbetrieben
 Fundsachen, die in öffentliche Verkehrsbetrieben verloren gehen, werden durch
@@ -212,53 +244,38 @@ Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die
 Fundsache verwertet.
 5
 Die Justiz-, Polizei- und Militärdirektion schliesst mit den öffentlichen Verkehrsbetrieben Leistungsvereinbarungen ab.
-
 1
-
-§7
-Herrenlose Fahrräder, Motorfahrräder und Motorräder
-1
-Herrenlose Fahrräder, Motorfahrräder und Motorräder werden durch die Polizei
-eingesammelt und dem Fundbüro zur Verwahrung und Verwertung übergeben.
 
 § 10
 Herausgabe der Fundsache an Eigentümerin oder Eigentümer
 Das Fundbüro veröffentlicht die Fundsachen im Internet in anonymisierter
 Form. Es können Suchanfragen im Internet durchgeführt werden.
 2
-Wer eine Fundsache als Eigentümerin oder Eigentümer beansprucht, hat sich
+W er eine Fundsache als Eigentümerin oder Eigentümer beansprucht, hat sich
 beim Fundbüro durch eine genaue Beschreibung der Sache und der Umstände
 des Verlustes auszuweisen.
 3
 Ist der Nachweis gemäss Absatz 2 erbracht, wird die Fundsache der Ansprecherin oder dem Ansprecher ausgehändigt, nachdem diese oder dieser den
-
-79 - 1.9.2007
-
-79 - 1.9.2007
-
-1
-
-211.91
-
-6
-
-Finderlohn von in der Regel 10% des Wertes der Fundsache, die Auslagen sowie
+Finderlohn von in der Regel 10% des W ertes der Fundsache, die Auslagen sowie
 die Gebühren ersetzt hat.
 4
 Erachtet das Fundbüro den Nachweis gemäss Absatz 2 für nicht erbracht,
-erlässt es eine Verfügung.
+1
+
+81 - 1.9.2008
+
 5
+
+211.91
+
+erlässt es eine Verfügung.
 Ist die Eigentümerin oder der Eigentümer dem Fundbüro bekannt, hat sie oder
 er die Fundsache innert drei Monaten abzuholen. Bei Nichtabholung innert dieser
 Frist wird die Fundsache verwertet.
 
-4
+5
 
 § 11
-
-§ 13
-
-5
 
 Herausgabe der Fundsache an Finderin oder Finder,
 Verwertung
@@ -267,8 +284,11 @@ Meldet sich keine Ansprecherin oder kein Ansprecher nach Ablauf eines Jahres
 seit der Verwahrung, wird die Fundsache der Finderin oder dem Finder ausgehändigt.
 2
 Die Finderin oder der Finder wird verpflichtet, den Fundgegenstand der Eigentümerin oder dem Eigentümer während weiterer vier Jahre zur Verfügung zu
-halten.Will sie oder er diese Verpflichtung nicht eingehen oder meldet sie oder er
+halten.W ill sie oder er diese Verpflichtung nicht eingehen oder meldet sie oder er
 sich nicht, wird die Fundsache verwertet.
+2 bis
+Die Finderin oder der Finder, die oder der nach Ablauf eines Jahres den
+Fundgegenstand nicht übernimmt, ist ausdrücklich darauf aufmerksam zu machen, dass sie oder er dadurch auf den Fundgegenstand oder aber den Verwertungserlös verzichtet.1
 3
 Erfordert die Fundsache einen kostspieligen Unterhalt oder ist sie raschem
 Verderben ausgesetzt, wird sie mit Genehmigung der Justiz-, Polizei- und Militärdirektion vorzeitig verwertet.
@@ -278,11 +298,10 @@ Nachweis für ihren Anspruch erbringt, wird dieser der Erlös nach Abzug des
 Finderlohns und der Auslagen der Finderin oder des Finders sowie der Gebühren
 und Auslagen ausgehändigt.
 5
-Meldet sich innert weiterer vier Jahre nach der Verwertung keine Ansprecherin
-oder kein Ansprecher, wird der Finderin oder dem Finder der Erlös nach Abzug
-der Gebühren und Auslagen ausgehändigt.
+...2
 6
-.Nach Ablauf der Frist gemäss Absatz 5 verfällt der Erlös der Staatskasse.
+Nach Ablauf von fünf Jahren seit der Bekanntmachung oder Anzeige an die
+Eigentümerin oder den Eigentümer verfällt der Erlös der Staatskasse.3
 7
 Nicht verwertbare Fundsachen, die weder der Finderin oder dem Finder noch
 der Ansprecherin oder dem Ansprecher ausgehändigt werden können, werden
@@ -297,18 +316,31 @@ Verwertungsdienst zur Verwahrung und Verwertung übergeben, in der gemeinsamen D
 2
 Das Betreibungs- und das Konkursamt übergeben dem Verwertungsdienst die
 Fahrnis zur Verwahrung und Verwertung.
+1
+2
 3
-Über Verwahrung und Verwertung entscheiden das Betreibungs- und das
-Konkursamt.
-79 - 1.9.2007
+
+Ergänzung vom 4. März 2008 (GS 36.537), in Kraft seit 1. April 2008.
+Aufgehoben am 4. März 2008 (GS 36.537), mit Wirkung ab 1. April 2008.
+Fassung vom 4. März 2008 (GS 36.537), in Kraft seit 1. April 2008.
+
+81 - 1.9.2008
+
+6
 
 211.91
 
-Wird der Verwahrungsauftrag vom Betreibungs- und Konkursamt zurückgezogen, erstellt der Verwertungsdienst die Abrechnung und händigt die Fahrnis nach
+3
+
+Über Verwahrung und Verwertung entscheiden das Betreibungs- und das
+Konkursamt.
+4
+W ird der Verwahrungsauftrag vom Betreibungs- und Konkursamt zurückgezogen, erstellt der Verwertungsdienst die Abrechnung und händigt die Fahrnis nach
 Bezahlung der Gebühren und Auslagen direkt der Schuldnerin oder dem Schuldner aus.
 5
 Nach Durchführung der Verwertung erstellt der Verwertungsdienst die Abrechnung und händigt den Erlös nach Abzug der Gebühren und Auslagen dem
 zuständigen Betreibungs- oder Konkursamt aus.
+§ 13
 
 Verwahrung, Verwertung und Entsorgung von sichergestellten
 Sachen
@@ -319,8 +351,8 @@ gemäss § 2.
 Die Polizei übergibt dem Verwertungsdienst unter Vorbehalt der Absätze 3 und
 4 die sichergestellten Sachen zur Verwahrung, Verwertung und Entsorgung.
 3
-Sichergestellte Geldmittel und börsenkotierte Wertpapiere werden durch die
-Polizei vereinnahmt. Sichergestellte Betäubungsmittel, Waffen und Waffenbestandteile, pyrotechnische Gegenstände, Sprengstoffe, gefährliche Stoffe
+Sichergestellte Geldmittel und börsenkotierte W ertpapiere werden durch die
+Polizei vereinnahmt. Sichergestellte Betäubungsmittel, W affen und Waffenbestandteile, pyrotechnische Gegenstände, Sprengstoffe, gefährliche Stoffe
 sowie spurentragende Beweismittel werden durch die Polizei verwahrt und
 vernichtet.
 4
@@ -329,18 +361,18 @@ Offensichtlich wertlose Sachen entsorgt die Polizei.
 Über die Verwertung, Entsorgung und Herausgabe der sichergestellten Sachen
 entscheidet die Polizei.
 6
-Wenn die sichergestellte Sache schneller Wertverminderung ausgesetzt ist
+W enn die sichergestellte Sache schneller W ertverminderung ausgesetzt ist
 oder die Aufbewahrung mit unverhältnismässig hohen Kosten verbunden ist oder
 die Verjährungsfrist abgelaufen ist, kann der Verwertungsdienst mit Genehmigung der Polizei die Sachen verwerten.
 7
-Wird der Verwahrungsauftrag durch die Polizei aufgehoben, erstellt der Verwertungsdienst die Abrechnung und händigt die sicherstellten Sachen nach
+W ird der Verwahrungsauftrag durch die Polizei aufgehoben, erstellt der Verwertungsdienst die Abrechnung und händigt die sicherstellten Sachen nach
 Bezahlung der Gebühren und Auslagen direkt der berechtigten Person aus.
 8
 Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren
 und Auslagen der Polizei ausgehändigt, die über die Herausgabe oder über die
 Überweisung an die Staatskasse entscheidet.
 9
-Wird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
+W ird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
 Auslagen der Polizei in Rechnung gestellt.
 § 14
 
@@ -351,16 +383,16 @@ Die Verfahrensleitung erfasst die beschlagnahmten oder eingezogenen Güter
 in der gemeinsamen Datenbank gemäss § 2.
 2
 Die Verfahrensleitung übergibt dem Verwertungsdienst die beschlagnahmten
-oder eingezogenen Güter unter Vorbehalt der Absätze 3 und 4 zur Verwahrung,
-79 - 1.9.2007
-
-211.91
+81 - 1.9.2008
 
 7
 
+211.91
+
+oder eingezogenen Güter unter Vorbehalt der Absätze 3 und 4 zur Verwahrung,
 Verwertung und Entsorgung.
 3
-Beschlagnahmte und eingezogene Geldmittel und börsenkotierte Wertpapiere
+Beschlagnahmte und eingezogene Geldmittel und börsenkotierte W ertpapiere
 werden durch die Verfahrensleitung vereinnahmt. Beschlagnahmte und eingezogene Betäubungsmittel, Waffen und Waffenbestandteile, Sprengstoffe, pyrotechnische Gegenstände, gefährliche Stoffe sowie spurentragende Beweismittel
 werden im Auftrag der Verfahrensleitung durch die Polizei verwahrt und entsorgt.
 4
@@ -372,7 +404,7 @@ Droht die Zerstörung oder die erhebliche Entwertung der beschlagnahmten oder
 eingezogenen Güter oder ist die Verjährungsfrist abgelaufen, werden sie mit
 Genehmigung der Verfahrensleitung verwertet.
 7
-Wird der Verwahrungsauftrag von der Verfahrensleitung aufgehoben, erstellt
+W ird der Verwahrungsauftrag von der Verfahrensleitung aufgehoben, erstellt
 der Verwertungsdienst die Abrechnung und händigt die beschlagnahmten oder
 eingezogenen Sachen nach Bezahlung der Gebühren und Auslagen direkt der
 berechtigten Person aus.
@@ -381,14 +413,8 @@ Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren
 und Auslagen der Verfahrensleitung ausgehändigt, die über die Herausgabe oder
 über die Überweisung an die Staatskasse entscheidet.
 9
-Wird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
+W ird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
 Auslagen der Verfahrensleitung in Rechnung gestellt.
-
-8
-§ 18
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2007 in Kraft.
-
 § 15
 
 Änderung der Dienstordnung des Generalsekretariates der
@@ -415,8 +441,13 @@ weiteren Verfügung übergeben.
 GS 33.1454, SGS 145.12
 GS 36.242
 
-79 - 1.9.2007
+81 - 1.9.2008
 
-79 - 1.9.2007
+8
+§ 18
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2007 in Kraft.
+
+81 - 1.9.2008
 
 211.91
