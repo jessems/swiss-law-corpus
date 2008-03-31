@@ -4,8 +4,8 @@ sr: "817.025.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/814"
 title: "Verordnung des EDI vom 23. November 2005 über den Vollzug der Lebensmittelgesetzgebung"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20070101-de-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20080401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.025.21
 
-vom 23. November 2005 (Stand am 12. Dezember 2006)
+vom 23. November 2005 (Stand am 1. April 2008)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 59 Absatz 2, 66 und 70 der Lebensmittel- und
@@ -27,8 +27,7 @@ Art. 1
 
 a.
 
-die Ausbildung und Prüfung der Personen, die mit dem Vollzug der
-Lebensmittelgesetzgebung betraut sind;
+die Ausbildung und Prüfung der Personen, die mit dem Vollzug der Lebensmittelgesetzgebung betraut sind;
 
 b.
 
@@ -53,11 +52,6 @@ c.
 Verordnung vom 20. April 19885 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten;
 
-d.
-
-Verordnung vom 1. März 19956 über die Ausbildung der Kontrollorgane für
-die Fleischhygiene.
-
 AS 2005 6555
 1
 SR 817.02
@@ -69,15 +63,22 @@ SR 916.020
 4
 SR 817.190
 5
-SR 916.443.11
-6
-SR 817.191.54
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
+Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
+1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104,
+2007 1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe heute:
+die V vom 18. April 2007 (SR 916.443.10).
 
 1
 
 817.025.21
+d.
 
 Lebensmittel und Gebrauchsgegenstände
+
+Verordnung vom 1. März 19956 über die Ausbildung der Kontrollorgane für
+die Fleischhygiene.
 
 2. Titel: Ausbildung und Prüfung von Vollzugspersonen
 1. Kapitel: Voraussetzung für eine amtliche Tätigkeit
@@ -124,12 +125,21 @@ Fachgebiete
 1 Die theoretische Vorbildung muss in folgenden Fachgebieten nachgewiesen wer-
 
 den:
+a.
+
+6
 
 2
 
-a.
-
 anorganische Chemie;
+
+[AS 1995 1744, 2005 5493 Anhang Ziff. II 1. AS 2007 561 Art. 21]. Siehe heute: die V
+vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen
+Veterinärdienst (SR 916.402).
+
+Vollzug der Lebensmittelgesetzgebung
+
+817.025.21
 
 b.
 
@@ -151,10 +161,6 @@ f.
 
 Hydrogeologie.
 
-Vollzug der Lebensmittelgesetzgebung
-
-817.025.21
-
 2 An Stelle einer Prüfung in Pflanzenphysiologie kann eine Prüfung in Biochemie in
 
 Verbindung mit dem Besuch einer Vorlesung in Pflanzenphysiologie nachgewiesen
@@ -168,8 +174,7 @@ Nachweis
 a.
 
 ein Diplom einer philosophisch-naturwissenschaftlichen Fakultät einer
-schweizerischen Universität in Chemie, Biochemie oder in allgemeinen
-Naturwissenschaften mit Chemie oder Biochemie als Prüfungsfach;
+schweizerischen Universität in Chemie, Biochemie oder in allgemeinen Naturwissenschaften mit Chemie oder Biochemie als Prüfungsfach;
 
 b.
 
@@ -211,13 +216,6 @@ b.8 für nicht bestandene Fachprüfungen nach Artikel 4.
 
 Leitende Ausschuss bestimmt im Einzelfall, in welchen Fachgebieten die
 Inhaberin oder der Inhaber eines anderen Studienabschlusses oder eines ausländischen Hochschuldiploms Ergänzungsprüfungen ablegen muss.
-Art. 7
-
-Anmeldung und Zulassung zu Ergänzungsprüfungen
-
-1 Wer eine Ergänzungsprüfung ablegen muss, meldet sich schriftlich beim Bundes-
-
-amt für Gesundheit (BAG) an.
 
 7
 8
@@ -230,9 +228,15 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 3
 
 817.025.21
+Art. 7
 
 Lebensmittel und Gebrauchsgegenstände
 
+Anmeldung und Zulassung zu Ergänzungsprüfungen
+
+1 Wer eine Ergänzungsprüfung ablegen muss, meldet sich schriftlich beim Bundes-
+
+amt für Gesundheit (BAG) an.
 2 Der Anmeldung beizulegen ist das Hochschuldiplom oder der Ausweis über das
 
 bestandene Staatsexamen, den anderen Studienabschluss oder den ausländischen
@@ -299,8 +303,7 @@ besuchen:
 a.
 
 Vorlesungen:
-1. Lebensmittelchemie, einschliesslich Warenkunde, Technologie und
-Ernährung,
+1. Lebensmittelchemie, einschliesslich Warenkunde, Technologie und Ernährung,
 2. Lebensmitteltoxikologie,
 3. Lebensmittelmikrobiologie,
 4. Lebensmittel- und Verwaltungsrecht;
@@ -546,8 +549,7 @@ Er übt die Aufsicht über die Prüfungen aus.
 
 d.
 
-Er entscheidet in Zweifelsfällen über das Bestehen von Prüfungen und
-erlässt bei nicht bestandenen Prüfungen eine Verfügung.
+Er entscheidet in Zweifelsfällen über das Bestehen von Prüfungen und erlässt bei nicht bestandenen Prüfungen eine Verfügung.
 
 e.
 
@@ -958,8 +960,7 @@ Er übt die Aufsicht über die Prüfungen aus.
 
 c.
 
-Er entscheidet in Zweifelsfällen über das Bestehen von Prüfungen und
-erlässt bei nicht bestandenen Prüfungen eine Verfügung.
+Er entscheidet in Zweifelsfällen über das Bestehen von Prüfungen und erlässt bei nicht bestandenen Prüfungen eine Verfügung.
 
 d.
 
@@ -1077,8 +1078,7 @@ die eidgenössischen und kantonalen Vorschriften der Lebensmittelgesetzgebung;
 
 b.
 
-Warenkunde und Lebensmitteltechnologie (mindestens in Bezug auf
-Lebensmittelverarbeitung, Konditorei- und Backwaren, Milch und Milchprodukte, Fleisch und Fleischerzeugnisse);
+Warenkunde und Lebensmitteltechnologie (mindestens in Bezug auf Lebensmittelverarbeitung, Konditorei- und Backwaren, Milch und Milchprodukte, Fleisch und Fleischerzeugnisse);
 
 c.
 
@@ -1303,16 +1303,13 @@ Art. 55
 
 Meldewesen
 
-Die Vollzugsbehörden melden dem BAG die von ihnen vorgenommenen Beanstandungen, wenn:
+Die Vollzugsbehörden melden dem BAG die von ihnen vorgenommenen Beanstandungen sowie die ihnen nach Artikel 54 LGV gemeldeten Fälle, wenn:15
 a.
 
 eine akute Gesundheitsgefährdung besteht; oder
 
-b.
-
-die beanstandeten Lebensmittel oder Gebrauchsgegenstände an eine unbestimmte Zahl von Konsumentinnen und Konsumenten abgegeben worden
-sind und die Bevölkerung mehrerer Kantone gefährdet ist.
-
+b.16 die betreffenden Lebensmittel oder Gebrauchsgegenstände an eine unbestimmte Zahl von Konsumentinnen und Konsumenten abgegeben worden
+sind und die Bevölkerung mehrerer Kantone oder im Ausland dadurch gefährdet worden ist oder gefährdet werden könnte.
 Art. 56
 
 Evaluation
@@ -1326,6 +1323,8 @@ Art. 57
 1 Die amtliche Kontrolle im Inland umfasst namentlich folgende Tätigkeiten:
 
 15
+16
+17
 
 18
 
@@ -1338,24 +1337,27 @@ b.
 Inspektion:
 1. der Lebensmittelbetriebe, einschliesslich ihrer Umgebung, Räumlichkeiten, Büros, Einrichtungen, Anlagen, ihres Maschinenparks und ihres
 Transportsystems,
-2.15 der Ausgangsprodukte, Zutaten, Verarbeitungshilfsstoffe und anderer
+2.17 der Ausgangsprodukte, Zutaten, Verarbeitungshilfsstoffe und anderer
 Produkte, die bei der Zubereitung und Herstellung von Lebensmitteln
 verwendet werden,
 3. der Rohstoffe, Zwischenprodukte, Halbfabrikate und Endprodukte,
 4. der Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen,
-5. der Produkte und Verfahren zur Reinigung und zum Unterhalt sowie
-der Mittel zur Bekämpfung von Schädlingen und Ungeziefer,
 
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1181).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1181).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5151).
 
 Vollzug der Lebensmittelgesetzgebung
 
+5.
 6.
 7.
 
 817.025.21
 
+der Produkte und Verfahren zur Reinigung und zum Unterhalt sowie
+der Mittel zur Bekämpfung von Schädlingen und Ungeziefer,
 der Kennzeichnung und der Aufmachung von Lebensmitteln und
 Gebrauchsgegenständen,
 der Werbung für Lebensmittel und Gebrauchsgegenstände;
@@ -1387,8 +1389,7 @@ Werte;
 
 h.
 
-Kontrollen mit eigenen Geräten zur Nachprüfung von Messungen der
-Lebensmittelbetriebe;
+Kontrollen mit eigenen Geräten zur Nachprüfung von Messungen der Lebensmittelbetriebe;
 
 i.
 
@@ -1410,7 +1411,7 @@ b.
 
 sorgfältige Beobachtung eines Lebensmittelbetriebs (Überwachung).
 
-Art 57a16
+Art 57a18
 
 Epidemiologische Abklärung lebensmittelbedingter
 Krankheitsausbrüche
@@ -1419,7 +1420,7 @@ Krankheitsausbrüche
 
 allen erkannten lebensmittelbedingten Krankheitsausbrüchen angemessene mikrobiologische und epidemiologische Abklärungen durch.
 
-16
+18
 
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5151).
@@ -1460,8 +1461,7 @@ Bewilligungsgesuch
 1 Ein Betrieb, der nach Artikel 13 LGV eine Betriebsbewilligung benötigt, muss bei
 
 der zuständigen kantonalen Vollzugsbehörde ein Bewilligungsgesuch einreichen. In
-diesem ist zu dokumentieren, wie die Gesuchstellerin die Artikel 49–55 LGV
-umsetzt.
+diesem ist zu dokumentieren, wie die Gesuchstellerin die Artikel 49–55 LGV umsetzt.
 2 Vor dem Entscheid über die Bewilligung wird der Betrieb von der zuständigen
 
 kantonalen Vollzugsbehörde an Ort und Stelle inspiziert. Diese erteilt die Bewilligung, wenn die für die betreffende Tätigkeit massgebenden lebensmittelrechtlichen
@@ -1540,11 +1540,11 @@ Die HACCP-gestützten Verfahren sind darauf hin zu überprüfen, ob sie kontinui
 achten, dass die Lebensmittel tierischer Herkunft:
 a.
 
-den in der Hygieneverordnung des EDI vom 23. November 200517 festgelegten mikrobiologischen Kriterien entsprechen;
+den in der Hygieneverordnung des EDI vom 23. November 200519 festgelegten mikrobiologischen Kriterien entsprechen;
 
 b.
 
-mit den in der Fremd- und Inhaltsstoffverordnung vom 26. Juni 199518 festgelegten Vorschriften im Einklang stehen und keine verbotenen Stoffe enthalten; und
+mit den in der Fremd- und Inhaltsstoffverordnung vom 26. Juni 199520 festgelegten Vorschriften im Einklang stehen und keine verbotenen Stoffe enthalten; und
 
 c.
 
@@ -1558,8 +1558,8 @@ Vorzunehmende Kontrollen
 
 Die amtlichen Kontrollen müssen mindestens umfassen:
 a.
-17
-18
+19
+20
 
 eine systematische Dokumentenprüfung;
 SR 817.024.1
@@ -1606,10 +1606,9 @@ Lebensmittelgesetzgebung entsprechen.
 3 Die Warenprüfung hat unter geeigneten Bedingungen an einem Ort zu erfolgen, an
 
 dem die erforderlichen Kontrolleinrichtungen zur Verfügung stehen und die Untersuchungen ordnungsgemäss durchgeführt, eine dem Risikomanagement angemessene Zahl von Proben entnommen und Lebensmittel hygienisch einwandfrei gehandhabt werden können.
-4 Mit
+4 Mit Proben ist so umzugehen, dass ihre rechtliche und analytische Validität ge-
 
-Proben ist so umzugehen, dass ihre rechtliche und analytische Validität
-gewährleistet ist.
+währleistet ist.
 Art. 66
 
 Kontrolltätigkeiten bei der Einfuhr von Lebensmitteln
@@ -1657,15 +1656,15 @@ der zollrechtlich anmeldepflichtigen Person oder der Importeurin oder dem Import
 3 Werden Waren durch die kantonale Vollzugsbehörde beanstandet, so kann diese
 
 die Gebühren nach Artikel 45 Absatz 2 Buchstabe c des Lebensmittelgesetzes vom
-9. Oktober 199219 (LMG) direkt bei der Importeurin oder dem Importeur erheben.
+9. Oktober 199221 (LMG) direkt bei der Importeurin oder dem Importeur erheben.
 Art. 69
 
 Massnahmen
 
 1 Die Zollämter können:
 
-19
-20
+21
+22
 
 a.
 
@@ -1689,7 +1688,7 @@ oder
 
 d.
 
-im Auftrag der zuständigen kantonalen Vollzugsbehörde weitere Massnahmen nach Artikel 28 LMG20 ergreifen.
+im Auftrag der zuständigen kantonalen Vollzugsbehörde weitere Massnahmen nach Artikel 28 LMG22 ergreifen.
 
 SR 817.0
 SR 817.0
@@ -1742,7 +1741,7 @@ Amtliche Bescheinigungen
 
 1 Die zuständige kantonale Vollzugsbehörde überprüft und bescheinigt auf Verlan-
 
-gen:
+gen, dass:23
 a.
 
 die Anforderungen des Bestimmungslandes eingehalten werden;
@@ -1750,28 +1749,41 @@ die Anforderungen des Bestimmungslandes eingehalten werden;
 b.
 
 die zur Ausfuhr bestimmten Waren zum Genuss und Gebrauch geeignet
-sind.21
+sind;
 
-2 Sie kann die Bescheinigung davon abhängig machen, dass ihr die massgebenden
+c.24 ein Lebensmittelbetrieb ihrer Kontrolle untersteht.25
+2 Sie kann die Bescheinigung nach Absatz 1 Buchstabe a oder b davon abhängig
 
-gesetzlichen Vorschriften des Bestimmungslandes für die betreffenden Waren
-vorgelegt werden.
+machen, dass ihr vorgelegt werden:
+a.
+
+23
+24
+25
+
+24
+
+die massgebenden gesetzlichen Vorschriften des Bestimmungslandes für die
+betreffenden Waren; oder
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1181).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1181).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5151).
+
+Vollzug der Lebensmittelgesetzgebung
+
+b.
+
+817.025.21
+
+ein Gutachten oder ein durch eine akkreditierte Stelle ausgestellter Analysebericht.26
+
 Art. 74
 
 Ausfuhrkontrolle
 
 Für die Ausfuhrkontrolle gelten die Artikel 67 und 69 Absätze 1 Buchstabe a und 2
 sinngemäss.
-21
-
-24
-
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5151).
-
-Vollzug der Lebensmittelgesetzgebung
-
-817.025.21
 
 4. Titel: Probenerhebung und Analyseverfahren
 1. Kapitel: Probenerhebung
@@ -1798,7 +1810,7 @@ Vorgehen
 1 Das Erheben, Verpacken und Transportieren der Proben richtet sich nach dem
 
 Untersuchungsziel.
-2 Das Kontrollorgan geht nach dem Schweizerischen Lebensmittelbuch22 oder nach
+2 Das Kontrollorgan geht nach dem Schweizerischen Lebensmittelbuch27 oder nach
 
 den Richtlinien des zuständigen Bundesamtes vor.
 3 Fehlen
@@ -1813,6 +1825,20 @@ Art. 78
 Probenahme
 
 1 Von einer Ware wird in der Regel eine Einzelprobe genommen.
+
+26
+27
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1181).
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
+3003 Bern.
+
+25
+
+817.025.21
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Die Probemenge wird so bemessen, dass sie nicht nur für die vorgesehene Unter-
 
 suchung, sondern auch für allfällige Nachprüfungen ausreicht.
@@ -1823,18 +1849,6 @@ sie nicht die zur Untersuchung nötige Menge, so können mehrere Einheiten genom
 
 Ist dies wegen der Warenbeschaffenheit nicht möglich, so werden Teilproben an
 verschiedenen Stellen genommen. Die Durchmischung und die Entnahme in Teilproben können unterbleiben, wenn sie für die Untersuchung nicht zweckmässig sind.
-
-22
-
-In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
-3003 Bern.
-
-25
-
-817.025.21
-
-Lebensmittel und Gebrauchsgegenstände
-
 5 Die Proben sind so zu handhaben und zu kennzeichnen, dass ihre rechtliche und
 
 analytische Validität gewährleistet ist.
@@ -1847,7 +1861,7 @@ a.
 
 der Verdacht besteht, dass das Warenlos ganz oder teilweise den Anforderungen der Lebensmittelgesetzgebung nicht entspricht;
 
-b.23 das Untersuchungsziel mit einer Einzelprobe nicht erreicht werden kann.
+b.28 das Untersuchungsziel mit einer Einzelprobe nicht erreicht werden kann.
 Art. 80
 
 Abfüllung und Verpackung
@@ -1862,11 +1876,18 @@ Jede Probe wird sogleich nach ihrer Entnahme eindeutig und unverwechselbar
 gekennzeichnet.
 Art. 82
 
-Probenerhebungsrapport24
+Probenerhebungsrapport29
 
 1 Bei jeder Probenahme wird ein Probenerhebungsrapport mit den folgenden Anga-
 
-ben erstellt:25
+ben erstellt:30
+
+28
+29
+30
+
+26
+
 a.
 
 genaue Bezeichnung und Adresse der Warenbesitzerin oder des Warenbesitzers;
@@ -1878,6 +1899,16 @@ Sach- und allfällige Phantasiebezeichnung der Ware;
 c.
 
 Ort, Datum und Zeit der Probenahme;
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5151).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5151).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5151).
+
+Vollzug der Lebensmittelgesetzgebung
+
+817.025.21
 
 d.
 
@@ -1900,23 +1931,6 @@ h.
 Grund für die Probenahme.
 
 2 Ferner werden, soweit vorhanden, vermerkt:
-
-23
-24
-25
-
-26
-
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5151).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5151).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5151).
-
-Vollzug der Lebensmittelgesetzgebung
-
-817.025.21
 
 a.
 
@@ -1944,18 +1958,18 @@ allfällige die Ware betreffende Anpreisungen.
 
 besondere Probenahmen wie z. B. für Wasserproben können vereinfachte
 Probenerhebungsrapporte erstellt werden. Bei der Entnahme mehrerer Proben am
-selben Ort (z. B. Sammelstellen, Lagerhäuser, Grossverteiler) können Sammelrapporte erstellt werden.26
+selben Ort (z. B. Sammelstellen, Lagerhäuser, Grossverteiler) können Sammelrapporte erstellt werden.31
 
 4 Das Kontrollorgan und, falls anwesend, die Warenbesitzerin, der Warenbesitzer
 
-oder ihre Vertretung unterzeichnen den Probenerhebungsrapport.27
+oder ihre Vertretung unterzeichnen den Probenerhebungsrapport.32
 5 Das Kontrollorgan bescheinigt mit seiner Unterschrift, dass die Probe vorschrifts-
 
-gemäss genommen worden ist, keine Verwechslung stattgefunden hat und der Probenerhebungsrapport den Tatsachen entspricht.28
+gemäss genommen worden ist, keine Verwechslung stattgefunden hat und der Probenerhebungsrapport den Tatsachen entspricht.33
 6 Die Warenbesitzerin, der Warenbesitzer oder ihre Vertretung bestätigt mit der
 Unterschrift die Richtigkeit des Probenerhebungsrapportes. Verweigert sie oder er
 die Unterschrift, so hält das Kontrollorgan die Verweigerung und eine allfällige
-Begründung im Probenerhebungsrapport fest.29
+Begründung im Probenerhebungsrapport fest.34
 
 Art. 83
 
@@ -1969,24 +1983,12 @@ Veränderungen der Proben nicht auf andere Weise ausgeschlossen werden können.
 2 Werden mehrere Proben genommen, so kann die Sammelpackung (Kiste, Korb
 
 usw.) verschnürt und versiegelt oder plombiert werden.
-Art. 8430
 
-Empfangsbescheinigung
+31
+32
+33
+34
 
-1 Das Kontrollorgan übergibt der Warenbesitzerin, dem Warenbesitzer oder ihrer
-
-Vertretung für die genommenen Proben eine Empfangsbescheinigung, welche die
-Proben und ihren Wert bezeichnet. Als Empfangsbescheinigung gilt auch ein Doppel
-des Probenerhebungsrapportes.
-
-26
-27
-28
-29
-30
-
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5151).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5151).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1999,9 +2001,17 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 27
 
 817.025.21
+Art. 8435
 
 Lebensmittel und Gebrauchsgegenstände
 
+Empfangsbescheinigung
+
+1 Das Kontrollorgan übergibt der Warenbesitzerin, dem Warenbesitzer oder ihrer
+
+Vertretung für die genommenen Proben eine Empfangsbescheinigung, welche die
+Proben und ihren Wert bezeichnet. Als Empfangsbescheinigung gilt auch ein Doppel
+des Probenerhebungsrapportes.
 2 Im Rahmen der serienmässigen Probenerhebung bei der Milchablieferung in der
 
 Sammelstelle wird eine Kopie des Sammelrapportes an gut sichtbarer Stelle angeschlagen; dieser Anschlag gilt als Empfangsbescheinigung.
@@ -2012,12 +2022,12 @@ Transport
 1 Die
 
 genommenen Proben werden zusammen mit dem Probenerhebungsrapport
-ohne Verzug dem Laboratorium übermittelt.31
+ohne Verzug dem Laboratorium übermittelt.36
 
 2 Die Proben werden so transportiert und aufbewahrt, dass das Untersuchungsergeb-
 
 nis nicht verfälscht wird.
-Art. 8632
+Art. 8637
 
 Besondere Abklärungen
 
@@ -2036,20 +2046,17 @@ besitzer die Vergütung ihres Wertes verlangen.
 Art. 88
 1 Im Rahmen der amtlichen Kontrollen werden so weit als möglich Analyseverfah-
 
-ren nach dem Schweizerischen Lebensmittelbuch33 (Art. 61 LGV) oder nach international anerkannten Regeln oder Protokollen (wie ISO, CEN oder Codex Alimentarius) angewendet.
-2 Werden andere Analyseverfahren angewendet, so sind solche zu bevorzugen, deren
+ren nach dem Schweizerischen Lebensmittelbuch38 (Art. 61 LGV) oder nach international anerkannten Regeln oder Protokollen (wie ISO, CEN oder Codex Alimentarius) angewendet.
 
-Zuverlässigkeit den Kriterien nach dem Anhang genügt.
-3 Analyseverfahren, die sich auf verschiedene Produktgruppen anwenden lassen,
-
-sind gegenüber Methoden zu bevorzugen, die nur bei einzelnen Produkten anwendbar sind.
-
-31
-32
-33
+35
+36
+37
+38
 
 28
 
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5151).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5151).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -2060,6 +2067,13 @@ In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikation
 Vollzug der Lebensmittelgesetzgebung
 
 817.025.21
+
+2 Werden andere Analyseverfahren angewendet, so sind solche zu bevorzugen, deren
+
+Zuverlässigkeit den Kriterien nach dem Anhang genügt.
+3 Analyseverfahren, die sich auf verschiedene Produktgruppen anwenden lassen,
+
+sind gegenüber Methoden zu bevorzugen, die nur bei einzelnen Produkten anwendbar sind.
 
 5. Titel:
 Listen der gemeldeten und der bewilligten Lebensmittelbetriebe
@@ -2099,19 +2113,6 @@ Ausbildungen nach bisherigem Recht
 1 Wer die Ausbildung als Lebensmittelchemikerin oder Lebensmittelchemiker vor
 
 dem 1. Mai 2002 begonnen hat, kann sie nach dem Recht fortsetzen, das bis zur
-Änderung vom 27. März 200234 der Verordnung vom 17. April 199135 über das
-eidgenössische Lebensmittelchemikerdiplom gegolten hat.
-2 Die Kantone können Ortsexpertinnen und Ortsexperten, die vor dem Inkrafttreten
-
-der Verordnung vom 1. März 199536 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach altem Recht ausgebildet
-worden sind, als Lebensmittelkontrolleurinnen oder als Lebensmittelkontrolleure
-34
-35
-36
-
-[AS 2002 681]
-[AS 1991 1096, 1995 1765]
-[AS 1995 1756]
 
 29
 
@@ -2119,6 +2120,12 @@ worden sind, als Lebensmittelkontrolleurinnen oder als Lebensmittelkontrolleure
 
 Lebensmittel und Gebrauchsgegenstände
 
+Änderung vom 27. März 200239 der Verordnung vom 17. April 199140 über das
+eidgenössische Lebensmittelchemikerdiplom gegolten hat.
+2 Die Kantone können Ortsexpertinnen und Ortsexperten, die vor dem Inkrafttreten
+
+der Verordnung vom 1. März 199541 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach altem Recht ausgebildet
+worden sind, als Lebensmittelkontrolleurinnen oder als Lebensmittelkontrolleure
 anerkennen, wenn sie in der neuen Lebensmittelgesetzgebung ausgebildet worden
 sind und eine entsprechende Prüfung bestanden haben.
 Art. 93
@@ -2127,12 +2134,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+39
+40
+41
+
 30
+
+[AS 2002 681]
+[AS 1991 1096, 1995 1765]
+[AS 1995 1756]
 
 Vollzug der Lebensmittelgesetzgebung
 
 817.025.21
-Anhang37
+Anhang42
 (Art. 88 Abs. 2)
 
 Kriterien für die Überprüfung der Zuverlässigkeit
@@ -2186,7 +2201,7 @@ sonstige nach Bedarf ausgewählte Kriterien.
 2. Die Validierungsangaben nach Ziffer 1 Buchstabe a sind zu bestimmen:
 a.
 
-nach dem Schweizerischen Lebensmittelbuch38 oder nach einem international anerkannten Protokoll (z.B. ISO 5725:1994 oder IUPAC39-International
+nach dem Schweizerischen Lebensmittelbuch43 oder nach einem international anerkannten Protokoll (z.B. ISO 5725:1994 oder IUPAC44-International
 Harmonised Protocol); oder
 
 b.
@@ -2196,9 +2211,9 @@ Tests zur Feststellung der Einhaltung dieser Kriterien.
 
 3. Die Ergebnisse aus den Eignungs- und Vergleichsprüfungen sind zu veröffentlichen oder frei zur Verfügung zu stellen.
 
-37
-38
-39
+42
+43
+44
 
 Bereinigt gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 5151).
 In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,

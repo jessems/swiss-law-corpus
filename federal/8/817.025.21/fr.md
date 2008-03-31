@@ -4,15 +4,15 @@ sr: "817.025.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/814"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'exécution de la législation sur les denrées alimentaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20070101-fr-pdf-a.pdf"
+version: "2008-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/814/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-814-20080401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.025.21
 Ordonnance du DFI
 sur l’exécution de la législation sur les denrées alimentaires
-du 23 novembre 2005 (Etat le 12 décembre 2006)
+du 23 novembre 2005 (Etat le 1er avril 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 59, al. 2, 66 et 70, de l’ordonnance du 23 novembre 2005 sur les denrées
@@ -53,11 +53,6 @@ c.
 
 l’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits d’animaux5;
 
-d.
-
-l’ordonnance du 1er mars 1995 sur la formation des organes chargés du
-contrôle de l’hygiène des viandes6.
-
 RO 2005 6555
 1
 RS 817.02
@@ -69,15 +64,21 @@ RS 916.020
 4
 RS 817.190
 5
-RS 916.443.11
-6
-RS 817.191.54
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
+RO 2007 1847 art. 50]. Voir actuellement l'O du 18 avril 2007 (RS 916.443.10).
 
 1
 
 817.025.21
+d.
 
 Denrées alimentaires et divers objets usuels
+
+l’ordonnance du 1er mars 1995 sur la formation des organes chargés du
+contrôle de l’hygiène des viandes6.
 
 Titre 2 Formation et examen des personnes chargées de l’exécution
 Chapitre 1 Condition à remplir pour l’exercice d’une fonction officielle
@@ -131,6 +132,11 @@ Disciplines
 1 Le candidat doit justifier d’une formation théorique préalable dans les disciplines
 
 suivantes:
+
+6
+
+2
+
 a.
 
 chimie inorganique;
@@ -142,6 +148,12 @@ chimie organique;
 c.
 
 chimie analytique, en particulier chimie analytique instrumentale;
+[RO 1995 1744, 2005 5493 annexe ch. II 1. RO 2007 561 art. 21]. Voir actuellement l'O
+du 24 janv. 2007 concernant la formation de base, la formation qualifiante
+et la formation continue des personnes travaillant dans le Service vétérinaire public
+(RS 916.402).
+
+Exécution de la législation
 
 d.
 
@@ -155,17 +167,12 @@ f.
 
 hydrogéologie.
 
+817.025.21
+
 2 L’examen en physiologie végétale peut être remplacé par un examen en biochimie,
 
 pour autant que le candidat puisse prouver qu’il a suivi un cours de physiologie végétale.
-
-2
-
-Exécution de la législation
-
 Art. 5
-
-817.025.21
 
 Preuve de la formation théorique préalable
 
@@ -217,7 +224,21 @@ b.8 pour les disciplines visées à l’art. 4 dans lesquelles il a échoué.
 
 d’un autre diplôme de fin d’études ou d’un diplôme délivré par une haute école
 étrangère doit passer des examens complémentaires.
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+3
+
+817.025.21
 Art. 7
+
+Denrées alimentaires et divers objets usuels
 
 Inscription et admission aux examens complémentaires
 
@@ -231,20 +252,6 @@ attestant qu’il a réussi l’examen d’Etat, qu’il a obtenu le diplôme d�
 3 Le comité directeur décide de l’admission du candidat aux examens complémen-
 
 taires.
-7
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-3
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
-
 4 La
 
 finance d’examen fixée à l’annexe 1 ODAlOUs doit être acquittée avant
@@ -291,7 +298,13 @@ Répétition des examens complémentaires
 
 dante.
 
+4
+
+Exécution de la législation
+
 Section 3
+
+817.025.21
 
 Autres formations requises avant l’examen de diplôme
 
@@ -302,23 +315,13 @@ de la formation requise dans les disciplines visées à l’art. 4, assister aux
 travaux pratiques suivants:
 a.
 
-4
-
 cours:
 1. chimie alimentaire, y compris connaissance des marchandises, technologie et nutrition,
+2. toxicologie des denrées alimentaires,
+3. microbiologie des denrées alimentaires,
+4. législation des denrées alimentaires et droit administratif;
 
-Exécution de la législation
-
-2.
-3.
-4.
 b.
-
-817.025.21
-
-toxicologie des denrées alimentaires,
-microbiologie des denrées alimentaires,
-législation des denrées alimentaires et droit administratif;
 
 travaux pratiques:
 1. microscopie des denrées alimentaires,
@@ -362,6 +365,11 @@ domaine des objets usuels.
 a.
 
 conception et planification du contrôle des établissements du secteur alimentaire et des denrées alimentaires, sur la base de cas concrets;
+5
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
 
 b.9 inspections, prélèvement d’échantillons et appréciation de l’autocontrôle y
 compris; analyses d’échantillons, appréciation de la qualité des résultats analytiques (représentativité, fiabilité) y compris;
@@ -372,17 +380,6 @@ appréciation des résultats à la lumière de la législation sur les denrées 
 3 Il doit se dérouler dans un laboratoire cantonal, sous la surveillance du chimiste
 
 cantonal compétent.
-9
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-5
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
-
 4 Sa durée est de quatre semaines. Dans le courant des deux premières semaines, la
 
 commission d’examen procède à un entretien intermédiaire portant essentiellement
@@ -446,7 +443,19 @@ de l’expérience pratique visée à l’art. 11, al. 3.
 
 finance d’examen fixée à l’annexe 1 ODAlOUs doit être acquittée avant
 l’examen.
+
+9
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+Exécution de la législation
+
 Art. 16
+
+817.025.21
 
 Déroulement de l’examen
 
@@ -463,13 +472,6 @@ Résultats
 1 Une note est attribuée pour chaque épreuve de l’examen pratique et pour chaque
 
 épreuve de l’examen théorique.
-
-6
-
-Exécution de la législation
-
-817.025.21
-
 2 La pondération des notes de l’examen pratique est:
 
 a.
@@ -521,18 +523,18 @@ moins égale à 4,5 à cet examen.
 4 En cas de répétition, le candidat doit acquitter à nouveau la finance d’examen-
 
 correspondante.
+
+7
+
+817.025.21
 Art. 20
+
+Denrées alimentaires et divers objets usuels
 
 Diplôme
 
 1 Le DFI délivre le diplôme lorsque l’examen est réussi.
 2 Ce diplôme est signé par le chef du DFI et par le président du comité directeur.
-
-7
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
 
 Section 5
 
@@ -606,20 +608,19 @@ les examens.
 
 font généralement appel à des professeurs de hautes écoles en qualité
 d’examinateurs pour faire passer les examens complémentaires et les examens en
-microbiologie et en toxicologie des denrées alimentaires. Un membre de la commission d’examen agit en en qualité de coexaminateur.
-
-5 Lorsque le candidat à l’examen est employé dans un laboratoire cantonal, le chi-
-
-miste cantonal responsable de ce dernier se récuse. Le comité directeur désigne son
-remplaçant au sein de la commission.
 
 8
 
 Exécution de la législation
 
-Art. 23
-
 817.025.21
+
+microbiologie et en toxicologie des denrées alimentaires. Un membre de la commission d’examen agit en en qualité de coexaminateur.
+5 Lorsque le candidat à l’examen est employé dans un laboratoire cantonal, le chi-
+
+miste cantonal responsable de ce dernier se récuse. Le comité directeur désigne son
+remplaçant au sein de la commission.
+Art. 23
 
 Indemnité
 
@@ -650,6 +651,9 @@ Principe
 
 Art. 26
 Le candidat au diplôme fédéral d’inspecteur des denrées alimentaires doit:
+
+10
+
 a.
 
 justifier d’une formation théorique et pratique préalable;
@@ -661,6 +665,14 @@ avoir suivi la formation requise et
 c.
 
 avoir réussi l’examen de diplôme.
+
+RS 172.311
+
+9
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
 
 Section 2
 
@@ -677,18 +689,8 @@ pratique adéquate dans un établissement du secteur alimentaire ou dans le labo
 
 a.
 
-10
-
 un diplôme d’études en sciences naturelles délivré par une haute école
 suisse;
-
-RS 172.311
-
-9
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
 
 b.
 
@@ -742,8 +744,6 @@ un cours sur le service externe.
 
 les matières suivantes:
 
-11
-
 10
 
 a.
@@ -767,6 +767,10 @@ e.
 
 examen organoleptique;
 
+Exécution de la législation
+
+817.025.21
+
 f.
 
 inspections d’entreprise et actes administratifs liés à ces inspections;
@@ -786,12 +790,6 @@ appréciation des projets de construction des établissements du secteur aliment
 j.
 
 appréciation des systèmes HACCP11 et des systèmes d’assurance-qualité.
-
-Hazard Analysis and Critical Control Points au sens de l’art. 51 ODAlOUs.
-
-Exécution de la législation
-
-817.025.21
 
 4 Le candidat doit suivre un cours sur les principales méthodes d’analyse et sur les
 
@@ -853,6 +851,19 @@ Examen théorique
 
 l’inspection des denrées alimentaires. Ce travail de diplôme doit être rédigé en
 l’espace de trois semaines et être remis avant le début des épreuves visées à l’al. 2.
+11
+12
+
+Hazard Analysis and Critical Control Points au sens de l’art. 51 ODAlOUs.
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+11
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
+
 2 L’examen théorique porte sur les matières suivantes:
 
 a.
@@ -860,21 +871,7 @@ a.
 connaissance des marchandises, technologie des denrées alimentaires, hygiène des denrées alimentaires;
 
 b.13 prélèvement d’échantillons, contestation, séquestre et confiscation de denrées alimentaires et d’objets usuels, inspection de locaux et d’équipements;
-
-12
-13
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-11
-
-817.025.21
 c.
-
-Denrées alimentaires et divers objets usuels
 
 prescriptions applicables au contrôle des denrées alimentaires, principales
 méthodes d’analyse, ressources et équipement du laboratoire cantonal.
@@ -915,6 +912,7 @@ Art. 34
 Résultat14
 
 1 Une note est attribuée pour chaque épreuve de l’examen pratique et pour chaque
+
 épreuve l’examen théorique. Elle est communiquée immédiatement après chaque
 épreuve.
 2 Les notes sont attribuées selon le barème prévu à l’art. 9, al. 2 et 3.
@@ -925,9 +923,23 @@ ves l’examen pratique et l’examen théorique.
 
 a.
 
+13
+14
+
+12
+
 si la moyenne générale est au moins égale à 4,0;
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+Exécution de la législation
+
 b.
+
+817.025.21
 
 s’il n’y a pas de note d’épreuve inférieure à 2, ni deux ou plus de deux notes
 d’épreuve inférieures à 3, ni trois ou plus de trois notes d’épreuve inférieures
@@ -942,18 +954,7 @@ Comportement déloyal
 Le comité directeur peut déclarer non reçu tout candidat qui a été admis à l’examen
 de diplôme sur la base d’indications incorrectes ou incomplètes ou qui a recouru à
 des moyens illicites lors de l’examen de diplôme.
-14
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-Exécution de la législation
-
 Art. 36
-
-817.025.21
 
 Répétition
 
@@ -1014,6 +1015,13 @@ trois chimistes cantonaux représentant respectivement la Suisse alémanique,
 la Suisse romande et la Suisse italienne.
 
 3 Le DFI nomme les membres du comité directeur.
+
+13
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
+
 4 La présidence du comité directeur est assurée par le chef de l’Unité de direction
 
 Protection des consommateurs de l’OFSP. Le comité directeur désigne son vice-président.
@@ -1029,12 +1037,6 @@ Commissions d’examen
 
 que (Suisse alémanique, Suisse romande, Suisse italienne).
 2 Chaque commission d’examen se compose:
-
-13
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
 
 a.
 
@@ -1078,8 +1080,18 @@ Secrétariat
 L’OFSP assure le secrétariat pour le comité directeur et pour les commissions
 d’examen.
 
+15
+
+14
+
+RS 172.311
+
+Exécution de la législation
+
 Chapitre 4
 Section 1
+
+817.025.21
 
 Attestation pour contrôleurs des denrées alimentaires
 Formation
@@ -1096,17 +1108,7 @@ compris.
 
 a.
 
-15
-
-14
-
 prescriptions fédérales et cantonales applicables aux denrées alimentaires;
-
-RS 172.311
-
-Exécution de la législation
-
-817.025.21
 
 b.16 connaissance des marchandises et technologie des denrées alimentaires (au
 moins en lien avec la transformation des denrées alimentaires, les articles de
@@ -1153,7 +1155,17 @@ Sujets d’examen
 let. a à d, f et g.
 2 L’examen comporte au moins une épreuve écrite d’une heure.
 
+16
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+15
+
+817.025.21
 Art. 46
+
+Denrées alimentaires et divers objets usuels
 
 Résultat17
 
@@ -1173,20 +1185,7 @@ s’il n’y a pas de note d’épreuve inférieure à 2.
 
 4 La commission d’examen communique les résultats par écrit au candidat.
 
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-15
-
-817.025.21
 Art. 47
-
-Denrées alimentaires et divers objets usuels
 
 Comportement déloyal
 
@@ -1237,10 +1236,20 @@ Art. 51
 Voies de droit
 
 Les procédures de décision et de recours sont régies par le droit cantonal.
+17
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+Exécution de la législation
 
 Titre 3
 Chapitre 1
 Art. 52
+
+817.025.21
 
 Contrôles officiels
 Dispositions générales
@@ -1250,13 +1259,6 @@ Principes
 
 ces fixées sont respectées (vérification).
 2 Elles effectuent les contrôles officiels selon des procédures documentées.
-
-16
-
-Exécution de la législation
-
-817.025.21
-
 3 La documentation des procédures doit notamment préciser:
 
 a.
@@ -1309,6 +1311,9 @@ Rapport de contrôle
 1 Tout contrôle officiel doit faire l’objet d’un rapport.
 2 Le rapport de contrôle doit récapituler:
 
+18
+19
+
 a.
 
 l’objectif du contrôle officiel;
@@ -1316,6 +1321,17 @@ l’objectif du contrôle officiel;
 b.
 
 la méthode de contrôle appliquée;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+17
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
 
 c.
 
@@ -1328,36 +1344,18 @@ le cas échéant, les mesures que doivent prendre les personnes concernées.
 3 L’autorité d’exécution remet une copie du rapport, au moins dans les cas où il y a
 
 contestation, à la personne concernée.
-
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-17
-
-817.025.21
 Art. 55
-
-Denrées alimentaires et divers objets usuels
 
 Annonce
 
-Les autorités cantonales d’exécution doivent annoncer à l’OFSP les contestations
-émises:
+Les autorités d’exécution doivent déclarer à l’OFSP les contestations et les cas qui
+leur ont été déclarés selon l’art. 54 ODAlOUs, lorsque:20
 a.
 
 lorsqu’il existe un danger aigu pour la santé, ou
 
-b.
-
-lorsque les denrées alimentaires ou les objets usuels contestés ont été remis à
-un nombre indéterminé de consommateurs et que la population de plusieurs
-cantons est mise en danger.
-
+b.21 les denrées alimentaires ou les objets usuels concernés ont été remis à un
+nombre incertain de consommateurs et que la population de plusieurs cantons ou à l’étranger a été mise en danger ou pourrait l’être.
 Art. 56
 
 Evaluation
@@ -1377,6 +1375,8 @@ Art. 57
 activités suivantes:
 
 20
+21
+22
 
 18
 
@@ -1389,22 +1389,30 @@ b.
 
 inspection:
 1. des établissements du secteur alimentaire, y compris l’espace situé autour de l’établissement, de leurs locaux, de leurs bureaux, de leurs équipements, de leurs installations, de leur parc de machines et de leur système de transport,
-2.20 des produits de base, des ingrédients, des auxiliaires technologiques et
+2.22 des produits de base, des ingrédients, des auxiliaires technologiques et
 autres produits utilisés pour la préparation et la fabrication des denrées
 alimentaires,
 3. des matières premières, des produits intermédiaires, des produits semifinis et des produits finis,
-4. des objets et matériaux destinés à entrer en contact avec les denrées alimentaires,
-5. des produits et des procédés de nettoyage et d’entretien, ainsi que des
-produits de lutte antiparasitaire,
-6. de l’étiquetage et de la présentation des denrées alimentaires et des objets usuels,
-7. de la publicité pour les denrées alimentaires et les objets usuels;
 
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1181).
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1181).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
 Exécution de la législation
 
+4.
+5.
+6.
+7.
+
 817.025.21
+
+des objets et matériaux destinés à entrer en contact avec les denrées alimentaires,
+des produits et des procédés de nettoyage et d’entretien, ainsi que des
+produits de lutte antiparasitaire,
+de l’étiquetage et de la présentation des denrées alimentaires et des objets usuels,
+de la publicité pour les denrées alimentaires et les objets usuels;
 
 c.
 
@@ -1415,7 +1423,7 @@ d.
 examen des procédures à la lumière:
 1. des bonnes pratiques de fabrication,
 2. des bonnes pratiques d’hygiène,
-3.21 de la méthode HACCP et du guide des bonnes pratiques qui en découle;
+3.23 de la méthode HACCP et du guide des bonnes pratiques qui en découle;
 
 e.
 
@@ -1456,7 +1464,7 @@ b.
 
 contrôle minutieux d’un établissement du secteur alimentaire (surveillance).
 
-Art. 57a22
+Art. 57a24
 
 Enquête épidémiologique sur les foyers de toxi-infection alimentaire
 
@@ -1466,18 +1474,8 @@ chimiste cantonal compétent procède à des enquêtes épidémiologiques et
 microbiologiques appropriées pour tous les foyers de toxi-infection alimentaire
 reconnus.
 
-2 Il s’assure le concours du médecin cantonal si des données de patients sont requi-
-
-ses pour ses enquêtes. De même, il s’assure le concours du vétérinaire cantonal si
-des enquêtes ou des mesures touchent à son domaine de compétence.
-3 Si le médecin cantonal ou le vétérinaire cantonal suspectent un foyer de toxi-
-
-infection alimentaire, ils sont tenus d’en informer le chimiste cantonal compétent.
-4 Les données recueillies lors des enquêtes sur les foyers de toxi-infection doivent
-
-être immédiatement communiquées à l’OFSP.
-21
-22
+23
+24
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
@@ -1490,6 +1488,16 @@ Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 
 Denrées alimentaires et divers objets usuels
 
+2 Il s’assure le concours du médecin cantonal si des données de patients sont requi-
+
+ses pour ses enquêtes. De même, il s’assure le concours du vétérinaire cantonal si
+des enquêtes ou des mesures touchent à son domaine de compétence.
+3 Si le médecin cantonal ou le vétérinaire cantonal suspectent un foyer de toxi-
+
+infection alimentaire, ils sont tenus d’en informer le chimiste cantonal compétent.
+4 Les données recueillies lors des enquêtes sur les foyers de toxi-infection doivent
+
+être immédiatement communiquées à l’OFSP.
 5 En cas de foyer de toxi-infection, les souches prélevées doivent être conservées
 
 pour des analyses supplémentaires.
@@ -1528,18 +1536,9 @@ Contrôle des établissements soumis à autorisation
 
 1 Dans les établissements soumis à autorisation, le contrôle des bonnes pratiques
 
-d’hygiène et des procédures HACCP intervient dans le cadre d’audits et conformément aux dispositions des art. 60 et 61.23
-2 L’audit est un examen systématique et indépendant visant à contrôler que les acti-
+d’hygiène et des procédures HACCP intervient dans le cadre d’audits et conformément aux dispositions des art. 60 et 61.25
 
-vités et leurs résultats sont conformes aux exigences et que lesdites exigences sont
-appropriées par rapport aux objectifs à atteindre.
-Art. 60
-
-Contrôle des bonnes pratiques d’hygiène
-
-Le contrôle des bonnes pratiques d’hygiène vise à vérifier que les procédures appliquées à la fabrication des denrées alimentaires couvrent au moins:
-
-23
+25
 
 20
 
@@ -1550,7 +1549,16 @@ Exécution de la législation
 
 817.025.21
 
-a.24 le contrôle des informations relatives à la chaîne alimentaire;
+2 L’audit est un examen systématique et indépendant visant à contrôler que les acti-
+
+vités et leurs résultats sont conformes aux exigences et que lesdites exigences sont
+appropriées par rapport aux objectifs à atteindre.
+Art. 60
+
+Contrôle des bonnes pratiques d’hygiène
+
+Le contrôle des bonnes pratiques d’hygiène vise à vérifier que les procédures appliquées à la fabrication des denrées alimentaires couvrent au moins:
+a.26 le contrôle des informations relatives à la chaîne alimentaire;
 b.
 
 la conception et l’entretien des locaux et des équipements;
@@ -1593,12 +1601,12 @@ s’assurer en particulier que les denrées alimentaires d’origine animale:
 a.
 
 sont conformes aux critères microbiologiques fixés dans l’ordonnance du
-DFI du 23 novembre 2005 sur l’hygiène25;
+DFI du 23 novembre 2005 sur l’hygiène27;
 
 b.
 
 sont conformes aux dispositions de l’ordonnance du 26 juin 1995 sur les
-substances étrangères et les composants26 et qu’elles ne contiennent pas de
+substances étrangères et les composants28 et qu’elles ne contiennent pas de
 substances interdites, et
 
 c.
@@ -1616,10 +1624,20 @@ Art. 62
 Contrôles requis
 
 Les contrôles officiels doivent inclure au moins:
-
-24
-25
 26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+RS 817.024.1
+RS 817.021.23
+
+21
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
 
 a.
 
@@ -1634,17 +1652,7 @@ c.
 
 le cas échéant, un contrôle des marchandises.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-RS 817.024.1
-RS 817.021.23
-
-21
-
-817.025.21
 Art. 63
-
-Denrées alimentaires et divers objets usuels
 
 Annonce
 
@@ -1673,10 +1681,10 @@ Contrôle des marchandises
 sur un site pourvu des équipements de contrôles adéquats qui permette de procéder
 aux examens dans les règles de l’art, de prélever un nombre d’échantillons adapté à
 la gestion des risques et d’utiliser des denrées alimentaires dans des conditions
-d’hygiène irréprochables.27
+d’hygiène irréprochables.29
 4 Les échantillons doivent être manipulés de manière à en garantir à la fois la validi-
 
-té juridique et la validité analytique.28
+té juridique et la validité analytique.30
 Art. 66
 
 Contrôle des denrées alimentaires à l’importation
@@ -1689,19 +1697,11 @@ Art. 67
 Prélèvement d’échantillons
 
 1 Les bureaux de douane peuvent prélever des échantillons.
-2 L’OFSP peut, après entente avec la Direction générale des douanes, demander le
-
-prélèvement d’échantillons de certaines marchandises.29
-3 Le prélèvement d’échantillons est régi par les art. 75 à 87.
-
-27
-28
 29
+30
 
 22
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -1711,6 +1711,10 @@ Exécution de la législation
 
 817.025.21
 
+2 L’OFSP peut, après entente avec la Direction générale des douanes, demander le
+
+prélèvement d’échantillons de certaines marchandises.31
+3 Le prélèvement d’échantillons est régi par les art. 75 à 87.
 4 Pour chaque prélèvement d’échantillons, les bureaux de douane établissent un for-
 
 mulaire «Rapport de prélèvement» (RDA). Le prélèvement d’échantillons est attesté
@@ -1734,15 +1738,15 @@ motifs de contestation et les mesures prises.
 3 En cas de contestation, l’autorité cantonale d’exécution peut percevoir directement
 
 auprès de l’importateur les émoluments visé à l’art. 45, al. 2, let. c, de la loi du
-9 octobre 1992 sur les denrées alimentaires (LDAl)30.
+9 octobre 1992 sur les denrées alimentaires (LDAl)32.
 Art. 69
 
 Mesures
 
 1 Les bureaux de douane peuvent:
 
-30
 31
+32
 
 a.
 
@@ -1764,19 +1768,18 @@ en question ne sont pas conformes à la législation suisse sur les denrées
 alimentaires, ou
 3. que les marchandises ont été refoulées, mais non enlevées dans le délai
 fixé par le bureau de douane concerné;
-
-d.
-
-prendre d’autres mesures en vertu de l’art. 28 LDAl31 sur mandat de l’autorité cantonale d’exécution compétente.
-
-RS 817.0
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
 RS 817.0
 
 23
 
 817.025.21
+d.
 
 Denrées alimentaires et divers objets usuels
+
+prendre d’autres mesures en vertu de l’art. 28 LDAl33 sur mandat de l’autorité cantonale d’exécution compétente.
 
 2 Lorsque des marchandises contestées sont transmises pour contrôle approfondi à
 
@@ -1825,7 +1828,7 @@ Art. 73
 
 Attestations officielles
 
-1 L’autorité cantonale d’exécution compétente contrôle et atteste sur demande:
+1 L’autorité cantonale d’exécution compétente vérifie et atteste sur demande:34
 
 a.
 
@@ -1833,26 +1836,41 @@ que les marchandises satisfont aux exigences du pays de destination;
 
 b.
 
-que les marchandises destinées à l’exportation sont propres à la consommation ou à l’utilisation.32
+que les marchandises destinées à l’exportation sont propres à la consommation ou à l’utilisation;
 
-2 Elle peut exiger que les prescriptions légales applicables aux marchandises concer-
+c.35 qu’un établissement du secteur alimentaire est soumis à son contrôle.36
+2 Elle peut lier les attestations de l’al. 1, let. a ou b, à la présentation:
 
-nées dans le pays de destination lui soient présentées avant qu’elle délivre l’attestation.
-Art. 74
-
-Contrôle à l’exportation
-
-Les art. 67 et 69, al. 1, let. a, et 2, s’appliquent par analogie au contrôle des marchandises à l’exportation.
-32
+33
+34
+35
+36
 
 24
 
+RS 817.0
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1181).
+Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1181).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 
 Exécution de la législation
 
 817.025.21
+
+a.
+
+des prescriptions légales déterminantes du pays de destination pour les marchandises concernées; ou
+
+b.
+
+d’une expertise ou d’un rapport d’analyse établi par un organe accrédité.37
+
+Art. 74
+
+Contrôle à l’exportation
+
+Les art. 67 et 69, al. 1, let. a, et 2, s’appliquent par analogie au contrôle des marchandises à l’exportation.
 
 Titre quatrième
 Prélèvement d’échantillons et méthodes d’analyse
@@ -1882,7 +1900,7 @@ Modalités
 échantillons.
 2 L’organe de contrôle procède conformément au Manuel suisse des denrées ali-
 
-mentaires33 ou les directives de l’office fédéral compétent.
+mentaires38 ou les directives de l’office fédéral compétent.
 3 A défaut de toute disposition ou directive précisant les modalités à appliquer pour
 
 parvenir à un but d’analyse donné, l’organe de contrôle applique une méthode reconnue sur les plans scientifique et technique.
@@ -1894,6 +1912,20 @@ Art. 78
 Prélèvement des échantillons
 
 1 En règle générale, on prélève un seul échantillon d’une marchandise donnée.
+
+37
+38
+
+Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1181).
+Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne
+
+25
+
+817.025.21
+
+Denrées alimentaires et divers objets usuels
+
 2 La quantité prélevée est calculée de façon à suffire non seulement à l’analyse pré-
 
 vue, mais aussi à d’éventuels examens complémentaires.
@@ -1905,18 +1937,6 @@ dise. Si cette quantité ne suffit pas pour l’analyse, on peut prélever plusi
 prélèvement. Si ce n’est pas possible en raison de la nature de la marchandise, des
 prélèvements partiels sont effectués à différents endroits. On peut renoncer à ce
 brassage et à ces prélèvements partiels s’ils ne répondent pas au but de l’analyse envisagée.
-
-33
-
-Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne
-
-25
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
-
 5 Les échantillons doivent être manipulés et étiquetés de manière à en garantir à la
 fois la validité juridique et la validité analytique.
 
@@ -1929,7 +1949,7 @@ a.
 
 s’il y a lieu de supposer que le produit n’est pas conforme, en tout ou en partie, à la législation sur les denrées alimentaires;
 
-b.34 si le but de l’analyse ne peut pas être atteint par un prélèvement isolé.
+b.39 si le but de l’analyse ne peut pas être atteint par un prélèvement isolé.
 Art. 80
 
 Remplissage et emballage
@@ -1948,6 +1968,11 @@ Rapport de prélèvement
 1 Chaque prélèvement d’échantillon donne lieu à l’établissement d’un rapport de
 
 prélèvement indiquant:
+
+39
+
+26
+
 a.
 
 les nom et adresse exacts du propriétaire de la marchandise;
@@ -1964,7 +1989,14 @@ d.
 
 l’identification de l’échantillon;
 
-e.35 le conditionnement de l’échantillon (emballage d’origine, emballage cacheté
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
+
+Exécution de la législation
+
+817.025.21
+
+e.40 le conditionnement de l’échantillon (emballage d’origine, emballage cacheté
 ou emballage plombé);
 f.
 
@@ -1979,20 +2011,6 @@ h.
 le motif du prélèvement de l’échantillon.
 
 2 En outre, il y a lieu de mentionner le cas échéant:
-
-34
-35
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5151).
-
-Exécution de la législation
-
-817.025.21
 
 a.
 
@@ -2020,7 +2038,7 @@ les éventuelles publicités relatives à la marchandise prélevée.
 3 Pour certains prélèvements, par exemple dans le cas de l’eau, on peut établir des
 
 rapports de prélèvement simplifiés. Si plusieurs échantillons sont prélevés au même
-endroit (centre collecteur, entrepôt, centre de distribution), un rapport de prélèvement collectif peut être établi.36
+endroit (centre collecteur, entrepôt, centre de distribution), un rapport de prélèvement collectif peut être établi.41
 4 L’organe de contrôle et, s’il est présent, le propriétaire de la marchandise ou son
 
 représentant signent le rapport de prélèvement.
@@ -2028,12 +2046,12 @@ représentant signent le rapport de prélèvement.
 
 de contrôle atteste par sa signature que l’échantillon a été prélevé
 conformément aux prescriptions, qu’aucune confusion ne s’est produite et que le
-rapport de prélèvement est conforme à la réalité.37
+rapport de prélèvement est conforme à la réalité.42
 
 6 Par sa signature, le propriétaire de la marchandise ou son représentant confirme
 l’exactitude du rapport de prélèvement. S’il refuse de signer, l’organe de contrôle
 consigne le refus dans le rapport de prélèvement, en indiquant éventuellement les
-motifs invoqués.38
+motifs invoqués.43
 
 Art. 83
 
@@ -2042,23 +2060,14 @@ Sceau et plombage
 1 L’organe de contrôle scelle ou plombe les échantillons lorsque c’est le seul moyen
 
 d’empêcher toute modification ultérieure de ceux-ci.
-2 Si le prélèvement comprend plusieurs échantillons, ces échantillons peuvent être
 
-groupés dans un second emballage (caisse, panier, etc.), qui sera ensuite ficelé et
-scellé ou plombé.
-Art. 84
+40
+41
+42
+43
 
-Récépissé
-
-1 L’organe de contrôle remet au propriétaire de la marchandise ou à son représentant
-
-un récépissé sur lequel sont indiqués les échantillons prélevés et leur valeur. Une
-copie du rapport de prélèvement peut aussi tenir lieu de récépissé.
-
-36
-37
-38
-
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -2072,9 +2081,21 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 Denrées alimentaires et divers objets usuels
 
+2 Si le prélèvement comprend plusieurs échantillons, ces échantillons peuvent être
+
+groupés dans un second emballage (caisse, panier, etc.), qui sera ensuite ficelé et
+scellé ou plombé.
+Art. 84
+
+Récépissé
+
+1 L’organe de contrôle remet au propriétaire de la marchandise ou à son représentant
+
+un récépissé sur lequel sont indiqués les échantillons prélevés et leur valeur. Une
+copie du rapport de prélèvement peut aussi tenir lieu de récépissé.
 2 Lors du prélèvement en série d’échantillons de lait au centre collecteur, une copie
 
-du rapport de prélèvement collectif est affichée à un endroit bien visible; cet affichage tient lieu de récépissé.39
+du rapport de prélèvement collectif est affichée à un endroit bien visible; cet affichage tient lieu de récépissé.44
 Art. 85
 
 Transport
@@ -2110,18 +2131,11 @@ Art. 88
 1 Les
 
 contrôles officiels sont effectués autant que possible selon les méthodes
-d’analyse définies par le Manuel suisse des denrées alimentaires40 (art. 61 ODAlOUs) ou selon les règles et protocoles internationalement reconnus (p.ex. ISO, CEN
+d’analyse définies par le Manuel suisse des denrées alimentaires45 (art. 61 ODAlOUs) ou selon les règles et protocoles internationalement reconnus (p.ex. ISO, CEN
 ou Codex Alimentarius).
 
-2 A défaut, ils doivent être effectués en priorité selon des méthodes dont la fiabilité
-
-répond aux critères de l’annexe.
-3 Il y a lieu de privilégier les méthodes d’analyse applicables à différents groupes de
-
-produits par rapport aux méthodes applicables uniquement à des produits spécifiques.
-
-39
-40
+44
+45
 
 28
 
@@ -2133,6 +2147,13 @@ Non publié au RO; disponible auprès de l’OFCL, Vente des publications fédé
 817.025.21
 
 Exécution de la législation
+
+2 A défaut, ils doivent être effectués en priorité selon des méthodes dont la fiabilité
+
+répond aux critères de l’annexe.
+3 Il y a lieu de privilégier les méthodes d’analyse applicables à différents groupes de
+
+produits par rapport aux méthodes applicables uniquement à des produits spécifiques.
 
 Titre cinquième
 Listes des établissements annoncés et des établissements autorisés
@@ -2169,32 +2190,25 @@ Mise en œuvre de l’art. 62, al. 2, ODAlOUs
 
 Un délai transitoire est prévu jusqu’au 31 décembre 2008 pour la mise en œuvre de
 l’art. 62, al. 2, ODAlOUs.
+
+29
+
+817.025.21
 Art. 92
+
+Denrées alimentaires et divers objets usuels
 
 Formations régies par l’ancien droit
 
 1 Les personnes qui ont commencé la formation de chimiste des denrées alimentaires
 
 avant le 1er mai 2002 peuvent poursuivre cette formation selon le droit en vigueur
-jusqu’à la modification du 27 mars 200241 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires42.
-
-41
-42
-
-[RO 2002 681]
-[RO 1991 1096, 1995 1765]
-
-29
-
-817.025.21
-
-Denrées alimentaires et divers objets usuels
-
+jusqu’à la modification du 27 mars 200246 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires47.
 2 Les cantons peuvent reconnaître en qualité de contrôleur des denrées alimentaires
 
 les experts locaux qui ont été formés selon l’ancien droit avant l’entrée en vigueur
 de l’ordonnance du 1er mars 1995 sur les conditions minimales que doivent remplir
-les contrôleurs des denrées alimentaires43, à condition que lesdits experts aient suivi
+les contrôleurs des denrées alimentaires48, à condition que lesdits experts aient suivi
 une formation portant sur la nouvelle législation et qu’ils aient réussi l’examen correspondant.
 Art. 93
 
@@ -2202,17 +2216,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-43
+46
+47
+48
 
 30
 
+[RO 2002 681]
+[RO 1991 1096, 1995 1765]
 [RO 1995 1756]
 
 817.025.21
 
 Exécution de la législation
 
-Annexe44
+Annexe49
 (art. 88, al. 2)
 
 Critères de fiabilité applicables aux méthodes d’analyse
@@ -2265,9 +2283,9 @@ autres critères selon les cas.
 2. Pour obtenir les données de validation visées au ch. 1, let. a, on procédera:
 a.
 
-conformément aux directives du Manuel suisse des denrées alimentaires45 ou
+conformément aux directives du Manuel suisse des denrées alimentaires50 ou
 suivant un protocole internationalement reconnu (p.ex. ISO 5725:1994 ou
-protocole international harmonisé de l’UICPA46); ou
+protocole international harmonisé de l’UICPA51); ou
 
 b.
 
@@ -2278,9 +2296,9 @@ critères.
 3. Les résultats des essais de validation et de comparaison doivent être publiés ou
 mis librement à disposition.
 
-44
-45
-46
+49
+50
+51
 
 Mise à jour selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5151).
