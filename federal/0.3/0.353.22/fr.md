@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20070313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20070313-fr-pdf-a.pdf"
+version: "2008-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20080402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20080402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 13 mars 2007)
+(Etat le 2 avril 2008)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -704,7 +704,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 13 mars 200712
+Champ d’application le 2 avril 200812
 Etats parties
 
 Ratification
@@ -718,6 +718,7 @@ Albanie
 Algérie*
 Allemagne**
 Antigua-et-Barbuda
+Arabie Saoudite*
 Argentine*
 Arménie
 Australie
@@ -749,9 +750,8 @@ Macao*
 Chypre*
 Colombie*
 Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
 
 24 septembre 2003 A
 1er mai
@@ -763,6 +763,8 @@ Costa Rica
 2004
 11 mars
 2002 A
+23 août
+2007
 22 août
 2005
 16 mars
@@ -812,12 +814,10 @@ Costa Rica
 30 novembre 2001
 14 septembre 2004
 25 septembre 2003
+20 avril
+2007
 28 octobre
 2005
-17 février
-2004
-24 janvier
-2003
 
 24 octobre
 2003
@@ -831,6 +831,7 @@ Costa Rica
 2004
 10 avril
 2002
+22 septembre 2007
 21 septembre 2005
 15 avril
 2004
@@ -888,18 +889,16 @@ Costa Rica
 2004
 25 octobre
 2003
+20 mai
+2007
 27 novembre 2005
-18 mars
-2004
-23 février
-2003
 
 12
 
 16
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.353.22
 
@@ -910,6 +909,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Cuba*
 Danemark* ** a
@@ -932,6 +933,7 @@ Grenade
 Guatemala*
 Guinée
 Guinée équatoriale
+Guyana
 Honduras
 Hongrie* **
 Iles Cook*
@@ -952,10 +954,9 @@ Kiribati
 Lesotho
 Lettonie* **
 Libéria
-Libye
-Liechtenstein
-Lituanie*
 
+17 février
+24 janvier
 13 mars
 15 novembre
 27 août
@@ -978,6 +979,7 @@ Lituanie*
 12 février
 14 juillet
 7 février
+12 septembre
 25 mars
 14 octobre
 4 mars
@@ -998,12 +1000,11 @@ Lituanie*
 12 novembre
 14 novembre
 5 mars
-9 juillet
-9 juillet
-20 février
 
 Entrée en vigueur
 
+2004
+2003
 2002 A
 2001
 2002
@@ -1026,6 +1027,7 @@ Entrée en vigueur
 2002
 2003
 2003 A
+2007 A
 2003
 2002
 2004
@@ -1046,10 +1048,11 @@ Entrée en vigueur
 2001
 2002
 2003 A
-2002
-2003
-2003 A
 
+18 mars
+2004
+23 février
+2003
 12 avril
 2002
 10 avril
@@ -1093,6 +1096,8 @@ Entrée en vigueur
 2003
 9 mars
 2003
+12 octobre
+2007
 24 avril
 2003
 13 novembre 2002
@@ -1129,12 +1134,6 @@ Entrée en vigueur
 14 décembre 2002
 4 avril
 2003
-8 août
-2002
-8 août
-2003
-22 mars
-2003
 17
 
 0.353.22
@@ -1146,9 +1145,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Libye
+Liechtenstein
+Lituanie*
 Luxembourg*
 Macédoine*
 Madagascar
+Malaisie*
 Malawi
 Maldives
 Mali
@@ -1182,19 +1185,19 @@ Pérou
 Philippines*
 Pologne**
 Portugal**
+République centrafricaine
 République tchèque
 Roumanie*
 Royaume-Uni**
 Russie*
-Rwanda
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines*
-Samoa
 
+9 juillet
+9 juillet
+20 février
 5 novembre
 30 août
 24 septembre
+29 mai
 11 août
 20 avril
 28 mars
@@ -1228,23 +1231,23 @@ Samoa
 7 janvier
 26 septembre
 18 octobre
+19 février
 27 décembre
 9 janvier
 7 mars
 27 novembre
-13 mai
-16 novembre
-12 mars
-28 mars
-27 septembre
 
 18
 
 Entrée en vigueur
 
+2002
+2003
+2003 A
 2003
 2004
 2003
+2007 A
 2003 A
 2004 A
 2002
@@ -1278,19 +1281,19 @@ Entrée en vigueur
 2004
 2003
 2002
+2008
 2005
 2003
 2001
 2002
-2002
-2001
-2002
-2002
-2002
 
+8 août
+8 août
+22 mars
 5 décembre
 29 septembre
 24 octobre
+28 juin
 10 septembre
 20 mai
 27 mars
@@ -1324,19 +1327,19 @@ Entrée en vigueur
 6 février
 26 octobre
 17 novembre
+20 mars
 26 janvier
 8 février
 10 avril
 27 décembre
-12 juin
-10 avril
-11 avril
-27 avril
-27 octobre
 
+2002
+2003
+2003
 2003
 2004
 2003
+2007
 2003
 2004
 2002
@@ -1370,13 +1373,9 @@ Entrée en vigueur
 2004
 2003
 2002
+2008
 2006
 2003
-2002
-2002
-2002
-2002
-2002
 2002
 2002
 
@@ -1389,6 +1388,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines*
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1417,6 +1421,11 @@ Vanuatu
 Venezuela*
 Vietnam*
 
+13 mai
+16 novembre
+12 mars
+28 mars
+27 septembre
 12 avril
 24 septembre
 10 octobre
@@ -1454,6 +1463,11 @@ c
 
 Entrée en vigueur
 
+2002
+2001
+2002
+2002
+2002
 2006 A
 2004 A
 2002
@@ -1482,6 +1496,11 @@ Entrée en vigueur
 2003
 2002 A
 
+12 juin
+10 avril
+11 avril
+27 avril
+27 octobre
 12 mai
 24 octobre
 9 novembre
@@ -1510,6 +1529,11 @@ Entrée en vigueur
 23 octobre
 25 octobre
 
+2002
+2002
+2002
+2002
+2002
 2006
 2004
 2002
