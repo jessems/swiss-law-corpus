@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20070313/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20070313-de-pdf-a.pdf"
+version: "2008-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20080402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20080402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 13. März 2007)
+(Stand am 2. April 2008)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -116,8 +116,7 @@ eine Handlung zu begehen, die eine Straftat innerhalb des Anwendungsbereichs und
 
 b)
 
-eine andere Handlung zu begehen, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem
-bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung aufgrund ihres Wesens oder der Umstände
+eine andere Handlung zu begehen, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung aufgrund ihres Wesens oder der Umstände
 darauf abzielt, eine Bevölkerungsgruppe einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen
 zu nötigen.
 
@@ -159,8 +158,7 @@ c)
 
 zur Begehung einer oder mehrerer der in Absatz 1 oder 4 genannten Straftaten durch eine mit einem gemeinsamen Ziel handelnde Gruppe von Personen beiträgt. Dieser Beitrag muss vorsätzlich sein und entweder
 i) mit dem Ziel geleistet werden, die kriminelle Tätigkeit oder die verbrecherische Absicht der Gruppe zu fördern, soweit sich diese Tätigkeit
-oder Absicht auf die Begehung einer in Absatz 1 genannten Straftat
-bezieht, oder
+oder Absicht auf die Begehung einer in Absatz 1 genannten Straftat bezieht, oder
 ii) im Wissen um die Absicht der Gruppe, eine in Absatz 1 genannte Straftat zu begehen, geleistet werden.
 
 Art. 3
@@ -245,11 +243,8 @@ e)
 die Straftat an Bord eines Luftfahrzeugs begangen wird, das von der Regierung dieses Staates betrieben wird.
 
 3. Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
-dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine
-Gerichtsbarkeit begründet hat. Der betreffende Vertragsstaat notifiziert etwaige
-Änderungen umgehend dem Generalsekretär.
-4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine
-Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
+dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine Gerichtsbarkeit begründet hat. Der betreffende Vertragsstaat notifiziert etwaige Änderungen umgehend dem Generalsekretär.
+4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
 5
 
 0.353.22
@@ -481,16 +476,14 @@ b)
 
 0.353.22
 
-Massnahmen, durch die Finanzinstitute und andere mit Finanzgeschäften
-befasste Branchen verpflichtet werden, die wirksamsten zur Verfügung stehenden Massnahmen zu ergreifen, um ihre Stamm- und Gelegenheitskunden
+Massnahmen, durch die Finanzinstitute und andere mit Finanzgeschäften befasste Branchen verpflichtet werden, die wirksamsten zur Verfügung stehenden Massnahmen zu ergreifen, um ihre Stamm- und Gelegenheitskunden
 sowie Kunden, in deren Interesse Konten eröffnet werden, zu identifizieren
-sowie ihr besonderes Augenmerk auf ungewöhnliche oder verdächtige
-Geschäfte zu richten und Geschäfte zu melden, bei denen Verdacht besteht,
+sowie ihr besonderes Augenmerk auf ungewöhnliche oder verdächtige Geschäfte zu richten und Geschäfte zu melden, bei denen Verdacht besteht,
 dass sie auf eine kriminelle Tätigkeit zurückzuführen sind. Zu diesem Zweck
 erwägen die Vertragsstaaten,
-i) Vorschriften zu erlassen, durch welche die Eröffnung von Konten,
-deren Inhaber oder Nutzniesser nicht identifiziert oder nicht identifizierbar sind, verboten wird, sowie Massnahmen zu beschliessen, durch
-die gewährleistet wird, dass diese Institute die Identität der tatsächlichen Träger dieser Geschäfte überprüfen;
+i) Vorschriften zu erlassen, durch welche die Eröffnung von Konten, deren Inhaber oder Nutzniesser nicht identifiziert oder nicht identifizierbar sind, verboten wird, sowie Massnahmen zu beschliessen, durch die
+gewährleistet wird, dass diese Institute die Identität der tatsächlichen
+Träger dieser Geschäfte überprüfen;
 ii) hinsichtlich der Identifizierung von juristischen Personen die Finanzinstitute zu verpflichten, erforderlichenfalls Massnahmen zu ergreifen,
 um die rechtliche Existenz und die Struktur des Kunden zu überprüfen,
 indem sie sich aus einem amtlichen Verzeichnis oder vom Kunden
@@ -499,8 +492,7 @@ lassen; dazu gehören auch Angaben über den Namen des Kunden, die
 Rechtsform, die Adresse, die Geschäftsführer und über Bestimmungen
 über die Befugnis, für die juristische Person Verpflichtungen einzugehen;
 iii) Vorschriften zu erlassen, durch welche die Finanzinstitute verpflichtet
-werden, den zuständigen Behörden umgehend alle komplexen, ungewöhnlich umfangreichen Geschäfte sowie alle ungewöhnlichen
-Geschäftsschemen zu melden, die keinen erkennbaren wirtschaftlichen
+werden, den zuständigen Behörden umgehend alle komplexen, ungewöhnlich umfangreichen Geschäfte sowie alle ungewöhnlichen Geschäftsschemen zu melden, die keinen erkennbaren wirtschaftlichen
 oder offenkundig rechtmässigen Zweck haben, ohne dabei befürchten
 zu müssen, dass sie, wenn sie, ihren Verdacht in gutem Glauben melden, dafür wegen Nichtbeachtung einer Beschränkung der Offenlegung
 von Informationen strafrechtlich oder zivilrechtlich zur Verantwortung
@@ -542,8 +534,7 @@ die in Artikel 2 genannten Straftaten betreffend
 i) die Identität, den Aufenthaltsort und die Tätigkeiten von Personen, bei
 denen ein begründeter Verdacht besteht, dass sie an solchen Straftaten
 beteiligt sind;
-ii) die Bewegung von finanziellen Mitteln im Zusammenhang mit der
-Begehung solcher Straftaten.
+ii) die Bewegung von finanziellen Mitteln im Zusammenhang mit der Begehung solcher Straftaten.
 
 4. Die Vertragsstaaten können Informationen über die Internationale Kriminalpolizeiliche Organisation (Interpol) austauschen.
 Art. 19
@@ -694,8 +685,7 @@ Generalversammlung der Vereinten Nationen am 17. Dezember 19797.
 
 6.
 
-Protokoll zur Bekämpfung widerrechtlicher Gewalthandlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt (Montreal, 24. Februar 1988)9.
+Protokoll zur Bekämpfung widerrechtlicher Gewalthandlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt (Montreal, 24. Februar 1988)9.
 
 7.
 
@@ -727,7 +717,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 13. März 200713
+Geltungsbereich am 2. April 200813
 Vertragsstaaten
 
 Ratifikation
@@ -925,7 +915,7 @@ Finnland**
 16
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.353.22
 
@@ -946,6 +936,7 @@ Grenada
 Griechenland
 Guatemala*
 Guinea
+Guyana
 Honduras
 Indien
 Indonesien*
@@ -966,6 +957,7 @@ Kirgisistan
 Kiribati
 Kolumbien*
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kuba*
@@ -978,11 +970,9 @@ Litauen*
 Luxemburg*
 Madagaskar
 Malawi
+Malaysia*
 Malediven
 Mali
-Malta
-Marokko
-Marshallinseln
 
 7. Januar
 2002
@@ -997,6 +987,7 @@ Marshallinseln
 2002
 14. Juli
 2003
+12. September 2007 B
 25. März
 2003
 22. April
@@ -1032,6 +1023,8 @@ Marshallinseln
 15. September 2005
 14. September 2004
 25. September 2003
+20. April
+2007
 28. Oktober
 2005
 17. Februar
@@ -1051,14 +1044,12 @@ Marshallinseln
 24. September 2003
 11. August
 2003 B
+29. Mai
+2007 B
 20. April
 2004 B
 28. März
 2002
-11. November 2001
-19. September 2002
-27. Januar
-2003 B
 
 10. April
 2002
@@ -1076,6 +1067,8 @@ Marshallinseln
 2002
 13. August
 2003
+12. Oktober
+2007
 24. April
 2003
 22. Mai
@@ -1114,6 +1107,8 @@ Marshallinseln
 2004
 25. Oktober
 2003
+20. Mai
+2007
 27. November 2005
 18. März
 2004
@@ -1134,16 +1129,12 @@ Marshallinseln
 24. Oktober
 2003
 10. September 2003
+28. Juni
+2007
 20. Mai
 2004
 27. März
 2002
-10. April
-2002
-19. Oktober
-2002
-26. Februar
-2003
 17
 
 0.353.22
@@ -1157,6 +1148,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malta
+Marokko
+Marshallinseln
 Mauretanien
 Mauritius*
 Mazedonien*
@@ -1193,16 +1187,17 @@ St. Kitts und Nevis
 St. Vincent und die Grenadinen*
 Samoa
 San Marino
+Saudi-Arabien*
 Schweden**
 Schweiz
 Senegal
 Serbien
 Seychellen
-Sierra Leone
-Singapur*
-Slowakei*
-Slowenien
 
+11. November 2001
+19. September 2002
+27. Januar
+2003 B
 30. April
 2003 B
 14. Dezember 2004
@@ -1261,6 +1256,8 @@ Slowenien
 27. September 2002
 12. März
 2002
+23. August
+2007
 6. Juni
 2002
 23. September 2003
@@ -1269,11 +1266,13 @@ Slowenien
 2002
 30. März
 2004
-26. September 2003
-30. Dezember 2002
-13. September 2002
-23. September 2004
 
+10. April
+2002
+19. Oktober
+2002
+26. Februar
+2003
 30. Mai
 2003
 13. Januar
@@ -1338,6 +1337,7 @@ Slowenien
 2002
 11. April
 2002
+22. September 2007
 6. Juli
 2002
 23. Oktober
@@ -1346,14 +1346,6 @@ Slowenien
 2004
 9. November 2002
 29. April
-2004
-26. Oktober
-2003
-29. Januar
-2003
-13. Oktober
-2002
-23. Oktober
 2004
 
 18
@@ -1369,6 +1361,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Singapur*
+Slowakei*
+Slowenien
 Spanien* **
 Sri Lanka
 Südafrika
@@ -1395,8 +1391,13 @@ Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 Vereinigtes Königreich**
 Vietnam*
+Zentralafrikanische Republik
 Zypern*
 
+26. September 2003
+30. Dezember 2002
+13. September 2002
+23. September 2004
 9. April
 2002
 8. September 2000
@@ -1440,8 +1441,18 @@ Zypern*
 7. März
 2001
 25. September 2002 B
+19. Februar
+2008
 30. November 2001
 
+26. Oktober
+2003
+29. Januar
+2003
+13. Oktober
+2002
+23. Oktober
+2004
 9. Mai
 2002
 10. April
@@ -1491,6 +1502,8 @@ Zypern*
 2002
 25. Oktober
 2002
+20. März
+2008
 10. April
 2002
 
