@@ -4,8 +4,8 @@ sr: "0.353.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/302"
 title: "Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge"
 lang: "de"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20070313/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20070313-de-pdf-a.pdf"
+version: "2008-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/302/20080402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-302-20080402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. September 2003
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 13. März 2007)
+(Stand am 2. April 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
@@ -86,8 +86,7 @@ werden und die dazu bestimmt oder geeignet sind, den Tod, schwere Körperverletz
 b)
 
 Waffen oder Vorrichtungen, die dazu bestimmt oder geeignet sind, den Tod,
-schwere Körperverletzungen oder grossen Sachschaden zu verursachen,
-indem toxische Chemikalien, biologische Kampfstoffe, Toxine oder ähnliche
+schwere Körperverletzungen oder grossen Sachschaden zu verursachen, indem toxische Chemikalien, biologische Kampfstoffe, Toxine oder ähnliche
 Stoffe oder Strahlung oder radioaktive Stoffe freigesetzt, verbreitet oder zur
 Wirkung gebracht werden;
 
@@ -110,8 +109,7 @@ eingesetzt werden.
 Art. 2
 1. Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und
 vorsätzlich einen Sprengsatz oder eine andere tödliche Vorrichtung zu einem öffentlichen Ort, einer staatlichen oder öffentlichen Einrichtung, einem öffentlichen Verkehrssystem oder einer Versorgungseinrichtung befördert oder dort beziehungsweise
-gegen einen solchen Ort, eine solche Einrichtung oder ein solches System in
-Anschlag bringt, auslöst oder zur Explosion bringt in der Absicht,
+gegen einen solchen Ort, eine solche Einrichtung oder ein solches System in Anschlag bringt, auslöst oder zur Explosion bringt in der Absicht,
 a)
 
 den Tod oder schwere Körperverletzungen zu verursachen, oder
@@ -218,12 +216,9 @@ Bekämpfung terroristischer Bombenanschläge
 0.353.21
 
 3. Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
-dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der
-Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine
-Gerichtsbarkeit nach seinem innerstaatlichen Recht begründet hat. Der betreffende
+dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine Gerichtsbarkeit nach seinem innerstaatlichen Recht begründet hat. Der betreffende
 Vertragsstaat notifiziert dem Generalsekretär umgehend etwaige Änderungen.
-4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine
-Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
+4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
 dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
 der Vertragsstaaten ausliefert, die in Übereinstimmung mit Absatz 1 oder 2 ihre
 Gerichtsbarkeit begründet haben.
@@ -330,14 +325,12 @@ genannten Straftaten als politische Straftat, als eine mit einer politischen Str
 zusammenhängende oder als eine auf politischen Beweggründen beruhende Straftat
 angesehen. Folglich darf ein Ersuchen um Auslieferung oder Rechtshilfe, das auf
 einer solchen Straftat beruht, nicht allein mit der Begründung abgelehnt werden,
-dass es sich um eine politische Straftat, um eine mit einer politischen Straftat
-zusammenhängende oder um eine auf politischen Beweggründen beruhende Straftat
+dass es sich um eine politische Straftat, um eine mit einer politischen Straftat zusammenhängende oder um eine auf politischen Beweggründen beruhende Straftat
 handelt.
 Art. 12
 Dieses Übereinkommen ist nicht so auszulegen, als begründe es eine Verpflichtung
 zur Auslieferung oder zur Rechtshilfe, wenn der ersuchte Vertragsstaat ernsthafte
-Gründe zur Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 2
-genannter Straftaten oder das Rechtshilfeersuchen in Bezug auf solche Straftaten
+Gründe zur Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 2 genannter Straftaten oder das Rechtshilfeersuchen in Bezug auf solche Straftaten
 gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu
 verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser
 Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
@@ -410,13 +403,11 @@ Bekämpfung terroristischer Bombenanschläge
 
 zu bekämpfen, einschliesslich Massnahmen, um in ihren Hoheitsgebieten
 rechtswidrige Tätigkeiten von Personen, Gruppen und Organisationen zu
-verbieten, welche die Begehung von in Artikel 2 genannten Straftaten fördern, organisieren, wissentlich finanzieren, durchführen oder andere zur
-Begehung solcher Straftaten anstiften;
+verbieten, welche die Begehung von in Artikel 2 genannten Straftaten fördern, organisieren, wissentlich finanzieren, durchführen oder andere zur Begehung solcher Straftaten anstiften;
 b)
 
-indem sie genaue, nachgeprüfte Informationen in Übereinstimmung mit
-ihrem innerstaatlichen Recht austauschen und Verwaltungs- und andere
-Massnahmen, die sie gegebenenfalls treffen, um die Begehung von in Artikel 2 genannten Straftaten zu verhindern, miteinander abstimmen;
+indem sie genaue, nachgeprüfte Informationen in Übereinstimmung mit ihrem innerstaatlichen Recht austauschen und Verwaltungs- und andere Massnahmen, die sie gegebenenfalls treffen, um die Begehung von in Artikel 2
+genannten Straftaten zu verhindern, miteinander abstimmen;
 
 c)
 
@@ -510,7 +501,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Auslieferung
 
-Geltungsbereich am 13. März 20074
+Geltungsbereich am 2. April 20084
 Vertragsstaaten
 
 Ratifikation
@@ -533,7 +524,7 @@ Bahrain*
 Bangladesch
 Barbados
 Belarus
-Belgien*
+Belgien
 Belize
 Benin
 Bolivien*
@@ -701,7 +692,7 @@ Gabun
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.353.21
 
@@ -720,6 +711,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guyana
 Honduras
 Indien* **
 Indonesien*
@@ -758,7 +750,6 @@ Malaysia*
 Malediven
 Mali
 Malta
-Marshallinseln
 
 18. Februar
 2004 B
@@ -769,6 +760,7 @@ Marshallinseln
 12. Februar
 2002 B
 7. September 2000 B
+12. September 2007 B
 25. März
 2003 B
 22. September 1999
@@ -829,8 +821,6 @@ Marshallinseln
 28. März
 2002 B
 11. November 2001 B
-27. Januar
-2003
 
 19. März
 2004
@@ -844,6 +834,8 @@ Marshallinseln
 2002
 23. Mai
 2001
+12. Oktober
+2007
 24. April
 2003
 23. Mai
@@ -909,8 +901,6 @@ Marshallinseln
 27. April
 2002
 11. Dezember 2001
-26. Februar
-2003
 13
 
 0.353.21
@@ -924,6 +914,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -958,18 +950,20 @@ Russland
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 San Marino
+Saudi-Arabien*
 Schweden**
 Schweiz
 Senegal
 Serbien
 Seychellen
 Sierra Leone
+Singapur*
 Slowakei
-Slowenien
-Spanien* **
-Sri Lanka
-Südafrika
 
+9. Mai
+2007 B
+27. Januar
+2003
 30. April
 2003 B
 24. Januar
@@ -1024,6 +1018,8 @@ Südafrika
 15. September 2005 B
 12. März
 2002 B
+31. Oktober
+2007 B
 6. September 2001
 23. September 2003 B
 27. Oktober
@@ -1033,15 +1029,13 @@ Südafrika
 22. August
 2003 B
 26. September 2003 B
+31. Dezember 2007 B
 8. Dezember 2000
-25. September 2003
-30. April
-1999
-23. März
-1999
-1. Mai
-2003
 
+8. Juni
+2007
+26. Februar
+2003
 30. Mai
 2003
 23. Februar
@@ -1098,6 +1092,7 @@ Südafrika
 2005
 11. April
 2002
+30. November 2007
 6. Oktober
 2001
 23. Oktober
@@ -1108,16 +1103,10 @@ Südafrika
 21. September 2003
 26. Oktober
 2003
+30. Januar
+2008
 23. Mai
 2001
-25. Oktober
-2003
-23. Mai
-2001
-23. Mai
-2001
-31. Mai
-2003
 
 14
 
@@ -1132,11 +1121,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Slowenien
+Spanien* **
+Sri Lanka
+Südafrika
 Sudan*
 Swasiland
 São Tomé und Príncipe
 Tadschikistan
 Tansania
+Thailand
 Togo
 Tonga
 Trinidad und Tobago
@@ -1153,8 +1147,16 @@ Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
 Vereinigtes Königreich**
+Zentralafrikanische Republik
 Zypern*
 
+25. September 2003
+30. April
+1999
+23. März
+1999
+1. Mai
+2003
 8. September 2000
 4. April
 2003 B
@@ -1164,6 +1166,8 @@ Zypern*
 2002 B
 22. Januar
 2003 B
+12. Juni
+2007 B
 10. März
 2003
 9. Dezember 2002 B
@@ -1188,9 +1192,19 @@ Zypern*
 2002
 7. März
 2001
+19. Februar
+2008 B
 24. Januar
 2001
 
+25. Oktober
+2003
+23. Mai
+2001
+23. Mai
+2001
+31. Mai
+2003
 23. Mai
 2001
 4. Mai
@@ -1201,6 +1215,8 @@ Zypern*
 2002
 21. Februar
 2003
+12. Juli
+2007
 9. April
 2003
 8. Januar
@@ -1230,6 +1246,8 @@ Zypern*
 2002
 23. Mai
 2001
+20. März
+2008
 23. Mai
 2001
 
