@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "701.610"
 title: "Regolamento sull’organizzazione dei servizi del Dipartimento del territorio nell’ambito delle procedure di pianificazione e di autorizzazione di edifici e impianti"
 lang: "it"
-version: "2007-09-21"
-source: "https://www.lexfind.ch/tolv/108240/it"
+version: "2008-04-04"
+source: "https://www.lexfind.ch/tolv/108255/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20420"
 format: "pdf"
 ---
+
+7.1.1.1.3: R sull'organizzazione dei servizi del Dipartimento del territorio nell'ambito delle procedure di
+pianificazione e di autorizzazione di edifici e impianti (RsDT) - 27 febbraio 2007
 
 7.1.1.1.3
 Regolamento
@@ -40,7 +43,8 @@ La SST, in particolare:
 a)
 è responsabile della gestione dei piani che pervengono all’Amministrazione cantonale secondo le
 normative di cui alla LPT ed alla LaLPT;
-b) assegna termini ai fini della procedura;
+[1]
+b) raccoglie i necessari preavvisi interni, per i quali può imporre termini e scadenze;
 c)
 ha la facoltà, nel caso in cui i singoli Servizi avessero formulato preavvisi discordanti al riguardo di
 aspetti pianiﬁcatori nell’ambito dell’allestimento del progetto di piano direttore cantonale, dell’esame
@@ -66,9 +70,9 @@ eliminare, dopo ponderazione e veriﬁca della pratica da parte del Servizio int
 contraddizioni che si dovessero riscontrare in tale ambito;
 c) considerare nullo ogni preavviso sprovvisto di una sufficiente base legale;
 d) sottoporre la proposta di avviso cantonale ai Servizi generali.
+
 Capitolo III
 Ambito stradale
-
 Strade cantonali
 1
 Art. 5
@@ -89,7 +93,8 @@ veriﬁcano i presupposti per l’autorizzazione a pubblicare il progetto strada
 relativa proposta di decisione;
 b)
 curano, tramite la Sezione amministrativa immobiliare (in seguito SAI), la pubblicazione del progetto
-per conto del DT;1)
+[2]
+per conto del DT;
 c)
 conducono l’istruttoria nonché gli eventuali esperimenti di conciliazione e formulano per il DT la
 proposta di decisione sul progetto stradale, sulle opposizioni alla pubblica utilità e sulle domande di
@@ -130,7 +135,8 @@ gestione delle domande di costruzione secondo la legislazione edilizia cantonale
 le procedure relative agli interventi previsti dagli art. 3 e 7.
 3
 La SAI rappresenta lo Stato presso tutte le autorità decisionali, amministrative o giudiziarie, nelle
-procedure di approvazione dei progetti stradali e di espropriazione.2)
+[3]
+procedure di approvazione dei progetti stradali e di espropriazione.
 Entrata in vigore
 Art. 11
 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino uﬃciale ed entra
@@ -138,11 +144,10 @@ in vigore il 1° gennaio 2007.
 
 Pubblicato nel BU 2007, 67.
 
-Note:
-1)
+[1]
+[2]
+[3]
 
+Lett. modificata dal R 1.4.2008; in vigore dal 4.4.2008 - BU 2008, 149.
 Lett. modificata dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
-
-2)
-
 Cpv. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
