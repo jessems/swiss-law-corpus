@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.210"
 title: "Verordnung betreffend die Fussballeuropameisterschaft 2008"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20151/de"
+version: "2008-04-06"
+source: "https://www.lexfind.ch/tolv/20152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4634"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ SG 811.100.
 3)
 
 1
-1. 1. 2008 78
+1. 5. 2008 79
 
 153.210
 
@@ -131,9 +131,9 @@ Risikominimierung in Publikumsbereichen werden folgende Massnahmen getroffen:
 1. Im Stadion (Sicherheitsperimeter ohne Hospitality-Bereich) an den
 Spieltagen und im Publikumsbereich der Trainingsstadien vom 6. 6. –
 29. 6. 2008:
-a) Getränke dürfen nur offen ausgeschenkt werden. Der Ausschank
-hat in Mehrwegbechern aus Polypropylen mit einem Pfand von
-CHF 2.– zu erfolgen.
+a) 8) Getränke dürfen nur in offenen Bechern ausgeschenkt werden.
+Auf den Bechern ist ein Pfand von zwei Franken zu erheben. Die
+Becher sind nach dem Gebrauch dem Recycling bzw. der Kompostierung zuzuführen.
 b) Nahrungsmittel dürfen nur mit minimierter Verpackung oder mit
 einer Mehrwegunterlage abgegeben werden. Auf der Mehrwegunterlage muss ein Pfand von CHF 2.– erhoben werden.
 c) Druckerzeugnisse und Werbematerialien dürfen nur mit einer Bewilligung des Amtes für Umwelt und Energie verteilt werden. Das
@@ -149,8 +149,12 @@ b) Nahrungsmittel für den Verzehr im Aussenbereich dürfen nur mit
 minimierter Verpackung oder mit einer Mehrwegunterlage abgegeben werden. Auf der Mehrwegunterlage muss ein Pfand von
 CHF 2.– erhoben werden.
 
+8)
+
+§ 5 Abs. 1 lit. a in der Fassung des RRB vom 1. 4. 2008 (wirksam seit 6. 4. 2008).
+
 3
-1. 1. 2008 78
+1. 5. 2008 79
 
 153.210
 
@@ -233,7 +237,7 @@ restlos zu entfernen.
 6
 Für Reklamebegehren ist § 2 dieser Verordnung massgebend.
 5
-1. 1. 2008 78
+1. 5. 2008 79
 
 153.210
 
