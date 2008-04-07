@@ -3,78 +3,145 @@ jurisdiction: "SG"
 number: "411.5"
 title: "Verordnung zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/75455/de"
+version: "2008-04-08"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/411.5/versions/1575/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15026"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.5
 
-Verordnung
-zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe1
-vom 25. April 1961 2
+Verordnung<br>zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe\*
+
+vom 25.04.1961 (Stand 08.04.2008)
+
 Landammann und Regierungsrat des Kantons St.Gallen
+
 erlassen
-in Ausführung des Bundesgesetzes über den Militärpflichtersatz vom 12. Juni
-1959 (MPG)3 und der eidgenössischen Vollziehungsverordnung dazu vom
-14. Dezember 1959 (MPV)4
-als Verordnung:
 
-I. Behörden
-Amt für Militär und Zivilschutz
-Art. 1.5
-1 Das Amt für Militär und Zivilschutz ist nach den Bestimmungen der
-Bundesgesetzgebung über die Wehrpflichtersatzabgabe zuständige kantonale
-Behörde für:
-a) Veranlagung und Bezug;
-abis) Mahnung. Für die zweite Mahnung wird eine Gebühr von Fr. 50.erhoben;
-b) Stundung und Erlass;
-c) Rückerstattung bei Dienstnachholung.
-Sektionschefs
-Art. 2.6
-1 Die Sektionschefs sind zuständig für:
-a) Abklärung der persönlichen und wirtschaftlichen Verhältnisse von
-Ersatzpflichtigen im Erlass- und Betreibungsverfahren;
-b) Bescheinigung der Zahlung im Dienstbüchlein;
-c) Erteilung von Auskünften an Ersatzpflichtige.
-2 Das Amt für Militär und Zivilschutz kann ihnen weitere Aufgaben
-übertragen.
-Art. 3 bis 17. 7
-1
+in Ausführung des Bundesgesetzes über den Militärpflichtersatz vom 12. Juni 1959 (MPG)[^1] und der eidgenössischen Vollziehungsverordnung dazu vom 14. Dezember 1959 (MPV)[^2]
 
-VII. Schlussbestimmungen
-Aufhebung bisherigen Rechtes
-Art. 18.
-1 Die Vollzugsverordnung zum Bundesgesetz betreffend den
-Militärpflichtersatz vom 27. Juni 19558 wird aufgehoben.
-Vollzugsbeginn
-Art. 19.
-1
-Diese Verordnung gelangt rückwirkend ab 1. Januar 1961 zur Anwendung.
+als Verordnung:[^3]
 
-Schlussbestimmungen des Nachtrags vom 16. Dezember 19979
-II.
-Die Verordnung über die Sektionschefs vom 9. Dezember 1986 10 wird wie
-folgt geändert:
+# (1.) I. Behörden
 
-In Art. 3 Abs. 1 lit. a wird «Militärpflichtersatz» durch «Wehrpflichtersatz»
-ersetzt.
+###### Art. 1\* Amt für Militär und Zivilschutz
 
-1 Geändert durch III. Nachtrag zum GeschR.
-2 nGS 2, 67; nGS 10-127; nGS 33-8. In Vollzug ab 1. Januar 1961. Geändert
-durch Nachtrag vom 16. Dezember 1997, nGS 33-7; Abschnitt V des
-Nachtrags zur V zum EG zur Bundesgesetzgebung über den Zivilschutz vom
+<sup>1</sup> Das Amt für Militär und Zivilschutz ist nach den Bestimmungen der Bundesgesetzgebung über die Wehrpflichtersatzabgabe zuständige kantonale Behörde für:
 
-26. Juni 2001, nGS 36-69 (sGS 413.11); Abschnitt V des III. Nachtrags zum
-GeschR vom 11. November 2003, nGS 38-91 (sGS 141.3).
-3 BG über den Wehrpflichtersatz vom 12. Juni 1959, SR 661.
-4 AS 1959, 2052; AS 1972, 6; inzwischen aufgehoben und ersetzt durch
-eidgV über den Wehrpflichtersatz vom 30. August 1995, SR 661.1.
-5 Geändert durch III. Nachtrag zum GeschR.
-6 Geändert durch Nachtrag zur V zum EG zur Bundesgesetzgebung über
-den Zivilschutz.
-7 Aufgehoben durch Nachtrag.
-8 bGS 1, 632.
-9 nGS 33-7.
-10 sGS 411.15.
+- a) Veranlagung und Bezug;
+- a<sup>bis</sup>) Mahnung. Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben;
+- b) Stundung und Erlass;
+- c) Rückerstattung bei Dienstnachholung.
+
+###### Art. 2\* Sektionschefs
+
+<sup>1</sup> Die Sektionschefs sind zuständig für:
+
+- a) Abklärung der persönlichen und wirtschaftlichen Verhältnisse von Ersatzpflichtigen im Erlass- und Betreibungsverfahren;
+- b) Bescheinigung der Zahlung im Dienstbüchlein;
+- c) Erteilung von Auskünften an Ersatzpflichtige.
+
+<sup>2</sup> Das Amt für Militär und Zivilschutz kann ihnen weitere Aufgaben übertragen.
+
+###### Art. 3\* …
+
+###### Art. 4\* …
+
+###### Art. 5\* …
+
+###### Art. 6\* …
+
+###### Art. 7\* …
+
+###### Art. 8\* …
+
+###### Art. 9\* …
+
+###### Art. 10\* …
+
+###### Art. 11\* …
+
+###### Art. 12\* …
+
+###### Art. 13\* …
+
+###### Art. 14\* …
+
+###### Art. 15\* …
+
+###### Art. 16\* …
+
+###### Art. 17\* …
+
+# (7.) VII. Schlussbestimmungen
+
+###### Art. 17<sup>bis</sup>\* Rechtsmittel
+
+<sup>1</sup> Verfügungen des Amtes für Militär und Zivilschutz betreffend Erlass[^4] können mit Rekurs bei der Verwaltungsrekurskommission angefochten werden.
+
+###### Art. 18 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Vollzugsverordnung zum Bundesgesetz betreffend den Militärpflichtersatz vom 27. Juni 1955[^5] wird aufgehoben.
+
+###### Art. 19 Vollzugsbeginn
+
+<sup>1</sup> Diese Verordnung gelangt rückwirkend ab 1. Januar 1961 zur Anwendung.
+
+nGS 2, 67
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2, 67 | 25.04.1961 | 01.01.1961 |
+| Erlasstitel | geändert | 38–91 | 11.11.2003 | *keine Angabe* |
+| Art. 1 | geändert | 38–91 | 11.11.2003 | *keine Angabe* |
+| Art. 2 | geändert | 36–69 | 26.06.2001 | *keine Angabe* |
+| Art. 3 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 4 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 5 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 6 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 7 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 8 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 9 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 10 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 11 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 12 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 13 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 14 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 15 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 16 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 17 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
+| Art. 17<sup>bis</sup> | eingefügt | 43–102 | 08.04.2008 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 25.04.1961 | 01.01.1961 | Erlass | Grunderlass | 2, 67 |
+| 16.12.1997 | *keine Angabe* | Art. 3 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 4 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 5 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 6 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 7 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 8 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 9 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 10 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 11 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 12 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 13 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 14 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 15 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 16 | aufgehoben | 33–7 |
+| 16.12.1997 | *keine Angabe* | Art. 17 | aufgehoben | 33–7 |
+| 26.06.2001 | *keine Angabe* | Art. 2 | geändert | 36–69 |
+| 11.11.2003 | *keine Angabe* | Erlasstitel | geändert | 38–91 |
+| 11.11.2003 | *keine Angabe* | Art. 1 | geändert | 38–91 |
+| 08.04.2008 | *keine Angabe* | Art. 17<sup>bis</sup> | eingefügt | 43–102 |
+
+[^1]: BG über die Wehrpflichtersatzabgabe vom 12.Juni 1959, SR 661.
+[^2]: AS 1959, 2052; AS 1972, 6; inzwischen aufgehoben und ersetzt durch die eidgV über die Wehrpflichtersatzabgabe vom 30. August 1995, SR 661.1.
+[^3]: nGS 2, 67; nGS 10–127; nGS 33–8; nGS 36–68. In Vollzug ab 1. Januar 1961.
+[^4]: Art. 37 Abs. 2 des BG über die Wehrpflichtersatzabgabe vom 12. Juni 1959, SR 661.
+[^5]: bGS 1, 632.
