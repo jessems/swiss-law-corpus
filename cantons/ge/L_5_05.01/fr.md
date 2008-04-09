@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d'application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2008-02-14"
-source: "https://www.lexfind.ch/tolv/176269/fr"
+version: "2008-04-10"
+source: "https://www.lexfind.ch/tolv/176270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -1060,8 +1060,11 @@ Art. 182(11)
 Art. 183 Remises et granges
 Les locaux tels que remises, fenières ou granges ne peuvent servir de garage pour les autos, les tracteurs ou les motos.
 Art. 184 Ventilation
-1 La teneur en monoxyde de carbone ne doit jamais dépasser 50 ppm pour les garages occupés en permanence par des travailleurs et 100 ppm pour les autres.
-2 Une installation de ventilation forcée peut être exigée, si les conditions fixées à l'alinéa 1 ne sont pas respectées.(11)
+1 La teneur en monoxyde de carbone ne doit pas dépasser les valeurs moyenne (VME) et limite (VLE) d'exposition fixées par la SUVA.
+2 En cas de dépassement de ces valeurs dans un garage collectif existant :
+
+a) une installation de ventilation forcée peut être exigée;
+b) une mise en garde sur les conséquences d'un séjour prolongé dans le garage assortie de conseils est affichée par le propriétaire aux entrées et sorties de celui-ci.
 
 [Art. 185, 186, 187, 188, 189](74)
 Art. 190 Sol
@@ -1092,8 +1095,8 @@ l'autorisation de construire des charges nécessaires au contrôle du respect de
 § 4 Ateliers de réparation
 Art. 205(74)
 Art. 206 Evacuation
-1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d'échappement permettant l'évacuation directe des gaz d'échappement sur l'extérieur.
 
+1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d'échappement permettant l'évacuation directe des gaz d'échappement sur l'extérieur.
 2 Il est interdit d'essayer un moteur sans que les gaz soient évacués par ledit dispositif.
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
@@ -1107,6 +1110,7 @@ Art. 211 Champ d'application
 une gêne pour la circulation, soit notamment :
 a) les stations-service;
 b) les postes de distribution de carburants;
+
 c) les installations annexes s'y rapportant.
 2 Les articles 211 à 215 ne s'appliquent pas à la construction ou à la transformation d'une station dont l'exploitation est liée à celle, considérée comme principale, d'une autre construction,
 lorsque seuls les usagers de cette dernière peuvent accéder à la station du fait de son aménagement.
@@ -1183,16 +1187,15 @@ Art. 217 Généralités
 Champ d'application
 
 1 Le présent règlement s'applique à tout emplacement affecté durant toute l'année, ou une partie de l'année seulement, à l'installation, à titre d'habitation temporaire, de tentes, caravanes et
-
 véhicules assimilés.
 2 Une installation de campement, particulièrement une caravane, laissée à demeure sur un terrain, lors même qu'elle ne serait pas occupée de manière continue, peut être considérée, selon les
-
 cas, comme habitation.
+
 Art. 218 Autorisation
 La création et la modification d'un camp sont soumises à l'octroi d'une autorisation de construire, à teneur de l'article 1 de la loi.
 Art. 219 Occupation du terrain
-
 1 Le taux d'occupation maximum d'un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins et installations sanitaires compris).
+
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par installation.
 Art. 220 Accès
 1 L'accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
@@ -1221,8 +1224,8 @@ d) une poubelle ou un conteneur de 75 litres de capacité, pour 35 personnes.
 Art. 223 Eaux usées
 1 Un camp doit être établi sur un terrain desservi soit par un égout conduisant les eaux usées à une station d'épuration suffisante, soit par l'un des émissaires suivants : Rhône, Arve, Laire, Aire,
 Allondon, Versoix.
-2 Dans le second cas, soit lorsque le camp est desservi par un émissaire, il doit comporter une station biologique et un effluent conformes aux normes en vigueur en la matière. Le département
 
+2 Dans le second cas, soit lorsque le camp est desservi par un émissaire, il doit comporter une station biologique et un effluent conformes aux normes en vigueur en la matière. Le département
 peut exiger un contrat d'entretien et de vidange.
 3 Toutefois, selon les circonstances, et lorsque le camp est conçu pour 90 occupants au maximum, la station biologique peut être remplacée par une fosse digestive, à raison de 2 m3 par
 occupant.
@@ -1298,10 +1301,10 @@ d) des constructions basses, même au-delà des limites fixées par les articles
 2 Restent réservées les dispositions sur les droits de jour et celles des plans d'aménagement et d'extension.
 Art. 237 Constructions sur cour
 1 Exceptionnellement, notamment lorsqu'un plan localisé de quartier le prévoit, des constructions basses peuvent être édifiées sur cour, à proximité des façades où s'ouvrent des jours, à
+
 condition :(39)
 a) qu'elles ne privent pas ces jours d'air et de lumière;
 b) qu'elles soient implantées à 4 m au moins de la façade, à moins que leur hauteur, toiture comprise, ne dépasse pas celle de la base de ces jours;
-
 c) qu'elles soient inscrites dans un gabarit limité par une ligne faisant un angle de 30° sur l'horizontale partant de la base inférieure des jours (croquis n° V).
 2 Des constructions de peu d'importance peuvent être édifiées sur cour, aux conditions prévues à l'alinéa précédent.
 
@@ -1365,6 +1368,7 @@ Art. 248 Porcheries
 en cinquième zone.(39)
 2 La construction de porcheries industrielles n'est autorisée qu'en zone agricole, s'il n'en résulte pas d'inconvénients graves pour le voisinage. Elle est interdite dans les villages et hameaux.(39)
 3 Demeurent réservées les dispositions du règlement d'exécution de la loi sur les eaux, du 15 mars 2006.(91)
+
 Art. 249(28)
 Art. 249A(25) Cabane à outils
 1 En zone agricole, le département peut, sur requête, tolérer à bien plaire la pose de cabanes amovibles sans fenêtres, de dimensions très modestes, soit de l'ordre de 5 m2 au sol et 2 m en
@@ -1406,7 +1410,6 @@ Exonération
 2 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics.
 3 Sont notamment considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
-
 Art. 255(39) Perception
 Le département notifie également un bordereau relatif à l'émolument administratif dont le recouvrement est effectué selon le chapitre II du titre VI de la loi.
 Art. 256 Saillies sur voie publique
@@ -1424,12 +1427,13 @@ Art. 258 Mode de calcul
 d'étages, rez-de-chaussée et sous-sol compris.
 2 Toutefois, lorsque l'autorisation concerne la transformation, la rénovation ou l'agrandissement d'une construction, la surface prise en compte est celle des locaux transformés, rénovés ou
 nouveaux.
-
 3 Lorsque la transformation ou la rénovation est de peu d'importance ou que la surface ne peut être déterminée, l'émolument est fixe.
+
 4 La contenance des réservoirs prise en compte pour le calcul de l'émolument est égale au volume intérieur réel de ceux-ci.
 Art. 259 Tarif
 Le tarif des émoluments est le suivant :
 1 Emoluments d'enregistrement de dossier :
+
 Demande préalable Demande définitive Demande démolition
 A. Immeubles d'habitation, commerciaux, bâtiments industriels
 
@@ -1571,15 +1575,6 @@ Fixe
 
 —
 
-1.2 Villas
-
-2. Bâtiments industriels
-- surtaxe en zone de développement
-3. Bâtiments commerciaux
-- surtaxe en zone de développement
-4. Constructions basses, garages, entrepôts, constructions agricoles
-- surtaxe en zone de développement
-
 4,40 F
 
 220 F
@@ -1593,6 +1588,15 @@ Fixe
 11 F 1 100 F
 
 —
+
+1.2 Villas
+
+2. Bâtiments industriels
+- surtaxe en zone de développement
+3. Bâtiments commerciaux
+- surtaxe en zone de développement
+4. Constructions basses, garages, entrepôts, constructions agricoles
+- surtaxe en zone de développement
 
 5,50 F
 
@@ -1618,13 +1622,6 @@ Fixe
 
 —
 
-7. Parc de stationnement à ciel ouvert
-8. Piscines
-9. Aménagements extérieurs et remblayages
-10. Collecteurs d'eaux usées et pluviales
-11. Transformations
-12. Autres autorisations
-
 55 F
 
 3,30 F
@@ -1645,15 +1642,21 @@ Fixe
 
 —
 
+7. Parc de stationnement à ciel ouvert
+8. Piscines
+9. Aménagements extérieurs et remblayages
+10. Collecteurs d'eaux usées et pluviales
+11. Transformations
+
 —
-
-— 110 F
-
 11 F
 
+— 110 F
 110 F
 
 —
+
+12. Autres autorisations
 
 —
 
@@ -1663,7 +1666,6 @@ Fixe
 
 En cas de constructions mixtes (commerce, logements), le tarif utilisé est celui de la partie la plus importante.
 C. Demandes de démolition :
-
 Objet
 
 Par unité Min. Fixe
@@ -1776,13 +1778,13 @@ B. Mises en service et dépôts :
 
 III. Ascenseurs et monte-charge
 A. Autorisations de construire :
-Objet
-
 Par unité Min.
 
 Fixe
 
 1. Jusqu'à 50 kg de charge
+
+Objet
 
 —
 
@@ -1872,6 +1874,7 @@ Elimination
 
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
 Art. 264(93) Tarif
+
 Le montant des frais est calculé conformément au tarif ci-après :
 a)
 
@@ -2612,5 +2615,11 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 06.02.2008
 
 14.02.2008
+
+97. n.t. : 184
+
+02.04.2008
+
+10.04.2008
 
 133/2) 133/1
