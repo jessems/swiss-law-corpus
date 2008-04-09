@@ -1,30 +1,34 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15.20"
-title: "Règlement relatif à l'adaptation des traitements au coût de la vie"
+title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2007-04-26"
-source: "https://www.lexfind.ch/tolv/176612/fr"
+version: "2008-04-10"
+source: "https://www.lexfind.ch/tolv/176614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
 
-Règlement relatif à l'adaptation des traitements
+Règlement relatif à l’adaptation des traitements
 au coût de la vie
 (RATCV)
 
 B 5 15.20
 
 Tableau historique
-du 18 avril 2007
-(Entrée en vigueur : 26 avril 2007)
+du 2 avril 2008
+(Entrée en vigueur : 10 avril 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973,
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973,
 arrête :
-Art. 1 Echelle des traitements en 2007
-Les traitements annuels sont adaptés au coût de la vie de 0,4% dès le 1 er janvier 2007 sur la base de l'échelle des traitements de 2006, conformément au tableau suivant :
-Classe Minimum Maximum Augmentations annuelles
+Art. 1 Echelle des traitements en 2008
+L'échelle des traitements au 1 er janvier 2008 est fixée conformément au tableau suivant :
+Classe Minimum Maximum
+
+Augmentations
+annuelles
+
 F
 
 F
@@ -33,246 +37,246 @@ F
 
 1
 
-40 955
+41 243
 
-59 390
+59 813
 
-1 229
+1 238
 
 2
 
-42 798
+43 099
 
-61 428
+61 849
 
-1 242
+1 250
 
 3
 
-44 724
+45 039
 
-63 519
-
-1 253
-
-4
-
-46 737
-
-65 667
+63 969
 
 1 262
 
+4
+
+47 066
+
+66 131
+
+1 271
+
 5
 
-48 840
+49 184
 
-67 890
+68 369
 
-1 270
+1 279
 
 6
 
-51 038
+51 397
 
-70 178
+70 672
 
-1 276
+1 285
 
 7
 
-53 335
+53 710
 
-73 345
+73 855
 
-1 334
+1 343
 
 8
 
-55 735
+56 127
 
-76 645
+77 187
 
-1 394
+1 404
 
 9
 
-58 243
+58 652
 
-80 098
+80 657
 
-1 457
+1 467
 
 10
 
-60 864
+61 292
 
-83 694
+84 287
 
-1 522
+1 533
 
 11
 
-63 602
+64 050
 
-87 467
+88 080
 
-1 591
+1 602
 
 12
 
-66 464
+66 932
 
-91 394
+92 042
 
-1 662
+1 674
 
 13
 
-69 455
+69 944
 
-95 510
+96 179
 
-1 737
+1 749
 
 14
 
-72 581
+73 091
 
-99 806
+100 511
 
-1 815
+1 828
 
 15
 
-75 847
+76 380
 
-104 302
+105 030
 
-1 897
+1 910
 
 16
 
-79 260
+79 817
 
-108 990
+109 757
 
-1 982
+1 996
 
 17
 
-82 827
+83 409
 
-113 892
+114 699
 
-2 071
+2 086
 
 18
 
-86 554
+87 162
 
-119 014
+119 862
 
-2 164
+2 180
 
 19
 
-90 449
+91 085
 
-124 379
+125 255
 
-2 262
+2 278
 
 20
 
-94 519
+95 184
 
-129 964
+130 884
 
-2 363
+2 380
 
 21
 
-98 772
+99 467
 
-135 822
+136 772
 
-2 470
+2 487
 
 22
 
-103 217 141 932
+103 943 142 928
 
-2 581
+2 599
 
 23
 
-107 862 148 317
+108 620 149 360
 
-2 697
+2 716
 
 24
 
-112 715 154 985
+113 508 156 078
 
-2 818
+2 838
 
 25
 
-117 788 161 963
+118 616 163 106
 
-2 945
+2 966
 
 26
 
-123 088 169 258
+123 954 170 439
 
-3 078
+3 099
 
 27
 
-128 627 176 867
+129 532 178 117
 
-3 216
+3 239
 
 28
 
-134 415 184 830
+135 360 186 120
 
-3 361
+3 384
 
 29
 
-140 464 193 144
+141 452 194 507
 
-3 512
+3 537
 
 30
 
-146 785 201 835
+147 817 203 257
 
-3 670
+3 696
 
 31
 
-153 390 210 915
+154 469 212 399
 
-3 835
+3 862
 
 32
 
-160 293 220 413
+161 420 221 960
 
-4 008
+4 036
 
 33
 
-167 506 230 326
+168 684 231 954
 
-4 188
+4 218
 
 Art. 2 Clause abrogatoire
-Le règlement relatif à l'adaptation des traitements au coût de la vie, du 6 septembre 2006, est abrogé.
+Le règlement relatif à l’adaptation des traitements au coût de la vie, du 18 avril 2007, est abrogé.
 Art. 3 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -287,7 +291,7 @@ R relatif à l'adaptation des traitements au coût de la vie
 Modification : néant
 
 Date d'adoption
-18.04.2007
+02.04.2008
 
 Entrée en vigueur
-26.04.2007
+10.04.2008
