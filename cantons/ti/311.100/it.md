@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "311.100"
 title: "Legge di procedura per le contravvenzioni"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100819/it"
+version: "2008-04-11"
+source: "https://www.lexfind.ch/tolv/100824/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19657"
 format: "pdf"
 ---
@@ -240,15 +240,15 @@ su richiesta del Consiglio di Stato, in pena detentiva sostitutiva o in lavoro d
 2
 Per le contravvenzioni a leggi cantonali si applicano gli art. 106 cpv. 2-5 e 107 CPS.
 3
-Contro la decisione di commutazione il condannato e l’autorità istante possono interporre ricorso alla
-Camera dei ricorsi penali giusta l’art. 341 del codice di procedura penale.
-II. Minorenni23)
-Art. 2924) Se il minorenne non paga la multa, la stessa è commutata dal Giudice dell’applicazione della
+Contro la decisione di commutazione il condannato e l’autorità istante possono interporre ricorso alla Corte
+di cassazione e revisione penale giusta l’art. 341 del Codice di procedura penale.23)
+II. Minorenni24)
+Art. 2925) Se il minorenne non paga la multa, la stessa è commutata dal Giudice dell’applicazione della
 pena in una prestazione personale fino a 10 giorni o in privazione della libertà fino a 30 giorni.
 Entrata in vigore
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato ne stabilisce l’entrata in vigore. 25)
+Il Consiglio di Stato ne stabilisce l’entrata in vigore. 26)
 
 Pubblicato nel BU 1995, 537.
 
@@ -336,12 +336,16 @@ Norma transitoria: BU 2007, 21. (27 novembre 2006)
 dell’autorità designata dal diritto anteriore (Pretura penale).
 23)
 
-Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
+Cpv. modificato dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 204.
 
 24)
 
-Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
+Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
 
 25)
+
+Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
+
+26)
 
 Entrata in vigore: 1.1.1996 - BU 1995, 537.
