@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.100"
 title: "Legge organica patriziale"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122640/it"
+version: "2008-04-11"
+source: "https://www.lexfind.ch/tolv/122643/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22114"
 format: "pdf"
 ---
@@ -963,8 +963,8 @@ Non essendo possibile l’incasso, il Giudice dell’applicazione della pena, su
 previa diﬃda di dieci giorni, commuta la multa in pena detentiva sostitutiva ﬁno a un massimo di tre mesi
 con comunicazione all’autorità di esecuzione.9)10)
 5
-Contro la decisione di commutazione della multa il condannato e il municipio possono interporre ricorso
-alla Camera dei ricorsi penali giusta l’art. 341 del codice di procedura penale.11)12)
+Contro la decisione di commutazione della multa il condannato e l’uﬃcio patriziale possono interporre
+ricorso alla Corte di cassazione e revisione penale giusta l’art. 341 del Codice di procedura penale.11)12)
 TITOLO VI
 Regolamenti
 Regolamenti
@@ -1279,8 +1279,8 @@ Norma transitoria: BU 2007, 21. (27 novembre 2006)
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
 dell’autorità designata dal diritto anteriore (Tribunale Cantonale Amministrativo).
 11)
-Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17; precedente modiﬁca:
-BU 1994, 285.
+Cpv. modiﬁcato dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 204; precedenti
+modifiche: BU 1994, 285; BU 2007, 17.
 
 12)
 Norma transitoria: BU 2007, 21. (27 novembre 2006)
