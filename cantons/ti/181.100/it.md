@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.100"
 title: "Legge organica comunale"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108970/it"
+version: "2008-04-11"
+source: "https://www.lexfind.ch/tolv/108978/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20495"
 format: "pdf"
 ---
@@ -1179,7 +1179,7 @@ diﬃda di 10 giorni, commuta la multa in pena detentiva sostitutiva ﬁno a un 
 comunicazione all’autorità di esecuzione.119)120)
 5
 Contro la decisione di commutazione della multa il condannato e il municipio possono interporre ricorso
-alla Camera dei ricorsi penali giusta l’art. 341 del codice di procedura penale.121)122)
+alla Corte di cassazione e revisione penale giusta l’art. 341 del Codice di procedura penale.121)122)
 TITOLO V
 Funzionamento amministrativo del comune
 CAPITOLO I
@@ -2204,8 +2204,8 @@ Norma Transitoria: BU 2007, 21 (27 novembre 2006).
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
 dell’autorità designata dal diritto anteriore (Tribunale cantonale amministrativo).
 121)
-Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17; precedente modiﬁca:
-BU 1994, 285.
+Cpv. modiﬁcato dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 204; precedenti
+modifiche: BU 1994, 285; BU 2007, 17.
 122)
 Norma Transitoria: BU 2007, 21 (27 novembre 2006).
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
