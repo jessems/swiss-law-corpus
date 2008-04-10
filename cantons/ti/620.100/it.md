@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "620.100"
 title: "Legge sui sussidi cantonali"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/100476/it"
+version: "2008-04-11"
+source: "https://www.lexfind.ch/tolv/100478/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19603"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ loro concessione avviene a titolo gratuito o a condizioni di favore, i mutui, le
 garanzia, i servizi e le prestazioni in natura.
 3
 Non sono considerati sussidi le prestazioni sociali di cui alla Legge sull’armonizzazione e il coordinamento
-delle prestazioni sociali del 5 giugno 2000 (Laps). 1)
+delle prestazioni sociali del 5 giugno 2000 (Laps).1)
 Sussidi obbligatori e sussidi facoltativi
 1I sussidi per i quali la base legale che li istituisce riconosce al destinatario un diritto al loro
 Art. 4
@@ -91,11 +91,22 @@ e) l’istanza esecutiva competente per le decisioni relative al sussidio.
 CAPITOLO III
 Disposizioni comuni della legislazione cantonale in materia di sussidi
 Domanda e obblighi di informazione
-1Il sussidio viene concesso a domanda scritta.
+1
 Art. 8
-2Il richiedente deve fornire all’istanza esecutiva competente, o ai servizi da essa delegati, tutte le
-informazioni necessarie, autorizzandola inoltre ad esaminare gli atti pertinenti e ad accedere ai luoghi.
-3Tali obblighi sussistono anche dopo la concessione del sussidio.
+Il sussidio viene concesso a domanda scritta.
+2
+Il richiedente deve fornire gratuitamente all’istanza esecutiva competente, o ai servizi da essa delegati,
+tutte le informazioni necessarie per accertare i suoi diritti e per stabilire l’importo del sussidio,
+autorizzandola inoltre ad esaminare gli atti pertinenti e ad accedere ai luoghi.3)
+3
+Tali obblighi sussistono anche dopo la concessione del sussidio.
+4
+Se il richiedente non fornisce suﬃciente collaborazione nell’adempimento dei suoi obblighi d’informazione
+all’istanza esecutiva competente o ai servizi da essa delegati, il sussidio può essere negato.4)
+5
+Le autorità amministrative e giudiziarie del Cantone e dei Comuni, anche se vincolate dal segreto d’uﬃcio,
+comunicano gratuitamente, su richiesta, tutte le informazioni necessarie per l’applicazione della presente
+legge alle autorità incaricate della sua esecuzione.5)
 Ordine di priorità
 1Se le domande di sussidio, presentate o prevedibili, superano il credito di ﬁnanziamento
 Art. 9
@@ -128,6 +139,7 @@ b)
 della ponderazione degli interessi, federale, cantonale e locale, dei terzi avvantaggiati e del
 destinatario, all’adempimento del compito sussidiato.
 2Se l’adempimento di un compito soddisfa i presupposti per la concessione di più sussidi cantonali, la spesa
+
 globale è ripartita tra i singoli interessi in causa e i sussidi sono concessi in proporzione alle corrispondenti
 quote; se tale ripartizione non è possibile oppure è irrazionale, è concessa la prestazione che corrisponde
 meglio al compito.
@@ -135,7 +147,6 @@ Concessione del sussidio
 1Il sussidio viene concesso mediante decisione dell’istanza esecutiva competente.
 Art. 13
 2La decisione indica la base legale, la natura e l’importo del sussidio, l’oggetto e l’ammontare delle spese
-
 computate e delle altre fonti di finanziamento considerate.
 3Se il sussidio è ricorrente la decisione indica inoltre la durata del periodo sussidiato.
 4L’istanza esecutiva competente può stabilire gli oneri e le condizioni necessari a garantire un’utilizzazione
@@ -191,6 +202,7 @@ dal giorno del versamento.
 3Se l’acquirente dell’oggetto alienato soddisfa i presupposti per la concessione del sussidio e assume tutti
 gli obblighi del destinatario, l’istanza esecutiva competente può eﬀettuare, parzialmente o totalmente, il
 versamento e rinunciare alla restituzione del sussidio.
+
 c) messa in mora e casi di rigore
 1La decisione di riﬁuto del versamento e di restituzione del sussidio deve, di regola, essere
 Art. 19
@@ -198,7 +210,6 @@ preceduta dall’assegnazione di un termine perentorio, sino ad un massimo di tr
 ripristinare la destinazione conforme.
 2Nei casi di rigore, l’istanza esecutiva competente può ridurre, in misura parziale, l’obbligo di restituzione.
 Prescrizione
-
 1Il diritto al versamento o alla restituzione di sussidi si prescrive in cinque anni.
 Art. 20
 2Se il diritto risulta da un reato per il quale la legislazione penale prevede un termine di prescrizione più
@@ -208,7 +219,6 @@ concessione del sussidio. La prescrizione del diritto alla restituzione inizia a
 l’istanza esecutiva competente ha avuto conoscenza del motivo della restituzione.
 4La prescrizione del diritto alla restituzione è interrotta da qualsiasi diﬃda scritta. Essa è sospesa ﬁntanto
 che il debitore non può essere escusso in Svizzera.
-
 Contravvenzioni
 1È punito con la multa sino a 20’000 franchi:
 Art. 21
@@ -229,7 +239,7 @@ Diritto applicabile
 Art. 22
 2
 Per la procedura sono applicabili la Legge di procedura per le cause amministrative e la Legge di
-procedura per le contravvenzioni.3)
+procedura per le contravvenzioni.6)
 Istanza esecutiva competente
 1Le decisioni relative al sussidio e in materia di contravvenzioni sono di competenza del
 Art. 23
@@ -246,7 +256,7 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 25
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 4)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 7)
 
 Pubblicata nel BU 1994, 517.
 
@@ -261,8 +271,20 @@ Lett. modificata dalla L 25.6.2002; in vigore dal 1.1.2003 - BU 2002, 443.
 
 3)
 
-Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
+Cpv. modificato dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
 
 4)
+
+Cpv. introdotto dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
+
+5)
+
+Cpv. introdotto dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
+
+6)
+
+Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
+
+7)
 
 Entrata in vigore: 1° gennaio 1995 - BU 1994, 517.
