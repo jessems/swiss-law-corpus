@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2007-09-21"
-source: "https://www.lexfind.ch/tolv/123290/it"
+version: "2008-04-11"
+source: "https://www.lexfind.ch/tolv/123293/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -124,6 +124,8 @@ Centro sistemi informativi
 Divisione della cultura (DCult)
 Divisione dell’ambiente (DA)
 
+Ufficio protezione civile (UPCi)
+
 Decreto esecutivo (DE) Bollettino ufficiale (BU)
 Consiglio di Stato (CdS) Dipartimento delle
 istituzioni (DI)
@@ -137,8 +139,6 @@ Sezione delle finanze (SF)
 Divisione delle costruzioni (DCostr)
 Sezione dello sviluppo territoriale
 (SST)
-
-Ufficio protezione civile (UPCi)
 
 Sezione delle bonifiche e del
 catasto (SBC)
@@ -158,8 +158,8 @@ prescolastica / Uﬃcio dell’insegnamento primario / Uﬃcio dell’educazione
 dell’insegnamento medio / Uﬃcio dell’insegnamento medio superiore / Uﬃcio della formazione artigianale /
 Uﬃcio della formazione industriale / Uﬃcio della formazione commerciale / Uﬃcio della formazione
 sociosanitaria
-DELEGHE GENERALI
 
+DELEGHE GENERALI
 DELEGHE GENERALI ESTESE A TUTTA L’AMMINISTRAZIONE:
 QUESTE DELEGHE PREVALGONO SULLE VOCI DI SPESA PREVISTE DAI CENTRI COSTO, SONO
 SUSSIDIARIE A QUELLE SETTORIALI CONTEMPLATE DAI REGOLAMENTI (ALLEGATO).
@@ -766,7 +766,7 @@ L
 
 6 cpv. 5
 
-Accordo indennità per spese di trasloco
+accordo indennità per spese di trasloco
 
 CdS
 
@@ -780,7 +780,8 @@ L
 
 10
 
-Riduzione del grado di occupazione su CdS
+riduzione del grado di occupazione su
+CdS
 richiesta del dipendente e con l’accordo
 del funzionario dirigente responsabile
 
@@ -1082,7 +1083,7 @@ DL
 
 2. 5
 
-Concessione di sussidi
+concessione di sussidi
 
 CdS
 
@@ -1096,7 +1097,7 @@ DL
 
 9
 
-Revoca e restituzione
+revoca e restituzione
 di sussidi
 
 CdS
@@ -2216,69 +2217,458 @@ L
 
 6.1.1.1
 
-13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
-
-CdS
-
-Medico cantonale
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione - Revoca
-autorizzazione
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
-
-CdS
-
-Medico cantonale
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione - Revoca
-autorizzazione
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
 4 cpv. 4
 
 competenze finanziarie per il
 sussidiamento, la partecipazione alla
-gestione e la gestione autonoma
+gestione e la gestione autonoma.
 
 CdS
 
-DSS fino a fr. 100'000.–
-Divisione
-fino a fr. 30'000.–
-Sez. sanitaria
-fino a fr. 10'000
+DSS fino a fr. 100’000.–
+Divisione fino a fr.
+30’000.–
+Sez. sanitaria fino a fr.
+10’000
+
+NO
+
+L
+
+6.1.1.1
+
+13 cpv. 1
+
+medicina della procreazione Autorizzazione, vigilanza.
+medicina della procreazione - Revoca
+autorizzazione.
+
+CdS
+
+Medico cantonale
+
+NO
+
+L
+
+6.1.1.1
+
+13 cpv. 1
+
+CdS
+
+DSS
+
+NO
+
+L
+
+6.1.1.1
+
+13 cpv. 1
+perseguimento penale dell’alienazione CdS
+Legge
+di patrimonio germinale umano o
+sanitaria in
+prodotti di embrioni o feti.
+combinazione
+con art 32
+cpv. 2 Legge
+medicina
+sulla
+procreazione
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+13 cpv. 1
+perseguimento penale dell’attività in
+Legge
+ambito di medicina sulla procreazione
+sanitaria in
+senza consenso o senza
+combinazione autorizzazione.
+con art 34
+Legge
+medicina
+sulla
+procreazione
+
+CdS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+13 cpv. 1
+contravvenzioni alla Legge sulla
+Legge
+medicina sulla procreazione.
+sanitaria in
+combinazione
+con art 37
+Legge
+medicina
+sulla
+procreazione
+
+CdS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1, 55 concessione autorizzazioni al libero
+cpv. 1 Legge esercizio di una professione medica
+sanitaria in
+universitaria.
+combinazione
+con 34
+LPMed
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1, 55 nulla osta al libero esercizio di una
+DSS
+cpv. 1 Legge professione medica universitaria da
+sanitaria in
+parte di cittadini esteri che, in virtù di un
+combinazione trattato internazionale, possono
+con 35 cpv. 3 esercitare liberamente per un periodo
+LPMed
+non superiore ai 90 giorni.
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1,
+revoca delle autorizzazioni al libero
+Legge
+esercizio di una professione medica
+sanitaria in
+universitaria per mancanza requisiti.
+combinazione
+con 38
+LPMed
+
+DSS, sentito il preavviso
+della Commissione di
+vigilanza sanitaria
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1 in vigilanza sulle persone che esercitano DSS
+combinazione liberamente una professione medica
+con 41
+universitaria.
+LPMed
+
+Medico cantonale
+
+NO
+
+DSS
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+riceve le segnalazioni di fatti che
+Legge
+potrebbero costituire una violazione
+sanitaria in
+degli obblighi professionali.
+combinazione
+con 42
+LPMed
+
+L
+
+6.1.1.1
+
+L
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+23 cpv. 1,
+misure disciplinari per violazione degli DSS
+Legge
+obblighi professionali da parte di un
+sanitaria in
+operatore esercitante una professione
+combinazione medica universitaria.
+con 43
+LPMed
+
+DSS, sentito il preavviso
+della Commissione di
+vigilanza sanitaria
+
+NO
+
+6.1.1.1
+
+23 cpv. 1
+perseguimento penale.
+Legge
+sanitaria in
+combinazione
+con 58
+LPMed
+
+DSS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+perseguimento penale per esami
+Legge
+genetici eseguiti senza consenso.
+sanitaria in
+combinazione
+con 36 LEGU
+
+DSS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+perseguimento penale per esami
+DSS
+Legge
+genetici eseguiti senza autorizzazione.
+sanitaria in
+combinazione
+con 37 LEGU
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+per consegna illecita di dispositivi
+Legge
+diagnostico-genetici in vitro.
+sanitaria in
+combinazione
+con 38 LEGU
+
+DSS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+autorità competente a dare il proprio
+Legge
+consenso a prelievi di tessuti o cellule
+sanitaria in
+rigenerabili da persone incapaci di
+combinazione discernimento o minorenni.
+con 13 cpv. 3
+Legge sui
+trapianti
+
+DSS
+
+Autorità di vigilanza sulle NO
+tutele
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+perseguimento penale.
+Legge
+sanitaria in
+combinazione
+con 70 Legge
+sui trapianti
+
+DSS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+ordine di provvedere alla misurazione
+Legge
+della concentrazione di radon.
+sanitaria in
+combinazione
+con 111
+ORap
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+ordine di risanamento in caso di
+Legge
+superamento della concentrazione di
+sanitaria in
+radon.
+combinazione
+con 113 cpv.
+2 ORap
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+controlli per campionatura del rispetto
+Legge
+dei valori.
+sanitaria in
+combinazione
+con 114 cpv.
+2 ORap
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+ordine di provvedere alla misurazione
+Legge
+della concentrazione di radon.
+sanitaria in
+combinazione
+con 115 cpv.
+3 ORap
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+determinazione delle misure di
+Legge
+risanamento da adottare per i locali in
+sanitaria in
+cui il valore limite è superato.
+combinazione
+con 116 cpv.
+1 ORap
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+23 cpv. 1
+determinazione del termine entro il
+DSS
+Legge
+quale devono essere attuate le misure
+sanitaria in
+di risanamento.
+combinazione
+con 116 cpv.
+2 ORap
+
+Ufficio di sanità
 
 NO
 
@@ -2288,7 +2678,7 @@ L
 
 27
 
-designazione dei medici delegati
+designazione dei medici delegati.
 
 CdS
 
@@ -2302,7 +2692,7 @@ L
 
 28
 
-designazione medici e dentisti scolastici CdS
+CdS
 
 DSS
 
@@ -2312,8 +2702,13 @@ L
 
 6.1.1.1
 
-38a cpv. abitabilità stabili ad uso pubblico
-1
+38a cpv. 1
+
+designazione medici e dentisti
+scolastici.
+abitabilità stabili ad uso pubblico.
+
+DSS
 
 Ufficio di sanità
 
@@ -2326,9 +2721,30 @@ L
 49 cpv.
 2, 3, 4
 
+attuazione provvedimenti e
+assegnazione contributi per
+promozione salute.
+
+CdS
+
+DSS fino a fr. 100’000.–
+Divisione fino a fr.
+30’000.–
+Sez. sanitaria fino a fr.
+10’000.–
+
+NO
+
 L
 
 6.1.1.1
+
+52 cpv. 2
+
+promozione dell’informazione sugli
+effetti nocivi del fumo.
+
+CdS
 
 Sezione sanitaria
 
@@ -2338,72 +2754,10 @@ L
 
 6.1.1.1
 
-52 cpv. 2 promozione dell’informazione sugli effetti CdS
-nocivi del fumo
-55 cpv. 1 concessione autorizzazioni esercizio
-DSS
-professioni sanitarie
+55 cpv. 1
 
-Ufficio di sanità
-
-NO
-
-L
-
-6.1.1.1
-
-57 cpv. 1 concessione autorizzazioni eccezionali
-
-CdS
-
-Ufficio di sanità
-
-NO
-
-L
-
-6.1.1.1
-
-59 cpv. 2 verifica delle violazioni delle norme
-lett. c)
-deontologiche
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-59 cpv. 3 ammonimento e revoca autorizzazione
-esercizio
-59 cpv. 4 sospensione immediata autorizzazione
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-63 cpv. 2 concessione autorizzazioni d’esercizio
-terapisti complementari
+concessione autorizzazioni esercizio
+professioni sanitarie.
 
 DSS
 
@@ -2415,10 +2769,74 @@ L
 
 6.1.1.1
 
-63a cpv. ricezione documentazione e tipo di
-2
+57 cpv. 1
+
+concessione autorizzazioni eccezionali. CdS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+59 cpv. 2 lett. verifica delle violazioni delle norme
+c)
+deontologiche.
+
+CdS
+
+DSS
+
+NO
+
+L
+
+6.1.1.1
+
+59 cpv. 3
+
+DSS
+
+NO
+
+L
+
+6.1.1.1
+
+59 cpv. 4
+
+ammonimento e revoca autorizzazione CdS
+esercizio.
+sospensione immediata autorizzazione. CdS
+
+DSS
+
+NO
+
+L
+
+6.1.1.1
+
+63 cpv. 2
+
+concessione autorizzazioni d’esercizio DSS
+terapisti complementari.
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+63a cpv. 2
+
+ricezione documentazione e tipo di
 attività e attrezzature terapisti
-complementari
+complementari.
 
 CdS
 
@@ -2430,8 +2848,10 @@ L
 
 6.1.1.1
 
-65 cpv. 3 verifica e ordine di modifica contratti
-associativi e di lavoro
+65 cpv. 3
+
+verifica e ordine di modifica contratti
+associativi e di lavoro.
 
 DSS
 
@@ -2443,7 +2863,23 @@ L
 
 6.1.1.1
 
+70 cpv. 2
+
+autorizzazioni a menzionare diplomi di DSS
+istituti privati, titoli di specialista e titoli
+accademici esteri.
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
 72
+
+autorizzazione per supplenze.
 
 DSS
 
@@ -2455,9 +2891,11 @@ L
 
 6.1.1.1
 
-73 cpv. 3 autorizzazione dispensazione agenti
+73 cpv. 3
+
+autorizzazione dispensazione agenti
 terapeutici da parte di medici e
-ambulatori degli istituti ospedalieri
+ambulatori degli istituti ospedalieri.
 
 DSS
 
@@ -2471,15 +2909,7 @@ L
 
 74
 
-DSS
-
-Ufficio di sanità
-
-NO
-
-L
-
-6.1.1.1
+autorizzazione ambulatori secondari.
 
 DSS
 
@@ -2490,6 +2920,20 @@ NO
 L
 
 6.1.1.1
+
+79 cpv. 2
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+82 cpv. 1
 
 DSS
 
@@ -2501,54 +2945,7 @@ L
 
 6.1.1.1
 
-79 cpv. 2 provvedimento in materia di sicurezza
-strutture sanitarie
-82 cpv. 1 modalità allestimento statistiche
-sanitarie
-82 cpv. 2 estensione obbligo presentazione
-statistiche
-
-CdS
-
-DSS
-
-NO
-
-DSS
-
-attuazione provvedimenti e
-CdS
-assegnazione contributi per promozione
-salute
-
-autorizzazione per supplenze
-
-autorizzazione ambulatori secondari
-
-DSS fino a fr. 100'000.–
-NO
-Divisione fino a fr. 30'000.–
-Sez. sanitaria fino a fr.
-10'000
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
-
-CdS
-
-Medico cantonale
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione - Revoca
-autorizzazione
+82 cpv. 2
 
 CdS
 
@@ -2560,7 +2957,15 @@ L
 
 6.1.1.1
 
-83 cpv. 1 apertura farmacia
+83 cpv. 1
+
+provvedimento in materia di sicurezza
+strutture sanitarie.
+modalità allestimento statistiche
+sanitarie.
+estensione obbligo presentazione
+statistiche.
+apertura farmacia.
 
 DSS
 
@@ -2572,7 +2977,9 @@ L
 
 6.1.1.1
 
-83 cpv. 6 chiusura farmacia
+83 cpv. 6
+
+chiusura farmacia.
 
 CdS
 
@@ -2584,7 +2991,9 @@ L
 
 6.1.1.1
 
-84 cpv. 2 apertura drogheria
+84 cpv. 2
+
+apertura drogheria.
 
 DSS
 
@@ -2596,7 +3005,9 @@ L
 
 6.1.1.1
 
-84 cpv. 4 chiusura drogheria
+84 cpv. 4
+
+chiusura drogheria.
 
 CdS
 
@@ -2608,7 +3019,9 @@ L
 
 6.1.1.1
 
-85 cpv. 1 autorizzazioni laboratori analisi sanitarie DSS
+85 cpv. 1
+
+DSS
 
 Ufficio di sanità
 
@@ -2618,7 +3031,11 @@ L
 
 6.1.1.1
 
-85 cpv. 4 revoca dell’autorizzazione
+85 cpv. 4
+
+autorizzazioni laboratori analisi
+sanitarie.
+revoca dell’autorizzazione.
 
 CdS
 
@@ -2630,7 +3047,11 @@ L
 
 6.1.1.1
 
-DSS
+90 Legge
+sani-taria in
+combinazione con 9
+LATer e 6
+OAM
 
 Ufficio di sanità
 
@@ -2640,22 +3061,17 @@ L
 
 6.1.1.1
 
-86 cpv. 2 autorizzazione commercio medicinali
-all’ingrosso
-87 cpv. 2 revoca dell’autorizzazione
+90 Legge
+autorizzazione delle persone di cui
+sanitaria in
+all’art. 25 cpv. 1 lett. c LATer a
+combinazione utilizzare determinati medicamenti
+con 24 cpv. 3 soggetti a prescrizione medica.
+LATer e 27a
+OM
 
 CdS
 
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-DSS
-
 Ufficio di sanità
 
 NO
@@ -2664,13 +3080,80 @@ L
 
 6.1.1.1
 
-88 cpv. 1 autorizzazione fabbricazione
-medicamenti
-88 cpv. 4 revoca dell’autorizzazione
+90 Legge
+autorizzazione alla vendita per
+sanitaria in
+corrispondenza di medicamenti.
+combinazione
+con 27 cpv. 4
+LATer, art. 29
+OM
 
 CdS
 
-DSS
+Ufficio di sanità
+
+NO
+
+autorizzazione a fabbricare
+CdS
+medicamenti secondo la formula
+magistralis, la formula officinalis o una
+propria formula.
+
+L
+
+6.1.1.1
+
+90 Legge
+autorizzazione a immagazzinare
+sanitaria in
+sangue.
+combinazione
+con 34 LATer
+
+L
+
+6.1.1.1
+
+L
+
+CdS
+
+Ufficio di sanità
+
+NO
+
+90 Legge
+sorveglianza sulla legalità della
+CdS
+sanitaria in
+fabbricazione, dello smercio, della
+combinazione dispensazione e della pubblicità di
+con 58
+agenti terapeutici; diritto di ottenere
+LATer, art. 31 prelievi gratuiti; notificazione all’Istituto.
+OM
+
+Farmacista cantonale
+
+NO
+
+6.1.1.1
+
+90 Legge
+controllo successivo di dispositivi
+sanitaria in
+medici.
+combinazione
+con 58
+LATer, art. 24
+cpv. 2
+ODmed
+
+CdS
+
+Farmacista cantonale
 
 NO
 
@@ -2678,7 +3161,122 @@ L
 
 6.1.1.1
 
-DSS
+90 Legge
+adozione di provvedimenti
+CdS
+sanitaria in
+amministrativi in caso di pericolo grave
+combinazione e immediato per la salute.
+con 58 cpv. 5
+LATer
+
+Farmacista cantonale
+
+NO
+
+L
+
+6.1.1.1
+
+90 Legge
+presentare reclami e fissare un termine CdS
+sanitaria in
+adeguato per il ripristino della
+combinazione situazione conforme al diritto.
+con 66 cpv. 2
+lett. a e cpv.
+3 LATer
+
+Farmacista cantonale;
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+90 Legge
+sequestro e conservazione d’ufficio di CdS
+sanitaria in
+agenti terapeutici pericolosi per la
+combinazione salute o non conformi alle disposizioni
+con 66 cpv. 2 della presente legge.
+lett. d e cpv.
+3 LATer
+
+I funzionari di cui all’art.
+99 Legge sanitaria
+
+NO
+
+L
+
+6.1.1.1
+
+90 Legge
+ordine di distruzione di agenti
+sanitaria in
+terapeutici pericolosi per la salute o
+combinazione non conformi alle disposizioni della
+con 66 cpv. 2 presente legge.
+lett. d e cpv.
+3 LATer
+
+Sezione sanitaria
+
+NO
+
+L
+
+6.1.1.1
+
+Farmacista cantonale;
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
+
+90 Legge
+divieto della dispensazione di agenti
+CdS
+sanitaria in
+terapeutici, la loro importazione ed
+combinazione esportazione e ordine di ritiro
+con 66 cpv. 2 immediato di agenti terapeutici dal
+lett. e e cpv. mercato o la diffusione di
+3 LATer
+raccomandazioni concernenti il
+comportamento da assumere al fine di
+prevenire danni.
+90 Legge
+perseguimento penale.
+CdS
+sanitaria in
+combinazione
+con 90 cpv.
+2, 3 LATer
+
+CdS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
+L
+
+6.1.1.1
+
+90 Legge
+autorizzazione a dispensare la «pillola CdS
+sanitaria in
+del giorno dopo».
+combinazione
+con 25c OM
 
 Ufficio di sanità
 
@@ -2688,22 +3286,9 @@ L
 
 6.1.1.1
 
-90 cpv. 3 autorizzazione commercio agenti
-terapeutici
-91 cpv. autorizzazione, divieto singolo agente
-1/3
+95 cpv. 4
 
-DSS
-
-Ufficio di sanità
-
-NO
-
-L
-
-6.1.1.1
-
-95 cpv. 4 multe
+multe.
 
 CdS
 
@@ -2713,9 +3298,17 @@ NO
 
 L
 L
+L
 
 6.1.1.1
 6.1.1.1
+6.1.1.1
+
+96 cpv. 1
+97 cpv. ½
+99 cpv. 3
+
+confisca e altre misure.
 
 DSS
 
@@ -2723,36 +3316,13 @@ Sezione sanitaria
 
 NO
 
-L
-
-6.1.1.1
-
-96 cpv. 1 confisca
-97 cpv. e altre misure
-1/2
-99 cpv. 3 designazione altri funzionari
+designazieon altri funzionari.
 
 CdS
 
 DSS
 
 NO
-
-L
-
-6.1.2.1
-
-24
-
-concessione sussidi TBC
-
-CdS
-
-Sez. sanitaria fino a fr.
-NO
-10'000.–
-Divisione fino a fr. 30'000.–
-DSS fino a fr. 100'000.–
 
 L
 
@@ -2761,7 +3331,7 @@ L
 18, 19
 
 concessione e revoca autorizzazioni
-previste all'art. 14 LST
+previste all’art. 14 LST.
 
 DSS
 
@@ -2773,13 +3343,14 @@ L
 
 6.1.3.3
 
-30, 31,
-32, 33
-
-sussidiamento lotta contro le
-tossicomanie
+30, 31, 32, 33 sussidiamento lotta contro le
+tossicomanie.
 
 CdS
+
+Sez. sanitaria fino a fr.
+10’000.–
+DSS fino a fr. 100’000.–
 
 NO
 
@@ -2789,14 +3360,13 @@ L
 
 38
 
-multe
+multe.
 
 DSS
 
-Sez. sanitaria fino a fr.
-10'000.–
-DSS fino a fr. 100'000.–
 Sezione sanitaria
+
+NO
 
 R
 
@@ -2804,26 +3374,21 @@ R
 
 35
 
-concessione di deroghe alle prescrizioni DSS
-circa le tubazioni dell'acqua potabile
+concessione di deroghe alle
+DSS
+prescrizioni circa le tubazioni dell'acqua
+potabile.
 
 Laboratorio cantonale
 
 NO
 
-DL
-
-6.3.1.4
+DL 6.3.1.4
 
 5
 
 promuovere l’incasso e le procedure
-esecutive delle fatture impagate
-
-Istituto
-cantonale di
-anatomia
-patologica
+esecutive delle fatture impagate.
 
 Ufficio esazione e condoni NO
 
@@ -2831,49 +3396,24 @@ L
 
 6.4.2.1
 
-10 cpv. 2 sussidi alle Associazioni che svolgono
-delle attività di aiuto ai genitori
+10 cpv. 2
 
-CdS
+sussidi alle Associazioni che svolgono CdS
+delle attività di aiuto ai genitori.
 
 Sezione istituti e aiuto
 domiciliare
-
-NO
 
 SI
 
 L
 
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
-
-CdS
-
-Medico cantonale
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione - Revoca
-autorizzazione
-
-CdS
-
-DSS
-
-NO
-
-L
-
 6.4.5.1
 
-8a cpv. 2 provvedimenti particolari di
-sussidiamento
+8a cpv. 2
+
+provvedimenti particolari di
+sussidiamento.
 
 DSS
 
@@ -2888,70 +3428,67 @@ L
 
 11
 
-approvazione delle rette
-
-DSS
-
-SI
-
-DL
-
-6.4.10.3
-
-17 cpv. 1 autorizzazione per aumento pigioni
+approvazione delle rette.
 
 DSS
 
 Sezione istituti e aiuto
 domiciliare
-Ufficio dell’abitazione
 
-DL
+SI
 
-6.4.10.3
+DL 6.4.10.3
 
-18 cpv. 2 autorizzazione per cambiamento di
-destinazione abitazione
+17 cpv. 1
 
-CdS
-
-Ufficio dell’abitazione
-
-NO
-
-DL
-
-6.4.10.3
-
-19 cpv. 2 autorizzazione per trapassi di proprietà
-(ev. sussidi)
-
-CdS
-
-Ufficio dell’abitazione
-
-NO
-
-DL
-
-6.4.10.3
-
-22 cpv. 1 restituzione sussidi
-
-CdS
-
-Ufficio dell’abitazione
-
-NO
+autorizzazione per aumento pigioni.
 
 DSS
 
-Ufficio del veterinario
+Ufficio dell’abitazione
+
+NO
+
+DL 6.4.10.3
+
+18 cpv. 2
+
+autorizzazione per cambiamento di
+destinazione abitazione.
+
+CdS
+
+Ufficio dell’abitazione
+
+NO
+
+DL 6.4.10.3
+
+19 cpv. 2
+
+autorizzazione per trapassi di proprietà CdS
+(ev. sussidi).
+
+Ufficio dell’abitazione
+
+NO
+
+DL 6.4.10.3
+
+22 cpv. 1
+
+restituzione sussidi.
+
+Ufficio dell’abitazione
+
+NO
+
+Istituto
 cantonale
+di anatomia
+patologica
 
-NO
-
-NO
+CdS
 
 VOLUME 8
 L
@@ -2960,10 +3497,19 @@ L
 
 11 cpv. 2 multe
 
+DSS
+
+Ufficio del veterinario
+cantonale
+
+NO
+
 DIPARTIMENTO DELLE ISTITUZIONI (DI)
 acquisto, manutenzione, sostituzione
 attrezzature tecniche dell’Ufficio tecnico
 della Sezione della circolazione
+
+VOLUME 1
 
 CdS
 
@@ -2975,7 +3521,6 @@ dipartimento fino a fr.
 
 NO
 
-VOLUME 1
 L
 
 1.3.1.1
@@ -3039,19 +3584,6 @@ persone, arresti, trasporti e traslochi,
 spese varie
 
 CdS
-
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
 
 R
 
@@ -3206,6 +3738,34 @@ UPCi
 
 NO
 
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Sezione del militare e della NO
+protezione della
+popolazione
+
 L
 
 1.5.4.1
@@ -3217,8 +3777,6 @@ PC e dei PSS
 
 UPCi
 
-NO
-
 L
 
 1.5.4.1
@@ -3226,14 +3784,14 @@ L
 3 cpv. 2
 lett. a
 
-Determinare il numero necessario di
+determinare il numero necessario di
 istruttori cantonali (di milizia)
 
 L
 
 1.5.4.1
 
-17 lett. a Competenze disciplinari (denunce
+17 lett. a competenze disciplinari (denunce
 all’autorità giudiziaria)
 
 CdS
@@ -3284,29 +3842,11 @@ proprietari dal costruire rifugi in zone con
 un sufficiente numero di posti protetti
 (contributi sostitutivi)
 
+DI
+
 UPCi
 
 SI
-
-CdS
-
-DI
-
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Sezione del militare e della NO
-protezione della
-popolazione
 
 L
 
@@ -3357,7 +3897,7 @@ L
 
 11
 
-Adottare i provvedimenti prescritti
+adottare i provvedimenti prescritti
 CdS
 caricando le spese al privato responsabile
 
@@ -3369,7 +3909,7 @@ L
 
 1.5.4.2
 
-14 cpv. 2 Competenze disciplinari (denunce
+14 cpv. 2 competenze disciplinari (denunce
 all’autorità giudiziaria)
 
 L
@@ -3380,6 +3920,10 @@ L
 multe)
 
 CdS
+
+CdS
+
+NO
 
 Sezione del militare e della NO
 protezione della
@@ -3451,29 +3995,17 @@ L
 2
 Comune a prestare fideiussione
 
+programma, rapporti contrattuali con
+DI
+insegnanti avventizi e ammissione ai corsi
+di abilitazione e ai corsi di aggiornamento
+segretari comunali
 CdS
 
 Sezione enti locali
 
 NO
-
-L
-
-2.1.1.2
-
-CdS
-
-Sezione enti locali
-
-NO
-
-L
-
-2.1.1.2
-
-CdS
-
-Sezione enti locali
+SI
 
 NO
 
@@ -3488,6 +4020,26 @@ L
 203
 concessione ai Comuni o/e altri Enti
 pubblici della fideiussione solidale
+
+CdS
+
+Sezione enti locali
+
+NO
+
+L
+
+2.1.1.2
+
+CdS
+
+Sezione enti locali
+
+NO
+
+L
+
+2.1.1.2
 
 CdS
 
@@ -3553,20 +4105,6 @@ DI
 
 NO
 
-programma, rapporti contrattuali con
-DI
-insegnanti avventizi e ammissione ai corsi
-di abilitazione e ai corsi di aggiornamento
-segretari comunali
-
-approvazione apertura di prestiti per
-investimenti dei Comuni in regime di
-compensazione su preavviso della
-commissione
-
-NO
-SI
-
 L
 
 2.1.2.3
@@ -3587,6 +4125,11 @@ L
 
 2.1.2.3
 
+15 cpv. 1 determinazione dei contributi ricorrenti per CdS
+gli oneri legati alla localizzazione
+geografica; versamento acconti e
+conguaglio
+
 DI
 
 NO
@@ -3595,12 +4138,8 @@ L
 
 2.1.3.1
 
-15 cpv. 1 determinazione dei contributi ricorrenti per CdS
-gli oneri legati alla localizzazione
-geografica; versamento acconti e
-conguaglio
 18
-ratifica regolamenti delle aziende
+
 CdS
 
 Sezione enti locali
@@ -3619,6 +4158,13 @@ CdS
 Sezione enti locali
 
 NO
+
+approvazione apertura di prestiti per
+investimenti dei Comuni in regime di
+compensazione su preavviso della
+commissione
+
+ratifica regolamenti delle aziende
 
 VOLUME 3
 L
@@ -3801,7 +4347,7 @@ L
 
 2
 
-Applicazione della legge sul credito al consumo CdS
+applicazione della legge sul credito al consumo CdS
 
 Divisione della giustizia
 
@@ -3881,7 +4427,7 @@ permessi
 
 NO
 
-Applicazione delle norme federali in
+applicazione delle norme federali in
 materia d’indicazione dei prezzi
 
 CdS
@@ -3905,7 +4451,7 @@ L
 
 2.5.1.1
 
-Acquisto, manutenzione, sostituzione CdS
+acquisto, manutenzione, sostituzione CdS
 attrezzature
 tecniche del
 Museo
@@ -4064,18 +4610,16 @@ Servizi generali
 
 NO
 
-DT
-
 R
 
 7.1.2.1.1
 
-L
-
 52
 
-Vigilanza sull’osservanza della legge nei DT
+vigilanza sull’osservanza della legge nei
 Comuni
+
+DT
 
 Ufficio delle domande di
 costruzione e dell’impatto
@@ -4083,11 +4627,15 @@ ambientale
 
 NO
 
+L
+
 7.1.4.1
 
 aggiudicazione dei lavori e forniture
 nell’ambito della sistemazione e della
 manutenzione delle strade cantonali
+
+CdS
 
 Sezioni sino a fr. 30'000.-per singola opera; DCostr.
 sino a fr. 100'000.-- per
@@ -4181,6 +4729,15 @@ L
 
 chiusura strade periodo invernale
 
+Sezione esercizio e
+manutenzione
+
+NO
+
+DT
+
+CdS
+
 CdS
 
 NO
@@ -4195,9 +4752,9 @@ chiusura strade per lavori
 
 DT
 
-Sezione esercizio e
-manutenzione
 Dcostr
+
+NO
 
 L
 
@@ -4314,22 +4871,6 @@ rappresentanze processuali dello Stato
 accordi per acquisizione fondi nell’ambito CdS
 del raggruppamento terreni
 
-SAI sino a fr. 50’000.-Servizi generali sino a fr.
-100’000.--
-
-NO
-
-ordine di sostituzione del sentiero
-escursionistico
-
-CdS
-
-CdS
-
-NO
-
-NO
-
 NO
 
 L
@@ -4340,11 +4881,8 @@ L
 17 e 44 trasporto ed il progetto di Comunità
 tariffale
 
-CdS
-
-Sezione della mobilità
-
-NO
+SAI sino a fr. 50’000.-Servizi generali sino a fr.
+100’000.-Sezione della mobilità
 
 L
 
@@ -4380,7 +4918,16 @@ L
 
 29
 
+ordine di sostituzione del sentiero
+escursionistico
+
 CdS
+
+CdS
+
+NO
+
+NO
 
 multe per infrazioni alla legge sulle funi
 CdS
@@ -4554,8 +5101,6 @@ Ufficio caccia e pesca
 
 NO
 
-CdS
-
 L
 
 8.5.1.1
@@ -4579,6 +5124,8 @@ sino a fr. 20'000.–
 DA
 
 NO
+
+CdS
 
 VOLUME 9
 L
@@ -4653,6 +5200,9 @@ approvazione PGC
 
 DT
 
+Sezione protezione aria e
+acqua
+
 NO
 
 L
@@ -4667,9 +5217,9 @@ DE
 approvazione piani di protezione delle DT
 captazioni acqua potabile
 
-Sezione protezione aria e
-acqua
 Ufficio canalizzazioni
+
+NO
 
 L
 
@@ -4682,6 +5232,8 @@ Sezione protezione aria e
 acqua
 
 NO
+
+DT
 
 L
 
@@ -4802,14 +5354,7 @@ d’esecuzione sostitutiva
 
 DT
 
-Sezione protezione aria e
-acqua
-
 SI
-
-DT
-
-NO
 
 L
 
@@ -4818,6 +5363,8 @@ L
 69 cpv. 2 approvazione impianti pubblici o privati DT
 per l’eliminazione o il riciclaggio rifiuti
 
+Sezione protezione aria e
+acqua
 DA
 
 L
@@ -4925,6 +5472,8 @@ DT
 Ufficio competente
 della Sezione aria e acqua
 
+NO
+
 SI
 
 L
@@ -4933,7 +5482,7 @@ L
 
 16
 
-Concessione per captazione acque
+concessione per captazione acque
 sotterranee
 
 CdS
@@ -4948,7 +5497,7 @@ L
 
 25
 
-Autorizzazione per captazione acque
+autorizzazione per captazione acque
 sotterranee
 
 DT
@@ -4963,7 +5512,7 @@ L
 
 31
 
-Autorizzazione ad eseguire sondaggi, DT
+autorizzazione ad eseguire sondaggi, DT
 trivellazioni, scavi, nelle zone in cui
 sono presenti acque sotterranee
 
@@ -4977,7 +5526,7 @@ L
 
 33
 
-Multe in materia di acque sotterranee DT
+multe in materia di acque sotterranee DT
 sino a fr. 20'000.--
 
 DA
@@ -5048,19 +5597,15 @@ DL
 
 5
 
+concessione di sussidi per la
+conservazione del paesaggio
+
+CdS
+
 SST sino a fr. 10’000.–
 DSTM sino a fr. 50’000.–
 
 SI
-
-concessione di sussidi per la
-conservazione del paesaggio
-
-DT
-
-CdS
-
-NO
 
 DL
 
@@ -5085,6 +5630,8 @@ DL
 multe in materia di protezione della
 natura
 
+DT
+
 SST fino a fr. 30’000.–
 
 SI
@@ -5095,10 +5642,12 @@ R
 
 1
 
-La protezione delle cose immobili che CdS
+la protezione delle cose immobili che
 concorrono a costituire le bellezze
-naturali del paese e il uso aspetto
+naturali del paese e il suo aspetto
 caratteristico
+
+CdS
 
 Ufficio natura e paesaggio
 
@@ -5175,11 +5724,23 @@ e relative rappresentanze processuali
 SAI sino a fr. 50’000.-Servizi generali sino a fr.
 100’000.--
 
+DT
+
+NO
+
 L
 
 9.3.2.1
 
 8, 9, 10
+
+L
+
+9.3.2.1
+
+L
+
+L
 
 concessione di sussidi per opere di
 CdS
@@ -5191,10 +5752,6 @@ DSTM sino a fr. 100'000.–
 
 NO
 
-L
-
-9.3.2.1
-
 12 cpv. 1 iscrizione a registro fondiario della
 CdS
 menzione di obbligo di restituzione dei
@@ -5203,8 +5760,6 @@ sussidi
 Ufficio dei beni culturali
 
 NO
-
-L
 
 9.3.2.1
 
@@ -5216,8 +5771,6 @@ sussidi
 
 Ufficio dei beni culturali
 
-L
-
 9.3.2.1
 
 49
@@ -5228,10 +5781,6 @@ multe in materia di monumenti storici
 ed artistici sino a fr. 30'000.–
 
 DT
-
-DT
-
-NO
 
 NO
 
@@ -5248,8 +5797,8 @@ BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112;
 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU
 2005, 44; BU 2005, 45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005,
 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006, 259; BU 2006, 308; BU 2006, 429;
-BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616.
-L’allegato è aggiornato al 21 settembre 2007.
+BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205.
+L’allegato è aggiornato all’11 aprile 2008.
 
 Note:
 1)
