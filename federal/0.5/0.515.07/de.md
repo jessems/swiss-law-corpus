@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen"
 lang: "de"
-version: "2007-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20070830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20070830-de-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20080415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. Juni 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976
 In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 30. August 2007)
+(Stand am 15. April 2008)
 
 Die Vertragsstaaten dieses Übereinkommens
 entschlossen zu handeln, um wirksame Fortschritte auf dem Wege zur allgemeinen
@@ -227,7 +227,7 @@ Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
 
 0.515.07
 
-Geltungsbereich am 30. August 20075
+Geltungsbereich am 15. April 20085
 Vertragsstaaten
 
 Ratifikation
@@ -244,6 +244,7 @@ Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
+Aserbaidschan
 Äthiopien
 Australien
 Bahamas
@@ -274,7 +275,6 @@ El Salvador
 Estland
 Fidschi
 Finnland
-Frankreich
 
 26. März
 1975
@@ -288,6 +288,8 @@ Frankreich
 27. November 1979
 7. Juni
 1994 B
+26. Februar
+2004 B
 26. Mai
 1975
 5. Oktober
@@ -343,7 +345,6 @@ Frankreich
 4. September 1973
 4. Februar
 1974
-27. September 1984 B
 
 26. März
 1975
@@ -357,6 +358,8 @@ Frankreich
 27. November 1979
 7. Juni
 1994
+26. Februar
+2004
 26. Mai
 1975
 5. Oktober
@@ -413,12 +416,11 @@ Frankreich
 1975
 26. März
 1975
-27. September 1984
 
 5
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -435,6 +437,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -477,9 +480,9 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
-Malaysia
-Malediven
+Madagaskar
 
+27. September 1984 B
 16. August
 2007
 7. Mai
@@ -558,10 +561,10 @@ Malediven
 1998 B
 23. März
 1976
-6. September 1991
-1. Juli
-1993 B
+7. März
+2008
 
+27. September 1984
 16. August
 2007
 7. Mai
@@ -642,9 +645,8 @@ Malediven
 1998
 23. März
 1976
-6. September 1991
-1. Juli
-1993
+7. März
+2008
 
 8
 
@@ -661,6 +663,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -680,6 +684,7 @@ Norwegen
 Oman
 Österreich*
 Pakistan
+Palau
 Panama
 Papua-Neuguinea
 Paraguay
@@ -691,6 +696,7 @@ Ruanda
 Rumänien
 Russland
 Salomoninseln
+Sambia
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
@@ -701,11 +707,10 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
 
+6. September 1991
+1. Juli
+1993 B
 25. November 2002
 7. April
 1975
@@ -739,6 +744,8 @@ Spanien
 10. August
 1973
 25. September 1974
+20. Februar
+2003 B
 20. März
 1974
 27. Oktober
@@ -761,6 +768,8 @@ Spanien
 1975
 17. Juni
 1981 N
+15. Januar
+2008 B
 11. März
 1975
 24. August
@@ -780,14 +789,10 @@ Spanien
 29. Juni
 1976
 5. November 1990 B
-2. Dezember 1975
-17. Mai
-1993 N
-7. April
-1992 N
-20. Juni
-1979
 
+6. September 1991
+1. Juli
+1993
 25. November 2002
 7. April
 1975
@@ -824,6 +829,8 @@ Spanien
 1975
 26. März
 1975
+20. Februar
+2003
 26. März
 1975
 27. Oktober
@@ -846,6 +853,8 @@ Spanien
 1975
 7. Juli
 1978
+15. Januar
+2008
 26. März
 1975
 24. August
@@ -865,13 +874,6 @@ Spanien
 29. Juni
 1976
 5. November 1990
-2. Dezember 1975
-1. Januar
-1993
-25. Juni
-1991
-20. Juni
-1979
 9
 
 0.515.07
@@ -885,6 +887,17 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Singapur
+2. Dezember 1975
+Slowakei
+17. Mai
+1993 N
+Slowenien
+7. April
+1992 N
+Spanien
+20. Juni
+1979
 Sri Lanka
 18. November 1986
 St. Kitts und Nevis
@@ -980,6 +993,13 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 Inkrafttreten
 
+2. Dezember 1975
+1. Januar
+1993
+25. Juni
+1991
+20. Juni
+1979
 18. November 1986
 2. April
 1991

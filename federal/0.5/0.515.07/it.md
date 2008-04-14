@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione"
 lang: "it"
-version: "2007-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20070830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20070830-it-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20080415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20080415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 26 giugno 19732
 Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976
 Entrata in vigore per la Svizzera il 4 maggio 1976
 
-(Stato 30 agosto 2007)
+(Stato 15 aprile 2008)
 
 Gli Stati partecipi della presente Convenzione,
 Decisi di operare per l’attuazione di progressi effettivi sulla via dei disarmo completo, compreso il divieto e la soppressione di tutti i tipi d’armi di distruzione di
@@ -244,7 +244,7 @@ Fatto in tre esemplari, a Londra, Mosca e Washington, il dieci aprile millenovec
 
 Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
 
-Campo d'applicazione il 30 agosto 200710
+Campo d’applicazione il 15 aprile 200810
 Stati partecipanti
 
 Ratifica
@@ -261,6 +261,7 @@ Argentina
 Armenia
 Australia
 Austria*
+Azerbaigian
 Bahamas
 Bahrein
 Bangladesh
@@ -290,7 +291,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Costa Rica
 
 26 marzo
 3 giugno
@@ -301,6 +301,7 @@ Costa Rica
 7 giugno
 5 ottobre
 10 agosto
+26 febbraio
 26 novembre
 28 ottobre
 12 marzo
@@ -330,7 +331,6 @@ Costa Rica
 16 settembre
 13 marzo
 25 giugno
-17 dicembre
 
 10
 
@@ -345,6 +345,7 @@ Entrata in vigore
 1994 A
 1977
 1973
+2004 A
 1986 A
 1988 A
 1985 A
@@ -374,7 +375,6 @@ Entrata in vigore
 1975
 1987 A
 1987
-1973
 
 26 marzo
 3 giugno
@@ -385,6 +385,7 @@ Entrata in vigore
 7 giugno
 5 ottobre
 26 marzo
+26 febbraio
 26 novembre
 28 ottobre
 13 marzo
@@ -414,7 +415,6 @@ Entrata in vigore
 16 settembre
 13 marzo
 25 giugno
-26 marzo
 
 1975
 1992
@@ -425,6 +425,7 @@ Entrata in vigore
 1994
 1977
 1975
+2004
 1986
 1988
 1985
@@ -454,10 +455,9 @@ Entrata in vigore
 1975
 1987
 1987
-1975
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -472,6 +472,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
 Croazia
 Cuba
 Danimarca
@@ -515,8 +516,8 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
 
+17 dicembre
 28 aprile
 21 aprile
 1° marzo
@@ -560,12 +561,12 @@ Macedonia
 30 maggio
 10 febbraio
 23 marzo
-26 dicembre
 
 8
 
 Entrata in vigore
 
+1973
 1993 S
 1976
 1973
@@ -609,8 +610,8 @@ Entrata in vigore
 1991 A
 1998 A
 1976
-1996 S
 
+26 marzo
 8 ottobre
 21 aprile
 26 marzo
@@ -654,8 +655,8 @@ Entrata in vigore
 30 maggio
 10 febbraio
 23 marzo
-17 settembre
 
+1975
 1991
 1976
 1975
@@ -699,7 +700,6 @@ Entrata in vigore
 1991
 1998
 1976
-1991
 
 0.515.07
 
@@ -712,6 +712,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Macedonia
+26 dicembre
+Madagascar
+7 marzo
 Malaysia
 6 settembre
 Maldive
@@ -750,6 +754,8 @@ Paesi Bassi
 22 giugno
 Pakistan
 25 settembre
+Palau
+20 febbraio
 Panama
 20 marzo
 Papua Nuova Guinea
@@ -766,7 +772,8 @@ Qatar
 17 aprile
 Regno Unito
 26 marzo
-Nuove Ebridi (Condominio franco-britannico)
+Nuove Ebridi (Condominio
+franco-britannico)
 26 marzo
 Territori sotto la sovranità territoriale del Regno Unito
 26 marzo
@@ -790,15 +797,11 @@ Santa Sede
 7 gennaio
 São Tomé e Príncipe
 24 agosto
-Seicelle
-11 ottobre
-Senegal
-26 marzo
-Serbia
-25 ottobre
 
 Entrata in vigore
 
+1996 S
+2008
 1991
 1993 A
 2002
@@ -818,6 +821,7 @@ Entrata in vigore
 1992 A
 1981
 1974
+2003 A
 1974
 1980 A
 1976 A
@@ -827,6 +831,8 @@ Entrata in vigore
 1975
 1975
 
+17 settembre
+7 marzo
 6 settembre
 1° luglio
 25 novembre
@@ -846,6 +852,7 @@ Entrata in vigore
 31 marzo
 22 giugno
 26 marzo
+20 febbraio
 26 marzo
 27 ottobre
 9 giugno
@@ -855,6 +862,8 @@ Entrata in vigore
 17 aprile
 26 marzo
 
+1991
+2008
 1991
 1993
 2002
@@ -874,6 +883,7 @@ Entrata in vigore
 1992
 1981
 1975
+2003
 1975
 1980
 1976
@@ -900,9 +910,6 @@ Entrata in vigore
 1975
 2002 A
 1979 A
-1979 A
-1975
-1973
 
 26 marzo
 26 luglio
@@ -915,9 +922,6 @@ Entrata in vigore
 26 marzo
 7 gennaio
 24 agosto
-11 ottobre
-26 marzo
-26 marzo
 
 1975
 1979
@@ -930,9 +934,6 @@ Entrata in vigore
 1975
 2002
 1979
-1979
-1975
-1975
 9
 
 0.515.07
@@ -946,6 +947,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Seicelle
+Senegal
+Serbia
 Sierra Leone
 Singapore
 Slovacchia
@@ -977,8 +981,12 @@ Uzbekistan
 Venezuela
 Vietnam
 Yemen
+Zambia
 Zimbabwe
 
+11 ottobre
+26 marzo
+25 ottobre
 29 giugno
 2 dicembre
 17 maggio
@@ -1010,6 +1018,7 @@ Zimbabwe
 18 ottobre
 20 giugno
 1° giugno
+15 gennaio
 5 novembre
 
 *
@@ -1020,6 +1029,9 @@ Riserve e dichiarazioni, vedi qui appresso.
 
 Entrata in vigore
 
+1979 A
+1975
+1973
 1976
 1975
 1993 S
@@ -1051,8 +1063,12 @@ Entrata in vigore
 1978
 1980 A
 1979
+2008 A
 1990 A
 
+11 ottobre
+26 marzo
+26 marzo
 29 giugno
 2 dicembre
 1° gennaio
@@ -1084,8 +1100,12 @@ Entrata in vigore
 18 ottobre
 20 giugno
 1° giugno
+15 gennaio
 5 novembre
 
+1979
+1975
+1975
 1976
 1975
 1993
@@ -1117,6 +1137,7 @@ Entrata in vigore
 1978
 1980
 1979
+2008
 1990
 
 Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
