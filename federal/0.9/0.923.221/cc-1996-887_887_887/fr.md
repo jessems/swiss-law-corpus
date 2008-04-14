@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Règlement d'application du 2 juin 1995 de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant l'exercice de la pêche et la protection des milieux aquatiques dans la partie du Doubs formant frontière entre les deux Etats"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-fr-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ les deux Etats
 Adopté le 2 juin 1995
 Entré en vigueur le 1er janvier 1996
 
-(Etat le 1er mars 2008)
+(Etat le 15 avril 2008)
 
 Art. 1
 
@@ -159,21 +159,8 @@ interdite
 
 autorisée au moyen de
 deux lignes au plus par
-embarcation du 16 juin au
-dernier jour de février
-
-2
-
-Pêche et protection des milieux aquatiques dans la partie du Doubs
-formant frontière – R d’application avec la France
-
-0.923.221
-
-Modes et engins de pêche
-
-Eaux de première catégorie
-
-Eaux de deuxième catégorie
+embarcation du 16 juin
+au dernier jour de février
 
 pêche en bateau
 
@@ -182,6 +169,19 @@ interdite
 autorisée au moyen de
 deux lignes au plus par
 pêcheur
+
+2
+
+Pêche et protection des milieux aquatiques dans la partie du Doubs
+formant frontière. R d’application avec la France
+
+0.923.221
+
+Modes et engins de pêche
+
+Eaux de première catégorie
+
+Eaux de deuxième catégorie
 
 torchons ou trimmers
 
@@ -208,9 +208,8 @@ capture limité
 
 interdit à l’exception de
 la pêche au brochet et
-sous les mêmes conditions
-que dans les eaux de
-deuxième catégorie
+sousles mêmes conditions
+que dans les eaux de deuxième catégorie
 
 autorisé uniquement avec
 des espèces naturellement
@@ -226,8 +225,8 @@ autorisé à l’exception des
 Appâtage1
 – aux poissons vivants
 
-– aux esches naturelles
 interdit
+– aux esches naturelles
 ou artificielles suivantes:
 asticots, vers de purin
 ou de farine, œufs de
@@ -248,6 +247,11 @@ Du 1er mars au 15 juin, la pêche au vif, au poisson mort, à la cuiller, au dev
 les leurres métalliques et autres appâts artificiels (à l’exception des mouches) est
 interdite dans les eaux de deuxième catégorie.
 Les dates indiquées ci-dessus sont toujours incluses dans les périodes autorisées.
+3 Dans le Doubs mitoyen, la pêche au vairon est interdite avant le 16 juin dans les
+
+eaux de deuxième catégorie.
+4 La pêche en embarcation à moteur est interdite sur la retenue de Moron.
+
 1
 
 Nouvelle teneur selon la modification adoptée le 16 mai 2002, en vigueur depuis le
@@ -256,15 +260,9 @@ Nouvelle teneur selon la modification adoptée le 16 mai 2002, en vigueur depuis
 3
 
 0.923.221
+Art. 4
 
 Pêche
-
-3 Dans le Doubs mitoyen, la pêche au vairon est interdite avant le 16 juin dans les
-
-eaux de deuxième catégorie.
-4 La pêche en embarcation à moteur est interdite sur la retenue de Moron.
-
-Art. 4
 
 Taille minimale des poissons
 
@@ -335,11 +333,9 @@ Ombre
 du 1er octobre au 15 mai
 
 du 1er octobre au 15 mai
-
-Brochet
-
 du 1er mars au 15 juin
 
+Brochet
 Roi du Doubs ou apron
 
 toute l’année
@@ -352,14 +348,16 @@ l’écrevisse américaine)
 du 1er octobre au 13 juillet du 16 octobre au 13 juillet
 
 Les dates indiquées ci-dessus sont incluses dans les périodes d’interdiction.
+
 2
 
 4
 
-Introduit par le ch. I de l'O du DETEC du 22 fév. 2008 (RO 2008 755).
+Introduit par l’Echange de notes des 11/14 avril 2008, en vigueur depuis le 15 avril 2008
+(RO 2008 4025).
 
 Pêche et protection des milieux aquatiques dans la partie du Doubs
-formant frontière – R d’application avec la France
+formant frontière. R d’application avec la France
 
 Art. 6
 
@@ -370,7 +368,7 @@ Limitations de capture du poisson
 1 Chaque pêcheur ne peut pêcher plus de quatre salmonidés (truites et ombres) par
 
 jour, dont deux ombres au maximum, dans les parcours de pêche concernés par
-l’Accord. Toute prise de salmonidés doit être consignée sur un carnet de pêche.3
+l’Accord. Toute prise de salmonidés doit être consignée sur un carnet de pêche. 3
 2 Dans les parcours classés en deuxième catégorie, chaque pêcheur ne peut pêcher
 
 plus de cinq brochets par jour.
@@ -386,7 +384,8 @@ Mois
 
 Heure d’ouverture
 
-Heure de fermeture
+Heure de
+fermeture
 
 Janvier
 Février
@@ -427,9 +426,8 @@ Décembre
 17 h. 30
 17 h. 00
 
-Pendant la période où l’heure d’été est appliquée, il convient d’ajouter une heure à
-chacune des heures fixées au tableau ci-dessus.
-
+Pendant la période où l’heure d’été est appliquée, il convient d’ajouter une heure à chacune
+des heures fixées au tableau ci-dessus.
 Art. 8
 
 Dérogations
@@ -444,7 +442,8 @@ durée limitée, déroger ou autoriser des dérogations sous leur contrôle aux 
 
 3
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 22 fév. 2008 (RO 2008 755).
+Nouvelle teneur selon l’Echange de notes des 11/14 avril 2008, en vigueur depuis le
+15 avril 2008 (RO 2008 4025).
 
 5
 
