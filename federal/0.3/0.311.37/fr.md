@@ -4,8 +4,8 @@ sr: "0.311.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/46/696_714_724"
 title: "Convention du 25 septembre 1926 relative à l'esclavage"
 lang: "fr"
-version: "2004-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20040825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20040825-fr-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20080415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,13 @@ Approuvée par l’Assemblée fédérale le 3 octobre 19301
 Instrument d’adhésion déposé par la Suisse le 1er novembre 1930
 Entrée en vigueur pour la Suisse le 1er novembre 1930
 
-(Etat le 1er mars 2005)
+(Etat le 15 avril 2008)
 
 L’Albanie, l’Allemagne, l’Autriche, la Belgique, l’Empire britannique, le Canada, le
 Commonwealth d’Australie, l’Union Sud-africaine, le Dominion de la Nouvelle-Zélande et l’Inde, la Bulgarie, la Chine, la Colombie, Cuba, le Danemark,
-l’Espagne, l’Estonie, l’Ethiopie, la Finlande, la France, la Grèce, l’Italie, la Lettonie,
-le Libéria, la Lithuanie, la Norvège, le Panama, les Pays-Bas, la Perse, la Pologne, le
-Portugal, la Roumanie, le Royaume des Serbes, Croates et Slovènes, la Suède, la
-Tchécoslovaquie et l’Uruguay,
+l’Espagne, l’Estonie, l’Ethiopie, la Finlande, la France, la Grèce, l’Italie, la Lettonie, le Libéria, la Lithuanie, la Norvège, le Panama, les Pays-Bas, la Perse, la
+Pologne, le Portugal, la Roumanie, le Royaume des Serbes, Croates et Slovènes, la
+Suède, la Tchécoslovaquie et l’Uruguay,
 Considérant que les signataires de l’acte général de la conférence de Bruxelles de
 1889-90 se sont déclarés également animés de la ferme intention de mettre fin au
 trafic des esclaves en Afrique;
@@ -255,13 +254,15 @@ Après la dissolution de la Société des Nations, le secrétariat général des
 
 Répression de certains délits
 
-Champ d’application de la convention le 25 août 2004
+Champ d'application le 15 avril 200816
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -299,38 +300,94 @@ Danemark
 Dominique
 Egypte
 Equateur
-Espagne
-Estonie
-Etats-Unis*
-Ethiopie
-Fidji
-Finlande
 
-9 novembre
+9 novembre 1935 A
 18 juin
+1927
 2 juillet
-20 novembre
+1957 A
+20 novembre 1963 A
 12 mars
+1929
 25 octobre
+1988 S
 5 juillet
+1973 A
 18 juin
+1927
 19 août
+1927
 16 août
+1996 A
 10 juin
+1976 S
 27 mars
+1990 A
 7 janvier
+1985 A
 22 juillet
-13 septembre
-23 septembre
+1976
+13 septembre 1956 A
+23 septembre 1927
 4 avril
+1962 S
 6 octobre
-1er septembre
+1983 A
+1er septembre 1993 S
 6 janvier
+1966 A
 9 mars
+1927
 7 mars
+1962 S
 6 août
+1928
 20 juin
-22 avril
+1995 A
+
+9 novembre 1935
+18 juillet
+1927
+2 juillet
+1957
+20 novembre 1963
+12 mars
+1929
+1er novembre 1981
+5 juillet
+1973
+18 juin
+1927
+19 août
+1927
+16 août
+1996
+10 juillet
+1973
+27 mars
+1990
+7 janvier
+1985
+30 novembre 1966
+13 septembre 1956
+23 septembre 1927
+1er août
+1960
+6 octobre
+1983
+6 mars
+1992
+6 janvier
+1966
+9 mars
+1927
+1er janvier
+1960
+6 août
+1928
+20 juin
+1995
+
 10 juin
 19 octobre
 21 avril
@@ -342,85 +399,7 @@ Finlande
 17 août
 25 janvier
 26 mars
-12 septembre
-16 mai
-21 mars
-21 janvier
-12 juin
-29 septembre
 
-6
-
-Entrée en vigueur
-
-1935 A
-1927
-1957 A
-1963 A
-1929
-1988 S
-1973 A
-1927
-1927
-1996 A
-1976 S
-1990 A
-1985 A
-1976
-1956 A
-1927
-1962 S
-1983 A
-1993 S
-1966 A
-1927
-1962 S
-1928
-1995 A
-1937
-1997
-1999
-1986 S
-1962 S
-1961 S
-1992 S
-1931
-1927
-1994 S
-1928 A
-1928 A
-1927
-1929
-1929 A
-1969
-1972 S
-1927
-
-9 novembre
-18 juillet
-2 juillet
-20 novembre
-12 mars
-1er novembre
-5 juillet
-18 juin
-19 août
-16 août
-10 juillet
-27 mars
-7 janvier
-30 novembre
-13 septembre
-23 septembre
-1er août
-6 octobre
-6 mars
-6 janvier
-9 mars
-1er janvier
-6 août
-20 juin
-22 avril
 1er juillet
 20 décembre
 16 août
@@ -432,38 +411,26 @@ Entrée en vigueur
 3 novembre
 25 janvier
 26 mars
-12 septembre
-16 mai
-21 mars
-21 janvier
-10 octobre
-29 septembre
 
-1935
+16
+
+6
+
+1997
+1999
+1986 S
+1962 S
+1961 S
+1992 S
+1931
 1927
-1957
-1963
-1929
-1981
-1973
-1927
-1927
-1996
-1973
-1990
-1985
-1966
-1956
-1927
-1960
-1983
-1992
-1966
-1927
-1960
-1928
-1995
-1937
+1994 S
+1928 A
+1928 A
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.dfae.admin.ch/traites).
+
 1997
 1999
 1960
@@ -475,12 +442,6 @@ Entrée en vigueur
 1978
 1928
 1928
-1927
-1929
-1929
-1969
-1970
-1927
 
 0.311.37
 
@@ -493,6 +454,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Espagne
+Estonie
+Etats-Unis
+Ethiopie
+Fidji
+Finlande
 France
 Ghana
 Grèce
@@ -500,7 +467,7 @@ Guatemala
 Guinée
 Haïti
 Hongrie
-Inde*
+Inde
 Iraq
 Irlande
 Israël**
@@ -524,20 +491,19 @@ Mauritanie
 Mexique
 Monaco
 Mongolie
-Myanmar*
+Monténégro
+Myanmar
 Népal
 Nicaragua
 Niger
 Nigéria
-Norvège
-Nouvelle-Zélande
-Ouganda
-Pakistan
-Papouasie-Nouvelle-Guinée
-Pays-Bas
-Antilles néerlandaises
-Philippines
 
+12 septembre
+16 mai
+21 mars
+21 janvier
+12 juin
+29 septembre
 28 mars
 3 mai
 4 juillet
@@ -569,22 +535,21 @@ Philippines
 8 septembre
 17 janvier
 20 décembre
+23 octobre
 18 juin
 7 janvier
 3 octobre
 25 août
 26 juin
-10 septembre
-18 juin
-12 août
-30 septembre
-27 janvier
-7 janvier
-7 janvier
-12 juillet
 
 Entrée en vigueur
 
+1927
+1929
+1929 A
+1969
+1972 S
+1927
 1931
 1963 S
 1930
@@ -616,20 +581,19 @@ Entrée en vigueur
 1934 A
 1928 A
 1968 A
+2006 S
 1927
 1963 A
 1927 A
 1961 S
 1961 S
-1927
-1927
-1964 A
-1955 A
-1982 A
-1928
-1928
-1955 A
 
+12 septembre
+16 mai
+21 mars
+21 janvier
+10 octobre
+29 septembre
 28 mars
 5 mars
 4 juillet
@@ -661,20 +625,19 @@ Entrée en vigueur
 8 septembre
 17 janvier
 20 décembre
+3 juin
 18 juin
 7 janvier
 3 octobre
 3 août
 1er octobre
-10 septembre
-18 juin
-12 août
-30 septembre
-27 janvier
-7 janvier
-7 janvier
-12 juillet
 
+1927
+1929
+1929
+1969
+1970
+1927
 1931
 1957
 1930
@@ -706,93 +669,225 @@ Entrée en vigueur
 1934
 1928
 1968
+2006
 1927
 1963
 1927
 1960
 1960
-1927
-1927
-1964
-1955
-1982
-1928
-1928
-1955
 7
 
 0.311.37
 
-Etats parties
-
 Répression de certains délits
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Norvège
+Nouvelle-Zélande
+Ouganda
+Pakistan
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Philippines
 Pologne
-17 septembre
 Portugal
-4 octobre
 République centrafricaine
-4 septembre
 République tchèque
-22 février
 Roumanie
-22 juin
+Royaume-Uni
 Russie
-8 août
 Sainte-Lucie
-14 février
-Saint-Vincent-et-les Grenadines 9 novembre
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-3 septembre
 Sénégal
-2 mai
-Serbie-et-Monténégro
-12 mars
+Serbie
 Seychelles
-5 mai
 Sierra Leone
-13 mars
 Slovaquie
-28 mai
 Soudan
-9 septembre
 Sri Lanka
-21 mars
 Suède
-17 décembre
 Suisse
-1er novembre
 Suriname
-12 octobre
 Syrie
-25 juin
 Tanzanie
-28 novembre
 Togo
-27 février
 Trinité-et-Tobago
-11 avril
 Tunisie
-15 juillet
 Turkménistan
-1er mai
 Turquie
-24 juillet
 Ukraine
-27 janvier
 Uruguay
+
+10 septembre 1927
+18 juin
+1927
+12 août
+1964 A
+30 septembre 1955 A
+27 janvier
+1982 A
+27 septembre 2007 A
+7 janvier
+1928
+7 janvier
+1928
+30 décembre 1985
+12 juillet
+1955 A
+17 septembre 1930
+4 octobre
+1927
+4 septembre 1962 S
+22 février
+1993 S
+22 juin
+1931
+18 juin
+1927
+8 août
+1956 A
+14 février
+1990 S
+9 novembre 1981 A
+3 septembre 1981 S
+2 mai
+1963 S
+12 mars
+2001 S
+5 mai
+1992 A
+13 mars
+1962 S
+28 mai
+1993 S
+9 septembre 1957 S
+21 mars
+1958 A
+17 décembre 1927
+1er novembre 1930 A
+12 octobre
+1979 S
+25 juin
+1931 A
+28 novembre 1962 A
+27 février
+1962 S
+11 avril
+1966 S
+15 juillet
+1966 A
+1er mai
+1997 A
+24 juillet
+1933 A
+27 janvier
+1959 A
 7 juin
+2001 A
+
+10 septembre 1927
+18 juin
+1927
+12 août
+1964
+30 septembre 1955
+27 janvier
+1982
+27 septembre 2007
+7 janvier
+1928
+7 janvier
+1928
+1er janvier
+1986
+12 juillet
+1955
+17 septembre 1930
+4 octobre
+1927
+13 août
+1960
+1er janvier
+1993
+22 juin
+1931
+18 juin
+1927
+8 août
+1956
+22 février
+1979
+9 novembre 1981
+7 juillet
+1978
+20 juin
+1960
+27 avril
+1992
+5 mai
+1992
+27 avril
+1961
+1er janvier
+1993
+1er janvier
+1956
+21 mars
+1958
+17 décembre 1927
+1er novembre 1930
+25 novembre 1975
+25 juin
+1931
+28 novembre 1962
+27 avril
+1960
+31 août
+1962
+15 juillet
+1966
+1er mai
+1997
+24 juillet
+1933
+27 janvier
+1959
+7 juin
+2001
+
+8
+
+0.311.37
+
+Abolition de l'esclavage – Conv. de 1926
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Vietnam
-14 août
 Yémen (Aden)
-9 février
 Zambie
+
+14 août
+9 février
 26 mars
+
 *
 **
 
@@ -800,102 +895,16 @@ a
 
 b
 
-8
-
 Entrée en vigueur
 
-1930
-1927
-1962 S
-1993 S
-1931
-1956 A
-1990 S
-1981 A
-1981 S
-1963 S
-2001 S
-1992 A
-1962 S
-1993 S
-1957 S
-1958 A
-1927
-1930 A
-1979 S
-1931 A
-1962 A
-1962 S
-1966 S
-1966 A
-1997 A
-1933 A
-1959 A
-2001 A
 1956 A
 1987 A
 1973 S
 
-17 septembre
-4 octobre
-13 août
-1er janvier
-22 juin
-8 août
-22 février
-9 novembre
-7 juillet
-20 juin
-27 avril
-5 mai
-27 avril
-1er janvier
-1er janvier
-21 mars
-17 décembre
-1er novembre
-25 novembre
-25 juin
-28 novembre
-27 avril
-31 août
-15 juillet
-1er mai
-24 juillet
-27 janvier
-7 juin
 14 août
 9 février
 24 octobre
 
-1930
-1927
-1960
-1993
-1931
-1956
-1979
-1981
-1978
-1960
-1992
-1992
-1961
-1993
-1956
-1958
-1927
-1930
-1975
-1931
-1962
-1960
-1962
-1966
-1997
-1933
-1959
-2001
 1956
 1987
 1964
@@ -913,3 +922,11 @@ A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative s
 A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
 de la République populaire de Chine. En vertu de la déclaration chinoise du
 1er déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999.
+
+9
+
+0.311.37
+
+10
+
+Répression de certains délits
