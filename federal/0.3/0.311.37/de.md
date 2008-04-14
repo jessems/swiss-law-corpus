@@ -4,8 +4,8 @@ sr: "0.311.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/46/696_714_724"
 title: "Sklavereiabkommen vom 25. September 1926"
 lang: "de"
-version: "2004-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20040825/de/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20040825-de-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20080415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,12 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19302
 Beitrittsurkunde von der Schweiz hinterlegt am 1. November 1930
 In Kraft getreten für die Schweiz am 1. November 1930
 
-(Stand am 1. März 2005)
+(Stand am 15. April 2008)
 
-Albanien, Deutschland, Österreich, Belgien, das Britische Reich, Kanada, der Australische Bund, die Südafrikanische Union, das Dominium von Neuseeland und
-Indien, Bulgarien, China, Kolumbien, Kuba, Dänemark, Spanien, Estland, Abessinien, Finnland, Frankreich, Griechenland, Italien, Lettland, Liberia, Litauen, Norwegen, Panama, die Niederlande, Persien, Polen, Portugal, Rumänien, das Königreich
-der Serben, Kroaten und Slowenen, Schweden, die Tschechoslowakei und Uruguay,
+Albanien, Deutschland, Österreich, Belgien, das Britische Reich, Kanada, der
+Australische Bund, die Südafrikanische Union, das Dominium von Neuseeland und
+Indien, Bulgarien, China, Kolumbien, Kuba, Dänemark, Spanien, Estland, Abessinien, Finnland, Frankreich, Griechenland, Italien, Lettland, Liberia, Litauen, Norwegen, Panama, die Niederlande, Persien, Polen, Portugal, Rumänien, das Königreich der Serben, Kroaten und Slowenen, Schweden, die Tschechoslowakei und
+Uruguay,
 in der Erwägung, dass die Unterzeichner der Generalakte der Brüsseler Konferenz
 von 1889 bis 90 gleicherweise erklärt haben, von der festen Absicht beseelt zu sein,
 dem Sklavenhandel in Afrika ein Ende zu bereiten,
@@ -246,7 +247,7 @@ mit den hier erwähnten Funktionen betraut (vgl. BBl 1946 II 1222 1227 ff.).
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich des Abkommens am 25. August 2004
+Geltungsbereich am 15. April 200817
 Vertragsstaaten
 
 Ratifikation
@@ -276,7 +277,7 @@ Chile
 China
 Hongkonga
 Macaub
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -292,9 +293,6 @@ Guinea
 Haiti
 Indien*
 Irak
-Irland
-Israel**
-Italien
 
 9. November
 25. Januar
@@ -335,13 +333,12 @@ Italien
 3. September
 18. Juni
 18. Januar
-18. Juli
-6. Januar
-25. August
+
+17
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
 1935 B
 1928 B
@@ -382,9 +379,6 @@ In-Kraft-Treten
 1927 B
 1927
 1929 B
-1930 B
-1955 B
-1928
 
 9. November
 25. Januar
@@ -425,9 +419,6 @@ In-Kraft-Treten
 3. September
 18. Juni
 18. Januar
-18. Juli
-6. Januar
-25. August
 
 1935
 1928
@@ -468,9 +459,9 @@ In-Kraft-Treten
 1927
 1927
 1929
-1930
-1955
-1928
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.311.37
 
@@ -482,8 +473,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Irland
+Israel**
+Italien
 Jamaika
-Jemen(Aden)
+Jemen
 Jordanien
 Kamerun
 Kanada
@@ -507,11 +501,13 @@ Mazedonien
 Mexiko
 Monaco
 Mongolei
+Montenegro
 Myanmar*
 Nepal
 Neuseeland
 Nicaragua
 Niederlande
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -519,14 +515,12 @@ Norwegen
 Österreich
 Pakistan
 Papua-Neuguinea
+Paraguay
 Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-Salomoninseln
-Sambia
 
+18. Juli
+6. Januar
+25. August
 30. Juli
 9. Februar
 5. Mai
@@ -552,11 +546,13 @@ Sambia
 8. September
 17. Januar
 20. Dezember
+23. Oktober
 18. Juni
 7. Januar
 18. Juni
 3. Oktober
 7. Januar
+30. Dezember
 7. Januar
 25. August
 26. Juni
@@ -564,16 +560,14 @@ Sambia
 19. August
 30. September
 27. Januar
+27. September
 12. Juli
-17. September
-4. Oktober
-22. Juni
-8. August
-3. September
-26. März
 
-In-Kraft-Treten
+Inkrafttreten
 
+1930 B
+1955 B
+1928
 1964 N
 1987 B
 1959 B
@@ -599,11 +593,13 @@ In-Kraft-Treten
 1934 B
 1928 B
 1968 B
+2006 N
 1927
 1963 B
 1927
 1927 B
 1928
+1985
 1928
 1961 N
 1961 N
@@ -611,14 +607,12 @@ In-Kraft-Treten
 1927
 1955 B
 1982 B
+2007 B
 1955 B
-1930
-1927
-1931
-1956 B
-1981 N
-1973 N
 
+18. Juli
+6. Januar
+25. August
 6. August
 9. Februar
 5. Mai
@@ -640,15 +634,17 @@ In-Kraft-Treten
 11. Mai
 6. Juni
 12. März
-17. September
+17. November
 8. September
 17. Januar
 20. Dezember
+3. Juni
 18. Juni
 7. Januar
 18. Juni
 3. Oktober
 7. Januar
+01. Januar
 7. Januar
 3. August
 1. Oktober
@@ -656,14 +652,12 @@ In-Kraft-Treten
 19. August
 30. September
 27. Januar
+27. September
 12. Juli
-17. September
-4. Oktober
-22. Juni
-8. August
-7. Juli
-24. Oktober
 
+1930
+1955
+1928
 1962
 1987
 1959
@@ -689,11 +683,13 @@ In-Kraft-Treten
 1934
 1928
 1968
+2006
 1927
 1963
 1927
 1927
 1928
+1986
 1928
 1960
 1960
@@ -701,13 +697,8 @@ In-Kraft-Treten
 1927
 1955
 1982
+2007
 1955
-1930
-1927
-1931
-1956
-1978
-1964
 7
 
 0.311.37
@@ -720,6 +711,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Polen
+Portugal
+Rumänien
+Russland
+Salomoninseln
+Sambia
 St. Lucia
 St. Vincent und die
 Grenadinen
@@ -727,7 +724,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Slowakei
@@ -748,17 +745,41 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
+Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
 Zentralafrikanische Republik
-Zypern
 
+17. September
+4. Oktober
+22. Juni
+8. August
+3. September
+26. März
 14. Februar
 
+1930
+1927
+1931
+1956 B
+1981 N
+1973 N
 1990 N
 
+17. September
+4. Oktober
+22. Juni
+8. August
+7. Juli
+24. Oktober
 22. Februar
 
+1930
+1927
+1931
+1956
+1978
+1964
 1979
 
 9. November
@@ -787,10 +808,10 @@ Zypern
 27. Januar
 17. Februar
 7. Juni
+18. Juni
 21. März
 14. August
 4. September
-21. April
 
 1981 B
 1973 B
@@ -818,10 +839,10 @@ Zypern
 1959 B
 1933 B
 2001 B
+1927
 1929 B
 1956 B
 1962 N
-1986 N
 
 9. November
 5. Juli
@@ -849,10 +870,10 @@ Zypern
 27. Januar
 17. Februar
 7. Juni
+18. Juni
 21. März
 14. August
 13. August
-16. August
 
 1981
 1973
@@ -880,10 +901,28 @@ Zypern
 1959
 1933
 2001
+1927
 1929
 1956
 1960
-1960
+
+8
+
+Inkrafttreten
+
+0.311.37
+
+Sklavereiabk. von 1926
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern
+
+21. April
 
 *
 **
@@ -892,9 +931,13 @@ a
 
 b
 
-8
+Inkrafttreten
 
-In-Kraft-Treten
+1986 N
+
+16. August
+
+1960
 
 Vorbehalte und Erklärungen.
 Einwendungen.
@@ -908,3 +951,11 @@ Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist
 Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 1. Dez. 1999 ist das
 Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.
+
+9
+
+0.311.37
+
+10
+
+Unterdrückung von bestimmten Verbrechen und Vergehen

@@ -4,8 +4,8 @@ sr: "0.311.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/46/696_714_724"
 title: "Convenzione del 25 settembre 1926 concernente la schiavitù"
 lang: "it"
-version: "2004-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20040825/it/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20040825-it-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/696_714_724/20080415/it/pdf-a/fedlex-data-admin-ch-eli-cc-46-696_714_724-20080415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,11 @@ Approvata dall’Assemblea federale il 3 ottobre 19302
 Istrumento di adesione depositato dalla Svizzera il 1° novembre 1930
 Entrata in vigore per la Svizzera il 1° novembre 1930
 
-(Stato 1° marzo 2005)
+(Stato 15 aprile 2008)
 
 L’Albania, l’Austria, il Belgio, l’Impero Britannico, il Canada, il Commonwealth
 d’Australia, l’Unione Sudafricana, il Dominio della Nuova Zelanda e l’India, la
-Bulgaria, la Cina, la Colombia, Cuba, la Danimarca, l’Estonia, l’Etiopia, la Finlandia,
-la Francia, la Germania, la Grecia, l’Italia, la Lettonia, la Liberia, la Lituania, la
+Bulgaria, la Cina, la Colombia, Cuba, la Danimarca, l’Estonia, l’Etiopia, la Finlandia, la Francia, la Germania, la Grecia, l’Italia, la Lettonia, la Liberia, la Lituania, la
 Norvegia, il Panama, i Paesi Bassi, la Persia, la Polonia, il Portogallo, la Rumenia, il
 Regno dei Serbi Croati e Sloveni, la Spagna, la Svezia, la Cecoslovacchia e
 l’Uruguay,
@@ -111,7 +110,7 @@ convenienti per giungere il più prontamente che sia possibile alla soppressione
 
 Questa Conv. non è mai entrata in vigore.
 
-Abolizione della schiavitù – Conv. del 1926
+Abolizione della schiavitù. Conv. del 1926
 
 0.311.37
 
@@ -217,7 +216,7 @@ Nuovo testo giusta il Prot. d’emendamento del 7 dic. 1953 (RU 1954 208
 RS 0.193.501
 Nuovo testo giusta il Prot. d’emendamento del 7 dic. 1953 (RU 1954 208
 
-Abolizione della schiavitù – Conv. del 1926
+Abolizione della schiavitù. Conv. del 1926
 
 0.311.37
 
@@ -250,7 +249,7 @@ Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui
 
 Repressione di taluni reati
 
-Campo d'applicazione della convenzione il 25 agosto 2004
+Campo d'applicazione il 5 aprile 200817
 Stati partecipanti
 
 Ratifica
@@ -279,27 +278,22 @@ Brasile
 Bulgaria
 Camerun
 Canada
+Ceca, Repubblica
 Cile
 Cina
 Hong Konga
 Macaob
 Cipro
 Congo (Brazzaville)
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Dominica
 Ecuador
 Egitto
 Estonia
 Etiopia
-Figi
-Filippine
-Finlandia
-Francia
-Germania
-Ghana
 
 9 novembre
 2 luglio
@@ -322,31 +316,8 @@ Ghana
 9 marzo
 7 marzo
 6 agosto
+22 febbraio
 20 giugno
-22 aprile
-10 giugno
-19 ottobre
-21 aprile
-15 ottobre
-12 ottobre
-6 luglio
-8 dicembre
-17 maggio
-17 agosto
-26 marzo
-25 gennaio
-16 maggio
-21 gennaio
-12 giugno
-12 luglio
-29 settembre
-28 marzo
-12 marzo
-3 maggio
-
-6
-
-Entrata in vigore
 
 1935 A
 1957 A
@@ -369,117 +340,116 @@ Entrata in vigore
 1927
 1962 S
 1928
+1993 S
 1995 A
-1937
+
+9 novembre 1935
+2 luglio
+1957
+20 novembre 1963
+1° novembre 1981
+5 luglio
+1973
+18 giugno
+1927
+19 agosto
+1927
+16 agosto
+1996
+10 luglio
+1973
+27 marzo
+1990
+7 gennaio
+1985
+30 novembre 1966
+13 settembre 1956
+23 settembre 1927
+1° agosto
+1960
+6 ottobre
+1983
+6 marzo
+1992
+6 gennaio
+1966
+9 marzo
+1927
+1° gennaio 1960
+6 agosto
+1928
+1° gennaio 1993
+20 giugno
+1995
+
+10 giugno
+19 ottobre
+21 aprile
+15 ottobre
+8 dicembre
+12 ottobre
+6 luglio
+17 maggio
+17 agosto
+26 marzo
+25 gennaio
+16 maggio
+21 gennaio
+
 1997
 1999
 1986 S
 1962 S
+1961 S
 1992 S
 1931
-1961 S
 1927
 1994 S
 1928 A
 1928 A
 1929
 1969
-1972 S
-1955 A
-1927
-1931
-1929
-1963 S
 
-9 novembre
-2 luglio
-20 novembre
-1° novembre
-5 luglio
-18 giugno
-19 agosto
-16 agosto
-10 luglio
-27 marzo
-7 gennaio
-30 novembre
-13 settembre
-23 settembre
-1° agosto
-6 ottobre
-6 marzo
-6 gennaio
-9 marzo
-1° gennaio
-6 agosto
-20 giugno
-22 aprile
 1° luglio
 20 dicembre
 16 agosto
 15 agosto
+7 agosto
 8 ottobre
 6 luglio
-7 agosto
 17 maggio
 3 novembre
 26 marzo
 25 gennaio
 16 maggio
 21 gennaio
-10 ottobre
-12 luglio
-29 settembre
-28 marzo
-12 marzo
-5 marzo
 
-1935
-1957
-1963
-1981
-1973
-1927
-1927
-1996
-1973
-1990
-1985
-1966
-1956
-1927
-1960
-1983
-1992
-1966
-1927
-1960
-1928
-1995
-1937
+17
+
+6
+
+Entrata in vigore
+
 1997
 1999
 1960
 1960
+1960
 1991
 1931
-1960
 1927
 1978
 1928
 1928
 1929
 1969
-1970
-1955
-1927
-1931
-1929
-1957
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.311.37
 
-Abolizione della schiavitù – Conv. del 1926
+Abolizione della schiavitù. Conv. del 1926
 
 Stati partecipanti
 
@@ -488,13 +458,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Figi
+Filippine
+Finlandia
+Francia
+Germania
+Ghana
 Giamaica
 Giordania
 Grecia
 Guatemala
 Guinea
 Haiti
-India*
+India
 Iraq
 Irlanda
 Israele**
@@ -516,23 +492,21 @@ Maurizio
 Messico
 Monaco
 Mongolia
-Myanmar*
+Montenegro
+Myanmar
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
 Nuova Zelanda
-Paesi Bassi
-Antille olandesi
-Pakistan
-Papua Nuova Guinea
-Polonia
-Portogallo
-Regno Unito
-Rep. Centrafricana
-Repubblica Ceca
 
+12 giugno
+12 luglio
+29 settembre
+28 marzo
+12 marzo
+3 maggio
 30 luglio
 5 maggio
 4 luglio
@@ -561,6 +535,7 @@ Repubblica Ceca
 8 settembre
 17 gennaio
 20 dicembre
+23 ottobre
 18 giugno
 7 gennaio
 3 ottobre
@@ -568,18 +543,15 @@ Repubblica Ceca
 26 giugno
 10 settembre
 18 giugno
-7 gennaio
-7 gennaio
-30 settembre
-27 gennaio
-17 settembre
-4 ottobre
-18 giugno
-4 settembre
-22 febbraio
 
 Entrata in vigore
 
+1972 S
+1955 A
+1927
+1931
+1929
+1963 S
 1964 S
 1959 A
 1930
@@ -608,6 +580,7 @@ Entrata in vigore
 1934 A
 1928 A
 1968 A
+2006 S
 1927
 1963 A
 1927 A
@@ -615,16 +588,13 @@ Entrata in vigore
 1961 S
 1927
 1927
-1928
-1928
-1955 A
-1982 A
-1930
-1927
-1927
-1962 S
-1993 S
 
+10 ottobre
+12 luglio
+29 settembre
+28 marzo
+12 marzo
+5 marzo
 6 agosto
 5 maggio
 4 luglio
@@ -653,6 +623,7 @@ Entrata in vigore
 8 settembre
 17 gennaio
 20 dicembre
+3 giugno
 18 giugno
 7 gennaio
 3 ottobre
@@ -660,16 +631,13 @@ Entrata in vigore
 1° ottobre
 10 settembre
 18 giugno
-7 gennaio
-7 gennaio
-30 settembre
-27 gennaio
-17 settembre
-4 ottobre
-18 giugno
-13 agosto
-1° gennaio
 
+1970
+1955
+1927
+1931
+1929
+1957
 1962
 1959
 1930
@@ -698,6 +666,7 @@ Entrata in vigore
 1934
 1928
 1968
+2006
 1927
 1963
 1927
@@ -705,15 +674,7 @@ Entrata in vigore
 1960
 1927
 1927
-1928
-1928
-1955
-1982
-1930
-1927
-1927
-1960
-1993
+
 7
 
 0.311.37
@@ -727,6 +688,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Paesi Bassi
+Antille olandesi
+Aruba
+Pakistan
+Papua Nuova Guinea
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Hong Konga
+Macaob
+Rep. Centrafricana
 Romania
 Russia
 Saint Lucia
@@ -734,13 +709,13 @@ Saint Vincent e Grenadine
 Salomone, Isole
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
 Spagna
 Sri Lanka
-Stati Uniti*
+Stati Uniti
 Sudafrica
 Sudan
 Suriname
@@ -757,144 +732,181 @@ Uganda
 Ungheria
 Uruguay
 Vietnam
+
+7 gennaio
+1928
+7 gennaio
+1928
+30 dicembre 1985
+30 settembre 1955 A
+27 gennaio
+1982 A
+27 settembre 2007 A
+17 settembre 1930
+4 ottobre
+1927
+18 giugno
+1927
+10 giugno
+1997
+19 ottobre
+1999
+4 settembre 1962 S
+22 giugno
+1931
+8 agosto
+1956 A
+14 febbraio
+1990 S
+9 novembre 1981 A
+3 settembre 1981 S
+5 maggio
+1992 A
+2 maggio
+1963 S
+12 marzo
+2001 S
+13 marzo
+1962 S
+25 giugno
+1931 A
+28 maggio
+1993 S
+12 settembre 1927
+21 marzo
+1958 A
+21 marzo
+1929 A
+18 giugno
+1927
+9 settembre 1957 S
+12 ottobre
+1979 S
+17 dicembre 1927
+1° novembre 1930 A
+28 novembre 1962 A
+27 febbraio
+1962 S
+11 aprile
+1966 S
+15 luglio
+1966 A
+24 luglio
+1933 A
+1° maggio
+1997 A
+27 gennaio
+1959 A
+12 agosto
+1964 A
+17 febbraio
+1933 A
+7 giugno
+2001 A
+14 agosto
+1956 A
+
+7 gennaio
+1928
+7 gennaio
+1928
+1° gennaio 1986
+30 settembre 1955
+27 gennaio
+1982
+27 settembre 2007
+17 settembre 1930
+4 ottobre
+1927
+18 giugno
+1927
+1° luglio
+1997
+20 dicembre 1999
+13 agosto
+1960
+22 giugno
+1931
+8 agosto
+1956
+22 febbraio
+1979
+9 novembre 1981
+7 luglio
+1978
+5 maggio
+1992
+20 giugno
+1960
+27 aprile
+1992
+27 aprile
+1961
+25 giugno
+1931
+1° gennaio 1993
+12 settembre 1927
+21 marzo
+1958
+21 marzo
+1929
+18 luglio
+1927
+1° gennaio 1956
+25 novembre 1975
+17 dicembre 1927
+1° novembre 1930
+28 novembre 1962
+27 aprile
+1960
+31 agosto
+1962
+15 luglio
+1966
+24 luglio
+1933
+1° maggio
+1997
+27 gennaio
+1959
+12 agosto
+1964
+17 febbraio
+1933
+7 giugno
+2001
+14 agosto
+1956
+
+8
+
+0.311.37
+
+Abolizione della schiavitù. Conv. del 1926
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
 Yemen (Aden)
 Zambia
 
-22 giugno
-8 agosto
-14 febbraio
-9 novembre
-3 settembre
-5 maggio
-2 maggio
-12 marzo
-13 marzo
-25 giugno
-28 maggio
-12 settembre
-21 marzo
-21 marzo
-18 giugno
-9 settembre
-12 ottobre
-17 dicembre
-1° novembre
-28 novembre
-27 febbraio
-11 aprile
-15 luglio
-24 luglio
-1° maggio
-27 gennaio
-12 agosto
-17 febbraio
-7 giugno
-14 agosto
 9 febbraio
 26 marzo
 
 *
 
-b
+Entrata in vigore
 
-8
-
-1931
-1956 A
-1990 S
-1981 A
-1981 S
-1992 A
-1963 S
-2001 S
-1962 S
-1931 A
-1993 S
-1927
-1958 A
-1929 A
-1927
-1957 S
-1979 S
-1927
-1930 A
-1962 A
-1962 S
-1966 S
-1966 A
-1933 A
-1997 A
-1959 A
-1964 A
-1933 A
-2001 A
-1956 A
 1987 A
 1973 S
 
-22 giugno
-8 agosto
-22 febbraio
-9 novembre
-7 luglio
-5 maggio
-20 giugno
-27 aprile
-27 aprile
-25 giugno
-1° gennaio
-12 settembre
-21 marzo
-21 marzo
-18 luglio
-1° gennaio
-25 novembre
-17 dicembre
-1° novembre
-28 novembre
-27 aprile
-31 agosto
-15 luglio
-24 luglio
-1° maggio
-27 gennaio
-12 agosto
-17 febbraio
-7 giugno
-14 agosto
 9 febbraio
 24 ottobre
 
-1931
-1956
-1979
-1981
-1978
-1992
-1960
-1992
-1961
-1931
-1993
-1927
-1958
-1929
-1927
-1956
-1975
-1927
-1930
-1962
-1960
-1962
-1966
-1933
-1997
-1959
-1964
-1933
-2001
-1956
 1987
 1964
 
@@ -904,7 +916,7 @@ Riserve e dichiarazioni.
 
 a
 
-Entrata in vigore
+b
 
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e inglesi si
 possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
@@ -916,3 +928,11 @@ applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
 Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della
 Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 1° dic. 1999, la Conv. è
 applicabile anche alla RAS Macao dal 20 dic. 1999.
+
+9
+
+0.311.37
+
+10
+
+Repressione di taluni reati
