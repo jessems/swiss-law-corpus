@@ -4,8 +4,8 @@ sr: "0.311.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/135_138_138"
 title: "Convention complémentaire du 7 septembre 1956 relative à l'abolition de l'esclavage, de la traite des esclaves et des institutions et pratiques analogues à l'esclavage"
 lang: "fr"
-version: "2004-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20040818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20040818-fr-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20080415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 17 juin 19641
 Instrument d’adhésion déposé par la Suisse le 28 Juillet 1964
 Entrée en vigueur pour la Suisse le 28 juillet 1964
 
-(Etat le 1er mars 2005)
+(Etat le 15 avril 2008)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -73,9 +73,8 @@ a.
 
 La servitude pour dettes, c’est-à-dire l’état ou la condition résultant du fait
 qu’un débiteur s’est engagé à fournir en garantie d’une dette ses services
-personnels ou ceux de quelqu'un sur lequel il a autorité, si la valeur équitable
-de ces services n’est pas affectée à la liquidation de la dette ou si la durée de
-ces services n’est pas limitée ni leur caractère défini;
+personnels ou ceux de quelqu’un sur lequel il a autorité, si la valeur équitable de ces services n’est pas affectée à la liquidation de la dette ou si la durée
+de ces services n’est pas limitée ni leur caractère défini;
 
 b.
 
@@ -303,7 +302,7 @@ cent cinquante-six.
 
 Répression de certains délits
 
-Champ d’application de la convention le 18 août 2004
+Champ d'application le 15 avril 20085
 Etats parties
 
 Ratification
@@ -312,128 +311,120 @@ Déclaration de
 succession (S)
 
 Afghanistan
-16 novembre
+16 novembre 1966 A
 Albanie
-6 novembre
+6 novembre 1958 A
 Algérie
 31 octobre
+1963 A
 Allemagne
 14 janvier
+1959
 Antigua-et-Barbuda
 25 octobre
+1988 S
 Arabie Saoudite
 5 juillet
+1973 A
 Argentine
 13 août
+1964 A
 Australie
 6 janvier
-Tous territoires non autonomes, sous tutelle et autres
-territoires non métropolitains que l'Australie
-représente sur le plan
-international
-6 janvier
+1958
+Tous territoires non autonomes,
+sous tutelle et autres territoires
+non métropolitains que l'Australie représente sur le plan in6 janvier
+1958
+ternational
 Autriche
 7 octobre
+1963 A
 Azerbaïdjan
 16 août
+1996 A
 Bahamas
 10 juin
+1976 S
 Bahreïn
 27 mars
+1990 A
 Bangladesh
 5 février
+1985 A
 Barbade
 9 août
+1972 S
 Bélarus
 5 juin
+1957
 Belgique
-13 décembre
+13 décembre 1962
 Bolivie
 6 octobre
+1983 A
 Bosnie et Herzégovine
-1er septembre
+1er septembre 1993 S
 Brésil
 6 janvier
+1966 A
 Bulgarie
 21 août
+1958
 Cambodge
 12 juin
+1957 A
 Cameroun
 27 juin
+1984 A
 Canada
 10 janvier
+1963
 Chili
 20 juin
-Chine (Taiwan)
-28 mai
+1995 A
 Chine
-Hong Kong
+Hong Konga
 10 juin
-Macao
-3 décembre
+1997
+Macaob
+13 décembre 1999
 Chypre
 11 mai
+1962 S
 Congo (Brazzaville)
 25 août
+1977 A
 Congo (Kinshasa)
 28 février
+1975 A
 Côte d'Ivoire
-10 décembre
+10 décembre 1970 A
 Croatie
 12 octobre
+1992 S
 Cuba
 21 août
-Danemark
-24 avril
+1963
+5
+
 8
 
 Entrée en vigueur
 
-1966 A
-1958 A
-1963 A
-1959
-1988 S
-1973 A
-1964 A
-1958
-
-16 novembre
-6 novembre
+16 novembre 1966
+6 novembre 1958
 31 octobre
+1963
 14 janvier
-1er novembre
+1959
+1er novembre 1981
 5 juillet
-13 août
-6 janvier
-
-1966
-1958
-1963
-1959
-1981
 1973
+13 août
 1964
+6 janvier
 1958
-
-1958
-1963 A
-1996 A
-1976 S
-1990 A
-1985 A
-1972 S
-1957
-1962
-1983 A
-1993 S
-1966 A
-1958
-1957 A
-1984 A
-1963
-1995 A
-1959
 
 6 janvier
 7 octobre
@@ -452,7 +443,6 @@ Entrée en vigueur
 27 juin
 10 janvier
 20 juin
-28 mai
 
 1958
 1963
@@ -471,17 +461,6 @@ Entrée en vigueur
 1984
 1963
 1995
-1959
-
-1997
-1999
-1962 S
-1977 A
-1975 A
-1970 A
-1992 S
-1963
-1958
 
 1er juillet
 20 décembre
@@ -491,7 +470,6 @@ Entrée en vigueur
 10 décembre
 8 octobre
 21 août
-24 avril
 
 1997
 1999
@@ -501,7 +479,9 @@ Entrée en vigueur
 1970
 1991
 1963
-1958
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.311.371
 
@@ -515,81 +495,112 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark
+24 avril
+Djibouti
+21 mars
+Dominique
+17 août
+Emirats arabes unis
+17 avril
+Equateur
+29 mars
+Espagne
+21 novembre
+Etats-Unis
+6 décembre
+Tous les territoires dont les EtatsUnis assument les relations internationales
+6 décembre
+Ethiopie
+21 janvier
+Fidji
+12 juin
+Finlande
+1er avril
+France
+26 mai
+Tous les territoires de la République française
+26 mai
+Ghana
+3 mai
+Grèce
+13 décembre
+Guatemala
+11 novembre
+Guinée
+14 mars
+Haïti
+12 février
+Hongrie
+26 février
+Inde
+23 juin
+Iran
+30 décembre
+Iraq
+30 septembre
+Irlande
+18 septembre
+Islande
+17 novembre
+Israël
+23 octobre
+Italie
+12 février
+Jamaïque
+30 juillet
+Jordanie
+27 septembre
+Kirghizistan
+5 septembre
+Koweït
+18 janvier
+Laos
+9 septembre
+Lesotho
+4 novembre
+Lettonie
+14 avril
+Luxembourg
+1er mai
+Libye
+16 mai
+Macédoine
+18 janvier
+Madagascar
+29 février
+Malaisie
+18 novembre
+Malawi
+2 août
+Mali
+2 février
+
 Entrée en vigueur
 
-Djibouti
-Dominique
-Equateur
-Espagne
-Etats-Unis
-Tous les territoires dont les
-Etats-Unis assument les
-relations internationales
-Ethiopie
-Fidji
-Finlande
-France
-Tous les territoires de la
-République française
-Ghana
-Grèce
-Guatemala
-Guinée
-Haïti
-Hongrie
-Inde
-Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Jordanie
-Kirghizistan
-Koweït
-Laos
-Lesotho
-Lettonie
-Libye
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Mali
-Malte
-Maroc
-
-21 mars
-17 août
-29 mars
-21 novembre
-6 décembre
-
+1958
 1979 A
 1994 S
+1958 A
 1960 A
 1967 A
 1967 A
 
+24 avril
 21 mars
 3 novembre
+17 avril
 29 mars
 21 novembre
 6 décembre
 
+1958
 1979
 1978
+1958
 1960
 1967
 1967
-
-6 décembre
-21 janvier
-12 juin
-1er avril
-26 mai
 
 1967
 1969 A
@@ -608,37 +619,6 @@ Maroc
 1970
 1959
 1964
-
-26 mai
-3 mai
-13 décembre
-11 novembre
-14 mars
-12 février
-26 février
-23 juin
-30 décembre
-30 septembre
-18 septembre
-17 novembre
-23 octobre
-12 février
-30 juillet
-27 septembre
-5 septembre
-18 janvier
-9 septembre
-4 novembre
-14 avril
-16 mai
-1er mai
-18 janvier
-29 février
-18 novembre
-2 août
-2 février
-3 janvier
-11 mai
 
 1964
 1963 A
@@ -661,15 +641,13 @@ Maroc
 1957 A
 1974 S
 1992 A
-1989 A
 1967
+1989 A
 1994 S
 1972 A
 1957 A
 1965 A
 1973 A
-1966 S
-1959 A
 
 26 mai
 3 mai
@@ -692,15 +670,13 @@ Maroc
 9 septembre
 4 octobre
 14 avril
-16 mai
 1er mai
-17 septembre
+16 mai
+17 novembre
 29 février
 18 novembre
 2 août
 2 février
-21 septembre
-11 mai
 
 1964
 1963
@@ -723,15 +699,13 @@ Maroc
 1957
 1966
 1992
-1989
 1967
+1989
 1991
 1972
 1957
 1965
 1973
-1964
-1959
 9
 
 0.311.371
@@ -745,6 +719,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Malte
+3 janvier
+Maroc
+11 mai
 Maurice
 18 juillet
 Mauritanie
@@ -753,6 +731,8 @@ Mexique
 30 juin
 Mongolie
 20 décembre
+Monténégro
+23 octobre
 Népal
 7 janvier
 Nicaragua
@@ -775,14 +755,20 @@ Ouganda
 12 août
 Pakistan
 20 mars
+Paraguay
+27 septembre
 Pays-Bas
 3 décembre
 Antilles néerlandaises
+3 décembre
+Arubac
 3 décembre
 Philippines
 17 novembre
 Pologne
 10 janvier
+Portugal
+10 août
 République centrafricaine
 30 décembre
 République dominicaine
@@ -795,50 +781,41 @@ Royaume-Uni
 30 avril
 Bermudes
 6 septembre
-Brunéi
-6 septembre
 Gibraltar
 6 septembre
 Ile de Man
 30 avril
-Iles Falkland
-6 septembre
 Iles de la Manche
 30 avril
-Saint-Christophe-et-Nevis
-(Saint-Kitts et Nevis)
+Iles Falkland
+6 septembre
+Saint-Christophe-et-Nevis (SaintKitts et Nevis)
 6 septembre
 Sainte-Hélène
 6 septembre
 Russie
 12 avril
+Rwanda
+4 octobre
 Sainte-Lucie
 14 février
 Saint-Marin
 29 août
-Saint-Vincent-et-les Grenadines 9 novembre
+Saint-Vincent-et-les Grenadines
+9 novembre
 Salomon, Iles
 3 septembre
-Sénégal
-19 juillet
-Serbie-et-Monténégro
-12 mars
-Seychelles
-5 mai
-Sierra Leone
-13 mars
-Singapour
-28 mars
-Slovaquie
-28 mai
 10
 
 Entrée en vigueur
 
+1966 S
+1959 A
 1969 S
 1986 A
 1959
 1968 A
+2006 S
 1963 A
 1986 A
 1963 A
@@ -850,10 +827,13 @@ Entrée en vigueur
 1962
 1964 A
 1958
+2007 A
 1957
-0957
+1957
+1957
 1964 A
 1963
+1959
 1970 A
 1962 A
 1993 S
@@ -864,12 +844,14 @@ Entrée en vigueur
 1957
 1957
 1957
-1957
 
+21 septembre
+11 mai
 12 mars
 6 juin
 30 juin
 20 décembre
+3 juin
 7 janvier
 14 janvier
 22 juillet
@@ -881,10 +863,13 @@ Entrée en vigueur
 26 avril
 12 août
 20 mars
+27 septembre
+3 décembre
 3 décembre
 3 décembre
 17 novembre
 10 janvier
+10 août
 30 décembre
 31 octobre
 1er janvier
@@ -892,15 +877,17 @@ Entrée en vigueur
 30 avril
 6 septembre
 6 septembre
-6 septembre
+30 avril
 30 avril
 6 septembre
-30 avril
 
+1964
+1959
 1968
 1986
 1959
 1968
+2006
 1963
 1986
 1963
@@ -912,10 +899,13 @@ Entrée en vigueur
 1962
 1964
 1958
+2007
+1957
 1957
 1957
 1964
 1963
+1959
 1970
 1962
 1993
@@ -926,49 +916,33 @@ Entrée en vigueur
 1957
 1957
 1957
-1957
 
 1957
 1957
 1957
+2006 A
 1990 S
 1967
 1981 A
 1981 S
-1979 A
-2001 S
-1992 A
-1962 S
-1972 S
-1993 S
 
 6 septembre
 6 septembre
 30 avril
+4 octobre
 22 février
 29 août
 9 novembre
 7 juillet
-19 juillet
-27 avril
-5 mai
-27 avril
-9 août
-1er janvier
 
 1957
 1957
 1957
+2006
 1979
 1967
 1981
 1978
-1979
-1992
-1992
-1961
-1965
-1993
 
 0.311.371
 
@@ -982,6 +956,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
 Slovénie
 Soudan
 Sri Lanka
@@ -989,6 +971,7 @@ Suède
 Suisse
 Suriname
 Syrie
+Taïwan (Taipei chinois)
 Tanzanie
 Togo
 Trinité-et-Tobago
@@ -1000,44 +983,57 @@ Uruguay
 Zambie
 Zimbabwe
 
+19 juillet
+1979 A
+12 mars
+2001 S
+5 mai
+1992 A
+13 mars
+1962 S
+28 mars
+1972 S
+28 mai
+1993 S
 6 juillet
-9 septembre
-21 mars
-28 octobre
-28 juillet
-12 octobre
-17 avril
-28 novembre
-8 juillet
-11 avril
-15 juillet
-1er mai
-17 juillet
-3 décembre
-7 juin
-26 mars
-1er décembre
-
-Entrée en vigueur
-
 1992 S
-1957
+9 septembre 1957
+21 mars
 1958
+28 octobre
 1959 A
+28 juillet
 1964 A
+12 octobre
 1979 S
+17 avril
 1958 A
-1962 A
+28 mai
+1959
+28 novembre 1962 A
+8 juillet
 1980 A
+11 avril
 1966 S
+15 juillet
 1966 A
+1er mai
 1997 A
+17 juillet
 1964
-1958
+3 décembre 1958
+7 juin
 2001 A
+26 mars
 1973 S
-1998 S
+1er décembre 1998 S
 
+19 juillet
+27 avril
+5 mai
+27 avril
+9 août
+1er janvier
 25 juin
 9 septembre
 21 mars
@@ -1045,6 +1041,7 @@ Entrée en vigueur
 28 juillet
 25 novembre
 17 avril
+28 mai
 28 novembre
 8 juillet
 31 août
@@ -1056,6 +1053,18 @@ Entrée en vigueur
 24 octobre
 18 avril
 
+a
+
+b
+
+c
+
+1979
+1992
+1992
+1961
+1965
+1993
 1991
 1957
 1958
@@ -1063,6 +1072,7 @@ Entrée en vigueur
 1964
 1975
 1958
+1959
 1962
 1980
 1962
@@ -1073,6 +1083,20 @@ Entrée en vigueur
 2001
 1964
 1980
+
+Du 6 sept. 1957 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1999, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 27 avril 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 13 déc. 1999, la Convention est également
+applicable à la RAS Macao à partir du 20 déc. 1999
+Au 1er janv. 1986, l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 11
 
