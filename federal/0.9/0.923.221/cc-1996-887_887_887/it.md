@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Regolamento d'applicazione del 2 giugno 1995 dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente l'esercizio della pesca e la protezione dell'ambiente acquatico nella parte del Doubs che forma confine fra i due Stati"
 lang: "it"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-it-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ che forma confine fra i due Stati
 Adottato il 2 giugno 1995
 Entrato in vigore il 1° gennaio 1996
 
-(Stato 1° marzo 2008)
+(Stato 15 aprile 2008)
 
 Art. 1
 
@@ -61,12 +61,9 @@ sono considerate acque di prima categoria tutte le acque non menzionate nella le
 
 RU 1996 887
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 
 1
-
-0.923.221
 
 Pesca
 
@@ -146,19 +143,6 @@ per pescatore
 autorizzata con due canne al
 massimo per pescatore
 
-2
-
-Pesca e protezione dell’ambiente acquatico nella parte del Doubs
-che forma confine – Regolamento d’applicazione con la Francia
-
-0.923.221
-
-Metodi e attrezi di pesca
-
-Acque di prima categoria
-
-Acque di seconda categoria
-
 Pesca al traino
 
 vietata
@@ -167,16 +151,23 @@ autorizzata dal 16 giugno
 all’ultimo giorno di febbraio con due lenze al
 massimo per imbarcazione
 
-Pesca
-da un’imbarcazione
+2
 
-vietata
+Pesca e protezione dell’ambiente acquatico nella parte del Doubs
+che forma confine – Regolamento d’applicazione con la Francia
+
+Metodi e attrezi di pesca
+
+Acque di prima categoria
+
+Acque di seconda categoria
+
+Pesca da un’imbarcazione vietata
 
 autorizzata con due lenze
 al massimo per pescatore
 
-Pesca
-con «torchons»
+Pesca con «torchons»
 o «trimmers»
 
 vietata
@@ -184,8 +175,8 @@ vietata
 vietata
 
 Pesa tramite
-caraffa o bottiglia
-per vaironi
+caraffa o bottiglia per
+vaironi
 
 autorizzata con una caraffa
 autorizzata con una caraffa o bottiglia al massimo o bottiglia al massimo
@@ -199,39 +190,38 @@ delle catture limitato
 Pastura:2
 – con pesci vivi
 
-vietata, ad eccezione della autorizzata soltanto con le
-pesca al luccio e alle mede- specie presenti naturalsime condizioni che nelle mente nel Doubs, salvo
-acque di seconda categoria che con le specie menzionate all’articolo 4, e a
-condizione che l’amo sia
-fissato soltanto alla bocca
-dell’esca
 – con le esche naturali o
-vietata
-autorizzata, salvo che con
 artificiali seguenti: larva
-uova di pesce
 della mosca carnaria,
 vermi di terra o di
 farina, uova di pesce
 – con larve che non
-vietata
-autorizzata, salvo che con
 vivono nell’acqua, con
-uova di pesce
 formaggio e con tutti i
 derivati del latte
+
+vietata, ad eccezione
+della pesca al luccio e
+alle mede-sime condizioni che nelle acque di
+seconda categoria
+
+vietata
+
+vietata
+
+autorizzata soltanto con
+le specie presenti naturalmente nel Doubs, salvo che con le specie
+menzionate all’articolo
+4, e a condizione che
+l’amo sia fissato soltanto
+alla bocca dell’esca
+autorizzata, salvo che
+con uova di pesce
+
+autorizzata, salvo che
+con uova di pesce
+
 Nel Doubs comune, l’uso come esca della tignola e del verme del legno è autorizzato.
-2
-
-Nuovo testo giusta la modifica adottata il 16 mag. 2002, in vigore dal 15 giu. 2003
-(RU 2003 3989).
-
-3
-
-0.923.221
-
-Pesca
-
 Per esercitare il suo diritto, il pescatore è autorizzato ad entrare nel letto bagnato del
 corso d’acqua soltanto tra il 1° giugno e il 30 settembre, se si tratta di acque di prima
 categoria e tra il 16 giugno e il 14 aprile, se si tratta di acque di seconda categoria.
@@ -239,6 +229,16 @@ Queste limitazioni non si applicano al Doubs comune.
 Dal 1° marzo al 15 giugno, nelle acque di seconda categoria, sono vietati i seguenti
 tipi di pesca: pesca con esca viva, con pesce morto, col cucchiaino, con devon, con
 qualsiasi tipo di esca artificiale, metallica o non (tranne le mosche).
+
+2
+
+Nuovo testo giusta la modifica adottata il 16 mag. 2002, in vigore dal 15 giu. 2003
+(RU 2003 3989).
+
+3
+
+Pesca
+
 Le date indicate sopra sono sempre comprese nei periodi autorizzati.
 3 Nel Doubs comune la pesca con il vairone è vietata prima del 16 giugno nelle
 acque di seconda categoria.
@@ -283,7 +283,7 @@ Qualsiasi pesce, morto o vivo, catturato quando non ha ancora raggiunto la lungh
 tagliare il filo della lenza.
 3 Le autorità competenti possono, previa approvazione della Commissione mista,
 
-aumentare le lunghezze minime di cui al capoverso 2.3
+aumentare le lunghezze minime di cui al paragrafo 2.3
 Art. 5
 
 Periodi di protezione del pesce
@@ -291,18 +291,6 @@ Periodi di protezione del pesce
 1 Nelle acque di prima categoria, la pesca di qualsiasi specie di pesce e di gambero è
 
 vietata dal 1° ottobre all’ultimo giorno di febbraio.
-
-3
-
-4
-
-Introdotto dal n. I dell'O del DATEC del 22 feb. 2008 (RU 2008 755).
-
-Pesca e protezione dell’ambiente acquatico nella parte del Doubs
-che forma confine – Regolamento d’applicazione con la Francia
-
-0.923.221
-
 2 La pesca delle diverse specie di pesce è vietata nei periodi seguenti:
 Specie
 
@@ -313,31 +301,35 @@ Acque di seconda categoria
 Trota
 
 dal 1° ottobre
-all’ultimo giorno
-di febbraio
+all’ultimo giorno di
+febbraio
 
 dall 1° ottobre
-all’ultimo giorno
-di febbraio
+all’ultimo giorno di febbraio
 
 Temolo
 
-dal 1° ottobre
-al 15 maggio
-
-dal 1° ottobre
-al 15 maggio
+dal 1° ottobre al 15 maggio dal 1° ottobre al 15 maggio
 
 Luccio
 
-dal 1° marzo
-al 15 giugno
+dal 1° marzo al 15 giugno
 
 Re del Doubs
 
+3
+
+4
+
 tutto l’anno
 
 tutto l’anno
+
+Introdotto dal n. I dell’O del DATEC del 22 feb. 2008 (RU 2008 755). Nuovo testo giusta
+lo scambio di note dei 11/14 apr. 2008, in vigore dal 15 apr. 2008 (RU 2008 4025).
+
+Pesca e protezione dell’ambiente acquatico nella parte del Doubs
+che forma confine – Regolamento d’applicazione con la Francia
 
 Specie
 
@@ -345,15 +337,12 @@ Acque di prima categoria
 
 Acque di seconda categoria
 
-Gambero
-(tranne gambero
-americano)
+Gambero (tranne
+gambero americano)
 
-dal 1° ottobre
-al 13 luglio
+dal 1° ottobre al 13 luglio
 
-dal 16 ottobre
-al 13 luglio
+dal 16 ottobre al 13 luglio
 
 Le date che precedono sono comprese nei periodi di divieto.
 Art. 6
@@ -371,17 +360,7 @@ può pescare al massimo cinque lucci al giorno.
 
 non commerciale. Il numero massimo di catture è fissato a 30 vaironi al giorno per
 pescatore.
-
-4
-
-Nuovo testo giusta il n. I dell'O del DATEC del 22 feb. 2008 (RU 2008 755).
-
-5
-
-0.923.221
 Art. 7
-
-Pesca
 
 Orari di pesca
 
@@ -401,6 +380,9 @@ giugno
 luglio
 agosto
 settembre
+ottobre
+novembre
+dicembre
 
 08.00
 07.30
@@ -411,6 +393,9 @@ settembre
 04.00
 05.00
 06.00
+07.00
+07.30
+08.00
 
 17.00
 18.00
@@ -421,15 +406,6 @@ settembre
 21.30
 21.00
 20.00
-
-ottobre
-novembre
-dicembre
-
-07.00
-07.30
-08.00
-
 19.00
 17.30
 7.00
@@ -437,6 +413,16 @@ dicembre
 Durante il periodo in cui è in vigore l’ora estiva,
 occorre aggiungere un’ora a ciascuna delle ore che
 figurano nella tabella che precede.
+
+4
+
+Nuovo testo giusta lo scambio di note dei 11/14 apr. 2008, in vigore dal 15 apr. 2008
+(RU 2008 4025).
+
+5
+
+Pesca
+
 Art. 8
 
 Deroghe

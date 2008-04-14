@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Vollziehungsverordnung vom 2. Juni 1995 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen Lebensraumes im Grenzabschnitt des Doubs"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-de-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ im Grenzabschnitt des Doubs
 Angenommen am 2. Juni 1995
 In Kraft getreten am 1. Januar 1996
 
-(Stand am 1. März 2008)
+(Stand am 15. April 2008)
 
 Art. 1
 
@@ -60,17 +60,6 @@ b)
 
 als 1. Kategorie: alle Gewässer, die unter Buchstabe a) nicht aufgeführt sind.
 
-AS 1996 887
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-
-1
-
-0.923.221
-
-Fischerei
-
 3 Im «französischen Doubs» gelten
 
 a)
@@ -78,7 +67,20 @@ a)
 als Gewässer der 2. Kategorie:
 – die Stauhaltung von Refrain, vom Grenzstein 606 bis zum Wehr von
 Refrain;
-– die Stauhaltung von La Goule, vom alten Wehr bei Bouège bis zum
+
+AS 1996 887
+1
+Übersetzung des französisches Originaltextes.
+
+1
+
+0.923.221
+
+Fischerei
+
+–
+
+die Stauhaltung von La Goule, vom alten Wehr bei Bouège bis zum
 Stauwehr von La Goule.
 
 b)
@@ -149,19 +151,6 @@ erlaubt mit maximal
 2 Angeln pro Fischerin
 oder Fischer
 
-2
-
-Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
-im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
-
-0.923.221
-
-Methoden und Geräte
-
-Gewässer der 1. Kategorie
-
-Gewässer der 2. Kategorie
-
 Schleppangel
 
 verboten
@@ -178,6 +167,19 @@ verboten
 erlaubt mit maximal
 2 Angeln pro Fischerin
 oder Fischer
+
+2
+
+Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
+im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
+
+0.923.221
+
+Methoden und Geräte
+
+Gewässer der 1. Kategorie
+
+Gewässer der 2. Kategorie
 
 Legangel
 (Schäubli oder Tötzli)
@@ -199,13 +201,13 @@ Fischerin oder Fischer und
 mit beschränkter Fangzahl
 (siehe Art. 6 Abs. 3)
 
-Köder 2
+Köder2
 – lebendige Fische
 
-verboten mit Ausnahme der erlaubt nur mit natürlicherweise im Doubs vor komHechtfischerei und unter
-denselben Bedingungen wie menden Arten mit Ausnahin Gewässern der 2. Katego- me der in Artikel 4
-erwähnten Arten und unter
+verboten mit Ausnahme der erlaubt nur mit natürlicherHechtfischerei und unter
+weise im Doubs vor komdenselben Bedingungen wie menden Arten mit Ausnahin Gewässern der 2. Katego- me der in Artikel 4
 rie
+erwähnten Arten und unter
 der Bedingung, dass die
 Köder nur am Maul befestigt werden
 verboten
@@ -228,7 +230,14 @@ Fischeiern
 
 Im «mittleren Doubs» ist die Verwendung von Motten und Holzwürmern als Köder
 erlaubt.
+Zur Ausübung der Fischerei ist das Waten in der 1. Kategorie nur vom 1. Juni bis
+zum 30. September und in der 2. Kategorie nur vorn 16. Juni bis zum 14. April
+erlaubt. Diese Vorschriften gelten nicht für den «mittleren Doubs».
+Vom 1. März bis zum 15. Juni ist die Fischerei mit Lebendködern, mit toten Köderfischen, mit dem Löffel, mit Devons, mit allen metallischen oder anderen künstlichen Ködern (mit Ausnahme der Fliege) in den Gewässern der 2. Kategorie verboten.
+Die oben angegebenen Beginn- und Enddaten gelten als erlaubte Zeit.
+3 Im «mittleren Doubs» ist die Elritzenfischerei in Gewässern der 2. Kategorie vor
 
+dem 16. Juni verboten.
 2
 
 Fassung gemäss Änd. angenommen am 16. Mai 2002, in Kraft seit 15. Juni 2003
@@ -240,14 +249,6 @@ Fassung gemäss Änd. angenommen am 16. Mai 2002, in Kraft seit 15. Juni 2003
 
 Fischerei
 
-Zur Ausübung der Fischerei ist das Waten in der 1. Kategorie nur vom 1. Juni bis
-zum 30. September und in der 2. Kategorie nur vorn 16. Juni bis zum 14. April
-erlaubt. Diese Vorschriften gelten nicht für den «mittleren Doubs».
-Vom 1. März bis zum 15. Juni ist die Fischerei mit Lebendködern, mit toten Köderfischen, mit dem Löffel, mit Devons, mit allen metallischen oder anderen künstlichen Ködern (mit Ausnahme der Fliege) in den Gewässern der 2. Kategorie verboten.
-Die oben angegebenen Beginn- und Enddaten gelten als erlaubte Zeit.
-3 Im «mittleren Doubs» ist die Elritzenfischerei in Gewässern der 2. Kategorie vor
-
-dem 16. Juni verboten.
 4 Die Fischerei vom Motorboot aus ist auf der Stauhaltung von Moron verboten.
 
 Art. 4
@@ -276,9 +277,7 @@ b)
 
 c)
 
-Hecht (nur in den Gewässern der 2. Kategorie)
-
-50 cm
+Hecht (nur in den Gewässern der 2. Kategorie) 50 cm
 
 d)
 
@@ -291,7 +290,7 @@ Wenn es nicht möglich ist, den Fisch vom Haken zu nehmen, ohne ihn zu verletzen
 muss das Ende der Angelschnur abgeschnitten werden.
 3 Die zuständigen Behörden können, mit Zustimmung der gemischten Kommission,
 
-die nach Absatz 2 vorgeschriebenen Fangmindestmasse der Fische erhöhen.3
+die nach Absatz 2 vorgeschriebenen Fangmindestmasse erhöhen.3
 Art. 5
 
 Schonzeiten der Fische
@@ -314,23 +313,6 @@ letzten Tag im Februar
 vom 1. Oktober bis zum
 letzten Tag im Februar
 
-3
-
-4
-
-Eingefügt durch Ziff. I der V des UVEK vom 22. Febr. 2008 (AS 2008 755).
-
-Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
-im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
-
-0.923.221
-
-Arten
-
-Gewässer der 1. Kategorie
-
-Gewässer der 2. Kategorie
-
 Äsche
 
 vom 1. Oktober bis zum
@@ -341,14 +323,10 @@ vom 1. Oktober bis zum
 
 Hechte
 
-vom 1. März bis zum
-15. Juni
+vom 1. März bis zum 15. Juni
 
-Rhonestreber oder
-Zingel
+Rhonestreber oder Zingel ganzes Jahr
 (Roi du Doubs)
-
-ganzes Jahr
 
 ganzes Jahr
 
@@ -362,8 +340,19 @@ vom 1. Oktober bis zum
 13. Juli
 
 Die oben angegebenen Beginn- und Enddaten gelten als Schonzeit.
+3
+
+4
+
+Eingefügt durch Notenaustausch vom 11./14. April 2008, in Kraft seit 15. April 2008
+(AS 2008 4025).
+
+Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
+im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
 
 Art. 6
+
+0.923.221
 
 Fangbeschränkungen
 
@@ -397,6 +386,11 @@ April
 Mai
 Juni
 Juli
+August
+September
+Oktober
+November
+Dezember
 
 08.00 Uhr
 07.30 Uhr
@@ -405,6 +399,11 @@ Juli
 05.00 Uhr
 04.00 Uhr
 04.00 Uhr
+05.00 Uhr
+06.00 Uhr
+07.00 Uhr
+07.30 Uhr
+08.00 Uhr
 
 17.00 Uhr
 18.00 Uhr
@@ -413,35 +412,6 @@ Juli
 21.00 Uhr
 21.30 Uhr
 21.30 Uhr
-
-4
-
-Fassung gemäss Ziff. I der V des UVEK vom 22. Febr. 2008 (AS 2008 755).
-
-5
-
-0.923.221
-
-Fischerei
-
-Monat
-
-Beginn
-
-Ende
-
-August
-September
-Oktober
-November
-Dezember
-
-05.00 Uhr
-06.00 Uhr
-07.00 Uhr
-07.30 Uhr
-08.00 Uhr
-
 21.00 Uhr
 20.00 Uhr
 19.00 Uhr
@@ -464,8 +434,16 @@ beschränkte Zeitdauer und unter ihrer Aufsicht von den Artikeln 2, 3, 4, 5, 6 u
 dieser Vollzugsverordnung abweichen oder Abweichungen bewilligen, und zwar
 a)
 
+4
+
 für Massnahmen, die sich vom biologischen oder ökologischen Gesichtspunkt her aufdrängen:
 
+Fassung gemäss Notenaustausch vom 11./14. April 2008, in Kraft seit 15. April 2008
+(AS 2008 4025).
+
+5
+
+0.923.221
 b)
 
 für wissenschaftliche Studien.
@@ -473,3 +451,5 @@ für wissenschaftliche Studien.
 Angenommen in St-Ursanne am 2. Juni 1995
 
 6
+
+Fischerei
