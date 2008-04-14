@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60925/fr"
+version: "2008-04-15"
+source: "https://www.lexfind.ch/tolv/60926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-er
-1 janvier 2008
+15 avril 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -579,7 +578,7 @@ a) le décès;
 b) la retraite;
 c) l'invalidité;
 d) la démission;
-e) la suppression de poste;
+
 8)
 9)
 
@@ -589,6 +588,7 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 7
 
 152.510
+e) la suppression de poste;
 f) le renvoi pour de justes motifs ou pour raisons graves;
 g) la démission résultant d'une incompatibilité de fonction.
 Mise à la retraite
@@ -1207,17 +1207,32 @@ mère avec maintien du traitement.
 
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
 partagé avec le père pour autant que la mère y consente.
-d) d'adoption
+d) parental
 
-Art. 75 Lorsqu'un enfant est accueilli en vue d'adoption, un congé de deux
-mois avec maintien du traitement est accordé à la mère ou au père. Lorsqu'il
-s'agit d'un couple relevant du budget de l'Etat, le congé peut, le cas échéant,
-être partagé entre les conjoints.
+Art. 74a19) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+la chef-fe de service un congé parental non payé d’une durée maximale de
+trois mois.
+2
+
+D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
+publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
+son congé parental.
+
+19)
+
+Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
 15
 
 152.510
-e) sabbatique pour Art. 75a19) 1Après cinq années d'activité ininterrompue, les membres de la
+e) d'adoption
+
+Art. 7520) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+congé de quatre mois avec maintien du traitement est accordé à la mère ou au
+père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
+cas échéant, être partagé entre les conjoints.
+
+f) sabbatique pour Art. 75a21) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de
 direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
@@ -1226,13 +1241,12 @@ du personnel
 enseignant des un congé non payé d'une durée maximum de douze mois.
 établissements 2
 d'enseignement Ce droit est renouvelable à l'échéance de chaque nouvelle période de cinq
-publics
+public
 années d'activité ininterrompue.
 3
 
-Les mesures nécessaires pour pallier les conséquences du congé sabbatique
-dans le domaine des assurances sociales et de la prévoyance professionnelle
-incombent au ou à la bénéficiaire, qui en assume également les coûts.
+Abrogé
+
 4
 
 Pour garantir la bonne marche de l'école (lors de nombreuses demandes
@@ -1245,12 +1259,21 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b20) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b22) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
 Lorsque la mère quitte son lieu de travail pour allaiter son enfant, la moitié du
 temps consacré à l'allaitement est réputé temps de travail.
+Conséquences
+d’un congé longue
+durée
+
+Art. 75c23) Les mesures nécessaires pour pallier les conséquences du congé
+non payé dans le domaine des assurances sociales et de la prévoyance
+professionnelle incombent au ou à la titulaire de fonction publique, qui en
+assume également les coûts.
+
 Certificat de travail Art. 76
 
 1
@@ -1276,6 +1299,21 @@ après avoir sollicité les avis prévus par cette dernière.
 
 Il peut déléguer une partie de ses attributions et permettre d'en faire de même
 aux autres autorités chargées de l'application de la présente loi.
+
+20)
+
+Teneur selon L du 19 février 2008 (FO 2008 N° 16)
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006 et
+modifié par L du 19 février 2008 (FO 2008 N° 16)
+22)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+23)
+Introduit par L du 19 février 2008 (FO 2008 N° 16)
+21)
+
+16
+
+152.510
 Service du
 personnel
 
@@ -1294,16 +1332,6 @@ l'amélioration du fonctionnement des services de l'Etat, de ses
 
 Le Conseil d'Etat règle l'organisation du service du personnel et fixe ses
 attributions.
-
-19)
-20)
-
-16
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-
-152.510
 Consultation des
 employeurs et des
 associations du
@@ -1351,7 +1379,7 @@ subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal administratif conformément à la loi sur la procédure et la
 juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198321).
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198324).
 2
 
 En dérogation à l'alinéa précédent, les décisions concernant la marche du
@@ -1362,21 +1390,19 @@ de recours successifs jusqu'au Conseil d'Etat.
 Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), au
 renvoi pour justes motifs ou raisons graves (art. 45) et à la suspension
 provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal administratif.
-Procédure
-
-Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197922), est
-applicable.
-
-21)
-22)
+24)
 
 RSN 152.100
-RSN 152.130
 
 17
 
 152.510
+Procédure
+
+Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
+sur la procédure et la juridiction administratives, du 27 juin 197925), est
+applicable.
+
 TITRE IV
 Dispositions transitoires et finales
 Anciens rapports
@@ -1421,7 +1447,7 @@ retraite:
 professions
 pénibles
 
-Art. 8723) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
+Art. 8726) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
 la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
 conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
 Neuchâtel.
@@ -1430,17 +1456,34 @@ Dispositions
 modifiées
 
 Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197924), sont abrogés et remplacés par
+juridiction administratives, du 27 juin 197927), sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2825)
-Art. 3126)
+Art. 2828)
+Art. 3129)
 
 Abrogation du droit Art. 89
 antérieur
 
 La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198127), est abrogée.
+l'Etat, du 4 février 198130), est abrogée.
 
+25)
+
+RSN 152.130
+Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
+27)
+RSN 152.130
+28)
+Texte inséré dans ladite loi
+29)
+Texte inséré dans ladite loi
+30)
+RLN VII 984
+26)
+
+18
+
+152.510
 Référendum
 
 Art. 90 La présente loi est soumise au référendum facultatif.
@@ -1454,21 +1497,6 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-23)
-
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-RSN 152.130
-25)
-Texte inséré dans ladite loi
-26)
-Texte inséré dans ladite loi
-27)
-RLN VII 984
-24)
-
-18
-
-152.510
 Loi promulguée par le Conseil d'Etat le 18 décembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996, sous réserve des
 articles 34, 40, 52 à 55, 67 et 87.
@@ -1489,7 +1517,7 @@ Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-2.28)
+2.31)
 3. Fonctionnaires ...............................................
 4. Membres d'une direction d'école .....................
 5. Personnel enseignant ......................................
@@ -1511,24 +1539,24 @@ définis ci-devant, sont augmentés de 3% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 2003.
 9. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,33% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200729).
+calcul des traitements versés dès le 1er janvier 200732).
 10.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,66% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200830).
+calcul des traitements versés dès le 1er janvier 200833).
 11.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 200931).
+des traitements versés dès le 1er janvier 200934).
 
-28)
+31)
 
 Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
 96) et L du 5 décembre 2006 (FO 2006 N° 95)
-30)
+33)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-31)
+34)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-29)
+32)
 
 20
 
@@ -1766,16 +1794,19 @@ Section 3
 
 152.510
 c) de maternité .....................................................................................
-d) d'adoption .........................................................................................
-e) sabbatique pour les membres de la direction et du personnel
-enseignant des établissements d'enseignement publics .................
+d) parental ............................................................................................
+e) d'adoption .........................................................................................
+f) sabbatique pour les membres de la direction et du personnel
+enseignant des établissements d'enseignement public ...................
 Temps consacré à l'allaitement ............................................................
+Conséquences d'un congé longue durée .............................................
 Certificat de travail ................................................................................
 
 TITRE III
 
 75a
 75b
+75c
 76
 
 Application de la loi
@@ -1792,6 +1823,7 @@ Procédure .....................................................................
 TITRE IV
 
 74
+74a
 75
 
 77
