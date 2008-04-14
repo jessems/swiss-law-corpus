@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convention du 10 avril 1972 sur l'interdiction de la mise au point, de la fabrication et du stockage des armes bactériologiques (biologiques) ou à toxines et sur leur destruction"
 lang: "fr"
-version: "2007-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20070830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20070830-fr-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20080415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 juin 19731
 Instrument de ratification déposé par la Suisse le 4 mai 1976
 Entrée en vigueur pour la Suisse le 4 mai 1976
 
-(Etat le 30 août 2007)
+(Etat le 15 avril 2008)
 
 Les Etats parties à la présente Convention,
 Résolus à travailler en vue de la réalisation de progrès effectifs sur la voie du désarmement général et complet, y compris l’interdiction et la suppression de tous les types d’armes de destruction massive, et étant convaincus que l’interdiction de la mise
@@ -230,7 +230,7 @@ des armes bactériologiques
 
 0.515.07
 
-Champ d’application le 30 août 20074
+Champ d’application le 15 avril 20084
 Etats parties
 
 Ratification
@@ -249,6 +249,7 @@ Argentine
 Arménie
 Australie
 Autriche*
+Azerbaïdjan
 Bahamas
 Bahreïn
 Bangladesh
@@ -275,7 +276,6 @@ Chypre
 Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Nord)
 
 26 mars
 3 novembre
@@ -288,6 +288,7 @@ Corée (Nord)
 7 juin
 5 octobre
 10 août
+26 février
 26 novembre
 28 octobre
 12 mars
@@ -314,7 +315,6 @@ Corée (Nord)
 19 décembre
 23 octobre
 16 septembre
-13 mars
 
 4
 
@@ -331,6 +331,7 @@ Entrée en vigueur
 1994 A
 1977
 1973
+2004 A
 1986 A
 1988 A
 1985 A
@@ -357,7 +358,6 @@ Entrée en vigueur
 1983
 1978 A
 1975
-1987 A
 
 26 mars
 3 novembre
@@ -370,6 +370,7 @@ Entrée en vigueur
 7 juin
 5 octobre
 26 mars
+26 février
 26 novembre
 28 octobre
 13 mars
@@ -396,7 +397,6 @@ Entrée en vigueur
 19 décembre
 23 octobre
 16 septembre
-13 mars
 
 1975
 1975
@@ -409,6 +409,7 @@ Entrée en vigueur
 1994
 1977
 1975
+2004
 1986
 1988
 1985
@@ -435,10 +436,9 @@ Entrée en vigueur
 1983
 1978
 1975
-1987
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
@@ -453,6 +453,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Croatie
@@ -496,8 +497,8 @@ Lettonie
 Liban
 Libye
 Liechtenstein
-Lituanie
 
+13 mars
 25 juin
 17 décembre
 28 avril
@@ -541,12 +542,12 @@ Lituanie
 26 mars
 19 janvier
 30 mai
-10 février
 
 8
 
 Entrée en vigueur
 
+1987 A
 1987
 1973
 1993 S
@@ -590,8 +591,8 @@ Entrée en vigueur
 1975
 1982 A
 1991 A
-1998 A
 
+13 mars
 25 juin
 26 mars
 8 octobre
@@ -635,8 +636,8 @@ Entrée en vigueur
 26 mars
 19 janvier
 30 mai
-10 février
 
+1987
 1987
 1975
 1991
@@ -680,7 +681,6 @@ Entrée en vigueur
 1975
 1982
 1991
-1998
 
 0.515.07
 
@@ -696,8 +696,10 @@ succession (S)
 
 Entrée en vigueur
 
+Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malaisie
 Maldives
 Mali
@@ -718,6 +720,7 @@ Oman
 Ouganda
 Ouzbékistan
 Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -735,12 +738,11 @@ Nouvelles-Hébrides (condominium franco-britannique)
 Territoires sous la souveraineté
 territoriale du Royaume-Uni
 Russie
-Rwanda
-Saint Kitts et Nevis
-1991Sainte-Lucie
 
+10 février
 23 mars
 26 décembre
+7 mars
 6 septembre
 1er juillet
 25 novembre
@@ -761,6 +763,7 @@ Saint Kitts et Nevis
 12 mai
 2 janvier
 25 septembre
+20 février
 20 mars
 27 octobre
 9 juin
@@ -775,8 +778,10 @@ Saint Kitts et Nevis
 25 juillet
 26 mars
 
+1998 A
 1976
 1996 S
+2008
 1991
 1993 A
 2002
@@ -797,6 +802,7 @@ Saint Kitts et Nevis
 1992 A
 1996 A
 1974
+2003 A
 1974
 1980 A
 1976 A
@@ -811,8 +817,10 @@ Saint Kitts et Nevis
 1979
 1975
 
+10 février
 23 mars
 17 septembre
+7 mars
 6 septembre
 1er juillet
 25 novembre
@@ -833,6 +841,7 @@ Saint Kitts et Nevis
 12 mai
 2 janvier
 26 mars
+20 février
 26 mars
 27 octobre
 9 juin
@@ -847,8 +856,10 @@ Saint Kitts et Nevis
 26 juillet
 26 mars
 
+1998
 1976
 1991
+2008
 1991
 1993
 2002
@@ -869,6 +880,7 @@ Saint Kitts et Nevis
 1992
 1996
 1975
+2003
 1975
 1980
 1976
@@ -893,27 +905,15 @@ Saint Kitts et Nevis
 
 26 mars
 26 mars
-20 mai
-2 avril
-26 novembre
 
 1975 A
 1975
-1975
-1991 A
-1986 S
 
 26 mars
 26 mars
-20 mai
-2 avril
-22 février
 
 1975
 1975
-1975
-1991
-1979
 9
 
 0.515.07
@@ -927,6 +927,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Rwanda
+Saint Kitts et Nevis
+Sainte-Lucie
 Saint-Marin
 Saint-Siège
 Saint-Vincent-et-les Grenadines
@@ -960,8 +963,12 @@ Uruguay
 Venezuela
 Vietnam
 Yémen
+Zambie
 Zimbabwe
 
+20 mai
+2 avril
+26 novembre
 11 mars
 7 janvier
 13 mai
@@ -995,12 +1002,20 @@ Zimbabwe
 18 octobre
 20 juin
 1er juin
+15 janvier
 5 novembre
 
 *
 
+10
+
+Réserves et déclarations, voir ci-après.
+
 Entrée en vigueur
 
+1975
+1991 A
+1986 S
 1975
 2002 A
 1999 S
@@ -1034,8 +1049,12 @@ Entrée en vigueur
 1978
 1980 A
 1979
+2008 A
 1990 A
 
+20 mai
+2 avril
+22 février
 26 mars
 7 janvier
 27 octobre
@@ -1069,8 +1088,12 @@ Entrée en vigueur
 18 octobre
 20 juin
 1er juin
+15 janvier
 5 novembre
 
+1975
+1991
+1979
 1975
 2002
 1979
@@ -1104,21 +1127,18 @@ Entrée en vigueur
 1978
 1980
 1979
+2008
 1990
-
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Autriche
-En raison des obligations résultant de son statut d’Etat perpétuellement neutre, la
-République d’Autriche fait la réserve que sa collaboration dans le cadre de cette
-10
 
 Interdiction de la mise au point, de la fabrication et du stockage
 des armes bactériologiques
 
 0.515.07
 
+Réserves et déclarations
+Autriche
+En raison des obligations résultant de son statut d’Etat perpétuellement neutre, la
+République d’Autriche fait la réserve que sa collaboration dans le cadre de cette
 convention ne peut aller au-delà des limites déterminées par le statut de neutralité
 permanente et par la qualité de membre des Nations Unies.
 Cette réserve vise spécialement l’article VII de la convention ainsi que toute clause
