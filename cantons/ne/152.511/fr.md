@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55294/fr"
+version: "2008-04-15"
+source: "https://www.lexfind.ch/tolv/55296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut
 de la fonction publique (RSt)
 
 Etat au
-1er janvier 2008
+15 avril 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -533,10 +533,21 @@ Sous réserve de celles qui sont dues à de graves complications médicales
 reconnues de cas en cas par le/la médecin cantonal-e, les absences pour
 cause de maladie survenant dans les 24 jours précédant l'accouchement sont
 imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
+Congé parental
+
+Art. 32a18) ¹Le congé parental est fixé d’entente avec le ou la chef-fe de
+service qui en définit les modalités en prenant en considération les
+propositions du ou de la titulaire de fonction publique et en veillant à ce que la
+bonne marche du service soit assurée.
+²Le congé est ininterrompu et ne peut être échelonné.
+³La demande de congé parental doit être présentée au ou à la chef-fe de
+service au plus tard trois mois avant la date à laquelle le ou la titulaire de
+fonction publique souhaite bénéficier du congé.
+
 Congé d'adoption
 
-Art. 33 1Le congé d'adoption, d'une durée de 2 mois et qui inclut les jours
-fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
+Art. 3319) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
 Il est ininterrompu et ne peut en principe être échelonné.
@@ -546,12 +557,25 @@ Communication
 Art. 34 Le service des ressources humaines reçoit communication des
 congés accordés.
 
+16)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+18)
+Introduit par A du 9 avril 2008 (FO 2008 N° 16)
+19)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+17)
+
+7
+
+152.511
 CHAPITRE 8
 Autres dispositions
 Logement de
 fonction
 
-Art. 3518) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3520) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
 la sécurité et des finances.
@@ -567,18 +591,6 @@ loyers dans la région ou de travaux de réfection ou de rénovation.
 
 Le logement doit être évacué au plus tard au moment où les rapports de
 service cessent définitivement.
-
-16)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-18)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-17)
-
-7
-
-152.511
 Réglementation
 
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
@@ -590,7 +602,7 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199619), est abrogé.
+publique, du 15 janvier 199621), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -602,8 +614,10 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
+20)
+21)
 
 8
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 FO 1996 N° 5
