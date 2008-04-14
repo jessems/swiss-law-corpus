@@ -4,8 +4,8 @@ sr: "0.311.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/135_138_138"
 title: "Accordo addizionale del 7 settembre 1956 concernente l'abolizione della schiavitù, della tratta degli schiavi e delle istituzioni e pratiche analoghe alla schiavitù"
 lang: "it"
-version: "2004-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20040818/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20040818-it-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20080415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20080415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 17 giugno 19642
 Istrumento d’adesione depositato dalla Svizzera il 28 luglio 1964
 Entrato in vigore per la Svizzera il 28 luglio 1964
 
-(Stato 1° marzo 2005)
+(Stato 15 aprile 2008)
 
 Preambolo
 Gli Stati partecipanti al presente Accordo,
@@ -113,7 +113,7 @@ un’autorità civile o religiosa competente, e a promuovere la registrazione de
 
 2
 
-Abolizione della schiavitù – Acc. addizionale del 1956
+Abolizione della schiavitù. Acc. addizionale del 1956
 
 0.311.371
 
@@ -208,7 +208,7 @@ istituzioni e pratiche considerate nell’Accordo.
 
 4
 
-Abolizione della schiavitù – Acc. addizionale del 1956
+Abolizione della schiavitù. Acc. addizionale del 1956
 
 0.311.371
 
@@ -285,9 +285,9 @@ Fatto nell’Ufficio europeo delle Nazioni Unite, a Ginevra, il sette settembre 
 
 0.311.371
 
-Abolizione della schiavitù – Acc. addizionale del 1956
+Abolizione della schiavitù. Acc. addizionale del 1956
 
-Campo di applicazione dell’accordo il 18 agosto 2004
+Campo d'applicazione il 15 aprile 20086
 Stati partecipanti
 
 Ratifica
@@ -309,11 +309,10 @@ Argentina
 13 agosto
 Australia
 6 gennaio
-Tutti i territori non autonomi,
-sotto tutela ed altri territori
-non metropolitani che
-l'Australia rappresenta sul
-piano internazionale
+Tutti i territori non autonomi, sotto
+tutela ed altri territori non
+metropolitani che l'Australia
+rappresenta sul piano internazionale
 6 gennaio
 Austria
 7 ottobre
@@ -321,7 +320,7 @@ Azerbaigian
 16 agosto
 Bahamas
 10 giugno
-Bahrein
+Bahrein*
 27 marzo
 Bangladesh
 5 febbraio
@@ -345,34 +344,30 @@ Camerun
 27 giugno
 Canada
 10 gennaio
+Ceca, Repubblica
+22 febbraio
 Cile
 20 giugno
-Cina (Taiwan)
-28 maggio
-Hong Kong
+Cina
+Hong Konga
 10 giugno
-Macao
-3 dicembre
+Macaob
+13 dicembre
 Cipro
 11 maggio
 Congo (Brazzaville)
 25 agosto
 Congo (Kinshasa)
 28 febbraio
+Côte d'Ivoire
+10 dicembre
 Croazia
 12 ottobre
 Cuba
 21 agosto
-Côte d'Ivoire
-10 dicembre
 Danimarca
 24 aprile
-Dominica
-17 agosto
-Ecuador
-29 marzo
-Emirati Arabi Uniti
-17 aprile
+6
 
 Entrata in vigore
 
@@ -384,20 +379,16 @@ Entrata in vigore
 1964 A
 1958
 
-16 novembre
-6 novembre
+16 novembre 1966
+6 novembre 1958
 31 ottobre
-1° novembre
-5 luglio
-13 agosto
-6 gennaio
-
-1966
-1958
 1963
-1981
+1° novembre 1981
+5 luglio
 1973
+13 agosto
 1964
+6 gennaio
 1958
 
 1958
@@ -416,20 +407,8 @@ Entrata in vigore
 1957 A
 1984 A
 1963
+1993 S
 1995 A
-1959
-1997
-1999
-1962 S
-1977 A
-1975 A
-1992 S
-1963
-1970 A
-1958
-1994 S
-1960 A
-1958 A
 
 6 gennaio
 7 ottobre
@@ -447,20 +426,8 @@ Entrata in vigore
 12 giugno
 27 giugno
 10 gennaio
+1° gennaio
 20 giugno
-28 maggio
-1° luglio
-20 dicembre
-16 agosto
-25 agosto
-28 febbraio
-8 ottobre
-21 agosto
-10 dicembre
-24 aprile
-3 novembre
-29 marzo
-17 aprile
 
 1958
 1963
@@ -478,20 +445,42 @@ Entrata in vigore
 1957
 1984
 1963
+1993
 1995
-1959
+
+1997
+1999
+1962 S
+1977 A
+1975 A
+1970 A
+1992 S
+1963
+1958
+
+1° luglio
+20 dicembre
+16 agosto
+25 agosto
+28 febbraio
+10 dicembre
+8 ottobre
+21 agosto
+24 aprile
+
 1997
 1999
 1960
 1977
 1975
+1970
 1991
 1963
-1970
 1958
-1978
-1960
-1958
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
 7
 
 0.311.371
@@ -505,12 +494,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Dominica
+Dominicana, Repubblica
+Ecuador
+Emirati Arabi Uniti
 Etiopia
 Figi
 Filippine
 Finlandia
 Francia
-Tutti i territori della Repubblica francese
+Tutti i territori della Repubblica
+francese
 Germania
 Ghana
 Giamaica
@@ -532,6 +526,7 @@ Kuwait
 Laos
 Lesotho
 Lettonia
+Libia
 Lussemburgo
 Macedonia
 Madagascar
@@ -543,30 +538,41 @@ Marocco
 Mauritania
 Maurizio
 Messico
-Mongolia
-Nepal
-Nicaragua
-Niger
-Nigeria
 
+17 agosto
+31 ottobre
+29 marzo
+17 aprile
 21 gennaio
 12 giugno
 17 novembre
 1° aprile
 26 maggio
 
+1994 S
+1962 A
+1960 A
+1958 A
 1969 A
 1972 S
 1964 A
 1959 A
 1964
 
+3 novembre
+31 ottobre
+29 marzo
+17 aprile
 21 gennaio
 10 ottobre
 17 novembre
 1° aprile
 26 maggio
 
+1978
+1962
+1960
+1958
 1969
 1970
 1964
@@ -595,6 +601,7 @@ Nigeria
 9 settembre
 4 novembre
 14 aprile
+16 maggio
 1° maggio
 18 gennaio
 29 febbraio
@@ -606,11 +613,6 @@ Nigeria
 6 giugno
 18 luglio
 30 giugno
-20 dicembre
-7 gennaio
-14 gennaio
-22 luglio
-26 giugno
 
 1964
 1959
@@ -634,6 +636,7 @@ Nigeria
 1957 A
 1974 S
 1992 A
+1989 A
 1967
 1994 S
 1972 A
@@ -645,11 +648,6 @@ Nigeria
 1986 A
 1969 S
 1959
-1968 A
-1963 A
-1986 A
-1963 A
-1961 S
 
 26 maggio
 14 gennaio
@@ -673,8 +671,9 @@ Nigeria
 9 settembre
 4 ottobre
 14 aprile
+16 maggio
 1° maggio
-17 settembre
+17 novembre
 29 febbraio
 2 agosto
 18 novembre
@@ -684,11 +683,6 @@ Nigeria
 6 giugno
 12 marzo
 30 giugno
-20 dicembre
-7 gennaio
-14 gennaio
-22 luglio
-1° ottobre
 
 1964
 1959
@@ -712,6 +706,7 @@ Nigeria
 1957
 1966
 1992
+1989
 1967
 1991
 1972
@@ -723,11 +718,6 @@ Nigeria
 1986
 1968
 1959
-1968
-1963
-1986
-1963
-1960
 
 8
 
@@ -735,7 +725,7 @@ Entrata in vigore
 
 0.311.371
 
-Abolizione della schiavitù – Acc. addizionale del 1956
+Abolizione della schiavitù. Acc. addizionale del 1956
 
 Stati partecipanti
 
@@ -744,103 +734,96 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Norvegia
-3 maggio
-Nuova Zelanda
-26 aprile
-Isole Cook
-26 aprile
-Niue
-26 aprile
-Tokelau
-26 aprile
-Paesi Bassi
-3 dicembre
-Antille olandesi
-3 dicembre
-Pakistan
-20 marzo
-Polonia
-10 gennaio
-Regno Unito
-30 aprile
-Bermuda
-6 settembre
-Brunei
-6 settembre
-Gibilterra
-6 settembre
-Isola di Man
-30 aprile
-Isole Falkland
-6 settembre
-Isole del Canale
-30 aprile
-San Cristoforo e Nevis
-6 settembre
-(Saint-Kitts e Nevis)
-Sant'Elena
-6 settembre
-Rep. Centrafricana
-30 dicembre
-Repubblica Ceca
-22 febbraio
-Repubblica Dominicana
-31 ottobre
-Romania
-13 novembre
-Russia
-12 aprile
-Saint Lucia
-14 febbraio
-Saint Vincent e Grenadine
-9 novembre
-Salomone, Isole
-3 settembre
-San Marino
-29 agosto
-Seicelle
-5 maggio
-Senegal
-19 luglio
-Serbia e Montenegro
-12 marzo
-Sierra Leone
-13 marzo
-Singapore
-28 marzo
-Siria
-17 aprile
-Slovacchia
-28 maggio
-Slovenia
-6 luglio
-Spagna
-21 novembre
-Sri Lanka
-21 marzo
-Stati Uniti
-6 dicembre
-Tutti i territori di cui gli Stati
-Uniti garantiscono le relazioni internazionali
-6 dicembre
-Sudan
-9 settembre
-Suriname
-12 ottobre
-
 Entrata in vigore
 
+Mongolia
+Montenegro
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Isole Cook
+Niue
+Tokelau
+Paesi Bassi
+Antille olandesi
+Arubac
+Pakistan
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Bermuda
+Gibilterra
+Isola di Man
+Isole del Canale
+Isole Falkland
+San Cristoforo e Nevis
+(Saint-Kitts e Nevis)
+Sant'Elena
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+San Marino
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+
+20 dicembre
+23 ottobre
+7 gennaio
+14 gennaio
+22 luglio
+26 giugno
+3 maggio
+26 aprile
+26 aprile
+26 aprile
+26 aprile
+3 dicembre
+3 dicembre
+3 dicembre
+20 marzo
+27 settembre
+10 gennaio
+10 agosto
+30 aprile
+6 settembre
+6 settembre
+30 aprile
+30 aprile
+6 settembre
+
+1968 A
+2006 S
+1963 A
+1986 A
+1963 A
+1961 S
 1960
 1962 A
 1962
 1962
 1962
 1957
-0957
-1958
-1963
 1957
+1957
+1958
+2007 A
+1963
+1959
 1957
 1957
 1957
@@ -848,6 +831,12 @@ Entrata in vigore
 1957
 1957
 
+20 dicembre
+3 giugno
+7 gennaio
+14 gennaio
+22 luglio
+1° ottobre
 3 maggio
 26 aprile
 26 aprile
@@ -855,16 +844,24 @@ Entrata in vigore
 26 aprile
 3 dicembre
 3 dicembre
+3 dicembre
 20 marzo
+27 settembre
 10 gennaio
+10 agosto
 30 aprile
 6 settembre
 6 settembre
-6 settembre
+30 aprile
 30 aprile
 6 settembre
-30 aprile
 
+1968
+2006
+1963
+1986
+1963
+1960
 1960
 1962
 1962
@@ -872,22 +869,43 @@ Entrata in vigore
 1962
 1957
 1957
+1957
 1958
+2007
 1963
+1959
 1957
 1957
 1957
 1957
 1957
 1957
-1957
+
+6 settembre
+6 settembre
+30 dicembre
+13 novembre
+4 ottobre
+12 aprile
+14 febbraio
+9 novembre
+3 settembre
+29 agosto
+5 maggio
+19 luglio
+12 marzo
+13 marzo
+28 marzo
+17 aprile
+28 maggio
+6 luglio
+21 novembre
 
 1957
 1957
 1970 A
-1993 S
-1962 A
 1957
+2006 A
 1957
 1990 S
 1981 A
@@ -902,15 +920,12 @@ Entrata in vigore
 1993 S
 1992 S
 1967 A
-1958
-1967 A
 
 6 settembre
 6 settembre
 30 dicembre
-1° gennaio
-31 ottobre
 13 novembre
+4 ottobre
 30 aprile
 22 febbraio
 9 novembre
@@ -925,15 +940,12 @@ Entrata in vigore
 1° gennaio
 25 giugno
 21 novembre
-21 marzo
-6 dicembre
 
 1957
 1957
 1970
-1993
-1962
 1957
+2006
 1957
 1979
 1981
@@ -948,69 +960,80 @@ Entrata in vigore
 1993
 1991
 1967
-1958
-1967
-
-1967
-1957
-1979 S
-
-6 dicembre
-9 settembre
-25 novembre
-
-1967
-1957
-1975
 9
 
 0.311.371
 
-Repressione di taluni reati
-
 Stati partecipanti
+
+Repressione di taluni reati
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sri Lanka
+21 marzo
+Stati Uniti
+6 dicembre
+Tutti i territori di cui gli Stati Uniti
+garantiscono le relazioni
+internazionali
+6 dicembre
+Sudan
+9 settembre
+Suriname
+12 ottobre
 Svezia
-Svizzera
-Tanzania
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Zambia
-Zimbabwe
-
 28 ottobre
+Svizzera
 28 luglio
+Taiwan (Taipei cinese)
+28 maggio
+Tanzania
 28 novembre
+Togo
 8 luglio
+Trinidad e Tobago
 11 aprile
+Tunisia
 15 luglio
+Turchia
 17 luglio
+Turkmenistan
 1° maggio
+Ucraina
 3 dicembre
+Uganda
 12 agosto
+Ungheria
 26 febbraio
+Uruguay
 7 giugno
+Zambia
 26 marzo
+Zimbabwe
 1° dicembre
-
-10
+a
 
 Entrata in vigore
 
+1958
+1967 A
+
+21 marzo
+6 dicembre
+
+1958
+1967
+
+1967
+1957
+1979 S
 1959 A
 1964 A
+1959
 1962 A
 1980 A
 1966 S
@@ -1024,8 +1047,12 @@ Entrata in vigore
 1973 S
 1998 S
 
+6 dicembre
+9 settembre
+25 novembre
 28 ottobre
 28 luglio
+28 maggio
 28 novembre
 8 luglio
 31 agosto
@@ -1039,8 +1066,12 @@ Entrata in vigore
 24 ottobre
 18 aprile
 
+1967
+1957
+1975
 1959
 1964
+1959
 1962
 1980
 1962
@@ -1054,9 +1085,24 @@ Entrata in vigore
 1964
 1980
 
+Dal 6 set. 1957 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 10 giu. 1999, la Conv. è applicabile dal 1° lug. 1997 anche
+alla RAS Hong Kong.
+b Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Il 20 dic. 1999, Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 13 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.
+c Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetto
+unicamente nelle relazioni di diritto costituzionale interne al Regno.
+
+10
+
 0.311.371
 
-Abolizione della schiavitù – Acc. addizionale del 1956
+Abolizione della schiavitù. Acc. addizionale del 1956
 
 Estensione dell’applicazione territoriale
 Dichiarazioni giusta l’articolo 12 dell’accordo addizionale
