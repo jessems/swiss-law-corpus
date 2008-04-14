@@ -4,8 +4,8 @@ sr: "0.311.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/135_138_138"
 title: "Zusatzübereinkommen vom 7. September 1956 über die Abschaffung der Sklaverei, des Sklavenhandels und sklavereiähnlicher Einrichtungen und Praktiken"
 lang: "de"
-version: "2004-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20040818/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20040818-de-pdf-a.pdf"
+version: "2008-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20080415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 19642
 Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1964
 In Kraft getreten für die Schweiz am 28. Juli 1964
 
-(Stand am 1. März 2005)
+(Stand am 15. April 2008)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens
@@ -291,7 +291,7 @@ Geschehen am Europäischen Sitz der Vereinten Nationen in Genf, am siebten Septe
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich des Zusatzübereinkommens am 18. August 2004
+Geltungsbereich des Zusatzübereinkommens am 15. April 20086
 Vertragsstaaten
 
 Ratifikation
@@ -344,11 +344,11 @@ Chile
 20. Juni
 China (Taiwan)
 28. Mai
-Hongkong
+Hongkonga
 10. Juni
-Macau
-3. Dezember
-Côte d'Ivoire
+Macaub
+13. Dezember
+Côte d’Ivoire
 10. Dezember
 Dänemark
 24. April
@@ -366,13 +366,11 @@ Fidschi
 12. Juni
 Finnland
 1. April
-Frankreich
-26. Mai
-Alle Hoheitsgebiete der
-Französischen Republik 26. Mai
+6
+
 8
 
-In-Kraft-Treten
+Inkrafttreten
 
 1966 B
 1958 B
@@ -425,7 +423,6 @@ In-Kraft-Treten
 1960 B
 1972 N
 1959 B
-1964
 
 6. Januar
 10. Juli
@@ -451,7 +448,6 @@ In-Kraft-Treten
 29. März
 10. Oktober
 1. April
-26. Mai
 
 1958
 1973
@@ -477,13 +473,9 @@ In-Kraft-Treten
 1960
 1970
 1959
-1964
 
-1964
-
-26. Mai
-
-1964
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.311.371
 
@@ -495,6 +487,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Frankreich
+Alle Hoheitsgebiete der
+Französischen Republik
 Ghana
 Griechenland
 Guatemala
@@ -522,6 +519,7 @@ Laos
 Lesotho
 Lettland
 Luxemburg
+Lybien
 Madagaskar
 Malawi
 Malaysia
@@ -533,13 +531,18 @@ Mauritius
 Mazedonien
 Mexiko
 Mongolei
+Montenegro
 Nepal
-Neuseeland
-Cook-Inseln
-Niue
-Tokelau
-Nicaragua
 
+26. Mai
+
+1964
+
+26. Mai
+
+1964
+
+26. Mai
 3. Mai
 13. Dezember
 11. November
@@ -567,6 +570,7 @@ Nicaragua
 4. November
 14. April
 1. Mai
+16. Mai
 29. Februar
 2. August
 18. November
@@ -578,15 +582,10 @@ Nicaragua
 18. Januar
 30. Juni
 20. Dezember
+23. Oktober
 7. Januar
-26. April
-26. April
-26. April
-26. April
-14. Januar
 
-In-Kraft-Treten
-
+1964
 1963 B
 1972
 1983
@@ -614,6 +613,7 @@ In-Kraft-Treten
 1974 N
 1992 B
 1967
+1989
 1972 B
 1965 B
 1957 B
@@ -625,13 +625,10 @@ In-Kraft-Treten
 1994 N
 1959
 1968 B
+2006 N
 1963 B
-1962 B
-1962
-1962
-1962
-1986 B
 
+26. Mai
 3. Mai
 13. Dezember
 11. November
@@ -659,6 +656,7 @@ In-Kraft-Treten
 4. Oktober
 14. April
 1. Mai
+16. Mai
 29. Februar
 2. August
 18. November
@@ -667,16 +665,13 @@ In-Kraft-Treten
 11. Mai
 6. Juni
 12. März
-17. September
+17. November
 30. Juni
 20. Dezember
+3. Juni
 7. Januar
-26. April
-26. April
-26. April
-26. April
-14. Januar
 
+1964
 1963
 1972
 1983
@@ -704,6 +699,7 @@ In-Kraft-Treten
 1966
 1992
 1967
+1989
 1972
 1965
 1957
@@ -715,12 +711,8 @@ In-Kraft-Treten
 1991
 1959
 1968
+2006
 1963
-1962
-1962
-1962
-1962
-1986
 9
 
 0.311.371
@@ -733,9 +725,21 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Neuseeland
+26. April
+Cook-Inseln
+26. April
+Niue
+26. April
+Tokelau
+26. April
+Nicaragua
+14. Januar
 Niederlande
 3. Dezember
 Niederländische Antillen
+3. Dezember
+Arubac
 3. Dezember
 Niger
 22. Juli
@@ -747,10 +751,16 @@ Norwegen
 7. Oktober
 Pakistan
 20. März
+Paraguay
+27. September
 Philippinen
 17. November
 Polen
 10. Januar
+Portugal
+10. August
+Ruanda
+4. Oktober
 Rumänien
 13. November
 Russland
@@ -796,42 +806,33 @@ Suriname
 12. Oktober
 Syrien
 17. April
+Taiwan (Chinesisches Taipei) 28. Mai
 Tansania
 28. November
 Togo
 8. Juli
-Trinidad und Tobago
-11. April
-Tschechische Republik
-22. Februar
-Tunesien
-15. Juli
-Türkei
-17. Juli
-Turkmenistan
-1. Mai
-Uganda
-12. August
-Ukraine
-3. Dezember
-Ungarn
-26. Februar
-Uruguay
-7. Juni
-Vereinigte Arabische Emirate 17. April
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
+1962 B
+1962
+1962
+1962
+1986 B
 1957
 0957
+1957
 1963 B
 1961 N
 1960
 1963 B
 1958
+2007 B
 1964 B
 1963
+1959
+2006 B
 1957
 1957
 1981 N
@@ -855,19 +856,16 @@ In-Kraft-Treten
 1957
 1979 N
 1958 B
+1959
 1962 B
 1980 B
-1966 N
-1993 N
-1966 B
-1964
-1997 B
-1964 B
-1958
-1958
-2001 B
-1958 B
 
+26. April
+26. April
+26. April
+26. April
+14. Januar
+3. Dezember
 3. Dezember
 3. Dezember
 22. Juli
@@ -875,8 +873,11 @@ In-Kraft-Treten
 3. Mai
 7. Oktober
 20. März
+27. September
 17. November
 10. Januar
+10. August
+4. Oktober
 13. November
 30. April
 7. Juli
@@ -900,19 +901,16 @@ In-Kraft-Treten
 9. September
 25. November
 17. April
+28. Mai
 28. November
 8. Juli
-31. August
-1. Januar
-15. Juli
-17. Juli
-1. Mai
-12. August
-3. Dezember
-26. Februar
-7. Juni
-17. April
 
+1962
+1962
+1962
+1962
+1986
+1957
 1957
 1957
 1963
@@ -920,8 +918,11 @@ In-Kraft-Treten
 1960
 1963
 1958
+2007
 1964
 1963
+1959
+2006
 1957
 1957
 1978
@@ -945,18 +946,9 @@ In-Kraft-Treten
 1957
 1975
 1958
+1959
 1962
 1980
-1962
-1993
-1966
-1964
-1997
-1964
-1958
-1958
-2001
-1958
 
 0.311.371
 
@@ -968,8 +960,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
 Vereinigte Staaten
 Alle Gebiete, deren internationale Beziehungen von
 den Vereinigten Staaten
@@ -987,12 +987,52 @@ St. Helena
 Zentralafrikanische Republik
 Zypern
 
+11. April
+22. Februar
+15. Juli
+17. Juli
+1. Mai
+12. August
+3. Dezember
+26. Februar
+7. Juni
+17. April
 6. Dezember
 
+1966 N
+1993 N
+1966 B
+1964
+1997 B
+1964 B
+1958
+1958
+2001 B
+1958 B
 1967 B
 
+31. August
+1. Januar
+15. Juli
+17. Juli
+1. Mai
+12. August
+3. Dezember
+26. Februar
+7. Juni
+17. April
 6. Dezember
 
+1962
+1993
+1966
+1964
+1997
+1964
+1958
+1958
+2001
+1958
 1967
 
 6. Dezember
@@ -1051,6 +1091,27 @@ Zypern
 1970
 1960
 
+a
+
+b
+
+c
+
+Inkrafttreten
+
+Vom 6. Sept. 1957 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erkl. vom 10. Juni 1999 ist das Übereink. seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 27. April 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau
+eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erkl. vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.
+Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
+betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
+der Niederlande.
+
 11
 
 0.311.371
@@ -1083,8 +1144,8 @@ Beziehungen vertritt
 Frankreich
 Alle Gebiete der Französischen
 Republik (französisches Mutterland, überseeische Departemente
-26. Mai
 und Gebiete)
+26. Mai
 
 1964
 
@@ -1145,7 +1206,7 @@ Anglonormannische Inseln,
 Insel Man
 Bermudas, Brunei, Falkland-Inseln, Gibraltar, Belize,
 Hongkong, Montserrat, St. Kitts
-und Nevis, St. Helena, Jung6. September
-fern-Inseln
+und Nevis, St. Helena, Jungfern-Inseln
+6. September
 
 12
