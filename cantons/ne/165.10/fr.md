@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.10"
 title: "Loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/60887/fr"
+version: "2008-04-15"
+source: "https://www.lexfind.ch/tolv/60888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11522"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ juin
 
 Loi
 sur la profession d'avocat ou d'avocate (LAv)
+
+Etat au
+15 avril 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -97,12 +100,15 @@ représentant-e de l'administration cantonale.
 Commission
 d'examen
 
-Art. 7 Le Conseil d'Etat nomme, au début de chaque période législative, le
-président ou la présidente de la commission d'examen et douze membres
+Art. 73) 1Le Conseil d'Etat nomme, au début de chaque période législative, le
+président ou la présidente de la commission d'examen et treize membres
 choisis parmi les magistrat-e-s de l'ordre judiciaire, les professeur-e-s de droit
 de l'Université de Neuchâtel et les avocat-e-s inscrit-e-s au rôle officiel du
 barreau neuchâtelois.
+2
 
+Au besoin et sur requête du président ou de la présidente de la commission, il
+nomme un-e ou plusieurs commissaires extraordinaires.
 Département
 
 Art. 8 Le département désigné par le Conseil d'Etat assume les tâches
@@ -141,31 +147,35 @@ ou les autorités du canton par un avocat-stagiaire ou une avocate-stagiaire.
 
 Cette faculté s'étend à la signature des actes cantonaux de procédure.
 
-Responsabilité
+3)
 
 2
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+165.10
+Responsabilité
 
 Art. 13 La responsabilité de l'avocat-e envers sa cliente ou son client relève
 du droit privé.
 
-165.10
 CHAPITRE 4
 Stage
 Conditions
 d'admission
 
-Art. 14 Pour être admis au stage d'avocat-e, il faut:
-a) être titulaire soit d'une licence ou d'un doctorat en droit d'une université
-suisse, soit d'un diplôme équivalent délivré par une université de l'un des
-Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle
-des diplômes;
+Art. 144) Pour être admis au stage d'avocat-e, il faut:
+a) avoir suivi des études de droit sanctionnées soit par une licence, un
+bachelor ou un master délivrés par une université suisse, soit par un
+diplôme équivalent délivré par une université de l’un des Etats qui ont
+conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
 b) ne pas avoir échoué de manière définitive à l'examen du barreau dans un
 autre canton, dans un autre Etat membre de l'UE et de l'AELE, ou dans un
 autre Etat;
 c) avoir l'exercice des droits civils;
-d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits
-incompatibles avec l'exercice de la profession, dont l'inscription n'est pas
-radiée du casier judiciaire;
+d) ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles
+avec la profession d’avocat-e, à moins que cette condamnation ne figure
+plus sur l’extrait privé du casier judiciaire;
 e) ne pas se trouver en faillite ou en sursis concordataire et ne pas faire l'objet
 d'un acte de défaut de biens;
 f) justifier d'un maître ou d'une maîtresse de stage pratiquant depuis deux ans
@@ -174,7 +184,9 @@ au moins.
 Autorisation de
 stage
 
-Art. 15 L'autorisation de stage est délivrée par le département.
+Art. 155) L'autorisation de stage est délivrée par le département qui prend
+l’avis de l’organe désigné par l’Université de Neuchâtel pour juger de
+l’équivalence des diplômes étrangers mentionnés à l’article 14, lettre a.
 
 Durée du stage
 
@@ -209,6 +221,15 @@ Le stage auprès de la magistrature de l'ordre judiciaire ou d'une administratio
 est rémunéré par l'Etat, le cas échéant par la commune concernée, selon un
 tarif fixé par le Conseil d'Etat ou le Conseil communal, après consultation de
 l'autorité de surveillance.
+4)
+5)
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+3
+
+165.10
 Modalités
 
 Art. 18
@@ -226,9 +247,6 @@ Il est exclusivement consacré à la formation professionnelle d'avocat-e.
 
 Il ne peut avoir lieu simultanément avec le stage de notaire.
 
-3
-
-165.10
 Formation
 
 Art. 19 1La ou le stagiaire doit suivre la formation organisée par les avocat-es inscrit-e-s au rôle officiel du barreau neuchâtelois dans les matières arrêtées
@@ -249,9 +267,14 @@ Examen
 Admission à
 l'examen
 
-Art. 21 1A l'issue du stage, sur présentation des certificats et attestations
-exigés par le règlement, le département admet à l'examen le candidat ou la
-candidate qui remplit les conditions de l'article 14.
+Art. 216) 1A l’issue du stage, le département admet à l’examen le candidat ou
+la candidate qui:
+a) présente les certificats et attestations exigés par le règlement;
+b) est titulaire soit d’une licence en droit ou d’un master en droit délivrés par
+une université suisse, soit par diplôme équivalent délivré par une université
+de l’un des Etats qui ont conclu avec la Suisse un accord de
+reconnaissance mutuelle des diplômes et remplit au surplus les autres
+conditions de l’article 14.
 2
 
 L'examen porte sur les connaissances juridiques, théoriques et pratiques, et
@@ -279,6 +302,14 @@ brevet
 
 Art. 23 1Le brevet d'avocat ou d'avocate est délivré par le Conseil d'Etat sur
 la base de l'attestation délivrée par la commission d'examen.
+
+6)
+
+4
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+165.10
 2
 
 La délivrance du brevet est publiée dans la Feuille officielle par les soins de la
@@ -293,18 +324,11 @@ Epreuve ou entretien de vérification des compétences
 professionnelles des avocat-e-s des Etats membres de l'UE et de
 l'AELE en vue de leur inscription au registre cantonal des avocates
 et des avocats
-Epreuve d'aptitude Art. 24
+Epreuve d'aptitude Art. 24 1L'avocat-e qui remplit les conditions fixées à l'article 31, alinéa 1,
 a) requête
-
-1
-
-L'avocat-e qui remplit les conditions fixées à l'article 31, alinéa 1,
 lettres a et b, LLCA, adresse sa requête écrite au département, accompagnée
+
 des justificatifs nécessaires.
-
-4
-
-165.10
 2
 
 Après vérifications et compléments éventuels, le département statue et, cas
@@ -361,6 +385,10 @@ Publications
 Art. 29 1L'autorité de surveillance fait publier dans la Feuille officielle les
 inscriptions, les modifications et les radiations au rôle officiel du barreau et au
 tableau public des avocates et des avocats.
+
+5
+
+165.10
 2
 
 Elle informe l'autorité compétente de l'Etat de provenance des inscriptions
@@ -383,9 +411,6 @@ prévues aux articles 7 et 8, voire 30 LLCA, sont remplies.
 Après vérifications et compléments éventuels, le département transmet la
 requête à l'autorité de surveillance qui statue.
 
-5
-
-165.10
 CHAPITRE 10
 Surveillance des avocates et des avocats
 Autorité de
@@ -410,9 +435,10 @@ des faits qui lui ont été confiés (art. 13, al. 1, LLCA).
 Devoir d'informer
 des autorités
 
-Art. 33 Les autorités judiciaires et administratives communiquent sans retard
-à l'autorité de surveillance les faits susceptibles de constituer une violation des
-règles professionnelles.
+Art. 337) Les autorités judiciaires et administratives communiquent sans
+retard à l'autorité de surveillance l’absence d’une condition personnelle selon
+l’article 8 LLCA ou les faits susceptibles de constituer une violation des règles
+professionnelles.
 
 Procédure
 disciplinaire
@@ -435,6 +461,14 @@ police d'audience
 
 Art. 36 1L'avocat-e qui se comporte de manière inconvenante ou qui recourt à
 des procédés incorrects est rappelé-e à l'ordre par l'autorité saisie de la cause.
+
+7)
+
+6
+
+Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+
+165.10
 2
 
 Si, en audience, malgré un tel rappel, l'avocat-e persiste dans son attitude,
@@ -464,10 +498,6 @@ La décision est rendue par écrit et notifiée à l'avocat-e.
 
 L'auteur-e de la dénonciation n'a pas qualité de partie, mais est avisé-e de la
 suite qui lui a été donnée.
-
-6
-
-165.10
 Protection des
 client-e-s
 
@@ -515,6 +545,10 @@ l'appui.
 Le président ou la présidente transmet un double de la requête à l'autre partie
 et lui fixe un délai pour déposer sa réponse par écrit, avec pièces à l'appui, en
 deux exemplaires dont l'un est transmis au requérant ou à la requérante.
+
+7
+
+165.10
 b) audience
 
 Art. 43 L'autorité de surveillance cite les parties à une audience de
@@ -548,9 +582,6 @@ l'instance
 
 Art. 47 La requête en conciliation n'est pas introductive d'instance.
 
-7
-
-165.10
 CHAPITRE 12
 Procédure et voies de droit
 Procédure
@@ -597,9 +628,17 @@ surveillance et
 commission
 d'examen
 
+8
+
 Art. 52 1L'autorité de surveillance et la commission d'examen en fonction sont
 dissoutes dès l'entrée en vigueur de la présente loi.
 
+165.10
+2
+
+Dès l'entrée en vigueur de la présente loi et pour la fin de la législature en
+cours, le Conseil d'Etat nomme l'autorité de surveillance et la commission
+d'examen qui reprennent tous les dossiers et affaires en suspens.
 Modification de
 lois
 a) loi sur la
@@ -611,62 +650,43 @@ d'organisation
 judiciaire
 
 Art. 53 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 19793), est modifiée comme suit:
-
-2
-
-Dès l'entrée en vigueur de la présente loi et pour la fin de la législature en
-cours, le Conseil d'Etat nomme l'autorité de surveillance et la commission
-d'examen qui reprennent tous les dossiers et affaires en suspens.
-
-Art. 16, lettre b4)
-Art. 54 La loi sur l'organisation judiciaire (OJN), du 27 juin 19795), est
+juin 19798), est modifiée comme suit:
+Art. 16, lettre b9)
+Art. 54 La loi sur l'organisation judiciaire (OJN), du 27 juin 197910), est
 modifiée comme suit:
-Art. 17, al. 1, lettres h à j6)
+Art. 17, al. 1, lettres h à j11)
 
 c) loi sur le
 notariat
 
 Art. 55 L'expression "l'Autorité de recours du notariat" figurant à l'article 97,
-alinéa 1, de la loi sur le notariat, du 26 août 19967), est abrogée et remplacée
+alinéa 1, de la loi sur le notariat, du 26 août 199612), est abrogée et remplacée
 par "l'Autorité de recours des avocates, des avocats et du notariat".
-3)
-4)
-5)
-6)
-7)
+Le code de procédure civile, du 30 septembre 199113), est modifié
+comme suit:
 
-8
-
-RSN 152.130
-Texte inséré dans ladite L
-RSN 161.1
-Texte inséré dans ladite L
-RSN 166.10
-
-165.10
 d) code de
-Art. 56 Le code de procédure civile, du 30 septembre 19918), est modifié
-procédure civile comme suit:
+Art. 56
+procédure civile
 
-Art. 459)
-Art. 47, al. 110)
-Art. 144, al. 211)
-Art. 236, al. 2 et 312)
+Art. 4514)
+Art. 47, al. 115)
+Art. 144, al. 216)
+Art. 236, al. 2 et 317)
 e) code de
 procédure
 pénale
 
-Art. 57 Le code de procédure pénale, du 19 avril 194513), est modifié comme
+Art. 57 Le code de procédure pénale, du 19 avril 194518), est modifié comme
 suit:
-Art. 7d, al. 114)
-Art. 54, al. 115)
-Art. 147, chiffre 216)
-Art. 279, al. 217)
+Art. 7d, al. 119)
+Art. 54, al. 120)
+Art. 147, chiffre 221)
+Art. 279, al. 222)
 
 Abrogation
 
-Art. 58 La loi sur la profession d'avocat (LAv), du 26 mars 198618), est
+Art. 58 La loi sur la profession d'avocat (LAv), du 26 mars 198623), est
 abrogée.
 
 Publication et
@@ -678,26 +698,18 @@ Art. 59
 
 La présente loi est soumise au référendum facultatif.
 
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
-présente loi qui entre en vigueur rétroactivement le 1er juin 2002.
-
-Loi promulguée par le Conseil d'Etat le 21 août 2002.
-L'entrée en vigueur est fixée avec effet rétroactif au 1er juin 2002.
-
 8)
 
-RSN 251.1
-Texte inséré dans ledit code
+RSN 152.130
+Texte inséré dans ladite L
 10)
-Texte inséré dans ledit code
+RSN 161.1
 11)
-Texte inséré dans ledit code
+Texte inséré dans ladite L
 12)
-Texte inséré dans ledit code
+RSN 166.10
 13)
-RSN 322.0
+RSN 251.1
 14)
 Texte inséré dans ledit code
 15)
@@ -707,10 +719,31 @@ Texte inséré dans ledit code
 17)
 Texte inséré dans ledit code
 18)
+RSN 322.0
+19)
+Texte inséré dans ledit code
+20)
+Texte inséré dans ledit code
+21)
+Texte inséré dans ledit code
+22)
+Texte inséré dans ledit code
+23)
 RLN XI 414
 9)
 
 9
+
+165.10
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
+présente loi qui entre en vigueur rétroactivement le 1er juin 2002.
+
+Loi promulguée par le Conseil d'Etat le 21 août 2002.
+L'entrée en vigueur est fixée avec effet rétroactif au 1er juin 2002.
+
+10
 
 165.10
 Loi sur la profession d'avocat ou d'avocate (LAv)
@@ -736,17 +769,6 @@ Commission d'examen ............................................................
 Département .........................................................................................
 
 CHAPITRE 3
-
-24
-25
-26
-27
-
-Registres officiels
-
-Registres officiels ..................................................................................
-
-10
 
 23
 
@@ -828,7 +850,18 @@ CHAPITRE 4
 3
 4
 
+24
+25
+26
+27
+
+Registres officiels
+
+Registres officiels ..................................................................................
+
 28
+
+11
 
 165.10
 Publications ..........................................................................................
@@ -842,14 +875,34 @@ Requête .......................................................................
 
 CHAPITRE 10
 
-40
-41
 42
 43
 44
 45
 46
 47
+48
+49
+
+Dispositions transitoires et finales
+
+Dispositions transitoires
+a) inscription au rôle officiel ..................................................................
+b) autorisations de stage ......................................................................
+c) autorité de surveillance et commission d'examen ............................
+Modification de lois
+a) loi sur la procédure et la juridiction administratives .........................
+b) loi d'organisation judiciaire ...............................................................
+c) loi sur le notariat................................................................................
+d) code de procédure civile ..................................................................
+e) code de procédure pénale ...............................................................
+Abrogation ............................................................................................
+Publication et entrée en vigueur ...........................................................
+
+12
+
+40
+41
 
 Procédure et voies de droit
 
@@ -900,24 +953,6 @@ CHAPITRE 11
 
 29
 
-48
-49
-
-Dispositions transitoires et finales
-
-Dispositions transitoires
-a) inscription au rôle officiel ..................................................................
-b) autorisations de stage ......................................................................
-c) autorité de surveillance et commission d'examen ............................
-Modification de lois
-a) loi sur la procédure et la juridiction administratives .........................
-b) loi d'organisation judiciaire ...............................................................
-c) loi sur le notariat................................................................................
-d) code de procédure civile ..................................................................
-e) code de procédure pénale ...............................................................
-Abrogation ............................................................................................
-Publication et entrée en vigueur ...........................................................
-
 50
 51
 52
@@ -928,5 +963,3 @@ Publication et entrée en vigueur ..............................................
 57
 58
 59
-
-11
