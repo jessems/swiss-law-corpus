@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.100"
 title: "Règlement concernant l'assurance-chômage"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62819/fr"
+version: "2008-04-16"
+source: "https://www.lexfind.ch/tolv/62821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11917"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant l'assurance-chômage (RAC)
 
 Etat au
-24 mai 2006
+16 avril 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
@@ -55,7 +55,7 @@ Structures et compétences des entités du service de l'emploi
 Entités du service
 de l'emploi
 
-Art. 35) Le service est composé de sept entités, à savoir:
+Art. 35) Le service est composé des entités suivantes:
 a) la direction générale;
 b) la direction juridique;
 c) la direction de la formation;
@@ -71,7 +71,7 @@ RSN 813.10
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 16 avril 2008 (FO 2008 N° 22)
 
 1
 
@@ -92,7 +92,8 @@ des
 Montagnes
 
 f) l'office des emplois temporaires;
-g) l'office de surveillance.
+g) l'office de surveillance;
+h) l'office de développement, d'analyse du marché de l'emploi et de projets (ciaprès: ODAP).
 Direction générale
 
 Art. 4 1La direction générale coordonne les activités de l'ensemble des
@@ -153,12 +154,7 @@ c) la suspension ou les restrictions du droit à l'indemnité (art. 30, al. 2, 4
 et 50, LACI);
 d) la détermination de l'aspect convenable des emplois proposés aux assurés
 (art. 16 LACI).
-3
 
-Dans ces domaines, elle statue en principe sur les cas que lui soumettent les
-caisses de chômage, les ORP ou d'autres organes d'exécution. Elle peut
-également statuer de sa propre initiative, notamment dans les cas mentionnés
-aux articles 30, alinéa 4, et 85, alinéa 1, lettre d, LACI.
 6)
 
 2
@@ -166,6 +162,12 @@ aux articles 30, alinéa 4, et 85, alinéa 1, lettre d, LACI.
 RS 837.02
 
 813.100
+3
+
+Dans ces domaines, elle statue en principe sur les cas que lui soumettent les
+caisses de chômage, les ORP ou d'autres organes d'exécution. Elle peut
+également statuer de sa propre initiative, notamment dans les cas mentionnés
+aux articles 30, alinéa 4, et 85, alinéa 1, lettre d, LACI.
 4
 
 Elle se prononce sur les préavis en matière de réduction de l'horaire de travail
@@ -224,11 +226,7 @@ b) statuer sur l'octroi d'allocations de formation (art. 66a et suivants LACI);
 c) conseiller les personnes qui sollicitent les indemnités visant à soutenir
 l'activité indépendante et statuer sur l'octroi de celles-ci (art. 71a et suivants
 LACI);
-d) se prononcer sur les demandes de subvention concernant l'organisation de
-mesures relatives au marché du travail au sens des articles 85, alinéa 1,
-lettre h, LACI et 81e, alinéa 4, OACI;
-e) établir le projet-cadre annuel concernant les mesures relatives au marché
-du travail (art. 81e, al. 2, OACI);
+
 7)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -236,6 +234,11 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3
 
 813.100
+d) se prononcer sur les demandes de subvention concernant l'organisation de
+mesures relatives au marché du travail au sens des articles 85, alinéa 1,
+lettre h, LACI et 81e, alinéa 4, OACI;
+e) établir le projet-cadre annuel concernant les mesures relatives au marché
+du travail (art. 81e, al. 2, OACI);
 f) établir les rapports portant sur les décisions ayant trait aux mesures du
 marché du travail à l'attention de l'organe de compensation et de la
 commission de surveillance (art. 85, al. 1, let. j, LACI);
@@ -286,16 +289,16 @@ le cadre de mesures prévues en faveur des personnes menacées de
 chômage (art. 98a OACI);
 j) exécuter les prescriptions de contrôle au sens de l’article 85, alinéa 1, lettre
 f, LACI;
+
+4
+
+813.100
 k) statuer sur les demandes de prestations en faveur des travailleurs qui ont
 accepté des emplois situés hors de leur région de domicile (art. 68 à 70
 LACI);
 l) statuer sur les demandes d'allègement de l'obligation de se présenter à
 l'entretien de conseil et de contrôle ainsi que sur la libération temporaire de
 la condition d'aptitude au placement au sens de l'article 25 OACI;
-
-4
-
-813.100
 m) prononcer des suspensions du droit à l'indemnité jusqu'à 5 jours lorsque
 l'assuré ne fait pas tout ce qu'on peut raisonnablement exiger de lui pour
 trouver un travail convenable (art. 30, al. 1, let. c, LACI) ou lorsqu'il ne se
@@ -339,6 +342,28 @@ abus de prestations au sens de l'article 50, alinéa 2, LEmpl.
 
 Il constate les infractions et les dénonce au Ministère public au sens des
 articles 51 et suivants LEmpl.
+Office de
+Art. 12a8) 1L'ODAP favorise l'innovation pour anticiper les tendances du
+développement,
+marché de l'emploi et soutenir la mise en œuvre de mesures en matière de
+d'analyse du
+marché de l'emploi gestion publique.
+et de projets
+2
+
+Il fournit une expertise et conseille les autres entités du service sur diverses
+thématiques en lien avec le marché du travail.
+3
+
+Il met à disposition du service des ressources pour gérer et participer à des
+projets transversaux, spécifiques ou interinstitutionnels.
+8)
+
+Introduit par A du 16 avril 2008 (FO 2008 N° 22)
+
+5
+
+813.100
 Caisse cantonale
 d'assurancechômage
 
@@ -362,14 +387,11 @@ vers l'ORP compétent en vue de leur inscription.
 
 Il invite les assurés à choisir librement une caisse de chômage en vertu de
 l'article 20, alinéa 1, LACI.
-5
-
-813.100
 Commission
 tripartite de
 l'assurancechômage
 
-Art. 158) 1La commission tripartite de l'assurance-chômage est informée des
+Art. 159) 1La commission tripartite de l'assurance-chômage est informée des
 activités des ORP, des mesures du marché du travail et conseille les entités du
 service dans ces domaines.
 2
@@ -392,7 +414,7 @@ CHAPITRE 4
 Dispositions finales
 Abrogation
 
-Art. 17 Le règlement concernant l'assurance-chômage, du 18 février 19989),
+Art. 17 Le règlement concernant l'assurance-chômage, du 18 février 199810),
 est abrogé.
 
 Approbation
@@ -410,8 +432,8 @@ l’emploi et l’assurance-chômage, du 25 mai 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
 9)
+10)
 
 6
 
