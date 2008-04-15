@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2008-01-16"
-source: "https://www.lexfind.ch/tolv/3233/de"
+version: "2008-04-16"
+source: "https://www.lexfind.ch/tolv/3234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 
 Die Lehrkraft der ersten Primarklasse hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen Sorge, beim Schulrat ein Kind bis Ende November zur Einteilung in die Einführungsklasse anzumelden.
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007, 28.
-November 2007 und 16. Januar 2008.
+November 2007, 16. Januar 2008 und 16. April 2008.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
@@ -1794,7 +1794,7 @@ Ein Freizeitkurs dauert mindestens vier Einzellektionen zu 90 Minuten.
 3
 
 Mehrere Lektionen werden zu einem halben Kurstag von mindestens zwei Lektionen à 90 Minuten oder zu einem Kurstag von mindestens vier Lektionen à 90 Minuten zusammengefasst.
-Art. 102
+Art. 102 1
 Kursleiterentschädigung
 
 1
@@ -1812,21 +1812,23 @@ Fr. 6.-- pro Tag und Teilnehmer, maximal Fr. 72.--,
 Fr. 2.50 pro Tag und Teilnehmer als Lagerentschädigung zusätzlich.
 4
 
-Die Abgeltung kann im Einzelfall pauschal erfolgen.
+Die Abgeltung pro Kurs beträgt höchstens Fr. 1'500 und kann pauschal erfolgen.
 
-5
-
-An Materialkosten werden keine Beiträge ausgerichtet.
+1 Abgeändert (Abs. 4) durch LdsKB vom 16. April 2008.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 31
 
 411.012
 
-Art. 103
+5
+
+An Materialkosten werden keine Beiträge ausgerichtet.
+Art. 103 1
+
 1
 
-Anspruch auf Entschädigung kann geltend machen, wer vor Kursbeginn das Kurskonzept und das Budget der Landesschulkommission zur Genehmigung eingereicht
+Antrag auf Entschädigung kann nur geltend machen, wer vor Kursbeginn das Kurskonzept und das Budget der Landesschulkommission zur Genehmigung eingereicht
 hat.
 
 Abrechnung
@@ -1835,6 +1837,9 @@ Abrechnung
 
 Die Kursabrechnungen sind dem Departement einzureichen. Die Entschädigung
 kann direkt an die Leiter oder an die Kursträgerschaft ausbezahlt werden.
+3
+
+Keinen Anspruch auf Beiträge aus der Aktion Freizeitgestaltung haben Organisationen und Personen von Anlässen, für welche J+S-Entschädigungen erhältlich gemacht werden können.
 IV. Beiträge an die Musikschule
 Art. 104
 1
@@ -1855,6 +1860,8 @@ Schlussbestimmung
 Art. 105
 Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 1. August 2005 in Kraft.
+
+1 Abgeändert durch LdsKB vom 16. April 2008
 
 Inkrafttreten
 
