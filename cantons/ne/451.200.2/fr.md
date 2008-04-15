@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois (classes non professionnelles)"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63381/fr"
+version: "2008-04-16"
+source: "https://www.lexfind.ch/tolv/63382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études et des examens du Conservatoire de musique
 neuchâtelois (classes non professionnelles)
 
 Etat au
-1er mars 2008
+16 avril 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -422,32 +422,42 @@ supérieures non professionnelles.
 
 Il n'y a pas de limite d'âge pour l'obtention de ce titre.
 
-Fin des études
+Etudes
 préprofessionnelles
 
-Art. 23 1A la fin de la première année en degré préprofessionnel, l'élève est
-soumis à un examen intermédiaire. Le jury est composé, outre du directeur ou
-de son remplaçant, de deux experts dont un au moins étranger au
-Conservatoire. Le professeur a voix consultative.
+Art. 232) 1A la fin de la première année en degré préprofessionnel, l'élève est
+soumis à un examen intermédiaire.
 2
 
-L'examen d'entrée dans une haute école de musique tient lieu d'examen final.
-À défaut, l'élève peut se présenter à l'examen du certificat d'études non
-professionnelles.
+Une année après la réussite de cet examen, l’élève se présente à un examen
+final.
+3
+
+Le jury des examens préprofessionnels est composé de deux experts
+étrangers au Conservatoire et du directeur ou de son remplaçant. Le
+professeur assiste avec voix consultative.
+4
+
+Lorsque l'élève a réussi l'examen final, il reçoit un certificat d'études
+préprofessionnelles.
+5
+
+Il n'y a pas de limite d'âge pour l'obtention de ce titre.
+
 Notation
 
-Art. 24 1Les examens sont réussis ou non réussis, sans qu'il soit délivré de
+Art. 243) 1Les examens sont réussis ou non réussis, sans qu'il soit délivré de
 note chiffrée. Le jury motive oralement sa décision. L'élève qui a échoué
 définitivement peut exiger une motivation écrite.
 2
 
-Le certificat d'études non professionnelles et le certificat supérieur d'études
-non professionnelles peuvent faire l'objet des mentions "bien", "très bien" ou
-"avec distinction".
+Le certificat d'études non professionnelles, le certificat supérieur d'études non
+professionnelles et le certificat d'études préprofessionnelles peuvent faire
+l'objet des mentions "bien", "très bien" ou "avec distinction".
 Déroulement des
 examens
 
-Art. 25 1Le déroulement des examens de solfège, intermédiaire et de
+Art. 254) 1Le déroulement des examens de solfège, intermédiaire et de
 passage est établi par voie de directive.
 2
 
@@ -461,10 +471,35 @@ L'examen pour l'obtention du certificat supérieur d'études non
 professionnelles dure environ 40 minutes. Le candidat exécute au moins
 quatre oeuvres de caractères et de styles différents, dont une est jouée par
 cœur.
+4
+
+L’examen
+d'instrument
+pour
+l'obtention
+du
+certificat
+d'études
+préprofessionnelles dure environ 40 minutes. Le candidat exécute au moins
+quatre oeuvres de caractères et de styles différents, dont une est jouée par
+cœur. En outre, le candidat est soumis à des examens de solfège et
+d’harmonie préparatoire, chacun composé d'une épreuve écrite d’au moins
+45 minutes et d'une épreuve orale d’environ 10 minutes.
 Classe libre
 
 Art. 26 1L’enseignement de l’instrument fait l'objet d'une leçon hebdomadaire
 de 30, 45 ou 60 minutes.
+2)
+3)
+4)
+
+6
+
+Teneur selon A du 16 avril 2008 (FO 2008 N° 22)
+Teneur selon A du 16 avril 2008 (FO 2008 N° 22)
+Teneur selon A du 16 avril 2008 (FO 2008 N° 22)
+
+451.200.2
 2
 
 L'élève n'est pas tenu de se présenter aux auditions ni de suivre des cours de
@@ -479,9 +514,6 @@ d'âge.
 L'admission des enfants ou adolescents en classe libre est soumise à
 l'approbation de la direction.
 
-6
-
-451.200.2
 CHAPITRE 3
 Dispositions finales
 Pouvoir
@@ -495,14 +527,12 @@ a enfreint ses obligations.
 Elle peut prononcer son exclusion lors d'infractions grave ou réitérées, et
 après un avertissement écrit; la mesure est communiquée par écrit à
 l'intéressé avec indication des voies de recours.
-Procédure et voies Art. 282)
+Procédure et voies Art. 285) Les décisions prises par la direction ou par un jury d'examen en
 de recours
-
-Les décisions prises par la direction ou par un jury d'examen en
 vertu du présent règlement peuvent faire l'objet d'un recours au département,
-puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 19793).
 
+puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 19796).
 Abrogation et
 entrée en vigueur
 
@@ -520,11 +550,11 @@ législation neuchâteloise.
 3
 
 Il abroge le règlement des études et des examens du Conservatoire
-neuchâtelois, du 26 juin 20034).
+neuchâtelois, du 26 juin 20037).
 
-2)
-3)
-4)
+5)
+6)
+7)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
