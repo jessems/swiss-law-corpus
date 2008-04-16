@@ -1,0 +1,51 @@
+---
+jurisdiction: "GE"
+number: "J 4 09.04"
+title: "Règlement sur le service des tutelles d'adultes"
+lang: "fr"
+version: "2008-04-17"
+source: "https://www.lexfind.ch/tolv/179244/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31787"
+format: "pdf"
+---
+
+Règlement sur le service des tutelles d'adultes
+(RSTA)
+
+J 4 09.04
+
+Tableau historique
+du 9 avril 2008
+(Entrée en vigueur : 17 avril 2008)
+
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu les titres dizième, onzième et douzième du code civil suisse, du 10 décembre 1907,
+arrête :
+Art. 1 Service des tutelles d'adultes
+1 Il est institué un service des tutelles d'adultes, dépendant du département de la solidarité et de l'emploi.
+2 Les collaborateurs du service peuvent être nommés par le Tribunal tutélaire en qualité de tuteurs ou de curateurs.
+3 Les collaborateurs nommés par le Tribunal tutélaire ne peuvent exciper des causes de dispense prévues par l'article 383 du code civil suisse.
+Art. 2 Compétences
+Le service exécute les mandats conformément aux dispositions des articles 360 et suivants du code civil suisse. Il en rend compte au Tribunal tutélaire en application de l'article 423 du
+code civil suisse.
+Art. 3 Responsabilité
+1 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable aux actes effectués par les collaborateurs du service en exécution de leur mission.
+2 Le principe et l'étendue de la responsabilité s'apprécient au regard des règles posées par les articles 360 et suivants du code civil suisse.
+Art. 4 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+RSG
+
+Intitulé
+
+J 4 09.04
+
+R sur le service des tutelles d’adultes
+
+Modification : néant
+
+Date d'adoption
+09.04.2008
+
+Entrée en vigueur
+17.04.2008
