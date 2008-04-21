@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/83691/de"
+version: "2008-04-22"
+source: "https://www.lexfind.ch/tolv/83695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf-layout"
 ---
@@ -226,36 +226,59 @@ Streitigkeiten wegen unlauteren Wettbewerbs (Art. 13 UWG) werden vom Einzelricht
 
 ###### § 21 2. Verfahren – a) vor Kantonsgericht
 
-Zivilrechtliche Klagen sind beim Kantonsgericht ohne Sühneverfahren direkt rechtshängig zu machen. Im übrigen kommt das für die Bezirksgerichte geltende Verfahren zur Anwendung.
+Zivilrechtliche Klagen sind beim Kantonsgericht ohne Sühneverfahren direkt rechtshängig zu machen. Im Übrigen kommt das für die Bezirksgerichte geltende Verfahren zur Anwendung.
 
 ###### § 22 b) vorsorgliche Massnahmen
 
 In zivilrechtlichen Verfahren, für welche das Bundesrecht eine einzige kantonale Instanz vorschreibt, ordnet der Präsident, vor Rechtshängigkeit der Einzelrichter am Kantonsgericht, die im Bundesrecht oder dem kantonalen Zivilprozessrecht vorgesehenen vorsorglichen Massnahmen an.
 
-# V. Schlussbestimmungen[^25]
+# V. Reisenden- und Marktgewerbe[^25]
 
-###### § 23[^26] 1. Kompetenzdelegation
+###### § 22a[^26] Zuständige Behörde
+
+Die vom Regierungsrat bezeichnete Amtsstelle
+
+- a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;[^27]
+- b) vollzieht die für das Reisenden- und Schaustellergewerbe sowie für Zirkusse geltenden Vorschriften der Bundesgesetzgebung, soweit diese nicht den Bund als zuständig erklärt.
+
+###### § 22b[^28] Marktaufsicht
+
+<sup>1</sup> Der Gemeinderat beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen die Aufsicht.
+
+<sup>2</sup> Er bewilligt die Ansetzung von Jahr-, Monats- und Wochenmärkten und legt unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das Marktgelände fest.
+
+<sup>3</sup> Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^29] ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
+
+- a) die Marktorganisation;
+- b) die Standplatzbenutzung;
+- c) die Betriebszeiten;
+- d) die Benutzungsgebühren;
+- e) die Verwaltungsmassnahmen.
+
+# VI. Schlussbestimmungen[^30]
+
+###### § 23[^31] 1. Kompetenzdelegation
 
 Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des Schweizerischen Obligationenrechts und der dazugehörenden Ergänzungs- und Ausführungserlasse anzupassen.
 
-###### § 24[^27] 2. Referendum, Genehmigung
+###### § 24[^32] 2. Referendum, Genehmigung
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
 <sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.
 
-###### § 25[^28][^29] 3. Veröffentlichung, Aufhebung bisherigen Rechts
+###### § 25[^33][^34] 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat[^30] in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat[^35] in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^31] aufgehoben.
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^36] aufgehoben.
 
 <sup>3</sup> Auf den Zeitpunkt des Inkrafttretens der Änderung vom 4. September 1996 werden aufgehoben:
 
-- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^32]
-- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^33]
+- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^37]
+- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^38]
 
-###### § 26[^34] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
+###### § 26[^39] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
 
 <sup>1</sup> Vor dem 10. Juli 1990 eingeleitete Verfahren werden nach den bisherigen Bestimmungen beendet.
 
@@ -263,11 +286,11 @@ Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des S
 
 ## Übergangsbestimmung zur Änderung vom 4. September 1996
 
-<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^35] dieser Änderung einzusetzen.
+<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^40] dieser Änderung einzusetzen.
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts erledigt.
 
-[^1]: GS 16-549, mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447) und vom 18. September 2001 (Abl 2001 1620).
+[^1]: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179) und vom 12. März 2008 (GS 22-4)
 [^2]: SRSZ 100.000.
 [^3]: Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 11 neu eingefügt am 4. September 1996; Überschrift in der Fassung vom 27. Oktober 1999.
 [^4]: SR 211.213.15.
@@ -291,14 +314,19 @@ Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des S
 [^22]: SR 241.
 [^23]: SR 251.
 [^24]: SR 951.31.
-[^25]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^26]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^27]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^28]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^29]: Abs. 3 neu eingefügt am 4. September 1996.
-[^30]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666).
-[^31]: GS 16-63, 108.
-[^32]: GS 15-781.
-[^33]: GS 15-398.
-[^34]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^35]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
+[^25]: Neu eingefügt am 12. März 2008.
+[^26]: Neu eingefügt am 12. März 2008.
+[^27]: SR 943.1.
+[^28]: Neu eingefügt am 12. März 2008.
+[^29]: SR 943.02.
+[^30]: Fassung vom 12. März 2008.
+[^31]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^32]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^33]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^34]: Abs. 3 neu eingefügt am 4. September 1996.
+[^35]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Feb-ruar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666) und vom 12. März 2008 am 22. April 2008 (Abl 2008 1058).
+[^36]: GS 16-63, 108.
+[^37]: GS 15-781.
+[^38]: GS 15-398.
+[^39]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^40]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
