@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2007-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20071218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20071218-de-pdf-a.pdf"
+version: "2008-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 18. Dezember 2007)
+vom 19. Januar 2005 (Stand am 22. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -325,13 +325,9 @@ M. Moussa
 Randolph
 (Randolf)
 
-Jenkins
-
 CISSE
 
 COOPER
-
-DUNBAR
 
 6
 
@@ -345,9 +341,6 @@ Mamadee
 KAMARA
 
 ALIAS
-
-10 JAN 1947
-(10 JUN 1947)
 
 28 OCT 1950
 
@@ -386,8 +379,6 @@ INFORMATION
 Former Managing Director of
 Robertsfield International
 Airport.
-Former Minister of Lands,
-Mines, and Energy.
 
 experience. Richard
 Chichakli is an officer of San
@@ -401,6 +392,10 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Reginald B.
+(Senior)
+Baba
+
 Joseph Wong
 
 Ali
@@ -409,6 +404,10 @@ Gus
 
 Leonid
 Yukhimovich
+
+GOODRIDGE
+(GOODRICH)
+JOBE
 
 KIIA TAI
 
@@ -425,27 +424,22 @@ MININ
 14 DEC 1947 in
 Odessa, USSR
 
-Reginald B.
-(Senior)
-Baba
+Myrtle
 
-GOODRIDGE
-(GOODRICH)
-JOBE
+GIBSON
 
 BLAVSTEIN,
 BLYUVSHTEIN,
 BLYAFSHTEIN,
 BLUVSHTEIN,
-BLYUFSHTEIN
 
 10 JULY 1970 in
 Beirut
 15 SEPT 1942
 
-Myrtle
+Martin
 
-GIBSON
+GEORGE
 
 (18 OCT 1946)
 
@@ -455,13 +449,16 @@ GIBSON
 
 03 NOV 1952
 
-Martin
+10 JAN 1947
+(10 JUN 1947)
+
+Jenkins
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-GEORGE
+DUNBAR
 
 ALIAS
 
@@ -470,9 +467,6 @@ FIRST NAME
 LAST NAME
 
 Massnahmen gegenüber Liberia
-
-Forged German Passports:
-5280007248D
 
 Bolivian Passport: 65118
 
@@ -509,6 +503,9 @@ Charles Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
+Former Minister of Lands,
+Mines, and Energy.
+
 DESIGNATION/JUSTIFICATION
 
 946.231.16
@@ -522,7 +519,6 @@ Aussenhandel
 FIRST NAME
 
 OSOLS, Igor
-(DOB: 14 DEC 1947)
 
 BRESLAN, Wulf
 (DOB: 10 JUL NK)
@@ -536,7 +532,17 @@ POPILOVESKI
 Vladimir Abramovich
 (DOB: 18 OCT 1946)
 
+BLYUFSHTEIN
+
 ALIAS
+
+(14 DEC 1947)
+
+(10 JUL NK)
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 Israeli Passports:
 6019832
@@ -549,18 +555,13 @@ Russian Passport: KI0861177
 
 Greek Passport: no details
 
+Forged German Passports:
+5280007248D
 18106739D
 (MININ)
 
-(10 JUL NK)
-(14 DEC 1947)
-
 PASSPORT/IDENTIFYING
 INFORMATION
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
 
 DESIGNATION/JUSTIFICATION
 
@@ -598,13 +599,21 @@ Ameri AL JAWAD
 
 Samir NASR
 
+(DOB: 14 DEC 1947)
 NAIDO, Valerii
 
 ALIAS
 
+Nationality: Lebanon
+
+22 SEP 1961
+{POB: Abengourou, Côte
+d’Ivoire}
+{(18 OCT
+1963)}
+
 Liberian Diplomatic Passport:
 000275
-valid 11/01/98-10/01/00
 
 Togolese Diplomatic Passport:
 004296/00409/00 valid
@@ -614,13 +623,27 @@ Ordinary Lebanese Passport:
 1622263
 valid 24/04/01-23/04/06
 
-Nationality: Lebanon
+D-001829-00
+D-002081-00
 
-22 SEP 1961
-{POB: Abengourou, Côte
-d’Ivoire}
-{(18 OCT
-1963)}
+AC251295, KC024178
+(Ukrainian)
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+09 AUG 1966
+
+10 August 1957
+Citizenship:
+Ukrainian
+c/o CET Aviation, P.O. Box
+932-20C, Ajman,
+UAE
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 A former pilot for Viktor
 Bout and one of the directors
@@ -647,29 +670,7 @@ previously held the same post
 under former President
 Taylor.
 
-AC251295, KC024178
-(Ukrainian)
-
-D-001829-00
-D-002081-00
-
 DESIGNATION/JUSTIFICATION
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-09 AUG 1966
-
-10 August 1957
-Citizenship:
-Ukrainian
-c/o CET Aviation, P.O. Box
-932-20C, Ajman,
-UAE
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
 
 946.231.16
 
@@ -712,6 +713,8 @@ valid 20/06/01-19/06/03
 Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
+
+valid 11/01/98-10/01/00
 
 PASSPORT/IDENTIFYING
 INFORMATION
@@ -1311,7 +1314,6 @@ media interviews that he «set (San Air)
 up for Viktor (Bout).» As such, San
 Air is owned by Viktor Bout and
 controlled by Viktor Bout, Serguei
-Denissenko and Richard Chichakli.
 
 Richardson, Texas as Richard
 Chichakli’s accounting firm.
@@ -1385,6 +1387,8 @@ Transavia Network is one of Viktor
 Bout’s oldest companies (it first
 appeared in Belgium in 1995).
 
+Denissenko and Richard Chichakli.
+
 DESIGNATION/JUSTIFICATION
 
 946.231.16
@@ -1449,7 +1453,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Fassung gemäss Ziff. I der V des EVD vom 11. Dezember 2007 (AS 2007 6879).
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2008 (AS 2008 1799).
 
 Ammar M.
 Chichakli
@@ -1599,8 +1603,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Gerald
-
 Maurice
 Randolph
 (Randolf)
@@ -1610,8 +1612,6 @@ Raphael
 James
 (Willie
 Adolphus)
-
-COOPER
 
 COOPER
 COOPER
@@ -1625,6 +1625,8 @@ Wesseh
 Gabriel
 Adolphus Saye
 (General)
+Montgomery
+Orhan
 
 DENNIS
 
@@ -1632,6 +1634,9 @@ DOE
 DOLO
 
 23
+
+DOLO
+DRAGAS
 
 «Sumo»
 
@@ -1658,6 +1663,8 @@ GALLEY
 
 ALIAS
 
+20 DEC 1972
+
 21 DEC 1953
 
 15 MAR 1948
@@ -1666,8 +1673,6 @@ ALIAS
 18 AUG 1960
 
 28 OCT 1950
-
-10 JUN 1949
 
 DATE OF
 BIRTH/PLACE OF
@@ -1689,6 +1694,9 @@ Passport: D/000953-98
 PASSPORT/
 IDENTIFYING INFORMATION
 
+Business partner of Slobodan
+TESIC.
+
 Senator, Liberian Senate.
 
 Former Consultant to Commissioner of the Bureau of Maritime
@@ -1701,16 +1709,9 @@ Former Managing Director of
 Robertsfield International
 Airport.
 
-Former Liberian Maritime
-Registry Liaison to International
-Maritime Organization.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
-
-Montgomery
-Orhan
 
 Belle
 Jenkins
@@ -1729,9 +1730,7 @@ Martin
 Myrtle
 
 Reginald B.
-
-DOLO
-DRAGAS
+(Senior)
 
 DUNBAR
 DUNBAR
@@ -1750,6 +1749,7 @@ GEORGE
 GIBSON
 
 GOODRIDGE
+(GOODRICH)
 
 24
 
@@ -1774,8 +1774,6 @@ ALIAS
 10 JAN 1947
 (10 JUN 1947)
 6 MAR 1959
-
-20 DEC 1972
 
 DATE OF
 BIRTH/PLACE OF
@@ -1812,16 +1810,22 @@ Ex-Senator. Advisor to former
 Liberian President Charles
 Taylor.
 Former Minister for Culture,
+Information and Tourism.
 
 Former Minister of Lands,
 Mines, and Energy.
 
-Business partner of Slobodan
-TESIC.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
+
+Owner of Exotic Tropical
+Timber Enterprises.
+14 DEC 1947 in
+Odessa, USSR
+
+Pasti
+Joseph Wong
 
 Ali
 
@@ -1831,6 +1835,9 @@ Gus
 
 Leonid
 Yukhimovich
+
+KADIMA
+KIIA TAI
 
 KLEILAT
 
@@ -1844,21 +1851,21 @@ MININ
 
 25
 
-14 DEC 1947 in
-Odessa, USSR
-
-Pasti
-Joseph Wong
-
-KADIMA
-KIIA TAI
-
-BLAVSTEIN,
-BLYUVSHTEIN,
+Owner of Hotel Africa and
+President of the Oriental Timber
+Company.
 
 15 SEPT 1942
 
 Aleksic
+
+JOVAN
+
+BLAVSTEIN,
+BLYUVSHTEIN,
+BLYAFSHTEIN,
+
+(18 OCT 1946)
 
 10 JULY 1970
 in Beirut
@@ -1867,20 +1874,13 @@ in Beirut
 
 1959
 
-JOVAN
-
 4 MAY 1972
 
 Baba
 
 Momoh GIBBA
 
-JIBBA
-(JEBBA)
-JOBE
-
-Macifierran
-Momo
+Bolivian Passport:
 
 Nationality: Israel
 
@@ -1889,13 +1889,6 @@ Nationality: Lebanon
 D001993-00
 
 Nationality: The Gambia
-
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Owner of Hotel Africa and
-President of the Oriental Timber
-Company.
 
 Executive of the Oriental Timber
 Company.
@@ -1914,25 +1907,27 @@ ex-President Taylor.
 
 Former LURD «General».
 
+Macifierran
+Momo
+
 Nationality:
 Liberia
 
-Sampson
-
 DESIGNATION/JUSTIFICATION
 
-Information and Tourism.
+JIBBA
+(JEBBA)
+JOBE
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-(Senior)
+Sampson
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-(GOODRICH)
 GWEN
 
 ALIAS
@@ -1953,11 +1948,11 @@ Aussenhandel
 
 FIRST NAME
 
-BRESLAN, Wulf
-(DOB:10 JUL NK)
 OSOLS, Igor
 (DOB: 14 DEC
-1947)
+
+BRESLAN, Wulf
+(DOB:10 JUL NK)
 
 KERLER, Vladamir (Vladimir)
 Abramovich
@@ -1972,7 +1967,6 @@ Abramovich
 (DOB:18 OCT
 1946)
 
-BLYAFSHTEIN,
 BLUVSHTEIN,
 BLYUFSHTEIN
 
@@ -1981,8 +1975,6 @@ ALIAS
 (14 DEC 1947)
 
 (10 JUL NK)
-
-(18 OCT 1946)
 
 DATE OF
 BIRTH/PLACE OF
@@ -2004,7 +1996,6 @@ Forged German Passports:
 18106739D (MININ)
 Greek Passport: no details
 
-Bolivian Passport:
 65118
 
 PASSPORT/
@@ -2029,16 +2020,13 @@ John T.
 Samih
 Victoria
 
-OSSAILY
-REFELL
-(REFFEL)
-RICHARDSON
-
 Samir NASR
 
 Simão
 
 Samir HUSSEINI
+
+NAIDO, Valerii
 
 09 AUG 1966
 
@@ -2055,9 +2043,14 @@ Ajman, UAE
 
 Valeriy
 
-NAIDO, Valerii
+OSSAILY
+REFELL
+(REFFEL)
+RICHARDSON
 
 1961
+
+1947)
 
 Aziz
 
@@ -2147,10 +2140,10 @@ POB: Abengourou,
 Côte d’Ivoire
 (18 OCT 1963)
 
+Liberian Diplomatic
+
 Ivorian Passport: no details
 available
-Liberian Diplomatic
-Passport: D/001217
 
 2nd Liberian Diplomatic
 Passport: 002414
@@ -2252,6 +2245,8 @@ Nationality: Liberia
 Nationality: Liberia
 OR/0056672-01
 
+Passport: D/001217
+
 PASSPORT/
 IDENTIFYING INFORMATION
 
@@ -2285,22 +2280,41 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
+
+Joseph
+
+(Joachim)
+
+Benoni
+
+Benjamin D.
+
+(TOUAH)
+
+UREY
+
+YEATEN
+(YEATON)
+
 30
+
+Serbian national, director of the
+society «TEMEX», Belgrade.
+
+Slobodan
 
 (29 FEB 1969)
 
 28 FEB 1969
 
-Former head of the Special
-Security Unit in Liberia. ExDirector, Special Security
-Services.
+22 JUN 1957
 
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
-
-Benjamin D.
-
+Liberian Diplomatic
+Passport: #D00353
 Liberian Diplomatic
 Passport:
 D-00148399
@@ -2315,38 +2329,26 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
-YEATEN
-(YEATON)
-
-22 JUN 1957
-
-Liberian Diplomatic
-Passport: #D00353
-
-(Joachim)
-Benoni
-
-(TOUAH)
-UREY
-
-Ex-wife of former Liberian
-President Charles Taylor.
-
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
-
 Liberian Diplomatic
 Passport: D/002216
+
+Former head of the Special
+Security Unit in Liberia. ExDirector, Special Security
+Services.
+
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
 
 Senator, Liberian Senate. Spouse
 of former Liberian President
 Charles Taylor.
+Ex-wife of former Liberian
+President Charles Taylor.
 
-DESIGNATION/JUSTIFICATION
-
-Joseph
+TESIC
+(TEZIC)
+TUAH
 
 17 DEC 1960
 (17 DEC 1962)
@@ -2354,51 +2356,32 @@ Joseph
 D/003835-04
 valid 04/6/04-03/6/06
 
+Tupee Enid
+
+17 JAN 1963
+
+DESIGNATION/JUSTIFICATION
+
+TAYLOR
+
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
-Tupee Enid
-
-(HOWARD TAYLOR)
-TAYLOR
-
-17 JAN 1963
+Jewel Howard
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Slobodan
-
-Jewel Howard
-
 TAYLOR
+(HOWARD TAYLOR)
 
 ALIAS
 
-946.231.16
-
-TESIC
-(TEZIC)
-TUAH
-
 FIRST NAME
+
+946.231.16
 
 LAST NAME
 
 Aussenhandel
-
-31
-
-Massnahmen gegenüber Liberia
-
-946.231.16
-
-32
-
-Aussenhandel
-
-946.231.16

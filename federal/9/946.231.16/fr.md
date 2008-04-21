@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2007-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20071218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20071218-fr-pdf-a.pdf"
+version: "2008-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20080422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20080422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 18 décembre 2007)
+du 19 janvier 2005 (Etat le 22 avril 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1462,7 +1462,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 11 déc. 2007 (RO 2007 6879).
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 avril 2008 (RO 2008 1799).
 
 Ammar M.
 Chichakli
@@ -1570,24 +1570,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-certified fraud examiner with
-more than 12 years of
-experience. Richard Chichakli is
-an officer of San Air General
-Trading.
-Former Chief of Presidential
-Protocol. Chairman of
-Mohammad Group of
-Companies.
-
-811 South Central
-Expressway
-Suite 210 Richardson,
-Texas 75080, USA
-
-Liberian Diplomatic
-Passport: D/000953-98
-
 Liberian Diplomatic
 Passport: 001546
 valid 01/08/99-30/08/01
@@ -1604,18 +1586,31 @@ DOB: 26 JUL 1946
 POB: Gbarnga, Bound
 County
 
+811 South Central
+Expressway
+Suite 210 Richardson,
+Texas 75080, USA
 Liberian Diplomatic
 Passport:
 D001548-99
 
-DESIGNATION/JUSTIFICATION
-
 PASSPORT/
 IDENTIFYING INFORMATION
 
-946.231.16
+Former Chief of Presidential
+Protocol. Chairman of
+Mohammad Group of
+Companies.
 
-Gerald
+certified fraud examiner with
+more than 12 years of
+experience. Richard Chichakli is
+an officer of San Air General
+Trading.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
 
 Maurice
 Randolph
@@ -1626,8 +1621,6 @@ Raphael
 James
 (Willie
 Adolphus)
-
-COOPER
 
 COOPER
 COOPER
@@ -1642,6 +1635,7 @@ Gabriel
 Adolphus Saye
 (General)
 Montgomery
+Orhan
 
 DENNIS
 
@@ -1651,6 +1645,7 @@ DOLO
 23
 
 DOLO
+DRAGAS
 
 «Sumo»
 
@@ -1677,6 +1672,8 @@ GALLEY
 
 ALIAS
 
+20 DEC 1972
+
 21 DEC 1953
 
 15 MAR 1948
@@ -1685,8 +1682,6 @@ ALIAS
 18 AUG 1960
 
 28 OCT 1950
-
-10 JUN 1949
 
 DATE OF
 BIRTH/PLACE OF
@@ -1702,8 +1697,14 @@ Liberian Official Passport:
 valid 09/10/97-08/10/99
 DOB: 15 MAR 1941
 
+Liberian Diplomatic
+Passport: D/000953-98
+
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Business partner of Slobodan
+TESIC.
 
 Senator, Liberian Senate.
 
@@ -1717,17 +1718,12 @@ Former Managing Director of
 Robertsfield International
 Airport.
 
-Former Liberian Maritime
-Registry Liaison to International
-Maritime Organization.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Orhan
-
 Belle
+
 Jenkins
 
 George
@@ -1746,9 +1742,8 @@ Myrtle
 Reginald B.
 (Senior)
 
-DRAGAS
-
 DUNBAR
+
 DUNBAR
 
 DWEH
@@ -1786,12 +1781,11 @@ ALIAS
 
 14 APR 1955
 
-27 OCT 1963
 10 JAN 1947
 (10 JUN 1947)
 6 MAR 1959
 
-20 DEC 1972
+27 OCT 1963
 
 DATE OF
 BIRTH/PLACE OF
@@ -1832,9 +1826,6 @@ Information and Tourism.
 
 Former Minister of Lands,
 Mines, and Energy.
-
-Business partner of Slobodan
-TESIC.
 
 DESIGNATION/JUSTIFICATION
 
@@ -2299,7 +2290,34 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Former deputy of Benjamin
+Yeaten.
+Former Assistent Director of
+Special Security Service.
+
+Joseph
+
+(Joachim)
+Benoni
+
+Benjamin D.
+
+(TOUAH)
+UREY
+
+YEATEN
+(YEATON)
+
 30
+
+Serbian national, director of the
+society «TEMEX», Belgrade.
+
+Slobodan
+
+(29 FEB 1969)
+
+28 FEB 1969
 
 22 JUN 1957
 
@@ -2309,105 +2327,6 @@ D-00148399
 Commissioner of Maritime
 Affairs Passport:
 D/002356
-
-Liberian Diplomatic
-Passport: #D00353
-
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
-
-(Joachim)
-Benoni
-
-(TOUAH)
-UREY
-
-Ex-wife of former Liberian
-President Charles Taylor.
-
-Former deputy of Benjamin
-Yeaten.
-Former Assistent Director of
-Special Security Service.
-
-Liberian Diplomatic
-Passport: D/002216
-
-Senator, Liberian Senate. Spouse
-of former Liberian President
-Charles Taylor.
-
-DESIGNATION/JUSTIFICATION
-
-Joseph
-
-17 DEC 1960
-(17 DEC 1962)
-
-D/003835-04
-valid 04/6/04-03/6/06
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
-Tupee Enid
-
-(HOWARD TAYLOR)
-TAYLOR
-
-17 JAN 1963
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Slobodan
-
-Jewel Howard
-
-TAYLOR
-
-ALIAS
-
-946.231.16
-
-TESIC
-(TEZIC)
-TUAH
-
-FIRST NAME
-
-LAST NAME
-
-Commerce extérieur
-
-Benjamin D.
-
-YEATEN
-(YEATON)
-
-31
-
-FIRST NAME
-
-LAST NAME
-
-Mesures à l'encontre du Libéria
-
-ALIAS
-
-(29 FEB 1969)
-
-28 FEB 1969
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
 Liberian Diplomatic
 Passport:
 D00123299
@@ -2416,16 +2335,71 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
-PASSPORT/
-IDENTIFYING INFORMATION
+Liberian Diplomatic
+Passport: #D00353
+
+Liberian Diplomatic
+Passport: D/002216
 
 Former head of the Special
 Security Unit in Liberia. ExDirector, Special Security
 Services.
 
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
+
+Senator, Liberian Senate. Spouse
+of former Liberian President
+Charles Taylor.
+Ex-wife of former Liberian
+President Charles Taylor.
+
+TESIC
+(TEZIC)
+TUAH
+
+17 DEC 1960
+(17 DEC 1962)
+
+D/003835-04
+valid 04/6/04-03/6/06
+
+Tupee Enid
+
+17 JAN 1963
+
 DESIGNATION/JUSTIFICATION
 
+TAYLOR
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Jewel Howard
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+TAYLOR
+(HOWARD TAYLOR)
+
+ALIAS
+
+FIRST NAME
+
 946.231.16
+
+LAST NAME
+
+Commerce extérieur
+
+Mesures à l'encontre du Libéria
+
+946.231.16
+
+31
 
 946.231.16
 
