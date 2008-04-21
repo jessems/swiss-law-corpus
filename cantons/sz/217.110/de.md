@@ -3,28 +3,24 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/83691/de"
+version: "2008-04-22"
+source: "https://www.lexfind.ch/tolv/83695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf"
 ---
 
 217.110
 Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu
-1
-den dazugehörenden Ergänzungs- und Ausführungserlassen
+den dazugehörenden Ergänzungs- und Ausführungserlassen 1
 (Vom 25. Oktober 1974)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe h der Kantonsverfassung,
-
-2
+gestützt auf § 40 Buchstabe h der Kantonsverfassung,2
 
 beschliesst:
-I. Zuständige Behörden
-§1
 
-3
+I. Zuständige Behörden
+§13
 
 1. Verwaltungsbehörden
 a) Regierungsrat
@@ -33,8 +29,8 @@ Der Regierungsrat ist die zuständige Behörde für:
 1. (aufgehoben);
 2. das Begehren um Vollzug einer vom Schenker im Interesse von Kanton,
 Bezirk, Gemeinde oder einer andern Körperschaft oder Anstalt des kantonalen öffentlichen Rechts gemachten Auflage (Art. 246 Abs. 2 OR);
-3. den Vollzug der Vorschriften des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, vom 28. September 1956
-(Art. 5 Abs. 2, 6 Abs. 1, 7 Abs. 2, 18);
+3. den Vollzug der Vorschriften des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen, vom 28. September 1956 (Art. 5
+Abs. 2, 6 Abs. 1, 7 Abs. 2, 18);
 4. den Erlass, die Abänderung oder die Aufhebung von Normalarbeitsverträgen,
 deren Geltungsbereich sich nur auf den Kanton Schwyz erstreckt (Art.359a
 OR);
@@ -48,11 +44,8 @@ Abs. 3 OR);
 9. die Aufsicht über das kantonale Handelsregister (Art. 927 Abs. 3 OR);
 10. die Ausfällung der in Art. 943 und 1155 Abs. 2 OR vorgesehenen Ordnungsbussen;
 11. die Allgemeinverbindlicherklärung von Rahmenmietverträgen sowie deren
-4
-Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA).
-§ 1a
-
-5
+Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA).4
+§ 1a 5
 
 b) Departement
 
@@ -61,7 +54,7 @@ Das vom Regierungsrat bezeichnete Departement ist zuständig für:
 406c OR).
 2. die Bewilligung zur Gewährung und Vermittlung von Konsumkrediten (Art.
 39 KKG).
-SRSZ 31.1.2004
+SRSZ 1.2.2009
 
 1
 
@@ -74,9 +67,7 @@ a) ordentlicher Richter
 Der ordentliche Richter beurteilt nach den Vorschriften der Zivilprozessordnung
 alle Streitigkeiten aus dem Obligationenrecht, soweit nicht diese Verordnung
 eine andere Instanz bestimmt.
-§3
-
-6
+§36
 
 b) Entscheide im summarischen Verfahren
 
@@ -92,8 +83,8 @@ Der Einzelrichter entscheidet im summarischen Verfahren über:
 Gewährleistung im Viehhandel, vom 14. November 1911);
 4. die Bewilligung der Selbsthilfeveräusserung (Art. 93 Abs.1 und 2, 204 Abs.
 3, 427 Abs. 3, 435, 444 Abs. 2, 445, 453 Abs. 1 OR);
-5. die Ernennung von Sachverständigen oder eines Vertrauensmannes (Art.
-204 Abs. 2, 322a Abs. 2, 322c Abs. 2, 367 Abs. 2, 445 Abs. 1 OR);
+5. die Ernennung von Sachverständigen oder eines Vertrauensmannes (Art. 204
+Abs. 2, 322a Abs. 2, 322c Abs. 2, 367 Abs. 2, 445 Abs. 1 OR);
 6. die Einberufung einer Generalversammlung bei den Handelsgesellschaften
 und Genossenschaften (Art. 699 Abs. 4, 764 Abs. 2, 809 Abs. 3, 881 Abs.
 3 OR);
@@ -106,10 +97,7 @@ der Anleihensgläubiger (Art.1165 Abs. 3 OR);
 11. die Kraftloserklärung von Wertpapieren (Art. 971, 977 Abs. 1, 981 bis 988,
 1072 bis 1080, 1098 Abs. 1, 1143 Abs. 1 Ziff. 19, 1152 Abs. 2 OR; Art.
 13 des Bundesgesetzes über den Versicherungsvertrag).
-§4
-
-7
-
+§47
 Der Einzelrichter trifft Entscheide im summarischen Verfahren über:
 1. (aufgehoben);
 2. die Gewährung von Zahlungserleichterungen beim Abzahlungs- und Vorauszahlungsvertrag (Art. 226k, 226m, 228 OR);
@@ -136,9 +124,7 @@ Abs. 3, 619 Abs. 1 OR);
 Massnahmen zum Schutze der Anleihensgläubiger und des Schuldners (Art.
 1162 Abs. 3 und 4 OR);
 12. die Ausweisung von Mietern oder Pächtern, wobei die Verweisung ins ordentliche Verfahren ausgeschlossen ist.
-§5
-
-8
+§58
 
 d) Entscheide im beschleunigten Verfahren
 
@@ -147,15 +133,9 @@ a) Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen (Art.
 274d Abs. 1, Art. 301 OR);
 b) Streitigkeiten aus dem Arbeitsverhältnis (Art. 343 OR);
 c) Streitigkeiten aus Verträgen zwischen Letztverbrauchern und Anbietern (Art.
-sexies
-31
-Abs. 3 der Bundesverfassung).
-bis 9
-
-§5
-§6
-
-10
+31sexies Abs. 3 der Bundesverfassung).
+§ 5bis 9
+§ 6 10
 
 3. Andere Instanzen
 
@@ -167,14 +147,12 @@ Il. Freiwillige öffentliche Versteigerung
 
 1. Bei Fahrnis
 
-1
-
 Die freiwillige öffentliche Fahrnisversteigerung bedarf keiner Bewilligung.
 Der Versteigerer bestimmt die Steigerungsbedingungen, bezeichnet den Ausrufer und allenfalls den Protokollführer.
-
+1
 2
 
-SRSZ 31.1.2004
+SRSZ 1.2.2009
 
 3
 
@@ -184,22 +162,20 @@ SRSZ 31.1.2004
 2. Bei Grundstücken
 a) Ausschreibung und Bedingungen
 
-1
-
-Die freiwillige öffentliche Grundstückversteigerung ist durch den Gemeindepräsidenten des Ortes der gelegenen Sache mindestens acht Tage vor dem
-Steigerungstag im Amtsblatt zu veröffentlichen. Der Versteigerer kann die Veröffentlichung in weiteren Publikationsorganen verlangen.
+Die freiwillige öffentliche Grundstückversteigerung ist durch den Gemeindepräsidenten des Ortes der gelegenen Sache mindestens acht Tage vor dem Steigerungstag im Amtsblatt zu veröffentlichen. Der Versteigerer kann die Veröffentlichung in weiteren Publikationsorganen verlangen.
 2
 Die Steigerungsbedingungen werden vom Notar des Ortes der gelegenen Sache
 aufgestellt. Sie enthalten einen genauen Auszug aus dem Grundbuch und die
 Bedingungen, unter welchen der Ausruf stattfindet.
 3
 Die Steigerungsbedingungen sind mindestens acht Tage vor dem Steigerungstag beim zuständigen Notar oder auf der Gemeindekanzlei des Ortes der gelegenen Sache öffentlich aufzulegen.
+1
+
 §9
 
 b) Verfahren
 
 1
-
 Der Gemeindepräsident oder ein von ihm bestimmtes Mitglied des Gemeinderates leitet die Versteigerung und ernennt den Ausrufer.
 2
 Der Notar oder an seiner Stelle der zuständige Gemeindeschreiber führt das
@@ -211,20 +187,19 @@ Mehrere Grundstücke können gemeinsam versteigert werden.
 4
 Die Steigerungsbedingungen sind vor der Versteigerung zu verlesen.
 5
-Nach dem erfolgten dritten und letzten Ausruf schlägt der Ausrufer dem Bieter, der das höchste Angebot gemacht hat, den Steigerungsgegenstand zu.
-Ill. Miete und Pacht
-§ 10
+Nach dem erfolgten dritten und letzten Ausruf schlägt der Ausrufer dem Bieter,
+der das höchste Angebot gemacht hat, den Steigerungsgegenstand zu.
 
-11
+Ill. Miete und Pacht 11
+§ 10
 
 1. Schlichtungsbehörden
 a) Organisation
 
-1
-
 Jeder Bezirk hat eine Schlichtungsbehörde.
 Mehrere Bezirke können durch öffentlichrechtliche Vereinbarung eine gemeinsame Schlichtungsbehörde bilden.
 
+1
 2
 
 § 11
@@ -232,14 +207,12 @@ Mehrere Bezirke können durch öffentlichrechtliche Vereinbarung eine gemeinsame
 b) Wahl
 
 1
-
-Der Bezirksrat wählt für eine vierjährige Amtsdauer den Präsidenten, den
-Vizepräsidenten sowie auf Vorschlag der Vermieter- und der Mieterverbände je
-ein Mitglied und je ein Ersatzmitglied.
+Der Bezirksrat wählt für eine vierjährige Amtsdauer den Präsidenten, den Vizepräsidenten sowie auf Vorschlag der Vermieter- und der Mieterverbände je ein
+Mitglied und je ein Ersatzmitglied.
 2
 Er ernennt einen oder mehrere Sekretäre mit juristischer Erfahrung.
+
 § 12
-1
 
 c) Besetzung
 
@@ -247,6 +220,8 @@ Die Schlichtungsbehörde amtet unter dem Vorsitz des Präsidenten oder des
 Vizepräsidenten mit je einem Vertreter der Vermieter und der Mieter.
 2
 Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
+1
+
 4
 
 217.110
@@ -254,12 +229,11 @@ Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
 
 d) Zuständigkeit
 
-1
-
-Die Schlichtungsbehörde ist in den in Art. 274a Abs. 1 OR bezeichneten
-Fällen zuständig.
+Die Schlichtungsbehörde ist in den in Art. 274a Abs. 1 OR bezeichneten Fällen zuständig.
 2
 Sie ist Hinterlegungsstelle für Mietzinse (Art. 259g Abs. 1 OR).
+1
+
 § 14
 
 e) Aufsicht
@@ -275,18 +249,17 @@ Die Kosten der Schlichtungsbehörde trägt der Bezirk.
 2. Volkswirtschaftsdepartement
 
 Das Volkswirtschaftsdepartement
-a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung, soweit diese Vollzugsverordnung und das Bundesgesetz nichts anderes vorsehen;
+a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung, soweit diese Vollzugsverordnung und das Bundesgesetz
+nichts anderes vorsehen;
 b) genehmigt Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 266l und 269d
 OR);
 c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare
-zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen
-12
-einseitigen Vertragsänderungen (Art. 9 und 19 VMWG );
+zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG 12);
 d) veröffentlicht periodisch die Zusammensetzung der Schlichtungsbehörden
 (Art. 22 Abs. 2 VMWG );
 e) sorgt für die Weiterbildung der Mitglieder der Schlichtungsbehörden;
-f) erstattet dem Eidgenössischen Volkswirtschaftsdepartement Bericht über
-die Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
+f) erstattet dem Eidgenössischen Volkswirtschaftsdepartement Bericht über die
+Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
 § 17
 
 3. Richterliche Berichterstattung
@@ -300,11 +273,8 @@ VMWG).
 a) Grundsatz
 
 Soweit diese Verordnung oder das Bundesrecht keine abweichenden Regelungen
-13
-enthalten, sind die Bestimmungen der Zivilprozessordnung und der Gerichts14
-ordnung sinngemäss auf das Verfahren vor der Schlichtungsbehörde anwendbar.
-
-SRSZ 31.1.2004
+enthalten, sind die Bestimmungen der Zivilprozessordnung 13 und der Gerichtsordnung 14 sinngemäss auf das Verfahren vor der Schlichtungsbehörde anwendbar.
+SRSZ 1.2.2009
 
 5
 
@@ -313,12 +283,12 @@ SRSZ 31.1.2004
 
 b) Begehren
 
-1
-
 Begehren sind schriftlich bei der zuständigen Schlichtungsbehörde einzureichen.
 2
 In besonderen Fällen kann das Begehren mündlich gestellt werden. Der Inhalt
 des Begehrens ist zu protokollieren.
+1
+
 § 18b
 
 c) Verhandlung
@@ -329,16 +299,15 @@ Das Verfahren vor der Schlichtungsbehörde ist in der Regel mündlich.
 d) Säumnis der Parteien
 
 1
-
 Bei Säumnis der Parteien gelten sinngemäss die Bestimmungen der Zivilprozessordnung über das Säumnisverfahren (§§ 111 ff. ZPO).
 2
 In der Vorladung ist auf die Säumnisfolgen sowie die Kosten- und Entschädigungspflicht bei mutwilliger Prozessführung hinzuweisen (Art. 274d Abs. 2 OR).
+
 § 18d
 
 e) Erledigung
 
 1
-
 Wird zwischen den Parteien eine Einigung erzielt, ist diese in ihrem vollen
 Wortlaut in das Protokoll aufzunehmen und von den Parteien sowie vom Präsidenten oder Vizepräsidenten zu unterzeichnen. Die Parteien erhalten einen
 Auszug aus dem Protokoll.
@@ -348,47 +317,37 @@ auf die Frist zur Anrufung des Richters (Art. 274f Abs. 1 OR).
 3
 In den vom Bundesrecht vorgesehenen Fällen fällt die Schlichtungsbehörde
 einen Entscheid. Dieser wird den Parteien mit kurzer Begründung sowie unter
-Hinweis auf die Frist zur Anrufung des Richters (Art. 274f Abs. 1 OR) schriftlich eröffnet.
+Hinweis auf die Frist zur Anrufung des Richters (Art. 274f Abs. 1 OR) schriftlich
+eröffnet.
+
 § 18e
 
 f) Schiedsgericht
 
 Das Verfahren vor der Schlichtungsbehörde als Schiedsgericht richtet sich nach
-15
-dem Konkordat über die Schiedsgerichtsbarkeit.
-IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen
+dem Konkordat über die Schiedsgerichtsbarkeit.15
+IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 16
 § 19
-
-16
 
 1. Zuständigkeit
 a) Kantonsgericht als einzige Instanz
-17
 
-Das Kantonsgericht beurteilt im Sinne von § 28 Abs. 4 der Gerichtsordnung
+Das Kantonsgericht beurteilt im Sinne von § 28 Abs. 4 der Gerichtsordnung 17
 als einzige Instanz zivilrechtliche Streitigkeiten gemäss folgenden Bundesgesetzen:
-
 6
 
 217.110
 a) Bundesgesetz über das Urheberrecht und verwandte Schutzrechte vom 9.
-18
-Oktober 1992;
+Oktober 1992;18
 b) Bundesgesetz über den Schutz der Marken und Herkunftsangaben vom 28.
-19
-August 1992;
+August 1992;19
 c) Bundesgesetz betreffend die gewerblichen Muster und Modelle vom 30.
-20
-März 1900;
-21
-d) Bundesgesetz betreffend die Erfindungspatente vom 25. Juni 1954;
-22
-e) Bundesgesetz gegen den unlauteren Wettbewerb vom 19. Dezember 1986;
+März 1900;20
+d) Bundesgesetz betreffend die Erfindungspatente vom 25. Juni 1954;21
+e) Bundesgesetz gegen den unlauteren Wettbewerb vom 19. Dezember 1986;22
 f) Bundesgesetz über Kartelle und andere Wettbewerbsbeschränkungen vom 6.
-23
-Oktober 1995;
-24
-g) Bundesgesetz über die Anlagefonds vom 18. Dezember 1994.
+Oktober 1995;23
+g) Bundesgesetz über die Anlagefonds vom 18. Dezember 1994.24
 § 20
 
 b) Einzelrichter im beschleunigten Verfahren
@@ -401,7 +360,7 @@ als einzige Instanz zuständig ist.
 a) vor Kantonsgericht
 
 Zivilrechtliche Klagen sind beim Kantonsgericht ohne Sühneverfahren direkt
-rechtshängig zu machen. Im übrigen kommt das für die Bezirksgerichte geltende Verfahren zur Anwendung.
+rechtshängig zu machen. Im Übrigen kommt das für die Bezirksgerichte geltende Verfahren zur Anwendung.
 § 22
 
 b) vorsorgliche Massnahmen
@@ -410,188 +369,206 @@ In zivilrechtlichen Verfahren, für welche das Bundesrecht eine einzige kantonal
 Instanz vorschreibt, ordnet der Präsident, vor Rechtshängigkeit der Einzelrichter
 am Kantonsgericht, die im Bundesrecht oder dem kantonalen Zivilprozessrecht
 vorgesehenen vorsorglichen Massnahmen an.
-V. Schlussbestimmungen
-§ 23
 
-26
+V. Reisenden- und Marktgewerbe 25
+§ 22a 26
 
-25
+Zuständige Behörde
+
+Die vom Regierungsrat bezeichnete Amtsstelle
+a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das
+Gewerbe der Reisenden vom 23. März 2001;27
+b) vollzieht die für das Reisenden- und Schaustellergewerbe sowie für Zirkusse
+geltenden Vorschriften der Bundesgesetzgebung, soweit diese nicht den
+Bund als zuständig erklärt.
+§ 22b 28
+
+Marktaufsicht
+
+Der Gemeinderat beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen
+die Aufsicht.
+
+1
+
+SRSZ 1.2.2009
+
+7
+
+217.110
+Er bewilligt die Ansetzung von Jahr-, Monats- und Wochenmärkten und legt
+unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das
+Marktgelände fest.
+3
+Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom
+6. Oktober 199529 ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
+a) die Marktorganisation;
+b) die Standplatzbenutzung;
+c) die Betriebszeiten;
+d) die Benutzungsgebühren;
+e) die Verwaltungsmassnahmen.
+2
+
+VI. Schlussbestimmungen 30
+§ 23 31
 
 1. Kompetenzdelegation
 
 Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des
 Schweizerischen Obligationenrechts und der dazugehörenden Ergänzungs- und
 Ausführungserlasse anzupassen.
-§ 24
-
-27
+§ 24 32
 
 2. Referendum, Genehmigung
-
-1
 
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Der Regierungsrat holt die Genehmigung des Bundesrates ein.
+1
 
-SRSZ 31.1.2004
-
-7
-
-217.110
-§ 25
-
-28 29
+§ 25 33 34
 
 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkraftsetzung
-30
-durch den Regierungsrat in die Gesetzsammlung aufgenommen.
+durch den Regierungsrat 35 in die Gesetzsammlung aufgenommen.
 2
 Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni
-1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergän31
-zungs- und Ausführungserlassen aufgehoben.
+1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen 36 aufgehoben.
 3
 Auf den Zeitpunkt des Inkrafttretens der Änderung vom 4. September 1996
 werden aufgehoben:
 a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die
-32
-Kartelle vom 10. September 1970;
+Kartelle vom 10. September 1970;37
 b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die
-33
-Anlagefonds vom 24. April 1967.
-§ 26
+Anlagefonds vom 24. April 1967.38
 
-34
+§ 26 39
 
 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
 
 1
-
 Vor dem 10. Juli 1990 eingeleitete Verfahren werden nach den bisherigen
 Bestimmungen beendet.
-2
+
+8
+
+217.110
 Bis zur Neuwahl der Schlichtungsbehörden gemäss § 14, längstens jedoch bis
 31. Oktober 1990, nehmen die bisherigen Schlichtungsstellen die Aufgaben der
 Schlichtungsbehörden wahr.
+2
 
 Übergangsbestimmung zur Änderung vom 4. September 1996
 1
-
 Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der
 Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt
-35
-des Inkrafttretens dieser Änderung einzusetzen.
+des Inkrafttretens 40 dieser Änderung einzusetzen.
 2
 Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des
 neuen Rechts erledigt.
-1
 
-GS 16-549, mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April
+1
+GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April
 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9.
 Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27.
-Oktober 1999 (GS 19-447) und vom 18. September 2001 (Abl 2001 1620).
+Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179) und vom 12. März 2008
+(GS 22-4)
 2
 SRSZ 100.000.
 3
-
 Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 11 neu eingefügt am 4. September 1996; Überschrift in der Fassung vom 27. Oktober 1999.
 4
 SR 211.213.15.
 5
-
 Fassung vom 18. September 2001.
-
 6
-
 Ingress und Randtitel in der Fassung vom 14. September 1978; Ziffern 7 und 8 in der Fassung
 vom 9. Dezember 1992; Ziffer 9 am 9. Dezember 1992 aufgehoben.
 7
-Randtitel c am 14. September 1978 und Ziffer 1 am 10. Juli 1990 aufgehoben; Ziffern 6 und 9
-in der Fassung vom 9. Dezember 1992; Ziffer 12 neu eingefügt am 4. September 1996.
+Randtitel c am 14. September 1978 und Ziffer 1 am 10. Juli 1990 aufgehoben; Ziffern 6 und
+9 in der Fassung vom 9. Dezember 1992; Ziffer 12 neu eingefügt am 4. September 1996.
 8
 In der Fassung vom 10. Juli 1990 und Buchstabe c neu eingefügt am 4. September 1996.
 9
-
 Aufgehoben am 27. Oktober 1999.
-
 10
-
-8
-
 Abs. 1 am 9. Dezember 1992 aufgehoben.
+11
+Abschnitt III. in der Fassung vom 4. September 1996.
+12
+SR 221.213.11.
+13
+SRSZ 232.110.
+14
+SRSZ 231.110.
+15
+SRSZ 232.220.1.
+16
+Abschnitt IV. neu eingefügt am 4. September 1996.
+17
+SRSZ 231.110.
+18
+SR 231.1.
+19
+SR 232.11.
+20
+SR 232.12.
+21
+SR 232.14.
+22
+SR 241.
+23
+SR 251.
+24
+SR 951.31.
+25
+Neu eingefügt am 12. März 2008.
+26
+Neu eingefügt am 12. März 2008.
+27
+SR 943.1.
+28
+Neu eingefügt am 12. März 2008.
+
+SRSZ 1.2.2009
+
+9
 
 217.110
 
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-
-Abschnitt III. in der Fassung vom 4. September 1996.
-SR 221.213.11.
-SRSZ 232.110.
-SRSZ 231.110.
-SRSZ 232.220.1.
-Abschnitt IV. neu eingefügt am 4. September 1996.
-SRSZ 231.110.
-SR 231.1.
-SR 232.11.
-SR 232.12.
-SR 232.14.
-SR 241.
-SR 251.
-SR 951.31.
-
-25
-
-IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
-(Änderung vom 4. September 1996).
-26
-IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
-(Änderung vom 4. September 1996).
-27
-IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
-(Änderung vom 4. September 1996).
-28
-IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
-(Änderung vom 4. September 1996).
 29
+
+SR 943.02.
+Fassung vom 12. März 2008.
+31
+IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
+(Änderung vom 4. September 1996).
+32
+IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
+(Änderung vom 4. September 1996).
+33
+IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
+(Änderung vom 4. September 1996).
+34
 Abs. 3 neu eingefügt am 4. September 1996.
+35
+Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1.
+Feb-ruar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom
+27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar
+2004 (Abl 2003 1666) und vom 12. März 2008 am 22. April 2008 (Abl 2008 1058).
+36
+GS 16-63, 108.
+37
+GS 15-781.
+38
+GS 15-398.
+39
+IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
+(Änderung vom 4. September 1996).
+40
+Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
 30
 
-Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27.
-Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. September 2001 am 1. Januar
-2004 (Abl 2003 1666).
-31
-GS 16-63, 108.
-32
-33
-
-GS 15-781.
-GS 15-398.
-
-34
-
-IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
-(Änderung vom 4. September 1996).
-35
-Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
-
-SRSZ 31.1.2004
-
-9
+10
