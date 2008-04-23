@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordinanza del 14 febbraio 2007 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2007-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20070504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20070504-it-pdf-a.pdf"
+version: "2008-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,11 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 14 febbraio 2007 (Stato 4 maggio 2007)
+del 14 febbraio 2007 (Stato 24 aprile 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
-in esecuzione della risoluzione 1737 (2006)2 del Consiglio di sicurezza delle
-Nazioni Unite,
+in esecuzione delle risoluzioni 1737 (2006), 1747 (2007) e 1803 (2008)2 del Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -45,7 +44,7 @@ Islamica dell’Iran nel campo dell’arricchimento di uranio, della ripresa del
 vettori per armi nucleari.
 5 La Segreteria di Stato dell’economia (SECO) può garantire, procedendo giusta
 
-l’articolo 16 dell’ordinanza del 25 giugno 19973 sul controllo dei beni a duplice
+l’articolo 16 dell’ordinanza del 25 giugno 19974 sul controllo dei beni a duplice
 impiego (OBDI), nonché in conformità alle decisioni del competente Comitato del
 Consiglio di sicurezza dell’ONU, eventuali eccezioni ai divieti di cui ai capoversi 1,
 3 e 4.
@@ -54,9 +53,11 @@ RU 2007 403
 1
 RS 946.231
 2
-S/RES/1737 (2006); consultabile al seguente indirizzo Internet dell’ONU:
-www.un.org/documents/scres.htm
+S/RES/1737 (2006), S/RES/1747 (2007) e S/RES/1803 (2008); consultabile al seguente
+indirizzo Internet dell’ONU: www.un.org/documents/scres.htm
 3
+Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+4
 RS 946.202.1
 
 1
@@ -65,9 +66,16 @@ RS 946.202.1
 
 Commercio con l'estero
 
-6 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
+6 Sono fatte salve le disposizioni della legge del 13 dicembre 19965 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19966 sul materiale bellico.
 
+Art. 1a7
+
+Divieto di fornire materiale d’armamento e materiale affine
+
+Sono vietati la fornitura, l’importazione, il transito e la mediazione di materiale
+d’armamento d’ogni genere, comprese armi e munizioni, di veicoli e di equipaggiamento militari, di attrezzature paramilitari, nonché dei relativi accessori e pezzi di
+ricambio provenienti dalla Repubblica Islamica dell’Iran.
 Art. 2
 
 Blocco degli averi e delle risorse economiche
@@ -90,8 +98,9 @@ Definizioni
 
 Nella presente ordinanza si intende per:
 
-4
 5
+6
+7
 
 2
 
@@ -115,37 +124,92 @@ c.
 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+RS 946.202
+RS 514.51
+Introdotto dal n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 d.
+
+946.231.143.6
 
 blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
-RS 946.202
-RS 514.51
+Art. 3a8
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Divieto di adempimento di determinate richieste
 
-946.231.143.6
+È vietato adempiere richieste delle seguenti persone, imprese e organizzazioni se
+dette richieste hanno un nesso con un contratto o un affare la cui esecuzione è ostacolata o pregiudicata direttamente o indirettamente da misure decise dal Consiglio di
+sicurezza dell’ONU nell’ambito delle risoluzioni 1737 (2006), 1747 (2007) e 1803
+(2008):
+a.
+
+Governo della Repubblica Islamica dell’Iran;
+
+b.
+
+persone fisiche, imprese e organizzazioni con sede nella Repubblica Islamica dell’Iran;
+
+c.
+
+persone fisiche, imprese e organizzazioni giusta gli allegati 3 e 4;
+
+d.
+
+persone fisiche, imprese e organizzazioni che operano su incarico o a favore
+di una persona, impresa od organizzazione citata alle lettere a–c.
+
+Art. 3b9
+
+Divieto di entrata e di transito
+
+1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
+
+fisiche elencate nell’allegato 4.
+2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
+
+alle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni
+Unite.
 
 2. Sezione 2: Esecuzione e disposizioni penali
 Art. 4
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a, 2
 
-Notifica al competente Comitato del Consiglio di sicurezza dell’ONU e all’Agenzia
-internazionale per l’energia atomica la fornitura di beni, compresi le tecnologie e i
-software, in conformità alla risoluzione 1737 (2006).
+e 3a. Essa notifica al competente Comitato del Consiglio di sicurezza dell’ONU e
+all’Agenzia internazionale per l’energia atomica la fornitura di beni, compresi le
+tecnologie e i software, in conformità alle risoluzioni 1737 (2006) e 1803 (2008).10
+1bis L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui
+all’articolo 3b.11
 2 Il DFAE informa il competente Comitato del Consiglio di sicurezza dell’ONU se
 
 persone fisiche giusta l’allegato 3 entrano in Svizzera o vi transitano.
-3 L’Ufficio federale della Migrazione emana, giusta il capoverso 2, le necessarie
 
-istruzioni di esecuzione per gli organi di controllo di confine, per le rappresentanze
-all’estero e per gli altri uffici che all’estero sono autorizzati a rilasciare i visti.
+8
+9
+10
+11
+
+Introdotto dal n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+Introdotto dal n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+Introdotto dal n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+
+3
+
+946.231.143.6
+
+Commercio con l'estero
+
+3 3 L’UFM emana, giusta il capoverso 2, le necessarie istruzioni di esecuzione per
+gli organi di controllo di confine, per le rappresentanze all’estero e per gli altri uffici
+che all’estero sono autorizzati a rilasciare i visti.12
 4 Il
 
 controllo al confine è di competenza dell’Amministrazione federale delle
@@ -170,9 +234,9 @@ Art. 6
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1 o 2 della presente ordinanza è punito conformemente
+1 Chiunque viola gli articoli 1, 1a, 2, 3a o 3b è punito conformemente all’articolo 9
 
-all’articolo 9 LEmb.
+LEmb.13
 2 Chiunque
 
 viola l’articolo 5 della presente ordinanza è punito conformemente
@@ -182,63 +246,69 @@ all’articolo 10 LEmb.
 
 SECO; esso può ordinare sequestri o confische.
 
-3
-
-946.231.143.6
-
 3. Sezione 5: Entrata in vigore
 Art. 7
 La presente ordinanza entra in vigore il 15 febbraio 2007.
 
+12
+13
+
 4
 
-Commercio con l'estero
+Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
+Nuovo testo giusta il n. I dell’O del 23 apr. 2008 (RU 2008 1821).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 1
+Allegato 114
 (art. 1 cpv. 1)
 
-Beni, compresi tecnologie e software, soggetti al divieto giusta
-l’articolo 1 capoverso 1
+Beni, compresi tecnologie e software, che incorrono nel
+divieto giusta l’articolo 1 capoverso 1
 
-6
+14
+15
 
-7
-8
+16
+17
 
 1.
 
-Beni giusta l’allegato 2, 1a parte OBDI6. Sono esclusi i beni del numero di
-controllo delle esportazioni 0A001, sempre che siano destinati a reattori ad
-acqua leggera.
+Beni giusta l’allegato 2 parte 1 OBDI15. Sono esclusi i beni dal numero di
+controllo delle esportazioni 0A001, fintantoché essi non sono destinati a
+reattori ad acqua leggera.
 
 2.
 
-Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 20047
-sull’energia nucleare (OENu). Fa eccezione l’uranio scarsamente arricchito
-in elementi combustibili approntati per reattori ad acqua leggera.
+Materiali nucleari giusta l’articolo 1 dell’ordinanza 10 dicembre 200416
+sull’energia nucleare del (OENu). Fa eccezione l’uranio scarsamente arricchito in elementi combustibili approntati per reattori ad acqua leggera.
 
 3.
 
-Sistemi completi di razzi e aeromobili senza pilota con un raggio d’azione di
-almeno 300 km, compreso un sottosistema completo.
+Sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi
+completi.
 
 4.
 
-Beni giusta l’allegato 2, 2a parte OBDI del numero di controllo delle esportazioni codice 101–199.
+Beni giusta l’allegato 2, 2a parte OBDI dal numero di controllo delle esportazioni codice 101–199.
 
 5.
 
+Beni giusta l’allegato 2, 2a parte OBDI dal numero di controllo delle esportazioni codice 201–299. Questi beni fanno eccezione fintantoché sono esclusivamente destinati a reattori ad acqua leggera o indispensabili alla cooperazione tecnica che l’Agenzia internazionale per l’energia atomica ha
+accordato alla Repubblica Islamica dell’Iran.
+
+6.
+
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
-di razzi e con aeromobili senza pilota, giusta il numero 3, e quelli contemplati dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-dell’ordinanza del 25 febbraio 19988 concernente il materiale bellico
+di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati
+dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
+dell’ordinanza del 25 febbraio 199817 concernente il materiale bellico
 (OMB).
 
-L’all. 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo internet della SECO:
-www.seco.admin.ch (>Temi>Economia esterna>Controllo alle esportazioni>Prodotti
-industriali>Basi giuridiche>Elenco dei beni).
+Nuovo testo giusta il n. II dell’O del 23 apr. 2008 (RU 2008 1821).
+L’allegato 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo internet della
+SECO: www.seco.admin.ch (> Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali > Legge ed elenco dei beni).
 RS 732.11
 RS 514.511
 
@@ -254,20 +324,20 @@ Allegato 2
 Beni, compresi tecnologie e software, soggetti al divieto giusta
 l’articolo 1 capoverso 2
 
-9
+18
 
-10
-11
+19
+20
 
 6
 
 1.
 
-Beni giusta l’allegato 2, 1a parte OBDI9.
+Beni giusta l’allegato 2, 1a parte OBDI18.
 
 2.
 
-Materiale nucleare giusta l’articolo 1 OENu10.
+Materiale nucleare giusta l’articolo 1 OENu19.
 
 3.
 
@@ -282,7 +352,7 @@ Beni giusta l’allegato 2, 2a parte OBDI del numero di controllo delle esportaz
 
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il numero 3, e quelli contemplati dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-OMB11.
+OMB20.
 
 L’all. 2 OBDI (RS 946.202.1) è consultabile al seguente indirizzo Internet della SECO:
 www.seco.admin.ch (>Temi>Economia esterna>Controllo alle esportazioni>Prodotti
@@ -293,7 +363,7 @@ RS 514.511
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
 946.231.143.6
-Allegato 312
+Allegato 321
 (art. 2 cpv. 1)
 
 Elenco delle persone fisiche, delle imprese e delle organizzazioni
@@ -301,9 +371,9 @@ a cui sono destinati i provvedimenti di cui all’articolo 2
 A. Imprese e organizzazioni
 Nome
 
-1
-
 Informazione per l’identificazione
+
+1
 
 Atomic Energy Organisation
 of Iran (AEOI)
@@ -377,13 +447,22 @@ subordinate entity of AIO
 Industries Group (AMIG), aka
 Ammunition Industries Group
 
-AMIG controls 7th of Tir, which is designated for its role in Iran’s centrifuge
+AMIG controls 7th of Tir, which is
+designated for its role in Iran’s centrifuge
 programme. AMIG is in turn owned and
 controlled by DIO
 
-12
+12 Esfahan Nuclear Fuel Research
+and Production Centre (NFRPC)
+and Esfahan Nuclear Technology
+Centre (ENTC)
 
-Nuovo testo giusta il n. I dell’O del DFE del 30 apr. 2007 (RU 2007 2047).
+Parts of the AEOI’s Nuclear Fuel Production and Procurement Company, which is
+involved in enrichment-related activities
+
+21
+
+Nuovo testo giusta il n. II dell’O del 23 apr. 2008 (RU 2008 1821).
 
 7
 
@@ -394,14 +473,6 @@ Nome
 Commercio con l'estero
 
 Informazione per l’identificazione
-
-12 Esfahan Nuclear Fuel Research
-and Production Centre (NFRPC)
-and Esfahan Nuclear Technology
-Centre (ENTC)
-
-Parts of the AEOI’s Nuclear Fuel Production and Procurement Company, which is
-involved in enrichment-related activities
 
 13 Kavoshyar Company
 
@@ -469,11 +540,81 @@ Produces micro-lights which IRGC has
 claimed it is using as part of its asymmetric
 warfare doctrine
 
+24 Abzar Boresh Kaveh Co.
+(BK Co.)
+
+Involved in the production of centrifuge
+components
+
+25 Barzagani Tejarat Tavanmad
+Saccal companies
+
+Subsidiary of Saccal System companies.
+This company tried to purchase sensitive
+goods for an entity listed in resolution 1737
+(2006)
+
 8
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran
 
+Nome
+
 946.231.143.6
+
+Informazione per l’identificazione
+
+26 Electro Sanam Company (E. S.
+Co./E. X. Co.)
+
+AIO front-company, involved in the ballistic missile programme
+
+27 Ettehad Technical Group
+
+AIO front-company, involved in the ballistic missile programme
+
+28 Industrial Factories of Precision
+(IFP) Machinery, aka
+Instrumentation Factories Plant
+
+Used by AIO for some acquisition attempts
+
+29 Jabber Ibn Hayan
+
+AEOI laboratory involved in fuel-cycle
+activities
+
+30 Joza Industrial Co.
+
+AIO front-company, involved in the ballistic missile programme
+
+31 Khorasan Metallurgy Industries
+
+Subsidiary of the Ammunition Industries
+Group (AMIG) which depends on DIO.
+Involved in the production of centrifuges
+components
+
+32 Niru Battery Manufacturing Com- Subsidiary of the DIO. Its role is to manupany
+facture power units for the Iranian military
+including missile systems
+33 Pishgam (Pioneer) Energy Industries
+
+Has participated in construction of the
+Uranium Conversion Facility at Esfahan
+
+34 Safety Equipment Procurement
+(SEP)
+
+AIO front-company, involved in the ballistic missile programme
+
+35 TAMAS Company
+
+Involved in enrichment-related activities.
+TAMAS is the overarching body, under
+which four subsidiaries have been established, including one for uranium extraction
+to concentration and another in charge of
+uranium processing, enrichment and waste.
 
 B. Persone fisiche
 
@@ -516,6 +657,18 @@ Ehsan
 
 Construction Project Manager (Natanz)
 
+9
+
+946.231.143.6
+
+Commercio con l'estero
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
+
 5
 
 Mohammadi
@@ -528,7 +681,10 @@ centrifuges)
 
 6
 
-Hajinia Leilabadi Ali
+Hajinia
+Leilabadi
+
+Ali
 
 Director General of Mesbah Energy
 Company
@@ -613,17 +769,6 @@ Head of Esfahan NFRPC, which is part of
 the AEOI’s Nuclear Fuel Production and
 Procurement Company, which is involved
 in enrichment-related activities
-9
-
-946.231.143.6
-
-Cognome
-
-Commercio con l'estero
-
-Nome
-
-Informazione per l’identificazione
 
 17 Hojati
 
@@ -640,6 +785,18 @@ Mehrdada
 
 Head of SBIG, which is designated for its
 role in the ballistic missile programme
+
+10
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+Cognome
+
+946.231.143.6
+
+Nome
+
+Informazione per l’identificazione
 
 19 Maleki
 
@@ -710,11 +867,106 @@ n/a
 General, IRGC officer, Deputy Interior
 Minister for Security Affairs
 
-10
+28 Moayyed Alai
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+Amir
+
+Involved in managing the assembly and
+engineering of centrifuges
+
+29 Fedai Ashiani
+
+Mohammad
+
+Involved in the production of ammonium
+uranyl carbonate and management of the
+Natanz enrichment complex
+
+30 Rezaee Ashtiani Abbas
+
+A senior official at the AEOI Office of
+Exploration and Mining Affairs
+
+31 Bakhtiar
+
+Haleh
+
+Involved in the production of magnesium at
+a concentration of 99.9%
+
+32 Behzad
+
+Morteza
+
+Involved in making centrifuge components
+
+33 Eslami
+
+Mohammad
+
+Dr., Head of Defence Industries Training
+and Research Institute
+
+34 Hosseini
+
+Seyyed Hussein AEOI official involved in the heavy water
+research reactor project at Arak
+
+35 Karimi Sabet
+
+M. Javad
+
+Head of Novin Energy Company, which is
+designated under resolution 1747 (2007)
+11
 
 946.231.143.6
+
+Cognome
+
+Commercio con l'estero
+
+Nome
+
+Informazione per l’identificazione
+
+36 Mohajerani
+
+Hamid-Reza
+
+Involved in production management at the
+Uranium Conversion Facility (UCF) at
+Esfahan
+
+37 Naqdi
+
+Mohammad
+Reza
+
+Brigadier-General, former Deputy Chief of
+Armed Forces General Staff for Logistics
+and Industrial Research/Head of State AntiSmuggling Headquarters, engaged in efforts to get round the sanctions imposed by
+resolutions 1737 (2006) and 1747 (2007)
+
+38 Nobari
+
+Houshang
+
+Involved in the management of the Natanz
+enrichment complex
+
+39 Rashidi
+
+Abbas
+
+Involved in enrichment work at Natanz
+
+40 Soleymani
+
+Ghasem
+
+Director of Uranium Mining Operations at
+the Saghand Uranium Mine
 
 Abbreviazioni:
 AEOI
@@ -729,8 +981,11 @@ PFEP
 PHRC
 SBIG
 SHIG
+UCF
 aka
 n/a
+
+12
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -745,13 +1000,87 @@ Pilot Fuel Enrichment Plant
 Physics Research Centre
 Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
+Uranium Conversion Facility
 also known as
 not available
 
-11
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran
+
+946.231.143.6
+Allegato 422
+(art. 3b cpv. 1)
+
+Elenco delle persone fisiche a cui sono destinati i provvedimenti
+di cui all’articolo 3b
+
+1
+
+Cognome
+
+Nome
+
+Informazione per l’identificazione
+
+Qannadi
+
+Mohammad
+
+AEOI Vice President for Research &
+Development
+
+2
+
+Asgarpour
+
+Behman
+
+Operational Manager (Arak)
+
+3
+
+Agha-Jani
+
+Dawood
+
+Head of the PFEP (Natanz)
+
+4
+
+Safdari
+
+Seyed Jaber
+
+Manager of the Natanz Enrichment
+Facilities
+
+5
+
+Rahimi
+
+Amir
+
+Head of Esfahan NFRPC, which is part of
+the AEOI’s Nuclear Fuel Production and
+Procurement Company, which is involved
+in enrichment-related activities
+
+Abbreviazioni:
+AEOI
+NFRPC
+PFEP
+
+22
+
+Atomic Energy Organisation of Iran
+Nuclear Fuel Research and Production Centre
+Pilot Fuel Enrichment Plant
+
+Introdotto dal n. III dell’O del 23 apr. 2008 (RU 2008 1821).
+
+13
 
 946.231.143.6
 
-12
+14
 
 Commercio con l'estero

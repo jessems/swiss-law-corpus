@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Verordnung vom 14. Februar 2007 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2007-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20070504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20070504-de-pdf-a.pdf"
+version: "2008-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 14. Februar 2007 (Stand am 4. Mai 2007)
+vom 14. Februar 2007 (Stand am 24. April 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolution 1737 (2006)2 des Sicherheitsrates der
-Vereinten Nationen,
+in Ausführung der Resolutionen 1737 (2006), 1747 (2007) und 1803 (2008)2 des
+Sicherheitsrates der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -47,16 +47,18 @@ Anreicherung von Uran, der Wiederaufarbeitung von Kernbrennstoffen, des Schweren
 sind oder bestimmt sein könnten.
 5 Das Staatssekretariat für Wirtschaft (SECO) kann im Verfahren nach Artikel 16
 
-der Güterkontrollverordnung vom 25. Juni 19973 (GKV) sowie in Übereinstimmung
+der Güterkontrollverordnung vom 25. Juni 19974 (GKV) sowie in Übereinstimmung
 mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der Absätze 1, 3 und 4 gewähren.
 
 AS 2007 403
 1
 SR 946.231
 2
-S/RES/1737 (2006); abrufbar unter folgender Internetadresse der UNO:
-www.un.org/documents/scres.htm
+S/RES/1737 (2006), S/RES/1747 (2007) und S/RES/1803 (2008); abrufbar unter
+folgender Internet-Adresse der UNO: www.un.org/documents/scres.htm
 3
+Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+4
 SR 946.202.1
 
 1
@@ -67,7 +69,15 @@ Aussenhandel
 
 6 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
 
-zember 19964 und des Kriegsmaterialgesetzes vom 13. Dezember 19965.
+zember 19965 und des Kriegsmaterialgesetzes vom 13. Dezember 19966.
+Art. 1a7
+
+Verbot der Beschaffung von Rüstungsgütern und
+verwandtem Material
+
+Die Beschaffung, die Einfuhr, die Durchfuhr und die Vermittlung von Rüstungsgütern jeder Art, einschliesslich Waffen und Munition, Militärfahrzeuge und
+-ausrüstung, paramilitärische Ausrüstung sowie Zubehör und Ersatzteile dafür, aus
+der Islamischen Republik Iran sind verboten.
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -93,8 +103,9 @@ Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-4
 5
+6
+7
 
 2
 
@@ -113,6 +124,14 @@ b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
+SR 946.202
+SR 514.51
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+946.231.143.6
+
 c.
 
 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
@@ -125,31 +144,76 @@ Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-SR 946.202
-SR 514.51
+Art. 3a8
 
-Massnahmen gegenüber der Islamischen Republik Iran
+Verbot der Erfüllung bestimmter Forderungen
 
-946.231.143.6
+Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen
+sind, dessen Durchführung direkt oder indirekt durch Massnahmen verhindert oder
+beeinträchtigt wurde, die vom UNO-Sicherheitsrat im Rahmen der Resolutionen
+1737 (2006), 1747 (2007) und 1803 (2008) beschlossen wurden:
+a.
+
+die Regierung der Islamischen Republik Iran;
+
+b.
+
+natürliche Personen, Unternehmen und Organisationen in der Islamischen
+Republik Iran;
+
+c.
+
+natürliche Personen, Unternehmen und Organisationen nach den Anhängen 3 und 4;
+
+d.
+
+natürliche Personen, Unternehmen und Organisationen, die im Auftrag oder
+zugunsten einer unter den Buchstaben a–c erwähnten Person, Unternehmung
+oder Organisation handeln.
+
+Art. 3b9
+
+Ein- und Durchreiseverbot
+
+1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
+
+Anhang 4 aufgeführten natürlichen Personen verboten.
+2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen gewähren.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 4
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-und 2. Es meldet dem zuständigen Komitee des UNO-Sicherheitsrates und der
-Internationalen Atomenergieorganisation die Lieferung von Gütern, einschliesslich
-Technologien und Software, in Übereinstimmung mit Resolution 1737 (2006).
+1a, 2 und 3a. Es meldet dem zuständigen Komitee des UNO-Sicherheitsrates und
+der Internationalen Atomenergieorganisation die Lieferung von Gütern, einschliesslich Technologien und Software, in Übereinstimmung mit den Resolutionen 1737
+(2006) und 1803 (2008).10
+
+8
+9
+10
+
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+
+3
+
+946.231.143.6
+
+Aussenhandel
+
+1bis Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3b.11
 2 Das EDA unterrichtet das zuständige Komitee des UNO-Sicherheitsrates, wenn
 
 natürliche Personen nach Anhang 3 in die Schweiz einreisen oder durch die Schweiz
 durchreisen.
-3 Das Bundesamt für Migration erlässt die zum Vollzug von Absatz 2 erforderlichen
+3 Das BFM erlässt die zum Vollzug von Absatz 2 erforderlichen Weisungen an die
 
-Weisungen an die Grenzkontrollorgane, die Auslandvertretungen und die anderen
-im Ausland zur Visumausstellung ermächtigten Stellen.
+Grenzkontrollorgane, die Auslandvertretungen und die anderen im Ausland zur
+Visumausstellung ermächtigten Stellen.12
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -170,7 +234,9 @@ Art. 6
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1 oder 2 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 1, 1a, 2, 3a oder 3b verstösst, wird nach Artikel 9 EmbG
+
+bestraft.13
 2 Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -180,38 +246,44 @@ beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 Art. 7
 Diese Verordnung tritt am 15. Februar 2007 in Kraft.
 
-3
+11
+12
+13
+
+4
+
+Eingefügt durch Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+Fassung gemäss Ziff. I der V vom 23. April 2008 (AS 2008 1821).
+
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
-
-Anhang 1
+Anhang 114
 (Art. 1 Abs. 1)
 
 Güter, einschliesslich Technologien und Software, die unter das
 Verbot nach Artikel 1 Absatz 1 fallen
 
-6
+14
+15
 
-7
-8
-
-4
+16
+17
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV6. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie für Leichtwasserreaktoren bestimmt sind.
+Güter nach Anhang 2 Teil 1 GKV15. Ausgenommen sind Güter der Exportkontrollnummer 0A001, sofern sie ausschliesslich für Leichtwasserreaktoren
+bestimmt sind.
 
 2.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 20047 (KEV). Ausgenommen ist niedrig angereichertes Uran in
-fertiggestellten Brennelementen für Leichtwasserreaktoren.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200416 (KEV). Ausgenommen ist niedrig angereichertes Uran in fertiggestellten Brennelementen für Leichtwasserreaktoren.
 
 3.
 
-Vollständige Raketen- und unbemannte Luftfahrzeugsysteme mit einer
-Reichweite von mindestens 300 km, einschliesslich vollständiger Subsysteme hierfür.
+Vollständige Raketen- und unbemannte Luftfahrzeugsysteme einschliesslich
+vollständiger Subsysteme hierfür.
 
 4.
 
@@ -219,36 +291,48 @@ Güter nach Anhang 2 Teil 2 GKV mit den Kontrollregime-Codes 101–199.
 
 5.
 
+Güter nach Anhang 2 Teil 2 GKV mit den Kontrollregime-Codes 201–299.
+Ausgenommen sind solche Güter, sofern sie ausschliesslich für Leichtwasserreaktoren bestimmt oder für die technische Zusammenarbeit notwendig
+sind, die der Islamischen Republik Iran von der Internationalen Atomenergieorganisation gewährt wird.
+
+6.
+
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19988 (KMV) erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199817 (KMV) erfasst werden.
 
+Fassung gemäss Ziff. II der V vom 23. April 2008 (AS 2008 1821).
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
 SR 732.11
 SR 514.511
 
-Massnahmen gegenüber der Islamischen Republik Iran
+5
 
 946.231.143.6
+
+Aussenhandel
+
 Anhang 2
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software,
 die unter das Verbot nach Artikel 1 Absatz 2 fallen
 
-9
+18
 
-10
-11
+19
+20
+
+6
 
 1.
 
-Güter nach Anhang 2 Teil 1 GKV9.
+Güter nach Anhang 2 Teil 1 GKV18.
 
 2.
 
-Kernmaterialien nach Artikel 1 KEV10.
+Kernmaterialien nach Artikel 1 KEV19.
 
 3.
 
@@ -264,20 +348,17 @@ und 201–299.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen nach Ziffer 3 verwendet werden können und die von
-Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV11 erfasst werden.
+Anhang 2 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 KMV20 erfasst werden.
 
 Anhang 2 GKV (SR 946.202.1) ist abrufbar unter folgender Internetadresse des SECO:
 www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten).
 SR 732.11
 SR 514.511
 
-5
+Massnahmen gegenüber der Islamischen Republik Iran
 
 946.231.143.6
-
-Aussenhandel
-
-Anhang 312
+Anhang 321
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -366,17 +447,17 @@ designated for its role in Iran’s centrifuge
 programme. AMIG is in turn owned and
 controlled by DIO
 
-12
+21
 
-6
+Fassung gemäss Ziff. II der V vom 23. April 2008 (AS 2008 1821).
 
-Fassung gemäss Ziff. I der V des EVD vom 30. April 2007 (AS 2007 2047).
+7
 
-Massnahmen gegenüber der Islamischen Republik Iran
+946.231.143.6
 
 Name
 
-946.231.143.6
+Aussenhandel
 
 Identifizierungsinformation
 
@@ -438,10 +519,11 @@ equipment
 21 Qods Aeronautics Industries
 
 Produces unmanned aerial vehicles
-(UAVs), parachutes, paragliders, paramotors, etc. Iranian Revolutionary Guard
-Corps (IRGC) has boasted of using these
-products as part of its asymmetric warfare
-doctrine
+(UAVs), parachutes, paragliders,
+paramotors, etc. Iranian Revolutionary
+Guard Corps (IRGC) has boasted of using
+these products as part of its asymmetric
+warfare doctrine
 
 22 Pars Aviation Services Company
 
@@ -454,7 +536,91 @@ Produces micro-lights which IRGC has
 claimed it is using as part of its asymmetric
 warfare doctrine
 
-7
+24 Abzar Boresh Kaveh Co.
+(BK Co.)
+
+Involved in the production of centrifuge
+components
+
+8
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+Name
+
+946.231.143.6
+
+Identifizierungsinformation
+
+25 Barzagani Tejarat Tavanmad
+Saccal companies
+
+Subsidiary of Saccal System companies.
+This company tried to purchase sensitive
+goods for an entity listed in resolution 1737
+(2006)
+
+26 Electro Sanam Company (E. S.
+Co./E. X. Co.)
+
+AIO front-company, involved in the
+ballistic missile programme
+
+27 Ettehad Technical Group
+
+AIO front-company, involved in the
+ballistic missile programme
+
+28 Industrial Factories of Precision
+(IFP) Machinery, aka
+Instrumentation Factories Plant
+
+Used by AIO for some acquisition attempts
+
+29 Jabber Ibn Hayan
+
+AEOI laboratory involved in fuel-cycle
+activities
+
+30 Joza Industrial Co.
+
+AIO front-company, involved in the
+ballistic missile programme
+
+31 Khorasan Metallurgy Industries
+
+Subsidiary of the Ammunition Industries
+Group (AMIG) which depends on DIO.
+Involved in the production of centrifuges
+components
+
+32 Niru Battery Manufacturing
+Company
+
+Subsidiary of the DIO. Its role is to manufacture power units for the Iranian military
+including missile systems
+
+33 Pishgam (Pioneer) Energy
+Industries
+
+Has participated in construction of the
+Uranium Conversion Facility at Esfahan
+
+34 Safety Equipment Procurement
+(SEP)
+
+AIO front-company, involved in the
+ballistic missile programme
+
+35 TAMAS Company
+
+Involved in enrichment-related activities.
+TAMAS is the overarching body, under
+which four subsidiaries have been established, including one for uranium extraction
+to concentration and another in charge of
+uranium processing, enrichment and waste.
+
+9
 
 946.231.143.6
 
@@ -513,7 +679,10 @@ centrifuges)
 
 6
 
-Hajinia Leilabadi Ali
+Hajinia
+Leilabadi
+
+Ali
 
 Director General of Mesbah Energy
 Company
@@ -599,7 +768,7 @@ the AEOI’s Nuclear Fuel Production and
 Procurement Company, which is involved
 in enrichment-related activities
 
-8
+10
 
 Massnahmen gegenüber der Islamischen Republik Iran
 
@@ -696,9 +865,110 @@ n/a
 General, IRGC officer, Deputy Interior
 Minister for Security Affairs
 
-9
+28 Moayyed Alai
+
+Amir
+
+Involved in managing the assembly and
+engineering of centrifuges
+
+29 Fedai Ashiani
+
+Mohammad
+
+Involved in the production of ammonium
+uranyl carbonate and management of the
+Natanz enrichment complex
+
+30 Rezaee Ashtiani Abbas
+
+A senior official at the AEOI Office of
+Exploration and Mining Affairs
+
+31 Bakhtiar
+
+Haleh
+
+Involved in the production of magnesium at
+a concentration of 99.9%
+
+32 Behzad
+
+Morteza
+
+Involved in making centrifuge components
+
+11
 
 946.231.143.6
+
+Name
+
+Aussenhandel
+
+Vorname
+
+Identifizierungsinformation
+
+33 Eslami
+
+Mohammad
+
+Dr., Head of Defence Industries Training
+and Research Institute
+
+34 Hosseini
+
+Seyyed Hussein AEOI official involved in the heavy water
+research reactor project at Arak
+
+35 Karimi Sabet
+
+M. Javad
+
+Head of Novin Energy Company, which is
+designated under resolution 1747 (2007)
+
+36 Mohajerani
+
+Hamid-Reza
+
+Involved in production management at the
+Uranium Conversion Facility (UCF) at
+Esfahan
+
+37 Naqdi
+
+Mohammad
+Reza
+
+Brigadier-General, former Deputy Chief of
+Armed Forces General Staff for Logistics
+and Industrial Research/Head of State AntiSmuggling Headquarters, engaged in
+efforts to get round the sanctions imposed
+by resolutions 1737 (2006) and 1747
+(2007)
+
+38 Nobari
+
+Houshang
+
+Involved in the management of the Natanz
+enrichment complex
+
+39 Rashidi
+
+Abbas
+
+Involved in enrichment work at Natanz
+
+40 Soleymani
+
+Ghasem
+
+Director of Uranium Mining Operations at
+the Saghand Uranium Mine
+
 Abkürzungen:
 AEOI
 AIO
@@ -712,10 +982,10 @@ PFEP
 PHRC
 SBIG
 SHIG
+UCF
 aka
-n/a
 
-10
+12
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -730,7 +1000,91 @@ Pilot Fuel Enrichment Plant
 Physics Research Centre
 Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
+Uranium Conversion Facility
 also known as
+
+Massnahmen gegenüber der Islamischen Republik Iran
+
+n/a
+
+946.231.143.6
+
 not available
 
+13
+
+946.231.143.6
+
 Aussenhandel
+
+Anhang 422
+(Art. 3b Abs. 1)
+
+Natürliche Personen, gegen die sich die Massnahmen
+nach Artikel 3b richten
+
+1
+
+Name
+
+Vorname
+
+Identifizierungsinformation
+
+Qannadi
+
+Mohammad
+
+AEOI Vice President for Research &
+Development
+
+2
+
+Asgarpour
+
+Behman
+
+Operational Manager (Arak)
+
+3
+
+Agha-Jani
+
+Dawood
+
+Head of the PFEP (Natanz)
+
+4
+
+Safdari
+
+Seyed Jaber
+
+Manager of the Natanz Enrichment
+Facilities
+
+5
+
+Rahimi
+
+Amir
+
+Head of Esfahan NFRPC, which is part of
+the AEOI’s Nuclear Fuel Production and
+Procurement Company, which is involved
+in enrichment-related activities
+
+Abkürzungen:
+AEOI
+NFRPC
+PFEP
+
+22
+
+14
+
+Atomic Energy Organisation of Iran
+Nuclear Fuel Research and Production Centre
+Pilot Fuel Enrichment Plant
+
+Eingefügt durch Ziff. III der V vom 23. April 2008 (AS 2008 1821).
