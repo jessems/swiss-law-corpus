@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/80"
 title: "Ordonnance du 14 février 2007 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2007-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20070504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20070504-fr-pdf-a.pdf"
+version: "2008-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/80/20080424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-80-20080424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ République islamique d’Iran
 
 946.231.143.6
 
-du 14 février 2007 (Etat le 4 mai 2007)
+du 14 février 2007 (Etat le 24 avril 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu la résolution 1737 (2006)2 du Conseil de sécurité des Nations Unies,
+en exécution des résolutions 1737 (2006), 1747 (2007) et 1803 (2008)2 du Conseil
+de sécurité des Nations Unies,3
 arrête:
 
 Section 1
@@ -49,32 +50,40 @@ retraitement de combustible nucléaire, de l’eau lourde ou du développement d
 vecteurs d’armes nucléaires.
 5 Dans le cadre de la procédure de l’art. 16 de l’ordonnance du 25 juin 1997 sur le
 
-contrôle des biens (OCB)3 et en conformité avec les décisions du Comité compétent
+contrôle des biens (OCB)4 et en conformité avec les décisions du Comité compétent
 du Conseil de sécurité de l’ONU, le Secrétariat d’Etat à l’économie (SECO) peut
 accorder des dérogations aux interdictions prévues aux al. 1, 3 et 4.
-6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens4 et de la
-
-loi fédérale du 13 décembre 1996 sur le matériel de guerre5 sont réservées.
 
 RO 2007 403
 1
 RS 946.231
 2
-S/RES/1737 (2006); accessible sur le site de l’ONU à l’adresse:
-www.un.org/documents/scres.htm
+S/RES/1737 (2006), S/RES/1747 (2007) et S/RES/1803 (2008); accessibles sur le site de
+l’ONU à l’adresse: www.un.org/french/documents/scres.htm.
 3
-RS 946.202.1
+Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
 4
-RS 946.202
-5
-RS 514.51
+RS 946.202.1
 
 1
 
 946.231.143.6
-Art. 2
 
 Commerce extérieur
+
+6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
+
+loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
+Art. 1a7
+
+Interdiction d’acquérir des biens
+d’équipement militaires et du matériel connexe
+
+L’acquisition, l’importation, le transit et le courtage en provenance de la République
+islamique d’Iran de biens d’équipement militaires de toute sorte, y compris d’armes
+et de munitions, de véhicules et d’équipement militaires, de matériels paramilitaires,
+de même que leurs accessoires et pièces de rechange, sont interdits.
+Art. 2
 
 Gel des avoirs et des ressources économiques
 
@@ -95,6 +104,10 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+5
+6
+7
 
 2
 
@@ -117,6 +130,14 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
+RS 946.202
+RS 514.51
+Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+
+Mesures à l'encontre de la République d'Iran
+
+946.231.143.6
+
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
@@ -126,7 +147,54 @@ d.
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-Mesures à l'encontre de la République d'Iran
+Art. 3a8
+
+Interdiction de satisfaire certaines créances
+
+1 Il est interdit de satisfaire les créances des personnes physiques, entreprises et
+
+entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
+l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par le Conseil de sécurité des Nations Unies dans le cadre des résolutions 1737 (2006), 1747 (2007) ou 1803 (2008):
+a.
+
+le gouvernement de la République islamique d’Iran;
+
+b.
+
+les personnes physiques, entreprises et organisations en République islamique d’Iran;
+
+c.
+
+les personnes physiques, entreprises et organisations citées aux annexes 3 et
+4;
+
+d.
+
+les personnes physiques, entreprises et organisations agissant selon les instructions ou pour le compte des personnes physiques, entreprises et organisations visées aux let. a à c.
+
+Art. 3b9
+
+Interdiction d’entrée en Suisse et de transit par la Suisse
+
+1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
+
+citées à l’annexe 4.
+2 L’Office fédéral des migrations (ODM) peut accorder des dérogations en confor-
+
+mité avec les décisions du comité compétent du Conseil de sécurité des Nations
+Unies.
+
+8
+9
+
+Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+
+3
+
+946.231.143.6
+
+Commerce extérieur
 
 Section 2
 
@@ -136,19 +204,20 @@ Art. 4
 
 Contrôle et exécution
 
-946.231.143.6
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a, 2
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
-
-En conformité avec la résolution 1737 (2006), il notifie au Comité compétent du
-Conseil de sécurité de l’ONU et à l’Agence internationale de l’énergie atomique la
-fourniture des biens, y compris les technologies et les logiciels.
+et 3a. En conformité avec les résolutions 1737 (2006) et 1803 (2008), il notifie au
+Comité compétent du Conseil de sécurité de l’ONU et à l’Agence internationale de
+l’énergie atomique la fourniture des biens, y compris les technologies et les logiciels.10
+1bis L’ODM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
+l’art. 3b.11
 2 Le DFAE notifie au Comité compétent du Conseil de sécurité de l’ONU l’entrée en
 
 Suisse ou le transit par la Suisse des personnes physiques citées à l’annexe 3.
-3 L’Office fédéral des migrations édicte, à l’attention des organes de contrôle à la
+3 L’ODM édicte, à l’attention des organes de contrôle à la frontière, représentations
 
-frontière, représentations à l’étranger et autres services à l’étranger habilités à délivrer des visas, les directives nécessaires à l’exécution de l’al. 2.
+à l’étranger et autres services à l’étranger habilités à délivrer des visas, les directives
+nécessaires à l’exécution de l’al. 2.12
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
 
@@ -170,78 +239,37 @@ Art. 6
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1 et 2 est puni conformément à l’art. 9
+1 Quiconque viole les dispositions des art. 1, 1a, 2, 3a et 3b est puni conformément à
 
-LEmb.
+l’art. 9 LEmb.13
 2 Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10
-
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
 
-3
+10
+11
+12
+13
 
-946.231.143.6
+4
+
+Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Introduit par le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+Nouvelle teneur selon le ch. I de l'O du 23 avril 2008 (RO 2008 1821).
+
+Mesures à l'encontre de la République d'Iran
 
 Section 3
 
-Commerce extérieur
+946.231.143.6
 
 Entrée en vigueur
 
 Art. 7
 La présente ordonnance entre en vigueur le 15 février 2007.
-
-4
-
-Mesures à l'encontre de la République d'Iran
-
-946.231.143.6
-Annexe 1
-(art. 1, al. 1)
-
-Biens, y compris les technologies et les logiciels, visés par
-les interdictions prévues à l’art. 1, al. 1
-
-6
-
-7
-8
-
-1.
-
-Biens cités à l’annexe 2, partie 1, OCB6. Les biens portant le numéro de liste
-0A001 sont exclus pour autant qu’ils soient destinés à des réacteurs à eau
-légère.
-
-2.
-
-Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire (OENu)7. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des réacteurs
-à eau légère.
-
-3.
-
-Systèmes complets de fusées et de véhicules aériens sans pilote d’une portée
-minimale de 300 km, y compris leurs sous-systèmes complets.
-
-4.
-
-Biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
-codes du régime de contrôle 101 à 199.
-
-5.
-
-Tous les autres biens pouvant être utilisés en relation avec des systèmes de
-fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)8.
-
-L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
-www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels > Bases légales/Liste des biens).
-RS 732.11
-RS 514.511
 
 5
 
@@ -249,26 +277,82 @@ RS 514.511
 
 Commerce extérieur
 
+Annexe 114
+(art. 1, al. 1)
+
+Biens, y compris les technologies et les logiciels, visés par
+les interdictions prévues à l’art. 1, al. 1
+
+14
+15
+
+16
+17
+
+6
+
+1.
+
+Les biens cités à l’annexe 2, partie 1, OCB15. Sont exclus les biens portant le
+numéro de liste 0A001 pour autant qu’ils soient exclusivement destinés à des
+réacteurs à eau légère.
+
+2.
+
+Les matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
+2004 sur l’énergie nucléaire (OENu)16. Est exclu l’uranium faiblement enrichi incorporé à des assemblages d’éléments combustibles destinés à des
+réacteurs à eau légère.
+
+3.
+
+Les systèmes complets de fusées et de véhicules aériens sans pilote, y compris leurs sous-systèmes complets.
+
+4.
+
+Les biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
+codes du régime de contrôle 101 à 199.
+
+5.
+
+Les biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
+codes du régime de contrôle 201 à 299. Sont exclus les biens pour autant
+qu’ils soient exclusivement destinés à des réacteurs à eau légère ou nécessaires à la coopération technique fournie à la République islamique d’Iran par
+l’Agence internationale de l’énergie atomique.
+
+6.
+
+Tous les autres biens pouvant être utilisés en relation avec des systèmes de
+fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)17.
+
+Nouvelle teneur selon le ch. II de l'O du 23 avril 2008 (RO 2008 1821).
+L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
+www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels > Bases légales/Liste des biens).
+RS 732.11
+RS 514.511
+
+Mesures à l'encontre de la République d'Iran
+
+946.231.143.6
 Annexe 2
 (art. 1, al. 2)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 2
 
-9
+18
 
-10
-11
-
-6
+19
+20
 
 1.
 
-Biens cités à l’annexe 2, partie 1, OCB9.
+Biens cités à l’annexe 2, partie 1, OCB18.
 
 2.
 
-Matières nucléaires citées à l’art. 1 OENu10.
+Matières nucléaires citées à l’art. 1 OENu19.
 
 3.
 
@@ -284,7 +368,7 @@ codes du régime de contrôle 101 à 199 et 201 à 299.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote visés au point 3 et qui sont cités à
-l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG11.
+l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 OMG20.
 
 L’annexe 2, OCB (RS 946.202.1) est accessible sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
@@ -292,15 +376,17 @@ l’exportation > Produits industriels > Bases légales/Liste des biens).
 RS 732.11
 RS 514.511
 
+7
+
 946.231.143.6
 
-Mesures à l'encontre de la République d'Iran
+Commerce extérieur
 
-Annexe 312
+Annexe 321
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées par
-les mesures de l’art. 2
+les mesures prévues à l’art. 2
 A. Entreprises et entités
 Nom
 
@@ -385,17 +471,17 @@ designated for its role in Iran’s centrifuge
 programme. AMIG is in turn owned and
 controlled by DIO
 
-12
+21
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 30 avril 2007 (RO 2007 2047).
+8
 
-7
+Nouvelle teneur selon le ch. II de l'O du 23 avril 2008 (RO 2008 1821).
 
 946.231.143.6
 
-Nom
+Mesures à l'encontre de la République d'Iran
 
-Commerce extérieur
+Nom
 
 Information d’identification
 
@@ -439,12 +525,9 @@ Production and development of cruise
 missiles. Responsible for naval missiles
 including cruise missiles
 
-18 Bank Sepah and Bank Sepah
-International
-
-Bank Sepah provides support for AIO and
+18 Bank Sepah and Bank Sepah Inter- Bank Sepah provides support for AIO and
+national
 subordinates, including SHIG and SBIG
-
 19 Sanam Industrial Group
 
 Subordinate to AIO, which has purchased
@@ -460,10 +543,11 @@ equipment
 21 Qods Aeronautics Industries
 
 Produces unmanned aerial vehicles
-(UAVs), parachutes, paragliders, paramotors, etc. Iranian Revolutionary Guard
-Corps (IRGC) has boasted of using these
-products as part of its asymmetric warfare
-doctrine
+(UAVs), parachutes, paragliders,
+paramotors, etc. Iranian Revolutionary
+Guard Corps (IRGC) has boasted of using
+these products as part of its asymmetric
+warfare doctrine
 
 22 Pars Aviation Services Company
 
@@ -476,7 +560,91 @@ Produces micro-lights which IRGC has
 claimed it is using as part of its asymmetric
 warfare doctrine
 
-8
+24 Abzar Boresh Kaveh Co.
+(BK Co.)
+
+Involved in the production of centrifuge
+components
+
+9
+
+946.231.143.6
+
+Nom
+
+Commerce extérieur
+
+Information d’identification
+
+25 Barzagani Tejarat Tavanmad
+Saccal companies
+
+Subsidiary of Saccal System companies.
+This company tried to purchase sensitive
+goods for an entity listed in resolution 1737
+(2006)
+
+26 Electro Sanam Company (E. S.
+Co./E. X. Co.)
+
+AIO front-company, involved in the
+ballistic missile programme
+
+27 Ettehad Technical Group
+
+AIO front-company, involved in the
+ballistic missile programme
+
+28 Industrial Factories of Precision
+(IFP) Machinery, aka
+Instrumentation Factories Plant
+
+Used by AIO for some acquisition attempts
+
+29 Jabber Ibn Hayan
+
+AEOI laboratory involved in fuel-cycle
+activities
+
+30 Joza Industrial Co.
+
+AIO front-company, involved in the
+ballistic missile programme
+
+31 Khorasan Metallurgy Industries
+
+Subsidiary of the Ammunition Industries
+Group (AMIG) which depends on DIO.
+Involved in the production of centrifuges
+components
+
+32 Niru Battery Manufacturing
+Company
+
+Subsidiary of the DIO. Its role is to manufacture power units for the Iranian military
+including missile systems
+
+33 Pishgam (Pioneer) Energy
+Industries
+
+Has participated in construction of the
+Uranium Conversion Facility at Esfahan
+
+34 Safety Equipment Procurement
+(SEP)
+
+AIO front-company, involved in the
+ballistic missile programme
+
+35 TAMAS Company
+
+Involved in enrichment-related activities.
+TAMAS is the overarching body, under
+which four subsidiaries have been established, including one for uranium extraction
+to concentration and another in charge of
+uranium processing, enrichment and waste.
+
+10
 
 946.231.143.6
 
@@ -535,7 +703,10 @@ centrifuges)
 
 6
 
-Hajinia Leilabadi Ali
+Hajinia
+Leilabadi
+
+Ali
 
 Director General of Mesbah Energy
 Company
@@ -620,7 +791,7 @@ Head of Esfahan NFRPC, which is part of
 the AEOI’s Nuclear Fuel Production and
 Procurement Company, which is involved
 in enrichment-related activities
-9
+11
 
 946.231.143.6
 
@@ -717,11 +888,109 @@ n/a
 General, IRGC officer, Deputy Interior
 Minister for Security Affairs
 
-10
+28 Moayyed Alai
+
+Amir
+
+Involved in managing the assembly and
+engineering of centrifuges
+
+29 Fedai Ashiani
+
+Mohammad
+
+Involved in the production of ammonium
+uranyl carbonate and management of the
+Natanz enrichment complex
+
+30 Rezaee Ashtiani Abbas
+
+A senior official at the AEOI Office of
+Exploration and Mining Affairs
+
+31 Bakhtiar
+
+Haleh
+
+Involved in the production of magnesium at
+a concentration of 99.9 %
+
+32 Behzad
+
+Morteza
+
+Involved in making centrifuge components
+
+12
+
+946.231.143.6
 
 Mesures à l'encontre de la République d'Iran
 
-946.231.143.6
+Nom
+
+Prénom
+
+Information d’identification
+
+33 Eslami
+
+Mohammad
+
+Dr., Head of Defence Industries Training
+and Research Institute
+
+34 Hosseini
+
+Seyyed Hussein AEOI official involved in the heavy water
+research reactor project at Arak
+
+35 Karimi Sabet
+
+M. Javad
+
+Head of Novin Energy Company, which is
+designated under resolution 1747 (2007)
+
+36 Mohajerani
+
+Hamid-Reza
+
+Involved in production management at the
+Uranium Conversion Facility (UCF) at
+Esfahan
+
+37 Naqdi
+
+Mohammad
+Reza
+
+Brigadier-General, former Deputy Chief of
+Armed Forces General Staff for Logistics
+and Industrial Research/Head of State AntiSmuggling Headquarters, engaged in
+efforts to get round the sanctions imposed
+by resolutions 1737 (2006) and 1747
+(2007)
+
+38 Nobari
+
+Houshang
+
+Involved in the management of the Natanz
+enrichment complex
+
+39 Rashidi
+
+Abbas
+
+Involved in enrichment work at Natanz
+
+40 Soleymani
+
+Ghasem
+
+Director of Uranium Mining Operations at
+the Saghand Uranium Mine
 
 Abréviations:
 AEOI
@@ -736,8 +1005,6 @@ PFEP
 PHRC
 SBIG
 SHIG
-aka
-n/a
 
 Atomic Energy Organisation of Iran
 Aerospace Industries Organisation
@@ -752,13 +1019,100 @@ Pilot Fuel Enrichment Plant
 Physics Research Centre
 Shahid Bagheri Industrial Group
 Shahid Hemmat Industrial Group
-also known as
-not available
 
-11
+13
 
 946.231.143.6
 
-12
+UCF
+aka
+n/a
+
+14
+
+Uranium Conversion Facility
+also known as
+not available
+
+Commerce extérieur
+
+946.231.143.6
+
+Mesures à l'encontre de la République d'Iran
+
+Annexe 422
+(art. 3b, al. 1)
+
+Personnes physiques visées par les mesures prévues à l’art. 3b
+
+1
+
+Nom
+
+Prénom
+
+Information d’identification
+
+Qannadi
+
+Mohammad
+
+AEOI Vice President for Research &
+Development
+
+2
+
+Asgarpour
+
+Behman
+
+Operational Manager (Arak)
+
+3
+
+Agha-Jani
+
+Dawood
+
+Head of the PFEP (Natanz)
+
+4
+
+Safdari
+
+Seyed Jaber
+
+Manager of the Natanz Enrichment
+Facilities
+
+5
+
+Rahimi
+
+Amir
+
+Head of Esfahan NFRPC, which is part of
+the AEOI’s Nuclear Fuel Production and
+Procurement Company, which is involved
+in enrichment-related activities
+
+Abréviations:
+AEOI
+NFRPC
+PFEP
+
+22
+
+Atomic Energy Organisation of Iran
+Nuclear Fuel Research and Production Centre
+Pilot Fuel Enrichment Plant
+
+Introduite par le ch. III de l'O du 23 avril 2008 (RO 2008 1821).
+
+15
+
+946.231.143.6
+
+16
 
 Commerce extérieur
