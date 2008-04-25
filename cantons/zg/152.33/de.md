@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.33"
 title: "Leitlinien zur Kommunikation"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/110005/de"
+version: "2008-04-26"
+source: "https://www.lexfind.ch/tolv/110006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20608"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Die externe Kommunikation
 GS 28, 233
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 152.33
 – ermöglicht den Medien eine sachgerechte Berichterstattung;
@@ -104,20 +104,23 @@ Sie ist für den Internetauftritt des Kantons zuständig.
 2.5 Ämter und Schulen
 Die Amts- und Schulleitungen sind zuständig für die Kommunikation in
 ihrem Entscheidungsbereich.
-2.6 Fachgruppe «Kommunikation»
+2.6 Fachgruppe «Kommunikation»1)
 Der Regierungsrat setzt eine Fachgruppe «Kommunikation» mit folgenden Aufgaben ein:
 a) Umsetzung und Controlling der Kommunikationsinstrumente auf Stufe
 Regierungsrat und Direktionen gemäss separatem Regierungsratsbeschluss;
-b) Feed-backs bei den Medienschaffenden einholen;
-c) Weiterentwicklung dieser Leitlinien;
-d) Unterstützung der Task-Force «Kommunikation» (unten Ziff. 2.7);
-e) weitere Aufgaben im Auftrage des Regierungsrates.
+b) Weiterentwicklung dieser Leitlinien;
+c) weitere Aufgaben im Auftrage des Regierungsrates.
 2.7 Task-Force «Kommunikation»
-Das zuständige Mitglied des Regierungsrates setzt bei wichtigen Ereignissen von nationalem oder internationalem Interesse, in die der Kanton involviert ist, eine Task-Force «Kommunikation» ein und leitet sie. Die Frau
-Landammann bzw. der Landammann werden darüber unverzüglich orientiert.
+Das zuständige Mitglied des Regierungsrates setzt bei wichtigen Ereignissen von nationalem oder internationalem Interesse, in die der Kanton involviert ist, eine Task-Force «Kommunikation» ein und leitet sie. Die
+Frau Landammann bzw. der Landammann werden darüber unverzüglich
+orientiert.
 Sofern mehrere Direktionen involviert sind, konstituiert diejenige Direktion die Task-Force, die thematisch schwergewichtsmässig involviert ist.
+1)
+
+Fassung gemäss Änderung vom 8. April 2008 (GS 29, 705); in Kraft am 26. April 2008.
+
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 152.33
 Die Einsetzung kann in dringenden Fällen auch durch die Frau Landammann bzw. den Landammann erfolgen.
@@ -176,7 +179,7 @@ keinen journalistischen Beitrag aus dem Kanton geliefert haben.
 4.3 Pflichten der Akkreditierten
 Die Akkreditierten beachten die Standesregeln der journalistischen Berufsorganisationen und die Sperrfristen.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 152.33
 5. Schlussbestimmungen
