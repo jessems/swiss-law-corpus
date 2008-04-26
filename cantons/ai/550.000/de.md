@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "550.000"
 title: "Polizeigesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1695/de"
+version: "2008-04-27"
+source: "https://www.lexfind.ch/tolv/1696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/669"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
 550.000
@@ -56,13 +56,13 @@ erforderlich ist.
 
 Sie dürfen nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
 
-1 Mit Revisionen vom 25. April 2004 und 30. April 2006.
+1 Mit Revisionen vom 25. April 2004 und 30. April 2006 und 27. April 2008.
 2 Ingress abgeändert durch LdsgB vom 30. April 2006.
 3 Ergänzt (Abs. 2) durch LdsgB vom 30. April 2006.
 
 b) Verhältnismässigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 550.000
 
@@ -126,7 +126,7 @@ Beseitigung von Störungen dient.
 1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
 
 550.000
@@ -190,7 +190,7 @@ Polizeiposten informiert und auf ihre Rechte hingewiesen werden.
 Anhaltung und
 Identitätsfeststellung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 550.000
 
@@ -247,26 +247,24 @@ Straftaten vom 4. Oktober 1991 (Opferhilfegesetz, OHG).
 
 Befragungen von Kindern und Jugendlichen sind nach Möglichkeit von besonders
 geschulten Polizeibeamten durchzuführen. In der Regel hat ein gesetzlicher Vertreter der Amtshandlung beizuwohnen.
-Art. 14
-Fesselung
 
-Eine Person, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten
-wird, darf mit Fesseln gesichert werden, wenn der Verdacht besteht, dass sie:
-a) Menschen angreifen, Widerstand leisten und/oder Sachen beschädigen wird;
 1 Ergänzt (Abs. 1) durch LdsgB vom 30. April 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
-
-b)
-c)
 
 550.000
 
-fliehen wird oder befreit werden soll;
-sich töten oder verletzen wird.
-Art. 14a 1
+Art. 14
+Eine Person, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten
+wird, darf mit Fesseln gesichert werden, wenn der Verdacht besteht, dass sie:
+a) Menschen angreifen, Widerstand leisten und/oder Sachen beschädigen wird;
+b) fliehen wird oder befreit werden soll;
+c) sich töten oder verletzen wird.
 
+Fesselung
+
+Art. 14a 1
 Die Kantonspolizei kann im Rahmen des Vollzuges von Ausweisungsverfügungen
 im Sinne des Bundesgesetzes über den Aufenthalt und die Niederlassung der Ausländer vom 26. März 1931 (ANAG) sowie der Asylgesetzgebung Zwangsmassnahmen, insbesondere Fesselung und Medikation, anwenden.
 
@@ -280,7 +278,7 @@ Erfassung, DNA-Analysen und weitere Unterlagen, die geeignet sind, einen sachlic
 
 Erkennungsdienstliche Unterlagen, Begriff
 
-Art. 16
+Art. 16 2
 Die Kantonspolizei kann erkennungsdienstliche Unterlagen beschaffen über:
 a) Personen, die zu einer unbedingten Freiheitsstrafe verurteilt wurden;
 b) Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder
@@ -293,32 +291,39 @@ e) Leichen, deren Identität nicht feststeht.
 
 Voraussetzungen
 
-Art. 17 2
+2
+
+Sie ist für die Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der
+Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung zuständig.
+Art. 17 3
 Ohne besondere Anordnung der Untersuchungsbehörde ist die Beschaffung erkennungsdienstlicher Unterlagen unzulässig über:
 a) Personen, die ausschliesslich wegen Widerhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958 verurteilt wurden;
-b) Kinder und Jugendliche im Sinne des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG).
+1 Eingefügt durch LdsgB vom 25. April 2004. Ergänzt durch LdsgB vom 30. April 2006.
+2 Eingefügt (Abs. 2) durch LdsgB vom 27. April 2008.
+3 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten von lit. b: 1. Januar 2007).
 
 Ausnahmen
 
-Art. 18 3
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
+
+550.000
+
+b)
+
+6
+
+Kinder und Jugendliche im Sinne des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (JStG).
+Art. 18 1
+
+Vernichtung erkennungsdienstlicher Unterlagen
+
 Unterlagen des Erkennungsdienstes werden vernichtet:
 a) von Amtes wegen, wenn sich nachträglich herausstellt, dass sie zu Unrecht
 beschafft worden sind;
 b) auf Antrag des Betroffenen, wenn keine zureichenden Gründe für die weitere
 Aufbewahrung bestehen. Über Begehren entscheidet das Departement.
-1 Eingefügt durch LdsgB vom 25. April 2004. Ergänzt durch LdsgB vom 30. April 2006.
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten von lit. b: 1. Januar 2007).
-3 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
-
-Vernichtung erkennungsdienstlicher Unterlagen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-550.000
-
-6
-
 Art. 19
+
 Schusswaffengebrauch
 
 1
@@ -348,26 +353,29 @@ Hilfeleistung
 
 Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit es nötig ist und die
 Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
+
+1 Abgeändert (lit. b) durch LdsgB vom 30. April 2006.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
+7
+
+550.000
+
 IV. Organisation und Dienstrecht
 
 Art. 21
-Organisation und
-Dienstrecht
-
 1
 
 Polizeibeamte legitimieren sich vor jeder Amtshandlung. Die Uniform gilt in der Regel als Ausweis.
+
+Organisation und
+Dienstrecht
+
 2
 
 Die Angehörigen der Kantonspolizei können zur Wohnsitznahme im Kanton oder in
 dessen Umgebung verpflichtet werden, wenn sie Polizei-, Bereitschafts-, Pikettoder Rettungsdienst zu leisten haben, der eine dauernde Anwesenheit im Kanton
 oder in dessen unmittelbarer Nähe erfordert.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-7
-
-550.000
-
 V. Weitere Bestimmungen
 
 Art. 22 1
@@ -422,6 +430,17 @@ Die Einsätze der Kantonspolizei sind grundsätzlich unentgeltlich.
 
 Kostenersatz für Einsätze der Kantonspolizei wird verlangt, wenn dieses oder ein
 anderes Gesetz es ausdrücklich vorsehen.
+1 Abgeändert (Abs. 1) und ergänzt (Abs. 4) durch LdsgB vom 30. April 2006.
+
+Kostenersatz,
+Gebühren
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
+
+550.000
+
+8
+
 3
 
 Kostenersatz wird insbesondere verlangt:
@@ -438,18 +457,6 @@ die Kosten entschieden wird.
 
 Die Kantonspolizei kann für weitere Dienstleistungen kostendeckende Gebühren
 bis zum Höchstbetrag von Fr. 5'000.— erheben.
-
-1 Abgeändert (Abs. 1) und ergänzt (Abs. 4) durch LdsgB vom 30. April 2006.
-
-Kostenersatz,
-Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-
-550.000
-
-8
-
 VI. Schlussbestimmungen
 
 Art. 26
