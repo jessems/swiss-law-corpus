@@ -3,36 +3,36 @@ jurisdiction: "AI"
 number: "211.000"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4926/de"
+version: "2008-04-27"
+source: "https://www.lexfind.ch/tolv/4930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1349"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
 211.000
 
 Einführungsgesetz
 zum
-Schweizerischen Zivilgesetzbuch (EG ZGB) 1
-vom 30. April 1911 2
+Schweizerischen Zivilgesetzbuch (EG ZGB)1
+vom 30. April 19112
 
 Erster Teil
 Zuständige Behörden und Verfahren
 A. Verwaltungsbehörden
-Art. 1 3
-Der Bezirkshauptmann * ist für folgende im Zivilgesetzbuch vorgesehenen Fälle die
+Art. 13
+Der Bezirkshauptmann* ist für folgende im Zivilgesetzbuch vorgesehenen Fälle die
 zuständige Amtsstelle:
 ZGB Art. 333 Vorkehrungen betreffend unmündige oder entmündigte, geisteskranke oder geistesschwache Hausgenossen;
 ZGB Art. 699 Das Betreten von Wald und Weide.
-Art. 2 4
+Art. 24
 Dem Bezirksrate kommen folgende im Schweizerischen Zivilgesetzbuch enthaltenen Obliegenheiten zu:
 ZGB Art. 694 Einräumung eines Notweges;
 ZGB Art. 708 Fassung von Quellen eines gemeinsamen Sammelgebietes;
 ZGB Art. 709 Benutzung von Quellen in Notfällen.
-Art. 2a 5
+Art. 2a5
 Die Kantonspolizei ist zuständig für:
 ZGB Art. 720a Abs. 2 Entgegennahme von Fundanzeigen.
 
@@ -40,13 +40,13 @@ ZGB Art. 720a Abs. 2 Entgegennahme von Fundanzeigen.
 2 Mit Revisionen vom 24. April 1949, 29. April 1951, 29. April 1962, 24. April 1966, 27. April 1969,
 26. April 1970, 29. April 1973, 30. April 1978, 29. April 1979, 26. April 1981, 28. April 1985, 26. April
 1987, 26. April 1992, 25. April 1993, 24. April 1994, 28. April 1996, 25. April 1999, 29. April 2001,
-27. April 2003, 25. April 2004, 24. April 2005 und 30. April 2006.
+27. April 2003, 25. April 2004, 24. April 2005, 30. April 2006 und 27. April 2008.
 3 Abgeändert durch LdsgB vom 27. April 2003.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 4 Abgeändert durch LdsgB vom 24. April 1949 und 27. April 2003.
 5 Eingefügt durch LdsgB vom 25. April 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -56,7 +56,7 @@ Art. 3
 Die durch dieses Gesetz dem Bezirksrate zugewiesenen Aufgaben können, besonders wo ein Augenschein an Ort und Stelle erforderlich ist, auch Spezialkommissionen übertragen werden.
 Art. 4
 Bezüglich der Zuständigkeit der Erbschaftsbehörde wird auf Art. 71–85 dieses Gesetzes verwiesen.
-Art. 5 1
+Art. 51
 1
 
 Der Vormundschaftsbehörde stehen ausser den in den Abschnitten «Vormundschaftsordnung» und «Fürsorgerische Freiheitsentziehung» dieses Gesetzes zugewiesenen Aufgaben folgende im ZGB enthaltenen Befugnisse zu:
@@ -83,10 +83,10 @@ Einräumung des Anspruchs auf persönlichen Verkehr.
 Der Grosse Rat kann über die Tragung der Kosten des Unterhaltes gemäss
 Art. 293 Abs. 1 ZGB und die Ausrichtung von Vorschüssen gemäss Art. 293 Abs. 2
 ZGB die nötigen Bestimmungen erlassen.
-Art. 6 2
+Art. 62
 Gegen Verfügungen und Beschlüsse der Bezirks-, Vormundschafts- und Erbschaftsbehörde kann innert der Frist von 10 Tagen nach Mitteilung des Entscheides
 Rekurs an die Standeskommission ergriffen werden.
-Art. 6a 3
+Art. 6a3
 Das Justiz-, Polizei- und Militärdepartement ist zuständig:
 1 Neue Fassung durch LdsgB vom 30. April 1978. Abgeändert (Abs. 1, 1. Satz) durch LdsgB vom 26
 April 1981. Aufgehoben (Abs. 1 Lemma 4) durch LdsgB vom 27. April 2003. Angefügt (Abs. 1 letztes
@@ -95,7 +95,7 @@ Lemma) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 3 Eingefügt durch LdsgB vom 29. April 2001. Ergänzt (Lemma 2) durch LdsgB vom 27. April 2003.
 Aufgehoben (Lemma 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
 
 ZGB
@@ -110,7 +110,7 @@ Aufbewahrung und Verwertung gefundener Sachen;
 Bewilligung und Aufsicht betreffend berufsmässige
 Ehe- und Partnerschaftsvermittlung von Personen
 oder an Personen aus dem Ausland.
-Art. 7 1
+Art. 71
 
 Der Standeskommission stehen folgende im ZGB enthaltenen Befugnisse zu:
 ZGB Art. 30
@@ -144,43 +144,49 @@ Zuständigkeiten bei Verfügungen auf einseitiges Begehren
 LdsgB vom 27. April 2003. Angefügt (letztes Lemma) durch LdsgB vom 30. April 2006 (Inkrafttreten:
 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 4
 
-Art. 8 - Art. 11 1
-Art. 12 2
+Art. 8 - Art. 111
+Art. 122
 1
 
-Das Kantonsgericht ist für folgende im ZGB vorgesehenen richterlichen Verfügungen bzw. Entscheide zuständig:
+Das Kantonsgericht ist für folgende im Zivilrecht vorgesehenen richterlichen Verfügungen bzw. Entscheide zuständig:
 a) als Abteilung
-ZGB Art. 269, 269a
-ZGB Art. 314
-
-Anfechtung der Adoption;
+ZGB
+Art. 269, 269a Anfechtung der Adoption;
+ZGB
+Art. 314
 Beschwerde bei Entziehung der elterlichen Sorge.
-
 b) als Kommission von 3 Richtern
-ZGB Art. 397d
+ZGB
+Art. 397d
 Beschwerde bei fürsorgerischer Freiheitsentziehung;
-ZGB Art. 368 ff.
+ZGB
+Art. 368 ff.
 Beschwerde gegen Rekursentscheide der Standeskommission betreffend Errichtung bzw. Weiterführung einer
 Vormundschaft;
-ZGB Art. 392 ff.
+ZGB
+Art. 392 ff.
 Beschwerde gegen Rekursentscheide der Standeskommission betreffend Errichtung bzw. Weiterführung einer
 Beistandschaft;
-ZGB Art. 395
+ZGB
+Art. 395
 Beschwerde gegen Rekursentscheide der Standeskommission betreffend Errichtung bzw. Weiterführung einer
 Beiratschaft.
 Beschwerde gegen Entscheide der Standeskommission in Zivilsachen.
+HRegV Art. 165
+
+Beschwerde gegen Verfügungen des Handelsregisteramtes.
+
 2
 
-Die Beschwerde gemäss Abs. 1 ist dem Gericht innert 30 Tagen seit der Eröffnung
-des Entscheides einzureichen, soweit das Bundesrecht oder dieses Gesetz keine
-anderen Vorschriften enthält. Dem Gericht steht die volle Kognitionsbefugnis zu.
-Neue Behauptungen und Beweismittel sind zulässig.
+Die Beschwerde gemäss Abs. 1 dieses Artikels ist dem Gericht innert 30 Tagen seit
+der Eröffnung des Entscheides einzureichen, soweit das Bundesrecht oder dieses
+Gesetz keine anderen Vorschriften enthält. Dem Gericht steht die volle Kognitionsbefugnis zu. Neue Behauptungen und Beweismittel sind zulässig.
 
 1 Abgeändert (Art. 8 und Art. 11) bzw. aufgehoben (Art. 9 und Art. 10) durch LdsgB vom 24. April 1949.
 Abgeändert (Art. 8 und Art. 11) durch LdsgB vom 29. April 1973. Neue Fassung (Art. 8 und Art. 11)
@@ -190,15 +196,15 @@ Art. 11) durch LdsgB vom 29. April 2001.
 30. April 1978, 26. April 1981 (vom Bundesrat genehmigt am 2. Juli 1981) und 26. April 1992 (vom
 Bundesrat genehmigt am 13. Mai 1992). Ergänzt durch LdsgB vom 25. April 1993 (vom Bundesrat
 genehmigt am 21. Juni 1993). Abgeändert (lit. b erster Satz) durch GOG vom 25. April 1999. Neue
-Fassung durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1 lit. a) und (Abs. 2 erster Satz) durch
-LdsgB vom 27. April 2003.
+Fassung durch LdsgB vom 29. April 2001. Abgeändert (Abs. 1 lit. a und Abs. 2 erster Satz) durch
+LdsgB vom 27. April 2003. Abgeändert durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
 
 211.000
 
-Art. 13 - Art. 18 1
+Art. 13 - Art. 181
 Art. 19
 In denjenigen Fällen, in welchen zur Ausführung der Bestimmungen des Zivilgesetzbuches und des kantonalen Einführungsgesetzes eine Amtsstelle oder Behörde
 nicht speziell bezeichnet ist, ist die Standeskommission berechtigt, in sinngemässer
@@ -209,14 +215,14 @@ Organisatorische Vorschriften und kantonales Zivilrecht
 I. Abschnitt
 Allgemeine Bestimmungen
 A. Öffentliche Beurkundung
-Art. 20 2
+Art. 202
 1
 
 Die öffentliche Beurkundung im Sinne des Schweizerischen Zivilgesetzbuches erfolgt durch den zuständigen Grundbuchverwalter oder durch von der Standeskommission zugelassene Urkundspersonen.
 2
 
 Die Voraussetzung für die Zulassung als Urkundsperson sowie die näheren Vorschriften über die Form und das Verfahren werden durch Verordnung geregelt.
-Art. 21 3
+Art. 213
 Kann eine Person nicht schreiben, so ist die Urkunde von der Urkundsperson in
 Gegenwart einer andern, des Schreibens kundigen Person vorzulesen; sie hat nach
 der Verlesung ihr Einverständnis mit dem Inhalt durch ein Kreuz zu erklären, welches der Zeuge und die Urkundsperson mit Unterschrift bestätigen müssen. Ist der
@@ -230,13 +236,13 @@ am 12. Mai 1987). Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (vom Bunde
 am 5. Juli 1994).
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 6
 
-Art. 22 1
+Art. 221
 Wenn eine Person die Sprache nicht kennt, in der die Urkunde abgefasst ist, so hat
 die Urkundsperson oder eine andere, beider Sprachen mächtige Person sie ihr zu
 übersetzen und in der Urkunde zu bezeugen, dass die Übersetzung gewissenhaft
@@ -246,21 +252,21 @@ Die Urkundsperson hat in Ausstand zu treten, wenn sie sich persönlich oder als
 Vertreter Dritter an der Beurkundung beteiligt, ferner, wenn sie mit einer der Parteien in auf- oder absteigender Linie, oder in der Seitenlinie bis und mit dem vierten
 Grad (Geschwisterkinder) im Sinne des Art. 20 und 21 ZGB verwandt oder verschwägert ist.
 B. Veröffentlichung
-Art. 24 2
+Art. 242
 Die durch das Zivilgesetzbuch vorgeschriebenen Veröffentlichungen erfolgen auf
 Kosten der Interessenten zweimal durch das von den zuständigen Behörden bezeichnete amtliche Publikationsorgan. Eine Publikation in andern Zeitungen ist in
 das Ermessen der Behörden gelegt.
 Art. 25
 In den Fällen der Art. 36, 555, 558, 582, 662 und 43 Schlusstitel des ZGB muss die
 Bekanntmachung dreimal nacheinander erfolgen.
-Art. 26 3
+Art. 263
 Die gesetzlich vorgeschriebene Bekanntmachung im Schweizerischen Handelsamtsblatt bleibt vorbehalten.
 
 1 Abgeändert durch LdsgB vom 27. April 2003.
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 7
 
 211.000
@@ -268,9 +274,9 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 II. Abschnitt
 Personenrecht
 A. Bürgerliche Ehrenfähigkeit
-Art. 27 1
+Art. 271
 B. Zivilstandswesen
-Art. 28 2
+Art. 282
 1
 
 Die Standeskommission ist die Aufsichtsbehörde für das Zivilstandswesen.
@@ -278,7 +284,7 @@ Die Standeskommission ist die Aufsichtsbehörde für das Zivilstandswesen.
 2
 
 Die bestehenden Verordnungen über das Zivilstandswesen und die Wahl der Zivilstandsbeamten bleiben vorbehalten. Dieselben können vom Grossen Rat innerhalb der Schranken des Bundesrechtes abgeändert werden (Art. 45 und 49 ZGB).
-Art. 29 3
+Art. 293
 Das Findelkind erhält das Bürgerrecht der Gemeinde, in der es gefunden wurde.
 C. Körperschaften des kantonalen Rechtes
 Art. 30
@@ -289,7 +295,7 @@ mit öffentlichen Wohlfahrtszwecken, wie Holz-, Gemeinmerks-, Hydranten-, Mendle
 Forren- und Riedkorporationen usw. können vom Grossen Rate als Körperschaften
 des öffentlichen Rechts erklärt werden. Gesuche sind, unter Einsendung der Statuten und Reglemente, an die Standeskommission zu richten und von dieser an den
 Grossen Rat zu bringen. Mit der Anerkennung durch den Grossen Rat erhalten diese Körperschaften die juristische Persönlichkeit, sowie die Rechtsverbindlichkeit der
-Statuten und Reglemente gegenüber den Korporationsmitgliedern (Art. 59 ZGB). 4
+Statuten und Reglemente gegenüber den Korporationsmitgliedern (Art. 59 ZGB).4
 2
 
 Eine Revision der Statuten bedarf jeweilen erneuter Genehmigung durch den Grossen Rat.
@@ -300,24 +306,24 @@ Eine Revision der Statuten bedarf jeweilen erneuter Genehmigung durch den Grosse
 4 Bestandesgarantie für altrechtliche Korporationen als Körperschaften (GrRB vom 23. November
 1914).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 8
 
-Art. 31 1
+Art. 311
 III. Abschnitt
 Familienrecht
 A. Güterrechtsregister
-Art. 32 2
+Art. 322
 Das Güterrechtsregister und die Verzeichnisse nach Art. 9 und Art. 10 Schlusstitel
 werden im inneren Landesteil durch das Grundbuchamt und im äusseren Landesteil
 durch die Bezirkskanzlei Oberegg zur Einsichtnahme aufbewahrt.
-Art. 33 3
-B. Kindesschutzmassnahmen 4
-Art. 34 - Art. 35 5
-Art. 36 6
+Art. 333
+B. Kindesschutzmassnahmen4
+Art. 34 - Art. 355
+Art. 366
 1
 
 Jedermann ist verpflichtet – insbesondere Mitglieder einer Behörde, Lehrer und
@@ -340,16 +346,16 @@ genehmigt am 12. Mai 1987). Aufgehoben durch LdsgB vom 27. April 2003.
 6 Abgeändert (Abs. 2) durch LdsgB vom 30. April 1978. Abgeändert (Abs. 1) durch LdsgB vom
 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 9
 
 211.000
 
-Art. 37 - Art. 38 1
+Art. 37 - Art. 381
 C. Heimstätten
-Art. 39 2
+Art. 392
 D. Vormundschafts-Ordnung
-Art. 40 3
+Art. 403
 1
 
 Das Vormundschaftswesen ist Sache des Kantons.
@@ -362,14 +368,14 @@ Der innere und der äussere Landesteil bilden je einen Vormundschaftskreis.
 
 Der Grosse Rat wählt für jeden Vormundschaftskreis eine Vormundschaftsbehörde,
 bestehend aus einem Präsidenten, vier Mitgliedern und zwei Ersatzmitgliedern.
-Art. 41 4
+Art. 414
 Aufsichtsbehörde in Vormundschaftssachen ist die Standeskommission.
-Art. 42 5
+Art. 425
 Die Vormundschaftsbehörde ordnet die Bevormundungen, ernennt den Vormund
 und besorgt die übrigen ihr durch das ZGB zugewiesenen, vormundschaftlichen
 Obliegenheiten (Art. 373 ff. ZGB). Sie ist ferner zuständig für Anordnung und Durchführung der Kindesschutzmassnahmen (Art. 307 - 317 ZGB) und für die Anordnung
 und Aufhebung der Beistandschaft (Art. 392 und 439 ZGB).
-Art. 43 6
+Art. 436
 Die Vormundschaftsbehörde besammelt sich, so oft es die Geschäfte erfordern, auf
 Anordnung ihres Präsidenten oder auf Verlangen von mindestens drei Mitgliedern.
 
@@ -382,19 +388,19 @@ April 1992. Aufgehoben (Art. 37) durch LdsgB vom 27. April 2003.
 5 Abgeändert durch LdsgB vom 30. April 1978 und 27. April 2003.
 6 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 10
 
-Art. 44 1
+Art. 441
 Der Präsident der Vormundschaftsbehörde ist von Amtes wegen oder auf gestellten
 Antrag hin verpflichtet, die bis zur Behandlung durch die Behörden notwendig erscheinenden Massnahmen anzuordnen. Der Präsident sorgt dafür, dass über seinerseits getroffene Verfügungen und eingegangene Anträge ein Protokoll geführt
 wird.
-Art. 45 2
+Art. 452
 Über die Verhandlungen der Vormundschaftsbehörde ist ein Protokoll und ein Register der Bevormundungsfälle sowie der bestellten Vormünder zu führen. Das Sekretariat der Vormundschaftsbehörden wird durch den Kanton gestellt.
-Art. 46 - Art. 48 3
+Art. 46 - Art. 483
 Art. 49
 1
 
@@ -404,7 +410,7 @@ durch beglaubigte Vertretung oder schriftlich beim Präsidenten der Vormundschaf
 
 Beruht das Begehren auf dem freien Entschluss der Person und liegen die gesetzlichen Voraussetzungen vor, so ordnet der Präsident die Bevormundung an, welche
 der Bestätigung durch die Behörde bedarf (Art. 372 ZGB).
-Art. 50 4
+Art. 504
 1
 
 Personen, die durch eine Verfügung oder einen Beschluss der Vormundschaftsbehörde betroffen werden, deren Verwandte sowie jedermann, der ein Interesse
@@ -421,22 +427,22 @@ einer Beiratschaft können von den Betroffenen, deren Verwandten sowie jedermann
 4 Neue Fassung durch LdsgB vom 26. April 1992. Abgeändert (Abs. 2) durch LdsgB vom 29. April
 2001. Aufgehoben (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 11
 
 211.000
 
-Art. 51 - Art. 55 1
+Art. 51 - Art. 551
 Art. 56
 Die Kosten des Verfahrens der Bevormundung bzw. Beistandschaft und der Entlassung aus derselben trägt der zu Bevormundende bzw. der Bevormundete.
 Art. 57
 Die Grundsätze über das Verfahren bei der Bevormundung finden entsprechende
 Anwendung bei der Aufhebung der Vormundschaft.
-Art. 58 2
+Art. 582
 Für die Beschränkung der Handlungsfähigkeit (Art. 395 ZGB) finden die Art. 42 bis
 Art. 50 dieses Gesetzes sinngemässe Anwendung.
-Art. 59 - Art. 61 3
-Art. 62 4
+Art. 59 - Art. 613
+Art. 624
 1
 
 Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind sofort in
@@ -444,12 +450,12 @@ die Waisenlade einzulegen (Art. 399 ZGB).
 2
 
 Über die Führung der Waisenlade erlässt der Grosse Rat ein Reglement.
-Art. 63 5
+Art. 635
 
 Bares Geld hat der Vormund, soweit er dessen nicht für den Bevormundeten bedarf,
 bei der Kantonalbank anzulegen.
-Art. 64 und Art. 65 6
-Art. 66 7
+Art. 64 und Art. 656
+Art. 667
 Durch eine Abordnung der Aufsichtsbehörde soll jährlich wenigstens einmal Durchsicht der Waisenlade vorgenommen, der Inhalt derselben mit den geführten Ver-
 
 1 Abgeändert (Art. 54) durch LdsgB vom 26. April 1992. Aufgehoben durch LdsgB vom 27. April 2003.
@@ -460,18 +466,18 @@ Durch eine Abordnung der Aufsichtsbehörde soll jährlich wenigstens einmal Durc
 6 Aufgehoben durch LdsgB vom 27. April 2003.
 7 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 12
 
 zeichnissen verglichen und über das Ergebnis der Regierung Bericht erstattet werden.
-Art. 67 1
+Art. 671
 Der Präsident der Vormundschaftsbehörde, unter Mitwirkung des Aktuars, nimmt die
 Prüfung im Sinne von Art. 413 Abs. 2 ZGB vor.
-Art. 68 - Art. 70 2
-E. Fürsorgerische Freiheitsentziehung 3
+Art. 68 - Art. 702
+E. Fürsorgerische Freiheitsentziehung3
 Art. 70a
 Zuständig für die Anordnung und die Aufhebung der fürsorgerischen Freiheitsentziehung gemäss Art. 397a ZGB ist die Vormundschaftsbehörde am Wohnsitz der
 betroffenen Person.
@@ -497,7 +503,7 @@ durch LdsgB vom 27. April 2003.
 3 Neu eingefügt (E. Fürsorgerische Freiheitsentziehung, Art. 70a - Art. 70n) durch LdsgB vom 26. April
 1981 (Vom Bundesrat genehmigt am 2. Juli 1981).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 13
 
 211.000
@@ -541,7 +547,7 @@ Eine freiwillig in eine Anstalt eingetretene Person kann nur dann gegen ihren Wi
 zurückbehalten werden, wenn die Vormundschaftsbehörde am Wohnsitz des Betroffenen die Freiheitsentziehung nachträglich im ordentlichen Verfahren angeordnet
 hat. Für die vorsorgliche Zurückbehaltung gilt Art. 70e sinngemäss.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -557,7 +563,7 @@ einer ihr nahestehenden Person sowie dem gesetzlichen Vertreter bei der Anstalts
 Die Vorschriften über das Verfahren bei der Anordnung der fürsorgerischen Freiheitsentziehung finden sinngemäss Anwendung.
 Art. 70i
 Nach Aufhebung der fürsorgerischen Freiheitsentziehung kann die Vormundschaftsbehörde am Wohnsitz für die betroffene Person eine ambulante Nachbehandlung oder die nötigen vormundschaftlichen Massnahmen anordnen.
-Art. 70k 1
+Art. 70k1
 1
 
 Gegen den Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt
@@ -584,7 +590,7 @@ Der Präsident der Rekursbehörde bestellt der betroffenen Person wenn nötig ei
 unentgeltlichen Rechtsbeistand.
 1 Abgeändert (Abs. 1) durch GOG vom 25. April 1999. Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 15
 
 211.000
@@ -596,7 +602,7 @@ Art. 328 und 329 ZGB und die Öffentlichkeit gemäss dem Gesetz betreffend das
 öffentliche Fürsorgewesen für die Kosten aufzukommen.
 IV. Abschnitt
 Erbrecht
-Art. 71 1
+Art. 711
 1
 
 Das Erbschaftswesen ist Sache des Kantons.
@@ -613,10 +619,10 @@ funktioniert, soweit nicht durch letzteres oder die nachstehenden Artikel etwas 
 4
 
 Das Sekretariat der Erbschaftsbehörden wird durch den Kanton gestellt.
-Art. 72 2
+Art. 722
 
 Als Schätzungsbehörde im Sinne von Art. 617 und Art. 618 ZGB amtet die Standeskommission, welche befugt ist, weitere Sachverständige beizuziehen.
-Art. 73 3
+Art. 733
 Bezüglich der Aufbewahrung von letztwilligen Verfügungen im Sinne von Artikel 504
 und 505 ZGB, der Erbschaftsprotokolle und der von der Erbschaftsbehörde in Verwahrung genommenen Wertsachen und Wertschriften gelten die gleichen Vorschriften, wie für die Vormundschaft (Art. 62 dieses Einführungsgesetzes).
 Art. 74
@@ -627,7 +633,7 @@ kann durch einen von der Vormundschaftsbehörde ernannten Vormund erfolgen.
 2 Abgeändert durch LdsgB vom 27. April 1969. Aufgehoben (Abs. 2) durch LdsgB vom 27. April 2003.
 3 Aufgehoben (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -639,21 +645,21 @@ der Behörde erfolgen.
 Art. 76
 Der Präsident der Erbschaftsbehörde ist von Amtes wegen oder auf gestelltes Parteibegehren hin befugt und verpflichtet, die notwendig erscheinenden vorsorglichen
 Massregeln anzuordnen.
-Art. 77 1
-Art. 78 2
+Art. 771
+Art. 782
 Der Präsident der Erbschaftsbehörde sorgt für Sicherung des Erbganges (Art. 551
 ZGB) und verfügt in den in Art. 553 und Art. 490 ZGB vorgesehenen Fällen unverzüglich die Aufnahme des Inventars.
-Art. 79 3
+Art. 793
 Art. 80
 Das Begehren um Aufnahme eines öffentlichen Inventars gemäss Art. 580 ZGB ist
 beim Präsidenten der Erbschaftsbehörde zu stellen. Die Bewilligung erfolgt durch
 die Standeskommission, welche die Veröffentlichung anordnet. Bis zur Übernahme
 der Erbschaft durch die Erben wird dieselbe durch die Erbschaftsbehörde verwaltet.
-Art. 81 4
+Art. 814
 Der Rechnungsruf ist in den amtlichen Publikationsorganen am Wohnsitz und der
 Heimat des Erblassers und, wo es notwendig erscheint, in weiteren Publikationsorganen, durch welche die mutmasslichen Gläubiger am ehesten Kenntnis erhalten
 können, zu veröffentlichen.
-Art. 82 5
+Art. 825
 Die amtliche Liquidation (Art. 593 ff. ZGB) erfolgt durch die Erbschaftsbehörde.
 1 Aufgehoben durch LdsgB vom 26. April 1987 (Inkraftsetzung: 1. Januar 1988; vom Bundesrat genehmigt am 12. Mai 1987).
 2 Aufgehoben (Abs. 2) durch LdsgB vom 27. April 2003.
@@ -662,7 +668,7 @@ durch LdsgB vom 27. April 2003.
 4 Neue Fassung durch LdsgB vom 27. April 2003.
 5 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 17
 
 211.000
@@ -672,14 +678,14 @@ Bei Erbteilungen gilt als Ausdruck des Ortsgebrauchs die Regel, dass die Waffen,
 Kleider und Kleinodien des Vaters und die sonstigen zu seinem persönlichen
 Gebrauch dienenden Gegenstände den Söhnen, dagegen die Kleider und Kleinodien der Mutter und die sonstigen zu ihrem persönlichen Gebrauch dienenden Gegenstände den Töchtern, unter billiger Anrechnung des Wertes zugewiesen werden
 (Art. 613 ZGB).
-Art. 84 1
-Art. 85 2
+Art. 841
+Art. 852
 Die Gebühren in Erbschaftssachen werden durch Verordnung des Grossen Rates
 festgesetzt.
 V. Abschnitt
 Sachenrecht
 A. Bestandteile und Zugehör
-Art. 86 3
+Art. 863
 1
 
 Alle auf einem Grundstück wachsenden Pflanzen und deren Früchte sind, solange
@@ -692,16 +698,16 @@ Als Zugehör zum Grundstück sind die vorhandenen und für das Grundstück besti
 2 Neue Fassung durch LdsgB vom 27. April 2003.
 3 Neue Fassung (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 18
 
-Art. 87 1
+Art. 871
 B. Nachbarrecht
 1. Bauten und Pflanzen
-Art. 88 2
+Art. 882
 1
 
 Gebäude dürfen ohne Zustimmung des Nachbarn auf neuen Baustellen nur in der
@@ -711,12 +717,12 @@ Entfernung von wenigstens drei Metern von der nachbarlichen Grenze erstellt werd
 Vorbehalten bleiben die Grunddienstbarkeiten, durch welche schon festgestellt ist,
 bis auf welche Entfernung von der nachbarlichen Grenze gebaut werden darf
 (Art. 686 ZGB) sowie abweichende Bestimmungen der Bau-, Feuer-, Gesundheitsund Strassengesetzgebung.
-Art. 89 - Art. 91 3
+Art. 89 - Art. 913
 Art. 92
 In einer gemeinschaftlichen Mauer dürfen Schornsteine, Feuerherde und andere
 Vertiefungen nur mit Einwilligung des Miteigentümers angebracht werden.
-Art. 93 4
-Art. 94 5
+Art. 934
+Art. 945
 1
 
 Das Ablagern von Holz, Heu, Streue, und dergleichen, sowie die Anbringung kleiner, nicht als bleibende Gebäude zu betrachtenden Hütten, Schöpfe und Behälter
@@ -733,7 +739,7 @@ BauG vom 28. April 1963. Aufgehoben (Art. 91) durch BauG vom 28. April 1985. Auf
 4 Aufgehoben durch LdsgB vom 27. April 2003.
 5 Neue Fassung (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 19
 
 211.000
@@ -742,7 +748,7 @@ Art. 95
 Das Übergreifen von Ästen und Wurzeln fruchttragender Bäume ist zu gestatten.
 Die in ein benachbartes Grundstück hinüberragenden Früchte gehören dem Eigentümer des Baumes. Das Einsammeln dieser Früchte soll jedoch so geschehen,
 dass dadurch der Nachbar nicht geschädigt wird.
-Art. 96 1
+Art. 961
 1
 
 Hochstämmige Bäume, die nicht zu den Obstbäumen gehören, dürfen nur in einer
@@ -755,7 +761,7 @@ Die Entfernung von Neuanpflanzungen von Wald beträgt gegenüber Eisenbahnen
 zwei Meter, gegenüber Wiesland sechs Meter, gegenüber Streueland und Weidboden drei Meter und gegenüber Waldboden zwei Meter. Gegenüber bestehenden
 Bauten sind die Vorschriften der Baugesetzgebung und gegenüber Strassen jene
 der Strassengesetzgebung einzuhalten.
-Art. 97 2
+Art. 972
 1
 
 Soweit die bauliche Wiederherstellung oder Reinigung eines Gebäudes die Betretung oder vorübergehende Benutzung des nachbarlichen Bodens unentbehrlich
@@ -778,13 +784,13 @@ ein ausreichender Weg unentgeltlich angewiesen wird.
 2003.
 2 Abgeändert (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 20
 
-Art. 99 1
+Art. 991
 1
 
 In dem gewöhnlichen Fusswegrecht ist das Recht enthalten, über das dienende
@@ -835,7 +841,7 @@ vom 11. November bis Ende Februar gestattet; bei späterer Benutzung desselben
 
 1 Aufgehoben (Abs. 3) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 21
 
 211.000
@@ -857,7 +863,7 @@ Bei Ausübung des Reistrechtes sind die bestehenden und nächstgelegenen Reistz�
 3
 
 Vorbehalten bleiben die besonderen Bestimmungen der Forstgesetzgebung.
-Art. 106 1
+Art. 1061
 
 1
 
@@ -875,7 +881,7 @@ oder über die Pflicht zum Unterhalt von Strassen, Wegen, Brücken und Stegen be
 
 Strittige Fahr- und Wegberechtigungen, deren Bestand auf den Zeitraum vor
 Inkraftreten des ZGB zurückgehen, werden im Zweifelsfalle als vorhanden betrachtet.
-Art. 107 2
+Art. 1072
 1
 
 Bei mangelhafter Instandhaltung der verschiedenen Wegrechte ist der Bezirksrat
@@ -889,7 +895,7 @@ Witterungsverhältnissen für die Offenhaltung der Kirchen- und Schulwege zu sor
 1 Neue Fassung (Abs. 1 und 4) durch LdsgB vom 27. April 2003.
 2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -906,22 +912,22 @@ In Fällen von allgemeinem Wassermangel oder in unverschuldeten Einzelfällen
 kann der Bezirksrat auch die erforderlichen Verfügungen zur Abhilfe treffen (Art. 709
 ZGB).
 3. Einfriedigungen
-Art. 109 1
+Art. 1091
 Wo Wiesflächen an Wiesflächen, Weideflächen an Weideflächen angrenzen, haben
 die Anstösser den nötigen Hag gemeinschaftlich und zu gleichen Teilen zu erstellen
 und zu unterhalten, sofern nicht etwas anderes vereinbart ist. Wer durch die Art der
 Benützung seines Grundstückes, z.B. Weiden von Vieh, eine Einfriedigung nötig
 macht, hat dieselbe zu erstellen (Eigentümer von Wies- oder Weideflächen gegenüber Wald- und Streueflächen) (Art. 697 ZGB).
-Art. 110 2
+Art. 1102
 Wo Weideflächen aneinander grenzen und einer der Eigentümer seinen Teil als
 Wies- oder Streuefläche benutzt, und ebenso in dem Falle, dass Wies- oder Streuefläche in Weidefläche verwandelt wird, haben die betreffenden Eigentümer den
 benötigten Hag noch drei Jahre gemeinschaftlich zu unterhalten. Nach Ablauf dieser
 Zeit ist derjenige, welcher seine Weidefläche in Wies- oder Streueflächen verwandelt hat, dieser Verpflichtung enthoben, ist aber gehalten, dem Nachbarn oder Anstösser einen unklagbaren Hag an die Hand zu geben.
-Art. 111 3
+Art. 1113
 Wo Weideflächen, welche an Wiesflächen grenzen, gleichfalls in Wies- oder Streueflächen verwandelt werden, hat der Eigentümer ebenfalls noch drei Jahre den Hag
 zu unterhalten; nach Ablauf dieser Zeit ist er dieser Verpflichtung zur Hälfte enthoben, ist aber verpflichtet, dem Anstösser einen unklagbaren Hag an die Hand zu
 geben.
-Art. 112 4
+Art. 1124
 Holz, das in einem die Grenze zwischen Gütern bildenden Hag aufgewachsen ist,
 gehört demjenigen, welcher den Hag unterhalten muss. Auf Verlangen des Anstössers muss aber solches im Hag aufgewachsenes Holz jederzeit entfernt werden.
 
@@ -930,7 +936,7 @@ gehört demjenigen, welcher den Hag unterhalten muss. Auf Verlangen des Anstöss
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Ergänzt durch BauG vom 28. April 1985 (Inkrafttreten: 17. März 1986).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 23
 
 211.000
@@ -938,7 +944,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 Vorbehalten bleiben durch Bestimmungen des öffentlichen Rechts geschützte Einzelbäume, Baumgruppen, Hecken und Ufergehölze.
 Art. 113
 In Wäldern gehört das auf der Markenlinie stehende Holz beiden Anstössern gemeinschaftlich.
-Art. 114 1
+Art. 1141
 1
 
 Neu zu erstellende, gewöhnliche Einfriedigungen dürfen, sofern sie nicht höher als
@@ -953,7 +959,7 @@ werden.
 4
 
 Vorbehalten bleiben abweichende Bestimmungen der Bau- und Strassengesetzgebung.
-Art. 115 2
+Art. 1152
 C. Heimatschutz
 Art. 116
 1
@@ -970,16 +976,16 @@ Ortschaftsbilder und Aussichtspunkte auf dem Wege der Zwangsenteignung, insbeson
 27. April 2003.
 2 Aufgehoben durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 24
 
 D. Bodenverbesserungen
-Art. 117 - Art. 131 1
+Art. 117 - Art. 1311
 E. Wasserrecht
-Art. 132 2
+Art. 1322
 1
 
 Die Ableitung von Wasser aus öffentlichen Gewässern überhaupt, sowie von Quellen ausser den betreffenden Bezirk oder ausser den Kanton ist an die Einwilligung
@@ -989,7 +995,7 @@ die Begutachtung des betreffenden Bezirksrates einzuholen.
 2
 
 Gegenüber dem Entscheid der Standeskommission kann innert 30 Tagen der Rekurs an den Grossen Rat eingelegt werden.
-Art. 133 3
+Art. 1333
 Die Standeskommission entscheidet im Sinne des BG über die Nutzbarmachung
 der Wasserkräfte
 a) über die Regelung des Verhältnisses der Nutzungsberechtigten untereinander,
@@ -1016,7 +1022,7 @@ Für Grenzgewässer bleiben die Rechte der angrenzenden Kantone vorbehalten.
 2 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 25
 
 211.000
@@ -1024,7 +1030,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 Art. 135
 Seen, Flüsse und Bäche sind öffentliche Gewässer und als solche mit Vorbehalt der
 hergebrachten Privatrechte und der in diesem Gesetz bezeichneten Beschränkungen Gemeingut.
-Art. 136 1
+Art. 1361
 1
 
 Der Unterhalt öffentlicher Gewässer, Materialentnahmen aus öffentlichen Gewässern sowie die Erstellung oder Änderung von Schutz- und anderen Bauten in oder
@@ -1044,7 +1050,7 @@ Vorbehalten bleiben die Fälle, wo für neue Wasserwerkanlagen staatliche Konzes
 Art. 138
 Die Benutzung des Wassers in Flüssen und Bächen zum Baden, Waschen, Schöpfen und Tränken usw. ist innert den Schranken polizeilicher Ordnung und, soweit es
 ohne Schädigung geschehen kann, jedermann gestattet.
-Art. 139 - Art. 144 2
+Art. 139 - Art. 1442
 Art. 145
 Die Regelung der Nutzbarmachung der Wasserkräfte aller Flüsse und Bäche steht,
 vorbehältlich der Bestimmungen des Bundes, dem Kantone zu.
@@ -1054,7 +1060,7 @@ gewährleistet. Vorbehalten bleiben die Einschränkungen der Bundesgesetzgebung.
 1 Abgeändert (Abs. 1) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
 2 Aufgehoben durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar 2002).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -1068,7 +1074,7 @@ Art. 148
 Für die Neuanlage von Wasserwerken und Stauweihern bei öffentlichen Gewässern, sowie für die Ableitung von Wasser aus solchen Gewässern, ist eine staatliche
 Bewilligung (Konzession) erforderlich, in welcher die Gebühren und die Bedingungen festgesetzt werden, unter denen die Erstellung der Anlage und die Verwertung
 und eventuelle Fortleitung der gewonnenen Kraft oder des Wassers gestattet wird.
-Art. 149 1
+Art. 1491
 1
 
 Ein Konzessionsgesuch ist mit den Plänen, Baubeschrieben und Berechnungen
@@ -1079,7 +1085,7 @@ der Standeskommission schriftlich anzubringen.
 2
 
 Privatrechtliche Einsprachen sind dem Vermittler zu überweisen.
-Art. 150 2
+Art. 1502
 
 Der Erteilung einer Konzession vorgängig hat die gütliche oder rechtliche Erledigung der privatrechtlichen Einsprachen zu erfolgen. Die Standeskommission entscheidet nach Erledigung dieser und nach Prüfung der übrigen Einsprachen über
 das Konzessionsgesuch. Wo die Anlage eines Wasserwerkes einen Stauweiher
@@ -1102,7 +1108,7 @@ ihm auszuführendes Werk vorzubehalten und die Konzession zu verweigern.
 1 Neue Fassung durch LdsgB vom 27. April 2003.
 2 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 27
 
 211.000
@@ -1140,11 +1146,11 @@ Rückkauf der Anlage oder den unentgeltlichen Heimfall derselben, sowie über di
 Beschränkung des Tarifes zugunsten der Kantonseinwohner in die Konzession aufzunehmen seien.
 Art. 156
 Bei Grenzgewässern ist die Verständigung mit den Nachbarkantonen vorbehalten.
-Art. 157 1
+Art. 1571
 Der Kanton ist berechtigt, bei Neuanlagen oder wesentlichen Erweiterungen schon
 bestehender Wasserwerke auf Kantonsgebiet einen jährlichen Wasserzins zu erheben. Wird Wasser aus dem Kanton fortgeleitet oder eine Stauanlage errichtet, wel1 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -1161,7 +1167,7 @@ Kraftübertragungen oder Wasserableitungen ohne Bewilligung der Standeskommissio
 2
 
 Die Standeskommission kann überdies Beseitigung der Anlage oder Änderung verlangen, oder solche auf Kosten der Fehlbaren vornehmen lassen.
-Art. 159 1
+Art. 1591
 1
 
 Konzessionsinhaber, welche den Bestimmungen der Konzession zuwiderhandeln,
@@ -1170,7 +1176,7 @@ Konzession entzogen werden.
 2
 
 Zivilrechtliche Ansprüche bleiben vorbehalten.
-Art. 160 2
+Art. 1602
 
 Bei mangelhaftem Unterhalte von Wasserwerken oder Schutzbauten ist die Standeskommission befugt, auf Kosten der Pflichtigen die nötigen Anordnungen zu treffen.
 Art. 161
@@ -1178,7 +1184,7 @@ Die bestehenden und die neuen Wasserrechtskonzessionen können, sofern sie
 dem Art. 56 des Schlusstitels ZGB entsprechen, als selbständige und dauernde
 Rechte in das Grundbuch eingetragen werden.
 F. Jagd und Fischerei
-Art. 162 3
+Art. 1623
 Das Betreten fremden Wies-, Streue- und Weidelandes und Waldes ist zur Ausübung der Jagd und Fischerei den Jagd- und Fischereiberechtigten gestattet, soweit
 dies ohne Schädigung des Grundeigentums geschehen kann. Für entstehenden
 Schaden ist voller Ersatz zu leisten.
@@ -1187,18 +1193,18 @@ Schaden ist voller Ersatz zu leisten.
 2 Abgeändert durch LdsgB vom 27. April 2003.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 29
 
 211.000
 
 G. Grundpfandrecht
-Art. 163 1
+Art. 1631
 Art. 164
 Die Verpfändung von öffentlichem Grund und Boden sowie Korporationsgütern ist
 untersagt, ausser, wenn zur Ausführung öffentlicher Werke der Grosse Rat eine
 besondere Bewilligung erteilt (Art. 796 ZGB).
-Art. 165 2
+Art. 1652
 1
 
 Die Vorschriften des ZGB betreffend die einseitige Ablösung von Grundpfandverschreibungen (Art. 828 bis Art. 830 ZGB) sind anwendbar.
@@ -1206,7 +1212,7 @@ Die Vorschriften des ZGB betreffend die einseitige Ablösung von Grundpfandversc
 
 Der Betrag der Ablösungssumme kann auf das Begehren sämtlicher Gläubiger
 durch amtliche Schätzung festgestellt werden (Art. 830 ZGB).
-Art. 166 3
+Art. 1663
 1
 
 Ein gesetzliches Grundpfandrecht, und zwar ohne Eintragung ins Grundbuch, besteht:
@@ -1226,20 +1232,20 @@ begründen (Art. 836 ZGB).
 2 Abgeändert durch LdsgB vom 27. April 2003.
 3 Neue Fassung (Abs. 1 lit. a und Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 30
 
-Art. 167 - Art. 171 1
-Art. 172 2
+Art. 167 - Art. 1711
+Art. 1722
 Der Grundbuchverwalter ist von Amtes wegen verpflichtet, von jeder Handänderung
 den Schuldbriefgläubigern auf ihre Kosten unverzüglich durch eingeschriebenen
 Brief Anzeige zu machen.
 H. Fahrnispfandrecht
 a) Sicherung der Spareinlagen
-Art. 173 - Art. 176 3
+Art. 173 - Art. 1763
 b) Viehverpfändung
 Art. 177
 1
@@ -1254,7 +1260,7 @@ Art. 178
 Die Viehverpfändung ohne Übertragung des Besitzes erfolgt durch Eintragung in ein
 vom Betreibungsamt geführtes Verschreibungsprotokoll.
 c) Pfandleihgewerbe
-Art. 179 4
+Art. 1794
 1
 
 Wer das Pfandleihgewerbe betreiben will, bedarf hierzu der Bewilligung der Standeskommission (Art. 907 ZGB).
@@ -1266,7 +1272,7 @@ Aufgehoben durch LdsgB vom 27. April 2003.
 1934. Aufgehoben (Art. 176) durch LdsgB vom 27. April 2003.
 4 Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 31
 
 211.000
@@ -1277,9 +1283,9 @@ Die Bewilligung darf an öffentliche und gemeinnützige Anstalten oder an solche
 Personen erteilt werden, welche sich über einen unbescholtenen Leumund ausweisen und die nötigen finanziellen Garantien bieten. Die Standeskommission kann
 eine Kontrolle über das Pfandleihgewerbe anordnen und weitere Vorschriften aufstellen.
 d) Pfandbriefe
-Art. 180 1
+Art. 1801
 J. Grundbuch
-Art. 181 2
+Art. 1812
 1
 
 Der innere und der äussere Landesteil bilden je einen Grundbuchkreis.
@@ -1287,7 +1293,7 @@ Der innere und der äussere Landesteil bilden je einen Grundbuchkreis.
 2
 
 Die Kosten der Grundbuchführung trägt der Kanton.
-Art. 182 3
+Art. 1823
 
 1
 
@@ -1296,11 +1302,11 @@ Standeskommission.
 2
 
 Im äusseren Landesteil erfolgen die Anstellungen im Sinne von Abs. 1 dieses Artikels auf Vorschlag des Bezirksrates Oberegg.
-Art. 183 4
+Art. 1834
 1
 
 Die Standeskommission übt die Aufsicht über die Grundbuchämter aus.
-Art. 183a 5
+Art. 183a5
 
 Für Beschwerden in Grundbuchsachen gelten das Verwaltungsverfahrensgesetz
 vom 30. April 2000 (VerwVG) und das Verwaltungsgerichtsgesetz vom 25. April
@@ -1315,13 +1321,13 @@ April 2005 (Inkrafttreten: 31. Oktober 2005).
 5 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 32
 
-Art. 183b 1
+Art. 183b1
 1
 
 Die Gebühren für Beurkundungen und für Eintragungen in das Grundbuch werden
@@ -1330,12 +1336,7 @@ durch den Grossen Rat festgelegt.
 
 Die Gebühren werden nach Aufwand oder im Verhältnis zum Handänderungswert
 bzw. zur Pfandsumme des zu Grunde liegenden Rechtsgeschäftes erhoben. Werden die Gebühren nach Aufwand erhoben, betragen sie Fr. 10.-- bis Fr. 5'000.---.
-Bei der verhältnismässigen Gebührenerhebung betragen sie 2 Promille des Handänderungswertes bzw. der Pfandsumme, jedoch mindestens Fr. 100.-3
-
-Für Rechtsgeschäfte wie Eintragung einer Handänderung infolge Erbgang oder
-Ersitzung sowie Erbteilung, Änderungen an Grundpfandrechten, Vor- und Anmerkungen, Löschung von Grundpfandrechten, Dienstbarkeiten oder Grundlasten etc.
-können die Minimalgebühren gemäss Abs. 2 dieses Artikels tiefer gesetzt werden.
-Art. 183c 2
+Bei der verhältnismässigen Gebührenerhebung betragen sie 2 Promille des Handänderungswertes bzw. der Pfandsumme, jedoch mindestens Fr. 100.-Art. 183c2
 Der Grosse Rat erlässt die für die Grundbuchführung notwendigen Ausführungsbestimmungen, welche insbesondere die Einführung des Eidg. Grundbuches, die laufende Grundbuchführung und die Grundbuchorganisation sowie die kantonalen
 Grundbuchformen zu regeln haben.
 
@@ -1343,20 +1344,20 @@ Grundbuchformen zu regeln haben.
 2 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 33
 
 211.000
 
-Art. 184 und Art. 185 1
+Art. 184 und Art. 1851
 VI. Abschnitt
 Obligationenrecht
 A. Massnahmen gegen Güterschlächterei
-Art. 186 2
+Art. 1862
 B. Viehhandel
-Art. 187 3
+Art. 1873
 C. Versteigerungen
-Art. 188 4
+Art. 1884
 1
 
 Grundstück- und Zeddel-Versteigerungen müssen mindestens acht Tage vor ihrer
@@ -1380,7 +1381,7 @@ Protokoll aufzunehmen und ebenfalls, sofern nichts anderes in den Gantbedingun1 
 3 Aufgehoben durch LdsgB vom 27. April 2003.
 4 Abgeändert (Abs. 1, zweiter Satz) durch LdsgB vom 24. April 1994.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
@@ -1408,8 +1409,8 @@ zu ahnden.
 Dritter Teil
 Übergangsbestimmungen
 A. Eheliches Güterrecht
-Art. 194 1
-Art. 194a 2
+Art. 1941
+Art. 194a2
 Die Gläubiger eines Ehegatten, der auch nach Inkrafttreten des Bundesgesetzes
 vom 5. Oktober 1984 unter dem Güterstand der Güterverbindung lebt, können beim
 Bezirksgerichtspräsidenten die Anordnung der Gütertrennung verlangen, wenn sie
@@ -1419,16 +1420,16 @@ gekommen sind (Art. 115, 149 SchKG).
 1 Neue Fassung durch LdsgB vom 26. April 1987. Aufgehoben durch LdsgB vom 27. April 2003.
 2 Eingefügt durch LdsgB vom 26. April 1987.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 35
 
 211.000
 
-Art. 194b 1
+Art. 194b1
 Die Ehefrau, die auch nach Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984
 unter dem Güterstand der Güterverbindung lebt, kann beim Bezirksgerichtspräsidenten die Anordnung der Sicherstellung ihres eingebrachten Gutes verlangen,
 wenn der Ehemann eine solche verweigert.
-Art. 194c 2
+Art. 194c2
 1
 
 Lebt ein überlebender Ehegatte mit den gemeinsamen Kindern auch nach Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 unter einer fortgesetzten Gütergemeinschaft, so können die Gläubiger, die bei der Beitreibung auf Pfändung gegen
@@ -1438,14 +1439,14 @@ den Ehegatten oder gegen eines der Kinder zu Verlust gekommen sind, beim Bezirks
 Wird diese Aufhebung von den Gläubigern eines Kindes gefordert, so können die
 übrigen Beteiligten verlangen, dass es ausscheide.
 B. Grundpfandrecht
-Art. 195 3
-Art. 196 4
+Art. 1953
+Art. 1964
 Die zurzeit des Inkrafttretens des ZGB bestehenden Grundpfandtitel bleiben in Kraft
 gemäss den Bestimmungen des Gesetzes über Verpfändung von Liegenschaften
 vom 27. April 1884, sowie der Erläuterung desselben Gesetzes vom 11. März 1897
 (Art. 22 Schlusstitel ZGB).
-Art. 197 5
-Art. 198 6
+Art. 1975
+Art. 1986
 Die Kosten der Umwandlung und Neuausfertigung von Pfandtiteln tragen Gläubiger
 und Schuldner gemeinsam und zu gleichen Teilen.
 
@@ -1456,25 +1457,25 @@ und Schuldner gemeinsam und zu gleichen Teilen.
 5 Aufgehoben durch LdsgB vom 27. April 1969.
 6 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 211.000
 
 36
 
-Art. 199 1
+Art. 1991
 C. Grundbuchrecht
-Art. 200 2
+Art. 2002
 Bis zum Inkrafttreten des Eidg. Grundbuches gilt das kantonale Grundbuch, bestehend aus Servituten, Handänderungs- und Pfandprotokoll, Tagebuch und Belegen
 (Art. 48 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember
 1907).
 Art. 201
 Der Grosse Rat ist ermächtigt, auch vor Einführung des Grundbuches die Eintragung der Grunddienstbarkeiten sukzessive für die einzelnen Bezirke oder Teile derselben anzuordnen.
-Art. 202 3
+Art. 2023
 1
 
 Der Grosse Rat kann anordnen, dass das Grundbuch über die elektronischer Datenverarbeitung geführt wird. Die technischen Einzelheiten regelt er in einer Verordnung und legt im Rahmen der bundesrechtlichen Vorschriften die Zugriffsberechtigung fest.
-Art. 202a 4
+Art. 202a4
 1
 
 Für Alpen und Weiden, die Eigentum
@@ -1501,7 +1502,7 @@ Mai 2005).
 4 Eingefügt durch LdsgB vom 24. April 2005 (Inkrafttreten: 31. Oktober 2005; vom Eidg. Justiz- und
 Polizeidepartement genehmigt am 19. Mai 2005).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 37
 
 211.000
@@ -1509,11 +1510,11 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 3
 
 Über die Einrichtung und Führung des Alpregisters erlässt der Grosse Rat die erforderlichen Bestimmungen.
-Art. 203 - Art. 208 1
+Art. 203 - Art. 2081
 D. Aufhebung des kantonalen Rechtes
-Art. 209 2
-E. Schlussbestimmung 3
-Art. 210 4
+Art. 2092
+E. Schlussbestimmung3
+Art. 2104
 Dieses Gesetz tritt mit dem 1. Januar 1912 in Rechtskraft.
 
 1 Aufgehoben (Art. 205 und Art. 207) durch LdsgB vom 27. April 2003. Aufgehoben (Art. 203, Art. 204,
