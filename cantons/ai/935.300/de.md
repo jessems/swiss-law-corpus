@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "935.300"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3641/de"
+version: "2008-04-27"
+source: "https://www.lexfind.ch/tolv/3645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1084"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
 935.300
@@ -18,12 +18,12 @@ Gesetz
 über das Gastgewerbe und den Handel
 mit alkoholischen Getränken
 (Gastgewerbegesetz, GaG)
-vom 24. April 1994 1
+vom 24. April 19941
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 gestützt auf Art. 41a und Art. 57 des Bundesgesetzes über die gebrannten Wasser
 vom 21. Juni 1932 (Alkoholgesetz) sowie Art. 20 Abs. 1 der Kantonsverfassung vom
-24. Wintermonat 1872, 2
+24. Wintermonat 1872,2
 beschliesst:
 
 l. Allgemeine Bestimmungen
@@ -34,7 +34,7 @@ Aufrechterhaltung von Ruhe und Ordnung in bezug auf das Gastgewerbe.
 
 Zweck
 
-Art. 2 3
+Art. 23
 Die behördliche Kontrolle über das Gastgewerbe und den Handel mit alkoholischen
 Getränken wird unter der Oberaufsicht der Standeskommission sowie des Justiz-,
 Polizei- und Militärdepartementes durch den Bezirksrat, dessen Beauftragte, die
@@ -42,7 +42,7 @@ Organe der Lebensmittelkontrolle und die Kantonspolizei ausgeübt.
 
 Zuständige Organe
 
-Art. 3 4
+Art. 34
 1
 
 Die Bestimmungen über das Gastgewerbe finden Anwendung auf:
@@ -50,14 +50,14 @@ a) die entgeltliche Beherbergung von Dritten;
 b) die entgeltliche Abgabe von Speisen und Getränken zum Genuss an Ort und
 Stelle;
 c) das entgeltliche sowie das regelmässige unentgeltliche Überlassen von Räumlichkeiten oder Flächen im Freien zum Genuss von Speisen und Getränken oder zum vorübergehenden Aufenthalt.
-1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24. April 2005 und 30. April 2006.
+1 Mit Revisionen vom 28. April 1996, 30. April 2000, 24. April 2005, 30. April 2006 und 27. April 2008.
 2 Ingress abgeändert durch LdsgB vom 24. April 2005.
 3 Abgeändert durch LdsgB vom 28. April 1996 (Inkrafttreten: 1. Januar 1997) und 24. April 2005.
 4 Marginalie abgeändert durch LdsgB vom 24. April 2005.
 
 Gastgewerbe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
@@ -68,7 +68,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2007
 Die Bestimmungen sind auch dann anwendbar, wenn kein Gewinn erzielt wird oder
 wenn sich die gastgewerbliche Tätigkeit an einen beschränkten Kreis von Personen
 richtet.
-Art. 4 1
+Art. 41
 Ausnahmen
 
 Von den Bestimmungen über das Gastgewerbe sind unter Vorbehalt des Alkoholgesetzes ausgenommen:
@@ -86,13 +86,13 @@ f) Pensionen mit weniger als sechs Pensionären;
 g) Alphütten für die Abgabe von Milchprodukten und für die Übernachtung in Massenlagern von weniger als zehn Personen;
 h) Nahrungs- und Genussmittelbetrieben für die unentgeltliche Abgabe von Speisen und Getränken;
 i) die unentgeltliche Abgabe von Speisen und Getränken an Tagungen, Vernissagen und dgl.
-Art. 5 2
+Art. 52
 
 Handel mit alkoholischen Getränken
 
 Handel mit alkoholischen Getränken zu Trinkzwecken betreibt, wer solche verkauft,
 vermittelt oder auf andere Weise gegen Entgelt abgibt.
-Art. 6 3
+Art. 63
 Art. 7
 
 Patent- und Bewilligungspflicht
@@ -106,12 +106,12 @@ dieses Gesetzes.
 3 Aufgehoben durch LdsgB vom 24. April 2005.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
 
 935.300
 
-Art. 8 1
+Art. 81
 1
 
 Patente und Bewilligungen lauten auf den Betriebsführer und sind nicht übertragbar.
@@ -176,7 +176,7 @@ Das Patent für einen Wirtschaftsbetrieb berechtigt, Speisen und Getränke zum G
 
 Wirtschaftsbetriebe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
@@ -188,7 +188,7 @@ Dancingbetriebe
 Das Patent für einen Dacingbetrieb berechtigt, Speisen und Getränke zum Genuss
 an Ort und Stelle sowie über die Gasse abzugeben und den Betrieb als Unterhaltungslokal (Dancing oder Discothek) zu führen.
 B. Bewilligungspflichtige Betriebe
-Art. 14 1
+Art. 141
 
 Bewilligungsarten
 
@@ -228,7 +228,7 @@ wenn dieser nicht anwesend ist. Der Bezirksrat ist berechtigt, vom Veranstalter 
 
 1 Abgeändert durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
 
 935.300
@@ -262,7 +262,7 @@ Kioskwirtschaften
 2
 
 Der Bezirksrat kann das Anbringen von Sitzgelegenheiten in Ausnahmefällen gestatten.
-Art. 20 1
+Art. 201
 1
 
 Die Bewilligung für eine Alphütte mit einfachen Übernachtungsmöglichkeiten oder
@@ -278,7 +278,7 @@ Alphütten mit
 einfachen Übernachtungsmöglichkeiten
 und Massenlager
 
-Art. 21 2
+Art. 212
 1
 
 Die Bewilligung für Getränke- und Speiseautomaten, welche jedermann zugänglich
@@ -301,7 +301,7 @@ Verfügung zu stellen.
 
 Campingplätze
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
@@ -333,7 +333,7 @@ bewilligt werden, wenn die Gründe beseitigt sind, die zum Patententzug geführt
 
 Der Abs. 1 dieses Artikels gilt auch für bewilligungspflichtige Betriebe.
 E. Erteilung und Entzug der Patente und Bewilligungen
-Art. 26 1
+Art. 261
 
 Persönliche Voraussetzungen
 
@@ -358,7 +358,7 @@ einem Dritten, dem das Patent für seine Person verweigert werden müsste, vorge
 
 1 Ergänzt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 7
 
 935.300
@@ -392,7 +392,7 @@ d) Entzug.
 
 Erlöschen
 
-Art. 30 1
+Art. 301
 1
 
 Stirbt der Patent- oder Bewilligungsinhaber, so haben die Erben das Recht, den
@@ -412,13 +412,13 @@ Für eingetragene Partner ist Abs. 2 dieses Artikels sinngemäss anwendbar.
 
 Recht der Erben
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
 8
 
-Art. 31 1
+Art. 311
 Entzug des Patentes oder der
 Bewilligung
 
@@ -466,7 +466,7 @@ anerkannt, wenn ihre Bedingungen denjenigen des Kantons Appenzell I. Rh. entspre
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 9
 
 935.300
@@ -508,7 +508,7 @@ Lärmimmissionen
 Der Inhaber eines patent- oder bewilligungspflichtigen Betriebes, bei welchem wegen Lärm oder Unfug wiederholt eingeschritten werden musste, kann nach vorheriger schriftlicher Androhung durch den örtlich zuständigen Bezirksrat verpflichtet
 werden, den ganzen Betrieb vorübergehend zu bestimmten Stunden oder einzelne
 Betriebsteile vorübergehend oder gänzlich stillzulegen. Vorbehalten bleibt die Anordnung baulicher oder betrieblicher Auflagen.
-Art. 36 1
+Art. 361
 1
 
 Die Räume, Einrichtungen und Zugänge der patent- und bewilligungspflichtigen
@@ -523,7 +523,7 @@ Die Einzelheiten regelt der Grosse Rat.
 
 Bauliche Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
@@ -544,7 +544,7 @@ a) offensichtlich Betrunkene;
 b) Jugendliche, die das 16. Altersjahr noch nicht vollendet haben;
 c) Personen, die dem Patent- oder Bewilligungsinhaber oder seinem Personal als
 geisteskrank, trunk- oder drogensüchtig bekannt sind.
-Art. 39 1
+Art. 391
 
 Jugendschutz
 
@@ -561,7 +561,7 @@ ohne Begleitung Erziehungsberechtigter untersagt.
 3
 
 Ausnahmen werden durch den Grossen Rat geregelt.
-Art. 40 2
+Art. 402
 
 Gästekontrolle
 
@@ -591,7 +591,7 @@ Getränke, Beherbergungen und anderer Leistungen in geeigneter Weise den Gästen
 1 Abgeändert (Abs. 1 und 3) durch LdsgB vom 24. April 2005.
 2 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 11
 
 935.300
@@ -605,24 +605,20 @@ Dem Patent- oder Bewilligungsinhaber und seinen Familienangehörigen sowie seine
 
 Animierverbot
 
-Art. 43 1
+Art. 431
 Die zeitliche Beschränkung und die besonderen feuer-, gesundheits-, wirtschaftsund sittenpolizeilichen Auflagen für die Anbringung von Dekorationen werden durch
 den Grossen Rat geregelt.
 
 Dekorationen
 
-Art. 44 2
-1
-
-Spiele und Wetten mit übermässigem Einsatz sind untersagt. Strafbar sind nicht
-nur die Gäste, welche sich der Übertretung schuldig machen, sondern auch der Patent- oder Bewilligungsinhaber. Im übrigen bleiben die Bestimmungen über Lotterieund Spielbankengesetzgebung vorbehalten.
+Art. 442
+Spiele und Wetten mit übermässigem Einsatz sind untersagt. Strafbar sind nicht nur
+die Gäste, welche sich der Übertretung schuldig machen, sondern auch der Patentoder Bewilligungsinhaber. Im übrigen bleiben die Bestimmungen über Lotterie- und
+Spielbankengesetzgebung vorbehalten.
 
 Spiel und Wette
 
-2
-
-Für Spielautomaten sind die kantonale Verordnung und die dazugehörenden Ausführungsbestimmungen massgebend.
-Art. 45 3
+Art. 453
 1
 
 Das Tanzen ist in allen Gastgewerbebetrieben gemäss Art. 10 Abs. 1 und Art. 14
@@ -645,18 +641,19 @@ der Standeskommission. Darbietungen, die gegen die guten Sitten verstossen, sind
 verboten.
 
 1 Abgeändert durch LdsgB vom 24. April 2005.
-2 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
+2 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005. Aufgehoben (Abs. 2) durch Gesetz über das
+Geldspiel in öffentlichen Lokalen (SpG; 935.550) vom 27. April 2008.
 3 Abgeändert (Abs. 3 zweiter Satz) durch LdsgB vom 24. April 2005.
 
 Tanz und Unterhaltung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
 12
 
-Art. 46 1
+Art. 461
 Öffnungszeiten
 und Polizeistunde
 
@@ -686,7 +683,7 @@ Die Öffnungszeiten von bewilligungspflichtigen Betrieben werden durch den Bezir
 Über weitere Ausnahmen der Polizeistunde beschliesst der Grosse Rat.
 III. Handel mit alkoholischen Getränken
 A. Patentpflicht
-Art. 47 2
+Art. 472
 
 Patentarten
 
@@ -715,7 +712,7 @@ Führung des Betriebes bieten. Zudem hat er sich über die erforderlichen Kenntn
 1 Abgeändert (Abs. 6) durch LdsgB vom 24. April 2005.
 2 Neue Fassung durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 13
 
 935.300
@@ -731,13 +728,13 @@ steht.
 
 Von der Patenterteilung ausgeschlossen sind Personen, die einen patent- oder
 bewilligungspflichtigen alkoholfreien Gastgewerbebetrieb führen.
-Art. 49 1
+Art. 491
 Für das Verfahren, die Dauer, das Erlöschen und den Entzug der Patente der Kategorie A und B gelten sinngemäss die Bestimmungen für das Gastgewerbe.
 C. Wirtschaftspolizeiliche Bestimmungen
 
 Verfahren, Patentdauer, Erlöschen und Entzug
 
-Art. 50 2
+Art. 502
 1
 
 Der Handel mit alkoholischen Getränken im Sinne von Art. 47 dieses Gesetzes ist
@@ -769,7 +766,7 @@ durch Automaten.
 
 Alkoholverkaufsverbot
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 935.300
 
@@ -782,7 +779,7 @@ Kontrolle
 Die zuständigen Organe, gemäss Art. 2 dieses Gesetzes, sind befugt, die Verkaufsstellen und die dazugehörenden Räumlichkeiten zu kontrollieren. Es ist ihnen jederzeit Zutritt zu gewähren.
 IV. Patentgebühren
 
-Art. 53 1
+Art. 531
 Grundsatz
 
 1
@@ -807,7 +804,7 @@ ausserordentliche Kontrollen kann die dafür zuständige Behörde eine Gebühr b
 Teuerungsbedingte Anpassungen innerhalb dieses Gebührenrahmens sind zulässig.
 V. Strafbestimmungen
 
-Art. 54 2
+Art. 542
 a) durch den
 Betriebsführer
 
@@ -820,8 +817,8 @@ Gesetzes betreibt oder betreiben lässt,
 wer die ihm durch Patent oder Bewilligung erteilten Befugnisse überschreitet,
 wer als Patent- oder Bewilligungsinhaber in seinem Betrieb Verstösse gegen Ruhe
 und Ordnung sowie die guten Sitten duldet oder begünstigt,
-wer Spiele und Wetten mit übermässigem Einsatz in seinem Betrieb duldet, wird mit
-Busse bestraft.
+wer Spiele und Wetten mit übermässigem Einsatz in seinem Betrieb duldet,
+wird mit Busse bestraft.
 
 b) durch den
 Gast
@@ -833,7 +830,7 @@ Personals zur Ruhe und Ordnung oder zum Verlassen der Lokalitäten widersetzt,
 1 Abgeändert (Abs. 2) durch LdsgB vom 24. April 2005.
 2 Abgeändert durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 15
 
 935.300
@@ -858,20 +855,20 @@ kantonalen Strafprozessordnung.
 
 Strafverfolgung
 
-Art. 57 1
+Art. 571
 Die vom Bezirksrat eingezogenen bzw. verhängten Bussen fallen in die Bezirkskasse; alle übrigen, von der Staatsanwaltschaft ausgefällten Bussen, in die Staatskasse.
 
 Bussenkassen
 
-Art. 58 2
-VI. Ausführungsbestimmungen und Inkrafttreten 3
+Art. 582
+VI. Ausführungsbestimmungen und Inkrafttreten3
 
 Art. 59
 Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
 Ausführungsbestimmungen
 
-Art. 60 4
+Art. 604
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
 1 Abgeändert durch LdsgB vom 24. April 2005.
