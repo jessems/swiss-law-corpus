@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2007-04-29"
-source: "https://www.lexfind.ch/tolv/2527/de"
+version: "2008-04-27"
+source: "https://www.lexfind.ch/tolv/2531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
 173.000
@@ -50,12 +50,12 @@ Die Bezirke bilden zwei Gerichtskreise:
 Gerichtskreis Appenzell.
 2. Der Bezirk Oberegg bildet den Gerichtskreis Oberegg.
 
-1 Mit Revisionen vom 29. April 2001, 28. April 2002, 27. April 2003, 24. April 2005, 30. April 2006 und
-29. April 2007.
+1 Mit Revisionen vom 29. April 2001, 28. April 2002, 27. April 2003, 24. April 2005, 30. April 2006, 29.
+April 2007 und 27. April 2008.
 
 Gerichtskreise
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -122,7 +122,7 @@ Um Recht zu sprechen, müssen beim Gesamtgericht mindestens fünf Richter anwese
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
 
 173.000
@@ -187,13 +187,13 @@ den übrigen Kantonsrichtern möglich ist.
 Kantonsgericht
 a. Konstituierung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
 4
 
-Art. 11
+Art. 11 1
 b. Zusammensetzung und
 Rechtsprechung
 
@@ -212,7 +212,8 @@ Es bestehen folgende Abteilungen:
 Es bestehen folgende ständige Kommissionen:
 1. Aufsichtsbehörde SchKG;
 2. Kommission für Beschwerden auf dem Gebiete des ZGB;
-3. Kommission für Entscheide in Strafsachen.
+3. Kommission für Entscheide in Strafsachen;
+4. Kommission für Beschwerden in gerichtlichen Personalfragen.
 4
 
 Zudem besteht ein Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG (Vorsitzender und je ein Vertreter der Versicherer und der betroffenen Leistungserbringer).
@@ -225,7 +226,7 @@ Befugnisse
 Im Allgemeinen
 
 Die Gerichte organisieren und verwalten sich im Rahmen der Gesetzgebung selbst.
-Art. 13 1
+Art. 13 2
 
 Wahl des Gerichtspersonals
 
@@ -249,10 +250,11 @@ Der Jugendgerichtspräsident und der Jugendgerichtsvizepräsident wählen den Ju
 Die Personalverordnung findet sinngemäss Anwendung. Die Standeskommission
 legt in Zusammenarbeit mit den Gerichtspräsidenten die Etatstellen und die Besoldung der Gerichtsschreiber und des Kanzleipersonals fest.
 
-1 Abgeändert (Abs. 2 - 4) durch LdsgB vom 24. April 2005. Abgeändert durch LdsgB vom 29. April
+1 Eingefügt (Abs. 3 Ziff. 4) durch LdsgB vom 27. April 2008.
+2 Abgeändert (Abs. 2 - 4) durch LdsgB vom 24. April 2005. Abgeändert durch LdsgB vom 29. April
 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 5
 
 173.000
@@ -286,12 +288,10 @@ Richter, Gerichtsschreiber und Personal sind zur Verschwiegenheit verpflichtet. 
 Amtsgeheimnis
 a. Grundsatz
 
-Art. 18
+Art. 18 2
 1
 
-Der Präsident des Kantonsgerichtes entscheidet in dessen Zuständigkeits- und
-Aufsichtsbereich, ob Gerichtsakten herauszugeben oder über Gerichtsverfahren
-Auskünfte zu erteilen sind.
+Der Präsident entscheidet in dessen Zuständigkeits- und Aufsichtsbereich, ob Gerichtsakten herauszugeben oder über Gerichtsverfahren Auskünfte zu erteilen sind.
 
 b. Ausnahmen
 
@@ -314,10 +314,11 @@ Die Aufsicht obliegt:
 a) dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstelle;
 b) dem Kantonsgerichtspräsidenten über die Rechtspflege im Allgemeinen, insbesondere über die Bezirksgerichtspräsidenten, die Bezirksgerichte und die Jugendgerichte.
 1 Neue Fassung durch LdsgB vom 24. April 2005.
+2 Abgeändert (Abs. 1) durch LdsgB vom 27. April 2008.
 
 Zuständigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -397,7 +398,7 @@ Stimmenthaltung ist nicht zulässig.
 
 Bei Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 7
 
 173.000
@@ -462,7 +463,7 @@ vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 b. Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -524,7 +525,7 @@ LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 3 Eingefügt durch Anwaltsgesetz vom 28. April 2002 (Inkrafttreten: 1. Juni 2002).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 9
 
 173.000
@@ -581,7 +582,7 @@ und 3) durch LdsgB vom 27. April 2003.
 
 Vor Vermittleramt
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -654,7 +655,7 @@ vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Aufgehoben (Abs. 2 lit. d, bisherige lit. e wird zu lit. d) durch JStPO vom 24. April 2005 (Inkrafttreten:
 1. Januar 2007) Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 11
 
 173.000
@@ -729,7 +730,7 @@ April 2007.
 
 Gerichtsschreiber
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -796,7 +797,7 @@ Eingaben zurückweisen und Nichtbehandlung androhen für den Fall, dass die Män
 
 Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsstrafe.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 13
 
 173.000
@@ -859,7 +860,7 @@ auf die Wiederherstellung.
 
 Rechtsmittelbelehrung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -931,7 +932,7 @@ Der Präsident entscheidet endgültig über das Gesuch. Vor dem Entscheid über 
 Befreiung von der Pflicht zur Sicherheitsleistung hört der Präsident die Gegenpartei
 an.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 15
 
 173.000
@@ -1007,7 +1008,7 @@ kann als ausgeblieben betrachtet werden.
 
 b. Ausbleiben
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
@@ -1083,7 +1084,7 @@ e. Weiterzug
 
 Es können weitergezogen werden:
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 17
 
 a)
@@ -1155,7 +1156,7 @@ die im früheren Prozess nicht vorlagen, sind ausgeschlossen.
 
 b. Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 173.000
 
