@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/5604/de"
+version: "2008-04-27"
+source: "https://www.lexfind.ch/tolv/5605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "pdf"
 ---
@@ -14,15 +14,12 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 831.211
 
-Standeskommissionsbeschluss zur
-Verordnung über Ergänzungsleistungen
-zur Alters-, Hinterlassenenund Invalidenversicherung
-vom 18. Dezember 2007
+Standeskommissionsbeschluss
+zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (GEL)
+vom 13. Mai 2008
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 2 und Art. 5 Abs. 2 der Verordnung über die Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung vom 22. Oktober 2007,
-
+gestützt auf Art. 5 Abs. 3 und Art. 7 Abs. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (GEL),
 beschliesst:
 
 l. Leistungen
@@ -30,7 +27,8 @@ Art. 1
 1Bei Aufenthalt in einem Pflegeheim oder Spital werden an die nach Abzug der Leis-
 
 tungen der Krankenversicherer verbleibenden Heimtaxen höchstens folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
-a) bei einem Betreuungsaufwand der Stufe 0 des BewohnerInnen-Einstufungsund Abrechnungs-Systems (BESA) bis zu 200 Prozent;
+a) bei einem Betreuungsaufwand der Stufe 0 des Bewohner * -Einstufungs- und
+Abrechnungs-Systems (BESA) bis zu 200 Prozent;
 b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1 bis zu 240 Prozent;
 c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2 bis zu 280 Prozent;
 d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3 bis zu 320 Prozent;
@@ -49,6 +47,8 @@ d) bei schwerer Hilflosigkeit bis zu 480 Prozent.
 
 Begrenzung der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten, können im Einzelfall und auf begründetes Gesuch hin zusätzliche Ergänzungsleistungen vergütet werden.
 
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
 Begrenzung der
 Heim- und Spitaltaxen
 
@@ -63,18 +63,19 @@ II. Krankheits- und Behinderungskosten
 Art. 2
 Zeitlich massgebende Kosten
 
-1
+1Ausgewiesene
 
-Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das
-Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt
-wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden
-Heimaufenthaltes.
-2
+Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für
+das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf
+getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 
-Die AHV-Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen.
-3
+2Die
 
-Fällt die jährliche Ergänzungsleistung für den Berechtigten * oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1
+AHV-Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen.
+
+3Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Fami-
+
+lienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1
 dieses Artikels zu erfolgen.
 Art. 3
 Verhältnis zu
@@ -106,8 +107,6 @@ Versicherten
 
 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre
 Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
@@ -160,9 +159,9 @@ die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
 (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
 UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 
-3Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als Fr.
+3Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als
 
-3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen. Sind die Voraussetzungen nach Abs. 1 dieses Artikels nicht
+Fr. 3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoranschlag einzureichen. Sind die Voraussetzungen nach Abs. 1 dieses Artikels nicht
 erfüllt, kann eine Kostenübernahme verweigert werden.
 4Die Kostenvoranschläge und Rechnungen sind entsprechend der Tarifpositionen
 
@@ -196,7 +195,7 @@ Kosten für Kuren
 nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet,
 a) bei Erholungskuren, wenn die Kur in einem Heim oder Spital durchgeführt wurde;
 b) bei Kuren in einem Heilbad, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
-2 Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital gemäss
+2Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital gemäss
 Art. 1 dieses Beschlusses gilt sinngemäss auch für Kuren.
 Art. 12
 Kosten für Hilfe,
@@ -313,8 +312,7 @@ c) Nachtstühle.
 2Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 lit. f ELG
 
 Anspruch auf die leihweise Abgabe folgender Hilfsmittel oder Hilfsgeräte:
-a) Elektrobetten, sofern ärztlich bescheinigt ist, dass eine Elektrobett für die
-Hauspflege eine Notwendigkeit darstellt;
+a) Elektrobetten, sofern ärztlich bescheinigt ist, dass eine Elektrobett für die Hauspflege eine Notwendigkeit darstellt;
 b) Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für die
 Hauspflege notwendig ist;
 c) Aufzugständer (Bettgalgen).
@@ -368,15 +366,13 @@ b)
 die Genehmigung von Jahresrechnung und Jahresbericht betreffend die Durchführung der Bestimmungen zu den Ergänzungsleistungen;
 die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungskosten.
 
-2Die Revisionsstelle der Ausgleichskasse ist zugleich Revisionsstelle für den Be-
+3Die Revisionsstelle der Ausgleichskasse ist zugleich Revisionsstelle für den Be-
 
 reich Ergänzungsleistungen.
 
-V. Schlussbestimmungen
+V. Schlussbestimmung
 
 Art. 21
-Dieser Beschluss tritt unter Vorbehalt der Genehmigung durch den Bund am 1. Januar 2008 in Kraft.
-
-Vom Eidg. Departement des Innern genehmigt am 16. Januar 2008.
+Dieser Beschluss tritt unter Vorbehalt der Genehmigung durch den Bund rückwirkend auf den 27. April 2008 in Kraft.
 
 Inkrafttreten
