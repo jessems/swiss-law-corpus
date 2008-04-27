@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2005-07-25"
-source: "https://www.lexfind.ch/tolv/121313/fr"
+version: "2008-04-28"
+source: "https://www.lexfind.ch/tolv/121323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -262,9 +262,12 @@ Schwanden [Introduit le 7. 11. 2000]
 
 Grindelwald [Introduit le 22. 9. 1997]
 
-Unterseen [Introduit le 15. 2. 1999]
+Saxeten [Introduit le 28. 2. 2008]
 
 Gründlischwand [Introduit le 29. 4. 2005]
+
+Unterseen [Introduit le 15. 2. 1999]
+
 Habkern [Introduit le 7. 11. 2000]
 
 Wilderswil [Introduit le 28. 2. 2002]
@@ -369,3 +372,5 @@ ROB 02–56; en vigueur dès le 28. 10. 2002
 ROB 03–22; en vigueur dès le 28. 4. 2003
 29.4.2005 Li
 ROB 05–53; en vigueur dès le 25. 7. 2005
+28.2.2008 Li
+ROB 08–31; en vigueur dès le 28. 4. 2008

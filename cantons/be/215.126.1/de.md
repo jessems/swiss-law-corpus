@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2005-07-25"
-source: "https://www.lexfind.ch/tolv/121313/de"
+version: "2008-04-28"
+source: "https://www.lexfind.ch/tolv/121323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -261,17 +261,20 @@ Ringgenberg
 
 Grindelwald [Eingefügt am 22. 9. 1997]
 
-Schwanden [Eingefügt am 7. 11. 2000]
+Saxeten [Eingefügt am 28. 2. 2008]
 
 Gündlischwand [Eingefügt am 29. 4. 2005]
 
-Unterseen
+Schwanden [Eingefügt am 7. 11. 2000]
 
 Habkern [Eingefügt am 7. 11. 2000]
 
-Wilderswil [Eingefügt am 28. 2. 2002]
+Unterseen
 
 Hofstetten bei Brienz [Eingefügt am 27. 1. 2003]
+
+Wilderswil [Eingefügt am 28. 2. 2002]
+
 Amtsbezirk Konolfingen
 Bowil *
 
@@ -366,3 +369,5 @@ BAG 02–56, in Kraft am 28. 10. 2002
 BAG 03–22, in Kraft am 28. 4. 2003
 29.4.2005 EG
 BAG 05–53, in Kraft am 25. 7. 2005
+28.2.2008 EG
+BAG 08–31, in Kraft am 28. 4. 2008
