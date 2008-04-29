@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protocollo del 30 luglio 1936 sulle immunità della Banca dei regolamenti internazionali"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20031001-it-pdf-a.pdf"
+version: "2008-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20080430/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20080430-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,16 +19,18 @@ dei regolamenti internazionali
 Conchiuso a Bruxelles il 30 luglio 1936
 Entrato in vigore per la Svizzera il 24 maggio 1937
 
-(Stato 27 gennaio 2004)
+(Stato 30 aprile 2008)
 
 I rappresentanti debitamente autorizzati del Governo di Sua Maestà il Re dei Belgi,
-del Governo del Regno Unito della Gran Bretagna e dell’Irlanda del Nord, del Governo del Canada, dei Governo del Commonwealth di Australia, del Governo della
-Nuova Zelanda, del Governo dell’Unione dell’Africa del Sud, del Governo
+del Governo del Regno Unito della Gran Bretagna e dell’Irlanda del Nord,
+del Governo del Canada, dei Governo del Commonwealth di Australia, del Governo
+della Nuova Zelanda, del Governo dell’Unione dell’Africa del Sud, del Governo
 dell’India, del Governo della Repubblica Francese, del Governo di Sua Maestà il Re
 degli Elleni, del Governo di Sua Maestà il Re d’Italia, del Governo di Sua Maestà
 l’Imperatore del Giappone, del Governo della Repubblica di Polonia, del Governo
-della Repubblica del Portogallo, del Governo di Sua Maestà il Re di Romania, del
-Governo della Confederazione svizzera, del Governo di Sua Maestà il Re di Jugoslavia,
+della Repubblica del Portogallo, del Governo di Sua Maestà il Re di Romania,
+del Governo della Confederazione svizzera, del Governo di Sua Maestà il Re di
+Jugoslavia,
 considerando,
 che all’articolo X paragrafo 2 dell’Accordo con la Germania, firmato all’Aja il
 20 gennaio 1930 e debitamente entrato in vigore, i loro rispettivi Governi (ad eccezione della Confederazione svizzera) hanno conferito alla Banca dei regolamenti
@@ -81,9 +83,8 @@ da qualsiasi altra istituzione o persona su istruzione, in nome e per conto dell
 dei regolamenti internazionali.
 Art. 2
 Il presente Protocollo entrerà in vigore, per ciascuna Parte contraente, alla data del
-deposito del suo strumento di ratifica presso il Ministero degli affari esteri del
-Belgio. Esso entrerà in vigore immediatamente per le Parti contraenti che, al
-momento della firma, dichiareranno di rinunciare alla procedura di ratifica.
+deposito del suo strumento di ratifica presso il Ministero degli affari esteri del Belgio. Esso entrerà in vigore immediatamente per le Parti contraenti che, al momento
+della firma, dichiareranno di rinunciare alla procedura di ratifica.
 Art. 3
 I Governi non firmatari che fossero Parti all’Accordo con la Germania firmato
 all’Aja il 20 gennaio 1930 potranno aderire alla presente Convenzione.
@@ -103,7 +104,7 @@ arbitrale, alla cui giurisdizione i Governi in questione saranno in tal modo sot
 
 RS 0.192.122.971
 
-Organizzazioni internazionali
+Banca dei regolamenti internazionali. Immunità
 
 0.192.122.971.1
 
@@ -124,19 +125,20 @@ Fatto a Bruxelles il 30 luglio 1936.
 
 Organizzazioni internazionali
 
-Campo d'applicazione del protocollo il 1° ottobre 2003
+Campo d'applicazione il 30 aprile 20085
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Australia
 Belgio
 Canada
+Cile
 Cina
 Hong Kong
 Croazia
@@ -150,7 +152,7 @@ Nuova Zelanda
 Polonia
 Portogallo
 Regno Unito
-Serbia e Montenegro
+Serbia
 Singapore
 Slovenia
 Sudafrica
@@ -160,6 +162,7 @@ Turchia
 25 agosto
 30 luglio
 20 gennaio
+21 gennaio
 30 dicembre
 30 dicembre
 8 dicembre
@@ -180,6 +183,8 @@ Turchia
 24 maggio
 28 dicembre
 
+5
+
 4
 
 Entrata in vigore
@@ -187,6 +192,7 @@ Entrata in vigore
 1938
 1936 F
 1938
+2005
 1997 F
 1997 F
 1997 S
@@ -200,7 +206,7 @@ Entrata in vigore
 1938
 1953
 1937
-1936 F
+1936
 1998 F
 1996 S
 1936 F
@@ -210,6 +216,7 @@ Entrata in vigore
 25 agosto
 30 luglio
 20 gennaio
+21 gennaio
 31 dicembre
 31 dicembre
 8 ottobre
@@ -230,9 +237,13 @@ Entrata in vigore
 24 maggio
 28 dicembre
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 1938
 1936
 1938
+2005
 1997
 1997
 1991

@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protocole du 30 juillet 1936 relatif aux immunités de la Banque des règlements internationaux"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20031001-fr-pdf-a.pdf"
+version: "2008-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20080430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20080430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,18 +19,18 @@ des règlements internationaux
 Conclu à Bruxelles le 30 juillet 1936
 Entré en vigueur pour la Suisse le 24 mai 1937
 
-(Etat le 27 janvier 2004)
+(Etat le 30 avril 2008)
 
 Les représentants dûment autorisés du Gouvernement de Sa Majesté le Roi des
 Belges, du Gouvernement du Royaume-Uni de Grande-Bretagne et d’Irlande du
 Nord, du Gouvernement du Canada, du Gouvernement du Commonwealth
-d’Australie, du Gouvernement de la Nouvelle-Zélande, du Gouvernement de
-l’Union de l’Afrique du Sud, du Gouvernement de l’Inde, du Gouvernement de la
-République Française, du Gouvernement de Sa Majesté le Roi des Hellènes, du
-Gouvernement de Sa Majesté le Roi d’Italie, du Gouvernement de Sa Majesté
-l’Empereur du Japon, du Gouvernement de la République de Pologne, du Gouvernement de la République du Portugal, du Gouvernement de Sa Majesté le Roi de
-Roumanie, du Gouvernement de la Confédération suisse, du Gouvernement de Sa
-Majesté le Roi de Yougoslavie,
+d’Australie, du Gouvernement de la Nouvelle-Zélande, du Gouvernement de l’Union
+de l’Afrique du Sud, du Gouvernement de l’Inde, du Gouvernement de la République
+Française, du Gouvernement de Sa Majesté le Roi des Hellènes, du Gouvernement
+de Sa Majesté le Roi d’Italie, du Gouvernement de Sa Majesté l’Empereur du Japon,
+du Gouvernement de la République de Pologne, du Gouvernement de la République
+du Portugal, du Gouvernement de Sa Majesté le Roi de Roumanie, du Gouvernement
+de la Confédération suisse, du Gouvernement de Sa Majesté le Roi de Yougoslavie,
 Considérant
 Qu’à l’art. X, al. 2 de l’Accord avec l’Allemagne, signé à La Haye le 20 janvier
 1930 et dûment entré en vigueur, leurs Gouvernements respectifs (à l’exception de la
@@ -45,8 +45,8 @@ Que l’art. X, al. 2, de l’Accord avec l’Allemagne et l’art. X de la Char
 qu’imparfaitement l’intention des Parties contractantes et pouvant soulever des
 difficultés d’ interprétation, il importe de préciser la portée desdits articles et de
 substituer aux termes employés des expressions plus claires et plus aptes à garantir
-aux opérations de la Banque des Règlements Internationaux les immunités
-indispensables à l’accomplissement de sa tâche;
+aux opérations de la Banque des Règlements Internationaux les immunités indispensables à l’accomplissement de sa tâche;
+Sont convenus des dispositions suivantes:
 
 RO 1982 1990
 1
@@ -60,7 +60,6 @@ RS 0.192.122.971
 
 Organisation internationales
 
-Sont convenus des dispositions suivantes:
 Art. 1
 Sont exempts des dispositions ou mesures visées à l’art. X, al. 2, de l’Accord avec
 l’Allemagne et à l’art. X de la Charte constitutive faisant suite à la Convention avec
@@ -87,13 +86,12 @@ Le Gouvernement qui désire adhérer notifie par écrit son intention au Gouvern
 belge en lui transmettant l’acte d’adhésion.
 Art. 4
 Les Gouvernements non signataires de l’Accord avec l’Allemagne signé à La Haye
-le 20 janvier 1930, pourront adhérer à la présente Convention en signant, sous réserve de ratification s’il y a lieu, l’original de cette Convention qui restera déposé à la
-Chancellerie du Ministère des Affaires Etrangères de Belgique. La signature ainsi
-apposée par un Gouvernement non signataire des Accords de La Haye impliquera
-adhésion aux Art. X et XV de l’Accord avec l’Allemagne du 20 janvier 1930, ainsi
-qu’à l’Annexe XII dudit Accord réglant la procédure devant le Tribunal Arbitral, à la
-juridiction duquel les Gouvernements en question se seront ainsi soumis pour
-l’application et l’interprétation dudit Art. X et de la présente Convention.
+le 20 janvier 1930, pourront adhérer à la présente Convention en signant, sous
+réserve de ratification s’il y a lieu, l’original de cette Convention qui restera déposé
+à la Chancellerie du Ministère des Affaires Etrangères de Belgique. La signature
+ainsi apposée par un Gouvernement non signataire des Accords de La Haye impliquera adhésion aux Art. X et XV de l’Accord avec l’Allemagne du 20 janvier 1930,
+ainsi qu’à l’Annexe XII dudit Accord réglant la procédure devant le Tribunal Arbitral, à la juridiction duquel les Gouvernements en question se seront ainsi soumis
+pour l’application et l’interprétation dudit Art. X et de la présente Convention.
 
 3
 4
@@ -124,21 +122,23 @@ Fait à Bruxelles, le 30 juillet 1936.
 
 Organisation internationales
 
-Champ d’application du protocole le 1er octobre 2003
+Champ d’application le 30 avril 20085
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Afrique du Sud
 Allemagne
 Australie
 Belgique
 Canada
+Chili
 Chine
 Hong Kong
 Croatie
@@ -151,7 +151,7 @@ Nouvelle-Zélande
 Pologne
 Portugal
 Royaume-Uni
-Serbie-et-Monténégro
+Serbie
 Singapour
 Slovénie
 Suisse
@@ -162,6 +162,7 @@ Turquie
 25 août
 30 juillet
 20 janvier
+21 janvier
 30 décembre
 30 décembre
 8 décembre
@@ -180,6 +181,8 @@ Turquie
 24 mai
 28 décembre
 
+5
+
 4
 
 Entrée en vigueur
@@ -189,6 +192,7 @@ Entrée en vigueur
 1938
 1936 Si
 1938
+2005
 1997 Si
 1997 Si
 1997 S
@@ -212,6 +216,7 @@ Entrée en vigueur
 25 août
 30 juillet
 20 janvier
+21 janvier
 31 décembre
 31 décembre
 8 octobre
@@ -235,6 +240,7 @@ Entrée en vigueur
 1938
 1936
 1938
+2005
 1997
 1997
 1991
@@ -252,3 +258,6 @@ Entrée en vigueur
 1991
 1937
 1964
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).

@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protokoll vom 30. Juli 1936 über die Immunitäten der Bank für Internationalen Zahlungsausgleich"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20031001-de-pdf-a.pdf"
+version: "2008-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20080430/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20080430-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,17 +19,18 @@ für Internationalen Zahlungsausgleich
 Abgeschlossen in Brüssel am 30. Juli 1936
 In Kraft getreten für die Schweiz am 24. Mai 1937
 
-(Stand am 27. Januar 2004)
+(Stand am 30. April 2008)
 
 Die gehörig bevollmächtigten Vertreter der Regierung Seiner Majestät des Königs
 der Belgier, der Regierung des Vereinigten Königreichs von Grossbritannien und
 Nordirland, der Regierung von Kanada, der Regierung des Australischen Commonwealth, der Regierung von Neuseeland, der Regierung der Südafrikanischen Union,
-der Regierung von Indien, der Regierung der Französischen Republik, der Regierung Seiner Majestät des Königs der Hellenen, der Regierung Seiner Majestät des
-Königs von Italien, der Regierung Seiner Majestät des Kaisers von Japan, der
-Regierung der Polnischen Republik, der Regierung der Portugiesischen Republik,
-der Regierung Seiner Majestät des Königs von Rumänien, der Regierung der
-Schweizerischen Eidgenossenschaft, der Regierung Seiner Majestät des Königs von
-Jugoslawien
+der Regierung von Indien, der Regierung der Französischen Republik,
+der Regierung Seiner Majestät des Königs der Hellenen, der Regierung Seiner
+Majestät des Königs von Italien, der Regierung Seiner Majestät des Kaisers von
+Japan, der Regierung der Polnischen Republik, der Regierung der Portugiesischen
+Republik, der Regierung Seiner Majestät des Königs von Rumänien, der Regierung
+der Schweizerischen Eidgenossenschaft, der Regierung Seiner Majestät des Königs
+von Jugoslawien
 sind in der Erwägung,
 dass ihre jeweiligen Regierungen (mit Ausnahme der Regierung der Schweizerischen Eidgenossenschaft), gemäss Artikel X Absatz 2 der am 20. Januar 1930 in
 Den Haag unterzeichneten und ordnungsgemäss in Kraft getretenen Vereinbarung
@@ -47,8 +48,8 @@ dass es mit Rücksicht darauf, dass Artikel X Absatz 2 der Vereinbarung mit
 Deutschland und Artikel X des auf Grund des Abkommens3 mit der Schweizerischen Eidgenossenschaft erlassenen Grundgesetzes die Absicht der Vertragschliessenden Parteien nur unvollkommen zum Ausdruck bringen und möglicherweise zu
 AS 1982 1990
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 SR 0.192.122.971
 3
@@ -80,7 +81,8 @@ Zweigstellen oder Agenturen hierzu bestimmten Gebäuden in Gewahrsam hat.
 Art. 2
 Dieses Protokoll tritt für jede der Vertragschliessenden Parteien im Zeitpunkt der
 Hinterlegung ihrer Ratifikationsurkunde im belgischen Ministerium für Auswärtiges
-in Kraft. Es tritt für Vertragschliessende Parteien, die bei Unterzeichnung des Abkommens erklären, auf das Ratifikationsverfahren zu verzichten, sofort in Kraft.
+in Kraft. Es tritt für Vertragschliessende Parteien, die bei Unterzeichnung des
+Abkommens erklären, auf das Ratifikationsverfahren zu verzichten, sofort in Kraft.
 Art. 3
 Regierungen, die an der am 20. Januar 1930 in Den Haag unterzeichneten Vereinbarung mit Deutschland beteiligt sind, jedoch das gegenwärtige Abkommen nicht
 unterzeichnet haben, können ihm beitreten.
@@ -104,8 +106,8 @@ Original dieses Abkommens unterzeichnen, das in den Archiven des belgischen
 Ministeriums für Auswärtiges hinterlegt ist. Die in dieser Weise von einer Regierung, welche die Haager Vereinbarung mit Deutschland nicht unterzeichnet hat,
 vorgenommene Unterzeichnung bewirkt den Beitritt zu den Artikeln X und XV der
 Vereinbarung mit Deutschland vom 20. Januar 1930 sowie zu dem Anhang XII der
-genannten Vereinbarung über das Verfahren vor dem Schiedsgericht, dessen Gerichtsbarkeit die betreffenden Regierungen sich somit hinsichtlich der Durchführung
-und der Auslegung des genannten Artikels X und dieses Abkommens unterwerfen.
+genannten Vereinbarung über das Verfahren vor dem Schiedsgericht, dessen
+Gerichtsbarkeit die betreffenden Regierungen sich somit hinsichtlich der Durchführung und der Auslegung des genannten Artikels X und dieses Abkommens unterwerfen.
 Art. 5
 Die belgische Regierung wird allen unterzeichnenden Regierungen sowie der Bank
 für Internationalen Zahlungsausgleich eine beglaubigte Abschrift dieses Abkommens, der Niederschrift über die Hinterlegung der ersten Ratifikationen, der späteren
@@ -124,18 +126,21 @@ Geschehen zu Brüssel, am 30. Juli 1936.
 
 Internationale Organisationen
 
-Geltungsbereich des Protokolls am 1. Oktober 2003
+Geltungsbereich des Protokolls am 30. April 20085
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Australien
 Belgien
+Chile
 China
 Hongkong
 Deutschland
@@ -158,97 +163,86 @@ Türkei
 Vereinigtes Königreich
 
 25. August
+1938
 30. Juli
-30. Dezember
-30. Dezember
+1936 U
+21. Januar
+2005
+30. Dezember 1997 U
+30. Dezember 1997 U
 17. Mai
-19. März
-30. Juni
-7. September
-19. Januar
-22. März
-20. Januar
-8. Dezember
-4. Dezember
-29. Juni
-14. Juli
-24. Mai
-18. September
-19. Februar
-19. November
-21. Dezember
-28. Dezember
-6. April
-
-4
-
-In-Kraft-Treten
-
-1938
-1936 U
-1997 U
-1997 U
 1956 B
+19. März
 1937
+30. Juni
 1937 U
-1937
+7. September 1937
+19. Januar
 1954 U
+22. März
 1939 U
+20. Januar
 1938
-1997 N
-1936 U
+8. Dezember 1997 N
+4. Dezember 1936 U
+29. Juni
 1938
+14. Juli
 1953
+24. Mai
 1937
-1936 U
+18. September 1936 U
+19. Februar
 1998 U
-1996 N
-1936 U
-1964
+19. November 1996 N
+21. Dezember 1936 U
+28. Dezember 1964
+6. April
 1937
 
 25. August
+1938
 30. Juli
-31. Dezember
-31. Dezember
+1936
+21. Januar
+2002
+31. Dezember 1997
+31. Dezember 1997
 17. Mai
-19. März
-30. Juni
-7. September
-19. Januar
-22. März
-20. Januar
-8. Oktober
-4. Dezember
-29. Juni
-14. Juli
-24. Mai
-18. September
-19. Februar
-25. Juni
-21. Dezember
-28. Dezember
-6. April
-
-1938
-1936
-1997
-1997
 1956
+19. März
 1937
+30. Juni
 1937
-1937
+7. September 1937
+19. Januar
 1954
+22. März
 1939
+20. Januar
 1938
+8. Oktober
 1991
-1936
+4. Dezember 1936
+29. Juni
 1938
+14. Juli
 1953
+24. Mai
 1937
-1936
+18. September 1936
+19. Februar
 1998
+25. Juni
 1991
-1936
-1964
+21. Dezember 1936
+28. Dezember 1964
+6. April
 1937
+
+5
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
