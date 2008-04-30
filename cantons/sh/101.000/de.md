@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "101.000"
 title: "Verfassung des Kantons Schaffhausen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/71229/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/71231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14100"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Verantwortung und Pflichten
 
 Art. 7
 
-Rechtsstaatlich- keit, Treu und Glauben
+Rechtsstaatlich keit, Treu und Glauben
 1 Staatliches Handeln muss auf einem Rechtssatz beruhen, im öffentlichen Interesse liegen und
 
 verhältnismässig sein.
@@ -136,7 +136,7 @@ Personen, die infolge einer Straftat in ihrer körperlichen, psychischen oder se
 beeinträchtigt worden sind, haben Anspruch auf Hilfe und, sofern sie durch die Straftat in wirtschaftliche
 Schwierigkeiten geraten sind, auf angemessene Entschädigung.
 Art. 17
-Rechtsweg- garantie
+Rechtsweg garantie
 1 Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch ein kantonales Gericht.
 
 Ausgenommen ist die Anfechtung von Verfassungsbestimmungen und Gesetzen sowie von Entscheiden des
@@ -146,7 +146,7 @@ vorschreibt.
 
 schuldig erklärt zu werden, sofern sie sich nicht mit der einfachen Einstellung der Untersuchung begnügt.
 Art. 18
-Verfahrens- garantien
+Verfahrens garantien
 1 Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte
 
 Behandlung und auf Beurteilung innert angemessener Frist.
@@ -234,9 +234,9 @@ c) die Schaffhauser Mitglieder des Ständerates und des Nationalrates.
 Art. 25
 Wahlverfahren
 1 Der Kantonsrat wird nach dem Verhältniswahlverfahren gewählt.
-2 Für das Verfahren gelten sinngemäss die Vorschriften des Bundesrechts über die Wahl des Nationalrates.
+2 Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im
 
-Der Regierungsrat erlässt Ausführungsbestimmungen.
+Kanton. 6)
 3 Die Einteilung der Wahlkreise wird durch den Kantonsrat vorgenommen. Die Sitze werden nach Massgabe
 
 der Wohnbevölkerung auf die Wahlkreise verteilt. Jedem Wahlkreis wird mindestens ein Sitz zugeteilt.
@@ -262,7 +262,11 @@ Gegenstand, Form
 1 Mit einer Volksinitiative können 1'000 Stimmberechtigte das Begehren stellen auf
 
 a) Total- oder Teilrevision der Verfassung
-b) Erlass, Änderung oder Aufhebung eines Gesetzes
+
+b)
+
+Erlass, Änderung oder Aufhebung eines Gesetzes
+
 c) Kündigung oder Aufnahme von Verhandlungen über Abschluss oder Änderung eines internationalen
 oder interkantonalen Vertrages, soweit er der Volksabstimmung untersteht
 d) Einreichen einer Standesinitiative.
@@ -289,8 +293,8 @@ Volksabstimmung oder stellt ihr einen Gegenvorschlag gegenüber.
 2 Ist der Kantonsrat mit einer Initiative in Form einer allgemeinen Anregung einverstanden, so arbeitet er
 
 eine Vorlage im Sinne der Initiative aus.
-Art. 30
 
+Art. 30
 Gegenvorschlag
 1 Der Kantonsrat kann sowohl einem ausgearbeiteten Entwurf als auch einer Vorlage, die er aufgrund einer
 
@@ -315,7 +319,7 @@ einzureichen.
 Volksabstimmungen
 
 Art. 32
-Obligatorische Volksabstim- mung
+Obligatorische Volksabstim mung
 
 Die Stimmberechtigten entscheiden obligatorisch über
 a) Verfassungsänderungen
@@ -333,7 +337,7 @@ Nationalstrassen ins Nationalstrassennetz
 h) weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt
 i) Beschlüsse, welche der Kantonsrat von sich aus zur Abstimmung bringen will.
 Art. 33
-Fakultative Volksabstim- mung
+Fakultative Volksabstim mung
 
 1 Die Stimmberechtigten können verlangen, dass der Volksabstimmung unterstellt werden
 
@@ -349,7 +353,7 @@ f) weitere Beschlüsse des Kantonsrates, wenn das Gesetz es vorschreibt.
 
 1'000 Stimmberechtigte die Volksabstimmung verlangen. Für Abs. 1 lit. c gilt eine Frist von 30 Tagen.
 Art. 34
-Dringlichkeits- recht
+Dringlichkeits recht
 1 Gesetze, deren In-Kraft-Treten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn zwei
 
 Drittel der anwesenden Mitglieder des Kantonsrates zustimmen.
@@ -370,7 +374,7 @@ fallen die Varianten dahin.
 Mitwirkungsrechte
 
 Art. 36
-Vernehm- lassungen
+Vernehm lassungen
 
 Jede Person hat das Recht, im Rahmen von Vernehmlassungen zu kantonalen Verfassungs- und
 Gesetzesentwürfen sowie zu weiteren kantonalen Vorhaben von allgemeiner Tragweite Stellung zu nehmen.
@@ -387,7 +391,7 @@ Behörden
 Grundsätze
 
 Art. 38
-Gesetzmässig- keitsgrundsatz
+Gesetzmässig keitsgrundsatz
 1 Wer öffentliche Aufgaben wahrnimmt, ist an die Verfassung, das übergeordnete Recht und die gestützt
 
 darauf erlassenen Vorschriften gebunden.
@@ -395,7 +399,7 @@ darauf erlassenen Vorschriften gebunden.
 
 und von den Rechtspflegebehörden nicht angewendet werden.
 Art. 39
-Tätigkeits- grundsätze
+Tätigkeits grundsätze
 1 Die staatlichen Organe erfüllen ihre Aufgaben bürgerfreundlich, wirksam und kostengünstig.
 2 Sind in einer Sache mehrere Behörden gleichzeitig zuständig, koordinieren sie ihre Tätigkeit und arbeiten
 
@@ -468,7 +472,7 @@ amtliche Akten, soweit keine überwiegenden öffentlichen oder privaten Interess
 
 dokumentieren und ihre Akten archivieren.
 Art. 48
-Verantwortlich- keit
+Verantwortlich keit
 1 Der Kanton, die Gemeinden und die öffentlich-rechtlichen Organisationen haften für Schäden, die ihre
 
 Organe in Ausübung amtlicher Tätigkeit widerrechtlich verursachen.
@@ -522,7 +526,7 @@ Rechtsschutz sinngemäss. Für Schäden haftet die beauftragende Körperschaft o
 Kantonsrat
 
 Art. 52
-Stellung, Zusammen- setzung
+Stellung, Zusammen setzung
 1 Der aus 80 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt der Volksrechte die oberste Gewalt aus.
 
 2 Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die staatlichen Organe des Kantons aus.
@@ -547,7 +551,7 @@ raumwirksamen Tätigkeiten sowie weitere grundlegende Pläne.
 
 Planungen in einer eigenen Erklärung Stellung nehmen.
 Art. 55
-Aufsicht, Wirksamkeits- prüfung
+Aufsicht, Wirksamkeits prüfung
 1 Der Kantonsrat übt die Oberaufsicht über den Regierungsrat, die Verwaltung und die anderen Träger
 
 öffentlicher Aufgaben sowie über die Gerichtsbehörden aus. Das Gesetz bestimmt die zur Ausübung der
@@ -584,7 +588,7 @@ g) entscheidet über Verleihung, Änderung, Erneuerung und Übertragung wichtige
 2 Durch Gesetz können ihm weitere Aufgaben übertragen werden.
 
 Art. 58
-Aufträge an den Regierungsrat, Grundsatz- beschlüsse
+Aufträge an den Regierungsrat, Grundsatz beschlüsse
 1 Der Kantonsrat kann dem Regierungsrat Aufträge erteilen. Soweit der Regierungsrat abschliessend zu
 
 entscheiden hat, kommt einem Auftrag der Charakter einer Richtlinie zu.
@@ -608,7 +612,7 @@ Auskunfts- und Einsichtsrechte.
 Regierungsrat
 
 Art. 60
-Stellung, Zusammen- setzung
+Stellung, Zusammen setzung
 1 Der aus fünf Mitgliedern bestehende Regierungsrat ist unter Vorbehalt der Befugnisse des Kantonsrates
 
 die oberste leitende und vollziehende Behörde des Kantons.
@@ -733,7 +737,7 @@ Recht und Gesetz unterworfen.
 3 Das Obergericht vertritt die Rechtspflegebehörden im Verkehr mit dem Kantonsrat und dem Regierungsrat.
 
 Art. 72
-Gerichtsorgani- sation, Verfahrensrecht
+Gerichtsorgani sation, Verfahrensrecht
 1 Die Rechtspflegebehörden und ihre Verfahren sind durch Gesetz übersichtlich und einfach einzurichten.
 2 Das Gesetz kann für einzelne Gebiete besondere Rechtspflegeinstanzen vorsehen und die
 
@@ -986,7 +990,7 @@ tilgen.
 so haben der Regierungsrat und der Kantonsrat Massnahmen zur Sicherstellung des Haushaltgleichgewichts
 zu treffen.
 Art. 98
-Mittelbeschaf- fung
+Mittelbeschaf fung
 
 Der Kanton beschafft sich seine Mittel insbesondere
 a) durch Erheben von Steuern und anderen Abgaben
@@ -1032,7 +1036,7 @@ auf kantonale Behörden beziehen.
 
 einzuhalten haben.
 Art. 103
-Gemeinde- verfassung
+Gemeinde verfassung
 1 Die Gemeinden legen im Rahmen des übergeordneten Rechts ihre Organisation in einer
 
 Gemeindeverfassung fest.
@@ -1046,7 +1050,7 @@ betroffenen Gemeinden und die Genehmigung des Kantonsrates erforderlich.
 2 Der Kanton kann den freiwilligen Zusammenschluss von Gemeinden fördern.
 
 Art. 105
-Gemeinde- autonomie
+Gemeinde autonomie
 
 Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre
 Behörden zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen, die erforderlichen Abgaben zu
@@ -1081,7 +1085,7 @@ und Aufsichtsorgane bilden. Die Rechte der Parlamente und der Stimmberechtigten 
 Kirchen und Religionsgemeinschaften
 
 Art. 108
-Öffentlich-rechtliche Anerkennung
+Öffentlichrechtliche Anerkennung
 1 Die evangelisch-reformierte, die römisch-katholische und die christkatholische Kirche sind als öffentlich-
 
 rechtliche Körperschaften mit eigener Rechtspersönlichkeit anerkannt.
@@ -1218,3 +1222,6 @@ am 5. Oktober 2005 (Ständerat) und 6. Oktober 2005 (Nationalrat).
 5) Eingefügt gemäss KRB vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
 (Amtsblatt 2006, S. 1547, S. 1549); von der Bundesversammlung genehmigt
 am 3. März 2008 (Ständerat) und 6. März 2008 (Nationalrat).
+
+6) Fassung gemäss KRB vom 29. Oktober 2007, in Kraft getreten am 1. Mai
+2008 (Amtsblatt 2008, S. 531, S. 532).
