@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.2"
 title: "Gesetz über die Viehversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63764/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/63765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12174"
 format: "pdf"
 ---
@@ -186,12 +186,13 @@ bevollmächtigte handlungsfähige Person aus.
 
 Art. 18
 
-5. Wählbarkeit
+Wählbarkeit 9
 
-1 Als Mitglieder des Vorstandes, als Rechnungsrevisoren oder als Schätzer können Versicherungsnehmer und
-Aussenstehende gewählt werden.
-2 Eltern und Kinder, Ehegatten sowie Geschwister und Verschwägerte im ersten Grad dürfen gleichzeitig weder dem
-Vorstand angehören noch als Rechnungsrevisoren oder als Schätzer tätig sein.
+1 Als Mitglieder des Vorstandes, als Rechnungsrevisorin und Rechnungsrevisor oder als Schätzerin und Schätzer
+können Versicherungsnehmerinnen und Versicherungsnehmer sowie Aussenstehende gewählt werden.
+2 Eltern und Kinder, Ehegatten beziehungsweise Partnerinnen und Partner einer eingetragenen Partnerschaft sowie
+Geschwister und Verschwägerte im ersten Grad dürfen gleichzeitig weder dem Vorstand angehören noch als
+Rechnungsrevisorinnen und Rechnungsrevisoren oder als Schätzerinnen und Schätzer tätig sein.
 
 Art. 19
 
@@ -251,8 +252,8 @@ Voraussetzungen
 1 Tiere der Rindergattung werden erst im Alter von drei Monaten in die Versicherung aufgenommen; die
 Viehversicherungskassen können das Mindestalter in den Statuten auf zwei Monate herabsetzen.
 2 Tiere im Alter von über zwölf Jahren können nicht mehr in die Versicherung aufgenommen werden.
-3 In die Viehversicherung darf nur gesundes Vieh aufgenommen werden; bestehen Zweifel über die Gesundheit eines
 
+3 In die Viehversicherung darf nur gesundes Vieh aufgenommen werden; bestehen Zweifel über die Gesundheit eines
 angemeldeten Tieres, ist vor der Aufnahme eine tierärztliche Untersuchung vorzunehmen, deren Kosten je zur Hälfte
 vom Tierbesitzer und von der Versicherung zu tragen sind.
 4 Handels- und Schlachtvieh, das sich im Besitz von Viehhändlern, Metzgern oder entsprechenden Gesellschaften
@@ -325,6 +326,7 @@ Art. 31
 
 Die Kassen dürfen einen Schadenfall erst übernehmen, wenn für das betreffende Tier ein Abschlachtungszeugnis
 vorliegt; ausgenommen sind Notschlachtungen sowie Schlachtungen im Sinne von Art. 30 Abs. 2.
+
 Art. 32
 
 3. Ermittlung des massgeblichen Schadens
@@ -459,6 +461,7 @@ Kantonsbeiträge 6
 
 1 Der Kanton leistet an die anerkannten Viehversicherungskassen jährliche Beiträge.
 2 Die Höhe der Beiträge und die Voraussetzungen für die Entrichtung von Beiträgen werden durch den Landrat in der
+
 Vollziehungsverordnung 4 festgelegt.
 3 Sind die jährlichen Prämienleistungen der Tierbesitzer kleiner als die Kantonsbeiträge, wird der Kantonsbeitrag auf
 die Höhe der Leistung des Tierbesitzers gekürzt.
@@ -473,8 +476,8 @@ Rechnungswesen
 
 Direktion 5 zur Kontrolle einzureichen.
 4 Die zuständige Direktion 5 sorgt für den Eingang der Bundesbeiträge und bezahlt diese zusammen mit den
-
 Kantonsbeiträgen für das abgelaufene Jahr den Viehversicherungskassen aus.
+
 Art. 44
 
 Liquidation
@@ -498,9 +501,10 @@ Beschwerde gegen Einschätzungen 7
 1 Gegen Einschätzungen der Tiere durch die Schätzerinnen und Schätzer kann binnen fünf Tagen nach erfolgter
 Zustellung beim Vorstand schriftlich Beschwerde erhoben werden.
 2 Die an der Einschätzung beteiligten Vorstandsmitglieder haben in den Ausstand zu treten.
-3 Schätzungsentscheide des Vorstandes können binnen fünf Tagen nach erfolgter Zustellung mit Beschwerde bei der
 
+3 Schätzungsentscheide des Vorstandes können binnen fünf Tagen nach erfolgter Zustellung mit Beschwerde bei der
 zuständigen Direktion angefochten werden, die endgültig entscheidet.
+
 Art. 46
 
 Übrige Beschwerde 7
@@ -561,7 +565,7 @@ Art. 52
 
 werden mit Busse 8 bestraft.
 2 Disziplinarvergehen kann der Vorstand der Viehversicherungskasse mit Verweis oder mit einer Ordnungsbusse bis
-zu Fr. 100.– bestrafen.
+zu Fr. 100.- bestrafen.
 3 Nach erfolgloser Mahnung kann der Vorstand die einem Säumigen obliegenden Arbeiten auf dessen Kosten durch
 Dritte besorgen lassen.
 
@@ -584,7 +588,6 @@ Rechtskraft
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
 
 Endnoten
-
 1
 
 A 1974, 863
@@ -618,3 +621,7 @@ Bund genehmigt am 28. Januar 2002
 8
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+9
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
