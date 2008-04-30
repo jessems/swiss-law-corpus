@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK)"
 short: "VAMK"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.4
 
 (VAMK)
-vom 10. November 2004 (Stand am 21. März 2006)
+vom 10. November 2004 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 36a Absatz 2 und 177 Absatz 1 des Landwirtschaftsgesetzes
@@ -220,20 +220,25 @@ SR 916.350.1
 3
 
 916.350.4
-Art. 7
 
 Landwirtschaft
 
+3 Eine Kontingentszuteilung nach Artikel 3b MKV wird der Basismenge unter dem
+
+Vorbehalt angerechnet, dass die betreffende Produzentin oder der betreffende Produzent im Milchjahr 2008/09 selber Milch produziert und vermarktet. Erreicht die
+vermarktete Milch dieser Produzentin oder dieses Produzenten die Höhe der angerechneten Menge nicht, so wird die Basismenge entsprechend gekürzt.3
+Art. 7
+
 Anpassung bei Zukauf zusatzkontingentsberechtigter Tiere
 
-Bei einem Tierzukauf, der die Voraussetzungen nach Artikel 11 MKV3 erfüllt,
+Bei einem Tierzukauf, der die Voraussetzungen nach Artikel 11 MKV4 erfüllt,
 erhöht sich die Basismenge der Organisation um 2000 Kilogramm je Tier für das
 dem Datum der Gesuchstellung folgende Milchjahr.
 Art. 8
 
 Anpassung bei Kontingentsübertragung
 
-Werden Kontingente nach den Artikeln 3, 4 oder 5 MKV4 von Produzentinnen oder
+Werden Kontingente nach den Artikeln 3, 4 oder 5 MKV5 von Produzentinnen oder
 Produzenten übernommen oder auf sie zurückübertragen, so erhöht sich die Basismenge der Organisation im Ausmass der übernommenen Kontingente.
 Art. 9
 
@@ -241,7 +246,7 @@ Anpassung beim Ablauf eines Aufzuchtvertrages
 
 1 Wird einer Produzentin oder einem Produzenten im Berggebiet nach Ablauf eines
 
-Aufzuchtvertrages nach Artikel 4 Absatz 1 Buchstabe b MKV5 ein Kontingent
+Aufzuchtvertrages nach Artikel 4 Absatz 1 Buchstabe b MKV6 ein Kontingent
 zurückübertragen, so verringert sich die Basismenge der Organisation im gleichen
 Ausmass.
 2 Sind beide betroffenen Produzentinnen oder Produzenten von der Kontingentie-
@@ -263,7 +268,24 @@ nicht in eine Organisation, deren Mitglieder von der Milchkontingentierung ausge
 3 Schliesst die Organisation eine Produzentin oder einen Produzenten aus, so wird
 
 deren oder dessen Anteil an der Basismenge der neuen Organisation oder der Produzentin oder dem Produzenten als Kontingent zugeteilt.
+
+3
+4
+5
+6
+
+4
+
+Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Mai 2008 (AS 2008 373).
+SR 916.350.1
+SR 916.350.1
+SR 916.350.1
+
+Ausstieg aus der Milchkontingentierung
+
 Art. 11
+
+916.350.4
 
 Auflösung einer Organisation
 
@@ -271,22 +293,7 @@ Wird eine Organisation aufgelöst und wechseln die Produzentinnen und Produzente
 nicht nach Artikel 10 Absatz 1 in eine andere Organisation, so teilt das Bundesamt
 für Landwirtschaft (Bundesamt) den betroffenen Produzentinnen und Produzenten je
 ein Kontingent entsprechend ihrem Anteil an der Basismenge zu.
-
-3
-4
-5
-
-4
-
-SR 916.350.1
-SR 916.350.1
-SR 916.350.1
-
-Ausstieg aus der Milchkontingentierung
-
 Art. 12
-
-916.350.4
 
 Mehrmenge
 
@@ -326,7 +333,11 @@ Administration
 nimmt die Anpassungen vor.
 2 Zusätzlich obliegen ihr folgende Aufgaben:
 
-a.6 Nachführen der Daten über die vermarktete Milch;
+a.7 Nachführen der Daten über die vermarktete Milch;
+
+7
+8
+
 b.
 
 Nachführen der Basismenge nach den im Laufe eines Milchjahres vorgenommenen Anpassungen;
@@ -337,21 +348,11 @@ Bereitstellen der Unterlagen je Quartal für das Controlling der Mehrmenge;
 
 d.
 
-...7
-
-3 Beauftragt die Organisation eine andere Stelle mit der Administration, so muss sie
-
-dies dem Bundesamt melden.8
-
-6
-7
-8
+...8
 
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 895).
 Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
-(AS 2006 895).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 895).
 
 5
@@ -360,6 +361,9 @@ Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 
 Landwirtschaft
 
+3 Beauftragt die Organisation eine andere Stelle mit der Administration, so muss sie
+
+dies dem Bundesamt melden.9
 Art. 15
 
 Sanktionen
@@ -387,9 +391,9 @@ Milchjahres vereinbarten Änderungen und die neuen Milchkaufverträge;
 
 c.
 
-bis zum 10. Tag des folgenden Monats die in einem Monat insgesamt vermarktete Milch je Produzentin und Produzent.9
+bis zum 10. Tag des folgenden Monats die in einem Monat insgesamt vermarktete Milch je Produzentin und Produzent.10
 
-2 und 3 ...10
+2 und 3 ...11
 
 5. Abschnitt: Verfahren
 Art. 17
@@ -403,6 +407,7 @@ reichen. Die Organisation reicht das Gesuch für die ihr angeschlossenen Produze
 
 9
 10
+11
 
 6
 
@@ -424,6 +429,17 @@ d.
 
 Reglement zur Verteilung der Basismenge auf die Mitglieder;
 
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 895).
+
+Ausstieg aus der Milchkontingentierung
+
+916.350.4
+
 e.
 
 Sanktionskatalog;
@@ -437,16 +453,7 @@ g.
 
 Nachweis, dass die Administration sichergestellt ist.
 
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 895).
-Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
-(AS 2006 895).
-
-Ausstieg aus der Milchkontingentierung
-
 Art. 18
-
-916.350.4
 
 Gesuchsfrist
 
@@ -456,10 +463,10 @@ te vor dem Beginn des Milchjahres (1. Mai) einzureichen, ab dem die Produzentinn
 2 Erfüllt die Organisation die Anforderungen nach Artikel 3, 4 oder 5, so kann sie
 
 Gesuche für Produzentinnen und Produzenten, die im Gesuch nach Absatz 1 nicht
-angegeben wurden, noch bis Ende Februar einreichen.11
+angegeben wurden, noch bis Ende Februar einreichen.12
 3 Gesuche von Produzentinnen und Produzenten, die von der Milchkontingentierung
 ausgenommen werden wollen und die sich einer Organisation anschliessen, deren
-Produzentinnen und Produzenten bereits von der Milchkontingentierung ausgenommen wurden, sind bis Ende Februar einzureichen.12
+Produzentinnen und Produzenten bereits von der Milchkontingentierung ausgenommen wurden, sind bis Ende Februar einzureichen.13
 
 Art. 19
 
@@ -480,8 +487,8 @@ Unterlagen für die Vermarktung einer Mehrmenge
 
 Zur Vermarktung einer Mehrmenge nach Artikel 12 müssen dem Bundesamt insbesondere folgende Unterlagen und Nachweise eingereicht werden:
 
-11
 12
+13
 
 a.
 
@@ -497,14 +504,6 @@ c.
 
 Reglement zur Verteilung der Mehrmenge auf die Mitglieder;
 
-d.
-
-Vorschlag für ein gemeinsam mit dem Bundesamt durchzuführendes Controlling;
-
-e.
-
-Nachweis, dass und wie der Milchverwerter für die Festsetzung und Kontrolle der Milchmenge Verantwortung trägt.
-
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 895).
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
@@ -515,6 +514,14 @@ Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 916.350.4
 
 Landwirtschaft
+
+d.
+
+Vorschlag für ein gemeinsam mit dem Bundesamt durchzuführendes Controlling;
+
+e.
+
+Nachweis, dass und wie der Milchverwerter für die Festsetzung und Kontrolle der Milchmenge Verantwortung trägt.
 
 6. Abschnitt: Kontrollen und Verwaltungsmassnahmen
 Art. 21
@@ -544,9 +551,9 @@ die ihnen in einem Milchjahr zur Verfügung stehende Basismenge;
 
 b.
 
-die Anpassungen der Basismenge.13
+die Anpassungen der Basismenge.14
 
-3 ...14
+3 ...15
 4 Die Organisationen unterstehen der Aufsicht des Bundesamtes.
 
 Art. 23
@@ -555,8 +562,8 @@ Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis 30. April 2009.
 
-13
 14
+15
 
 8
 
