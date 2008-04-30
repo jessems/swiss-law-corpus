@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "262.1"
 title: "Gesetz über den Zivilprozess"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67065/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13054"
 format: "pdf"
 ---
@@ -93,6 +93,10 @@ Klägerschaft durchgeführt wurde;
 
 bei Ehestreitigkeiten;
 
+3a. 18
+
+bei Streitigkeiten aus eingetragener Partnerschaft;
+
 4.
 
 bei Interventions- und Regressklagen nach Art. 44-46;
@@ -100,8 +104,8 @@ bei Interventions- und Regressklagen nach Art. 44-46;
 5.
 
 in den von Gesetzes wegen in beschleunigtem oder summarischem Verfahren zu führenden Prozessen,
-ausgenommen, wenn ein Vermittlungsversuch ausdrücklich vorgeschrieben ist;
 
+ausgenommen, wenn ein Vermittlungsversuch ausdrücklich vorgeschrieben ist;
 6.
 
 bei Streitigkeiten aus dem Bundesgesetz über Schuldbetreibung und Konkurs, mit Ausnahme der Klagen nach Art.
@@ -263,10 +267,11 @@ Art. 35
 
 1 Handlungsunfähige Personen werden durch ihre Vormundin oder ihren Vormund beziehungsweise die Inhaberin oder
 den Inhaber der elterlichen Sorge vertreten.
-2 Zur selbstständigen Prozessführung sind urteilsfähige unmündige oder in ihrer Handlungsfähigkeit beschränkte
+2 Zur selbständigen Prozessführung sind urteilsfähige unmündige oder in ihrer Handlungsfähigkeit beschränkte
 Personen befugt bei Streitigkeiten über Rechte, die ihnen um ihrer Persönlichkeit willen zustehen (wie die
-Handlungsfähigkeit, Verehelichung und Scheidung mit Ausnahme der vermögensrechtlichen Auseinandersetzung), und
-über Rechtsgeschäfte, die sie nach den Bestimmungen des Privatrechtes selbstständig vornehmen können.
+Handlungsfähigkeit, Verehelichung und Scheidung beziehungsweise Begründung und Auflösung einer eingetragenen
+Partnerschaft mit Ausnahme der vermögensrechtlichen Auseinandersetzung), und über Rechtsgeschäfte, die sie nach
+den Bestimmungen des Privatrechtes selbständig vornehmen können. 18
 
 Art. 36
 
@@ -274,7 +279,6 @@ Art. 36
 
 1 Ist eine Partei offensichtlich unfähig, ihre Rechtssache gehörig zu führen, kann sie vom Gericht unter Ansetzung
 einer angemessenen Frist zur Bestellung einer Rechtsvertretung verpflichtet werden.
-
 2 Erscheint eine vormundschaftliche Vertretung für geboten, macht das Gericht der Vormundschaftsbehörde Anzeige.
 
 Art. 37
@@ -292,8 +296,8 @@ vertreten.
 4 Der Entzug der Vollmacht und die Niederlegung des Mandates sind dem Gericht und der Gegenpartei sofort
 anzuzeigen.
 5 Bezüglich des Rechtes zur vertraglichen Vertretung der Parteien vor den Gerichten bleibt Art. 60 des
-
 Gerichtsgesetzes 2 und die besondere Gesetzgebung hiezu vorbehalten.
+
 Art. 38
 
 2. Umfang
@@ -438,8 +442,8 @@ Prozessleitung
 1. allgemein
 
 1 Das Gericht prüft von Amtes wegen die Prozessvoraussetzungen in jedem Prozessstadium.
-2 Zur Verbesserung behebbarer Mängel wird das Geeignete durch Entscheide vor oder in der Verhandlung vor Gericht
 
+2 Zur Verbesserung behebbarer Mängel wird das Geeignete durch Entscheide vor oder in der Verhandlung vor Gericht
 angeordnet.
 3 Die Vorsitzende oder der Vorsitzende leitet das Prozessverfahren und hat dafür zu sorgen, dass den gesetzlichen
 Vorschriften und den richterlichen Anordnungen Folge geleistet und der Prozess möglichst rasch zu Ende geführt wird.
@@ -517,10 +521,9 @@ Zivil- oder Strafverfahren beeinflusst werden kann;
 
 im Einverständnis der Parteien.
 2 Gegen die Verfügung der Prozessleitung kann Rekurs an das Gericht erhoben werden.
-
 3 Die Sistierung auf unbestimmte Zeit fällt nach Ablauf eines Jahres dahin, sofern sie nicht wegen besonderer Gründe
-durch neuen Entscheid verlängert wird.
 
+durch neuen Entscheid verlängert wird.
 C.
 
 Zeitbestimmung, Säumnis, Vorladungen und Zustellungen
@@ -807,8 +810,8 @@ Verfügung.
 Art. 82
 
 Arten
-1. Endentscheid
 
+1. Endentscheid
 1 Sobald der Prozess spruchreif ist, fällt das Gericht den Endentscheid.
 2 Es legt ihm den Sachverhalt zu Grunde, wie er in diesem Zeitpunkt besteht.
 
@@ -909,6 +912,7 @@ mit der Zustellung des begründeten Entscheides;
 
 mit der Zustellung des Urteilsdispositivs, wenn die Parteien auf die vollständige Ausfertigung des Entscheides
 verzichten.
+
 2 Für Entscheide, die durch ein ordentliches Rechtsmittel weitergezogen werden können, tritt die Rechtskraft ein:
 
 1.
@@ -1001,8 +1005,8 @@ Vorschusspflicht
 1 Jede Partei ist verpflichtet, für die gesamten von ihr beantragten Prozesshandlungen die Gerichtskosten
 vorzuschiessen.
 2 Solange eine Partei den verlangten Vorschuss nicht leistet, unterbleibt die Prozesshandlung.
-3 Nichtleistung des Vorschusses binnen der bestimmten Frist gilt als Verzicht auf die betreffende Prozesshandlung,
 
+3 Nichtleistung des Vorschusses binnen der bestimmten Frist gilt als Verzicht auf die betreffende Prozesshandlung,
 sofern diese Folge ausdrücklich angedroht wurde.
 4 Die Prozessleitung entscheidet über die Vorschusspflicht; gegen ihre Verfügung kann Rekurs an das Gericht erhoben
 werden.
@@ -1188,8 +1192,8 @@ Auszüge und Abschriften
 
 Auszüge und Abschriften aus den Gerichtsakten sind von der Gerichtsschreiberin oder vom Gerichtsschreiber zu
 unterzeichnen und mit dem Amtsstempel der Gerichtskanzlei zu versehen; die Ausstellung erfolgt gegen eine Gebühr
-sowie Vergütung der Kosten.
 
+sowie Vergütung der Kosten.
 K.
 
 Eingaben an die Gerichte
@@ -1275,8 +1279,8 @@ das Datum des Eingangs des Rechtsbegehrens, der Vorladung und der Vermittlungsve
 3.
 
 das klägerische Rechtsbegehren und die Erklärung der beklagten Partei über Bestreitung, gänzliche oder teilweise
-
 Anerkennung der Klage;
+
 4.
 
 ein allfälliges Widerklagebegehren;
@@ -1314,7 +1318,7 @@ Art. 115
 4. Weisungsschein
 
 1 Können sich die Parteien nicht einigen oder erscheint die beklagte Partei nicht und übersteigt der Streitgegenstand
-den Wert von Fr. 300.–, stellt das Friedensrichteramt der Klägerschaft auf deren Verlangen einen Weisungsschein in
+den Wert von Fr. 300.-, stellt das Friedensrichteramt der Klägerschaft auf deren Verlangen einen Weisungsschein in
 Form einer Protokollabschrift aus.
 2 Wird binnen 60 Tagen von der Vermittlungsverhandlung beziehungsweise vom Ablauf der für den endgültigen
 Schluss des Protokolls angesetzten Frist die Klage nicht eingereicht, erlischt der Weisungsschein, sofern nicht die
@@ -1324,7 +1328,7 @@ Art. 116
 
 Urteil
 
-1 Übersteigt der Streitwert Fr. 300.– nicht und können sich die Parteien nicht einigen oder erscheint die beklagte Partei
+1 Übersteigt der Streitwert Fr. 300.- nicht und können sich die Parteien nicht einigen oder erscheint die beklagte Partei
 nicht, hat das Friedensrichteramt den Streit endgültig zu entscheiden.
 2 Das Friedensrichteramt hat für die Beweisführung eine zweite Verhandlung nur dann anzusetzen, wenn dies für die
 Beurteilung nötig erscheint.
@@ -1340,6 +1344,7 @@ Art. 117
 Vorverfahren
 
 1 Um einen Rechtsstreit vor dem Kantonsgerichtspräsidium in den Fällen von Art. 13 Abs. 2 Ziff. 2 und 3 des
+
 Gerichtsgesetzes 2 anhängig zu machen, hat die Klägerschaft die schriftliche Klage einzureichen; bei
 Zivilrechtsstreitigkeiten gemäss Art. 13 Abs. 2 Ziff. 2 des Gerichtsgesetzes 2 ist zudem der Weisungsschein des
 Friedensrichteramtes einzureichen.
@@ -1370,8 +1375,8 @@ Hauptverfahren
 
 1 Das Verfahren ist im Übrigen in der Regel mündlich.
 2 Zur mündlichen Verhandlung haben die Parteien ihre Urkunden mitzubringen, sofern sie diese nicht bereits im
-Vorverfahren eingereicht haben.
 
+Vorverfahren eingereicht haben.
 3 Liegt eine Streitsache nicht spruchreif vor, kann das Kantonsgerichtspräsidium von sich aus oder auf Antrag einer
 Partei Beweisergänzungen anordnen und weitere Verhandlungen ansetzen.
 4 Für die Verhandlung und das Beweisverfahren sind Art. 123 f., Art. 131 ff. und Art. 138 ff. sinngemäss anzuwenden.
@@ -1480,6 +1485,7 @@ die Stellungnahme zu den einzelnen klägerischen Beweismitteln;
 7.
 
 die systematische und nummerierte Zusammenfassung aller eigenen Beweismittel.
+
 2 Das Rechtsbegehren der beklagten Partei hat auf gänzliche oder teilweise Abweisung der Klage zu lauten.
 
 Art. 122
@@ -1558,8 +1564,11 @@ Art. 128
 
 Beweisentscheid
 
-1 Die Prozessleitung kann zwecks Bereinigung und Abnahme von Beweisen vor der Gerichtsverhandlung ein
+Art. 128
 
+Beweisentscheid
+
+1 Die Prozessleitung kann zwecks Bereinigung und Abnahme von Beweisen vor der Gerichtsverhandlung ein
 Vorverfahren anordnen.
 2 Sie kann die erheblich scheinenden Beweise abnehmen.
 3 Sie kann eine Beweisverfügung erlassen, in welcher anzugeben ist, über welche Tatsachen, durch welche Partei und
@@ -1634,6 +1643,7 @@ Beweisabnahme
 
 Sofern die Beweise nicht schon durch die Prozessleitung abgenommen worden sind, oder sofern sie ergänzt
 beziehungsweise aus besonderen Gründen wiederholt werden sollen, ordnet das Gericht die Beweisabnahme an.
+
 Art. 136
 
 Parteivorträge
@@ -1721,8 +1731,8 @@ Art. 144
 geführte Bücher, Pläne usw.
 2 Zum Zwecke der Benützung im Prozess abgegebene Bescheinigungen von Personen, die als Zeuginnen oder
 Zeugen einvernommen werden können, fallen ausser Würdigung und sind auf Antrag der Gegenpartei aus dem Recht zu
-weisen.
 
+weisen.
 Art. 145
 
 3. Beweisführung
@@ -1809,6 +1819,9 @@ Adoptivkind sowie Stiefeltern und das Stiefkind;
 der Ehegatte und der geschiedene Ehegatte einer Partei, dieser aber nur, sofern sich das Zeugnis auf die Zeit vor
 der Scheidung bezieht;
 
+2a. 18
+die Partnerin oder der Partner einer Partei während dem Bestehen einer eingetragenen Partnerschaft sowie
+nach deren Auflösung, sofern sich das Zeugnis auf die Zeit vor der Auflösung bezieht;
 3.
 
 die Vormundin beziehungsweise der Vormund oder die Beiständin beziehungsweise der Beistand einer Partei.
@@ -1837,14 +1850,15 @@ die Zeugnispflicht im Rahmen der Gesetzgebung verfügt.
 
 Art. 153
 
-3. nicht als Zeuginnen oder Zeugen einzuvernehmende Personen
+3. nicht als Zeuginnen oder Zeugen einzuvernehmen-de Personen
 
 1 In Sachen einer juristischen Person dürfen deren Organe, in Sachen einer Kollektiv- oder Kommanditgesellschaft
 deren Gesellschafterinnen oder Gesellschafter und im Prozess der Konkursmasse die Gemeinschuldnerin oder der
 Gemeinschuldner und die Konkursverwalterin oder der Konkursverwalter nicht als Zeugin oder Zeuge, sondern nur als
 Partei einvernommen werden.
-2 Wer für die Ehegatten bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation tätig gewesen
-ist, kann weder Zeugnis ablegen noch mündlich oder schriftlich Auskunft erteilen.
+2 Wer für die Ehegatten oder die eingetragenen Partnerinnen und Partner bei einer Ehe- oder Familienberatung
+beziehungsweise Paarberatung oder bei einer Stelle für Familien- oder Paarmediation tätig gewesen ist, kann weder
+Zeugnis ablegen noch mündlich oder schriftlich Auskunft erteilen. 18
 
 Art. 154
 
@@ -1890,7 +1904,6 @@ Art. 156
 b) Ergänzungsfragen
 
 Die Parteien können durch die Prozessleitung ergänzende Fragen stellen.
-
 Art. 157
 
 c) Konfrontation
@@ -1962,6 +1975,7 @@ Art. 165
 
 1 Der Augenschein wird entweder durch das Gericht oder durch eine aus seiner Mitte bestellte Kommission
 vorgenommen.
+
 2 Die Parteien sind zum Augenschein vorzuladen, wenn das Gericht nicht aus wichtigen Gründen ihren Ausschluss
 anordnet; erscheint eine Partei nicht, kann der Augenschein dennoch stattfinden.
 3 Zum Augenschein können auch Zeuginnen oder Zeugen und Sachverständige beigezogen werden.
@@ -1995,8 +2009,8 @@ Art. 169
 
 1 Die Sachverständigen haben ihr Gutachten nach bestem Wissen und Gewissen abzugeben.
 2 Sie sind unter Hinweis auf die strafrechtlichen Folgen gemäss Art. 307 StGB 8 bei der Instruktion auf diese Pflicht
-aufmerksam zu machen.
 
+aufmerksam zu machen.
 Art. 170
 
 4. Instruktion
@@ -2049,7 +2063,6 @@ Parteibefragung
 a) allgemein
 
 1 Jede Partei kann unter Vorbehalt von Art. 152 Ziff. 2 und 3 persönlich befragt werden; die Befragung kann von Amtes
-
 wegen angeordnet werden.
 2 Die Parteien sind von der Befragung zur Wahrheit zu ermahnen und darauf aufmerksam zu machen, dass sie zur
 Beweisaussage unter Straffolge nach Art. 177 angehalten werden können.
@@ -2124,6 +2137,7 @@ Grundsatz
 
 1 Soweit nicht in diesem Gesetz oder in der Bundesgesetzgebung Abweichungen vorgesehen sind, gelten im
 Offizialverfahren sinngemäss die für das ordentliche Gerichtsverfahren aufgestellten Bestimmungen.
+
 2 Das Gericht ist an das Anbringen und die Beweisanträge der Parteien nicht gebunden; es hat die Tatsachen, die für
 die Streitsache von Bedeutung sind, zur Feststellung der materiellen Wahrheit von Amtes wegen abzuklären.
 3 Das Gericht darf auch im Offizialverfahren, soweit nicht besondere Gesetzesbestimmungen es erlauben, einer Partei
@@ -2216,7 +2230,6 @@ a) Gesuch
 1 Das schriftliche Gesuch um Scheidung auf gemeinsames Begehren nach Art. 111 und 112 ZGB 9 ist beim
 
 Kantonsgerichtspräsidium einzureichen.
-
 2 Dem Gesuch ist eine allfällige Vereinbarung über die Scheidungsfolgen mit den erforderlichen Belegen beizulegen.
 
 Art. 192
@@ -2273,6 +2286,18 @@ Art. 196
 
 Wird die Ehe auf Klage hin geschieden oder getrennt, ist das Gericht in bezug auf die Nebenfolgen nicht an die
 Parteianträge gebunden.
+Art. 196a
+
+Auflösung der eingetragenen Partnerschaft 18
+
+1 Die Bestimmungen von Art. 188 bis 195 finden sinngemäss Anwendung auf die Auflösung einer eingetragenen
+Partnerschaft auf gemeinsames Begehren (Art. 29 PartG 19 ). Nicht anwendbar sind die Regeln bezüglich der
+Bedenkzeit.
+
+2 Art. 196 findet sinngemäss Anwendung bei der Klage auf Auflösung der eingetragenen Partnerschaft (Art. 30 PartG
+
+19 ).
+
 Art. 197
 
 Statusprozesse, Vaterschafts- und Unterhaltssachen
@@ -2288,8 +2313,8 @@ Art. 198
 1 Die Parteien und Dritte haben sich den für eine Begutachtung erforderlichen Untersuchungen zu unterziehen.
 2 Die Weigerung einer Partei würdigt das Gericht nach Art. 139, wobei Art. 183 Abs. 4 sinngemäss anwendbar ist.
 3 Auf Dritte finden die Bestimmungen über das Zeugnisverweigerungsrecht Anwendung; die unberechtigte Weigerung
-
 zieht die Folgen von Art. 154 nach sich.
+
 Art. 199
 
 3. Klage des Kindes
@@ -2351,6 +2376,7 @@ Summarisches Verfahren
 1. Anwendungsbereich
 
 Die Bestimmungen über das summarische Verfahren finden Anwendung bei allen Streitsachen, für die bundesrechtlich
+
 oder kantonalrechtlich ein summarisches Prozessverfahren vorgeschrieben ist.
 Art. 206
 
@@ -2449,6 +2475,7 @@ Einstweilige Verfügungen
 1. Zulässigkeit, Wirkung
 
 1 In den Fällen, in denen einer Person ein nicht leicht zu ersetzender Schaden bevorsteht, der durch eine vorsorgliche
+
 richterliche Anordnung abgewendet werden kann, wird vom Kantonsgerichtspräsidium eine einstweilige Verfügung
 erlassen. Ist die Streitsache bereits rechtshängig, entscheidet die Prozessleitung derjenigen Gerichtsinstanz über die
 Anordnung vorsorglicher Massnahmen, bei welcher das Verfahren hängig ist.
@@ -2465,7 +2492,6 @@ Art. 211
 Ist die Streitsache, über die eine einstweilige Verfügung erlassen wurde, noch nicht rechtshängig, aber einklagbar, hat
 das Kantonsgerichtspräsidium der gesuchstellenden Partei eine angemessene Frist zur Einreichung der Klage
 anzusetzen unter der Androhung, dass die Verfügung sonst dahinfalle.
-
 Art. 212
 
 Allgemeine Bestimmungen
@@ -2499,7 +2525,7 @@ Art. 215
 4. Folgen des Ungehorsams 17
 
 Das Kantonsgerichtspräsidium kann die im Befehlsverfahren gefällten Entscheide mit der Androhung verbinden, dass
-deren Übertretung auf Antrag mit Busse bis Fr. 1‘000.– bestraft wird.
+deren Übertretung auf Antrag mit Busse bis Fr. 1‘000.- bestraft wird.
 Art. 216
 
 5. Rechtsmittel
@@ -2527,12 +2553,12 @@ Ersatzvornahme;
 3.
 
 polizeiliche Hilfe.
-
 2 Bevor es zu einem Zwangsmittel greift, ist dieses der betroffenen Person anzudrohen unter Einräumung einer
+
 angemessenen Frist für die Erfüllung.
 3 Die Ersatzvornahme und die Anforderung polizeilicher Hilfe richten sich sinngemäss nach den Paragraphen 130 und
-131 der Verwaltungsrechtspflegeverordnung 10 .
 
+131 der Verwaltungsrechtspflegeverordnung 10 .
 D.
 
 Beweissicherung
@@ -2617,6 +2643,7 @@ Art. 224
 Grundsatz
 
 Eine Provokation ist zulässig, wenn es ungewiss ist, ob Personen vorhanden sind, die dingliche Ansprüche gegen die
+
 Provokantin oder den Provokanten besitzen, und wenn diese beziehungsweise dieser ein rechtlich schützenswertes
 Interesse nachweist, über diese Ansprüche Sicherheit zu erhalten.
 Art. 225
@@ -2702,6 +2729,7 @@ Aufhebungsverhandlung
 Aufhebung darf nur dann erfolgen, wenn sich die gesuchstellende Partei über ihr Ausbleiben am Gerichtstage durch
 hinlängliche Entschuldigungsgründe rechtfertigen kann.
 2 Wird der Versäumnisentscheid aufgehoben, ist unmittelbar auf die Streitsache selbst einzutreten.
+
 3 Gegen die Abweisung des Aufhebungsgesuches kann binnen zehn Tagen seit der Zustellung beim Obergericht
 Nichtigkeitsbeschwerde erhoben werden.
 
@@ -2718,7 +2746,8 @@ Art. 234
 
 Anwendung des Konkordates
 
-Für die Schiedsgerichtsbarkeit findet das Konkordat über die Schiedsgerichtsbarkeit 11 vom 27. März 1969 Anwendung.
+Für die Schiedsgerichtsbarkeit findet das Konkordat über die Schieds-gerichtsbarkeit 11 vom 27. März 1969
+Anwendung.
 Art. 235
 
 Zuständige Behörde
@@ -2732,7 +2761,6 @@ für die in Art. 3 Abs. 2 Buchstaben a-e und g des Konkordates 11 umschriebenen 
 2.
 
 zum Erlass von Verfügungen und Entscheiden gemäss Art. 179, 180, 183, 184, 185 und 193 des Bundesgesetzes
-
 über das Internationale Privatrecht 12 .
 2 Die Kassationsabteilung des Obergerichtes ist zuständig:
 
@@ -2791,6 +2819,7 @@ Appellationserklärung
 
 1 Die Appellation ist binnen 20 Tagen seit der Zustellung des erstinstanzlichen Entscheides in zweifacher Ausfertigung
 bei derjenigen Instanz zu erklären, die den Entscheid erlassen hat.
+
 2 Die Appellationserklärung muss die Anträge auf Änderung des angefochtenen Entscheides enthalten.
 
 Art. 239
@@ -2821,10 +2850,8 @@ Art. 242
 Neues Vorbringen und Klageänderung
 
 1 Neue Tatsachen und Beweismittel sind zulässig, es sei denn, dass sie infolge groben Verschuldens vor der ersten
-
 Instanz nicht vorgebracht wurden; Art. 138 Abs. 1 ZGB 9 bleibt vorbehalten.
 2 Neue Rechtsbegehren nach Art. 131 Abs. 2 sind zulässig, es sei denn, dass sie infolge groben Verschuldens vor der
-
 ersten Instanz nicht vorgebracht wurden. Art. 138 Abs. 1 und 2 ZGB 9 bleiben vorbehalten.
 3 Sie sind zusammen mit allfällig weiteren Vorfragen grundsätzlich in der Appellationserklärung, beziehungsweise von
 der Appellatin oder vom Appellaten binnen 20 Tagen seit Zustellung der Appellation, schriftlich geltend zu machen;
@@ -2868,6 +2895,7 @@ Zulässigkeit, Zuständigkeit, Wirkung
 
 1 Gegen Verfügungen der Prozessleitung an die betreffende Gerichtsabteilung beziehungsweise gegen Verfügungen
 des Kantonsgerichtspräsidiums an die Kleine Kammer des Kantonsgerichts ist in den in diesem Gesetz vorgesehenen
+
 Fällen der Rekurs zulässig.
 2 Er hat die Überprüfung des angefochtenen Entscheides in tatbeständlicher und rechtlicher Hinsicht zum Gegenstand.
 3 Dem Rekurs kommt aufschiebende Wirkung zu, soweit die Prozessleitung nicht etwas anderes verfügt.
@@ -3042,6 +3070,7 @@ Neue Beurteilung
 1 Wird die Revision bewilligt, hebt das Gericht den früheren Entscheid auf; das in erster Instanz zuständige Gericht fällt
 einen neuen Entscheid.
 2 Das Verfahren richtet sich nach den für die betreffende Instanz geltenden Bestimmungen.
+
 3 Gegen den neuen Entscheid sind die gleichen Rechtsmittel gegeben, die gegenüber dem ersten Entscheid zu
 Gebote standen.
 
@@ -3069,8 +3098,8 @@ Schuldbetreibungs- und Konkursgesetzes vollstreckt werden.
 Art. 260
 
 Entscheid zu andern Leistungen
-
 1. allgemein
+
 1 Lautet der Entscheid nicht auf Bezahlung einer bestimmten Geldsumme und wird ihm nicht freiwillig Folge geleistet,
 kann bei der Justiz- und Sicherheitsdirektion das Begehren um Vollstreckung gestellt werden.
 2 Die Justiz- und Sicherheitsdirektion erlässt einen Vollstreckungsbefehl, der enthält:
@@ -3136,8 +3165,8 @@ Auswärtige Urteile
 1 Bundesgerichtliche und rechtskräftige Entscheide anderer Kantone werden wie hierortige rechtskräftige Entscheide
 vollstreckt.
 2 Die Vollstreckung ausländischer Entscheide richtet sich unter dem Vorbehalt völkerrechtlicher Verträge nach dem
-Bundesgesetz über das Internationale Privatrecht 12 .
 
+Bundesgesetz über das Internationale Privatrecht 12 .
 X.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -3157,7 +3186,6 @@ Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
-
 2 Es bedarf im Rahmen von Art. 52 der Schlusstitel zum Zivilgesetzbuch der Genehmigung durch den Bund.
 3 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 13 .
 4 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 11. Juli
@@ -3231,3 +3259,11 @@ Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 245, 2035; in Kra
 17
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+18
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+19
+
+SR 211.231
