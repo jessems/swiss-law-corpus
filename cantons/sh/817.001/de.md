@@ -1,195 +1,281 @@
 ---
 jurisdiction: "SH"
 number: "817.001"
-title: "Verordnung zum Bundesgesetzüber Lebensmittel und Gebrauchsgegenstände"
+title: "Verordnung zum Einführungsgesetz zum Lebensmittelgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/73269/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/73271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14491"
 format: "pdf"
 ---
 
+817.001
+
 Verordnung
-zum Bundesgesetz
-über Lebensmittel und Gebrauchsgegenstände
-(Kantonale Lebensmittelverordnung)
-vom 12. Dezember 1995
+zum Einführungsgesetz zum
+Lebensmittelgesetz (Kantonale
+Lebensmittelverordnung, LMV)
+vom 22. April 2008
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (LMG) vom 9. Oktober 1992 1) und gestützt auf Art. 44 des
-kantonalen Gesundheitsgesetzes vom 19. Oktober 1970 2),
+in Ausführung des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz,
+LMG) 1), der Lebensmittel- und Gebrauchsgegenständeverordnung
+2)
+vom 23. November 2005 (LGV) , der Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle
+(VSFK) 3), der Verordnung des EVD vom 23. November 2005 über
+die Hygiene beim Schlachten (VHyS) 4), der Verordnung vom 24.
+Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen
+im öffentlichen Veterinärdienst 5) sowie gestützt auf Art. 11 des Einführungsgesetzes zum Lebensmittelgesetz vom 17. Dezember
+2007 (EG LMG) 6)
 verordnet:
 
 I.
 
-Geltungsbereich
+Zuständigkeiten
 
-§ 1
-Gegenstand
-1 Die Verordnung regelt den Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (LMG) vom 9. Oktober 1992, soweit er
+§1
+Das Departement des Innern genehmigt die Ausbildungsreglemen- Departement
+des Innern
+te für die Lebensmittelkontrolleurinnen und -kontrolleure.
+§2
+1
+Das Amt für Lebensmittelkontrolle und Umweltschutz (ALU) leitet Amt für
+die Lebensmittelkontrolle, soweit sie nicht dem Veterinäramt über- Lebensmittelkontrolle und
+tragen ist.
+Umweltschutz
+und
+2
+Die Kantonstierärztin oder der Kantonstierarzt (Veterinäramt) lei- Veterinäramt
+tet die Lebensmittelkontrolle im Bereich:
+Amtsblatt 2008, S.545
+Schaffhauser Rechtsbuch 1997
 
-dem Kanton obliegt.
-2 In örtlicher Hinsicht erstreckt sich der Geltungsbereich dieser Verordnung neben dem Gebiet des Kantons Schaffhausen auch auf die
+1/2009
 
-Gemeinde Büsingen am Hochrhein gemäss dem Vertrag zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland
-über die Einbeziehung der Gemeinde Büsingen am Hochrhein in das schweizerische Zollgebiet vom 23. November 1964 3).
+1
+
+817.001
+
+Kantonale Lebensmittelverordnung
+
+a) der Tierhaltung und der Schlachtung;
+b) der Betriebe, die ausschliesslich der Fleischzerlegung dienen;
+c) der Fleischverarbeitungsbetriebe, die einer Schlachtanlage angegliedert sind oder einer Bewilligung nach Art. 13 LGV bedürfen.
+3
+Das ALU und das Veterinäramt koordinieren ihre Vollzugstätigkeiten.
+4
+Das ALU untersucht Lebensmittel und Gebrauchsgegenstände
+gemäss der Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen 7).
+5
+Die kantonalen Vollzugsorgane beurteilen die Gesuchsunterlagen
+für Neubauten, Umbauten und Einrichtungen von Betrieben, welche der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit. Im Sinne der eidgenössischen Hygienebestimmungen
+können die kantonalen Vollzugsorgane Richtlinien betreffend die
+Anforderungen an Räume und Einrichtungen erlassen, die der Herstellung, der Verarbeitung, der Lagerung, dem Transport oder der
+Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für
+Personalräume von Lebensmittelbetrieben.
+
+Kontrolle von
+Milchproduktionsbetrieben
+
+Schlachttierund
+Fleischuntersuchung
+
+2
+
+§3
+1
+Das Veterinäramt ist zuständig für den Vollzug der Bundesgesetzgebung im Bereich der Hygiene der Milchproduktion und vollzieht die entsprechenden Massnahmen. Für die Inspektion der
+Milchproduktionsbetriebe zieht das Veterinäramt wenn möglich
+entsprechend ausgebildete Kontrolleure des Landwirtschaftsamtes
+bei.
+2
+Bei Betrieben mit Direktzahlungen wird die Hygiene der Milchproduktion in der Regel im Rahmen der ÖLN-Kontrolle geprüft.
+3
+Das Landwirtschaftsamt koordiniert im Einvernehmen mit dem
+Veterinäramt die Kontrollen in der Milchproduktion mit weiteren
+Kontrollen in den Tierhaltungsbetrieben wie ÖLN-Kontrollen, amtstierärztlichen Kontrollen und Tierschutzkontrollen.
+4
+Das Veterinäramt bildet geeignete ÖLN-Kontrolleure für die Kontrolle im Bereich der Bundesgesetzgebung der Milchproduktion
+aus.
+§4
+1
+Das Veterinäramt organisiert die Tätigkeiten der Fleischkontrollorgane im Sinne von Art. 44 VSFK.
+
+Schaffhauser Rechtsbuch 1997
+
+817.001
+
+Kantonale Lebensmittelverordnung
+
+2
+Die Fleischkontrollorgane melden dem Veterinäramt Verstösse
+gegen die Tierschutz- und Tierseuchengesetzgebung.
+3
+Das Veterinäramt bestimmt die zuständigen Laboratorien für mikrobiologische, parasitologische und chemische Untersuchungen
+von Proben, soweit diese nicht durch das ALU bearbeitet werden
+können.
+
+§5
+1
+Das Veterinäramt bewilligt die Aufnahme beziehungsweise die Betriebsfür
+Wiederaufnahme der betrieblichen Tätigkeit von Schlachtanlagen bewilligung
+Schlachtbei Fertigstellung der Baute, wenn der Bau und die Einrichtungen anlagen
+des Schlachtbetriebes den massgeblichen Vorschriften entsprechen.
+2
+Das Gesuch ist vorgängig schriftlich einzureichen.
+3
+Erfordern ausreichende Gründe eine vorzeitige Aufnahme der betrieblichen Tätigkeit, kann das Veterinäramt eine provisorische Betriebsbewilligung erteilen, sofern die lebensmittelhygienischen, tierschutz- und tierseuchenrechtlichen Anforderungen erfüllt sind.
+4
+Bei der nachträglichen Feststellung von Mängeln der Schlachtanlage ordnet das Veterinäramt die Herstellung des rechtmässigen
+Zustandes an.
 
 II.
 
-Aufsicht und Organisation
+Schlussbestimmungen
 
-§ 2
-Aufsicht
-1 Das Departement des Innern übt die Aufsicht über den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus.
-2 Es genehmigt die Ausbildungsreglemente für die Lebensmittelkontrolleurinnen und -kontrolleure sowie die Fleischkontrolleurinnen und -
+§6
+Aufhebung
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+bisherigen
+- Verordnung zum Bundesgesetz über Lebensmittel und Ge- Rechts
+brauchsgegenstände (Kantonale Lebensmittelverordnung) vom
+12. Dezember 1995
+- Kantonale Fleischhygieneverordnung vom 12. Dezember 1995
+§7
+1
+Die Verordnung über die Gebühren für die Fleischkontrolle vom Änderung
+bisherigen
+19. März 1996 (SHR 817.102) wird wie folgt geändert:
+Rechts
+Ingress
+In Ausführung des Bundesgesetzes über Lebensmittel und
+Gebrauchsgegenstände vom 9. Oktober 1992 (LMG), der
+Verordnung vom 23. November 2003 über das Schlachten
+und die Fleischkontrolle (VSFK) und Art. 2 Abs. 2 und 4 des
+Einführungsgesetzes zum Lebensmittelgesetz vom 17. Dezember 2007 (EG LMG),
+Schaffhauser Rechtsbuch 1997
 
-kontrolleure.
-§ 3
-Vollzugsorgane und Aufgaben
-1 Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird vollzogen: 13)
+1/2009
 
-a) vom Amt für Lebensmittelkontrolle und Umweltschutz;
-b) von der Kantonstierärztin oder vom Kantonstierarzt.
-2 In den jeweiligen Zuständigkeitsbereich fallen namentlich folgende Aufgaben und Zuständigkeiten:
+3
 
-a) die Durchführung der Kontrolle gemäss Art. 24 ff. LMG;
-b) die Anordnung von Massnahmen gemäss Art. 28–31 LMG;
-c) die Bewilligungserteilung;
-d) die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen gemäss Art. 41 Abs. 2 LMG;
-e) die Zusammenarbeit mit dem Bund;
-f)
+817.001
 
-die Information der Öffentlichkeit gemäss Art. 43 LMG.
+Kantonale Lebensmittelverordnung
 
-3 Das Amt für Lebensmittelkontrolle und Umweltschutz untersucht Lebensmittel und Gebrauchsgegenstände gemäss der Vereinbarung über eine
+§ 1 Marginalie
+Betriebe mit geringer Kapazität
+§1
+Die Gebühren für die Schlachttier- und Fleischuntersuchung
+in Betrieben mit geringer Kapazität im Sinne von Art. 3 lit. l
+VSFK betragen:
+lit. a bis i unverändert
+§ 2 Satz 1
+Die Gebühr für die Schlachttier- und Fleischuntersuchung in
+Grossbetrieben im Sinne von Art. 3 lit. k VSFK beträgt Fr.
+0.023 pro Kilogramm Schlachtgewicht.
+§ 3 lit. b
+b) Grundgebühr pro Gang der Fleischkontrollorgane Fr. 20.-§4
+Die unter den §§ 1 - 3 aufgeführten Gebühren enthalten die
+Leistungen der Fleischkontrollorgane für die Schlachttier- und
+Fleischuntersuchung gemäss Art. 29 bis 35 und Art. 37 VSFK.
+§5
+Für Verrichtungen der Fleischkontrollorgane, für die nach Art.
+45 Abs. 2 lit. c und d LMG in Verbindung mit Art. 63 VSFK
+Gebühren erhoben werden, sowie bei Beanstandungen im
+Rahmen der Schlachttieruntersuchung ist der Zeitaufwand im
+Sinne von § 2 Abs. 1 der Verordnung über die Entschädigung
+der Beauftragten der Tierseuchenbekämpfung und des Tierschutzes, zuzüglich eines Verwaltungszuschlages von 25%,
+zu entrichten.
+Die Verordnung über die Entschädigung der Fleischkontrolleurinnen und Fleischkontrolleure vom 14. Januar 2004 (SHR 817.103)
+wird wie folgt geändert:
+Titel
+Verordnung über die Entschädigung der Fleischkontrollorgane
+2
 
-gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen vom 12. Oktober
-1999. 13)
-4 Weiter beurteilen die kantonalen Vollzugsorgane die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche
+Ingress
+In Ausführung von Art. 39, 40 und 45 des Bundesgesetzes
+über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (LMG) sowie Art. 48 der Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle
+(VSFK),
 
-der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit. Im Sinne der eidgenössischen Hygienebestimmungen können sie
-Richtlinien betreffend die Anforderungen an Räume und Einrichtungen erlassen, die der Herstellung, der Verarbeitung, der Lagerung, dem
-Transport oder der Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für Personalräume von Lebensmittelbetrieben. 13)
-5 ... 14)
+4
 
-§ 4
-Abgrenzung der kantonalen Zuständigkeiten
-1 Das Veterinäramt leitet die Lebensmittelkontrolle im Bereich:
+Schaffhauser Rechtsbuch 1997
 
-a)
-b)
-c)
-d)
+817.001
 
-der Tierhaltung und der Schlachtung;
-der Betriebe, die ausschliesslich der Fleischzerlegung dienen;
-der Fleischverarbeitungsbetriebe, die einer Schlachtanlage angegliedert sind;
-der für die Ausfuhr anerkannten Lager-, Zerlege- und Verarbeitungsbetriebe, die ausschliesslich Fleisch umschlagen.
+Kantonale Lebensmittelverordnung
 
-2 Auf kantonstierärztlichen Antrag hin führt das Kantonale Laboratorium soweit möglich mikrobiologische und chemische Untersuchungen im
+§1
+Diese Verordnung regelt die Entschädigung der Fleischkontrollorgane gestützt auf Art. 48 VSFK.
+2
+Die Entschädigungen werden für die Leistungen gemäss Art.
+58 und 59 VSFK sowie gemäss Art. 64i der eidgenössischen
+Tierschutzverordnung vom 27. Mai 1981 (TSchV) in Verbindung mit § 6 der kantonalen Tierschutzverordnung vom 29.
+Oktober 1983 entrichtet.
+1
 
-kantonstierärztlichen Zuständigkeitsbereich durch.
-3 Die Kantonschemikerin oder der Kantonschemiker leitet die Lebensmittelkontrolle, soweit sie nicht dem Veterinäramt übertragen ist.
-4 Die Kantonschemikerin oder der Kantonschemiker und das Veterinäramt koordinieren ihre Vollzugstätigkeiten.
-5 Die Fleischinspektorinnen und -inspektoren sowie die Fleischkontrolleurinnen und -kontrolleure können vom Kantonalen Laboratorium mit
+§2
+Die Entschädigungen der Fleischkontrollorgane mit Voll- oder
+Teilzeitpensen, insbesondere in Grossbetrieben im Sinne von
+Art. 3 lit. k VSFK, erfolgen gemäss den massgeblichen Bestimmungen des kantonalen Personalrechts.
+§3
+Die Stundenansätze der Fleischkontrollorgane mit stundenweisen Einsätzen, insbesondere in Grossbetrieben im Sinne
+von Art. 3 lit. k VSFK, werden vom Departement des Innern in
+Absprache mit dem Personalamt festgelegt.
+§ 4 Abs. 1
+1
+Sofern keine Anstellung der Fleischkontrollorgane für diese
+Funktion mit einem Voll- oder Teilzeitpensum vorliegt, werden
+die Entschädigungsansätze für den Einsatz in Betrieben mit
+geringer Kapazität im Sinne von Art. 3 lit. l VSFK und für ausserordentliche Einsätze grundsätzlich in Taxpunkten (TP)
+festgehalten.
+Zwischentitel vor § 5
+III. Einsatz in Betrieben mit geringer Kapazität und bei Einzeleinsätzen ohne Pensum
+§ 5 Marginalie
+Betriebe mit geringer Kapazität und ausserordentliche Einsätze
+§5
+Für die Verrichtungen in Betrieben mit geringer Kapazität im
+Sinne von Art. 3 lit. l VSFK sowie für ausserordentliche Einsätze werden die Fleischkontrollorgane ohne fixes Pensum
+folgendermassen entschädigt:
+lit. a und b unverändert
+lit. c Sockelbeitrag für Fleischkontrollorgane mit tierärztlichem
+Abschluss 13,5 TP
+lit. d bis l unverändert
+Schaffhauser Rechtsbuch 1997
 
-der Probenahme betraut werden.
-1/2004
+1/2009
 
-§ 5 13)
-Information
-1 Das Amt
+5
 
-für Lebensmittelkontrolle und Umweltschutz informiert die Gemeinderäte periodisch über die Ergebnisse der
-Kontrolluntersuchungen in den Gemeinden.
-2 Die Gemeinden informieren die Wasserbezügerinnen und –bezüger jährlich mindestens einmal umfassend über die Qualität des auf dem
+817.001
 
-Gemeindegebiet abgegebenen Trinkwassers.
-§ 6
-Pilzkontrolle
+Kantonale Lebensmittelverordnung
 
-Die Gemeinden können örtliche Pilzkontrolleurinnen und –kontrolleure für die Durchführung der amtlichen Pilzkontrolle bestellen.
-§ 7
-Untersuchungs-handlungen
-1 Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsorganen sinngemäss die Befugnisse der gerichtlichen Polizei im Sinne der
-Strafprozessordnung für den Kanton Schaffhausen vom 15. Dezember 1986 8) zu. Namentlich erforschen sie strafbare Handlungen im Bereich
+§ 7 Marginalie
+Grossbetriebe
+§7
+Die Entschädigung der Fleischkontrollorgane für die Verrichtungen in Grossbetrieben im Sinne von Art. 3 lit. k VSFK erfolgt entsprechend dem Zeitaufwand, der Art des Einsatzes
+und der Anstellung im Sinne von § 3 und 4 dieser Verordnung.
 
-der Lebensmittelgesetzgebung, sammeln die Beweismittel und überliefern der Widerhandlung verdächtige Personen dem Richter. Sofern
-erforderlich, können sie die Mitwirkung der Polizei beanspruchen.
-2 Die Ahndung von Übertretungen ist Sache der zuständigen Dienststellen. 13)
-
-III. Gebühren
-§ 8 13)
-Umfang
-1 Die Vollzugsorgane erheben für ihre Verwaltungstätigkeit Gebühren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
-2 Der Regierungsrat erlässt einen Gebührentarif für die Verrichtungen des Amtes für Lebensmittelkontrolle und Umweltschutz sowie für die
-
-Schlachttier- und Fleischuntersuchung.
-
-§ 9
-Entschädigung für Proben
-1 Auf Verlangen hin werden den Betroffenen nicht beanstandete Proben gemäss Art. 25 Abs. 4 LMG zum Ankaufswert vergütet, sofern sie den
-
-vom Bundesrat festgelegten Mindestwert erreichen.
-2 ... 14)
-
-IV. Rechtsschutz
-§ 10
-Einsprache
-
-Gegen Verfügungen über Massnahmen gemäss Art. 28–30 LMG kann innert fünf Tagen bei der verfügenden Behörde schriftlich Einsprache
-erhoben werden.
-§ 11
-Rekurs
-1 Gegen Einspracheentscheide und gegen Verfügungen, gegen welche die Einsprache gemäss § 10 nicht zulässig ist, kann beim Regierungsrat
-
-schriftlich Rekurs erhoben werden. Die Rechtsmittelfrist beträgt bei Rekursen gegen Verfügungen über Massnahmen im Rahmen der
-Lebensmittelkontrolle zehn Tage und bei Beschwerden gegen Verfügungen im Rahmen der Schlachttier - und Fleischuntersuchung fünf Tage
-von der Mitteilung an gerechnet.
-2 Das Amt für Lebensmittelkontrolle und Umweltschutz und das Veterinäramt erstatten einen Amtsbericht oder werden zu Expertisen
-beigezogen, falls sie nicht selber Einsprachebehörde sind. 13)
-
-§ 12
-Verwaltungs-gerichts-beschwerde
-
-Gegen Rekursentscheide des Regierungsrates kann innert 20 Tagen von der Mitteilung an gerechnet schriftlich Beschwerde an das Obergericht
-erhoben werden.
-
-V. Übergangs- und Schlussbestimmungen
-§ 13
-Altrechtliche Vollzugsorgane
-1 Die nach altem Recht ausgebildeten Ortsexpertinnen und -experten verbleiben bis zum Ende der laufenden Amtsperiode im Amt. Sofern sie
-
-den Einführungskurs zur neuen Lebensmittelgesetzgebung absolviert und die Prüfung bestanden haben, stellt ihnen das Kantonale Laboratorium
-ein Zulassungsattest aus.
-2 Für die nach altem Recht ausgebildeten Fleischschauerinnen und -schauer gelten die Anforderungen gemäss Art. 24 Abs. 3 und 4 der
-Verordnung über die Ausbildung der Kontrollorgane für die Fleischhygiene vom 1. März 1995 (VAFHy) 11).
-
-§ 14
-Aufhebung und Änderung von Erlassen
-
-Die folgenden Erlasse werden aufgehoben:
-a) die Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 8. Dezember
-1905 (Kantonale Lebensmittelverordnung) vom 12. Juni 1909;
-b) das Reglement für das Personal der Untersuchungsanstalt (Kantonales Laboratorium) vom 12. Juni 1909.
-§ 15
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+
+§8
+1
+Diese Verordnung tritt am 1. Mai 2008 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 8) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1995, S. 1697; Rechtsbuch 1964, Nr. 158
 1) SR 817.0.
-2) SHR 810.100.
-3) SR 0.631.112.136.
-6) SHR 120.100.
-7) SR 817.190.
-8) SHR 320.100.
-9) SHR 817.003.
-10) SHR 817.102.
-11) SR 817.191.54.
-12) Amtsblatt 1995, S. 1697.
-13) Fassung gemäss RRB vom 6. Januar 2004, in Kraft getreten am 1. Januar
-2004 (Amtsblatt 2004, S. 29).
-14) Aufgehoben durch RRB vom 6. Januar 2004, in Kraft getreten am 1. Januar
-2004 (Amtsblatt 2004, S. 29).
+2) SR 817.02.
+3) SR 817.190.
+4) SR 817.190.1.
+5) SR 916.402.
+6) SHR 817.100.
+7) SHR 817.002.
+8) Amtsblatt 2008, S. 545.
+
+6
+
+Schaffhauser Rechtsbuch 1997
