@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/126747/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/126758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -135,11 +135,11 @@ i
 die Kompetenzdelegation auf Grund der Zweisprachigkeit des Kantons.
 
 3 Die Direktorin oder der Direktor genehmigt die Reglemente des Generalsekretariats und der Ämter.
-4 Die Generalsekretärin oder der Generalsekretär, die stellvertretenden Generalsekretärinnen oder
+4 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sind
 
-stellvertretenden Generalsekretäre, die Leiterin oder der Leiter Ressourcen sowie die Vorsteherinnen und
-Vorsteher der Ämter sind der Direktorin oder dem Direktor unterstellt. Sie oder er erlässt ihre
-Stellenbeschreibungen.
+der Direktorin oder dem Direktor unterstellt. Sie oder er erlässt ihre Stellenbeschreibungen. [Fassung vom
+5. 3. 2008]
+
 Art. 7
 Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
 1 Die Generalsekretärin oder der Generalsekretär sowie die Vorsteherinnen und Vorsteher der Ämter
@@ -147,31 +147,17 @@ Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
 führen ihre Organisationseinheiten und sorgen für die Erfüllung der Aufgaben in ihrem Bereich. Sie
 arbeiten dabei mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit
 verwaltungsexternen Stellen zusammen.
-2 Die Generalsekretärin oder der Generalsekretär ist weisungsberechtigt gegenüber
+2 Die Generalsekretärin oder der Generalsekretär ist weisungsberechtigt gegenüber den Vorsteherinnen
 
-a
+und Vorstehern der Ämter. [Fassung vom 5. 3. 2008]
+3 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter legen
 
-den stellvertretenden Generalsekretärinnen und Generalsekretären,
-
-b
-
-der Leiterin oder dem Leiter Ressourcen und
-
-c
-
-den Vorsteherinnen und Vorstehern der Ämter.
-
-3 Die Generalsekretärin oder der Generalsekretär, die französischsprachige stellvertretende
-
-Generalsekretärin oder der französischsprachige stellvertretende Generalsekretär sowie die
-Vorsteherinnen und Vorsteher der Ämter legen Aufgaben, Kompetenzen und Verantwortung der direkt
-unterstellten Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die Organisation und die
-Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Regelung der Direktorin oder des
-Direktors über die Organisation und die Führung [Fassung vom 30. 6. 2004] . der Ergänzung bedarf. Diese
-Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Fachbereichen,
-Abteilungen und Unterabteilungen.
+Aufgaben, Kompetenzen und Verantwortung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter
+schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem
+Reglement, soweit die Regelung der Direktorin oder des Direktors über die Organisation und die Führung
+der Ergänzung bedarf. Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von
+Stäben, Fachbereichen, Abteilungen und Unterabteilungen. [Fassung vom 5. 3. 2008]
 Art. 8
-
 Französischsprachige stellvertretende Generalsekretärin oder französischsprachiger stellvertretender
 Generalsekretär
 1 Die französischsprachige stellvertretende Generalsekretärin oder der französischsprachige
@@ -179,6 +165,7 @@ Generalsekretär
 stellvertretende Generalsekretär ist für die französischsprachige Koordination verantwortlich und sorgt für
 die Erfüllung der Aufgaben in diesem Bereich. Sie oder er arbeitet dabei mit den Organisationseinheiten
 der Direktion und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
+
 2 Die französischsprachige stellvertretende Generalsekretärin oder der französischsprachige
 
 stellvertretende Generalsekretär leitet die französischsprachige Koordinationskonferenz.
@@ -320,8 +307,7 @@ führt die Aufsicht über die kantonale französischsprachige Schule in Bern,
 
 e
 
-führt die Erziehungsberatung sowie die Berufs-, Studien- und Laufbahnberatung von
-Jugendlichen und Erwachsenen,
+führt die Erziehungsberatung, [Fassung vom 5. 3. 2008]
 
 f
 
@@ -344,9 +330,10 @@ Berufsbildung,
 
 b
 
-entwickelt, organisiert und beaufsichtigt die Maturitäts- und Fachmittelschulen mit Fachmaturität
-[Fassung vom 23. 6. 2004] und die Berufsbildung nach den interkantonalen Vorschriften und nach
-den Vorschriften des Bundes und des Kantons,
+entwickelt, organisiert und beaufsichtigt die Maturitätsschulen und Fachmittelschulen mit
+Fachmaturität sowie die Berufsbildung, die Weiterbildung und die Berufsberatung nach den
+interkantonalen Vorschriften und nach den Vorschriften des Bundes und des Kantons, [Fassung
+vom 5. 3. 2008]
 
 c
 
@@ -363,8 +350,7 @@ kantonalen Berufsmaturitätskommission und der kantonalen Fachmaturitätskommiss
 
 e
 
-fördert Angebote der Weiterbildung und stellt deren Koordination sicher, [Fassung vom 9. 11.
-2005]
+... [Aufgehoben am 5. 3. 2008]
 
 f
 
@@ -378,19 +364,18 @@ Bildungscontrolling sicher.
 
 Art. 12
 Amt für Hochschulen (AH)
-
 1 Das Amt für Hochschulen
 
 a
 
 ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im
-Bereich der universitären Bildung, der Fachhochschulbildung und der Lehrerinnen- und
-Lehrerbildung,
+Bereich der universitären Bildung, der Fachhochschulbildung und Pädagogischen
+Hochschulbildung, [Fassung vom 5. 3. 2008]
 
 b
 
-führt die Aufsicht über die Universität, die Fachhochschule und die Lehrerinnen- und
-Lehrerbildung,
+führt die Aufsicht über die Universität, die Fachhochschulen und die Pädagogischen
+Hochschulen, [Fassung vom 5. 3. 2008]
 
 c
 
@@ -398,11 +383,11 @@ bietet Beratung und Information für Studierende und Lehrende der Hochschulen an
 
 d
 
-betreut die Zentralstelle für Lehrerinnen- und Lehrerfortbildung,
+... [Aufgehoben am 5. 3. 2008]
 
 e
 
-betreut das Medienzentrum Schulwarte Bern,
+... [Aufgehoben am 5. 3. 2008]
 
 f
 
@@ -410,10 +395,10 @@ entwickelt, in Zusammenarbeit mit den betroffenen Institutionen und Organisation
 hochschulpolitische Konzepte im Hinblick auf ein integriertes und international anerkanntes
 Hochschulsystem.
 
-2 Es betreut die kantonalen und interkantonalen Hochschulen, insbesondere die Universität, die Berner
+2 Es betreut die kantonalen und die interkantonalen Hochschulen und stellt das Controlling sicher.
 
-Fachhochschule, die deutschsprachige Lehrerinnen- und Lehrerbildung sowie die gemeinsame
-Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg und stellt das Controlling sicher.
+[Fassung vom 5. 3. 2008]
+
 Art. 13
 Amt für Kultur (AK)
 Das Amt für Kultur
@@ -493,7 +478,7 @@ zwei stellvertretende Generalsekretärinnen oder Generalsekretäre,
 
 c
 
-eine Leiterin oder einen Leiter Ressourcen,
+... [Aufgehoben am 5. 3. 2008]
 
 d
 
@@ -547,7 +532,6 @@ Pädagogische Hochschule, BSG 436.911]
 
 12. Kindergartenverordnung vom 30. Januar 1985 (KGV) [BSG 432.111]
 13. Volksschulverordnung vom 4. August 1993 (VSV) [BSG 432.211.1]
-
 14. Maturitätsschulverordnung vom 27. November 1996 (MaSV) [BSG 433.111]
 15. Diplommittelschulverordnung vom 19. September 1990 [Aufgehoben durch V vom 5. 4. 2005 über
 die Kantonalen Fachmittelschulen mit Fachmaturität; BSG 433.515]
@@ -593,108 +577,43 @@ II Konferenzen und Kommissionen der Erziehungsdirektion
 
 Anhang II
 Konferenzen und Kommissionen der Erziehungsdirektion
+
 1.
 
 Generalsekretariat
 
-1.1
-
-... [Aufgehoben am 30. 6. 2004]
-
-1.2
-
-Kirchlich-theologische Maturitätskommission
-
-1.3
-
-Französischsprachige Koordinationskonferenz
-
-1.4
-
-Verwaltungsrat des IFZ [Eingefügt am 30. 6. 2004]
-
+1.1 Französischsprachige Koordinationskonferenz [Fassung vom 5. 3. 2008]
+1.2 ... [Aufgehoben am 5. 3. 2008]
+1.3 ... [Aufgehoben am 5. 3. 2008]
+1.4 ... [Aufgehoben am 5. 3. 2008]
 2.
 
 Amt für Kindergarten, Volksschule und Beratung
 
-2.1
-
-Commission de l'Ecole cantonale de langue française de Berne
-
-2.2
-
-Commission des moyens d'enseignement et des plans d'études - COMEO
-
-2.3
-
-Kommission für Lehrplan- und Lehrmittelfragen - LPLMK
-
-2.4
-
-Commission de surveillance des services psychologiques pour enfants de la partie francophone
-
-2.5
-
-Erziehungsberatungskommission für den deutschsprachigen Kantonsteil
-
-2.6
-
-Konferenz der Leiterinnen und Leiter der Erziehungsberatungsstellen - LKEB
-
-2.7
-
-Ausbildungskommission (für Erziehungsberaterinnen und Erziehungsberater)
-
-2.8
-
-Berufsberatungskommission
-
-2.9
-
-Konferenz der Schulinspektorinnen und Schulinspektoren - IK
-
+2.1 Commission de l'Ecole cantonale de langue française de Berne
+2.2 Commission des moyens d'enseignement et des plans d'études - COMEO
+2.3 Kommission für Lehrplan- und Lehrmittelfragen - LPLMK
+2.4 Commission de surveillance des services psychologiques pour enfants de la partie francophone
+2.5 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil
+2.6 Konferenz der Leiterinnen und Leiter der Erziehungsberatungsstellen - LKEB
+2.7 Ausbildungskommission (für Erziehungsberaterinnen und Erziehungsberater)
+2.8 ... [Aufgehoben am 5. 3. 2008]
+2.9 Konferenz der Schulinspektorinnen und Schulinspektoren - IK
 2.10 ... [Aufgehoben am 28. 3. 2007]
 2.11 ... [Aufgehoben am 28. 3. 2007]
 3.
 
 Mittelschul- und Berufsbildungsamt
 
-3.1
-
-... [Aufgehoben am 30. 6. 2004]
-
-3.2
-
-Commission de l'école de maturité spécialisée [Fassung vom 9. 11. 2005]
-
-3.3
-
-Commission du gymnase français de Bienne
-
-3.4
-
-Kantonale Maturitätskommission - KMK
-
-3.5
-
-Kantonale Fachmaturitätskommission–KFMK [Fassung vom 5. 4. 2005]
-
-3.6
-
-Kommission für das deutschsprachige Gymnasium in Biel [Fassung vom 9. 11.2005]
-
-3.7
-
-Kommission für das Gymnasium Alpenstrasse Biel
-
-3.8
-
-... [Aufgehoben am 9. 11. 2005]
-
-3.9
-
-Kommission für das Gymnasium Burgdorf
-
+3.1 ... [Aufgehoben am 30. 6. 2004]
+3.2 Commission de l'école de maturité spécialisée [Fassung vom 9. 11. 2005]
+3.3 Commission du gymnase français de Bienne
+3.4 Kantonale Maturitätskommission - KMK
+3.5 Kantonale Fachmaturitätskommission–KFMK [Fassung vom 5. 4. 2005]
+3.6 Kommission für das deutschsprachige Gymnasium in Biel [Fassung vom 9. 11.2005]
+3.7 Kommission für das Gymnasium Alpenstrasse Biel
+3.8 ... [Aufgehoben am 9. 11. 2005]
+3.9 Kommission für das Gymnasium Burgdorf
 3.10 Kommission für das Gymnasium Hofwil
 3.11 Kommission für das Gymnasium Interlaken
 3.12 Kommission für das Gymnasium Köniz-Lerbermatt [Fassung vom 9. 11.2005]
@@ -705,10 +624,13 @@ Kommission für das Gymnasium Burgdorf
 3.17 Kommission für das Gymnasium Bern-Neufeld [Fassung vom 9. 11. 2005]
 3.18 Kommission für das Bildungszentrum Sekundarstufe II Langenthal
 3.19 Kommission für die Berner Maturitätsschule für Erwachsene
-3.20 Konferenz der Leiterinnen und Leiter der kantonalen Fachmittelschulen mit FachmaturitätFMSK [Fassung vom 5. 4. 2005]
+3.20 Konferenz der Leiterinnen und Leiter der kantonalen Fachmittelschulen mit Fachmaturität-FMSK
+[Fassung vom 5. 4. 2005]
+
 3.21 Rektorinnen- und Rektorenkonferenz - RRK
 3.22 Berufsbildungsrat - BBR
 3.23 Konferenz der Berufsfachschulen des Kantons Bern – KKB [Fassung vom 9. 11. 2005]
+
 3.24 Kantonale Berufsmaturitätskommission - KBMK
 3.25 Kommission für die Gewerblich-Industrielle Berufsschule Bern
 3.26 Kommission für die Schule für Gestaltung Bern und Biel
@@ -732,21 +654,14 @@ Kommission für das Gymnasium Burgdorf
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
 3.45 Kantonale Prüfungskommission Biel/Bienne-Seeland - KPK IV
 3.46 Commission d'examen cantonal Jura bernois - CEC V
-3.47 ... [Aufgehoben am 9. 11. 2005]
+3.47 Berufsberatungskommission [Fassung vom 5. 3. 2008]
+3.48 ... [Aufgehoben am 9. 11. 2005]
 –
 3.75
-4.
-Amt für Hochschulen
-
-4.1
-
-Koordinationskonferenz Berner Fachhochschule Erziehungsdirektion - BEFHERZ
-
-4.2
-
-Koordinationskonferenz Universität - Erziehungsdirektion - BEDUNI
-
-4.3– ... [Aufgehoben am 28. 3. 2007]
+4. Amt für Hochschulen
+4.1 Kirchlich-theologische Maturitätskommission []
+4.2 Koordinationskonferenz Universität - Erziehungsdirektion - BEDUNI
+4.7– ... [Aufgehoben am 28. 3. 2007]
 4.11
 4.12 ... [Aufgehoben am 30. 6. 2004]
 4.13 ... [Aufgehoben am 30. 6. 2004]
@@ -759,74 +674,40 @@ bis
 4.20 ... [Aufgehoben am 30. 6. 2004]
 4.21 ... [Aufgehoben am 30. 6. 2004]
 4.22 ... [Aufgehoben am 28. 3. 2007]
-4.23 Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil [Fassung vom 28. 3.
-2007]
+4.23 ... [Aufgehoben am 5. 3. 2008]
 
-4.24 Commission des congés de formation pour la partie francophone du canton [Fassung vom 28. 3.
-2007]
-
+4.24 ... [Aufgehoben am 5. 3. 2008]
 4.25 ... [Aufgehoben am 30. 6. 2004]
 4.26 ... [Aufgehoben am 30. 6. 2004]
-4.27 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion – PÄDHERZ
-[Eingefügt am 13. 8. 2003]
-
+4.27 ... [Aufgehoben am 5. 3. 2008]
 5.
 
 Amt für Kultur
 
-5.1
-
-Commission francophone chargée des affaires culturelles générales
-
-5.2
-
-Deutschsprachige Kommission für allgemeine kulturelle Fragen
-
-5.3
-
-Commission de littérature de langue française
-
-5.4
-
-Deutschsprachige Literaturkommission
-
-5.5
-
-Kommission für Theater und Tanz
-
-5.6
-
-Kommission für Kunst und Architektur
-
-5.7
-
-Musikkommission
-
-5.8
-
-Kommission für Foto und Film
-
-5.9
-
-Kommission für angewandte Kunst
-
+5.1 Commission francophone chargée des affaires culturelles générales
+5.2 Deutschsprachige Kommission für allgemeine kulturelle Fragen
+5.3 Commission de littérature de langue française
+5.4 Deutschsprachige Literaturkommission
+5.5 Kommission für Theater und Tanz
+5.6 Kommission für Kunst und Architektur
+5.7 Musikkommission
+5.8 Kommission für Foto und Film
+5.9 Commission culturelle interjurassienne CCIJ [Fassung vom 5. 3. 2008]
 5.10 Fachkommission für Archäologie
 5.11 Fachkommission für Denkmalpflege
 5.12 Fachkommission (für Bauernhausforschung)
 5.13 Fachkommission (für Kunstdenkmäler)
 5.14 Kantonale Kommission für Schul- und Gemeindebibliotheken
-6.bis ... [Aufgehoben am 17. 9. 2003]
-6.2
-7.
-Amt für zentrale Dienste
-7.1
+6.
 
-Fachgremium für die stipendienrechtliche Anerkennung von Ausbildungsgängen und
-Ausbildungsstätten
+... [Aufgehoben am 17. 9. 2003]
+
+7.
+
+... [Aufgehoben am 5. 3. 2008]
 
 Anhang III
 27.11.2002 V
-
 BAG 03-5, in Kraft am 1. 1. 2003
 Änderungen
 13.8.2003 V
@@ -848,6 +729,7 @@ Januar 2005 in Kraft.
 15.6.2005 V
 über die Anstellung der Lehrkräfte, BAG 05–61 (II.), in Kraft am 1. 8. 2005
 2.11.2005 V
+
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 9.11.2005 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–136 (Art. 151), in Kraft am 1.
@@ -856,3 +738,5 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 über die Anstellung der Lehrkräfte, BAG 06–47 (II.), in Kraft am 1. 8. 2006
 28.3.2007 V
 über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
+5.3.2008 V
+BAG 08–32, in Kraft am 1. 5. 2008
