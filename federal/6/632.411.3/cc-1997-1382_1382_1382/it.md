@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordinanza del 28 maggio 1997 sull'approntamento delle prove d'origine"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ sull’approntamento delle prove d’origine
 
 632.411.3
 
-del 28 maggio 1997 (Stato 1° maggio 2007)
+del 28 maggio 1997 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4, 5 e 7 capoverso 5 della legge federale del 25 giugno 19821 sulle
-misure economiche esterne,2
+visti gli articoli 3 capoverso 2, 4, 5 e 7 capoverso 5 della legge federale del
+25 giugno 19821 sulle misure economiche esterne,2
 ordina:
 Art. 1
 
@@ -55,8 +55,8 @@ RU 1997 1382
 1
 RS 946.201
 2
-Nuovo testo giusta il n. 21 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. 2 dell'all. all'O del 9 apr. 2008 sull’attestazione dell’origine non
+preferenziale delle merci (RS 946.31).
 3
 RS 632.421.0
 4
@@ -213,7 +213,7 @@ tasse dell’amministrazione delle dogane.
 
 RS 946.201
 [RU 1984 960, 2003 1126. RU 2007 1691 art. 6]. Vedi ora l’O del 4 apr. 2007 sugli
-emolumenti dell'Amministrazione federale delle dogane (RS 631.035).
+emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
 
 3
 

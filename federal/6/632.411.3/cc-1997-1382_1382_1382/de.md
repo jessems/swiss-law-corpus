@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,21 +14,21 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 1. Mai 2007)
+vom 28. Mai 1997 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4, 5 und 7 Absatz 5 des Bundesgesetzes vom
+gestützt auf die Artikel 3 Absatz 2, 4, 5 und 7 Absatz 5 des Bundesgesetzes vom
 25. Juni 19821 über aussenwirtschaftliche Massnahmen,2
 verordnet:
 Art. 1
 
 Grundsatz und Geltungsbereich
 
-1 Ursprungsnachweise
+1 Ursprungsnachweise und Lieferantenerklärungen sind im Inland nach den Bestim-
 
-und Lieferantenerklärungen sind im Inland nach den
-Bestimmungen der internationalen Verträge, die in Artikel 1 der Freihandelsverordnung vom 8. März 20023 und in Anhang 1 der Verordnung vom 27. Juni 19954 über
-die Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen
+mungen der internationalen Verträge, die in Artikel 1 der Freihandelsverordnung
+vom 8. März 20023 und in Anhang 1 der Verordnung vom 27. Juni 19954 über die
+Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen
 bestehen (ausgenommen EG und EFTA), aufgeführt sind, sowie der Ursprungsregelnverordnung vom 17. April 19965 auszustellen.6
 2 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete.
 
@@ -50,8 +50,8 @@ AS 1997 1382
 1
 SR 946.201
 2
-Fassung gemäss Anhang 4 Ziff. 21 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang Ziff. 2 der V vom 9. April 2008 über die Beglaubigung des
+nichtpräferenziellen Ursprungs von Waren (SR 946.31).
 3
 SR 632.421.0
 4
@@ -180,7 +180,7 @@ Aufgaben der Oberzolldirektion
 1 Die Oberzolldirektion erlässt Weisungen über die Vorprüfung, die Ausstellung und
 
 die Nachprüfung von Ursprungsnachweisen.
-2 Sie übt die unmittelbare Aufsicht über die Handelskammern aus in bezug auf die
+2 Sie übt die unmittelbare Aufsicht über die Handelskammern aus in Bezug auf die
 
 Tätigkeiten, die ihnen diese Verordnung zuweist.
 3 Sie kann Exporteuren, die regelmässig Waren ausführen, die Bewilligung zur ver-
@@ -214,8 +214,8 @@ Widerhandlungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, wer:
 
-a.14 vorsätzlich oder fahrlässig in einem Verfahren zur Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder EUR-MED oder eines Ersatzursprungszeugnisses nach Formular A oder im Vor- oder Nachprüfungsverfahren
-unrichtige Angaben macht, erhebliche Tatsachen verschweigt oder unrichtige Belege über erhebliche Tatsachen vorlegt;
+a.14 vorsätzlich oder fahrlässig in einem Verfahren zur Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder EUR-MED oder eines Ersatzursprungszeugnisses nach Formular A oder im Vor- oder Nachprüfungsverfahren unrichtige Angaben macht, erhebliche Tatsachen verschweigt oder unrichtige
+Belege über erhebliche Tatsachen vorlegt;
 b.
 
 vorsätzlich oder fahrlässig unrichtige Ursprungsnachweise ausstellt oder verwendet;
