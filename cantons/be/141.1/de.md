@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129100/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/129119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1178,12 +1178,14 @@ Abstimmungskreise
 
 Abstimmungskreis.
 
-2 Der Grosse Rat kann durch Dekret grosse Gemeinden in mehrere Abstimmungskreise aufteilen und
+2 Der Regierungsrat kann durch Verordnung Gemeinden in mehrere Abstimmungskreise aufteilen oder
 
-kleine Gemeinden einem andern Abstimmungskreis zuteilen. Die in Frage kommenden Gemeinden sind
-vorher anzuhören.
+einem anderen Abstimmungskreis zuteilen. Die in Frage kommenden Gemeinden sind vorher anzuhören.
+[Fassung vom 19. 11. 2007]
 3 Artikel 76 bleibt vorbehalten.
+4 Absatz 1 gilt zwingend für regionale Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 des
 
+Gemeindegesetzes vom 16. März 1998 [BSG 170.11](GG). [Eingefügt am 19. 11. 2007]
 Art. 75
 Abstimmungsräume
 1 Die Gemeinden stellen in jedem Abstimmungskreis wenigstens einen Abstimmungsraum, nach
@@ -1253,10 +1255,10 @@ Abstimmungsraum gegen Abgabe der Ausweiskarte ausgehändigt wird. Die Verwendung
 Wahlzettel ist in diesem Fall nicht gestattet. [Entspricht dem bisherigen Absatz 3]
 Art. 77a [Fassung vom 18. 1. 1994]
 Ausseramtliches Wahlmaterial [Fassung vom 18. 1. 1994]
+
 1 Die ausseramtlichen Wahlzettel bei Mehrheitswahlen und die zusätzlichen Wahlzettel mit Vordruck bei
 
 Verhältniswahlen werden zusammen mit dem Werbematerial versandt (Art. 77c).
-
 2 Wird kein Werbematerial versandt, so ist das ausseramtliche Wahlmaterial zum amtlichen Stimm- und
 
 Wahlmaterial zu legen.
@@ -1352,7 +1354,6 @@ Buchstaben a–d. [Fassung vom 10. 3. 1997]
 3 Der Regierungsrat regelt die Einzelheiten.
 
 Art. 78
-
 Verordnungen
 Der Regierungsrat erlässt Verordnungen über
 a
@@ -1416,8 +1417,8 @@ stellen, die Stimm- oder Wahlzettel ihres Abstimmungskreises nachzuprüfen.
 vorgenommen; das Ergebnis ist für die Ermittlung des Abstimmungs- oder Wahlergebnisses des
 Abstimmungs- oder Wahlkreises massgebend und wird den Gesuchstellern mitgeteilt.
 Art. 84
-Von Amtes wegen
 
+Von Amtes wegen
 1 Der Regierungsrat ordnet von sich aus eine amtliche Untersuchung an, wenn ihm Unregelmässigkeiten
 
 bei einer Abstimmung oder Wahl oder einem Volksbegehren zur Kenntnis gelangen.
@@ -1497,10 +1498,10 @@ Beschwerdebefugnis, Frist
 
 Interesse an deren Aufhebung oder Änderung hat, ist befugt, Stimmrechtsbeschwerde zu erheben.
 Abstimmungs- und Wahlbeschwerde kann jeder Stimmberechtigte führen.
+
 2 Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens aber
 
 drei Tage nach der Veröffentlichung der Ergebnisse einer Abstimmung oder Wahl, beim Regierungsrat
-
 einzureichen. [Fassung vom 5. 11. 1990]
 Art. 90 [Fassung vom 5. 11. 1990]
 Beschwerdeschrift
@@ -1568,6 +1569,7 @@ an den Nationalrat, wenn es sich um eine Beschwerde betreffend eine Nationalrats
 
 Verwaltungsverfahren [SR 172.021] und teilt ihn auch der Bundeskanzlei mit.
 Art. 95
+
 Weitere Verfahrensvorschriften; Kosten
 1 Auf die Verfahren finden vorbehältlich der nachfolgenden Bestimmungen die Vorschriften des Gesetzes
 
@@ -1624,8 +1626,8 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 30. Januar 1921 über die Volksabstimmungen und Wahlen,
 2. Gesetz vom 28. Februar 1932 über die Vereinfachung von Beamtenwahlen,
-3. Dekret vom 10. Mai 1921 über das Verfahren bei Volksabstimmungen und Wahlen,
 
+3. Dekret vom 10. Mai 1921 über das Verfahren bei Volksabstimmungen und Wahlen,
 4. Dekret vom 16. Februar 1970 über die verfassungsmässigen Volksbegehren,
 5. Dekret vom 17. Februar 1970 über die briefliche Stimmabgabe,
 6. Dekret vom 2. März 1870 betreffend die Begehren für Revision der Staatsverfassung oder für
@@ -1671,9 +1673,9 @@ BAG 97–122, in Kraft am 1. 1. 1998 [RRB Nr. 2019 vom 3. 9. 1997]
 16.3.1998 G
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 26.11.1998 G
+
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 99–60 (II.), in Kraft am 1. 1. 2000
 6.6.2000 G
-
 BAG 00–121, in Kraft am 1. 1. 2001
 20.11.2002 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 03–42 (II.), in Kraft am 1. 8. 2003
@@ -1685,3 +1687,5 @@ Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 18.4.2005 G
 BAG 05–113, in Kraft am 1. 1. 2006
+19.11.2007 G
+BAG 08–47, in Kraft am 1. 5. 2008

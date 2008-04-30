@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129100/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/129119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -1172,11 +1172,15 @@ Circonscriptions électorales
 1 Chaque commune municipale ou mixte forme, pour toute votation ou élection, une circonscription
 
 électorale.
-2 Le Grand Conseil peut, par voie de décret, partager les grandes communes en plusieurs
+2 Le Conseil-exécutif peut, par voie d'ordonnance, partager une commune en plusieurs circonscriptions
 
-circonscriptions électorales ou attribuer les petites communes à une autre circonscription électorale. Les
-communes concernées doivent être entendues au préalable.
+électorales ou l'attribuer à une autre circonscription électorale. Les communes concernées doivent être
+entendues au préalable. [Teneur du 19. 11. 2007]
 3 L'article 76 est réservé.
+4 L'alinéa 1 s'applique obligatoirement pour les votations populaires régionales au sens de l'article 138,
+
+alinéa 4 et de l'article 149 de la loi du 16 mars 1998 sur les communes (LC) [RSB 170.11]. [Introduit le 19.
+11. 2007]
 
 Art. 75
 Locaux de vote
@@ -1244,6 +1248,7 @@ de légitimation soit envoyée aux électeurs et que le bulletin de vote ou le b
 donné à ces derniers dans le local de vote contre remise de la carte de légitimation. Dans ce cas, l'emploi
 des bulletins électoraux non officiels n'est pas autorisé. [Ancien alinéa 3]
 Art. 77a [Teneur du 18. 1. 1994]
+
 Matériel de vote non officiel [Teneur du 18. 1. 1994]
 1 Les bulletins électoraux non officiels dans les élections au mode majoritaire et les bulletins électoraux
 
@@ -1338,6 +1343,7 @@ destinées à la collecte de signatures.
 
 Art. 77d [Ancien article 77c]
 3. Financement
+
 1 Les communes supportent les frais d'envoi des documents de propagande électorale lors des élections
 
 citées à l'article 77 b.
@@ -1402,11 +1408,11 @@ VII. Procédure et dispositions pénales
 1. Enquête officielle
 Art. 83
 Sur requête
+
 1 Tout membre d'un bureau électoral ou trois électeurs peuvent demander au plus tard trois jours après le
 
 scrutin le réexamen des bulletins de vote ou des bulletins électoraux de leur circonscription, en adressant
 une requête motivée au Conseil-exécutif.
-
 2 S'il se révèle que la demande de réexamen est justifiée, la Chancellerie d'Etat y procède; ce réexamen
 
 est alors concluant pour la détermination du résultat de l'élection ou de la votation dans la circonscription
@@ -1481,10 +1487,10 @@ détermination des résultats d'un scrutin.
 
 accepter son mandat ou ne peut plus continuer à l'exercer pour cause d'incompatibilité. [Introduit le 5. 11.
 1990]
+
 3 Celui qui est concerné par la décision constatant l'incompatibilité a également qualité pour former
 
 recours en matière électorale. [Introduit le 5. 11. 1990]
-
 Art. 89
 Droit d'interjeter recours; délai
 1 Quiconque est concerné par une décision relative à une élection ou votation et a un intérêt digne de
@@ -1609,8 +1615,8 @@ des juridictions civile et pénale; RSB 161.1.];
 170.11];
 3. Loi du 3 décembre 1971 sur les œuvres sociales [Abrogée par L du 11. 6. 2001 sur l'aide sociale
 (LASoc); RSB 860.1].
-Art. 100
 
+Art. 100
 Abrogation du droit en vigueur
 Les textes qui suivent sont abrogés:
 1. loi du 30 janvier 1921 concernant les votations et élections populaires;
@@ -1655,9 +1661,9 @@ ROB 95–78 (II); L sur le statut général de la fonction publique; en vigueur 
 14.3.1995 L
 ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale; en vigueur dès le 1. 1. 1996 ou
 le 1. 1. 1997 [ACE No 2348 du 6. 9. 1995]
+
 10.3.1997 L
 ROB 97–122; en vigueur dès le 1. 1. 1998
-
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 26.11.1998 L
@@ -1676,3 +1682,5 @@ bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1.
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 18.4.2005 L
 ROB 05–113; en vigueur dès le 1. 1. 2006
+19.11.2007 L
+ROB 08–47; en vigueur dès le 1. 5. 2008
