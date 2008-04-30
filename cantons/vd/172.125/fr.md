@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.125"
 title: "LOI sur la rémunération et les pensions des membres du Conseil d'Etat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99543/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/99569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19470"
 format: "pdf"
 ---
@@ -57,37 +57,53 @@ Art. 2b 7, 9
 
 …
 
-Prévoyance garantie par l'Etat 3, 7
+Prévoyance garantie par l'Etat 3, 7, 12
 a) Pension du conseiller d'Etat
 1
-Les membres du Conseil d'Etat ont droit à une pension lorsque:
-a. ils doivent résigner leur charge pour raison de santé;
-b. ils ne sont pas réélus après avoir exercé leur charge pendant quatre ans au moins;
-c. ils quittent volontairement leur charge, après l'avoir exercée pendant huit ans au moins.
+Les membres du Conseil d'Etat ont droit à une pension lorsque :
 Art. 3
 
-Art. 4 7
-1
+a.
+b.
+c.
 
-La pension est égale à 50 % du dernier traitement touché conformément à l'article 1er, alinéa 1, lettre a.
+ils doivent résigner leur charge pour raison de santé ;
+ils ne sont pas réélus après avoir exercé leur charge pendant cinq ans au moins ;
+ils quittent volontairement leur charge, après l'avoir exercée pendant dix ans au moins.
 
 2
 
-Si le conseiller d'Etat a exercé ses fonctions pendant plus de huit ans, le taux de 50 % est augmenté d'un pour cent pour
-chaque année en plus; il ne peut cependant être supérieur à 55 %.
-3
-
-Si le conseiller d'Etat a exercé ses fonctions moins de huit ans dans le cas de l'article 3, alinéa1, lettre b, le taux de 50 %
-est réduit d'un pour cent par année en moins.
-4
-
-Les fractions d'année comptent pour une année pleine.
-
-Art. 4a 3, 7
-
 …
 
+Art. 4
+Cessation de la charge pour cause de maladie 7, 12
+1
+Lorsque le membre du Conseil d'Etat doit résigner sa charge pour raison de santé (art. 3, al. 1, litt. a), la pension est fixée
+par décision du Conseil d'Etat. Elle est égale à 50% du dernier salaire annuel touché conformément à l'article 1, alinéa 1,
+sauf si des circonstances particulières justifient un taux inférieur. La décision est sujette à révision.
+Art. 4a
+Calcul de la pension 3, 7, 12
+1
+Dans les cas prévus prévu à l'article 3, alinéa 1, lettres b) et c), la pension est calculée en pourcentage du dernier salaire
+annuel touché, selon les taux suivants :
+– 7% par année de fonction jusqu'à cinq ans ;
+– 4% par année de fonction jusqu'à dix ans ;
+– 1% par année supplémentaire.
+2
+Lorsque le membre du Conseil d'Etat n'a pas atteint l'âge de cinquante-cinq ans au moment de l'ouverture de droit à la
+pension, celle-ci est réduite de 1% par année de moins par rapport à l'âge de cinquante-cinq ans.
+3
+
+La pension ne peut être inférieure à 15% ni supérieure à 60% du dernier traitement touché.
+
+4
+
+Les fractions d'année de fonction sont prises en considération au pro rata.
+
+172.125
 Art. 5 3, 7
+
+L. rémunération et pensions des membres du Conseil d'Etat
 
 …
 
@@ -103,11 +119,6 @@ c. s'il est invalide et a droit à une demi-rente de l'assurance-invalidité fé
 
 La pension est égale à 60 % de la pension dont bénéficiait le conseiller d'Etat ou dont il aurait bénéficié à la date de son
 décès s'il était devenu invalide.
-
-172.125
-
-L. rémunération et pensions des membres du Conseil d'Etat
-
 3
 
 Lorsque le mariage ou le partenariat enregistré a été contracté par un conseiller d'Etat pensionné avec une personne d'au
@@ -119,7 +130,8 @@ Art. 6a 7, 11
 
 Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint ou le partenaire d'un conseiller d'Etat obtient une
 allocation unique qui s'élève
-– au quadruple de la pension de conjoint ou de partenaire selon l'article 6, s'il n'a pas 35 ans révolus lors du décès;
+– au quadruple de la pension de conjoint ou de partenaire selon l'article 6, s'il n'a pas 35 ans révolus lors du
+décès;
 – au quintuple, s'il a entre 35 et 40 ans révolus lors du décès;
 – au sextuple, s'il a plus de 40 ans révolus lors du décès.
 2
@@ -152,13 +164,14 @@ Art. 8
 La pension d'un ancien conseiller d'Etat, les pensions de conjoint, de partenaire enregistré ou d'enfant sont réduites dans la
 mesure où, globalement ou cumulées avec
 – le traitement de fonctions publiques ou le revenu d'une autre activité lucrative du conseiller d'Etat,
-– les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité Aou toute
-autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles
-les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
+– les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité
+A
+ou toute autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou
+activité, pour lesquelles les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
 – les prestations de l'assurance-accidents fédérale B, de l'assurance militaire Cou d'une autre assurance-maladie ou
 accidents obligatoire en vertu de la législation fédérale,
-– les prestations de l'assurance-invalidité Dou de l'assurance-vieillesse et survivants fédérale E, à l'exception des rentes de
-vieillesse,
+– les prestations de l'assurance-invalidité Dou de l'assurance-vieillesse et survivants fédérale E, à l'exception des
+rentes de vieillesse,
 – elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1).
 2
 
@@ -173,31 +186,34 @@ La réduction s'opère proportionnellement sur chaque prestation.
 Le calcul de la réduction est révisé en cas
 – de modification de la situation de famille,
 – de naissance, modification ou suppression du droit à l'une des prestations mentionnées à l'alinéa 1.
+
 e) Indexation 7, 10
 Art. 9
 1
 Les pensions mentionnées aux articles 3 à 7 sont indexées dans la même mesure que les pensions servies aux autres
 magistrats et collaborateurs de l'Etat de Vaud.
-f) Prestation de départ 3, 7
-Art. 10
+
+172.125
+
+Gouvernement
+
+Indemnité de départ 3, 7, 12
+f) Prestation de départ
 1
-Le conseiller d'Etat qui quitte sa charge sans avoir droit à une pension obtient une prestation de départ égale à 22 % du
-dernier traitement touché, multiplié par le nombre d'années de ses fonctions; les fractions d'année sont prises en
-considération.
+Le membre du Conseil d'Etat qui quitte sa charge sans avoir droit à une pension obtient une indemnité de départ
+équivalente à son dernier salaire annuel, pour autant qu'il ait été en fonction durant deux années civiles complètes ; si cette
+condition n'est pas remplie, l'indemnité de départ est équivalente à six mois du dernier salaire annuel.
+Art. 10
+
 2
 
-Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud As'appliquent par analogie au transfert et au
+Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud {A}s'appliquent par analogie au transfert et au
 versement de la créance.
 g) Loi fédérale sur la prévoyance professionnelle 3, 7, 9
 Art. 11
 1
 Les membres du Conseil d'Etat ont droit au minimum aux prestations obligatoires selon la loi fédérale sur la prévoyance
 professionnelle A.
-
-172.125
-
-Gouvernement
-
 Art. 11a
 Information 3, 7, 9
 1
@@ -233,44 +249,34 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Entrée en vigueur : 01.01.1968
 
-Historique des modifications (Lr-CE)
+Tableau des modifications ( Lr-CE )
 
 172.125
 
 en vigueur
 Etat au 01.01.2007
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la rémunération et les pensions des membres du Conseil d'Etat (Lr-CE)
-lien vers acte en vigueur
-
+Loi sur la rémunération et les pensions des membres du Conseil
+d'Etat (Lr-CE)
 du 06.12.1967
 
 (RA/FAO 1967 344)
 
-Entrée en vigueur le 01.01.1968
+ev le 01.01.1968
 
 (RA/FAO 1967 344)
 
 EMPL :
-
 1er débat :
-
 2ème débat :
-
 29.11.1967 am 520
-
 29.11.1967 am 535
-
 06.12.1967 pm 774
-
 Titre changé par loi du 18.01.2005. Avant Loi sur les traitements et les pensions des membres du Conseil d'Etat
 
 172.125-01
 
-modif. en bloc le 08.12.1971
+modif. en
 
 (RA/FAO 1971 327)
 
@@ -278,80 +284,73 @@ ev le 01.01.1972
 
 (RA/FAO 1971 327)
 
+bloc le 08.12.1971
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.12.1971 pm 259
 
+1er débat :
 06.12.1971 pm 299
 
+2ème débat :
 08.12.1971 pm 624
 
 Art.
 1
 
-Modification
+En vigueur le
 
-172.125-02
+Etat
+Modification
 
 Alinéa(s)
 1a
 
-modif. en bloc le 27.11.1974
+172.125-02
 
-historique article
+modif. en
 
 (RA/FAO 1974 292)
+
+historique article
 
 ev le 01.01.1975
 
 (RA/FAO 1974 292)
 
+bloc le 27.11.1974
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 18.11.1974 pm 75
 
+1er débat :
 18.11.1974 pm 121
 
+2ème débat :
 27.11.1974 am 402
 
 Art.
 1
 
-172.125-03
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 1a
 
-historique article
-
-Modification
-
-modif. en bloc le 24.05.1978
-
 (RA/FAO 1978 151)
 
-ev le 26.07.1978
+172.125-03
 
-(RA/FAO 1978 151)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 16.05.1978 pm 492
 
+1er débat :
 16.05.1978 pm 504
 
+2ème débat :
 24.05.1978 am 834
 
 Art.
@@ -365,6 +364,9 @@ Art.
 11
 11a
 
+En vigueur le
+
+Etat
 Modification
 Introduction
 Modification
@@ -375,85 +377,97 @@ Modification
 Modification
 Introduction
 
-172.125-04
+historique article
+
+ev le 26.07.1978
+
+(RA/FAO 1978 151)
+
+bloc le 24.05.1978
 
 Alinéa(s)
 
-modif. en bloc le 26.02.1979
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 1979 61)
 
-ev le 01.07.1979
+172.125-04
 
-(RA/FAO 1979 61)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 20.02.1979 pm 2128
 
+1er débat :
 20.02.1979 pm 2166
 
+2ème débat :
 26.02.1979 am 2281
 
 Art.
 1
 
+En vigueur le
+
+Etat
 Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.07.1979
+
+(RA/FAO 1979 61)
+
+bloc le 26.02.1979
 
 Alinéa(s)
 1a
 
-historique article
+(RA/FAO 1979 472)
 
 172.125-05
 
-modif. en bloc le 26.11.1979
-
-(RA/FAO 1979 472)
-
-ev le 01.01.1980
-
-(RA/FAO 1979 472)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 21.11.1979 am 220
 
+1er débat :
 21.11.1979 am 226
 
+2ème débat :
 26.11.1979 pm 327
 
 Art.
 7a
 
+En vigueur le
+
+Etat
 Introduction
+
+historique article
+
+ev le 01.01.1980
+
+(RA/FAO 1979 472)
+
+bloc le 26.11.1979
 
 Alinéa(s)
 2
 
+historique article
+
 172.125-06
 
-modif. en bloc le 17.09.1980
-
-historique article
+modif. en
 
 (RA/FAO 1980 264)
 
@@ -461,21 +475,22 @@ ev le 01.01.1981
 
 (RA/FAO 1980 264)
 
+bloc le 17.09.1980
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.09.1980 pm 1363
 
+1er débat :
 10.09.1980 pm 1411
 
+2ème débat :
 17.09.1980 am 1647
 
 Art.
 1
 
+En vigueur le
+
+Etat
 Modification
 
 Alinéa(s)
@@ -483,35 +498,30 @@ Alinéa(s)
 
 172.125-07
 
-modif. en bloc le 18.06.1984
+modif. en
 
 historique article
 
 (RA/FAO 1984 190)
 
 ev le 01.01.1985
+3ème débat :
+18.06.1984 am 1780
 
 (RA/FAO 1984 190)
 
+bloc le 18.06.1984
 EMPL :
+30.05.1984 pm 1042
 
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-30.05.1984 pm
-1042
-
-30.5.84pm 1322,5.6.84 am1396,pm1425,
+30.5.84pm 1322,5.6.84
+am1396,pm1425,
 12.6.84pm1522
 
-13.06.1984 am 1669 13.06.1984 pm
-1699
-
-18.06.1984 am
-1780
+2ème débat :
+13.06.1984 am 1669
+13.06.1984 pm 1699
 
 Art.
 1
@@ -534,36 +544,56 @@ Art.
 13
 14
 
-172.125-08
+En vigueur le
+
+Etat
+Modification
+Introduction
+Introduction
+Abrogation
+Modification
+Abrogation
+Abrogation
+Introduction
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
 
 Alinéa(s)
 2
 
 2
 
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Abrogation
-Abrogation
-Introduction
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-
-modif. en bloc le 11.12.1989
-
 (RA/FAO 1989 483)
+
+172.125-08
+
+modif. en
+
+EMPL :
+05.12.1983 pm 1545
+
+1er débat :
+05.12.1989 pm 1564
+
+2ème débat :
+11.12.1989 pm 1827
+
+Art.
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 historique article
@@ -589,31 +619,41 @@ ev le 01.01.1990
 
 (RA/FAO 1989 483)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-05.12.1983 pm 1545
-
-05.12.1989 pm 1564
-
-11.12.1989 pm 1827
-
-Art.
-1
-
-Modification
-
-172.125-09
+bloc le 11.12.1989
 
 Alinéa(s)
 1a
 
-modif. en bloc le 29.05.1990
-
 (RA/FAO 1990 185)
+
+172.125-09
+
+modif. en
+
+EMPL :
+22.05.1990 am 621
+
+1er débat :
+22.05.1990 am 652
+
+2ème débat :
+29.05.1990 am 829
+
+Art.
+1
+2a
+2b
+11
+11a
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+Modification
+Modification
 
 historique article
 
@@ -621,65 +661,24 @@ ev le 01.04.1990
 
 (RA/FAO 1990 185)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-22.05.1990 am 621
-
-22.05.1990 am 652
-
-29.05.1990 am 829
-
-Art.
+bloc le 29.05.1990
 
 Alinéa(s)
-
 1,3
-
-1
-2a
-2b
-11
-11a
-
-172.125-10
-lien vers version 10
-
-Modification
-
-historique article
-
-Modification
-Abrogation
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-
-modif. en bloc le 18.01.2005
 
 (RA/FAO 04.02.2005)
 
-ev le 01.03.2005
+172.125-10
 
-(RA/FAO 25.03.2005)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 08.12.2004 pm 5995
 
+1er débat :
 08.12.2004 pm 6144, 6145
 
+2ème débat :
 18.01.2005 am 6974
 
 Art.
@@ -687,87 +686,131 @@ Titre
 1
 2a
 8
-9
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.03.2005
+
+(RA/FAO 25.03.2005)
+
+bloc le 18.01.2005
 
 Alinéa(s)
 
 1
+
+historique article
+historique article
+historique article
+
+9
+
 1
 
 172.125-11
-lien vers version 11
 
+Modification
+
+(RA/FAO 29.12.2006)
+
+modif. en
+
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 20.02.2007)
+
+bloc le 19.12.2006
 Art.
 6
 6a
 6b
 8
 
+172.125-12
+
 Alinéa(s)
 t,1,3
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
 1
 1
-
-172.125-12
-lien vers version 12
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-Modification
-Modification
-Modification
-Modification
-Modification
-
-modif. en bloc le 19.12.2006
-
-(RA/FAO 29.12.2006)
-
-Modification
-Modification
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 20.11.2007
-
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2007
-
-historique article
-historique article
-historique article
-historique article
 
 (RA/FAO 26.02.2008)
-lien vers texte FAO
 
-La version future est la version actuelle tant que la date d'entrée en vigueur n'est pas connue
+modif. en
 
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.05.2008
+
+(RA/FAO 18.04.2008)
+
+bloc le 20.11.2007
+Actes liés
+L'article 2 prévoit que les pensions qui ont pris naissance avant la date d'entrée en vigueur de la présente loi, ainsi que celles des membres du Conseil
+d'Etat entrés en fonction avant cette date, sont calculées selon les dispositions applicables antérieures à l'entrée en vigueur de la présente loi.
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+1
+Modification
+historique article
+3
+Modification
+historique article
+4
+Modification
+historique article
+4a
+t,1
+Modification
+historique article
+10
+
+172.125-13
+
+(RA/FAO 30.12.2008)
+
+modif. en
+bloc le 17.12.2008
+
+Actes liés
 Art.
 
 Alinéa(s)
 
-(RA/FAO 20.02.2007)
-lien vers texte FAO
+En vigueur le
 
-(RA/FAO )
-
-172.125
+Etat
 
 Tableau des commentaires (Lr-CE)
+
+172.125
 
 en vigueur
 
@@ -776,50 +819,53 @@ lien vers acte en vigueur
 Loi sur la rémunération et les pensions des membres du Conseil d'Etat (Lr-CE)
 du 06.12.1967
 Préambule
-Comm. A :
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 
 Art. 2a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
+Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. C : Loi fédérale du 19.06.1992 sur l’assurance militaire (RS 833.1)
+Comm. D : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
+Comm. E : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
