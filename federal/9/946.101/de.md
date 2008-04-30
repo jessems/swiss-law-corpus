@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20070101-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.101
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 28. November 2006)
+vom 25. Oktober 2006 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
@@ -48,10 +48,11 @@ Art. 3
 Schweizerischer Ursprung oder
 schweizerischer Wertschöpfungsanteil
 
-1 Eine Ware ist schweizerischen Ursprungs, wenn sie nach den Artikeln 6–9 der
+1 Eine Ware ist schweizerischen Ursprungs, wenn sie nach den Artikeln 9–16 der
 
-Verordnung vom 4. Juli 1984 2 über die Ursprungsbeglaubigung in der Schweiz
-erzeugt, bearbeitet oder verarbeitet wurde.
+Verordnung vom 9. April 2008 2 über die Beglaubigung des nichtpräferenziellen
+Ursprungs von Waren vollständig gewonnen oder hergestellt oder ausreichend
+be- oder verarbeitet worden ist.3
 2 Ist eine Ware nicht schweizerischen Ursprungs, so muss der Mindestanteil der
 
 schweizerischen Wertschöpfung am Auftragswert des Exportgeschäfts 50 Prozent
@@ -60,12 +61,14 @@ Versicherung auch abschliessen, wenn dieser Mindestanteil unterschritten wird.
 3 Als Wertschöpfung gilt die Differenz zwischen Auftragswert des Exportvertrages
 
 und ausländischen Zu- und Unterlieferungen oder Leistungen.
-
 AS 2006 4403
 1
 SR 946.10
 2
 SR 946.31
+3
+Fassung gemäss Anhang Ziff. 3 der V vom 9. April 2008 über die Beglaubigung des
+nichtpräferenziellen Ursprungs von Waren (SR 946.31).
 
 1
 
@@ -390,7 +393,7 @@ lichen fachlichen Kompetenzen festlegt.
 rungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
 3 Amtszeitbeschränkung und Altersgrenze richten sich sinngemäss nach den Artikeln
 
-15 und 16 der Kommissionenverordnung vom 3. Juni 19963.
+15 und 16 der Kommissionenverordnung vom 3. Juni 19964.
 Art. 19
 
 Revisionsstelle
@@ -430,7 +433,7 @@ in der Vergangenheit beruhen, gebildet.
 pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit
 der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
 Anhang der Jahresrechnung offen gelegt.
-3
+4
 
 6
 
@@ -524,42 +527,42 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-4
 5
 6
 7
 8
-9
+8
+10
 
 8
 
 1.
 
-Verordnung vom 15. Juni 19984 über die Exportrisikogarantie;
+Verordnung vom 15. Juni 19985 über die Exportrisikogarantie;
 
 2.
 
-Verordnung des EVD vom 18. November 20025 über den Mindestanteil der
+Verordnung des EVD vom 18. November 20026 über den Mindestanteil der
 schweizerischen Wertschöpfung für Exportrisikogarantien;
 
 3.
 
-Verordnung des EVD vom 1. Dezember 19986 über die Bezeichnung von
+Verordnung des EVD vom 1. Dezember 19987 über die Bezeichnung von
 Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
 
 4.
 
-Verordnung des EVD vom 19. August 2002 7 über die Zuteilung von
+Verordnung des EVD vom 19. August 2002 8 über die Zuteilung von
 Importländern zu den Länderkategorien für Exportrisikogarantien;
 
 5.
 
-Verordnung des EVD vom 8. März 19998 über die Erhebung von Gebühren
+Verordnung des EVD vom 8. März 19999 über die Erhebung von Gebühren
 für Exportrisikogarantien durch Organisationen der Wirtschaft;
 
 6.
 
-Verordnung des EVD vom 8. März 19999 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+Verordnung des EVD vom 8. März 199910 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
 
 [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
 [AS 2002 4347]
@@ -577,11 +580,11 @@ Art. 30
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Organisationsverordnung vom 14. Juni 199910 für das Eidgenössische
+1. Organisationsverordnung vom 14. Juni 199911 für das Eidgenössische
 Volkswirtschaftsdepartement:
-Art. 15b11
+Art. 15b12
 ...
-2. Kaderlohnverordnung vom 19. Dezember 200312:
+2. Kaderlohnverordnung vom 19. Dezember 200313:
 Ingress
 …
 Art. 1 Bst. e
@@ -601,7 +604,7 @@ haltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttrete
 des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im
 Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert
 haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September
-195813 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
+195814 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
 Abschluss des Vertrags nach neuem Recht beantragt.
 Art. 32
 
@@ -618,11 +621,10 @@ Art. 33
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
-10
 11
 12
 13
+14
 
 SR 172.216.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 AS 2006 4703
