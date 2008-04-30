@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Organisation und das Verfahren der Gerichte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67082/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -211,6 +211,9 @@ vorgesehenen Fällen;
 
 die Scheidung auf gemeinsames Begehren bei umfassender Einigung (Art. 111 ZGB);
 
+1b. 23
+die Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren bei umfassender Einigung (Art. 29
+Abs. 2 PartG 24 );
 2.
 
 die Beurteilung von Zivilrechtsstreitigkeiten, deren Streitwert Fr. 300.–, nicht aber Fr. 5000.– übersteigt;
@@ -301,8 +304,8 @@ Die Grosse Kammer des Obergerichts beurteilt:
 1.
 
 als Appellationsinstanz die Zivilrechtsstreitigkeiten, deren Streitwert Fr. 20‘000.– übersteigt, und die nicht
-vermögensrechtlichen Zivilrechtsstreitigkeiten;
 
+vermögensrechtlichen Zivilrechtsstreitigkeiten;
 2.
 
 als einzige Instanz die gemäss Ziff. 1 appellablen Zivilrechtsstreitigkeiten, bei denen die Parteien auf die untere
@@ -349,7 +352,7 @@ gemeinnützige Arbeit;
 
 4.
 
-eine Busse von höchstens Fr. 500'000.–;
+eine Busse von höchstens Fr. 500'000.-;
 
 5.
 
@@ -413,8 +416,8 @@ Art. 22
 Art. 23
 
 2. Jugendgerichtsbarkeit 21
-
 a) Jugendanwältin, Jugendanwalt
+
 1 Die Jugendanwältin oder der Jugendanwalt ist zuständig, gegen Jugendliche einen Strafbefehl zu erlassen, wenn sie
 oder er für angemessen hält:
 
@@ -504,7 +507,6 @@ Gegenvorschläge gemäss Art. 54 und 54a der Kantonsverfassung;
 5a. 21
 Beschwerden gegen Entscheide des administrativen Rates über die verfassungsmässige Zulässigkeit der
 Anträge an die Gemeindeversammlung gemäss Art. 78 Abs. 4 der Kantonsverfassung;
-
 6.
 
 die weitern durch Gesetz dem Verfassungsgericht zugewiesenen Angelegenheiten.
@@ -573,11 +575,13 @@ Art. 35
 3. Verwandtschaft
 
 1 Die Bestimmungen von Art. 48 Abs. 1 der Kantonsverfassung betreffend die Verwandtschaft gelten für die Mitglieder
-jedes Gerichtes; ferner können auch Ehegatten nicht demselben Gericht angehören.
+jedes Gerichts; ferner können auch Ehegatten und Partnerinnen beziehungsweise Partner einer eingetragenen
+Partnerschaft nicht demselben Gericht angehören. 23
 2 Die gleichen Bestimmungen gelten auch für das Verhältnis zwischen dem Einzelrichter in Schuldbetreibung und
 Konkurs und seinem Stellvertreter, das Verhältnis zwischen dem einzelnen Friedensrichter und seinem Stellvertreter
 sowie das Verhältnis zwischen dem einzelnen Gerichtsbeamten und seinem Stellvertreter.
-3 Der auf der Ehe beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung bestehen.
+3 Der auf Ehe oder eingetragener Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung
+bestehen. 23
 4 Personen dürfen nicht zur Wahl vorgeschlagen werden, wenn gegen sie infolge Verwandtschaft mit einem bereits
 Gewählten, dessen Amtsdauer nicht abgelaufen ist, ein Ausschliessungsgrund vorliegt.
 
@@ -588,10 +592,10 @@ Unvereinbarkeit 15
 
 1 Die Mitglieder des Landrates und des Regierungsrates dürfen keinem Gericht angehören; die Mitglieder des
 Regierungsrates dürfen zudem weder als Friedensrichterin oder Friedensrichter noch als Gerichts- und Justizbeamte
+
 tätig sein.
 2 Die Mitglieder einer höheren Gerichtsinstanz dürfen nicht gleichzeitig einer ihr untergeordneten angehören.
 3 Die Friedensrichterinnen oder Friedensrichter sowie die Gerichts- und Justizbeamten dürfen mit Ausnahme des
-
 Verwaltungsgerichts, der Einzelrichterin oder des Einzelrichters in Schuldbetreibung und Konkurs sowie der
 Rekursbehörden gemäss Art. 28 Abs. 2 keinem Gericht angehören.
 4 Die vollamtlichen Gerichtspräsidentinnen oder Gerichtspräsidenten dürfen keine andere Beamtung bekleiden noch
@@ -631,6 +635,12 @@ in eigener Sache, oder wenn er sonst ein unmittelbares persönliches Interesse a
 in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder
 verschwägert ist sowie in Sachen der Ehegatten und der Ehegatten von Geschwistern;
 
+2a. 23
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft;
+2b. 23
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft von Geschwistern;
 3.
 
 in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
@@ -676,8 +686,8 @@ oder Nachteil erwachsen kann;
 5.
 
 wenn er als Mitglied einer juristischen Person des öffentlichen oder privaten Rechts ein erhebliches Interesse am
-Prozess hat;
 
+Prozess hat;
 6.
 
 wenn er wegen persönlicher oder wirtschaftlicher Bindungen oder aus andern Gründen in der Sache nicht
@@ -722,10 +732,9 @@ Staatsanwalts;
 der in der Sache zuständigen Gerichtsabteilung, die in Abwesenheit der betroffenen Mitglieder, jedoch unter
 Berücksichtigung von Art. 45 über den Ausstand eines Richters oder des Gerichtsschreibers beschliesst. 10
 2 Geht das Ausstandsbegehren von einer Partei aus, ist die betroffene Person anzuhören.
-
 3 Der Entscheid kann, sofern er nicht durch eine Abteilung des Obergerichts gefällt wurde, binnen 20 Tagen an die
-Kassationsabteilung des Obergerichts weitergezogen werden. 10
 
+Kassationsabteilung des Obergerichts weitergezogen werden. 10
 Art. 44
 
 4. Verletzung der Ausstandsbestimmungen
@@ -773,6 +782,7 @@ Art. 46
 Beratung
 
 1 Bei der Beratung muss jedes Mitglied des Gerichtes seine Meinung bekanntgeben und kann Anträge stellen.
+
 2 Bei allen Gerichten hat der Gerichtsschreiber beratende Stimme.
 
 Art. 47
@@ -788,7 +798,6 @@ Art. 48
 Ausserordentliche Stellvertretung
 
 1 Wenn zufolge Ausstandes oder Verhinderung die gesetzlich vorgesehene Stellvertretung im Einzelfall nicht ausreicht
-
 und durch Beschluss des Gesamtgerichts nicht ein ausserordentlicher Ersatzrichter aus einer andern Abteilung
 desselben Gerichts beigezogen werden kann, muss ein ausserordentlicher Stellvertreter bezeichnet werden.
 2 Die Bezeichnung des ausserordentlichen Stellvertreters obliegt:
@@ -846,11 +855,11 @@ in Vermittlungs- und Sühneverfahren;
 
 wenn ohne Verhandlung aufgrund schriftlicher Eingaben entschieden wird;
 
-3.
-
-in Prozessen aus Ehe-, Verwandtschafts- und Vormundschaftsrecht;
-
+3. 23
 4.
+
+in Prozessen aus Eherecht, dem Recht über die eingetragene Partnerschaft, Verwandtschafts- und
+Vormundschaftsrecht;
 
 in der Jugendstrafrechtspflege.
 
@@ -866,8 +875,8 @@ Prozesskosten
 1 Im Rahmen der Gesetzgebung setzen die Gerichte die Prozesskosten fest und überbinden sie in der Regel der
 unterliegenden Partei.
 2 Die Gesetzgebung bestimmt, in welchen Fällen die Gerichte Kostenvorschüsse und die Parteien Kostensicherungen
-verlangen dürfen.
 
+verlangen dürfen.
 Art. 51
 
 Unentgeltliche Rechtspflege
@@ -879,7 +888,6 @@ Familie die Prozesskosten aufzubringen, kann um die unentgeltliche Rechtspflege 
 2 Ausserhalb des Kantons Wohnende und Ausländer können um die unentgeltliche Rechtspflege nur nachsuchen,
 wenn ihnen dieses Recht durch die Bundesgesetzgebung, durch Staatsverträge oder durch Gegenrechtserklärungen
 eingeräumt wird.
-
 3 Dem Gesuch ist zu entsprechen, wenn die Voraussetzungen von Abs. 1 und Abs. 2 erfüllt sind und der Prozess nicht
 als offenbar aussichtslos oder mutwillig erscheint.
 
@@ -889,7 +897,6 @@ b) Verfahren
 
 1 Das Gesuch um die Bewilligung der unentgeltlichen Rechtspflege ist beim zuständigen Gericht einzureichen. 10
 2 Der Vorsitzende des zuständigen Gerichts entscheidet über die Bewilligung; der abweisende Entscheid kann binnen
-
 20 Tagen an die Kassationsabteilung des Obergerichts weitergezogen werden. 10
 3 Wird der Rechtsstreit an eine höhere Instanz gezogen, muss das Gesuch um Bewilligung der unentgeltlichen
 Rechtspflege neu gestellt und geprüft werden.
@@ -957,7 +964,6 @@ Fristen
 1 Gesetzliche Fristen laufen von dem Zeitpunkt an, in welchem die Tatsache, woran sie geknüpft sind, eingetreten ist;
 richterliche Fristen laufen vom Empfang der Mitteilung an, sofern die Richterin oder der Richter nicht etwas anderes
 bestimmt. 13
-
 2 Bei der Berechnung der Frist wird der Tag, an welchem die den Fristenlauf auslösende Tatsache eintritt, nicht
 mitgezählt.
 3 Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag oder einen arbeitsfreien Tag, endigt sie
@@ -1026,8 +1032,8 @@ Art. 62
 
 1 Bei schwerwiegend ordnungswidrigem Verhalten kann die in der Sache zuständige richterliche Instanz eine
 Ordnungsstrafe ausfällen.
-2 Ordnungsstrafen sind für das Verfahren vor dem Friedensrichteramt Verweis oder Busse bis Fr. 100.–, für die übrigen
-Verfahren Verweis oder Busse bis Fr. 1'000.–.
+2 Ordnungsstrafen sind für das Verfahren vor dem Friedensrichteramt Verweis oder Busse bis Fr. 100.-, für die übrigen
+Verfahren Verweis oder Busse bis Fr. 1'000.-.
 
 Art. 63
 
@@ -1035,7 +1041,6 @@ Beeinflussung 10
 
 Den Parteien, ihren Vertretern oder Drittpersonen ist bei Androhung von Ordnungsstrafen gemäss Art. 62 untersagt, den
 Richtern, den Gerichts- oder Justizbeamten ausserhalb des Prozessverfahrens den Rechtsstreit vorzutragen.
-
 Art. 64
 
 Aufsicht
@@ -1050,26 +1055,27 @@ entscheiden hat. 12
 3 Der Obergerichtspräsident sowie das Obergericht unterstehen hinsichtlich der Amtsführung der Aufsicht des
 Landrates, der die Geschäftskontrollen zu prüfen hat.
 
-2. Rechenschaftsbericht 18
-
 Art. 65
+
+2. Rechenschaftsbericht 18
 
 1 Sämtliche Gerichte haben über ihre Tätigkeit dem Obergericht jährlich bis zum 1. März Bericht zu erstatten; die
 Berichterstattungspflicht für die Friedensrichterinnen und Friedensrichter obliegt dem Kantonsgerichtspräsidium.
 2 Das Obergericht als Gesamtgericht reicht dem Landrat jährlich bis zum 30. April die Rechenschaftsberichte ein.
 
-Verfahren 16
-
 Art. 66
+
+Verfahren 16
 
 Das Verfahren, die Prozesskosten 5 sowie die weitere Organisation 6 der Gerichte werden in der Spezialgesetzgebung
 geregelt.
 IV.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Anpassung von Art. 4 Abs. 3 und 4 10
 
 Art. 67
+
+Anpassung von Art. 4 Abs. 3 und 4 10
 
 Der Landrat ist befugt, Art. 4 Abs. 3 und 4 abzuändern oder aufzuheben, sobald der Kantonsgerichtspräsident II gestützt
 auf einen Landratsbeschluss vollamtlich tätig ist.
@@ -1097,17 +1103,17 @@ als Beschwerdeinstanz zuständig erklärt:
 1.
 
 gegen Entscheide des Regierungsrates:
-... 9
-
 a)
 
+... 9
 ... 10
-Amtsdauer 13
 
 Art. 71
 
+Amtsdauer 13
+
 Die amtierenden Mitglieder der Gerichte bleiben bis zum 30. Juni 1998 beziehungsweise bis zum 30. Juni 2000 im Amt.
-Art. 72 -74
+Art. 72 –74
 Art. 75
 
 ... 10
@@ -1205,3 +1211,11 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 22
 
 SR 311.1
+
+23
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+24
+
+SR 211.231
