@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.41"
 title: "Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/181233/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/181234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32132"
 format: "pdf"
 ---
@@ -113,8 +113,9 @@ Mitarbeit weiterer Stellen
 Beurteilung eines Gesuches betreffend Ausbildungsbeiträge notwendigen Auskünfte zu erteilen und die erforderlichen
 Unterlagen zur Verfügung zu stellen.
 2 Insbesondere haben das kantonale Steueramt und die Gemeindesteuerämter die Aufgabe, die steuerrechtlichen
-Verhältnisse des Gesuchstellers, seiner Eltern, seines Ehegatten oder anderer gesetzlich Verpflichteter zu bestätigen
-oder entsprechende Angaben zu machen.
+Verhältnisse der gesuchstellenden Person, deren Ehegattin oder Ehegatten beziehungsweise deren eingetragene
+Partnerin oder eingetragener Partner, deren Eltern, oder anderer gesetzlich Verpflichteter zu bestätigen oder
+entsprechende Angaben zu machen. 8
 
 II.
 § 6
@@ -174,15 +175,16 @@ bezogen werden.
 
 § 13
 
-Geschiedene oder getrennte Eltern
+Scheidung, Trennung, Auflösung der eingetragenen Partnerschaft der Eltern 8
 
-1 Sind die Eltern geschieden oder getrennt und leistet ein Elternteil dem Gesuchsteller Unterhaltsbeiträge, sind die
-Einkommens- und Vermögensverhältnisse desjenigen Elternteils massgebend, dem die elterliche Gewalt zusteht oder
-zuletzt zustand.
-2 Ist der Gesuchsteller über 25 Jahre alt oder leistet kein Elternteil Unterhaltsbeiträge, wird der Durchschnitt der
-Einkommens- und Vermögensverhältnisse der beiden Elternteile zugrundegelegt.
-3 Wenn ein Elternteil, dem die elterliche Gewalt zusteht oder zuletzt zustand, wieder verheiratet ist, wird das
-Einkommen und Vermögen des Ehepartners zu 50 Prozent angerechnet.
+1 Sind die Eltern geschieden oder getrennt und leistet ein Elternteil Unterhaltsbeiträge an die gesuchstellende Person,
+sind die Einkommens- und Vermögensverhältnisse desjenigen Elternteils massgebend, dem die elterliche Sorge zusteht
+oder zuletzt zustand.
+2 Ist die gesuchstellende Person über 25 Jahre alt oder leistet kein Elternteil Unterhaltsbeiträge, wird der Durchschnitt
+der Einkommens- und Vermögensverhältnisse der beiden Elternteile zugrundegelegt.
+3 Wenn ein Elternteil, dem die elterliche Sorge zusteht oder zuletzt zustand, wieder verheiratet ist beziehungsweise in
+eingetragener Partnerschaft lebt, wird das Einkommen und Vermögen der Ehegattin oder des Ehegatten
+beziehungsweise der Partnerin oder des Partners aus eingetragenen Partnerschaft zu 50 Prozent angerechnet.
 
 § 14
 
@@ -264,8 +266,8 @@ Zeugnisse über die bisherige und die laufende Ausbildung;
 3.
 
 Nachweis über den regelmässigen Besuch der betreffenden Ausbildung oder der Lehrvertrag.
-
 4 Die Fachstelle für Ausbildungsbeiträge kann weitere Unterlagen und Auskünfte verlangen, die zur Beurteilung eines
+
 Gesuches notwendig sind. 7
 5 Gesuche um Ausbildungsbeiträge sind für jedes weitere Jahr zu erneuern.
 
@@ -274,7 +276,6 @@ Gesuches notwendig sind. 7
 Gesuchstellende Person
 
 Gesuchstellende Person ist bei unmündigen Gesuchstellern der Inhaber der elterlichen Gewalt.
-
 § 24
 
 Verfügung
@@ -334,8 +335,8 @@ Rechtskraft
 
 Gesetzessammlung aufzunehmen.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
-vom 18. Mai 1984 zum Gesetz über die Ausbildungsbeiträge (Stipendienverordnung) 5 .
 
+vom 18. Mai 1984 zum Gesetz über die Ausbildungsbeiträge (Stipendienverordnung) 5 .
 Endnoten
 1
 
@@ -364,3 +365,7 @@ Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 415, 890, 1621; in
 7
 
 Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+8
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
