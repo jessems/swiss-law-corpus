@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV)"
 short: "PatV"
 lang: "de"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20071213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20071213-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.141
 
 (Patentverordnung, PatV1)
-vom 19. Oktober 1977 (Stand am 13. Dezember 2007)
+vom 19. Oktober 1977 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 59b, 100, 140l und 141 des Bundesgesetzes
@@ -45,9 +45,7 @@ fehlt der Stempel oder ist er unleserlich, so gilt der Stempel der Empfangsposts
 fehlt auch dieser oder ist er unleserlich, so gilt der Tag des Eingangs der Sendung
 beim Institut7 als Einreichungsdatum. Der Absender kann ein früheres Datum der
 Postaufgabe nachweisen.
-2 Als Einreichungsdatum gilt bei Postsendungen aus dem Ausland das Datum des
 
-ersten Stempels einer schweizerischen Poststelle; fehlt dieser oder ist er unleserlich,
 AS 1977 2027
 1
 Abkürzung eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
@@ -75,6 +73,9 @@ Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 
 Gewerblicher Rechtsschutz
 
+2 Als Einreichungsdatum gilt bei Postsendungen aus dem Ausland das Datum des
+
+ersten Stempels einer schweizerischen Poststelle; fehlt dieser oder ist er unleserlich,
 so gilt der Tag des Eingangs der Sendung beim Institut als Einreichungsdatum. Der
 Absender kann ein früheres Datum des Eingangs bei einer schweizerischen Poststelle nachweisen.
 Art. 38
@@ -118,27 +119,25 @@ deren Richtigkeit innert der dafür angesetzten Frist bescheinigt wird. Wird die
 Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingegangen.9
 7 Sind die Unterlagen eines Teilgesuchs (Art. 57 des Gesetzes), eines Antrags auf
 
-Errichtung eines neuen Patentes (Art. 25, 27 und 30 des Gesetzes) oder einer
-Anmeldung, welche ein Prioritätsrecht aufgrund einer schweizerischen Erstanmeldung beansprucht (innere Priorität, Art. 17 Abs. 1ter des Gesetzes), nicht in der
-Sprache des ursprünglichen Patentgesuchs oder Patentes abgefasst, so setzt das
-Institut dem Patentbewerber oder Patentinhaber eine Frist, innert der er eine Übersetzung in diese Sprache einreichen kann.10
+Errichtung eines neuen Patentes (Art. 25, 27 und 30 des Gesetzes) oder einer Anmeldung, welche ein Prioritätsrecht aufgrund einer schweizerischen Erstanmeldung
+beansprucht (innere Priorität, Art. 17 Abs. 1ter des Gesetzes), nicht in der Sprache
+des ursprünglichen Patentgesuchs oder Patentes abgefasst, so setzt das Institut dem
 
 8
 9
-10
 
 2
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5025).
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5025).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
 
 Patentverordnung
 
-Art. 4a11
-
 232.141
+
+Patentbewerber oder Patentinhaber eine Frist, innert der er eine Übersetzung in diese
+Sprache einreichen kann.10
+Art. 4a11
 
 Elektronische Kommunikation
 
@@ -186,9 +185,12 @@ Patentgesuchs sowie des Verzichts auf das Patent.
 
 Institut zurückgibt.
 
+10
 11
 12
 
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
 Eingefügt durch Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1443).
 Fassung gemäss Anhang Ziff. 2 der Designverordnung vom 8. März 2002, in Kraft seit
@@ -816,7 +818,7 @@ Zeichnungen enthalten.
 über das Messwesen anzugeben; zusätzliche Angaben in anderen Masseinheiten sind
 zulässig. Für mathematische und chemische Formeln sind die auf dem Fachgebiet
 üblichen Schreibweisen und Symbole zu verwenden.53
-10 Grundsätzlich sind nur solche technische Bezeichnungen, Zeichen und Symbole
+10 Grundsätzlich sind nur solche technischen Bezeichnungen, Zeichen und Symbole
 zu verwenden, die auf dem Fachgebiet allgemein anerkannt sind. Terminologie und
 Zeichen sollen im Patentgesuch einheitlich sein.
 11 Soweit das Institut die technischen Unterlagen elektronisch entgegennimmt
@@ -877,8 +879,7 @@ Erfindung auf mikrobiologischem Gebiet
 
 damit gewonnenes Erzeugnis und wird ein der Öffentlichkeit nicht zugänglicher
 Mikroorganismus verwendet oder gewonnen, der in den technischen Unterlagen
-nicht so beschrieben werden kann, dass ein Fachmann die Erfindung danach ausführen kann, so hat der Patentbewerber die unvollständige Offenbarung in der
-Beschreibung durch den Hinweis auf die Hinterlegung einer Kultur des Mikroorganismus zu ergänzen.
+nicht so beschrieben werden kann, dass ein Fachmann die Erfindung danach ausführen kann, so hat der Patentbewerber die unvollständige Offenbarung in der Beschreibung durch den Hinweis auf die Hinterlegung einer Kultur des Mikroorganismus zu ergänzen.
 2 Die Kultur muss am Anmeldedatum bei einer vom Institut anerkannten Sammel-
 
 stelle hinterlegt sein.
@@ -971,8 +972,7 @@ den, wenn die Figur durch Nebeneinanderreihen der Blätter mühelos zusammengese
 ordnen. Sie sind durch arabische Zahlen fortlaufend und unabhängig von den Zeichnungsblättern zu nummerieren.
 9 Die Zeichnungen dürfen keine Erläuterungen enthalten. Zugelassen sind lediglich
 
-kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich
-machen; sie sind in der Sprache des Patentgesuches abzufassen.64
+kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich machen; sie sind in der Sprache des Patentgesuches abzufassen.64
 Art. 29
 
 Patentansprüche
@@ -1015,8 +1015,7 @@ Unabhängige Patentansprüche
 
 1 Enthält das Patentgesuch mehrere unabhängige Patentansprüche gleicher oder ver-
 
-schiedener Kategorie (Art. 52 des Gesetzes), so muss der technische Zusammenhang, der die allgemeine erfinderische Idee zum Ausdruck bringt, aus diesen
-Ansprüchen selbst hervorgehen.
+schiedener Kategorie (Art. 52 des Gesetzes), so muss der technische Zusammenhang, der die allgemeine erfinderische Idee zum Ausdruck bringt, aus diesen Ansprüchen selbst hervorgehen.
 2 Diese Bedingung gilt insbesondere dann als erfüllt, wenn das Patentgesuch eine der
 
 folgenden Kombinationen von unabhängigen Patentansprüchen aufweist:
@@ -1305,9 +1304,8 @@ der Bescheinigung dieser Behörde über das Datum der Erstanmeldung.
 muss eine Übersetzung in eine dieser Sprachen eingereicht werden.
 3 Soll der Prioritätsbeleg für mehrere Patentgesuche dienen, so genügt es, wenn er
 
-für ein Patentgesuch eingereicht und für die übrigen rechtzeitig auf ihn Bezug
-genommen wird. Die Bezugnahme auf den Prioritätsbeleg hat die gleiche Wirkung
-wie die Einreichung.
+für ein Patentgesuch eingereicht und für die übrigen rechtzeitig auf ihn Bezug genommen wird. Die Bezugnahme auf den Prioritätsbeleg hat die gleiche Wirkung wie
+die Einreichung.
 4 Der Prioritätsbeleg ist innert 16 Monaten seit dem Prioritätsdatum einzureichen.
 
 Wird die Frist nicht eingehalten, so ist das Prioritätsrecht verwirkt.84
@@ -1387,10 +1385,9 @@ Art. 44
 
 Erklärung über die Ausstellungsimmunität
 
-1 Die
+1 Die Erklärung über die Ausstellungsimmunität (Art. 7b Bst. b des Gesetzes) be-
 
-Erklärung über die Ausstellungsimmunität (Art. 7b Bst. b des Gesetzes)
-besteht aus folgenden Angaben:
+steht aus folgenden Angaben:
 a.
 
 genaue Bezeichnung der Ausstellung;
@@ -1399,11 +1396,9 @@ b.
 
 Erklärung über die tatsächliche Zurschaustellung der Erfindung.
 
-2 Sie
+2 Sie muss mit dem Antrag auf Erteilung eines Patentes abgegeben werden; ge-
 
-muss mit dem Antrag auf Erteilung eines Patentes abgegeben werden;
-geschieht dies nicht, so ist die Ausstellungsimmunität verwirkt.
-
+schieht dies nicht, so ist die Ausstellungsimmunität verwirkt.
 3 Bei Teilgesuchen gilt Artikel 43 Absätze 1 und 2 sinngemäss.
 
 Art. 45
@@ -1745,7 +1740,7 @@ Grund der Unterlagen, die ihr in diesem Zeitpunkt vorliegen.
 oder Organisationen Zusammenarbeitsverträge abschliessen.
 3 Der Bericht über den Stand der Technik nennt die der Recherchenstelle zugäng-
 
-lichen Schriftstücke, die zur Beurteilung der Patenfähigkeit (Art. 1 des Gesetzes) in
+lichen Schriftstücke, die zur Beurteilung der Patentfähigkeit (Art. 1 des Gesetzes) in
 Betracht zu ziehen sind.
 4 Er wird dem Patentbewerber zusammen mit einer Kopie der darin erwähnten
 Schriftstücke zugestellt.
@@ -1795,8 +1790,7 @@ a.
 101
 
 der Patentbewerber, bevor die Ermittlung des Standes der Technik an die
-Hand genommen wird (Art. 57 Abs. 1), einen Bericht einreicht, der dem
-Artikel 58 Absatz 1 entspricht oder
+Hand genommen wird (Art. 57 Abs. 1), einen Bericht einreicht, der dem Artikel 58 Absatz 1 entspricht oder
 
 Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
 (AS 1999 1443).
@@ -2259,8 +2253,7 @@ Patentverordnung
 
 232.141
 
-dies insbesondere durch eine Änderung der technischen Unterlagen nach der
-Bekanntmachung gerechtfertigt erscheint, so kann die Einspruchsabteilung den Einsprecher in Bezug auf diese Erweiterung vom Verfahren ausschliessen.
+dies insbesondere durch eine Änderung der technischen Unterlagen nach der Bekanntmachung gerechtfertigt erscheint, so kann die Einspruchsabteilung den Einsprecher in Bezug auf diese Erweiterung vom Verfahren ausschliessen.
 Art. 78
 
 Beantwortung des Einspruchs
@@ -2295,8 +2288,7 @@ zur Stellungnahme auf.
 3 Die Einspruchsabteilung kann die Parteien zu einem weiteren Schriftenwechsel
 
 oder zu einer mündlichen Verhandlung einladen. Eine Verhandlung findet auch auf
-Antrag einer Partei statt, wenn sie zur Abklärung des Sachverhalts tauglich
-erscheint.
+Antrag einer Partei statt, wenn sie zur Abklärung des Sachverhalts tauglich erscheint.
 4 Setzt die Einspruchsabteilung eine Verhandlung an, so gibt sie den Parteien Ort
 
 und Zeit der Verhandlung bekannt.
@@ -2485,8 +2477,7 @@ Unterstellung oder Nichtunterstellung unter die amtliche Vorprüfung;
 
 i.
 
-Anträge auf Aussetzung der Sachprüfung, der Bekanntmachung oder der
-Patenterteilung;
+Anträge auf Aussetzung der Sachprüfung, der Bekanntmachung oder der Patenterteilung;
 
 k.
 
@@ -2578,8 +2569,7 @@ Prioritäten und Ausstellungsimmunitäten;
 
 i.
 
-Name und Vorname oder Firma, Wohnsitz oder Sitz sowie Adresse des
-Patentinhabers;
+Name und Vorname oder Firma, Wohnsitz oder Sitz sowie Adresse des Patentinhabers;
 
 k.
 
@@ -2720,15 +2710,13 @@ Art. 102
 
 c. Beschreibung
 
-1 Bezüglich
+1 Bezüglich der Beschreibung und Zeichnungen kann auf die Patentschrift des ur-
 
-der Beschreibung und Zeichnungen kann auf die Patentschrift des
-ursprünglichen Patentes verwiesen werden; dabei soll eine Erklärung folgender Art
+sprünglichen Patentes verwiesen werden; dabei soll eine Erklärung folgender Art
 beigefügt werden:
 Soweit Teile der Beschreibung und der Zeichnungen der Patentschrift Nr. ..... mit
 den Patentansprüchen des vorliegenden Patentes nicht vereinbar sind, sollen sie als
 nicht vorhanden gelten.
-
 2 Führt das Vorgehen nach Absatz 1 zu Unklarheiten über die rechtliche Tragweite
 des Patentes, so sind die Teile der Patentschrift des ursprünglichen Patentes, die zum
 Verständnis der Patentansprüche nötig sind, in angepasster Form wiederzugeben.
@@ -2945,34 +2933,7 @@ Patentverordnung
 3 Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973157 zu
 
 entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
-Art. 116
-
-Übersetzung
-
-1 Wer beim Institut eine Übersetzung der Patentansprüche der veröffentlichten euro-
-
-päischen Patentanmeldung (Art. 112 des Gesetzes) oder der ursprünglichen oder
-geänderten Patentschrift des europäischen Patentes (Art. 113 des Gesetzes) einreicht,
-muss die Nummer dieser Anmeldung oder dieses Patentes angeben.
-2 Ist das europäische Patent im Einspruchsverfahren in geändertem Umfang auf-
-
-rechterhalten worden, so kann die neue Übersetzung ganz oder teilweise durch eine
-Erklärung ersetzt werden, in welchem Umfang die frühere Übersetzung auch für die
-geänderte Patentschrift gilt.
-3 Das Institut hält den Tag des Eingangs der Übersetzung fest. Es überprüft sie nur
-
-auf Vollständigkeit.
-4 Es stellt die Übersetzung ohne Verzug zur Einsichtnahme bereit und hält fest,
-
-wann dies geschehen ist.
-5 Wird die Übersetzung berichtigt (Art. 114 des Gesetzes), so gelten die Absätze 1–4
-
-sinngemäss.
-6 Ist die Übersetzung der Patentschrift oder die Erklärung nach Absatz 2 nicht recht-
-
-zeitig eingereicht worden (Art. 113 Abs. 2 des Gesetzes), stellt das Institut fest, dass
-die Wirkung des Patentes für die Schweiz nicht eingetreten ist. Nach Eintritt der
-Rechtskraft dieser Verfügung löscht es das Patent mit Wirkung vom Erteilungsdatum.
+Art. 116158
 Art. 117
 
 Register und Aktenheft
@@ -2984,35 +2945,19 @@ a.
 
 die bei Erteilung im europäischen Patentregister vermerkten Angaben;
 
-b.158 Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
+b.159 Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
 c.
 
 im Übrigen die für schweizerische Patente vorgesehenen Angaben.
 
 2 Das Institut trägt die Angaben in der Verfahrenssprache des Europäischen Patent-
 
-amts ein, ist diese Sprache Englisch, in der schweizerischen Amtssprache, in der die
-Übersetzung der Patentschrift eingereicht wurde, fehlt die Übersetzung, in der vom
-Institut gewählten Amtssprache.
+amts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein,
+solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.160
 3 Die Sprache nach Absatz 2 wird Verfahrenssprache (Art. 4).
-
-157
-
-[AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art.
-1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000
-(RS 0.232.142.2)
-158 Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007
-(AS 2007 6085).
-
-43
-
-232.141
-
-Gewerblicher Rechtsschutz
-
 4 Das Institut führt für jedes europäische Patent ein Aktenheft.
 
-Art. 117a159
+Art. 117a161
 
 Patentzeichen
 
@@ -3025,8 +2970,40 @@ Umwandlung
 1 Wird
 
 eine europäische Patentanmeldung oder ein europäisches Patent in ein
-schweizerisches Patentgesuch umgewandelt, so setzt das Institut dem Patentbewerber eine Frist, innert der folgende Handlungen vorzunehmen sind:160
-a.161 Zahlung der Anmeldegebühr (Art. 17a Abs. 1 Bst. a),
+schweizerisches Patentgesuch umgewandelt, so setzt das Institut dem Patentbewerber eine Frist, innert der folgende Handlungen vorzunehmen sind:162
+a.163 Zahlung der Anmeldegebühr (Art. 17a Abs. 1 Bst. a),
+
+157
+
+158
+159
+160
+161
+162
+163
+
+[AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art.
+1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000
+(RS 0.232.142.2)
+Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008
+(AS 2008 1659).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007
+(AS 2007 6085).
+Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008
+(AS 2008 1659).
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5164).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5164).
+
+43
+
+232.141
+
+Gewerblicher Rechtsschutz
+
 b.
 
 Einreichung der Übersetzung (Art. 123 des Gesetzes),
@@ -3039,51 +3016,26 @@ Bestellung eines Vertreters (Art. 13 des Gesetzes).
 
 schen Patentgesuchs mehr als zwei Jahre zurück, so sind die bereits fälligen Jahresgebühren innert sechs Monaten seit Aufforderung des Instituts zu zahlen; erfolgt die
 Zahlung in den letzten drei Monaten, so ist ein Zuschlag zu entrichten.
-Art. 118a162
+Art. 118a164
 
 Jahresgebühren
 
 Für das europäische Patent sind alljährlich im voraus Jahresgebühren an das Institut
 zu zahlen, erstmals für das Patentjahr, welches dem Hinweis auf die Erteilung des
-europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab
-Beginn des fünften Jahres nach der Anmeldung.
+europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab Beginn des fünften Jahres nach der Anmeldung.
 
 Achter Titel: Internationale Patentanmeldungen
 Erstes Kapitel: Geltungsbereich der Verordnung
 Art. 119
 1 Dieser Titel gilt für internationale Anmeldungen, für die das Institut Anmeldeamt,
 
-Bestimmungsamt oder ausgewähltes Institut ist.163
-
-159
-160
-161
-162
-163
-
-44
-
-Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5164).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5164).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I
-der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-
-Patentverordnung
-
-232.141
-
+Bestimmungsamt oder ausgewähltes Institut ist.165
 2 Die übrigen Bestimmungen dieser Verordnung gelten, soweit sich aus Artikel 131
 
 des Gesetzes und diesem Titel nichts anderes ergibt.
 
 Zweites Kapitel: Das Institut als Anmeldeamt
-Art. 120164
+Art. 120166
 
 Einreichung der internationalen Anmeldung
 
@@ -3098,39 +3050,72 @@ Art. 121
 
 1 Die Übermittlungsgebühr (Art. 133 Abs. 2 des Gesetzes) ist innert einem Monat
 
-seit dem Eingang der internationalen Anmeldung beim Institut zu zahlen.165
+seit dem Eingang der internationalen Anmeldung beim Institut zu zahlen.167
+164
+
+Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I
+der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+165 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+166 Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+167 Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992
+(AS 1991 2565).
+
+44
+
+Patentverordnung
+
+232.141
+
 2 Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der
 
 Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das Institut veröffentlicht im Publikationsorgan den Betrag der von
-der internationalen Behörde festgesetzten Recherchengebühr.166
-Art. 122167
+der internationalen Behörde festgesetzten Recherchengebühr.168
+Art. 122169
 
 Internationale Gebühr; weitere Bestimmungsgebühren
 und Bestätigungsgebühr
 
 1 Die internationale Gebühr, bestehend aus Grundgebühr und Bestimmungsgebühren
 
-gemäss Regel 15.1 ii) der Ausführungsordnung vom 19. Juni 1970168 zum Vertrag
+gemäss Regel 15.1 ii) der Ausführungsordnung vom 19. Juni 1970170 zum Vertrag
 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Ausführungsordnung vom 19. Juni 1970 zum Zusammenarbeitsvertrag), ist an das Institut
-zu zahlen.169
-2 Für die Zahlung der Grundgebühr gilt Artikel 121 Absatz 1 sinngemäss.170
+zu zahlen.171
+2 Für die Zahlung der Grundgebühr gilt Artikel 121 Absatz 1 sinngemäss.172
 3 Die Bestimmungsgebühren gemäss Regel 15.1 ii) der Ausführungsordnung vom
 
 19. Juni 1970 zum Zusammenarbeitsvertrag sind innert zwölf Monaten seit dem
 Anmelde- oder dem Prioritätsdatum zu zahlen. Bei Anmeldungen mit Priorität
+können diese Gebühren noch innert eines Monats seit dem Anmeldedatum gezahlt
+werden, wenn diese Frist später abläuft.173
+4 Die Bestimmungsgebühren und die Bestätigungsgebühr gemäss Regel 15.5 Buch-
 
-164
-165
-166
-167
+stabe a der Ausführungsordnung vom 19. Juni 1970 zum Zusammenarbeitsvertrag
+sind innert 15 Monaten seit dem Anmelde- oder dem Prioritätsdatum an das Institut
+zu zahlen.174
+5 Es gelten die im Gebührenverzeichnis der Ausführungsordnung vom 19. Juni 1970
+
+zum Zusammenarbeitsvertrag angegebenen Gebührenbeträge.175
+Art. 122a176
+
+Einladung zur Zahlung
+
+1 Werden die Übermittlungsgebühr, die Grundgebühr, die Recherchengebühr sowie
+
+die Bestimmungsgebühren gemäss Regel 15.1 ii) der Ausführungsordnung vom
+19. Juni 1970177 zum Zusammenarbeitsvertrag nicht fristgerecht gezahlt, so setzt das
 168
 169
 170
+171
+172
+173
+174
+175
+176
+177
 
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2565).
 Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom
 8. März 2002, in Kraft seit 1. Juli 2002 (SR 232.121).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992
@@ -3140,59 +3125,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4483).
 Siehe heute auch Regel 15.4 der Ausführungsordnung zum Zusammenarbeitsvertrag
 (SR 0.232.141.11).
-
-45
-
-232.141
-
-Gewerblicher Rechtsschutz
-
-können diese Gebühren noch innert eines Monats seit dem Anmeldedatum gezahlt
-werden, wenn diese Frist später abläuft.171
-4 Die Bestimmungsgebühren und die Bestätigungsgebühr gemäss Regel 15.5 Buch-
-
-stabe a der Ausführungsordnung vom 19. Juni 1970 zum Zusammenarbeitsvertrag
-sind innert 15 Monaten seit dem Anmelde- oder dem Prioritätsdatum an das Institut
-zu zahlen.172
-5 Es gelten die im Gebührenverzeichnis der Ausführungsordnung vom 19. Juni 1970
-
-zum Zusammenarbeitsvertrag angegebenen Gebührenbeträge.173
-Art. 122a174
-
-Einladung zur Zahlung
-
-1 Werden die Übermittlungsgebühr, die Grundgebühr, die Recherchengebühr sowie
-
-die Bestimmungsgebühren gemäss Regel 15.1 ii) der Ausführungsordnung vom
-19. Juni 1970175 zum Zusammenarbeitsvertrag nicht fristgerecht gezahlt, so setzt das
-Institut dem Patentbewerber eine Frist von einem Monat zur Zahlung des fehlenden
-Betrags sowie einer Gebühr für verspätete Zahlung gemäss Regel 16bis.2 der Ausführungsordnung vom 19. Juni 1970 zum Zusammenarbeitsvertrag.176
-2 Bleibt die Zahlung innert dieser Frist ganz oder teilweise aus, so gelten die inter-
-
-nationale Anmeldung oder die Bestimmungen der Staaten, für welche die Gebühren
-fehlen, als zurückgenommen.
-Art. 122b177
-
-Wiederherstellung des Prioritätsrechts
-
-1 Das Institut setzt den Anmelder nach Massgabe der Regel 26bis.3 der Ausfüh-
-
-rungsordnung vom 19. Juni 1970178 zum Zusammenarbeitsvertrag gegen Bezahlung
-einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach
-den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
-2 Die Entscheidung des Instituts ist endgültig.
-
-171
-172
-173
-174
-175
-176
-177
-178
-
-46
-
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4483).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
@@ -3202,24 +3134,36 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 Eingefügt durch Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992
 (AS 1991 2565).
 SR 0.232.141.11
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4483).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4483).
-SR 0.232.141.11
 
-Patentverordnung
+45
 
 232.141
+
+Gewerblicher Rechtsschutz
+
+Institut dem Patentbewerber eine Frist von einem Monat zur Zahlung des fehlenden
+Betrags sowie einer Gebühr für verspätete Zahlung gemäss Regel 16bis.2 der Ausführungsordnung vom 19. Juni 1970 zum Zusammenarbeitsvertrag.178
+2 Bleibt die Zahlung innert dieser Frist ganz oder teilweise aus, so gelten die inter-
+
+nationale Anmeldung oder die Bestimmungen der Staaten, für welche die Gebühren
+fehlen, als zurückgenommen.
+Art. 122b179
+
+Wiederherstellung des Prioritätsrechts
+
+1 Das Institut setzt den Anmelder nach Massgabe der Regel 26bis.3 der Ausfüh-
+
+rungsordnung vom 19. Juni 1970180 zum Zusammenarbeitsvertrag gegen Bezahlung
+einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach
+den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+2 Die Entscheidung des Instituts ist endgültig.
 
 Drittes Kapitel: Das Institut als Bestimmungsamt
 Art. 123
 
 Übersetzung der Patentansprüche
 
-Für die Übersetzung der Patentansprüche der veröffentlichten internationalen
-Anmeldung, für die das Institut Bestimmungsamt ist (Art. 137 des Gesetzes), gilt
-Artikel 116 Absätze 1, 3 und 4 sinngemäss.
+Für die Übersetzung der Patentansprüche der veröffentlichten internationalen Anmeldung, für die das Institut Bestimmungsamt ist (Art. 137 des Gesetzes), gilt Artikel 116 Absätze 1, 3 und 4 sinngemäss.
 Art. 124
 
 Formerfordernisse
@@ -3232,49 +3176,49 @@ für die Schweiz als zurückgenommen.
 2 Der Patentbewerber, der in der Schweiz keinen Wohnsitz oder Sitz hat, muss innert
 
 20 Monaten seit dem Anmelde- oder dem Prioritätsdatum einen Vertreter bestellen.
-Ist die Schweiz vor dem Ablauf des 19. Monats seit dem Anmelde- oder dem Prioritätsdatum ausgewählt worden, so beträgt die Frist 30 Monate.179
+Ist die Schweiz vor dem Ablauf des 19. Monats seit dem Anmelde- oder dem Prioritätsdatum ausgewählt worden, so beträgt die Frist 30 Monate.181
 2bis Werden die Fristen nach Absatz 2 nicht eingehalten, so setzt das Institut dem
-Patentbewerber eine Nachfrist von einem Monat für die Bestellung eines Vertreters.180
-3 Ist
-
-der Prioritätsbeleg nicht innert 16 Monaten seit dem Prioritätsdatum beim
-Anmeldeamt oder beim internationalen Büro eingereicht worden, so ist das Prioritätsrecht verwirkt.181
-
-4 Ist der Prioritätsbeleg nicht in einer schweizerischen Amtssprache oder in engli-
-
-scher Sprache abgefasst, so gilt Artikel 52 Absatz 4 sinngemäss.
-Art. 125182
-
-Wiederherstellung des Prioritätsrechts
-
-Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung vom 19. Juni 1970183 zum Zusammenarbeitsvertrag gegen Bezahlung einer
-Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den
-gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert
-worden ist.
-
+Patentbewerber eine Nachfrist von einem Monat für die Bestellung eines Vertreters.182
+178
 179
 180
 181
 182
-183
 
+46
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4483).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4483).
+SR 0.232.141.11
 Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 3660).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4483).
-SR 0.232.141.11
 
-47
+Patentverordnung
 
 232.141
 
-Gewerblicher Rechtsschutz
+3 Ist
 
-Viertes Kapitel:184 Das Institut als ausgewähltes Amt185
+der Prioritätsbeleg nicht innert 16 Monaten seit dem Prioritätsdatum beim
+Anmeldeamt oder beim internationalen Büro eingereicht worden, so ist das Prioritätsrecht verwirkt.183
+
+4 Ist der Prioritätsbeleg nicht in einer schweizerischen Amtssprache oder in engli-
+
+scher Sprache abgefasst, so gilt Artikel 52 Absatz 4 sinngemäss.
+Art. 125184
+
+Wiederherstellung des Prioritätsrechts
+
+Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung vom 19. Juni 1970185 zum Zusammenarbeitsvertrag gegen Bezahlung einer
+Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den
+gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert
+worden ist.
+
+Viertes Kapitel:186 Das Institut als ausgewähltes Amt187
 Art. 125a
 
 Übersetzung der Anlagen zum internationalen vorläufigen Prüfungsbericht
@@ -3298,11 +3242,33 @@ Artikel 89 den internationalen vorläufigen Prüfungsbericht.
 2 Sobald die internationale Anmeldung in die nationale Phase eingetreten ist, steht
 
 das Aktenheft jedermann zur Einsichtnahme offen.
-Art. 125c186
+
+183
+184
+185
+186
+187
+
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4483).
+SR 0.232.141.11
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+
+47
+
+232.141
+Art. 125c188
+
+Gewerblicher Rechtsschutz
 
 Wiederherstellung des Prioritätsrechts
 
-Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung vom 19. Juni 1970187 zum Zusammenarbeitsvertrag gegen Bezahlung einer
+Das Institut setzt den Anmelder nach Massgabe der Regel 49ter.2 der Ausführungsordnung vom 19. Juni 1970189 zum Zusammenarbeitsvertrag gegen Bezahlung einer
 Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den
 gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert
 worden ist.
@@ -3314,34 +3280,10 @@ Voraussetzungen
 
 1 Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art
 
-im Sinne von Artikel 15 Absatz 5 des Vertrags vom 19. Juni 1970188 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens beantragt werden.189
+im Sinne von Artikel 15 Absatz 5 des Vertrags vom 19. Juni 1970190 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens beantragt werden.191
 2 Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim Institut zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen.
-184
-185
-186
-187
-188
-189
-
-48
-
-Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4483).
-SR 0.232.141.11
-SR 0.232.141.1
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-
-Patentverordnung
-
-232.141
-
-Deren Betrag wird, sofern die IGE-GebO190 nichts anderes vorsieht, von der für die
-Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.191
+Deren Betrag wird, sofern die IGE-GebO192 nichts anderes vorsieht, von der für die
+Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.193
 3 Ist die Sprache des Patentgesuchs nicht eine Arbeitssprache der für die Schweiz
 
 zuständigen internationalen Recherchenbehörde, so ist gleichzeitig eine Übersetzung
@@ -3353,6 +3295,16 @@ Anmeldungen geltenden Formvorschriften entspricht.
 5 Die Recherche internationaler Art wird aufgrund geänderter technischer Unter-
 
 lagen durchgeführt, wenn:
+
+188
+189
+190
+191
+192
+193
+
+48
+
 a.
 
 der Anmelder innert sechs Monaten nach dem Anmeldedatum den entsprechenden Antrag stellt;
@@ -3366,16 +3318,29 @@ c.
 
 die Änderungen der technischen Unterlagen den Anforderungen der Artikel 51 und 64 genügen;
 
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4483).
+SR 0.232.141.11
+SR 0.232.141.1
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+SR 232.148
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+
+Patentverordnung
+
 d.
 
+232.141
+
 der Anmelder die beschleunigte Durchführung der Sachprüfung beantragt
-hat und das Institut das für die Recherche massgebliche Anmeldedatum
-bestimmt hat.192
+hat und das Institut das für die Recherche massgebliche Anmeldedatum bestimmt hat.194
 
 6 Nach der Stellung eines Antrags für die Durchführung einer Recherche internatio-
 
 naler Art nach den Absätzen 1–5 können Änderungen der technischen Unterlagen
-für die Durchführung der beantragten Recherche nicht mehr berücksichtigt werden.193
+für die Durchführung der beantragten Recherche nicht mehr berücksichtigt werden.195
 Art. 127
 
 Verfahren
@@ -3385,33 +3350,15 @@ Verfahren
 tut die erforderlichen Akten der zuständigen internationalen Recherchenbehörde zu.
 2 Das Institut stellt den Recherchenbericht zusammen mit einer Kopie der darin
 
-erwähnten Schriftstücke dem Patentbewerber zu; eine Kopie bleibt bei den Patentgesuchsakten.194
+erwähnten Schriftstücke dem Patentbewerber zu; eine Kopie bleibt bei den Patentgesuchsakten.196
 
-190
-191
-
-SR 232.148
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-192 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-193 Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-194 Fassung gemäss Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565).
-
-49
-
-232.141
-
-Gewerblicher Rechtsschutz
-
-Zehnter Titel:195
-Ergänzende Schutzzertifikate für Arznei- und Pflanzenschutzmittel196
+Zehnter Titel:197
+Ergänzende Schutzzertifikate für Arznei- und Pflanzenschutzmittel198
 Erstes Kapitel: Geltungsbereich
 Art. 127a
 1 Dieser Titel gilt für ergänzende Schutzzertifikate für Arznei- und Pflanzenschutz-
 
-mittel.197
+mittel.199
 2 Die übrigen Bestimmungen dieser Verordnung gelten, soweit im siebenten Titel
 
 des Gesetzes oder in diesem Titel nichts anderes bestimmt ist.
@@ -3424,39 +3371,53 @@ Gesuch; Gebühr
 1 Das Gesuch muss enthalten:
 
 a.
+194
+195
+196
+197
+198
+199
 
 den Antrag auf Erteilung des Zertifikats;
+
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Fassung gemäss Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565).
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+
+49
+
+232.141
+
+Gewerblicher Rechtsschutz
 
 b.
 
 eine Kopie der ersten behördlichen Genehmigung für das Inverkehrbringen
 in der Schweiz, zusammen mit:
 1. einer Kopie der Registrierungsurkunde,
-2.198 einer Kopie der Arzneimittelinformation beziehungsweise der
+2.200 einer Kopie der Arzneimittelinformation beziehungsweise der
 Gebrauchsanweisung für Pflanzenschutzmittel, welche von der zuständigen Behörde genehmigt worden ist;
 
 c.
 
-... 199.
+... 201.
 
 2 Innert der vom Institut angesetzten Frist muss die Anmeldegebühr gezahlt wer-
 
-den.200
+den.202
 Art. 127c
 
 Inhalt des Antrags
 
 Der Antrag auf Erteilung des Zertifikats muss folgende Angaben enthalten:
-
-195
-196
-197
-198
-199
-200
-
-50
-
 a.
 
 den Namen oder die Firma sowie die Adresse des Gesuchstellers;
@@ -3464,23 +3425,6 @@ den Namen oder die Firma sowie die Adresse des Gesuchstellers;
 b.
 
 gegebenenfalls den Namen und die Adresse des Vertreters;
-
-Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4483).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5164).
-
-Patentverordnung
-
-232.141
 
 c.
 
@@ -3502,7 +3446,7 @@ seine Registrierungsnummer;
 
 g.
 
-...201
+...203
 
 Art. 127d
 
@@ -3510,6 +3454,8 @@ Veröffentlichung eines Hinweises auf das Gesuch
 
 1 Ein Hinweis auf das Gesuch wird veröffentlicht.
 2 Veröffentlicht werden die folgenden Angaben:
+
+200
 
 a.
 
@@ -3536,7 +3482,21 @@ f.
 das Datum der ersten behördlichen Genehmigung für das Inverkehrbringen
 des Erzeugnisses in der Schweiz;
 
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+201 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4483).
+202 Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5164).
+203 Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5025).
+
+50
+
+Patentverordnung
+
 g.
+
+232.141
 
 eine Bezeichnung des von der Genehmigung erfassten Erzeugnisses und seine Registrierungsnummer.
 
@@ -3557,23 +3517,14 @@ Institut dem Gesuchsteller eine Frist von zwei Monaten für die Vervollständigu
 des Gesuchs.
 3 Wird diese Frist nicht eingehalten, so weist das Institut das Gesuch zurück.
 
-201
-
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5025).
-
-51
-
-232.141
 Art. 127f
-
-Gewerblicher Rechtsschutz
 
 Prüfung der Voraussetzungen für die Erteilung des Zertifikats
 
 1 Das
 
 Institut prüft, ob die Voraussetzungen für die Erteilung des Zertifikats
-(Art. 140b und 140c Abs. 2 und 3 des Gesetzes) erfüllt sind.202
+(Art. 140b und 140c Abs. 2 und 3 des Gesetzes) erfüllt sind.204
 
 2 Sind diese Voraussetzungen nicht erfüllt, so weist das Institut das Gesuch ab.
 
@@ -3583,6 +3534,8 @@ Art. 127g
 
 tifikat durch Eintragung im Patentregister erteilt.
 2 Die Erteilung des Zertifikats wird mit den folgenden Angaben veröffentlicht:
+
+204
 
 a.
 
@@ -3613,6 +3566,15 @@ g.
 dem Datum der ersten behördlichen Genehmigung für das Inverkehrbringen
 des Erzeugnisses in der Schweiz;
 
+Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1443).
+
+51
+
+232.141
+
+Gewerblicher Rechtsschutz
+
 h.
 
 einer Bezeichnung des von der Genehmigung erfassten Erzeugnisses und
@@ -3634,21 +3596,10 @@ keit und die Sistierung des Zertifikats werden veröffentlicht.
 
 a.
 
-202
-
-52
-
 die mit einem Zusatz versehene Nummer des Grundpatents; ausgenommen
 ist der Fall der Abweisung des Gesuchs um Erteilung des Zertifikats;
 
-Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-
-Patentverordnung
-
 b.
-
-232.141
 
 der Name oder die Firma sowie die Adresse des Gesuchstellers oder des Zertifikatsinhabers;
 
@@ -3691,6 +3642,10 @@ Register
 Grundpatents vorgenommen.
 2 Eingetragen werden die folgenden Angaben:
 
+52
+
+Patentverordnung
+
 a.
 
 die mit einem Zusatz versehene Nummer des Grundpatents;
@@ -3706,6 +3661,8 @@ gegebenenfalls der Name und die Adresse des Vertreters;
 d.
 
 das Datum der Einreichung des Gesuchs;
+
+232.141
 
 e.
 
@@ -3738,12 +3695,6 @@ eingeräumte Rechte sowie Verfügungsbeschränkungen von Gerichten oder
 Zwangsvollstreckungsbehörden;
 
 m. Änderungen im Bestand des Zertifikats oder im Recht am Zertifikat;
-53
-
-232.141
-
-Gewerblicher Rechtsschutz
-
 n.
 
 Änderungen des Wohnsitzes oder Sitzes des Zertifikatsinhabers;
@@ -3775,6 +3726,13 @@ und dem Zeitpunkt, in dem seine Laufzeit geendet hätte.
 2 Bei Verzicht auf ein Zertifikat werden Jahresgebühren zurückerstattet für den Teil
 
 der Laufzeit des Zertifikats, für den auf das Zertifikat verzichtet wird.
+
+53
+
+232.141
+
+Gewerblicher Rechtsschutz
+
 3 Wird die behördliche Genehmigung für das Inverkehrbringen eines Erzeugnisses
 
 widerrufen, so werden Jahresgebühren zurückerstattet für den Teil der Laufzeit des
@@ -3787,9 +3745,6 @@ die Genehmigung sistiert ist.
 6 Die Rückerstattung erfolgt nur auf Gesuch hin; dieses ist innert zwei Monaten ein-
 
 zureichen, gerechnet ab:
-
-54
-
 a.
 
 der Feststellung der Nichtigkeit des Zertifikats;
@@ -3806,14 +3761,10 @@ d.
 
 dem Ende der Sistierung der behördlichen Genehmigung nach Absatz 4.
 
-Patentverordnung
-
-232.141
-
-Elfter Titel: Schlussbestimmungen203
+Elfter Titel: Schlussbestimmungen205
 Erstes Kapitel: Aufhebung bisherigen Rechts
 Art. 128
-Die Verordnung (1) vom 14. Dezember 1959204 und die Verordnung (2) vom 8. September 1959205 zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
+Die Verordnung (1) vom 14. Dezember 1959206 und die Verordnung (2) vom 8. September 1959207 zum Bundesgesetz über die Erfindungspatente werden aufgehoben.
 
 Zweites Kapitel: Übergangsbestimmungen
 Art. 129
@@ -3835,7 +3786,20 @@ Monaten seit Aufforderung des Instituts zu zahlen.
 3 Absatz 2 gilt sinngemäss für Zusatzpatentgesuche zu Hauptpatenten, die nach dem
 
 1. Januar 1978 umgewandelt werden.
+205
+
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
+(AS 1995 3660).
+206 [AS 1959 1979 2097, 1972 2449]
+207 [AS 1959 728 2097, 1972 2452]
+
+54
+
+Patentverordnung
+
 Art. 131
+
+232.141
 
 Zusatzpatentgesuche
 
@@ -3854,20 +3818,6 @@ Priorität
 1 Prioritätserklärungen zu den am 1. Januar 1978 hängigen Patentgesuchen können
 
 bis zum 31. März 1978 eingereicht werden.
-
-203
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995
-(AS 1995 3660).
-204 [AS 1959 1979 2097, 1972 2449]
-205 [AS 1959 728 2097, 1972 2452]
-
-55
-
-232.141
-
-Gewerblicher Rechtsschutz
-
 2 Prioritätsbelege und fehlende Angaben über das Aktenzeichen der Erstanmeldung
 
 sind für die am 1. Januar 1978 hängigen Patentgesuche auf Aufforderung des Instituts innert dreier Monate oder, wenn die Frist nach Artikel 140 Absatz 4 später
@@ -3889,11 +3839,21 @@ Art. 135
 
 1. Januar 1978 in Kraft.
 2 Der siebente Titel tritt am 1. Juni 1978 in Kraft.
-3 Der achte und der neunte Titel treten gleichzeitig mit dem sechsten Titel des
+3 Der achte und der neunte Titel treten gleichzeitig mit dem sechsten Titel des Ge-
 
-Gesetzes206 (Internationale Patentanmeldungen) in Kraft.
+setzes208 (Internationale Patentanmeldungen) in Kraft.
 
-Schlussbestimmungen der Änderung vom 12. August 1986207
+208
+
+Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
+
+55
+
+232.141
+
+Gewerblicher Rechtsschutz
+
+Schlussbestimmungen der Änderung vom 12. August 1986209
 1 Das neue Recht gilt grundsätzlich auch für Patentgesuche, die am Tage des Inkraft-
 
 tretens bereits hängig waren.
@@ -3911,10 +3871,8 @@ ben unverändert.
 
 sen, so richtet sich das weitere Verfahren bis zur Bekanntmachung oder Patenterteilung nach altem Recht.
 
-206
-207
+209
 
 56
 
-Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
 AS 1986 1448
