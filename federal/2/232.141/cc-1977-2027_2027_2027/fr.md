@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordonnance du 19 octobre 1977 relative aux brevets d'invention (Ordonnance sur les brevets, OBI)"
 short: "OBI"
 lang: "fr"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20071213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20071213-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative aux brevets d’invention
 232.141
 
 (Ordonnance sur les brevets, OBI1)
-du 19 octobre 1977 (Etat le 13 décembre 2007)
+du 19 octobre 1977 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 59b, 100, 140l et 141 de la loi du 25 juin 1954 sur les brevets, LBI2 (loi),
@@ -2954,108 +2954,71 @@ nues.
 3 Les taxes perçues en vertu de la convention du 5 octobre 1973 sur le brevet euro-
 
 péen150 doivent être payées directement à l’Office européen des brevets.
-Art. 116
-
-Traduction
-
-1 Celui qui présente au Bureau une traduction des revendications d’une demande de
-
-brevet européen publiée (art. 112 de la loi) ou du fascicule, original ou modifié, du
-brevet européen (art. 113 de la loi) doit indiquer le numéro de cette demande ou de
-ce brevet.
+Art. 116151
 
 147
+148
+149
+150
+
+151
 
 Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les
 designs, en vigueur depuis le 1er juillet 2002 (RS 232.121).
-148 Abrogé par le ch. I de l’O du 31 mars 1999 (RO 1999 1443).
-149 Abrogés par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164).
-150 [RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673 art. 1
+Abrogé par le ch. I de l’O du 31 mars 1999 (RO 1999 1443).
+Abrogés par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164).
+[RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673 art. 1
 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le 29
 nov. 2000 (RS 0.232.142.2)
+Abrogé par le ch. I de l'O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
 
 41
 
 232.141
+Art. 117
 
 Propriété industrielle
 
-2 Si, à la suite de la procédure d’opposition, le brevet européen a été maintenu sous
-
-une forme modifiée, la nouvelle traduction peut être intégralement ou partiellement
-remplacée par une déclaration précisant dans quelle mesure la traduction antérieure
-vaut aussi pour le fascicule du brevet modifié.
-3 L’Institut consigne le jour de réception de la traduction. Il se borne à examiner si
-
-celle-ci est complète.
-4 Aux fins de consultation, l’Institut met sans délai la traduction à disposition et con-
-
-signe la date à partir de laquelle celle-ci a pu être consultée.
-5 Si la traduction est revisée (art. 114 de la loi), les al. 1 à 4 s’appliquent par analo-
-
-gie.
-6 Si la traduction du fascicule du brevet ou la déclaration selon l’al. 2 n’a pas été
-
-remise à temps (art. 113, al. 2, de la loi), l’Institut déclare que le brevet n’a pas
-produit effet en Suisse. Lorsque cette décision est passée en force, il radie le brevet
-avec effet à la date de la délivrance.
-Art. 117
-
 Registre et dossier
 
-1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont enregistrées:
+1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont inscrites:152
 
 a.
 
 les indications mentionnées dans le registre européen des brevets lors de la
 délivrance;
 
-b.151 les indications mentionnées dans le registre européen des brevets au sujet de
+b.153 les indications mentionnées dans le registre européen des brevets au sujet de
 la procédure d’opposition, de limitation ou de révocation;
 c.
 
 en sus, les indications prévues pour les brevets suisses.
 
-2 L’Institut enregistre les indications dans la langue utilisée dans la procédure de
+2 L’Institut inscrit les indications dans la langue de la procédure utilisée par l’Office
 
-l’Office européen des brevets; lorsque cette langue est l’anglais, l’enregistrement a
-lieu dans la langue officielle suisse dans laquelle la traduction du fascicule du brevet
-a été fournie et, si cette traduction fait défaut, dans la langue officielle choisie par
-l’Institut.
+européen des brevets; si cette langue est l’anglais, l’inscription se fait en allemand,
+le titulaire du brevet pouvant toutefois demander à tout moment que l’inscription soit
+faite en français.154
 3 La langue adoptée selon l’al. 2 devient la langue dans laquelle se déroulera la pro-
 
 cédure (art. 4).
 4 L’Institut tient un dossier de chaque brevet européen.
 
-Art. 117a152
+Art. 117a155
 
 Signe du brevet
 
 Pour les brevets européens produisant effet en Suisse, le signe du brevet (art. 11 de
 la loi) se compose de l’indication «EP/CH» suivie du numéro du brevet.
-
-151
-
-Nouvelle teneur selon le ch. I de l'O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007
-(RO 2007 6085).
-152 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-
-42
-
-Brevets d’invention – O
-
 Art. 118
-
-232.141
 
 Transformation
 
 1 Lorsqu’une demande de brevet européen ou un brevet européen est transformé en
 
 demande de brevet suisse, l’Institut impartit au requérant un délai pour effectuer les
-opérations suivantes:153
-a.154 payer la taxe de dépôt (art. 17a, al. 1, let. a);
+opérations suivantes:156
+a.157 payer la taxe de dépôt (art. 17a, al. 1, let. a);
 b.
 
 produire la traduction (art. 123 de la loi);
@@ -3068,7 +3031,33 @@ instituer un mandataire (art. 13 de la loi).
 
 remonte à plus de deux ans, les annuités exigibles doivent être payées dans les six
 mois suivant l’invitation de l’Institut; si le paiement est effectué dans les trois derniers mois, une surtaxe sera perçue.
-Art. 118a155
+152
+153
+154
+155
+156
+157
+
+42
+
+Nouvelle teneur selon le le ch. I de l'O du 14 mars 2008, en vigueur depuis le
+1er mai 2008 (RO 2008 1659).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 13 déc. 2007
+(RO 2007 6085).
+Nouvelle teneur selon le le ch. I de l'O du 14 mars 2008, en vigueur depuis le
+1er mai 2008 (RO 2008 1659).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5164).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5164).
+
+Brevets d’invention – O
+
+Art. 118a158
+
+232.141
 
 Annuités
 
@@ -3086,33 +3075,16 @@ Champ d’application de l’ordonnance
 Art. 119
 1 Le présent titre s’applique aux demandes internationales de brevet pour lesquelles
 
-l’Institut agit en tant qu’Institut récepteur, Institut désigné ou Institut élu.156
+l’Institut agit en tant qu’Institut récepteur, Institut désigné ou Institut élu.159
 2 Les autres dispositions de la présente ordonnance sont également applicables, à
 
 moins que l’art. 131 de la loi ou le présent titre n’en disposent autrement.
-
-153
-
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5164).
-154 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5164).
-155 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
-ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
-156 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-
-43
-
-232.141
-
-Propriété industrielle
 
 Chapitre 2
 
 L’Institut en tant qu’Institut récepteur
 
-Art. 120157
+Art. 120160
 
 Dépôt de la demande internationale
 
@@ -3127,45 +3099,85 @@ Taxe de transmission et taxe de recherche
 
 1 La taxe de transmission (art. 133, al. 2, de la loi) doit être payée à l’Institut dans le
 
-mois qui suit la réception de la demande internationale.158
+mois qui suit la réception de la demande internationale.161
 2 L’al. 1 s’applique par analogie à la taxe de recherche, dont le montant est fixé
 
 d’après l’accord conclu avec l’administration chargée de la recherche internationale,
 compétente pour la Suisse. L’Institut publie dans l’organe de publication le montant
-de la taxe de recherche fixé par l’autorité internationale.159
-Art. 122160
+de la taxe de recherche fixé par l’autorité internationale.162
 
-Taxe internationale; autres taxes de désignation et taxe
-de confirmation
-
-1 La taxe internationale, comprenant une taxe de base et des taxes de désignation
-
-selon la règle 15.1 ii) du règlement d’exécution du 19 juin 1970 du traité de coopération en matière de brevets161 (règlement d’exécution du 19 juin 1970 du traité de
-coopération), doit être payée à l’Institut.162
-2 L’art. 121, al. 1, s’applique par analogie au paiement de la taxe de base.163
-3 Les taxes de désignation selon la règle 15.1 ii) du règlement d’exécution du 19 juin
-
-1970 du traité de coopération doivent être payées dans les douze mois qui suivent la
-date de dépôt ou la date de priorité. Si la demande internationale contient une revendication de priorité, ces taxes peuvent encore être payées dans le mois suivant le
-dépôt lorsque ce délai expire plus tard.164
-
-157
 158
 159
 160
 161
 162
-163
-164
 
-44
-
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
+ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
 Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juillet 1992
 (RO 1991 2565).
 Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les
 designs, en vigueur depuis le 1er juillet 2002 (RS 232.121).
+
+43
+
+232.141
+Art. 122163
+
+Propriété industrielle
+
+Taxe internationale; autres taxes de désignation et taxe
+de confirmation
+
+1 La taxe internationale, comprenant une taxe de base et des taxes de désignation
+
+selon la règle 15.1 ii) du règlement d’exécution du 19 juin 1970 du traité de coopération en matière de brevets164 (règlement d’exécution du 19 juin 1970 du traité de
+coopération), doit être payée à l’Institut.165
+2 L’art. 121, al. 1, s’applique par analogie au paiement de la taxe de base.166
+3 Les taxes de désignation selon la règle 15.1 ii) du règlement d’exécution du 19 juin
+
+1970 du traité de coopération doivent être payées dans les douze mois qui suivent la
+date de dépôt ou la date de priorité. Si la demande internationale contient une revendication de priorité, ces taxes peuvent encore être payées dans le mois suivant le
+dépôt lorsque ce délai expire plus tard.167
+4 Les taxes de désignation et la taxe de confirmation selon la règle 15.5, let. a), du
+
+règlement d’exécution du 19 juin 1970 du traité de coopération doivent être payées à
+l’Institut dans les quinze mois qui suivent la date de dépôt ou la date de priorité.168
+5 Les montants de ces taxes sont ceux qui figurent au barème de taxes du règlement
+
+d’exécution du 19 juin 1970 du traité de coopération.169
+Art. 122a170
+
+Invitation au paiement
+
+1 Lorsque ne sont pas payées à temps la taxe de transmission, la taxe de base, la taxe
+
+de recherche ainsi que les taxes de désignation selon la règle 15.1 ii) du règlement
+d’exécution du 19 juin 1970 du traité de coopération171, l’Institut impartit au requérant un délai d’un mois pour payer le montant dû ainsi qu’une taxe pour paiement
+tardif selon la règle 16bis.2 du règlement d’exécution du 19 juin 1970 du traité de
+coopération.172
+2 En cas de non-paiement ou de paiement partiel pendant ce délai, la demande inter-
+
+nationale ou les désignations des pays pour lesquels la taxe n’a pas été payée sont
+considérées comme retirées.
+
+163
+164
+165
+166
+167
+168
+169
+170
+171
+172
+
+44
+
 Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juillet 1992
 (RO 1991 2565).
 RS 0.232.141.11
@@ -3174,39 +3186,27 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1e
 Voir aussi la règle 15.4 du R d’ex. du traité de coopération (RS 0.232.141.11).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+Introduit par le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juillet 1992
+(RO 1991 2565).
+RS 0.232.141.11
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
 
 Brevets d’invention – O
 
+Art. 122b173
+
 232.141
-
-4 Les taxes de désignation et la taxe de confirmation selon la règle 15.5, let. a), du
-
-règlement d’exécution du 19 juin 1970 du traité de coopération doivent être payées à
-l’Institut dans les quinze mois qui suivent la date de dépôt ou la date de priorité.165
-5 Les montants de ces taxes sont ceux qui figurent au barème de taxes du règlement
-
-d’exécution du 19 juin 1970 du traité de coopération.166
-Art. 122a167
-
-Invitation au paiement
-
-1 Lorsque ne sont pas payées à temps la taxe de transmission, la taxe de base, la taxe
-
-de recherche ainsi que les taxes de désignation selon la règle 15.1 ii) du règlement
-d’exécution du 19 juin 1970 du traité de coopération168, l’Institut impartit au requérant un délai d’un mois pour payer le montant dû ainsi qu’une taxe pour paiement
-tardif selon la règle 16bis.2 du règlement d’exécution du 19 juin 1970 du traité de
-coopération.169
-2 En cas de non-paiement ou de paiement partiel pendant ce délai, la demande inter-
-
-nationale ou les désignations des pays pour lesquels la taxe n’a pas été payée sont
-considérées comme retirées.
-Art. 122b170
 
 Restauration du droit de priorité
 
 1 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à
 
-la règle 26bis.3 du règlement d’exécution du 19 juin 1970 du traité de coopération171,
+la règle 26bis.3 du règlement d’exécution du 19 juin 1970 du traité de coopération174,
 si le requérant n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de
 toute la vigilance nécessitée par les circonstances.
 2 La décision de l’Institut est définitive.
@@ -3222,34 +3222,7 @@ Traduction des revendications
 L’art. 116, al. 1, 3 et 4, s’applique par analogie à la traduction des revendications de
 la demande internationale publiée, pour laquelle l’Institut est l’Institut désigné
 (art. 137 de la loi).
-
-165
-166
-167
-168
-169
-170
-171
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-Introduit par le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juillet 1992
-(RO 1991 2565).
-RS 0.232.141.11
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-RS 0.232.141.11
-
-45
-
-232.141
 Art. 124
-
-Propriété industrielle
 
 Conditions de forme
 
@@ -3262,25 +3235,47 @@ ce qui concerne la Suisse.
 
 dataire dans les vingt mois suivant la date de dépôt ou de priorité. Lorsque la Suisse
 a été élue avant la fin du dix-neuvième mois à compter de la date de dépôt ou de la
-date de priorité, le délai est de trente mois.172
+date de priorité, le délai est de trente mois.175
 2bis Si les délais fixés à l’al. 2 ne sont pas observés, l’Institut impartit au requérant un
-délai supplémentaire d’un mois pour désigner un mandataire.173
+délai supplémentaire d’un mois pour désigner un mandataire.176
 3 Si le document de priorité n’a pas été produit auprès de l’Institut récepteur ou du
 
-Bureau international dans les seize mois suivant la date de priorité, le droit de priorité s’éteint.174
+Bureau international dans les seize mois suivant la date de priorité, le droit de priorité s’éteint.177
 4 L’art. 52, al. 4, s’applique par analogie lorsque le document de priorité n’est pas
 
 rédigé dans une langue officielle suisse ou en anglais.
-Art. 125175
+
+173
+174
+175
+176
+177
+
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+
+45
+
+232.141
+Art. 125178
+
+Propriété industrielle
 
 Restauration du droit de priorité
 
 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du 19 juin 1970 du traité de coopération176, si
+règle 49ter.2 du règlement d’exécution du 19 juin 1970 du traité de coopération179, si
 le requérant n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de
 toute la vigilance nécessitée par les circonstances.
 
-Chapitre 4177 L’Institut en tant qu’office élu178
+Chapitre 4180 L’Institut en tant qu’office élu181
 Art. 125a
 
 Traduction des annexes du rapport d’examen préliminaire
@@ -3290,34 +3285,6 @@ international
 
 la loi, les annexes du rapport d’examen préliminaire international doivent être traduites dans la même langue officielle suisse que celle de la demande internationale
 dans un délai de 30 mois suivant la date de dépôt ou de priorité.
-172
-173
-174
-175
-176
-177
-178
-
-46
-
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-RS 0.232.141.11
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
-1er mai 1999 (RO 1999 1443).
-
-Brevets d’invention – O
-
-232.141
-
 2 Si le délai fixé à l’al. 1 n’est pas observé, l’Institut impartit au requérant un délai
 
 supplémentaire de deux mois. Si ce délai supplémentaire n’est pas observé, l’Institut
@@ -3334,14 +3301,36 @@ l’art. 89, le rapport d’examen préliminaire international.
 2 Dès que la demande internationale est entrée en phase nationale, le dossier peut
 
 être consulté librement.
-Art. 125c179
+Art. 125c182
 
 Restauration du droit de priorité
 
 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du 19 juin 1970 du traité de coopération180, si
+règle 49ter.2 du règlement d’exécution du 19 juin 1970 du traité de coopération183, si
 le requérant n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de
 toute la vigilance nécessitée par les circonstances.
+
+178
+179
+180
+181
+182
+183
+
+46
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
+1er mai 1999 (RO 1999 1443).
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4483).
+RS 0.232.141.11
+
+Brevets d’invention – O
 
 Titre 9
 
@@ -3351,16 +3340,18 @@ Art. 126
 
 Conditions
 
+232.141
+
 1 Une recherche de type international au sens de l’art. 15, al. 5, du Traité de coopé-
 
-ration du 19 juin 1970 en matière de brevets181 peut être requise pour une première
-demande de brevet suisse.182
+ration du 19 juin 1970 en matière de brevets184 peut être requise pour une première
+demande de brevet suisse.185
 2 La requête doit être présentée à l’Institut dans les six mois qui suivent la date de
 
 dépôt. La taxe pour une recherche de type international doit être payée en même
 temps. Le montant de la taxe est fixé par l’administration chargée de la recherche
-internationale compétente pour la Suisse, à moins que l’IPI-RT183 n’en dispose
-autrement.184
+internationale compétente pour la Suisse, à moins que l’IPI-RT186 n’en dispose
+autrement.187
 3 Si la langue dans laquelle est rédigée la demande de brevet n’est pas une langue de
 
 travail de l’administration chargée de la recherche internationale, compétente pour la
@@ -3369,30 +3360,6 @@ Suisse, une traduction dans une langue de travail doit être présentée simulta
 
 autres conditions fixées dans le traité de coopération, notamment aux prescriptions
 de forme valables pour les demandes internationales.
-
-179
-180
-181
-182
-183
-184
-
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4483).
-RS 0.232.141.11
-RS 0.232.141.1
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-RS 232.148
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-
-47
-
-232.141
-
-Propriété industrielle
-
 5 La recherche de type international est effectuée sur la base de pièces techniques
 
 modifiées si:
@@ -3415,13 +3382,37 @@ d.
 
 le requérant a demandé que l’examen quant au fond soit effectué selon la
 procédure accélérée et l’Institut a fixé la date de dépôt déterminante pour la
-recherche.185
+recherche.188
 
 6 Après la présentation de la requête pour l’exécution d’une recherche de type inter-
 
 national au sens des al. 1 à 5, des modifications des pièces techniques ne peuvent
-plus être prises en considération pour l’exécution de la recherche demandée.186
+plus être prises en considération pour l’exécution de la recherche demandée.189
+
+184
+185
+186
+187
+188
+189
+
+RS 0.232.141.1
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+RS 232.148
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+
+47
+
+232.141
 Art. 127
+
+Propriété industrielle
 
 Procédure
 
@@ -3431,41 +3422,15 @@ documents requis à l’administration chargée de la recherche internationale, 
 compétente.
 2 L’Institut adresse au requérant le rapport de recherche avec une copie des docu-
 
-ments qui y sont mentionnés; une copie est versée au dossier de la demande de brevet.187
+ments qui y sont mentionnés; une copie est versée au dossier de la demande de brevet.190
 
-Titre 10188
+Titre 10191
 Certificats complémentaires de protection pour les médicaments
-et les produits phytosanitaires189
+et les produits phytosanitaires192
 Chapitre 1 Champ d’application
 Art. 127a
 1 Le présent titre s’applique aux certificats complémentaires de protection pour les
-médicaments et les produits phytosanitaires.190
-
-185
-186
-187
-188
-189
-190
-
-48
-
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991 (RO 1991 2565).
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 3660).
-Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
-1er mai 1999 (RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-
-Brevets d’invention – O
-
-232.141
-
+médicaments et les produits phytosanitaires.193
 2 Les autres dispositions de la présente ordonnance sont applicables à moins que le
 
 titre septième de la loi ou le présent titre n’en disposent autrement.
@@ -3480,6 +3445,15 @@ Demande; taxe
 
 1 La demande doit contenir:
 
+190
+191
+192
+193
+194
+195
+
+48
+
 a.
 
 une requête en délivrance du certificat;
@@ -3489,15 +3463,29 @@ b.
 une copie de la première autorisation officielle de mise sur le marché en
 Suisse, y compris:
 1. une copie de l’attestation d’enregistrement;
-2.191 une copie de l’information concernant le médicament ou du mode
+2.194 une copie de l’information concernant le médicament ou du mode
 d’emploi du produit phytosanitaire tels qu’ils ont été autorisés par
 l’autorité compétente;
 
 c.
 
-...192.
+...195.
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991 (RO 1991 2565).
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 3660).
+Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
+1er mai 1999 (RO 1999 1443).
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+Abrogée par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
 
-2 La taxe de dépôt doit être payée dans le délai fixé par l’Institut.193
+Brevets d’invention – O
+
+232.141
+
+2 La taxe de dépôt doit être payée dans le délai fixé par l’Institut.196
 
 Art. 127c
 
@@ -3532,23 +3520,9 @@ ainsi que son numéro d’enregistrement;
 
 g.
 
-...194
+...197
 
-191
-
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-192 Abrogée par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
-193 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5164).
-194 Abrogée par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-
-49
-
-232.141
 Art. 127d
-
-Propriété industrielle
 
 Publication d’une mention de la demande
 
@@ -3598,6 +3572,19 @@ Examen lors du dépôt de la demande
 1 Lorsqu’il reçoit la demande, l’Institut examine si elle a été déposée dans le délai
 
 requis et si elle remplit les conditions fixées aux art. 127b et 127c.
+
+196
+
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5164).
+197 Abrogée par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
+
+49
+
+232.141
+
+Propriété industrielle
+
 2 Si la demande ne remplit pas les conditions fixées à l’al. 1, l’Institut impartit au
 
 requérant un délai de deux mois pour la compléter.
@@ -3610,7 +3597,7 @@ Examen des conditions de délivrance du certificat
 1 L’Institut
 
 examine si les conditions requises pour la délivrance du certificat
-(art. 140b et 140c, al. 2 et 3, de la loi) sont remplies.195
+(art. 140b et 140c, al. 2 et 3, de la loi) sont remplies.198
 
 2 Si ces conditions ne sont pas remplies, l’Institut rejette la demande.
 
@@ -3623,17 +3610,6 @@ Art. 127g
 
 délivre le certificat en l’inscrivant au registre des brevets.
 2 La délivrance du certificat est publiée avec les indications suivantes:
-
-195
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-
-Brevets d’invention – O
-
-232.141
 
 a.
 
@@ -3680,6 +3656,16 @@ Art. 127h
 1 Le rejet de la demande de certificat, l’extinction prématurée du certificat, sa nullité
 et sa suspension sont publiés.
 2 Les indications suivantes sont publiées:
+198
+
+50
+
+Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
+(RO 1999 1443).
+
+Brevets d’invention – O
+
+232.141
 
 a.
 
@@ -3723,13 +3709,6 @@ Art. 127i
 Dossier
 
 1 Le dossier concernant le certificat est annexé au dossier du brevet de base.
-
-51
-
-232.141
-
-Propriété industrielle
-
 2 Le dossier du certificat peut être consulté librement.
 3 Le certificat reçoit le numéro du brevet de base pourvu d’une adjonction.
 
@@ -3784,7 +3763,12 @@ k.
 
 la date d’expiration de la durée de protection du certificat;
 
+51
+
+232.141
 l.
+
+Propriété industrielle
 
 les droits concédés, de même que les restrictions au droit de disposer ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
 
@@ -3819,14 +3803,7 @@ Annuités
 Lorsque l’annuité à payer ne porte pas sur une année entière, son montant équivaut,
 pour chaque mois entier ou commencé de la durée du certificat, à un douzième de
 l’annuité qui serait due pour l’année en question, arrondi au franc supérieur.
-
-52
-
-Brevets d’invention – O
-
 Art. 127m
-
-232.141
 
 Remboursement des annuités
 
@@ -3848,6 +3825,9 @@ est suspendue.
 6 Le remboursement n’est effectué que sur demande; celle-ci doit être présentée dans
 
 les deux mois à compter de:
+
+52
+
 a.
 
 la constatation de la nullité du certificat;
@@ -3864,15 +3844,19 @@ d.
 
 la fin de la suspension de l’autorisation officielle selon l’al. 4.
 
+Brevets d’invention – O
+
 Titre 11
 Chapitre 1
 
-Dispositions finales196
+232.141
+
+Dispositions finales199
 Abrogation du droit en vigueur
 
 Art. 128
-L’ordonnance (1) du 14 décembre 1959197 et l’ordonnance (2) du 8 septembre
-1959198 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
+L’ordonnance (1) du 14 décembre 1959200 et l’ordonnance (2) du 8 septembre
+1959201 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
 
 Chapitre 2
 
@@ -3883,20 +3867,7 @@ Art. 129
 Délais
 
 Les délais qui ont commencé à courir avant le 1er janvier 1978 demeurent inchangés.
-
-196
-
-Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995,
-en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-197 [RO 1959 2041 2161, 1972 2503]
-198 [RO 1959 758 1032 2161, 1972 2505]
-
-53
-
-232.141
 Art. 130
-
-Propriété industrielle
 
 Taxes
 
@@ -3927,6 +3898,20 @@ Priorité
 1 Les déclarations de priorité se rapportant aux demandes de brevet pendantes le
 
 1er janvier 1978 peuvent être produites jusqu’au 31 mars 1978.
+
+199
+
+Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995,
+en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
+200 [RO 1959 2041 2161, 1972 2503]
+201 [RO 1959 758 1032 2161, 1972 2505]
+
+53
+
+232.141
+
+Propriété industrielle
+
 2 Pour les demandes de brevet pendantes le 1er janvier 1978, les documents de prio-
 
 rité ainsi que les indications manquantes concernant le numéro du premier dépôt
@@ -3952,18 +3937,11 @@ Art. 135
 
 septième, huitième et neuvième.
 2 Le titre septième entre en vigueur le 1er juin 1978.
-
-54
-
-Brevets d’invention – O
-
-232.141
-
 3 Les titres huitième et neuvième entrent en vigueur en même temps que le titre
 
-sixième de la loi199 (demandes internationales de brevet).
+sixième de la loi202 (demandes internationales de brevet).
 
-Dispositions finales de la modification du 12 août 1986200
+Dispositions finales de la modification du 12 août 1986203
 1 Les demandes de brevet pendantes le jour de l’entrée en vigueur du nouveau droit
 sont régies par ce dernier.
 2 Toutefois, les requêtes déposées avant le jour de l’entrée en vigueur, ne pourront
@@ -3981,16 +3959,10 @@ trée en vigueur ne sont pas modifiés.
 la procédure se poursuit selon l’ancien droit jusqu’à la publication de la demande de
 brevet ou la délivrance du brevet.
 
-199
-200
+202
+203
+
+54
 
 Le titre sixième de la loi est entré en vigueur le 1er juin 1978 (RO 1978 550).
 RO 1986 1448
-
-55
-
-232.141
-
-56
-
-Propriété industrielle
