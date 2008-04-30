@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "412.311"
-title: "Lehrerpersonalverordnung"
+title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127464/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/127468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)19
 (vom 19. Juli 2000)1
 Der Regierungsrat beschliesst:
 
@@ -52,7 +52,7 @@ c. durchschnittliche Häufigkeit des Wohnsitzwechsels der Einwohnerinnen und Ein
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 d. Anteil Mehrfamilienhäuser an der Gesamtzahl der Wohngebäude
 der Gemeinde.
@@ -69,14 +69,14 @@ nach ihrer Bevölkerungszahl gewichtet.
 Zusätzliche
 Vollzeiteinheiten
 
-§ 2 c. 1 Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:19
+§ 2 c. 1 Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:20
 a. in Gemeinden mit zehn oder mehr Vollzeiteinheiten 0,0375 pro
 Vollzeiteinheit,
 b. in Gemeinden mit weniger als zehn Vollzeiteinheiten 0,0196 pro
 Vollzeiteinheit und zusätzlich 0,1768.
 2 Diese zusätzlichen Vollzeiteinheiten werden jeweils für drei Jahre
 zugeteilt. Vorbehalten bleiben grössere Veränderungen in der Anzahl
-Vollzeiteinheiten einer Gemeinde.19
+Vollzeiteinheiten einer Gemeinde.20
 3 Die Bildungsdirektion kann zusätzliche Vollzeiteinheiten zuteilen, insbesondere:15
 a. für kleine Gemeinden,
 b. für Gemeinden mit besonderer Siedlungsstruktur,
@@ -95,7 +95,7 @@ c. Therapien,
 
 2
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -137,7 +137,7 @@ die in Lehrpersonalfragen beratende Funktionen wahrnimmt.
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 II. Arbeitszeit
 Vollpensum
@@ -189,7 +189,7 @@ höchstens vier Wochenlektionen betragen.
 
 4
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -234,7 +234,7 @@ Lehrdiplom in Schulischer Heilpädagogik;18
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Kategorie IV: a. Lehrpersonen an Regel- und Aufnahmeklassen der
 Sekundarstufe,
@@ -276,7 +276,7 @@ den Schuldienst geltend gemacht werden. Spätere Eingaben werden
 nicht mehr berücksichtigt.
 6
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -321,7 +321,7 @@ ganz oder teilweise vergüten.15
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 2 Die Bildungsdirektion bestimmt die Ansätze; sie kann Spesen
 pauschal abgelten.
@@ -365,7 +365,7 @@ eine Beförderung ausgesprochen werden.
 
 8
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -409,7 +409,7 @@ Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Bezahlte
 Abwesenheiten
@@ -457,13 +457,13 @@ Gemeinde mit Auflagen versehen.
 
 10
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
 VI. Besondere Bestimmungen für Schulleitungen14
-§ 29 b.14 Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 Nicht anwendund 29 dieser Verordnung finden auf die Anstellungen der Schul- bare Bestimmungen
-leiterinnen und Schulleiter keine Anwendung.
+§ 29 b.19 Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 Nicht anwendund 29 dieser Verordnung sowie die §§ 132–134 der Vollzugsverord- bare Bestimnung zum Personalgesetz3 finden auf die Anstellungen der Schulleite- mungen
+rinnen und Schulleiter keine Anwendung.
 § 29 c.14 1 Schulleiterinnen und Schulleiter ohne Zusatzausbildung Zusatzkönnen für höchstens drei Jahre eingesetzt werden, wenn sie während ausbildung
 dieser Zeit die Zusatzausbildung absolvieren.
 2 Die Bildungsdirektion bezeichnet die anerkannten Ausbildungen.
@@ -503,7 +503,7 @@ b. bei vorhergesehenen Abwesenheiten ab der 4. Schulwoche.
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 VII. Besondere Bestimmungen für Vikariate und Studierende
 der praxisbegleiteten Studiengänge15
@@ -552,7 +552,7 @@ VIII. Schlussbestimmungen15
 19. Januar 2000 überführten Lehrpersonen. Die bisherigen Pensenverpflichtungen sowie Einreihungen und Einstufungen bleiben unverändert.
 12
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -565,8 +565,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 3 § 21 und der Lektionenansatz der Vikariate gemäss Anhang C
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit
-Ausnahme der §§ 15, 29, 32 Abs. 5 und 33 auf 1. Oktober 2000 ausser
-Kraft gesetzt.8, 10
+Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.19
 
 Übergangsbestimmung zur Änderung vom 15. Dezember 2004
 (OS 59, 509)
@@ -580,7 +579,7 @@ LS 177.11.
 3 LS 177.111.
 4 LS 412.100.
 5 LS 412.101.
-6 LS 412.31; heute Lehrpersonalgesetz.
+6 LS 412.31; heute: Lehrpersonalgesetz.
 7 LS 414.41.
 8 Fassung gemäss RRB vom 6. September 2000 (OS 56, 323). In Kraft seit
 1. Oktober 2000.
@@ -601,7 +600,7 @@ LS 177.11.
 412.311
 14
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 16. August 2007.
@@ -613,15 +612,17 @@ Kraft seit 31. Dezember 2007.
 seit 1. Januar 2008.
 18 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
-19 Noch nicht in Kraft.
+19 Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
+seit 1. Mai 2008.
+20 Noch nicht in Kraft.
 
 14
 
-Lehrerpersonalverordnung (LPVO)
-
 412.311
 
-Anhang zur Lehrerpersonalverordnung
+Lehrpersonalverordnung (LPVO)
+
+Anhang zur Lehrpersonalverordnung
 A. Lohnskalen15
 Kategorie I:
 
@@ -708,7 +709,7 @@ Anlaufstufen
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Kategorie II: Förderlehrpersonen auf der Kindergartenstufe ohne
 Lehrdiplom in Schulischer Heilpädagogik18
@@ -790,9 +791,9 @@ Anlaufstufen
 
 16
 
-Lehrerpersonalverordnung (LPVO)
-
 412.311
+
+Lehrpersonalverordnung (LPVO)
 
 Kategorie III: a. Lehrpersonen an Regel- und Aufnahmeklassen der
 Primarstufe,
@@ -883,7 +884,7 @@ Anlaufstufen
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Kategorie IV: a. Lehrpersonen an Regel- und Aufnahmeklassen der
 Sekundarstufe,
@@ -968,7 +969,7 @@ Anlaufstufen
 
 18
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 412.311
 
@@ -1054,7 +1055,7 @@ Anlaufstufen
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 B. Zulagen, Ansätze15
 1
@@ -1107,7 +1108,7 @@ Fr. 83.44
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 i.
 
@@ -1161,107 +1162,19 @@ Ab 44 Jahren
 
 412.311
 
-Lehrerpersonalverordnung (LPVO)
+Lehrpersonalverordnung (LPVO)
 
 Anhang
 
-Lehrerbesoldungsverordnung
+Lehrerbesoldungsverordnung3
 (vom 5. März 1986)
-Grundbesoldung,
-Höhe
+Altersentlastung
 
-§ 15.3 1 Die Grundbesoldung der Vikare mit Fähigkeitszeugnis
-beträgt pro Unterrichtslektion bei Anstellung als:
-Handarbeits- und Haushaltungslehrer
-Fr. 71.40
-Lehrer an 1.–3. Normalklassen der Primarschule
-Fr. 68.30
-Lehrer an 4.–6. Normalklassen der Primarschule
-Fr. 70.75
-Lehrer an Sonderklassen E der Primarschule
-Fr. 70.75
-Lehrer an Sonderklassen A, B, C, D der Primarschule
-ohne Fähigkeitszeugnis als Sonderklassenlehrer
-Fr. 70.75
-Lehrer an Sonderklassen A, B, C, D der Primarschule
-mit Fähigkeitszeugnis als Sonderklassenlehrer
-Fr. 78.—
-Lehrer an 1. und 2. Normalklassen der Real- und Oberschule Fr. 75.30
-Lehrer an 3. Normalklassen der Real- und Oberschule
-Fr. 78.—
-Lehrer an Normalklassen der Sekundarschule
-Fr. 78.—
-Lehrer an der Oberstufe ohne eigene Klasse
-Fr. 75.30
-Lehrer an 1. und 2. Normalklassen der Abteilungen B
-und C oder der Stammklasse G
-Fr. 75.30
-Lehrer an 3. Normalklassen der Abteilungen B
-und C oder der Stammklasse G
-Fr. 78.—
-Lehrer an Normalklassen der Abteilung A
-oder der Stammklasse E
-Fr. 78.—
-Lehrer an der Dreiteiligen oder Gegliederten
-Sekundarschule ohne eigene Klasse
-Fr. 75.30
-Lehrer an Sonderklassen E der Oberstufe
-Fr. 78.—
-Lehrer an Sonderklassen B, C, D der Oberstufe
-ohne Fähigkeitszeugnis als Sonderklassenlehrer
-Fr. 78.—
-Lehrer an Sonderklassen B, C, D der Oberstufe
-mit Fähigkeitszeugnis als Sonderklassenlehrer
-Fr. 83.45
-2 Vikare ohne Fähigkeitszeugnis erhalten 80% der Grundbesoldung.2
-
-22
-
-Lehrerpersonalverordnung (LPVO)
-
-412.311
-
-§ 29.1 1 Für treue Tätigkeit im Schuldienst wird dem Lehrer nach Grundsatz,
-Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je ein Monat besol- Zeitpunkt,
-deter Urlaub als Dienstaltersgeschenk gewährt; nach Vollendung von massgebliche
-Dienstzeit
-25 Jahren beträgt der Urlaub anderthalb, nach Vollendung von 40 Jahren zwei Monate. Bei unterschiedlichem Beschäftigungsgrad richtet
-sich die Höhe des Dienstaltersgeschenkes nach dem durchschnittlichen Beschäftigungsgrad der letzten zehn bzw. fünf Jahre.
-2 Auf Wunsch des Lehrers oder wenn der Urlaub mit erheblichen
-Nachteilen für den Schulbetrieb verbunden ist, wird das Dienstaltersgeschenk ausbezahlt.
-3 Sofern bei ordentlichem Altersrücktritt, bei Rücktritt wegen
-Invalidität, bei freiwilligem Rücktritt oder bei unverschuldeter Auflösung des Dienstverhältnisses durch den Staat im Sinne der Statuten
-der Beamtenversicherungskasse 21 Jahre im Schuldienst zurückgelegt
-sind, wird ein Anteil des nächstfälligen Dienstaltersgeschenks ausgerichtet von
-a. 80%, wenn bis zur Fälligkeit ein Dienstjahr oder weniger fehlt,
-b. 60%, wenn mehr als ein, aber höchstens zwei,
-c. 45%, wenn mehr als zwei, aber höchstens drei,
-d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
-4 Massgeblich ist die tatsächliche Dienstzeit als gewählter Lehrer,
-Verweser oder Vikar an einer staatlichen Schule oder in einer anderen
-staatlichen Tätigkeit. Die Tätigkeit an einer kommunalen Stelle kann
-im Einzelfall angerechnet werden, wenn diese Stelle kantonalisiert
-wird.
-5 Der Staat richtet das Dienstaltersgeschenk aus und belastet die
-Gemeinde entsprechend ihrem Anteil an der Grundbesoldung.
-§ 32 Abs. 5:
-Zwei Lehrer können auch gemeinsam eine Abteilung unterrichten. Umfang
-Der Lehrer mit dem kleineren Pensum erteilt mindestens zwölf Aufteilung
-Wochenstunden. In besonderen Fällen kann die Bildungsdirektion3
-Ausnahmen bewilligen.
-§ 33.2 1 Die Schulpflege entlastet Primar- und Oberstufenlehrer Altersab Beginn des Schuljahres, in welchem sie das 57. Altersjahr vollenden, entlastung
+§ 33.1 1 Die Schulpflege entlastet Primar- und Oberstufenlehrer
+ab Beginn des Schuljahres, in welchem sie das 57. Altersjahr vollenden,
 auf ihr Begehren bis zu drei Stunden.
-2 Werden Mehrstunden erteilt, besteht kein Anspruch auf Altersentlastung. Über Ausnahmen entscheidet die Bildungsdirektion3 auf
+2 Werden Mehrstunden erteilt, besteht kein Anspruch auf Altersentlastung. Über Ausnahmen entscheidet die Bildungsdirektion2 auf
 schriftlichen Antrag der Schulpflege.
-
-1. 7. 08 - 61
-
-23
-
-412.311
-
-Lehrerpersonalverordnung (LPVO)
-
 3 Eine frühere oder weitergehende Entlastung richtet sich nach den
 Bestimmungen über die Beurlaubung bei Krankheit, Unfall oder aus
 andern Gründen.
@@ -1274,11 +1187,10 @@ beanspruchen, erhalten für die Stunden, die sie im Rahmen der Entlastungsberech
 
 1
 
-Fassung gemäss RRB vom 30. November 1994 (OS 53, 132). In Kraft seit
-1. Januar 1995.
-2 Fassung gemäss RRB vom 2. November 1994 (OS 53, 126). In Kraft seit
+Fassung gemäss RRB vom 2. November 1994 (OS 53, 126). In Kraft seit
 16. August 1995.
-3 Fassung gemäss RRB vom 14. April 1999 (OS 55, 333). In Kraft seit Beginn
+2 Fassung gemäss RRB vom 14. April 1999 (OS 55, 333). In Kraft seit Beginn
 des Schuljahres 1999/2000.
+3 In Kraft bis 15. August 2009 (§ 33 Abs. 4 LPVO).
 
-24
+22
