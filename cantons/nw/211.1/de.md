@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/67320/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -55,10 +55,11 @@ Das Kantonsgerichtspräsidium ist zuständig zum Erlass von Verfügungen und Urt
 
 Bereinigung von Eintragungen im Zivilstandsregister (Art. 42 Abs. 1 ZGB);
 
-3.
+3. 36
 
-Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eheschliessung einer entmündigten Person (Art. 94
-Abs. 2 ZGB);
+Verweigerung der Zustimmung der gesetzlichen Vertretung zur Eheschliessung oder Eintragung einer
+Partnerschaft (Art. 94 Abs. 2 ZGB, Art. 3 Abs. 2 Bundesgesetz über die eingetragene Partnerschaft
+gleichgeschlechtlicher Paare, PartG 37 ) einer entmündigten Person;
 
 4.
 
@@ -68,18 +69,31 @@ Anweisungen an die Schuldnerinnen und Schuldner sowie Sicherstellung (Art. 132 Z
 
 Erweiterung der Befugnis des Ehegatten, die eheliche Gemeinschaft zu vertreten (Art. 166 ZGB);
 
+5a. 36
+Erweiterung der Befugnis der Partnerin oder des Partners die Gemeinschaft zu vertreten (Art. 15 Abs. 2 lit. a
+PartG 37 );
 6.
 
 Ermächtigung eines Ehegatten zum Verkauf oder zur Kündigung der Wohnung der Familie (Art. 169 ZGB);
 
+6a. 36
+Ermächtigung der Partnerin oder des Partners zum Verkauf oder zur Kündigung der gemeinsamen Wohnung
+(Art. 14 Abs. 2 PartG 37 );
 7.
 
 Verpflichtung eines Ehegatten oder einer Drittperson, Auskunft zu erteilen und die notwendigen Urkunden
 vorzulegen (Art. 170 ZGB);
 
+7a. 36
+Verpflichtung von Partnerinnen und Partnern sowie Drittpersonen, Auskunft zu erteilen und Urkunden
+vorzulegen (Art. 16 Abs. 2 PartG 37 );
 8.
 
 Schutz der ehelichen Gemeinschaft (Art. 172-174 und Art. 176-179 ZGB);
+
+8a. 36
+
+Massnahmen bei Aufhebung des Zusammenlebens (Art. 17 PartG 37 );
 
 9.
 
@@ -89,15 +103,17 @@ Anordnung der Gütertrennung (Art. 185 und 189 ZGB);
 
 Wiederherstellung des früheren Güterstandes (Art. 187 und 191 ZGB);
 
-11.
+11. 36
 
-Aufnahme des Inventars (Art. 195a ZGB);
+Aufnahme des Inventars (Art. 195a ZGB, Art. 20 PartG 37 );
 
-12.
+11a. 36
 
-Einräumung von Fristen zur Zahlung von Geldschulden oder Erstattung geschuldeter Sachen (Art. 203, 218, 235
-und 250 ZGB);
+Beschränkung der Verfügungsbefugnis (Art. 22 PartG 37 );
 
+12. 36
+Einräumung von Fristen zur Zahlung von Geldschulden oder Erstattung geschuldeter Sachen (Art. 203, 218,
+235 und 250 ZGB, Art. 23 PartG 37 );
 13.
 
 Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (Art. 230 ZGB);
@@ -472,9 +488,9 @@ Amtsnotariat
 
 Dem kantonalen Amtsnotariat obliegt die Beaufsichtigung der Auslosung von Gülten, die zurückbezahlt werden (Art. 882
 ZGB); es hat die weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
-Art. 12
-
 Zentralschweizer BVG- und Stiftungsaufsicht 34
+
+Art. 12
 
 Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) 33 ist zuständig für:
 1.
@@ -485,16 +501,18 @@ die Beaufsichtigung von Stiftungen, die ihrer Bestimmung nach dem Kanton oder me
 2.
 
 die Änderung der Organisation oder des Zweckes einer Stiftung (Art. 85 und 86 ZGB).
+Justiz- und Sicherheitsdirektion 28
 
 Art. 13
 
-Justiz- und Sicherheitsdirektion 28
-
 Die Justiz- und Sicherheitsdirektion ist zuständig in folgenden Fällen:
-
 1.
 
 Erhebung der Klage auf Eheungültigkeit (Art. 106 ZGB);
+
+1a. 36
+
+Erhebung der Klage auf Ungültigkeit der eingetragenen Partnerschaft (Art. 9 Abs. 2 PartG 37 );
 
 2.
 
@@ -614,7 +632,6 @@ Art. 18a
 Trauungslokal, Trauungszeiten 32
 
 1 Der Kanton stellt ein würdiges Trauungslokal zur Verfügung.
-
 2 Die Gemeinden können mit Bewilligung der Aufsichtsbehörde ein eigenes Trauungslokal zur Verfügung stellen.
 3 Das Zivilstandsamt führt Trauungen auch an Samstagen durch.
 
@@ -665,7 +682,7 @@ mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
 C.
 
-Juristische Personen des kantonalen Rechts
+JURISTISCHE PERSONEN DES KANTONALEN RECHTS
 
 1.
 
@@ -681,8 +698,8 @@ den Regierungsrat.
 Art. 20
 
 Anwendbares Recht
-1. Korporationen
 
+1. Korporationen
 Korporationsbürgerrecht, Stimm- und Wahlrecht, Mitanteil und Nutzung von Korporationsgütern sowie Organisation und
 Verwaltung der Korporationen richten sich nach der Korporationsgesetzgebung 6 .
 Art. 21
@@ -770,6 +787,7 @@ Verfügung über das Grundeigentum der Alpgenossenschaften
 1 Das Grundeigentum der Alpgenossenschaften, das der Alpwirtschaft dient, darf nicht veräussert werden.
 2 Die Veräusserung eines kleinen Teils eines Grundstückes ist ausnahmsweise zulässig für öffentliche oder
 gesamtwirtschaftliche Zwecke, wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
+
 3 Die Veräusserung darf erst nach Zustimmung von zwei Dritteln der anwesenden Stimmberechtigten erfolgen.
 
 Art. 28
@@ -909,7 +927,6 @@ Polizeiliche Vorführung
 
 Der Gemeindepräsident sowie im Beschwerdeverfahren die zuständige Behörde können die polizeiliche Vorführung
 anordnen, wenn ein Vorgeladener trotz Androhung dieser Massnahme ohne genügende Entschuldigung ausbleibt.
-
 Art. 38
 
 Rechtsmittel 25
@@ -969,10 +986,11 @@ Entschädigung
 1 Die Inhaber eines vormundschaftlichen Amtes haben Anspruch auf eine Entschädigung, die aus dem Vermögen des
 Bevormundeten entrichtet und vom Gemeinderat für jede Rechnungsperiode festgesetzt wird.
 2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
+
 Gemeinde kann diese Kosten bei den gemäss Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen.
 3 Ist die Führung eines vormundschaftlichen Amtes einem Amtsvormund übertragen worden, fällt die Entschädigung
-gemäss Abs. 1 in die Staatskasse. 27
 
+gemäss Abs. 1 in die Staatskasse. 27
 Art. 45
 
 Haftung
@@ -1043,6 +1061,7 @@ Entlassung 35
 1 Personen sind aus der Anstalt zu entlassen, sobald ihr Zustand es erlaubt.
 2 Die Vormundschaftsbehörde ordnet im Rahmen von Art. 397b Abs. 3 ZGB auf Antrag der Anstaltsleitung die
 Entlassung an.
+
 3 Sie kann diese Befugnis der Anstaltsleitung übertragen, wenn die Anstalt unter ärztlicher Leitung steht. Diese
 Befugnis kann jederzeit widerrufen werden. Die Vormundschaftsbehörde ist unverzüglich über die Entlassung zu
 benachrichtigen.
@@ -1066,7 +1085,6 @@ Art. 50d
 4. im Besonderen 35
 
 1 Eine nach Art. 47 Abs. 2 und 3 untergebrachte oder zurückbehaltene Person ist zu entlassen, sobald ihr Zustand es
-
 erlaubt, spätestens aber nach sechs Wochen, sofern nicht die Vormundschaftsbehörde binnen dieser Frist im
 ordentlichen Verfahren nach Art. 47 Abs. 1 die fürsorgerische Freiheitsentziehung angeordnet hat.
 2 Die Anstalt hat die Vormundschaftsbehörde rechtzeitig zu benachrichtigen, wenn die Unterbringung länger als sechs
@@ -1121,6 +1139,7 @@ Art. 55
 
 Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach den Bestimmungen dieses
 Gesetzes, des Gerichtsgesetzes und der Zivilprozessordnung.
+
 Art. 56
 
 3. Rechtsbeistand
@@ -1201,6 +1220,7 @@ Rechtsmittel 25
 
 1 Gegen Anordnungen und Entscheide des Gemeinderates kann gemäss Art. 314 ZGB in Verbindung mit Art. 420 Abs.
 2 ZGB binnen zehn Tagen nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden.
+
 2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
 beim Regierungsrat Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz über
 die Organisation der Bundesrechtspflege bleiben vorbehalten.
@@ -1301,6 +1321,7 @@ Art. 74
 Rechnungsruf
 
 1 Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB die Errichtung eines öffentlichen Inventars,
+
 ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. 28
 2 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1318,8 +1339,8 @@ Erbteilung
 Art. 76
 
 Amtliche Mitwirkung
-
 1. Grundsatz
+
 Amtliche Mitwirkung bei der Teilung hat zu erfolgen, wenn:
 1.
 
@@ -1390,6 +1411,7 @@ Art. 83
 Ortsgebrauch
 
 Nach dem Ortsgebrauch ist insbesondere Bestandteil eines Gebäudes:
+
 1.
 
 alles, was in oder an einem Gebäude niet- oder nagelfest ist, was in die Wand eingelassen ist oder einen Teil der
@@ -1597,10 +1619,9 @@ Grenzabstand
 werden.
 2 Einfriedungen, die von beiden Anstössern zu errichten und zu unterhalten sind, können auf der Grenze angebracht
 werden, wenn sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen.
-
 3 Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1,50 m über das
-
 gewachsene Terrain hinausragen, richtet sich nach den Bestimmungen des Baugesetzes 14 .
+
 Art. 95
 
 2. Grünhäge
@@ -1661,6 +1682,7 @@ Art. 100
 Belasteter Grundeigentümer
 
 Der Anspruch richtet sich gemäss Art. 694 Abs. 2 ZGB in erster Linie gegen den Nachbarn, dem die Gewährung des
+
 Wegrechtes der früheren Eigentums- und Wegverhältnisse wegen am ehesten zugemutet werden darf, und im weitern
 gegen jenen, für den der Weg am wenigsten schädlich ist.
 Art. 101
@@ -1682,7 +1704,6 @@ Art. 102
 Zutrittsrecht
 
 1 Der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten und vorübergehend zu benützen, soweit es für
-
 die Errichtung, die Veränderung oder den Unterhalt von Bauten, Einfriedungen und anderen Anlagen längs der Grenze
 unumgänglich ist.
 2 Ebenso dürfen für die Wiederherstellung, den Unterhalt oder die Reinigung von Brunnen, Leitungen und dergleichen
@@ -1764,8 +1785,8 @@ Art. 112
 1 Die als öffentlicher Fahrweg eingetragene Dienstbarkeit im Sinne von Art. 781 ZGB berechtigt jedermann, Strassen
 mit Fahrzeugen jeder Art, die eine Breite von höchstens 2,50 m aufweisen, zu benutzen.
 2 Das öffentliche Fahrwegrecht beinhaltet auch das öffentliche Fusswegrecht sowie das Recht des Viehfahrweges
-
 gemäss Art. 110 und 108.
+
 Art. 113
 
 Tränkewegrecht
@@ -1939,6 +1960,7 @@ Bestehende Pflanzungen
 
 Bäume, Sträucher und Grünhäge, die den Grenzabstandsvorschriften dieses Gesetzes nicht entsprechen und vor dem
 1. Januar 1912 bestanden, oder die bei Inkrafttreten dieses Gesetzes gestützt auf die Bestimmungen des Gesetzes vom
+
 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches zurecht bestanden, müssen nicht
 entfernt werden; die Bestimmungen über das Kapprecht und den Anries gemäss Art. 90 sind anwendbar.
 Art. 128a
@@ -1954,7 +1976,6 @@ erfasst.
 im Zusammenhang mit der Überführung der Zivilstandsämter der Gemeinden in das kantonale Zivilstandsamt,
 insbesondere den zeitlichen Ablaufplan.
 5 Die Aufsichtsbehörde kann den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten bewilligen, bis zum 31.
-
 Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise –
 Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
 6 Bis zur Neuregelung der bundesrechtlichen Meldevorschriften meldet das Zivilstandsamt die Eintragung, Änderung
@@ -1998,8 +2019,8 @@ Annahme durch die Landsgemeinde in Kraft.
 2 Art. 131 tritt rückwirkend auf den 1. Januar 1988 in Kraft.
 3 Dieses Gesetz ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 4 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
-
 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches 18 ; vorbehalten bleibt Art. 130.
+
 Endnoten
 1
 
@@ -2012,10 +2033,8 @@ SR 210
 3
 
 Gerichtsgesetz NG 261.1; Gemeindegesetz NG 171.1; Einführungsverordnung zur Bundesgesetzgebung über den
-Persönlichkeitsschutz NG 211.14; Kantonale Zivilstandsverordnung NG 212.1; Grundbuchgesetz NG 214.1
-Gerichtsgesetz NG 261.1; Gemeindegesetz NG 171.1; Einführungsverordnung zur Bundesgesetzgebung über den
-Persönlichkeitsschutz NG 211.14; Kantonale Zivilstandsverordnung NG 212.1; Grundbuchgesetz NG 214.1;
-Enteignungsgesetz NG 266.1; Beurkundungsgesetz NG 268.1;
+Persönlichkeitsschutz NG 211.14; Grundbuchgesetz NG 214.1; Enteignungsgesetz NG 266.1; Beurkundungsgesetz
+NG 268.1;
 
 4
 
@@ -2023,7 +2042,7 @@ NG 161.1
 
 5
 
-NG 212.1
+NG 212.1 (heute aufgehoben)
 
 6
 
@@ -2152,3 +2171,11 @@ Fassung gemäss Landratsbeschluss vom 22. Dezember 2004, A 2004, 2181, A 2005, 7
 
 Fassung gemäss Landratsbeschluss vom 29. Juni 2005, A 2005, 1009, 1855; in Kraft seit 1. Januar 2006; vom Bund
 genehmigt am 19. August 2005
+
+36
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+37
+
+SR 211.231
