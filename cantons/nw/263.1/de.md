@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "263.1"
 title: "Verordnung über den Strafprozess"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67041/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13041"
 format: "pdf"
 ---
@@ -380,8 +380,7 @@ Einstellungsverfügungen sowie bei Freispruch wird auf Zivilansprüche nicht ein
 4 Die Verhörrichterin oder der Verhörrichter hat einen Vergleich, einen Klageverzicht, einen Klagerückzug oder eine
 Klageanerkennung betreffend die zivilrechtlichen Ansprüche in den Strafbefehl oder die Einstellungsverfügung
 aufzunehmen; eine solche Verfügung ist einem gerichtlichen Urteil gleichgestellt.
-5 Die Kleine Kammer des Kantonsgerichts ist zuständig, Zivilansprüche zu beurteilen, deren Streitwert Fr. 20'000.–
-nicht übersteigt.
+5 Die Kleine Kammer des Kantonsgerichts ist zuständig, Zivilansprüche zu beurteilen, deren Streitwert Fr. 20 000.nicht übersteigt.
 
 § 29
 
@@ -1153,26 +1152,30 @@ Untersuchung unerlässlich und für das Kind nicht mit ernstlichen Nachteilen ve
 
 § 85
 
-2. Zeugnisverweigerungsrecht
+Zeugnisverweigerungsrecht 30
 a) allgemein
 
 Das Zeugnis können verweigern:
 1.
 
-die Verwandten und Verschwägerten des Beschuldigten in gerader Linie oder bis zum zweiten Grad in der
+die Verwandten und Verschwägerten der beschuldigten Person in gerader Linie oder bis zum zweiten Grad in der
 Seitenlinie;
 
 2.
 
-der Ehegatte des Beschuldigten;
+die Ehegattin oder der Ehegatte der beschuldigten Person;
+
+2a.
+
+die eingetragene Partnerin oder der eingetragene Partner der beschuldigten Person;
 
 3.
 
-die Familiengenossen und der Verlobte des Beschuldigten;
+die Familiengenossen und die Verlobte beziehungsweise der Verlobte der beschuldigten Person;
 
 4.
 
-jene Personen, die mit dem Beschuldigten in der gleichen Familie aufgewachsen sind.
+jene Personen, die mit der beschuldigten Person in der gleichen Familie aufgewachsen sind.
 
 § 86
 
@@ -1254,8 +1257,8 @@ als mitbeschuldigte Person zu einer ihr nicht selber zur Last gelegten Straftat 
 5.
 
 in einem anderen Verfahren wegen einer Tat, die mit der abzuklärenden Straftat in Zusammenhang steht,
-
 beschuldigt ist;
+
 6.
 
 in einem gegen ein Unternehmen gerichteten Strafverfahren als Vertreterin oder Vertreter des Unternehmens
@@ -1273,7 +1276,6 @@ Sachverständige
 Feststellung oder tatsächliche Würdigung eines Sachverhaltes besondere Fachkenntnisse erfordert; für sie gelten die
 Ausstandsgründe gemäss den Art. 39 und 40 des Gerichtsgesetzes 2 .
 2 Der Sachverständige ist auf die Straffolgen wissentlich falscher Begutachtung gemäss Art. 307 des Schweizerischen
-
 Strafgesetzbuches 4 aufmerksam zu machen.
 3 Aufgaben und zu beantwortende Fragen sind dem Sachverständigen unter Vorbehalt allfälliger Ergänzungsfragen
 der Verfahrensbeteiligten in der Regel schriftlich klar zu umschreiben; er kann zu Prozesshandlungen wie Augenschein
@@ -1333,8 +1335,8 @@ Todes gestorben ist.
 haben, können nur zur Auskunftserteilung beigezogen werden. Über die Leichenschau ist ein Protokoll zu führen, das
 die Beschreibung des Leichnams, der Kleidung, Ort und Lage, Spuren von Gewalteinwirkungen und andere besondere
 Merkmale des Leichnams sowie die ärztlich festgestellte Todesursache enthalten muss.
-3 Soweit es zur Abklärung einer Straftat erforderlich ist, kann die Verhörrichterin oder der Verhörrichter anordnen, dass
 
+3 Soweit es zur Abklärung einer Straftat erforderlich ist, kann die Verhörrichterin oder der Verhörrichter anordnen, dass
 ein Leichnam gerichtsmedizinisch untersucht und obduziert wird; die Verhörrichterin oder der Verhörrichter kann auf die
 vorhergehende Leichenschau verzichten, wenn die Umstände dies gebieten.
 4 Besteht Verdacht, dass der Tod eines Menschen Folge einer schweren Straftat war, kann die Verhörrichterin
@@ -1414,8 +1416,8 @@ Beratungsstelle, die Rechte des Opfers im Strafprozess und über Entschädigung 
 § 97
 
 Nichteintreten
-
 1. Grundsatz
+
 1 Der Verhörrichter gibt der Strafanzeige, der Strafklage oder dem Strafantrag keine Folge, wenn die Prüfung ergibt,
 dass dieses Begehren offensichtlich grundlos ist, gesetzliche Voraussetzungen der Strafverfolgung fehlen oder die
 Verjährung eingetreten ist; diese Verfügung schliesst nicht aus, dass später wegen der gleichen Sache dennoch ein
@@ -2248,8 +2250,8 @@ Ausdehnung
 Verurteilten, ist der Entscheid von Amtes wegen auch zugunsten der andern an der gleichen Tat beteiligten
 Beschuldigten oder Verurteilten, die kein Rechtsmittel eingelegt haben, zu ändern, sofern die Entscheidungsgründe auch
 für diese zutreffen.
-2 Soweit dies erforderlich ist, sind die betroffenen Mitbeschuldigten oder Mitverurteilten und die Staatsanwaltschaft
-vorher anzuhören.
+2 Soweit dies erforderlich ist, sind die betroffenen Mitbeschuldigten
+oder Mitverurteilten und die Staatsanwaltschaft vorher anzuhören.
 
 2.
 
@@ -2441,8 +2443,9 @@ von der Staatsanwältin oder dem Staatsanwalt, der Jugendanwältin oder dem Juge
 
 von der Strafklägerin oder dem Strafkläger.
 
-2 Zu Gunsten der verurteilten Person können nach deren Tod die Ehegattin oder der Ehegatte, die Verwandten und
-Verschwägerten in gerader Linie oder bis zum zweiten Grad in der Seitenlinie um die Wiederaufnahme nachsuchen.
+2 Zugunsten der verurteilten Person können nach deren Tod die Ehegattin oder der Ehegatte beziehungsweise die
+eingetragene Partnerin oder der eingetragene Partner, die Verwandten und Verschwägerten in gerader Linie oder bis
+zum zweiten Grad in der Seitenlinie um die Wiederaufnahme nachsuchen. 30
 
 § 169
 
@@ -2480,8 +2483,8 @@ zur Neubeurteilung an das Verhöramt oder die Jugendanwaltschaft zurück. 25
 3. anwendbares Recht
 
 Die Vorschriften gemäss den Paragraphen 130-151 finden, soweit keine andern Bestimmungen gelten, auf das
-Revisionsverfahren sinngemäss Anwendung.
 
+Revisionsverfahren sinngemäss Anwendung.
 § 173
 
 Entschädigung und Kostentragung
@@ -2508,8 +2511,8 @@ Der Vollzug von Strafen und von Massnahmen richtet sich nach dem Gesetz über de
 Meldung der Entscheide 25
 
 1 Rechtskräftige Strafbefehle und Strafurteile sind unter Vorbehalt der eidgenössischen Verordnung über die Mitteilung
-
 kantonaler Strafentscheide (Mitteilungsverordnung) 29 binnen 10 Tagen nach Eintritt der Rechtskraft zu melden:
+
 1.
 
 2.
@@ -2588,8 +2591,8 @@ StGB);
 6.
 
 die Verlängerung der Probezeit, die Aufhebung oder Anordnung der Bewährungshilfe oder die Änderung,
-Aufhebung oder Erteilung von Weisungen bei bedingt aufgeschobenen Strafen (Art. 95 Abs. 4 StGB).
 
+Aufhebung oder Erteilung von Weisungen bei bedingt aufgeschobenen Strafen (Art. 95 Abs. 4 StGB).
 3 Für Entscheide und Anordnungen gemäss Abs. 1 ist die Verhörrichterin oder der Verhörrichter zuständig, wenn ein
 Strafbefehl in Rechtskraft erwachsen ist.
 4 Die Zuständigkeit einer anderen Richterin beziehungsweise eines andern Richters gemäss den Bestimmungen des
@@ -2618,6 +2621,7 @@ zu äussern und Anträge zu stellen.
 Begnadigung 25
 
 1 Der Landrat ist zuständig für die Ausübung des Begnadigungsrechts im Rahmen der Art. 381ff. StGB 4 und Art. 61
+
 Ziff. 11 der Kantonsverfassung.
 2 Das Begnadigungsgesuch hemmt den Vollzug des rechtskräftigen Urteils nicht; die Vollzugsbehörde kann aus
 wichtigen Gründen den Vollzug aufschieben.
@@ -2644,7 +2648,6 @@ Verfahren gegen Erwachsene der Verhörrichterin oder dem Verhörrichter und der 
 zustehen; vorbehalten bleiben die Befugnisse der Staatsanwältin oder des Staatsanwalts gemäss den Paragrafen 97
 Abs. 3, 108, 111 Abs. 3, 119 Abs. 2, 120 Abs. 3, 163 und 166.
 4 Die Jugendanwältin oder der Jugendanwalt ist zuständig zum Erlass eines Strafbefehls gemäss Art. 23 des
-
 Gerichtsgesetzes 2 .
 5 Die Zuständigkeit des Jugendgerichts und der Kleinen Kammer des Obergerichts richtet sich nach den Art. 24 und
 
@@ -2660,8 +2663,8 @@ Prüfung der gesamten Lebenssituation, diesem Zweck anzupassen.
 verständlich zu machen.
 3 Bedürfen Jugendliche einer erzieherischen oder fürsorgerischen Massnahme, welche ihnen im Jugendstrafverfahren
 nicht gewährt werden kann, werden die Organe der Jugendfürsorge benachrichtigt, allenfalls unter Überweisung der
-Akten. Im Übrigen gelten die Bestimmungen von Art. 20 JStG 26 .
 
+Akten. Im Übrigen gelten die Bestimmungen von Art. 20 JStG 26 .
 § 182
 
 Getrenntes Verfahren 25
@@ -2735,9 +2738,10 @@ wenn es ihr Wohl erfordert, Schutzmassnahmen nach den Art. 12–15 JStG 26 oder 
 anordnen.
 2 Die gesetzliche Vertreterin oder der gesetzliche Vertreter ist, soweit möglich, vor der Anordnung anzuhören; die
 Vormundschaftsbehörde sowie allenfalls die Fürsorgebehörde sind zu benachrichtigen.
-3 Soll eine Anordnung gemäss Art. 15 JStG länger als zwei Monate dauern, hat die Jugendanwältin oder der
 
+3 Soll eine Anordnung gemäss Art. 15 JStG länger als zwei Monate dauern, hat die Jugendanwältin oder der
 Jugendanwalt rechtzeitig die Bewilligung des Jugendgerichtspräsidiums einzuholen.
+
 § 189a
 
 Untersuchungs- und Sicherheitshaft 25
@@ -3069,3 +3073,7 @@ SR 331
 29
 
 SR 312.3
+
+30
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
