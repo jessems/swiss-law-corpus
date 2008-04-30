@@ -1,277 +1,300 @@
 ---
 jurisdiction: "SH"
 number: "814.801"
-title: "Verordnung zu den eidgenössischen Erlassen über Gifte, Bodenschutz, umweltgefährdende Stoffe und Sonderabfälle"
+title: "Kantonale Chemikalienverordnung"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/73366/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/73370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14509"
 format: "pdf"
 ---
 
-Verordnung
-zu den eidgenössischen Erlassen über Gifte, Bodenschutz, umweltgefährdende Stoffe und
-Sonderabfälle (Chemikalienverordnung) 14)
-vom 15. November 1988
+814.801
+
+Kantonale Chemikalienverordnung
+vom 22. April 2008
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung des Bundesgesetzes über den Verkehr mit Giften vom 21. März 1969 (GG) 1) und der zugehörigen Giftverordnung vom 19.
-September 1983 (GV) 2) sowie gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 (USG) 3) und die Verordnungen
-über Belastungen im Boden vom 1. Juli 1998 (VBBo) 4), über umweltgefährdende Stoffe vom 9. Juni 1986 (StoV) 5) und über den Verkehr mit
-Sonderabfällen vom 12. November 1986 (VVS) 6) sowie gestützt auf das Strassengesetz vom 18. Februar 1980 7), 14)
+in Ausführung des Bundesgesetzes vom 15. Dezember 2000 über
+den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz; ChemG) 1), der Verordnung vom 18. Mai 2005 über den
+Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) 2), der Verordnung vom 18. Mai 2005 über
+das Inverkehrbringen von und den Umgang mit Biozidprodukten
+(Biozidprodukteverordnung, VBP) 3), des Bundesgesetzes vom 7.
+4)
+Oktober 1983 über den Umweltschutz (USG) , der Verordnung
+vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV) 5),
+der Verordnung vom 18. Mai 2005 über das Inverkehrbringen von
+Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) 6),
+der Verordnung vom 10. Januar 2001 über das Inverkehrbringen
+von Düngern (Dünger-Verordnung, DüV) 7), des Strassengesetzes
+8)
+vom 18. Februar 1980 sowie gestützt auf Art. 38 des Einführungsgesetzes zum Umweltschutzgesetz vom 22. Januar 2007 (EG
+USG) 9),
 verordnet:
 
 I.
 
 Allgemeine Bestimmungen
 
-§ 1
-Geltungsbereich
-1 Diese Verordnung regelt insbesondere den Vollzug der folgenden Erlasse des Bundes:
-
-a)
-b)
-c)
-d)
-
-Ausführungsverordnungen zum Giftgesetz
-Verordnung über Belastungen des Bodens 14)
-Verordnung über umweltgefährdende Stoffe
-Verordnung über den Verkehr mit Sonderabfällen, soweit er nicht dem Bund vorbehalten ist.
-
-2 Diese Verordnung gilt nicht für Heilmittel im Sinne von Art. 34 des Gesundheitsgesetzes 8) und für radioaktive Stoffe in bezug auf die
-
+§1
+1
+Diese Verordnung regelt den Vollzug der Bundeserlasse zum Geltungsbereich
+Chemikalienrecht, soweit er dem Kanton obliegt.
+2
+Diese Verordnung gilt nicht für Heilmittel im Sinne von Art. 4 des
+10)
+und für radioaktive Stoffe in Bezug auf die
+Heilmittelgesetzes
 Wirkung ihrer Strahlung (Art. 3 USG).
-3 Vorbehalten bleiben die besonderen Bestimmungen über Chemikalien im Rahmen des Katastrophenschutzes nach Art. 10 USG, über den
 
-Transport von Chemikalien und Sonderabfällen im Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr, über die Emissionsbegrenzung bei
+Amtsblatt 2008, S. 539
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+1
+
+814.801
+
+Kantonale Chemikalienverordnung
+
+3
+Vorbehalten bleiben die besonderen Bestimmungen über Chemikalien im Rahmen des Katastrophenschutzes nach Art. 10 USG,
+über den Transport von Chemikalien im Post-, Eisenbahn-, Strassen-, Luft- und Schiffsverkehr, über die Emissionsbegrenzung bei
 Anlagen, die Luftverunreinigungen verursachen, und über Abwassereinleitungen.
-§ 2
-1 Gifte (Art. 2 GG) und Stoffe (Art. 7 Abs. 5 USG) gelten in dieser Verordnung als Chemikalien.
-2 Als Sonderabfälle gelten die in Anhang 3 VVS aufgeführten Stoffe.
+
+Begriffe
+
+§2
+Stoffe und Zubereitungen im Sinne von Art. 4 ChemG werden in
+dieser Verordnung als Chemikalien bezeichnet.
+
+Zusammenarbeit
+
+§3
+Die zuständige Behörde bzw. die federführende Fachstelle sorgt für
+die Zusammenarbeit der gemäss Umweltschutzorganisation des
+Kantons mitwirkungspflichtigen Fachstellen.
+
+Information und
+Beratung
+
+§4
+Die Vollzugsbehörden sind in ihrem Bereich für Information und Beratung zuständig.
 
 II.
 
+Zuständigkeit
+von Kanton und
+Gemeinden
+
+Departement
+des Innern
+
+2
+
 Zuständigkeiten
 
-§ 3
-Zuständigkeit des Kantons
-1 Der Vollzug der Bundeserlasse gemäss § 1 Abs. 1 ist grundsätzlich Aufgabe des Kantons.
-2 Zuständig ist das Kantonale Amt für Lebensmittelkontrolle und Umweltschutz (ALU) 14), sofern diese Verordnung nichts Abweichendes
+§5
+1
+Der Vollzug der in § 1 aufgeführten Erlasse ist grundsätzlich Aufgabe des Kantons. Zuständig ist das Amt für Lebensmittelkontrolle
+und Umweltschutz (ALU), sofern diese Verordnung oder andere Erlasse des kantonalen Rechts nichts Abweichendes festlegen.
+2
+Die Gemeinden
+a) sorgen in Zusammenarbeit mit dem ALU für die Sammlung von
+Chemikalien aus Haushalten und Kleingewerbe und führen sie
+einer geeigneten Behandlung zu (Art. 37 Abs. 2 EG USG),
+b) sind für Kontrollen gemäss § 11 Abs. 3 zuständig.
+§6
+1
+Der Vollzug dieser Verordnung untersteht der Aufsicht des Departements des Innern.
+2
+Das Departement des Innern kann Weisungen für den umweltschonenden Umgang mit Chemikalien in den verschiedenen Verwaltungsbereichen erlassen.
 
-festlegt. Es zieht die nach der kantonalen Umweltschutzorganisation mitwirkenden Amtsstellen bei.
-§ 4
-Zuständigkeit der Gemeinden
+Schaffhauser Rechtsbuch 1997
 
-Die Gemeinden sind für Bewilligungen gemäss § 10 Abs. 5, für Kontrollen gemäss § 18 Abs. 1 zweiter Satz sowie für Massnahmen gemäss § 19
-Abs. 3 zuständig.
-§ 5
-Aufsicht
-1 Der Vollzug dieser Verordnung untersteht der Aufsicht des Departementes des Innern.
-2 Es kann Weisungen für den umweltschonenden Umgang mit Chemikalien in den verschiedenen Verwaltungsbereichen erlassen.
+814.801
 
-III. Vollzugsaufgaben
-1.
+Kantonale Chemikalienverordnung
 
-Information und Beratung
-
-§ 6
-Zuständigkeiten
-1 Das ALU 14) informiert und berät Private und Gemeinden über Fragen im Zusammenhang mit Sonderabfällen und dem umweltgerechten
-
-Umgang mit Chemikalien.
-2 Für die Beratung ist im Bereich Landwirtschaft und Bodenbelastung das Landwirtschaftsamt und im Bereich Waldwirtschaft das
-
-Kantonsforstamt zuständig.
-3 Zusätzlich nehmen andere Behörden, die nach dieser Verordnung für Vollzugsmassnahmen zuständig sind, in ihrem Kompetenzbereich
-
-Informations- und Beratungsaufgaben wahr.
-4 Die am Vollzug beteiligten Amtsstellen sorgen im Rahmen der kantonalen Umweltschutzorganisation für die Zusammenarbeit. 15)
-
-2.
-
-Vollzugsmassnahmen des ALU 14)
-
-§ 7
-Aufgaben im allgemeinen
-1 Das ALU 14) überwacht in seinem Zuständigkeitsbereich den Verkehr mit Chemikalien sowie mit Sonderabfällen und sorgt für die
-
-notwendigen Schutzmassnahmen.
-2 Es erlässt Verfügungen und bereitet die in die Zuständigkeit des Regierungsrates und des Departementes des Innern (§ 5, § 10 Abs. 4 und § 14)
-
-fallenden Massnahmen vor.
-3 Es informiert die zuständigen Behörden des Bundes und anderer Kantone über die Veränderungen bei den Inhabern von Bewilligungen
-
-aufgrund der Giftverordnung (Art. 66 GV) sowie der Verordnung über den Verkehr mit Sonderabfällen (Art. 29 Abs. 3 und Art. 31 Abs. 2 VVS)
-und über Beanstandungen aufgrund seiner Kontrollen (Art. 55 Abs. 3 und 4 StoV) oder Beobachtungen (Art. 4 Abs. 3 VBBo). 14)
-§ 8
-Nähere Regelung des Vollzugs
-1 Das ALU 14) kann ausführende Anordnungen über den Vollzug, namentlich über Kontrollen, erlassen.
-2 Es kann geeignete Private im Bereich der Umweltschutzgesetzgebung mit Kontroll- und Überwachungsaufgaben beauftragen.
-
-§ 9
-Erhebungen
-1 Das ALU 14) erhebt die Umweltbelastung mit Chemikalien und Sonderabfällen und führt die vom Bundesrecht vorgeschriebenen
-
-Verzeichnisse.
-2 Es beobachtet, überwacht und beurteilt die chemische und biologische Belastung des Bodens gemäss Art. 4 ff. VBBo und trifft die
-erforderlichen Massnahmen gemäss Art. 9 f. VBBo. 14)
-
+§7
+1
+Die Kantonsapothekerin oder der Kantonsapotheker kontrolliert Kantons/
+den Verkehr mit Chemikalien bei öffentlichen Apotheken, Privat- apothekerin
+Kantonsapotheken, ärztlichen Notapotheken, Spitalapotheken und Droge- apotheker und
+Kantonsrien.
+tierärztin /
+2
+Die Kantonstierärztin oder der Kantonstierarzt kontrolliert den Kantonstierarzt
+Verkehr mit Chemikalien bei Tierärztinnen und Tierärzten und bei
+Abgabestellen für Tierarzneimittel.
+§8
+1
+Das Kantonsforstamt überwacht die Bestimmungen über den Ein- Kantonsforstamt
+satz von Pflanzenschutzmitteln sowie Düngern und Zusätzen im
+Wald nach Anhang 2.5 und Anhang 2.6 ChemRRV.
+2
+Es erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln im Wald nach Anhang 2.5 Ziffer 1.2 Abs. 3 ChemRRV.
+3
+Es ist zuständig für die Information und Beratung im Bereich der
+Waldwirtschaft.
+§9
+Arbeitsinspektorat und ALU informieren sich gegenseitig über ArbeitsWahrnehmungen, welche die Arbeitssicherheit oder den Gesund- inspektorat
+heitsschutz betreffen (§ 12 Abs. 1 lit. j).
 § 10
-Bewilligungen
-1 Das ALU 14) erteilt
-
-a)
-b)
-c)
-d)
-e)
-
-die allgemeinen Bewilligungen A-E zum Verkehr mit Giften (Art. 31-35 GV);
-die Bezugsbewilligungen für Gifte der Klassen 1 und 2 nach Art. 27-30 GV (Giftschein, Giftbuch);
-Die Fachbewilligungen für das Verwenden von Holzschutzmitteln und Pflanzenbehandlungsmitteln gemäss Art. 45 StoV;
-die Anwendungsbewilligungen für Rodentizide gemäss Art. 46 StoV;
-die Bewilligungen für Betriebe, die zur Annahme von Sonderabfällen berechtigt sind, gemäss Art. 16-17 und Art. 29-30 VVS.
-
-2 Es ist auch zuständig für die Beschränkung oder den Entzug solcher Bewilligungen und ist für die Meldungen an die zuständigen Behörden
-
-besorgt (§ 7 Abs. 3).
-3 Es unterbreitet Gesuche um Bewilligungen nach lit. a oder b von Betrieben, deren Arbeitnehmer obligatorisch bei der Schweizerischen
-
-Unfallversicherungsanstalt (SUVA) versichert sind, der SUVA zur Prüfung der zu treffenden betrieblichen Massnahmen.
-4 Es nimmt gemeinsam mit dem Landwirtschaftsamt Stellung in Bewilligungsverfahren für Sprühflüge gemäss Art. 46 StoV.
-5 Das Departement des Innern kann weitere geeignete Amtsstellen sowie die Gemeinden ermächtigen, Giftscheine für bestimmte Gifte der
-
-Klasse 2 auszustellen.
+1
+Das Landwirtschaftsamt kontrolliert die Anwendung von Pflanzen- Landwirtschaftsschutzmitteln sowie Düngern und Zusätzen nach Anhang 2.5 und amt
+Anhang 2.6 ChemRRV, sofern keine andere Fachstelle zuständig
+ist.
+2
+Es genehmigt Abnahmeverträge für Hofdünger (Art. 14 Gewässerschutzgesetz 11) und Art. 26 Gewässerschutzverordnung 12)) und
+verpflichtet die Inhaberinnen und Inhaber bestehender Betriebe, innert einer Frist, die sich nach der Dringlichkeit des Einzelfalls richtet, solche Abnahmeverträge abzuschliessen.
+3
+Es ist zuständig für die Information und Beratung im Bereich der
+Landwirtschaft (Art. 20 ChemRRV).
 § 11
-Kontrollen
-1 Das ALU 14) kontrolliert in seinem Zuständigkeitsbereich den Verkehr und Umgang mit Sonderabfällen (Art. 23 und 41 VVS) sowie mit
+1
+Das Tiefbauamt erstellt Routenverzeichnisse, die bestimmen, auf Tiefbauamt
+welchen öffentlichen Strassen, Wegen und Plätzen Auftaumittel
+verwendet werden dürfen und wie sie auszubringen sind (Anhang
+2.7 Ziff. 3.3 Abs. 3 ChemRVV).
 
-Giften (Art. 21 GG) und Stoffen (Art. 9, 10 sowie 54-61 StoV sowie Anhänge 3 und 4 StoV).
-2 Es führt analytische Untersuchungen über deren chemische Zusammensetzung durch und überprüft die Aufschriften und die anderen
+Schaffhauser Rechtsbuch 1997
 
-vorgeschriebenen Hinweise.
-3 Es kontrolliert anhand von Stichproben sowie auf Ersuchen des zuständigen Bundesamtes oder der Zollämter.
+1/2009
+
+3
+
+814.801
+
+Kantonale Chemikalienverordnung
+
+2
+Es überwacht die Einhaltung der Verwendungsverbote von Pflanzenschutzmitteln im Bereich von Strassen, Wegen und Plätzen
+(Anhang 2.5 Ziff. 1.1 Abs. 2 lit. c ChemRRV).
+3
+Es kann diese Aufgaben den Gemeinden in ihrem Einverständnis
+ganz oder teilweise übertragen.
+
+Vollzugsaufgaben des
+ALU
+
+4
 
 § 12
+1
+Das ALU
+a) informiert und berät Private und Gemeinden über Fragen im
+Zusammenhang mit dem umweltgerechten Umgang mit Chemikalien, sofern keine andere Fachstelle zuständig ist (Art. 28
+Abs. 3 ChemG).
+b) überwacht und kontrolliert in seinem Zuständigkeitsbereich den
+Umgang mit Chemikalien und trifft die notwendigen Massnahmen (Art. 42 ChemG, Art. 103 ChemV und Art. 18 Abs. 2
+ChemRRV);
+c) erlässt Verfügungen (Art. 102 ChemV und Art. 19 ChemRRV)
+und bereitet die in die Zuständigkeit des Departements des Innern (§ 6 Abs. 2) fallenden Massnahmen vor;
+d) erteilt und entzieht die vom Bundesrecht vorgeschriebenen Bewilligungen und informiert die zuständigen Behörden über Veränderungen bei den Bewilligungsinhaberinnen und Bewilligungsinhabern, sofern keine andere Fachstelle zuständig ist
+(Art. 24 ChemG);
+e) erhebt die Umweltbelastung mit Chemikalien und führt die vom
+Bundesrecht vorgeschriebenen Verzeichnisse;
+f) überprüft im Bedarfsfall die Zusammensetzung von Chemikalien sowie die Kennzeichnung, die Sicherheitsdatenblätter und
+die anderen vorgeschriebenen Hinweise;
+g) kontrolliert anhand von Stichproben sowie auf Ersuchen der zuständigen Bundesämter (Art. 100 und 101 ChemV und Art. 18
+Abs. 1 ChemRRV);
+h) vollzieht die Verfügungen der Bundesbehörden, sofern diese
+den Kanton mit dem Vollzug beauftragen (Art. 31 Abs. 2
+ChemG);
+i) teilt den zuständigen Bundesbehörden die nach dem Chemikaliengesetz erhobenen Daten mit (Art. 45 Abs. 4 ChemG);
+j) informiert das Arbeitsinspektorat über Wahrnehmungen, welche
+die Arbeitssicherheit oder den Gesundheitsschutz betreffen (§
+9).
+2
+Es kann ausführende Anordnungen über den Vollzug, namentlich
+über Kontrollen, erlassen.
 
-Meldungen zum Verkehr mit Sonderabfällen
-Dem ALU 14) sind zuzustellen:
+Schaffhauser Rechtsbuch 1997
 
-a)
-b)
+814.801
 
-durch den Abgeber von Sonderabfällen die Kopien jeder Anmeldung für die Ausfuhr von Sonderabfällen gemäss Art. 9 Abs. 1 VVS;
-quartalsweise durch den Empfänger von Sonderabfällen die Liste der von ihm angenommenen Sonderabfälle gemäss Art. 23 Abs. 2 und 3
-VVS.
+Kantonale Chemikalienverordnung
 
-§ 13 14)
-Entsorgung von Giften und Sonderabfällen 14)
-1 Die Gemeinden sorgen in Zusammenarbeit mit dem ALU für die Sammlung von Chemikalien aus Haushalten und Kleingewerbe und führen
+Es kann geeignete Private oder öffentlich-rechtliche Körperschaften im Bereich der Chemikaliengesetzgebung mit Kontroll- und
+Überwachungsaufgaben beauftragen.
 
-sie einer geeigneten Behandlung zu. Der Transport der Chemikalien zur Annahmestelle ist Sache der Inhaber.
-2 Das ALU übernimmt die Sonderabfälle, für deren Behandlung der Kanton nach Art. 32 VVS zuständig ist, und entsorgt sie.
+3
 
-3.
+III. Schlussbestimmungen
+§ 13
+Aufhebung
+Mit dem Inkrafttreten dieser Verordnung wird aufgehoben:
+bisherigen
+- Verordnung zu den eidgenössischen Erlassen über Gifte, Bo- Rechts
+denschutz, umweltgefährdende Stoffe und Sonderabfälle vom
+15. November 1998
+§ 14
+1
+Die Verordnung über den Verkehr mit Heilmitteln vom 7. Februar Änderung
+2006 (Heilmittelverordnung, HMV, SHR 812.201) wird wie folgt ge- bisherigen
+Rechts
+ändert:
+§ 16 Abs. 2
+Die Bewilligung wird erteilt, wenn die Voraussetzungen des
+Heilmittelgesetzes und der Arzneimittelverordnung erfüllt sind.
+2
 
-Aufgaben anderer Behörden
+§ 32 Abs. 1
+1
+Die Drogerien sind befugt:
+a) Heilmittel der Abgabekategorien D und E vorrätig zu halten und abzugeben;
+b) mit Chemikalien zu verkehren, unter Einhaltung der Vorschriften der Chemikaliengesetzgebung.
+§ 32 Abs. 2 lit. c
+Aufgehoben
+2
+Die Kantonale Waldverordnung vom 25. November 1997 (SHR
+921.101) wird wie folgt geändert:
 
-§ 14 14)
-Regierungsrat
+§ 12
+Die Verwendung umweltgefährdender Stoffe richtet sich
+nach den Bestimmungen der ChemRRV.
+1
 
-Der Regierungsrat trifft Massnahmen gemäss Art. 8 und 10 VBBo.
-§ 15 16)
-Kantonsapotheker und
-Kantonstierarzt
-16)
+Schaffhauser Rechtsbuch 1997
 
-1 Der Kantonsapotheker kontrolliert den Verkehr mit Giften bei öffentlichen Apotheken, ärztlichen Notapotheken, Privatapotheken,
+1/2009
 
-Spitalapotheken und Drogerien.
-2 Der Kantonstierarzt kontrolliert den Verkehr mit Giften bei Tierärzten und Abgabestellen für Tierarzneimittel.
-3 Kantonsapotheker und Kantonstierarzt können für analytische Untersuchungen das ALU oder geeignete Dritte beiziehen.
+5
 
-§ 16
-Kantonsforstamt
+814.801
 
-Das Kantonsforstamt überwacht die Bestimmungen über den Einsatz von Pflanzenbehandlungsmitteln sowie Düngern und Zusätzen in den
-Wäldern nach der Verordnung über den forstlichen Pflanzenschutz. 15)
-§ 17
-Arbeitsinspektorat
+Kantonale Chemikalienverordnung
 
-In Betrieben, die dem Arbeitsgesetz 10) unterstehen, sorgt das Arbeitsinspektorat auch für die Einhaltung der Schutzmassnahmen nach Art. 5760 GV.
-§ 18
-Landwirtschafts-amt
-1 Das Landwirtschaftsamt kontrolliert in Absprache mit dem ALU 14) die Verwendung von Düngern und Zusätzen (Anhang 4.5 StoV). Es kann
+2
+Das Kantonsforstamt erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln im Wald nach Anhang 2.5
+Ziffer 1.2 Abs. 3 ChemRRV.
 
-diese Aufgabe den Gemeinden in ihrem Einverständnis ganz oder teilweise übertragen.
-2 Es genehmigt mit Zustimmung des ALU 14) Abnahmeverträge für Hofdünger (Ziff. 3.4 Anhang 4.5 StoV) und verpflichtet nach Absprache
-
-mit dem Laboratorium die Inhaber bestehender Betriebe, innert einer Frist, die sich nach der Dringlichkeit des Einzelfalls richtet, solche
-Abnahmeverträge abzuschliessen (Ziff. 4 Abs. 5 Anhang 4.5 StoV).
-3 Es beobachtet, erhebt und beurteilt die physikalische Belastung des Bodens. Es sorgt für die Vermeidung von Bodenverdichtung und -erosion
-gemäss Art. 6 VBBo und kontrolliert den Umgang mit ausgehobenem Boden gemäss Art. 7 VBBo. 15)
-
-§ 19
-Tiefbauamt
-1 Das Tiefbauamt erstellt Routenverzeichnisse, die bestimmen, auf welchen öffentlichen Strassen, Wegen und Plätzen Auftaumittel verwendet
-
-werden dürfen und wie sie auszubringen sind (Anhang 4.6 StoV).
-2 Es überwacht die Einhaltung der Verwendungsverbote von Pflanzenbehandlungsmitteln im Bereich von Strassen, Wegen und Plätzen (Anhang
-
-4.3 StoV).
-3 Das Tiefbauamt kann diese Aufgaben den Gemeinden in ihrem Einverständnis ganz oder teilweise übertragen.
-
-IV. Verschiedene Bestimmungen
-§ 20
-Verwendungs-verbot
-
-Der Einsatz von Pflanzenbehandlungsmitteln auf und an National- und Kantonsstrassen ist verboten.
-§ 21
-Gebühren
-1 Die mit dem Vollzug der Giftgesetzgebung beauftragten Amtsstellen erheben für ihre Tätigkeit Gebühren im Rahmen von Art. 77 und 78 GV.
-2 Im übrigen erheben die mit dem Vollzug dieser Verordnung betrauten Amtsstellen Gebühren, die sich nach der Verordnung des
-Regierungsrates vom 18. Oktober 1973 über die Gebühren im kantonalen Verwaltungsverfahren 11) richten. Die Kosten für Kontrollen und
-
-besondere Dienstleistungen werden nach Aufwand verrechnet.
-
-V. Schluss- und Übergangsbestimmungen
-§ 22
-Übergangs-bestimmungen
-
-Für die Ausübung von Tätigkeiten im Sinne von Art. 45 Abs. 1 StoV ist eine Fachbewilligung (§ 10 Abs. 1 lit. c) erst nach dem 31. August 1991
-erforderlich.
-§ 23
-Aufhebung bisherigen Rechts
-
-Die Verordnung des Regierungsrates des Kantons Schaffhausen zum Bundesgesetz über den Verkehr mit Giften vom 4. Juni 1973 wird
-aufgehoben.
-§ 24
 Inkrafttreten
 
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 12) mit der Veröffentlichung im Amtsblatt in Kraft 13) und ist in die
-kantonale Gesetzessammlung aufzunehmen.
+§ 15
+1
+Diese Verordnung tritt am 1. Mai 2008 in Kraft.
+13)
+2
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1989, S. 215; Rechtsbuch 1964, Nr. 125
-1) SR 814.80.
-2) SR 814.801.
-3) SR 814.01.
-4) SR 814.12.
-5) SR 814.013.
-6) SR 814.014.
-7) SHR 725.100.
-8) SHR 810.100.
-9) SR 921.541.
-10) SR 822.11.
-11) SHR 172.201.
-12) Vom Bundesrat genehmigt am 28. Februar 1989
-13) In Kraft getreten am 10. März 1989 (Amtsblatt 1989, S. 215).
-14) Fassung gemäss RRB vom 19. Dezember 2000, in Kraft getreten am 6. Juli
-2001 (Amtsblatt 2001, S. 1047); vom Eidgenössischen Departement für
-Umwelt, Verkehr, Energie und Kommunikation genehmigt am 25. Juni 2001.
-15) Eingefügt durch V vom 19. Dezember 2000, in Kraft getreten am 6. Juli 2001
-(Amtsblatt 2001, S. 1047); vom Eidgenössischen Departement für Umwelt,
-Verkehr, Energie und Kommunikation genehmigt am 25. Juni 2001.
-16) Fassung gemäss RRB vom 7. Februar 2006, in Kraft getreten am 1. Februar
-2006 (Amtsblatt 2006, S. 177).
+1) SR 813.1.
+2) SR 813.11.
+3) SR 813.12.
+4) SR 814.01.
+5) SR 814.81.
+6) SR 916.161.
+7) SR 916.171.
+8) SHR 725.100.
+9) SHR 814.100.
+10) SR 812.21.
+11) SR 814.20.
+12) SR 814.201.
+13) Amtsblatt 2008, S. 539.
+
+6
+
+Schaffhauser Rechtsbuch 1997
