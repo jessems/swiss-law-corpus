@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "854.1"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180842/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/180844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32104"
 format: "pdf"
 ---
@@ -241,9 +241,22 @@ einen eidgenössischen Fähigkeitsausweis über eine vom Bundesamt für Industri
 Berufslehre in den Bereichen Gastwirtschaft/Hauswirtschaft oder Nahrung/Getränke und wenigstens drei Jahre
 Berufserfahrung in einem Gastgewerbebetrieb.
 
-4 Der überlebende Ehegatte eines Bewilligunginhabers sowie der Ehegatte eines Bewilligunginhabers, der vollinvalid
-geworden ist, weist sich über hinreichende Fachkenntnis aus, wenn er während der letzten fünf Jahre als dessen
-Stellvertreter im Betrieb gearbeitet hat und keinem anderen Haupterwerb nachgegangen ist.
+4 Über hinreichende Fachkenntnis weist sich aus, soweit sie oder er während der letzten fünf Jahre als Stellvertreterin
+oder Stellvertreter der Bewilligungsinhaberin oder des Bewilligungsinhabers im Betrieb gearbeitet hat und keinem
+anderen Haupterwerb nachgegangen ist:
+
+1.
+
+die überlebende Ehegattin beziehungsweise der überlebende Ehegatte;
+
+2.
+
+die überlebende Partnerin beziehungsweise der überlebende Partner aus eingetragener Partnerschaft;
+
+3.
+
+die Ehegattin beziehungsweise der Ehegatte oder die Partnerin beziehungsweise der Partner aus eingetragener
+Partnerschaft, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber vollinvalid geworden ist. 15
 
 Art. 16
 
@@ -303,8 +316,8 @@ Entzug
 1.
 
 der Inhaber oder die Inhaberin wiederholt wegen Zuwiderhandlung gegen die Bestimmungen des
-Gastwirtschaftsgesetzes oder die Lebensmittelgesetzgebung 4 bestraft worden ist;
 
+Gastwirtschaftsgesetzes oder die Lebensmittelgesetzgebung 4 bestraft worden ist;
 2.
 
 die persönlichen Voraussetzungen nicht mehr erfüllt werden und keine Gewähr für eine ordentliche und
@@ -314,7 +327,6 @@ fachgemässe Führung des Gastwirtschaftsbetriebs mehr besteht;
 
 die betrieblichen Voraussetzungen nicht mehr gegeben sind und die notwendigen Verbesserungen des Betriebes
 oder seiner Einrichtungen trotz schriftlicher Mahnung nicht binnen der angesetzten Frist durchgeführt werden.
-
 2 Vor dem Entzug ist der Bewilligungsinhaber beziehungsweise die Bewilligungsinhaberin anzuhören.
 3 In leichten Fällen kann durch die Bewilligungsbehörde eine Verwarnung ausgesprochen werden.
 
@@ -398,6 +410,7 @@ Konsumentenschutz
 
 Art und Preise der Speisen und Getränke und anderer Leistungen sind den Gästen in geeigneter Weise
 bekanntzugeben.
+
 Art. 28
 
 Alkoholfreie Getränke
@@ -481,6 +494,7 @@ Bewilligungsvoraussetzungen
 
 wiederholt oder in schwerwiegender Weise Vorschriften der Gesundheits- 7 , der Lebensmittel- 5 , der Wirtschaftspolizei
 8 oder der Betäubungsmittelgesetzgebung 9 verletzt haben.
+
 2 Die Gesuchsteller müssen sich darüber ausweisen, dass sie über Räumlichkeiten verfügen, die den
 lebensmittelpolizeilichen Anforderungen entsprechen.
 
@@ -490,7 +504,6 @@ Verbot der Alkoholabgabe
 
 Die Abgabe alkoholhaltiger Getränke zum Genuss in den Verkaufslokalen ist verboten. Davon ausgenommen ist die
 unentgeltliche Degustation nicht gebrannter alkoholhaltiger Getränke.
-
 Art. 38
 
 Verbot des Alkoholverkaufs
@@ -520,7 +533,7 @@ Art. 41
 
 Bemessung
 
-1 Die jährliche Abgabe beträgt zwischen Fr. 200.– und Fr. 4000.–. Sie wird nach Art und Bedeutung des Betriebs
+1 Die jährliche Abgabe beträgt zwischen Fr. 200.- und Fr. 4 000.-. Sie wird nach Art und Bedeutung des Betriebs
 festgelegt. Bei der Festsetzung für den einzelnen Betrieb sind insbesondere Lage und Grösse sowie die Betriebszeiten
 zu berücksichtigen.
 2 Die für die richtige Einschätzung notwendigen Unterlagen können von den Bewilligungsinhabern eingefordert
@@ -550,7 +563,7 @@ Art. 44
 Gelegenheitswirtschaften
 
 1 Gelegenheitswirtschaften mit Alkoholausschank müssen eine Abgabe entrichten.
-2 Die Abgabe beträgt zwischen Fr. 50.– und Fr. 400.– und fällt den Gemeinden zu. Wird die Gelegenheitswirtschaft
+2 Die Abgabe beträgt zwischen Fr. 50.- und Fr. 400.- und fällt den Gemeinden zu. Wird die Gelegenheitswirtschaft
 anlässlich einer Veranstaltung mit gemeinnützigem Charakter betrieben, kann die Abgabe ganz oder teilweise erlassen
 werden.
 
@@ -567,11 +580,14 @@ Art. 46
 
 Rechtsmittel
 
+Art. 46
+
+Rechtsmittel
+
 1 Verfügungen der Gemeindebehörde können binnen 20 Tagen nach erfolgter Zustellung bei der zuständigen Direktion
 angefochten werden.
 2 Verfügungen der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat
 angefochten werden.
-
 3 Beschwerdeentscheide der zuständigen Direktion und des Regierungsrates können binnen 20 Tagen nach erfolgter
 Zustellung beim Verwaltungsgericht angefochten werden.
 
@@ -598,7 +614,7 @@ wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe
 keine Folge leistet.
 
 2 Wer als verantwortliche Person die Bestimmungen betreffend die Betriebszeiten verletzt, wird im Wiederholungsfall
-mit einer Busse von Fr. 50.– bis Fr. 500.– bestraft; in besonders leichten Fällen kann auf Strafe verzichtet werden.
+mit einer Busse von Fr. 50.- bis Fr. 500.- bestraft; in besonders leichten Fällen kann auf Strafe verzichtet werden.
 3 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
 
 VI.
@@ -647,9 +663,10 @@ Rechtskraft
 1 Dieses Gesetz tritt am 1. Januar 1997 in Kraft; es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 28. April
-1985 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz) 11 .
 
+1985 über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz) 11 .
 Endnoten
+
 1
 
 A 1996, 615
@@ -705,3 +722,7 @@ NG 265.5
 14
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+15
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
