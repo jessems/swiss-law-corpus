@@ -1,393 +1,468 @@
 ---
 jurisdiction: "ZH"
 number: "181.17"
-title: "Verordnung über den landeskirchlichen Unterricht"
+title: "Verordnung über die religionspädagogischen Angebote"
 lang: "de"
-version: "1995-08-16"
-source: "https://www.lexfind.ch/tolv/123417/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/123419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22209"
 format: "pdf"
 ---
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
 181.17
 
 Verordnung
-über den landeskirchlichen Unterricht
-(Landeskirchliche Unterrichtsverordnung – LUV)
-(vom 4. April 1990)1
-Erlassen vom Kirchenrat, gestützt auf Art. 86 der Kirchenordnung3
+über die religionspädagogischen Angebote
+(rpg-Verordnung)
+(vom 30. Januar 2008)1
+Der Kirchenrat,
+gestützt auf Art. 87, 89 und 92 a Abs. 3 der Kirchenordnung vom 2. Juli
+19672,
+beschliesst:
 
-I. Geltungsbereich und Grundsätzliches
-§ 1. Diese Verordnung führt die Grundsätze der kirchlichen Un- Geltungsbereich
-terrichtsordnung gemäss Art. 79 ff. der Kirchenordnung3 näher aus. Sie
-legt für alle kirchlichen Behörden, Amtsträger und Beauftragte der
-evangelisch-reformierten Landeskirche Rahmenbedingungen bezüglich
-Inhalt, Formen, Zusammenarbeit, äussere Bedingungen, Arbeitsverhältnisse und Aufgaben des Katechetischen Institutes in Einzelheiten
-verbindlich fest.
-§ 2. Die Kirchenpflegen suchen das Gespräch mit den Schulpflegen Kirche
-und streben eine zweckmässige Zusammenarbeit in den Berührungs- und Schule
-punkten des kirchlichen Unterrichtes mit dem Religionsunterricht an
-der Volksschule an.
-Wo sie auf besondere Schwierigkeiten stossen, orientieren sie die
-kirchlichen Oberbehörden.
-Der Kirchenrat unterstützt Kirchenpflegen und Pfarrämter in diesen
-Bemühungen. Nötigenfalls ersucht er die Erziehungsdirektion um geeignete Hilfestellung.
-§ 3. Zur Gewährleistung der Koordination aller Unterrichtsfragen Koordination
-bestimmt jede Kirchenpflege ein dafür zuständiges Mitglied. Nach Be- in der Gemeinde
-darf und Möglichkeit ist eine Unterrichtskommission zu bilden, die
-sich regelmässig auch mit Verantwortlichen der örtlich zuständigen
-Behörden der Schule und der römisch-katholischen Kirche trifft. In
-dieser Kommission sollen ein Pfarrer oder eine Pfarrerin und eine von
-den übrigen kirchlichen Lehrkräften bezeichnete Person Mitglied sein.
-Diese Kommission wird vom zuständigen Mitglied der Kirchenpflege
-geleitet. Die Kommission hat Antrags- und Begutachtungsrecht in allen Fragen des kirchlichen Unterrichts und seiner Koordination mit
-dem Religionsunterricht in der Schule.
+I. Teil: Grundlagen
+§ 1. Diese Verordnung regelt die religionspädagogischen Angebote Gegenstand
+der Kirchgemeinden gemäss den Bestimmungen der Kirchenordnung
+und dem Religionspädagogischen Gesamtkonzept rpg.
+§ 2. In dieser Verordnung bedeuten:
+Begriffe
+1. Angebote:
+die religionspädagogischen Angebote der Kirchgemeinden im Rahmen des Religionspädagogischen Gesamtkonzeptes rpg,
+2. Gesamtkonzept:
+das Religionspädagogische Gesamtkonzept rpg,
+3. Abteilung:
+die für die Religionspädagogik zuständige Abteilung der Gesamtkirchlichen Dienste der Landeskirche.
+§ 3. Die Kirchgemeinden führen durch ihr religionspädagogisches Ziele
+Handeln Kinder, Jugendliche, junge Erwachsene und deren Familien
+in den evangelischen Glauben und in die reformierte Kirche ein. Sie
+eröffnen ihnen Raum zur Mitgestaltung und ermutigen sie zum
+Bekenntnis des Glaubens durch ein verantwortliches Leben.
+§ 4. Trägerinnen des religionspädagogischen Handelns sind die Trägerschaft
+Kirchgemeinden.
 
-X. X. 03 - xx
+1. 7. 08 - 61
 
 1
 
 181.17
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
-Orientierung,
-Elternkontakte
+Mitarbeitende
+a. Beschäftigungsform
 
-§ 4. Die Kirchenpflege hat für eine rechtzeitige, umfassende Orientierung der Eltern bzw. der Erziehungsberechtigten (nachfolgend
-nur noch: Eltern) über das kirchliche Angebot zu sorgen. Sie weist dabei auf die kirchliche Bedeutung des Besuches des Religionsunterrichtes in der Schule hin.
-Ausser den allgemeinen Bekanntmachungen sind im ersten Kalenderquartal soweit möglich die Kinder zu ermitteln, die für den kirchlichen Unterricht im Primarschulalter bzw. für den Konfirmandenunterricht das vorausgesetzte Schuljahr bzw. Alter erreichen.
+§ 5. 1 Personen, die im Rahmen der Angebote tätig sind, werden
+auf Grund der Beschlüsse der Kirchgemeinde und der Empfehlungen
+des Kirchenrates von der Kirchenpflege angestellt oder beauftragt.
+Vorbehalten bleibt die Abordnung von Pfarrerinnen und Pfarrern
+durch den Kirchenrat.
+2 Mit Freiwilligen werden Einsatzvereinbarungen abgeschlossen.
 
-Verträge,
-Versicherungen
+b. Entschädigung
 
-§ 5. Mit Lehrkräften, die einen Jahreskurs führen, ist ein Arbeitsvertrag abzuschliessen. Soweit andere Lehrkräfte eingesetzt werden,
-die nicht in einem regulären Arbeitsverhältnis stehen, z. B. für projektbezogene Unterrichtsteile, Lager und Wochenenden, regelt die Kirchenpflege das Notwendige. In jedem Fall ist für einen genügenden Versicherungsschutz durch eine kollektive Unfall- und Haftpflichtversicherung zu sorgen.
+§ 6. 1 Die Entschädigung der Angestellten und Beauftragten erfolgt
+auf Grund der Beschlüsse der Kirchgemeinde und gemäss den Empfehlungen des Kirchenrates.
+2 Sie erfolgt in der Regel auf der Grundlage von Jahreslektionen.
+3 Die Entschädigung für eine Lektion beinhaltet alle Vorbereitungsund Begleitaufgaben im Zusammenhang mit dem katechetischen
+Grundauftrag.
 
-Aufgaben des
-Katechetischen
-Institutes
+c. Versicherung
 
-§ 6. Das Katechetische Institut unterstützt die Kirchgemeinden
-und die Unterrichtenden durch Abgabe von Richtlinien und Materialien, durch Aus- und Weiterbildungsangebote sowie durch fachliche
-Beratung. Es sorgt für den Kontakt mit dem kantonalen Sonntagschulverband und anderen kantonalen Organisationen und Amtsstellen, die
-kirchliche Arbeit mit jungen Menschen fördern.
-Auf Antrag des Katechetischen Institutes kann der Kirchenrat zur
-Gewährleistung der Einführung des 3.-Klass-Unterrichtes und der notwendigen Koordination in der gesamten Landeskirche in organisatorischen Fragen verbindliche Weisungen erlassen.
+§ 7. Die Kirchgemeinden gewährleisten Personen, die in den
+Angeboten tätig sind, Versicherungsschutz bei Unfall und Haftpflicht.
 
-II. Kirchlicher Unterricht im 3. Primarschuljahr
-(3.-Klass-Unterricht)
-Inhalt, Umfang
+II. Teil: Angebote
+1. Abschnitt: Im Allgemeinen
+Bezeichnung
 
-§ 7. Im kirchlichen 3.-Klass-Unterricht geht es um die Einführung
-in Gottesdienst, Taufe, Abendmahl, Gebet und kirchliche Gemeinschaft.
-Dazu gehören Familiengottesdienste, zu denen im Unterricht ein Bezug hergestellt wird. Darüber hinaus sind die Eltern beispielsweise
-durch Elternabende, Elterngespräche und Besuchstage einzubeziehen.
-Der Umfang von mindestens 30 Stunden soll durch einstündige
-Wochenlektionen erreicht werden. Intensivzeiten kommen in besonderen Fällen in Betracht.
+§ 8. 1 Die Kirchgemeinden führen verbindliche und freiwillige
+Angebote.
+2 Sie kennzeichnen die Angebote mit einem Namen. Sie beachten
+dabei und beim Erscheinungsbild der Angebote die Vorgaben der
+Abteilung.
 
-Besuchspflicht,
-Kontrolle,
-Dispens
+Dimensionen
+und Schwerpunkte
 
-§ 8. Schüler der 3. Primarklasse, deren Eltern der Kirchgemeinde
-angehören, sind zum Besuch des kirchlichen 3.-Klass-Unterrichtes als
-einer Voraussetzung für den Konfirmandenunterricht verpflichtet, an2
+§ 9. 1 Die Kirchgemeinden gestalten die Angebote so, dass die
+Dimensionen des Feierns, Lernens, Teilens und Gestaltens in einem
+ausgewogenen Verhältnis zueinander stehen und miteinander verbunden werden.
+2 In der Vorschulzeit liegt der Schwerpunkt beim Feiern, in der
+Primarschulzeit beim Lernen, in der Konfirmationszeit beim Teilen
+und bei jungen Erwachsenen beim Gestalten.
 
-Landeskirchliche Unterrichtsverordnung
+Form, Zeit
+und Ort
+
+§ 10. 1 Die Kirchgemeinden bestimmen im Rahmen dieser Verordnung die Form sowie die zeitliche und räumliche Gestaltung der
+Angebote.
+2 Innerhalb der Kirchgemeinde koordinieren sie ihre verbindlichen
+und freiwilligen Angebote.
+
+2
+
+Verordnung über die religionspädagogischen Angebote
 
 181.17
 
-deren Schülern dieses Alters steht er offen, wenn deren Eltern es wünschen.
-Die Kirchenpflege regelt in Absprache mit den Unterrichtenden
-die Besuchskontrolle und fordert die Eltern auf, ihre Kinder zum regelmässigen Unterrichtsbesuch anzuhalten. Sie lädt sie ein, Familiengottesdienste gemeinsam mit den Kindern zu besuchen. Am Schluss des
-Jahres wird den Schülern eine Bestätigung über den besuchten Unterricht abgegeben.
-§ 9. Der Unterricht findet in kirchlichen oder schulischen Räumen Ort, Zeit,
-innerhalb der üblichen Unterrichtszeit, möglichst im Anschluss an Klassen
-Schulstunden, statt. Die Klassen sollen in der Regel zwischen 5 und 15
-Kinder umfassen.
-Bei der örtlichen Regelung sind die Lage der Unterrichtsräume,
-der Schulhäuser und die Schulwege zu beachten. Der Zusammenzug
-von Schülern verschiedener Kirchgemeinden oder ein Abtausch in
-Randgebieten ist nach Vereinbarung unter den Kirchenpflegen möglich. Für solche Vereinbarungen ist § 13 Abs. 2 anwendbar.
-Für den Unterricht sind zweckmässig eingerichtete Räume mit genügend Tageslicht vorzusehen.
-§ 10. Die Kirchenpflege stellt die Lehrkräfte an und berücksichtigt Lehrkräfte
-dabei die verlangte Ausbildung. Lehrkräfte ohne Fähigkeitsausweis
-können nur aufgrund vergleichbarer Qualifikation nach einem Anerkennungsbeschluss des Kirchenrates provisorisch angestellt werden
-(vgl. § 24 f.).
-Die Kirchenpflege regelt die Anstellungsbedingungen in einem
-schriftlichen Vertrag. Die Besoldung soll 1/28 der Stufen 1 bis 8 des
-Primarlehrergehaltes für die Jahreswochenstunde entsprechen, soweit
-sie nicht in der Besoldung eines hauptamtlichen Arbeitsverhältnisses
-bereits enthalten ist.4
-Die von Unterrichtenden für Elternkontakte aufzuwendende Zeit
-ist in dieser Entschädigung berücksichtigt.
-Nach Möglichkeit soll eine Vertretung der Unterrichtenden mit beratender Stimme zu Geschäften der Kirchenpflege über den 3.-KlassUnterricht beigezogen werden.
-§ 11. Die Kirchgemeinden stellen die Lehr-, Hilfs- und Anschau- Unterrichtsmittel
-ungsmittel zur Verfügung.
-§ 12. Die Kirchenpflege trägt die Verantwortung für die Zusam- Zusammenmenarbeit innerhalb der Gemeinde, insbesondere mit den Verantwort- arbeit
-lichen der Sonntagschule, aber auch mit anderen Institutionen, die Angebote religiöser Erziehung machen.
+§ 11. 1 Die Kirchgemeinden gestalten ihre Angebote unter Berück- Zusammenarbeit
+sichtigung der örtlichen und regionalen Verhältnisse.
+2 Sie pflegen die Zusammenarbeit in der Gemeinde und über diese
+hinaus, insbesondere mit benachbarten Kirchgemeinden, Jugendverbänden und anderen gesellschaftlichen Trägern ähnlicher Zielsetzung.
+§ 12. Leiterinnen und Leiter eines Angebotes beziehen nach Freiwillige
+Möglichkeit Freiwillige ein.
+§ 13. 1 Die Kirchgemeinden erlassen im Rahmen der Kirchen- Gemeindeordnung, des Gesamtkonzeptes und dieser Verordnung ein Gemeinde- konzept rpg
+konzept rpg.
+2 Das Gemeindekonzept rpg hält insbesondere fest
+a. bei den verbindlichen Angeboten die Form sowie die zeitliche und
+räumliche Gestaltung, den Zeitplan der Einführung und die Handhabung der Verbindlichkeit am Ort,
+b. bei den freiwilligen Angeboten die inhaltliche Gestaltung und die
+Schwerpunkte,
+c. den längerfristigen Bedarf an personellen, sachlichen und finanziellen Mitteln.
 
-X. X. 03 - xx
+2. Abschnitt: Verbindliche Angebote
+A. Im Allgemeinen
+§ 14. 1 Das Gesamtkonzept umfasst bis zur Konfirmation fünf Gliederung
+verbindliche Angebote. Diese erfolgen in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse und als Konfirmationsunterricht.
+2 Der Konfirmationsunterricht kommt in der Regel im letzten
+obligatorischen Schuljahr zum Abschluss.
+§ 15. 1 Grundlage für die inhaltliche Gestaltung der verbindlichen Gestaltung
+Angebote bilden die durch die Kirchenordnung, das Gesamtkonzept a. Inhalt
+und diese Verordnung vorgegebenen Themen sowie die Arbeitshilfen und Form
+der Abteilung.
+2 Die Kirchgemeinden gestalten die verbindlichen Angebote als
+ein Ganzes. Sie achten auf eine Vielfalt der Formen und Methoden.
+
+1. 7. 08 - 61
 
 3
 
 181.17
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
-Fragen des Zusammenhangs von Unterricht, Elternarbeit, gottesdienstlichen und anderen Gemeindeveranstaltungen werden im Mitarbeiterkonvent (Kirchenordnung Art. 145 b)3 besprochen.
-Örtliche
-Regelung
+b. Umfang
 
-§ 13. Die Kirchenpflege trifft zur Gewährleistung des Auftrages
-von Art. 86 und 87 der Kirchenordnung3 im Rahmen dieser Verordnung eine verbindliche Regelung. Darin sind örtliche Verhältnisse und
-regionale Besonderheiten sowie allfällige organisatorische Weisungen
-des Kirchenrates zu beachten. Die Regelung kann jeweils auf ein neues
-Schuljahr hin abgeändert oder ersetzt werden.
-Wo mehrere Kirchgemeinden miteinander eine Regelung treffen,
-ist ein gemeinsames Antrags- und Vollzugsorgan (z. B. gemeinsame
-Unterrichtskommission) einzusetzen. Genehmigungsinstanz für derartige Vereinbarungen im Sinne von § 14 des Gesetzes über die evangelisch-reformierte Landeskirche2 und Art. 42 der Kirchenordnung3 ist
-für den Kirchenrat das Katechetische Institut. Bei Vorbehalten kann
-der Entscheid des Kirchenrates verlangt werden.
-Über die örtliche Regelung und über besondere Vereinbarungen
-ist die Bezirkskirchenpflege durch Kopie zu orientieren.
+§ 16. 1 Die verbindlichen Angebote umfassen insgesamt mindestens 192 Stunden, davon je mindestens 30 Stunden oder 40 Lektionen
+zu 45 Minuten in der zweiten, dritten und vierten sowie von der fünften bis siebten Klasse. Der Konfirmationsunterricht zählt mindestens
+72 Stunden oder 96 Lektionen zu 45 Minuten.
+2 Ein Halbtag zählt höchstens drei Stunden, ein ganzer Tag höchstens fünf Stunden, eine Lagerwoche von mindestens fünf Tagen höchstens 20 Stunden.
 
-III. Konfirmandenunterricht, Konfirmation
-Inhalt und
-Gliederung
+c. Gruppengrösse
 
-§ 14. Der Pfarrer oder die Pfarrerin wählt die zur Erreichung des
-Unterrichtsziels gemäss Art. 88 Abs. 2 der Kirchenordnung3 geeigneten
-Themen wie zum Beispiel Schöpfung, Jesus Christus, Kirche(n), Taufe
-und Abendmahl, Tod und Leben, Diakonie, Gemeinschaft, Freundschaft aus.
-Das Angebot von mindestens 60 Stunden erfolgt in wöchentlichen
-Lektionen (Einzel- oder Doppelstunden), zum Teil in Blockzeiten,
-halben und ganzen Tagen, Wochenenden, Lagern, wobei pro Halbtag
-oder Abend höchstens 3, pro Lagerwoche von mindestens 5 Tagen
-höchstens 20 Stunden angerechnet werden.
-Im Sinne von Art. 88 Abs. 3 der Kirchenordnung3 ist ausserdem der
-Besuch von mindestens zwölf Gottesdiensten oder vom Pfarrer im Zusammenhang mit dem Unterrichtsprogramm bezeichneten Gemeindeveranstaltungen Teil des Konfirmandenunterrichts.
-Die Kirchenpflege legt die Zahl der während des Konfirmandenunterrichts zu besuchenden Gottesdienste fest.
+§ 17. Eine Gruppe zählt in den verbindlichen Angeboten in der
+Regel
+a. in der zweiten und dritten Klasse bis 15 Kinder,
+b. in der vierten und in der fünften bis siebten Klasse sowie im Konfirmationsunterricht bis 20 Kinder oder Jugendliche.
 
-Voraussetzungen
+Zulassung
 
-§ 15.5 Die Aufnahme in den Konfirmandenunterricht erfolgt ohne
-weiteres, wenn die in Art. 89 und 90 der Kirchenordnung3 genannten
-Voraussetzungen erfüllt sind.
+§ 18. Voraussetzung für die Zulassung zu einem verbindlichen
+Angebot bildet der Besuch der vorangehenden verbindlichen Angebote sowie des schulischen Religionsunterrichts.
+
+Präsenzkontrolle
+
+§ 19. Die Kirchgemeinden verfügen über eine Präsenzkontrolle
+betreffend den Besuch der verbindlichen Angebote.
+
+Bestätigung
+
+§ 20. Nach Abschluss eines verbindlichen Angebotes erhalten die
+Kinder und Jugendlichen eine Bestätigung.
+
+Arbeitshilfen
+
+§ 21. Die Kirchgemeinden stellen die Arbeitshilfen für die verbindlichen Angebote unentgeltlich zur Verfügung.
+
+B. Angebote von der zweiten bis siebten Klasse
+Leitung
+
+§ 22. Die verbindlichen Angebote in der zweiten bis siebten
+Klasse werden von Personen mit katechetischer Lehrbefähigung oder
+mit einer von der Landeskirche als gleichwertig anerkannten Qualifikation geleitet.
+
+Themen
+
+§ 23. Themen der verbindlichen Angebote von der zweiten bis
+siebten Klasse sind:
+a. zweite Klasse: Kirche als Gemeinschaft und Kirche als Haus –
+Advent, Weihnachten und Kindheit Jesu – Wandergeschichten des
+Alten Testaments – Schöpfung,
+b. dritte Klasse: Taufe und Abendmahl – Gebet – Pfingsten – Goldene Regel,
 
 4
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
 181.17
 
-Wer die Oberstufe der Volksschule besucht, hat den von der Schule
-angebotenen Religionsunterricht im 7. und 8. Schuljahr, die von der
-Kirche verantworteten Projekttage und die kirchlichen Unterrichtsangebote im 8. Schuljahr zu besuchen. Wer eine Mittelschule besucht, hat
-den im 7. und 8. Schuljahr zweistündig erteilten Religionsunterricht zu
-besuchen. Die Teilnahme am Religionsunterricht im 9. Schuljahr ist
-sehr erwünscht.
-Wo einzelne Voraussetzungen fehlen, führt der Pfarrer mit den
-Eltern ein Gespräch. Er klärt dabei insbesondere auch ab, inwieweit
-das auf mangelnde frühere Angebote zurückzuführen ist, und stellt der
-Kirchenpflege Antrag; diese entscheidet über die Zulassung. Hält sie
-eine Abweisung für angebracht, überweist sie den Antrag des Pfarrers
-und ihre eigene Stellungnahme mit Begründungen an die Bezirkskirchenpflege zum Entscheid.
-§ 16. Die Pfarrer und Pfarrerinnen orientieren ihre Kirchenpflege Durchführung
-über das Programm für das neue Unterrichtsjahr.
-Eine Klassengrösse von mehr als 20 Konfirmanden ist zu vermeiden.
-Grössere Klassen sind nach Möglichkeit zu teilen.
-Der Konfirmandenunterricht ist in geeigneten kirchlichen oder
-schulischen Räumen durchzuführen.
-§ 17. Die Auswahl von Methoden, Lehr- und anderen Hilfsmitteln Unterrichtsliegt im Ermessen und in der Verantwortung des Pfarrers oder der mittel
-Pfarrerin.
-Die Kirchenpflegen sorgen für die nötigen Kredite.
-§ 18. Pfarrer und Pfarrerinnen können Fachleute nach ihrem ZusammenErmessen zur Behandlung einzelner Themen beiziehen. Wo sie ganze arbeit
-Programmteile abtreten wollen, beispielsweise an Katecheten und
-Katechetinnen, Jugendarbeiter und Jugendarbeiterinnen, Mitarbeiter
-und Mitarbeiterinnen in diakonischen Diensten, haben sie die Zustimmung der Kirchenpflege einzuholen.
-Die Kirchenpflege entscheidet, ob ausnahmsweise die Übertragung
-des ganzen Konfirmandenunterrichts bzw. einer eigenen Klasse an
-einen Oberstufenkatecheten oder eine -katechetin mit entsprechendem
-Fähigkeitsausweis erfolgt. Sie ist dafür besorgt, dass die Zusammenarbeit mit dem Pfarramt bezüglich Programm und Konfirmation gewährleistet ist.
-§ 19. Die Organisation des Konfirmandenunterrichts wird durch Örtliche
-die Kirchenpflege vor Beginn jedes Konfirmandenjahres nach Abspra- Regelung
-che mit den Pfarrern oder Pfarrerinnen geregelt. Die Kirchenpflege
-berücksichtigt dabei die örtlichen und regionalen Verhältnisse und
+c. vierte Klasse: Bibel – Urgeschichten – David – Jesus und die Kirche,
+d. fünfte bis siebte Klasse: Paulus – Lebensbilder von Christinnen und
+Christen – Orte der Kirchengeschichte – Einblick in andere Lebenswelten – weltweite Solidarität.
 
-X. X. 03 - xx
+C. Konfirmationsunterricht und Konfirmation
+§ 24. 1 Pfarrerinnen und Pfarrer leiten den Konfirmationsunter- Konfirmationsunterricht
+richt und verantworten dessen Gestaltung.
+2 Sie regen die Jugendlichen zur Auseinandersetzung mit den Themen Schöpfung, Versöhnung und Befreiung an. Sie eröffnen ihnen
+Raum, den eigenen Glauben auszudrücken und Kirche zu gestalten.
+Sie begleiten die Jugendlichen auf dem Weg zur religiösen Mündigkeit.
+§ 25. Die Konfirmation nimmt das Ja Gottes auf, wie es in der Konfirmation
+Taufe zum Ausdruck kommt. In der Konfirmation bittet die Gemeinde a. Bedeutung
+für die Konfirmandinnen und Konfirmanden um den Segen Gottes. Sie
+lädt zu verantwortlichem Christsein und zur Teilnahme am Leben der
+Landeskirche ein.
+§ 26. Zur Konfirmation zugelassen ist, wer den Konfirmations- b. Zulassung
+unterricht besucht hat und die Voraussetzungen gemäss § 18 dieser
+Verordnung erfüllt.
+§ 27. Die Konfirmation findet in der Regel an einem Sonntag c. Termin
+nach Pfingsten statt.
+
+3. Abschnitt: Freiwillige Angebote
+§ 28. 1 Die Kirchgemeinden entscheiden im Rahmen der Kirchen- Grundsatz
+ordnung, des Gesamtkonzeptes, dieser Verordnung und des Gemeinde- und Umfang
+konzeptes rpg, welche freiwilligen Angebote sie anbieten.
+2 Sie legen Schwerpunkte, Inhalte und Umfang der freiwilligen
+Angebote fest.
+§ 29. Die freiwilligen Angebote umfassen
+Ausrichtung und
+Schwerpunkte
+a. in der Vorschulzeit:
+Gottesdienste mit Klein und Gross, Projekte zur Entlastung der
+Familien, Elternbildung, einen an der Taufe orientierten Gemeindeaufbau sowie als Schwerpunkte Familienkirche oder Musik,
+
+1. 7. 08 - 61
 
 5
 
 181.17
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
-schliesst gegebenenfalls mit benachbarten Kirchgemeinden eine Vereinbarung ab (vgl. § 13 Abs. 2).
-Konfirmation
+b. in der Volksschulzeit:
+offene Kinder- und Jugendarbeit, Förderung der Beziehungsfähigkeit von Heranwachsenden, Möglichkeiten für Kinder und Jugendliche, in der Kirchgemeinde mitzuwirken und eigenen Raum zu
+gestalten, sowie als Schwerpunkt gemeinsame Wochenenden und
+Lager,
+c. nach der Konfirmation:
+Gelegenheiten für junge Erwachsene, sich am spirituellen und solidarischen Leben der Gemeinde zu beteiligen und in diesem
+Rahmen eigene Projekte zu realisieren, sowie als Schwerpunkt die
+Übernahme von Leitungsverantwortung durch junge Erwachsene
+für Jüngere.
+Begleitung
 
-§ 20. Der Konfirmationstermin ist mit dem Unterrichtsprogramm
-festzulegen und Eltern wie Konfirmanden spätestens bei Beginn des
-Unterrichts bekanntzugeben.
-Die Konfirmanden sollen nach Möglichkeit bei der Gestaltung des
-Konfirmationsgottesdienstes mitwirken können.
-Der Einbezug von Eltern, Mitgliedern der Kirchenpflege und verschiedenen Mitarbeitern der Kirchgemeinde ist erwünscht.
-Die Konfirmation ist am Ort ihres Vollzugs ins Konfirmandenregister einzutragen. Den Konfirmanden wird sie in geeigneter Weise bestätigt.
+§ 30. 1 Mit der Leitung eines freiwilligen Angebotes können Personen betraut werden, die über die erforderlichen Fähigkeiten verfügen.
+2 Für Leiterinnen und Leiter eines freiwilligen Angebotes, die nicht
+Angestellte der Kirchgemeinde oder der Landeskirche sind, bezeichnet die Kirchenpflege ein Mitglied des Gemeindekonvents als Begleitperson. Diese unterstützt und fördert die Leiterinnen und Leiter in
+fachlicher Hinsicht.
 
-IV. Aus- und Weiterbildung von Lehrkräften
-1. Ausbildung
-Auftrag des
-Katechetischen
-Instituts
+III. Teil: Zuständigkeiten
+1. Abschnitt: Die Kirchenpflege
+Zuständigkeit
 
-§ 21. Das Katechetische Institut führt im Auftrag des Kirchenrates
-Ausbildungskurse für den Religionsunterricht an den Schulen gemäss
-Absprache mit der Erziehungsdirektion sowie für die Erteilung des
-kirchlichen Unterrichts gemäss Art. 188 der Kirchenordnung3 durch.
-Das Institut steht Lehrkräften, Pfarrämtern und Kirchenpflegen in
-fachlichen Belangen, insbesondere in Fragen der Anstellung, der Einführung des 3.-Klass-Unterrichts und der Durchführung des kirchlichen Unterrichts sowie in Fragen der Lehr- und Hilfsmittel beratend
-zur Verfügung.
+§ 31. Die Kirchenpflege verantwortet die Umsetzung des Gesamtkonzeptes und die Angebote der Kirchgemeinde.
 
-Kursarten
-und -inhalte
+Aufgaben
 
-§ 22. Neben den Kursen für Oberstufenlehrer und -lehrerinnen,
-die sich zum Fachlehrer für Religionsunterricht an der Oberstufe der
-Volksschule weiterbilden wollen, und neben Kursen im Rahmen der
-Pfarrerausbildung veranstaltet das Katechetische Institut nach den
-vom Kirchenrat genehmigten Konzepten
-a) Kurse für die Ausbildung zur Erteilung von 3.-Klass-Unterricht,
-b) Kurse für die Ausbildung zu Katecheten an der Oberstufe der Volksschule.
-Der 3.-Klass-Kurs umfasst unter anderem kirchlich-theologische,
-psychologische und methodisch-didaktische Grundlagen, Übungslektionen mit Besprechung sowie Arbeit an ausgewählten Unterrichtsthemen. Für Lehrer und Lehrerinnen mit Primarlehrer- oder mit
-Handarbeitslehrerinnenpatent und Berufserfahrung wird ein umfangmässig reduzierter Kurs angeboten.
+§ 32. Der Kirchenpflege kommen im Rahmen dieser Verordnung
+und des Gesamtkonzeptes namentlich folgende Aufgaben zu:
+a. Erlass eines Gemeindekonzeptes rpg gemäss § 13 dieser Verordnung,
+b. Bereitstellung der personellen, sachlichen und finanziellen Mittel
+unter Vorbehalt der Zuständigkeit der Stimmberechtigten,
+c. Anstellungen und Beauftragungen sowie der Abschluss von Einsatzvereinbarungen mit Freiwilligen,
 
 6
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
 181.17
 
-Der Oberstufenkurs umfasst unter anderem besondere theologische,
-psychologische, methodisch-didaktische Grundlagen, Übungslektionen
-mit Besprechung sowie Arbeit an ausgewählten Unterrichtsthemen.
-Ausserdem setzt er den Besuch des Theologiekurses für Erwachsene
-oder eine ähnliche theologische Vorbildung voraus.
-§ 23. Über die Zulassung entscheidet das Katechetische Institut Zulassungsnach einem Aufnahmegespräch. Für den Oberstufenkurs wird vorgän- vorausgig ein Schnupperpraktikum, für den 3.-Klass-Kurs die Empfehlung einer setzungen
-Kirchenpflege mit Zusicherung eines Praktikumsplatzes verlangt.
-Es besteht kein Anspruch auf Zulassung. Das Katechetische Institut
-entscheidet aufgrund der Beurteilung des Aufnahmegesprächs und der
-zur Verfügung stehenden Ausbildungsplätze endgültig. Einzelheiten
-regeln entsprechende Kursreglemente des Katechetischen Instituts,
-die dem Kirchenrat zur Genehmigung vorzulegen sind.
-§ 24. Nach erfolgreich bestandenem Kurs, einjähriger Praxisbe- Fähigkeitswährung und bestandener Prüfungslektion wird ein Fähigkeitsausweis ausweis
-abgegeben.
-Auf Gesuch einer Kirchenpflege hin kann der Kirchenrat andere
-Ausbildungsgänge anerkennen. Nach Erfüllung allfälliger mit der Anerkennung ausgesprochener Vorbehalte und nach Praxisbewährung
-während einem, eventuell zwei Jahren wird der Fähigkeitsausweis erteilt.
-§ 25. Wer im Rahmen eines Kurses des Katechetischen Instituts Provisorische
-ein begleitetes Praktikum absolviert, ist für diese Zeit provisorisch zuge- Zulassung
-lassen. Im übrigen erfolgt eine provisorische Zulassung durch Kirchenratsbeschluss gemäss § 24 Abs. 2.
-Die Kirchenpflegen haben bei Bewerbungen ohne Fähigkeitsausweis das weitere Vorgehen mit dem Katechetischen Institut abzusprechen und abzuklären, unter welchen Voraussetzungen eine provisorische Anstellung auf Zeit möglich ist.
+d. Förderung der Aus- und Weiterbildung von Angestellten, Beauftragten und Freiwilligen,
+e. Genehmigung des Jahresprogrammes der Angebote,
+f. Aufsicht über die Angebote der Kirchgemeinde, über deren periodische Evaluation und über die etappenweise Umsetzung des
+Gesamtkonzeptes im Rahmen des Gemeindekonzeptes rpg,
+g. Einsetzung der rpg-Kommission gemäss § 34 dieser Verordnung,
+Ernennung ihrer Mitglieder und Bestimmung ihrer Aufgaben.
+§ 33. Die Kirchenpflege bezeichnet aus ihrer Mitte ein für die RessortReligionspädagogik zuständiges Mitglied. Dieses koordiniert die Auf- verantwortung
+gaben der Kirchenpflege im Bereich Religionspädagogik und ist
+Ansprechperson für die in diesem Bereich tätigen Personen.
 
-2. Weiterbildung
-§ 26. Das Katechetische Institut sorgt für Weiterbildungsangebote Angebote des
-in Form von Einzel- oder Gruppensupervision, Kursen oder projekt- Katechetischen
-Instituts
-bezogenen Tagungen.
-§ 27. Die persönliche Weiterbildung gehört zur Berufspflicht aller Persönliche
-Weiterbildung,
-Unterrichtenden.
+2. Abschnitt: rpg-Kommission
+§ 34. 1 In der rpg-Kommission nehmen mindestens das zuständige ZusammenMitglied der Kirchenpflege, eine Pfarrerin oder ein Pfarrer sowie eine setzung und
+Konstituierung
+Katechetin oder ein Katechet Einsitz.
+2 Das für die Religionspädagogik zuständige Mitglied der Kirchenpflege führt den Vorsitz. Im Übrigen konstituiert sich die rpg-Kommission selber.
+§ 35. 1 Die rpg-Kommission übernimmt im Rahmen des Gesamt- Aufgaben
+konzeptes und des Gemeindekonzeptes rpg Aufgaben, welche die
+Kirchenpflege ihr überträgt.
+2 Sie ist namentlich zuständig für
+a. die Gewährleistung einer einheitlichen Handhabung der Verbindlichkeit von Angeboten durch die Leiterinnen und Leiter,
+b. die Bearbeitung von Fragestellungen, welche die Erfüllung der
+Verbindlichkeit, die Zulassung zu einem verbindlichen Angebot
+sowie Massnahmen gemäss §§ 45–47 dieser Verordnung betreffen,
+c. die Planung, Konzipierung und Koordination des Aufbaus der
+Angebote in der Kirchgemeinde,
+d. die Organisation der Erfassung von Kindern und Jugendlichen
+zwecks Einladung zu den verbindlichen Angeboten.
 
-Kostenbeiträge
-
-X. X. 03 - xx
+1. 7. 08 - 61
 
 7
 
 181.17
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
-Die Kirchenpflege fördert die Weiterbildung und übernimmt die
-Kosten teilweise oder ganz.
+3. Abschnitt: Leiterinnen und Leiter
+Leitungspersonen und Aufgaben
 
-V. Aufsicht und Disziplinarrecht
-1. Visitationen
-Begleitung
-und Aufsicht
+§ 36. 1 Leiterinnen und Leiter der verbindlichen und freiwilligen
+Angebote sind Katechetinnen und Katecheten, Pfarrerinnen und Pfarrer, Sozial-Diakoninnen und Sozial-Diakone sowie Beauftragte oder
+Freiwillige, denen gemäss § 30 dieser Verordnung eine Begleitperson
+zugewiesen ist.
+2 Den Leiterinnen und Leitern eines Angebotes kommen insbesondere folgende Aufgaben zu:
+a. Planung, Ausgestaltung und Durchführung ihres Angebotes in
+Absprache mit der Kirchenpflege,
+b. Anleitung und Begleitung der weiteren im Angebot tätigen Personen,
+c. Information der Eltern sowie Einladung der Kinder und Jugendlichen,
+d. Koordination des Übergangs von einem Angebot in das nachfolgende,
+e. Führung einer Präsenzkontrolle und schriftliche Bestätigung des
+Besuchs eines verbindlichen Angebotes.
 
-§ 28. Der kirchliche 3.-Klass-Unterricht und der Konfirmandenunterricht werden
-a) durch Mitglieder der Kirchenpflege mindestens einmal pro Jahr,
-b) durch ein Mitglied der Bezirkskirchenpflege einmal pro Amtsdauer
-klassenweise besucht.
+4. Abschnitt: Abteilung
+Aufgaben
 
-Visitationen
-durch die
-Kirchenpflege
+§ 37. Die Abteilung unterstützt die Kirchgemeinden namentlich
+durch:
+a. Aus- und Weiterbildung von Katechetinnen und Katecheten,
+b. Arbeitshilfen,
+c. Beratung bei der Integration von Kindern und Jugendlichen mit
+einer Behinderung in die Angebote in Zusammenarbeit mit dem
+Pfarramt für Menschen mit cerebraler und geistiger Behinderung,
+d. Coaching im Praxisjahr und Intervisionsmöglichkeiten,
+e. Entwicklungs- und Konfliktberatung,
+f. Richtlinien, Wegleitungen und Empfehlungen.
 
-§ 29. Die Kirchenpflege setzt in der Regel einmal pro Jahr eine
-allgemeine Aussprache zum gesamten kirchlichen Unterricht in der
-Gemeinde an, zu der sie die am Unterricht Beteiligten einlädt.
-Das beauftragte Kirchenpflegemitglied und Mitglieder einer allfälligen Unterrichtskommission besuchen alle Unterrichtsklassen und
-erstatten der Kirchenpflege Bericht. Im Anschluss an den Besuch ist
-mit dem Unterrichtenden ein Gespräch zu führen.
-Die Kirchenpflege stellt die Stundenpläne der Bezirkskirchenpflege
-zu.
+IV. Teil: Aus- und Weiterbildung von Katechetinnen und Katecheten
+Umfang
 
-Visitationen
-durch die
-Bezirkskirchenpflege
-
-§ 30. Die Bezirkskirchenpflege begleitet den kirchlichen Unterricht durch Besuche der Visitatoren bei den Pfarrern und den Pfarrerinnen sowie bei den übrigen Lehrkräften mit anschliessendem Gespräch
-und Bericht.
-Die Visitatoren nehmen nach Möglichkeit an Familiengottesdiensten und an Gemeindeveranstaltungen teil, die mit dem kirchlichen
-Unterricht in Zusammenhang stehen. Dem 3.-Klass-Unterricht schenken sie in der Einführungsphase besondere Aufmerksamkeit.
-
-2. Disziplinarrecht
-Grenzen
-seelsorgerlicher
-Vermittlung
-
-§ 31. Bleibt bei wiederholten unentschuldigten Absenzen oder
-störendem Verhalten das Gespräch des Unterrichtenden mit dem Betreffenden und den Eltern wirkungslos, so orientiert er das zuständige
-Kirchenpflegemitglied. Dieses klärt den Sachverhalt ab und legt nötigenfalls der Kirchenpflege Bericht und Antrag vor.
+§ 38. Die Ausbildung zur Katechetin oder zum Katecheten umfasst zwei Grundkurse, je einen Aufbaukurs für die Unterstufe und die
+Mittelstufe sowie ein Praxisjahr.
 
 8
 
-Landeskirchliche Unterrichtsverordnung
+Verordnung über die religionspädagogischen Angebote
 
 181.17
 
-§ 32. Wird eine schriftliche Ermahnung nötig, so sind darin mög- Ermahnung
-liche weitere Folgen wie befristete oder endgültige Wegweisung aus durch die
-dem Unterricht, Versetzung oder Rückstellung um ein Jahr anzudrohen. Kirchenpflege
-§ 33. Bleibt die Ermahnung trotz nochmaliger Rücksprache mit Massnahmen
-den Eltern erfolglos, so kann die Kirchenpflege die angedrohten Massnahmen treffen. Der Beschluss ist mit Rechtsmittelbelehrung schriftlich zu eröffnen. Eine Orientierungskopie geht an die Bezirkskirchenpflege.
+§ 39. 1 Die Zulassung zu den Ausbildungskursen für Katechetin- Zulassung
+nen und Katecheten setzt voraus:
+a. eine abgeschlossene Berufsausbildung,
+b. das Interesse an der Mitwirkung in den Angeboten der Kirchgemeinde,
+c. die Zusicherung einer Kirchenpflege, während des Praxisjahres ein
+verbindliches Angebot in der Kirchgemeinde leiten zu können.
+2 Bewerberinnen und Bewerber, die bereits über Kompetenzen und
+Qualifikationen verfügen, die in der Ausbildung vermittelt werden,
+führen mit den Ausbildungsverantwortlichen ein Gespräch darüber,
+welche Module zu besuchen sind.
+§ 40. 1 Der Besuch der Grundkurse wird mit einem Ausweis bestä- Abschluss
+tigt.
+2 Die Aufbaukurse für die Unter- und Mittelstufe schliessen mit
+der provisorischen Stufen-Lehrbefähigung ab. Die definitive StufenLehrbefähigung erhalten Personen, die das Praxisjahr erfolgreich
+absolviert und die Stufenprüfung bestanden haben. Sie erhalten den
+Ausweis «Unterstufen-Katechetin», «Unterstufen-Katechet» oder «Mittelstufen-Katechetin», «Mittelstufen-Katechet».
+3 Katechetinnen und Katecheten, welche die Stufenprüfung für die
+Unterstufe und für die Mittelstufe bestanden haben, erhalten den Ausweis «Primarstufen-Katechetin» oder «Primarstufen-Katechet».
+§ 41. 1 Katechetinnen und Katecheten sind gehalten, alle zwei Weiterbildung
+Jahre eine fachspezifische Weiterbildung von zwei bis vier Tagen
+Dauer zu besuchen.
+2 Die anstellende Kirchgemeinde beteiligt sich an den Kosten.
+§ 42. 1 Die Ausbildungskommission für Katechetinnen und Kate- Ausbildungscheten setzt sich zusammen aus einem Mitglied des Kirchenrates, der kommission
+Leiterin oder dem Leiter der Abteilung sowie je einer Person aus den
+Reihen der für die Ausbildung Verantwortlichen und der Praxiscoaches.
+2 Die Ausbildungskommission ist zuständig für
+a. die Herausgabe von Richtlinien zur Ausbildung, zur Dispensation
+vom Besuch von Modulen sowie zu Beurteilungen und Prüfungen,
+b. die Aufsicht über die Bestätigung der Kursbesuche, die Abnahme
+der Stufenprüfungen und das Coaching während des Praxisjahres,
+c. die Erteilung der provisorischen und der definitiven Lehrbefähigung.
 
-VI. Schlussbestimmungen
-§ 34. In Kirchgemeinden, die den 3.-Klass-Unterricht versuchs- Übergangsrecht
-weise bereits eingeführt haben, sind Änderungen und Ergänzungen
-der bisherigen Regelung zwecks Anpassung an diese Verordnung bis
-zum Abschluss der Einführungsphase vorzunehmen.
-Für die Ausbildung der Lehrkräfte ist bis zum Erlass der Reglemente gemäss § 23 dieser Verordnung für Einsprachen gegen Entscheide des Katechetischen Instituts der Kirchenrat zuständig.
-§ 35. Diese Verordnung tritt am 1. August 1990 auf den Beginn Inkrafttreten
-des Schuljahres 1990/91 in Kraft.
-Die Einführung des 3.-Klass-Unterrichts muss bis spätestens zu Beginn des Schuljahres 1998/99 erfolgen.
+1. 7. 08 - 61
+
+9
+
+181.17
+
+Verordnung über die religionspädagogischen Angebote
+
+V. Teil: Visitation
+Zuständigkeit
+
+§ 43. 1 Das zuständige Mitglied der Kirchenpflege besucht innerhalb von zwei Jahren alle Personen, die ein Angebot leiten.
+2 Die Bezirkskirchenpflege visitiert die Angebote der Kirchgemeinde
+nach Massgabe der Visitationsverordnung3.
+
+Massnahmen
+
+§ 44. 1 Vernachlässigen Leiterinnen oder Leiter eines Angebotes
+ihre Aufgaben, führt die Kirchenpflege mit ihnen das Gespräch.
+2 Bleibt das Gespräch ohne Erfolg, so ergreift die Kirchenpflege
+die erforderlichen Massnahmen. Liegen diese ausserhalb ihrer Zuständigkeit, gelangt sie an die Bezirkskirchenpflege.
+
+VI. Teil: Handhabung der Verbindlichkeit
+Gespräch
+
+§ 45. 1 Sind die Voraussetzungen für die Zulassung zu einem verbindlichen Angebot nicht erfüllt, werden vereinbarte Kompensationen
+nicht wahrgenommen oder stören Kinder und Jugendliche die Angebote wiederholt, so führt die Leiterin oder der Leiter des Angebotes
+mit den Kindern und Jugendlichen sowie mit den Eltern das Gespräch.
+2 Führt das Gespräch zu keiner Lösung, so orientiert die Leiterin
+oder der Leiter des Angebotes das zuständige Mitglied der Kirchenpflege. Dieses unterbreitet die Angelegenheit der rpg-Kommission
+zuhanden der Kirchenpflege.
+
+Ermahnung
+
+§ 46. 1 Spricht die Kirchenpflege eine Ermahnung aus, so stellt sie
+gleichzeitig weitere Massnahmen in Aussicht, namentlich die befristete
+oder endgültige Wegweisung aus dem Angebot, die Versetzung oder
+die Rückstellung um ein Jahr.
+2 Die Ermahnung ist nach Anhörung der Kinder und Jugendlichen
+sowie der Eltern mündlich auszusprechen und schriftlich zu bestätigen.
+
+Massnahmen
+
+§ 47. 1 Bleibt die Ermahnung erfolglos, so trifft die Kirchenpflege
+nach Anhörung der Kinder und Jugendlichen sowie der Eltern die in
+Aussicht gestellten Massnahmen.
+2 Der Beschluss ist zu begründen, mit einer Rechtsmittelbelehrung
+zu versehen, schriftlich zu eröffnen und in Kopie der Bezirkskirchenpflege zuzustellen.
+
+10
+
+Verordnung über die religionspädagogischen Angebote
+
+181.17
+
+VII. Teil: Schlussbestimmungen
+§ 48. Die Kirchgemeinden führen die verbindlichen Angebote Einführung der
+verbindlichen
+schrittweise ein
+Angebote
+a. für die vierte Klasse bis spätestens zu Beginn des Schuljahres 2008/
+2009,
+b. für die zweite Klasse bis spätestens zu Beginn des Schuljahres 2012/
+2013,
+c. für die fünfte bis siebte Klasse bis spätestens zu Beginn des Schuljahres 2015/2016.
+§ 49. 1 Mit dem Inkrafttreten dieser Verordnung wird die Verord- Inkrafttreten
+nung über den landeskirchlichen Unterricht (Landeskirchliche Unterrichtsverordnung – LUV) vom 4. April 1990 aufgehoben.
+2 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 
 1
 
-OS 51, 59.
-181.11.
-3 181.12.
-4 Fassung gemäss B des Kirchenrates vom 20. November 1991 (OS 52, 638).
-5 Fassung gemäss B des Kirchenrates vom 15. März 1995 (OS 53, 185). In Kraft
-seit 16. August 1995.
+OS 63, 169.
+LS 181.12.
+3 LS 181.43.
 2
 
-X. X. 03 - xx
+1. 7. 08 - 61
 
-9
+11
