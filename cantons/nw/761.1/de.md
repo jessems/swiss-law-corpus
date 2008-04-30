@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/64018/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/64019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
@@ -491,7 +491,18 @@ für gerichtlich getrennte oder geschiedene Ehegatten;
 
 3.
 
-für unterhaltsberechtigte Ehegatten während der Dauer des Scheidungsprozesses.
+für unterhaltsberechtigte Ehegatten während der Dauer des Scheidungsprozesses;
+
+4. 14
+
+für Partnerinnen oder Partner einer eingetragenen Partnerschaft nach gerichtlicher Aufhebung des
+Zusammenlebens;
+
+5. 14
+
+für Partnerinnen oder Partner während des Verfahrens der gerichtlichen Auflösung und nach der gerichtlichen
+Auflösung der eingetragenen Partnerschaft.
+
 2 Die Inkassohilfe für unterhaltsberechtigte Kinder ist unentgeltlich.
 3 Die Inkassohilfe setzt einen anerkannten Rechtstitel voraus.
 
@@ -565,7 +576,6 @@ Art. 49
 Grundsatz
 
 1 Die Unterstützungspflicht der Verwandten gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches
-
 (ZGB) 6 geht der direkten wirtschaftlichen Sozialhilfe vor.
 2 Die Sozialbehörde der Gemeinde kann den Anspruch auf Unterstützung bei den Verwandten geltend machen; in
 Streitfällen hat sie eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB einzureichen.
@@ -749,6 +759,7 @@ beitragsberechtigten Kosten.
 
 3 Die Investitionsbeiträge gemäss Abs. 2 werden ausgerichtet, wenn das Heim für den Kanton von regionaler
 Bedeutung ist und der kantonalen Sozialplanung entspricht.
+
 4 Einmalige Investitionsbeiträge an die Renovierung von Heimen werden nur entrichtet, wenn für den betreffenden
 Gebäudeteil bisher keine Investitionsbeiträge geleistet wurden und wenn die Renovierung wertvermehrend ist.
 
@@ -760,8 +771,8 @@ Investitionsbeiträge gemäss Art. 58 Abs. 2 werden ausgerichtet, wenn:
 1.
 
 dem Regierungsrat ein Vorschlagsrecht für eine angemessene Vertretung im obersten Organ der Heimträgerschaft
-
 eingeräumt wird;
+
 2.
 
 der Regierungsrat nach einer Prüfung von Bedürfnis, Raumprogramm und Standort die Beitragsberechtigung
@@ -842,7 +853,6 @@ Beiträge an ausserkantonale Sozialdienste
 Der Kanton kann jährlich wiederkehrende Beiträge an ausserkantonale Sozialdienste leisten, die für den Vollzug der
 Sozialhilfegesetzgebung in Anspruch genommen werden müssen und innerhalb des Kantons nicht zur Verfügung
 stehen.
-
 Art. 66
 
 Beiträge an stationäre Einrichtungen
@@ -922,6 +932,7 @@ Art. 74
 
 Gegen Entscheide des kantonalen Sozialamtes sowie der zuständigen Direktion kann binnen 20 Tagen nach erfolgter
 Zustellung beim Regierungsrat Verwaltungsbeschwerde eingereicht werden.
+
 Art. 75
 
 Verwaltungsgerichtsbeschwerde
@@ -933,7 +944,6 @@ Art. 76
 Aufschiebende Wirkung
 
 1 Verwaltungsbeschwerden und Verwaltungsgerichtsbeschwerden haben aufschiebende Wirkung.
-
 2 Der Verwaltungsbeschwerde oder der Verwaltungsgerichtsbeschwerde kann aus wichtigen Gründen im Entscheid
 der zuständigen Behörde die aufschiebende Wirkung entzogen werden.
 
@@ -995,9 +1005,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
 2 Es tritt auf den 1. Januar 1998 in Kraft.
-3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
-1978 über die Sozialhilfe (Sozialhilfegesetz) 11 .
 
+3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
+
+1978 über die Sozialhilfe (Sozialhilfegesetz) 11 .
 Endnoten
 1
 
@@ -1050,3 +1061,7 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1130, 1580; in Kraf
 13
 
 Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+14
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
