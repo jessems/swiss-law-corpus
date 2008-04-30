@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "268.11"
 title: "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66805/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/66806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12993"
 format: "pdf"
 ---
@@ -234,12 +234,17 @@ die Handlungsfähigkeit gemäss § 23 nicht vorliegt.
 in eigener Sache oder wenn sie sonst ein unmittelbares persönliches Interesse am abzuschliessenden
 Rechtsgeschäft hat;
 
-2.
+2. 16
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie verwandt oder
-verschwägert ist sowie in Sachen der Ehegatten und der Ehegatten von Geschwistern; der auf einer Ehe
-beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung bestehen;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
+oder verschwägert ist;
 
+2a. 16
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft;
+2b. 16
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft von Geschwistern;
 3.
 
 in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Vormund, Beirat oder Beistand sie ist;
@@ -250,7 +255,9 @@ in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, dere
 Behörden, Vorstand, Verwaltung oder dergleichen) oder deren Kontrollstelle sie selbst oder eine der in Ziff. 2 und 3
 genannten Personen angehört, sowie in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie ist.
 2 Weitergehende Bestimmungen des Bundesrechts bleiben vorbehalten.
+3 Der auf Ehe oder eingetragener Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung
 
+bestehen. 16
 § 18
 
 Geheimhaltung
@@ -275,6 +282,7 @@ Herausgabe von Urkunden
 
 1 Öffentliche Urkunden dürfen, sofern die Gesetzgebung nicht etwas anderes vorschreibt, sowohl im Original als auch
 in Abschriften nur mit Einwilligung der Vertragsparteien beziehungsweise der Beteiligten herausgegeben werden.
+
 2 Zur öffentlichen Urkunde gehören auch jene Belege, die als integrierende Bestandteile gelten.
 3 Die gesetzlichen Editions- und Zeugnispflichten bleiben vorbehalten.
 
@@ -359,6 +367,7 @@ wenn das Vorlesen gemäss den Bestimmungen der besonderen Gesetzgebung unterblei
 3.
 
 wenn auf besonderes Gesuch hin die Beurkundungskommission den Verzicht auf das Vorlesen bewilligt.
+
 3 Wird die Urkunde den Beteiligten nicht vorgelesen, ist dies auf der Urkunde zu vermerken.
 
 § 28
@@ -368,8 +377,8 @@ wenn auf besonderes Gesuch hin die Beurkundungskommission den Verzicht auf das V
 1 Die öffentliche Urkunde ist in deutscher Sprache abzufassen.
 2 Es ist den Parteien gestattet, eine Übersetzung in eine andere schweizerische Amtssprache zu verlangen.
 3 Wenn die Urkundsperson die Übersetzung nicht selber vornimmt, hat sie einen Übersetzer beizuziehen, der auf jeder
-
 Seite die Richtigkeit der Übersetzung unterschriftlich bestätigt.
+
 § 29
 
 4. Formale Bestandteile
@@ -442,8 +451,8 @@ herzustellen.
 2 Es sind Schreibmittel zu verwenden, welche die Haltbarkeit der Urkunde und der Schrift gewährleisten.
 3 Die Datierung darf mit einem Stempel vorgenommen werden.
 4 Schreibpapier, auf dem ohne ersichtliche Spuren radiert werden kann, darf für die Errichtung öffentlicher Urkunden
-nicht verwendet werden.
 
+nicht verwendet werden.
 § 34
 
 7. Stempel
@@ -528,6 +537,7 @@ Verfahrensvorschriften eingehalten wurden.
 
 1 Wenn eine Urkundspartei erklärt, taub zu sein, hat sie die Urkunde selber zu lesen und darauf unterschriftlich zu
 bestätigen, dass sie die Urkunde gelesen habe und dass diese ihren Willen enthalte.
+
 2 Zusätzlich zur Bescheinigung gemäss § 37 Ziff. 4 hat die Urkundsperson zu bestätigen, dass diese besondern
 Verfahrensvorschriften eingehalten wurden.
 
@@ -553,7 +563,6 @@ den Preis und die Zahlungsweise, soweit es sich um ein entgeltliches Rechtsgesch
 2 Bei Veräusserung eines von einem Grundstück abzutrennenden Teiles ist auf den Mutationsplan zu verweisen; in
 solchen Verträgen sind überdies die beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen zu bereinigen.
 3 Werden unter angrenzenden Grundstücken verschiedener Eigentümer Flächen von je nicht mehr als 300 m2
-
 abgetauscht oder erworben, kann auf Verlangen der Urkundsparteien auf die Aufführung der Dienstbarkeiten und
 Grundlasten, Vor- und Anmerkungen sowie Grundpfandrechte verzichtet werden, sofern nicht gleichzeitig
 Dienstbarkeiten, Grundlasten und Grundpfandrechte bereinigt oder errichtet werden; in solche Verträge ist die Erklärung
@@ -625,6 +634,7 @@ der ihr allenfalls genannten Gründe festzuhalten.
 3. weitere gesellschaftsrechtliche Feststellungen
 
 Die öffentliche Urkunde über weitere durch die Gesetzgebung vorgeschriebene gesellschaftsrechtliche Feststellungen
+
 besteht in der Bescheinigung der Urkundsperson, dass die vom Bundesrecht verlangten Anforderungen nach ihren
 Feststellungen oder nach den ihr unterbreiteten Unterlagen erfüllt sind.
 § 44
@@ -733,7 +743,6 @@ Die Gebühren richten sich nach den Vorschriften der Verordnung über die Beurku
 Retentionsrecht
 
 1 Die Urkundsperson besitzt an der von ihr errichteten öffentlichen Urkunde, an den ihr im Zusammenhang mit der
-
 Beurkundung anvertrauten Akten sowie an den ihr für die Vornahme einer Beglaubigung vorgelegten Dokumenten bis
 zur Bezahlung der Gebühren ein Retentionsrecht.
 2 Streitigkeiten über dieses Retentionsrecht entscheidet die Beurkundungskommission endgültig.
@@ -796,6 +805,7 @@ b) vorsorgliche Einstellung
 
 Die Beurkundungskommission kann in schweren Fällen die Beurkundungsbefugnis für die Dauer des Strafverfahrens
 vorsorglich entziehen.
+
 § 57
 
 c) Disziplinarstrafen
@@ -808,13 +818,12 @@ mündlicher oder schriftlicher Verweis für nicht schwerwiegende oder erstmalige
 
 2.
 
-Ordnungsbussen bis zu Fr. 1000.– für schwerwiegende oder wiederholte Verfehlungen;
+Ordnungsbussen bis zu Fr. 1000.- für schwerwiegende oder wiederholte Verfehlungen;
 
 3.
 
 Entzug des Befähigungsausweises auf befristete oder unbefristete Zeitdauer für sehr schwere Verfehlungen, nach
 wiederholter Ausfällung von Ordnungsbussen sowie bei fruchtloser Pfändung oder Konkurs.
-
 2 Disziplinarstrafen können mit Weisungen oder Auflagen verbunden werden.
 
 § 58
@@ -919,3 +928,7 @@ Fassung gemäss Landratsbeschluss vom 4. Februar 1998, A 1998, 216
 15
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+16
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
