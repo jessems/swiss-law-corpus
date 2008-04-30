@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/131204/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/131208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "pdf"
 ---
@@ -18,20 +18,13 @@ für die Aufnahme in die kantonalen
 Handelsmittelschulen
 (vom 10. Januar 1995)1
 A. Allgemeine Bestimmungen
-§ 1.4 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
-(8. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder
-Gegliederten Sekundarschule oder eine gleichwertige Ausbildung
-voraus.
-2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, welche Zulassung
-zum Zeitpunkt der Anmeldung:
-– die Abteilung A der Dreiteiligen Sekundarschule besuchen
-oder
-– in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das
-erweiterte oder das mittlere Niveau besuchen.
-§ 1 a.4 Für Schüler von Schulen nach bisheriger Oberstufenorga- Vorbildung
-nisation setzt der Eintritt in die 1. Klasse den Besuch der 2. Klasse Bisherige
-(8. Schuljahr) der zürcherischen Sekundarschule oder eine gleich- Oberstufenorganisation
-wertige Ausbildung voraus.
+§ 1.6 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
+(10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
+2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die Zulassung
+zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
+besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder
+II unterrichtet werden.
+§ 1 a.7
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai des Eintrittsjahres das 17. Alterjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.4
@@ -45,7 +38,7 @@ des Wohnortes).
 Schulen. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 Ausschluss der
 Öffentlichkeit
@@ -61,8 +54,8 @@ Anforderungen
 
 § 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
 werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarschule sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Sekundarschule an
+zürcherischen Sekundarstufe6 sowie das vom Erziehungsrat erlassene
+Anschlussprogramm für den Übertritt von der Sekundarstufe6 an
 zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
@@ -121,20 +114,22 @@ Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
 
-§ 11. 1 Für den Entscheid über die Aufnahme gilt bei Kandidaten Erfahrungsnote
-aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundar- Berechtigung
-schule oder einer entsprechenden ausserkantonalen, öffentlichen Schule
-folgende Regelung:
-– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder die Stammklasse mit
-erweiterten Anforderungen sowie mindestens ein mittleres und ein
-erweitertes Niveau der Gegliederten Sekundarschule besuchen,
-wird die Erfahrungsnote berücksichtigt.
-– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in zwei Fächern das
-Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht berücksichtigt.4
-2 Für Schüler von Schulen nach bisheriger Oberstufenorganisation
-wird für den Entscheid über die Aufnahme bei Kandidaten, die im
-Zeitpunkt der Anmeldung die 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarschule, oder eine entsprechende ausserkantonale
-öffentliche Schule besuchen, die Erfahrungsnote mitberücksichtigt.4
+§ 11. 1 Für den Entscheid über die Aufnahme werden bei Kandida- Erfahrungsnote
+ten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundar- Berechtigung
+stufe oder einer entsprechenden ausserkantonalen öffentlichen Schule
+Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die
+Kandidaten im Zeitpunkt der Anmeldung:6
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
+b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
+Anforderungsstufen und davon mindestens in einem Prüfungsfach
+die Anforderungsstufe I besuchen,
+d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
+Anforderungsstufe und in diesem Fach die Anforderungsstufe I
+besuchen.
+2 Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie
+besucht haben.8
 3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
 4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
@@ -152,13 +147,8 @@ Erfahrungsnote und dem Durchschnitt aller Prüfungsnoten) erforderlich.
 2 Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht
 bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen,
 sofern sie eine Doppelanmeldung eingereicht haben.4
-§ 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht Entscheid ohne
-berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
-Ein Mittel der schriftlichen Prüfung von mindestens 3,87 berechtigt zur
-Aufnahme; ein Mittel von weniger als 3,37 bedeutet Abweisung.
-Prüflinge mit Ergebnissen von mindestens 3,37, aber weniger als 3,87,
-werden zur mündlichen Prüfung in allen drei Fächern aufgeboten. Für
-1. 10. 06 - 54
+
+1. 7. 08 - 61
 
 3
 
@@ -166,11 +156,21 @@ werden zur mündlichen Prüfung in allen drei Fächern aufgeboten. Für
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
+Entscheid ohne
+Erfahrungsnote
+
+§ 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht
+berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis.
+Ein Mittel der schriftlichen Prüfung von mindestens 3,87 berechtigt zur
+Aufnahme; ein Mittel von weniger als 3,37 bedeutet Abweisung.
+Prüflinge mit Ergebnissen von mindestens 3,37, aber weniger als 3,87,
+werden zur mündlichen Prüfung in allen drei Fächern aufgeboten. Für
 die Aufnahme müssen sie einen Gesamtdurchschnitt von mindestens
 3,87 erreichen.
 2 Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht
 bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen,
 sofern sie eine Doppelanmeldung eingereicht haben.
+
 Übertritt aus
 Mittelschulen
 
@@ -199,25 +199,21 @@ bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Prob
 3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
 Probezeit nur im unmittelbar folgenden Schuljahr.
 
-C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
-des Schuljahres
-Voraussetzungen
-
-§ 17. 1 Schüler, die in eine höhere Klasse oder nach Beginn des
-Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine
-entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
-Jahr vor dem Diplomabschluss erfolgen.
-
 4
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
 
+C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
+des Schuljahres
+§ 17. 1 Schüler, die in eine höhere Klasse oder nach Beginn des VorausSchuljahres in die 1. Klasse eintreten wollen, müssen sich über eine setzungen
+entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
+Jahr vor dem Diplomabschluss erfolgen.
 2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
 verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
-Mittelschule verweigert werden. Der Präsident der Aufsichtskommission/Schulkommission4 entscheidet darüber auf Antrag der Schulleitung.
-
+Mittelschule verweigert werden. Der Präsident der Schulkommission6
+entscheidet darüber auf Antrag der Schulleitung.
 § 18. 1 Schüler aus eidgenössisch anerkannten Handelsmittel- Aufnahmeschulen werden mit dem gleichen Promotionsstand prüfungsfrei über- bedingungen
 nommen, sofern der Schulwechsel durch einen Wohnortswechsel der
 Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den
@@ -239,34 +235,27 @@ schaftlich-recht§ 16.
 liches Profil4/
 Handelsmittelschule
 
-E. Besondere Bestimmungen
-§ 22. Schulleitung oder zuständige Konvente können bei ihren Freie Würdigung
-Entscheiden über die Aufnahme besonderen Umständen angemessen
-Rechnung tragen.
-
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 5
 
 413.250.5
-Hospitanten
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
+E. Besondere Bestimmungen
+Freie Würdigung
+
+§ 22. Schulleitung oder zuständige Konvente können bei ihren
+Entscheiden über die Aufnahme besonderen Umständen angemessen
+Rechnung tragen.
+
+Hospitanten
+
 § 23. Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen, Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
-F. Rechtsmittel
-§ 24.4 1 Der Rekurs ist zulässig
-gegen Aufnahmeentscheide gemäss den Abschnitten, B, C, D und
-E bei der Aufsichtskommission/Schulkommission,
-gegen den Entscheid des Präsidenten der Aufsichtskommission/
-Schulkommission gemäss § 17 Abs. 2 bei der Schulrekurskommission.
-2 Das Rekursrecht steht dem Inhaber der elterlichen Gewalt zu.
-
-Rekursrecht
-
-–
-–
+F. . . .7
+§ 24.7
 
 G. Schlussbestimmung
 Gültigkeit
@@ -283,6 +272,11 @@ Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
 4 Fassung gemäss ERB vom 29. Juni 1999. In Kraft seit 1. Januar 2000.
 5 Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 306; ABl 2006, 1060). In Kraft
 seit 21. August 2006.
+6 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). In Kraft
+seit 1. Mai 2008.
+7 Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). In
+Kraft seit 1. Mai 2008.
+8 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
 2
 
 6
