@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20080401-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 1° aprile 2008)
+del 14 marzo 2008 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -911,7 +911,7 @@ Art. 13b
 
 14
 
-RS 730.05. Le modifiche qui appresso sono inserite nell'O menzionata.
+RS 730.05. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 15
 
@@ -938,66 +938,16 @@ o.
 Impianto ibrido: impianto che sfrutta più vettori di energia rinnovabile per la
 produzione di energia elettrica.
 
-Art. 1d
-
-Garanzia di origine
-
-1 ...16
-2 Chi produce elettricità e la immette in rete ai sensi dell’articolo 7a della legge, o
-
-sulla base di contratti tra produttori e gestori di rete nel quadro delle quantità aggiuntive di cui all’articolo 7b capoverso 1 della legge, deve far rilevare da un organismo
-di rilascio l’elettricità immessa in rete.
-3 Gli organismi di rilascio emettono una garanzia di origine in particolare per quanto
-
-riguarda:
-a.
-
-la quantità di elettricità prodotta;
-
-b.
-
-i vettori energetici impiegati per la produzione di elettricità;
-
-c.
-
-il periodo e il luogo di produzione.
-
-4 Le garanzie di origine per l’elettricità generata a partire da energie rinnovabili ai
-
-sensi dell’articolo 7a della legge non possono essere negoziate a titolo commerciale
-né trasmesse.
-5 ...17
-6 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
-
-cazioni (Dipartimento) può disciplinare i dettagli delle esigenze poste alla garanzia
-di origine. Può stabilire esigenze supplementari per parificare la garanzia di origine
-alle norme internazionali.
-7 La garanzia di origine può essere utilizzata per adempiere l’obbligo d’informa-
-
-zione di cui all’articolo 1b.
-
-15
-16
-17
-
-16
-
-RS 730.01
-Le modifiche qui appresso sono inserite nell'O menzionata.
-Le modifiche qui appresso sono inserite nell'O menzionata.
-
-Approvvigionamento elettrico. O
-
+Art. 1d16
+...
 Art. 1f
-
-734.71
 
 Obbligo di notifica
 
 1 L’organismo di rilascio deve notificare tempestivamente al responsabile del gruppo
 
 di bilancio per le energie rinnovabili di cui all’articolo 24 capoverso 1
-dell’ordinanza del 14 marzo 200818 sull’approvvigionamento elettrico (OAEl) la
+dell’ordinanza del 14 marzo 200817 sull’approvvigionamento elettrico (OAEl) la
 registrazione degli impianti di produttori di energia ai sensi dell’articolo 7a della
 legge.
 2 Per gli impianti di produttori di elettricità ai sensi dell’articolo 7a della legge che,
@@ -1018,6 +968,20 @@ Rendiconto
 
 L’organismo di rilascio presenta ogni tre mesi un rendiconto all’Ufficio federale in
 particolare sulle quantità di elettricità da esso rilevate ai sensi dell’articolo 1d capoverso 2, suddivise per tecnologia di produzione, categoria e classe di potenza.
+
+15
+16
+17
+
+16
+
+RS 730.01
+Il testo dell'art. 1d è inserito nell'O menzionata.
+RS 734.71
+
+Approvvigionamento elettrico. O
+
+734.71
 
 Capitolo 2:
 Condizioni di raccordo per le energie fossili e rinnovabili ai sensi
@@ -1045,18 +1009,8 @@ a raccordare gli impianti dei produttori secondo l’articolo 7 della legge al p
 immissione più conveniente dal punto di vista tecnico ed economico e in modo tale
 da assicurare l’immissione e il prelievo di energia. I costi per la costruzione delle
 linee di raccordo necessarie fino al punto di immissione nonché i costi di trasformazione eventualmente necessari sono a carico del produttore. Per il rimborso delle
-18
-
-RS 734.71
-
-17
-
-734.71
-
-Energia
-
 spese relative al necessario potenziamento della rete è applicabile l’articolo 22
-capoverso 3 OAEl19.
+capoverso 3 OAEl18.
 Art. 2a
 
 Elettricità prodotta regolarmente e sfruttamento del calore prodotto
@@ -1084,7 +1038,17 @@ azionati da energie rinnovabili sono definite nelle appendici 1.4 e 1.5.
 4 Come sistema complessivo, un impianto ibrido deve soddisfare le esigenze minime
 
 più severe fissate nelle appendici 1.4 e 1.5 per i vettori energetici utilizzati.
+
+18
+
+RS 734.71
+
+17
+
+734.71
 Art. 2b
+
+Energia
 
 Prezzi d’acquisto orientati al mercato
 
@@ -1096,431 +1060,46 @@ Centrali idroelettriche
 
 Il limite di potenza di 10 MW previsto per le centrali idroelettriche dall’articolo 7
 capoverso 1 della legge si riferisce alla potenza lorda. Per il calcolo è applicabile
-l’articolo 51 della legge del 22 dicembre 191620 sulle forze idriche.
+l’articolo 51 della legge del 22 dicembre 191619 sulle forze idriche.
 
-Capitolo 2a:
-Condizioni di raccordo per l’energia generata a partire da energie
-rinnovabili ai sensi dell’articolo 7a della legge
-Sezione 1:
-Disposizioni generali, impianti ampliati o rinnovati in misura
-considerevole
+Capitolo 2a: 20 ...
+Sezione 1: ...
 Art. 3
+...
+Art. 3a
+...
 
-Disposizioni generali
+Sezione 2: ...
+Art. 3b−3i
+...
 
-Le esigenze generali di cui all’articolo 2 e la definizione del limite di potenza per le
-centrali idroelettriche di cui all’articolo 2c si applicano per analogia anche alle
+Sezione 3: ...
+Art. 3j e 3k
+...
+
+Sezione 4: ...
+Art. 3l−3o
+...
+
 19
 20
 
 18
 
-RS 734.71
 RS 721.80
+Il testo del Cap. 2a è introdotto nell'O menzionata.
 
 Approvvigionamento elettrico. O
 
 734.71
 
-condizioni di raccordo per l’elettricità generata a partire da energie rinnovabili ai
-sensi dell’articolo 7a della legge.
-Art. 3a
-
-Impianti ampliati o rinnovati in misura considerevole
-
-Un impianto è considerato ampliato o rinnovato in misura considerevole:
-a.
-
-se i nuovi investimenti corrispondono almeno al 50 per cento degli investimenti necessari per la realizzazione di un nuovo impianto, se, previa deduzione delle limitazioni determinate dalle condizioni imposte dalle autorità,
-viene prodotta almeno altrettanta elettricità e se sono trascorsi i due terzi del
-periodo di ammortamento in base alle appendici 1.1–1.5; sono computabili
-gli investimenti degli ultimi cinque anni a contare dalla messa in esercizio;
-oppure
-
-b.
-
-se la produzione di elettricità secondo le esigenze definite alle appendici 1.1–1.5 viene aumentata.
-
-Sezione 2:
-Rimunerazione, plusvalore ecologico, quantità aggiuntive, procedura
-Art. 3b
-
-Prezzi di costo di impianti di riferimento
-
-1 Il calcolo dei prezzi di costo e delle rimunerazioni si basa sugli impianti di riferi-
-
-mento definiti nelle appendici 1.1–1.5.
-2 Viene rimunerata l’elettricità misurata nel punto di immissione, rilevata dall’orga-
-
-nismo di rilascio.
-3 L’anno di costruzione è l’anno dell’effettiva messa in esercizio dell’impianto.
-4 La tecnologia più efficiente è quella che oltre alla massima efficienza tiene conto
-
-nel migliore dei modi anche dell’utilizzazione sostenibile delle materie prime per la
-produzione dell’energia.
-5 Per gli impianti ibridi, la rimunerazione si calcola in base ai prezzi dei vettori
-energetici impiegati, ponderati proporzionalmente ai rispettivi contenuti energetici.
-
-Art. 3c
-
-Trasferimento delle garanzie di origine, indennizzo del plusvalore
-ecologico
-
-1 I produttori di energia ai sensi dell’articolo 7a della legge devono trasferire ai
-
-responsabili del gruppo di bilancio per le energie rinnovabili le garanzie di origine
-registrate.
-2 Il plusvalore ecologico è indennizzato con la rimunerazione.
-
-Art. 3d
-
-Riduzione annua e durata della rimunerazione
-
-1 La riduzione annua della rimunerazione per i nuovi impianti si calcola in base alle
-
-appendici 1.1–1.5.
-19
-
-734.71
-
-Energia
-
-2 La
-
-durata della rimunerazione si calcola in funzione della durata dell’ammortamento dell’impianto di riferimento in base alle appendici 1.1–1.5.
-Art. 3e
-
-Adeguamento della rimunerazione
-
-1 Al più tardi entro cinque anni dall’entrata in vigore della presente ordinanza, il
-
-Dipartimento adegua il calcolo del prezzo di costo e della rimunerazione in base alle
-appendici 1.1–1.5 prendendo in considerazione, in particolare, l’economicità a lungo
-termine, l’evoluzione delle tecnologie, i prezzi delle fonti di energia primaria,
-l’evoluzione dei canoni per i diritti d’acqua, l’andamento del mercato dei capitali e,
-per gli impianti di cogenerazione, i prezzi dell’energia per il riscaldamento.
-2 La presa in considerazione dell’economicità a lungo termine si riferisce in partico-
-
-lare a correzioni dell’importo della rimunerazione e della riduzione annua sulla base
-delle opportunità di mercato a lungo termine.
-Art. 3f
-
-Quantità aggiuntive periodiche per gli impianti fotovoltaici
-
-1 L’Ufficio
-
-federale stabilisce ogni anno le quantità aggiuntive per gli impianti
-fotovoltaici in modo tale da consentire una progressione continua. A tal fine tiene
-conto dell’evoluzione dei costi, dei supplementi causati dalle quantità aggiuntive e
-del saldo ancora mancante fino al raggiungimento della somma massima dei supplementi conformemente all’articolo 7a capoverso 4 lettera b della legge.
-
-2 Le spese scoperte di cui all’articolo 7a capoverso 4 lettera b della legge consistono
-
-nella differenza fra i prezzi di costo dei nuovi impianti e il prezzo di mercato per
-l’elettricità secondo l’articolo 3j capoverso 2.
-Art. 3g
-
-Procedura di notifica e di decisione presso la società nazionale
-di rete
-
-1 Chi intende costruire un nuovo impianto notifica il proprio progetto alla società
-
-nazionale di rete. La notifica contiene in particolare:
-a.
-
-la documentazione prevista nelle appendici 1.1–1.5;
-
-b.
-
-per i rinnovi e gli ampliamenti di impianti esistenti, le indicazioni di cui
-all’articolo 3a.
-
-2 È considerata data di notifica la data del giorno in cui la notifica completa è conse-
-
-gnata alla Posta svizzera.
-3 La società nazionale di rete esamina se il progetto, sulla base del prezzo di mercato
-
-determinante secondo l’articolo 3j capoverso 2 al momento della decisione, si situa
-entro la progressione ai sensi dell’articolo 7a capoverso 2 lettera d della legge oppure nella somma massima dei supplementi ai sensi dell’articolo 7a capoverso 4 della
-legge. La società nazionale di rete comunica al richiedente il risultato dell’esame
-della richiesta mediante decisione.
-4 Se è prevedibile che la somma delle rimunerazioni raggiunga la quantità aggiuntiva
-o la somma massima dei supplementi, l’Ufficio federale comunica alla società
-nazionale di rete che non è più autorizzata a emettere decisioni.
-
-20
-
-Approvvigionamento elettrico. O
-
-734.71
-
-5
-
-Determinante ai fini della presa in considerazione di un progetto è la data di notifica. Se non tutti i progetti notificati uno stesso giorno possono essere presi in considerazione, la società nazionale di rete prende dapprima in considerazione i progetti
-degli impianti di maggiore potenza.
-
-6 I progetti non presi in considerazione sono inseriti in una lista di attesa sulla base
-della data di notifica.
-7
-
-Se l’Ufficio federale ha stabilito una nuova quantità aggiuntiva o se il prezzo di
-mercato subisce variazioni, la società nazionale di rete prende in considerazione i
-progetti sulla lista di attesa tenendo conto della data di notifica.
-Art. 3h
-
-Obblighi di notifica, messa in esercizio
-
-1 Il richiedente è tenuto a notificare alla società nazionale di rete, entro i termini
-
-indicati nelle appendici 1.1–1.5, lo stato di avanzamento del progetto.
-2 Il richiedente è tenuto a mettere in esercizio l’impianto entro i termini indicati nelle
-
-appendici 1.1–1.5 e a notificare alla società nazionale di rete che l’impianto è stato
-messo in esercizio e che è stato rilevato dall’organismo di rilascio.
-3 La società nazionale di rete comunica al richiedente il tasso di rimunerazione.
-4 Se il richiedente non rispetta i termini di cui ai capoversi 1 e 2 o se l’impianto, al
-momento della messa in esercizio, non corrisponde a quanto indicato nella notifica,
-il carattere vincolante della decisione decade; la società nazionale di rete revoca la
-decisione. Sono eccettuati i casi in cui le ragioni non sono imputabili al richiedente.
-La società nazionale di rete proroga il termine dietro richiesta.
-5
-
-Se trasferisce l’impianto a un nuovo titolare, il richiedente comunica immediatamente tale trasferimento alla società nazionale di rete. In caso di mancata comunicazione, la rimunerazione viene versata al titolare precedente.
-Art. 3i
-
-Notifica del progetto al gestore di rete
-
-I richiedenti di impianti nuovi secondo l’articolo 7a della legge sono tenuti a notificare il loro progetto ai propri gestori di rete al più tardi in concomitanza con la
-notifica di cui all’articolo 3g capoverso 1. I gestori di rete comunicano ai richiedenti,
-entro 30 giorni, se vi sono, o entro quanto tempo si presume che vi siano, le condizioni tecniche per consentire l’immissione in rete dell’elettricità prodotta con i nuovi
-impianti.
-
-Sezione 3: Supplemento per il ritiro di elettricità
-Art. 3j
-
-Fissazione, prelievo e pagamento del supplemento
-
-1 L’Ufficio federale fissa ogni anno anticipatamente:
-
-a.
-
-il supplemento sui costi di trasporto delle reti ad alta tensione per i costi non
-coperti di cui all’articolo 15b capoverso 1 lettera a della legge. A tal fine,
-tiene conto della quota che presumibilmente non sarà coperta dai prezzi di
-21
-
-734.71
-
-Energia
-
-mercato della rimunerazione dovuta al produttore in base agli articoli 7a
-e 28a della legge e dei costi di esecuzione;
-b.
-
-la ripartizione dei supplementi di cui all’articolo 15b capoverso 4 della legge
-sui costi di cui all’articolo 15b capoverso 1 lettere b e c della legge, sui costi
-di cui all’articolo 28a della legge e sui costi di esecuzione.
-
-2 Il prezzo di mercato corrisponde alla media, ponderata sulle quantità, del corso
-
-giornaliero (prezzo spot) dell’elettricità nelle contrattazioni di borsa nell’area di
-mercato Svizzera. Esso è fissato e pubblicato trimestralmente dall’Ufficio federale,
-per il trimestre corrente, sulla base dei dati del trimestre precedente.
-3 La società nazionale di rete preleva il supplemento almeno trimestralmente presso i
-
-gestori di rete.
-4 Il responsabile del gruppo di bilancio per le energie rinnovabili versa trimestral-
-
-mente la rimunerazione ai produttori, indipendentemente dalla loro potenza allacciata. Se le risorse finanziarie del Fondo di cui all’articolo 3k e quelle derivanti dal
-versamento del prezzo di mercato da parte dei gruppi di bilancio non sono sufficienti
-per il pagamento delle rimunerazioni dovute, nel corso dell’anno ha luogo un pagamento pro rata. Il saldo è versato nel corso dell’anno successivo.
-5
-
-Se l’entità della rimunerazione non corrisponde alla produzione effettiva o alle
-esigenze di cui alle appendici 1.1–1.5, viene chiesto al produttore il rimborso dell’importo corrispondente oppure tale importo è detratto dalla somma dovuta nel
-periodo di pagamento successivo.
-Art. 3k
-
-Fondo alimentato dai supplementi
-
-1 La società nazionale di rete tiene un conto separato per i supplementi.
-2 Le risorse finanziarie disponibili nel Fondo devono essere remunerate a un tasso
-
-d’interesse praticato comunemente sul mercato per gli investimenti esenti da rischio.
-
-Sezione 4: Limitazione del supplemento per i grandi consumatori
-Art. 3l
-
-Domanda di rimborso
-
-1 I consumatori finali i cui costi dell’elettricità superano il 10 per cento del plusvalo-
-
-re lordo (grandi consumatori) possono presentare una domanda di rimborso per la
-parte dei supplementi che supera il 3 per cento dei costi dell’elettricità.
-2 La domanda contiene almeno le indicazioni seguenti:
-
-a.
-
-21
-
-22
-
-l’ammontare del plusvalore lordo sulla base del conto annuale dell’ultimo
-anno contabile completo; il conto annuale deve essere allestito secondo i
-principi delle raccomandazioni Swiss GAAP FER21 oppure secondo standard di contabilità internazionali riconosciuti;
-
-Del 1° gen. 2007; le raccomandazioni possono essere richieste a: Verlag SKV,
-Hans Huber-Strasse 4, Casella postale 687, 8027 Zurigo; verlagskv@kvschweiz.ch.
-
-Approvvigionamento elettrico. O
-
-734.71
-
-b.
-
-l’attestazione da parte di un perito revisore autorizzato che il plusvalore lordo è stato calcolato correttamente; questa attestazione può essere allestita nel
-quadro della revisione del conto annuale;
-
-c.
-
-i giustificativi relativi ai costi dell’elettricità indicati nel conto annuale
-dell’ultimo anno contabile completo;
-
-d.
-
-la quantità di elettricità acquistata nel medesimo periodo e il supplemento
-pagato ai sensi dell’articolo 15b capoverso 3 della legge.
-
-3 I grandi consumatori che non rientrano nei criteri che impongono l’obbligo di
-
-revisione ordinaria ai sensi dell’articolo 727 capoverso 1 numero 1 del Codice delle
-obbligazioni22 possono calcolare il plusvalore lordo sulla base delle dichiarazioni
-per l’imposta sul valore aggiunto dell’ultimo anno contabile completo.
-L’attestazione da parte di un perito revisore abilitato non è necessaria.
-4 La
-
-domanda di rimborso deve essere presentata all’Ufficio federale entro il
-30 giugno dell’anno successivo.
-Art. 3m
-
-Plusvalore lordo, costi dell’elettricità
-
-1 Il plusvalore lordo è il valore aggiunto conferito a beni e servizi dal processo di
-
-produzione e di fornitura dei servizi, dedotte tutte le prestazioni preliminari; gli
-ammortamenti e i costi di finanziamento non fanno parte delle prestazioni preliminari.
-2 Per determinate società e filiali di società estere, il plusvalore lordo è fissato sulla
-
-base del conto individuale.
-3 Se
-
-le società e le filiali di società estere costituiscono un’unità economica e
-dispongono di un conto consolidato limitato alla Svizzera, quest’ultimo è determinante ai fini del calcolo del plusvalore.
-
-4 I costi dell’elettricità sono i costi fatturati ai grandi consumatori per l’utilizzo della
-
-rete, la fornitura di energia elettrica e tasse e prestazioni a favore degli enti pubblici,
-senza il supplemento di cui all’articolo 15b capoverso 3 della legge e senza
-l’imposta sul valore aggiunto.
-Art. 3n
-
-Caso di rigore
-
-I consumatori finali i cui costi dell’elettricità ammontano almeno all’8 per cento del
-plusvalore lordo sono equiparati ai grandi consumatori se dimostrano:
-
-22
-
-a
-
-di essere esposti alla concorrenza; e
-
-b
-
-di subire uno svantaggio dovuto alla localizzazione rispetto ai concorrenti
-diretti in Svizzera, il cui supplemento è limitato, oppure rispetto ai concorrenti esteri; nel caso dei concorrenti esteri, i consumatori finali devono dimostrare lo svantaggio dovuto alla localizzazione sulla base di un confronto
-tra prezzi di riferimento dell’energia elettrica.
-
-RS 220
-
-23
-
-734.71
-
-Energia
-
-Art. 3o
-
-Conteggio e interessi
-
-Se l'Ufficio federale accoglie la domanda di rimborso, la società nazionale di rete
-effettua un conteggio dei supplementi pagati in eccesso. A partire dal termine dell’anno d’esercizio, questi sono remunerati a un tasso d’interesse praticato comunemente sul mercato per gli investimenti esenti da rischio.
-
-Sezione 5: Obblighi di notifica, rendiconto
-Art. 3p
-
-Obblighi di notifica
-
-Il responsabile del gruppo di bilancio per le energie rinnovabili deve notificare
-trimestralmente alla società nazionale di rete segnatamente le quantità di elettricità e
-le rimunerazioni da pagare ai produttori, suddivise per tecnologia di produzione,
-categoria e classe di potenza.
-Art. 3q
-
-Rendiconto
-
-La società nazionale di rete riferisce trimestralmente all’Ufficio federale su:
-a.
-
-l’amministrazione del Fondo di cui all’articolo 3k;
-
-b.
-
-i dati di cui all’articolo 3p;
-
-c.
-
-i costi di esecuzione.
-
-Sezione 6: Gare pubbliche
-Art. 4
-
-Bandi di gara
-
-1 L’Ufficio federale indice ogni anno gare pubbliche per la realizzazione di misure
-
-di efficienza temporanee cui partecipano istituzioni private o pubbliche responsabili
-di programmi di efficienza.
-2 Le misure di efficienza devono mirare a ridurre, vegliando al miglior rapporto
-
-possibile tra costi e benefici, il consumo di elettricità degli edifici, dei veicoli, degli
-apparecchi o delle imprese dell’economia e dei servizi e a raggiungere il più rapidamente possibile la maturità di mercato per le nuove tecnologie.
-3 L’Ufficio federale può far capo ai Cantoni o a organizzazioni private ai fini dell’at-
-
-tuazione.
-Art. 5
-
-Fissazione del supplemento per il finanziamento dei costi di cui
-all’articolo 15b capoverso 1 lettera b della legge
-
-1 L’Ufficio federale fissa ogni anno anticipatamente il supplemento sui costi di
-
-trasporto delle reti ad alta tensione destinato al finanziamento dei costi di cui
-all’articolo 15b capoverso 1 lettera b della legge. A tal fine, tiene conto dei probabili
-costi relativi ai contributi per i progetti e dei costi di esecuzione.
-24
-
-Approvvigionamento elettrico. O
-
-734.71
-
-2 La società nazionale di rete riscuote almeno trimestralmente il supplemento presso
-
-i gestori di rete.
-3 Essa tiene un conto separato per i supplementi. Le risorse finanziarie disponibili
-
-sul conto devono essere remunerate a un tasso d’interesse praticato comunemente
-sul mercato per gli investimenti esenti da rischio.
+Sezione 5: ...
+Art. 3p e 3q
+...
+
+Sezione 6: ...
+Art. 4 e 5
+...
 Art. 5a–5c
 Abrogati
 
@@ -1536,7 +1115,7 @@ dell’immissione).
 
 alla società nazionale di rete al più tardi tre mesi prima della fine di un anno civile.
 La società nazionale di rete comunica ai produttori la sua decisione al più tardi due
-mesi prima della fine dell'anno civile. Per il resto, la procedura è retta per analogia
+mesi prima della fine dell’anno civile. Per il resto, la procedura è retta per analogia
 dagli articoli 3g e 3h capoverso 3.
 3 I produttori secondo l’articolo 7a della legge possono uscire dal modello dell’im-
 
@@ -1548,6 +1127,13 @@ prima della fine dell’anno civile.
 
 La rimunerazione dovuta per gli impianti dei produttori di cui al capoverso 1 si
 basa sul prezzo di costo valido nell’anno di costruzione.
+
+19
+
+734.71
+
+Energia
+
 Titolo prima dell’art. 6a
 
 Capitolo 2c: Commissione
@@ -1559,13 +1145,6 @@ derazione, dei Cantoni, dell’economia energetica e dei produttori.
 
 di raccordo di cui agli articoli 7, 7a e 28a della legge. Il Dipartimento disciplina i
 dettagli.
-
-25
-
-734.71
-
-Energia
-
 Titolo prima dell’art. 11a
 
 Capitolo 3a: Edifici
@@ -1601,8 +1180,11 @@ Art. 12 cpv. 2
 
 federale elabora gli strumenti di esecuzione della legge e della presente ordinanza,
 segnatamente raccomandazioni:
+20
 
-26
+Approvvigionamento elettrico. O
+
+734.71
 
 a.
 
@@ -1614,68 +1196,13 @@ b.
 sulla determinazione delle condizioni di raccordo dei produttori di energia
 secondo gli articoli 7, 7a e 28a della legge.
 
-Approvvigionamento elettrico. O
-
-734.71
-
 Titolo prima dell’art. 17a
 
-Sezione 2a: Garanzie contro i rischi
-Art. 17a
-
-Principio
-
-1 Le fideiussioni a titolo di garanzia contro i rischi per gli impianti per lo sfruttamen-
-
-to della geotermia possono essere concesse se gli impianti soddisfano le esigenze
-indicate nell’appendice 1.6.
-2 La società nazionale di rete versa la fideiussione se i sondaggi e le prove di cui
-
-all’appendice 1.6 vengono valutati come successo parziale o come insuccesso.
-3 L’Ufficio federale è incaricato di definire esigenze minime specifiche mediante
-
-direttive.
-Art. 17b
-
-Procedura, obblighi di notifica
-
-1 Per ottenere una fideiussione a titolo di garanzia contro i rischi, il richiedente deve
-
-presentare una domanda alla società nazionale di rete.
-2 L’Ufficio federale incarica un gruppo di esperti di allestire una perizia in merito
-
-alla domanda, all’attenzione della società nazionale di rete, e di seguire il progetto.
-Per adempiere i suoi compiti, il gruppo di esperti può far intervenire altri specialisti.
-3 I requisiti della domanda, la procedura e i compiti del gruppo di esperti sono defi-
-
-niti nell’appendice 1.6.
-4 La società nazionale di rete notifica tempestivamente all’Ufficio federale le do-
-
-mande di concessione di una fideiussione a titolo di garanzia contro i rischi, gli
-obblighi e le perdite risultanti dalle fideiussioni e gli impianti realizzati.
-Art. 17c
-
-Supplemento per le perdite derivanti dalle fideiussioni
-
-1 L’Ufficio federale fissa ogni anno anticipatamente il supplemento sui costi di
-
-trasporto delle reti ad alta tensione per le perdite risultanti dalle fideiussioni ai sensi
-dell’articolo 15b capoverso 1 lettera c della legge. A tal fine, tiene conto degli impianti previsti e realizzati per lo sfruttamento della geotermia e dei costi di esecuzione.
-2 La società nazionale di rete riscuote almeno trimestralmente il supplemento presso
-
-i gestori di rete.
-3 Essa tiene un conto separato per i supplementi. Le risorse finanziarie disponibili
-
-sul conto devono essere remunerate a un tasso d’interesse praticato comunemente
-sul mercato per gli investimenti esenti da rischio.
+Sezione 2a:21 ...
+Art. 17a - 17c
+...
 Art. 21 cpv. 1
 1 I Cantoni eseguono l’articolo 11a con il sostegno dell’Ufficio federale.
-
-27
-
-734.71
-
-Energia
 
 Art. 22 cpv. 1 e 2
 1 L’Ufficio federale controlla se l’etichettatura dell’elettricità, il calcolo, la compen-
@@ -1699,6 +1226,16 @@ Art. 26 cpv. 1
 Abrogato
 Art. 28 lett. e–g
 È punito secondo l’articolo 28 LEne chiunque, intenzionalmente o per negligenza:
+21
+
+Il testo della Sez. 2a è inserito nell'O menzionata.
+
+21
+
+734.71
+
+Energia
+
 e.
 
 viola le prescrizioni relative alla garanzia di origine (art. 1d);
@@ -1718,62 +1255,8 @@ Modifica delle appendici 1.1–1.6
 
 Il Dipartimento può adeguare le appendici 1.1–1.6 all’evoluzione della tecnica e
 dell’economia.
-Art. 29
-
-Disposizioni transitorie della modifica del 14 marzo 2008
-
-1 Per quanto concerne i contratti esistenti ai sensi dell’articolo 28a capoverso 1 della
-
-legge, si applicano per analogia gli articoli 1 lettere a–f e h, 2–5 e 5a capoverso 1
-dell’ordinanza sull’energia nella versione del 7 dicembre 199823 e gli articoli 1d
-capoversi 2, 6 e 7, 1g, 3b capoverso 2, 3k e 3q della presente ordinanza.
-23
-
-28
-
-RU 1999 207
-
-Approvvigionamento elettrico. O
-
-734.71
-
-2 La società nazionale di rete paga trimestralmente ai gestori di rete, per gli impianti
-
-di cui all’articolo 28a capoverso 1 della legge, i costi supplementari di cui
-all’articolo 5a capoverso 1 dell’ordinanza sull’energia nella versione del 7 dicembre
-1998 secondo le raccomandazioni dell’Ufficio federale di cui all’articolo 12 capoverso 2 della presente ordinanza. Se le risorse finanziarie del Fondo di cui
-all’articolo 3k della presente ordinanza non sono sufficienti per il pagamento dei
-costi supplementari, nel corso dell’anno ha luogo un pagamento pro rata. Il saldo è
-versato nel corso dell’anno successivo.
-3 Per quanto riguarda gli impianti con contratti esistenti ai sensi dell’articolo 2
-capoverso 1 dell’ordinanza sull’energia nella versione del 7 dicembre 1998,
-messi in esercizio dopo il 31 dicembre 2005, si applicano le disposizioni
-degli articoli 3–3q e dell’articolo 6 della presente ordinanza.
-4 Il 1° maggio 2008, l’Ufficio federale fissa per il 2008 le seguenti quantità aggiun-
-
-tive per impianti fotovoltaici:
-a.
-
-una quantità aggiuntiva per gli impianti per i quali sono disponibili, al
-1° maggio 2008, i dati richiesti per la notifica dell’impianto e la notifica dello stato di avanzamento del progetto;
-
-b.
-
-una quantità aggiuntiva per gli impianti per i quali si presume che possa
-essere emessa una decisione positiva entro il 31 dicembre 2008.
-
-5
-
-L’Ufficio federale fissa il supplemento sui costi di trasporto delle reti ad alta tensione secondo l’articolo 3j capoverso 1, l’articolo 5 capoverso 1 e l’articolo 17c
-capoverso 1 per la prima volta nel primo semestre del 2008.
-
-6 La Commissione dell’energia elettrica di cui all’articolo 21 della legge del
-23 marzo 200724 sull’approvvigionamento elettrico decide in merito a controversie
-relative alle condizioni di raccordo per gli impianti di produzione di energia e ai
-supplementi sui costi di trasporto secondo l’articolo 7 della legge nella versione del
-26 giugno 1998, sulle quali al 1° gennaio 2009 non è stata pronunciata ancora alcuna
-sentenza di primo grado di un’autorità cantonale.
-
+Art. 2922
+...
 Art. 30 lett. c
 Sono abrogate:
 c.
@@ -1783,28 +1266,21 @@ l’appendice 3.3 il 31 dicembre 2008.
 Appendici
 1 Le appendici 1.1 e 1.2 sono ora numerate come appendice 2.1 e appendice 2.2.
 
-L’appendice 2.1 è modificata secondo la versione annessa.25
-2 L'appendice 3.6 è modificata (concerne solo il testo francese) e l'appendice 4 è
+L’appendice 2.1 è modificata secondo la versione annessa.23
+2 L’appendice 3.6 è modificata (concerne solo il testo francese) e l’appendice 4 è
 
 sostituita dalla versione annessa.
-
-24
-25
-
-RS 734.7
-Le modifiche di cui all'appendice 2.1 sono inserite nell'O menzionata.
-
-29
-
-734.71
-
-Energia
-
 3 Alla presente ordinanza sono aggiunte le appendici 1.1–1.6 e 2.3 secondo la ver-
 
 sione annessa.
 
-30
+22
+23
+
+22
+
+Il testo dell'art. 29 è inserito nell'O menzionata.
+Il testo dell’appendice 2.1 è inserito nell’O menzionata.
 
 734.71
 
@@ -1854,7 +1330,7 @@ Calcolo della rimunerazione
 La rimunerazione è composta di una rimunerazione di base e di bonus.
 Possono essere applicabili diversi bonus.
 
-31
+23
 
 734.71
 3.2
@@ -1863,7 +1339,7 @@ Possono essere applicabili diversi bonus.
 
 3.4
 
-32
+24
 
 Energia
 
@@ -2002,7 +1478,7 @@ I periodi di ammortamento e di rimunerazione hanno una durata di 25 anni.
 Il periodo di rimunerazione inizia dopo la messa in esercizio dell’impianto e
 termina il 31 dicembre successivo alla fine del periodo di ammortamento.
 
-33
+25
 
 734.71
 
@@ -2049,7 +1525,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-34
+26
 
 734.71
 
@@ -2099,7 +1575,7 @@ Impianti integrati in un edificio e adibiti a una duplice funzione. Esempi:
 moduli fotovoltaici inseriti al posto delle tegole o di elementi della facciata,
 moduli integrati in pareti insonorizzanti.
 
-35
+27
 
 734.71
 
@@ -2188,7 +1664,7 @@ c. produzione annua prevista;
 d. consenso dei proprietari fondiari;
 e. data di messa in esercizio prevista;
 
-36
+28
 
 Approvvigionamento elettrico. O
 
@@ -2220,7 +1696,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-37
+29
 
 734.71
 
@@ -2283,7 +1759,7 @@ a. se il reddito effettivo raggiunge o supera il 150 per cento del reddito di
 riferimento, la rimunerazione viene subito ridotta a 17 cent./kWh fino
 alla fine del periodo di rimunerazione;
 
-38
+30
 
 Approvvigionamento elettrico. O
 
@@ -2342,7 +1818,7 @@ La notifica dello stato di avanzamento del progetto deve essere presentata al
 più tardi due anni dopo la notifica del progetto e deve contenere almeno le
 seguenti indicazioni:
 
-39
+31
 
 734.71
 
@@ -2374,7 +1850,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-40
+32
 
 734.71
 
@@ -2442,7 +1918,7 @@ sensi dell’articolo 3a lettera b se rispetto alla media degli ultimi due anni
 d’esercizio completi antecedenti il 1° gennaio 2006 aumenta la produzione
 di elettricità almeno del 25 per cento.
 
-41
+33
 
 734.71
 
@@ -2512,7 +1988,7 @@ seguenti indicazioni:
 a. licenza di costruzione;
 b. parere del gestore di rete in merito alla notifica di cui all’articolo 3i;
 
-42
+34
 
 Approvvigionamento elettrico. O
 
@@ -2537,7 +2013,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-43
+35
 
 734.71
 
@@ -2574,7 +2050,7 @@ Definizione degli impianti
 Impianti di incenerimento dei rifiuti
 Impianti per termovalorizzazione di rifiuti urbani che provengono dalle
 economie domestiche, dall’artigianato e dall’industria ai sensi dell’articolo 3
-capoverso 1 dell’ordinanza tecnica del 10 dicembre 199026 sui rifiuti
+capoverso 1 dell’ordinanza tecnica del 10 dicembre 199024 sui rifiuti
 (OTR).
 
 2.2
@@ -2599,9 +2075,9 @@ a. il ritiro e il pretrattamento di combustibile o substrato;
 b. un primo stadio di conversione (conversione della biomassa in un prodotto intermedio mediante procedimenti termochimici, fisico-chimici o
 biologici);
 
-26
+24
 
-44
+36
 
 RS 814.600
 
@@ -2675,7 +2151,7 @@ per un anno civile il coefficiente di sfruttamento energetico globale minimo.
 I coefficienti di sfruttamento vengono sempre definiti su un anno civile
 completo.
 
-45
+37
 
 734.71
 
@@ -2734,7 +2210,7 @@ l’impianto riceve pro rata la rimunerazione prevista per gli altri impianti a
 biomassa per l’elettricità prodotta a partire da questo legno, sempre che siano soddisfatte le esigenze minime per i cicli del vapore definite per gli altri
 impianti a biomassa.
 
-46
+38
 
 Approvvigionamento elettrico. O
 
@@ -2789,7 +2265,7 @@ sensi dell’articolo 3a lettera b, se rispetto alla media degli ultimi due anni
 d’esercizio completi antecedenti il 1° gennaio 2006, aumenta il proprio coefficiente di sfruttamento elettrico almeno del 25 per cento, con coefficiente di
 sfruttamento del calore almeno pari.
 
-47
+39
 
 734.71
 4.2
@@ -2863,7 +2339,7 @@ sensi dell’articolo 3a lettera b, se rispetto alla media degli ultimi due anni
 d’esercizio completi antecedenti il 1° gennaio 2006, aumenta la produzione
 di elettricità almeno del 25 per cento.
 
-48
+40
 
 734.71
 
@@ -2908,7 +2384,7 @@ Potenza elettrica impianto di cogenerazione [kW]
 1400
 
 Il valore deve essere raggiunto seguendo le indicazioni del costruttore relative al gas di depurazione e nel rispetto delle esigenze definite all’allegato 2,
-numero 82 dell’ordinanza del 16 dicembre 198527 contro l’inquinamento
+numero 82 dell’ordinanza del 16 dicembre 198525 contro l’inquinamento
 atmosferico (OIAt).
 5.3
 
@@ -2930,11 +2406,11 @@ rimunerazione in cent./kWh = 60.673 x-0.2853 (x = potenza elettrica della
 centrale termo-elettrica a blocco in kW)
 La rimunerazione massima ammonta a 20 cent./kWh.
 
-27
+25
 
 RS 814.318.142.1
 
-49
+41
 
 734.71
 
@@ -2992,7 +2468,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-50
+42
 
 Approvvigionamento elettrico. O
 
@@ -3047,7 +2523,7 @@ a. Cicli del vapore:
 di sfruttamento energetico globale minimo secondo il diagramma
 seguente:
 
-51
+43
 
 734.71
 
@@ -3113,7 +2589,7 @@ minime.
 
 6.5
 
-52
+44
 
 Calcolo della rimunerazione
 a. La potenza determinate per la fissazione della rimunerazione è la
@@ -3192,7 +2668,7 @@ Per gli altri impianti di cogenerazione ai sensi del numero 6.3 lettera b,
 cogenerazione) di 2 cent./kWh se lo sfruttamento esterno del calore
 supera le esigenze minime almeno del 20 per cento (rispetto alla produzione lorda di calore).
 
-53
+45
 
 734.71
 6.6
@@ -3251,7 +2727,7 @@ b. parere del gestore di rete in merito alla notifica di cui all’articolo 3i;
 c. eventuali modifiche dei dati di cui al numero 6.9.1;
 d. data di messa in esercizio prevista.
 
-54
+46
 
 Approvvigionamento elettrico. O
 
@@ -3271,7 +2747,7 @@ Dati d’esercizio
 Se l’Ufficio federale lo richiede, il gestore dell’impianto deve consentirgli di
 prendere visione dei dati d’esercizio.
 
-55
+47
 
 734.71
 
@@ -3335,7 +2811,7 @@ locali e le relative basi;
 b. le proprietà pronosticate dell’acquifero o del serbatoio e le ricerche su
 cui poggiano tali dati;
 
-56
+48
 
 Approvvigionamento elettrico. O
 
@@ -3390,7 +2866,7 @@ insuccesso, gli può essere concessa una fideiussione e a quanto tale
 fideiussione ammonterebbe in caso di parziale successo o di insuccesso.
 g. La società nazionale di rete trasmette la decisione all’Ufficio federale.
 
-57
+49
 
 734.71
 
@@ -3413,7 +2889,7 @@ della fideiussione da versare.
 
 Il gruppo di esperti può fare capo ad altri specialisti.
 
-58
+50
 
 Approvvigionamento elettrico. O
 
@@ -3423,13 +2899,13 @@ Appendice 2.1
 Esigenze per la commercializzazione di scaldacqua, serbatoi di
 accumulo dell’acqua calda e accumulatori di calore
 L’appendice 2.1 è modificata come segue:
-...28
+...26
 
-28
+26
 
-Le modifiche qui appresso sono inserite nell'O menzionata.
+Le modifiche qui appresso sono inserite nell’O menzionata.
 
-59
+51
 
 734.71
 
@@ -3470,13 +2946,13 @@ rate o esposta (ad es. in quanto pezzo di ricambio), si applica la presente appe
 2
 2.1
 
-29
+27
 
-60
+52
 
 Esigenze per la commercializzazione
 Le lampade di cui al numero 1.1 possono essere commercializzate unicamente se raggiungono almeno la classe di efficienza energetica E in base alla
-Direttiva 98/11/CE della Commissione europea del 27 gennaio 199829 concernente l’etichettatura indicante l’efficienza energetica delle lampade per
+Direttiva 98/11/CE della Commissione europea del 27 gennaio 199827 concernente l’etichettatura indicante l’efficienza energetica delle lampade per
 uso domestico.
 
 GU L 71 del 10.3.1998, pag. 1.
@@ -3492,9 +2968,9 @@ Approvvigionamento elettrico. O
 Le esigenze di cui al numero 2.1 non riguardano:
 a. lampade da utilizzare in un apparecchio il cui scopo principale non è la
 produzione di luce;
-b. lampade ad incandescenza per decorazione30 con una potenza assorbita
+b. lampade ad incandescenza per decorazione28 con una potenza assorbita
 massima di 60 Watt (W); il numero massimo di pezzi per modello e anno è limitato a 10 000;
-c. lampade speciali31 in numero ridotto di pezzi;
+c. lampade speciali29 in numero ridotto di pezzi;
 d. lampade tubolari di ricambio.
 
 2.3
@@ -3527,14 +3003,14 @@ La documentazione tecnica deve contenere le indicazioni seguenti:
 a. una descrizione generale della lampada;
 b. i progetti, disegni e piani di fabbricazione, segnatamente di pezzi, gruppi di montaggio e circuiti;
 
-30
-31
+28
+29
 
 Sono considerate lampade per decorazione le lampade con filamento decorativo visibile,
 le lampade colorate e le lampade con forme decorative.
 Sono considerate lampade speciali ai sensi di questa deroga le lampade per scopi particolari, per le quali, a causa del ridotto numero di pezzi, non vengono offerte lampade secondo il numero 2.1.
 
-61
+53
 
 734.71
 
@@ -3571,8 +3047,8 @@ Indicazione del consumo d’energia ed etichettatura
 7.1
 
 Il consumo di energia e le caratteristiche sono indicati conformemente:
-a. alla Direttiva 92/75/CEE del Consiglio del 22 settembre 199232 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
-b. alla Direttiva 98/11/CE della Commissione del 27 gennaio 199833 che
+a. alla Direttiva 92/75/CEE del Consiglio del 22 settembre 199230 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
+b. alla Direttiva 98/11/CE della Commissione del 27 gennaio 199831 che
 stabilisce le modalità d’applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura indicante l’efficienza energetica delle lampade per uso domestico.
 
 7.2
@@ -3580,10 +3056,10 @@ stabilisce le modalità d’applicazione della direttiva 92/75/CEE del Consiglio
 Chiunque commercializza lampade deve provvedere affinché l’etichetta
 energetica figuri sui modelli d’esposizione di detti apparecchi, sull’imballaggio e sui documenti di vendita (prospetti, istruzioni per l’uso, ecc.).
 
-32
-33
+30
+31
 
-62
+54
 
 GU L 297 del 13.10.1992, pag. 16.
 GU L 45 del 17.2.1994, pag. 1, modificata dalla Direttiva 2003/66/CE (GU L 170 del
@@ -3601,7 +3077,7 @@ Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati
 dal mercato entro il 31 dicembre 2008 al più tardi.
 
-63
+55
 
 734.71
 
@@ -3654,7 +3130,7 @@ a
 b
 c
 
-64
+56
 
 biomassa solida e liquida e biogas
 secondo l’articolo 7a della legge
@@ -3737,7 +3213,7 @@ partire dal 1° luglio.
 
 L’etichettatura si effettua mediante tabella (es.: figura 1). Le dimensioni
 della tabella devono essere di almeno 10 × 7 cm.
-65
+57
 
 734.71
 2.5
@@ -3801,7 +3277,7 @@ Elettricità che beneficia di misure di promozione:
 45% forza idrica, 7% energia solare, 20% energia eolica,
 25% biomassa e scorie da biomassa, 3% geotermia
 
-66
+58
 
 1.0%
 29.0%
@@ -3985,10 +3461,10 @@ dalla Svizzera
 Elettricità che beneficia di misure di promozione: 45% forza idrica, 7% energia solare, 20% energia eolica,
 25% biomassa e scorie da biomassa, 3% geotermia
 
-67
+59
 
 734.71
 
-68
+60
 
 Energia

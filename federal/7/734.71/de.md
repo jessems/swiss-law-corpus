@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20080401-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. April 2008)
+vom 14. März 2008 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 2007 1
@@ -920,7 +920,7 @@ o.
 Hybridanlage: Anlage, welche mehrere erneuerbare Energieträger zur
 Stromproduktion nutzt.
 
-Art. 1d16
+Art. 1d 16
 ...
 Art. 1f
 
@@ -1030,10 +1030,9 @@ SR 734.71; AS 2008 1223
 17
 
 734.71
+Art. 2b
 
 Energie
-
-Art. 2b
 
 Marktorientierte Bezugspreise
 
@@ -1046,418 +1045,46 @@ Die Leistungsgrenze von 10 MW für Wasserkraftwerke nach Artikel 7 Absatz 1 des
 Gesetzes bezieht sich auf die Bruttoleistung. Für deren Berechnung gilt Artikel 51
 des Wasserrechtsgesetzes vom 22. Dezember 191619.
 
-2a. Kapitel:
-Anschlussbedingungen für Elektrizität aus erneuerbaren Energien
-nach Artikel 7a des Gesetzes
-1. Abschnitt:
-Allgemeine Bestimmungen, erheblich erweiterte oder erneuerte
-Anlagen
+2a. Kapitel: 20 ...
+1. Abschnitt: ...
 Art. 3
-
-Allgemeine Bestimmungen
-
-Die allgemeinen Anforderungen nach Artikel 2 und die Definition der Leistungsgrenze für Wasserkraftwerke nach Artikel 2c gelten sinngemäss auch für die Anschlussbedingungen für Elektrizität aus erneuerbaren Energien nach Artikel 7a des
-Gesetzes.
+...
 Art. 3a
+...
 
-Erheblich erweiterte oder erneuerte Anlagen
+2. Abschnitt: ...
+Art. 3b−3i
+...
 
-Als erheblich erweitert oder erneuert gelten Anlagen, bei denen:
+3. Abschnitt: ...
+Art. 3j und 3k
+...
+
+4. Abschnitt: ...
+Art. 3l−3o
+...
 
 19
+20
 
 18
 
-a.
-
-die Neuinvestitionen mindestens 50 Prozent der für eine Neuanlage erforderlichen Investitionen ausmachen, nach Abzug der durch behördliche Auflagen bedingten Produktionseinschränkungen mindestens gleichviel Elektrizität wie bisher erzeugt wird und deren Amortisationsdauer nach den
-Anhängen 1.1–1.5 zu zwei Dritteln abgelaufen ist; anrechenbar sind die Investitionen der letzten fünf Jahre vor Inbetriebnahme; oder
-
-b.
-
-die Elektrizitätserzeugung gemäss den Anforderungen nach den Anhängen 1.1–1.5 gesteigert wird.
-
 SR 721.80
+Der Text von Kap. 2a ist eingefügt in der genannten V.
 
 Stromversorgungsverordnung
 
 734.71
 
-2. Abschnitt:
-Vergütung, ökologischer Mehrwert, Zubaumengen, Verfahren
-Art. 3b
-
-Gestehungskosten von Referenzanlagen
-
-1 Die Berechnung der Gestehungskosten und die Vergütung richten sich nach den in
-
-den Anhängen 1.1–1.5 definierten Referenzanlagen.
-2 Vergütet wird die am Einspeisepunkt gemessene Elektrizität, die von der Ausstel-
-
-lerin erfasst wurde.
-3 Als Erstellungsjahr gilt das Jahr der tatsächlichen Inbetriebnahme der Anlage.
-4 Als effizienteste Technologie gilt diejenige Technologie, die neben der grösstmög-
-
-lichen Effizienz die nachhaltige Nutzung von Rohstoffen zur Energiegewinnung am
-besten berücksichtigt.
-5 Die Vergütung von Hybridanlagen berechnet sich aus den Vergütungen der einge-
-
-setzten Energieträger gewichtet nach deren anteilsmässigen Energieinhalten.
-Art. 3c
-
-Übertragung des Herkunftsnachweises, Abgeltung des ökologischen
-Mehrwerts
-
-1 Die Produzenten von Energie nach Artikel 7a des Gesetzes haben dem Verantwortlichen der Bilanzgruppe für erneuerbare Energien die erfassten Herkunftsnachweise
-zu übertragen.
-2 Der ökologische Mehrwert ist mit der Vergütung abgegolten.
-
-Art. 3d
-
-Jährliche Absenkung und Dauer der Vergütung
-
-1 Die jährliche Absenkung der Vergütung für Neuanlagen richtet sich nach den
-
-Anhängen 1.1–1.5.
-2
-
-Die Dauer der Vergütung richtet sich nach der Amortisationsdauer der betreffenden Referenzanlage nach den Anhängen 1.1–1.5.
-Art. 3e
-
-Anpassung der Vergütung
-
-1 Das Departement passt die Berechnung der Gestehungskosten und der Vergütung
-
-nach den Anhängen 1.1–1.5 spätestens innert fünf Jahren nach Inkrafttreten dieser
-Verordnung an und berücksichtigt dabei insbesondere die langfristige Wirtschaftlichkeit und die Entwicklung der Technologien, der Preise der Primärenergiequellen,
-der Wasserzinse, des Kapitalmarktes und bei Wärme-Kraft-Kopplungs-Anlagen der
-Heizenergiepreise.
-2 Die Berücksichtigung der langfristigen Wirtschaftlichkeit bezieht sich insbeson-
-
-dere auf Korrekturen der Höhe und der jährlichen Absenkung der Vergütung aufgrund der langfristigen Marktchancen.
-
-19
-
-734.71
-Art. 3f
-
-Energie
-
-Periodische Zubaumengen für die Photovoltaikanlagen
-
-1 Das Bundesamt legt die Zubaumengen für die Photovoltaikanlagen jährlich derart
-
-fest, dass sich der Zubau kontinuierlich entwickelt. Es schätzt dabei die Kostenentwicklung, die durch die Zubaumengen verursachten weiteren Zuschläge und die
-Differenz bis zur Erreichung der maximalen Summe der Zuschläge nach Artikel 7a
-Absatz 4 Buchstabe b des Gesetzes ab.
-2 Die ungedeckten Kosten nach Artikel 7a Absatz 4 Buchstabe b des Gesetzes
-
-entsprechen der Differenz zwischen den Gestehungskosten von Neuanlagen und
-dem Marktpreis für Elektrizität nach Artikel 3j Absatz 2.
-Art. 3g
-
-Anmelde- und Bescheidverfahren
-bei der nationalen Netzgesellschaft
-
-1 Wer eine Neuanlage bauen will, hat sein Projekt bei der nationalen Netzgesell-
-
-schaft anzumelden. Die Anmeldung hat insbesondere die folgenden Angaben zu
-enthalten:
-a.
-
-die Unterlagen nach den Anhängen 1.1–1.5;
-
-b.
-
-für Erweiterungen und Erneuerungen bestehender Anlagen die Angaben
-nach Artikel 3a.
-
-2 Als
-
-Anmeldedatum gilt das Datum, an dem die vollständige Anmeldung der
-schweizerischen Post übergeben wurde.
-
-3 Die nationale Netzgesellschaft prüft auf der Grundlage des im Zeitpunkt des Be-
-
-scheids massgebenden Marktpreises nach Artikel 3j Absatz 2, ob das Projekt in der
-Zubaumenge nach Artikel 7a Absatz 2 Buchstabe d des Gesetzes oder in der maximalen Summe der Zuschläge nach Artikel 7a Absatz 4 des Gesetzes Platz findet.
-Die nationale Netzgesellschaft teilt dem Antragsteller das Resultat der Prüfung in
-einem Bescheid mit.
-4 Ist absehbar, dass die Summe der Vergütungen voraussichtlich die Zubaumenge
-
-oder die maximale Summe der Zuschläge erreicht, teilt das Bundesamt der nationalen Netzgesellschaft mit, dass sie keine Bescheide mehr erteilen darf.
-5 Massgebend für die Berücksichtigung eines Projekts ist das Anmeldedatum. Kön-
-
-nen nicht alle am gleichen Tag angemeldeten Projekte berücksichtigt werden, so
-berücksichtigt die nationale Netzgesellschaft zuerst die Projekte mit der grössten
-Leistung.
-6 Die nicht berücksichtigten Projekte werden nach dem Datum der Anmeldung in
-eine Warteliste aufgenommen.
-7 Hat das Bundesamt eine neue Zubaumenge festgelegt oder ändert der Marktpreis,
-
-so berücksichtigt die nationale Netzgesellschaft zuerst die Projekte auf der Warteliste entsprechend dem Anmeldedatum.
-Art. 3h
-
-Meldepflichten, Inbetriebnahme
-
-1 Der Antragsteller hat innerhalb der Fristen nach den Anhängen 1.1–1.5 der natio-
-
-nalen Netzgesellschaft den Projektfortschritt zu melden.
-20
-
-Stromversorgungsverordnung
-
-734.71
-
-2 Er hat die Anlage innerhalb der Fristen nach den Anhängen 1.1–1.5 in Betrieb zu
-
-nehmen und der nationalen Netzgesellschaft zu melden, dass er die Anlage in Betrieb genommen und die Ausstellerin die Anlage erfasst hat.
-3 Die nationale Netzgesellschaft teilt dem Antragsteller den Vergütungssatz mit.
-4 Hält der Antragsteller die Fristen nach den Absätzen 1 und 2 nicht ein oder ent-
-
-spricht die Anlage im Zeitpunkt der Inbetriebnahme nicht den Angaben in der Anmeldung, fällt die Verbindlichkeit des Bescheids dahin; die nationale Netzgesellschaft widerruft den Bescheid. Ausgenommen davon ist, wenn Gründe vorliegen, für
-die der Antragsteller nicht einzustehen hat. Die nationale Netzgesellschaft verlängert
-die Frist auf Gesuch hin.
-5 Überträgt der Antragsteller die Anlage auf einen neuen Inhaber, so hat er die
-
-Übertragung umgehend der nationalen Netzgesellschaft zu melden. Ohne Meldung
-wird die Vergütung an den bisherigen Inhaber ausbezahlt.
-Art. 3i
-
-Meldung des Projektes an den Netzbetreiber
-
-Die Antragsteller von Neuanlagen nach Artikel 7a des Gesetzes haben ihren Netzbetreibern spätestens mit der Anmeldung nach Artikel 3g Absatz 1 ihr Projekt zu
-melden. Die Netzbetreiber teilen den Antragstellern innert 30 Tagen mit, ob und
-voraussichtlich bis wann die technischen Voraussetzungen gegeben sind, um die mit
-der Neuanlage produzierte Elektrizität einspeisen zu können.
-
-3. Abschnitt: Zuschlag für die Übernahme von Elektrizität
-Art. 3j
-
-Festlegung, Erhebung und Auszahlung des Zuschlags
-
-1 Das Bundesamt legt jährlich zum voraus fest:
-
-a.
-
-den Zuschlag für die ungedeckten Kosten nach Artikel 15b Absatz 1 Buchstabe a des Gesetzes auf die Übertragungskosten der Hochspannungsnetze.
-Es berücksichtigt dabei den voraussichtlichen nicht durch Marktpreise gedeckten Anteil der den Produzenten nach Artikel 7a und 28a des Gesetzes
-zu bezahlenden Vergütungen sowie die Vollzugskosten;
-
-b.
-
-die Aufteilung der Zuschläge nach Artikel 15b Absatz 4 des Gesetzes auf die
-Kosten nach Artikel 15b Absatz 1 Buchstaben b und c des Gesetzes, die
-Kosten nach Artikel 28a des Gesetzes sowie die Vollzugskosten.
-
-2 Als Marktpreis gilt der mengengewichtete Durchschnitt der täglich börsengehan-
-
-delten Spotpreise für Elektrizität für das Marktgebiet Schweiz. Er wird vierteljährlich vom Bundesamt aufgrund der Daten des Vorquartals für das laufende Quartal
-bestimmt und veröffentlicht.
-3 Die nationale Netzgesellschaft erhebt bei den Netzbetreibern mindestens viertel-
-
-jährlich den Zuschlag.
-4 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien bezahlt den Pro-
-
-duzenten unabhängig von ihrer Anschlussleistung vierteljährlich die Vergütung.
-21
-
-734.71
-
-Energie
-
-Reichen die finanziellen Mittel des Fonds nach Artikel 3k und aus der Vergütung
-des Marktpreises durch die Bilanzgruppen für die Zahlung der Vergütungen nicht
-aus, erfolgt im laufenden Jahr eine anteilmässige Auszahlung. Der Differenzbetrag
-wird im folgenden Jahr ausbezahlt.
-5 Stimmt die Höhe der Vergütung nicht mit der effektiven Produktion oder mit den
-
-Anforderungen nach den Anhängen 1.1–1.5 überein, wird der entsprechende Betrag
-vom Produzenten zurückgefordert oder in der folgenden Zahlungsperiode verrechnet.
-Art. 3k
-
-Fonds zur Äufnung aus den Zuschlägen
-
-1 Die nationale Netzgesellschaft führt für die Zuschläge ein separates Konto.
-2 Die darin vorhandenen finanziellen Mittel sind zu einem marktüblichen Zins für
-
-risikofreie Anlagen zu verzinsen.
-
-4. Abschnitt: Begrenzung des Zuschlags für Grossverbraucher
-Art. 3l
-
-Antrag auf Rückerstattung
-
-1 Endverbraucher,
-
-deren Elektrizitätskosten mehr als 10 Prozent der Bruttowertschöpfung ausmachen (Grossverbraucher), können für denjenigen Teil der
-Zuschläge, der 3 Prozent der Elektrizitätskosten übersteigt, einen Antrag auf Rückerstattung stellen.
-
-2 Der Antrag hat mindestens folgende Angaben zu enthalten:
-
-a.
-
-die Ermittlung der Bruttowertschöpfung auf der Grundlage der Jahresrechnung des letzten vollen Geschäftsjahres; die Jahresrechnung ist nach den
-Grundsätzen der Fachempfehlungen zur Rechnungslegung Swiss GAAP
-FER20 oder anerkannten internationalen Rechnungslegungsstandards zu
-erstellen;
-
-b.
-
-die Bestätigung eines zugelassenen Revisionsexperten, dass die Bruttowertschöpfung richtig ermittelt wurde; sie kann im Zuge der Prüfung der Jahresrechnung erfolgen;
-
-c.
-
-der Nachweis der Elektrizitätskosten in der Jahresrechnung des letzten vollen Geschäftsjahres;
-
-d.
-
-die im entsprechenden Zeitraum bezogene Strommenge und der dafür entrichtete Zuschlag nach Artikel 15b Absatz 3 des Gesetzes.
-
-3 Grossverbraucher,
-
-welche die Kriterien der ordentlichen Revisionspflicht nach
-Artikel 727 Absatz 1 Ziffer 1 des Obligationenrechts21 nicht erfüllen, können die
-Bruttowertschöpfung aufgrund der Mehrwertsteuerdeklarationen des letzten vollen
-
-20
-21
-
-22
-
-vom 1. Januar 2007; die Empfehlungen können beim Verlag SKV, Hans Huber-Strasse 4,
-Postfach 687, 8027 Zürich, bezogen werden; verlagskv@kvschweiz.ch.
-SR 220
-
-Stromversorgungsverordnung
-
-734.71
-
-Geschäftsjahres berechnen. Eine Bestätigung durch einen zugelassenen Revisionsexperten ist nicht notwendig.
-4 Der Antrag auf Rückerstattung muss bis zum 30. Juni des Folgejahres beim Bun-
-
-desamt gestellt werden.
-Art. 3m
-
-Bruttowertschöpfung, Elektrizitätskosten
-
-1 Die Bruttowertschöpfung ist die aus dem Produktions- und Dienstleistungsprozess
-
-hervorgehende Wertsteigerung der Güter und Dienstleistungen abzüglich sämtlicher
-Vorleistungen; Abschreibungen und Finanzierungskosten gehören nicht zu den
-Vorleistungen.
-2 Sie wird bei einzelnen Gesellschaften und Zweigniederlassungen ausländischer
-
-Gesellschaften auf der Grundlage des Einzelabschlusses festgelegt.
-3 Bilden
-
-Gesellschaften und Zweigniederlassungen ausländischer Gesellschaften
-eine wirtschaftliche Einheit und verfügen sie über einen auf die Schweiz begrenzten
-konsolidierten Abschluss, so ist dieser zur Bestimmung der Bruttowertschöpfung
-massgebend.
-
-4 Elektrizitätskosten sind die an Grossverbraucher in Rechnung gestellten Kosten für
-
-Netznutzung, Stromlieferung sowie Abgaben und Leistungen an Gemeinwesen ohne
-Zuschlag nach Artikel 15b Absatz 3 des Gesetzes und ohne Mehrwertsteuer.
-Art. 3n
-
-Härtefall
-
-Endverbraucher, deren Elektrizitätskosten mindestens 8 Prozent der Bruttowertschöpfung ausmachen, sind den Grossverbrauchern gleichgestellt, wenn sie nachweisen, dass sie:
-a.
-
-dem Wettbewerb ausgesetzt sind; und
-
-b.
-
-einen Standortnachteil gegenüber direkten Konkurrenten in der Schweiz, deren Zuschlag begrenzt ist, oder gegenüber ausländischen Konkurrenten haben; bei ausländischen Konkurrenten haben sie den Standortnachteil anhand
-von vergleichbaren Referenzstrompreisen nachzuweisen.
-
-Art. 3o
-
-Abrechnung und Verzinsung
-
-Heisst das Bundesamt den Antrag auf Rückerstattung gut, rechnet die nationale
-Netzgesellschaft über die zuviel bezahlten Zuschläge ab. Diese sind ab Ende des
-Geschäftsjahres zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
-
-5. Abschnitt: Meldepflichten, Berichterstattung
-Art. 3p
-
-Meldepflichten
-
-Der Verantwortliche der Bilanzgruppe für erneuerbare Energien hat der nationalen
-Netzgesellschaft vierteljährlich insbesondere die Elektrizitätsmenge und die den
-
-23
-
-734.71
-
-Energie
-
-Produzenten zu bezahlenden Vergütungen nach Erzeugungstechnologie, Kategorie
-und Leistungsklasse zu melden.
-Art. 3q
-
-Berichterstattung
-
-Die nationale Netzgesellschaft hat dem Bundesamt vierteljährlich Bericht zu erstatten über:
-a.
-
-die Verwaltung des Fonds nach Artikel 3k;
-
-b.
-
-die Daten nach Artikel 3p;
-
-c.
-
-die Vollzugskosten.
-
-6. Abschnitt: Wettbewerbliche Ausschreibungen
-Art. 4
-
-Ausschreibungen
-
-1 Das
-
-Bundesamt führt jährlich wettbewerbliche Ausschreibungen für befristete
-Effizienzmassnahmen durch, an denen sich private oder öffentliche Trägerschaften
-von Effizienzprogrammen beteiligen können.
-
-2 Die Effizienzmassnahmen müssen zum Ziel haben, mit möglichst gutem Kosten-
-
-Nutzen-Verhältnis Reduktionen insbesondere des Elektrizitätsverbrauchs von Gebäuden, Fahrzeugen, Geräten oder Wirtschafts- und Dienstleistungsunternehmen
-und eine möglichst rasche Marktreife von neuen Technologien zu erreichen.
-3 Das Bundesamt kann die Kantone und private Organisationen zum Vollzug beizie-
-
-hen.
-Art. 5
-
-Festlegung des Zuschlags zur Finanzierung der Kosten nach
-Artikel 15b Absatz 1 Buchstabe b des Gesetzes
-
-1 Das Bundesamt legt jährlich zum voraus den Zuschlag zur Finanzierung der Kos-
-
-ten nach Artikel 15b Absatz 1 Buchstabe b des Gesetzes auf die Übertragungskosten
-der Hochspannungsnetze fest. Es berücksichtigt dabei die voraussichtlichen Kosten
-für die Projektbeiträge und die Vollzugskosten.
-2 Die
-
-nationale Netzgesellschaft erhebt mindestens vierteljährlich bei den Netzbetreibern den Zuschlag.
-
-3 Sie führt für die Zuschläge ein separates Konto. Die darin vorhandenen finanziel-
-
-len Mittel sind zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
+5. Abschnitt: ...
+Art. 3p und 3q
+...
+
+6. Abschnitt: ...
+Art. 4 und 5
+...
 Art. 5a–5c
 Aufgehoben
-
-24
-
-Stromversorgungsverordnung
-
-734.71
 
 2b. Kapitel:
 Eintritt in das Modell nach Artikel 7a des Gesetzes und Austritt
@@ -1482,6 +1109,13 @@ vor Ende des Kalenderjahres mit.
 5 Für Anlagen von Produzenten nach Absatz 1 richtet sich die Vergütung nach den
 
 im Erstellungsjahr geltenden Gestehungskosten.
+
+19
+
+734.71
+
+Energie
+
 Gliederungstitel vor Art. 6a
 
 2c. Kapitel: Kommission
@@ -1504,13 +1138,7 @@ des Gesetzes an den unter den Kantonen harmonisierten Anforderungen.
 tonen bzw. mit dem Bund nach Möglichkeit zu harmonisieren.
 3 Sofern Zielvereinbarungen mit Grossverbrauchern den Anforderungen der Richtli-
 
-nie über freiwillige Massnahmen zur Reduktion von Energieverbrauch und CO225
-
-734.71
-
-Energie
-
-Emissionen vom 2. Juli 2007 entsprechen oder sich ein Grossverbraucher gegenüber
+nie über freiwillige Massnahmen zur Reduktion von Energieverbrauch und CO2Emissionen vom 2. Juli 2007 entsprechen oder sich ein Grossverbraucher gegenüber
 dem Bund gemäss CO2-Gesetz zur Reduktion der CO2-Emissionen verpflichtet,
 führt das Bundesamt die Audits und das Monitoring durch.
 4 Als wesentliche Erneuerungen nach Artikel 9 Absatz 3 Buchstabe d des Gesetzes
@@ -1535,70 +1163,25 @@ Organisationen Vollzugshilfen zum Gesetz und zu dieser Verordnung, insbesondere
 Empfehlungen:
 a.
 
+20
+
 für die Berechnung und die Festlegung der Vergütung der eingespeisten
 Energie (Art. 7 Abs. 1 und 2, 7a Abs. 2 und Art. 28a Abs. 1 EnG);
 
+Stromversorgungsverordnung
+
 b.
+
+734.71
 
 zu den Anschlussbedingungen für Produzenten von Energie nach Artikel 7,
 7a und 28a des Gesetzes.
 
 Gliederungstitel vor Art. 17a
 
-2a. Abschnitt: Risikoabsicherung
-Art. 17a
-
-Grundsatz
-
-1 Bürgschaften zur Risikoabsicherung von Anlagen zur Nutzung von Geothermie
-
-können gewährt werden, wenn sie die Anforderungen nach Anhang 1.6 erfüllen.
-2 Die nationale Netzgesellschaft zahlt die Bürgschaft aus, soweit die Bohr- und
-
-Testarbeiten gemäss Anhang 1.6 als Teil- oder als Misserfolg beurteilt werden.
-3 Das Bundesamt wird beauftragt, spezifische Mindestanforderungen in Richtlinien
-
-zu regeln.
-Art. 17b
-
-Verfahren, Meldepflichten
-
-1 Der Antragsteller hat sein Gesuch um Gewährung einer Bürgschaft zur Risiko-
-
-absicherung bei der nationalen Netzgesellschaft einzureichen.
-2
-
-Das Bundesamt setzt ein Expertengremium ein, welches das Gesuch zuhanden der
-nationalen Netzgesellschaft begutachtet und das Projekt begleitet. Das Expertengremium kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
-
-26
-
-Stromversorgungsverordnung
-
-734.71
-
-3
-
-Die Anforderungen an das Gesuch, das Verfahren und die Aufgaben des Expertengremiums richten sich nach Anhang 1.6.
-
-4
-
-Die nationale Netzgesellschaft hat die Gesuche um Gewährung einer Bürgschaft
-zur Risikoabsicherung, die Bürgschaftsverpflichtungen und -verluste und die realisierten Anlagen umgehend dem Bundesamt zu melden.
-Art. 17c
-
-Zuschlag für Verluste aus Bürgschaften
-
-1 Das Bundesamt legt zum voraus jährlich den Zuschlag nach Artikel 15b Absatz 1
-
-Buchstaben c des Gesetzes für die Verluste aus Bürgschaften auf die Übertragungskosten der Hochspannungsnetze fest. Es berücksichtigt dabei die vorgesehenen und
-realisierten Anlagen zur Nutzung von Geothermie und die Vollzugskosten.
-2 Die nationale Netzgesellschaft erhebt bei den Netzbetreibern mindestens viertel-
-
-jährlich den Zuschlag.
-3 Sie führt für die Zuschläge ein separates Konto. Die darin vorhandenen finanziel-
-
-len Mittel sind zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
+2a. Abschnitt:21 ...
+Art. 17a−17c
+...
 Art. 21 Abs. 1
 1 Die Kantone vollziehen mit Unterstützung des Bundesamtes Artikel 11a.
 
@@ -1621,18 +1204,20 @@ Anwendung gelangen die jeweils gültigen Ansätze der Bundesverwaltung für den
 Beizug von Experten und Beauftragten.
 Art. 26 Abs. 1
 Aufgehoben
+Art. 28 Bst. e–g
+Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
+e.
+21
 
-27
+Vorschriften über den Herkunftsnachweis verletzt (Art. 1d);
+
+Der Text des 2a. Abschn. ist eingefügt in der genannten V.
+
+21
 
 734.71
 
 Energie
-
-Art. 28 Bst. e–g
-Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
-e.
-
-Vorschriften über den Herkunftsnachweis verletzt (Art. 1d);
 
 f.
 
@@ -1650,58 +1235,8 @@ Art. 28a
 
 Das Departement kann die Anhänge 1.1–1.6 der technischen und wirtschaftlichen
 Entwicklung anpassen.
-Art. 29
-
-Übergangsbestimmungen zur Änderung vom 14. März 2008
-
-1 Für bestehende Verträge nach Artikel 28a Absatz 1 des Gesetzes gelten die Arti-
-
-kel 1 Buchstaben a–f und h, 2–5 und 5a Absatz 1 der Energieverordnung in der
-Fassung vom 7. Dezember 199822 und Artikel 1d Absätze 2, 6 und 7, 1g, 3b Absatz 2, 3k und 3q dieser Verordnung sinngemäss.
-2 Die nationale Netzgesellschaft bezahlt den Netzbetreibern für Anlagen nach Arti-
-
-kel 28a Absatz 1 des Gesetzes vierteljährlich die Mehrkosten nach Artikel 5a Absatz
-1 der Energieverordnung in der Fassung vom 7. Dezember 1998 gemäss den Empfehlungen des Bundesamtes nach Artikel 12 Absatz 2 dieser Verordnung. Reichen
-die finanziellen Mittel des Fonds nach Artikel 3k dieser Verordnung für die Zahlung
-der Mehrkosten nicht aus, so erfolgt im laufenden Jahr eine anteilmässige Auszahlung. Der Differenzbetrag wird im folgenden Jahr ausbezahlt.
-3 Für Anlagen mit bestehenden Verträgen nach Artikel 2 Absatz 1 der Energiever-
-
-ordnung in der Fassung vom 7. Dezember 1998, die nach dem 31. Dezember 2005 in
-Betrieb genommen wurden, gelten die Bestimmungen von Artikel 3–3q sowie
-Artikel 6 dieser Verordnung.
-4 Das Bundesamt legt am 1. Mai 2008 für das Jahr 2008 folgende Zubaumengen für
-
-Photovoltaikanlagen fest:
-a.
-
-eine Zubaumenge für Anlagen, für die am 1. Mai 2008 die für die Anmeldung und die Projektfortschrittsmeldung verlangten Angaben vorhanden
-sind;
-
-b.
-
-eine Zubaumenge für Anlagen, für die voraussichtlich bis am 31. Dezember
-2008 ein zustimmender Bescheid erteilt werden kann.
-
-5 Das
-
-Bundesamt legt den Zuschlag auf die Übertragungskosten der Hochspannungsnetze nach Artikel 3j Absatz 1, Artikel 5 Absatz 1 und Artikel 17c Absatz 1
-erstmals in der ersten Hälfte September 2008 fest.
-
-22
-
-28
-
-AS 1999 207
-
-Stromversorgungsverordnung
-
-734.71
-
-6 Die Elektrizitätskommission nach Artikel 21 des Stromversorgungsgesetzes vom
-
-23. März 200723 beurteilt Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten nach Artikel 7 des Gesetzes in der Fassung vom 26. Juni 1998, zu
-welchen am 1. Januar 2009 noch kein erstinstanzlicher Entscheid einer kantonalen
-Behörde ergangen ist.
+Art. 29 22
+...
 Art. 30 Bst. c
 Es werden aufgehoben:
 c.
@@ -1711,7 +1246,7 @@ Anhang 3.3 auf den 31. Dezember 2008.
 Anhänge
 1 Die bisherigen Anhänge 1.1 und 1.2 werden neu als Anhänge 2.1 und 2.2 numme-
 
-riert. Anhang 2.1 wird gemäss Beilage geändert.24
+riert. Anhang 2.1 wird gemäss Beilage geändert.23
 2 Der Anhang 3.6 (betrifft nur französischen Text) wird geändert und Anhang 4
 
 erhält die neue Fassung gemäss Beilage.
@@ -1719,17 +1254,17 @@ erhält die neue Fassung gemäss Beilage.
 
 lage.
 
+22
 23
-24
 
-SR 734.7
+22
+
+Der Text von Art. 29 ist eingefügt in der genannten V.
 Der Text von Anhang 2.1 ist eingefügt in der genannten V.
-
-29
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 Anhang 1.1
 (Art. 3, 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
@@ -1782,14 +1317,17 @@ Elektrizität in kWh und der Stundensumme des jeweiligen Kalenderjahres
 abzüglich der vollen Stunden vor Inbetriebnahme oder nach Stilllegung der
 Anlage. Die Höhe der Grundvergütung wird nach der äquivalenten Leistung
 der Anlage anteilmässig nach folgenden Leistungsklassen berechnet:
-
-30
+23
 
 734.71
 
-Stromversorgungsverordnung
+3.3
 
 3.4
+
+Energie
+
+Leistungsklasse
 
 Grundvergütung (Rp./kWh)
 
@@ -1829,13 +1367,10 @@ Bonus. Zwischen 20 % und 50 % wird gemäss der unten stehenden Grafik
 linear interpoliert. Der Bonus wird nach der äquivalenten Leistung der Anlage anteilmässig nach Leistungsklassen berechnet. Dotierwasserkraftwerke
 haben keinen Anspruch auf diesen Bonus.
 100
-90
+
 Anspruch auf WB-Bonus [%]
 
-3.3
-
-Leistungsklasse
-
+90
 80
 70
 60
@@ -1860,6 +1395,10 @@ Leistungsklasse
 60
 
 70
+
+Anteil Wasserbau an Gesamtinvestition [%]
+
+24
 
 80
 
@@ -1867,13 +1406,9 @@ Leistungsklasse
 
 100
 
-Anteil Wasserbau an Gesamtinvestition [%]
-
-31
+Stromversorgungsverordnung
 
 734.71
-
-Energie
 
 Wasserbau-Bonus nach Leistungsklassen:
 Leistungsklasse (kW)
@@ -1934,15 +1469,15 @@ g. für Erneuerungen und Erweiterungen die Produktionszahlen der letzten
 2 vollen Betriebsjahre vor dem 1. Januar 2006;
 h. bei still gelegten Anlagen: Stilllegungsdatum und die Produktionszahlen der letzten 2 vollen Betriebsjahre vor der Stilllegung;
 
-32
+25
 
-Stromversorgungsverordnung
+734.71
+
+Energie
 
 i.
 
 5.2
-
-734.71
 
 Gesamtinvestitionskosten des Projektes mit Aufteilung auf die Hauptkomponenten; separat aufzuführen sind insbesondere die Investitionskosten für den Wasserbau (inkl. Druckleitungen).
 
@@ -1968,11 +1503,11 @@ Betriebsdaten
 
 Der Anlagebetreiber hat dem Bundesamt auf Verlangen Einsicht in die Betriebsdaten der Anlage zu gewähren.
 
-33
+26
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 Anhang 1.2
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
@@ -2012,14 +1547,14 @@ Flachdächern mittels Befestigungssystemen oder auf einem Ziegeldach montierte M
 Integrierte Anlagen
 Anlagen, welche in Bauten integriert sind und eine Doppelfunktion wahrnehmen. Beispiele: Photovoltaik-Module anstelle von Ziegeln oder Fassadenelementen, in Schallschutzwänden integrierte Module.
 
-34
+27
 
 734.71
 
-Stromversorgungsverordnung
-
 3
 3.1
+
+Energie
 
 Berechnung der Vergütung
 Die Vergütung für Neuanlagen wird wie folgt berechnet:
@@ -2100,12 +1635,13 @@ c. erwartete jährliche Produktion;
 d. Zustimmung der Grundeigentümer;
 e. geplantes Inbetriebnahmedatum.
 
-35
+28
 
-734.71
+Stromversorgungsverordnung
+
 5.2
 
-Energie
+734.71
 
 Projektfortschrittsmeldung
 Die Projektfortschrittsmeldung ist spätestens 6 Monate nach der Anmeldung
@@ -2129,11 +1665,11 @@ Betriebsdaten
 
 Der Anlagenbetreiber hat dem Bundesamt auf Verlangen Einsicht in die Betriebsdaten der Anlage zu gewähren.
 
-36
+29
 
 734.71
 
-Stromversorgungsverordnung
+Energie
 
 Anhang 1.3
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
@@ -2186,15 +1722,15 @@ a. Erreicht oder übersteigt der effektive Ertrag 150 % des Referenzertrags,
 so wird die Vergütung sofort bis zum Ende der Vergütungsdauer auf
 17 Rp./kWh gesenkt.
 
-37
+30
 
-734.71
-
-Energie
+Stromversorgungsverordnung
 
 b.
 
 3.4
+
+734.71
 
 Unterschreitet der effektive Ertrag 150 % des Referenzertrags, so wird
 die Zahlung der Vergütung von 20 Rp./kWh um 2 Monate pro 0.75 %,
@@ -2245,13 +1781,12 @@ a. Baubewilligung;
 b. die Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 c. allfällige Änderungen gegenüber Ziffer 5.1.
 
-38
-
-Stromversorgungsverordnung
-
-5.3
+31
 
 734.71
+5.3
+
+Energie
 
 Inbetriebnahmemeldung
 Die Inbetriebnahmemeldung ist spätestens 5 Jahre nach der Anmeldung
@@ -2269,11 +1804,11 @@ Betriebsdaten
 
 Der Anlagenbetreiber hat dem Bundesamt auf Verlangen Einsicht in die Betriebsdaten der Anlage zu gewähren.
 
-39
+32
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 Anhang 1.4
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
@@ -2334,9 +1869,9 @@ Als erheblich erweitert oder erneuert im Sinne von Artikel 3a Buchstabe b
 gelten Anlagen, die verglichen mit dem Durchschnitt der letzten 2 vollen
 Betriebsjahre vor dem 1. Januar 2006 ihre Elektrizitätsproduktion bei mindestens gleich hohem Wärmenutzungsgrad um mindestens 25 % steigern.
 
-40
+33
 
-Stromversorgungsverordnung
+734.71
 
 2
 2.1
@@ -2345,7 +1880,7 @@ Stromversorgungsverordnung
 
 3
 
-734.71
+Energie
 
 Berechnung der Vergütung
 Die Höhe der Vergütung richtet sich nach der elektrischen Nennleistung Pel
@@ -2403,12 +1938,14 @@ a. Baubewilligung;
 b. die Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 c. Anschlussmöglichkeiten für thermische Energie;
 d. allfällige Änderungen gegenüber Ziffer 4.1.
-41
 
-734.71
+34
+
+Stromversorgungsverordnung
+
 4.3
 
-Energie
+734.71
 
 Inbetriebnahmemeldung
 Die Inbetriebnahmemeldung ist spätestens 6 Jahre nach der Anmeldung
@@ -2422,11 +1959,11 @@ Betriebsdaten
 
 Der Anlagenbetreiber hat dem Bundesamt auf Verlangen Einsicht in die Betriebsdaten der Anlage zu gewähren.
 
-42
+35
 
 734.71
 
-Stromversorgungsverordnung
+Energie
 
 Anhang 1.5
 (Art. 3a, 3b, 3d, 3g, 3h und 22 Abs. 2)
@@ -2458,7 +1995,7 @@ Anlagendefinitionen
 Kehrichtverbrennungsanlagen (KVA)
 Anlagen zur thermischen Verwertung von Siedlungsabfällen aus Haushalten,
 Gewerbe und Industrie nach Artikel 3 Absatz 1 der Technischen Verordnung
-über Abfälle vom 10. Dezember 199025 (TVA).
+über Abfälle vom 10. Dezember 199024 (TVA).
 
 2.2
 
@@ -2484,15 +2021,15 @@ c. zweite Konversionsstufe (Umwandlung des Zwischenprodukts mittels
 Wärme-Kraft-Kopplungsanlage zu Strom und Wärme);
 d. Nachbehandlung der Reststoffe und Nebenprodukte.
 
-25
+24
+
+36
 
 SR 814.600
 
-43
-
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 3
 3.1
@@ -2563,14 +2100,12 @@ den Dampfparametern berechnet.
 Ökologische Mindestanforderungen
 Das Bundesamt kann ökologische Mindestanforderungen in Richtlinien
 regeln.
-
-44
+37
 
 734.71
-
-Stromversorgungsverordnung
-
 3.5
+
+Energie
 
 Vergütung
 Die Vergütung wird nach der folgenden Formel bestimmt:
@@ -2626,11 +2161,11 @@ einzureichen und hat mindestens folgende Angaben zu enthalten:
 a. Baubewilligung;
 b. die Stellungnahme des Netzbetreibers zur Meldung nach Artikel 3i;
 
-45
+38
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 c.
 d.
@@ -2698,11 +2233,11 @@ Vergütung (Rp./kWh)
 Die Vergütungen für andere Wärmenutzungsgrade werden aus den oben
 stehenden Werten linear interpoliert.
 
-46
+39
 
 734.71
 
-Stromversorgungsverordnung
+Energie
 
 4.6
 
@@ -2730,6 +2265,9 @@ Erheblich erweiterte oder erneuerte Anlagen
 Als erheblich erweitert oder erneuert im Sinne von Artikel 3a Buchstabe b
 gelten Anlagen, die verglichen mit dem Durchschnitt der 2 vollen Betriebsjahre vor dem 1. Januar 2006 ihre Elektrizitätsproduktion um mindestens
 25 % steigern.
+
+5.2
+
 Energetische Mindestanforderungen
 Die Heizung des Faulturmes muss mit Abwärme erfolgen.
 Die WKK-Anlage muss einen minimalen elektrischen Wirkungsgrad gemäss
@@ -2737,11 +2275,9 @@ folgendem Diagramm erreichen:
 40
 252 kW, 38%
 
-38
 elektrischer Wirkungsgrad [%]
 
-5.2
-
+38
 36
 34
 32
@@ -2766,21 +2302,21 @@ minimaler elektrischer Wirkungsgrad
 
 1000
 
+elektrische Leistung WKK-Anlage [kW]
+
+40
+
 1200
 
 1400
 
-elektrische Leistung WKK-Anlage [kW]
-
-47
+Stromversorgungsverordnung
 
 734.71
 
-Energie
-
 Der Wert muss gemäss Herstellerangaben für Klärgas und unter Einhaltung
 der Anforderungen von Anhang 2, Ziffer 82 der Luftreinhalte-Verordnung
-vom 16. Dezember 198526 (LRV) erreicht werden.
+vom 16. Dezember 198525 (LRV) erreicht werden.
 5.3
 
 Das Bundesamt kann weitergehende ökologische Anforderungen für die
@@ -2828,17 +2364,16 @@ d. erwartete Brutto-Strom- und Wärmeproduktion (kWh) pro Kalenderjahr;
 e. geplantes Inbetriebnahmedatum;
 f. Einwohnerwerte der Kläranlage.
 
-26
-
-48
+25
 
 SR 814.318.142.1
 
-Stromversorgungsverordnung
-
-5.8.2
+41
 
 734.71
+5.8.2
+
+Energie
 
 Projektfortschrittsmeldung
 Die Projektfortschrittsmeldung ist spätestens 2 Jahre nach der Anmeldung
@@ -2880,6 +2415,8 @@ von fossilen auf erneuerbare Brennstoffe umgestellt wird, ohne dass Investitione
 
 6.2
 
+42
+
 Allgemeine Mindestanforderungen
 a. Zugelassene Biomasse:
 Biomasse gemäss Ziffer 1.1, sofern nicht Stoffe nach Buchstabe b verwendet werden.
@@ -2889,20 +2426,14 @@ b. Nicht zugelassene Biomasse:
 3. gemischte Siedlungsabfälle aus privaten Haushaltungen, Gewerbe
 und Industrie sowie ähnliche Abfälle, die in KVA verwertet werden,
 4. Gewässerschlämme und -sedimente,
-49
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 5.
 6.
 7.
-6.3
-
-Textilien,
-Deponiegas,
-Klärgas, Rohschlamm aus ARA.
 
 Energetische Mindestanforderungen
 Wird der geforderte Gesamtenergienutzungsgrad während einem Kalenderjahr um mehr als 20 % oder während 2 aufeinander folgenden Kalenderjahren unterschritten, besteht kein Anrecht mehr auf die kostendeckende Vergütung, bis der minimale Gesamtenergienutzungsgrad während einem
@@ -2911,10 +2442,15 @@ a. Dampfprozesse:
 1. Dampfprozesse, insbesondere Organic-Rankine-Cycle, Dampfturbinen und Dampfmotoren, müssen einen minimalen Gesamtenergienutzungsgrad gemäss folgendem Diagramm erreichen:
 Mindestanforderung an den Jahresnutzungsgrad
 80
-
+70
 Wärmenutzungsgrad [%]
 
-70
+6.3
+
+Textilien,
+Deponiegas,
+Klärgas, Rohschlamm aus ARA.
+
 60
 50
 40
@@ -2946,8 +2482,6 @@ Stromnutzungsgrad [%]
 
 b.
 
-50
-
 Für die Berechnung des Gesamtenergienutzungsgrades wird der
 untere Heizwert Hu des eingesetzten Brennstoffs verwendet.
 Berechnung Stromnutzungsgrad: Die gesamte Stromproduktion
@@ -2962,9 +2496,11 @@ nach Ziffer 5.2.
 – Der Wärmebedarf der Energieanlage (z.B. Fermenterbeheizung) ist durch die Abwärmenutzung der WKK-Anlage oder
 durch den Einsatz von anderen erneuerbaren Energien zu decken.
 
+43
+
 734.71
 
-Stromversorgungsverordnung
+Energie
 
 2.
 
@@ -2996,6 +2532,8 @@ Anlage anteilmässig nach folgenden Leistungsklassen berechnet:
 d.
 e.
 
+44
+
 Leistungsklasse
 
 Grundvergütung (Rp./kWh)
@@ -3020,11 +2558,9 @@ zusammen mit Ernterückständen, Reststoffen aus der landwirtschaftlichen Produk
 Produkten eingesetzt werden; und
 2. der Anteil nicht landwirtschaftlicher Co-Substrate und Energiepflanzen ≤20 % (bezogen auf Frischmasse) beträgt.
 
-51
-
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 f.
 
@@ -3090,17 +2626,17 @@ Die Anmeldung hat mindestens folgende Angaben zu enthalten:
 a. Projekt, welches aufzeigt, ob die Bedingungen nach Artikel 3a und Ziffer 6.2–6.4 erfüllt werden;
 b. Nennleistung elektrisch und thermisch;
 
-52
+45
 
-Stromversorgungsverordnung
+734.71
+
+Energie
 
 c.
 d.
 e.
 f.
 6.9.2
-
-734.71
 
 erwartete Brutto-Strom- und Wärmeproduktion (kWh) sowie erwartete
 extern genutzte Wärme (kWh) pro Kalenderjahr;
@@ -3130,11 +2666,11 @@ Betriebsdaten
 Der Anlagenbetreiber hat dem Bundesamt auf Verlangen Einsicht in die
 Betriebsdaten der Anlage zu gewähren.
 
-53
+46
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 Anhang 1.6
 (Art. 17a und 17b)
@@ -3191,9 +2727,11 @@ a. den Anlagenstandort und die lokalen geologischen und hydrogeologischen Verhä
 b. die prognostizierten Aquifer- oder Reservoireigenschaften und die zu
 Grunde liegenden Untersuchungen;
 
-54
+47
 
-Stromversorgungsverordnung
+734.71
+
+Energie
 
 c.
 d.
@@ -3206,7 +2744,7 @@ j.
 k.
 3.2
 
-734.71
+48
 
 die prognostizierte Förderrate, Fluidtemperatur und –mineralisation und
 die zu Grunde liegenden Untersuchungen;
@@ -3242,11 +2780,9 @@ ihm im Falle eines Teil- oder Misserfolgs eine Bürgschaft gewährt wird
 und wie hoch diese je nach Teil- oder Misserfolg ausfallen würde.
 g. Sie meldet dem Bundesamt den Bescheid.
 
-55
+Stromversorgungsverordnung
 
 734.71
-
-Energie
 
 3.3
 
@@ -3266,11 +2802,11 @@ und die Höhe der auszuzahlenden Bürgschaft in einem Bescheid verbindlich mit.
 
 Das Expertengremium kann weitere Fachleute beiziehen.
 
-56
-
-Stromversorgungsverordnung
+49
 
 734.71
+
+Energie
 
 Anhang 2.3
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1 und 21a Abs. 1 Bst. c)
@@ -3307,14 +2843,16 @@ Anforderungen für das Inverkehrbringen
 2.1
 
 Lampen nach Ziffer 1.1 dürfen in Verkehr gebracht werden, wenn sie mindestens die Energieeffizienzklasse E entsprechend der Richtlinie 98/11/EG
-der Europäischen Kommission vom 27. Januar 199827 betreffend die Energieetikettierung von Haushaltlampen erfüllen.
+der Europäischen Kommission vom 27. Januar 199826 betreffend die Energieetikettierung von Haushaltlampen erfüllen.
 
 2.2
 
 Nicht betroffen von den Anforderungen gemäss 2.1 sind:
 a. Lampen zur Verwendung in einem Gerät, dessen Hauptverwendungszweck nicht die Erzeugung von Licht ist;
 
-27
+26
+
+50
 
 ABl. L 71 vom 10.3.1998, S. 1
 Der Text der Richtlinie kann beim BBL, Verkauf Bundespublikationen, 3003 Bern,
@@ -3322,11 +2860,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-57
-
-734.71
-
-Energie
+Stromversorgungsverordnung
 
 b.
 c.
@@ -3335,9 +2869,11 @@ d.
 
 3
 
-Dekorationsglühlampen28 mit einer Leistungsaufnahme bis 60 Watt
+734.71
+
+Dekorationsglühlampen27 mit einer Leistungsaufnahme bis 60 Watt
 (W); die maximale Stückzahl pro Modell und Jahr ist auf 10 000 limitiert;
-Speziallampen29 in kleiner Stückzahl;
+Speziallampen28 in kleiner Stückzahl;
 Soffittenlampen für den Ersatzbedarf.
 
 Lampenfassungen, zu denen nur Lampen angeboten werden, die nicht mindestens der Energieeffizienzklasse E entsprechen, dürfen nicht in Verkehr
@@ -3368,10 +2904,8 @@ b. die Entwürfe, Fertigungszeichnungen und -pläne, insbesondere von
 Bauteilen, Montageuntergruppen und Schaltkreisen;
 c. die Beschreibungen und Erläuterungen, die zum Verständnis der genannten Zeichnungen und Pläne sowie der Funktionsweise der Erzeugnisse erforderlich sind;
 
+27
 28
-29
-
-58
 
 Als Dekorationslampen gelten Lampen mit sichtbarer dekorativer Glühwendel, farbige
 Lampen sowie Lampen in speziell dekorativen Formen.
@@ -3379,15 +2913,17 @@ Als Speziallampen im Sinne dieser Ausnahmeregelung gelten Lampen für spezielle
 Verwendungszwecke, für die aufgrund geringer Stückzahlen keine Lampen gemäss 2.1
 angeboten werden.
 
-Stromversorgungsverordnung
+51
+
+734.71
+
+Energie
 
 d.
 e.
 f.
 
 6
-
-734.71
 
 eine Liste der ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung der Anforderungen nach Ziffer 2 gewählten Lösungen;
 die Ergebnisse der Konstruktionsberechnungen und Prüfungen;
@@ -3410,10 +2946,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 7.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199230 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199229 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 98/11/EG der Kommission vom 27. Januar 199831 zur
+b. der Richtlinie 98/11/EG der Kommission vom 27. Januar 199830 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltslampen.
 
@@ -3423,8 +2959,10 @@ Wer Lampen in Verkehr bringt, muss dafür sorgen, dass die Energieetikette
 an den Ausstellungsexemplaren der genannten Geräte, auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung
 usw.) erscheint.
 
+29
 30
-31
+
+52
 
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 45 vom 17.2.1994, S. 1, geändert durch die Richtlinie 2003/66/EG (ABl. L 170
@@ -3434,24 +2972,22 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-59
-
-734.71
+Stromversorgungsverordnung
 
 8
 
-Energie
+734.71
 
 Übergangsregelung
 
 Geräte, die die Anforderungen dieses Anhanges nicht erfüllen, sind spätestens bis
 zum 31. Dezember 2008 vom Markt zu nehmen.
 
-60
+53
 
 734.71
 
-Stromversorgungsverordnung
+Energie
 
 Anhang 4
 (Art. 1c)
@@ -3498,15 +3034,15 @@ a
 b
 c
 
+54
+
 Feste und flüssige Biomasse sowie Biogas
 nach Artikel 7a des Gesetzes
 Abfälle in Kehrichtverbrennungsanlagen und Deponien
 
-61
+Stromversorgungsverordnung
 
 734.71
-
-Energie
 
 1.4
 
@@ -3579,13 +3115,12 @@ Die Kennzeichnung muss sich spätestens ab 1. Juli auf die Daten des vorangegang
 Die Kennzeichnung erfolgt mittels Tabelle, entsprechend dem Beispiel in
 Figur 1. Deren Masse müssen mindestens 10 × 7 cm betragen.
 
-62
+55
 
 734.71
-
-Stromversorgungsverordnung
-
 2.5
+
+Energie
 
 Die Tabelle kann ergänzt werden mit Grafiken (Beispiel: Figur 2) oder mit
 anderen Zusatzinformationen, beispielsweise über Elektrizitätsprodukte, die
@@ -3695,6 +3230,7 @@ Nicht überprüfbare Energieträger
 3.0%
 
 Total
+1
 
 100.0%
 
@@ -3717,16 +3253,14 @@ Energien
 
 72.0%
 
-1
-
 Geförderter Strom: 45% Wasserkraft, 7 % Sonnenenergie, 20% Windenergie, 25% Biomasse und Abfälle aus
 Biomasse, 3% Geothermie
 
-63
+56
 
 734.71
 
-Energie
+Stromversorgungsverordnung
 
 Beispiel einer Tabelle zur Kennzeichnung von Elektrizität mit Zusatzinformation über das für eine bestimmte Kundengruppe produzierte Elektrizitätsprodukt.
 Figur 3
@@ -3759,7 +3293,6 @@ Abfälle
 Nicht überprüfbare Energieträger
 
 Total
-1
 
 50.0%
 50.0%
@@ -3816,7 +3349,15 @@ aus der Schweiz
 
 100.0%
 
+1
+
 Geförderter Strom: 45% Wasserkraft, 7 % Sonnenenergie, 20% Windenergie, 25% Biomasse und Abfälle aus
 Biomasse, 3% Geothermie
 
-64
+57
+
+734.71
+
+58
+
+Energie
