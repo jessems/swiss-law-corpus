@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "121.1"
 title: "Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/68406/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/68408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13343"
 format: "pdf"
 ---
@@ -156,13 +156,14 @@ Kanton gelebt hat, doppelt gerechnet.
 
 Art. 13a
 
-2. bei Ehegatten 7
+2. bei Verheirateten und eingetragenen Partnerschaften 8
 
-1 Stellen Ehegatten gemeinsam ein Einbürgerungsgesuch und erfüllt der eine die Voraussetzungen von Art. 13, genügt
-für den anderen eine Wohnsitzdauer von fünf Jahren im Kanton.
-1 Dieser muss dabei unmittelbar vor der Einreichung des Gesuchs mindestens ein Jahr in der Einbürgerungsgemeinde
-gewohnt und seit drei Jahren in ehelicher Gemeinschaft mit dem andern Ehegatten gelebt haben; diese Fristen gelten
-auch für eine gesuchstellende Person, deren Ehegattin beziehungsweise Ehegatte bereits eingebürgert worden ist.
+1 Bei gemeinsam gestellten Gesuchen von Ehegatten oder eingetragenen Partnerinnen und Partnern müssen die
+Voraussetzungen von Art. 13 nur bei einer der beiden Personen erfüllt sein. Für die zweite Person genügt eine
+Wohnsitzdauer von fünf Jahren.
+2 Verheiratete oder in eingetragener Partnerschaft lebende Personen müssen vor der Gesuchseinreichung drei Jahre
+in rechtlich und tatsächlich ungetrennter ehelicher Gemeinschaft beziehungsweise eingetragener Partnerschaft gelebt
+haben, wovon mindestens ein Jahr unmittelbar vor der Einreichung des Gesuches in der Einbürgerungsgemeinde.
 
 Art. 14
 
@@ -186,7 +187,6 @@ Art. 15
 Rechtsgültigkeit 5
 
 Die Erteilung des Kantons- und Gemeindebürgerrechts wird durch den Beschluss der zuständigen kantonalen Behörde,
-
 die Erteilung des Gemeindebürgerrechts an Kantonsbürger durch den Beschluss des Gemeinderates rechtswirksam.
 Art. 16
 
@@ -300,6 +300,10 @@ Art. 23
 
 Entlassung aus dem Schweizerbürgerrecht
 
+Art. 23
+
+Entlassung aus dem Schweizerbürgerrecht
+
 Die Entlassung aus dem Schweizer-, Kantons- und Gemeindebürgerrecht wird nach den Bestimmungen des
 Bundesrechts vom Regierungsrat ausgesprochen.
 Art. 24
@@ -384,9 +388,8 @@ Art. 34a
 
 Einbürgerungstaxen 7
 
-1 Die vor dem Inkrafttreten der Änderung vom 15. Februar 2006 entrichteten Einbürgerungstaxen werden nicht
+Die vor dem Inkrafttreten der Änderung vom 15. Februar 2006 entrichteten Einbürgerungstaxen werden nicht
 zurückerstattet.
-
 Vollzug 7
 
 Art. 35
@@ -430,3 +433,7 @@ SR 210
 7
 
 Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kraft seit 1. Mai 2006
+
+8
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
