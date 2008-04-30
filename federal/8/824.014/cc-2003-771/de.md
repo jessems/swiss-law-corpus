@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Verordnung des EVD vom 22. Dezember 2003 über die Entschädigungen der Mitglieder der Kommissionen des Zivildienstes"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Kommissionen des Zivildienstes
 
 824.014
 
-vom 22. Dezember 2003 (Stand am 9. Mai 2006)
+vom 22. Dezember 2003 (Stand am 1. Mai 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 17 Absatz 2 der Kommissionenverordnung vom 3. Juni 19961
@@ -225,34 +225,9 @@ Eingefügt durch Ziff. I der V des EVD vom 20. April 2006, in Kraft seit 1. Jan.
 
 Arbeitsleistungen im öffentlichen Interesse
 
-2. Abschnitt:
-Entschädigungen der Mitglieder der Anerkennungskommission
-(Art. 43 Zivildienstgesetz vom 6. Okt. 19959)
-
-Art. 6
-
-Taggelder
-
-1 Das Taggeld beträgt 150 Franken.
-2 Für freierwerbende Mitglieder beträgt das Taggeld 250 Franken.
-3 Die Sitzungsvorbereitung ist im Taggeld inbegriffen.
-4 Die Präsidentin oder der Präsident erhält für die Beanspruchungen ausserhalb der
-
-Sitzungen nach Absprache mit der Vollzugsstelle Taggelder je nach Aufwand.
-5 Die Präsidentin oder der Präsident entscheidet nach Rücksprache mit der Vollzugs-
-
-stelle, ob Mitgliedern zusätzliche Taggelder für spezielles Aktenstudium, die Vorbereitung von Referaten und die Verfassung von Berichten ausgerichtet werden, und
-visiert die entsprechenden Abrechnungen.
-Art. 7
-
-Weitere Entschädigungen
-
-Für Stellungnahmen im Zirkulationsverfahren erhalten die Mitglieder eine Entschädigung von 100 Franken pro Versand.
-Art. 8
-
-Abrechnungen
-
-Die Mitglieder reichen die Abrechnungen halbjährlich bei der Vollzugsstelle ein.
+2. Abschnitt:9 ...
+Art. 6−8
+...
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 9
@@ -273,16 +248,6 @@ Entschädigungen der Präsidentin oder des Präsidenten
 
 Die Entschädigungen der Präsidentin oder des Präsidenten jeder Kommission entsprechen den für freierwerbende Mitglieder geltenden Ansätzen.
 
-9
-
-4
-
-SR 824.0
-
-Entschädigungen der Mitglieder der Kommissionen des Zivildienstes
-
-824.014
-
 4. Abschnitt: Schlussbestimmungen
 Art. 12
 
@@ -296,14 +261,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+9
 10
 
+4
+
+Aufgehoben durch Ziff. I der V des EVD vom 15. April 2008 (AS 2008 1795).
 [AS 1996 2114, 1998 2632, 1999 1107]
-
-5
-
-824.014
-
-6
-
-Arbeitsleistungen im öffentlichen Interesse
