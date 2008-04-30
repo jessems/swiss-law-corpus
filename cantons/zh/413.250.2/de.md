@@ -3,33 +3,29 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 2. Klasse der Sekundarschule"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/131142/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/131146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "pdf"
 ---
 
-Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek. 413.250.2
+Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
+
+413.250.2
 
 Reglement
 für die Aufnahme in die Gymnasien mit Anschluss
-an die 2. Klasse der Sekundarschule5
+an die 2. Klasse der Sekundarstufe7
 (vom 23. Juli 1985)1
 A. Allgemeine Bestimmungen
-§ 1.5 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
-(8. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder
-Gegliederten Sekundarschule oder eine gleichwertige Ausbildung
-voraus.
-2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, welche Zulassung
-zum Zeitpunkt der Anmeldung:
-– die Abteilung A der Dreiteiligen Sekundarschule besuchen
-oder
-– in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das
-erweiterte oder das mittlere Niveau besuchen.
-§ 1 a.5 Für Schüler von Schulen nach bisheriger Oberstufenorga- Vorbildung
-nisation setzt der Eintritt in die 1. Klasse den Besuch der 2. Klasse Bisherige
-(8. Schuljahr) der zürcherischen Sekundarschule oder eine gleich- Oberstufenorganisation
-wertige Ausbildung voraus.
+§ 1.7 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
+(10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
+2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die Zulassung
+zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
+besuchen und, sofern bei einem oder mehreren Prüfungsfächern
+Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I
+oder II unterrichtet werden.
+§ 1a.8
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.5
@@ -43,7 +39,7 @@ des Wohnortes).
 Schulen. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 Ausschluss der
 Öffentlichkeit
@@ -56,8 +52,8 @@ Anforderungen
 
 § 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
 werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarschule sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Sekundarschule an
+zürcherischen Sekundarstufe7 sowie das vom Erziehungsrat erlassene
+Anschlussprogramm für den Übertritt von der Sekundarstufe7 an
 zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
@@ -112,22 +108,26 @@ Allgemein
 
 2
 
-Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek. 413.250.2
+Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 
-§ 11. 1 Für den Entscheid über die Aufnahme gilt bei Kandidaten Erfahrungsnote
-aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundar- Berechtigung
-schule oder einer entsprechenden ausserkantonalen öffentlichen Schule
-folgende Regelung:
-– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder die Stammklasse mit
-erweiterten Anforderungen sowie mindestens ein mittleres und ein
-erweitertes Niveau der Gegliederten Sekundarschule besuchen,
-wird die Erfahrungsnote berücksichtigt.
-– Bei Kandidaten, welche im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in zwei Fächern das
-Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht berücksichtigt.5
-2 Für Schüler von Schulen nach bisheriger Oberstufenorganisation
-wird für den Entscheid über die Aufnahme bei Kandidaten, die im
-Zeitpunkt der Anmeldung die 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder eine entsprechende ausserkantonale
-öffentliche Schule besuchen, die Erfahrungsnote mitberücksichtigt.5
+413.250.2
+
+§ 11. 1 Für den Entscheid über die Aufnahme werden bei Kandida- Erfahrungsnote
+ten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekun- Berechtigung
+darstufe oder einer entsprechenden ausserkantonalen öffentlichen
+Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt,
+wenn die Kandidaten im Zeitpunkt der Anmeldung:7
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
+b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
+Anforderungsstufen und davon mindestens in einem Prüfungsfach
+die Anforderungsstufe I besuchen,
+d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
+Anforderungsstufe und in diesem Fach die Anforderungsstufe I
+besuchen.
+2 Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie
+besucht haben.9
 3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
 4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
@@ -148,8 +148,7 @@ nicht erreichen, werden abgewiesen.
 berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
-
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 3
 
@@ -177,7 +176,8 @@ wenn sie ohne Anrechnung einer allfälligen Repetition oder provisorischen Promo
 wenn ein direkter, prüfungsfreier Übertritt in Frage gestellt ist. Diese
 Schüler werden, falls sie die Prüfung nach § 13 bestehen, gemäss § 16
 in eine Probezeit aufgenommen und den Schülern, die aus der
-Sekundarschule übertreten, hinsichtlich der Promotionsbestimmungen in jeder Beziehung gleichgestellt.
+Sekundarstufe7 übertreten, hinsichtlich der Promotionsbestimmungen
+in jeder Beziehung gleichgestellt.
 
 Übertritt aus
 anderen als
@@ -201,7 +201,10 @@ Abs. 1 und 2 und § 15 Abs. 1.2
 
 4
 
-Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek. 413.250.2
+Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
+
+413.250.2
+
 2 Schüler, die die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauf folgenden Jahr prüfungsfrei wieder
 in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
 nicht überschritten haben.
@@ -215,7 +218,8 @@ entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
 Jahr vor dem Maturitätsabschluss erfolgen.
 2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
 verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
-Mittelschule verweigert werden. Der Präsident der Aufsichtskommission/Schulkommission5 entscheidet darüber auf Antrag der Schulleitung.
+Mittelschule verweigert werden. Der Präsident der Schulkommission7
+entscheidet darüber auf Antrag der Schulleitung.
 § 18. 1 Schüler aus eidgenössisch anerkannten Maturitätsschulen Aufnahmewerden mit dem gleichen Promotionsstand prüfungsfrei übernommen, bedingungen
 sofern kein Profilwechsel vorliegt und sofern der Schulwechsel durch
 einen Wohnortswechsel der Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen
@@ -225,19 +229,16 @@ Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden ge
 und Provisorien berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird verzichtet, wenn sich der Schüler einer Aufnahmeprüfung unterzieht.
 3 Alle andern Schüler haben eine Prüfung nach Anordnung der
 Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen5 zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
-
-1. 10. 06 - 54
-
-5
-
-413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
-Probezeit
-
-§ 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im
+§ 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
 Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
 einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
 gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 18 Abs. 1.
 
+1. 7. 08 - 61
+
+5
+
+413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 Wiedereintritt
 
 § 20. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der
@@ -257,25 +258,13 @@ Hospitanten
 Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen
 nicht.
 
-E. Rechtsmittel
-Rekursrecht
-
-–
-–
-
-6
-
-§ 23.5 1 Der Rekurs ist zulässig
-gegen Aufnahmeentscheide gemäss den Abschnitten B, C und D
-bei der Aufsichtskommission/Schulkommission,
-gegen den Entscheid des Präsidenten der Aufsichtskommission/
-Schulkommission gemäss § 17 Abs. 2 bei der Schulrekurskommission.
-2 Das Rekursrecht steht dem Inhaber der elterlichen Gewalt zu.
-
-Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek. 413.250.2
+E. . . .8
+§ 23.8
 
 F. Schlussbestimmung
-§ 24. Das vorliegende Reglement tritt auf den 1. Januar 1986 in Gültigkeit
+Gültigkeit
+
+§ 24. Das vorliegende Reglement tritt auf den 1. Januar 1986 in
 Kraft und ersetzt die folgenden Reglemente:
 – Reglement für die Aufnahme in die Gymnasien der Typen B, C, D
 und E mit Anschluss an die 2. Klasse der Sekundarschule vom
@@ -289,11 +278,26 @@ OS 61, 284. Vom Erziehungsrat erlassen.
 Fassung gemäss ERB vom 27. Oktober 1987. In Kraft seit 1. Januar 1989.
 3 Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
 4 Fassung gemäss ERB vom 26. März 1996.
-5 Fassung gemäss ERB vom 29. Juni 1999. In Kraft seit 1. Januar 2000.
-6 Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 291; ABl 2006, 1060). In Kraft
-seit 21. August 2006.
 2
 
-1. 10. 06 - 54
+6
+
+Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
+
+413.250.2
+
+5
+
+Fassung gemäss ERB vom 29. Juni 1999. In Kraft seit 1. Januar 2000.
+Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 291; ABl 2006, 1060). In Kraft
+seit 21. August 2006.
+7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). In Kraft
+seit 1. Mai 2008.
+8 Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). In
+Kraft seit 1. Mai 2008.
+9 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
+6
+
+1. 7. 08 - 61
 
 7
