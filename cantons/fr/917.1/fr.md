@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27301/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/27302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -13,18 +13,19 @@ format: "pdf"
 Loi
 du 30 mai 1990
 
-sur les améliorations foncières
+sur les améliorations foncières (LAF)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 3 octobre 1951 sur l’agriculture, articles 77 à 95 (ciaprès : LAgr) ;
-Vu l’ordonnance fédérale du 14 juin 1971 sur les améliorations foncières ;
-Vu la loi fédérale du 11 octobre 1902 concernant la haute surveillance de
-la Confédération sur la police des forêts et son ordonnance d’exécution du
-1er octobre 1965 ;
+Vu la loi fédérale du 29 avril 1998 sur l’agriculture (LAgr) et ses
+ordonnances d’exécution ;
+Vu la loi fédérale du 4 octobre 1991 sur les forêts (LFo) et son ordonnance
+d’exécution ;
+Vu la loi du 3 octobre 2006 sur l’agriculture (LAgri) ;
+Vu la loi du 2 mars 1999 sur les forêts et la protection contre les
+catastrophes naturelles (LFCN) ;
 Vu les articles 702 et 703 du code civil suisse ;
 Vu l’article 285 de la loi du 22 novembre 1911 d’application du code civil
 suisse pour le canton de Fribourg ;
-Vu le code forestier du canton de Fribourg du 5 mai 1954 ;
 Vu le message du Conseil d’Etat du 8 juillet 1988 ;
 Sur la proposition de cette autorité,
 
@@ -1673,9 +1674,8 @@ Groupements volontaires de parcelles, améliorations de limites et
 Art. 147 Définition
 En vue de faciliter l’exploitation agricole, viticole ou forestière de leurs
 terres, plusieurs propriétaires peuvent convenir de procéder :
-a) à un groupement volontaire de parcelles, au sens de l’article 82 LAgr ;
-b) à une amélioration de limites, avec ou sans échange de terrain, au sens
-de l’article 81 LAgr ;
+a) à un groupement volontaire de parcelles ;
+b) à une amélioration de limites, avec ou sans échange de terrain ;
 c) à un échange de parcelles non contiguës.
 Art. 148 Convention
 Pour le groupement volontaire de parcelles, la convention indique de
@@ -1697,19 +1697,21 @@ Art. 150
 
 peuvent être reçus par le conservateur du registre foncier si la surface
 totale des parcelles à échanger ne dépasse pas quatre hectares et la soulte
+éventuelle 10 000 francs. Ce montant peut être adapté par le Conseil
+d’Etat.
 35
 
 Améliorations foncières – L
 
 917.1
 
-éventuelle 10 000 francs. Ce montant peut être adapté par le Conseil
-d’Etat.
 2 Le conservateur procède conformément à la loi sur le notariat, appliquée
+
 par analogie. Pour l’établissement des actes, il perçoit un émolument
 modéré fixé par le Conseil d’Etat.
 CHAPITRE SEPTIÈME
 Améliorations alpestres
+
 Art. 151 Définition
 Les améliorations alpestres comprennent les mesures tendant à rationaliser
 l’exploitation et à améliorer le rendement des alpages et des forêts en
@@ -1751,6 +1753,8 @@ autres, il a droit à une indemnité fixée par la commission de classification.
 Art. 155 Adaptation des servitudes et des limites
 1 La construction de chemins alpestres implique la suppression, la
 modification ou la création de servitudes de passage garantissant à toute
+propriété un accès approprié, ainsi que l’amélioration des limites de
+parcelles si le tracé du chemin l’exige.
 
 36
 
@@ -1758,9 +1762,8 @@ Améliorations foncières – L
 
 917.1
 
-propriété un accès approprié, ainsi que l’amélioration des limites de
-parcelles si le tracé du chemin l’exige.
 2 Dans le cadre d’un syndicat, les adaptations de servitudes et de limites
+
 sont opérées par la commission de classification et mises à l’enquête.
 L’acte dressé par un géomètre breveté, sur la base des documents
 d’enquête, et approuvé par la Direction sert de pièce justificative pour la
@@ -1803,13 +1806,14 @@ Art. 159
 1 Lorsque les chemins du syndicat servent dans une mesure importante des
 
 intérêts non agricoles ou forestiers, notamment des intérêts touristiques
+(zone de chalets, hôtel, remonte-pente, etc.), la commission de
+
 37
 
 Améliorations foncières – L
 
 917.1
 
-(zone de chalets, hôtel, remonte-pente, etc.), la commission de
 classification en attribue l’entretien aux communes dont ils empruntent le
 territoire.
 2 La commission de classification peut toutefois imposer aux propriétaires
@@ -1902,8 +1906,8 @@ Désaffectation
 
 1 La Direction est compétente pour appliquer les dispositions relatives à
 
-l’interdiction de désaffecter les immeubles et les ouvrages (art. 85 et
-suivants LAgr).
+l’interdiction de désaffecter les immeubles et les ouvrages (art. 102ss
+LAgr).
 2 En cas de désaffectation, elle peut exiger le remboursement total ou
 partiel des subventions cantonales et fédérales. La commune qui a accordé
 une subvention possède également le droit d’en exiger le remboursement.
