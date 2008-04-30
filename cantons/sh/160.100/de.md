@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "160.100"
 title: "Gesetz über die vom Volke vorzunehmenden Abstimmungen und Wahlen sowie über die Ausübung der Volksrechte"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/71048/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/71051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14073"
 format: "pdf"
 ---
@@ -48,6 +48,49 @@ Ständeratswahl
 1 Die Wahl der Schaffhauser Mitglieder des Ständerates erfolgt im ganzen Kanton als einem Wahlkreis und nach dem Mehrheitswahlverfahren.
 2 Ihre Amtsdauer beginnt und endigt mit derjenigen des Nationalrates.
 
+Art. 2b 31)
+Kantonsratswahl: a) Allgemeines
+1 Die Kantonsratswahl wird nach dem doppeltproportionalen Sitzzuteilungsverfahren durchgeführt.
+2 Die Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
+3 Listenverbindungen sind ausgeschlossen.
+
+Art. 2c 31)
+Oberzuteilung
+1 Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen
+
+ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+2 In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Kantonswahlschlüssel geteilt und
+
+zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
+3 Die Staatskanzlei legt den Kantonswahlschlüssel so fest, dass beim Vorgehen nach Absatz 2 60 Sitze vergeben werden.
+
+Art. 2d 31)
+Unterzuteilung
+1 Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen
+
+Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze dieser Liste in einem Wahlkreis.
+
+2 Die Staatskanzlei legt für jeden Wahlkreis einen Wahlkreis-Divisor und für jede Listengruppe einen Listengruppen-Divisor so fest, dass bei
+
+einem Vorgehen nach Absatz 1
+a) jeder Wahlkreis die ihm vom Kantonsrat zugewiesene Zahl von Sitzen erhält;
+b)
+
+jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
+
+Art. 2e 31)
+Sitzverteilung innerhalb der Listen
+1 Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandidatenstimmen auf die kandidierenden Personen verteilt. Bei gleicher
+
+Stimmenzahl bestimmt das Los die Reihenfolge.
+2 Die nicht gewählten kandidierenden Personen sind Ersatzleute in der Reihenfolge ihrer Kandidatenstimmen.
+3 Werden einer Liste mehr Sitze zugeteilt, als sie kandidierende Personen enthält, so hat die Mehrheit der Unterzeichner der Liste das Recht auf
+
+Einreichung eines Wahlvorschlages.
+Art. 2f 31)
+Ausführungsbestimmungen
+
+Der Regierungsrat erlässt die weiteren Ausführungsbestimmungen.
 Art. 3 3)
 Reglemente der Gemeinden
 
@@ -67,7 +110,6 @@ Im Sinne von Art. 4 dieses Gesetzes sind stimm- und wahlberechtigt: 24)
 a) bei Abstimmungen und Wahlen in der Bürgerversammlung: die am Heimatort wohnhaften Bürger; 22)
 b) bei Beratungen, Abstimmungen und Wahlen der Einwohnergemeinden sowie bei kantonalen Abstimmungen und Wahlen: die in der
 Gemeinde wohnhaften Aktivbürger; 5)
-
 c) bei eidgenössischen Abstimmungen und Wahlen: die nach Bundesrecht Stimmberechtigten. 5)
 Art. 7
 Unbefugte Ausübung
@@ -101,6 +143,7 @@ Ferienabwesenheit.
 3 Über streitige Entschuldigungsgründe entscheidet der Gemeinderat. 30)
 
 Art. 11
+
 Umstrittene Stimmberechtigung
 1 Über Anstände betreffend die Stimmberechtigung, welche sich vor der Gemeindeversammlung bzw. Wahl ergeben, entscheidet der
 Gemeinderat, über Anstände während einer Versammlung bzw. Wahl das Büro. 3)
@@ -172,6 +215,7 @@ Kantonales Wahlbüro
 Bei eidgenössischen und kantonalen Abstimmungen und Wahlen amtet die Staatskanzlei als kantonales Wahlbüro.
 Art. 21 12)
 Vorbereitung der Abstimmung oder Wahl
+
 1 In den Fällen des Art. 15 Abs. 2 lit. a setzt der Regierungsrat, in den Fällen des Art. 15 Abs. 2 lit. b der Gemeindepräsident des Hauptortes des
 
 Wahlkreises, in den Fällen von Art. 15 Abs. 2 lit. c der Gemeindepräsident den Tag der Abstimmung oder Wahl fest und trifft die nötigen
@@ -249,6 +293,7 @@ Verwahrung der Stimmzettel
 
 Die Stimmzettel sind sofort unter Siegel zu legen und bis zur definitiven Bestätigung der Wahl aufzubewahren, dann aber zu vernichten.
 Art. 28
+
 Veröffentlichung des Resultates
 
 Das Resultat der Abstimmung oder Wahl ist durch öffentlichen Anschlag in sämtlichen beteiligten Gemeinden oder durch Publikation im
@@ -312,6 +357,7 @@ Unter Vorbehalt von Art. 6 Gemeindegesetz regelt die Gemeindeverfassung, welche 
 erfolgen.
 Art. 46
 Die Anschaffung der Wahlurnen ist Sache der Gemeinden.
+
 Art. 47
 1 Die Wahlurnen sind am Wahltage in passenden öffentlichen Lokalitäten verschlossen aufzustellen.
 2 In grösseren Gemeinden dürfen mehrere Urnen, und zwar an verschiedenen Orten, aufgestellt werden.
@@ -345,7 +391,6 @@ Urnenabstimmung durch Ausfüllen des Stimmzettels mit «Ja» oder «Nein» und E
 Art. 52 29)
 Art. 53
 Wahlakt
-
 1 Die Stimmenden haben zur Wahlzeit den Stimmzettel persönlich unter Abgabe ihrer Ausweiskarte in die Wahlurne einzulegen. 17)
 2 Vorbehalten bleiben die Bestimmungen von Art. 19, 53bis, und 53ter, 53 quarter und 53 quinquies. 9)
 
@@ -375,6 +420,7 @@ c) das Zustellkuvert verspätet eintrifft.
 2 Ungültige briefliche Stimmabgaben sind mit einem entsprechenden Vermerk zu versehen und bis zur rechtskräftigen Erledigung allfälliger
 
 Beschwerden aufzubewahren.
+
 Art. 53quater 10)
 Abweichendes Gemeinderecht
 1 Die Gemeinden können vorsehen, dass die Stimmberechtigten ein amtliches Zustellkuvert nur auf Verlangen erhalten.
@@ -414,7 +460,6 @@ Wahlbüros anwesend sein, die unterschiedliche Wählergruppen vertreten. Die Zä
 
 werden. Es müssen mindestens drei Mitglieder oder Ersatzleute des Wahlbüros anwesend sein, die verschiedene Wählergruppen vertreten.
 Art. 55
-
 Zur rascheren Durchführung der Zählarbeit dürfen mehrere Büros gebildet werden. Jedes Zählbüro muss zum mindesten aus zwei Personen,
 welche sich gegenseitig kontrollieren, bestehen.
 Art. 56 30)
@@ -444,6 +489,7 @@ ungenaue Stimmzettel sind ungültig, soweit sie ungenau sind, die genauen Bezeic
 nicht amtliche oder anders als handschriftlich ausgefüllte Stimmzettel sind, unter Vorbehalt abweichender Bestimmungen über das
 proportionale Wahlverfahren, ungültig; 13)
 g) Stimmzettel, welche ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten, sind ungültig; 13)
+
 h) enthält ein Stimmkuvert für die gleiche Wahl oder Abstimmung mehr als einen Stimmzettel, sind sämtliche ungültig; 10)
 i) Stimmzettel sind ungültig, wenn sie in einem proportionalen Wahlverfahren keinen Kontrollstempel tragen. 10)
 Art. 60 18)
@@ -515,6 +561,7 @@ Art. 68bis 11)
 1 Auf den Unterschriftenbogen hat der Gemeindepräsident, der Gemeinderatsschreiber oder die Einwohnerkontrolle zu bescheinigen, dass die
 
 Unterzeichner in der betreffenden Gemeinde stimmberechtigt sind.
+
 2 Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert sein und die eigenhändige
 
 Unterschrift des bescheinigenden Beamten aufweisen. Die Erteilung der Bescheinigung ist gebührenfrei.
@@ -553,7 +600,6 @@ Art. 71
 Wird die Vorlage in der Volksabstimmung angenommen, so verkündet der Regierungsrat das Gesetz oder den Beschluss auf den vom
 Kantonsrat 28) hiefür durch den Erlass selbst in Aussicht genommenen Zeitpunkt und ordnet den Vollzug und die Aufnahme in die amtliche
 Gesetzessammlung an. Überdies ist dem Kantonsrat 28) in der nächstfolgenden Sitzung unter Vorlegung der Akten Bericht zu erstatten.
-
 Art. 72
 Hat die Abstimmung über die Vorlage nach einzelnen Teilen derselben stattgefunden, so wird für den Fall einer bloss teilweisen Annahme der
 angenommene Teil als besonderes Gesetz bzw. als besonderer Beschluss verkündet.
@@ -580,6 +626,7 @@ zustimmt, ob er es ablehnt oder ob er einer Initiative in Form eines ausgearbeit
 2 Ist er mit einer Initiative in Form einer allgemeinen Anregung einverstanden oder hat das Volk einer Initiative in Form einer allgemeinen
 
 Anregung zugestimmt, so ist innerhalb von 18 Monaten nach der Beschlussfassung eine Vorlage im Sinne der Initiative auszuarbeiten und
+
 innerhalb weiterer 6 Monate vom Kantonsrat zu beraten.
 3 Soll einem ausgearbeiteten Entwurf oder einer Vorlage, die aufgrund einer allgemeinen Anregung ausgearbeitet worden ist, ein
 
@@ -617,7 +664,6 @@ Ist nach dem Ergebnis der Abstimmung über eine Abberufung die letztere ausgespr
 als aufgelöst und ordnet die Neuwahl an.
 Art. 81
 Es treten zusammen:
-
 nach einer Abberufung des Kantonsrates 28) bzw. Verfassungsrates der neugewählte Kantonsrat 28) bzw. Verfassungsrat binnen 30 Tagen seit
 dem Zeitpunkt, mit welchem zwei Dritteile der Mitglieder oder mehr neu gewählt sind, auf Einberufung durch den Regierungsrat;
 nach einer Abberufung des Regierungsrates der Kantonsrat 28) binnen 14 Tagen seit dem Zeitpunkt, mit welchem die Neuwahl des
@@ -644,6 +690,7 @@ politischen Rechte. 21)
 geeignet waren, das Resultat der Abstimmung oder Wahl wesentlich zu beeinflussen. 21)
 3 Gegen den Entscheid des Regierungsrates kann innert 5 Tagen seit Eröffnung beim Obergericht schriftlich und eingeschrieben
 Verwaltungsgerichtsbeschwerde erhoben werden. 24)
+
 4 In diesen Beschwerdeverfahren werden keine Kosten erhoben. Bei trölerischen oder gegen den guten Glauben verstossenden Beschwerden
 
 können jedoch dem Beschwerdeführer die Kosten auferlegt werden.
@@ -680,7 +727,6 @@ GS X, S. 293; Rechtsbuch 1964, Nr. 3
 (Amtsblatt 1962, S. 1105).
 13) Eingefügt durch G vom 26. Juni 1978, in Kraft getreten am 6. Oktober 1978
 (Amtsblatt 1978, S. 763).
-
 15) SHR 161.111 und 165.111.
 16) SHR 160.200.
 17) Fassung gemäss G vom 20. November 1967, in Kraft getreten am 22. März
@@ -710,8 +756,11 @@ August 2004.).
 (Amtsblatt 2004, S. 701, S. 1263); von der Bundeskanzlei genehmigt am 25.
 August 2004.
 28) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
+
 (Amtsblatt 2004, S. 707, S. 1263).
 29) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
 30) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli 2007
 (Amtsblatt 2007, S. 125, S. 900).
+31) Eingefügt durch G vom 29. Oktober 2007, in Kraft getreten am 1. Mai 2008
+(Amtsblatt 2008, S. 531, S. 533).
