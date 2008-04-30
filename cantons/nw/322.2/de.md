@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65926/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/65928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "pdf"
 ---
@@ -323,8 +323,9 @@ angezeigte Veräusserungen sind ungültig.
 2 Der Kanton hat ein Vorkaufsrecht in der Höhe des Verkehrswertes. Kommt über den Verkehrswert keine Einigung
 
 zustande, wird dieser im Schätzungsverfahren nach dem Enteignungsgesetz 5 festgesetzt.
-3 Bei einer Veräusserung an den Ehegatten oder an verwandte oder verschwägerte Personen, sofern diese im Kanton
-Wohnsitz haben, besteht kein Vorkaufsrecht.
+3 Bei einer Veräusserung an die Ehegattin oder den Ehegatten beziehungsweise an die Partnerin oder den Partner
+einer eingetragenen Partnerschaft oder an verwandte oder verschwägerte Personen, sofern diese im Kanton Wohnsitz
+haben, besteht kein Vorkaufsrecht. 10
 4 Macht der Kanton nicht binnen eines Monats seit Kenntnis der Veräusserung das Vorkaufsrecht geltend, fällt dieses
 dahin.
 5 Der Kanton hat der Standortgemeinde Meldung zu erstatten; diese kann binnen Jahresfrist gegenüber dem Kanton
@@ -686,3 +687,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 9
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+10
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
