@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27301/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/27302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -13,23 +13,33 @@ format: "pdf"
 Gesetz
 vom 30. Mai 1990
 
-über die Bodenverbesserungen
+über die Bodenverbesserungen (BVG)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf die Artikel 77–95 des Bundesgesetzes vom 3. Oktober 1951
-über die Förderung der Landwirtschaft und die Erhaltung des
-Bauernstandes (nachfolgend LwG);
-gestützt auf die Verordnung des Bundesrates vom 14. Juni 1971 über die
-Unterstützung von Bodenverbesserungen und landwirtschaftlichen
-Hochbauten;
-gestützt auf das Bundesgesetz vom 11. Oktober 1902 betreffend die
-eidgenössische Oberaufsicht über die Forstpolizei und die
-Vollziehungsverordnung des Bundesrates vom 1. Oktober 1965;
-gestützt auf die Artikel 702 und 703 des Schweizerischen
-Zivilgesetzbuches (ZGB);
+gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
+(LwG) und seine Ausführungsverordnungen;
+gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald (WaG)
+und seine Ausführungsverordnung;
+gestützt auf das Landwirtschaftsgesetz (LandwG) vom 3. Oktober 2006;
+gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz
+vor Naturereignissen (WSG);
+gestützt auf die
+Zivilgesetzbuches;
+
+Artikel
+
+702
+
+und
+
+703
+
+des
+
+Schweizerischen
+
 gestützt auf Artikel 285 des Einführungsgesetzes vom 22. November 1911
 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg;
-gestützt auf das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954;
 nach Einsicht in die Botschaft des Staatsrates vom 8. Juli 1988;
 auf Antrag dieser Behörde,
 
@@ -42,6 +52,7 @@ Anwendungsbereich
 öffentlichen Hand durchgeführten Bodenverbesserungen.
 2 Es gilt, nach Massgabe der einschlägigen Bestimmungen, für die
 landwirtschaftlichen und forstwirtschaftlichen Grundstücke.
+
 1
 
 Bodenverbesserungen – G
@@ -1864,9 +1875,8 @@ Art. 147 Begriff
 In der Absicht, die land- und forstwirtschaftliche sowie die rebbauliche
 Bewirtschaftung ihres Bodens zu erleichtern, können mehrere Eigentümer
 folgendes vereinbaren:
-a) die freiwillige Flurbereinigung gemäss Artikel 82 LwG;
-b) die Grenzverbesserung, mit oder ohne Landabtausch, gemäss Artikel
-81 LwG;
+a) die freiwillige Flurbereinigung;
+b) die Grenzverbesserung, mit oder ohne Landabtausch;
 c) den Abtausch von nicht anstossenden Grundstücken.
 Art. 148 Vereinbarung
 Im Falle einer freiwilligen Flurbereinigung bestimmt die Vereinbarung
@@ -2136,9 +2146,9 @@ Art. 171
 
 Zweckentfremdung
 
-1 Für die Anwendung der in bezug auf das Zweckentfremdungsverbot der
+1 Für die Anwendung der in Bezug auf das Zweckentfremdungsverbot der
 
-Grundstücke und Werke geltenden Vorschriften (Art. 85 ff. LwG) ist die
+Grundstücke und Werke geltenden Vorschriften (Art. 102 ff. LwG) ist die
 Direktion zuständig.
 2 Im Falle einer Zweckentfremdung kann sie die gesamte oder die teilweise
 Rückerstattung der kantonalen und eidgenössischen Beiträge fordern. Die
