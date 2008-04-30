@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/45819/rm"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/45824/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg / 14 da settember 2003 1
 relaschada da la regenza ils 28 da mars 2006
 I.
-Art.
 
 Promoziun da la sanadad e prevenziun
+
+Art.
+
 1
 
 Incumbensas
@@ -71,14 +73,18 @@ c)
 l'inscripziun da vehichels che appartegnan a la firma cun nums da firma u da products.
 
 Art.
+1
 
-3a 3)
+3a 3
 
 Localitads per fimadras e per fimaders
-1 La surfatscha da las localitads per fimadras e per fimaders dastga pia importar maximalmain in terz da la surfatscha da
 
-las localitads serradas ch'èn accessiblas al public. Tar manaschis da restauraziun e d'hotellaria è decisiva la surfatscha
-ch'è destinada a la consumaziun da spaisas u da bavrondas.
+4 La surfatscha da las localitads per fimadras e per fimaders dastga importar maximalmain in terz da la surfatscha da
+
+las localitads serradas ch'èn accessiblas al public, e quai durant l'entir temp ch'il manaschi è avert. Tar manaschis da
+restauraziun e d'hotellaria è decisiva la surfatscha ch'è destinada a la consumaziun da spaisas u da bavrondas. Er
+dancings, discotecas, bars (cun excepziun da las bars dals hotels) e nightclubs ston garantir per la protecziun da las
+nunfimadras e dals nunfimaders.
 2 Localitads, da las qualas duas u dapli da las varts che las cunfineschan èn avertas cumplettamain, na valan betg sco
 
 localitads serradas.
@@ -93,20 +99,92 @@ per fimaders.
 
 Art.
 
-3b 4)
+3b 5
+
+Procedura da multas disciplinaras
+1. premissas
+
+1 La commembra u il commember da la suprastanza communala ch'è cumpetent per il sectur da la polizia
+
+respectivamain las terzas persunas ch'èn incaricadas da la vischnanca cun incumbensas da polizia èn autorisads da
+chastiar surpassaments da la disposiziun davart la protecziun da las nunfimadras e dals nunfimaders tenor l'artitgel 15a
+
+alinea 1 da la lescha cun ina multa disciplinara da 50 francs.
+2 La multa disciplinara dastga vegnir incassada sin il lieu mo, sche la cuntravenziun è vegnida observada da l'organ da
+
+polizia sez, sch'ils fatgs èn legalmain e realmain clers sco er sche la persuna fallibla renconuscha ils fatgs che la vegnan
+renfatschads e sch'ella admetta d'esser culpabla.
+3c 6
+
+Art.
+
+2. procedura
+
+1 La persuna fallibla po pajar l'import directamain u entaifer 30 dis.
+2 Sch'ina persuna fallibla paja immediatamain la multa, survegn ella ina quittanza. Cun pajar la multa va quella en vigur
+
+legala.
+3 Sch'ina persuna fallibla na paja betg immediatamain la multa, survegn ella in formular da multa. Sch'ella paja la multa
+
+entaifer il termin, vegn il formular destruì. Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala cumpetenta ed
+i vegn exequida la procedura penala administrativa ordinaria che custa.
+4 Sch'ina persuna fallibla che ha ses domicil ordaifer la Svizra na paja betg immediatamain la multa, sto ella deponer
+
+l'import u prestar in'autra garanzia adequata.
+5 En cas da cuntravenziuns d'uffants e da giuvenils che n'han anc betg ademplì il 15avel onn da vegliadetgna il mument
+
+ch'il fatg vegn commess, na vegn betg applitgada la procedura da multas disciplinaras.
+Art.
+
+3d 7
+
+3. cuntegn da la quittanza e dal formular da multa
+
+1 La quittanza conferma mo che l'import da la multa disciplinara saja vegnì pajà. Ella è anonima.
+2 Il formular da multa sto cuntegnair las suandantas indicaziuns:
+
+a)
+
+num, prenum, data da naschientscha e domicil da la persuna fallibla;
+
+b)
+
+ura e lieu da la cuntravenziun cunter l'artitgel 15a alinea 1 da la lescha davart ils fatgs da sanadad dal chantun
+Grischun;
+
+c)
+
+l'import da la multa;
+
+d)
+
+l'indicaziun ch'i vegnia exequida la procedura penala administrativa ordinaria, sche la multa na vegn betg pajada
+entaifer 30 dis;
+
+e)
+
+la data da la consegna dal formular da multa;
+
+f)
+
+la suttascripziun da l'organ da polizia.
+
+Art.
+
+3e 8
 
 Cultivaziun da chonv
 1. princip
+
 1 Tut las spezias da chonv cun ina concentraziun da tetraidrocannabinol (THC) che surpassa probablamain
 
 0,3 pertschient en il stadi madir, èn adattadas da vegnir consumadas sco narcotics.
-
 2 L'uffizi da sanadad ha il dretg da prender emprovas per sclerir, sch'il chonv cultivà è adattà da vegnir consumà sco
 
 narcotic.
 Art.
 
-3c 5)
+3f 9
 
 2. excepziuns
 
@@ -117,9 +195,10 @@ l'uffizi federal da sanadad publica e sche l'applicaziun da la substanza che veg
 da vegnir consumada sco narcotic, vegn fatga sut in accumpagnament medicinal.
 Art.
 
-3d 6)
+3g 10
 
 3. obligaziun d'annunzia
+
 1 Persunas che cultiveschan 10 u dapli plantas da chonv ston annunziar quai a l'uffizi d'agricultura e da geoinfurmaziun.
 
 Questa annunzia sto vegnir fatga avant che las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
@@ -202,12 +281,12 @@ champ da lavur che correspunda a la scolaziun ed al perfecziunament ch'èn speci
 
 professiun, èn ellas obligadas da consultar ina persuna che posseda quellas enconuschientschas e quellas
 qualificaziuns specificas per la professiun.
-
 Art.
 
-7a 7)
+7a 11
 
 Consegna da medicaments tras medias e tras medis
+
 1 Per mintga diagnosa principala che vegn fatga da nov dastga vegnir consegnada ina giada la stgatla originala la pli
 
 pitschna d'in medicament.
@@ -215,12 +294,13 @@ pitschna d'in medicament.
 
 Art.
 
-7b 8)
+7b 12
 
 Servetsch d'urgenza da las apotecas
-Il servetsch d'urgenza permanent è garantì, sch'ina titulara respectivamain sch'in titular d'in diplom federal renconuschì u d'in diplom renconuschì en tut la
-Svizra sco apotecra respectivamain sco apotecher è cuntanschibla respectivamain cuntanschibel telefonicamain di e notg e sch'ella respectivamain sch'el
-cumpara entaifer 20 minutas en l'apoteca.
+
+Il servetsch d'urgenza permanent è garantì, sch'ina titulara respectivamain sch'in titular d'in diplom federal renconuschì u
+d'in diplom renconuschì en tut la Svizra sco apotecra respectivamain sco apotecher è cuntanschibla respectivamain
+cuntanschibel telefonicamain di e notg e sch'ella respectivamain sch'el cumpara entaifer 20 minutas en l'apoteca.
 
 2.
 Art.
@@ -228,8 +308,7 @@ Art.
 DISPOSIZIUNS TAR SINGULAS PROFESSIUNS
 8
 
-Igienicra / igienicher da dents;
-applicaziun da medicaments
+Igienicra / igienicher da dents; applicaziun da medicaments
 
 L'igienicra respectivamain l'igienicher da dents è autorisà da retrair, d'applitgar e da recumandar medicaments ch'èn
 usitads per pratitgar la professiun e che na pretendan betg in recept.
@@ -301,7 +380,6 @@ Art.
 1 A la naturopata respectivamain al naturopat èsi permess d'applitgar medicaments admess che na basegnan betg in
 
 recept u medicaments che na basegnan betg in'admissiun, e quai sco suonda:
-
 a)
 
 en il sectur spezial da l'omeopatia per medicaments omeopatics;
@@ -394,16 +472,17 @@ Art.
 
 16
 
-Sanitara / sanitar da salvament;
-applicaziun da medicaments
+Sanitara / sanitar da salvament; applicaziun da medicaments
 
 La direcziun medicinala dal servetsch da salvament e la media u il medi ch'è preschent al lieu da l'accident pon delegar
 a la sanitara respectivamain al sanitar da salvament l'autorisaziun d'applitgar medicaments.
 
 3.
-Art.
 
 SUBSTITUZIUN
+
+Art.
+
 17
 
 Durada
@@ -444,27 +523,25 @@ Art.
 
 Persunas che pratitgeschan l'acupunctura il mument da l'entrada en vigur da questa lescha ston ademplir las premissas
 da permissiun tenor l'artitgel 11 litera b u tenor l'artitgel 19, e quai fin ils 31 da fanadur 2006.
-20a 9)
-
 Art.
 
+20a 13
+
 Midada ed aboliziun da relaschs
+
 Las suandantas ordinaziuns vegnan midadas respectivamain abolidas sco suonda:
 1.
 
 Ordinaziun davart l'incassament da multas disciplinaras sin il lieu (DG 350.100)
-Art. 2 cifra 6
-6.
+Art. 2 cifra 6 14
+abolì
 
-en cas da surpassaments da la lescha davart ils fatgs da sanadad sco er da l'ordinaziun respectiva;
-
-per surpassaments da la protecziun da nunfimadras e da nunfimaders.
 2.
 
 Ordinaziun davart l'obligaziun d'annunziar la cultivaziun da chonv (cannabis sativa) e sia utilisaziun en il
+
 chantun Grischun (DG 504.360)
 abolì
-
 Art.
 
 21
@@ -476,15 +553,15 @@ Entrada en vigur, aboliziun dal dretg vertent
 
 a)
 
-las disposiziuns executivas tar l'ordinaziun per pratitgar professiuns da sanadad dals 26 d'avust 1997 10 ;
+las disposiziuns executivas tar l'ordinaziun per pratitgar professiuns da sanadad dals 26 d'avust 1997 15 ;
 
 b)
 
-l'ordinaziun davart l'examen per medis che lavuran cun metodas natiralas dals 17 da december 1996 11 ;
+l'ordinaziun davart l'examen per medis che lavuran cun metodas natiralas dals 17 da december 1996 16 ;
 
 c)
 
-l'ordinaziun davart substituts ed assistents da persunas medicinalas dals 27 d'october 1998 12 .
+l'ordinaziun davart substituts ed assistents da persunas medicinalas dals 27 d'october 1998 17 .
 
 annotaziun finala
 1
@@ -501,36 +578,59 @@ integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
 
 4
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+versiun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
 
 5
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
 
 6
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
 
 7
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
 
 8
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia da
+l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
 
 9
 
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia da
+l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
 
 10
 
-CUL 1997, 3956; CUL 2001, FUC 4209; CUL 2002, FUC 786
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia
+da l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
 
 11
 
-CUL 1996, 3786; CUL 2003, FUC 3010
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
 
 12
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+13
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+14
+
+aboliziun tenor CR dals d'avrigl 2008; entrà en vigur il 1. da matg 2008
+
+15
+
+CUL 1997, 3956; CUL 2001, FUC 4209; CUL 2002, FUC 786
+
+16
+
+CUL 1996, 3786; CUL 2003, FUC 3010
+
+17
 
 CUL 1998, 4239

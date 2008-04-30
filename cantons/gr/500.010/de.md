@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/45819/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/45824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 Gestützt auf Art. 45 der Kantonsverfassung vom 18. Mai / 14. September 2003 1
 von der Regierung erlassen am 28. März 2006
 I.
-Art.
 
 Gesundheitsförderung und Prävention
+
+Art.
+
 1
 
 Aufgaben
@@ -66,15 +68,18 @@ c)
 die Beschriftung von firmeneigenen Fahrzeugen mit Firmen- oder Produktenamen.
 
 Art.
+1
 
 3a 3
 
 Raucherräume
 
-1 Die Fläche der Räume für Raucherinnen und Raucher darf höchstens einen Drittel der Fläche der öffentlich
+4 Die Fläche der Räume für Raucherinnen und Raucher darf während der gesamten Dauer der Öffnungszeiten des
 
-zugänglichen geschlossenen Räume betragen. Bei Gastwirtschaftsbetrieben ist die der Konsumation von Speisen oder
-Getränken dienende Fläche massgebend.
+Betriebes höchstens einen Drittel der Fläche der öffentlich zugänglichen geschlossenen Räume betragen. Bei
+Gastwirtschaftsbetrieben ist die der Konsumation von Speisen oder Getränken dienende Fläche massgebend. Dancings,
+Discotheken, Bars (ausgenommen Hotelbars) und Nachtclubs haben den Nichtraucherschutz ebenfalls zu
+gewährleisten.
 2 Räume, bei denen zwei oder mehr der sie begrenzenden Flächen vollständig offen sind, gelten nicht als geschlossene
 
 Räume.
@@ -89,7 +94,76 @@ Raucherinnen und Raucher führen.
 
 Art.
 
-3b 4
+3b 5
+
+Ordnungsbussenverfahren
+1. Voraussetzungen
+
+1 Das für den Polizeibereich zuständige Mitglied des Gemeindevorstandes beziehungsweise die von der Gemeinde mit
+
+den polizeilichen Aufgaben betrauten Dritten sind befugt, Übertretungen der Bestimmung zum Schutz der
+Nichtrauchenden gemäss Artikel 15a Absatz 1 des Gesetzes mit einer Ordnungsbusse von 50 Franken zu ahnden.
+2 Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die Widerhandlung vom Polizeiorgan selber
+
+beobachtet wurde, der Sachverhalt rechtlich und tatsächlich eindeutig ist sowie die fehlbare Person die ihr zur Last
+
+gelegten Sachverhalt anerkennt und sich schuldig bekennt.
+Art.
+
+3c 6
+
+2. Verfahren
+
+1 Die fehlbare Person kann den Betrag sofort oder innert 30 Tagen bezahlen.
+2 Bezahlt eine fehlbare Person die Busse sofort, erhält sie eine Quittung. Mit der Bezahlung wird die Busse rechtskräftig.
+3 Bezahlt eine fehlbare Person die Busse nicht sofort, erhält sie ein Bussenformular. Bezahlt sie innert Frist, wird das
+
+Formular vernichtet. Andernfalls erfolgt die Verzeigung bei der zuständigen kommunalen Behörde und es wird das
+kostenpflichtige ordentliche Verwaltungsstrafverfahren durchgeführt.
+4 Bezahlt eine fehlbare Person mit Wohnsitz ausserhalb der Schweiz die Busse nicht sofort, hat sie den Betrag zu
+
+hinterlegen oder eine andere angemessene Sicherheitsleistung zu leisten.
+5 Bei Widerhandlungen von Kindern und Jugendlichen, die zum Zeitpunkt der Tat das 15. Altersjahr noch nicht vollendet
+
+haben, findet das Ordnungsbussenverfahren keine Anwendung.
+Art.
+
+3d 7
+
+3. Inhalt der Quittung und des Bussenformulars
+
+1 Die Quittung bestätigt lediglich den Empfang des bezahlten Ordnungsbussenbetrages. Sie ist anonym.
+2 Das Bussenformular hat folgende Angaben zu enthalten:
+
+a)
+
+Name, Vorname, Geburtsdatum und Wohnort der fehlbaren Person;
+
+b)
+
+Zeit und Ort der Widerhandlung gegen Artikel 15a Absatz 1 des Gesetzes über das Gesundheitswesen des
+Kantons Graubünden;
+
+c)
+
+den Bussenbetrag;
+
+d)
+
+den Hinweis, dass das ordentliche Verwaltungsstrafverfahren durchgeführt wird, sofern die Busse nicht innert 30
+Tagen bezahlt wird;
+
+e)
+
+das Datum der Abgabe des Bussenformulars;
+
+f)
+
+die Unterschrift des Polizeiorgans.
+
+Art.
+
+3e 8
 
 Hanfanbau
 1. Grundsatz
@@ -102,19 +176,18 @@ Zeitpunkt der Ernte voraussichtlich 0,3 Prozent übersteigt.
 ist, Proben zu erheben.
 Art.
 
-3c 5
+3f 9
 
 2. Ausnahmen
 
 Der Anbau von Hanfsorten, welche zum Betäubungsmittelkonsum geeignet sind, kann auf Gesuch hin vom
-
 Gesundheitsamt unter Auflage ausreichender Sicherheitsvorkehrungen bewilligt werden, sofern die gesuchstellende
 Person oder Firma über eine entsprechende Ausnahmebewilligung des Bundesamtes für Gesundheit verfügt und die
 Anwendung des aus dem Hanf gewonnen zum Betäubungsmittelkonsum geeigneten Stoffs unter medizinischer
 Begleitung erfolgt.
 Art.
 
-3d 6
+3g 10
 
 3. Meldepflicht
 
@@ -204,7 +277,7 @@ verfügt.
 Art.
 
 BESTIMMUNGEN ZU EINZELNEN BERUFEN
-7a 7
+7a 11
 
 Arzneimittelabgabe durch Ärztinnen und Ärzte
 
@@ -213,7 +286,7 @@ Arzneimittelabgabe durch Ärztinnen und Ärzte
 
 Art.
 
-7b 8
+7b 12
 
 Notfalldienst der Apotheken
 
@@ -321,7 +394,6 @@ Art.
 4. Berufspflichten
 
 Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es untersagt:
-
 a)
 
 Blutentnahmen und Injektionen vorzunehmen oder anderweitige Praktiken anzuwenden, die Körperverletzungen
@@ -359,9 +431,9 @@ Arztdiplom erteilt, wenn sie sich ausweisen über:
 a)
 
 einen Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung an einer
+
 schweizerischen Universität. Das Gesundheitsamt kann in begründeten Fällen eine abweichende
 Grundausbildung anerkennen;
-
 b)
 
 eine auf einer wissenschaftlich anerkannten Psychotherapiemethode basierende Ausbildung, deren Wirksamkeit
@@ -399,9 +471,11 @@ anwesende Arzt können der Rettungssanitäterin beziehungsweise dem Rettungssani
 von Arzneimitteln delegieren.
 
 3.
-Art.
 
 STELLVERTRETUNG
+
+Art.
+
 17
 
 Dauer
@@ -413,9 +487,11 @@ Berufsausübungsbewilligung wird bis zu einem Jahr erteilt.
 3 Die Bewilligungen können verlängert werden.
 
 IV.
-Art.
 
 Schlussbestimmungen
+
+Art.
+
 18
 
 Bestehende Bewilligungen
@@ -430,7 +506,6 @@ Naturheilkunde
 1. Befreiung von der Prüfung
 
 Personen, die vor dem In-Kraft-Treten dieser Verordnung gestützt auf die Reglemente oder Statuten des shp, der SBOTCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der
-
 Bewilligungsvoraussetzungen gemäss Artikel 11 erteilt.
 Art.
 
@@ -440,9 +515,9 @@ Art.
 
 Personen, die im Zeitpunkt des In-Kraft-Tretens dieser Verordnung die Akupunktur ausüben, haben bis zum 31. Juli
 2006 die Bewilligungsvoraussetzungen gemäss Artikel 11 litera b oder Artikel 19 zu erfüllen.
-20a 9
-
 Art.
+
+20a 13
 
 Änderung und Aufhebung von Erlassen
 
@@ -450,11 +525,8 @@ Die nachstehenden Verordnungen werden wie folgt geändert beziehungsweise aufgeh
 1.
 
 Verordnung über die Erhebung von Ordnungsbussen auf der Stelle (BR 350.100)
-Art. 2 Ziff. 6
-6.
-
-Bei Übertretung des Gesetzes über das Gesundheitswesen sowie der zugehörigen Verordnung;
-für Übertretungen des Nichtraucherschutzes.
+Art. 2 Ziff. 6 14
+Aufgehoben
 
 2.
 
@@ -474,15 +546,15 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 a)
 
 die Ausführungsbestimmungen zur Verordnung über die Ausübung von Berufen des Gesundheitswesens vom 26.
-August 1997 10 ;
+August 1997 15 ;
 
 b)
 
-die Verordnung über die Prüfung für Naturheilpraktiker vom 17. Dezember 1996 11 ;
+die Verordnung über die Prüfung für Naturheilpraktiker vom 17. Dezember 1996 16 ;
 
 c)
 
-die Verordnung über Stellvertreter und Assistenten von Medizinalpersonen vom 27. Oktober 1998 12 .
+die Verordnung über Stellvertreter und Assistenten von Medizinalpersonen vom 27. Oktober 1998 17 .
 
 Endnoten
 1
@@ -499,36 +571,59 @@ Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
 
 4
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Fassung gemäss RB vom 29. April 2008; am 1. Mai 2008 in Kraft getreten.
 
 5
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Einfügung gemäss RB vom 29. April 2008; am 1. Mai 2008 in Kraft getreten.
 
 6
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Einfügung gemäss RB vom 29. April 2008; am 1. Mai 2008 in Kraft getreten.
 
 7
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Einfügung gemäss RB vom 29. April 2008; am 1. Mai 2008 in Kraft getreten.
 
 8
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten; neue Artikelnumerierung als Folge der
+Einfügung der Artikel 3b bis 3d gemäss RB vom 29. April 2008.
 
 9
 
-Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten; neue Artikelnumerierung als Folge der
+Einfügung der Artikel 3b bis 3d gemäss RB vom 29. April 2008.
 
 10
 
-AGS 1997, 3956; AGS 2001, KA 4209; AGS 2002, KA 786
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten; neue Artikelnumerierung als Folge der
+Einfügung der Artikel 3b bis 3d gemäss RB vom 29. April 2008.
 
 11
 
-AGS 1996, 3786; AGS 2003, KA 3010
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
 
 12
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+13
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+14
+
+Aufhebung gemäss RB vom 29. April 2008; am 1. Mai 2008 in Kraft getreten.
+
+15
+
+AGS 1997, 3956; AGS 2001, KA 4209; AGS 2002, KA 786
+
+16
+
+AGS 1996, 3786; AGS 2003, KA 3010
+
+17
 
 AGS 1998, 4239
