@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080401-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 1° aprile 2008)
+del 26 giugno 1998 (Stato 1° maggio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -225,13 +225,105 @@ zioni di raccordo per i produttori indipendenti.
 
 energia elettrica da produttori indipendenti sono finanziate dagli esercenti della rete di
 trasmissione con un supplemento sui costi di trasmissione delle reti ad alta tensione.6
+Art. 7a7
+
+Condizioni di raccordo per l’elettricità generata a partire
+da energie rinnovabili; bandi di gara per misure efficienti sotto il
+profilo energetico
+
+1 I gestori di rete sono obbligati, nel loro comprensorio, a ritirare in una forma
+
+appropriata per la rete e a rimunerare tutta l’elettricità prodotta da nuovi impianti
+mediante l’utilizzazione di energia solare, geotermia, energia eolica, forza idrica fino
+a 10 MW, nonché biomassa e relative scorie, sempre che tali nuovi impianti abbiano
+un’ubicazione appropriata. Sono considerati nuovi gli impianti messi in esercizio,
+ampliati considerevolmente o rinnovati dopo il 1° gennaio 2006.
+2 La rimunerazione si basa sul prezzo di costo, nell’anno di costruzione, di impianti di
+
+riferimento corrispondenti alla tecnologia più efficiente. L’economicità a lungo
+termine della tecnologia costituisce un presupposto. Il Consiglio federale disciplina i
+dettagli, in particolare:
+a.
+
+il prezzo di costo per ogni tecnologia di generazione, categoria e classe di
+prestazione;
+
+b.
+
+la riduzione annua dell’ammontare della rimunerazione;
+
+c.
+
+la durata della rimunerazione a copertura dei costi, tenuto conto dell’ammortamento;
+
+d.
+
+la progressione periodica per la tecnologia fotovoltaica, tenendo conto
+dell’evoluzione dei costi;
+
+e.
+
+la definizione del plusvalore ecologico contenuto nella rimunerazione e le
+esigenze poste alla sua negoziabilità.
+
+3 Il Consiglio federale può disciplinare bandi di gara concernenti misure efficienti
+
+sotto il profilo energetico, in particolare per l’uso razionale e parsimonioso dell’energia elettrica negli edifici e nelle imprese.
+4 Della somma dei supplementi di cui all’articolo 15b capoverso 4 si può rivendicare
+
+al massimo:
+
+6
+7
+
+4
+
+a.
+
+per la forza idrica, il 50 per cento;
+
+b.
+
+per la tecnologia fotovoltaica:
+
+Nuovo testo giusta il n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore
+dal 1° gen. 2005 (RS 732.1).
+Introdotto dal n. 2 dell'all. alla L del 23 mar. 2007 sull'approvvigionamento elettrico, in
+vigore dal 1° gen. 2009 ad eccezione dei cpv. 2 e 3 in vigore dal 1° mag. 2008 (RS 734.7).
+
+730.0
+
+Legge
+
+1.
+2.
+3.
+
+il 5 per cento se le spese scoperte superano i 50 centesimi per kWh,
+il 10 per cento se le spese scoperte si situano tra i 40 e i 50 centesimi per
+kWh,
+il 20 per cento se le spese scoperte si situano tra i 30 e i 40 centesimi per
+kWh;
+
+c.
+
+per tutte le altre tecnologie, nonché per la tecnologia fotovoltaica se le spese
+scoperte ammontano a meno di 30 centesimi per kWh, il 30 per cento ciascuna;
+
+d.
+
+per i bandi di gara secondo il capoverso 3, il 5 per cento.
+
+5 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
+
+altri acquirenti.
 
 Capitolo 3: Impiego parsimonioso e razionale dell’energia
 Art. 8
 
 Impianti, veicoli e apparecchi prodotti in serie
 
-1 Il Consiglio federale emana prescrizioni concernenti:7
+1 Il Consiglio federale emana prescrizioni concernenti:8
 
 a.
 
@@ -253,7 +345,7 @@ apparecchi prodotti in serie il cui consumo di energia non è trascurabile.
 
 non sono rispettati, il Consiglio federale può prescrivere le esigenze applicabili alla
 commercializzazione di tali impianti, veicoli e apparecchi. Esso emana simili esigenze per gli apparecchi dal consumo elettrico considerevole, ampiamente diffusi e
-tecnicamente aggiornati, nonché per il consumo standby.8
+tecnicamente aggiornati, nonché per il consumo standby.9
 4 Al posto delle esigenze relative alla commercializzazione, il Consiglio federale può
 
 introdurre strumenti economici.
@@ -261,28 +353,25 @@ introdurre strumenti economici.
 
 di organizzazioni specializzate riconosciute. Le esigenze relative alla commercializzazione e gli obiettivi degli strumenti economici devono essere adeguati secondo
 lo stato della tecnica e gli sviluppi internazionali.
+
+8
+9
+
+Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
+23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7).
+Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
+23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7).
+
+5
+
+730.0
+
+Energia
+
 6 Tutti i provvedimenti che il Consiglio federale prende in virtù dei capoversi 1–5
 
 devono rispettare le prescrizioni della presente legge concernenti la collaborazione
 con l’economia.
-
-6
-7
-8
-
-4
-
-Nuovo testo giusta il n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore
-dal 1° gen. 2005 (RS 732.1).
-Nuovo testo giusta il n. 2 dell'all. alla L sull’approvvigionamento elettrico del
-23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7; RU 2008 775).
-Nuovo testo giusta il n. 2 dell'all. alla L sull’approvvigionamento elettrico del
-23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7; RU 2008 775).
-
-730.0
-
-Legge
-
 Art. 9
 
 Edifici
@@ -336,6 +425,12 @@ sviluppo iniziale di nuove tecnologie energetiche, in particolare nell’ambito 
 Tiene conto al riguardo degli sforzi dei Cantoni e dell’economia.
 2 Sentito il Cantone interessato, può sostenere:
 
+6
+
+730.0
+
+Legge
+
 a.
 
 impianti e progetti pilota e di dimostrazione;
@@ -344,12 +439,8 @@ b.
 
 esperimenti sul terreno e analisi destinati a provare e valutare tecniche energetiche, la valutazione di provvedimenti di politica energetica o la rilevazione
 dei dati necessari.
-5
 
-730.0
 Art. 13
-
-Energia
 
 Impiego dell’energia e recupero del calore residuo
 
@@ -404,19 +495,19 @@ Contributi globali
 
 (art. 13), la Confederazione può versare contributi globali annui ai Cantoni. Sostiene
 singoli progetti in questo settore solo in casi eccezionali.
+
+7
+
+730.0
+
+Energia
+
 2 I contributi globali sono versati ai Cantoni che attuano propri programmi promo-
 
 zionali a sostegno di provvedimenti per l’impiego parsimonioso e razionale
 dell’energia come pure per l’impiego di energie rinnovabili e il recupero del calore
 residuo. Almeno il 50 per cento dell’importo globale versato a un Cantone è riservato
 al promovimento di provvedimenti presi da privati.
-
-6
-
-730.0
-
-Legge
-
 3 I contributi globali non devono superare il credito annuo autorizzato dal Cantone per
 
 la realizzazione del programma. Il loro importo è calcolato secondo l’ammontare di
@@ -447,6 +538,9 @@ Compiti affidati a organizzazioni dell’economia
 1 Il Consiglio federale può affidare a organizzazioni dell’economia in particolare i
 
 seguenti compiti:
+
+8
+
 a.
 
 convenire indicazioni uniformi e comparabili del consumo energetico di
@@ -475,15 +569,13 @@ fungere da intermediario, segnatamente mediante l’informazione, la consulenza 
 impianti destinati alla produzione poco inquinante e all’impiego parsimonioso
 e razionale dell’energia;
 
-g.
-
-convenire obiettivi di sviluppo del consumo energetico dei grandi consumatori.
-
-7
+Legge
 
 730.0
 
-Energia
+g.
+
+convenire obiettivi di sviluppo del consumo energetico dei grandi consumatori.
 
 2 La Confederazione e, nel quadro delle loro competenze, i Cantoni possono favorire
 
@@ -550,11 +642,11 @@ chi che consumano energia è tenuto a fornire alle autorità federali le informa
 indispensabili per la preparazione e la realizzazione dei provvedimenti, come pure per
 la verifica della loro efficacia.
 
-8
+9
 
 730.0
 
-Legge
+Energia
 
 2 Gli interessati forniscono i documenti necessari alle autorità e garantiscono loro
 l’accesso agli impianti durante il normale orario di lavoro.
@@ -598,7 +690,7 @@ Protezione giuridica
 
 1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-rali sull’amministrazione della giustizia federale.9
+rali sull’amministrazione della giustizia federale.10
 2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
 
 (art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
@@ -611,17 +703,18 @@ L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti d
 federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
 delle sue disposizioni d’applicazione.
 
-9
+10
+
+10
 
 Nuovo testo giusta il n. 69 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
-9
-
 730.0
-Art. 27
 
-Energia
+Legge
+
+Art. 27
 
 Espropriazione
 
@@ -631,7 +724,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 193010 sull’espropriazione. Essi prevedono che:
+del 20 giugno 193011 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -645,7 +738,7 @@ dall’espropriazione.
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
 
-Capitolo 7:11 Disposizione penale
+Capitolo 7:12 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -653,7 +746,7 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis. 12 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
+abis. 13 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
 5bis);
 b.
 
@@ -669,16 +762,14 @@ dichiarata punibile oppure contravviene a una decisione che gli è stata notific
 2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
 3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
 
-alla legge federale del 22 marzo 197413 sul diritto penale amministrativo. L’autorità
+alla legge federale del 22 marzo 197414 sul diritto penale amministrativo. L’autorità
 competente è l’Ufficio federale.
 
-10
 11
-
 12
-13
 
-10
+13
+14
 
 RS 711
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
@@ -688,16 +779,18 @@ Introdotta dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nuclea
 1° gen. 2005 (RS 732.1).
 RS 313.0
 
+11
+
 730.0
 
-Legge
+Energia
 
 Capitolo 8: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 14 dicembre 199014 sull’impiego parsimonioso e razionale
+Il decreto federale del 14 dicembre 199015 sull’impiego parsimonioso e razionale
 dell’energia è abrogato.
 Art. 30
 
@@ -706,19 +799,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:15 1° gennaio 1999
+Data dell’entrata in vigore:16 1° gennaio 1999
 L’articolo 15 entra in vigore il 1° gennaio 2000.
 
-14
 15
-
-[RU 1991 1018]
-DCF del 7 dic. 1998 (RU 1999 206).
-
-11
-
-730.0
+16
 
 12
 
-Energia
+[RU 1991 1018]
+DCF del 7 dic. 1998 (RU 1999 206).
