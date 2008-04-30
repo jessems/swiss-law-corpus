@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 1er avril 2008)
+du 23 mars 2007 (Etat le 1er mai 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -1029,11 +1029,11 @@ de la présente loi.
 
 Date de l’entrée en vigueur7: 1er janv. 2008
 Art. 21 et 22: 15 juillet 20078
-Ch. 2 de l'annexe (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur
+Ch. 2 de l’annexe (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur
 l’énergie): 1er avril 20089
-Ch. 2 de l'annexe (art. 7a, al. 2 et 3, de la modification de la loi sur l’énergie):
+Ch. 2 de l’annexe (art. 7a, al. 2 et 3, de la modification de la loi sur l’énergie):
 1er mai 200810
-Les art. 13 al. 1, 2, et le ch. 2 de l'annexe (dispositions restantes): 1er janvier 200911
+Les art. 13 al. 1, 2, et le ch. 2 de l’annexe (dispositions restantes): 1er janvier 200911
 
 6
 7
@@ -1101,7 +1101,8 @@ samment garanti à long terme, la Confédération et les cantons créent en temp
 16
 
 RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0. La modification de l'art. 8 al. 1 (phrase introductive) et de l'al. 3 mentionnée cidessous est insérée dans ladite loi.
+RS 730.0. La modification de l’art. 8 al. 1 (phrase introductive) et de l’al. 3 mentionnée
+ci-dessous est insérée dans ladite loi.
 
 Approvisionnement en électricité
 
@@ -1144,84 +1145,7 @@ marché. Le Conseil fédéral règle les modalités.
 
 mêmes prix que pour les autres acheteurs.
 Art. 7a
-
-Conditions de raccordement pour l’électricité provenant d’énergies
-renouvelables, appels d’offres publics concernant les mesures
-d’efficacité énergétique
-
-1 Les gestionnaires de réseau sont tenus de reprendre sous une forme adaptée au
-
-réseau et de rétribuer toute l’électricité produite dans des installations nouvelles
-situées dans leur zone de desserte, adaptées au site concerné et utilisant l’énergie
-solaire, l’énergie géothermique, l’énergie éolienne, l’énergie hydraulique jusqu’à
-une puissance de 10 MW, ainsi que la biomasse et les déchets provenant de la biomasse. Sont considérées comme nouvelles les installations mises en service, notablement agrandies ou rénovées après le 1er janvier 2006.
-2 La rétribution est calculée d’après les coûts de production prévalant la même année
-
-pour les installations de référence qui correspondent à la technique la plus efficace.
-La rentabilité à long terme de la technique en question est un préalable. Le Conseil
-fédéral règle les modalités, en particulier:
-a.
-
-les coûts de production par technique de production, catégorie et classe de
-puissance;
-
-b.
-
-la réduction annuelle du montant de la rétribution;
-
-c.
-
-la durée de la rétribution couvrant les coûts, compte tenu de l’amortissement;
-
-17
-
-734.7
-
-Energie
-
-d.
-
-l’augmentation périodique de capacité pour la photovoltaïque, compte tenu
-de l’évolution des coûts;
-
-e.
-
-la définition de la plus-value écologique liée à la rétribution et les conditions
-mises à sa commercialisation.
-
-3 Le Conseil fédéral peut régler les appels d’offres publics concernant les mesures
-
-d’efficacité énergétique, notamment pour l’utilisation rationnelle et économique
-d’électricité dans les habitations et les entreprises.
-4 Le produit du supplément visé à l’art. 15b, al. 4, doit être réparti entre:
-
-a.
-
-l’énergie hydraulique, à hauteur de 50 % au maximum;
-
-b.
-
-l’énergie photovoltaïque:
-1. à hauteur de 5 % au maximum tant que les coûts non couverts dépassent 50 centimes par kWh,
-2. à hauteur de 10 % au maximum tant que les coûts non couverts sont
-compris entre 40 et 50 centimes par kWh,
-3. à hauteur de 20 % au maximum tant que les coûts non couverts sont
-compris entre 30 et 40 centimes par kWh;
-
-c.
-
-les autres technologies, à hauteur de 30 % chacune au maximum ainsi que
-l’énergie photovoltaïque tant que les coûts non couverts sont inférieurs à
-30 centimes par kWh;
-
-d.
-
-les coûts des appels d’offres publics concernant les mesures d’efficacité
-énergétique au sens de l’al. 3, à hauteur de 5 %.
-
-5 Les gestionnaires de réseau fournissent l’énergie aux producteurs en pratiquant les
-
-mêmes prix que pour les autres acheteurs.
+...14
 Art. 7b
 
 Fourniture d’électricité provenant de sources d’énergie
@@ -1241,15 +1165,18 @@ de l’utilisation économe et rationnelle de l’électricité ainsi que du rec
 4 S’il apparaît que les objectifs fixés à l’art. 1, al. 3 et 4, ne peuvent pas être atteints,
 
 le Conseil fédéral peut, à partir de 2016, imposer aux entreprises chargées de
-l’approvisionnement en électricité des instructions contraignantes pour la fourniture
-d’électricité provenant d’énergies renouvelables. Le Conseil fédéral règle les modalités, en particulier:
+14
 
-18
+Texte inséré dans ladite ordonnance.
 
-Approvisionnement en électricité
+17
 
 734.7
 
+Energie
+
+l’approvisionnement en électricité des instructions contraignantes pour la fourniture
+d’électricité provenant d’énergies renouvelables. Le Conseil fédéral règle les modalités, en particulier:
 a.
 
 l’augmentation des capacités issues d’énergies renouvelables;
@@ -1314,16 +1241,17 @@ Supplément sur les coûts de transport des réseaux à haute tension
 1 La société nationale du réseau de transport perçoit un supplément sur les coûts de
 
 transport des réseaux à haute tension pour financer:
+
+18
+
+Approvisionnement en électricité
+
+734.7
+
 a.
 
 les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
 al. 1, et 28a, al. 1;
-
-19
-
-734.7
-
-Energie
 
 b.
 
@@ -1359,7 +1287,7 @@ Titre précédant l’art. 15c
 Chapitre 4a Conventions internationales
 Art. 15c
 Sous réserve de l’art. 7a, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration14, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
+du gouvernement et de l’administration15, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
 Art. 19, al. 1, 1re phrase
 1 Les cantons exécutent les art. 6 et 9; la Confédération les soutient dans cette tâche.
 
@@ -1371,16 +1299,15 @@ présente loi et fait rapport à l’Assemblée fédérale sur les résultats ob
 situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
 ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
 requises.
-
-14
-
-20
+15
 
 RS 172.010
 
-Approvisionnement en électricité
+19
 
 734.7
+
+Energie
 
 Art. 25, al. 1bis
 1bis Les litiges portant sur les conditions de raccordement des installations productrices d’énergie et les suppléments sur les coûts de transport (art. 7, 7a, 15b et 28a)
@@ -1398,7 +1325,7 @@ Dispositions transitoires relatives à la modification du 23 mars 2007
 
 pendants pour la reprise d’électricité produite par des installations utilisant des
 énergies renouvelables, les conditions de raccordement au sens de l’art. 7 dans sa
-version du 26 juin 199815 sont applicables jusqu’au 31 décembre 2035 pour les
+version du 26 juin 199816 sont applicables jusqu’au 31 décembre 2035 pour les
 installations hydroélectriques et jusqu’au 31 décembre 2025 pour toutes les autres
 installations.
 2 S’agissant des contrats au sens de l’al. 1 qui portent sur la reprise de l’électricité
@@ -1407,7 +1334,7 @@ produite par les centrales hydrauliques, la Commission de l’électricité peut
 dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
 manifeste entre le prix de reprise et les coûts de production.
 
-3. Loi du 24 juin 1902 sur les installations électriques16
+3. Loi du 24 juin 1902 sur les installations électriques17
 Art. 15, al. 2
 ...
 Art. 15a
@@ -1419,26 +1346,32 @@ Art. 44
 Art. 55
 ...
 
-15
 16
+17
+
+20
 
 RO 1999 197
 RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-21
+Approvisionnement en électricité
 
 734.7
 
-4. Loi du 24 mars 1995 sur les bourses17
+4. Loi du 24 mars 1995 sur les bourses18
 Art. 2, let. b
 ...
 Art. 2a
 ...
 
-17
-
-22
+18
 
 RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+21
+
+734.7
+
+22
 
 Energie
