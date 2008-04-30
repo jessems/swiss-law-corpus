@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "613.1"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65235/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/65240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12622"
 format: "pdf"
 ---
@@ -525,9 +525,10 @@ a) Grundsatz
 Wohnsitzgemeinde jährlich eine Ersatzabgabe von Fr. 170.–.
 2 Personen, die keine Einkommenssteuer gemäss Art. 40 des Steuergesetzes 5 zu entrichten haben, leisten jährlich
 eine Ersatzabgabe von Fr. 50.–.
-3 Ehegatten von Dienst leistenden Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, sind von der
+3 Die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder der Partner aus eingetragener Partnerschaft,
 
-Leistung der Ersatzabgabe befreit.
+welche beziehungsweise welcher mit der Dienst leistenden Person in rechtlich und tatsächlich ungetrennter Ehe
+beziehungsweise eingetragener Partnerschaft lebt, ist von der Leistung der Ersatzabgabe befreit. 18
 4 Der Regierungsrat kann die Ersatzabgabe der Teuerung anpassen.
 
 Art. 39
@@ -603,8 +604,8 @@ Art. 47
 3. Inanspruchnahme von Sachen
 
 1 Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken Liegenschaften, Gebäude, Fahrzeuge und
-andere Sachen Dritter benützen.
 
+andere Sachen Dritter benützen.
 2 Die Eigentümer der beanspruchten Sachen sind im Übungsfalle vorgängig und im Ernstfall so rasch als möglich vom
 Feuerwehrkommandanten oder dessen Stellvertretung zu orientieren.
 3 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
@@ -682,9 +683,10 @@ Art. 55
 Löschmittel Dritter
 
 1 Eigentümer von Löschwasser oder anderer Löschmittel sind verpflichtet, diese im Brandfall zur Verfügung zu stellen.
-2 Die politische Gemeinde des Brandortes hat den entstandenen Schaden, soweit dieser nicht anderweitig ersetzt wird,
 
+2 Die politische Gemeinde des Brandortes hat den entstandenen Schaden, soweit dieser nicht anderweitig ersetzt wird,
 zu vergüten.
+
 IV.
 
 STRAF- UND RECHTSSCHUTZBESTIMMUNGEN 14
@@ -716,9 +718,9 @@ Beschwerde bei der zuständigen Direktion angefochten werden.
 3 Verfügungen und Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen des Regierungsrates können
 binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 4 Streitigkeiten oder Schadenersatzansprüche von Motorfahrzeughalterinnen und -haltern oder Grundeigentümerinnen
-
 und -eigentümern gegenüber Gemeinden sowie das Rückgriffsrecht gemäss § 145 Abs. 3 der Feuerschutzverordnung 7
 unterliegen der Beurteilung durch die Zivilgerichte.
+
 V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -763,9 +765,8 @@ Art. 60b
 2. Abgeltung für die Investition 13
 
 1 Nebst den Kosten gemäss Art. 10d Abs. 2 hat die kantonale Sachversicherung an den Kanton jährlich eine Abgeltung
-für die Investition des Kantons für die Stützpunktfeuerwehr von Fr. 100'000.– bis zu einem Gesamtbetrag von Fr. 2.2
-
-Mio. zu leisten.
+für die Investition des Kantons für die Stützpunktfeuerwehr von Fr. 100'000.- bis zu einem Gesamtbetrag von Fr. 2.2 Mio.
+zu leisten.
 2 Eine allfällige Entschädigung der Gemeinde Stans im Sinne von Art. 8 der Vereinbarung vom 12. Juni / 28. August /
 25. September 1995 betreffend die Mitbenutzung des Feuerwehrgebäudes Stans für die Stützpunktfeuerwehr wird
 anteilsmässig zwischen dem Kanton und der kantonalen Sachversicherung aufgeteilt.
@@ -906,3 +907,7 @@ Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1821, A 2006, 2
 17
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+18
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
