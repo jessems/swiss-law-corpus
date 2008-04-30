@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Ordinanza del 10 novembre 2004 concernente l'abbandono del contingentamento lattiero (OACL)"
 short: "OACL"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’abbandono del contingentamento lattiero
 (OACL)
-del 10 novembre 2004 (Stato 21 marzo 2006)
+del 10 novembre 2004 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 36a capoverso 2 e 177 capoverso 1 della legge federale del
@@ -210,30 +210,36 @@ contingentamento della produzione lattiera (OCL) non vengono computati.
 2 Il quantitativo di base aumenta o diminuisce in seguito agli adeguamenti di cui agli
 
 articoli 7–10.
-Art. 7
+3 Un contingente assegnato giusta l’articolo 3b OCL viene computato nel quantitativo
 
-Adeguamento in caso di acquisto di animali che danno diritto
-a contingenti supplementari
+di base a condizione che il produttore in questione, nell’anno lattiero 2008/09,
+produca e commercializzi egli stesso latte. Se il latte commercializzato da tale produttore non raggiunge il quantitativo computato, il quantitativo di base è ridotto in
+maniera corrispettiva.3
 
-In caso di acquisto di un animale che soddisfa i requisiti dell’articolo 11 OCL3, l’anno
-lattiero seguente la data di inoltro della domanda il quantitativo di base dell’organizzazione aumenta di 2000 chilogrammi per animale.
 2
 3
 
 RS 916.350.1
-RS 916.350.1
+Introdotto dal n. I dell'O del 16 gen. 2008, in vigore dal 1° mag. 2008 (RU 2008 373).
 
 3
 
 916.350.4
-Art. 8
+Art. 7
 
 Agricoltura
+
+Adeguamento in caso di acquisto di animali che danno diritto
+a contingenti supplementari
+
+In caso di acquisto di un animale che soddisfa i requisiti dell’articolo 11 OCL4, l’anno
+lattiero seguente la data di inoltro della domanda il quantitativo di base dell’organizzazione aumenta di 2000 chilogrammi per animale.
+Art. 8
 
 Adeguamento in caso di trasferimento di contingenti
 
 Se i contingenti sono ripresi dai produttori o ritrasferiti ad essi giusta gli articoli 3, 4 o
-5 OCL4, il quantitativo di base dell’organizzazione aumenta nella misura dei contingenti ripresi.
+5 OCL5, il quantitativo di base dell’organizzazione aumenta nella misura dei contingenti ripresi.
 Art. 9
 
 Adeguamento in caso di scadenza di un contratto di allevamento
@@ -241,7 +247,7 @@ Adeguamento in caso di scadenza di un contratto di allevamento
 1 Se un contingente viene ritrasferito a un produttore nella regione di montagna dopo
 
 la scadenza di un contratto di allevamento giusta l’articolo 4 capoverso 1 lettera b
-OCL5, il quantitativo di base dell’organizzazione diminuisce nella stessa misura.
+OCL6, il quantitativo di base dell’organizzazione diminuisce nella stessa misura.
 2 Se entrambi i produttori in questione sono esclusi dal contingentamento lattiero, i
 
 quantitativi di base delle rispettive organizzazioni vengono adeguati in modo corrispondente.
@@ -268,7 +274,22 @@ Scioglimento di un’organizzazione
 Se un’organizzazione viene sciolta e i produttori non passano a un’altra organizzazione giusta l’articolo 10 capoverso 1, l’Ufficio federale dell’agricoltura (Ufficio
 federale) assegna ai singoli produttori in questione un contingente corrispondente alla
 rispettiva quota del quantitativo di base.
+
+4
+5
+6
+
+4
+
+RS 916.350.1
+RS 916.350.1
+RS 916.350.1
+
+Abbandono del contingentamento lattiero
+
 Art. 12
+
+916.350.4
 
 Quantitativo supplementare
 
@@ -279,18 +300,6 @@ quantitativo supplementare di latte (quantitativo supplementare).
 
 dimostrare il bisogno di tale quantitativo supplementare. L’approvazione è valida un
 anno lattiero.
-
-4
-5
-
-4
-
-RS 916.350.1
-RS 916.350.1
-
-Abbandono del contingentamento lattiero
-
-916.350.4
 
 Sezione 4: Ripartizione dei quantitativi e compiti delle organizzazioni
 Art. 13
@@ -324,7 +333,7 @@ Amministrazione
 e procede agli adeguamenti.
 2 Inoltre, le incombono i compiti seguenti:
 
-a.6 aggiornamento dei dati concernenti il latte commercializzato;
+a.7 aggiornamento dei dati concernenti il latte commercializzato;
 b.
 
 aggiornamento del quantitativo di base secondo gli adeguamenti attuati nel
@@ -336,14 +345,27 @@ preparazione della documentazione per il controllo trimestrale del quantitativo 
 
 d.
 
-...7
+...8
 
 3 L’organizzazione
 
 che delega l’amministrazione a un altro servizio deve darne
-notifica all’Ufficio federale.8
+notifica all’Ufficio federale.9
 
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogata dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+
+5
+
+916.350.4
 Art. 15
+
+Agricoltura
 
 Sanzioni
 
@@ -351,21 +373,7 @@ Sanzioni
 2 Per garantire il rispetto delle proprie disposizioni l’organizzazione deve applicare le
 
 sanzioni che ha deciso.
-
-6
-7
-8
-
-Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
-Abrogata dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
-Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
-
-5
-
-916.350.4
 Art. 16
-
-Agricoltura
 
 Obbligo di notifica
 
@@ -385,9 +393,9 @@ del latte;
 c.
 
 entro il giorno 10 del mese seguente, il latte commercializzato in un mese da
-ogni produttore.9
+ogni produttore.10
 
-2 e 3 ...10
+2 e 3 ...11
 
 Sezione 5: Procedura
 Art. 17
@@ -399,8 +407,8 @@ Domande
 federale. L’organizzazione inoltra la domanda per i produttori ad essa associati.
 2 Le domande devono contenere in particolare le seguenti indicazioni:
 
-9
 10
+11
 
 6
 
@@ -437,8 +445,8 @@ g.
 
 prova che l’amministrazione è garantita.
 
-Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
-Abrogati dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogati dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
 
 Abbandono del contingentamento lattiero
 
@@ -455,11 +463,11 @@ devono essere esclusi dal contingentamento lattiero.
 2 Se l’organizzazione adempie le condizioni giusta gli articoli 3, 4 o 5, può inoltrare
 
 entro fine febbraio le domande per produttori che non sono stati indicati nella
-domanda di cui al capoverso 1.11
+domanda di cui al capoverso 1.12
 3 Le domande di produttori che vogliono essere esclusi dal contingentamento lattiero
 
 e che entrano a far parte di un’organizzazione, i cui produttori sono già stati esclusi dal
-contingentamento lattiero, vanno inoltrate entro fine febbraio.12
+contingentamento lattiero, vanno inoltrate entro fine febbraio.13
 Art. 19
 
 Decisione
@@ -483,8 +491,8 @@ Ai fini della commercializzazione di un quantitativo supplementare giusta
 l’articolo 12 vanno inoltrati all’Ufficio federale in particolare i seguenti documenti e
 prove:
 
-11
 12
+13
 
 a.
 
@@ -510,8 +518,8 @@ e.
 prova che il valorizzatore del latte è responsabile della determinazione e del
 controllo del quantitativo di latte.
 
-Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
-Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
 
 7
 
@@ -545,9 +553,9 @@ il quantitativo di base a loro disposizione in un anno lattiero;
 
 b.
 
-gli adeguamenti del quantitativo di base.13
+gli adeguamenti del quantitativo di base.14
 
-3 ... 14
+3 ... 15
 4 Le organizzazioni soggiacciono alla vigilanza dell’Ufficio federale.
 
 Art. 23
@@ -557,10 +565,10 @@ Entrata in vigore e durata di validità
 La presente ordinanza entra in vigore il 1° gennaio 2005 ed è valida fino al 30 aprile
 2009.
 
-13
 14
+15
 
 8
 
-Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
-Abrogato dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).

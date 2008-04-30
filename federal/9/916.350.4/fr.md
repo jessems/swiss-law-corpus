@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL)"
 short: "OECL"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’exemption du contingentement laitier
 916.350.4
 
 (OECL)
-du 10 novembre 2004 (Etat le 21 mars 2006)
+du 10 novembre 2004 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 36a, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -218,32 +218,37 @@ contingents supplémentaires visés à l’art. 11 de l’ordonnance du 7 décem
 sur le contingentement laitier (OCL)2 ne sont pas imputables.
 2 La quantité de base augmente ou diminue en fonction des adaptations prévues aux
 art. 7 à 10.
+3 Une attribution de contingent en vertu de l’art. 3b OCL est imputée à la quantité de
 
-Art. 7
-
-Adaptation pour achat d’animaux donnant droit à un contingent
-supplémentaire
-
-Lors d’un achat d’animaux répondant aux conditions fixées à l’art. 11 OCL3, la
-quantité de base de l’organisation augmente de 2000 kilogrammes par animal dès
-l’année laitière suivant le dépôt de la demande.
+base sous réserve que le producteur concerné ait produit et commercialisé lui-même
+du lait durant l’année laitière 2008/09. Si la quantité de lait commercialisé par ce
+producteur n’atteint pas le volume attribué, la quantité de base est réduite en conséquence.3
 
 2
 3
 
 RS 916.350.1
-RS 916.350.1
+Introduit par le ch. I de l'O du 16 janv. 2008, en vigueur depuis le 1er mai 2008
+(RO 2008 373).
 
 3
 
 916.350.4
-Art. 8
+Art. 7
 
 Agriculture
 
+Adaptation pour achat d’animaux donnant droit à un contingent
+supplémentaire
+
+Lors d’un achat d’animaux répondant aux conditions fixées à l’art. 11 OCL4, la
+quantité de base de l’organisation augmente de 2000 kilogrammes par animal dès
+l’année laitière suivant le dépôt de la demande.
+Art. 8
+
 Adaptation pour report de contingent
 
-Lorsque des contingents visés aux art. 3, 4 ou 5 OCL4 sont transférés ou repris par
+Lorsque des contingents visés aux art. 3, 4 ou 5 OCL5 sont transférés ou repris par
 des producteurs, la quantité de base de l’organisation augmente en fonction de ces
 contingents.
 Art. 9
@@ -252,7 +257,7 @@ Adaptation à l’échéance d’un contrat d’élevage
 
 1 Lorsqu’un contingent est repris par un producteur de la région de montagne à
 
-l’échéance d’un contrat d’élevage selon l’art. 4, al. 1, let. b, OCL5, la quantité de
+l’échéance d’un contrat d’élevage selon l’art. 4, al. 1, let. b, OCL6, la quantité de
 base de l’organisation diminue d’autant.
 2 Si les deux producteurs concernés sont exemptés du contingentement, les quantités
 
@@ -288,21 +293,23 @@ Quantité supplémentaire
 1 L’organisation peut commercialiser une quantité de lait supplémentaire (quantité
 
 supplémentaire) avec l’accord de l’office.
-2 L’office donne son accord si l’organisation peut prouver qu’elle a besoin de la
-
-quantité supplémentaire. L’accord est valable pour une année laitière.
-
 4
 5
+6
 
 4
 
+RS 916.350.1
 RS 916.350.1
 RS 916.350.1
 
 Exemption du contingentement laitier
 
 916.350.4
+
+2 L’office donne son accord si l’organisation peut prouver qu’elle a besoin de la
+
+quantité supplémentaire. L’accord est valable pour une année laitière.
 
 Section 4
 
@@ -329,7 +336,8 @@ de base et de la quantité supplémentaire au sein de l’organisation.
 3 Lorsqu’une organisation de producteurs compte des membres qui sont également
 
 affiliés à une interprofession, sa réglementation quantitative doit indiquer la manière
-dont les décisions de l’interprofession en matière de quantités seront prises en compte.
+dont les décisions de l’interprofession en matière de quantités seront prises
+en compte.
 Art. 14
 
 Administration
@@ -339,7 +347,7 @@ Administration
 membres et procède aux adaptations.
 2 En outre, elle doit accomplir les tâches suivantes:
 
-a.6 mettre à jour les données sur le lait commercialisé;
+a.7 mettre à jour les données sur le lait commercialisé;
 b.
 
 corriger la quantité de base selon les adaptations réalisées dans le courant
@@ -352,35 +360,37 @@ de la quantité supplémentaire;
 
 d.
 
-...7
+...8
 
-3 Si l’organisation mandate un autre service pour l’administration, elle doit l’annoncer à l’office.8
+3 Si l’organisation mandate un autre service pour l’administration, elle doit l’annon-
 
+cer à l’office.9
 Art. 15
 
 Sanctions
 
 1 Les sanctions doivent être consignées dans un règlement.
-2 L’organisation doit prendre les sanctions qu’elle a prévues pour faire respecter ses
 
-dispositions.
-
-6
 7
 8
+9
 
-Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 895).
-Abrogée par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
-Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Abrogée par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 895).
 
 5
 
 916.350.4
-Art. 16
 
 Agriculture
+
+2 L’organisation doit prendre les sanctions qu’elle a prévues pour faire respecter ses
+
+dispositions.
+Art. 16
 
 Obligation d’annoncer
 
@@ -400,9 +410,9 @@ d’achat de lait;
 c.
 
 jusqu’au 10e jour du mois suivant, la quantité de lait totale commercialisée
-en un mois par chaque producteur. 9
+en un mois par chaque producteur. 10
 
-2 et 3 ...10
+2 et 3 ...11
 
 Section 5
 
@@ -416,6 +426,11 @@ Demandes
 
 l’office. L’organisation dépose la demande pour les producteurs qui y sont affiliés.
 2 Les demandes doivent notamment contenir les indications suivantes:
+
+10
+11
+
+6
 
 a.
 
@@ -447,7 +462,15 @@ g.
 
 la preuve que l’administration est assurée.
 
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Abrogés par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
+
+Exemption du contingentement laitier
+
 Art. 18
+
+916.350.4
 
 Délai pour le dépôt des demandes
 
@@ -455,27 +478,14 @@ Délai pour le dépôt des demandes
 
 moins six mois avant le début de l’année laitière (1er mai) à partir de laquelle
 l’exemption doit prendre effet.
-9
-10
-
-6
-
-Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 895).
-Abrogés par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
-
-Exemption du contingentement laitier
-
-916.350.4
-
 2 Si l’organisation remplit les exigences mentionnées aux art. 3, 4 ou 5, elle peut
 
 présenter, jusqu’à fin février, une demande pour des producteurs non mentionnés
-dans la demande visée à l’al. 1.11
+dans la demande visée à l’al. 1.12
 3 Les demandes de producteurs souhaitant être exemptés du contingentement et
 
 s’associer à une organisation dont les membres bénéficient déjà de l’exemption,
-doivent être présentées jusqu’à fin février.12
+doivent être présentées jusqu’à fin février.13
 Art. 19
 
 Décision
@@ -494,6 +504,10 @@ supplémentaire
 
 Pour la commercialisation d’une quantité supplémentaire en vertu de l’art. 12, il
 convient de soumettre à l’office notamment les documents et preuves suivants:
+
+12
+13
+
 a.
 
 la preuve que la quantité supplémentaire demandée ne dépasse pas les besoins accrus en matière première;
@@ -518,7 +532,18 @@ e.
 la preuve que l’utilisateur est responsable de la fixation et du contrôle de la
 quantité de lait, et l’attestation de la manière dont il assumera cette responsabilité.
 
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+
+7
+
+916.350.4
+
 Section 6
+
+Agriculture
 
 Contrôles et mesures administratives
 
@@ -526,21 +551,6 @@ Art. 21
 1 L’office convient avec les organisations des modalités d’une appréciation pério-
 
 dique commune de la situation de celles-ci en matière de production et de ventes.
-
-11
-12
-
-Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 895).
-Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 895).
-
-7
-
-916.350.4
-
-Agriculture
-
 2 Les infractions de l’organisation aux dispositions de la présente ordonnance sont
 
 punies par des mesures administratives.
@@ -565,9 +575,9 @@ la quantité de base dont elles disposent durant une année laitière;
 
 b.
 
-les adaptations de la quantité de base.13
+les adaptations de la quantité de base.14
 
-3 ...14
+3 ...15
 4 Les organisations sont soumises à la surveillance de l’office.
 
 Art. 23
@@ -577,11 +587,11 @@ Entrée en vigueur et durée de validité
 La présente ordonnance entre en vigueur le 1er janvier 2005 et a effet jusqu’au
 30 avril 2009.
 
-13
 14
+15
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 895).
-Abrogé par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
