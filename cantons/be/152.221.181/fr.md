@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/126747/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/126758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -138,10 +138,9 @@ i
 la délégation de compétences inhérente au bilinguisme du canton.
 
 3 Le directeur ou la directrice approuve les règlements du Secrétariat général et des offices.
-4 Le secrétaire général ou la secrétaire générale, les secrétaires généraux adjoints ou les secrétaires
+4 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office sont subordonnés au
 
-générales adjointes, le ou la responsable des ressources ainsi que les chefs et cheffes d'office sont
-subordonnés au directeur ou à la directrice, qui édicte le descriptif de leur poste.
+directeur ou à la directrice, qui édicte le descriptif de leur poste. [Teneur du 5. 3. 2008]
 Art. 7
 Secrétaire général ou secrétaire générale, chefs et cheffes d'office
 1 Le secrétaire général ou la secrétaire générale ainsi que les chefs et les cheffes d'office dirigent leur
@@ -149,35 +148,24 @@ Secrétaire général ou secrétaire générale, chefs et cheffes d'office
 unité administrative et pourvoient à l'accomplissement des tâches relevant de leur domaine d'activité. Ils
 collaborent avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec les
 services externes à celle-ci.
-2 Le secrétaire général ou la secrétaire générale est habilitée à donner des instructions
+2 Le secrétaire général ou la secrétaire générale est habilitée à donner des instructions aux chefs et aux
 
-a
+cheffes d’office. [Teneur du 5. 3. 2008]
+3 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office fixent par écrit les tâches,
 
-aux secrétaires généraux et aux secrétaires générales adjointes,
-
-b
-
-au ou à la responsable des ressources,
-
-c
-
-aux chefs et aux cheffes d'office.
-
-3 Le secrétaire général ou la secrétaire générale, le secrétaire général adjoint ou la secrétaire générale
-
-adjointe de langue française ainsi que les chefs et cheffes d'office fixent par écrit les tâches, les
-compétences et la responsabilité des collaborateurs et des collaboratrices qui leur sont directement
-subordonnés et définissent l'organisation et la marche des affaires de leur unité administrative dans un
-règlement pour autant que les dispositions édictées par le directeur ou la directrice en matière
-d’organisation et de gestion nécessitent d’être complétées [Teneur du 30. 6. 2004] . Les présentes
-dispositions s'appliquent par analogie aux chefs et cheffes d'état-major, de domaine, de section et de
-sous-section.
+les compétences et la responsabilité des collaborateurs et des collaboratrices qui leur sont directement
+subordonnés et définissent l’organisation et la marche des affaires de leur unité administrative dans un
+règlement, pour autant que les dispositions édictées par le directeur ou la directrice en matière
+d’organisation et de gestion nécessitent d’être complétées. Les présentes dispositions s’appliquent par
+analogie aux chefs et cheffes d’état-major, de domaine, de section et de sous-section. [Teneur du 5. 3.
+2008]
 
 Art. 8
 Secrétaire général adjoint ou secrétaire générale adjointe de langue française
 1 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue française est responsable de
 
 la coordination francophone et pourvoit à l'accomplissement des tâches dans ce domaine. Il ou elle
+
 collabore avec les unités administratives de la Direction et de l'administration ainsi qu'avec les services
 externes à celle-ci.
 2 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue française dirige la conférence
@@ -323,8 +311,7 @@ exerce la surveillance de l'Ecole cantonale de langue française de Berne;
 
 e
 
-dirige les services psychologiques pour enfants et les services d'orientation professionnelle et
-personnelle des jeunes et des adultes;
+dirige les services psychologiques pour enfants, [Teneur du 5. 3. 2008]
 
 f
 
@@ -348,9 +335,10 @@ ainsi que de la formation professionnelle;
 
 b
 
-développe, organise et surveille les écoles de maturité et les écoles de maturité spécialisée
-[Teneur du 23. 6. 2004] ainsi que la formation professionnelle conformément aux prescriptions
-intercantonales et dans les conditions définies par la Confédération et le canton;
+développe, organise et surveille les écoles de maturité et les écoles de maturité spécialisée ainsi
+que la formation professionnelle, la formation continue et l’orientation professionnelle
+conformément aux prescriptions intercantonales et dans les conditions définies par la
+Confédération et le canton; [Teneur du 5. 3. 2008]
 
 c
 
@@ -367,7 +355,7 @@ Commission cantonale de maturité spécialisée; [Teneur du 5. 4. 2005]
 
 e
 
-soutient les formations continues et assure leur coordination; [Teneur du 9. 11. 2005]
+... [Abrogée le 5. 3. 2008]
 
 f
 
@@ -385,14 +373,14 @@ Office de l'enseignement supérieur (OENS)
 
 a
 
-est responsable de l'exécution des tâches attribuées à la Direction de l'instruction publique dans
+est responsable de l’exécution des tâches attribuées à la Direction de l’instruction publique dans
 les domaines de la formation universitaire, de la formation en haute école spécialisée et de la
-formation des enseignants et des enseignantes;
+formation en haute école pédagogique; [Teneur du 5. 3. 2008]
 
 b
 
-exerce la surveillance de l'Université, de la Haute école spécialisée et des institutions de
-formation du corps enseignant;
+exerce la surveillance de l’Université, des hautes écoles spécialisées et des hautes écoles
+pédagogiques; [Teneur du 5. 3. 2008]
 
 c
 
@@ -401,11 +389,11 @@ conseille et informe les étudiants et les étudiantes ainsi que le corps enseig
 
 d
 
-administre la Zentralstelle für Lehrerinnen- und Lehrerfortbildung;
+... [Abrogée le 5. 3. 2008]
 
 e
 
-administre le Centre Média Schulwarte de Berne;
+... [Abrogée le 5. 3. 2008]
 
 f
 
@@ -413,10 +401,10 @@ développe, en collaboration avec les institutions et les unités administrative
 concepts de politique des hautes écoles en vue d'obtenir un système d'enseignement supérieur
 intégré et internationalement reconnu.
 
-2 Il administre les hautes écoles cantonales et intercantonales, en particulier l'Université, la Haute école
+2 Il administre les hautes écoles cantonales et intercantonales et assure le controlling. [Teneur du 5. 3.
 
-spécialisée bernoise, les instituts de formation du corps enseignant germanophone et la Haute école
-pédagogique commune aux cantons de Berne, Jura et Neuchâtel, et assure le controlling.
+2008]
+
 Art. 13
 Office de la culture (OC)
 L'Office de la culture
@@ -483,6 +471,7 @@ est responsable de l'infrastructure et de la logistique, pour autant que cette t
 déléguée à un autre office ou à une autre unité administrative.
 
 5. Personnel
+
 Art. 16
 1 La Direction comprend les postes de cadre supérieur suivants:
 
@@ -496,7 +485,7 @@ deux secrétaires généraux adjoints ou secrétaires générales adjointes,
 
 c
 
-un ou une responsable des ressources,
+... [Abrogée le 5. 3. 2008]
 
 d
 
@@ -595,14 +584,12 @@ Conférences et commissions de la Direction de l'instruction publique
 
 Secrétariat général
 
-1.1 ... [Abrogé le 30. 6. 2004]
-1.2 Commission de maturité pour les études de théologie
-1.3 Conférence de coordination francophone
-1.4 Conseil d’administration du CIP [Introduit le 30. 6. 2004]
-2.
-
-Office de l’enseignement préscolaire et obligatoire, du conseil et de l’administration [Teneur du
-30. 6. 2004]
+1.1 Conférence de coordination francophone [Teneur du 5. 3. 2008]
+1.2 ... [Abrogés le 5. 3. 2008]
+à
+1.4
+2. Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation [Teneur
+du 5. 3. 2008]
 
 2.1 Commission de l'Ecole cantonale de langue française de Berne
 2.2 Commission des moyens d'enseignement et des plans d'études de l'école obligatoire - COMEO
@@ -612,7 +599,7 @@ du canton
 2.5 Erziehungsberatungskommission für den deutschsprachigen Kantonsteil
 2.6 Conférence des chefs des services psychologiques pour enfants - CSPE
 2.7 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
-2.8 Commission d'orientation professionnelle
+2.8 ... [Abrogé le 5. 3. 2008]
 2.9 Conférence des inspecteurs et des inspectrices scolaires - CI
 2.10 ... [Abrogé le 28. 3. 2007]
 2.11 ... [Abrogé le 28. 3. 2007]
@@ -626,8 +613,8 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.4 Commission cantonale de maturité - CCM
 3.5 Commission cantonale de maturité spécialisée – CCMS [Teneur du 5. 4. 2005]
 3.6 Kommission für das deutsprachige Gymnasium in Biel [Teneur du 9. 11. 2005]
-
 3.7 Commission du Gymnase de la Rue des Alpes de Bienne
+
 3.8 ... [Abrogé le 9. 11. 2005]
 3.9 Kommission für das Gymnasium Burgdorf
 3.10 Kommission für das Gymnasium Hofwil
@@ -669,15 +656,26 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
 3.45 Commission d'examen cantonale de Biel/Bienne-Seeland - CEC IV
 3.46 Commission d'examen cantonale du Jura bernois - CEC V
+3.47 Commission d’orientation professionnelle [Teneur du 5. 3. 2008]
 
-3.47 ... [Abrogés le 9. 11. 2005]
+3.48 ... [Abrogés le 9. 11. 2005]
 à
 3.75
 4. Office de l'enseignement supérieur
-4.1 Conférence de coordination Haute école spécialisée bernoise - Direction de l'instruction
-publique - HES-BE/INS
+4.1 Commission de maturité pour les études de théologie [Teneur du 5. 3. 2008]
 4.2 Conférence de coordination Université - Direction de l'instruction publique - BEDUNI
-4.3 ... [Abrogés le 28. 3. 2007]
+4.3 Conférence de coordination Haute école spécialisée bernoise – Direction de l’instruction
+publique – HES-BE/INS [Teneur du 5. 3. 2008]
+4.4 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion – PÄDHERZ [Teneur
+du 5. 3. 2008]
+
+4.5 Commission des congés de formation pour la partie francophone du canton [Teneur du 5. 3.
+2008]
+
+4.6 Commission des congés de formation pour la partie germanophone du canton [Teneur du 5. 3.
+2008]
+
+4.7 ... [Abrogés le 28. 3. 2007]
 à
 4.11
 4.12 ... [Abrogé le 30. 6. 2004]
@@ -692,17 +690,12 @@ et
 4.20 ... [Abrogé le 30. 6. 2004]
 4.21 ... [Abrogé le 30. 6. 2004]
 4.22 ... [Abrogé le 28. 3. 2007]
-4.23 Commission des congés de formation pour la partie germanophone du canton [Teneur du 28. 3.
-2007]
-
-4.24 Commission des congés de formation pour la partie francophone du canton [Teneur du 28. 3.
-2007]
-
+4.23 ... [Abrogés le 5. 3. 2008]
+et
+4.24
 4.25 ... [Abrogé le 30. 6. 2004]
 4.26 ... [Abrogé le 30. 6. 2004]
-4.27 Koordinationskonferenz Pädagogische Hochschule — Erziehungsdirektion — PÄDHERZ
-[Introduit le 13. 8. 2003]
-
+4.27 ... [Abrogé le 5. 3. 2008]
 5.
 
 Office de la culture
@@ -715,24 +708,17 @@ Office de la culture
 5.6 Commission des beaux-arts et de l'architecture
 5.7 Commission de musique
 5.8 Commission de photographie et de cinéma
-5.9 Commission des arts appliqués
+5.9 Commission culturelle interjurassienne CCIJ [Teneur du 5. 3. 2008]
 5.10 Commission d'experts pour l'archéologie
 5.11 Commission d'experts pour la protection du patrimoine
+
 5.12 Commision d'experts pour l'étude la maison rurale
 5.13 Commission d'experts pour l'inventaire des monuments historiques
 5.14 Commission cantonale des bibliothèques scolaires et des bibliothèques communales
-6.
-
-... [Abrogé le 17. 9. 2003]
-
-6.1 ... [Abrogé le 17. 9. 2003]
-6.2 ... [Abrogé le 17. 9. 2003]
-7.
-
-Office des services centralisés
-
-7.1 Commission spéciale pour la reconnaissance des voies et des établissements de formation
-donnant droit à l'octroi de subsides de formation
+6. à ... [Abrogés le 17. 9. 2003]
+6.2
+7. et ... [Abrogés le 5. 3. 2008]
+7.1
 Appendice
 27.11.2002 O
 ROB 03–5; en vigueur dès le 1. 1. 2003
@@ -766,3 +752,5 @@ professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 ROB 06–47 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2006
 28.3.2007 O
 ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
+5.3.2008 O
+ROB 08–32; en vigueur dès le 1. 5. 2008
