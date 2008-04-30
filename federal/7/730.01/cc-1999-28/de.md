@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080401-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 1. April 2008)
+vom 7. Dezember 1998 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -309,7 +309,7 @@ Bezug von Energie sichergestellt sind. Die Kosten für die Erstellung der dazu n
 
 Unternehmen der öffentlichen Energieversorgung und dem Bundesamt für Energie
 (Bundesamt) periodisch Bericht über die selbst erzeugte und die an das Netz abgegebene Energie.
-Art. 3
+Art. 3 (alt)
 
 Überschussenergie und regelmässig produzierte Energie
 
@@ -325,7 +325,7 @@ betroffenen Unternehmen der öffentlichen Energieversorgung und dem unabhängige
 5
 
 730.01
-Art. 4
+Art. 4 (alt)
 
 Energie
 
@@ -338,7 +338,7 @@ Beschaffung gleichwertiger Energie.
 2 Die beanspruchten Systemdienstleistungen (insbesondere Netzregulierung inklu-
 
 sive Konsumanpassung) müssen vom unabhängigen Produzenten abgegolten werden. Die durch die Einspeisung auf Nieder- oder Mittelspannungsebene vermiedenen Kosten des Unternehmens der öffentlichen Energieversorgung sind der Vergütung hinzuzuschlagen.
-Art. 5
+Art. 5 (alt)
 
 Wasserkraftwerke
 
@@ -418,6 +418,427 @@ tone, der Energiewirtschaft und der unabhängigen Produzenten.10
 
 bedingungen für unabhängige Produzenten. Das Bundesamt regelt die Einzelheiten.
 
+2a. Kapitel:11
+Anschlussbedingungen für Elektrizität aus erneuerbaren Energien
+nach Artikel 7a des Gesetzes
+1. Abschnitt:
+Allgemeine Bestimmungen, erheblich erweiterte oder erneuerte
+Anlagen
+Art. 3 (neu)
+
+Allgemeine Bestimmungen
+
+Die allgemeinen Anforderungen nach Artikel 2 und die Definition der Leistungsgrenze für Wasserkraftwerke nach Artikel 2c gelten sinngemäss auch für die Anschlussbedingungen für Elektrizität aus erneuerbaren Energien nach Artikel 7a des
+Gesetzes.
+Art. 3a
+
+Erheblich erweiterte oder erneuerte Anlagen
+
+Als erheblich erweitert oder erneuert gelten Anlagen, bei denen:
+a.
+
+9
+10
+
+11
+
+die Neuinvestitionen mindestens 50 Prozent der für eine Neuanlage erforderlichen Investitionen ausmachen, nach Abzug der durch behördliche Auflagen bedingten Produktionseinschränkungen mindestens gleichviel Elektrizität wie bisher erzeugt wird und deren Amortisationsdauer nach den
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Fassung gemäss Ziff. II 4 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
+von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. Jan. 2009, mit Ausnahme der Art. 3b, 3f-3i, 3j Abs. 1 und 2, 5 Abs. 1, in
+Kraft seit 1. Mai 2008 (SR 734.71).
+
+7
+
+730.01
+
+Energie
+
+Anhängen 1.1–1.5 zu zwei Dritteln abgelaufen ist; anrechenbar sind die Investitionen der letzten fünf Jahre vor Inbetriebnahme; oder
+b.
+
+die Elektrizitätserzeugung gemäss den Anforderungen nach den Anhängen 1.1–1.5 gesteigert wird.
+
+2. Abschnitt:
+Vergütung, ökologischer Mehrwert, Zubaumengen, Verfahren
+Art. 3b
+
+Gestehungskosten von Referenzanlagen
+
+1 Die Berechnung der Gestehungskosten und die Vergütung richten sich nach den in
+
+den Anhängen 1.1–1.5 definierten Referenzanlagen.
+2 Vergütet wird die am Einspeisepunkt gemessene Elektrizität, die von der Ausstel-
+
+lerin erfasst wurde.
+3 Als Erstellungsjahr gilt das Jahr der tatsächlichen Inbetriebnahme der Anlage.
+4 Als effizienteste Technologie gilt diejenige Technologie, die neben der grösstmög-
+
+lichen Effizienz die nachhaltige Nutzung von Rohstoffen zur Energiegewinnung am
+besten berücksichtigt.
+5 Die Vergütung von Hybridanlagen berechnet sich aus den Vergütungen der einge-
+
+setzten Energieträger gewichtet nach deren anteilsmässigen Energieinhalten.
+Art. 3c
+
+Übertragung des Herkunftsnachweises, Abgeltung des ökologischen
+Mehrwerts
+
+1 Die Produzenten von Energie nach Artikel 7a des Gesetzes haben dem Verantwortlichen der Bilanzgruppe für erneuerbare Energien die erfassten Herkunftsnachweise
+zu übertragen.
+2 Der ökologische Mehrwert ist mit der Vergütung abgegolten.
+
+Art. 3d
+
+Jährliche Absenkung und Dauer der Vergütung
+
+1 Die jährliche Absenkung der Vergütung für Neuanlagen richtet sich nach den
+
+Anhängen 1.1–1.5.
+2
+
+Die Dauer der Vergütung richtet sich nach der Amortisationsdauer der betreffenden Referenzanlage nach den Anhängen 1.1–1.5.
+Art. 3e
+
+Anpassung der Vergütung
+
+1 Das Departement passt die Berechnung der Gestehungskosten und der Vergütung
+
+nach den Anhängen 1.1–1.5 spätestens innert fünf Jahren nach Inkrafttreten dieser
+Verordnung an und berücksichtigt dabei insbesondere die langfristige Wirtschaftlichkeit und die Entwicklung der Technologien, der Preise der Primärenergiequellen,
+der Wasserzinse, des Kapitalmarktes und bei Wärme-Kraft-Kopplungs-Anlagen der
+Heizenergiepreise.
+8
+
+730.01
+
+Verordnung
+
+2 Die Berücksichtigung der langfristigen Wirtschaftlichkeit bezieht sich insbeson-
+
+dere auf Korrekturen der Höhe und der jährlichen Absenkung der Vergütung aufgrund der langfristigen Marktchancen.
+Art. 3f
+
+Periodische Zubaumengen für die Photovoltaikanlagen
+
+1 Das Bundesamt legt die Zubaumengen für die Photovoltaikanlagen jährlich derart
+
+fest, dass sich der Zubau kontinuierlich entwickelt. Es schätzt dabei die Kostenentwicklung, die durch die Zubaumengen verursachten weiteren Zuschläge und die
+Differenz bis zur Erreichung der maximalen Summe der Zuschläge nach Artikel 7a
+Absatz 4 Buchstabe b des Gesetzes ab.
+2 Die ungedeckten Kosten nach Artikel 7a Absatz 4 Buchstabe b des Gesetzes
+
+entsprechen der Differenz zwischen den Gestehungskosten von Neuanlagen und
+dem Marktpreis für Elektrizität nach Artikel 3j Absatz 2.
+Art. 3g
+
+Anmelde- und Bescheidverfahren
+bei der nationalen Netzgesellschaft
+
+1 Wer eine Neuanlage bauen will, hat sein Projekt bei der nationalen Netzgesell-
+
+schaft anzumelden. Die Anmeldung hat insbesondere die folgenden Angaben zu
+enthalten:
+a.
+
+die Unterlagen nach den Anhängen 1.1–1.5;
+
+b.
+
+für Erweiterungen und Erneuerungen bestehender Anlagen die Angaben
+nach Artikel 3a.
+
+2 Als
+
+Anmeldedatum gilt das Datum, an dem die vollständige Anmeldung der
+schweizerischen Post übergeben wurde.
+
+3 Die nationale Netzgesellschaft prüft auf der Grundlage des im Zeitpunkt des Be-
+
+scheids massgebenden Marktpreises nach Artikel 3j Absatz 2, ob das Projekt in der
+Zubaumenge nach Artikel 7a Absatz 2 Buchstabe d des Gesetzes oder in der maximalen Summe der Zuschläge nach Artikel 7a Absatz 4 des Gesetzes Platz findet.
+Die nationale Netzgesellschaft teilt dem Antragsteller das Resultat der Prüfung in
+einem Bescheid mit.
+4 Ist absehbar, dass die Summe der Vergütungen voraussichtlich die Zubaumenge
+
+oder die maximale Summe der Zuschläge erreicht, teilt das Bundesamt der nationalen Netzgesellschaft mit, dass sie keine Bescheide mehr erteilen darf.
+5 Massgebend für die Berücksichtigung eines Projekts ist das Anmeldedatum. Kön-
+
+nen nicht alle am gleichen Tag angemeldeten Projekte berücksichtigt werden, so
+berücksichtigt die nationale Netzgesellschaft zuerst die Projekte mit der grössten
+Leistung.
+6 Die nicht berücksichtigten Projekte werden nach dem Datum der Anmeldung in
+eine Warteliste aufgenommen.
+7 Hat das Bundesamt eine neue Zubaumenge festgelegt oder ändert der Marktpreis,
+
+so berücksichtigt die nationale Netzgesellschaft zuerst die Projekte auf der Warteliste entsprechend dem Anmeldedatum.
+9
+
+730.01
+Art. 3h
+
+Energie
+
+Meldepflichten, Inbetriebnahme
+
+1 Der Antragsteller hat innerhalb der Fristen nach den Anhängen 1.1–1.5 der natio-
+
+nalen Netzgesellschaft den Projektfortschritt zu melden.
+2 Er hat die Anlage innerhalb der Fristen nach den Anhängen 1.1–1.5 in Betrieb zu
+
+nehmen und der nationalen Netzgesellschaft zu melden, dass er die Anlage in Betrieb genommen und die Ausstellerin die Anlage erfasst hat.
+3 Die nationale Netzgesellschaft teilt dem Antragsteller den Vergütungssatz mit.
+4 Hält der Antragsteller die Fristen nach den Absätzen 1 und 2 nicht ein oder ent-
+
+spricht die Anlage im Zeitpunkt der Inbetriebnahme nicht den Angaben in der Anmeldung, fällt die Verbindlichkeit des Bescheids dahin; die nationale Netzgesellschaft widerruft den Bescheid. Ausgenommen davon ist, wenn Gründe vorliegen, für
+die der Antragsteller nicht einzustehen hat. Die nationale Netzgesellschaft verlängert
+die Frist auf Gesuch hin.
+5 Überträgt der Antragsteller die Anlage auf einen neuen Inhaber, so hat er die
+
+Übertragung umgehend der nationalen Netzgesellschaft zu melden. Ohne Meldung
+wird die Vergütung an den bisherigen Inhaber ausbezahlt.
+Art. 3i
+
+Meldung des Projektes an den Netzbetreiber
+
+Die Antragsteller von Neuanlagen nach Artikel 7a des Gesetzes haben ihren Netzbetreibern spätestens mit der Anmeldung nach Artikel 3g Absatz 1 ihr Projekt zu
+melden. Die Netzbetreiber teilen den Antragstellern innert 30 Tagen mit, ob und
+voraussichtlich bis wann die technischen Voraussetzungen gegeben sind, um die mit
+der Neuanlage produzierte Elektrizität einspeisen zu können.
+
+3. Abschnitt: Zuschlag für die Übernahme von Elektrizität
+Art. 3j
+
+Festlegung, Erhebung und Auszahlung des Zuschlags
+
+1 Das Bundesamt legt jährlich zum voraus fest:
+
+a.
+
+den Zuschlag für die ungedeckten Kosten nach Artikel 15b Absatz 1 Buchstabe a des Gesetzes auf die Übertragungskosten der Hochspannungsnetze.
+Es berücksichtigt dabei den voraussichtlichen nicht durch Marktpreise gedeckten Anteil der den Produzenten nach Artikel 7a und 28a des Gesetzes
+zu bezahlenden Vergütungen sowie die Vollzugskosten;
+
+b.
+
+die Aufteilung der Zuschläge nach Artikel 15b Absatz 4 des Gesetzes auf die
+Kosten nach Artikel 15b Absatz 1 Buchstaben b und c des Gesetzes, die
+Kosten nach Artikel 28a des Gesetzes sowie die Vollzugskosten.
+
+2 Als Marktpreis gilt der mengengewichtete Durchschnitt der täglich börsengehan-
+
+delten Spotpreise für Elektrizität für das Marktgebiet Schweiz. Er wird vierteljährlich vom Bundesamt aufgrund der Daten des Vorquartals für das laufende Quartal
+bestimmt und veröffentlicht.
+
+10
+
+730.01
+
+Verordnung
+
+3 Die nationale Netzgesellschaft erhebt bei den Netzbetreibern mindestens viertel-
+
+jährlich den Zuschlag.
+4 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien bezahlt den Pro-
+
+duzenten unabhängig von ihrer Anschlussleistung vierteljährlich die Vergütung.
+Reichen die finanziellen Mittel des Fonds nach Artikel 3k und aus der Vergütung
+des Marktpreises durch die Bilanzgruppen für die Zahlung der Vergütungen nicht
+aus, erfolgt im laufenden Jahr eine anteilmässige Auszahlung. Der Differenzbetrag
+wird im folgenden Jahr ausbezahlt.
+5 Stimmt die Höhe der Vergütung nicht mit der effektiven Produktion oder mit den
+
+Anforderungen nach den Anhängen 1.1–1.5 überein, wird der entsprechende Betrag
+vom Produzenten zurückgefordert oder in der folgenden Zahlungsperiode verrechnet.
+Art. 3k
+
+Fonds zur Äufnung aus den Zuschlägen
+
+1 Die nationale Netzgesellschaft führt für die Zuschläge ein separates Konto.
+2 Die darin vorhandenen finanziellen Mittel sind zu einem marktüblichen Zins für
+
+risikofreie Anlagen zu verzinsen.
+
+4. Abschnitt: Begrenzung des Zuschlags für Grossverbraucher
+Art. 3l
+
+Antrag auf Rückerstattung
+
+1 Endverbraucher,
+
+deren Elektrizitätskosten mehr als 10 Prozent der Bruttowertschöpfung ausmachen (Grossverbraucher), können für denjenigen Teil der
+Zuschläge, der 3 Prozent der Elektrizitätskosten übersteigt, einen Antrag auf Rückerstattung stellen.
+
+2 Der Antrag hat mindestens folgende Angaben zu enthalten:
+
+12
+
+a.
+
+die Ermittlung der Bruttowertschöpfung auf der Grundlage der Jahresrechnung des letzten vollen Geschäftsjahres; die Jahresrechnung ist nach den
+Grundsätzen der Fachempfehlungen zur Rechnungslegung Swiss GAAP
+FER12 oder anerkannten internationalen Rechnungslegungsstandards zu
+erstellen;
+
+b.
+
+die Bestätigung eines zugelassenen Revisionsexperten, dass die Bruttowertschöpfung richtig ermittelt wurde; sie kann im Zuge der Prüfung der Jahresrechnung erfolgen;
+
+c.
+
+der Nachweis der Elektrizitätskosten in der Jahresrechnung des letzten vollen Geschäftsjahres;
+
+d.
+
+die im entsprechenden Zeitraum bezogene Strommenge und der dafür entrichtete Zuschlag nach Artikel 15b Absatz 3 des Gesetzes.
+
+vom 1. Januar 2007; die Empfehlungen können beim Verlag SKV, Hans Huber-Strasse 4,
+Postfach 687, 8027 Zürich, bezogen werden; verlagskv@kvschweiz.ch.
+
+11
+
+730.01
+
+Energie
+
+3 Grossverbraucher,
+
+welche die Kriterien der ordentlichen Revisionspflicht nach
+Artikel 727 Absatz 1 Ziffer 1 des Obligationenrechts13 nicht erfüllen, können die
+Bruttowertschöpfung aufgrund der Mehrwertsteuerdeklarationen des letzten vollen
+Geschäftsjahres berechnen. Eine Bestätigung durch einen zugelassenen Revisionsexperten ist nicht notwendig.
+
+4 Der Antrag auf Rückerstattung muss bis zum 30. Juni des Folgejahres beim Bun-
+
+desamt gestellt werden.
+Art. 3m
+
+Bruttowertschöpfung, Elektrizitätskosten
+
+1 Die Bruttowertschöpfung ist die aus dem Produktions- und Dienstleistungsprozess
+
+hervorgehende Wertsteigerung der Güter und Dienstleistungen abzüglich sämtlicher
+Vorleistungen; Abschreibungen und Finanzierungskosten gehören nicht zu den
+Vorleistungen.
+2 Sie wird bei einzelnen Gesellschaften und Zweigniederlassungen ausländischer
+
+Gesellschaften auf der Grundlage des Einzelabschlusses festgelegt.
+3 Bilden
+
+Gesellschaften und Zweigniederlassungen ausländischer Gesellschaften
+eine wirtschaftliche Einheit und verfügen sie über einen auf die Schweiz begrenzten
+konsolidierten Abschluss, so ist dieser zur Bestimmung der Bruttowertschöpfung
+massgebend.
+
+4 Elektrizitätskosten sind die an Grossverbraucher in Rechnung gestellten Kosten für
+
+Netznutzung, Stromlieferung sowie Abgaben und Leistungen an Gemeinwesen ohne
+Zuschlag nach Artikel 15b Absatz 3 des Gesetzes und ohne Mehrwertsteuer.
+Art. 3n
+
+Härtefall
+
+Endverbraucher, deren Elektrizitätskosten mindestens 8 Prozent der Bruttowertschöpfung ausmachen, sind den Grossverbrauchern gleichgestellt, wenn sie nachweisen, dass sie:
+a.
+
+dem Wettbewerb ausgesetzt sind; und
+
+b.
+
+einen Standortnachteil gegenüber direkten Konkurrenten in der Schweiz, deren Zuschlag begrenzt ist, oder gegenüber ausländischen Konkurrenten haben; bei ausländischen Konkurrenten haben sie den Standortnachteil anhand
+von vergleichbaren Referenzstrompreisen nachzuweisen.
+
+Art. 3o
+
+Abrechnung und Verzinsung
+
+Heisst das Bundesamt den Antrag auf Rückerstattung gut, rechnet die nationale
+Netzgesellschaft über die zuviel bezahlten Zuschläge ab. Diese sind ab Ende des
+Geschäftsjahres zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
+
+13
+
+12
+
+SR 220
+
+730.01
+
+Verordnung
+
+5. Abschnitt: Meldepflichten, Berichterstattung
+Art. 3p
+
+Meldepflichten
+
+Der Verantwortliche der Bilanzgruppe für erneuerbare Energien hat der nationalen
+Netzgesellschaft vierteljährlich insbesondere die Elektrizitätsmenge und die den
+Produzenten zu bezahlenden Vergütungen nach Erzeugungstechnologie, Kategorie
+und Leistungsklasse zu melden.
+Art. 3q
+
+Berichterstattung
+
+Die nationale Netzgesellschaft hat dem Bundesamt vierteljährlich Bericht zu erstatten über:
+a.
+
+die Verwaltung des Fonds nach Artikel 3k;
+
+b.
+
+die Daten nach Artikel 3p;
+
+c.
+
+die Vollzugskosten.
+
+6. Abschnitt: Wettbewerbliche Ausschreibungen
+Art. 4 (neu)
+
+Ausschreibungen
+
+1 Das
+
+Bundesamt führt jährlich wettbewerbliche Ausschreibungen für befristete
+Effizienzmassnahmen durch, an denen sich private oder öffentliche Trägerschaften
+von Effizienzprogrammen beteiligen können.
+
+2 Die Effizienzmassnahmen müssen zum Ziel haben, mit möglichst gutem Kosten-
+
+Nutzen-Verhältnis Reduktionen insbesondere des Elektrizitätsverbrauchs von Gebäuden, Fahrzeugen, Geräten oder Wirtschafts- und Dienstleistungsunternehmen
+und eine möglichst rasche Marktreife von neuen Technologien zu erreichen.
+3 Das Bundesamt kann die Kantone und private Organisationen zum Vollzug beizie-
+
+hen.
+Art. 5 (neu)
+
+Festlegung des Zuschlags zur Finanzierung der Kosten nach
+Artikel 15b Absatz 1 Buchstabe b des Gesetzes
+
+1 Das Bundesamt legt jährlich zum voraus den Zuschlag zur Finanzierung der Kos-
+
+ten nach Artikel 15b Absatz 1 Buchstabe b des Gesetzes auf die Übertragungskosten
+der Hochspannungsnetze fest. Es berücksichtigt dabei die voraussichtlichen Kosten
+für die Projektbeiträge und die Vollzugskosten.
+2 Die
+
+nationale Netzgesellschaft erhebt mindestens vierteljährlich bei den Netzbetreibern den Zuschlag.
+
+3 Sie führt für die Zuschläge ein separates Konto. Die darin vorhandenen finanziel-
+
+len Mittel sind zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
+
+13
+
+730.01
+
+Energie
+
 3. Kapitel: Anlagen, Fahrzeuge und Geräte
 Art. 7
 
@@ -426,11 +847,11 @@ Energietechnisches Prüfverfahren
 1 Die in den Anhängen aufgeführten, serienmässig hergestellten Anlagen, Fahrzeuge
 
 und Geräte, die in erheblichem Ausmass Energie verbrauchen, unterliegen dem
-energietechnischen Prüfverfahren.11
+energietechnischen Prüfverfahren.14
 2 Das Departement kann unter Berücksichtigung international harmonisierter, gege-
 
 benenfalls nationaler Normen und nach Anhörung anerkannter Fachorganisationen
-festlegen:12
+festlegen:15
 a.
 
 die zu ermittelnden Verbrauchswerte bei den massgebenden Betriebsarten;
@@ -458,28 +879,7 @@ die Kontrollaufgaben eidgenössischer und kantonaler Behörden.
 3 Die Prüfstellen verfassen über jede Prüfung einen Bericht (Abs. 2 Bst. e) zuhanden
 
 des Gesuchstellers.
-9
-10
-
-11
-12
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-Fassung gemäss Ziff. II 4 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
-von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-7
-
-730.01
-
-Energie
-
-Art. 813
+Art. 816
 Art. 9
 
 Verbrauchs-Zielwerte
@@ -501,6 +901,23 @@ Anforderungen für das Inverkehrbringen
 1 Die Anforderungen für das Inverkehrbringen von Anlagen und Geräten sind in den
 
 Anhängen 1.1 ff. festgelegt.
+
+14
+15
+16
+
+14
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4709).
+
+730.01
+
+Verordnung
+
 2 Wer Anlagen und Geräte nach den Anhängen 1.1 ff. in Verkehr bringt, muss:
 
 a.
@@ -524,7 +941,7 @@ erteilt werden.
 Jahren seit der Herstellung der Anlage oder des Gerätes vorgelegt werden können.
 Bei Serienanfertigungen beginnt die Frist mit der Herstellung des letzten Exemplars
 zu laufen.
-Art. 1114
+Art. 1117
 
 Angabe des Energieverbrauchs, der CO2-Emissionen, der
 Information zum Partikelfilter sowie der Geräteeigenschaften
@@ -534,19 +951,8 @@ Information zum Partikelfilter sowie der Geräteeigenschaften
 technischen Prüfverfahren unterliegen, anbietet oder in Verkehr bringt, muss deren
 Energieverbrauch angeben. Zusätzlich anzugeben sind bei:
 a.
-13
-14
-
-8
 
 Personenwagen die CO2-Emissionen und bei Diesel als Treibstoff die Angabe, ob ein Partikelfilter vorhanden ist;
-Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4709).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
-
-730.01
-
-Verordnung
 
 b.
 
@@ -568,6 +974,16 @@ nach dem gleichen energietechnischen Prüfverfahren ermittelt worden sind.
 3 Ausländische Angaben sind anzuerkennen, wenn sie mit den inländischen ver-
 
 gleichbar sind (Art. 21a Abs. 2).
+
+17
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
+
+15
+
+730.01
+
+Energie
 
 4. Kapitel: Förderung
 1. Abschnitt: Massnahmen
@@ -623,11 +1039,6 @@ Erarbeitung von Aus- und Weiterbildungsangeboten;
 b.
 
 Bereitstellung von Lehrmitteln und Unterrichtshilfen;
-9
-
-730.01
-
-Energie
 
 c.
 
@@ -641,14 +1052,20 @@ Entwicklung und Unterhalt eines Informationssystems.
 
 ist ausgeschlossen.
 Art. 14
+1 Die
 
 Forschung, Entwicklung und Demonstration
 
-1 Die
+Förderung der Grundlagenforschung, angewandten Forschung und forschungsnahen Entwicklung neuer Energietechnologien im Rahmen von Mehrjahres-
 
-Förderung der Grundlagenforschung, angewandten Forschung und forschungsnahen Entwicklung neuer Energietechnologien im Rahmen von Mehrjahresprogrammen richtet sich nach den Artikeln 23–25 des Forschungsgesetzes vom
-7. Oktober 198315.
+16
 
+730.01
+
+Verordnung
+
+programmen richtet sich nach den Artikeln 23–25 des Forschungsgesetzes vom
+7. Oktober 198318.
 2 Pilot- und Demonstrationsanlagen sowie -projekte im Energiebereich werden nach
 
 Anhörung des Standortkantons unterstützt, sofern:
@@ -693,10 +1110,6 @@ für die Einführung einer Technologie wichtig sind.
 
 2 Die Unterstützung wird nur gewährt, wenn eine Massnahme:
 
-15
-
-10
-
 a.
 
 der Energiepolitik des Bundes und dem Stand der Technik entspricht;
@@ -713,12 +1126,6 @@ d.
 
 ohne Unterstützung nicht wirtschaftlich ist.
 
-SR 420.1
-
-730.01
-
-Verordnung
-
 3 Die Unterstützung von Massnahmen zur Nutzung der Wasserkraft beschränkt sich
 
 auf Wasserkraftwerke mit einer Bruttoleistung bis 1 MW (Art. 5 Abs. 1).
@@ -729,6 +1136,16 @@ gietechnische Verwertung von Wald-, Rest-, Alt- und Flurholz unterstützt.
 
 derlichen technischen Einrichtungen mit Finanzhilfen unterstützt, nicht aber die für
 den chemischen Prozess selber benötigten System- und Anlagenteile.
+
+18
+
+SR 420.1
+
+17
+
+730.01
+
+Energie
 
 2. Abschnitt: Finanzielle Beiträge
 Art. 16
@@ -765,7 +1182,7 @@ c.
 
 die Bewilligung von Massnahmen nach Artikel 13 des Gesetzes nicht unverhältnismässig erschwert.
 
-2 ...16
+2 ...19
 3 Globalbeiträge
 
 werden auch an Kantone geleistet, die zusammen mit anderen
@@ -773,12 +1190,8 @@ Kantonen ein gemeinsames Programm durchführen.
 
 4 Die Kantone erstatten dem Bundesamt bis zum 31. März des Nachfolgejahres
 
-Bericht über das durchgeführte Programm.17 Der Bericht hat angemessene Auskunft
+Bericht über das durchgeführte Programm.20 Der Bericht hat angemessene Auskunft
 zu geben über:
-
-16
-17
-
 a.
 
 die mit dem Programm erwarteten und erzielten Energieeinsparungen und
@@ -787,15 +1200,6 @@ den Anteil der erneuerbaren Energien und der Abwärme am Energieverbrauch;
 b.
 
 die mit dem Programm erwarteten und ausgelösten Investitionen unter Berücksichtigung allfälliger Mitnahmeeffekte;
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-
-11
-
-730.01
-
-Energie
 
 c.
 
@@ -810,6 +1214,79 @@ verbleibenden Bundesanteils auf das Folgejahr.
 5 Dem Bundesamt sind auf Verlangen die notwendigen Unterlagen zum Bericht zur
 
 Verfügung zu stellen.
+
+19
+20
+
+18
+
+Aufgehoben durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+
+730.01
+
+Verordnung
+
+2a. Abschnitt:21 Risikoabsicherung
+Art. 17a
+
+Grundsatz
+
+1 Bürgschaften zur Risikoabsicherung von Anlagen zur Nutzung von Geothermie
+
+können gewährt werden, wenn sie die Anforderungen nach Anhang 1.6 erfüllen.
+2 Die nationale Netzgesellschaft zahlt die Bürgschaft aus, soweit die Bohr- und
+
+Testarbeiten gemäss Anhang 1.6 als Teil- oder als Misserfolg beurteilt werden.
+3 Das Bundesamt wird beauftragt, spezifische Mindestanforderungen in Richtlinien
+
+zu regeln.
+Art. 17b
+
+Verfahren, Meldepflichten
+
+1 Der Antragsteller hat sein Gesuch um Gewährung einer Bürgschaft zur Risiko-
+
+absicherung bei der nationalen Netzgesellschaft einzureichen.
+2
+
+Das Bundesamt setzt ein Expertengremium ein, welches das Gesuch zuhanden der
+nationalen Netzgesellschaft begutachtet und das Projekt begleitet. Das Expertengremium kann zur Erfüllung seiner Aufgaben weitere Fachleute beiziehen.
+
+3
+
+Die Anforderungen an das Gesuch, das Verfahren und die Aufgaben des Expertengremiums richten sich nach Anhang 1.6.
+
+4
+
+Die nationale Netzgesellschaft hat die Gesuche um Gewährung einer Bürgschaft
+zur Risikoabsicherung, die Bürgschaftsverpflichtungen und -verluste und die realisierten Anlagen umgehend dem Bundesamt zu melden.
+Art. 17c
+
+Zuschlag für Verluste aus Bürgschaften
+
+1 Das Bundesamt legt zum voraus jährlich den Zuschlag nach Artikel 15b Absatz 1
+
+Buchstaben c des Gesetzes für die Verluste aus Bürgschaften auf die Übertragungskosten der Hochspannungsnetze fest. Es berücksichtigt dabei die vorgesehenen und
+realisierten Anlagen zur Nutzung von Geothermie und die Vollzugskosten.
+2 Die nationale Netzgesellschaft erhebt bei den Netzbetreibern mindestens viertel-
+
+jährlich den Zuschlag.
+3 Sie führt für die Zuschläge ein separates Konto. Die darin vorhandenen finanziel-
+
+len Mittel sind zu einem marktüblichen Zins für risikofreie Anlagen zu verzinsen.
+
+21
+
+Eingefügt durch Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. Jan. 2009, mit Ausnahme von Art. 17c Abs. 1, in Kraft seit 1. Mai 2008 (SR
+734.71).
+
+19
+
+730.01
+
+Energie
 
 3. Abschnitt: Verfahren
 Art. 18
@@ -845,7 +1322,7 @@ a.
 
 Beschreibung des kantonalen Förderprogramms unter Angabe der entsprechenden Rechtsgrundlagen;
 
-b.18 Höhe des bewilligten oder beantragten kantonalen Kredits und des vom
+b.22 Höhe des bewilligten oder beantragten kantonalen Kredits und des vom
 Bund erwarteten Globalbeitrages;
 c.
 
@@ -864,16 +1341,6 @@ Einreichung der Gesuche und Stellungnahme der Kantone
 
 mindestens zwei Monate vor Baubeginn bzw. vor Beginn der Projektausführung
 einzureichen.
-18
-
-12
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-
-730.01
-
-Verordnung
-
 2 Die Gesuche um Globalbeiträge des Bundes sind dem Bundesamt bis spätestens
 
 31. Oktober des Vorjahres einzureichen.
@@ -888,6 +1355,16 @@ Verfügung
 1 Über Gesuche um objektgebundene Finanzhilfen und Globalbeiträge des Bundes
 
 entscheidet das Bundesamt innert zweier Monate nach Eingang der vollständigen
+22
+
+20
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
+
+730.01
+
+Verordnung
+
 Gesuchsunterlagen in der Regel durch Verfügung. Es besteht kein Rechtsanspruch
 auf objektgebundene Finanzhilfen und Globalbeiträge.
 2 Das
@@ -910,14 +1387,14 @@ Art. 21
 
 Vollzug
 
-1 Die Kantone vollziehen mit Unterstützung des Bundesamtes die Artikel 2–5b.19
+1 Die Kantone vollziehen mit Unterstützung des Bundesamtes die Artikel 2–5b.23
 2 Das Bundesamt vollzieht die übrigen Bestimmungen dieser Verordnung. Soweit
 
 möglich erfolgt der Vollzug der Artikel 7–11 zusammen mit sachverwandten Prüfverfahren und Anforderungen für das Inverkehrbringen von Anlagen, Fahrzeugen
 und Geräten. Dazu gehören insbesondere die Bestimmungen über Abgasemmissionen von Anlagen und Fahrzeugen.
 3 Die Kantone und das Bundesamt koordinieren den Vollzug.
 
-Art. 21a20
+Art. 21a24
 
 Prüf- und Konformitätsbewertungsstellen
 
@@ -925,24 +1402,10 @@ Prüf- und Konformitätsbewertungsstellen
 
 und Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen
 ausstellen, müssen:
-
-19
-20
-
-Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-13
-
-730.01
-
-Energie
-
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199621 akkreditiert sein;
+199625 akkreditiert sein;
 
 b.
 
@@ -955,7 +1418,24 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 
 2 Wer sich auf die Unterlagen einer anderen als der in Absatz 1 erwähnten Stellen
 
-beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifikation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
+beruft, muss glaubhaft darlegen, dass die angewandten Verfahren und die Qualifi-
+
+23
+24
+25
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006 (AS 2006 2411).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+SR 946.512
+
+21
+
+730.01
+
+Energie
+
+kation dieser Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2
 THG).
 Art. 22
 
@@ -965,7 +1445,7 @@ Nachträgliche Kontrolle und Massnahmen
 
 nung, Erstattung und Überwälzung von Mehrkosten sowie die in Verkehr gebrachten
 Anlagen und Geräte den Vorschriften dieser Verordnung entsprechen. Es führt zu
-diesem Zweck Stichproben durch und verfolgt begründete Hinweise auf Unregelmässigkeiten.22
+diesem Zweck Stichproben durch und verfolgt begründete Hinweise auf Unregelmässigkeiten.26
 2 Das Bundesamt ist befugt, die für den Nachweis der Konformität erforderlichen
 
 Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen zu
@@ -992,20 +1472,6 @@ Beauftragten.
 
 dere fachliche, zeitliche und finanzielle Vorteile gegenüber dem herkömmlichen
 Vollzug bringen.
-
-21
-22
-
-14
-
-SR 946.512
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4709).
-
-730.01
-
-Verordnung
-
 3 Dem Bundesamt obliegt die Aufsicht; es koordiniert die Tätigkeiten der beauftrag-
 
 ten privaten Organisationen.
@@ -1017,6 +1483,17 @@ Inhalt des Leistungsauftrages
 
 Organisation nach Artikel 23 für einen bestimmten Bereich spezifische Ziele, Programme oder einzelne Aufgaben vor.
 2 Im Leistungsauftrag sind insbesondere zu regeln:
+
+26
+
+22
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4709).
+
+730.01
+
+Verordnung
 
 a.
 
@@ -1076,13 +1553,6 @@ Untersuchung der Auswirkungen
 1 Das Departement erstattet dem Bundesrat im Rhythmus von mindestens sechs Jah-
 
 ren Bericht über die Wirkung der Förderungsmassnahmen, insbesondere der finanziellen Beiträge, und beantragt, wenn nötig, die entsprechenden Änderungen.
-
-15
-
-730.01
-
-Energie
-
 2 Das Bundesamt kann im Rahmen der Untersuchung der Auswirkungen der Mass-
 
 nahmen des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
@@ -1090,45 +1560,57 @@ nahmen des Gesetzes und seiner Ausführungserlasse Aufträge an Dritte erteilen.
 
 erforderlichen Daten und Unterlagen zur Verfügung.
 
-6. Kapitel: Strafbestimmungen23
-Art. 2724
-Art. 2825
+23
 
-...26
+730.01
+
+Energie
+
+6. Kapitel: Strafbestimmungen27
+Art. 2728
+Art. 2829
+
+...30
 
 Nach Artikel 28 des Gesetzes wird bestraft, wer vorsätzlich oder fahrlässig:
 a.
 
 Anlagen und Geräte unrechtmässig in Verkehr bringt (Art. 10);
 
-b.27
-
-nicht oder unrechtmässig angibt (Art. 11):
+b.31 nicht oder unrechtmässig angibt (Art. 11):
 1. bei Anlagen, Fahrzeugen und Geräten den Energieverbrauch,
 2. bei Personenwagen zusätzlich zu Ziffer 1 die CO2-Emissionen und bei
 Diesel als Treibstoff die Angabe zum Partikelfilter,
 3. bei Geräten nach Artikel 11 Absatz 1 Buchstabe b–d zusätzlich zu Ziffer 1 die dort genannten Wirkungen;
-
-c.28 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
-d.29 die Informationspflicht nicht erfüllt (Art. 1b).
+c.32 die Kennzeichnungspflicht nicht erfüllt (Art. 1a);
+d.33 die Informationspflicht nicht erfüllt (Art. 1b).
 
 7. Kapitel: Schlussbestimmungen
-Art. 2930
-Art. 30
+Art. 2934
 
-Aufhebung bisherigen Rechts
+Übergangsbestimmungen zur Änderung vom 14. März 2008
 
-Es werden aufgehoben:
-23
-24
-25
-26
+1 Für bestehende Verträge nach Artikel 28a Absatz 1 des Gesetzes gelten die Arti-
+
+kel 1 Buchstaben a–f und h, 2–5 und 5a Absatz 1 der Energieverordnung in der
+Fassung vom 7. Dezember 199835 und Artikel 1d Absätze 2, 6 und 7, 1g, 3b Absatz 2, 3k und 3q dieser Verordnung sinngemäss.
+2 Die nationale Netzgesellschaft bezahlt den Netzbetreibern für Anlagen nach Arti-
+
+kel 28a Absatz 1 des Gesetzes vierteljährlich die Mehrkosten nach Artikel 5a Absatz
+1 der Energieverordnung in der Fassung vom 7. Dezember 1998 gemäss den Empfehlungen des Bundesamtes nach Artikel 12 Absatz 2 dieser Verordnung. Reichen
+die finanziellen Mittel des Fonds nach Artikel 3k dieser Verordnung für die Zahlung
 27
 28
 29
 30
+31
+32
+33
+34
 
-16
+35
+
+24
 
 Fassung gemäss Anhang 2 Ziff. 2 der Gebührenverordnung BFE vom 22. Nov. 2006,
 in Kraft seit 1. Jan. 2007 (SR 730.05).
@@ -1142,20 +1624,56 @@ Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4709).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4709).
-Aufgehoben durch Ziff. IV 19 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. Jan. 2009, mit Ausnahme von Abs. 4 und 5, in Kraft seit 1. Mai 2008 (SR
+734.71).
+AS 1999 207
 
 730.01
 
 Verordnung
 
+der Mehrkosten nicht aus, so erfolgt im laufenden Jahr eine anteilmässige Auszahlung. Der Differenzbetrag wird im folgenden Jahr ausbezahlt.
+3 Für Anlagen mit bestehenden Verträgen nach Artikel 2 Absatz 1 der Energiever-
+
+ordnung in der Fassung vom 7. Dezember 1998, die nach dem 31. Dezember 2005 in
+Betrieb genommen wurden, gelten die Bestimmungen von Artikel 3–3q sowie
+Artikel 6 dieser Verordnung.
+4 Das Bundesamt legt am 1. Mai 2008 für das Jahr 2008 folgende Zubaumengen für
+
+Photovoltaikanlagen fest:
 a.
 
-die Energienutzungsverordnung vom 22. Januar 199231;
+eine Zubaumenge für Anlagen, für die am 1. Mai 2008 die für die Anmeldung und die Projektfortschrittsmeldung verlangten Angaben vorhanden
+sind;
 
 b.
 
-die Verordnung vom 18. Dezember 199532 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
+eine Zubaumenge für Anlagen, für die voraussichtlich bis am 31. Dezember
+2008 ein zustimmender Bescheid erteilt werden kann.
+
+5 Das
+
+Bundesamt legt den Zuschlag auf die Übertragungskosten der Hochspannungsnetze nach Artikel 3j Absatz 1, Artikel 5 Absatz 1 und Artikel 17c Absatz 1
+erstmals in der ersten Hälfte September 2008 fest.
+
+6 Die Elektrizitätskommission nach Artikel 21 des Stromversorgungsgesetzes vom
+
+23. März 200736 beurteilt Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten nach Artikel 7 des Gesetzes in der Fassung vom 26. Juni 1998, zu
+welchen am 1. Januar 2009 noch kein erstinstanzlicher Entscheid einer kantonalen
+Behörde ergangen ist.
+Art. 30
+
+Aufhebung bisherigen Rechts
+
+Es werden aufgehoben:
+a.
+
+die Energienutzungsverordnung vom 22. Januar 199237;
+
+b.
+
+die Verordnung vom 18. Dezember 199538 über die Absenkung des spezifischen Treibstoffverbrauchs von Personenwagen.
 
 Art. 31
 
@@ -1164,19 +1682,21 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
 2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
 
-31
-32
+36
+37
+38
 
+SR 734.7
 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
 [AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
 
-17
+25
 
 730.01
 
 Energie
 
-Anhang 1. 233
+Anhang 1. 239
 (Art. 7 Abs. 1 und 2, 10 Abs. 1–4, 11 Abs. 1, 21a Abs. 1 Bst. c)
 
 Anforderungen an das Inverkehrbringen von netzbetriebenen
@@ -1200,7 +1720,7 @@ vom Anwendungsbereich dieses Anhangs ausgenommen.
 Anforderungen für das Inverkehrbringen
 Die Voraussetzungen für das Inverkehrbringen entsprechen der Richtlinie
 96/57/EG des Europäischen Parlaments und des Rates vom 3. September
-199634 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
+199640 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen.
 
 3.
 
@@ -1215,11 +1735,11 @@ Die Konformitätserklärung muss folgende Angaben enthalten:
 a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
 b. eine Beschreibung des Gerätes;
 
-33
+39
 
-34
+40
 
-18
+26
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747), Ziff. II 1 der V vom
@@ -1268,7 +1788,7 @@ d. ein geeignetes Dokumentationssystem unterhält;
 e. sicherstellt, dass Daten, an deren Geheimhaltung ein schützenswertes
 Interesse besteht, geheim gehalten werden.
 
-19
+27
 
 730.01
 
@@ -1281,10 +1801,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 7.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199235 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199241 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199436 zur
+b. der Richtlinie 94/2/EG der Kommission vom 21. Januar 199442 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltskühl- und -gefriergeräte
 sowie deren Kombinationen in der Fassung der Richtlinie 2003/66/EG.
@@ -1300,10 +1820,10 @@ der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleit
 Übergangsregelung
 Geräte, die die Anforderungen dieses Anhanges nicht erfüllen, sind spätestens bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-35
-36
+41
+42
 
-20
+28
 
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 45 vom 17.2.1994, S. 1, geändert durch die Richtlinie 2003/66/EG (ABl. L 170
@@ -1317,7 +1837,7 @@ technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
-Anhang 2.137
+Anhang 2.143
 (Art. 7 Abs. 1, 10 Abs. 1–4, 11 Abs. 1 und 3, 21a Abs. 1 Bst. c)
 
 Anforderungen für das Inverkehrbringen
@@ -1345,7 +1865,7 @@ in Ziffer 1.1 aufgeführten Anlagen und Geräten.
 2
 2.1
 
-37
+43
 
 Anforderungen für das Inverkehrbringen
 Die unter Ziffer 1.1 und 1.2 aufgeführten Anlagen und Geräte dürfen nur in
@@ -1402,7 +1922,7 @@ Ursprünglich Anhang 1.1. Bereinigt durch Ziff. II Abs. 1 der V vom 9. Juni 2006
 2006 2411) und Anhang Ziff. 2 der Stromversorgungsverordnung vom 14. März 2008
 (SR 734.71).
 
-21
+29
 
 730.01
 
@@ -1462,7 +1982,7 @@ b. die Entwürfe, Fertigungszeichnungen und -pläne, insbesondere von
 Bauteilen, Montageuntergruppen und Schaltkreisen;
 c. die Beschreibungen und Erläuterungen, die zum Verständnis der genannten Zeichnungen und Pläne sowie der Funktionsweise der Erzeugnisse erforderlich sind;
 
-22
+30
 
 Verordnung
 
@@ -1506,7 +2026,7 @@ Interesse besteht, geheim gehalten werden.
 
 7.1
 
-Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199238.
+Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199244.
 
 7.2
 
@@ -1514,21 +2034,21 @@ Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen
 und Geräte, für die eine Zulassung nach der Energienutzungsverordnung
 vom 22. Januar 1992 erteilt worden ist.
 
-38
+44
 
 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
 
-23
+31
 
 730.01
 
 Energie
 
-Anhänge 2.2 und 2.339
+Anhänge 2.2 und 2.345
 
-39
+45
 
-24
+32
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 7. Dez. 2001 (AS 2002 181).
 
@@ -1536,7 +2056,7 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 7. Dez. 2001 (AS 2002 181).
 
 Verordnung
 
-Anhang 3.140
+Anhang 3.146
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1565,14 +2085,14 @@ Angaben und Kennzeichnung
 
 Die Angabe des Energieverbrauchs, der Wasch- und Schleuderwirkung
 sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199241 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199247 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 95/12/EG der Kommission vom 23. Mai 199542 zur
+b. der Richtlinie 95/12/EG der Kommission vom 23. Mai 199548 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltswaschmaschinen in der
 Fassung der Richtlinie 96/89/EG der Kommission vom 17. Dezember
-199643.
+199649.
 
 2.2
 
@@ -1580,11 +2100,11 @@ Wer Haushaltswaschmaschinen in Verkehr bringt, muss dafür sorgen, dass
 die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
 auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-40
+46
 
-41
-42
-43
+47
+48
+49
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1597,7 +2117,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-25
+33
 
 730.01
 
@@ -1615,13 +2135,13 @@ Geräte werden entsprechend der europäischen Norm EN 60456 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-26
+34
 
 730.01
 
 Verordnung
 
-Anhang 3.244
+Anhang 3.250
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs von Haushaltswäschetrocknern
@@ -1645,10 +2165,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199245 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199251 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 95/13/EG der Kommission vom 23. Mai 199546 zur
+b. der Richtlinie 95/13/EG der Kommission vom 23. Mai 199552 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für elektrische Haushaltswäschetrockner.
 
@@ -1664,9 +2184,9 @@ Energietechnisches Prüfverfahren
 Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten
 Geräte werden entsprechend der europäischen Norm EN 61121 gemessen.
 
-44
-45
-46
+50
+51
+52
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
@@ -1677,7 +2197,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-27
+35
 
 730.01
 
@@ -1689,13 +2209,13 @@ Energie
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-28
+36
 
 730.01
 
 Verordnung
 
-Anhang 3.347
+Anhang 3.353
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs von Haushaltslampen
@@ -1731,12 +2251,12 @@ Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199248 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199254 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
 
-47
-48
+53
+54
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
@@ -1746,7 +2266,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-29
+37
 
 730.01
 
@@ -1758,7 +2278,7 @@ b.
 
 3.
 
-der Richtlinie 98/11/EG der Kommission vom 27. Januar 199849 zur
+der Richtlinie 98/11/EG der Kommission vom 27. Januar 199855 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Haushaltslampen (Beleuchtungsquellen).
 
@@ -1775,9 +2295,9 @@ Geräte werden entsprechend der europäischen Norm EN 50285 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-49
+55
 
-30
+38
 
 ABl. L 71 vom 10.3.1998, S. 1
 Der Text der Richtlinie kann beim BBL, Verkauf Bundespublikationen, 3003 Bern,
@@ -1789,7 +2309,7 @@ technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
-Anhang 3.450
+Anhang 3.456
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1814,12 +2334,12 @@ Angaben und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs, der Reinigungs- und der Trockenwirkung sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199251 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199257 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 97/17/EG der Kommission vom 16. April 199752 zur
+b. der Richtlinie 97/17/EG der Kommission vom 16. April 199758 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
-Energieetikettierung für elektrische Haushaltsgeschirrspüler in der Fassung der Richtlinie 99/9/EG der Kommission vom 26. Februar 199953.
+Energieetikettierung für elektrische Haushaltsgeschirrspüler in der Fassung der Richtlinie 99/9/EG der Kommission vom 26. Februar 199959.
 
 2.2
 
@@ -1827,11 +2347,11 @@ Wer Haushaltsgeschirrspüler in Verkehr bringt, muss dafür sorgen, dass die
 Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf
 der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-50
+56
 
-51
-52
-53
+57
+58
+59
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1844,7 +2364,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-31
+39
 
 730.01
 
@@ -1862,13 +2382,13 @@ Geräte werden entsprechend der europäischen Norm EN 50242 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-32
+40
 
 730.01
 
 Verordnung
 
-Anhang 3.554
+Anhang 3.560
 (Art. 7 Abs. 1 und 2, 11 Abs. 1)
 
 Angabe des Energieverbrauchs und der Geräteeigenschaften
@@ -1894,10 +2414,10 @@ Angaben und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und der Waschwirkung sowie die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199255 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199261 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 96/60/EG der Kommission vom 19. September 199656
+b. der Richtlinie 96/60/EG der Kommission vom 19. September 199662
 zur Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für kombinierte Haushalts-Wasch-Trockenautomaten.
 
@@ -1907,10 +2427,10 @@ Wer kombinierte Haushalts-Wasch-Trockenautomaten in Verkehr bringt,
 muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren
 der genannten Geräte, auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-54
+60
 
-55
-56
+61
+62
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
 Ziff. I Abs. 1 der V vom 19. Nov. 2003 (AS 2003 4747) und Ziff. II Abs. 1 der V vom
@@ -1922,7 +2442,7 @@ zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11
 festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
-33
+41
 
 730.01
 
@@ -1940,13 +2460,13 @@ Geräte werden entsprechend der europäischen Norm EN 50229 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 31. Dezember 2002 vom Markt zu nehmen.
 
-34
+42
 
 730.01
 
 Verordnung
 
-Anhang 3.657
+Anhang 3.663
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Angaben des Treibstoffverbrauchs und der CO2-Emissionen
@@ -1988,12 +2508,12 @@ mit diesen Gemischen betrieben werden können, die CO2-Emissionen differenziert 
 
 2.1.2.1 Der zu diesem Zeitpunkt geltende biogene Treibstoffanteil des entsprechenden Treibstoffgemischs ist gemäss den Figuren 2–4 sowie 6–8 mit dem Prozentwert anzugeben. Die CO2-Emissionen inklusive deren Durchschnittswert sind in Gramm pro Kilometer anzugeben.
 
-57
+63
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 4. Sept. 2002 (AS 2002 3005). Fassung gemäss
 Ziff. II Abs. 2 der V vom 9. Juni 2006 (AS 2006 2411).
 
-35
+43
 
 730.01
 
@@ -2036,16 +2556,16 @@ Nullgewicht (600 kg)
 
 mF:
 
-Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung vom 19. Juni 199558 über die technischen Anforderungen an Strassenfahrzeuge (VTS) in kg
+Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung vom 19. Juni 199564 über die technischen Anforderungen an Strassenfahrzeuge (VTS) in kg
 
 Für die Verbrauchs- und Leergewichtsdaten (mv und mF) ist die Typengenehmigung des entsprechenden Modells massgebend. Sind unter der gleichen Typengenehmigung mehrere Modellversionen/-varianten mit einem
 Leergewichtsbereich aufgeführt, so wird die Bewertungszahl – unterschieden nach Getriebeart (manuell, automatisch, stufenlos) sowie nach Gangzahl
 – auf Grundlage des jeweils höchsten Verbrauchs und des höchsten Leergewichts ermittelt. Die ermittelten Bewertungszahlen respektive Energieeffizienz-Kategorien gelten in diesem Fall für alle auf der Typengenehmigung geführten Modellversionen/-varianten derselben Getriebeart. Die zur
 Umrechnung von Litern (Diesel, Benzin) resp. m3 (Erdgas CNG) in Kilogramm verwendete Dichte beträgt:
 
-58
+64
 
-36
+44
 
 SR 741.41
 
@@ -2058,9 +2578,9 @@ Verordnung
 –
 2.2.3
 
-745 kg/m3 für Benzin59;
-829 kg/m3 für Diesel60;
-0,654 kg/m3 für Erdgas CNG61.
+745 kg/m3 für Benzin65;
+829 kg/m3 für Diesel66;
+0,654 kg/m3 für Erdgas CNG67.
 
 Die Fahrzeuge werden entsprechend ihrer Bewertungszahl in eine der sieben
 Energieeffizienz-Kategorien A, B, C, D, E, F, G gemäss den folgenden Bedingungen eingeteilt:
@@ -2117,9 +2637,9 @@ Stichtag der Datenerhebung für die Berechnung von BB ist jeweils der
 Alle Zahlen werden auf die zweite Stelle nach dem Komma gerundet.
 Modelle mit identischer Bewertungszahl werden jeweils der gleichen Energieeffizienz-Kategorie zugeordnet.
 
-59
-60
-61
+65
+66
+67
 
 Gemäss einer Messung der Eidg. Materialprüfungsanstalt für das Bundesamt für Energie
 1998
@@ -2129,7 +2649,7 @@ Gemäss Richtlinie 80/1268/EWG des Rates vom 16. Dez. 1980 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über den Kraftstoffverbrauch von Kraftfahrzeugen, ABl. L375 vom 31.12.1980, S. 36; geändert durch die Richtlinie 1999/100/EG
 (ABl. L334 vom 28.12.99, S. 36).
 
-37
+45
 
 730.01
 
@@ -2169,7 +2689,7 @@ In Werbeschriften müssen die Angaben nach Ziffer 2.1.1 und 2.2.1 dieses
 Anhangs dann gemacht werden, wenn der Verbrauch oder die Leistung des
 Fahrzeugs hervorgehoben wird. Dabei bedeuten:
 
-38
+46
 
 Verordnung
 
@@ -2196,7 +2716,7 @@ Die Gestaltung richtet sich nach Ziffer 6.3.
 Energietechnisches Prüfverfahren
 
 Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden nach
-Artikel 97 Absatz 5 VTS62 gemessen.
+Artikel 97 Absatz 5 VTS68 gemessen.
 
 5
 5.1
@@ -2225,11 +2745,11 @@ a. Anzahl und Art, unterteilt nach Marke, Modell (Typ) und Ausführung;
 b. Treibstoffart;
 c. Leergewicht, Hubraum und Leistung;
 
-62
+68
 
 SR 741.41
 
-39
+47
 
 730.01
 
@@ -2285,7 +2805,7 @@ Farben:
 – CO2-Emissionsbalken rot;
 – CO2-Durchschnittsbalken schwarz.
 
-40
+48
 
 730.01
 
@@ -2374,7 +2894,7 @@ abrufbar.
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
 auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 
-41
+49
 
 730.01
 
@@ -2469,7 +2989,7 @@ abrufbar.
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
 auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 
-42
+50
 
 730.01
 
@@ -2565,7 +3085,7 @@ abrufbar.
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
 auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 
-43
+51
 
 730.01
 
@@ -2658,7 +3178,7 @@ abrufbar.
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind
 auch vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 
-44
+52
 
 730.01
 
@@ -2696,7 +3216,7 @@ Farben:
 – CO2-Emissionsbalken rot;
 – CO2-Durchschnittsbalken schwarz.
 
-45
+53
 
 730.01
 
@@ -2770,7 +3290,7 @@ kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energi
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen
 Faktoren abhängig.
 
-46
+54
 
 730.01
 
@@ -2847,7 +3367,7 @@ kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energi
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen
 Faktoren abhängig.
 
-47
+55
 
 730.01
 
@@ -2924,7 +3444,7 @@ kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energi
 Der Treibstoffverbrauch und damit die CO2-Emissionen eines Fahrzeugs sind auch vom Fahrstil und anderen nichttechnischen Faktoren
 abhängig.
 
-48
+56
 
 730.01
 
@@ -3012,13 +3532,13 @@ Minimale Schriftgrössen: Die Angaben nach Ziffer 2 dieses Anhangs müssen minde
 
 Für die CO2-Emissionen ist folgender Text zu verwenden: «CO2-Emissionen: x g/km (y g/km: Durchschnitt aller Neuwagen-Modelle)».
 
-49
+57
 
 730.01
 
 Energie
 
-Anhang 3.763
+Anhang 3.769
 (Art. 7 Abs. 1 und 2; 11 Abs. 1 und 2)
 
 Angabe des Energieverbrauchs von Elektrobacköfen
@@ -3045,10 +3565,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199264 über die
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199270 über die
 Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200265 zur
+b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200271 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die Energieetikettierung für Elektrobacköfen.
 
 2.2
@@ -3056,11 +3576,11 @@ Durchführung der Richtlinie 92/75/EWG des Rates betreffend die Energieetikettie
 Wer Elektrobacköfen in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
 Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-63
-64
-65
+69
+70
+71
 
-50
+58
 
 Eingefügt durch Ziff. I Abs. 2 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4747).
@@ -3087,13 +3607,13 @@ Geräte werden entsprechend der europäischen Norm EN 50304 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens
 bis zum 30. Juni 2004 vom Markt zu nehmen.
 
-51
+59
 
 730.01
 
 Energie
 
-Anhang 3.866
+Anhang 3.872
 (Art. 7 Abs. 1 und 2, 11 Abs. 1 und 2)
 
 Angabe des Energieverbrauchs von Raumklimageräten
@@ -3120,10 +3640,10 @@ Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
 Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
-a. der Richtlinie 92/75/EWG des Rates vom 22. September 199267 über
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199273 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
-b. der Richtlinie 2002/31/EG der Kommission vom 22. März 200268 zur
+b. der Richtlinie 2002/31/EG der Kommission vom 22. März 200274 zur
 Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
 Energieetikettierung für Raumklimageräte.
 
@@ -3132,11 +3652,11 @@ Energieetikettierung für Raumklimageräte.
 Wer Raumklimageräte in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
 Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-66
-67
-68
+72
+73
+74
 
-52
+60
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 9. Juni 2006 (AS 2006 2411).
 ABl. L 297 vom 13.10.1992, S. 16
@@ -3164,13 +3684,13 @@ werden entsprechend der europäischen Norm EN 14511 gemessen.
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
 zum 31. Dezember 2006 vom Markt zu nehmen.
 
-53
+61
 
 730.01
 
 Energie
 
-Anhang 469
+Anhang 475
 (Art. 1c)
 
 Anforderungen an die Elektrizitätsbuchhaltung
@@ -3213,9 +3733,9 @@ Nicht überprüfbare Energieträger
 a
 b
 
-69
+75
 
-54
+62
 
 Feste und flüssige Biomasse sowie Biogas, jedoch ohne Abfälle in Kehrichtverbrennungsanlagen und Deponien.
 Abfälle in Kehrichtverbrennungsanlagen und Deponien.
@@ -3293,7 +3813,7 @@ anderen Zusatzinformationen, beispielsweise über Elektrizitätsprodukte, die
 von bestimmten Kundengruppen bezogen werden (Beispiel: Figur 3), sofern
 die Verständlichkeit und Lesbarkeit der Tabelle gewährleistet ist.
 
-55
+63
 
 730.01
 
@@ -3394,7 +3914,7 @@ Nicht überprüfbare Energieträger
 
 Total
 
-56
+64
 
 100.0%
 
@@ -3499,10 +4019,10 @@ aus der Schweiz
 
 100.0%
 
-57
+65
 
 730.01
 
-58
+66
 
 Energie
