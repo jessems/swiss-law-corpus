@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.3"
 title: "Gesetz über die Entschädigung der Behördenmitglieder"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67912/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13238"
 format: "pdf"
 ---
@@ -260,7 +260,8 @@ Abgangsentschädigung um den Mehrbetrag gekürzt.
 2 Als Erwerbs- oder Ersatzeinkommen gelten: Löhne aus Erwerbstätigkeit, Einkommen aus selbständiger
 Erwerbstätigkeit, Verwaltungsratshonorare, Taggelder von Unfall-, Kranken- oder Militärversicherung, Invalidenrenten
 sowie Leistungen der Arbeitslosenversicherung. Nicht anrechenbar sind insbesondere: Renten der beruflichen Vorsorge,
-Erwerbs- und Ersatzeinkommen der Ehegattin oder des Ehegatten.
+Erwerbs- und Ersatzeinkommen der Ehegattin oder des Ehegatten beziehungsweise der eingetragenen Partnerin oder
+des eingetragenen Partners. 16
 
 c)
 
@@ -333,12 +334,13 @@ Hinterlassenenleistungen
 
 Art. 26
 
-Ehegattenrente
+Partnerrente 16
 1. Leistungsanspruch
 a) allgemein
 
 1 Beim Tod des aktiven oder ehemaligen Mitgliedes des Regierungsrates hat die überlebende Ehegattin oder der
-überlebende Ehegatte Anspruch auf eine Ehegattenrente, wenn sie oder er:
+überlebende Ehegatte beziehungsweise die überlebende eingetragene Partnerin oder der überlebende eingetragene
+Partner Anspruch auf eine Partnerrente, wenn sie oder er:
 
 1.
 
@@ -346,50 +348,56 @@ für den Unterhalt eines oder mehrerer Kinder aufkommen muss;
 
 2.
 
-das 40. Altersjahr zurückgelegt und die Ehe mindestens fünf Jahre gedauert hat;
+das 40. Altersjahr zurückgelegt und die Ehe beziehungsweise die eingetragene Partnerschaft mindestens fünf
+Jahre gedauert hat;
 
 3.
 
 eine ganze Rente nach dem Invalidenversicherungsgesetz bezieht oder binnen zweier Jahre seit dem Tod der
-Ehegattin oder des Ehegatten Anspruch auf eine solche Rente bekommt.
+Ehegattin oder des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners
+Anspruch auf eine solche Rente bekommt.
 
-2 Erfüllt die überlebende Ehegattin oder der überlebende Ehegatte keine dieser Voraussetzungen, hat sie oder er
-Anspruch auf eine einmalige Abfindung in der Höhe des dreifachen Jahresbetrages der Ehegattenrente.
-3 Der Anspruch auf eine Ehegattenrente beginnt am ersten Monatstag nach dem Tod des ehemaligen Mitgliedes des
+2 Erfüllt die überlebende Ehegattin oder der überlebende Ehegatte beziehungsweise die überlebende eingetragene
+Partnerin oder der überlebende eingetragene Partner keine dieser Voraussetzungen, hat sie oder er Anspruch auf eine
+einmalige Abfindung in der Höhe des dreifachen Jahresbetrages der Partnerrente.
+3 Der Anspruch auf eine Partnerrente beginnt am ersten Monatstag nach dem Tod des ehemaligen Mitgliedes des
 Regierungsrates beziehungsweise wenn eine laufende Alters- oder Invalidenrente nicht mehr ausbezahlt wird. Der
-Rentenanspruch erlischt mit dem Tod oder der Wiederverheiratung der überlebenden Ehegattin oder des überlebenden
-Ehegatten. Im Falle der Wiederverheiratung erhält der Ehegatte eine Abfindung in der Höhe des dreifachen
-Jahresbetrages der Ehegattenrente.
+Rentenanspruch erlischt mit dem Tod oder der Wiederverheiratung sowie mit der Begründung einer eingetragenen
+Partnerschaft. Im Falle der Wiederverheiratung oder der Begründung einer eingetragenen Partnerschaft erhält der oder
+die Anspruchsberechtigte eine Abfindung in der Höhe des dreifachen Jahresbetrages der Partnerrente.
 
 Art. 27
 
-b) geschiedene Ehegatten
+b) bei Scheidung oder Auflösung der eingetragenen
+Partnerschaft 16
 
-Die geschiedene Ehegattin oder der geschiedene Ehegatte hat Anspruch auf eine Ehegattenrente, wenn die Ehe
-mindestens zehn Jahre gedauert hatte und sie oder er durch den Tod des ehemaligen Mitgliedes des Regierungsrates
-eine im Scheidungsurteil zugesprochene Unterhaltsrente verliert.
+Die geschiedene Ehegattin oder der geschiedene Ehegatte beziehungsweise die Partnerin oder der Partner der
+aufgelösten eingetragenen Partnerschaft hat Anspruch auf eine Partnerrente, wenn die Ehe oder die eingetragene
+Partnerschaft mindestens zehn Jahre gedauert hatte und sie oder er durch den Tod des ehemaligen Mitgliedes des
+Regierungsrates eine im Scheidungsurteil beziehungsweise im Urteil über die Auflösung der eingetragenen
+Partnerschaft zugesprochene Unterhaltsrente verliert.
+
 Art. 28
 
-2. Berechnung
+2. Berechnung 16
 a) allgemein
 
-1 Die Höhe der Ehegattenrente beträgt beim Tod eines aktiven Mitgliedes des Regierungsrates 30 Prozent des
+1 Die Höhe der Partnerrente beträgt beim Tod eines aktiven Mitgliedes des Regierungsrates 30 Prozent des
 anrechenbaren Gehalts, zahlbar bis das ehemalige Mitglied des Regierungsrates eine ordentliche AHV-Altersrente
 erhalten hätte.
-
-2 Die Höhe der Ehegattenrente beträgt beim Tod eines Invalidenrentners zwei Drittel der laufenden Invalidenrente,
-zahlbar bis zum Anspruchsbeginn auf eine ordentliche AHV-Altersrente. Danach beträgt sie zwei Drittel der ordentlichen
-Altersrente. Die ordentliche Altersrente wird berechnet mit der Annahme, das ehemalige Mitglied des Regierungsrates
-sei bis zum Anspruchsbeginn auf eine ordentliche AHV-Altersrente im Amt verblieben.
-3 Die Höhe der Ehegattenrente beträgt beim Tod einer Bezügerin beziehungsweise eines Bezügers einer Übergangsbeziehungsweise Altersrente zwei Drittel der Altersrente.
+2 Die Höhe der Partnerrente beträgt beim Tod einer Invalidenrentnerin oder eines Invalidenrentners zwei Drittel der
+laufenden Invalidenrente, zahlbar bis zum Anspruchsbeginn auf eine ordentliche AHV-Altersrente. Danach beträgt sie
+zwei Drittel der ordentlichen Altersrente. Die ordentliche Altersrente wird berechnet mit der Annahme, das ehemalige
+Mitglied des Regierungsrates sei bis zum Anspruchsbeginn auf eine ordentliche AHV-Altersrente im Amt verblieben.
+3 Die Höhe der Partnerrente beträgt beim Tod einer Bezügerin beziehungsweise eines Bezügers einer Übergangsbeziehungsweise Altersrente zwei Drittel der Altersrente.
 
 Art. 29
 
-b) Kürzung bei grossem Altersunterschied
+b) Kürzung bei grossem Altersunterschied 16
 
-Ist die überlebende Ehegattin oder der überlebende Ehegatte mehr als 20 Jahre jünger als das ehemalige Mitglied des
-Regierungsrates, vermindert sich die Rente für jedes diesen Altersunterschied übersteigende Jahr um zweieinhalb
-Prozent der ordentlichen Ehegattenrente.
+Ist die überlebende Ehegattin oder der überlebende Ehegatte beziehungsweise die überlebende Person aus
+eingetragener Partnerschaft mehr als 20 Jahre jünger als das ehemalige Mitglied des Regierungsrates, vermindert sich
+die Rente für jedes diesen Altersunterschied übersteigende Jahr um zweieinhalb Prozent der ordentlichen Partnerrente.
 Art. 30
 
 Waisenrenten
@@ -398,9 +406,9 @@ Waisenrenten
 1 Die Kinder eines ehemaligen Mitgliedes des Regierungsrates haben Anspruch auf eine Waisenrente.
 2 Als Kinder gelten auch Pflege- und Stiefkinder, für deren Unterhalt das ehemalige Mitglied des Regierungsrates
 vorwiegend aufgekommen ist.
-3 Durch die Verheiratung der überlebenden Ehegattin oder des überlebenden Ehegatten werden die Ansprüche der
-rentenberechtigten Waisen nicht berührt.
+3 Die Heirat oder die Eintragung einer Partnerschaft durch die Überlebende oder den Überlebenden berührt die
 
+Ansprüche der rentenberechtigten Waisen nicht. 16
 Art. 31
 
 2. Dauer
@@ -435,12 +443,12 @@ keine Waisenrente bezogen wird.
 
 Art. 33
 
-Todesfallkapital
+Todesfallkapital 16
 
 Entsteht beim Tod eines Mitgliedes des Regierungsrates oder einer Bezügerin beziehungsweise eines Bezügers einer
-Invalidenrente gemäss Art. 34 kein Anspruch auf eine Ehegattenrente oder eine Ehegattenabfindung, haben Kinder und
-bei deren Fehlen die Eltern des ehemaligen Mitgliedes des Regierungsrates Anspruch auf ein Todesfallkapital im
-Umfang von 50 Prozent des anrechenbaren Jahresgehalts.
+Invalidenrente gemäss Art. 34 kein Anspruch auf eine Partnerrente oder eine Rentenabfindung, haben Kinder und bei
+deren Fehlen die Eltern des ehemaligen Mitgliedes des Regierungsrates Anspruch auf ein Todesfallkapital im Umfang
+von 50 Prozent des anrechenbaren Jahresgehalts.
 f)
 
 Invalidenleistungen
@@ -452,6 +460,7 @@ Invalidenrente
 
 1 Kann ein Mitglied des Regierungsrates seine Amtstätigkeit infolge Krankheit oder Unfall nicht mehr ausüben
 (Invalidität), hat es Anspruch auf eine Invalidenrente.
+
 2 Die Verfügung der eidgenössischen Invalidenversicherung über das Vorhandensein und den Grad der
 Arbeitsfähigkeit wird übernommen.
 
@@ -461,7 +470,6 @@ Art. 35
 
 1 Der Anspruch auf Invalidenleistungen beginnt mit der Aufhebung der Amtstätigkeit, frühestens jedoch nach
 Beendigung der Zahlungen der Krankentaggeld- oder Unfalltaggeldversicherung.
-
 2 Der Anspruch erlischt:
 
 1.
@@ -554,7 +562,6 @@ Präsidium II: 100 Prozent;
 wirtschaftlichen Folgen von Invalidität, Alter und Tod versichert. Die Leistung von Sozialversicherungsbeiträgen und von
 Beiträgen an die Prämien der Krankentaggeld- und Unfallversicherung richtet sich sinngemäss nach Art. 14 Ziff. 3 und 4.
 Im weitern sind Art. 19 und 20 sinngemäss anwendbar.
-
 3 Das Jahresgehalt für die Vizepräsidien des Obergerichts und des Verwaltungsgerichts beträgt Fr. 4100.- 15 .
 
 Art. 42
@@ -637,9 +644,7 @@ Schriftliche Berichterstattung, Aktenstudium
 
 1 Für eine schriftliche Berichterstattung oder einschlägige Arbeiten durch ein Kommissionsmitglied kann die
 Kommission eine angemessene Vergütung festsetzen.
-
 2 Muss vor einer Sitzung ein umfangreiches Dossier studiert werden, kann die Kommission eine angemessene
-
 Vergütung festsetzen; die Vergütung beträgt in der Regel Fr. 35.- 15 je Stunde.
 3 Die Entschädigung für besondere Facharbeiten setzt der Regierungsrat fest.
 
@@ -725,7 +730,6 @@ Versicherung gegen Unfall
 Behördentätigkeit versichert.
 2 Die Gerichtspräsidien haben bei Berufsunfällen Anspruch auf das volle Gehalt bis zur Wiedererlangung der
 Arbeitsfähigkeit oder Pensionierung sowie auf die Bezahlung der Heilungskosten im Rahmen der
-
 Versicherungsbedingungen.
 3 Bei Nichtberufsunfällen haben die Behördenmitglieder gemäss Abs. 2 Anspruch auf die Bezahlung der
 Heilungskosten sowie auf das volle Gehalt für die Dauer von sechs Monaten, während sich für die folgende Zeit der
@@ -806,7 +810,6 @@ Art. 64
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
-
 2 Es tritt unter Vorbehalt der Annahme der Änderung der Kantonsverfassung betreffend die Wahl der kantonalen
 
 Gerichte 10 sowie der zugehörigen Änderung des Gerichtsgesetzes 11 auf den 1. Juli 2000 in Kraft und ist in die
@@ -869,9 +872,13 @@ Fassung gemäss Landratsbeschluss vom 5. Mai 2004, A 2004, 807, 1270; in Kraft s
 
 14
 
-Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1791;
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541,1971;
 in Kraft seit 1. Januar 2008
 
 15
 
 Teuerungsausgleich gestützt auf Art. 57 per 1. Januar 2008
+
+16
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
