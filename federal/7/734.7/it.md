@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° aprile 2008)
+del 23 marzo 2007 (Stato 1° maggio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -954,18 +954,16 @@ Referendum ed entrata in vigore
 l’entrata in vigore della presente legge mediante un decreto federale sottostante a
 referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
-Data dell’entrata in vigore: 1° gennaio 20087
+Data dell’entrata in vigore:7 1° gennaio 2008
 Art. 21 e 22: 15 luglio 2007
-N. 2 dell'all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 20088
-N. 2 dell'all. (art. 7a cpv. 2 e 3): 1° maggio 2008
-Art. 13 cpv. 1 e 2; n. 2 dell'all. (rimanenti disposizioni): 1° gennaio 2009
+N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008
+N. 2 dell’all. (art. 7a cpv. 2 e 3): 1° maggio 2008
+Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
 Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
 7
-8
 
-O del 28 nov. 2007 (RU 2007 6827, 2008 45).
-O del 14 mar. 2008 (RU 2008 775).
+O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
 
 15
 
@@ -979,11 +977,11 @@ Allegato
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge del 2 settembre 19999 sull’IVA
+1. Legge del 2 settembre 19998 sull’IVA
 Art. 27
 ...
 
-2. Legge del 26 giugno 199810 sull’energia
+2. Legge del 26 giugno 19989 sull’energia10
 Art. 1 cpv. 3–5
 3 La generazione annua media di elettricità a partire da energie rinnovabili deve
 
@@ -1011,7 +1009,8 @@ Sicurezza dell’approvvigionamento
 1 Se si prospetta che l’approvvigionamento della Svizzera in elettricità non è suffi-
 
 cientemente assicurato a lungo termine, nel quadro delle loro competenze la Confederazione e i Cantoni creano tempestivamente le condizioni necessarie affinché si
-possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano che:
+
+8
 9
 10
 
@@ -1019,11 +1018,13 @@ possano approntare capacità di produzione possibilmente in Svizzera. Essi assic
 
 RS 641.20. La modifica qui appresso é inserita nella L menzionata.
 RS 730.0
+Le modifiche qui appresso sono inserite nella L menzionata.
 
 Approvvigionamento elettrico
 
 734.7
 
+possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano che:
 a.
 
 i processi e le procedure necessari siano eseguiti rapidamente;
@@ -1054,84 +1055,8 @@ mercato. Il Consiglio federale disciplina i particolari.
 3 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
 
 altri acquirenti.
-Art. 7a
-
-Condizioni di raccordo per l’elettricità generata a partire
-da energie rinnovabili; bandi di gara per misure efficienti sotto il
-profilo energetico
-
-1 I gestori di rete sono obbligati, nel loro comprensorio, a ritirare in una forma
-
-appropriata per la rete e a rimunerare tutta l’elettricità prodotta da nuovi impianti
-mediante l’utilizzazione di energia solare, geotermia, energia eolica, forza idrica fino
-a 10 MW, nonché biomassa e relative scorie, sempre che tali nuovi impianti abbiano
-un’ubicazione appropriata. Sono considerati nuovi gli impianti messi in esercizio,
-ampliati considerevolmente o rinnovati dopo il 1° gennaio 2006.
-2 La rimunerazione si basa sul prezzo di costo, nell’anno di costruzione, di impianti
-
-di riferimento corrispondenti alla tecnologia più efficiente. L’economicità a lungo
-termine della tecnologia costituisce un presupposto. Il Consiglio federale disciplina i
-dettagli, in particolare:
-a.
-
-il prezzo di costo per ogni tecnologia di generazione, categoria e classe di
-prestazione;
-
-b.
-
-la riduzione annua dell’ammontare della rimunerazione;
-
-c.
-
-la durata della rimunerazione a copertura dei costi, tenuto conto dell’ammortamento;
-
-d.
-
-la progressione periodica per la tecnologia fotovoltaica, tenendo conto
-dell’evoluzione dei costi;
-
-17
-
-734.7
-
-Energia
-
-e.
-
-la definizione del plusvalore ecologico contenuto nella rimunerazione e le
-esigenze poste alla sua negoziabilità.
-
-3 Il Consiglio federale può disciplinare bandi di gara concernenti misure efficienti
-
-sotto il profilo energetico, in particolare per l’uso razionale e parsimonioso dell’energia elettrica negli edifici e nelle imprese.
-4 Della somma dei supplementi di cui all’articolo 15b capoverso 4 si può rivendicare
-
-al massimo:
-a.
-
-per la forza idrica, il 50 per cento;
-
-b.
-
-per la tecnologia fotovoltaica:
-1. il 5 per cento se le spese scoperte superano i 50 centesimi per kWh,
-2. il 10 per cento se le spese scoperte si situano tra i 40 e i 50 centesimi
-per kWh,
-3. il 20 per cento se le spese scoperte si situano tra i 30 e i 40 centesimi
-per kWh;
-
-c.
-
-per tutte le altre tecnologie, nonché per la tecnologia fotovoltaica se le spese
-scoperte ammontano a meno di 30 centesimi per kWh, il 30 per cento ciascuna;
-
-d.
-
-per i bandi di gara secondo il capoverso 3, il 5 per cento.
-
-5 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
-
-altri acquirenti.
+Art. 7a11
+...
 Art. 7b
 
 Fornitura di elettricità generata a partire da energie rinnovabili
@@ -1151,10 +1076,17 @@ imprese d’approvvigionamento elettrico proporzionalmente alla loro quota di fo
 consumo parsimonioso e razionale dell’elettricità e l’utilizzazione di energie indigene e rinnovabili.
 4 Se si prospetta che gli obiettivi di cui all’articolo 1 capoversi 3 e 4 non possono
 
-essere conseguiti, il Consiglio federale può impartire alle imprese d’approvvigionamento elettrico, al più presto per il 2016, direttive vincolanti per la fornitura di elettricità generata a partire da energie rinnovabili. Esso disciplina i dettagli, in particolare:
+essere conseguiti, il Consiglio federale può impartire alle imprese d’approvvigionamento elettrico, al più presto per il 2016, direttive vincolanti per la fornitura di elet11
 
-18
+La modifica qui appresso è stata inserita nella L menzionata.
 
+17
+
+734.7
+
+Energia
+
+tricità generata a partire da energie rinnovabili. Esso disciplina i dettagli, in particolare:
 a.
 
 le quantità aggiuntive necessarie di elettricità generata a partire da energie
@@ -1163,10 +1095,6 @@ rinnovabili;
 b.
 
 le esigenze poste all’emissione e alla negoziazione di certificati;
-
-Approvvigionamento elettrico
-
-734.7
 
 c.
 
@@ -1178,7 +1106,7 @@ d.
 i pagamenti sostitutivi, qualora le quantità aggiuntive non possano essere
 raggiunte o i certificati non possano essere esibiti.
 
-Art. 8 cpv. 1, frase introduttiva, e 311
+Art. 8 cpv. 1, frase introduttiva, e 3
 1 ...
 3 ...
 
@@ -1225,7 +1153,11 @@ Supplementi sui costi di trasporto delle reti ad alta tensione
 
 tensione per finanziare:
 
-11
+18
+
+Approvvigionamento elettrico
+
+734.7
 
 a.
 
@@ -1239,13 +1171,6 @@ i costi dei bandi di gara di cui all’articolo 7a capoverso 3;
 c.
 
 le perdite da fideiussione secondo l’articolo 15a capoverso 1.
-Le modifiche qui appresso sono inserite nella L menzionata.
-
-19
-
-734.7
-
-Energia
 
 2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Que-
 
@@ -1282,21 +1207,20 @@ sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungime
 obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
 essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
 necessari.
-Art. 25 cpv. 1bis
-1bis Le controversie concernenti le condizioni di raccordo per gli impianti di genera-
-
-zione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
-sono giudicate dalla Commissione dell’energia elettrica.
 
 12
 
-20
-
 RS 172.010
 
-Approvvigionamento elettrico
+19
 
 734.7
+
+Energia
+
+Art. 25 cpv. 1bis
+1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
+sono giudicate dalla Commissione dell’energia elettrica.
 
 Capitolo 8: Disposizioni finali
 Art. 28a
@@ -1326,23 +1250,31 @@ Art. 44
 Art. 55
 ...
 
-4. Legge del 24 marzo 199515 sulle borse
-Art. 2 lett. b
-...
-
 13
 14
-15
+
+20
 
 RU 1999 197
 RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata.
+
+Approvvigionamento elettrico
+
+734.7
+
+4. Legge del 24 marzo 199515 sulle borse
+Art. 2 lett. b
+...
+Art. 2a
+...
+
+15
+
 RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
 
 21
 
 734.7
-Art. 2a
-...
 
 22
 
