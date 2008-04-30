@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.21"
 title: "Vollziehungsverordnung zum Gesetz über die kantonale Pensionskasse"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/67473/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13152"
 format: "pdf"
 ---
@@ -103,47 +103,45 @@ Grundsatz
 1.
 
 Altersleistungen:
-
-2.
-
--
+–
 
 Altersrente;
 
--
+–
 
 Alterskapital;
 
--
+–
 
 AHV-Ersatzrente;
 
--
+–
 
 Alterskinderrenten;
 
+2. 15
+
 Hinterlassenenleistungen:
 
-3.
+–
 
--
+Partnerrente und Partnerabfindung;
 
-Ehegattenrente und Ehegattenabfindung;
-
--
+–
 
 Waisenrenten;
+–
 
--
+3.
 
 Todesfallkapital;
 
 Invalidenleistungen:
--
+–
 
 Invalidenrente;
 
--
+–
 
 Invalidenkinderrenten;
 
@@ -275,8 +273,10 @@ Alterskapital beziehen. Die Altersrente, die mitversicherten Alterskinderrenten 
 Hinterlassenenrenten werden aufgrund des verbleibenden Sparguthabens bestimmt.
 
 2 Der Bezug des Alterskapitals ist spätestens ein Jahr vor Entstehung des Anspruches auf die Altersrente schriftlich
-anzumelden; für verheiratete Versicherte muss die Erklärung von der Ehegattin oder vom Ehegatten mitunterzeichnet
-sein.
+
+anzumelden. 15
+3 Die Erklärung gemäss Abs. 2 muss von der Ehegattin oder vom Ehegatten beziehungsweise von der Partnerin oder
+dem Partner aus eingetragener Partnerschaft mitunterzeichnet sein. 15
 
 § 18
 
@@ -303,15 +303,18 @@ Anspruch auf eine Alterskinderrente.
 Altersrente.
 
 c)
-§ 20
 
 Hinterlassenenleistungen
-Ehegattenrente 1
-1. Leistungsanspruch
+
+§ 20
+
+Partnerrente 15
+1. Anspruch
 a) allgemein
 
-1 Beim Tod der versicherten Person hat die überlebende Ehegattin oder der überlebende Ehegatte Anspruch auf eine
-Ehegattenrente, wenn sie beziehungsweise er:
+1 Beim Tod der versicherten Person hat die überlebende Ehegattin oder der überlebende Ehegatte beziehungsweise
+die überlebende Partnerin oder der überlebende Partner aus eingetragener Partnerschaft Anspruch auf eine
+Partnerrente, wenn sie beziehungsweise er:
 
 1.
 
@@ -319,60 +322,81 @@ für den Unterhalt eines oder mehrerer Kinder aufkommen muss;
 
 2.
 
-das 40. Altersjahr zurückgelegt und die Ehe mindestens fünf Jahre gedauert hat;
+das 40. Altersjahr zurückgelegt und die Ehe beziehungsweise die eingetragene Partnerschaft mindestens fünf
+Jahre gedauert hat;
 
 3.
 
 eine ganze Rente nach dem Invalidenversicherungsgesetz bezieht oder binnen zweier Jahre seit dem Tod der
-Ehegattin beziehungsweise des Ehegatten Anspruch auf eine solche Rente bekommt.
+Ehegattin beziehungsweise des Ehegatten oder der Partnerin beziehungsweise des Partners aus eingetragener
+Partnerschaft Anspruch auf eine solche Rente bekommt.
 
-2 Erfüllt die überlebende Ehegattin oder der überlebende Ehegatte keine dieser Voraussetzungen, hat sie
-beziehungsweise er Anspruch auf eine einmalige Abfindung in der Höhe des dreifachen Jahresbetrages der
-Ehegattenrente.
-3 Der Anspruch auf eine Ehegattenrente beginnt am ersten Monatstag nach dem Tod der versicherten Person
-beziehungsweise wenn eine laufende Alters- oder Invalidenrente nicht mehr ausbezahlt wird. Der Rentenanspruch
-erlischt mit dem Tod oder der Wiederverheiratung der überlebenden Ehegattin beziehungsweise des überlebenden
-Ehegatten. Im Falle der Wiederverheiratung erhält der Ehegatte eine Abfindung in der Höhe des dreifachen
-Jahresbetrages der Ehegattenrente.
+2 Erfüllt die überlebende Ehegattin oder der überlebende Ehegatte beziehungsweise die überlebende Partnerin oder
+der überlebende Partner aus eingetragener Partnerschaft keine dieser Voraussetzungen, hat sie beziehungsweise er
+Anspruch auf eine einmalige Abfindung in der Höhe des dreifachen Jahresbetrages der Partnerrente.
+3 Der Anspruch auf eine Partnerrente beginnt am ersten Tag des Monats nach dem Tod der versicherten Person
+beziehungsweise wenn eine laufende Alters- oder Invalidenrente nicht mehr ausbezahlt wird.
+4 Der Rentenanspruch erlischt:
+
+1.
+
+mit dem Tod;
+
+2.
+
+mit der Verheiratung;
+
+3.
+
+mit der Begründung einer eingetragenen Partnerschaft.
+
+5 Beim Erlöschen des Rentenanspruches gemäss Abs. 4 Ziff. 2 und 3 erhält der oder die bisher
+Rentenanspruchsberechtigte eine Abfindung in der Höhe des dreifachen Jahresbetrages der Partnerrente.
 
 § 21
 
-b) des geschiedenen Ehegatten
+b) nach Scheidung oder Auflösung der eingetragenen Partnerschaft 15
 
-Der geschiedene Ehegatte hat Anspruch auf eine Ehegattenrente nach den Vorschriften des BVG, wenn die Ehe
-mindestens zehn Jahre gedauert hatte und er durch den Tod des Versicherten eine im Scheidungsurteil zugesprochene
-Unterhaltsrente verliert.
+Die geschiedene Ehegattin oder der geschiedene Ehegatte beziehungsweise die Partnerin oder der Partner aus der
+Auflösung der eingetragenen Partnerschaft hat Anspruch auf eine Partnerrente nach den Vorschriften des BVG, wenn
+die Ehe beziehungsweise die eingetragene Partnerschaft mindestens zehn Jahre gedauert hatte und sie
+beziehungsweise er durch den Tod der versicherten Person eine im Scheidungsurteil beziehungsweise im Urteil über die
+Auflösung der eingetragenen Partnerschaft zugesprochene Unterhaltsrente verliert.
 § 22
 
-2. Berechnung
+2. Berechnung 15
 a) allgemein
 
-1 Die Höhe der Ehegattenrente beträgt beim Tod eines aktiven Versicherten 40 Prozent der versicherten Besoldung,
-zahlbar bis der Verstorbene ordentlicherweise pensioniert worden wäre. Die Höhe der Ehegattenrente beträgt beim Tod
-eines Invalidenrentners zwei Drittel der laufenden Invalidenrente, zahlbar bis der Verstorbene ordentlicherweise
-pensioniert worden wäre.
-
+1 Die Höhe der Partnerrente beträgt beim Tod einer aktiven versicherten Person 40 Prozent der versicherten
+Besoldung, zahlbar bis diese ordentlicherweise pensioniert worden wäre. Die Höhe der Partnerrente beträgt beim Tod
+einer Invalidenrentnerin beziehungsweise eines Invalidenrentners zwei Drittel der laufenden Invalidenrente, zahlbar bis
+die oder der Verstorbene ordentlicherweise pensioniert worden wäre.
 2 Danach beträgt sie zwei Drittel der ordentlichen Altersrente. Für die Bestimmung der ordentlichen Altersrente wird
-das Sparguthaben des Verstorbenen bis zur Vollendung des ordentlichen Rentenalters mit Spargutschriften und Zinsen
-weitergeäufnet. Die massgebende versicherte Besoldung entspricht der beim Tod geltenden versicherten Besoldung, die
-alljährlich im Umfang des Teuerungsausgleichs gemäss der Beamtengesetzgebung ausgeglichen wird.
-3 Die Höhe der Ehegattenrente beträgt beim Tod eines Altersrentners zwei Drittel der laufenden Altersrente.
+das Sparguthaben der verstorbenen Person bis zur Vollendung des ordentlichen Rentenalters mit Spargutschriften und
+Zinsen weitergeäufnet. Die massgebende versicherte Besoldung entspricht der beim Tod geltenden versicherten
+Besoldung, die alljährlich im Umfang der Veränderung der Lohnsumme des Personals des Kantons gemäss Art. 33 Abs.
+1 Ziff. 2 des Personalgesetzes 13 angepasst wird.
+3 Die Höhe der Partnerrente beträgt beim Tod einer Altersrentnerin oder eines Altersrentners zwei Drittel der laufenden
+Altersrente.
 
 § 23
 
-Kürzung bei grossem Altersunterschied
+b) Kürzung bei grossem Altersunterschied 15
 
-Ist der überlebende Ehegatte mehr als 20 Jahre jünger als der verstorbene Versicherte, vermindert sich die Rente für
-jedes diesen Altersunterschied übersteigende Jahr um zweieinhalb Prozent der ordentlichen Ehegattenrente.
+Ist die überlebende Ehegattin beziehungsweise eingetragene Partnerin oder der überlebende Ehegatte beziehungsweise
+eingetragene Partner mehr als 20 Jahre jünger als die verstorbene versicherte Person, vermindert sich die Rente für
+jedes diesen Altersunterschied übersteigende Jahr um zweieinhalb Prozent der ordentlichen Partnerrente.
 § 24
 
-Waisenrenten
+Waisenrenten 15
 1. Anspruch
 
-1 Die Kinder eines verstorbenen Versicherten haben Anspruch auf eine Waisenrente.
-2 Als Kinder gelten auch Pflege- und Stiefkinder, für deren Unterhalt der Versicherte vorwiegend aufgekommen ist.
-3 Durch die Verheiratung des überlebenden Ehegatten werden die Ansprüche der rentenberechtigten Waisen nicht
-berührt.
+1 Die Kinder einer verstorbenen versicherten Person haben Anspruch auf eine Waisenrente.
+2 Als Kinder gelten auch Pflege- und Stiefkinder, für deren Unterhalt die versicherte Person vorwiegend aufgekommen
+
+ist.
+3 Die Heirat oder die Eintragung einer Partnerschaft durch die Überlebende oder den Überlebenden berührt die
+Ansprüche der rentenberechtigten Waisen nicht.
 
 § 25
 
@@ -407,9 +431,10 @@ verstorbenen Elternteils keine Rente bezieht.
 Todesfallkapital
 
 1 Entsteht beim Tod einer aktiven versicherten Person, einer Invalidenrentnerin oder eines Invalidenrentners kein
-Anspruch auf eine Ehegattenrente oder eine Ehegattenabfindung, haben Kinder und bei deren Fehlen die Eltern der
+Anspruch auf eine Partnerrente oder eine Partnerabfindung, haben Kinder und bei deren Fehlen die Eltern der
 verstorbenen aktiven versicherten Person, einer Invalidenrentnerin oder eines Invalidenrentners Anspruch auf ein
-Todesfallkapital; vorbehalten bleibt Abs. 3. 1
+Todesfallkapital; vorbehalten bleibt Abs. 3. 15
+
 2 Die Höhe des Todesfallkapitals entspricht dem vorhandenen Sparguthaben, höchstens jedoch 50 % der versicherten
 Besoldung. Dieses Todesfallkapital wird um den Barwert von allfälligen Waisenrenten reduziert.
 3 Aktive Versicherte, Invalidenrentnerinnen oder Invalidenrentner ohne Anspruch auf eine Hinterlassenenleistung
@@ -428,7 +453,6 @@ Invalidenrente
 1 Kann ein Versicherter seine bisherige oder eine andere ihm zumutbare Beschäftigung infolge Krankheit oder Unfall
 nicht mehr ausüben (Invalidität), hat er Anspruch auf eine Invalidenrente, sofern der Arbeitgeber das Arbeitsverhältnis
 auflöst oder die Besoldung aus diesem Grund herabsetzt.
-
 2 Die Verfügung der eidgenössischen Invalidenversicherung über das Vorhandensein und den Grad der
 Arbeitsfähigkeit wird grundsätzlich von der Pensionskasse übernommen; die Pensionskasse kann zusätzlich den Bericht
 eines Arztes einholen. Die Kosten der Untersuchung gehen zulasten des Arbeitgebers.
@@ -485,6 +509,7 @@ Wiedererlangung der Arbeitsfähigkeit
 
 1 Kommt ein ganz oder teilweise invalid erklärter Versicherter wieder zu einem Lohneinkommen, wird die
 Invalidenrente nach Massgabe von § 10 gekürzt.
+
 2 Weigert sich der invalid erklärte, wieder arbeitsfähig gewordene Versicherte, eine ihm angebotene zumutbare Arbeit
 anzunehmen oder widersetzt er sich einer Eingliederungsmassnahme der Eidgenössischen Invalidenversicherung oder
 der obligatorischen Unfallversicherung, ist ihm eine seiner Leistungsfähigkeit entsprechende Jahresbesoldung
@@ -506,10 +531,9 @@ e)
 Leistungen bei administrativer Auflösung des Arbeitsverhältnisses
 
 § 33 +34
+f)
 
 ... 5
-
-f)
 
 Austrittsleistungen
 
@@ -567,28 +591,27 @@ unterstehen;
 3.
 
 die Austrittsleistung weniger als ihr Jahresbeitrag beträgt.
-3 An verheiratete Anspruchsberechtigte ist die Barauszahlung nur zulässig, wenn der Ehepartner schriftlich zustimmt.
-4 Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, kann das Gericht angerufen werden.
+3 Die Barauszahlung bedarf der schriftlichen Zustimmung der Ehegattin oder des Ehegatten beziehungsweise der
 
-5 Die Barauszahlung durch die Pensionskasse kann nur mit schriftlicher Zustimmung des Vorstehers der zuständigen
-Direktion erfolgen.
+Partnerin oder des Partners aus eingetragener Partnerschaft. 15
+4 Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, kann das Gericht angerufen werden.
+5 Die Barauszahlung durch die Pensionskasse kann nur mit schriftlicher Zustimmung der Direktion erfolgen. 15
 
 g)
 § 39
 
 freiwillige Verwandtenrenten
-Grundsätze
+Grundsätze 15
 
-1 Stirbt ein im Arbeits- oder Pensionsverhältnis stehender Versicherter ohne rentenberechtigte Hinterbliebene, kann
-seinen Eltern oder Geschwistern, die auf seine Unterstützung angewiesen waren und zu deren Unterhalt er wesentlich
-beigetragen hat, eine Verwandtenrente ausgerichtet werden.
-2 Die Rente darf die Ehegattenrente in keinem Fall übersteigen.
+1 Stirbt eine im Arbeits- oder Pensionsverhältnis stehende versicherte Person ohne rentenberechtigte Hinterbliebene,
+kann ihren Eltern oder Geschwistern, die auf ihre Unterstützung angewiesen waren und zu deren Unterhalt sie
+wesentlich beigetragen hat, eine Verwandtenrente ausgerichtet werden.
+2 Die Rente darf die Partnerrente in keinem Fall übersteigen.
 3 Anstelle einer wiederkehrenden Leistung kann eine Kapitalabfindung ausgerichtet werden.
-4 Die zuständige Direktion entscheidet über die Ausrichtung einer Verwandtenrente nach Abklärung der
-Unterstützungsleistungen des Versicherten sowie der Verhältnisse der ansprucherhebenden Eltern oder Geschwister.
-
+4 Die Direktion entscheidet über die Ausrichtung einer Verwandtenrente nach Abklärung der Unterstützungsleistungen
+der versicherten Person sowie der Verhältnisse der ansprucherhebenden Eltern oder Geschwister.
 5 Ändern sich die Verhältnisse, kann die Verwandtenrente jederzeit angepasst oder ganz aufgehoben werden, wenn
-der Bezüger nicht oder nicht mehr in vollem Umfang auf ihre Ausrichtung angewiesen ist.
+die Bezügerin oder der Bezüger nicht oder nicht mehr in vollem Umfang auf ihre Ausrichtung angewiesen ist.
 
 III.
 § 40
@@ -646,6 +669,7 @@ Einzubringende Freizügigkeitsleistungen
 Freizügigkeitsleistungen aus früheren Vorsorgeverhältnissen müssen im Rahmen der bundesrechtlichen Bestimmungen
 in die Pensionskasse eingebracht werden. Sie werden vollumfänglich dem persönlichen Sparguthaben des eintretenden
 aktiven Versicherten gutgeschrieben.
+
 § 44
 
 Freiwilliger Einkauf beim Eintritt
@@ -783,7 +807,6 @@ Arbeitgeber und Arbeitnehmer vertreten müssen.
 
 Die Wahl erfolgt auf die verfassungsmässige Amtsdauer durch den Regierungsrat, der dabei folgende Vorschriften zu
 beachten hat:
-
 1.
 
 der Vorsteher der zuständigen Direktion gehört der Pensionskassenkommission von Amtes wegen als
@@ -857,8 +880,8 @@ die Anpassung der Renten an die Teuerung gemäss § 13;
 7.
 
 die Zusprechung von Rentenleistungen im Falle von unverschuldeter Nichtwiederwahl oder Entlassung gemäss §
-33 und 34;
 
+33 und 34;
 8.
 
 die Festlegung des Zinsfusses gemäss § 44;
@@ -961,6 +984,7 @@ Entschädigung
 
 Die Mitglieder und Ersatzmitglieder der Pensionskassenkommission werden nach den für kantonale Kommissionen
 gültigen Ansätzen entschädigt; § 53 Ziff. 18 bleibt vorbehalten.
+
 § 59
 
 Revisionsstelle 12
@@ -990,7 +1014,6 @@ Rechnungsführung
 
 1 Die Pensionskasse ist nach den Grundsätzen einer geordneten Einrichtung der beruflichen Vorsorge zu führen.
 2 Es sollen daraus für die Kontrollstelle und den Versicherungsexperten die Grundlagen ersichtlich sein, die sie für die
-
 Erfüllung ihrer Aufgaben benötigen. Für die Sparbeiträge und Spargutschriften, für die Risikobeiträge und
 Risikoleistungen sowie die Beiträge und Leistungen für die Anpassung der Renten an die Teuerung sind besondere
 Konten zu führen.
@@ -1048,6 +1071,7 @@ entstehenden Kosten.
 Aufnahmebeschluss
 
 1 Die Verwaltung der Pensionskasse stellt dem neu eintretenden Mitglied und dem Arbeitgeber den
+
 Aufnahmebeschluss zu.
 2 Der Aufnahmebeschluss hat die für den Versicherten und den Arbeitgeber massgeblichen Daten (Eintrittsdatum,
 versichertes Gehalt, Höhe der eingebrachten Freizügigkeitsleistungen, Höhe der Beiträge, Einkaufsmöglichkeiten usw.)
@@ -1072,7 +1096,6 @@ zuhanden einer Freizügigkeitspolice zu überweisen.
 Jährliche Abrechnung der Beiträge
 
 1 Die jährlichen Abrechnungen über die Beiträge der Arbeitgeber und der Versicherten sind von den Arbeitgebern bis
-
 spätestens 31. Dezember des Abrechnungsjahres bei der Pensionskasse einzureichen.
 2 Die Pensionskasse kontrolliert die Abrechnungen; sie ist jederzeit berechtigt, Einsicht in die Lohnbuchhaltungen der
 Arbeitgeber zu nehmen.
@@ -1124,12 +1147,14 @@ sind.
 4 Wird Anspruch auf eine Verwandtenrente erhoben, sind der Pensionskasse durch den Arbeitgeber die erforderlichen
 Unterlagen über die Höhe und Dauer der bisherigen Unterstützungsleistungen des verstorbenen Versicherten
 einzureichen sowie vom zuständigen Steueramt über die Einkommens- und Vermögensverhältnisse des verstorbenen
-Versicherten und der ansprucherhebenden Verwandten die nötigen Angaben zu machen.
 
+Versicherten und der ansprucherhebenden Verwandten die nötigen Angaben zu machen.
 VI.
-§ 84
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 84
+
 Bisherige Renten
 
 1 Renten, die vor Inkrafttreten dieser Verordnung zu laufen begonnen haben, werden weiterhin mindestens in der
@@ -1144,8 +1169,8 @@ die Teuerung gemäss § 13 erfolgt auf den 1. Januar 1996.
 4 Für Renten, die vor dem 1. Januar 1990 erstmals fällig geworden sind, finden diese Verordnung und das
 dazugehörige Pensionskassengesetz keine Anwendung. Für diese Versicherungsfälle finden die
 Gesetzgebungsbestimmungen Anwendung, die im Zeitpunkt des Versicherungsfalles in Kraft standen. Vorbehalten
-
 bleibt § 85.
+
 § 84a
 
 Anmeldung für den Bezug von Alterskapital 1
@@ -1202,6 +1227,7 @@ Umwandlungssatz
 Gesundheitsvorbehalt
 
 Allfällig bestehende Gesundheitsvorbehalte gegenüber bisherigen aktiven Versicherten werden auf den Zeitpunkt des
+
 Inkrafttretens dieser Verordnung ersatzlos aufgehoben.
 § 88
 
@@ -1273,3 +1299,7 @@ NG 165.1;165.113
 14
 
 Fassung gemäss Landratsbeschluss vom 20. Oktober 2004, A 2004, 1753, A 2005, 117; in Kraft seit 1. Januar 2005
+
+15
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
