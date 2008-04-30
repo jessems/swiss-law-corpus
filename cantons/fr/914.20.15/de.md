@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/26945/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/26946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ vom 1. Mai 2007
 
 über die Prämien der Sanima und die Höchstbeträge des
 Schätzungswerts der versicherten Tiergattungen für die
-jährliche Versicherungsperiode
+jährliche Versicherungsperiode 1)
+1) Gemäss
+
+der Verordnung vom 8. April 2008 (ASF 2008_040) bleiben die
+Prämien für die Versicherungsperiode 2008/09 unverändert.
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom
@@ -41,8 +45,6 @@ a) Rindviehgattung
 – Zucht- und Nutzvieh über 2 Jahre
 – Mastkälber
 – grosses Mastvieh
-b) Pferdegattung
-– alle Tiere
 
 Fr./Tier
 
@@ -51,11 +53,12 @@ Fr./Tier
 7.50
 2.–
 3.–
-2.–
 1
 
 Prämien der Sanima – V
 
+b) Pferdegattung
+– alle Tiere
 c) Schweinegattung
 – Mutterschweine (einschliesslich Saugferkel)
 – abgesetzte Ferkel (9–25 kg)
@@ -72,6 +75,7 @@ e) Geflügel
 
 914.20.15
 
+2.–
 2.–
 –.60
 –.80
@@ -111,14 +115,16 @@ oder jeden umgesetzten Esel
 – für jedes umgesetzte Stück Kleinvieh (Kälber
 unter 3 Monaten, Schafe, Ziegen, Zuchtund Mastschweine)
 –.40
-– für jedes umgesetzte Ferkel oder Faselschwein
-–.20
-
 2
 
 Prämien der Sanima – V
 
+–
+
+für jedes umgesetzte Ferkel oder Faselschwein
+
 914.20.15
+–.20
 
 2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
 
@@ -182,5 +188,10 @@ Tiergattungen (SGF 914.20.15) wird aufgehoben.
 Art. 6
 Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
-
 3
+
+Prämien der Sanima – V
+
+914.20.15
+
+4
