@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/45819/it"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/45824/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 emanata dal Governo il 28 marzo 2006
 visto l'art. 45 della Costituzione cantonale del 18 maggio/ 14 settembre 2003 1
 I.
-Art.
 
 Promozione della salute e prevenzione
+
+Art.
+
 1
 
 Compiti
@@ -67,14 +69,17 @@ c)
 l'iscrizione su veicoli che appartengono alla ditta di nomi di ditte o di prodotti.
 
 Art.
+1
 
-3a 3
+3a 3)
 
 Spazi per fumatori
 
-1 La superficie degli spazi per fumatori può ammontare al massimo a un terzo della superficie degli spazi chiusi
+4 Sull'arco dell'intero orario d'apertura dell'esercizio, la superficie degli spazi per fumatori può ammontare al massimo a
 
-accessibili al pubblico. Per gli esercizi pubblici è determinante la superficie destinata al consumo di pasti o bevande.
+un terzo della superficie degli spazi chiusi accessibili al pubblico. Per gli esercizi pubblici è determinante la superficie
+destinata al consumo di pasti o bevande. Anche dancing, discoteche, bar (ad eccezione dei bar di alberghi) e night club
+devono garantire la protezione dei non fumatori.
 2 Gli spazi delimitati da due o più superfici completamente aperte non sono considerati spazi chiusi.
 3 Gli spazi per i fumatori devono essere contrassegnati come tali con un pittogramma.
 4 Gli spazi per fumatori devono essere separati in modo tale che il fumo non rechi fastidio ai non fumatori.
@@ -83,7 +88,76 @@ accessibili al pubblico. Per gli esercizi pubblici è determinante la superficie
 
 Art.
 
-3b 4
+3b 5)
+
+Procedura di multa disciplinare
+1. Condizioni
+
+1 Il membro della Sovrastanza comunale competente per i compiti di polizia, rispettivamente terzi ai quali il comune ha
+
+affidato tali compiti sono autorizzati a punire con una multa disciplinare di 50 franchi le contravvenzioni alla disposizione
+per la protezione dei non fumatori conformemente all'articolo 15a capoverso 1 della legge.
+2 La multa disciplinare può essere riscossa sul posto soltanto se l'infrazione è stata osservata direttamente dall'organo di
+
+polizia, se la fattispecie è giuridicamente e materialmente inequivocabile, nonché se il contravventore riconosce la
+fattispecie imputatagli e si dichiara colpevole.
+Art.
+
+3c 6)
+
+2. Procedura
+
+1 Il contravventore può pagare l'importo immediatamente o entro 30 giorni.
+2 Se il contravventore paga immediatamente la multa, gli viene rilasciata una ricevuta. Con il pagamento, la multa passa
+
+in giudicato.
+3 Se il contravventore non paga immediatamente la multa, gli viene rilasciato un modulo della multa. Se paga entro il
+
+termine, il modulo viene distrutto. In caso contrario si procede alla denuncia presso la competente autorità comunale e
+viene avviata la procedura penale amministrativa ordinaria, soggetta a spese.
+4 Se il contravventore domiciliato all'estero non paga immediatamente la multa, deve depositarne l'importo oppure fornire
+
+un'altra garanzia adeguata.
+5 La procedura di multa disciplinare non trova applicazione in caso di infrazioni commesse da bambini e adolescenti che
+
+al momento del fatto non avevano ancora compiuto il 15° anno d'età.
+Art.
+
+3d 7)
+
+3. Contenuto della ricevuta e del modulo della multa
+
+1 La ricevuta conferma unicamente la ricezione dell'importo della multa disciplinare pagata. Essa è anonima.
+2 Il modulo della multa disciplinare deve contenere le seguenti indicazioni:
+
+a)
+
+cognome, nome, data di nascita e domicilio del contravventore;
+
+b)
+
+ora e luogo dell'infrazione all'articolo 15a capoverso 1 della legge sull'igiene pubblica del Cantone dei Grigioni;
+
+c)
+
+importo della multa;
+
+d)
+
+indicazione che in caso di mancato pagamento della multa entro 30 giorni sarà avviata la procedura penale
+amministrativa ordinaria;
+
+e)
+
+data del rilascio del modulo della multa;
+
+f)
+
+firma dell'organo di polizia.
+
+Art.
+
+3e 8
 
 Coltivazione di canapa
 1. Principio
@@ -96,7 +170,7 @@ Coltivazione di canapa
 consumo quale sostanza stupefacente.
 Art.
 
-3c 5
+3f 9
 
 2. Eccezioni
 
@@ -104,10 +178,9 @@ Imponendo l'adozione di misure di sicurezza sufficienti, l'Ufficio dell'igiene p
 varietà di canapa che si prestano al consumo quale sostanza stupefacente, se la persona o la ditta richiedente dispone
 di una relativa autorizzazione d'eccezione dell'Ufficio federale della sanità pubblica e se la sostanza adatta al consumo
 quale stupefacente ottenuta dalla canapa viene utilizzata sotto controllo medico.
-
 Art.
 
-3d 6
+3g 10
 
 3. Obbligo di notifica
 
@@ -184,6 +257,7 @@ Art.
 7
 
 Campo di attività
+
 1 Le persone che sono in possesso di un'autorizzazione all'esercizio della professione devono limitarsi, nell'esercizio
 
 della loro professione, al campo di attività corrispondente alla formazione e al perfezionamento professionale specifici
@@ -196,7 +270,7 @@ a chiamare a consulto una persona che dispone delle rispettive conoscenze e capa
 Art.
 
 DISPOSIZIONI RELATIVE ALLE SINGOLE PROFESSIONI
-7a 7
+7a 11)
 
 Consegna di medicamenti da parte di medici
 
@@ -207,7 +281,7 @@ medicamento.
 
 Art.
 
-7b 8
+7b 12
 
 Servizio di pronto soccorso delle farmacie
 
@@ -217,8 +291,7 @@ Art.
 
 8
 
-Igienista dentale;
-utilizzo di medicamenti
+Igienista dentale; utilizzo di medicamenti
 
 L'igienista dentale è autorizzato a procurarsi, utilizzare e raccomandare medicamenti usuali non soggetti all'obbligo di
 ricetta per l'esercizio della professione.
@@ -247,8 +320,8 @@ Art.
 11
 
 Terapeuta naturalista
-1. Presupposti per l'autorizzazione
 
+1. Presupposti per l'autorizzazione
 L'autorizzazione all'esercizio della professione di terapeuta naturalista viene rilasciata alle persone che comprovano:
 1.
 
@@ -336,8 +409,7 @@ Art.
 
 15
 
-Psicoterapeuta;
-requisito per l'ammissione
+Psicoterapeuta; requisito per l'ammissione
 
 L'autorizzazione all'attività psicoterapeutica viene rilasciata ai candidati senza diploma federale di medico che
 comprovano:
@@ -376,16 +448,17 @@ Art.
 
 16
 
-Soccorritore;
-utilizzo di medicamenti
+Soccorritore; utilizzo di medicamenti
 
 La direzione medica del servizio di salvataggio e il medico presente sul luogo dell'emergenza possono delegare al
 soccorritore la competenza per l'utilizzo di medicamenti.
 
 3.
-Art.
 
 SUPPLENZA
+
+Art.
+
 17
 
 Durata
@@ -397,9 +470,11 @@ all'esercizio della professione viene concessa per un massimo di un anno.
 3 Le autorizzazioni possono essere prolungate.
 
 IV.
-Art.
 
 Disposizioni finali
+
+Art.
+
 18
 
 Autorizzazioni esistenti
@@ -426,7 +501,7 @@ Le persone che al momento dell'entrata in vigore della presente ordinanza eserci
 entro il 31 luglio 2006 ai presupposti per l'autorizzazione conformemente all'articolo 11 lettera b o all'articolo 19.
 Art.
 
-20a 9
+20a 13)
 
 Modifica e abrogazione di atti normativi
 
@@ -434,12 +509,9 @@ Le seguenti ordinanze vengono modificate, rispettivamente abrogate, come segue:
 1.
 
 Ordinanza concernente la riscossione di multe regolamentari sul posto (CSC 350.100)
-Art. 2 n. 6
-6.
+Art. 2 n. 6 14
+Abrogato
 
-per contravvenzioni alla legge sull'igiene pubblica e alla relativa ordinanza;
-
-per contravvenzioni alla protezione dei non fumatori.
 2.
 
 Ordinanza sull'obbligo di notifica per la coltivazione della canapa (cannabis sativa) e la sua utilizzazione nel
@@ -458,15 +530,15 @@ Entrata in vigore, abrogazione del diritto previgente
 a)
 
 le disposizioni di attuazione dell'ordinanza sull'esercizio di professioni dell'igiene pubblica (professioni non mediche)
-del 26 agosto 1997 10 ;
+del 26 agosto 1997 15 ;
 
 b)
 
-l'ordinanza sull'esame per terapeuti naturalisti del 17 dicembre 1996 11 ;
+l'ordinanza sull'esame per terapeuti naturalisti del 17 dicembre 1996 16 ;
 
 c)
 
-l'ordinanza sui supplenti e gli assistenti del personale sanitario del 27 ottobre 1998 12 .
+l'ordinanza sui supplenti e gli assistenti del personale sanitario del 27 ottobre 1998 17 .
 
 Note finali
 1
@@ -483,36 +555,59 @@ Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
 
 4
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Testo giusta DG del 29 apr. 2008; entrato in vigore il 1° mag. 2008
 
 5
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Introduzione giusta DG del 29 apr. 2008; entrata in vigore il 1° mag. 2008
 
 6
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Introduzione giusta DG del 29 apr. 2008; entrata in vigore il 1° mag. 2008
 
 7
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Introduzione giusta DG del 29 apr. 2008; entrata in vigore il 1° mag. 2008
 
 8
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008; nuova numerazione dell'articolo a seguito
+dell'introduzione degli articoli da 3b a 3d conformemente al DG del 29 apr. 2008
 
 9
 
-Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008; nuova numerazione dell'articolo a seguito
+dell'introduzione degli articoli da 3b a 3d conformemente al DG del 29 apr. 2008
 
 10
 
-AGS 1997, 3956; AGS 2001, FUC 4209; AGS 2002, FUC 786
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008; nuova numerazione dell'articolo a seguito
+dell'introduzione degli articoli da 3b a 3d conformemente al DG del 29 apr. 2008
 
 11
 
-AGS 1996, 3786; AGS 2003, FUC 3010
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
 
 12
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+13
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+14
+
+Abrogazione giusta DG del 29 apr. 2008; entrata in vigore il 1° mag. 2008
+
+15
+
+AGS 1997, 3956; AGS 2001, FUC 4209; AGS 2002, FUC 786
+
+16
+
+AGS 1996, 3786; AGS 2003, FUC 3010
+
+17
 
 AGS 1998, 4239
