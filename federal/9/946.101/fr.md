@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20070101-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 28 novembre 2006)
+du 25 octobre 2006 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -49,32 +49,36 @@ Art. 3
 
 Origine suisse ou part de valeur ajoutée suisse
 
-1 Une marchandise est d’origine suisse lorsqu’elle a été obtenue en Suisse ou y a fait
+1 Une marchandise est d’origine suisse lorsqu’elle a été entièrement obtenue ou a
 
-l’objet d’une ouvraison ou d’une transformation conformément aux art. 6 à 9 de
-l’ordonnance du 4 juillet 1984 sur l’origine2.
+fait l’objet d’une ouvraison ou d’une transformation suffisantes conformément aux
+art. 9 à 16 de l’ordonnance du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises2.3
 2 Une marchandise sans origine suisse doit avoir une part de valeur ajoutée suisse
 
 représentant au moins 50 % de la valeur de l’opération d’exportation. Dans des cas
 exceptionnels, l’ASRE peut également conclure, sur requête motivée, un contrat
 d’assurance lorsque cette part minimale n’est pas atteinte.
-3 On
-
-entend par valeur ajoutée la différence entre le montant du contrat de
-l’opération d’exportation et la valeur des livraisons ou prestations étrangères soustraitées entrant dans la fabrication du produit.
 
 RO 2006 4403
 1
 RS 946.10
 2
 RS 946.31
+3
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 9 avril 2008 sur l’attestation de
+l’origine non préférentielle des marchandises (RS 946.31).
 
 1
 
 946.101
-Art. 4
 
 Commerce extérieur
+
+3 On
+
+entend par valeur ajoutée la différence entre le montant du contrat de
+l’opération d’exportation et la valeur des livraisons ou prestations étrangères soustraitées entrant dans la fabrication du produit.
+Art. 4
 
 Taux de couverture maximal
 
@@ -140,12 +144,18 @@ détermine quelle sélection des risques est possible parmi les offres
 d’assurance.
 Art. 7
 
-Accord de principe à la conclusion de l’assurance
-
 1 Avant
+
+Accord de principe à la conclusion de l’assurance
 
 de conclure une opération d’exportation, le requérant peut demander à
 l’ASRE qu’elle donne son accord de principe à la conclusion de l’assurance.
+
+2
+
+Assurance suisse contre les risques à l'exportation
+
+946.101
 
 2 En donnant son accord de principe, l’ASRE garantit qu’elle conclura l’assurance
 
@@ -153,13 +163,7 @@ demandée si la situation de fait et de droit ne change pas de manière notable.
 3 L’accord de principe est à durée déterminée. L’ASRE peut, sur demande, le pro-
 
 longer.
-2
-
-Assurance suisse contre les risques à l'exportation
-
 Art. 8
-
-946.101
 
 Devoir d’information et de diligence
 
@@ -217,7 +221,13 @@ l’envoi du contrat au preneur d’assurance.
 
 ou de conditions, le preneur d’assurance doit confirmer son acceptation dans le délai
 fixé par l’ASRE. A l’expiration de ce délai, l’ASRE n’est plus liée par sa déclaration.
+
+3
+
+946.101
 Art. 11
+
+Commerce extérieur
 
 Examen des contrats
 
@@ -225,13 +235,6 @@ Examen des contrats
 
 nant l’opération de base assurée qu’exceptionnellement, lorsque les circonstances le
 justifient.
-
-3
-
-946.101
-
-Commerce extérieur
-
 2 Le preneur d’assurance supporte les risques liés aux vices éventuels du contrat
 
 concernant l’opération de base (risque de documentation), au droit applicable et au
@@ -307,7 +310,6 @@ importante des éléments sur lesquels se fonde le contrat d’assurance.
 2 L’art. 10, al. 3 et 4, est applicable par analogie aux rectificatifs et aux adaptations
 
 du contrat d’assurance. Les modalités sont réglées dans les conditions générales.
-
 4
 
 Assurance suisse contre les risques à l'exportation
@@ -414,7 +416,7 @@ conseil d’administration.
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions3.
+16 de l’ordonnance du 3 juin 1996 sur les commissions4.
 Art. 19
 
 Organe de révision
@@ -451,7 +453,7 @@ la Confédération fixent des exigences minimales.
 2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
 référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 
-3
+4
 
 6
 
@@ -570,33 +572,33 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-4
 5
 6
 7
+8
 
 8
 
 1.
 
 l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
-l’exportation4;
+l’exportation5;
 
 2.
 
 l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur
-ajoutée suisse dans le cadre des garanties contre les risques à l’exportation5;
+ajoutée suisse dans le cadre des garanties contre les risques à l’exportation6;
 
 3.
 
 l’ordonnance du DFE du 1er décembre 1998 sur les monnaies susceptibles de
-donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère6;
+donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère7;
 
 4.
 
 l’ordonnance du DFE du 19 août 2002 concernant le classement de pays
 importateurs dans les catégories de pays établies en relation avec la garantie
-contre les risques à l’exportation7;
+contre les risques à l’exportation8;
 
 [RO 1998 1624, 2000 187 art. 21 ch.10]
 [RO 2002 4347]
@@ -610,12 +612,12 @@ Assurance suisse contre les risques à l'exportation
 5.
 
 l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à
-l’exportation8;
+l’exportation9;
 
 6.
 
 l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime
-minimale pour les garanties contre les risques à l’exportation9.
+minimale pour les garanties contre les risques à l’exportation10.
 
 Art. 30
 
@@ -623,10 +625,10 @@ Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit:
 1. Ordonnance du 14 juin 1999 sur l’organisation du Département fédéral de
-l’économie10:
-Art. 15b11
+l’économie11:
+Art. 15b12
 ...
-2. Ordonnance du 19 décembre 2003 sur les salaires des cadres12:
+2. Ordonnance du 19 décembre 2003 sur les salaires des cadres13:
 Préambule
 …
 Art. 1, let. e
@@ -646,15 +648,15 @@ et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’AS
 sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de
 garantie donnée, dans la mesure où la situation n’a pas changé de manière notable.
 Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la
-garantie contre les risques à l’exportation13 si le preneur d’assurance ne demande
+garantie contre les risques à l’exportation14 si le preneur d’assurance ne demande
 pas que le contrat soit conclu selon le nouveau droit.
 
-8
 9
 10
 11
 12
 13
+14
 
 [RO 1999 1542]
 [RO 1999 1543]
