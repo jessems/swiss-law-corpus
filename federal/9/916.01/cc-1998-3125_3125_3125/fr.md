@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080401-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er avril 2008)
+du 7 décembre 1998 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -989,7 +989,7 @@ le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’anne
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
 le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
 14 nov. 2007 (RO 2007 6225), le ch. I de l’O du DFE du 22 fév. 2008 (RO 2008 711) et
-le ch. I de l'O de l'OFAG du 20 mars 2008 (RO 2008 1593).
+le ch. I de l’O de l’OFAG du 22 avril 2008 (RO 2008 1923).
 
 916.01
 
@@ -2234,6 +2234,24 @@ douane
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -2336,10 +2354,6 @@ du tarif
 1008.9033
 1008.9071
 
-Droit de
-douane
-[1]
-
 11.00
 0.00
 0.00
@@ -2353,7 +2367,7 @@ douane
 0.00
 0.35
 0.00
-2.00 *
+2.00
 0.00
 0.00
 4.00
@@ -2373,20 +2387,6 @@ douane
 12.00
 0.00
 0.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 0511.9110
 0709.9091
@@ -2529,6 +2529,20 @@ douane
 916.01
 
 Agriculture
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2711,12 +2725,6 @@ du tarif
 1214.1010
 1501.0012
 
-28
-
-Droit de
-douane
-[1]
-
 0.00
 2.00
 1.00
@@ -2731,7 +2739,7 @@ douane
 7.00
 82.70
 0.00
-5.00 *
+5.00
 0.00
 0.00
 10.35
@@ -2771,22 +2779,8 @@ douane
 12.00
 20.00
 0.00
-0.00 *
 0.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
+0.00
 
 1102.2020
 1103.1111
@@ -2959,6 +2953,12 @@ douane
 1214.9019
 1501.0022
 
+28
+
+Droit de
+douane
+[1]
+
 2.00
 1.00
 6.00
@@ -2966,10 +2966,10 @@ douane
 4.00
 3.00
 13.00
-5.00
+8.00 *
 13.00
 0.00
-5.00
+8.00 *
 60.90
 10.00
 12.00
@@ -5627,8 +5627,8 @@ al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l�
 du 16 mai 2007 (RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO 2007
 2949), du 23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007
 4971) et le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du
-14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6225) et le ch. I de l’O du
-DFE du 29 janv. 2008 (RO 2008 331).
+14 nov. 2007 (RO 2007 6225) le ch. I de l’O du DFE du 29 janv. 2008 (RO 2008 331)
+et le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1797).
 
 916.01
 
@@ -6173,7 +6173,7 @@ tarifaire (t)
 527 000
 (litres par jour)
 
-60 000
+62 128
 [3]
 (tonnes)
 
@@ -6326,7 +6326,7 @@ en caractères italiques gras
 [2] Sans 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059, 9099;
 0404.9081; 0405.1019, 1099, 2091/2099, 9090 (LF du 13 déc. 1974 sur l’importation et
 l’exportation de produits agricoles transformés67)
-[3] En équivalents de lait: 22 560 tonnes
+[3] En équivalents de lait: 23 360 tonnes
 [4] Importation selon un barème de prise en charge
 [5] En équivalents de lait: 1000 tonnes
 [6] ...
