@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/129930/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/129940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -1223,7 +1223,7 @@ bernoise
 
 1*
 
-8.17
+8.17 [Teneur du 5. 3. 2008]
 
 Communications de l’Office de
 1*
@@ -1233,9 +1233,7 @@ l’orientation, concernant en
 particulier les manifestations, les
 cours et les nouvelles
 publications du service
-psychologique pour enfants et
-adolescents et de l’orientation
-professionnelle
+psychologique pour enfants
 
 8.18
 
@@ -1248,6 +1246,18 @@ Berne
 Préinscription et immatriculation
 à la Haute école spécialisée
 bernoise
+
+8.20 [Introduit le 5. 3. 2008]
+
+Communications de l’Office de
+1*
+l’enseignement secondaire du 2e
+degré et de la formation
+professionnelle, concernant en
+particulier les manifestations, les
+cours et les nouvelles
+publications de l’orientation
+professionnelle
 
 9.
 
@@ -1320,6 +1330,10 @@ l'environnement
 
 2*
 
+1
+
+2
+
 9.11
 
 Appels de nature générale à la
@@ -1340,10 +1354,6 @@ Procédure de consultation
 relative aux horaires
 
 1
-
-1
-
-2
 
 9.14
 
@@ -1447,18 +1457,17 @@ Prise et levée de mesures de
 circulation dans le domaine des
 routes cantonales et nationales
 
-Appendice
-11.8.1993 O
-BL 1993/554; en vigueur dès le 1. 1. 1994
-Modifications
-27.8.1997 O
-
 2
 
 1*
 
 1*
 
+Appendice
+11.8.1993 O
+BL 1993/554; en vigueur dès le 1. 1. 1994
+Modifications
+27.8.1997 O
 ROB 97–69; en vigueur dès le 1. 11. 1997
 23.10.2002 O
 ROB 02–74 (art. 19); O sur les droits et les devoirs des patients et patientes et des professionnels et
@@ -1468,7 +1477,7 @@ professionnelles de la santé (O sur les patients et les professionnels de la sa
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 22.10.2003 O
-ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
+ROB 03–97; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
 20.10.2004 O
@@ -1476,3 +1485,6 @@ ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compét
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
 20.9.2006 O
 ROB 06–103; en vigueur dès le 1. 11. 2006
+5.3.2008 O
+ROB 08–32 (II.); O sur l’organisation et les tâches de la Direction de l’instruction publique (Ordonnance
+d’organisation INS, OO INS); en vigueur dès le 1. 5. 2008
