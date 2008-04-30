@@ -1,15 +1,15 @@
 ---
 jurisdiction: "VD"
 number: "900.05.1"
-title: "RÈGLEMENT sur le Conseil économique"
+title: "RÈGLEMENT sur le Conseil économique --> 900.05.5"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/189438/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/189451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32759"
 format: "pdf"
 ---
 
-Adopté le 02.03.2005, entrée en vigueur le 01.04.2005 - Etat au 01.04.2005 (en vigueur)
+Adopté le 16.04.2008, entrée en vigueur le 01.05.2008 - Etat au 01.05.2008 (en vigueur)
 
 RÈGLEMENT
 sur le Conseil économique
@@ -17,195 +17,259 @@ sur le Conseil économique
 
 900.05.1
 
-du 2 mars 2005
+du 16 avril 2008
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 3, alinéas 3 et 4 de la loi du 15 septembre 1999 sur la promotion économiqueA
+vu l'article 9 de la loi du 12 juin 2007 sur l'appui au développement économique A
 vu le préavis du Département de l'économie
 arrête
 
 Art. 1
+But
+1
+Le présent règlement régit les missions et le fonctionnement du Conseil économique (ci-après : le Conseil).
+Art. 2
 Mission
 1
-La mission du Conseil économique (ci-après : le Conseil) consiste à collaborer à l'établissement de stratégies de
-développement économique du canton.
+La mission du Conseil est d'appuyer le Conseil d'Etat dans sa politique d’appui au développement économique du canton.
 2
 
-Le Conseil a notamment pour tâches :
-1. d'analyser les tendances, les évolutions et les mutations de l'environnement économique mondial, national, régional et
-local;
-2. de proposer au Conseil d'Etat des orientations à long terme et des objectifs à court et moyen terme en matière de
-promotion économique;
-3. de donner à la demande du département de l'¿conomie son préavis sur les problèmes d'application de la loi sur la
-promotion économiqueA.
+Pour l'accomplissement de sa mission, le Conseil :
+a.
+b.
+c.
+
+analyse les tendances, les évolutions et les mutations de l’environnement économique mondial, national,
+régional et local ;
+propose au Conseil d’Etat les orientations à long terme et les objectifs à court et moyen termes en matière de
+développement économique ;
+donne son préavis, à la demande du département en charge de l’économie (ci-après : le département) A, sur
+l’application de la loi sur l'appui au développement économique B.
+
 3
 
-Il tient compte dans ses propositions et préavis de l'environnement socioculturel et des principes du développement
-durable.
-Art. 2
+Dans ses propositions et préavis, le Conseil tient compte de l’environnement socioculturel, des principes du
+développement durable et des incidences sur le développement territorial du canton.
+Art. 3
 Composition
 1
-Le Conseil est composé d'au moins 15 membres actifs dans l'économie et de quatre experts. Il n'excède pas, au total, 30
-personnes.
+Le Conseil est composé d'au moins 15 membres représentants des personnes morales, telles que des entreprises,
+institutions ou organisations, actives dans l’économie. Il n’excède pas, au total, 40 membres.
 2
 
-La composition du Conseil assure une bonne représentativité du tissu économique vaudois, tant sur le plan de la taille que
-du secteur d'activité. A ce titre, il comprend :
-a. deux représentant-e-s d'entreprises employant plus de 500 personnes;
-b. quatre représentant-e-s d'entreprises employant entre 100 et 500 personnes;
-c. quatre représentant-e-s d'entreprises employant moins de 100 personnes;
-d. un-e représentant-e d'une entreprise des milieux bancaires;
-e. un-e représentant-e d'une entreprise du domaine de la culture et du loisir;
-f. un-e représentant-e d'une entreprise du domaine du tourisme;
-g. deux représentant-e-s des associations économiques vaudoises;
-h. deux représentant-e-s de l'Union syndicale vaudoise (USV);
-i. des représentant-e-s des Hautes Ecoles;
-j. quatre expert-e-s de l'économie sont désignés par les Départements suivants :
-– le Département en charge de la formationA,
-– le Département en charge de la mobilitéB,
-– le Département en charge des financesC,
-– le Département en charge de l'aménagement du territoireD.
-3
+Le Conseil comprend :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
 
-Le département veillera à ce que la représentation des femmes soit assurée.
-
-Art. 3
-Membres, experts, représentants et suppléants
-1
-Chaque membre propose un suppléant. Le membre ne peut en principe pas siéger avec son suppléant.
-Art. 4
-Nomination et durée
-1
-Les membres et les suppléants sont en principe nommés pour la durée de la législature par le Conseil d'Etat sur
-proposition du chef du Département de l'économie. Leur mandat peut être renouvelé.
-2
-
-En cas de démission d'un membre, le Conseil d'Etat veille à le remplacer dans les meilleurs délais.
-
-Art. 5
-Organisation
-1
-Sous réserve des articles 6, 7, 8 et 9 du présent règlement, le Conseil s'organise librement.
-2
-
-Il dispose d'un budget prévu au service de l'économie, du logement et du tourisme.
+six membres au maximum représentant les entreprises employant plus de 500 personnes ;
+six membres au maximum représentant les entreprises employant entre 100 et 500 personnes ;
+six membres au maximum représentant les entreprises employant moins de 100 personnes ;
+quatre membres au maximum représentant les entreprises employant moins de 20 personnes ;
+deux membres au maximum représentant les entreprises des milieux bancaires ;
+deux membres au maximum représentant les entreprises du domaine de la culture et du loisir ;
+deux membres au maximum représentant les entreprises du domaine du tourisme ;
+deux membres représentant les associations économiques vaudoises ;
+deux membres représentant l’Union syndicale vaudoise (USV) ;
+trois membres au maximum représentant les Hautes Ecoles ;
+cinq membres désignés en qualité d'experts de l’économie par les départements suivants :
+– le département en charge de la formation A,
+– le département en charge de la mobilité B,
+– le département en charge des finances C,
+– le département en charge de l’aménagement du territoire D,
+– le département en charge de la politique énergétique E.
 
 3
 
-Ce service assure le secrétariat du Conseil.
+La composition du Conseil assure la représentativité du tissu économique vaudois en garantissant une représentation
+adéquate de la taille et des secteurs d'activités des entreprises.
+4
+5
+
+Le Conseil d'Etat veille à ce que la représentation des femmes soit assurée, ainsi qu'à la répartition équilibrée des régions.
+
+Le Conseil peut mandater un ou plusieurs tiers pour l'établissement des expertises dans les limites du budget voté par le
+Grand Conseil.
 
 900.05.1
 
 R. Conseil économique
 
+Art. 4
+Suppléance
+1
+Chaque membre doit proposer un suppléant. Le membre et son suppléant ne peuvent pas siéger simultanément.
+2
+
+Le nombre de suppléants est d’au moins 15. Il n’excède pas, au total, 40.
+
+Art. 5
+Nomination et durée du mandat
+1
+Les membres et suppléants siègent à titre gratuit.
+2
+
+Les membres et suppléants sont nommés par le Conseil d’Etat pour la durée de la législature et sur proposition du chef du
+département. Leur mandat peut être renouvelé.
+3
+
+Les membres et suppléants sont nommés en qualité de représentants de la personne morale selon l'article 3. Ils sont tenus
+d’informer le Conseil d’Etat de la cessation des rapports juridiques les liant à la personne morale qu’ils représentent, au
+sein du Conseil, dans les 30 jours dès la fin des rapports juridiques.
+4
+
+Le Conseil d’Etat veille au remplacement des membres et suppléants, au sein du Conseil, par un autre membre ou
+suppléant représentant la même personne morale.
 Art. 6
-Présidence
+Organisation
 1
-Le Conseil désigne son président et son vice-président, choisis parmi ses membres ou ses experts.
+Le Conseil s’organise librement, sous réserve des articles 6 à 10 du règlement.
 2
 
-Le suppléant ne peut pas présider.
-
-Art. 7
-Réunion
-1
-Le Conseil se réunit au moins deux fois par année.
-Art. 8
-Mode de décision
-1
-Les préavis et propositions du Conseil sont pris à la majorité des deux tiers des membres et experts présents.
-Art. 9
-Bureau opérationnel
-1
-Le Conseil constitue en son sein un Bureau restreint, présidé par le président ou le vice-président du Conseil.
-2
-
-Le Bureau est composé d'au moins 5 personnes, toutes issues du Conseil.
+Il dispose d’un budget financé par le service en charge de l'économie (ci-après : le service) A.
 
 3
 
-Le suppléant ne peut pas présider.
+Le service assure le secrétariat du Conseil.
+
+Art. 7
+Présidence
+1
+Le Conseil désigne son président et son vice-président, choisis parmi les membres.
+2
+
+En l'absence du président, le vice-président assure la présidence du Conseil.
+
+Art. 8
+Réunions
+1
+Le Conseil se réunit au moins deux fois par année.
+Art. 9
+Mode de décision
+1
+Les préavis et propositions du Conseil au sens de l'article 2 sont pris à la majorité des deux tiers des membres et
+suppléants présents et sont communiqués par écrit au Conseil d'Etat.
+2
+
+Le Conseil d'Etat assure le suivi des préavis et propositions émis par le Conseil et y répond formellement dans un délai de
+six mois à partir de leur transmission.
+Art. 10
+Bureau opérationnel
+1
+Le Conseil désigne, parmi ses membres, au moins 5 personnes en qualité de membres du Bureau opérationnel (ci-après :
+le Bureau).
+2
+
+Le Bureau est présidé par le président ou le vice-président du Conseil.
+
+3
+
+En cas d’absence, les membres du Bureau peuvent être remplacés par leurs suppléants respectifs.
 
 4
 
-Le Bureau a pour mission de suivre l'évolution des différents secteurs de l'économie, notamment ceux représentant un
-intérêt stratégique pour le développement du canton, de réunir les informations correspondantes et de préparer les séances
-du Conseil.
+Le Bureau a pour mission de suivre l’évolution des différents secteurs de l’économie, notamment ceux représentant un
+intérêt stratégique pour le développement économique du canton, de réunir les informations correspondantes et de préparer
+les séances du Conseil.
 5
 
 Le Bureau se réunit au moins une fois par trimestre et plus souvent si la situation le justifie.
 
-Art. 10
-Disposition finale
-1
-Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er avril 2005 et qui
-abroge le règlement du 22 mai 2000.
+6
 
-Historique des modifications (RCoE)
+Le Bureau rencontre au moins une fois par année le Conseil d'Etat ou une délégation de celui-ci pour faire le point sur les
+dossiers et réflexions en cours au sein du Conseil.
+Art. 11
+Disposition abrogatoire
+1
+Le règlement sur le Conseil économique du 2 mars 2005 est abrogé dès l'entrée en vigueur du présent règlement.
+Art. 12
+Entrée en vigueur
+1
+Le Département de l'économie est chargé de l’exécution du présent règlement qui entre en vigueur le 1er mai 2008.
+
+en vigueur
+Etat au 01.05.2008
+
+Tableau des modifications ( RCoE )
 
 900.05.1
 
-en vigueur
-Etat au 01.04.2005
-
-lien vers arborescence systématique
-actes liés
+Actes liés
 
 Règlement sur le Conseil économique (RCoE)
-lien vers acte en vigueur
-
-du 02.03.2005
-
-(RA/FAO 22.03.2005)
-
-Entrée en vigueur le 01.04.2005
-
-(RA/FAO 22.03.2005)
-
-lien vers version 0
-Remplace le règlement du 22.05.2000 sur le Conseil économique
-
-900.05.1-99
-lien vers version 99
-
-Art.
-
-acte abrogé le 16.04.2008
-
-Alinéa(s)
+du 16.04.2008
 
 (RA/FAO 25.04.2008)
-lien vers texte FAO
 
 ev le 01.05.2008
 
 (RA/FAO 25.04.2008)
 
-900.05.1
-
 Tableau des commentaires (RCoE)
 
+900.05.1
 lien vers acte en vigueur
 
 Règlement sur le Conseil économique (RCoE)
-du 02.03.2005
+du 16.04.2008
+
 Préambule
-Comm. A :
-
-Art. 1
-
-lien vers article
-
 Comm. A :
 
 Art. 2
 
+Art. 3
+
+Art. 6
+
+Loi du 12.06.2007 sur l'appui au développement économique ( RSV 900.05)
+
 lien vers article
 
 Comm. A :
+
+Actuellement Département de l'économie et du sport
+
 Comm. B :
+
+Loi du 12.06.2007 sur l'appui au développement économique ( RSV 900.05)
+
+lien vers article
+
+Comm. A :
+
+Actuellement Département des institutions et de la sécurité
+
+Comm. B :
+
+Actuellement Département des infrastructures et des ressources humaines
+
 Comm. C :
+
+Actuellement Département de l'économie et du sport
+
 Comm. D :
+
+Actuellement Département des infrastructures et des ressources humaines
+
+Comm. E :
+
+Actuellement Département du territoire et de l'envrionnement
+
+lien vers article
+
+Comm. A :
+
+Actuellement Service de la promotion économique et commerce
 
 en vigueur
