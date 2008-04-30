@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047"
 title: "Verordnung vom 5. Dezember 1988 über die Statistik des Aussenhandels"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-2047_2047_2047-20070501-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-2047_2047_2047-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 632.14
 
-vom 5. Dezember 1988 (Stand am 1. Mai 2007)
+vom 5. Dezember 1988 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 Absatz 1 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -195,9 +195,15 @@ bei der Ausfuhr das Bestimmungsland;
 c.15 bei der Durchfuhr das Herkunfts- und das Bestimmungsland.
 2 Als Erzeugungsland gilt:
 
-a.
+a.16 das Ursprungsland im Sinne der Artikel 9–16 (Ursprungskriterien) der Verordnung vom 9. April 200817 über die Beglaubigung des nichtpräferenziellen
+Ursprungs von Waren;
 
-das Ursprungsland im Sinne des 2. Abschnitts (Ursprungskriterien) der Verordnung vom 4. Juli 198416 über die Ursprungsbeglaubigung;
+13
+14
+15
+16
+17
+18
 
 b.
 
@@ -208,23 +214,15 @@ c.
 
 bei der Einfuhr aus einer Zollunion das Land, aus dem die Ware versendet
 wird, ohne dass danach während des Transports der rechtliche Status der
-Ware verändert worden ist (z.B. Eigentumswechsel).17
-
-3 Als Bestimmungsland gilt das Land, in dem die Ware ihrem Verwendungszweck
-
-zugeführt oder in dem sie verarbeitet, veredelt oder sonstwie bearbeitet werden soll.
-
-13
-14
-15
-16
-17
+Ware verändert worden ist (z.B. Eigentumswechsel).18
 
 Fassung gemäss Anhang 4 Ziff. 19 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
 Fassung gemäss Anhang 4 Ziff. 19 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 19. Jan. 2000 (AS 2000 611).
+Fassung gemäss Anhang Ziff. 1 der V vom 9. April 2008 über die Beglaubigung des
+nichtpräferenziellen Ursprungs von Waren (SR 946.31).
 SR 946.31
 Fassung gemäss Ziff. I der V vom 19. Jan. 2000 (AS 2000 611).
 
@@ -234,12 +232,15 @@ Fassung gemäss Ziff. I der V vom 19. Jan. 2000 (AS 2000 611).
 
 Schweizerischer Zolltarif
 
+3 Als Bestimmungsland gilt das Land, in dem die Ware ihrem Verwendungszweck
+
+zugeführt oder in dem sie verarbeitet, veredelt oder sonst wie bearbeitet werden soll.
 4 Als Herkunftsland gilt das Land, aus dem die Ware ausgeführt oder reexpediert
 
-wird.18
+wird.19
 5 Die Länder sind in den Zollanmeldungen nach dem von der Oberzolldirektion
 
-herausgegebenen Länderverzeichnis aufzuführen.19
+herausgegebenen Länderverzeichnis aufzuführen.20
 Art. 11
 
 Verkehrszweig
@@ -247,36 +248,34 @@ Verkehrszweig
 1 In den Zollanmeldungen für die Ein- und Ausfuhr ist der beim Grenzübertritt
 
 benützte Verkehrszweig anzugeben, in denjenigen für die Durchfuhr der bei der
-Durchquerung der Schweiz benützte.20
+Durchquerung der Schweiz benützte.21
 2 Im Strassen-, Luft- und Schiffsverkehr ist zusätzlich der Ländercode des Beförde-
 
 rungsmittels anzugeben.
-Art. 1221
+Art. 1222
 
 Kontrollmassnahmen
 
-Für Zwecke der Aussenhandelsstatistik kann die Zollverwaltung die anmeldepflichten Personen zur Prüfung, Ergänzung oder Berichtigung der Zollanmeldungen
+Für Zwecke der Aussenhandelsstatistik kann die Zollverwaltung die anmeldepflichtigen Personen zur Prüfung, Ergänzung oder Berichtigung der Zollanmeldungen
 anhalten. Sie kann von den anmeldepflichtigen Personen sowie den Empfängern,
 Importeuren und Exporteuren alle für die Nachprüfung der gemachten Angaben
 erforderlichen Dokumente verlangen und Einblick in die Bücher, Geschäftspapiere
 sowie sonstigen Urkunden und Datensammlungen nehmen.
-Art. 1322
+Art. 1323
 
 Geheimhaltungspflicht
 
 Die Angaben in den Zollanmeldungen und der Inhalt vorgelegter Belege sind von
-allen Behörden und Personen, zu deren Kenntnis sie gelangen, geheimzuhalten.
-Art. 1423
+allen Behörden und Personen, zu deren Kenntnis sie gelangen, geheim zu halten.
+Art. 1424
 Art. 15
 
-Veröffentlichungen und statistische Dienstleistungen24
+Veröffentlichungen und statistische Dienstleistungen25
 
 1 Die Ergebnisse der Aussenhandelsstatistik werden von der Oberzolldirektion in
 
 benutzergerechter Form publiziert oder in einer andern geeigneten Form zugänglich
-gemacht.25
-
-18
+gemacht.26
 19
 20
 21
@@ -284,6 +283,7 @@ gemacht.25
 23
 24
 25
+26
 
 4
 
@@ -307,11 +307,11 @@ Statistik des Aussenhandels
 2 Die
 
 Veröffentlichungen auf dem Gebiet der Aussenhandelsstatistik umfassen
-namentlich:26
-a.27 monatliche, vierteljährliche und jährliche Daten über Ein- und Ausfuhr,
+namentlich:27
+a.28 monatliche, vierteljährliche und jährliche Daten über Ein- und Ausfuhr,
 mengen- und wertmässig aufgeteilt nach den Nummern des Zolltarifs, nach
 Erzeugungs- und Bestimmungsländern sowie nach Kantonen und Subregionen davon;
-b.28 Daten über den Veredelungs- und den Grenzzonenverkehr;
+b.29 Daten über den Veredelungs- und den Grenzzonenverkehr;
 c.
 
 Daten über die Ein-, Aus- und Durchfuhr nach Verkehrszweigen;
@@ -324,7 +324,7 @@ e.
 
 Volumen- und Mittelwertindices;
 
-ebis.29 Daten über die Kriegsmaterialexporte;
+ebis.30 Daten über die Kriegsmaterialexporte;
 f.
 
 Kommentare über die Entwicklung und die Struktur des Aussenhandels der
@@ -332,7 +332,7 @@ Schweiz.
 
 2bis Die Oberzolldirektion führt eine im Online-Verkehr zugängliche statistische
 Datenbank (SWISS-impex). Die wichtigsten Ergebnisse der Aussenhandelsstatistik
-werden auf Internet frei zugänglich gemacht.30
+werden auf Internet frei zugänglich gemacht.31
 3 Die Oberzolldirektion kann gewisse Zahlen einer Statistik zusammenfassen, wenn
 
 die detaillierte Veröffentlichung schweizerischen Interessen erheblichen Schaden
@@ -346,17 +346,17 @@ und keine gesamtwirtschaftlichen Interessen entgegenstehen.
 gen kann sie Sondererhebungen durchführen.
 6 Die Oberzolldirektion erhebt für Veröffentlichungen und statistische Dienstleis-
 
-tungen Gebühren. Diese richten sich nach der Verordnung vom 30. Juni 199331 über
-die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.32
+tungen Gebühren. Diese richten sich nach der Verordnung vom 30. Juni 199332 über
+die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.33
 
-26
 27
 28
 29
 30
 31
-
 32
+
+33
 
 Fassung gemäss Ziff. I der V vom 19. Jan. 2000 (AS 2000 611).
 Fassung gemäss Anhang 4 Ziff. 19 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
@@ -377,19 +377,19 @@ Fassung gemäss Ziff. I der V vom 19. Jan. 2000 (AS 2000 611).
 
 Schweizerischer Zolltarif
 
-Art. 1633
+Art. 1634
 Art. 17
 
 Schlussbestimmungen
 
 1 Die Oberzolldirektion wird mit dem Vollzug beauftragt.
-2 Die Verordnung vom 10. Januar 197234 über die Statistik des Aussenhandels wird
+2 Die Verordnung vom 10. Januar 197235 über die Statistik des Aussenhandels wird
 
 aufgehoben.
 3 Diese Verordnung tritt am 1. Januar 1989 in Kraft.
 
-33
 34
+35
 
 6
 
