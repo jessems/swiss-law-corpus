@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2008-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080415-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 Freihandelspartnern (ausgenommen Europäische
 Gemeinschaft und Europäische Freihandels-Assoziation)
 (Freihandelsverordnung 2)1
-vom 27. Juni 1995 (Stand am 15. April 2008)
+vom 27. Juni 1995 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über
@@ -64,8 +64,8 @@ SR 632.10
 5
 Fassung gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3483).
 6
-Fassung gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3483). Das Inkrafttreten für die
-Südafrikanische Zollunion wird zu einem späteren Zeitpunkt festgelegt.
+Fassung gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3483). Für die Südafrikanische
+Zollunion in Kraft seit 1. Mai 2008 (AS 2008 1763).
 7
 Eingefügt durch Ziff. I der V vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001
 (AS 2001 2130). Fassung gemäss Ziff. I der V vom 2. April 2008 (AS 2008 1661).
