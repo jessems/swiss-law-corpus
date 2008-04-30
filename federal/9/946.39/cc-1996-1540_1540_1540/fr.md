@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540"
 title: "Ordonnance du 17 avril 1996 relative aux règles d'origine régissant l'octroi de préférences tarifaires aux pays en développement (Ordonnance relative aux règles d'origine, OROPD)"
 short: "OROPD"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20040401-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,12 @@ préférences tarifaires aux pays en développement
 946.39
 
 (Ordonnance relative aux règles d’origine, OROPD)
-du 17 avril 1996 (Etat le 23 mars 2004)
+du 17 avril 1996 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 2, al. 1, de l’arrêté fédéral du 9 octobre 19811 sur les préférences tarifaires;
-vu l’art. 7, al. 2, de la loi du 1er octobre 1925 sur les douanes2,
+vu l’art. 2, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
+vu les art. 3, al. 2, et 7, al. 5, de la loi fédérale du 25 juin 1982 sur les mesures
+économiques extérieures2,3
 arrête:
 
 Chapitre 1
@@ -34,10 +35,11 @@ Principe
 
 1 Les préférences tarifaires au sens de l’ordonnance du 29 janvier 1997 sur les préfé-
 
-rences tarifaires3 sont accordées lorsque:4
+rences tarifaires4 sont accordées lorsque:5
 a.
 
-la marchandise est un produit originaire (chap. 2) d’un pays bénéficiaire selon l’annexe 2 de l’ordonnance mentionnée;
+la marchandise est un produit originaire (chap. 2) d’un pays bénéficiaire
+selon l’annexe 2 de l’ordonnance mentionnée;
 
 b.
 
@@ -63,11 +65,14 @@ RO 1996 1540
 1
 RS 632.91
 2
-RS 631.0
+RS 946.201
 3
-RS 632.911
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 9 avril 2008 sur l’attestation de
+l’origine non préférentielle des marchandises (RS 946.31).
 4
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2004 (RO 2004 1451).
+RS 632.911
+5
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2004 (RO 2004 1451).
 
 1
 
@@ -81,12 +86,12 @@ Champ d’application
 La présente ordonnance est applicable:
 a.
 
-en Suisse et dans les régions incluses dans son territoire douanier, c’est-àdire la Principauté de Liechtenstein5 et la commune allemande de Büsingen
-am Hochrhein6; et
+en Suisse et dans les régions incluses dans son territoire douanier, c’est-àdire la Principauté de Liechtenstein6 et la commune allemande de Büsingen
+am Hochrhein7; et
 
 b.
 
-dans les échanges avec les pays et territoires bénéficiaires7 (ci-après dénommés pays bénéficiaires).
+dans les échanges avec les pays et territoires bénéficiaires8 (ci-après dénommés pays bénéficiaires).
 
 Art. 3
 
@@ -94,11 +99,11 @@ Définitions
 
 Dans la présente ordonnance, les termes ci-dessous ont les définitions suivantes:
 
-5
 6
 7
 8
 9
+10
 
 2
 
@@ -124,7 +129,7 @@ marchandises: les matières et les produits;
 e.
 
 valeur en douane: la valeur déterminée conformément à l’accord du 15 avril
-19948 relatif à la mise en œuvre de l’article VII de l’Accord général sur les
+19949 relatif à la mise en œuvre de l’art. VII de l’Accord général sur les
 tarifs douaniers et le commerce de 1994 (Accord OMC sur l’évaluation en
 douane);
 
@@ -144,11 +149,13 @@ bénéficiaire concerné;
 
 h.
 
-chapitres et positions: les chapitres et les positions (à quatre chiffres) utilisés dans la nomenclature issue de la convention du 14 juin 19839 sur le système harmonisé de désignation et de codification des marchandises (dénommé dans la présente ordonnance «système harmonisé» ou «SH»);
+chapitres et positions: les chapitres et les positions (à quatre chiffres) utilisés dans la nomenclature issue de la convention du 14 juin 198310 sur le système harmonisé de désignation et de codification des marchandises
+(dénommé dans la présente ordonnance «système harmonisé» ou «SH»);
 
 i.
 
 classé: dans une position déterminée, pour un produit ou une matière;
+
 RS 0.631.112.514
 RS 0.631.112.136
 RS 632.911 annexe 2
@@ -183,25 +190,27 @@ les produits entièrement obtenus dans ce pays;
 
 b.
 
-les produits obtenus dans ce pays, à partir de matières autres que celles visées à la lettre a, pour autant qu’elles y aient fait l’objet d’une ouvraison ou
-d’une transformation suffisantes.
+les produits obtenus dans ce pays, à partir de matières autres que celles
+visées à la lettre a, pour autant qu’elles y aient fait l’objet d’une ouvraison
+ou d’une transformation suffisantes.
 
 2 Les produits originaires de Suisse sont considérés comme originaires d’un pays
 
-bénéficiaire si, dans ce pays, ils ont fait l’objet d’une ouvraison ou d’une transformation allant au-delà de celles énumérées à l’article 7.
+bénéficiaire si, dans ce pays, ils ont fait l’objet d’une ouvraison ou d’une transformation allant au-delà de celles énumérées à l’art. 7.
 3 Sont considérés comme produits originaires de Suisse les produits qui, au sens du
 
 1er alinéa, ont été entièrement obtenus en Suisse, ou y ont fait l’objet d’une ouvraison ou d’une transformation suffisantes.
 4 Pour autant que la Communauté européenne et la Norvège appliquent des disposi-
 
 tions régissant l’octroi de préférences tarifaires aux pays en développement qui correspondent aux dispositions de la présente ordonnance, les produits originaires de la
-Communauté européenne et de la Norvège10 relevant des chap. 25 à 97 du Système
+Communauté européenne et de la Norvège11 relevant des chap. 25 à 97 du Système
 Harmonisé sont considérés comme originaires d’un pays bénéficiaire si, dans ce
 pays, ils ont fait l’objet d’une ouvraison ou d’une transformation allant au-delà
-d’une manipulation minimale au sens de l’art. 7.11
-5 Le 4e alinéa ne s’applique qu’aux produits originaires de la Communauté européenne ou de Norvège qui sont directement transportés vers le pays bénéficiaire;
-l’article 18 s’applique par analogie.12
+d’une manipulation minimale au sens de l’art. 7.12
+5 Le 4e alinéa ne s’applique qu’aux produits originaires de la Communauté euro-
 
+péenne ou de Norvège qui sont directement transportés vers le pays bénéficiaire;
+l’article 18 s’applique par analogie.13
 Art. 5
 1 Sont
 
@@ -209,29 +218,30 @@ Produits entièrement obtenus
 considérés comme entièrement obtenus dans un pays bénéficiaire ou en
 
 Suisse:
-a.
 
-10
 11
 12
+13
+
+a.
 
 les produits minéraux extraits de leur sol ou de leurs fonds marins;
 
+b.
+
+les produits du règne végétal qui y sont récoltés;
+
 RS 0.632.401.021
 Introduit par le ch. I de l’O du 19 août 1998 (RO 1998 2035). Nouvelle teneur selon le
-ch. I de l'O du 5 mars 2004 (RO 2004 1451).
-Introduit par le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998 (RO 1998
-2035).
+ch. I de l’O du 5 mars 2004 (RO 2004 1451).
+Introduit par le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
 
 3
 
 946.39
 
 Commerce extérieur
-
-b.
-
-les produits du règne végétal qui y sont récoltés;
 
 c.
 
@@ -253,7 +263,7 @@ leurs navires;
 g.
 
 les produits fabriqués à bord de leurs navires-usines, exclusivement à partir
-de produits visés à la lettre f;
+de produits visés à la let. f;
 
 h.
 
@@ -261,7 +271,8 @@ les articles usagés qui y sont collectés et qui ne peuvent servir qu’à la r
 
 i.
 
-les résidus et déchets provenant d’opérations manufacturières qui y sont effectuées;
+les résidus et déchets provenant d’opérations manufacturières qui y sont
+effectuées;
 
 k.
 
@@ -274,9 +285,10 @@ l.
 les marchandises qui y sont fabriquées exclusivement à partir des produits
 visés aux lettres a à k.
 
-2 Les expressions «navire» et «navire-usine» utilisés au 1er alinéa, lettres f et g, ne
-s’appliquent qu’aux navires et navires-usines:
+2 Les
 
+expressions «navire» et «navire-usine» utilisés à l’al. 1, let. f et g, ne
+s’appliquent qu’aux navires et navires-usines:
 a.
 
 qui sont immatriculés ou enregistrés dans un pays bénéficiaire ou en Suisse;
@@ -289,7 +301,8 @@ c.
 
 qui appartiennent pour moitié au moins à des ressortissants du pays bénéficiaire ou de la Suisse ou à une société qui y a son siège principal, dont les
 gérants, le président du conseil d’administration et la majorité des membres
-de celui-ci sont des ressortissants de ce pays ou de la Suisse et dont, en outre, en ce qui concerne les sociétés de personnes ou les sociétés à responsabilité limitée, la moitié du capital au moins appartient à ce pays ou à la
+de celui-ci sont des ressortissants de ce pays ou de la Suisse et dont, en
+outre, en ce qui concerne les sociétés de personnes ou les sociétés à responsabilité limitée, la moitié du capital au moins appartient à ce pays ou à la
 Suisse, ou encore à des collectivités publiques ou à des ressortissants de ce
 pays ou de la Suisse;
 
@@ -299,8 +312,7 @@ dont l’état-major est entièrement composé de ressortissants du pays bénéf
 
 e.
 
-dont l’équipage est composé, dans une proportion de 75 pour cent au moins,
-de ressortissants du pays bénéficiaire ou de la Suisse.
+dont l’équipage est composé, dans une proportion de 75 % au moins, de ressortissants du pays bénéficiaire ou de la Suisse.
 
 3 Les termes «pays bénéficiaire» et «Suisse» couvrent également leurs eaux territo-
 
@@ -308,7 +320,7 @@ riales respectives.
 4 Les navires opérant en haute mer, dont les navires-usines à bord desquels s’effec-
 
 tue l’ouvraison ou la transformation des produits de la pêche, sont réputés faire partie du territoire du pays bénéficiaire ou de la Suisse, pour autant qu’ils remplissent
-les conditions prévues au 2e alinéa.
+les conditions prévues à l’al. 2.
 
 4
 
@@ -320,45 +332,48 @@ Art. 6
 
 Ouvraison ou transformation suffisantes
 
-1 Les matières relevant des chapitres 1 à 24 du système harmonisé sont considérées
+1 Les matières relevant des chap. 1 à 24 du système harmonisé sont considérées
 
 comme ayant fait l’objet d’une ouvraison ou d’une transformation suffisante lorsque
 le produit obtenu est classé dans une position autre que chacune des matières non
-originaires mises en œuvre dans sa fabrication.13
-2 Pour tout produit relevant des chapitres 1 à 24 du système harmonisé, mentionné
+originaires mises en œuvre dans sa fabrication.14
+2 Pour tout produit relevant des chap. 1 à 24 du système harmonisé, mentionné dans
 
-dans les colonnes 1 et 2 de la liste figurant dans l’annexe 1, les conditions indiquées
-dans la colonne 3 de cette liste s’appliquent au lieu et place des conditions énoncées
-au 1er alinéa.14
-2bis Les matières non originaires relevant des chapitres 25 à 97 du système harmonisé
+les colonnes 1 et 2 de la liste figurant dans l’annexe 1, les conditions indiquées dans
+la colonne 3 de cette liste s’appliquent au lieu et place des conditions énoncées à
+l’al. 1.15
+2bis Les matières non originaires relevant des chap. 25 à 97 du système harmonisé
 sont considérées comme ayant fait l’objet d’une ouvraison ou d’une transformation
 suffisante lorsque les conditions indiquées dans la colonne 3 ou 4 de la liste figurant
-dans l’annexe 1 sont remplies.15
-3 Si, dans la colonne 3 de l’annexe 1, une règle de pourcentage est utilisée pour dé-
+dans l’annexe 1 sont remplies.16
+3 Si, dans la colonne 3 de l’annexe 1, une règle de pourcentage est utilisée pour
 
-terminer le caractère originaire du produit, la valeur ajoutée du fait de l’ouvraison ou
-de la transformation se calcule en déduisant du prix départ usine de ce produit la
-valeur en douane des matières importées de pays tiers dans le pays bénéficiaire ou en
-Suisse.
-4 Par dérogation aux alinéas 1, 2 et 2bis, des matières non originaires peuvent être
-mises en œuvre dans la fabrication d’un produit déterminé, pour autant que leur valeur ne dépasse pas 5 pour cent du prix départ usine de ce produit; font exception les
-produits relevant des chapitres 50 à 63 du système harmonisé.16
+déterminer le caractère originaire du produit, la valeur ajoutée du fait de l’ouvraison
+ou de la transformation se calcule en déduisant du prix départ usine de ce produit la
+valeur en douane des matières importées de pays tiers dans le pays bénéficiaire ou
+en Suisse.
+4 Par dérogation aux al. 1, 2 et 2bis, des matières non originaires peuvent être mises
+en œuvre dans la fabrication d’un produit déterminé, pour autant que leur valeur ne
+dépasse pas 5 % du prix départ usine de ce produit; font exception les produits
+relevant des chap. 50 à 63 du système harmonisé.17
 
 Art. 7
 
 Ouvraison ou transformation insuffisantes
 
-Sont considérées comme insuffisantes pour conférer le caractère originaire, les ouvraisons ou transformations suivantes, que les conditions de l’article 6, 1er alinéa,
-soient ou non remplies:
+Sont considérées comme insuffisantes pour conférer le caractère originaire, les
+ouvraisons ou transformations suivantes, que les conditions de l’art. 6, al. 1, soient
+ou non remplies:
 
-13
 14
 15
 16
+17
 
 a.
 
-les manipulations destinées à assurer la conservation en l’état de la marchandise pendant son transport ou son stockage (aération, étendage, séchage, réfrigération, mise dans l’eau salée, soufrée ou additionnée d’autres substances, élimination de parties avariées et opérations similaires);
+les manipulations destinées à assurer la conservation en l’état de la marchandise pendant son transport ou son stockage (aération, étendage, séchage,
+réfrigération, mise dans l’eau salée, soufrée ou additionnée d’autres substances, élimination de parties avariées et opérations similaires);
 
 b.
 
@@ -404,7 +419,8 @@ la simple réunion de parties en vue de constituer un produit complet;
 
 g.
 
-la combinaison de deux au moins des manipulations indiquées sous les lettres a à f;
+la combinaison de deux au moins des manipulations indiquées sous les let. a
+à f;
 
 h.
 
@@ -419,7 +435,8 @@ Unité à prendre en considération
 pour la détermination du classement fondée sur la nomenclature du système harmonisé.
 2 Tout groupe ou assemblage de produits, classés dans une seule position du système
 
-harmonisé, constitue dans son ensemble l’unité à prendre en considération pour déterminer l’origine.
+harmonisé, constitue dans son ensemble l’unité à prendre en considération pour
+déterminer l’origine.
 3 Lors d’un envoi de produits identiques, classés sous la même position du système
 
 harmonisé, il faut, pour déterminer l’origine, considérer chaque produit individuellement.
@@ -431,7 +448,8 @@ Art. 9
 
 Accessoires, pièces de rechange et outillages
 
-Les accessoires, pièces de rechange et outillages livrés avec un matériel, une machine, un appareil ou un véhicule sont considérés comme formant un tout avec le
+Les accessoires, pièces de rechange et outillages livrés avec un matériel, une
+machine, un appareil ou un véhicule sont considérés comme formant un tout avec le
 matériel, la machine, l’appareil ou le véhicule concerné:
 a.
 
@@ -457,7 +475,7 @@ Règles d'origine
 
 2 Un assortiment composé de produits originaires et non originaires est considéré
 
-comme originaire dans son ensemble à condition que la valeur des produits non originaires n’excède pas 15 pour cent du prix départ usine de l’assortiment.
+comme originaire dans son ensemble à condition que la valeur des produits non originaires n’excède pas 15 % du prix départ usine de l’assortiment.
 Art. 11
 
 Eléments neutres
@@ -479,12 +497,14 @@ Octroi du cumul régional
 groupement régional, lorsque:
 a.
 
-le groupement régional se désigne lui-même comme tel et présente une demande à la Suisse afin de bénéficier du cumul régional;
+le groupement régional se désigne lui-même comme tel et présente une
+demande à la Suisse afin de bénéficier du cumul régional;
 
 b.
 
-la réglementation du commerce entre les Etats membres du groupement régional correspond aux dispositions de la présente ordonnance en matière de
-cumul régional;
+la réglementation du commerce entre les Etats membres du groupement
+régional correspond aux dispositions de la présente ordonnance en matière
+de cumul régional;
 
 c.
 
@@ -498,8 +518,8 @@ visés aux lettres a à c.
 
 2 Les marchandises exclues du cumul régional sont énumérées dans l’annexe 5.
 3 Les pays bénéficiaires faisant partie d’un groupement régional auquel est accordé
-
 le cumul régional sont énumérés dans l’annexe 6.
+
 Art. 13
 
 Cumul régional
@@ -512,16 +532,17 @@ de ce groupement régional, du même traitement que celui qui est accordé aux p
 
 groupement régional en est originaire, les matières originaires d’autres pays membres du même groupement régional sont assimilées aux matières originaires du pays
 où le produit est fabriqué.
-3 Les matières qui ont bien fait l’objet d’une ouvraison ou transformation dans un
 
-pays membre d’un groupement régional, mais n’y ont pas acquis le caractère origi7
+7
 
 946.39
 
 Commerce extérieur
 
-naire, sont traitées dans tous les pays membres du même groupement régional
+3 Les matières qui ont bien fait l’objet d’une ouvraison ou transformation dans un
+pays membre d’un groupement régional, mais n’y ont pas acquis le caractère originaire, sont traitées dans tous les pays membres du même groupement régional
 comme des marchandises originaires de pays tiers.
+
 Art. 14
 
 Détermination du pays d’origine
@@ -539,7 +560,7 @@ groupement régional; et
 b.
 
 que l’ouvraison ou la transformation effectuée dans ce pays aille au-delà des
-ouvraisons ou transformations visées à l’article 7.
+ouvraisons ou transformations visées à l’art. 7.
 
 2 Si ces conditions ne sont pas remplies, la marchandise est considérée comme ori-
 
@@ -547,11 +568,9 @@ ginaire du pays membre du groupement régional dont la part de produits originai
 utilisés dans l’ouvraison ou la transformation représente la valeur en douane la plus
 élevée.
 3 Par valeur ajoutée, on entend le prix départ usine, déduction faite de la valeur en
-
 douane de toutes les matières utilisées originaires d’un autre pays membre du groupement régional.
-4 Les
+4 Les produits originaires d’un pays membre d’un groupement régional exportés
 
-produits originaires d’un pays membre d’un groupement régional exportés
 d’un autre pays membre du même groupement régional vers la Suisse en n’ayant fait
 l’objet dans ce pays d’aucune ouvraison ni transformation conservent l’origine du
 pays où ils ont acquis leur caractère originaire.
@@ -562,23 +581,23 @@ Art. 15
 1 Le Département fédéral de l’économie peut, en accord avec le Département fédéral
 
 des finances, accorder des dérogations, limitées dans le temps, aux dispositions de la
-présente ordonnance, en faveur des pays en développement les moins avancés figurant dans l’annexe 2, partie 2, de l’ordonnance du 29 janvier 1997 sur les préférences
-tarifaires17, lorsque le développement des industries existantes ou l’implantation de
-nouvelles industries le justifie. A cette fin, le pays bénéficiaire concerné présente
-une demande à la Suisse.18
+présente ordonnance, en faveur des pays en développement les moins avancés figurant dans l’annexe 2, partie 2, de l’ordonnance du 29 janvier 1997 sur les préférences tarifaires18, lorsque le développement des industries existantes ou l’implantation
 
-17
 18
 
 8
 
-RS 632.911
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2004 (RO 2004 1451).
+[RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2,
+2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751.
+RO 2007 875 art. 9]. Voir actuellement l’O du 16 mars 2007 sur les préférences tarifaires
+(RS 632.911).
 
 946.39
 
 Règles d'origine
 
+de nouvelles industries le justifie. A cette fin, le pays bénéficiaire concerné présente
+une demande à la Suisse.19
 2 Lors de l’examen des demandes, il est tenu compte en particulier:
 
 a.
@@ -600,10 +619,9 @@ c.
 de l’incidence économique et sociale, notamment en matière d’emploi, dans
 les pays bénéficiaires et en Suisse, des décisions à prendre.
 
-3 Afin de faciliter l’examen des demandes de dérogation, le pays déposant une de-
+3 Afin de faciliter l’examen des demandes de dérogation, le pays déposant une
 
-mande fournit, à l’appui de celle-ci, une documentation aussi complète que possible.
-Celle-ci porte notamment sur les points suivants:
+demande fournit, à l’appui de celle-ci, une documentation aussi complète que possible. Celle-ci porte notamment sur les points suivants:
 a.
 
 dénomination du produit fini;
@@ -638,7 +656,7 @@ justification de la durée demandée.
 
 4 Les demandes de prorogation d’une dérogation présentées par un pays bénéficiaire
 
-sont soumises aux dispositions des 1er à 3e alinéas.
+sont soumises aux dispositions des al. 1 à 3.
 
 Chapitre 3
 
@@ -656,11 +674,9 @@ de la Suisse.
 
 des marchandises qui ont fait l’objet d’une ouvraison ou d’une transformation dans
 le pays bénéficiaire ou en Suisse ont quitté le territoire concerné, qu’elles aient ou
-non fait l’objet d’une ouvraison ou d’une transformation en dehors de ce territoire.
-Les dispositions de l’article 17 demeurent réservées.
-3 Le caractère originaire d’un produit, acquis dans le pays bénéficiaire ou en Suisse,
+19
 
-est considéré comme perdu lorsque le produit est exporté du territoire concerné,
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2004 (RO 2004 1451).
 
 9
 
@@ -668,9 +684,14 @@ est considéré comme perdu lorsque le produit est exporté du territoire concer
 
 Commerce extérieur
 
+non fait l’objet d’une ouvraison ou d’une transformation en dehors de ce territoire.
+Les dispositions de l’art. 17 demeurent réservées.
+3 Le caractère originaire d’un produit, acquis dans le pays bénéficiaire ou en Suisse,
+
+est considéré comme perdu lorsque le produit est exporté du territoire concerné,
 qu’il ait ou non fait l’objet d’une ouvraison ou d’une transformation en dehors de ce
 territoire.
-4 Les dispositions des articles 13 et 18, 4e alinéa, demeurent réservées.
+4 Les dispositions des art. 13 et 18, 4e alinéa, demeurent réservées.
 
 Art. 17
 
@@ -692,14 +713,14 @@ Art. 18
 
 Transport direct
 
-1 Les préférences tarifaires sont octroyées uniquement aux produits transportés di-
+1 Les
 
-rectement du pays bénéficiaire concerné en Suisse.
+préférences tarifaires sont octroyées uniquement aux produits transportés
+directement du pays bénéficiaire concerné en Suisse.
+
 2 Il y a transport direct du pays bénéficiaire vers la Suisse ou de la Suisse vers le
 
 pays bénéficiaire, lorsque les produits:
-
-19
 
 10
 
@@ -724,25 +745,22 @@ empruntent le territoire de la Norvège ou de la Communauté européenne
 puis sont réexportés en tout ou en partie vers la Suisse ou le pays bénéficiaire, dans la mesure où dans les pays de transit ou d’entreposage:
 1. ils sont restés sous surveillance des autorités douanières et n’ont pas été
 mis en libre circulation, et où
-2.19 ils n’ont subi que les manipulations spécifiées à la lettre b, chiffre 3 ou
-ont été fractionnés;
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
 
 946.39
 
 Règles d'origine
 
+2.20 ils n’ont subi que les manipulations spécifiées à la let. b, ch. 3 ou ont
+été fractionnés;
 d.
 
 sont transportés par des canalisations passant par le territoire de pays autres
 que le pays bénéficiaire ou la Suisse.
 
-3 La preuve que les conditions formulées au 2e alinéa, lettres b et c, sont réunies doit
-être fournie par la présentation aux autorités douanières compétentes des documents
-suivants:
+3 La preuve que les conditions formulées à l’al. 2, let. b et c, sont réunies doit être
 
+fournie par la présentation aux autorités douanières compétentes des documents
+suivants:
 a.
 
 un titre justificatif du transport unique établi dans le pays bénéficiaire, sous
@@ -752,7 +770,9 @@ b.
 
 une attestation délivrée par les autorités douanières du pays de transit et contenant les renseignements suivants:
 1. description exacte des marchandises,
-2. date du déchargement ou du rechargement des produits, ou de leur embarquement et de leur débarquement, avec indication des navires ou autres moyens de transport utilisés;
+2. date du déchargement ou du rechargement des produits, ou de leur
+embarquement et de leur débarquement, avec indication des navires ou
+autres moyens de transport utilisés;
 3. certification des conditions dans lesquelles s’est effectué le séjour des
 produits dans le pays de transit; ou
 
@@ -795,15 +815,20 @@ pas été utilisés à d’autres fins que la présentation dans l’exposition.
 
 ses. La désignation et l’adresse de l’exposition doivent y être indiquées. Au besoin,
 il peut être demandé une preuve documentaire supplémentaire sur la nature des produits et les conditions dans lesquelles ils ont été exposés.
-3 Le 1er alinéa s’applique à toutes les expositions, foires et manifestations publiques
+20
 
-analogues de caractère commercial, industriel, agricole ou artisanal, pendant lesquelles les produits demeurent sous surveillance douanière; font exception les manifestations privées qui visent à vendre des produits étrangers dans des magasins ou
-des locaux commerciaux.
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
+
 11
 
 946.39
 
 Commerce extérieur
+
+3 Le 1er alinéa s’applique à toutes les expositions, foires et manifestations publiques
+analogues de caractère commercial, industriel, agricole ou artisanal, pendant lesquelles les produits demeurent sous surveillance douanière; font exception les manifestations privées qui visent à vendre des produits étrangers dans des magasins ou
+des locaux commerciaux.
 
 Chapitre 4
 Section 1
@@ -825,14 +850,15 @@ un certificat d’origine (formule A, annexe 2), délivré par les autorités do
 b.
 
 un certificat d’origine de remplacement (formule A), établi par les autorités
-douanières de la Norvège ou d’un Etat membre de la Communauté européenne sur la base d’un certificat d’origine (formule A), délivré par l’autorité
-gouvernementale compétente du pays bénéficiaire; ou
+douanières de la Norvège ou d’un Etat membre de la Communauté européenne sur la base d’un certificat d’origine (formule A), délivré par
+l’autorité gouvernementale compétente du pays bénéficiaire; ou
 
-c.20 une déclaration sur facture aux termes de l’article 34.
+c.21 une déclaration sur facture aux termes de l’article 34.
 2 Lors de l’exportation de produits originaires de Suisse destinés à faire l’objet d’une
+ouvraison ou d’une transformation au sens de l’art. 4, al. 2, dans le pays bénéficiaire
+concerné, un certificat de circulation des marchandises EUR.1 (annexe 4) doit être
+délivré par les autorités douanières suisses.
 
-ouvraison ou d’une transformation au sens de l’article 4, 2e alinéa, dans le pays bénéficiaire concerné, un certificat de circulation des marchandises EUR.1 (annexe 4)
-doit être délivré par les autorités douanières suisses.
 Art. 21
 
 Exemptions de la preuve de l’origine
@@ -846,6 +872,11 @@ présente ordonnance et qu’il n’existe aucun doute quant à la sincérité d
 2 Sont considérées comme dépourvues de tout caractère commercial, les importa-
 
 tions:
+
+21
+
+12
+
 a.
 
 qui présentent un caractère occasionnel;
@@ -855,19 +886,6 @@ b.
 qui portent uniquement sur des produits réservés à l’usage personnel des
 destinataires, des voyageurs ou de leur famille;
 
-c.
-
-qui ne traduisent, par leur nature et leur quantité, aucune préoccupation
-d’ordre commercial.
-
-3 La valeur globale de ces produits ne peut excéder 500 francs suisses en ce qui con-
-
-cerne les petits envois ou 1500 francs suisses en ce qui concerne le contenu des bagages personnels des voyageurs.
-
-20
-
-12
-
 Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2035).
 
@@ -875,6 +893,15 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1
 
 Règles d'origine
 
+c.
+
+qui ne traduisent, par leur nature et leur quantité, aucune préoccupation
+d’ordre commercial.
+
+3 La valeur globale de ces produits ne peut excéder 500 francs suisses en ce qui con-
+
+cerne les petits envois ou 1500 francs suisses en ce qui concerne le contenu des
+bagages personnels des voyageurs.
 Art. 22
 
 Discordances et erreurs formelles
@@ -885,6 +912,7 @@ l’origine et celles portées sur les documents produits aux autorités douani�
 de l’accomplissement des formalités d’importation n’affecte pas la validité de la
 preuve d’origine, s’il est dûment établi que ce document correspond au produit présenté.
 2 Des erreurs formelles manifestes telles que les fautes de frappe dans la preuve
+
 d’origine ne devraient pas entraîner le refus de ce document si ces erreurs ne sont
 pas de nature à mettre en doute l’exactitude des déclarations qui y sont contenues.
 
@@ -903,9 +931,9 @@ pétente du pays bénéficiaire sur demande écrite de l’exportateur ou de son
 
 preuve que les marchandises à exporter peuvent donner lieu à la délivrance d’un certificat d’origine (formule A).
 3 La case 11 du formulaire est réservée à l’autorité gouvernementale compétente.
+
 Elle y indique la date de délivrance du certificat d’origine. La signature doit être
 manuscrite.
-
 Art. 24
 
 Manière de remplir le formulaire
@@ -921,17 +949,6 @@ bille et d’écrire en caractères d’imprimerie.
 autres dispositions de la présente ordonnance soient respectées, les indications
 «Norvège» ou «Communauté européenne» sont également admises. L’exportateur
 ou son représentant doit apposer une signature manuscrite.
-Art. 2521
-
-Procédure applicable en cas de cumul avec des produits originaires
-de Suisse, de la CE ou de Norvège
-
-1 Lorsque l’article 4, 2e à 5e alinéas, s’applique, l’autorité gouvernementale compétente du pays bénéficiaire appelée à délivrer un certificat d’origine (formule A) pour
-
-21
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
 
 13
 
@@ -939,15 +956,22 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1
 
 Commerce extérieur
 
-des produits dans la fabrication desquels entrent des matières originaires de Suisse,
-de la Communauté européenne ou de Norvège, prend en considération le certificat
-de circulation des marchandises EUR.1 ou la déclaration sur facture.
-2 Dans ce cas, les certificats d’origine (formule A) doivent porter, dans la case 4, les
+Art. 2522
 
+Procédure applicable en cas de cumul avec des produits originaires
+de Suisse, de la CE ou de Norvège
+
+1 Lorsque l’art. 4, al. 2 à 5, s’applique, l’autorité gouvernementale compétente du
+pays bénéficiaire appelée à délivrer un certificat d’origine (formule A) pour des
+produits dans la fabrication desquels entrent des matières originaires de Suisse, de la
+Communauté européenne ou de Norvège, prend en considération le certificat de
+circulation des marchandises EUR.1 ou la déclaration sur facture.
+2 Dans ce cas, les certificats d’origine (formule A) doivent porter, dans la case 4, les
 mentions «CUMUL SUISSE» ou «SWISS CUMULATION», «CUMUL CE» ou
 «EC CUMULATION», «CUMUL NORVEGE» ou «NORWAY CUMULATION».
 Lorsque des matières originaires de Suisse, de la Communauté européenne ou de
 Norvège entrent dans la fabrication d’un même produit, les mentions correspondantes doivent figurer sur le certificat d’origine.
+
 Art. 26
 
 Délivrance et remise du certificat d’origine
@@ -979,12 +1003,12 @@ Délai de présentation
 
 date de sa délivrance par l’autorité gouvernementale compétente du pays bénéficiaire, aux autorités douanières suisses où les produits sont dédouanés.
 2 Les autorités douanières suisses peuvent accepter des certificats d’origine présentés
-
 après expiration du délai, lorsque:
+
 a.
 
-ce délai n’a pas pu être respecté pour des raisons de force majeure ou compte
-tenu de circonstances exceptionnelles; ou que
+ce délai n’a pas pu être respecté pour des raisons de force majeure ou
+compte tenu de circonstances exceptionnelles; ou que
 
 b.
 
@@ -994,20 +1018,27 @@ Art. 28
 
 Délivrance a posteriori
 
-1 A titre exceptionnel, le certificat d’origine peut être délivré après l’exportation ef-
+1 A titre exceptionnel, le certificat d’origine peut être délivré après l’exportation
 
-fective des produits auxquels il se rapporte, lorsqu’il ne l’a pas été lors de cette exportation par suite d’une erreur ou d’une omission involontaire ou de toute autre circonstance particulière et à la condition que les marchandises n’aient pas été exportées avant que les informations requises par l’article 43, 1er alinéa, n’aient été communiquées à la Suisse.
-2 L’autorité gouvernementale compétente ne peut délivrer a posteriori un certificat
-
-qu’après avoir vérifié si les indications contenues dans la demande de l’exportateur
-sont conformes à celles du dossier d’exportation correspondant et qu’il n’a pas été
+effective des produits auxquels il se rapporte, lorsqu’il ne l’a pas été lors de cette
+exportation par suite d’une erreur ou d’une omission involontaire ou de toute autre
+22
 
 14
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
 
 946.39
 
 Règles d'origine
 
+circonstance particulière et à la condition que les marchandises n’aient pas été
+exportées avant que les informations requises par l’art. 43, al. 1, n’aient été communiquées à la Suisse.
+2 L’autorité gouvernementale compétente ne peut délivrer a posteriori un certificat
+
+qu’après avoir vérifié si les indications contenues dans la demande de l’exportateur
+sont conformes à celles du dossier d’exportation correspondant et qu’il n’a pas été
 délivré de certificat d’origine (formule A) valide lors de l’exportation des produits
 en cause.
 3 Les certificats d’origine délivrés a posteriori doivent porter, dans la case 4, la men-
@@ -1023,15 +1054,16 @@ peut réclamer à l’autorité gouvernementale compétente qui l’a délivré 
 établi sur la base des documents d’exportation qui sont en sa possession. Le duplicata ainsi délivré doit être revêtu, dans la case 4, de la mention «DUPLICATA» ou
 «DUPLICATE» et mentionner aussi la date de délivrance et le numéro de série du
 certificat original.
-2 Pour le duplicata, le délai prévu à l’article 27, 1er alinéa, commence à courir à partir
+2 Pour le duplicata, le délai prévu à l’art. 27, al. 1, commence à courir à partir du
 
-du jour de la délivrance du certificat original.
+jour de la délivrance du certificat original.
 Art. 30
 
 Importation par envois échelonnés
 
 Lorsque, à la demande de l’importateur et aux conditions fixées par les autorités
-douanières suisses, un produit démonté ou non monté des chapitres 84 et 85 du système harmonisé est importé par envois échelonnés au sens de la règle générale 2a du
+douanières suisses, un produit démonté ou non monté des chap. 84 et 85 du système
+harmonisé est importé par envois échelonnés au sens de la règle générale 2a du
 système harmonisé, un seul certificat d’origine concernant tout le produit doit être
 présenté aux autorités douanières, lors de l’importation du premier envoi partiel.
 
@@ -1058,6 +1090,13 @@ la surveillance des produits.
 2 Le certificat d’origine de remplacement est considéré comme certificat d’origine
 
 final pour les produits auxquels il se réfère.
+
+15
+
+946.39
+
+Commerce extérieur
+
 3 Les certificats d’origine de remplacement peuvent être établis pour des produits
 
 originaires de pays bénéficiaires qui sont réexportés vers la Norvège ou un Etat
@@ -1069,18 +1108,11 @@ Délivrance de certificats d’origine de remplacement
 1 Les autorités douanières suisses établissent le certificat d’origine de remplacement
 
 (formule A) sur demande écrite du réexportateur.
-
-15
-
-946.39
-
-Commerce extérieur
-
 2 Pour l’établissement de certificats d’origine de remplacement:
 
 a.
 
-la Suisse doit être indiquée en tant que pays de délivrance dans la case supérieure droite («Délivré en...»/«Issued in . . .»);
+la Suisse doit être indiquée en tant que pays de délivrance dans la case supérieure droite («Délivré en...»/«Issued in ...»);
 
 b.
 
@@ -1090,8 +1122,11 @@ c.
 
 le nom du destinataire final peut figurer dans la case 2;
 
-d.22 toutes les indications figurant sur le certificat original et relatives aux produits originaires réexportés doivent être reportées dans les cases 3 à 9, y
+d.23
+
+toutes les indications figurant sur le certificat original et relatives aux produits originaires réexportés doivent être reportées dans les cases 3 à 9, y
 compris les éventuelles mentions prévues à l’art. 25, al. 2;
+
 e.
 
 dans la case 4 doivent figurer la date de délivrance et le numéro de série du
@@ -1121,9 +1156,21 @@ responsable que de l’établissement du certificat d’origine de remplacement.
 
 nature des colis réexpédiés, ainsi que le numéro de série du certificat d’origine de
 remplacement.
-3 Sur demande de l’assujetti, l’autorité douanière peut apposer son visa sur une photocopie du certificat original et l’annexer au certificat d’origine de remplacement.
+3 Sur demande de l’assujetti, l’autorité douanière peut apposer son visa sur une pho-
 
-Section 423
+tocopie du certificat original et l’annexer au certificat d’origine de remplacement.
+
+23
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2004 (RO 2004 1451).
+
+946.39
+
+Règles d'origine
+
+Section 424
 
 Déclaration sur facture
 
@@ -1132,24 +1179,11 @@ Art. 34
 
 a.
 
-22
-23
-
-16
-
 par un exportateur agréé en Suisse, autorisé par la Direction générale des
 douanes à délivrer des preuves d’origine en vertu de la procédure simplifiée
 lors de l’exportation vers un pays bénéficiaire; la procédure est conforme
+aux dispositions de l’accord du 22 juillet 197225 entre la Suisse et la Communauté Economique Européenne;
 
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2004 (RO 2004 1451).
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
-
-Règles d'origine
-
-946.39
-
-aux dispositions de l’accord du 22 juillet 197224 entre la Suisse et la Communauté Economique Européenne;
 b.
 
 par tout exportateur dont les envois de produits originaires ne dépassent pas
@@ -1166,7 +1200,7 @@ b.
 
 elle doit être établie en français ou en anglais, dans les termes prévus à
 l’annexe 3. En cas de cumul avec des produits originaires de Suisse, de la
-CE ou de Norvège, les dispositions de l’article 25 s’appliquent par analogie;
+CE ou de Norvège, les dispositions de l’art. 25 s’appliquent par analogie;
 
 c.
 
@@ -1190,18 +1224,15 @@ groupement régional vers un autre pays membre du même groupement est fournie
 aux autorités douanières ou aux autres autorités gouvernementales du pays importateur par la présentation:
 a.
 
-d’un certificat d’origine (formule A) délivré par les autorités douanières ou
-d’autres autorités gouvernementales du pays bénéficiaire; ou
-
-b.25 d’une déclaration sur facture établie dans le pays bénéficiaire aux termes de
-l’article 34.
-
 24
 25
 
-RS 0.632.401
+d’un certificat d’origine (formule A) délivré par les autorités douanières ou
+d’autres autorités gouvernementales du pays bénéficiaire; ou
+
 Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2035).
+RS 0.632.401
 
 17
 
@@ -1209,10 +1240,12 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1
 
 Commerce extérieur
 
+b.26 d’une déclaration sur facture établie dans le pays bénéficiaire aux termes de
+l’art. 34.
 Art. 36
 
-Exportations d’un pays membre d’un groupement régional vers la
-Suisse
+Exportations d’un pays membre d’un groupement régional vers
+la Suisse
 
 1 La preuve du caractère originaire de marchandises exportées d’un pays membre
 
@@ -1223,13 +1256,14 @@ a.
 d’un certificat d’origine (formule A) délivré par les autorités douanières ou
 d’autres autorités gouvernementales du pays bénéficiaire; ou
 
-b.26 d’une déclaration sur facture établie dans le pays bénéficiaire, aux termes de
-l’article 34.
-2 Les preuves d’origine mentionnées au 1er alinéa ne peuvent être établies que si des
-preuves d’origine valables en vertu de l’article 35 sont présentées dans le pays bénéficiaire duquel est exporté un produit originaire vers la Suisse.
-3 Les 1er et 2e alinéas sont applicables, que le produit originaire expédié en Suisse ait
+b.27 d’une déclaration sur facture établie dans le pays bénéficiaire, aux termes de
+l’art. 34.
+2 Les preuves d’origine mentionnées à l’al. 1 ne peuvent être établies que si des
 
-ou non fait l’objet d’ouvraisons ou de transformations dans le dernier pays d’exportation.
+preuves d’origine valables en vertu de l’art. 35 sont présentées dans le pays bénéficiaire duquel est exporté un produit originaire vers la Suisse.
+3 Les al. 1 et 2 sont applicables, que le produit originaire expédié en Suisse ait ou
+
+non fait l’objet d’ouvraisons ou de transformations dans le dernier pays d’exportation.
 
 Section 6
 
@@ -1243,6 +1277,11 @@ douanières suisses sur demande écrite de l’exportateur ou de son représenta
 
 joint à la demande tous les documents pouvant servir de preuve afin qu’il soit possible de délivrer un certificat de circulation des marchandises EUR.1 pour les produits exportés.
 3 Lors de l’établissement du certificat de circulation des marchandises EUR.1:
+
+26
+27
+
+18
 
 a.
 
@@ -1258,21 +1297,18 @@ c.
 l’exportateur ou son représentant mentionne dans la case 2 les indications
 «Pays bénéficiaires du SGP» et «Suisse», ou «GSP beneficiary countries» et
 «Switzerland».
-
-4 Les articles 23 à 33 concernant la délivrance et l’utilisation de certificats d’origine
-
-(formule A) sont applicables mutatis mutandis aux certificats de circulation des marchandises EUR.1.
-
-26
-
-18
-
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
 Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2035).
 
 946.39
 
 Règles d'origine
+
+4 Les art. 23 à 33 concernant la délivrance et l’utilisation de certificats d’origine
+
+(formule A) sont applicables mutatis mutandis aux certificats de circulation des marchandises EUR.1.
 
 Chapitre 5
 Section 1
@@ -1288,28 +1324,28 @@ Contrôle a posteriori des preuves d’origine
 
 les autorités douanières suisses font un contrôle a posteriori chaque fois qu’elles ont
 des doutes fondés sur l’authenticité du document ou sur l’exactitude des renseignements relatifs à l’origine des produits concernés.
-2 En vue de l’application des dispositions du 1er alinéa, les autorités douanières suisses envoient une copie du certificat d’origine (formule A) ou de la déclaration sur
-facture aux autorités gouvernementales compétentes du pays bénéficiaire ou, s’il
-s’agit d’un certificat d’origine de remplacement (formule A), aux autorités douanières du pays de transit dans lequel le certificat de remplacement a été délivré.27
+2 En vue de l’application des dispositions de l’al. 1, les autorités douanières suisses
+
+envoient une copie du certificat d’origine (formule A) ou de la déclaration sur facture aux autorités gouvernementales compétentes du pays bénéficiaire ou, s’il s’agit
+d’un certificat d’origine de remplacement (formule A), aux autorités douanières du
+pays de transit dans lequel le certificat de remplacement a été délivré.28
 3 Si la facture ou une copie de celle-ci a été produite, elle doit être jointe à la copie
 
 de la preuve d’origine, ainsi que les autres pièces justificatives existantes.
-4 Les
+4 Les autorités douanières suisses communiquent aux autorités gouvernementales
 
-autorités douanières suisses communiquent aux autorités gouvernementales
 compétentes du pays bénéficiaire et aux autorités douanières du pays de transit tous
 les renseignements qui conduisent à penser que les indications figurant dans la
 preuve d’origine en question sont inexactes.
-
 5 La réponse de l’autorité gouvernementale compétente doit permettre de décider si
 
 la preuve d’origine dont la régularité a été mise en doute concerne bien les produits
 exportés et si ceux-ci peuvent bénéficier des préférences tarifaires.
-6 S’il s’agit de certificats d’origine (formule A) délivrés conformément à l’article 25,
+6 S’il s’agit de certificats d’origine (formule A) délivrés conformément à l’art. 25, ou
 
-ou de déclarations sur facture délivrées conformément à l’art. 34, une photocopie ou
-un double du certificat de circulation des marchandises EUR.1, ou de la déclaration
-sur facture doit être retourné.28
+de déclarations sur facture délivrées conformément à l’art. 34, une photocopie ou un
+double du certificat de circulation des marchandises EUR.1, ou de la déclaration sur
+facture doit être retourné.29
 Art. 39
 
 Délais et procédures
@@ -1319,16 +1355,10 @@ Délais et procédures
 mois, porté à huit mois dans le cas de certificats d’origine de remplacement, ou que
 la réponse ne permette pas de décider de l’authenticité du document concerné ou de
 déterminer l’origine réelle du produit, elles envoient une seconde communication à
-l’autorité gouvernementale compétente du pays bénéficiaire ou aux autorités douanières du pays de transit.29
-2 Si les autorités douanières suisses n’ont pas reçu de réponse dans les quatre mois
 
-qui suivent l’envoi de cette seconde communication ou que la réponse ne permette
-27
 28
 29
 
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
 Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2035).
 Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
@@ -1340,18 +1370,24 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1
 
 Commerce extérieur
 
+l’autorité gouvernementale compétente du pays bénéficiaire ou aux autorités douanières du pays de transit.30
+2 Si les autorités douanières suisses n’ont pas reçu de réponse dans les quatre mois
+
+qui suivent l’envoi de cette seconde communication ou que la réponse ne permette
 pas de décider de l’authenticité du document en question ou de déterminer l’origine
 réelle du produit, les préférences tarifaires ne sont pas octroyées.
-2bis Si les autorités douanières suisses peuvent démontrer que le document est contrefait, falsifié, ou que l’origine indiquée n’est pas correcte, bien que l’autorité gouvernementale compétente du pays bénéficiaire atteste l’authenticité de la preuve
-d’origine, les préférences douanières ne sont pas octroyées. L’autorité gouvernementale compétente du pays bénéficiaire en est informée.30
+2bis Si les autorités douanières suisses peuvent démontrer que le document est
+contrefait, falsifié, ou que l’origine indiquée n’est pas correcte, bien que l’autorité
+gouvernementale compétente du pays bénéficiaire atteste l’authenticité de la preuve
+d’origine, les préférences douanières ne sont pas octroyées. L’autorité gouvernementale compétente du pays bénéficiaire en est informée.31
 3 Pendant la durée du contrôle a posteriori, la prescription douanière est suspendue.
 
 Art. 40
 
 Dédouanement provisoire
 
-Si l’octroi de préférences tarifaires est suspendu dans l’attente du résultat du contrôle
-a posteriori d’une preuve d’origine, les produits peuvent être provisoirement dédouanés au taux normal du tarif et mis en circulation en Suisse.
+Si l’octroi de préférences tarifaires est suspendu dans l’attente du résultat du
+contrôle a posteriori d’une preuve d’origine, les produits peuvent être provisoirement dédouanés au taux normal du tarif et mis en circulation en Suisse.
 Art. 41
 
 Contrôle a posteriori de preuves d’origine entre pays membres du
@@ -1369,10 +1405,24 @@ Suisse
 nauté européenne pour le contrôle a posteriori des certificats d’origine de remplacement (formule A) délivrés en Suisse.
 2 Elles prêtent assistance aux pays bénéficiaires, à la Norvège et à la Communauté
 
-européenne, dans l’examen a posteriori des certificats de circulation des marchandises EUR.1 et des déclarations sur facture délivrés en Suisse.31
-3 Les dispositions du présent chapitre sont applicables, mutatis mutandis, à la procé-
+européenne, dans l’examen a posteriori des certificats de circulation des marchandises EUR.1 et des déclarations sur facture délivrés en Suisse.32
+3 Les dispositions du présent chapitre sont applicables, mutatis mutandis, à la procédure et au contenu de l’entraide administrative.
 
-dure et au contenu de l’entraide administrative.
+30
+31
+32
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
+Introduit par le ch. I de l’O du 5 mars 2004 (RO 2004 1451).
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
+
+946.39
+
+Règles d'origine
 
 Section 2
 
@@ -1385,19 +1435,6 @@ Notification des autorités gouvernementales compétentes et transmission de sp�
 1 Les pays bénéficiaires communiquent à la Suisse les noms et adresses des autorités
 
 gouvernementales habilitées à délivrer, sur leur territoire, des certificats d’origine
-30
-31
-
-20
-
-Introduit par le ch. I de l'O du 5 mars 2004 (RO 2004 1451).
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
-
-946.39
-
-Règles d'origine
-
 (formule A) et lui communiquent les spécimens des empreintes des cachets utilisés
 par lesdites autorités.
 2 Les autorités douanières suisses transmettent aux pays bénéficiaires les spécimens
@@ -1412,7 +1449,7 @@ Obligations incombant aux pays bénéficiaires
 
 pays bénéficiaires qui respectent, ou font respecter, les règles concernant l’origine
 des marchandises, la délivrance des certificats d’origine (formule A), les conditions
-d’établissement des déclarations sur facture et la coopération administrative.32
+d’établissement des déclarations sur facture et la coopération administrative.33
 2 Lorsque les procédures de contrôle a posteriori ou d’autres renseignements dispo-
 
 nibles permettent de déduire que les dispositions de la présente ordonnance ne sont
@@ -1434,6 +1471,17 @@ suisses conservent pendant au moins trois ans les originaux des certificats d’
 (formule A), les formulaires de demande de certificats d’origine de remplacement
 (formule A) et les formulaires de demandes de certificats de circulation des marchandises EUR.1.
 
+33
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2035).
+
+21
+
+946.39
+
+Commerce extérieur
+
 Titre 6
 
 Dispositions finales
@@ -1443,22 +1491,11 @@ Art. 46
 Exécution
 
 L’Administration fédérale des douanes est chargée de l’exécution.
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 1998, en vigueur depuis le 1er oct. 1998
-(RO 1998 2035).
-
-21
-
-946.39
 Art. 47
-
-Commerce extérieur
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 198733 relative aux règles d’origine régissant l’octroi
+L’ordonnance du 7 décembre 198734 relative aux règles d’origine régissant l’octroi
 de préférences tarifaires aux pays en développement est abrogée.
 Art. 48
 
@@ -1466,7 +1503,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1996.
 
-33
+34
 
 22
 
@@ -1475,7 +1512,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1996.
 Règles d'origine
 
 946.39
-Annexe 134
+Annexe 135
 (Art. 6)
 
 Liste des ouvraisons ou transformations à appliquer
@@ -1503,19 +1540,19 @@ selon l’art. 6, al. 1 (chap. 1–24 du Système Harmonisé) est valable.
 
 Lorsque plusieurs numéros de position sont regroupés dans la colonne 1 ou
 qu’un numéro de chapitre y est mentionné, et que les produits figurant dans
-la colonne 2 sont, en conséquence, désignés en termes généraux, la règle correspondante énoncée dans les colonnes 3 ou 4 s’applique à tous les produits
-qui, dans le cadre du système harmonisé, sont classés dans les différentes
-positions du chapitre concerné ou dans les positions qui y sont regroupées.
+la colonne 2 sont, en conséquence, désignés en termes généraux, la règle
+correspondante énoncée dans les colonnes 3 ou 4 s’applique à tous les produits qui, dans le cadre du système harmonisé, sont classés dans les différentes positions du chapitre concerné ou dans les positions qui y sont regroupées.
 
 2.3
 
 Lorsque la liste comporte différentes règles applicables à différents produits
-relevant d’une même position, chaque tiret comporte la désignation relative à
-la partie de la position faisant l’objet de la règle correspondante dans les colonnes 3 ou 4.
+relevant d’une même position, chaque tiret comporte la désignation relative
+à la partie de la position faisant l’objet de la règle correspondante dans les
+colonnes 3 ou 4.
 
-34
+35
 
-Nouvelle teneur selon le ch. II de l'O du 5 mars 2004 (RO 2004 1451).
+Nouvelle teneur selon le ch. II de l’O du 5 mars 2004 (RO 2004 1451).
 
 23
 
@@ -1538,10 +1575,9 @@ originaire et qui sont mis en oeuvre dans la fabrication d’autres produits
 s’appliquent, que ce caractère ait été acquis dans l’usine où ces produits sont
 mis en œuvre ou dans une autre usine du pays ou en Suisse.
 Exemple:
-Un moteur du no 8407, pour lequel la règle prévoit que la valeur des matières
-non originaires susceptibles d’être mises en oeuvre ne doit pas excéder 40 %
-du prix départ usine, est fabriqué à partir d’ébauches de forge en aciers alliés
-du no ex 7224.
+Un moteur du no 8407, pour lequel la règle prévoit que la valeur des matières non originaires susceptibles d’être mises en oeuvre ne doit pas excéder
+40 % du prix départ usine, est fabriqué à partir d’ébauches de forge en aciers
+alliés du no ex 7224.
 Si cette ébauche a été obtenue dans le pays ou en Suisse par forgeage d’un
 lingot non originaire, elle a déjà acquis le caractère de produit originaire en
 application de la règle prévue dans la liste pour les produits du no ex 7224.
@@ -1605,8 +1641,7 @@ est prévu que les seuls matériaux non originaires admis pour sa confection
 sont les fils; bien qu’on ne puisse pas obtenir normalement des non-tissés à
 partir de fils, il n’est pas admis que ce vêtement soit confectionné à partir de
 non-tissés non originaires. Dans de tels cas, la matière qu’il convient
-d’utiliser est celle située à l’état d’ouvraison qui est immédiatement antérieur
-aux fils, c’est-à-dire à l’état de fibres.
+d’utiliser est celle située à l’état d’ouvraison qui est immédiatement antérieur aux fils, c’est-à-dire à l’état de fibres.
 
 3.6
 
@@ -1620,7 +1655,8 @@ Note 4
 4.1
 
 L’expression «fibres naturelles», lorsqu’elle est utilisée dans la liste, se rapporte aux fibres autres que les fibres artificielles ou synthétiques et doit être
-limitée aux fibres dans tous les états où elles peuvent se trouver avant la filature, y compris les déchets, et, sauf dispositions contraires, elle couvre les
+limitée aux fibres dans tous les états où elles peuvent se trouver avant la
+filature, y compris les déchets, et, sauf dispositions contraires, elle couvre les
 fibres qui ont été cardées, peignées ou autrement travaillées pour la filature
 mais non filées.
 
@@ -1730,12 +1766,10 @@ Exemple:
 Un tissu de laine du no 5112 obtenu à partir de fils de laine du no 5107 et de
 fils de fibres synthétiques discontinues du no 5509 est un tissu mélangé.
 C’est pourquoi des fils synthétiques qui ne satisfont pas aux règles d’origine
-(qui exigent la fabrication à partir de matières chimiques ou de pâtes textiles)
-ou des fils de laine qui ne satisfont pas aux règles d’origine (qui exigent la
-fabrication à partir de fibres naturelles non cardées ni peignées ou autrement
-travaillées pour la filature) ou une combinaison de ces deux types de fils
-peuvent être utilisés à condition que leur poids total n’excède pas 10 % du
-poids du tissu.
+(qui exigent la fabrication à partir de matières chimiques ou de pâtes textiles) ou des fils de laine qui ne satisfont pas aux règles d’origine (qui exigent
+la fabrication à partir de fibres naturelles non cardées ni peignées ou autrement travaillées pour la filature) ou une combinaison de ces deux types de
+fils peuvent être utilisés à condition que leur poids total n’excède pas 10 %
+du poids du tissu.
 Exemple:
 Une surface textile touffetée du no 5802 obtenue à partir de fils de coton du
 no 5205 et d’un tissu de coton du no 5210 est considérée comme étant un
@@ -1810,7 +1844,7 @@ Note 7:
 Les «traitements spécifiques», au sens des nos ex 2707, 2713 à 2715,
 ex 2901, ex 2902 et ex 3403, sont les suivants:
 a) la distillation sous vide;
-b) la redistillation par un procédé de fractionnement très poussé35;
+b) la redistillation par un procédé de fractionnement très poussé36;
 c) le craquage;
 d) le reformage;
 e) l’extraction par solvants sélectifs;
@@ -1825,7 +1859,7 @@ i) l’isomérisation.
 
 Les «traitements spécifiques», au sens des nos 2710 à 2712, sont les suivants:
 a) la distillation sous vide;
-b) la redistillation par un procédé de fractionnement très poussé36;
+b) la redistillation par un procédé de fractionnement très poussé37;
 c) le craquage
 d) le reformage;
 e) l’extraction par solvants sélectifs;
@@ -1836,13 +1870,17 @@ g) la polymérisation;
 h) l’alkylation;
 i) l’isomérisation;
 k) la désulfuration, avec emploi d’hydrogène, uniquement en ce qui
-concerne les huiles lourdes relevant du n° ex 2710, conduisant à une réduction d’au moins 85 % de la teneur en soufre des produits traités (méthode ASTM D 1266-59 T);
+concerne les huiles lourdes relevant du n° ex 2710, conduisant à une
+réduction d’au moins 85 % de la teneur en soufre des produits traités
+(méthode ASTM D 1266-59 T);
 l) le déparaffinage par un procédé autre que la simple filtration, uniquement en ce qui concerne les produits relevant du no 2710;
 m) le traitement à l’hydrogène, autre que la désulfuration, uniquement en
 ce qui concerne les huiles lourdes relevant du no ex 2710, dans lequel
+l’hydrogène participe activement à une réaction chimique réalisée à une
+pression supérieure à 20 bars et à une température supérieure à 250 °C à
 
-35
 36
+37
 
 Voir note explicative complémentaire 4 b) du chapitre 27 de la nomenclature combinée.
 Voir note explicative complémentaire 4 b) du chapitre 27 de la nomenclature combinée.
@@ -1862,15 +1900,14 @@ p)
 
 30
 
-l’hydrogène participe activement à une réaction chimique réalisée à une
-pression supérieure à 20 bars et à une température supérieure à 250 °C à
 l’aide d’un catalyseur. Les traitements de finition à l’hydrogène
 d’huiles lubrifiantes relevant du no ex 2710 ayant notamment comme
 but d’améliorer la couleur ou la stabilité (par exemple hydrofinishing ou
 décoloration) ne sont, en revanche, pas considérés comme des traitements spécifiques;
 la distillation atmosphérique, uniquement en ce qui concerne les fuel
 oils relevant du no ex 2710, à condition que ces produits distillent en
-volume, y compris les pertes, moins de 30 % à 300 °C, d’après la méthode ASTM D 86;
+volume, y compris les pertes, moins de 30 % à 300 °C, d’après la
+méthode ASTM D 86;
 le traitement par l’effluve électrique à haute fréquence, uniquement en
 ce qui concerne les huiles lourdes autres que le gazole et les fuel oils du
 no ex 2710.
@@ -1925,7 +1962,7 @@ Fabrication dans laquelle
 toutes les câpres utilisées
 doivent être déjà originaires
 
-Fruits tropicaux37, non
+Fruits tropicaux38, non
 cuits ou cuits à l’eau ou à
 la vapeur, congelés,
 même additionnés de
@@ -1943,6 +1980,8 @@ Fruits, à l’exclusion des
 fruits à pépins, des fruits à
 noyau (entiers), des baies
 de cynorrhodon et de
+sureau séchés autres que
+ceux des nos 0801 à 0806;
 
 Fabrication dans laquelle
 les fruits utilisés doivent
@@ -1956,7 +1995,7 @@ ex 0812
 
 ex 0813
 
-37
+38
 
 ou (4)
 
@@ -1972,7 +2011,7 @@ Fabrication dans laquelle
 les fruits utilisés doivent
 être déjà originaires
 
-«Fruits tropicaux»: les akees, les annonacées (cachimans, chérimoles, coeurs de boeuf,
+«Fruits tropicaux»: les akees, les annonacées (cachimans, chérimoles, coeurs de bœuf,
 pommes-cannelles), les asimines, les avocats, les bilimbis, les canities, les caramboles,
 les champedères (Artcarpus champeden), les dourinas, les feijoas, les figues de Barbarie,
 les fruits à pain, les fruits du jaquier, les goyaves, les grenadilles (fruits de la passion),
@@ -2001,8 +2040,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-sureau séchés autres que
-ceux des nos 0801 à 0806;
 mélanges de fruits séchés
 ou de fruits à coques du
 présent chapitre
@@ -2085,6 +2122,8 @@ dégraissée
 
 1804
 
+1805
+
 32
 
 Fabrication à partir de
@@ -2094,6 +2133,10 @@ Beurre, graisse et huile de Fabrication à partir de
 cacao
 matières originaires du
 no 1801
+
+Poudre de cacao, sans
+
+Fabrication à partir de
 
 ou (4)
 
@@ -2114,17 +2157,11 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-1805
-
-Poudre de cacao, sans
 addition de sucre ou
 d’autres édulcorants
 
-Fabrication à partir de
 matières originaires du
 no 1801
-
-ex 1901
 
 Extraits de malt; préparations alimentaires de
 farines, semoules, amidons, fécules ou extraits
@@ -2167,18 +2204,13 @@ Toutefois, les sucres du
 no 1701 ne peuvent être
 utilisés.
 
+ex 1901
+
 ex 1903
 
 ex 1904
 
 ex 1905
-
-ex 2001
-
-Câpres en récipients
-n’excédant pas 5 kg et
-fruits préparés ou conservés au vinaigre ou à
-l’acide acétique
 
 ou (4)
 
@@ -2196,9 +2228,24 @@ Toutefois, les produits du
 chap. 11 ne peuvent être
 utilisés.
 
+ex 2001
+
+Câpres en récipients
+n’excédant pas 5 kg et
+fruits préparés ou conservés au vinaigre ou à
+l’acide acétique
+
 Fabrication à partir de
 produits originaires des
 chap. 7 et 8
+
+2002
+
+Tomates préparées ou
+conservées autrement
+
+Fabrication à partir de
+produits originaires du
 
 33
 
@@ -2219,10 +2266,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-2002
-
-Tomates préparées ou
-conservées autrement
 qu’au vinaigre ou à
 l’acide acétique
 Olives et asperges préparées ou conservées autrement qu’au vinaigre ou à
@@ -2233,7 +2276,7 @@ Olives et asperges préparées ou conservées autrement qu’au vinaigre ou à
 l’acide acétique, autres
 que les produits du
 no 2006, non congelées
-Fruits tropicaux38, et
+Fruits tropicaux39, et
 ananas, écorces de fruits
 tropicaux et d’ananas
 confits au sucre (égouttés,
@@ -2254,9 +2297,12 @@ ailleurs
 Jus de légumes et jus de
 fruits tropicaux38, de
 citron (pour usages
+techniques), d’ananas et
+de dattes, non fermentés,
+sans addition d’alcool,
+avec ou sans addition de
+sucre ou d’autres édulco-
 
-Fabrication à partir de
-produits originaires du
 chap. 7
 
 ex 2004
@@ -2271,7 +2317,7 @@ ex 2008
 
 ex 2009
 
-38
+39
 
 34
 
@@ -2300,7 +2346,7 @@ Fabrication à partir de
 produits originaires des
 chap. 7, 8 et 17
 
-«Fruits tropicaux»: les akees, les annonacées (cachimans, chérimoles, coeurs de boeuf,
+«Fruits tropicaux»: les akees, les annonacées (cachimans, chérimoles, coeurs de bœuf,
 pommes-cannelles), les asimines, les avocats, les bilimbis, les canities, les caramboles,
 les champedères (Artcarpus champeden), les dourinas, les feijoas, les figues de Barbarie,
 les fruits à pain, les fruits du jaquier, les goyaves, les grenadilles (fruits de la passion),
@@ -2329,11 +2375,7 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-techniques), d’ananas et
-de dattes, non fermentés,
-sans addition d’alcool,
-avec ou sans addition de
-sucre ou d’autres édulcorants
+rants
 ex 2103
 
 Préparations pour sauces
@@ -2376,6 +2418,8 @@ ciments; à l’exclusion de:
 ex 2504
 
 ex 2515
+
+ex 2516
 
 Fabrication à partir de
 pulpe de tomates dont la
@@ -2421,6 +2465,11 @@ ou rectangulaire, d’une
 épaisseur n’excédant pas
 25 cm
 
+Granite, porphyre, baDébitage, par sciage ou
+salte, grès et autres pierres autrement, de pierres
+(même si déjà sciées)
+de taille ou de construc-
+
 35
 
 946.39
@@ -2440,72 +2489,52 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 2516
-
-Granite, porphyre, basalte, grès et autres pierres
-de taille ou de construction, simplement débités,
-par sciage ou autrement,
-en blocs ou en plaques de
-forme carrée ou rectangulaire, d’une épaisseur
-n’excédant pas 25 cm
-Dolomie calcinée
-
-Débitage, par sciage ou
-autrement, de pierres
-(même si déjà sciées)
-d’une épaisseur excédant
-25 cm
-
 ex 2518
 ex 2519
 
 ex 2520
 
-Carbonate de magnésium
-naturel (magnésite) broyé
-et mis en récipients
-hermétiques et oxyde de
-magnésium, même pur, à
-l’exclusion de la magnésie électrofondue et de la
-magnésie calcinée à mort
-(frittée)
-Plâtres spécialement
-préparés pour l’art dentaire
+ex 2524
+ex 2525
+ex 2530
 
+tion, simplement débités, d’une épaisseur excédant
+par sciage ou autrement,
+25 cm
+en blocs ou en plaques de
+forme carrée ou rectangulaire, d’une épaisseur
+n’excédant pas 25 cm
+Dolomie calcinée
 Calcination de dolomie
 non calcinée
-Fabrication à partir de
-matières de toute position,
+Carbonate de magnésium Fabrication à partir de
+naturel (magnésite) broyé matières de toute position,
+et mis en récipients
 à l’exclusion des matières
+hermétiques et oxyde de
 de la même position que
-le produit. Toutefois, le
-carbonate de magnésium
-naturel (magnésite) peut
-être utilisé
+magnésium, même pur, à le produit. Toutefois, le
+l’exclusion de la magné- carbonate de magnésium
+sie électrofondue et de la naturel (magnésite) peut
+magnésie calcinée à mort être utilisé
+(frittée)
+Plâtres spécialement
 Fabrication dans laquelle
-la valeur de toutes les
+préparés pour l’art denla valeur de toutes les
+taire
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
+Fibres d’amiante
 Fabrication à partir de
 minerai d’amiante
 (concentré d’asbeste)
+Mica en poudre
 Moulage de mica ou de
 déchets de mica
-Calcination ou moulage
+Terres colorantes, calciCalcination ou moulage
+nées ou pulvérisées
 de terres colorantes
-
-ex 2524
-
-Fibres d’amiante
-
-ex 2525
-
-Mica en poudre
-
-ex 2530
-
-Terres colorantes, calcinées ou pulvérisées
 
 Chap. 26
 
@@ -2523,7 +2552,14 @@ ex Chap. 27
 Combustibles minéraux,
 huiles minérales et produits de leur distillation;
 matières bitumineuses;
-cires minérales; à l’exclusion des:
+cires minérales; à
+l’exclusion des:
+Huiles dans lesquelles les
+constituants aromatiques
+prédominent en poids par
+rapport aux constituants
+non aromatiques, similaires aux huiles minérales
+obtenues par distillation
 
 Fabrication à partir de
 matières de toute position,
@@ -2531,9 +2567,23 @@ matières de toute position,
 de la même position que
 le produit
 
+ex 2707
+
+40
+
 36
 
 ou (4)
+
+Opérations de raffinage
+et/ou un ou plusieurs
+traitements spécifiques40
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+
+Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 
 946.39
 
@@ -2552,14 +2602,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 2707
-
-Huiles dans lesquelles les
-constituants aromatiques
-prédominent en poids par
-rapport aux constituants
-non aromatiques, similaires aux huiles minérales
-obtenues par distillation
 de goudrons de houille de
 haute température, distillant plus de 65 % de leur
 volume jusqu’à 250 °C (y
@@ -2568,13 +2610,6 @@ d’essence de pétrole et de
 benzol), destinées à être
 utilisées comme carburants ou comme combustibles
 
-Opérations de raffinage
-et/ou un ou plusieurs
-traitements spécifiques39
-ou
-Autres opérations, dans
-lesquelles toutes les
-matières utilisées doivent
 être classées dans une
 position différente de
 celle du produit. Toutefois, des matières de la
@@ -2585,8 +2620,6 @@ leur valeur totale
 n’excède pas 50 % du
 prix départ usine du
 produit
-
-ex 2709
 
 Huiles brutes de minéraux
 bitumineux
@@ -2607,7 +2640,24 @@ Distillation pyrogénée des
 minéraux bitumineux
 Opérations de raffinage
 et/ou un ou plusieurs
-traitements spécifiques40
+traitements spécifiques41
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+être classées dans une
+position différente de
+celle du produit. Toutefois, des matières de la
+même position que le
+produit peuvent être
+utilisées, à condition que
+leur valeur totale
+n’excède pas 50 % du
+prix départ usine du
+produit
+Opérations de raffinage
+et/ou un ou plusieurs
+traitements spécifiques42
 ou
 Autres opérations, dans
 lesquelles toutes les
@@ -2623,14 +2673,18 @@ n’excède pas 50 % du
 prix départ usine du
 produit
 
+ex 2709
 2710
 
-39
-40
+2711
+
+41
+
+Gaz de pétrole et autres
+hydrocarbures gazeux
 
 ou (4)
 
-Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
 
 37
@@ -2652,18 +2706,71 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-2711
-
-Gaz de pétrole et autres
-hydrocarbures gazeux
-
 2712
+
+Vaseline; paraffine, cire
+de pétrole microcristalline, slack wax, ozokérite,
+cire de lignite, cire de
+tourbe, autres cires
+minérales et produits
+similaires obtenus par
+synthèse ou par d’autres
+procédés, même colorés
 
 2713
 
-41
+Coke de pétrole, bitume
+de pétrole et autres
+résidus des huiles de
+pétrole ou de minéraux
+bitumineux
+
+Opérations de raffinage
+et/ou un ou plusieurs
+traitements spécifiques43
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+être classées dans une
+position différente de
+celle du produit. Toutefois, des matières de la
+même position que le
+produit peuvent être
+utilisées, à condition que
+leur valeur totale
+n’excède pas 50 % du
+prix départ usine du
+produit
+Opérations de raffinage
+et/ou un ou plusieurs
+traitements spécifiques44
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+être classées dans une
+position différente de
+celle du produit. Toutefois, des matières de la
+même position que le
+produit peuvent être
+utilisées, à condition que
+leur valeur totale
+n’excède pas 50 % du
+prix départ usine du
+produit
+
+2714
+
+Bitumes et asphaltes,
+naturels; schistes et sables
+bitumineux; asphaltites et
+roches asphaltiques
+
 42
 43
+44
+45
 
 38
 
@@ -2671,61 +2778,15 @@ ou (4)
 
 Opérations de raffinage
 et/ou un ou plusieurs
-traitements spécifiques41
+traitements spécifiques45
 ou
 Autres opérations, dans
 lesquelles toutes les
 matières utilisées doivent
-être classées dans une
-position différente de
-celle du produit. Toutefois, des matières de la
-même position que le
-produit peuvent être
-utilisées, à condition que
-leur valeur totale
-n’excède pas 50 % du
-prix départ usine du
-produit
-Vaseline; paraffine, cire
-Opérations de raffinage
-de pétrole microcristalet/ou un ou plusieurs
-line, slack wax, ozokérite, traitements spécifiques42
-cire de lignite, cire de
-ou
-tourbe, autres cires
-Autres opérations, dans
-minérales et produits
-lesquelles toutes les
-similaires obtenus par
-matières utilisées doivent
-synthèse ou par d’autres
-être classées dans une
-procédés, même colorés
-position différente de
-celle du produit. Toutefois, des matières de la
-même position que le
-produit peuvent être
-utilisées, à condition que
-leur valeur totale
-n’excède pas 50 % du
-prix départ usine du
-produit
-Coke de pétrole, bitume
-Opérations de raffinage
-de pétrole et autres
-et/ou un ou plusieurs
-résidus des huiles de
-traitements spécifiques43
-pétrole ou de minéraux
-ou
-bitumineux
-Autres opérations, dans
-lesquelles toutes les
-matières utilisées doivent
-être classées dans une
-position différente de
+
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
 Les traitements spécifiques sont exposés dans la note introductive 7.2.
+Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 
 946.39
@@ -2745,32 +2806,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-2714
-
-2715
-
-44
-45
-
 ou (4)
 
-celle du produit. Toutefois, des matières de la
-même position que le
-produit peuvent être
-utilisées, à condition que
-leur valeur totale
-n’excède pas 50 % du
-prix départ usine du
-produit
-Bitumes et asphaltes,
-Opérations de raffinage
-naturels; schistes et sables et/ou un ou plusieurs
-bitumineux; asphaltites et traitements spécifiques44
-roches asphaltiques
-ou
-Autres opérations, dans
-lesquelles toutes les
-matières utilisées doivent
 être classées dans une
 position différente de
 celle du produit. Toutefois, des matières de la
@@ -2781,6 +2818,8 @@ leur valeur totale
 n’excède pas 50 % du
 prix départ usine du
 produit
+2715
+
 Mélanges bitumineux à
 base d’asphalte ou de
 bitume naturels, de
@@ -2791,7 +2830,7 @@ brai de goudron minéral
 
 Opérations de raffinage
 et/ou un ou plusieurs
-traitements spécifiques45
+traitements spécifiques46
 ou
 Autres opérations, dans
 lesquelles toutes les
@@ -2807,30 +2846,6 @@ n’excède pas 50 % du
 prix départ usine du
 produit
 
-Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
-Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
-
-39
-
-946.39
-
-Commerce extérieur
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ou (4)
-
 ex Chap. 28
 
 Produits chimiques
@@ -2840,14 +2855,6 @@ d’éléments radioactifs, de
 métaux des terres rares ou
 d’isotopes; à l’exclusion
 des:
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
 
 ex 2805
 
@@ -2876,7 +2883,50 @@ matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
 Fabrication à partir de
+
+46
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
+Fabrication dans
+
+Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
+
+39
+
+946.39
+
+Commerce extérieur
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ou (4)
+
 dioxyde de soufre
+
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
 
 ex 2833
 
@@ -2892,6 +2942,11 @@ Produits chimiques
 organiques; à l’exclusion
 des:
 
+ex 2901
+
+ex 2902
+47
+
 40
 
 Fabrication dans laquelle
@@ -2904,15 +2959,37 @@ tétraborate de disodium
 pentahydrate
 
 Fabrication à partir de
-matières de toute position, à
-l’exclusion des matières de la
-même position que le produit.
-Toutefois, des matières de la
-même position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 % du
-prix départ usine du produit
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, des
+matières de la même
+position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+Hydrocarbures acycliques Opérations de raffinage
+utilisés comme carburants et/ou un ou plusieurs
+ou comme combustibles
+traitements spécifiques47
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+être classées dans une
+position différente de
+celle du produit. Toutefois, des matières de la
+même position que le
+produit peuvent être
+utilisées, à condition que
+leur valeur totale
+n’excède pas 50 % du
+prix départ usine du
+produit
+Opérations de raffinage
+Cyclanes et cyclènes (à
 
 Fabrication dans
 laquelle la valeur de
@@ -2921,21 +2998,15 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
+Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 
 946.39
 
@@ -2954,37 +3025,17 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 2901
-
-Hydrocarbures acycliques Opérations de raffinage
-utilisés comme carburants et/ou un ou plusieurs
-ou comme combustibles
-traitements spécifiques46
-ou
-Autres opérations, dans
-lesquelles toutes les
-matières utilisées doivent
-être classées dans une
-position différente de
-celle du produit. Toutefois, des matières de la
-même position que le
-produit peuvent être
-utilisées, à condition que
-leur valeur totale
-n’excède pas 50 % du
-prix départ usine du
-produit
-Cyclanes et cyclènes (à
-Opérations de raffinage
-l’exclusion des azulènes), et/ou un ou plusieurs
+l’exclusion des azulènes),
 benzène, toluène et
-traitements spécifiques47
-ou
 xylènes, utilisés comme
-Autres opérations, dans
 carburants ou comme
-lesquelles toutes les
 combustibles
+
+et/ou un ou plusieurs
+traitements spécifiques48
+ou
+Autres opérations, dans
+lesquelles toutes les
 matières utilisées doivent
 être classées dans une
 position différente de
@@ -2996,10 +3047,8 @@ leur valeur totale
 n’excède pas 50 % du
 prix départ usine du
 produit
-Alcoolates métalliques
 Fabrication à partir de
-des alcools de la présente matières de toute position,
-position et de l’éthanol
+matières de toute position,
 y compris à partir des
 autres matières du
 no 2905. Toutefois, les
@@ -3010,13 +3059,46 @@ condition que leur valeur
 totale n’excède pas 20 %
 du prix départ usine du
 produit
-
-ex 2902
+Fabrication à partir de
+matières de toute position.
+Toutefois, la valeur de
+toutes les matières des
+nos 2915 et 2916 utilisées
+ne doit pas excéder 20 %
+du prix départ usine du
+produit
 
 ex 2905
 
-46
-47
+Alcoolates métalliques
+des alcools de la présente
+position et de l’éthanol
+
+2915
+
+Acides monocarboxyliques acycliques saturés et
+leurs anhydrides, halogénures, peroxydes et
+peroxyacides; leurs
+dérivés halogénés, sulfonés, nitrés ou nitrosés
+
+ex 2932
+
+Éthers internes et leurs
+dérivés halogénés, sulfonés, nitrés ou nitrosés
+
+48
+
+Fabrication à partir de
+matières de toute position.
+Toutefois, la valeur de
+toutes les matières du
+n° 2909 utilisées ne doit
+pas excéder 20 % du prix
+départ usine du produit
+Acétals cycliques et hémi- Fabrication à partir de
+matières de toute position
+acétals internes et leurs
+dérivés halogénés, sulfo-
 
 ou (4)
 
@@ -3028,7 +3110,25 @@ excéder 40 % du prix
 départ usine du
 produit
 
-Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+
 Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 
 41
@@ -3050,25 +3150,14 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-2915
+nés, nitrés ou nitrosés
 
-Acides monocarboxyliques acycliques saturés et
-leurs anhydrides, halogénures, peroxydes et
-peroxyacides; leurs
-dérivés halogénés, sulfonés, nitrés ou nitrosés
+2933
 
-ex 2932
+2934
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
-Fabrication dans
-laquelle la valeur de
-toutes les matières
+ex 2939
+
 utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
@@ -3082,8 +3171,7 @@ d’azote exclusivement
 Toutefois, la valeur de
 utilisées ne doit pas
 toutes les matières des
-os
-n 2932 et 2933 utilisées excéder 40 % du prix
+nos 2932 et 2933 utilisées excéder 40 % du prix
 ne doit pas excéder 20 % départ usine du
 du prix départ usine du
 produit
@@ -3113,39 +3201,24 @@ d’alcaloïdes
 pas excéder 50 % du prix
 départ usine du produit
 
-2933
-
-2934
-
-ex 2939
-
 ex Chap. 30
+
+Produits pharmaceutiques; à l’exclusion des:
+
+3002
+
+Sang humain; sang animal
+préparé en vue d’usages
+thérapeutiques, prophylactiques ou de diagnostic; antisérums, autres
+fractions du sang, produits
+immunologiques modifiés, même obtenus par
+voie biotechnologique;
+vaccins, toxines, cultures
+de micro-organismes
 
 42
 
-Fabrication à partir de
-matières de toute position.
-Toutefois, la valeur de
-toutes les matières des
-nos 2915 et 2916 utilisées
-ne doit pas excéder 20 %
-du prix départ usine du
-produit
-Éthers internes et leurs
-Fabrication à partir de
-dérivés halogénés, sulfo- matières de toute position.
-nés, nitrés ou nitrosés
-Toutefois, la valeur de
-toutes les matières du
-n° 2909 utilisées ne doit
-pas excéder 20 % du prix
-départ usine du produit
-Acétals cycliques et hémi- Fabrication à partir de
-acétals internes et leurs
-matières de toute position
-dérivés halogénés, sulfonés, nitrés ou nitrosés
-
-Produits pharmaceutiques; à l’exclusion des:
+ou (4)
 
 Fabrication à partir de
 matières de toute position,
@@ -3154,17 +3227,11 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-
-ou (4)
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 
 946.39
 
@@ -3183,24 +3250,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-3002
-
-Sang humain; sang animal
-préparé en vue d’usages
-thérapeutiques, prophylactiques ou de diagnostic; antisérums, autres
-fractions du sang, produits
-immunologiques modifiés, même obtenus par
-voie biotechnologique;
-vaccins, toxines, cultures
-de micro-organismes (à
-l’exclusion des levures) et
-produits similaires:
+(à l’exclusion des levures)
+et produits similaires:
 – Produits composés de
 deux ou plusieurs
 constituants qui ont été
@@ -3227,17 +3278,19 @@ totale n’excède pas 20 %
 du prix départ usine du
 produit
 
+ou (4)
+
 Fabrication à partir de
 matières de toute position,
 y compris à partir des
 autres matières du
 no 3002. Toutefois, les
 matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 – Sang animal préparé Fabrication à partir de
 en vue d’usages thé- matières de toute position,
 rapeutiques ou pro- y compris à partir des
@@ -3245,11 +3298,33 @@ phylactiques
 autres matières du
 no 3002. Toutefois, les
 matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+
+– Constituants du
+sang à l’exclusion
+des antisérums, de
+l’hémoglobine, globulines du sang et
+des sérumglobulines
+
+– Hémoglobine, globulines du sang et
+
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3002. Toutefois, les
+matières visées ci-contre
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+Fabrication à partir de
+matières de toute position,
 
 43
 
@@ -3270,13 +3345,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– Constituants du
-sang à l’exclusion
-des antisérums, de
-l’hémoglobine, globulines du sang et
-des sérumglobulines
-
-– Hémoglobine, globulines du sang et
 des sérumglobulines
 
 – autres
@@ -3294,39 +3362,26 @@ d’amicacin du no 2941
 
 44
 
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3002. Toutefois, les
-matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
 y compris à partir des
 autres matières du
 no°3002. Toutefois, les
 matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 Fabrication à partir de
 matières de toute position,
 y compris à partir des
 autres matières du
 no 3002. Toutefois, les
 matières visées ci-contre
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 
 Fabrication à partir de
 matières de toute position,
@@ -3343,7 +3398,17 @@ produit
 Fabrication:
 – à partir de matières de
 toute position, à
-l’exclusion des matiè-
+l’exclusion des matières de la même position que le produit.
+Toutefois, des matières
+des nos 3003 ou 3004
+peuvent être utilisées, à
+condition que leur
+valeur totale n’excède
+pas 20 % du prix départ usine du produit,
+et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
 
 ou (4)
 
@@ -3370,17 +3435,6 @@ Déchets pharmaceutiques
 visés à la note 4 k) du
 présent chapitre
 
-res de la même position que le produit.
-Toutefois, des matières
-des nos 3003 ou 3004
-peuvent être utilisées, à
-condition que leur
-valeur totale n’excède
-pas 20 % du prix départ usine du produit,
-et
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 L’origine du produit dans
@@ -3396,18 +3450,18 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 Engrais minéraux ou
 Fabrication:
 chimiques contenant deux – à partir de matières de
 ou trois des éléments
-toute position, à
-fertilisants: azote, phosl’exclusion des matièphore et potassium; autres
-res de la même posiengrais; produits du
+toute position,
+fertilisants: azote, phosà l’exclusion des maphore et potassium; autres
+tières de la même posiengrais; produits du
 tion que le produit.
 présent chapitre présentés
 Toutefois, des matières
@@ -3415,24 +3469,54 @@ soit en tablettes ou formes
 de la même position
 similaires, soit en embalque le produit peuvent
 lages d’un poids brut
-être utilisées, à condin’excédant pas 10 kg, à
-tion que leur valeur
+être utilisées,
+n’excédant pas 10 kg, à
+à condition que leur
 l’exclusion de:
-totale n’excède pas
+valeur totale n’excède
 – nitrate de sodium
-20 % du prix départ
-usine du produit, et
+pas 20 % du prix départ usine du produit,
 – cyanamide calcique
-– dans laquelle la valeur
+et
 – sulfate de potassium
-de toutes les matières
+– dans laquelle la valeur
 – sulfate de magnésium
-utilisées ne doit pas
+de toutes les matières
 et de potassium
+utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 
 ex 3105
+
+ex Chap. 32
+
+Extraits tannants ou
+tinctoriaux; tanins et leurs
+dérivés; pigments et
+autres matières colorantes; peintures et vernis;
+mastics; encres; à
+l’exclusion des:
+
+ex 3201
+
+Tanins et leurs sels,
+éthers, esters et autres
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, des
+matières de la même
+position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+Fabrication à partir
+d’extraits tannants
 
 ou (4)
 
@@ -3451,6 +3535,17 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
 
 45
 
@@ -3471,78 +3566,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-ex Chap. 32
-
-Extraits tannants ou
-tinctoriaux; tanins et leurs
-dérivés; pigments et
-autres matières colorantes; peintures et vernis;
-mastics; encres; à
-l’exclusion des:
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
-
-ex 3201
-
-Tanins et leurs sels,
-éthers, esters et autres
 dérivés
 
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, des
-matières de la même
-position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Fabrication à partir
-d’extraits tannants
 d’origine végétale
 
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, des
-matières de la même
-position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
-
-3205
-
-ex Chap. 33
-
-48
-
-46
-
-Fabrication dans
-laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
@@ -3558,15 +3585,30 @@ utilisées ne doit pas
 à base de laques coloran- des nos 3203, 3204 et
 3205. Toutefois, des
 excéder 40 % du prix
-tes48
-matières du n° 3205
+tes49
+matières du no 3205
 départ usine du
-peuvent être utilisées, à
+peuvent être utilisées,
 produit
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+
+3205
+
+ex Chap. 33
+
+3301
+
+49
+
+50
+
+46
+
+ou (4)
+
 Huiles essentielles et
 résinoïdes; produits de
 parfumerie ou de toilette
@@ -3574,10 +3616,61 @@ préparés et préparations
 cosmétiques; à l’exclusion
 des:
 
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, des
+matières de la même
+position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+Huiles essentielles (déter- Fabrication à partir des
+matières de toute position,
+pénées ou non),
+y compris à partir des
+y compris celles dites
+matières reprises dans un
+«concrètes» ou «absolues»; résinoïdes; oléoré- autre «groupe»50 de la
+présente position. Toutesines d’extraction; solutions concentrées d’huiles fois, les matières du
+même groupe que le
+essentielles dans les
+graisses, les huiles fixes, produit peuvent être
+utilisées, à condition que
+les cires ou matières
+leur valeur totale
+analogues, obtenues par
+enfleurage ou macération; n’excède pas 20 % du
+sous-produits terpéniques prix départ usine du
+résiduaires de la déterpé- produit
+nation des huiles essentielles; eaux distillées
+aromatiques et solutions
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
 La note 3 du chap. 32 précise qu’il s’agit des préparations à base de matières colorantes
 des types utilisés pour colorer toute matière ou bien destinées à entrer comme ingrédients
 dans la fabrication de préparations colorantes, à condition qu’elles ne soient pas classées
 dans une autre position du chap. 32.
+On entend par groupe, toute partie du libellé de la présente position reprise entre deux
+points-virgules.
 
 946.39
 
@@ -3598,34 +3691,32 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-3301
-
-Huiles essentielles (déterpénées ou non), y compris
-celles dites «concrètes»
-ou «absolues»; résinoïdes;
-oléorésines d’extraction;
-solutions concentrées
-d’huiles essentielles dans
-les graisses, les huiles
-fixes, les cires ou matières
-analogues, obtenues par
-enfleurage ou macération;
-sous-produits terpéniques
-résiduaires de la déterpénation des huiles essentielles; eaux distillées
-aromatiques et solutions
-aqueuses d’huiles essentielles
-
-Fabrication à partir des
+Fabrication à partir de
 matières de toute position,
-y compris à partir des
-matières reprises dans un
-autre «groupe»49 de la
-présente position. Toutefois, les matières du
-même groupe que le
-produit peuvent être
-utilisées, à condition que
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, des
+matières de la même
+position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+Opérations de raffinage
+et/ou un ou plusieurs
+traitements spécifiques51
+ou
+Autres opérations, dans
+lesquelles toutes les
+matières utilisées doivent
+être classées dans une
+position différente de
+celle du produit. Toutefois, des matières de la
+même position que le
+produit peuvent être utilisées, à condition que
 leur valeur totale
-n’excède pas 20 % du
+n’excède pas 50 % du
 prix départ usine du
 produit
 
@@ -3637,7 +3728,12 @@ excéder 40 % du prix
 départ usine du
 produit
 
+aqueuses d’huiles essentielles
 ex Chap. 34
+
+ex 3403
+
+3404
 
 Savons, agents de surface
 organiques, préparations
@@ -3654,6 +3750,17 @@ de 70 % d’huiles de
 pétrole ou d’huiles obtenues à partir de minéraux
 bitumineux
 
+Cires artificielles et cires
+préparées:
+– à base de paraffines, de
+cires de pétrole ou de
+minéraux bitumineux,
+de résidus paraffineux
+
+– autres
+
+51
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -3661,41 +3768,17 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-Opérations de raffinage
-et/ou un ou plusieurs
-traitements spécifiques50
-ou
-Autres opérations, dans
-lesquelles toutes les
-matières utilisées doivent
-être classées dans une
-position différente de
-celle du produit. Toutefois, des matières de la
-même position que le
-produit peuvent être utilisées, à condition que
-leur valeur totale n’excède pas 50 % du prix
-départ usine du produit
-
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+50 % du prix départ usine
+de produit
+Fabrication à partir de
 Fabrication dans
-laquelle la valeur de
+matières de toute position, laquelle la valeur de
+à l’exclusion des:
 toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
 
-ex 3403
-
-49
-50
-
-On entend par groupe, toute partie du libellé de la présente position reprise entre deux
-points-virgules.
 Les traitements spécifiques sont exposés dans les notes introductives 7.1 et 7.3.
 
 47
@@ -3717,49 +3800,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-3404
+ou (4)
 
-Cires artificielles et cires
-préparées:
-– à base de paraffines, de
-cires de pétrole ou de
-minéraux bitumineux,
-de résidus paraffineux
-
-– autres
-
-ex Chap. 35
-
-Matières albuminoïdes;
-produits à base d’amidons
-ou de fécules modifiés;
-colles, enzymes; à
-l’exclusion des:
-
-3505
-
-Dextrine et autres amidons et fécules modifiés
-(les amidons et fécules
-pré-gélatinisés ou estérifiés, par exemple); colles
-à base d’amidons ou de
-
-48
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, des
-matières de la même
-position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 50 %
-du prix départ usine de
-produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des:
 – huiles hydrogénées
 ayant le caractère des
 cires du no 1516,
@@ -3769,11 +3811,17 @@ caractère des cires du
 no 3823,
 – matières du no 3404
 Ces matières peuvent
-toutefois être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
+toutefois être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
 produit
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -3781,13 +3829,11 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-
-ou (4)
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 
 Fabrication dans
 laquelle la valeur de
@@ -3797,6 +3843,31 @@ excéder 40 % du prix
 départ usine du
 produit
 
+ex Chap. 35
+
+Matières albuminoïdes;
+produits à base d’amidons
+ou de fécules modifiés;
+colles, enzymes;
+à l’exclusion des:
+
+3505
+
+Dextrine et autres amidons et fécules modifiés
+(les amidons et fécules
+pré-gélatinisés ou estérifiés, par exemple); colles
+à base d’amidons
+
+ou de fécules, de dextrine
+ou d’autres amidons ou
+fécules modifiés:
+– Éthers et esters
+d’amidons ou de fécules
+
+– autres
+
+48
+
 Fabrication dans
 laquelle la valeur de
 toutes les matières
@@ -3804,6 +3875,17 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
+Fabrication dans
+Fabrication à partir de
+matières de toute position, laquelle la valeur de
+à l’exclusion des matières toutes les matières
+utilisées ne doit pas
+du no 1108
+Fabrication à partir de
+matières de toute position,
+y compris à partir des
+autres matières du
+no 3505
 
 946.39
 
@@ -3822,48 +3904,22 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-fécules, de dextrine ou
-d’autres amidons ou
-fécules modifiés:
-– Éthers et esters
-d’amidons ou de fécules
-
-– autres
-
 ou (4)
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Fabrication dans
-Fabrication à partir de
-matières de toute position, laquelle la valeur de
-à l’exclusion des matières toutes les matières
-utilisées ne doit pas
-du no 1108
-excéder 40 % du prix
-départ usine du
-produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 3505
-
 ex 3507
 
 Enzymes préparées, non
 dénommées ni comprises
 ailleurs
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
 
 Chap. 36
 
@@ -3880,11 +3936,11 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 
 Fabrication dans
 laquelle la valeur de
@@ -3907,11 +3963,11 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
 
 Fabrication dans
 laquelle la valeur de
@@ -3927,6 +3983,29 @@ Plaques et films plans,
 photographiques, sensibilisés, non impressionnés,
 en autres matières que le
 papier, le carton ou les
+textiles; films photographiques plans à développement et tirage instantanés, sensibilisés, non
+impressionnés, même en
+chargeurs:
+– Films couleur pour
+appareils photographiques à développement
+instantané, en chargeurs
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+des nos 3701 et 3702.
+Toutefois, des matières du
+no 3702 peuvent être
+utilisées, à condition que
+leur valeur totale
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
 
 49
 
@@ -3947,13 +4026,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-textiles; films photographiques plans à développement et tirage instantanés, sensibilisés, non
-impressionnés, même en
-chargeurs:
-– Films couleur pour
-appareils photographiques à développement
-instantané, en chargeurs
-
 – autres
 
 3702
@@ -3961,6 +4033,8 @@ instantané, en chargeurs
 3704
 
 ex Chap. 38
+
+ex 3801
 
 50
 
@@ -3978,23 +4052,8 @@ papiers, cartons et textiles, photographiques,
 impressionnés mais non
 développés
 
-Produits divers des
-industries chimiques; à
-l’exclusion des:
-
 ou (4)
 
-Fabrication dans
-Fabrication à partir de
-matières de toute position, laquelle la valeur de
-à l’exclusion des matières toutes les matières
-utilisées ne doit pas
-des nos 3701 et 3702.
-Toutefois, des matières du excéder 40 % du prix
-no 3702 peuvent être
-départ usine du
-utilisées, à condition que produit
-leur valeur totale
 n’excède pas 30 % du
 prix départ usine du
 produit
@@ -4006,8 +4065,7 @@ utilisées ne doit pas
 des nos 3701 et 3702.
 Toutefois, des matières des excéder 40 % du prix
 nos 3701 et 3702 peuvent départ usine du
-être utilisées, à condition
-produit
+être utilisées, à condition produit
 que leur valeur totale
 n’excède pas 20 % du prix
 départ usine du produit
@@ -4041,6 +4099,23 @@ de la même position que
 le produit. Toutefois, des
 matières de la même
 position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+20 % du prix départ usine
+du produit
+– Graphite colloïdal en
+Fabrication dans laquelle
+suspension dans l’huile la valeur de toutes les
+et graphite semimatières utilisées ne doit
+colloïdal; pâtes carbo- pas excéder 50 % du prix
+nées pour électrodes
+départ usine du produit
+Fabrication dans laquelle
+– Graphite en pâte
+la valeur de toutes les
+consistant en un mélange de graphite dans matières du no 3403
+une proportion de plus utilisées ne doit pas
 
 Fabrication dans
 laquelle la valeur de
@@ -4049,6 +4124,15 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
+
+Produits divers des
+industries chimiques; à
+l’exclusion des:
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
 
 946.39
 
@@ -4067,50 +4151,57 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 3801
-
+de 30 % en poids, et
+d’huiles minérales
 ex 3803
+
+Tall oil raffiné
 
 ex 3805
 
+Essence de papeterie au
+sulfate, épurée
+
 ex 3806
+
+Gommes esters
 
 ex 3807
 
+Poix noire (brai ou poix
+de goudron végétal)
+
 3808
+
+Insecticides, antirongeurs,
+fongicides, herbicides,
+inhibiteurs de germination
+et régulateurs de croissance pour plantes,
+désinfectants et produits
+similaires, présentés dans
+des formes ou emballages
+de vente au détail ou
+à l’état de préparations ou
+sous forme d’articles tels
+que rubans, mèches et
+bougies soufrés et papier
+tue-mouches
+Agents d’apprêt ou de
+finissage, accélérateurs de
+teinture ou de fixation de
+matières colorantes et
+autres produits et prépara-
+
+3809
 
 ou (4)
 
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 20 %
-du prix départ usine du
-produit
-– Graphite colloïdal en
-Fabrication dans laquelle
-suspension dans l’huile la valeur de toutes les
-et graphite semimatières utilisées ne doit
-colloïdal; pâtes carbo- pas excéder 50 % du prix
-nées pour électrodes
-départ usine du produit
-– Graphite en pâte
-Fabrication dans laquelle
-consistant en un méla valeur de toutes les
-lange de graphite dans matières du n° 3403
-une proportion de plus utilisées ne doit pas
-de 30 % en poids, et
 excéder 20 % du prix
-d’huiles minérales
 départ usine du produit
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Tall oil raffiné
 Raffinage du tall oil brut Fabrication dans
 laquelle la valeur de
 toutes les matières
@@ -4118,10 +4209,8 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Essence de papeterie au
 Épuration comportant la
 Fabrication dans
-sulfate, épurée
 distillation ou le raffinage laquelle la valeur de
 d’essence de papeterie au toutes les matières
 sulfate, brute
@@ -4129,7 +4218,6 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Gommes esters
 Fabrication à partir
 Fabrication dans
 d’acides résiniques
@@ -4139,10 +4227,8 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Poix noire (brai ou poix
 Distillation de goudron
 Fabrication dans
-de goudron végétal)
 de bois
 laquelle la valeur de
 toutes les matières
@@ -4150,15 +4236,18 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du
 produit
-Insecticides, antirongeurs, Fabrication dans laquelle
-fongicides, herbicides,
+
+Fabrication dans laquelle
 la valeur de toutes les
-inhibiteurs de germination matières utilisées ne doit
-et régulateurs de croispas excéder 50 % du prix
-sance pour plantes,
+matières utilisées ne doit
+pas excéder 50 % du prix
 départ usine des produits
-désinfectants et produits
-similaires, présentés dans
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine des produits
 
 51
 
@@ -4179,26 +4268,15 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-3809
-
 3810
 
 3811
 
+3812
+
 52
 
-des formes ou emballages
-de vente au détail ou à
-l’état de préparations ou
-sous forme d’articles tels
-que rubans, mèches et
-bougies soufrés et papier
-tue-mouches
-Agents d’apprêt ou de
-finissage, accélérateurs de
-teinture ou de fixation de
-matières colorantes et
-autres produits et préparations (parements préparés
+tions (parements préparés
 et préparations pour le
 mordançage, par exemple) des types utilisés
 dans l’industrie textile,
@@ -4212,8 +4290,9 @@ décapage des métaux;
 flux à souder ou à braser
 et autres préparations
 auxiliaires pour le soudage ou le brasage des
-métaux; pâtes et poudres à
-souder ou à braser composées de métal et
+métaux; pâtes et poudres
+à souder ou à braser
+composées de métal et
 d’autres produits; préparations des types utilisés
 pour l’enrobage ou le
 fourrage des électrodes ou
@@ -4223,22 +4302,22 @@ d’oxydation, additifs
 peptisants, améliorants de
 viscosité, additifs anticorrosifs et autres additifs
 préparés, pour huiles
-minérales (y compris
-l’essence) ou pour autres
-liquides utilisés aux
-mêmes fins que les huiles
-minérales:
+minérales
+(y compris l’essence) ou
+pour autres liquides
+utilisés aux mêmes fins
+que les huiles minérales:
 – Additifs préparés pour
 lubrifiants contenant
 des huiles de pétrole ou
-des huiles obtenues à
-partir de minéraux bi-
+des huiles obtenues
+à partir de minéraux
+bitumineux
+– autres
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine des produits
+Préparations dites «accélérateurs de vulcanisation»; plastifiants composites pour caoutchouc ou
+matières plastiques, non
+dénommés ni compris
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -4251,6 +4330,17 @@ la valeur de toutes les
 matières du no 3811
 utilisées ne doit pas
 excéder 50 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
 
 ou (4)
 
@@ -4271,23 +4361,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-tumineux
-– autres
-
-départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-
-3812
-
 3813
 
 3814
@@ -4298,9 +4371,12 @@ départ usine du produit
 
 3820
 
-Préparations dites «accélérateurs de vulcanisation»; plastifiants composites pour caoutchouc ou
-matières plastiques, non
-dénommés ni compris
+3822
+
+3823
+
+ou (4)
+
 ailleurs; préparations
 antioxydantes et autres
 stabilisateurs composites
@@ -4310,8 +4386,6 @@ Compositions et charges
 pour appareils extincteurs;
 grenades et bombes
 extinctrices
-
-ou (4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -4360,6 +4434,19 @@ dégivrage
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
+Réactifs de diagnostic ou Fabrication dans laquelle
+la valeur de toutes les
+de laboratoire sur tout
+matières utilisées ne doit
+support et réactifs de
+pas excéder 50 % du prix
+diagnostic ou de laboratoire préparés, même pré- départ usine du produit
+sentés sur un support, autres que ceux des nos 3002
+ou 3006; matériaux de
+référence certifiés
+Acides gras monocarboxyliques industriels;
+huiles acides de raffinage;
+alcool gras industriels:
 
 53
 
@@ -4380,27 +4467,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-3822
-
-Réactifs de diagnostic ou
-de laboratoire sur tout
-support et réactifs de
-diagnostic ou de laboratoire préparés, même présentés sur un support, autres que ceux des nos 3002
-ou 3006; matériaux de
-référence certifiés
-Acides gras monocarboxyliques industriels;
-huiles acides de raffinage;
-alcool gras industriels:
 – Acides gras monocarboxyliques industriels;
 huiles acides de raffinage
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-
-3823
 
 3824
 
@@ -4436,18 +4504,26 @@ de produits résineux matières de la même
 naturels
 position que le produit
 – Acides naphténipeuvent être utilisées, à
-ques, leurs sels
-condition que leur valeur
-insolubles dans
-totale n’excède pas 20 %
-l’eau et leurs esters du prix départ usine du
+ques, leurs sels inso- condition que leur valeur
+lubles dans l’eau et totale n’excède pas 20 %
+leurs esters
+du prix départ usine du
 produit
 – Sorbitol autre que
-celui du no 2905
+o
+celui du n 2905
 – Sulfonates de pétrole, à l’exclusion
 des sulfonates de
 pétrole de métaux
-alcalins, d’ammo-
+alcalins, d’ammonium ou d’éthanolamines; acides sulfoniques d’huiles de
+minéraux bitumineux, thiophénés, et
+leurs sels
+– Échangeurs d’ions
+– Compositions absorbantes pour parfaire le vide dans les
+tubes ou valves
+électriques
+– Oxydes de fer
+alcalinisés pour
 
 ou (4)
 
@@ -4478,15 +4554,6 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-nium ou d’éthanolamines; acides sulfoniques d’huiles de
-minéraux bitumineux, thiophénés, et
-leurs sels
-– Échangeurs d’ions
-– Compositions absorbantes pour parfaire le vide dans les
-tubes ou valves
-électriques
-– Oxydes de fer
-alcalinisés pour
 l’épuration des gaz
 – Eaux ammoniacales
 et crude ammoniac
@@ -4504,23 +4571,52 @@ anions
 – Pâtes à base de gélatine pour reproductions graphiques,
 même sur un support en papier ou en
 matières textiles
+
 – autres
+
+3901 à 3915
+
+52
+
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
-3901 à 3915
 
 Matières plastiques sous
 formes primaires; déchets,
 rognures et débris de
-matières plastiques; à
-l’exclusion des produits
+matières plastiques;
+à l’exclusion des produits
 des nos ex 3907 et 3912
 pour lesquels les règles
 applicables sont exposées
 ci-après:
+– Produits
+Fabrication dans laquelle:
+d’homopolymérisation – la valeur de toutes les
+d’addition dans lesmatières utilisées ne
+quels la part d’un modoit pas excéder 50 %
+nomère représente plus
+du prix départ usine du
+de 99 % en poids de la
+produit, et
+teneur totale du poly– dans la limite indiquée
+mère
+ci-dessus, la valeur de
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
+Pour les produits qui sont constitués de matières classées, d’une part, dans les positions
+nos 3901 à 3906 et, d’autre part, dans les positions nos 3907 à 3911, la présente
+disposition s’applique uniquement à la catégorie des produits qui prédomine en poids.
 
 55
 
@@ -4541,30 +4637,20 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– Produits
-Fabrication dans laquelle:
-d’homopolymérisation – la valeur de toutes les
-d’addition dans lesmatières utilisées ne
-quels la part d’un modoit pas excéder 50 %
-nomère représente plus
-du prix départ usine du
-de 99 % en poids de la
-produit, et
-teneur totale du poly– dans la limite indiquée
-mère
-ci-dessus, la valeur de
+– autres
+
 toutes les matières du
 chap. 39 utilisées ne
 doit pas excéder 20 %
 du prix départ usine du
-produit51
-– autres
+produit52
 Fabrication dans laquelle
 la valeur de toutes les
 matières du chap. 39
 utilisées ne doit pas
 excéder 20 % du prix
-départ usine du produit52
+départ usine du produit53
+
 ex 3907
 
 – Copolymères obtenus à
@@ -4575,35 +4661,16 @@ copolymères acrylonitrile-butadiène-styrène
 
 – Polyester
 
-51
-
-52
+3912
 
 53
 
+54
+
 56
 
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, des
-matières de la même
-position que le produit
-peuvent être utilisées, à
-condition que leur valeur
-totale n’excède pas 50 %
-du prix départ usine du
-produit53
-Fabrication dans laquelle
-la valeur de toutes les
-matières du chap. 39
-utilisées ne doit pas
-excéder 20 % du prix
-départ usine du produit
-et/ou fabrication à partir
-de polycarbonate de
-tétrabromo(bisphénol A)
+Cellulose et ses dérivés
+chimiques, non dénommés ni compris ailleurs,
 
 ou (4)
 
@@ -4615,17 +4682,31 @@ excéder 25 % du prix
 départ usine du
 produit
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, des
+matières de la même
+position que le produit
+peuvent être utilisées,
+à condition que leur
+valeur totale n’excède pas
+50 % du prix départ usine
+du produit54
+Fabrication dans laquelle
+la valeur de toutes les
+matières du chap. 39
 utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
+excéder 20 % du prix
+départ usine du produit
+et/ou fabrication à partir
+de polycarbonate de
+tétrabromo(bisphénol A)
+Fabrication dans laquelle
+la valeur de toutes les
+matières de la même
 
-Pour les produits qui sont constitués de matières classées, d’une part, dans les positions
-nos 3901 à 3906 et, d’autre part, dans les positions nos 3907 à 3911, la présente
-disposition s’applique uniquement à la catégorie des produits qui prédomine en poids.
 Pour les produits qui sont constitués de matières classées, d’une part, dans les positions
 nos 3901 à 3906 et, d’autre part, dans les positions nos 3907 à 3911, la présente
 disposition s’applique uniquement à la catégorie des produits qui prédomine en poids.
@@ -4649,15 +4730,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-3912
-
-Cellulose et ses dérivés
-chimiques, non dénommés ni compris ailleurs,
 sous formes primaires
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières de la même
 position que le produit
 utilisées ne doit pas
 excéder 20 % du prix
@@ -4677,20 +4751,6 @@ une forme autre que
 carrée ou rectangulaire;
 autres produits travaillés autrement qu’en
 surface
-– autres:
-– Produits d’ homopolymérisation
-d’addition dans lesquels la part d’un
-monomère représente plus de 99 %
-en poids de la teneur
-totale du polymère
-
-– autres
-
-54
-
-55
-
-ou (4)
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -4699,33 +4759,40 @@ utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans laquelle:
+– autres:
+– Produits d’ homoFabrication dans laquelle:
+polymérisation
 – la valeur de toutes les
-matières utilisées ne
+d’addition dans lesmatières utilisées ne
+quels la part d’un
 doit pas excéder 50 %
-du prix départ usine du
+monomère reprédu prix départ usine du
+sente plus de 99 %
 produit, et
+en poids de la teneur
 – dans la limite indiquée
+totale du polymère
 ci-dessus, la valeur de
 toutes les matières du
 chap. 39 utilisées ne
 doit pas excéder 20 %
 du prix départ usine du
-produit54
+produit55
+– autres
 Fabrication dans laquelle
 la valeur de toutes les
 matières du chap. 39
 utilisées ne doit pas
 excéder 20 % du prix
-départ usine du produit55
+départ usine du produit56
+ex 3916 et
+55
+
+56
+
+Profilés et tubes
+
+ou (4)
 
 Fabrication dans
 laquelle la valeur de
@@ -4741,6 +4808,16 @@ toutes les matières
 utilisées ne doit pas
 excéder 25 % du prix
 départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+Fabrication dans laquelle: Fabrication dans
 
 Pour les produits qui sont constitués de matières classées, d’une part, dans les positions
 nos 3901 à 3906 et, d’autre part, dans les positions nos 3907 à 3911, la présente
@@ -4768,22 +4845,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 3916 et
 ex 3917
 
-Profilés et tubes
-
-ex 3920
-
-ex 3921
-
-3922 à 3926
-
-56
-
-58
-
-Fabrication dans laquelle:
 – la valeur de toutes les
 matières utilisées ne
 doit pas excéder 50 %
@@ -4819,42 +4882,63 @@ Fabrication à partir de
 matières plastiques
 bandes hautement transparentes en polyester
 d’une épaisseur inférieure
-à 23 microns56
+à 23 microns57
+
+ex 3920
+
+ex 3921
+
+3922 à 3926
+
 Ouvrages en matières
 plastiques
-
-ou (4)
-
-produit
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
 
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
+
+ex Chap. 40
+
+Caoutchouc et ouvrages
+en caoutchouc;
+à l’exclusion des.
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+57
+
+58
+
+ou (4)
+
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
 
 Les bandes suivantes sont considérées comme hautement transparentes: bandes dont le
 trouble optique – mesuré selon ASTM-D 1003-16 par le néphélomètre de Gardner
@@ -4877,24 +4961,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex Chap. 40
-
-Caoutchouc et ouvrages
-en caoutchouc;
-à l’exclusion des.
-
 ex 4001
-4005
 
-4012
-
-ex 4017
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
 Plaques de crêpe de
 Laminage de feuilles de
 caoutchouc pour semelles crêpe de caoutchouc
@@ -4903,10 +4971,9 @@ Caoutchouc mélangé, non Fabrication dans laquelle
 vulcanisé, sous formes
 la valeur de toutes les
 primaires ou en plaques,
-matières utilisées, à
+matières utilisées,
 feuilles ou bandes
-l’exclusion du caoutchouc
-naturel, ne doit pas
+à l’exclusion du caoutchouc naturel, ne doit pas
 excéder 50 % du prix
 départ usine du produit
 Pneumatiques rechapés ou
@@ -4919,21 +4986,23 @@ ques ou de bandages
 creux), rechapés en
 (pleins ou creux) usagés
 caoutchouc
+
+4005
+
+4012
+
 – autres
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-des nos 4011 et 4012
+
+ex 4017
+
 Ouvrages en caoutchouc
-Fabrication à partir de
 durci
-caoutchouc durci
 
 ex Chap. 41
 
 Peaux (autres que les
-pelleteries) et cuirs; à
-l’exclusion des:
+pelleteries) et cuirs;
+à l’exclusion des:
 
 ex 4102
 
@@ -4947,12 +5016,22 @@ préparés
 
 4104 à 4106
 
-ou (4)
-
 4107, 4112 et Cuirs préparés après
 4113
 tannage ou après dessèchement et cuirs et peaux
+parcheminés, épilés, et
+cuirs préparés après
+tannage et cuirs et peaux
+parcheminés, d’animaux
 
+ou (4)
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+des nos 4011 et 4012
+Fabrication à partir de
+caoutchouc durci
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -4971,6 +5050,7 @@ le produit
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
+des positions 4104 à 4113
 
 59
 
@@ -4991,23 +5071,16 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-parcheminés, épilés, et
-cuirs préparés après
-tannage et cuirs et peaux
-parcheminés, d’animaux
+ex 4114
+
 dépourvus de poils, même
 refendus, autres que ceux
 du n° 4114
 Cuirs et peaux vernis ou
-plaqués; cuirs et peaux
-métallisés
-
-des positions 4104 à 4113
-
-ex 4114
-
 Fabrication à partir des
+plaqués; cuirs et peaux
 cuirs ou des peaux des
+métallisés
 nos 4104 à 4106, 4107,
 4112 ou 4113, à condition
 que leur valeur totale
@@ -5067,12 +5140,17 @@ no 4302
 ex Chap. 44
 
 Bois, charbon de bois et
-ouvrages en bois; à
-l’exclusion des:
+ouvrages en bois;
+à l’exclusion des:
 
 ex 4403
 
 Bois simplement équarris
+
+ex 4407
+
+Bois sciés ou dédossés
+longitudinalement,
 
 60
 
@@ -5084,6 +5162,8 @@ le produit
 Fabrication à partir de
 bois bruts, même écorcés
 ou simplement dégrossis
+Rabotage, ponçage ou
+collage par assemblage en
 
 ou (4)
 
@@ -5104,10 +5184,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 4407
-
-Bois sciés ou dédossés
-longitudinalement,
 tranchés ou déroulés,
 d’une épaisseur excédant
 6 mm, rabotés, poncés ou
@@ -5127,18 +5203,7 @@ d’une épaisseur
 n’excédant pas 6 mm,
 rabotés, poncés ou collés
 par assemblage en bout
-Bois, profilés, tout au
-long d’une ou de plusieurs
-rives, faces ou bouts,
-même rabotés, poncés ou
-collés par assemblage en
-bout:
-– Poncés ou collés par
-assemblage en bout
-– Baguettes et moulures
 
-Rabotage, ponçage ou
-collage par assemblage en
 bout
 
 ex 4408
@@ -5154,21 +5219,6 @@ ex 4416
 
 ex 4418
 
-Baguettes et moulures en
-bois pour meubles,
-cadres, décors intérieurs,
-conduites électriques et
-similaires
-Caisses, caissettes,
-cageots, cylindres et
-emballages similaires, en
-bois
-Futailles, cuves, baquets
-et autres ouvrages de
-tonnellerie et leurs parties,
-en bois
-– Ouvrages de menuiserie et pièces de charpente pour construction, en bois
-
 ou (4)
 
 Assemblage bord à bord,
@@ -5176,25 +5226,43 @@ rabotage, ponçage ou
 collage par assemblage en
 bout
 
+Bois, profilés, tout au
+long d’une ou de plusieurs
+rives, faces ou bouts,
+même rabotés, poncés ou
+collés par assemblage en
+bout:
+– Poncés ou collés par
 Ponçage ou collage par
 assemblage en bout
-Transformation sous
+assemblage en bout
+– Baguettes et moulures Transformation sous
 forme de baguettes ou de
 moulures
-Transformation sous
+Baguettes et moulures en Transformation sous
+bois pour meubles,
 formes de baguettes ou de
-moulures
+cadres, décors intérieurs, moulures
+conduites électriques et
+similaires
+Caisses, caissettes,
 Fabrication à partir de
+cageots, cylindres et
 planches non coupées à
-dimension
+emballages similaires, en dimension
+bois
+Futailles, cuves, baquets
 Fabrication à partir de
+et autres ouvrages de
 merrains, même sciés sur
-les deux faces principales,
+tonnellerie et leurs parties, les deux faces principales,
+en bois
 mais non autrement
 travaillés
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
+– Ouvrages de menuise- Fabrication à partir de
+rie et pièces de charmatières de toute position,
+pente pour construcà l’exclusion des matières
+tion, en bois
 de la même position que
 le produit. Toutefois, des
 
@@ -5242,18 +5310,9 @@ ex Chap. 45
 Liège et ouvrages en
 liège; à l’exclusion des:
 
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
 4503
 
 Ouvrages en liège naturel
-
-Fabrication à partir du
-liège du no 4501
 
 Chap. 46
 
@@ -5269,10 +5328,9 @@ le produit
 Chap. 47
 
 Pâtes de bois ou d’autres
-matières fibreuses
-cellulosiques; papier ou
-carton à recycler (déchets
-et rebuts)
+matières fibreuses cellulosiques; papier ou carton à
+recycler (déchets et
+rebuts)
 
 Fabrication à partir de
 matières de toute position,
@@ -5293,14 +5351,6 @@ quadrillés
 
 4816
 
-Papiers carbone, papiers
-dits «autocopiants» et
-autres papiers pour
-duplication ou reports
-(autres que ceux du
-no 4809), stencils complets et plaques offset, en
-papier, même conditionnés en boîte
-
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
@@ -5315,7 +5365,26 @@ matières servant à la
 fabrication du papier du
 chap. 47
 
+Papiers carbone, papiers
+dits «autocopiants» et
+autres papiers pour
+duplication ou reports
+(autres que ceux du
+no 4809), stencils complets et plaques offset, en
+papier, même conditionnés en boîte
+Enveloppes, cartes-lettres, Fabrication:
+
+4817
+
 62
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+Fabrication à partir du
+liège du no 4501
 
 ou (4)
 
@@ -5336,9 +5405,22 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-4817
+ex 4818
 
-Enveloppes, cartes-lettres, Fabrication:
+ex 4819
+
+ex 4820
+
+ex 4823
+
+ex Chap. 49
+
+4909
+
+4910
+
+ou (4)
+
 cartes postales non
 – à partir de matières de
 illustrées et cartes pour
@@ -5347,7 +5429,8 @@ correspondance, en papier
 l’exclusion des matièou carton; boîtes, pochetres de la même posites et présentations
 tion que le produit, et
 similaires, en papier ou
-– dans laquelle la valeur
+–
+dans laquelle la valeur
 carton, renfermant un
 de toutes les matières
 assortiment d’articles de
@@ -5389,19 +5472,6 @@ fabrication du papier du
 cellulose découpés à
 chap. 47
 format
-
-ex 4818
-
-ex 4819
-
-ex 4820
-
-ex 4823
-
-ex Chap. 49
-
-4909
-
 Produits de l’édition, de la
 presse ou des autres
 industries graphiques;
@@ -5414,8 +5484,7 @@ imprimées comportant des
 voeux ou des messages
 personnels, même illustrées, avec ou sans enveloppes, garnitures ou
 applications
-
-ou (4)
+Calendriers de tous
 
 Fabrication à partir de
 matières de toute position,
@@ -5446,11 +5515,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-4910
+ou (4)
 
-Calendriers de tous
-genres, imprimés, y
-compris les blocs de
+genres, imprimés,
+y compris les blocs de
 calendrier à effeuiller:
 – Calendriers dits «perFabrication:
 pétuels» ou calendriers – à partir de matières de
@@ -5469,7 +5537,6 @@ Fabrication à partir de
 matières de toute position,
 à l’exclusion des nos 4909
 et 4911
-
 ex Chap. 50
 
 Soie; à l’exclusion des:
@@ -5483,11 +5550,11 @@ cardés ou peignés
 5004 à ex 5006 Fils de soie et fils de
 déchets de soie
 
-57
+5007
+
+58
 
 64
-
-ou (4)
 
 Fabrication à partir de
 matières de toute position,
@@ -5497,7 +5564,7 @@ le produit
 Cardage ou peignage de
 déchets de soie
 
-Fabrication à partir57:
+Fabrication à partir58:
 – de soie grège ou de
 déchets de soie, cardée
 ou peignée ou autrement travaillée pour la
@@ -5508,6 +5575,9 @@ travaillées pour la filature,
 ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
+
+Tissus de soie ou de
+déchets de soie:
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5529,28 +5599,13 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5007
-
-Tissus de soie ou de
-déchets de soie:
 – Incorporant des fils de
 caoutchouc
 – autres
 
-ex Chap. 51
-
-58
-59
-
-Laine, poils fins ou
-grossiers; fils et tissus de
-crin; à l’exclusion des:
-
-ou (4)
-
 Fabrication à partir de fils
-simples58
-Fabrication à partir59:
+simples59
+Fabrication à partir60:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -5575,12 +5630,36 @@ non imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+
+ex Chap. 51
+
+Laine, poils fins ou
+grossiers; fils et tissus de
+crin; à l’exclusion des:
+
+5106 à 5110
+
+Fils de laine, de poils fins
+ou grossiers ou de crin
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
+Fabrication à partir61:
+– de soie grège ou de
+déchets de soie, cardée
+ou peignée ou autrement travaillée pour la
 
+59
+60
+61
+
+ou (4)
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -5605,15 +5684,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5106 à 5110
+ou (4)
 
-Fils de laine, de poils fins
-ou grossiers ou de crin
-
-Fabrication à partir60:
-– de soie grège ou de
-déchets de soie, cardée
-ou peignée ou autrement travaillée pour la
 filature,
 – de fibres naturelles non
 cardées ni peignées ou
@@ -5623,7 +5695,6 @@ pour la filature,
 ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
-
 5111 à 5113
 
 Tissus de laine, de poils
@@ -5631,19 +5702,18 @@ fins ou grossiers ou de
 crin:
 – Incorporant des fils de
 caoutchouc
+
 – autres
 
-60
-61
 62
+63
 
 66
 
-ou (4)
-
 Fabrication à partir de fils
-simples61
-Fabrication à partir62:
+simples62
+
+Fabrication à partir63:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -5659,10 +5729,11 @@ d’au moins deux opérations de préparation ou de
 finissage (telles que
 lavage, blanchiment,
 mercerisage, thermofixation, lainage, calandrage,
-opération de rétrécisse-
+opération de rétrécissement, fini permanent,
+décatissage, imprégnation, stoppage et épincetage), à condition que la
+valeur des tissus non
+imprimés utilisés
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -5687,10 +5758,6 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-ment, fini permanent,
-décatissage, imprégnation, stoppage et épincetage), à condition que la
-valeur des tissus non
-imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
@@ -5709,16 +5776,16 @@ Tissus de coton:
 caoutchouc
 – autres
 
-63
 64
 65
+66
 
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
-Fabrication à partir63:
+Fabrication à partir64:
 – de soie grège ou
 déchets de soie, cardée
 ou peignée ou autrement travaillée pour la
@@ -5732,14 +5799,20 @@ ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
 Fabrication à partir de fils
-simples64
-Fabrication à partir65:
+simples65
+Fabrication à partir66:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
 ou artificielles discontinues non cardées
 ni peignées ou autrement travaillées pour la
 filature,
+– de matières chimiques
+ou de pâtes textiles, ou
+– de papier
+ou
+Impression accompagnée
+d’au moins deux opéra-
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -5769,12 +5842,7 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-– de matières chimiques
-ou de pâtes textiles, ou
-– de papier
-ou
-Impression accompagnée
-d’au moins deux opérations de préparation ou de
+tions de préparation ou de
 finissage (telles que
 lavage, blanchiment,
 mercerisage, thermofixage, lainage, calandrage, opération de
@@ -5787,6 +5855,7 @@ non imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+
 ex Chap. 53
 
 Autres fibres textiles
@@ -5799,7 +5868,17 @@ l’exclusion des:
 Fils d’autres fibres textiles végétales; fils de
 papier
 
-66
+5309 à 5311
+
+Tissus d’autres fibres
+textiles végétales; tissus
+de fils de papier:
+– Incorporant des fils de
+caoutchouc
+– autres
+
+67
+68
 
 68
 
@@ -5808,7 +5887,7 @@ matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
-Fabrication à partir66:
+Fabrication à partir67:
 – de soie grège ou de
 déchets de soie, cardée
 ou peignée ou autrement travaillée pour la
@@ -5822,6 +5901,12 @@ ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
 
+Fabrication à partir de fils
+simples68
+Fabrication à partir69:
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
@@ -5842,26 +5927,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5309 à 5311
-
-Tissus d’autres fibres
-textiles végétales; tissus
-de fils de papier:
-– Incorporant des fils de
-caoutchouc
-– autres
-
-5401 à 5406
-
-67
-68
-69
-
 ou (4)
 
-Fabrication à partir de fils
-simples67
-Fabrication à partir68:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -5886,16 +5953,26 @@ non imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+5401 à 5406
 
-Fils, monofilaments et fils Fabrication à partir69:
+69
+70
+
+Fils, monofilaments et fils Fabrication à partir70:
 de filaments synthétiques – de soie grège ou de
 ou artificiels
 déchets de soie, cardée
 ou peignée ou autrement travaillée pour la
 filature,
+– de fibres naturelles non
+cardées ni peignées ou
+autrement travaillées
+pour la filature,
+– de matières chimiques
+ou de pâtes textiles, ou
+– de matières servant à la
+fabrication du papier
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -5920,30 +5997,15 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-– de fibres naturelles non
-cardées ni peignées ou
-autrement travaillées
-pour la filature,
-– de matières chimiques
-ou de pâtes textiles, ou
-– de matières servant à la
-fabrication du papier
 5407 et 5408
-
-70
-71
-
-70
 
 Tissus de fils de filaments
 synthétiques ou artificiels:
 – Incorporant des fils de Fabrication à partir de fils
 caoutchouc
-simples70
+simples71
 – autres
-Fabrication à partir71:
+Fabrication à partir72:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -5968,28 +6030,6 @@ non imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
-
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-
-946.39
-
-Règles d'origine
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
 
 5501 à 5507
 
@@ -6000,13 +6040,49 @@ artificielles discontinues
 
 Fils et fils à coudre
 
+71
+72
+73
+
+70
+
+ou (4)
+
 Fabrication à partir de
 matières chimiques ou de
 pâtes textiles
-Fabrication à partir72:
+Fabrication à partir73:
 – de soie grège ou de
 déchets de soie, cardée
-ou peignée ou autrement travaillée pour la
+ou peignée ou autre-
+
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+
+946.39
+
+Règles d'origine
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ou (4)
+
+ment travaillée pour la
 filature,
 – de fibres naturelles non
 cardées ni peignées ou
@@ -6016,24 +6092,22 @@ pour la filature,
 ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
-
 5512 à 5516
 
 Tissus de fibres synthétiques ou artificielles
 discontinues
 – Incorporant des fils de
 caoutchouc
+
 – autres
 
-72
-73
 74
-
-ou (4)
+75
 
 Fabrication à partir de fils
-simples73
-Fabrication à partir74:
+simples74
+
+Fabrication à partir75:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -6046,10 +6120,12 @@ ou de pâtes textiles, ou
 ou
 Impression accompagnée
 d’au moins deux opérations de préparation ou de
-finissage (telles que lavage, blanchiment, merceri-
+finissage (telles que lavage, blanchiment, mercerisage, thermofixage, lainage, calandrage, opération de rétrécissement,
+fini permanent, décatissage, imprégnation,
+stoppage et épincetage), à
+condition que la valeur
+des tissus non imprimés
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -6076,22 +6152,9 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-sage, thermofixage, lainage, calandrage, opération de rétrécissement,
-fini permanent, décatissage, imprégnation,
-stoppage et épincetage), à
-condition que la valeur
-des tissus non imprimés
 utilisés n’excède pas
 47,5 % du prix départ
 usine du produit
-Fabrication à partir75:
-– de fils de coco,
-– de fibres naturelles,
-– de matières chimiques
-ou de pâtes textiles, ou
-– de matières servant à la
-fabrication du papier
-
 ex Chap. 56
 
 Ouates, feutres et non
@@ -6104,8 +6167,25 @@ l’exclusion des:
 Feutres, même imprégnés,
 enduits, recouverts ou
 stratifiés:
-- Feutres aiguilletés
+
+– Feutres aiguilletés
+
+– autres
+
+76
+77
+
+72
+
 Fabrication à partir76:
+– de fils de coco,
+– de fibres naturelles,
+– de matières chimiques
+ou de pâtes textiles, ou
+– de matières servant à la
+fabrication du papier
+
+Fabrication à partir77:
 – de fibres naturelles, ou
 – de matières chimiques
 ou de pâtes textiles
@@ -6126,11 +6206,11 @@ peuvent être utilisés, à
 condition que leur valeur
 totale n’excède pas 40 %
 du prix départ usine du
-
-75
-76
-
-72
+produit
+Fabrication à partir78:
+– de fibres naturelles,
+– de fibres artificielles
+discontinues obtenues
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -6154,26 +6234,21 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– autres
+ou (4)
 
+à partir de caséine, ou
+– de matières chimiques
+ou de pâtes textiles
 5604
 
 5605
 
-77
+5606
+
 78
 79
-
-ou (4)
-
-produit
-Fabrication à partir77:
-– de fibres naturelles,
-– de fibres artificielles
-discontinues obtenues
-à partir de caséine, ou
-– de matières chimiques
-ou de pâtes textiles
+80
+81
 
 Fils et cordes de caoutchouc, recouverts de
 textiles; fils textiles,
@@ -6189,7 +6264,7 @@ caoutchouc, recouverts ou de cordes de caoutde textiles
 chouc, non recouverts de
 matières textiles
 – autres
-Fabrication à partir78:
+Fabrication à partir79:
 – de fibres naturelles non
 cardées ni peignées ou
 autrement travaillées
@@ -6199,7 +6274,7 @@ ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
 Filés métalliques et fils
-Fabrication à partir79:
+Fabrication à partir80:
 métallisés, même guipés, – de fibres naturelles,
 constitués par des fils
 – de fibres synthétiques
@@ -6214,6 +6289,15 @@ de poudres, ou recouverts
 de métal
 – de matières chimiques
 ou de pâtes textiles, ou
+– de matières servant à la
+fabrication du papier
+Fabrication à partir81:
+Fils guipés, lames et
+formes similaires des
+– de fibres naturelles,
+nos 5404 ou 5405 guipées,
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
@@ -6240,43 +6324,36 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– de matières servant à la
-fabrication du papier
-Fils guipés, lames et
-Fabrication à partir80:
-formes similaires des
-– de fibres naturelles,
-nos 5404 ou 5405 guipées,
-– de fibres synthétiques
 autres que ceux du
-ou artificielles disno 5605 et autres que les
-continues non cardées
+no 5605 et autres que les
 fils de crin guipés; fils de
-ni peignées ou autrechenille; fils dits «de
-ment travaillées pour la
+chenille; fils dits «de
 chaînette»
+
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
 filature,
 – de matières chimiques
 ou de pâtes textiles, ou
 – de matières servant à la
 fabrication du papier
 
-5606
-
 Chap. 57
-
-80
-81
-
-74
-
-ou (4)
 
 Tapis et autres revêtements de sol en matières
 textiles:
 – En feutre aiguilleté
 
-Fabrication à partir81:
+– En autres feutres
+
+82
+
+74
+
+ou (4)
+
+Fabrication à partir82:
 – de fibres naturelles, ou
 – de matières chimiques
 ou de pâtes textiles
@@ -6298,9 +6375,14 @@ condition que leur valeur
 totale n’excède pas 40 %
 du prix départ usine du
 produit
+Toutefois, le tissu de jute
+peut être utilisé en tant
+que support
+Fabrication à partir83:
+– de fibres naturelles,
+non cardées ni peignées ou autrement
+travaillées pour la filature, ou
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
@@ -6321,34 +6403,19 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-– En autres feutres
-
 – autres
-
-ex Chap. 58
-
-82
-83
-84
-85
 
 ou (4)
 
-Toutefois, le tissu de jute
-peut être utilisé en tant
-que support
-Fabrication à partir82:
-– de fibres naturelles,
-non cardées ni peignées ou autrement
-travaillées pour la filature, ou
 – de matières chimiques
 ou de pâtes textiles
-Fabrication à partir83:
+Fabrication à partir84:
 – de fils de coco ou de
 jute,
 – de fils de filaments
 synthétiques ou artificiels,
 – de fibres naturelles, ou
+
 – de fibres synthétiques
 ou artificielles discontinues non cardées
 ni peignées ou autrement travaillées pour la
@@ -6356,15 +6423,26 @@ filature.
 Toutefois, le tissu de jute
 peut être utilisé en tant
 que support
+ex Chap. 58
 
 Tissus spéciaux: surfaces
 textiles touffetées; dentelles; tapisseries; passementeries; broderies; à l’exclusion des:
 – Incorporant des fils de Fabrication à partir de fils
 caoutchouc
-simples84
+simples85
 – autres
-Fabrication à partir85:
+Fabrication à partir86:
 – de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
+filature, ou
+– de matières chimiques
+
+83
+84
+85
+86
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -6400,6 +6478,8 @@ originaires conférant le caractère de produit originaire
 
 5901
 
+5902
+
 76
 
 Tapisseries tissées à la
@@ -6418,12 +6498,14 @@ de matières amylacées,
 des types utilisés pour la
 reliure, le cartonnage, la
 gainerie ou usages similaires; toiles à calquer ou
+transparentes pour le
+dessin; toiles préparées
+pour la peinture; bougran
+et tissus similaires raidis
+des types utilisés pour la
+chapellerie
+Nappes tramées pour
 
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature, ou
-– de matières chimiques
 ou de pâtes textiles
 ou
 Impression accompagnée
@@ -6448,8 +6530,8 @@ le produit
 
 Fabrication:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -6476,21 +6558,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5902
-
-5903
-
-5904
-
-86
-
-transparentes pour le
-dessin; toiles préparées
-pour la peinture; bougran
-et tissus similaires raidis
-des types utilisés pour la
-chapellerie
-Nappes tramées pour
 pneumatiques obtenues à
 partir de fils à haute
 ténacité de nylon ou
@@ -6500,6 +6567,14 @@ viscose:
 – Contenant 90 % ou
 moins en poids de matières textiles
 – autres
+
+5903
+
+5904
+
+5905
+
+87
 
 ou (4)
 
@@ -6530,12 +6605,20 @@ prix départ usine du
 produit
 Linoléums, même décou- Fabrication à partir de
 pés; revêtements de sol
-fils86
+fils87
 consistant en un enduit ou
 un recouvrement appliqué
 sur un support textile,
 même découpés
-
+Revêtements muraux en
+matières textiles:
+– Imprégnés, enduits ou Fabrication à partir de fils
+recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec
+du caoutchouc, de la
+matière plastique ou
+d’autres matières
+– Autres
+Fabrication à partir88:
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 
@@ -6558,17 +6641,8 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5905
+ou (4)
 
-Revêtements muraux en
-matières textiles:
-– Imprégnés, enduits ou Fabrication à partir de fils
-recouverts de caoutchouc, de matière plastique ou d’autres matières, ou stratifiés avec
-du caoutchouc, de la
-matière plastique ou
-d’autres matières
-– Autres
-Fabrication à partir87:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -6578,6 +6652,7 @@ filature, ou
 – de matières chimiques
 ou de pâtes textiles
 ou
+
 Impression accompagnée
 d’au moins deux opérations de préparation ou de
 finissage (telles que
@@ -6592,20 +6667,28 @@ non imprimés utilisés
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+5906
+
 Tissus caoutchoutés,
 autres que ceux du
 no 5902:
 – En bonneterie
-Fabrication à partir88:
 
-5906
-
-87
+– En tissus obtenus à
 88
+89
 
 78
 
-ou (4)
+Fabrication à partir89:
+– de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
+filature, ou
+– de matières chimiques
+ou de pâtes textiles
+Fabrication à partir de
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -6629,11 +6712,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-5907
-
-5908
-
-– En tissus obtenus à
 partir de fils de filaments synthétiques,
 contenant plus de 90 %
 en poids de matières
@@ -6645,17 +6723,15 @@ toiles peintes pour décors
 de théâtres, fonds d’atelier
 ou usages analogues
 
-ou (4)
-
-– de fibres naturelles,
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature, ou
-– de matières chimiques
-ou de pâtes textiles
-Fabrication à partir de
 matières chimiques
+
+5907
+
+5908
+
+5909 à 5911
+
+ou (4)
 
 Fabrication à partir de fils
 Fabrication à partir de fils
@@ -6691,6 +6767,14 @@ tricotées
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
+de la même position que
+le produit
+Produits et articles textiles
+pour usages techniques:
+– Disques et couronnes à Fabrication à partir de fils
+polir, autres qu’en feu- ou de déchets de tissus ou
+de chiffons du no 6310
+tre, du no 5911
 
 79
 
@@ -6711,23 +6795,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-de la même position que
-le produit
-5909 à 5911
-
-89
-90
-91
-92
-
-80
-
-Produits et articles textiles
-pour usages techniques:
-– Disques et couronnes à
-polir, autres qu’en feutre, du no 5911
 – Tissus feutrés ou non,
 des types communément utilisés sur les
 machines à papier ou
@@ -6738,31 +6805,41 @@ tubulaires ou sans fin,
 chaînes et/ou à trames
 multiples du no 5911
 
-Fabrication à partir de fils
-ou de déchets de tissus ou
-de chiffons du no 6310
-Fabrication à partir89:
+Fabrication à partir90:
 – de fils de coco,
 – des matières suivantes:
-– fils de polytétrafluoro-éthylène90,
+– fils de polytétrafluoro-éthylène91,
 – fils de polyamide,
 retors et enduits,
 imprégnés ou couverts de résine phénolique,
+
+ou (4)
+
 – fils de polyamide
 aromatique obtenu
 par polycondensation de m-phénylènediamine et
 d’acide isophtalique,
-– monofils en polytétrafluoroéthylène91,
+– monofils en polytétrafluoroéthylène92,
 – fils de fibres textiles
 synthétiques en
 poly(p-phénylènetéréphtalamide),
 – fils de fibres de
 verre, enduits de résine phénoplaste et
-guipés de fils acryliques92,
+guipés de fils acryliques93,
 – monofilaments de
 copolyester d’un polyester, d’une résine
 d’acide téréphtalique, de 1,4-cyclohexanediéthanol et
-d’acide isophtali-
+d’acide isophtalique,
+– de fibres naturelles,
+– de fibres synthétiques ou artificielles
+discontinues non
+cardées ni peignées
+90
+91
+92
+93
+
+80
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
@@ -6792,15 +6869,12 @@ originaires conférant le caractère de produit originaire
 
 – Autres
 
-que,
-– de fibres naturelles,
-– de fibres synthétiques ou artificielles
-discontinues non
-cardées ni peignées
+ou (4)
+
 ou autrement travaillées pour la filature, ou
 – de matières chimiques ou de pâtes
 textiles
-Fabrication à partir93:
+Fabrication à partir94:
 – de fils de coco,
 – de fibres naturelles,
 – de fibres synthétiques
@@ -6809,7 +6883,7 @@ ni peignées ou autrement travaillées pour la
 filature, ou
 – de matières chimiques
 ou de pâtes textiles
-Fabrication à partir94:
+Fabrication à partir95:
 – de fibres naturelles,
 – de fibres synthétiques
 ou artificielles discontinues non cardées
@@ -6828,21 +6902,28 @@ Vêtements et accessoires
 du vêtement, en bonneterie:
 – Obtenus par assemFabrication à partir de
 blage par couture ou
-fils95, 96
+fils96, 97
 autrement de deux ou
 plusieurs pièces de
 bonneterie qui ont été
 découpées en forme ou
+obtenues directement
+en forme
+– autres
+Fabrication à partir98:
 
-93
 94
-
-ou (4)
+95
+96
+97
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+Voir note introductive 6.
 
 81
 
@@ -6863,10 +6944,15 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-obtenues directement
-en forme
-– autres
+ou (4)
 
+– de fibres naturelles,
+– de fibres synthétiques
+ou artificielles discontinues non cardées
+ni peignées ou autrement travaillées pour la
+filature, ou
+– de matières chimiques
+ou de pâtes textiles
 ex Chap. 62
 
 ex 6202,
@@ -6874,21 +6960,6 @@ ex 6204,
 ex 6206,
 ex 6209 et
 ex 6211
-
-ex 6210 et
-ex 6216
-
-95
-96
-97
-98
-99
-100
-101
-102
-103
-
-82
 
 Vêtements et accessoires
 du vêtement, autres qu’en
@@ -6900,45 +6971,57 @@ accessoires confectionnés
 du vêtement pour bébés,
 brodés
 
-Équipements antifeu en
-tissus recouverts d’une
-feuille de polyester
-aluminisée
-
-ou (4)
-
-Fabrication à partir97:
-– de fibres naturelles,
-– de fibres synthétiques
-ou artificielles discontinues non cardées
-ni peignées ou autrement travaillées pour la
-filature, ou
-– de matières chimiques
-ou de pâtes textiles
 Fabrication à partir de
-fils98, 99
+fils99, 100
 Fabrication à partir de
-fils100
+fils101
 ou
 Fabrication à partir de
 tissus non brodés dont la
 valeur n’excède pas 40 %
 du prix départ usine du
-produit101
+produit102
 Fabrication à partir de
-fils102
+fils103
 ou
 Fabrication à partir de
 tissus non recouverts dont
 la valeur n’excède pas
 40 % du prix départ usine
-du produit103
+du produit104
+
+ex 6210 et
+ex 6216
+
+Équipements antifeu en
+tissus recouverts d’une
+feuille de polyester
+aluminisée
+
+6213 et 6214
+
+Mouchoirs, pochettes,
+châles, écharpes, foulards,
+cache-nez, cache-col,
+mantilles, voiles et
+voilettes et articles similaires:
+– Brodés
+Fabrication à partir de fils
+simples écrus105, 106
+
+98
+99
+100
+101
+102
+103
+104
+105
+
+82
 
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
@@ -6946,6 +7029,8 @@ Voir note introductive 6.
 Voir note introductive 6.
 Voir note introductive 6.
 Voir note introductive 6.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 946.39
 
@@ -6964,25 +7049,20 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-6213 et 6214
+– autres
 
-Mouchoirs, pochettes,
-châles, écharpes, foulards,
-cache-nez, cache-col,
-mantilles, voiles et
-voilettes et articles similaires:
-– Brodés
-Fabrication à partir de fils
-simples écrus104, 105
+6217
+
+ou (4)
+
 ou
 Fabrication à partir de
 tissus non brodés dont la
 valeur n’excède pas 40 %
 du prix départ usine du
-produit106
-– autres
+produit107
 Fabrication à partir de fils
-simples écrus107, 108
+simples écrus108, 109
 ou
 Confection suivie par une
 impression accompagnée
@@ -7000,25 +7080,32 @@ nos 6213 et 6214 utilisées
 n’excède pas 47,5 % du
 prix départ usine du
 produit
+
 Autres accessoires
 confectionnés du vêtement; parties de vêtements ou d’accessoires du
+vêtement, autres que
+celles du no 6212:
+– Brodés
+Fabrication à partir de
+fils110
+ou
+Fabrication à partir de
+tissus non brodés dont la
+valeur n’excède pas 40 %
+du prix départ usine du
+produit111
 
-6217
-
-ou (4)
-
-104
-
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-Voir note introductive 6.
-Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-108 Voir note introductive 6.
-105
 106
 107
+108
+
+Voir note introductive 6.
+Voir note introductive 6.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
+109 Voir note introductive 6.
+110 Voir note introductive 6.
+111 Voir note introductive 6.
 
 83
 
@@ -7039,20 +7126,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-vêtement, autres que
-celles du no 6212:
-– Brodés
+ou (4)
 
-Fabrication à partir de
-fils109
-ou
-Fabrication à partir de
-tissus non brodés dont la
-valeur n’excède pas 40 %
-du prix départ usine du
-produit110
 – Équipements antifeu en Fabrication à partir de
-tissus recouverts d’une fils111
+tissus recouverts d’une fils112
 feuille de polyester
 ou
 aluminisée
@@ -7060,7 +7137,7 @@ Fabrication à partir de
 tissus non recouverts dont
 la valeur n’excède pas
 40 % du prix départ usine
-du produit112
+du produit113
 – Triplures pour cols et
 Fabrication:
 poignets, découpées
@@ -7074,7 +7151,7 @@ utilisées n’excède pas
 usine du produit
 - Autres
 Fabrication à partir de
-fils113
+fils114
 ex Chap. 63
 
 Autres articles textiles
@@ -7085,20 +7162,27 @@ confectionnés; assortiments; friperie et chiffons; à l’exclusion des:
 Couvertures, linge de lit,
 etc.; vitrages, etc.; autres
 articles d’ameublement:
+– En feutre, en non-tissés Fabrication à partir115:
+– de fibres naturelles, ou
+– de matières chimiques
+ou de pâtes textiles
+– autres:
+– Brodés
+Fabrication à partir de fils
+simples écrus116, 117
+ou
+Fabrication à partir de
+tissus (autres qu’en
+bonneterie) non brodés
+dont la valeur n’excède
+pas 40 % du prix départ
 
-109
-110
-111
 112
 113
+114
+115
 
 84
-
-Voir note introductive 6.
-Voir note introductive 6.
-Voir note introductive 6.
-Voir note introductive 6.
-Voir note introductive 6.
 
 Fabrication à partir de
 matières de toute position,
@@ -7106,7 +7190,11 @@ matières de toute position,
 de la même position que
 le produit
 
-ou (4)
+Voir note introductive 6.
+Voir note introductive 6.
+Voir note introductive 6.
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 
 946.39
 
@@ -7125,33 +7213,50 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+– autres
 6305
+
+Sacs et sachets
+d’emballage
 
 6306
 
+Bâches et stores
+d’extérieur; tentes; voiles
+pour embarcations,
+planches à voile ou chars
+à voile; articles de campement:
+– En non-tissés
+
+– autres
+6307
+
+Autres articles confectionnés, y compris les
+patrons de vêtements
+
+6308
+
+Assortiments composés
+de pièces de tissus et de
+
+116
+117
+
+118
+119
+
+120
+121
+122
+123
+124
+
 ou (4)
 
-– En feutre, en non-tissés Fabrication à partir114:
-– de fibres naturelles, ou
-– de matières chimiques
-ou de pâtes textiles
-– autres:
-– Brodés
-Fabrication à partir de fils
-simples écrus115, 116
-ou
-Fabrication à partir de
-tissus (autres qu’en
-bonneterie) non brodés
-dont la valeur n’excède
-pas 40 % du prix départ
 usine du produit
-– autres
 Fabrication à partir de fils
-simples écrus117, 118
-Sacs et sachets
-Fabrication à partir119:
-d’emballage
+simples écrus118, 119
+Fabrication à partir120:
 – de fibres naturelles,
 – de fibres synthétiques
 ou artificielles discontinues non cardées
@@ -7159,27 +7264,35 @@ ni peignées ou autrement travaillées pour la
 filature, ou
 – de matières chimiques
 ou de pâtes textiles
-Bâches et stores
-d’extérieur; tentes; voiles
-pour embarcations,
-planches à voile ou chars
-à voile; articles de campement:
 
-114
+Fabrication à partir121,
+122:
+– de fibres naturelles, ou
+– de matières chimiques
+ou de pâtes textiles
+Fabrication à partir de fils
+simples écrus123, 124
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Chaque article qui constitue l’assortiment doit
 
+Voir note introductive 6.
+Voir note introductive 6 pour les articles en bonneterie non élastique ni caoutchoutée
+obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou tricotés directement en forme).
+Voir note introductive 6.
+Voir note introductive 6 pour les articles en bonneterie non élastique ni caoutchoutée
+obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou tricotés directement en forme).
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
+textiles sont exposées dans la note introductive 5.
 Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
-Voir note introductive 6 pour les articles en bonneterie non élastique ni caoutchoutée
-obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou
-tricotés directement en forme).
-117 Voir note introductive 6.
-118 Voir note introductive 6 pour les articles en bonneterie non élastique ni caoutchoutée
-obtenus par couture ou assemblage de morceaux d’étoffes de bonneterie (découpés ou tricotés directement en forme).
-119 Les conditions particulières applicables aux produits constitués d’un mélange de matières
+Les conditions particulières applicables aux produits constitués d’un mélange de matières
 textiles sont exposées dans la note introductive 5.
-115
-116
+Voir note introductive 6.
 
 85
 
@@ -7200,49 +7313,38 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-Fabrication à partir120,
-121:
-– de fibres naturelles, ou
-– de matières chimiques
-ou de pâtes textiles
-– autres
-Fabrication à partir de fils
-simples écrus122, 123
-Autres articles confecFabrication dans laquelle
-tionnés, y compris les
-la valeur de toutes les
-patrons de vêtements
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Assortiments composés
-Chaque article qui constide pièces de tissus et de
-tue l’assortiment doit
-fils, même avec accessoi- respecter la règle qui s’y
-res, pour la confection de appliquerait s’il n’était
+fils, même avec accessoires, pour la confection de
 tapis, de tapisseries, de
-pas ainsi présenté en
 nappes de table ou de
-assortiment. Toutefois,
 serviettes brodées, ou
-des articles non originaid’articles textiles similai- res peuvent être incorpores, en emballages pour la rés, à condition que leur
-vente au détail
+d’articles
+
+respecter la règle qui s’y
+appliquerait s’il n’était
+pas ainsi présenté en
+assortiment. Toutefois,
+des articles non originaires peuvent être incorporés, à condition que leur
 valeur totale n’excède pas
 15 % du prix départ usine
 de l’assortiment
-– En non-tissés
 
-6307
-
-6308
-
+textiles similaires, en
+emballages pour la vente
+au détail
 ex Chap. 64
 
 6406
 
-120
+ex Chap. 65
+
+6503
+
+6505
+
+125
+126
+
+86
 
 Chaussures, guêtres et
 articles analogues; parties
@@ -7265,17 +7367,37 @@ amovibles, talonnettes et
 articles similaires amovibles; guêtres, jambières et
 articles similaires, et leurs
 parties
+Coiffures et parties de
+Fabrication à partir de
+coiffures; à l’exclusion
+matières de toute position,
+des:
+à l’exclusion des matières
+de la même position que
+le produit
+Fabrication à partir de fils
+Chapeaux et autres
+ou de fibres textiles125
+coiffures en feutre,
+fabriqués à l’aide des
+cloches ou des plateaux
+du no 6501, même garnis
+Chapeaux et autres
+Fabrication à partir de fils
+coiffures en bonneterie ou ou de fibres textiles126
+confectionnés à l’aide de
+dentelles, de feutre ou
+d’autres produits textiles,
+en pièces (mais non en
+bandes), même garnis;
+résilles et filets à cheveux
+en toutes matières, même
+garnis
 
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
 Voir note introductive 6.
-Les conditions particulières applicables aux produits constitués d’un mélange de matières
-textiles sont exposées dans la note introductive 5.
-123 Voir note introductive 6.
-121
-122
+Voir note introductive 6.
 
-86
+ou (4)
 
 946.39
 
@@ -7294,47 +7416,12 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex Chap. 65
-
-Coiffures et parties de
-coiffures; à l’exclusion
-des:
-
-6503
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-Fabrication à partir de fils
-ou de fibres textiles124
-
-Chapeaux et autres
-coiffures en feutre,
-fabriqués à l’aide des
-cloches ou des plateaux
-du no 6501, même garnis
-Chapeaux et autres
-Fabrication à partir de fils
-coiffures en bonneterie ou ou de fibres textiles125
-confectionnés à l’aide de
-dentelles, de feutre ou
-d’autres produits textiles,
-en pièces (mais non en
-bandes), même garnis;
-résilles et filets à cheveux
-en toutes matières, même
-garnis
-
-6505
-
 ex Chap. 66
 
 Parapluies, ombrelles,
 parasols, cannes, cannessièges, fouets, cravaches
-et leurs parties; à
-l’exclusion des:
+et leurs parties;
+à l’exclusion des:
 Parapluies, ombrelles et
 parasols (y compris les
 parapluies-cannes, les
@@ -7375,6 +7462,16 @@ ex 6803
 Ouvrages en ardoise
 naturelle ou agglomérée
 (ardoisine)
+Ouvrages en amiante ou
+en mélanges à base
+d’amiante ou en mélanges
+à base d’amiante et de
+carbonate de magnésium
+Ouvrages en mica, y
+compris le mica aggloméré ou reconstitué, sur un
+support en papier, en
+carton ou en autres
+matières
 
 Fabrication à partir de
 matières de toute position,
@@ -7386,13 +7483,49 @@ d’ardoise travaillée
 
 6601
 
-124
-125
+ex 6812
+
+ex 6814
 
 ou (4)
 
-Voir note introductive 6.
-Voir note introductive 6.
+Fabrication à partir de
+matières de toute position
+
+Fabrication à partir de
+mica travaillé (y compris
+le mica aggloméré ou
+reconstitué)
+
+Chap. 69
+
+Produits céramiques
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+ex Chap. 70
+
+Verre et ouvrages en
+verre; à l’exclusion des:
+
+ex 7003,
+ex 7004 et
+ex 7005
+
+Verre à couches non
+réfléchissantes
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+Fabrication à partir des
+matières du no 7001
 
 87
 
@@ -7413,62 +7546,7 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 6812
-
-Fabrication à partir de
-matières de toute position
-
-ex 6814
-
-Ouvrages en amiante ou
-en mélanges à base
-d’amiante ou en mélanges
-à base d’amiante et de
-carbonate de magnésium
-Ouvrages en mica, y
-compris le mica aggloméré ou reconstitué, sur un
-support en papier, en
-carton ou en autres
-matières
-
-Chap. 69
-
-Produits céramiques
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-ex Chap. 70
-
-Verre et ouvrages en
-verre; à l’exclusion des:
-
-ex 7003,
-ex 7004 et
-ex 7005
 7006
-
-Verre à couches non
-réfléchissantes
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-Fabrication à partir des
-matières du no 7001
-
-7007
-
-7008
-
-126
-
-88
 
 Verre des nos 7003, 7004
 ou 7005, courbé, biseauté,
@@ -7480,52 +7558,26 @@ d’autres matières:
 (substrats), recouvertes
 d’une couche de métal
 diélectrique, semiconductrices selon les
-normes SEMII126
+normes SEMII127
 – autres
+
+7007
+
+7008
+
+7009
+7010
+
+7013
+
+127
+
+88
+
 Verre de sécurité, consistant en verres trempés ou
 formés de feuilles contrecollées
 Vitrages isolants à parois
 multiples
-
-ou (4)
-
-Fabrication à partir de
-mica travaillé (y compris
-le mica aggloméré ou
-reconstitué)
-
-Fabrication à partir de
-plaques de verre non
-recouvertes (substrats) du
-no 7006
-Fabrication à partir des
-matières du no 7001
-Fabrication à partir des
-matières du no 7001
-Fabrication à partir des
-matières du no 7001
-
-SEMII – Semiconductor Equipment and Materials Institute Incorporated.
-
-946.39
-
-Règles d'origine
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-7009
-
 Miroirs en verre, même
 encadrés, y compris les
 miroirs rétroviseurs
@@ -7538,30 +7590,20 @@ bocaux à conserves en
 verre; bouchons, couvercles et autres dispositifs
 de fermeture, en verre
 
-Fabrication à partir des
-matières du no 7001
-
-Perles fines ou de culture,
-pierres gemmes ou
-similaires, métaux précieux, plaqués ou doublés
-de métaux précieux et
-ouvrages en ces matières;
+ou (4)
 
 Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-7010
-
-7013
-
-ex 7019
-
-ex Chap. 71
-
-ou (4)
+plaques de verre non
+recouvertes (substrats) du
+no 7006
+Fabrication à partir des
+matières du no 7001
+Fabrication à partir des
+matières du no 7001
+Fabrication à partir des
+matières du no 7001
+Fabrication à partir des
+matières du no 7001
 
 Fabrication à partir de
 matières de toute position,
@@ -7586,13 +7628,46 @@ le produit
 des appartements ou
 usages similaires, autres
 ou
-que ceux des nos 7010 ou
+os
+que ceux des n 7010 ou
 Taille d’objets en verre, à
 7018
 condition que la valeur
 totale de l’objet en verre
 non taillé n’excède pas
 50 % du prix départ usine
+
+SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+
+946.39
+
+Règles d'origine
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ex 7019
+
+ex Chap. 71
+
+ex 7101
+
+ex 7102,
+ex 7103 et
+ex 7104
+
+ou (4)
+
 du produit
 ou
 Décoration à la main (à
@@ -7609,28 +7684,11 @@ des fils) en fibres de verre – mèches, stratifils
 colorés, coupés ou non,
 ou
 – laine de verre
-
-89
-
-946.39
-
-Commerce extérieur
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ex 7101
-
+Perles fines ou de culture,
+pierres gemmes ou
+similaires, métaux précieux, plaqués ou doublés
+de métaux précieux et
+ouvrages en ces matières;
 bijouterie de fantaisie;
 monnaies; à l’exclusion
 des:
@@ -7638,11 +7696,6 @@ Perles fines ou de culture
 assorties et enfilées
 temporairement pour la
 facilité du transport
-
-ex 7102,
-ex 7103 et
-ex 7104
-
 Pierres gemmes (précieuses ou fines) et pierres
 synthétiques ou reconstituées, travaillées
 
@@ -7650,24 +7703,11 @@ synthétiques ou reconstituées, travaillées
 7110
 – Sous formes brutes
 
-– Sous formes miouvrées ou en poudre
-ex 7107,
-ex 7109 et
-ex 7111
-7116
-
-7117
-
-90
-
-Métaux plaqués ou
-doublés de métaux précieux, sous formes
-mi-ouvrées
-Ouvrages en perles fines
-ou de culture, en pierres
-gemmes ou en pierres
-synthétiques ou reconstituées
-Bijouterie de fantaisie
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -7689,11 +7729,71 @@ thermique ou chimique de
 métaux précieux des
 nos 7106, 7108 ou 7110
 ou
+
+89
+
+946.39
+
+Commerce extérieur
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
 Alliage des métaux
 précieux des nos 7106,
 7108 ou 7110 entre eux
 ou avec des métaux
 communs
+– Sous formes miouvrées ou en poudre
+ex 7107,
+ex 7109 et
+ex 7111
+7116
+
+7117
+
+Métaux plaqués ou
+doublés de métaux précieux, sous formes
+mi-ouvrées
+Ouvrages en perles fines
+ou de culture, en pierres
+gemmes ou en pierres
+synthétiques ou reconstituées
+Bijouterie de fantaisie
+
+ex Chap. 72
+
+Fonte, fer et acier;
+à l’exclusion des:
+
+7207
+
+Demi-produits en fer ou
+en aciers non alliés
+
+7208 à 7216
+
+Produits laminés plats, fil
+machine, barres, profilés,
+en fer ou en aciers non
+alliés
+Fils en fer ou en aciers
+non alliés
+
+7217
+
+90
+
 Fabrication à partir de
 métaux précieux, sous
 formes brutes
@@ -7711,6 +7811,29 @@ matières de toute position,
 de la même position que
 le produit
 ou
+Fabrication à partir de
+parties en métaux communs, non dorés, ni
+argentés, ni platinés, à
+condition que la valeur de
+toutes les matières utilisées n’excède pas 50 %
+du prix départ usine du
+produit
+Fabrication à partir de
+matièresde toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+Fabrication à partir des
+matières des nos 7201,
+7202, 7203, 7204 ou 7205
+Fabrication à partir de fer
+et d’aciers non alliés en
+lingots ou autres formes
+primaires du no 7206
+Fabrication à partir des
+demi-produits en fer ou en
+aciers non alliés du
+no 7207
 
 ou (4)
 
@@ -7731,52 +7854,21 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
-
-Fabrication à partir de
-parties en métaux communs, non dorés, ni
-argentés, ni platinés, à
-condition que la valeur de
-toutes les matières utilisées n’excède pas 50 %
-du prix départ usine du
-produit
-ex Chap. 72
-
-Fonte, fer et acier; à
-l’exclusion des:
-
-Fabrication à partir de
-matièresde toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-7207
-Demi-produits en fer ou
-Fabrication à partir des
-en aciers non alliés
-matières des nos 7201,
-7202, 7203, 7204 ou 7205
-7208 à 7216 Produits laminés plats, fil Fabrication à partir de fer
-machine, barres, profilés, et d’aciers non alliés en
-en fer ou en aciers non
-lingots ou autres formes
-alliés
-primaires du no 7206
-7217
-Fils en fer ou en aciers
-Fabrication à partir des
-non alliés
-demi-produits en fer ou en
-aciers non alliés du
-no 7207
-Fabrication à partir des
 ex 7218, 7219 Demi-produits, produits
 à 7222
-laminés plats, fil machine, aciers inoxydables en
-barres et profilés en aciers lingots ou autres formes
+laminés plats, fil machine,
+barres et profilés en aciers
 inoxydables
+
+ou (4)
+
+Fabrication à partir des
+aciers inoxydables en
+lingots ou autres formes
 primaires du no 7218
+
 7223
+
 Fils en aciers inoxydables Fabrication à partir des
 demi-produits en acier
 inoxydables du no 7218
@@ -7800,17 +7892,46 @@ ex Chap. 73
 Ouvrages en fonte, fer ou
 acier; à l’exclusion des:
 
-ex 7301
-
-Palplanches
-
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
+ex 7301
+Palplanches
 Fabrication à partir des
 matières du no 7206
+7302
+Éléments de voies ferrées, Fabrication à partir des
+en fonte, fer ou acier:
+matières du no°7206
+rails, contre-rails et
+crémaillères, aiguilles,
+pointes de coeur, tringles
+d’aiguillage et autres
+éléments de croisement
+ou changement de voies,
+traverses, éclisses, coussinets, coins, selles d’assise,
+plaques de serrage,
+plaques et barres
+d’écartement et autres
+pièces spécialement
+conçues pour la pose, le
+jointement ou la fixation
+des rails
+7304, 7305 et Tubes, tuyaux et profilés Fabrication à partir des
+7306
+creux, en fer ou en acier
+matières des nos 7206,
+7207, 7218 ou 7224
+ex 7307
+Accessoires de tuyauterie Tournage, perçage,
+alésage, filetage, ébavuen aciers inoxydables
+(ISO no X5CrNiMo 1712) rage et sablage
+consistant en plusieurs
+d’ébauches forgées dont
+pièces
+la valeur ne doit pas
 
 91
 
@@ -7831,48 +7952,20 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7302
-
-Éléments de voies ferrées,
-en fonte, fer ou acier:
-rails, contre-rails et
-crémaillères, aiguilles,
-pointes de coeur, tringles
-d’aiguillage et autres
-éléments de croisement
-ou changement de voies,
-traverses, éclisses, coussinets, coins, selles d’assise,
-plaques de serrage,
-plaques et barres
-d’écartement et autres
-pièces spécialement
-conçues pour la pose, le
-jointement ou la fixation
-des rails
-7304, 7305 et Tubes, tuyaux et profilés
-7306
-creux, en fer ou en acier
-ex 7307
-
 7308
 
 ex 7315
 
+ex Chap. 74
+
+7401
+
+7402
+
+7403
+
 92
 
-Fabrication à partir des
-matières du no°7206
-
-Fabrication à partir des
-matières des nos 7206,
-7207, 7218 ou 7224
-Accessoires de tuyauterie Tournage, perçage,
-alésage, filetage, ébavuen aciers inoxydables
-(ISO no X5CrNiMo 1712) rage et sablage
-consistant en plusieurs
-d’ébauches forgées dont
-pièces
-la valeur ne doit pas
 excéder 35 % du prix
 départ usine du produit
 Constructions et parties
@@ -7902,49 +7995,13 @@ matières du no 7315
 utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
-
-ou (4)
-
-946.39
-
-Règles d'origine
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
-ex Chap. 74
-
 Cuivre et ouvrages en
 cuivre; à l’exclusion des:
 
-7401
-
-7402
-
-7403
-
-7404
-
-7405
-
-ex Chap. 75
-
-ou (4)
-
 Fabrication:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -7968,14 +8025,41 @@ le produit
 Cuivre affiné et alliages
 de cuivre sous forme
 brute:
+
+ou (4)
+
+946.39
+
+Règles d'origine
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+ou (4)
+
 – Cuivre affiné
+
+7404
+
+7405
+
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
-Fabrication à partir de
 – Alliages de cuivre et
+Fabrication à partir de
 cuivre affiné contenant cuivre affiné, sous forme
 d’autres éléments
 brute, ou de déchets et
@@ -7992,14 +8076,46 @@ matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
+
+ex Chap. 75
+
 Nickel et ouvrages en
 nickel; à l’exclusion des:
 
+7501 à 7503
+
+Mattes de nickel, sinters
+d’oxydes de nickel et
+autres produits intermédiaires de la métallurgie
+du nickel; nickel sous
+forme brute; déchets et
+débris de nickel
+
+ex Chap. 76
+
+Aluminium et ouvrages
+en aluminium; à
+l’exclusion des:
+
 Fabrication:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+Fabrication:
+– à partir de matières de
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 
 93
 
@@ -8020,22 +8136,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7501 à 7503
-
-Mattes de nickel, sinters
-d’oxydes de nickel et
-autres produits
-intermédiaires de la
-métallurgie du nickel;
-nickel sous forme brute;
-déchets et débris de nickel
-
-ex Chap. 76
-
-Aluminium et ouvrages
-en aluminium; à
-l’exclusion des:
-
 7601
 
 Aluminium sous forme
@@ -8046,22 +8146,18 @@ brute
 Déchets et débris
 d’aluminium
 
+ex 7616
+
+Ouvrages en aluminium
+autres que toiles métalliques (y compris les toiles
+continues ou sans fin),
+grillages et treillis, en fils
+métalliques, de tôles ou
+bandes déployées, en
+aluminium
+
 94
 
-de toutes les matières
-utilisées ne doit pas
-excéder 50 % du prix
-départ usine du produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -8089,6 +8185,17 @@ matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit.
+Toutefois, peuvent être
+utilisés des toiles métalliques (y compris les
+toiles continues ou
+sans fin), des grillages
+et treillis, en fils métalliques, des tôles ou
+bandes déployées, en
+aluminium; et
 
 ou (4)
 
@@ -8109,33 +8216,13 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 7616
+ou (4)
 
-Ouvrages en aluminium
-autres que toiles métalliques (y compris les toiles
-continues ou sans fin),
-grillages et treillis, en fils
-métalliques, de tôles ou
-bandes déployées, en
-aluminium
-
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit.
-Toutefois, peuvent être
-utilisés des toiles métalliques (y compris les
-toiles continues ou
-sans fin), des grillages
-et treillis, en fils métalliques, des tôles ou
-bandes déployées, en
-aluminium; et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
-
 Chap. 77
 
 Réservé pour une utilisation future éventuelle
@@ -8152,12 +8239,20 @@ Plomb sous forme brute:
 – Plomb affiné
 – autres
 
-ou (4)
+7802
+
+Déchets et débris de
+plomb
+
+ex Chap. 79
+
+Zinc et ouvrages en zinc;
+à l’exclusion des:
 
 Fabrication:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -8173,6 +8268,18 @@ le produit. Toutefois, les
 déchets et débris du
 no 7802 ne peuvent pas
 être utilisés
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+Fabrication:
+– à partir de matières de
+toute position,
+à l’exclusion des matières de la même position que le produit, et
+
+– dans laquelle la valeur
+de toutes les matières
 
 95
 
@@ -8193,36 +8300,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-7802
-
-Déchets et débris de
-plomb
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-ex Chap. 79
-
-Zinc et ouvrages en zinc;
-à l’exclusion des:
-
-7901
-
-Zinc sous forme brute
-
-7902
-
-Déchets et débris de zinc
-
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
 utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
@@ -8240,13 +8317,21 @@ matières de toute position,
 de la même position que
 le produit
 
+7901
+
+Zinc sous forme brute
+
+7902
+
+Déchets et débris de zinc
+
 ex Chap. 80
 
 Étain et ouvrages en étain; Fabrication:
 à l’exclusion des:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -8261,10 +8346,34 @@ le produit. Toutefois, les
 déchets et débris du
 no 8002 ne peuvent pas
 être utilisés
+Déchets et débris d’étain; Fabrication à partir de
+autres ouvrages en étain
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
 8001
 
+8002 et 8007
+
+Chap. 81
+
 96
+
+Autres métaux communs;
+cermets; ouvrages en ces
+matières:
+– Autres métaux communs, ouvrés; ouvrages en autres métaux
+communs
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières de la même
+position que le produit ne
+doit pas excéder 50 % du
+prix départ usine du
+produit
 
 ou (4)
 
@@ -8285,32 +8394,13 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8002 et 8007
-
-Déchets et débris d’étain;
-autres ouvrages en étain
+– autres
 
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
 le produit
-
-Chap. 81
-
-Autres métaux communs;
-cermets; ouvrages en ces
-matières:
-– Autres métaux communs, ouvrés; ouvrages en autres métaux
-communs
-
-– autres
-
-ex Chap. 82
-
-8206
-
-8207
 
 Outils et outillage, articles
 de coutellerie et couverts
@@ -8324,25 +8414,21 @@ des nos 8202 à 8205,
 conditionnés en assortiments pour la vente au
 détail
 
-ou (4)
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières de la même
-position que le produit ne
-doit pas excéder 50 % du
-prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
+ex Chap. 82
+
+8206
+
+8207
+
+8208
+
+ou (4)
 
 Fabrication à partir de
 matières de toute position,
@@ -8374,6 +8460,20 @@ ner, à visser, par exemutilisées ne doit pas
 ple), y compris les filières
 excéder 40 % du prix
 pour l’étirage ou le filage
+départ usine du produit
+(extrusion) des métaux,
+ainsi que les outils de
+forage ou de sondage
+Couteaux et lames tranFabrication:
+chantes, pour machines ou – à partir de matières de
+pour appareils mécanitoute position, à
+ques
+l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit
 
 97
 
@@ -8394,9 +8494,13 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8208
-
 ex 8211
+
+Couteaux (autres que
+ceux du no 8208) à lame
+tranchante ou dentelée,
+y compris les serpettes
+fermantes
 
 8214
 
@@ -8406,30 +8510,14 @@ ex Chap. 83
 
 ex 8302
 
+ex 8306
+
 98
 
-(extrusion) des métaux,
-départ usine du produit
-ainsi que les outils de
-forage ou de sondage
-Couteaux et lames tranFabrication:
-chantes, pour machines ou – à partir de matières de
-pour appareils mécanitoute position, à
-ques
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du produit
 Fabrication à partir de
-Couteaux (autres que
 matières de toute position,
-ceux du no 8208) à lame
-tranchante ou dentelée, y à l’exclusion des matières
-compris les serpettes
+à l’exclusion des matières
 de la même position que
-fermantes
 le produit. Toutefois, des
 lames de couteau et des
 manches en métaux
@@ -8475,6 +8563,23 @@ automatiques
 de la même position que
 le produit. Toutefois, les
 autres matières du
+no 8302 peuvent être
+utilisées, à condition que
+leur valeur totale
+n’excède pas 20 % du
+prix départ usine du
+produit
+
+Statuettes et autres objets
+d’ornement, en métaux
+communs
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit. Toutefois, les
+autres matières du
 
 ou (4)
 
@@ -8497,32 +8602,13 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
-no 8302 peuvent être
-
-utilisées, à condition que
-leur valeur totale
-n’excède pas 20 % du
-prix départ usine du
-produit
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit. Toutefois, les
-autres matières du
 no 8306 peuvent être
+
 utilisées, à condition que
 leur valeur totale
 n’excède pas 30 % du
 prix départ usine du
 produit
-
-ex 8306
-
-Statuettes et autres objets
-d’ornement, en métaux
-communs
-
 ex Chap. 84
 
 Réacteurs nucléaires,
@@ -8533,7 +8619,7 @@ l’exclusion des:
 
 ex 8401
 
-Éléments de combustible
+Eléments de combustible
 nucléaire
 
 8402
@@ -8548,8 +8634,7 @@ pour le chauffage central
 l’exclusion des matièconçues pour produire à la
 res de la même posifois de l’eau chaude et de
 tion que le produit, et
-la vapeur à basse pres–
-dans laquelle la valeur
+la vapeur à basse pres– dans laquelle la valeur
 sion; chaudières dites «à
 de toutes les matières
 eau surchauffée»
@@ -8557,12 +8642,21 @@ utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
 
-127
+8403 et
+ex 8404
+
+Chaudières pour le
+chauffage central autres
+que celles du no 8402 et
+appareils auxiliaires pour
+chaudières pour le chauffage central
+
+128
 
 Fabrication:
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -8572,7 +8666,12 @@ Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
 de la même position que
-le produit127
+le produit128
+
+Fabrication à partir de
+matières de toute position,
+à l’exclusion des matières
+des nos 8403 et 8404
 
 Fabrication dans
 laquelle la valeur de
@@ -8597,6 +8696,14 @@ excéder 25 % du prix
 départ usine du
 produit
 
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+
 Cette règle s’applique jusqu’au 31.12.2005.
 
 99
@@ -8617,30 +8724,6 @@ originaires conférant le caractère de produit originaire
 (2)
 
 (3)
-
-ou (4)
-
-8403 et
-ex 8404
-
-Chaudières pour le
-chauffage central autres
-que celles du no 8402 et
-appareils auxiliaires pour
-chaudières pour le chauffage central
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-des nos 8403 et 8404
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du
-produit
 
 8406
 
@@ -8702,11 +8785,6 @@ la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
 
 8411
 
@@ -8720,6 +8798,16 @@ Pompes volumétriques
 rotatives
 
 100
+
+Fabrication:
+– à partir de matières de
+toute position,
+à l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+
+ou (4)
 
 Fabrication dans
 laquelle la valeur de
@@ -8762,15 +8850,13 @@ ex 8414
 
 ex 8419
 
-de toutes les matières
-utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
 Ventilateurs industriels et Fabrication:
 similaires
 – à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -8794,10 +8880,10 @@ Fabrication:
 Réfrigérateurs, congélateurs-conservateurs et
 – à partir de matières de
 autres matériels, machines
-toute position, à
+toute position,
 et appareils pour la
-l’exclusion des matièproduction du froid, à
-res de la même posiéquipement électrique ou
+à l’exclusion des maproduction du froid, à
+tières de la même posiéquipement électrique ou
 tion que le produit,
 autre; pompes à chaleur
 autres que les machines et – dans laquelle la valeur
@@ -8821,6 +8907,8 @@ doit pas excéder 40 %
 du prix départ usine du
 produit, et
 – dans la limite indiquée
+ci-dessus, la valeur de
+toutes les matières de
 
 ou (4)
 
@@ -8873,12 +8961,6 @@ originaires conférant le caractère de produit originaire
 
 8425 à 8428
 
-8429
-
-102
-
-ci-dessus, la valeur de
-toutes les matières de
 la même position que
 le produit utilisées ne
 doit pas excéder 25 %
@@ -8907,10 +8989,10 @@ Fabrication:
 de pesage, y compris les
 – à partir de matières de
 bascules et balances à
-toute position, à
+toute position,
 vérifier les pièces usinées,
-l’exclusion des matièmais à l’exclusion des
-res de la même posibalances sensibles à un
+à l’exclusion des mamais à l’exclusion des
+tières de la même posibalances sensibles à un
 tion que le produit, et
 poids de 5 cg ou moins;
 –
@@ -8928,6 +9010,7 @@ manutention
 doit pas excéder 40 %
 du prix départ usine du
 produit, et
+
 – dans la limite indiquée
 ci-dessus, la valeur de
 toutes les matières du
@@ -8935,6 +9018,10 @@ no 8431 utilisées ne
 doit pas excéder 10 %
 du prix départ usine du
 produit
+8429
+
+102
+
 Bouteurs (bulldozers),
 bouteurs biais (angledozers), niveleuses,
 décapeuses (scrapers),
@@ -9112,34 +9199,6 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-doit pas excéder 25 %
-du prix départ usine du
-produit
-Fabrication dans laquelle:
-– la valeur de toutes les
-matières utilisées ne
-doit pas excéder 40 %
-du prix départ usine du
-produit, et
-– dans la limite indiquée
-ci-dessus, la valeur de
-toutes les matières de
-la même position que
-le produit utilisées ne
-doit pas excéder 25 %
-du prix départ usine du
-produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
 8441
 
 Autres machines et
@@ -9171,27 +9230,57 @@ couvercles spécialement
 conçus pour machines à
 coudre; aiguilles pour
 machines à coudre:
+
 – machines à coudre,
-Fabrication dans laquelle:
-piquant uniquement le – la valeur de toutes les
+piquant uniquement le
 point de navette, dont
-matières utilisées ne
 la tête pèse au plus
-doit pas excéder 40 %
 16 kg sans moteur ou
-du prix départ usine du
 17 kg avec moteur
+
+104
+
+doit pas excéder 25 %
+du prix départ usine du
+produit
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit, et
+– dans la limite indiquée
+ci-dessus, la valeur de
+toutes les matières de
+la même position que
+le produit utilisées ne
+doit pas excéder 25 %
+du prix départ usine du
+produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
 produit,
 – la valeur de toutes les
-matières non originaires utilisées dans l’assemblage de la tête
+matières non originaires utilisées dans
+l’assemblage de la tête
 (moteur exclu) ne doit
 pas excéder la valeur
 de toutes les matières
 originaires utilisées, et
-– les mécanismes de
-tension du fil, le méca-
-
-104
 
 ou (4)
 
@@ -9230,7 +9319,8 @@ originaires conférant le caractère de produit originaire
 
 8484
 
-nisme du crochet et le
+– les mécanismes de
+tension du fil, le mécanisme du crochet et le
 mécanisme zigzag doivent être originaires
 – autres
 Fabrication dans laquelle
@@ -9241,7 +9331,8 @@ départ usine du produit
 Fabrication dans laquelle
 Machines, machinesla valeur de toutes les
 outils et leurs parties et
-accessoires, des nos 8456 matières utilisées ne doit
+os
+accessoires, des n 8456 matières utilisées ne doit
 à 8466
 pas excéder 40 % du prix
 départ usine du produit
@@ -9252,8 +9343,8 @@ matières utilisées ne doit
 machines automatiques de pas excéder 40 % du prix
 traitement de
 départ usine du produit
-l’information, duplicateurs, appareils à agrafer,
-par exemple)
+l’information, duplicateurs, appareils
+à agrafer, par exemple)
 Châssis de fonderie;
 Fabrication dans laquelle
 plaques de fond pour
@@ -9268,13 +9359,13 @@ lingotières), les carbures
 métalliques, le verre, les
 matières minérales, le
 caoutchouc ou les matières plastiques
-Roulements à billes, à
+Roulements à billes,
 Fabrication:
-galets, à rouleaux ou à
+à galets, à rouleaux ou
 – à partir de matières de
-aiguilles
-toute position, à
-l’exclusion des matières de la même position que le produit, et
+à aiguilles
+toute position,
+à l’exclusion des matières de la même position que le produit, et
 – dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
@@ -9289,7 +9380,7 @@ différente présentés en
 pas excéder 40 % du prix
 pochettes, enveloppes ou départ usine du produit
 emballages analogues;
-joints d’étanchéité mécaniques.
+joints d’étanchéité méca-
 
 ou (4)
 
@@ -9320,6 +9411,9 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+ou (4)
+
+niques.
 8485
 
 Parties de machines ou
@@ -9329,12 +9423,6 @@ ne comportant pas de
 connexions électriques, de
 parties isolées électriquement, de bobinages, de
 contacts ni d’autres caractéristiques électriques
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
 ex Chap. 85
 
@@ -9354,6 +9442,12 @@ accessoires de ces appareils; à l’exclusion des:
 
 106
 
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
 Fabrication:
 – à partir de matières de
 toute position, à
@@ -9372,6 +9466,11 @@ matières utilisées ne
 doit pas excéder 40 %
 du prix départ usine du
 produit, et
+
+Groupes électrogènes et
+convertisseurs rotatifs
+électriques
+
 – dans la limite indiquée
 ci-dessus, la valeur de
 toutes les matières du
@@ -9379,11 +9478,8 @@ no 8503 utilisées ne
 doit pas excéder 10 %
 du prix départ usine du
 produit
-Groupes électrogènes et
 Fabrication dans laquelle:
-convertisseurs rotatifs
 – la valeur de toutes les
-électriques
 matières utilisées ne
 doit pas excéder 40 %
 du prix départ usine du
@@ -9391,9 +9487,7 @@ produit, et
 – dans la limite indiquée
 ci-dessus, la valeur de
 toutes les matières des
-nos 8501 et 8503 utilisées ne doit pas excéder 10 % du prix départ usine du produit
-
-ou (4)
+nos 8501 et 8503 utilisées ne doit pas excé-
 
 Fabrication dans
 laquelle la valeur de
@@ -9437,6 +9531,10 @@ originaires conférant le caractère de produit originaire
 
 ex 8504
 
+ex 8518
+
+8519
+
 Unités d’alimentation
 électrique du type utilisé
 avec les machines automatiques de traitement de
@@ -9449,6 +9547,25 @@ enceintes; amplificateurs
 d’audiofréquence; appareils électriques
 d’amplification du son
 
+Tourne-disques, électrophones, lecteurs de
+cassettes et autres appareils de reproduction du
+son, n’incorporant pas de
+dispositif
+d’enregistrement du son
+
+8520
+
+Magnétophones et autres
+appareils d’enregistrement du son, même
+incorporant un dispositif
+de reproduction du son
+
+8521
+
+Appareils
+d’enregistrement ou de
+
+der 10 % du prix départ usine du produit
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
@@ -9470,6 +9587,7 @@ matières utilisées ne
 doit pas excéder 40 %
 du prix départ usine du
 produit, et
+
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
@@ -9486,37 +9604,6 @@ excéder la valeur de
 toutes les matières originaires utilisées
 Fabrication dans laquelle:
 – la valeur de toutes les
-matières utilisées ne
-doit pas excéder 40 %
-du prix départ usine du
-produit, et
-– la valeur de toutes les
-matières non originaires utilisées ne doit pas
-
-ex 8518
-
-8519
-
-Tourne-disques, électrophones, lecteurs de
-cassettes et autres appareils de reproduction du
-son, n’incorporant pas de
-dispositif
-d’enregistrement du son
-
-8520
-
-Magnétophones et autres
-appareils d’enregistrement du son, même
-incorporant un dispositif
-de reproduction du son
-
-8521
-
-Appareils
-d’enregistrement ou de
-reproduction vidéophoniques, même incorporant
-un récepteur de signaux
-vidéophoniques
 
 ou (4)
 
@@ -9546,11 +9633,6 @@ produit
 
 Fabrication dans
 laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
 
 107
 
@@ -9571,6 +9653,10 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+reproduction vidéophoniques, même incorporant
+un récepteur de signaux
+vidéophoniques
+
 8522
 
 8523
@@ -9581,6 +9667,12 @@ originaires conférant le caractère de produit originaire
 
 108
 
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit, et
+– la valeur de toutes les
+matières non originaires utilisées ne doit pas
 excéder la valeur de
 toutes les matières originaires utilisées
 Fabrication dans laquelle
@@ -9635,24 +9727,9 @@ doit pas excéder 10 %
 du prix départ usine du
 produit
 Appareils d’émission pour Fabrication dans laquelle:
-la radiotéléphonie, la
-– la valeur de toutes les
-radiotélégraphie, la radiomatières utilisées ne
-diffusion ou la télévision,
-doit pas excéder 40 %
-même incorporant un
-du prix départ usine du
-appareil de réception ou
-produit, et
-un appareil d’enregistre–
-la valeur de toutes les
-ment ou de reproduction
-matières non originaidu son; caméras de
 
 ou (4)
 
-Fabrication dans
-laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
 excéder 30 % du prix
@@ -9663,9 +9740,11 @@ Fabrication dans
 laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
-excéder 25 % du prix
+excéder 30 % du prix
 départ usine du
 produit
+
+Fabrication dans
 
 946.39
 
@@ -9684,35 +9763,59 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8526
+ou (4)
 
-8527
-
-8528
-
-8529
-
+la radiotéléphonie, la
+radiotélégraphie, la radiodiffusion ou la télévision,
+même incorporant un
+appareil de réception ou
+un appareil d’enregistrement ou de reproduction
+du son; caméras de
 télévision; appareils de
-res utilisées ne doit pas
 prise de vues fixes vidéo
-excéder la valeur de
 et autres caméscopes;
-toutes les matières oriappareils photographiques
-ginaires utilisées
+appareils photographiques
 numériques
-Appareils de radiodétec- Fabrication dans laquelle:
-tion et de radiosondage
-– la valeur de toutes les
+Appareils de radiodétection et de radiosondage
 (radar), appareils de
+radionavigation et appareils de radiotélécommande
+
+– la valeur de toutes les
 matières utilisées ne
-radionavigation et appadoit pas excéder 40 %
-reils de radiotélécomdu prix départ usine du
-mande
+doit pas excéder 40 %
+du prix départ usine du
 produit, et
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
 toutes les matières originaires utilisées
+
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit, et
+– la valeur de toutes les
+matières non originaires utilisées ne doit pas
+excéder la valeur de
+toutes les matières originaires utilisées
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
 Appareils récepteurs pour Fabrication dans laquelle:
 la radiotéléphonie, la
 – la valeur de toutes les
@@ -9725,9 +9828,7 @@ du prix départ usine du
 enveloppe, à un appareil
 produit, et
 d’enregistrement ou de
-–
-la valeur de toutes les
-reproduction du son ou à
+reproduction du son ou à – la valeur de toutes les
 matières non originaiun appareil d’horlogerie
 res utilisées ne doit pas
 excéder la valeur de
@@ -9748,20 +9849,6 @@ vidéo et projecteurs vidéo – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
 toutes les matières originaires utilisées
-Parties reconnaissables
-comme étant exclusivement ou principalement
-destinées aux appareils
-des nos 8525 à 8528:
-Fabrication dans laquelle
-– Reconnaissables
-la valeur de toutes les
-comme étant exclusivement ou principale- matières utilisées ne doit
-pas excéder 40 % du prix
-ment destinées aux
-départ usine du produit
-appareils
-
-ou (4)
 
 Fabrication dans
 laquelle la valeur de
@@ -9771,13 +9858,11 @@ excéder 25 % du prix
 départ usine du
 produit
 
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
+8526
+
+8527
+
+8528
 
 Fabrication dans
 laquelle la valeur de
@@ -9806,36 +9891,62 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8535 et 8536
+8529
 
-8537
-
-ex 8541
-
-110
-
+Parties reconnaissables
+comme étant exclusivement ou principalement
+destinées aux appareils
+des nos 8525 à 8528:
+– Reconnaissables
+comme étant exclusivement ou principalement destinées aux
+appareils
 d’enregistrement ou de
 reproduction vidéophoniques
 – autres
+
+8535 et 8536
+
+Appareillage pour la
+coupure, le sectionnement, la protection, le
+branchement, le raccordement ou la connexion
+des circuits électriques
+
+8537
+
+Tableaux, panneaux,
+consoles, pupitres, armoires et autres supports
+comportant plusieurs
+appareils des nos 8535 ou
+8536, pour la commande
+ou la distribution électrique, y compris ceux
+incorporant des instru-
+
+110
+
+ou (4)
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
 Fabrication dans laquelle
 – la valeur de toutes les
 matières utilisées ne
 doit pas excéder 40 %
 du prix départ usine du
 produit, et
+
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
 toutes les matières originaires utilisées
-Appareillage pour la
 Fabrication dans laquelle:
-coupure, le sectionne– la valeur de toutes les
-ment, la protection, le
+– la valeur de toutes les
 matières utilisées ne
-branchement, le raccordoit pas excéder 40 %
-dement ou la connexion
+doit pas excéder 40 %
 du prix départ usine du
-des circuits électriques
 produit, et
 – dans la limite indiquée
 ci-dessus, la valeur de
@@ -9845,44 +9956,13 @@ doit pas excéder 10 %
 du prix départ usine du
 produit
 Fabrication dans laquelle:
-Tableaux, panneaux,
-consoles, pupitres, armoi- – la valeur de toutes les
-res et autres supports
+– la valeur de toutes les
 matières utilisées ne
-comportant plusieurs
 doit pas excéder 40 %
-appareils des nos 8535 ou
 du prix départ usine du
-8536, pour la commande
 produit, et
-ou la distribution électri– dans la limite indiquée
-que, y compris ceux
+– dans la limite indiquée
 ci-dessus, la valeur de
-incorporant des instrutoutes les matières du
-ments ou appareils du
-no 8538 utilisées ne
-chap. 90 ainsi que les
-doit pas excéder 10 %
-appareils de commande
-du prix départ usine du
-numérique, autres que les
-produit
-appareils de commutation
-du no 8517
-Diodes, transistors et
-Fabrication:
-dispositifs similaires à
-– à partir de matières de
-semi-conducteurs, à
-toute position, à
-l’exclusion des disques
-l’exclusion des matiè(wafers) non encore
-res de la même posidécoupés en microplation que le produit, et
-quettes
-– dans laquelle la valeur
-de toutes les matières
-
-ou (4)
 
 Fabrication dans
 laquelle la valeur de
@@ -9905,14 +9985,6 @@ laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
 excéder 30 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
 départ usine du
 produit
 
@@ -9933,43 +10005,43 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-8542
+ex 8541
 
-Circuits intégrés et microassemblages électroniques
+8542
 
 8544
 
-Fils, câbles (y compris les
-câbles coaxiaux) et autres
-conducteurs isolés pour
-l’électricité (même laqués
-ou oxydés anodiquement),
-munis ou non de pièces de
-connexion; câbles de
-fibres optiques, constitués
-de fibres gainées individuellement, même comportant des conducteurs
-électriques ou munis de
-pièces de connexion
-Electrodes en charbon,
-balais en charbon, charbons pour lampes ou pour
-piles et autres articles en
-graphite ou en autre
-carbone, avec ou sans
-métal, pour usages électriques
-Isolateurs en toutes
-matières pour l’électricité
-
 8545
 
-8546
-
-8547
-
+ments ou appareils du
+toutes les matières du
+chap. 90 ainsi que les
+no 8538 utilisées ne
+doit pas excéder 10 %
+appareils de commande
+du prix départ usine du
+numérique, autres que les
+produit
+appareils de commutation
+o
+du n 8517
+Diodes, transistors et
+Fabrication:
+dispositifs similaires à
+– à partir de matières de
+semi-conducteurs, à
+toute position, à
+l’exclusion des disques
+l’exclusion des matiè(wafers) non encore
+res de la même posidécoupés en microplation que le produit, et
+quettes
+– dans laquelle la valeur
+de toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
 départ usine du produit
-Fabrication dans laquelle:
-– la valeur de toutes les
+Circuits intégrés et micro- Fabrication dans laquelle:
+assemblages électroniques – la valeur de toutes les
 matières utilisées ne
 doit pas excéder 40 %
 du prix départ usine du
@@ -9979,11 +10051,28 @@ ci-dessus, la valeur de
 toutes les matières des
 nos 8541 et 8542 utilisées ne doit pas excéder 10 % du prix
 départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
+Fils, câbles (y compris les Fabrication dans laquelle
+câbles coaxiaux) et autres la valeur de toutes les
+conducteurs isolés pour
 matières utilisées ne doit
+l’électricité (même laqués pas excéder 40 % du prix
+ou oxydés anodiquement), départ usine du produit
+munis ou non de pièces de
+connexion; câbles de
+fibres optiques, constitués
+de fibres gainées individuellement, même comportant des conducteurs
+électriques ou munis de
+pièces de connexion
+Fabrication dans laquelle
+Electrodes en charbon,
+la valeur de toutes les
+balais en charbon, charbons pour lampes ou pour matières utilisées ne doit
+piles et autres articles en
 pas excéder 40 % du prix
+graphite ou en autre
 départ usine du produit
+carbone, avec ou sans
+métal, pour usages électriques
 
 ou (4)
 
@@ -9995,27 +10084,13 @@ excéder 25 % du prix
 départ usine du
 produit
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Pièces isolantes, entière- Fabrication dans laquelle
-ment en matières isolantes la valeur de toutes les
-ou comportant de simples matières utilisées ne doit
-pièces métalliques d’aspas excéder 40 % du prix
-semblage (douilles à pas
-départ usine du produit
-de vis, par exemple)
-noyées dans la masse,
-pour machines, appareils
-ou installations électriques, autres que les
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
 
 111
 
@@ -10036,26 +10111,36 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ou (4)
+8546
 
+Isolateurs en toutes
+matières pour l’électricité
+
+8547
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Pièces isolantes, entière- Fabrication dans laquelle
+ment en matières isolantes la valeur de toutes les
+ou comportant de simples matières utilisées ne doit
+pièces métalliques
+pas excéder 40 % du prix
+d’assemblage (douilles à départ usine du produit
+pas de vis, par exemple)
+noyées dans la masse,
+pour machines, appareils
+ou installations électriques, autres que les
 isolateurs du no 8546;
-
-8548
-
-ex Chap. 86
-
-8608
-
-ex Chap. 87
-
-8709
-
-112
-
 tubes isolateurs et leurs
 pièces de raccordement,
 en métaux communs,
 isolés intérieurement
+
+8548
+
 Déchets et débris de piles,
 de batteries de piles et
 d’accumulateurs électriques; piles et batteries de
@@ -10067,6 +10152,15 @@ machines ou d’appareils,
 non dénommées ni
 comprises ailleurs dans le
 présent chapitre
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+ex Chap. 86
+
 Véhicules et matériel pour
 voies ferrées ou similaires
 et leurs parties; appareils
@@ -10084,21 +10178,6 @@ commande pour voies
 ferrées ou similaires,
 routières ou fluviales,
 aires ou parcs de stationnement, installations
-portuaires ou aérodromes;
-leurs parties
-Voitures automobiles,
-tracteurs, cycles et autres
-véhicules terrestres, leurs
-parties et accessoires; à
-l’exclusion des:
-Chariots automobiles non
-munis d’un dispositif de
-levage, des types utilisés
-dans les usines, les
-entrepôts, les ports ou les
-aéroports pour le transport
-des marchandises sur de
-courtes distances; cha-
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -10106,11 +10185,11 @@ matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
+8608
+
+112
+
+ou (4)
 
 Fabrication:
 à partir de matières de
@@ -10121,26 +10200,6 @@ le produit, et
 dans laquelle la valeur de
 toutes les matières utilisées ne doit pas excéder
 40 % du prix départ usine
-du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Fabrication:
-– à partir de matières de
-toute position, à
-l’exclusion des matières de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10167,15 +10226,48 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+ou (4)
+
+portuaires ou aérodromes; du produit
+leurs parties
+ex Chap. 87
+
+8709
+
 8710
 
 8711
 
-riots-tracteurs des types
-utilisées ne doit pas
+Voitures automobiles,
+tracteurs, cycles et autres
+véhicules terrestres, leurs
+parties et accessoires;
+à l’exclusion des:
+Chariots automobiles non
+munis d’un dispositif de
+levage, des types utilisés
+dans les usines, les
+entrepôts, les ports ou les
+aéroports pour le transport
+des marchandises sur de
+courtes distances; chariots-tracteurs des types
 utilisés dans les gares;
-excéder 40 % du prix
 leurs parties
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit, et
+
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
 départ usine du produit
 Chars et automobiles
 Fabrication:
@@ -10204,29 +10296,15 @@ doit pas excéder 40 %
 du prix départ usine du
 produit, et
 – la valeur de toutes les
-matières non originaires utilisées ne doit pas
-excéder la valeur de
-toutes les matières originaires utilisées
-3
-Fabrication dans laquelle:
-– excédant 50 cm
-– la valeur de toutes les
-matières utilisées ne
-doit pas excéder 40 %
-du prix départ usine du
-produit, et
-– la valeur de toutes les
-matières non originaires utilisées ne doit pas
-excéder la valeur de
-toutes les matières originaires utilisées
-– autres
-Fabrication dans laquelle:
-– la valeur de toutes les
-matières utilisées ne
-doit pas excéder 40 %
-du prix départ usine du
+matières non originai-
 
-ou (4)
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10243,20 +10321,6 @@ utilisées ne doit pas
 excéder 20 % du prix
 départ usine du
 produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
 
 113
 
@@ -10283,6 +10347,29 @@ ex 8712
 
 8716
 
+114
+
+res utilisées ne doit pas
+excéder la valeur de
+toutes les matières originaires utilisées
+3
+– excédant 50 cm
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
+produit, et
+– la valeur de toutes les
+matières non originaires utilisées ne doit pas
+excéder la valeur de
+toutes les matières originaires utilisées
+– autres
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
+du prix départ usine du
 produit, et
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
@@ -10293,7 +10380,6 @@ portent pas de roulement à matières de toute position,
 billes
 à l’exclusion des matières
 du no 8714
-
 Landaus, poussettes et
 Fabrication:
 voitures similaires pour le – à partir de matières de
@@ -10313,44 +10399,14 @@ véhicules; autres véhicutoute position, à
 les non automobiles; leurs
 l’exclusion des matièparties
 res de la même position que le produit, et
-– dans laquelle la valeur
-de toutes les matières
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du produit
-
-ex Chap. 88
-
-Navigation aérienne ou
-Fabrication à partir de
-spatiale; à l’exclusion des: matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-ex 8804
-
-Rotochutes
-
-114
 
 ou (4)
 
-départ usine du
-produit
-
 Fabrication dans
 laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
+excéder 25 % du prix
 départ usine du
 produit
 
@@ -10362,24 +10418,22 @@ excéder 30 % du prix
 départ usine du
 produit
 
+Fabrication dans laquelle la valeur de
+toutes les matières utilisées ne doit pas excéder 30 % du prix départ usine du produit
 Fabrication dans
 laquelle la valeur de
 toutes les matières
 utilisées ne doit pas
-excéder 40 % du prix
+excéder 30 % du prix
 départ usine du
 produit
-Fabrication à partir de
+
 Fabrication dans
-matières de toute position, laquelle la valeur de
-y compris à partir des
+laquelle la valeur de
 toutes les matières
-autres matières du
 utilisées ne doit pas
-n° 8804
-excéder 40 % du prix
+excéder 30 % du prix
 départ usine du
-produit
 
 946.39
 
@@ -10400,6 +10454,24 @@ originaires conférant le caractère de produit originaire
 
 ou (4)
 
+– dans laquelle la valeur produit
+de toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit
+ex Chap. 88
+
+Navigation aérienne ou
+Fabrication à partir de
+spatiale; à l’exclusion des: matières de toute position,
+à l’exclusion des matières
+de la même position que
+le produit
+
+ex 8804
+
+Rotochutes
+
 8805
 
 Appareils et dispositifs
@@ -10411,20 +10483,6 @@ dispositifs similaires;
 appareils au sol
 d’entraînement au vol;
 leurs parties
-
-Fabrication à partir de
-matières de toute position,
-à l’exclusion des matières
-de la même position que
-le produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
 
 Chap. 89
 
@@ -10455,7 +10513,8 @@ contrôle ou de précision;
 instruments et appareils
 médico-chirurgicaux;
 parties et accessoires de
-ces instruments et appareils; à l’exclusion des:
+ces instruments et appareils;
+à l’exclusion des:
 
 Fabrication dans
 laquelle la valeur de
@@ -10468,24 +10527,6 @@ produit
 9001
 
 Fibres optiques et faisceaux de fibres optiques;
-câbles de fibres optiques
-autres que ceux du
-no 8544; matières polarisantes en feuilles ou en
-plaques; lentilles (y
-compris les verres de
-contact), prismes, miroirs
-et autres éléments
-d’optique en toutes
-matières, non montés,
-autres que ceux en verre
-non travaillé optiquement
-Lentilles, prismes, miroirs
-et autres éléments
-d’optiques en toutes
-matières, montés, pour
-instruments ou appareils,
-autres que ceux en verre
-non travaillé optiquement
 
 Fabrication:
 – à partir de matières de
@@ -10498,17 +10539,35 @@ excéder 40 % du prix
 départ usine du produit
 Fabrication dans laquelle
 la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
-9002
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+Fabrication à partir de
+Fabrication dans
+matières de toute position, laquelle la valeur de
+y compris à partir des
+toutes les matières
+autres matières du
+utilisées ne doit pas
+n° 8804
+excéder 40 % du prix
+départ usine du
+produit
+Fabrication à partir de
+Fabrication dans
+matières de toute position, laquelle la valeur de
+à l’exclusion des matières toutes les matières
+de la même position que
+utilisées ne doit pas
+le produit
+excéder 30 % du prix
+départ usine du
+produit
 
 115
 
@@ -10529,19 +10588,49 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-9004
-
+câbles de fibres optiques
+autres que ceux du
+no 8544; matières polarisantes en feuilles ou en
+plaques; lentilles
+(y compris les verres de
+contact), prismes, miroirs
+et autres éléments
+d’optique en toutes
+matières, non montés,
+autres que ceux en verre
+non travaillé optiquement
+Lentilles, prismes, miroirs
+et autres éléments
+d’optiques en toutes
+matières, montés, pour
+instruments ou appareils,
+autres que ceux en verre
+non travaillé optiquement
 Lunettes (correctrices,
 protectrices ou autres) et
 articles similaires
+
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+9002
+
+9004
 
 ex 9005
 
 ex 9006
 
-9007
-
 116
+
+ou (4)
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
 
 Fabrication dans laquelle
 la valeur de toutes les
@@ -10576,34 +10665,6 @@ l’exclusion des lampes et
 – dans laquelle la valeur
 tubes à allumage électride toutes les matières
 que
-utilisées ne doit pas
-excéder 40 % du prix
-départ usine du produit, et
-– dans laquelle la valeur
-de toutes les matières
-non originaires utilisées ne doit pas excéder la valeur de toutes
-les matières originaires
-utilisées
-Caméras et projecteurs
-Fabrication:
-cinématographiques,
-– à partir de matières de
-même incorporant des
-toute position, à
-appareils d’enregistrel’exclusion des matièment ou de reproduction
-res de la même posidu son
-tion que le produit,
-– dans laquelle la valeur
-
-ou (4)
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10638,6 +10699,24 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+ou (4)
+
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du produit, et
+– dans laquelle la valeur
+de toutes les matières
+non originaires utilisées ne doit pas excéder la valeur de toutes
+les matières originaires
+utilisées
+9007
+
+Caméras et projecteurs
+cinématographiques,
+même incorporant des
+appareils d’enregistrement ou de reproduction
+du son
+
 9011
 
 Microscopes optiques, y
@@ -10647,22 +10726,12 @@ pour la photomicrographie, la cinéphotomicrographie ou la microprojection
 ex 9014
 
 Autres instruments et
-appareils de navigation
 
-9015
-
-Instruments et appareils
-de géodésie, de topographie, d’arpentage, de
-nivellement, de photogrammétrie, d’hydrographie, d’océanographie,
-d’hydrologie, de météorologie ou de géophysique,
-à l’exclusion des boussoles; télémètres
-
-9016
-
-Balances sensibles à un
-poids de 5 cg ou moins,
-avec ou sans poids
-
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit,
+– dans laquelle la valeur
 de toutes les matières
 utilisées ne doit pas
 excéder 40 % du prix
@@ -10687,17 +10756,14 @@ non originaires utilisées ne doit pas excéder la valeur de toutes
 les matières originaires
 utilisées
 Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
-ou (4)
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10706,12 +10772,6 @@ utilisées ne doit pas
 excéder 30 % du prix
 de départ usine du
 produit
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
 117
 
@@ -10732,12 +10792,49 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+appareils de navigation
+
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
+9015
+
+9016
+
 9017
 
-Instruments de dessin, de
+9018
+
+Instruments et appareils
+de géodésie, de topographie, d’arpentage, de
+nivellement, de photogrammétrie,
+d’hydrographie,
+d’océanographie,
+d’hydrologie, de météorologie ou de géophysique,
+à l’exclusion des boussoles; télémètres
+Balances sensibles à un
+Fabrication dans laquelle
+poids de 5 cg ou moins,
+la valeur de toutes les
+avec ou sans poids
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Instruments de dessin, de Fabrication dans laquelle
 traçage ou de calcul
+la valeur de toutes les
 (machines à dessiner,
-pantographes, rapporteurs, étuis de mathématiques, règles et cercles à
+matières utilisées ne doit
+pantographes, rapporpas excéder 40 % du prix
+teurs, étuis de mathémati- départ usine du produit
+ques, règles et cercles à
 calcul, par exemple);
 instruments de mesures de
 longueurs, pour emploi à
@@ -10755,29 +10852,55 @@ appareils électromédicaux
 ainsi que les appareils
 pour tests visuels:
 – Fauteuils de dentiste
-incorporant des appareils pour l’art dentaire
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
-
-9018
-
+Fabrication à partir de
+incorporant des appa- matières de toute position,
+reils pour l’art dentaire y compris à partir des
+autres matières du
+no 9018
 – autres
-
-9019
 
 118
 
-Fabrication à partir de
-matières de toute position,
-y compris à partir des
-autres matières du
-no 9018
-
 Fabrication:
+
+ou (4)
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 40 % du prix
+départ usine du
+produit
+Fabrication dans
+
+946.39
+
+Règles d'origine
+
+Position SH
+
+Désignation des marchandises
+
+Ouvraison ou transformation appliquée à des matières non
+originaires conférant le caractère de produit originaire
+
+(1)
+
+(2)
+
+(3)
+
+9019
+
+9020
+
+9024
+
+9025
+
+9026
+
 – à partir de matières de
 toute position, à
 l’exclusion des matières de la même position que le produit, et
@@ -10799,62 +10922,8 @@ de toutes les matières
 réanimation et autres
 utilisées ne doit pas
 appareils de thérapie
-
-ou (4)
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
 excéder 40 % du prix
-départ usine du
-produit
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 25 % du prix
-départ usine du
-produit
-
-946.39
-
-Règles d'origine
-
-Position SH
-
-Désignation des marchandises
-
-Ouvraison ou transformation appliquée à des matières non
-originaires conférant le caractère de produit originaire
-
-(1)
-
-(2)
-
-(3)
-
 respiratoire
-
-9020
-
-9024
-
-9025
-
-9026
-
-9027
-
-excéder 40 % du prix
 départ usine du produit
 Autres appareils respira- Fabrication:
 toires et masques à gaz, à – à partir de matières de
@@ -10888,37 +10957,29 @@ tres, baromètres, hygrodépart usine du produit
 mètres et psychromètres,
 enregistreurs ou non,
 même combinés entre eux
-Fabrication dans laquelle
 Instruments et appareils
-la valeur de toutes les
+Fabrication dans laquelle
 pour la mesure ou le
-matières utilisées ne doit
-contrôle du débit, du
-niveau, de la pression ou pas excéder 40 % du prix
-départ usine du produit
-d’autres caractéristiques
-variables des liquides ou
-des gaz (débitmètres,
-indicateurs de niveau,
-manomètres, compteurs
-de chaleur, par exemple),
-à l’exclusion des instruments et appareils des
-nos 9014, 9015, 9028
-ou 9032
-Instruments et appareils
-Fabrication dans laquelle
-pour analyses physiques
 la valeur de toutes les
-ou chimiques (polarimè- matières utilisées ne doit
-tres, réfractomètres,
-pas excéder 40 % du prix
-spectromètres, analyseurs départ usine du produit
-de gaz ou de fumées, par
-exemple); instruments et
-appareils pour essais de
-viscosité, de porosité, de
+contrôle du débit, du
+matières utilisées ne doit
 
 ou (4)
+
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 25 % du prix
+départ usine du
+produit
 
 Fabrication dans
 laquelle la valeur de
@@ -10947,14 +11008,24 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-9028
-
-9029
-
-9030
-
-120
-
+niveau, de la pression ou
+d’autres caractéristiques
+variables des liquides ou
+des gaz (débitmètres,
+indicateurs de niveau,
+manomètres, compteurs
+de chaleur, par exemple),
+à l’exclusion des instruments et appareils des
+nos 9014, 9015, 9028
+ou 9032
+Instruments et appareils
+pour analyses physiques
+ou chimiques (polarimètres, réfractomètres,
+spectromètres, analyseurs
+de gaz ou de fumées, par
+exemple); instruments et
+appareils pour essais de
+viscosité, de porosité, de
 dilatation, de tension
 superficielle ou similaires
 ou pour mesures calorimétriques, acoustiques ou
@@ -10965,6 +11036,26 @@ liquides ou d’électricité, y
 compris les compteurs
 pour leur étalonnage:
 – Parties et accessoires
+
+pas excéder 40 % du prix
+départ usine du produit
+
+9027
+
+9028
+
+9029
+
+120
+
+ou (4)
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
@@ -10984,29 +11075,6 @@ toutes les matières originaires utilisées
 Autres compteurs (comp- Fabrication dans laquelle
 teurs de tours, compteurs la valeur de toutes les
 de production, taximètres, matières utilisées ne doit
-pas excéder 40 % du prix
-totalisateurs de chemin
-parcouru, podomètres, par départ usine du produit
-exemple); indicateurs de
-vitesse et tachymètres,
-autres que ceux des
-nos 9014 ou 9015; stroboscopes
-Oscilloscopes, analyseurs Fabrication dans laquelle
-de spectre et autres
-la valeur de toutes les
-instruments et appareils
-matières utilisées ne doit
-pour la mesure ou le
-pas excéder 40 % du prix
-contrôle de grandeurs
-départ usine du produit
-électriques; instruments et
-appareils pour la mesure
-ou la détection des radiations alpha, bêta, gamma,
-X, cosmiques ou autres
-radiations ionisantes
-
-ou (4)
 
 Fabrication dans
 laquelle la valeur de
@@ -11033,8 +11101,22 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-9031
-
+totalisateurs de chemin
+parcouru, podomètres, par
+exemple); indicateurs de
+vitesse et tachymètres,
+autres que ceux des
+nos 9014 ou 9015; stroboscopes
+Oscilloscopes, analyseurs
+de spectre et autres
+instruments et appareils
+pour la mesure ou le
+contrôle de grandeurs
+électriques; instruments et
+appareils pour la mesure
+ou la détection des radiations alpha, bêta, gamma,
+X, cosmiques ou autres
+radiations ionisantes
 Instruments, appareils et
 machines de mesure ou de
 contrôle, non dénommés
@@ -11044,11 +11126,12 @@ Instruments et appareils
 pour la régulation ou le
 contrôle automatiques
 
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
+
+9030
+
+9031
 
 9032
 
@@ -11068,9 +11151,10 @@ des:
 
 9105
 
-9109
-
-9110
+Réveils, pendules, horloges et appareils
+d’horlogerie similaires, à
+mouvement autre que de
+montre
 
 ou (4)
 
@@ -11079,48 +11163,37 @@ la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
 
 Fabrication dans laquelle
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 40 % du prix
 départ usine du produit
-Réveils, pendules, horlo- Fabrication dans laquelle:
-ges et appareils
-– la valeur de toutes les
-d’horlogerie similaires, à
-matières utilisées ne
-mouvement autre que de
-doit pas excéder 40 %
-montre
-du prix départ usine du
-produit, et
-– la valeur de toutes les
-matières non originaires utilisées ne doit pas
-excéder la valeur de
-toutes les matières originaires utilisées
-Mouvements
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
 Fabrication dans laquelle:
-d’horlogerie, complets et – la valeur de toutes les
-assemblés, autres que de
+– la valeur de toutes les
 matières utilisées ne
-montres
 doit pas excéder 40 %
 du prix départ usine du
 produit, et
 – la valeur de toutes les
 matières non originaires utilisées ne doit pas
 excéder la valeur de
-toutes les matières originaires utilisées
-Mouvements d’horlogerie Fabrication dans laquelle:
-complets, non assemblés – la valeur de toutes les
-ou partiellement assemmatières utilisées ne
-blés (chablons); mouvedoit pas excéder 40 %
+toutes les matières ori-
 
 Fabrication dans
 laquelle la valeur de
@@ -11129,19 +11202,6 @@ utilisées ne doit pas
 excéder 30 % du prix
 départ usine du
 produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
-excéder 30 % du prix
-départ usine du
-produit
-
-Fabrication dans
-laquelle la valeur de
-toutes les matières
-utilisées ne doit pas
 
 121
 
@@ -11162,10 +11222,9 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ments d’horlogerie
-incomplets, assemblés;
-ébauches de mouvements
-d’horlogerie
+9109
+
+9110
 
 9111
 
@@ -11173,13 +11232,31 @@ d’horlogerie
 
 9113
 
-Chap. 92
-
 122
 
+ginaires utilisées
+Fabrication dans laquelle:
+– la valeur de toutes les
+matières utilisées ne
+doit pas excéder 40 %
 du prix départ usine du
 produit, et
-– dans la limite indiquée
+– la valeur de toutes les
+matières non originaires utilisées ne doit pas
+excéder la valeur de
+toutes les matières originaires utilisées
+Mouvements d’horlogerie Fabrication dans laquelle:
+complets, non assemblés – la valeur de toutes les
+ou partiellement assemmatières utilisées ne
+blés (chablons); mouvedoit pas excéder 40 %
+ments d’horlogerie
+du prix départ usine du
+incomplets, assemblés;
+produit, et
+ébauches de mouvements
+–
+dans la limite indiquée
+d’horlogerie
 ci-dessus, la valeur de
 toutes les matières du
 no 9114 utilisées ne
@@ -11210,31 +11287,25 @@ excéder 40 % du prix
 départ usine du produit
 Bracelets de montres et
 leurs parties:
-– En métaux communs, Fabrication dans laquelle
-même dorés ou argen- la valeur de toutes les
-tés, ou en plaqués ou
-matières utilisées ne doit
-doublés de métaux pré- pas excéder 40 % du prix
-cieux
-départ usine du produit
-– autres
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 50 % du prix
-départ usine du produit
-Instruments de musique;
-parties et accessoires de
-ces instruments
-
-Fabrication dans laquelle
-la valeur de toutes les
-matières utilisées ne doit
-pas excéder 40 % du prix
-départ usine du produit
+Mouvements
+d’horlogerie, complets et
+assemblés, autres que de
+montres
 
 ou (4)
 
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
+excéder 30 % du prix
+départ usine du
+produit
+
+Fabrication dans
+laquelle la valeur de
+toutes les matières
+utilisées ne doit pas
 excéder 30 % du prix
 départ usine du
 produit
@@ -11272,6 +11343,35 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+– En métaux communs,
+même dorés ou argentés, ou en plaqués ou
+doublés de métaux
+précieux
+– autres
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 50 % du prix
+départ usine du produit
+
+Chap. 92
+
+Instruments de musique;
+parties et accessoires de
+ces instruments
+
+Fabrication dans laquelle
+la valeur de toutes les
+matières utilisées ne doit
+pas excéder 40 % du prix
+départ usine du produit
+
 Chap. 93
 
 Armes, munitions et leurs
@@ -11290,8 +11390,8 @@ literie et similaires; appareils d’éclairage non
 dénommés ni compris
 ailleurs; lampes-réclames,
 enseignes lumineuses,
-plaques indicatrices lumineuses et articles similaires; constructions préfabriquées; à l’exclusion
-des:
+plaques indicatrices lumineuses et articles similaires; constructions préfabriquées;
+à l’exclusion des:
 Meubles en métaux
 communs, contenant des
 tissus non rembourrés de
@@ -11324,26 +11424,6 @@ sous des formes déjà
 prêtes à l’usage des
 nos 9401 ou 9403, à
 condition que:
-– leur valeur n’excède
-pas 25 % du prix départ usine du produit,
-et que
-– toutes les autres
-matières utilisées
-soient déjà originaires
-et classées dans une
-position autre que les
-nos 9401 ou 9403
-Appareils d’éclairage (y
-Fabrication dans laquelle
-compris les projecteurs) et la valeur de toutes les
-leurs parties, non dénom- matières utilisées ne doit
-més ni compris ailleurs;
-pas excéder 50 % du prix
-lampes-réclames, enseidépart usine du produit
-gnes lumineuses, plaques
-indicatrices lumineuses et
-articles similaires, possédant une source d’éclairage fixée à demeure, et
-leurs parties non dénommées ni comprises ailleurs
 
 Fabrication dans
 laquelle la valeur de
@@ -11356,9 +11436,11 @@ produit
 ex 9401 et
 ex 9403
 
-9405
-
 ou (4)
+
+– leur valeur n’excède
+pas 25 % du prix départ usine du produit,
+et que
 
 123
 
@@ -11379,18 +11461,43 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+9405
+
 9406
 
-Constructions préfabriquées
+ex Chap. 95
 
+9503
+
+ex 9506
+
+ex Chap. 96
+
+124
+
+– toutes les autres
+matières utilisées
+soient déjà originaires
+et classées dans une
+position autre que les
+nos 9401 ou 9403
+Appareils d’éclairage (y
 Fabrication dans laquelle
+compris les projecteurs) et la valeur de toutes les
+leurs parties, non dénom- matières utilisées ne doit
+més ni compris ailleurs;
+pas excéder 50 % du prix
+lampes-réclames, enseidépart usine du produit
+gnes lumineuses, plaques
+indicatrices lumineuses et
+articles similaires, possédant une source d’éclairage fixée à demeure, et
+leurs parties non dénommées ni comprises ailleurs
+Constructions préfabriFabrication dans laquelle
+quées
 la valeur de toutes les
 matières utilisées ne doit
 pas excéder 50 % du prix
 départ usine du produit
-
-ex Chap. 95
-
 Jouets, jeux, articles pour
 divertissements ou pour
 sports; leurs parties et
@@ -11400,18 +11507,6 @@ Autres jouets; modèles
 réduits et modèles similaires pour le divertissement,
 animés ou non; puzzles de
 tout genre
-
-9503
-
-ex 9506
-
-ex Chap. 96
-
-ex 9601 et
-ex 9602
-ex 9603
-
-124
 
 Fabrication à partir de
 matières de toute position,
@@ -11435,34 +11530,12 @@ de la même position que
 le produit. Toutefois, des
 ébauches pour la fabrication de têtes de club de
 golf peuvent être utilisées
-Ouvrages divers; à
-l’exclusion des:
+Ouvrages divers;
+à l’exclusion des:
 
 Fabrication à partir de
 matières de toute position,
 à l’exclusion des matières
-de la même position que
-le produit
-Ouvrages en matières
-Fabrication à partir de
-animales, végétales ou
-matières à tailler travailminérales à tailler
-lées de la même position
-que le produit
-Articles de brosserie (à
-Fabrication dans laquelle
-l’exclusion des balais et
-la valeur de toutes les
-balayettes en bottes liées, matières utilisées ne doit
-emmanchés ou non, et des pas excéder 50 % du prix
-pinceaux obtenus à partir départ usine du produit
-de poils de martres ou
-d’écureuils), balais
-mécaniques pour emploi à
-la main, autres qu’à
-moteur; tampons et
-rouleaux à peindre;
-raclettes en caoutchouc ou
 
 ou (4)
 
@@ -11483,26 +11556,48 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
+ex 9601 et
+ex 9602
+ex 9603
+
 9605
 
 9606
 
 9608
 
-9612
-
 ou (4)
 
+de la même position que
+le produit
+Ouvrages en matières
+Fabrication à partir de
+animales, végétales ou
+matières à tailler travailminérales à tailler
+lées de la même position
+que le produit
+Articles de brosserie (à
+Fabrication dans laquelle
+l’exclusion des balais et
+la valeur de toutes les
+balayettes en bottes liées, matières utilisées ne doit
+emmanchés ou non, et des pas excéder 50 % du prix
+pinceaux obtenus à partir départ usine du produit
+de poils de martres ou
+d’écureuils), balais
+mécaniques pour emploi
+à la main, autres qu’à
+moteur; tampons et
+rouleaux à peindre;
+raclettes en caoutchouc ou
 en matières souples
 analogues
 Assortiments de voyage
-pour la toilette des personnes, la couture ou le
-nettoyage des chaussures
-ou des vêtements
-
-Chaque article qui constitue l’assortiment doit
+Chaque article qui constipour la toilette des pertue l’assortiment doit
+sonnes, la couture ou le
 respecter la règle qui s’y
-appliquerait s’il n’était
+nettoyage des chaussures appliquerait s’il n’était
+ou des vêtements
 pas ainsi présenté en
 assortiment. Toutefois,
 des articles non originaires peuvent être incorporés, à condition que leur
@@ -11523,10 +11618,10 @@ utilisées ne doit pas
 excéder 50 % du prix
 départ usine du produit
 Stylos et crayons à billes; Fabrication à partir de
-stylos et marqueurs à
 matières de toute position,
-mèche feutre ou à autres
+stylos et marqueurs à
 à l’exclusion des matières
+mèche feutre ou à autres
 pointes poreuses; stylos à de la même position que
 plumes et autres stylos;
 le produit. Toutefois, des
@@ -11536,26 +11631,6 @@ porte-crayon et articles
 même position peuvent
 similaires; parties (y
 être utilisées
-compris les capuchons et
-les agrafes) de ces articles, à l’exclusion de
-celles du n° 9609
-Rubans encreurs pour
-Fabrication:
-machines à écrire et
-– à partir de matières de
-rubans encreurs similaitoute position, à
-res, encrés ou autrement
-l’exclusion des matièpréparés en vue de laisser
-res de la même posides empreintes, même
-tion que le produit, et
-montés sur bobines ou en
-– dans laquelle la valeur
-cartouches; tampons
-de toutes les matières
-encreurs même impréutilisées ne doit pas
-gnés, avec ou sans boîte
-excéder 50 % du prix
-départ usine du produit
 
 125
 
@@ -11576,15 +11651,29 @@ originaires conférant le caractère de produit originaire
 
 (3)
 
-ex 9613
+9612
 
-Briquets à système
-d’allumage piézoélectrique
+compris les capuchons et
+les agrafes) de ces articles, à l’exclusion de
+celles du n° 9609
+Rubans encreurs pour
+machines à écrire et
+rubans encreurs similaires, encrés ou autrement
+préparés en vue de laisser
+des empreintes, même
+montés sur bobines ou en
+cartouches; tampons
+encreurs même imprégnés, avec ou sans boîte
 
-ex 9614
-
-Pipes, y compris les têtes
-
+Fabrication:
+– à partir de matières de
+toute position, à
+l’exclusion des matières de la même position que le produit, et
+– dans laquelle la valeur
+de toutes les matières
+utilisées ne doit pas
+excéder 50 % du prix
+départ usine du produit
 Fabrication dans laquelle
 la valeur de toutes les
 matières du no 9613
@@ -11593,6 +11682,15 @@ excéder 30 % du prix
 départ usine du produit
 Fabrication à partir
 d’ébauchons
+
+ex 9613
+
+Briquets à système
+d’allumage piézoélectrique
+
+ex 9614
+
+Pipes, y compris les têtes
 
 Chap. 97
 
@@ -11610,9 +11708,9 @@ ou (4)
 Règles d'origine
 
 946.39
-Annexe 2128
+Annexe 2129
 
-128
+129
 
 Cette annexe, publiée au RO 1996 1616, n’est pas reproduite dans le présent recueil.
 
@@ -11622,7 +11720,7 @@ Cette annexe, publiée au RO 1996 1616, n’est pas reproduite dans le présent 
 
 Commerce extérieur
 
-Annexe 3129
+Annexe 3130
 (art. 34)
 
 Déclaration sur facture
@@ -11630,40 +11728,40 @@ La déclaration d’origine sur facture, dont le texte est présenté ci-après,
 pas être retranscrites.
 Version française:
 L’exportateur des produits couverts par le présent document (autorisation douanière
-no ...130) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle ...131 selon les règles d’origine du Système généralisé de préférences
+no ...131) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle ...132 selon les règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Version anglaise:
 The exporter of the products covered by this document (customs authorization
-No ...132) declares that, except where otherwise clearly indicated, these products are
-of preferential ...133 origin according to the rules of origin of the Generalized System
+No ...133) declares that, except where otherwise clearly indicated, these products are
+of preferential ...134 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Lieu et date)134
+(Lieu et date)135
 (Signature de l’exportateur et nom du
-signataire en caractère d’imprimerie)135
+signataire en caractère d’imprimerie)136
 
-129
 130
-
 131
-132
 
+132
 133
+
 134
 135
+136
 
 128
 
-Nouvelle teneur selon le ch. II de l'O du 5 mars 2004 (RO 2004 1451).
-Lorsque la déclaration sur facture est établie par un exportateur agréé conformément à
-l’art. 34, le numéro d’autorisation de l’exportateur agréé doit être reporté à cet endroit.
+Nouvelle teneur selon le ch. II de l’O du 5 mars 2004 (RO 2004 1451).
+Lorsque la déclaration sur facture est établie par un exportateur agréé conformément
+à l’art. 34, le numéro d’autorisation de l’exportateur agréé doit être reporté à cet endroit.
 Lorsque la déclaration sur facture n’est pas établie par un exportateur agréé, les mots
 entre parenthèses peuvent être omis ou l’espace demeurer libre.
 L’origine des marchandises doit être indiquée, c’est-à-dire l’origine suisse ou celle du
 pays bénéficiaire.
-Lorsque la déclaration sur facture est établie par un exportateur agréé conformément à
-l’art. 34, le numéro d’autorisation de l’exportateur agréé doit être reporté à cet endroit.
+Lorsque la déclaration sur facture est établie par un exportateur agréé conformément
+à l’art. 34, le numéro d’autorisation de l’exportateur agréé doit être reporté à cet endroit.
 Lorsque la déclaration sur facture n’est pas établie par un exportateur agréé, les mots
 entre parenthèses peuvent être omis ou l’espace demeurer libre.
 L’origine des marchandises doit être indiquée, c’est-à-dire l’origine suisse ou celle du
@@ -11674,9 +11772,9 @@ Pour les exportateurs agréés, la signature manuscrite n’est pas obligatoire.
 Règles d'origine
 
 946.39
-Annexe 4136
+Annexe 4137
 
-136
+137
 
 Cette annexe, publiée au RO 1996 1628, n’est pas reproduite dans le présent recueil.
 
@@ -11707,19 +11805,24 @@ ex 6405
 
 130
 
-Chaussures étanches à semelles extérieures et dessus en caoutchouc ou en matière plastique, dont le dessus n’a été ni réuni à
-la semelle extérieure par couture ou par des rivets, des clous,
-des vis, des tétons ou des dispositifs similaires, ni formé de différentes parties assemblées par ces mêmes procédés
+Chaussures étanches à semelles extérieures et dessus en caoutchouc ou en matière plastique, dont le dessus n’a été ni réuni
+à la semelle extérieure par couture ou par des rivets, des clous,
+des vis, des tétons ou des dispositifs similaires, ni formé de
+différentes parties assemblées par ces mêmes procédés
 Autres chaussures à semelles extérieures et dessus en caoutchouc ou en matière plastique
-Chaussures à semelles extérieures en caoutchouc, matière plastique, cuir naturel ou reconstitué et dessus en cuir naturel
-Chaussures à semelles extérieures en caoutchouc, matière plastique, cuir naturel ou reconstitué et dessus en matières textiles
-Autres chaussures à semelles extérieures en cuir naturel ou reconstitué, en caoutchouc ou en matière plastique
+Chaussures à semelles extérieures en caoutchouc, matière
+plastique, cuir naturel ou reconstitué et dessus en cuir naturel
+Chaussures à semelles extérieures en caoutchouc, matière
+plastique, cuir naturel ou reconstitué et dessus en matières
+textiles
+Autres chaussures à semelles extérieures en cuir naturel ou
+reconstitué, en caoutchouc ou en matière plastique
 
 946.39
 
 Règles d'origine
 
-Annexe 6137
+Annexe 6138
 (art. 12, al. 3)
 
 Liste des groupements régionaux auxquels la Suisse
@@ -11736,9 +11839,9 @@ Philippines, Thaïlande, Vietnam
 
 Le cumul régional ne s’applique plus aux Membres de l’ANASE Brunei et Singapour, car ces pays ne sont plus des pays bénéficiaires.
 
-137
+138
 
-Nouvelle teneur selon le ch. II de l'O du 5 mars 2004 (RO 2004 1451).
+Nouvelle teneur selon le ch. II de l’O du 5 mars 2004 (RO 2004 1451).
 
 131
 
