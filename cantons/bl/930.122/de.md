@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930.122"
 title: "Spitalliste für den Kanton Basel-Landschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13710/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/13711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3318"
 format: "pdf"
 ---
@@ -12,12 +12,39 @@ format: "pdf"
 930.122
 
 1
+Erlasstitel
+
+Spitalliste
+für den Kanton Basel-Landschaft
+
+SGS-Nr.
+
+930.122
+
+GS-Nr.
+
+33.1146
+
+Erlass-Datum
+
+5. November 1997
+
+In Kraft seit
+
+1. Januar 1998
+
+Inkrafttreten der
+letzten Änderung
+
+1. Mai 2008
 
 Spitalliste
 für den Kanton Basel-Landschaft1
 Vom 5. November 1997 2
 
 GS 33.1146
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 Der Regierungsrat des Kantons Basel-Landschaft erlässt – gestützt auf Art. 39
 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 3
@@ -49,7 +76,7 @@ bzw. Nr. 49 vom 1. Dezember 1998 sowie der Änderung vom 1. Februar 2000.
 SR 832.10
 SGS 930
 
-78 - 1.1.2007
+81 - 1.9.2008
 
 930.122
 
@@ -131,7 +158,7 @@ bringen.
 
 Das Abkommen mit dem Kanton Jura wurde beim Kantonswechsel des Bezirks Laufen vom Kanton Bern übernommen.
 
-78 - 1.1.2007
+81 - 1.9.2008
 
 4
 
@@ -159,6 +186,124 @@ Tagen nach der Eröffnung beim Bundesrat angefochten werden.
 Spitalliste
 Psychiatrie, Geriatrie, Rehabilitation, Spezialkrankenhäuser, ausserkantonale Vertragsspitäler und Angebote im Zusatzversicherungsbereich
 
+Psychiatrie
+Institution
+
+Recht- Finanzierung
+sträger
+
+LeistungsBetten Bemerkungen
+auftrag gem.
+Art. 39 Abs. 1
+Buchs.e KVG
+
+Kant. Psychiatrische Klinik
+4410 Liestal
+
+öffentl.
+
+voll subventioniert
+
+Psychiatrie
+inklusive
+Jugend- und
+Alters-Psychiatrie
+
+Ita WegmannKlinik
+4144 Arlesheim
+
+privat
+
+nicht subventioniert
+
+Psychiatrie
+
+Institution
+
+Rechtsträger
+
+Finanzierung
+
+Leistungsauftrag
+
+Kantonsspital
+4101 Bruderholz
+
+öffentl.
+
+voll subventioniert
+
+Akutgeriatrie
+
+Kantonsspital
+4410 Liestal
+
+öffentl.
+
+voll subventioniert
+
+Geriatrie
+
+1
+
+149
+
+Dienstleistung erfolgt in den Betten
+der Akutmedizin
+
+Geriatrie
+Betten Bemerkungen
+Dienstleistung erfolgt
+in den Betten der
+Rehabilitation
+50
+
+3
+
+Kant. Altersheim
+4410 Liestal
+Kant. Psychiatrische Klinik
+4410 Liestal
+
+öffentl.
+
+voll subventioniert
+
+Gerontopsychiatrie
+
+42
+
+Kantonsspital
+4242 Laufen
+
+öffentl.
+
+voll subventioniert
+
+Geriatrie
+
+22
+
+1
+2
+3
+4
+5
+
+Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
+Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
+Aufgehoben am 18. Dezember 2001 (GS 34.356), mit Wirkung ab 1. Januar 2002.
+Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
+Fassung vom 16. Dezember 2001 (GS 34.1352), in Kraft seit 1. Januar 2004.
+
+81 - 1.9.2008
+
+2
+
+4
+
+5
+
 930.122
 
 6
@@ -170,8 +315,6 @@ Finanzierung
 
 Leistungsauftrag
 
-Betten Bemerkungen
-
 Ita WegmannKlinik
 4144 Arlesheim
 
@@ -180,6 +323,16 @@ privat
 nicht subventioniert
 
 Akutgeriatrie
+
+Ausserkantonale Vertragsspitäler1
+
+Betten Bemerkungen
+Dienstleistung erfolgt
+in den Betten der
+Akutmedizin
+
+Rehabilitation
+Institution
 
 Rechtsträger
 
@@ -201,6 +354,8 @@ Geriatrische Rehabilitation; Neurorehabilitation
 
 87
 
+6
+
 Universitätskinderspital beider Basel
 
 öffentl.
@@ -209,8 +364,6 @@ voll subventioniert durch beide Kantone;
 Kategorie: HS
 
 Rehabilitation Stützund Bewegungsapparat; Neurorehabilitation; Internistische Rehabilitation
-
-6
 
 Kantonsspital
 4410 Liestal
@@ -222,135 +375,108 @@ voll subventioniert
 Orthopäd. und rheumatologische Rehabilitation;
 Geriatr. Rehabilitation; Stroke-Rehabilitation
 
-Dienstleistung erfolgt
-in den Betten der
-Akutmedizin
+930.122
 
-Psychiatrie
-Institution
+7
 
-Recht- Finanzierung
-sträger
+K anton
 
-LeistungsBetten Bemerkungen
-auftrag gem.
-Art. 39 Abs. 1
-Buchs.e KVG
+S pital
 
-Kant. Psychiatrische Klinik
-4410 Liestal
-
-öffentl.
-
-Psychiatrie
-inklusive
-Jugend- und
-Alters-Psychiatrie
-
-Ita WegmannKlinik
-4144 Arlesheim
-
-privat
-
-voll subventioniert
-
-nicht subventioniert
-
-1
-
-149
-
-Psychiatrie
-
-Rehabilitation
-Institution
-
-Dienstleistung erfolgt in den Betten
-der Akutmedizin
-
-Geriatrie
-Institution
-
-Rechtsträger
-
-Finanzierung
+V ertragsgebiet
 
 Leistungsauftrag
 
-Kantonsspital
-4101 Bruderholz
+AG
 
-öffentl.
+Regionalspital
+4310 Rheinfelden
 
-voll subventioniert
+Augst, Buus, Maisprach, Wintersingen
 
-Akutgeriatrie
+Akutmedizin
 
-Kantonsspital
-4410 Liestal
+AG *
 
-öffentl.
+Klinik Barmelweid
+5017 Barmelweid
 
-voll subventioniert
+Pneumologie, Schlaflabor
 
-Geriatrie
+BS
 
-Betten Bemerkungen
-Dienstleistung erfolgt
-in den Betten der
+Bürgerspital Basel
+Chrischonaklinik
+4126 Bettingen
+
 Rehabilitation
-50
 
-Kant. Psychiatrische Klinik
-4410 Liestal
+BS
 
-öffentl.
+REHAB Zentrum für Querschnittgelähmte und Hirnverletzte
+4000 Basel
 
-Kantonsspital
-4242 Laufen
+Behandlung und Rehabilitation
+von Paraplegikern
+Neurorehabilitation
 
-öffentl.
+BS
+
+Psychiatrische Klinik Sonnenhalde 4125 Riehen
+
+Psychiatrie
+
+SO
+
+Solothurner Spitäler AG
+4500 Solothurn
+Standorte:
+- Kantonsspital Olten
+- Bürgerspital Solothurn
+- Spital Grenchen
+- Spital Dornach
+- Klinik Allerheiligenberg
+- Psychiatrische Dienste
+
+Akutmedizin
+Rehabilitation
+Psychiatrie
+
+JU
+
+Hôpital St-Joseph
+2726 Saignelégier
+
+Bezirk Laufen
+
+Akutmedizin
+
+JU
+
+Hôpital de Porrentruy
+2900 Pruntrut
+
+Bezirk Laufen
+
+Akutmedizin
+
+Hôpital de Delémont
+2800 Delsberg
+* Vertrag in Erwägung
+
+Bezirk Laufen
+
+Akutmedizin
 
 1
-2
-3
-4
-5
-
-voll subventioniert
-
-Gerontopsychiatrie
-
-42
-
-voll subventioniert
-
-Geriatrie
-
-22
-
-Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
-Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
-Aufgehoben am 18. Dezember 2001 (GS 34.356), mit Wirkung ab 1. Januar 2002.
-Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
-Fassung vom 16. Dezember 2001 (GS 34.1352), in Kraft seit 1. Januar 2004.
-
-78 - 1.1.2007
 
 Dienstleistung
 erfolgt in den
 Betten der Geriatrie
 
-2
+JU
 
-3
-
-Kant. Altersheim
-4410 Liestal
-
-1
-
-Spezialkrankenhäuser
+Spezialkrankenhäuser2
 Institution
 
 Rechtsträger
@@ -372,165 +498,26 @@ Palliativmedizin
 
 9
 
-subventioniert gem. Vertrag
-
 Behandlung von
 Suchtkranken
 
-10
+15 *
 
-4
-
-5
-
-Cikadeklinik
-privat
-4418 Reigoldswil
-
+Suchtklinik ESTA privat
+subventioniert gem. Vertrag
+4153 Reinach
+* 10 Plätze illeg. Sub.; 5 Plätze Alk. Pat.
 1
 2
 
 Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
-Fassung vom 18. Dezember 2001 (GS 34.356), in Kraft seit 1. Januar 2002.
-
-Bem.
-2
-
-930.122
-
-7
-Ausserkantonale Vertragsspitäler1
-K anton
-
-S pital
-
-V ertragsgebiet
-
-Leistungsauftrag
-
-AG
-
-Regionalspital
-4310 Rheinfelden
-
-Augst, Buus,
-Maisprach,
-Wintersingen
-
-Akutmedizin
-
-AG
-
-Klinik Barmelweid
-5017 Barmelweid
-
-Pneumologie, Schlaflabor
-
-BS
-
-Bürgerspital Basel
-Chrischonaklinik
-4126 Bettingen
-
-Rehabilitation
-
-BS
-
-REHAB Zentrum für
-Querschnittgelähmte
-und Hirnverletzte
-4000 Basel
-
-Behandlung und Rehabilitation von Paraplegikern
-Neurorehabilitation
-
-Psychiatrische Klinik
-Sonnenhalde 4125
-Riehen
-
-Psychiatrie
-
-SO
-
-Psychiatrische Klinik
-4503 Solothurn
-
-Psychiatrie
-
-SO
-
-Bürgerspital
-4500 Solothurn
-
-Akutmedizin
-
-SO
-
-Kantonsspital
-4600 Olten
-
-Akutmedizin
-
-SO
-
-Höhenklinik
-4615 Allerheiligenberg
-
-Rehabilitation
-
-SO
-
-Bezirksspital
-4143 Dornach
-
-Akutmedizin
-
-SO
-
-Spital
-2540 Grenchen
-
-Akutmedizin
-
-JU
-
-Hôpital St-Joseph
-2726 Saignelégier
-
-Bezirk Laufen
-
-Akutmedizin
-
-JU
-
-Hôpital de Porrentruy
-2900 Pruntrut
-
-Bezirk Laufen
-
-Akutmedizin
-
-JU
-
-Hôpital de Delémont
-2800 Delsberg
-
-Bezirk Laufen
-
-Akutmedizin
-
-BS
+Fassung vom 15. April 2008 (GS 36.634), in Kraft seit 1. Mai 2008.
 
 1
 
-Fassung vom 16. Dezember 2003 (GS 34.1352), in Kraft seit 1. Januar 2004.
+Fassung vom 15. April 2008 (GS 36.634), in Kraft seit 1. Mai 2008.
 
-78 - 1.1.2007
-
-B em erkungen
-
-Vertrag in
-Erwägung
+81 - 1.9.2008
 
 930.122
 
