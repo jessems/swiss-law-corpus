@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Ordonnance du 28 mai 1997 sur l'établissement des preuves d'origine"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20070501-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ sur l’établissement des preuves d’origine
 
 632.411.3
 
-du 28 mai 1997 (Etat le 1er mai 2007)
+du 28 mai 1997 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 4, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures1,2
+vu les art. 3, al. 2, 4, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982 sur les mesures
+économiques extérieures1,2
 arrête:
 Art. 1
 
@@ -44,8 +45,8 @@ RO 1997 1382
 1
 RS 946.201
 2
-Nouvelle teneur selon le ch. 21 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 9 avril 2008 sur l’attestation de
+l’origine non préférentielle des marchandises (RS 946.31).
 3
 RS 632.421.0
 4
