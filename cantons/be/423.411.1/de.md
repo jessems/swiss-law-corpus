@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Verordnung über die kulturellen Kommissionen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/117622/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/117632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -47,11 +47,11 @@ Musikkommission,
 
 f
 
-Kommission für Foto und Film,
+Kommission für Foto und Film.
 
 g
 
-Kommission für angewandte Kunst.
+... [Aufgehoben am 5. 3. 2008]
 
 Art. 2
 Allgemeine Aufgaben
@@ -175,3 +175,5 @@ BAG 98–73, in Kraft am 1. 3. 1999
 BAG 04–86, in Kraft am 1. 1. 2005
 2.11.2005 V
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
+5.3.2008 V
+über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 08–32 (II.), in Kraft am 1. 5. 2008
