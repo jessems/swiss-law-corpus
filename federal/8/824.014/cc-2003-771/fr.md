@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Ordonnance du DFE du 22 décembre 2003 sur les indemnités des membres des commissions du service civil"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du service civil
 
 824.014
 
-du 22 décembre 2003 (Etat le 9 mai 2006)
+du 22 décembre 2003 (Etat le 1er mai 2008)
 
 Le Département fédéral de l’économie,
 vu l’art. 17, al. 2, de l’ordonnance du 3 juin 1996 sur les commissions1,
@@ -226,38 +226,13 @@ Introduit par le ch. I de l’O du DFE du 20 avril 2006, en vigueur depuis le 1e
 
 824.014
 
+Section 29
+
 Travail d'intérêt général
 
-Section 2
-Indemnités des membres de la commission de reconnaissance
-(art. 43 de la LF du 6 oct. 1995 sur le service civil9)
+...
 
-Art. 6
-
-Indemnités journalières
-
-1 L’indemnité journalière est de 150 francs.
-2 Celle des membres exerçant une activité lucrative indépendante est de 250 francs.
-3 La préparation des séances est incluse dans l’indemnité journalière.
-4 En accord avec l’organe d’exécution, le président reçoit pour les prestations four-
-
-nies en dehors des séances des indemnités journalières déterminées selon le travail
-accompli.
-5 Le président décide, en accord avec l’organe d’exécution, s’il y a lieu d’accorder à
-
-certains membres des indemnités journalières supplémentaires pour l’étude de dossiers spéciaux, la préparation d’exposés ou encore la rédaction de rapports; le cas
-échéant, il vise les décomptes des membres.
-Art. 7
-
-Autres indemnités
-
-Pour les prises de position traitées par voie de circulation, les membres reçoivent
-une indemnité de 100 francs par envoi.
-Art. 8
-
-Décomptes
-
-Les membres présentent chaque semestre leur décompte à l’organe d’exécution.
+Art. 6 à 8
 
 Section 3
 
@@ -281,14 +256,6 @@ Indemnités versées au président
 
 Les indemnités versées au président de chaque commission sont fixées selon les tarifs appliqués aux membres qui exercent une activité lucrative indépendante.
 
-9
-
-4
-
-RS 824.0
-
-Indemnités des membres des commissions du service civil
-
 Section 4
 
 Dispositions finales
@@ -296,8 +263,6 @@ Dispositions finales
 Art. 12
 
 Abrogation du droit en vigueur
-
-824.014
 
 L’ordonnance du 18 juin 1996 sur les indemnités des membres des commissions du
 service civil10 est abrogée.
@@ -307,14 +272,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
+9
 10
 
+4
+
+Abrogée par le ch. I de l’O du DFE du 15 avril 2008 (RO 2008 1795).
 [RO 1996 2114, 1998 2632, 1999 1107]
-
-5
-
-824.014
-
-6
-
-Travail d'intérêt général
