@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180901/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/180902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
@@ -447,88 +447,61 @@ Unterhaltsbeiträgen zu verrechnen.
 
 § 21
 
-Alimenteninkasso
+Alimenteninkasso 12
 1. anerkannte Rechtstitel
 
 1 Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 45 Abs. 3 des Sozialhilfegesetzes gelten
-rechtskräftige Urteile und Entscheide über vorsorgliche Massnahmen, die schweizerische Gerichte gefällt haben,
 insbesondere:
 
 1.
 
-Scheidungs- und Trennungsurteile (Art. 152 und 156 ZGB);
+rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge gemäss den
+Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
 
 2.
 
-Entscheid über vorsorgliche Massnahmen im Eheschutzverfahren (Art. 173 Abs. 1 und 2 sowie Art. 176 ZGB);
+von der Vormundschaftsbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB);
 
 3.
 
-Entscheid über vorsorgliche Massnahmen im Ehetrennungs- beziehungsweise Ehescheidungsverfahren (Art. 145
-Abs. 2 ZGB);
+schriftliche Schuldanerkennungen über Unterhaltsbeiträge.
+2 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
 
-4.
-
-Unterhaltsurteile (Art. 279 ZGB) oder Entscheide über vorsorgliche Massnahmen im Unterhaltsverfahren (Art. 281
-ZGB);
-
-5.
-
-von der zuständigen Behörde genehmigte Unterhaltsverträge (Art. 287 ZGB).
-
-2 Unterhaltsbeiträge, die aufgrund einer schriftlichen Schuldanerkennung geschuldet werden, gelten ohne besonderes
-Anerkennungsverfahren als anerkannte Rechtstitel für das Alimenteninkasso.
-3 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
 kantonale Behörde gemäss der Zivilprozessordnung 6 , der Einführungsverordnung zum Lugano-Übereinkommen 7
 sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 8 anerkennt.
-
 § 22
 
-2. Hilfe für unterhaltsberechtigte Ehegatten
+2. Unentgeltlichkeit 12
 
-Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe für unterhaltsberechtigte
-Ehegatten ist unentgeltlich; die Leistung von Auslagen und Kostenvorschüssen, namentlich für den Zahlungsbefehl,
-richtet sich nach den Bestimmungen des Sozialhilfegesetzes betreffend die direkte wirtschaftliche Sozialhilfe.
+Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe ist für Unterhaltsberechtigte
+unentgeltlich; die Leistung von Auslagen und Kostenvorschüssen, namentlich für den Zahlungsbefehl, richtet sich nach
+den Bestimmungen des Sozialhilfegesetzes betreffend die direkte wirtschaftliche Sozialhilfe.
 § 23
 
-Alimentenbevorschussung
+Alimentenbevorschussung 12
 1. anerkannte Rechtstitel
 
-1 Als anerkannte Rechtstitel für die Alimentenbevorschussung gemäss Art. 46 Abs. 2 des Sozialhilfegesetzes gelten
-rechtskräftige Urteile und Entscheide über vorsorgliche Massnahmen, die schweizerische Gerichte gefällt haben,
-insbesondere:
+1 Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 46 Abs. 2 des Sozialhilfegesetzes gelten:
 
 1.
 
-Scheidungs- und Trennungsurteile (Art. 152 ZGB);
+rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge zugunsten von
+Kindern gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht
+der Eltern festlegen;
 
 2.
 
-Entscheid über vorsorgliche Massnahmen im Eheschutzverfahren zugunsten von Kindern (Art. 173 Abs. 1 und Art.
-176 ZGB);
+von der Vormundschaftsbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB);
 
 3.
 
-Entscheid über vorsorgliche Massnahmen im Ehetrennungs- beziehungsweise Ehescheidungsverfahren (Art. 145
-Abs. 2 ZGB);
+schriftliche Schuldanerkennungen über Unterhaltsbeiträge nach Anerkennung durch die Sozialbehörde der
+Politischen Gemeinde beziehungsweise des Kantons gemäss Art. 48 des Sozialhilfegesetzes.
 
-4.
+2 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
+kantonale Behörde gemäss der Zivilprozessordnung, der Einführungsverordnung zum Lugano-Übereinkommen sowie
+der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs anerkennt.
 
-Unterhaltsurteile (Art. 279 ZGB) oder Entscheide über vorsorgliche Massnahmen im Unterhaltsverfahren (Art. 281
-ZGB);
-
-5.
-
-von der zuständigen Behörde genehmigte Unterhaltsverträge (Art. 287 ZGB).
-
-2 Unterhaltsbeiträge, die aufgrund einer schriftlichen Schuldanerkennung geschuldet werden, gelten als anerkannte
-Rechtstitel für die Alimentenbevorschussung, wenn sie von der Sozialbehörde der Politischen Gemeinde anerkannt
-worden sind; vorbehalten bleibt die Zuständigkeit des Kantons gemäss Art. 48 des Sozialhilfegesetzes.
-
-3 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
-
-kantonale Behörde gemäss der Zivilprozessordnung 6 , der Einführungsverordnung zum Lugano-Übereinkommen 7
-sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 8 anerkennt.
 § 24
 
 2. Höchstbetrag
@@ -544,8 +517,8 @@ a) allgemein
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHV-Merkblatt 5.01).
 2 Massgebend sind die jeweils gegenwärtig bestehenden Verhältnisse, umgerechnet auf ein Jahr.
 3 Der bevorschusste Betrag entspricht der Differenz zwischen den anrechenbaren Ausgaben und dem anrechenbaren
-Einkommen; vorbehalten bleibt § 24.
 
+Einkommen; vorbehalten bleibt § 24.
 § 26
 
 b) anrechenbare Ausgaben
@@ -618,7 +591,7 @@ c) anrechenbares Einkommen
 
 1.
 
-Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.–;
+Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.-;
 
 2.
 
@@ -651,6 +624,7 @@ Müssen Kinderalimente für mehrere Schuldnerinnen oder Schuldner bevorschusst w
 Rückforderungsanspruch der Politischen Gemeinde gegenüber den Schuldnerinnen oder Schuldnern in Prozenten zu
 den vollen Unterhaltsbeiträgen aufgeteilt, wenn aufgrund der Berechnung gemäss § 25 nicht die vollen
 Unterhaltsbeiträgen bevorschusst werden.
+
 c)
 
 Wirtschaftliche Sozialhilfe für anerkannte Flüchtlinge
@@ -753,3 +727,7 @@ heute Art. 24 des Steuergesetzes, NG 521.1
 11
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1736, A 2007, 5; in Kraft seit 1. Januar 2007
+
+12
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
