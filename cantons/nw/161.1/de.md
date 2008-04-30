@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.1"
 title: "Gesetz über die kantonalen und kommunalen Behörden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67966/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13249"
 format: "pdf"
 ---
@@ -57,8 +57,9 @@ Art. 4
 3. Verwandtschaft
 
 1 Die Ausschliessungsgründe infolge Verwandtschaft richten sich nach Art. 48 der Kantonsverfassung; ferner können
-auch Ehegatten nicht derselben Behörde angehören.
-2 Der auf einer Ehe beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung bestehen.
+auch Ehegatten und Personen in eingetragener Partnerschaft nicht derselben Behörde angehören. 19
+2 Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren
+Auflösung bestehen. 19
 3 Personen dürfen nicht zur Wahl vorgeschlagen werden, wenn gegen sie infolge Verwandtschaft mit einer bereits
 gewählten Person, deren Amtsdauer nicht abgelaufen ist, ein Ausschliessungsgrund vorliegt. 13
 4 Werden durch geheime Wahl in einem Wahlkreis oder durch die Wahl in verschiedenen Wahlkreisen für die gleiche
@@ -77,8 +78,8 @@ Gerichtsgesetzes 2 genannten Fällen.
 2 Vollamtliche kantonale Beamte gemäss Art. 1 und 2 des Beamtengesetzes 5 dürfen nicht dem Regierungsrat und
 
 vollamtliche kommunale Beamte weder dem Regierungsrat noch dem administrativen Rat der betreffenden Gemeinde
-angehören; Art. 89 Abs. 2 der Kantonsverfassung bleibt vorbehalten.
 
+angehören; Art. 89 Abs. 2 der Kantonsverfassung bleibt vorbehalten.
 Art. 6
 
 2. Behebung
@@ -167,7 +168,6 @@ Art. 11
 d) Rekurs
 
 Die Abweisung einer Wahlablehnung kann binnen zehn Tagen beim Verwaltungsgericht angefochten werden.
-
 Art. 12
 
 e) Bussen
@@ -268,8 +268,8 @@ Art. 16
 Amtsdauer
 
 1 Die Amtsdauer der Behörden beträgt vier Jahre.
-2 Sie beginnt mit der Wahl, sofern durch die Gesetzgebung nicht etwas anderes bestimmt wird.
 
+2 Sie beginnt mit der Wahl, sofern durch die Gesetzgebung nicht etwas anderes bestimmt wird.
 3 Die Wahl der Behörden ist im Rahmen der Gesetzgebung so anzuordnen, dass die Amtsdauer mit jener des
 Landrates zusammenfällt.
 
@@ -314,7 +314,7 @@ Einberufung der Behörden
 
 1.
 
-wenn es die Geschäftsleitung vorsieht;
+wenn es die Geschäftsordnung vorsieht;
 
 2.
 
@@ -336,11 +336,17 @@ Ausstand
 
 in eigener Sache, oder wenn es sonst ein unmittelbares persönliches Interesse am Ausgang des Geschäftes hat;
 
-2.
+2. 19
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder
-verschwägert ist sowie in Sachen der Ehegatten und der Ehegatten von Geschwistern;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
+oder verschwägert ist;
 
+2a. 19
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft;
+2b. 19
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft von Geschwistern;
 3.
 
 in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
@@ -351,10 +357,10 @@ Beirat oder Beistand es ist;
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der es als Organ angehört, und in
 Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied es ist;
 
-5.
+5. 19
 
-in Sachen, in denen es mit dem Anwalt oder Bevollmächtigten einer Partei in einem Verwandtschaftsverhältnis
-gemäss Ziff. 2 steht;
+in Sachen, in denen es mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer
+Partei in einem Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
 
 6.
 
@@ -421,9 +427,10 @@ gegenüber der Behörde, deren Mitglied man ist, in deren Zuständigkeitsbereich
 3.
 
 wo die Gesetzgebung Ausnahmen vorsieht.
-Entbindung vom Amtsgeheimnis 10
 
 Art. 27a
+
+Entbindung vom Amtsgeheimnis 10
 
 1 Zuständig für die Entbindung vom Amtsgeheimnis sind folgende Behörden:
 
@@ -447,8 +454,8 @@ Interessen, zum Schutz der Persönlichkeit von Privaten oder aus Rücksicht auf 
 3 Wenn die Behörde am Amtsgeheimnis festhält, begründet sie ihren Entscheid. Sie kann anstelle der Erteilung von
 Auskünften oder der Herausgabe von Akten einen besonderen Bericht erstatten.
 4 Hält eine Aufsichtskommission nach dem Entscheid der Behörde an einem Akteneinsichtsbegehren fest, sind ihr die
-Akten zu überweisen.
 
+Akten zu überweisen.
 2.
 
 Rechte
@@ -458,7 +465,6 @@ Art. 28
 Besoldungsregelung 16
 
 1 Die Besoldung der Mitglieder der kantonalen Behörden richtet sich nach dem Gesetz über die Entschädigung der
-
 Behördenmitglieder (Entschädigungsgesetz) 15 .
 2 Die Besoldung der Mitglieder der kommunalen Behörden wird durch die Gemeindeversammlung festgesetzt.
 
@@ -636,6 +642,7 @@ Art. 38d
 e) Rechtsmittel 12
 
 Disziplinarentscheide können durch die betroffene Person binnen 20 Tagen nach erfolgter Zustellung beim
+
 Verwaltungsgericht angefochten werden.
 Art. 38e
 
@@ -644,7 +651,6 @@ f) Revision 12
 1 Die Wiederaufnahme des Disziplinarverfahrens kann innerhalb von fünf Jahren nach dem rechtskräftigen Entscheid
 von der betroffenen Person verlangt werden, wenn sie neue erhebliche Beweismittel beibringen kann, die ihr vorher nicht
 zur Verfügung gestanden sind.
-
 2 Das Disziplinarverfahren ist von Amtes wegen wieder aufzunehmen, wenn der Disziplinarbehörde nachträglich
 Tatsachen zur Kenntnis gelangen, welche die volle oder teilweise Aufhebung der ausgefällten Disziplinarstrafe
 rechtfertigen.
@@ -660,8 +666,8 @@ g) Verfolgungsverjährung 17
 1 Disziplinartatbestände verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände eine
 längere Verjährungsfrist vorsieht, gilt diese auch für das Disziplinarrecht.
 2 Während der Dauer eines Disziplinarverfahrens sowie einer strafrechtlichen Untersuchung ruht die disziplinarische
-Verjährung; Art. 98 StGB 18 ist anwendbar.
 
+Verjährung; Art. 98 StGB 18 ist anwendbar.
 2.
 
 Strafrechtliche Verantwortlichkeit
@@ -800,3 +806,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 18
 
 SR 311.0
+
+19
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
