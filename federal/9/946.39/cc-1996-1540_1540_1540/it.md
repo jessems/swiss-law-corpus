@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540"
 title: "Ordinanza del 17 aprile 1996 concernente le regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo (Ordinanza sulle regole d'origine, OROPT)"
 short: "OROPT"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20040401-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ di preferenze tariffali ai Paesi in sviluppo
 946.39
 
 (Ordinanza sulle regole d’origine, OROPT)
-del 17 aprile 1996 (Stato 23 marzo 2004)
+del 17 aprile 1996 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 capoverso 1 del decreto del 9 ottobre 19811
-sulle preferenze tariffali ;
-visto l’articolo 7 capoverso 2 della legge federale del 1° ottobre 19252 sulle dogane,
+visto l’articolo 2 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
+tariffali;
+visti gli articoli 3 capoverso 2 e 7 capoverso 5 della legge federale del
+25 giugno 19822 sulle misure economiche esterne,3
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -30,9 +31,9 @@ Art. 1
 
 Principio
 
-1 Le preferenze tariffali secondo l’ordinanza del 29 gennaio 19973 concernente le
+1 Le preferenze tariffali secondo l’ordinanza del 29 gennaio 19974 concernente le
 
-aliquote di dazio preferenziali a favore dei Paesi in sviluppo sono concesse se:4
+aliquote di dazio preferenziali a favore dei Paesi in sviluppo sono concesse se:5
 a.
 
 le merci sono prodotti originari (capitolo 2) di un Paese beneficiario secondo
@@ -48,8 +49,7 @@ all’importazione sono presentate le corrispondenti prove dell’origine (capit
 
 d.
 
-i Paesi interessati forniscono assistenza per il controllo delle prove
-dell’origine e soddisfano le condizioni della collaborazione amministrativa
+i Paesi interessati forniscono assistenza per il controllo delle prove dell’origine e soddisfano le condizioni della collaborazione amministrativa
 (capitolo 5).
 
 2 I certificati d’origine sostitutivi, modulo A, impiegati quale prova dell’origine per
@@ -64,11 +64,14 @@ RU 1996 1540
 1
 RS 632.91
 2
-RS 631.0
+RS 946.201
 3
-RS 632.911
+Nuovo testo giusta il n. 4 dell'all. all'O del 9 apr. 2008 sull’attestazione dell’origine non
+preferenziale delle merci (RS 946.31).
 4
-Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1451).
+RS 632.911
+5
+Nuovo testo giusta il n. I dell’O del 5 mar. 2004 (RU 2004 1451).
 
 1
 
@@ -83,11 +86,11 @@ La presente ordinanza è applicabile:
 a.
 
 nella Svizzera e nelle regioni incluse nel suo territorio doganale, ossia nel
-Principato del Liechtenstein5 e nel Comune tedesco di Büsingen am Hochrhein6; e
+Principato del Liechtenstein6 e nel Comune tedesco di Büsingen am Hochrhein7; e
 
 b.
 
-agli scambi con i Paesi e territori beneficiari7 (designati qui appresso Paesi
+agli scambi con i Paesi e territori beneficiari8 (designati qui appresso Paesi
 beneficiari).
 
 Art. 3
@@ -96,11 +99,11 @@ Definizioni
 
 Ai sensi della presente ordinanza s’intende per:
 
-5
 6
 7
 8
 9
+10
 
 2
 
@@ -124,7 +127,7 @@ merci: sia i materiali sia i prodotti;
 e.
 
 valore in dogana: il valore determinato conformemente all’Accordo del
-15 aprile 19948 relativo all’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio 1994 (Accordo OMC sul valore in
+15 aprile 19949 relativo all’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio 1994 (Accordo OMC sul valore in
 dogana);
 
 f.
@@ -143,13 +146,12 @@ h.
 
 capitoli e posizioni: i capitoli e le posizioni (codice a quattro cifre) della
 nomenclatura conformemente alla Convenzione internazionale del 14 giugno
-19839 sul sistema armonizzato di designazione e di codificazione delle merci
-(denominato nella presente ordinanza «Sistema armonizzato» o «SA»);
+198310 sul sistema armonizzato di designazione e di codificazione delle merci (denominato nella presente ordinanza «Sistema armonizzato» o «SA»);
 
 RS 0.631.112.514
 RS 0.631.112.136
-RS 632.911 Allegato 2
-RS 0.632.20 Allegato 1. A9
+RS 632.911, all. 2
+RS 0.632.20, all. 1. A9
 RS 0.632.11
 
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
@@ -163,8 +165,7 @@ classificare: il fatto di assegnare a prodotti o materiali una determinata posiz
 k.
 
 invii: prodotti inviati simultaneamente da un esportatore ad un destinatario
-oppure trasportati con un unico documento di trasporto oppure, qualora
-questo mancasse, inclusi in un’unica fattura.
+oppure trasportati con un unico documento di trasporto oppure, qualora questo mancasse, inclusi in un’unica fattura.
 
 Capitolo 2: Prodotti d’origine
 Sezione 1: Disposizioni generali
@@ -188,16 +189,14 @@ lavorati o trasformati.
 beneficiario se in questo Paese sono stati lavorati o trasformati e se questi procedimenti costituiscono più di un trattamento minimo ai sensi dell’articolo 7.
 3 Sono considerati prodotti originari della Svizzera i prodotti che ai sensi del capoverso 1 sono stati ottenuti o fabbricati interamente in Svizzera, oppure che vi sono
 stati sufficientemente lavorati o trasformati.
-4 Per quanto la Comunità europea e la Norvegia applichino disposizioni per la
-concessione di preferenze tariffali ai Paesi in sviluppo, che corrispondano alle disposizioni della presente ordinanza, i prodotti d’origine di cui ai capitoli 25–97 del
-Sistema armonizzato della Comunità europea e della Norvegia10 sono considerati
-prodotti d’origine di un Paese beneficiario se in questo Paese sono stati lavorati o
-trasformati e se questi procedimenti costituiscono più di un trattamento minimo ai
-sensi dell’articolo 7.11
+4 Per quanto la Comunità europea e la Norvegia applichino disposizioni per la concessione di preferenze tariffali ai Paesi in sviluppo, che corrispondano alle disposizioni della presente ordinanza, i prodotti d’origine di cui ai capitoli 25–97 del Sistema armonizzato della Comunità europea e della Norvegia11 sono considerati prodotti
+d’origine di un Paese beneficiario se in questo Paese sono stati lavorati o trasformati
+e se questi procedimenti costituiscono più di un trattamento minimo ai sensi
+dell’articolo 7.12
 5 Il capoverso 4 si applica unicamente ai prodotti d’origine della Comunità europea o
 
 della Norvegia che sono trasportati direttamente nel Paese beneficiario; l’articolo 18
-si applica per analogia.12
+si applica per analogia.13
 Art. 5
 
 Prodotti interamente ottenuti o fabbricati
@@ -205,16 +204,14 @@ Prodotti interamente ottenuti o fabbricati
 1 Sono considerati come interamente ottenuti o fabbricati in un Paese beneficiario o
 
 nella Svizzera:
-a.
-10
+
 11
 12
-
-i prodotti minerali estratti dal loro suolo o dal loro fondo marino;
+13
 
 RS 0.632.401.021
 Introdotto dal n. I dell’O del 19 ago. 1998 (RU 1998 2035). Nuovo testo giusta il n. I
-dell'O del 5 mar. 2004 (RU 2004 1451).
+dell’O del 5 mar. 2004 (RU 2004 1451).
 Introdotto dal n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
 
 3
@@ -222,6 +219,10 @@ Introdotto dal n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1
 946.39
 
 Commercio con l’estero
+
+a.
+
+i prodotti minerali estratti dal loro suolo o dal loro fondo marino;
 
 b.
 
@@ -283,7 +284,7 @@ c.
 che appartengono almeno per metà a cittadini del Paese beneficiario o della
 Svizzera o a una società con sede principale in Svizzera o nel Paese beneficiario e nella quale i dirigenti, il presidente del consiglio d’amministrazione
 e la maggior parte dei membri di questo consiglio sono cittadini di detto
-Paese o della Svizzera e, qualora si tratti di società di persone o di società a
+Pese o della Svizzera e, qualora si tratti di società di persone o di società a
 responsabilità limitata, di cui la metà almeno del capitale appartiene a questo
 Paese o alla Svizzera oppure a corporazioni di diritto pubblico o a cittadini
 di questo Paese o della Svizzera; e
@@ -318,25 +319,23 @@ Lavorazione o trasformazione sufficienti
 
 1 I materiali di cui ai capitoli 1-24 del Sistema armonizzato sono considerati suffi-
 
-cientemente lavorati o trasformati se il prodotto ottenuto è classificato in una posizione differente da quella in cui è classificato ciascun materiale non originario
-utilizzato.13
+cientemente lavorati o trasformati se il prodotto ottenuto è classificato in una posizione differente da quella in cui è classificato ciascun materiale non originario utilizzato.14
 2 Per i prodotti di cui ai capitoli 1-24 del Sistema armonizzato figuranti nelle colon-
 
 ne 1 e 2 della lista dell’allegato 1, invece delle condizioni di cui al capoverso 1 si
-applicano le condizioni menzionate nella colonna 3 di detta lista.14
+applicano le condizioni menzionate nella colonna 3 di detta lista.15
 2bis I materiali non originari di cui ai capitoli 25-97 del Sistema armonizzato sono
 considerati sufficientemente lavorati o trasformati se sono adempite le condizioni di
-cui alle colonne 3 o 4 della lista dell’allegato 1.15
+cui alle colonne 3 o 4 della lista dell’allegato 1.16
 3 Se nella colonna 3 dell’allegato 1 è usata una regola percentuale per determinare il
 
 carattere originario di un prodotto, il valore aggiunto dovuto alla lavorazione o alla
 trasformazione è calcolato deducendo dal prezzo franco fabbrica di tale prodotto il
 valore in dogana delle materie importate da Paesi terzi nel Paese beneficiario o nella
 Svizzera.
-4 In deroga ai capoversi 1, 2 e 2bis è lecito utilizzare materie non originarie nella
-fabbricazione di un determinato prodotto, sempre che il loro valore non superi il 5
-per cento del prezzo franco fabbrica del prodotto; sono eccettuati i prodotti di cui ai
-capitoli 50-63 del Sistema armonizzato.16
+4 In deroga ai capoversi 1, 2 e 2bis è lecito utilizzare materie non originarie nella fabbricazione di un determinato prodotto, sempre che il loro valore non superi il 5 per
+cento del prezzo franco fabbrica del prodotto; sono eccettuati i prodotti di cui ai
+capitoli 50-63 del Sistema armonizzato.17
 
 Art. 7
 
@@ -345,10 +344,10 @@ Lavorazione o trasformazione insufficienti
 Sono considerate insufficienti per il conferimento del carattere originario le seguenti
 lavorazioni o trasformazioni, indipendentemente dall’adempimento o meno dell’articolo 6 capoverso 1:
 
-13
 14
 15
 16
+17
 
 a.
 
@@ -411,8 +410,7 @@ Unità da prendere in considerazione
 secondo il Sistema armonizzato.
 2 Ogni gruppo o complesso di prodotti che secondo il Sistema armonizzato è classi-
 
-ficato in un’unica posizione costituisce quale complesso l’unità da prendere in
-considerazione nella determinazione dell’origine.
+ficato in un’unica posizione costituisce quale complesso l’unità da prendere in considerazione nella determinazione dell’origine.
 3 Quando una partita consiste di vari prodotti identici fra di loro, classificati nella
 
 medesima posizione del Sistema armonizzato, per determinare l’origine ogni prodotto va considerato singolarmente.
@@ -447,11 +445,11 @@ considerato tuttavia prodotto d’origine se il valore dei prodotti che non sono
 
 6
 
-946.39
-
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
 Art. 11
+
+946.39
 
 Elementi neutri
 
@@ -484,12 +482,7 @@ presente ordinanza o di provvedere al loro rispetto e di soddisfare le condizion
 
 d.
 
-il segretariato del gruppo regionale ha notificato
-l’adempimento dei presupposti di cui alle lettere a a c.
-
-alla
-
-Svizzera
+il segretariato del gruppo regionale ha notificato alla Svizzera l’adempimento dei presupposti di cui alle lettere a a c.
 
 2 Le merci escluse dal cumulo regionale figurano nell’allegato 5.
 3 I Paesi beneficiari che fanno parte di un gruppo regionale ai quali è concesso il
@@ -555,15 +548,16 @@ Art. 15
 industrie, il Dipartimento federale dell’economia pubblica può, col consenso del
 Dipartimento federale delle finanze, autorizzare deroghe limitate nel tempo alle
 disposizioni della presente ordinanza a favore dei Paesi in sviluppo meno avanzati
-secondo l’allegato 2 parte 2 dell’ordinanza del 29 gennaio 199717 concernente le
+secondo l’allegato 2 parte 2 dell’ordinanza del 29 gennaio 199718 concernente le
 aliquote di dazio preferenziali a favore dei Paesi in sviluppo. A tal fine, il Paese
-beneficiario interessato presenta una domanda alla Svizzera.18
+beneficiario interessato presenta una domanda alla Svizzera.19
 2 Nell’esame delle domande si tiene conto in particolare:
 
 a.
 
-17
 18
+
+19
 
 8
 
@@ -571,8 +565,10 @@ dei casi nei quali l’applicazione delle regole d’origine comprometterebbe
 sensibilmente o annullerebbe per un settore industriale esistente nel Paese interessato la possibilità di continuare le sue esportazioni in Svizzera o lo
 costringerebbe addirittura a cessare la sua attività;
 
-RS 632.911
-Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1451).
+[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
+1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751. RU 2007 875
+art. 9]. Vedi ora l’O del 16 mar. 2007 sulle preferenze tariffali (RS 632.911).
+Nuovo testo giusta il n. I dell’O del 5 mar. 2004 (RU 2004 1451).
 
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
@@ -582,8 +578,7 @@ b.
 
 dei casi in cui si può chiaramente dimostrare che importanti investimenti in
 un’industria potrebbero essere scoraggiati dalle regole d’origine e nei quali
-una deroga che favorisse l’attuazione di un programma di investimenti
-consentirebbe di conformarsi a dette norme in fasi successive;
+una deroga che favorisse l’attuazione di un programma di investimenti consentirebbe di conformarsi a dette norme in fasi successive;
 
 c.
 
@@ -692,8 +687,7 @@ Paesi che quello beneficiario o della Svizzera, eventualmente anche con un
 trasbordo o un immagazzinamento provvisorio in questi Paesi, sempre che:
 1. il transito attraverso questi Paesi sia giustificato da motivi geografici o
 da ragioni esclusivamente tecniche,
-2. nei Paesi di transito o di immagazzinamento i prodotti siano rimasti
-sotto sorveglianza doganale e non siano stati messi in circolazione, e
+2. nei Paesi di transito o di immagazzinamento i prodotti siano rimasti sotto sorveglianza doganale e non siano stati messi in circolazione, e
 3. nei Paesi di transito o di immagazzinamento i prodotti abbiano subìto
 soltanto i trattamenti, lo scarico o il carico o l’imballaggio, non tuttavia
 per la vendita al minuto, necessari alla loro conservazione;
@@ -703,9 +697,8 @@ c.
 sono stati trasportati attraverso il territorio della Norvegia o della Comunità
 europea e in seguito sono totalmente o parzialmente riesportati in Svizzera o
 nel Paese beneficiario, sempre che nei Paesi di transito o di immagazzinamento:
-1. siano rimasti sotto sorveglianza doganale e non siano stati messi in
-circolazione, e
-2.19 sono stati trattati o frazionati soltanto ai sensi della lettera b numero 3;
+1. siano rimasti sotto sorveglianza doganale e non siano stati messi in circolazione, e
+2.20 sono stati trattati o frazionati soltanto ai sensi della lettera b numero 3;
 
 d.
 
@@ -717,7 +710,7 @@ beneficiario o la Svizzera.
 fornita mediante la produzione alle autorità doganali competenti di:
 a.
 
-19
+20
 
 10
 
@@ -770,8 +763,7 @@ in Svizzera;
 
 c.
 
-i prodotti sono stati inviati in Svizzera nello stato in cui furono spediti
-all’esposizione, e
+i prodotti sono stati inviati in Svizzera nello stato in cui furono spediti all’esposizione, e
 
 d.
 
@@ -811,10 +803,9 @@ un certificato d’origine modulo A (allegato 2) rilasciato dalle autorità doga
 b.
 
 un certificato d’origine sostitutivo modulo A rilasciato dalle autorità doganali della Norvegia o di uno Stato membro della Comunità europea in base
-ad un certificato d’origine modulo A rilasciato dall’organo governativo
-competente del Paese beneficiario; oppure
+ad un certificato d’origine modulo A rilasciato dall’organo governativo competente del Paese beneficiario; oppure
 
-c.20 una dichiarazione su fattura secondo l’articolo 34.
+c.21 una dichiarazione su fattura secondo l’articolo 34.
 2 All’esportazione di prodotti d’origine della Svizzera destinati ai sensi dell’articolo
 
 4 capoverso 2 ad un’ulteriore lavorazione o trasformazione nel Paese beneficiario
@@ -842,15 +833,14 @@ che consistono esclusivamente di merci riservate all’uso personale o familiare
 
 c.
 
-la cui natura e quantità non lasci supporre alcun motivo commerciale
-dell’importazione.
+la cui natura e quantità non lasci supporre alcun motivo commerciale dell’importazione.
 
 3 Il valore globale di questi prodotti non deve superare per i piccoli invii 500 franchi
 
 svizzeri e, per i prodotti contenuti nei bagagli personali dei viaggiatori, 1500 franchi
 svizzeri.
 
-20
+21
 
 12
 
@@ -895,14 +885,14 @@ Compilazione del modulo
 1 Il modulo dev’essere compilato completamente in lingua francese o inglese; è
 
 eccettuata la casella 2 la cui compilazione è facoltativa.
-2 Se il modulo è compilato a mano, occorre utilizzare una penna a inchiostro o a
+2 Se il modulo è compilato a mano, occorre utilizzare una penna a inchiostro o a sfe-
 
-sfera e scrivere in stampatello.
-3 Il Paese d’importazione da iscrivere nella casella 12 è la Svizzera; se le altre
+ra e scrivere in stampatello.
+3 Il Paese d’importazione da iscrivere nella casella 12 è la Svizzera; se le altre dispo-
 
-disposizioni della presente ordinanza sono soddisfatte, è ammesso anche iscrivere
-«Norvegia» o «Comunità europea». La firma dell’importatore o del suo rappresentante dev’essere autografa.
-Art. 2521
+sizioni della presente ordinanza sono soddisfatte, è ammesso anche iscrivere «Norvegia» o «Comunità europea». La firma dell’importatore o del suo rappresentante
+dev’essere autografa.
+Art. 2522
 
 Procedura in caso di cumulo con prodotti originari della Svizzera,
 della CE o della Norvegia
@@ -918,7 +908,7 @@ questo caso i certificati d’origine modulo A devono recare nella casella 4
 l’annotazione «CUMUL SUISSE» oppure «SWISS CUMULATION», «CUMUL
 CE» oppure «EC CUMULATION», «CUMUL NORVÈGE» oppure «NORWAY
 
-21
+22
 
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
 
@@ -942,8 +932,7 @@ a.
 
 b.
 
-l’organo governativo competente ha verificato il carattere originario dei
-prodotti e l’esattezza dei dati iscritti nel modulo;
+l’organo governativo competente ha verificato il carattere originario dei prodotti e l’esattezza dei dati iscritti nel modulo;
 
 c.
 
@@ -960,18 +949,16 @@ Termine per la presentazione
 1 Il certificato d’origine va presentato alle autorità doganali svizzere che procedono
 
 allo sdoganamento, entro 10 mesi dalla data del rilascio da parte dell’organo governativo competente del Paese beneficiario.
-2 Le
+2 Le autorità doganali svizzere possono accettare certificati d’origine presentati tar-
 
-autorità doganali svizzere possono accettare certificati d’origine presentati
-tardivamente se:
+divamente se:
 a.
 
 non è stato possibile rispettare i termini per cause di forza maggiore o circostanze straordinarie; o
 
 b.
 
-i prodotti in questione sono stati presentati loro prima della scadenza del
-termine.
+i prodotti in questione sono stati presentati loro prima della scadenza del termine.
 
 Art. 28
 
@@ -982,14 +969,10 @@ Rilascio a posteriori
 particolari non è stato rilasciato al momento dell’esportazione, il certificato d’origine
 può essere eccezionalmente rilasciato dopo l’esportazione effettiva dei prodotti ai
 quali si riferisce, sempre che i prodotti non siano stati esportati prima della comunicazione alla Svizzera delle informazioni esigibili secondo l’articolo 43 capoverso 1.
-2 L’organo
+2 L’organo governativo competente rilascia un certificato d’origine a posteriori sol-
 
-governativo competente rilascia un certificato d’origine a posteriori
-soltanto dopo aver verificato se le indicazioni figuranti nella domanda
-dell’esportatore corrispondono a quelle dei documenti d’esportazione e se al
-momento dell’esportazione dei prodotti non era già stato rilasciato un certificato
-d’origine modulo A.
-
+tanto dopo aver verificato se le indicazioni figuranti nella domanda dell’esportatore
+corrispondono a quelle dei documenti d’esportazione e se al momento dell’esportazione dei prodotti non era già stato rilasciato un certificato d’origine modulo A.
 3 I certificati d’origine devono recare nella casella 4 la nota «DÉLIVRÉ A POSTE-
 
 RIORI» oppure «ISSUED RETROSPECTIVELY».
@@ -1077,9 +1060,7 @@ nella casella 2 può essere iscritto il nome del destinatario finale;
 
 d.
 
-nelle caselle 3 a 9 occorre trascrivere tutti i dati figuranti nel certificato
-originale, concernenti i prodotti d’origine riesportati, incluse le eventuali
-menzioni di cui all’articolo 25 capoverso 2.22
+nelle caselle 3 a 9 occorre trascrivere tutti i dati figuranti nel certificato originale, concernenti i prodotti d’origine riesportati, incluse le eventuali menzioni di cui all’articolo 25 capoverso 2.23
 
 e.
 
@@ -1100,7 +1081,8 @@ nella casella 10 va iscritto il riferimento alla fattura del riesportatore;
 g.
 
 nella casella 12 occorre iscrivere i dati concernenti il Paese d’origine e il
-Paese destinatario figuranti nel certificato originale. Questa casella deve recare la firma autografa del riesportatore.
+Paese destinatario figuranti nel certificato originale. Questa casella deve
+recare la firma autografa del riesportatore.
 
 3 Sempre che firmi in buona fede la casella 12 del certificato d’origine sostitutivo, il
 
@@ -1109,9 +1091,9 @@ Art. 33
 
 Visto delle autorità doganali
 
-1 Il visto dev’essere apposto nella casella 11 dall’autorità doganale competente.
+1 Il visto dev’essere apposto nella casella 11 dall’autorità doganale competente. Que-
 
-Questa è responsabile soltanto del rilascio del certificato d’origine sostitutivo.
+sta è responsabile soltanto del rilascio del certificato d’origine sostitutivo.
 2 L’autorità doganale iscrive nel certificato originale i pesi, i numeri e la natura dei
 
 pacchi rispediti nonché il numero di serie del certificato d’origine sostitutivo.
@@ -1119,7 +1101,7 @@ pacchi rispediti nonché il numero di serie del certificato d’origine sostitut
 
 fotocopia del certificato originario e allegarla al certificato d’origine sostitutivo.
 
-Sezione 4:23 Dichiarazione su fattura
+Sezione 4:24 Dichiarazione su fattura
 Art. 34
 1 Una dichiarazione su fattura può essere rilasciata:
 
@@ -1129,26 +1111,24 @@ da un esportatore abilitato in Svizzera che dispone di un’autorizzazione della
 Direzione generale delle dogane a rilasciare prove d’origine in virtù della
 procedura semplificata in caso di esportazione in un Paese beneficiario; la
 procedura è retta per analogia dalle disposizioni dell’accordo del 22 luglio
-197224 fra la Svizzera e la Comunità Economica Europea;
+197225 fra la Svizzera e la Comunità Economica Europea;
 
 b.
 
-da ciascun esportatore per spedizioni di prodotti d’origine il cui valore
-complessivo non superi 7500 franchi svizzeri.
+da ciascun esportatore per spedizioni di prodotti d’origine il cui valore complessivo non superi 7500 franchi svizzeri.
 
 2 La dichiarazione su fattura è inoltre rilasciata alle condizioni seguenti:
 
 a.
-22
 23
 24
+25
 
 16
 
-dev’essere compilata dall’esportatore e recare la forma autografa dello
-stesso. Gli esportatori abilitati sono esonerati dalla firma autografa;
+dev’essere compilata dall’esportatore e recare la forma autografa dello stesso. Gli esportatori abilitati sono esonerati dalla firma autografa;
 
-Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1451).
+Nuovo testo giusta il n. I dell’O del 5 mar. 2004 (RU 2004 1451).
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
 RS 0.632.401
 
@@ -1187,7 +1167,7 @@ a.
 un certificato d’origine modulo A rilasciato dalle autorità doganali o da altri
 organi governativi del Paese beneficiario; oppure
 
-b.25 una dichiarazione su fattura rilasciata nel Paese beneficiario secondo l’articolo 34.
+b.26 una dichiarazione su fattura rilasciata nel Paese beneficiario secondo l’articolo 34.
 Art. 36
 
 Esportazioni da un Paese di un gruppo regionale in Svizzera
@@ -1201,7 +1181,7 @@ a.
 un certificato d’origine modulo A rilasciato dalle autorità doganali o da altri
 organi governativi del Paese beneficiario; oppure
 
-b.26 una dichiarazione su fattura rilasciata nel Paese beneficiario secondo l’articolo 34.
+b.27 una dichiarazione su fattura rilasciata nel Paese beneficiario secondo l’articolo 34.
 2 Le prove dell’origine di cui al capoverso 1 possono essere rilasciate soltanto se nel
 
 Paese beneficiario dal quale è esportato un prodotto originario in Svizzera vi sono
@@ -1209,8 +1189,8 @@ prove dell’origine valide secondo l’articolo 35.
 3 I capoversi 1 e 2 sono applicabili indipendentemente dal fatto che il prodotto d’ori-
 
 gine inviato in Svizzera sia stato lavorato o trasformato nell’ultimo Paese esportatore.
-25
 26
+27
 
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
@@ -1265,14 +1245,11 @@ questione.
 gine modulo A o della dichiarazione su fattura all’organo governativo competente
 del Paese beneficiario oppure, qualora si tratti di un certificato d’origine sostitutivo
 modulo A, alle autorità doganali del Paese di transito in cui è stato rilasciato
-quest’ultimo documento.27
+quest’ultimo documento.28
 3 Se è stata presentata la fattura o una sua copia, essa va pure allegata alla copia della
 prova dell’origine unitamente agli altri documenti probanti.
-4 Le autorità doganali svizzere comunicano all’organo governativo competente del
 
-Paese beneficiario oppure alle autorità doganali del Paese di transito tutte le circo-
-
-27
+28
 
 18
 
@@ -1282,14 +1259,16 @@ Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
 946.39
 
-stanze che inducono a supporre l’inesattezza dei dati figuranti nella prova dell’origine in questione.
+4 Le autorità doganali svizzere comunicano all’organo governativo competente del
+
+Paese beneficiario oppure alle autorità doganali del Paese di transito tutte le circostanze che inducono a supporre l’inesattezza dei dati figuranti nella prova dell’origine in questione.
 5 La risposta dell’organo governativo competente deve permettere di decidere se la
 
 prova dell’origine la cui regolarità è stata messa in dubbio concerne i prodotti effettivamente esportati e se questi possono beneficiare delle preferenze tariffali.
 6 Qualora si tratti di certificati d’origine modulo A rilasciati conformemente all’arti-
 
 colo 25, o di dichiarazioni su fattura rilasciate conformemente all’articolo 34, occorre rinviare una fotocopia o un duplicato del certificato di circolazione delle merci
-EUR. 1 considerato o della dichiarazione su fattura considerata.28
+EUR. 1 considerato o della dichiarazione su fattura considerata.29
 Art. 39
 
 Termini e procedura
@@ -1299,7 +1278,7 @@ Termini e procedura
 autorità doganali svizzere non hanno ricevuto alcuna risposta oppure se la risposta
 non permette di decidere circa l’autenticità del documento in questione o circa
 l’origine effettiva dei prodotti, esse inviano una seconda lettera all’organo governativo competente del Paese beneficiario, rispettivamente alle autorità doganali del
-Paese di transito.29
+Paese di transito.30
 2 Se dopo quattro mesi dall’invio della seconda lettera le autorità doganali svizzere
 non hanno ricevuto alcuna risposta oppure se la risposta non permette di decidere
 circa l’autenticità del documento in questione o sull’origine effettiva dei prodotti, le
@@ -1307,7 +1286,7 @@ preferenze tariffali non sono concesse.
 2bis Se le autorità doganali svizzere possono dimostrare che il documento è contraffatto, falsificato, o che l’origine indicata è scorretta, sebbene la competente autorità
 governativa del Paese beneficiario attesti l’autenticità della prova d’origine, le
 preferenze doganali non sono concesse. L’autorità governativa competente del Paese
-beneficiario viene informata.30
+beneficiario viene informata.31
 3 Durante il controllo a posteriori la prescrizione doganale è sospesa.
 
 Art. 40
@@ -1323,14 +1302,13 @@ medesimo gruppo regionale
 
 Per il controllo a posteriori di prove dell’origine tra Paesi appartenenti al medesimo
 gruppo regionale sono applicabili per analogia le disposizioni del presente capitolo.
-
-28
 29
 30
+31
 
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
 Nuovo testo giusta il n. I dell’O del 19 ago. 1998, in vigore dal 1° ott. 1998 (RU 1998 2035).
-Introdotto dal n. I dell'O del 5 mar. 2004 (RU 2004 1451).
+Introdotto dal n. I dell’O del 5 mar. 2004 (RU 2004 1451).
 
 19
 
@@ -1349,7 +1327,7 @@ modulo A rilasciati in Svizzera.
 
 ciari nonché alla Norvegia e alla Comunità europea per il controllo a posteriori di
 certificati di circolazione delle merci EUR. 1 rilasciati in Svizzera e di dichiarazioni
-su fattura.31
+su fattura.32
 3 Per quanto concerne la procedura e l’entità dell’assistenza amministrativa sono
 
 applicabili per analogia le disposizioni del presente capitolo.
@@ -1375,7 +1353,7 @@ Obblighi dei Paesi beneficiari
 
 beneficiari che rispettano o provvedono a far rispettare le prescrizioni concernenti
 l’origine delle merci, il rilascio di certificati d’origine modulo A, le condizioni per il
-rilascio di dichiarazioni su fattura e la cooperazione amministrativa.32
+rilascio di dichiarazioni su fattura e la cooperazione amministrativa.33
 2 Qualora le procedure di controllo a posteriori o altri dati disponibili permettono di
 concludere che le disposizioni della presente ordinanza non sono rispettate, la Svizzera concede le preferenze tariffali soltanto se il Paese beneficiario fornisce spontaneamente o su domanda della Svizzera le indicazioni necessarie oppure provvede
 affinché siano trasmesse con la dovuta tempestività per constatare o impedire siffatte
@@ -1389,8 +1367,8 @@ Custodia della documentazione d’origine
 
 governativo competente del Paese beneficiario conserva per almeno tre anni le copie
 dei certificati d’origine ed eventualmente anche i documenti d’esportazione.
-31
 32
+33
 
 20
 
@@ -1417,7 +1395,7 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 198733 concernente le regole d’origine che disciplinano
+L’ordinanza del 7 dicembre 198734 concernente le regole d’origine che disciplinano
 la concessione di preferenze tariffali ai Paesi in sviluppo è abrogata.
 Art. 48
 
@@ -1425,7 +1403,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1996.
 
-33
+34
 
 [RU 1988 980, 1991 1599 art. 2 n. 14]
 
@@ -1435,7 +1413,7 @@ La presente ordinanza entra in vigore il 1° luglio 1996.
 
 Commercio con l’estero
 
-Appendice 134
+Appendice 135
 (art. 6)
 
 Elenco delle lavorazioni o trasformazioni a cui devono
@@ -1474,15 +1452,14 @@ parte di voce cui si applicano le corrispondenti regole delle colonne 3 o 4.
 2.4
 
 Se a un prodotto menzionato nelle prime due colonne corrisponde una regola
-sia nella colonna 3, sia nella colonna 4, l’esportatore può scegliere, in alternativa, di applicare la regola della colonna 3 o quella della colonna 4. Se
-nella colonna 4 non è riportata alcuna regola d’origine, si deve applicare la
+sia nella colonna 3, sia nella colonna 4, l’esportatore può scegliere, in alternativa, di applicare la regola della colonna 3 o quella della colonna 4. Se nella colonna 4 non è riportata alcuna regola d’origine, si deve applicare la
 regola della colonna 3.
 
-34
+35
 
 22
 
-Nuovo testo giusta il n. II dell'O del 5 mar. 2004 (RU 2004 1451).
+Nuovo testo giusta il n. II dell’O del 5 mar. 2004 (RU 2004 1451).
 
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
@@ -1502,10 +1479,10 @@ valore dei materiali non originari incorporati non deve superare il 40 % del
 prezzo franco fabbrica, è ottenuto da «sbozzi di forgia di altri acciai legati»
 della voce ex 7224.
 Se la forgiatura è stata effettuata nel paese beneficiario o in Svizzera a partire da un lingotto non originario, il pezzo forgiato ha già ottenuto il carattere
-di prodotto originario conformemente alla regola dell’elenco per la voce ex 7224. Pertanto esso si può considerare originario nel calcolo del valore
-del motore, indipendentemente dal fatto che sia stato ottenuto nello stesso
-stabilimento industriale o in un altro stabilimento nel paese o repubblica beneficiari. Nell’addizionare il valore dei materiali non originari utilizzati,
-quindi, non si tiene conto del valore del lingotto non originario.
+di prodotto originario conformemente alla regola dell’elenco per la
+voce ex 7224. Pertanto esso si può considerare originario nel calcolo del
+valore del motore, indipendentemente dal fatto che sia stato ottenuto nello
+stesso stabilimento industriale o in un altro stabilimento nel paese o repubblica beneficiari. Nell’addizionare il valore dei materiali non originari utilizzati, quindi, non si tiene conto del valore del lingotto non originario.
 
 3.2
 
@@ -1522,8 +1499,9 @@ l’espressione «Fabbricazione a partire da materiali di qualsiasi voce», tutt
 materiali di qualsiasi voce (compresi i materiali della stessa designazione e
 della stessa voce del prodotto) possono essere utilizzati, fatte comunque salve le limitazioni eventualmente indicate nella regola stessa.
 Tuttavia, quando una regola utilizza l’espressione «Fabbricazione a partire
-da materiali di qualsiasi voce, compresi gli altri materiali della voce ...» oppure «Fabbricazione a partire da materiali di qualsiasi voce, compresi gli altri materiali della stessa voce del prodotto», significa che si possono utilizzare materiali di qualsiasi voce, esclusi quelli corrispondenti alla stessa
-designazione del prodotto riportata nella colonna 2 dell’elenco.
+da materiali di qualsiasi voce, compresi gli altri materiali della voce ...»
+oppure «Fabbricazione a partire da materiali di qualsiasi voce, compresi gli
+altri materiali della stessa voce del prodotto», significa che si possono utilizzare materiali di qualsiasi voce, esclusi quelli corrispondenti alla stessa designazione del prodotto riportata nella colonna 2 dell’elenco.
 
 3.4
 
@@ -1551,9 +1529,9 @@ partire dal particolare materiale specificato nell’elenco, possono essere prod
 precedente.
 Ad esempio:
 Nel caso di un capo di abbigliamento dell’ex capitolo 62 fabbricato con
-materiali non tessuti, se la regola prescrive che per tale categoria l’unico materiale non originario autorizzato è il filato, non è permesso partire da «tessuti non tessuti», nemmeno se questi ultimi non possono essere normalmente
-ottenuti da filati. In tal caso, il materiale di partenza dovrebbe normalmente
-trovarsi ad uno stadio precedente al filato, cioè allo stadio di fibra.
+materiali non tessuti, se la regola prescrive che per tale categoria l’unico
+materiale non originario autorizzato è il filato, non è permesso partire da
+«tessuti non tessuti», nemmeno se questi ultimi non possono essere normalmente ottenuti da filati. In tal caso, il materiale di partenza dovrebbe normalmente trovarsi ad uno stadio precedente al filato, cioè allo stadio di fibra.
 
 3.6
 
@@ -1633,7 +1611,8 @@ Per materiali tessili di base si intendono i seguenti:
 – altre fibre sintetiche in fiocco;
 – fibre artificiali in fiocco di viscosa;,
 – altre fibre artificiali in fiocco;
-– filati di poliuretano segmentato con segmenti flessibili di polietere, anche rivestiti;
+– filati di poliuretano segmentato con segmenti flessibili di polietere,
+anche rivestiti;
 25
 
 946.39
@@ -1645,7 +1624,8 @@ Commercio con l’estero
 
 –
 
-filati di poliuretano segmentato con segmenti flessibili di poliestere, anche rivestiti;
+filati di poliuretano segmentato con segmenti flessibili di poliestere,
+anche rivestiti;
 prodotti di cui alla voce 5605 (filati metallizzati) nella cui composizione entra un nastro consistente di un’anima di lamina di alluminio, oppure di un’anima di pellicola di materia plastica, anche ricoperta di polvere di alluminio, di larghezza non superiore a 5 mm, inserita mediante
 incollatura con adesivo trasparente o colorato tra due pellicole di plastica;
 altri prodotti di cui alla voce 5605.
@@ -1659,7 +1639,8 @@ Ad esempio:
 Un tessuto di lana della voce 5112 ottenuto da filati di lana della voce 5107 e
 da filati di fibre sintetiche in fiocco della voce 5509 è un tessuto misto. Si
 possono quindi utilizzare filati sintetici che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da sostanze chimiche o da
-pasta tessile), o filati di lana che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura), o una combinazione di entrambi,
+pasta tessile), o filati di lana che non soddisfano le norme di origine (che
+richiedono una fabbricazione a partire da fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura), o una combinazione di entrambi,
 purché il loro peso totale non superi il 10 % del peso del tessuto.
 Ad esempio:
 Una superficie tessile «tufted» della voce 5802 ottenuta da filati di cotone
@@ -1669,7 +1650,9 @@ classificati in due voci separate, oppure se i filati di cotone usati sono essi
 stessi misti.
 Ad esempio:
 Ovviamente, se la stessa superficie tessile «tufted» fosse stata ottenuta da
-filati di cotone della voce 5205 e da tessuti sintetici della voce 5407, la superficie tessile «tufted» sarebbe un prodotto misto poiché si tratta di due materiali tessili di base diversi.
+filati di cotone della voce 5205 e da tessuti sintetici della voce 5407, la
+superficie tessile «tufted» sarebbe un prodotto misto poiché si tratta di due
+materiali tessili di base diversi.
 5.3
 
 Nel caso di prodotti nella cui composizione entrano «filati di poliuretano
@@ -1705,7 +1688,8 @@ Fatto salvo quanto disposto alla nota 6.3, i materiali non classificati nei
 capitoli da 50 a 63, contenenti o meno materiali tessili, possono essere utilizzati liberamente nella fabbricazione di prodotti tessili.
 Ad esempio:
 Se una regola dell’elenco richiede per un prodotto tessile specifico, come i
-pantaloni, l’utilizzazione di filati, ciò non vieta l’uso di articoli metallici come i bottoni, poiché questi non sono classificati nei capitoli da 50 a 63, né
+pantaloni, l’utilizzazione di filati, ciò non vieta l’uso di articoli metallici
+come i bottoni, poiché questi non sono classificati nei capitoli da 50 a 63, né
 l’uso di cerniere lampo, anche se normalmente le chiusure lampo contengono tessili.
 
 6.3
@@ -1717,17 +1701,18 @@ non classificati nei capitoli da 50 a 63.
 Nota 7
 7.1
 
-35
+36
 
 I «trattamenti specifici» relativi alle voci ex 2707, 2713–2715, ex 2901,
 ex 2902 ed ex 3403 consistono nelle seguenti operazioni:
 a) distillazione sotto vuoto;
-b) ridistillazione mediante un processo di frazionamento molto spinto35;
+b) ridistillazione mediante un processo di frazionamento molto spinto36;
 c) cracking;
 d) reforming;
 e) estrazione mediante solventi selettivi;
 f) trattamento costituito da tutte le operazioni seguenti: trattamento
-all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione mediante terre attive per natura, terre attivate, carbone attivo o bauxite;
+all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione
+mediante terre attive per natura, terre attivate, carbone attivo o bauxite;
 g) polimerizzazione;
 h) alchilazione;
 i) isomerizzazione.
@@ -1745,12 +1730,13 @@ Commercio con l’estero
 I «trattamenti specifici» relativi alle voci 2710, 2711 e 2712 consistono nelle
 seguenti operazioni
 a) distillazione sotto vuoto.
-b) ridistillazione mediante un processo di frazionamento molto spinto36.
+b) ridistillazione mediante un processo di frazionamento molto spinto37.
 c) cracking.
 d) reforming.
 e) estrazione mediante solventi selettivi.
 f) trattamento costituito da tutte le operazioni seguenti: trattamento
-all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione mediante terre attive per natura, terre attivate, carbone attivo o bauxite.
+all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione
+mediante terre attive per natura, terre attivate, carbone attivo o bauxite.
 g) polimerizzazione.
 h) alchilazione.
 i) isomerizzazione.
@@ -1758,7 +1744,8 @@ k) solo per gli oli pesanti della voce ex 2710, desulfurazione con impiego
 di idrogeno che riduca almeno dell’85 % il tenore di zolfo dei prodotti
 trattati (metodo ASTM D 1266-59 T).
 l) solo per i prodotti della voce 2710, deparaffinazione mediante un processo diverso dalla semplice filtrazione.
-m) solo per gli oli pesanti della voce ex 2710, trattamento all’idrogeno, diverso dalla desolforazione, in cui l’idrogeno partecipa attivamente ad
+m) solo per gli oli pesanti della voce ex 2710, trattamento all’idrogeno,
+diverso dalla desolforazione, in cui l’idrogeno partecipa attivamente ad
 una reazione chimica realizzata ad una pressione superiore a 20 bar e ad
 una temperatura superiore a 250 °C in presenza di un catalizzatore. Non
 sono invece considerati trattamenti specifici i trattamenti di rifinitura
@@ -1768,7 +1755,8 @@ n) solo per gli oli combustibili della voce ex 2710, distillazione atmosferica, 
 di 30 % a 300 °C, secondo il metodo ASTM D 86.
 o) solo per gli oli pesanti diversi dal gasolio e dagli oli combustibili della
 voce ex 2710, voltolizzazione ad alta frequenza.
-p) solo per i prodotti greggi (diversi dalla vaselina, dell’ozocerite, della cera di lignite o di torba, della paraffina contenente, in peso, meno di
+p) solo per i prodotti greggi (diversi dalla vaselina, dell’ozocerite, della
+cera di lignite o di torba, della paraffina contenente, in peso, meno di
 0,75 % di olio) della voce ex 2712, disoleatura mediante cristallizzazione frazionata.
 
 7.3
@@ -1779,7 +1767,7 @@ disidratazione, il filtraggio, la colorazione, la marcatura, l’ottenimento di 
 tenore di zolfo mescolando prodotti con tenori di zolfo diversi, qualsiasi
 combinazione di queste operazioni o di operazioni analoghe non conferiscono l’origine.
 
-36
+37
 
 28
 
@@ -1834,9 +1822,9 @@ ex 0812
 
 ex 0813
 
-37
+38
 
-Frutta tropicali37, anche
+Frutta tropicali38, anche
 cotte in acqua o al vapore,
 congelate, anche con
 aggiunta di zuccheri o di
@@ -2141,7 +2129,7 @@ Olive e asparagi, preparate o conservate ma non
 nell’aceto o acido acetico,
 non congelati, diversi dai
 prodotti della voce 2006
-Frutta tropicali38, scorze
+Frutta tropicali39, scorze
 di frutta tropicali a ananassi, confettati allo
 zucchero (sgocciolate,
 diacciate o cristallizzate)
@@ -2193,7 +2181,7 @@ ex 2008
 
 ex 2009
 
-38
+39
 
 32
 
@@ -2439,14 +2427,14 @@ stessa voce del prodotto
 
 ex 2707
 
-39
+40
 
 34
 
 (4)
 
 Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici39
+e/o uno o diversi trattamenti specifici40
 o
 Altre operazioni in cui
 tutti i materiali utilizzati
@@ -2512,20 +2500,6 @@ Distillazione
 pirogenica dei minerali
 bituminosi
 Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici40
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-Operazioni di raffinazione
 e/o uno o diversi trattamenti specifici41
 o
 Altre operazioni in cui
@@ -2548,10 +2522,24 @@ sono classificati in una
 voce diversa da quella del
 prodotto. Tuttavia, materiali della stessa voce del
 prodotto possono essere
+utilizzati a condizione che
+il loro valore totale non
+ecceda il 50 % del prezzo
+franco fabbrica del
+prodotto
+Operazioni di raffinazione
+e/o uno o diversi trattamenti specifici43
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+sono classificati in una
+voce diversa da quella del
+prodotto. Tuttavia, materiali della stessa voce del
+prodotto possono essere
 
-40
 41
 42
+43
 
 (4)
 
@@ -2585,9 +2573,9 @@ di prodotti originari
 
 2715
 
-43
 44
 45
+46
 
 36
 
@@ -2601,7 +2589,7 @@ prodotto
 Coke di petrolio, bitume
 Operazioni di raffinazione
 di petrolio ed altri residui e/o uno o diversi trattadegli oli di petrolio o di
-menti specifici43
+menti specifici44
 minerali bituminosi
 o
 Altre operazioni in cui
@@ -2616,7 +2604,7 @@ totale non ecceda il 50 %
 del prezzo franco fabbrica
 del prodotto
 Bitumi ed asfalti, naturali; Operazioni di raffinazione
-scisti e sabbie bituminosi; e/o uno o diversi trattaasfaltiti e rocce asfaltiche menti specifici44
+scisti e sabbie bituminosi; e/o uno o diversi trattaasfaltiti e rocce asfaltiche menti specifici45
 o
 Altre operazioni in cui
 tutti i materiali utilizzati
@@ -2632,7 +2620,7 @@ prodotto
 Miscele bituminose a base Operazioni di raffinazione
 di asfalto o di bitume
 e/o uno o diversi trattanaturali, di bitume di
-menti specifici45
+menti specifici46
 petrolio, di catrame
 o
 minerale o di pece di
@@ -2781,8 +2769,8 @@ ex 2902
 
 ex 2905
 
-46
 47
+48
 
 38
 
@@ -2795,7 +2783,7 @@ fabbrica del prodotto
 Idrocarburi aciclici
 Operazioni di raffinazione
 utilizzati come carburanti e/o uno o diversi trattao come combustibili
-menti specifici46
+menti specifici47
 o
 Altre operazioni in cui
 tutti i materiali utilizzati
@@ -2812,7 +2800,7 @@ Cicloparaffinici e
 Operazioni di raffinazione
 cicloolefinici (diversi
 e/o uno o diversi trattadall’azulene), benzene,
-menti specifici47
+menti specifici48
 toluene e xileni, destinati o
 ad essere utilizzati come
 carburanti o come combu- Altre operazioni in cui
@@ -3264,9 +3252,9 @@ esteri e altri derivati
 Lacche coloranti; preparazioni a base di lacche
 coloranti, previste
 nella nota 3 di questo
-capitolo48
+capitolo49
 
-48
+49
 
 (4)
 
@@ -3300,7 +3288,8 @@ franco fabbrica del
 prodotto
 
 La nota 3 del cap. 32 precisa che si tratta di preparazioni del tipo utilizzato per colorare
-qualsiasi materiale, o di preparazioni utilizzate quali ingredienti nella fabbricazione di coloranti, purché non siano classificate in un’altra voce del cap. 32.
+qualsiasi materiale, o di preparazioni utilizzate quali ingredienti nella fabbricazione di
+coloranti, purché non siano classificate in un’altra voce del cap. 32.
 
 43
 
@@ -3338,8 +3327,8 @@ capitolo 34
 
 ex 3403
 
-49
 50
+51
 
 44
 
@@ -3358,7 +3347,7 @@ valore totale non ecceda il
 fabbrica del prodotto
 Oli essenziali (deterpeFabbricazione a partire Fabbricazione in cui il
 nati o no) compresi quelli da materiali di qualsiasi valore di tutti i materiali
-detti «concreti» o «assovoce, compresi materiali utilizzati non deve ecceluti»; resinoidi; oleoresine di un «gruppo»49 diverso dere il 40 % del prezzo
+detti «concreti» o «assovoce, compresi materiali utilizzati non deve ecceluti»; resinoidi; oleoresine di un «gruppo»50 diverso dere il 40 % del prezzo
 di questa stessa voce.
 d’estrazione; soluzioni
 franco fabbrica del
@@ -3404,7 +3393,7 @@ valore totale non ecceda il
 20 % del prezzo franco
 fabbrica del prodotto
 Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici50
+e/o uno o diversi trattamenti specifici51
 o
 Altre operazioni in cui
 tutti i materiali utilizzati
@@ -4042,13 +4031,10 @@ forme o per anime da
 fonderia; prodotti chimici
 e preparazioni delle
 industrie chimiche o delle
-industrie connesse
-(comprese quelle
-costituite da miscele di
-prodotti naturali), non
-nominati né compresi
-–altrove:
-i seguenti prodotti
+industrie connesse (comprese quelle costituite da
+miscele di prodotti naturali), non nominati né
+compresi altrove:
+– i seguenti prodotti
 della presente voce:
 – leganti preparati per
 forme o per anime
@@ -4194,7 +4180,7 @@ polimero
 il valore di tutti i materiali del capitolo 39
 utilizzati non ecceda il
 20 % del prezzo franco
-fabbrica del prodotto51
+fabbrica del prodotto52
 Fabbricazione in cui il
 – altri
 Fabbricazione in cui il
@@ -4204,7 +4190,7 @@ del capitolo 39 utilizzati utilizzati non ecceda il
 non ecceda il 20 % del
 fabbrica del prodotto
 prezzo franco fabbrica
-del prodotto52
+del prodotto53
 – Copolimeri, ottenuti
 Fabbricazione a partire
 da policarbonati e
@@ -4219,7 +4205,7 @@ possono essere utilizzati a
 condizione che il loro
 valore totale non ecceda il
 50 % del prezzo franco
-fabbrica del prodotto53
+fabbrica del prodotto54
 – Poliestere
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -4230,11 +4216,11 @@ prodotto e/o fabbricazione
 a partire da policarbonato
 di tetrabromo (bisfenolo A)
 
-51
-
 52
 
 53
+
+54
 
 (4)
 
@@ -4311,9 +4297,9 @@ polimero
 
 – altri:
 
-54
-
 55
+
+56
 
 54
 
@@ -4346,7 +4332,7 @@ il valore di tutti i materiali del capitolo 39
 utilizzati non ecceda
 il 20 % del prezzo
 franco fabbrica del
-prodotto54
+prodotto55
 Fabbricazione in cui il
 Fabbricazione in cui il
 valore di tutti i materiali valore di tutti i materiali
@@ -4355,7 +4341,7 @@ del capitolo 39 utilizzati utilizzati non ecceda il
 non ecceda il 20 % del
 fabbrica del prodotto
 prezzo franco fabbrica
-del prodotto55
+del prodotto56
 
 Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato e da 3907
 a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante,
@@ -4432,7 +4418,7 @@ altamente trasparenti di utilizzati non ecceda il
 25 % del prezzo franco
 spessore inferiore a
 fabbrica del prodotto
-23 micron56
+23 micron57
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
@@ -4463,7 +4449,7 @@ ex 4001
 Lastre «crêpe» di gomma
 per suole
 
-56
+57
 
 (4)
 
@@ -4474,8 +4460,9 @@ stessa voce del prodotto
 Laminazione di fogli
 «crêpe» di gomma naturale
 
-Sono considerati altamente trasparenti i fogli il cui assorbimento ottico – misurato secondo l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità) – è inferiore
-al 2 %.
+Sono considerati altamente trasparenti i fogli il cui assorbimento ottico – misurato
+secondo l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità) –
+è inferiore al 2 %.
 
 55
 
@@ -5059,8 +5046,8 @@ ex 5006
 
 5007
 
-57
 58
+59
 
 (4)
 
@@ -5079,7 +5066,7 @@ cardati o pettinati
 Filati di seta e filati di
 Fabbricazione a partire
 cascami di seta
-da57
+da58
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5096,7 +5083,7 @@ cascami di seta:
 – contenenti fili di
 Fabbricazione a partire da
 gomma
-filati semplici58
+filati semplici59
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
@@ -5126,7 +5113,7 @@ di prodotti originari
 – altri
 
 Fabbricazione a partire
-da59
+da60
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5155,8 +5142,8 @@ capitolo 51
 da 5106
 a 5110
 
-59
 60
+61
 
 62
 
@@ -5171,7 +5158,7 @@ voce, esclusi quelli della
 stessa voce del prodotto
 Filati di lana, di peli fini o Fabbricazione a partire
 grossolani o di crine
-da60:
+da61:
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5214,8 +5201,8 @@ carta
 da 5111
 a 5113
 
-61
 62
+63
 
 Tessuti di lana, di peli
 fini o grossolani o di
@@ -5225,9 +5212,9 @@ gomma
 – altri
 
 Fabbricazione a partire da
-filati semplici61
+filati semplici62
 Fabbricazione a partire
-da62:
+da63:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5296,9 +5283,9 @@ Tessuti di cotone:
 gomma
 – altri
 
-63
 64
 65
+66
 
 64
 
@@ -5307,7 +5294,7 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 Fabbricazione a partire
-da63:
+da64:
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5321,9 +5308,9 @@ paste tessili, o
 – materiali per la fabbricazione della carta
 
 Fabbricazione a partire da
-filati semplici64
+filati semplici65
 Fabbricazione a partire
-da65:
+da66:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5382,8 +5369,8 @@ a 5308
 da 5309
 a 5311
 
-66
 67
+68
 
 Altre fibre tessili vegetali; Fabbricazione a partire da
 filati di carta e tessuti di
@@ -5393,7 +5380,7 @@ voce, esclusi quelli della
 stessa voce del prodotto
 Filati di altre fibre tessili Fabbricazione a partire
 vegetali; filati di carta
-da66:
+da67:
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5411,7 +5398,7 @@ filati di carta:
 – contenenti fili di
 Fabbricazione a partire da
 gomma
-filati semplici67
+filati semplici68
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
@@ -5441,7 +5428,7 @@ di prodotti originari
 – altri
 
 Fabbricazione a partire
-da68:
+da69:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5470,7 +5457,7 @@ fili di filamenti sintetici o
 artificiali
 
 Fabbricazione a partire
-da69:
+da70:
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5483,8 +5470,8 @@ per la filatura,
 da 5401
 a 5406
 
-68
 69
+70
 
 66
 
@@ -5525,13 +5512,13 @@ artificiali:
 gomma
 – altri
 
-70
 71
+72
 
 Fabbricazione a partire da
-filati semplici70
+filati semplici71
 Fabbricazione a partire
-da71:
+da72:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5594,7 +5581,7 @@ Fabbricazione a partire da
 materiali chimici o paste
 tessili
 Fabbricazione a partire
-da72:
+da73:
 – seta greggia o cascami
 di seta cardati, pettinati
 o altrimenti preparati
@@ -5616,18 +5603,18 @@ o artificiali in fiocco:
 gomma
 – altri
 
-72
 73
 74
+75
 
 68
 
 (4)
 
 Fabbricazione a partire da
-filati semplici73
+filati semplici74
 Fabbricazione a partire
-da74:
+da75:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -5695,11 +5682,11 @@ spalmati, ricoperti o
 stratificati:
 – feltri all’ago
 
-75
 76
+77
 
 Fabbricazione a partire
-da75:
+da76:
 – fibre naturali,
 – filati di cocco,
 – materiali chimici o
@@ -5707,7 +5694,7 @@ paste tessili,
 – materiali per la fabbricazione della carta
 
 Fabbricazione a partire
-da76:
+da77:
 – fibre naturali, o
 – materiali chimici o
 paste tessili
@@ -5752,8 +5739,8 @@ di prodotti originari
 
 5604
 
-77
 78
+79
 
 70
 
@@ -5765,7 +5752,7 @@ ecceda il 40 % del prezzo
 franco fabbrica del
 prodotto
 Fabbricazione a partire
-da77:
+da78:
 – fibre naturali,
 – fiocco artificiale
 ottenuto a partire dalla
@@ -5788,7 +5775,7 @@ non ricoperti di materie
 tessili
 – altri
 Fabbricazione a partire
-da78:
+da79:
 - fibre naturali, non
 cardate, né pettinate,
 né altrimenti preparate
@@ -5832,7 +5819,7 @@ polveri, oppure ricoperti
 di metallo
 
 Fabbricazione a partire
-da79:
+da80:
 – fibre naturali,
 – fibre sintetiche o
 artificiali discontinue,
@@ -5841,7 +5828,7 @@ non cardate, né pettinate, né altrimenti preparate per la filatura,
 paste tessili, o
 – materiali per la fabbricazione della carta
 Filati spiralati (vergolina- Fabbricazione a partire
-ti) lamelle o forme simili da80:
+ti) lamelle o forme simili da81:
 delle voci 5404 o 5405
 – fibre naturali,
 rivestite (spiralate),
@@ -5863,9 +5850,9 @@ carta
 
 capitolo 57
 
-79
 80
 81
+82
 
 (4)
 
@@ -5873,7 +5860,7 @@ Tappeti ed altri rivestimenti del suolo di materie
 tessili:
 – di feltro all’ago
 Fabbricazione a partire
-da81:
+da82:
 – fibre naturali, o
 – materiali chimici o
 paste tessili
@@ -5914,8 +5901,8 @@ di prodotti originari
 
 – altri
 
-82
 83
+84
 
 72
 
@@ -5936,7 +5923,7 @@ Il tessuto di iuta può
 essere utilizzato come
 supporto
 Fabbricazione a partire
-da82:
+da83:
 – fibre naturali, non
 cardate, né pettinate,
 né altrimenti preparate
@@ -5944,7 +5931,7 @@ per la filatura, o
 – materiali chimici o
 paste tessili
 Fabbricazione a partire
-da83:
+da84:
 – filati di cocco o di iuta,
 – filati di filamenti
 sintetici o artificiali,
@@ -5993,8 +5980,8 @@ fili di gomma
 
 5805
 
-84
 85
+86
 
 Arazzi tessuti a mano
 (tipo Gobelins, Fiandra,
@@ -6007,9 +5994,9 @@ a croce), anche confezionati
 (4)
 
 Fabbricazione a partire da
-filati semplici84
+filati semplici85
 Fabbricazione a partire
-da85:
+da86:
 – fibre naturali,
 – fibre sintetiche o
 artificiali discontinue,
@@ -6147,8 +6134,8 @@ di prodotti originari
 
 5905
 
-86
 87
+88
 
 (4)
 
@@ -6158,7 +6145,7 @@ ecceda il 47,5 % del
 prezzo franco fabbrica del
 prodotto
 Fabbricazione a partire da
-filati86
+filati87
 
 Linoleum, anche tagliati;
 rivestimenti del suolo
@@ -6176,7 +6163,7 @@ plastiche o altre
 materie
 – altri
 Fabbricazione a partire
-da87:
+da88:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -6238,12 +6225,12 @@ materie tessili
 
 5907
 
-88
+89
 
 76
 
 Fabbricazione a partire
-da88:
+da89:
 – fibre naturali,
 – fibre sintetiche o
 artificiali discontinue,
@@ -6311,9 +6298,9 @@ tubolari a maglia occorrenti per la loro fabbricazione, anche impregnate:
 da 5909
 a 5911
 
-89
 90
 91
+92
 
 Manufatti tessili per usi
 industriali:
@@ -6346,10 +6333,10 @@ filati o da cascami di
 tessuti o da stracci della
 voce 6310
 Fabbricazione a partire
-da89:
+da90:
 – filati di cocco,
 – i materiali seguenti:
-– filati di politetrafluoroetilene90,
+– filati di politetrafluoroetilene91,
 – filati di poliammide,
 ritorti e spalmati,
 impregnati o coperti
@@ -6358,7 +6345,7 @@ di resina fenolica,
 aromatica ottenuta
 per policondensazione di metafenilendiammina e di
 acido isoftalico,
-– monofilati di politetrafluoroetilene91,
+– monofilati di politetrafluoroetilene92,
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
@@ -6389,8 +6376,8 @@ di prodotti originari
 
 – altri
 
-92
 93
+94
 
 78
 
@@ -6402,7 +6389,7 @@ sintetiche in poli(pfenilentereftalammide),
 vetro, spalmati di
 resina fenolica e
 spiralati di filati
-acrilici92,
+acrilici93,
 – monofilamenti di
 copoliestere di un
 poliestere, di una
@@ -6418,7 +6405,7 @@ la filatura, o
 – materiali chimici o
 paste tessili
 Fabbricazione a partire
-da93:
+da94:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -6455,7 +6442,7 @@ capitolo 60
 Stoffe a maglia
 
 Fabbricazione a partire
-da94:
+da95:
 – fibre naturali,
 – fibre sintetiche o
 artificiali, discontinue,
@@ -6470,7 +6457,7 @@ abbigliamento, a maglia:
 – ottenuti riunendo
 Fabbricazione a partire
 mediante cucitura, o
-da filati95, 96
+da filati96, 97
 altrimenti confezionati,
 due o più parti di stoffa
 a maglia, tagliate o
@@ -6478,7 +6465,7 @@ realizzate direttamente
 nella forma voluta
 – altri
 Fabbricazione a partire
-da97:
+da98:
 – fibre naturali,
 – fibre sintetiche o
 artificiali, discontinue,
@@ -6493,28 +6480,27 @@ Indumenti ed accessori di
 abbigliamento, diversi da
 quelli a maglia, esclusi:
 
-94
-95
-96
-97
-98
-99
-
 (4)
 
 Fabbricazione a partire da
-filati98, 99
+filati99, 100
+
+95
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
+96
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
+97
 Cfr. la nota introduttiva 6.
+98
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
+99
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
-Cfr. la nota introduttiva 6.
+100 Cfr. la nota introduttiva 6.
 
 79
 
@@ -6557,23 +6543,23 @@ un foglio di poliestere
 alluminizzato
 
 Fabbricazione a partire da
-filati100
+filati101
 o
 Fabbricazione a partire da
 tessuti non ricamati, a
 condizione che il loro
 valore non ecceda il 40 %
 del prezzo franco fabbrica
-del prodotto101
+del prodotto102
 Fabbricazione a partire da
-filati102
+filati103
 o
 Fabbricazione a partire da
 tessuti non spalmati, a
 condizione che il loro
 valore non ecceda il 40 %
 del prezzo franco fabbrica
-del prodotto103
+del prodotto104
 
 6213 e 6214 Fazzoletti da naso o da
 taschino; scialli, sciarpe,
@@ -6582,24 +6568,24 @@ collo, sciarpette, mantiglie, veli e velette e
 manufatti simili:
 – ricamati
 
-100
 101
 102
 103
 104
+105
 
 (4)
 
 Fabbricazione a partire
 da filati semplici,
-greggi104, 105
+greggi105, 106
 o
 Fabbricazione a partire da
 tessuti non ricamati, a
 condizione che il loro
 valore non ecceda il 40 %
 del prezzo franco fabbrica
-del prodotto106
+del prodotto107
 
 Cfr. la nota introduttiva 6.
 Cfr. la nota introduttiva 6.
@@ -6607,8 +6593,8 @@ Cfr. la nota introduttiva 6.
 Cfr. la nota introduttiva 6.
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
-105 Cfr. la nota introduttiva 6.
 106 Cfr. la nota introduttiva 6.
+107 Cfr. la nota introduttiva 6.
 
 80
 
@@ -6634,7 +6620,7 @@ di prodotti originari
 
 Fabbricazione a partire
 da filati semplici,
-greggi107, 108
+greggi108, 109
 o
 Confezione seguita da una
 stampa accompagnata da
@@ -6663,22 +6649,22 @@ voce 6212
 (4)
 
 Fabbricazione a partire da
-filati109
+filati110
 o
 Fabbricazione a partire da
 tessuti non ricamati, a
 condizione che il loro
 valore non ecceda il 40 %
 del prezzo franco fabbrica
-del prodotto110
+del prodotto111
 
-107
+108
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
-108 Cfr. la nota introduttiva 6.
 109 Cfr. la nota introduttiva 6.
 110 Cfr. la nota introduttiva 6.
+111 Cfr. la nota introduttiva 6.
 
 81
 
@@ -6706,14 +6692,14 @@ ricoperto di un foglio
 di poliestere alluminizzato
 
 Fabbricazione a partire da
-filati111
+filati112
 o
 Fabbricazione a partire da
 tessuti non spalmati, a
 condizione che il loro
 valore non ecceda il 40%
 del prezzo franco fabbrica
-del prodotto112
+del prodotto113
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -6725,7 +6711,7 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 Fabbricazione a partire da
-filati113
+filati114
 
 – tessuti di rinforzo per
 colletti e polsini,
@@ -6737,10 +6723,10 @@ capitolo 63
 da 6301
 a 6304
 
-111
 112
 113
 114
+115
 
 82
 
@@ -6761,7 +6747,7 @@ voce, esclusi quelli della
 stessa voce del prodotto
 
 Fabbricazione a partire
-da114:
+da115:
 – fibre naturali, o
 – materiali chimici o
 paste tessili
@@ -6808,18 +6794,18 @@ imbarcazioni, per tavole a
 vela o carri a vela; oggetti
 per campeggio:
 
-115
-
 116
+
 117
 118
-
 119
+
+120
 
 (4)
 
 Fabbricazione da filati
-semplici, grezzi115, 116
+semplici, grezzi116, 117
 o
 Fabbricazione a partire da
 tessuti non ricamati (ad
@@ -6832,9 +6818,9 @@ utilizzato non ecceda il
 fabbrica del prodotto
 Fabbricazione a partire
 da filati semplici,
-grezzi117, 118
+grezzi118, 119
 Fabbricazione a partire
-da119:
+da120:
 – fibre naturali,
 – fibre sintetiche o
 artificiali, discontinue,
@@ -6882,14 +6868,14 @@ di prodotti originari
 6308
 
 Fabbricazione a partire
-da120, 121:
+da121, 122:
 – fibre naturali, o
 – materiali chimici o
 paste tessili
 – altri
 Fabbricazione a partire
 da filati semplici,
-greggi122, 123
+greggi123, 124
 Altri manufatti confezio- Fabbricazione in cui il
 nati, compresi i modelli di valore di tutti i materiali
 vestiti
@@ -6928,7 +6914,7 @@ oggetti simili amovibili;
 ghette, gambali ed oggetti
 simili, e loro parti
 
-120
+121
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -6944,10 +6930,10 @@ stessa voce del prodotto
 
 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
-121 Cfr. la nota introduttiva 6.
-122 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
+122 Cfr. la nota introduttiva 6.
+123 Per le condizioni speciali relative a prodotti costituiti da materie tessili miste, cfr. la nota
 introduttiva 5.
-123 Cfr. la nota introduttiva 6.
+124 Cfr. la nota introduttiva 6.
 
 84
 
@@ -6983,7 +6969,7 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 Fabbricazione a partire da
-filati o da fibre tessili124
+filati o da fibre tessili125
 
 Cappelli, copricapo ed
 altre acconciature, di
@@ -6994,7 +6980,7 @@ anche guarniti
 Cappelli, copricapo ed
 Fabbricazione a partire da
 altre acconciature a
-filati o da fibre tessili125
+filati o da fibre tessili126
 maglia, o confezionati con
 pizzi, feltro o altri prodotti tessili, in pezzi (ma non
 in strisce), anche guarniti;
@@ -7064,8 +7050,8 @@ materiali di qualsiasi voce
 
 ex 6812
 
-124
 125
+126
 
 (4)
 
@@ -7146,7 +7132,7 @@ materiali della voce 7001
 7009
 7010
 
-126
+127
 
 86
 
@@ -7159,7 +7145,7 @@ altre materie:
 – lastre di vetro (substrati), ricoperte da uno
 strato di metallo dielettrico, semiconduttrici
 secondo gli standard
-del SEMII126
+del SEMII127
 – altri
 Vetro di sicurezza,
 costituito da vetri temperati o formati da fogli
@@ -8230,7 +8216,7 @@ ex 8404
 
 8409
 
-127
+128
 
 (4)
 
@@ -8246,7 +8232,7 @@ voce, esclusi quelli della utilizzati non ecceda il
 30 % del prezzo franco
 stessa voce del
 fabbrica del prodotto
-prodotto127
+prodotto128
 Caldaie a vapore (genera- Fabbricazione:
 Fabbricazione in cui il
 tori di vapore), diverse
@@ -9532,8 +9518,8 @@ valore di tutti i materiali
 utilizzati non eccedail
 40 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione in cui il
 Fabbricazione:
+Fabbricazione in cui il
 – a partire da materiali valore di tutti i materiali
 utilizzati non ecceda il
 di qualsiasi voce,
@@ -10257,12 +10243,12 @@ livello, manometri,
 contatori di calore) esclusi
 gli strumenti ed apparecchi delle voci 9014, 9015,
 9028 o 9032
-Strumenti ed apparecchi
 Fabbricazione in cui il
-per analisi fisiche o
+Strumenti ed apparecchi
 valore di tutti i materiali
-chimiche (per esempio:
+per analisi fisiche o
 utilizzati non ecceda il
+chimiche (per esempio:
 polarimetri, rifrattometri, 40 % del prezzo franco
 spettrometri, analizzatori fabbrica del prodotto
 di gas o di fumi); strumenti ed apparecchi per
@@ -10900,15 +10886,16 @@ stessa voce del prodotto"
 
 (4)
 
+946.39
+
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
-946.39
-Appendice 2128
+Appendice 2129
 
-128
+129
 
-Questa appendice non è pubblicata nella presente Raccolta. Per il testo vedi RU 1996
-1559.
+Questa appendice non è pubblicata nella presente Raccolta. Per il testo vedi
+RU 1996 1559.
 
 123
 
@@ -10916,7 +10903,7 @@ Questa appendice non è pubblicata nella presente Raccolta. Per il testo vedi RU
 
 Commercio con l’estero
 
-Appendice 3129
+Appendice 3130
 (art. 34)
 
 Dichiarazione su fattura
@@ -10925,32 +10912,32 @@ rilasciata conformemente alle note a piè di pagina. Le note a piè di pagina no
 devono essere riportate.
 Versione francese:
 L’éxportateur des produits couvers par le présent document (autorisation douanière
-no ...130 déclare que, sauf indication claire du contraire, ces producits ont l’origine
-préférentielle ...131 selon les règles d’origine du Système généralisé de préférences
+no ...131 déclare que, sauf indication claire du contraire, ces producits ont l’origine
+préférentielle ...132 selon les règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Versione inglese:
 The exporter of the products covered by this document (customs authorization
-No ...132 declares that, except where otherwise clearly indicated, these products are
-of preferential ...133 origin according to the rules of origin of the Generalized System
+No ...133 declares that, except where otherwise clearly indicated, these products are
+of preferential ...134 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Luogo e data)134
+(Luogo e data)135
 (Firma dell’esportatore e nome del
-firmatario in stampatello)135
+firmatario in stampatello)136
 
-129
 130
-
 131
-132
 
+132
 133
+
 134
 135
+136
 
 124
 
-Nuovo testo giusta il n. II dell'O del 5 mar. 2004 (RU 2004 1451).
+Nuovo testo giusta il n. II dell’O del 5 mar. 2004 (RU 2004 1451).
 Se la dichiarazione su fattura è rilasciata da un esportatore abilitato ai sensi
 dell’art. 34, dev’essere qui riportato il numero d’autorizzazione dell’esportatore abilitato.
 Se la dichiarazione su fattura non è rilasciata da un esportatore abilitato, le parole tra
@@ -10966,15 +10953,16 @@ beneficiario.
 Questi dati possono essere omessi se sono inclusi nella fattura.
 Per gli esportatori abilitati non è obbligatoria la firma autografa.
 
+946.39
+
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
-946.39
-Appendice 4136
+Appendice 4137
 
-136
+137
 
-Questa appendice non è pubblicata nella presente Raccolta. Per il testo vedi RU 1996
-1559.
+Questa appendice non è pubblicata nella presente Raccolta. Per il testo vedi
+RU 1996 1559.
 
 125
 
@@ -10999,8 +10987,7 @@ Materie tessili e loro manufatti
 
 Calzature impermeabili con suole esterne e tomaie di gomma o
 di materia plastica, la cui tomaia non è stata né unita alla suola
-esterna mediante cucitura o ribadini, chiodi, viti, naselli o simili,
-né formata da differenti pezzi uniti con questi stessi procedimenti
+esterna mediante cucitura o ribadini, chiodi, viti, naselli o simili, né formata da differenti pezzi uniti con questi stessi procedimenti
 
 6402
 
@@ -11018,8 +11005,7 @@ naturale o ricostituito e con tomaie di materie tessili
 
 ex 6405
 
-Altre calzature con suole esterne di cuoio naturale o ricostituito,
-di gomma o di materia plastica
+Altre calzature con suole esterne di cuoio naturale o ricostituito, di gomma o di materia plastica
 
 126
 
@@ -11027,7 +11013,7 @@ di gomma o di materia plastica
 
 Regole d'origine per la concessione di preferenze tariffali ai Paesi in sviluppo
 
-Appendice 6137
+Appendice 6138
 (art. 12 cpv. 3)
 
 Elenco dei gruppi economici regionali ai quali la Svizzera
@@ -11045,9 +11031,9 @@ Myanmar, Thailanda, Vietnam
 A Brunei e Singapore, Paesi facenti parte del Gruppo ANASE, non viene più
 concesso il cumulo regionale in quanto non figurano più nell’elenco dei Paesi beneficiari.
 
-137
+138
 
-Nuovo testo giusta il n. II dell'O del 5 mar. 2004 (RU 2004 1451).
+Nuovo testo giusta il n. II dell’O del 5 mar. 2004 (RU 2004 1451).
 
 127
 
