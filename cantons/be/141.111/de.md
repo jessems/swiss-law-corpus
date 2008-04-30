@@ -1,112 +1,85 @@
 ---
 jurisdiction: "BE"
 number: "141.111"
-title: "Dekret betreffend die Einteilung des Staatsgebietes in Abstimmungskreise"
+title: "Verordnung über die Abstimmungskreise"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129044/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/129048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
 
 141.111
-14. November 1951
+12. März 2008
 
-Dekret
-betreffend die Einteilung des Staatsgebietes in Abstimmungskreise
-Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 5 der Staatsverfassung [Aufgehoben durch Verfassung des Kantons Bern vom 6. 6. 1993;
-BSG 101.1], in Ausführung der Artikel 4 und 22 Ziffer 3 des Gesetzes vom 30. Januar 1921 über die
-Volksabstimmungen und Wahlen [Aufgehoben durch G vom 5. 5. 1980 über die politischen Rechte; BSG
-141.1],
-auf Antrag des Regierungsrates,
+Verordnung
+über die Abstimmungskreise (AKV)
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 74 Absatz 2 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR [BSG
+141.1]),
+auf Antrag der Staatskanzlei,
 beschliesst:
+
 Art. 1
-Jede Einwohnergemeinde bildet, wenn in diesem Dekret nicht etwas anderes bestimmt ist, einen
-Abstimmungskreis.
+Grundsatz
+Jede Einwohner- und jede gemischte Gemeinde bildet, wenn in dieser Verordnung nicht etwas anderes
+bestimmt ist, einen Abstimmungskreis.
 Art. 2
-... [Aufgehoben am 18. 4. 2005]
+Abstimmungskreise mit mehreren Gemeinden
+Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4 je einen Abstimmungskreis:
+a
+
+die Gemeinden Uttigen und Kienersrüti (Amtsbezirk Seftigen) mit Sitz in Uttigen,
+
+b
+
+die Gemeinden Kirchdorf, Jaberg und Noflen (Amtsbezirk Seftigen) mit Sitz in Kirchdorf,
+
+c
+
+die Gemeinden Wald (BE) und Niedermuhlern (Amtsbezirk Seftigen) mit Sitz in Wald,
+
+d
+
+die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Amtsbezirk Fraubrunnen) mit Sitz
+in Wiggiswil,
+
+e
+
+die Gemeinden Mötschwil und Rüti bei Lyssach (Amtsbezirk Burgdorf) mit Sitz in Mötschwil,
+
+f
+
+die Gemeinden Höchstetten und Hellsau (Amtsbezirk Burgdorf) mit Sitz in Höchstetten,
+
+g
+
+die Gemeinden Ersigen, Niederösch und Oberösch (Amtsbezirk Burgdorf) mit Sitz in Ersigen,
+
+h
+
+die Gemeinden Büren an der Aare und Meienried (Amtsbezirk Büren) mit Sitz in Büren,
+
+i
+
+die Gemeinden Münchenwiler und Clavaleyres (Amtsbezirk Laupen) mit Sitz in Münchenwiler.
+
 Art. 3
-Nachgenannte Einwohnergemeinden werden zu einem und demselben Abstimmungskreise vereinigt:
-1.
-
-... [Aufgehoben am 6. 2. 1990]
-
-2.
-
-... [Aufgehoben am 8. 8. 2006]
-
-3.
-
-die Gemeinden Uttigen und Kienersrütti (Amtsbezirk Seftigen) mit Sitz in Uttigen;
-
-4.
-
-die Gemeinden Kirchdorf und Jaberg (Amtsbezirk Seftigen) mit Sitz in Kirchdorf;
-
-5.
-
-die Gemeinden Wald (BE) und Niedermuhlern (Amtsbezirk Seftigen) mit Sitz in Wald; [Fassung
-vom 18. 4. 2005]
-
-6.
-
-die Gemeinden Wiggiswil und Deisswil (Amtsbezirk Fraubrunnen) mit Sitz in Wiggiswil;
-
-7.
-
-die Gemeinden Mötschwil und Rüti b. L. (Amtsbezirk Burgdorf) mit Sitz in Mötschwil;
-
-8.
-
-die Gemeinden Höchstetten und Hellsau (Amtsbezirk Burgdorf) mit Sitz in Höchstetten;
-
-9.
-
-die Gemeinden Niederösch und Oberösch (Amtsbezirk Burgdorf) mit Sitz in Niederösch;
-
-10
-
-... [Aufgehoben am 8. 8. 2006]
-
-11. die Gemeinden Büren und Meienried (Amtsbezirk Büren) mit Sitz in Büren;
-12. ... [Aufgehoben am 24. 8. 1981]
-13. die Gemeinden Münchenwiler und Clavaleyres (Amtsbezirk Laupen) mit Sitz in Münchenwiler;
-14. ... [Aufgehoben am 3. 11. 1987]
-15.– ... [Aufgehoben am 21. 6. 1978]
-20.
+Abstimmungskreis Eriz
+Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich des Zulzigrabens, InnerHorrenbach, zum Abstimmungskreis Eriz.
 Art. 4
-1 ... [Aufgehoben am 8. 9. 1993]
-2 Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich des Zulzigrabens, Inner-
-
-Horrenbach, zu dem Abstimmungskreis Eriz.
+Regionale Volksabstimmungen
+Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 des Gemeindegesetzes
+vom 16. März 1998 (GG [BSG 170.11]) bildet jede Einwohner- und jede gemischte Gemeinde einen
+eigenen Abstimmungskreis.
 Art. 5
-Dieses Dekret tritt mit seiner Veröffentlichung in Kraft [29. 12. 1951]. Das Dekret vom 13. Februar 1922
-und Abänderung vom 21. März 1924 betreffend die Einteilung des Staatsgebietes in Abstimmungskreise
+Inkrafttreten
+Diese Verordnung tritt am 1. Mai 2008 in Kraft.
+Bern, 12. März 2008
 
-werden durch dieses Dekret aufgehoben.
-Bern, 14. November 1951
-Im Namen des Grossen Rates
-Der Präsident: Steiger
-Der Staatsschreiber: Schneider
+Im Namen des Regierungsrates
+Der Präsident: Gasche
+Der Staatsschreiber: Nuspliger
 Anhang
-14.11.1951 D
-GS 1951/117, in Kraft am 20. 12. 1951
-Änderungen
-21.6.1978 V
-betreffend Anpassung der Gesetzgebung des Kantons Bern in seinen neuen Grenzen, GS 1978/116 (Ziff.
-2), in Kraft am 1. 1. 1979
-24.8.1981 D
-GS 1981/159, in Kraft am 1. 1. 1982
-3.11.1987 D
-GS 1987/298, in Kraft am 1. 1. 1988
-6.2.1990 D
-GS 1990/103, in Kraft am 6. 2. 1990
-8.9.1993 D
-GS 1993/560, in Kraft am 1. 1. 1994
-18.4.2005 D
-BAG 05–74, in Kraft am 1. 1. 2006
-8.8.2006 GRB
-BAG 06–98, in Kraft am 1. 1. 2007
-8.8.2006 GRB
-BAG 06–99, in Kraft am 1. 1. 2007
+12.3.2008 V
+BAG 08–33, in Kraft am 1. 5. 2008
