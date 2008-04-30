@@ -4,8 +4,8 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047"
 title: "Ordonnance du 5 décembre 1988 sur la statistique du commerce extérieur"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-2047_2047_2047-20070501-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/2047_2047_2047/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-2047_2047_2047-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la statistique du commerce extérieur
 
 632.14
 
-du 5 décembre 1988 (Etat le 1er mai 2007)
+du 5 décembre 1988 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 15, al. 1, de la loi du 9 octobre 1986 sur le tarif des douanes1,
@@ -192,41 +192,39 @@ b.
 c.10 dans le transit, les pays de provenance et de destination.
 2 Est réputé pays de production:
 
+a.11 le pays d’origine au sens des art. 9 à 16 (critères d’origine) de l’ordonnance
+du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises12;
+b.
+
 10
 11
 12
 
-a.
-
-le pays d’origine au sens de la section 2 (critères de l’origine) de l’ordonnance du 4 juillet 1984 sur l’origine11;
-
-b.
-
 si une marchandise a été nationalisée par acquittement des droits ou par admission en franchise dans un pays tiers avant d’être importée en Suisse, c’est
 ce pays qui est réputé pays de production;
 
-c.
-
-le pays d’expédition lors de l’importation d’une union douanière, c’est-à-dire
-le pays d’où la marchandise a été expédiée, sans avoir subi après coup un
-changement de statut légal durant le transport (p. ex. changement de propriété).12
-
 Nouvelle teneur selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 9 avril 2008 sur l’attestation de
+l’origine non préférentielle des marchandises (RS 946.31).
 RS 946.31
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
 
 3
 
 632.14
+c.
 
 Tarif douanier suisse
+
+le pays d’expédition lors de l’importation d’une union douanière, c’est-à-dire
+le pays d’où la marchandise a été expédiée, sans avoir subi après coup un
+changement de statut légal durant le transport (p. ex. changement de propriété).13
 
 3 Est réputé pays de destination le pays dans lequel la marchandise est censée être
 
 utilisée, transformée, perfectionnée ou travaillée de quelque autre manière.
 4 Est réputé pays de provenance le pays à partir duquel la marchandise est exportée
 
-ou réexpédiée.13
+ou réexpédiée.14
 5 Les pays sont déclarés d’après le répertoire des pays publié par la Direction géné-
 
 rale des douanes.
@@ -241,7 +239,7 @@ traverser la Suisse.
 2 Dans les trafics par route, par air et par eau, on doit indiquer, en outre, le code du
 pays d’immatriculation du moyen de transport.
 
-Art. 1214
+Art. 1215
 
 Mesures de contrôle
 
@@ -253,14 +251,16 @@ Art. 13
 Secret de fonction
 
 Les indications figurant dans les déclarations et dans les pièces documentaires doivent être tenues secrètes par toutes les autorités et les personnes qui en ont connaissance.
-Art. 1415
+Art. 1416
 
 13
 14
 15
+16
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
 Nouvelle teneur selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
 Nouvelle teneur selon le ch. 19 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
@@ -272,19 +272,19 @@ Art. 15
 
 632.14
 
-Publications et prestations statistiques16
+Publications et prestations statistiques17
 
 1 Les résultats de la statistique du commerce extérieur sont publiés par la Direction
 
-générale des douanes sous une forme qui convient aux utilisateurs ou rendus accessibles sous une autre forme appropriée.17
+générale des douanes sous une forme qui convient aux utilisateurs ou rendus accessibles sous une autre forme appropriée.18
 2 Les
 
 publications relatives à la statistique du commerce extérieur comprennent
-notamment:18
-a.19 relevés mensuels, trimestriels et annuels des importations et des exportations, ventilées, en quantité et en valeur, d’après les numéros du tarif des
+notamment:19
+a.20 relevés mensuels, trimestriels et annuels des importations et des exportations, ventilées, en quantité et en valeur, d’après les numéros du tarif des
 douanes, d’après les pays de production et de destination et selon les cantons
 et leurs sous-régions;
-b.20 relevés du trafic de perfectionnement et du trafic dans la zone frontière;
+b.21 relevés du trafic de perfectionnement et du trafic dans la zone frontière;
 c.
 
 relevés des importations, des exportations et du transit par modes de transport;
@@ -297,7 +297,7 @@ e.
 
 indices du volume et de la valeur moyenne;
 
-ebis.21 relevés sur les exportations de matériel de guerre;
+ebis.22 relevés sur les exportations de matériel de guerre;
 f.
 
 commentaires portant sur la structure et l’évolution du commerce extérieur
@@ -305,7 +305,7 @@ de la Suisse.
 
 2bis La Direction générale des douanes exploite une banque de données statistiques
 accessible en mode on-line (SWISS-impex). Les résultats les plus importants de la
-statistique du commerce extérieur peuvent être consultés librement sur Internet.22
+statistique du commerce extérieur peuvent être consultés librement sur Internet.23
 3 La Direction générale des douanes peut grouper certains chiffres d’une statistique
 
 si leur publication détaillée est de nature à causer un préjudice grave à des intérêts
@@ -318,13 +318,13 @@ générale ne s’y oppose.
 
 mande, elle peut établir des relevés spéciaux.
 
-16
 17
 18
 19
 20
 21
 22
+23
 
 Nouvelle teneur du titre selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
 Nouvelle teneur selon le ch. I de l’O du 19 janv. 2000 (RO 2000 611).
@@ -346,22 +346,22 @@ Tarif douanier suisse
 6 La Direction générale des douanes perçoit des émoluments pour les publications et
 
 les prestations statistiques. Ceux-ci sont fixés par l’ordonnance du 30 juin 1993 sur
-les émoluments pour les prestations de services statistiques des unités administratives fédérales23.24
-Art. 1625
+les émoluments pour les prestations de services statistiques des unités administratives fédérales24.25
+Art. 1626
 Art. 17
 
 Dispositions finales
 
 1 La Direction générale des douanes est chargée de l’exécution.
-2 L’ordonnance du 10 janvier 197226 sur la statistique du commerce extérieur est
+2 L’ordonnance du 10 janvier 197227 sur la statistique du commerce extérieur est
 abrogée.
 3 La présente ordonnance entre en vigueur le 1er janvier 1989.
 
-23
-
 24
+
 25
 26
+27
 
 6
 
