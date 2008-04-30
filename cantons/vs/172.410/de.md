@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/181999/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/182000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -313,8 +313,7 @@ Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden.
 Mutterschaft, Herabsetzung des
 Beschäftigungsgrades und Kapitalabfindung
 
-Art. 258
-Besoldung bei Mutterschaft
+Art. 258,13 Besoldung bei Mutterschaft
 1
 Wird die Arbeit innerhalb von sechs Monaten nach der Niederkunft nicht
 wieder aufgenommen wird, besteht ein Besoldungsanspruch während acht
@@ -332,7 +331,10 @@ Falls, aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt w
 Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis im Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert
 ist.
 6
-Unter Vorbehalt von Absatz 2 vorstehend beginnt der Anspruch auf Besoldung bei Mutterschaft von der Niederkunft an zu laufen.
+Unter Vorbehalt der Absätze 3 und 7 des vorliegenden Artikels beginnt der
+Anspruch auf Besoldung bei Mutterschaft von der Niederkunft an zu laufen.
+7
+Die Beamtin, die einen Besoldungsanspruch bei Mutterschaft von 16 Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu höchstens zwei Wochen verlangen.
 Art. 25bis8 Mutterschaftsentschädigung
 1
 Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene
@@ -348,12 +350,12 @@ und Angestellten des Staates Wallis vorgesehene Urlaub zur Adoption gilt
 gleichermassen für männliches und weibliches Personal.
 2
 Seine Dauer beträgt ¾ des Mutterschaftsurlaubes.
-3
-Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
 
 172.410
--84
+-83
 
+Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
+4
 Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der
 Walliser Gesetzgebung haben, so wird die Höchstdauer beider Urlaube gesamthaft auf 16 Wochen festgelegt, wobei diese zwischen den beiden Eltern
 nach ihrem Willen aufgeteilt werden können.
@@ -383,7 +385,7 @@ Arbeitsmarktsituation und der Ausrichtung der Personalpolitik. Bruchstücke
 eines Jahres werden pro rata temporis berücksichtigt .
 3
 Betrug der Beschäftigungsgrad in den letzten fünf Jahren nicht dauernd 100
-Prozent, so wird die Kapit alabfindung im Verhältnis zum durchschnittlichen
+Prozent, so wird die Kapitalabfindung im Verhältnis zum durchschnittlichen
 Beschäftigungsgrad während dieser Periode herabgesetzt. Die Herabsetzung
 des Beschäftigungsgrades nach Artikel 26 wird dabei nicht berücksichtigt.
 4
@@ -399,13 +401,13 @@ Falls die Überzeit nicht durch Freizeit kompensiert werden kann, wird diese,
 je Stunde zu 125 Prozent der auf die Stunde umgerechneten Besoldung vergütet. Es werden jedoch höchstens 100 Stunden an Überzeit entschädigt. Die
 Entschädigung erfolgt bei der Beendigung des Dienstverhältnisses oder auf
 Entscheid des Staatsrates ausnahmsweise im Verlaufe der Tätigkeit.
-3
-Beamte, die in den Besoldungsklassen 1 – 6 eingereiht sind, dürfen Überzeit
-nur durch Freizeit kompensieren.
 
 172.410
--94
+-93
 
+Beamte, die in den Besoldungsklassen 1 – 6 eingereiht sind, dürfen Überzeit
+nur durch Freizeit kompensieren.
+4
 Beim Tod eines Beamten ist der Saldo der Überzeit vollumfänglich geschuldet.
 5
 Vergütungen für ausserordentliche Dienstleistungen werden von Fall zu Fall
@@ -453,12 +455,12 @@ Die Einsatzzeit, einschliesslich der Reisezeit, wird zu 125 Prozent durch
 Freizeit ausgeglichen, soweit die Bedürfnisse der Dienststelle es erlauben.
 Andernfalls wird diese Zeit zu 125 Prozent der Besoldung vergütet.
 3
-Die verschiedenen Entschädigungen und Zeitausgleiche für Pikettdienst dürfen weder unter sich noch mit den in Artikel 29 der vorliegenden Verordnung
-vorgesehenen Vergütungen kumuliert werden.
+Die verschiedenen Entschädigungen und Zeitausgleiche für Pikettdienst dür-
 
 172.410
-- 10 4
-
+- 10 fen weder unter sich noch mit den in Artikel 29 der vorliegenden Verordnung
+vorgesehenen Vergütungen kumuliert werden.
+4
 Die Zahlungsmodalitäten werden durch das Finanz- und Volkswirtschaftsdepartement festgelegt.
 5
 Die Vergütungen für das Unterhaltspersonal der Dienststelle für Strassen und
@@ -507,11 +509,11 @@ Der Beamte, der beauftragt ist, Lehrkurse zu geben, darf während der Arbeitszei
 Vorbereitung und Korrekturen mit dem guten Lauf der Dienststelle nicht vereinbar, so wird der Lehrbeauftragte auf der Grundlage der im Absatz 2 vorgesehenen Tarife entschädigt. Die betroffenen Dienststellen setzen von Fall zu
 Fall nach Einholung der Vormeinung der Schulleitung, die entsprechende
 Stundenzahl für die Vorbereitung und Korrekturen fest.
-4
-Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hinge-
 
 172.410
-- 11 gen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
+- 11 4
+
+Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
 der Dienststelle vereinbar ist, durch Freizeit kompensieren.
 5
 Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen
@@ -523,7 +525,7 @@ lassen oder durch Überstunden kompensieren. Er gelangt aber in den Genuss
 der geleisteten Entschädigung. Andernfalls fallen diese Entschädigungen an
 die Staatskasse.
 
-6. Kapitel: Ar beitszeit - Kontrolle
+6. Kapitel: Arbeitszeit - Kontrolle
 Art. 33
 Arbeitszeitkontrolle, Absenzenkontrolle, gleitende Arbeitszeit
 1
@@ -543,7 +545,7 @@ Für alle Dienststellen mit gleitender Arbeitszeit, mit oder ohne Kontrolldispos
 Art. 34
 Aussendienst
 Der Beamte, der sich in den Aussendienst zu begeben hat, muss hierfür die
-schriftliche Erlaubnis des Dienstchefs, der Dienstchef jene des Dep artementsvorstehers einholen, was gegebenenfalls aufgrund eines Arbeitsprogramms
+schriftliche Erlaubnis des Dienstchefs, der Dienstchef jene des Departementsvorstehers einholen, was gegebenenfalls aufgrund eines Arbeitsprogramms
 erfolgen kann.
 Art. 35
 Lehraufträge
@@ -556,10 +558,10 @@ Die Bewilligung ist an folgenden Bedingungen angeknüpft:
 a) der Kurs- oder Seminarstoff muss der Funktion des Inhabers vorteilhaft
 sein oder gegebenenfalls einem Interesse des Staates dienen;
 b) die Zeit der Abwesenheit des Stelleninhabers darf den guten Lauf der Arbeit nicht stören; sie ist durch Ferien oder gegebenenfalls durch Überzeit
-zu kompensieren;
 
 172.410
-- 12 c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
+- 12 zu kompensieren;
+c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
 verbleibt diese dem Stelleninhaber;
 d) jede Bewilligung ist für eine Verwaltungsperiode gültig und von Jahr zu
 Jahr zu erneuern.
@@ -605,11 +607,11 @@ Vater oder Mutter
 3 Arbeitstage
 Bruder oder Schwester
 2 Arbeitstage
-Schwiegervater oder -mutter
-2 Arbeitstage
 
 172.410
-- 13 b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
+- 13 Schwiegervater oder -mutter
+2 Arbeitstage
+b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
 Grosskinder
 1 Tag
 Grossvater oder Grossmutter
@@ -839,4 +841,8 @@ Abl. Nr. 49/2006
 n.W.: Art. 28, 36, 37, 38bis, 39
 Abl. Nr. 6/2007
 1.1.2008
+13
+Änderung vom 29. Januar 2008: n.W.: Art. 25
+Abl. Nr. 17/2008
+1.5.2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut

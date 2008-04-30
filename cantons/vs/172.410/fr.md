@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/181999/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/182000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -313,8 +313,7 @@ La reconnaissance extraordinaire ne constitue pas un droit et son attribution
 ou sa non-attribution ne peut faire l'objet d'une contestation.
 
 Section 2: Maternité, réduction d'activité et indemnité en capital
-Art. 258
-Traitement en cas de maternité
+Art. 258,13 Traitement en cas de maternité
 1
 Si la reprise du travail n'intervient pas dans les six mois qui suivent l'accouchement, le droit au traitement court pendant huit semaines.
 2
@@ -332,7 +331,10 @@ dès le premier jour de l'absence.
 Le traitement en cas de maternité n'est pas servi si, au moment de l'accouchement, les rapports de service n'existent plus ou sont suspendus.
 6
 Le droit au traitement en cas de maternité ne commence à courir qu'à partir
-de l'accouchement, sous réserve de l'alinéa 3 ci-dessus.
+de l'accouchement, sous réserve des alinéas 3 et 7 du présent article.
+7
+La fonctionnaire qui bénéficie d'un droit au traitement en cas de maternité de
+16 semaines peut demander une anticipation jusqu'à deux semaines au maximum du versement du traitement en cas de maternité.
 Art. 25bis8 Allocation de maternité
 1
 L'allocation de maternité prévue par le droit fédéral (art. 16bss de la loi fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que celui-ci
@@ -348,13 +350,13 @@ mesure pour le personnel masculin et féminin.
 Sa durée est des ¾ de celle du congé de maternité.
 3
 Le congé peut, à concurrence de deux semaines au maximum, être pris de
-manière anticipée pour l'accomplissement des démarches en vue de l'adoption.
+
+172.410
+-8manière anticipée pour l'accomplissement des démarches en vue de l'adoption.
 4
 Pour le cas où les deux parents adoptifs ont droit à un congé d'adoption au
 sens de la législation valaisanne, la durée maximale des deux congés est fixée
-
-172.410
--8globalement à 16 semaines, à répartir entre les deux parents selon leur volonté.
+globalement à 16 semaines, à répartir entre les deux parents selon leur volonté.
 Art. 26
 Réduction d'activité
 1
@@ -395,14 +397,15 @@ Au cas où ces heures supplémentaires ne peuvent être compensées par des
 congés équivalents, celles-ci sont indemnisées par heure, à 125 pour-cent du
 traitement converti à l’heure. Toutefois, un maximum de 100 heures supplémentaires sera indemnisé. L’indemnisation se fait lors de la cessation des rapports de service ou, sur décision du Conseil d’Etat, exceptionnellement au
 cours de l’activité.
-3
+
+172.410
+- 93
+
 Pour les fonctionnaires rangés dans les classes de traitement 1 à 6, les heures
 supplémentaires ne peuvent être compensées que par des congés.
 4
 Lors du décès d’un fonctionnaire le solde des heures supplémentaires est dû
-
-172.410
-- 9dans son intégralité.
+dans son intégralité.
 5
 Les indemnités pour services extraordinaires sont fixées dans chaque cas par
 le Conseil d’Etat.
@@ -448,14 +451,14 @@ Le temps d'intervention, y compris le temps de déplacement, est compensé
 en congé à raison de 125 pour cent dans la mesure où les besoins du service le
 permettent. Si tel n'est pas le cas, ce temps est indemnisé à 125 pour cent du
 traitement.
-3
+
+172.410
+- 10 3
+
 Les diverses indemnités et compensations concernant le service de piquet ne
 sont pas cumulables entre elles, ni avec les indemnités prévues par l'article 29
 de la présente ordonnance.
-
-172.410
-- 10 4
-
+4
 Les modalités de paiement des indemnités sont arrêtées par le département
 des finances et de l'économie.
 5
@@ -508,13 +511,13 @@ fixeront dès lors de cas en cas, sur préavis de la direction de l'école, la d
 en heures relative à la préparation et aux corrections.
 4
 Les fonctionnaires donnant des conférences découlant de leur fonction en
-dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revanche, ils pourront compenser le temps consacré à ces conférences, dans une
-mesure compatible avec la bonne marche du service.
-5
-Les intéressés sont mis au bénéfice des dispositions concernant les indemni-
+dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revan-
 
 172.410
-- 11tés de déplacement servies habituellement.
+- 11che, ils pourront compenser le temps consacré à ces conférences, dans une
+mesure compatible avec la bonne marche du service.
+5
+Les intéressés sont mis au bénéfice des dispositions concernant les indemnités de déplacement servies habituellement.
 Art. 32
 Fonctionnaire désigné comme expert
 Le fonctionnaire désigné comme expert pendant l'horaire normal de travail, se
@@ -556,10 +559,9 @@ b) le temps d'absence du titulaire ne doit en aucun cas perturber la bonne
 marche du travail; il est à compenser par du temps pris sur les vacances,
 voire sur les heures supplémentaires;
 c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
-d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
 
 172.410
-- 12 -
+- 12 d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
 
 Chapitre 7: Vacances, congés spéciaux, reconnaissance de la
 fidélité et départs à la retraite
@@ -616,15 +618,15 @@ petits-enfants
 un jour
 grand-père ou grand-mère
 un jour
-beau-frère ou belle-sœur
+
+172.410
+- 13beau-frère ou belle-sœur
 un jour
 oncle ou tante
 un jour
 neveu ou nièce
 un jour
-
-172.410
-- 13cousin ou cousine du premier degré (y compris
+cousin ou cousine du premier degré (y compris
 cousin germain par alliance)
 demi-jour
 grand-oncle ou grand-tante
@@ -679,13 +681,13 @@ Est considérée comme charge publique celle faisant l'objet d'une élection, et
 non d'une nomination.
 3
 Le congé est subordonné à l'autorisation du chef de service, respectivement
-du chef de département.
+
+172.410
+- 14 du chef de département.
 4
 Lorsque la limite maximale de dix jours est atteinte, les éventuelles absences
 supplémentaires sont prises en compte comme vacances, ou font l'objet de
-
-172.410
-- 14 congés non payés.
+congés non payés.
 5
 Si, dès l'abord, la charge publique apparaît comme nécessitant un volume de
 travail considérable, il sera opéré une réduction adéquate du taux d'activité,
@@ -729,12 +731,12 @@ Art. 419
 Congés non payés
 Le chef de service, sur demande motivée, et préavis du service du personnel et
 de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
-une durée maximale de trois mois, pour autant que l'activité du service ne soit
-pas perturbée de façon considérable. Au-delà de cette durée la compétence de
-décision appartient au chef de département.
 
 172.410
-- 15Art. 4210 Reconnaissance de la fidélité et départs à la retraite
+- 15une durée maximale de trois mois, pour autant que l'activité du service ne soit
+pas perturbée de façon considérable. Au-delà de cette durée la compétence de
+décision appartient au chef de département.
+Art. 4210 Reconnaissance de la fidélité et départs à la retraite
 1
 L’Etat du Valais reconnaît la fidélité de ses collaboratrices et collaborateurs
 en activité ainsi que des personnes effectuant des fonctions accessoires officielles.
@@ -768,9 +770,7 @@ d'attente prévu par l'article 4bis de l'ordonnance du 22 décembre 1982 concern
 Sous réserve des dispositions de droit transitoire précédentes, toutes les dispositions contraires à la présente ordonnance sont abrogées, notamment,
 – l'ordonnance du 22 décembre 1982 concernant le traitement des fonctionnaires et employés de l'Etat du Valais,
 – et le règlement d'exécution du 26 juin 1991 concernant la prime de performance.
-
-172.410
-- 16 Art. 44
+Art. 44
 Dispositions particulières
 Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispositions particulières concernant la procédure d'appréciation des prestations et du
 comportement.
@@ -778,7 +778,10 @@ Art. 45
 Entrée en vigueur
 1
 La présente ordonnance sera publiée au Bulletin officiel.
-2
+
+172.410
+- 16 2
+
 Elle entre en vigueur au 1er janvier 1998, à l'exception des articles 14 à 23
 concernant le correctif, l'augmentation progressive liée à la prestation, la
 prime de performance, et les paliers d'attente, pour lesquels l'entrée en vigueur
@@ -820,7 +823,9 @@ modification du 6 septembre 2006: n.: art. 5bis,
 24, 43
 12
 modification du 24 janvier 2007: n.: art. 37bis;
-n.T. : art. 28, 36, 37, 38bis, 39
+n.t.: art. 28, 36, 37, 38bis, 39
+13
+modification du 29 janvier 2008: n.t.: art. 25
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -862,8 +867,10 @@ RO/VS 2004, 182
 
 BO No 49/2006
 BO No 6/2007
+BO No 17/2008
 
 1.1.2007
 1.1.2008
 1.1.2007
 1.1.2008
+1.5.2008
