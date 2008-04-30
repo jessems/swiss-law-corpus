@@ -3,74 +3,131 @@ jurisdiction: "BL"
 number: "516.31"
 title: "Verordnung über den Pflanzenbau"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/8272/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/8274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2281"
 format: "pdf"
 ---
 
-1
-
 516.31
+
+1
+Erlasstitel
 
 Verordnung
 über den Pflanzenbau
-Vom 9. Juni 1998
 
-2
+SGS-Nr.
 
 516.31
 
-c.
-d.
-e.
+GS-Nr.
 
-die Öffentlichkeit über Neuerungen im Anbau unterrichtet,
-die Öffentlichkeitsarbeit der Organisationen unterstützt,
-die Qualität der Erzeugnisse mittels Beratung und Fortbildung der Produzenten und Produzentinnen fördert.
-2
-Das LZE unterstützt die Genossenschaft bäuerlicher Gemüseproduzenten bei
-der Vermittlung von Feldgemüse.
-3
-Das LZE kann den Absatz von Getreide, Beeren und anderen pflanzlichen
-Produkten im Rahmen von befristeten Projekten fördern.
+36.0638
 
-GS 33.0185
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 des Landwirtschaftsgesetzes vom 8. Januar 19981, beschliesst:
+Erlass-Datum
 
+29. April 2008
+
+In Kraft seit
+
+1. Mai 2008
+
+Inkrafttreten der
+letzten Änderung
+
+--
+
+Verordnung
+über den Pflanzenbau
+Vom 29. April 2008
+
+GS 36.0638
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 1 des
+Landwirtschaftsgesetzes vom 8. Januar 1998 1 , beschliesst:
 A.
 
 Allgemeines
 
 §1
 Geltungsbereich
-Diese Verordnung regelt den Vollzug der Massnahmen von Bund und Kanton
-über den Obst-, Wein-, Gemüse- und Feldbau sowie den Pflanzenschutz.
+Diese Verordnung regelt den Vollzug der Massnahmen von Bund und Kanton für
+den Obst-, Wein-, Gemüse- und Feldbau sowie den Pflanzenschutz.
 §2
 Zuständigkeit
-Das Landwirtschaftliches Zentrum Ebenrain (kurz: LZE) wird mit dem Vollzug
+Das Landwirtschaftliche Zentrum Ebenrain (kurz: LZE) wird mit dem Vollzug
 beauftragt.
 §3
 Unterstützung neuer Anbautechniken
-1
 Das LZE kann im Rahmen von zeitlich befristeten Projekten Beiträge leisten
 a. an die Einführung besonders umweltgerechter, energie- oder produktionsmittelsparender Anbaumethoden;
 b. zur Förderung besonderer Qualitäten.
+
+1
+
 2
-Die Beiträge betragen höchstens 50% der effektiven Materialkosten oder der
-geschätzten zusätzlichen Fremdkosten.
+
+Die Beiträge gemäss Absatz 1 betragen höchstens 50% der effektiven Materialkosten oder der geschätzten zusätzlichen Fremdkosten.
+3
+Das LZE kann im Rahmen von zeitlich befristeten Projekten und im Rahmen
+des jährlichen Voranschlages standort- und praxisorientierte Versuche und
+Forschungsarbeiten durchführen oder mit geeigneten Massnahmen und Beiträgen unterstützen.
 §4
 Vermarktung
 Das LZE unterstützt die Vermarktung des Obstes und des Gemüses, indem es
-a. Ernteschätzungen bekannt gibt,
-b. an den Verhandlungen zwischen Landwirtschaft, Handel und Konsumentinnen oder Konsumenten teilnimmt,
+
 1
 
 1
 
 GS 33.73, SGS 510
 
-69 - 1.9.2002
+81 - 1.9.2008
+
+516.31
+
+2
+
+a. Ernteschätzungen bekannt gibt,
+b. an den Verhandlungen zwischen Landwirtschaft, Handel und Konsumentinnen oder Konsumenten teilnimmt,
+c. die Öffentlichkeit über Neuerungen im Anbau unterrichtet,
+d. die Öffentlichkeitsarbeit der Organisationen unterstützt,
+e. die Qualität der Erzeugnisse mittels Beratung und Fortbildung der Produzenten und Produzentinnen fördert.
+2
+
+Das LZE unterstützt die Genossenschaft bäuerlicher Gemüseproduzenten bei
+der Vermittlung von Feldgemüse.
+3
+Das LZE kann den Absatz von Getreide, Beeren und anderen pflanzlichen
+Produkten im Rahmen von befristeten Projekten fördern.
+
+3
+Exposition
+Höhe über Meer
+Hangneigung
+
+Frostrisiko
+Sonneneinstrahlung
+Bodenbeschaffenheit /
+Wasserhaushalt
+Windzutritt
+
+516.31
+Südost bis Südwest
+höchstens 600 Meter über Meereshöhe
+über 500 m ü. M. mindestens 35%
+über 400 m ü. M. mindestens 20%
+unter 400 m ü. M. mindestens 15%
+über der normalen Grenze nach Frostkarte
+keine starke Einschränkung durch den Horizont
+keine Hang- oder Staunässe
+nach Norden geschützt durch mind. 20 Meter hohes
+Gelände oder Bewuchs
+
+4
 
 B.
 
@@ -88,46 +145,25 @@ b die Anzeige meldepflichtiger Schadorganismen an das LZE,
 c. Baumzählungen,
 d. weitere Aufgaben nach Bedarf.
 3
+
 Die Gemeindebaumwärterinnen und die Gemeindebaumwärter sind zur Fortbildung verpflichtet. Sie nehmen an den kantonalen Fachtagungen teil.
 
 C.
+I.
 
 Weinbau
+Rebpflanzungen
 
-§ 61
+§6
 Bewilligung von Neuanpflanzungen
 1
-Gesuche um Aufnahme in den Rebbaukataster sind ein Jahr vor dem vorgesehenen Pflanztermin mit Beilage eines Grundbuchplans an das LZE einzureichen.
+Gesuche um Neuanpflanzungen sind mindestens ein Jahr vor dem vorgesehenen Pflanztermin mit Beilage eines Grundbuchplans an das LZE einzureichen.
 2
 Das LZE entscheidet über das Begehren unter Berücksichtigung der weinbaulichen Eignung der Lage sowie der Kriterien des Naturschutzes.
 3
 Für die weinbauliche Eignung gelten folgende Kriterien, wobei in besonderen
 Fällen von einem Kriterium abgewichen werden kann:
-Exposition
-Südost bis Südwest
-Höhe über Meer
-höchstens 500 Meter über Meereshöhe
-Hangneigung
-über 400 m ü. M. mindestens 20%
-1
 
-Fassung vom 19. März 2002 (GS 34.460), in Kraft seit 1. April 2002.
-
-3
-
-516.31
-
-unter 400 m ü. M. mindestens 15%
-Frostrisiko
-über der normalen Grenze nach Frostkarte
-Sonneneinstrahlung
-keine starke Einschränkung durch den Horizont
-Bodenbeschaffenheit / keine Hang- oder Staunässe
-Wasserhaushalt
-Windzutritt
-nach Norden geschützt durch mind. 20 Meter hohes
-Gelände oder Bewuchs
-4
 Das LZE holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes Baselland und der kantonalen Naturschutzfachstelle ein.
 5
 Das LZE kann Bedingungen und Auflagen an die Bewilligung knüpfen.
@@ -135,18 +171,20 @@ Das LZE kann Bedingungen und Auflagen an die Bewilligung knüpfen.
 Das LZE erhebt eine Gebühr von 150 bis höchstens 1'000 Fr. für die Bewilligung.
 §7
 Gemeinderebwärterin oder Gemeinderebwärter
-1
-Die Gemeinden mit ausgeschiedenen und bestockten Rebbauzonen wählen und
-entschädigen eine fachlich ausgewiesene Person als Rebwärterin oder Rebwärter.
+Die Gemeinden mit ausgeschiedenen und bestockten Rebbauzonen wählen
+und entschädigen eine fachlich ausgewiesene Person als Rebwärterin oder
+Rebwärter.
 2
 Die Rebwärterin oder der Rebwärter berät die Winzerinnen und Winzer und
 informiert sie über die Vorschriften.
 3
-Das LZE kann die Rebwärterin oder den Rebwärter mit weiteren Aufgaben,
-insbesondere mit der jährlichen Ernteschätzung, betrauen.
+Das LZE kann die Rebwärterin oder den Rebwärter mit weiteren Aufgaben
+betrauen.
 4
 Die Rebwärterinnen und Rebwärter sind zur Fortbildung verpflichtet. Sie nehmen an den kantonalen Tagungen teil.
-§ 81
+1
+
+§8
 Rebbaukataster
 1
 Das LZE führt den kantonalen Rebbaukataster.
@@ -158,137 +196,216 @@ Rebwärterin oder den Rebwärter zuhanden des LZE.
 Das LZE schickt jährlich jeder Bewirtschafterin und jedem Bewirtschafter einen
 Auszug aus dem Rebbaukataster.
 4
-Wer eine Fläche von mehr als 400m2 mit Reben bepflanzt, die nicht der gewerblichen Weinerzeugung dienen (Tafeltrauben, alkoholfreier Traubensaft), ist verpflichtet, dies dem LZE spätestens 2 Monate nach der Pflanzung mit Angabe der
-Parzellennummer, der Fläche und der Sorte zu melden.
+Wer eine Fläche von mehr als 400m 2 mit Reben bepflanzt, die nicht der Weinerzeugung dienen (Tafeltrauben, alkoholfreier Traubensaft), ist verpflichtet, dies
+dem LZE spätestens 2 Monate nach der Pflanzung mit Angabe der Parzellennummer, der Fläche und der Sorte zu melden.
 
-4
+81 - 1.9.2008
 
 516.31
 
-§ 11
+4
+5
+
+Rebflächen unter 400 m 2 , deren Produkte ausschliesslich dem Eigengebrauch
+dienen, müssen dem LZE gemeldet werden, wenn die Bewirtschafterin oder der
+Bewirtschafter auch Flächen mit Zulassung zur Weinerzeugung besitzt oder
+bewirtschaftet.
+
+II.
+
+Weinlesekontrolle, Traubenpass
+
+§9
 Weinlesekontrolle
 1
-Die Weinlesekontrolle richtet sich nach dem eidgenössischen Recht.
+Das LZE ernennt nebenamtliche Weinlesekontrolleurinnen und -kontrolleure
+und bezeichnet ihre Aufgaben, Kompetenzen und Verantwortung. Das LZE sorgt
+für die Ausbildung.
 2
-Das LZE ernennt nebenamtliche Weinlesekontrolleurinnen und -kontrolleure und
-bezeichnet ihre Aufgaben, Kompetenzen und Verantwortung. Das LZE sorgt für
-die Ausbildung. Sie erhalten eine Stundenvergütung gemäss LK 18/8.
-3
 Einsprache gegen die Richtigkeit der Bestimmung des natürlichen Zuckergehaltes kann nur unmittelbar nach deren Vornahme erhoben werden. In diesem
 Falle erhebt die Kontrolleurin oder der Kontrolleur sofort eine zweite Probe.
 Massgebend für die Eintragung in das Wägungsattest ist das Resultat der zweiten Probe.
-4
+3
 Die Atteste der Weinlesekontrolle werden mindestens drei Jahre aufbewahrt.
-§ 12
-Mindestzuckergehalt
-11
-Der Mindest-Oechslegrad für Trauben zur Gewinnung von Weinen der Kategorie 1 wird wie folgt festgelegt:
-a. für die Sorten Gutedel und Räuschling auf 60° Oechsle,
-b. für die Sorten Riesling x Sylvaner und Bacchus auf 65° Oechsle,
-c. für alle roten Sorten und die unter a. und b. nicht erwähnten weissen Sorten
-auf 70° Oechsle.
+§ 10
+Traubenpass
+1
+Das LZE schickt jährlich vor der Ernte jeder Bewirtschafterin und jedem Bewirtschafter einen Traubenpass mit den zulässigen Erträgen pro Traubensorte,
+Kategorie und Gemeinde.
 2
-Für Weine der Kategorie 2 und 3 gelten die Mindest-Oechslegrade laut Artikel
-14 der Verordnung vom 7. Dezember 19982 über den Rebbau und die Einfuhr von
-Wein.3
+Übersteigt die Erntemenge die im Traubenpass festgelegte Höchstmenge,
+verfügt das LZE die Deklassierung.
+
+III.
+
+Kontrollierte Ursprungsbezeichnung (KUB, AOC)
+
+§ 11
+Weinbezeichnungen
+Weine mit kontrollierter Ursprungsbezeichnung (KUB; synonym: Appellation
+d'origine contrôlée, AOC) müssen die Bestimmungen der Paragrafen 11 bis 18
+erfüllen.
+2
+Weine aus dem Produktionsgebiet gemäss § 12 können als "Baselbieter Wein"
+oder "Basler Wein" bezeichnet werden, wenn die Trauben zu mindestens 51%
+aus dem namengebenden Kanton stammen.
 3
-Die Volkswirtschafts- und Sanitätsdirektion kann, in Jahren mit ungenügender
-Entwicklung und nach Anhören der Berufsorganisationen, den Mindestzuckergehalt vor der Ernte tiefer festsetzen. Das Bundesrecht bleibt vorbehalten.
-§ 13
-Ursprungsbezeichnung
-Die Volkswirtschafts- und Sanitätsdirektion legt die Produktionsgebiete und die
-Mischungsverhältnisse für die Ursprungsbezeichnung fest.
-§ 144
-Ertragsbegrenzung
-1
-Die Höchstmenge beträgt für die Kategorie 1:
-a. 1.0 kg / m2 für rote Sorten,
-b. 1.2 kg / m2 für weisse Sorten.
-2
-Es gilt die Toleranz von fünf Prozent gemäss Artikel 14 Absatz 4 der Weinverordnung vom 7. Dezember 19985.
-
-§§ 9 und 102
-
-1
-2
-
-Fassung vom 2. Februar 1999 (GS 33.601), in Kraft seit 15. Februar 1999.
-Aufgehoben am 2. Februar 1999 (GS 33.601), mit Wirkung ab 15. Februar 1999.
-
-69 - 1.9.2002
-
-1
-2
-3
+Weine, welche den Namen einer Gemeinde tragen, müssen zu mindestens
+85% aus Trauben dieser Gemeinde und dürfen zu höchstens 15% aus Trauben
+anderer Gemeinden des Produktionsgebietes hergestellt werden.
 4
-5
+Weine, welche den Namen einer Lage tragen, müssen zu 100% aus Trauben
 
-Fassung vom 26. Juni 2001 (GS 34.224), in Kraft seit 1. Juli 2001.
-SR 916.140
-Fassung vom 26. Juni 2001 (GS 34.224), in Kraft seit 1. Juli 2001.
-Fassung vom 26. Juni 2001 (GS 34.224), in Kraft seit 1. Juli 2001.
-SR 916.140
-
-5
+1
 
 516.31
 
-3
+5
 
-Als Flächeninhalt gilt die tatsächlich bestockte Fläche. Unbestockte Flächen, die
-zur Bewirtschaftung nötig sind, können bis höchstens 10% der bestockten Fläche
-angerechnet werden.
+dieser Lage hergestellt werden. Die Lage muss im kantonalen Verzeichnis
+enthalten sein.
+5
+Als "Schloss" kann ein Wein bezeichnet werden, der aus Parzellen stammt, die
+eine homogene Produktionseinheit bilden und zu einem Grundbesitz oder Rebberg gehören, auf dem sich ein Gebäude befindet oder befand, welches traditionsgemäss als Schloss bezeichnet wird. Die Bezeichnung wird aus dem Ausdruck "Schloss", verbunden mit dem Namen des traditionsgemäss bezeichneten
+Gebäudes, gebildet. Dasselbe gilt für Bezeichnungen anderer historischer Gebäude wie Turm, Landsitz, Abtei.
+6
+Als "Auslese", "Sélection", "Selezione" oder "Réserve" kann ein Wein bezeichnet werden, den die Produzentin oder der Produzent hervorheben will. Pro Sorte,
+Jahrgang und Ursprungsbezeichnung darf nur 1 Los als Auslese bezeichnet
+werden. Es muss nach nachvollziehbaren und rückverfolgbaren Kriterien von
+anderen unterschieden werden können. Die Kriterien sind schriftlich festzuhalten
+und die Einhaltung ist zu dokumentieren.
+§ 12
+Produktionsgebiete und Lagen
+Die Weinbaugebiete der Kantone Basel-Landschaft und Basel-Stadt bilden ein
+Produktionsgebiet. Sofern der Kanton Solothurn die Vorschriften des Kantons
+Basel-Landschaft über die KUB übernimmt, bildet sein Gebiet Teil des Produktionsgebietes.
+2
+Lagen sind begrenzte Ursprungsgebiete wie: Rebberg, Weingut, Schlossgut,
+Halde mit der ortsbekannten Flur-, Hof-, Kataster- oder anderen geografischer
+Bezeichnung für kleine Rebgebiete.
+3
+Das LZE
+a. führt das Reblagenverzeichnis;
+b. entscheidet über die Aufnahme neuer Lagen und die Lagenzugehörigkeit von
+Parzellen;
+c. holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes
+Baselland oder der zuständigen Stellen des Kantons Basel-Stadt ein.
+1
+
+§ 13
+Rebsorten
+1
+Für die Herstellung von Weinen aus Trauben mit kontrollierter Ursprungsbezeichnung gilt die Verordnung vom 17. Januar 2007 1 des Bundesamtes für
+Landwirtschaft über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis.
+2
+Die Sorten sowie deren Mischungen müssen auf der Flasche bezeichnet werden, falls es sich nicht um Riesling-Silvaner oder Blauburgunder handelt.
+
+1
+
+SR 916.151.7
+
+81 - 1.9.2008
+
+6
+
+516.31
+
+§ 14
+Anbaumethoden
+Traubengut, welches für die Erzeugung von Weinen mit kontrollierter Ursprungsbezeichnung verwendet wird, muss aus Parzellen stammen, die nach
+anerkannter rebbaulicher Praxis bewirtschaftet werden.
+2
+Bewirtschafterinnen und Bewirtschafter, die 20 Aren oder mehr bebauen,
+müssen die Bewirtschaftung gemäss den Richtlinien des Ökologischen Leistungsnachweises durchführen. Wer weniger als 20 Aren bebaut, weist die
+Anbaumethode mit Aufzeichnungen nach.
+
+1
+
 § 15
-Traubenpass
-Das LZE schickt jährlich Mitte August jeder Bewirtschafterin und jedem Bewirtschafter einen Traubenpass mit den zulässigen Erträgen pro Traubensorte,
-Kategorie und Gemeinde.
+Mindestzuckergehalt
+Der Mindest-Oechslegrad beträgt:
+a. für die Sorten Riesling-Silvaner (Müller-Thurgau), Gutedel, Räuschling,
+Bacchus und Charmont 65/ Oechsle,
+b. für alle roten Sorten und die unter a. nicht erwähnten weissen Sorten 70 /
+Oechsle.
+§ 16
+Ertragsbegrenzung
+1
+Die Höchstmenge beträgt:
+a. 1.2 kg / m 2 für weisse Sorten,
+b. 1.0 kg / m 2 für rote Sorten.
+
+516.31
+
+7
+
+§ 19
+Ablauf der Kontrolle und Gebühr
+1
+Das LZE
+a. überprüft die Einhaltung der Bestimmungen,
+b. legt den Umfang der Stichproben, den Prüfungsablauf und die Beurteilungsmethoden fest,
+c. teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse und der
+organoleptischen Prüfung schriftlich mit,
+d. entzieht fehlerhaften Weinen die Bezeichnung "kontrollierte Ursprungsbezeichnung".
 2
-Uebersteigt die Erntemenge die im Traubenpass festgelegte Höchstmenge,
-verfügt das LZE die Deklassierung.
+
+Die Gebühr für die Kontrolle beträgt zwischen 50 und 500 Franken.
+
+§ 20
+Anhörung
+Die Erzeugerinnen und Erzeuger können innerhalb von 10 Tagen nach Erhalt
+der Mitteilung schriftlich und begründet eine Überprüfung verlangen.
+2
+Sie können dem LZE mitteilen, ob der Kantonschemiker oder die Eidgenössische Forschungsanstalt Agroscope mit der Überprüfung beauftragt werden soll.
+3
+Das LZE verfügt, gestützt auf diese Überprüfung, die Zu- oder Aberkennung der
+"kontrollierten Ursprungsbezeichnung" des betreffenden Weines.
+
 1
 
-§ 16
-Kellerkontrollen
-Das LZE kann die Einkellerungsbetriebe kontrollieren.
 2
-Alle Weinbehälter müssen beschriftet werden (Ursprungs- respektive Herkunftsbezeichnung, Jahrgang, Inhalt nach Kategorie).
+
+Es gilt eine Toleranz von fünf Prozent. Die in den Toleranzbereich fallende
+Menge muss deklassiert werden.
 3
-Als Einkellerungsbetriebe gelten Handelsbetriebe, Genossenschaften, Selbstkeltereien und weitere Personen, die Traubensaft, Sauser oder Wein zum Verkauf herstellen.
-4
-Einkellerungsbetriebe, die nicht der Eidg. Weinhandelskontrolle unterstehen,
-melden dem LZE jährlich per 15. September die Vorräte an Wein, der nicht in
-Flaschen abgefüllt ist.
+Als Flächeninhalt gilt die tatsächlich bestockte Fläche. Unbestockte Flächen,
+die zur Bewirtschaftung nötig sind, können bis höchstens 10% der bestockten
+Fläche angerechnet werden.
+§ 17
+Weinbereitung
+Erlaubt sind die Weinbereitungsmethoden, die der guten önologischen Herstellungspraxis gemäss der Lebensmittelgesetzgebung entsprechen.
+§ 18
+Analyse und organoleptische Prüfung
 1
+Die Weine sind der kantonalen Kontrolle unterstellt. Diese besteht aus einer
+Analyse und einer organoleptischen Prüfung.
+2
+Die Erzeugerinnen und Erzeuger sind verpflichtet, ihre Weine für Stichproben
+kostenlos zur Verfügung zu stellen. Die Weine müssen verkaufsfertig abgefüllt
+sein.
+2
+Die Analyse erstreckt sich auf die Kriterien Alkoholgehalt und gesamte schweflige Säure.
+3
+Die organoleptische Prüfung erstreckt sich auf die Kriterien Aussehen, Geruch,
+Geschmack und Gesamteindruck.
 
 D.
 
 Schlussbestimmungen
 
-§ 17
-Rechtsschutz
-Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom
-13. Juni 19881.
-§ 18
-Schlussbestimmungen
+§ 21
+Übergangsbestimmungen
+Für die Traubenernte 2007 gilt das bisherige Recht.
+§ 22
+Aufhebung bisherigen Rechts
+Die Verordnung vom 9. Juni 1998 1 über den Pflanzenbau wird aufgehoben.
+§ 23
+Inkrafttreten
+Diese Verordnung tritt am 1. Mai 2008 in Kraft.
+
 1
-Es werden aufgehoben:
-a. Die Verordnung vom 12. Oktober 19932 über den Rebbau,
-b. das Reglement vom 4. November 19323 für Gemeindebaumwärter,
-c. das Regierungsratsbeschluss vom 9. Februar 19404 betreffend die Hinterlegung und Abgabe einer kantonalen Kollektiv-Kirschwassermarke.
-2
-Diese Verordnung tritt auf den 1. Juli 1998 in Kraft.
-1
-2
-3
-4
 
-GS 29.677, SGS 175
-GS 31.381, SGS 516.31
-GS 17.553, SGS 516.51
-GS 18.390, SGS 516.61
+GS 33.185, SGS 516.31
 
-69 - 1.9.2002
-
-6
-
-516.31
+81 - 1.9.2008
