@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "fr"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/98656/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/98658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 d’organisation des tribunaux valaisans
 du 4 mai 1999
-
+______________________________________________________________
 Le Tribunal cantonal
 vu les articles 2 et 129 de la loi sur l’organisation des Conseils et les rapports
 entre les pouvoirs (LOCRP) du 28 mars 1996;
@@ -26,35 +26,39 @@ vu la loi sur la procédure et la juridiction administratives (LPJA) du 6 octobr
 décide
 
 Chapitre premier: Dispositions générales
-Article premier Champ d’application
+Art. 12
+Champ d’application
 1
-Le présent règlement s’applique aux tribunaux suivants :
-a) le Tribunal des mineurs
-b) les offices du juge d’instruction
-c) les tribunaux de district
-d) les tribunaux d’arrondissement
-e) le Tribunal cantonal.
+Le présent règlement s’applique aux tribunaux suivants:
+a) les tribunaux de première instance, au sens du règlement précité, soit
+- le tribunal des mineurs
+- les offices du juge d'instruction
+- les tribunaux de district
+- les offices du juge de l'application des peines et mesures
+- les tribunaux d'arrondissement
+b) le Tribunal cantonal.
 2
 Toute désignation de personne, de statut ou de fonction dans le présent règlement s’applique indifféremment aux femmes et aux hommes.
-Art. 2
+Art. 22
 Nominations
 1
 Le Tribunal cantonal procède à toutes les nominations qui ne relèvent pas
-d’une autre autorité.
+d'une autre autorité.
 2
-Toute nomination doit être précédée d’une mise au concours publique du
-poste à repourvoir, au moins par la voie de l’organe officiel cantonal de publication. Si le résultat de cette mise au concours est insuffisant, il peut être renoncé à repourvoir le poste ou celui-ci peut être repourvu par voie d’appel
-d’offres.
+Toute nomination doit être précédée d'une mise au concours publique du
+poste à repourvoir, au moins par la voie de l'organe officiel cantonal de publication. Si le résultat de cette mise au concours est insuffisant, il peut être renoncé à repourvoir le poste ou celui-ci peut être repourvu par voie d'appel
+d'offres.
 3
 Lors de la nomination de greffiers ainsi que du personnel de chancellerie des
 tribunaux de première instance, le doyen ou le juge directement supérieur ou,
-pour les offices du juge d’instruction, le juge d’instruction cantonal, peut déposer une proposition motivée écrite, qui ne lie pas le Tribunal cantonal. Le
-juge d’instruction cantonal dispose de la même prérogative lors de la nomination de juges d’instruction.
+pour les offices du juge d'instruction, le juge d'instruction cantonal, peut déposer une proposition motivée écrite, qui ne lie pas le Tribunal cantonal. Le juge
+d'instruction cantonal dispose de la même prérogative lors de la nomination de
+juges d'instruction et de la désignation des doyens des offices du juge d'ins-
 
 173.100
--24
-
-Les nominations de juges et de greffiers sont publiées dans l’organe officiel
+-2truction.
+4
+Les nominations de juges et de greffiers sont publiées dans l'organe officiel
 cantonal de publication.
 5
 Sur proposition du doyen ou du juge responsable, le Tribunal cantonal
@@ -88,14 +92,14 @@ mois.
 2
 Les juges nommés par le Tribunal cantonal ne peuvent réduire ce délai
 qu’avec l’approbation de celui-ci.
-Art. 6
+Art. 62
 Vacances
 1
 Les périodes de vacances sont fixées sous la responsabilité du doyen ou du
 juge, qui veille à la bonne marche du tribunal.
 2
 Des congés non payés peuvent être accordés, sur demande motivée, par le
-juge d’instruction cantonal pour les offices du juge d’instruction et par le Tribunal cantonal pour les autres tribunaux.
+Tribunal cantonal.
 Art. 7
 Statut des greffiers et du personnel de chancellerie
 1
@@ -103,24 +107,25 @@ Le greffier exécute les tâches qui lui sont prescrites par la loi et par son c
 2
 Les dispositions sur le statut des fonctionnaires et employés de l’Etat du
 Valais sont applicables par analogie aux greffiers, aux huissiers et au personnel de chancellerie.
-
-173.100
--3Art. 8
+Art. 82
 Chancellerie
 1
-Chaque Tribunal est doté d’une chancellerie accessible au public, placée
-sous la direction d’un greffier.
+Chaque tribunal est doté d'une chancellerie accessible au public, placée sous
+
+173.100
+-3la direction du doyen, respectivement du juge. Celui-ci peut en déléguer la
+direction à un autre juge, à un greffier ou à une secrétaire.
 2
 Le personnel de chancellerie est chargé des tâches administratives du tribunal et de la gestion des dossiers.
 3
-Le personnel de chancellerie rédige, sous la responsabilité du juge, les procès-verbaux de toutes les séances d’instruction.
+Les procès-verbaux de toutes les séances d'instruction sont rédigés en règle
+générale par le personnel de chancellerie sous la responsabilité du juge.
 4
-Lors d’une inspection des lieux ou dans toute autre circonstance rendant
-impossible la rédaction immédiate du procès-verbal sans alourdir considérablement le déroulement de la mesure d’instruction, il peut être fait usage d’un
-enregistreur ou d’un autre appareil de saisie de texte.
+Lors d'une inspection des lieux ou dans toute autre circonstance rendant impossible la rédaction immédiate du procès-verbal sans alourdir considérablement le déroulement de la mesure d'instruction, il peut être fait usage d'un
+enregistreur ou d'un autre appareil de saisie de texte.
 5
 Dans ce cas, la déposition de la personne concernée sera rédigée ultérieurement et soumise à son approbation. Le rapport original doit être conservé au
-dossier jusqu’à cette approbation.
+dossier jusqu'à cette approbation.
 Art. 9
 Tribunaux collégiaux
 1
@@ -150,46 +155,37 @@ délibération.
 2
 Les décisions par voie de circulation ne peuvent être prises qu’à l’unanimité.
 Chacun des juges doit apposer sa signature sur le rapport.
-Art. 11
-Décisions présidentielles
-La présidence d’un tribunal collégial peut statuer seule:
-a) lorsqu’une affaire devient sans objet;
-b) en cas d’incompétence à raison du lieu ou de la matière;
-c) en cas d’irrecevabilité pour cause de tardiveté ou de défaut de pouvoirs de
-représentation;
-d) en cas de demande manifestement irrecevable ou mal fondée;
-e) dans les cas d’amende d’ordre ou de recours contre une telle amende.
-
-173.100
--4-
+Art. 112
+Abrogé
 
 Chapitre 2: Tribunaux de première instance
-Art. 12
+Art. 122
 Le doyen
 1
-A l’exception des tribunaux d’arrondissement, les autorités judiciaires de
-première instance composées de plus d’un juge sont, sur le plan administratif,
-dirigées par un doyen.
+A l'exception des tribunaux d'arrondissement, les autorités judiciaires de
+première instance composées de plus d'un juge sont, sur le plan administratif,
+
+173.100
+-4dirigées par un doyen.
 2
 Le doyen est désigné pour la période administrative ou, en cas de nomination
-en cours de période, pour le reste de cette période, par le Tribunal cantonal ou,
-s’agissant des offices du juge d’instruction, par le juge d’instruction cantonal.
-L’autorité judiciaire concernée est consultée.
+en cours de période, pour le reste de cette période, par le Tribunal cantonal.
+L'autorité judiciaire concernée est consultée.
 3
 Le doyen assume les tâches prévues par la loi ou par le présent règlement ou
-celles que lui confie le Tribunal cantonal ou le juge d’instruction cantonal. Il
+celles que lui confie le Tribunal cantonal ou le juge d'instruction cantonal. Il
 veille en particulier à une répartition égale du travail et est responsable du
 personnel.
 4
 Il soumet les requêtes concernant son tribunal au Tribunal cantonal ou au
-juge d’instruction cantonal, lorsqu’elles sont de la compétence décisionnelle
-de celui-ci.
+juge d'instruction cantonal, lorsqu'elles sont de la compétence décisionnelle de
+celui-ci.
 5
-Il s’assure que les greffiers, les huissiers et le personnel de chancellerie disposent d’un cahier des charges.
+Il s'assure que les greffiers, les huissiers et le personnel de chancellerie disposent d'un cahier des charges.
 6
-Le doyen exerce sa fonction comme «primus inter pares». Il s’efforce de
-parvenir, avec ses collègues, à des solutions consensuelles. En cas de divergence, le juge délégué du Tribunal cantonal tente une conciliation. Au besoin,
-le Tribunal cantonal tranche.
+Le doyen exerce sa fonction comme «primus inter pares». Il s'efforce de
+parvenir, avec ses collègues, à des solutions consensuelles. En cas de divergence, le président du Tribunal cantonal ou un juge délégué tente une
+conciliation. Au besoin, le Tribunal cantonal tranche.
 Art. 13
 Tribunal des mineurs
 1
@@ -206,83 +202,77 @@ l’assistance de tiers qu’avec l’assentiment préalable de la présidence d
 4
 Dans son rapport annuel, le doyen renseigne le Tribunal cantonal sur
 l’activité exercée par les juges suppléants.
-Art. 14
+Art. 142
 Offices du juge d’instruction
 1
-Le doyen de chacun des offices régionaux du juge d’instruction répond de la
-direction administrative de l’office envers le juge d’instruction cantonal.
+Le doyen de chacun des offices régionaux du juge d'instruction répond de la
+direction administrative de l'office envers le juge d'instruction cantonal et le
+Tribunal cantonal.
 2
-Le doyen soumet au Tribunal cantonal, par l’intermédiaire du juge
-d’instruction cantonal, les requêtes qui sont de la compétence de ce tribunal.
+Le doyen soumet au Tribunal cantonal, par l'intermédiaire du juge d'instruction cantonal, les requêtes qui sont de la compétence de ce tribunal.
 3
 Les juges des offices régionaux se suppléent d’office.
 4
-Est réservée toute réglementation contraire du juge d’instruction cantonal.
-
-173.100
--5Art. 15
+Abrogé
+Art. 152
 Juge d’instruction cantonal
 1
-Le juge d’instruction cantonal répond envers le Grand Conseil de la direction
-administrative des offices du juge d’instruction.
+Le juge d'instruction cantonal répond envers le Tribunal cantonal de la direction des offices du juge d'instruction.
 2
-A cette fin, il établit à l’intention du Grand Conseil un rapport annuel, que le
-Tribunal cantonal présentera au Grand Conseil en même temps que son propre
-rapport (art. 2l LOJ).
+A cette fin, il établit à l'intention du Tribunal cantonal un rapport annuel.
 3
-Lorsque des décisions concernant des offices du juge d’instruction sont du
-ressort du Tribunal cantonal en vertu de dispositions légales ou réglementaires
-exp resses, le juge d’instruction cantonal transmet des propositions, qui ne lient
-pas le Tribunal cantonal.
-Art. 16
+Lorsque des décisions concernant des offices du juge d'instruction sont du
+ressort du Tribunal cantonal, en vertu de dispositions légales ou réglementai-
+
+173.100
+-5res expresses, le juge d'instruction cantonal est consulté et peut transmettre
+des propositions qui ne lient pas le Tribunal cantonal.
+Art. 162
 Tribunaux de district
 1
-Dans les tribunaux dotés de plusieurs juges, ceux-ci se suppléent d’office. Il
-en va de même pour les greffiers. Cette règle s’applique également aux tribunaux d’arrondissement.
+Dans les tribunaux dotés de plusieurs juges, ceux-ci se suppléent d'office. Il
+en va de même pour les greffiers. Cette règle s'applique également aux tribunaux d'arrondissement.
 2
-Dans les tribunaux dotés d’un seul juge, le Tribunal cantonal peut désigner le
+Dans les tribunaux dotés d'un seul juge, le Tribunal cantonal peut désigner le
 greffier comme suppléant. Ce dernier a dans ce cas les mêmes droits et devoirs que le juge principal.
 3
-Sur demande du juge de district, du doyen, ou d’office, le Tribunal cantonal
-peut remplacer un juge par un greffier. Ce remplacement peut intervenir pour
-une cause déterminée, pour certains types de cause (p. ex. procédures de
-mainlevée) ou de manière générale selon l’appréciation du juge intéressé.
-Art. 17
-Suppléance extraordinaire
+Abrogé
+Art. 172
+Suppléances
 1
+Sur requête d'un juge ou d'un doyen de première instance, mais également
+d'office, le Tribunal cantonal peut remplacer le magistrat compétent de première instance par un greffier. Cette mesure peut être prise pour une cause
+déterminée, pour certains types de cause ou généralement sur la base d'un
+besoin concret.
+2
 Le Tribunal cantonal peut demander aux juges de première instance et aux
 greffiers de fonctionner dans un autre tribunal que celui où ils sont ordinairement affectés. Cette décision peut être prise à la demande du juge concerné,
-du doyen ou d’office par le Tribunal cantonal.
-2
-Cette mesure peut être prise pour des raisons linguistiques ou de meilleure
-répartition temporaire ou durable du travail. Elle peut aussi intervenir pour
-une affaire déterminée ou pour un certain pourcentage du temps de travail.
+du doyen ou d'office par le Tribunal cantonal. Cette mesure peut être prise
+pour des raisons linguistiques ou de meilleure répartition temporaire ou durable du travail. Elle peut aussi intervenir pour une affaire déterminée ou pour
+un certain pourcentage du temps de travail.
 3
-Le Tribunal cantonal décide, de cas en cas, dans d’autres situations particulières. Il peut, à titre exceptionnel, investir des personnes ne faisant pas partie
-du pouvoir judiciaire de compétences juridictionnelles dans une affaire particulière. Ces personnes doivent alors satisfaire aux conditions d’éligibilité propres à la fonction.
+Le Tribunal cantonal décide, de cas en cas, dans d'autres situations particulières. Il peut, à titre exceptionnel, investir des personnes ne faisant pas partie
+du pouvoir judiciaire de compétences juridictionnelles dans une affaire particulière. Ces personnes doivent alors satisfaire aux conditions d'éligibilité propres à la fonction.
 
 Chapitre 3: Le Tribunal cantonal
 1. Généralités
-Art. 181
-Composition et attribut ions de la Cour plénière
+Art. 181,2 Composition et attributions de la Cour plénière
 1
 Les membres ordinaires du Tribunal cantonal forment la Cour plénière.
 Celle-ci exerce les attributions et les tâches que lui confèrent la loi ou le présent règlement et peut les déléguer à une cour, à la présidence, à une commission, à un juge en particulier ou au secrétaire général.
-
-173.100
--62
-
-Le Tribunal cantonal est dirigé par un président ou, en cas d'empêchement,
-par le vice-président ou par le membre le plus ancien en fonction.
+2
+Abrogé
 3
-Le Tribunal cantonal est assisté d'un secrétaire général pour l'exécution des
-tâches administratives.
+Abrogé
 Art. 19
 Convocation, séances et procès-verbal
 1
 La présidence convoque les séances de la Cour plénière de son propre chef
 ou à la demande de trois des membres au moins.
-2
+
+173.100
+-62
+
 La convocation écrite prévoit l’ordre du jour. Dans la mesure du possible,
 elle est accompagnée d’un rapport écrit contenant une proposition de décision.
 Les objets ne figurant pas à l’ordre du jour ne peuvent faire l’objet de décisions qu’en présence et avec l’accord de tous les membres de la Cour plénière.
@@ -299,16 +289,14 @@ Un procès-verbal des séances est tenu, qui est en règle générale communiqu�
 lors de la séance suivante.
 
 2. Juridiction
-Art. 201
-Juridiction, organisation des sections et délégations
+Art. 201,2 Juridiction, organisation des sections et délégations
 1
-Le Tribunal cantonal dit le droit par l’intermédiaire de ses cours statuant
-collégialement, de la présidence ou des sections organisées conformément aux
-dispositions légales.
+Le Tribunal cantonal dit le droit par l'intermédiaire de ses cours statuant collégialement, de la présidence du Tribunal cantonal ou des sections organisées
+conformément aux dispositions légales et du juge unique.
 2
-Le Tribunal cantonal désigne pour chaque année administrative, commençant le 1er juin, les membres des sections et délégations prévues par la loi
-ainsi que les présidents de celles-ci. Après constitution, la composition des
-sections et délégations est publiée chaque année dans l’organe officiel cantonal de publication.
+Le Tribunal cantonal désigne pour chaque année administrative, commençant le 1er juin, les membres des sections et délégations prévues par la loi ainsi
+que les présidents de celles-ci. Après constitution, la composition des sections
+et délégations est publiée chaque année dans l'organe officiel cantonal de publication.
 3
 Le Tribunal cantonal répartit équitablement les juges suppléants entre les
 sections. Cette répartition intervient chaque année en même temps que la
@@ -323,10 +311,7 @@ e) une cour de cassation civile;
 f) une autorité de surveillance en matière de poursuite et faillite;
 g) une chambre des affaires arbitrales;
 h) une autorité de surveillance des avocats.
-
-173.100
--75
-
+5
 Les sections comprennent trois juges. Leur fonctionnement est régi par les
 articles 9ss du présent règlement relatifs aux tribunaux collégiaux.
 6
@@ -334,6 +319,9 @@ Les conflits de compétence et divergences de jurisprudence entre sections
 sont tranchés par les sections concernées réunies sous la présidence du juge le
 plus ancien en fonction, qui désigne le rapporteur. Si aucune majorité ne se
 dégage, la Cour plénière tranche.
+
+173.100
+-7-
 
 3. Gestion et administration
 Art. 211
@@ -346,8 +334,7 @@ tribunaux de première instance, cette tâche est exercée en collaboration coll
 2
 La répartition interne des compétences attribuées au Tribunal cantonal par la
 législation ou le présent règlement est réglée par les dispositions suivantes.
-Art. 221
-Attributions de la Cour plénière
+Art. 221,2 Attributions de la Cour plénière
 La Cour plénière
 a) adopte la réglementation qui est de son ressort;
 b) nomme les juges de première instance et les greffiers du Tribunal cantonal
@@ -358,7 +345,10 @@ e) adopte le rapport annuel à l'intention du Grand Conseil;
 f) traite les requêtes au Grand Conseil;
 g) se saisit des réclamations dirigées contre les décisions administratives et
 disciplinaires de la commission administrative;
-h) traite des affaires administratives importantes qui concernent personnellement un de ses membres.
+h) traite des affaires administratives importantes qui concernent personnellement un de ses membres;
+i) décide de la répartition des ressources humaines au Tribunal cantonal, dans
+les offices du juge d'instruction, les tribunaux de district, au tribunal des
+mineurs et dans les offices du juge de l'application des peines et mesures.
 Art. 231
 Composition de la commission administrative
 1
@@ -376,13 +366,13 @@ justice;
 b) prépare les dossiers de nominations à l’intention de la Cour plénière;
 c) prend les décisions en matière de personnel qui ne sont pas du ressort de la
 Cour plénière;
-
-173.100
--8d) exerce les pouvoirs de surveillance incombant au Tribunal cantonal;
+d) exerce les pouvoirs de surveillance incombant au Tribunal cantonal;
 e) édicte les directives de procédure et celles concernant la gestion des dossiers judiciaires;
 f) règle la suppléance du secrétaire général;
 g) prépare le projet de budget à l’intention de la Cour plénière;
-h) planifie et coordonne la formation continue et fixe les sujets de la conférence annuelle des autorités judiciaires;
+
+173.100
+-8h) planifie et coordonne la formation continue et fixe les sujets de la conférence annuelle des autorités judiciaires;
 i) est compétente en matière de relations publiques et de publications;
 j) est autorité disciplinaire conformément à l'art. 21 al. 2 LOJ et 20 al. 2 lt f
 du présent règlement;
@@ -394,46 +384,49 @@ ou au secrétaire général.
 Art. 23b1 Protocoles
 Les protocoles des séances de la Cour plénière et de la commission administrative sont transmis aux membres de la Cour plénière, qui peuvent en tout
 temps prendre connaissance des autres protocoles.
-Art. 23c1 Attributions de la Présidence
+Art. 23c1,2 Attributions de la Présidence
 1
 Le président du Tribunal cantonal
 a) dirige le Tribunal cantonal et traite les affaires courantes;
-b) représente le Tribunal cantonal;
+b) représente le Tribunal cantonal et les tribunaux de première instance envers
+l'extérieur;
 c) préside la Cour plénière et la commission administrative;
 d) veille à une répartition équitable du travail et prend les dispositions qui
 s’imposent ou prop ose les mesures adéquates;
 e) dispose des crédits;
-f) représente à l'extérieur le Tribunal cantonal en particulier pour les tribunaux soumis à la surveillance du Tribunal cantonal;
+f) représente le Tribunal cantonal envers les tribunaux de première instance;
 g) est compétent pour toutes les affaires administratives qui ne sont pas du
 ressort de la Cour plénière, de la commission administrative ou du secrétaire général.
 2
-La présidence se saisit d’office des affaires de son ressort et peut soumettre
-les affaires administratives de sa compétence à la décision de la commission
-administrative; le président peut déléguer des compétences au secrétaire général.
+La présidence exerce ses compétences administratives de façon consensuelle
+et peut soumettre les affaires administratives de son ressort à la décision de la
+commission administrative; le président peut déléguer des compétences au
+secrétaire général.
 3
-En cas d’empêchement, le président est remplacé par le vice-président, par le
-troisième membre de la commission administrative ou par un membre du tribunal dans l’ordre d’ancienneté.
-Art. 23d1 Secrétaire général
+En cas d'empêchement, le président est remplacé par le vice-président, par le
+troisième membre de la commission administrative ou par un membre du tribunal dans l'ordre d'ancienneté.
+Art. 23d1,2 Secrétaire général
 1
 Le secrétaire général
 a) dirige le personnel de chancellerie et les services administratifs;
-b) assure la chancellerie du tribunal;
-
-173.100
--9c) gère la transmission interne des informations et la transmission des affaires
+b) abrogé
+c) gère la transmission interne des informations et la transmission des affaires
 à des tiers;
-d) gère le personnel et l’informatique du Tribunal cantonal, des tribunaux de
-district et du Tribunal des mineurs;
+d) gère le personnel et l'informatique du Tribunal cantonal et des tribunaux de
+première instance;
 e) coordonne et surveille la comptabilité et entretient les contacts nécessaires
 avec l'administration des finances;
-f) établit le projet de budget du Tribunal cantonal, des tribunaux de district et
-du Tribunal des mineurs;
-g) prépare en collaboration avec la présidence les objets soumis à délibération
+f) établit le projet de budget du Tribunal cantonal et des tribunaux de première instance;
+
+173.100
+-9g) prépare en collaboration avec la présidence les objets soumis à délibération
 de la Cour plénière et de la commission administrative et veille à leur exécution;
 h) soutient le président dans l’exécution des tâches présidentielles;
-i) organise la formation continue de la Justice valaisanne;
+i) organise la formation continue et d'autres événements pour le Tribunal
+cantonal et les tribunaux de première instance;
 j) exécute les tâches que la commission administrative lui confie;
-k) assiste les tribunaux de première instance subordonnés au Tribunal cantonal dans l’exécution des tâches administratives qui leur incombent, coordonne ces tâches et assure la liaison avec l'administration cantonale.
+k) assiste les tribunaux de première instance dans l'exécution des tâches administratives qui leur incombent, coordonne ces tâches et assure la liaison
+avec l'administration cantonale.
 2
 Le secrétaire général prend part aux séances de la Cour plénière et de la
 commission administrative avec voix consultative; il est responsable de la
@@ -444,49 +437,46 @@ Art. 24
 Editeur
 La Revue valaisanne de jurisprudence (RVJ) est publiée sous l’autorité du
 Tribunal cantonal.
-Art. 25
+Art. 252
 Administration
-Le Tribunal cantonal désigne un administrateur de la RVJ, sur proposition du
-juge délégué.
+Le Tribunal cantonal nomme l'administration de la RVJ.
 
 Chapitre 5: Relations avec l’extérieur
-Art. 26
-Représentation à l’extérieur
+Art. 262
+Représentation envers l'extérieur
 1
-Les autorités judiciaires placées sous la surveillance du Tribunal cantonal
-sont, dans leurs relations avec l’extérieur et avec les deux autres pouvoirs,
-représentées par la présidence du Tribunal cantonal. Celle-ci s’en tient, à ces
-occasions, au point de vue de la Cour plénière. S’agissant des offices du juge
-d’instruction, le juge d’instruction cantonal assume cette mission.
+Le Tribunal cantonal et les tribunaux de première instance sont, dans leurs
+relations avec l'extérieur et avec les deux autres pouvoirs, représentés par la
+présidence du Tribunal cantonal. Celle-ci s'en tient, à ces occasions, au point
+de vue de la Cour plénière.
 2
-Les tribunaux placés sous la surveillance du Tribunal cantonal sont, pour
-toutes les questions administratives, représentés par celui-ci dans leurs relations avec l’extérieur et avec les autres pouvoirs. Le Tribunal cantonal tient
-compte de manière appropriée de l’avis de la Conférence des autorités judiciaires de première instance, qu’il consulte sur les questions de portée générale.
-
-173.100
-- 10 3
-
-En cas d’intervention de la Commission de justice auprès d’un juge ou d’un
-tribunal de première instance, le juge intéressé ou le doyen du tribunal de première instance en avise sans retard le Tribunal cantonal ou, s’agissant d’un
-office du juge d’instruction, le juge d’instruction cantonal.
-Art. 27
+Le Tribunal cantonal tient compte de manière appropriée de l'avis de la
+Conférence des autorités judiciaires de première instance, qu'il consulte sur les
+questions de portée générale.
+3
+En cas d'intervention de la Commission de justice auprès d'un juge ou d'un
+tribunal de première instance, le juge intéressé ou le doyen du tribunal de
+première instance en avise sans retard le Tribunal cantonal et, s'agissant d'un
+office du juge d'instruction, également le juge d'instruction cantonal.
+Art. 272
 Relations avec les media
 1
 Lorsque les circonstances particulières d’une affaire l’exigent, le juge peut:
-a) publier un communiqué de presse ; il en informe immédiatement le Tribunal cantonal ou, s’agissant d’un office du juge d’instruction, le juge
-d’instruction cantonal; il a la faculté, préalablement, de demander le
-concours du juge délégué du Tribunal cantonal ou du juge d’instruction
-cantonal;
-b) organiser une conférence de presse après en avoir informé le juge délégué
-du Tribunal cantonal ou, s’agissant d’un juge d’instruction, le juge
-d’instruction cantonal.
-2
-Le Tribunal cantonal remet aux media intéressés la liste des causes faisant
-l’objet de débats publics. Les juges de première instance font de même dans
+a) publier un communiqué de presse dans les médias; il en informe immédiatement le Tribunal cantonal et, s'agissant d'un office du juge d'instruction,
+également le juge d'instruction cantonal. Il peut, préalablement, demander
+le concours du secrétaire général ou du juge d'instruction cantonal;
+b) organiser une conférence de presse pour les médias après en avoir informé
+le président du Tribunal cantonal et, s'agissant d'un juge d'instruction, éga-
+
+173.100
+- 10 lement le juge d'instruction cantonal.
+Le Tribunal cantonal remet aux médias intéressés la liste des causes faisant
+l'objet de débats publics. Les juges de première instance font de même dans
 les procédures propres à intéresser le public.
 3
-Sont réservées toutes directives différentes du juge d’instruction cantonal en
-ce qui concerne les juges d’instruction.
+Abrogé
+2
+
 Art. 28
 Renseignements juridiques
 Les juges, greffiers et collaborateurs administratifs s’abstiennent de donner,
@@ -518,28 +508,28 @@ Art. 31
 Conférence annuelle des autorités judiciaires valaisannes
 1
 La conférence annuelle des autorités judiciaires valaisannes réunit
-
-173.100
-- 11 l’ensemble des juges et des procureurs ainsi que leurs suppléants.
+l’ensemble des juges et des procureurs ainsi que leurs suppléants.
 2
 Elle est convoquée par le Tribunal cantonal, se tient au mois de décembre et
 offre à toutes les autorités judiciaires cantonales la possibilité de débattre en
 commun des questions relatives à la justice. Elle sert également à la formation
 continue.
-Art. 32
+Art. 322
 Conférence des autorités judiciaires de première instance
 1
 La conférence des autorités judiciaires de première instance rassemble les
-juges de district, d’instruction pénale et des mineurs.
+juges de district, de l’application des peines et mesures, d'instruction et des
+mineurs.
 2
 La conférence s’organise conformément à ses statuts.
 3
-Elle vise notamment au maintien et à l’amélioration de la qualité et de
-l’efficacité des tribunaux de première instance. Elle tend à l’harmonisation de
-la jurisprudence et de la pratique à son niveau. Elle assure la transmission au
-Tribunal cantonal de l’opinion des juges de première instance lors de la modification des lois ou de l’organisation judiciaire.
+Elle vise notamment au maintien et à l'amélioration de la qualité et de l'efficacité des tribunaux de première instance. Elle tend à l'harmonisation de la
+jurisprudence et de la pratique à son niveau. Elle assure la transmission au
+
+173.100
+- 11 Tribunal cantonal de l'opinion des juges de première instance lors de la modification des lois ou de l'organisation judiciaire.
 4
-Dans le cadre de ses structures, la conférence s’efforce d’assurer la formation
+Dans le cadre de ses structures, la conférence s'efforce d'assurer la formation
 continue de ses membres.
 
 Chapitre 7: Activités accessoires des magistrats
@@ -573,10 +563,7 @@ arbitral est composé exclusivement de magistrats.
 Un mandat d’arbitre ne peut être qu’exceptionnellement autorisé pour les
 membres du Tribunal cantonal lorsque l’objet du procès peut être déféré par
 un moyen de recours au Tribunal cantonal.
-
-173.100
-- 12 3
-
+3
 Un mandat de médiateur, de conseiller juridique ou d’expert ne peut être
 autorisé que pour des affaires qui ne peuvent faire l’objet d’un procès en Valais.
 Art. 36
@@ -584,32 +571,31 @@ Autres activités accessoires
 Peuvent notamment être autorisés, comme autres activités accessoires,
 l’enseignement et la collaboration au sein d’une commission d’experts ou
 d’examen fédérale ou cantonale.
-Art. 37
+Art. 372
 Procédure d’autorisation
 1
 La demande est adressée à la présidence du Tribunal cantonal. Elle contient
-toutes les indications nécessaires sur la nature et l’objet de l’activité accessoire envisagée, ainsi que sur le temps probablement nécessaire à son exécution.
-2
-La présidence transmet la demande, avec son préavis, à la Cour plénière,
-pour décision.
+toutes les indications nécessaires sur la nature et l'objet de l'activité accessoire
+envisagée, ainsi que sur le temps probablement nécessaire à son exécution.
+
+173.100
+- 12 2
 3
-Les demandes d’exercice d’activités accessoires des juges d’instruction sont
-du ressort du juge d’instruction cantonal. Celui-ci veille à l’application des
-dispositions du présent règlement et est en particulier responsable du contrôle
-(art. 38) et de l’observation du devoir de cession (art. 39).
-Art. 38
+
+Abrogé
+Abrogé
+
+Art. 382
 Contrôle
 1
-L’administrateur tient le contrôle des autorisations délivrées.
+Le secrétaire général tient le contrôle des autorisations délivrées.
 2
 Le Tribunal cantonal peut en tout temps exiger des magistrats des renseignements sur le temps consacré à une activité accessoire.
 3
-La résiliation et la fin d’un mandat doivent être annoncées à la présidence; il
+La résiliation et la fin d'un mandat doivent être annoncées à la présidence; il
 y a lieu de lui indiquer, en même temps, le montant des revenus perçus.
 4
-Le Tribunal cantonal renseigne chaque année, dans son rapport sur
-l’administration de la justice, sur les activités accessoires des magistrats de
-l’ordre judiciaire.
+Le Tribunal cantonal renseigne chaque année, dans son rapport sur l'administration de la justice, sur les activités accessoires des magistrats de l'ordre judiciaire.
 Art. 39
 Devoir de cession
 1
@@ -628,18 +614,15 @@ cantonal.
 Lorsqu’un magistrat est membre d’une commission consultative, de surveillance ou d’autres commissions semblables, et y siège à cause d’une obligation
 légale ou de sa fonction de magistrat, les revenus correspondants sont dus à la
 caisse du Tribunal cantonal, sauf décision contraire du Tribunal cantonal.
-
-173.100
-- 13 Art. 40
+Art. 402
 Taxes d’utilisation
 1
 En règle générale, le recours aux services des tribunaux est interdit. La présidence du Tribunal cantonal peut autoriser des exceptions.
 2
-Un tel cas d’exception donne lieu au paiement d’une contribution appropriée.
-Aucune circulation d’argent ne peut toutefois passer par la caisse du tribunal.
+Un tel cas d'exception donne lieu au paiement d'une contribution appropriée.
+Aucune circulation d'argent ne peut toutefois passer par la caisse du tribunal.
 3
-La présidence, en collaboration avec l’administrateur, fixe les taxes
-d’utilisation dans le détail.
+La présidence, en collaboration avec le secrétaire général, fixe les taxes d'utilisation dans le détail.
 Art. 41
 Activités actuelles
 1
@@ -648,9 +631,12 @@ Les activités exercées au moment de l’entrée en vigueur du présent règlem
 Les magistrats sont toutefois tenus d’annoncer à la présidence du Tribunal
 cantonal toutes les activités accessoires mentionnées à l’alinéa précédent. Celles-ci sont répertoriées dans le registre de contrôle.
 
-Chapitre 8: Surve illance et mesures disciplinaires
+173.100
+- 13 -
+
+Chapitre 8: Surveillance et mesures disciplinaires
 1. Généralités
-Art. 42
+Art. 422
 Surveillance hiérarchique
 1
 Le Tribunal cantonal exerce la surveillance des tribunaux de première instance en exploitant les données fournies par:
@@ -658,9 +644,11 @@ a) l’examen des actes judiciaires provenant des tribunaux;
 b) l’inspection annuelle de chaque siège;
 c) les inspections et contrôles particuliers commandés par les circonstances.
 2
-La surveillance des offices du juge d’instruction incombe au juge
-d’instruction cantonal, qui l’exerce selon les modalités énumérées à l’alinéa
-premier.
+Le Tribunal cantonal exerce la surveillance des offices du juge d'instruction,
+seul ou en collaboration avec le juge d’instruction cantonal, ou par délégation
+à ce dernier.
+³ Le doyen, respectivement le juge de première instance, doit annoncer immédiatement au Tribunal cantonal des circonstances qui pourraient mettre en
+cause le bon fonctionnement du tribunal.
 Art. 43
 Circulaires
 Dans le respect de l’indépendance des autorités judiciaires soumises à leur
@@ -676,10 +664,7 @@ ou définitivement. Un transfert dans une fonction inférieure ne peut
 s’effectuer sans le consentement de la personne concernée. Dans tous les cas,
 celle-ci est préalablement entendue, ses droits patrimoniaux seront sauvegardés et la décision écrite et motivée lui sera communiquée trois mois à
 l’avance.
-
-173.100
-- 14 2
-
+2
 Sont considérés comme justes motifs toutes les circonstances qui permettent
 de bonne foi la résiliation des rapports de service, telles que l’incapacité
 d’exercer la fonction, la suppression de celle-ci, la perte d’une condition indispensable d’éligibilité, etc.
@@ -693,6 +678,9 @@ Le Tribunal cantonal exerce, conformément à la loi, la surveillance des autori
 2
 Une procédure disciplinaire peut être ouverte contre le personnel de chancellerie, les greffiers ainsi que les juges qui violent intentionnellement ou par
 négligence leurs devoirs de fonction.
+
+173.100
+- 14 -
 
 2. Procédure disciplinaire
 Art. 46
@@ -712,23 +700,20 @@ Dans ces cas, le Tribunal cantonal entend les supérieurs en question, qui
 doivent collaborer avec lui à l’établissement de l’état de fait.
 5
 La fin des rapports de service exclut le prononcé d’une mesure disciplinaire.
-Art. 47
+Art. 472
 Magistrats
 1
 En cas de manquements disciplinaires de juges et de suppléants de ceux-ci
 nommés par le Tribunal cantonal, la procédure disciplinaire est ouverte par
 décision du Tribunal cantonal.
 2
-L’ouverture de la procédure est communiquée par écrit à la personne concernée.
+L'ouverture de la procédure est communiquée par écrit à la personne concernée.
 3
 Il est donné connaissance à la personne concernée des griefs portés à son
-endroit et le droit d’être entendu lui est largement octroyé.
+endroit et le droit d'être entendu lui est largement octroyé.
 4
-La Commission du personnel mène l’enquête et présente une proposition au
-Tribunal cantonal.
-
-173.100
-- 15 Art. 48
+L'examen et le prononcé de mesures disciplinaires est du ressort de la Commission administrative.
+Art. 48
 Mesures
 1
 Sont applicables aux juges les mesures disciplinaires énumérées dans la LOJ,
@@ -739,12 +724,14 @@ procédure pénale, le délai de prescription ne commence cependant à courir
 qu’après l’entrée en force du jugement pénal.
 
 3. Dispositions sociales
-Art. 49
-Discrimination entre femmes et hommes
-La commission nommée par le Conseil d’Etat en vertu de l’article 6 de la loi
-du 19 juin 1996 concernant l’application du principe d’égalité entre femmes et
+Art. 492
+Egalité entre femmes et hommes
+La commission nommée par le Conseil d'Etat en vertu de l'article 6 de la loi
+du 19 juin 1996 concernant l'application du principe d'égalité entre femmes et
 hommes est aussi compétente pour les personnes employées dans les tribunaux valaisans.
-Art. 50
+
+173.100
+- 15 Art. 50
 Consultation sociale
 La Consultation sociale de l’administration cantonale est également à disposition des magistrats, des greffiers et du personnel administratif.
 
@@ -761,13 +748,10 @@ Le président du Tribunal cantonal: J.-C. Lugon
 Ainsi approuvé en séance du Grand Conseil, à Sion, le 22 septembre 1999.
 La présidente du Grand Conseil: M.-P. Zufferey-Ravaz
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-
 Promulgué par décision du Tribunal cantonal, le 5 octobre 1999, pour entrer
 en vigueur le 1er janvier 2000.
 Le président du Tribunal cantonal: E. Leiggener
-
-173.100
-- 16 Révisé en séance du Tribunal cantonal du 2 octobre 2001.
+Révisé en séance du Tribunal cantonal du 2 octobre 2001.
 La présidente du Tribunal cantonal: F. Balmer Fitoussi
 Ainsi approuvé en séance du Grand Conseil, à Sion, le 28 janvier 2002.
 La présidente du Grand Conseil: M.-T. Schwery-Hegg
@@ -775,19 +759,37 @@ Les secrétaires: Roland Carron, Werner Lagger
 Promulgué par décision du Tribunal cantonal, le 30 janvier 2002, pour entrer
 en vigueur le 1er février 2002.
 La présidente du Tribunal cantonal: F. Balmer Fitoussi
-Intitulé et modification
+Les modifications du 3 septembre 2002 ont été approuvées par le Grand
+Conseil le 6 décembre 2002 et promulguées par le Tribunal cantonal le 16 mai
+2003.
+Les modifications du 19 juin 2007 ont été approuvées par le Grand Conseil le
+11 mars 2008 et promulguées par le Tribunal cantonal le 27 mars 2008.
 
-Publication
-
+173.100
+- 16 Intitulé et modification
 R d’organisation des tribunaux valaisans du
-RO/VS 2002, 134
 4 mai 1999
 1
 modification du 3 septembre 2002: n.: art. 23a23d; n.t.: art. 18, 20-23
-BO No. 21/2003
+2
+modification du 19 juin 2007: a.: art. 11; n.t.: art.
+1, 2, 6, 8, 11, 12, 14-18, 20, 22, 23c, 23d, 25-27,
+32, 37, 38, 40, 42, 47, 49
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
 
 Entrée en
 vigueur
+
+RO/VS 2002, 134
+
 1.1.2000
+
+RO/VS 2003, 202
+
 1.6.2003
+
+BO No 16/2008
+
+1.5.2008
