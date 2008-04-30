@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/95142/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/95144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ format: "pdf"
 -1-
 
 Verordnung
-über die Besoldung des Lehrpersonals
-der Primar-, Orientierungs- und Mittelschulen
+über die Besoldung des Lehrpersonals der
+Primar-, Orientierungs- und Mittelschulen
 vom 30. September 1983
 ______________________________________________________________
+
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Kantonsverfassung;
 eingesehen das Gesetz vom 12. November 1982 über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen;
@@ -127,6 +128,7 @@ Art. 83,16
 
 Entschädigung für andere amtliche Tätigkeiten ausserhalb der
 Unterrichtsstunden
+1
 Der Lehrer, der vom Staatsrat oder vom Departement und dessen Dienststellen während seiner Unterrichtszeit zu Aufgaben herangezogen wird, die nicht
 in seinem Pflichtenheft stehen, erhält dafür keine Entschädigung.
 2
@@ -135,8 +137,6 @@ Dienststelle ausserhalb ihrer Unterrichtszeit zu Aufgaben herangezogen wird,
 die nicht in ihrem Pflichtenheft stehen (in Kommissionen oder Arbeitsgruppen) erhält dafür eine Entschädigung von 35 Franken die Stunde.
 3
 Ferner erhält er Reiseentschädigungen, wie sie üblicherweise den Staatsangestellten ausbezahlt werden.
-1
-
 Art. 8bis16 Besondere Ereignisse
 Bei Abwesenheiten infolge von Katastrophen und/oder ausserordentlichen
 Lagen kann der Staatsrat die Bedingungen aufgrund dieser Ereignisse festhalten.
@@ -158,7 +158,7 @@ Nimmt ein Lehrer die Arbeit nach einer Zeitspanne der Krankheit oder des
 Unfalles, während der er kein Anrecht mehr auf die Besoldung hatte, wieder
 auf, erhält er die Besoldung im Verhältnis zur Dauer und zum Pensum seiner
 Tätigkeit.
-Art. 101,15 Besoldungsanspruch bei Mutterschaft
+Art. 101,15,17 Besoldungsanspruch bei Mutterschaft
 1
 Im Falle eines Arbeitsunterbruchs infolge Mutterschaft wird die Besoldung
 während 16 Wochen ausbezahlt, wenn der Unterricht nach der Geburt mindestens während sechs Monaten, Sommerferien inbegriffen, fortgeführt wird.
@@ -176,8 +176,10 @@ zuständigen Bewilligungsbehörde ausgerichtet.
 5
 Die Besoldung bei Mutterschaft wird nicht ausbezahlt, wenn das Dienstverhältnis zum Zeitpunkt der Niederkunft nicht mehr besteht oder sistiert ist.
 6
-Unter Vorbehalt von Artikel 11 Absatz 1 der vorliegenden Verordnung beginnt der Besoldungsanspruch bei Mutterschaft erst nach der Niederkunft zu
-laufen.
+Unter Vorbehalt des nachfolgenden Absatzes und von Artikel 11 Absatz 1
+der vorliegenden Verordnung beginnt der Besoldungsanspruch bei Mutterschaft erst nach der Niederkunft zu laufen.
+7
+Die Lehrerin, die einen Besoldungsanspruch bei Mutterschaft von 16 Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis zu höchstens zwei Wochen verlangen.
 Art. 1115
 
 Besoldung bei Arbeitsunterbruch aus anderen Gründen, die mit
@@ -198,15 +200,13 @@ In keinem Fall wird eine doppelte Besoldung bezahlt.
 Für Sonderfälle ist der Staatsrat zuständig.
 1
 
-Art. 11bis15 Mutterschaftsentschädigung
+405.301
+-5Art. 11bis15 Mutterschaftsentschädigung
 1
 Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene
 Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung
 ausrichtet.
-
-405.301
--52
-
+2
 Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
 Mutterschaftsentschädigung direkt durch die Lehrperson einzufordern.
 Art. 11ter15 Urlaub zur Adoption
@@ -250,12 +250,11 @@ Die effektive Beendigung des Arbeitsverhältnisses tritt im Prinzip auf Ende
 des Monats, in welchem die Lehrperson ihre Altergrenze erreicht, ein.
 3
 Die ernennende Behörde und die von der Altersgrenze im Laufe des Schuljahres betroffene Lehrperson können vereinbaren, das Arbeitsverhältnis bis
-zum Endes des Schuljahres fortzusetzen.
-4
-Im unter Absatz 3 vorgesehenen Fall wird das Gehalt der Lehrperson gegebenenfalls um den Betrag der von der Vorsorgekasse ausbezahlten Rente reduziert und zwar ab der ersten Auszahlung der Rente. Die Vorsorgekasse in-
 
 405.301
--6formiert die zuständige Dienststelle des DEKS sowie jene der Kantonalen
+-6zum Endes des Schuljahres fortzusetzen.
+4
+Im unter Absatz 3 vorgesehenen Fall wird das Gehalt der Lehrperson gegebenenfalls um den Betrag der von der Vorsorgekasse ausbezahlten Rente reduziert und zwar ab der ersten Auszahlung der Rente. Die Vorsorgekasse informiert die zuständige Dienststelle des DEKS sowie jene der Kantonalen
 Finanzverwaltung (KFW) über diese Zahlung und den Betrag. Die AHVRente gehört der Lehrperson.
 Art. 14bis16 Neue Anstellung
 Im Falle einer neuen Anstellung im Anschluss an eine Pensionierung vor der
@@ -289,11 +288,11 @@ wie folgt fest:
 – gleiche oder ähnliche frühere Lehrtätigkeit: bis zwei Prozent pro Jahr (max.
 145%)
 – teilweise vergleichbare frühere Lehrtätigkeit, sowie Tätigkeit im sozialpädagogischen Bereich: bis einem Prozent pro Jahr (max. 145%);
-– frühere Tätigkeit ohne Zusammenhang mit der Lehrtätigkeit, einschliesslich
-der Tätigkeit im Bereich der Kindererziehung oder Pflege abhängiger Personen: 0.5 Prozent pro Jahr (max. 145%).
 
 405.301
--7In jedem Fall kann eine frühere Tätigkeit mit einer Beziehung zum Unterrichtsbereich bis zu zwei Prozent pro Jahr (max. 145%) berücksichtigt werden.
+-7– frühere Tätigkeit ohne Zusammenhang mit der Lehrtätigkeit, einschliesslich
+der Tätigkeit im Bereich der Kindererziehung oder Pflege abhängiger Personen: 0.5 Prozent pro Jahr (max. 145%).
+In jedem Fall kann eine frühere Tätigkeit mit einer Beziehung zum Unterrichtsbereich bis zu zwei Prozent pro Jahr (max. 145%) berücksichtigt werden.
 4
 Die Jahre der Tätigkeit in einem anderen Kanton, in einem anderen Land
 oder in einer Privatschule werden für die Zuteilung der Erfahrungsanteile mitberücksichtigt.
@@ -440,8 +439,9 @@ Bei einer späteren Ernennung sind die Anlaufstufen anwendbar.
 Art. 19bis5
 
 Besoldung der Stellvertreter bei Krankheit, Unfall und obligatorischem Militärdienst
+1
 Sofern in demselben Schuljahr eine Stellvertretung länger als neun effektive
-Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wo1
+Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wo-
 
 405.301
 - 10 chen angestellt wurden, haben sie bei nicht selbstverschuldeten Absenzen bei
@@ -544,7 +544,15 @@ Wenn eine Handarbeitslehrerin oder ein Werklehrer im Laufe des Schuljahres eine 
 405.301
 - 12 der(die) diplomierte Stellvertreter(in) die im Gesetz festgelegte Besoldung.
 Die definitive Abrechnung erfolgt am Ende der Stellvertretung.
-Art. 24 und 253
+Art. 243,18
+Die Lehrperson, die 58 Jahre alt ist und das Rentenalter BVG vor Beginn des
+Schuljahres noch nicht erreicht hat, kann vom Departement um drei Unterrichtsstunden pro Woche für den Kindergarten und die Primarschule entlastet
+werden, ohne Einfluss auf die Besoldung, wenn sie ihren Beruf während mindestens 20 Jahren in den öffentlichen Schulen des Kantons oder in den durch
+den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den
+vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. Die Anwendungsbestimmungen dieser Massnahme, insbesondere ihre etappenweise
+Einführung, fallen in den Kompetenzbereich des Departements für Erziehung,
+Kultur und Sport.
+Art. 253
 Aufgehoben.
 
 7. Kapitel: Orientierungsschule (Sekundarstufe I)
@@ -564,6 +572,16 @@ Weiterbildung stehen: zwischen 47 539 und 68 931 Franken.
 2
 Die Besoldung der Lehrkräfte, die ausschliesslich in speziellen Fächern (Gesang, Turnen, Zeichnen usw.) unterrichten, wird von Fall zu Fall aufgrund
 ihrer Ausbildung und beruflichen Erfahrung vom Departement festgelegt.
+Art. 26bis18
+Die Lehrperson, die 58 Jahre alt ist und das Rentenalter BVG vor Beginn des
+Schuljahres noch nicht erreicht hat, kann vom Departement um drei Unterrichtsstunden pro Woche für die Orientierungsschule entlastet werden, ohne
+Einfluss auf die Besoldung, wenn sie ihren Beruf während mindestens 20 Jahren in den öffentlichen Schulen des Kantons oder in den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen
+fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. Die Anwendungsbe-
+
+405.301
+- 13 stimmungen dieser Massnahme, insbesondere ihre etappenweise Einführung,
+fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und
+Sport.
 Art. 272,3,4,11 Stellvertretung, Aufsicht
 1
 Die Stellvertretungen und die Aufsicht werden je Unterrichtsstunde wie folgt
@@ -584,10 +602,7 @@ Absatz 1, lit. c entschädigt.
 Im Prinzip wird die Stundenentlastung (Klassenlehrer, ausserschulische und
 kulturelle Tätigkeiten...), die einer zu vertretenden Lehrkraft bewilligt wurde,
 dem Stellvertreter nicht bezahlt. In Sonderfällen kann die Dienststelle für Orientierungs- und Mittelschulen auf Gesuch der Direktion entscheiden, ob diese
-Unterrichtsstunden zur Entlastung teilweise oder vollständig entschädigt wer-
-
-405.301
-- 13 den.
+Unterrichtsstunden zur Entlastung teilweise oder vollständig entschädigt werden.
 4
 Die Orientierungsschullehrperson, die für ein regelmässiges Teilpensum
 während des ganzen Schuljahres angestellt ist, wird für die Unterrichtsstunden, die sie als Stellvertretung an der Schule, an der sie angestellt ist, erteilt,
@@ -611,6 +626,9 @@ Departement vor Beginn des Schuljahres verpflichtet, eine Lehrperson zu
 vertreten, deren absehbare Abwesenheit länger als zehn Tage dauert, und die
 Vertretung auch tatsächlich wahrnimmt, gelten die Tarife in Absatz 1 Buchstabe a oder b, je nach Diplom und Ausbildung.
 
+405.301
+- 14 -
+
 8. Kapitel: Mittelschule
 Art. 283
 Lehrer der Berufsvorbereitungs- und Diplommittelschule
@@ -628,12 +646,7 @@ Grundbesoldung:
 a) Erfahrene Lehrkräfte, welche die für den erfolgreichen Unterricht auf dieser Stufe erforderlichen Fähigkeiten und eine Bewilligung des Departements haben: zwischen 63 251 und 91 714 Franken.
 b) Die übrigen infolge besonderer Umstände angestellten oder in der Ausbildung befindlichen Lehrer: zwischen 59 021 und 85 581 Franken.
 c) Die Lehrer für Werkunterricht ohne die erforderliche Ausbildung: zwischen 47 539 und 68 931 Franken.
-
-405.301
-- 14 2,3,4,11
-
-Art. 30
-Stellvertretung, Aufsicht
+Art. 302,3,4,11 Stellvertretung, Aufsicht
 1
 Die Stellvertretungen und die Aufsicht werden je Unterrichtsstunde wie folgt
 entschädigt:
@@ -664,7 +677,9 @@ ihrer Besoldung entlöhnt. Beträgt ihr Wochenprogramm aber 20 oder mehr
 Unterrichtsstunden, erhalten sie für die ersten sechs Unterrichtsstunden eines
 Semesters keine Entschädigung. Beträgt ihr Wochenprogramm zwölf oder
 mehr, jedoch weniger als 20 Unterrichtstunden, erhalten sie für die ersten drei
-Unterrichtsstunden eines Semesters keine Entschädigung.
+
+405.301
+- 15 Unterrichtsstunden eines Semesters keine Entschädigung.
 5
 Dauert eine und dieselbe Stellvertretung im Laufe eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz festgelegte Besoldung. Die definitive Abrechnung erfolgt am
@@ -678,14 +693,32 @@ des Schuljahres verpflichtet, eine Lehrperson zu vertreten, deren absehbare
 Abwesenheit länger als zehn Tage dauert, und die Vertretung auch tatsächlich
 wahrnimmt, gelten die Tarife in Artikel 30 Absatz 1 Buchstabe a oder b, je
 nach Diplom und Ausbildung.
+Art. 30bis18
+Die Lehrperson, die 58 Jahre alt ist und das Rentenalter BVG vor Beginn des
+Schuljahres noch nicht erreicht hat, kann vom Departement um drei Unterrichtsstunden pro Woche für die Mittelschule ohne Berufsschule entlastet
+werden, ohne Einfluss auf die Besoldung vorausgesetzt sie ist der Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons Wallis angeschlossen, wenn sie ihren Beruf während mindestens 20 Jahren in den öffentlichen
+Schulen des Kantons oder in den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. Die Anwendungsbestimmungen dieser
+Massnahme, insbesondere ihre etappenweise Einführung, fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und Sport.
+Art. 30ter18
+Die Lehrperson, die 60 Jahre alt ist und das Rentenalter BVG vor Beginn des
+Schuljahres noch nicht erreicht hat, kann vom Departement um zwei Unterrichtsstunden pro Woche für die Mittelschulen ohne Berufsschule entlastet
+werden, ohne Einfluss auf die Besoldung vorausgesetzt sie ist der Vorsorgekasse des Staatspersonals des Kantons Wallis angeschlossen, wenn sie ihren
+Beruf während mindestens 20 Jahren in den öffentlichen Schulen des Kantons
+oder in den durch den Staat anerkannten und subventionierten Privatschulen
+ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent
+gearbeitet hat. Die Anwendungsbestimmungen dieser Massnahme, insbesondere ihre etappenweise Einführung, fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und Sport.
 
 9. Kapitel: Schluss- und Übergangsbestimmungen
 Art. 31
+
 Ausführung
+
 Das Erziehungsdepartement und das Finanzdepartement sind mit der Ausführung dieser Verordnung beauftragt.
 
 405.301
-- 15 Art. 326
+- 16 6
+
+Art. 32
 Sinngemässe Anwendung
 Für alle in dieser Verordnung nicht vorgesehenen Fälle, die auch nicht in anderen Verordnungen, Reglementen oder spezifischen Entscheiden behandelt
 werden, sind die Bestimmungen des Gesetzes vom 12. November 1982 über
@@ -718,7 +751,7 @@ Der Präsident des Staatsrates: Dr. Bernard Comby
 Der Staatskanzler: Gaston Moulin
 
 405.301
-- 16 Titel und Änderungen
+- 17 Titel und Änderungen
 V über die Besoldung des Lehrpersonals der Pri mar-, Orientierungs- und Mittelschulen vom 30.
 September 1983
 1
@@ -735,7 +768,7 @@ n.W.: Art. 3, 4, 8, 9, 12, 13, 15, 18, 20-23, 26-30
 Änderung vom 23. Februar 1994; n.: Art. 19bis
 6
 Änderung vom 13. Dezember 1995: a.: Art. 3; n.:
-Art. 15bis, 15ter, 15quater; n.W.: Art. 1, 13, 15, 19,
+Art . 15bis, 15ter, 15quater; n.W.: Art. 1, 13, 15, 19,
 32
 7
 Änderung vom 15. September 1999: n.W.: Art. 15
@@ -763,6 +796,11 @@ n.W.: Art. 7
 Änderung vom 22. August 2007: n.: Art. 6bis, 6ter,
 8bis, 14bis, 14ter, 14quater; n.W.: Art. 7bis, 8, 14,
 15ter, 16, 18, 22
+17
+Änderung vom 29. Januar 2008: n.W.: Art. 10
+18
+Änderung vom 23./30. April 2008: n.: Art. 24,
+26bis, 30bis, 30ter; n.W.: Art. 24
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -812,5 +850,11 @@ GS/VS 2005, 156
 1.7.2005
 
 Abl. Nr. 40/2007
+Abl. Nr. 17/2008
 
 1.9.2007
+1.5.2008
+
+Abl. Nr. 28/2008
+
+1.9.2008

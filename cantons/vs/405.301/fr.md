@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/95142/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/95144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -168,7 +168,7 @@ d'été, continue à recevoir son traitement jusqu'à la fin de celles-ci.
 3
 L'enseignant qui reprend son travail après une période de maladie ou d'accident pendant laquelle il n'a plus eu droit au traitement reçoit un traitement
 proportionnel à la durée et au taux d'activité.
-Art. 101,15 Droit au traitement en cas de maternité
+Art. 101,15,17 Droit au traitement en cas de maternité
 1
 En cas d'interruption de travail pour cause de maternité, le traitement est
 servi durant 16 semaines pour autant que l'enseignement se poursuive pendant
@@ -188,7 +188,12 @@ compétente.
 Le traitement en cas de maternité n'est pas servi si, au moment de l'accouchement, les rapports de service n'existent plus ou ont été suspendus.
 6
 Le droit au traitement en cas de maternité ne commence à courir qu'à partir
-de l'accouchement, sous réserve de l'article 11 alinéa 1 de la présente ordonnance.
+de l'accouchement, sous réserve de l'alinéa suivant et de l'article 11 alinéa 1 de
+la présente ordonnance.
+7
+L'enseignante qui bénéficie d'un droit au traitement en cas de maternité de 16
+semaines peut demander une anticipation jusqu'à deux semaines au maximum
+du versement du traitement en cas de maternité.
 Art. 1115
 
 Droit au traitement en cas d'interruption de travail pour d'autres
@@ -208,14 +213,13 @@ dès le premier jour de l'absence.
 En aucun cas, un double traitement ne peut être servi.
 5
 Les situations particulières sont de la compétence du Conseil d'Etat.
-Art. 11bis15 Allocation de maternité
+
+405.301
+-5Art. 11bis15 Allocation de maternité
 1
 L'allocation de maternité prévue par le droit fédéral (art. 16bss de la loi fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que celui-ci
 verse le traitement.
-
-405.301
--52
-
+2
 Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
 maternité est perçu directement par l'enseignante.
 Art. 11ter15 Congé d'adoption
@@ -261,13 +265,13 @@ du mois au cours duquel il atteint l’âge limite.
 3
 L’autorité de nomination et l’enseignant atteint par la limite d’âge en cours
 d’année scolaire peuvent convenir de poursuivre les rapports de service jusqu’au terme de celle-ci.
-4
-Dans les cas prévus à l’alinéa précédent, le traitement de l’enseignant est, le
-cas échéant, réduit du montant de la rente versée par la caisse de prévoyance
-dès le premier versement de celle-ci. La caisse de prévoyance informe le service compétent du DECS et celui de l’ACF de ce versement et de son mon-
 
 405.301
--6tant. La rente AVS est acquise à l’intéressé.
+-64
+
+Dans les cas prévus à l’alinéa précédent, le traitement de l’enseignant est, le
+cas échéant, réduit du montant de la rente versée par la caisse de prévoyance
+dès le premier versement de celle-ci. La caisse de prévoyance informe le service compétent du DECS et celui de l’ACF de ce versement et de son montant. La rente AVS est acquise à l’intéressé.
 Art. 14bis16 Nouvel engagement
 En cas de nouvel engagement à la suite d’une prise de retraite avant l’âge limite, le traitement est réduit du montant de la rente versée par la caisse de
 prévoyance proportionnellement au taux d’activité, hormis la rente pont AVS.
@@ -306,13 +310,12 @@ an (maximum 145%);
 (maximum 145%);
 – activité antérieure sans rapport avec l'enseignement, ainsi que l'activité
 consacrée à l'éducation des enfants ou à des soins à des personnes dépendantes: 0.5 pour cent par an (maximum 145%).
-Toutefois, une activité antérieure en relation avec le domaine d'enseignement
-peut être prise en considération jusqu'à deux pour cent par an (maximum
-145%).
 
 405.301
--74
-
+-7Toutefois, une activité antérieure en relation avec le domaine d'enseignement
+peut être prise en considération jusqu'à deux pour cent par an (maximum
+145%).
+4
 Les années d'activités accomplies dans un autre canton, dans un autre pays
 ou dans un établissement privé sont prises en considération pour l'attribution
 des parts d'expérience.
@@ -363,11 +366,10 @@ La participation d'un maître de l'enseignement primaire ou secondaire à un
 cours organisé par Jeunesse et Sport durant les jours de classe est subordonnée
 à l'autorisation préalable du service compétent du Département. La demande
 doit être présentée, au moins un mois à l'avance, et préciser le lieu, la nature,
-la date et la durée du cours, le nom du remplaçant proposé.
 
 405.301
--82
-
+-8la date et la durée du cours, le nom du remplaçant proposé.
+2
 Sur préavis notamment de la commission scolaire ou de la direction d'école
 et du service de Jeunesse et Sport, le service décide de l'octroi ou du refus du
 congé et fixe les conditions de participation au cours.
@@ -419,10 +421,10 @@ un demi-jour;
 c) pendant l'année scolaire, en cas de mariage:
 1. personnel: trois jours de cours sur cinq jours ouvrables;
 2. d'un ascendant ou d'un descendant, d'un frère ou d'une soeur, d'un beaufrère ou d'une belle-soeur, à condition que la cérémonie ait lieu un jour
-de cours: un jour;
 
 405.301
--9d) congé de paternité: cinq jours de cours accordés sur présentation de
+-9de cours: un jour;
+d) congé de paternité: cinq jours de cours accordés sur présentation de
 l’extrait de naissance ou de la reconnaissance de paternité, à prendre au
 plus tard dans les deux semaines suivant l’accouchement;
 e) en cas de déménagement de la résidence principale: un jour de cours.
@@ -564,11 +566,8 @@ Le remplaçant s’engageant avant le début de l’année scolaire auprès de l
 commission scolaire et du Département à assumer, et assumant, le remplacement d’un enseignant dont les absences prévisibles sont supérieures à
 l’équivalent de dix jours est mis au bénéfice du tarif de remplacement figurant
 à l’alinéa 1 point 1b ou 2b selon les titres ou la formation dont il dispose.
-Art. 232,3
+Art. 232,3 Remplacement des maîtresses d'activités créatrices manuelles
 1
-
-Remplacement des maîtresses d'activités créatrices manuelles
-
 Les maîtres et maîtresses d'activités créatrices manuelles en possession des
 diplômes requis sont payés aux tarifs suivants: 37 fr. 10 à 53 fr. 80 par heure
 effective de remplacement. Les autres remplaçants(tes) perçoivent un tarif
@@ -577,13 +576,18 @@ horaire de 29 fr. 75.
 Si la durée du remplacement d'une même maîtresse ou d'un même maître au
 cours de l'année scolaire est égale ou supérieure à 19 semaines, la remplaçante
 ou le remplaçant diplômé(e) peut recevoir le traitement fixé par la loi. Le calcul rectificatif se fait à la fin du remplacement.
-Art. 243
-Abrogé.
-Art. 253
-Abrogé.
+Art. 243,18
+Le maître âgé de 58 ans révolus et n’ayant pas atteint l’âge de la retraite LPP
+avant le début de l’année scolaire peut être déchargé par le département de
+trois heures d’enseignement par semaine pour l’école enfantine et l’école primaire, sans préjudice pour son traitement, pour autant qu’il ait exercé sa profession pendant 20 ans au minimum dans les écoles publiques du canton ou
+dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les cinq dernières années.
+Les dispositions d’application de cette mesure, en particulier son introduction
+par étape, sont de la compétence du Département de l’éducation, de la culture
 
 405.301
-- 12 -
+- 12 et du sport.
+Art. 253
+Abrogé.
 
 Chapitre 7: Cycle d'orientation (enseignement secondaire
 du premier degré)
@@ -607,6 +611,14 @@ d) les maîtres de travaux manuels porteurs du CFC en formation, de 47 539 à
 La rémunération des maîtres chargés exclusivement de l'enseignement des
 branches spéciales (chant, gymnastique, dessin, etc.) est fixée de cas en cas
 par le Département en fonction de leurs qualifications.
+Art. 26bis18
+Le maître âgé de 58 ans révolus et n’ayant pas atteint l’âge de la retraite LPP
+avant le début de l’année scolaire peut être déchargé par le département de
+trois périodes d’enseignement par semaine pour le cycle d’orientation, sans
+préjudice pour son traitement, pour autant qu’il ait exercé sa profession pendant 20 ans au minimum dans les écoles publiques du canton ou dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire
+moyen de plus de 75 pour cent durant les cinq dernières années. Les dispositions d’application de cette mesure, en particulier son introduction par étape,
+sont de la compétence du Département de l’éducation, de la culture et du
+sport.
 Art. 272,3,4,11 Remplaçants surveillants
 1
 Les remplaçants et les surveillants sont payés par période aux tarifs suivants:
@@ -615,7 +627,10 @@ diplômes ou possédant une formation reconnue équivalente par le département,
 b) les autres remplaçants, de 42 fr. 95 à 62 fr. 25;
 c) les surveillants de classe en l’absence des maîtres pendant les heures figurant à la grille horaire: 35 francs. (indice au 1er janvier 2002).
 2
-Son considérées comme remplacements au sens du présent règlement et rémunérées comme tels, les périodes de remplacement effectuées pour le même
+Son considérées comme remplacements au sens du présent règlement et ré-
+
+405.301
+- 13 munérées comme tels, les périodes de remplacement effectuées pour le même
 maître dans le même établissement, pendant une durée supérieure à trois jours
 effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
 conditions sont rémunérés au tarif horaire des surveillants prévus à l'alinéa
@@ -632,9 +647,7 @@ ils sont engagés. Toutefois, si leur horaire régulier d’enseignement est sup
 pour les six premières périodes effectuées au cours d’un semestre. S’il est
 supérieur ou égal à douze périodes et inférieur à 20 périodes par semaine, ils
 ne reçoivent aucune rémunération pour les trois premières périodes effectuées
-
-405.301
-- 13 au cours d’un semestre.
+au cours d’un semestre.
 5
 Si la durée du même remplacement en cours d'année scolaire est égale ou
 supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé par
@@ -664,7 +677,9 @@ Art. 292,3 Traitements des enseignants non diplômés
 Les enseignants à plein emploi (23 ou 26 périodes par semaine) ne remplissant
 pas les conditions requises en matière de titres et diplômes pour enseigner
 dans les écoles secondaires du deuxième degré reçoivent les traitements annuels de base suivants:
-a) les enseignants expérimentés ayant les qualités requises pour enseigner
+
+405.301
+- 14 a) les enseignants expérimentés ayant les qualités requises pour enseigner
 avec succès à ce niveau et au bénéfice d'une autorisation du département,
 de 63 251 à 91 714 francs;
 b) les autres enseignants admis à occuper un poste par suite de circonstances
@@ -681,9 +696,7 @@ c) les surveillants de classe en l’absence des maîtres pendant les heures fig
 2
 Son considérées comme remplacements au sens du présent règlement et rémunérées comme tels, les périodes de remplacement effectuées pour le même
 maître dans le même établissement, pendant une durée supérieure à trois jours
-
-405.301
-- 14 effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
+effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
 conditions sont rémunérés au tarif horaire des surveillants prévus à l'alinéa
 premier sous lettre c.
 3
@@ -712,6 +725,29 @@ absences prévisibles sont supérieures à l’équivalent de dix jours est mis 
 bénéfice du tarif de remplacement figurant à l’article 30 alinéa 1 lettre a ou b
 selon les titres ou la formation dont il dispose.
 
+405.301
+- 15 Art. 30bis18
+Le maître âgé de 58 ans révolus et n’ayant pas atteint l’âge de la retraite LPP
+avant le début de l’année scolaire peut être déchargé par le département de
+trois périodes d’enseignement par semaine pour les écoles secondaires du 2e
+degré non professionnel, sans préjudice pour son traitement, pour autant qu’il
+soit affilié à la Caisse de retraite du personnel enseignant, qu’il ait exercé sa
+profession pendant 20 ans au minimum dans les écoles publiques du canton ou
+dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les cinq dernières années.
+Les dispositions d’application de cette mesure, en particulier son introduction
+par étape, sont de la compétence du Département de l’éducation, de la culture
+et du sport.
+Art. 30ter18
+L’enseignant âgé de 60 ans révolus et n’ayant pas atteint l’âge de la retraite
+LPP avant le début de l’année scolaire peut être déchargé par le département
+de deux périodes d’enseignement par semaine pour les écoles secondaires du
+2e degré non professionnel, sans préjudice pour son traitement, pour autant
+qu’il soit affilié à la Caisse de prévoyance du personnel de l’Etat du Valais,
+qu’il ait exercé sa profession pendant 20 ans au minimum dans les écoles publiques du canton ou dans les écoles privées reconnues et subventionnées par
+l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les
+cinq dernières années. Les dispositions d’application de cette mesure, en particulier son introduction par étape, sont de la compétence du Département de
+l’éducation, de la culture et du sport.
+
 Chapitre 9: Dispositions finales et transitoires
 Art. 31
 Application
@@ -724,9 +760,7 @@ l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont applic
 du 22 décembre 1982 concernant la même matière.
 Art. 332
 Abrogé.
-
-405.301
-- 15 Art. 34
+Art. 34
 Litiges
 1
 Les difficultés qui peuvent résulter de l'interprétation ou de l'application de la
@@ -735,6 +769,10 @@ d’Etat dans les 30 jours.
 2
 La procédure de recours est régie par la loi sur la procédure et la juridiction
 administratives.
+
+405.301
+- 16 -
+
 Art. 35
 Entrée en vigueur
 1
@@ -750,9 +788,7 @@ Le président du Conseil d'Etat: Bernard Comby
 Le chancelier d'Etat: Gaston Moulin
 
 405.301
-- 16 -
-
-Intitulé et m odifications
+- 17 Intitulé et modifications
 O concernant le traitement du corps enseignant
 des écoles de formation professionnelle supérieure en Valais du 30 septembre 1983
 1
@@ -794,6 +830,11 @@ modification du 29 juin 2005: n.: art. 11bis, 11ter,
 modification du 22 août 2007: n.: art. 6bis, 6ter,
 8bis, 14bis, 14ter, 14quater; n.t.: art. 7bis, 8, 14,
 15ter, 16, 18, 22
+17
+modification du 29 janvier 2008: n.t.: art. 10
+18
+modification du 23/30 avril 2008: n.: art. 24,
+26bis, 30bis, 30ter
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 Publication
@@ -846,5 +887,11 @@ RO/VS 2005, 152
 1.7.2005
 
 BO No 40/2007
+BO No 17/2008
 
 1.9.2007
+1.5.2008
+
+BO No 28/2008
+
+1.9.2008
