@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540"
 title: "Verordnung vom 17. April 1996 über die Ursprungsregeln für Zollpräferenzen zugunsten der Entwicklungsländer (Ursprungsregelnverordnung, VUZPE)"
 short: "VUZPE"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20040401-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1540_1540_1540/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1540_1540_1540-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ zugunsten der Entwicklungsländer
 946.39
 
 (Ursprungsregelnverordnung, VUZPE)
-vom 17. April 1996 (Stand am 23. März 2004)
+vom 17. April 1996 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 2 Absatz 1 des Zollpräferenzenbeschlusses
-vom 9. Oktober 19811
-und auf Artikel 7 Absatz 2 des Zollgesetzes2,
+gestützt auf Artikel 2 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811;
+gestützt auf die Artikel 3 Absatz 2 und 7 Absatz 5 des Bundesgesetzes vom
+25. Juni 19822 über aussenwirtschaftliche Massnahmen,3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -30,9 +30,9 @@ Art. 1
 
 Grundsatz
 
-1 Die Zollpräferenzen nach der Zollpräferenzenverordnung vom 29. Januar 19973
+1 Die Zollpräferenzen nach der Zollpräferenzenverordnung vom 29. Januar 19974
 
-werden gewährt, wenn:4
+werden gewährt, wenn:5
 a.
 
 die Ware Ursprungserzeugnis (2. Kapitel) eines begünstigten Landes nach
@@ -63,10 +63,13 @@ AS 1996 1540
 1
 SR 632.91
 2
-SR 631.0
+SR 946.201
 3
-SR 632.911
+Fassung gemäss Anhang Ziff. 4 der V vom 9. April 2008 über die Beglaubigung des
+nichtpräferenziellen Ursprungs von Waren (SR 946.31).
 4
+SR 632.911
+5
 Fassung gemäss Ziff. I der V vom 5. März 2004 (AS 2004 1451).
 
 1
@@ -82,12 +85,12 @@ Diese Verordnung gilt:
 a.
 
 in der Schweiz und in ihren Zollanschlussgebieten, das heisst im Fürstentum
-Liechtenstein5 und in der deutschen Gemeinde Büsingen am Hochrhein6;
+Liechtenstein6 und in der deutschen Gemeinde Büsingen am Hochrhein7;
 und
 
 b.
 
-im Verkehr mit den begünstigten Ländern und Gebieten7 (nachfolgend als
+im Verkehr mit den begünstigten Ländern und Gebieten8 (nachfolgend als
 begünstigte Länder bezeichnet).
 
 Art. 3
@@ -96,11 +99,11 @@ Begriffe
 
 Im Sinne dieser Verordnung gelten als:
 
-5
 6
 7
 8
 9
+10
 
 2
 
@@ -125,7 +128,7 @@ Waren: sowohl Vormaterialien als auch Erzeugnisse;
 
 e.
 
-Zollwert: der Wert, der nach dem Übereinkommen vom 15. April 19948 zur
+Zollwert: der Wert, der nach dem Übereinkommen vom 15. April 19949 zur
 Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens 1994 (WTO-Zollwertabkommen) festgelegt wird;
 
 f.
@@ -145,7 +148,7 @@ betreffenden begünstigten Land für die Vormaterialien gezahlt wird;
 h.
 
 Kapitel und Positionen: die Kapitel und Positionen (vierstellige Codes) der
-Nomenklatur nach dem Übereinkommen vom 14. Juni 19839 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (in dieser
+Nomenklatur nach dem Übereinkommen vom 14. Juni 198310 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (in dieser
 Verordnung als «Harmonisiertes System» oder «HS» bezeichnet);
 
 i.
@@ -200,12 +203,12 @@ die Europäische Gemeinschaft und Norwegen für die Gewährung von
 Zollpräferenzen zugunsten der Entwicklungsländer Bestimmungen anwenden, die
 den Bestimmungen dieser Verordnung entsprechen, gelten Ursprungserzeugnisse der
 Kapitel 25–97 des Harmonisierten Systems der Europäischen Gemeinschaft und
-Norwegens10 als Ursprungserzeugnisse eines begünstigten Landes, wenn sie in
-diesem Land be- oder verarbeitet worden sind und dabei mehr als eine Minimalbehandlung nach Artikel 7 erfahren haben.11
+Norwegens11 als Ursprungserzeugnisse eines begünstigten Landes, wenn sie in
+diesem Land be- oder verarbeitet worden sind und dabei mehr als eine Minimalbehandlung nach Artikel 7 erfahren haben.12
 5 Absatz 4 gilt nur für Ursprungserzeugnisse der Europäischen Gemeinschaft oder
 
 Norwegens, die unmittelbar in das begünstigte Land befördert werden; Artikel 18
-gilt sinngemäss.12
+gilt sinngemäss.13
 Art. 5
 
 Vollständige Gewinnung oder Herstellung
@@ -214,9 +217,9 @@ Vollständige Gewinnung oder Herstellung
 
 hergestellt gelten:
 
-10
 11
 12
+13
 
 SR 0.632.401.021
 Eingefügt durch Ziff. I der V vom 19. Aug. 1998 (AS 1998 2035). Fassung gemäss Ziff. I
@@ -334,13 +337,13 @@ Ausreichende Be- oder Verarbeitung
 
 chend be- oder verarbeitet, wenn das Erzeugnis in eine andere Position einzureihen
 ist als die Position, in die jedes einzelne bei der Herstellung verwendete Vormaterial
-ohne Ursprungseigenschaft einzureihen ist.13
+ohne Ursprungseigenschaft einzureihen ist.14
 2 Für in den Spalten 1 und 2 der Liste des Anhangs 1 genannte Erzeugnisse der
 
 Kapitel 1–24 des Harmonisierten Systems gelten anstelle der Voraussetzungen nach
-Absatz 1 die in der Spalte 3 dieser Liste festgelegten Voraussetzungen.14
+Absatz 1 die in der Spalte 3 dieser Liste festgelegten Voraussetzungen.15
 2bis Vormaterialien der Kapitel 25–97 des Harmonisierten Systems ohne Ursprungseigenschaft gelten als ausreichend be- oder verarbeitet, wenn die Voraussetzungen
-der Spalte 3 oder 4 der Liste des Anhangs 1 erfüllt sind.15
+der Spalte 3 oder 4 der Liste des Anhangs 1 erfüllt sind.16
 3 Wird in Spalte 3 des Anhangs 1 zur Feststellung der Ursprungseigenschaft eines
 
 Erzeugnisses eine Prozentregel angewandt, so gilt als aufgrund der Be- oder Verarbeitungen hinzugefügter Wert der Ab-Werk-Preis dieses Erzeugnisses abzüglich des
@@ -349,7 +352,7 @@ Zollwertes der aus Drittländern in das begünstigte Land oder die Schweiz einge
 
 Ursprungseigenschaft bei der Herstellung eines bestimmten Erzeugnisses verwendet
 werden, sofern ihr Wert 5 Prozent des Ab-Werk-Preises des Erzeugnisses nicht
-überschreitet; ausgenommen sind die Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems.16
+überschreitet; ausgenommen sind die Erzeugnisse der Kapitel 50–63 des Harmonisierten Systems.17
 Art. 7
 
 Nicht ausreichende Be- oder Verarbeitung
@@ -357,10 +360,10 @@ Nicht ausreichende Be- oder Verarbeitung
 Als für die Verleihung der Ursprungseigenschaft nicht ausreichend gelten, unabhängig davon, ob Artikel 6 Absatz 1 erfüllt ist:
 a.
 
-13
 14
 15
 16
+17
 
 Behandlungen, die bezwecken, die Ware während des Transports oder der
 Lagerung in ihrem Zustand zu erhalten (Lüften, Ausbreiten, Trocknen, Kühlen, Einlegen in Salzlake oder in Wasser mit Schwefel oder mit einem
@@ -568,25 +571,23 @@ Schweiz ausgeführt werden und die in diesem Land nicht be- oder verarbeitet wor
 zuerst erworben haben.
 
 3. Abschnitt:
-Abweichungen zugunsten der am wenigsten fortgeschrittenen Entwicklungsländer
+Abweichungen zugunsten der am wenigsten fortgeschrittenen
+Entwicklungsländer
 Art. 15
 1 Das Eidgenössische Volkswirtschaftsdepartement kann mit der Zustimmung des
 
 Eidgenössischen Finanzdepartements zugunsten der am wenigsten fortgeschrittenen
 Entwicklungsländer nach Anhang 2 Teil 2 der Zollpräferenzenverordnung vom
-29. Januar 199717 zeitlich befristete Abweichungen von den Bestimmungen dieser
-17
 
 8
-
-SR 632.911
 
 Ursprungsregelnverordnung
 
 946.39
 
+29. Januar 199718 zeitlich befristete Abweichungen von den Bestimmungen dieser
 Verordnung bewilligen, wenn die Entwicklung bestehender oder die Ansiedlung
-neuer Industrien dies rechtfertigt. Zu diesem Zweck stellt das betreffende begünstigte Land der Schweiz Antrag.18
+neuer Industrien dies rechtfertigt. Zu diesem Zweck stellt das betreffende begünstigte Land der Schweiz Antrag.19
 2 Bei der Prüfung der Anträge werden insbesondere berücksichtigt:
 
 a.
@@ -645,17 +646,13 @@ die Begründung der beantragten Dauer.
 
 die Absätze 1–3 sinngemäss.
 
-3. Kapitel: Territoriale Anforderungen
-Art. 16
-
-Territorialitätsprinzip
-
-1 Die im 2. Kapitel genannten Voraussetzungen für den Erwerb der Ursprungseigen-
-
-schaft müssen im Gebiet des begünstigten Landes oder der Schweiz ohne Unterbrechung erfüllt werden.
-
 18
 
+19
+
+[AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
+2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
+5751. AS 2007 875 Art. 9]. Siehe heute: die V vom 16. März 2007 (SR 632.911).
 Fassung gemäss Ziff. I der V vom 5. März 2004 (AS 2004 1451).
 
 9
@@ -664,6 +661,14 @@ Fassung gemäss Ziff. I der V vom 5. März 2004 (AS 2004 1451).
 
 Aussenhandel
 
+3. Kapitel: Territoriale Anforderungen
+Art. 16
+
+Territorialitätsprinzip
+
+1 Die im 2. Kapitel genannten Voraussetzungen für den Erwerb der Ursprungseigen-
+
+schaft müssen im Gebiet des begünstigten Landes oder der Schweiz ohne Unterbrechung erfüllt werden.
 2 Der Erwerb der Ursprungseigenschaft gilt als abgebrochen, wenn Waren, die im
 
 begünstigten Land oder in der Schweiz be- oder verarbeitet worden sind, das betreffende Gebiet verlassen haben, unabhängig davon, ob Be- oder Verarbeitungen ausserhalb dieses Gebiets vorgenommen worden sind. Artikel 17 bleibt vorbehalten.
@@ -713,26 +718,26 @@ auch mit einer Umladung oder vorübergehenden Einlagerung in diesen Ländern, so
 1. die Durchfuhr durch diese Länder aus geographischen oder ausschliesslich beförderungstechnischen Gründen gerechtfertigt ist,
 2. die Erzeugnisse in den Durchfuhr- oder Einlagerungsländern unter Zollüberwachung geblieben und nicht in den freien Verkehr gelangt sind,
 und
-3. die Erzeugnisse in den Durchfuhr- oder Einlagerungsländern nur in dem
+
+Ursprungsregelnverordnung
+
+3.
+
+946.39
+
+die Erzeugnisse in den Durchfuhr- oder Einlagerungsländern nur in dem
 zur Erhaltung ihres Zustands erforderlichen Mass behandelt oder nur
 ent- oder verladen oder, jedoch nicht für den Detailverkauf, wiederverpackt worden sind;
 
 c.
 
 die über das Gebiet Norwegens oder der Europäischen Gemeinschaft befördert und anschliessend ganz oder teilweise in die Schweiz oder das begünstigte Land wiederausgeführt werden, sofern sie in den Durchfuhr- oder Einlagerungsländern:
-
-Ursprungsregelnverordnung
-
-1.
-2.
-d.
-
-946.39
-
-unter Zollüberwachung geblieben und nicht in den freien Verkehr
+1. unter Zollüberwachung geblieben und nicht in den freien Verkehr
 gelangt sind, und
-nur im Sinne von Buchstabe b Ziffer 3 behandelt oder in Teilmengen
+2. nur im Sinne von Buchstabe b Ziffer 3 behandelt oder in Teilmengen
 aufgeteilt worden sind;
+
+d.
 
 die durch Rohrleitungen über das Gebiet anderer Länder als des begünstigten
 Landes oder der Schweiz befördert werden.
@@ -766,9 +771,9 @@ Art. 19
 
 Ausstellungen
 
-1 Für Erzeugnisse, die aus einem begünstigten Land zu einer Ausstellung in ein an-
+1 Für Erzeugnisse, die aus einem begünstigten Land zu einer Ausstellung in ein
 
-deres Land versandt und dort zur Einfuhr in die Schweiz verkauft werden, werden
+anderes Land versandt und dort zur Einfuhr in die Schweiz verkauft werden, werden
 bei der Einfuhr die Zollpräferenzen gewährt, sofern die Erzeugnisse die Voraussetzungen für die Anerkennung als Ursprungserzeugnisse des begünstigten Landes
 erfüllen und sofern den Zollbehörden nachgewiesen wird, dass:
 a.
@@ -781,6 +786,12 @@ b.
 der Exporteur die Erzeugnisse einem Empfänger in der Schweiz verkauft
 oder sonstwie überlassen hat;
 
+11
+
+946.39
+
+Aussenhandel
+
 c.
 
 die Erzeugnisse in dem Zustand in die Schweiz versandt worden sind, in
@@ -790,12 +801,6 @@ d.
 
 die Erzeugnisse ab dem Zeitpunkt, in dem sie zur Ausstellung versandt wurden, nicht zu anderen Zwecken als zur Vorführung auf dieser Ausstellung
 verwendet worden sind.
-
-11
-
-946.39
-
-Aussenhandel
 
 2 Den schweizerischen Zollbehörden ist ein Ursprungszeugnis nach Formular A vor-
 
@@ -828,7 +833,7 @@ Norwegens oder eines Mitgliedstaates der Europäischen Gemeinschaft auf
 der Grundlage eines von der zuständigen Regierungsstelle des begünstigten
 Landes ausgestellten Ursprungszeugnisses nach Formular A ausgestellt worden ist; oder
 
-c.19 eine Erklärung auf der Rechnung nach Artikel 34.
+c.20 eine Erklärung auf der Rechnung nach Artikel 34.
 2 Bei der Ausfuhr von Ursprungserzeugnissen der Schweiz, die im Sinne von Arti-
 
 kel 4 Absatz 2 zur weiteren Be- oder Verarbeitung im betreffenden begünstigten
@@ -842,10 +847,7 @@ Verzicht auf Ursprungsnachweise
 personen verschickt werden oder die sich im persönlichen Gepäck von Reisenden
 befinden, werden die Zollpräferenzen ohne Vorlage eines Ursprungsnachweises
 gewährt, sofern es sich um Einfuhren nichtkommerzieller Art handelt und erklärt
-wird, dass sie die Voraussetzungen für die Gewährung der Zollpräferenzen erfüllen;
-an der Richtigkeit dieser Erklärung darf kein Zweifel bestehen.
-
-19
+20
 
 12
 
@@ -856,6 +858,8 @@ Ursprungsregelnverordnung
 
 946.39
 
+wird, dass sie die Voraussetzungen für die Gewährung der Zollpräferenzen erfüllen;
+an der Richtigkeit dieser Erklärung darf kein Zweifel bestehen.
 2 Als Einfuhren nichtkommerzieller Art gelten Einfuhren, die:
 
 a.
@@ -915,7 +919,6 @@ füllen; ausgenommen ist Feld 2, dessen Ausfüllung freigestellt ist.
 2 Wird das Formular handschriftlich ausgefüllt, so muss dies mit Tinte oder Kugel-
 
 schreiber und in Druckschrift geschehen.
-
 13
 
 946.39
@@ -927,7 +930,7 @@ Aussenhandel
 mungen dieser Verordnung erfüllt sind, ist auch die Angabe «Norwegen» oder
 «Europäische Gemeinschaft» zulässig. Der Exporteur oder sein Vertreter muss seine
 Unterschrift eigenhändig leisten.
-Art. 2520
+Art. 2521
 
 Vorgehen bei der Kumulation mit Ursprungserzeugnissen der
 Schweiz, der EG oder Norwegens
@@ -977,7 +980,7 @@ Zollbehörden vorgelegt werden, welche die Erzeugnisse abfertigen.
 
 se annehmen, wenn:
 
-20
+21
 
 14
 
@@ -1093,7 +1096,7 @@ c.
 
 Im Feld 2 kann der Name des endgültigen Empfängers angegeben werden.
 
-d.21
+d.22
 
 In die Felder 3–9 sind sämtliche im ursprünglichen Zeugnis enthaltenen
 Angaben einschliesslich des allfälligen Vermerks nach Artikel 25 Absatz 2
@@ -1134,7 +1137,7 @@ die Art der weiterversandten Packstücke sowie die Seriennummer des Ersatzurspru
 lichen Zeugnisses mit einem
 ursprungszeugnis beifügen.
 
-21
+22
 
 16
 
@@ -1154,7 +1157,7 @@ Ursprungsregelnverordnung
 
 946.39
 
-4. Abschnitt: 22 Erklärung auf der Rechnung
+4. Abschnitt: 23 Erklärung auf der Rechnung
 Art. 34
 1 Eine Erklärung auf der Rechnung darf ausgestellt werden:
 
@@ -1162,7 +1165,7 @@ a.
 
 von einem ermächtigten Exporteur in der Schweiz, der über eine Bewilligung der Oberzolldirektion zur Ausstellung von Ursprungsnachweisen im
 vereinfachten Verfahren bei der Ausfuhr in ein begünstigtes Land verfügt;
-das Verfahren richtet sich sinngemäss nach den Bestimmungen des Abkommens vom 22. Juli 197223 zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft;
+das Verfahren richtet sich sinngemäss nach den Bestimmungen des Abkommens vom 22. Juli 197224 zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft;
 
 b.
 
@@ -1205,8 +1208,8 @@ eines Regionalzusammenschlusses in ein anderes Mitgliedland des gleichen Regiona
 Regierungsstellen des Einfuhrlandes erbracht durch die Vorlage:
 a.
 
-22
 23
+24
 
 eines von den Zollbehörden oder anderen Regierungsstellen des begünstigten Landes ausgestellten Ursprungszeugnisses nach Formular A; oder
 Fassung gemäss Ziff. I der V vom 19. Aug. 1998, in Kraft getreten am 1. Okt. 1998
@@ -1219,7 +1222,7 @@ SR 0.632.401
 
 Aussenhandel
 
-b.24 einer im begünstigten Land ausgestellten Erklärung auf der Rechnung nach
+b.25 einer im begünstigten Land ausgestellten Erklärung auf der Rechnung nach
 Artikel 34.
 Art. 36
 
@@ -1235,7 +1238,7 @@ a.
 
 eines von den Zollbehörden oder anderen Regierungsstellen des begünstigten Landes ausgestellten Ursprungszeugnisses nach Formular A; oder
 
-b.25 einer im begünstigten Land ausgestellten Erklärung auf der Rechnung nach
+b.26 einer im begünstigten Land ausgestellten Erklärung auf der Rechnung nach
 Artikel 34.
 2 Die Ursprungsnachweise nach Absatz 1 dürfen nur ausgestellt werden, wenn im
 
@@ -1258,8 +1261,8 @@ Vertreter dem Antrag alle zweckdienlichen Unterlagen als Nachweis dafür bei, da
 für die ausgeführten Erzeugnisse eine Warenverkehrsbescheinigung EUR.1 ausgestellt werden kann.
 3 Für die Ausstellung der Warenverkehrsbescheinigung EUR.1 gilt folgendes:
 
-24
 25
+26
 
 18
 
@@ -1306,16 +1309,17 @@ Angaben über den Ursprung der betreffenden Erzeugnisse haben.
 solchen Fällen senden die schweizerischen Zollbehörden eine Kopie des
 Ursprungszeugnisses nach Formular A oder der Erklärung auf der Rechnung entweder an die zuständige Regierungsstelle des begünstigten Landes oder, wenn es sich
 um ein Ersatzursprungszeugnis nach Formular A handelt, an die Zollbehörden des
-Transitlandes zurück, in dem das Ersatzursprungszeugnis ausgestellt worden ist.26
+Transitlandes zurück, in dem das Ersatzursprungszeugnis ausgestellt worden ist.27
 
 3 Ist die Rechnung bzw. eine Kopie davon vorgelegt worden, so ist sie ebenso wie
 
 alle anderen vorhandenen Beweismittel der Kopie des Ursprungsnachweises beizufügen.
-4 Die schweizerischen Zollbehörden teilen der zuständigen Regierungsstelle des be-
+4 Die
 
-günstigten Landes bzw. den Zollbehörden des Transitlandes alle Umstände mit, die
-auf die Unrichtigkeit der Angaben im betreffenden Ursprungsnachweis schliessen
-lassen.
+schweizerischen Zollbehörden teilen der zuständigen Regierungsstelle des
+begünstigten Landes bzw. den Zollbehörden des Transitlandes alle Umstände mit,
+die auf die Unrichtigkeit der Angaben im betreffenden Ursprungsnachweis schliessen lassen.
+
 5 Die Antwort der zuständigen Regierungsstelle muss einen Entscheid darüber zulas-
 
 sen, ob der Ursprungsnachweis, dessen Ordnungsmässigkeit in Zweifel gezogen
@@ -1325,7 +1329,7 @@ Zollpräferenzen gewährt werden können.
 
 werden, oder von Erklärungen auf der Rechnung, die nach Artikel 34 ausgestellt
 werden, ist eine Fotokopie oder eine Abschrift der berücksichtigten Warenverkehrsbescheinigung EUR.1 oder der berücksichtigten Erklärung auf der Rechnung
-zurückzusenden.27
+zurückzusenden.28
 Art. 39
 
 Fristen und Verfahren
@@ -1334,8 +1338,8 @@ Fristen und Verfahren
 
 Ersatzursprungszeugnissen, nach acht Monaten noch keine Antwort erhalten oder
 lässt die Antwort keinen Entscheid über die Echtheit des betreffenden Dokuments
-26
 27
+28
 
 Fassung gemäss Ziff. I der V vom 19. Aug. 1998, in Kraft getreten am 1. Okt. 1998
 (AS 1998 2035).
@@ -1350,7 +1354,7 @@ Aussenhandel
 
 oder den tatsächlichen Ursprung der Erzeugnisse zu, so richten sie ein zweites
 Schreiben an die zuständige Regierungsstelle des begünstigten Landes bzw. an die
-Zollbehörden des Transitlandes.28
+Zollbehörden des Transitlandes.29
 2 Haben die schweizerischen Zollbehörden vier Monate nach Versand des zweiten
 
 Schreibens noch keine Antwort erhalten oder lässt die Antwort keinen Entscheid
@@ -1361,7 +1365,7 @@ Dokument gefälscht, verfälscht oder der angegebene Ursprung der Erzeugnisse
 unwahr ist, auch wenn die zuständige Regierungsstelle des begünstigten Landes die
 Echtheit des Ursprungsnachweises und der darin enthaltenen Angaben bestätigt, so
 werden die Zollpräferenzen nicht gewährt. Die zuständige Regierungsstelle des
-begünstigten Landes wird entsprechend informiert.29
+begünstigten Landes wird entsprechend informiert.30
 3 Während der Dauer der nachträglichen Prüfung steht die Zollverjährung still.
 
 Art. 40
@@ -1389,14 +1393,14 @@ Gemeinschaft Amtshilfe bei der nachträglichen Prüfung von in der Schweiz ausge
 2 Die schweizerischen Zollbehörden leisten den begünstigten Ländern sowie Nor-
 
 wegen und der Europäischen Gemeinschaft Amtshilfe bei der nachträglichen Prüfung von in der Schweiz ausgestellten Warenverkehrsbescheinigungen EUR.1 und
-Erklärungen auf der Rechnung.30
+Erklärungen auf der Rechnung.31
 3 Für das Verfahren und den Umfang der Amtshilfe gelten die Bestimmungen dieses
 
 Kapitels sinngemäss.
 
-28
 29
 30
+31
 
 20
 
@@ -1432,7 +1436,7 @@ Obliegenheiten der begünstigten Länder
 
 begünstigten Länder, die die Vorschriften über den Warenursprung, die Ausstellung
 von Ursprungszeugnissen nach Formular A, die Voraussetzungen für die Ausstellung von Erklärungen auf der Rechnung und die Zusammenarbeit der Verwaltungen
-einhalten oder für deren Einhaltung sorgen.31
+einhalten oder für deren Einhaltung sorgen.32
 2 Lassen die Verfahren der nachträglichen Prüfung oder andere verfügbare Angaben
 
 darauf schliessen, dass die Bestimmungen dieser Verordnung nicht eingehalten werden, so gewährt die Schweiz die Zollpräferenzen nur, wenn das begünstigte Land
@@ -1452,7 +1456,7 @@ sowie der Warenverkehrsbescheinigungen EUR.1 bewahren die schweizerischen
 Zollbehörden die ursprünglichen Ursprungszeugnisse nach Formular A, die Antragsformulare für die Ersatzursprungszeugnisse nach Formular A und die Antragsformulare für die Warenverkehrsbescheinigungen EUR.1 mindestens drei Jahre lang
 auf.
 
-31
+32
 
 Fassung gemäss Ziff. I der V vom 19. Aug. 1998, in Kraft getreten am 1. Okt. 1998
 (AS 1998 2035).
@@ -1473,14 +1477,14 @@ Art. 47
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 198732 über die Ursprungsregeln für Zollpräferenzen an Entwicklungsländer wird aufgehoben.
+Die Verordnung vom 7. Dezember 198733 über die Ursprungsregeln für Zollpräferenzen an Entwicklungsländer wird aufgehoben.
 Art. 48
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-32
+33
 
 22
 
@@ -1490,7 +1494,7 @@ Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
 Ursprungsregelnverordnung
 
-Anhang 133
+Anhang 134
 (Art. 6)
 
 Liste der Be- oder Verarbeitungen, die an Vormaterialien
@@ -1538,7 +1542,7 @@ Sind zu einer Eintragung in den ersten beiden Spalten Ursprungsregeln
 sowohl in Spalte 3 als auch in Spalte 4 angeführt, so kann der Exporteur
 zwischen der Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spal-
 
-33
+34
 
 Fassung gemäss Ziff. II der V vom 5. März 2004 (AS 2004 1451).
 
@@ -1917,7 +1921,7 @@ sind
 
 ex 0811
 
-Tropische Früchte34, nicht
+Tropische Früchte35, nicht
 gekocht oder in Wasser
 oder Dampf gekocht,
 gefroren, mit Zusatz von
@@ -1925,17 +1929,18 @@ Zucker oder anderen
 Süssstoffen
 Tropische Früchte34
 vorläufig haltbar gemacht
-(z.B. durch Schwefeldioxid oder in Wasser mit
+(z. B. durch Schwefeldioxid oder in Wasser mit
 Zusatz von Salz, Schwefeldioxid oder anderen
 vorläufig konservierenden
 Stoffen), jedoch in diesem
-Zustand zum unmittelbaren Genuss nicht geeignet
+Zustand zum unmittelbaren Genuss nicht
+geeignet
 
 Herstellen aus Vormaterialien, die Ursprungserzeugnisse sind
 
 ex 0812
 
-34
+35
 
 oder
 
@@ -2215,7 +2220,7 @@ zubereitet oder haltbar
 gemacht, nicht gefroren,
 andere als Erzeugnisse
 der Nr. 2006
-Tropische Früchte35
+Tropische Früchte36
 sowie Ananas, Schalen
 tropischer Früchte35
 sowie Ananas, mit Zucker
@@ -2255,7 +2260,7 @@ ex 2008
 
 ex 2009
 
-35
+36
 
 34
 
@@ -2491,14 +2496,14 @@ Mineralöle und Erzeugnisse ihrer Destillation;
 bituminöse Stoffe; Mineralwachse, ausgenommen:
 ex 2707
 Öle, in denen die aromatischen Bestandteile gegenüber den nichtaromatischen Bestandteilen
-gewichtsmässig überwie36
+gewichtsmässig überwie37
 
 oder
 
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
 Raffination und/oder ein
-oder mehrere begünstigte(s) Verfahren36
+oder mehrere begünstigte(s) Verfahren37
 oder
 
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
@@ -2536,7 +2541,7 @@ ex 2709
 
 2711
 
-37
+38
 
 andere Verfahren, bei
 denen alle verwendeten
@@ -2557,7 +2562,7 @@ Mineralien
 Erdöle und Öle aus
 Raffination und/oder ein
 bituminösen Mineralien, oder mehrere begünstigausgenommen rohe Öle;
-te(s) Verfahren37
+te(s) Verfahren38
 anderweit weder genannte oder
 noch inbegriffene Zubeandere Verfahren, bei
 reitungen mit einem
@@ -2612,13 +2617,30 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 2712
 
+Vaselin; Paraffin, mikrokristallines Erdölwachs,
+paraffinische Rückstände
+(«slack wax»), Ozokerit,
+Montanwachs, Torfwachs, andere Mineralwachse und ähnliche,
+durch Synthese oder
+andere Verfahren gewonnene Erzeugnisse, auch
+gefärbt
+
 2713
+
+Petrolkoks, Bitumen aus
+Erdöl und andere Rückstände aus Erdölen oder
+Ölen aus bituminösen
+Mineralien
 
 2714
 
-38
+Naturbitumen und Naturasphalt; bituminöse
+Schiefer und Sande;
+Asphaltite und Asphaltgesteine
+
 39
 40
+41
 
 38
 
@@ -2629,33 +2651,9 @@ oder
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Vaselin; Paraffin, mikro- Raffination und/oder ein
-kristallines Erdölwachs,
-oder mehrere begünstigparaffinische Rückstände te(s) Verfahren38
-(«slack wax»), Ozokerit, oder
-Montanwachs, Torfandere Verfahren, bei
-wachs, andere Mineraldenen alle verwendeten
-wachse und ähnliche,
-Vormaterialien in eine
-durch Synthese oder
-andere Verfahren gewon- andere Nummer als die
-hergestellte Ware einzunene Erzeugnisse, auch
-reihen sind. Jedoch dürfen
-gefärbt
-Vormaterialien derselben
-Nummer wie die hergestellte Ware verwendet
-werden, wenn ihr
-Gesamtwert 50 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-Petrolkoks, Bitumen aus
 Raffination und/oder ein
-Erdöl und andere Rückoder mehrere begünstigstände aus Erdölen oder
-te(s) Verfahren39
-Ölen aus bituminösen
+oder mehrere begünstigte(s) Verfahren39
 oder
-Mineralien
 andere Verfahren, bei
 denen alle verwendeten
 Vormaterialien in eine
@@ -2668,16 +2666,29 @@ Gesamtwert 50 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Naturbitumen und Natur- Raffination und/oder ein
-asphalt; bituminöse
-oder mehrere begünstigSchiefer und Sande;
-te(s) Verfahren40
-Asphaltite und Asphaltge- oder
-steine
+Raffination und/oder ein
+oder mehrere begünstigte(s) Verfahren40
+oder
 andere Verfahren, bei
 denen alle verwendeten
 Vormaterialien in eine
 andere Nummer als die
+hergestellte Ware einzureihen sind. Jedoch dürfen
+Vormaterialien derselben
+Nummer wie die hergestellte Ware verwendet
+werden, wenn ihr
+Gesamtwert 50 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+Raffination und/oder ein
+oder mehrere begünstigte(s) Verfahren41
+oder
+andere Verfahren, bei
+denen alle verwendeten
+Vormaterialien in eine
+andere Nummer als die
+
 Die begünstigten Verfahren sind in der Bemerkung 7.2 aufgeführt.
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
 Die begünstigten Verfahren sind in den Bemerkungen 7.1 und 7.3 aufgeführt.
@@ -2716,7 +2727,7 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 Raffination und/oder ein
-oder mehrere begünstigte(s) Verfahren41
+oder mehrere begünstigte(s) Verfahren42
 oder
 andere Verfahren, bei
 denen alle verwendeten
@@ -2739,7 +2750,7 @@ Verbindungen von Edelmetallen, radioaktiven
 Elementen, Seltenerdmetallen oder von Isotopen,
 ausgenommen:
 
-41
+42
 
 oder
 
@@ -2811,7 +2822,7 @@ Erzeugnisse, ausgenommen:
 
 ex 2901
 
-42
+43
 
 40
 
@@ -2850,7 +2861,7 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 Raffination und/oder ein
-oder mehrere begünstigte(s) Verfahren42
+oder mehrere begünstigte(s) Verfahren43
 oder
 andere Verfahren, bei
 denen alle verwendeten
@@ -2887,7 +2898,7 @@ ex 2905
 
 2915
 
-43
+44
 
 oder
 
@@ -2903,7 +2914,7 @@ hergestellten Ware nicht
 Cyclane und Cyclene
 Raffination und/oder ein
 (ausgenommen Azulene), oder mehrere begünstigBenzol, Toluol, Xylole,
-te(s) Verfahren43
+te(s) Verfahren44
 zur Verwendung als
 oder
 Kraft- oder Heizstoffe
@@ -2920,9 +2931,11 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 Metallalkoholate von
-Herstellen aus VormateriAlkoholen dieser Numalien jeder Nummer,
-mer oder von Ethanol
-einschliesslich aus anderen Vormaterialien der
+Herstellen aus VormateriAlkoholen dieser
+alien jeder Nummer,
+Nummer oder von
+einschliesslich aus andeEthanol
+ren Vormaterialien der
 Nr. 2905. Jedoch dürfen
 Metallalkoholate dieser
 Nummer verwendet
@@ -2931,8 +2944,8 @@ Gesamtwert 20 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Gesättigte acyclische
-Herstellen aus Vormaterieinbasische Carbonsäuren alien jeder Nummer.
+Herstellen aus VormateriGesättigte acyclische
+einbasische Carbonsäuren alien jeder Nummer.
 und ihre Anhydride,
 Jedoch darf der Wert aller
 Halogenide, Peroxide und verwendeten VormateriaPeroxysäuren; ihre
@@ -3033,7 +3046,7 @@ hergestellten Ware
 nicht überschreitet
 Herstellen aus Vormateri- Herstellen, bei dem
 alien jeder Nummer.
-der Wert aller verJedoch darf der Wert aller wendeten Vormateriaverwendeten Vormateria- lien 40 % des
+der Wert aller verJedoch darf der Wert aller wendeten Vorverwendeten Vormateria- materialien 40 % des
 lien der Nrn. 2932 und
 Ab-Werk-Preises der
 2933 20 % des Ab-Werk- hergestellten Ware
@@ -3042,7 +3055,7 @@ nicht überschreitet
 Ware nicht überschreiten
 Herstellen aus Vormateri- Herstellen, bei dem
 alien jeder Nummer.
-der Wert aller verJedoch darf der Wert aller wendeten Vormateriaverwendeten Vormateria- lien 40 % des
+der Wert aller verJedoch darf der Wert aller wendeten Vorverwendeten Vormateria- materialien 40 % des
 lien der Nrn. 2932, 2933
 Ab-Werk-Preises der
 und 2934 20 % des
@@ -3115,8 +3128,8 @@ oder
 (4)
 
 Herstellen aus Vormaterialien jeder Nummer, einschliesslich aus anderen
-Vormaterialien der
-Nr. 3002. Jedoch dürfen
+Vormaterialien der Nr.
+3002. Jedoch dürfen
 Vormaterialien dieser
 Beschreibung verwendet
 werden, wenn ihr Gesamtwert 20 % des Ab-WerkPreises der hergestellten
@@ -3131,8 +3144,8 @@ Gesamtwert 20 % des
 Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet
 Herstellen aus Vormaterialien jeder Nummer, einschliesslich aus anderen
-Vormaterialien der
-Nr. 3002. Jedoch dürfen
+Vormaterialien der Nr.
+3002. Jedoch dürfen
 Vormaterialien dieser
 Beschreibung verwendet
 werden, wenn ihr Gesamtwert 20 % des Ab-WerkPreises der hergestellten
@@ -3270,8 +3283,8 @@ hergestellten Ware nicht
 mineralische oder chemi- Herstellen:
 sche Düngemittel, die
 – aus Vormaterialien
-zwei oder drei der dünjeder Nummer, ausgegenden Elemente Sticknommen aus Vormatestoff, Phosphor und
-rialien derselben
+zwei oder drei der dünjeder Nummer, ausgegenden Elemente Sticknommen aus Vorstoff, Phosphor und
+materialien derselben
 Kalium enthalten; andere
 Nummer wie die herDüngemittel; Erzeugnisse
 ge stellte Ware. Jedoch
@@ -3354,9 +3367,9 @@ Derivate
 Farblacke; in Anmerkung 3 zu diesem Kapitel
 genannte Zubereitungen
 auf der Grundlage dieser
-Farblacken44
+Farblacken45
 
-44
+45
 
 46
 
@@ -3388,8 +3401,8 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 Herstellen aus Vormateri- Herstellen, bei dem
-alien jeder Nummer, aus- der Wert aller vergenommen aus Vormate- wendeten Vormateriarialien der Nrn. 3203,
-lien 40 % des
+alien jeder Nummer, aus- der Wert aller vergenommen aus Vormate- wendeten Vorrialien der Nrn. 3203,
+materialien 40 % des
 3204 und 3205. Jedoch
 Ab-Werk-Preises der
 dürfen Vormaterialien der hergestellten Ware
@@ -3457,8 +3470,8 @@ etherische Öle (auch
 Herstellen aus Materialien
 terpenfrei gemacht),
 jeder Nummer, eineinschliesslich fester
-schliesslich aus Vormate(konkreter) oder absolurialien einer anderen
-ter; Resinoide; ExtraktiWarengruppe45 dieser
+schliesslich aus Vor(konkreter) oder absolumaterialien einer anderen
+ter; Resinoide; ExtraktiWarengruppe46 dieser
 ons-Oleoresine; Konzent- Nummer. Jedoch dürfen
 Vormaterialien derselben
 rate etherischer Öle in
@@ -3485,7 +3498,7 @@ zahnärztlichen Zwecken
 auf der Grundlage von
 Gips, ausgenommen:
 
-45
+46
 
 Herstellen aus Vormaterialien jeder Nummer,
 ausgenommen aus Vormaterialien derselben
@@ -3534,7 +3547,7 @@ weniger als 70 Gewichtsprozent an Erdöl oder Öl
 aus bituminösen Mineralien enthaltend
 
 Raffination und/oder ein
-oder mehrere begünstigte(s) Verfahren46
+oder mehrere begünstigte(s) Verfahren47
 oder
 andere Verfahren, bei
 denen alle verwendeten
@@ -3561,7 +3574,7 @@ Rückständen
 
 – andere
 
-46
+47
 
 48
 
@@ -3681,8 +3694,8 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 Herstellen aus Vormateri- Herstellen, bei dem
-alien jeder Nummer, aus- der Wert aller vergenommen aus Vormate- wendeten Vormateriarialien der Nr. 1108
-lien 40 % des
+alien jeder Nummer, aus- der Wert aller vergenommen aus Vormate- wendeten Vorrialien der Nr. 1108
+materialien 40 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
@@ -3822,8 +3835,8 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 lichtempfindliche, fotoHerstellen aus Vormaterigrafische Filme in Rollen, alien jeder Nummer, ausnicht belichtet, aus ande- genommen aus Vormateren Stoffen als Papier,
-rialien der Nr. 3701
-Pappe oder Spinnstoffen; oder 3702
+rialien der Nr. 3701 oder
+Pappe oder Spinnstoffen; 3702
 lichtempfindliche, fotografische SofortbildRollfilme, nicht belichtet
 Fotografische Platten,
 Herstellen aus VormateriFilme, Papiere, Pappen
@@ -4179,9 +4192,10 @@ Enteisen
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Diagnostik- oder Laborre- Herstellen, bei dem der
-agenzien auf Träger aller Wert aller verwendeten
-Art und zubereitete
+Diagnostik- oder LaborHerstellen, bei dem der
+reagenzien auf Träger
+Wert aller verwendeten
+aller Art und zubereitete
 Vormaterialien 50 % des
 Diagnostik- oder Laborre- Ab-Werk-Preises der
 agenzien, auch auf einem hergestellten Ware nicht
@@ -4248,8 +4262,8 @@ Nummer:
 Grundlage von
 natürlichen Harzprodukten
 – Naphthensäuren,
-ihre wasserunlöslichen Salze und ihre
-Ester
+ihre wasserunlöslichen Salze und
+ihre Ester
 – Sorbit, ausgenommen Sorbit der
 Nr. 2905
 – Petroleumsulfonate,
@@ -4296,8 +4310,9 @@ Gasreinigungsmassen
 – Ammoniakwasser
 und ausgebrauchte
 Gasreinigungsmassen
-– Sulfonaphthensäuren und ihre wasserunlöslichen Salze
-und ihre Ester
+– Sulfonaphthensäuren und ihre
+wasserunlöslichen
+Salze und ihre Ester
 – Fuselöle und
 Dippelöle
 – Mischungen von
@@ -4344,11 +4359,11 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 ex 3907
 
-47
-
 48
 
 49
+
+50
 
 oder
 
@@ -4363,7 +4378,7 @@ schreitet und
 – innerhalb der obenstehenden Begrenzung,
 der Wert aller verwendeten Vormaterialien
 des Kapitels 39
-20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet47
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet48
 – andere
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -4371,7 +4386,7 @@ Vormaterialien des
 Kapitels 39 20 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet48
+überschreitet49
 – Copolymere, aus
 Herstellen aus VormateriPolycarbonat- und
 alien jeder Nummer, ausAcrylnitril-Butadiengenommen aus VormateStyrol-Copolymeren
@@ -4384,7 +4399,7 @@ verwendet werden, wenn
 ihr Gesamtwert 50 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet49
+überschreitet50
 
 (4)
 
@@ -4400,13 +4415,16 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
+Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus
+Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware
 gewichtsmässig überwiegt.
-Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
+Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus
+Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware
 gewichtsmässig überwiegt.
-Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
+Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus
+Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware
 gewichtsmässig überwiegt.
 
@@ -4481,7 +4499,7 @@ Oberflächenbearbeitung
 – AdditionshomoHerstellen, bei dem
 polymerisationser- – der Wert aller verwenzeugnisse mit einem
 deten Vormaterialien
-Anteil eines Mono50 % des Ab-Werkmers am GesamtgePreises der hergestellhalt des Polymers
+Anteil eines Mono50 % des Ab-Werkmers am GesamtPreises der hergestellgehalt des Polymers
 ten Ware nicht übervon mehr als
 schreitet und
 99 Gewichtsprozenten
@@ -4533,20 +4551,20 @@ ex 3920
 – Folien und Filme aus
 Ionomeren
 
-50
-
 51
+
+52
 
 oder
 
-20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet50
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet51
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien des
 Kapitels 39 20 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet51
+überschreitet52
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien
 50 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet und
@@ -4583,10 +4601,12 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
+Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus
+Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware
 gewichtsmässig überwiegt.
-Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
+Bei Erzeugnissen, die aus Vormaterialien der Nrn. 3901–3906 einerseits und aus
+Vormaterialien der Nrn. 3907–3911 andererseits zusammengesetzt sind, gilt diese
 Beschränkung nur für jene Gruppe von Vormaterialien, die in der hergestellten Ware
 gewichtsmässig überwiegt.
 
@@ -4623,7 +4643,7 @@ hergestellten Ware nicht
 Bänder aus Kunststoffen, Herstellen aus hochtransmetallisiert
 parenten Polyesterfolien
 mit einer Dicke von
-weniger als 23 Mikron52
+weniger als 23 Mikron53
 
 3922 bis 3926 Fertigerzeugnisse aus
 Kunststoffen
@@ -4653,7 +4673,7 @@ ex 4001
 
 4012
 
-52
+53
 
 60
 
@@ -4707,9 +4727,8 @@ oder
 
 (4)
 
-– runderneurte LuftreiRunderneuern von
-fen, Vollreifen oder
-gebrauchten Reifen
+– runderneurte LuftRunderneuern von
+reifen, Vollreifen oder gebrauchten Reifen
 Hohlkammerreifen, aus
 Kautschuk
 – andere
@@ -4738,9 +4757,10 @@ wie die hergestellte Ware
 nach dem Gerben oder
 Herstellen aus Vorund 4113
 Trocknen zugerichtetes
-materialien jeder NumLeder, einschliesslich
-mer, ausgenommen aus
-Pergament- oder RohVormaterialien der
+materialien jeder
+Leder, einschliesslich
+Nummer, ausgenommen
+Pergament- oder Rohaus Vormaterialien der
 hautleder, enthaart, auch
 Nrn. 4104-4113
 gespalten, ausgenommen
@@ -4902,7 +4922,8 @@ oder für ähnliche Zwecke
 Kisten, Kistchen, Verschläge, Trommeln und
 ähnliche Verpackungsmittel, aus Holz
 Fässer, Tröge, Bottiche,
-Eimer und andere Böttcherwaren und Teile
+Eimer und andere
+Böttcherwaren und Teile
 davon, aus Holz
 – Bautischler- und
 Zimmermannsarbeiten,
@@ -5163,8 +5184,8 @@ ex 5006
 
 5007
 
-53
 54
+55
 
 66
 
@@ -5196,7 +5217,7 @@ wie die hergestellte Ware
 Krempeln oder Kämmen
 von Abfällen von Seide
 
-Herstellen aus53
+Herstellen aus54
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
@@ -5211,7 +5232,7 @@ anders für die Spinnerei bearbeitet,
 Papierherstellung
 
 Herstellen aus einfachen
-Garnen54
+Garnen55
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
@@ -5237,13 +5258,12 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 – andere
 
-Herstellen aus55
+Herstellen aus56
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
-oder nicht anders für
-die Spinnerei bearbeitet,
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die
+Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Papier
 oder
@@ -5268,7 +5288,7 @@ ausgenommen:
 
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
-Herstellen aus56
+Herstellen aus57
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
@@ -5278,8 +5298,8 @@ anders für die Spinnerei bearbeitet,
 oder groben Tierhaaren
 oder Rosshaar
 
-55
 56
+57
 
 oder
 
@@ -5327,9 +5347,9 @@ oder Rosshaar:
 Herstellen aus einfachen
 – in Verbindung mit
 Kautschukfäden
-Garnen57
+Garnen58
 – andere
-Herstellen aus58
+Herstellen aus59
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
@@ -5349,8 +5369,8 @@ Dekatieren, Imprägnieren,
 Ausbessern und Noppen),
 wenn der Wert des
 verwendeten unbedruckten Gewebes 47,5 % des
-57
 58
+59
 
 68
 
@@ -5393,13 +5413,13 @@ Garne aus Baumwolle
 Kautschukfäden
 – andere
 
-59
 60
 61
+62
 
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
-Herstellen aus59
+Herstellen aus60
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
@@ -5411,8 +5431,8 @@ die Spinnerei bearbeitet,
 – Vormaterialien für die
 Papierherstellung
 Herstellen aus einfachen
-Garnen60
-Herstellen aus61
+Garnen61
+Herstellen aus62
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
@@ -5474,15 +5494,14 @@ Papiergarne
 
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
-Herstellen aus62
+Herstellen aus63
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
 anders für die Spinnerei bearbeitet,
-– natürlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
+– natürlichen Spinnfasern, nicht gekrempelt oder gekämmt
+oder nicht anders für
+die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die
 Papierherstellung
@@ -5493,9 +5512,8 @@ Gewebe aus Papiergarnen:
 – in Verbindung mit
 Herstellen aus einfachen
 Kautschukfäden
-Garnen63
-
-62
+Garnen64
+63
 
 70
 
@@ -5521,14 +5539,13 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 – andere
 
-Herstellen aus64
+Herstellen aus65
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
+oder nicht anders für
+die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Papier
 oder
@@ -5550,7 +5567,7 @@ hergestellten Ware nicht
 Nähgarne aus synthetischen oder künstlichen
 Filamenten
 
-Herstellen aus65
+Herstellen aus66
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
@@ -5560,9 +5577,9 @@ oder gekämmt oder
 nicht anders für die
 Spinnerei bearbeitet,
 
-63
 64
 65
+66
 
 oder
 
@@ -5608,22 +5625,20 @@ Kautschukfäden
 – andere
 
 5501 bis 5507 Synthetische oder künstliche Spinnfasern
-
-66
 67
+68
 
 72
 
 Herstellen aus einfachen
-Garnen66
-Herstellen aus67
+Garnen67
+Herstellen aus68
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
+oder nicht anders für
+die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Papier
 oder
@@ -5672,7 +5687,7 @@ oder
 
 (4)
 
-Herstellen aus68
+Herstellen aus69
 – Grège oder Abfällen
 von Seide, gekrempelt
 oder gekämmt oder
@@ -5689,9 +5704,9 @@ oder künstlichen Spinnfasern:
 – in Verbindung mit
 Herstellen aus einfachen
 Kautschukfäden
-Garnen69
+Garnen70
 – andere
-Herstellen aus70
+Herstellen aus71
 – Kokosgarnen,
 – natürlichen Faser,
 – synthetischen oder
@@ -5704,9 +5719,9 @@ oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen (wie
 Reinigen, Bleichen,
-68
 69
 70
+71
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
@@ -5755,8 +5770,8 @@ ausgenommen:
 
 5602
 
-71
 72
+73
 
 74
 
@@ -5765,14 +5780,14 @@ bestrichen, überzogen
 oder geschichtet:
 – Nadelfilze
 
-Herstellen aus71
+Herstellen aus72
 – Kokosgarnen,
 – natürlichen Fasern,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die
 Papierherstellung
 
-Herstellen aus72
+Herstellen aus73
 – natürlichen Fasern,
 – chemischen Vormaterialien oder Spinnmasse
 Jedoch können
@@ -5816,8 +5831,8 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 5604
 
-73
 74
+75
 
 Kautschukfäden und
 -kordeln, mit Spinnstoffen
@@ -5838,16 +5853,16 @@ ihr Gesamtwert 40 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Herstellen aus73
+Herstellen aus74
 – natürlichen Fasern,
 – Spinnfasern aus Kasein
 oder
-- chemischen Vormaterialien oder Spinnmasse
+– chemischen Vormaterialien oder Spinnmasse
 
 Herstellen aus Kautschukfäden und -kordeln, nicht
 mit einem Überzug aus
 Spinnstoffen
-Herstellen aus74
+Herstellen aus75
 – natürlichen Fasern,
 nicht gekrempelt oder
 gekämmt oder nicht
@@ -5882,38 +5897,36 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 5605
 
-Herstellen aus75
+Herstellen aus76
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet,
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
+oder nicht anders für
+die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die
 Papierherstellung
 Gimpen, umsponnene
-Herstellen aus76
+Herstellen aus77
 Streifen und dergleichen – natürlichen Fasern,
 der Nr. 5404 oder 5405
 – synthetischen oder
 (andere als solche der
-künstlichen SpinnfaNr. 5605 und andere als
-sern, nicht gekrempelt
-umsponnene Garne aus
-oder gekämmt oder
+künstlichen SpinnNr. 5605 und andere als
+fasern, nicht gekremumsponnene Garne aus
+pelt oder gekämmt
 Rosshaar); Chenillegarne;
-nicht anders für die
+oder nicht anders für
 Maschengarne
-Spinnerei bearbeitet,
+die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die
 Papierherstellung
 
 Kapitel 57
 
-76
 77
+78
 
 76
 
@@ -5930,7 +5943,7 @@ Metallüberzug
 
 5606
 
-75
+76
 
 oder
 
@@ -5938,14 +5951,11 @@ Teppiche und andere
 Bodenbeläge aus Spinnstoffen:
 – aus Nadelfilz
 
-Herstellen aus77
+Herstellen aus78
 – natürlichen Fasern,
 – chemischen Vormaterialien oder Spinnmasse
 Jedoch dürfen
 – Monofile aus Polypropylen der Nr. 5402,
-– Spinnfasern aus
-Polypropylen der
-Nr. 5503 oder 5506
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
@@ -5975,13 +5985,16 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 – andere
 
-78
 79
+80
 
 oder
 
 (4)
 
+– Spinnfasern aus
+Polypropylen der
+Nr. 5503 oder 5506
 oder
 – Spinnkabel aus Filamenten aus Polypropylen der Nr. 5501,
 bei denen jeweils eine
@@ -5996,13 +6009,13 @@ hergestellten Ware nicht
 Jutegewebe kann als
 Teppichgrund verwendet
 werden
-Herstellen aus78
+Herstellen aus79
 – natürlichen Fasern,
 nicht gekrempelt oder
 gekämmt oder nicht
 anders für die Spinnerei bearbeitet oder
 – chemischen Vormaterialien oder Spinnmasse
-Herstellen aus79
+Herstellen aus80
 – Kokos- oder Jutegarnen,
 – Garnen aus synthetischen oder künstlichen
 Filamenten,
@@ -6051,8 +6064,8 @@ Kautschukfäden
 
 5805
 
-80
 81
+82
 
 78
 
@@ -6070,13 +6083,14 @@ oder
 (4)
 
 Herstellen aus einfachen
-Garnen80
-Herstellen aus81
+Garnen81
+Herstellen aus82
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder kardiert oder nicht
-anders für die Spinnerei bearbeitet oder
+künstlichen Spinnfasern, nicht gekrempelt oder kardiert oder
+nicht anders für die
+Spinnerei bearbeitet
+oder
 – chemischen Vormaterialien oder Spinnmasse
 oder
 Bedrucken mit mindestens zwei Vor- oder
@@ -6204,8 +6218,8 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 5905
 
-82
 83
+84
 
 80
 
@@ -6219,7 +6233,7 @@ verwendeten unbedruckten Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Herstellen aus Garnen82
+Herstellen aus Garnen83
 
 Linoleum, auch zugeschnitten; Bodenbeläge,
 bestehend aus einem
@@ -6232,15 +6246,13 @@ niert, bestrichen, überzogen oder mit Lagen
 aus Kautschuk, Kunststoff oder anderem
 Material versehen
 – andere
-Herstellen aus83
+Herstellen aus84
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder
-nicht anders für die
-Spinnerei bearbeitet
-oder
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
+oder nicht anders für
+die Spinnerei bearbeitet oder
 – chemischen Vormaterialien oder Spinnmasse
 oder
 Bedrucken mit mindestens zwei Vor- oder
@@ -6286,7 +6298,7 @@ hergestellten Ware nicht
 
 5907
 
-84
+85
 
 Kautschutierte Gewebe,
 andere als solche der
@@ -6295,17 +6307,15 @@ Nr. 5902:
 Gestricken
 
 – andere Gewebe aus
-synthetischem
-Filamentgarn, mit
-einem Anteil an
-textilen Materialien
-von mehr als 90 GHT
+synthetischem Filamentgarn, mit einem
+Anteil an textilen Materialien von mehr als
+90 GHT
 – andere
 Andere Gewebe, imprägniert, bestrichen oder
 überzogen; bemalte
 Gewebe für Theaterdekorationen, Atelierhintergründe oder dergleichen
 
-Herstellen aus84
+Herstellen aus85
 – natürlichen Fasern,
 – synthetischen oder
 künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
@@ -6383,12 +6393,12 @@ Abfällen von Geweben
 Filz der Nr. 5911
 oder Lumpen der
 Nr. 6310
-– Gewebe, auch verfilzt, Herstellen aus85
+– Gewebe, auch verfilzt, Herstellen aus86
 von der auf Papierma- – Kokosgarnen,
-schinen oder zu ande– folgenden Vormateren technischen Zwerialien:
+schinen oder zu ande– folgenden Vorren technischen Zwematerialien:
 cken verwendeten Art,
 – Garne aus Polytetraauch imprägniert oder
-fluorethylen86,
+fluorethylen87,
 bestrichen, schlauch– Garne aus Polyaförmig oder endlos, mit
 mid, gezwirnt und
 einfacher oder mehrbestrichen, imprägfacher Kette und/oder
@@ -6402,11 +6412,10 @@ hergestellt durch
 und/oder mehrfachem
 Polykondensation
 Schuss der Nr. 5911
-von Metaphenylendiamin und
-Isophthalsäure,
+von Metaphenylendiamin und Isophthalsäure,
 
-85
 86
+87
 
 82
 
@@ -6433,21 +6442,21 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 – andere
 
-87
 88
 89
+90
 
 oder
 
 (4)
 
-– Monofile aus Polytetrafluorethylen87,
+– Monofile aus Polytetrafluorethylen88,
 – Garne aus synthetischen Spinnfasern
 aus Poly(p-Phenylenterephthalamid),
 – Garne aus Glasfasern, bestrichen
 mit Phenoplast und
 umsponnen mit
-Acrylfasern88,
+Acrylfasern89,
 – Monofile aus Copolyester, aus einem
 Polyester, einem
 Terephthalsäureharz, 1,4Cyclohexandiethanol und Isophthalsäure bestehend,
@@ -6459,13 +6468,13 @@ für die Spinnerei
 bearbeitet oder
 – chemischen Vormaterialien oder
 Spinnmasse
-Herstellen aus89
+Herstellen aus90
 – Kokosgarnen,
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
-oder nicht anders für
-die Spinnerei bearbeitet oder
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die
+Spinnerei bearbeitet
+oder
 – chemischen Vormaterialien oder Spinnmasse
 
 Die Verwendung dieser Ware ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
@@ -6495,7 +6504,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 gewirkte und gestrickte
 Stoffe
 
-Herstellen aus90
+Herstellen aus91
 
 Kapitel 60
 
@@ -6505,16 +6514,16 @@ oder
 
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
-oder nicht anders für
-die Spinnerei bearbeitet oder
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die
+Spinnerei bearbeitet
+oder
 – chemischen Vormaterialien oder Spinnmasse
 Kapitel 61
 
-90
 91
 92
 93
+94
 
 84
 
@@ -6528,14 +6537,14 @@ oder abgepassten gewirkten oder gestrickten Teilen
 – andere
 
 Herstellen aus
-Garnen91, 92
+Garnen92, 93
 
-Herstellen aus93
+Herstellen aus94
 – natürlichen Fasern,
 – synthetischen oder
-künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
-oder nicht anders für
-die Spinnerei bearbeitet oder
+künstlichen Spinnfasern, nicht gekrempelt oder gekämmt oder nicht anders für die
+Spinnerei bearbeitet
+oder
 – chemischen Vormaterialien oder Spinnmasse
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
@@ -6593,8 +6602,8 @@ oder
 (4)
 
 Herstellen aus
-Garnen94, 95
-Herstellen aus Garnen96
+Garnen95, 96
+Herstellen aus Garnen97
 oder
 Herstellen aus nicht
 bestickten Geweben,
@@ -6602,26 +6611,24 @@ wenn der Wert der verwendeten nicht bestickten
 Gewebe 40 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet97
-Herstellen aus Garnen98
+überschreitet98
+Herstellen aus Garnen99
 oder
 Herstellen aus nicht
 überzogenen Geweben,
 wenn der Wert der verwendeten nicht überzogenen Gewebe 40 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet99
+überschreitet100
 
 Herstellen aus rohen,
-einfachen Garnen100, 101
+einfachen Garnen101, 102
 oder
 
-94
+95
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
-95
-Siehe Bemerkung 6.
 96
 Siehe Bemerkung 6.
 97
@@ -6630,9 +6637,10 @@ Siehe Bemerkung 6.
 Siehe Bemerkung 6.
 99
 Siehe Bemerkung 6.
-100 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
+100 Siehe Bemerkung 6.
+101 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
-101 Siehe Bemerkung 6.
+102 Siehe Bemerkung 6.
 
 85
 
@@ -6657,8 +6665,8 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 6217
 
-102
 103
+104
 
 oder
 
@@ -6670,9 +6678,9 @@ wenn der Wert der verwendeten nicht bestickten
 Gewebe 40 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet102
+überschreitet103
 Herstellen aus rohen,
-einfachen Garnen103, 104
+einfachen Garnen104, 105
 oder
 Bedrucken mit mindestens zwei Vor- oder
 Nachbehandlungen (wie
@@ -6694,7 +6702,7 @@ Teile von Bekleidung
 oder von Bekleidungszubehör, andere als solche
 der Nr. 6212:
 – bestickt
-Herstellen aus Garnen105
+Herstellen aus Garnen106
 oder
 Herstellen aus nicht
 bestickten Geweben,
@@ -6702,14 +6710,14 @@ wenn der Wert der verwendeten nicht bestickten
 Gewebe 40 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet106
+überschreitet107
 
 Siehe Bemerkung 6.
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
-104 Siehe Bemerkung 6.
 105 Siehe Bemerkung 6.
 106 Siehe Bemerkung 6.
+107 Siehe Bemerkung 6.
 
 86
 
@@ -6734,14 +6742,14 @@ Ursprungseigenschaft, die Ursprung verleihen
 aus Geweben, mit einer
 Folie aus aluminisiertem Polyester überzogen
 
-Herstellen aus Garnen107
+Herstellen aus Garnen108
 oder
 Herstellen aus nicht
 überzogenen Geweben,
 wenn der Wert der verwendeten nicht überzogenen Gewebe 40 %
 des Ab-Werk-Preises der
 hergestellten Ware nicht
-überschreitet108
+überschreitet109
 Herstellen
 – aus Vormaterialien
 jeder Nummer, ausgenommen aus Vormaterialien derselben
@@ -6751,7 +6759,7 @@ verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-Herstellen aus Garnen109
+Herstellen aus Garnen110
 
 – Einlagen für Kragen
 und Manschetten,
@@ -6767,10 +6775,10 @@ Gardinen usw.; andere
 Waren zur Innenausstattung:
 – aus Filz oder Vliesstoffen
 
-107
 108
 109
 110
+111
 
 oder
 
@@ -6779,7 +6787,7 @@ oder
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
 
-Herstellen aus110
+Herstellen aus111
 – natürlichen Fasern oder
 – chemischen Vormaterialien oder Spinnmasse
 
@@ -6816,7 +6824,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 oder
 
 Herstellen aus rohen,
-einfachen Garnen111, 112
+einfachen Garnen112, 113
 oder
 Herstellen aus nicht
 bestickten Geweben
@@ -6827,13 +6835,14 @@ nicht bestickten Gewebe
 40 % des Ab-WerkPreises der hergestellten
 Ware nicht überschreitet
 Herstellen aus rohen,
-einfachen Garnen113, 114
-Herstellen aus115
+einfachen Garnen114, 115
+Herstellen aus116
 – natürlichen Fasern,
 – synthetischen oder
 künstlichen Spinnfasern, nicht gekrempelt oder gekämmt
 oder nicht anders für
-die Spinnerei bearbeitet oder
+die Spinnerei
+bearbeitet oder
 – chemischen Vormaterialien oder Spinnmasse
 
 6305
@@ -6848,19 +6857,19 @@ Markisen; Zelte; Segel für
 Wasserfahrzeuge, Segelbretter und Segelwagen;
 Campingausrüstungen:
 – aus Vliesstoffen
-Herstellen aus116, 117
+Herstellen aus117, 118
 – natürlichen Fasern
 oder
 
-111
 112
-
 113
-114
 
+114
 115
+
 116
 117
+118
 
 88
 
@@ -6906,7 +6915,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 – chemischen Vormaterialien oder Spinnmasse
 – andere
 Herstellen aus rohen,
-einfachen Garnen118, 119
+einfachen Garnen119, 120
 Andere konfektionierte
 Herstellen, bei dem der
 Waren, einschliesslich
@@ -6959,11 +6968,11 @@ sind, der Nr. 6406
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
 
-118
+119
 
 Wegen der besonderen Vorschrift betreffend Waren, die aus verschiedenen textilen
 Vormaterialien bestehen, siehe Bemerkung 5.
-119 Siehe Bemerkung 6.
+120 Siehe Bemerkung 6.
 
 89
 
@@ -6993,16 +7002,19 @@ oder
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
 Herstellen aus Garnen
-oder Spinnfasern120
+oder Spinnfasern121
 
-Hüte und andere Kopfbedeckungen, aus Filz, aus
-Hutstumpen oder Hutplatten der Nr. 6501 hergestellt, auch ausgestattet
-Hüte und andere Kopfbe- Herstellen aus Garnen
-deckungen, gewirkt oder oder Spinnfasern121
-gestrickt oder aus Stücken
-(ausgenommen Streifen)
-von Spitzen, Filz oder
-anderen Spinnstofferzeugnissen hergestellt,
+Hüte und andere Kopfbedeckungen, aus Filz,
+aus Hutstumpen oder
+Hutplatten der Nr. 6501
+hergestellt, auch ausgestattet
+Hüte und andere KopfHerstellen aus Garnen
+bedeckungen, gewirkt
+oder Spinnfasern122
+oder gestrickt oder aus
+Stücken (ausgenommen
+Streifen) von Spitzen, Filz
+oder anderen Spinnstofferzeugnissen hergestellt,
 auch ausgestattet; Haarnetze aus Stoffen aller
 Art, auch ausgestattet
 
@@ -7013,8 +7025,10 @@ Sitzstöcke, Peitschen,
 Reitpeitschen und Teile
 davon, ausgenommen:
 6601
-Regenschirme und Sonnenschirme (einschliesslich Stockschirme, Gartenschirme und ähnliche
-Waren)
+Regenschirme und
+Sonnenschirme (einschliesslich Stockschirme,
+Gartenschirme und
+ähnliche Waren)
 
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte Ware
@@ -7047,8 +7061,8 @@ Herstellen aus bearbeitetem Schiefer
 
 ex 6803
 
-120
 121
+122
 
 90
 
@@ -7087,8 +7101,7 @@ Waren aus Asbest oder
 aus Mischungen auf der
 Grundlage von Asbest
 oder auf der Grundlage
-von Asbest und
-Magnesiumcarbonat
+von Asbest und Magnesiumcarbonat
 Waren aus Glimmer,
 einschliesslich agglomerierter oder wiedergewonnener Glimmer, auf
 Unterlagen aus Papier,
@@ -7116,7 +7129,7 @@ ex 7005
 
 7007
 
-122
+123
 
 Glas mit absorbierender
 Schicht
@@ -7141,13 +7154,13 @@ Material:
 (Substraten) der Nr. 7006
 von einer dielektrischen Metallschicht
 überzogen, nach den
-Normen des SEMII122
+Normen des SEMII123
 Halbleiter
 – andere
 Herstellen aus Vormaterialien der Nr. 7001
 Sicherheitsglas, aus
-Herstellen aus Vormaterigehärtetem Glas oder
-alien der Nr. 7001
+Herstellen aus Vorgehärtetem Glas oder
+materialien der Nr. 7001
 mehrschichtigem Glas
 (Verbundglas)
 
@@ -7236,8 +7249,10 @@ wenn ihr Gesamtwert
 50 % des Ab-WerkPreises der hergestellten
 Ware nicht überschreitet
 Herstellen aus
-– ungefärbten Glasstapelfasern, Glasseidensträngen (Rovings)
-oder Garnen, geschnittenem Textilglas oder
+– ungefärbten Glasstapelfasern, Glasseidensträngen
+(Rovings) oder
+Garnen, geschnittenem
+Textilglas oder
 – Glaswolle
 
 (4)
@@ -7267,7 +7282,8 @@ und Waren daraus;
 Phantasieschmuck;
 Münzen, ausgenommen:
 ex 7101
-Echte Perlen oder Zuchtperlen, einheitlich zusammengestellt, zur
+Echte Perlen oder Zuchtperlen, einheitlich
+zusammengestellt, zur
 Erleichterung der Versendung vorübergehend
 aufgereiht
 ex 7102,
@@ -7484,7 +7500,7 @@ und Rohrverbindungsstücke aus nicht rostendem Stahl (ISO Nr.
 X5CrNiMo 1712), aus
 mehreren Teilen bestehend
 Konstruktionen und
-Konstruktionsteile (z.B.
+Konstruktionsteile (z. B.
 Brücken und Brückenelemente, Schleusentore,
 Türme, Gittermasten,
 Pfeiler, Säulen, Gerüste,
@@ -7714,9 +7730,9 @@ hergestellten Ware
 nicht überschreitet
 oder
 Herstellen durch thermische oder elektrolytische
-Behandlung von nichtlegiertem Aluminium oder
-Abfällen und Schrott, aus
-Aluminium
+Behandlung von nichtlegiertem Aluminium
+oder Abfällen und
+Schrott, aus Aluminium
 Herstellen aus Vormaterialien jeder Nummer, ausgenommen aus Vormaterialien derselben Nummer
 wie die hergestellte
 Waren
@@ -7941,13 +7957,13 @@ Warenzusammenstellung
 nicht überschreitet
 Auswechselbare WerkHerstellen
 zeuge zur Verwendung in – aus Vormaterialien
-mechanischen oder nichtjeder Nummer, ausgemechanischen Handwerknommen aus Vormatezeugen oder in Werkrialien derselben
+mechanischen oder nichtjeder Nummer, ausgemechanischen Handwerknommen aus Vorzeugen oder in Werkmaterialien derselben
 zeugmaschinen (z.B.
 Nummer wie die herzum Tiefziehen, Gesenkgestellte Ware und
 schmieden, Stanzen,
 Lochen, Gewindebohren, – bei dem der Wert aller
-verwendeten VormateGewindeschneiden,
-rialien 40 % des
+verwendeten VorGewindeschneiden,
+materialien 40 % des
 Bohren, Reiben, Räumen,
 Ab-Werk-Preises der
 Fräsen, Drehen, Schrauhergestellten Ware
@@ -8001,7 +8017,9 @@ Gartenbau)
 Andere Messerschmiedewaren (z. B. Haarschneide- und Schermaschinen,
 Spaltmesser, Hackmesser
 und Wiegemesser für
-Metzger und zum Küchengebrauch und Papiermesser); Messerschmiedewaren und
+Metzger und zum
+Küchengebrauch und
+Papiermesser); Messerschmiedewaren und
 Zusammenstellungen, zur
 Hand- oder Fusspflege
 (einschliesslich Nagelfeilen)
@@ -8114,22 +8132,22 @@ zeuger), andere als
 – aus Vormaterialien
 Zentralheizungskessel, die
 jeder Nummer, ausgesowohl zum Erzeugen
-nommen aus Vormatevon heissem Wasser als
-rialien derselben
+nommen aus Vorvon heissem Wasser als
+materialien derselben
 auch zum Erzeugen von
 Nummer wie die herNiederdruckdampf
 gestellte Ware und
 hergerichtet sind; Kessel
 zum Erzeugen von über- – bei dem der Wert aller
-verwendeten Vormatehitztem Wasser
-rialien 40 % des
+verwendeten Vorhitztem Wasser
+materialien 40 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 Zentralheizungskessel,
 Herstellen aus Vormateriandere als solche der
 alien jeder Nummer, ausNr. 8402; Hilfsapparate
-genommen aus Vormatefür Zentralheizungskessel rialien der Nr. 8403
+genommen aus Vorfür Zentralheizungskessel materialien der Nr. 8403
 oder 8404
 
 8403 und
@@ -8414,8 +8432,8 @@ Wiegevorrichtungen,
 Herstellen
 einschliesslich Stück– aus Vormaterialien
 Kontrollwaagen, ausgejeder Nummer, ausgenommen Waagen mit
-nommen aus Vormateeiner Empfindlichkeit von
-rialien derselben
+nommen aus Voreiner Empfindlichkeit von
+materialien derselben
 50 cg oder weniger;
 Nummer wie die herGewichte für Waagen
 gestellte Ware und
@@ -9437,7 +9455,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 Isolierteile, ganz aus
 Isolierstoffen oder nur mit
-in die Masse eingelassenen einfachen Metallteilen zum Befestigen (z.B.
+in die Masse eingelassenen einfachen Metallteilen zum Befestigen (z. B.
 mit eingepressten Hülsen
 mit Innengewinde), für
 elektrische Maschinen,
@@ -9555,14 +9573,14 @@ hergestellten Ware nicht
 selbstfahrende Arbeitskar- Herstellen
 ren ohne Hebevorrichtung – aus Vormaterialien
 der Art wie sie in Fabrijeder Nummer, ausgeken, Lagerhäusern,
-nommen aus VormateHafenanlagen oder auf
-rialien derselben
+nommen aus VorHafenanlagen oder auf
+materialien derselben
 Flugplätzen zum KurzNummer wie die herstreckentransport von
 gestellte Ware und
 Waren verwendetet
 – bei dem der Wert aller
 werden; Zugkarren der
-verwendeten VormateArt, wie sie auf Bahnhörialien 40 % des
+verwendeten VorArt, wie sie auf Bahnhömaterialien 40 % des
 fen verwendet werden;
 Ab-Werk-Preises der
 Teile davon
@@ -9573,8 +9591,8 @@ Herstellen
 andere selbstfahrende
 - aus Vormaterialien
 gepanzerte Kampffahrjeder Nummer, ausgezeuge, auch mit Waffen;
-nommen aus VormateTeile davon
-rialien derselben
+nommen aus VorTeile davon
+materialien derselben
 Nummer wie die hergestellte Ware und
 – bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
@@ -9764,14 +9782,14 @@ nicht überschreitet
 rotierende Fallschirme
 Herstellen aus Vormateri- Herstellen, bei dem
 alien jeder Nummer, ein- der Wert aller verschliesslich aus anderen
-wendeten VormateriaVormaterialien der
-lien 40 % des
+wendeten VorVormaterialien der
+materialien 40 % des
 Nr. 8804
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 Startapparate und Herstellen aus Vormateri- Herstellen, bei dem
-vorrichtungen für Luftalien jeder Nummer, aus- der Wert aller verfahrzeuge; Apparate und genommen aus Vormate- wendeten VormateriaVorrichtungen für Deck- rialien derselben Nummer lien 30 % des
+vorrichtungen für Luftalien jeder Nummer, aus- der Wert aller verfahrzeuge; Apparate und genommen aus Vormate- wendeten VorVorrichtungen für Deck- rialien derselben Nummer materialien 30 % des
 landungen von Luftfahrwie die hergestellte Ware Ab-Werk-Preises der
 zeugen und ähnliche
 hergestellten Ware
@@ -9822,15 +9840,15 @@ oder kinematografische
 – aus Vormaterialien
 Instrumente, Apparate
 jeder Nummer, ausgeund Geräte; Mess-,
-nommen aus VormatePrüf- oder Präzisionsinrialien derselben
+nommen aus VorPrüf- oder Präzisionsinmaterialien derselben
 strumente, -apparate und Nummer wie die hergeräte; medizinische und
 gestellte Ware und
 chirurgische Instrumente,
 –
 bei dem der Wert aller
 Apparate und Geräte;
-verwendeten VormateTeile und Zubehör für
-rialien 40 % des
+verwendeten VorTeile und Zubehör für
+materialien 40 % des
 diese Instrumente, AppaAb-Werk-Preises der
 rate und Geräte, ausgehergestellten Ware
 nommen:
@@ -9922,6 +9940,12 @@ ex 9006
 
 9007
 
+Fotografische Aufnahmeapparate; Blitzlichtgeräte
+und –vorrichtungen, einschliesslich Blitzlichtlampen, für fotografische
+Zwecke, ausgenommen
+Entladungslampen mit
+elektrischer Zündung
+
 oder
 
 – bei dem der Wert aller
@@ -9934,14 +9958,11 @@ aller verwendeten Vormaterialien ohne
 Ursprungseigenschaft
 den Wert aller verwendeten Vormaterialien
 mit Ursprungseigenschaft nicht überschreitet
-Fotografische Aufnahme- Herstellen
-apparate; Blitzlichtgeräte – aus Vormaterialien
-und –vorrichtungen, einjeder Nummer, ausgeschliesslich Blitzlichtlamnommen aus Vormatepen, für fotografische
-rialien derselben
-Zwecke, ausgenommen
-Nummer wie die herEntladungslampen mit
-gestellte Ware,
-elektrischer Zündung
+Herstellen
+– aus Vormaterialien
+jeder Nummer, ausgenommen aus Vormaterialien derselben
+Nummer wie die hergestellte Ware,
+
 – bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der
@@ -9957,8 +9978,8 @@ Herstellen
 Kameras und Projektoren, – aus Vormaterialien
 auch mit eingebauten
 jeder Nummer, ausgeTonaufnahme- oder
-nommen aus VormateTonwiedergabegeräten
-rialien derselben
+nommen aus VorTonwiedergabegeräten
+materialien derselben
 Nummer wie die hergestellte Ware,
 – bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
@@ -10097,12 +10118,12 @@ Ursprungseigenschaft, die Ursprung verleihen
 9017
 
 Zeichen-, Anreiss- oder
-Recheninstrumente (z.B.
+Recheninstrumente (z. B.
 Zeichenmaschinen, Pantografen, Winkelmesser,
 Reisszeuge, Rechenschieber und Rechenscheiben);
 Längenmessinstrumente
 und -geräte, für den
-Handgebrauch (z.B.
+Handgebrauch (z. B.
 Metermasse, Mikrometer,
 Schieblehren und andere
 Kaliber), in Kapitel 90
@@ -10151,7 +10172,7 @@ geapparate und -geräte;
 jeder Nummer, ausApparate und Geräte für
 genommen aus
 Psychotechnik; Apparate
-Vormaterialien derund Geräte für Ozontheselben Nummer wie
+Vormaterialien derund Geräte für Ozonselben Nummer wie
 
 (4)
 
@@ -10202,13 +10223,12 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 oder
 
-rapie, Sauerstofftherapie
-die hergestellte Ware
-oder Aerosoltherapie,
+therapie, Sauerstofftheradie hergestellte Ware
+pie oder Aerosoltherapie,
 und
 Beatmungsapparate und – – bei dem der Wert aller
-geräte zum Wiederbeleverwendeten Vormateben und andere Apparate
-rialien 40 % des
+geräte zum Wiederbeleverwendeten Vorben und andere Apparate
+materialien 40 % des
 und Geräte für AtmungsAb-Werk-Preises der
 therapie
 hergestellten Ware
@@ -10217,8 +10237,8 @@ Andere Atmungsapparate Herstellen
 und -geräte und Gasmas- – aus Vormaterialien
 ken, ausgenommen
 jeder Nummer, ausgeSchutzmasken ohne
-nommen aus Vormatemechanische Teile und
-rialien derselben
+nommen aus Vormechanische Teile und
+materialien derselben
 ohne auswechselbares
 Nummer wie die herFilterelement
 gestellte Ware und
@@ -10237,7 +10257,7 @@ zität oder anderer mecha- hergestellten Ware nicht
 nischer Eigenschaften
 überschreitet
 von Materialien
-(z.B. von Metallen, Holz,
+(z. B. von Metallen, Holz,
 Textilien, Papier oder
 Kunststoffen)
 Dichtemesser,
@@ -10252,16 +10272,16 @@ Barometer, Hygrometer
 und Psychrometer, auch
 mit Registriervorrichtung,
 auch miteinander kombiniert
-Instrumente, Apparate
 Herstellen, bei dem der
-und Geräte zum Messen
+Instrumente, Apparate
 Wert aller verwendeten
-oder Überwachen von
+und Geräte zum Messen
 Vormaterialien 40 % des
-Durchfluss, Füllhöhe,
+oder Überwachen von
 Ab-Werk-Preises der
-Druck oder anderen verhergestellten Ware nicht
-änderlichen Grössen von überschreitet
+Durchfluss, Füllhöhe,
+hergestellten Ware nicht
+Druck oder anderen veränderlichen Grössen von überschreitet
 Flüssigkeiten oder Gasen
 (z.B. Durchflussmesser,
 Flüssigkeitsstand- oder
@@ -10303,7 +10323,7 @@ Geräte der Nrn. 9014,
 9015, 9028 oder 9032
 Instrumente, Apparate
 und Geräte für physikalische oder chemische
-Untersuchungen (z.B.
+Untersuchungen (z. B.
 Polarimeter, Refraktometer, Spektrometer, Gasoder Rauchgasprüfer);
 Instrumente, Apparate
 und Geräte zum Bestimmen der Viskosität,
@@ -10371,7 +10391,7 @@ Ursprungseigenschaft, die Ursprung verleihen
 
 9029
 
-andere Zähler (z.B.
+andere Zähler (z. B.
 Tourenzähler, Produktionszähler, Taxameter,
 Kilometerzähler oder
 Schrittzähler); Tachometer und andere Geschwindigkeitsmesser, ausgenommen solche der
@@ -10593,10 +10613,8 @@ davon:
 – aus unedlen Metallen, Herstellen, bei dem der
 auch vergoldet oder
 Wert aller verwendeten
-versilbert oder aus
-Vormaterialien 40 % des
-EdelmetallAb-Werk-Preises der
-plattierungen
+versilbert oder aus EVormaterialien 40 % des
+delmetallplattierungen Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 – andere
@@ -10867,7 +10885,8 @@ anzuwenden wäre, wenn
 sie nicht in der Warenzusammenstellung enthalten
 wäre. Jedoch dürfen
 Waren ohne Ursprungseigenschaft mitverwendet
-werden, wenn ihr Gesamtwert 15 % des
+werden, wenn ihr
+Gesamtwert 15 % des
 Ab-Werk-Preises der
 Warenzusammenstellung
 nicht überschreitet
@@ -10886,7 +10905,7 @@ alien jeder Nummer, ausFilzspitze oder anderen
 genommen aus Vormateporöser Spitzen; Füllferialien derselben Nummer
 derhalter und andere
 wie die hergestellte Ware.
-Füllhalter; Durchschreib- Jedoch können Schreibfestifte; Füllstifte; Federhal- dern oder Schreibfederter, Bleistifthalter und
+Füllhalter; Durchschreib- Jedoch können Schreibstifte; Füllstifte; Federhal- federn oder Schreibfederter, Bleistifthalter und
 spitzen derselben Numähnliche Waren; Teile
 mer verwendet werden
 (einschliesslich Kappen
@@ -10950,8 +10969,8 @@ Nr. 9613 30 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-Tabakpfeifen, einschliess- Herstellen aus Pfeifenrohlich Pfeifenköpfe
-formen
+Tabakpfeifen, einschliess- Herstellen aus Pfeifenlich Pfeifenköpfe
+rohformen
 Kunstgegenstände,
 Sammlungsstücke und
 Antiquitäten
@@ -10965,9 +10984,9 @@ wie die hergestellte Ware
 
 Ursprungsregelnverordnung
 
-Anhang 2123
+Anhang 2124
 
-123
+124
 
 Dieser in AS 1996 1616 publizierter Anhang wird in der SR nicht wiedergegeben
 
@@ -10977,35 +10996,35 @@ Dieser in AS 1996 1616 publizierter Anhang wird in der SR nicht wiedergegeben
 
 Aussenhandel
 
-Anhang 3124
+Anhang 3125
 (Art. 34)
 
 Rechnungserklärung
 Die Ursprungserklärung auf der Rechnung, deren Wortlaut nachstehend wiedergegeben ist, ist nach den Fussnoten auszustellen. Die Fussnoten müssen nicht wiedergegeben werden.
 Französische Fassung:
 L’exportateur des produits couverts par le présent document (autorisation douanière
-n° ...125) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle ...126 selon les règles d’origine du Système généralisé de préférences
+n° ...126) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle ...127 selon les règles d’origine du Système généralisé de préférences
 tarifaires de la Suisse.
 Englische Fassung:
 The exporter of the products covered by this document (customs authorization
-No ...127) declares that, except where otherwise clearly indicated, these products are
-of preferential ...128 origin according to the rules of origin of the Generalized System
+No ...128) declares that, except where otherwise clearly indicated, these products are
+of preferential ...129 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
 
-(Ort und Datum)129
+(Ort und Datum)130
 (Unterschrift des Exporteurs und Name
-des Unterzeichneten in Druckschrift)130
+des Unterzeichneten in Druckschrift)131
 
-124
 125
-
 126
-127
 
+127
 128
+
 129
 130
+131
 
 136
 
@@ -11031,9 +11050,9 @@ Für ermächtigte Exporteure entfällt die Pflicht zur eigenhändigen Unterschri
 
 Ursprungsregelnverordnung
 
-Anhang 4131
+Anhang 4132
 
-131
+132
 
 Dieser in AS 1996 1628 publizierter Anhang wird in der SR nicht wiedergegeben
 
@@ -11083,7 +11102,7 @@ ex 6405
 
 Ursprungsregelnverordnung
 
-Anhang 6132
+Anhang 6133
 (Art. 12 Abs. 3)
 
 Verzeichnis der Regionalzusammenschlüsse, denen die Schweiz
@@ -11100,7 +11119,7 @@ Philippinen, Thailand, Vietnam
 Den ASEAN Mitgliedländern Brunei und Singapur wird die regionale Kumulierung
 nicht mehr gewährt, da sie nicht mehr begünstigte Länder sind.
 
-132
+133
 
 Fassung gemäss Ziff. II der V vom 5. März 2004 (AS 2004 1451).
 
