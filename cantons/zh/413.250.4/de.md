@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2007-08-20"
-source: "https://zh.odat.ch/cc/413.250.4-058.html"
+version: "2008-05-01"
+source: "https://zh.odat.ch/cc/413.250.4-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,20 +18,15 @@ Reglement für die Aufnahme in die Fachmittelschulen[^1]
 
 ###### § 1[^3] Vorbildung – Zulassung
 
-<sup>1</sup> Der Eintritt in die 1. Klasse der Fachmittelschule[^1] setzt den Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder Gegliederten Sekundarschule oder eine gleichwertige Ausbildung voraus.
+<sup>1</sup> Der Eintritt in die 1. Klasse der Fachmittelschule setzt den Besuch der 3. Klasse (11. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung[^1]
+<sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
 
-- a. die Abteilung A der Dreiteiligen Sekundarschule besuchen oder
-- b. in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das erweiterte oder das mittlere Niveau besuchen.
-
-###### § 1a[^3] Vorbildung Bisherige Oberstufenorganisation
-
-Für Schüler von Schulen nach bisheriger Oberstufenorganisation setzt der Eintritt in die 1. Klasse der Fachmittelschule[^1] den Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Sekundarschule oder eine gleichwertige Ausbildung voraus.
+###### § 1a[^4]
 
 ###### § 2 Altersgrenze
 
-<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai\* des Eintrittsjahres das 18. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.[^3]
+<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai\* des Eintrittsjahres das 18. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.[^5]
 
 <sup>2</sup> In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
@@ -57,7 +52,7 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 6 Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarschule sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarschule an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe[^3] sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe[^3] an zürcherische Mittelschulen massgebend.
 
 ###### § 7 Prüfungsfächer
 
@@ -70,7 +65,7 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
 | Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
-| Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten<sup>[^4]</sup> |
+| Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten<sup>[^6]</sup> |
 
 <sup>2</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen. Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
 
@@ -82,20 +77,22 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 ###### § 10 Prüfungsnote Schriftlich – Mündlich – Allgemein
 
-<sup>1</sup> Die Note der schriftlichen Prüfung ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.[^4]
+<sup>1</sup> Die Note der schriftlichen Prüfung ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.[^6]
 
 <sup>2</sup> Die Note der mündlichen Prüfung ist das Mittel aus den Noten in allen drei Fächern.
 
 <sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
 
-###### § 11[^1] Erfahrungsnote
+###### § 11 Erfahrungsnote Berechtigung
 
-<sup>1</sup> Für den Entscheid über die Aufnahme gilt bei Kandidaten aus der 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen öffentlichen Schule folgende Regelung:
+<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:[^3]
 
-- a. Bei Kandidaten, die im Zeitpunkt der Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder die Stammklasse mit erweiterten Anforderungen sowie mindestens ein mittleres und ein erweitertes Niveau der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote berücksichtigt.
-- b. Bei Kandidaten, die im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in zwei Fächern das Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht berücksichtigt.
+- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
+- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
+- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
 
-<sup>2</sup> Für Schüler von Schulen nach bisheriger Oberstufenorganisation wird für den Entscheid über die Aufnahme bei Kandidaten, die im Zeitpunkt der Anmeldung die 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder eine entsprechende ausserkantonale öffentliche Schule besuchen, die Erfahrungsnote mitberücksichtigt.[^3]
+<sup>2</sup> Die Erfahrungsnoten gemäss Abs. 1 werden nur berücksichtigt, wenn die Kandidaten das Fach Geometrie besucht haben.[^7]
 
 <sup>3</sup>
 
@@ -121,7 +118,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 <sup>2</sup> Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
 
-###### § 13a[^5] Berufsmaturitätslehrgänge
+###### § 13a[^8] Berufsmaturitätslehrgänge
 
 Schüler, welche die Aufnahmeprüfung bestanden haben, erfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittelschulen geführten Berufsmaturitätslehrgänge.
 
@@ -145,15 +142,15 @@ zu einer Nachprüfung zugelassen.
 
 ###### § 17 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^6]
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt in allen Fällen auf eine Probezeit. Diese dauert vom Beginn des Schuljahres bis Ende November. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^9]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
 <sup>3</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die Probezeit nur im unmittelbar folgenden Schuljahr.
 
-# C. Aufnahme in besondere Profile nach dem ersten Schuljahr[^5]
+# C. Aufnahme in besondere Profile nach dem ersten Schuljahr[^8]
 
-###### § 17a[^5] Profil Musik oder Theater
+###### § 17a[^8] Profil Musik oder Theater
 
 <sup>1</sup> Wer nach dem ersten Schuljahr in die Profile Musik oder Theater eintreten will, hat sich einer entsprechenden Eignungsabklärung zu unterziehen.
 
@@ -161,7 +158,7 @@ zu einer Nachprüfung zugelassen.
 
 <sup>3</sup> Die Schulleitung entscheidet auf Grund der Ergebnisse der Eignungsabklärung und der verfügbaren Plätze, wer in das Profil Musik oder Theater aufgenommen wird.
 
-###### § 17b[^5] Profil Gesundheit
+###### § 17b[^8] Profil Gesundheit
 
 <sup>1</sup> Voraussetzung für die Aufnahme in das Profil Gesundheit ist die Zusage eines Praktikumsplatzes ausserhalb der Schule. Über die definitive Aufnahme entscheidet die Schulleitung auf Grund der Zusage.
 
@@ -176,7 +173,7 @@ zu einer Nachprüfung zugelassen.
 
 <sup>1</sup> Schüler, die in eine höhere Klasse oder nach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine entsprechende Vorbildung ausweisen. Dieser Eintritt kann für Schüler aus Fachmittelschulen[^1] spätestens ein Jahr, für Schüler aus andern Mittelschulen in der Regel spätestens zwei Jahre vor dem Fachmittelschulabschluss[^1] erfolgen.
 
-<sup>2</sup> Schülern, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische Mittelschule verweigert werden. Der Präsident der Aufsichtskommission/Schulkommission[^3] entscheidet darüber auf Antrag der Schulleitung.
+<sup>2</sup> Schülern, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische Mittelschule verweigert werden. Der Präsident der Schulkommission[^3] entscheidet darüber auf Antrag der Schulleitung.
 
 ###### § 19 Aufnahmebedingungen
 
@@ -202,11 +199,9 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
-# F. Rechtsmittel[^1]
+# F. . . .[^4]
 
-###### § 24[^1] Rechtsmittel
-
-Der Rechtsmittelzug richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^7].
+###### § 24[^4]
 
 # G. Schlussbestimmungen[^1]
 
@@ -214,14 +209,16 @@ Der Rechtsmittelzug richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 1
 
 Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987 in Kraft.
 
-###### § 26[^5] Übergangsbestimmung
+###### § 26[^8] Übergangsbestimmung
 
 Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2007/08 absolvieren, wird in Abweichung zu § 11 Abs. 5 als Erfahrungsnote das Mittel aus den Noten in Deutsch, Französisch (mündlich und schriftlich) und Mathematik berücksichtigt.
 
 [^1]: Fassung gemäss RRB vom 4. Juli 2007 (OS 62, 235; ABl 2007, 1172). In Kraft seit 20. August 2007.
 [^2]: OS 62, 229. Vom Erziehungsrat erlassen.
-[^3]: Fassung gemäss ERB vom 29. Juni 1999. In Kraft ab 1. Januar 2000.
-[^4]: Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
-[^5]: Eingefügt durch RRB vom 4. Juli 2007 (OS 62, 235; ABl 2007, 1172). In Kraft seit 20. August 2007.
-[^6]: Fassung gemäss ERB vom 27. Oktober 1987. In Kraft seit 1. Januar 1989.
-[^7]: LS 413.21.
+[^3]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 284; ABl 2008, 896). In Kraft seit 1. Mai 2008.
+[^4]: Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 284; ABl 2008, 896). In Kraft seit 1. Mai 2008.
+[^5]: Fassung gemäss ERB vom 29. Juni 1999. In Kraft ab 1. Januar 2000.
+[^6]: Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
+[^7]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 284; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
+[^8]: Eingefügt durch RRB vom 4. Juli 2007 (OS 62, 235; ABl 2007, 1172). In Kraft seit 20. August 2007.
+[^9]: Fassung gemäss ERB vom 27. Oktober 1987. In Kraft seit 1. Januar 1989.
