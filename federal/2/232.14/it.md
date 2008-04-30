@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Legge federale del 25 giugno 1954 sui brevetti d'invenzione (Legge sui brevetti, LBI)"
 short: "LBI"
 lang: "it"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20071213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20071213-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui brevetti d’invenzione
 232.14
 
 (Legge sui brevetti, LBI)1
-del 25 giugno 1954 (Stato 13 dicembre 2007)
+del 25 giugno 1954 (Stato 1° maggio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64 e 64bis della Costituzione federale2,3
@@ -50,11 +50,11 @@ Queste disposizioni corrispondono agli articoli 122 e 123 della Costituzione fed
 Nuovo testo giusta il n. 11 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
 1° gen. 2001 (RS 272).
 4
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 5
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 6
@@ -137,7 +137,7 @@ di una priorità anteriore.
 2
 
 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
-giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv.
+giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della Conv.
 sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007 (RU 2007
 6479 6483; FF 2005 3397).
 Nuovo testo giusta il art. 27 della Legge del 19 dic. 2003 sulle cellule staminali, in vigore
@@ -287,10 +287,10 @@ Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
 (RU 1995 2879 2887; FF 1993 III 522).
 RS 0.945.11
 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
-giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della
+giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della
 Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
-Introdotto dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 
@@ -488,7 +488,7 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 (RU 1977 1997 2026; FF 1976 II 1).
 RS 0.232.01/.04
 RS 0.632.20
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -632,7 +632,7 @@ modo tale che un esperto del ramo possa attuarla;
 49
 50
 
-Abrogato dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Abrogato dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -711,7 +711,7 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 
@@ -1178,7 +1178,7 @@ favore di terzi81
 l’invenzione professionalmente in buona fede in Svizzera o a tale
 scopo vi ha fatto speciali preparativi:
 
-Abrogata dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Abrogata dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
@@ -1350,7 +1350,8 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 
 Proprietà industriale
 
-Art. 55b93
+Art. 55a93
+Art. 55b94
 D. Estratto
 
 L’estratto serve esclusivamente a fini d’informazione tecnica.
@@ -1363,11 +1364,11 @@ I. In generale
 1 Data di deposito è considerato il momento in cui è depositato l’ul-
 
 timo dei documenti richiesti dall’articolo 49 capoverso 2 lettere a a
-d.94
+d.95
 2 Per gli invii postali è determinante il momento in cui essi sono stati
 
-consegnati alla Posta svizzera a destinazione dell’Istituto.95
-Art. 5796
+consegnati alla Posta svizzera a destinazione dell’Istituto.96
+Art. 5797
 II. In caso di
 divisione della
 domanda
@@ -1397,25 +1398,25 @@ Art. 58
 III. In caso di
 modificazione
 degli atti
-tecnici97
-
-1 Fintanto che la procedura di esame non è terminata, il richiedente
-
-può modificare gli atti tecnici.98
-2 Se l’oggetto della domanda modificata si estende oltre il contenuto
-
-degli atti depositati all’inizio, è considerato come data di deposito il
-giorno in cui sono stati depositati gli atti in cui l’invenzione rivendi-
-
+tecnici98
 93
+
 94
 95
 96
 97
 98
+99
 
 20
 
+1 Fintanto che la procedura di esame non è terminata, il richiedente
+
+può modificare gli atti tecnici.99
+
+Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Abrogato dal
+n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della
+proprietà intellettuale, con effetto dal 1° gen. 1996 (RS 172.010.31).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -1433,11 +1434,14 @@ Brevetti d'invenzione – LF
 
 232.14
 
-cata è esposta; la data di deposito iniziale perde in questo caso ogni
-effetto legale.99
-3 ...100
+2 Se l’oggetto della domanda modificata si estende oltre il contenuto
 
-Capo 2: L’esame della domanda di brevetto101
+degli atti depositati all’inizio, è considerato come data di deposito il
+giorno in cui sono stati depositati gli atti in cui l’invenzione rivendicata è esposta; la data di deposito iniziale perde in questo caso ogni
+effetto legale.100
+3 ...101
+
+Capo 2: L’esame della domanda di brevetto102
 Art. 59
 A. Oggetto
 dell’esame
@@ -1445,30 +1449,27 @@ dell’esame
 1 Se l’oggetto di una domanda di brevetto non è conforme agli articoli
 
 1, 1a e 2, o lo è soltanto in parte, l’Istituto ne informa il richiedente,
-indicando i motivi, e gli assegna un termine per rispondere.102
+indicando i motivi, e gli assegna un termine per rispondere.103
 2 Se la domanda di brevetto non soddisfà ad altre prescrizioni della
 
 presente legge o dell’ordinanza, l’Istituto assegna al richiedente un
-termine per correggerne le manchevolezze.103
-3 ...104
+termine per correggerne le manchevolezze.104
+3 ...105
 4 L’Istituto non esamina se l’invenzione è nuova né se essa risulti in
 
-modo evidente dallo stato della tecnica.105
-5 e 6 ...106
+modo evidente dallo stato della tecnica.106
+5 e 6 ...107
 
-Art. 59a107
+Art. 59a108
 B. Fine
 dell’esame
 
 1 Se le condizioni per il rilascio del brevetto sono adempiute, l’Istituto
 
 comunica al richiedente che la procedura di esame è terminata.
-2 ...108
+2 ...109
 3 L’Istituto respinge la domanda se:
 
-a.
-
-99
 100
 101
 102
@@ -1478,8 +1479,7 @@ a.
 106
 107
 108
-
-non è stata ritirata nonostante che, per i motivi indicati nell’articolo 59 capoverso 1, sia escluso il rilascio del brevetto, o
+109
 
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
@@ -1505,12 +1505,16 @@ federale della proprietà intellettuale (RS 172.010.31).
 
 Proprietà industriale
 
+a.
+
+non è stata ritirata nonostante che, per i motivi indicati nell’articolo 59 capoverso 1, sia escluso il rilascio del brevetto, o
+
 b.
 
 non sono corrette le manchevolezze indicate secondo l’articolo
 59 capoverso 2.
 
-Art. 59b109
+Art. 59b110
 C. Differimento
 del rilascio
 
@@ -1521,28 +1525,27 @@ che la procedura di esame è terminata (art. 59a cpv. 1).
 2 Un differimento oltre i sei mesi è ammesso fin quando è di interesse
 
 pubblico mantenere segreta l’invenzione. Il Consiglio federale ne stabilisce le condizioni e regola la procedura.
-Art. 59c110
+Art. 59c111
 D. ...
 
-Art. 59d 111
+Art. 59d 112
 E. Riserva
 dell’esame
-preventivo112
+preventivo113
 
 Gli articoli 59, 59a e 59b non s’applicano alle domande assoggettate
 all’esame preventivo (art. 87 e segg.).
 
 Capo 3:
 Registro dei brevetti; pubblicazioni dell’Istituto;
-comunicazione elettronica con le autorità113
+comunicazione elettronica con le autorità114
 Art. 60
 A. Registro dei
 brevetti
 
-109
 110
-
 111
+
 112
 113
 114
@@ -1550,12 +1553,10 @@ brevetti
 
 22
 
-1 L’Istituto rilascia il brevetto iscrivendolo nel registro dei brevetti.114
+1 L’Istituto rilascia il brevetto iscrivendolo nel registro dei brevetti.115
 1bis Il registro dei brevetti contiene in particolare le indicazioni
 seguenti: il numero del brevetto, i simboli della classificazione, il titolo
 dell’invenzione, la data di deposito, il nome e il domicilio del titolare
-del brevetto e, ove occorra, le indicazioni di priorità, il nome e il
-domicilio d’affari del mandatario, il nome dell’inventore.115
 
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
@@ -1569,13 +1570,13 @@ Nuovo testo giusta il n. 6 dell’all. alla L del 19 dic. 2003 sulla firma elett
 dal 1° gen. 2004 (RS 943.03).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
 
 Brevetti d'invenzione – LF
 
 232.14
 
+del brevetto e, ove occorra, le indicazioni di priorità, il nome e il
+domicilio d’affari del mandatario, il nome dell’inventore.116
 2 Esso vi iscrive inoltre tutte le modificazioni concernenti l’esistenza
 
 del brevetto o il diritto al brevetto.
@@ -1583,10 +1584,10 @@ del brevetto o il diritto al brevetto.
 
 registro, una copia integrale delle sentenze passate in giudicato riferentisi a siffatte modificazioni.
 Art. 61
-B. Pubblicazioni 1 L’Istituto pubblica:116
+B. Pubblicazioni 1 L’Istituto pubblica:117
 I. Domande di
 brevetto e
-1.117 l’iscrizione del brevetto nel registro dei brevetti con le indicabrevetti registrati
+1.118 l’iscrizione del brevetto nel registro dei brevetti con le indicabrevetti registrati
 bis
 
 zioni specificate all’articolo 60 capoverso 1 ;
@@ -1608,23 +1609,14 @@ la domanda di brevetto con le indicazioni specificate nell’articolo 99 capover
 
 2.
 
-il ritiro o il rigetto della domanda di brevetto già pubblicata.118
+il ritiro o il rigetto della domanda di brevetto già pubblicata.119
 
-3 L’Istituto designa l’organo di pubblicazione.119
+3 L’Istituto designa l’organo di pubblicazione.120
 
 Art. 62
 II. Differimento
 della
 pubblicazione
-
-Se la Confederazione ha acquistato diritti su un brevetto, la pubblicazione dell’iscrizione fatta nel registro può, a domanda del Dipartimento competente, essere differita a una data indeterminata.
-Art. 63120
-
-III. Fascicolo
-del brevetto
-a. Brevetti senza
-esame
-preventivo
 
 116
 117
@@ -1632,14 +1624,10 @@ preventivo
 119
 120
 
-1 L’Istituto fa stampare un fascicolo per ogni brevetto rilasciato senza
+Se la Confederazione ha acquistato diritti su un brevetto, la pubblicazione dell’iscrizione fatta nel registro può, a domanda del Dipartimento competente, essere differita a una data indeterminata.
 
-esame preventivo (art. 87 e segg).
-2 Il fascicolo contiene la descrizione, le rivendicazioni, l’estratto e gli
-
-eventuali disegni, come anche le indicazioni contenute nel registro
-(art. 60 cpv. 1bis).
-
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -1648,8 +1636,6 @@ Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Introdotto dal n. I della LF del 9 ott. 1998 (RU 1999 1363). Nuovo testo giusta il n. II 4
 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RS 232.12).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
 
 23
 
@@ -1657,13 +1643,27 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 
 Proprietà industriale
 
-Art. 63a121
+Art. 63121
+III. Fascicolo
+del brevetto
+a. Brevetti senza
+esame
+preventivo
+
+1 L’Istituto fa stampare un fascicolo per ogni brevetto rilasciato senza
+
 b. Brevetti
 con esame
 preventivo
 
 1 Per le domande di brevetto assoggettate all’esame preventivo (art. 87
 
+esame preventivo (art. 87 e segg).
+2 Il fascicolo contiene la descrizione, le rivendicazioni, l’estratto e gli
+
+eventuali disegni, come anche le indicazioni contenute nel registro
+(art. 60 cpv. 1bis).
+Art. 63a122
 e segg.), l’Istituto fa stampare un fascicolo per ogni domanda pubblicata e un fascicolo per ogni brevetto rilasciato.
 2 Questi
 
@@ -1680,20 +1680,37 @@ Art. 64
 C. Documento
 del brevetto
 
-1 Tostochè il fascicolo del brevetto122 è pronto per essere pubblicato,
+1 Tostochè il fascicolo del brevetto123 è pronto per essere pubblicato,
 
-l’Istituto allestisce il documento del brevetto123.
-2 Questo documento consiste nell’attestazione che le condizioni previste dalla legge per il conseguimento del brevetto sono adempiute e in
+l’Istituto allestisce il documento del brevetto124.
+2 Questo documento consiste nell’attestazione che le condizioni pre-
+
+viste dalla legge per il conseguimento del brevetto sono adempiute e in
 un esemplare del fascicolo del brevetto.
-
 Art. 65
 D. Conservazione degli atti
+
+121
 
 L’Istituto conserva gli atti del brevetto, in originale o in copia, fino
 allo spirare del termine di cinque anni a contare dalla cancellazione del
 brevetto.
-Art. 65a124
 
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+122 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+123 Nuova denominazione giusta il n. I della LF del 17 dic. 1976 (RU 1977 1997 2026;
+FF 1976 II 1). Di tale modifica è stato tenuto conto in tutto il presente testo.
+124 Testo corretto secondo il DCF del 9 gen. 1959 (RU 1959 81).
+
+24
+
+Brevetti d'invenzione – LF
+
+232.14
+
+Art. 65a125
 E. Comunicazione elettronica
 con le autorità
 
@@ -1710,23 +1727,6 @@ tronica.
 
 attraverso la procedura elettronica di richiamo; esso può esigere una
 rimunerazione per questo servizio.
-
-121
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-122 Nuova denominazione giusta il n. I della LF del 17 dic. 1976 (RU 1977 1997 2026;
-FF 1976 II 1). Di tale modifica è stato tenuto conto in tutto il presente testo.
-123 Testo corretto secondo il DCF del 9 gen. 1959 (RU 1959 81).
-124 Introdotto dal n. 6 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal
-1° gen. 2004 (RS 943.03).
-
-24
-
-Brevetti d'invenzione – LF
-
-232.14
-
 5 Le pubblicazioni dell’Istituto possono essere fatte in forma elettroni-
 
 ca; la versione elettronica è tuttavia determinante soltanto se i dati
@@ -1770,10 +1770,22 @@ B. Inversione
 dell’onere della
 prova
 
+125
+
 1 Se l’invenzione si riferisce a un procedimento di fabbricazione di un
 
 prodotto nuovo, ogni prodotto della stessa composizione si presume,
 fino a prova contraria, preparato secondo il procedimento brevettato.
+
+Introdotto dal n. 6 dell’all. alla L del 19 dic. 2003 sulla firma elettronica, in vigore dal
+1° gen. 2004 (RS 943.03).
+
+25
+
+232.14
+
+Proprietà industriale
+
 2 Il capoverso 1 è applicabile per analogia quando il procedimento di
 
 fabbricazione concerne un prodotto noto, se il titolare del brevetto
@@ -1799,14 +1811,8 @@ rivelati alla parte avversa solo per quanto siano compatibili con la
 tutela dei segreti di cui si tratta.
 Art. 69
 zazione o la distruzione dei prodotti fabbricati illecitamente o degli
-25
-
-232.14
-
-Proprietà industriale
-
 impianti, utensili e altri mezzi che hanno preponderantemente servito
-alla loro fabbricazione.125
+alla loro fabbricazione.126
 2 Il prodotto netto della vendita è destinato in primo luogo al paga-
 
 mento della multa, poi a quello delle spese d’inchiesta e giudiziarie, e
@@ -1815,7 +1821,7 @@ credito della controparte per il risarcimento del danno e per le spese
 processuali; l’eventuale eccedenza è devoluta al precedente proprietario degli oggetti venduti.
 3 Anche in caso di rigetto dell’azione o di proscioglimento, il giudice
 
-può ordinare la distruzione degli impianti, utensili e altri mezzi destinati in primo luogo alla violazione del brevetto.126
+può ordinare la distruzione degli impianti, utensili e altri mezzi destinati in primo luogo alla violazione del brevetto.127
 Art. 70
 E. Pubblicazione
 della sentenza
@@ -1826,16 +1832,31 @@ spese della parte soccombente; egli fissa le modalità e il momento
 della pubblicazione.
 2 In materia penale (art. 81 e 82), per la pubblicazione della sentenza è
 
-determinante l’articolo 61 del Codice penale svizzero127.
+determinante l’articolo 61 del Codice penale svizzero128.
 Art. 71
 F. Divieto
 di più azioni
 successive
 
+126
+
 Chi ha promosso una delle azioni previste negli articoli 72, 73, 74 o 81
 e promuove in seguito, fondandosi su un altro brevetto, una nuova
 azione contro la stessa persona per il medesimo atto o per un atto
 analogo deve sopportare le spese giudiziarie e delle parti del nuovo
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2606 2609; FF 1994 IV 923).
+127 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2606 2609; FF 1994 IV 923).
+128 RS 311.0. Ora: art. 68.
+
+26
+
+Brevetti d'invenzione – LF
+
+232.14
+
 processo, a meno che renda verosimile che non è stato in grado, senza
 sua colpa, di far valere nella procedura precedente anche quest’altro
 brevetto.
@@ -1854,21 +1875,7 @@ di fatto
 nell’articolo 66 può domandare la cessazione di tale atto o la soppressione dello stato di fatto che ne deriva.
 2 Per le domande di brevetto assoggettate all’esame preventivo (art. 87
 
-e segg.), il richiedente ha diritto all’azione dal momento della pubbli125
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2606 2609; FF 1994 IV 923).
-126 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2606 2609; FF 1994 IV 923).
-127 RS 311.0. Ora: art. 68.
-
-26
-
-Brevetti d'invenzione – LF
-
-232.14
-
-cazione della domanda di brevetto, se fornisce alla controparte garanzie adeguate; l’articolo 80 (responsabilità) è applicabile per analogia.128
+e segg.), il richiedente ha diritto all’azione dal momento della pubblicazione della domanda di brevetto, se fornisce alla controparte garanzie adeguate; l’articolo 80 (responsabilità) è applicabile per analogia.129
 Art. 73
 B. Azione per
 risarcimento di
@@ -1878,7 +1885,7 @@ danni
 
 intenzionalmente oppure per negligenza o imprudenza
 commette uno degli atti indicati nell’articolo 66 è tenuto al risarcimento dei danni conformemente alle disposizioni del Codice delle
-obbligazioni129.
+obbligazioni130.
 
 2 Se non è in grado di precisare in precedenza l’importo dei danni
 
@@ -1891,7 +1898,22 @@ che il brevetto è stato rilasciato; in questo caso il convenuto può tuttavia e
 4 Per i brevetti rilasciati dopo esame preventivo (art. 87 e segg.) può
 
 essere in ogni caso chiesto il risarcimento del danno che il convenuto
-ha causato dal momento della pubblicazione della domanda di brevetto.130
+ha causato dal momento della pubblicazione della domanda di brevetto.131
+
+129
+
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+130 RS 220
+131 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+
+27
+
+232.14
+
+Proprietà industriale
+
 Art. 74
 C. Azione di
 accertamento
@@ -1912,36 +1934,20 @@ che il convenuto ha commesso uno degli atti indicati nell’articolo 66;
 che l’attore non ha commesso nessuno degli atti indicati
 nell’articolo 66;
 
-4.131 che un determinato brevetto non può essere opposto all’attore
+4.132 che un determinato brevetto non può essere opposto all’attore
 in applicazione di una disposizione legale;
 5.
 
 che per due determinati brevetti le condizioni fissate nell’articolo 36 per la concessione di una licenza sono o non sono
 adempiute;
 
-128
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-129 RS 220
-130 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-131 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-
-27
-
-232.14
-
-Proprietà industriale
-
 6.
 
 che l’attore è l’autore dell’invenzione che è oggetto di una
 domanda di brevetto o di un determinato brevetto;
 
-7.132 che un determinato brevetto non produce più effetto perché viola il divieto di cumulare la protezione.
-Art. 75133
+7.133 che un determinato brevetto non produce più effetto perché viola il divieto di cumulare la protezione.
+Art. 75134
 D. ...
 
 Art. 76
@@ -1952,7 +1958,7 @@ cantonale unica
 
 incaricato di pronunciarsi, come istanza cantonale unica, sulle azioni
 civili previste dalla presente legge.
-2 ...134
+2 ...135
 
 Art. 77
 F. Provvedimenti 1 Al fine di assicurare l’assunzione dei mezzi di prova, di conservare lo
@@ -1962,9 +1968,26 @@ I. Condizioni
 
 concernenti la cessazione di un atto o la soppressione dello stato di
 fatto che ne risulta, l’autorità competente ordina, a richiesta della persona che ha diritto di promuovere l’azione, provvedimenti d’urgenza;
-in particolare, essa può prevedere una descrizione esatta dei procedimenti o dei prodotti che si presumono applicati o fabbricati illecitamente, come pure degl’impianti, utensili, ecc. che hanno servito alla
-loro fabbricazione, oppure il sequestro di tali oggetti.
+in particolare, essa può prevedere una descrizione esatta dei procedi-
 
+132
+
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+133 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+134 Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+135 Abrogato dal n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+28
+
+Brevetti d'invenzione – LF
+
+232.14
+
+menti o dei prodotti che si presumono applicati o fabbricati illecitamente, come pure degl’impianti, utensili, ecc. che hanno servito alla
+loro fabbricazione, oppure il sequestro di tali oggetti.
 2 Il richiedente deve rendere verosimile che la controparte ha commes-
 
 so o ha l’intenzione di commettere un atto contrario alla presente legge
@@ -1973,34 +1996,12 @@ per cui gli sovrasta un danno difficilmente riparabile, che solo provvedimenti d
 
 troparte; nei casi di pericolo nel ritardo, essa può ordinare misure
 provvisorie già in precedenza. In questo caso la controparte dev’essere
-avvertita immediatamente dopo che è stata presa la misura.135
+avvertita immediatamente dopo che è stata presa la misura.136
 4 Se accoglie la domanda, l’autorità assegna al richiedente un termine
 
 di 30 giorni al massimo per promuovere l’azione avvertendolo che la
-misura ordinata decadrà in caso di inosservanza del termine.136
-132
-133
-134
-135
-136
-
-28
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-Abrogato dal n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2606 2609; FF 1994 IV 923).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 2606 2609; FF 1994 IV 923).
-
-Brevetti d'invenzione – LF
-
-232.14
-
-Art. 78137
+misura ordinata decadrà in caso di inosservanza del termine.137
+Art. 78138
 II. ...
 
 Art. 79
@@ -2016,7 +2017,7 @@ IV. Responsabilità del richiedente
 1 Se si rivela che la domanda intesa a ottenere un provvedimento d’ur-
 
 genza non era fondata su una pretesa di diritto sostanziale il richiedente deve risarcire il danno cagionato alla controparte dal provvedimento preso; il modo e la misura del risarcimento saranno fissati dal
-giudice, conformemente all’articolo 43 del Codice delle obbligazioni 138.
+giudice, conformemente all’articolo 43 del Codice delle obbligazioni 139.
 2 L’azione per risarcimento di danni si prescrive in un anno a contare
 
 dal momento in cui i provvedimenti d’urgenza sono divenuti caduchi.
@@ -2024,36 +2025,15 @@ dal momento in cui i provvedimenti d’urgenza sono divenuti caduchi.
 
 stato accertato che non sarà promossa un’azione per risarcimento di
 danni; l’autorità può assegnare alla controparte un termine adeguato
-per promuovere l’azione e avvertirla che se non osserva il termine le
-garanzie saranno restituite al richiedente.
 
-Capo 3:
-Disposizioni speciali per la protezione di diritto penale
-Art. 81
-A. Disposizioni
-penali139
-I. Violazione
-del brevetto
+136
 
-1 Chiunque commette intenzionalmente uno degli atti previsti dall’arti-
-
-colo 66 è punito, a querela del danneggiato, con la detenzione fino a
-un anno o con la multa fino a 100 000 franchi.140
-2 Il diritto di querela si estingue decorsi sei mesi dal giorno in cui il
-
-danneggiato ha conosciuto l’autore dell’infrazione.
-
-137
-138
-139
-
-Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-RS 220
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-140 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
-(RU 1995 2879 2887; FF 1993 III 522).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2606 2609; FF 1994 IV 923).
+137 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
+(RU 1995 2606 2609; FF 1994 IV 923).
+138 Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+139 RS 220
 
 29
 
@@ -2061,6 +2041,24 @@ della LF del 13. dic. 2002 (RU 2006 3459).
 
 Proprietà industriale
 
+per promuovere l’azione e avvertirla che se non osserva il termine le
+garanzie saranno restituite al richiedente.
+
+Capo 3:
+Disposizioni speciali per la protezione di diritto penale
+Art. 81
+A. Disposizioni
+penali140
+I. Violazione
+del brevetto
+
+1 Chiunque commette intenzionalmente uno degli atti previsti dall’arti-
+
+colo 66 è punito, a querela del danneggiato, con la detenzione fino a
+un anno o con la multa fino a 100 000 franchi.141
+2 Il diritto di querela si estingue decorsi sei mesi dal giorno in cui il
+
+danneggiato ha conosciuto l’autore dell’infrazione.
 Art. 82
 1 Chiunque ha intenzionalmente posto in vendita o messo in circolaII. Indicazione
 ingannevole
@@ -2075,7 +2073,7 @@ Art. 83
 B. Disposizioni
 generali del CP
 
-Le disposizioni generali del Codice penale svizzero 141 sono applicabili
+Le disposizioni generali del Codice penale svizzero 142 sono applicabili
 per quanto la presente legge non disponga altrimenti.
 Art. 84
 
@@ -2091,6 +2089,22 @@ quella del luogo in cui fu compiuto il primo atto di istruzione.
 
 principale è parimente competente per il perseguimento e il giudizio
 dell’istigatore e del complice.
+
+140
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+141 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
+(RU 1995 2879 2887; FF 1993 III 522).
+142 RS 311.0
+
+30
+
+Brevetti d'invenzione – LF
+
+232.14
+
 Art. 85
 D. Competenza
 delle autorità
@@ -2098,7 +2112,6 @@ cantonali
 I. In generale
 
 1 Il perseguimento e il giudizio delle infrazioni incombono alle autorità
-
 cantonali.
 2 Le sentenze, le decisioni aventi carattere penale pronunciate dalle
 
@@ -2110,12 +2123,6 @@ II. Eccezione
 della nullità del
 brevetto
 
-141
-
-30
-
-RS 311.0
-
 1 Se l’incolpato solleva l’eccezione della nullità del brevetto, il giudice
 
 gli può assegnare un termine adeguato per promuovere l’azione per
@@ -2124,44 +2131,19 @@ verosimili determinate circostanze che fanno apparire fondata l’eccezione di n
 adeguato per promuovere l’azione intesa ad accertare che il brevetto
 esiste a buon diritto, avvertendolo parimente delle conseguenze della
 sua inazione.
-
-Brevetti d'invenzione – LF
-
-232.14
-
 2 Se l’azione è promossa in tempo utile, la procedura penale è sospesa
 
 finché l’azione sia stata oggetto di una decisione definitiva; nel frattempo, la prescrizione non decorre.
-3 ...142
+3 ...143
 
-Titolo quarto: Esame preventivo143
-Capo primo: Campo d’applicazione e organi144
+Titolo quarto: Esame preventivo144
+Capo primo: Campo d’applicazione e organi145
 Art. 87
 A. Campo
 d’applicazione
 dell’esame
-preventivo145
+preventivo146
 
-1 ...146
-2 Sono assoggettate all’esame preventivo le domande di brevetto presentate entro un mese dall’entrata in vigore della modificazione del
-3 febbraio 1995147 della presente legge, aventi per oggetto:148
-
-a.
-
-invenzioni concernenti prodotti ottenuti applicando procedimenti non puramente meccanici per il perfezionamento di fibre
-tessili d’ogni genere, gregge o lavorate, come pure i procedimenti stessi, per quanto le invenzioni riguardino l’industria tessile, e
-
-b.
-
-invenzioni che per i loro caratteri distintivi appartengono specificamente al campo della tecnica cronometrica.149
-
-3 e 4 ...150
-5 Il richiedente può impugnare mediante opposizione dinanzi all’esa-
-
-minatore la decisione presa da quest’ultimo di assoggettare o di non
-assoggettare la domanda all’esame preventivo.151
-
-142
 143
 144
 145
@@ -2169,8 +2151,10 @@ assoggettare la domanda all’esame preventivo.151
 147
 148
 149
-150
-151
+
+1 ...147
+2 Sono assoggettate all’esame preventivo le domande di brevetto presentate entro un mese dall’entrata in vigore della modificazione del
+3 febbraio 1995148 della presente legge, aventi per oggetto:149
 
 Abrogato dal n. 11 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -2183,11 +2167,6 @@ Abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
 RU 1995 2879
 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
 (RU 1995 2879 2887; FF 1993 III 522).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Abrogati dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
-Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 31
 
@@ -2195,43 +2174,46 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Proprietà industriale
 
-Art. 88152
+a.
+
+invenzioni concernenti prodotti ottenuti applicando procedimenti non puramente meccanici per il perfezionamento di fibre
+tessili d’ogni genere, gregge o lavorate, come pure i procedimenti stessi, per quanto le invenzioni riguardino l’industria tessile, e
+
+b.
+
+invenzioni che per i loro caratteri distintivi appartengono specificamente al campo della tecnica cronometrica.150
+
+3 e 4 ...151
+5 Il richiedente può impugnare mediante opposizione dinanzi all’esa-
+
+minatore la decisione presa da quest’ultimo di assoggettare o di non
+assoggettare la domanda all’esame preventivo.152
+Art. 88153
 B. Organi
 
 1 Per l’esecuzione dell’esame preventivo, l’Istituto comprende esami-
 
 natori e divisioni di opposizione.
-2 ...153
+2 ...154
 
 Art. 89
-C. Esaminatori154
+C. Esaminatori155
 
 1 Gli esaminatori esaminano le domande di brevetto nella misura in cui
 
 il loro contenuto è determinante; in tutti i casi in cui non vi è procedura
-di opposizione, essi statuiscono sul rilascio del brevetto.155
+di opposizione, essi statuiscono sul rilascio del brevetto.156
 2 Ogni esaminatore esercita tali funzioni come esaminatore unico; egli
 
 deve avere una formazione tecnica.
-3 ...156
+3 ...157
 
 Art. 90
 D. Divisioni
 di
-opposizione157
-
-1 Le divisioni di opposizione statuiscono sulle opposizioni; esse ema-
-
-nano la decisione relativa al rilascio del brevetto.158
-2 Esse comprendono giuristi e tecnici.
-3 Esse devono, per prendere le loro decisioni, essere composte di tre
-
-membri, compreso l’esaminatore.
-4 ...159
-
-Art. 91 a 94160
-Art. 95161
-
+opposizione158
+150
+151
 152
 153
 154
@@ -2240,11 +2222,18 @@ Art. 95161
 157
 158
 159
-160
-161
 
 32
 
+1 Le divisioni di opposizione statuiscono sulle opposizioni; esse ema-
+
+nano la decisione relativa al rilascio del brevetto.159
+
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Abrogati dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
+Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Abrogato(i) dal n. 10 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
@@ -2257,13 +2246,19 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Abrogato(i) dal n. 10 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Abrogato(i) dal n. 10 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
 
 Brevetti d'invenzione – LF
 
 232.14
+
+2 Esse comprendono giuristi e tecnici.
+3 Esse devono, per prendere le loro decisioni, essere composte di tre
+
+membri, compreso l’esaminatore.
+4 ...160
+
+Art. 91 a 94161
+Art. 95162
 
 Capo 2: Esame della domanda di brevetto
 Art. 96
@@ -2276,15 +2271,15 @@ I. In generale
 
 gli articoli 1 e 1a o è esclusa dal brevetto secondo l’articolo 2, ne
 informa il richiedente, indicando i motivi, e gli assegna un termine per
-rispondere.162
+rispondere.163
 3 Se l’esaminatore reputa che la domanda di brevetto non corrisponde
 
 ad altre prescrizioni della legge o dell’ordinanza d’esecuzione, egli
 assegna al richiedente un termine per correggerne le manchevolezze.
 4 L’esaminatore non esamina se l’invenzione è nuova anche secondo
 
-l’articolo 7a. 163
-Art. 97164
+l’articolo 7a. 164
+Art. 97165
 II. Rigetto della
 domanda
 
@@ -2301,36 +2296,24 @@ capoverso 3, o
 
 c.
 
-...165
+...166
 
-Art. 98
-B. Pubblicazione166
-I. Condizioni
-
+160
+161
 162
 163
-164
-165
-166
-167
 
-1 Se al rilascio del brevetto non sembra opporsi nessun motivo indicato
-
-nell’articolo 96 capoverso 2 e se la domanda di brevetto è anche altrimenti conforme alle prescrizioni della presente legge e dell’ordinanza,
-l’esaminatore informa il titolare che la procedura di esame è terminata.167
-
+Abrogato(i) dal n. 10 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato(i) dal n. 10 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+164 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+165 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Abrogata dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto
+166 Abrogata dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto
 federale della proprietà intellettuale (RS 172.010.31).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
 
 33
 
@@ -2338,10 +2321,18 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 
 Proprietà industriale
 
-2 ...168
-3 ...169
+Art. 98
+B. Pubblicazione167
+I. Condizioni
 
-Art. 99170
+1 Se al rilascio del brevetto non sembra opporsi nessun motivo indicato
+
+nell’articolo 96 capoverso 2 e se la domanda di brevetto è anche altrimenti conforme alle prescrizioni della presente legge e dell’ordinanza,
+l’esaminatore informa il titolare che la procedura di esame è terminata.168
+2 ...169
+3 ...170
+
+Art. 99171
 II. Forma
 
 1 La domanda di brevetto è pubblicata unitamente, in particolare, alle
@@ -2353,7 +2344,7 @@ nome e il domicilio del titolare e, ove occorra, le indicazioni di priorità, il
 
 presso l’Istituto, affinché chiunque possa prenderne visione, unitamente al rapporto sullo stato della tecnica e all’eventuale documento di
 priorità.
-Art. 100171
+Art. 100172
 III. Differimento
 
 1 A domanda del richiedente, la pubblicazione può essere differita di
@@ -2363,8 +2354,34 @@ di esame è terminata (art. 98).
 2 Un differimento oltre i sei mesi è ammesso fin quando è di interesse
 
 pubblico mantenere segreta l’invenzione. Il Consiglio federale ne stabilisce le condizioni e regola la procedura.
+
+167
+168
+169
+170
+171
+172
+
+34
+
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto
+federale della proprietà intellettuale (RS 172.010.31).
+Abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+
+Brevetti d'invenzione – LF
+
+232.14
+
 Art. 101
-C. Opposizione172
+C. Opposizione173
 
 1 Ognuno può, nei tre mesi che seguono la pubblicazione, opporsi al
 
@@ -2375,42 +2392,17 @@ può fondarsi soltanto sull’allegazione che l’invenzione non è brevettabile
 L’opposizione fondata sull’assenza di novità a causa di un diritto
 anteriore (art. 7a) può essere fatta anche se il brevetto per la domanda
 che fruisce di un deposito o di una priorità anteriore non è ancora stato
-rilasciato.173
-
-168
-169
-170
-171
-172
-173
-
-34
-
-Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto
-federale della proprietà intellettuale (RS 172.010.31).
-Abrogato dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-
-Brevetti d'invenzione – LF
-
-232.14
+rilasciato.174
 
 3 L’opposizione deve essere presentata per iscritto. Essa deve indicare
 
 in modo completo i fatti invocati e i mezzi di prova. Se la divisione di
-opposizione lo domanda, i mezzi di prova devono essere presentati.174
+opposizione lo domanda, i mezzi di prova devono essere presentati.175
 4 Se l’opposizione non soddisfà alle prescrizioni del presente articolo o
 
-dell’ordinanza, l’opponente può essere escluso dalla procedura.175
-Art. 102 e 103176
-Art. 104177
+dell’ordinanza, l’opponente può essere escluso dalla procedura.176
+Art. 102 e 103177
+Art. 104178
 D. Spese per
 l’accertamento
 dei fatti
@@ -2424,18 +2416,10 @@ Art. 105
 E. Modificazione 1 Terminata la procedura di esame (art. 98), possono essere apportate
 degli atti
 modificazioni agli atti tecnici soltanto se giustificate dalla procedura di
-tecnici178
-opposizione o di ricorso.179
-2 ...180
-3 È riservato il differimento della data di deposito della domanda, con-
-
-formemente all’articolo 58.
-Art. 106181
-F. Rimedi
-giuridici
-I. Istanza di
-ricorso
-
+tecnici179
+opposizione o di ricorso.180
+2 ...181
+173
 174
 175
 176
@@ -2445,10 +2429,10 @@ ricorso
 180
 181
 
-Le decisioni degli esaminatori e delle divisioni di opposizione sono
-impugnabili mediante ricorso dinanzi al Tribunale amministrativo
-federale.
-
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
@@ -2462,8 +2446,6 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 197
 (RU 1977 1997 2026; FF 1976 II 1).
 Abrogato dal n. 4 dell’all. alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto
 federale della proprietà intellettuale (RS 172.010.31).
-Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 35
 
@@ -2471,11 +2453,24 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Proprietà industriale
 
-Art. 106a182
+3 È riservato il differimento della data di deposito della domanda, con-
+
+formemente all’articolo 58.
+Art. 106182
+F. Rimedi
+giuridici
+I. Istanza di
+ricorso
+
+Le decisioni degli esaminatori e delle divisioni di opposizione sono
+impugnabili mediante ricorso dinanzi al Tribunale amministrativo
+federale.
+Art. 106a183
+
 II Diritto di
 ricorrere
 
-1 È legittimato a ricorrere:183
+1 È legittimato a ricorrere:184
 
 a.
 
@@ -2490,12 +2485,12 @@ colui che la decisione impugnata esclude dalla procedura
 2 L’opponente ha diritto di ricorrere soltanto nella misura in cui è stato
 
 ammesso come parte nella procedura d’opposizione.
-Art. 107 e 108184
+Art. 107 e 108185
 
 Titolo quinto:
-Domande di brevetto europeo e del brevetto europeo185
-Capo primo: Diritto applicabile186
-Art. 109187
+Domande di brevetto europeo e del brevetto europeo186
+Capo primo: Diritto applicabile187
+Art. 109188
 Campo
 d’applicazione
 della legge;
@@ -2504,17 +2499,6 @@ la Convenzione
 sul brevetto
 europeo
 
-1 Il presente titolo è applicabile alle domande di brevetto europeo ed ai
-brevetti europei che esplicano i loro effetti in Svizzera.
-2 Le altre disposizioni della presente legge sono applicabili sempre che
-
-la Convenzione del 5 ottobre 1973188 sulla concessione di brevetti
-europei (Convenzione sul brevetto europeo) e il presente titolo non
-dispongano altrimenti.
-3 Il testo della Convenzione sul brevetto europeo che vincola la Sviz-
-
-zera prevale su quello della presente legge.
-
 182
 183
 184
@@ -2522,9 +2506,18 @@ zera prevale su quello della presente legge.
 186
 187
 188
+189
 
 36
 
+1 Il presente titolo è applicabile alle domande di brevetto europeo ed ai
+brevetti europei che esplicano i loro effetti in Svizzera.
+2 Le altre disposizioni della presente legge sono applicabili sempre che
+
+la Convenzione del 5 ottobre 1973189 sulla concessione di brevetti
+
+Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. 23 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -2542,18 +2535,24 @@ Brevetti d'invenzione – LF
 
 232.14
 
+europei (Convenzione sul brevetto europeo) e il presente titolo non
+dispongano altrimenti.
+3 Il testo della Convenzione sul brevetto europeo che vincola la Sviz-
+
+zera prevale su quello della presente legge.
+
 Capo 2:
 Effetti della domanda di brevetto europeo
 e del brevetto europeo nonché modificazioni nell’esistenza del
-brevetto europeo 189
-Art. 110190
+brevetto europeo 190
+Art. 110191
 A. Principio
-I.191 Effetti
+I.192 Effetti
 
 La domanda di brevetto europeo alla quale è stata riconosciuta una
 data di deposito e il brevetto europeo esplicano in Svizzera i medesimi
 effetti di una domanda di brevetto presentata in debita forma all’Istituto e di un brevetto rilasciato da questo Istituto.
-Art. 110a192
+Art. 110a193
 
 II. Modificazioni
 nell’esistenza del
@@ -2563,7 +2562,7 @@ Una modificazione nell’esistenza del brevetto europeo mediante una
 decisione passata in giudicato in una procedura davanti all’Ufficio
 europeo dei brevetti ha gli stessi effetti di una sentenza passata in
 giudicato in una procedura in Svizzera.
-Art. 111193
+Art. 111194
 
 B. Protezione
 provvisoria
@@ -2579,26 +2578,25 @@ dente la protezione di cui all’articolo 64 della Convenzione sul brevetto euro
 danni, far valere il danno cagionato dal convenuto a partire dal
 momento in cui questi ha avuto conoscenza del contenuto della
 domanda di brevetto europeo, ma al più tardi dal giorno della pubblicazione della domanda da parte dell’Ufficio europeo dei brevetti.
-
-189
-
 190
-191
 
+191
 192
 
 193
 
+194
+
 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
-giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della
+giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione della
 Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
-Introdotto dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+Introdotto dall’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
 (RU 2007 6479 6483; FF 2005 3397).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
@@ -2610,114 +2608,10 @@ Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 197
 
 Proprietà industriale
 
-Art. 112194
-C. Riserva
-concernente
-le traduzioni
-I. Per le
-domande di
-brevetto europeo
-pubblicate
+Art. 112 a 116195
 
-Se la domanda di brevetto europeo non è pubblicata in una lingua
-ufficiale svizzera, il giorno determinante per reclamare un risarcimento
-di danni è quello in cui il richiedente:
-a.
-
-ha consegnato al convenuto una traduzione, in una lingua ufficiale svizzera, delle rivendicazioni; o
-
-b.
-
-l’ha resa accessibile al pubblico per il tramite dell’Istituto.
-
-Art. 113195
-II. Per i brevetti
-europei
-
-1 Se un brevetto europeo è pubblicato in una lingua che non è una lin-
-
-gua ufficiale svizzera, il richiedente o il titolare del brevetto deve presentare all’Istituto una traduzione del fascicolo del brevetto in una lingua ufficiale svizzera.
-2 Si reputa che il brevetto europeo non ha esplicato i suoi effetti se la
-
-traduzione del fascicolo del brevetto non è stata presentata entro tre
-mesi dalla pubblicazione:
-a.
-
-della menzione del rilascio del brevetto nel Bollettino europeo
-dei brevetti;
-
-b.
-
-della menzione della decisione concernente l’opposizione, qualora nella procedura di opposizione il brevetto sia stato mantenuto in forma modificata. 196
-
-c.197 della menzione della limitazione del brevetto nel Bollettino
-europeo dei brevetti.
-Art. 114198
-III. Rettificazione di
-traduzioni
-
-1 Il richiedente o il titolare del brevetto europeo può rettificare le tra-
-
-duzioni.
-2 La traduzione rettificata esplica i suoi effetti soltanto dopo essere
-
-stata resa accessibile al pubblico per il tramite dell’Istituto o, nel caso
-dell’articolo 112, consegnata al convenuto.
-
-194
-195
-196
-197
-
-198
-
-38
-
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
-(RU 1995 2879 2887; FF 1993 III 522).
-Introdotta dall'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
-della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
-(RU 2007 6479 6483; FF 2005 3397).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-
-Brevetti d'invenzione – LF
-
-232.14
-
-Art. 115199
-D. Lingue
-facenti fede
-I. Lingua della
-procedura
-
-Per quanto concerne l’estensione della protezione conferita dalla
-domanda di brevetto europeo o dal brevetto europeo, fa fede il testo
-nella lingua della procedura dinanzi all’Ufficio europeo dei brevetti.
-Art. 116200
-
-II. Lingua della
-traduzione;
-diritto di
-coutenza
-
-1 I terzi possono invocare, nei confronti del titolare del brevetto, la tra-
-
-duzione contemplata dalla presente legge, allorché la domanda di brevetto europeo o il brevetto europeo conferisce una protezione meno
-estesa nel testo tradotto che in quello della lingua della procedura.
-2 Se il richiedente o il titolare del brevetto ha rettificato la traduzione
-
-in modo che essa esplichi i suoi effetti, il brevetto europeo non è
-opponibile a chi, in buona fede, utilizzava in precedenza l’invenzione
-professionalmente in Svizzera o vi aveva fatto a tal scopo speciali preparativi.
-3 Questo diritto di coutenza è retto dall’articolo 35 capoverso 2.
-
-Capo 3: Amministrazione del brevetto europeo201
-Art. 117202
+Capo 3: Amministrazione del brevetto europeo196
+Art. 117197
 A. Registro
 svizzero dei
 brevetti europei
@@ -2725,93 +2619,68 @@ brevetti europei
 Tosto che il rilascio del brevetto europeo è stato menzionato nel Bollettino europeo dei brevetti, l’Istituto lo iscrive nel registro svizzero
 dei brevetti europei unitamente alle indicazioni riportate nel registro
 europeo dei brevetti.
-Art. 118203
+Art. 118198
 
 B. Pubblicazioni
 
-199
-200
-201
-202
-203
-
 L’Istituto pubblica le iscrizioni riportate nel registro svizzero dei brevetti europei.
+Art. 119
+Art. 120199
 
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
+D. Rappresentanza
+
+195
+
+196
+197
+198
+199
+
+38
+
+Il Consiglio federale può autorizzare il mandatario iscritto nel registro
+europeo dei brevetti ad agire dinanzi all’Istituto nelle procedure concernenti brevetti europei, se esiste reciprocità in materia di rappresentanza dinanzi agli organi speciali dell’Ufficio europeo dei brevetti
+(art. 143 della Convenzione sul brevetto europeo).
+
+Abrogati dall'art. 2 del DF del 16 dic. 2005 che approva l’Acc. relativo all’applicazione
+dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, con effetto dal
+1° mag. 2008 (RU 2008 1739 1740; FF 2005 3397).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Nuovo testo giusta il n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
 
-39
+Brevetti d'invenzione – LF
 
 232.14
 
-Proprietà industriale
-
-Art. 119
-Art. 120204
-D. Rappresentanza
-
-Il Consiglio federale può autorizzare il mandatario iscritto nel registro
-europeo dei brevetti ad agire dinanzi all’Istituto nelle procedure concernenti brevetti europei, se esiste reciprocità in materia di rappresentanza dinanzi agli organi speciali dell’Ufficio europeo dei brevetti
-(art. 143 della Convenzione sul brevetto europeo).
-
 Capo 4:
-Trasformazione della domanda di brevetto europeo205
-Art. 121206
+Trasformazione della domanda di brevetto europeo200
+Art. 121201
 A. Motivi della
 trasformazione
 
 1 La domanda di brevetto europeo può essere trasformata in domanda
 
 di brevetto svizzero:
-a.207 nel caso di cui all’articolo 135 capoverso 1 lettera a della Convenzione sul brevetto europeo;
+a.202 nel caso di cui all’articolo 135 capoverso 1 lettera a della Convenzione sul brevetto europeo;
 b.
 
 in caso di inosservanza del termine di cui all’articolo 14 capoverso 2 della Convenzione sul brevetto europeo, se la domanda
 iniziale è stata presentata in lingua italiana;
 
-c.208 nel caso in cui l’Ufficio europeo dei brevetti abbia constatato
+c.203 nel caso in cui l’Ufficio europeo dei brevetti abbia constatato
 che la domanda non soddisfa alle esigenze dell’articolo 54
 capoverso 3 della Convenzione sul brevetto europeo e che, per
 questo motivo, è stata respinta o ritirata con effetto per la Svizzera.
 2 La trasformazione in domanda di brevetto svizzero è pure ammissi-
 
 bile se il brevetto europeo è revocato per il motivo indicato nel capoverso 1 lettera c.
-
-204
-205
-206
-207
-
-208
-
-40
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
-della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
-(RU 2007 6476 6483).
-Nuovo testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
-della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
-(RU 2007 6476 6483).
-
-Brevetti d'invenzione – LF
-
-232.14
-
-Art. 122209
+Art. 122204
 B. Effetti
 giuridici
 
@@ -2824,13 +2693,40 @@ depositata alla data di deposito della domanda di brevetto europeo.
 che sono stati presentati all’Ufficio europeo dei brevetti sono considerati presentati alla stessa data all’Istituto.
 3 Sono riservati i diritti acquisiti con la domanda di brevetto europeo.
 
-Art. 123210
+200
+201
+202
+
+203
+
+204
+
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
+(RU 2007 6476 6483).
+Nuovo testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
+(RU 2007 6476 6483).
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+
+39
+
+232.14
+
+Proprietà industriale
+
+Art. 123205
 C. Traduzione
 
 Se la lingua nella quale è redatto il testo iniziale della domanda di brevetto europeo non è una lingua ufficiale svizzera, l’Istituto assegna al
 richiedente un termine per presentarne una traduzione in una lingua
 ufficiale svizzera.
-Art. 124211
+Art. 124206
 
 D. Riserva a
 favore della
@@ -2850,42 +2746,19 @@ estendere il campo di protezione.
 
 Capo 5:
 Disposizioni concernenti la protezione di diritto civile
-e di diritto penale212
-Art. 125213
+e di diritto penale207
+Art. 125208
 A. Divieto di
 cumulare
 la protezione
 I. Preminenza
 del brevetto
 europeo
-209
-210
-211
-212
-213
 
 1 Nella misura in cui, per la medesima invenzione, un brevetto svizze-
 
 ro e un brevetto europeo esplicante i suoi effetti in Svizzera siano stati
 rilasciati al medesimo inventore o al suo avente causa con la medesima
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-
-41
-
-232.14
-
-Proprietà industriale
-
 data di deposito o di priorità, il brevetto svizzero non produce più
 effetto dalla data in cui:
 a.
@@ -2900,7 +2773,24 @@ mantenimento in vigore del brevetto europeo.
 
 2 L’articolo 27 è applicabile per analogia.
 
-Art. 126214
+205
+
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+206 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+207 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+208 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+
+40
+
+Brevetti d'invenzione – LF
+
+232.14
+
+Art. 126209
 II. Preminenza
 del brevetto
 derivato dalla
@@ -2916,7 +2806,7 @@ non produce più effetti dalla data in cui è stato rilasciato il brevetto
 derivato dalla domanda di brevetto europeo trasformata.
 2 L’articolo 27 è applicabile per analogia.
 
-Art. 127215
+Art. 127210
 B. Norme di
 procedura
 I. Limitazione
@@ -2927,14 +2817,12 @@ La richiesta concernente una rinuncia parziale al brevetto europeo non
 è ricevibile fintanto che un’opposizione a questo brevetto possa essere
 proposta all’Ufficio europeo dei brevetti o questo non abbia ancora
 statuito definitivamente sull’opposizione.
-Art. 128216
+Art. 128211
 
 II. Sospensione
 della procedura
 a. Procedura
 civile
-
-214
 
 Il giudice può sospendere la procedura, segnatamente la sentenza, se:
 a.
@@ -2947,49 +2835,54 @@ la validità del brevetto europeo è contestata e una delle parti
 prova che un’opposizione a questo brevetto possa essere ancora proposta all’Ufficio europeo dei brevetti o questo non abbia
 ancora statuito definitivamente sull’opposizione;
 
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
-215 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
-giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
-della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
-(RU 2007 6479 6483; FF 2005 3397).
-216 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997 2026; FF 1976 II 1). Nuovo
-testo giusta l'art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
-della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
-(RU 2007 6479 6483; FF 2005 3397).
-
-42
-
-Brevetti d'invenzione – LF
-
 c.
-
-232.14
 
 l’Ufficio europeo dei brevetti non ha ancora statuito definitivamente sulla richiesta di revisione di una decisione in virtù
 dell’articolo 112a della Convenzione sul brevetto europeo.
 
-Art. 129217
+Art. 129212
 b. Procedura
 penale
 
 1 Se, nel caso di cui all’articolo 86, l’incolpato solleva l’eccezione
 della nullità del brevetto europeo, il giudice, nella misura in cui contro
 questo brevetto possa ancora essere proposta opposizione all’Ufficio
+
+209
+
+Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+210 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
+giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
+(RU 2007 6479 6483; FF 2005 3397).
+211 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997 2026; FF 1976 II 1). Nuovo
+testo giusta l’art. 2 del DF del 16 dic. 2005 che approva l’Atto di revisione
+della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal 13 dic. 2007
+(RU 2007 6479 6483; FF 2005 3397).
+212 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
+(RU 1977 1997 2026; FF 1976 II 1).
+
+41
+
+232.14
+
+Proprietà industriale
+
 europeo dei brevetti oppure sia ancora possibile un intervento nella
 procedura di opposizione, può assegnare un congruo termine per proporre opposizione o per intervenire nella procedura d’opposizione.
 2 L’articolo 86 capoverso 2 è applicabile per analogia.
 
-Capo 6: Rogatorie dell’Ufficio europeo dei brevetti218
-Art. 130219
+Capo 6: Rogatorie dell’Ufficio europeo dei brevetti213
+Art. 130214
 Ufficio di
 trasmissione
 
 L’Istituto riceve le rogatorie dell’Ufficio europeo dei brevetti e le trasmette all’autorità competente.
 
-Titolo sesto: Domande internazionali di brevetto220
-Capo primo: Diritto applicabile221
-Art. 131222
+Titolo sesto: Domande internazionali di brevetto215
+Capo primo: Diritto applicabile216
+Art. 131217
 Campo
 d’applicazione
 della legge;
@@ -2997,22 +2890,27 @@ rapporti con il
 Trattato di
 cooperazione
 
+1 Il presente titolo si applica alle domande internazionali di brevetto ai
+
+sensi del Trattato del 19 giugno 1970218 di cooperazione in materia di
+brevetti (Trattato di cooperazione), per le quali l’Istituto funge da ufficio ricevente, ufficio designato o ufficio eletto.219
+2 Le altre disposizioni della presente legge sono applicabili sempre che il
+
+Trattato di cooperazione e il presente titolo non dispongano altrimenti.
+3 Il testo del Trattato di cooperazione che vincola la Svizzera prevale
+
+su quello della presente legge.
+
+213
+214
+215
+216
 217
 218
 219
-220
-221
-222
-223
-224
 
-1 Il presente titolo si applica alle domande internazionali di brevetto ai
+42
 
-sensi del Trattato del 19 giugno 1970223 di cooperazione in materia di
-brevetti (Trattato di cooperazione), per le quali l’Istituto funge da ufficio ricevente, ufficio designato o ufficio eletto.224
-
-Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
-(RU 1977 1997 2026; FF 1976 II 1).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
@@ -3027,21 +2925,12 @@ RS 0.232.141.1
 Nuovo testo giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
 (RU 1995 2879 2887; FF 1993 III 522).
 
-43
+Brevetti d'invenzione – LF
 
 232.14
 
-Proprietà industriale
-
-2 Le altre disposizioni della presente legge sono applicabili sempre che il
-
-Trattato di cooperazione e il presente titolo non dispongano altrimenti.
-3 Il testo del Trattato di cooperazione che vincola la Svizzera prevale
-
-su quello della presente legge.
-
-Capo 2: Domande depositate in Svizzera225
-Art. 132226
+Capo 2: Domande depositate in Svizzera220
+Art. 132221
 A. Ufficio
 ricevente
 
@@ -3049,35 +2938,33 @@ L’Istituto funge da ufficio ricevente ai sensi dell’articolo 2 del Trattato
 di cooperazione per le domande internazionali provenienti da attinenti
 svizzeri o da persone che hanno la loro sede sociale o il loro domicilio
 in Svizzera.
-Art. 133227
+Art. 133222
 
 B. Procedura
 
 1 Il Trattato di cooperazione e, a titolo complementare, la presente
 
 legge sono applicabili alla procedura dinanzi all’Istituto, che funge da
-ufficio ricevente.228
+ufficio ricevente.223
 2 Per la domanda internazionale si deve pagare, oltre alle tasse prescritte dal
 
 Trattato di cooperazione, una tassa di trasmissione riscossa dall’Istituto.
 3 L’articolo 13 non è applicabile.
 
 Capo 3:
-Domande che designano la Svizzera; ufficio eletto229
-Art. 134230
+Domande che designano la Svizzera; ufficio eletto224
+Art. 134225
 A. Ufficio
 designato e
 ufficio eletto
 
+220
+221
+222
+223
+224
+
 225
-226
-227
-228
-229
-
-230
-
-44
 
 L’Istituto funge da ufficio designato e ufficio eletto ai sensi dell’articolo 2 del Trattato di cooperazione per le domande internazionali con
 le quali la protezione delle invenzioni viene richiesta in Svizzera e che
@@ -3098,36 +2985,39 @@ Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuov
 giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879 2887;
 FF 1993 III 522).
 
-Brevetti d'invenzione – LF
+43
 
 232.14
 
-Art. 135231
+Proprietà industriale
+
+Art. 135226
 B. Effetti della
 domanda internazionale
 I. Principio
 
 La domanda internazionale per la quale l’Istituto funge da ufficio designato esplica in Svizzera, se una data di deposito le è stata riconosciuta, i medesimi effetti di una domanda di brevetto svizzero presentata nella debita forma presso questo ufficio.
-Art. 136 232
+Art. 136 227
 
 II. Diritto
 di priorità
 
 Il diritto di priorità secondo l’articolo 17 può essere rivendicato per
 una domanda internazionale anche se la prima domanda è stata depositata in Svizzera o soltanto per la Svizzera.
-Art. 137233
+Art. 137228
 
 III. Protezione
 provvisoria
 
 Gli articoli 111 e 112 della presente legge sono applicabili per analogia alle domande internazionali pubblicate secondo l’articolo 21 del
 Trattato di cooperazione, per le quali l’Istituto funge da ufficio designato.
-Art. 138234
-1 Il richiedente, entro 20 mesi a decorrere dalla data di deposito o di
+Art. 138229
 
 C. Condizioni di
 forma; tassa
 annuale
+
+1 Il richiedente, entro 20 mesi a decorrere dalla data di deposito o di
 
 priorità, è tenuto nei confronti dell’Istituto a:
 a.
@@ -3151,25 +3041,25 @@ tal caso la terza tassa annuale scade l’ultimo giorno del mese in cui il
 termine spira, purché tale giorno sia posteriore alla data designata
 nell’articolo 42 capoversi 1 e 2.
 
-231
+226
 
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu 1978
 (RU 1977 1997 2026, 1978 550; FF 1976 II 1).
-232 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu 1978
+227 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu 1978
 (RU 1977 1997 2026, 1978 550; FF 1976 II 1).
-233 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu 1978
+228 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu 1978
 (RU 1977 1997 2026, 1978 550; FF 1976 II 1).
-234 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
+229 Introdotto dal n. I della LF del 17 dic. 1976 (RU 1977 1997; FF 1976 II 1). Nuovo testo
 giusta il n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995 (RU 1995 2879 2887;
 FF 1993 III 522).
 
-45
+44
+
+Brevetti d'invenzione – LF
 
 232.14
 
-Proprietà industriale
-
-Art. 139235
+Art. 139230
 D. Rapporto
 di ricerca
 
@@ -3184,7 +3074,7 @@ essere pagata per la redazione di un rapporto complementare sullo
 stato della tecnica; la tassa è rimborsata o condonata, alle condizioni
 prescritte nell’ordinanza, qualora il richiedente abbia presentato in
 tempo utile un tale rapporto.
-Art. 140236
+Art. 140231
 E. Divieto di
 cumulare la
 protezione
@@ -3200,10 +3090,10 @@ quanto se la priorità della domanda internazionale è rivendicata per il
 brevetto derivato dalla domanda nazionale.
 2 L’articolo 27 è applicabile per analogia.
 
-Titolo settimo:237 Certificati protettivi complementari238
+Titolo settimo:232 Certificati protettivi complementari233
 Capo primo:
-Certificati protettivi complementari per medicinali239
-Art. 140a240
+Certificati protettivi complementari per medicinali234
+Art. 140a235
 A. Principio
 
 1 L’Istituto rilascia, su richiesta, certificati protettivi complementari
@@ -3213,14 +3103,12 @@ di un medicinale.
 2 Nel presente capitolo, si intendono per prodotti i principi attivi o le
 
 composizioni di principi attivi.
+230
+231
+232
+233
+234
 235
-236
-237
-238
-239
-240
-
-46
 
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° giu. 1978
 (RU 1977 1997 2026, 1978 550; FF 1976 II 1).
@@ -3235,9 +3123,11 @@ Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
 
-Brevetti d'invenzione – LF
+45
 
 232.14
+
+Proprietà industriale
 
 Art. 140b
 B. Condizioni
@@ -3260,10 +3150,10 @@ Art. 140c
 C. Diritto
 
 1 Il diritto al certificato appartiene al titolare del brevetto.
-2 Il certificato è rilasciato una volta sola per ogni prodotto.241
+2 Il certificato è rilasciato una volta sola per ogni prodotto.236
 3 Tuttavia, se più titolari di brevetti differenti riguardanti lo stesso pro-
 
-dotto inoltrano una domanda e un certificato non è ancora stato rilasciato, ogni titolare può ottenere il certificato.242
+dotto inoltrano una domanda e un certificato non è ancora stato rilasciato, ogni titolare può ottenere il certificato.237
 Art. 140d
 D. Oggetto della
 protezione ed
@@ -3291,18 +3181,18 @@ Svizzera, ridotto di cinque anni.
 Spazio economico europeo (SEE) costituisce la prima autorizzazione
 giusta il capoverso 1, se essa è anteriore a quella accordata in Svizzera.
 
-241
+236
 
 Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
-242 Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
+237 Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
 
-47
+46
+
+Brevetti d'invenzione – LF
 
 232.14
-
-Proprietà industriale
 
 Art. 140f
 F. Termine per il
@@ -3380,18 +3270,18 @@ sospensione non interrompe la durata del certificato.
 che accorda l’autorizzazione comunica all’Istituto la
 revoca o la sospensione dell’autorizzazione.
 
-48
-
-Brevetti d'invenzione – LF
+47
 
 232.14
+
+Proprietà industriale
 
 Art. 140k
 K. Nullità
 
 1 Il certificato è nullo se:
 
-a.243 è stato rilasciato in violazione delle disposizioni degli articoli
+a.238 è stato rilasciato in violazione delle disposizioni degli articoli
 140b, 140c capoverso 2, 146 capoverso 1 o 147 capoverso 1;
 b.
 
@@ -3435,7 +3325,7 @@ Le disposizioni dei titoli primo, secondo, terzo e quinto della presente
 legge si applicano per analogia, nella misura in cui le disposizioni
 relative ai certificati non prevedano altrimenti.
 
-Capo 2:244
+Capo 2:239
 Certificati protettivi complementari per prodotti
 fitosanitari
 Art. 140n
@@ -3445,21 +3335,21 @@ Art. 140n
 di un prodotto fitosanitario.
 2 Gli articoli 140a capoverso 2–140m sono applicabili per analogia.
 
-243
+238
 
 Nuovo testo giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
-244 Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
+239 Introdotto dal n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999
 (RU 1999 1363 1366; FF 1998 1187).
 
-49
+48
+
+Brevetti d'invenzione – LF
 
 232.14
 
-Proprietà industriale
-
-Titolo finale: Disposizioni finali e transitorie245
-Art. 141246
+Titolo finale: Disposizioni finali e transitorie240
+Art. 141241
 A. Misure
 d’esecuzione
 
@@ -3468,8 +3358,8 @@ presente legge.
 2 In particolare, esso può disciplinare l’istituzione degli esaminatori e
 
 delle divisioni di opposizione, la loro sfera d’attività e la procedura,
-come anche i termini e le tasse.247
-Art. 142248
+come anche i termini e le tasse.242
+Art. 142243
 B. Passaggio
 dal vecchio al
 nuovo diritto
@@ -3501,7 +3391,7 @@ della presente legge.
 
 addizionale dura al massimo fino allo spirare di 20 anni a decorrere
 dalla data di deposito del primo brevetto principale.
-Art. 143249
+Art. 143244
 II. Domande di
 brevetto
 a. Principio ed
@@ -3513,13 +3403,11 @@ della presente legge sono rette, a decorrere da questa data, dal nuovo
 diritto.
 2 Tuttavia, continuano ad essere rette dal diritto previgente:
 
-245
-246
-247
-248
-249
-
-50
+240
+241
+242
+243
+244
 
 a.
 
@@ -3540,9 +3428,11 @@ Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 Introdotto dal n. I della LF del 17 dic. 1976, in vigore dal 1° gen. 1978
 (RU 1977 1997 2026; FF 1976 II 1).
 
-Brevetti d'invenzione – LF
+49
 
 232.14
+
+Proprietà industriale
 
 c.
 
@@ -3560,9 +3450,9 @@ la tassa di esame.
 4 Il diritto di priorità giusta l’articolo 17 capoverso 1ter può essere
 
 rivendicato anche qualora, al momento dell’entrata in vigore della
-modificazione del 3 febbraio 1995250 della presente legge, la prima
-domanda di brevetto non sia più pendente.251
-Art. 144252
+modificazione del 3 febbraio 1995245 della presente legge, la prima
+domanda di brevetto non sia più pendente.246
+Art. 144247
 b. Invenzioni
 precedentemente
 escluse
@@ -3577,12 +3467,12 @@ al giorno di detta entrata in vigore.
 2 Tuttavia, la data di deposito o di priorità iniziale continua a essere
 
 determinante per fissare la precedenza ai sensi dell’articolo 7a.
-Art. 145253
+Art. 145248
 III. Responsabilità civile
 
 La responsabilità civile è regolata dalle disposizioni in vigore al
 momento in cui l’atto è stato compiuto.
-Art. 146254
+Art. 146249
 
 1 Un certificato protettivo complementare può essere rilasciato per
 C. Certificati
@@ -3590,20 +3480,22 @@ protettivi
 ogni prodotto protetto da un brevetto al momento dell’entrata in vigore
 complementari
 per prodotti
-della modifica della presente legge del 9 ottobre 1998255 e per il quale
+della modifica della presente legge del 9 ottobre 1998250 e per il quale
 fitosanitari
 I. Autorizzazione l’autorizzazione di immissione in commercio conformemente all’arprima
 ticolo 140b è stata accordata dopo il 1° gennaio 1985.
 dell’entrata in
 vigore
 
-250
-251
-252
-253
-254
+245
+246
+247
+248
+249
 
-255
+250
+
+50
 
 RU 1995 2879
 Introdotto dal n. I della LF del 3 feb. 1995, in vigore dal 1° set. 1995
@@ -3617,23 +3509,21 @@ giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 13
 FF 1998 1187).
 RU 1999 1363
 
-51
+Brevetti d'invenzione – LF
 
 232.14
-
-Proprietà industriale
 
 2 La richiesta di rilascio del certificato deve essere inoltrata entro sei
 
 mesi dall’entrata in vigore della modifica della presente legge del 9 ottobre 1998. In caso d’inosservanza del termine, l’Istituto dichiara irricevibile la richiesta.
-Art. 147256
+Art. 147251
 II. Brevetti
 estinti
 
 1 Certificati sono rilasciati anche in base a brevetti che si sono estinti,
 
 allo scadere della durata massima, tra l’8 febbraio 1997 e l’entrata in
-vigore della modifica della presente legge del 9 ottobre 1998257.
+vigore della modifica della presente legge del 9 ottobre 1998252.
 2 La durata di protezione del certificato è calcolata giusta l’articolo
 
 140e; essa è efficace tuttavia soltanto a partire dalla pubblicazione
@@ -3645,17 +3535,62 @@ d’inosservanza del termine, l’Istituto dichiara irricevibile la richiesta.
 4 L’articolo 48 capoversi 1, 2 e 4 si applica per analogia al periodo
 
 compreso tra l’estinzione del brevetto e la pubblicazione della richiesta.
-Data dell’entrata in vigore: 1° gennaio 1956258
-Art. 89 cpv. 2, 90 cpv. 2 e 3, 91 cpv. 2 e 3, 96 cpv. 1 e 3, 101 cpv. 1,
-105 cpv. 3: 1° ottobre 1959259
+Art. 148253
+D. Disposizione
+transitoria
+relativa alla
+modifica della
+presente legge
+del 16 dicembre
+2005
 
-256
+1 Per i brevetti europei che non sono pubblicati in una lingua ufficiale
+
+svizzera non è necessario presentare una traduzione del fascicolo del
+brevetto giusta l’articolo 113 capoverso 1254, se la pubblicazione della
+menzione del rilascio del brevetto nel Bollettino europeo dei brevetti
+o, nel caso di mantenimento del brevetto in forma modificata, la pubblicazione della menzione della decisione su un’opposizione ha luogo
+prima che siano trascorsi tre mesi dall’entrata in vigore della modifica
+della presente legge del 16 dicembre 2005.
+
+251
 
 Introdotto dal n. I della LF del 3 feb. 1995 (RU 1995 2879; FF 1993 III 522). Nuovo testo
 giusta il n. I della LF del 9 ott. 1998, in vigore dal 1° mag. 1999 (RU 1999 1363 1366; FF
 1998 1187).
-257 RU 1999 1363; FF 1998 1187
-258 DCF del 18 ott. 1955 (RU 1955 936).
-259 DCF dell’8 set. 1959 (RU 1959 879).
+252 RU 1999 1363; FF 1998 1187
+253 Introdotto dall'art. 2 del DF del 16 dic. 20005 che approva l’Acc. relativo all’applicazione
+dell’art. 65 della Conv. sul brevetto europeo e modifica la L sui brevetti, in vigore dal
+1° mag. 2007 (RU 2007 1739 1740; FF 2005 3397).
+254 RU 1977 1997
+
+51
+
+232.14
+
+Proprietà industriale
+
+2 Anche dopo l’entrata in vigore della modifica della presente legge
+
+del 16 dicembre 2005, gli articoli 114255 e 116256 sono applicabili alle
+traduzioni che devono essere consegnate al convenuto conformemente
+all’articolo 112257 o rese accessibili al pubblico per il tramite dell’Istituto o presentate all’Istituto conformemente all’articolo 113258.
+Data dell’entrata in vigore: 1° gennaio 1956259
+Art. 89 cpv. 2, 90 cpv. 2 e 3, 91 cpv. 2 e 3, 96 cpv. 1 e 3, 101 cpv. 1,
+105 cpv. 3: 1° ottobre 1959260
+
+255
+256
+257
+258
+259
+260
 
 52
+
+RU 1977 1997, 1999 1363
+RU 1977 1997
+RU 1977 1997, 1999 1363
+RU 1977 1997, 1995 2879, 2007 6479
+DCF del 18 ott. 1955 (RU 1955 936).
+DCF dell’8 set. 1959 (RU 1959 879).
