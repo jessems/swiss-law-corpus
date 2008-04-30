@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/129930/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/129940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -1205,9 +1205,11 @@ Kindergarten, Volksschule und
 Beratung, insbesondere von
 Veranstaltungen, Kursen und
 neuen Publikationen der
-Erziehungsberatung und der
-Berufs-, Studien- und
-Laufbahnberatung
+Erziehungsberatung [Fassung vom
+
+1*
+
+5. 3. 2008]
 
 8.18
 
@@ -1221,6 +1223,22 @@ Pädagogischen Hochschule Bern
 Voranmeldung und
 Immatrikulation an der Berner
 Fachhochschule
+
+1
+
+8.20
+
+Bekanntmachungen des
+Mittelschul- und
+Berufsbildungsamtes,
+insbesondere von
+Veranstaltungen, Kursen und
+neuen Publikationen der Berufs-,
+Studien- und Laufbahnberatung
+
+1*
+
+[Eingefügt am 5. 3. 2008]
 
 9.
 
@@ -1270,10 +1288,6 @@ Bekanntmachungen betreffend
 2
 Zurückschneiden von Hecken und
 Sträuchern
-
-1*
-
-1
 
 9.7
 
@@ -1388,6 +1402,8 @@ Einladungen zu
 Informationsveranstaltungen (nur
 für die betreffenden Gebiete)
 
+2*
+
 1*
 
 9.24
@@ -1410,8 +1426,6 @@ Aufrufe an die Ersteller und
 Eigentümer von Tankanlagen zur
 Lagerung von
 wassergefährdender Flüssigkeiten
-
-2*
 
 9.27
 
@@ -1445,3 +1459,5 @@ BAG 03–97, in Kraft am 1. 1. 2004
 BAG 04–86, in Kraft am 1. 1. 2005
 20.9.2006 V
 BAG 06–103, in Kraft am 1. 11. 2006
+5.3.2008 V
+über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 08–32 (II.), in Kraft am 1. 5. 2008
