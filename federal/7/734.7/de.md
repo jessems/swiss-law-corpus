@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080401-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 734.7
 
 (Stromversorgungsgesetz, StromVG)
-vom 23. März 2007 (Stand am 1. April 2008)
+vom 23. März 2007 (Stand am 1. Mai 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung1,
@@ -946,20 +946,19 @@ Referendum und Inkrafttreten
 
 dieses Gesetzes durch einen dem fakultativen Referendum unterstehenden Bundesbeschluss in Kraft gesetzt. Im gleichen Bundesbeschluss werden die Artikel 6, 13
 Absatz 3 Buchstabe a und 29 Absatz 1 Buchstabe a aufgehoben.
-Datum des Inkrafttretens: 1. Januar 20087
+Datum des Inkrafttretens:7 1. Januar 2008
 Art. 21 und 22: 15. Juli 2007
-Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 20088
+Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008
 Anhang Ziff. 2 (Art. 7a Abs. 2 und 3): 1. Mai 2008
 Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
 Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
 
 6
 7
-8
 
 SR 711
-V vom 28. Nov. 2007 (AS 2007 6827, 2008 45)
-V vom 14. März 2008 (AS 2008 775)
+V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008
+775)
 
 15
 
@@ -973,11 +972,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Mehrwertsteuergesetz vom 2. September 19999
+1. Mehrwertsteuergesetz vom 2. September 19998
 Art. 27
 …
 
-2. Energiegesetz vom 26. Juni 199810
+2. Energiegesetz vom 26. Juni 19989
 Art. 1 Abs. 3–5
 3 Die durchschnittliche Jahreserzeugung von Elektrizität aus erneuerbaren Energien
 
@@ -1005,8 +1004,8 @@ Versorgungssicherheit
 
 nicht genügend gesichert ist, schaffen Bund und Kantone im Rahmen ihrer Zuständigkeiten zeitgerecht die Voraussetzungen, dass möglichst im Inland Produktionskapazitäten bereitgestellt werden können. Sie stellen sicher, dass:
 a.
+8
 9
-10
 
 16
 
@@ -1046,80 +1045,8 @@ Energie. Der Bundesrat regelt die Einzelheiten.
 3 Die Netzbetreiber liefern die Energie den Produzenten zu Bezugspreisen, die sie
 
 von den übrigen Abnehmern verlangen.
-Art. 7a
-
-Anschlussbedingungen für Elektrizität aus erneuerbaren Energien,
-wettbewerbliche Ausschreibungen für Effizienzmassnahmen
-
-1 Netzbetreiber sind verpflichtet, in ihrem Netzgebiet die gesamte Elektrizität, die
-
-aus Neuanlagen durch die Nutzung von Sonnenenergie, Geothermie, Windenergie,
-Wasserkraft bis zu 10 MW, sowie Biomasse und Abfällen aus Biomasse gewonnen
-wird, in einer für das Netz geeigneten Form abzunehmen und zu vergüten, sofern
-diese Neuanlagen sich am betreffenden Standort eignen. Als Neuanlagen gelten
-Anlagen, die nach dem 1. Januar 2006 in Betrieb genommen, erheblich erweitert
-oder erneuert werden.
-2 Die Vergütung richtet sich nach den im Erstellungsjahr geltenden Gestehungskos-
-
-ten von Referenzanlagen, die der jeweils effizientesten Technologie entsprechen.
-Die langfristige Wirtschaftlichkeit der Technologie ist Voraussetzung. Der Bundesrat regelt die Einzelheiten, insbesondere die:
-a.
-
-Gestehungskosten je Erzeugungstechnologie, Kategorie und Leistungsklasse;
-
-b.
-
-jährliche Absenkung der Vergütung;
-
-c.
-
-Dauer der kostendeckenden Vergütung unter Berücksichtigung der Amortisation;
-
-d.
-
-periodischen Zubaumengen für die Photovoltaik, indem der Kostenentwicklung Rechnung getragen wird;
-
-e.
-
-Definition des in der Vergütung enthaltenen ökologischen Mehrwerts und
-die Anforderungen an dessen Handelbarkeit.
-
-17
-
-734.7
-
-Energie
-
-3 Der Bundesrat kann wettbewerbliche Ausschreibungen für Effizienzmassnahmen
-
-regeln, insbesondere für den rationellen und sparsamen Umgang mit Elektrizität in
-Gebäuden und Unternehmen.
-4 Von der Summe der Zuschläge nach Artikel 15b Absatz 4 dürfen höchstens bean-
-
-spruchen:
-a.
-
-die Wasserkraft: 50 Prozent;
-
-b.
-
-die Photovoltaik:
-1. solange die ungedeckten Kosten 50 Rp./kWh übersteigen: 5 Prozent,
-2. solange die ungedeckten Kosten zwischen 40 und 50 Rp./kWh betragen: 10 Prozent,
-3. solange die ungedeckten Kosten zwischen 30 und 40 Rp./kWh betragen: 20 Prozent;
-
-c.
-
-alle anderen Technologien sowie die Photovoltaik, wenn die ungedeckten
-Kosten weniger als 30 Rp./kWh betragen: je 30 Prozent;
-
-d.
-
-die Kosten für wettbewerbliche Ausschreibungen nach Absatz 3: 5 Prozent.
-
-5 Die Netzbetreiber liefern den Produzenten die Energie zu Bezugspreisen, die sie
-
-von den übrigen Abnehmern verlangen.
+Art. 7a10
+...
 Art. 7b
 
 Lieferung von Elektrizität aus erneuerbaren Energien
@@ -1142,7 +1069,7 @@ werden können, kann der Bundesrat den Elektrizitätsversorgungsunternehmen
 frühestens für das Jahr 2016 verpflichtende Vorgaben für die Lieferung von Elektrizität aus erneuerbaren Energien machen. Der Bundesrat regelt die Einzelheiten,
 insbesondere:
 
-18
+10
 
 a.
 
@@ -1152,6 +1079,14 @@ b.
 
 die Anforderungen an die Ausgabe und den Handel von Zertifikaten;
 
+Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+17
+
+734.7
+
+Energie
+
 c.
 
 die Bezeichnung der für die Ausgabe und den Handel der Zertifikate zuständigen Stellen;
@@ -1159,10 +1094,6 @@ die Bezeichnung der für die Ausgabe und den Handel der Zertifikate zuständigen
 d.
 
 die Ersatzzahlungen, wenn die Zubaumengen nicht erreicht oder die Zertifikate nicht erbracht werden können.
-
-Stromversorgungsgesetz
-
-734.7
 
 Art. 8 Abs. 1 Einleitungssatz und 311
 ...
@@ -1224,21 +1155,21 @@ der Verluste aus Bürgschaften nach Artikel 15a Absatz 1.
 2 Die Netzgesellschaft kann den Zuschlag auf die Betreiber der unterliegenden Netze
 
 überwälzen. Diese können den Zuschlag auf die Endverbraucher überwälzen.
+11
+
+18
+
+Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Stromversorgungsgesetz
+
+734.7
+
 3 Der Zuschlag darf für Endverbraucher, deren Elektrizitätskosten mehr als 10 Pro-
 
 zent der Bruttowertschöpfung ausmachen, höchstens 3 Prozent der Elektrizitätskosten betragen. Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die
 durch den Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden,
 einen Maximalsatz vorsehen.
-11
-
-Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-19
-
-734.7
-
-Energie
-
 4 Die Summe der Zuschläge darf 0,6 Rappen pro kWh auf dem Endverbrauch pro
 
 Jahr nicht überschreiten; davon sind mindestens 0,5 Rappen für die Einspeisevergütung nach Artikel 7a reserviert. Die Summe der laufenden Bürgschaften und der auf
@@ -1265,20 +1196,18 @@ zes und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie den
 Stand zur Erreichung der in Artikel 1 genannten Ziele. Zeichnet sich ab, dass die
 Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.
 Art. 25 Abs. 1bis
-1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energie-
-
-erzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
+1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
 und 28a) beurteilt die Elektrizitätskommission.
 
 12
 
-20
-
 SR 172.010
 
-Stromversorgungsgesetz
+19
 
 734.7
+
+Energie
 
 8. Kapitel: Schlussbestimmungen
 Art. 28a
@@ -1312,10 +1241,12 @@ Art. 55
 13
 14
 
-AS 1999 197
-SR 734.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+20
 
-21
+AS 1999 197
+SR 734.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Stromversorgungsgesetz
 
 734.7
 
@@ -1327,8 +1258,12 @@ Art. 2a
 
 15
 
-22
+SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-SR 954.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+21
+
+734.7
+
+22
 
 Energie
