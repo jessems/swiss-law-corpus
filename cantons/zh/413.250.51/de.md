@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "413.250.51"
 title: "Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/131231/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/131235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23336"
 format: "pdf"
 ---
 
-Pilotklassen der Informatikmittelschulen (IMS)
+Aufnahmereglement Informatikmittelschulen (IMS)
 
 413.250.51
 
@@ -20,20 +20,12 @@ Kantons Zürich2
 A. Allgemeine Bestimmungen
 § 1. Das Aufnahmeverfahren umfasst einen Eignungstest für Aufnahmeverfahren
 Informatik und eine Aufnahmeprüfung an die Mittelschule.
-§ 2. 1 Der Eintritt in die 1. Klasse setzt den Besuch der 3. Klasse Vorbildung,
-(9. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder Zulassung
-Gegliederten Sekundarschule oder eine gleichwertige Ausbildung
-voraus.
-2 Bewerberinnen und Bewerber aus der 3. Klasse einer zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen
-Schule werden zugelassen, wenn sie im Zeitpunkt der Anmeldung:
-– die Abteilung A der Dreiteiligen Sekundarschule besuchen
-oder
-– in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das
-erweiterte oder das mittlere Niveau besuchen.
-§ 2 a. Für Schülerinnen und Schüler von Schulen nach bisheriger Vorbildung
-Oberstufenorganisation setzt der Eintritt in die 1. Klasse den Besuch Bisherige
-der 3. Klasse (9. Schuljahr) der zürcherischen Sekundarschule oder Oberstufenorganisation
-eine gleichwertige Ausbildung voraus.
+§ 2.3 1 Der Eintritt in die 1. Klasse setzt den Besuch der 3. Klasse Vorbildung
+(11. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
+2 Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen Zulassung
+zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der
+Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+§ 2 a.4
 § 3. Mit der Anmeldung oder bis zu einem von der Schulleitung Eignungstest
 festgelegten Zeitpunkt ist die Auswertung des absolvierten Eignungstests ZLI (Zürcher Lehrmeistervereinigung Informatik) einzureichen.
 § 4. 1 In die 1. Klasse werden nur Bewerberinnen und Bewerber Altersgrenze
@@ -41,24 +33,26 @@ zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 18. Altersjahr voll
 nicht aufgenommen werden konnten.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
-1. 10. 06 - 54
+B. Aufnahme in die 1. Klasse
+1. Eignungstest
+§ 5. 1 Alle Kandidatinnen und Kandidaten, die sich bewerben, Eignungstest
+haben einen Eignungstest bei der ZLI abzulegen.
+
+1. 7. 08 - 61
 
 1
 
 413.250.51
 
-Pilotklassen der Informatikmittelschulen (IMS)
+Aufnahmereglement Informatikmittelschulen (IMS)
 
-B. Aufnahme in die 1. Klasse
-1. Eignungstest
-Eignungstest
+2
 
-§ 5. 1 Alle Kandidatinnen und Kandidaten, die sich bewerben,
-haben einen Eignungstest bei der ZLI abzulegen.
-2 Die Durchführung des Tests unterliegt den Regelungen der ZLI.
-3 Der Eignungstest kann nach Anmeldung bei der ZLI abgelegt
+Die Durchführung des Tests unterliegt den Regelungen der ZLI.
+Der Eignungstest kann nach Anmeldung bei der ZLI abgelegt
 werden. Die Kosten sind von den Kandidatinnen und Kandidaten zu
 übernehmen.
+3
 
 2. Aufnahmeprüfung
 Zulassung zur
@@ -85,8 +79,8 @@ Anforderungen
 
 § 10. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
 werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarschule sowie das Anschlussprogramm für den
-Übertritt von der Sekundarschule an zürcherische Mittelschulen massgebend.
+zürcherischen Sekundarstufe3 sowie das Anschlussprogramm für den
+Übertritt von der Sekundarstufe3 an zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
 
@@ -113,14 +107,14 @@ Arithmetik/Algebra
 und Geometrie
 90 Minuten
 2 Die Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrpersonen gestellt und mit Sekundarlehrpersonen besprochen.
-2
-
-Pilotklassen der Informatikmittelschulen (IMS)
-
-413.250.51
-
 3 Die mit der Prüfung beauftragten Lehrpersonen stellen gemeinsame Bewertungsrichtlinien auf. Die Leistung wird von Mittelschullehrpersonen bewertet. Sekundarlehrerinnen und -lehrer wirken dabei
 als Expertinnen und Experten mit.
+
+2
+
+Aufnahmereglement Informatikmittelschulen (IMS)
+
+413.250.51
 
 § 13. 1 Die Note der schriftlichen Prüfung ist das Mittel aus den Prüfungsnote
 Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der
@@ -131,39 +125,38 @@ ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten
 zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel,
 das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
 Mitte, so ist aufzurunden.
-§ 14. Für den Entscheid über die Aufnahme gilt bei Kandidatin- Erfahrungsnote
-nen und Kandidaten aus der 3. Klasse einer öffentlichen zürcherischen Berechtigung
-Sekundarschule oder einer entsprechenden ausserkantonalen öffentlichen Schule folgende Regelung:
-– Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der
-Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder
-die Stammklasse mit erweiterten Anforderungen sowie mindestens
-ein mittleres und ein erweitertes Niveau der Gegliederten
-Sekundarschule besuchen, wird die Erfahrungsnote berücksichtigt.
-– Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in
-zwei Fächern das Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht
-berücksichtigt.
-§ 15. 1 Für Schülerinnen und Schüler von Schulen nach bisheriger Bisherige
-Oberstufenorganisation wird für den Entscheid über die Aufnahme Oberstufenbei Kandidatinnen und Kandidaten, die im Zeitpunkt der Anmeldung organisation
-die 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder
-eine entsprechende ausserkantonale öffentliche Schule besuchen, die
-Erfahrungsnote mitberücksichtigt.
-2 Massgebend ist das letzte reguläre Zeugnis.
+§ 14.3 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
+datinnen und Kandidaten einer öffentlichen zürcherischen Sekundar- Berechtigung
+stufe oder einer entsprechenden ausserkantonalen öffentlichen Schule
+Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die
+Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
+b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
+Anforderungsstufen und davon mindestens in einem Prüfungsfach
+die Anforderungsstufe I besuchen,
+d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
+Anforderungsstufe und in diesem Fach die Anforderungsstufe I
+besuchen.
+2 Die Erfahrungsnoten werden gemäss Abs. 1 nur berücksichtigt,
+wenn die Kandidatinnen und Kandidaten das Fach Geometrie besucht
+haben.5
+3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
-3 Die Eltern sorgen dafür, dass die Informatikmittelschule das Einreichungsfrist
-Zeugnis bis zum ausgeschriebenen Anmeldetermin erhält.2
+4 Die Eltern sorgen dafür, dass die Informatikmittelschule das Einreichungsfrist
+Zeugnis bis zum ausgeschriebenen Anmeldetermin erhält.
+5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Fran- Berechnung
+zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
+§ 15.4
 
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 3
 
 413.250.51
 
-Pilotklassen der Informatikmittelschulen (IMS)
-
-Berechnung
-
-4 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für
-Geometrie einfach.3
+Aufnahmereglement Informatikmittelschulen (IMS)
 
 Entscheid mit
 Erfahrungsnote
@@ -205,16 +198,16 @@ Probezeit
 § 19. 1 Die Aufnahme von Schülerinnen und Schülern erfolgt auf
 eine Probezeit. Sie dauert bis zum Ende des ersten Semesters. Nach
 ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
-
-4
-
-Pilotklassen der Informatikmittelschulen (IMS)
-
-413.250.51
-
 2 Ein positiver Aufnahmeentscheid gemäss § 17 berechtigt zum
 Eintritt in die Probezeit nur im unmittelbar folgenden Schuljahr und
 nach Massgabe der verfügbaren Plätze.
+
+4
+
+Aufnahmereglement Informatikmittelschulen (IMS)
+
+413.250.51
+
 3 Bei negativem Aufnahmeentscheid wird eine bestandene Aufnahmeprüfung für den Eintritt in einem späteren Schuljahr nicht
 berücksichtigt.
 4 Eine nicht bestandene Probezeit berechtigt nicht zum prüfungsfreien Eintritt in einem späteren Schuljahr.
@@ -227,9 +220,8 @@ Rechnung tragen.
 1. Klasse ist grundsätzlich nicht möglich. Über Ausnahmen entscheidet
 die Schulleitung.
 
-D. Rechtsmittel
-§ 22. Gegen Aufnahmeentscheide gemäss den Abschnitten B und Rekursrecht
-C können die Schülerin oder der Schüler bzw. die gesetzlichen Vertreter an die Schulkonmission rekurrieren.
+D. . . .4
+§ 22.4
 
 E. Schlussbestimmung
 § 23. Dieses Reglement tritt sofort in Kraft.
@@ -240,10 +232,13 @@ Inkrafttreten
 
 OS 61, 307. Vom Bildungsrat erlassen.
 Fassung gemäss B des Bildungsrates vom 16. Januar 2001.
-3 Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 312; ABl 2006, 1060). In Kraft
-seit 21. August 2006.
+3 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). In Kraft
+seit 1. Mai 2008.
+4 Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). In
+Kraft seit 1. Mai 2008.
+5 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
 2
 
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 5
