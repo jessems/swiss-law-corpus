@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/131181/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/131184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "pdf"
 ---
@@ -22,28 +22,24 @@ A. Allgemeine Bestimmungen
 § 1. Das Aufnahmeverfahren umfasst eine Aufnahmeprüfung ans AufnahmeGymnasium und eine Eignungsabklärung. An die musikalischen, verfahren
 sportlichen bzw. tänzerischen Fähigkeiten der Kandidatinnen und
 Kandidaten werden besondere Anforderungen gestellt.
-§ 2. 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung,
-(8. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder Zulassung
-Gegliederten Sekundarschule oder eine gleichwertige Ausbildung
-voraus.
-2 Bewerberinnen und Bewerber aus der 2. oder 3. Klasse einer
-zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen Schule werden zugelassen, wenn sie im Zeitpunkt der
-Anmeldung:
-– die Abteilung A der Dreiteiligen Sekundarschule besuchen
-oder
-– in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das
-erweiterte oder das mittlere Niveau besuchen.
-§ 2 a. Für Schülerinnen und Schüler von Schulen nach bisheriger Vorbildung
-Oberstufenorganisation setzt der Eintritt in die 1. K+S Klasse den Bisherige
-Besuch der 2. Klasse (8. Schuljahr) der zürcherischen Sekundarschule Oberstufenorganisation
-oder eine gleichwertige Ausbildung voraus.
+§ 2.3 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
+(10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
+2 Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen Zulassung
+zugelassen, die im Zeitpunkt der Anmeldung die Abteilung A der
+Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
+§ 2 a.4
 § 3. Mit der Anmeldung sind Unterlagen über die besondere Eignungsmusikalische, tänzerische bzw. sportliche Begabung der Bewerberin- abklärung,
 nen oder Bewerber einzureichen. Anmeldetermin ist der 31. Januar. Anmeldetermin
 § 4. 1 In die 1. Klasse werden nur Bewerberinnen und Bewerber Altersgrenze
 zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese
 Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
-1. 10. 06 - 54
+
+B. Aufnahme in die 1. Klasse
+1. Aufnahmeprüfung
+§ 5. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal Prüfungstermine
+des Schuljahres statt.
+1. 7. 08 - 61
 
 1
 
@@ -51,12 +47,6 @@ Altersgrenze entsprechend.
 
 Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
 
-B. Aufnahme in die 1. Klasse
-1. Aufnahmeprüfung
-Prüfungstermine
-
-§ 5. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal
-des Schuljahres statt.
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
 angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
 des Wohnorts).
@@ -73,8 +63,8 @@ Anforderungen
 
 § 8. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
 werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarschule sowie das Anschlussprogramm für den
-Übertritt von der Sekundarschule an zürcherische Mittelschulen massgebend.
+zürcherischen Sekundarstufe3 sowie das Anschlussprogramm für den
+Übertritt von der Sekundarstufe3 an zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
 
@@ -111,6 +101,15 @@ Prüfung
 § 11. 1 Die mündliche Prüfung umfasst die Fächer Deutsch,
 Französisch und Mathematik. Sie dauert pro Fach und Schülerin bzw.
 Schüler etwa 15 Minuten.
+2 Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
+
+Prüfungsnote
+Schriftlich
+
+§ 12. 1 Die schriftliche Prüfungsnote ist das Mittel aus den Noten
+in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im
+Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note
+für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 
 2
 
@@ -118,12 +117,6 @@ Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
 
 413.250.32
 
-2 Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
-
-§ 12. 1 Die schriftliche Prüfungsnote ist das Mittel aus den Noten Prüfungsnote
-in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Schriftlich
-Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note
-für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 2 Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen Mündlich
 drei Fächern.
 3 Die Fachnoten werden in ganzen, halben oder Viertelnoten aus- Allgemein
@@ -131,29 +124,35 @@ gedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werd
 ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das
 zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
 Mitte, so ist aufzurunden.
-§ 13. 1 Für den Entscheid über die Aufnahme gilt bei Kandi- Erfahrungsnote
+
+§ 13. 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
 datinnen und Kandidaten aus der 2. oder 3. Klasse einer öffentlichen Berechtigung
-zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen öffentlichen Schule folgende Regelung:
-– Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der
-Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder
-die Stammklasse mit erweiterten Anforderungen sowie mindestens
-ein mittleres und ein erweitertes Niveau der Gegliederten
-Sekundarschule besuchen, wird die Erfahrungsnote berücksichtigt.
-– Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der
-Anmeldung die Stammklasse mit erweiterten Anforderungen
-sowie in zwei Fächern das Niveau mit mittleren Anforderungen der
-Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote
-nicht berücksichtigt.
-2 Für Schülerinnen und Schüler von Schulen nach bisheriger Ober- Bisherige
-stufenorganisation wird für den Entscheid über die Aufnahme bei OberstufenKandidatinnen und Kandidaten, die im Zeitpunkt der Anmeldung die organisation
-2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder
-eine entsprechende ausserkantonale öffentliche Schule besuchen, die
-Erfahrungsnote mitberücksichtigt.
+zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidatinnen und Kandidaten im
+Zeitpunkt der Anmeldung:3
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
+b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
+Anforderungsstufen und davon mindestens in einem Prüfungsfach
+die Anforderungsstufe I besuchen,
+d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
+Anforderungsstufe und in diesem Fach die Anforderungsstufe I
+besuchen.
+2 Bei Kandidatinnen und Kandidaten aus der 3. Sekundarstufe
+werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn
+sie das Fach Geometrie besucht haben.5
 3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
 4 Die Eltern sorgen dafür, dass das Mathematisch-Naturwissen- Einreichungsschaftliche Gymnasium Rämibühl das Zeugnis bis am 15. März erhält. frist
-
-1. 10. 06 - 54
+5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Fran- Berechnung
+zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für
+Geometrie einfach.2
+§ 14. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
+schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
+mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
+abgewiesen. Die übrigen Kandidatinnen und Kandidaten haben die
+mündliche Prüfung abzulegen.
+1. 7. 08 - 61
 
 3
 
@@ -161,18 +160,6 @@ Zeugnis
 
 Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
 
-Berechnung
-
-5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für
-Geometrie einfach.2
-
-Entscheid mit
-Erfahrungsnote
-
-§ 14. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote
-mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
-abgewiesen. Die übrigen Kandidatinnen und Kandidaten haben die
-mündliche Prüfung abzulegen.
 2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als
 bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus
 der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidatinnen, und Kandidaten, die
@@ -205,13 +192,6 @@ angestammten Schulabteilung noch repetieren könnten. Ein solcher
 Übertritt gilt als Repetition. Eine allfällige Versetzung ins Provisorium
 am Ende des 1. Semesters des reglementarischen 9. Schuljahres wird
 angerechnet.
-
-4
-
-Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
-
-413.250.32
-
 3 Für Schülerinnen und Schüler anderer schweizerisch anerkannter
 Gymnasien mit eigenem Unterbau gilt diese Regelung sinngemäss.
 Die übrigen Mittelschülerinnen und Mittelschüler haben sich den
@@ -221,6 +201,12 @@ gleichen Bedingungen zu unterziehen wie die Kandidatinnen und Kandidaten gemäss
 § 17. 1 Alle Kandidatinnen und Kandidaten haben sich einer
 Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen
 Bereich zu unterziehen.
+4
+
+Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
+
+413.250.32
+
 2 Die Bewerbungen werden von Kommissionen geprüft, die aus Vertretungen des Mathematisch-Naturwissenschaftlichen Gymnasiums
 Rämibühl und externen Fachvertreterinnen und -vertretern aus dem
 sportlichen, musikalischen bzw. tänzerischen Bereich zusammengesetzt
@@ -237,20 +223,12 @@ zerischen bzw. sportlichen Bereich und nach Massgabe der verfügbaren Plätze.
 §§ 14/17 erfüllen, besteht kein Ansprach auf Aufnahme in eine K+S
 Klasse. Im Falle einer Abweisung sind sie jedoch berechtigt, in ein
 anderes kantonales Gymnasium mit Anschluss an die 2. Klasse der
-Sekundarschule mit gewünschtem Profil einzutreten.
+Sekundarstufe3 mit gewünschtem Profil einzutreten.
 
 5. Probezeit
 § 19. 1 Die Aufnahme von Schülerinnen und Schülern erfolgt auf Probezeit
 eine Probezeit. Sie dauert bis zum Ende des ersten Semesters. Nach
 ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
-1. 10. 06 - 54
-
-5
-
-413.250.32
-
-Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
-
 2 Schülerinnen und Schüler, die gemäss § 16 prüfungsfrei aufgenommen wurden, haben keine Probezeit.
 3 Schülerinnen und Schüler, welche die Aufnahmeprüfung an die
 K+S Klassen, nicht aber die Probezeit bestanden haben, können sich
@@ -260,6 +238,14 @@ haben.
 4 Ein positiver Aufnahmeentscheid gemäss § 18 berechtigt zum
 Eintritt in die Probezeit nur im unmittelbar folgenden Schuljahr und
 nach Massgabe der verfügbaren Plätze.
+
+1. 7. 08 - 61
+
+5
+
+413.250.32
+
+Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
 
 C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
 des Schuljahres
@@ -291,38 +277,45 @@ Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
 einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
 gemäss Promotionsreglement über die endgültige Aufnahme.
 
+Wiedereintritt
+
+§ 23. Schülerinnen und Schüler, die ausgetreten sind, haben bei
+ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und
+allfällige Provisorien werden angerechnet.
+
+D. Besondere Bestimmungen
+Freie Würdigung
+
+§ 24. Schulleitung oder zuständige Konvente können bei ihrem
+Entscheid über die Aufnahme besonderen Umständen angemessen
+Rechnung tragen.
+
 6
 
 Aufnahme in die K+S Klassen am Mathem.-Naturw. Gymn.
 
 413.250.32
 
-§ 23. Schülerinnen und Schüler, die ausgetreten sind, haben bei Wiedereintritt
-ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und
-allfällige Provisorien werden angerechnet.
-
-D. Besondere Bestimmungen
-§ 24. Schulleitung oder zuständige Konvente können bei ihrem Freie Würdigung
-Entscheid über die Aufnahme besonderen Umständen angemessen
-Rechnung tragen.
-
-E. Rechtsmittel
-§ 25. Gegen Aufnahmeentscheide gemäss den Abschnitten B, C Rekursrecht
-und D können die Schülerin oder der Schüler bzw. die gesetzlichen
-Vertreter an die Schulkommission rekurrieren.
+E. . . .4
+§ 25.4
 
 F. Schlussbestimmung
 § 26. Dieses Reglement tritt am 1. Januar 2000 in Kraft.
 
-1
-2
-
 Inkrafttreten
+
+1
 
 OS 61, 292. Vom Bildungsrat erlassen.
 Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 299; ABl 2006, 1060). In Kraft
 seit 21. August 2006.
+3 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). In Kraft
+seit 1. Mai 2008.
+4 Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). In
+Kraft seit 1. Mai 2008.
+5 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
+2
 
-1. 10. 06 - 54
+1. 7. 08 - 61
 
 7
