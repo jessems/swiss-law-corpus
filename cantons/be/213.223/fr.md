@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/121794/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/121803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -34,11 +34,11 @@ tutélaire.
 II. Placement chez des parents nourriciers
 Art. 2
 Définition et champ d'application
-1 Sont placés auprès de parents nourriciers tous les enfants (appelés ci-après enfants confiés aux soins
+1 Sont placés auprès de parents nourriciers tous les enfants mineurs (appelés ci-après enfants confiés
 
-de tiers) d'âge préscolaire et scolaire qui sont confiés pendant plus de trois mois ou une période
-indéterminée à d'autres personnes que les parents pour qu'ils en prennent soin et qu'ils les éduquent à
-titre onéreux ou gracieux.
+aux soins de tiers) qui sont confiés pendant plus de trois mois ou pour une période indéterminée à d’autres
+personnes que les parents pour qu’ils en prennent soin et qu’ils les éduquent à titre onéreux ou gracieux.
+[Teneur du 30. 1. 2008]
 2 Sont également considérés comme confiés aux soins de tiers les enfants qui sont placés chez les
 
 grands-parents ou d'autres parents pour que ceux-ci en prennent soin et les éduquent.
@@ -66,8 +66,12 @@ de l'ordonnance fédérale. L'autorisation est délivrée pour un enfant déterm
 d'autres parents nourriciers ni pour d'autres enfants, elle peut être limitée dans le temps et assortie de
 charges et de conditions. Les parents nourriciers doivent signaler à l'autorité concédante tout changement
 important qui affecte les conditions de placement (art. 9 de l'ordonnance fédérale). [Teneur du 14. 11. 1990]
-Art. 4 [Teneur du 14. 11. 1990]
+6 L’enfant concerné doit être entendu personnellement par l’autorité concédante ou par un tiers qu’elle
 
+aura mandaté, pour autant que son âge ou d’autres motifs importants ne s’y opposent pas. [Introduit le 30.
+1. 2008]
+
+Art. 4 [Teneur du 14. 11. 1990]
 Procédure pour le placement d'enfants de nationalité étrangère
 1 Avant d'accueillir l'enfant, les futurs parents nourriciers doivent demander par écrit à l'autorité tutélaire,
 
@@ -278,12 +282,12 @@ Office cantonal des mineurs
 1 L'Office cantonal des mineurs supervise l'application de toutes les dispositions prescrites par la présente
 
 ordonnance et par l'ordonnance fédérale [RS 211.222.338].
+
 2 L'Office cantonal des mineurs peut faire appel à des spécialistes (médecins, psychologues, police du
 
 feu, inspecteurs des denrées alimentaires, etc.), ainsi qu'aux autorités de surveillance des placements
 d'enfants (personnes préposées à la surveillance, commission d'experts et services sociaux). [Teneur du 3.
 7. 1985]
-
 3 Il incombe à l'Office cantonal des mineurs d'appuyer les efforts déployés pour la protection des mineurs
 
 au sens de la présente ordonnance ainsi que de l'article 3, 2e alinéa, de l'ordonnance fédérale.
@@ -334,10 +338,10 @@ le chancelier: Josi
 Appendice
 4.7.1979 O
 BL 1979/113; en vigueur dès le 4. 7. 1979
+
 Modifications
 3.7.1985 O
 BL 1985/268; en vigueur dès le 1. 1. 1986
-
 14.11.1990 O
 BL 1990/484; en vigueur dès le 1. 1. 1991
 Dispositions transitoires
@@ -360,3 +364,5 @@ BL 1993/725; en vigueur dès le 1. 1. 1994
 ROB 04–3; en vigueur dès le 1. 3. 2004
 26.10.2005 O
 ROB 05–128; en vigueur dès le 1. 1. 2006
+30.1.2008 O
+ROB 08–29; en vigueur dès le 1. 5. 2008
