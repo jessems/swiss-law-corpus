@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.4"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/181243/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/181244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32133"
 format: "pdf"
 ---
@@ -27,8 +27,9 @@ der seiner Neigung entspricht und der es ihm erlaubt, seinen Lebensunterhalt zu 
 2 Der Kanton leistet während einer beitragsberechtigten Ausbildung auf Gesuch hin Ausbildungsbeiträge an die
 anerkannten Ausbildungs- und Lebenshaltungskosten; die freie Wahl der anerkannten Ausbildung ist gewährleistet.
 3 Ausbildungsbeiträge decken den für die Lebenshaltung und die Ausbildung notwendigen Aufwand, soweit die
-finanzielle Leistungsfähigkeit der gesuchstellenden Person, ihrer Eltern und ihres Ehepartners für die Ausbildungs- und
-Lebenshaltungskosten nicht ausreicht; zu berücksichtigen sind auch Unterstützungspflichten anderer Personen.
+finanzielle Leistungsfähigkeit der gesuchstellenden Person, ihrer Eltern und ihrer Ehegattin oder ihres Ehegatten
+beziehungsweise ihrer eingetragenen Partnerin oder ihres eingetragenen Partners für die Ausbildungs- und
+Lebenshaltungskosten nicht ausreicht; zu berücksichtigen sind auch Unterstützungspflichten anderer Personen. 5
 
 Art. 2
 
@@ -196,10 +197,11 @@ Massgebende Verhältnisse
 
 1 Für die Zuerkennung und Bemessung von Ausbildungsbeiträgen sind massgebend:
 
-1.
+1. 5
 
-die finanziellen Verhältnisse der gesuchstellenden Person, deren Eltern und allenfalls deren Ehepartner sowie
-anderer gesetzlich Verpflichteter;
+die finanziellen Verhältnisse der gesuchstellenden Person, deren Eltern und allenfalls deren Ehegattin oder
+Ehegatten beziehungsweise deren eingetragene Partnerin oder eingetragener Partner sowie anderer gesetzlich
+Verpflichteter;
 
 2.
 
@@ -276,8 +278,8 @@ Rückerstattung von Ausbildungsdarlehen
 
 1 Ausbildungsdarlehen sind gemäss den Bestimmungen des Darlehensvertrages zurückzuerstatten.
 2 Auf die Verzinsung und die Rückerstattung von Ausbildungsdarlehen kann in Härtefällen auf Gesuch hin ganz oder
-teilweise verzichtet werden.
 
+teilweise verzichtet werden.
 Art. 20
 
 Art. 20
@@ -285,7 +287,6 @@ Art. 20
 Umwandlung eines Ausbildungsdarlehens
 
 Bei unverschuldeter Notlage oder beim Tod des Darlehensempfängers kann ein Darlehen nachträglich in ein Stipendium
-
 umgewandelt werden.
 V.
 
@@ -324,3 +325,7 @@ Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 415, 890, 1623; in
 4
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+5
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
