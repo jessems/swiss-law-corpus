@@ -3,15 +3,15 @@ jurisdiction: "SZ"
 number: "214.112"
 title: "Verordnung über die Benützung von Daten der amtlichen Vermessung"
 lang: "de"
-version: "2006-04-21"
-source: "https://www.lexfind.ch/tolv/82212/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/82213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16680"
 format: "pdf-layout"
 ---
 
 # Verordnung über die Benützung von Daten der amtlichen Vermessung (VBDAV)[^1][^2]
 
-# (Vom 17. August 1999)
+(Vom 17. August 1999)
 
 Der Regierungsrat des Kantons Schwyz,
 
@@ -90,7 +90,7 @@ Die Daten der amtlichen Vermessung können bei den Abgabestellen nach § 3 Abs. 
 
 <sup>3</sup> Die Abgabe in numerischer Form erfolgt in den Formaten der amtlichen Vermessungsschnittstelle AVS (INTERLIS, Graphikdaten und Attribute) und in DXF-GEOBAU (nur Graphikdaten). Die Abgabe weiterer Formate kann gegen Vergütung allfälliger Mehrkosten mit der Abgabestelle vereinbart werden.
 
-<sup>4</sup> Die Bestellung von Daten der amtlichen Vermessung über den Internet-Server erfolgt mittels eines Passwortes.
+<sup>4</sup> Die Bestellung von Daten der amtlichen Vermessung über den Internet-Server erfolgt mittels eines Passwortes. Folgepasswörter bedürfen einer Bewilligung der Dienststelle Vermessung und Geoinformation.
 
 ###### § 11[^15] Direkter Zugriff
 
@@ -119,9 +119,9 @@ Die Daten der amtlichen Vermessung können bei den Abgabestellen nach § 3 Abs. 
 
 ###### § 13[^17] Pauschale
 
-<sup>1</sup> Je Auftrag kann die Abgabestelle nach § 3 Abs. 3 und 4 für administrative Aufwendungen Fr. 29.-- in Rechnung stellen.
+<sup>1</sup> Je Auftrag stellt die Abgabestelle nach § 3 Abs. 3 und 4 für administrative Aufwendungen Fr. 29.-- in Rechnung.
 
-<sup>2</sup> Die Passwortpauschale für die Bestellung von Daten über den Internet-Server beträgt jährlich Fr. 350.--. Darin ist der administrative Aufwand berücksichtigt.
+<sup>2</sup> Die Passwortpauschale für die Bestellung von Daten über den Internet-Server beträgt jährlich Fr. 350.--, diejenige eines Folgepasswortes jährlich Fr. 120.--. Darin ist der administrative Aufwand berücksichtigt.
 
 ###### § 14[^18] Reprotechnische Datenabgabe
 
@@ -184,19 +184,30 @@ Fr.
 
 <sup>5</sup> Die Ausgabe von Einzeldaten auf Printer oder Datenträger kostet Fr. 1.70 pro Stück bis hundert Stück, und nach Aufwand ab hundert Stück.
 
-###### § 16[^20] Übersichtsplan
+###### § 15a[^20] Terrain- und Oberflächenmodelle
+
+<sup>1</sup> Terrain- und Oberflächenmodelle (DTM-AV und DOM) können bei der Dienststelle Vermessung und Geoinformation bezogen werden, sofern sich das Bundesamt für Landestopografie die Datenlieferung nicht vorbehalten hat. Für die Aufbereitung und Ausgabe werden pro Auftrag verrechnet:
+
+- a) 1. Kachel Fr. 300.--;
+- b) ab der 2. Kachel zusätzlich Fr. 10.-- pro Kachel.
+
+<sup>2</sup> Der Mindestbetrag beträgt Fr. 300.-- pro Auftrag.
+
+<sup>3</sup> Für rechtwinklige Ausschnitte wird ein Zuschlag von Fr. 200.-- pro Ausschnitt erhoben.
+
+###### § 16[^21] Übersichtsplan
 
 <sup>1</sup> Die reprotechnische Datenabgabe richtet sich nach den §§ 13 und 14 dieser Verordnung.
 
 <sup>2</sup> Die Aufbereitung und Ausgabe in numerischer Form kostet Fr. 73.20 für die Erstdatei. Weitere Dateien werden mit Fr. 84.-- pro Stunde in Rechnung gestellt.
 
-###### § 16a[^21] Abgabe über Internet-Server
+###### § 16a[^22] Abgabe über Internet-Server
 
 Die Aufbereitung und Abgabe der Daten über einen Internet-Server in numerischer Form, unabhängig von der Fläche, kostet pro Auftrag Fr. 30.--.
 
-###### § 17[^22] Zusätzliche Aufwendungen
+###### § 17[^23] Zusätzliche Aufwendungen
 
-<sup>1</sup> Für Beratungen, die über die Entgegennahme der Datenbestellung hinaus gehen, und für technische Arbeiten, für die in der Verordnung keine Position aufgeführt ist, kann die Abgabestelle Fr. 84.-- pro Stunde in Rechnung stellen.
+<sup>1</sup> Für Beratungen, die über die Entgegennahme der Datenbestellung hinausgehen, und für technische Arbeiten, für die in der Verordnung keine Position aufgeführt ist, stellt die Abgabestelle Fr. 84.-- pro Stunde in Rechnung.
 
 <sup>2</sup> Spezielle Reproarbeiten, wie Zusammensetzungen im Rahmen oder über Kamera, werden nach Aufwand verrechnet.
 
@@ -204,7 +215,7 @@ Die Aufbereitung und Abgabe der Daten über einen Internet-Server in numerischer
 
 ## 1. Im Allgemeinen
 
-###### § 18[^23] Gebührenpflicht
+###### § 18[^24] Gebührenpflicht
 
 <sup>1</sup> Die Benützung von Auszügen und Auswertungen aus der amtlichen Vermessung ist gebührenpflichtig.
 
@@ -212,7 +223,7 @@ Die Aufbereitung und Abgabe der Daten über einen Internet-Server in numerischer
 
 <sup>3</sup> Die Entschädigung für die Abgabe von Daten aus dem Alp-Transit-Perimeter an die SBB richtet sich nach dem Vertrag vom 1. Juli 1997 zwischen den SBB und dem Kanton Schwyz.
 
-###### § 18a[^24] Gebührenbefreiung
+###### § 18a[^25] Gebührenbefreiung
 
 <sup>1</sup> Die Verwaltungsstellen des Kantons Schwyz, der politischen Gemeinden und der Bezirke des Kantons Schwyz sind von der Pflicht zur Bezahlung einer Benützungsgebühr befreit, soweit sie die Daten für die eigenen hoheitlichen Verwaltungstätigkeiten verwenden. Beim Datenbezug ist eine entsprechende Bestätigung des Gemeinwesens vorzulegen.
 
@@ -222,17 +233,19 @@ Die Aufbereitung und Abgabe der Daten über einen Internet-Server in numerischer
 
 <sup>4</sup> Dritte, die nach § 19 KVAV die Kosten für die Ausführung von Vermessungen vorschiessen, können im Rahmen einer vertraglichen Regelung vom Regierungsrat ganz oder teilweise, jedenfalls befristet von den Gebühren befreit werden. Die Gebührenbefreiung darf höchstens im Ausmass des Vorschusses liegen.
 
-###### § 19[^25] Kleinstbezüge
+###### § 19[^26] Datenbezüge ohne Benützungsgebühr
 
-<sup>1</sup> Die Mindestgebühr für den Datenbezug beträgt Fr. 20.-- pro Bezug.
+<sup>1</sup> Keine Gebühr wird geschuldet für Kopien der Pläne für das Grundbuch, des Übersichtsplanes und für einzelne Koordinatenwerte bis zehn Stück.
 
-<sup>2</sup> Keine Gebühr wird geschuldet für Kopien der Pläne für das Grundbuch, des Übersichtsplanes und für einzelne Koordinatenwerte bis zehn Stück.
+<sup>2</sup> Keine Gebühr wird geschuldet für den Plot von massstäblichen Informationskopien (Kopien ohne Rechtswirkung) ab dem Internet-Geodatenserver.
+
+<sup>3</sup> Keine Gebühr wird geschuldet für die visuelle Abfrage und am Bildschirm dargestellten Sachdaten zu Fix- und Grenzpunkten im benutzerdefinierten Zugang des Internet-Geodatenservers.
 
 ## 2. Datenbezug in numerischer Form
 
 ###### § 20 Grundgebühr
 
-Die Grundgebühren für den Bezug vollständiger Datensätzen betragen:
+Die Grundgebühren für den Bezug vollständiger Datensätze betragen:
 
 Fr. /ha
 
@@ -241,21 +254,45 @@ Fr. /ha
 | b) Toleranzstufe 3: | bis 250 ha über 250 ha | 10 . -- 5 . -- |
 | c) Toleranzstufen 4 und 5 | bis 1000 ha über 1000 ha | 3 . -- 1.50 |
 
-###### § 21 Bezug von Daten einzelner Informationsebenen
+###### § 21[^27] Bezug von Daten einzelner Informationsebenen
 
 Beim Bezug von Daten einzelner Informationsebenen wird die Gebühr nach § 20 pro Informationsebene wie folgt herabgesetzt:
 
 | a) Fixpunkte einschliesslich administrative Einteilung | 20 % |
 |---|---|
-
-- b) Liegenschaften (nur zusammen mit den Fixpunkten) 25 %
-
+| b) Liegenschaften (nur zusammen mit den Fixpunkten) | 25 % |
 | c) Nomenklatur | 5 % |
-|---|---|
 | d) Gebäude | 20 % |
 | e) Bodenbedeckung (ohne Gebäude), Rohrleitungen | 10 % |
-| f) Einzelobjekte und Linienelemente | 10 % |
-| g) Höhen | 10 % |
+| f) Einzelobjekte | 10 % |
+
+<sup>2</sup> Die Mindestgebühr für den Datenbezug der Informationsebenen nach Abs. 1 beträgt Fr. 20.-- pro Bezug.
+
+<sup>3</sup> Die Gebühr der Ebene Höhen wird nach § 21a berechnet.
+
+###### § 21a[^28] Bezug von Daten der Informationsebene Höhen
+
+<sup>1</sup> Die Gebühr für das DTM-AV grid2 beträgt Fr. 60.-- pro km<sup>2</sup>.
+
+<sup>2</sup> Grundlage für die Gebühr bildet die bezogene Rechteckfläche einer oder mehreren Kacheln nach § 15a.
+
+<sup>3</sup> Für die Benützung eines anderen Ausschnittes einer früheren bezogenen Kachel ist ebenfalls die Benützungsgebühr zu entrichten.
+
+<sup>4</sup> Die Mindestgebühr für den Datenbezug der Informationsebene Höhen beträgt Fr. 60.-- pro Bezug.
+
+###### § 21b (neu)[^29] Bezug von Terrain- und Oberflächenmodellen
+
+<sup>1</sup> Die Gebühren betragen:
+
+- a) DTM-AV roh Fr. 80.-- pro km<sup>2</sup>.
+- b) DOM roh Fr. 80.-- pro km<sup>2</sup>.
+- c) beide Modelle roh Fr. 120.-- pro km<sup>2</sup>.
+
+<sup>2</sup> Grundlage für die Gebühr bildet die bezogene Rechteckfläche einer oder mehreren Kacheln nach § 15a.
+
+<sup>3</sup> Für die Benützung eines anderen Ausschnittes einer früheren bezogenen Kachel ist ebenfalls die Benützungsgebühr zu entrichten.
+
+<sup>4</sup> Die Mindestgebühr für den Datenbezug von Terrain- und Oberflächenmodellen beträgt Fr. 80.-- pro Bezug.
 
 ###### § 22 Provisorisch numerisierte Daten
 
@@ -263,32 +300,43 @@ Die Gebühren für provisorisch numerisierte Daten betragen die Hälfte der Geb�
 
 ## 3. Datenbezug in graphischer Form oder in Rasterformat
 
-###### § 23[^26]
+###### § 23[^30]
 
 ###### § 24 Übersichtsplan
 
 Die Gebühr für den Bezug von Daten des Übersichtsplans im Rasterformat beträgt pro Quadratkilometer 3.50 Franken.
 
-###### § 24a[^27] Plankopien für besondere Erzeugnisse
+###### § 24a[^31] Plankopien für besondere Erzeugnisse
 
 <sup>1</sup> Für Kopien des Planes für das Grundbuch von numerischen Vermessungen und des Übersichtsplanes werden Gebühren erhoben, wenn diese als Grundlage für die Erzeugung von Rasterdaten oder als Digitalisierungsgrundlage verwendet werden.
 
 <sup>2</sup> Die Gebühren für diese Plankopien betragen:
 
-- a) vom Plan für das Grundbuch die Hälfte der Ansätze nach §§ 20 und 21
-
-| b) vom Übersichtsplan | Fr. 3.50 pro Quadratkilometer |
+| a) vom Plan für das Grundbuch | die Hälfte der Ansätze nach §§ 20 und 21 |
 |---|---|
+| b) vom Übersichtsplan | Fr. 3.50 pro Quadratkilometer |
+
+## 4. Internet-Dienste von Gemeinden und anderen Körperschaften[^32]
+
+###### § 24b[^33] Bewilligungspflicht
+
+<sup>1</sup> Die Benützung von Daten der amtlichen Vermessung für Internet-Dienste (Darstellungsdienst) von Gemeinden, Bezirken, Körperschaften oder Dritten bedarf einer Bewilligung der Dienststelle Vermessung und Geoinformation.
+
+<sup>2</sup> Die Gebühr pro Internetdienst beträgt Fr. 140.--. Darin ist der administrative Aufwand berücksichtigt.
+
+<sup>3</sup> Die Daten müssen für die Benützung in Internet-Diensten durch den Bewilligungsnehmer so modifiziert werden, dass sie sich von den Daten der amtlichen Vermessung deutlich unterscheiden, beispielsweise indem auf die Wiedergabe der Grenzpunktzeichen verzichtet oder die Darstellung der Daten in anderer Weise verändert wird.
+
+<sup>4</sup> Wird ein bestehender Internetdienst neu oder wesentlich geändert aufgesetzt, ist die Bewilligung erneut einzuholen.
 
 # VI. Dauerbenützer
 
-###### § 25[^28] Begriff
+###### § 25[^34] Begriff
 
 <sup>1</sup> Dauerbenützer ist, wer das Recht zum dauernden Bezug von Daten während mindestens fünf Jahren auf einer Fläche von mindestens 50 ha erwirbt oder wer eine Bewilligung für den direkten Zugriff nach § 11 besitzt.
 
 <sup>2</sup> Das Benützungsverhältnis wird mit der Dienststelle Vermessung und Geoinformation vereinbart.
 
-###### § 26[^29] Entgelt für die Datenabgabe
+###### § 26[^35] Entgelt für die Datenabgabe
 
 Die Datenabgabekosten richten sich nach den §§ 13, 15 Abs. 1 und 16a dieser Verordnung.
 
@@ -328,7 +376,7 @@ Fr./ha
 
 # VII. Gebührenbezug und Gebührenverteilung
 
-###### § 29[^30] Abgabestellen
+###### § 29[^36] Abgabestellen
 
 Die Abgabestellen nach § 3 Abs. 3 und 4:
 
@@ -338,21 +386,21 @@ Die Abgabestellen nach § 3 Abs. 3 und 4:
 - d) führen eine separate detaillierte Rechnung pro Gemeinde für die Datenabgabe;
 - e) haben der Dienststelle Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
 
-###### § 29a[^31] Dienststelle Vermessung und Geoinformation
+###### § 29a[^37] Dienststelle Vermessung und Geoinformation
 
 Die Dienststelle Vermessung und Geoinformation:
 
 - a) erstellt die Rechnung für die gemeldeten Datenbezüge nach § 29 Bst. a und übermittelt diese der Abgabestelle zur Eröffnung;
 - b) berechnet die Gebühren der Dauerbenützer gemäss § 27 und eröffnet die Rechnung in Form einer Verfügung direkt;
-- c) stellt den Bezügern von Daten über den Internet-Server die Passwortpauschale einmal pro Jahr und die Gebühren sowie das Entgelt für den Arbeitsaufwand mittels Verfügung quartalsweise in Rechnung.
+- c) stellt den Bezügern von Daten über den Internet-Server die Passwortpauschale einmal pro Jahr und die Gebühren sowie das Entgelt für den Arbeitsaufwand mittels Verfügung periodisch in Rechnung.
 
-###### § 30 Gebührenverteilung
+###### § 30[^38] Gebührenverteilung
 
 <sup>1</sup> Die Benützungsgebühren stehen zu:
 
 - a) der Gemeinde für die Benützung der Daten provisorisch numerisierter Vermessungen gemäss § 27 KVAV;
-- b) je hälftig dem Kanton und der Gemeinde, deren Daten bezogen wurden, für die Benützung der übrigen Datengrundlagen;
-- c) dem Kanton für die Benützung des Übersichtsplanes.
+- b) je hälftig dem Kanton und der Gemeinde für die Benützung der Daten gemäss Datenmodell der amtlichen Vermessung ohne Ebene Höhen;
+- c) dem Kanton für die Benützung des Übersichtsplanes, Ebene Höhen, und für andere kantonale Daten der amtlichen Vermessung.
 
 <sup>2</sup> Das Baudepartement nimmt die Aufteilung der Gebühren vor und teilt dies der Finanzverwaltung und den betroffenen Gemeinden jeweils bis spätestens 31. Januar des folgenden Jahres mit.
 
@@ -364,15 +412,19 @@ Bestehende Abmachungen zwischen Gemeinden und Dauerbenützern für provisorische
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-Ziffer 16 im Abschnitt Baudepartement für Grundbuch- und Übersichtsplankopien gemäss Gebührentarif vom 17. Dezember 1996[^32] wird aufgehoben.
+Ziffer 16 im Abschnitt Baudepartement für Grundbuch- und Übersichtsplankopien gemäss Gebührentarif vom 17. Dezember 1996[^39] wird aufgehoben.
+
+###### § 32a[^40] Gewerbliche Nutzung
+
+Die für die gewerbliche Nutzung zu erhebenden Gebühren richten sich nach Bundesrecht.
 
 ###### § 33 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Oktober 1999 in Kraft.[^33]
+<sup>2</sup> Sie tritt am 1. Oktober 1999 in Kraft.[^41]
 
-[^1]: GS 19-415 mit Änderungen vom 22. März 2005 (GS 21-17) und vom 11. April 2006 (GS 21-64).
+[^1]: GS 19-415 mit Änderungen vom 22. März 2005 (GS 21-17), vom 11. April 2006 (GS 21-64) und vom 1. April 2008 (GS 22-5).
 [^2]: Erlasstitel in der Fassung vom 22. März 2005.
 [^3]: SR 211.432.2.
 [^4]: SR 211.432.21.
@@ -385,23 +437,31 @@ Ziffer 16 im Abschnitt Baudepartement für Grundbuch- und Übersichtsplankopien 
 [^11]: Nicht publiziert; kann bei der Dienststelle Vermessung und Geoinformation bezogen werden.
 [^12]: Fassung vom 22. März 2005.
 [^13]: Fassung vom 22. März 2005.
-[^14]: Abs. 1 und 2 in der Fassung vom und Abs. 3 und 4 neu eingefügt am 22. März 2005.
+[^14]: Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 22. März 2005; Abs. 4 in der Fassung vom 1. April 2008.
 [^15]: Abs. 1, 2 und 3 in der Fassung vom 22. März 2005.
 [^16]: Abs. 3 und 4 neu eingefügt am 22. März 2005.
-[^17]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 22. März 2005.
+[^17]: Abs. 1 und 2 in der Fassung vom 1. April 2008.
 [^18]: Fassung vom 22. März 2005.
 [^19]: Überschrift und Abs. 1 bis 4 in der Fassung vom 22. März 2005.
-[^20]: Abs. 2 in der Fassung vom 22. März 2005.
-[^21]: Neu eingefügt am 22. März 2005.
-[^22]: Abs. 1 in der Fassung vom 22. März 2005.
-[^23]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 bis 6 aufgehoben am 22. März 2005.
-[^24]: Neu eingefügt am 22. März 2005.
-[^25]: Abs. 2 in der Fassung vom 22. März 2005.
-[^26]: Aufgehoben am 11. April 2006.
-[^27]: Neu eingefügt am 22. März 2005.
-[^28]: Abs. 2 in der Fassung vom 22. März 2005.
-[^29]: Fassung vom 22. März 2005.
-[^30]: Fassung vom 22. März 2005; Abs. 2 bis 7 aufgehoben.
+[^20]: Neu eingefügt am 1. April 2008.
+[^21]: Abs. 2 in der Fassung vom 22. März 2005.
+[^22]: Neu eingefügt am 22. März 2005.
+[^23]: Abs. 1 in der Fassung vom 1. April 2008.
+[^24]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 bis 6 aufgehoben am 22. März 2005.
+[^25]: Neu eingefügt am 22. März 2005.
+[^26]: Fassung vom 1. April 2008 (Abs. 3 neu); Abs. 1 aufgehoben und der bisherige Abs. 2 wird zu Abs. 1.
+[^27]: Abs. 1 Bst. f in der Fassung vom und Bst. g aufgehoben sowie Abs. 2 und 3 neu eingefügt am 1. April 2008.
+[^28]: Neu eingefügt am 1. April 2008.
+[^29]: Neu eingefügt am 1. April 2008.
+[^30]: Aufgehoben am 11. April 2006.
 [^31]: Neu eingefügt am 22. März 2005.
-[^32]: Abl 1997 6.
-[^33]: Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 517) und vom 11. April 2006 am 21. April 2006 (Abl 2006 674) in Kraft getreten.
+[^32]: Neu eingefügt am 1. April 2008.
+[^33]: Neu eingefügt am 1. April 2008.
+[^34]: Abs. 2 in der Fassung vom 22. März 2005.
+[^35]: Fassung vom 22. März 2005.
+[^36]: Fassung vom 22. März 2005; Abs. 2 bis 7 aufgehoben.
+[^37]: Neu eingefügt am 22. März 2005; Bst. c in der Fassung vom 1. April 2008.
+[^38]: Abs. 1 Bst. b und c in der Fassung vom 1. April 2008.
+[^39]: Abl 1997 6.
+[^40]: Neu eingefügt am 1. April 2008.
+[^41]: Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 517), vom 11. April 2006 am 21. April 2006 (Abl 2006 674) und vom 1. April 2008 am 1. Mai 2008 (Abl 2008 805) in Kraft getreten.
