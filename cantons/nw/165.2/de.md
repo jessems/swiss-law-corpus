@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.2"
 title: "Gesetz über die kantonale Pensionskasse"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67481/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/67482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13155"
 format: "pdf"
 ---
@@ -197,8 +197,8 @@ Form der Versicherungsleistungen 1
 Vollziehungsverordnung die Ausrichtung eines Alterskapitals im Umfang des teilweisen oder vollen Sparguthabens
 regeln und die zugehörigen Bedingungen festlegen.
 2 Die Pensionskasse kann anstelle von Renten eine Kapitalabfindung ausrichten, wenn die Altersrente weniger als
-zehn Prozent, die Ehegattenrente weniger als sechs Prozent oder die Waisenrente weniger als zwei Prozent der
-einfachen Mindestaltersrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung 6 beträgt.
+zehn Prozent, die Partnerrente weniger als sechs Prozent oder die Waisenrente weniger als zwei Prozent der einfachen
+Mindestaltersrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung 6 beträgt. 18
 
 Art. 11
 
@@ -262,8 +262,8 @@ Ausgenommen sind Verpfändungen nach Art. 30b BVG 3 sowie Art. 331d OR 7 zur Fin
 2 Bei Auszahlung einer Leistung der Pensionskasse werden Beiträge, welche die versicherte Person schuldet, mit der
 Leistung verrechnet; diese Verrechnung kann zeitlich angemessen verteilt werden.
 3 Hat die Pensionskasse eine Austrittsleistung erbracht, wird diese auf später auszurichtende Hinterlassenen- oder
-Invalidenleistungen angerechnet. Entsteht ein Anspruch auf Ehegattenrente, nachdem der überlebende Ehegatte eine
-einmalige Abfindung erhalten hat, wird diese auf die Ehegattenrente angerechnet.
+Invalidenleistungen angerechnet. Entsteht ein Anspruch auf Partnerrente, nachdem die überlebende Partnerin oder der
+überlebende Partner eine einmalige Abfindung erhalten hat, wird diese auf die Partnerrente angerechnet. 18
 
 Art. 14
 
@@ -320,7 +320,7 @@ Vorbezüge 1
 
 1 Für den Vorbezug von Leistungen der Pensionskasse zur Finanzierung von Wohneigentum gelten die
 
-bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30c–Art. 30f BVG 3 und Art. 331e OR 7 ).
+bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30c - Art. 30f BVG 3 und Art. 331e OR 7 ).
 2 Der Vorbezug von Leistungen bei Ehescheidung richtet sich nach den bundesrechtlichen Vorschriften.
 
 Art. 18
@@ -328,11 +328,12 @@ Art. 18
 Anrechenbarer und versicherter Lohn, Koordinationsabzug 4
 
 1 Als anrechenbarer Lohn gilt grundsätzlich der individuelle Lohn gemäss der Personalgesetzgebung 8 einschliesslich
+
 der Zulagen für Nacht- und Ruhetagsarbeit, für Bereitschaftsdienst sowie für Präsenzdienst. Er darf den Wert nicht
 übersteigen, der dem Maximum des Funktions- und Leistungslohnes des obersten Leistungslohnbandes entspricht.
 2 Der für die Berechnung der Beiträge massgebende Lohn (versicherter Lohn) entspricht dem um 7/8 der maximalen
 einfachen AHV-Altersrente (Koordinationsabzug) verminderten anrechenbaren Lohn. Dieser Koordinationsabzug beträgt
-mindestens Fr. 25'320.–. 15
+mindestens Fr. 25'320.-. 15
 3 Bei Teilzeitbeschäftigten beziehungsweise Teilinvaliden wird der Koordinationsabzug entsprechend dem
 Beschäftigungsgrad beziehungsweise Invaliditätsgrad festgesetzt.
 4 Wird der individuelle Lohn wegen Verminderung des Beschäftigungsgrades oder veränderter beruflicher
@@ -384,7 +385,7 @@ Art. 19a
 
 2. freiwillige Einlagen und wiederkehrende Beiträge 15
 
-1 Aktive versicherte Personen können einmal je Kalenderjahr höchstens den Betrag der jährlichen maximalen AHVEinzel-Altersrente, mindestens jedoch Fr. 1500.– je Einzahlung, als freiwillige Einlage leisten.
+1 Aktive versicherte Personen können einmal je Kalenderjahr höchstens den Betrag der jährlichen maximalen AHVEinzel-Altersrente, mindestens jedoch Fr. 1500.- je Einzahlung, als freiwillige Einlage leisten.
 2 Die Arbeitgeberinnen und Arbeitgeber können freiwillige Einlagen in unbegrenzter Höhe leisten.
 3 Die wiederkehrenden Beiträge der aktiven Versicherten sowie der Arbeitgeberinnen und Arbeitgeber betragen in
 Prozenten des versicherten Lohnes:
@@ -393,8 +394,7 @@ BVG-Alter
 
 aktive Versicherte
 
-Arbeitgeberinnen und
-Arbeitgeber
+Arbeitgeberinnen und Arbeitgeber
 
 17-24
 
@@ -465,8 +465,8 @@ Prozent zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen. Beträgt
 gemäss der versicherungstechnischen Bilanz des Vorjahres weniger als 90 Prozent, hat die Pensionskassenkommission
 zur Beseitigung der Unterdeckung während 5 Jahren eine Erhöhung der Beiträge der aktiven Versicherten sowie der
 Arbeitgeberinnen und Arbeitgeber zu beschliessen.
-
 2 Weist die versicherungstechnische Bilanz der Pensionskasse keinen Fehlbetrag mehr auf, ist die
+
 Pensionskassenkommission ermächtigt, die Beiträge gemäss Art. 19a Abs. 3 um höchstens je ein Prozent
 herabzusetzen. Weist der Teuerungsausgleichsfonds eine Überdeckung aus, ist die Pensionskassenkommission
 ermächtigt, die Beiträge für die Teuerungsanpassung zu reduzieren.
@@ -564,8 +564,8 @@ Hypothekardarlehen an versicherte Personen 4
 
 1 Die Pensionskasse kann ihren versicherten Personen für die Finanzierung von selbstbewohntem Wohneigentum
 grundpfandgesicherte Darlehen gewähren.
-
 2 Sie darf für diesen Zweck höchsten einen Fünftel der ausgewiesenen Summe der Aktiven einsetzen.
+
 3 Die Pensionskassenkommission ordnet in einem Reglement insbesondere die Anspruchsvoraussetzungen, die
 Darlehensbegrenzung, die Laufzeit, den Zinssatz, die Abwicklung über eine Bank und das Verfahren.
 
@@ -686,11 +686,9 @@ Bisherige aktive Versicherte der Pensionskasse, die im Zeitpunkt des Inkrafttret
 des Pensionskassengesetzes das 59. Altersjahr vollendet haben, erhalten folgende jährlichen Spargutschriften des
 versicherten Lohnes:
 BVG-Alter der
-versicherten
-Person
+versicherten Person
 
 Jahre
-
 1.
 
 2.
@@ -780,8 +778,6 @@ Art. 28b
 1 Die wiederkehrenden Beiträge gemäss Art. 19a gelten erstmals für das Jahr 2009.
 2 Für das Jahr 2008 betragen die Beiträge der aktiv Versicherten und der Arbeitgeberinnen und Arbeitgeber:
 
-BVG-Alter
-
 aktive Versicherte
 
 Arbeitgeberinnen und
@@ -839,9 +835,15 @@ Arbeitgeber
 
 11.5
 
+11.0
+
+BVG-Alter
+
 Art. 29
 
-11.0
+Rechtskraft
+
+Art. 29
 
 Rechtskraft
 
@@ -922,3 +924,7 @@ Pensionskassenkommission
 17
 
 Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+18
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
