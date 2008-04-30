@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° gennaio 2008)
+del 16 marzo 2007 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -67,7 +67,7 @@ RS 632.10
 3
 RS 946.39
 4
-Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2007 7053).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007 (RU 2007 7053).
 
 1
 
@@ -267,7 +267,6 @@ BO
 BR
 BT
 BV
-BW
 BY
 BZ
 
@@ -294,7 +293,6 @@ Bolivia
 Brasile10
 Bhutan
 Isola Bouvet
-Botswana
 Bielorussia
 Belize
 
@@ -316,7 +314,8 @@ X
 
 X
 
-Aggiornato dal n. I dell’O del 4 lug. 2007 (RU 2007 3529).
+Aggiornato dal n. I dell’O del 4 lug. 2007 (RU 2007 3529). In vigore, per Botswana,
+Lesotho, Namibia, Sudafrica e Swaziland, dal 1° mag. 2008 (RU 2008 1763).
 Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) della tariffa
 doganale svizzera non sono applicabili alle merci originarie di questo Paese.
 L’aliquota di dazio preferenziale della voce di tariffa 1701 della tariffa doganale svizzera
@@ -482,7 +481,6 @@ LA
 LC
 LK
 LR
-LS
 LY
 MD
 ME
@@ -500,7 +498,6 @@ MV
 MW
 MY
 MZ
-NA
 NC
 NE
 NG
@@ -510,6 +507,8 @@ NR
 NU
 OM
 PA
+PE
+PF
 
 Indonesia
 India
@@ -529,7 +528,6 @@ Laos
 Santa Lucia
 Sri Lanka
 Liberia
-Lesotho
 Libia
 Moldavia
 Montenegro
@@ -547,7 +545,6 @@ Maldive
 Malawi
 Malesia
 Mozambico
-Namibia
 Nuova Caledonia
 Niger
 Nigeria
@@ -557,6 +554,8 @@ Nauru
 Niue
 Oman
 Panama
+Perù
+Polinesia Francese
 
 C
 
@@ -568,7 +567,6 @@ X
 
 X
 
-X
 X
 X
 
@@ -597,8 +595,6 @@ A
 
 B
 
-PE
-PF
 PG
 PH
 PK
@@ -619,7 +615,6 @@ SR
 ST
 SV
 SY
-SZ
 TC
 TD
 TF
@@ -643,9 +638,10 @@ VE
 VG
 VI
 VN
+VU
+WF
+WS
 
-Perù
-Polinesia Francese
 Papua Nuova Guinea
 Filippine
 Pakistan
@@ -666,7 +662,6 @@ Suriname
 Sao Tome e Principe
 El Salvador
 Siria
-Swaziland
 Isole Turks e Caicos
 Ciad
 Territori Francesi del Sud
@@ -690,6 +685,9 @@ Venezuela
 Isole Vergini Britanniche
 Isole Vergini Americane
 Vietnam
+Vanuatu
+Wallis e Futuna
+Samoa
 
 8
 
@@ -727,6 +725,9 @@ X
 X
 X
 
+X
+X
+
 632.911
 
 O sulle preferenze tariffali
@@ -737,31 +738,20 @@ B
 
 C
 
-VU
-WF
-WS
 XK
 YE
-ZA
 ZM
 ZW
 
-Vanuatu
-Wallis e Futuna
-Samoa
 Kosovo
 Jemen
-Sudafrica
 Zambia
 Zimbabwe
 
 X
+X
 
 D
-
-X
-X
-X
 
 9
 
@@ -879,8 +869,8 @@ esente
 40.00
 40.00
 
-Aggiornato dal n. II cpv. 1 dell'O del 7 dic. 2007 (RU 2007 7053).
-RS 632.10, All.
+Aggiornato dal n. II cpv. 1 dell’O del 7 dic. 2007 (RU 2007 7053).
+RS 632.10 allegato
 
 632.911
 
@@ -903,15 +893,6 @@ applicabile
 1481, 1491
 2410, 2510
 
-esente
-esente
-
-2781
-2791
-3211, 3291
-3311, 3391
-3400
-
 0208.
 
 0210.
@@ -924,11 +905,17 @@ esente
 0402.
 0403.
 
+0405.
 14
 15
 16
 17
 
+2781
+2791
+3211, 3291
+3311, 3391
+3400
 3610
 3691
 1000
@@ -957,6 +944,16 @@ esente
 9031, 9041
 9049, 9061
 9072/9079
+2011, 2091
+
+esente
+esente
+
+esente
+esente
+esente
+esente
+esente
 
 Aliquota normale meno
 
@@ -974,13 +971,6 @@ Aliquota normale meno
 6.00
 15.00
 22.50
-
-esente
-esente
-esente
-esente
-esente
-
 30.00
 15.00
 14
@@ -1007,6 +997,7 @@ esente + em17
 esente + em
 esente + em
 esente + em
+esente + em
 
 0208.9090: cosce di rana = aliquota normale meno Fr. 15.00; altri = esente
 ex 0305.2000: di pesci di mare, anguille e salmoni = esente
@@ -1024,7 +1015,6 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-0405. 2011, 2091
 0406. 1010
 1020
 1090
@@ -1068,7 +1058,7 @@ applicabile
 9010/9011
 9020/9021
 9090
-
+0704. 1010/1011
 18
 19
 
@@ -1076,7 +1066,6 @@ applicabile
 
 Aliquota normale meno
 
-esente + em
 6.00
 8.00
 10.00
@@ -1128,6 +1117,8 @@ esente
 
 5.00
 
+esente
+
 0409.0000: miele d’acacia = aliquota normale meno Fr. 30.00; altri, in vasi di ceramica
 fino a 1 kg = Fr. 19.00; altri = Fr. 38.00
 0602.9091: piante da ornamento = Fr. 2.00; altri = Fr. 15.00
@@ -1141,7 +1132,15 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-0704. 1010/1011
+0705.
+
+0706.
+
+0707.
+0708.
+
+0709.
+
 1020/1021
 1090/1091
 2010/2011
@@ -1155,7 +1154,7 @@ applicabile
 9070/9071
 9080/9081
 9090
-0705. 1111/1118
+1111/1118
 1120/1121
 1191/1198
 1910/1911
@@ -1165,7 +1164,7 @@ applicabile
 1950/1951
 1990/1991
 2110/2111
-0706. 1010/1011
+1010/1011
 1020/1021
 1030/1031
 9011/9018
@@ -1175,9 +1174,9 @@ applicabile
 9050/9051
 9060/9061
 9090
-0707. 0010/0011
+0010/0011
 0020/0021
-0708. 1010
+1010
 1011
 1020
 1021
@@ -1189,15 +1188,16 @@ applicabile
 9080
 9081
 9090
-0709. 2090
+2090
 3010
 3011
 4010/4011
 4020/4021
+4090/4091
+6011
 
 esente
 esente
-esente
 5.00
 esente
 esente
@@ -1246,6 +1246,8 @@ esente
 5.00
 5.00
 5.00
+5.00
+esente
 
 Aliquota normale meno
 
@@ -1278,13 +1280,13 @@ applicabile
 
 0809.
 
+0810.
+
 20
 21
 
 14
 
-4090/4091
-6011
 7010/7011
 7090
 9040/9041
@@ -1328,9 +1330,9 @@ applicabile
 4012/4013
 4015/4093
 4095
+1010/1011
+2010/2011
 
-5.00
-esente
 5.00
 5.00
 5.00
@@ -1384,6 +1386,8 @@ esente
 esente
 esente
 esente
+esente
+esente
 
 5.00
 
@@ -1401,8 +1405,6 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-0810. 1010/1011
-2010/2011
 2020/2021
 2030
 5000/9094
@@ -1442,16 +1444,16 @@ applicabile
 1106. 1090
 2010
 3010
+1107. 1019, 2019
 22
 23
 24
 25
 26
+27
 
 Aliquota normale meno
 
-esente
-esente
 esente
 esente
 esente
@@ -1502,6 +1504,8 @@ esente
 
 27
 
+esente
+
 0812.9080 fragole = aliquota normale meno Fr. 2.00; altri = aliquota normale meno
 Fr. 5.00
 ex 0813.4081: frutta tropicali = aliquota normale meno Fr. 2.00
@@ -1509,6 +1513,7 @@ ex 0813.4092/4099: frutta tropicali = aliquota normale meno Fr. 8.00
 ex 0813.5021/5029: frutta tropicali = aliquota normale meno Fr. 2.00
 ex 1008.9059: Quinoa (Chenopodium quinoa), Amarant (Amarantus tricolor), Kañiwa
 (Chenopodium pallidi-caule) = exempt
+ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
 
 15
 
@@ -1521,7 +1526,6 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-1107. 1019, 2019
 1108. 1110/1120
 1190
 1210/1220
@@ -1562,42 +1566,42 @@ applicabile
 1404. 2090
 1501. 0018/0019
 0028/0029
-27
+1502. 0091/0099
+1504. 1098/1099
 28
 
 16
 
-Aliquota normale meno
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+Aliquota normale meno
 
 5.00
 5.00
@@ -1613,8 +1617,9 @@ esente
 esente
 28
 28
+28
+28
 
-ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
 ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
@@ -1632,38 +1637,52 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-1502. 0091/0099
-1504. 1098/1099
+1505.
+1506.
+1508.
+1509.
+1510.
+1511.
+1512.
+
+1513.
+
+1514.
+1515.
+
+1516.
+1517.
+
 2091/2099
 3091/3099
-1505. 0011
+0011
 0091
 0099
-1506. 0091/0099
-1508. 1090
+0091/0099
+1090
 9018/9019
 9098/9099
-1509. 1091/1099
+1091/1099
 9091/9099
-1510. 0091/0099
-1511. 1090
+0091/0099
+1090
 9018/9019
 9098/9099
-1512. 1190
+1190
 1918/1919
 1998/1999
 2190
 2991/2999
-1513. 1190
+1190
 1918/1919
 1998/1999
 2190
 2918/2919
 2998/2999
-1514. 1190, 1991
+1190, 1991
 1999, 9190
 9991, 9999
-1515. 2190
+2190
 2991/2999
 3091/3099
 5019
@@ -1672,20 +1691,20 @@ applicabile
 9028/9029
 9038/9039
 9098/9099
-1516. 1091/1099
+1091/1099
 2092/2098
-1517. 1062, 1067
+1062, 1067
 1072, 1077
 1082, 1087
 1092, 1097
 9062, 9067
 
+1518. 0011
+0019
 29
 
 Aliquota normale meno
 
-28
-28
 28
 28
 
@@ -1735,6 +1754,9 @@ esente + em
 esente + em
 esente + em
 esente + em
+28
+
+2.00
 
 ex 1506.0091/0099: olio di piede di bue, grassi e oli di ossa, per usi tecnici = esente
 
@@ -1749,8 +1771,6 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-1518. 0011
-0019
 0081
 0089/0092
 0093
@@ -1793,13 +1813,12 @@ applicabile
 2001. 9011
 9020
 9098
-
+2002. 9010
 30
 31
+32
 
 18
-
-28
 
 esente
 esente
@@ -1816,7 +1835,6 @@ cd30: esente
 
 Aliquota normale meno
 
-2.00
 5.00
 40.00
 
@@ -1853,8 +1871,12 @@ esente
 esente + em
 31
 
+32
+
 cd: contingente doganale
 ex 2001.9098: capperi in recipienti non eccedenti 5 kg = esente
+ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
+il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
 
 632.911
 
@@ -1865,7 +1887,6 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-2002. 9010
 2004. 1012
 1014, 1092
 1094
@@ -1902,8 +1923,11 @@ applicabile
 9069
 9098
 9099
-
-32
+2101. 1100
+1211
+1219
+1291
+1299
 
 33
 34
@@ -1912,14 +1936,13 @@ applicabile
 37
 38
 
-Aliquota normale meno
-32
+esente + em
+esente + em
+esente + em
+esente + em
+esente + em
 
-esente + em
-esente + em
-esente + em
-esente + em
-esente + em
+Aliquota normale meno
 
 30 %
 30 %
@@ -1972,8 +1995,12 @@ esente
 38
 38
 
-ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
-il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
+127.50
+esente + em
+127.50
+esente + em
+esente
+
 anche con aggiunta di sale o di altre sostanze di conservazione o di condimento;
 polpe, puré e concentrati di pomodori, in recipienti non ermeticamente chiusi = aliquota
 normale meno 30 %
@@ -1996,64 +2023,78 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-2101. 1100
-1211
-1219
-1291
-1299
+2102.
+
+2103.
+2104.
+2105.
+2106.
+2106.
+
+2201.
+2202.
+2204.
+
+2205.
+2207.
+2208.
+
+2309.
+2402.
+2403.
+
+39
+40
+41
+
+20
+
 2011
 2019
 2091
 2099/3000
-2102. 1091
+1091
 1099
 2011
 2019
 2021
 2029/3000
-2103. 1000/2000
+1000/2000
 3011
 3018/9000
-2104. 1000
+1000
 2000
-2105. 0010/0053
-2106. 1011
+0010/0053
+1011
 1019/9010
-2106. 9021/9023
+9021/9023
 9024
 9029/9030
 9040
 9050/9096
 9099
-2201. 1000
-2202. 1000
+1000
+1000
 9090
-2204. 2150
+2150
 2941/2942
 2950
 3000
-2205. 1020, 9020
-2207. 1000/2000
-2208. 2011
+1020, 9020
+1000/2000
+2011
 2021
 5019
 6010/9010
 9021
 9022
 9099
-
-39
-40
-
-20
+1021/1029
+2010/2020
+9100/9920
 
 Aliquota normale meno
 
-127.50
-esente + em
-127.50
-esente + em
-esente
 esente + em
 esente
 esente + em
@@ -2099,9 +2140,15 @@ esente
 
 29.00
 40.00
+50 %
+
+41
+
+esente
 
 ex 2106.9021/9023: diversi da quelli a base di frutta a granella = esente + em
 ex 2106.9024: diversi da quelli a base di frutta a granella = esente
+ex 2402.2010/2020: «Beedies» = esente
 
 632.911
 
@@ -2112,9 +2159,6 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-2309. 1021/1029
-2402. 2010/2020
-2403. 9100/9920
 2501. 0010/
 2706.0000
 2708. 1000
@@ -2155,15 +2199,14 @@ applicabile
 3809. 1010
 3809. 1090/
 3811.2900
-41
+3811. 9090/
+3813.0000
+3814. 0090/
+3816.0000
 42
 
 Aliquota normale meno
 
-50 %
-41
-
-esente
 esente
 esente
 esente
@@ -2199,8 +2242,9 @@ esente
 esente
 4.50
 esente
+esente
+esente
 
-ex 2402.2010/2020: «Beedies» = esente
 3604.1000/9000: dalla Cina = aliquota normale meno 30 %; dagli altri Paesi in sviluppo
 = esente
 
@@ -2215,10 +2259,6 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-3811. 9090/
-3813.0000
-3814. 0090/
-3816.0000
 3817. 0090/
 3822.0000
 3823. 1110/1190
@@ -2260,14 +2300,15 @@ applicabile
 5702. 3100/
 5704.9000
 5705. 0000
+5801. 1000/
+6304.9990
 43
+44
 
 22
 
 Aliquota normale meno
 
-esente
-esente
 esente
 esente
 esente
@@ -2303,7 +2344,11 @@ esente
 50 %
 44
 
+50 %
+
 5608.9000: di juta = aliquota normale meno 75 %; altri = aliquota normale meno 50 %
+5705.0000: di fibre di cocco = aliquota normale meno 75 %; altri = aliquota normale
+meno 50 %
 
 632.911
 
@@ -2314,8 +2359,6 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
-5801. 1000/
-6304.9990
 6305. 1000
 6305. 2000/
 6309.0000
@@ -2325,12 +2368,10 @@ applicabile
 6602. 0000/
 9706.0000
 
-44
 45
 
 Aliquota normale meno
 
-50 %
 esente
 50 %
 esente
@@ -2340,8 +2381,6 @@ esente
 
 esente
 
-5705.0000: di fibre di cocco = aliquota normale meno 75 %; altri = aliquota normale
-meno 50 %
 6601.1000/9900: da Macao = aliquota normale meno 30 %; dagli altri Paesi in sviluppo
 = esente
 
@@ -2386,8 +2425,8 @@ raffinazione
 
 24
 
-Introdotto dal n. II cpv. 2 dell'O del 7 dic. 2007 (RU 2007 7053).
-RS 632.10, All.
+Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053).
+RS 632.10 allegato
 
 O sulle preferenze tariffali
 

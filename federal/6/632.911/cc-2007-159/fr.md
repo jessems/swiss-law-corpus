@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er janvier 2008)
+du 16 mars 2007 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -66,7 +66,7 @@ RS 632.10
 3
 RS 946.39
 4
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2007 7053).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007 (RO 2007 7053).
 
 1
 
@@ -260,8 +260,6 @@ BO
 BR
 BT
 BV
-BW
-BY
 
 Afghanistan
 Antigua-et-Barbuda
@@ -286,12 +284,11 @@ Bolivie
 Brésil10
 Bhoutan
 Ile Bouvet
-Botswana
-Bélarus
 
 X
 
 9
+
 10
 
 D
@@ -307,7 +304,9 @@ X
 
 X
 
-Mise à jour selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3529).
+Mise à jour selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3529), avec effet au 1er mai
+2008 pour l’Afrique du Sud, le Botswana, le Lesotho, la Namibie et le Swaziland,
+(RO 2008 1763).
 Les droits de douane préférentiels des numéros 0901.1200/2200 (café) du tarif des
 douanes suisses ne sont pas applicables aux marchandises originaires de ce pays.
 Les droits de douane préférentiels de la position 1701 du tarif des douanes suisses
@@ -325,6 +324,7 @@ A
 
 B
 
+BY
 BZ
 CD
 CF
@@ -361,8 +361,8 @@ GT
 GU
 GW
 GY
-HN
 
+Bélarus
 Belize
 République démocratique du Congo
 République centrafricaine
@@ -399,7 +399,6 @@ Guatemala
 Guam
 Guinée-Bissau
 Guyana
-Honduras
 
 11
 
@@ -454,10 +453,7 @@ A
 
 B
 
-C
-
-D
-
+HN
 HT
 ID
 IN
@@ -477,7 +473,6 @@ LA
 LC
 LK
 LR
-LS
 LY
 MD
 ME
@@ -495,7 +490,6 @@ MV
 MW
 MY
 MZ
-NA
 NC
 NE
 NG
@@ -505,6 +499,7 @@ NR
 NU
 OM
 
+Honduras
 Haïti
 Indonésie
 Inde
@@ -524,7 +519,6 @@ Laos
 Sainte-Lucie
 Sri Lanka
 Libéria
-Lesotho
 Libye
 Moldova
 Monténégro
@@ -542,7 +536,6 @@ Maldives
 Malawi
 Malaisie
 Mozambique
-Namibie
 Nouvelle-Calédonie
 Niger
 Nigéria
@@ -552,17 +545,20 @@ Nauru
 Nioué
 Oman
 
-X
+C
+
+D
 
 X
 
 X
+
+X
 X
 X
 
 X
 
-X
 X
 X
 
@@ -614,7 +610,6 @@ SR
 ST
 SV
 SY
-SZ
 TC
 TD
 TF
@@ -661,7 +656,6 @@ Suriname
 Sao Tomé-et-Principe
 El Salvador
 Syrie
-Swaziland
 Iles Turks et Caicos
 Tchad
 Terres australes françaises
@@ -735,7 +729,6 @@ WF
 WS
 XK
 YE
-ZA
 ZM
 ZW
 
@@ -745,7 +738,6 @@ Wallis-et-Futuna
 Samoa
 Kosovo
 Yémen
-Afrique du Sud
 Zambie
 Zimbabwe
 
@@ -870,7 +862,7 @@ exempt
 9.00
 40.00
 
-Mise à jour selon le ch. II al. 1 de l'O du 7 déc. 2007 (RO 2007 7053).
+Mise à jour selon le ch. II al. 1 de l’O du 7 déc. 2007 (RO 2007 7053).
 RS 632.10 annexe
 
 632.911
@@ -2365,7 +2357,7 @@ tarif47
 
 Désignation de la marchandise
 
-Introduite par le ch. II al. 2 de l'O du 7 déc. 2007 (RO 2007 7053).
+Introduite par le ch. II al. 2 de l’O du 7 déc. 2007 (RO 2007 7053).
 RS 632.10 Annexe
 
 Ordonnance sur les préférences tarifaires

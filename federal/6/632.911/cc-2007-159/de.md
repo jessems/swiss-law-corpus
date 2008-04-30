@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-de-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2008)
+vom 16. März 2007 (Stand am 1. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -260,7 +260,6 @@ BO
 BR
 BT
 BV
-BW
 BY
 
 Afghanistan
@@ -286,7 +285,6 @@ Bolivien
 Brasilien10
 Bhutan
 Bouvet-Insel
-Botsuana
 Belarus
 
 X
@@ -307,7 +305,8 @@ X
 X
 X
 
-Bereinigt gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3529).
+Bereinigt gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3529), betreffend Botsuana,
+Lesotho, Namibia, Südafrika und Swasiland in Kraft seit 1. Mai 2008 (AS 2008 1763).
 Die Präferenzansätze der Nrn. 0901.1200/2200 (Kaffee) des schweizerischen Zolltarifs
 sind auf Waren mit Ursprung in diesem Land nicht anwendbar.
 Der Präferenzansatz der Position 1701 des schweizerischen Zolltarifs (Rohr- und Rübenzucker sowie chemisch reine Saccharose, fest) ist auf Waren mit Ursprung in diesem
@@ -472,7 +471,6 @@ LA
 LC
 LK
 LR
-LS
 LY
 MD
 ME
@@ -490,7 +488,6 @@ MV
 MW
 MY
 MZ
-NA
 NC
 NE
 NG
@@ -500,6 +497,8 @@ NR
 NU
 OM
 PA
+PE
+PF
 
 Indonesien
 Indien
@@ -519,7 +518,6 @@ Laos
 St. Lucia
 Sri Lanka
 Liberia
-Lesotho
 Libyen
 Moldau
 Montenegro
@@ -537,7 +535,6 @@ Malediven
 Malawi
 Malaysia
 Mosambik
-Namibia
 Neukaledonien
 Niger
 Nigeria
@@ -547,6 +544,8 @@ Nauru
 Niue-Insel
 Oman
 Panama
+Peru
+Französisch-Polynesien
 
 C
 
@@ -558,7 +557,6 @@ X
 
 X
 
-X
 X
 X
 
@@ -587,8 +585,6 @@ A
 
 B
 
-PE
-PF
 PG
 PH
 PK
@@ -609,7 +605,6 @@ SR
 ST
 SV
 SY
-SZ
 TC
 TD
 TF
@@ -633,9 +628,10 @@ VE
 VG
 VI
 VN
+VU
+WF
+WS
 
-Peru
-Französisch-Polynesien
 Papua-Neuguinea
 Philippinen
 Pakistan
@@ -656,7 +652,6 @@ Suriname
 São Tomé und Principe
 El Salvador
 Syrien
-Swasiland
 Turks- und Caicosinseln
 Tschad
 Französische Gebiete im südlichen Eismeer
@@ -680,6 +675,9 @@ Venezuela
 Britische Jungferninseln
 Amerikanische Jungferninseln
 Vietnam
+Vanuatu
+Wallis und Futuna
+Samoa
 
 8
 
@@ -717,6 +715,9 @@ X
 X
 X
 
+X
+X
+
 632.911
 
 Zollpräferenzenverordnung
@@ -727,31 +728,20 @@ B
 
 C
 
-VU
-WF
-WS
 XK
 YE
-ZA
 ZM
 ZW
 
-Vanuatu
-Wallis und Futuna
-Samoa
 Kosovo
 Jemen
-Südafrika
 Sambia
 Simbabwe
 
 X
+X
 
 D
-
-X
-X
-X
 
 9
 
