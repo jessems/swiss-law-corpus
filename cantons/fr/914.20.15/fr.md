@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/26945/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/26946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ du 1er mai 2007
 
 fixant, pour la période annuelle d’assurance, les primes dues
 à Sanima et les montants maximaux de la valeur estimative
-des espèces assurées
+des espèces assurées 1)
+1) Selon
+
+l’ordonnance du 8 avril 2008 (ROF 2008_040), les primes restent
+inchangées pour la période d’assurance 2008/09.
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur
@@ -41,8 +45,6 @@ a) Espèce bovine
 – animaux d’élevage et de rente de 2 ans et plus
 – veaux à l’engrais
 – gros bétail à l’engrais
-b) Espèce équine
-– tous les animaux
 
 Fr./animal
 
@@ -51,11 +53,12 @@ Fr./animal
 7.50
 2.–
 3.–
-2.–
 1
 
 Primes dues à Sanima – O
 
+b) Espèce équine
+– tous les animaux
 c) Espèce porcine
 – truies (y compris les porcelets non sevrés)
 – porcelets sevrés (9 à 25 kg)
@@ -72,6 +75,7 @@ e) Volaille
 
 914.20.15
 
+2.–
 2.–
 –.60
 –.80
@@ -95,8 +99,8 @@ Art. 2
 Primes dues par les marchands de bétail (art. 27 LAAR)
 1 Les primes dues par les marchands de bétail pour leur activité
 commerciale sont fixées comme il suit :
-a) Taxe fixe
 Fr.
+a) Taxe fixe
 – pour le commerce des chevaux, des mulets, des ânes
 ou du gros bétail (bétail bovin âgé de plus de
 3 mois)
@@ -109,24 +113,24 @@ b) Taxe proportionnelle sur le trafic annuel moyen
 4.25
 – par tête de bétail bovin âgé de plus de 3 mois
 1.70
-– par tête de petit bétail (veaux jusqu’à l’âge de
-3 mois, moutons, chèvres, porcs d’élevage
-et d’engrais)
-–.40
-– par porcelet ou jeune porc
-–.20
+
 2
 
 Primes dues à Sanima – O
 
 914.20.15
 
+–
+
+par tête de petit bétail (veaux jusqu’à l’âge de
+3 mois, moutons, chèvres, porcs d’élevage
+et d’engrais)
+–.40
+– par porcelet ou jeune porc
+–.20
 2 Le montant de ces primes dues est arrêté et encaissé par la Direction des
-
 institutions, de l’agriculture et des forêts lors de la délivrance des patentes.
-
 3 Les primes fondées sur l’effectif du bétail que les marchands de bétail
-
 possèdent habituellement, fixées selon les critères de l’article 1, sont
 encaissées par Sanima.
 Art. 3
@@ -178,6 +182,12 @@ i) Poissons élevés en pisciculture
 
 5.–
 
+3
+
+Primes dues à Sanima – O
+
+914.20.15
+
 Art. 5
 Abrogation
 L’ordonnance du 12 avril 2005 fixant, pour la période d’assurance
@@ -186,10 +196,5 @@ assurées (RSF 914.20.15) est abrogée.
 Art. 6
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er mai 2007.
-3
-
-Primes dues à Sanima – O
-
-914.20.15
 
 4
