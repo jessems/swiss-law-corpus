@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "921.101"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/74131/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/74134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14675"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ Abgrenzung von Wald und Bauzonen
 Waldfeststellungen zur Abgrenzung von Wald und Bauzonen erfolgen in der Regel bei der Gesamtrevision einer Ortsplanung. Der Gemeinderat
 veranlasst nach den Weisungen des Kantonsforstamtes die Aufnahme der Waldgrenze und den Eintrag in den Zonenplan.
 § 5
-Nachführung von Waldgren-zen
+Nachführung von Waldgrenzen
 
 Die Gemeinden veranlassen in der amtlichen Vermessung die Nachführung der durch Waldfeststellungen oder Rodungsbewilligungen
 rechtskräftig festgelegten Waldgrenzen.
@@ -89,7 +89,7 @@ III.
 Betreten und Befahren des Waldes
 
 § 6
-Gesuche für bewilligungs-pflichtige Veranstaltungen
+Gesuche für bewilligungspflichtige Veranstaltungen
 1 Gesuche um die Durchführung von bewilligungspflichtigen Veranstaltungen im Wald gemäss Art. 16 KWaG sind drei Monate vor dem
 
 Veranstaltungsdatum in dreifacher Ausführung beim zuständigen Gemeinderat einzureichen. Sie haben folgende Angaben und Unterlagen zu
@@ -136,11 +136,12 @@ Bienenhäuschen
 1 Bienenhäuschen dürfen nur für die Dauer von zehn Jahren bewilligt werden.
 2 Wird die Bewilligung nicht vor Ablauf ihrer Dauer verlängert, so ist die Anlage innert dreier Monate zu entfernen.
 
-§ 12
+§ 12 8)
 Umweltgefährdende Stoffe
-1 Die Verwendung von umweltgefährdenden Stoffen richtet sich nach den Bestimmungen des Bundesrechts.
-2 Das Kantonsforstamt ist zuständig für die Erteilung der Fachbewilligung für den Wald und für die Erteilung von Anwendungsbewilligungen.
-3 Kantonale Fachstellen gemäss Art. 25 Abs. 2 WaV sind das Kantonale Laboratorium und das Kantonsforstamt.
+1 Die Verwendung umweltgefährdender Stoffe richtet sich nach den Bestimmungen der ChemRRV.
+2 Das Kantonsforstamt erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln im Wald nach Anhang 2.5 Ziffer 1.2 Abs. 3
+
+ChemRRV.
 
 V.
 
@@ -185,7 +186,7 @@ und das kantonale Waldinventar.
 
 erheben.
 § 16
-Waldfunktions-plan
+Waldfunktionsplan
 1 Der Waldfunktionsplan dient der nachhaltigen Sicherstellung der öffentlichen Interessen am Wald. Er gibt Auskunft über die Waldfunktionen
 
 und deren Gewichtung, definiert die langfristigen Ziele der Walderhaltung und legt die notwendigen Massnahmen fest.
@@ -298,7 +299,7 @@ wird aufgrund der Waldfläche, der Einnahmen aus dem Holzverkauf und der Erträg
 Aren. 6)
 
 § 24
-Verfahren für Beiträge an Holzenergie-nutzungsanlagen
+Verfahren für Beiträge an Holzenergienutzungsanlagen
 1 Gesuche um Beiträge für den Bau von Holzenergienutzungsanlagen sind mit den erforderlichen Projektunterlagen vor Baubeginn an das
 
 Baudepartement zu richten.
@@ -331,14 +332,14 @@ Rhein, Stetten und Thayngen.
 5 Der Kantonsforstmeister bzw. die Kantonsforstmeisterin betreut den 2. Forstkreis.
 § 26
 
-Kantonsforstbe-trieb
+Kantonsforstbetrieb
 
 Der Kantonsforstbetrieb umfasst den Wald im Eigentum des Kantons. Der Kantonsforstbetrieb ist dem Kantonsforstmeister bzw. der
 Kantonsforstmeisterin unterstellt.
 
 VIII. Schlussbestimmungen
 § 27
-Aufhebung bis-herigen Rechts
+Aufhebung bisherigen Rechts
 
 Die nachstehenden Erlasse werden aufgehoben:
 a)
@@ -407,3 +408,5 @@ Januar 2008 (Amtsblatt 2007, S. 1807).
 2008 (Amtsblatt 2007, S. 1807).
 7) Fassung gemäss RRB vom 18. März 2008, in Kraft getreten am 1. April 2008
 (Amtsblatt 2008, S. 397, S. 456).
+8) Fassung gemäss RRB vom 22. April 2008, in Kraft getreten am 1. Mai 2008
+(Amtsblatt 2008, S. 539).
