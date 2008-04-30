@@ -4,8 +4,8 @@ sr: "824.014"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/771"
 title: "Ordinanza del DFE del 22 dicembre 2003 sulle indennità ai membri delle commissioni del servizio civile"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20060101-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/771/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-771-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del servizio civile
 
 824.014
 
-del 22 dicembre 2003 (Stato 9 maggio 2006)
+del 22 dicembre 2003 (Stato 1° maggio 2008)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 17 capoverso 2 dell’ordinanza del 3 giugno 19961 sulle commissioni;
@@ -24,7 +24,10 @@ del servizio civile (OCSC);
 d’intesa con il Dipartimento federale delle finanze,
 ordina:
 
-Sezione 1: Indennità ai membri della commissione d’ammissione
+Sezione 1:
+
+Indennità ai membri della commissione d’ammissione
+
 (art. 18 LF del 6 ott. 19953 sul servizio civile)
 
 Art. 1
@@ -153,12 +156,12 @@ comprovato, tuttavia fino a un massimo di 70 franchi per persona assistita.7
 
 2
 
-Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+Nuovo tetsto giusta il n. I dell’O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
 (RU 2006 1715).
 RS 824.0
-Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+Nuovo tetsto giusta il n. I dell’O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
 (RU 2006 1715).
-Nuovo tetsto giusta il n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+Nuovo tetsto giusta il n. I dell’O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
 (RU 2006 1715).
 
 Indennità ai membri delle commissioni del servizio civile
@@ -213,53 +216,16 @@ c.
 
 il presidente vista i conteggi dei membri della presidenza.
 
-Sezione 2: Indennità ai membri della commissione di riconoscimento
-(art. 43 LF del 6 ott. 19959 sul servizio civile)
+Sezione 2:9
 
-Art. 6
+....
 
-Indennità giornaliere
+Art. 6 a 8
 
-1 L’indennità giornaliera ammonta a 150 franchi.
-2 L’indennità giornaliera per i membri che esercitano un’attività lucrativa indipen-
+Sezione 3:
 
-dente ammonta a 250 franchi.
-3 La preparazione delle riunioni è inclusa nell’indennità giornaliera.
-4 Per
+Disposizioni comuni
 
-le prestazioni fornite al di fuori delle riunioni, d’intesa con l’organo
-d’esecuzione il presidente riceve indennità giornaliere calcolate sulla base del lavoro
-svolto.
-
-8
-9
-
-Introdotto dal n. I dell'O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
-(RU 2006 1715).
-RS 824.0
-
-3
-
-824.014
-
-Prestazione di lavoro di pubblico interesse
-
-5 Il presidente decide, sentito l’organo d’esecuzione, quando è possibile accordare ai
-
-membri indennità giornaliere supplementari per lo studio di atti speciali, la preparazione di conferenze e la redazione di rapporti; vista i conti relativi a queste attività.
-Art. 7
-
-Altre indennità
-
-Per i pareri trattati per via di circolazione degli atti, i membri ricevono un’indennità
-di 100 franchi per invio.
-Art. 8
-
-Conteggi
-
-I membri presentano semestralmente i loro conteggi all’organo d’esecuzione.
-
-Sezione 3: Disposizioni comuni
 Art. 9
 
 Metà indennità giornaliera
@@ -272,14 +238,29 @@ Partenza la vigilia
 
 I membri che esercitano un’attività lucrativa e che devono effettuare la trasferta alla
 vigilia di una riunione o di una manifestazione ricevono un’indennità di 100 franchi.
+8
+9
+
+Introdotto dal n. I dell’O del DFE del 20 apr. 2006, in vigore dal 1° gen. 2006
+(RU 2006 1715).
+Abrogata dal n. I dell’O del DFE del 15 apr. 2008 (RU 2008 1795).
+
+3
+
+824.014
 Art. 11
+
+Prestazione di lavoro di pubblico interesse
 
 Indennità versate al presidente
 
 Le indennità versate al presidente di ogni commissione sono fissate secondo i tassi
 applicati ai membri che esercitano un’attività lucrativa indipendente.
 
-Sezione 4: Disposizioni finali
+Sezione 4:
+
+Disposizioni finali
+
 Art. 12
 
 Diritto previgente: abrogazione
