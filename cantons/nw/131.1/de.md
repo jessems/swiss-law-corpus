@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "131.1"
 title: "Einführungsverordnung zum Bundesgesetz über die politischen Rechte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68295/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/68296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13323"
 format: "pdf"
 ---
@@ -35,17 +35,13 @@ Das Stimmrecht in eidgenössischen Angelegenheiten richtet sich nach Art. 74 der
 Artikeln 1 und 2 des Bundesgesetzes.
 § 3
 
-Politischer Wohnsitz
+Politischer Wohnsitz 15
 
-1 Die Stimmabgabe erfolgt am politischen Wohnsitz, nämlich in der Gemeinde, wo der Stimmberechtigte wohnt und
-angemeldet ist.
-2 Personen, deren politischer Wohnsitz unklar ist, können vom Stimmregisterführer aufgefordert werden, sich darüber
-auszuweisen, dass sie nicht an einem andern Ort stimmberechtigt sind; dieser Ausweis kann insbesondere von
-Bevormundeten, Wochenaufenthaltern und Ehefrauen, die ohne richterliche Anordnung von ihrem Gatten getrennt
-leben, verlangt werden.
-3 Stimmberechtigte, die am Abstimmungstag oder an einem der vier vorangehenden Tage in eine Gemeinde zuziehen
-und hier ihr Stimmrecht ausüben wollen, haben sich darüber auszuweisen, dass sie das Stimmrecht in der betreffenden
-Abstimmung an ihrem bisherigen politischen Wohnsitz nicht ausgeübt haben.
+1 Die Stimmabgabe erfolgt in der Gemeinde, in welcher die stimmberechtigte Person wohnt und angemeldet ist
+(politischer Wohnsitz).
+2 Personen, deren politischer Wohnsitz unklar ist, können von der Stimmregisterführerin oder vom Stimmregisterführer
+aufgefordert werden, sich darüber auszuweisen, dass sie nicht an einem anderen Ort stimmberechtigt sind; dieser
+Ausweis kann insbesondere von Bevormundeten und Wochenaufenthaltern verlangt werden.
 
 § 3a
 
@@ -92,7 +88,6 @@ für jedes Nebenlokal ein Abstimmungsbüro von zwei bis vier Mitgliedern und min
 b) kommunales Abstimmungsbüro
 
 1 Das kommunale Abstimmungsbüro setzt sich zusammen aus dem Abstimmungsbüro des Hauptlokals und
-
 mindestens je einem Mitglied, das der Gemeinderat aus den Abstimmungsbüros allfälliger Nebenlokale bezeichnet.
 2 Der Gemeinderat bestimmt den Präsidenten und den Vizepräsidenten des kommunalen Abstimmungsbüros.
 
@@ -173,7 +168,6 @@ In weitläufigen Gemeinden kann der Gemeinderat zusätzlich zum Hauptlokal Neben
 
 1 In und vor dem Gebäude, in welchem sich das Abstimmungslokal befindet, ist jede Propaganda und jeder
 Beeinflussungsversuch untersagt.
-
 2 Ebenso ist das Sammeln von Unterschriften oder von Gaben verboten.
 
 § 18
@@ -181,6 +175,7 @@ Beeinflussungsversuch untersagt.
 Urnen
 
 1 Für alle eidgenössischen Abstimmungen sind Urnen zu verwenden; sie sind durch die Gemeinden zu beschaffen.
+
 2 Die Urnen müssen verschliessbar sein; Einwurföffnung und Verschluss müssen ausserdem versiegelt oder plombiert
 werden können.
 
@@ -255,6 +250,8 @@ diesen gegen Verrechnung der Kosten die kantonale Datenverarbeitungsanlage zur V
 
 2.
 
+§ 25
+
 Vorderseite
 a)
 
@@ -278,9 +275,6 @@ e)
 Hinweis auf die Vorschriften zur persönlichen und brieflichen Stimmabgabe.
 
 Rückseite
-
-§ 25
-
 a)
 
 Auszug der Vorschriften über die briefliche Stimmabgabe (§§ 32, 33 und 34);
@@ -372,9 +366,9 @@ Gemeindeverwaltung eingeworfen oder durch einen Vertreter dem Abstimmungsbüro �
 
 ... 8
 
-§ 36
-
 Prüfung 8
+
+§ 36
 
 1 Mindestens zwei Mitglieder des Abstimmungsbüros haben während des Urnengangs zu prüfen, ob die brieflichen
 Stimmabgaben gültig sind; zu diesem Zweck sind die eingegangenen Rückantwortkuverts ungeöffnet zu übergeben.
@@ -602,7 +596,6 @@ Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 2 Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes 5 in
-
 Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
 vom 15. April 1967 zur Bundesgesetzgebung über die eidgenössischen Wahlen und Abstimmungen.
@@ -671,3 +664,7 @@ Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; vom Bund
 14
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+15
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
