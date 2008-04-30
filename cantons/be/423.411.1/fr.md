@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Verordnung über die kulturellen Kommissionen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/117622/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/117632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ commission de photographie et de cinéma,
 
 g
 
-commission des arts appliqués.
+... [Abrogée le 5. 3. 2008]
 
 Art. 2
 Tâches générales
@@ -180,3 +180,6 @@ des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2
 2.11.2005 O
 ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
+5.3.2008 O
+ROB 08–32 (II.); O sur l’organisation et les tâches de la Direction de l’instruction publique (Ordonnance
+d’organisation INS, OO INS); en vigueur dès le 1. 5. 2008
