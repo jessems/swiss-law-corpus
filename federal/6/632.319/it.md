@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2008-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080415-it-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nel traffico con partner di libero scambio
 (escluse la Comunità europea e l’Associazione europea
 di libero scambio)
 (Ordinanza sul libero scambio 2)1
-del 27 giugno 1995 (Stato 15 aprile 2008)
+del 27 giugno 1995 (Stato 1° maggio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19822 sulle misure
@@ -55,9 +55,8 @@ RS 632.10
 5
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3483).
 6
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3483). Per l’Unione doganale
-dell’Africa australe (art. 1 lett. a–b), l’entrata in vigore sarà stabilita più ulteriormente
-(RU 2007 3483).
+Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3483). In vigore per l’Unione
+doganale dell'Africa australe dal 1° mag. 2008 (RU 2008 1763).
 
 1
 
@@ -119,7 +118,7 @@ conclusi accordi di libero scambio, siano elusi i dazi della tariffa svizzera d�
 2
 
 Introdotto dal n. I dell’O del 22 ago. 2001 (RU 2001 2130). Nuovo testo giusta il n. I
-dell'O del 2 apr. 2008 (RU 2008 1661).
+dell’O del 2 apr. 2008 (RU 2008 1661).
 RS 916.01
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3483).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3483).
@@ -449,7 +448,7 @@ KR, SACU
 
 applicabile Aliquota normale meno
 
-Nuovo testo giusta il n. II dell'O del 2 apr. 2008 (RU 2008 1661).
+Nuovo testo giusta il n. II dell’O del 2 apr. 2008 (RU 2008 1661).
 
 92 20
 0104. 10 10

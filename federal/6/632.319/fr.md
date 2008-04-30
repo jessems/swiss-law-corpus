@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2008-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080415-fr-pdf-a.pdf"
+version: "2008-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dans le trafic avec des partenaires de libre-échange
 (exceptées la Communauté européenne et l’Association
 européenne de libre-échange)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 15 avril 2008)
+du 27 juin 1995 (Etat le 1er mai 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -58,8 +58,8 @@ RS 632.10
 5
 Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 6
-Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483). Pour l’Union
-douanière d’Afrique australe, la date d’entrée en vigueur est fixée ultérieurement.
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483), en vigueur depuis
+le 1er mai 2008 pour l’Union douanière d’Afrique australe (2008 1763).
 
 1
 
@@ -114,7 +114,7 @@ figurant à l’annexe 4 sont applicables.
 2
 
 Introduit par le ch. I de l’O du 22 août 2001 (RO 2001 2130). Nouvelle teneur selon le
-ch. I de l'O du 2 avril 2008 (RO 2008 1661).
+ch. I de l’O du 2 avril 2008 (RO 2008 1661).
 RS 916.01
 Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 
