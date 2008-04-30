@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.1"
 title: "Gesetz über den Tourismus"
 lang: "fr"
-version: "1996-11-01"
-source: "https://www.lexfind.ch/tolv/98340/fr"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/98344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19274"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Loi
 sur le tourisme
 du 9 février 1996
-
 Le Grand Conseil du canton du Valais
 vu les articles 15, 24, 31 et 38 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier But
+Article premier
+But
 1
 La présente loi a pour but de favoriser le développement d'un tourisme de
 qualité dans le canton.
@@ -50,20 +50,20 @@ développement et les communes en conformité avec la politique cantonale.
 Chapitre 2: Répartition des tâches
 Art. 3
 Principe
-La mise en œuvre des mesures favorisant le développement touristique
+La mise en oeuvre des mesures favorisant le développement touristique
 incombe à l'association faîtière du tourisme, à l'Etat, aux sociétés de
 développement, aux communes et aux régions constituées selon la législation
 fédérale sur l'aide en matière d'investissements dans les régions de montagne.
-
-935.1
--2Art. 4
+Art. 4
 Tâches de l'association faîtière du tourisme
 1
 L'association faîtière du tourisme a notamment pour tâches de:
 a) participer à l'élaboration de la politique cantonale du tourisme;
 b) représenter et défendre les intérêts du tourisme cantonal;
 c) assurer la promotion du tourisme cantonal;
-d) analyser l'évolution du marché touristique;
+
+935.1
+-2d) analyser l'évolution du marché touristique;
 e) collaborer avec les autres secteurs économiques à la promotion de
 l'économie valaisanne;
 f) assurer les coordinations nécessaires avec les instances touristiques
@@ -107,10 +107,11 @@ Les régions assument les tâches qui leur sont déléguées par les communes en
 matière de développement touristique régional et coordonnent notamment la
 réalisation des projets qui figurent dans leur programme de développement.
 
+Chapitre 3: Organismes d'intérêt général
+
 935.1
 -3-
 
-Chapitre 3: Organismes d'intérêt général
 1. Association faîtière du tourisme
 Art. 10
 Statut et reconnaissance
@@ -173,10 +174,10 @@ conformément à l'alinéa précédent.
 -4Art. 15
 Reconnaissance et statuts
 1
-La reconnaissance de l'utilité publique de la société de développement
-résulte de l'approbation de ses statuts par le conseil municipal et l'autorité
-cantonale compétente. Les exigences de cette reconnaissance sont fixées par
-voie d'ordonnance.
+La reconnaissance de l'utilité publique de la société de développement résulte
+de l'approbation de ses statuts par le conseil municipal et l'autorité cantonale
+compétente. Les exigences de cette reconnaissance sont fixées par voie
+d'ordonnance.
 2
 L'ordonnance détermine les modalités d'approbation des statuts. Les statuts
 délimitent de façon précise le rayon d'activité de la société de développement.
@@ -210,7 +211,8 @@ b) les personnes en visite chez un membre de la famille non assujetti au
 paiement de la taxe. Par membre de la famille, il faut entendre toute
 personne appartenant à la parentèle des grands-parents ainsi que le
 conjoint;
-c) les enfants âgés de moins de six ans; de six à seize ans ils paient demi-taxe;
+c) les enfants âgés de moins de six ans; de six à seize ans ils paient
+demi-taxe;
 d) les élèves, apprentis et étudiants fréquentant les établissements
 d'enseignement reconnus et subventionnés par l'Etat du Valais durant la
 période scolaire;
@@ -279,14 +281,13 @@ Art. 23
 Assujettissement
 Une taxe d'hébergement est perçue auprès des logeurs qui hébergent contre
 rémunération des hôtes assujettis au sens des articles 17 et 18.
-Art. 24
+
+935.1
+-6Art. 24
 Montant
 1
 Le montant de la taxe d'hébergement est de 50 centimes par nuitée.
-
-935.1
--62
-
+2
 Il n'est pas perçu pour les enfants âgés de moins de 6 ans. Il est réduit de
 moitié pour les enfants de 6 à 16 ans, pour les exploitants de camping ainsi
 que pour les hébergeurs des hôtes concernés à l'article 20.
@@ -342,13 +343,13 @@ Art. 30
 Affectation
 Le produit de la taxe de promotion touristique est utilisé dans l'intérêt des
 assujettis.
-Art. 31
+
+935.1
+-7Art. 31
 Participation
 En cas d'introduction de la taxe de promotion touristique, la commune, le cas
 échéant la société de développement, versera à l'association faîtière un
-
-935.1
--7montant équivalent aux deux tiers du produit annuel que rapporterait la taxe
+montant équivalent aux deux tiers du produit annuel que rapporterait la taxe
 d'hébergement.
 
 4. Aides publiques
@@ -397,53 +398,12 @@ Collaboration et reconnaissance des titres
 L'Etat peut passer des conventions avec les institutions privées ou publiques et
 reconnaître des titres décernés par celles-ci.
 
-Chapitre 6: Guides de montagne et professeurs de ski
-Art. 36
-Assujettissement
-1
-L'exercice des professions de guide de montagne et de professeur de ski sur
-le territoire du canton et l'exploitation des écoles qui leur sont liées sont placés
-sous la surveillance du Conseil d'Etat pour autant que ces activités se
-pratiquent contre rémunération.
-
 935.1
--82
+-8-
 
-Le Conseil d'Etat a le droit, par voie d'ordonnance, de soumettre aux mêmes
-conditions des activités analogues et de statuer sur les exonérations.
-Art. 37
-Patente et autorisation
-1
-L'exercice des professions placées sous la surveillance du Conseil d'Etat est
-soumis à une patente délivrée par l'autorité cantonale compétente.
-2
-L'exploitation des écoles liées à ces professions est soumise à une
-autorisation délivrée par la même autorité.
-3
-Les patentes et autorisations sont en principe accordées pour une durée d'un
-an. Elles sont renouvelables.
-4
-L'autorité cantonale compétente peut prononcer le retrait temporaire ou
-définitif des patentes et autorisations.
-Art. 38
-Conditions
-Pour obtenir la patente, le requérant doit être titulaire d'un certificat de
-capacité reconnu par le Conseil d'Etat et être assuré contre les accidents et en
-responsabilité civile. De plus, il doit être en possession des qualités physiques
-et morales requises par l'exercice de la profession.
-Art. 39
-Ordonnance
-1
-Le Conseil d'Etat édicte, par voie d'ordonnance, les dispositions nécessaires
-à l'exercice ordonné des professions et à la sécurité des hôtes.
-2
-Il fixe notamment:
-a) les conditions pour l'obtention des certificats de capacité, l'obtention et le
-renouvellement des patentes et autorisations;
-b) les montants de couverture des assurances.
-3
-Il nomme une commission dans laquelle l'Etat et les milieux concernés sont
-représentés et fixe son cahier des charges.
+Chapitre 6: Guides de montagne et professeurs de ski
+Art. 36 à 39 1
+Abrogés
 
 Chapitre 7: Dispositions diverses
 Art. 40
@@ -468,13 +428,11 @@ Grand Conseil, être adaptés à l'indice suisse des prix à la consommation si
 celui-ci varie de façon notable.
 2
 L'indice de base est celui de la date d'entrée en vigueur de la présente loi.
-
-935.1
--9Art. 43
+Art. 43
 Taxation d'office
 1
-Lorsque le débiteur d'une taxe ne communique pas les éléments nécessaires
-à la taxation ou ne verse pas le montant de la taxe en temps voulu, le conseil
+Lorsque le débiteur d'une taxe ne communique pas les éléments nécessaires à
+la taxation ou ne verse pas le montant de la taxe en temps voulu, le conseil
 municipal procède, après sommation infructueuse, à une taxation d'office.
 Cette taxation équivaut à un jugement exécutoire au sens de l'article 80 de la
 loi fédérale sur la poursuite pour dettes et faillite.
@@ -498,8 +456,12 @@ Prescription
 1
 La poursuite des infractions se prescrit par cinq ans dès la fin des
 agissements pouvant être réprimés par une amende.
+
+935.1
 2
-L'amende se prescrit par cinq ans dès qu'elle est devenue exécutoire.
+
+-9L'amende se prescrit par cinq ans dès qu'elle est devenue exécutoire.
+
 Art. 46
 Voies de droit
 1
@@ -527,22 +489,34 @@ Art. 48
 Abrogations
 Dès l'entrée en vigueur de la présente loi, toutes les dispositions contraires
 sont abrogées, en particulier:
-– la loi du 13 novembre 1975 sur l'organisation de l'Union valaisanne du
+- la loi du 13 novembre 1975 sur l'organisation de l'Union valaisanne du
 tourisme et des sociétés de développement et
-– la loi du 14 mai 1952 sur les guides de montagne et les professeurs de ski.
-
-935.1
-- 10 Art. 49
+- la loi du 14 mai 1952 sur les guides de montagne et les professeurs de ski.
+Art. 49
 Entrée en vigueur
 1
 La présente loi est sujette au référendum facultatif.
 2
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en fixe la
-date d'entrée en vigueur 1.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
-9 février 1996.
+Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en fixe la date
+d'entrée en vigueur.
+Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 9
+février 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
+Intitulé et modifications
+L sur le tourisme du 9 février 1996
 1
+Modification du 11 octobre 2007: a.: art. 36 à
+39
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
-Entrée en vigueur le 1er novembre 1996.
+Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 1996, 131
+BO No 45/2007
+
+Entrée en
+vigueur
+1.11.1996
+1.5.2008
