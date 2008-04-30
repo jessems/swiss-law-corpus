@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/68125/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/68131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "pdf"
 ---
@@ -108,9 +108,9 @@ Art. 8
 Immunität
 1. Grundsatz
 
-Die Mitglieder des Landrates, des Regierungsrates, der Verwaltungsbehörden und der Gerichte können für
-ihre Äusserungen im Landrat oder in den Kommissionen weder strafrechtlich noch zivilrechtlich belangt werden; sie sind
-nur gegenüber dem Landrat verantwortlich.
+Die Mitglieder des Landrates, des Regierungsrates, der Verwaltungsbehörden und der Gerichte können für ihre
+Äusserungen im Landrat oder in den Kommissionen weder strafrechtlich noch zivilrechtlich belangt werden; sie sind nur
+gegenüber dem Landrat verantwortlich.
 Art. 9
 
 2. Aufhebung
@@ -653,9 +653,9 @@ Art. 33
 
 1 Die Verhandlungen des Landratsbüros und der Kommissionen sind vertraulich; die Teilnehmenden unterlassen
 insbesondere Aussagen über die Voten und Anträge Einzelner.
-2 Soweit Kommissionsmitglieder und die übrigen Teilnehmenden an Kommissionssitzungen Kenntnis
-von Äusserungen oder Akten erhalten, die unter das Amtsgeheimnis fallen, sind sie ihrerseits an das Amtsgeheimnis
-gemäss dem Behördengesetz 4 gebunden.
+2 Soweit Kommissionsmitglieder und die übrigen Teilnehmenden an Kommissionssitzungen Kenntnis von
+Äusserungen oder Akten erhalten, die unter das Amtsgeheimnis fallen, sind sie ihrerseits an das Amtsgeheimnis gemäss
+dem Behördengesetz 4 gebunden.
 
 B.
 
@@ -862,12 +862,12 @@ Eingaben
 
 Art. 48
 
-Begnadigungsgesuche
+Begnadigungsgesuche 22
 1. Antragsrecht
 
-Begnadigungsgesuche können von der verurteilten Person, deren gesetzlichen Vertretung und, mit Einwilligung der
-verurteilten Person, von ihrer Verteidigung oder von ihrer Ehegattin beziehungsweise ihrem Ehegatten für alle durch
-rechtskräftiges Urteil auferlegten Strafen gestellt werden.
+Begnadigungsgesuche können von der verurteilten Person, deren gesetzlichen Vertretung und mit Einwilligung der
+verurteilten Person von ihrer Ehegattin oder ihrem Ehegatten beziehungsweise eingetragenen Partnerin oder
+eingetragenen Partner für alle durch Urteil auferlegten Strafen gestellt werden.
 Art. 49
 
 2. Eingabe
@@ -1080,3 +1080,7 @@ NG 165.1
 21
 
 Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kraft seit 1. Mai 2006
+
+22
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
