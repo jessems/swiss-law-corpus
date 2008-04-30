@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/121794/de"
+version: "2008-05-01"
+source: "https://www.lexfind.ch/tolv/121803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -33,10 +33,10 @@ Vormundschaftsbehörde.
 II. Familienpflege
 Art. 2
 Begriff und Geltungsbereich
-1 Unter Familienpflege fallen alle Kinder (im folgenden Pflegekinder genannt) im vorschulpflichtigen und
+1 Unter Familienpflege fallen alle minderjährigen Kinder (im folgenden Pflegekinder genannt), deren
 
-schulpflichtigen Alter, deren Pflege und Erziehung auf mehr als drei Monate oder auf unbestimmte Zeit
-andern Personen als den Eltern unentgeltlich oder entgeltlich anvertraut ist.
+Pflege und Erziehung auf mehr als drei Monate oder auf unbestimmte Zeit andern Personen als den Eltern
+unentgeltlich oder entgeltlich anvertraut ist. [Fassung vom 30. 1. 2008]
 2 Als Pflegekinder gelten insbesondere auch Kinder, die zur Pflege und Erziehung bei den Grosseltern
 
 oder andern Verwandten untergebracht sind.
@@ -64,9 +64,13 @@ Verordnung zu untersuchen. Die Bewilligung wird für ein bestimmtes Kind erteilt
 Pflegeeltern noch auf andere Kinder übertragbar und kann befristet sowie mit Auflagen und Bedingungen
 verbunden werden. Wichtige Veränderungen der Verhältnisse sind der Bewilligungsbehörde zu melden
 (Art. 9 der eidgenössischen Verordnung). [Fassung vom 14. 11. 1990]
+6 Das betroffene Kind ist von der Bewilligungsbehörde oder einer von ihr beauftragten Drittperson
+
+persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen. [Eingefügt
+am 30. 1. 2008]
+
 Art. 4 [Fassung vom 14. 11. 1990]
 Verfahren bei der Aufnahme ausländischer Kinder
-
 1 Das Gesuch um Erteilung der Bewilligung für die Aufnahme ausländischer Kinder, die bisher im Ausland
 
 gelebt haben, ist von den künftigen Pflegeeltern vor der Aufnahme des Pflegekindes bei der
@@ -212,7 +216,6 @@ d
 auf die Führung des Verzeichnisses der Unmündigen (Art. 17 der eidgenössischen Verordnung).
 
 3 Die Aufsicht wird in der Regel durch unangemeldete Besuche ausgeübt.
-
 4 Zur Erfüllung der Aufsicht kann das Kantonale Jugendamt die in Artikel 18 Absatz 2 dieser Verordnung
 
 genannten Spezialdienste beiziehen.
@@ -280,6 +283,7 @@ eidgenössischen Verordnung [SR 211.222.338] erlassenen Bestimmungen.
 2 Das Kantonale Jugendamt kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren
 
 usw.), und die Pflegekinderaufsicht (Aufsichtspersonen, Fachkommissionen und Sozialdienste) zur
+
 Mitwirkung beiziehen. [Fassung vom 3. 7. 1985]
 3 Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum Schutze unmündiger
 
@@ -332,9 +336,9 @@ Anhang
 GS 1979/112, in Kraft am 4. 7. 1979
 Änderungen
 3.7.1985 V
+
 GS 1985/254, in Kraft am 1. 1. 1986
 14.11.1990 V
-
 GS 1990/469, in Kraft am 1. 1. 1991
 Übergangsbestimmungen:
 a
@@ -355,3 +359,5 @@ GS 1993/682, in Kraft am 1. 1. 1994
 BAG 04–3, in Kraft am 1. 3. 2004
 26.10.2005 V
 BAG 05–128, in Kraft am 1. 1. 2006
+30.1.2008 V
+BAG 08–29, in Kraft am 1. 5. 2008
