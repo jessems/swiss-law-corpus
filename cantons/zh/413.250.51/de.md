@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.51"
 title: "Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2006-08-21"
-source: "https://zh.odat.ch/cc/413.250.51-054.html"
+version: "2008-05-01"
+source: "https://zh.odat.ch/cc/413.250.51-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23336"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,18 +20,13 @@ Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS
 
 Das Aufnahmeverfahren umfasst einen Eignungstest für Informatik und eine Aufnahmeprüfung an die Mittelschule.
 
-###### § 2 Vorbildung, Zulassung
+###### § 2[^3] Vorbildung – Zulassung
 
-<sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Dreiteiligen Sekundarschule oder Gegliederten Sekundarschule oder eine gleichwertige Ausbildung voraus.
+<sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 3. Klasse (11. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
-<sup>2</sup> Bewerberinnen und Bewerber aus der 3. Klasse einer zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen Schule werden zugelassen, wenn sie im Zeitpunkt der Anmeldung:
+<sup>2</sup> Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
 
-- die Abteilung A der Dreiteiligen Sekundarschule besuchen oder
-- in der Gegliederten Sekundarschule die Stammklasse mit erweiterten Anforderungen sowie in den beiden Niveaufächern das erweiterte oder das mittlere Niveau besuchen.
-
-###### § 2a Vorbildung Bisherige Oberstufenorganisation
-
-Für Schülerinnen und Schüler von Schulen nach bisheriger Oberstufenorganisation setzt der Eintritt in die 1. Klasse den Besuch der 3. Klasse (9. Schuljahr) der zürcherischen Sekundarschule oder eine gleichwertige Ausbildung voraus.
+###### § 2a[^4]
 
 ###### § 3 Eignungstest
 
@@ -75,7 +70,7 @@ Die Prüfung ist nicht öffentlich.
 
 ###### § 10 Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarschule sowie das Anschlussprogramm für den Übertritt von der Sekundarschule an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe[^3] sowie das Anschlussprogramm für den Übertritt von der Sekundarstufe[^3] an zürcherische Mittelschulen massgebend.
 
 ###### § 11 Prüfungsfächer
 
@@ -100,26 +95,30 @@ Die Prüfungsfächer der Aufnahmeprüfung sind Deutsch, Französisch und Mathema
 
 <sup>2</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
 
-###### § 14 Erfahrungsnote Berechtigung
+###### § 14[^3] Erfahrungsnote Berechtigung
 
-Für den Entscheid über die Aufnahme gilt bei Kandidatinnen und Kandidaten aus der 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder einer entsprechenden ausserkantonalen öffentlichen Schule folgende Regelung:
+<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidatinnen und Kandidaten einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:
 
-- Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der Anmeldung die Abteilung A der Dreiteiligen Sekundarschule oder die Stammklasse mit erweiterten Anforderungen sowie mindestens ein mittleres und ein erweitertes Niveau der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote berücksichtigt.
-- Bei Kandidatinnen und Kandidaten, welche im Zeitpunkt der Anmeldung die Stammklasse mit erweiterten Anforderungen sowie in zwei Fächern das Niveau mit mittleren Anforderungen der Gegliederten Sekundarschule besuchen, wird die Erfahrungsnote nicht berücksichtigt.
+- a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
+- b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
+- c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
+- d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
 
-###### § 15 Bisherige Oberstufenorganisation – Zeugnis Einreichungsfrist
+<sup>2</sup> Die Erfahrungsnoten werden gemäss Abs. 1 nur berücksichtigt, wenn die Kandidatinnen und Kandidaten das Fach Geometrie besucht haben.[^5]
 
-<sup>1</sup> Für Schülerinnen und Schüler von Schulen nach bisheriger Oberstufenorganisation wird für den Entscheid über die Aufnahme bei Kandidatinnen und Kandidaten, die im Zeitpunkt der Anmeldung die 3. Klasse einer öffentlichen zürcherischen Sekundarschule oder eine entsprechende ausserkantonale öffentliche Schule besuchen, die Erfahrungsnote mitberücksichtigt.
+<sup>3</sup>
 
-<sup>2</sup> Massgebend ist das letzte reguläre Zeugnis.
+*Zeugnis Einreichungsfrist*
 
-<sup>3</sup> Die Eltern sorgen dafür, dass die Informatikmittelschule das Zeugnis bis zum ausgeschriebenen Anmeldetermin erhält.[^1]
+Massgebend ist das letzte reguläre Zeugnis.
 
-<sup>4</sup>
+<sup>4</sup> Die Eltern sorgen dafür, dass die Informatikmittelschule das Zeugnis bis zum ausgeschriebenen Anmeldetermin erhält.
 
 *Berechnung*
 
-Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.[^3]
+<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
+
+###### § 15[^4]
 
 ###### § 16 Entscheid mit Erfahrungsnote
 
@@ -163,11 +162,9 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 Eine Aufnahme in höhere Klassen oder im Laufe der 1. Klasse ist grundsätzlich nicht möglich. Über Ausnahmen entscheidet die Schulleitung.
 
-# D. Rechtsmittel
+# D. . . .[^4]
 
-###### § 22 Rekursrecht
-
-Gegen Aufnahmeentscheide gemäss den Abschnitten B und C können die Schülerin oder der Schüler bzw. die gesetzlichen Vertreter an die Schulkonmission rekurrieren.
+###### § 22[^4]
 
 # E. Schlussbestimmung
 
@@ -177,4 +174,6 @@ Dieses Reglement tritt sofort in Kraft.
 
 [^1]: Fassung gemäss B des Bildungsrates vom 16. Januar 2001.
 [^2]: OS 61, 307. Vom Bildungsrat erlassen.
-[^3]: Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 312; ABl 2006, 1060). In Kraft seit 21. August 2006.
+[^3]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). In Kraft seit 1. Mai 2008.
+[^4]: Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). In Kraft seit 1. Mai 2008.
+[^5]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 288; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
