@@ -4,8 +4,8 @@ sr: "0.916.148"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/584"
 title: "Accord du 3 avril 2001 portant création de l'Organisation Internationale de la Vigne et du Vin (avec annexes)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20040101-fr-pdf-a.pdf"
+version: "2008-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20080502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20080502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20031
 Instrument de ratification déposé par la Suisse le 5 juin 2003
 Entré en vigueur pour la Suisse le 1er janvier 2004
 
-(Etat le 31 août 2004)
+(Etat le 2 mai 2008)
 
 Préambule
 Par un Arrangement en date du 29 novembre 1924, les Gouvernements de
@@ -70,8 +70,7 @@ Art. 2
 1. Dans le domaine de ses compétences, les objectifs de l’O.I.V sont les suivants:
 a)
 
-indiquer à ses membres les mesures permettant de tenir compte des préoccupations des producteurs, des consommateurs et des autres acteurs de la
-filière vitivinicole;
+indiquer à ses membres les mesures permettant de tenir compte des préoccupations des producteurs, des consommateurs et des autres acteurs de la filière vitivinicole;
 
 b)
 
@@ -129,8 +128,7 @@ coût éventuel de celle-ci étant supporté par les demandeurs;
 
 f)
 
-assurer un suivi permettant d’évaluer les évolutions scientifiques ou techniques susceptibles d’avoir des effets significatifs et durables sur le secteur
-vitivinicole et en tenir informé ses membres en temps utile;
+assurer un suivi permettant d’évaluer les évolutions scientifiques ou techniques susceptibles d’avoir des effets significatifs et durables sur le secteur vitivinicole et en tenir informé ses membres en temps utile;
 
 g)
 
@@ -313,11 +311,10 @@ de décision, le Président prend toutes initiatives pour consulter les membres
 afin de rapprocher les points de vue dans la période qui précède l’Assemblée
 générale ou le Comité exécutif suivant. Lorsque toutes les démarches pour
 aboutir au consensus ont échoué, le Président peut faire procéder à un vote à
-la majorité qualifiée, soit les deux tiers plus un, des membres présents ou
-représentés, sur la base d’une voix par membre. Toutefois, si un membre
-considère que ses intérêts nationaux essentiels sont menacés, le vote est
-reporté d’un an. Si cette position est confirmée postérieurement par écrit par
-le Ministre des Affaires étrangères ou toute autre Autorité politique compétente du membre concerné, il n’est pas procédé au vote.
+la majorité qualifiée, soit les deux tiers plus un, des membres présents ou représentés, sur la base d’une voix par membre. Toutefois, si un membre
+considère que ses intérêts nationaux essentiels sont menacés, le vote est reporté d’un an. Si cette position est confirmée postérieurement par écrit par le
+Ministre des Affaires étrangères ou toute autre Autorité politique compétente
+du membre concerné, il n’est pas procédé au vote.
 
 4. a)
 
@@ -386,9 +383,10 @@ Agriculture
 
 Art. 7
 1. En cas de non-paiement de deux contributions par un membre, ses droits de vote
-et de participation au Comité exécutif et à l’Assemblée générale qui suivent la constatation sont automatiquement suspendus. Le Comité exécutif fixe au cas par cas les
-conditions dans lesquelles les membres concernés peuvent régulariser leur situation
-ou, à défaut, être considérés comme ayant dénoncé l’Accord.
+et de participation au Comité exécutif et à l’Assemblée générale qui suivent la
+constatation sont automatiquement suspendus. Le Comité exécutif fixe au cas par
+cas les conditions dans lesquelles les membres concernés peuvent régulariser leur
+situation ou, à défaut, être considérés comme ayant dénoncé l’Accord.
 2. En cas de non-paiement de trois contributions successives, le Directeur général
 notifie cette situation aux membres ou observateurs concernés. Si elle n’est pas régularisée dans les deux ans à compter du trente et un décembre de la troisième année, les membres ou observateurs concernés sont automatiquement exclus.
 
@@ -445,8 +443,7 @@ Clauses finales
 Art. 11
 L’O.I.V aura la personnalité juridique et se verra accorder par chacun de ses membres la capacité juridique qui pourra être nécessaire à l’exercice de ses attributions.
 Art. 12
-Des propositions de réserves au présent Accord peuvent être formulées. Elles
-devront être acceptées par l’Assemblée générale, conformément aux dispositions de
+Des propositions de réserves au présent Accord peuvent être formulées. Elles devront être acceptées par l’Assemblée générale, conformément aux dispositions de
 l’art. 5, par. 3.a.
 Art. 13
 Le présent Accord est ouvert à la signature de tous les Etats membres de l’Office
@@ -618,16 +615,19 @@ Les modalités de mise en œuvre des langues feront l’objet de dispositions pa
 
 Agriculture
 
-Champ d’application de l’accord le 11 juin 2004
+Champ d'application le 2 mai 20083
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud
 Algérie
 Allemagne
 Australie
 Autriche
+Belgique
+Brésil
 Bulgarie
 Chypre
 Croatie
@@ -635,10 +635,13 @@ Danemark
 Espagne
 Finlande
 France
+Géorgie
 Grèce
-Hongriea
+Hongrie
 Irlande
+Israël
 Italie
+Liban
 Luxembourg
 Macédoine
 Malte
@@ -647,19 +650,23 @@ Mexique
 Moldova
 Norvège
 Nouvelle-Zélande
+Pays-Bas
 Pérou
+Portugal
+République tchèque
 Roumanie
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
-Suède
-Suisse
 
+27 août
 7 avril
 17 février
 12 décembre
 7 août
+1er juillet
+5 mai
 25 novembre
 7 novembre
 18 janvier
@@ -667,10 +674,13 @@ Suisse
 2 août
 23 décembre
 29 décembre
+9 décembre
 14 avril
-octobre
+1er janvier
 3 juin
+9 février
 15 janvier
+10 octobre
 22 juillet
 8 mai
 28 décembre
@@ -679,25 +689,29 @@ octobre
 21 mars
 29 octobre
 3 décembre
+14 janvier
 2 avril
+16 février
+6 février
 5 juillet
 24 août
 30 janvier
 17 octobre
 7 janvier
-4 juillet
-5 juin
 
-a
+3
 
 14
 
 Entrée en vigueur
 
+2004
 2002
 2003
 2002
 2003
+2004 A
+2006 A
 2002 A
 2002
 2002 A
@@ -705,10 +719,13 @@ Entrée en vigueur
 2002
 2001
 2003
+2005 A
 2003
-2002
+2004
 2003 A
+2004
 2003
+2005 A
 2003
 2002 A
 2001 A
@@ -717,77 +734,132 @@ Entrée en vigueur
 2002
 2001
 2003
+2005
 2003
+2004
+2004
 2002
 2002 A
 2002 A
 2001
 2002 A
+
+26 septembre
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+31 juillet
+4 juin
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+9 janvier
+1er janvier
+1er janvier
+1er janvier
+11 mars
+1er janvier
+9 novembre
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+14 février
+1er janvier
+18 mars
+8 mars
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+
+2004
+2004
+2004
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Création de l'Organisation Internationale de la Vigne et du Vin - Ac.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suède
+Suisse
+Uruguay
+
+4 juillet
+5 juin
+26 février
+
+0.916.148
+
+Entrée en vigueur
+
 2001
 2003
+2004
 
-Date de la ratification pas exactement précisée par le dépositaire.
-
 1er janvier
 1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
+28 mars
 
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+
+15
+
+0.916.148
+
+16
+
+Agriculture
