@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "414.14"
-title: "Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien"
+title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/104827/de"
+version: "2008-05-02"
+source: "https://www.lexfind.ch/tolv/104831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -13,269 +13,302 @@ format: "pdf"
 
 Reglement
 über die Maturitätsprüfungen an den kantonalen
-und privaten Gymnasien1)
-vom 17. März und 21. August 19972)
-Die Schulkommission der Kantonsschule Zug und des Kantonalen
-Gymnasiums Menzingen sowie der Erziehungsrat des Kantons Zug,
+und an den anerkannten privaten Gymnasien
+vom 2. Mai 20081)
+Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die
 Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar
-bzw. 15. Februar 19953) sowie auf § 2 Abs. 2 Bst. g des Gesetzes über die kantonalen Schulen vom 27. September 19904) und auf § 76 Abs. 2 des Schulgesetzes vom 27. September 19905),
-beschliessen:
-1. Abschnitt
+bzw. 15. Februar 19952) sowie auf § 3 Bst. d des Gesetzes über die kantonalen
+Schulen vom 27. September 1990 3) und auf § 76 Abs. 2 des Schulgesetzes vom
+27. September 1990 4),
+beschliesst:
+1. Abschnitt:
+
 Allgemeine Bestimmungen
 §1
-Aufsicht
-1
-Die Maturitätsprüfungen werden unter Aufsicht einer Prüfungskommission durchgeführt.
-2
-Prüfungskommission für die Kantonsschule und das Kantonale Gymnasium Menzingen ist die Schulkommission. Die Mitglieder der Schulkommission können auch als Expertinnen und Experten tätig sein.1)
-Fassung gemäss Änderung vom 28. Nov. 2003 (GS 28, 89); in Kraft am 1. Aug. 2004.
-GS 25, 713
-3)
+Zulassung
+Zu den Maturitätsprüfungen werden Kandidatinnen und Kandidaten zugelassen,
+a) die mindestens während der letzten zwei Jahre regelmässig den Unterricht
+an der betreffenden Schule besucht haben. Über Ausnahmen entscheidet
+die Maturitätskommission.
+
+GS 29, 737
 BGS 411.3
-4)
+3)
 BGS 414.11
-5)
+4)
 BGS 412.11
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 414.14
-3
-Für die privaten Schulen ernennt der Erziehungsrat eine Prüfungskommission.
-4
-Die Prüfungskommission hat insbesondere folgende Aufgaben:
-a) Bestimmung der Expertinnen und Experten für die Prüfungsabnahme;
-b) Entscheid über das Bestehen der Prüfung (§ 16);
-c) Entscheid über Sanktionen bei Unregelmässigkeiten (§ 7).
-
+b) die die Anmeldung innerhalb der festgesetzten Frist der Schulleitung eingereicht haben.
+c) die fristgerecht die Prüfungsgebühr entrichtet haben.
 §2
-Abnahme
-Die Prüfungen werden von den Fachlehrpersonen unter Beizug von Expertinnen und Experten abgenommen.
-§3
-Zulassung
-Zu den Maturitätsprüfungen werden Kandidatinnen und Kandidaten zugelassen, die mindestens während der letzten zwei Jahre regelmässig den
-Unterricht an der betreffenden Schule besuchten. Über Ausnahmen entscheidet die Prüfungskommission.
-§4
-Anmeldung
-1
-Die Anmeldung ist innerhalb der festgesetzten Frist der Schulleitung
-einzureichen.
-2
-Gleichzeitig ist die Prüfungsgebühr zu entrichten.
-§5
 Zeitpunkt
-Die Maturitätsprüfungen finden grundsätzlich am Ende des sechsten Jahreskurses statt. Einzelne Prüfungen können im Rahmen des MAR auf Antrag
-der Schulleitung von der Prüfungskommission früher angesetzt werden.
-1)
+Die Maturitätsprüfungen finden grundsätzlich am Ende der Ausbildung
+der betreffenden Schule statt. (6-jähriges Gymnasium: am Ende des 6. Jahreskurses, 4-jähriges Gymnasium: am Ende des 4. Jahreskurses). Einzelne
+Prüfungen können im Rahmen des MAR auf Antrag der Schulleitung von der
+Maturitätskommission früher angesetzt werden.
 
-1)
+2. Abschnitt:
 
+Organe
+§3
+Maturitätskommission
+1
+Die Direktion für Bildung und Kultur wählt die Maturitätskommission.
+Sie setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident), drei Vertreterinnen und Vertretern der Schulkommission der Kantonsschule und des Kantonalen Gymnasiums Menzingen, zwei Vertreterinnen und
+Vertretern der Schulleitungen sowie einer Vertretung der Hochschulen.
 2
-
-Fassung gemäss Änderung vom 28. Nov. 2003 (GS 28, 89); in Kraft am 1. Aug. 2004.
+Die Maturitätskommission hat insbesondere folgende Aufgaben:
+a) beaufsichtigt die Maturitätsprüfungen;
+b) entscheidet über Gesuche betr. Prüfungserleichterungen wegen einer
+Behinderung;
+c) bestimmt die Prüfungsexpertinnen und -experten;
+d) entscheidet über Sanktionen bei Unregelmässigkeiten;
+e) entscheidet über das Bestehen der Prüfungen auf Antrag des Rektors bzw.
+der Rektorin;
+f) entscheidet über Einsprachen.
+3
+In dringenden Fällen bestimmt die Direktion für Bildung und Kultur die
+Expertinnen und Experten.
+§4
+Maturitätskonferenz
+1
+Die Schulleitung leitet die Maturitätskonferenz mit einem Mitglied der
+Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen
+2
 
 414.14
-2. Abschnitt
-Durchführung der Prüfungen
+abgenommen und in den für die Abschlussprüfungen relevanten Fächern den
+abschliessenden Unterricht erteilt haben.
+2
+Die Maturitätskonferenz stellt die Ergebnisse fest und prüft diese auf
+Korrektheit.
+§5
+Fachlehrpersonen und Expertinnen bzw. Experten
+1
+Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
+2
+Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs.
+3
+Fachlehrperson und Expertin bzw. Experte setzen gemeinsam sowohl
+die Prüfungsnoten als auch die Maturanote.
 
+3. Abschnitt:
+
+Durchführung der Prüfungen
 §6
-Hilfsmittel
-Die Schulleitung bezeichnet auf Antrag der Fachvorstände die zulässigen
-Hilfsmittel.
-§7
 Unregelmässigkeiten
 1
 Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede
-andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die
-Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur Folge haben. Die Prüfungskommission entscheidet, ob und gegebenenfalls wann
-die Prüfung wiederholt werden kann.
+andere Unredlichkeit können die Wegweisung von der ganzen Prüfung,
+die Verweigerung oder die Ungültigerklärung des Maturitätszeugnisses zur
+Folge haben. Die Maturitätskommission entscheidet, ob und gegebenenfalls
+wann die Prüfung wiederholt werden kann.
 2
-Liegt der begründete Verdacht einer Unregelmässigkeit vor, so erhält die
-Kandidatin bzw. der Kandidat im betreffenden Fach im Einvernehmen mit der
-Schulleitung neue Aufgaben.
-3
 Über jeden Vorfall ist von der Aufsichtsperson sofort ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
-4
+3
 Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und
 mit Zustimmung der Aufsichtsperson verlassen werden.
-5
+4
 Es darf nur das von der Schulleitung ausgeteilte Schreibpapier benützt
 werden.
-6
-Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen.
-
-§8
+5
+Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf
+diese Bestimmungen aufmerksam zu machen.
+§7
 Schriftliche Prüfungen
 1
-Die Dauer einer schriftlichen Prüfung beträgt höchstens 4 Stunden. Die
-Aufgaben werden von den Fachlehrpersonen gestellt.
-2
-Die genehmigten Hilfsmittel sind den Expertinnen und Experten zur
-Kenntnis zu bringen, ebenso notwendige Erklärungen, die vor Beginn der
-Arbeit gegeben werden müssen.
+Die Dauer einer schriftlichen Prüfung beträgt höchstens vier Stunden.
+Die Fachlehrpersonen stellen die Aufgaben und stellen diese den Expertinnen
+und Experten zu.
 3
-Die Schulleitung bezeichnet diejenigen Lehrpersonen, die als Aufsichtspersonen für die korrekte Durchführung der Prüfung verantwortlich sind.
-3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 414.14
-§9
+2
+Die Schulleitung genehmigt auf Antrag der Fachvorstände die zulässigen Hilfsmittel. Sie sind den Expertinnen und Experten ebenso zur Kenntnis
+zu bringen wie notwendige Erklärungen, die vor Beginn der Prüfungsarbeit
+abgegeben werden müssen.
+3
+Die Schulleitung bezeichnet diejenigen Personen, welche als Aufsichtspersonen für die korrekte Durchführung der Prüfung verantwortlich sind.
+4
+Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen.
+Sie stellt die korrigierten Prüfungen der Expertin bzw. dem Experten rechtzeitig vor den mündlichen Prüfungen zur Begutachtung zu.
+
+§8
 Mündliche Prüfungen
 1
-Der Plan für die mündlichen Prüfungen ist der Schweizerischen Maturitätskommission sowie den Expertinnen und Experten rechtzeitig bekanntzugeben.
+Der Plan für die mündlichen Prüfungen ist der Schweizerischen Maturitätsprüfungskommission sowie den Expertinnen und Experten rechtzeitig
+bekannt zu geben.
 2
 Die Prüfungen dauern pro Kandidatin bzw. Kandidat und Fach in der
-Regel 15 Minuten. Im Ergänzungsfach Sport beträgt die Dauer in der Regel
-20 Minuten.1)
-3. Abschnitt
+Regel 15 Minuten. Die Schulleitung kann auf Antrag der Fachvorstände für
+einzelne Fächer eine Dauer von 20 Minuten festlegen.
+3
+Die Maturandinnen und Maturanden sind in der Regel in mindestens
+zwei Teilgebieten zu prüfen.
+4
+Die Expertinnen und Experten überwachen den ordnungsgemässen
+Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der
+Fachlehrperson.
+4. Abschnitt
+
 Anforderungen
-§ 10
-Notenskala
-Die Maturanoten werden in ganzen und halben Zahlen ermittelt. 6 ist die
-beste, 1 die geringste Note.
-§ 11
-Massgebende Fächer
-1
+§9
+Maturitätsfächer
 Für die Erteilung des Maturitätszeugnisses sind die Noten in den folgenden Fächern massgebend:
 1. Deutsch
-2. Französisch (am Kantonalen Gymnasium Menzingen: Französisch oder
-Italienisch)2)
-3. Englisch (oder Italienisch oder Latein)
+2. Zweite Landessprache (Französisch oder Italienisch)
+3. Dritte Sprache (Englisch oder dritte Landessprache oder Latein)
 4. Mathematik
-5. Naturwissenschaften3)
-6. Geistes- und Sozialwissenschaften3)
-7. Bildnerisches Gestalten oder Musik
-8. Schwerpunktfach
-9. Ergänzungsfach
-2
-Maturaarbeit: Schülerinnen und Schüler müssen allein oder in einer
-Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren. Die Bewertung der Maturaarbeit erfolgt aufgrund der erbrachten schriftlichen und mündlichen Leistungen.
-Fassung gemäss Änderung vom 22. März 2001 (GS 27, 469); in Kraft am 1. Juni 2001.
-Fassung gemäss Änderung vom 28. Nov. 2003 (GS 28, 89); in Kraft am 1. Aug. 2004.
-3)
-Fassung gemäss Änderung vom 27. Sept. 2004 (GS 28, 253); in Kraft am 1. Aug. 2005.
+5. Biologie1)
 1)
-2)
 
 4
 
+Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+
 414.14
-§ 12
+6. Chemie1)
+7. Physik1)
+8. Geschichte2)
+9. Geografie2)
+10. Bildnerisches Gestalten oder Musik
+11. Schwerpunktfach
+12. Ergänzungsfach
+13. Maturaarbeit
+§ 10
 Prüfungsfächer
 1
-Die Maturitätsprüfung erstreckt sich auf fünf Fächer. Jede Schülerin
-bzw. jeder Schüler wird in Deutsch, Französisch, Mathematik, im Schwerpunktfach und im Ergänzungsfach schriftlich und mündlich geprüft. Die
-Schülerinnen und Schüler des Kantonalen Gymnasiums Menzingen können
-an Stelle von Französisch auch Italienisch wählen.1)
+Die Maturitätsprüfung erstreckt sich auf fünf Fächer. Jede Schülerin und
+jeder Schüler wird in Deutsch, Französisch oder Italienisch, Mathematik, im
+Schwerpunktfach und im Ergänzungsfach oder der dritten Sprache schriftlich
+und mündlich geprüft.
 2
 Die Prüfung beschränkt sich im allgemeinen auf den Stoff der beiden
-letzten Unterrichtsjahre; im Ergänzungsfach wird der Stoff des letzten Unterrichtsjahres geprüft, sofern das Ergänzungsfach nur während eines Jahres
-unterrichtet wird. Es ist ebensoviel Gewicht auf das Verständnis der Zusammenhänge wie auf den Umfang der erworbenen Kenntnisse zu legen. Die
-sprachliche Formulierung ist angemessen zu berücksichtigen.
-§ 13
-Ermittlung der Noten für Prüfungsfächer
+letzten Unterrichtsjahre. Im Ergänzungsfach wird der Stoff des letzten Unterrichtsjahres geprüft, sofern es nur während eines Jahres unterrichtet wird. Es
+ist ebensoviel Gewicht auf das Verständnis der Zusammenhänge wie auf den
+Umfang der erworbenen Kenntnisse zu legen. Die sprachliche Formulierung
+wird angemessen berücksichtigt.
+§ 11
+Notenskala
+Die Leistungsbewertungen in den Maturitätsfächern werden in ganzen
+und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten
+unter 4 stehen für ungenügende Leistungen.
+§ 12
+Noten für Prüfungsfächer
 1
 Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten, ausgerechnet auf zwei Dezimalen.
 2
-Die Prüfungsnote ist in der Regel der auf zwei Dezimalstellen ausgerechnete Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für die Prüfungsnoten im Grundlagenfach Mathematik sowie im
-Schwerpunktfach Biologie/Chemie und im Ergänzungsfach Anwendungen
-der Mathematik ist das Ergebnis der schriftlichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten.2)
-2a
-Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für
-die Prüfungsnoten im Grundlagenfach Mathematik und im Ergänzungsfach
-Anwendungen der Mathematik ist das Ergebnis der schriftlichen Prüfung und
-der mündlichen Prüfung im Verhältnis 2:1 zu gewichten.2)
-3
-Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten ist. Liegt der Durchschnitt genau in der
-Mitte zwischen zwei möglichen Maturanoten, so wird in Richtung auf die Erfahrungsnote gerundet, es sei denn, Expertin bzw. Experte und Fachlehrperson entscheiden anders.
-4
-Die Fachlehrperson legt die Note für die schriftliche Prüfung im Einverständnis mit der Expertin bzw. dem Experten fest.
-5
-Im Anschluss an die mündliche Prüfung legen Expertin bzw. Experte
-und Fachlehrperson die Noten für die mündliche Prüfung und die Maturitätsnote gemeinsam fest.
-1)
+Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete
+Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung. Für die
+Prüfungsnoten im Grundlagenfach Mathematik, im Schwerpunktfach Biologie und Chemie sowie in den Ergänzungsfächern Anwendungen der Mathe1)
 2)
 
-Fassung gemäss Änderung vom 28. Nov. 2003 (GS 28, 89); in Kraft am 1. Aug. 2004.
-Fassung gemäss Änderung vom 1. Dez. 2000 / 18. Jan. 2001 (GS 27, 467).
+Kantonales Gymnasium Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonales Gymnasium Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 414.14
-§ 14
-Ermittlung der Noten für prüfungsfreie Fächer
+matik und Biologie, Chemie und Physik sind die Ergebnisse der schriftlichen
+Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewichten.
+3
+Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
+Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden Examinierende
+und Experten gemeinsam über Auf- oder Abrunden.
+§ 13
+Noten für prüfungsfreie Fächer
 1
 Zusammen mit den letzten Zeugnisnoten gibt die Lehrperson auch die
 Maturitätsnote ihres Faches ab. Dies ist jene Note, die dem Durchschnitt der
 beiden letzten Zeugnisnoten am nächsten ist. Liegt der Durchschnitt genau in
-der Mitte zwischen zwei möglichen Maturanoten, so entscheidet die Lehrperson über Auf- und Abrunden. Falls sie abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der
+der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheidet die Lehrperson über Auf- und Abrunden. Falls sie abrundet, kann sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrundet, wenn das Bestehen der
 ganzen Prüfung durch höchstens zwei Korrekturen ermöglicht wird.
 2
-Sofern die Fächer Biologie, Chemie und Physik (Naturwissenschaften)
-und die Fächer Geschichte, Geografie sowie Wirtschaft und Recht (Geistesund Sozialwissenschaften) einzeln benotet werden, wird die Maturanote in
-Naturwissenschaften sowie in Geistes- und Sozialwissenschaften aus dem
-Durchschnitt der Einzelfächer errechnet. Die Maturanote wird nach mathematischen Kriterien gerundet.1)
-§ 15
+Für die Maturitätsnote der Fächer Geographie und Geschichte zählen
+am Kantonalen Gymnasium Menzingen der Durchschnitt der beiden Zeugnisnoten dieser beiden Fächer in der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des Integrationsfachs Geistes- und Sozialwissenschaften in
+der 4. Klasse je zur Hälfte. Für die Maturitätsnote in den Fächern Biologie,
+Chemie und Physik zählen der Durchschnitt der beiden Zeugnisnoten dieser
+drei Fächer der 3. Klasse und der Durchschnitt der beiden Zeugnisnoten des
+Integrationsfachs Naturwissenschaften in der 4. Klasse ebenfalls je zur Hälfte. Liegt der aus der 3. und 4. Klasse resultierende Durchschnitt eines Faches
+genau in der Mitte zwischen zwei möglichen Maturitätsnoten, so entscheiden
+die am jeweiligen Integrationsfach beteiligten Lehrpersonen über Auf- und
+Abrunden; die Summe der gerundeten Notenwerte der am Integrationsfach
+beteiligten Fächer im Maturitätszeugnis soll dabei möglichst nahe der
+Summe der ungerundeten Notenwerte dieser Fächer sein.
+3
+Falls die beteiligten Lehrpersonen in einem der Fächer abrunden, können sie durch ein Pluszeichen neben ihrer Note erklären, dass sie aufrunden,
+wenn das Bestehen der ganzen Prüfung durch höchstens zwei Korrekturen
+ermöglicht wird.
+§ 14
 Bestehensnormen
-1
-Die Maturität ist bestanden, wenn in den neun Maturitätsfächern:
+Die Maturität ist bestanden, wenn in den Maturitätsfächern:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) nicht mehr als drei Noten unter 4 erteilt wurden.
-2
-Voraussetzung für das Bestehen der Maturität ist, dass eine Maturaarbeit
-erstellt und mündlich präsentiert wurde.
-§ 16
-Entscheid
-1
-Der Entscheid über das Bestehen der Maturitätsprüfung wird auf Antrag
-der Schulleitung von der Prüfungskommission gefällt.
-2
-Das Nichtbestehen der Prüfung ist der Kandidatin bzw. dem Kandidaten
-mit kurzer Begründung und mit Rechtsmittelbelehrung von der Prüfungskommission schriftlich mitzuteilen.
-§ 17
-Wiederholung der Prüfung
-1
-Kandidatinnen und Kandidaten, die die Prüfung nicht bestanden haben,
-können sich für die nächste ordentliche Prüfung anmelden, wenn sie den
-Unterricht des letzten Jahres in den Prüfungsfächern wiederholt haben. Vorbehalten bleibt Abs. 2 Bst. a.
-1)
-
+b) nicht mehr als vier Noten unter 4 erteilt wurden.
 6
 
-Fassung gemäss Änderung vom 27. Sept. 2004 (GS 28, 253); in Kraft am 1. Aug. 2005.
-
 414.14
+§ 15
+Entscheid
+1
+Der Entscheid über das Bestehen der Maturitätsprüfung wird von der
+Prüfungskonferenz unter Würdigung der Rundungsanträge (§§ 13 und 14)
+gefällt.
+2
+Das Nichtbestehen der Prüfung ist der Kandidatin bzw. dem Kandidaten
+mit kurzer Begründung und mit Rechtsmittelbelehrung vom zuständigen
+Rektor mitzuteilen.
+§ 16
+Wiederholung der Prüfung
+1
+Kandidatinnen und Kandidaten, welche die Prüfung nicht bestanden
+haben, können sich für die nächste ordentliche Prüfung anmelden, wenn sie
+den Unterricht des letzten Jahres in den Prüfungsfächern wiederholt haben.
+Vorbehalten bleibt Abs. 2 Bst. a.
 2
 In den prüfungsfreien Fächern werden die Maturitätsnoten wie folgt anerkannt:
-a) Repetentinnen und Repetenten können entscheiden, ob sie die bereits festgelegten Maturitätsnoten akzeptieren wollen oder nicht. Akzeptieren sie
-die Note, so sind sie vom Besuch des betreffenden Unterrichts befreit.
+a) Repetentinnen und Repetenten können entscheiden, ob sie bereits festgelegte Maturitätsnoten akzeptieren wollen oder nicht. Akzeptieren sie die
+Note, so sind sie vom Besuch des betreffenden Unterrichts in der Regel
+befreit. Die Schulleitung entscheidet über Ausnahmen.
 b) Für Schülerinnen und Schüler, die am Ende eines Sommersemesters nicht
-promoviert werden oder die Maturitätsprüfung nicht bestanden haben und
+promoviert werden oder die Maturaprüfung nicht bestanden haben und
 welche die bereits festgelegten Maturitätsnoten nicht akzeptieren, wird
 die neue Maturitätsnote auf der Basis der folgenden beiden Semesterzeugnisse ermittelt.
-c) Für Schülerinnnen und Schüler, die am Ende eines Wintersemesters zurückversetzt werden, zählen für die Berechnung der neuen Maturitätsnote
-die folgende Semesternote und die bessere der beiden letzten Zeugnisnoten des vorangegangenen Schuljahres.
+c) Für Schülerinnen und Schüler, die am Ende des Wintersemesters des
+letzten Jahreskurses nicht promoviert werden, zählen für die Berechnung
+der neuen Maturitätsnote die folgende Semesternote und die bessere der
+beiden letzten Zeugnisnoten des zweitletzten Jahreskurses.
 3
 Repetentinnen und Repetenten haben alle schriftlichen und mündlichen
-Maturitätsprüfungen des 6. Jahreskurses abzulegen.
+Maturitätsprüfungen des letzten Jahreskurses abzulegen.
 4
 Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig.
 
-§ 18
+§ 17
 Besondere Fälle
-Ist die Ermittlung der Maturanote nach den Bestimmungen der Paragraphen 13, 14 und 17 nicht möglich, so entscheidet die Schulleitung nach Rücksprache mit dem Fachvorstand, wie die Maturanote zu ermitteln ist.
-4. Abschnitt
+Alle nicht speziell mit diesem Reglement aufgezeigten Fälle werden
+von der Schulleitung in Rücksprache mit der Leiterin bzw. dem Leiter des
+Amtes für Mittelschulen geregelt.
+7
+2. A. – 1. 8. 2008 – 5
+
+414.14
+5. Abschnitt
+
 Maturitätsausweis
-§ 19
+§ 18
 Formerfordernisse
 Der Maturitätsausweis enthält:
-a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Bezeichnung «Kanton Zug»;
+a) Die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Bezeichnung «Kanton Zug»;
 b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
 Bundesrats und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 c) die Bezeichnung der Schule;
@@ -284,48 +317,45 @@ Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
 bzw. des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die
 Schule besucht hat, mit Datum des Eintritts und des Austritts;
-7
-2. A. – 1. 1. 2007 – 0
-
-414.14
-f) die Noten der neun Maturitätsfächer nach § 11;
-g) das Thema und die Bewertung der Maturaarbeit;
-h) die Unterschrift der Vorsteherin oder des Vorstehers der Direktion für Bildung und Kultur1) und der Schulleiterin bzw. des Schulleiters.
-§ 20
+f) die Noten der Maturitätsfächer nach § 10;
+g) das Thema der Maturaarbeit;
+h) ggf. den Hinweis auf die Zweisprachigkeit der Matura mit Angabe der
+zweiten Sprache;
+i) die Unterschrift der Vorsteherin oder des Vorstehers der Direktion für
+Bildung und Kultur und der Schulleiterin bzw. des Schulleiters.
+§ 19
 Zusätzliche Fächer
 1
-Der Maturitätsausweis kann ausser den Noten für die massgebenden
-Fächer noch solche in weiteren Fächern enthalten.
+Der Maturitätsausweis kann ausser den Noten für die massgeblichen
+Fächer noch solche in weiteren Fächern enthalten, sofern diese während mindestens acht Semesterlektionen unterrichtet wurden und im betreffenden Fach
+eine Abschlussprüfung abgelegt wurde. Es wird die Erfahrungsnote eingetragen.
 2
 Die Noten für nur kantonal vorgeschriebene oder frei gewählte Fächer
 sind ausdrücklich als solche zu bezeichnen und grafisch abzutrennen.
 
-5. Abschnitt
-Schlussbestimmungen
-§ 21
-Rechtsmittel
-1
-Gegen einzelne Noten bei den Maturitätsprüfungen kann gemäss § 84
-Bst. c des Schulgesetzes2) innert 20 Tagen seit der Mitteilung bei der Prüfungskommission Einsprache erhoben werden.
-2
-Gegen Einspracheentscheide der Prüfungskommission kann gemäss
-§ 85 Abs. 1 Bst. c innert 20 Tagen seit der Mitteilung Verwaltungsbeschwerde beim Regierungsrat erhoben werden.
-§ 223)
-§ 23
-Inkrafttreten
-1
-Dieses Reglement gilt erstmals für die Schülerinnen und Schüler der
-Kantonsschule und des Instituts Montana, die die Maturitätsprüfungen nach
-den Bestimmungen des MAR im Jahre 2001 absolvieren.
-2
-Für das Institut Dr.Pfister und für das Lehrerseminar St.Michael gilt dieses Reglement erstmals für die Schülerinnen und Schüler, die die Maturitätsprüfungen nach den Bestimmungen des MAR im Jahre 2003 absolvieren.4)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-BGS 412.11
-3)
-Obsolete Übergangsbestimmung
-4)
-Fassung gemäss Änderung vom 4. Juni 2003 (GS 27, 783); in Kraft am 4. Juni 2003.
-1)
-2)
-
 8
+
+414.14
+6. Abschnitt
+
+Schlussbestimmungen
+§ 20
+Aufhebung bisherigen Rechts
+Das Reglement über die Maturitätsprüfungen an den kantonalen und
+privaten Gymnasien vom 17. März und 21. August 1997 1) wird wie folgt
+aufgehoben:
+a) §§ 1 – 9 am 2. Mai 2008,
+b) §§ 10 – 23 am 1. August 2012.
+§ 21
+Inkrafttreten
+Dieses Reglement tritt wie folgt in Kraft:
+a) §§ 1– 8 am 2. Mai 2008,
+b) §§ 9– 21 gelten erstmals für die Maturitätsprüfungen der Schülerinnen
+und Schüler, die im Schuljahr 2008/09 in den Maturitätslehrgang eintreten.
+
+1)
+
+BGS 412.11
+
+9
+2. A. – 1. 8. 2008 – 5
