@@ -4,8 +4,8 @@ sr: "0.916.148"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/584"
 title: "Accordo del 3 aprile 2001 che istituisce l'Organizzazione internazionale della vigna e del vino (con all.)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20040101-it-pdf-a.pdf"
+version: "2008-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20080502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20080502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,8 @@ Concluso a Parigi il 3 aprile 2001
 Approvato dall’Assemblea federale il 19 marzo 20032
 Ratificato con strumenti depositati dalla Svizzera il 5 giugno 2003
 Entrato in vigore per la Svizzera il 1° gennaio 2004
-(Stato 31 agosto 2004)
+
+(Stato 2 maggio 2008)
 
 Preambolo
 I Governi della Francia, della Grecia, dell’Italia, del Lussemburgo, del Portogallo,
@@ -568,9 +569,9 @@ triennio conosciuto (C) = (P) produzione – (E) esportazioni + (I) importazioni
 
 2. Formula d’applicazione per la determinazione del coefficiente di ogni Stato
 membro:
-
-X % =  0,60
-
+⎛
+X % = ⎜⎜ 0,60
+⎝
 
 P ( Paese membro)
 P (totale O.I.V.)
@@ -582,9 +583,9 @@ S (totale O.I.V.)
 
 + 0,20
 
-C ( Paese membro) 
- 100
-C (totale O.I.V.) 
+C ( Paese membro) ⎞
+⎟ 100
+C (totale O.I.V.) ⎟⎠
 
 3. L’attualizzazione del coefficiente di ogni Stato membro è effettuata:
 a)
@@ -648,8 +649,8 @@ Le modalità di applicazione delle lingue saranno disciplinate in disposizioni s
 
 Agricoltura
 
-Campo d’applicazione dell’Accordo l’11 giugno 2004
-Stati parte
+Campo d'applicazione il 2 maggio 20084
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -657,16 +658,22 @@ Adesione (A)
 Algeria
 Australia
 Austria
-Bulgarie
+Belgio
+Brasile
+Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
 Finlandia
 Francia
+Georgia
 Germania
 Grecia
 Irlanda
+Israele
 Italia
+Libano
 Lussemburgo
 Macedonia
 Malta
@@ -675,30 +682,37 @@ Messico
 Moldova
 Norvegia
 Nuova Zelanda
-Peru
-Rumania
-Russie
-Serbia e Montenegro
+Paesi Bassi
+Perù
+Portogallo
+Romania
+Russia
+Serbia
 Slovacchia
 Slovenia
 Spagna
+Sudafrica
 Svezia
-Svizzera
-Ungheriaa
 
 7 aprile
 12 dicembre
 7 agosto
+1° luglio
+5 maggio
 25 novembre
+6 febbraio
 7 novembre
 18 gennaio
 8 luglio
 23 dicembre
 29 dicembre
+9 dicembre
 17 febbraio
 14 aprile
 3 giugno
+9 febbraio
 15 gennaio
+10 ottobre
 22 luglio
 8 maggio
 28 dicembre
@@ -707,18 +721,19 @@ Ungheriaa
 21 marzo
 29 ottobre
 3 dicembre
+14 gennaio
 2 aprile
+16 febbraio
 5 luglio
 24 agosto
 30 gennaio
 17 ottobre
 7 gennaio
 2 agosto
+27 agosto
 4 luglio
-5 giugno
-ottobre
 
-a
+4
 
 14
 
@@ -727,16 +742,22 @@ Entrata in vigore
 2002
 2002
 2003
+2004 A
+2006 A
 2002 A
+2004
 2002
 2002 A
 2002
 2001
 2003
+2005 A
 2003
 2003
 2003 A
+2004
 2003
+2005 A
 2003
 2002 A
 2001 A
@@ -745,79 +766,134 @@ Entrata in vigore
 2002
 2001
 2003
+2005
 2003
+2004
 2002
 2002 A
 2002 A
 2001
 2002 A
 2002
+2004
 2001
+
+1° gennaio
+1° gennaio
+1° gennaio
+31 luglio
+4 giugno
+1° gennaio
+8 marzo
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+9 gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+11 marzo
+1° gennaio
+9 novembre
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+14 febbraio
+1° gennaio
+18 marzo
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+26 settembre
+1° gennaio
+
+2004
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
+Istituzione dell'Organizzazione internazionale della vigna e del vino
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svizzera
+Ungheria
+Uruguay
+
+5 giugno
+1° gennaio
+26 febbraio
+
+0.916.148
+
+Entrata in vigore
+
 2003
-2002
+2004
+2004
 
-Data della ratifica non precisata dal Paese depositario.
-
 1° gennaio
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
+28 marzo
 
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+
+15
+
+0.916.148
+
+16
+
+Agricoltura
