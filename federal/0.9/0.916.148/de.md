@@ -4,8 +4,8 @@ sr: "0.916.148"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/584"
 title: "Abkommen vom 3. April 2001 zur Errichtung der Internationalen Weinorganisation (mit Anhängen)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20040101-de-pdf-a.pdf"
+version: "2008-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/584/20080502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-584-20080502-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 5. Juni 2003
 In Kraft getreten für die Schweiz am 1. Januar 2004
 
-(Stand am 31. August 2004)
+(Stand am 2. Mai 2008)
 
 Präambel
 Die Regierungen Spaniens, Frankreichs, Griechenlands, Ungarns, Italiens, Luxemburgs, Portugals und Tunesiens erachteten es für zweckmässig, durch ein internationales Übereinkommen vom 29. November 19243 ein Internationales Weinamt
@@ -382,7 +382,7 @@ Art. 7
 dessen Stimmrechte und sein Teilnahmerecht im Exekutivausschuss und in der
 Generalversammlung nach der Feststellung der Nichtleistung automatisch suspendiert. Der Exekutivausschuss legt für jeden einzelnen Fall die Bedingungen fest,
 unter denen die betreffenden Mitglieder wieder einen ordnungsgemässen Zustand
-herstellen können bzw., wenn sie dies nicht tun, davon ausgegangen wird, das sie
+herstellen können bzw., wenn sie dies nicht tun, davon ausgegangen wird, dass sie
 das Abkommen gekündigt haben.
 2. Im Falle der Nichtentrichtung von drei Beiträgen hintereinander setzt der Generaldirektor die betreffenden Mitglieder oder Beobachter von dieser Situation in
 Kenntnis. Erfolgt keine Regelung innerhalb von zwei Jahren ab dem einunddreissigsten Dezember des dritten Jahres, so werden die betreffenden Mitglieder oder
@@ -537,12 +537,12 @@ in den letzten drei bekannten Jahren (C) = (P) Produktion – (E) Exporte + (I)
 Importe.
 
 2. Anwendungsformel für die Bestimmung des Koeffizienten jedes Mitgliedstaates:
-
+⎛
 P ( Mitgliedstaat )
 S ( Mitgliedstaat )
-C ( Mitgliedstaat ) 
- 100
-X % =  0,60
+C ( Mitgliedstaat ) ⎞
+⎟ 100
+X % = ⎜⎜ 0,60
 + 0,20
 + 0,20
 P
@@ -555,8 +555,8 @@ S
 gesamt
 O.I.V
 )
-C ( gesamt O.I.V) 
-
+C ( gesamt O.I.V) ⎟⎠
+⎝
 
 3. Die Aktualisierung des Koeffizienten jedes Mitgliedstaates erfolgt:
 a)
@@ -569,10 +569,11 @@ alle drei Jahre durch die Berücksichtigung der letzten bekannten statistischen
 Daten.
 
 4. Neue Beitritte:
-Die neuen Mitglieder, die der OIV in den kommenden Jahren beitreten, haben einen
-verpflichtenden finanziellen Beitrag zu leisten, der vollständig nach der in diesem
-Anhang festgelegten Anwendungsformel berechnet wird, zuzüglich der Beteiligung
-an der speziellen Finanzierung der Sprachen gemäss den Bedingungen von Anhang 2.
+Die neuen Mitglieder, die der O.I.V in den kommenden Jahren beitreten, haben
+einen verpflichtenden finanziellen Beitrag zu leisten, der vollständig nach der in
+diesem Anhang festgelegten Anwendungsformel berechnet wird, zuzüglich der
+Beteiligung an der speziellen Finanzierung der Sprachen gemäss den Bedingungen
+von Anhang 2.
 
 12
 
@@ -615,7 +616,7 @@ der Geschäftsordnung geregelt.
 
 Landwirtschaft
 
-Geltungsbereich des Abkommens am 11. Juni 2004
+Geltungsbereich am 2. Mai 20084
 Vertragsstaaten
 
 Ratifikation
@@ -623,47 +624,61 @@ Beitritt (B)
 
 Algerien
 Australien
+Belgien
+Brasilien
 Bulgarien
 Dänemark
 Deutschland
 Finnland
 Frankreich
+Georgien
 Griechenland
 Irland
+Israel
 Italien
 Kroatien
+Libanon
 Luxemburg
 Malta
 Marokko
 Mazedonien
 Mexiko
-Moldova
+Moldau
 Neuseeland
+Niederlande
 Norwegen
 Österreich
 Peru
+Portugal
 Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
-Ungarna
-Zypern
+Südafrika
+Tschechische Republik
+Ungarn
+Uruguay
 
 7. April
 12. Dezember
+1. Juli
+5. Mai
 25. November
 8. Juli
 17. Februar
 23. Dezember
 29. Dezember
+9. Dezember
 14. April
 3. Juni
+9. Februar
 15. Januar
 18. Januar
+10. Oktober
 22. Juli
 28. Dezember
 12. Juni
@@ -671,9 +686,11 @@ Zypern
 24. Februar
 21. März
 3. Dezember
+14. Januar
 29. Oktober
 7. August
 2. April
+16. Februar
 5. Juli
 24. August
 4. Juli
@@ -682,26 +699,33 @@ Zypern
 17. Oktober
 7. Januar
 2. August
-Oktober
-7. November
+27. August
+6. Februar
+1. Januar
+26. Februar
 
-a
+4
 
 14
 
-In-Kraft-Treten
+Inkrafttreten
 
 2002
 2002
+2004 B
+2006 B
 2002 B
 2002
 2003
 2001
 2003
+2005 B
 2003
 2003 B
+2004
 2003
 2002 B
+2005 B
 2003
 2001 B
 2003
@@ -709,9 +733,11 @@ In-Kraft-Treten
 2003
 2002
 2003
+2005
 2001
 2003
 2003
+2004
 2002
 2002 B
 2001
@@ -720,71 +746,121 @@ In-Kraft-Treten
 2001
 2002 B
 2002
+2004
+2004
+2004
+2004
+
+1. Januar
+1. Januar
+31. Juli
+4. Juni
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+9. Januar
+1. Januar
+1. Januar
+11. März
+1. Januar
+1. Januar
+9. November
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+14. Februar
+1. Januar
+1. Januar
+1. Januar
+18. März
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+26. September
+8. März
+1. Januar
+28. März
+
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.916.148
+
+Errichtung der Internationalen Weinorganisation - Abk.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+7. November
+
+Inkrafttreten
+
 2002
-2002
 
-Ratifikationsdatum ist beim Depositar nicht exakt präzisiert.
-
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
 1. Januar
 
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+
+15
+
+0.916.148
+
+16
+
+Landwirtschaft
