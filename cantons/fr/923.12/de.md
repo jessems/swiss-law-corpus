@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei im Jahr 2008"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22932/de"
+version: "2008-05-07"
+source: "https://www.lexfind.ch/tolv/22933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -387,6 +387,12 @@ unterhalb des Schiffenensees,
 
 –
 
+von der Brücke bei La Souche (Abtei
+Altenryf) bis zur Staumauer von
+Rossens,
+
+–
+
 oberhalb der Brücke von Morlon bis
 zum Lessoc-See,
 
@@ -411,17 +417,17 @@ vom höchsten Punkt des letzten Wasserfalls
 vor der Einmündung in die Saane (Ilford)
 bis zur Roggelibrücke in Plasselb, mit
 Ausnahme ihrer Zuflüsse und der Kanäle;
+7
+
+Ausübung der Patentfischerei – R
+
+923.12
 
 r) Sionge
 
 von der letzten Brücke (Vuippens) vor ihrer
 Einmündung in den Greyerzersee bis zur
 Einmündung des Diron in Vuadens;
-7
-
-Ausübung der Patentfischerei – R
-
-923.12
 
 s) Trême
 
@@ -474,7 +480,34 @@ Vorbehalt von Artikel 14 Bst. b und Artikel
 w) Warme Sense
 
 vom Zusammenfluss mit der Kalten Sense
-in Zollhaus bis zum Schwarzsee.
+in Zollhaus bis zum Schwarzsee;
+
+x) Glane
+
+von der Brücke der Kantonsstrasse
+oberhalb von Romont bei Beauregard bis
+zur Brücke bei Le Raffour in Prez-versSiviriez;
+
+y) Neirigue
+
+von ihrer Einmündung in die Glane bis zur
+Brücke bei der Mühle Affamaz (Berlens),
+die
+Zuflüsse
+ausgenommen,
+unter
+Vorbehalt von Artikel 18 Abs. 4 dieses
+Reglements;
+8
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+z) Glâney
+
+von ihrer Einmündung in die Glane bis
+Villaranon ohne ihre Zuflüsse.
 
 2 Das Patent F berechtigt den Inhaber, in folgenden Wasserläufen auf
 Freiburger Boden ausschliesslich vom Ufer aus zu fischen:
@@ -489,29 +522,19 @@ Art. 10
 Grenzflüsse mit dem Kanton Bern
 Die Patente A und B berechtigen ihren Inhaber, von beiden Ufern aus in
 folgenden Flussabschnitten zu fischen:
-
-8
-
-923.12
-
-Ausübung der Patentfischerei – R
-
 a) Saane
-b) Sense
-
-c) Kalte Sense
-
 von der Einmündung der Sense bis zur
 Kantonsgrenze in Niederbösingen;
+b) Sense
 von ihrer Einmündung in die Saane bei
 Laupen bis zum Zusammenfluss der
 Warmen und der Kalten Sense in Zollhaus,
 einschliesslich des Abschnittes auf dem
 Gebiet der Berner Gemeinde Albligen;
+c) Kalte Sense
 von der Einmündung in die Sense bei
 Zollhaus bis zum Zusammenfluss mit der
 Muscherensense in Sangernboden.
-
 Art. 11
 
 Bei der Fischerei in den Grenzflüssen mit dem Kanton Bern
@@ -527,13 +550,19 @@ Die Patente A und B berechtigen ihren Inhaber, von beiden Ufern aus in
 folgenden Flussabschnitten zu fischen:
 a) Chandon
 
-b) Broye
-
 –
 
 flussabwärts der Brücke der Strasse
 Faoug–Chandossel, auf einer Strecke
 von ca. 500 m bis zur Kantonsgrenze,
+
+9
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+b) Broye
 
 –
 
@@ -562,11 +591,6 @@ zwischen Fouâche und Les Bures,
 
 von der Strassenbrücke in GrangesMarnand bis zur Eisenbahnbrücke in
 Treize-Cantons,
-9
-
-923.12
-
-Ausübung der Patentfischerei – R
 
 –
 
@@ -610,6 +634,12 @@ f) Flon
 
 auf seiner Grenzstrecke in Oron;
 
+10
+
+923.12
+
+Ausübung der Patentfischerei – R
+
 g) Biordaz
 
 von ihrem Zusammenfluss mit dem
@@ -638,13 +668,6 @@ unterstellt. Es gelten jedoch die Vorschriften von Artikel 22 dieses
 Reglements in Bezug auf die Fangzahl.
 2 Die Inhaber eines waadtländischen Fischereipatentes, die vom
 freiburgischen Ufer aus fischen, sind den freiburgischen Vorschriften über
-
-10
-
-923.12
-
-Ausübung der Patentfischerei – R
-
 die Fischerei unterstellt. Es gelten jedoch die Vorschriften des Kantons
 Waadt über die Fangzahl.
 4. KAPITEL
@@ -679,6 +702,12 @@ Anschlagtafeln signalisieren die Stelle, ab
 der die Bestimmungen für Fliessgewässer
 gelten;
 
+11
+
+923.12
+
+Ausübung der Patentfischerei – R
+
 d) der Schwarzsee;
 e) Lussy-See
 
@@ -698,12 +727,6 @@ c) Schwarzsee.
 Bestimmungen von Artikel 53 Abs. 2 der Binnenschifffahrtsverordnung
 berechtigt, in der inneren Uferzone mit einem vorschriftsgemäss
 bezeichneten Wasserfahrzeug (weisser Ballon) parallel zum Ufer zu
-11
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 fahren, jedoch nur für die Ausübung der Fischerei mit der Schleppangel.
 Die Höchstgeschwindigkeit ist auf 10 km/h beschränkt.
 3 Im Lessoc- und im Lussy-See ist jegliche Fischerei vom Wasserfahrzeug
@@ -724,15 +747,18 @@ c) in den Kanälen, mit Ausnahme derjenigen, die gemäss Artikel 9 dieses
 Reglements der Patentfischerei offen stehen;
 d) in den Geschiebesammlern und den Turbinenkammern der
 Elektrizitätswerke;
+12
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 e) bei Fischleitern, die mit einer Anschlagtafel versehen sind, von beiden
 Ufern aus bis 20 m flussaufwärts und flussabwärts;
 f) von den Anlagen der Bootshäfen aus.
 Art. 18
-
 Schongebiete
-
 1 Jegliche Fischerei im Lessoc-See und in den Wasserläufen mit Ausnahme
-
 des Broyekanals, der Abschnitte der Sense und der Saane, die an den
 Kanton Bern grenzen, ist vom 1. Januar bis 1. März und vom 6. Oktober
 bis 31. Dezember verboten, mit Ausnahme des Fangs von Elritzen, der
@@ -741,15 +767,10 @@ Eröffnung der Fischerei der Fang von Elritzen mit Angeln nicht erlaubt ist.
 In den Grenzflüssen mit dem Kanton Waadt gemäss Artikel 12 dieses
 Reglements dürfen bis zur Eröffnung der Fischerei im Kanton Waadt (2.
 März) keine Elritzen gefangen werden.
+1bis Jegliche Fischerei ist verboten in der Kleinen Saane von der Brücke bei
+La Souche bis zur Staumauer von Rossens ab dem 15. September 2008.
 2 In den folgenden zeitweiligen Schongebieten ist das Fischen vom 1.
 Januar bis 31. Mai und vom 6. Oktober bis 31. Dezember verboten:
-
-12
-
-923.12
-
-Ausübung der Patentfischerei – R
-
 a) Jaunbach
 
 von
@@ -780,6 +801,15 @@ Schiessplatzes in Montbovon führt.
 
 den Kanton Bern grenzt, ist vom 1. Januar bis 15. März und vom 1.
 Oktober bis 31. Dezember verboten.
+4 Jegliche Fischerei ist verboten in der Neirigue von ihrer Einmündung in
+die Glane bis zur Brücke von Chavannes-sous-Orsonnens.
+
+13
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 6. KAPITEL
 Schonzeiten und Fischfangzeiten
 Art. 19
@@ -802,58 +832,41 @@ Dezember, mit Ausnahme
 – der an den Kanton Waadt angrenzenden Gewässer: vom 1. Januar
 bis 10. Mai und vom 6. Oktober bis 31. Dezember;
 c) Hecht:
+– im Greyerzer-, im Lussy- und im Schwarzsee: vom 1. April bis 31.
+Mai,
+– im Broyekanal: vom 15. März bis 15. April,
+– in den an den Kanton Waadt angrenzenden Abschnitten der Broye:
+vom 1. März bis 10. Mai;
+d) Zander:
+– im Greyerzersee: vom 1. April bis 31. Mai;
+e) Barsch (Egli):
+– im Greyerzer- und im Schwarzsee: vom 1. April bis 31. Mai,
+– im Broyekanal: vom 15. März bis 15. Mai;
+f) Barbe: vom 1. Mai bis 31. Juli, mit Ausnahme
+– der Kalten Sense und der an den Kanton Bern angrenzenden
+Abschnitte der Sense und der Saane;
 
-13
+14
 
 923.12
 
 Ausübung der Patentfischerei – R
 
-–
-
-d)
-e)
-
-f)
-
-g)
-h)
-
-i)
-
-j)
-k)
-l)
-
-im Greyerzer-, im Lussy- und im Schwarzsee: vom 1. April bis 31.
-Mai,
-– im Broyekanal: vom 15. März bis 15. April,
-– in den an den Kanton Waadt angrenzenden Abschnitten der Broye:
-vom 1. März bis 10. Mai;
-Zander:
-– im Greyerzersee: vom 1. April bis 31. Mai;
-Barsch (Egli):
-– im Greyerzer- und im Schwarzsee: vom 1. April bis 31. Mai,
-– im Broyekanal: vom 15. März bis 15. Mai;
-Barbe: vom 1. Mai bis 31. Juli, mit Ausnahme
-– der Kalten Sense und der an den Kanton Bern angrenzenden
-Abschnitte der Sense und der Saane;
-Nase: die Fischerei ist während des ganzen Jahres verboten;
-Alet: vom 15. April bis 30. Juni, mit Ausnahme:
+g) Nase: die Fischerei ist während des ganzen Jahres verboten;
+h) Alet: vom 15. April bis 30. Juni, mit Ausnahme:
 – der Kalten Sense und der an den Kanton Bern angrenzenden
 Abschnitte der Sense und der Saane,
 – der Grenzflüsse mit dem Kanton Waadt;
-Elritze: vom 15. April bis 15. Juni, mit Ausnahme
+i) Elritze: vom 15. April bis 15. Juni, mit Ausnahme
 – der Kalten Sense und der an den Kanton Bern angrenzenden
 Abschnitte der Sense und der Saane,
 – der Grenzflüsse mit dem Kanton Waadt;
-Wels im Broyekanal: vom 15. Mai bis 15. Juni;
-Amerikanischer Krebs: keine Schonzeit;
-andere Krebsarten: Der Fang ist während des ganzen Jahres verboten,
+j) Wels im Broyekanal: vom 15. Mai bis 15. Juni;
+k) Amerikanischer Krebs: keine Schonzeit;
+l) andere Krebsarten: Der Fang ist während des ganzen Jahres verboten,
 mit Ausnahme
 – der an den Kanton Waadt angrenzenden Gewässer, wo vom 1. bis
 31. August die Fischerei mittwochs und samstags gestattet ist.
-
 Art. 20
 Fischfangzeiten
 1 Das Fischen ist während der folgenden Tageszeiten gestattet:
@@ -865,17 +878,11 @@ Januar
 
 08.00 – 17.30 Uhr
 
+Sommerzeit
+
 Februar
 
 07.00 – 18.30 Uhr
-
-Sommerzeit
-
-14
-
-923.12
-
-Ausübung der Patentfischerei – R
 
 März
 
@@ -933,6 +940,12 @@ Dezember
 
 08.00 – 17.00 Uhr
 
+15
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 2 Im Broyekanal, im Abschnitt der Saane, der an den Kanton Bern grenzt,
 
 in der Kalten Sense und im Abschnitt der Sense, der an den Kanton Bern
@@ -958,10 +971,22 @@ im Parimbot;
 im Châtel-Vivisbach;
 in der Saane unterhalb der Staumauer von
 Schiffenen inklusive den an den Kanton Bern
+angrenzenden Abschnitt der Saane;
+in der Saane oberhalb des Greyerzersees bis zur
+Kantonsgrenze in Montbovon;
+in der Sonnaz;
+in der Glane;
+in der Neirigue;
+in der Glâney;
+in der Warmen Sense;
+in der Kalten Sense;
+in den an den Kanton Waadt angrenzenden
+Gewässern;
+in dem an den Kanton Bern angrenzenden Abschnitt
 
 1
 
-15
+16
 
 Ausübung der Patentfischerei – R
 
@@ -979,17 +1004,11 @@ Ausübung der Patentfischerei – R
 
 30 cm
 
+Hecht:
+– 45 cm
+
 923.12
 
-angrenzenden Abschnitt der Saane;
-in der Saane oberhalb des Greyerzersees bis zur
-Kantonsgrenze in Montbovon;
-in der Sonnaz;
-in der Warmen Sense;
-in der Kalten Sense;
-in den an den Kanton Waadt angrenzenden
-Gewässern;
-in dem an den Kanton Bern angrenzenden Abschnitt
 der Sense;
 im Lessoc-See;
 im Montsalvens-See;
@@ -997,7 +1016,11 @@ im Schwarzsee;
 im Lussy-See;
 im Greyerzersee;
 im Broyekanal;
-in der Bibera.
+in der Bibera;
+in der Kleinen Saane von der Brücke bei La Souche
+(Abtei Altenryf) bis zur Staumauer von Rossens.
+Ausserdem wird zwischen 24 und 32 cm ein
+Fangfenster definiert.
 38 cm, ausgenommen:
 in den an den Kanton Waadt angrenzenden
 Abschnitten der Broye;
@@ -1008,13 +1031,19 @@ in dem an den Kanton Bern angrenzenden Abschnitt
 der Saane;
 in dem an den Kanton Bern angrenzenden Abschnitt
 der Sense.
+50 cm in den Seen, ausgenommen:
+im Broyekanal;
+in den an den Kanton Waadt angrenzenden
+Abschnitten der Broye.
+In den übrigen Wasserläufen können Hechte aller
+Grössen gefangen werden. Die in diesen
+Wasserläufen gefangenen Hechte müssen jedoch
+behalten werden und dürfen auf keinen Fall zurück
+ins Wasser gesetzt werden.
 
-16
+17
 
 Ausübung der Patentfischerei – R
-
-Hecht:
-– 45 cm
 
 Zander:
 
@@ -1026,15 +1055,6 @@ Krebs:
 
 923.12
 
-50 cm in den Seen, ausgenommen:
-im Broyekanal;
-in den an den Kanton Waadt angrenzenden
-Abschnitten der Broye.
-In den übrigen Wasserläufen können Hechte aller
-Grössen gefangen werden. Die in diesen
-Wasserläufen gefangenen Hechte müssen jedoch
-behalten werden und dürfen auf keinen Fall zurück
-ins Wasser gesetzt werden.
 40 cm im Greyerzersee.
 In den übrigen Wasserläufen und Seen können
 Zander aller Grössen gefangen werden. Die in den
@@ -1064,16 +1084,7 @@ Begrenzung der Fangzahl und Fangverbot
 1 Ein Fischer darf pro Tag nicht mehr als insgesamt 6 Fische der folgenden
 Arten fangen: Forelle, Äsche, Hecht und Zander. Er darf jedoch nicht mehr
 als 1 Äsche pro Tag fangen.
-
-17
-
-Ausübung der Patentfischerei – R
-
-923.12
-
-2
-
-In der Kalten Sense und in dem an den Kanton Bern angrenzenden
+2 In der Kalten Sense und in dem an den Kanton Bern angrenzenden
 Abschnitt der Sense und der Saane darf ein Fischer nicht mehr als 6
 Edelfische (Bachforellen und Äschen) pro Tag fangen.
 3 Ein Fischer darf pro Tag höchstens 30 Elritzen fangen. Diese sind nur für
@@ -1083,8 +1094,15 @@ folgenden Arten fangen: Forelle, Äsche, Hecht und Zander. Pro Jahr
 dürfen jedoch höchstens 5 Äschen gefangen werden. Die Inhaber eines
 Halbjahrespatents dürfen insgesamt 75 Fische (Forelle, Äsche, Hecht und
 Zander), davon jedoch höchstens 2 Äschen, fangen.
+18
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 5 Der Fang von Nasen ist verboten.
 6 Der Fang von Krebsen ist verboten, ausser in den an den Kanton Waadt
+
 angrenzenden Wasserläufen. Im Broyekanal, in der Bibera und im
 Geryerzersee ist der Fang des Amerikanischen Krebses jedoch erlaubt. Es
 ist verboten, lebende Krebse zu transportieren.
@@ -1111,13 +1129,6 @@ Stoffe sowie Elektrizität zu verwenden. Das Amt ist jedoch befugt,
 Bewilligungen für die Elektrofischerei auszustellen;
 f) durch das Aufstellen von Hindernissen die Fortbewegung der Fische zu
 beeinträchtigen oder zu verhindern;
-
-18
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 g) den Wasserhaushalt, den Zustand der Ufer oder des Flussbettes zu
 verändern;
 h) in den Wasserläufen sowie im Montsalvens-See und im Lessoc-See
@@ -1126,9 +1137,16 @@ i) im Broyekanal, im Greyerzersee, im Lussy-See sowie im Schwarzsee
 den als Köderfisch verwendeten lebenden Fisch anders als am
 Oberkiefer zu befestigen.
 2 Das Amt kann Laichfischfänge organisieren.
+
+19
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 Art. 24
 Angeln
-Einzig die Fischerei mit einer Angel ist erlaubt, unter Vorbehalt der
+1 Einzig die Fischerei mit einer Angel ist erlaubt, unter Vorbehalt der
 Verwendung anderer Geräte zum Fang von lebenden Köderfischen und
 Krebsen (Art. 30 und 31 dieses Reglements).
 2 Folgende Angeln sind erlaubt;
@@ -1146,8 +1164,6 @@ Wasserfahrzeug gezogene Angel.
 3 Die Verwendung von allen übrigen Angeln ist verboten, insbesondere der
 Gebrauch von sich mit der Strömung bewegender Grundbelastung, so
 genannter «Bikini».
-1
-
 Art. 25
 Erlaubte Angeln in den Flüssen
 1 In den Flüssen darf der Inhaber des Patentes A, B oder F nur eine einzige
@@ -1157,15 +1173,7 @@ gebrauchen. Die Angel darf mit einem einzigen Haken (einfach, doppelt
 oder dreifach) ohne Widerhaken, der unter der eventuell vorhandenen
 Beschwerung angebracht ist, versehen sein.
 2 Kein Angelhaken darf einen Widerhaken aufweisen.
-
-19
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 3 Beim Fischen mit toten Köderfischen («Dandinette») können einfache,
-
 doppelte oder dreifache Haken mit insgesamt höchstens drei Schenkeln
 verwendet werden.
 4 Im Abschnitt der Saane, der an den Kanton Bern grenzt, kann der Fischer
@@ -1173,6 +1181,13 @@ zwei nach den Absätzen 1 und 2 zusammengesetzte Angeln verwenden.
 5 Im Broyekanal sind die Vorschriften über die Angelfischerei dieselben
 wie für die Fischerei im See (Art. 26 dieses Reglements), mit Ausnahme
 der folgenden Bestimmungen:
+
+20
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 a) Die Verwendung von lebenden Köderfischen ist unter Vorbehalt von
 Artikel 23 Abs. 1 Bst. i dieses Reglements gestattet.
 b) Im April und Mai ist die Fischerei mit der Gambe verboten.
@@ -1203,13 +1218,6 @@ e) die Schleppangel, ausgenommen vom 1. Januar bis 15. Januar und vom
 f) für das Fischen mit der Schleppangel: fünf Köder pro Wasserfahrzeug,
 mit Ausnahme des Montsalvens-Sees und des Schwarzsees, wo nur
 zwei Köder pro Boot gestattet sind.
-
-20
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 Jeder Köderfisch darf höchstens mit drei einfachen, doppelten oder
 dreifachen Angelhaken versehen sein. Nach der Beendigung des
 Fischens mit der Schleppangel muss die Kennzeichnung (weisser
@@ -1219,7 +1227,16 @@ jegliches Fischen verboten, abgesehen:
 – vom Fischen mit einer Angel, die mit einem Schwimmer und einem
 einfachen Angelhaken mit natürlichen Ködern (Fische, Fischeier
 oder Amphibienlaich ausgeschlossen) versehen ist,
-– vom Fang des Amerikanischen Krebses.
+21
+
+Ausübung der Patentfischerei – R
+
+–
+
+923.12
+
+vom Fang des Amerikanischen Krebses.
+
 Art. 27
 Hilfsgerät
 Nur der Feumer oder Kescher darf als Hilfsgerät für die Fischerei
@@ -1248,16 +1265,7 @@ b) von einem Ufer oder von einem nicht absichtlich getriebenen
 Wasserfahrzeug aus.
 2 Im Greyerzersee ist die Verwendung von lebenden Köderfischen ab Ende
 der Schonzeit des Hechts und des Zanders bis zum 30. November gestattet.
-
-21
-
-Ausübung der Patentfischerei – R
-
-923.12
-
-3
-
-Im Schwarzsee und im Lussy-See ist die Verwendung von lebenden
+3 Im Schwarzsee und im Lussy-See ist die Verwendung von lebenden
 Köderfischen ab Ende der Schonzeit des Hechts bis zum 30. November
 gestattet.
 4 Im Broyekanal ist die Verwendung von lebenden Köderfischen das ganze
@@ -1270,11 +1278,21 @@ Köderfischfang
 
 den Gewässern zu fangen, in denen das Fischen und der Köderfischfang
 erlaubt sind.
+
+22
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 2 Die Köderfische können mit einer Falle gefangen werden.
 3 Die Fallen müssen mit dem Namen und dem Vornamen des Eigentümers
+
 versehen sein.
+
 4 Jeder Fischer darf nur eine Köderfischfalle verwenden.
 5 Die Köderfischfalle kann:
+
 a) eine durchsichtige Flasche mit durchbohrtem Boden sein, deren Inhalt
 3 l nicht überschreitet;
 b) oder eine kleine Reuse von höchstens 50 cm Länge und höchstens 25
@@ -1296,26 +1314,31 @@ Hand gefangen werden.
 30 cm aufweisen; die Krebsreuse misst höchstens 50 × 25 cm. Diese
 Geräte müssen mit dem Namen und dem Vornamen des Eigentümers
 versehen sein.
-
-22
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 9. KAPITEL
 Behandlung der Fische
 Art. 32
+
 Gefangene Fische
+
 1 Der Fischer muss die gefangenen Fische sehr sorgfältig behandeln.
-2 Es ist verboten, diese verenden oder lebend oder tot auf dem Boden
+2
+
+Es ist verboten, diese verenden oder lebend oder tot auf dem Boden
 liegen zu lassen.
 3 Der gemeinsame Gebrauch von tragbaren Behältern (Körbe, Melchtern
 usw.) zur Aufbewahrung der Fänge auf dem Fangplatz durch zwei oder
 mehrere Fischer ist verboten. Die gemeinsame Verwendung eines
 Fischkastens ist jedoch für die Fischerei vom Wasserfahrzeug aus gestattet,
 sofern die Fischer vom selben Wasserfahrzeug aus fischen.
+
+23
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 4 Die von einem Wasserfahrzeug aus gefangenen Fische dürfen, solange
+
 sie sich darauf befinden, nicht so verstümmelt werden, dass ihre Grösse
 und Anzahl nicht mehr ermittelt werden kann.
 Art. 33
@@ -1344,13 +1367,6 @@ b) vom ersten Fang an das Datum und den Wasserlauf, in dem er fischt,
 einzutragen;
 c) vor Verlassen des Wasserlaufes oder des Sees, in dem die Fische
 gefangen wurden, die Gesamtzahl pro Fischart einzutragen;
-
-23
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 d) den Fischereiertrag der Minderjährigen, die unter seiner Aufsicht
 fischen, ins Heft einzutragen;
 e) dieses Heft auf Verlangen jederzeit den mit der Fischereiaufsicht
@@ -1364,6 +1380,12 @@ Aufdruck «Duplikat». Der Ersatz wird auf dem Fischereipatent vermerkt.
 ausgestellt hat, gegen Abgabe des alten Kontrollheftes ein neues beziehen.
 Die Abgabe des zweiten Kontrollheftes wird auf dem Fischereipatent
 vermerkt.
+24
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 Art. 35
 Identitätsausweis
 Der Inhaber eines Fischereipatents muss bei der Ausübung der Fischerei
@@ -1388,12 +1410,6 @@ Kanton Bern angrenzender Abschnitt der Saane
 1 Wenn es für die öffentliche Gesundheit zwingend nötig ist, ist die
 Direktion der Institutionen und der Land und Forstwirtschaft für die
 Anordnung eines Fischereiverbots in der Saane unterhalb der Staumauer
-24
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 von Schiffenen einschliesslich des an den Kanton Bern angrenzenden
 Abschnitts der Saane zuständig. Sie kann dieses Verbot auch aufheben,
 wenn sie es selbst angeordnet hat.
@@ -1408,6 +1424,13 @@ Erneute Zulassung der Fischerei auf gewissen Abschnitten von
 Wasserläufen und Seen
 1 Wenn für die öffentliche Gesundheit keine Gefahr mehr besteht, kann die
 Direktion der Institutionen und der Land- und Forstwirtschaft anordnen,
+
+25
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 dass die Fischerei in den folgenden Wasserläufen und Seen wieder
 zugelassen ist:
 a) in der Saane unterhalb des Greyerzersees;
@@ -1429,13 +1452,6 @@ Aufhebung bisherigen Rechts
 Das Reglement vom 12. September 2006 über die Ausübung der
 Patentfischerei in den Jahren 2007, 2008 und 2009 (SGF 923.12) wird
 aufgehoben.
-
-25
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 Art. 41
 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2008 in Kraft.
@@ -1449,32 +1465,39 @@ Energie und Kommunikation am 20.2.2008 genehmigt worden.
 
 923.12
 
-Ausübung der Patentfischerei – R
-
 ANHANG 1
 Personen, die im Kanton wohnen (Art. 5 Abs. 1)
 
-JAHRESPATENT
-FISCHEREIPATENT
+JAHRESPAT
+ENT
+FISCHEREIP
+ATENT
 
-Erwachsen
-e
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollend
+etes 18.
+Altersj
+ahr
 Fr.
 
-HALBJAHRESPATENT
-Erwachsen
-e
+HALBJAHRESP
+ATENT
+Erwach
+sene
 Fr.
 
-< vollendetes 18.
+<
+vollendetes
+18.
 Altersjahr
 Fr.
 
-A (Seen und Wasserläufe)
+A (Seen und
+Wasserläufe)
 
 130.–
 
@@ -1514,8 +1537,10 @@ D (Schleppangel)
 
 55.–
 
-E (nicht absichtlich getriebenes
-Wasserfahrzeug)
+E (nicht absichtlich
+getriebenes
+Wasserfahrzeug
+)
 
 60.–
 
@@ -1523,7 +1548,8 @@ Wasserfahrzeug)
 
 30.–
 
-F (Bibera und Broyekanal)
+F (Bibera und
+Broyekanal)
 
 40.–
 
@@ -1531,26 +1557,34 @@ F (Bibera und Broyekanal)
 
 20.–
 
-WOCHENPATENT
-Erwachsen
-e
+WOCHENPA
+TENT
+Erwach
+sene
 Fr.
 
 40.–
 
-< vollendetes
-18. Altersjahr
+<
+vollend
+etes 18.
+Altersj
+ahr
 Fr.
 
 20. –
 
-TAGESPATENT
-Erwachsen
-e
+TAGESPATE
+NT
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollend
+etes 18.
+Altersj
+ahr
 Fr.
 
 15.–
@@ -1579,16 +1613,14 @@ ANHANG 2
 Personen, die im Kanton wohnen und eine AHV-Rente
 oder eine volle IV-Rente beziehen (Art. 5 Abs. 2)
 
-JAHRESPATENT
+JAHRESPATEN
+T
 
-HALBJAHRESPATENT
+HALBJAHRESPATEN
+T
 
-WOCHENPATENT
-
-TAGESPATENT
-
-Erwachsene
-Fr.
+WOCHENPATEN
+T
 
 Erwachsene
 Fr.
@@ -1606,8 +1638,6 @@ A (Seen und Wasserläufe)
 32.50
 
 20. –
-
-7.50
 
 B (Wasserläufe)
 
@@ -1629,7 +1659,8 @@ D (Schleppangel)
 
 (Ausgeschlossen)
 
-E (nicht absichtlich getriebenes
+E (nicht absichtlich
+getriebenes
 Wasserfahrzeug)
 
 (Ausgeschlossen)
@@ -1642,14 +1673,17 @@ Wasserfahrzeug)
 
 20.–
 
-FISCHEREIPATENT
+FISCHEREIPATEN
+T
 
 F (Bibera und Broyekanal)
 
-(Ausgeschlossen)
-5.–
-
 28
+
+TAG
+E
+
+(Aus
 
 923.12
 
@@ -1659,27 +1693,37 @@ ANHANG 3
 Personen, die nicht im Kanton wohnen (mit Ausnahme
 der Personen, die im Kanton Waadt wohnen) (Art. 5 Abs. 3)
 
-JAHRESPATENT
-FISCHEREIPATENT
+JAHRESPAT
+ENT
+FISCHEREIP
+ATENT
 
-Erwachsen
-e
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
-HALBJAHRESPATENT
-Erwachsen
-e
+HALBJAHRESP
+ATENT
+Erwach
+sene
 Fr.
 
-< vollendetes 18.
+<
+vollendetes
+18.
 Altersjahr
 Fr.
 
-A (Seen und Wasserläufe)
+A (Seen und
+Wasserläufe)
 
 260.–
 
@@ -1719,8 +1763,11 @@ D (Schleppangel)
 
 110.–
 
-E (nicht absichtlich getriebenes
-Wasserfahrzeug)
+E (nicht
+absichtlich
+getriebenes
+Wasserfahrzeug
+)
 
 120.–
 
@@ -1728,7 +1775,8 @@ Wasserfahrzeug)
 
 60.–
 
-F (Bibera und Broyekanal)
+F (Bibera und
+Broyekanal)
 
 80.–
 
@@ -1736,26 +1784,36 @@ F (Bibera und Broyekanal)
 
 40.–
 
-WOCHENPATENT
-Erwachsen
-e
+WOCHENPA
+TENT
+Erwach
+sene
 Fr.
 
 80.–
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
 40.–
 
-TAGESPATENT
-Erwachsen
-e
+TAGESPATE
+NT
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
 30.–
@@ -1783,27 +1841,37 @@ Ausübung der Patentfischerei – R
 ANHANG 4
 Personen, die im Kanton Waadt wohnen (Art. 5 Abs. 4)
 
-JAHRESPATENT
-FISCHEREIPATENT
+JAHRESPAT
+ENT
+FISCHEREIP
+ATENT
 
-Erwachsen
-e
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
-HALBJAHRESPATENT
-Erwachsen
-e
+HALBJAHRESP
+ATENT
+Erwach
+sene
 Fr.
 
-< vollendetes 18.
+<
+vollendetes
+18.
 Altersjahr
 Fr.
 
-A (Seen und Wasserläufe)
+A (Seen und
+Wasserläufe)
 
 140.–
 
@@ -1843,8 +1911,11 @@ D (Schleppangel)
 
 110.–
 
-E (nicht absichtlich getriebenes
-Wasserfahrzeug)
+E (nicht
+absichtlich
+getriebenes
+Wasserfahrzeug
+)
 
 120.–
 
@@ -1852,7 +1923,8 @@ Wasserfahrzeug)
 
 60.–
 
-F (Bibera und Broyekanal)
+F (Bibera und
+Broyekanal)
 
 80.–
 
@@ -1860,26 +1932,36 @@ F (Bibera und Broyekanal)
 
 40.–
 
-WOCHENPATENT
-Erwachsen
-e
+WOCHENPA
+TENT
+Erwach
+sene
 Fr.
 
 50.–
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
 25. –
 
-TAGESPATENT
-Erwachsen
-e
+TAGESPATE
+NT
+Erwach
+sene
 Fr.
 
-< vollendetes
-18. Altersjahr
+<
+vollen
+detes
+18.
+Altersj
+ahr
 Fr.
 
 25.–
