@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2007-05-09"
-source: "https://www.lexfind.ch/tolv/29692/fr"
+version: "2008-05-07"
+source: "https://www.lexfind.ch/tolv/29694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Ordonnance
-du 22 mai 2007
+du 3 juin 2008
 
 précisant certains montants liés aux derniers comptes de
 l’Etat
@@ -22,12 +22,12 @@ Vu les articles 141 et 198 al. 2 de la loi du 6 septembre 2006 sur le Grand
 Conseil ;
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances
 de l’Etat ;
-Vu le décret du 9 mai 2007 relatif au compte d’Etat du canton de Fribourg
-pour l’année 2006 ;
+Vu le décret du 7 mai 2008 relatif au compte d’Etat du canton de Fribourg
+pour l’année 2007 ;
 Considérant :
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au
 total des dépenses ou des charges des comptes pour déclencher le
-referendum financier, entraîner un vote à la majorité des membres du
+referendum financier, pour entraîner un vote à la majorité des membres du
 Grand Conseil ou encore pour exiger la présentation d’un crédit
 d’engagement et attribuer certaines compétences financières au Grand
 Conseil et au Conseil d’Etat.
@@ -50,8 +50,8 @@ Montants liés aux derniers comptes de l'Etat – O
 l’adoption du projet de loi ou de décret par le Conseil d’Etat ou avant la
 décision du Conseil d’Etat.
 Art. 2
-Sur la base des comptes 2006 de l’Etat de Fribourg adoptés par le Grand
-Conseil le 9 mai 2007, les montants déterminants à prendre en
+Sur la base des comptes 2007 de l’Etat de Fribourg adoptés par le Grand
+Conseil le 7 mai 2008, les montants déterminants à prendre en
 considération sont les suivants :
 Bases légales
 
@@ -73,7 +73,7 @@ obligatoire
 Total des
 dépenses 1)
 
-> 26 644 122.32
+> 28 242 684.56
 
 – referendum financier
 facultatif
@@ -83,7 +83,9 @@ facultatif
 Total des
 dépenses 1)
 
-> 6 661 030.58
+>
+
+7 060 671.14
 
 Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)
 – dépenses uniques
@@ -93,7 +95,9 @@ Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)
 Total des
 dépenses 1)
 
-> 3 330 515.29
+>
+
+3 530 335.57
 
 – dépenses périodiques
 
@@ -104,6 +108,8 @@ dépenses 1)
 
 >
 
+706 067.11
+
 – diminution de recettes
 
 >⅛%
@@ -111,11 +117,13 @@ dépenses 1)
 Total des
 dépenses 1)
 
-> 3 330 515.29
+>
 
-666 103.05
+3 530 335.57
 
 2
+
+612.21
 
 Montants liés aux derniers comptes de l'Etat – O
 
@@ -123,13 +131,12 @@ Bases légales
 
 Taux
 
-Base
-de référence
-
-612.21
 Montants
 déterminants
 Fr.
+
+Base
+de référence
 
 Loi du 25 novembre 1994 sur les finances de l’Etat
 – art. 30 : crédit
@@ -146,7 +153,7 @@ d’investissements
 Total des
 dépenses 1)
 
-> 3 330 515.29
+>
 
 x achat et aliénation du
 patrimoine financier > ½ %
@@ -154,7 +161,7 @@ patrimoine financier > ½ %
 Total des
 charges 2)
 
-> 12 508 621.19
+> 13 124 466.09
 
 x autres compétences
 financières
@@ -164,7 +171,7 @@ financières
 Total des
 charges 2)
 
-> 5 003 448.47
+>
 
 x achat et aliénation du
 patrimoine financier ≤ ½ %
@@ -172,7 +179,7 @@ patrimoine financier ≤ ½ %
 Total des
 charges 2)
 
-≤ 12 508 621.19
+≤ 13 124 466.09
 
 x autres compétences
 financières
@@ -180,11 +187,15 @@ financières
 Total des
 charges 2)
 
-≤ 5 003 448.47
+≤
+
+3 530 335.57
 
 – art. 43 : compétences
 financières du Grand
 Conseil
+
+5 249 786.44
 
 – art. 44 : compétences
 financières du Conseil
@@ -192,21 +203,22 @@ d’Etat
 
 ≤ 0,2 %
 
-1) Total des dépenses du compte administratif 2006 : page 4 du fascicule des comptes de
+5 249 786.44
 
-l’Etat de Fribourg 2006.
-2) Total des charges du compte de fonctionnement 2006 : page 4 du fascicule des comptes
+1) Total des dépenses du compte administratif 2007 : page 4 du fascicule des comptes de
 
-de l’Etat de Fribourg 2006.
+l’Etat de Fribourg 2007.
+2) Total des charges du compte de fonctionnement 2007 : page 4 du fascicule des comptes
 
+de l’Etat de Fribourg 2007.
+
+Art. 3
+La présente ordonnance entre en vigueur avec effet rétroactif au 7 mai
+2008.
 3
 
 Montants liés aux derniers comptes de l'Etat – O
 
 612.21
-
-Art. 3
-La présente ordonnance entre en vigueur avec effet rétroactif au 9 mai
-2007.
 
 4
