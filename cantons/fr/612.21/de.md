@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2007-05-09"
-source: "https://www.lexfind.ch/tolv/29692/de"
+version: "2008-05-07"
+source: "https://www.lexfind.ch/tolv/29694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Verordnung
-vom 22. Mai 2007
+vom 3. Juni 2008
 
 über die massgebenden Beträge gemäss der letzten
 Staatsrechnung
@@ -23,8 +23,8 @@ gestützt auf die Artikel 141 und 198 Abs. 2 des Grossratsgesetzes vom 6.
 September 2006;
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November
 1994 über den Finanzhaushalt des Staates;
-gestützt auf das Dekret vom 9. Mai 2007 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2006;
+gestützt auf das Dekret vom 7. Mai 2008 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2007;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als
@@ -53,8 +53,8 @@ massgeblich, die vom Grossen Rat vor der Annahme des Gesetzes- oder
 Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats
 genehmigt worden ist.
 Art. 2
-Auf der Grundlage der Staatsrechnung 2006 des Kantons Freiburg, die
-vom Grossen Rat am 9. Mai 2007 genehmigt worden ist, gelten die
+Auf der Grundlage der Staatsrechnung 2007 des Kantons Freiburg, die
+vom Grossen Rat am 7. Mai 2008 genehmigt worden ist, gelten die
 folgenden massgebenden Beträge:
 Rechtsgrundlagen
 
@@ -74,7 +74,7 @@ Finanzreferendum
 
 Gesamtausgaben 1)
 
-> 26 644 122.32
+> 28 242 684.56
 
 – fakultatives
 Finanzreferendum
@@ -83,31 +83,39 @@ Finanzreferendum
 
 Gesamtausgaben 1)
 
-> 6 661 030.58
+>
+
+7 060 671.14
 
 Grossratsgesetz vom 6. September 2006 (Art. 141)
 – einmalige Ausgaben
 
 >⅛%
 
+Gesamtausgaben 1)
+
+>
+
+3 530 335.57
+
 – wiederkehrende
 Ausgaben
 
 > 1/40 %
 
-– Einnahmenreduktionen > ⅛ %
-
 Gesamtausgaben 1)
-Gesamtausgaben 1)
-Gesamtausgaben 1)
-
-> 3 330 515.29
 
 >
 
-666 103.05
+706 067.11
 
-> 3 330 515.29
+– Einnahmenreduktionen > ⅛ %
+
+Gesamtausgaben 1)
+
+>
+
+3 530 335.57
 
 2
 
@@ -119,46 +127,53 @@ Rechtsgrundlagen
 
 Satz
 
-Bezugsgrundlage
-
 Massgebende
 Beträge
 Fr.
 
+Bezugsgrundlage
+
 Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates
-– Art. 30: Verpflichtungskredit für Investitionsausgaben, Ausgaben für Umbau und
-Renovierung sowie für
+– Art. 30:
+Verpflichtungskredit
+für
+Investitionsausgaben,
+Ausgaben für Umbau
+und Renovierung
+sowie für
 Investitionsbeiträge
 
 >⅛%
 
 Gesamtausgaben 1)
 
-> 3 330 515.29
+>
 
 >½%
 
 Gesamtaufwand 2)
 
-> 12 508 621.19
+> 13 124 466.09
 
 > 0,2 %
 
 Gesamtaufwand 2)
 
-> 5 003 448.47
+>
 
 ≤½%
 
 Gesamtaufwand 2)
 
-≤ 12 508 621.19
+≤ 13 124 466.09
 
 ≤ 0,2 %
 
 Gesamtaufwand 2)
 
-≤ 5 003 448.47
+≤
+
+3 530 335.57
 
 – Art. 43: finanzielle
 Befugnisse des
@@ -170,6 +185,9 @@ des
 Finanzvermögens
 x weitere finanzielle
 Befugnisse
+
+5 249 786.44
+
 – Art. 44: finanzielle
 Befugnisse des
 Staatsrates
@@ -180,6 +198,8 @@ des
 Finanzvermögens
 x weitere finanzielle
 Befugnisse
+
+5 249 786.44
 
 3
 
@@ -197,14 +217,14 @@ Massgebende
 Beträge
 Fr.
 
-1) Gesamtausgaben der Verwaltungsrechnung 2006: Seite 4 des Sonderdrucks zur
+1) Gesamtausgaben der Verwaltungsrechnung 2007: Seite 4 des Sonderdrucks zur
 
-Staatsrechnung 2006 des Kantons Freiburg.
-2) Gesamtaufwand der Laufenden Rechnung 2006: Seite 4 des Sonderdrucks zur
+Staatsrechnung 2007 des Kantons Freiburg.
+2) Gesamtaufwand der Laufenden Rechnung 2007: Seite 4 des Sonderdrucks zur
 
-Staatsrechnung 2006 des Kantons Freiburg.
+Staatsrechnung 2007 des Kantons Freiburg.
 
 Art. 3
-Diese Verordnung wird rückwirkend auf den 9. Mai 2007 in Kraft gesetzt.
+Diese Verordnung wird rückwirkend auf den 7. Mai 2008 in Kraft gesetzt.
 
 4
