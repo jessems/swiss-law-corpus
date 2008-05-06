@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080501-de-pdf-a.pdf"
+version: "2008-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080507/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Mai 2008)
+vom 7. Dezember 1998 (Stand am 7. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5467,9 +5467,8 @@ vom 28. Juni 2006 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006
 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW
 vom 14. Juni 2007 (AS 2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2 der V vom
 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971),
-Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V des EVD vom 29.
-Jan. 2008 (AS 2008 331) und Ziff. I der V vom 14. März 2008, in Kraft seit 1. Mai 2008
-(AS 2008 1797).
+Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V vom 14. März
+2008 (AS 2008 1797) und Ziff. I der V des EVD vom 7. Mai 2008 (AS 2008 2059) .
 
 916.01
 
@@ -6326,8 +6325,8 @@ Schnittblumen
 
 Agrareinfuhrverordnung
 
-7. Marktordnung Kartoffeln, inklusive Saatkartoffeln,
-sowie Kartoffelprodukte
+7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
+Kartoffelprodukte
 Nummer des
 Zollkontingentes
 
@@ -6352,15 +6351,12 @@ Kartoffeln, inklusive Saatkartoffeln
 14.1
 14.1.1
 14.1.2
-14.1.3
-14.1.4
 14.2
 
-Vorübergehende Erhöhung
-des Zollkontingentes für 200867
-Aufgehoben
-Aufgehoben
-Aufgehoben
+Vorübergehende Erhöhung des
+Zollkontingentes für 200867
+Vorübergehende Erhöhung des
+Zollkontingentes für 200868
 Kartoffelprodukte
 
 [1]
@@ -6370,6 +6366,10 @@ Kartoffelprodukte
 0701. 9010
 
 18 250
+
+0701. 9010
+
+8 000
 
 0710. 1010
 9021
@@ -6397,8 +6397,10 @@ Kartoffelprodukte
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 67
+68
 
-gültig ab 5. Febr. 2008
+gültig ab 5. Februar 2008
+gültig ab 7. Mai 2008
 
 53
 
@@ -7085,7 +7087,7 @@ Kasein
 
 Agrareinfuhrverordnung
 
-Anhang 4a68
+Anhang 4a69
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7146,7 +7148,7 @@ Warenbezeichnung
 
 9110
 
-68
+69
 
 – – Mehl und Abfälle von Federn oder Federteilen:
 – – – zu Futterzwecken
@@ -9039,7 +9041,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Agrareinfuhrverordnung
 
-Anhang 4b69
+Anhang 4b70
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9069,7 +9071,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 1. Januar – 30. Juni 2008
 
-69
+70
 
 Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 6225).
@@ -9080,7 +9082,7 @@ Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan
 
 Landwirtschaft
 
-Anhang 570
+Anhang 571
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9118,7 +9120,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-70
+71
 
 82
 
@@ -9153,7 +9155,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Agrareinfuhrverordnung
 
-Anhang 671
+Anhang 672
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9185,7 +9187,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-71
+72
 
 Maximalmenge
 
@@ -9212,7 +9214,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 
 Landwirtschaft
 
-Anhang 772
+Anhang 773
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9229,7 +9231,7 @@ f.
 g.
 h.
 
-72
+73
 
 84
 
@@ -9261,7 +9263,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 Agrareinfuhrverordnung
 
 916.01
-Anhang 873
+Anhang 874
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9272,7 +9274,7 @@ Tarifnummer
 0105. 1200
 0105. 9400
 
-73
+74
 
 Warenbezeichnung
 

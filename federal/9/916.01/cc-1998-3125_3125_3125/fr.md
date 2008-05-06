@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080501-fr-pdf-a.pdf"
+version: "2008-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er mai 2008)
+du 7 décembre 1998 (Etat le 7 mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -64,7 +64,7 @@ RS 631.0
 RS 632.10
 5
 Nouvelle teneur selon le ch. 49 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01; RO 2007 4631).
+en vigueur depuis le 1er mai 2007 (RS 631.01).
 6
 Nouvelle teneur selon le ch. 49 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
@@ -5627,8 +5627,8 @@ al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l�
 du 16 mai 2007 (RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO 2007
 2949), du 23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007
 4971) et le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du
-14 nov. 2007 (RO 2007 6225) le ch. I de l’O du DFE du 29 janv. 2008 (RO 2008 331)
-et le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er mai 2008 (RO 2008 1797).
+14 nov. 2007 (RO 2007 6225), le ch. I de l’O du 14 mars 2008, en vigueur depuis le
+1er mai 2008 (RO 2008 1797) et le ch. I de l'O du DFE du 7 mai 2008 (RO 2008 2059).
 
 916.01
 
@@ -6466,15 +6466,34 @@ Pommes de terre, y compris plants de pommes de
 terre et produits à base de pommes de terre, dont:
 Pommes de terre, y compris plants de pommes de
 terre
-Augmentation temporaire du contingent tarifaire
-pour 200868
+Augmentation temporaire du contingent
+tarifaire pour 200868
+Augmentation temporaire du contingent
+tarifaire pour 200869
 Produits à base de pommes de terre
+
+14.1
+14.1.1
+14.1.1
+14.2
+
+68
+69
+
+54
+
+valable à partir du 5 février 2008
+valable à partir du 7 mai 2008
 
 0701. 1010
 9010
 0701. 9010
 
 18 250
+
+0701. 9010
+
+8 000
 
 0710. 1010
 9021
@@ -6488,33 +6507,44 @@ Produits à base de pommes de terre
 1093
 9028
 9051
+
+4 000
+
+6 000
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
 2005. 2021
 2022
 2092
 2093
 9921
 9951
-
-4 000
-
-14.1
-14.1.1
-14.2
-
-6 000
-
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
 gras
-
-68
-
-54
-
-valable à partir du 5 fév. 2008.
-
-916.01
-
-Importations agricoles
 
 8. Organisation de marché: légumes
 Numéro du
@@ -6565,24 +6595,6 @@ du tarif
 1090
 1091
 2010
-2011
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-9063
-9064
-9070
-9071
-9080
 
 Contingent
 tarifaire
@@ -6608,6 +6620,24 @@ Numéro(s)
 du tarif
 [1]
 
+2011
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+9063
+9064
+9070
+9071
+9080
 9081
 0705. 1111
 1118
@@ -6644,25 +6674,6 @@ du tarif
 2970
 2971
 0706. 1010
-1011
-1020
-1021
-1030
-1031
-9011
-9018
-9021
-9028
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-ex
-9090
 
 56
 
@@ -6690,6 +6701,25 @@ tarifaire
 (en tonnes)
 [1]
 
+1011
+1020
+1021
+1030
+1031
+9011
+9018
+9021
+9028
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+ex
+9090
 0707. 0010
 0011
 0020
@@ -6726,24 +6756,6 @@ tarifaire
 4090
 4091
 6011
-6012
-6090
-7010
-7011
-7090
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-9070
 
 57
 
@@ -6766,6 +6778,24 @@ tarifaire
 (en tonnes)
 [1]
 
+6012
+6090
+7010
+7011
+7090
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+9070
 9071
 9080
 9083
@@ -6828,37 +6858,11 @@ Pommes, poires et coings, frais
 0808. 1021
 1022
 1031
-1032
-2021
-2022
-2031
-2032
+
+58
 
 15 800
 [2]
-
-18
-
-Abricots, cerises, prunes et prunelles
-(y compris quetsches), frais
-
-0809. 1011
-1018
-1091
-1098
-2010
-2011
-4012
-4013
-4015
-4092
-4093
-4095
-
-16 340
-[2]
-
-58
 
 916.01
 
@@ -6878,10 +6882,37 @@ du tarif
 
 [1]
 
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+1032
+2021
+2022
+2031
+2032
+18
+
+Abricots, cerises, prunes et prunelles
+(y compris quetsches), frais
+
 19
 
 Autres fruits, frais
 
+0809. 1011
+1018
+1091
+1098
+2010
+2011
+4012
+4013
+4015
+4092
+4093
+4095
 ex 0810. 1010
 ex
 1011
@@ -6902,10 +6933,8 @@ ex
 ex
 9096
 
-Contingent
-tarifaire
-(tonnes)
-[1]
+16 340
+[2]
 
 13 360
 [2]
@@ -6937,7 +6966,10 @@ Fruits pour la cidrerie et la distillation
 
 21
 
-31
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins)
+
+ex
 
 Contingent
 tarifaire
@@ -6949,9 +6981,6 @@ tarifaire
 
 172
 
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-
 2009. 7111
 7121
 7910
@@ -6960,34 +6989,8 @@ Produits à base de fruits à pépins
 8041
 9011
 9031
-9041
-9051
-9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
 
 244
-
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins);
-contingent tarifaire autonome
-
-2009. 7111
-7121
-7910
-8028
-8031
-8041
-9011
-9031
-9041
-
-3100
-
-ex
 
 59
 
@@ -7014,6 +7017,7 @@ tarifaire
 (tonnes)
 [1]
 
+9041
 9051
 9071
 9081
@@ -7021,6 +7025,31 @@ tarifaire
 9051
 9071
 2206. 0011
+31
+
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins);
+contingent tarifaire autonome
+
+2009. 7111
+7121
+7910
+8028
+8031
+8041
+9011
+9031
+9041
+9051
+9071
+9081
+2202. 9021
+9051
+9071
+2206. 0011
+
+3100
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 
@@ -7072,19 +7101,35 @@ Augmentation temporaire du contingent tarifaire
 pour 2008
 
 27.2
-28
-
-Céréales secondaire destinées à l’alimentation de
-l’homme
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Dépassement du contingent tarifaire possible
 
 60
 
 30 000
 30 000
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+28
+
+Céréales secondaire destinées à l’alimentation de
+l’homme
+
 1003. 0061
 1004. 0031
 1005. 9021
@@ -7092,9 +7137,9 @@ en caractères italiques gras
 70 000
 [2]
 
-916.01
-
-Importations agricoles
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Dépassement du contingent tarifaire possible
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -7153,11 +7198,6 @@ Désignation de la marchandise
 Numéro(s)
 du tarif
 
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 [1]
 
 [1]
@@ -7168,10 +7208,21 @@ des animaux pour les produits provenant de la CE
 2309 1021
 1029
 
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 6000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
+
+61
+
+916.01
+
+Agriculture
 
 15. Organisation de marché: caséines
 Numéro du
@@ -7198,13 +7249,13 @@ Caséine
 
 [1] Le dépassement du contingent tarifaire est possible
 
-61
+62
 
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 4a69
+Annexe 4a70
 (art. 22a, et 22b à 22g)
 
 Dispositions spécifiques aux organisations de marché:
@@ -7265,9 +7316,7 @@ Numéro du tarif
 
 9110
 
-69
-
-62
+70
 
 Désignation de la marchandise
 
@@ -7284,17 +7333,17 @@ crustacés et mollusques, mêmes moulus, pour l’alimentation des
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6225).
 
-Importations agricoles
+63
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
 0708.
 0709.
 0712.
-
-916.01
-
-Désignation de la marchandise
 
 9911
 9919
@@ -7390,11 +7439,11 @@ angularis):
 3391
 3392
 
-63
+64
 
-916.01
+Désignation de la marchandise
 
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -7433,7 +7482,7 @@ Numéro du tarif
 3110
 3120
 
-64
+916.01
 
 Désignation de la marchandise
 
@@ -7494,7 +7543,11 @@ décortiqués:
 – – – pour l’alimentation des animaux
 – – – pour l’extraction de l’huile
 
-Importations agricoles
+65
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -7531,12 +7584,12 @@ Numéro du tarif
 
 1003.
 
+66
+
 0010
 0020
 0030
 0040
-
-916.01
 
 Désignation de la marchandise
 
@@ -7593,11 +7646,7 @@ Orge:
 – prémaltée ou destinée à la fabrication d’orge prémaltée
 – pour la fabrication de succédanés du café
 
-65
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -7646,7 +7695,7 @@ Numéro du tarif
 2030
 2040
 
-66
+916.01
 
 Désignation de la marchandise
 
@@ -7705,7 +7754,11 @@ Sarrasin, millet et alpiste; autres céréales:
 – – – pour l’alimentation des animaux
 – – – pour usages techniques
 
-Importations agricoles
+67
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -7742,7 +7795,7 @@ Numéro du tarif
 1921
 1922
 
-916.01
+68
 
 Désignation de la marchandise
 
@@ -7801,11 +7854,7 @@ Gruaux, semoules et agglomérés sous forme de pellets, de céréales:
 – – – – pour la fabrication du malt à brasser ou de la bière
 – – – – pour l’alimentation des animaux
 
-67
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -7843,7 +7892,7 @@ Numéro du tarif
 2991
 2993
 
-68
+916.01
 
 Désignation de la marchandise
 
@@ -7902,7 +7951,11 @@ par exemple):
 – – – – pour la fabrication du malt à brasser ou de la bière
 – – – – pour l’alimentation des animaux
 
-Importations agricoles
+69
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -7937,7 +7990,7 @@ Numéro du tarif
 1210
 1220
 
-916.01
+70
 
 Désignation de la marchandise
 
@@ -7998,11 +8051,7 @@ Amidons et fécules; inuline:
 – – – pour la fabrication de la bière
 – – – pour l’alimentation des animaux
 
-69
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -8040,7 +8089,7 @@ Numéro du tarif
 2026
 2027
 
-70
+916.01
 
 Désignation de la marchandise
 
@@ -8098,7 +8147,11 @@ d’huile
 – – – – par extraction
 – – – – par pressage
 
-Importations agricoles
+71
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -8138,7 +8191,7 @@ Numéro du tarif
 9023
 9024
 
-916.01
+72
 
 Désignation de la marchandise
 
@@ -8198,11 +8251,7 @@ fabrication d’huile
 – – – – – par extraction
 – – – – – par pressage
 
-71
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -8238,7 +8287,7 @@ Numéro du tarif
 4021
 4023
 
-72
+916.01
 
 Désignation de la marchandise
 
@@ -8299,7 +8348,11 @@ d’huile
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 
-Importations agricoles
+73
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -8335,7 +8388,7 @@ Numéro du tarif
 9943
 9944
 
-916.01
+74
 
 Désignation de la marchandise
 
@@ -8397,11 +8450,7 @@ fabrication d’huile
 – – – – – par extraction
 – – – – – par pressage
 
-73
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -8449,7 +8498,7 @@ ex
 2010
 9110
 
-74
+916.01
 
 Désignation de la marchandise
 
@@ -8509,7 +8558,11 @@ torréfiées de la variété Cichorium intybus sativum) servant principalement
 – – betteraves à sucre:
 – – – pour l’alimentation des animaux
 
-Importations agricoles
+75
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -8546,7 +8599,7 @@ Numéro du tarif
 2010
 3010
 
-916.01
+76
 
 Désignation de la marchandise
 
@@ -8606,11 +8659,7 @@ foies:
 – graisses et huiles de mammifères marins et leurs fractions:
 – – pour l’alimentation des animaux
 
-75
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -8642,7 +8691,7 @@ Numéro du tarif
 9011
 9091
 
-76
+916.01
 
 Désignation de la marchandise
 
@@ -8699,7 +8748,11 @@ de palme:
 – – autres:
 – – – pour l’alimentation des animaux
 
-Importations agricoles
+77
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -8733,7 +8786,7 @@ Numéro du tarif
 1110
 1910
 
-916.01
+78
 
 Désignation de la marchandise
 
@@ -8794,11 +8847,7 @@ fractions, fixes, même raffinées, mais non chimiquement modifiées:
 – – autres:
 – – – pour l’alimentation des animaux
 
-77
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -8826,7 +8875,7 @@ Numéro du tarif
 0093
 1702.
 
-78
+916.01
 
 Désignation de la marchandise
 
@@ -8887,7 +8936,11 @@ caramélisés:
 poids à l’état sec moins de 20 % de fructose:
 – – à l’état solide:
 
-Importations agricoles
+79
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -8917,7 +8970,7 @@ Numéro du tarif
 2103.
 3011
 
-916.01
+80
 
 Désignation de la marchandise
 
@@ -8974,11 +9027,7 @@ assaisonnements, composés; farine de moutarde et moutarde préparée:
 – – farine de moutarde et moutarde préparée, pour l’alimentation des
 animaux
 
-79
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -9013,7 +9062,7 @@ Numéro du tarif
 1010
 2010
 
-80
+916.01
 
 Désignation de la marchandise
 
@@ -9071,7 +9120,11 @@ ceux des nos 2304 ou 2305:
 – de lin:
 – – pour l’alimentation des animaux
 
-Importations agricoles
+81
+
+916.01
+
+Agriculture
 
 Numéro du tarif
 
@@ -9105,7 +9158,7 @@ Numéro du tarif
 
 1010
 
-916.01
+82
 
 Désignation de la marchandise
 
@@ -9163,11 +9216,7 @@ l’industrie textile, l’industrie du papier, l’industrie du cuir ou les ind
 similaires, à base de matières amylacées, non dénommés ni compris ailleurs:
 – – pour l’alimentation des animaux
 
-81
-
-916.01
-
-Agriculture
+Importations agricoles
 
 Numéro du tarif
 
@@ -9176,7 +9225,7 @@ Numéro du tarif
 1210
 1910
 
-82
+916.01
 
 Désignation de la marchandise
 
@@ -9189,11 +9238,13 @@ Acides gras monocarboxyliques industriels; huiles acides de raffinage:
 – – autres (à l’exception de tall acides gras):
 – – – pour l’alimentation des animaux
 
+83
+
 916.01
 
-Importations agricoles
+Agriculture
 
-Annexe 4b70
+Annexe 4b71
 (art. 22e)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9220,20 +9271,20 @@ contingent
 
 1er janvier au 30 juin 2008
 
-70
+71
+
+84
 
 30 000 t brut
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6225).
 
-83
-
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 571
+Annexe 572
 (art. 26)
 
 Exceptions au régime du permis général d’importation pour les
@@ -9272,40 +9323,40 @@ Raisins de cuve
 Jus de raisin, même additionnés d’eau ou d’acide carbonique
 Vins naturels, rouges et blancs
 
-71
+72
 
-84
+20 kg
+20 kg
+20 kg
+illimitée
+illimitée
+
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
+illimitée
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du 14 nov. 2007, en vigueur depuis
 le 1er janv. 2008 (RO 2007 6225).
 
-20 kg
-20 kg
-20 kg
-illimitée
-illimitée
-
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
-illimitée
+85
 
 916.01
 
-Importations agricoles
+Agriculture
 
-Annexe 672
+Annexe 673
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -9338,7 +9389,9 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-72
+73
+
+86
 
 Quantité maximale
 
@@ -9373,13 +9426,11 @@ au total
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
-85
-
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 773
+Annexe 774
 (art. 29)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -9397,9 +9448,7 @@ g.
 
 h.
 
-73
-
-86
+74
 
 Emolument par lot de
 marchandise
@@ -9418,9 +9467,6 @@ que charcuterie et produits similaires, y compris viande séchée,
 conserves de viande, etc.
 Vin blanc et vin rouge, vins doux et jus de raisins
 
-Nouvelle teneur selon le ch. III al. 2 de l’O du 14 nov. 2007, en vigueur depuis
-le 1er janv. 2008 (RO 2007 6225).
-
 5.–
 5.–
 5.–
@@ -9431,10 +9477,16 @@ le 1er janv. 2008 (RO 2007 6225).
 
 3.–
 
-Importations agricoles
+Nouvelle teneur selon le ch. III al. 2 de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6225).
+
+87
 
 916.01
-Annexe 874
+
+Agriculture
+
+Annexe 875
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -9445,7 +9497,9 @@ Numéro du tarif
 0105. 1200
 0105. 9400
 
-74
+75
+
+88
 
 Désignation de la marchandise
 
@@ -9458,11 +9512,3 @@ Désignation de la marchandise
 Introduite par le ch. II al. 3 de l’O du 23 juin 2004 (RO 2004 3055). Mise à jour selon le
 ch. II 11 de l’annexe 4 à l’O du 28 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2995).
-
-87
-
-916.01
-
-88
-
-Agriculture
