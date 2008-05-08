@@ -3,19 +3,20 @@ jurisdiction: "TI"
 number: "803.150"
 title: "Regolamento del Comitato etico"
 lang: "it"
-version: "2002-07-05"
-source: "https://www.lexfind.ch/tolv/103449/it"
+version: "2008-05-09"
+source: "https://www.lexfind.ch/tolv/103463/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19941"
 format: "pdf"
 ---
 
+6.1.1.1.5: R del Comitato etico - 2 luglio 2002
 6.1.1.1.5
 Regolamento
 del Comitato etico
 (del 2 luglio 2002)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati gli artt. 10, 10a, 10b, 11 e 12 della Legge per la promozione della salute e il coordinamento
+richiamati gli art. 10, 10a, 10b, 11 e 12 della Legge per la promozione della salute e il coordinamento
 sanitario del 18 aprile 1989 e successive modificazioni (Legge sanitaria),
 d e c r e t a :
 Scopo
@@ -24,7 +25,7 @@ Art. 1
 Questo regolamento ha lo scopo di definire il finanziamento del Comitato etico.
 2
 Esso disciplina inoltre, per quanto non di competenza del Comitato etico stesso, la procedura di
-autorizzazione dei programmi di ricerca e sperimentazione sull’ uomo sano o malato da parte del Comitato
+autorizzazione dei programmi di ricerca e sperimentazione sull’uomo sano o malato da parte del Comitato
 Etico (di seguito: CE).
 Sede
 Art. 2
@@ -36,10 +37,11 @@ Presidente e vicepresidente
 Art. 3
 Il Presidente ed il Vicepresidente sono scelti dal CE in occasione della seduta costitutiva.
 Indennità
+[1]
 Art. 4
-Ai membri del CE, sono riconosciute le indennità previste dal regolamento concernente le
-indennità ai dipendenti dello Stato e agli altri rappresentanti in organi cantonali del 5 febbraio 1997 e dalla
-risoluzione governativa di nomina.
+Ai membri del CE, sono riconosciute le indennità previste dal Regolamento concernente le
+commissioni, i gruppi di lavoro e le rappresentanze presso enti cantonali di nomina del Consiglio di Stato
+del 6 maggio 2008 e dalla risoluzione governativa di nomina.
 Istanze
 a) principio
 Art. 5
@@ -56,7 +58,7 @@ Il CE può emanare ulteriori disposizioni sulla modalità di presentazione delle
 c) studi multicentrici
 1
 Art. 7
-In caso di studi multicentrici, è suﬃciente che l’ istanza sia presentata dallo sperimentatore
+In caso di studi multicentrici, è suﬃciente che l’istanza sia presentata dallo sperimentatore
 designato come coordinatore nel Cantone.
 2
 Lo sperimentatore designato come coordinatore è responsabile di tutte le comunicazioni verso le autorità
@@ -98,8 +100,8 @@ prematura dello stesso.
 Ricorso
 1
 Art. 12
-La dichiarazione di ricorso, motivata e con l’ indicazione dei mezzi di prova richiesti, deve
-essere indirizzata al CE, che la trasmette alla Commissione designata, unitamente alle sue osservazioni.
+La dichiarazione di ricorso, motivata e con l’indicazione dei mezzi di prova richiesti, deve essere
+indirizzata al CE, che la trasmette alla Commissione designata, unitamente alle sue osservazioni.
 2
 La Commissione può annullare totalmente o parzialmente la decisione impugnata o respingere il ricorso.
 3
@@ -107,12 +109,14 @@ Le decisioni della Commissione di ricorso sono notificate al ricorrente e al Pre
 Norma abrogativa, entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.1)
+[2]
+entra immediatamente in vigore.
 Esso sostituisce e abroga quello del 2 dicembre 1997.
 
 Pubblicato nel BU 2002, 191.
 
-Note:
-1)
+[1]
+[2]
 
+Art. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 235, 241.
 Entrata in vigore: 5 luglio 2002 - BU 2002, 192.
