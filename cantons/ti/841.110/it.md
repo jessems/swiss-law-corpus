@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "841.110"
 title: "Regolamento di applicazione della Legge cantonale sul lavoro"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/118664/it"
+version: "2008-05-09"
+source: "https://www.lexfind.ch/tolv/118665/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21524"
 format: "pdf"
 ---
@@ -205,10 +205,10 @@ Per l’esame di questioni che concernono il regolamento delle condizioni di lav
 rami di attività, il presidente convoca alle sedute della Commissione i rappresentanti delle associazioni e dei
 gruppi professionali interessati degli imprenditori e dei lavoratori.
 Indennità
-Art. 17
-I membri della Commissione ricevono le diarie e le trasferte previste dal DE 28 giugno 1966 13),
-con modiﬁcazione del 6 agosto 1968, che stabilisce le indennità delle Commissioni nominate dal Consiglio
-di Stato.
+Art. 1713)
+I membri della Commissione ricevono le diarie e le trasferte previste dal Regolamento
+concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti cantonali di nomina del
+Consiglio di Stato.
 CAPITOLO IV
 
 Norme finali
@@ -270,8 +270,8 @@ Lett. modiﬁcata dal R 3.4.1996; in vigore dal 5.4.1996 - BU 1996, 85; successi
 1996, 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU 2002, 395; BU
 2003, 419; BU 2004, 443.
 13)
-Ora R concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi
-cantonali del 5 febbraio 1997 - BU 1997, 113.
+Art. modiﬁcato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 236; precedente modiﬁca: BU
+1997, 113.
 14)
 
 Entrata in vigore: 3 febbraio 1970 - BU 1970, 27.
