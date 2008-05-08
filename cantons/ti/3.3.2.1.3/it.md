@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "3.3.2.1.3"
 title: "Decreto esecutivo concernente gli uffici di conciliazione per le controversie derivanti da contratti tra consumatori finali e fornitori"
 lang: "it"
-version: "2007-07-03"
-source: "https://www.lexfind.ch/tolv/99360/it"
+version: "2008-05-09"
+source: "https://www.lexfind.ch/tolv/99371/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19439"
 format: "pdf"
 ---
+
+3.3.2.1.3: DE concernente gli uﬃci di conciliazione per le controversie derivanti da contratti tra consumatori
+finali e fornitori - 7 ottobre 1986
 
 3.3.2.1.3
 Decreto esecutivo
@@ -20,7 +23,8 @@ visto l’art. 418a) cpv. 2 del Codice di procedura civile
 d e c r e t a :
 Uffici di conciliazione:
 a) sede e recapito
-Art. 11)
+[1]
+Art. 1
 Per le azioni, di valore ﬁno a fr. 20'000.--, relative a controversie derivanti da contratti tra
 consumatori ﬁnali e fornitori è istituito in ogni Distretto un uﬃcio di conciliazione. Tutti gli uﬃci di
 conciliazione hanno la loro sede nel capoluogo del Distretto, mentre il recapito si trova a Bellinzona presso
@@ -51,7 +55,13 @@ Il periodo di carica è di due anni e scade il 31 dicembre; la prima volta esso 
 In caso di vacanza il Consiglio di Stato provvede alla nomina complementare.
 d) Segretariato
 Art. 4
-Il Dipartimento delle istituzioni 2)cura i lavori di segretariato di tutti gli uffici di conciliazione.
+
+Il Dipartimento delle istituzioni
+
+[2]
+
+cura i lavori di segretariato di tutti gli uffici di conciliazione.
+
 e) Pubblicazione
 Art. 5
 La composizione degli uffici è pubblicata all’inizio di ogni periodo di nomina sul Foglio ufficiale.
@@ -61,26 +71,33 @@ Art. 6
 Le spese per il funzionamento degli uffici sono integralmente assunte dal Cantone.
 2
 Al presidente, ai membri ed ai supplenti degli uﬃci spettano le retribuzioni e le indennità calcolate sulla
-base delle disposizioni previste dal regolamento concernente le indennità ai dipendenti dello Stato e agli
-altri rappresentanti in organi cantonali del 5 febbraio 1997.3)
+base delle disposizioni previste dal Regolamento concernente le commissioni, i gruppi di lavoro e le
+[3]
+rappresentanze presso enti cantonali di nomina del Consiglio di Stato.
 Istanza
 Art. 7
+
 Se una parte intende adire l’uﬃcio di conciliazione, deve presentare un’istanza scritta,
-succintamente motivata, per il tramite del Dipartimento delle istituzioni 4), producendo gli eventuali
+[4]
+succintamente motivata, per il tramite del Dipartimento delle istituzioni , producendo gli eventuali
 documenti che ritenesse utili.
+
 Udienza
 1
 Art. 8
 Il presidente ﬁssa il giorno e l’ora dell’udienza in calce o a tergo dell’istanza e procede alla
 notificazione alle parti.
 2
-L’udienza dovrà essere indetta non prima di cinque e non oltre venti giorni dalla notificazione dell’atto.
-3
-Le parti vengono rese attente con la citazione che eventuali altri documenti devono essere prodotti a tale
 
+2
+
+L’udienza dovrà essere indetta non prima di cinque e non oltre venti giorni dalla notificazione dell’atto.
+Le parti vengono rese attente con la citazione che eventuali altri documenti devono essere prodotti a tale
 udienza.
 4
 Altri mezzi di prova non sono ammessi.
+3
+
 Composizione
 1
 Art. 9
@@ -122,15 +139,17 @@ L’arbitrato è retto dalle norme del relativo Concordato sull’arbitrato del 
 procedura non fosse stata stabilita per accordo tra le parti, sono applicabili per analogia gli art. 291 segg.
 CPC.
 Vigilanza
-Art. 145)
+[5]
+Art. 14
 Per la vigilanza sugli uﬃci di conciliazione e per le misure disciplinari nei confronti dei membri
 dei medesimi, si applicano gli art. 74-88 della Legge sull’organizzazione giudiziaria.
 Transazione mancata
 1
 Art. 15
 Se la procedura di conciliazione non ha esito, l’azione può essere proposta, quando il valore
-non superi i fr. 2000.--, al Giudice di pace, e quando è superiore al Pretore.6)
-2 7)
+[6]
+non superi i fr. 2000.--, al Giudice di pace, e quando è superiore al Pretore.
+2 [7]
 …
 Entrata in vigore
 Art. 16
@@ -139,30 +158,23 @@ vigore il 1° novembre 1986.
 
 Pubblicato nel BU 1986, 242.
 
-Note:
-1)
+[1]
+[2]
 
 Art. modificato dal DE 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 503.
 
-2)
-Denominazione modiﬁcata in «Dipartimento delle istituzioni» DE del 26.6.2007; in vigore dal
-3.7.2007 - BU 2007, 503.
-3)
+Denominazione modiﬁcata in «Dipartimento delle istituzioni» DE del 26.6.2007; in vigore dal 3.7.2007 - BU
+2007, 503.
+[3]
+Cpv. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 236; precedente modifica: BU 2007, 503.
 
-Cpv. modificato dal DE 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 503.
+[4]
 
-4)
-Denominazione modiﬁcata in «Dipartimento delle istituzioni» DE del 26.6.2007; in vigore dal
-3.7.2007 - BU 2007, 503.
-
-5)
-
+Denominazione modiﬁcata in «Dipartimento delle istituzioni» DE del 26.6.2007; in vigore dal 3.7.2007 - BU
+2007, 503.
+[5]
 Art. modificato dal DE 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 503.
-
-6)
-
+[6]
 Cpv. modificato dal DE 14.1.1998; in vigore dal 1.1.1998 - BU 1998, 14.
-
-7)
-
+[7]
 Cpv. abrogato dal DE 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 503.
