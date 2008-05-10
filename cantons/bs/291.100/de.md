@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "291.100"
 title: "Advokaturgesetz"
 lang: "de"
-version: "2002-06-30"
-source: "https://www.lexfind.ch/tolv/17742/de"
+version: "2008-05-11"
+source: "https://www.lexfind.ch/tolv/17744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4114"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ des Anwaltsgesetzes gelten sinngemäss.
 SR 935.61.
 
 1
-1. 9. 2002 62
+1. 10. 2008 80
 
 291.100
 
@@ -69,8 +69,9 @@ Substitution
 § 6. Bewerberinnen und Bewerbern, die zu Ausbildungszwecken in
 einem Anwaltsbüro des Kantons Basel-Stadt oder Basel-Landschaft
 tätig sind und den Nachweis erbringen,
-– dass sie ein juristisches Studium absolviert haben, das mit dem Lizentiat oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung
-vereinbart hat,
+– dass sie ein juristisches Studium absolviert haben, das mit dem Lizentiat, dem Master oder Bachelor einer schweizerischen Hochschule
+oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung
+vereinbart hat,2)
 – dass sie die persönlichen Voraussetzungen mit Ausnahme der Voraussetzung gemäss Art. 8 Abs. 1 lit. d (Unabhängigkeit) im Sinne des
 Anwaltsgesetzes erfüllen und
 – dass sie das schweizerische Bürgerrecht oder die schweizerische Niederlassung besitzen,
@@ -80,8 +81,12 @@ Kantons Basel-Stadt gestattet (Substitution).
 Diese Substitution ist nach deren Anmeldung beim Appellationsgericht durch eine eingetragene Anwältin bzw. einen eingetragenen Anwalt für zwei Jahre zulässig und kann von der Aufsichtsbehörde in begründeten Fällen auch vor Ablauf dieser Frist entzogen werden.
 3
 Substitutinnen und Substituten haben im Einzelfall eine Substitutionsvollmacht einer oder eines im Anwaltsregister eingetragenen Anwältin oder Anwaltes vorzuweisen, mit welcher diese sich für die Handlungen der Substitutin bzw. des Substituten verantwortlich erklären.
+2)
 
 2
+
+§ 6 Abs. 1 1. Lemma in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 11. 5.
+2008; Ratschlag Nr. 07.0478.01).
 
 Advokaturgesetz
 
@@ -95,7 +100,8 @@ Als Praktikum zählt die juristische Tätigkeit bei schweizerischen Gerichten, V
 3
 Das Anwaltsexamen kann einmal wiederholt werden. Prüfungsversuche in anderen Kantonen werden mitgezählt.
 Die Prüfung
-§ 8. Durch das Anwaltsexamen soll sich die Bewerberin oder der Bewerber über die für den Anwaltsberuf erforderlichen theoretischen
+§ 8.3) Durch das Anwaltsexamen soll sich die Bewerberin oder der
+Bewerber über die für den Anwaltsberuf erforderlichen theoretischen
 und praktischen Kenntnisse ausweisen.
 2
 Die Prüfung besteht aus einem mündlichen und einem schriftlichen
@@ -103,16 +109,37 @@ Teil. Sie ist praxisbezogen und berücksichtigt das eidgenössische und
 kantonale Recht.
 3
 Das Appellationsgericht erlässt auf Antrag der Aufsichtsbehörde ein
-Prüfungsreglement, das im Kantonsblatt zu veröffentlichen ist.
+Prüfungsreglement, das im Kantonsblatt zu veröffentlichen ist. Die
+Höhe der Prüfungsgebühren für das Anwaltsexamen wird im Prüfungsreglement festgelegt.
+4
+Wer wegen ungenügender Leistungen im schriftlichen Teil des Anwaltsexamens nicht zu den mündlichen Prüfungen zugelassen wird, erhält die Hälfte der Prüfungsgebühr zurückerstattet. Bei Nichtbestehen
+der mündlichen Prüfungen erfolgt keine teilweise Rückerstattung der
+Prüfungsgebühr.
 Die Prüfungsbehörde
-§ 9. Zur Abnahme des Anwaltsexamens bestellt die Aufsichtsbehörde eine Prüfungskommission, welche aus fünf Mitgliedern besteht,
+§ 9.4) Zur Abnahme des Anwaltsexamens bestellt die Aufsichtsbehörde eine Prüfungskommission, welche aus fünf Mitgliedern besteht,
 die für sechs Jahre gewählt sind. Zwei dieser Mitglieder bezeichnet die
 juristische Fakultät der Universität Basel aus ihrer Mitte; je ein Mitglied das Appellationsgericht als Gesamtbehörde und die Justizkommission aus ihrer Mitte oder aus den Präsidentinnen und Präsidenten,
-Statthalterinnen und Statthaltern oder Gerichtsschreiberinnen und
-Gerichtsschreibern der hiesigen Gerichte; das fünfte Mitglied wird
-durch die Advokatenkammer Basel bezeichnet, wobei dieses Mitglied
-im baselstädtischen Anwaltsregister eingetragen sein muss. Bei Verhinderung einzelner Mitglieder bezeichnet die Aufsichtsbehörde im Einzelfall die erforderlichen Ersatzmitglieder.
+Statthalterinnen und Statthaltern oder ehemaligen Präsidentinnen und
+Präsidenten bzw. Statthalterinnen und Statthaltern oder Gerichtsschreiberinnen und Gerichtsschreibern der hiesigen Gerichte; das
+fünfte Mitglied wird durch die Advokatenkammer Basel bezeichnet,
+wobei dieses Mitglied im baselstädtischen Anwaltsregister eingetragen
+sein muss. Bei Verhinderung einzelner Mitglieder bezeichnet die Aufsichtsbehörde im Einzelfall die erforderlichen Ersatzmitglieder.
+
+3)
+
+§ 8: Abs. 3 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 11. 5. 2008; Ratschlag Nr. 07.0478.01); Abs. 4 beigefügt durch denselben GRB.
+4)
+§ 9 Abs. 1 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 11. 5. 2008; Ratschlag Nr. 07.0478.01).
+
+3
+1. 10. 2008 80
+
+291.100
+
+Advokatur
+
 2
+
 Die Prüfungskommission konstituiert sich selbst. Ihre Zusammensetzung ist zu publizieren.
 3
 Die Prüfungskommission entscheidet über den Prüfungserfolg endgültig.
@@ -124,13 +151,6 @@ verwenden.
 2
 Die gleiche Berufsbezeichnung können Anwältinnen und Anwälte
 mit einem ausserkantonalen Anwaltspatent führen, solange sie im kantonalen Anwaltsregister Basel-Stadt eingetragen sind.
-
-3
-1. 9. 2002 62
-
-291.100
-
-Advokatur
 
 iii. das kantonale anwaltsregister
 Registerführende Behörde
@@ -148,8 +168,7 @@ Eintragung
 Anwältin oder der Anwalt
 a) die fachlichen und persönlichen Voraussetzungen im Sinne des
 Anwaltsgesetzes nachweist,
-b) das Bestehen einer Berufshaftpflichtversicherung mit einer
-Deckung von mindestens 1 Million Franken nachweist,
+b) das Bestehen einer Berufshaftpflichtversicherung mit einer Deckung von mindestens 1 Million Franken oder anderer gleichwertiger Sicherheiten nachweist,5)
 c) die weiteren erforderlichen Angaben für den Eintrag macht und
 d) über eine Geschäftsadresse im Kanton Basel-Stadt verfügt.
 2
@@ -157,6 +176,18 @@ Die erforderlichen Belege für den Nachweis der persönlichen Voraussetzungen d�
 3
 Auf die Eintragung im kantonalen Anwaltsregister Basel-Stadt ist in
 geeigneter Weise auf Briefpapier etc. hinzuweisen.
+
+5)
+
+4
+
+§ 13 Abs. 1 lit. b in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 11. 5.
+2008; Ratschlag Nr. 07.0478.01).
+
+Advokaturgesetz
+
+291.100
+
 Löschung
 § 14. Sofern eine der Voraussetzungen des Registereintrags nicht
 mehr erfüllt ist, löscht die Aufsichtsbehörde den entsprechenden Eintrag im kantonalen Anwaltsregister.
@@ -166,12 +197,6 @@ Antrag einer oder eines Dritten oder von Amtes wegen erfolgen. In
 den beiden letzteren Fällen ist das rechtliche Gehör zu wahren.
 3
 Eine Löschung im Anwaltsregister ist im Kantonsblatt zu publizieren.
-
-4
-
-Advokaturgesetz
-
-291.100
 
 iv. honorarordnung
 Grundsatz
@@ -193,6 +218,14 @@ anzuhören.
 2
 Die Honorare sollen nach der zur Erledigung des Streites erforderlichen Arbeit, nach Wichtigkeit und Schwierigkeit der Sache sowie der
 Bedeutung der Sache für den Auftraggeber bemessen werden. In Zivilprozessen ist der Streitwert zu berücksichtigen.
+
+5
+1. 10. 2008 80
+
+291.100
+
+Advokatur
+
 Offizialvertretungen und -verteidigungen
 § 17. Für die von einem baselstädtischen Gericht einer Anwältin
 oder einem Anwalt zugewiesenen Offizialvertretungen und Offizialverteidigungen ist ihr oder ihm von diesem Gericht ein angemessenes
@@ -203,13 +236,6 @@ nach der Honorarordnung; bei hohem Streitwert kann es bis auf die
 Hälfte des Gebührenansatzes gekürzt werden. In allen anderen Verfahren wird ein angemessenes Honorar unter Berücksichtigung des Zeitaufwandes vergütet.
 3
 Die Auslagen und die Mehrwertsteuer, sofern sie im Einzelfall geschuldet ist, werden zusätzlich entschädigt.
-
-5
-1. 9. 2002 62
-
-291.100
-
-Advokatur
 
 v. berufsregeln, aufsicht und disziplinargewalt
 Die Aufsichtsbehörde
@@ -239,6 +265,13 @@ seine Mitgliedschaft.
 5
 Das Sekretariat der Aufsichtsbehörde wird vom Appellationsgericht
 geführt.
+
+6
+
+Advokaturgesetz
+
+291.100
+
 Beschlussfähigkeit, Beschlussfassung und Protokoll
 § 19. Die Aufsichtskommission ist beschlussfähig, wenn vier Mitglieder oder Ersatzmitglieder anwesend sind.
 2
@@ -249,13 +282,6 @@ Schweigepflicht
 bekannt gegebenen Tatsachen, die unter die Schweigepflicht der Anwältin oder des Anwaltes fallen, geheim zu halten, ebenso die ausgesprochenen Disziplinarmassnahmen und die diesen zugrunde liegenden Tatsachen.
 2
 Die gleiche Schweigepflicht gilt für die Advokatenkammer Basel bezüglich der ihr mitgeteilten Verfahren und Entscheide.
-
-6
-
-Advokaturgesetz
-
-291.100
-
 Zuständigkeit der Aufsichtskommission
 § 21. Die Aufsichtskommission ist im Bereich des Aufsichts- und Disziplinarwesens zuständig für alle Entscheide, die nicht einer anderen
 Stelle zugewiesen sind.
@@ -280,6 +306,14 @@ c) über die Zulassung zum Anwaltsexamen und zur Eignungsprüfung im Sinne des A
 d) über die Eintragung bei der Aufsichtsbehörde von Anwältinnen
 und Anwälten von Mitgliedstaaten der EU oder der EFTA, die in
 der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen,
+
+7
+1. 10. 2008 80
+
+291.100
+
+Advokatur
+
 e) über die Anordnung vorsorglicher Massnahmen bei der Einleitung eines Disziplinarverfahrens, wenn Gefahr im Verzug ist,
 f) über Einsichtsbegehren in das kantonale Anwaltsregister.
 2
@@ -294,14 +328,6 @@ Disziplinarmassnahmen
 Verfolgungsverjährung richten sich nach dem Bundesrecht.
 2
 Die Appellationsgerichtsschreiberin bzw. der Appellationsgerichtsschreiber trägt die Disziplinarentscheide in das Anwaltsregister ein.
-
-7
-1. 9. 2002 62
-
-291.100
-
-Advokatur
-
 Disziplinarverfahren
 § 24. Die Aufsichtsbehörde leitet das Disziplinarverfahren von
 Amtes wegen oder auf Anzeige hin ein. In Bagatellfällen kann sie von
@@ -321,6 +347,12 @@ die Mitwirkung an der Abklärung, ob die persönlichen Voraussetzungen noch vorl
 4
 Verfügungen gemäss den vorstehenden Absätzen kann die aufschiebende Wirkung entzogen werden.
 
+8
+
+Advokaturgesetz
+
+291.100
+
 vi. anwältinnen und anwälte aus den mitgliedstaaten der eu oder
 der efta
 Vorübergehende Berufsausübung
@@ -338,13 +370,6 @@ Die Aufsichtsbehörde führt ein Verzeichnis dieser erfolgten Nachweise.
 4
 Besteht für ein Verfahren Anwaltszwang, so ist das Einvernehmen
 mit einer Anwältin oder einem Anwalt, die oder der in einem kantonalen Register eingetragen ist, dem Gericht bekannt zu geben.
-
-8
-
-Advokaturgesetz
-
-291.100
-
 Ständige Berufsausübung unter der ursprünglichen Berufsbezeichnung
 § 27. Die Aufsichtsbehörde führt eine öffentliche Liste der Angehörigen von Mitgliedstaaten der EU oder der EFTA, die in der Schweiz
 unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor
@@ -354,9 +379,14 @@ Die Anmeldung zur Eintragung in diese Liste muss innert einem
 Monat nach Begründung einer Geschäftsadresse im Kanton BaselStadt erfolgen. Die Eintragung ist im Kantonsblatt zu publizieren.
 Ständige Berufsausübung mit Eintragung
 in das kantonale Anwaltsregister
-§ 28. Die Prüfungskommission bestimmt im Einzelfall den Inhalt der
-Eignungsprüfung und des Gesprächs zur Prüfung der beruflichen Fähigkeiten im Sinne des Anwaltsgesetzes. Das Verfahren bestimmt sich
-nach dem durch das Appellationsgericht auf Antrag der Aufsichtsbehörde zu erlassenden Prüfungsreglement.
+§ 28.6) Die Prüfungskommission bestimmt im Einzelfall den Inhalt
+der Eignungsprüfung und des Gesprächs zur Prüfung der beruflichen
+Fähigkeiten im Sinne des Anwaltsgesetzes. Das Verfahren sowie die
+Höhe der Prüfungsgebühren bestimmen sich nach dem durch das
+Appellationsgericht auf Antrag der Aufsichtsbehörde zu erlassenden
+Prüfungsreglement. Eine ganze oder teilweise Rückerstattung der
+Prüfungsgebühr bei Nichtbestehen der Eignungsprüfung und des
+Gesprächs zur Prüfung der beruflichen Fähigkeiten ist ausgeschlossen.
 2
 § 20 dieses Gesetzes gilt auch für die Prüfungskommission, wenn die
 Anwältin oder der Anwalt für das Gespräch zur Prüfung der beruflichen Fähigkeiten Angaben machen muss, die durch das Berufsgeheimnis geschützt sind.
@@ -365,40 +395,31 @@ Anwältinnen und Anwälte, die die Eignungsprüfung bzw. das Gespräch erfolgrei
 von § 10 dieses Gesetzes zu führen.
 4
 Für die Eintragung in das kantonale Anwaltsregister gilt § 13.
-
-vii. änderung und aufhebung bisheriger gesetze,
-übergangs- und schlussbestimmungen
-Änderung und Aufhebung bisheriger Gesetze
-§ 29.2)
-a) Das Gesetz betreffend Wahl und Organisation der Gerichte sowie
-der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 27. Juni
-18953) wird wie folgt geändert:
-b) Die Zivilprozessordnung vom 8. Februar 18754) wird wie folgt geändert:
-c) Die Strafprozessordnung des Kantons Basel-Stadt vom 8. Januar
-19975) wird wie folgt geändert:
-d) Das Kantonale Übertretungsstrafgesetz vom 15. Juni 19786) wird
-wie folgt geändert:
-e) Das Advokaturgesetz vom 15. Oktober 1970 wird aufgehoben.
-
-2)
-
-§ 29: Diese Änderungen anderer Erlasse werden hier nicht abgedruckt.
-SG 154.100.
-SG 221.100.
-5)
-SG 257.100.
 6)
-SG 253.100.
-3)
-4)
+
+§ 28 Abs. 1 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 11. 5. 2008;
+Ratschlag Nr. 07.0478.01).
 
 9
-1. 9. 2002 62
+1. 10. 2008 80
 
 291.100
 
 Advokatur
 
+vii. änderung und aufhebung bisheriger gesetze,
+übergangs- und schlussbestimmungen
+Änderung und Aufhebung bisheriger Gesetze
+§ 29.7)
+a) Das Gesetz betreffend Wahl und Organisation der Gerichte sowie
+der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 27. Juni
+18958) wird wie folgt geändert:
+b) Die Zivilprozessordnung vom 8. Februar 18759) wird wie folgt geändert:
+c) Die Strafprozessordnung des Kantons Basel-Stadt vom 8. Januar
+199710) wird wie folgt geändert:
+d) Das Kantonale Übertretungsstrafgesetz vom 15. Juni 197811) wird
+wie folgt geändert:
+e) Das Advokaturgesetz vom 15. Oktober 1970 wird aufgehoben.
 Übergangsbestimmungen
 Disziplinarfälle
 § 30. Die bei Eintritt der Wirksamkeit dieses Gesetzes noch nicht erledigten Disziplinarfälle werden nach dem bisherigen Gesetz behandelt. Sofern die Bestimmungen des neuen Gesetzes für die Betroffene
@@ -418,6 +439,25 @@ Die nach dem alten Recht erteilten Fähigkeitsausweise behalten ihre
 Gültigkeit. Nach dem altem Recht erteilte Auftretensbewilligungen
 erlöschen nach Ablauf von sechs Monaten seit Inkrafttreten dieses
 Gesetzes.
+
+7)
+
+§ 29: Diese Änderungen anderer Erlasse werden hier nicht abgedruckt.
+SG 154.100.
+SG 221.100.
+10)
+SG 257.100.
+11)
+SG 253.100.
+8)
+9)
+
+10
+
+Advokaturgesetz
+
+291.100
+
 Honorarordnung und Prüfungsreglement
 § 32. Bis zum Erlass einer neuen Honorarordnung und eines neuen
 Prüfungsreglements gelten die bisherigen Bestimmungen weiter,
@@ -425,10 +465,11 @@ wobei allenfalls abweichende zwingende Bestimmungen des neuen
 Rechts zu beachten sind.
 Schlussbestimmungen
 § 33. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft sofort wirksam.7)
+und wird nach Eintritt der Rechtskraft sofort wirksam.12)
 
-7)
+12)
 
 Wirksam seit 30. 6. 2002.
 
-10
+11
+1. 10. 2008 80
