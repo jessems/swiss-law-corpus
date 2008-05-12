@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Konstitution der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20070710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20070710-de-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20080513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 10. Juli 2007)
+(Stand am 13. Mai 2008)
 
 Präambel
 1
@@ -57,8 +57,9 @@ AS 1996 1255; BBl 1994 I 1171
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Angepasst durch die Änderungsurkunde, angenommen am 18. Okt. 2002 und für die
-Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.011).
+Angepasst durch die Änderungsurkunden, angenommen am 18. Okt. 2002, für die
+Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.011) und am 24. Nov. 2006, für die
+Schweiz in Kraft getreten am 13. Mai 2008 (SR 0.784.012).
 3
 AS 1996 1254
 4
@@ -159,8 +160,6 @@ f)
 
 sie fördert die Zusammenarbeit zwischen ihren Mitgliedern zur Festsetzung
 möglichst niedriger Gebühren, soweit diese mit einem Dienst hoher Güte
-und einer gesunden und unabhängigen Finanzwirtschaft im Fernmeldewesen
-vereinbar sind;
 
 2
 
@@ -168,6 +167,8 @@ Internationale Fernmeldeunion – Konstitution
 
 0.784.01
 
+und einer gesunden und unabhängigen Finanzwirtschaft im Fernmeldewesen
+vereinbar sind;
 17
 
 g)
@@ -240,7 +241,6 @@ a)
 
 Jedes Mitglied hat das Recht, an den Konferenzen teilzunehmen; es kann in
 den Rat gewählt werden und hat das Recht, Kandidaten für die Wahl der Beamten der Union oder der Mitglieder des Funkregulierungsausschusses vorzuschlagen;
-
 3
 
 0.784.01
@@ -332,15 +332,15 @@ Ausnahme derjenigen Begriffe, die in der Anlage zu dieser Konstitution definiert
 c)
 
 haben die anderen Begriffe, die in den Vollzugsordnungen definiert sind, die
-ihnen in den Vollzugsordnungen gegebene Bedeutung.
 
 4
 
 Internationale Fernmeldeunion – Konstitution
 
-Art. 6
-
 0.784.01
+
+ihnen in den Vollzugsordnungen gegebene Bedeutung.
+Art. 6
 
 Anwendung der Grundsatzdokumente der Union
 
@@ -2207,7 +2207,7 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Dänemark*
 Deutschland*
 Dominica

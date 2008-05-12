@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Constitution de l'Union internationale des télécommunications du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20070710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20070710-fr-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20080513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 10 juillet 2007)
+(Etat le 13 mai 2008)
 
 Préambule
 1
@@ -64,8 +64,9 @@ plus efficace, en vue d’augmenter le rendement des services de télécommunica
 
 RO 1996 1255; FF 1994 I 1154
 1
-Modifiée par l’Instrument d’amendement adopté le 18 oct. 2002 et en vigueur pour la
-Suisse depuis le 17 janv. 2006 (RS 0.784.011).
+Modifiée par l’Instrument d’amendement adopté le 18 oct. 2002 (RS 0.784.011) et par
+l’Instrument d’amendement adopté le 24 nov. 2006 et en vigueur pour la Suisse depuis le
+13 mai 2008 (RS 0.784.012).
 2
 RO 1996 1254
 3
@@ -1654,7 +1655,7 @@ Appels et messages de détresse
 
 Les stations de radiocommunication sont obligées d’accepter en priorité absolue les
 appels et messages de détresse quelle qu’en soit la provenance, de répondre de
-même a ces messages et d’y donner immédiatement la suite qu’ils requièrent.
+même à ces messages et d’y donner immédiatement la suite qu’ils requièrent.
 Art. 47
 
 Signaux de détresse, d’urgence, de sécurité ou d’identification
@@ -2099,7 +2100,7 @@ Union internationale des télécommunications - Constitution
 1011
 
 Service international de télécommunication: Prestation de télécommunication entre
-bureaux ou stations de télécommunication de toute nature, situés dans des pays
+bureaux ou stations de télécommunication de toute nature, situées dans des pays
 différents ou appartenant à des pays différents.
 
 1012
@@ -2150,7 +2151,7 @@ d’informations sous la forme de parole.
 
 Télécommunications
 
-Champ d'application le 10 juillet 200713
+Champ d’application le 10 juillet 200713
 Etats parties
 
 Ratification
@@ -2356,7 +2357,7 @@ Congo (Brazzaville)
 Corée (Nord)*
 Corée (Sud)*
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Croatie
 Cuba*
 Danemark*
