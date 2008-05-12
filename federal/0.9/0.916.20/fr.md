@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convention internationale du 6 décembre 1951 pour la protection des végétaux (avec annexe)"
 lang: "fr"
-version: "2007-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20070705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20070705-fr-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20080513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19961
 Instrument de ratification déposé par la Suisse le 26 septembre 1996
 Entrée en vigueur pour la Suisse le 26 septembre 1996
 
-(Etat le 5 juillet 2007)
+(Etat le 13 mai 2008)
 
 Préambule
 Les Parties contractantes, reconnaissant l’utilité d’une coopération internationale en
@@ -49,11 +49,9 @@ sous-alinéa iv), et de l’art. V de la présente Convention; le terme «produi
 semences non visées par la définition du terme «végétaux»), ainsi que les produits
 manufacturés qui, étant donné leur nature ou celle de leur transformation, peuvent
 constituer un risque de diffusion des ennemis des végétaux et produits végétaux.
-(2) Aux fins de la présente Convention, le terme «ennemis» désigne toute forme de
-vie végétale ou animale, ainsi que tout agent pathogène, nuisible ou potentiellement
-nuisible aux végétaux ou aux produits végétaux, et l’expression «ennemis visés par
-la réglementation phytosanitaire» désigne un ennemi qui a une importance poten1
 
+RO 1997 1515
+1
 RO 1997 1514
 
 1
@@ -62,7 +60,10 @@ RO 1997 1514
 
 Agriculture
 
-tielle pour l’économie nationale du pays exposé et qui n’est pas encore présent dans
+(2) Aux fins de la présente Convention, le terme «ennemis» désigne toute forme de
+vie végétale ou animale, ainsi que tout agent pathogène, nuisible ou potentiellement
+nuisible aux végétaux ou aux produits végétaux, et l’expression «ennemis visés par
+la réglementation phytosanitaire» désigne un ennemi qui a une importance potentielle pour l’économie nationale du pays exposé et qui n’est pas encore présent dans
 ce pays, ou bien qui s’y trouve déjà mais qui n’est pas largement diffusé et qui est
 activement combattu.
 (3) Selon les nécessités, les dispositions de la présente Convention peuvent également s’appliquer, si les Parties contractantes le jugent utile, aux entrepôts, moyens
@@ -101,10 +102,6 @@ a)
 
 une organisation officielle de la protection des végétaux, principalement
 chargée:
-i) de l’inspection des végétaux sur pied, des terres cultivées (y compris les
-champs, les plantations, les pépinières et les serres) et des végétaux et
-produits végétaux emmagasinés ou en cours de transport, en vue particulièrement de signaler l’existence, l’apparition et la propagation des
-ennemis des végétaux et de lutter contre ces ennemis;
 
 RS 0.910.5
 
@@ -112,9 +109,13 @@ Protection des végétaux - Conv. internationale
 
 0.916.20
 
-ii)
+i)
 
-de l’inspection des envois de végétaux et produits végétaux faisant
+de l’inspection des végétaux sur pied, des terres cultivées (y compris les
+champs, les plantations, les pépinières et les serres) et des végétaux et
+produits végétaux emmagasinés ou en cours de transport, en vue particulièrement de signaler l’existence, l’apparition et la propagation des
+ennemis des végétaux et de lutter contre ces ennemis;
+ii) de l’inspection des envois de végétaux et produits végétaux faisant
 l’objet d’échanges internationaux et, selon les nécessités, de l’inspection d’autres articles ou produits transportés faisant l’objet d’échanges
 internationaux dans des conditions telles qu’ils peuvent être occasionnellement les véhicules d’ennemis des végétaux et produits végétaux,
 de l’inspection et de la surveillance des installations d’emmagasinage et
@@ -155,6 +156,12 @@ pourront être confiées qu’à des agents techniquement compétents et dûment
 autorisés ou à des personnes placées sous leur autorité directe. Ce personnel
 devra disposer des connaissances et des renseignements nécessaires et exercer ses fonctions dans des conditions telles que les autorités des pays importateurs puissent accepter les certificats comme des documents dignes de foi.
 
+3
+
+0.916.20
+
+Agriculture
+
 b)
 
 Les certificats pour l’exportation ou la réexportation des végétaux et produits
@@ -164,12 +171,6 @@ annexe à la présente Convention.
 c)
 
 Les corrections ou suppressions non certifiées invalideront les certificats.
-
-3
-
-0.916.20
-
-Agriculture
 
 (2) Chaque Partie contractante s’engage à ne pas exiger, pour accompagner les
 envois de végétaux ou produits végétaux importés dans son territoire, des certificats
@@ -232,19 +233,18 @@ c)
 Toute Partie contractante qui interdit, conformément à sa réglementation sur
 la protection des végétaux, l’importation de végétaux ou produits végétaux
 doit publier sa décision motivée et en informer immédiatement la FAO, toute
-organisation régionale de la protection des végétaux à laquelle la Partie
-contractante pourrait appartenir et à toutes les autres Parties contractantes
-directement intéressées.
-
-d)
-
-Toute Partie contractante qui limite les points d’entrée pour l’importation de
-certains végétaux ou produits végétaux doit choisir lesdits points de manière
 
 Protection des végétaux - Conv. internationale
 
 0.916.20
 
+organisation régionale de la protection des végétaux à laquelle la Partie
+contractante pourrait appartenir et à toutes les autres Parties contractantes
+directement intéressées.
+d)
+
+Toute Partie contractante qui limite les points d’entrée pour l’importation de
+certains végétaux ou produits végétaux doit choisir lesdits points de manière
 à ne pas entraver sans nécessité le commerce international. La Partie
 contractante doit publier une liste de ces derniers et la communiquer à la
 FAO, à toute organisation régionale de la protection des végétaux à laquelle
@@ -253,6 +253,7 @@ contractantes directement intéressées. Toute restriction de cet ordre ne sera
 autorisée que si les végétaux ou produits végétaux en cause doivent être
 accompagnés de certificats phytosanitaires ou soumis à une inspection ou à
 un traitement.
+
 e)
 
 L’inspection, par l’organisation de protection des végétaux d’une Partie
@@ -288,7 +289,13 @@ la protection de leurs propres végétaux.
 (4) La FAO communiquera à intervalles fréquents à toutes les Parties contractantes
 et aux organisations régionales de la protection des végétaux les informations qu’elle
 aura reçues (en application des par. 2 b), 2 c) et 2 d) du présent article) sur les restrictions, conditions et interdictions à l’importation.
+
+5
+
+0.916.20
 Art. VII
+
+Agriculture
 
 Collaboration internationale
 
@@ -299,12 +306,6 @@ a)
 Chaque Partie contractante s’engage à collaborer avec la FAO à la mise en
 place d’un service mondial de renseignements sur les ennemis des végétaux,
 en utilisant pleinement les possibilités et les services offerts à cet effet par
-5
-
-0.916.20
-
-Agriculture
-
 les organisations existantes, et, dès sa mise en place, à fournir périodiquement à la FAO les renseignements ci-après pour qu’elle les distribue aux
 Parties contractantes:
 i) des rapports concernant l’existence, l’apparition et la propagation sur
@@ -313,6 +314,7 @@ importants du point de vue économique et qui peuvent présenter un
 danger immédiat ou potentiel;
 ii) des informations sur les méthodes de lutte qui se sont révélées efficaces
 contre les ennemis des végétaux et produits végétaux.
+
 b)
 
 Chaque Partie contractante s’engage, dans toute la mesure possible, à participer à toute campagne spéciale contre certains ennemis destructeurs qui
@@ -341,11 +343,7 @@ comité chargé d’examiner le différend.
 (2) Le Directeur général de la FAO, en consultation avec les gouvernements intéressés, désignera alors un comité d’experts qui comprendra des représentants desdits
 gouvernements. Ce comité examinera le différend en tenant compte de tous les
 documents et éléments probatoires utiles présentés par les gouvernements intéressés.
-Le comité soumettra un rapport au Directeur général de la FAO qui le communiquera aux gouvernements intéressés et aux gouvernements des autres Parties contractantes.
-(3) Tout en ne reconnaissant pas aux recommandations de ce comité un caractère
-obligatoire, les Parties contractantes conviennent de les prendre comme base de tout
-nouvel examen, par les gouvernements intéressés, de la question qui est à l’origine
-du différend.
+Le comité soumettra un rapport au Directeur général de la FAO qui le communi-
 
 6
 
@@ -353,6 +351,11 @@ Protection des végétaux - Conv. internationale
 
 0.916.20
 
+quera aux gouvernements intéressés et aux gouvernements des autres Parties contractantes.
+(3) Tout en ne reconnaissant pas aux recommandations de ce comité un caractère
+obligatoire, les Parties contractantes conviennent de les prendre comme base de tout
+nouvel examen, par les gouvernements intéressés, de la question qui est à l’origine
+du différend.
 (4) Les gouvernements intéressés supporteront une part égale des frais de la mission
 confiée aux experts.
 Art. X
@@ -383,17 +386,8 @@ Ratification et adhésion
 (1) La présente Convention est ouverte à la signature de tous les Etats jusqu’au
 1er mai 1952, et sera ratifiée le plus tôt possible. Les instruments de ratification
 seront déposés auprès du Directeur général de la FAO qui avisera chaque Etat signataire de la date de ce dépôt.
-(2) Les Etats qui n’ont pas signé la présente Convention seront admis à y adhérer
-dès qu’elle sera entrée en vigueur conformément à l’art. XIV. L’adhésion s’effectuera par le dépôt d’un instrument d’adhésion auprès du Directeur général de la FAO
-qui en avisera chacun des Etats signataires et adhérents.
-Art. XIII
 
-Amendement
-
-(1) Toute proposition d’amendement à la présente Convention introduite par une
-Partie contractante doit être communiquée au Directeur général de la FAO.
-(2) Toute proposition d’amendement introduite par une Partie contractante et reçue
-par le Directeur général de la FAO doit être soumise pour approbation à la Confé3
+3
 4
 
 [RS 14 183. RO 1954 324]
@@ -405,7 +399,17 @@ par le Directeur général de la FAO doit être soumise pour approbation à la C
 
 Agriculture
 
-rence de la FAO, réunie en session ordinaire ou spéciale. Si l’amendement implique
+(2) Les Etats qui n’ont pas signé la présente Convention seront admis à y adhérer
+dès qu’elle sera entrée en vigueur conformément à l’art. XIV. L’adhésion s’effectuera par le dépôt d’un instrument d’adhésion auprès du Directeur général de la FAO
+qui en avisera chacun des Etats signataires et adhérents.
+Art. XIII
+
+Amendement
+
+(1) Toute proposition d’amendement à la présente Convention introduite par une
+Partie contractante doit être communiquée au Directeur général de la FAO.
+(2) Toute proposition d’amendement introduite par une Partie contractante et reçue
+par le Directeur général de la FAO doit être soumise pour approbation à la Conférence de la FAO, réunie en session ordinaire ou spéciale. Si l’amendement implique
 d’importantes modifications d’ordre technique ou impose de nouvelles obligations
 aux Parties contractantes, il sera étudié par un comité consultatif d’experts convoqué
 par la FAO avant la Conférence.
@@ -532,7 +536,7 @@ de l’organisation de la protection des végétaux) ni pour aucun de ses agents
 
 Protection des végétaux - Conv. internationale
 
-Champ d’application le 5 juillet 20075
+Champ d’application le 13 mai 20085
 Etats parties
 
 Ratification
@@ -576,9 +580,6 @@ Chinea
 Macao
 Chypre
 Colombie
-Comores
-Communauté européenne
-Congo (Brazzaville)
 
 21 septembre
 29 juillet
@@ -616,9 +617,6 @@ Congo (Brazzaville)
 20 octobre
 11 février
 26 janvier
-17 janvier
-6 octobre
-14 décembre
 
 5
 
@@ -660,9 +658,6 @@ Entrée en vigueur
 2005
 1999 A
 1970
-2007 A
-2005 A
-2004 A
 
 21 septembre
 29 juillet
@@ -700,9 +695,6 @@ Entrée en vigueur
 20 octobre
 11 février
 26 janvier
-17 janvier
-6 octobre
-14 décembre
 
 1956
 1999
@@ -740,12 +732,9 @@ Entrée en vigueur
 2005
 1999
 1970
-2007
-2005
-2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
@@ -760,6 +749,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Comores
+17 janvier
+Communauté européenne
+6 octobre
+Congo (Brazzaville)
+14 décembre
 Corée (Nord)
 25 août
 Corée (Sud)
@@ -774,6 +769,8 @@ Cuba
 14 avril
 Danemarkb
 13 février
+Djibouti
+25 mars
 Dominique
 30 mars
 Egypte
@@ -784,6 +781,8 @@ Emirats arabes unis
 2 avril
 Equateur
 9 mai
+Erythrée
+6 avril
 Espagne
 18 février
 Estonie
@@ -801,6 +800,8 @@ Finlande
 22 juin
 France
 20 août
+Gabon
+23 avril
 Géorgie
 8 mars
 Ghana
@@ -813,6 +814,8 @@ Guatemala
 25 mai
 Guinée
 22 mai
+Guinée-Bissau
+24 octobre
 Guinée équatoriale
 27 août
 Guyana
@@ -831,24 +834,13 @@ Indonésie*
 21 juin
 Iran
 18 septembre
-Iraq
-1er juillet
-Irlande
-31 mars
-Islande
-11 avril
-Israël
-3 septembre
-Italie
-3 août
-Jamaïque
-24 novembre
-Japon
-11 août
 12
 
 Entrée en vigueur
 
+2007 A
+2005 A
+2004 A
 2003 A
 1953 A
 1973
@@ -856,15 +848,20 @@ Entrée en vigueur
 1999 A
 1976
 1953
+2008 A
 2006 A
 1953
 1953
 2001 A
 1956
+2001 A
 1952
 2000 A
 1972
 
+17 janvier
+6 octobre
+14 décembre
 25 août
 8 décembre
 23 juillet
@@ -872,15 +869,20 @@ Entrée en vigueur
 14 mai
 14 avril
 13 février
+25 mars
 30 mars
 22 juillet
 12 février
 2 avril
 9 mai
+6 avril
 3 avril
 7 décembre
 18 août
 
+2007
+2005
+2004
 2003
 1953
 1973
@@ -888,11 +890,13 @@ Entrée en vigueur
 1999
 1976
 1953
+2008
 2006
 1953
 1953
 2001
 1956
+2001
 1952
 2000
 1972
@@ -902,12 +906,14 @@ Entrée en vigueur
 2005 A
 1960 A
 1957
+2008 A
 2007 A
 1991 A
 1954 A
 1985 A
 1955
 1991 A
+2007 A
 1991
 1970 A
 1970 A
@@ -917,25 +923,20 @@ Entrée en vigueur
 1952
 1977
 1972 A
-1954 A
-1955
-2005 A
-1956
-1955
-1969 A
-1952
 
 17 septembre
 20 juin
 10 août
 22 juin
 20 août
+23 avril
 8 mars
 22 février
 9 décembre
 27 novembre
 25 mai
 22 mai
+24 octobre
 27 août
 31 août
 6 novembre
@@ -945,25 +946,20 @@ Entrée en vigueur
 9 juin
 21 juin
 18 septembre
-1er juillet
-31 mars
-11 avril
-3 septembre
-3 août
-24 novembre
-11 août
 
 1972
 1977
 2005
 1960
 1957
+2008
 2007
 1991
 1954
 1985
 1955
 1991
+2007
 1991
 1970
 1970
@@ -973,13 +969,6 @@ Entrée en vigueur
 1952
 1977
 1972
-1954
-1955
-2005
-1956
-1955
-1969
-1952
 
 0.916.20
 
@@ -992,6 +981,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+Japon
 Jordanie
 Kenya
 Kirghizistan
@@ -1014,6 +1010,7 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Micronésie
 Moldova
 Myanmar
 Namibie
@@ -1025,22 +1022,21 @@ Nioué
 Norvège
 Nouvelle-Zélande
 Oman
+Ouganda
 Pakistan
 Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
 
+1er juillet
+31 mars
+11 avril
+3 septembre
+3 août
+24 novembre
+11 août
 24 avril
 7 mai
 11 décembre
-7 mars
+12 septembre
 28 février
 18 août
 18 septembre
@@ -1059,6 +1055,7 @@ Qatar
 11 juin
 29 avril
 26 mai
+6 juillet
 25 janvier
 26 mai
 23 février
@@ -1070,24 +1067,23 @@ Qatar
 23 avril
 16 septembre
 23 janvier
+29 août
 10 novembre
 23 juin
-14 février
-1er juin
-5 avril
-29 octobre
-1er juillet
-3 décembre
-29 mai
-20 octobre
-8 juin
 
 Entrée en vigueur
 
+1954 A
+1955
+2005 A
+1956
+1955
+1969 A
+1952
 1970 A
 1974 A
 2003 A
-2006 A
+2007 A
 1955 A
 2003 A
 1970 A
@@ -1106,6 +1102,7 @@ Entrée en vigueur
 1971 A
 2002 A
 1976 A
+2007 A
 2001 A
 2006 A
 2007 A
@@ -1117,22 +1114,21 @@ Entrée en vigueur
 1956 A
 1952
 1989 A
+2007 A
 1954 A
 2006 A
-1968 A
-1976 A
-1968 A
-1954
-1975
-1953
-1996 A
-1955
-2006 A
 
+1er juillet
+31 mars
+11 avril
+3 septembre
+3 août
+24 novembre
+11 août
 24 avril
 7 mai
 11 décembre
-7 mars
+12 septembre
 28 février
 18 août
 18 septembre
@@ -1151,6 +1147,7 @@ Entrée en vigueur
 11 juin
 29 avril
 26 mai
+6 juillet
 25 janvier
 26 mai
 23 février
@@ -1162,22 +1159,21 @@ Entrée en vigueur
 23 avril
 16 septembre
 23 janvier
+29 août
 10 novembre
 23 juin
-14 février
-1er juin
-5 avril
-29 octobre
-1er juillet
-3 décembre
-29 mai
-20 octobre
-8 juin
 
+1954
+1955
+2005
+1956
+1955
+1969
+1952
 1970
 1974
 2003
-2006
+2007
 1955
 2003
 1970
@@ -1196,6 +1192,7 @@ Entrée en vigueur
 1971
 2002
 1976
+2007
 2001
 2006
 2007
@@ -1207,16 +1204,8 @@ Entrée en vigueur
 1956
 1952
 1989
+2007
 1954
-2006
-1968
-1976
-1968
-1954
-1975
-1953
-1996
-1955
 2006
 13
 
@@ -1231,6 +1220,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1266,12 +1264,16 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
-Turquie
-Tuvalu
-Ukraine
-Uruguay
-Venezuela
 
+14 février
+1er juin
+5 avril
+29 octobre
+1er juillet
+3 décembre
+29 mai
+20 octobre
+8 juin
 27 octobre
 23 juin
 6 avril
@@ -1307,16 +1309,20 @@ Venezuela
 23 novembre
 30 juin
 22 juillet
-29 juillet
-15 décembre
-31 mai
-15 juillet
-12 mai
 
 14
 
 Entrée en vigueur
 
+1968 A
+1976 A
+1968 A
+1954
+1975
+1953
+1996 A
+1955
+2006 A
 2004 A
 1952 A
 1994 S
@@ -1352,12 +1358,16 @@ Entrée en vigueur
 2005 A
 1970 A
 1971 A
-1988 A
-2006 A
-2006 A
-1970
-1966 A
 
+14 février
+1er juin
+5 avril
+29 octobre
+1er juillet
+3 décembre
+29 mai
+20 octobre
+8 juin
 27 octobre
 23 juin
 1er janvier
@@ -1393,12 +1403,16 @@ Entrée en vigueur
 23 novembre
 30 juin
 22 juillet
-29 juillet
-15 décembre
-31 mai
-15 juillet
-12 mai
 
+1968
+1976
+1968
+1954
+1975
+1953
+1996
+1955
+2006
 2004
 1952
 1993
@@ -1434,11 +1448,6 @@ Entrée en vigueur
 2005
 1970
 1971
-1988
-2006
-2006
-1970
-1966
 
 0.916.20
 
@@ -1451,10 +1460,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
 Vietnam
 Yémen
 Zambie
 
+29 juillet
+15 décembre
+31 mai
+15 juillet
+2 août
+12 mai
 22 février
 20 décembre
 24 juin
@@ -1466,14 +1487,32 @@ b
 
 Entrée en vigueur
 
+1988 A
+2006 A
+2006 A
+1970
+2007 A
+1966 A
 2005 A
 1990 A
 1986 A
 
+29 juillet
+15 décembre
+31 mai
+15 juillet
+2 août
+12 mai
 22 février
 20 décembre
 24 juin
 
+1988
+2006
+2006
+1970
+2007
+1966
 2005
 1990
 1986

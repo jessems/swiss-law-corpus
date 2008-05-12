@@ -4,8 +4,8 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.)"
 lang: "it"
-version: "2007-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20070705/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20070705-it-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20080513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19962
 Ratificata dalla Svizzera con strumento depositato il 26 settembre 1996
 Entrata in vigore per la Svizzera il 26 settembre 1996
 
-(Stato 5 luglio 2007)
+(Stato 13 maggio 2008)
 
 Preambolo
 Le Parti contraenti, riconoscendo l’utilità di una cooperazione internazionale in
@@ -49,7 +49,8 @@ rischio di diffusione dei nemici dei vegetali e prodotti vegetali.
 
 RU 1997 1515; FF 1997 IV 589
 1
-Il testo originale francese è pubblicato nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1997 1514
 
@@ -110,7 +111,7 @@ vegetali e di lottare contro questi nemici,
 
 RS 0.910.5
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 0.916.20
 
@@ -235,7 +236,7 @@ ciascuna Parte contraente che limita i punti di entrata per l’importazione di
 certi vegetali o prodotti vegetali deve scegliere i sopraccitati punti in modo
 da non intralciare senza necessità il commercio internazionale. La Parte con-
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 0.916.20
 
@@ -335,7 +336,7 @@ effettuati dai governi interessati, della questione che è all’origine della c
 
 6
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 Art. X
 
@@ -426,7 +427,7 @@ della notifica da parte del Direttore generale della FAO.
 
 8
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 0.916.20
 Allegato
@@ -523,9 +524,9 @@ Il presente certificato non comporta nessuna responsabilità finanziaria per ...
 
 0.916.20
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
-Campo d’applicazione il 5 luglio 20077
+Campo d’applicazione il 13 maggio 20087
 Stati partecipanti
 
 Ratifica
@@ -562,13 +563,15 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-Ceca Repubblica
+Ceca, Repubblica
 Ciad
 Cile
 Cinaa
 Macao
 Cipro
 Colombia
+Comore
+Comunità europea
 
 29 luglio
 1° ottobre
@@ -606,6 +609,8 @@ Colombia
 20 ottobre
 11 febbraio
 26 gennaio
+17 gennaio
+6 ottobre
 
 7
 
@@ -647,6 +652,8 @@ Entrata in vigore
 2005
 1999 A
 1970
+2007 A
+2005 A
 
 29 luglio
 1° ottobre
@@ -684,6 +691,8 @@ Entrata in vigore
 20 ottobre
 11 febbraio
 26 gennaio
+17 gennaio
+6 ottobre
 
 1999
 1985
@@ -721,9 +730,11 @@ Entrata in vigore
 2005
 1999
 1970
+2007
+2005
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html)
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -738,8 +749,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Comore
-Comunità europea
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
@@ -749,28 +758,32 @@ Croazia
 Cuba
 Danimarcab
 Dominica
-Dominicana Repubblica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Etiopia
 Figi
 Filippine
 Finlandia
 Francia
+Gabon
 Georgia
 Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -780,8 +793,6 @@ Iran
 Iraq
 Irlanda
 
-17 gennaio
-6 ottobre
 14 dicembre
 25 agosto
 8 dicembre
@@ -796,23 +807,27 @@ Irlanda
 22 luglio
 12 febbraio
 2 aprile
+6 aprile
 7 dicembre
 20 giugno
 10 agosto
 3 dicembre
 22 giugno
 20 agosto
+23 aprile
 8 marzo
 3 maggio
 22 febbraio
 24 novembre
 11 agosto
+25 marzo
 24 aprile
 9 dicembre
 27 novembre
 25 maggio
 22 maggio
 27 agosto
+24 ottobre
 31 agosto
 6 novembre
 30 luglio
@@ -826,8 +841,6 @@ Irlanda
 
 Entrata in vigore
 
-2007 A
-2005 A
 2004 A
 2003 A
 1953 A
@@ -842,23 +855,27 @@ Entrata in vigore
 1953
 1953
 2001 A
+2001 A
 2000 A
 1977 A
 2005 A
 1953
 1960 A
 1957
+2008 A
 2007 A
 1957
 1991 A
 1969 A
 1952
+2008 A
 1970 A
 1954 A
 1985 A
 1955
 1991 A
 1991
+2007 A
 1970 A
 1970 A
 2003 A
@@ -868,8 +885,6 @@ Entrata in vigore
 1954 A
 1955
 
-17 gennaio
-6 ottobre
 14 dicembre
 25 agosto
 8 dicembre
@@ -884,23 +899,27 @@ Entrata in vigore
 22 luglio
 12 febbraio
 2 aprile
+6 aprile
 7 dicembre
 20 giugno
 10 agosto
 3 dicembre
 22 giugno
 20 agosto
+23 aprile
 8 marzo
 3 maggio
 22 febbraio
 24 novembre
 11 agosto
+25 marzo
 24 aprile
 9 dicembre
 27 novembre
 25 maggio
 22 maggio
 27 agosto
+24 ottobre
 31 agosto
 6 novembre
 30 luglio
@@ -910,8 +929,6 @@ Entrata in vigore
 1° luglio
 31 marzo
 
-2007
-2005
 2004
 2003
 1953
@@ -926,23 +943,27 @@ Entrata in vigore
 1953
 1953
 2001
+2001
 2000
 1977
 2005
 1953
 1960
 1957
+2008
 2007
 1957
 1991
 1969
 1952
+2008
 1970
 1954
 1985
 1955
 1991
 1991
+2007
 1970
 1970
 2003
@@ -954,7 +975,7 @@ Entrata in vigore
 
 0.916.20
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 Stati partecipanti
 
@@ -988,6 +1009,7 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Micronesia
 Moldova
 Myanmar
 Namibia
@@ -1004,6 +1026,7 @@ Pakistan
 Palau
 Panama
 Papua Nuova Guinea
+Paraguay
 
 11 aprile
 2 dicembre
@@ -1011,7 +1034,7 @@ Papua Nuova Guinea
 3 agosto
 7 maggio
 11 dicembre
-7 marzo
+12 settembre
 28 febbraio
 18 agosto
 18 settembre
@@ -1030,6 +1053,7 @@ Papua Nuova Guinea
 29 aprile
 11 giugno
 26 maggio
+6 luglio
 25 gennaio
 26 maggio
 23 febbraio
@@ -1046,6 +1070,7 @@ Papua Nuova Guinea
 23 giugno
 14 febbraio
 1° giugno
+5 aprile
 
 Entrata in vigore
 
@@ -1055,7 +1080,7 @@ Entrata in vigore
 1955
 1974 A
 2003 A
-2006 A
+2007 A
 1955 A
 2003 A
 1970 A
@@ -1074,6 +1099,7 @@ Entrata in vigore
 2002 A
 1971 A
 1976 A
+2007 A
 2001 A
 2006 A
 2007 A
@@ -1090,6 +1116,7 @@ Entrata in vigore
 2006 A
 1968 A
 1976 A
+1968 A
 
 11 aprile
 2 dicembre
@@ -1097,7 +1124,7 @@ Entrata in vigore
 3 agosto
 7 maggio
 11 dicembre
-7 marzo
+12 settembre
 28 febbraio
 18 agosto
 18 settembre
@@ -1116,6 +1143,7 @@ Entrata in vigore
 29 aprile
 11 giugno
 26 maggio
+6 luglio
 25 gennaio
 26 maggio
 23 febbraio
@@ -1132,6 +1160,7 @@ Entrata in vigore
 23 giugno
 14 febbraio
 1° giugno
+5 aprile
 
 2005
 2004
@@ -1139,7 +1168,7 @@ Entrata in vigore
 1955
 1974
 2003
-2006
+2007
 1955
 2003
 1970
@@ -1158,6 +1187,7 @@ Entrata in vigore
 2002
 1971
 1976
+2007
 2001
 2006
 2007
@@ -1174,6 +1204,7 @@ Entrata in vigore
 2006
 1968
 1976
+1968
 
 13
 
@@ -1188,8 +1219,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Paraguay
-5 aprile
 Perù
 1° luglio
 Polonia
@@ -1268,12 +1297,17 @@ Togo
 2 aprile
 Tonga
 23 novembre
+Trinidad e Tobago
+30 giugno
+Tunisia
+22 luglio
+Turchia
+29 luglio
 
 14
 
 Entrata in vigore
 
-1968 A
 1975
 1996 A
 1955
@@ -1302,7 +1336,6 @@ Entrata in vigore
 1952
 1972
 
-5 aprile
 1° luglio
 29 maggio
 20 ottobre
@@ -1331,7 +1364,6 @@ Entrata in vigore
 3 aprile
 18 agosto
 
-1968
 1975
 1996
 1955
@@ -1371,6 +1403,9 @@ Entrata in vigore
 1978
 1986 A
 2005 A
+1970 A
+1971 A
+1988 A
 
 17 settembre
 21 settembre
@@ -1383,6 +1418,9 @@ Entrata in vigore
 16 agosto
 2 aprile
 23 novembre
+30 giugno
+22 luglio
+29 luglio
 
 1972
 1956
@@ -1395,10 +1433,13 @@ Entrata in vigore
 1978
 1986
 2005
+1970
+1971
+1988
 
 0.916.20
 
-Protezione dei vegetali - Conv. internazionale
+Protezione dei vegetali. Conv. internazionale
 
 Stati partecipanti
 
@@ -1407,25 +1448,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Trinidad e Tobago
-Tunisia
-Turchia
 Tuvalu
 Ucraina
+Uganda
 Ungheria
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 
-30 giugno
-22 luglio
-29 luglio
 15 dicembre
 31 maggio
+29 agosto
 17 maggio
 15 luglio
+2 agosto
 12 maggio
 22 febbraio
 20 dicembre
@@ -1438,37 +1477,34 @@ b
 
 Entrata in vigore
 
-1970 A
-1971 A
-1988 A
 2006 A
 2006 A
+2007 A
 1960 A
 1970
+2007 A
 1966 A
 2005 A
 1990 A
 1986 A
 
-30 giugno
-22 luglio
-29 luglio
 15 dicembre
 31 maggio
+29 agosto
 17 maggio
 15 luglio
+2 agosto
 12 maggio
 22 febbraio
 20 dicembre
 24 giugno
 
-1970
-1971
-1988
 2006
 2006
+2007
 1960
 1970
+2007
 1966
 2005
 1990
