@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20070710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20070710-de-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 10. Juli 2007)
+(Stand am 13. Mai 2008)
 
 Kapitel I
 Arbeitsweise der Union
@@ -60,8 +60,9 @@ AS 1996 1284; BBl 1994 I 1171
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Angepasst durch die Änderungsurkunde, angenommen am 18. Okt. 2002 und für die
-Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.021).
+Angepasst durch die Änderungsurkunden, angenommen am 18. Okt. 2002, für die
+Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.021) und am 24. Nov. 2006, für die
+Schweiz in Kraft getreten am 13. Mai 2008 (SR 0.784.022).
 3
 AS 1996 1254
 4
@@ -70,6 +71,7 @@ SR 0.784.01
 1
 
 0.784.02
+
 Art. 2
 
 Fernmeldeverkehr
@@ -139,14 +141,13 @@ diesem Zeitpunkt an als unbesetzt, wobei Nummer 15 zur Anwendung kommt.
 
 3. Wenn die Stelle des Vizegeneralsekretärs mehr als 180 Tage vor dem Zeitpunkt
 frei wird, der für den Beginn der nächsten Konferenz der Regierungsbevollmächtigten festgesetzt worden ist, ernennt der Rat für die verbleibende Amtszeit einen
-Nachfolger.
-
 2
 
 Internationale Fernmeldeunion – Konv.
 
 0.784.02
 
+Nachfolger.
 16
 
 4. Werden die Stelle des Generalsekretärs und die des Vizegeneralsekretärs gleichzeitig frei, so übernimmt der dienstälteste Direktor das Amt des Generalsekretärs für
@@ -200,11 +201,13 @@ Tagen, einen anderen Staatsangehörigen zum Ersatzmann, der je nach Fall bis zum
 Amtsantritt des vom Rat gewählten neuen Mitglieds oder bis zum Amtsantritt der
 von der nächsten Konferenz der Regierungsbevollmächtigten gewählten neuen
 Mitglieder des Ausschusses im Amt bleibt. Der Ersatzmann kann je nach Fall als
-Kandidat für die Wahl durch den Rat oder durch die Konferenz der Regierungsbevollmächtigten aufgestellt werden.
 3
 
 0.784.02
 
+Fernmeldeverkehr
+
+Kandidat für die Wahl durch den Rat oder durch die Konferenz der Regierungsbevollmächtigten aufgestellt werden.
 22
 
 3. Ein Mitglied des Funkregulierungsausschusses gilt als nicht mehr in der Lage,
@@ -214,8 +217,6 @@ ist, und verfährt nach Nummer 21.
 Art. 3
 
 23
-
-Fernmeldeverkehr
 
 Andere Konferenzen
 
@@ -317,17 +318,17 @@ c)
 auf Antrag von mindestens einem Viertel der zu der betreffenden Region
 gehörenden Mitglieder der Union; diese Anträge sind einzeln an den Generalsekretär zu richten;
 
-40
-
-d)
-
-auf Vorschlag des Rats.
-
 4
 
 Internationale Fernmeldeunion – Konv.
 
+40
+
+d)
+
 0.784.02
+
+auf Vorschlag des Rats.
 
 41
 
@@ -392,7 +393,10 @@ Art. 4
 
 Der Rat
 
-505 1. Der Rat besteht aus 43 Mitgliedern der Union, die von der Konferenz der Regierungsbevollmächtigten gewählt werden.
+505
+
+1. Der Rat besteht aus 43 Mitgliedern der Union, die von der Konferenz der Regierungsbevollmächtigten gewählt werden.
+
 51
 
 2. (1) Der Rat tritt einmal im Jahr zu einer ordentlichen Tagung am Sitz der Union
@@ -449,8 +453,6 @@ allen Tagungen der Sektoren der Union teilzunehmen.
 9. Der Generalsekretär, der Vizegeneralsekretär und die Direktoren der Büros sind
 kraft ihres Amtes berechtigt, an den Beratungen des Rats teilzunehmen, jedoch ohne
 Stimmrecht. Der Rat darf aber auch Sitzungen abhalten, die den Vertretern seiner
-Mitglieder vorbehalten sind.
-
 5
 
 6
@@ -464,6 +466,7 @@ Internationale Fernmeldeunion – Konv.
 
 0.784.02
 
+Mitglieder vorbehalten sind.
 61
 
 10. Der Rat prüft jedes Jahr den Bericht des Generalsekretärs über die strategische
@@ -522,14 +525,13 @@ Generalsekretär vorgelegt;
 Personal sowie für die Programme zur Entwicklung der personellen Ressourcen der Union und gibt Leitlinien für die Personalausstattung der Union,
 und zwar sowohl für die Einstufung des Personals als auch für die Personalstruktur, wobei er die von der Konferenz der Regierungsbevollmächtigten
 gegebenen allgemeinen Richtlinien und die einschlägigen Bestimmungen
-des Artikels 27 der Konstitution berücksichtigt;
-
 7
 
 0.784.02
 
 Fernmeldeverkehr
 
+des Artikels 27 der Konstitution berücksichtigt;
 72
 
 (6) er berichtigt, wenn nötig, die Beiträge der Union und des Personals für die
@@ -4108,7 +4110,7 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Dänemark*
 Deutschland*
 Dominica

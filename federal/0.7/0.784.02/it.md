@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20070710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20070710-it-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 10 luglio 2007)
+(Stato 13 maggio 2008)
 
 Capitolo I
 Funzionamento dell’Unione
@@ -63,14 +63,14 @@ Il Consiglio
 1. Salvo nel caso di posti vacanti alle condizioni specificate ai numeri 10 a 12 in
 appresso, i Membri dell’Unione eletti al Consiglio svolgono il loro mandato fino alla
 data alla quale viene eletto un nuovo Consiglio. Essi sono rieleggibili.
-
 RU 1996 1284; FF 1994 I 982
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Emendata dallo Strumento di emendamento adottato a Marrakech il 18 ott. 2002 ed in
-vigore per la Svizzera dal 17 gen. 2006 (RS 0.784.021).
+Emendata dagli Strumenti di emendamento adottati a Marrakech il 18 ott. 2002
+(RS 0.784.021) e ad Antalya il 24 nov. 2006, in vigore per la Svizzera il 13 mag. 2008
+(RS 0.784.022).
 3
 RU 1996 1254
 4
@@ -4051,7 +4051,7 @@ dell’Unione.
 
 Unione internazionale delle telecomunicazioni – Conv.
 
-Campo d'applicazione il 10 luglio 200717
+Campo d’applicazione il 10 luglio 200717
 Stati partecipanti
 
 Ratifica
@@ -4259,7 +4259,7 @@ Congo (Brazzaville)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Croazia
 Cuba*
 Danimarca*
