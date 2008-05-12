@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2007-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20070305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20070305-de-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 5. März 2007)
+(Stand am 13. Mai 2008)
 
 Verzeichnis der Artikel des Protokolls
 Artikel 1:
@@ -73,8 +73,8 @@ Sicherung des Madrider Abkommens (Stockholmer Fassung)
 
 AS 1997 2350; BBl 1996 II 1425
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. a des BB vom 1. Okt. 1996 (AS 1997 2283)
 
@@ -327,6 +327,7 @@ genannte Mitteilung der Ausdehnung dieser Behörde vom Internationalen
 Büro übersandt worden ist.
 
 7
+8
 
 6
 
@@ -337,25 +338,25 @@ internationale Registrierungen aufgrund dieses Protokolls die unter Buchstabe a 
 
 c)
 
-In dieser Erklärung kann ausserdem festgelegt werden, dass eine Schutzverweigerung, die sich aus einem Widerspruch gegen die Schutzgewährung ergeben kann, von der Behörde der betreffenden Vertragspartei dem Internationalen Büro nach Ablauf der Frist von 18 Monaten mitgeteilt werden
+In dieser Erklärung kann ausserdem festgelegt werden, dass eine Schutzverweigerung, die sich aus einem Widerspruch gegen die Schutzgewährung
+ergeben kann, von der Behörde der betreffenden Vertragspartei dem Internationalen Büro nach Ablauf der Frist von 18 Monaten mitgeteilt werden
 kann. Eine solche Behörde kann hinsichtlich einer vorgenommenen internationalen Registrierung eine Schutzverweigerung nach Ablauf der Frist von
 18 Monaten nur dann mitteilen, wenn
 i) sie vor Ablauf der Frist von 18 Monaten das Internationale Büro über
 die Möglichkeit unterrichtet hat, dass Widersprüche nach Ablauf der
 Frist von 18 Monaten eingelegt werden können, und
-ii) die Mitteilung der auf einen Widerspruch gestützten Schutzverweigerung innerhalb einer Frist von nicht mehr als sieben Monaten nach dem
-Zeitpunkt gemacht wird, zu dem die Widerspruchsfrist beginnt; läuft
-die Widerspruchsfrist vor dieser Frist von sieben Monaten ab, so muss
-die Mitteilung innerhalb einer Frist von einem Monat nach Ablauf der
-Widerspruchsfrist erfolgen.
+ii)8 die Mitteilung der auf einen Widerspruch gestützten Schutzverweigerung innerhalb einer Frist von einem Monat nach Ablauf der Widerspruchsfrist gemacht wird, in jedem Fall jedoch spätestens sieben
+Monate nach dem Zeitpunkt, an dem die Widerspruchsfrist beginnt.
 
 SR 0.232.04
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006
+(AS 2007 2867).
 
 Internationale Registrierung von Marken – Protokoll
 
-0.232.112.4
-
 d)
+
+0.232.112.4
 
 Eine Erklärung nach den Buchstaben b oder c kann in den in Artikel 14
 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens
@@ -366,12 +367,9 @@ nach ihrem Eingang beim Generaldirektor der Organisation (im folgenden
 als «Generaldirektor» bezeichnet) oder zu einem in der Erklärung angegebenen späteren Zeitpunkt in bezug auf jede internationale Registrierung wirksam, deren Datum mit dem Zeitpunkt des Wirksamwerdens der Erklärung
 übereinstimmt oder deren Datum nach diesem Zeitpunkt liegt.
 
-e)
-
-Nach Ablauf von zehn Jahren nach Inkrafttreten dieses Protokolls prüft die
-Versammlung die Arbeitsweise des unter den Buchstaben a bis d errichteten
-Systems. Danach können die Bestimmungen dieser Buchstaben durch einstimmigen Beschluss der Versammlung geändert werden.
-
+e)9 Nach Ablauf von zehn Jahren nach Inkrafttreten dieses Protokolls prüft die
+Versammlung die Arbeitsweise des unter den Buchstaben a−d errichteten
+Systems. Danach können die Bestimmungen dieser Buchstaben durch einstimmigen Beschluss der Versammlung geändert werden10.
 (3) Das Internationale Büro übermittelt dem Inhaber der internationalen Registrierung unverzüglich ein Exemplar der Mitteilung der Schutzverweigerung. Der betreffende Inhaber hat dieselben Rechtsmittel, wie wenn er die Marke unmittelbar bei der
 Behörde hinterlegt hätte, die ihre Schutzverweigerung mitgeteilt hat. Ist das Internationale Büro nach Absatz 2 Buchstabe c Ziffer i unterrichtet worden, so leitet es
 diese Information unverzüglich an den Inhaber der internationalen Registrierung
@@ -388,17 +386,27 @@ Belege für die Rechtmässigkeit des Gebrauchs gewisser
 Markenbestandteile
 
 Die Belege für die Rechtmässigkeit des Gebrauchs gewisser Markenbestandteile,
-wie Wappen, Wappenschilde, Bildnisse, Auszeichnungen, Titel, Handels- oder Personennamen, die anders lauten als der des Hinterlegers, oder andere Inschriften
-ähnlicher Art, die von den Behörden der Vertragsparteien etwa angefordert werden,
-sind von jeder Beglaubigung sowie von jeder anderen Bestätigung als der der
-Ursprungsbehörde befreit.
+wie Wappen, Wappenschilde, Bildnisse, Auszeichnungen, Titel, Handels- oder Per9
+10
+
+Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006
+(AS 2007 2867).
+Erklärende Deklaration der Versammlung des Madrider Verbands:
+«Der Artikel 5.2)e) des Protokolls ist so zu verstehen, dass die Versammlung erlaubt, den
+Ablauf des von den Unterabsätzen a)–d) eingeführten Systems weiterzuprüfen. Es wird
+präzisiert, dass für jegliche Änderung dieser Bestimmungen eine einstimmige Entscheidung der Versammlung nötig ist.»
 
 7
 
 0.232.112.4
-Art. 5ter
 
 Gewerblicher Rechtsschutz
+
+sonennamen, die anders lauten als der des Hinterlegers, oder andere Inschriften
+ähnlicher Art, die von den Behörden der Vertragsparteien etwa angefordert werden,
+sind von jeder Beglaubigung sowie von jeder anderen Bestätigung als der der
+Ursprungsbehörde befreit.
+Art. 5ter
 
 Abschriften der im internationalen Register eingetragenen
 Angaben; Recherchen nach älteren Registrierungen; Auszüge
@@ -438,16 +446,16 @@ ergebenden Eintragung oder der Basiseintragung beantragt wird, oder
 iii) ein Widerspruch gegen das Basisgesuch
 nach Ablauf der Fünfjahresfrist zu einer rechtskräftigen Zurückweisung, Nichterklärung, Löschung oder Ungültigerklärung oder zu der Anordnung der Rücknahme des
 Basisgesuchs oder der sich aus ihr ergebenden Eintragung beziehungsweise der
-Basiseintragung führt, sofern ein solches Rechtsmittel, ein solches Verfahren oder
-ein solcher Widerspruch vor Ablauf der genannten Frist eingeleitet wurde. Dasselbe
-gilt auch, wenn nach Ablauf der Fünfjahresfrist das Basisgesuch zurückgenommen
-oder auf die sich aus dem Basisgesuch ergebende Eintragung oder auf die Basiseintragung verzichtet wird, sofern zum Zeitpunkt der Rücknahme oder des Verzichts
 8
 
 Internationale Registrierung von Marken – Protokoll
 
 0.232.112.4
 
+Basiseintragung führt, sofern ein solches Rechtsmittel, ein solches Verfahren oder
+ein solcher Widerspruch vor Ablauf der genannten Frist eingeleitet wurde. Dasselbe
+gilt auch, wenn nach Ablauf der Fünfjahresfrist das Basisgesuch zurückgenommen
+oder auf die sich aus dem Basisgesuch ergebende Eintragung oder auf die Basiseintragung verzichtet wird, sofern zum Zeitpunkt der Rücknahme oder des Verzichts
 das betreffende Gesuch oder die Eintragung Gegenstand eines unter der Ziffer i, ii
 oder iii genannten Verfahrens war und ein solches Verfahren vor Ablauf der genannten Frist eingeleitet worden war.
 (4) Die Ursprungsbehörde teilt dem Internationalen Büro entsprechend der Ausführungsordnung die nach Absatz 3 massgeblichen Tatsachen und Entscheidungen mit,
@@ -488,16 +496,14 @@ einer Grundgebühr,
 ii)
 
 einer Zusatzgebühr für jede die dritte Klasse übersteigende Klasse der internationalen Klassifikation, in welche die Waren oder Dienstleistungen eingeordnet werden, auf die sich die Marke bezieht,
-
-iii) einer Ergänzungsgebühr für jedes Gesuch um Ausdehnung des Schutzes
-gemäss Artikel 3ter.
-
 9
 
 0.232.112.4
 
 Gewerblicher Rechtsschutz
 
+iii) einer Ergänzungsgebühr für jedes Gesuch um Ausdehnung des Schutzes
+gemäss Artikel 3ter.
 (3) Die in Absatz 2 Ziffer ii geregelte Zusatzgebühr kann jedoch, ohne dass sich
 dies auf das Datum der internationalen Registrierung auswirkt, innerhalb der in der
 Ausführungsordnung festgesetzten Frist entrichtet werden, wenn die Anzahl der
@@ -539,13 +545,13 @@ b)
 10
 
 Eine Erklärung nach Buchstabe a kann in den in Artikel 14 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der
-Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens dieses Protokolls
-für den Staat oder die zwischenstaatliche Organisation, welche die Erklärung
 
 Internationale Registrierung von Marken – Protokoll
 
 0.232.112.4
 
+Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens dieses Protokolls
+für den Staat oder die zwischenstaatliche Organisation, welche die Erklärung
 abgegeben haben. Eine solche Erklärung kann auch später abgegeben
 werden; in diesem Fall wird die Erklärung drei Monate nach ihrem Eingang
 beim Generaldirektor oder zu einem in der Erklärung angegebenen späteren
@@ -597,16 +603,19 @@ Gemeinsame Behörde für mehrere Vertragsstaaten
 
 (1) Kommen mehrere Vertragsstaaten überein, ihre innerstaatlichen Gesetze auf
 dem Gebiet des Markenrechts zu vereinheitlichen, so können sie dem Generaldirektor notifizieren,
+
+11
+
+0.232.112.4
+
+Gewerblicher Rechtsschutz
+
 i)
 
 dass eine gemeinsame Behörde an die Stelle der nationalen Behörde jedes
 dieser Länder tritt und
-11
 
-0.232.112.4
 ii)
-
-Gewerblicher Rechtsschutz
 
 dass die Gesamtheit ihrer Hoheitsgebiete für die vollständige oder teilweise
 Anwendung der diesem Artikel vorhergehenden Bestimmungen sowie der
@@ -652,7 +661,6 @@ Protokolls, jedoch nicht vor Ablauf von fünf Jahren nach dem Zeitpunkt, zu dem 
 Mehrheit der Länder, die Vertragsparteien des Madrider Abkommens (Stockholmer
 Fassung) sind, Vertragsparteien dieses Protokolls geworden sind, mit Dreiviertelmehrheit Absatz 1 aufheben oder den Anwendungsbereich des Absatzes 1 einschränken. Bei der Abstimmung in der Versammlung haben nur solche Staaten das
 Recht auf Teilnahme an der Abstimmung, die Vertragsparteien sowohl des genannten Abkommens als auch dieses Protokolls sind.
-
 12
 
 Internationale Registrierung von Marken – Protokoll
@@ -775,7 +783,7 @@ Internationale Registrierung von Marken – Protokoll
 0.232.112.4
 
 Abkommens als der Beitragsklasse I (eins) nach der Pariser Verbandsübereinkunft
-zum Schutz des gewerblichen Eigentums8 zugehörig.
+zum Schutz des gewerblichen Eigentums11 zugehörig.
 Art. 13
 
 Änderung bestimmter Artikel des Protokolls
@@ -801,7 +809,8 @@ Möglichkeiten, Vertragspartei des Protokolls zu werden;
 Inkrafttreten
 
 (1) a) Jeder Staat, der Vertragspartei der Pariser Verbandsübereinkunft zum Schutz
-des gewerblichen Eigentums9 ist, kann Vertragspartei dieses Protokolls werden.
+des gewerblichen Eigentums12 ist, kann Vertragspartei dieses Protokolls
+werden.
 b)
 
 Ferner kann auch jede zwischenstaatliche Organisation Vertragspartei dieses
@@ -817,8 +826,8 @@ soweit diese Behörde nicht Gegenstand einer Notifikation nach Artikel
 (2) Jeder Staat oder jede Organisation nach Absatz 1 kann dieses Protokoll unterzeichnen. Jeder dieser Staaten oder jede dieser Organisationen kann, wenn sie das
 Protokoll unterzeichnet haben, eine Ratifikations-, Annahme- oder Genehmigungsurkunde zu dem Protokoll oder, falls sie dieses Protokoll nicht unterzeichnet haben,
 eine Beitrittsurkunde zu dem Protokoll hinterlegen.
-8
-9
+11
+12
 
 SR 0.232.04
 SR 0.232.04
@@ -862,8 +871,8 @@ Staat oder der kündigenden zwischenstaatlichen Organisation, so kann der
 Inhaber dieser Registrierung bei der Behörde des kündigenden Staates oder
 der kündigenden zwischenstaatlichen Organisation ein Gesuch um Eintragung derselben Marke einreichen, das so behandelt wird, als sei es zum
 Datum der internationalen Registrierung nach Artikel 3 Absatz 4 oder zum
-Datum der Eintragung der territorialen Ausdehnung nach Artikel 3ter Absatz 2 eingereicht worden; es geniesst, falls die internationale Registrierung
-Priorität genoss, dieselbe Priorität, sofern
+Datum der Eintragung der territorialen Ausdehnung nach Artikel 3ter
+Absatz 2 eingereicht worden; es geniesst, falls die internationale Registrierung Priorität genoss, dieselbe Priorität, sofern
 i) dieses Gesuch innerhalb von zwei Jahren nach dem Zeitpunkt eingereicht wird, zu dem die Kündigung wirksam wurde,
 ii) die im Gesuch aufgeführten Waren und Dienstleistungen in bezug auf
 den kündigenden Staat oder die kündigende zwischenstaatliche Organisation tatsächlich von der in der internationalen Registrierung enthaltenen Liste der Waren und Dienstleistungen erfasst sind und
@@ -881,8 +890,8 @@ b)
 Art. 16
 
 Die Bestimmungen des Buchstabens a finden ebenfalls in bezug auf Marken
-Anwendung, die im Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in anderen Vertragsparteien als dem kündigenden Staat oder der kündigenden zwischenstaatlichen Organisation sind und deren Inhaber wegen der Kündigung nicht mehr
-berechtigt sind, internationale Gesuche nach Artikel 2 Absatz 1 einzureichen.
+Anwendung, die im Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in anderen Vertragsparteien als dem kündigenden Staat oder der kündigenden zwischenstaatlichen Organisation sind und deren Inhaber wegen der Kündigung nicht
+mehr berechtigt sind, internationale Gesuche nach Artikel 2 Absatz 1 einzureichen.
 Unterzeichnung; Sprachen; Aufgaben des Verwahrers
 
 (1) a) Dieses Protokoll wird in einer Urschrift in englischer, französischer und spanischer Sprache unterzeichnet und beim Generaldirektor hinterlegt, wenn es
@@ -909,18 +918,20 @@ Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 5. März 200710
+Geltungsbereich am 13. Mai 200813
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Albanien
 Antigua und Barbuda
 Armenien*
 Aserbaidschan
 Australien*
-Bahrain
+Bahrain*
 Belarus*
 Belgien*
 Bhutan
@@ -951,183 +962,156 @@ Lettland
 Liechtenstein
 Litauen*
 Luxemburg*
+Madagaskar*
 Marokko
 Mazedonien
 Moldau*
-Monaco
 
 30. April
-17. Dezember
+2003 B
+17. Dezember 1999 B
 19. Juli
+2000 B
 15. Januar
+2007 B
 11. April
-15. September
+2001 B
+15. September 2005 B
 18. Oktober
-22. Dezember
+2001 B
+22. Dezember 1997
 4. Mai
-5. September
+2000 B
+5. September 2006 B
 2. Juli
-1. September
-10. November
-20. Dezember
+2001 B
+1. September 1995 B
+10. November 1995
+20. Dezember 1995
 18. August
+1998 B
 1. Juli
-29. Dezember
+2004 B
+29. Dezember 1995
 7. August
+1997
 20. Mai
+1998 B
 10. Mai
-25. September
+2000 B
+25. September 2003 B
 19. Juli
+2001
 15. Januar
+1997 B
 17. Januar
-14. Dezember
+2000
+14. Dezember 1999 B
 26. März
+1998 B
 17. März
+2004 B
 3. Juli
+1996
 10. Januar
+2003 B
 23. Oktober
-26. September
-12. November
+2003 B
+26. September 1995 B
+12. November 1998 B
 5. Oktober
-17. Dezember
+1999 B
+17. Dezember 1997
 15. August
+1997 B
 1. Januar
+1998
+28. Januar
+2008 B
 8. Juli
+1999
 30. Mai
-1. September
-27. Juni
+2002 B
+1. September 1997 B
 
-10
+30. Juli
+2003
+17. März
+2000
+19. Oktober
+2000
+15. April
+2007
+11. Juli
+2001
+15. Dezember 2005
+18. Januar
+2002
+1. April
+1998
+4. August
+2000
+5. Dezember 2006
+2. Oktober
+2001
+1. Dezember 1995
+13. Februar
+1996
+20. März
+1996
+18. November 1998
+1. Oktober
+2004
+1. April
+1996
+7. November 1997
+20. August
+1998
+10. August
+2000
+25. Dezember 2003
+19. Oktober
+2001
+15. April
+1997
+17. April
+2000
+14. März
+2000
+26. Juni
+1998
+17. Juni
+2004
+3. Oktober
+1996
+10. April
+2003
+23. Januar
+2004
+26. Dezember 1995
+12. Februar
+1999
+5. Januar
+2000
+17. März
+1998
+15. November 1997
+1. April
+1998
+28. April
+2008
+8. Oktober
+1999
+30. August
+2002
+1. Dezember 1997
+
+13
 
 18
 
-Inkrafttreten
-
-2003 B
-1999 B
-2000 B
-2007 B
-2001 B
-2005 B
-2001 B
-1997
-2000 B
-2006 B
-2001 B
-1995 B
-1995
-1995
-1998 B
-2004 B
-1995
-1997
-1998 B
-2000 B
-2003 B
-2001
-1997 B
-2000
-1999 B
-1998 B
-2004 B
-1996
-2003 B
-2003 B
-1995 B
-1998 B
-1999 B
-1997
-1997 B
-1998
-1999
-2002 B
-1997 B
-1996
-
-30. Juli
-17. März
-19. Oktober
-15. April
-11. Juli
-15. Dezember
-18. Januar
-1. April
-4. August
-5. Dezember
-2. Oktober
-1. Dezember
-13. Februar
-20. März
-18. November
-1. Oktober
-1. April
-7. November
-20. August
-10. August
-25. Dezember
-19. Oktober
-15. April
-17. April
-14. März
-26. Juni
-17. Juni
-3. Oktober
-10. April
-23. Januar
-26. Dezember
-12. Februar
-5. Januar
-17. März
-15. November
-1. April
-8. Oktober
-30. August
-1. Dezember
-27. September
-
-2003
-2000
-2000
-2007
-2001
-2005
-2002
-1998
-2000
-2006
-2001
-1995
-1996
-1996
-1998
-2004
-1996
-1997
-1998
-2000
-2003
-2001
-1997
-2000
-2000
-1998
-2004
-1996
-2003
-2004
-1995
-1999
-2000
-1998
-1997
-1998
-1999
-2002
-1997
-1996
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/eda/vertraege).
 
 0.232.112.4
 
@@ -1138,18 +1122,24 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Monaco
 Mongolei
 Montenegro
 Mosambik
 Namibia*
 Niederlande*
+Niederländische Antillen
 Norwegen*
+Oman
 Österreich
 Polen*
 Portugal
 Rumänien
 Russland
 Sambia
+San Marino*
 Schweden*
 Schweiz*
 Serbien
@@ -1172,152 +1162,137 @@ Insel Man*
 Vietnam*
 Zypern
 
+27. Juni
+1996
 16. März
+2001
 17. Januar
+1997
 7. Juli
+1998 B
 31. März
-28. November
-29. Dezember
+2004 B
+28. November 1997
+28. Januar
+2003
+29. Dezember 1995 B
+16. Juli
+2007 B
 13. Januar
-4. Dezember
-20. Dezember
+1999
+4. Dezember 1996 B
+20. Dezember 1996
 28. April
+1998
 10. März
+1997
 15. August
-30. Dezember
+2001
+12. Juni
+2007 B
+30. Dezember 1994
 1. Februar
-17. November
-28. September
+1997
+17. November 1997
+28. September 1999 B
 31. Juli
+2000 B
 13. Juni
-12. Dezember
+1997 B
+12. Dezember 1997 B
 17. April
-14. September
+1991
+14. September 1998 B
 5. Mai
+2004 B
 25. Juni
+1996 B
 1. Oktober
+1998 B
 28. Juni
-29. September
+1999 B
+29. September 2000 B
 3. Juli
-27. September
+1997
+27. September 2006 B
 2. August
+2003 B
 6. April
+1995
 6. April
+1995
 11. April
+2006 B
 4. August
+2003 B
+
+27. September 1996
+16. Juni
+2001
+3. Juni
+2006
+7. Oktober
+1998
+30. Juni
+2004
+1. April
+1998
+28. April
+2003
+29. März
+1996
+16. Oktober
+2007
+13. April
+1999
+4. März
+1997
+20. März
+1997
+28. Juli
+1998
+10. Juni
+1997
+15. November 2001
+12. September 2007
+1. Dezember 1995
+1. Mai
+1997
+17. Februar
+1998
+28. Dezember 1999
+31. Oktober
+2000
+13. September 1997
+12. März
+1998
+1. Dezember 1995
+14. Dezember 1998
+5. August
+2004
+25. September 1996
+1. Januar
+1999
+28. September 1999
+29. Dezember 2000
+3. Oktober
+1997
+27. Dezember 2006
+2. November 2003
+1. Dezember 1995
+1. Dezember 1995
+11. Juli
+2006
+4. November 2003
 
 *
-
-Inkrafttreten
-
-2001
-1997
-1998 B
-2004 B
-1997
-1995 B
-1999
-1996 B
-1996
-1998
-1997
-2001
-1994
-1997
-1997
-1999 B
-2000 B
-1997 B
-1997 B
-1991
-1998 B
-2004 B
-1996 B
-1998 B
-1999 B
-2000 B
-1997
-2006 B
-2003 B
-1995
-1995
-2006 B
-2003 B
-
-16. Juni
-3. Juni
-7. Oktober
-30. Juni
-1. April
-29. März
-13. April
-4. März
-20. März
-28. Juli
-10. Juni
-15. November
-1. Dezember
-1. Mai
-17. Februar
-28. Dezember
-31. Oktober
-13. September
-12. März
-1. Dezember
-14. Dezember
-5. August
-25. September
-1. Januar
-28. September
-29. Dezember
-3. Oktober
-27. Dezember
-2. November
-1. Dezember
-1. Dezember
-11. Juli
-4. November
-
-2001
-2006
-1998
-2004
-1998
-1996
-1999
-1997
-1997
-1998
-1997
-2001
-1995
-1997
-1998
-1999
-2000
-1997
-1998
-1995
-1998
-2004
-1996
-1999
-1999
-2000
-1997
-2006
-2003
-1995
-1995
-2006
-2003
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Weltorganisation für geistiges Eigentum: www.ompi.org/treaties/index-fr.html
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr/ eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 
 19
 
