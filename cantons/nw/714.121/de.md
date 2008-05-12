@@ -1,19 +1,18 @@
 ---
 jurisdiction: "NW"
 number: "714.121"
-title: "Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals"
+title: "Spitalratsbeschluss über die Taxen des Kantonsspitals"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/64648/de"
+version: "2008-05-13"
+source: "https://www.lexfind.ch/tolv/64649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12431"
 format: "pdf"
 ---
 
-714.121 Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals
-(Spitaltaxverordnung)
-vom 18. Dezember 1967 1
-Der Regierungsrat,
-gestützt auf § 23 der Spitalverordnung vom 3. Juni 1967 2 ,
+714.121 Spitalratsbeschluss über die Taxen des Kantonsspitals
+vom 13. Mai 2008 1
+Der Spitalrat des Kantonsspitals Nidwalden,
+gestützt auf Art. 10 Abs. 2 Ziffer 10 des Gesetzes vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz) 2 ,
 beschliesst:
 I.
 
@@ -21,16 +20,16 @@ ALLGEMEINE BESTIMMUNGEN
 
 § 1
 
-Geltungsbereich
-1. allgemein
+Gegenstand
 
-Diese Verordnung und der im Anhang enthaltene Tarif regeln die Aufnahmebedingungen und die Taxen des
-Kantonsspitals.
+Dieser Spitalratsbeschluss regelt die Taxen für die Behandlung von Patientinnen und Patienten im Kantonsspital
+Nidwalden.
 § 2
-1
 
-2. Vorbehalt von Vereinbarungen
-Durch Vereinbarungen können die Taxen für die Patienten folgender Versicherungen geregelt werden:
+Vorbehalt von Vereinbarungen
+
+1 Vorbehalten bleiben die Vereinbarungen die der Spitalrat insbesondere mit folgenden Versicherungen abgeschlossen
+hat:
 
 1.
 
@@ -46,247 +45,371 @@ eidgenössische Militärversicherung;
 
 4.
 
-eidgenössische Invalidenversicherung.
-2
-
-Taxvereinbarungen können auch mit privaten Versicherungsgesellschaften abgeschlossen werden.
-
-3 Die Vereinbarungen werden durch die Spitalkommission abgeschlossen und bedürfen zu ihrer Gültigkeit der
-Genehmigung des Regierungsrates.
-
-§ 3
-1
-
-Patienten
-1. allgemein
-Für den Tarif im Anhang werden unterschieden:
-
-1.
-
-Personen mit steuerlichem Wohnsitz im Kanton (Kantonseinwohner);
-
-2.
-
-Personen mit steuerlichem Wohnsitz in einem andern Kanton (Nichtkantonseinwohner);
-
-3. 3
-
-Personen mit steuerlichem Wohnsitz im Ausland.
-
-2 Kinder im Sinne dieser Verordnung sind Patienten bis zum Ende des Kalenderjahres, in welchem sie das 15.
-Altersjahr erfüllen.
-3 Patienten anerkannter Krankenkassen, die auf eigenen Wunsch oder auf Wunsch ihrer Angehörigen in der
-Privatabteilung untergebracht werden, gelten als Selbstzahler.
-
-§ 4
-
-2. Aufnahmebedingungen
-a) Grundsatz
-
-Kantonseinwohner erhalten bei der Aufnahme in das Kantonsspital den Vorzug.
-§ 5
-
-b) Formalitäten
-
-1
-
-Bei der Aufnahme haben sich die Patienten nach Möglichkeit über die Personalien auszuweisen.
-
-2
-
-Die Aufnahme erfolgt in der Regel durch ärztliches Zeugnis.
-
-§ 6
-
-3. Vorschuss, Gutsprache
-
-Sofern keine Kostengutsprache vorliegt oder beigebracht wird, ist ein von der Spitalkommission festgesetzter
-Kostenvorschuss zu leisten.
-§ 7
-
-4. Ermässigung
-
-Wenn die volle Taxe trotz allfälligen Leistungen aus spitaleigenen Fondsmitteln einen Härtefall bedeuten würde, kann die
-Spitalkommis-sion die Ansätze auf Gesuch hin herabsetzen.
-§ 8
-1
-
-5. Zahlung
-Die Rechnungen sind binnen 30 Tagen ohne Abzug zu begleichen.
-
-2 Nach Ablauf dieser Frist kann die Spitalverwaltung einen Verzugszins von fünf Prozent und den Ersatz der
-Barauslagen verlangen.
-3
-
-§ 9
-
-Bei unverschuldeten Zahlungsschwierigkeiten kann die Spitalverwaltung Zahlungserleichterungen gewähren.
-Rechtsmittel
-
-1 Gegen Taxfestsetzungen der Spitalverwaltung mit Einschluss der Arzthonorare kann der Pflichtige binnen 20
-Tagen nach erfolgter Zustellung bei der Spitalkommission schriftlich und begründet Rekurs einreichen.
-2 Entscheide der Spitalkommission können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat
-angefochten werden; dieser entscheidet endgültig.
-
-II.
-
-TAGESTAXE
-
-§ 10
-
-Grundsatz
-
-Die Tagestaxe umfasst die Entschädigung für Leistungen des Kantonsspitals, soweit diese Verordnung nicht
-Ausnahmen vorsieht.
-§ 11
-
-Besondere Taxansätze
-1. Krankenkassen und Versicherungen
-
-1 Die besonderen Taxansätze für Patienten von Krankenkassen oder Versicherungen gelangen nur zur Anwendung,
-wenn die Kasse beziehungsweise Versicherung für sämtliche Kosten der Allgemeinen Abteilung volle Gutsprache leistet;
-ausgenommen sind die Kosten für private Aufwendungen und die Kosten für Vorkehren im Todesfall.
-2
-
-§ 12
-
-Sind diese Voraussetzungen nicht erfüllt, gelangen die Taxen für Selbstzahler zur Anwendung.
-2. Gemeinden und Fürsorgeinstitutionen 4
-
-1 Hat eine Nidwaldner Gemeinde zugunsten eines Gemeindeeinwohners für sämtliche Kosten der Allgemeinen
-Abteilung Kostengutsprache geleistet, gelangen die folgenden Tagestaxen zur Anwendung:
-
-1.
-
-für die Krankenpflege die Taxansätze für Krankenkassenpatienten;
-
-2.
-
-für die Behandlung von Unfallfolgen die Taxansätze für SUVA-Patienten.
-
-2 Sofern besondere Taxen für Patienten von öffentlichen und privaten Fürsorgeinstitutionen bestehen, gelangen sie
-zur Anwendung, wenn für sämtliche Kosten volle Gutsprache geleistet wird.
-3
-
-§ 13
-
-Sind diese Voraussetzungen nicht erfüllt, gelangen die Taxen für Selbstzahler zur Anwendung.
-Taxpflicht
-1. Ein- und Austritt
-
-Für den Eintrittstag und für den Austrittstag ist die volle Tagestaxe zu entrichten.
-§ 14
-
-2. Urlaub
-
-1 Wird dem Patienten vom Arzt ein Urlaub bewilligt, ist sowohl für den Tag des Wegganges wie für den Tag der
-Rückkehr die volle Tagestaxe zu entrichten.
-2
-
-III.
-§ 15
-
-Dauert der Urlaub mehr als fünf Tage, wird der Patient entlassen und beim Wiedereintritt aufgenommen.
-TAXEN FÜR BESONDERE LEISTUNGEN
-Allgemeine Abteilung
-
-In der allgemeinen Abteilung sind neben der Tagestaxe für folgende Leistungen besondere Taxen zu entrichten:
-1.
-
-Operation;
-
-2.
-
-Benützung des Operationssaales, Narkosen sowie Operations- und Verbandsmaterial, je Operation;
-
-3.
-
-Entbindungen;
-
-4.
-
-Benützung des Gebärsaales;
+eidgenössische Invalidenversicherung;
 
 5.
 
-Röntgendiagnostik, Elektrokardiogramme und andere Spezialuntersuchungen;
+privaten Versicherungsgesellschaften.
 
-6.
+2 Die besonderen Taxansätze gemäss den Vereinbarungen nach Absatz 1 gelangen nur zur Anwendung, wenn die
+Kasse beziehungsweise Versicherung Kostengutsprache leistet.
 
-Medikamente und Verbandsmaterial;
+§ 3
 
-7.
+Garantien durch Gemeinden
 
-Spezialaufwendungen und Spezialbehandlungen, wie Respirator, Blutkonserven, Nägel, Platten, Prothesen,
-Entlastungsapparate usw.;
+Subsidiäre Garantien von Gemeinden decken bei Patientinnen und Patienten mit fehlender Krankenversicherung die
+anfallenden Kosten eines Spitalaufenthaltes.
+§ 4
 
-8.
+Gebührenerhebung
 
-Spezialwachen;
+1 Die Erhebung der Spitaltaxen richtet sich nach Art. 10-26 des Gesetzes vom 27. Juni 2001 über die amtlichen Kosten
 
-9.
+(Gebührengesetz) 3 .
+2 Ein Kostenvorschuss gemäss Art. 17 Gebührengesetz ist insbesondere zu leisten, wenn keine Kostengutsprache
+vorliegt.
 
-Beizug spitalfremder Spezialisten usw.;
+§ 5
 
-10.
+Rechtsschutz
 
-Laboratoriumsuntersuchungen;
+Die Rechtsmittel richten sich nach Art. 31 des Spitalgesetzes 2 .
+II.
 
-11.
+SPITALTARIF
 
-physikalische Therapie;
+§ 6
 
-12.
+Fallpauschale
+1. Höhe und abgedeckte Leistungen
 
-Krankentransporte;
+1 Die Fallpauschale für Selbstzahlerinnen und Selbstzahler für die akutsomatische Klinik beträgt Fr. 9'825.-.
+2 Die Fallpauschale ist der Basispreis bei einem Fallkostengewicht von 1,0 gemäss APDRG in der geltenden, mit den
+Krankenkassen verhandelten Fassung.
+3 In der Pauschale ist inbegriffen: Verköstigung, Unterkunft und Pflege sowie alle diagnostischen und therapeutischen
+Leistungen, soweit sie im Kantonsspital Nidwalden ausgeführt werden können und nicht gemäss Abs. 4 ausgenommen
+sind.
+4 Es werden zusätzlich folgende Kosten verrechnet:
 
-13.
-
-private Aufwendungen, Porti, Telefongespräche und Telegramme, Zulagen zur ordentlichen Kost usw.;
-
-14.
-
-Verbandsmaterial, Medikamente und Utensilien, die beim Austritt abgegeben werden;
-
-15.
-
-Vorkehren im Todesfall.
-
-§ 16
-
-Privatabteilung
-
-Die Patienten der Privatabteilung haben neben der Tagestaxe für folgende Leistungen besondere Taxen zu entrichten:
 1.
 
-Leistungen gemäss § 15;
+Medikamente und Verbandsstoffe, die beim Patientenaustritt ausgehändigt werden;
 
 2.
 
-ärztliche Behandlung.
+Primär-Krankentransporte;
 
-§ 17
+3.
+
+vom Versicherer verlangte Gutachten und Autopsien;
+
+4.
+
+nicht kassenpflichtige Eingriffe und Untersuchungen, soweit diese an die Patientin oder den Patienten verrechenbar
+sind.
+
+§ 7
+
+2. Zuschläge auf der allgemeinen Abteilung
+
+In der allgemeinen Abteilung sind neben der Fallpauschale für folgende Leistungen besondere Taxen zu entrichten:
+1.
+
+Primär-Krankentransporte;
+
+2.
+
+private Aufwendungen, Porti, Telefongespräche und Telegramme, Zulagen zur ordentlichen Kost usw.;
+
+3.
+
+Verbandsmaterial, Medikamente und Utensilien, die beim Austritt abgegeben werden;
+
+4.
+
+Vorkehrungen im Todesfall.
+
+§ 8
+
+3. Zuschläge auf der Privatabteilung
+
+Die Patienten der Privatabteilung haben neben der entsprechenden Fallpauschale besondere Taxen für die Leistungen
+gemäss § 7 zu entrichten.
+§ 9
 
 Ambulante Behandlung
 
-Bei ambulanter Behandlung sind für alle Leistungen Taxen nach entsprechenden Tarifen zu entrichten.
-§ 18
+Bei ambulanter Behandlung sind für alle Leistungen Taxen nach ent-sprechenden Tarifen zu entrichten.
+§ 10
 
-Taxansätze
+Einzelvereinbarungen bei speziellen Operationen
 
-1 Soweit im Tarif im Anhang für besondere Leistungen gemäss den Paragraphen 15 bis 17 keine Ansätze festgelegt
-sind, kann die Spitalkommission ergänzende Regelungen treffen.
-2
+Bei speziellen Operationen und Behandlungen, welche nicht den Leistungen der gesetzlichen Krankenversicherung
+unterliegen, werden vor der Behandlung Einzelvereinbarungen mit der Patientin oder dem Patienten getroffen.
+§ 11
 
-Fehlen Regelungen, hat die Spitalverwaltung für die Kosten Rechnung zu stellen.
+Selbstzahler Leistungen
 
-3 Die eidgenössischen Vorschriften über die Entschädigungen der Tuberkulosenversicherung für besondere
-Leistungen bleiben vorbehalten.
+Die Taxen für folgende Leistungen ohne Fallpauschale betragen:
 
-IV.
-§ 19
+Fr.
+
+–
+
+Implanon-Einlage inkl. Entfernung und Nachkontrolle
+
+500.–
+
+–
+
+Implanon-Wechsel inkl. Nachkontrolle
+
+550.–
+
+–
+
+Mirena-Einlage inkl. Nachkontrolle
+
+550.–
+
+–
+
+Multiload-Einlage inkl. Nachkontrolle
+
+350.–
+
+–
+
+Depo Provera
+
+55.–
+
+–
+
+Vasektomie-Pauschale
+
+700.–
+
+–
+
+Sterilisations-Pauschale (im Anschluss an OP)
+
+600.–
+
+–
+
+Sterilisations-Pauschale (nur Sterilisation)
+
+1900.–
+
+–
+
+Otoplastik Pauschale
+
+3500.–
+
+–
+
+Pille danach
+
+90.–
+
+–
+
+Gehhilfen
+
+25.–
+
+–
+
+Spitalanteil bei ästhetischen Eingriffe kombiniert mit
+kassenpflichtigen stationären Eingriff je angebrochene halbe
+Stunde
+(Arzthonorar wird von Belegarzt separat verrechnet.)
+
+§ 12
+
+400.–
+
+Zuschlag für Ein- oder Zweibettzimmer
+
+1 Für Ein- oder Zweibettzimmer werden folgende Zuschläge berechnet:
+
+Fr.
+–
+
+Zweibettzimmerzuschlag
+
+140.–
+
+–
+
+Einbettzimmerzuschlag
+
+200.–
+
+–
+
+Zuschlag Einbettzimmer für halbprivat vers. Patienten
+
+60.–
+
+–
+
+Übernachtung im Familienzimmer inkl. Mahlzeiten
+
+120.–
+
+2 Für den Ein- und Austrittstag ist der volle Zuschlag zu entrichten.
+
+§ 13
+
+Hotelleriepreise
+
+Die Taxen für die Hotellerie betragen:
+
+Fr.
+
+–
+
+Frühstück Patient
+
+7.–
+
+–
+
+Frühstück Besucher
+
+7.–
+
+–
+
+Frühstück für Kinder
+
+7.–
+
+–
+
+Mittagessen Patient
+
+15.–
+
+–
+
+Mittagessen Besucher
+
+15.–
+
+–
+
+Mittagessen Kinder
+
+10.–
+
+–
+
+Nachtessen Patient
+
+10.–
+
+–
+
+Nachtessen Besucher
+
+10.–
+
+–
+
+Nachtessen Kinder
+
+8.–
+
+–
+
+Übernachtung im Bett
+
+45.–
+
+–
+
+Übernachtung im Liegebett
+
+20.–
+
+–
+
+Übernachtung im Familienzimmer inkl. Mahlzeiten
+
+120.–
+
+–
+
+Baby als Begleitperson
+
+43.–
+
+III.
 
 SCHLUSSBESTIMMUNGEN
-Rechtskraft
 
-Diese Verordnung tritt auf den 1. Januar 1968 in Kraft.
+§ 14
+
+Aufhebung bisherigen Rechts
+
+Folgende Erlasse werden aufgehoben:
+1.
+
+die Verordnung vom 18. Dezember 1967 über die Aufnahmebedingungen und Taxen des Kantonsspitals
+(Spitaltaxverordnung) 4 ;
+
+2.
+
+der Regierungsratsbeschluss vom 13. Oktober 1997 über die Tarife des Kantonsspitals für selbstzahlende
+stationäre und ambulante Patientinnen und Patienten 5 ;
+
+3.
+
+der Regierungsratsbeschluss vom13. Oktober 1997 über die Tarife des Kantonsspitals für Patientinnen und
+Patienten der Privatabteilung 6 ;
+
+4.
+
+der Regierungsratsbeschluss vom 16. Dezember 1991 über den Tarif des Kantonsspitals Nidwalden betreffend
+Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten 7 .
+
+§ 15
+
+Inkrafttreten
+
+1 Dieser Beschluss tritt sofort in Kraft.
+2 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+
+Endnoten
+1
+
+A 2008, 1131
+
+2
+
+NG 714.1
+
+3
+
+NG 265.5
+
+4
+
+NG 714.121, A 2003, 971
+
+5
+
+A 1997, 1662
+
+6
+
+A 1997, 1664
+
+7
+
+A 1991, 1776
