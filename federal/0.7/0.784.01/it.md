@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Costituzione dell'Unione internazionale delle telecomunicazioni del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20070710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20070710-it-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20080513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 10 luglio 2007)
+(Stato 13 maggio 2008)
 
 Preambolo
 1
@@ -63,15 +63,15 @@ c)
 
 di favorire lo sviluppo di mezzi tecnici e la loro utilizzazione più efficace in
 vista di accrescere il rendimento dei servizi di telecomunicazione, di accrescere la loro utilità e di generalizzare il più possibile la loro utilizzazione da
-parte dei pubblico;
 
 RU 1996 1255; FF 1994 I 982
 1
-Il testo originale franc. è pubblicato sotto lo stesso numeo nell’ediz. franc. della presente
+Il testo originale franc. è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Emendata dallo Strumento di emendamento adottato a Marrakech il 18 ott. 2002 ed in
-vigore per la Svizzera dal 17 gen. 2006 (RS 0.784.011).
+Emendata dagli Strumenti di emendamento adottati a Marrakech il 18 ott. 2002
+(RS 0.784.011) e ad Antalya il 24 nov. 2006, in vigore per la Svizzera il 13 mag. 2008
+(RS 0.784.012).
 3
 RU 1996 1254
 4
@@ -83,6 +83,7 @@ RS 0.784.02
 
 Telecomunicazioni
 
+parte dei pubblico;
 6
 
 d)
@@ -2156,7 +2157,7 @@ informazioni sotto forma di parole.
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
-Campo d'applicazione 10 luglio 200714
+Campo d’applicazione 10 luglio 200714
 Stati partecipanti
 
 Ratifica
@@ -2385,7 +2386,7 @@ Congo (Brazzaville)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Croazia
 Cuba*
 Danimarca*
