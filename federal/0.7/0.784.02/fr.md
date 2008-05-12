@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convention de l'Union internationale des télécommunications, du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2007-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20070710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20070710-fr-pdf-a.pdf"
+version: "2008-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 10 juillet 2007)
+(Etat le 13 mai 2008)
 
 Chapitre I
 Fonctionnement de l’Union
@@ -68,8 +68,9 @@ leur mandat jusqu’à la date à laquelle un nouveau Conseil est élu. Ils sont
 
 RO 1996 1284; FF 1994 I 1154
 1
-Modifiée par l’Instrument d’amendement adopté le 18 oct. 2002 et en vigueur pour la
-Suisse depuis le 17 janv. 2006 (RS 0.784.021).
+Modifiée par l’Instrument d’amendement adopté le 18 oct. 2002 (RS 0.784.021) et
+l’Instrument d’amendement adopté le 24 nov. 2006 et en vigueur pour la Suisse depuis le
+13 mai 2008 (RS 0.784.022).
 2
 RO 1996 1254
 3
@@ -149,7 +150,6 @@ Conseil nomme un Secrétaire général et, si les emplois sont devenus vacants �
 date antérieure de plus de 180 jours à celle qui a été fixée pour le commencement de
 la prochaine Conférence de plénipotentiaires, il nomme également un Vice-Secrétaire général. Un fonctionnaire ainsi nommé par le Conseil reste en service pour la
 durée restant à courir du mandat de son prédécesseur.
-
 2
 
 Union internationale des télécommunications
@@ -178,7 +178,6 @@ ou bien au cours d’une session convoquée par son président dans les période
 7. La période de service d’un fonctionnaire qui a été nommé à un poste de fonctionnaire élu conformément aux conditions prescrites aux numéros 14 à 18 ci-dessus
 n’empêche pas ledit fonctionnaire de faire acte de candidature à l’élection ou à la
 réélection à ce poste.
-Membres du Comité du Règlement des radiocommunications
 
 20
 
@@ -205,6 +204,8 @@ le Conseil ou par la Conférence de plénipotentiaires, selon le cas.
 être en mesure d’exercer ses fonctions lorsqu’il a été absent plusieurs fois consécutives des réunions du Comité. Le Secrétaire général, après consultation du président
 du Comité, du membre du Comité et du Membre de l’Union concernés, déclare
 qu’un emploi se trouve vacant au Comité et prend les dispositions prévues au numéro 21 ci-dessus.
+
+Membres du Comité du Règlement des radiocommunications
 
 3
 
@@ -4096,7 +4097,7 @@ l’Union.
 
 Télécommunications
 
-Champ d'application le 10 juillet 200717
+Champ d’application le 10 juillet 200717
 Etats parties
 
 Ratification
@@ -4304,7 +4305,7 @@ Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire*
+Côte d’Ivoire*
 Croatie
 Cuba*
 Danemark*
