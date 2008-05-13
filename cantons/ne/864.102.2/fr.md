@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.2"
 title: "Arrêté concernant les indemnités versées lors des cours pour sapeurs-pompiers et des inspections"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56393/fr"
+version: "2008-05-14"
+source: "https://www.lexfind.ch/tolv/56394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10613"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les indemnités versées lors des cours
 pour sapeurs-pompiers et des inspections
 
 Etat au
-24 mai 2006
+14 mai 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
@@ -30,7 +30,7 @@ sur la proposition de la conseillère d'Etat, cheffe du Département de la justi
 de la santé et de la sécurité,
 arrête:
 
-Article premier Les indemnités versées lors des cours fédéraux et
+Article premier3) Les indemnités versées lors des cours fédéraux et
 cantonaux pour sapeurs-pompiers sont les suivantes:
 a) Solde
 – Par jour de cours:
@@ -56,11 +56,10 @@ Elève aux cours cantonaux .....................................................
 complet n'est pas effectué (au moins 8 heures), la solde est réduite de
 moitié.
 b) Travaux de préparation
-Forfait par jour de cours (non compris cours préparatoires):
+– Forfait par jour de cours (non compris cours préparatoires):
+Chef de discipline ....................................................................
 
 Fr.
-
-Chef de discipline ....................................................................
 
 100.–
 
@@ -79,6 +78,8 @@ FO 2004 No 26
 RSN 861.10
 2)
 RSN 864.12
+3)
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26)
 
 1
 
@@ -95,16 +96,9 @@ Forfait ........................................................................
 d) Déplacements
 – L'indemnité de déplacement est versée pour chaque jour de cours, y
 compris les cours préparatoires. Le trajet est compté depuis le domicile
-jusqu'au lieu du cours, aller-retour. Un déplacement est également
-compté pour les conférenciers.
-Fr.
-
-Par kilomètre ...........................................................................
-
-0,69
-
-– Pour chaque cours, une tabelle des kilomètres est établie par le service
-de la sécurité civile et militaire sur la base de la tabelle officielle de l'Etat.
+jusqu'au lieu du cours, aller-retour. Un déplacement est également admis
+pour les conférenciers. L'indemnité kilométrique est comptée selon le
+barème officiel de l'Etat.
 e) Subsistance
 – Les repas sont composés d'un plat du jour accompagné d'un dessert et
 de boissons non alcoolisées.
@@ -138,34 +132,28 @@ Véhicule léger ...............................................................
 100.–
 50.–
 
-– Utilisation d'un véhicule privé par un membre de l'état-major ou par un
-élève, pour les besoins du service:
-Fr.
-
-Par kilomètre ...........................................................................
-
-0,69
-
+– L'indemnité kilométrique pour l'utilisation d'un véhicule privé par un
+membre de l'état-major ou par un élève, pour les besoins du service, est
+comptée selon le barème de l'Etat.
 – La location de véhicules privés est indemnisée selon les frais effectifs.
 g) Locaux
 – Aucune indemnité n'est versée pour l'utilisation de locaux appartenant
 aux corps de sapeurs-pompiers et aux centres de secours.
 – L'utilisation de locaux privés est indemnisée selon les frais effectifs.
-
-2
-
-864.102.2
 h) Matériel
 – Aucune indemnité n'est versée pour l'utilisation d'engins et de matériel
 appartenant aux corps de sapeurs-pompiers et aux centres de secours,
 ainsi que pour les dommages causés à l'équipement et l'habillement.
 – L'utilisation d'engins et de matériel privés est indemnisée selon les frais
 effectifs.
+2
+
+864.102.2
 – Le matériel de consommation tel que mousse, poudre, produits
 absorbants, etc. est remboursé selon les frais effectifs.
 – Les coûts de réparation pour du matériel endommagé pendant une
 période de cours sont remboursés selon les frais effectifs.
-Art. 2 Les indemnités versées aux instructeurs spécialisés dans l'utilisation
+Art. 24) Les indemnités versées aux instructeurs spécialisés dans l'utilisation
 de la maison du feu sont les suivantes:
 a) Solde
 Fr.
@@ -179,16 +167,17 @@ Fr.
 200.–
 
 b) Déplacements
-– L'indemnité de déplacement est comptée depuis le domicile jusqu'au
-centre d'instruction de Couvet, aller-retour.
-Fr.
+– L'indemnité kilométrique pour le déplacement est comptée depuis le
+domicile jusqu'au centre d'instruction de Couvet, aller-retour, selon le
+barème officiel de l'Etat.
+Art. 2a5) L'indemnité versée aux formateurs et/ou instructeurs spécialisés
+dans l'utilisation et la sécurité du caisson avec feux de bois est de:
+– par jour ....................................................................................
 
-Par kilomètre ...........................................................................
+450.–
 
-0,69
-
-– La tabelle officielle de l'Etat fait office de référence.
-Art. 33) Les indemnités versées aux inspecteurs désignés par le Département
+frais de déplacements compris, repas en sus.
+Art. 36) Les indemnités versées aux inspecteurs désignés par le Département
 de la justice, de la sécurité et des finances, lors des inspections des corps de
 sapeurs-pompiers et des centres de secours sont les suivantes:
 a) Indemnités
@@ -201,39 +190,37 @@ Fr.
 200.–
 
 b) Déplacements
-– L'indemnité de déplacement est comptée depuis le domicile jusqu'au lieu
-de l'inspection, aller-retour.
-Fr.
-
-Par kilomètre ...........................................................................
-
-0,69
-
-– La tabelle officielle de l'Etat fait office de référence.
+– L'indemnité kilométrique pour le déplacement est comptée depuis le
+domicile jusqu'au lieu de l'inspection, aller-retour, selon le barème officiel
+de l'Etat.
 Art. 4 Aucune indemnité mentionnée dans le présent arrêté ne peut être
 versée aux fonctionnaires du service de la sécurité civile et militaire.
 Art. 5 En cas de carences relevées lors de l'inspection principale, les frais
 d'une inspection complémentaire seront facturés au corps de sapeurspompiers concerné.
-3)
+Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
+sapeurs-pompiers et des inspections, du 27 août 19977), est abrogé.
+4)
+5)
+6)
+7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26)
+Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mai 2008 (FO 2008 N° 26)
+FO 1997 N° 66
 
 3
 
 864.102.2
-Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
-sapeurs-pompiers et des inspections, du 27 août 19974), est abrogé.
-Art. 75) 1Le Département de la justice, de la sécurité et des finances est
+Art. 78) 1Le Département de la justice, de la sécurité et des finances est
 chargé de l'application du présent arrêté qui entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
+8)
 
 4
 
-FO 1997 N° 66
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
