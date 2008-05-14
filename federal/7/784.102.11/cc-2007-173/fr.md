@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20080101-fr-pdf-a.pdf"
+version: "2008-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20080515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20080515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er janvier 2008)
+du 9 mars 2007 (Etat le 15 mai 2008)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -687,7 +687,7 @@ Annexe 16
 784.102.11
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429). Mise à jour selon le ch. II de l’O de l’OFCOM du 30 nov. 2007,
-en vigueur depuis le 1er janv. 2008 (RO 2007 7087).
+(RO 2007 7087) et le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1915).
 Voir RS 784.101.21 annexe 2
 
 148,500 kHz
@@ -985,10 +985,6 @@ Utilisation
 
 9
 
-–
-
-148,100
-
 148,775 MHz
 
 161,3125 MHz
@@ -1004,6 +1000,10 @@ Utilisation
 170,5125 MHz
 
 –
+
+–
+
+148,100
 
 161,2875 –
 
@@ -1181,15 +1181,15 @@ Systèmes d’alarme
 
 Alarmes sociales
 
-Aides pour les malentendants
+Aide à l'audition
 
 Alarmes sociales
 
-Aides pour les malentendants
+Aide à l'audition
 
 Equipements radio pour services d’urgences
 
-Applications de biotélémétrie animale
+Recherche et suivi d'animaux
 
 Equipements radio pour services d’urgences
 
@@ -1211,7 +1211,7 @@ Télécommande de modèles réduits (aéronef)
 
 0504-01
 
-1022-02
+1003-02
 
 0504-02
 
@@ -1233,7 +1233,7 @@ Microphones sans fil
 
 Applications audio sans fil (surveillance de bébés)
 
-Applications ferroviaires (Eurobalise, Euroloop)
+Applications ferroviaires (Eurobalise)
 
 Télécommande de modèles réduits
 
@@ -1242,6 +1242,8 @@ Utilisation
 784.102.11
 
 10
+
+173,350 MHz
 
 434,790 MHz
 
@@ -1253,6 +1255,18 @@ Utilisation
 
 –
 
+–
+
+–
+
+–
+
+173,100
+
+174,000
+
+242,950
+
 402,000
 
 406,000
@@ -1260,8 +1274,6 @@ Utilisation
 433,050
 
 433,050
-
-216,000 MHz
 
 434,790 MHz
 
@@ -1315,19 +1327,7 @@ Utilisation
 
 243,050 MHz
 
-–
-
-–
-
-242,950
-
-173,350 MHz
-
-–
-
-173,100
-
-174,000
+216,000 MHz
 
 173,1125 MHz
 
@@ -1403,7 +1403,7 @@ ou valeur de champ maximale
 
 RIR
 
-1022-01
+1006-06
 
 1008-05
 
@@ -1457,7 +1457,7 @@ Implants médicaux
 
 Equipements radio pour services d’urgences
 
-Applications de biotélémétrie médicale
+Télémétrie médicale
 
 Télécommande, transmission de données et télémétrie 1021-04
 
@@ -1468,6 +1468,8 @@ Utilisation
 784.102.11
 
 11
+
+–
 
 –
 
@@ -1507,8 +1509,6 @@ Utilisation
 
 865,000
 
-865,000
-
 865,500
 
 865,600
@@ -1517,12 +1517,20 @@ Utilisation
 
 868,000
 
+868,000
+
+868,600
+
 –
 
 863,000
 
 Gamme de fréquences
 (fréquences collectives)
+
+868,700
+
+868,600
 
 868,600
 
@@ -1552,7 +1560,9 @@ MHz
 
 MHz
 
-868,000 MHz
+MHz
+
+MHz
 
 868,000 MHz
 
@@ -1563,32 +1573,6 @@ MHz
 868,100 MHz
 
 870,000 MHz
-
-25
-
-500
-
-2
-
-25
-
-25
-
-100
-
-10
-
-25
-
-25
-
-25
-
-10
-
-10
-
-25
 
 mW ERP
 
@@ -1614,48 +1598,40 @@ mW ERP
 
 mW ERP
 
+10
+
 mW ERP
+
+2,5 mW ERP
+
+25
+
+500
+
+2
+
+25
+
+25
+
+100
+
+10
+
+25
+
+25
+
+10
+
+10
+
+25
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
 Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
-
-Applications à courte portée non spécifiques
-(voix et audio exclus)
-
-Identification par fréquence radio (RFID)
-
-Identification par fréquence radio (RFID)
-
-Applications à courte portée non spécifiques
-(voix et audio exclus)
-
-Applications à courte portée non spécifiques
-(DSSS / voix et audio exclus)
-
-Identification par fréquence radio (RFID)
-
-Applications à courte portée non spécifiques
-(voix et audio exclus)
-
-Applications à courte portée non spécifiques
-(DSSS / voix et audio exclus)
-
-Applications à courte portée non spécifiques
-(FHSS / voix et audio exclus)
-
-Applications à courte portée non spécifiques
-(FHSS / voix et audio exclus)
-
-Applications audio sans fil
-
-Téléphones sans fil (CT2)
-
-Applications à courte portée non spécifiques
-(DSSS / voix et audio exclus)
-
-Utilisation
 
 1008-06
 
@@ -1673,8 +1649,6 @@ Utilisation
 
 1008-25
 
-1008-23
-
 1008-21
 
 1013-17
@@ -1685,45 +1659,94 @@ Utilisation
 
 RIR
 
+Systèmes d’alarme
+
+1001-02
+
+Applications à courte portée non spécifiques (aéronef) 1008-17
+
+Applications à courte portée non spécifiques
+(voix et audio exclus)
+
+Identification par fréquence radio (RFID)
+
+Identification par fréquence radio (RFID)
+
+Applications à courte portée non spécifiques
+(voix et audio exclus)
+
+Applications à courte portée non spécifiques
+(DSSS / voix et audio exclus)
+
+Identification par fréquence radio (RFID)
+
+Applications à courte portée non spécifiques
+(voix et audio exclus)
+
+Applications à courte portée non spécifiques
+(DSSS / voix et audio exclus)
+
+Applications à courte portée non spécifiques
+(FHSS / voix et audio exclus)
+
+Applications audio sans fil
+
+Téléphones sans fil (CT2)
+
+Applications à courte portée non spécifiques
+(DSSS / voix et audio exclus)
+
+Utilisation
+
 784.102.11
-
-12
-
-– 1800,000
-
-932,000
-
-887,000
-
-1785,000
-
-–
-
-930,000
-
-– 1800,000
 
 –
 
 885,000
 
+930,000
+
+932,000
+
+887,000
+
 870,000
+
+– 1900,000
+
+1795,000
+
+1880,000
+
+12
+
+– 1800,000
+
+– 1800,000
+
+1785,000
+
+– 1800,000
+
+–
+
+869,700
+
+869,700
 
 1785,000
 
 –
 
-869,700
+869,650
 
-869,700
+869,650
+
+869,400
 
 – 2700,000
 
 –
-
-869,650
-
-869,650
 
 869,400
 
@@ -1731,23 +1754,19 @@ RIR
 
 –
 
-869,400
-
 869,300
 
 869,250
 
-869,200
+869,300
 
 – 2700,000
 
 –
 
-869,300
+869,250
 
-868,600
-
-868,700
+869,200
 
 1600,000
 
@@ -1755,21 +1774,11 @@ RIR
 
 –
 
-868,700
-
-869,250
-
-–
-
-868,600
-
 869,200
 
 –
 
-–
-
-868,000
+868,700
 
 Gamme de fréquences
 (fréquences collectives)
@@ -1806,6 +1815,10 @@ MHz
 
 MHz
 
+250
+
+10
+
 50
 
 20
@@ -1834,7 +1847,9 @@ MHz
 
 25
 
-10
+mW peak EIRP
+
+mW EIRP
 
 mW EIRP
 
@@ -1863,15 +1878,13 @@ mW ERP
 mW ERP
 
 mW ERP
-
-mW ERP
-
-2,5 mW ERP
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
-RIR
+Téléphones sans fil (DECT)
+
+Applications audio sans fil
 
 Microphones sans fil portés contre le corps
 
@@ -1905,7 +1918,11 @@ Alarmes sociales
 Applications à courte portée non spécifiques
 (voix et audio exclus)
 
-Systèmes d’alarme
+Utilisation
+
+0503-01
+
+1013-18
 
 1009-09
 
@@ -1933,11 +1950,7 @@ Systèmes d’alarme
 
 1008-07
 
-1001-02
-
-Applications à courte portée non spécifiques (aéronef) 1008-17
-
-Utilisation
+RIR
 
 784.102.11
 
@@ -1955,6 +1968,8 @@ Utilisation
 
 – 3400,000
 
+– 3400,000
+
 2446,000
 
 2446,000
@@ -1969,35 +1984,29 @@ Utilisation
 
 2700,000
 
+2700,000
+
 13
 
 – 2483,500
 
 – 2483,500
 
+– 2483,500
+
 2400,000
 
 2400,000
 
 – 2483,500
 
-– 2483,500
+2400,000
+
+2400,000
 
 – 2500,000
 
 2200,000
-
-2400,000
-
-– 1900,000
-
-1880,000
-
-2400,000
-
-– 1800,000
-
-1795,000
 
 Gamme de fréquences
 (fréquences collectives)
@@ -2028,7 +2037,11 @@ MHz
 
 MHz
 
-MHz
+dBm/MHz EIRP (moyenne)
+dBm/50MHz EIRP (crête)
+
+–70
+–36
 
 –70
 –36
@@ -2054,14 +2067,8 @@ MHz
 
 17
 
-10
-
-–50
-–10
-
-250
-
-10
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
@@ -2087,27 +2094,19 @@ mW EIRP
 
 mW EIRP
 
-mW EIRP
+100 mW EIRP
 
-dBm/MHz EIRP (moyenne)
-dBm/50MHz EIRP (crête)
-
-mW peak EIRP
-
-mW EIRP
+–50
+–10
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
 Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
 
-0503-01
-
-1013-18
-
 RIR
 
-1008-11
+1010-01
 
 1002-01
 
@@ -2122,7 +2121,13 @@ RIR
 0503-04
 
 Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des véhicules routiers et
+ferroviaires
+
+Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
+
+1023-03
 
 1023-02
 
@@ -2149,14 +2154,10 @@ Détection de mouvements
 
 Téléphones sans fil (DECT)
 
-Applications à courte portée non spécifiques
+Systèmes de transmissions de donnés à large bande
 
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB)
-
-Téléphones sans fil (DECT)
-
-Applications audio sans fil
 
 Utilisation
 
@@ -2164,8 +2165,6 @@ Utilisation
 
 – 3400,000
 
-– 3400,000
-
 – 3800,000
 
 – 3800,000
@@ -2178,7 +2177,7 @@ Utilisation
 
 – 4200,000
 
-2700,000
+– 4800,000
 
 2700,000
 
@@ -2193,6 +2192,8 @@ Utilisation
 3800,000
 
 3800,000
+
+4200,000
 
 14
 
@@ -2238,6 +2239,15 @@ dBm/50MHz EIRP (crête)
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+
+dBm/MHz EIRP (moyenne)
+dBm/50MHz EIRP (crête)
+
+–41,3 dBm/MHz EIRP (moyenne)
+0 dBm/50MHz (crête)
+
 –70
 –30
 
@@ -2246,15 +2256,6 @@ dBm/50MHz (crête)
 
 –50
 –10
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz EIRP (crête)
 
 –41,3 dBm/MHz EIRP (moyenne)
 0 dBm/50MHz EIRP (crête)
@@ -2271,13 +2272,8 @@ dBm/50MHz EIRP (crête)
 –82
 –42
 
-–70
-–36
-
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
-
-1023-03
 
 RIR
 
@@ -2288,11 +2284,16 @@ RIR
 1023-02
 
 Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des bâtiments
+
+Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des véhicules routiers et
 ferroviaires
 
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
+
+1023-02
 
 1023-03
 
@@ -2318,59 +2319,55 @@ Applications d’analyse des matériaux de construction 1023-05
 Applications d’analyse des matériaux de construction 1023-05
 (BMA) à bande ultra-large (UWB)
 
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des véhicules routiers et
-ferroviaires
-
 Utilisation
 
 784.102.11
 
-– 4800,000
-
-– 4800,000
-
-– 7000,000
-
-– 5000,000
-
-– 6000,000
-
-– 6000,000
-
-– 8000,000
-
-– 5250,000
-
-– 5350,000
-
-– 5725,000
+15
 
 – 5875,000
 
-4200,000
-
-4200,000
-
-4500,000
-
-4800,000
-
-4800,000
-
-4800,000
-
-5000,000
+– 5250,000
 
 5150,000
 
-5250,000
+– 5805,000
 
-5470,000
+– 8000,000
+
+5000,000
+
+5795,000
+
+– 6000,000
+
+4800,000
 
 5725,000
 
-15
+– 6000,000
+
+4800,000
+
+– 5350,000
+
+– 5000,000
+
+4800,000
+
+– 5725,000
+
+– 7000,000
+
+4500,000
+
+5470,000
+
+– 4800,000
+
+4200,000
+
+5250,000
 
 – 4800,000
 
@@ -2403,6 +2400,8 @@ MHz
 
 MHz
 
+2
+
 25
 
 1
@@ -2423,13 +2422,15 @@ MHz
 –55
 –15
 
+W EIRP
+
 mW EIRP
 
 W EIRP
 
 mW EIRP
 
-mW EIRP
+mW EIRP/MHz
 
 dBm/MHz EIRP (moyenne)
 dBM/50MHz EIRP (crête)
@@ -2451,9 +2452,6 @@ dBM/50MHz (crête)
 –53,3 dBm/MHz EIRP (moyenne)
 –12 dBm/50MHz (crête)
 
-–41,3 dBm/MHz EIRP (moyenne)
-0 dBm/50MHz (crête)
-
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
@@ -2465,21 +2463,24 @@ Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
 
 1023-03
 
-1023-02
-
 RIR
 
 1023-03
 
 1023-02
 
+Télématique des transports et du trafic routiers
+
 Applications à courte portée non spécifiques
 
-Réseaux locaux sans fil
+Systèmes de transmission de donnés à large bande
 
-Réseaux locaux sans fil
+Systèmes de transmission de donnés à large bande
 
-Réseaux locaux sans fil (à l’intérieur des bâtiments)
+Systèmes de transmission de donnés à large bande
+(à l’intérieur des bâtiments)
+
+1012-01
 
 1008-12
 
@@ -2512,30 +2513,37 @@ Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des véhicules routiers et
 ferroviaires
 
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des bâtiments
-
 Utilisation
 
 784.102.11
 
+– 9500,000
+
+– 9975,000
+
+9200,000
+
+9500,000
+
 16
 
-–
+– 10600,000
+
+8500,000
 
 –
 
 –
 
 –
-
-10,450
-
-10,500
 
 13,400
 
 17,100
+
+21,650
+
+26,650
 
 17,300
 
@@ -2545,41 +2553,33 @@ Utilisation
 
 10,500
 
-– 9975,000
+– 10600,000
+
+8500,000
+
+–
 
 – 10600,000
 
 8500,000
 
-9500,000
-
-– 10600,000
-
-8500,000
-
-– 10600,000
+–
 
 – 8500,000
 
 6000,000
 
-– 9500,000
+10,500
 
 – 8500,000
 
 6000,000
 
-9200,000
+10,450
 
 – 8500,000
 
 6000,000
-
-8500,000
-
-– 5805,000
-
-5795,000
 
 Gamme de fréquences
 (fréquences collectives)
@@ -2594,7 +2594,7 @@ GHz
 
 GHz
 
-MHz
+GHz
 
 MHz
 
@@ -2611,14 +2611,14 @@ MHz
 MHz
 
 MHz
-
-W EIRP
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
 
 dBm/MHz EIRP (moyenne)
 dBm/50MHz (crête)
+
+100
 
 100
 
@@ -2631,6 +2631,8 @@ dBm/50MHz (crête)
 25
 
 25
+
+mW peak EIRP
 
 mW EIRP
 
@@ -2661,12 +2663,12 @@ mW EIRP
 –41,3 dBm/MHz EIRP (moyenne)
 0 dBm/50MHz EIRP (crête)
 
-2
-
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
-Réseaux locaux sans fil
+Télématique des transports et du trafic routiers
+
+Systèmes de transmission de donnés à large bande
 
 Détection de mouvements
 
@@ -2698,9 +2700,9 @@ ferroviaires
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
-Télématique des transports et du trafic routiers
-
 Utilisation
+
+1012-05
 
 1010-03
 
@@ -2726,15 +2728,15 @@ Utilisation
 
 1023-02
 
-1012-01
-
 RIR
 
 784.102.11
 
 17
 
-–
+77,000
+
+81,000
 
 –
 
@@ -2745,6 +2747,14 @@ RIR
 –
 
 –
+
+–
+
+–
+
+59,000
+
+61,000
 
 75,000
 
@@ -2756,50 +2766,9 @@ RIR
 
 244,000
 
-–
-
-34,200
-
-61,000
-
-–
-
-24,050
-
-–
-
-–
-
-24,000
-
-–
-
-–
-
-24,000
-
-59,000
-
-–
-
-24,000
-
-57,000
-
-–
-
-21,650
-
-Gamme de fréquences
-(fréquences collectives)
-
 246,000
 
 123,000
-
-81,000
-
-77,000
 
 85,000
 
@@ -2811,6 +2780,12 @@ Gamme de fréquences
 
 34,500
 
+–
+
+–
+
+57,000
+
 27,000
 
 24,250
@@ -2819,7 +2794,26 @@ Gamme de fréquences
 
 24,250
 
-26,650
+34,200
+
+–
+
+–
+
+24,050
+
+–
+
+24,000
+
+24,000
+
+–
+
+24,000
+
+Gamme de fréquences
+(fréquences collectives)
 
 GHz
 
@@ -2846,16 +2840,11 @@ GHz
 GHz
 
 GHz
-
-GHz
-
 mW EIRP
 
 mW EIRP
 
 mW EIRP
-
-mW peak EIRP
 
 mW EIRP
 
@@ -2897,8 +2886,6 @@ W peak EIRP
 
 100
 
-100
-
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
@@ -2930,8 +2917,6 @@ Applications à courte portée non spécifiques
 
 Détection de mouvements
 
-Télématique des transports et du trafic routiers
-
 Utilisation
 
 1008-16
@@ -2959,8 +2944,6 @@ Utilisation
 1008-13
 
 1004-07
-
-1012-05
 
 RIR
 
