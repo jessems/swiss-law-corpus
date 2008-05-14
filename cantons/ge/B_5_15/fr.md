@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15"
-title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers"
+title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2007-05-22"
-source: "https://www.lexfind.ch/tolv/175931/fr"
+version: "2008-05-15"
+source: "https://www.lexfind.ch/tolv/175933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
 
 Loi concernant le traitement et les diverses
 prestations alloués aux membres du personnel
-de l'Etat et des établissements hospitaliers(2)
+de l’Etat et des établissements hospitaliers(2)
 (LTrait)
 
 B 5 15
@@ -23,8 +23,8 @@ du 21 décembre 1973
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-Titre I(2) Champ d'application
-Art. 1 (24) Champ d'application
+Titre I(2) Champ d’application
+Art. 1 (24) Champ d’application
 1 La présente loi concerne la rémunération des membres du personnel de l'Etat de Genève, y compris le personnel des établissements hospitaliers dépendant de l'assistance médicale
 et les fonctions qui relèvent de la loi sur l'instruction publique et de la loi sur l'université, ainsi que, en ce qui concerne les articles 2, 10 et 14 à 23, les fonctions qui relèvent de la loi
 concernant le personnel de la prison.
@@ -481,7 +481,7 @@ Position
 
 179132 187199 195620 204422 213617 223233
 
-2 L'écart entre le minimum de chaque classe est de 4,5%. Le traitement maximum de chaque classe est atteint par 15 augmentations calculées sur le traitement minimum de la classe.
+2 L’écart entre le minimum de chaque classe est de 4,5%. Le traitement maximum de chaque classe est atteint par 15 augmentations calculées sur le traitement minimum de la classe.
 Les augmentations annuelles sont calculées comme suit :
 a) classe 1 :
 
@@ -506,91 +506,91 @@ e) classe 5 :
 f) classe 6 à 33 : 2,5% du traitement minimum;
 Augmentations annuelles
 
-3 Sous réserve de l'alinéa 4, le traitement maximum de chaque fonction est atteint dans un premier temps par 12 augmentations annuelles successives.
+3 Sous réserve de l’alinéa 4, le traitement maximum de chaque fonction est atteint dans un premier temps par 12 augmentations annuelles successives.
 Augmentations supplémentaires
 
-Trois ans après le début de l'année au cours de laquelle un membre du personnel de l'Etat ou des établissements hospitaliers n'a plus reçu d'augmentation annuelle de traitement,
-indexation mise à part, il lui est accordé une treizième augmentation annuelle correspondant à la classe prévue pour la fonction qu'il occupe, conformément à l'article 12. Le membre du
+Trois ans après le début de l’année au cours de laquelle un membre du personnel de l’Etat ou des établissements hospitaliers n’a plus reçu d’augmentation annuelle de traitement,
+indexation mise à part, il lui est accordé une treizième augmentation annuelle correspondant à la classe prévue pour la fonction qu’il occupe, conformément à l’article 12. Le membre du
 personnel bénéficie une deuxième puis une troisième fois de la même mesure (quatorzième et quinzième augmentations annuelles) chaque fois après un nouvel intervalle de 3 ans.
 Les années où les traitements ont été bloqués sont prises en compte dans le calcul de chaque intervalle de 3 ans. (18)
 4 Pour certaines fonctions, le traitement maximum ne correspond pas à la position 12 de la classe, mais à une position inférieure. Dans ces cas le membre du personnel a également
-droit à l'octroi de trois augmentations annuelles supplémentaires selon les modalités d'application définies à l'alinéa 3.
-5 Le calcul du droit à une annuité supplémentaire, défini aux alinéas 3 et 4, s'établit au 1 er janvier de chaque année à l'exception du corps enseignant primaire et secondaire (calcul au
-1 er septembre de chaque année) et du corps enseignant universitaire (calcul au 1 er octobre de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du
-droit à une annuité supplémentaire. Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue
+droit à l’octroi de trois augmentations annuelles supplémentaires selon les modalités d’application définies à l’alinéa 3.
+5 Le calcul du droit à une annuité supplémentaire, défini aux alinéas 3 et 4, s’établit au 1 er janvier de chaque année à l’exception du corps enseignant primaire et secondaire (calcul au
+1 er septembre de chaque année) et du corps enseignant universitaire (calcul au 1 er octobre de chaque année). Les fractions d’année ne sont pas prises en compte dans le calcul du
+droit à une annuité supplémentaire. Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d’une classification supérieure à celle prévue
 normalement pour leur fonction; ces derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier
 ainsi des annuités supplémentaires.
 Art. 3 Traitements « hors classes »
-1 Le Conseil d'Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou
-comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu'il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums
-prévus à l'article 2.
-2 Il ne peut prendre une telle décision que sous réserve de l'article 119 de la constitution de la République et canton de Genève, du 24 mai 1847.
-3 Les autres autorités ou organes de nomination doivent préalablement requérir l'approbation du Conseil d'Etat agissant en sa qualité d'autorité de surveillance sur l'application de la
+1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou
+comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums
+prévus à l’article 2.
+2 Il ne peut prendre une telle décision que sous réserve de l’article 119 de la constitution de la République et canton de Genève, du 24 mai 1847.
+3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la
 présente loi.
 
 Art. 4 Classement des fonctions
-1 Le Conseil d'Etat établit et tient à jour le règlement et le tableau de classement des fonctions permettant de fixer la rémunération de chaque membre du personnel en conformité de
-l'échelle des traitements.
-2 Dans ce classement il doit être tenu compte du rang hiérarchique et des caractéristiques de chaque fonction en prenant en considération notamment l'étendue qualitative et
-quantitative des attributions dévolues et des obligations à assumer, les connaissances professionnelles et aptitudes requises, l'autonomie et les responsabilités, les exigences,
-inconvénients, difficultés et dangers que comporte l'exercice de la fonction.
-3 Les règlements et tableaux de classement des fonctions, établis et tenus à jour par d'autres autorités ou organes de nomination dans le cadre de leurs compétences respectives, sont
-soumis à l'approbation du Conseil d'Etat.
-Art. 5 (7) Acte d'engagement ou de nomination
-L'autorité ou l'organe de nomination fixe la rémunération des membres du personnel dans un acte d'engagement ou de nomination, en application de l'échelle des traitements, du
-tableau de classement des fonctions et des principes posés à l'article 11.
-Art. 6 (2) Autorité ou organe d'engagement ou de nomination
-L'autorité d'engagement et de nomination est le Conseil d'Etat et, pour les établissements hospitaliers, la commission administrative de l'établissement.
+1 Le Conseil d’Etat établit et tient à jour le règlement et le tableau de classement des fonctions permettant de fixer la rémunération de chaque membre du personnel en conformité de
+l’échelle des traitements.
+2 Dans ce classement il doit être tenu compte du rang hiérarchique et des caractéristiques de chaque fonction en prenant en considération notamment l’étendue qualitative et
+quantitative des attributions dévolues et des obligations à assumer, les connaissances professionnelles et aptitudes requises, l’autonomie et les responsabilités, les exigences,
+inconvénients, difficultés et dangers que comporte l’exercice de la fonction.
+3 Les règlements et tableaux de classement des fonctions, établis et tenus à jour par d’autres autorités ou organes de nomination dans le cadre de leurs compétences respectives, sont
+soumis à l’approbation du Conseil d’Etat.
+Art. 5 (7) Acte d’engagement ou de nomination
+L’autorité ou l’organe de nomination fixe la rémunération des membres du personnel dans un acte d’engagement ou de nomination, en application de l’échelle des traitements, du
+tableau de classement des fonctions et des principes posés à l’article 11.
+Art. 6 (2) Autorité ou organe d’engagement ou de nomination
+L’autorité d’engagement et de nomination est le Conseil d’Etat et, pour les établissements hospitaliers, la commission administrative de l’établissement.
 Art. 7 (2) Temps partiel
-1 Les membres du personnel qui ne doivent qu'une partie de leur temps à leur fonction ou qui sont autorisés à exercer d'autres activités pendant la durée de l'horaire officiel de travail
-ne reçoivent qu'une fraction du traitement annuel auquel ils auraient droit s'ils étaient soumis à l'horaire complet.
-2 L'autorité ou l'organe d'engagement ou de nomination détermine cette fraction dans chaque cas.
+1 Les membres du personnel qui ne doivent qu’une partie de leur temps à leur fonction ou qui sont autorisés à exercer d’autres activités pendant la durée de l’horaire officiel de travail
+ne reçoivent qu’une fraction du traitement annuel auquel ils auraient droit s’ils étaient soumis à l’horaire complet.
+2 L’autorité ou l’organe d’engagement ou de nomination détermine cette fraction dans chaque cas.
 Art. 8 (2) Prestations en nature
 1 Les traitements annuels prévus par la présente loi comprennent les prestations en nature.
-2 L'autorité ou l'organe de nomination ou d'engagement fixe le montant de la déduction à opérer sur le montant nominal du traitement des membres du personnel qui reçoivent de telles
+2 L’autorité ou l’organe de nomination ou d’engagement fixe le montant de la déduction à opérer sur le montant nominal du traitement des membres du personnel qui reçoivent de telles
 prestations, compte tenu de la valeur de celles-ci.
 Art. 9 (2) Cumul de fonctions
-1 Lorsqu'un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d'entente entre les autorités ou organes d'engagement ou de
+1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de
 nomination intéressés.
 Rémunérations complémentaires
 
 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels
-ou d'indemnités quelconques, sans que ceux-ci soient fixés par l'autorité ou l'organe de nomination ou d'engagement.
-3 Dans la mesure du possible, les rémunérations complémentaires doivent être prévues au budget et, en tout cas, figurer au compte rendu financier de l'exercice écoulé.
+ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
+3 Dans la mesure du possible, les rémunérations complémentaires doivent être prévues au budget et, en tout cas, figurer au compte rendu financier de l’exercice écoulé.
 Art. 10(2) Droit au traitement
-1 Le droit au traitement prend naissance le jour de l'entrée en fonctions et s'éteint le jour de la cessation des rapports de service.
+1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé par mensualités égales.
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
-2 L'autorité ou l'organe d'engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l'âge de la
-personne candidate, des années consacrées à l'éducation des enfants, de l'absence de qualifications professionnelles requises ou, à l'inverse, de l'expérience professionnelle
-antérieure à l'engagement.(19)
-3 A l'échéance de la période probatoire et s'il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l'absence de qualification
+2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
+personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
+antérieure à l’engagement. (19)
+3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
 Art. 12(2) Augmentations annuelles
-1 Au début de chaque année civile et après 6 mois au moins d'activité dans sa fonction, le membre du personnel a droit, jusqu'au moment où le maximum de la classe dans laquelle est
-rangée sa fonction est atteint, à l'augmentation annuelle prévue par l'échelle des traitements.(7)
-2 Demeurent réservés les cas où l'autorité d'engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
+1 Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est
+rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.(7)
+2 Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
 Art. 13(2) Promotions
-1 Les promotions, soit les mutations à une nouvelle fonction de classe supérieure à celle exercée jusqu'alors se font compte tenu des exigences de la nouvelle fonction et de son rang
+1 Les promotions, soit les mutations à une nouvelle fonction de classe supérieure à celle exercée jusqu’alors se font compte tenu des exigences de la nouvelle fonction et de son rang
 hiérarchique.
-2 Le nouveau traitement est celui attribué à la nouvelle fonction en conformité des tableaux de classement des fonctions et de l'échelle des traitements.
-3 Ce traitement est fixé de façon à assurer des augmentations annuelles entières jusqu'au maximum de classe.
+2 Le nouveau traitement est celui attribué à la nouvelle fonction en conformité des tableaux de classement des fonctions et de l’échelle des traitements.
+3 Ce traitement est fixé de façon à assurer des augmentations annuelles entières jusqu’au maximum de classe.
 
 Chapitre II(15) Adaptation au coût de la vie
 Art. 14(2) Principe
-1 Le Conseil d'Etat est autorisé à adapter au coût de la vie les traitements prévus aux articles 2 et 3 selon les modalités ci-après. (15)
+1 Le Conseil d’Etat est autorisé à adapter au coût de la vie les traitements prévus aux articles 2 et 3 selon les modalités ci-après. (15)
 Indexation annuelle
 
-2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l'évolution de l'indice genevois des prix à la
-consommation, calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois de novembre de l'année en cours.(23)
+2 A cette fin, il est autorisé à modifier à la fin de chaque année, pour l'année suivante, les traitements en les adaptant proportionnellement à l’évolution de l’indice genevois des prix à la
+consommation, calculée sur la base de la différence entre l’indice du mois de novembre de l’année précédente et celui du mois de novembre de l'année en cours.(23)
 3 L'échelle prévue par la présente loi correspond à celle en vigueur dès le 1 er juillet 2002; l'indexation porte sur le traitement minimum de la classe 1, position 0; les écarts, puis les
 augmentations annuelles, sont ensuite fixés conformément à l'article 2, alinéa 2. Ces majorations ne peuvent toutefois excéder 15% du total des montants déterminés par la présente
 loi.(22)
 Allocation unique de vie chère
 
-4 Le Conseil d'Etat verse en outre, afin d'assurer la compensation intégrale du renchérissement, une allocation unique dite de vie chère, au début de chaque année, aux membres du
-personnel situés dans les classes 1 à 13 de l'échelle des traitements pour autant que leur traitement annuel maximum, pour un taux d'activité à plein temps, ne dépasse pas celui
+4 Le Conseil d’Etat verse en outre, afin d’assurer la compensation intégrale du renchérissement, une allocation unique dite de vie chère, au début de chaque année, aux membres du
+personnel situés dans les classes 1 à 13 de l’échelle des traitements pour autant que leur traitement annuel maximum, pour un taux d’activité à plein temps, ne dépasse pas celui
 alloué :
 a) aux classes 1 à 7, position 15
 b) à la classe 8,
@@ -617,19 +617,19 @@ g) à la classe 13,
 
 position 2
 
-de l'échelle des traitements à l'exclusion de toute indemnité. (15)
-5 Les membres du personnel situés dans les classes 1 à 13 de l'échelle des traitements, mais dont le traitement annuel à plein temps dépasse l'une des classes et positions définies cidessus, reçoivent une allocation unique de vie chère, au début de l'année suivant la période de calcul, plafonnée à la position maximum de leur classe fixée à l'alinéa 4.(15)
-6 L'allocation unique de vie chère correspond à la différence entre le traitement que les membres du personnel ont effectivement touché durant l'année écoulée et celui dont ils auraient
-bénéficié si les traitements avaient été adaptés chaque mois en fonction de l'évolution mensuelle de l'indice genevois des prix à la consommation, le paiement étant effectué au début
+de l’échelle des traitements à l’exclusion de toute indemnité. (15)
+5 Les membres du personnel situés dans les classes 1 à 13 de l’échelle des traitements, mais dont le traitement annuel à plein temps dépasse l’une des classes et positions définies cidessus, reçoivent une allocation unique de vie chère, au début de l’année suivant la période de calcul, plafonnée à la position maximum de leur classe fixée à l’alinéa 4.(15)
+6 L’allocation unique de vie chère correspond à la différence entre le traitement que les membres du personnel ont effectivement touché durant l’année écoulée et celui dont ils auraient
+bénéficié si les traitements avaient été adaptés chaque mois en fonction de l’évolution mensuelle de l’indice genevois des prix à la consommation, le paiement étant effectué au début
+de l’année suivante, sans intérêts.(15)
 
-de l'année suivante, sans intérêts. (15)
-7 L'allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l'administration en cours
-d'année après avoir été en fonction pendant au moins 1 an. (15)
-8 Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d'Etat ne peut pas assurer la compensation du renchérissement
+7 L’allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l’administration en cours
+d’année après avoir été en fonction pendant au moins 1 an.(15)
+8 Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d’Etat ne peut pas assurer la compensation du renchérissement
 conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises. (15)
 Art. 14A(15) Pensionnés
 1 Les pensions des membres du personnel ou leurs ayants droit sont indexées selon les mêmes règles que pour les membres du personnel en activité.
-2 L'allocation unique de vie chère n'est cependant pas soumise aux limites fixées à l'article 14, alinéa 4, mais versée intégralement à tous les pensionnés. La pension différée est
+2 L’allocation unique de vie chère n’est cependant pas soumise aux limites fixées à l’article 14, alinéa 4, mais versée intégralement à tous les pensionnés. La pension différée est
 indexée à partir du moment où elle est exigible.
 
 Titre III(2) Diverses prestations
@@ -639,7 +639,7 @@ Par diverses prestations, il faut entendre les prestations allouées aux membres
 
 Chapitre II Prime de fidélité
 Art. 16(2) Calcul de la prime
-1 Les membres du personnel reçoivent, avec leur traitement du mois de juin, une prime de fidélité calculée sur ledit traitement, à l'exclusion de toute indemnité, quelle qu'en soit la
+1 Les membres du personnel reçoivent, avec leur traitement du mois de juin, une prime de fidélité calculée sur ledit traitement, à l’exclusion de toute indemnité, quelle qu’en soit la
 nature.
 2 La prime est calculée conformément au tableau suivant : (17)
 Années de service révolues Pourcentage du traitement mensuel
@@ -647,7 +647,7 @@ au 31 décembre
 
 Pour les classes Pour les classes
 
-de l'année courante
+de l’année courante
 
 4à8
 
@@ -761,17 +761,17 @@ de l'année courante
 
 100%
 
-3 Un collaborateur situé dans les classes 4 à 8 promu en classe 9, et plus, conservera le taux de prime de sa classe précédente jusqu'au moment où le taux de la nouvelle classe le
+3 Un collaborateur situé dans les classes 4 à 8 promu en classe 9, et plus, conservera le taux de prime de sa classe précédente jusqu’au moment où le taux de la nouvelle classe le
 rejoindra. La progression reprendra ensuite son rythme normal. (13)
 Art. 17(2) Calcul des années de service
-1 Les années de service sont comptées dès le moment où les membres du personnel ont exercé une activité régulière au service de l'Etat. Toutefois, le règlement détermine comment
+1 Les années de service sont comptées dès le moment où les membres du personnel ont exercé une activité régulière au service de l’Etat. Toutefois, le règlement détermine comment
 sont comptées les années de service à temps partiel.
-2 S'il n'y a pas d'interruption entre les 2 emplois, les années passées au service de la Confédération, du canton ou d'une commune genevoise, ainsi que d'une fondation ou d'un
+2 S’il n’y a pas d’interruption entre les 2 emplois, les années passées au service de la Confédération, du canton ou d’une commune genevoise, ainsi que d’une fondation ou d’un
 établissement de droit public genevois sont prises en considération.(19)
-3 Les années consacrées exclusivement à l'éducation des enfants ne constituent pas une interruption au sens de l'alinéa 2. (19)
-4 La progression de la prime de fidélité est maintenue pour les personnes bénéficiant d'un congé parental. L'article 18 demeure réservé. (19)
+3 Les années consacrées exclusivement à l’éducation des enfants ne constituent pas une interruption au sens de l’alinéa 2. (19)
+4 La progression de la prime de fidélité est maintenue pour les personnes bénéficiant d’un congé parental. L’article 18 demeure réservé. (19)
 Art. 18(2) Montant déterminant
-Si les membres du personnel n'ont pas consacré la totalité de leur temps à leur fonction pendant les 12 mois précédant le paiement de la prime, cette dernière est calculée sur la
+Si les membres du personnel n’ont pas consacré la totalité de leur temps à leur fonction pendant les 12 mois précédant le paiement de la prime, cette dernière est calculée sur la
 moyenne des traitements versés.
 Art. 19(2) Mise à la retraite
 Les membres du personnel qui prennent leur retraite pendant le premier semestre ont droit à 50% de la prime. Si leur départ a lieu dans le second semestre, la totalité de la prime leur
@@ -780,27 +780,27 @@ est due.
 Chapitre III Autres prestations
 Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
-2 Les années de service sont comptées conformément aux dispositions de l'article 17.
-
+2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
+
 Art. 21(2) Allocation à la naissance
 Les membres du personnel reçoivent une allocation de 300 F lors de la naissance de chacun de leurs enfants, sans préjudice des prestations prévues par la loi cantonale sur les
 allocations familiales.
-Art. 22(2) Prestations aux survivants
-Lors du décès de membres du personnel, leur veuve, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale complète de famille, reçoivent une
-allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
+Art. 22(26) Prestations aux survivants
+Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale
+complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
 Art. 23(2) Traitement doublé lors de la mise à la retraite
-Lors de leur mise à la retraite, et après au moins 10 ans d'activité au sein de l'administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
+Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
 
 Chapitre IV Dispositions spéciales
 Art. 24(2) Magistrats
-1 Les articles 16 à 19 et 22 sont applicables aux magistrats du pouvoir judiciaire et au chancelier d'Etat.
-2 L'article 22 est applicable aux survivants des conseillers d'Etat.
+1 Les articles 16 à 19 et 22 sont applicables aux magistrats du pouvoir judiciaire et au chancelier d’Etat.
+2 L’article 22 est applicable aux survivants des conseillers d’Etat.
 
 Titre IV(2) Corps enseignant primaire et secondaire
 Chapitre I Dispositions générales
 Art. 25(2) Généralités
-1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l'instruction publique.
+1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique.
 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21)
 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années
 consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la
@@ -809,65 +809,27 @@ diminution du traitement initial d'une ou de plusieurs classes de traitement en 
 5 Lorsque le traitement initial se situe en dessous de la classe de fonction, le traitement de la maîtresse ou du maître est coulissé dans sa classe de fonction dès l'obtention du titre
 requis.(21)
 
-Chapitre II Fonctionnaires de l'enseignement primaire
-Art. 26(3) Corps enseignant enfantin
-Les maîtres et maîtresses des classes enfantines reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 15 pos. 1 de l'échelle
-des traitements, le traitement maximal correspondant à la classe 16 pos. 12 de l'échelle des traitements.
-Art. 27(2) Institutrices et instituteurs primaires
-Les institutrices et instituteurs primaires reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 14 pos. 2 de l'échelle des
-traitements, le traitement maximal correspondant à la classe 16 pos. 12 de l'échelle des traitements.
-Art. 28(2) Disciplines particulières
-1 Les maîtresses et maîtres de disciplines spéciales (éducation musicale, rythmique, dessin, travaux manuels et éducation physique) qui ont une activité complète reçoivent un
-traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 12 pos. 1 de l'échelle des traitements, le traitement maximal correspondant à la
-classe 14 pos. 12 de l'échelle des traitements.
-2 Les maîtresses de travaux à l'aiguille qui ont une activité complète reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 12
-pos. 0 de l'échelle des traitements, le traitement maximal correspondant à la classe 13 pos. 12 de l'échelle des traitements.
-Art. 29(2) Suppléants et remplaçants
-Un règlement du Conseil d'Etat fixe la rémunération des suppléants et remplaçants.
+Chapitre II Fonctionnaires de l’enseignement primaire
+[Art. 26, 27, 28, 29] (27)
 Art. 30(2) Indemnités de fonction
-Reçoivent une indemnité fixée par un règlement du Conseil d'Etat :
-a) les candidats aux fonctions :
-1° de maîtresse enfantine, d'institutrice ou d'instituteur primaire,
-2° de maîtres de disciplines spéciales de l'enseignement primaire ;
-b) les institutrices et instituteurs :
-1° qui sont titulaires de classe,
-2° qui enseignent dans une classe spécialisée,
-3° qui enseignent dans une classe d'application; (12)
-c) les maîtresses et maîtres de disciplines spéciales pour les heures d'enseignement qu'ils donnent dans les classes spécialisées de fin de scolarité ou lorsqu'ils assurent un
-enseignement de nature méthodologique;
+Reçoivent une indemnité fixée par un règlement du Conseil d’Etat :
+a) (27)
+b) (27)
+c) (27)
 d) les maîtres principaux;
-e) les maîtresses chargées en même temps d'élèves de la division enfantine et de la division primaire;
-f) les institutrices et instituteurs chargés de la direction d'une classe dans une institution spécialisée;
+e) (27)
+f) (27)
 g) les institutrices et instituteurs qui dirigent une institution spécialisée,
 ainsi que les institutrices et instituteurs chargés de toute autre activité spéciale.
 Art. 31(12)
 
-Chapitre III Fonctionnaires de l'enseignement secondaire
-Art. 32(2) Enseignement général ou technique
-Les maîtresses et maîtres chargés d'une ou plusieurs disciplines d'enseignement général ou technique, titulaires d'un grade universitaire et porteurs d'un certificat d'aptitude à
-l'enseignement secondaire, qui ont une activité complète, reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 19 pos. 1 de
-l'échelle des traitements, le traitement maximal correspondant à la classe 20 pos. 12 de l'échelle des traitements.
-Art. 33(2) Enseignement technique spécialisé
-Les maîtres chargés d'enseignements techniques spécialisés, titulaires d'un diplôme d'école supérieure technique et porteurs d'un certificat d'aptitude à l'enseignement secondaire, qui
-ont une activité complète, reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à la classe 19 pos. 1 de l'échelle des traitements, le
-traitement maximal correspondant à la classe 20 pos. 12 de l'échelle des traitements.
-Art. 34(2) Disciplines particulières
-1 Les maîtresses et maîtres de disciplines spéciales, qui ont une activité complète, reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant
-à la classe 15 pos. 1 de l'échelle des traitements, le traitement maximal correspondant à la classe 16 pos. 12 de l'échelle des traitements.
-2 Les maîtresses et maîtres d'éducation physique, qui ont une activité complète, reçoivent un traitement fixé chaque année par le Conseil d'Etat, le traitement minimal correspondant à
-la classe 17 pos. 0 de l'échelle des traitements, le traitement maximal correspondant à la classe 17 pos. 12 de l'échelle des traitements.
-Art. 35(2) Maîtres d'ateliers ou de métiers et chefs de culture
-1 Les maîtresses et maîtres d'ateliers et de métiers ainsi que les chefs de culture de l'école d'horticulture, qui ont une activité complète, reçoivent un traitement fixé chaque année par le
-Conseil d'Etat, le traitement minimal correspondant à la classe 18 pos. 0 de l'échelle des traitements, le traitement maximal correspondant à la classe 19 pos. 12 de l'échelle des
-traitements.
-
-Art. 36(2) Suppléants et remplaçants
-Un règlement du Conseil d'Etat fixe la rémunération des suppléants et remplaçants.
+Chapitre III Fonctionnaires de l’enseignement secondaire
+[Art. 32, 33, 34, 35, 36] (27)
 Art. 37(2) Indemnités de fonction
-Reçoivent une indemnité fixée par un règlement du Conseil d'Etat :
-a) les maîtresses et maîtres chargés d'une maîtrise de classe;
-b) les maîtres principaux chargés d'un groupe de classes;
-c) les doyens des écoles ou sections d'école,
+Reçoivent une indemnité fixée par un règlement du Conseil d’Etat :
+a) les maîtresses et maîtres chargés d’une maîtrise de classe;
+b) les maîtres principaux chargés d’un groupe de classes;
+c) les doyens des écoles ou sections d’école,
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
 
 Titre V(2) Corps enseignant universitaire
@@ -880,29 +842,30 @@ Postes partiels
 2 Les traitements des postes partiels sont proportionnels à ceux des postes à plein temps.
 Traitement initial
 
-3 L'autorité de nomination peut ajouter au traitement initial une ou plusieurs annuités pour tenir compte de l'activité de l'intéressé, antérieure à son engagement par l'Etat, dans une
+3 L’autorité de nomination peut ajouter au traitement initial une ou plusieurs annuités pour tenir compte de l’activité de l’intéressé, antérieure à son engagement par l’Etat, dans une
 fonction similaire.
-Art. 39(2) Compétence du Conseil d'Etat
-1 Le Conseil d'Etat fixe les traitements des professeurs invités, des professeurs associés, des chargés de cours, des suppléants et, d'une manière générale, des enseignants payés à
-l'heure.(5)
+Art. 39(2) Compétence du Conseil d’Etat
+1 Le Conseil d’Etat fixe les traitements des professeurs invités, des professeurs associés, des chargés de cours, des suppléants et, d’une manière générale, des enseignants payés à
+l’heure.(5)
 2 De même, il fixe, en accord avec les établissements hospitaliers, les traitements des médecins qui exercent, outre leurs fonctions hospitalières, des fonctions universitaires.
-3 Le Conseil d'Etat fixe, selon l'importance des responsabilités assumées, les indemnités annuelles allouées au recteur, aux vice-recteurs, aux doyens, aux vice-doyens, aux présidents
-d'école ou de section et aux directeurs de département; aucun professeur ne peut cumuler 2 indemnités.
-4 Le Conseil d'Etat est autorisé, à titre exceptionnel, à dépasser le traitement maximum des professeurs ordinaires dans l'intérêt de l'enseignement et de la recherche, sur préavis du
-collège des recteurs et doyens, pour s'assurer ou pour conserver la collaboration d'un professeur éminent.(11)
+3 Le Conseil d’Etat fixe, selon l’importance des responsabilités assumées, les indemnités annuelles allouées au recteur, aux vice-recteurs, aux doyens, aux vice-doyens, aux présidents
+d’école ou de section et aux directeurs de département; aucun professeur ne peut cumuler 2 indemnités.
+4 Le Conseil d’Etat est autorisé, à titre exceptionnel, à dépasser le traitement maximum des professeurs ordinaires dans l’intérêt de l’enseignement et de la recherche, sur préavis du
+collège des recteurs et doyens, pour s’assurer ou pour conserver la collaboration d’un professeur éminent.(11)
 5 Les indemnités prévues aux alinéas 3 et 4 ne peuvent excéder 25% du traitement de la classe 30, position 15. (25)
 
 Chapitre II Corps professoral
 Art. 40(25) Traitements
 Les traitements des membres du corps professoral sont fixés selon les dispositions suivantes :
 Classe Position
+
 a) professeurs ordinaires
 
 30
 
 0 à 15
 
-b) professeurs d'école
+b) professeurs d’école
 
 27
 
@@ -926,11 +889,11 @@ e) professeurs assistants avec prétitularisation conditionnelle
 
 0 à 15
 
-Chapitre III Corps des collaborateurs de l'enseignement et de la recherche
+Chapitre III Corps des collaborateurs de l’enseignement et de la recherche
 Art. 41(5) Traitements
-1 Les traitements des membres du corps des collaborateurs de l'enseignement et de la recherche sont fixés selon les dispositions suivantes :
+1 Les traitements des membres du corps des collaborateurs de l’enseignement et de la recherche sont fixés selon les dispositions suivantes :
 Classe Position
-a) maîtres d'enseignement et de recherche
+a) maîtres d’enseignement et de recherche
 
 23
 
@@ -942,7 +905,7 @@ b) chefs de clinique scientifiques
 
 0 à 12
 
-c) chargés d'enseignement
+c) chargés d’enseignement
 
 20
 
@@ -960,13 +923,13 @@ e) conseillers aux études
 
 0 à 12
 
-f) assistants médecins en médecine clinique et de l'institut universitaire de médecine légale
+f) assistants médecins en médecine clinique et de l’institut universitaire de médecine légale
 
 16
 
 0 à 10 (8)
 
-g) assistants médecins de la section de médecine fondamentale et de l'institut de médecine sociale et préventive
+g) assistants médecins de la section de médecine fondamentale et de l’institut de médecine sociale et préventive
 
 15
 
@@ -984,24 +947,23 @@ h) assistants médecins dentistes de la section de médecine dentaire
 
 i) assistants
 
-2 Le Conseil d'Etat fixe les traitements des différentes catégories d'assistants en tenant compte des grades qu'ils ont obtenus et de la durée des études.
+2 Le Conseil d’Etat fixe les traitements des différentes catégories d’assistants en tenant compte des grades qu’ils ont obtenus et de la durée des études.
 
 Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
-Art. 43(2) Règlements d'application
-Le Conseil d'Etat prend, par voie de règlements, les dispositions d'exécution de la présente loi.
+Art. 43(2) Règlements d’application
+Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 Art. 44(2) Clause abrogatoire
-1 La loi accordant diverses prestations aux magistrats, au personnel de l'Etat, ainsi qu'au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
-2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l'Etat, ainsi qu'au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
-3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l'Etat, ainsi qu'au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
-4 Les articles 44 à 50, 56 et 57 de la loi sur l'université, du 26 mai 1975, sont abrogés.
-
+1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
+2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
+3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
+4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1975, sont abrogés.
 Art. 45(18) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
 Art. 46(18)
-Art. 47(5) Dispositions transitoires propres au corps enseignant de l'université
-Les traitements des membres du corps enseignant exerçant, à titre transitoire, une fonction abolie par la révision partielle de la loi sur l'université, du 8 octobre 1981, sont fixés selon les
-dispositions prévues par l'ancien droit :
+Art. 47(5) Dispositions transitoires propres au corps enseignant de l’université
+Les traitements des membres du corps enseignant exerçant, à titre transitoire, une fonction abolie par la révision partielle de la loi sur l’université, du 8 octobre 1981, sont fixés selon les
+dispositions prévues par l’ancien droit :
 Classe Position
 a) professeurs assistants
 
@@ -1093,12 +1055,17 @@ des établissements hospitaliers
 26.06.2004
 27.08.2004
 23.03.2007
+24.01.2008
+14.03.2008
 
 01.01.2003
 12.07.2003
 24.08.2004
 01.01.2005
 22.05.2007
+01.07.2008
+01.09.2007
+15.05.2008
 
 Modifications :
 
@@ -1134,15 +1101,18 @@ n.t. : chap. II du titre II, 14/1-3
 17. n.t. : 2/3, 16/2
 18. n.t. : 2/3, 45; a. : 42, 46
 19. n. : 17/3-4; n.t. : 11/2, 17/2
-20. n. : (d. : 1/2
-21. n. : 25/5; n.t. : 25/2-4
-22. n.t. : 2/1, 14/3
-23. n.t. : 14/2
-24. n.t. : 1
-25. n.t. : 38/1, 39/5, 40
 
 26-37) 16-24,
 
 14/3)
 
+20. n. : (d. : 1/2
 1/3) 1/2
+21. n. : 25/5; n.t. : 25/2-4
+22. n.t. : 2/1, 14/3
+23. n.t. : 14/2
+24. n.t. : 1
+25. n.t. : 38/1, 39/5, 40
+26. n.t. : 22
+27. a. : 26, 27, 28, 29, 30/b, 30/c, 30/f;
+a. : 30/a, 30/e, 32, 33, 34, 35, 36
