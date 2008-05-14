@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080101-de-pdf-a.pdf"
+version: "2008-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2008)
+vom 14. Juni 2002 (Stand am 15. Mai 2008)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
 (FMG)
-und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 20a und
-31 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),3
+und auf die Artikel 3 Absätze 1 und 2, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 20a, 21
+Absatz 4bis und 31 Absatz 1 der Verordnung vom 14. Juni 20022 über Fernmeldeanlagen (FAV),3 4
 verordnet:
 Art. 1
 
@@ -37,7 +37,7 @@ aufgeführt.
 
 3 Die Vorschriften betreffend die Lage der vorgeschriebenen Schnittstellen sind in
 
-Anhang 1 der Verordnung des BAKOM vom 9. Dezember 19974 über Fernmeldedienste und Adressierungselemente aufgeführt.
+Anhang 1 der Verordnung des BAKOM vom 9. Dezember 19975 über Fernmeldedienste und Adressierungselemente aufgeführt.
 Art. 2
 
 Notifikation der Funkanlagen
@@ -45,13 +45,38 @@ Notifikation der Funkanlagen
 1 Notifiziert eine Person eine Funkanlage nach Artikel 9 FAV, so gilt die Notifika-
 
 tion für alle Anlagen, die mit der notifizierten Anlage identisch sind, unabhängig
-von der notifizierenden Person.5
-2 Die Notifikation verleiht der notifizierenden Person kein ausschliessliches Recht.6
+von der notifizierenden Person.6
+2 Die Notifikation verleiht der notifizierenden Person kein ausschliessliches Recht.7
 3 Sie enthält insbesondere folgende Informationen:
 
 a.
 
 Name und Adresse der notifizierenden Person;
+
+AS 2002 2111
+1
+SR 784.10
+2
+SR 784.101.2
+3
+Fassung des zweiten Lemma gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS
+2008 1907).
+4
+Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+5
+SR 784.101.113
+6
+Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+7
+Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+
+1
+
+784.101.21
+
+Fernmeldeverkehr
 
 b.
 
@@ -61,28 +86,7 @@ c.
 
 zur Identifikation der Anlage notwendige Angaben;
 
-AS 2002 2111
-1
-SR 784.10
-2
-SR 784.101.2
-3
-Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
-4
-SR 784.101.113
-5
-Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-6
-Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-
-1
-
-784.101.21
 d.
-
-Fernmeldeverkehr
 
 gegebenenfalls Identifikationsnummer der für die Konformitätsbewertung
 zuständigen Stelle (Art. 21 Abs. 2 FAV);
@@ -120,7 +124,7 @@ l.
 
 Tastverhältnis (duty cycle);
 
-m. Antennentyp.7
+m. Antennentyp.8
 4 Sofern das Bundesamt für Kommunikation (Bundesamt) nicht über die angewand-
 
 ten Vorschriften, technischen Normen oder anderen Spezifikationen verfügt, hat die
@@ -142,27 +146,42 @@ Verwendung versehen sein.
 2 Die Informationen, mit denen die Funkanlagen versehen sind, müssen ausserdem
 
 angeben:
-a.8 mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
-werden darf, ausser wenn die Anlage international harmonisierte Frequenzen
-nutzt und das Betreiben weder Einschränkungen noch einer Konzessionsoder Bewilligungspflicht unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, welche nicht mit dieser
-Information versehen werden müssen, und erstellt dafür eine Liste;
-b.
 
-7
 8
 
 2
 
-in der Gebrauchsanweisung, auf der Verpackung oder auf der Anlage, dass
-das Betreiben der Anlage gegebenenfalls Einschränkungen, einer Konzession oder einer Bewilligung unterliegt.
+a.
+
+mindestens auf der Verpackung:
+1. dass die Anlage in der Schweiz betrieben werden darf,
+2. das Konformitätskennzeichen, gegebenenfalls die Identifikationsnummer und die Identifikation der Anlagenklasse;
+
+b.
+
+gegebenenfalls in der Gebrauchsanweisung, auf der Verpackung oder auf
+der Anlage einen Hinweis, dass das Betreiben der Anlage verboten ist oder
+Einschränkungen, einer Konzession oder einer Bewilligung unterliegt.9
 
 Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 7081).
-Fassung gemäss Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490).
 
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
+
+2bis Absatz 2 Buchstabe a Ziffer 1 findet keine Anwendung, wenn:
+
+a.
+
+die Anlage international harmonisierte Frequenzen nutzt und das Betreiben
+weder Einschränkungen noch einer Konzessions- oder Bewilligungspflicht
+unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, die nicht mit dieser Information versehen werden
+müssen, und führt eine Liste dieser Anlagen;
+
+b.
+
+die Anlage nicht in der Schweiz betrieben werden darf.10
 
 3 Die
 
@@ -176,7 +195,21 @@ sein.
 5 Sie müssen mindestens in der Amtssprache des Orts abgefasst sein, in dem die
 
 Fernmeldeanlagen angeboten oder in Verkehr gebracht werden. In zweisprachigen
-Orten müssen sie in beiden Amtssprachen abgefasst sein.9
+Orten müssen sie in beiden Amtssprachen abgefasst sein.11
+Art. 3a12
+
+Konformitätskennzeichen
+
+Als Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e FAV zulässig
+ist:
+a.
+
+das in Anhang 4 Ziffer 1 festgelegte schweizerische Konformitätskennzeichen; oder
+
+b.
+
+ein in Anhang 4 Ziffer 2 aufgeführtes ausländisches Konformitätskennzeichen.
+
 Art. 4
 
 Identifikationsnummer
@@ -201,8 +234,22 @@ SAS-aaaa X
 2 In den in Absatz 1 aufgeführten Darstellungen haben die Ziffern und Buchstaben
 
 folgende Bedeutung:
-
 9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+
+3
+
+784.101.21
+
+Fernmeldeverkehr
 
 a.
 
@@ -217,15 +264,7 @@ Geräteprüfungen,
 2. IV im Falle des Verfahrens Konstruktionsunterlagen,
 3. V im Falle des Verfahrens umfassende Qualitätssicherung.
 
-Fasssung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-
-3
-
-784.101.21
-Art. 5
-
-Fernmeldeverkehr
+Art. 513
 
 Identifikation der Anlagenklassen
 
@@ -235,10 +274,10 @@ Geräte-/Anlagenkategorie
 
 Identifikation
 
-Funkanlagen, deren Betreiben einer
+Funkanlagen, deren Betreiben verboten ist oder einer
 Einschränkung, Konzession oder Bewilligung
-unterliegt.
-Andere Anlagen
+unterliegt:
+Andere Anlagen:
 Art. 6
 
 Keine
@@ -254,7 +293,7 @@ ausserordentlichen Lagen handelnde Organisationen (Art. 31 Abs. 5 FMG) abgegeben
 nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
-Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 199710 über Frequenzmanagement
+Inhaberinnen und Inhaber einer Amateurfunkkonzession im Sinne von Artikel 23 der Verordnung vom 6. Oktober 199714 über Frequenzmanagement
 und Funkkonzessionen gegen Quittung und Vorweisung dieser Konzession;
 
 b.
@@ -269,33 +308,30 @@ wenn die Anlagen per Post zugestellt werden.
 4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
 
 die Quittung zwei Jahre aufbewahren.
+
+13
+14
+
+4
+
+Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+SR 784.102.1
+
+Fernmeldeanlagen - V des BAKOM
+
+784.101.21
+
 5 Wer Anlagen nach Artikel 6 Absatz 4 FAV abgibt, muss die Belege zur Inver-
 
-kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.11
-Art. 6a12
+kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.15
+Art. 6a16
 
 Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
 
 Gebrauchte Fernmeldeanlagen, für welche die anwendbaren technischen Normen
 wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre
 Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
-
-10
-11
-12
-
-4
-
-SR 784.102.1
-Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
-gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
-Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
-
-Fernmeldeanlagen - V des BAKOM
-
 Art. 7
-
-784.101.21
 
 Regelung bei Änderung der technischen Normen
 
@@ -325,25 +361,44 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199713
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199717
 über Fernmeldeanlagen wird aufgehoben.
+Art. 9a18
+
+Übergangsbestimmung zur Änderung vom 28. April 2008
+
+Fernmeldeanlagen, deren Verpackung kein Konformitätskennzeichen, gegebenenfalls keine Identifikationsnummer und keine Identifikation der Anlageklasse (Art. 3
+Abs. 2 Bst. a Ziff. 2) tragen, können noch bis 30. April 2009 angeboten und in
+Verkehr gebracht werden.
+
+15
+16
+17
+18
+
+Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
+gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+[AS 1998 485, 2000 1077 3017, 2001 968 2881]
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+
+5
+
+784.101.21
 Art. 10
+
+Fernmeldeverkehr
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-13
+6
 
-[AS 1998 485, 2000 1077 3017, 2001 968 2881]
-
-5
+Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-
-Fernmeldeverkehr
-
-Anhang 114
+Anhang 119
 (Art. 1 Abs. 1)
 
 Im Sinne von Artikel 7 Absatz 4 FAV
@@ -365,10 +420,10 @@ betreffend die Funkanlagen, die der regionalen
 Vereinbarung über den Binnenschifffahrtsfunk
 unterliegen.
 Technische und administrative Anforderungen
-betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen15
+betreffend die Seefunkanlagen, die für die Ausrüstung von nicht dem SOLAS-Übereinkommen20
 unterliegenden Seeschiffen zwecks Teilnahme am
 weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG16 des Rates über Schiffsausrüstung
+(GMDSS) bestimmt sind und nicht unter die Richtlinie 96/98/EG21 des Rates über Schiffsausrüstung
 fallen.
 Technische und administrative Anforderungen
 betreffend Lawinenverschüttetensuchgeräte mit
@@ -394,12 +449,10 @@ Ed. 2
 
 PTA 05
 
-14
+19
 
-15
-16
-
-6
+20
+21
 
 Funkanlagen für die Hochseeschifffahrt/Art. 7 Abs. 4
 Bst. e FAV
@@ -420,10 +473,13 @@ SR 0.747.363.33
 Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
-Fernmeldeanlagen - V des BAKOM
+7
 
 784.101.21
-Anhang 217
+
+Fernmeldeverkehr
+
+Anhang 222
 (Art. 1 Abs. 2)
 
 Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
@@ -462,10 +518,15 @@ RIR1005
 RIR1006
 RIR1007
 RIR1008
+RIR1009
+RIR1010
+RIR1011
+RIR1012
+RIR1013
 
 Technische Schnittstellenanforderungen: Basisdokument
-Bodenfunkstellen des Flugfunkdienstes
-Funkanlagen des Flugnavigationsdienstes
+Flugfunk
+Flugnavigation
 Überwachungssysteme Luftverkehr
 Terrestrische Rundfunksender
 Zusatzanlagen für Rundfunksender (ENG/OB und SAP/SAB)
@@ -482,109 +543,95 @@ Maritime Navigation
 Wettersonden
 Wetterradar
 Wind-Profiler
-Terrestrische stationäre Satellitenfunkanlagen
-Terrestrische bewegliche Satellitenfunkanlagen
-Alarmanlagen (SRD)
-Eisenbahnanwendungen (SRD)
-Lawinenverschütteten-Suchgeräte (SRD)
-Bewegungsmelder (SRD)
-Induktive Anwendungen (SRD)
-Medizinal-Implantate (SRD)
-Modell-Fernsteuerungen (SRD)
+Terrestrische stationäre Satellitenfunkanlagen (FSS)
+Terrestrische bewegliche Satellitenfunkanlagen (MSS)
+Alarmanlagen
+Eisenbahnanwendungen
+Suchen, Verfolgen und Erfassen von Daten
+Funkortung
+Induktive Anwendungen
+Drahtlose Anwendungen im Gesundheitswesen
+Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
+Drahtlose Mikrofonanlagen
+Breitband-Datenübertragungssysteme
+Hochfrequenz-Identifikationsanlagen (RFID)
+Strassentransport- und Verkehrstelematik
+Drahtlose Audioanlagen
 
-2
-2
-2
-2
-4
-4
-3
-7
-3
-
-17
-
-2
-4
 3
 3
-2
-2
 3
+3
+5
+5
 4
+8
 4
+2
 3
 2
 5
 4
+4
 3
+2
+3
+2
+4
 5
-
-Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
-gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
-V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
-19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
-(AS 2005 4627), vom 21. Nov. 2005 (AS 2005 5139), vom 3. Juli 2006 (AS 2006 2915),
-vom 15. Nov. 2006 (AS 2006 4665), vom 2. Mai 2007 (AS 2007 2263), vom 17. Sept.
-2007 (AS 2007 4427) und Ziff. II der V des BAKOM vom 30. Nov. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 7081).
-
+5
+4
+3
+6
+5
+4
+2
+6
+7
+4
+6
+4
 7
 
-784.101.21
+22
 
-Fernmeldeverkehr
+8
+
+Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+
+Fernmeldeanlagen - V des BAKOM
 
 Nr.
 
 Titel der technischen Anforderung
 
-Ausgabe
-
-RIR1009
-RIR1010
-RIR1011
-RIR1012
-RIR1013
-RIR1021
-
-Drahtlose Mikrofonanlagen (SRD)
-Drahtlose lokale Netze (SRD)
-Hochfrequenz-Identifikationsanlagen (SRD)
-Strassentransport- und Verkehrstelematik (SRD)
-Drahtlose Audioanlagen (SRD)
-Fernsteuerung, Fernmessung und Datenübertragung mit höheren
+RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
 Leistungen
-Biotelemetrie-Anwendungen (SRD)
-Ultra-Breitband-Anwendungen (UWB)
-Amateurfunkanlagen
-CB-Funkanlagen
-Funkortung (zivil)
-
-6
-3
-5
-3
-6
-
-RIR1022
-RIR1023
-RIR1101
-RIR1102
-RIR1108
-
-8
-
-3
-
-4
+RIR1022 Biotelemetrie-Anwendungen
+RIR1023 Ultra-Breitband-Anwendungen (UWB)
+RIR1101 Amateurfunkanlagen
+RIR1102 CB-Funkanlagen
+RIR1108 Funkortung (zivil)
 
 784.101.21
 
-Fernmeldeanlagen - V des BAKOM
+Ausgabe
 
-Anhang 318
+4
+2
+2
+5
+2
+2
+
+9
+
+784.101.21
+
+Fernmeldeverkehr
+
+Anhang 323
 (Art. 6a)
 
 Inbetriebnahme und Betreiben von gebrauchten
@@ -599,14 +646,49 @@ Unter Vorbehalt einer entsprechenden
 Konzession ist das Betreiben spätestens
 am 31. Dezember 2007 einzustellen.
 
-18
+23
+
+10
 
 Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 
-9
+Fernmeldeanlagen - V des BAKOM
+
+784.101.21
+Anhang 424
+(Art. 3a)
+
+Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
+FAV
+1
+
+Schweizerisches Konformitätskennzeichen
+
+Für die Angabe des schweizerischen Konformitätskennzeichens gilt folgende Darstellung:
+
+TD
+Das Kennzeichen muss eine Mindesthöhe von 5 mm aufweisen. Es muss in jeder
+Grösse die abgebildeten Proportionen beibehalten.
+
+2
+
+Ausländische Konformitätskennzeichen
+
+Das folgende Konformitätskennzeichen wird in Anhang VII der Richtlinie 99/5/EG
+des Europäischen Parlaments und des Rates vom 9. März 199925 über Funkanlagen
+und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer
+Konformität festgelegt. Die Abbildung dient nur der Information.
+
+24
+25
+
+Eingefügt durch Ziff. II Abs. 2 der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+ABl. L 91 vom 7.4.1999, S. 27. Der Text der Richtlinie kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
+
+11
 
 784.101.21
 
-10
+12
 
 Fernmeldeverkehr
