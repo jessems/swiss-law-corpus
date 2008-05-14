@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2008-01-20"
-source: "https://www.lexfind.ch/tolv/53663/de"
+version: "2008-05-15"
+source: "https://www.lexfind.ch/tolv/53668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ und des kantonalen Gesetzes über die Berufsbildung und die Weiterbildung vom 12
 
 2 Die Dienststelle Berufs- und Weiterbildung ist die zuständige Dienststelle gemäss § 38 des Gesetzes über
 
-die Berufsbildung und die Weiterbildung 3 . 3a
+die Berufsbildung und die Weiterbildung 3 . 4
 §2
 
 Berufsbildungspartner
@@ -71,7 +71,7 @@ Zulassung zur Berufslehre
 
 Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und
 die Anforderungen an den gewählten Beruf erfüllt. Über Ausnahmen entscheidet die Dienststelle Berufs- und
-Weiterbildung 3b .
+Weiterbildung 5 .
 §5
 
 Lehrvertrag
@@ -336,7 +336,7 @@ Koordinationsorgan
 
 und Weiterbildung sowie die Leitung der Brückenangebote, die den Vorsitz hat, bilden das
 Koordinationsorgan für die Brückenangebote. Kantonale Vertretungen der Bereiche Wirtschaft und Arbeit
-sowie Soziales können beigezogen werden. Sie wirken beratend mit. 3c
+sowie Soziales können beigezogen werden. Sie wirken beratend mit. 6
 
 2 Das Koordinationsorgan nimmt insbesondere folgende Aufgaben wahr:
 
@@ -359,12 +359,46 @@ Kantonale Schulen
 2 Er führt als schulisch organisierte Grundbildung die Fachklasse Grafik sowie einen gestalterischen Vorkurs
 
 in Luzern.
+§ 22a 7
+
+Leistungs- und Verhaltensbeurteilung
+
+1 Die Leistungen der Lernenden werden beurteilt und am Ende jedes Semesters in einem Zeugnis
+
+festgehalten. Das Zeugnis enthält ausserdem die Beurteilung des Arbeitsverhaltens und des Verhaltens in der
+Gemeinschaft, die Zahl der Absenzen sowie allfällige Bemerkungen der Klassenlehrperson.
+
+2 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten
+
+auszudrücken:
+6 = sehr gut
+5 = gut
+4 =
+genügend
+
+3 = ungenügend
+2 = schwach
+1 = sehr schwach
+
+3 Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+
+I = gut
+II = mangelhaft
+III = ungenügend
+
+4 Das Zeugnis wird gestützt auf die Noten und die Rückmeldungen der Fachlehrpersonen durch die
+
+Klassenlehrperson ausgestellt.
+
+5 Der Lehrbetrieb erhält eine Zeugniskopie.
+
 § 23
 
 Interkantonale Fachkurse
 
 Der Kanton nimmt die Aufsicht über die interkantonalen Fachkurse wahr, die auf seinem Gebiet
 durchgeführt werden. Er tut dies in gleichem Masse wie bei den übrigen Berufsfachschulen.
+
 § 24
 
 Ausserkantonaler Schulbesuch
@@ -377,7 +411,7 @@ c. Berufsmittelschulen
 § 25
 1 Für die Berufsmittelschulen gilt das Reglement über die Berufsmaturität im Kanton Luzern vom 19.
 
-Februar 1997 4 .
+Februar 1997 8 .
 
 2 Für die Vorbereitung, Durchführung und Überwachung der Berufsmaturität und der Fachmaturität sowie
 
@@ -393,7 +427,7 @@ entscheidet. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die 
 Die Vertretung der Dienststelle Berufs- und Weiterbildung gehört dem Ausschuss an.
 
 d. Fachmittelschulen
-§ 26 4a
+§ 26 9
 
 Schulorte
 
@@ -405,13 +439,13 @@ Rechtsverweis
 
 1 Für die Fachmittelschulen gilt das Reglement über die Aufnahme, die Promotion und die
 
-Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 5 . Führt der
+Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 10 . Führt der
 Besuch der Schule zu einem Berufsabschluss im Sinn des Berufsbildungsgesetzes, finden zusätzlich die
 Vorschriften über die berufliche Grundbildung sinngemäss Anwendung.
 
 2 Für die Wirtschaftsmittelschulen gilt das Reglement über die Aufnahme, die Promotion und die
 
-Diplomprüfungen an den Wirtschaftsmittelschulen des Kantons Luzern vom 3. Juli 2007 6 . 6a
+Diplomprüfungen an den Wirtschaftsmittelschulen des Kantons Luzern vom 3. Juli 2007 11 . 12
 § 28
 
 Praktikum
@@ -504,7 +538,6 @@ Prüfungen
 2 Gegen Lernende, die gegen Prüfungsregeln oder Anordnungen von Prüfenden verstossen, können
 
 Disziplinarmassnahmen verfügt werden.
-
 § 35
 
 Urlaub und Dispensation
@@ -540,7 +573,7 @@ verantwortlich.
 
 Schulleitung zur Verhinderung oder Ahndung von Straftaten nach Rücksprache mit dem kantonalen
 Datenschutzbeauftragten und im Einverständnis mit der Leitung der Dienststelle Berufs- und Weiterbildung
-Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen. 6b
+Videoanlagen zur Überwachung von Teilen der Schulanlage anbringen. 13
 
 3 Bei der Durchführung der Videoüberwachung sind die Empfehlungen des kantonalen
 
@@ -626,7 +659,7 @@ zusammenhängt.
 
 § 42
 Die Inanspruchnahme der schulpsychologischen Dienste richtet sich nach der Verordnung über die
-Schuldienste vom 21. Dezember 1999 7 .
+Schuldienste vom 21. Dezember 1999 14 .
 
 8. Disziplinarordnung
 
@@ -695,8 +728,7 @@ Disziplinarkompetenzen
 
 2 Der Schulleitung stehen alle Disziplinarkompetenzen zu.
 
-III. Ausbildung der Berufsbildnerinnen
-und Berufsbildner
+III. Ausbildung der Berufsbildnerinnen und Berufsbildner
 § 46
 
 Kurse für Berufsbildnerinnen und Berufsbildner
@@ -774,10 +806,10 @@ Kantonales Angebot
 
 a. Höhere Fachschule für Tourismus, eingegliedert in die Hochschule für Wirtschaft Luzern, geregelt in der
 Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern vom 17.
-September 2002 8 ,
+September 2002 15 ,
 b. Höhere Fachschule Gesundheit Zentralschweiz Luzern, eingegliedert in das Ausbildungszentrum für
 Gesundheitsberufe Luzern, geregelt in der Verordnung für das Ausbildungszentrum für Gesundheitsberufe
-des Kantons Luzern vom 5. Dezember 2000 9 .
+des Kantons Luzern vom 5. Dezember 2000 16 .
 
 2 Der Kanton kann private Träger mit der Führung einer höheren Fachschule beauftragen.
 
@@ -859,6 +891,7 @@ c. Stellungnahme zu Gesuchen um Anrechnung von Lernleistungen und Gleichwertigke
 zuhanden der Dienststelle Berufs- und Weiterbildung,
 d. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und
 Weiterbildung,
+
 e.
 
 Validierung von Prüfungsaufgaben.
@@ -919,6 +952,7 @@ behandelt Einsprachen,
 d. genehmigt jährlich das Prüfungsprogramm,
 e. stellt Antrag für die Ernennung von Expertinnen und Experten und sorgt für deren Ausbildung und
 Instruktion,
+
 f.
 
 erfüllt weitere ihm übertragene Aufgaben.
@@ -929,7 +963,7 @@ Dienststelle Berufs- und Weiterbildung
 
 1 Die Dienststelle Berufs- und Weiterbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie
 
-die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Es vertritt
+die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Sie vertritt
 den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und den andern Kantonen.
 
 2 Der Vorsteher oder die Vorsteherin der Dienststelle Berufs- und Weiterbildung unterzeichnet mit dem
@@ -1062,7 +1096,6 @@ Stufen zusammen.
 5 Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie anderen
 
 Institutionen im Bereich der beruflichen Integration ab.
-
 § 71
 
 Angebot
@@ -1080,7 +1113,7 @@ Stellen zusammen.
 2 Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse
 
 an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über
-den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 10 .
+den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 17 .
 § 73
 
 Kosten
@@ -1091,7 +1124,7 @@ Bildungseinrichtungen und alle Angebote für Jugendliche sind kostenlos.
 
 2 Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die vom Regierungsrat
 
-festgelegten Gebühren 11 zu entrichten.
+festgelegten Gebühren 18 zu entrichten.
 
 VIII. Private Anbieterinnen
 § 74
@@ -1105,7 +1138,7 @@ die erforderlichen Qualitätsstandards erfüllen.
 2 Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und
 
 Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
-§ 74a 11a
+§ 74a 19
 
 Zulassung zu Qualifikationsverfahren
 
@@ -1143,7 +1176,7 @@ fremdenpolizeilichen Anforderungen genügt.
 von der Dienststelle Berufs- und Weiterbildung gestützt auf die Vorgaben oder Empfehlungen des Bundes
 als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden
 Anbieterinnen sowie in anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens
-zwei Jahre auf andere Weise erbracht werden. 11b
+zwei Jahre auf andere Weise erbracht werden. 20
 
 3 Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet die Dienststelle
 
@@ -1208,6 +1241,7 @@ Betriebsbeiträge an private Berufsfachschulen
 
 Bei privaten Berufsfachschulen richtet sich die Gewährung von Betriebsbeiträgen nach der mit dem Träger
 abgeschlossenen Leistungsvereinbarung. Die vom Kanton ausgerichteten Pauschalen decken höchstens 90
+
 Prozent der Kosten. Mindestens 10 Prozent der Kosten sind vom privaten Träger zu übernehmen.
 § 81
 
@@ -1306,7 +1340,7 @@ Finanzierungsregelungen.
 
 § 87
 Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des
-Kantons Luzern 12 .
+Kantons Luzern 21 .
 
 X. Schlussbestimmungen
 § 88
@@ -1316,14 +1350,14 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 
-Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982 13 ,
+Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982 22 ,
 
-b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 14 ,
+b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983 23 ,
 c.
 
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 15 ,
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 24 ,
 
-d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 16 .
+d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994 25 .
 § 89
 
 Inkrafttreten
@@ -1340,29 +1374,30 @@ Der Staatsschreiber: Viktor Baumeler
 1 SRL Nr. 430
 2 SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 3 SRL Nr. 430
-3a Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-3b Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10), wurde in den §§ 4 –8, 10–14, 21, 25, 28, 30–32,
+4 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+5 Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10), wurde in den §§ 4 –8, 10–14, 21, 25, 28, 30–32,
 39–41, 44, 46–50, 53, 57–60, 63, 67–69, 74, 76, 77, 79, 81, 84 und 85 die Bezeichnung «Amt für Berufsbildung» durch «Dienststelle
 Berufs- und Weiterbildung» ersetzt.
-3c Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-4 SRL Nr. 444
-4a Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-5 SRL Nr. 438
-6 SRL Nr. 440
-6a Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-6b Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-7 SRL Nr. 408
-8 SRL Nr. 523
-9 SRL Nr. 807
-10 SRL Nr. 38
-11 Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung vom 22. März 2005, SRL Nr. 426.
-11a Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-11b Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
-12 SRL Nr. 544
-13 G 1982 125 (SRL Nr. 425)
-14 G 1983 175 (SRL Nr. 443)
-15 G 1998 62 (SRL Nr. 411)
-16 G 1994 69 (SRL Nr. 450)
+6 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+7 Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 175).
+8 SRL Nr. 444
+9 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+10 SRL Nr. 438
+11 SRL Nr. 440
+12 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+13 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+14 SRL Nr. 408
+15 SRL Nr. 523
+16 SRL Nr. 807
+17 SRL Nr. 38
+18 Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung vom 22. März 2005, SRL Nr. 426.
+19 Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+20 Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 10).
+21 SRL Nr. 544
+22 G 1982 125 (SRL Nr. 425)
+23 G 1983 175 (SRL Nr. 443)
+24 G 1998 62 (SRL Nr. 411)
+25 G 1994 69 (SRL Nr. 450)
 
 Tabelle der Änderungen der Verordnung zum Gesetz über die Berufsbildung und Weiterbildung
 vom 6. Juni 2006 (G 2006 116)
@@ -1396,10 +1431,22 @@ Art der
 
 G 2008 10
 
+2.
+
+Änderung
+
+6. 5. 08
+
+—
+
+G 2008 175
+
 §§ 1, 21, 26, 27, 37, 76
 § 74a
+§ 22a
 
 geändert
+eingefügt
 eingefügt
 
 1
