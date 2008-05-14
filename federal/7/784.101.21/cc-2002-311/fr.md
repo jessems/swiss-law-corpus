@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080101-fr-pdf-a.pdf"
+version: "2008-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2008)
+du 14 juin 2002 (Etat le 15 mai 2008)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
-vu les art. 3, al. 1 et 2, 7, al. 4, 9, al. 4, 11, al. 3, 20a et 31, al. 1, de l’ordonnance
-du 14 juin 2002 sur les installations de télécommunication (OIT)2,3
+vu les art. 3, al. 1 et 2, 7, al. 4, 9, al. 4, 11, al. 3, 20a, 21, al. 4bis, et 31, al. 1, de
+l’ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)2 3,4
 arrête:
 Art. 1
 
@@ -33,15 +33,15 @@ télécommunication ou catégories concernées figurent à l’annexe 1.
 3 Les prescriptions concernant l’emplacement des interfaces prescrites figurent à
 
 l’annexe 1 de l’ordonnance de l’OFCOM du 9 décembre 1997 sur les services de
-télécommunication et les ressources d’adressage4.
+télécommunication et les ressources d’adressage5.
 Art. 2
 
 Notification des installations de radiocommunication
 
 1 Lorsqu’une personne notifie une installation de radiocommunication en application
 
-de l’art. 9 OIT, la notification vaut pour toutes les installations identiques, indépendamment de l’auteur de la notification.5
-2 La notification ne confère pas de droit exclusif à son auteur.6
+de l’art. 9 OIT, la notification vaut pour toutes les installations identiques, indépendamment de l’auteur de la notification.6
+2 La notification ne confère pas de droit exclusif à son auteur.7
 3 Elle comprend notamment les informations suivantes:
 
 a.
@@ -61,23 +61,22 @@ d.
 le cas échéant, le numéro d’identification de l’organisme responsable de
 l’évaluation de la conformité (art. 21, al. 2, OIT);
 
-e.
-
-l’usage prévu de l’installation;
-
 RO 2002 2111
 1
 RS 784.10
 2
 RS 784.101.2
 3
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+Nouvelle teneur du 2e membre de phrase selon le ch. I de l'O de l'OFCOM du
+28 avril 2008 (RO 2008 1907).
 4
-RS 784.101.113
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 5
+RS 784.101.113
+6
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-6
+7
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
 
@@ -86,6 +85,10 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur
 784.101.21
 
 Télécommunications
+
+e.
+
+l’usage prévu de l’installation;
 
 f.
 
@@ -117,7 +120,7 @@ l.
 
 le rapport cyclique d’émission (duty cycle);
 
-m. le type d’antenne.7
+m. le type d’antenne.8
 4 Si l’Office fédéral de la communication (office) ne dispose pas des prescriptions,
 
 normes techniques ou autres spécifications appliquées, l’auteur de la notification est
@@ -137,38 +140,67 @@ tions sur l’usage auquel elles sont destinées.
 2 Les informations accompagnant les installations de radiocommunication doivent
 
 en outre indiquer:
-a.8 sur l’emballage au moins, que l’installation peut être exploitée en Suisse,
-sauf si l’installation concernée utilise des bandes de fréquences harmonisées
-au niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’office détermine, en tenant compte de
+a.
+
+sur l’emballage au moins:
+1. que l’installation peut être exploitée en Suisse,
+2. la marque de conformité, le cas échéant le numéro d’identification et
+l’identificateur de catégorie;
+
+b.
+
+le cas échéant, dans le mode d’emploi, sur l’emballage ou sur l’installation,
+que l’exploitation de l’installation est interdite ou soumise à des restrictions,
+à une concession ou à une autorisation.9
+
+2bis L’al. 2, let. a, ch. 1 ne s’applique pas:
+
+a.
+
+8
+9
+
+2
+
+si l’installation concernée utilise des bandes de fréquences harmonisées au
+niveau international et que son exploitation n’est soumise à aucune restriction, concession ou autorisation; l’office détermine, en tenant compte de
+
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+
+Installations de télécommunication - O de l'OFCOM
+
+784.101.21
+
 la pratique internationale, les installations de radiocommunication ne devant
 pas être accompagnées de cette information et en établit la liste;
 b.
 
-dans le mode d’emploi, sur l’emballage ou sur l’installation, que l’exploitation de l’installation est soumise, le cas échéant, à des restrictions, à concession ou à autorisation.
+si l’installation ne peut pas être exploitée en Suisse.10
 
 3 Il doit ressortir des informations accompagnant les installations terminales de télé-
 
 communication à quelles interfaces des réseaux de télécommunication elles peuvent
 être raccordées.
 4 Les informations mentionnées aux al. 1, 2 et 3 doivent être mises en évidence.
-
-7
-8
-
-2
-
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
-
-784.101.21
-
-Installations de télécommunication - O de l'OFCOM
-
 5 Elles doivent être rédigées dans la langue officielle du lieu où l’installation est
 
 offerte et mise sur le marché. Dans les lieux bilingues, elles doivent être rédigées
-dans les deux langues officielles.9
+dans les deux langues officielles.11
+Art. 3a12
+
+Marque de conformité
+
+Est admise comme marque de conformité au sens de l’art. 21, al. 1, let. e, OIT:
+a.
+
+la marque de conformité suisse définie à l’annexe 4, ch. 1; ou
+
+b.
+
+une marque de conformité étrangère définie à l’annexe 4, ch. 2.
+
 Art. 4
 
 Numéro d’identification
@@ -193,6 +225,11 @@ SAS-aaaa X
 2 Dans les représentations graphiques mentionnées à l’al. 1, les chiffres et lettres ont
 
 la signification suivante:
+
+10
+11
+12
+
 a.
 
 SAS-aaaa: numéro d’accréditation délivré par le Service d’accréditation
@@ -206,7 +243,17 @@ spécifiques,
 2. IV en cas de procédure du dossier de construction technique,
 3. V en cas de procédure d’assurance qualité complète.
 
-Art. 5
+Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7081).
+Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+
+3
+
+784.101.21
+Art. 513
+
+Télécommunications
 
 Identificateurs de catégories
 
@@ -217,23 +264,12 @@ Catégorie
 Identificateur
 
 Installations de radiocommunication
-dont l’exploitation est soumise à restriction,
-concession ou autorisation.
+dont l’exploitation est interdite ou soumise à
+restriction, concession ou autorisation:
 Autres installations
-
-9
-
-Aucun
-
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 7081).
-
-3
-
-784.101.21
 Art. 6
 
-Télécommunications
+Aucun
 
 Remise d’installations de télécommunication
 
@@ -241,14 +277,13 @@ Remise d’installations de télécommunication
 
 remises contre quittance qu’à des autorités militaires, à des organismes de la protection civile et à d’autres organismes agissant dans des situations extraordinaires
 (art. 31, al. 5, LTC).
-
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
 
 neuves ou usagées, peuvent être remises uniquement:
 a.
 
 aux titulaires d’une concession de radioamateur au sens de l’art. 23 de
-l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication10 contre quittance et présentation de ladite
+l’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de radiocommunication14 contre quittance et présentation de ladite
 concession;
 
 b.
@@ -265,8 +300,24 @@ poste.
 doit conserver la quittance pendant deux années.
 5 Quiconque remet des installations au sens de l’art. 6, al. 4, OIT doit conserver
 
-pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.11
-Art. 6a12
+pendant cinq ans les pièces justificatives concernant la mise sur le marché, en particulier le bulletin de livraison et la facture.15
+
+13
+14
+15
+
+4
+
+Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+RS 784.102.1
+Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
+teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
+
+Installations de télécommunication - O de l'OFCOM
+
+Art. 6a16
+
+784.101.21
 
 Mise en place et exploitation d’installations de télécommunication
 usagées
@@ -282,22 +333,6 @@ Disposition applicable en cas de modification des normes techniques
 
 dernières, une installation de télécommunication peut encore être offerte et mise sur
 le marché sur la base des anciennes normes techniques si elle a fait l’objet d’une
-
-10
-11
-12
-
-4
-
-RS 784.102.1
-Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
-teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
-
-Installations de télécommunication - O de l'OFCOM
-
-784.101.21
-
 procédure d’évaluation de la conformité dans le délai d’une année à compter de
 l’entrée en vigueur de la modification.
 2 Les installations qui sont basées sur les anciennes normes techniques et qui font
@@ -317,16 +352,26 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication13 est abrogée.
+L’ordonnance de l’OFCOM du 9 décembre 1997 sur les installations de télécommunication17 est abrogée.
+Art. 9a18
+
+Disposition transitoire relative à la modification du 28 avril 2008
+
+Les installations de télécommunication dont l’emballage ne porte pas la marque de
+conformité, et, le cas échéant, le numéro d’identification et l’identificateur de catégorie (art. 3, al. 2, let. a, ch. 2), peuvent être offertes et mises sur le marché jusqu’au
+30 avril 2009.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
+16
+17
+18
 
-13
-
+Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
+Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
 
 5
 
@@ -334,7 +379,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 
 Télécommunications
 
-Annexe 114
+Annexe 119
 (art. 1, al. 1)
 
 Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
@@ -357,7 +402,7 @@ Prescriptions techniques et administratives concernant les équipements de radio
 mis à bord des navires non soumis à la SOLAS en
 vue de participer au système mondial de détresse et
 de sécurité en mer (SMDSM) et non visés par la
-directive 96/98/CE15 du Conseil relative aux
+directive 96/98/CE20 du Conseil relative aux
 équipements marins.
 Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
 travail de 457 kHz.
@@ -384,9 +429,9 @@ PTA 04
 Ed. 2
 PTA 05
 
-14
+19
 
-15
+20
 
 6
 
@@ -409,15 +454,13 @@ fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 216
+Annexe 221
 (art. 1, al. 2)
 
 Interfaces prescrites selon l’art. 3, al. 1, OIT
 Nº
 
 Titre du document
-
-Edition
 
 RIR0000
 RIR0101
@@ -448,73 +491,88 @@ RIR1005
 RIR1006
 RIR1007
 RIR1008
+RIR1009
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1021
 
 Prescription technique d’interface: document de base
+3
 Communication aéronautique
+3
 Navigation aéronautique
+3
 Surveillance aéronautique
+3
 Emetteurs de radiodiffusion terrestre
+5
 Installations auxiliaires à la radiodiffusion (ENG/OB et SAP/SAB)
+5
 Faisceaux hertziens point à multipoint
+4
 Faisceaux hertziens point à point
+8
 Téléphonie digitale cellulaire
+4
 Téléphones sans fil
+2
 Equipements radio pour services d’urgence
+3
 Installations de recherche de personnes (pager)
+2
 Installations de radiocommunication PMR/PAMR
+5
 Terminaux pour le système global de détresse et de sûreté maritime
+4
 Communication maritime
+4
 Navigation maritime
+3
 Sondes météorologiques
+2
 Radars météorologiques
+3
 Wind-Profiler
-Stations terriennes fixes de communication par satellite
-Stations terriennes mobiles de communication par satellite
-Systèmes d’alarme (SRD)
-Applications ferroviaires (SRD)
-Détection de victimes d’avalanche (SRD)
-Détection de mouvement (SRD)
-Applications inductives (SRD)
-Implants médicaux (SRD)
-Télécommandes de modèles réduits (SRD)
+2
+Stations terriennes fixes de communication par satellite (FSS)
+4
+Stations terriennes mobiles de communication par satellite (MSS)
+5
+Systèmes d’alarme
+5
+Applications ferroviaires
+4
+Recherche, suivi et acquisition de données
+3
+Radiorepérage
+6
+Applications inductives
+5
+Applications sans fil dans le domaine de la santé
+4
+Télécommandes de modèles réduits
+2
 Applications à courte portée non spécifiques
-
-2
-2
-2
-2
-4
-4
-3
+6
+Microphones sans fil
 7
-3
+Systèmes de transmission de données à large bande
+4
+Identification par fréquence radio (RFID)
+6
+Télématique des transports et du trafic routiers
+4
+Applications audio sans fil
+7
+Télécommande, transmission de données et télémétrie à puissance élevée 4
 
-16
+21
 
-2
-4
-3
-3
-2
-2
-3
-4
-4
-3
-2
-5
-4
-3
-5
+Edition
 
-Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
-Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
-le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
-l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I des O de l’OFCOM du
-7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139), du 3 juillet 2006
-(RO 2006 2915), du 15 nov. 2006 (RO 2006 4665), du 2 mai 2007 (RO 2007 2263), du
-17 sept. 2007 (RO 2007 4427) et le ch. II de l'O de l'OFCOM du 30 nov. 2007, en vigueur
-depuis le 1er janv. 2008 (RO 2007 7081).
+Nouvelle teneur selon le ch. II al. 1 de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
 
 7
 
@@ -528,45 +586,30 @@ Titre du document
 
 Edition
 
-RIR1009
-RIR1010
-RIR1011
-RIR1012
-RIR1013
-RIR1021
 RIR1022
 RIR1023
 RIR1101
 RIR1102
 RIR1108
 
-Microphones sans fil (SRD)
-Réseaux locaux sans fil (SRD)
-Identification par fréquence radio (SRD)
-Télématique des transports et du trafic routiers (SRD)
-Applications audio sans fil (SRD)
-Télécommande, transmission de données et télémétrie à puissance élevée
-Applications de biotélémétrie (SRD)
+Applications de biotélémétrie
 Applications à bande ultra-large (UWB)
 Equipements radioamateurs
 Equipements radio CB
 Radiolocalisation (civil)
 
-6
-3
+2
+2
 5
-3
-6
-3
+2
+2
 
 8
-
-4
 
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 317
+Annexe 322
 (art. 6a)
 
 Mise en place et exploitation d’installations de
@@ -582,7 +625,7 @@ Sous réserve d’une concession
 appropriée, l’exploitation prendra fin au
 plus tard le 31 décembre 2007.
 
-17
+22
 
 Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
@@ -590,6 +633,36 @@ Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
 784.101.21
 
+Télécommunications
+
+Annexe 423
+(art. 3a)
+
+Marque de conformité au sens de l’art. 21, al. 1, let. e, OIT
+1
+
+Marque de conformité suisse
+
+La représentation graphique de la marque de conformité suisse est la suivante:
+
+TD
+La marque a une taille d’au moins 5 mm. En cas de réduction ou d’agrandissement
+de la marque de conformité, les proportions de celle-ci doivent être respectées.
+
+2
+
+Marque de conformité étrangère
+
+La marque de conformité suivante est définie à l’Annexe VII de la directive
+1999/5/CE du Parlement européen et du Conseil du 9 mars 1999 concernant les
+équipements hertziens et les équipements terminaux de télécommunications et la
+reconnaissance mutuelle de leur conformité24. L’illustration a un caractère informatif.
+
+23
+24
+
 10
 
-Télécommunications
+Introduite par le ch. II al. 2 de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
+fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
