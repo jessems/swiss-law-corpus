@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität im Kanton Luzern"
 lang: "de"
-version: "2008-01-20"
-source: "https://www.lexfind.ch/tolv/53594/de"
+version: "2008-05-15"
+source: "https://www.lexfind.ch/tolv/53596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -148,16 +148,21 @@ Leistungsbeurteilung
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten
 auszudrücken:
 6 = sehr gut
+5 = gut
+4=
+genügend
+§ 8a 3
 
 3 = ungenügend
-
-5 = gut
-
 2 = schwach
-
-4 = genügend
-
 1 = sehr schwach
+
+Verhaltensbeurteilung
+
+Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden ganzen Noten beurteilt:
+I = gut
+II = mangelhaft
+III = ungenügend
 
 II. Lehrbegleitende Ausbildung zur Berufsmaturität
 §9
@@ -173,6 +178,7 @@ a.
 Lehrvertrag für eine mindestens dreijährige Berufslehre,
 
 b. Bestehen eines Aufnahmeverfahrens in den Fächern Deutsch, Französisch, Englisch und Mathematik
+
 oder ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium sowie
 c. bei der Berufsmaturität gestalterischer Richtung zusätzlich Bestehen einer gestalterischen
 Eignungsprüfung.
@@ -229,13 +235,15 @@ Voraussetzungen für die Aufnahme
 1 Voraussetzung für die Aufnahme in die Ausbildung zur Berufsmaturität für Berufsleute ist das Bestehen
 
 eines Aufnahmeverfahrens
-a. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität technischer
+a.
+
+in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität technischer
+
 Richtung,
 b. in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht für die
 Berufsmaturität kaufmännischer Richtung,
 c. in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen
 Eignungsprüfung für die Berufsmaturität gestalterischer Richtung,
-
 d. in den Fächern Deutsch, Französisch, Englisch und Mathematik für die Berufsmaturität gesundheitlicher
 und sozialer Richtung.
 
@@ -438,7 +446,7 @@ Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhäl
 
 2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der
 
-Dienststelle Berufs- und Weiterbildung 2a ausgestellt und von der Schulleitung mitunterzeichnet.
+Dienststelle Berufs- und Weiterbildung 4 ausgestellt und von der Schulleitung mitunterzeichnet.
 
 3 Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der
 
@@ -505,7 +513,7 @@ Gebühr für das Aufnahmeverfahren
 
 1 Der Staat erhebt eine Gebühr für das Aufnahmeverfahren. Diese richtet sich nach der Schulgeldverordnung
 
-des Kantons Luzern 3 .
+des Kantons Luzern 5 .
 
 2 Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist oder bei Nichterscheinen an der
 
@@ -532,7 +540,7 @@ und Fachmaturitätskommission Einsprache erhoben werden.
 
 2 Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51
 
-des Gesetzes über die Berufsbildung und die Weiterbildung 4 schriftlich und begründet Beschwerde geführt
+des Gesetzes über die Berufsbildung und die Weiterbildung 6 schriftlich und begründet Beschwerde geführt
 werden.
 
 3 Die Beschwerdefrist beträgt 20 Tage.
@@ -542,7 +550,7 @@ VIII. Schlussbestimmungen
 
 Aufhebung eines Erlasses
 
-Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 5 wird aufgehoben.
+Das Reglement über die Berufsmaturität im Kanton Luzern vom 19. Februar 1997 7 wird aufgehoben.
 § 37
 
 Inkrafttreten
@@ -552,16 +560,54 @@ Das Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 Luzern, 13. Juni 2006
 
 Im Namen des Regierungsrates
-
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
 * G 2006 143
 1 SRL Nr. 430
 2 SR 412.103.1
-2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft
+3 Eingefügt durch Änderung vom 6. Mai 2008, in Kraft seit dem 15. Mai 2008 (G 2008 177).
+4 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft
 seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und
 Weiterbildung» ersetzt.
-3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-4 SRL Nr. 430
-5 G 1997 67 (SRL Nr. 444)
+5 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+6 SRL Nr. 430
+7 G 1997 67 (SRL Nr. 444)
+
+Tabelle der Änderungen des Reglements über die Berufsmaturität im Kanton Luzern vom 13. Juni
+2006 (G 2006 143)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+6. 5. 08
+
+—
+
+G 2008 177
+
+§ 8a
+
+eingefügt
+
+1
