@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20080101-it-pdf-a.pdf"
+version: "2008-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20080515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20080515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 9 marzo 2007 (Stato 1° gennaio 2008)
+del 9 marzo 2007 (Stato 15 maggio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13a capoverso 3, 22 capoverso 3, 24 capoverso 2, 26 capoverso 2,
@@ -237,6 +237,19 @@ porzionato, l’autorità concedente può esigere che le sia messo a disposizion
 contenuto del traffico di radiocomunicazione.
 4 L’UFCOM emana le prescrizioni tecniche e amministrative.
 
+Art. 10a8
+
+Condizioni per l’installazione e l’esercizio di impianti
+di radiocomunicazione
+
+1 Gli impianti di radiocomunicazione possono essere installati ed esercitati unica-
+
+mente se rispettano le prescrizioni tecniche applicabili alle interfacce secondo
+l’articolo 3 capoverso 1 dell’ordinanza del 14 giugno 20029 sugli impianti di telecomunicazione.
+2 Gli impianti di radiocomunicazione programmabili possono essere programmati
+
+soltanto con le frequenze prescritte dalla concessione o con quelle il cui utilizzo non
+soggiace all’obbligo di concessione. Tutte le frequenze programmate sono considerate utilizzate.
 Art. 11
 
 Utilizzazione di impianti di radiocomunicazione
@@ -250,6 +263,12 @@ proprio e deve evitare che persone non autorizzate l’utilizzino.
 3 L’uso proprio di un impianto di radiocomunicazione comprende l’utilizzo da parte
 
 del concessionario e:
+
+8
+9
+
+4
+
 a.
 
 la coutenza da parte di più concessionari senza relazione con un cliente nel
@@ -271,7 +290,14 @@ e.
 
 dei suoi ospiti.
 
+Introdotto dal n. I dell’O del 16 apr. 2008 (RU 2008 1913).
+RS 784.101.2
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
 Art. 12
+
+784.102.1
 
 Utilizzazione di impianti di radiocomunicazione a bordo
 di aeromobili
@@ -279,21 +305,11 @@ di aeromobili
 1 Gli impianti di radiocomunicazione che non sono destinati esclusivamente alla
 partecipazione alle radiocomunicazioni aeronautiche o al sistema di corrispondenza
 pubblica mobile da o verso aeromobili ai sensi del Regolamento del 17 novembre
-19958 delle radiocomunicazioni internazionali non possono in linea di massima
+199510 delle radiocomunicazioni internazionali non possono in linea di massima
 essere esercitati a bordo di aeromobili.
 2 L’UFCOM disciplina le eccezioni.
 
-8
-
-4
-
-RS 0.784.403.1
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
 Art. 13
-
-784.102.1
 
 Interferenze nel traffico delle telecomunicazioni o della radiodiffusione
 
@@ -334,6 +350,16 @@ Domanda di concessione
 1 Chi intende ottenere una concessione, deve inoltrare una domanda presso l’autorità
 
 concedente nella forma da lei richiesta.
+10
+
+RS 0.784.403.1
+
+5
+
+784.102.1
+
+Telecomunicazioni
+
 2 Il richiedente fornisce tutte le informazioni necessarie all’esame della sua domanda
 
 e delle condizioni di rilascio della concessione, nonché alla definizione del contenuto di quest’ultima. Su richiesta designa un responsabile tecnico.
@@ -348,12 +374,6 @@ Descrizione tecnica delle reti di radiocomunicazione
 
 nicazione le caratteristiche tecniche e d’esercizio dell’impianto di radiocomunicazione, quali la frequenza, la larghezza di banda occupata, la potenza, l’ubicazione
 e le ore di emissione.
-5
-
-784.102.1
-
-Telecomunicazioni
-
 2 La descrizione tecnica costituisce parte integrante di ogni concessione di radioco-
 
 municazione.
@@ -389,7 +409,14 @@ la loro ponderazione.
 2 Se l’offerta è incompleta o lacunosa, l’autorità concedente può fissare un termine
 
 di rettifica.
+
+6
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
 Art. 21
+
+784.102.1
 
 Aggiudicazione in base a determinati criteri oppure
 al miglior offerente
@@ -411,13 +438,6 @@ Rilascio della concessione in base a determinati criteri
 1 Se la concessione è rilasciata in base a determinati criteri, l’autorità concedente
 
 valuta le offerte in funzione dei criteri e della loro ponderazione riportati nei documenti relativi alla pubblica gara.
-
-6
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
-784.102.1
-
 2 Gli impegni presi dal candidato per soddisfare i criteri sanciti dall’autorità conce-
 
 dente possono essere completati con oneri o condizioni al momento del rilascio della
@@ -453,7 +473,12 @@ volta sola, subito dopo il rilascio della concessione. Non può essere rimborsat
 concessione è limitata, sospesa, revocata, ritirata o restituita prima della sua scadenza.
 3 È applicabile per analogia l’articolo 22 capoversi 3 e 4.
 
+7
+
+784.102.1
 Art. 24
+
+Telecomunicazioni
 
 Modifica, sospensione e interruzione della procedura
 di pubblica gara
@@ -472,13 +497,7 @@ Campo d’applicazione
 
 Le disposizioni della presente sezione si applicano alle concessioni di radiocomunicazione destinate interamente o in parte alla diffusione di programmi radiofonici e
 televisivi.
-
-7
-
-784.102.1
 Art. 26
-
-Telecomunicazioni
 
 Rilascio
 
@@ -489,7 +508,7 @@ simili emittenti oppure a un membro della collettività di emittenti designato d
 quest’ultima, se:
 a.
 
-conformemente all’articolo 47 dell’ordinanza del 9 marzo 20079 sulla radiotelevisione la capacità trasmissiva disponibile prevista è di:
+conformemente all’articolo 47 dell’ordinanza del 9 marzo 200711 sulla radiotelevisione la capacità trasmissiva disponibile prevista è di:
 1. almeno il 75 per cento per la diffusione di programmi con e senza diritto d’accesso,
 2. almeno il 50 per cento per la diffusione di programmi con diritto
 d’accesso; e
@@ -511,7 +530,17 @@ Se il titolare di una concessione di radiocomunicazione ai sensi dell’articolo
 rinuncia o non è in grado di adempiere il suo obbligo d’esercizio, previa consultazione delle emittenti di programmi con diritto d’accesso direttamente toccate,
 l’autorità concedente può trasferire la concessione di radiocomunicazione a una di
 queste emittenti.
+11
+
+8
+
+RS 784.401
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
 Art. 28
+
+784.102.1
 
 Durata
 
@@ -533,18 +562,8 @@ In caso di diffusione digitale, il concessionario di radiocomunicazione riprende
 segnale di un programma con diritto d’accesso all’entrata della miscelazione del
 segnale (multiplexer).
 
-9
-
-8
-
-RS 784.401
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
-784.102.1
-
 Sezione 4: Radioamatori
-Art. 3010
+Art. 3012
 
 Concessione per radioamatori
 
@@ -569,6 +588,9 @@ di radioamatori.
 2 Le persone fisiche che vogliono ottenere una concessione per radioamatori devono
 
 essere titolari di uno dei seguenti certificati di capacità:
+
+12
+
 a.
 
 per la concessione per radioamatori CEPT:
@@ -579,6 +601,15 @@ per la concessione per radioamatori CEPT:
 b.
 
 per la concessione per radioamatori 3:
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007 (RU 2007 7085).
+
+9
+
+784.102.1
+
+Telecomunicazioni
+
 1. del certificato di capacità per le radiocomunicazioni di radioamatori,
 2. del certificato di radiotelegrafista,
 3. del certificato di radiotelefonista, o
@@ -589,17 +620,7 @@ Art. 32
 Bande di frequenze e aggiunte all’indicativo di chiamata
 L’UFCOM definisce le bande di frequenze, i modi d’utilizzazione e le aggiunte
 all’indicativo di chiamata a disposizione dei radioamatori.
-
-10
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007 (RU 2007 7085).
-
-9
-
-784.102.1
 Art. 33
-
-Telecomunicazioni
 
 Utilizzazione dell’impianto di radiocomunicazione
 
@@ -638,6 +659,9 @@ Documentazione relativa all’impianto di radiocomunicazione
 
 Il concessionario deve tenere una documentazione relativa al suo impianto di radiocomunicazione e, su richiesta, metterla a disposizione dell’autorità concedente. La
 documentazione deve comprendere:
+
+10
+
 a.
 
 una lista dei trasmettitori e dei ricevitori con indicazioni riguardanti le bande
@@ -648,7 +672,11 @@ b.
 
 uno schema dei circuiti dei trasmettitori e dei ricevitori non fabbricati industrialmente.
 
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
 Art. 35
+
+784.102.1
 
 Registrazioni relative al traffico di radiocomunicazione
 
@@ -659,12 +687,6 @@ Art. 36
 Impianti di radiocomunicazione di un’associazione di radioamatori
 
 Chi vuole utilizzare gli impianti di radiocomunicazione di un’associazione di radioamatori deve essere titolare del corrispondente certificato di capacità.
-
-10
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
-784.102.1
 
 Capitolo 5:
 Concessioni di radiocomunicazione per dimostrazioni e verifiche
@@ -705,10 +727,16 @@ a.
 
 gli ingegneri SPF, SUP o STS diplomati in elettrotecnica;
 
+11
+
+784.102.1
+
+Telecomunicazioni
+
 b.
 
 gli ingegneri elettrotecnici iscritti nei registri A o B della Fondazione dei
-registri svizzeri degli ingegneri, degli architetti e dei tecnici11;
+registri svizzeri degli ingegneri, degli architetti e dei tecnici13;
 
 c.
 
@@ -718,17 +746,6 @@ i fisici diplomati di un’università o di un politecnico svizzeri.
 
 formazione equivalente o che dispongono delle qualifiche necessarie per eseguire le
 prove d’impianti.
-
-11
-
-Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
-Weinberstrasse 47, 8006 Zurigo
-
-11
-
-784.102.1
-
-Telecomunicazioni
 
 Capitolo 7: Radiocomunicazioni a uso generale
 Art. 40
@@ -763,6 +780,17 @@ o programmi radiofonici.
 nario e i terzi autorizzati conformemente all’articolo 11 devono portare con sé l’atto
 di concessione o un attestato rilasciato dall’autorità concedente.
 
+13
+
+12
+
+Fondazione dei registri svizzeri degli ingegneri, degli architetti e dei tecnici,
+Weinberstrasse 47, 8006 Zurigo
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
+784.102.1
+
 Capitolo 8:
 Impianti di radiocomunicazione marittimi, renani o aeronautici
 Art. 43
@@ -772,41 +800,24 @@ aeronautiche, marittime o renane
 
 1 L’utilizzazione di impianti di radiocomunicazione a bordo di navi è disciplinata dal
 
-Regolamento del 17 novembre 199512 delle radiocomunicazioni internazionali.
+Regolamento del 17 novembre 199514 delle radiocomunicazioni internazionali.
 2 L’utilizzazione di impianti di radiocomunicazione a bordo di battelli sul Reno è
 
 disciplinata dal Regolamento del 17 novembre 1995 delle radiocomunicazioni
-internazionali, dalla Convenzione regionale sulle radiocomunicazioni della navigazione interna13 e dal Manuale sulle radiocomunicazioni della navigazione interna14.
+internazionali, dalla Convenzione regionale sulle radiocomunicazioni della navigazione interna15 e dal Manuale sulle radiocomunicazioni della navigazione interna16.
 3 L’utilizzazione di impianti per le radiocomunicazioni aeronautiche è disciplinata
 
-dal Regolamento del 17 novembre 199515 delle radiocomunicazioni internazionali,
-12
-13
-14
-15
-
-12
-
-RS 0.784.403.1
-Non è pubblicato nella RU.
-Ottenibile presso l’edizione Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17,
-D-47119 Duisburg 13 (Ruhrort).
-RS 0.784.403.1
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
-784.102.1
-
-dalle prescrizioni dell’Organizzazione dell’aviazione civile internazionale (OACI)16
-e dal Manuale d’informazione aeronautica della Svizzera (AIP)17.
+dal Regolamento del 17 novembre 199517 delle radiocomunicazioni internazionali,
+dalle prescrizioni dell’Organizzazione dell’aviazione civile internazionale (OACI)18
+e dal Manuale d’informazione aeronautica della Svizzera (AIP)19.
 Art. 44
 
 Utilizzazione di impianti di radiocomunicazione a bordo di una nave
 
 Chi vuole utilizzare un impianto di radiocomunicazione a bordo di una nave che
-sottostà alle disposizioni della Convenzione internazionale del 1° novembre 197418
+sottostà alle disposizioni della Convenzione internazionale del 1° novembre 197420
 per la salvaguardia della vita umana in mare (SOLAS; Safety of Life at Sea) deve
-essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199519 delle radiocomunicazioni internazionali:
+essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199521 delle radiocomunicazioni internazionali:
 a.
 
 certificato di 1a classe per elettronici delle radiocomunicazioni;
@@ -830,7 +841,33 @@ Navigazione da diporto con impianti GMDSS
 Chi vuole utilizzare un impianto di radiocomunicazione nell’ambito del sistema
 mondiale di soccorso e sicurezza in mare (GMDSS - Global Maritime Distress and
 Safety System) a bordo di un’imbarcazione per la navigazione da diporto deve
-essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199520 delle radiocomunicazioni internazionali:
+
+14
+15
+16
+17
+18
+19
+20
+21
+
+RS 0.784.403.1
+Non è pubblicato nella RU.
+Ottenibile presso l’edizione Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17,
+D-47119 Duisburg 13 (Ruhrort).
+RS 0.784.403.1
+Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
+Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
+RS 0.747.363.33
+RS 0.784.403.1
+
+13
+
+784.102.1
+
+Telecomunicazioni
+
+essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199522 delle radiocomunicazioni internazionali:
 a.
 
 uno dei certificati di cui all’articolo 44;
@@ -850,15 +887,7 @@ Navigazione da diporto senza impianti GMDSS
 Chi vuole utilizzare a bordo di un’imbarcazione per la navigazione da diporto un
 impianto di radiocomunicazione non equipaggiato del sistema mondiale di soccorso
 e sicurezza in mare (GMDSS – Global Maritime Distress and Safety System) deve
-essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199521 delle radiocomunicazioni internazionali:
-
-16
-17
-18
-19
-20
-21
-
+essere titolare di uno dei seguenti certificati di capacità rilasciati secondo il Regolamento del 17 novembre 199523 delle radiocomunicazioni internazionali:
 a.
 
 uno dei certificati di cui agli articoli 44 o 45;
@@ -866,19 +895,6 @@ uno dei certificati di cui agli articoli 44 o 45;
 b.
 
 certificato generale di operatore delle radiocomunicazioni del servizio mobile marittimo;
-
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
-Ottenibile presso l’Ufficio federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
-RS 0.747.363.33
-RS 0.784.403.1
-RS 0.784.403.1
-RS 0.784.403.1
-
-13
-
-784.102.1
-
-Telecomunicazioni
 
 c.
 
@@ -902,7 +918,7 @@ uno dei certificati di cui agli articoli 44, 45 o 46;
 
 b.
 
-certificato di radiotelefonista OUC rilasciato secondo la Convenzione regionale sulle radiocomunicazioni della navigazione interna22;
+certificato di radiotelefonista OUC rilasciato secondo la Convenzione regionale sulle radiocomunicazioni della navigazione interna24;
 
 c.
 
@@ -919,6 +935,20 @@ necessari per l’utilizzazione degli impianti per le radiocomunicazioni aeronau
 Esso è inoltre competente per il riconoscimento dei certificati di radiocomunicazione
 aeronautica.
 
+22
+23
+24
+
+14
+
+RS 0.784.403.1
+RS 0.784.403.1
+Non è pubblicato nella RU.
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
+784.102.1
+
 Capitolo 5:
 Sistemi di localizzazione e di sorveglianza nonché impianti
 di telecomunicazione che provocano interferenze
@@ -930,7 +960,7 @@ Obbligo e revoca dell’autorizzazione
 
 1 Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 dell’ordinanza
 
-del 14 giugno 200223 sugli impianti di telecomunicazione (OIT) possono essere
+del 14 giugno 200225 sugli impianti di telecomunicazione (OIT) possono essere
 messi in servizio, installati ed esercitati solo con un’autorizzazione dell’UFCOM.
 2 In caso di violazione dell’autorizzazione, l’UFCOM può revocarla senza inden-
 
@@ -944,20 +974,8 @@ Contenuto della domanda d’autorizzazione
 domanda deve contenere indicazioni dettagliate relative a tutti i parametri
 tecnici compresi lo scopo e il luogo precisi dell’impiego dell’impianto. La domanda
 per l’esercizio di impianti di telecomunicazione fissi che provocano interferenze
-
-22
-23
-
-14
-
-Non è pubblicato nella RU.
-RS 784.101.2
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
-784.102.1
-
 deve inoltre contenere indicazioni precise in merito al tipo e al luogo di installazione.
+
 2 Nella domanda occorre designare un dirigente tecnico e un servizio di contatto
 
 sempre disponibili durante l’impiego. Sono riconosciute come dirigenti tecnici le
@@ -988,6 +1006,16 @@ essere esercitati solo se, grazie ad essi, è possibile evitare un pericolo grav
 zioni è autorizzato solo se sul mercato non sono disponibili impianti conformi alle
 prescrizioni, i quali adempiono lo stesso scopo.
 
+25
+
+RS 784.101.2
+
+15
+
+784.102.1
+
+Telecomunicazioni
+
 Sezione 2:
 Impianti di telecomunicazione fissi che provocano interferenze
 Art. 52
@@ -1013,13 +1041,7 @@ Esercizio di prova di impianti fissi che provocano interferenze
 
 zioni in merito alla modalità di esecuzione, al decorso, ai risultati e all’inizio e al
 termine delle prove.
-
-15
-
-784.102.1
 Art 54
-
-Telecomunicazioni
 
 Eliminazione delle interferenze su impianti di telecomunicazione
 fissi che provocano interferenze e sistemi di localizzazione e
@@ -1044,6 +1066,8 @@ Categorie di certificati
 
 1 L’UFCOM effettua gli esami per l’ottenimento dei seguenti certificati:
 
+16
+
 a.
 
 certificato limitato per la navigazione da diporto (Short Range Certificate);
@@ -1051,6 +1075,10 @@ certificato limitato per la navigazione da diporto (Short Range Certificate);
 b.
 
 certificato generale per la navigazione da diporto (Long Range Certificate);
+
+Gestione delle frequenze e concessioni di radiocomunicazione - O
+
+784.102.1
 
 c.
 
@@ -1086,14 +1114,7 @@ disposizioni d’esecuzione tecniche ed amministrative.
 
 amministrative che rientrano nel campo d’applicazione della presente ordinanza.
 Collabora con le autorità delle telecomunicazioni estere.
-
-16
-
-Gestione delle frequenze e concessioni di radiocomunicazione - O
-
 Art. 59
-
-784.102.1
 
 Collaborazione con altri organi
 
@@ -1107,7 +1128,7 @@ Art. 60
 
 Diritto previgente: abrogazione
 
-È abrogata l’ordinanza del 6 ottobre 199724 sulla gestione delle frequenze e sulle
+È abrogata l’ordinanza del 6 ottobre 199726 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione.
 Art. 61
 
@@ -1120,7 +1141,17 @@ diritto previgente sono disciplinati dalla presente ordinanza.
 
 ai sensi dell’articolo 107 capoversi 1, 3 e 4 LRTV rimangono in vigore fino alla
 scadenza di queste concessioni.
+
+26
+
+[RU 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
+
+17
+
+784.102.1
 Art. 62
+
+Telecomunicazioni
 
 Piano nazionale d’attribuzione delle frequenze
 
@@ -1135,14 +1166,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-24
-
-[RU 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
-
-17
-
-784.102.1
-
 18
-
-Telecomunicazioni
