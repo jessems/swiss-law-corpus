@@ -4,8 +4,8 @@ sr: "748.131.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/246"
 title: "Ordinanza del 9 aprile 2008 concernente i voli notturni durante i Campionati europei di calcio 2008"
 lang: "it"
-version: "2008-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080421-it-pdf-a.pdf"
+version: "2008-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Campionati europei di calcio 2008
 
 748.131.101
 
-del 9 aprile 2008 (Stato 21 aprile 2008)
+del 9 aprile 2008 (Stato 20 maggio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 36 della legge federale del 21 dicembre 19481 sulla navigazione
@@ -72,8 +72,9 @@ Voli di squadre partecipanti
 1 L’UFAC può autorizzare voli di squadre partecipanti da e verso gli aeroporti di
 
 Berna-Belp, Ginevra, Lugano-Agno e Zurigo.
-2 Per ogni squadra può essere impiegato al massimo un velivolo per notte.
+2 Per ogni squadra può essere impiegato al massimo un velivolo per notte. Per
 
+l’aeroporto di Lugano-Agno, l’UFAC, d’intesa con il Cantone Ticino, può autorizzare l’impiego di più velivoli.3
 Art. 5
 
 Attribuzione delle bande orarie
@@ -81,7 +82,7 @@ Attribuzione delle bande orarie
 1 Tutti gli avvicinamenti e i decolli autorizzati dall’UFAC per gli aeroporti di Berna-
 
 Belp, Ginevra e Zurigo sottostanno all’obbligo di coordinamento conformemente
-alle disposizioni dell’ordinanza del 17 agosto 20053 sul coordinamento delle bande
+alle disposizioni dell’ordinanza del 17 agosto 20054 sul coordinamento delle bande
 orarie.
 2 Il coordinamento e l’attribuzione delle bande orarie sono eseguiti dal coordinatore.
 
@@ -93,7 +94,9 @@ La presente ordinanza entra in vigore il 21 aprile 2008 con effetto sino al 30 g
 2008.
 
 3
+4
 
 2
 
+Per. introdotto dal n. I dell'O del 7 mag. 2008 (RU 2008 2047).
 RS 748.131.2
