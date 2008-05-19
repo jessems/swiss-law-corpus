@@ -4,8 +4,8 @@ sr: "748.131.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/246"
 title: "Ordonnance du 9 avril 2008 concernant les vols de nuit pendant le Championnat d'Europe de football 2008"
 lang: "fr"
-version: "2008-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080421-fr-pdf-a.pdf"
+version: "2008-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080520-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant les vols de nuit pendant le Championnat
 d’Europe de football 2008
-du 9 avril 2008 (Etat le 21 avril 2008)
+du 9 avril 2008 (Etat le 20 mai 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 36 de la loi du 21 décembre 1948 sur l’aviation (LA)1,
@@ -57,7 +57,6 @@ Vols transportant des équipes
 1 Sur les aéroports de Berne-Belp, Genève, Lugano-Agno et Zurich, l’OFAC peut
 
 autoriser des vols transportant des équipes.
-2 Seul un avion au maximum peut être utilisé par nuit et par équipe.
 
 RO 2008 1723
 1
@@ -68,16 +67,20 @@ RS 748.131.1
 1
 
 748.131.101
-Art. 5
 
 Aviation
+
+2 Seul un avion au maximum peut être utilisé par nuit et par équipe. En accord avec
+
+le canton du Tessin, l’OFAC peut autoriser plusieurs avions sur l’aéroport de Lugano-Agno.3
+Art. 5
 
 Attribution des créneaux horaires
 
 1 Tous les décollages et les atterrissages sur les aéroports de Berne-Belp, Genève et
 
 Zurich sont soumis à l’obligation de coordination prévue par les dispositions de
-l’ordonnance du 17 août 2005 sur la coordination des créneaux horaires3.
+l’ordonnance du 17 août 2005 sur la coordination des créneaux horaires4.
 2 La coordination et l’attribution des créneaux horaires incombent au coordonnateur.
 
 Art. 6
@@ -88,7 +91,9 @@ La présente ordonnance entre en vigueur le 21 avril 2008 et a effet jusqu’au 
 2008.
 
 3
+4
 
 2
 
+Phrase introduite par le ch. I de l'O du 7 mai 2008 (RO 2008 2047).
 RS 748.131.2
