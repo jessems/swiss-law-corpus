@@ -4,8 +4,8 @@ sr: "748.131.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/246"
 title: "Verordnung vom 9. April 2008 über die Nachtflüge während der Fussball-Europameisterschaft 2008"
 lang: "de"
-version: "2008-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080421-de-pdf-a.pdf"
+version: "2008-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/246/20080520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-246-20080520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Fussball-Europameisterschaft 2008
 
 748.131.101
 
-vom 9. April 2008 (Stand am 21. April 2008)
+vom 9. April 2008 (Stand am 20. Mai 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 36 des Luftfahrtgesetzes vom 21. Dezember 19481
@@ -72,6 +72,8 @@ Flüge mit teilnehmenden Mannschaften
 Flüge mit teilnehmenden Mannschaften bewilligen.
 2 Für jede Mannschaft darf pro Nacht höchstens ein Flugzeug eingesetzt werden.
 
+Auf dem Flughafen Lugano-Agno kann das BAZL nach Absprache mit dem Kanton
+Tessin den Einsatz mehrerer Flugzeuge bewilligen.3
 Art. 5
 
 Zuteilung von Zeitnischen (Slots)
@@ -79,7 +81,7 @@ Zuteilung von Zeitnischen (Slots)
 1 Alle vom BAZL zugelassenen An- und Abflüge auf den Flughäfen Bern-Belp,
 
 Genf und Zürich unterliegen der Koordinationspflicht nach den Bestimmungen der
-Slotkoordinationsverordnung vom 17. August 20053.
+Slotkoordinationsverordnung vom 17. August 20054.
 2 Koordination und Vergabe der Slots erfolgen durch den Koordinator.
 
 Art. 6
@@ -88,14 +90,10 @@ Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 21. April 2008 in Kraft und gilt bis zum 30. Juni 2008.
 
-9. April 2008
-
-Im Namen des Schweizerischen Bundesrates
-Der Bundespräsident: Pascal Couchepin
-Die Bundeskanzlerin: Corina Casanova
-
 3
+4
 
 2
 
+Zweiter Satz eingefügt durch Ziff. I der V vom 7. Mai 2008 (AS 2008 2047).
 SR 748.131.2
