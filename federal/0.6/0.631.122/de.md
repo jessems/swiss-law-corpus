@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen)"
 lang: "de"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20070209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20070209-de-pdf-a.pdf"
+version: "2008-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20080520/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20080520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. September 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1986
 in Kraft getreten für die Schweiz am 21. April 1986
 
-(Stand am 9. Februar 2007)
+(Stand am 20. Mai 2008)
 
 Präambel
 Die Vertragsparteien,
@@ -67,8 +67,7 @@ Zollordnung im allgemeinen
 
 c)
 
-«Gesundheitsrechtliche Kontrolle» die zum Schutz des Lebens und der
-Gesundheit von Menschen durchgeführten Kontrollmassnahmen, mit Ausnahme der tierärztlichen Kontrolle;
+«Gesundheitsrechtliche Kontrolle» die zum Schutz des Lebens und der Gesundheit von Menschen durchgeführten Kontrollmassnahmen, mit Ausnahme der tierärztlichen Kontrolle;
 
 d)
 
@@ -87,8 +86,7 @@ f)
 
 «Kontrolle der Einhaltung technischer Normen» die Kontrollmassnahmen,
 durch die geprüft werden soll, ob die Waren den in den einschlägigen
-Rechts- und Verwaltungsvorschriften festgelegten internationalen oder
-innerstaatlichen Mindestnormen entsprechen;
+Rechts- und Verwaltungsvorschriften festgelegten internationalen oder innerstaatlichen Mindestnormen entsprechen;
 
 g)
 
@@ -158,9 +156,7 @@ Art. 6
 Internationale Zusammenarbeit
 
 Die Vertragsparteien verpflichten sich, untereinander zusammenzuarbeiten und jede
-notwendige Zusammenarbeit mit den zuständigen internationalen Organen zu
-suchen, um die Ziele dieses Übereinkommens zu erreichen; sie verpflichten sich
-ferner, erforderlichenfalls den Abschluss neuer multilateraler oder bilateraler Übereinkünfte oder Vereinbarungen anzustreben.
+notwendige Zusammenarbeit mit den zuständigen internationalen Organen zu suchen, um die Ziele dieses Übereinkommens zu erreichen; sie verpflichten sich ferner, erforderlichenfalls den Abschluss neuer multilateraler oder bilateraler Übereinkünfte oder Vereinbarungen anzustreben.
 Art. 7
 
 Zusammenarbeit zwischen benachbarten Staaten
@@ -268,8 +264,7 @@ Vertragsparteien des Übereinkommens geschlossen haben, bevor sie Vertragspartei
 Art. 15
 Dieses Übereinkommen steht weder der Anwendung weitergehender Erleichterungen entgegen, die zwei oder mehr Vertragsparteien einander gewähren möchten,
 noch dem Recht der in Artikel 16 genannten regionalen Organisationen zur wirtschaftlichen Integration, die Vertragsparteien sind, ihre eigenen Rechtsvorschriften
-auf die Kontrollen an ihren inneren Grenzen anzuwenden, vorausgesetzt, dass
-dadurch in keiner Weise die sich aus diesem Übereinkommen ergebenden Erleichterungen eingeschränkt werden.
+auf die Kontrollen an ihren inneren Grenzen anzuwenden, vorausgesetzt, dass dadurch in keiner Weise die sich aus diesem Übereinkommen ergebenden Erleichterungen eingeschränkt werden.
 Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
@@ -505,17 +500,13 @@ Art. 3
 
 Organisationen der Kontrollen
 
-1. Sind verschiedene Kontrollen am selben Ort durchzuführen, so treffen die
-zuständigen Dienste alle erforderlichen Vorkehrungen, um sie möglichst gleichzeitig
+1. Sind verschiedene Kontrollen am selben Ort durchzuführen, so treffen die zuständigen Dienste alle erforderlichen Vorkehrungen, um sie möglichst gleichzeitig
 oder unverzüglich nacheinander durchzuführen. Sie bemühen sich, ihre Vorschriften
 bezüglich der Dokumente und Informationen zu koordinieren.
 2. Insbesondere treffen die zuständigen Dienste alle geeigneten Vorkehrungen,
 damit das erforderliche Personal und die benötigten Einrichtungen dort zur Verfügung stehen, wo die Kontrollen durchgeführt werden.
-3. Der Zoll kann auf Grund ausdrücklicher Übertragung der entsprechenden
-Befugnisse durch die zuständigen Dienste in deren Namen alle oder einen Teil der
-Kontrollen durchführen, für die diese Dienste zuständig sind. In diesem Fall sorgen
-diese Dienste dafür, dass dem Zoll die erforderlichen Mittel zur Verfügung gestellt
-werden.
+3. Der Zoll kann auf Grund ausdrücklicher Übertragung der entsprechenden Befugnisse durch die zuständigen Dienste in deren Namen alle oder einen Teil der Kontrollen durchführen, für die diese Dienste zuständig sind. In diesem Fall sorgen diese
+Dienste dafür, dass dem Zoll die erforderlichen Mittel zur Verfügung gestellt werden.
 Art. 4
 
 Ergebnis der Kontrollen
@@ -656,8 +647,7 @@ Kontrolle entsprechend den Erfordernissen des Verkehrs einzurichten;
 –
 
 den Warenverkehr insbesondere durch Abstimmung der Dienstzeiten der
-tierärztlichen Dienste und der Zollstellen sowie durch Genehmigung der
-Abfertigung ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
+tierärztlichen Dienste und der Zollstellen sowie durch Genehmigung der Abfertigung ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
 Ankunft dieser Waren im Voraus mitgeteilt worden ist.
 
 2. Die tierärztliche Kontrolle tierischer Erzeugnisse kann auch im Landesinnern
@@ -846,8 +836,7 @@ technischer Normen entsprechend den Erfordernissen des Verkehrs einzurichten;
 den Warenverkehr insbesondere durch Abstimmung der Dienstzeiten des für
 die Kontrolle der Einhaltung technischer Normen zuständigen Dienstes und
 der Zollstellen sowie durch Genehmigung der Abfertigung verderblicher
-Waren ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die
-Ankunft dieser Waren im Voraus mitgeteilt worden ist.
+Waren ausserhalb der normalen Dienstzeiten zu erleichtern, sofern die Ankunft dieser Waren im Voraus mitgeteilt worden ist.
 
 2. Die Kontrolle der Einhaltung technischer Normen kann auch im Landesinnern
 durchgeführt werden, sofern nachgewiesen werden kann und die Beförderungsmittel
@@ -1054,11 +1043,803 @@ etwas anderes beschliesst.
 
 22
 
+Harmonisierung der Warenkontrollen an den Grenzen
+
+0.631.122
+Anlage 83
+
+Erleichterung der Grenzübertrittsverfahren
+im grenzüberschreitenden Strassenverkehr
+Art. 1
+
+Grundsätze
+
+In Ergänzung der Bestimmungen des Übereinkommens und insbesondere von Anlage 1 werden in dieser Anlage die Massnahmen festgelegt, die im Hinblick auf die
+Erleichterung der Grenzübertrittsverfahren für den grenzüberschreitenden Strassenverkehr durchzuführen sind.
+Art. 2
+
+Erleichterung der Visa-Verfahren für Berufskraftfahrer
+
+1. Die Vertragsparteien sind bestrebt, die Verfahren für die Visaerteilung für im
+grenzüberschreitenden Strassenverkehr tätige Berufskraftfahrer in Einklang mit den
+nationalen vorbildlichen Verfahren für alle Visumantragsteller, den nationalen
+Einwanderungsbestimmungen sowie internationalen Verpflichtungen zu erleichtern.
+2. Die Vertragsparteien kommen überein, regelmässig Informationen über vorbildliche Verfahren zur Erleichterung der Visa-Verfahren für Berufskraftfahrer auszutauschen.
+Art. 3
+
+Grenzüberschreitende Beförderungen auf der Strasse
+
+1. Um den grenzüberschreitenden Warenverkehr zu erleichtern, unterrichten die
+Vertragsparteien regelmässig alle an grenzüberschreitenden Beförderungsleistungen
+beteiligten Parteien harmonisiert und koordiniert über geltende oder geplante Grenzkontrollvorschriften für grenzüberschreitende Beförderungsleistungen auf der Strasse sowie die tatsächliche Lage an den Grenzen.
+2. Die Vertragsparteien sind bestrebt, alle erforderlichen Kontrollverfahren soweit
+wie möglich und nicht nur für den Transitverkehr auf die Ursprungs- und Bestimmungsorte der auf der Strasse beförderten Waren zu verlagern, um Staus an den
+Grenzübergangsstellen zu vermeiden.
+3. Unter Bezugnahme insbesondere auf Artikel 7 dieses Übereinkommens wird
+dringenden Sendungen, z.B. lebenden Tieren und leicht verderblichen Waren, Vorrang eingeräumt. Die zuständigen Dienststellen an den Grenzübergängen werden
+insbesondere:
+(i)
+
+3
+
+die erforderlichen Massnahmen treffen, um die Wartezeiten von ATPgeprüften Fahrzeugen zur Beförderung leicht verderblicher Lebensmittel
+oder für Fahrzeuge zur Beförderung lebender Tiere von ihrer Ankunft an der
+Grenze bis zur verordnungsrechtlichen, Verwaltungs-, Zoll- und Gesundheitskontrolle so kurz wie möglich zu halten;
+
+Eingefügt durch die am 13. Febr. 2008 vom BR genehmigte und am 20. Mai 2008 für die
+Schweiz in Kraft getretene Änd. (AS 2008 4847).
+
+23
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+(ii) sicherstellen, dass die vorgeschriebenen Kontrollen gemäss Unterabsatz (i)
+so rasch wie möglich durchgeführt werden;
+(iii) im Rahmen des Möglichen den Betrieb der erforderlichen Kühleinheiten von
+Fahrzeugen zur Beförderung leicht verderblicher Lebensmittel während des
+Grenzübertritts gestatten, sofern dies nicht wegen des erforderlichen Kontrollverfahrens unmöglich ist;
+(iv) vor allem durch Austausch von Vorabinformationen mit ihren Kollegen in
+den anderen Ländern, die Vertragsparteien sind, zusammenarbeiten, um die
+Grenzübertrittsverfahren für leicht verderbliche Lebensmittel und lebende
+Tiere, bei denen Gesundheitskontrollen durchgeführt werden, zu beschleunigen.
+Art. 4
+
+Fahrzeugkontrolle
+
+1. Die Vertragsparteien, die noch nicht Parteien des Übereinkommens über die
+Annahme einheitlicher Bedingungen für die regelmässige technische Überwachung
+von Radfahrzeugen und die gegenseitige Anerkennung der Überwachung (1997)
+sind, sollten bestrebt sein, in Einklang mit den einschlägigen nationalen und internationalen Rechtsvorschriften den Grenzübertritt von Strassenfahrzeugen zu erleichtern, indem die in diesem Übereinkommen vorgesehene Internationale Bescheinigung der Technischen Überwachung akzeptiert wird. Die Bescheinigung der
+Technischen Überwachung, die seit dem 1. Januar 2004 Bestandteil des Übereinkommens ist, ist als Anhang 1 der Anlage beigefügt.
+2. Zur Erkennung von ATP-geprüften Fahrzeugen, die leicht verderbliche Lebensmittel befördern, können die Vertragsparteien die am jeweiligen Beförderungsmittel
+angebrachten Unterscheidungszeichen und die im Übereinkommen über internationale Beförderungen leicht verderblicher Lebensmittel und über die besonderen
+Beförderungsmittel, die für diese Beförderungen zu verwenden sind (1970) vorgesehene ATP-Bescheinigung oder das Genehmigungsschild verwenden.
+Art. 5
+
+Internationale Fahrzeuggewichtsbescheinigung
+
+1. Zur Beschleunigung des Grenzübertritts sollten die Vertragsparteien in Einklang
+mit den einschlägigen nationalen und internationalen Rechtsvorschriften bestrebt
+sein, wiederholte Fahrzeugwiegeverfahren an Grenzübergängen zu vermeiden,
+indem die Internationale Fahrzeuggewichtsbescheinigung gemäss Anhang 2 akzeptiert und gegenseitig anerkannt wird. Wenn die Vertragsparteien diese Bescheinigungen akzeptieren, werden mit Ausnahme von Stichproben und Kontrollen im Fall
+mutmasslicher Unregelmässigkeiten keine weiteren Gewichtsmessungen durchgeführt. Die in diesen Bescheinigungen verzeichneten Fahrzeuggewichtsmessungen
+werden nur im Ursprungsland der grenzüberschreitenden Beförderungsleistungen
+vorgenommen. Die Ergebnisse dieser Messungen müssen aus den Bescheinigungen
+klar hervorgehen.
+2. Jede Vertragspartei, die die Internationale Fahrzeuggewichtsbescheinigung
+akzeptiert, lässt ein Verzeichnis aller nach internationalen Grundsätzen zugelassenen
+Wiegestationen in dem betreffenden Land sowie alle diesbezüglichen Änderungen
+24
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+0.631.122
+
+veröffentlichen. Das Verzeichnis sowie alle diesbezüglichen Änderungen werden
+zur Verteilung an alle Vertragsparteien und die in Anlage 7 Artikel 2 dieses Übereinkommens genannten internationalen Organisationen dem Exekutivsekretär der
+Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) übermittelt.
+3. Die Mindestvorschriften für zugelassene Wiegestationen, die Grundsätze für die
+Zulassung und die grundlegenden Merkmale der anzuwendenden Wiegeverfahren
+sind in Anhang 2 enthalten.
+Art. 6
+
+Grenzübergangsstellen
+
+Um sicherzustellen, dass die erforderlichen Formalitäten an den Grenzübergangsstellen vereinheitlicht und beschleunigt werden, halten die Vertragsparteien so weit
+wie möglich folgende Mindestanforderungen für Grenzübergangsstellen für den
+grenzüberschreitenden Warenverkehr ein:
+(i)
+
+Einrichtungen, die – entsprechend den Erfordernissen des Handels und in
+Einklang mit der Strassenverkehrsordnung – gemeinsame Kontrollen mit
+den Nachbarstaaten (einzige Anlaufstelle) rund um die Uhr ermöglichen;
+
+(ii) Trennung der einzelnen Verkehrsarten auf beiden Seiten der Grenzen, um
+Fahrzeugen mit gültigen internationalen Zollpapieren bzw. Fahrzeugen, die
+lebende Tiere oder leicht verderbliche Lebensmittel befördern, Vorrang einzuräumen;
+(iii) Kontrollbereiche am Strassenrand für Stichprobenkontrollen von Ladung
+und Fahrzeug;
+(iv) angemessene Parkplätze und Terminals;
+(v) ordnungsgemässe Sanitär-, Sozial- und Telekommunikationseinrichtungen
+für die Fahrer;
+(vi) Unterstützung der Niederlassung von Speditionsunternehmen durch angemessene Einrichtungen an Grenzübergängen, die den Verkehrsunternehmern
+auf Wettbewerbsbasis Dienste anbieten.
+Art. 7
+
+Berichterstattung
+
+In Bezug auf die Artikel 1–6 dieser Anlage führt der Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) alle zwei Jahre
+unter den Vertragsparteien eine Erhebung zu den erzielten Fortschritten bei der
+Verbesserung der Grenzübertrittsverfahren in den betreffenden Ländern durch.
+
+25
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Anhang 1 zu Anlage 8 des Übereinkommens
+
+Internationale Bescheinigung der technischen Überwachung4
+In Einklang mit dem Übereinkommen über die Annahme einheitlicher Bedingungen
+für die regelmässige technische Überwachung von Radfahrzeugen und die gegenseitige Anerkennung der Überwachung (1997), das am 27. Januar 2001 in Kraft trat:
+
+4
+
+26
+
+1.
+
+Anerkannte Technische Überwachungszentren sind zuständig für die Durchführung der Überwachung, die Erteilung des Nachweises für die Einhaltung
+der Überwachungsvorschriften gemäss den einschlägigen, dem Wiener
+Übereinkommen von 1997 beigefügten Regelungen und die Angabe des
+Zeitpunkts, an dem die nächste Überwachung spätestens durchzuführen ist;
+dieser Zeitpunkt ist in Zeile 12.5 der Internationalen Bescheinigung der
+Technischen Überwachung (siehe nachstehendes Muster) anzugeben.
+
+2.
+
+Die Internationale Bescheinigung der Technischen Überwachung enthält die
+nachstehend aufgeführten Angaben. Es kann sich dabei um ein Heft im Format A6 (148 × 105 mm) mit grünem Einband und weissen Seiten handeln
+oder um ein Blatt grünes oder weisses Papier im Format A4
+(210 × 297 mm), das so auf A6-Format gefaltet ist, dass der Teil mit dem
+Unterscheidungszeichen des Staates oder der Vereinten Nationen sich auf
+der gefalteten Bescheinigung oben befindet.
+
+3.
+
+Die Posten der Bescheinigung und ihr Inhalt werden in der Landessprache
+der ausstellenden Vertragspartei unter Beibehaltung der Nummerierung abgedruckt.
+
+4.
+
+Alternativ können auch die in den Ländern, die Vertragspartei des Übereinkommens sind, gebräuchlichen regelmässigen Überwachungsberichte verwendet werden. Ein ausgewählter Bericht ist dem Generalsekretär der Vereinten Nationen zur Information der Vertragsparteien zu übermitteln.
+
+5.
+
+Für handschriftliche, maschinenschriftliche oder rechnergenerierte Einträge
+auf der Internationalen Bescheinigung der Technischen Überwachung, die
+ausschliesslich von den zuständigen Behörden gemacht werden dürfen, sind
+lateinische Buchstaben zu verwenden.
+
+Version vom 1. Jan. 2004.
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+0.631.122
+
+Inhalt der internationalen Bescheinigung der technischen
+Überwachung
+
+Raum für das
+Unterscheidungszeichen des Staates
+oder der VN
+
+.....................................
+(für die technische Überwachung zuständige Verwaltungsbehörde)
+
+................................... 5
+CERTIFICAT INTERNATIONAL DE CONTROLE TECHNIQUE6
+
+5
+6
+
+Titel «INTERNATIONALE BESCHEINIGUNG DER TECHNISCHEN
+ÜBERWACHUNG» in Landessprache.
+Titel in französischer Sprache.
+
+27
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Internationale Bescheinigung der technischen Überwachung
+1.
+
+Kennzeichen (Zulassungsnummer)....................................................................
+
+2.
+
+Fahrzeug-Identifizierungsnummer.....................................................................
+
+3.
+
+Erstzulassung nach Herstellung (Staat, Behörde)7 ............................................
+
+4.
+
+Datum der Erstzulassung nach Herstellung .......................................................
+
+5.
+
+Datum der technischen Überwachung ...............................................................
+
+Konformitätsbescheinigung
+6.
+
+Diese Bescheinigung wird erteilt für das unter Nummer 1 und 2 bestimmte
+Fahrzeug, das an dem unter Nummer 5 genannten Datum mit der/den Regelung(en) im Anhang zum Übereinkommen über die Annahme einheitlicher
+Bedingungen für die regelmässige technische Überwachung von Radfahrzeugen und die gegenseitige Anerkennung der Überwachung von 1997
+konform ist.
+
+7.
+
+Das Fahrzeug muss gemäss der/den Regelung(en) unter Nummer 6 der
+nächsten technischen Überwachung unterzogen werden bis spätestens:
+Datum (Monat/Jahr)...........................................................................................
+
+8.
+
+Ausgestellt von...................................................................................................
+
+9.
+
+In (Ort) ...............................................................................................................
+
+10. Datum.................................................................................................................
+
+11. Unterschrift8 .......................................................................................................
+
+7
+8
+
+28
+
+Falls verfügbar, Behörde und Staat, durch die das Fahrzeug nach der Herstellung
+erstmalig zugelassen wurde.
+Siegel oder Stempel der Behörde, die die Bescheinigung ausstellt.
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+12.
+
+0.631.122
+
+Weitere regelmässige technische Überwachung9
+
+12.1 Durchgeführt von (Technisches Überwachungszentrum)10
+12.2 (Stempel)
+12.3 Datum..............................................................................................................
+12.4 Unterschrift .....................................................................................................
+12.5 Nächste Überwachung spätestens (Monat/Jahr) .............................................
+
+9
+10
+
+Die Nummern 12.1–12.5 sind zu wiederholen, falls die Bescheinigung für die weitere
+jährliche regelmäßige technische Überwachung verwendet wird.
+Name, Anschrift, Staat des von der zuständigen Behörde zugelassenen Technischen
+Überwachungszentrums.
+
+29
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Anhang 2 zu Anlage 8 des Übereinkommens
+
+Internationale Fahrzeuggewichtsbescheinigung
+1. Ziel der Internationalen Fahrzeuggewichtsbescheinigung (International Vehicle
+Weight Certificate, IVWC) ist die Erleichterung der Grenzübertrittsverfahren und
+insbesondere die Vermeidung der wiederholten Gewichtsmessung von Strassengüterfahrzeugen, die in den Ländern der Vertragsparteien unterwegs sind. Die Angaben in ordnungsgemäss ausgefüllten, von den Vertragsparteien akzeptierten Bescheinigungen werden von den zuständigen Behörden der Vertragsparteien als
+gültige Gewichtsmessung akzeptiert. Die zuständigen Behörden fordern keine zusätzlichen Gewichtsmessungen, mit Ausnahme von Stichproben und Kontrollen im
+Fall mutmasslicher Unregelmässigkeiten.
+2. Die Internationale Fahrzeuggewichtsbescheinigung, die dem nachstehend abgebildeten Muster entspricht, wird in jeder Vertragspartei, die diese Bescheinigungen
+akzeptiert, unter Aufsicht einer dafür benannten Regierungsbehörde nach dem in der
+beigefügten Bescheinigung beschriebenen Verfahren erteilt und verwendet.
+3. Die Verwendung der Bescheinigung durch die Verkehrsunternehmen ist fakultativ.
+4. Die Vertragsparteien, die diese Bescheinigungen akzeptieren, bevollmächtigen
+zugelassene Wiegestationen, gemeinsam mit dem Betreiber/Fahrer des Strassengüterfahrzeugs die Internationale Fahrzeuggewichtsbescheinigung gemäss folgenden
+Mindestvorschriften auszufüllen:
+(a) Die Wiegestationen werden mit zertifizierten Waagen ausgerüstet. Zur
+Durchführung der Gewichtsmessung können die Vertragsparteien, die diese
+Bescheinigungen akzeptieren, die Methode und Instrumente, die ihnen geeignet erscheinen, auswählen. Die Vertragsparteien, die diese Bescheinigungen akzeptieren, gewährleisten die Eignung der Wiegestationen, beispielsweise durch eine Bescheinigung oder Bewertung, und stellen die
+Verwendung geeigneter Waagen, qualifizierten Personals und nachweislicher Qualitätskontrollsysteme und Prüfverfahren sicher.
+(b) Die Wiegestationen und ihre Instrumente werden gut gewartet. Die Instrumente werden regelmässig durch die für Gewichte und Masse zuständigen
+Behörden überprüft und versiegelt. Die Waagen, ihre höchstzulässigen
+Messfehler und ihre Verwendung sind mit den Empfehlungen der Internationalen Organisation für gesetzliches Messwesen (OIML) konform.
+(c) Die Wiegestationen werden mit Waagen ausgerüstet, die:
+– entweder der OIML-Empfehlung R 76 «Nicht selbsttätige Waagen»,
+Genauigkeitsklasse III oder darüber;
+– oder der OIML-Empfehlung R 134 «Selbsttätige Instrumente zum Wiegen von Strassenfahrzeugen während der Fahrt», Genauigkeitsklasse II
+oder darüber, entsprechen; höhere Messfehlerwerte können bei Einzelachslastmessungen auftreten.
+
+30
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+0.631.122
+
+5. In Ausnahmefällen und vor allem bei mutmasslichen Unregelmässigkeiten oder
+auf Ersuchen des Verkehrsunternehmers/Fahrers des betreffenden Strassenfahrzeugs
+können die zuständigen Behörden das Fahrzeug erneut wiegen. Stellen die Kontrollbehörden in einer Vertragspartei, die diese Bescheinigungen akzeptiert, fest, dass
+eine Wiegestation wiederholt Falschmessungen liefert, so treffen die zuständigen
+Behörden des Landes der Wiegestation geeignete Massnahmen, um sicherzustellen,
+dass dies nicht wieder vorkommt.
+6. Die Musterbescheinigung kann in allen Sprachen der Vertragsparteien, die diese
+Bescheinigungen akzeptieren, reproduziert werden, sofern das Layout der Bescheinigung und die Anordnung der einzelnen Posten nicht verändert werden.
+7. Jede Vertragspartei, die diese Bescheinigungen akzeptiert, lässt ein Verzeichnis
+aller nach internationalen Grundsätzen zugelassenen Wiegestationen in dem betreffenden Land sowie alle diesbezüglichen Änderungen veröffentlichen. Das Verzeichnis sowie alle diesbezüglichen Änderungen werden zur Verteilung an alle Vertragsparteien und die in Anlage 7 Artikel 2 dieses Übereinkommens genannten
+internationalen Organisationen dem Exekutivsekretär der Wirtschaftskommission
+der Vereinten Nationen für Europa (UNECE) übermittelt.
+8. (Übergangsbestimmung) Da derzeit nur sehr wenige Wiegestationen mit Waagen
+ausgerüstet sind, mit denen die Achslast von Einzelachsen oder Achsgruppen bestimmt werden kann, kommen die Vertragsparteien, die diese Bescheinigungen
+akzeptieren, überein, dass während eines Übergangszeitraums, der zwölf Monate
+nach Inkrafttreten dieser Anlage abläuft, das Bruttogewicht des Fahrzeugs gemäss
+Nummer 7.3 der Internationalen Fahrzeuggewichtsbescheinigung ausreichend ist
+und von den zuständigen nationalen Behörden akzeptiert wird.
+
+31
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+INTERNATIONALE FAHRZEUGGEWICHTSBESCHEINIGUNG (IVWC)
+Gemäß den Bestimmungen von Anlage 8 - Erleichterung der Grenzübertrittsverfahren im
+grenzüberschreitenden Straßenverkehr - des Internationalen Übereinkommens zur Harmonisierung der
+Warenkontrollen an den Grenzen, 1982
+
+VEREINTE NATIONEN
+WIRTSCHAFTSKOMMISSION
+FÜR EUROPA
+UNECE
+
+Gültig für den grenzüberschreitenden Straßengüterverkehr
+
+Durch den/die Verkehrsunternehmer/Fahrer des Straßengüterfahrzeugs VOR dem Wiegen des Fahrzeugs auszufüllen
+1. Verkehrsunternehmen (Name und Anschrift, einschließlich Land)
+
+Tel.-Nr.
+
+Fax-Nr.
+
+E-Mail
+2. Beförderungspapier Nr.
+
+1
+
+Carnet-TIR-Nr. (ggf.)
+
+2
+
+3. Einzelheiten des Straßengüterfahrzeugs
+3.1 Kennzeichen
+
+Sattelzugmaschine/LKW
+
+3.2. Federungssystem
+
+Sattelzugmaschine/LKW
+Luft
+Mechanik
+
+Sattelanhänger/Anhänger
+
+Sattelanhänger/Anhänger
+Luft
+Mechanik
+
+Sonstiges
+
+Sonstiges
+
+Vom Betreiber der zugelassenen Wiegestation auszufüllen
+4. Zugelassene Wiegestation (Name und Anschrift, einschließlich Land)
+
+5. Fahrzeuggewichtsmessungsnummer
+
+3
+
+4
+
+6. Datum der Erteilung (Tag/ Monat/ Jahr)
+Genauigkeitsklasse der Waage
+Klasse II ……… Klasse III
+und/oder
+<0,5 ………………
+1…………. 2
+4.2 Datum der letzten Eichung
+7. Gewichtsmessung von Straßengüterfahrzeugen (Original- und amtliche Aufzeichnung der Wiegestation sind dieser Bescheinigung
+beizufügen)
+5
+7.1 Straßengüterfahrzeugtyp
+4.1.
+
+7.2 Achslastmessung, in kg
+Angetrieben
+
+Nicht angetrieben
+
+Einzelachse
+
+Tandem-Achse
+
+Sattelzugmaschine/LKW
+
+Sattelanhänger/Anhänger
+
+Dreifachachse
+
+Erste Achse
+Zweite Achse
+Dritte Achse
+Vierte Achse
+Fünfte Achse
+Sechste Achse
+
+6
+
+7.3 Messung des Bruttogewichts, in kg
+
+8. Besondere Gewichtsmerkmale
+
+8.3. Anzahl der Ersatzreifen
+8.4 Zahl der während des Wiegens im Fahrzeug
+befindlichen Personen
+
+8.1. Mit dem Motor verbundene(r) Tank(s)
+Fassungsvermögen gefüllt zu
+
+¼
+
+½
+
+¾
+
+1/1
+
+8.2 Zusätzliche(r) Tank(s) (für Kühlmittel usw.)
+Fassungsvermögen gefüllt zu
+
+¼
+
+½
+
+¾
+
+1/1
+
+1
+2
+3
+4
+5
+6
+
+32
+
+8.5 Anhebbare Achse
+Ja
+
+Ich erkläre, dass die vorstehenden Gewichtsmessungen vom Unterzeichneten
+ordnungsgemäß bei einer zugelassenen Wiegestation ausgeführt wurden.
+Name des Betreibers der Wiegestation
+
+Gesamtbruttogewicht
+des Fahrzeugs
+
+Unterschrift
+
+Zum Beispiel: Nummer des CMR-Frachtbriefs.
+Gemäss dem TIR-Übereinkommen, 1975.
+Siehe Anmerkungen auf Seite 2.
+Gemäss OIML-Empfehlung R 76 und/oder Empfehlung R 134
+Fahrzeugtypcode wie in den beigefügten Skizzen, z.B.: A2 oder A2S2.
+Bei mehr als sechs Achsen: unter «Bemerkungen» auf Seite 2 angeben.
+
+Siegel
+
+Nein
+
 0.631.122
 
 Harmonisierung der Warenkontrollen an den Grenzen
 
-Geltungsbereich am 9. Februar 20073
+Durch den/die Verkehrsunternehmer/Fahrer des Straßengüterfahrzeugs NACH dem Wiegen des Fahrzeuges auszufüllen
+
+Ich erkläre hiermit, dass
+
+Datum
+
+(1)
+
+die auf der vorigen Seite angegebenen Gewichtsmessungen von der vorstehend
+genannten Wiegestation durchgeführt wurden,
+
+(2)
+
+die Angaben (1) bis (8) ordnungsgemäß ausgefüllt wurden und
+
+(3)
+
+nach dem Wiegen bei der vorstehend genannten Wiegestation dem Straßengüterfahrzeug
+keine zusätzliche Ladung hinzugefügt wurde.
+Name des/der Fahrer(s) des Straßengüterfahrzeugs
+
+Unterschrift(en)
+
+Bemerkungen (ggf.):
+
+Anmerkungen
+Die Fahrzeuggewichtsmessungsnummer besteht aus drei mit Bindestrich verbundenen Datenelementen:
+(1) Ländercode (gemäß UN-Übereinkommen über den Straßenverkehr, 1968).
+(2) Zweistelliger Code zur Bestimmung der nationalen Wiegestation.
+(3) (Mindestens) fünfstelliger Code zur Bestimmung der einzelnen Gewichtsmessungen.
+Beispiel: GR-01-23456 oder RO-14-000510.
+Diese Seriennummer muss mit der Nummer in den Aufzeichnungen der Wiegestation übereinstimmen.
+
+33
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Internationale Fahrzeuggewichtsbescheinigung (IVWC)
+Rechtsgrundlage
+Die Internationale Fahrzeuggewichtsbescheinigung wurde gemäss den Bestimmungen von
+Anlage 8 – Erleichterung der Grenzübertrittsverfahren im grenzüberschreitenden Strassenverkehr – des Internationalen Übereinkommens zur Harmonisierung der Warenkontrollen
+an den Grenzen, 1982 erstellt.
+Zielsetzung
+Durch die Internationale Fahrzeuggewichtsbescheinigung sollen wiederholte Gewichtsmessungen – vor allem an Grenzübergängen – von Strassengüterfahrzeugen, die im grenzüberschreitenden Verkehr unterwegs sind, vermieden werden. Die Verwendung dieser Bescheinigung durch die Verkehrsunternehmen ist fakultativ.
+Verfahren
+Wenn die Vertragsparteien die (a) durch den Betreiber einer zugelassenen Wiegestation und
+(b) durch den/die Verkehrsunternehmer/Fahrer des Strassengüterfahrzeugs ordnungsgemäss
+ausgefüllte Internationale Fahrzeuggewichtsbescheinigung akzeptieren, so wird sie von den
+zuständigen Behörden der Vertragsparteien als gültige Gewichtmessung akzeptiert und
+anerkannt. Grundsätzlich akzeptieren die zuständigen Behörden die Angaben in dieser
+Bescheinigung als gültig und fordern keine zusätzlichen Gewichtsmessungen. Um Missbrauch vorzubeugen, können die zuständigen Behörden jedoch in Ausnahmefällen und vor
+allem bei mutmasslichen Unregelmässigkeiten das Fahrzeuggewicht gemäss den nationalen
+Rechtsvorschriften überprüfen.
+Gewichtsmessungen zur Erstellung dieser Bescheinigung werden auf Antrag des/der
+Verkehrsunternehmer(s)/Fahrer(s) des Strassengüterfahrzeugs, dessen Fahrzeug in einer der
+Vertragsparteien, die diese Bescheinigungen akzeptieren, zugelassen ist, von anerkannten
+Wiegestationen durchgeführt, wobei die Kosten auf die geleisteten Dienste begrenzt sind.
+Für die Zwecke dieser Bescheinigung werden die anerkannten Wiegestationen mit Waagen
+ausgerüstet, die
+– entweder der OIML-Empfehlung R 76 «Nicht selbsttätige Waagen», Genauigkeitsklasse III oder darüber,
+– oder der OIML-Empfehlung R 134 «Selbsttätige Instrumente zum Wiegen von
+Strassenfahrzeugen während der Fahrt», Genauigkeitsklasse II oder darüber, entsprechen; höhere Messfehlerwerte können bei Einzelachslastmessungen auftreten.
+Sanktionen
+Verkehrsunternehmer/Fahrer von Strassengüterfahrzeugen unterliegen hinsichtlich falscher
+Erklärungen in der Internationalen Fahrzeuggewichtsbescheinigung den nationalen Rechtsvorschriften.
+Bei der Bestimmung der Rechtsgültigkeit der Gewichtsmessung(en) ist für jede Waage eine
+Schätzung des möglichen Messfehlers vorzunehmen. Dieser Fehlerwert, der sich aus dem
+Grundfehler der Wiegeausrüstung und dem auf externe Faktoren zurückzuführenden
+Messfehler zusammensetzt, ist vom gemessenen Gewicht abzuziehen, um sicherzustellen,
+dass ein mögliches Übergewicht nicht durch die Ungenauigkeit der Waage und/oder das
+Wiegeverfahren verursacht wird.
+Daher werden gegen Verkehrsunternehmer, die diese Bescheinigung verwenden, keine
+Geldbussen verhängt, sofern die in dieser Bescheinigung angegebene(n) Gewichtsmessung(en) abzüglich des höchsten möglichen Messfehlers (d.h. maximal 2 vom Hundert oder
+800 kg bei einem 40-t-Fahrzeug) das höchstzulässige Gesamtgewicht gemäss den nationalen Rechtsvorschriften nicht überschreitet/überschreiten.
+
+34
+
+0.631.122
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+Anlage zur internationalen Fahrzeuggewichtsbescheinigung (IVWC)
+Skizzen von Strassengüterfahrzeugtypen gemäss Nummer 7.1 der IVWC
+Nr.
+
+Strassengüterfahrzeuge
+
+Fahrzeugtyp
+* bedeutet erste alternative
+Radachsenkonfiguration
+** bedeutet zweite alternative Radachsenkonfiguration
+
+Abstand zwischen den
+Radachsen (m)1
+1 Keine Angabe,
+wenn nicht relevant
+
+A2
+
+D < 4.0
+
+A2*
+
+D ≥ 4.0
+
+I. Einzelfahrzeuge
+1
+D
+
+2
+D
+
+3
+
+A3
+
+4
+
+A4
+
+5
+
+A3*
+
+6
+
+A4*
+
+7
+
+A5
+
+35
+
+0.631.122
+
+Nr.
+
+Zollordnung im allgemeinen
+
+Strassengüterfahrzeuge
+
+Fahrzeugtyp
+* bedeutet erste alternative
+Radachsenkonfiguration
+** bedeutet zweite alternative Radachsenkonfiguration
+
+Abstand zwischen den
+Radachsen (m)1
+1 Keine Angabe,
+wenn nicht relevant
+
+II. Fahrzeugkombination
+(Lastzüge gemäss dem Übereinkommen über den Strassenverkehr [1968],
+Kapitel I Artikel 1 Buchstabe [t])
+
+36
+
+1
+
+A2T2
+
+2
+
+A2T3
+
+3
+
+A3T2
+
+4
+
+A3T3
+
+5
+
+A3T3*
+
+6
+
+A2C2
+
+7
+
+A2C3
+
+8
+
+A3C2
+
+9
+
+A3C3
+
+10
+
+A2C1
+
+11
+
+A3C1
+
+0.631.122
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+Nr.
+
+Strassengüterfahrzeuge
+
+Fahrzeugtyp
+* bedeutet erste alternative
+Radachsenkonfiguration
+** bedeutet zweite alternative Radachsenkonfiguration
+
+Abstand zwischen den
+Radachsen (m)1
+1 Keine Angabe,
+wenn nicht relevant
+
+III. Gelenkfahrzeuge
+1
+
+mit 3
+Achsen
+
+2
+
+mit 4
+Achsen
+(Einzeloder
+TandemAchsen)
+
+A2S1
+A2S2
+
+D ≤ 2.0
+
+A2S2*
+
+D > 2.0
+
+A3S1
+A2S3
+A2S3*
+A2S3**
+
+3
+
+Mit 5
+oder 6
+Achsen
+(Einzel-,
+Tandemoder
+DreifachAchsen)
+
+A3S2
+
+D ≤ 2.0
+
+A3S2*
+
+D > 2.0
+
+A3S3
+A3S3*
+A3S3**
+Ohne Skizze
+
+AnSn
+
+37
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Geltungsbereich am 9. Februar 200711
 Vertragsstaaten
 
 Ratifikation
@@ -1241,16 +2022,16 @@ Schweiz*
 21. April
 1986
 
-3
+11
+
+38
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
-23
-
 0.631.122
 
-Zollordnung im allgemeinen
+Harmonisierung der Warenkontrollen an den Grenzen
 
 Vertragsstaaten
 
@@ -1357,10 +2138,16 @@ Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Erklärungen
 Schweiz
 Das Übereinkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange
-dieses durch einen Zollanschlussvertrag4 mit der Schweiz verbunden ist.
+dieses durch einen Zollanschlussvertrag12 mit der Schweiz verbunden ist.
 
-4
-
-24
+12
 
 SR 0.631.112.514
+
+39
+
+0.631.122
+
+40
+
+Zollordnung im allgemeinen
