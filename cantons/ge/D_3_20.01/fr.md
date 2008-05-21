@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "D 3 20.01"
-title: "Règlement d'application de la loi sur l'imposition à la source des personnes physiques et morales"
+title: "Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/175585/fr"
+version: "2008-05-22"
+source: "https://www.lexfind.ch/tolv/175592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31438"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur
-l'imposition à la source des personnes
+Règlement d’application de la loi sur
+l’imposition à la source des personnes
 physiques et morales
 (RISP)
 
@@ -20,54 +20,54 @@ Tableau historique
 du 12 décembre 1994
 (Entrée en vigueur : 1er janvier 1995)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 28 de la loi sur l'imposition à la source des personnes physiques et morales, du 23 septembre 1994 (ci-après : loi),
-vu la loi sur l'imposition des personnes physiques - Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression
-à froid (LIPP-V), du 22 septembre 2000 (ci-après : loi LIPP-V),(8)
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 28 de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994 (ci-après : loi);
+vu la loi sur l’imposition des personnes physiques – Détermination du revenu net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la
+progression à froid (LIPP-V), du 22 septembre 2000 (ci-après : loi LIPP‑V),(8)
 arrête :
 Art. 1 Barèmes A, B et I
 1 Les barèmes prévus aux articles 3 et 4 de la loi sont, pour le revenu brut de la période en cause (prestations en nature comprises) et compte tenu de la
-situation familiale, les suivants : voir tableaux annexés pour l'année fiscale 2008.(15)
-2 L'état civil pris en considération, ainsi que les charges de famille et les frais de garde au sens de l'article 14 de la loi LIPP-V, sont ceux du contribuable au 31
-décembre de l'année en cours ou à la date de fin d'assujettissement si elle est antérieure.(8)
+situation familiale, les suivants : voir tableaux annexés pour l'année fiscale 2008. (15)
+2 L’état civil pris en considération, ainsi que les charges de famille et les frais de garde au sens de l’article 14 de la loi LIPP-V, sont ceux du contribuable au
+31 décembre de l’année en cours ou à la date de fin d’assujettissement si elle est antérieure. (8)
 Barème D
 
-3 En dérogation à l'alinéa 1, le taux d'impôt pour le revenu brut des contribuables exerçant une activité accessoire, ainsi que pour les revenus acquis en
-compensation, mentionnés à l'article 2, alinéa 3, est de 8%. Est accessoire toute activité dont la durée hebdomadaire est inférieure à 15 heures et dont le revenu
+3 En dérogation à l’alinéa 1, le taux d’impôt pour le revenu brut des contribuables exerçant une activité accessoire, ainsi que pour les revenus acquis en
+compensation, mentionnés à l’article 2, alinéa 3, est de 8%. Est accessoire toute activité dont la durée hebdomadaire est inférieure à 15 heures et dont le revenu
 mensuel brut est inférieur à 2 000 F.
 Art. 2 Revenus acquis en compensation
-1 Sont soumis à l'impôt à la source selon l'article 2 de la loi, tous les revenus acquis en compensation du revenu de l'activité lucrative résultant du rapport de
-travail, y compris ceux provenant de l'assurance-maladie, de l'assurance-accidents, de l'assurance-invalidité et de l'assurance-chômage. En font partie
+1 Sont soumis à l’impôt à la source selon l’article 2 de la loi, tous les revenus acquis en compensation du revenu de l’activité lucrative résultant du rapport de
+travail, y compris ceux provenant de l’assurance-maladie, de l’assurance-accidents, de l’assurance-invalidité et de l’assurance-chômage. En font partie
 notamment les allocations journalières, les indemnités, les rentes partielles et les prestations en capital en tenant lieu.
 Barèmes A et B et I(1)
-2 L'impôt est retenu sur la base du barème correspondant de l'article 1, alinéa 1, sur :
-a) les indemnités versées par l'employeur en cas de licenciement ou à la fin des rapports de service ainsi que sur toutes autres indemnités en capital qu'il
+2 L’impôt est retenu sur la base du barème correspondant de l’article 1, alinéa 1, sur :
+a) les indemnités versées par l’employeur en cas de licenciement ou à la fin des rapports de service ainsi que sur toutes autres indemnités en capital qu’il
 verse en remplacement des prestations périodiques, au taux qui serait applicable si une rente annuelle était versée au lieu de la prestation unique;
-b) les allocations journalières et les autres revenus acquis en compensation versés par l'employeur, avec les revenus de l'activité lucrative;
+b) les allocations journalières et les autres revenus acquis en compensation versés par l’employeur, avec les revenus de l’activité lucrative;
 Barème D
 
-3 L'impôt est retenu aux taux de l'article 1, alinéa 3, sur les allocations journalières et les autres revenus acquis en compensation qui sont versés par l'assureur.
-Art. 3 Rectification de l'impôt à la source
-L'administration fiscale cantonale rectifie l'imposition, après la fin de l'exercice, dans les cas suivants :
+3 L’impôt est retenu aux taux de l’article 1, alinéa 3, sur les allocations journalières et les autres revenus acquis en compensation qui sont versés par l’assureur.
+Art. 3 Rectification de l’impôt à la source
+L’administration fiscale cantonale rectifie l’imposition, après la fin de l’exercice, dans les cas suivants :
 a) lorsque les époux, faisant ménage commun, exercent tous deux une activité lucrative dans le canton et sont, de ce fait, soumis à la retenue calculée
 selon le barème A, sans charges de famille;
-b) lorsque le contribuable a exercé au cours de l'exercice plusieurs activités;
-c) lorsque, en plus des revenus de son activité lucrative, le contribuable a acquis des revenus en compensation au sens de l'article 2.
+b) lorsque le contribuable a exercé au cours de l’exercice plusieurs activités;
+c) lorsque, en plus des revenus de son activité lucrative, le contribuable a acquis des revenus en compensation au sens de l’article 2.
 Art. 4(8) Déductions supplémentaires
-Sur réclamation du contribuable (article 23 de la loi), l'administration fiscale cantonale admet les déductions supplémentaires suivantes :
-a) les versements à une institution de prévoyance professionnelle pour le rachat d'années d'assurance et la finance d'entrée, ainsi qu'à une institution
+Sur réclamation du contribuable (article 23 de la loi), l’administration fiscale cantonale admet les déductions supplémentaires suivantes :
+a) les versements à une institution de prévoyance professionnelle pour le rachat d’années d’assurance et la finance d’entrée, ainsi qu’à une institution
 reconnue de prévoyance individuelle liée, au sens et dans les limites admises par le droit fédéral en matière de prévoyance et par la loi LIPP-V;
-b) les pensions alimentaires et les contributions d'entretien au sens de l'article 5 de la loi LIPP-V;
-c) les frais de garde au sens et dans les limites admises par l'article 7 de la loi LIPP-V.
+b) les pensions alimentaires et les contributions d’entretien au sens de l’article 5 de la loi LIPP-V;
+c) les frais de garde au sens et dans les limites admises par l’article 7 de la loi LIPP-V.
 Art. 5 Artistes, sportifs et conférenciers
-1 Les recettes journalières (art. 8, al. 3, de la loi) sont égales aux revenus bruts, déduction faite des frais d'acquisition du revenu directement liés à la
+1 Les recettes journalières (art. 8, al. 3, de la loi) sont égales aux revenus bruts, déduction faite des frais d’acquisition du revenu directement liés à la
 manifestation, divisés par le nombre de jours de représentations et de répétitions.
-2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer le taux de l'impôt si la part de chaque membre n'est pas connue ou est
+2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer le taux de l’impôt si la part de chaque membre n’est pas connue ou est
 difficile à déterminer.
-3 Pour la déduction des frais d'acquisition du revenu, un montant forfaitaire de 20% des revenus bruts est admis. La justification de frais plus élevés demeure
+3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de 20% des revenus bruts est admis. La justification de frais plus élevés demeure
 réservée.
 Art. 6 Montant minimum
-L'impôt à la source n'est pas prélevé lorsque les revenus bruts imposables sont inférieurs à :
+L’impôt à la source n’est pas prélevé lorsque les revenus bruts imposables sont inférieurs à :
 a)
 
 pour les artistes, sportifs et conférenciers (art. 8 de la loi)
@@ -93,45 +93,50 @@ pour les créanciers hypothécaires (art. 13 de la loi)
 300 F par année civile.
 
 Art. 7 Obligations du débiteur de la prestation
-1 L'impôt est échu au moment du paiement, du virement, de l'inscription au crédit ou de l'imputation de la prestation imposable. Il doit être versé au
-département, mensuellement, dans les 10 jours qui suivent l'échéance de la prestation imposable, avec un décompte de paiement. Le département peut, si les
+1 L’impôt est échu au moment du paiement, du virement, de l’inscription au crédit ou de l’imputation de la prestation imposable. Il doit être versé au
+département, mensuellement, dans les 10 jours qui suivent l’échéance de la prestation imposable, avec un décompte de paiement. Le département peut, si les
 montants en question sont de faible importance, fixer des délais de versement plus longs, mais qui ne doivent pas dépasser une année. (3)
-2 Le débiteur de la prestation établit pour chaque contribuable soumis à la retenue à la source, à la fin de l'année ou de l'assujettissement, une attestation en 3
-exemplaires mentionnant l'état civil au 31 décembre ou à la date de fin d'assujettissement, le salaire ou revenu imposé, la période pendant laquelle il a été
+2 Le débiteur de la prestation établit pour chaque contribuable soumis à la retenue à la source, à la fin de l’année ou de l’assujettissement, une attestation en 3
+exemplaires mentionnant l’état civil au 31 décembre ou à la date de fin d’assujettissement, le salaire ou revenu imposé, la période pendant laquelle il a été
 obtenu, le montant de la retenue et le barème applicable; un exemplaire est remis au contribuable pour tenir lieu de quittance, un autre au département; la date
-de la remise au contribuable doit être indiquée sur l'attestation.(8)
-3 Le débiteur de la prestation imposable a l'obligation de vérifier la situation du contribuable au moyen de pièces officielles, sur la base d'une déclaration pour le
-prélèvement de l'impôt à la source que le contribuable doit remplir.(8)
-4 Le débiteur de la prestation doit établir la liste récapitulative de toutes les retenues effectuées durant l'année et la remettre au département jusqu'à la fin du
-mois de janvier de l'année suivante au plus tard.
-Art. 7A(10) Obligation d'annoncer des employeurs
+de la remise au contribuable doit être indiquée sur l’attestation.(8)
+3 Le débiteur de la prestation imposable a l’obligation de vérifier la situation du contribuable au moyen de pièces officielles, sur la base d’une déclaration pour le
+prélèvement de l’impôt à la source que le contribuable doit remplir.(8)
+4 Le débiteur de la prestation doit établir la liste récapitulative de toutes les retenues effectuées durant l’année et la remettre au département jusqu’à la fin du
+mois de janvier de l’année suivante au plus tard.
 
+Art. 7A(16) Dépôt des listes récapitulatives
+1 Les listes récapitulatives des retenues d’impôt peuvent être déposées soit par des moyens de transmission électronique des données, aux conditions spécifiées
+par le département, soit sur les formulaires officiels.
+2 Lorsque les relevés ne satisfont pas aux exigences requises, le débiteur des prestations imposables est invité par l’administration fiscale cantonale à remédier
+dans un délai raisonnable au défaut constaté.
+Art. 7B(16) Obligation d'annoncer des employeurs
 Les employeurs qui engagent des ressortissants des Etats membres de la Communauté européenne (CE) et de l'Association européenne de libre échange (AELE)
 ont l'obligation de les annoncer à l'administration fiscale, dans les huit jours suivant le début de leur occupation, au moyen du formulaire d'annonce prévu à cet
 effet.
 Art. 8 Intérêts moratoires
-Les intérêts moratoires prévus à l'article 364, alinéa 2, de la loi générale sur les contributions publiques se calculent sur tous les montants impayés pour quelque
+Les intérêts moratoires prévus à l’article 364, alinéa 2, de la loi générale sur les contributions publiques se calculent sur tous les montants impayés pour quelque
 raison que ce soit, dans la mesure où ils sont finalement dus.
-Art. 9 Bénéficiaires des rentes domiciliés à l'étranger
-1 Selon les articles 10 et 11 de la loi, les rentes sont soumises à l'impôt à la source sous réserve des dispositions contraires des conventions de double
+Art. 9 Bénéficiaires des rentes domiciliés à l’étranger
+1 Selon les articles 10 et 11 de la loi, les rentes sont soumises à l’impôt à la source sous réserve des dispositions contraires des conventions de double
 imposition.
-2 Si la retenue à la source ne doit pas avoir lieu parce que la compétence d'imposer appartient à l'autre Etat, il incombe au débiteur de la prestation imposable
-de s'assurer au moyen de pièces officielles de la réalité du domicile du bénéficiaire dans cet autre Etat.
-Art. 10 Bénéficiaires de prestations en capital domiciliés à l'étranger
-1 Les prestations en capital visées à l'article 11 de la loi de même que les prestations en capital découlant d'une activité régie par le droit public au sens de
-l'article 10 de la loi sont toujours soumises à l'impôt à la source.
-2 Lorsque l'imposition s'avère contraire à des dispositions d'une convention de double imposition, l'impôt à la source prélevé est remboursé sans intérêt si le
-bénéficiaire de la prestation en capital en fait la demande dans les trois ans depuis l'échéance de la prestation en joignant à sa demande une attestation de
-l'autorité fiscale compétente de l'autre Etat contractant certifiant qu'elle a connaissance du versement de ce capital.
-Art. 11(8) Passage de l'imposition à la source à la taxation ordinaire
-1 La personne imposée à la source qui obtient un permis d'établissement ou dont le conjoint obtient un permis d'établissement est taxée selon la procédure
-ordinaire pour toute la période fiscale. L'impôt à la source déjà retenu est imputé sur l'impôt ordinaire.
-2 En cas de mariage avec une personne de nationalité suisse ou au bénéfice d'un permis d'établissement, le contribuable imposé à la source est taxé selon la
-procédure ordinaire pour toute la période fiscale. L'impôt à la source déjà retenu est imputé sur l'impôt ordinaire.
-Passage de l'imposition ordinaire à l'imposition à la source
+2 Si la retenue à la source ne doit pas avoir lieu parce que la compétence d’imposer appartient à l’autre Etat, il incombe au débiteur de la prestation imposable
+de s’assurer au moyen de pièces officielles de la réalité du domicile du bénéficiaire dans cet autre Etat.
+Art. 10 Bénéficiaires de prestations en capital domiciliés à l’étranger
+1 Les prestations en capital visées à l’article 11 de la loi de même que les prestations en capital découlant d’une activité régie par le droit public au sens de
+l’article 10 de la loi sont toujours soumises à l’impôt à la source.
+2 Lorsque l’imposition s’avère contraire à des dispositions d’une convention de double imposition, l’impôt à la source prélevé est remboursé sans intérêt si le
+bénéficiaire de la prestation en capital en fait la demande dans les trois ans depuis l’échéance de la prestation en joignant à sa demande une attestation de
+l’autorité fiscale compétente de l’autre Etat contractant certifiant qu’elle a connaissance du versement de ce capital.
+Art. 11(8) Passage de l’imposition à la source à la taxation ordinaire
+1 La personne imposée à la source qui obtient un permis d’établissement ou dont le conjoint obtient un permis d’établissement est taxée selon la procédure
+ordinaire pour toute la période fiscale. L’impôt à la source déjà retenu est imputé sur l’impôt ordinaire.
+2 En cas de mariage avec une personne de nationalité suisse ou au bénéfice d’un permis d’établissement, le contribuable imposé à la source est taxé selon la
+procédure ordinaire pour toute la période fiscale. L’impôt à la source déjà retenu est imputé sur l’impôt ordinaire.
+Passage de l’imposition ordinaire à l’imposition à la source
 
-3 Le travailleur étranger qui ne possède pas de permis d'établissement et qui divorce ou se sépare (séparation de fait ou de corps) de son conjoint de nationalité
-suisse ou au bénéfice d'un permis d'établissement est soumis à l'impôt à la source pour toute la période fiscale.
+3 Le travailleur étranger qui ne possède pas de permis d’établissement et qui divorce ou se sépare (séparation de fait ou de corps) de son conjoint de nationalité
+suisse ou au bénéfice d’un permis d’établissement est soumis à l’impôt à la source pour toute la période fiscale.
 Art. 12(10) Dispositions transitoires relatives à la modification du 11 décembre 2002(11)
 1 L'imposition à la source pour les années fiscales 2001 et 2002 fait l'objet d'une révision fondée sur la nouvelle teneur des barèmes selon l'article 1, alinéa 1 du
 présent règlement.
@@ -259,6 +264,10 @@ n.t. : 1/1, tableaux, 1/2, 4, 7/2-3, 11
 
 01.01.2008
 
+14.05.2008
+
+22.05.2008
+
 D 3 20.01
 
 R d’application de la loi sur l’imposition à la source des personnes physiques et
@@ -269,7 +278,11 @@ Modifications :
 9. n.t. : 1/1, tableaux
 10. n. : 7A, ( d. : 12
 
+16. n. : ( d. : 7A
+
 13) 12; n.t. : 1/1
+
+7B) 7A
 
 Article 1, al. 1 - Barèmes. Revenu brut de la période en cause, prestations en nature comprises
 TRANCHES BAREMES IMPOTS A LA SOURCE 2008
