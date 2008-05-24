@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Ordonnance du 18 mai 2005 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20080101-fr-pdf-a.pdf"
+version: "2008-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20080525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20080525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la mise en circulation des produits phytosanitaires
 (Ordonnance sur les produits phytosanitaires, OPPh1)
-du 18 mai 2005 (Etat le 1er janvier 2008)
+du 18 mai 2005 (Etat le 25 mai 2008)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)2,
@@ -2444,12 +2444,13 @@ fois après l’entrée en vigueur de la présente ordonnance.
 
 Mise à jour selon le ch. I de l’O du DFE du 7 nov. 2005 (RO 2005 5211), le ch. II de l’O
 du 8 nov. 2006 (RO 2006 4851), le ch. I des O du DFE du 19 avril 2007
-(RO 2007 1843) et du 10 sept. 2007, en vigueur depuis le 15 oct. 2007 (RO 2007 4541).
+(RO 2007 1843), du 10 sept. 2007 (RO 2007 4541) et du 7 mai 2008 (RO 2008 2155).
 
 35
 
 36
 
+Acide pélargonique
 Acide silique
 
 Acide acétique
@@ -2463,7 +2464,6 @@ Acibenzolar-S-methyl
 86-87-3
 86-86-2
 94-75-7
-90-43-7
 1214-39-7
 71751-41-2
 135410-20-7
@@ -2482,11 +2482,12 @@ benzoate
 65-85-0
 (3S,3aR,4S,4aR,7R,9aR,9bR,12S)-12-hydroxy-3468-44-0/510methyl-6-methylene-2-oxoperhydro-4a,7-methano-(3,9b- 75-8
 propanoazuleno/9b,3-propenoazuleno)[1,2-b]furan-4carboxylic acid
+nonanoic acid
+112-05-0
 
 1-naphthylacetic acid
 2-(1-naphthyl)acetamide
 (2,4-dichlorophenoxy)acetic acid
-biphenyl-2-ol
 N6-benzyladenine
 avermectin B1
 (E)-N1-[(6-chloro-3-pyridyl)methyl]-N2-cyano-N1methylacetamidine
@@ -2505,7 +2506,6 @@ tetradecan-1-ol
 1-naphthyl acide acétique
 2-(1-naphthyl)acétamide
 2,4-D
-2-phénylphénol
 6-benzyladenine
 Abamectine
 Acétamipride
@@ -2530,7 +2530,6 @@ nº CIPAC
 313
 282
 1
-246
 495
 649
 
@@ -2538,6 +2537,7 @@ nº CIPAC
 
 -
 
+herbicide
 produit cicatrisant
 
 stimulateur des
@@ -2549,7 +2549,6 @@ phytorégulateur
 phytorégulateur
 phytorégulateur
 herbicide
-fongicide
 phytorégulateur
 insecticide; acaricide
 insecticide
@@ -2565,9 +2564,57 @@ Dispositions spécifiques
 
 916.161
 
-Dénomination UICPA
+3337-71-1
+
+Asulam
 
 37
+
+362
+290
+
+33089-61-1
+84-65-1
+
+240
+
+515
+
+2437-95-8
+120923-37-7
+
+methyl 4-aminophenylsulfonylcarbamate
+
+454
+
+-
+
+124-07-2
+
+67375-30-8
+
+-
+
+143-19-1
+
+498
+204
+215
+
+-
+
+nº CIPAC
+
+10043-01-3
+
+nº CAS
+
+74070-46-5
+15972-60-8
+64-17-5
+116-06-3
+
+Dénomination UICPA
 
 Acide sulfurique sur terre
 sulfuric acid
@@ -2582,8 +2629,6 @@ Aclonifène
 2-chloro-6-nitro-3-phenoxyaniline
 Alachlor
 2-chloro-2,6-diethyl-N-methoxymethylacetanilide
-Alanycarb
-ethyl (Z)-N-benzyl-N-[[methyl(1methylthioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
 Alcool éthylique
 Aldicarbe
 2-methyl-2-(methylthio)propionaldehyde
@@ -2597,61 +2642,26 @@ Amidosulfuron
 1-(4,6-dimethoxypyrimidin-2-yl)-3mesyl(methyl)sulfamoylurea
 Amitraz
 N-methylbis(2,4-xylyliminomethyl)amine
+Anthraquinone
+anthracene-9,10-dione
 
 Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
-215
-454
-
-515
-362
-
-64-17-5
-116-06-3
-67375-30-8
-
-2437-95-8
-120923-37-7
-33089-61-1
-
--
-
-124-07-2
-
-498
-204
-576
-
--
-
-143-19-1
-
-74070-46-5
-15972-60-8
-83130-01-2
-
--
-
-nº CIPAC
-
-10043-01-3
-
-nº CAS
-
 acaricide, insecticide
+désinfectant des
+semences
+herbicide
 
 phéromone
 herbicide
 
+herbicide
+herbicide
 insecticide
 insecticide, acaricide,
 nématicide
-insecticide
-
-herbicide
-herbicide
 insecticide
 
 insecticide
@@ -2666,19 +2676,6 @@ Dispositions spécifiques
 
 916.161
 
-methyl 4-aminophenylsulfonylcarbamate
-dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)10-(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8[[(2E)-2-methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
-methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4yloxy]phenyl}-3-methoxyacrylate
-methyl N-phenylacetyl-N-2,6-xylyl-DL-alaninate
-methyl N-(phenylacetyl)-N-(2,6-xylyl)-D-alaninate
-(±)-4-dichloroacetyl-3,4-dihydro-3-methyl-2H-1,4benzoxamine
-3-isopropyl-1H-2,1,3-benzothiadiazin-4(3H)-one 2,2dioxide
-[(S)-1-{[(1R)-1-(6-fluoro-1,3-benzothiazol-2yl)ethyl]carbamoyl}-2-methylpropyl]carbamic acid
-benzyl-dodecyl-dimethyl-ammonium-bromide
-
-Asulam
-Azadirachtin A+B
-
 38
 
 Bicarbonate de potassium
@@ -2686,7 +2683,7 @@ Bicarbonate de potassium
 Benzyl-Dodecyl-DimethylAmmonium-Bromure
 beta-Cyfluthrin
 
-Benthiavalicarb-isopropyl
+Benthiavalicarb
 
 Bentazone
 
@@ -2694,12 +2691,23 @@ Benalaxyl
 Bénalaxyl-M
 Benoxacor
 
+Beflubutamid
+
 (1RS,3RS;1RS,3SR)-3-(2,2-Dichlorvinyl)-2,2dimethylcyclopropancarboxylsäure(SR)-α-cyano-(4fluor-3-phenoxy-phenyl)methylester
 potassium hydrogencarbonate
 
-anthracene-9,10-dione
+dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)10-(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8[[(2E)-2-methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
+methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4yloxy]phenyl}-3-methoxyacrylate
+(RS)-N-benzyl-2-(α,α,α,4-tetrafluoro-mtolyloxy)butyramide
+methyl N-phenylacetyl-N-2,6-xylyl-DL-alaninate
+methyl N-(phenylacetyl)-N-(2,6-xylyl)-D-alaninate
+(±)-4-dichloroacetyl-3,4-dihydro-3-methyl-2H-1,4benzoxamine
+3-isopropyl-1H-2,1,3-benzothiadiazin-4(3H)-one 2,2dioxide
+[(S)-1-{[(1R)-1-(6-fluoro-1,3-benzothiazol-2yl)ethyl]carbamoyl}-2-methylpropyl]carbamic acid
+Variante: benthiavalicarb-isopropyl
+benzyl-dodecyl-dimethyl-ammonium-bromide
 
-Anthraquinone
+Azadirachtin A+B
 
 Azoxystrobin
 
@@ -2711,7 +2719,34 @@ Agriculture
 
 298-14-6
 
+–
+
+482
+
+744.204
+-
+
+177406-68-7
+
 68359-37-5
+
+744
+
+366
+
+416
+766
+-
+
+662
+
+571
+
+627
+(für Azad.
+A)
+
+nº CIPAC
 
 413615-35-7
 
@@ -2721,39 +2756,13 @@ Agriculture
 98243-83-5
 98730-04-2
 
+113614-08-7
+
 131860-33-8
 
-3337-71-1
 11141-17-6
 
-84-65-1
-
 nº CAS
-
-290
-
-–
-
-482
-
--
-
-744.204
-
-366
-
-416
-766
--
-
-571
-
-240
-627
-(für Azad.
-A)
-
-nº CIPAC
 
 fongicide
 
@@ -2770,11 +2779,10 @@ fongicide
 fongicide
 herbicide «safener»
 
+herbicide
+
 fongicide
 
-désinfectant des
-semences
-herbicide
 insecticide
 
 Type d’action exercée/
@@ -2782,6 +2790,7 @@ Dispositions spécifiques
 
 916.161
 
+isopropyl 3-(4-methoxybiphenyl-3-yl)carbazate
 methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate
 2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-3-(2chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 1-(biphenyl-4-yloxy)-3,3-dimethyl-1-(1H-1,2,4-triazol1-yl)butan-2-ol (20:80 ratio of (1RS,2RS) and
@@ -2795,16 +2804,14 @@ Variante: bromoxynil butyrate
 Variante: bromoxynil octanoate
 Variante: bromoxynil-potassium
 5-butyl-2-ethylamino-6-methylpyrimidin-4-yl dimethylsulfamate
-2-tert-butylimino-3-isopropyl-5-phenyl-1,3,5thiadiazinan-4-one)
+(Z)-2-tert-butylimino-3-isopropyl-5-phenyl-1,3,5thiadiazinan-4-one
 1-(allyloxycarbonyl)-1-methylethyl 2-chloro-5[1,2,3,6-tetrahydro-3-methyl-2,6-dioxo-4(trifluoromethyl)pyrimidin-1-yl]benzoate
-N-sec-butyl-4-tert-butyl-2,6-dinitroaniline
 
+Bifénazate
 Bifenox
 Bifenthrine
 
 39
-
-Butralin
 
 Butafenacil
 
@@ -2828,11 +2835,9 @@ Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
-33629-47-9
-
 134605-64-4
 
-69327-76-0
+953030-84-7
 
 18181-80-1
 1689-84-5
@@ -2848,6 +2853,7 @@ Produits phytosanitaires
 
 55179-31-2
 
+149877-41-8
 42576-02-3
 82657-04-3
 
@@ -2860,10 +2866,9 @@ nº CAS
 
 386
 
+736
 413
 415
-
-504
 
 -
 
@@ -2877,8 +2882,6 @@ nº CAS
 261
 
 nº CIPAC
-
-herbicide
 
 herbicide
 
@@ -2896,6 +2899,7 @@ rodenticide
 
 fongicide
 
+acaricide
 herbicide
 insecticide, acaricide
 
@@ -2907,7 +2911,6 @@ Dispositions spécifiques
 208
 288
 217
-43
 
 40
 
@@ -2915,7 +2918,6 @@ Dispositions spécifiques
 120-32-1
 1897-45-6
 15545-48-9
-101-21-3
 
 88
 
@@ -2932,7 +2934,6 @@ Dispositions spécifiques
 ortho benzyl p-chlorophenol
 tetrachloroisophthalonitrile
 3-(3-chloro-p-tolyl)-1,1-dimethylurea
-Isopropyl 3-chlorocarbanilate
 
 Chloridazone
 Chlormequat (Chlorure de
@@ -2941,7 +2942,6 @@ Chlorophacinone
 Chlorophène
 Chlorothalonil (TCPN)
 Chlorotoluron
-Chlorpropham (CIPC)
 
 Chalcogran
 Chlorfenvinphos
@@ -2959,8 +2959,11 @@ Carbofuran
 111
 143
 
+504
 40
 
+N-sec-butyl-4-tert-butyl-2,6-dinitroaniline
+33629-47-9
 N-(trichloromethylthio)cyclohex-4-ene-1,2133-06-2
 dicarboximide
 methyl benzimidazol-2-ylcarbamate
@@ -2989,6 +2992,7 @@ phosphate
 
 nº CIPAC
 
+Butralin
 Captan
 
 nº CAS
@@ -3003,8 +3007,6 @@ rodenticide
 produit désinfectant
 fongicide
 herbicide
-herbicide,
-phytorégulateur
 
 herbicide
 phytorégulateur
@@ -3021,12 +3023,15 @@ insecticide, nématicide
 produit cicatrisant
 insecticide
 
+herbicide
 fongicide
 
 Type d’action exercée/
 Dispositions spécifiques
 
 916.161
+
+Isopropyl 3-chlorocarbanilate
 
 O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
 O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
@@ -3039,6 +3044,8 @@ prop-2-ynyl (R)-2-[4-(5-chloro-3-fluoropyridin-2yloxy)phenoxy]propionate
 3,6-dichloropyridine-2-carboxylic acid
 1-methylhexyl (5-chloroquinolin-8-yloxy)acetate
 (E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl2-nitroguanidine
+
+Chlorpropham (CIPC)
 
 Chlorpyrifos
 
@@ -3082,6 +3089,8 @@ Produits phytosanitaires
 
 2921-88-2
 
+101-21-3
+
 nº CAS
 
 508
@@ -3092,6 +3101,8 @@ nº CAS
 486
 
 221
+
+43
 
 418
 509
@@ -3117,6 +3128,8 @@ herbicide
 
 insecticide, acaricide
 
+herbicide,
+phytorégulateur
 insecticide
 
 Type d’action exercée/
@@ -3124,19 +3137,16 @@ Dispositions spécifiques
 
 916.161
 
-2-(4-chloro-6-ethylamino-1,3,5-triazin-2-ylamino)-2methyl-proprionitril
 4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole-1sulfonamide
 (±)-2-[1-(ethoxyimino)butyl]-3-hydroxy-5-thian-3ylcyclohex-2-enone
 
 Cyanamide
 
-Cyanazine
+Cyazofamid
 
 42
 
 Cycloxydim
-
-Cyazofamid
 
 aminoformonitrile
 
@@ -3145,8 +3155,6 @@ Cyanamid calcique
 101205-02-1
 
 120116-88-3
-
-21725-46-2
 
 420-04-2
 
@@ -3197,19 +3205,15 @@ fongicide, bactéricide
 
 653
 
-230
-
 685
 
 -
 
 herbicide
 
-fongicide
-
 herbicide,
 phytorégulateur
-herbicide
+fongicide
 
 herbicide, fongicide
 
@@ -3538,7 +3542,7 @@ Produits phytosanitaires
 16672-87-0
 26225-79-6
 
-106325-08-0
+133855-98-8
 
 330-54-1
 1593-77-7
@@ -3733,8 +3737,6 @@ Dispositions spécifiques
 
 47
 
-Fluoxastrobine
-
 Flumioxazin
 
 Flufenacetate
@@ -3745,6 +3747,7 @@ Fluazinam
 
 Fluazifop-P-butyl
 
+Flonicamide
 Florasulam
 
 Flazasulfuron
@@ -3765,6 +3768,8 @@ tert-butyl (E)-α-(1,3-dimethyl-5-phenoxypyrazol111812-58-9
 4-trifluoromethylsulfinylpyrazole-3-carbonitrile
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
 pyridylsulfonyl)urea
+N-cyanomethyl-4-(trifluoromethyl)nicotinamide
+158062-67-0
 2,6,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5145701-23-1
 c]pyrimidine-2-sulfonanilide
 butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
@@ -3777,8 +3782,6 @@ N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro142459-58-3
 methyl-[1,3,4]thiadiazol-2-yloxy)-acetamide
 7-fluoro-6-[(3,4,5,6-tetrahydro)phtalimido]-4-(2103361-09-7
 propynyl)-1,4-benzoxazion-3(2H)-one
-(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4361377-29-9
-yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
 
 Fenpropidin
 
@@ -3790,11 +3793,18 @@ Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
-herbicide
-
+763
 616
 
-746
+595
+
+581
+
+695
+
+427
+
+520
 
 578
 
@@ -3804,7 +3814,9 @@ herbicide
 
 521
 
-fongicide
+467.205
+
+nº CIPAC
 
 herbicide
 
@@ -3814,6 +3826,9 @@ fongicide
 
 fongicide
 
+herbicide
+
+insecticide
 herbicide
 
 herbicide
@@ -3829,38 +3844,13 @@ fongicide
 Type d’action exercée/
 Dispositions spécifiques
 
-595
-
-581
-
-695
-
-427
-
-520
-
-467.205
-
-nº CIPAC
-
 916.161
 
 Dénomination UICPA
 
 48
 
-Glufosinate
-
-Gibberelline A3
-
-Fuberidazole
-Furathiocarb
-
-2-(2-furyl)benzimidazole
-butyl 2,3-dihydro-2,2-dimethylbenzofuran-7-yl N,Ndimethyl-N,N-thiodicarbamate
-(3S,3aS,4S,4aS,7S,9aR,9bR,12S)-7,12-dihydroxy-3methyl-6-methylene-2-oxoperhydro-4a,7-methano9b,3-propeno[1,2-b]furan-4-carboxylic acid
-4-[hydroxy(methyl)phosphinoyl]-DL-homoalanine
-
+(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
 Flupyrsulfuron-méthyl-sodium methyl 2-(4,6-dimethoxypyrimidin-2ylcarbamoylsulfamoyl)-6-trifluoromethylnicotinate
 monosodium salt
 Fluquinconazole
@@ -3880,11 +3870,22 @@ Fosetyl
 Ethyl hydrogen phosphonate
 Variante: Aluminiumfosetyl (Fosetyl-Al)
 Aluminium-tris-(O-ethylphosphonat)
+Fuberidazole
+2-(2-furyl)benzimidazole
+Gibberelline A3
+(3S,3aS,4S,4aS,7S,9aR,9bR,12S)-7,12-dihydroxy-3methyl-6-methylene-2-oxoperhydro-4a,7-methano9b,3-propeno[1,2-b]furan-4-carboxylic acid
+Glufosinate
+4-[hydroxy(methyl)phosphinoyl]-DL-homoalanine
+
+Fluoxastrobine
 
 Nom commun, numéro d’identification
 
 Agriculture
 
+746
+577.501
+474
 430
 431
 431.214
@@ -3893,7 +3894,11 @@ Agriculture
 659
 384
 384.013
+525
+437
 
+144740-54-5
+136426-54-5
 61213-25-0
 69377-81-7
 81406-37-3
@@ -3902,41 +3907,22 @@ Agriculture
 173159-57-4
 15845-66-6
 39148-24-8
-
-51276-47-2
-
-77-06-5
-
-437
-
--
-
-525
-434
-
-474
-
-136426-54-5
-
 3878-19-1
-65907-30-4
-
-577.501
+77-06-5
+51276-47-2
 
 nº CIPAC
 
-144740-54-5
+361377-29-9
 
 nº CAS
 
 herbicide
 
+fongicide
 phytorégulateur
 
 fongicide
-insecticide
-
-fongicide
 
 fongicide
 herbicide
@@ -3950,6 +3936,8 @@ herbicide
 fongicide
 
 herbicide
+
+fongicide
 
 Type d’action exercée/
 Dispositions spécifiques
@@ -3978,23 +3966,32 @@ Glutaraldéhyde
 Glyphosate
 Glyphosate-trimesium
 Graisse de laine
+Gras de brebis
 Guazatine
 
 Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
-111-30-8
-1071-83-6
-81591-81-3
-
-nº CAS
-
 rapeseed oil
 -
 
 68187-84-8
 8012-95-1
+
+-
+
+439
+
+698
+
+465
+
+527
+
+526.201
+
+361
 
 Mixture of reaction products from polyamines (mainly 108173-90-6
 oc-tamethylenediamine, iminodi(octamethylene)diamine
@@ -4014,28 +4011,22 @@ Sodium silicoflurid
 (4RS5RS)-5-(4-chlorophenyl)-N-cyclohexyl78587-05-0
 4-methyl-2-oxothiazolidine-3-carboxamide
 
+nº CIPAC
+
+284
+284.114
+-
+
+nº CAS
+
+111-30-8
+1071-83-6
+81591-81-3
+
 N-(phosphonomethyl)glycine
 N-(Phosphonomethyl)-glycin-trimethylsulfoniumsalz
 
 Dénomination UICPA
-
--
-
-439
-
-698
-
-465
-
-527
-
-526.201
-
-284
-284.114
-361
-
-nº CIPAC
 
 répulsive du gibier
 insecticide
@@ -4057,6 +4048,7 @@ produit désinfectant
 herbicide
 herbicide
 répulsive du gibier
+répulsif du gibier
 fongicide
 
 Type d’action exercée/
@@ -4064,8 +4056,11 @@ Dispositions spécifiques
 
 916.161
 
+5-methylisoxazol-3-ol
+
 50
 
+Iodure de potassium
 Ioxynil
 
 Iodosulfuron
@@ -4073,13 +4068,6 @@ Iodosulfuron
 Indoxacarb
 
 Imidacloprid
-
-Imazalil
-Imazamox
-
-10004-44-1
-
-5-methylisoxazol-3-ol
 
 (±)-1-(β-allyloxy-2,4-dichlorophenylethyl)imidazole
 35554-44-0
@@ -4091,30 +4079,37 @@ ylideneamine
 carbonyl) [4-(trifluoromethoxy)phenyl]amino]carbonyl]-indeno[1,2e][1,3,4]oxadiazine-4a (3H)-carboxylate
 methyl 4-iodo-2-[3-(4-methoxy-6-methyl-1,2,5-triazin-2- 144550-36-7
 yl)ureidosulfonyl]benzoate, sodium salt
-4-hydroxy-3,5-di-iodobenzonitrile
+potassium iodide
+7681-11-0
 1689-83-4
-Variante: ioxynil octanoate
+4-hydroxy-3,5-di-iodobenzonitrile
 3861-47-0
-Variante: ioxynil-sodium
+Variante: ioxynil octanoate
+Variante: ioxynil butyrate
 2961-62-8
+Variante: ioxynil-sodium
 
-1305-62-0
-
-nº CAS
+10004-44-1
 
 Ca(OH)2
 
-fatty acid glycerol ester
-
-Huile de sésame raffinée
-
-Huile de soja expoxydée
 Huiles essentielles
 Huiles minérales / Petroleum
 oils
 Hydroxyde calcium (chaux
 hydratée, chaux éteinte)
 Hymexazol
+
+Imazalil
+Imazamox
+
+1305-62-0
+
+fatty acid glycerol ester
+
+Huile de sésame raffinée
+
+nº CAS
 
 Dénomination UICPA
 
@@ -4139,12 +4134,15 @@ Agriculture
 
 -
 
+773
 86
 86.407
+86.403
 86.011
 
 nº CIPAC
 
+fongicide
 herbicide
 
 herbicide
@@ -4159,7 +4157,6 @@ fongicide
 herbicide
 
 insecticide (synergiste)
-insecticide
 répulsive du gibier
 acaricide, insecticide,
 herbicide
@@ -4295,6 +4292,8 @@ Maleïnsäurehydrazin-cholinat 1,2-Dihydro-3,6-pyridazindion-cholinate
 Mancozeb
 manganese ethylenebis(dithiocarbamate) (polymeric)
 complex with zinc salt
+Mandipropamid
+(RS)-2-(4-chlorophenyl)-N-[3-methoxy-4-(prop-2ynyloxy)phenethyl]-2-(prop-2-ynyloxy)acetamide
 Maneb
 manganese ethylenebis(ditiocarbamate) (polymeric)
 MCPA
@@ -4320,8 +4319,6 @@ Mesotrione
 2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione
 Metalaxyl-M
 methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
-Metaldéhyde
-r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
 
 Linuron
 Lufenuron
@@ -4330,42 +4327,15 @@ Nom commun, numéro d’identification
 
 Agriculture
 
-611
-440
-440.302
-533
-663.201
 625
 580
-62
+
+-
 
 104206-82-8
 70630-17-0
-108-62-3
-
-herbicide
-fongicide
-molluscicide
-
-fongicide
-herbicide
-
-fongicide
-phytorégulateur
 
 répulsive du gibier
-
-110235-47-7
-15302-91-7
-24307-26-4
-55814-41-0
-208465-21-8
-
-fongicide
-herbicide
-herbicide
-herbicide
-herbicide «safener»
 
 61
 2
@@ -4373,17 +4343,51 @@ herbicide «safener»
 475
 651.229
 
+12427-38-2
+94-74-6
+94-81-5
+16484-77-8
+135590-91-9
+
+611
+440
+440.302
+533
+663.201
+
+fongicide
+herbicide
+herbicide
+herbicide
+herbicide «safener»
+
+783
+
+374726-62-2
+
+110235-47-7
+15302-91-7
+24307-26-4
+55814-41-0
+208465-21-8
+
 phytorégulateur
 fongicide
 
 34
 
 8018-01-7
-12427-38-2
-94-74-6
-94-81-5
-16484-77-8
-135590-91-9
+
+herbicide
+fongicide
+
+fongicide
+herbicide
+
+fongicide
+phytorégulateur
+
+fongicide
 
 herbicide
 insecticide, acaricide
@@ -4405,6 +4409,8 @@ nº CAS
 
 53
 
+Metsulfuron-methyl
+
 Metribuzin
 
 Metoxuron
@@ -4418,9 +4424,6 @@ Methomyl
 Methoxyfenozide
 Methylbutenol
 Metiram
-
-Methabenzthiazuron
-Methidathion
 
 Metazachlor
 Metconazole
@@ -4442,20 +4445,21 @@ N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy139528-85-1
 dimethylbenzophenone
 4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,421087-64-9
 triazin-5-one
+methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)74223-64-6
+amino]carbonyl]amino]sulfonil]benzoate
 
+r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
+108-62-3
 4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
 5-one
 2-chloro-N-(pyrazol-1-ylmethyl)acet-2,6-xylidide
 67129-08-2
 (1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
 (1H-1,2,4-triazol-1ylmethyl)cyclopentanol
-1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
-18691-97-9
-S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3950-37-8
-ylmethyl O,O-dimethyl phosphorodithioate
 4-methylthio-3,5-xylyl methylcarbamate
 2032-65-7
 
+Metaldéhyde
 Metamitron
 
 nº CAS
@@ -4466,8 +4470,6 @@ Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
-nº CIPAC
-
 283
 
 219
@@ -4475,6 +4477,24 @@ nº CIPAC
 
 168
 707
+
+264
+656
+478
+
+165
+
+411
+706
+
+62
+381
+
+441.201
+
+nº CIPAC
+
+herbicide
 
 herbicide
 
@@ -4491,26 +4511,11 @@ insecticide
 phéromone
 fongicide
 
-165
-264
-656
-478
-
-herbicide
-insecticide, acaricide
-
 herbicide
 fongicide
 
+molluscicide
 herbicide
-
-201
-193
-
-411
-706
-
-381
 
 Type d’action exercée/
 Dispositions spécifiques
@@ -4523,13 +4528,12 @@ nº CAS
 
 54
 
-methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)74223-64-6
-amino]carbonyl]amino]sulfonil]benzoate
-51596-10-2
 Milbémectine
+
+51596-10-2
 mixture of 70% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-6′-ethyl-21,24- (milbemycin A3)
-dihydroxy-5′,11,13,22-tetramethyl-(3,7,19+ 51596-11-3
-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
++ 51596-11-3
+dihydroxy-5′,11,13,22-tetramethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
 10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 and 30% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-21,24dihydroxy-5′,6′,11,13,22-pentamethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 Myclobutanil
@@ -4552,21 +4556,24 @@ Orbencarb
 S-2-chlorobenzyl diethylthiocarbamate
 34622-58-7
 Orthophénylphénol
-2-phenylphenol
+[1,1'-biphenyl]-2-ol
 90-43-7
 Oryzalin
 3,5-dinitro-N4,N4-dipropylsulfanilamide
 19044-88-3
-
-Metsulfuron-methyl
+Oxasulfuron
+oxetan-3-yl 2-[(4,6-dimethylpyridin-2-yl)144651-06-9
+carbamoylsulfamoyl]-benzoate
+Oxychinolin
+8-Hydrochinolinsulfat
+148-24-3
 
 Nom commun, numéro d’identification
 
 Agriculture
 
-acaricide, insecticide
+nº CIPAC
 
-fongicide
 herbicide
 herbicide
 rodenticide
@@ -4575,44 +4582,39 @@ fongicide
 herbicide
 produit désinfectant
 herbicide
+herbicide
 
-442
 271
 709
 672
+246
 537
+626
 
-herbicide
+fongicide
+
+fongicide
+
+442
+
+-
+
+acaricide, insecticide
+
+660
 
 Type d’action exercée/
 Dispositions spécifiques
 
-660
-
-441.201
-
-nº CIPAC
-
 916.161
 
-55
-
-Phosmet
-Phosphate de fer III
-Phosphure d’aluminium
-Phosphure de calcium
-Phosphure de magnésium
-
-Phenmedipham
-Phosalone
-
-Pendimethaline
-Pethoxamide
-
-Penconazole
-Pencycuron
-
-Paclobutrazol
+Al2O3
+silicium dioxide
+titanium(II) oxide (TiO)
+2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4nitrophenyl ether
+(2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H1,2,4-triazol-1-yl) pentan-3-ol
+1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
+1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
 
 N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
 2-chloro-N-(2-ethoxyethyl)-N-(2-methyl-1-phenylprop1-enyl)acetamide
@@ -4624,24 +4626,35 @@ ferric phosphate
 aluminium phosphide
 Ca3P2
 trimagnesium diphosphide
+methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2pyridyloxymethyl)phenyl]acrylate
+di-1-p-menthene
 
-oxetan-3-yl 2-[(4,6-dimethylpyridin-2-yl)carbamoylsulfamoyl]-benzoate
-8-Hydrochinolinsulfat
-Al2O3
-silicium dioxide
-titanium(II) oxide (TiO)
-2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4nitrophenyl ether
-(2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H1,2,4-triazol-1-yl) pentan-3-ol
-1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
-1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
-
-Oxasulfuron
-
-Oxychinolin
 Oxyde d’aluminium
 Oxyde de silicium
 Oxyde de titane
 Oxyfluorfen
+
+Pendimethaline
+Pethoxamide
+
+55
+
+Pinolène
+
+Phosmet
+Phosphate de fer III
+Phosphure d’aluminium
+Phosphure de calcium
+Phosphure de magnésium
+Picoxystrobin
+
+Phenmedipham
+Phosalone
+
+Penconazole
+Pencycuron
+
+Paclobutrazol
 
 Dénomination UICPA
 
@@ -4649,11 +4662,14 @@ Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
+31393-98-3
+
 732-11-6
 10045-86-0
 20859-73-8
 1305-99-3
 12057-74-8
+117428-22-5
 
 13684-63-4
 2310-17-0
@@ -4666,22 +4682,22 @@ Produits phytosanitaires
 
 76738-62-0
 
-148-24-3
 1344-28-1
 7631-86-9
 12137-20-1
 42874-03-3
 
-144651-06-9
-
 nº CAS
 
 nº CIPAC
+
+-
 
 318
 227
 505
 228
+628
 
 77
 109
@@ -4696,13 +4712,14 @@ nº CIPAC
 
 538
 
-626
+phytorégulateur
 
 insecticide, acaricide
 molluscicide
 rodenticide
 rodenticide
 protection des récoltes
+fongicide
 
 herbicide
 insecticide, acaricide
@@ -4718,9 +4735,6 @@ phytorégulateur
 fongicide
 fongicide
 fongicide
-fongicide
-herbicide
-
 herbicide
 
 Type d’action exercée/
@@ -4730,13 +4744,17 @@ Dispositions spécifiques
 
 56
 
+Propyzamide
+
 Propineb
+Propoxycarbazone-sodium
 
 Propiconazole
 
-Propachlor
-Propamocarb-hydrochlorure
 Propaquizafop
+
+Propachlor
+Propamocarb
 
 Prohexadione-calcium
 
@@ -4746,14 +4764,9 @@ Pirimiphos-méthyl
 
 Pirimicarb
 
-Piperonyl butoxid
-
 51-03-6
 
-31393-98-3
 243973-20-8
-
-117428-22-5
 
 nº CAS
 
@@ -4767,23 +4780,28 @@ calcium 3-oxido-5-oxo-4-propionylcyclohex-3127277-53-6
 enecarboxylate
 2-chloro-N-isopropylacetanilide
 1918-16-7
-propyl 3-(dimethylamino)propylcarbamate hydrochloride 25606-41-1
+propyl 3-(dimethylamino)propylcarbamate
+24579-73-5
+Variante: propamocarb hydrochloride
+25606-41-1
 2-isopropylideneamino-oxyethyl (R)-2-[4-(6111479-05-1
 chloroquinoxalin-2-yloxy)phenoxy]propionate
 (±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2- 60207-90-1
 ylmethyl]-1H-1,2,4-triazole
 polymeric zinc propylenebis(dithiocarbamate)
 12071-83-9
+methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H- 181274-15-7
+1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate,
+sodium salt
+3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
+23950-58-5
 
-methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2pyridyloxymethyl)phenyl]acrylate
-di-1-p-menthene
 8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo-7Hpyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
 2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
 
-Picoxystrobin
-
-Pinolène
 Pinoxaden
+
+Piperonyl butoxid
 
 Dénomination UICPA
 
@@ -4801,13 +4819,15 @@ Agriculture
 
 776
 
-628
+315
 
 177
+655.011
 
 408
 
 176
+399
 399.601
 713
 
@@ -4815,13 +4835,17 @@ Agriculture
 
 nº CIPAC
 
+herbicide
+
 fongicide
+herbicide
 
 fongicide
 
 herbicide
-fongicide
+
 herbicide
+fongicide
 
 phytorégulateur
 
@@ -4832,10 +4856,7 @@ insecticide, acaricide
 insecticide (synergiste)
 insecticide
 
-phytorégulateur
 herbicide
-
-fongicide
 
 Type d’action exercée/
 Dispositions spécifiques
@@ -4844,10 +4865,14 @@ Dispositions spécifiques
 
 57
 
+Répulsif du gibier (matière de
+base)
+
 Pyridate
 Pyrimethanil
 Quinoclamine
 Quinoxyfen
+Quizalofop-P-éthyl
 
 Pyrethrine
 
@@ -4857,15 +4882,9 @@ Pyraclostrobin
 
 Pymetrozine
 
-Protéines
-Prothioconazole
-
-23950-58-5
 189278-12-4
 52888-80-9
 94125-34-5
-
-181274-15-7
 
 nº CAS
 
@@ -4886,20 +4905,20 @@ N-(4,6-dimethylpyrimidin-2-yl)aniline
 2797-51-5
 5,7-dichloro-4-quinolyl-4-fluorophenyl ether
 124495-18-7
+ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
+100646-51-3
+propionate
 
-methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate,
-sodium salt
-3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one
 S-benzyl dipropylthiocarbamate
 1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3trifluoropropyl)-phenylsulfonyl]-urea
 
-Propoxycarbazone-sodium
-
-Propyzamide
 Proquinazid
 Prosulfocarb
 Prosulfuron
+
+Protéines
+Prothioconazole
 
 Dénomination UICPA
 
@@ -4907,34 +4926,23 @@ Nom commun, numéro d’identification
 
 Produits phytosanitaires
 
+-
+
 447
 714
 648
 566
+641.202
 
 32
 
-605.202
-
-657
-
-593
-
-745
-
-315
-764
-539
-579
-
-655.011
-
-nº CIPAC
+répulsive du gibier
 
 herbicide
 fongicide
 herbicide, algicide
 fongicide
+herbicide
 
 insecticide, acaricide
 
@@ -4944,120 +4952,144 @@ fongicide
 
 insecticide
 
+593
+657
+
 répulsive du gibier
 fongicide
 
-herbicide
 fongicide
 herbicide
-herbicide
-
 herbicide
 
 Type d’action exercée/
 Dispositions spécifiques
+
+745
+
+764
+539
+579
+
+605.202
+
+nº CIPAC
 
 916.161
 
-répulsive du gibier
-répulsive du gibier
-fongicide
-répulsive du gibier
-herbicide
-fongicide, acaricide
-insecticide
-acaricide
-fongicide
-
-607
-18
-636
-737
-572
-
 58
 
-insecticide, acaricide
+Sulfate de fer II
 
-38
+Styrol-ButylacrylatCopolymerisat
+Sulcotrione
 
-répulsive du gibier
+Spiroxamine
 
-répulsive du gibier
-répulsive du gibier
-herbicide
+Soufre
+Spinosad
+Spirodiclofen
 
-716
-
--
-
-répulsive du gibier
-
--
-
-herbicide
-
-Type d’action exercée/
-Dispositions spécifiques
-
-Répulsif du gibier (matière de
-base)
-Résine balsamique
-Résines naturelles
-Rimsulfuron
-1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2122931-48-0
-pyridylsulfonyl)urea
-83-79-4
-Rotenon
-(2R,6aS,12aS)-1,2,6,6a,12, 12a-hexahydro-2isopropenyl-8,9-dimethoxychromeno[3,4-b]furo[2,3h]chromen-6-one
 Sable de quartz
 Sable siliceux
 Savon de potassium
 Sels minéraux
 S-Metolachlor
-(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
-1-methyl-ethyl)-acetamide
-Soufre
-sulfur
-7704-34-9
-Spinosad
-mixture of spinosyn A and spinosyn D
-168316-95-8
-Spirodiclofen
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4- 148477-71-8
-yl 2,2 dimethylbutyrate
-Spiroxamine
-8-tert-butyl-1,4-dioxaspiro[4.5]decan-2118134-30-8
-ylmethyl(ethyl)(propyl)amine
-Styrol-ButylacrylatCopolymerisat
 
-nº CIPAC
+Rotenon
 
-641.202
-
-ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
-propionate
-
-Quizalofop-P-éthyl
-
-nº CAS
-
-916.161
-
-100646-51-3
-
-Dénomination UICPA
+Résine balsamique
+Résines naturelles
+Rimsulfuron
 
 Nom commun, numéro d’identification
 
 Agriculture
 
+83-79-4
+
+122931-48-0
+
+nº CAS
+
+2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane-1,3dione
+FeO4S X H2O
+
+13463-43-9
+
+99105-77-8
+
+(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
+1-methyl-ethyl)-acetamide
+sulfur
+7704-34-9
+mixture of spinosyn A and spinosyn D
+168316-95-8
+3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4- 148477-71-8
+yl 2,2 dimethylbutyrate
+8-tert-butyl-1,4-dioxaspiro[4.5]decan-2118134-30-8
+ylmethyl(ethyl)(propyl)amine
+
+1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2pyridylsulfonyl)urea
+(2R,6aS,12aS)-1,2,6,6a,12, 12a-hexahydro-2isopropenyl-8,9-dimethoxychromeno[3,4-b]furo[2,3h]chromen-6-one
+
+Dénomination UICPA
+
+nº CIPAC
+
+-
+
+723
+
+-
+
+572
+
+18
+636
+737
+
+607
+
+38
+
+716
+
+herbicide
+
+herbicide
+
+répulsive du gibier
+
+fongicide
+
+fongicide, acaricide
+insecticide
+acaricide
+
+répulsive du gibier
+répulsive du gibier
+fongicide
+répulsive du gibier
+herbicide
+
+insecticide, acaricide
+
+répulsive du gibier
+répulsive du gibier
+herbicide
+
+Type d’action exercée/
+Dispositions spécifiques
+
+916.161
+
 59
+
+Thiamethoxam
 
 Thiabendazole
 Thiacloprid
-
-Terbutryn
 
 Terbuthylazine
 
@@ -5065,6 +5097,8 @@ Terbacil
 Terbufos
 
 Tepraloxydime
+
+Tembotrione
 
 Teflubenzuron
 
@@ -5074,25 +5108,18 @@ Tebufenozide
 
 Tebuconazole
 
-Sulfate de fer II
-Sulfosulfuron
-
 N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,4diamine
-N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
 2-(thiazol-4-yl)benzimidazole
 N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2yliden}cyanamide
+(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
+
+153719-23-4
 
 148-79-8
 111988-49-9
 
-886-50-0
-
 5915-41-3
 
-2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane-1,399105-77-8
-dione
-FeO4S X H2O
-13463-43-9
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2141776-32-1
 ethylsulfonylimidazo[1,2-a]pyridin-3-yl-sulfonylurea
 (RS)-1-p-chlorophenyl-4,4-dimethyl-3-(1H-1,2,4-triazol- 107534-96-3
@@ -5103,13 +5130,15 @@ N-(4-tert-butylbenzyl)-4-chloro-3-ethyl-1119168-77-3
 methylpyrazole-5-carboxamide
 1-(3,5-dichloro-2,4-difluorophenyl)-3-(2,683121-18-0
 difluorobenzoyl)urea
+2-{2-chloro-4-mesyl-3-[(2,2,2335104-84-2
+trifluoroethoxy)methyl]benzoyl}cyclohexane-1,3-dione
 2-[1-(3-chlor-(2E)-propenyloxyimino)propyl]-3149979-41-9
 hydroxy-5-(tetrahydropyran-4-yl)cyclohex-2-enon
 3-tert-butyl-5-chloro-6-methyluracil
 5902-51-2
 S-tert-butylthiomethyl O,O-diethyl phosphorodithioate 13071-79-9
 
-Sulcotrione
+Sulfosulfuron
 
 nº CAS
 
@@ -5121,10 +5150,10 @@ Produits phytosanitaires
 
 nº CIPAC
 
+637
+
 323
 631
-
-212
 
 234
 
@@ -5132,6 +5161,8 @@ nº CIPAC
 459
 
 608
+
+790
 
 450
 
@@ -5143,18 +5174,18 @@ nº CIPAC
 
 601
 
-723
+insecticide
 
 fongicide
 insecticide
-
-herbicide
 
 herbicide
 insecticide, nématicide
 herbicide
 
 herbicide
+
+Herbizid
 
 insecticide
 
@@ -5163,9 +5194,6 @@ acaricide
 insecticide
 
 fongicide
-
-herbicide
-herbicide
 
 herbicide
 
@@ -5181,6 +5209,7 @@ Triclopyr
 
 Tribenuron-méthyl
 
+Triazoxide
 Tribenuron
 
 Triazamate
@@ -5196,21 +5225,19 @@ Tolylfluanid
 
 Thiophanate-méthyl
 
-Thiocyclam hydrogénoxalate
 23564-05-8
 
+333-20-0
 31895-22-4
 
 79277-27-3
-
-153719-23-4
 
 nº CAS
 
 tetramethylthiuram disulfide
 137-26-8
-N-(dichlorofluoromethylthio)-N,N-dimethyl-N-p731-27-1
-tolylsulfamide
+731-27-1
+N-(dichlorofluoromethylthio)-N,N-dimethyl-N-ptolylsulfamide
 2-[1-(ethoxyimino)propyl]-3-hydroxy-587820-88-0
 mesitylcyclohex-2-enone
 (1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl- 55219-65-3
@@ -5219,6 +5246,8 @@ mesitylcyclohex-2-enone
 6-methyl-1,3,5-triazin-2-yl)urea
 ethyl(3-tert-butyl-1-dimethylcarbamoyl-1H-1,2,4-triazol- 112143-82-5
 5-ylthio)acetate
+7-chloro-3-imidazol-1-yl-1,2,4-benzotriazine 1-oxide
+72459-58-6
 2-[4-methoxy-6-methyl-1,3,5-triazin-2106040-48-6
 yl(methyl)carbamoylsulfamoyl]benzoic acid
 methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
@@ -5228,15 +5257,16 @@ dimethyl 2,2,2-trichloro-1-hydroxyethylphosphonate
 3,5,6-trichloro-2-pyridyloxyacetic acid
 55335-06-3
 
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
 3-(4-methoxy-6-methyl-1,3,5-triazin-2ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
+potassium thiocyanate
 N,N-dimethyl-1,2,3-trithian-5ylamine hydrogen
 oxalate
 dimethyl 4,4-(o-phenylene)bis(3-thioallophanate)
 
-Thiamethoxam
-
 Thifensulfuron-méthyl
+
+Thiocyanate de potassium
+Thiocyclam hydrogénoxalate
 
 Dénomination UICPA
 
@@ -5244,13 +5274,12 @@ Nom commun, numéro d’identification
 
 Agriculture
 
-637
-
 68
 376
 
 546.201
 
+729
 546
 
 728
@@ -5266,6 +5295,7 @@ Agriculture
 
 262
 
+772
 -
 
 452.201
@@ -5277,6 +5307,7 @@ herbicide
 
 herbicide
 
+fongicide
 herbicide
 
 insecticide
@@ -5292,11 +5323,10 @@ cicatrisant
 fongicide
 fongicide
 
+fongicide
 insecticide
 
 herbicide
-
-insecticide
 
 Type d’action exercée/
 Dispositions spécifiques
@@ -5308,15 +5338,13 @@ Dispositions spécifiques
 Vinylcopolymères
 Vinylesterpolymères
 Winter Green Oil
-Z11-14 Ac
-Z-3,13 Octadienylacetat
+Z3Z13-18Ac
 Z8-12 Ac
-Z8-12 OH
 Z9-12 Ac
+Z9-14Ac
+Z11-14 Ac
 
 Vinclozolin
-
-Vamidothion
 
 Triticonazole
 
@@ -5327,14 +5355,17 @@ Triflusulfuron-méthyl
 
 Triflumizole
 
-20711-10-8
-28079-04-1
-
+(Z,Z)-3,13-octadecadienyl acetate
+(Z)-dodec-8-en-1-yl acetate
+(Z)-dodec-9-en-1-yl acetate
+(Z)-tetradec-9-en-1-yl acetate
 (Z)-tetradec-11-en-1-yl acetate
 
-(Z)-dodec-8-en-1-yl acetate
-(Z)-dodec-8-en-1-ol
-(Z)-dodec-9-en-1-yl acetate
+16725-53-4
+20711-10-8
+
+53120-27-7
+28079-04-1
 
 (E,E)-methoxyimino-{2-[1-(3-trifluoromethyl141517-21-7
 phenyl)-ethylideneaminooxymethyl]-phenyl}-acetic acid
@@ -5349,9 +5380,6 @@ ethyl 4-cyclopropyl(hydroxy)methylene-3,595266-40-3
 dioxocyclohexanecarboxylate
 (±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H131983-72-7
 1,2,4-triazol-1-methyl)cyclopentanol
-O,O-dimethyl S-2-(1-methylcarbamoylethylthio)ethyl
-2275-23-2
-phosphorothioate
 (RS)-3-(3,5-dichlorophenyl)-5-methyl-5-vinyl-1,350471-44-8
 oxazolidine-2,4-dione
 
@@ -5373,8 +5401,6 @@ Produits phytosanitaires
 
 280
 
-117
-
 652
 
 732.202
@@ -5395,8 +5421,6 @@ phéromone
 
 fongicide
 
-insecticide, acaricide
-
 fongicide
 
 phytorégulateur
@@ -5413,13 +5437,11 @@ Dispositions spécifiques
 
 916.161
 
-(Z)-tetradec-9-en-1-yl acetate
 (S)-α-cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-3(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
 (S);(1RS,3RS)/(S);(1RS,3SR) 45-55 to 55-45 resp.
 zinc bis(dimethyldithiocarbamate)
 3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl-2oxopropyl)-p-toluamide
 
-Z9-14Ac
 zeta-Cypermethrin
 
 Bactéries
@@ -5427,6 +5449,7 @@ Bactéries
 Bactéries
 Bactéries
 Bactéries
+Champignon
 Champignon
 Champignon
 Champignon
@@ -5441,6 +5464,7 @@ Bactéries enthomopathogènes
 Champignon entomopathogène
 Champignon entomopathogène
 Champignon antagoniste
+Champignon entomopathogène
 
 Ampelomyces quisqualis
 Virus de la granulose du carpocapse
@@ -5453,6 +5477,7 @@ Bacillus thuringiensis var. tenebrionis
 Beauveria bassiana
 Beauveria brongniartii
 Coniothyrium minitans
+Metarhizium anisopliae
 
 62
 
@@ -5466,7 +5491,6 @@ Organisme
 137-30-4
 156052-68-5
 
-16725-53-4
 52315-07-8
 
 nº CAS
@@ -5492,7 +5516,6 @@ Agriculture
 fongicide
 fongicide
 
-phéromone
 insecticide
 
 Type d’action exercée/
@@ -5506,6 +5529,7 @@ insecticide
 insecticide
 insecticide
 fongicide
+insecticide
 
 fongicide
 insecticide
@@ -5526,10 +5550,12 @@ Champignon entomopathogène
 Bactéries enthomopathogènes
 
 Acariens
+Acariens
 Insectes
 Insectes
 Insectes
 
+Acariens prédateurs
 Acariens prédateurs
 Punaises prédatrices
 Hyménoptères parasites
@@ -5546,6 +5572,7 @@ Acariens prédateurs
 Adalia bipunctata
 Amblyseius barkeri
 (mackenziei)
+Amblyseius californicus
 Amblyseius cucumeris
 Anthocoris nemoralis
 Aphelinus abdominalis
@@ -5571,17 +5598,14 @@ Xenorhabdus bovienii
 
 Champignon
 Champignon
-Champignon
 Bactéries
 Bactéries
 
-Champignon entomopathogène
 Champignon entomopathogène
 Champignon antagoniste
 Bactéries enthomopathogènes
 Bactéries antagonistes
 
-Metarhizium anisopliae
 Paecilomyces fumosoroseus
 Phlebia gigantea
 Photorhabdus luminescens
@@ -5599,6 +5623,7 @@ insecticide
 insecticide
 insecticide
 insecticide
+insecticide
 
 insecticide
 insecticide
@@ -5610,7 +5635,6 @@ fongicide
 insecticide
 insecticide
 
-insecticide
 insecticide
 fongicide
 insecticide
@@ -5742,6 +5766,7 @@ Nématodes entomoparasitiques
 Nématodes entomoparasitiques
 Hyménoptères parasites
 Hyménoptères parasites
+Acariens prédateurs
 
 Phasmarhabditis hermaphrodita
 Phytoseiulus persimilis
@@ -5751,6 +5776,7 @@ Steinernema carpocapsae all strain
 Steinernema feltiae
 Trichogramma brassicae Bezdenko
 Trichogramma cacoeciae
+Typhlodromips swirskii
 
 65
 
@@ -5768,10 +5794,12 @@ Nématodes
 Nématodes
 Insectes
 Insectes
+Acariens
 
 Organisme
 
 molluscicide
+insecticide
 insecticide
 insecticide
 insecticide
@@ -19911,59 +19939,61 @@ mentionnées dans la présente annexe.
 
 Mise à jour selon le ch. I de l’O du DFE du 7 nov. 2005 (RO 2005 5211), le ch. II de l’O
 du 8 nov. 2006 (RO 2006 4851), le ch. I des O du DFE du 19 avril 2007
-(RO 2007 1843) et du 10 sept. 2007, en vigueur depuis le 15 oct. 2007 (RO 2007 4541).
+(RO 2007 1843), du 10 sept. 2007 (RO 2007 4541) et du 7 mai 2008 (RO 2008 2155).
 
 283
 
 284
 
-Huile de soja expoxydée
-Mepronil
-
-Hexaflumuron
-
-Heptenophos
-
-Furathiocarb
+Fenitrothion
 
 Endosulfan
 
 Dinocap
 
+Diméthenamide
+
+Dichlorvos (DDVP)
 Dimefuron
+
+Diazinon
 
 Diafenthiuron
 
-Bromopropylate
-Cyanazine
+Carbosulfan
 
-3’-isopropoxy-o-toluanilide
-
-55814-41-0
-
-ethyl (Z)-N-benzyl-N-[[methyl(1-methyl83130-01-2
-thioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
+2-chloro-2’,6’-diethyl-N-methoxymethylacetanilide
+15972-60-8
+N-methylbis(2,4-xylyliminomethyl)amine
+33089-61-1
 isopropyl 4,4-dibromobenzilate
 18181-80-1
-2-(4-chloro-6-ethylamino-1,3,5-triazin-2-ylamino)21725-46-9
-2-methyl-proprionitril
-1-tert-butyl-3-(2,6-di-isopropyl-480060-09-9
-phenoxyphenyl)thiourea
+2,3-dihydro-2,2-dimethylbenzofuran-7-yl methylcarba- 1563-66-2
+mate
+2,3-dihydro-2,2-dimethylbenzofuran-7-yl (dibutylami- 55285-14-8
+nothio)methylcarbamate
+80060-09-9
+1-tert-butyl-3-(2,6-di-isopropyl-4phenoxyphenyl)thiourea
+O,O-diethyl O-2-isopropyl-6-methylpyrimidin-4-yl
+333-41-5
+phosphorothioate
+2,2-dichlorovinyl dimethyl phosphate
+62-73-7
 3-[4-(5-tert-butyl-2,3-dihydro-2-oxo-1,3,4-oxadiazol- 34205-21-5
 3-yl)-3-chlorophenyl]-1,1-dimethylurea
+(RS)-2-chloro-N-(2,4-dimethyl-3-thienyl)-N-(287674-68-8
+methoxy-1-methylethyl)acetamide
 2,6-dinitro-4-octylphenyl crotonates and 2,4-dinitro-6- 131-72-6
 octylphenyl crotonates in which octyl is a mixture of 1methylheptyl,1-ethylhexyl and 1 propylpentyl groups
 (1,4,5,6,7,7-hexachloro-8,9,10-trinorborn-5-en-2,3115-29-7
 ylenebismethylene) sulfite
-Butyl 2,3-dihydro-2,2-dimethylbenzofuran-7-yl N,N’- 65907-30-4
-dimethyl-N,N’-thiodicarbamate
-7-chlorobicyclo[3.2.0]hepta-2,6-dien-6-yl dimethyl
-23560-59-0
-phosphate
-1-[3,5-dichloro-4-(1,1,2,2-tetrafluoroethoxy)phenyl]- 86479-06-3
-3-(2,6-difluorobenzoyl)urea
+O,O-dimethyl O-4-nitro-m-tolyl phosphorothioate
+122-14-5
 
-Alanycarbe
+Alachlor
+Amitraz
+Bromopropylate
+Carbofuran
 
 nº CAS
 
@@ -19976,37 +20006,16 @@ Partie A: Substances chimiques
 
 Agriculture
 
-01.05.2007
-01.05.2007
-
-01.01.2007
-
-01.05.2007
-
-01.05.2007
+25.05.2008
 
 01.05.2007
 
 01.02.2005
 
+25.05.2008
+
+25.05.2008
 01.05.2007
-
-01.05.2007
-
-01.05.2007
-01.02.2005
-
-15.09.2004
-
-Inscription dans la
-présente annexe
-
-insecticide
-fongicide
-
-insecticide
-
-insecticide
 
 insecticide
 
@@ -20017,37 +20026,66 @@ fongicide, acaricide
 herbicide
 
 insecticide, acaricide
-
-acaricide
 herbicide
 
+insecticide, acaricide
+
+insecticide, acaricide
+
+01.05.2007
+25.05.2008
+
 insecticide
+
+herbicide
+acaricide, insecticide
+acaricide
+insecticide, nématicide
 
 Type d’action exercée/
 Dispositions spécifiques
 
+25.05.2008
+
+25.05.2008
+25.05.2008
+01.05.2007
+25.05.2008
+
+Inscription dans la
+présente annexe
+
 916.161
 
-1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
-S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3ylmethyl O,O-dimethyl phosphorodithioate
+7-chlorobicyclo[3.2.0]hepta-2,6-dien-6-yl dimethyl
+phosphate
+(RS)-2-(2,4-dichlorophenyl)-1-(1H-1,2,4-triazol-1yl)hexan-2-ol
+1-[3,5-dichloro-4-(1,1,2,2-tetrafluoroethoxy)phenyl]3-(2,6-difluorobenzoyl)urea
+3’-isopropoxy-o-toluanilide
+3-(4-bromophenyl)-1-methoxy-1-methylurea
 S-2-chlorobenzyl diethylthiocarbamate
-N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
+S-6-chloro-2,3-dihydro-2-oxobenzoxazol-3-ylmethyl
+O,O-diethylphosphorodithioate
 dimethyl 4,4-(o-phenylene)bis(3-thioallophanate)
 
-O,O-dimethyl S-2-(1-methylcarbamoylethylthio)ethyl
-phosphorothioate
+Dimethyl 2,2,2-trichloro-1-hydroxyethylphosphonate
 
-Methabenzthiazuron
-Methidathion
-
-Vamidothion
-
-285
+Heptenophos
 
 Thiophanate-méthyl
 
+Trichlorfon
+
+285
+
+Mepronil
+Metobromuron
 Orbencarb
-Terbutryn
+Phosalone
+
+Hexaflumuron
+
+Hexaconazole
 
 Dénomination UICPA
 
@@ -20056,40 +20094,55 @@ d’identification
 
 Produits phytosanitaires
 
-2275-23-2
+52-68-6
 
 23564-05-8
 
+55814-41-0
+3060-89-7
 34622-58-7
-886-50-0
+2310-17-0
 
-186913-97-9
-950-37-8
+86479-06-3
+
+79983-71-4
+
+23560-59-0
 
 nº CAS
 
-01.05.2007
+25.05.2008
 
 01.02.2005
 
 01.05.2007
+25.05.2008
 01.05.2007
+25.05.2008
+
+01.01.2007
+
+25.05.2008
 
 01.05.2007
-01.02.2005
 
 Inscription dans la
 présente annexe
 
 fongicide, produit
 cicatrisant
+insecticide
+
+fongicide
+herbicide
+herbicide
 insecticide, acaricide
 
-herbicide
-herbicide
+insecticide
 
-herbicide
-insecticide, acaricide
+fongicide
+
+insecticide
 
 Type d’action exercée/
 Dispositions spécifiques
