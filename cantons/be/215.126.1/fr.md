@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2008-04-28"
-source: "https://www.lexfind.ch/tolv/121323/fr"
+version: "2008-05-26"
+source: "https://www.lexfind.ch/tolv/121331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -286,13 +286,15 @@ Prêles*
 District de l'Oberhasli
 Gadmen*
 
-Meiringen
+Innertkirchen [Introduit le 28. 3. 2008]
 
 Guttannen*
 
-Schattenhalb*
+Meiringen
 
 Hasliberg
+
+Schattenhalb*
 
 District du Bas-Simmental
 Diemtigen [Teneur du 25. 5. 1994]
@@ -352,10 +354,10 @@ ROB 97–94; en vigueur dès le 1. 1. 1998
 10.11.1998 Li
 ROB 99–9; en vigueur dès le 22. 2. 1999
 15.2.1999 Li
-ROB 99–45; en vigueur dès le 26. 7. 1999
 
 Lützelflüh*
 
+ROB 99–45; en vigueur dès le 26. 7. 1999
 7.11.2000 Li
 ROB 00–132; en vigueur dès le 25. 12. 2000
 7.11.2000 Li
@@ -374,3 +376,5 @@ ROB 03–22; en vigueur dès le 28. 4. 2003
 ROB 05–53; en vigueur dès le 25. 7. 2005
 28.2.2008 Li
 ROB 08–31; en vigueur dès le 28. 4. 2008
+28.3.2008 Li
+ROB 08–35; en vigueur dès le 26. 5. 2008

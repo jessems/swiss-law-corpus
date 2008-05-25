@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2008-04-28"
-source: "https://www.lexfind.ch/tolv/121323/de"
+version: "2008-05-26"
+source: "https://www.lexfind.ch/tolv/121331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -289,13 +289,16 @@ Diemtigen
 Amtsbezirk Oberhasli
 Gadmen
 
-Meiringen
+Innertkirchen [Eingefügt am 28. 3. 2008]
 
 Guttannen *
 
-Schattenhalb *
+Meiringen
 
 Hasliberg
+
+Schattenhalb *
+
 Amtsbezirk Obersimmental
 Boltigen
 
@@ -371,3 +374,5 @@ BAG 03–22, in Kraft am 28. 4. 2003
 BAG 05–53, in Kraft am 25. 7. 2005
 28.2.2008 EG
 BAG 08–31, in Kraft am 28. 4. 2008
+28.3.2008 EG
+BAG 08–35, in Kraft am 26. 5. 2008
