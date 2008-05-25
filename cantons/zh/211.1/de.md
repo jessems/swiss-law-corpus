@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gerichtsverfassungsgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/125438/de"
+version: "2008-05-26"
+source: "https://www.lexfind.ch/tolv/125440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Anstalten und Stiftungen des privaten und öffentlichen Rechts;
 3. dauernde Leitungs- und Beratungsfunktionen für kommunale,
 kantonale, schweizerische und ausländische Interessengruppen;
 4. die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 1
 
@@ -132,7 +132,7 @@ Arbeitsverhältnis zwischen Arbeitgeber und Arbeitnehmer, zwischen
 Verleiher und Arbeitnehmer, Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittler und Stellensuchendem sowie Klagen
 von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes2. Ausgenommen sind Streitigkeiten zwischen dem Personal des Bundes, des
 Kantons und der Gemeinden und seinen Arbeitgebern.60
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 3
 
@@ -215,7 +215,7 @@ einem oder mehreren Mitgliedern.
 § 20. Als Gerichtsschreiber amtet ein Kanzleibeamter des Be- Gerichtsschreiber
 zirksgerichts.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 5
 
@@ -286,9 +286,9 @@ Verfahren
 Verfahren
 1. im Rahmen der fürsorgerischen Freiheitsentziehung über Begehren um gerichtliche Beurteilung der Einweisung, der Ablehnung
 des Entlassungsgesuches, der Zurückbehaltung oder der Rückversetzung in die Anstalt (Art. 314 a, 397 a–397 f, 405 a, 406 ZGB14
-und § 117 i EG zum ZGB10);
-2. Klagen auf Festsetzung und Änderung von Unterhaltsbeiträgen an
-das Kind (Art. 279 und 286 Abs. 2 und 3 ZGB14);
+und § 117 i EG zum ZGB8);
+2. Klagen auf Festsetzung und Änderung von Unterhaltsbeiträgen
+an das Kind (Art. 279 und 286 Abs. 2 und 3 ZGB14);
 3. Klagen aus der Pflicht zur Verwandtenunterstützung (Art. 329
 ZGB14).
 § 23. 1 Der Einzelrichter behandelt die im summarischen Verfah- d. Summariren zu erledigenden Geschäfte sowie die Rechtshilfebegehren in Zivil- sches Verfahren
@@ -300,7 +300,7 @@ dringliche Verfügungen erlassen.
 halt der Zuständigkeit einer anderen richterlichen Behörde
 1.63 Übertretungen;
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 7
 
@@ -323,7 +323,7 @@ f. Haftsachen
 
 § 24 a.71 1 Der Einzelrichter amtet als Haftrichter im Sinne des
 Gewaltschutzgesetzes.
-2 Als Haftrichter im Sinne der Strafprozessordnung11 amtet der
+2 Als Haftrichter im Sinne der Strafprozessordnung10 amtet der
 Einzelrichter eines Bezirksgerichts im örtlichen Zuständigkeitsbereich
 der Staatsanwaltschaft oder der Jugendanwaltschaft. Das Obergericht
 regelt seinen Einsatz in einer Verordnung.
@@ -331,19 +331,16 @@ regelt seinen Einsatz in einer Verordnung.
 Haftrichter auch als Ersatzrichter für das ganze Kantonsgebiet einsetzen.
 4 Der Haftrichter des Bezirksgerichts Zürich entscheidet, wo das
 Bundesrecht13 die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht.
+5 Der Haftrichter des Bezirksgerichts Zürich ist zuständig für die
+Überprüfung des Rayonverbots, der Meldeauflage und des Polizeigewahrsams gemäss Art. 24 b, 24 d und 24 e des Bundesgesetzes über
+Massnahmen zur Wahrung der inneren Sicherheit vom 21. März
+199712.76
 
 g. Friedensbürgschaft37
 
 § 25.69 Die Friedensbürgschaft (Art. 66 StGB26) kann von jedem
 Gericht bei der Beurteilung von Verbrechen und Vergehen angeordnet werden. Kommt sie als selbstständige Massnahme in Betracht, ist
 der Einzelrichter dafür zuständig.
-F. Die Bezirksgerichte
-
-Bestand
-
-§ 26.53 1 Jeder Bezirk hat ein Bezirksgericht. Es besteht aus einem
-vollamtlichen Präsidenten sowie vollamtlichen und teilamtlichen Mitgliedern.
-2 Der Kantonsrat legt auf Antrag des Obergerichts die Stellenprozente sowie die Mindestanzahl der Mitglieder für jedes Bezirksgericht fest.
 
 8
 
@@ -351,9 +348,12 @@ Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+F. Die Bezirksgerichte
+§ 26.53 1 Jeder Bezirk hat ein Bezirksgericht. Es besteht aus einem Bestand
+vollamtlichen Präsidenten sowie vollamtlichen und teilamtlichen Mitgliedern.
+2 Der Kantonsrat legt auf Antrag des Obergerichts die Stellenprozente sowie die Mindestanzahl der Mitglieder für jedes Bezirksgericht fest.
 3 Das Obergericht bestimmt jeweils vor den Wahlen für jedes Bezirksgericht nach dessen Anhörung die Anzahl der voll- und teilamtlichen Mitglieder und legt die Beschäftigungsgrade für die Teilämter
 fest. Dies gilt auch bei Ersatzwahlen.
-
 § 27. Die Friedensrichter des Bezirks sind die Ersatzrichter des Ersatzrichter
 Bezirksgerichts. Das Obergericht kann auf Antrag des Bezirksgerichts
 auch andere Personen für bestimmte Zeit oder für bestimmte Prozesse
@@ -380,21 +380,28 @@ a. Als Zivil1. alle Streitigkeiten, deren Streitwert Fr. 20 000 übersteigt oder
 der Natur der Sache nicht geschätzt werden kann;
 2. über Nichtigkeitsbeschwerden gegen Entscheide der Friedensrichter.
 § 31 a.57
-§ 32. Das Bezirksgericht beurteilt als Strafgericht erstinstanzlich b. Als
-Verbrechen und Vergehen, die nicht in die Zuständigkeit einer andern Strafgericht
-richterlichen Behörde fallen.
-§ 33. Das Bezirksgericht tritt an die Stelle des Geschworenen- c. Anstelle des
-gerichts, wenn der Angeklagte zur Zeit der Tat das zwanzigste Alters- Geschworenenjahr noch nicht vollendet hatte, sofern die Straftat nicht zusammen mit gerichts
-Angehörigen anderer Altersstufen verübt wurde und eine Abtrennung
-unzweckmässig wäre.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 9
 
 211.1
 
 Gerichtsverfassungsgesetz (GVG)
+
+b. Als
+Strafgericht
+
+§ 32. Das Bezirksgericht beurteilt als Strafgericht erstinstanzlich
+Verbrechen und Vergehen, die nicht in die Zuständigkeit einer andern
+richterlichen Behörde fallen.
+
+c. Anstelle des
+Geschworenengerichts
+
+§ 33. Das Bezirksgericht tritt an die Stelle des Geschworenengerichts, wenn der Angeklagte zur Zeit der Tat das zwanzigste Altersjahr noch nicht vollendet hatte, sofern die Straftat nicht zusammen mit
+Angehörigen anderer Altersstufen verübt wurde und eine Abtrennung
+unzweckmässig wäre.
 
 d. Als
 Jugendgericht
@@ -413,7 +420,7 @@ festgesetzt wird.
 2 Das Bezirksgericht bezeichnet für seine Amtsdauer die von ihm
 abzuordnenden Bezirksrichter und die erforderlichen Ersatzrichter.
 Die nebenamtlichen Jugendrichter werden durch die Stimmberechtigten des Bezirks gewählt.
-3 Das Jugendgericht wird zum Entscheid über Anträge der Jugendanwaltschaft nach § 385 StPO11 und über Einsprachen gegen Erziehungsverfügungen nach § 384 StPO11 mit fünf Mitgliedern besetzt. In
+3 Das Jugendgericht wird zum Entscheid über Anträge der Jugendanwaltschaft nach § 385 StPO10 und über Einsprachen gegen Erziehungsverfügungen nach § 384 StPO10 mit fünf Mitgliedern besetzt. In
 den übrigen Fällen ist das Gericht mit drei Mitgliedern beschlussfähig.
 Die Zahl der nebenamtlichen Jugendrichter muss diejenige der Bezirksrichter stets übersteigen. Den Vorsitz führt einer der Bezirksrichter.
 4 Der Kantonsrat kann beschliessen, dass für mehrere Bezirke ein
@@ -425,23 +432,19 @@ Präsidialbefugnis
 2 Er soll in leichteren und einfacheren Straffällen, wenn vom Zeitpunkt des Eingangs der Anklage bis zur nächsten Gerichtssitzung
 mehr als eine Woche liegt und der Angeklagte sich im Verhaft befindet, das Urteil allein ausfällen.
 
-Geschäftsordnung
-
-§ 37. Die Bezirksgerichte können sich Geschäftsordnungen geben, die der Genehmigung durch das Obergericht bedürfen. Sie können darin Geschäfte der Justizverwaltung ständigen Kommissionen,
-einzelnen Mitgliedern oder Angestellten49 zur Erledigung übertragen.
-
-G. Das Obergericht
-Bestand
-
-§ 38.53 Dem Obergericht gehören vollamtliche und teilamtliche
-Mitglieder sowie Ersatzmitglieder an. Der Kantonsrat legt nach Anhörung des Obergerichts die Stellenprozente und die Zahl der Ersatzmitglieder fest.
-
 10
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+§ 37. Die Bezirksgerichte können sich Geschäftsordnungen ge- Geschäftsben, die der Genehmigung durch das Obergericht bedürfen. Sie kön- ordnung
+nen darin Geschäfte der Justizverwaltung ständigen Kommissionen,
+einzelnen Mitgliedern oder Angestellten49 zur Erledigung übertragen.
+
+G. Das Obergericht
+§ 38.53 Dem Obergericht gehören vollamtliche und teilamtliche Bestand
+Mitglieder sowie Ersatzmitglieder an. Der Kantonsrat legt nach Anhörung des Obergerichts die Stellenprozente und die Zahl der Ersatzmitglieder fest.
 § 38 a.52 Der Kantonsrat wählt die Mitglieder und die Hälfte der Wahl
 Ersatzmitglieder. Mit der Wahl der teilamtlichen Mitglieder setzt er
 deren Beschäftigungsgrad fest. Die weiteren Ersatzmitglieder werden
@@ -464,12 +467,8 @@ soweit sie nicht andern Behörden vorbehalten ist.
 a. In der Justiz2 Es erlässt die erforderlichen Verordnungen und Anweisungen, in verwaltung
 deren Rahmen die ihm angegliederten oder unterstellten Gerichte,
 Kommissionen und Amtsstellen die zur Erfüllung ihrer Aufgaben erforderliche Justizverwaltung selbstständig besorgen.
-§ 43. 1 Das Obergericht entscheidet als Zivilgericht über die nach b. Als
-dem Gesetz zulässigen Berufungen, Rekurse und Nichtigkeitsbeschwer- Zivilgericht
-den gegen Entscheide der Arbeitsgerichte, der Mietgerichte, der Bezirksgerichte und der Schiedsgerichte sowie gegen Entscheide der Einzelrichter am Bezirksgericht, am Mietgericht und am Arbeitsgericht.
-Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2, sofern die Streitigkeit ein privatrechtliches Arbeitsverhältnis betrifft.60
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 11
 
@@ -477,11 +476,17 @@ Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide 
 
 Gerichtsverfassungsgesetz (GVG)
 
+b. Als
+Zivilgericht
+
+§ 43. 1 Das Obergericht entscheidet als Zivilgericht über die nach
+dem Gesetz zulässigen Berufungen, Rekurse und Nichtigkeitsbeschwerden gegen Entscheide der Arbeitsgerichte, der Mietgerichte, der Bezirksgerichte und der Schiedsgerichte sowie gegen Entscheide der Einzelrichter am Bezirksgericht, am Mietgericht und am Arbeitsgericht.
+Es entscheidet ferner über Nichtigkeitsbeschwerden gegen Erledigungsentscheide der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2, sofern die Streitigkeit ein privatrechtliches Arbeitsverhältnis betrifft.60
 2 Es beurteilt ohne Rücksicht auf den Streitwert Zivilklagen gemäss
 Bundesgesetz über das Urheberrecht und verwandte Schutzrechte18
 sowie gemäss Bundesgesetz über den Schutz von Topographien von
 Halbleitererzeugnissen19. Über Begehren im Sinne von § 222 Ziffern 2
-und 3 ZPO10 entscheidet der Präsident oder ein von ihm bezeichnetes
+und 3 ZPO9 entscheidet der Präsident oder ein von ihm bezeichnetes
 Mitglied als Einzelrichter im summarischen Verfahren.
 3 Erreicht in Streitigkeiten um vermögensrechtliche Ansprüche der
 Streitwert Fr. 30 000, können die Parteien, bevor die Klage beim
@@ -493,7 +498,7 @@ c. Als
 Strafgericht
 
 § 44.44 1 Das Obergericht behandelt die Strafsachen, welche die
-Strafprozessordnung11 ihm zuweist.
+Strafprozessordnung10 ihm zuweist.
 2 Das Obergericht beurteilt ferner Begehren um Vollstreckung ausländischer Strafentscheide gemäss Art. 94 ff. des Bundesgesetzes über
 die Internationale Rechtshilfe27.
 
@@ -503,9 +508,9 @@ Verwaltungsbehörden
 
 § 44 a.56 Das Obergericht behandelt Rekurse gegen
 1. familienrechtliche Entscheide der Bezirksräte (§ 56 b EG zum
-ZGB9);
+ZGB8);
 2. Verfügungen der zuständigen Direktion des Regierungsrates über
-Namensänderungen (§ 45 EG zum ZGB9).
+Namensänderungen (§ 45 EG zum ZGB8).
 
 Besondere
 Jugendkammer
@@ -518,30 +523,26 @@ nebenamtlichen Richtern, die für die Jugendstrafrechtspflege besonders geeignet
 wählt diese und ordnet die Besetzung der Jugendkammer. Die übrigen
 Anordnungen trifft das Obergericht.
 
-Anklagekammer
-a. Bestand
-und Besetzung
-
-§ 46. 1 Die Anklagekammer besteht aus mindestens fünf Mitgliedern des Obergerichts.
-2 Zur Behandlung der einzelnen Rechtssachen wird die Anklagekammer mit drei Richtern besetzt.
-
-b. Bestellung
-
-§ 47. Das Obergericht bezeichnet mit der Bestellung seiner Kammern die in die Anklagekammer abzuordnenden Mitglieder sowie die
-erforderlichen Stellvertreter und wählt aus ihnen den Präsidenten.
-
 12
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+§ 46. 1 Die Anklagekammer besteht aus mindestens fünf Mitglie- Anklagekammer
+dern des Obergerichts.
+2 Zur Behandlung der einzelnen Rechtssachen wird die Anklage- a. Bestand
+und Besetzung
+kammer mit drei Richtern besetzt.
+§ 47. Das Obergericht bezeichnet mit der Bestellung seiner Kam- b. Bestellung
+mern die in die Anklagekammer abzuordnenden Mitglieder sowie die
+erforderlichen Stellvertreter und wählt aus ihnen den Präsidenten.
 § 48. Die Anklagekammer entscheidet in Sachen des Geschwore- c. Zuständigkeit
 nengerichts über die Zulassung der Anklage. Ihre weitern Befugnisse
-werden durch die Strafprozessordnung11 bestimmt.
+werden durch die Strafprozessordnung10 bestimmt.
 § 49. 1 Das Obergericht erlässt über seine Organisation eine Ver- Verordnung
 über die
-ordnung8, welche der Genehmigung des Kantonsrates bedarf.
+ordnung7, welche der Genehmigung des Kantonsrates bedarf.
 Organisation
 2 In dieser Verordnung können Geschäfte der Justizverwaltung
 49
@@ -563,22 +564,24 @@ setzt.
 denten des Geschworenengerichts. Über Protokollberichtigungs- Entscheide
 begehren und Erläuterungsgesuche entscheidet der Gerichtshof.
 2 Weitere Beschlüsse, die nach Beendigung des Verfahrens erforderlich werden, fasst das Obergericht.
-§ 54. Die Kanzleigeschäfte werden von der Obergerichtskanzlei Kanzlei
-besorgt. Im Falle der Verhinderung eines Kanzleibeamten des Obergerichts kann als Gerichtsschreiber des Geschworenengerichts ein Gerichtsschreiber oder Substitut eines Bezirksgerichts bezeichnet werden.
-§ 55.37
 
-1. 4. 08 - 60
-
-Das Obergericht bestimmt Zeit und Ort der Sitzungen.
-
-Sitzungen
+1. 7. 08 - 61
 
 13
 
 211.1
+Kanzlei
+
+§ 54. Die Kanzleigeschäfte werden von der Obergerichtskanzlei
+besorgt. Im Falle der Verhinderung eines Kanzleibeamten des Obergerichts kann als Gerichtsschreiber des Geschworenengerichts ein Gerichtsschreiber oder Substitut eines Bezirksgerichts bezeichnet werden.
+§ 55.37
+
+Sitzungen
 Zuständigkeit
 
 Gerichtsverfassungsgesetz (GVG)
+
+Das Obergericht bestimmt Zeit und Ort der Sitzungen.
 
 § 56.44 Das Geschworenengericht beurteilt folgende Verbrechen
 und Vergehen des Schweizerischen Strafgesetzbuches26:
@@ -618,19 +621,16 @@ sind.
 Stellung tätig ist oder während mindestens zehn Jahren eine solche
 Stellung bekleidet hat.
 
-Besetzung
-
-§ 60. 1 Das Handelsgericht wird für die Behandlung der einzelnen
-Rechtssachen mit zwei Mitgliedern des Obergerichts und mit drei
-Handelsrichtern besetzt.
-2 Die Handelsrichter werden nach Möglichkeit unter Berücksichtigung ihrer Sachkunde bezeichnet.
-
 14
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+§ 60. 1 Das Handelsgericht wird für die Behandlung der einzelnen Besetzung
+Rechtssachen mit zwei Mitgliedern des Obergerichts und mit drei
+Handelsrichtern besetzt.
+2 Die Handelsrichter werden nach Möglichkeit unter Berücksichtigung ihrer Sachkunde bezeichnet.
 § 61.44 1 Das Handelsgericht entscheidet ohne Rücksicht auf den Zuständigkeit
 Streitwert und die Eintragung der Parteien im Handelsregister
 a. Aus Bundes1. alle in den Bundesgesetzen betreffend die Erfindungspatente22, die recht
@@ -640,7 +640,7 @@ Herkunftsangaben20, den Sortenschutz23 sowie die Kartelle und
 Geschäftsfirma betreffenden Zivilklagen;
 2. alle im Bundesgesetz über die Anlagefonds31 vorgesehenen Zivilklagen und richterlich zu entscheidenden Begehren;
 3. die Zivilklagen wegen Nuklearschadens gemäss Kernenergiehaftpflichtgesetz29.
-2 Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung10 entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
+2 Über Begehren im Sinne von § 222 Ziffern 2 und 3 der Zivilprozessordnung9 entscheidet der Präsident oder ein von ihm zu bezeichnendes Mitglied des Handelsgerichts als Einzelrichter im summarischen Verfahren.
 § 62. 1 Das Handelsgericht entscheidet alle Zivilprozesse zwischen b. HandelsParteien, die als Firmen im Handelsregister eingetragen sind, sofern geschäfte
 sich der Streit auf das von einer Partei betriebene Gewerbe oder auf
 Handelsverhältnisse überhaupt bezieht und der Streitwert Fr. 30 000
@@ -656,14 +656,8 @@ eingetragen ist;
 wenn der Beklagte an seinem ausländischen Wohnsitz als selbstständiger Kaufmann gilt oder als Firma in einem ausländischen
 Register eingetragen ist, das dem schweizerischen Handelsregister
 entspricht.
-§ 64.44 Die Parteien können, bevor die Klage rechtshängig wird, Vereinbarte
-Zuständigkeit
-schriftlich vereinbaren, dass
-1. Prozesse über Handelssachen mit einem für die Begründung der
-Zuständigkeit des Handelsgerichts ausreichenden Streitwert anstelle des Bezirksgerichts, des Arbeitsgerichts, des Mietgerichts
-oder des Einzelrichters im beschleunigten Verfahren vom Handelsgericht behandelt werden sollen, auch wenn im Übrigen nicht alle
-Voraussetzungen nach § 62 gegeben sind;
-1. 4. 08 - 60
+
+1. 7. 08 - 61
 
 15
 
@@ -671,9 +665,19 @@ Voraussetzungen nach § 62 gegeben sind;
 
 Gerichtsverfassungsgesetz (GVG)
 
+Vereinbarte
+Zuständigkeit
+
+§ 64.44 Die Parteien können, bevor die Klage rechtshängig wird,
+schriftlich vereinbaren, dass
+1. Prozesse über Handelssachen mit einem für die Begründung der
+Zuständigkeit des Handelsgerichts ausreichenden Streitwert anstelle des Bezirksgerichts, des Arbeitsgerichts, des Mietgerichts
+oder des Einzelrichters im beschleunigten Verfahren vom Handelsgericht behandelt werden sollen, auch wenn im Übrigen nicht alle
+Voraussetzungen nach § 62 gegeben sind;
 2. Prozesse, für deren Behandlung nach § 62 das Handelsgericht zuständig wäre, vom Bezirksgericht oder, wenn die Voraussetzungen
 erfüllt sind, vom Arbeitsgericht oder Mietgericht beurteilt werden
 sollen.
+
 Amtliche
 Anweisung
 
@@ -713,13 +717,14 @@ diejenigen des Obergerichts.
 b. Beschwerdeinstanz
 
 § 69 a.63 1 Das Kassationsgericht beurteilt in Zivilsachen Nichtigkeitsbeschwerden gegen Entscheide des Obergerichts, des Handelsgerichts sowie des obergerichtlichen und handelsgerichtlichen Einzelrichters.
-2 Das Kassationsgericht beurteilt in Strafsachen Nichtigkeitsbeschwerden gegen Urteile und Erledigungsbeschlüsse des Geschworenengerichts und des Obergerichts als erster Instanz.
 
 16
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
+
+2 Das Kassationsgericht beurteilt in Strafsachen Nichtigkeitsbeschwerden gegen Urteile und Erledigungsbeschlüsse des Geschworenengerichts und des Obergerichts als erster Instanz.
 
 L. Ergänzende Vorschriften
 § 70. Überträgt der Bund den Kantonen auf dem Gebiet der Kompetenz des
@@ -744,22 +749,27 @@ registriert deren Daten und fahndet nach Verdächtigen.
 3 Nach der Eröffnung der Strafuntersuchung erfüllt die Polizei gerichtspolizeiliche Aufgaben nach den Weisungen der Untersuchungsbehörden.
 4 . . .68
 5 . . .68
-§ 73.63 Die Untersuchung von Verbrechen und Vergehen wird Untersuchungsbehörden
-geführt
-a. Für
-1. von den Staatsanwaltschaften;
-Verbrechen
-2. bei Privatstrafklagen von besonderen Untersuchungsrichtern, die und Vergehen
-durch die Gerichte bezeichnet werden.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 17
 
 211.1
-b. Für Übertretungen
 
 Gerichtsverfassungsgesetz (GVG)
+
+Untersuchungsbehörden
+a. Für
+Verbrechen
+und Vergehen
+
+§ 73.63 Die Untersuchung von Verbrechen und Vergehen wird
+geführt
+1. von den Staatsanwaltschaften;
+2. bei Privatstrafklagen von besonderen Untersuchungsrichtern, die
+durch die Gerichte bezeichnet werden.
+
+b. Für Übertretungen
 
 § 74.63 1 Die Untersuchung und Erledigung von Übertretungen
 steht den Statthalterämtern und den Gemeinderäten zu, sofern das
@@ -793,21 +803,21 @@ Betreuung
 
 § 79.69 Die für das Justizwesen zuständige Direktion stellt die
 soziale Betreuung im Sinne von Art. 96 StGB26 sicher.
-B. Die Staatsanwaltschaften63
 
+B. Die Staatsanwaltschaften63
 Organisation
 
 § 80.63 1 Die Staatsanwaltschaften bestehen
 1. aus Allgemeinen Staatsanwaltschaften und
 2. aus Besonderen Staatsanwaltschaften, die im ganzen Kantonsgebiet für bestimmte Delikte zuständig sind.
-2 Der Regierungsrat legt den Amtskreis der Allgemeinen Staatsanwaltschaften und die Zuständigkeit der Besonderen Staatsanwaltschaften fest und bestimmt ihre Amtssitze.
-3 Der Regierungsrat erlässt für die Organisation und Geschäftsführung der Staatsanwaltschaften eine Verordnung.
-
 18
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
+
+2 Der Regierungsrat legt den Amtskreis der Allgemeinen Staatsanwaltschaften und die Zuständigkeit der Besonderen Staatsanwaltschaften fest und bestimmt ihre Amtssitze.
+3 Der Regierungsrat erlässt für die Organisation und Geschäftsführung der Staatsanwaltschaften eine Verordnung.
 
 § 81.63 1 Die Stimmberechtigten des Bezirks wählen die Staats- Ordentliche
 anwälte auf Amtsdauer. Sie haben Amtsbefugnis im ganzen Kanton. Staatsanwälte
@@ -826,10 +836,7 @@ ernennen.
 
 Staatsanwälte
 
-63
-
-§ 83.
-Der Regierungsrat ernennt aus dem Kreis der Staats- Leitende
+§ 83.63 Der Regierungsrat ernennt aus dem Kreis der Staats- Leitende
 Staatsanwälte
 anwälte die Leitenden Staatsanwälte.
 § 84.63 1 Der Staatsanwalt führt die Untersuchung und vertritt die Zuständigkeit
@@ -842,19 +849,21 @@ Staatsanwaltschaft nach aussen.
 tenden Staatsanwalts.
 2 Die Leitenden Staatsanwälte stehen unter der Aufsicht der Oberstaatsanwaltschaft.
 
-C. Die Oberstaatsanwaltschaft63
-§ 87.63 1 Die Oberstaatsanwaltschaft besteht aus einer durch den Organisation
-Regierungsrat zu bestimmenden Anzahl von Oberstaatsanwälten.
-2 Der Amtssitz der Oberstaatsanwaltschaft ist Zürich.
-3 Der Regierungsrat erlässt für die Organisation und Geschäftsführung der Oberstaatsanwaltschaft eine Verordnung.
-
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 19
 
 211.1
 
 Gerichtsverfassungsgesetz (GVG)
+
+C. Die Oberstaatsanwaltschaft63
+Organisation
+
+§ 87.63 1 Die Oberstaatsanwaltschaft besteht aus einer durch den
+Regierungsrat zu bestimmenden Anzahl von Oberstaatsanwälten.
+2 Der Amtssitz der Oberstaatsanwaltschaft ist Zürich.
+3 Der Regierungsrat erlässt für die Organisation und Geschäftsführung der Oberstaatsanwaltschaft eine Verordnung.
 
 Ernennung
 
@@ -894,21 +903,18 @@ setzt deren Amtskreis fest.69
 2 Dem Jugendanwalt stehen im Verfahren die Befugnisse eines
 Staatsanwaltes zu. Abweichende Bestimmungen bleiben vorbehalten.63
 
-Jugendstaatsanwaltschaft
-
-§ 93.63 1 Der Jugendanwalt steht unter der Aufsicht der Jugendstaatsanwaltschaft. Diese übt die der Oberstaatsanwaltschaft und der
-Leitung der Staatsanwaltschaften entsprechenden Befugnisse aus. Sie
-stellt die Zusammenarbeit zwischen den Jugendanwaltschaften und
-den Organen der Jugendhilfe her.
-2 Der Regierungsrat ernennt die Jugendstaatsanwälte und den Leitenden Jugendstaatsanwalt. Er kann ausserordentliche Jugendstaatsanwälte einsetzen.
 20
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+§ 93.63 1 Der Jugendanwalt steht unter der Aufsicht der Jugend- Jugendstaatsstaatsanwaltschaft. Diese übt die der Oberstaatsanwaltschaft und der anwaltschaft
+Leitung der Staatsanwaltschaften entsprechenden Befugnisse aus. Sie
+stellt die Zusammenarbeit zwischen den Jugendanwaltschaften und
+den Organen der Jugendhilfe her.
+2 Der Regierungsrat ernennt die Jugendstaatsanwälte und den Leitenden Jugendstaatsanwalt. Er kann ausserordentliche Jugendstaatsanwälte einsetzen.
 3 Die Jugendstaatsanwaltschaft untersteht der zuständigen Direktion des Regierungsrates.
-
 § 94.69 1 Übertretungen von Jugendlichen bis zum vollendeten Zuständigkeit
 bei Über15. Altersjahr untersucht der Jugendanwalt.
 tretungen
@@ -931,13 +937,8 @@ oder Verschwägerten in gerader Linie und bis zum vierten Grad in
 der Seitenlinie; ferner wenn er oder eine dieser Personen mit einer
 Rückgriffsklage zu rechnen hat;
 2. in Sachen seines Mündels, seines Verbeiständeten oder Pflegekindes;
-3. wenn er in der Sache an einem Entscheid unterer Instanzen mitgewirkt oder als Schiedsrichter teilgenommen hat, sowie wenn er
-als Bevollmächtigter gehandelt oder zu gerichtlichen Handlungen
-Auftrag gegeben hat;
-4. wenn er von einer Partei oder einem Dritten im Zusammenhang
-mit dem Verfahren ein Geschenk oder einen andern ihm nicht gebührenden Vorteil annahm oder sich versprechen liess.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 21
 
@@ -945,10 +946,14 @@ mit dem Verfahren ein Geschenk oder einen andern ihm nicht gebührenden Vorteil 
 
 Gerichtsverfassungsgesetz (GVG)
 
+3. wenn er in der Sache an einem Entscheid unterer Instanzen mitgewirkt oder als Schiedsrichter teilgenommen hat, sowie wenn er
+als Bevollmächtigter gehandelt oder zu gerichtlichen Handlungen
+Auftrag gegeben hat;
+4. wenn er von einer Partei oder einem Dritten im Zusammenhang
+mit dem Verfahren ein Geschenk oder einen andern ihm nicht gebührenden Vorteil annahm oder sich versprechen liess.
 2 Wer an einem Entscheid der Anklagekammer beteiligt war, ist
 von der Mitwirkung beim Geschworenengericht oder beim Obergericht ausgeschlossen. Wer in einem Untersuchungsverfahren als
 Haftrichter geamtet hat, ist als Sachrichter ausgeschlossen.37
-
 Ablehnung
 
 § 96. Ausserdem kann jeder der in § 95 genannten Justizbeamten
@@ -988,14 +993,6 @@ Verfahren
 Urkunden oder schriftliche Auskünfte von Amtsstellen zu belegen.
 Fehlen solche Beweismittel, wird auf Grund einer gewissenhaften Erklärung des Abgelehnten entschieden. Aus zureichenden Gründen
 können weitere Beweise erhoben werden.
-2 Verlangt der Justizbeamte selbst den Ausstand, darf er ihm auf die
-gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht
-verweigert werden. Der Ausstand kann ihm auch aus andern zureichenden Gründen bewilligt werden.
-
-Entscheid
-
-§ 101. 1 Über ein streitiges Ausstandsbegehren entscheidet die
-Aufsichtsbehörde.
 
 22
 
@@ -1003,10 +1000,15 @@ Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+2 Verlangt der Justizbeamte selbst den Ausstand, darf er ihm auf die
+gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht
+verweigert werden. Der Ausstand kann ihm auch aus andern zureichenden Gründen bewilligt werden.
+
+§ 101. 1 Über ein streitiges Ausstandsbegehren entscheidet die Entscheid
+Aufsichtsbehörde.
 2 Betrifft es Mitglieder des Obergerichts oder des Kassationsgerichts, befindet das Gericht selbst. Wenn es auch durch Zuzug der
 ständigen Ersatzrichter nicht mehr gehörig besetzt werden kann, entscheidet der Kantonsrat.
 3 Richtet sich das Ausstandsbegehren gegen einen Kanzleibeamten, entscheidet das Gericht, dem er angehört.
-
 § 102. 1 Soweit die Parteien nicht ausdrücklich auf den Ausstand Nichtbeachten
 verzichtet haben, sind das Verfahren vor einem ausgeschlossenen oder des Ausstandes
 mit Erfolg abgelehnten Justizbeamten und jeder Entscheid, an welchem er teilgenommen hat, anfechtbar. Bei Ablehnung wirkt die
@@ -1025,22 +1027,23 @@ A. Richterliche Unabhängigkeit
 nur an das Recht gebunden. Sie haben von den Oberbehörden über
 das, was rechtens sei, keine Weisungen entgegenzunehmen.
 2 . . .59
-§ 104 a.58 1 Bei Rückweisungen ist die untere Instanz und, bei er- Wirkung bei
-neuter Befassung mit dem Fall, die rückweisende Instanz an die Rückweisung
+
+1. 7. 08 - 61
+
+23
+
+211.1
+Wirkung bei
+Rückweisung
+
+Gerichtsverfassungsgesetz (GVG)
+
+§ 104 a.58 1 Bei Rückweisungen ist die untere Instanz und, bei erneuter Befassung mit dem Fall, die rückweisende Instanz an die
 Rechtsauffassung gebunden, welche dem Rückweisungsentscheid zu
 Grunde liegt.
 2 Auf die in einem früheren Nichtigkeitsbeschwerdeverfahren nicht
 erhobenen oder damals als unzulässig oder unbegründet verworfenen
 Rügen tritt die Kassationsinstanz in der gleichen Sache nicht mehr ein.
-
-1. 4. 08 - 60
-
-23
-
-211.1
-
-Gerichtsverfassungsgesetz (GVG)
-
 3 Vorbehalten bleiben ein geänderter Sachverhalt und die Änderung von Gesetzen oder der Rechtsprechung durch übergeordnete
 Gerichte.
 
@@ -1069,25 +1072,21 @@ Friedensrichterämter, Notariate, Grundbuch- und Konkursämter, Gemeindeammann- 
 der Mietgerichte sowie der Friedensrichter-, Gemeindeammann- und
 Betreibungsämter.33
 
-C. Beschwerde
-Zulässigkeit und
-Zuständigkeit
-
-§ 108. 1 Wegen Rechtsverweigerung und Rechtsverzögerung der
-Gerichtsbehörden sowie wegen andern Verletzungen von Amtspflichten kann bei der nächst übergeordneten Aufsichtsbehörde Beschwerde geführt werden. Die Aufsichtsbehörde kann die notwendigen Massnahmen verfügen, insbesondere die Zuweisung des Prozesses
-an einen andern Einzelrichter, einen andern Referenten oder eine
-andere Gerichtsabteilung anordnen, wobei sie auch Ersatzrichter einsetzen kann49.
-
 24
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
 
+C. Beschwerde
+§ 108. 1 Wegen Rechtsverweigerung und Rechtsverzögerung der Zulässigkeit und
+Gerichtsbehörden sowie wegen andern Verletzungen von Amts- Zuständigkeit
+pflichten kann bei der nächst übergeordneten Aufsichtsbehörde Beschwerde geführt werden. Die Aufsichtsbehörde kann die notwendigen Massnahmen verfügen, insbesondere die Zuweisung des Prozesses
+an einen andern Einzelrichter, einen andern Referenten oder eine
+andere Gerichtsabteilung anordnen, wobei sie auch Ersatzrichter einsetzen kann49.
 2 Vorbehalten bleiben die Pflicht der Aufsichtsbehörden, gegen
 Missstände von Amtes wegen einzuschreiten, sowie die Befugnisse des
 kantonalen Ombudsmanns.
-
 § 109. 1 Richtet sich die Beschwerde gegen einen bestimmten Verfahren
 Entscheid oder eine bestimmte Handlung, ist sie innert zehn Tagen seit
 der Mitteilung oder Kenntnisnahme einzureichen. In andern Fällen ist
@@ -1097,7 +1096,7 @@ und eine Begründung zu enthalten. Wenn sie sich nicht sofort als unbegründet e
 zur Vernehmlassung und weitern beteiligten Personen zur schriftlichen
 Beantwortung zugestellt.
 3 Der Sachverhalt wird von Amtes wegen untersucht. Im Übrigen
-finden die Vorschriften der Zivilprozessordnung10, insbesondere über
+finden die Vorschriften der Zivilprozessordnung9, insbesondere über
 das Beweisverfahren, sinngemäss Anwendung.
 § 110. Beschwerdeentscheide der Bezirksgerichte können innert Weiterzug
 zehn Tagen seit der Mitteilung mit Rekurs an das Obergericht weitergezogen werden.
@@ -1111,19 +1110,21 @@ D. Auswärtige Amtshandlungen und Rechtshilfe
 Kantons vorzunehmen.
 a. Im Kanton
 
-§ 113. 1 Amtshandlungen ausserhalb des Kantons bedürfen der b. Ausserhalb
-Bewilligung der zuständigen ausserkantonalen Behörde. Die Amts- des Kantons
-handlungen erfolgen nach zürcherischem Recht, soweit nicht das am
-Ort ihrer Vornahme geltende Recht seine Beachtung verlangt.
-2 Für Strafsachen bleibt Art. 355 StGB26 vorbehalten.
-
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 25
 
 211.1
 
 Gerichtsverfassungsgesetz (GVG)
+
+b. Ausserhalb
+des Kantons
+
+§ 113. 1 Amtshandlungen ausserhalb des Kantons bedürfen der
+Bewilligung der zuständigen ausserkantonalen Behörde. Die Amtshandlungen erfolgen nach zürcherischem Recht, soweit nicht das am
+Ort ihrer Vornahme geltende Recht seine Beachtung verlangt.
+2 Für Strafsachen bleibt Art. 355 StGB26 vorbehalten.
 
 Rechtshilfe
 a. Durch
@@ -1174,14 +1175,14 @@ d. Verfahrensformen
 Rechtshilfemassnahmen nach § 115 ist zürcherisches Recht anzuwenden. Auf Verlangen der ersuchenden Behörde und mit dem Einverständnis des Betroffenen werden auswärtige Verfahrensformen
 angewandt oder bewilligt, soweit dem nicht wichtige Gründe entgegenstehen.
 2 Zwangsmassnahmen dürfen nur nach Massgabe des zürcherischen Rechts und von zürcherischen Behörden angeordnet und vollzogen werden.
-3 Ausländische Behördemitglieder sind auf Verlangen der Betroffenen auszuschliessen, bis festgestellt ist, dass das Verfahren ohne
-Preisgabe geheimzuhaltender Tatsachen weitergeführt werden kann.
-
 26
 
 Gerichtsverfassungsgesetz (GVG)
 
 211.1
+
+3 Ausländische Behördemitglieder sind auf Verlangen der Betroffenen auszuschliessen, bis festgestellt ist, dass das Verfahren ohne
+Preisgabe geheimzuhaltender Tatsachen weitergeführt werden kann.
 
 § 118. Zwischenstaatliche Vereinbarungen bleiben vorbehalten. e. Besondere
 Soweit diese nichts anderes bestimmen, wird der Verkehr mit auslän- Vereinbarungen
@@ -1216,7 +1217,7 @@ Wirkung von Rechtsmitteln entscheiden sowie bei Rückzug, Anerkennung oder Vergl
 4 Erhebt eine Partei innert zehn Tagen von der schriftlichen Mitteilung an Einsprache, entscheidet das Gericht; die Einsprache soll
 kurz begründet werden.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 27
 
@@ -1259,7 +1260,7 @@ verantwortlich.
 
 Auditoren
 
-§ 127. Das Obergericht erlässt eine Verordnung7 über die Zulassung und Stellung von Personen, die zu ihrer Ausbildung beim Gericht
+§ 127. Das Obergericht erlässt eine Verordnung über die Zulassung und Stellung von Personen, die zu ihrer Ausbildung beim Gericht
 zu arbeiten wünschen.
 
 Amtsgeheimnis
@@ -1312,7 +1313,7 @@ Kassationsgericht auch die Urteilsberatungen. Bild- und Tonaufnahmen sind unzul�
 solche in Anwendung des Partnerschaftsgesetzes vom 18. Juni 2004
 (PartG)15.72
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 29
 
@@ -1399,7 +1400,7 @@ eine Hilfsperson führen lassen.56
 4 Die schriftliche Zusammenfassung der Ergebnisse der Kinderanhörung gemäss § 141 Abs. 2 erfolgt durch die Person, welche die
 Anhörung durchgeführt hat.55
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 31
 
@@ -1502,7 +1503,7 @@ beglaubigt.
 § 154. 1 Die Ausfertigung des Protokolls bildet Beweis für die Beweiskraft und
 Berichtigung
 Richtigkeit der darin enthaltenen Verurkundungen.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 33
 
@@ -1535,20 +1536,31 @@ Entscheide
 
 § 157. Die Endentscheide in Zivilsachen enthalten
 a. als Einleitung:
-1. die Bezeichnung des Gerichts und die Namen der mitwirkenden Richter und des Kanzleibeamten;
-2. das Datum der Sitzung, in welcher der Entscheid gefällt wurde;
-bei Zirkulationsbeschlüssen das Datum, an welchem die Zirkulation beendet war;
-3. die Bezeichnung der Parteien mit Namen oder Firma und
-Adresse, bei natürlichen Personen ferner mit Vornamen, Geburtsdatum, Heimatort und Beruf;
-4. Namen und Adresse der Parteivertreter;
-5. die Benennung der Prozesssache;
-6. das Rechtsbegehren;
+1.
+die Bezeichnung des Gerichts und die Namen der mitwirkenden Richter und des Kanzleibeamten;
+2.
+das Datum der Sitzung, in welcher der Entscheid gefällt
+wurde; bei Zirkulationsbeschlüssen das Datum, an welchem
+die Zirkulation beendet war;
+3.
+die Bezeichnung der Parteien mit Namen oder Firma und
+Adresse, bei natürlichen Personen ferner mit Vornamen,
+Geburtsdatum, Heimatort und Beruf;
+4.
+Namen und Adresse der Parteivertreter;
+5.
+die Benennung der Prozesssache;
+6.
+das Rechtsbegehren;
 b. als Begründung:
-7. eine gedrängte Darstellung des Streitverhältnisses;
-8. in Verfahren vermögensrechtlicher Natur die Angabe des
+7.
+eine gedrängte Darstellung des Streitverhältnisses;
+8.
+in Verfahren vermögensrechtlicher Natur die Angabe des
 Streitwerts, falls keine bestimmte Geldsumme gefordert wird;
-9. die Entscheidungsgründe unter Hinweis auf das angewendete
-Recht, ferner die Begründung für Kosten- und Entschädigungsbestimmungen, welche von der gesetzlichen Regel abweichen;
+9.
+die Entscheidungsgründe unter Hinweis auf das angewendete Recht, ferner die Begründung für Kosten- und Entschädigungsbestimmungen, welche von der gesetzlichen
+Regel abweichen;
 
 34
 
@@ -1581,13 +1593,20 @@ Strafentscheide
 a. Vollständiger
 a. als Einleitung:
 Inhalt
-1. die Bezeichnung des Gerichts sowie die Namen der mitwirkenden Richter und des Kanzleibeamten;
-2. das Datum der Sitzung, in welcher der Entscheid gefällt wurde;
-bei Zirkulationsbeschlüssen das Datum, an welchem die Zirkulation beendet war;
-3. die Bezeichnung von Anklagebehörde, Geschädigtem und Angeklagtem, bei diesem mit Angabe der vollständigen Personalien und Adresse, der militärischen Verhältnisse sowie gegebenenfalls des Vormundes oder Beistandes und der über den
-Angeklagten verhängten Untersuchungs- und Sicherheitshaft;
-4. die Bezeichnung der Parteivertreter;
-1. 4. 08 - 60
+1.
+die Bezeichnung des Gerichts sowie die Namen der mitwirkenden Richter und des Kanzleibeamten;
+2.
+das Datum der Sitzung, in welcher der Entscheid gefällt
+wurde; bei Zirkulationsbeschlüssen das Datum, an welchem
+die Zirkulation beendet war;
+3.
+die Bezeichnung von Anklagebehörde, Geschädigtem und
+Angeklagtem, bei diesem mit Angabe der vollständigen
+Personalien und Adresse, der militärischen Verhältnisse
+sowie gegebenenfalls des Vormundes oder Beistandes und
+der über den Angeklagten verhängten Untersuchungs- und
+Sicherheitshaft;
+1. 7. 08 - 61
 
 35
 
@@ -1595,29 +1614,40 @@ Angeklagten verhängten Untersuchungs- und Sicherheitshaft;
 
 Gerichtsverfassungsgesetz (GVG)
 
-5. die Anklageschrift;
-6. die Bezeichnung der an der Hauptverhandlung anwesenden
+4.
+5.
+6.
+
+die Bezeichnung der Parteivertreter;
+die Anklageschrift;
+die Bezeichnung der an der Hauptverhandlung anwesenden
 Parteien und ihre Schlussanträge;
 b. als Begründung:
-7. bei Urteilen die Würdigung des dem Angeklagten in der Anklageschrift zur Last gelegten Verhaltens in tatsächlicher und
-rechtlicher Hinsicht, die Beurteilung der Schuldfrage und die
-sich daraus ergebenden Folgen, wie Freisprechung, Bestrafung und Verhängung von Massnahmen. Die Gründe für die
-Bemessung der Strafe, für die Gewährung oder Verweigerung
-ihres bedingten Vollzuges sowie für die Anordnung einer
-Massnahme sind aufzuführen;
-8. bei anderen Endentscheiden die Gründe für die vorgesehene
-Erledigung des Prozesses;
-9.63 die notwendigen Erwägungen zu Schadenersatzbegehren von
-Geschädigten, Kostentragung, Ausrichtung von Entschädigungen sowie Einziehung oder Freigabe beschlagnahmter Gegenstände und Vermögenswerte;
+7.
+bei Urteilen die Würdigung des dem Angeklagten in der
+Anklageschrift zur Last gelegten Verhaltens in tatsächlicher
+und rechtlicher Hinsicht, die Beurteilung der Schuldfrage
+und die sich daraus ergebenden Folgen, wie Freisprechung,
+Bestrafung und Verhängung von Massnahmen. Die Gründe
+für die Bemessung der Strafe, für die Gewährung oder Verweigerung ihres bedingten Vollzuges sowie für die Anordnung einer Massnahme sind aufzuführen;
+8.
+bei anderen Endentscheiden die Gründe für die vorgesehene Erledigung des Prozesses;
+9.63
+die notwendigen Erwägungen zu Schadenersatzbegehren von
+Geschädigten, Kostentragung, Ausrichtung von Entschädigungen sowie Einziehung oder Freigabe beschlagnahmter
+Gegenstände und Vermögenswerte;
 c. als Dispositiv:
-10. bei Urteilen den Entscheid über die Schuldfrage, die auszusprechenden Strafen und die Gewährung oder Verweigerung
-des bedingten Vollzuges bzw. der bedingten Löschbarkeit des
-Strafregistereintrags sowie die anzuordnenden Massnahmen;
-11. bei anderen Endentscheiden die Anordnung über die Erledigung des Prozesses;
-12. die sich aus Ziffer 9 ergebenden Anordnungen;
-13. die Personen und Amtsstellen, denen der Entscheid mitgeteilt
-wird;
-14. die Rechtsmittelbelehrung nach § 188.
+10.
+bei Urteilen den Entscheid über die Schuldfrage, die auszusprechenden Strafen und die Gewährung oder Verweigerung des bedingten Vollzuges bzw. der bedingten Löschbarkeit des Strafregistereintrags sowie die anzuordnenden
+Massnahmen;
+11.
+bei anderen Endentscheiden die Anordnung über die Erledigung des Prozesses;
+12.
+die sich aus Ziffer 9 ergebenden Anordnungen;
+13.
+die Personen und Amtsstellen, denen der Entscheid mitgeteilt wird;
+14.
+die Rechtsmittelbelehrung nach § 188.
 b. Verzicht auf
 Begründung
 
@@ -1629,7 +1659,6 @@ hat und im Sinne der Anklage schuldig gesprochen wird.
 2 In den übrigen Fällen sowie wenn Anklagebehörde, Geschädigter
 oder Angeklagter dies innert zehn Tagen seit Eröffnung des Entscheides verlangen oder gegen diesen ein Rechtsmittel eingelegt haben,
 stellt der Einzelrichter den Beteiligten ein vollständig begründetes Urteil im Sinne von § 160 zu.
-
 36
 
 Gerichtsverfassungsgesetz (GVG)
@@ -1671,7 +1700,7 @@ auf den übrigen Akten der Einleger anzugeben.
 vollständige Ausfertigung zu den Akten genommen, falls das Protokoll
 nur das Dispositiv enthält. Die Endentscheide werden zudem chronologisch geordnet in besondern Spruchbüchern gesammelt.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 37
 
@@ -1763,7 +1792,7 @@ der Zustellung
 Bescheinigung zugestellt.
 § 181. Eine Partei hat Änderungen ihres gewöhnlichen Aufent- Adresshaltsortes während einer Untersuchung oder eines gerichtlichen Ver- änderungen
 fahrens unverzüglich anzuzeigen. Unterlässt sie dies, sind Zustellungen an die letztbekannte Adresse rechtswirksam.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 39
 
@@ -1857,7 +1886,7 @@ Verwaltungsstelle gerichtet sind, gelten als rechtzeitig eingegangen.
 2 Die Weiterleitung an die zuständige Stelle erfolgt von Amtes
 wegen.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 41
 
@@ -1952,7 +1981,7 @@ auferlegten Kosten und Ordnungsbussen.
 gemeinsame Verordnung ihr Rechnungswesen ganz oder teilweise
 zusammenfassen.56
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 43
 
@@ -2043,7 +2072,7 @@ beratender Stimme teil.
 4 Die Einberufung des Plenarausschusses erfolgt auf Beschluss der
 Verwaltungskommission durch deren Präsidenten.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 45
 
@@ -2102,14 +2131,14 @@ Gerichtsverfassungsgesetz (GVG)
 211.1
 
 § 217.74 1 Die Gerichte sind dem Gesetz über Controlling und Controlling und
-Rechnungslegung (CRG)12 und den Ausführungserlassen des Regie- Rechnungslegung, Ausgarungsrates zu diesem Gesetz unterstellt.
+Rechnungslegung (CRG)11 und den Ausführungserlassen des Regie- Rechnungslegung, Ausgarungsrates zu diesem Gesetz unterstellt.
 benbewilligung
 2 Das Obergericht, das Kassationsgericht, das Verwaltungsgericht
 und das Sozialversicherungsgericht führen je eine eigene Rechnung.
 Sie unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie
 einen Bericht über ihre Tätigkeit mit Einschluss der Rechnung.
 3 Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat
-gleichgestellt. §§ 19–25 des CRG12 gelten sinngemäss.
+gleichgestellt. §§ 19–25 des CRG11 gelten sinngemäss.
 
 1
 
@@ -2119,12 +2148,12 @@ LS 151.
 4 LS 211.11; LS 211.12; LS 323.1.
 5 LS 211.15.
 6 LS 211.16.
-7 LS 211.23.
-8 LS 212.51.
-9 LS 230.
-10 LS 271.
-11 LS 321.
-12 LS 611.
+7 LS 212.51.
+8 LS 230.
+9 LS 271.
+10 LS 321.
+11 LS 611.
+12 SR 120.
 13 SR 142.20.
 14 SR 210.
 15 SR 211.231.
@@ -2139,7 +2168,7 @@ LS 151.
 24 SR 251.
 2
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 47
 
@@ -2241,7 +2270,7 @@ seit 1. November 2001 (OS 56, 728).
 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2006 (OS 60,
 252).
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 49
 
@@ -2268,5 +2297,7 @@ Kraft seit 1. Januar 2008.
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 75 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+76 Eingefügt durch G vom 26. Mai 2008 (OS 63, 195; ABl 2008, 681). In Kraft seit
+26. Mai 2008.
 
 50
