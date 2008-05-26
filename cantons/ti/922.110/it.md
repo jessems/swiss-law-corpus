@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2007-08-31"
-source: "https://www.lexfind.ch/tolv/118277/it"
+version: "2008-05-27"
+source: "https://www.lexfind.ch/tolv/118281/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -854,7 +854,7 @@ Selvaggina perita
 Art. 59
 In caso di ferimento o di uccisione di un capo di selvaggina fuori dall’ambito venatorio, come
 pure in caso di ritrovamento in qualsiasi periodo dell’anno di un capo di selvaggina morto, ferito o
-abbandonato dalla madre, l’animale dev’essere lasciato sul posto e la Polizia della caccia avvisata
+abbandonato dalla madre, l’animale dev’essere lasciato sul posto e l a Polizia della caccia avvisata
 immediatamente.
 2
 L’eventuale richiesta di attribuzione del capo di selvaggina va inoltrata all’Ufficio della caccia e della pesca.
@@ -956,12 +956,11 @@ Art. 65
 Per i danni causati alle colture agricole o ad animali da reddito da parte di animali contro i quali
 non sono ammesse misure di autodifesa, hanno diritto al risarcimento coloro che dichiarano un reddito
 agricolo.
-2
 
-2
+2Lo
 
-Lo Stato accorda un risarcimento ﬁno a un massimo dell’80% del danno; quest’ultimo è calcolato
-deducendo il 2% del reddito agricolo netto, ritenuta una deduzione minima di fr. 500.--.
+Stato accorda un risarcimento ﬁno a un massimo dell’80% del danno; quest’ultimo è calcolato
+deducendo l’1% del reddito netto imponibile, ritenuta una deduzione minima di fr. 300.--.17)
 3
 Per i danni comprovati di orso, lupo e lince il risarcimento è del 100%.
 4
@@ -973,7 +972,9 @@ Art. 66
 Le domande di risarcimento devono essere presentate dal proprietario o dal danneggiato
 all’Ufficio della caccia e della pesca mediante i moduli ufficiali.
 2
-L’Ufficio della caccia e della pesca è competente per i necessari accertamenti.
+L’Uﬃcio della caccia e della pesca è competente per i necessari accertamenti. Il richiedente riceve seduta
+stante copia dell’esito dell’accertamento eseguito con possibilità di formulare osservazioni all’Uﬃcio della
+caccia e della pesca nel termine di 5 giorni.18)
 3
 I risarcimenti sino a fr. 10'000.-- sono decisi dall’Uﬃcio della caccia e della pesca, quelli sino a fr. 50'000.-alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4
@@ -1077,3 +1078,11 @@ Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
 16)
 
 Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+17)
+
+Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+
+18)
+
+Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
