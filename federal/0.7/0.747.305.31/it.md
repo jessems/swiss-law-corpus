@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convenzione del 9 aprile 1965 intesa ad agevolare il traffico marittimo internazionale (con All.)"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20040901-it-pdf-a.pdf"
+version: "2008-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20080528/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20080528-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 12 marzo 19682
 Strumento di ratifica depositato dalla Svizzera il 23 aprile 1968
 Entrata in vigore il 5 marzo 1967 e, per la Svizzera, il 22 giugno 1968
 
-(Stato 15 marzo 2005)
+(Stato 28 maggio 2008)
 
 I Governi contraenti,
 desiderosi di agevolare il traffico marittimo mediante semplificazione e riduzione di
@@ -43,8 +43,8 @@ diporto.
 
 RU 1968 726; FF 1967 II 948
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Cpv. 1 lett. a del DF del 12 marzo 1968 (RU 1968 725)
 
@@ -276,7 +276,7 @@ Fatto a Londra, il 9 aprile 1965.
 
 6
 
-SR 0.120
+RS 0.120
 
 Agevolazione del traffico maritimo internazionale
 
@@ -1439,16 +1439,17 @@ contraenti sono pregati di tenere conto delle direttive contenute nella circolar
 
 Navigazione
 
-Campo d’applicazione della convenzione il 1° settembre 2004
+Campo d'applicazione il 28 maggio 20087
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Albania
 Algeria
 Argentina
 Australia
@@ -1464,6 +1465,7 @@ Burundi
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica*
 Cile
 Cina
 Hong Konga
@@ -1472,24 +1474,17 @@ Colombia
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Croazia
-Cuba
 Côte d'Ivoire
+Croazia
+Cuba*
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 Estonia
-Figi
-Finlandia
-Francia
-Gambia
-Georgia
-Germania*
-Ghana
-Giordania
-Grecia
 
+19 dicembre
 28 novembre
 29 gennaio
 28 aprile
@@ -1505,6 +1500,7 @@ Grecia
 10 aprile
 18 luglio
 28 aprile
+19 ottobre
 14 febbraio
 16 gennaio
 5 giugno
@@ -1513,28 +1509,23 @@ Grecia
 7 agosto
 24 aprile
 6 marzo
+16 febbraio
 27 luglio
 27 novembre
-16 febbraio
 9 gennaio
 31 agosto
+11 luglio
 17 maggio
 19 febbraio
 22 marzo
-29 novembre
-20 marzo
-29 novembre
-1° novembre
-25 agosto
-26 luglio
-5 novembre
-27 marzo
-8 giugno
+
+7
 
 30
 
 Entrata in vigore
 
+2005 A
 1983
 1980
 1986 A
@@ -1550,6 +1541,7 @@ Entrata in vigore
 1997 A
 1967
 1977 A
+1993 S
 1975 A
 1995 A
 1997
@@ -1558,24 +1550,17 @@ Entrata in vigore
 2002 A
 1992 A
 2001
+1967
 1992 S
 1984 A
-1967
 1968
 2001 A
+1966
 1988
 1987
 2002 A
-1972 A
-1967
-1967
-1991 A
-1995 A
-1967
-1965
-1997 A
-1972
 
+17 febbraio
 27 gennaio
 29 marzo
 27 giugno
@@ -1591,6 +1576,7 @@ Entrata in vigore
 9 giugno
 16 settembre
 27 giugno
+1° gennaio
 15 aprile
 17 marzo
 1° luglio
@@ -1599,24 +1585,20 @@ Entrata in vigore
 6 ottobre
 23 giugno
 5 maggio
+5 marzo
 8 ottobre
 26 gennaio
-5 marzo
 9 marzo
 30 ottobre
+5 marzo
 16 luglio
 20 aprile
 21 maggio
-28 gennaio
-19 maggio
-28 gennaio
-31 dicembre
-24 ottobre
-24 settembre
-5 marzo
-26 maggio
-7 agosto
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2006
 1984
 1980
 1986
@@ -1632,6 +1614,7 @@ Entrata in vigore
 1997
 1967
 1977
+1993
 1975
 1995
 1997
@@ -1640,27 +1623,19 @@ Entrata in vigore
 2002
 1992
 2001
+1967
 1991
 1985
-1967
 1968
 2001
+1967
 1988
 1987
 2002
-1973
-1967
-1968
-1991
-1995
-1967
-1967
-1997
-1972
-
-0.747.305.31
 
 Agevolazione del traffico maritimo internazionale
+
+0.747.305.31
 
 Stati partecipanti
 
@@ -1668,140 +1643,126 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Entrata in vigore
+
+Figi
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania*
+Ghana
+Giappone
+Giordania
+Grecia
 Guinea
 Guyana
 India
 Indonesia
 Iran
-Iraq
+Iraq*
 Irlanda
 Islanda
 Isole Marshall
-Israele
+Israele**
 Italia
 Lettonia
 Libano
 Liberia
+Libia
 Lituania
 Lussemburgo
 Madagascar
+Mali
 Malta*
 Maurizio
 Messico
 Monaco
+Nicaragua
 Nigeria
 Norvegia
-Nuova Zelanda*
-Paesi Bassi*
-Antille olandesi
-Perù
-Polonia
-Portogallo
-Regno Unito
-Repubblica Ceca*
-Repubblica Dominicana
-Romania
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Samoa
-Seicelle
-Senegal
-Serbia e Montenegro
-Singapore*
-Siria
+Nuova Zelanda
 
-19 gennaio
-10 dicembre
-25 maggio
-4 novembre
-27 marzo
-15 novembre
-18 giugno
-24 gennaio
-29 novembre
-13 ottobre
-25 settembre
-20 gennaio
-17 luglio
-14 febbraio
-25 gennaio
-14 febbraio
-8 luglio
-24 settembre
-18 giugno
-31 maggio
-9 aprile
-24 gennaio
-8 settembre
-27 luglio
-21 settembre
-21 settembre
-16 luglio
-25 luglio
-6 agosto
-24 febbraio
-19 ottobre
-11 luglio
-25 aprile
-25 ottobre
-4 ottobre
-20 maggio
-18 maggio
-13 dicembre
-17 ottobre
-27 aprile
-3 aprile
-6 febbraio
-
-Entrata in vigore
-
-1981 A
-1997 A
-1976 A
-2002 A
+29 novembre 1972 A
+20 marzo
+1967
+29 novembre 1967
+12 aprile
+2005 A
+1° novembre 1991 A
+25 agosto
 1995 A
-1976 A
-1971
-1967 A
-1994 A
+26 luglio
 1967
+5 novembre 1965
+2 settembre 2005
+27 marzo
+1997 A
+8 giugno
 1972
+19 gennaio
+1981 A
+10 dicembre 1997 A
+25 maggio
+1976 A
+4 novembre 2002 A
+27 marzo
+1995 A
+15 novembre 1976 A
+18 giugno
+1971
+24 gennaio
+1967 A
+29 novembre 1994 A
+13 ottobre
+1967
+25 settembre 1972
+20 gennaio
 1998 A
+17 luglio
 2001
+14 febbraio
 1978 A
+28 aprile
+2005 A
+25 gennaio
 2000 A
+14 febbraio
 1991 A
+8 luglio
 1970
-2002 A
+12 ottobre
+2004 A
+24 settembre 2002 A
+18 giugno
 1990 A
+31 maggio
 1983 A
+9 aprile
 1965 F
+4 luglio
+2007
+24 gennaio
 1967 A
-1966
+8 settembre 1966
+27 luglio
 1973 A
-1967
-1967
-1982 A
-1969
-1990 A
-1966
-1993 S
-1966
-2001 A
-1966
-2004 A
-2004 A
-2004 A
-1989 A
-1980
-1992 S
-1967 A
-1975 A
 
+28 gennaio
+19 maggio
+28 gennaio
+11 giugno
+31 dicembre
+24 ottobre
+24 settembre
+5 marzo
+1° novembre
+26 maggio
+7 agosto
 20 marzo
 8 febbraio
 24 luglio
@@ -1816,35 +1777,31 @@ Entrata in vigore
 21 marzo
 15 settembre
 15 aprile
+27 giugno
 25 marzo
 15 aprile
 6 settembre
+11 dicembre
 23 novembre
 17 agosto
 30 luglio
 5 marzo
+2 settembre
 5 marzo
 5 marzo
 25 settembre
-20 novembre
-20 novembre
-14 settembre
-23 settembre
-6 ottobre
-5 marzo
-1° gennaio
-5 marzo
-24 giugno
-5 marzo
-6 dicembre
-19 luglio
-17 luglio
-11 febbraio
-16 dicembre
-27 aprile
-2 giugno
-7 aprile
 
+1973
+1967
+1968
+2005
+1991
+1995
+1967
+1967
+2005
+1997
+1972
 1981
 1998
 1976
@@ -1859,34 +1816,20 @@ Entrata in vigore
 1998
 2001
 1978
+2005
 2000
 1991
 1970
+2004
 2002
 1990
 1983
 1967
+2007
 1967
 1967
 1973
-1967
-1967
-1982
-1969
-1990
-1967
-1993
-1967
-2001
-1967
-2004
-2004
-2004
-1990
-1980
-1992
-1967
-1975
+
 31
 
 0.747.305.31
@@ -1899,9 +1842,45 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Paesi Bassi*
+21 settembre
+Antille olandesi
+21 settembre
+Aruba
+24 dicembre
+Perù
+16 luglio
+Polonia
+25 luglio
+Portogallo
+6 agosto
+Regno Unito
+24 febbraio
+Romania
+25 aprile
+Russia*
+25 ottobre
+Saint Kitts e Nevis
+4 ottobre
+Saint Lucia
+20 maggio
+Samoa
+18 maggio
+Seicelle
+13 dicembre
+Senegal
+17 ottobre
+Serbia
+27 aprile
+Sierra Leone
+10 marzo
+Singapore
+3 aprile
+Siria*
+6 febbraio
 Slovacchia*
 30 gennaio
 Slovenia
@@ -1914,22 +1893,13 @@ Stati Uniti
 17 marzo
 Guam
 9 settembre
+Isole Midway, Wake, Johnston 18 marzo
 Isole Vergini americane
-9 settembre
-Portorico
 9 settembre
 Samoa americane
 9 settembre
-Tutti i territori e
-possedimenti degli Stati
-Uniti, compreso Portorico 9 settembre
-Tutti possedimenti americani
-ad ecc. delle Isole Samoa
-am., Isola di Guam, Recif
-Kingman, Isola Johnston,
-Isole Midway, Isole
-Vergini e Isola Wake
-18 marzo
+Tutti i territori e possedimenti degli Stati Uniti, compreso Portorico
+9 settembre
 Zona del canale di Panama
 9 settembre
 Suriname
@@ -1948,63 +1918,96 @@ Tunisia
 27 gennaio
 Ucraina
 25 ottobre
-Ungheria
-15 dicembre
-Uruguay*
-2 dicembre
-Vanuatu
-13 gennaio
-Venezuela
-10 maggio
-Yemen
-6 marzo
-Zambia
-14 dicembre
-*
 
 32
 
-Riserve e dichiarazioni.
-
 Entrata in vigore
 
+1967
+1967
+1985
+1982 A
+1969
+1990 A
+1966
+2001 A
+1966
+2004 A
+2004 A
+2004 A
+1989 A
+1980
+1992 S
+2008 A
+1967 A
+1975 A
 1995 S
 1992 S
 1973
 1998 A
 1967
 1975 A
-1975 A
+1976 A
 1975 A
 1975 A
 
+20 novembre
+20 novembre
+1° gennaio
+14 settembre
+23 settembre
+6 ottobre
+5 marzo
+24 giugno
+5 marzo
+6 dicembre
+19 luglio
+17 luglio
+11 febbraio
+16 dicembre
+27 aprile
+9 maggio
+2 giugno
+7 aprile
 1° gennaio
 25 giugno
 23 ottobre
 5 maggio
 16 maggio
 9 settembre
-9 settembre
+18 marzo
 9 settembre
 9 settembre
 
+1967
+1967
+1986
+1982
+1969
+1990
+1967
+2001
+1967
+2004
+2004
+2004
+1990
+1980
+1992
+2008
+1967
+1975
 1993
 1991
 1973
 1998
 1967
 1975
-1975
+1976
 1975
 1975
 
 1975 A
-
-9 settembre
-
-1975
-
-1976 A
 1975 A
 1975 S
 1967
@@ -2014,14 +2017,8 @@ Entrata in vigore
 1967
 1969 A
 1993
-1976
-1992 A
-1989 A
-2002 A
-1979 A
-1965 A
 
-18 marzo
+9 settembre
 9 settembre
 25 novembre
 26 settembre
@@ -2031,14 +2028,7 @@ Entrata in vigore
 15 maggio
 28 marzo
 24 dicembre
-13 febbraio
-31 gennaio
-14 marzo
-9 luglio
-5 maggio
-5 marzo
 
-1976
 1975
 1975
 1967
@@ -2048,6 +2038,55 @@ Entrata in vigore
 1967
 1969
 1993
+
+0.747.305.31
+
+Agevolazione del traffico maritimo internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Ungheria*
+Uruguay*
+Vanuatu
+Venezuela
+Yemen
+Zambia
+
+15 dicembre
+2 dicembre
+13 gennaio
+10 maggio
+6 marzo
+14 dicembre
+
+*
+**
+
+a
+
+Entrata in vigore
+
+1976
+1992 A
+1989 A
+2002 A
+1979 A
+1965 A
+
+13 febbraio
+31 gennaio
+14 marzo
+9 luglio
+5 maggio
+5 marzo
+
 1977
 1993
 1989
@@ -2055,23 +2094,18 @@ Entrata in vigore
 1979
 1967
 
-Agevolazione del traffico maritimo internazionale
-
-a
-
-0.747.305.31
-
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono
-consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi inglesi si
+possono consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione
 marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-Dal 5 mar. 1967 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Dal 5 mar. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base
 a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong
 Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile
-anche alla RAS Hong Kong dal 1° lug. 1997.
+Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche
+alla RAS Hong Kong dal 1° lug. 1997.
 
 33
 
