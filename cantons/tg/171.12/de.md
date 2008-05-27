@@ -3,79 +3,70 @@ jurisdiction: "TG"
 number: "171.12"
 title: "Reglement des Grossen Rates über das Begnadigungsverfahren"
 lang: "de"
-version: "1983-05-09"
-source: "https://www.lexfind.ch/tolv/86187/de"
+version: "2008-05-28"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/171.12/versions/1737/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17528"
-format: "pdf"
+format: "lexwork"
 ---
 
 171.12
 
-Reglement des Grossen Rates über das
-Begnadigungsverfahren
-vom 16. Dezember 1941
+Reglement des Grossen Rates über das Begnadigungsverfahren
 
-§ 1
-1 Zur Behandlung der Begnadigungsgesuche bestellt der Grosse Rat eine
-ständige Begnadigungskommission, bestehend aus 7 Mitgliedern und
-2 Suppleanten 1).
-2 Aktuar dieser Kommission ist der Sekretär des Justizdepartementes 2).
-3)3 ...
-4 Bei Stimmengleichheit gilt der Antrag als angenommen, für welchen der
-Präsident sich erklärt hat.
-3)5 ...
-§ 2
-Die Begnadigungsgesuche sind zuhanden des Grossen Rates an den
-Regierungsrat zu richten. Dieser leitet die Gesuche, welche den gesetzlichen Voraussetzungen genügen, mit den zugehörigen Akten an den
-Präsidenten der Begnadigungskommission.
-§ 3
-Der Präsident der Begnadigungskommission setzt die Akten nötigenfalls
-in Zirkulation und ordnet die Sitzung an.
-§ 4
-1 Die Begnadigungskommission bringt die in eigener Kompetenz erlassenen Entscheide dem Gesuchsteller und dem Staatsanwalt zuhanden der
-Strafvollzugsbehörde sofort zur Kenntnis.
-2 Die Begnadigungskommission kann den Zeitraum bestimmen, innerhalb
-welchem ein abgelehntes Gesuch nicht erneuert werden darf.
+vom 14.05.2008 (Stand 28.05.2008)
 
-1) Jetzt 11 Mitglieder; § 60 Geschäftsordnung des GR vom 22. März 2000; 171.1.
-2) Jetzt Departement für Justiz und Sicherheit.
-3) Aufgehoben durch GRV vom 9. Mai 1983.
+###### § 1 Justizkommission
 
-2/2000
+<sup>1</sup> Für die Behandlung der Begnadigungsgesuche ist die Justizkommission zuständig.
 
-1
+<sup>2</sup> Aktuar oder Aktuarin dieser Kommission ist der Generalsekretär oder die Generalsekretärin des Departementes für Justiz und Sicherheit.
 
-171.12
+<sup>3</sup> Bei Stimmengleichheit gilt der Antrag als angenommen, für welchen der Präsident oder die Präsidentin sich erklärt hat.
 
-Begnadigungsverfahren – R des GR
+###### § 2 Departement
 
-§ 5
-Die Anträge der Kommission an den Grossen Rat werden von diesem in
-seiner nächsten Sitzung behandelt. Sie werden den Mitgliedern des Grossen Rates schriftlich, spätestens drei Tage vor der Sitzung, zugestellt. Die
-Anträge sollen einleitend den wesentlichen Inhalt des seinerzeitigen
-strafrichterlichen Erkenntnisses, des Begnadigungsgesuches und der
-gemäss § 23 EG 1) erforderten Amtsberichte wiedergeben. Den Mitgliedern des Grossen Rates soll Gelegenheit gegeben werden, die Akten vor
-der Behandlung des Traktandums einzusehen.
-§ 6
-1 Über die Frage der Begnadigung wird ohne vorgängige Diskussion in
-geheimer Abstimmung entschieden. Für einen bejahenden Entscheid ist
-die absolute Mehrheit der anwesenden Mitglieder des Grossen Rates
-erforderlich.
-2 Spricht sich der Rat grundsätzlich für die Begnadigung aus, so wird über
-den Umfang der Begnadigung nach allfälliger Diskussion offen abgestimmt.
-§ 7
-Der Grosse Rat kann den Zeitraum bestimmen, innerhalb welchem ein
-abgelehntes Gesuch nicht erneuert werden darf.
-§ 8 2)
-Mit dem Inkrafttreten dieses Reglementes werden die §§ 62, 63, 66, 67,
-68 und 71 des Geschäftsreglementes für den Grossen Rat entsprechend
-abgeändert.
-§ 9
-Dieses Reglement tritt am 1. Januar 1942 in Kraft.
+<sup>1</sup> Die Begnadigungsgesuche sind zuhanden des Grossen Rates an das Departement zu richten.
 
-1) Aufgehoben durch § 253 StPO vom 30. Juni 1970.
-2) Gegenstandslos.
+<sup>2</sup> Dieses setzt die Gesuche, welche den gesetzlichen Voraussetzungen genügen, mit den zugehörigen Akten bei der Justizkommission in Zirkulation.
 
-2
+###### § 3 Aktenzirkulation, Sitzung
 
-2/2000
+<sup>1</sup> Der Präsident oder die Präsidentin der Justizkommission ordnet nach Abschluss der Aktenzirkulation die Sitzung an.
+
+###### § 4 Entscheid der Justizkommission
+
+<sup>1</sup> Die Justizkommission bringt die in eigener Kompetenz erlassenen Entscheide dem Gesuchsteller oder der Gesuchstellerin, dem zuständigen Gericht und der Strafvollzugsbehörde sofort zur Kenntnis.
+
+<sup>2</sup> Die Justizkommission kann einen Zeitraum bestimmen, innerhalb welchem ein abgelehntes Gesuch nicht erneuert werden darf.
+
+###### § 5 Antrag der Justizkommission
+
+<sup>1</sup> Die Anträge der Kommission an den Grossen Rat werden von diesem in seiner nächsten Sitzung behandelt.
+
+<sup>2</sup> Sie werden den Mitgliedern des Grossen Rates schriftlich, spätestens drei Tage vor der Sitzung, zugestellt.
+
+<sup>3</sup> Die Anträge sollen den wesentlichen Inhalt des seinerzeitigen strafrichterlichen Erkenntnisses, des Begnadigungsgesuches und die Beurteilung der Justizkommission wiedergeben.
+
+<sup>4</sup> Den Mitgliedern des Grossen Rates soll Gelegenheit gegeben werden, die Akten vor der Behandlung des Traktandums einzusehen.
+
+###### § 6 Entscheid des Grossen Rates
+
+<sup>1</sup> Über die Frage der Begnadigung wird ohne vorgängige Diskussion in geheimer Abstimmung entschieden. Für einen bejahenden Entscheid ist die absolute Mehrheit der anwesenden Mitglieder des Grossen Rates erforderlich.
+
+<sup>2</sup> Spricht sich der Rat grundsätzlich für die Begnadigung aus, so wird über den Umfang der Begnadigung nach allfälliger Diskussion offen abgestimmt.
+
+<sup>3</sup> Der Grosse Rat kann einen Zeitraum bestimmen, innerhalb welchem ein abgelehntes Gesuch nicht erneuert werden darf.
+
+###### § 7 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Das Reglement des Grossen Rates über das Begnadigungsverfahren vom 16. Dezember 1941 wird aufgehoben.
+
+###### § 8 …
+
+keine Angabe
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 14.05.2008 | 28.05.2008 | Erstfassung | keine Angabe |
