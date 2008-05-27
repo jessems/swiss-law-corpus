@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2004-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20041028/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20041028-fr-xml.xml"
+version: "2008-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20080528/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20080528-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 28 octobre 2004)
+(État le 28 mai 2008)
 
 Les parties à la présente Convention,
 
@@ -1003,7 +1003,7 @@ Annexe IV
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
 
-Champ d’application le 28 octobre 2004
+Champ d’application le 28 mai 2008
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1103,6 +1103,7 @@ Champ d’application le 28 octobre 2004
 | Koweït | 4 juin | 1979 | 4 juin | 1979 |
 | Lettonie | 20 mai | 1992 A | 20 mai | 1992 |
 | Libéria | 28 décembre | 1973 A | 15 juillet | 1977 |
+| Libye | 28 avril | 2005 A | 28 avril | 2005 |
 | Lituanie | 4 décembre | 1991 A | 4 décembre | 1991 |
 | Luxembourg | 14 février | 1991 A | 14 février | 1991 |
 | Malaisie | 23 décembre | 1980 A | 23 décembre | 1980 |
@@ -1112,6 +1113,7 @@ Champ d’application le 28 octobre 2004
 | Maurice | 26 mai | 1989 A | 26 mai | 1989 |
 | Mauritanie | 17 novembre | 1995 A | 17 novembre | 1995 |
 | Mexique | 8 avril | 1976 A | 15 juillet | 1977 |
+| Moldova | 11 octobre | 2005 A | 11 octobre | 2005 |
 | Monaco | 18 janvier | 1977 A | 15 juillet | 1977 |
 | Mongolie | 26 juin | 2002 A | 26 juin | 2002 |
 | Mozambique | 30 octobre | 1991 A | 30 octobre | 1991 |
