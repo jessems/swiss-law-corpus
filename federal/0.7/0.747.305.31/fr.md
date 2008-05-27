@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convention du 9 avril 1965 visant à faciliter le trafic maritime international (avec annexe)"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20040901-fr-pdf-a.pdf"
+version: "2008-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20080528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20080528-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 19681
 Entrée en vigueur le 5 mars 1967
 Entrée en vigueur pour la Suisse le 22 juin 1968
 
-(Etat le 15 mars 2005)
+(Etat le 28 mai 2008)
 
 Les Gouvernements contractants,
 désireux de faciliter le trafic maritime en simplifiant et en réduisant au minimum les
@@ -35,7 +35,7 @@ Art. II
 1. Les Gouvernements contractants s’engagent à coopérer, conformément aux
 dispositions de la présente Convention, pour élaborer et appliquer les mesures destinées à faciliter l’arrivée, le séjour au port et la sortie des navires. Ces mesures seront,
 dans toute la mesure du possible, au moins aussi favorables que celles qui sont en
-vigueur pour d’autres modes de transport internationaux, bien qu’elle puissent en
+vigueur pour d’autres modes de transport internationaux, bien qu’elles puissent en
 différer selon les conditions particulières à chacun d’eux.
 2. Les mesures destinées faciliter le trafic maritime international, prévues dans la
 présente Convention et son Annexe, s’appliquent également aux navires d’Etats
@@ -543,7 +543,7 @@ public concerné.
 2.3 Norme. La déclaration de la cargaison est le document de base sur lequel figurent les renseignements relatifs à la cargaison exigés par les pouvoirs publics à
 l’entrée comme à la sortie. Cependant, des renseignements sur les cargaisons dangereuses peuvent être demandés séparément.
 2.3.1 Pratique recommandée. Dans la déclaration de la cargaison, les pouvoirs
-publics ne devraient pas exiger d’autres renseignement que les suivants.
+publics ne devraient pas exiger d’autres renseignements que les suivants:
 a.
 
 10
@@ -1545,134 +1545,94 @@ maritime ou d’un organisme de coordination national analogue, les Gouvernement
 
 Trafic maritime international
 
-Champ d’application de la convention le 1er septembre 2004
+Champ d'application le 28 mai 20086
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
-
-Algérie
-28 novembre
-Allemagne*
-26 juillet
-Argentine
-29 janvier
-Australie
-28 avril
-Autriche
-20 juin
-Bahamas
-22 juillet
-Bangladesh
-21 septembre
-Barbade
-30 septembre
-Belgique
-4 janvier
-Bénin
-2 mars
-Brésil
-22 août
-Bulgarie
-22 avril
-Burundi
-29 septembre
-Cameroun
-10 avril
-Canada
-18 juillet
-Cap-Vert
-28 avril
-Chili
-14 février
-Chine
-16 janvier
-Hong Konga
-5 juin
-Chypre
-9 mars
-Colombie
-3 juin
-Congo (Brazzaville)
-7 août
-Corée (Nord)
-24 avril
-Corée (Sud)
-6 mars
-Côte d’Ivoire
-16 février
-Croatie
-27 juillet
-Cuba*
-27 novembre
-Danemark
-9 janvier
-Dominique
-31 août
-Egypte*
-19 février
-Equateur
-17 mai
-Espagne
-24 août
-Estonie
-22 mars
-Etats-Unis
-17 mars
-Guam
-9 septembre
-Iles Vierges américaines
-9 septembre
-Samoa américaines
-9 septembre
-Tous les territoires et possessions des Etats-Unis, y
-compris Porto Rico
-9 septembre
+Signature sans
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
-1983
-1967
-1980
-1986 A
-1975 A
-1976 A
-2000 A
-1982 A
-1967
-1992 A
-1977
-1999 A
-1998 A
-1997 A
-1967
-1977 A
-1975 A
-1995 A
-1997
-2004 A
-1991 A
-2002 A
-1992 A
-2001
-1967
-1992 S
-1984 A
-1968
-2001 A
-1987
-1988
-1973
-2002 A
-1967
-1975 A
-1975 A
-1975 A
+Albanie
+Algérie
+Allemagne*
+Argentine
+Australie
+Autriche
+Bahamas
+Bangladesh
+Barbade
+Belgique
+Bénin
+Brésil
+Bulgarie
+Burundi
+Cameroun
+Canada
+Cap-Vert
+Chili
+Chine
+Hong Konga
+Chypre
+Colombie
+Congo (Brazzaville)
+Corée (Nord)
+Corée (Sud)
+Côte d'Ivoire
+Croatie
+Cuba*
+Danemark
+Dominique
+Egypte*
+Equateur
+Espagne
+Estonie
+Etats-Unis
+Guam
 
+19 décembre
+28 novembre
+26 juillet
+29 janvier
+28 avril
+20 juin
+22 juillet
+21 septembre
+30 septembre
+4 janvier
+2 mars
+22 août
+22 avril
+29 septembre
+10 avril
+18 juillet
+28 avril
+14 février
+16 janvier
+5 juin
+9 mars
+3 juin
+7 août
+24 avril
+6 mars
+16 février
+27 juillet
+27 novembre
+9 janvier
+31 août
+19 février
+17 mai
+24 août
+22 mars
+17 mars
+9 septembre
+
+17 février
 27 janvier
 24 septembre
 29 mars
@@ -1708,9 +1668,47 @@ Entrée en vigueur
 21 mai
 16 mai
 9 septembre
-9 septembre
-9 septembre
 
+6
+
+2005 A
+1983
+1967
+1980
+1986 A
+1975 A
+1976 A
+2000 A
+1982 A
+1967
+1992 A
+1977
+1999 A
+1998 A
+1997 A
+1967
+1977 A
+1975 A
+1995 A
+1997
+2004 A
+1991 A
+2002 A
+1992 A
+2001
+1967
+1992 S
+1984 A
+1968
+2001 A
+1987
+1988
+1973
+2002 A
+1967
+1975 A
+
+2006
 1984
 1967
 1980
@@ -1746,63 +1744,15 @@ Entrée en vigueur
 2002
 1967
 1975
-1975
-1975
 
-1975 A
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
-9 septembre
-
-1975
 31
 
 0.747.305.31
 
 Etats parties
-
-Iles Midway, Wake,
-Johnston
-Zone du canal du Panama
-Fidji
-Finlande
-France
-Gambie
-Géorgie
-Ghana
-Grèce
-Guinée
-Guyana
-Hongrie*
-Iles Marshall
-Inde
-Indonésie
-Iran
-Iraq*
-Irlande
-Islande
-Israël**
-Italie
-Jordanie
-Lettonie
-Liban
-Libéria
-Lituanie
-Luxembourg
-Madagascar
-Malte*
-Maurice
-Mexique
-Monaco
-Nigéria
-Norvège
-Nouvelle-Zélande
-Pays-Bas*
-Antilles néerlandaises
-Pérou
-Pologne
-Portugal
-République dominicaine
-32
 
 Navigation
 
@@ -1810,100 +1760,130 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Iles Midway, Wake, Johnston
 18 mars
-9 septembre
-29 novembre
+1976 A
+Iles Vierges américaines
+9 septembre 1975 A
+Samoa américaines
+9 septembre 1975 A
+Tous les territoires et possessions
+des Etats-Unis, y compris Porto
+Rico
+9 septembre 1975 A
+Zone du canal du Panama
+9 septembre 1975 A
+Fidji
+29 novembre 1972 A
+Finlande
 20 mars
-29 novembre
-1er novembre
+1967
+France
+29 novembre 1967
+Gabon
+12 avril
+2005 A
+Gambie
+1er novembre 1991 A
+Géorgie
 25 août
-5 novembre
+1995 A
+Ghana
+5 novembre 1965
+Grèce
 8 juin
+1972
+Guinée
 19 janvier
-10 décembre
-15 décembre
-29 novembre
+1981 A
+Guyana
+10 décembre 1997 A
+Hongrie*
+15 décembre 1976
+Iles Marshall
+29 novembre 1994 A
+Inde
 25 mai
-4 novembre
+1976 A
+Indonésie
+4 novembre 2002 A
+Iran
 27 mars
-15 novembre
+1995 A
+Iraq*
+15 novembre 1976 A
+Irlande
 18 juin
+1971
+Islande
 24 janvier
+1967 A
+Israël **
 13 octobre
-25 septembre
+1967
+Italie
+25 septembre 1972
+Japon
+2 septembre 2005
+Jordanie
 27 mars
+1997 A
+Lettonie
 20 janvier
+1998 A
+Liban
 17 juillet
+2001
+Libéria
 14 février
+1978 A
+Libye
+28 avril
+2005 A
+Lituanie
 25 janvier
+2000 A
+Luxembourg
 14 février
+1991 A
+Madagascar
 8 juillet
-24 septembre
+1970
+Mali
+12 octobre
+2004 A
+Malte*
+24 septembre 2002 A
+Maurice
 18 juin
+1990 A
+Mexique
 31 mai
+1983 A
+Monaco
 9 avril
-24 janvier
-8 septembre
-27 juillet
-21 septembre
-21 septembre
-16 juillet
-25 juillet
-6 août
-11 juillet
+1965 Si
+Nicaragua
+4 juillet
+2007
+32
 
 Entrée en vigueur
 
-1976 A
-1975 A
-1972 A
-1967
-1967
-1991 A
-1995 A
-1965
-1972
-1981 A
-1997 A
-1976
-1994 A
-1976 A
-2002 A
-1995 A
-1976 A
-1971
-1967 A
-1967
-1972
-1997 A
-1998 A
-2001
-1978 A
-2000 A
-1991 A
-1970
-2002 A
-1990 A
-1983 A
-1965 Si
-1967 A
-1966
-1973 A
-1967
-1967 A
-1982 A
-1969
-1990 A
-1966
-
 18 mars
+1976
+9 septembre 1975
+9 septembre 1975
+9 septembre
 9 septembre
 28 janvier
 19 mai
 28 janvier
+11 juin
 31 décembre
 24 octobre
 5 mars
@@ -1920,32 +1900,28 @@ Entrée en vigueur
 5 mars
 12 décembre
 24 novembre
+1er novembre
 26 mai
 21 mars
 15 septembre
 15 avril
+27 juin
 25 mars
 15 avril
 6 septembre
+11 décembre
 23 novembre
 17 août
 30 juillet
 5 mars
-5 mars
-5 mars
-25 septembre
-20 novembre
-20 novembre
-14 septembre
-23 septembre
-6 octobre
-5 mars
+2 septembre
 
-1976
+1975
 1975
 1973
 1967
 1968
+2005
 1991
 1995
 1967
@@ -1962,26 +1938,21 @@ Entrée en vigueur
 1967
 1967
 1972
+2005
 1997
 1998
 2001
 1978
+2005
 2000
 1991
 1970
+2004
 2002
 1990
 1983
 1967
-1967
-1967
-1973
-1967
-1967
-1982
-1969
-1990
-1967
+2007
 
 0.747.305.31
 
@@ -1993,9 +1964,22 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Entrée en vigueur
+
+Nigéria
+Norvège
+Nouvelle-Zélande
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pérou
+Pologne
+Portugal
+République dominicaine
 République tchèque*
 Roumanie
 Royaume-Uni
@@ -2004,8 +1988,9 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Samoa
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie*
 Slovénie
@@ -2021,10 +2006,17 @@ Tunisie
 Ukraine
 Uruguay*
 Vanuatu
-Venezuela
-Yémen
-Zambie
 
+24 janvier
+8 septembre
+27 juillet
+21 septembre
+21 septembre
+24 décembre
+16 juillet
+25 juillet
+6 août
+11 juillet
 19 octobre
 25 avril
 24 février
@@ -2035,6 +2027,7 @@ Zambie
 17 octobre
 27 avril
 13 décembre
+10 mars
 3 avril
 30 janvier
 12 novembre
@@ -2050,46 +2043,17 @@ Zambie
 25 octobre
 2 décembre
 13 janvier
-10 mai
-6 mars
-14 décembre
 
-*
-**
-
-a
-
-Entrée en vigueur
-
-1993 S
-2001 A
-1966
-1966
-2004 A
-2004 A
-2004 A
-1980
-1992 S
-1989 A
-1967 A
-1995 S
-1992 S
-1998 A
-1967
-1968
-1975 S
-1975 A
-1991 A
-2003 A
-1967
-1969 A
-1993
-1992 A
-1989 A
-2002 A
-1979 A
-1965 A
-
+5 mars
+5 mars
+25 septembre
+20 novembre
+20 novembre
+1er janvier
+14 septembre
+23 septembre
+6 octobre
+5 mars
 1er janvier
 24 juin
 5 mars
@@ -2100,6 +2064,7 @@ Entrée en vigueur
 16 décembre
 27 avril
 11 février
+9 mai
 2 juin
 1er janvier
 25 juin
@@ -2115,10 +2080,54 @@ Entrée en vigueur
 24 décembre
 31 janvier
 14 mars
-9 juillet
-5 mai
-5 mars
 
+1967 A
+1966
+1973 A
+1967
+1967
+1985
+1982 A
+1969
+1990 A
+1966
+1993 S
+2001 A
+1966
+1966
+2004 A
+2004 A
+2004 A
+1980
+1992 S
+1989 A
+2008 A
+1967 A
+1995 S
+1992 S
+1998 A
+1967
+1968
+1975 S
+1975 A
+1991 A
+2003 A
+1967
+1969 A
+1993
+1992 A
+1989 A
+
+1967
+1967
+1973
+1967
+1967
+1986
+1982
+1969
+1990
+1967
 1993
 2001
 1967
@@ -2129,6 +2138,7 @@ Entrée en vigueur
 1980
 1992
 1990
+2008
 1967
 1993
 1991
@@ -2144,6 +2154,48 @@ Entrée en vigueur
 1993
 1993
 1989
+
+33
+
+0.747.305.31
+
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Venezuela
+Yémen
+Zambie
+
+10 mai
+6 mars
+14 décembre
+
+*
+**
+
+a
+
+34
+
+Entrée en vigueur
+
+2002 A
+1979 A
+1965 A
+
+9 juillet
+5 mai
+5 mars
+
 2002
 1979
 1967
@@ -2161,11 +2213,3 @@ d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er 
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-33
-
-0.747.305.31
-
-34
-
-Navigation

@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Übereinkommen vom 9. April 1965 zur Erleichterung des internationalen Seeverkehrs (mit Anlage)"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20040901-de-pdf-a.pdf"
+version: "2008-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20080528/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20080528-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 19682
 Schweizerische Ratifikationsurkunde hinterlegt am 23. April 1968
 In Kraft getreten für die Schweiz am 22. Juni 1968
 
-(Stand am 15. März 2005)
+(Stand am 28. Mai 2008)
 
 Die Vertragsregierungen –
 in dem Wunsch, den Seeverkehr zu erleichtern, indem sie die Förmlichkeiten,
@@ -1499,7 +1499,7 @@ die in FAL.5/Circ.2 enthaltenen Richtlinien zu berücksichtigen.
 
 Erleichterung des internationalen Seeverkehrs
 
-Geltungsbereich des Übereinkommens am 1. September 2004
+Geltungsbereich am 28. Mai 20087
 Vertragsstaaten
 
 Ratifikation
@@ -1510,6 +1510,7 @@ Ratifikationsvorbehalt
 (U)
 
 Ägypten*
+Albanien
 Algerien
 Argentinien
 Australien
@@ -1524,7 +1525,7 @@ Burundi
 Chile
 China
 Hongkonga
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
@@ -1534,6 +1535,7 @@ Estland
 Fidschi
 Finnland
 Frankreich
+Gabun
 Gambia
 Georgien
 Ghana
@@ -1542,13 +1544,11 @@ Guinea
 Guyana
 Indien
 Indonesien
-Irak
+Irak*
 Iran
-Irland
-Island
-Israel
 
-19. Februar
+12. Februar
+19. Dezember
 28. November
 29. Januar
 28. April
@@ -1573,6 +1573,7 @@ Israel
 29. November
 20. März
 29. November
+12. April
 1. November
 25. August
 5. November
@@ -1583,13 +1584,13 @@ Israel
 4. November
 15. November
 27. März
-18. Juni
-24. Januar
-13. Oktober
 
-In-Kraft-Treten
+7
+
+Inkrafttreten
 
 1987
+2005 B
 1983
 1980
 1986 B
@@ -1614,6 +1615,7 @@ In-Kraft-Treten
 1972 B
 1967
 1967
+2005 B
 1991 B
 1995 B
 1965
@@ -1624,11 +1626,9 @@ In-Kraft-Treten
 2002 B
 1976 B
 1995 B
-1971
-1967 B
-1967
 
 20. April
+17. Februar
 27. Januar
 29. März
 27. Juni
@@ -1653,6 +1653,7 @@ In-Kraft-Treten
 28. Januar
 19. Mai
 28. Januar
+11. Juni
 31. Dezember
 24. Oktober
 5. März
@@ -1663,11 +1664,9 @@ In-Kraft-Treten
 3. Januar
 14. Januar
 26. Mai
-17. August
-5. März
-12. Dezember
 
 1987
+2006
 1984
 1980
 1986
@@ -1692,6 +1691,7 @@ In-Kraft-Treten
 1973
 1967
 1968
+2005
 1991
 1995
 1967
@@ -1702,9 +1702,9 @@ In-Kraft-Treten
 2003
 1977
 1995
-1971
-1967
-1967
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 31
 
@@ -1721,7 +1721,11 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Irland
+Island
+Israel**
 Italien
+Japan
 Jemen
 Jordanien
 Kamerun
@@ -1732,20 +1736,24 @@ Kongo (Brazzaville)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
-Kuba
+Kuba*
 Lettland
 Libanon
 Liberia
+Libyen
 Litauen
 Luxemburg
 Madagaskar
+Mali
 Malta*
 Marshallinseln
 Mauritius
 Mexiko
 Monaco
-Neuseeland*
+Neuseeland
+Nicaragua
 Niederlande*
+Aruba
 Niederländische Antillen
 Nigeria
 Norwegen
@@ -1754,15 +1762,13 @@ Peru
 Polen
 Portugal
 Rumänien
-Russland
-St. Kitts und Nevis
-St. Lucia
-Sambia
-Samoa
-Schweden
-Schweiz
+Russland*
 
+18. Juni
+24. Januar
+13. Oktober
 25. September
+2. September
 6. März
 27. März
 10. April
@@ -1777,16 +1783,20 @@ Schweiz
 20. Januar
 17. Juli
 14. Februar
+28. April
 25. Januar
 14. Februar
 8. Juli
+12. Oktober
 24. September
 29. November
 18. Juni
 31. Mai
 9. April
 27. Juli
+4. Juli
 21. September
+24. Dezember
 21. September
 24. Januar
 8. September
@@ -1796,18 +1806,16 @@ Schweiz
 6. August
 25. April
 25. Oktober
-4. Oktober
-20. Mai
-14. Dezember
-18. Mai
-28. Juli
-23. April
 
 32
 
-In-Kraft-Treten
+Inkrafttreten
 
+1971
+1967 B
+1967
 1972
+2005
 1979 B
 1997 B
 1997 B
@@ -1822,33 +1830,35 @@ In-Kraft-Treten
 1998 B
 2001
 1978 B
+2005 B
 2000 B
 1991 B
 1970
+2004 B
 2002 B
 1994 B
 1990 B
 1983 B
-1965 U
+1965
 1973 B
+2007
 1967
+1985
 1967
 1967 B
 1966
-1975 B
+1975
 1982 B
 1969
 1990 B
 2001 B
 1966
-2004 B
-2004 B
-1965 B
-2004 B
-1967
-1968
 
+17. August
+5. März
+12. Dezember
 24. November
+1. November
 5. Mai
 26. Mai
 9. Juni
@@ -1863,16 +1873,20 @@ In-Kraft-Treten
 21. März
 15. September
 15. April
+27. Juni
 25. März
 15. April
 6. September
+11. Dezember
 23. November
 28. Januar
 17. August
 30. Juli
 5. März
 25. September
+2. September
 20. November
+1. Oktober
 20. November
 5. März
 5. März
@@ -1882,14 +1896,12 @@ In-Kraft-Treten
 6. Oktober
 24. Juni
 5. März
-6. Dezember
-19. Juli
-5. März
-17. Juli
-26. September
-22. Juni
 
+1971
+1967
+1967
 1972
+2005
 1979
 1997
 1997
@@ -1904,16 +1916,20 @@ In-Kraft-Treten
 1998
 2001
 1978
+2005
 2000
 1991
 1970
+2004
 2002
 1995
 1990
 1983
 1967
 1973
+2007
 1967
+1986
 1967
 1967
 1967
@@ -1923,12 +1939,6 @@ In-Kraft-Treten
 1990
 2001
 1967
-2004
-2004
-1967
-2004
-1967
-1968
 
 0.747.305.31
 
@@ -1943,73 +1953,89 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-In-Kraft-Treten
-
+St. Kitts und Nevis
+4. Oktober
+St. Lucia
+20. Mai
+Sambia
+14. Dezember
+Samoa
+18. Mai
+Schweden
+28. Juli
+Schweiz
+23. April
 Senegal
-Serbien und Montenegro
-Seychellen
-Singapur*
-Slowakei*
-Slowenien
-Spanien
-Sri Lanka
-Suriname
-Syrien
-Thailand
-Tonga
-Trinidad und Tobago
-Tschechische Republik*
-Tunesien
-Ukraine
-Ungarn
-Uruguay*
-Vanuatu
-Venezuela
-Vereinigte Staaten
-Alle Gebiete und
-Besitzungen der
-Vereinigten Staaten,
-Puerto-Rico inbegriffen
-Alle amerikanischen
-Besitzungen, mit
-Ausnahme der
-Amerikanischen SamoaInseln, der Insel Guam,
-dem Kingman Riff, der
-Johnston-Insel, den
-Midway-Inseln, den
-Jungfern-Inseln und der
-Insel Wake
-Amerikanisch-Samoa
-Amerikanische Jungferninseln
-Guam
-Kanalzone von Panama
-Puerto Rico
-
 17. Oktober
+Serbien
 27. April
+Seychellen
 13. Dezember
+Sierra Leone
+10. März
+Singapur
 3. April
+Slowakei*
 30. Januar
+Slowenien
 12. November
+Spanien
 24. August
+Sri Lanka
 6. März
+Suriname
 29. November
+Syrien*
 6. Februar
+Thailand
 28. November
+Tonga
 18. September
+Trinidad und Tobago
 16. März
+Tschechische Republik*
 19. Oktober
+Tunesien
 27. Januar
+Ukraine
 25. Oktober
+Ungarn*
 15. Dezember
+Uruguay*
 2. Dezember
+Vanuatu
 13. Januar
+Venezuela
 10. Mai
+Vereinigte Staaten
 17. März
+Alle Gebiete und Besitzungen der Vereinigten Staaten, Puerto-Rico inbegriffen
+9. September
+Wake, Midway, JohnstonInseln
+18. März
+Amerikanisch-Samoa
+9. September
+Amerikanische Jungferninseln
+9. September
+Guam
+9. September
+Kanalzone von Panama
+9. September
+Vereinigtes Königreich
+24. Februar
 
+Inkrafttreten
+
+2004 B
+2004 B
+1965 B
+2004 B
+1967
+1968
 1980
 1992 N
 1989 B
+2008 B
 1967 B
 1995 N
 1992 N
@@ -2029,9 +2055,16 @@ Puerto Rico
 2002 B
 1967
 
+6. Dezember
+19. Juli
+5. März
+17. Juli
+26. September
+22. Juni
 16. Dezember
 27. April
 11. Februar
+9. Mai
 2. Juni
 1. Januar
 25. Juni
@@ -2051,9 +2084,16 @@ Puerto Rico
 9. Juli
 16. Mai
 
+2004
+2004
+1967
+2004
+1967
+1968
 1980
 1992
 1990
+2008
 1967
 1993
 1991
@@ -2073,16 +2113,11 @@ Puerto Rico
 2002
 1967
 
-9. September
-
 1975 B
 
 9. September
 
 1975
-
-18. März
-9. September
 
 1976 B
 1975 B
@@ -2093,25 +2128,20 @@ Puerto Rico
 1976
 1975
 
-9. September
-9. September
-9. September
-9. September
-
 1975 B
 1975 B
 1975 B
-1975 B
+1966
 
 9. September
 9. September
 9. September
-9. September
+5. März
 
 1975
 1975
 1975
-1975
+1967
 
 33
 
@@ -2128,10 +2158,8 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-Vereinigtes Königreich
 Zypern
 
-24. Februar
 9. März
 
 *
@@ -2141,26 +2169,18 @@ a
 
 34
 
-In-Kraft-Treten
+Inkrafttreten
 
-1966
 2004 B
 
-5. März
 8. Mai
 
-1967
 2004
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 und
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
-Vom 5. März 1967 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Die Vorbehalte, Erklärungen und die Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ (s. 'Legal') eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 5. März 1967 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit
+dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
