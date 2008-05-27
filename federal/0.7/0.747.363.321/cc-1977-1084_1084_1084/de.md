@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2004-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20041028/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20041028-de-xml.xml"
+version: "2008-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20080528/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20080528-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 28. Oktober 2004)
+(Stand am 28. Mai 2008)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -1001,7 +1001,7 @@ Anhang IV
 - a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder einem Kreis oder einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
-Geltungsbereich des Übereinkommens am 28. Oktober 2004
+Geltungsbereich am 28. Mai 2008
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1010,8 +1010,8 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Algerien | 4. Oktober | 1976 B | 15. Juli | 1977 |
 | Angola | 3. Oktober | 1991 B | 3. Oktober | 1991 |
 | Antigua und Barbuda | 29. Januar | 1988 B | 29. Januar | 1988 |
-| Äquatorialguinea | 24. April | 1996 B | 24. April | 1996 |
-| Argentinien<sup>**</sup> | 11. Mai | 1977 B | 15. Juli | 1977 |
+| Äquatorialguin | 24. April | 1996 B | 24. April | 1996 |
+| Argentinien** | 11. Mai | 1977 B | 15. Juli | 1977 |
 | Aserbaidschan | 1. Juli | 1997 B | 1. Juli | 1997 |
 | Äthiopien | 18. Juli | 1985 B | 18. Juli | 1985 |
 | Australien | 29. Februar | 1980 B | 29. Februar | 1980 |
@@ -1028,13 +1028,13 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Brunei | 5. Februar | 1987 B | 5. Februar | 1987 |
 | Bulgarien | 29. April | 1975 | 15. Juli | 1977 |
 | Chile | 2. August | 1977 B | 2. August | 1977 |
-| China<sup>*</sup> | 7. Januar | 1980 B | 7. Januar | 1980 |
+| China* | 7. Januar | 1980 B | 7. Januar | 1980 |
 | [tab]Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | [tab]Macau <sup>b</sup> | 11. Dezember | 1999 | 20. Dezember | 1999 |
 | Cook-Inseln | 21. Dezember | 2001 B | 21. Dezember | 2001 |
-| Côte d'Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
+| Côte d’Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
 | Dänemark | 24. Januar | 1974 | 15. Juli | 1977 |
-| Deutschland | 14. Juli | 1976 | 15. Juli | 1977 |
+| Deutschland* | 14. Juli | 1976 | 15. Juli | 1977 |
 | Dominica | 21. Juni | 2000 B | 21. Juni | 2000 |
 | Dominikanische Republik | 15. März | 1978 B | 15. März | 1978 |
 | Dschibuti | 1. März | 1984 B | 1. März | 1984 |
@@ -1068,7 +1068,7 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Jordanien | 5. Oktober | 2000 B | 5. Oktober | 2000 |
 | Kambodscha | 28. November | 1994 | 28. November | 1994 |
 | Kamerun | 14. Mai | 1984 B | 14. Mai | 1984 |
-| Kanada<sup>*</sup> | 7. März | 1975 B | 15. Juli | 1977 |
+| Kanada* | 7. März | 1975 B | 15. Juli | 1977 |
 | Kap Verde | 28. April | 1977 B | 15. Juli | 1977 |
 | Kasachstan | 7. März | 1994 B | 7. März | 1994 |
 | Katar | 31. Januar | 1980 B | 31. Januar | 1980 |
@@ -1084,6 +1084,7 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Kuwait | 4. Juni | 1979 | 4. Juni | 1979 |
 | Lettland | 20. Mai | 1992 B | 20. Mai | 1992 |
 | Liberia | 28. Dezember | 1973 B | 15. Juli | 1977 |
+| Libyen | 28. April | 2005 B | 28. April | 2005 |
 | Litauen | 4. Dezember | 1991 B | 4. Dezember | 1991 |
 | Luxemburg | 14. Februar | 1991 B | 14. Februar | 1991 |
 | Malaysia | 23. Dezember | 1980 B | 23. Dezember | 1980 |
@@ -1094,6 +1095,7 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Mauretanien | 17. November | 1995 B | 17. November | 1995 |
 | Mauritius | 26. Mai | 1989 B | 26. Mai | 1989 |
 | Mexiko | 8. April | 1976 B | 15. Juli | 1977 |
+| Moldau | 11. Oktober | 2005 B | 11. Oktober | 2005 |
 | Monaco | 18. Januar | 1977 B | 15. Juli | 1977 |
 | Mongolei | 26. Juni | 2002 B | 26. Juni | 2002 |
 | Mosambik | 30. Oktober | 1991 B | 30. Oktober | 1991 |
@@ -1113,7 +1115,7 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Papua-Neuguinea | 18. Mai | 1976 B | 15. Juli | 1977 |
 | Peru | 9. Januar | 1980 B | 9. Januar | 1980 |
 | Polen | 14. Dezember | 1976 | 15. Juli | 1977 |
-| Portugal<sup>*</sup> | 17. Oktober | 1978 | 17. Oktober | 1978 |
+| Portugal* | 17. Oktober | 1978 | 17. Oktober | 1978 |
 | Rumänien | 27. März | 1975 B | 15. Juli | 1977 |
 | Russland | 9. November | 1973 B | 15. Juli | 1977 |
 | St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
@@ -1126,7 +1128,7 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | Schweden | 28. April | 1975 | 15. Juli | 1977 |
 | Schweiz | 30. Dezember | 1975 | 15. Juli | 1977 |
 | Senegal | 27. Oktober | 1978 B | 27. Oktober | 1978 |
-| Serbien und Montenegro | 23. März | 1976 B | 15. Juli | 1977 |
+| Serbien | 23. März | 1976 B | 15. Juli | 1977 |
 | Seychellen | 22. August | 1988 B | 22. August | 1988 |
 | Sierra Leone | 26. Juli | 2001 B | 26. Juli | 2001 |
 | Singapur | 29. April | 1977 B | 15. Juli | 1977 |
@@ -1159,10 +1161,10 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | [tab]Kanalzone von Panama | 1. April | 1977 B | 15. Juli | 1977 |
 | [tab]Kingmanriff | 1. April | 1977 B | 15. Juli | 1977 |
 | [tab]Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Pazifik-Inseln unter <br>amerikanischer <br>Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
+| [tab]Pazifik-Inseln unter ameri-<br>kanischer Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
 | [tab]Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
 | [tab]Wake, Midway, Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
-| Vereinigtes Königreich<sup>*</sup> <sup>**</sup> <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
+| Vereinigtes Königreich* ** <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
 | [tab]Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
 | [tab]Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |
 | [tab]Falkland-Inseln und <br>abhängige Gebiete (Südgeorgien und Südliche Sandwich-Inseln) | 8. August | 1977 B | 15. Juli | 1977 |
@@ -1172,14 +1174,14 @@ Geltungsbereich des Übereinkommens am 28. Oktober 2004
 | [tab]Jersey | 15. Juli | 1977 B | 15. Juli | 1977 |
 | [tab]Kaimaninseln | 8. August | 1977 B | 15. Juli | 1977 |
 | [tab]Montserrat | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 8. August | 1977 B | 15. Juli | 1977 |
+| [tab]Pitcairn-Inseln (Ducie,<br>Oeno, Henderson und<br>Pitcairn) | 8. August | 1977 B | 15. Juli | 1977 |
 | [tab]St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 8. August | 1977 B | 15. Juli | 1977 |
 | [tab]Turks- und Caicosinseln | 8. August | 1977 B | 15. Juli | 1977 |
 | Vietnam | 18. Dezember | 1990 B | 18. Dezember | 1990 |
 | Zypern | 4. November | 1980 B | 4. November | 1980 |
-| <sup>*</sup> | Vorbehalte und Erklärungen. |  |  |  |
-| <sup>**</sup> | Einwendungen. |  |  |  |
-|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrts-organisation (OMI): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * | Vorbehalte und Erklärungen. |  |  |  |
+| ** | Einwendungen. |  |  |  |
+|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrts-organisation (OMI): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
 | <sup>a</sup> | Vom 15. Juli 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
 | <sup>b</sup> | Vom 22. März 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
 | <sup>c</sup> | Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama<br>vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am<br>31. Dez. 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige <br>Hoheitsgewalt über die Kanalzone und den Kanal aus. |  |  |  |
