@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/91105/de"
+version: "2008-05-30"
+source: "https://www.lexfind.ch/tolv/91110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -41,9 +41,15 @@ Fächer im Berufsfeld Gesundheit sind:
 2. Fächergruppe Physik, Chemie (im Rahmen von Naturwissenschaften)
 3. Psychologie/Pädagogik
 4. Musik oder Bildnerisches Gestalten/Werken
+4
+Fächer im Berufsfeld Pädagogik sind:
+1. Psychologie
+2. Pädagogik
+3. Bildnerisches Gestalten/Werken
+4. Musik
 1
 
-2/2005
+2/2008
 
 Ausbildungsgänge;
 Ausbildungsdauer
@@ -56,12 +62,6 @@ Fachmittelschulausweisfächer
 
 Ausbildung an den Fachmittelschulen - RRV
 
-4
-Fächer im Berufsfeld Pädagogik sind:
-1. Psychologie
-2. Pädagogik
-3. Bildnerisches Gestalten/Werken
-4. Musik
 5
 Fächer im Berufsfeld Soziale Arbeit sind:
 1. Psychologie
@@ -106,7 +106,7 @@ Schüler in das nächste Semester befördert werden kann.
 2
 Die Promotionsfächer ergeben sich aus der Stundentafel im Anhang.
 
-2/2005
+2/2008
 
 Ausbildung an den Fachmittelschulen - RRV
 
@@ -167,7 +167,7 @@ Promotion
 § 10
 Der Promotionsentscheid wird im Zeugnis festgehalten.
 
-2/2005
+2/2008
 
 Promotionsentscheid
 
@@ -192,27 +192,26 @@ Berufsfelder
 Berufsfeldspezifische
 Prüfungsfächer
 
-4
-
 § 11
 1
 Die Prüfung wird von der Schulleitung organisiert und in der Regel von
-den Lehrkräften abgenommen, welche die Kandidatinnen und die Kanndidaten in den Prüfungsfächern unterrichtet haben.
-2
-Das Departement ernennt auf Vorschlag der Schulleitung die Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und
-wirken bei der Notengebung mit.
+den Lehrpersonen 1) abgenommen, welche die Kandidatinnen und die
+Kandidaten in den Prüfungsfächern unterrichtet haben.
+1)2 Das Amt für Mittel- und Hochschulen ernennt auf Vorschlag der Schulleitung die Expertinnen und Experten. Diese überwachen die mündlichen
+Prüfungen und wirken bei der Notengebung mit.
 § 12
-1
-Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und den übrigen an den Prüfungen beteiligten Lehrkräften sowie
-den Expertinnen und Experten.
+Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und den übrigen an den Prüfungen beteiligten Lehrpersonen 1)
+sowie den Expertinnen und Experten.
 2
 Den Vorsitz führt ein Mitglied der Schulleitung.
 3
 Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über den Erwerb des Fachmittelschulausweises. Sie kann unter
 Würdigung aller Umstände eine Fachmittelschulausweisnote verändern.
+1
+
 § 13
 1
-Im dritten Jahr ist unter der Leitung einer Fachlehrkraft eine selbstständige Arbeit FMS anzufertigen.
+Im dritten Jahr ist unter der Leitung einer Fachlehrperson 1) eine selbstständige Arbeit FMS anzufertigen.
 2
 Die selbstständige Arbeit FMS wird mit einer halben oder ganzen Note
 bewertet. Diese zählt als Fachmittelschulausweisnote.
@@ -234,7 +233,11 @@ mündlich
 2. Biologie
 mündlich
 
-2/2005
+1) Fassung gemäss RRV vom 27. Mai 2008.
+
+4
+
+2/2008
 
 Ausbildung an den Fachmittelschulen - RRV
 
@@ -258,23 +261,21 @@ mündlich
 1
 Die schriftlichen Prüfungen dauern in jedem Fach mindestens zwei und
 höchstens drei Stunden. Die Schulleitung entscheidet nach Anhören der
-Fachlehrkräfte über Art und Dauer in den einzelnen Fächern.
+Fachlehrpersonen 1) über Art und Dauer in den einzelnen Fächern.
 2
 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder
 Schüler eine Viertelstunde.
 3
 Die praktischen Prüfungen dauern mindestens eine Viertelstunde und
 höchstens drei Stunden. Die Schulleitung entscheidet nach Anhören der
-Fachlehrkräfte über die Dauer.
+Fachlehrpersonen 1) über die Dauer.
 § 17
-Die Schulleitung bezeichnet auf Antrag der Lehrkräfte die erlaubten
+Die Schulleitung bezeichnet auf Antrag der Lehrpersonen 1) die erlaubten
 Hilfsmittel.
 § 18
-Falls schriftlich und mündlich geprüft wird, errechnen sich die
-Prüfungsnoten als Durchschnitt aus der schriftlichen und der mündlichen
+Falls schriftlich und mündlich geprüft wird, errechnen sich die Prüfungsnoten als Durchschnitt aus der schriftlichen und der mündlichen
 Note.
 § 19
-1
 Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten.
 2
 In der Fächergruppe Biologie, Physik, Chemie und in der Fächergruppe
@@ -283,12 +284,7 @@ Wirtschaft/Recht, Geographie werden für die Ermittlung der Erfahrungsnoten die 
 Im Berufsfeld Gesundheit werden in der Fächergruppe Physik, Chemie
 (im Rahmen von Naturwissenschaften) die beiden Fächer gleichgewichtig
 berücksichtigt.
-4
-Fehlen bei einzelnen Schülerinnen oder Schülern in einem Fach oder
-einer Fächergruppe die Grundlagen für die Erfahrungsnote, so sind diese
-durch eine Prüfung zu ermitteln.
-
-2/2005
+1
 
 Prüfungsdauer
 
@@ -298,9 +294,20 @@ Prüfungsnote
 
 Erfahrungsnote
 
+1) Fassung gemäss RRV vom 27. Mai 2008.
+
+2/2008
+
 5
 
 413.253
+
+Ausbildung an den Fachmittelschulen - RRV
+
+4
+Fehlen bei einzelnen Schülerinnen oder Schülern in einem Fach oder
+einer Fächergruppe die Grundlagen für die Erfahrungsnote, so sind diese
+durch eine Prüfung zu ermitteln.
 
 Fachmittelschulausweisnote
 
@@ -312,21 +319,16 @@ der Prüfung
 
 Einsichtsrecht
 
-Fachmittelschulausweis
-
 6
 
-Ausbildung an den Fachmittelschulen - RRV
-
 § 20
+1
 In den Prüfungsfächern ist die Fachmittelschulausweisnote der auf halbe
 Noten gerundete Durchschnitt von Erfahrungsnote und Prüfungsnote. In
 den übrigen Fächern und Fächergruppen ist die auf halbe Noten gerundete
 Erfahrungsnote auch die Fachmittelschulausweisnote.
 2
 Zwischenrundungen bei Erfahrungs- und Prüfungsnoten sind ausgeschlossen.
-1
-
 § 21
 1
 Die Abschlussprüfung FMS ist bestanden, wenn
@@ -348,43 +350,144 @@ wiederholten Semestern und aus dem Wiederholungsjahr massgebend.
 § 23
 Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der
 Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
+
+2/2008
+
+Ausbildung an den Fachmittelschulen - RRV
+
 § 24
 Wer die Prüfung bestanden hat, erhält den Fachmittelschulausweis, der
 von der Vorsteherin oder dem Vorsteher des Departements für Erziehung
 und Kultur und der Rektorin oder dem Rektor unterzeichnet wird. Er
 enthält die Fachmittelschulausweisnoten sowie das Thema der selbstständigen Arbeit FMS.
 
-2/2005
+413.253
 
-Ausbildung an den Fachmittelschulen - RRV
+Fachmittelschulausweis
+
+IV. Erwerb der Fachmatura Gesundheit oder Soziale
+Arbeit 1)
+§ 25 1)
+1
+Zur Erlangung der Fachmatura Gesundheit sind nach Erwerb des Fachmittelschulausweises im Berufsfeld Gesundheit folgende Leistungen zu
+erbringen:
+1. Einführungskurs am Bildungszentrum für Gesundheit von vier Wochen und Vertiefungskurse von insgesamt zwei Wochen;
+2. Praktikum in einer Institution des Gesundheitswesens von mindestens
+24 und höchstens 40 Wochen;
+3. abfassen und präsentieren einer Fachmaturaarbeit mit Bezug zum
+Praktikum.
+2
+Zur Erlangung der Fachmatura Soziale Arbeit sind nach Erwerb des
+Fachmittelschulausweises im Berufsfeld Soziale Arbeit folgende Leistungen zu erbringen:
+1. Nachweis von mindestens 40 Wochen Arbeitspraxis; davon sind mindestens zwölf Wochen als Praktikum in einem Betrieb des Sozialwesens zu absolvieren;
+2. abfassen und präsentieren einer Fachmaturaarbeit mit Bezug zum
+Praktikum.
+§ 26 1)
+1
+Der Einführungskurs am Bildungszentrum für Gesundheit wird mit einer
+schriftlichen Prüfung abgeschlossen und mit einer Note bewertet.
+2
+Bei einer ungenügenden Note ist die Prüfung während der ersten Vertiefungswoche zu wiederholen.
+
+Vorausgesetzte
+Leistungen
+
+Fachmatura
+Gesundheit:
+Einführungskurs
+
+1) Fassung gemäss RRV vom 27. Mai 2008.
+
+2/2008
+
+7
 
 413.253
 
-IV. Schlussbestimmungen
-§ 25 1)
-§ 26
-Diese Verordnung gilt erstmals für alle Schülerinnen und Schüler, die im
-Schuljahr 2004/2005 in eine erste Klasse der Diplommittelschule eingetreten sind.
+Bewertung der
+Fachmaturaarbeit
+
+Bestehen des
+Praktikums
+
+Fachmaturazeugnis
+
+Wiederholung der
+Fachmatura
+Gesundheit
+
+Ausbildung an den Fachmittelschulen - RRV
+
+§ 26a 1)
+Die Fachmaturaarbeit wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
 2
-Wer nach den Bestimmungen der Verordnung des Regierungsrates über
-die Diplommittelschulen der thurgauischen Kantonsschulen vom 18. Juni
-2001 2) repetieren muss, untersteht für die weitere Ausbildung der neuen
-Verordnung.
+Die Expertin oder der Experte ist in der Regel die Betreuungsperson des
+Praktikumsbetriebs.
+3
+Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die
+schriftliche Arbeit und einer Note für die Präsentation zusammen. Erstere
+wird zu 2/3, letztere zu 1/3 gewichtet.
 1
 
+§ 26b 1)
+Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des Praktikums. Das Nichtbestehen muss schriftlich begründet
+werden.
+§ 26c 1)
+Das Fachmaturazeugnis wird abgegeben, wenn das Praktikum bestanden
+und die Bewertung der Fachmaturaarbeit genügend ist.
+2
+Das Fachmaturazeugnis enthält die Angabe über das Berufsfeld, die Bestätigung über das erfolgreiche Absolvieren des Praktikums sowie das
+Thema und die Beurteilung der Fachmaturaarbeit.
+3
+Im Berufsfeld Gesundheit wird zusätzlich die Note der Prüfung über den
+Einführungskurs am Bildungszentrum für Gesundheit ausgewiesen. Bei
+einer Wiederholung der Prüfung wegen ungenügender Leistung zählt die
+Note der zweiten Prüfung.
+4
+Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher
+des Departementes sowie von der Rektorin oder vom Rektor unterzeichnet.
+1
+
+§ 26d 1)
+1
+Wenn die Fachmaturaarbeit oder das Praktikum ungenügend bewertet
+wurden, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen.
+2
+Eine Wiederholung ist einmal möglich. Der Einführungs- und Vertiefungskurs am Bildungszentrum für Gesundheit kann freiwillig wiederholt
+werden, sofern die Prüfungsnote genügend war. Bei ungenügender Note
+ist der erneute Besuch des gesamten Einführungs- und Vertiefungskurses
+obligatorisch.
+1) Fassung gemäss RRV vom 27. Mai 2008.
+
+8
+
+2/2008
+
+Ausbildung an den Fachmittelschulen - RRV
+
+§ 26e 1)
+1
+Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum
+nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das
+Praktikum zu wiederholen.
+2
+Eine Wiederholung ist einmal möglich.
 § 27
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-Übergangsrecht
+413.253
+
+Wiederholung der
+Fachmatura
+Soziale Arbeit
 
 Inkrafttreten
 
-1) Änderung bisherigen Rechtes, ABl. 2005, Seite 175.
-2) 413.252
+1) Fassung gemäss RRV vom 27. Mai 2008.
 
-2/2005
+2/2008
 
-7
+9
 
 413.253
 
@@ -617,9 +720,9 @@ Weitere Pflichtfächer
 5) die dritte Lektion findet in einem Projekt statt
 6) ungefähre Arbeitsbelastung, keine eigentliche Unterrichtslektion
 
-8
+10
 
-2/2005
+2/2008
 
 413.253
 
@@ -845,9 +948,9 @@ Anzahl Promotionsfächer
 3) die dritte Lektion findet in einem Projekt statt
 4) ungefähre Arbeitsbelastung, keine eigentliche Unterrichtslektion
 
-2/2005
+2/2008
 
-9
+11
 
 413.253
 
@@ -1086,6 +1189,6 @@ FS = Frühlingssemester
 4) die dritte Lektion findet in einem Projekt statt
 5) ungefähre Arbeitsbelastung, keine eigentliche Unterrichtslektion
 
-10
+12
 
-2/2005
+2/2008
