@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Loi sur le contrôle des métaux précieux, LCMP)"
 short: "LCMP"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20070501-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ précieux et des ouvrages en métaux précieux
 941.31
 
 (Loi sur le contrôle des métaux précieux, LCMP)1
-du 20 juin 1933 (Etat le 1er mai 2007)
+du 20 juin 1933 (Etat le 1er juin 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31sexies et 34ter, let. g, de la constitution2,3
@@ -278,14 +278,10 @@ de maître.16
 
 dont ils se servent peuvent faire apposer sur ces derniers leur marque
 de fabrique comme poinçon de maître. Les art. 10 à 12 sont applicables à ces marques.
-3 Pour les boîtes de montre, des associations de fabricants peuvent uti-
-
-liser un poinçon de maître collectif muni d’un numéro courant.17
 
 14
 15
 16
-17
 
 4
 
@@ -295,13 +291,14 @@ Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 
 (RO 1995 3102 3110; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
 
 Métaux précieux – LF
 
 941.31
 
+3 Pour les boîtes de montre, des associations de fabricants peuvent uti-
+
+liser un poinçon de maître collectif muni d’un numéro courant.17
 4 Le poinçon de maître doit être apposé en même temps que l’indica-
 
 tion du titre.
@@ -344,14 +341,13 @@ lui sont ouvertes.
 du jour où il est effectué. Il peut être prorogé de 20 ans en 20 ans, sur
 demande à présenter avant l’échéance de sa validité, contre paiement
 d’une taxe.19
-2 Si, par la suite, les conditions légales requises pour l’enregistrement
 
-ne sont plus remplies ou si la durée de l’enregistrement a expiré sans
-qu’une demande de prorogation ait été présentée en temps utile, le
-
+17
 18
 19
 
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
 marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
 Introduit par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques,
@@ -363,11 +359,15 @@ en vigueur depuis le 1er avril 1993 (RS 232.11).
 
 Commerce
 
+2 Si, par la suite, les conditions légales requises pour l’enregistrement
+
+ne sont plus remplies ou si la durée de l’enregistrement a expiré sans
+qu’une demande de prorogation ait été présentée en temps utile, le
 poinçon de maître est radié du registre.20 Il peut également être radié si
 le propriétaire s’en est servi pour enfreindre des prescriptions de la
 présente loi. La radiation est ordonnée par le bureau central et communiquée au propriétaire par lettre recommandée, avec l’indication des
 voies de droit qui lui sont ouvertes.
-3 ...21
+3 …21
 
 Art. 1322
 Contrôle et
@@ -387,13 +387,13 @@ b. Objet
 
 Le contrôle consiste à vérifier si les désignations apposées sur les
 ouvrages sont exactes et admissibles.
-Art. 1523
 
 c. Poinçons
 officiels
 
 1 La conformité de l’indication du titre et du poinçon de maître appo-
 
+Art. 1523
 sés sur les ouvrages en métaux précieux et les ouvrages multimétaux
 est attestée par un poinçon officiel (poinçon de garantie).
 2 Les poinçons de garantie portent le signe distinctif du bureau qui
@@ -535,6 +535,7 @@ Etats qui en prescrivent le contrôle obligatoire.
 27
 28
 29
+
 30
 
 8
@@ -543,9 +544,13 @@ Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1e
 (RO 1995 3102 3110; FF 1993 II 997).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
-Nouvelle teneur selon le ch. 19 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
-RS 631.0
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
+ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
+art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+Voir actuellement la loi du 18 mars 2005 (RS 631.0).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
 
@@ -593,8 +598,8 @@ au détail.
 
 Nouvelle teneur selon l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des
 marques, en vigueur depuis le 1er avril 1993 (RS 232.11).
-Nouvelle teneur selon le ch. 19 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
 Introduit par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques,
 en vigueur depuis le 1er avril 1993 (RS 232.11).
 Nouvelle désignation selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le
@@ -611,32 +616,24 @@ Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO
 Commerce
 
 Chapitre IV
-Commerce des matières pour la fonte et des produits
-de la fonte
-Art. 24
-Commerce des
-matières pour la
-fonte et des
+Fabrication de produits de la fonte37
+Art. 2438
+Fabrication de
 produits de la
 fonte
-1. Patente
+1. Patente de
+fondeur
 
-1 L’achat et la revente à des fins industrielles de matières pour la fonte
+Seul le titulaire d’une patente de fondeur peut faire métier de fabriquer
+des produits de la fonte.
 
-et de produits de la fonte sont soumis à une patente commerciale.
-2 Fait exception le commerce des métaux précieux bancaires.37
-3 Le Conseil fédéral édictera des prescriptions en vue de faciliter le
-
-commerce des barres de travail et celui des objets ébauchés pour usages techniques. D’autre part, en cas d’abus, il pourra soumettre les
-produits semi-ouvrés aux dispositions régissant le commerce des
-matières pour la fonte.
-Art. 2538
+Art. 2539
 a. Conditions
 
-1 Peuvent acquérir la patente commerciale les particuliers, les sociétés
+1 Peuvent acquérir la patente de fondeur les particuliers, les sociétés
 
 commerciales ou coopératives constituées conformément au code des
-obligations39 ainsi que les sociétés étrangères comparables.
+obligations40 ainsi que les sociétés étrangères comparables.41
 2 Les particuliers doivent être inscrits au registre suisse du commerce
 
 et domiciliés en Suisse. Ils doivent jouir d’une bonne réputation et
@@ -653,29 +650,41 @@ b. Octroi.
 Renouvellement.
 Retrait
 
-1 Les
+1 Les patentes de fondeur sont octroyées, sur demande, par le bureau
 
-patentes commerciales sont octroyées, sur demande, par le
-bureau central pour une durée de quatre ans. A l’expiration de cette
-période, elles peuvent être renouvelées si les conditions légales sont
-remplies.
-
+central pour une durée de quatre ans. A l’expiration de cette période,
+elles peuvent être renouvelées si les conditions légales sont remplies.42
 2 Si le titulaire ne satisfait plus complètement à ces conditions ou qu’il
 
 ait enfreint plusieurs fois ses engagements, la patente lui est retirée
 d’office, à titre définitif ou temporaire, par l’autorité qui l’a octroyée.
-
 37
+
 38
+
 39
+40
+41
+
+42
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
 RS 220
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
 
 Métaux précieux – LF
 
@@ -684,42 +693,21 @@ Métaux précieux – LF
 3 L’octroi et le retrait de la patente sont publiés dans la Feuille offi-
 
 cielle suisse du commerce.
-4 ...40
+4 …43
 
-Art. 27
-c. Obligations
-du titulaire
+Art. 2744
+Art. 2845
+2. …
 
-Le Conseil fédéral fixera les obligations à imposer au titulaire de la
-patente comme mesures de sûreté pour le commerce des lingots, des
-produits de la fonte et des matières pour la fonte.
-Art. 28
-
-2. Interdiction de 1 Il est interdit d’aller de maison en maison pour acheter ou vendre des
-colportage41
-
-matières pour la fonte et des produits de la fonte.
-
-2 Toutefois, le titulaire d’une patente commerciale qui cherche à ache-
-
-ter des matières pour la fonte est autorisé à visiter les exploitations
-industrielles produisant couramment des déchets de métaux précieux.
-Art. 2942
-Art. 30
+Art. 2946
 Fabrication de
 produits de la
 fonte
-a. Patente de
-fondeur
+a. …
 
-1 Seul le titulaire d’une patente de fondeur peut faire métier de fabri-
+Art. 3047
 
-quer des produits de la fonte.
-2 Pour les conditions à remplir par le fondeur, ainsi que l’octroi, le
-
-renouvellement et le retrait de la patente, les art. 25 et 26 sont applicables par analogie.
 Art. 31
-
 b. Obligations du 1 Tout produit de la fonte doit porter la marque du titulaire de la
 titulaire de la
 patente. Marque patente. Le cliché de la marque sera déposé au bureau central et ne
@@ -729,22 +717,6 @@ Feuille officielle suisse du commerce.
 
 2 Le Conseil fédéral fixera les obligations du titulaire de la patente de
 fondeur.
-
-40
-41
-42
-
-Abrogé par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1995 3102; FF 1993 II 997).
-
-11
-
-941.31
-
-Commerce
 
 Art. 32
 Titrage des produits de la fonte
@@ -762,8 +734,32 @@ compétents pour déterminer le titre des produits de la fonte.
 2 Cette opération a pour but de déterminer le titre réel.
 
 Art. 33
+
+43
+44
+45
+46
+47
+
 formément à l’art. 31. Les objets non marqués sont séquestrés; avis en
 est donné à celui qui a requis l’essai. En même temps, le cas est soumis au bureau central, qui invite le requérant à établir la provenance
+
+Abrogé par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+Abrogé par le ch. I de la LF du 17 juin 1994 (RO 1995 3102; FF 1993 II 997).
+Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
+
+11
+
+941.31
+
+Commerce
+
 des produits en question. Si cette preuve ne peut être faite ou s’il y a
 lieu d’inférer qu’une infraction a été commise, le bureau central porte
 plainte auprès de l’autorité compétente.
@@ -780,9 +776,9 @@ et droits
 1 Le Conseil fédéral édictera les prescriptions de détail concernant la
 
 procédure à suivre pour l’octroi, le renouvellement et le retrait des
-patentes commerciales et des patentes de fondeur, ainsi que pour la
-détermination du titre. Il pourra aussi régler la reconnaissance des
-déterminations officielles de titre effectuées à l’étranger.
+patentes de fondeur, ainsi que pour la détermination du titre. Il pourra
+aussi régler la reconnaissance des déterminations officielles de titre
+effectuées à l’étranger.48
 2 Il fixera le montant des droits à percevoir pour les opérations men-
 
 tionnées à l’alinéa précédent. L’art. 18, al. 2, est applicable par analogie.
@@ -795,20 +791,9 @@ a. Incorporation
 
 1 Pour l’exécution de la présente loi, le bureau central est rattaché au
 
-Département fédéral des finances43. Il peut être incorporé à l’un des
+Département fédéral des finances49. Il peut être incorporé à l’un des
 services de ce dernier.
 2 Le Conseil fédéral déterminera l’organisation du bureau central.
-
-43
-
-12
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-Métaux précieux – LF
-
-941.31
 
 Art. 36
 b. Attribution
@@ -818,11 +803,31 @@ b. Attribution
 ouvrages en métaux précieux.
 2 En particulier, il enregistre les poinçons de maître et surveille le
 
-contrôle et le poinçonnement officiels des ouvrages en métaux précieux. L’octroi des patentes commerciales et des patentes de fondeur,
-ainsi que la surveillance du titrage des produits de la fonte sont de son
-ressort. Il surveille la gestion des bureaux de contrôle, ainsi que celle
-des essayeurs du commerce. Il délivre les diplômes d’essayeur-juré et
-les patentes d’essayeur du commerce.
+contrôle et le poinçonnement officiels des ouvrages en métaux précieux. L’octroi des patentes de fondeur, ainsi que la surveillance du
+titrage des produits de la fonte sont de son ressort.50 Il surveille la
+gestion des bureaux de contrôle, ainsi que celle des essayeurs du
+48
+
+49
+50
+
+12
+
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).Il a été tenu compte de
+cette modification dans tout le présent texte.
+Nouvelle teneur de la phrase selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et
+la simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
+
+Métaux précieux – LF
+
+941.31
+
+commerce. Il délivre les diplômes d’essayeur-juré et les patentes
+d’essayeur du commerce.
 Art. 37
 Bureau de
 contrôle
@@ -862,12 +867,6 @@ des matières pour la fonte et des produits de la fonte, ni de se charger
 d’opérations de fonte pour le compte de tiers. Toutefois en cas de
 circonstances spéciales, le Département fédéral des finances peut les
 autoriser à procéder à de telles fontes.
-13
-
-941.31
-
-Commerce
-
 2 Les bureaux de contrôle doivent aider le bureau central à surveiller
 
 l’application de la présente loi. En particulier, ils l’informeront de
@@ -878,6 +877,12 @@ police, les mesures nécessaires pour la constatation des faits.
 
 secret sur toutes les constatations qu’ils font au cours de leur activité
 professionnelle ou qui, de par leur nature, doivent être tenues secrètes.
+13
+
+941.31
+
+Commerce
+
 4 La Confédération répond, pour les bureaux fédéraux de contrôle, des
 
 dommages qui résultent d’une exécution défectueuse du service et que
@@ -892,7 +897,7 @@ a. Diplôme
 
 ouvrages en métaux précieux et des ouvrages multilatéraux destinés au
 poinçonnement officiel, ainsi que du titrage des produits de la fonte,
-doivent être titulaires du diplôme fédéral d’essayeur-juré.44 Ce
+doivent être titulaires du diplôme fédéral d’essayeur-juré.51 Ce
 diplôme est délivré par le bureau central à la suite d’un examen.
 L’essayeur-juré diplômé jure ou promet devant le bureau central de
 remplir fidèlement ses fonctions.
@@ -912,26 +917,11 @@ loi. L’art. 38, al. 3, est applicable par analogie.
 2 Le bureau central surveille l’activité des essayeurs-jurés. Lorsqu’un
 
 essayeur-juré manque gravement aux devoirs de sa charge ou que son
-incapacité est établie, ledit bureau peut lui retirer son diplôme. ... 45
+incapacité est établie, ledit bureau peut lui retirer son diplôme. … 52
 3 Les essayeurs-jurés répondent de tout dommage causé par leur faute
 
 ou par leur négligence dans l’exercice de leur activité. L’art. 38, al. 4,
 est applicable.
-
-44
-45
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-Phrase abrogée par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Métaux précieux – LF
-
-941.31
-
 Art. 41
 Essayeurs du
 commerce
@@ -939,22 +929,41 @@ a. Autorisation
 d’exercer.
 Attributions
 
+51
+52
+53
+
+14
+
 L’exercice de la profession d’essayeur du commerce est subordonné à
 une autorisation du bureau central. Pour obtenir cette autorisation, il
 faut être titulaire d’un diplôme fédéral d’essayeur-juré, avoir domicile
 en Suisse et jouir d’une bonne réputation. Outre l’autorisation précitée,
-les essayeurs du commerce peuvent acquérir une patente commerciale
-ou une patente de fondeur. Les essayeurs du commerce jurent ou promettent devant le bureau central de remplir fidèlement les devoirs de
-leur profession. Ils sont compétents pour déterminer le titre des produits de la fonte, mais ne sont pas autorisés à contrôler ni à poinçonner
-officiellement des ouvrages en métaux précieux. Ils touchent comme
-indemnité le produit des droits prévus par le Conseil fédéral.
+les essayeurs du commerce peuvent acquérir une patente de fondeur.53
+Les essayeurs du commerce jurent ou promettent devant le bureau
 
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+Phrase abrogée par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur de la phrase selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et
+la simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
+
+Métaux précieux – LF
+
+941.31
+
+central de remplir fidèlement les devoirs de leur profession. Ils sont
+compétents pour déterminer le titre des produits de la fonte, mais ne
+sont pas autorisés à contrôler ni à poinçonner officiellement des ouvrages en métaux précieux. Ils touchent comme indemnité le produit
+des droits prévus par le Conseil fédéral.
+Art. 42
 b. Obligations.
 Responsabilité
 
 1 Les essayeurs du commerce tiennent un registre des déterminations
 
-Art. 42
 de titre, ainsi que des droits perçus pour ces opérations. Le bureau
 central, ainsi que les autorités de police, peuvent, aux fins d’enquêtes
 officielles, consulter les livres et demander des explications sur les
@@ -965,31 +974,21 @@ inscriptions. Les prescriptions concernant la tenue des livres seront
 sayeur-juré entraîne celui de l’autorisation d’exercer.
 
 Chapitre VI Recours
-Art. 4346
+Art. 4354
 1 Les décisions rendues par les bureaux de contrôle et les essayeurs-
 
 jurés du commerce peuvent faire l’objet d’un recours au bureau central.
-2 et 3 ...47
-
-46
-47
-
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-Abrogés par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-15
-
-941.31
-
-Commerce
+2 et 3 …55
 
 Chapitre VII
-Dispositions pénales48
+Dispositions pénales56
 Art. 44
 1. Infractions
 a. Fraude
+
+54
+55
+56
 
 1 Celui qui, sous une désignation susceptible de tromper autrui ou
 
@@ -998,19 +997,34 @@ ou, aux fins de réalisation, fabriqué, fait fabriquer ou importé, mis en
 vente ou vendu comme ouvrages en métaux précieux des articles
 n’ayant pas le titre prescrit, ou comme ouvrages multimétaux, ouvrages plaqués ou similis des articles non conformes aux prescriptions de
 la présente loi,
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+Abrogés par le ch. 135 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
+la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
+LF du 13 déc. 2002 (RO 2006 3459).
+
+15
+
+941.31
+
+Commerce
+
 celui qui aura apposé sur des ouvrages en métaux précieux ou sur des
 ouvrages multimétaux un poinçon susceptible de faire croire que le
 titre est plus élevé qu’il ne l’est en réalité,
 sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de
-l’amende jusqu’à 100 000 francs.49
+l’amende jusqu’à 100 000 francs.57
 2 S’il fait métier de la fraude, la peine d’emprisonnement sera d’un
 
 mois au moins.
 3 S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000
 
-francs.50 Les erreurs excusables qui peuvent se produire au cours de la
+francs.58 Les erreurs excusables qui peuvent se produire au cours de la
 fabrication ne sont pas considérées comme négligences.
-Art. 4551
+Art. 4559
 b. Contrefaçon
 et falsification
 de poinçons
@@ -1026,32 +1040,9 @@ l’amende jusqu’à 100 000 francs.
 2 S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000
 
 francs.
-3 L’art. 246 du code pénal52 n’est pas applicable.
-48
+3 L’art. 246 du code pénal60 n’est pas applicable.
 
-49
-50
-51
-52
-
-16
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
-la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
-LF du 13 déc. 2002 (RO 2006 3459).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
-RS 311.0
-
-Métaux précieux – LF
-
-941.31
-
-Art. 4653
+Art. 4661
 c. Usage abusif
 de poinçons
 
@@ -1062,7 +1053,30 @@ l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
 2 S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000
 
 francs.
-Art. 4754
+
+57
+58
+59
+60
+61
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
+(RO 1995 3102 3110; FF 1993 II 997).
+
+Métaux précieux – LF
+
+941.31
+
+Art. 4762
 d. Prescriptions
 sur les poinçons,
 infractions;
@@ -1089,14 +1103,13 @@ l’amende jusqu’à 100 000 francs.
 2 Si l’auteur a agi par négligence, il sera puni de l’amende jusqu’à
 
 50 000 francs.
-Art. 48
+Art. 4863
 e. Commerce
 illicite
 
-Celui qui, sans être titulaire d’une patente commerciale, d’une patente
-de fondeur ou d’une autorisation d’exercer la profession d’essayeur du
-commerce, se sera livré à des opérations pour lesquelles l’un des
-documents précités est exigé sera puni d’une amende ...55.
+Celui qui, sans être titulaire d’une patente de fondeur ou d’une autorisation d’exercer la profession d’essayeur du commerce, se sera livré à
+des opérations pour lesquelles l’un des documents précités est exigé
+sera puni d’une amende.
 Art. 49
 
 f. Infractions à
@@ -1104,17 +1117,23 @@ l’interdiction de
 colportage et aux
 prescriptions sur
 l’achat direct
-53
-54
-55
 
 Celui qui aura enfreint l’interdiction de colportage prévue aux art. 23
 et 28,
+celui qui aura contrevenu aux prescriptions concernant l’achat direct
+de matières pour la fonte,
+sera puni d’une amende …64 .
+
+62
+63
+
+64
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
-(RO 1995 3102 3110; FF 1993 II 997).
+Nouvelle teneur selon le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la
+simplification de procédures d’autorisation, en vigueur depuis le 1er juin 2008
+(RO 2008 2265 2268; FF 2007 311).
 Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
 (RS 232.11).
 
@@ -1124,9 +1143,6 @@ Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protec
 
 Commerce
 
-celui qui aura contrevenu aux prescriptions concernant l’achat direct
-de matières pour la fonte,
-sera puni d’une amende ...56 .
 Art. 50
 g. Reproduction
 illicite
@@ -1135,7 +1151,7 @@ d’ouvrages
 1 Tout fonctionnaire du bureau central ou d’un bureau de contrôle qui
 
 aura reproduit ou fait reproduire des ouvrages présentés au bureau sera
-puni d’une amende ...57 .
+puni d’une amende …65.
 2 L’art. 40, al. 2, demeure réservé.
 
 Art. 51
@@ -1163,25 +1179,22 @@ confisqués.
 le tribunal peut ordonner la confiscation des ouvrages qui ont servi à
 commettre l’infraction. Les objets doivent être brisés. Le produit de la
 vente du métal revient à la Confédération, sous réserve de l’application
-de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées58.59
+de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées66.67
 Art. 53
 4. Application du
 code pénal
 fédéral
 
-56
-57
-58
-59
-60
+65
+66
+67
+68
 
 18
 
 Sauf disposition contraire de la présente loi, les dispositions générales
-du code pénal fédéral du 4 février 185360 sont applicables.
+du code pénal fédéral du 4 février 185368 sont applicables.
 
-Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
-(RS 232.11).
 Montants abrogés par l’art. 75 ch. 2 de la loi du 28 août 1992 sur la protection des marques
 (RS 232.11).
 RS 312.4
@@ -1199,12 +1212,12 @@ Art. 54
 5. Procédure
 pénale
 
-1 et 2 ...61
+1 et 2 …69
 3 Le bureau central et les bureaux de contrôle dénonceront les infrac-
 
 tions à l’autorité compétente pour engager les poursuites pénales. Au
-surplus, les art. 247 à 267 de la loi fédérale du 15 juin 1934 sur la procédure pénale62 sont applicables.63
-Art. 5564
+surplus, les art. 247 à 267 de la loi fédérale du 15 juin 1934 sur la procédure pénale70 sont applicables.71
+Art. 5572
 6. Inobservation
 de prescriptions
 d’ordre
@@ -1214,7 +1227,7 @@ la répression
 Celui qui, intentionnellement ou par négligence, contrevient à une disposition de la présente loi, à une ordonnance d’exécution, à des instructions générales arrêtées en vertu de ces prescriptions, ou à une
 décision prise à son endroit sous menace de la peine prévue au présent
 article, encourt une amende pouvant aller jusqu’à 2000 francs.
-Art. 5665
+Art. 5673
 
 b. Droit
 applicable et
@@ -1222,7 +1235,7 @@ compétence
 
 1 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le
 
-droit pénal administratif66 (art. 2 à 13) sont applicables.
+droit pénal administratif74 (art. 2 à 13) sont applicables.
 2 Le bureau central est l’autorité administrative compétente pour pour-
 
 suivre et juger, selon la procédure prévue par la loi fédérale du 22 mars
@@ -1237,12 +1250,12 @@ Art. 57
 Disposition
 transitoire
 
-61
-62
-63
-64
-65
-66
+69
+70
+71
+72
+73
+74
 
 1 Les ouvrages indigènes déjà fabriqués au moment de l’entrée en
 
@@ -1269,12 +1282,8 @@ Commerce
 marqués d’un poinçon de transition. Ce poinçon autorise le détenteur à
 mettre les ouvrages en circulation encore pendant trois ans. Le Conseil
 fédéral édictera les dispositions de détail à ce sujet.
-2 Les patentes commerciales et les patentes de fondeur prévues dans la
+2 …75
 
-présente loi devront être demandées dans les trois mois qui suivront
-l’entrée en vigueur de cette dernière. A l’expiration de ce délai, elles
-seront exigées pour toutes les opérations réservées aux titulaires de
-patentes.
 Art. 58
 Clause
 abrogatoire
@@ -1284,8 +1293,8 @@ abrogatoire
 son entrée en vigueur.
 2 Sont abrogées notamment la loi fédérale du 23 décembre 1880 con-
 
-cernant le contrôle et la garantie du titre des ouvrages d’or et d’argent67 et la loi additionnelle du 21 décembre 188668, ainsi que la loi
-fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent69.
+cernant le contrôle et la garantie du titre des ouvrages d’or et d’argent76 et la loi additionnelle du 21 décembre 188677, ainsi que la loi
+fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent78.
 Art. 59
 Entrée en
 vigueur et
@@ -1296,23 +1305,26 @@ exécution
 loi.
 2 Il édicte les prescriptions nécessaires à son exécution.
 
-Date de l’entrée en vigueur: 1er juillet 193470
+Date de l’entrée en vigueur: 1er juillet 193479
 
-Disposition finale de la modification du 17 juin 199471
+Disposition finale de la modification du 17 juin 199480
 Les ouvrages fabriqués avant l’entrée en vigueur de la modification du
 17 juin 1994 et qui sont conformes aux anciennes prescriptions, mais
 non aux nouvelles, peuvent être mis professionnellement dans le
 commerce dans un délai d’une année au plus après l’entrée en vigueur
 de cette modification.
 
-67
-68
-69
-70
-71
+75
+76
+77
+78
+79
+80
 
 20
 
+Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de
+procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265 2268; FF 2007 311).
 [RO 5 332, 10 45]
 [RO 10 45]
 [RO 9 222]
@@ -1322,7 +1334,7 @@ RO 1995 3102
 Métaux précieux – LF
 
 941.31
-Annexe 172
+Annexe 181
 (art. 2, al. 2)
 
 Couches de métaux précieux pour les ouvrages
@@ -1349,7 +1361,7 @@ d’or de la qualité «coiffe or»: 200 micromètres.
 
 800 millièmes.
 
-72
+81
 
 Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 (RO 1995 3102 3110; FF 1993 II 997).
@@ -1360,7 +1372,7 @@ Introduite par la LF du 17 juin 1994, en vigueur depuis le 1er août 1995
 
 Commerce
 
-Annexe 273
+Annexe 282
 (art. 3, al. 2)
 
 Titres légaux des ouvrages en métaux précieux
@@ -1423,7 +1435,7 @@ minimum
 
 999 millièmes
 
-73
+82
 
 22
 
