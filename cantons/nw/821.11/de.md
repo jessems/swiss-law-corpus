@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/180864/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/180866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Hochstammbäume 21
 
 Grundsatz 21
 
-Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.–, sofern
+Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.-, sofern
 mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.
 § 2
 
@@ -83,7 +83,7 @@ ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 2.
 § 6
 
-.... 21
+... 21
 Schutz von Fliessgewässern und Seen
 Grundsatz
 
@@ -135,7 +135,7 @@ Voraussetzungen jeweils während eines Jahres zu erfüllen.
 
 Beitragshöhe
 
-Die jährlichen Beiträge betragen Fr. 2.– je Laufmeter Pufferstreifen.
+Die jährlichen Beiträge betragen Fr. 2.- je Laufmeter Pufferstreifen.
 § 9
 
 Kontrolle
@@ -177,7 +177,7 @@ der Schleppschlauchverteiler gemeinsam angeschafft wird.
 
 Beitrag 18
 
-1 Der Beitrag je Schleppschlauchverteiler beträgt Fr. 6000.–.
+1 Der Beitrag je Schleppschlauchverteiler beträgt Fr. 6000.-.
 2 Beiträge werden bei erstmaliger Anschaffung ausgerichtet. Ersatzanschaffungen werden nicht unterstützt.
 3 Für die Auszahlung des zugesicherten Beitrages muss dem Landwirtschaftsamt ein Zahlungsnachweis vorgelegt
 werden.
@@ -248,36 +248,9 @@ zuständig.
 
 § 15
 
-Höhe der Beiträge
+Höhe der Beiträge 26
 
-Die Beiträge betragen:
-1.
-
-je Hektare ökologischer Ausgleichsfläche und Jahr für die
-biologische Qualität
-
-Fr.
-
-500.–
-
-2.
-
-je Hektare ökologischer Ausgleichsfläche und Jahr für die
-Vernetzung
-
-Fr.
-
-500.–
-
-3.
-
-je Hochstamm-Feldobstbaum und Jahr für die biologische
-Qualität
-
-Fr.
-
-20.–
-
+Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 7 Abs. 2 ÖQV 6 .
 B.
 § 16
 
@@ -291,7 +264,7 @@ Direktzahlungsverordnung 5 erfüllen und von einem direktzahlungsberechtigten Be
 Beitragshöhe
 
 Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7
-Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
+Landwirtschaftsgesetz 2 beträgt Fr. 160.- je Hektare landwirtschaftlicher Nutzfläche und Jahr.
 § 18
 
 Beitragsausschluss
@@ -360,6 +333,10 @@ unterstützten Projektes umgesetzt wird, kann mit einem Beitrag unterstützt wer
 werden, ist der Kantonsbeitrag entsprechend herabzusetzen.
 5 Die Beiträge können zusätzlich zu Investitionshilfen an Strukturverbesserungen gewährt werden.
 
+D.
+
+Qualität 20
+
 § 23a
 
 Sicherung der Milchqualität 20
@@ -367,7 +344,18 @@ Sicherung der Milchqualität 20
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
 
 Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 1125 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 11-
+
+25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
+§ 23b
+
+Primärproduktion 23
+
+1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
+
+und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4-6 der
+Verordnung des EVD über die Hygiene bei der Primärproduktion (VHyPrP) 25 .
 
 II.
 
@@ -401,7 +389,7 @@ Beteiligten schriftlich Rechenschaft abzulegen.
 
 1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
-3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.– ausbezahlt.
+3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.- ausbezahlt.
 
 § 28 -31
 III.
@@ -540,11 +528,11 @@ Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie 
 
 1.
 
-Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
+Fr. 200'000.- in der Hügelzone und in den Bergzonen I und II;
 
 2.
 
-Fr. 240'000.– in den Bergzonen III und IV.
+Fr. 240'000.- in den Bergzonen III und IV.
 
 Beitragsbemessung 21
 
@@ -719,7 +707,7 @@ SR 916.351.0
 
 17
 
-916.351.021.1
+SR 916.351.021.1
 
 18
 
@@ -740,3 +728,19 @@ Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2007, A 2007, 2044; in 
 22
 
 SR 910.91
+
+23
+
+Fassung gemäss Regierungsratsbeschluss vom 17. Juni 2008, A 2008, 1267; in Kraft seit 1. Juni 2008
+
+24
+
+SR 916.020
+
+25
+
+SR 916.020.1
+
+26
+
+Fassung gemäss Regierungsratsbeschluss vom 9. September 2008, A 2008, 1841; in Kraft seit 1. Januar 2008
