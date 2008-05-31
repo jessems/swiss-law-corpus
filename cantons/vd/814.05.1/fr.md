@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "814.05.1"
 title: "RÈGLEMENT sur le contrôle obligatoire des installations de chauffage à combustion"
 lang: "fr"
-version: "2005-12-01"
-source: "https://www.lexfind.ch/tolv/125281/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/125289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22454"
 format: "pdf"
 ---
 
-Adopté le 13.08.2001, entrée en vigueur le 13.08.2001 - Etat au 01.12.2005 (en vigueur)
+Adopté le 13.08.2001, entrée en vigueur le 13.08.2001 - Etat au 01.06.2008 (en vigueur)
 
 RÈGLEMENT
 sur le contrôle obligatoire des installations de chauffage à combustion
@@ -21,13 +21,13 @@ du 13 août 2001
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)A
-vu l'ordonnance fédérale du 16 décembre 1985 (état le 1er janvier 1992) sur la protection de l'air (OPair)B
-vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC)C
-vu la loi du 29 mai 1985 sur la santé publique (LSP)D
-vu la loi 27 mai 1970 sur la prévention des incendies et les dangers résultant des éléments naturelsE
+vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE) A
+vu l'ordonnance fédérale du 16 décembre 1985 (état le 1er janvier 1992) sur la protection de l'air (OPair) B
+vu la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC) C
+vu la loi du 29 mai 1985 sur la santé publique (LSP) D
+vu la loi 27 mai 1970 sur la prévention des incendies et les dangers résultant des éléments naturels E
 vu le règlement du 28 septembre 1990 d'application de la loi du 27 mai 1970 sur la prévention des incendies et des dangers
-résultant des éléments naturelsF
+résultant des éléments naturels F
 vu le préavis du Département de la sécurité et de l'environnement
 arrête
 
@@ -54,7 +54,7 @@ a. surveiller l'exercice des tâches déléguées à des entreprises privées;
 b. procéder à la mesure des installations particulières dont le contrôle n'a pas été délégué;
 c. intervenir comme médiateur en cas de litige entre une entreprise privée et un propriétaire d'installation.
 Art. 4
-Collaboration avec des entreprises privées2
+Collaboration avec des entreprises privées 2
 1
 Dans le cadre de l'exécution de ses tâches en matière de contrôle obligatoire des installations, le service collabore avec des
 entreprises privées.
@@ -103,7 +103,7 @@ chauffage. Cette liste est publique et notamment consultable sur le site interne
 Art. 8
 Types de contrôles
 1
-L'OPairA définit 2 types de contrôles :
+L'OPair Adéfinit 2 types de contrôles :
 2
 
 Le contrôle officiel de l'article 13 OPair est exécuté par le service ou un contrôleur officiel nommé par le service
@@ -118,9 +118,9 @@ Obligations du propriétaire
 Le propriétaire ou le responsable désigné (ci-après : le propriétaire) d'une installation a l'obligation de faire contrôler
 celle-ci selon la périodicité prescrite.
 Art. 10
-Périodicité du contrôle officiel2
+Périodicité du contrôle officiel 2
 1
-La conformité des installations de combustion aux exigences fixées par l'OPairA (ci-après : conformité) doit être vérifiée
+La conformité des installations de combustion aux exigences fixées par l'OPair A(ci-après : conformité) doit être vérifiée
 en règle générale tous les deux ans par un contrôleur officiel.
 2
 
@@ -143,7 +143,8 @@ au propriétaire et au service.
 Art. 12
 Non-conformité
 1
-En cas de dépassement de l'une ou de plusieurs valeurs limites fixées par l'OPairA, l'installation est déclarée non conforme.
+En cas de dépassement de l'une ou de plusieurs valeurs limites fixées par l'OPair A, l'installation est déclarée non
+conforme.
 2
 
 Le service fixe un délai de 30 jours au propriétaire pour faire procéder à un réglage de l'installation par une entreprise
@@ -176,6 +177,11 @@ Directives cantonales d'exécution
 1
 Le Département de la sécurité et de l'environnement établit des directives qui règlent les modalités d'exécution du présent
 règlement.
+
+Protection de l'environnement
+
+814.05.1
+
 Art. 16
 Annonce d'échéance pour un contrôle périodique officiel
 1
@@ -183,15 +189,10 @@ L'entreprise de contrôle annonce au propriétaire la date du prochain contrôle
 propriétaire prend toutes mesures nécessaires pour assurer l'accès à son installation. Le report du rendez-vous de quelques
 jours est possible selon entente avec l'entreprise de contrôle. Les éventuels frais liés au report sont à la charge du
 propriétaire.
-
-Protection de l'environnement
-
-814.05.1
-
 Art. 17
-Prix du contrôle / Emolument administratif1, 2
+Prix du contrôle 1, 2, 3
 1
-Le propriétaire devra s'acquitter du prix du contrôle officiel en vertu du principe de causalité de la LPEA (art. 2). Le
+Le propriétaire devra s'acquitter du prix du contrôle officiel en vertu du principe de causalité de la LPE A(art. 2). Le
 montant sera versé à l'entreprise de contrôle. Le refus de s'acquitter des frais du contrôle, alors qu'il a été exécuté, est
 assimilé à un refus de laisser contrôler.
 2
@@ -205,23 +206,32 @@ installations.
 4
 
 Les honoraires de l'entreprise se composent des éléments suivants :
-le prix du test (2 mesures) et du relevé sur la fiche d'installation Fr. 60.supplément pour charge additionnelle ou chauffe-eau
-Fr. 30.indépendant, dans la même chaufferie
-supplément pour l'établissement d'une fiche d'installation
-Fr. 7.supplément pour contrôle de combustion sans travaux de
-Fr. 8.ramonage simultanés
-Prix hors TVA (taxe à la valeur ajoutée).
--
+–
 
+le prix du test (2 mesures), du relevé sur la fiche d'installation et de l'établissement éventuel d'un rapport en cas
+de non-conformité de l'installation Fr. 62.–
+– supplément pour charge additionnelle ou chauffe-eau indépendant, dans la même chaufferie Fr. 31.–
+– supplément pour l'établissement d'une fiche d'installation Fr. 7.–
+– le supplément pour contrôle de combustion sans travaux de ramonage simultanés est facturé selon l'article 3,
+alinéa 1, chiffre 1 de l'arrêté vaudois du 28 septembre 1990 concernant les fréquences et le tarif des frais du
+ramonage obligatoire.
+Prix hors TVA (taxe à la valeur ajoutée)
 4bis
-
-Le service perçoit un émolument administratif de 10 francs sous forme de vignette. Son montant est encaissé par
-l'entreprise et entièrement reversé au service. Il figure sur la facture de ramonage de manière séparée des honoraires de
-l'entreprise.
+…
 5
 
 Les montants sont indexés automatiquement en début d'année pour autant que l'indice suisse des prix à la consommation
 ait subi une variation de plus de 1 point depuis la dernière adaptation. Ils sont arrondis au franc.
+Art. 17a
+Emolument administratif 3
+1
+Le service perçoit un émolument administratif de 12 francs sous forme de vignette. Son montant est encaissé par
+l'entreprise et entièrement reversé au service. Il figure sur la facture de ramonage de manière séparée des honoraires de
+l'entreprise
+2
+
+L'émolument est indexé automatiquement en début d'année pour autant que l'indice suisse des prix à la consommation ait
+subi une variation de plus de 1 point depuis la dernière adaptation. Il est arrondi au franc.
 Art. 18
 Matériel de mesure
 1
@@ -231,15 +241,16 @@ Art. 19
 Dispositions pénales
 1
 Le propriétaire d'une installation soumise au contrôle, qui :
-a. refuse l'accès à sa chaufferie à un contrôleur officiel ou à un inspecteur cantonal ou s'oppose sans motif valable au
-contrôle de son installation;
-b. ne fait pas exécuter les travaux de réglage ou d'assainissement prescrits par le service ou ne fournit pas de rapport de
-mesure qui atteste de la remise en état de son installation à l'issue du délai;
-c. n'obtempère pas à la restriction ou à l'interdiction d'usage de l'installation prévue à l'article 13 du présent règlement;
+a. refuse l'accès à sa chaufferie à un contrôleur officiel ou à un inspecteur cantonal ou s'oppose sans motif valable
+au contrôle de son installation;
+b. ne fait pas exécuter les travaux de réglage ou d'assainissement prescrits par le service ou ne fournit pas de
+rapport de mesure qui atteste de la remise en état de son installation à l'issue du délai;
+c. n'obtempère pas à la restriction ou à l'interdiction d'usage de l'installation prévue à l'article 13 du présent
+règlement;
 est passible d'une amende de Fr. 20'000.-- au maximum.
 2
 
-La poursuite s'exerce conformément à la loi sur les contraventionsA.
+La poursuite s'exerce conformément à la loi sur les contraventions A.
 
 Art. 20
 Abrogation du règlement du 12.02.1993
@@ -251,33 +262,37 @@ Entrée en vigueur
 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre
 immédiatement en vigueur.
 
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (RCOCC)
+Tableau des modifications ( RCOCC )
 
 814.05.1
 
 en vigueur
-Etat au 01.12.2005
+Etat au 01.06.2008
 
-lien vers actes liés
+Règlement sur le contrôle obligatoire des installations de chauffage
+à combustion (RCOCC)
 
-Règlement sur le contrôle obligatoire des installations de chauffage à
-combustion (RCOCC)
-lien vers acte en vigueur
-(RA/FAO 2001 499)
+814.05.1-01
 
 du 13.08.2001
 
-814.05.1-01
+(RA/FAO 2001 499)
+
+ev le 13.08.2001
+
+(RA/FAO 2001 499)
+
+modif. en
+
+(RA/FAO 2002 221)
+
+ev le 17.05.2002
+
+(RA/FAO 2002 221)
+
+bloc le 17.05.2002
 Art.
 17
-
-modif. en bloc le 17.05.2002
 
 Alinéa(s)
 
@@ -285,31 +300,20 @@ Alinéa(s)
 
 En vigueur le
 
-modif. en bloc le 23.11.2005
-
-(RA/FAO 2001 499)
-
-Entrée en vigueur le 13.08.2001
-
-(RA/FAO 2002 221)
+modif. en
 
 Etat
 Modification
 
 (RA/FAO 09.12.2005)
 
-ev le 17.05.2002
-
-(RA/FAO 2002 221)
-
-historique article
+historique
 
 ev le 01.12.2005
 
 (RA/FAO 09.12.2005)
 
-lien vers version 2
-
+bloc le 23.11.2005
 Art.
 4
 10
@@ -322,7 +326,11 @@ Alinéa(s)
 4
 4bis
 
+814.05.1-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -330,14 +338,44 @@ Modification
 Modification
 Introduction
 
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 24.06.2008)
+
+historique
+historique
+historique
+historique
+
+ev le 01.06.2008
+
+(RA/FAO 24.06.2008)
+
+bloc le 11.06.2008
+Actes liés
+Art.
+17
+17
+17a
+
+Alinéa(s)
+4
+4bis
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Introduction
+
+historique
+historique
+historique
 
 814.05.1
 
 Tableau des commentaires (RCOCC)
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -345,41 +383,41 @@ Règlement sur le contrôle obligatoire des installations de chauffage à
 combustion (RCOCC)
 du 13.08.2001
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
+Comm. A : Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
+Comm. B : Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+Comm. C : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. D : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. E : Loi du 27.05.1970 sur la prévention des incendies et les dangers résultant des éléments
+naturels ( RSV 963.11)
+Comm. F : Règlement du 28.09.1990 d'application de la loi du 27.05.1970 sur la prévention des incendies
+et les dangers résultant des éléments naturels ( RSV 963.11.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
