@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "961.1"
 title: "Gesetz über die Freiburger Kantonalbank"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27084/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/27086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5867"
 format: "pdf"
 ---
@@ -34,9 +34,12 @@ b) de pourvoir aux besoins financiers de la population et de lui fournir la
 possibilité de placements sûrs de son épargne et de ses capitaux ;
 c) de procurer des ressources financières au canton.
 Art. 3
+
 Garantie de l’Etat
+
 1 L’Etat garantit les engagements financiers de la Banque.
 2 En couverture de cette garantie, la Banque verse chaque année à l’Etat
+
 une indemnité qui tient compte des risques et des résultats de la Banque.
 Le montant de cette indemnité est fixé d’un commun accord entre le
 Conseil d’Etat et le conseil d’administration de la Banque, sur la
@@ -123,13 +126,14 @@ CHAPITRE 3
 Surveillance et administration
 Art. 13
 Surveillance
-1 La Banque est soumise à la surveillance intégrale de la Commission
+Banque est soumise à la surveillance intégrale de la Commission
 fédérale des banques, conformément à l’article 3a al. 2 de la loi fédérale
 sur les banques et les caisses d’épargne.
 2 Le Conseil d’Etat garantit son assistance administrative pour assurer
 l’exécution des décisions et mesures prises par la Commission fédérale des
 banques. Il veille en outre à l’observation, par la Banque, des prescriptions
 légales cantonales.
+1 La
 
 3
 
@@ -191,15 +195,19 @@ conseil d’administration.
 4 Les membres du conseil d’administration sont nommés pour une période
 de quatre ans au plus et débutant ordinairement un 1er juin. Ils sont
 rééligibles mais, dans tous les cas, la durée totale de leur mandat ne peut
-excéder douze ans, sauf pour le président qui peut terminer la période en
-cours.
+excéder douze ans.
+5 Les dispositions sur la durée du mandat prévues à l’alinéa 4 sont
+applicables au président du conseil d’administration. Toutefois, la limite de
+la durée totale de son mandat est fixée à seize ans s’il a siégé en simple
+qualité de membre durant au moins les quatre premières années de son
+mandat.
 Art. 21
 
 Nomination du président et durée du mandat
 
-1 Le président du conseil d’administration est nommé, pour une période de
+1 Le président du conseil d’administration est nommé, en principe pour une
 
-quatre ans, par le Conseil d’Etat, sur proposition du conseil
+période de quatre ans, par le Conseil d’Etat, sur la proposition du conseil
 d’administration.
 2 Il prend contact régulièrement avec le président de la direction générale
 et donne son avis sur toutes les questions importantes. Ils informent tous
@@ -210,7 +218,6 @@ avec la Banque 1).
 
 conseil d’administration désigne un vice-président qui est nommé
 pour une durée de quatre ans. Il remplace le président en cas d’absence.
-
 Art. 22
 
 Convocation et quorum
@@ -222,23 +229,28 @@ huit fois par année. Il le réunit, en outre, lorsque deux administrateurs ou l
 direction générale en font la demande.
 2 Le conseil d’administration est apte à délibérer valablement si quatre
 membres au moins sont présents.
-3 En cas d’égalité des voix, le président départage.
-
 5
 
 Banque cantonale de Fribourg – L
 
 961.1
 
+3 En cas d’égalité des voix, le président départage.
+
 Art. 23
 Voix consultative
 Le président et les membres de la direction générale assistent aux séances
 du conseil d’administration avec voix consultative.
 Art. 24
+
 Secrétaire
+
 1 Le conseil d’administration nomme son secrétaire.
-2 Le procès-verbal de chaque séance est signé par le président et le
+2
+
+Le procès-verbal de chaque séance est signé par le président et le
 secrétaire.
+
 Art. 25
 Compétences
 Le conseil d’administration assume la direction supérieure et la
@@ -264,9 +276,6 @@ h) il donne procuration pour plaider les affaires de sa compétence et
 confère pouvoirs en vue de traiter des affaires déterminées ;
 i) il désigne les personnes qui, par leur signature, engagent la Banque à
 l’égard des tiers ;
-j) il décide de l’achat et de la vente d’immeubles à l’usage de la Banque,
-ainsi que des travaux d’entretien et de rénovation d’immeubles qui
-dépassent le montant fixé par le règlement général ;
 1
 
 6
@@ -275,6 +284,9 @@ Banque cantonale de Fribourg – L
 
 961.1
 
+j) il décide de l’achat et de la vente d’immeubles à l’usage de la Banque,
+ainsi que des travaux d’entretien et de rénovation d’immeubles qui
+dépassent le montant fixé par le règlement général ;
 k) il autorise la Banque à adhérer, en qualité de membre, aux associations
 de la branche bancaire, à des sociétés ou banques suisses ou étrangères
 créées dans le cadre des banques cantonales ou à des organisations
@@ -303,11 +315,6 @@ générale ou aux directeurs.
 B. Comité de banque
 Art. 27 à 31
 …
-C. Direction générale
-Art. 32
-Composition
-La direction générale est composée du président et des membres de la
-direction générale.
 
 7
 
@@ -315,6 +322,11 @@ Banque cantonale de Fribourg – L
 
 961.1
 
+C. Direction générale
+Art. 32
+Composition
+La direction générale est composée du président et des membres de la
+direction générale.
 Art. 33
 Compétences
 1 La direction générale gère les affaires courantes de la Banque,
@@ -347,27 +359,32 @@ Les membres de la direction générale ne peuvent faire partie des ordres
 législatif et exécutif cantonaux, de l’administration cantonale ni du pouvoir
 judiciaire ; ils ne peuvent exercer aucune autre activité commerciale ou
 industrielle.
-Art. 36
-Affaires spéculatives
-Toute opération spéculative est interdite aux membres de la direction
-générale et au personnel.
-
 8
 
 Banque cantonale de Fribourg – L
 
 961.1
 
+Art. 36
+Affaires spéculatives
+Toute opération spéculative est interdite aux membres de la direction
+générale et au personnel.
 Art. 37
 Président de la direction générale
 Le président de la direction générale est nommé par le conseil
 d’administration qui peut le révoquer.
 Art. 38
+
 Surveillance
+
 1 Le président de la direction générale est placé sous la surveillance du
+
 conseil d’administration.
+
 2 Cette surveillance est exercée spécialement par le président du conseil
+
 d’administration.
+
 Art. 39
 Compétences particulières
 Le président de la direction générale exerce la surveillance de tout le
@@ -387,12 +404,6 @@ par le code des obligations.
 le rapport annuel de révision.
 3 Il présente à la fin de chaque exercice, à l’intention du Grand Conseil, un
 rapport qui est joint à celui du conseil d’administration.
-E. Audit interne
-Art. 42
-Tâches
-1 L’audit interne est responsable de la révision de la Banque. Il exerce son
-activité en toute indépendance et il est directement subordonné au conseil
-d’administration.
 
 9
 
@@ -400,8 +411,13 @@ Banque cantonale de Fribourg – L
 
 961.1
 
+E. Audit interne
+Art. 42
+Tâches
+1 L’audit interne est responsable de la révision de la Banque. Il exerce son
+activité en toute indépendance et il est directement subordonné au conseil
+d’administration.
 2 Il est chargé d’examiner dans leurs détails les opérations découlant de
-
 toutes les activités de la banque et il remplit son mandat conformément au
 règlement établi par le conseil d’administration.
 3 Il consigne ses observations dans des rapports écrits adressés au conseil
@@ -423,13 +439,6 @@ Art. 45
 L’organisation et le fonctionnement de la Caisse de prévoyance du
 personnel de la Banque sont fixés par un règlement spécial, établi par le
 comité de la Caisse.
-CHAPITRE 4
-Comptes, bilan et répartition des bénéfices
-Art. 46
-Comptes
-1 Les comptes annuels de la Banque sont arrêtés au 31 décembre de chaque
-année.
-2 Ils sont établis conformément aux prescriptions de la législation fédérale.
 
 10
 
@@ -437,9 +446,19 @@ Banque cantonale de Fribourg – L
 
 961.1
 
+CHAPITRE 4
+Comptes, bilan et répartition des bénéfices
+Art. 46
+Comptes
+1 Les comptes annuels de la Banque sont arrêtés au 31 décembre de chaque
+année.
+2 Ils sont établis conformément aux prescriptions de la législation fédérale.
 Art. 47
+
 Répartition du bénéfice
+
 1 Après versement aux réserves de 20 % au moins du bénéfice annuel, le
+
 solde est affecté à la rémunération du capital de dotation et du capital de
 participation.
 2 Le capital de dotation est rémunéré compte tenu des résultats de la
