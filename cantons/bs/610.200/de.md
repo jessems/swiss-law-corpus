@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "610.200"
-title: "Finanzkontrollgesetz"
+title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2005-02-27"
-source: "https://www.lexfind.ch/tolv/180699/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/180700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "pdf"
 ---
@@ -13,14 +13,16 @@ Finanzkontrollgesetz
 
 610.200
 
-Finanzkontrollgesetz (FKG)
+Finanz- und Verwaltungskontrollgesetz (FVKG1))
 Vom 17. September 2003
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Finanzkommission, beschliesst folgendes Gesetz:
 
 i. zweck, stellung und organisation der finanzkontrolle
 Zweck
-§ 1. Die Finanzkontrolle gewährleistet die unabhängige Aufsicht
-über die Haushaltsführung des Kantons.
+§ 1.2) Die Finanzkontrolle gewährleistet die unabhängige Aufsicht
+über die Haushaltsführung des Kantons. Sie nimmt die Aufgabe einer
+Verwaltungskontrolle wahr, indem sie das staatliche Handeln auf seine
+Wirksamkeit und Effizienz überprüft.
 Stellung
 § 2. Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht
 des Kantons.
@@ -36,12 +38,22 @@ zugeordnet.
 Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist
 in ihrer Prüfungstätigkeit nur Verfassung und Gesetz verpflichtet. Sie
 legt jährlich ein Prüfungsprogramm fest und bringt dieses dem Büro
-des Grossen Rats, der Finanzkommission des Grossen Rats, dem Regierungsrat und dem Appellationsgericht zur Kenntnis.
+des Grossen Rats, der Finanzkommission des Grossen Rats, der Geschäftsprüfungskommission des Grossen Rats, dem Regierungsrat und
+dem Appellationsgericht zur Kenntnis3).
 5
 Niemand ist befugt, der Finanzkontrolle Kontrollen zu untersagen.
 
+1)
+
+Titel in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008; Kommissionsbericht Nr. 07.5273.02).
+§ 1 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008; Kommissionsbericht Nr. 07.5273.02).
+3)
+§ 2 Abs. 4 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008;
+Kommissionsbericht Nr. 07.5273.02).
+2)
+
 1
-1. 5. 2005 70
+1. 10. 2008 80
 
 610.200
 
@@ -96,7 +108,7 @@ Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die
 2
 Die Leiterin oder der Leiter der Finanzkontrolle ist im Rahmen des
 vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der
-Finanzkontrolle zuständig. Einstellungen, Beförderungen und Entlassungen erfolgen durch das Büro des Grossen Rates auf Antrag der Leiterin oder des Leiters der Finanzkontrolle.1)
+Finanzkontrolle zuständig. Einstellungen, Beförderungen und Entlassungen erfolgen durch das Büro des Grossen Rates auf Antrag der Leiterin oder des Leiters der Finanzkontrolle.4)
 Zusammenarbeit mit Dritten
 § 6. Die Finanzkontrolle kann Sachverständige beiziehen, sofern die
 Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert
@@ -121,12 +133,12 @@ den Organisationseinheiten im Sinne von § 14 Abs. 1 lit. d und e in
 Rechnung.
 Revisionsstelle
 § 10. Das Büro des Grossen Rats beauftragt eine externe Revisionsstelle mit der Prüfung der Rechnung sowie der periodischen Qualitätsund Leistungsbeurteilung der Finanzkontrolle.
-1)
+4)
 
 § 5 Abs. 2 in der Fassung des GRB vom 12. 1. 2005 (wirksam seit 27. 2. 2005, Bericht des Büros Nr. 9418).
 
 3
-1. 5. 2005 70
+1. 10. 2008 80
 
 610.200
 
@@ -136,8 +148,9 @@ Geschäftsverkehr
 § 11. Die Finanzkontrolle verkehrt direkt mit den Stellen, die ihrer
 Aufsicht unterstehen.
 2
-Die Finanzkontrolle verkehrt direkt mit der Finanzkommission des
-Grossen Rats. Die Finanzkommission des Grossen Rats lädt die Leiterin oder den Leiter der Finanzkontrolle periodisch zu Gesprächen ein.
+Die Finanzkontrolle verkehrt direkt mit der Finanzkommission und
+der Geschäftsprüfungskommission des Grossen Rats. Die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats laden
+die Leiterin oder den Leiter der Finanzkontrolle periodisch zu Gesprächen ein5).
 3
 Die Finanzkontrolle verkehrt direkt mit dem Regierungsrat. Die Leiterin oder der Leiter der Finanzkontrolle lädt die Mitglieder des Regierungsrats periodisch zu Gesprächen ein.
 
@@ -162,30 +175,40 @@ b) die Prüfung der internen Kontrollsysteme,
 c) die Vornahme von Systemprüfungen, Projektprüfungen und Prüfungen der Leistungen und der Wirksamkeit,
 d) Prüfungen im Auftrag des Bundes,
 e) Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
+
+5)
+
+4
+
+§ 11 Abs. 2 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008;
+Kommissionsbericht Nr. 07.5273.02).
+
+Finanzkontrollgesetz
+
+610.200
+
 2
+
 Die Finanzkontrolle wird bei der Erarbeitung von Vorschriften über
 den Zahlungsdienst, die Haushaltführung und bei der Entwicklung und
 Abnahme von Systemen des Rechnungswesens beigezogen.
 3
 Bei der Bestimmung externer Revisionsstellen, bei der Vorlage ihrer
 Prüfungsprogramme sowie bei der Schlussbesprechung ist die Finanzkontrolle beizuziehen.
-
-4
-
-Finanzkontrollgesetz
-
-610.200
-
 Besondere Aufträge und Beratung
-§ 15. Parlamentarische Untersuchungskommissionen und die Finanzkommission des Grossen Rats können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen
-der Finanzaufsicht beiziehen.
+§ 15.6) Parlamentarische Untersuchungskommissionen, die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats
+können der Finanzkontrolle besondere Prüfungsaufträge erteilen und
+sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen. Die
+Präsidentinnen bzw. Präsidenten der Finanzkommission und der Geschäftsprüfungskommission sprechen sich bezüglich der Priorität der
+Aufträge an die Finanzkontrolle ab.
 2
 Der Regierungsrat, die Departemente, das Appellationsgericht und
 die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes
 Organ in Fragen der Finanzaufsicht beiziehen.
 3
 Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung
-des ordentlichen Prüfungsprogramms gefährdet wird. Aufträge der Finanzkommission des Grossen Rats und von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden.
+des ordentlichen Prüfungsprogramms gefährdet wird. Aufträge der Finanzkommission des Grossen Rats, der Geschäftsprüfungskommission
+des Grossen Rats und von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden.
 
 iv. berichterstattung und beanstandungen
 Berichterstattung
@@ -196,8 +219,26 @@ operative Gesamtleitung der betroffenen selbständigen öffentlichrechtlichen od
 Die Finanzkommission des Grossen Rats kann mit Ausnahme der in
 § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Revisionsberichte der
 Finanzkontrolle sowie in die von externen Revisionsstellen verfassten
-Berichte nehmen.
+Berichte nehmen. Die Geschäftsprüfungskommission kann mit Ausnahme der in § 15 Abs. 2 erwähnten Prüfungen Einsicht in alle Berichte
+gemäss § 14 Abs. 1 lit. c nehmen.7)
+
+6)
+
+§ 15 Abs. 1 und 3 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6.
+2008; Kommissionsbericht Nr. 07.5273.02).
+7)
+§ 16 Abs. 1 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008;
+Kommissionsbericht Nr. 07.5273.02).
+
+5
+1. 10. 2008 80
+
+610.200
+
+Finanzordnung
+
 2
+
 Die Ergebnisse der Prüfung der Staatsrechnung werden der Finanzkommission des Grossen Rats und der Regierung mitgeteilt. Die Ergebnisse der Prüfungen bei selbständigen öffentlich-rechtlichen und
 privatrechtlichen Anstalten werden auch der geprüften Anstalt, dem
 Finanzdepartement sowie dem zuständigen Departement zur Kenntnis
@@ -211,14 +252,6 @@ die Finanzkommission des Grossen Rats.
 Bei der Prüfung von Organisationen und Personen ausserhalb der
 kantonalen Verwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den für den Verkehr mit den geprüften Organisationen
 und Personen zuständigen Stellen der kantonalen Verwaltung, dem Finanzdepartement und der Finanzkommission des Grossen Rates mitgeteilt.
-
-5
-1. 5. 2005 70
-
-610.200
-
-Finanzordnung
-
 Beanstandungen
 § 17. Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von 30 Tagen, damit diese auf dem
 Dienstweg schriftlich dazu Stellung nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen erteilen kann. In begründeten Fällen kann die Finanzkontrolle die Frist verlängern.
@@ -231,11 +264,19 @@ der Finanzkontrolle über die notwendigen Massnahmen. Der Entscheid des Regierun
 
 v. verfahren
 Tätigkeitsbericht
-§ 19. Die Finanzkontrolle erstattet der Finanzkommission zuhanden
-des Grossen Rats, dem Regierungsrat sowie dem Appellationsgericht
-jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die
-Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen
-und Beurteilungen informiert.
+§ 19.8) Die Finanzkontrolle erstattet der Finanzkommission und der
+Geschäftsprüfungskommission zuhanden des Grossen Rats, dem Regierungsrat sowie dem Appellationsgericht jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
+
+8)
+
+6
+
+§ 19 in der Fassung des GRB vom 16. 4. 2008 (wirksam seit 1. 6. 2008; Kommissionsbericht Nr. 07.5273.02).
+
+Finanzkontrollgesetz
+
+610.200
+
 Strafbare Handlungen
 § 20. Ergeben sich Hinweise auf strafbare Handlungen, meldet die
 Finanzkontrolle dies dem zuständigen Departement, dem Appellationsgericht (soweit die Gerichte betroffen sind) oder der operativen
@@ -248,13 +289,6 @@ Grossen Rats über die von ihr entdeckten strafbaren Handlungen.
 Laufende Verfahren
 § 21. Bis zur endgültigen Erledigung ihrer Beanstandung und solange eine Untersuchung der Finanzkontrolle nicht abgeschlossen ist,
 dürfen ohne Zustimmung der Finanzkontrolle weder neue Verpflichtungen eingegangen, noch Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
-
-6
-
-Finanzkontrollgesetz
-
-610.200
-
 Dokumentation und Datenzugriff
 § 22. Beschlüsse und Verfügungen des Grossen Rats, der Regierung,
 der Gerichte, der Departemente und der Dienststellen sowie der selbständigen öffentlich-rechtlichen und privatrechtlichen Anstalten, die
@@ -273,33 +307,30 @@ Anzeigepflicht
 § 24. Mängel von grundsätzlicher und wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu
 melden.
 
-vi. schlussbestimmungen
-Änderung bisherigen Rechts
-§ 25. Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 19972) wird wie folgt geändert:3)
-
-2)
-3)
-
-SG 610.100.
-§ 25: Die Änderungen werden hier nicht abgedruckt.
-
 7
-1. 5. 2005 70
+1. 10. 2008 80
 
 610.200
 
 Finanzordnung
 
+vi. schlussbestimmungen
+Änderung bisherigen Rechts
+§ 25. Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 19979) wird wie folgt geändert:10)
 Übergangsbestimmung
 § 26. Der bisherige Amtsinhaber wird für die laufende Wahlperiode,
 welche am 31. Januar 2007 endet, in seinem Amt unter Anwendung des
 neuen Rechts bestätigt.
 Inkrafttreten
 § 27. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
-und wird mit Eintritt der Rechtskraft wirksam.4)
+und wird mit Eintritt der Rechtskraft wirksam.11)
 
-4)
+9)
+
+SG 610.100.
+§ 25: Die Änderungen werden hier nicht abgedruckt.
+11)
+Wirksam seit 2. 11. 2003.
+10)
 
 8
-
-Wirksam seit 2. 11. 2003.
