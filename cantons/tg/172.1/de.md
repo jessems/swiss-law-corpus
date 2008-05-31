@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87306/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/87309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-1/2008
+2/2008
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-1/2008
+2/2008
 
 Geschäftsreglement des Regierungsrates
 
@@ -159,7 +159,8 @@ Teilnehmer
 Ordentliche
 Sitzungen
 
-Ausserordentliche Sitzungen
+Ausserordentlich
+e Sitzungen
 
 Traktanden
 
@@ -173,7 +174,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-1/2008
+2/2008
 
 3
 
@@ -237,7 +238,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-1/2008
+2/2008
 
 Geschäftsreglement des Regierungsrates
 
@@ -277,7 +278,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-1/2008
+2/2008
 
 5
 
@@ -292,16 +293,16 @@ Anhang I
 Departementsverteilung
 Departement für Inneres und Volkswirtschaft (DIV)
 Chef:
-Stellvertreter:
+Stellvertreterin:
 
 Kaspar Schläpfer, Dr. iur.
-Jakob Stark, Dr. phil.
+Monika Knill
 
 Departement für Erziehung und Kultur (DEK)
-Chef:
+Chefin:
 Stellvertreter:
 
-Jakob Stark, Dr. phil.
+Monika Knill
 Bernhard Koch
 
 Departement für Justiz und Sicherheit (DJS)
@@ -309,13 +310,13 @@ Chef:
 Stellvertreter:
 
 Claudius Graf-Schelling, Dr. iur.
-Hans Peter Ruprecht, dipl. Bauing. ETH
+Jakob Stark, Dr. phil.
 
 Departement für Bau und Umwelt (DBU)
 Chef:
 Stellvertreter:
 
-Hans Peter Ruprecht, dipl. Bauing. ETH
+Jakob Stark, Dr. phil.
 Kaspar Schläpfer, Dr. iur.
 
 Departement für Finanzen und Soziales (DFS)
@@ -325,11 +326,11 @@ Stellvertreter:
 Bernhard Koch
 Claudius Graf-Schelling, Dr. iur.
 
-1) Fassung gemäss RRB vom 1. März 2006, in Kraft gesetzt auf den 1. Juni 2006.
+1) Fassung gemäss RRB vom 17. März 2008, in Kraft gesetzt auf den 1. Juni 2008.
 
 6
 
-1/2008
+2/2008
 
 172.1
 
@@ -367,7 +368,7 @@ Thurgau.
 
 nuar 2008.
 
-1/2008
+2/2008
 
 7
 
@@ -405,4 +406,4 @@ Thurgau AG. Es ist auch zuständig für das Salzregal.
 
 8
 
-1/2008
+2/2008
