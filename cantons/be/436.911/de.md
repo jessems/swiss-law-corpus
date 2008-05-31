@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/113455/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/113459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -89,6 +89,13 @@ Artikel 38 an.
 3. Anstellung der Mitarbeiterinnen und Mitarbeiter
 
 3.1 Gemeinsame Bestimmungen
+Art. 4a [Eingefügt am 12. 3. 2008]
+Stellenbewirtschaftung
+1 Die Rektorin oder der Rektor ist für die Stellenbewirtschaftung und das Personalcontrolling
+
+verantwortlich.
+2 Sie oder er legt den Stellenetat fest.
+
 Art. 5
 Gehalt
 1 Der Schulrat legt das Anfangsgehalt der Rektorin oder des Rektors sowie der Institutsleiterinnen und
@@ -102,10 +109,15 @@ Nebenbeschäftigungen
 1. Zuständigkeit für die Bewilligung
 1 Zuständig für die Bewilligung der bewilligungspflichtigen Nebenbeschäftigungen von Dozentinnen und
 
-Dozenten ist das Amt für Hochschulen.
+Dozenten ist die Rektorin oder der Rektor [Fassung vom 12. 3. 2008] .
 2 Zuständig für die Bewilligung der bewilligungspflichtigen Nebenbeschäftigungen der übrigen
 
 Mitarbeiterinnen und Mitarbeiter ist die vorgesetzte Stelle.
+3 Das Gesuch um Bewilligung von Nebenbeschäftigungen ist der zuständigen Behörde gemäss den
+
+Absätzen 1 oder 2 rechtzeitig vor Aufnahme der Nebenbeschäftigung einzureichen. [Eingefügt am 12. 3.
+2008]
+
 Art. 7
 2. Selbstdeklaration
 1 Mitarbeiterinnen und Mitarbeiter melden der Rektorin oder dem Rektor jährlich in Form einer
@@ -129,9 +141,9 @@ die für Nebenbeschäftigungen beanspruchte Infrastruktur der Pädagogischen Hoc
 
 2 Die Rektorin oder der Rektor erstellt jährlich einen konsolidierten Bericht über die
 
-Nebenbeschäftigungen und leitet diesen mit allfälligen Anträgen gemäss Artikel 6 Absatz 1 an die
-Erziehungsdirektion weiter.
-3 Die Erziehungsdirektion genehmigt den Bericht und leitet allfällige Massnahmen ein.
+Nebenbeschäftigungen und leitet diesen an das Amt für Hochschulen zur Kenntnis weiter. [Fassung vom
+12. 3. 2008]
+3 ... [Aufgehoben am 12. 3. 2008]
 
 Art. 8
 3. Stellvertretungsverbot
@@ -164,12 +176,12 @@ Mitarbeiter zu regeln.
 
 Rektor legt die Richtwerte fest.
 Art. 10
-
 Funktionsbezeichnung Professorin oder Professor
 1 Der Schulrat regelt die Voraussetzungen, welche die Mitarbeiterinnen und Mitarbeiter der
 
 Pädagogischen Hochschule erfüllen müssen, um die Funktionsbezeichnung Professorin oder Professor
-führen zu dürfen. Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
+führen zu dürfen. Das Reglement wird der Erziehungsdirektion zur Kenntnis gebracht. [Fassung vom 12. 3.
+2008]
 2 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen, erlischt bei Aufgabe der
 
 Tätigkeit an der Pädagogischen Hochschule.
@@ -218,6 +230,7 @@ Dozenten innerhalb der Bandbreite jeweils auf Beginn eines Semesters angepasst w
 3 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in
 
 der Gesetzgebung über die deutschsprachige Pädagogische Hochschule ist grundsätzlich der
+
 durchschnittliche tatsächliche Beschäftigungsgrad der letzten fünf Jahre.
 4 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie Tage und auf Weiterbildung
 
@@ -227,7 +240,6 @@ Art. 13
 Anforderungen
 Dozentinnen und Dozenten, welche die Voraussetzungen gemäss Artikel 21 Absatz 1 PHG [BSG 436.91]
 nicht erfüllen, können angestellt werden, wenn sie
-
 a
 
 an Stelle einer abgeschlossenen Ausbildung auf Hochschulstufe im zu unterrichtenden
@@ -250,15 +262,36 @@ Pauschalbetrag oder pro Einzellektion entschädigt werden.
 
 didaktischen Anforderungen zwischen 85 und 260 Franken pro Lektion. Sozialzulagen und 13.
 Monatsgehalt werden nicht ausgerichtet.
-Art. 15
+Art. 15 [Fassung vom 12. 3. 2008]
 Gewährung von Funktionszulagen
-1 Dozentinnen und Dozenten, die die Leitung eines Bereichs übernehmen, können von Teilen ihres
+1 Dozentinnen und Dozenten, die als Leiterinnen oder Leiter in Lehre, Forschung und Entwicklung,
 
-Auftrags entlastet werden und erhalten eine jährliche Funktionszulage zwischen 2 000 und 12 000
-Franken.
-2 Der Schulrat regelt den Umfang der Entlastung und die Höhe der Funktionszulage. Das Reglement
+Dienstleistung oder Weiterbildung eingesetzt sind, können von Teilen ihres Auftrags entlastet werden und
+erhalten eine jährliche Funktionszulage zwischen 2 000 und 12 000 Franken.
+2 Der Schulrat regelt den Umfang der Entlastung und die Höhe der Funktionszulage. Das Reglement wird
 
-bedarf der Genehmigung der Erziehungsdirektion und wird der Finanzdirektion zur Kenntnis gebracht.
+der Erziehungsdirektion und der Finanzdirektion zur Kenntnis gebracht.
+Art. 15a [Eingefügt am 12. 3. 2008]
+Finanzielle Abgeltung von Ferien- und Zeitguthaben
+Die Rektorin oder der Rektor kann auf Antrag der zuständigen Institutsleiterin oder des zuständigen
+Institutsleiters die finanzielle Abgeltung von Ferien- und Zeitguthaben im Einzelfall bewilligen, wenn
+a
+
+sie aufgrund von Aufträgen Dritter entstanden sind,
+
+b
+
+sie aus betrieblichen Gründen nicht bezogen werden können,
+
+c
+
+ein Übertrag auf das Langzeitkonto gemäss Artikel 160a der Personalverordnung vom 18. Mai
+2005 (PV [BSG 153.011.1]) nicht zweckmässig oder nicht möglich ist und
+
+d
+
+die Abgeltung aus Drittmitteln finanziert werden kann.
+
 Art. 16
 Beendigung des Dienstverhältnisses
 1 Die Dozentinnen und Dozenten sowie die Ernennungsbehörde können das Dienstverhältnis schriftlich
@@ -269,6 +302,7 @@ und unter Wahrung einer Frist von drei Monaten jeweils auf Ende eines Semesters 
 werden.
 Art. 17
 Zeitpunkt des Rücktritts
+
 1 Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des Semesters zurück, in dem
 
 sie ihr 65. Altersjahr vollenden.
@@ -294,7 +328,6 @@ des Instituts und sorgt dafür, dass die Erfüllung der Aufgaben in Lehre, Forsc
 Administration gewährleistet bleibt.
 Art. 19
 2. Anzahl und Dauer
-
 1 Einer Dozentin oder einem Dozenten können im Verlauf ihrer oder seiner Anstellung an der
 
 Pädagogischen Hochschule insgesamt maximal 18 Monate Urlaub gewährt werden.
@@ -345,6 +378,7 @@ Art. 22
 1 Die Dozentin oder der Dozent hat im Einvernehmen mit der Institutsleiterin oder dem Institutsleiter dafür
 
 zu sorgen, dass die Stellvertretung während des Urlaubs sichergestellt ist.
+
 2 Stellvertretungen sind aus der zehnprozentigen Gehaltskürzung und aus sonstigen Mitteln der
 
 Pädagogischen Hochschule zu finanzieren.
@@ -375,7 +409,6 @@ c
 bei Austritt im zweiten Jahr nach dem Urlaub: 25 Prozent.
 
 2 Die Rückzahlungsverpflichtung gilt nicht bei Tod oder Invalidität der Dozentin oder des Dozenten.
-
 3 Bedeutet die Rückzahlungsverpflichtung für die Dozentin oder den Dozenten eine besondere Härte,
 
 kann die Rektorin oder der Rektor teilweise oder ganz auf die Rückforderung verzichten.
@@ -462,7 +495,6 @@ oder Habilitation.
 3 Sie sind berechtigt, einen Drittel ihrer Arbeitszeit für eigene wissenschaftliche Arbeiten zu verwenden.
 
 Art. 29
-
 2. Hilfsassistentinnen und Hilfsassistenten
 Hilfsassistentinnen und Hilfsassistenten werden gemäss ihren Fähigkeiten und ihrem Ausbildungsstand
 eingesetzt. Die jeweils zuständigen vorgesetzten Stellen bestimmen den Aufgabenbereich.
@@ -522,26 +554,45 @@ eine Entschädigung von 350 Franken pro Praktikumswoche ausgerichtet.
 von 200 bis 300 Franken pro Studierende oder Studierenden pro Praktikumswoche ausgerichtet.
 4 Der Schulrat regelt die Entschädigungen gemäss Absatz 3 für die verschiedenen Praktikumsformen
 
-sowie die Entschädigungen bei teilzeitlicher Betreuung. Das Reglement bedarf der Genehmigung der
-Erziehungsdirektion.
+sowie die Entschädigungen bei teilzeitlicher Betreuung. Das Reglement wird der Erziehungsdirektion zur
+Kenntnis gebracht. [Fassung vom 12. 3. 2008]
 4. Zulassung zu den Grundausbildungen
 4.1 Zulassungsbedingungen
 Art. 34
 Grundsatz
 Wer an der Pädagogischen Hochschule studieren und Prüfungen ablegen will, muss die
 Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
-
-Art. 35
+Art. 35 [Fassung vom 12. 3. 2008]
 Prüfungsfreie Zulassung
 1. Vorschulstufe und Primarstufe sowie Sekundarstufe I
-1 Zum Studium wird zugelassen, wer über eine eidgenössisch anerkannte gymnasiale Maturität oder eine
+1 Zum Studium wird zugelassen, wer über eine der folgenden Vorbildungen verfügt:
 
-als gleichwertig anerkannte Vorbildung oder ein schweizerisch anerkanntes Lehrdiplom, das an einer
-Hochschule erworben wurde, verfügt.
-2 Über die Anerkennung der Gleichwertigkeit der Vorbildung entscheidet die Rektorin oder der Rektor.
-3 Wird eine Vorbildung lediglich teilanerkannt, ist eine Aufnahmeprüfung gemäss Artikel 38 Absatz 2
+a
 
-abzulegen.
+eine eidgenössische oder schweizerisch anerkannte gymnasiale Maturität,
+
+b
+
+eine Berufsmaturität mit bestandener Ergänzungsprüfung gemäss dem Reglement der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 4. März 2004 über die
+Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären
+Hochschulen (Passerellenreglement) [EDK, Sammlung der Rechtsgrundlagen, 4.3.1.3] ,
+
+c
+
+ein schweizerisch anerkanntes Lehrdiplom, das an einer Hochschule erworben wurde, oder
+
+d
+
+einen schweizerisch anerkannten Fachhochschulabschluss.
+
+2 Ausländische Vorbildungsausweise gemäss Absatz 1 werden durch die Rektorin oder den Rektor unter
+
+Berücksichtigung der Gleichwertigkeit mit den entsprechenden schweizerischen Ausweisen gemäss
+Absatz 1 anerkannt oder teilanerkannt. Vorbehalten bleiben direkt anwendbare völkerrechtliche Verträge.
+3 Wird ein ausländischer Vorbildungsausweis lediglich teilanerkannt, ist eine Aufnahmeprüfung gemäss
+
+Artikel 38 Absatz 3 abzulegen. Die Rektorin oder der Rektor bestimmt den Umfang der Aufnahmeprüfung.
 Art. 36
 2. Sekundarstufe II
 1 Zum Studium wird zugelassen, wer mindestens über einen universitären Zwischenabschluss in den auf
@@ -562,22 +613,24 @@ mindestens 60 ECTS-Punkten abgeschlossen worden sein. [Eingefügt am 28. 6. 2006
 5 Über die Anerkennung der Gleichwertigkeit eines Diploms gemäss Absatz 2 entscheidet die Rektorin
 
 oder der Rektor. [Eingefügt am 28. 6. 2006]
-Art. 37
+Art. 37 [Fassung vom 12. 3. 2008]
 3. Schulische Heilpädagogik
 1 Zum Studium wird zugelassen, wer
 
 a
 
-über ein Lehrdiplom für die Vorschulstufe, die Primarstufe, die Sekundarstufe I oder II oder eine
-als gleichwertig anerkannte Vorbildung verfügt und
+über ein schweizerisch anerkanntes Lehrdiplom für die Vorschulstufe, die Primarstufe, die
+Sekundarstufe l oder II verfügt und
 
 b
 
 den Nachweis über mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von
-jährlich mindestens 50 Prozent Beschäftigungsgrad erbringt.
+jährlich mindestens 50 Prozent Beschäftigungsgrad nach Erhalt des Lehrdiploms gemäss
+Buchstaben a erbringt.
 
-2 Über die Anerkennung der Gleichwertigkeit der Vorbildung entscheidet die Rektorin oder der Rektor.
+2 Über die Anerkennung der Gleichwertigkeit ausländischer Vorbildungsausweise gemäss Absatz 1
 
+Buchstabe a entscheidet die Rektorin oder der Rektor.
 Art. 38
 Zulassung mit Aufnahmeprüfung
 1 Zum Studium der Grundausbildungen der Vorschulstufe und Primarstufe sowie der Sekundarstufe I wird
@@ -593,8 +646,8 @@ eine Berufsmaturität,
 
 c
 
-ein Diplom bzw. einen Ausweis einer dreijährigen anerkannten Fachmittelschule oder
-Diplommittelschule,
+ein Diplom bzw. einen Ausweis einer dreijährigen anerkannten Fachmittelschule,
+Diplommittelschule oder Handelsmittelschule, [Fassung vom 12. 3. 2008]
 
 d
 
@@ -602,14 +655,24 @@ einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit 
 mindestens dreijährigen Berufserfahrung im Umfang von jährlich mindestens 50 Prozent
 Beschäftigungsgrad.
 
-2 Zum Studium der Grundausbildungen der Vorschulstufe und Primarstufe sowie der Sekundarstufe I wird
+2 Ausländische Vorbildungsausweise gemäss Absatz 1 werden durch die Rektorin oder den Rektor unter
+
+Berücksichtigung der Gleichwertigkeit mit den entsprechenden schweizerischen Ausweisen gemäss
+Absatz 1 anerkannt oder teilanerkannt. Vorbehalten bleiben direkt anwendbare völkerrechtliche Verträge.
+[Fassung vom 12. 3. 2008]
+3 Zum Studium der Grundausbildungen der Vorschulstufe und Primarstufe sowie der Sekundarstufe I wird
 
 zugelassen, wer über eine teilanerkannte Vorbildung gemäss Artikel 35 verfügt und eine Aufnahmeprüfung
-in den nicht anerkannten Teilen der Vorbildung bestanden hat.
-3 Die Aufnahmeprüfung dient der Feststellung der Allgemeinbildung auf gymnasialem Maturitätsniveau.
-4 Der Schulrat regelt die Einzelheiten über die Aufnahmeprüfung, insbesondere die zu prüfenden Fächer.
+in den nicht anerkannten Teilen der Vorbildung bestanden hat. [Die Absätze 3 bis 5 entsprechen den
+bisherigen Absätzen 2 bis 4.]
+4 Die Aufnahmeprüfung dient der Feststellung der Allgemeinbildung auf gymnasialem Maturitätsniveau.
 
-Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
+[Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4.]
+5 Der Schulrat regelt die Einzelheiten über die Aufnahmeprüfung, insbesondere die zu prüfenden Fächer.
+
+Das Reglement bedarf der Genehmigung der Erziehungsdirektion. [Die Absätze 3 bis 5 entsprechen den
+bisherigen Absätzen 2 bis 4.]
+
 4.2 Zulassungsbeschränkungen
 Art. 39
 Grundsatz
@@ -626,6 +689,7 @@ eine Eignungsabklärung absolvieren müssen.
 Art. 40
 Eignungsabklärung
 Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, welches Inhalt und Verfahren der
+
 Eignungsabklärung regelt. Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
 5. Entschädigung der Mitglieder des Schulrats
 Art. 41
@@ -679,7 +743,6 @@ einer Studentin oder einem Studenten.
 
 Art. 44
 Beschlussfähigkeit und Beschlussfassung
-
 1 Die Rekurskommission ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
 2 Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 3 Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
@@ -736,7 +799,6 @@ Grundausbildungen
 angerechnet.
 Art. 50
 2. Studiengebühr
-
 Die Studiengebühr beträgt 600 Franken pro Semester.
 Art. 51
 3. Prüfungsgebühren
@@ -750,9 +812,12 @@ ihm die bezahlte Prüfungsgebühr zurückzuerstatten. Die Frist zum rechtzeitige
 wird in den Studienreglementen festgesetzt.
 4 Die erhobenen Prüfungsgebühren gelten nicht als Drittmittel.
 
-Art. 52
+Art. 52 [Fassung vom 12. 3. 2008]
 Vorbereitungskurs für Grundausbildungen
-Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 600 Franken pro Semester.
+1 Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
+
+2 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 600 Franken pro Semester.
+
 Art. 53
 Aufnahmeprüfung
 Die Gebühr für die Aufnahmeprüfung beträgt 200 Franken.
@@ -782,14 +847,24 @@ bezeichneten sozialen, kulturellen und sportlichen Einrichtungen.
 2 Die Studierenden entrichten pro Semester eine Abgabe von 24 Franken für die im Statut bezeichneten
 
 sozialen, kulturellen und sportlichen Einrichtungen.
+Art. 58a [Eingefügt am 12. 3. 2008]
+Beurlaubungsgebühr
+1 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
+2 Beurlaubte Studierende, die der Vereinigung der Studierenden der Pädagogischen Hochschule
+
+angehören, bezahlen zudem die Gebühr gemäss Artikel 33 Absatz 3 PHG.
 Art. 59
 Gebührenbefreiung
 Studierende, die an einer anderen Hochschule immatrikuliert sind und auf Grund einer Vereinbarung
 gleichzeitig an der Pädagogischen Hochschule studieren, sind von der Anmelde- und
 Immatrikulationsgebühr, der Studiengebühr sowie der Abgabe für soziale und kulturelle Einrichtungen
-
 befreit.
+8.3 Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
+Art. 59a [Eingefügt am 12. 3. 2008]
+Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein
+Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 9. Übergangs- und Schlussbestimmungen
+
 Art. 60
 Anforderungsprofil der Dozentinnen und Dozenten
 Die bisher an den Instituten für Lehrerinnen- und Lehrerbildung, an der Abteilung für das Höhere Lehramt
@@ -837,8 +912,8 @@ Kandidatinnen und Kandidaten des Höheren Lehramtes (VHL) (BSG 430.214.11),
 Handelslehrerinnen und Handelslehrern (magister rerum politicarum) (BSG 430.215.1).
 Art. 65
 Aufhebung von Regierungsratsbeschlüssen
-
 Folgende Regierungsratsbeschlüsse werden aufgehoben:
+
 1. Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität; Abteilung für das Höhere
 Lehramt, Vergütungen für Lehrpraktika,
 2. Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der
@@ -873,3 +948,11 @@ BAG 05–34, in Kraft 1. 9. 2005
 Änderungen
 28.6.2006 V
 BAG 06–77, in Kraft am 1. 9. 2006
+12.3.2008 V
+BAG 08–37, in Kraft am 1. 6. 2008
+Übergangsbestimmungen
+1. Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von
+Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht wurden, entscheidet das Amt
+für Hochschulen.
+2. Zeitguthaben, die vordem 1. Juni 2008 entstanden sind, können gemäss Artikel 15a finanziell
+abgegolten werden.
