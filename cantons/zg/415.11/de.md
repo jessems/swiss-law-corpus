@@ -3,314 +3,348 @@ jurisdiction: "ZG"
 number: "415.11"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/107003/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/107019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20294"
 format: "pdf"
 ---
 
+Kanton Zug
+
 415.11
 
-Aufnahmereglement
-der Pädagogischen Hochschule Zentralschweiz
+Aufnahmereglement der Pädagogischen Hochschule
+Zentralschweiz
 (PHZ-Aufnahmereglement)
-vom 13. September 20021)
+Vom 16. Mai 2008 (Stand 1. Juni 2008)
+
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Artikel 10 des Konkordats über die Pädagogische Hochschule
 Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 sowie auf das
 Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom
 13. September 2002,
 beschliesst:
-I. Allgemeine Bestimmungen
+
+1. Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Dieses Reglement regelt Verfahren, Kriterien und Zuständigkeiten für
-die Aufnahme von Bewerberinnen und Bewerbern in die Grundausbildungen
-an der Pädagogischen Hochschule Zentralschweiz.
+Dieses Reglement regelt das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in die Grundausbildungen an der Pädagogischen Hochschule Zentralschweiz.
 2
 Ein Aufnahmeentscheid berechtigt grundsätzlich zum Studium an allen
 Teilschulen der PHZ.
-Art. 22)
+Art. 2
 Aufnahmekommission
 1
-Die Direktionskonferenz setzt eine Aufnahmekommission ein, die sich
-aus Dozierenden der Teilschulen der PHZ und einer angemessenen Vertretung
+Die Direktionskonferenz setzt eine Aufnahmekommission ein, die sich aus
+Dozierenden der Teilschulen der PHZ und einer angemessenen Vertretung
 der Abgeberschulen zusammensetzt.
-1)
-2)
-
-GS 27, 529
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-
-1
-2. A. – 1. 1. 2008 – 3
-
-415.11
+2
 Die Aufnahmekommission
 a) ist zuständig für die gemeinsame Planung und Durchführung des Aufnahmeverfahrens an allen Teilschulen der PHZ,
-b) steht der Direktion PHZ in Fragen der Aufnahmepraxis beratend zur Verfügung und
-c) kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen.
+b) steht der Direktion PHZ in Fragen der Aufnahmepraxis beratend zur
+Seite und
+
+GS 29, 781
+
+1
+
+415.11
+c)
+
+kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen.
 3
 Die Direktionskonferenz regelt die Organisation und die Zusammensetzung der Aufnahmekommission in einem Geschäftsreglement.
-2
-
-Art. 31)
+Art. 3
 Termine und Fristen
+1
 Die Direktion legt die Termine für die Anmeldung zum Studium, für die
 Anmeldung zur Eintrittsprüfung sowie für die Durchführung der Eintrittsprüfung fest und publiziert sie in allen Konkordatskantonen.
 Art. 4
 Information der Öffentlichkeit
 1
-Die Direktion koordiniert die Information der Öffentlichkeit über die
-Aufnahmebedingungen und das Aufnahmeverfahren.
+Die Direktion ist verantwortlich für die Information der Öffentlichkeit
+über die Aufnahmevoraussetzungen und das Aufnahmeverfahren.
 2
-Sie sorgt für regelmässige Information der Absolventinnen und Absolventen der Abgeberschulen.
-3
-Jährlich werden mindestens drei Informationsveranstaltungen zum
-Aufnahmeverfahren zur PHZ durchgeführt. Die Informationsveranstaltungen
-werden im Einzugsgebiet der PHZ dezentral durchgeführt und entsprechend
-öffentlich angekündigt.
+Sie sorgt für eine angemessene Information der Abgeberschulen.
 Art. 5
 Anmeldung
 1
-Die Anmeldung zum Studium an der PHZ ist an die Direktion zu richten.1)
+Die Anmeldung zum PHZ-Studium ist an die Direktion zu richten.
 2
 Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular. Beizulegen sind:
-– ein Lebenslauf mit vollständiger Darstellung des bisherigen Bildungsgangs und der beruflichen Tätigkeiten;
-– ein Dossier mit den Nachweisen über erworbene Qualifikationen.
+a) ein Lebenslauf mit vollständiger Darstellung des bisherigen Bildungsgangs und der beruflichen Tätigkeiten und
+b) ein Dossier mit den Nachweisen über erworbene Qualifikationen.
 3
 In begründeten Fällen kann ein ärztliches Zeugnis angefordert werden.
-1)
+Art. 6
+Aufnahme mit Karenzfrist
+1
+Wer an einer anderen Pädagogischen Hochschule oder vergleichbaren
+Lehrerbildungsinstitution infolge Nichtbestehens von Prüfungen endgültig
+vom Weiterstudium ausgeschlossen worden ist, wird erst nach einer zweijährigen Karenzfrist zu einem PHZ-Studium zugelassen.
+Art. 7
+Aufnahmeentscheid
+1
+Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine
+Grundausbildung an der PHZ. Die Aufnahmekommission kann der Direktion PHZ bezüglich konkreter Aufnahmen Anträge stellen.
 
 2
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
 
 415.11
-Art. 61)
-Aufnahmevoraussetzungen
-Studiengang Kindergarten/Unterstufe und Primarstufe
-1
-Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/
-Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, ein von
-der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine
-anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
-2
-Kandidatinnen und Kandidaten, die über
-– einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger
-Berufserfahrung,
-– ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
-– ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
-– eine anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales,
-Kommunikation und Information (Angewandte Linguistik), Gestaltung
-und Kunst, Musik und Theater oder Angewandte Psychologie mit mindestens dreijähriger Berufserfahrung oder
-– einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
-werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für
-die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 7 bis 11 mit einer Eintrittsprüfung als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
+2. Aufnahmevoraussetzungen
+Art. 8
 
-Art. 6bis 1)
+Aufnahmevoraussetzungen Studiengang
+Kindergarten/Unterstufe und Primarstufe
+1
+Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, unter Vorbehalt von Absatz 2 ein von der EDK anerkanntes Lehrdiplom, den Abschluss
+einer Fachhochschule, eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
+2
+Bewerberinnen und Bewerber, die über
+a) eine anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie
+oder
+b) ein Diplom einer dreijährigen anerkannten Diplommittelschule
+(DMS),
+c) einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+d) ein Diplom einer anerkannten Handelsmittelschule mit mindestens
+dreijähriger Berufserfahrung,
+e) ein EDK-anerkanntes Lehrdiplom für den Kindergarten oder ein
+EDK-anerkanntes Fachlehrdiplom,
+f)
+einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
+werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für
+die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes
+Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als
+Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
+Art. 9
 Aufnahmevoraussetzungen Studiengang Sekundarstufe I
 1
 Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I
-setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom für
-die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte
-Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
+setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom
+für die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
 2
-Kandidatinnen und Kandidaten, die über
-– eine Fachmaturität,
-– einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger
-Berufserfahrung,
-1)
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-
+Bewerberinnen und Bewerber, die über
+a) eine Fachmaturität,
 3
-2. A. – 1. 1. 2008 – 3
 
 415.11
-– eine Berufsmaturität oder
-– einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
+b)
+
+einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+c) eine Berufsmaturität,
+d) ein EDK-anerkanntes Lehrdiplom für den Kindergarten, ein EDK anerkanntes Fachlehrdiplom oder
+e) einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen,
-wenn sie ein erweitertes Aufnahmeverfahren gemäss Art. 7 bis 11 bestehen
+wenn sie ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 bestehen
 und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau
-mittels einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung entsprechen demjenigen der
+mittels einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung entsprechen dem jenigen der
 Passerelle von der Berufsmaturität an die universitären Hochschulen.
+Art. 10
 
-Art. 6ter 1)
-Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik
+Aufnahmevoraussetzungen Studiengang Schulische
+Heilpädagogik
 1
-Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt ein anerkanntes Diplom (Bachelor- beziehungsweise MasterAbschluss) für den Unterricht an Regelklassen der Vor- oder Volksschulstufe
-voraus.
-2
-Inhaberinnen und Inhaber eines Bachelor-Diploms in einem verwandten
-Studienbereich können zur Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik zugelassen werden. Diese Personen müssen vor Studienbeginn
-oder während des Studiums ergänzend theoretische und/oder praktische
-Zusatzleistungen erbringen, welche für den Unterricht an Regelklassen befähigen.
-Art. 6quater 1)
-Aufnahme mit Karenzfrist
-Wer an einer anderen Pädagogischen Hochschule oder vergleichbaren
-Lehrerbildungsinstitution infolge Nichtbestehens von Prüfungen endgültig
-vom Weiterstudium ausgeschlossen wurde, wird erst nach einer zweijährigen
-Karenzfrist zum Studium an die PHZ zugelassen.
-
-Art. 6quinquies 1)
-Aufnahmeentscheid
-Die Direktorin oder der Direktor entscheidet über die Aufnahme in eine
-Grundausbildung an der PHZ. Die Aufnahmekommission kann bezüglich
-konkreter Aufnahmen Anträge stellen.
-
-1)
-
+Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer
+Heilpädagogik setzt voraus:
+a) ein anerkanntes Diplom für den Unterricht an Regelklassen der Voroder Volksschulstufe,
+b) mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang
+von jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Vor- oder Volksschulstufe,
+c) im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes
+Anstellungsverhältnis im heilpädagogischen Bereich und
+d) das erfolgreiche Durchlaufen eines von der Leiterin oder dem Leiter
+des Studiengangs durchgeführten Aufnahmeverfahrens, insbesondere
+bestehend aus einem Bewerbungsschreiben gemäss den Vorgaben der
+Studiengangleitung und einem Aufnahmegespräch.
+Art. 11
+Arbeits- und Berufserfahrung
+1
+Die Arbeits- und Berufserfahrung gemäss Art. 8 Absatz 2 und 9 Absatz 2
+wird auf der Basis einer Vollzeitanstellung berechnet. Ausgewiesene kontinuierliche Familienarbeit wird zur Hälfte angerechnet.
+Art. 12
+Ausländische Vorbildung
+1
+Die Bewertung von ausländischen Vorbildungen im Hinblick auf die Aufnahme in einen Studiengang der PHZ richtet sich nach den Empfehlungen
+der Rektorenkonferenz der Schweizer Universitäten.
 4
 
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-
 415.11
-II. Erweitertes Aufnahmeverfahren
-Art. 7
-Ablauf des Aufnahmeverfahrens
-Das Aufnahmeverfahren umfasst:
-– ein Beratungs- und Zuweisungsgespräch zur Abklärung der Vorleistungen
-und der Massnahmen zur Ergänzung der Allgemeinbildung,
-– den Besuch der im Zuweisungsentscheid festgelegten Vorbereitungsmodule bzw. -kurse,
-– eine Eintrittsprüfung.
-Art. 8
+Art. 13
+Sprachnachweis
+1
+Von Bewerberinnen und Bewerbern, deren Muttersprache nicht Deutsch ist
+und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht
+an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird
+im Rahmen des Aufnahmeverfahrens ein Nachweis der Sprachkompetenz in
+Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des Europäischen Sprachenportfolios, verlangt.
+
+3. Erweitertes Aufnahmeverfahren
+Art. 14
+Ablauf und Inhalte
+1
+Das erweiterte Aufnahmeverfahren beinhaltet
+a) ein Beratungs- und Zuweisungsgespräch zur Abklärung der Vorleistungen und der Massnahmen zur Ergänzung der Allgemeinbildung,
+b) die Festlegung der Fachbereiche, in welchen eine Ergänzung der Allgemeinbildung im Hinblick auf das Niveau des gewählten Studiengangs erforderlich ist,
+c) den Besuch der festgelegten Module im Rahmen des Vorbereitungskurses und
+d) das erfolgreiche Absolvieren einer Eintrittsprüfung.
+Art. 15
 Beratungs- und Zuweisungsgespräch
 1
-Mit allen Bewerberinnen und Bewerbern ohne gymnasiale Maturität
-oder Fachmaturität für das Berufsfeld Pädagogik wird ein Beratungs- und
-Zuweisungsgespräch durchgeführt.1)
+Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberinnen und Bewerber an Hand der Anmeldeunterlagen und unter Berücksichtigung des Stufenentscheids besprochen sowie
+Massnahmen zur Ergänzung der Allgemeinbildung geklärt.
 2
-Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberinnen und Bewerber an Hand der Anmeldeunterlagen und unter Berücksichtigung des vorläufigen Stufenentscheids besprochen sowie Massnahmen zur Ergänzung der Allgemeinbildung geklärt.
+Aufgrund des Gesprächs wird den Bewerberinnen und Bewerbern ein Zuweisungsentscheid ausgestellt, der festhält,
+a) in welchen Fachbereichen die aufgrund der Vorbildung ausgewiesenen
+Kompetenzen für die Aufnahme anerkannt werden,
+b) in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und
+c) welcher Vorbereitungskurs zu besuchen ist.
 3
-Aufgrund dieses Gesprächs wird den Bewerberinnen und Bewerbern ein
-Zuweisungsentscheid ausgestellt. Im Zuweisungsentscheid wird festgehalten,
-– in welchen Fachbereichen die aufgrund der Vorbildung ausgewiesenen
-Kompetenzen für die Aufnahme anerkannt werden;
-– in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist;
-– in welcher Form die Vorbereitung auf die Eintrittsprüfung geschehen soll.
-4
-Die Direktion erlässt unter Einbezug der Teilschulen und der Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in
-einzelnen Fachbereichen.1)
-Art. 91)
+Der Direktor/die Direktorin erlässt unter Einbezug der Teilschulen und der
+Abgeberschulen verbindliche Richtlinien über die Anerkennung der Vorleistungen in einzelnen Fachbereichen.
+Art. 16
 Vorbereitungskurse
-Die Direktion sorgt für die Durchführung von Vorbereitungskursen. Sie
-arbeitet dabei nach Bedarf mit geeigneten Schulen zusammen.
-
-1)
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-
+1
+Der Vorbereitungskurs dient der Vorbereitung auf die Eintrittsprüfung.
 5
-2. A. – 1. 1. 2008 – 3
 
 415.11
-Art. 10
-Eintrittsprüfung1)
-1
-Voraussetzungen für die Zulassung zur Eintrittsprüfung sind1)
-a) der Besuch der gemäss Artikel 7 festgelegten Vorbereitungskurse und
-b) das Ablegen der in den Vorbereitungskursen verlangten Leistungsnachweise.
 2
-Die Eintrittsprüfung beinhaltet verpflichtend für alle Bewerberinnen und
-Bewerber die Überprüfung der Kenntnisse in den Fachbereichen Deutsch und
-Mathematik.
+
+Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs verlangten Leistungsnachweise ist in denjenigen Fachbereichen, in denen eine
+Eintrittsprüfung absolviert werden muss, zwingend.
 3
-Sie beinhaltet unter Berücksichtigung der ausgewiesenen Vorleistungen
-eine Überprüfung der Kenntnisse
-– in einer Fremdsprache: Französisch oder Englisch;
-– in den Fachbereichen Naturwissenschaften und Gesellschaftswissenschaften;
-– in zwei Bereichen aus den Fachbereichen Gestaltung, Musik, Bewegung
-und Sport.
+Der Direktor/die Direktorin ist verantwortlich für die Durchführung der
+Vorbereitungskurse.
 4
-Überprüft wird, ob der Stand der Allgemeinbildung den Voraussetzungen für eine erfolgreiche Absolvierung der angestrebten Diplomausbildung
-entspricht.
+Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen
+wird, gilt als nicht besucht und kann wiederholt werden. Wird ein Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden und kann nicht mehr wiederholt werden. Bei wichtigen Gründen (z. B.
+Mutterschaft oder Krankheit) kann die Direktorin oder der Direktor Ausnahmen bewilligen. Die Kursgebühr wird in keinem Fall zurückerstattet.
 5
-Die Eintrittsprüfung ist in allen Fachbereichen, die im Zuweisungsentscheid festgehalten sind, in demselben Jahr durchzuführen. Vorbehalten
-bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
-Art. 11
-Bestehen des Aufnahmeverfahrens und der Eintrittsprüfung1)
+Ein nicht bestandener Vorbereitungskurs kann nicht wiederholt werden.
+Art. 17
+Eintrittsprüfung
 1
-Das Aufnahmeverfahren gilt als bestanden, wenn die im Zuweisungsentscheid festgelegten Vorbereitungsmodule oder –kurse besucht und die Eintrittsprüfung mit mindestens genügenden Ergebnissen absolviert wurde. Das
-Aufnahmeverfahren als Ganzes kann nicht wiederholt werden.1)
+Im Rahmen der Eintrittsprüfung wird überprüft, ob der Stand der Allgemeinbildung den in den Artikeln 8 Absatz 2 und 9 Absatz 2 statuierten Voraussetzungen entspricht.
 2
-Wer von den obligatorischen Fächern (Deutsch, Mathematik, Fremdsprache und ein naturwissenschaftliches Fach) maximal zwei Fächer beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht bestanden hat,
-kann die Eintrittsprüfung wiederholen. Die Wiederholung muss spätestens im
-darauf folgenden Jahr absolviert werden. Eine zweite Wiederholung ist nicht
-möglich.1)
+Voraussetzungen für die Zulassung zur Eintrittsprüfung sind
+a) der Besuch der notwendigen Module im Vorbereitungskurs und
+b) das Ablegen der verlangten Leistungsnachweise.
 3
-Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens
-vier Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein
-Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin
-1)
+Die Eintrittsprüfung umfasst
+a) in jedem Fall: die Überprüfung der Kenntnisse in den Fachbereichen
+Deutsch und Mathematik und
+b) abhängig von den nach Artikel 15 anerkannten Vorleistungen die
+Überprüfung der Kenntnisse
+ba) in einer Fremdsprache: Französisch oder Englisch,
+bb) in zwei Fächern aus dem Fachbereich Naturwissenschaften
+bc) in zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften sowie
+bd) in zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung und Sport.
+4
+Die Eintrittsprüfung ist innerhalb eines Jahres zu absolvieren. Vorbehalten
+bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
+Art. 18
+Bestehen des erweiterten Aufnahmeverfahrens
+1
+Das erweiterte Aufnahmeverfahren ist bestanden, wenn die Eintrittsprüfung mit mindestens genügenden Ergebnissen absolviert wurde.
 
 6
 
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-
 415.11
-fern, gilt die ganze Prüfung als nicht bestanden. Wird die Abmeldung mit
-einer Krankheit begründet, ist ein Arztzeugnis vorzulegen.
-4
-Wer das Aufnahmeverfahren einer anderen Pädagogischen Hochschule
-nicht bestanden hat, wird nicht an die PHZ aufgenommen.
+2
 
-III. Immatrikulation1)
-Art. 12 …2)
-Art. 13
+Die Eintrittsprüfung kann wiederholen, wer in den Fächern gemäss Artikel 17 Absatz 3 litera a sowie literae ba und bb maximal zwei Fächer beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht bestanden
+hat. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert
+werden. Eine zweite Wiederholung ist nicht möglich.
+3
+Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens vier
+Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin fern,
+gilt die ganze Prüfung als nicht bestanden. Wird die Abmeldung mit einer
+Krankheit begründet, ist ein Arztzeugnis vorzulegen.
+
+4. Immatrikulation
+Art. 19
 Immatrikulation an einer Teilschule
 1
-Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation
-an allen Teilschulen der PHZ.
+Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation an
+allen Teilschulen der PHZ.
 2
-Mit der Anmeldung zum Studium an der PHZ geben die Studierenden
-an, an welcher Teilschule sie sich immatrikulieren wollen.
+Mit der Anmeldung zum Studium an der PHZ geben die Studierenden an,
+an welcher Teilschule sie sich immatrikulieren wollen.
 3
-Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die Direktion auf Antrag der betroffenen
-Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
-– Alle neu eintretenden Studierenden der betroffenen Teilschule werden
+Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die Direktorin oder der Direktor auf Antrag
+der betroffenen Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
+a) Alle neu eintretenden Studierenden der betroffenen Teilschule werden
 über die Notwendigkeit einer Umteilung informiert und zu einem freiwilligen Wechsel aufgefordert.
-– Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule zugeteilt, für die eine Umverteilung verkehrstechnisch zumutbar
-ist.
-IV. Rechtsmittel
-Art. 14
+b) Melden sich nicht genügend Freiwillige, werden jene einer andern
+Teilschule zugeteilt, für die eine Umverteilung verkehrstechnisch zumutbar ist.
+
+5. Rechtsmittel
+Art. 20
 Rechtsmittel
 1
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
-den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons
-Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons
-Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
-2
-Die Beschwerdefrist beträgt 20 Tage.
-1)
-2)
-
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
-Aufgehoben durch Änderung vom 4. Juli 2007.
-
+den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des
+Kantons Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des
+Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
+werden.
 7
-2. A. – 1. 1. 2008 – 3
 
 415.11
-Art. 14bis 1)
-Übergangsregelung
-1
-Bewerberinnen und Bewerber, die sich zum Zeitpunkt des In-KraftTretens der Änderung vom 3. Juli 2006 bereits in einer Fachmittelschulausbildung mit dem Ziel Fachmaturität für das Berufsfeld Pädagogik befanden,
-werden auch dann zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe gemäss Art. 6 Absatz 1 zugelassen, wenn die
-Fachmaturität für das Berufsfeld Pädagogik aus organisatorischen Gründen
-nicht durchgeführt wird.
 2
-Personen, die über ein von der Schweizerischen Erziehungsdirektorenkonferenz (EDK) anerkanntes altrechtliches Lehrdiplom verfügen, werden
-bis und mit Studienbeginn Herbst 2015 zum Studium in Schulischer Heilpädagogik zugelassen.
 
-V. Schlussbestimmungen
-Art. 15
+Die Beschwerdefrist beträgt 20 Tage.
+
+6. Schlussbestimmungen
+Art. 21
 Inkrafttreten
-Dieses Reglement tritt auf den 1. Januar 2003 in Kraft. Es ist zu veröffentlichen.
+1
+Dieses Reglement tritt auf den 1. Juni 2008 in Kraft. Es ist zu veröffentlichen.
+2
+Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der
+Pädagogischen Hochschule Zentralschweiz vom 13. September 20021) aufgehoben.
 
 1)
 
 8
 
-Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 303); in Kraft am 1. Aug. 2007.
+GS 27, 529
+
+415.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.05.2008
+
+Inkrafttreten
+01.06.2008
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 781
+
+9
+
+415.11
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+10
+
+Beschluss
+16.05.2008
+
+Inkrafttreten
+01.06.2008
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 781
