@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/129466/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/129472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -32,137 +32,55 @@ Registerführung
 In das Einwohnerregister sind einzutragen:
 a
 
-die Personalien gemäss Heimatschein oder Heimatausweis, die AHV-Nummer, der Beruf, die
-Konfession (Zugehörigkeit zu einer Landeskirche oder öffentlich-rechtlich anerkannten
-Religionsgemeinschaft), die genaue Adresse, die Daten des Zuzugs und der Anmeldung, der
-bisherige Wohnort, die Art der eingelegten Ausweisschrift und des ausgestellten Ausweises;
+die Angaben gemäss Artikel 6 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung
+der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz,
+RHG [SR 431.02]), [Fassung vom 12. 3. 2008]
 
 b
 
-die Personalien der unmündigen Kinder, deren Eltern miteinander verheiratet sind, gemäss
-Familienausweis oder Familienbüchlein der Eltern; [Fassung vom 27. 10. 2004]
+die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung, die physische
+Wohnungsnummer, die Korrespondenzsprache, das Datum der Anmeldung, die Art der
+eingelegten Ausweisschrift und des ausgestellten Ausweises; [Fassung vom 12. 3. 2008]
 
 c
 
-von Personen, die unter Vormundschaft, Beiratschaft oder Beistandschaft stehen, Daten und
-Gründe der Massnahmen und ihrer allfälligen Aufhebung, die zuständige Behörde, Name und
-Adresse des Vormundes, Beirates oder Beistandes;
+die Personalien der unmündigen Kinder, deren Eltern miteinander verheiratet sind, gemäss
+Familienausweis oder Familienbüchlein der Eltern; [Die Buchstaben c bis e entsprechen den
+bisherigen Buchstaben b bis d]
 
 d
 
+von Personen, die unter Vormundschaft, Beiratschaft oder Beistandschaft stehen, Daten und
+Gründe der Massnahmen und ihrer allfälligen Aufhebung, die zuständige Behörde, Name und
+Adresse des Vormundes, Beirates oder Beistandes; [Die Buchstaben c bis e entsprechen den
+bisherigen Buchstaben b bis d]
+
+e
+
 beim Wegzug das Datum der Abmeldung und der Schriftenherausgabe sowie der neue Wohnort.
+[Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d]
 
-Art. 2a [Eingefügt am 27. 10. 1999]
-Haushalts- und Wohnungsnummern
-1 Die Gemeinden können den im Einwohnerregister erfassten Personen die ihnen entsprechende
-
-Haushalts- oder Wohnungsnummer gemäss dem eidgenössischen Gebäude- und Wohnungsregister
-zuordnen.
-2 Diese Daten und ihre Verknüpfungen mit anderen Daten dürfen ausschliesslich zu statistischen
-
-Zwecken verwendet werden.
-3 Die Überprüfung der unter einer bestimmten Haushalts- oder Wohnungsnummer registrierten Personen
-
-ist ausschliesslich zur Bereinigung des Registers zulässig. Die Anordnung anderer Massnahmen oder die
-Meldungen an andere Amtsstellen aufgrund dieser Überprüfung ist unzulässig.
+Art. 2a
+... [Aufgehoben am 12. 3. 2008]
 Art. 3
 Amtliche Meldungen
-1 Die Einwohnerkontrolle meldet Wegzüge dem neuen Wohnort.
+1 Die Einwohnerkontrolle teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister
+
+eingetragen sind, dem Amt für Geoinformation der Bau-, Verkehrs- und Energiedirektion mit. [Fassung vom
+12. 3. 2008]
 2 Sobald die Einwohnerkontrolle Kenntnis von einem Todesfall erhält, erstattet sie dem Siegelungsorgan
 
 unverzüglich davon Meldung und überlässt ihm eine Kopie der amtlichen Todesmitteilung des
 Zivilstandsamts, das den Todesfall beurkundet hat. [Fassung vom 27. 10. 2004]
 3 Der Gerichtsschreiber meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen.
 
-Art. 3a [Eingefügt am 16. 12. 1998]
-Elektronische Abrufverfahren der Kantonspolizei
-1 Die Gemeinden können der Kantonspolizei zur Erfüllung derer Aufgaben gemäss Artikel 1 Absatz 1
+Art. 3a
 
-Buchstaben a bis e des Polizeigesetzes [BSG 551.1] das Recht einräumen, durch die zuständigen Stellen
-der Kantonspolizei mit einem elektronischen Abrufverfahren im erforderlichen Umfang auf Daten der
-Einwohnerkontrolle zuzugreifen.
-2 Der Zugriff kann auf folgende Daten eingeräumt werden:
-
-a
-
-Name,
-
-b
-
-Vorname,
-
-c
-
-Geschlecht,
-
-d
-
-Beruf,
-
-e
-
-Adresse,
-
-f
-
-Zivilstand,
-
-g
-
-Sprache,
-
-h
-
-Staatsanagehörigkeit,
-
-i
-
-Heimat- beziehungsweise Geburtsort,
-
-k
-
-Zeit und Ort des Zu- und Wegzuges,
-
-l
-
-Geburtsdatum,
-
-m zivilrechtliche Handlungsfähigkeit,
-n
-
-Name und Adresse der Eltern, des Ehegatten und der Kinder, und
-
-o
-
-Name des Arbeitgebers oder der Arbeitgeberin.
-
-3 Folgende Suchkriterien sind zulässig:
-
-a
-
-Name,
-
-b
-
-Vorname,
-
-c
-
-Geburtsdatum und
-
-d
-
-Strasse mit Hausnummer.
-
-4 Für die Massnahmen der Datensicherheit gilt sinngemäss die Weisung SO2 des Bundesamts für
-
-Informatik.
-5 Die Gemeinde regelt das Nähere durch Vertrag.
-
-Art. 4
+... [Aufgehoben am 12. 3. 2008]
+Art. 4 [Fassung vom 12. 3. 2008]
 Formulare
-Die Gemeinden können unter Berücksichtigung von Artikel 2 die Formulare für die Register und die
-Ausweise nach eigenem Ermessen gestalten oder amtliche Formulare von der Staatskanzlei beziehen.
+Die Gemeinden können die Formulare für die Ausweise nach eigenem Ermessen gestalten oder amtliche
+Formulare von der Staatskanzlei beziehen.
 Art. 5 [Fassung vom 27. 10. 2004]
 Erfassung der Personalien
 1 Jede im Kanton Bern wohnhafte Person, welche das Schweizer Bürgerrecht besitzt, hat spätestens nach
@@ -179,7 +97,6 @@ Eltern leben, hinterlegen einen Heimatschein.
 4 Die Identität einer Person, die ihren Heimatschein vorweist, ist von Amtes wegen zu überprüfen. Die
 
 missbräuchliche Verwendung eines Heimatscheins ist wegen Falschbeurkundung strafbar.
-
 Art. 5a [Eingefügt am 27. 10. 2004]
 Änderungen im Stand, Namen und Bürgerrecht
 1 Tritt eine Änderung im Stand, Namen oder Bürgerrecht ein, haben sowohl mündige als auch unmündige
@@ -192,16 +109,17 @@ Tod oder Wegzug
 1 Der Heimatschein einer verstorbenen Person ist zu vernichten oder wenn nötig unbrauchbar zu machen.
 
 Er kann auf Wunsch einer Drittperson ausgehändigt werden.
-2 Bei Wegzug in eine andere Gemeinde ist der Heimatschein der betroffenen Person mitzugeben.
+2 Bei Wegzug in eine andere Gemeinde ist der Heimatschein der betroffenen Person herauszugeben.
 
-Verlässt eine Person die Gemeinde ohne Abmeldung mit unbekanntem Ziel, ist der Heimatschein bis auf
-weiteres aufzubewahren. Ist nicht mehr damit zu rechnen, dass der Heimatschein abgeholt wird oder
-nachgesandt werden kann, darf er vernichtet werden. Die Herausgabe oder Vernichtung des
-Heimatscheins ist im Einwohnerregister anzumerken.
-3 Bei Wegzug ins Ausland ist der Heimatschein der betroffenen Person zur Aufbewahrung mitzugeben. Er
+[Fassung vom 12. 3. 2008]
+3 Bei Wegzug ins Ausland ist der Heimatschein der betroffenen Person zur Aufbewahrung
 
-kann für die Anmeldung bei einer schweizerischen konsularischen oder diplomatischen Vertretung im
-Ausland verwendet werden.
+herauszugeben. Er kann für die Anmeldung bei einer schweizerischen konsularischen oder diplomatischen
+Vertretung im Ausland verwendet werden. [Fassung vom 12. 3. 2008]
+4 Verlässt eine Person die Gemeinde ohne Abmeldung mit unbekanntem Ziel, darf der Heimatschein zehn
+
+Jahre nach der Abreise vernichtet werden. Die Herausgabe oder Vernichtung des Heimatscheins ist im
+Einwohnerregister anzumerken. [Fassung vom 12. 3. 2008]
 Art. 6
 Personen in Ausbildung
 Schüler, Kursbesucher, Volontäre, Lehrlinge, Studenten, die sich ausserhalb des Ortes ihrer
@@ -235,45 +153,69 @@ Art. 11
 Verhältnis zu andern Wohnsitzen
 Der zivilrechtliche, der Stimmrechts-, Steuer-und Unterstützungswohnsitz bestimmen sich grundsätzlich
 unabhängig von der Art der polizeilichen Anmeldung.
-
-Art. 12 [Absatz 1 Fassung vom 26. 4. 1995]
+Art. 12
 Gebühren
 1 Die Gemeinden erheben für die im Zusammenhang mit Niederlassung und Aufenthalt vorzunehmenden
 
-Verrichtungen folgende Gebühren:
+Verrichtungen folgende Gebühren: [Absatz 1 Fassung vom 12. 3. 2008]
+CHF
 1.
+
+Niederlassungsausweis
+
+14.–
+
 2.
 
+Erneuerung des
+14.–
+Niederlassungsausweises bei
+Zivilstands- oder
+Bürgerrechtsänderungen und
+Ersatz des Ausweises bei Verlust
+
 3.
+
+Aufenthaltsausweis
+
+14.–
+
 4.
+
+Verlängerung des
+Aufenthaltsausweises
+
+8.–
+
 5.
+
+Heimatausweis
+
+14.–
+
 6.
+
+Verlängerung des
+8.–
+Heimatausweises oder Änderung
+auf eine andere Gemeinde
+
 7.
+
+Einladung zur Regelung des
+Anwesenheitsverhältnisses,
+Aufforderung zur Abgabe oder
+Erneuerung der Schriften,
+Versand der Schriften
+
+8.–
 
 8.
 
-Fr.
-12.–
-12.–
+Wohnsitz- und andere
+Bescheinigungen
 
-Niederlassungsausweis
-Erneuerung des Niederlassungsausweises bei
-Zivilstands-oder Bürgerrechtsänderungen und Ersatz
-des Ausweises bei Verlust
-Aufenthaltsausweis
-12.–
-Verlängerung des Aufenthaltsausweises
-6.–
-Heimatausweis
-12.–
-Verlängerung des Heimatausweises oder Änderung 6.–
-auf eine andere Gemeinde
-Einladung zur Regelung des
-6.–
-Anwesenheitsverhältnisses, Aufforderung zur Abgabe
-oder Erneuerung der Schriften, Versand der Schriften
-Wohnsitz- und andere Bescheinigungen
-12.–
+14.–
 
 2 Porti werden besonders berechnet.
 3 Minderbemittelten können die Gebühren ermässigt oder erlassen werden.
@@ -303,3 +245,5 @@ Gemeindeverordnung, BAG 99–7 (Art.150), in Kraft am 1. 1. 1999
 zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft am 1. 1. 2000
 27.10.2004 V
 über das Zivilstandswesen, BAG 04–90 (Art. 25), in Kraft am 1. 1. 2005
+12.3.2008 V
+über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
