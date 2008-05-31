@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070501-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 1. Mai 2007)
+vom 12. November 1997 (Stand am 1. Juni 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -313,14 +313,9 @@ Verjährung der Abgabeforderung
 1 Die Abgabeforderung verjährt zehn Jahre nach Ablauf des Kalenderjahres, in dem
 
 sie entstanden ist.
-2 Die Verjährung wird unterbrochen:
-
-a.
 
 7
 8
-
-wenn die abgabepflichtige Person die Abgabeforderung anerkennt;
 
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
@@ -328,9 +323,16 @@ Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 5
 
 814.018
-b.
 
 Schutz des ökologischen Gleichgewichts
+
+2 Die Verjährung wird unterbrochen:
+
+a.
+
+wenn die abgabepflichtige Person die Abgabeforderung anerkennt;
+
+b.
 
 durch jede Amtshandlung, mit der die Abgabeforderung bei der abgabepflichtigen Person geltend gemacht wird.
 
@@ -378,6 +380,9 @@ Antrag auf Rückerstattung
 1 Für die Rückerstattung der Abgabe ist ein Antrag auf amtlichem Formular zu stel-
 
 len und einzureichen bei:
+
+6
+
 a.
 
 den kantonalen Behörden;
@@ -386,18 +391,16 @@ b.
 
 der Oberzolldirektion für ausgeführte VOC.
 
+Lenkungsabgabe auf flüchtige organische Verbindungen
+
+814.018
+
 2 Der Antrag für ausgeführte VOC muss enthalten:
 
 a.
 
-6
-
 die auf den Ausfuhrdokumenten deklarierte Menge VOC, die während
 höchstens zwölf Monaten ausgeführt worden ist;
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-814.018
 
 b.
 
@@ -449,10 +452,6 @@ Abrechnung
 1 Wer eine Bewilligung nach Artikel 21 hat, muss die VOC-Bilanz spätestens sechs
 
 Monate nach Abschluss des Geschäftsjahres der kantonalen Behörde einreichen.
-2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
-
-muss die Abgabe nachbezahlt werden.
-
 9
 10
 11
@@ -473,28 +472,73 @@ Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
 
 Schutz des ökologischen Gleichgewichts
 
-3 Wer die VOC-Bilanz nicht vollständig oder fristgerecht einreicht, muss für alle
+2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
 
-vorläufig von der Abgabe befreiten VOC die Abgabe samt Verzugszins nachzahlen.
+muss die Abgabe nachbezahlt werden.
+3 …14
 4 Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 
-sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.14
-Art. 22a15
+sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.15
+Art. 22a16
 
 Berichtigung der Zollanmeldung
 
 Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz
-3 des Zollgesetzes vom 18. März 200516 beantragt, muss nachweisen, dass zum
+3 des Zollgesetzes vom 18. März 200517 beantragt, muss nachweisen, dass zum
 Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von
 vorläufig abgabebefreiten VOC vorhanden war.
+Art. 22b18
+
+Mangelhafte Einreichung der VOC-Bilanz
+
+1 Wird die VOC-Bilanz nicht vollständig oder nicht fristgerecht eingereicht, so wird
+
+die Bewilligung nach Artikel 21 ab Beginn des kommenden Geschäftsjahres für drei
+Jahre sistiert.
+2 Die Oberzolldirektion setzt eine Nachfrist an zur Nachreichung einer vollständigen
+
+VOC-Bilanz.
+3 Für die Abgaben, die nach Artikel 22 Absatz 2 aufgrund der nachgereichten Bilanz
+
+nachzubezahlen sind, ist ein Verzugszins geschuldet. Dieser ist ab dem Ablauf der
+Einreichungsfrist nach Artikel 22 Absatz 1 geschuldet.
+4 Verstreicht die Nachfrist nach Absatz 2 unbenützt, so setzt die Oberzolldirektion
+
+die nachzubezahlende Abgabe nach pflichtgemässem Ermessen und unter Berücksichtigung der belasteten Ausgänge der Vorjahre fest.
 
 8. Abschnitt: Verteilung des Abgabeertrages
-Art. 2317
+Art. 2319
 1 Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
 
-vom 18. März 199418 über die Krankenversicherung (KVG) verteilen im Auftrag
+vom 18. März 199420 über die Krankenversicherung (KVG) verteilen im Auftrag
 und unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Der
 Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per
+14
+15
+16
+17
+18
+19
+20
+
+8
+
+Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008
+(AS 2008 1765).
+Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
+Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 631.0
+Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008
+(AS 2008 1765).
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3117).
+SR 832.10
+
+Lenkungsabgabe auf flüchtige organische Verbindungen
+
+814.018
+
 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im
 übernächsten Jahr (Verteilungsjahr). Die Erträge der Jahre 2000 und 2001 werden
 zusammen im Jahr 2003 verteilt.
@@ -509,32 +553,10 @@ der Versicherungspflicht nach dem KVG unterstehen; und
 b. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 3 Die Versicherer melden die Anzahl der Personen, welche die Voraussetzungen
 nach Absatz 2 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für
-Gesundheit19.
+Gesundheit21.
 4 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Verteilungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren Aufwand
 mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres
 Anteils am Abgabeertrag zugute kommt.
-14
-15
-16
-17
-18
-19
-
-8
-
-Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
-Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-SR 631.0
-Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3117).
-SR 832.10
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-814.018
 
 9. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -547,10 +569,13 @@ Art. 25
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.20
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.22
 
-20
+21
+22
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 9
@@ -559,12 +584,12 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998 (AS 1999 604).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 121
+Anhang 123
 (Art. 2 Bst. a)
 
 Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.22
+Zolltarif-Nr.24
 
 2914.1100
 2707.5090
@@ -588,9 +613,9 @@ ex 2902.9099 + ex 3805.9000
 2903.1200
 ex 2909.1999
 
-21
+23
 
-22
+24
 *
 
 10
@@ -613,7 +638,8 @@ Butan-2-ol (sec-Butylalkohol)
 2-n-Butoxyethanol
 (Ethylenglykolmonobutylether, Butylglykol)
 2-(2-n-Butoxyethoxy)ethanol
-(Diethylenglykolmonobutylether, Butyldiglykol)
+(Diethylenglykolmonobutylether,
+Butyldiglykol)
 2-n-Butoxyethylacetat (Ethylenglykolmonobutyletheracetat, Butylglykolacetat)
 Butoxypropanole (Isomerengemische)
 1-n-Butoxypropan-2-ol
@@ -899,12 +925,12 @@ diverse
 
 Lenkungsabgabe auf flüchtige organische Verbindungen
 
-Anhang 223
+Anhang 225
 (Art. 2 Bst. b)
 
 Produkte-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.24
+Zolltarif-Nr.26
 
 Produkt(e)/Produktegruppe(n)
 
@@ -971,9 +997,9 @@ ex 2208.
 0010
 0090
 
-23
+25
 
-24
+26
 
 Vom Bundesamt für Umwelt gemäss internationaler Nomenklatur des Weltzollrates
 angepasste Fassung, in Kraft seit 1. Jan. 2002 (AS 2001 2834). Bereinigt gemäss
@@ -1529,7 +1555,8 @@ Bindemitteln gemischt
 – zubereitete Additive für Zement, Mörtel oder Beton
 – Mörtel und Beton, nicht feuerfest
 – Sorbit, ausgenommen solches der Nr. 2905.44
-– Mischungen, die Methan-, Ethan- oder Propan-Halogenderivate enthalten:
+– Mischungen, die Methan-, Ethan- oder Propan-Halogenderivate
+enthalten:
 – – Fluorchlorkohlenwasserstoffe (FCKW) enthaltend, auch teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), perfluorierte
 Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend
 – – Bromchlordifluormethan, Bromtrifluormethan oder Dibromtetrafluorethan enthaltend
