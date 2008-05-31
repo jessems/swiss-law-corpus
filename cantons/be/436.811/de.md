@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/113739/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/113745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -178,9 +178,9 @@ Stellenbewirtschaftung
 1 Die Rektorin oder der Rektor ist für die Stellenbewirtschaftung sowie das Personalcontrolling im Rektorat
 
 und in den kantonalen Departementen verantwortlich.
-2 Die Rektorin oder der Rektor legt im Rahmen des vom Regierungsrat bewilligten Stellenetats den
+2 Sie oder er legt den Stellenetat für die Departemente im Rahmen der Leistungsaufträge und für das
 
-Stellenetat für die Departemente fest.
+Rektorat fest. [Fassung vom 12. 3. 2008]
 Art. 13
 Zuständigkeiten
 1. Anstellung
@@ -212,7 +212,7 @@ Art. 15
 Bewilligung von Nebenbeschäftigungen
 1 Die Ermächtigung zur Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von Dozentinnen und
 
-Dozenten erteilt die Erziehungsdirektion.
+Dozenten erteilt die Rektorin oder der Rektor [Fassung vom 12. 3. 2008] .
 2 Die Ermächtigung zur Ausübung von bewilligungspflichtigen Nebenbeschäftigungen der übrigen
 
 Mitarbeiterinnen und Mitarbeiter erteilt die vorgesetzte Stelle.
@@ -305,10 +305,10 @@ Beschäftigungsgrad der letzten fünf Jahre.
 
 sowie für die Jahresarbeitszeiterfassung gilt der aktuelle tatsächliche Beschäftigungsgrad innerhalb der
 Bandbreite.
-Art. 22b [Eingefügt am 13. 9. 2006]
-Finanzielle Abgeltung von Ferienguthaben
-Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleiterin oder des zuständigen
-Departementsleiters die finanzielle Abgeltung von Ferienguthaben im Einzelfall bewilligen, wenn
+Art. 22b [Fassung vom 12. 3. 2008]
+Finanzielle Abgeltung von Ferien- und Zeitguthaben
+Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleitein oder des zuständigen
+Departementsleiters die finanzielle Abgeltung von Ferien- und Zeitguthaben im Einzelfall bewilligen, wenn
 a
 
 sie aufgrund von Aufträgen Dritter entstanden sind,
@@ -319,7 +319,8 @@ sie aus betrieblichen Gründen nicht bezogen werden können,
 
 c
 
-ein Übertrag auf das Langzeitkonto gemäss Artikel 160a PV nicht zweckmässig ist und
+ein Übertrag auf das Langzeitkonto gemäss Artikel 160a der Personalverordnung vom 18. Mai
+2005 (PV [BSG 153.011.1]) nicht zweckmässig oder nicht möglich ist und
 
 d
 
@@ -335,14 +336,11 @@ Funktionsbezeichnung Professorin bzw. Professor zu tragen.
 Fachhochschule.
 Art. 24
 Gewährung von Funktionszulagen
-1 Dozentinnen und Dozenten, welche die Leitung eines Studiengangs übernehmen, können von ihrem
+1 Dozentinnen und Dozenten, die als Leiterinnen oder Leiter in Lehre, Forschung und Entwicklung,
 
-Lehr- und Forschungsauftrag entlastet werden und erhalten eine Funktionszulage zwischen 2000 und 13
-000 Franken.
-2 Dozentinnen und Dozenten, welche die Leitung eines Fachbereichs übernehmen, können von ihrem
-
-Lehr- und Forschungsauftrag entlastet werden und erhalten eine Funktionszulage zwischen 7000 und 20
-000 Franken.
+Dienstleistung oder Weiterbildung eingesetzt sind, können von Teilen ihres Auftrags entlastet werden und
+erhalten eine jährliche Funktionszulage zwischen 2000 und 20 000 Franken. [Fassung vom 12. 3. 2008]
+2 ... [Aufgehoben am 12. 3. 2008]
 3 Umfang der Entlastung und Höhe der Funktionszulage regelt der Schulrat in einem Reglement, welches
 
 der Erziehungsdirektion und der Finanzdirektion zur Kenntnis zu bringen ist.
@@ -475,8 +473,8 @@ Art. 32
 3. Bewilligung
 1 Die übrigen Nebenbeschäftigungen, namentlich Dauermandate in der Beratung oder in der
 
-Weiterbildung sowie Verwaltungsratsmandate bedürfen einer Bewilligung der Erziehungsdirektion.
-Entsprechende Gesuche sind auf dem Dienstweg einzureichen.
+Weiterbildung sowie Verwaltungsratsmandate bedürfen einer Bewilligung der Rektorin oder des Rektors
+[Fassung vom 12. 3. 2008] . Entsprechende Gesuche sind auf dem Dienstweg einzureichen.
 2 Bei dauernder, erheblicher Belastung durch die Nebenbeschäftigungstätigkeit wird die Bewilligung an
 
 die Bedingung geknüpft, den Beschäftigungsgrad herabzusetzen.
@@ -495,9 +493,9 @@ Rektor jährlich in Form einer Selbstdeklaration ihre Nebenbeschäftigungen, die
 die Erträge daraus sowie die dafür beanspruchte Infrastruktur der Berner Fachhochschule.
 2 Die Rektorin oder der Rektor erstellt jährlich einen konsolidierten Bericht über die
 
-Nebenbeschäftigungen und leitet diesen mit den entsprechenden Anträgen an die Erziehungsdirektion
-weiter.
-3 Die Erziehungsdirektion genehmigt den Bericht und leitet allfällige Massnahmen ein.
+Nebenbeschäftigungen und leitet diesen an das Amt für Hochschulen zur Kenntnis weiter. [Fassung vom
+12. 3. 2008]
+3 ... [Aufgehoben am 12. 3. 2008]
 
 Art. 35
 6. Versicherung
@@ -683,154 +681,47 @@ Departement voranzumelden.
 Studiengang wechseln wollen.
 4 Verspätete Voranmeldungen werden bei Vorliegen wichtiger Gründe berücksichtigt.
 
-Art. 49
-Zulassungsvoraussetzungen für das Bachelorstudium
-1. Berufsmaturität [Fassung vom 28. 6. 2006]
-1 Prüfungsfrei zum Bachelorstudium [Fassung vom 28. 6. 2006] wird zugelassen, wer
+Art. 49 [Fassung vom 12. 3. 2008]
+Zulassung zur Bachelorstufe
+1 Die Zulassung zum Studium auf der Bachelorstufe richtet sich nach Bundesrecht. Absatz 2 und Artikel
 
-a
+58 bleiben vorbehalten.
+2 Der Schulrat erlässt für die Zulassung zum Studium auf der Bachelorstufe ein Reglement, das für jede
 
-die Grundausbildung in einem der Studienrichtung verwandten Beruf abgeschlossen hat und
-
-b
-
-eine eidgenössisch anerkannte Berufsmaturität erworben hat.
-
-2 Wurde die Grundausbildung nicht in einem verwandten Beruf abgeschlossen, so ist eine mindestens
-
-einjährige geregelte und qualifizierende Berufserfahrung in einem der Studienrichtung verwandten Beruf
-nachzuweisen.
-3 Die verwandten Berufsabschlüsse und -qualifikationen für jeden Studiengang sind im Anhang 1
-
-aufgeführt.
-Art. 50
-2. Gymnasiale Maturität
-Prüfungsfrei zum Bachelorstudium [Fassung vom 28. 6. 2006] wird zugelassen, wer
-a
-
-eine eidgenössisch anerkannte gymnasiale Maturität erworben hat und
-
-b
-
-eine abgeschlossene Berufslehre oder eine mindestens einjährige geregelte und qualifizierende
-Berufserfahrung in einem der Studienrichtung verwandten Beruf gemäss Anhang 1 nachweisen
-kann.
-
-Art. 51
-3. Fachmaturität
-1 Prüfungsfrei zum Bachelorstudium [Fassung vom 28. 6. 2006] wird zugelassen, wer eine Fachmaturität
-
-im der Studienrichtung entsprechenden Berufsfeld erworben hat.
-2 Wurde die Fachmaturität nicht im der Studienrichtung entsprechenden Berufsfeld erworben, so ist eine
-
-mindestens einjährige geregelte und qualifizierende Berufserfahrung in einem der Studienrichtung
-verwandten Beruf gemäss Anhang 1 vor Studienbeginn nachzuweisen.
-Art. 52
-4. Gleichwertige Vorbildung und Erfahrung
-1 Prüfungsfrei zum Bachelorstudium [Fassung vom 28. 6. 2006] wird zugelassen, wer
-
-a
-
-einen Ausbildungsgang abgeschlossen hat, der mit einer Berufs-, gymnasialen oder
-Fachmaturität gleichwertig ist, und
-
-b
-
-eine mindestens einjährige geregelte und qualifizierende Berufserfahrung in einem der
-Studienrichtung verwandten Beruf gemäss Anhang 1 nachweisen kann.
-
-2 Die Ausbildungsgänge, die mit einer Berufs-, gymnasialen oder Fachmaturität gleichwertig sind, sind im
-
-Anhang 2 aufgeführt.
-3 Bei teilweise anerkannten Ausbildungen muss eine entsprechend reduzierte geregelte und
-
-qualifizierende Berufserfahrung nachgewiesen werden.
-4 Studienanwärterinnen und Studienanwärter haben die für die Anerkennung nötigen Nachweise selber
-
-beizubringen.
+Studienrichtung die verwandten Berufe und die Ausbildungsgänge festlegt, die gleichwertig sind mit den im
+Bundesrecht bezeichneten Vorbildungsausweisen.
+Art. 50 bis 52
+... [Aufgehoben am 12. 3. 2008]
 Art. 53
-5. Aufnahmeprüfung
-1 Zum Bachelorstudium [Fassung vom 28. 6. 2006] wird zugelassen, wer
+Aufnahmeprüfung [Fassung vom 12. 3. 2008]
+1 ... [Aufgehoben am 12. 3. 2008]
+2 ... [Aufgehoben am 12. 3. 2008]
+3 Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen
 
-a
-
-eine abgeschlossene Berufslehre in einem der Studienrichtung verwandten Beruf gemäss
-Anhang 1 oder eine mindestens einjährige geregelte und qualifizierende Berufserfahrung auf
-dem Gebiet der gewählten Studienrichtung nachweisen kann und
-
-b
-
-die entsprechende Aufnahmeprüfung bestanden hat.
-
-2 Zur Aufnahmeprüfung wird zugelassen, wer eine mindestens dreijährige Ausbildung auf Sekundarstufe
-
-II abgeschlossen hat.
-3 Die Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen
-
-Berufsmaturitätskommission in deutscher oder französischer Sprache durchgeführt. Sie sind bezüglich der
-Anforderungen mit den Berufsmaturitätsprüfungen gleichwertig.
+Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen
+Berufsmaturitätskommission in deutscher oder französischer Sprache durchgeführt. [Fassung vom 12. 3.
+2008]
 4 Der Schulrat regelt das Verfahren der Aufnahmeprüfung in einem Reglement, das von der
 
 Erziehungsdirektion zu genehmigen ist.
 Art. 54
-6. Berufserfahrung
-1 Die für die Zulassung zum Bachelorstudium [Fassung vom 28. 6. 2006] erforderliche Berufserfahrung
+... [Aufgehoben am 12. 3. 2008]
+Art. 55 [Fassung vom 12. 3. 2008]
+Eignungsabklärung
 
-kann in einem Betrieb oder an einer Lehrwerkstätte erworben werden.
-2 Eine Berufserfahrung ist dann geregelt und qualifizierend, wenn sie durch die Kandidatin oder den
+Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der
+Bachelorstufe notwendigen Eignungsabklärungen in einem Reglement, das von der Erziehungsdirektion
+zu genehmigen ist.
+Art. 56 [Fassung vom 12. 3. 2008]
+Anerkennung von Studienleistungen
+Die Anerkennung von Studienleistungen, die an anderen Bildungsinstitutionen erbracht worden sind, wird
+in den Studien- und Prüfungsreglementen geregelt.
+Art. 56a [Fassung vom 12. 3. 2008]
+Zulassung zur Masterstufe
+1 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht.
+2 Die Studien- und Prüfungsreglemente können weitere zusätzliche Zulassungsvoraussetzungen
 
-Kandidaten in einem Bericht dokumentiert und durch die Arbeitgeberin oder den Arbeitgeber bestätigt wird.
-3 Die Rektorin oder der Rektor erlässt Ausführungsbestimmungen zur geregelten und qualifizierenden
-
-Berufserfahrung.
-Art. 55
-Zusätzliche Zulassungsvoraussetzungen
-1. Eignungsabklärung und Berufserfahrung
-1 Für Bachelorstudiengänge, welche eine spezifische Eignung oder Berufserfahrung erfordern, gelten
-
-folgende zusätzliche Zulassungsvoraussetzungen: [Einleitungssatz Fassung vom 28. 6. 2006]
-a
-
-Wer in einen Bachelorstudiengang [Fassung vom 28. 6. 2006] im Bereich Sport eintreten will, hat
-ihre oder seine Eignung nachzuweisen;
-
-b
-
-wer in einen Bachelorstudiengang [Fassung vom 28. 6. 2006] im Bereich Musik und Theater
-eintreten will, hat ihre oder seine Eignung nachzuweisen; eine Berufserfahrung ist lediglich
-fallweise erforderlich;
-
-c
-
-wer in einen Bachelorstudiengang [Fassung vom 28. 6. 2006] im Bereich Konservierung/
-Restaurierung sowie Gestaltung und Kunst eintreten will, hat ihre oder seine Eignung
-nachzuweisen, wobei zusätzlich die Absolvierung eines Restaurierungspraktikums oder eines
-Vorkurses verlangt werden kann;
-
-d
-
-wer in den Bachelorstudiengang [ Fassung vom 28. 6. 2006] Sozialarbeit eintreten will, hat
-mindestens ein Jahr Arbeits- oder Berufserfahrung und ihre oder seine Eignung nachzuweisen,
-
-e
-
-wer in einen Bachelorstudiengang im Bereich Gesundheit eintreten will, hat ihre oder seine
-Eignung nachzuweisen. [Eingefügt am 28. 6. 2006]
-
-2 Der Schulrat regelt Inhalt und Verfahren der Eignungsabklärungen in einem Reglement, das von der
-
-Erziehungsdirektion zu genehmigen ist.
-Art. 56
-2. Anerkennung von Studienleistungen
-Der Schulrat erlässt ein Reglement über die Anerkennung von Studienleistungen, die an anderen
-Bildungsinstitutionen erbracht worden sind. Dabei sind Richtlinien und Empfehlungen für die Umsetzung
-der Erklärung von Bologna massgebend.
-Art. 56a [Eingefügt am 28. 6. 2006]
-Zulassungsvoraussetzungen für das Masterstudium
-Die Zulassung zum Masterstudium erfordert einen Bachelorabschluss einer schweizerischen
-Fachhochschule oder einen gleichwertigen Abschluss einer schweizerischen Hochschule in der
-entsprechenden Studienrichtung. Die Studienreglemente können weitere zusätzliche
-Zulassungsanforderungen stellen.
+festlegen.
 Art. 57
 Immatrikulation
 Die Immatrikulation erfolgt durch die Rektorin oder den Rektor.
@@ -871,7 +762,6 @@ Art. 60
 1 In Studiengängen, für welche Zulassungsbeschränkungen angeordnet worden sind, entscheidet die
 
 Eignung der Studienanwärterinnen und Studienanwärter über die Vergebung der Studienplätze.
-
 2 Die Eignungsabklärung erfolgt durch fachbezogene Eignungsprüfungen vor dem oder während des
 
 Studiums.
@@ -881,6 +771,7 @@ durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulr
 von der Erziehungsdirektion genehmigt wird.
 3.3.3 ... [Aufgehoben am 28. 6. 2006]
 Art. 61
+
 ... [Aufgehoben am 28. 6. 2006]
 3.3.4 Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006]
 Art. 62
@@ -934,13 +825,13 @@ Juli.
 3 Die weitere Gliederung des Studienjahrs ist innerhalb der Berner Fachhochschule unter
 
 Berücksichtigung überregionaler Koordinationsbestrebungen grundsätzlich einheitlich. Den speziellen
-
 Bedürfnissen der einzelnen Departemente kann Rechnung getragen werden. Die Rektorin oder der Rektor
 legt die weitere Gliederung des Studienjahrs fest.
 5. Planung und Finanzierung
 5.1 Allgemeine Bestimmungen
 Art. 67
 Grundsatz
+
 1 Die Fachhochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons, die
 
 Bedürfnisse der angegliederten Bildungsinstitutionen, die Zielvorgaben des Bundes und soweit möglich die
@@ -981,6 +872,7 @@ Aufnahmeprüfung
 
 angerechnet.
 Art. 71a [Eingefügt am 28. 6. 2006]
+Gebühr für Eignungsabklärung
 Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt für die Studienanwärterinnen
 und Studienanwärter
 a
@@ -992,7 +884,6 @@ b
 am Departement für Wirtschaft und Verwaltung, Gesundheit, Soziale Arbeit 200 Franken.
 
 Art. 72
-
 Studiengebühren für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006]
 1 Die Studiengebühr für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006] beträgt 600 Franken
 
@@ -1004,6 +895,12 @@ Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2
 3 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen
 
 entscheidet die Departementsleiterin oder der Departementsleiter. [Eingefügt am 28. 6. 2006]
+Art. 72a [Eingefügt am 12. 3. 2008]
+Beurlaubungsgebühr
+1 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
+2 Beurlaubte Studierende, die der Vereinigung der Studierenden der Berner Fachhochschule angehören,
+
+bezahlen zudem die Gebühr gemäss Artikel 28 Absatz 3 FaG.
 Art. 73 [Fassung vom 28. 6. 2006]
 Gebührenbefreiung
 Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und
@@ -1016,10 +913,11 @@ Prüfungsgebühren
 2 Die Prüfungsgebühren für einen Studiengang, der ohne Prüfungswiederholungen absolviert wird, dürfen
 
 den Gesamtbetrag von 500 Franken [Fassung vom 13. 4. 2005] nicht übersteigen.
-3 Zieht eine Kandidatin oder ein Kandidat die Anmeldung zu einer Prüfung rechtzeitig zurück, ist ihr oder
+3 Bei Nichtablegen der Prüfungen werden die Prüfungsgebühren in der Regel nicht zurückerstattet. Über
 
-ihm die bezahlte Prüfungsgebühr zurückzuerstatten. Die Frist zum rechtzeitigen Rückzug der Anmeldung
-wird in den Studienreglementen festgesetzt.
+Ausnahmen aus wichtigen Gründen entscheidet die Departementsleiterin oder der Departementsleiter.
+[Fassung vom 12. 3. 2008]
+
 Art. 75
 2. Verwendung
 Die erhobenen Prüfungsgebühren gelten nicht als Drittmittel.
@@ -1049,10 +947,14 @@ Art. 79 [Fassung vom 13. 4. 2005]
 die Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule jährlich eine Abgabe von einem Promille
 ihres Jahresgehaltes (13 Monatsgehälter, ohne Sozialzulagen) zur Unterstützung der im Statut
 bezeichneten sozialen und kulturellen sowie Sporteinrichtungen.
-
 2 Die Studentinnen und Studenten entrichten pro Semester eine Abgabe von 24 Franken für die im Statut
 
 bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
+5.3a Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
+Art. 79a [Eingefügt am 12. 3. 2008]
+Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 55 FaG [BSG
+435.411] ein Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
+
 6. Verfahren, Rechtspflege und Strafbestimmungen
 Art. 80
 Zusammensetzung, Wahl, Stellung
@@ -1112,7 +1014,6 @@ Art. 84
 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]:
 3. Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV [Aufgehoben durch
 V vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0 ]):
-
 Art. 85
 Aufhebung eines Erlasses
 Folgender Erlass wird aufgehoben:
@@ -1143,1391 +1044,8 @@ Bern, 5. Mai 2004
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 28. 6. 2006]
-zu Artikel 49 Absatz 3, Artikel 50 Buchstabe b , Artikel 51 Absatz 2 und Artikel 52 Absatz 1 Buchstabe b
-Liste der verwandten Berufsabschlüsse
-verwandte Berufe:
-
-Der Berufsabschluss ermöglicht den Zugang zum
-entsprechenden Studiengang.
-
-nicht aufgeführte Berufe:
-
-Für den Zugang zum entsprechenden
-Studiengang ist eine mindestens einjährige
-geregelte und qualifizierende Berufserfahrung in
-einem verwandten Beruf verlangt.
-
-teilweise verwandte Berufe:
-
-Für den Zugang zum entsprechenden
-Studiengang ist eine geregelte und qualifizierende
-Berufserfahrung in einem verwandten Beruf
-verlangt, die weniger als ein Jahr dauert.
-
-Es sind nur Berufe aus dem BBT-Berufsverzeichnis (Stand Januar 2004) berücksichtigt. Bei Unklarheiten,
-insbesondere bei Berufen, die in den folgenden Listen nicht aufgeführt sind, ist eine Rückfrage bei den
-Verantwortlichen des Studiengangs empfohlen.
-DEPARTEMENT TECHNIK UND INFORMATIK
-Studiengang Automobiltechnik
-verwandte Berufe
-
-46304/5
-
-Automechaniker/in
-
-46603
-
-Baumaschinenmechaniker/in
-
-teilweise verwandte Berufe
-
-47302
-
-Fahrzeug-Elektriker/inElektroniker/in
-
-44902
-
-Fahrzeugschlosser/in
-
-64205
-
-Konstrukteur/in
-
-43902
-
-Landmaschinenmechaniker/in
-
-46604
-
-Motorgerätemechaniker/in
-
-46203
-
-Motorradmechaniker/in
-
-47408
-
-Automatiker/in
-
-44502
-
-Metallbauer/in
-
-45702
-
-Polymechaniker/in
-
-Studiengang Elektro- und Kommunikationstechnik
-verwandte Berufe
-
-teilweise verwandte Berufe
-
-47408
-
-Automatiker/in
-
-46304/5
-
-Automechaniker/in
-
-47412
-
-Elektromonteur/in
-
-46502
-
-Elektroniker/in
-
-64503
-
-Elektrozeichner/in
-
-46420
-
-Elektropraktiker/in
-
-47302
-
-Fahrzeug-Elektriker/inElektroniker/in
-
-47103
-
-Geräteinformatiker/in
-
-47102
-
-Informatiker/in
-
-47110
-
-Informatiker/in EFZ
-
-64205
-
-Konstrukteur/in
-
-47109
-
-Mediamatiker/in
-
-49302
-
-Mikromechaniker/in
-
-65017
-
-Mikrozeichner/in
-
-47407
-
-Montage-Elektriker/in
-
-46604
-
-Motorgerätemechaniker/in
-
-46203
-
-Motorradmechaniker/in
-
-47005
-
-Multimediaelektroniker/in
-
-47406
-
-Netzelektriker/in
-
-65321-3
-
-Physiklaborant/in
-
-45702
-
-Polymechaniker/in
-
-47108
-
-Telematiker/in
-
-49003/4
-
-Uhrmacher/in
-
-44725
-
-Anlagen- und Apparatebauer/in
-
-85503
-
-Augenoptiker/in
-
-46306-7
-
-Automonteur/in
-
-46603
-
-Baumaschinenmechaniker/in
-
-95001
-
-Betriebspraktiker/in
-
-65309
-
-Biologielaborant/in
-
-54202
-
-Blechblasinstrumentenbauer/in
-
-30403
-
-Bootbauer/in
-
-43101
-
-Büchsenmacher/in
-
-45302
-
-Carosseriespengler/in
-
-65307
-
-Chemielaborant/in
-
-37003
-
-Chemikant/in
-
-34117-24
-
-Drucktechnologe/in
-
-44902
-
-Fahrzeugschlosser/in
-
-40311
-
-Feinwerkoptiker/in
-
-35200–2
-
-Fotolaborant/in
-
-41304
-
-Gusstechnologe/in
-
-64610–4
-
-Haustechnikplaner/in
-
-47602
-
-Heizungsmonteur/in
-
-47802
-
-Kältemonteur/in
-
-38302
-
-Kunststofftechnologe/in
-
-43902
-
-Landmaschinenmechaniker/in
-
-21414
-
-Lebensmitteltechnologe/in
-
-47905
-
-Lüftungsanlagenbauer/in
-
-45710–5
-
-Mechapraktiker/in
-
-44502
-
-Metallbauer/in
-
-64402
-
-Metallbaukonstrukteur/in
-
-47702
-
-Sanitärmonteur/in
-
-44004
-
-Schmied/in
-
-50102
-
-Silberschmied/in
-
-45401/2
-
-Spengler/in
-
-30902
-
-Technische/r Modellbauer/in
-
-25704
-
-Textilmechaniker/in
-
-49702
-
-Uhrgehäusemechaniker/in
-
-49203
-
-Uhrmacher Praktiker/in
-
-46103/4
-
-Zweiradmechaniker/in
-
-44725
-
-Anlagen- und Apparatebauer/in
-
-85503
-
-Augenoptiker/in
-
-47408
-
-Automatiker/in
-
-46304/5
-
-Automechaniker/in
-
-74110
-
-Bahnbetriebsdisponent/in
-
-64005
-
-Bauzeichner/in
-
-65309
-
-Biologielaborant/in
-
-35303–5
-
-Buchbinder/in
-
-Studiengang Informatik
-verwandte Berufe
-
-43101
-
-Büchsenmacher/in
-
-65307
-
-Chemielaborant/in
-
-37003
-
-Chemikant/in
-
-70200
-
-Detailhandelsangestellte/r
-
-70603
-
-Drogist/in
-
-34117-24
-
-Drucktechnologe/in
-
-47412
-
-Elektromonteur/in
-
-46502
-
-Elektroniker/in
-
-64503
-
-Elektrozeichner/in
-
-86801
-
-Fachfrau/-mann für Med.-Tech.
-Radiologie, dipl. SRK
-
-47302
-
-Fahrzeug-Elektriker/inElektroniker/in
-
-44902
-
-Fahrzeugschlosser/in
-
-40311
-
-Feinwerkoptiker/in
-
-33308/9
-
-Flexodrucker/in
-
-35200-2
-
-Fotolaborant/in
-
-47103
-
-Geräteinformatiker/in
-
-64103
-
-Geomatiker/in
-
-90304
-
-Grafiker/in
-
-64610-4
-
-Haustechnikplaner/in
-
-64004
-
-Hochbauzeichner/in
-
-47102
-
-Informatiker/in
-
-47110
-
-Informatiker/in EFZ
-
-64802
-
-Innenausbauzeichner/in
-
-34803
-
-Kartograf/in
-
-68200/300
-
-Kauffrau/Kaufmann
-
-64205
-
-Konstrukteur/in
-
-38302
-
-Kunststofftechnologe/in
-
-45710-5
-
-Mechapraktiker/in
-
-47109
-
-Mediamatiker/in
-
-86700
-
-Medizinische/r Laborant/in dipl.
-SRK
-
-64402
-
-Metallbaukonstrukteur/in
-
-49302
-
-Mikromechaniker/in
-
-65017
-
-Mikrozeichner/in
-
-46604
-
-Motorgerätemechaniker/in
-
-46203
-
-Motorradmechaniker/in
-
-47005
-
-Multimediaelektroniker/in
-
-47406
-
-Netzelektriker/in
-
-33002/3
-
-Papiertechnologe/in
-
-70402
-
-Pharma-Assistent/in
-
-65321-3
-
-Physiklaborant/in
-
-34705
-
-Polygraf/in
-
-45702
-
-Polymechaniker/in
-
-65021
-
-Raumplanungszeichner/in
-
-34106
-
-Reprograf/in
-
-30503
-
-Schreiner/in Möbel und
-Innenausbau
-
-34410
-
-Siebdrucker/in
-
-30902
-
-Technische/r Modellbauer/in
-
-65320
-
-Textillaborant/in
-
-25704
-
-Textilmechaniker/in
-
-49702
-
-Uhrgehäusemechaniker/in
-
-49003/4
-
-Uhrmacher/in
-
-49203
-
-Uhrmacher Praktiker/in
-
-46103/4
-
-Zweiradmechaniker/in
-
-44725
-
-Anlagen- und Apparatebauer/in
-
-47408
-
-Automatiker/in
-
-46304/5
-
-Automechaniker/in
-
-46603
-
-Baumaschinenmechaniker/in
-
-43101
-
-Büchsenmacher/in
-
-34117-24
-
-Drucktechnologe/in
-
-64503
-
-Elektrozeichner/in
-
-44902
-
-Fahrzeugschlosser/in
-
-41205-7
-
-Gussformer/in
-
-41304
-
-Gusstechnologe/in
-
-64610–4
-
-Haustechnikplaner/in
-
-47602
-
-Heizungsmonteur/in
-
-47802
-
-Kältemonteur/in
-
-64205
-
-Konstrukteur/in
-
-38302
-
-Kunststofftechnologe/in
-
-43902
-
-Landmaschinenmechaniker/in
-
-47905
-
-Lüftungsanlagenbauer/in
-
-45710-5
-
-Mechapraktiker/in
-
-44502
-
-Metallbauer/in
-
-64402
-
-Metallbaukonstrukteur/in
-
-49302
-
-Mikromechaniker/in
-
-65017
-
-Mikrozeichner/in
-
-46604
-
-Motorgerätemechaniker/in
-
-Studiengang Maschinentechnik
-verwandte Berufe
-
-teilweise verwandte Berufe
-
-46203
-
-Motorradmechaniker/in
-
-65321-3
-
-Physiklaborant/in
-
-45702
-
-Polymechaniker/in
-
-47702
-
-Sanitärmonteur/in
-
-30902
-
-Technische/r Modellbauer/in
-
-25704
-
-Textilmechaniker/in
-
-49702
-
-Uhrgehäusemechaniker/in
-
-49003/4
-
-Uhrmacher/in
-
-49203
-
-Uhrmacher Praktiker/in
-
-46103/4
-
-Zweiradmechaniker/in
-
-30403
-
-Bootbauer/in
-
-45302
-
-Carosseriespengler/in
-
-65307
-
-Chemielaborant/in
-
-37003
-
-Chemikant/in
-
-47412
-
-Elektromonteur/in
-
-46502
-
-Elektroniker/in
-
-46420
-
-Elektropraktiker/in
-
-47302
-
-Fahrzeug-Elektriker/inElektroniker/in
-
-40311
-
-Feinwerkoptiker/in
-
-47103
-
-Geräteinformatiker/in
-
-47102
-
-Informatiker/in
-
-47110
-
-Informatiker/in EFZ
-
-47109
-
-Mediamatiker/in
-
-47005
-
-Multimediaelektroniker/in
-
-44004
-
-Schmied/in
-
-43702
-
-Schmied/in-Hufschmied/in
-
-45401/2
-
-Spengler/in
-
-44725
-
-Anlagen- und Apparatebauer/in
-
-85503
-
-Augenoptiker/in
-
-47408
-
-Automatiker/in
-
-46304/5
-
-Automechaniker/in
-
-46603
-
-Baumaschinenmechaniker/in
-
-43101
-
-Büchsenmacher/in
-
-65307
-
-Chemielaborant/in
-
-37003
-
-Chemikant/in
-
-34117-24
-
-Drucktechnologe/in
-
-47412
-
-Elektromonteur/in
-
-46502
-
-Elektroniker/in
-
-Studiengang Mikrotechnik
-verwandte Berufe
-
-teilweise verwandter Beruf
-
-64503
-
-Elektrozeichner/in
-
-86801
-
-Fachfrau/-mann für Med.-Tech.
-Radiologie, dipl. SRK
-
-44902
-
-Fahrzeugschlosser/in
-
-40311
-
-Feinwerkoptiker/in
-
-35200–2
-
-Fotolaborant/in
-
-64103
-
-Geomatiker/in
-
-41304
-
-Gusstechnologe/in
-
-64610–4
-
-Haustechnikplaner/in
-
-47602
-
-Heizungsmonteur/in
-
-64004
-
-Hochbauzeichner/in
-
-47102
-
-Informatiker/in
-
-47802
-
-Kältemonteur/in
-
-64205
-
-Konstrukteur/in
-
-38302
-
-Kunststofftechnologe/in
-
-43902
-
-Landmaschinenmechaniker/in
-
-47905
-
-Lüftungsanlagenbauer/in
-
-45710-5
-
-Mechapraktiker/in
-
-47109
-
-Mediamatiker/in
-
-86700
-
-Medizinische/r Laborant/in dipl.
-SRK
-
-44502
-
-Metallbauer/in
-
-64402
-
-Metallbaukonstrukteur/in
-
-49302
-
-Mikromechaniker/in
-
-65017
-
-Mikrozeichner/in
-
-46604
-
-Motorgerätemechaniker/in
-
-46203
-
-Motorradmechaniker/in
-
-47005
-
-Multimediaelektroniker/in
-
-65321-3
-
-Physiklaborant/in
-
-45702
-
-Polymechaniker/in
-
-30902
-
-Technische/r Modellbauer/in
-
-25704
-
-Textilmechaniker/in
-
-49702
-
-Uhrgehäusemechaniker/in
-
-49003/4
-
-Uhrmacher/in
-
-49203
-
-Uhrmacher Praktiker/in
-
-46103/4
-
-Zweiradmechaniker/in
-
-47302
-
-Fahrzeug-Elektriker/inElektroniker/in
-
-DEPARTEMENT WIRTSCHAFT UND VERWALTUNG, GESUNDHEIT, SOZIALE ARBEIT
-Studiengang Betriebsökonomie
-Verwandt sind alle Berufsabschlüsse mit einer kaufmännischen Berufsmatur. Für Kandidatinnen und
-Kandidaten ohne kaufmännische Berufsmatur ist ein Jahr Berufserfahrung im kaufmännischen Berufsfeld
-erforderlich.
-
-Studiengang Wirtschaftsinformatik
-Verwandt sind alle Berufsabschlüsse mit einer kaufmännischen oder technischen Berufsmatur. Für
-Kandidatinnen und Kandidaten mit einer gymnasialen Matur ist ein Jahr Berufserfahrung erforderlich.
-DEPARTEMENT ARCHITEKTUR, BAU UND HOLZ
-Studiengang Architektur
-verwandter Beruf
-
-64004
-
-Hochbauzeichner/in
-
-teilweise verwandte Berufe
-
-64005
-
-Bauzeichner/in
-
-64802
-
-Innenausbauzeichner/in
-
-51002/3
-
-Maurer/in
-
-64402
-
-Metallbaukonstrukteur/in
-
-30504
-
-Schreiner/in Bau und Fenster
-
-30302
-
-Zimmermann/Zimmerin
-
-64005
-
-Bauzeichner/in
-
-64103
-
-Geomatiker/in
-
-51405
-
-Grundbauer/in
-
-64004
-
-Hochbauzeichner/in
-
-51002/3
-
-Maurer/in
-
-64402
-
-Metallbaukonstrukteur/in
-
-51402
-
-Strassenbauer/in
-
-30302
-
-Zimmermann/Zimmerin
-
-30403
-
-Bootbauer/in
-
-30202
-
-Drechsler/in
-
-54207
-
-Geigenbauer/in
-
-54204
-
-Klavierbauer/in
-
-31711
-
-Küfer/in
-
-54205
-
-Orgelbauer/in
-
-30002
-
-Säger/in
-
-30504
-
-Schreiner/in Bau und Fenster
-
-30503
-
-Schreiner/in Möbel und
-Innenausbau
-
-30902
-
-Technische/r Modellbauer/in
-
-31401
-
-Wagner/in
-
-30302
-
-Zimmermann/Zimmerin
-
-Studiengang Bauingenieurwesen
-verwandte Berufe
-
-Studiengang Holztechnik
-verwandte Berufe
-
-EIDGENÖSSISCHE HOCHSCHULE FÜR SPORT MAGGLINGEN (EHSM)
-Studiengang Sport
-Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-HOCHSCHULE DER KÜNSTE BERN (HKB)
-Studiengang Bildnerisches Gestalten
-Verwandt ist kein Berufsabschluss. Alle Kandidatinnen und Kandidaten müssen eine gymnasiale Maturität
-erworben haben sowie ein einjähriges geregeltes und qualifizierendes Fachpraktikum absolvieren.
-Eignungsabklärung obligatorisch.
-Studiengang Konservierung
-
-Verwandt sind Berufsabschlüsse in einem für die Konservierung relevanten Handwerk. Andere
-Kandidatinnen und Kandidaten absolvieren ein einjähriges geregeltes und qualifizierendes Fachpraktikum.
-Eignungsabklärung obligatorisch.
-Studiengang Kunst
-Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-Studiengänge in Musik
-Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-Studiengang Musik und Medienkunst
-Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-Studiengang Schauspiel
-Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
-Studiengang Textilkonservierung/-restaurierung
-verwandte Berufe
-
-27115–8
-
-Bekleidungsgestalter/in
-
-28414
-
-Innendekorateur/in Polstern
-
-28417
-
-Innendekorateur/in Vorhang
-
-25804
-
-Textilgestalter/in Handweben
-
-Eignungsabklärung obligatorisch.
-Studiengang Visuelle Kommunikation
-Verwandt sind alle Berufsabschlüsse mit einer gestalterischen Berufsmatur. Für Kandidatinnen und
-Kandidaten ohne gestalterische Berufsmatur ist ein einjähriges geregeltes und qualifizierendes
-Fachpraktikum erforderlich.
-Eignungsabklärung obligatorisch.
-SCHWEIZERISCHE HOCHSCHULE FÜR LANDWIRTSCHAFT (SHL)
-Studiengang Agronomie
-verwandter Beruf
-
-15003
-
-Landwirt/in
-
-15004
-
-Landwirt/in mit Spezialrichtung
-Biolandbau
-
-16002
-
-Obstbauer/-bäuerin
-
-16102
-
-Winzer/in
-
-16402
-
-Geflügelzüchter/in
-
-17006
-
-Gemüsegärtner/in
-
-18101
-
-Bereiter/in
-
-18102
-
-Pferdepfleger/in
-
-18103
-
-Tierpfleger/in
-
-21502
-
-Käser/in
-
-21602
-
-Molkerist/in
-
-21603
-
-Milchtechnologe/in
-
-43902
-
-Landmaschinenmechaniker/in
-
-65309
-
-Biologielaborant/in
-
-verwandter Beruf
-
-19101
-
-Forstwart/in
-
-teilweise verwandte Berufe
-
-17008
-
-Gärtner/in Baumschule
-
-17009
-
-Gärtner/in Stauden
-
-teilweise verwandte Berufe
-
-Studiengang Forstwirtschaft
-
-17010
-
-Gärtner/in Garten- und
-Landschaftsbau
-
-30002
-
-Säger/in
-
-30302
-
-Zimmermann / Zimmerin
-
-Studiengang Lebensmitteltechnologie
-verwandte Berufe
-
-21502
-
-Käser/in (bis 2003)
-
-21602
-
-Molkerist/in (bis 2003)
-
-21603
-
-Milchtechnologe/in
-
-21103
-
-Bäcker/in-Konditor/in
-
-21203
-
-Konditor/in – Confiseur/-euse
-
-21414
-
-Lebensmitteltechnologe/in
-
-21803
-
-Metzger/in Fleischgewinnung
-
-21804
-
-Metzger/in Verarbeitung
-
-21805
-
-Metzger/in Veredlung
-
-21003
-
-Müller/in Lebensmittel
-
-21004
-
-Müller/in Tiernahrung
-
-22602
-
-Weintechnologe/in
-
-37003
-
-Chemikant
-
-65309
-
-Biologielaborant/in
-
-65307
-
-Chemielaborant/in
-
-70603
-
-Drogist/in
-
-70402
-
-Pharma-Assistentin
-
-79003
-
-Koch / Köchin
-
-15003
-
-Landwirt/in
-
-15004
-
-Landwirt/in mit Spezialrichtung
-Biolandbau
-
-79613
-
-Fachfrau Hauswirtschaft EFZ
-
-68200
-
-Kauffrau/-mann, Erweiterte
-Grundbildung
-
-68300
-
-Kauffrau/-mann, Basisbildung
-
-71200
-
-Detailhandelsfachfrau/-fachmann
-EFZ Beratung aus
-Branchengruppe Lebensmittel
-(Nahrungs- und Genussmittel,
-Bäckerei/ Konditorei/Confiserie,
-Fleischwirtschaft, Kiosk); übrige
-Detailhandelsangestellte gelten
-als teilweise verwandter Beruf
-
-71300
-
-Detailhandelsfachfrau/-fachmann
-EFZ Bewirtschaftung aus
-Branchengruppe Lebensmittel
-(Nahrungs- und Genussmittel,
-Bäckerei/ Konditorei/Confiserie,
-Fleischwirtschaft, Kiosk); übrige
-Detailhandelsangestellte gelten
-als teilweise verwandter Beruf
-
-teilweise verwandter Beruf
-
-78704
-
-Restaurationsfachfrau/-fachmann
-
-Anhang 2
-Zu Artikel 52 Absatz 2 Fachhochschulverordnung
-Gleichwertige schulische Vorbildung und Berufsausbildung / mit der Berufs-, gymnasialen oder
-Fachmaturität vergleichbare Abschlüsse
-1. Anerkennung schulischer Vorbildungen
-1.1 Als gleichwertig mit dem von der EDK anerkannten Fachmaturitätszeugnis gelten auch
-Abschlüsse einer von der EDK anerkannten 3-jährigen Diplom- sowie Fachmittelschule.
-1.2 Für die kantonal geregelten Studiengänge im Bereich Musik und Theater, Soziale Arbeit,
-Gestaltung und Kunst gelten die Regelungen der EDK.
-1.3 Diplom einer Technikerschule, Höheren Fachschule für Wirtschaft und Höheren Fachschule für
-Gestaltung.
-1.4 Patente für Primarlehrerinnen und Primarlehrer, Kindergärtnerinnen und Kindergärtner und
-Hauswirtschaftslehrerinnen und Hauswirtschaftslehrer.
-1.5 Diplom einer Fachhochschule oder einer Vorgängerschule.
-1.6 Stufendiplom der bernischen Lehrerinnen- und Lehrerbildung.
-1.7 Ausländische Vorbildungsausweise, die gemäss der Liste der Rektorenkonferenz der Schweizer
-Universitäten (CRUS), Kommission für Zulassung und Aequivalenzen, das Studium an einer
-schweizerischen universitären Hochschule ermöglichen.
-1.8 Ausländische Vorbildungsausweise, denen vom Bundesamt für Berufsbildung und Technologie
-(BBT) die Gleichwertigkeit zu einer eidgenössischen Berufsmaturität bescheinigt worden ist.
-2. Anerkennung von Berufsausbildungen
-2.1 Ausländische Ausweise, denen von der für die Anerkennung zuständigen Instanz die
-Gleichwertigkeit zu einem eidgenössischen Fähigkeitsausweis in einem der Studienrichtung
-verwandten Beruf bescheinigt worden ist.
-2.2 Als gleichwertig zu einem eidgenössischen Fähigkeitsausweis anerkannte ausländische
-Ausweise, wenn die Ausbildung mindestens 3 Jahre gedauert hat und mit einer im
-Ausbildungsland staatlich anerkannten Prüfung abgeschlossen worden ist.
-Anhang
+Anhang 1 und 2... [Aufgehoben am 12. 3. 2008]
+Anhang 3
 5.5.2004 V
 BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 Änderungen
@@ -2537,3 +1055,15 @@ BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 BAG 06–78, in Kraft am 1. 9. 2006 bzw. 1. 8. 2007 (Art. 66 Absätze 1 und 2)
 13.9.2006 V
 Personalverordnung, BAG 06–100 (II.), in Kraft am 1. 1. 2007
+12.3.2008 V
+BAG 08–36, in Kraft am 1. 6. 2008
+Übergangsbestimmungen
+
+1. Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von
+Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht wurden, entscheidet die
+Erziehungsdirektion.
+2. Zeitguthaben, die vor dem 1. Juni 2008 entstanden sind, können gemäss Artikel 22b finanziell
+abgegolten werden.
+3. Der Schulrat nimmt die Befugnis gemäss Artikel 49 Absatz 2 erstmals im Hinblick auf den Beginn
+des Studienjahres 2008/2009 wahr. Bis und mit dem Studienjahr 2007/2008 gelten die bisherigen
+Bestimmungen.
