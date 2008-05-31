@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101108/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/101125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -94,12 +94,11 @@ sont aménagés et exploités selon les directives d'un projet de mise en résea
 
 c
 
-ne sont pas répertoriés dans un inventaire national ou cantonal des biotopes,
+... [Abrogée le 12. 3. 2008]
 
 d
 
-ne sont pas assurés en tant que surfaces ou objets de protection de la nature par un contrat
-cantonal d'exploitation,
+... [Abrogée le 12. 3. 2008]
 
 e
 
@@ -119,17 +118,16 @@ l'exploitation ciblées de surfaces de compensation écologique, conformément �
 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation
 écologique dans l'agriculture (ordonnance sur la qualité écologique, OQE) [RS 910.14]. Il englobe en règle
 générale au moins le territoire d'une commune; des solutions intercommunales doivent être recherchées.
-2 Le projet de mise en réseau doit présenter et motiver l'état initial, l'état final et les objectifs à atteindre
+2 Le projet de mise en réseau doit présenter l’état initial et l’état final ainsi que décrire les objectifs et la
 
-dans le cadre de l'alinéa 3, ainsi que décrire les étapes de la réalisation.
-3 L'objectif doit être la promotion et la conservation de la diversité floristique et faunistique; le potentiel de
+réalisation conformément aux exigences minimales visées à l’annexe 2 de l’OQE [RS 910.14]. [Teneur du
+12. 3. 2008]
+3
 
-développement spécifique de la flore et de la faune du secteur concerné doit être pris en considération.
-4 La diversité doit être recherchée par la promotion et la conservation d'espèces animales et végétales
+... [Abrogé le 12. 3. 2008]
 
-choisies, en particulier dans les secteurs caractérisés par un nombre restreint d'éléments du paysage et
-par une faible biodiversité ainsi que dans les régions dans lesquelles vivent des espèces animales et
-végétales menacées.
+4 ... [Abrogé le 12. 3. 2008]
+
 Art. 15
 2. Règles d'exploitation et situation [Teneur du 3. 9. 2003]
 1 Les règles d'exploitation particulières, nécessaires à la promotion des espèces animales et végétales
@@ -141,8 +139,10 @@ désignées dans le projet de mise en réseau, doivent être inscrites dans le p
 supérieur, les surfaces et les objets doivent être aménagés de préférence le long des cours d'eau, des
 lisières des forêts ou comme extension à des surfaces existantes de compensation écologique et de
 protection de la nature. [Teneur du 3. 9. 2003]
-3 ... [Abrogé le 3. 9. 2003]
+3 L’OAN peut, en accord avec l’Office des affaires communales et de l’organisation du territoire (OACOT),
 
+édicter des directives internes relatives à l’exécution des exigences minimales en matière de mise en
+réseau. [Teneur du 12. 3. 2008]
 Art. 15a [Teneur du 3. 9. 2003]
 3. Organisme responsable
 1 Un organisme responsable élabore le projet de mise en réseau et consulte ce faisant les autorités
@@ -159,9 +159,9 @@ Art. 16 [Teneur du 3. 9. 2003]
 4. Approbation et réalisation
 1 L’organisme responsable fait parvenir pour approbation, sous forme imprimée comme électronique, le
 
-projet de mise en réseau à l’Office des affaires communales et de l’organisation du territoire (OACOT) au
-plus tard à la fin du mois de décembre qui précède l’année pour laquelle des subventions à la mise en
-réseau doivent être demandées pour la première fois. [Teneur du 18. 10. 2006]
+projet de mise en réseau à l’OACOT [Teneur du 12. 3. 2008] au plus tard à la fin du mois de décembre qui
+précède l’année pour laquelle des subventions à la mise en réseau doivent être demandées pour la
+première fois. [Teneur du 18. 10. 2006]
 2 L'OACOT approuve le projet de mise en réseau pour autant que toutes les conditions sont remplies. Il
 
 consulte au préalable les services cantonaux directement concernés par l'exécution.
@@ -176,9 +176,10 @@ Art. 17 [Teneur du 3. 9. 2003]
 organisation spécialisée à laquelle l’OAN fait appel et reconnue au sens de l’article 17a [Teneur du 18. 10.
 2006] vérifie l'état de la réalisation sur la base d'un rapport de l'organisme responsable et établit un bilan
 avec l'organisme responsable et l'OACOT.
-2 S'il s'avère que les objectifs de réalisation ne peuvent pas être atteints, l'organisme responsable modifie
+2 S'il s'avère que les objectifs de réalisation ne peuvent pas être atteints dans le cadre des directives
 
-le projet de mise en réseau à la fin de la sixième année civile, sous réserve d'approbation par l'OACOT, ou
+visées à l’annexe 2, chiffre 2 de l’OQE [Teneur du 12. 3. 2008] , l'organisme responsable modifie le projet de
+mise en réseau à la fin de la sixième année civile, sous réserve d'approbation par l'OACOT, ou
 l'abandonne. L'OACOT peut aussi décider de l'abandon, en particulier s'il n'existe plus d'organisme
 responsable.
 3 Si le projet de mise en réseau n'est pas abandonné, il continue d'exister pour six autres années civiles
@@ -202,15 +203,15 @@ comparables.
 
 recommande d’éventuelles mesures de perfectionnement professionnel.
 Art. 18 [Teneur du 3. 9. 2003]
-
 Montant des subventions
-1 La subvention à la mise en réseau s'élève à 5 francs par are de surface subventionnée et par arbre
 
-subventionné; cette somme comprend le montant des aides financières octroyées par la Confédération
-pour la promotion de la mise en réseau conformément à l'OQE.
-2 Le montant de la subvention est fixé en fonction de la situation au jour de référence au sens de l'article 9
+1 Pour la mise en réseau, le canton peut verser des subventions dans les limites fixées par l’article 7,
 
-OQE [RS 910.14].
+alinéa 2 OQE; ces subventions comprennent l’aide financière de la Confédération selon l’article 7, alinéa 1
+OQE. [Teneur du 12. 3. 2008]
+2 Le montant des subventions [Teneur du 12. 3. 2008] est fixé en fonction de la situation au jour de
+
+référence au sens de l'article 9 OQE [RS 910.14].
 Art. 19 [Teneur du 3. 9. 2003]
 Durée d'utilisation obligatoire et exploitation
 1 Les exploitants et exploitantes ont l'obligation d'exploiter les surfaces ou les objets pendant une durée
@@ -276,49 +277,55 @@ Le canton peut soutenir les exploitants et exploitantes de surfaces et d’objet
 constituent une condition préalable à l’octroi de subventions fédérales.
 Art. 20b [Introduit le 12. 9. 2001]
 Droit aux subventions
-
 Les subventions ne peuvent être versées qu'à des exploitants et exploitantes qui ont droit à des
+
 paiements directs selon l'OPD.
 Art. 20c [Introduit le 12. 9. 2001]
 Parcelles et objets donnant droit à subvention
-Les prairies extensives, les prairies peu intensives, les surfaces à litière, les haies, bosquets champêtres
-et berges boisées, et les arbres fruitiers haute-tige au sens de l'article 40 OPD [RS 910.13] donnent droit à
-subvention s'ils
+Les surfaces et objets de compensation écologique visés à l’article 40 OPD [RS 910.13] et au chiffre 3.1
+de l’annexe de l’OPD donnent droit à subvention s’ils [Teneur du 12. 3. 2008]
 a
 
 sont d'une qualité biologique particulière (art. 20d),
 
 b
 
-ne sont pas répertoriés dans un inventaire national ou cantonal des biotopes et
+ne sont pas répertoriés dans un inventaire national ou cantonal des biotopes, [Teneur du 12. 3.
+2008]
 
 c
 
 ne sont pas assurés en tant que surfaces ou objets de protection de la nature par un contrat
-cantonal d'exploitation. [Teneur du 3. 9. 2003]
+cantonal d'exploitation, [Teneur du 3. 9. 2003]
+
+d
+
+ont été déclarés en tant que surfaces et objets de compensation écologique lors du relevé des
+données agricoles de l’année en cours et [Introduite le 12. 3. 2008]
+
+e
+
+font partie de la surface agricole utile. [Introduite le 12. 3. 2008]
 
 Art. 20d [Introduit le 12. 9. 2001]
 Exigences en matière de qualité biologique
 1 Les parcelles et objets sont de qualité biologique particulière lorsqu'ils remplissent les exigences
 
 minimales de l'annexe 1 de l'OQE [RS 910.14].
-2 Les prairies extensives ou peu intensives ainsi que les surfaces à litière situées à 1100 mètres d'altitude
+2 La détermination de la qualité biologique des surfaces et objets donnant droit à subvention est réglée
 
-ou plus doivent présenter les plantes-indicateurs de la liste B (clé pour le Nord des Alpes) des dispositions
-techniques d'exécution du 1er mai 2001 de l'annexe 1 de l'OQE [RS 910.14], édictées par l'Office fédéral
-de l'agriculture (OFAG). Les prairies extensives ou peu intensives ainsi que les surfaces à litière situées
-plus bas doivent présenter les plantes-indicateurs de la liste C (clé pour le Nord des Alpes) de ces mêmes
-dispositions techniques d'exécution. [Teneur du 3. 9. 2003]
+par l’article 20 OQE. [Teneur du 12. 3. 2008]
 3 ... [Abrogé le 3. 9. 2003]
 
 Art. 20e [Teneur du 3. 9. 2003]
 Montant de la subvention
-1 La subvention s'élève à 5 francs par are de surface subventionnée et à 20 francs par arbre; ces
+1 Pour la qualité biologique, le canton peut verser des subventions dans les limites prévues par l’article 7,
 
-montants comprennent les aides financières de la Confédération pour la promotion de la qualité selon
-l'OQE.
-2 Il est fixé en fonction de la situation au jour de référence au sens de l'article 9 OQE [RS 910.14].
+alinéa 2 OQE; ces subventions comprennent l’aide financière de la Confédération selon l’article 7, alinéa 1
+OQE. [Teneur du 12. 3. 2008]
+2 Les subventions sont fixées [Teneur du 12. 3. 2008] en fonction de la situation au jour de référence au
 
+sens de l'article 9 OQE [RS 910.14].
 Art. 20f [Introduit le 12. 9. 2001]
 Durée d'utilisation obligatoire et exploitation
 1 L'exploitant ou exploitante est obligée d'exploiter les parcelles ou les objets pendant une durée minimale
@@ -406,7 +413,6 @@ lorsque les conditions de l'article 14 OQE [RS 910.14] sont remplies.
 2 Si les conditions temporelles ne peuvent pas être respectées en raison d'un changement d'exploitant ou
 
 d'exploitante, il ne sera pas exigé de remboursement des subventions.
-
 3 Si le projet de mise en réseau est abandonné en application de l'article 17, alinéas 2 et 3, les
 
 subventions à la mise en réseau seront versées jusqu'au moment de l'abandon; il ne sera pas exigé de
@@ -414,6 +420,7 @@ remboursement des subventions pour des prestations déjà fournies.
 4 Si des exploitants ou exploitantes renoncent à des subventions à la mise en réseau en application de
 
 l'article 19, alinéa 4, il ne sera pas exigé de remboursement des subventions pour des prestations déjà
+
 fournies.
 5 Si l'organisme responsable a confirmé (art. 20, al. 4) par erreur que des directives claires du projet de
 
@@ -421,20 +428,47 @@ mise en réseau ont été respectées, l'OAN [Teneur du 18. 10. 2006] peut exige
 subventions versées en trop.
 5. Protection des plantes dans l'agriculture
 Art. 21
-Principe, Station phytosanitaire [Teneur du 18. 10. 2006]
+Organes d’exécution [Teneur du 12. 3. 2008]
 1 Afin de protéger les plantes agricoles cultivées et les surfaces affectées à l’agriculture contre des
 
 organismes nuisibles, l’OAN gère une Station phytosanitaire qui exécute des mesures de prévention et de
 lutte appropriées et ménageant l’environnement selon l’ordonnance fédérale du 28 février 2001 sur la
 protection des végétaux (OPV) [RS 916.20]. [Teneur du 18. 10. 2006]
-2 ... [Abrogé le 18. 10. 2006]
+2 Les mesures de lutte contre le feu bactérien suivantes, indemnisées selon l’article 26b, incombent aux
+
+communes: [Teneur du 12. 3. 2008]
+a
+
+information de la population sur l’obligation d’annoncer, les interlocuteurs, la situation
+phytosanitaire, les mesures et la procédure de lutte;
+
+b
+
+réception et traitement des annonces de soupçon d’infection;
+
+c
+
+éloignement et élimination des plantes ou parties de plantes infectées;
+
+d
+
+désignation des objets protégés et conclusion de contrats d’exploitation;
+
+e
+
+surveillance du territoire;
+
+f
+
+rapport et décompte des indemnisations à la Station phytosanitaire selon l’article 26b.
+
 3 L'OAN [Teneur du 22. 10. 2003] peut confier des tâches déterminées à d'autres personnes et
 
 organisations et les indemniser à ce titre.
-4 Pour surveiller l’état de santé des plantes cultivées ou les dangers pesant sur les surfaces affectées à
+4 Pour surveiller l’état de santé des plantes cultivées et les dangers pesant sur les surfaces affectées à
 
-l’agriculture, les collaborateurs et collaboratrices de l’OAN ont à tout moment, sans préavis, accès aux
-terrains. [Teneur du 18. 10. 2006]
+l’agriculture, les collaborateurs et collaboratrices de l’OAN et des communes sont en tout temps habilités à
+accéder sans préavis aux biens-fonds. [Teneur du 12. 3. 2008]
 Art. 22
 Déclaration obligatoire
 Les exploitants et exploitantes qui constatent sur leur bien-fonds ou un bien-fonds voisin la présence
@@ -468,13 +502,62 @@ Art. 22b [Introduit le 3. 9. 2003]
 
 et détruire les organismes nuisibles visés [Teneur du 18. 10. 2006] ; au cas où la parcelle n'est pas
 exploitée, ces mesures doivent être prises par les propriétaires.
+
 3 La Station phytosanitaire fixe à cette fin un délai approprié.
 4 Si des règles d'exploitation selon la législation sur l'agriculture sont applicables aux parcelles
 
 concernées, elles doivent être respectées.
-Art. 23
+Art. 23 [Teneur du 12. 3. 2008]
+3. Lutte contre le feu bactérien
+1 La lutte contre le feu bactérien a en priorité pour objet les objets protégés et l’espace qui les entoure
 
-... [Abrogé le 18. 10. 2006]
+dans un rayon de 500 mètres; les objets protégés sont notamment:
+a
+
+les cultures commerciales de fruits à pépins,
+
+b
+
+les pépinières avec des plantes hôtes du feu bactérien,
+
+c
+
+les vergers d’arbres fruitiers à pépins haute-tige particulièrement précieux.
+
+2 La culture et la plantation des plantes hôtes du feu bactérien particulièrement susceptibles d’être
+
+infectées, visées à l’annexe 1, sont interdites sur tout le territoire cantonal.
+3 A des fins de prévention, la Station phytosanitaire peut
+
+a
+
+fixer, en accord avec le vétérinaire cantonal ou la vétérinaire cantonale et les associations
+d’apiculteurs et apicultrices, des restrictions de temps et de lieu pour le déplacement de colonies
+d’abeilles,
+
+b
+
+décider un arrachage préventif du Cotonéaster (cotonéaster à feuilles entières, alisier nain).
+
+4 L’OAN peut édicter des directives internes à l’administration après consultation des associations
+
+communales, concernant notamment
+a
+
+la délimitation des objets protégés,
+
+b
+
+la surveillance du territoire,
+
+c
+
+les rapports,
+
+d
+
+les demandes et les décomptes.
+
 Art. 24
 Subventions cantonales
 1. Condition préalable à l'obtention de subventions fédérales
@@ -482,7 +565,7 @@ Lorsque le versement de subventions fédérales est soumis à la condition que d
 soient accordées, le canton peut se contenter de verser la prestation minimale définie dans la législation
 fédérale.
 Art. 25
-3. Contributions à la prévention et à la lutte contre les organismes nuisibles [Teneur du 12. 9. 2001]
+2. Contributions à la prévention, à la lutte et aux plantations de remplacement [Teneur du 12. 3. 2008]
 1 Le canton peut subventionner les frais de la prévention et de la lutte contre les organismes nuisibles
 
 [Teneur du 12. 9. 2001] si
@@ -505,7 +588,12 @@ de la Station phytosanitaire.
 
 été réduite ou perdue suite à des mesures de défense contre les organismes nuisibles ordonnées par les
 autorités. [Teneur du 12. 9. 2001]
+4 Une subvention atteignant au plus 50% des coûts engendrés, mais au plus 50 francs par arbre, peut
+
+être accordée aux communes qui soutiennent financièrement le remplacement approprié des arbres
+fruitiers à pépins haute-tige abattus dans le cadre de la lutte contre le feu bactérien. [Introduit le 12. 3. 2008]
 Art. 26
+
 3. Demandes de subvention
 1 Les demandes de subvention doivent être déposées à la Station phytosanitaire avant la mise en uvre de
 
@@ -522,6 +610,36 @@ Art. 26a [Introduit le 18. 10. 2006]
 
 subventionnés par la Confédération, pour autant que le versement de subventions cantonales constitue
 une condition préalable à l’octroi de subventions fédérales.
+Art. 26b [Introduit le 12. 3. 2008]
+Indemnisation des mesures de lutte des communes contre le feu bactérien
+1 Les indemnités forfaitaires suivantes peuvent être accordées pour les frais d’éloignement, complet ou au
+
+niveau du sol, des plantes infectées auquel l’exploitant ou l’exploitante procède lui-même ou elle-même en
+accord avec la personne chargée du contrôle par la commune:
+a
+
+selon la circonférence, de 50 à 300 francs par arbre,
+
+b
+
+40 francs par arbuste,
+
+c
+
+12,50 francs par mètre carré de plantes tapissantes.
+
+2 Les charges des communes en personnel pour les contrôles et les mesures de lutte sont indemnisées
+
+par un montant forfaitaire compris entre 25 et 50 francs au plus par heure, selon les exigences requises de
+la part du personnel employé; les taux d’indemnisation des frais sont définis selon l’article 6, alinéa 1 de
+l’ordonnance fédérale du 6 décembre 1994 concernant les aides financières pour les indemnités versées
+en vertu de la loi sur l’agriculture (ordonnance sur les indemnités dans l’agriculture) [RS 916.013].
+3 Les dépenses en machines supportées par les communes et par les personnes mandatées par elles
+
+sont indemnisées en fonction des coûts d’intervention, qui doivent être calculés selon le prix d’acquisition,
+la durée d’utilisation, la mise à contribution annuelle et les frais d’exploitation de la machine concernée; les
+taux recommandés par la Station de recherche Agroscope Reckenholz-Tänikon (ART) sont considérés
+comme des valeurs indicatives.
 6. Subventions à l'exploitation
 Art. 27 [Teneur du 18. 10. 2006]
 Principe [Teneur du 18. 10. 2006]
@@ -543,10 +661,10 @@ des paysages traditionnels précieux risquent d’être perdus.
 s’applique pour le versement des subventions à l’exploitation.
 Art. 28 [Teneur du 18. 10. 2006]
 Personnes ayant droit aux subventions [Teneur du 18. 10. 2006]
-
 Ont droit aux subventions les exploitants et exploitantes domiciliés dans le canton de Berne, qui ont droit
 à des paiements directs selon l’OPD.
 Art. 29
+
 Montant des subventions à l’exploitation [Teneur du 18. 10. 2006]
 1 Les subventions à l’exploitation s’élèvent à 260 francs au plus par hectare et par année. [Teneur du 18.
 
@@ -605,11 +723,11 @@ demandes de subvention sur la base de l'avis de dommage déposé par la commune 
 qui suivent la date à laquelle a été causé le dommage ou la date de sa constatation.
 8. Accès aux données et voies de droit
 Art. 34
-
 Accès aux données
 1 Afin de relever et de contrôler les données qui sont nécessaires au versement des subventions prévues
 
 par la présente ordonnance, l'OAN [Teneur du 18. 10. 2006] est autorisé à accéder, par une procédure
+
 d'appel, aux banques de données suivantes de l'Intendance cantonale des impôts: [Teneur du 27. 1. 1999]
 a
 
@@ -647,42 +765,15 @@ peuvent être contestées par voie de recours auprès du Tribunal administratif 
 
 la procédure et la juridiction administratives [RSB 155.21].
 9. Dispositions transitoires et finales
-Art. 36
-Mesures de compensation écologique prises par les organismes responsables sur le plan local ou régional
-1 Lorsque le plan communal de développement du paysage n'est pas terminé ou qu'il ne concorde pas
-
-avec une zone de protection des eaux souterraines nouvellement créée, ou lorsqu'un plan de
-développement du paysage déjà approuvé ne remplit pas encore toutes les exigences de l'annexe 2 de
-l'OQE [RS 910.14], des subventions peuvent être versées si les conditions de l'article 12, lettres b à d sont
-remplies. [Teneur du 12. 9. 2001]
-2 Si des parcelles ou objets dont la création est prévue sont inscrits dans un contrat d'exploitation, un
-
-projet de concept de la compensation écologique doit être déposé à l'Office des affaires communales et de
-l'organisation du territoire, qui en examine l'opportunité.
-3 La confirmation de l'opportunité de ce concept donnée par l'Office des affaires communales et de
-
-l'organisation du territoire ou la confirmation émanant de l'organisme responsable selon laquelle le projet
-s'en tient à des parcelles et objets existants doit être jointe à l'inscription préalable.
-4 Des subventions cantonales seront versées selon la présente réglementation au plus tard jusqu'au 31
-
-décembre 2003. [Teneur du 12. 9. 2001]
-Art. 37
-2. Exercice 1998
-1 Pour l'exercice 1998, aucune inscription préalable n'est requise.
-2 La confirmation prévue à l'article 36, 3e alinéa est jointe à la demande de subvention.
-
-Art. 38
-3. Interdiction de traiter des pieds individuels avec des produits phytosanitaires
-
-Lorsque les organismes responsables ont conclu avant l'entrée en vigueur de la présente ordonnance des
-contrats portant sur des parcelles en culture extensive, des bordures de protection des champs ou des
-jachères florales, l'article 16, 1er alinéa, lettre c ne s'applique pas à la première période de validité du
-contrat.
+Art. 36 à 38
+... [Abrogés le 12. 3. 2008]
 Art. 39
 ... [Abrogé le 3. 9. 2003]
 Art. 40
 Modification d'un acte législatif
-L'ordonnance du 4 juillet 1990 sur la protection du sol [RSB 825.111] est modifiée comme suit:
+L'ordonnance du 4 juillet 1990 sur la protection du sol [Abrogée par O du 29. 10. 2008 sur l'organisation et les
+tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB
+152.221.191] est modifiée comme suit:
 Art. 41
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -695,12 +786,23 @@ espèces végétales et animales constituant un danger général,
 Art. 42
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 1998, exception faite de l'article 28, lettre b.
+
 2 L'article 28, lettre b entre en vigueur le 1er janvier 2002.
 
 Berne, 5 novembre 1997
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
+Annexe 1 [Introduite le 12. 3. 2008]
+à l’article 23
+Plantes hôtes du feu bactérien(Erwinia amylovora)particulièrement susceptibles d’être infectées
+Chaenomeles (cognassier du Japon)
+Cotoneaster (cotonéaster à feuilles entières, alisier nain)
+Crataegus (aubépine)
+Eriobotrya (bibacier)
+Photinia davidiana et Photinia nussia (stranvaesia)
+Pyracantha (buisson ardent)
+Ornements des espèces Cydonia (cognassier) et Pyrus (poirier)
 Appendice
 5.11.1997 O
 ROB 97–111; en vigueur dès le 1. 1. 1998
@@ -720,7 +822,6 @@ ROB 00–55; en vigueur dès le 1. 1. 2000
 ROB 01–69; en vigueur dès le 1. 5. 2001 et le 1. 12. 2001 (art. 25, alinéas 1 et 3)
 Dispositions transitoires
 Année de subventionnement 2001
-
 1. Les subventions selon les articles 15, 15a et 20e peuvent être versées à partir de l'année de
 subventionnement 2001. Les articles 20 et 20k sont réservés.
 2. Une demande préalable au sens de l'article 20h, alinéa 1 n'est pas nécessaire au cours de
@@ -766,3 +867,16 @@ Dispositions transitoires
 Si une planification de mise en réseau a débuté avant le 31 décembre 2005, elle est alors aussi approuvée
 si le projet de mise en réseau n’a – contrairement aux prescriptions de l’article 16, alinéa 1 – pas été remis
 sous forme électronique.
+12.3.2008 O
+ROB 08–39; en vigueur dès le 1. 1. 2008 et le 1. 6. 2008
+Disposition transitoire
+Si l’ordonnance du Département fédéral de l’économie (DFE) du 15 avril 2002 sur les végétaux interdits
+[RS 916.205.1] ne contient pas déjà des interdictions de cultiver et de planter, l’interdiction de cultiver et de
+planter selon l’article 23, alinéa 2 s’applique à partir du 1er juin 2010.
+Entrée en vigueur
+1. La présente modification entre en vigueur le 1er juin 2008, à l’exception des articles 17, alinéa 2,
+18, 20c, 20d, alinéa 2 et 20e.
+2. Les articles 17, alinéa 2, 18, 20c, 20d, alinéa 2 et 20e entrent en vigueur avec effet rétroactif au
+1er janvier 2008.
+Limitation de la durée de validité
+L’article 25, alinéa 4 sera d’office abrogé le 31 décembre 2013.
