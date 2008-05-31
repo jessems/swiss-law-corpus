@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63135/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/63137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "pdf"
 ---
@@ -690,34 +690,37 @@ besteht.
 
 Art. 56
 
-Erkennungsdienstliche Massnahmen
+Erkennungsdienstliche Massnahmen 15
 
-1 Die Polizei kann erkennungsdienstliche Massnahmen in den durch die Strafprozessordnung 7 vorgesehenen Fällen
+1 Die Polizei kann nebst den in der Strafprozessordnung 7 vorgesehenen Fällen erkennungsdienstliche Massnahmen
+vornehmen an Personen:
 
-vornehmen:
 1.
 
-wenn eine Identitätsfeststellung auf andere Weise nicht möglich ist;
+deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten feststellen lässt;
 
-2. 14
+2.
 
-an Personen, die zu einer unbedingten Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende
-therapeutische Massnahme oder eine Verwahrung gemäss dem Schweizerischen Strafgesetzbuch 9 verhängt ist;
+die zu einer unbedingten Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde
+Massnahme gemäss dem Strafgesetzbuch 9 verhängt wurde;
 
 3.
 
-an Personen, die des Landes verwiesen werden oder gegen die eine Einreisesperre besteht;
+die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden;
 
 4.
 
-an Personen, gegen die wiederholt Fahndungen eingeleitet werden mussten.
+die des Landes verwiesen werden, sich in Auslieferungshaft befinden oder gegen die eine Einreisesperre besteht.
 
 2 Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme daktyloskopischer Abdrucke, fotografische
 Aufnahmen, die Feststellung körperlicher Merkmale, Messungen und Handschriftproben sowie die Abnahme von
-genetischen Spurenträgern. 13
-3 Besteht kein hinreichender Grund für die Registrierung erkennungsdienstlicher Unterlagen, sind deren Vernichtung
+genetischen Spurenträgern.
+3 Die Polizei kann darüber hinaus im Rahmen von datenbasierenden Analyse-Recherchen unter anderem auch
+erkennungsdienstliche Massnahmen vornehmen, wenn Tatsachen die Annahme rechtfertigen, dass solche
+Massnahmen zur Aufklärung bereits begangener oder künftiger Vergehen und Verbrechen notwendig sind.
+4 Besteht kein hinreichender Grund für die Registrierung erkennungsdienstlicher Unterlagen, sind deren Vernichtung
 sowie die Entfernung entsprechender Registraturhinweise von Amtes wegen vorzunehmen; Betroffene können bei der
-zuständigen Direktion die Durchsetzung dieser Bestimmungen verlangen. 13
+Direktion die Durchsetzung dieser Bestimmungen verlangen.
 
 Art. 57
 
@@ -733,6 +736,7 @@ Art. 58
 Vorladung
 
 1 Die Polizei kann eine Person unter Angabe des Zwecks vorladen, wenn dies zur Durchführung
+
 erkennungsdienstlicher Massnahmen oder einer Befragung notwendig ist.
 2 Der Vorgeladene ist auf die Folgen des Nichtbeachtens der Vorladung hinzuweisen.
 
@@ -829,6 +833,7 @@ wenn sie sich einer freiheitsentziehenden Massnahme durch Flucht entzogen hat;
 2.
 
 zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordnete Wegweisung, Ausweisung,
+
 Landesverweisung oder Auslieferung.
 3 Vorbehalten bleiben polizeiliche Festnahmen aufgrund anderer Gesetze.
 
@@ -922,8 +927,8 @@ wenn Verdacht besteht, dass sich dort eine Person befindet, die widerrechtlich f
 3.
 
 wenn Verdacht besteht, dass sich dort eine Person oder eine Sache befindet, die festgenommen beziehungsweise
-sichergestellt werden darf.
 
+sichergestellt werden darf.
 Art. 70
 
 2. Verfahren
@@ -1014,7 +1019,6 @@ sie vom Berechtigten trotz Aufforderung nicht binnen angemessener Frist abgeholt
 
 2 Die Sache ist durch öffentliche Versteigerung zu verwerten; bleibt die Versteigerung erfolglos, wäre sie von
 vornherein ausssichtslos oder würden die Kosten der Versteigerung voraussichtlich den zu erwartenden Erlös
-
 übersteigen, kann die Sache freihändig verkauft werden.
 3 Der Erlös tritt an die Stelle der verwerteten Sache.
 4 Sachen, deren Verwertung nicht möglich ist, können vernichtet werden, insbesondere wenn sie erhebliche
@@ -1100,6 +1104,7 @@ Art. 82
 Anwendbarkeit der Verwaltungsrechtspflegeverordnung
 
 Für die Zulassung zur Beschwerde, den Inhalt der Beschwerdeschrift und das Beschwerdeverfahren gelten die
+
 Bestimmungen der Verwaltungsrechtspflegeverordnung 10 über die Beschwerde.
 IX.
 
@@ -1107,87 +1112,28 @@ POLIZEILICHE DATEN
 
 Art. 83
 
-Grundsatz
+Polizeiliche Daten 16
 
-Art. 83
+1 Die Polizei führt im Rahmen der Datenschutzgesetzgebung 17 die zur Erfüllung ihrer Aufgaben notwendigen
 
-Grundsatz
-
-1 Die Polizei führt jene Akten und Registraturen, die zur Erfüllung ihrer Aufgaben notwendig sind oder zu deren
-Führung sie durch besondere Bestimmungen der Gesetzgebung verpflichtet ist.
-2 Jeder kann in die polizeilichen Registraturen, die seine Person betreffen, Einsicht nehmen; die Einsichtnahme kann
-bei trölerisch gestellten Begehren verweigert werden.
+Datensammlungen; sie kann dazu insbesondere auch besonders schützenswerte Daten und Persönlichkeitsprofile
+bearbeiten, soweit es zur Erfüllung ihrer Aufgaben unentbehrlich ist.
+2 Sie kann anderen Polizeiorganen zu deren Aufgabenerfüllung Auskünfte erteilen und Daten weitergeben.
+3 An andere Verwaltungsbehörden, an Strafverfolgungsbehörden und an Gerichte dürfen Daten nur weitergegeben
+werden, wenn dies zu deren Aufgabenerfüllung erforderlich ist oder wenn die Polizei durch besondere Bestimmungen
+dazu verpflichtet ist.
+4 Verwaltungs- und Strafverfolgungsbehörden sowie Gerichte gewähren der Polizei zur Erfüllung deren Aufgaben
+Einsicht in ihre Akten oder erteilen die notwendigen Auskünfte und geben ihnen die nötigen Daten weiter.
 
 Art. 84
 
-Geheimhaltung, Datenschutz
+Abrufverfahren 16
 
-1 Die polizeilichen Akten und Registraturen sind unter Vorbehalt besonderer Bestimmungen geheim.
-2 Sie müssen vor Missbräuchen geschützt werden.
-3 Die Verwendung von Informationen für wissenschaftliche und statistische Zwecke ist erlaubt, sofern die
-Identifizierung betroffener Personen verunmöglicht wird.
-
-Art. 85
-
-Amtshilfe
-
-1 Zwischen Polizeidienststellen und Polizeibehörden dürfen Informationen zur Erfüllung polizeilicher Aufgaben
-übermittelt werden.
-2 Andern Amtsstellen und Behörden dürfen Informationen nur übermittelt werden, wenn dies zur Erfüllung der
-Aufgaben der Polizei oder der betreffenden Amtsstelle oder Behörde erforderlich ist oder wenn die Polizei durch
-besondere Bestimmungen dazu verpflichtet ist.
-3 Sind polizeiliche Akten einer andern Amtsstelle oder Behörde übermittelt worden, richtet sich das Akteneinsichtsrecht
-nach den für diese massgebenden Bestimmungen.
-
-Art. 86
-
-Berichtigung
-1. durch die Polizei
-
-1 Fehlerhafte Aufzeichnungen sind von Amtes wegen zu berichtigen.
-2 Wer erfährt, dass eine ihn persönlich betreffende unrichtige Information in polizeilichen Akten und Registraturen
-enthalten ist, kann ihre Berichtigung verlangen.
-3 Berichtigungsgesuche sind beim Polizeikommando einzureichen.
-4 Die Polizei prüft den Sachverhalt unter Wahrung der Geheimhaltungspflicht; bestreitet sie den
-Berichtigungsanspruch, kann der Betroffene beim Gericht Berichtigung verlangen.
-
-Art. 87
-
-2. während der Hängigkeit anderer Verfahren
-
-1 Bezieht sich das Berichtigungsgesuch auf Akten, die Bestandteil eines hängigen Straf-, Zivil- oder
-Verwaltungsverfahrens bilden, muss der Mangel im betreffenden Verfahren geltend gemacht werden.
-2 Vorbehalten bleibt die Einreichung eines Berichtigungsgesuches nach rechtskräftiger Erledigung des Verfahrens.
-
-Art. 88
-
-3. durch den Richter
-
-1 Berichtigungsgesuche müssen schriftlich, begründet und unter Beilage allfälliger Beweismittel beim
-Kantonsgerichtspräsidenten eingereicht werden; der Gesuchsteller muss die bestrittene Information bezeichnen und
-deren Unrichtigkeit glaubhaft machen.
-2 Die Polizei ist dem Kantonsgerichtspräsidenten gegenüber zur Aktenvorlage und Auskunftserteilung verpflichtet; der
-Richter gibt ihr Gelegenheit, die Richtigkeit der bestrittenen Information zu beweisen. Er kann auch selbst Beweise
-erheben.
-3 Gegenüber Gesuchstellern und Dritten ist der Kantonsgerichtspräsident in gleichem Masse zur Geheimhaltung
-verpflichtet wie die Polizei selbst.
-4 Der Kantonsgerichtspräsident lässt Informationen, die sich als unrichtig erweisen, entfernen oder berichtigen. Kann
-weder die Richtigkeit noch die Unrichtigkeit einer Information festgestellt werden, lässt er diese in den betreffenden
-polizeilichen Akten sowie die diesbezüglichen Hinweise in den Registraturen entfernen. Sein Entscheid ist endgültig.
-5 Das Berichtigungsverfahren ist unentgeltlich; tritt jedoch der Kantonsgerichtspräsident auf ein missbräuchlich
-erhobenes Gesuch nicht ein oder weist er es ab, auferlegt er dem Gesuchsteller die Kosten.
-
-Art. 89
-
-Rechtsschutz
-
-1 Wird die Einsichtnahme in die Registraturen verweigert, kann Beschwerde erhoben werden.
-
-2 Beschwerdeinstanz ist der Regierungsrat, das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung
-
-10 .
-
+Die Einwohnerkontrollen geben der Polizei durch ein Abrufverfahren Daten zur Personenidentifikation bei sicherheitsund kriminalpolizeilichen Ermittlungen bekannt.
+Art. 85 -89
 X.
+
+... 16
 
 ZWANGSANWENDUNG UND STRAFEN
 
@@ -1281,8 +1227,8 @@ Strafbestimmung
 1.
 
 wer die Polizei in der Ausübung ihres Dienstes stört, ihren Anordnungen nicht nachkommt oder deren Zweck
-
 vereitelt;
+
 2.
 
 wer bei Unglücken oder Gefahr der Aufforderung eines Polizeibeamten, Hilfe zu leisten, nicht nachkommt, obwohl
@@ -1352,6 +1298,7 @@ Art. 100
 Vollzug
 
 Der Landrat erlässt auf dem Verordnungsweg die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+
 Art. 101
 
 Rechtskraft
@@ -1416,3 +1363,15 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2000, A 2000, 1451; A 2001, 40
 14
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+15
+
+Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 345, 978; in Kraft seit 1. Juni 2008
+
+16
+
+Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
+
+17
+
+NG 232.1
