@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20080101-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 680
 
 (Alkoholgesetz)
-vom 21. Juni 1932 (Stand am 1. Januar 2008)
+vom 21. Juni 1932 (Stand am 1. Juni 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 32bis der Bundesverfassung1,2
@@ -166,7 +166,8 @@ Rückstände und Abfälle, Enzianwurzeln, Beerenfrüchte und
 
 b.
 
-für Lohnbrennereien, d. h. feststehende oder fahrbare Brennereien, die für Dritte gegen Lohn die in Artikel 3 Absatz 3 genannten Rohstoffe brennen.
+für Lohnbrennereien, d. h. feststehende oder fahrbare Brennereien, die für Dritte gegen Lohn die in Artikel 3 Absatz 3
+genannten Rohstoffe brennen.
 
 4 Unter den vom Bundesrat aufzustellenden Bedingungen können für
 
@@ -226,14 +227,16 @@ b. Verfahren
 1 Die Konzessionen werden auf Gesuch hin durch die Eidgenössische
 
 Alkoholverwaltung erteilt und erneuert. Sie sind gebührenfrei.
-2 Über die Erteilung und Erneuerung der Konzession wird eine Ur-
+2 Über
 
-kunde ausgestellt.
+die Erteilung und Erneuerung der Konzession wird eine
+Urkunde ausgestellt.
+
 3 Werden Konzessionsbedingungen nicht eingehalten oder fällt eine
 
 Voraussetzung der Konzessionserteilung weg, so kann die Eidgenössische Alkoholverwaltung die Konzession nach Anhörung des Inhabers
 vor Ablauf der Konzessionsdauer entziehen.
-4 ...12
+4 …12
 
 Art. 7
 3. Kontrolle
@@ -346,8 +349,9 @@ festgesetzt werden.19
 3 Die Preise für gebrannte Wasser, welche die Eidgenössische Alko-
 
 holverwaltung zur Marktentlastung übernimmt, werden nach der
-Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach Absatz 2 festgesetzten Preise.20
-4–5 ...21
+Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach
+Absatz 2 festgesetzten Preise.20
+4–5 …21
 6 Der den Industriebrennereien und Alkoholfabriken zu bezahlende
 
 Übernahmepreis soll in der Regel den mittleren Einstandskosten des
@@ -396,7 +400,7 @@ Eidgenössische Alkoholverwaltung übernimmt keine Erzeugnisse der Spezialitäte
 3 Die aus inländischen Rohstoffen hergestellten Erzeugnisse der Spe-
 
 zialitätenbrennereien unterliegen der Besteuerung gemäss den Artikeln 20–23.
-4–5 ...24
+4–5 …24
 
 Art. 13
 b. Lohnbrennerei 1 Konzessionen zum Betrieb einer Lohnbrennerei werden für fahrbare
@@ -410,7 +414,7 @@ gemäss Artikel 4 besitzen, nicht auf eigene Rechnung, sondern nur
 kraft Brennauftrages brennen. Sie dürfen für ihre Auftraggeber nur die
 in Artikel 14 genannten Rohstoffe brennen.
 3 Das Brennerzeugnis ist dem Auftraggeber auszuhändigen.25
-4 ...26
+4 …26
 
 Art. 14
 III. Hausbrennerei
@@ -457,8 +461,8 @@ Alkoholmonopol
 Konzession zum Brennen eigener und zugekaufter Rohstoffe erteilen,
 ohne dass deshalb das Recht auf den steuerfreien Eigenbedarf gemäss
 Artikel 16 verloren geht.
-3 ...28
-4 ...29
+3 …28
+4 …29
 5 Die Brennereianlage kann in der Regel nur zusammen mit der Lie-
 
 genschaft ihres Standortes (Brennereiliegenschaft) auf Dritte übertragen werden. Wird die Brennereiliegenschaft zerstückelt, so darf die
@@ -470,7 +474,7 @@ Eidgenössischen Alkoholverwaltung ersetzt, anders als in Verbindung
 mit der Liegenschaft übertragen oder so umgeändert werden, dass sich
 eine Erhöhung der Leistungsfähigkeit ergibt. In der Bewilligung kann
 vorgeschrieben werden, auf welche Weise der Ersatz oder die Umänderung vorzunehmen ist.
-7 ...30
+7 …30
 
 Art. 15
 2. Aufsicht
@@ -483,7 +487,7 @@ Alkoholverwaltung. Diese kann die unmittelbare Ausübung der Aufsicht den örtli
 2 Vor jeder Änderung der Brennereianlage hat der Inhaber der ört-
 
 lichen Aufsichtstelle die vorgeschriebenen Angaben zu machen.
-3–4 ...31
+3–4 …31
 
 Art. 16
 3. Verwendung
@@ -810,12 +814,11 @@ b. Alkoholhaltige Erzeugnisse
 
 Alkoholhaltige Esswaren werden nach dem Ansatz des darin enthaltenen alkoholischen Erzeugnisses besteuert. Im Übrigen richten sich
 die Monopolgebühren auf der Einfuhr von alkoholhaltigen Erzeugnissen zu Trink- und Genusszwecken nach Artikel 23bis.
+Art. 3046
 
 c...
 
-Art. 3046
 Art. 3147
-
 d. Nicht zu
 Trink- und
 Genusszwecken
@@ -1039,7 +1042,8 @@ a.
 
 für Verkäufe an Inhaber einer Handelsbewilligung;
 
-b.61 für andere Verkäufe, wenn er jährlich nicht mehr als 400 l gebrannte Wasser umsetzt.
+b.61 für andere Verkäufe, wenn er jährlich nicht mehr als 400 l
+gebrannte Wasser umsetzt.
 3 Der Bundesrat kann den Handel mit Lebensmittel, die nur geringe
 
 Mengen gebrannter Wasser enthalten, und mit anderen alkoholhaltigen Erzeugnissen, deren Abgabe durch besondere Erlasse geregelt ist,
@@ -1053,7 +1057,7 @@ III. Grosshandel
 
 holverwaltung erforderlich, wenn jährlich mehr als 400 l gebrannte
 Wasser umgesetzt werden.63
-2 ...64
+2 …64
 3 Die Bewilligung wird davon abhängig gemacht, dass der Geschäfts-
 
 inhaber oder der für den Handel mit gebrannten Wassern als verantwortlich Bezeichnete handlungsfähig ist und einen guten Leumund
@@ -1065,7 +1069,8 @@ Eidgenössische Alkoholverwaltung kann die Grosshandelsbewilligung verweigern, w
 Widerhandlung oder wiederholt wegen Widerhandlungen gegen die
 eidgenössische Alkohol- oder Lebensmittelgesetzgebung, gegen die
 kantonalen Vorschriften über den Kleinhandel mit alkoholhaltigen
-Getränken oder gegen entsprechende ausländische Vorschriften bestraft worden ist.67
+Getränken oder gegen entsprechende ausländische Vorschriften
+bestraft worden ist.67
 
 61
 62
@@ -1105,9 +1110,11 @@ Art. 40a68
 1 Die Bewilligung wird für ein Kalenderjahr gegen Vorauszahlung
 
 einer Gebühr von 300 Franken erteilt.
-2 Unterhält der Bewilligungsinhaber mehrere Abgabestellen für ge-
+2 Unterhält
 
-brannte Wasser, so hat er für jede Abgabestelle die Gebühr zu entrichten.
+der Bewilligungsinhaber mehrere Abgabestellen für
+gebrannte Wasser, so hat er für jede Abgabestelle die Gebühr zu entrichten.
+
 3 Der Bundesrat kann bei einer wesentlichen Änderung der Verhält-
 
 nisse die Gebühr entsprechend erhöhen oder herabsetzen.
@@ -1136,7 +1143,8 @@ durch Sammelbestellungen;
 
 e.
 
-durch unaufgefordertes Aufsuchen von Konsumenten zur Bestellungsaufnahme;
+durch unaufgefordertes Aufsuchen von Konsumenten zur
+Bestellungsaufnahme;
 
 f.
 
@@ -1157,7 +1165,8 @@ durch Abgabe an Kinder und Jugendliche unter 18 Jahren;
 
 k.
 
-durch unentgeltliche Abgabe zu Werbezwecken an einen unbestimmten Personenkreis, namentlich durch Verteilen von
+durch unentgeltliche Abgabe zu Werbezwecken an einen
+unbestimmten Personenkreis, namentlich durch Verteilen von
 Warenmustern oder Durchführung von Degustationen.
 
 2 Die zuständige Behörde kann jedoch Ausnahmen bewilligen für
@@ -1206,7 +1215,7 @@ den Produzenten gebrannter Wasser71, Betriebe des Gastgewerbes,
 einschliesslich der Verpflegungsdienste in Flugzeugen, Zügen und auf
 Schiffen, Betriebe des Wein- und Spirituosenhandels, Zollfreiläden,
 Apotheken und Drogerien sowie Geschäfte mit einem breiten Sortiment an Lebensmitteln, das auch alkoholfreie Getränke umfasst.
-4 ...72
+4 …72
 5 Die
 
 Befugnis der Kantone, den Kleinhandel weiteren durch das
@@ -1218,33 +1227,32 @@ vorbehalten.
 deren Höhe sich nach Art und Bedeutung des Geschäftsbetriebes
 bemisst.
 Art. 4273
-3. Kleinhandel
-über die
-Kantonsgrenze
-hinaus
-
-1 Für den Kleinhandel über die Kantonsgrenze hinaus bedarf es neben
-
-der Kleinhandelsbewilligung des Kantons, in dem sich der Geschäftssitz befindet, einer eidgenössischen Bewilligung der Eidgenössischen
-Alkoholverwaltung.
-2 Werden gebrannte Wasser von einer Abgabestelle aus geliefert, die
-
-sich ausserhalb des Kantons des Geschäftssitzes befindet, so ist für
-diese auch die Kleinhandelsbewilligung des betreffenden Kantons
-erforderlich.
+Art. 42a74
+V. Kontrollvorschriften
 
 70
 71
 72
 73
 
+74
+
+Wer Handel mit gebrannten Wassern betreibt, muss den zuständigen
+Kontrollorganen den Zutritt zu den Geschäfts- und Lagerräumen
+gestatten, ihnen jegliche erforderliche Auskunft erteilen, die Vorräte
+vorzeigen und Einsicht in die Geschäftsbücher und Belege gewähren.
+
 Eingefügt durch Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
 (AS 1982 694 700; BBl 1979 I 53).
 Begriff gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
-(AS 1982 694 700; BBl 1979 I 53).
+Aufgehoben durch Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
+Eingefügt durch Ziff. I des BG vom 19. Dez. 1980 (AS 1982 694; BBl 1979 I 53).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
 
 19
 
@@ -1252,32 +1260,7 @@ Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
 
 Alkoholmonopol
 
-3 Die eidgenössische Kleinhandelsbewilligung wird für ein Kalender-
-
-jahr gegen Vorauszahlung von 2000 Franken erteilt. Der Bundesrat
-kann bei einer wesentlichen Änderung der Verhältnisse die Gebühr
-entsprechend erhöhen oder herabsetzen.
-4 Die
-
-Eidgenössische Alkoholverwaltung entzieht die Bewilligung,
-wenn der Inhaber keine kantonale Kleinhandelsbewilligung mehr
-besitzt. Sie kann überdies die Bewilligung aus den in Artikel 40 Absatz 4 genannten Gründen verweigern oder entziehen.
-
-5 Eine
-
-eidgenössische Bewilligung ist nicht erforderlich, wenn die
-Kleinhandelsbewilligung jedes Kantons vorliegt, in den gebrannte
-Wasser geliefert werden.
-Art. 42a74
-
-V. Kontrollvorschriften
-
-Wer Handel mit gebrannten Wassern betreibt, muss den zuständigen
-Kontrollorganen den Zutritt zu den Geschäfts- und Lagerräumen
-gestatten, ihnen jegliche erforderliche Auskunft erteilen, die Vorräte
-vorzeigen und Einsicht in die Geschäftsbücher und Belege gewähren.
 Art. 42b75
-
 VI. Beschränkung der
 Werbung
 
@@ -1291,14 +1274,6 @@ Angaben oder das Versprechen von Zugaben
 oder anderen Vergünstigungen sind verboten.76
 
 3 Verboten ist die Werbung für gebrannte Wasser
-
-74
-
-75
-
-76
-
-20
 
 a.
 
@@ -1321,19 +1296,6 @@ e.
 
 an Veranstaltungen, an denen vorwiegend Kinder und Jugendliche teilnehmen oder die vorwiegend für diese bestimmt sind;
 
-Eingefügt durch Ziff. I des BG vom 19. Dez. 1980 (AS 1982 694; BBl 1979 I 53).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-Eingefügt durch Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983,
-mit Ausnahme von Abs. 3 Bst. b, c, d und g, die am 1. Jan. 1985 in Kraft treten
-(AS 1982 694 700; BBl 1979 I 53).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-
-680
-
-Alkoholgesetz
-
 f.
 
 in Betrieben, die Heilmittel verkaufen oder deren Geschäftstätigkeit vorwiegend auf die Gesundheitspflege ausgerichtet
@@ -1341,17 +1303,39 @@ ist;
 
 g.
 
-auf Packungen und Gebrauchsgegenständen, die keine gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
+auf Packungen und Gebrauchsgegenständen, die keine
+gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
 
-4 Es dürfen keine Wettbewerbe durchgeführt werden, bei denen ge-
+4 Es
 
-brannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb
+dürfen keine Wettbewerbe durchgeführt werden, bei denen
+gebrannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb
 Teilnahmebedingung ist.
 Art. 4377
+
 VII. Koordination
+
+75
+
+76
+77
+
+20
 
 Die Eidgenössische Alkoholverwaltung fördert die Koordination unter
 den Kantonen in der Regelung des Kleinhandels.
+
+Eingefügt durch Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983,
+mit Ausnahme von Abs. 3 Bst. b, c, d und g, die am 1. Jan. 1985 in Kraft treten
+(AS 1982 694 700; BBl 1979 I 53).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
+(AS 1982 694 700; BBl 1979 I 53).
+
+680
+
+Alkoholgesetz
 
 Abschnitt Va:
 Weitere Massnahmen zur Verminderung des Verbrauchs
@@ -1374,23 +1358,6 @@ Verteilung der Beiträge ganz oder teilweise einer geeigneten Stelle
 
 mus durch die Kantone aus dem Alkoholzehntel bleibt vorbehalten.
 
-77
-78
-79
-
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
-(AS 1982 694 700; BBl 1979 I 53).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 83 84; BBl 1967 I 354).
-Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
-(AS 1968 83 84; BBl 1967 I 354).
-
-21
-
-680
-
-Alkoholmonopol
-
 Sechster Abschnitt: Verwendung der Erträgnisse
 Art. 4480
 I. Reinertrag der
@@ -1410,7 +1377,29 @@ Reinertrag der Eidgenössischen Alkoholverwaltung geht zu
 letzten eidgenössischen Volkszählung verteilt. In den Zwischenjahren
 kann auf die Zahlen der Fortschreibung der Bevölkerungsstatistik
 abgestellt werden.
-4 ...82
+4 …82
+
+78
+79
+80
+81
+82
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 83 84; BBl 1967 I 354).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 1967, in Kraft seit 1. Jan. 1968
+(AS 1968 83 84; BBl 1967 I 354).
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
+(AS 1985 1965 1966; BBl 1981 III 737).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
+
+21
+
+680
+
+Alkoholmonopol
 
 Art. 4583
 2. Verwendung
@@ -1427,39 +1416,10 @@ dem Bundesrat jährlich Bericht über die Verwendung ihres Anteils.
 
 einen Bericht über die Verwendung des Anteils der Kantone.
 Art. 4684
-II. Einnahmen
-aus eidgenössischen Kleinhandelsbewilligungen
-
-80
-81
-82
-83
-84
-
-22
-
-Die Einnahmen aus den Jahresgebühren für die eidgenössischen
-Kleinhandelsbewilligungen werden unter die Kantone verteilt. Sie
-werden in gleicher Weise verteilt wie der Anteil der Kantone an den
-Reineinnahmen aus der fiskalischen Belastung gebrannter Wasser.
-
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
-(AS 1985 1965 1966; BBl 1981 III 737).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
-(AS 1985 1965 1966; BBl 1981 III 737).
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
-(AS 1982 694 700 BBl 1979 I 53).
-
-680
-
-Alkoholgesetz
+II. ...
 
 Siebenter Abschnitt: Beschwerden
 Art. 4785
-
 I. ...
 
 Art. 4886
@@ -1469,6 +1429,34 @@ II. Verwaltungsbeschwerde
 Gegen Verfügungen, welche die Zollorgane nach dem Alkoholgesetz
 treffen, kann bei der Alkoholverwaltung Beschwerde geführt werden.
 Art. 50–5188
+
+83
+84
+
+85
+86
+87
+88
+
+22
+
+Fassung gemäss Ziff. I des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
+(AS 1985 1965 1966; BBl 1981 III 737).
+Aufgehoben durch Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die
+Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
+Aufgehoben durch Anhang Ziff. 63 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
+BBl 1976 III 1).
+Fassung gemäss Anhang Ziff. 63 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
+BBl 1976 III 1).
+
+680
+
+Alkoholgesetz
 
 Achter Abschnitt:89 Strafbestimmungen90
 Art. 5291
@@ -1502,38 +1490,6 @@ wird, sofern nicht die Strafbestimmungen von Artikel 14 des Bundesgesetzes über
 (VStrR) zutreffen, mit Gefängnis bis zu sechs Monaten oder mit Busse
 bis zu 20 000 Franken oder, sofern dies einen höheren Betrag ergibt,
 bis zum Fünffachen des entstandenen Fiskalausfalles bestraft.
-85
-86
-87
-88
-89
-90
-
-91
-92
-
-Aufgehoben durch Anhang Ziff. 63 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
-BBl 1976 III 1).
-Fassung gemäss Anhang Ziff. 63 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
-BBl 1976 III 1).
-Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-SR 313.0
-
-23
-
-680
-
-Alkoholmonopol
-
 2 Wird die Widerhandlung gewerbs- oder gewohnheitsmässig began-
 
 gen, so wird das Höchstmass der angedrohten Busse um die Hälfte
@@ -1544,6 +1500,12 @@ Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen des e
 Art. 53
 2. Gefährdung
 der Hoheitsrechte
+
+89
+90
+
+91
+92
 
 Wer vorsätzlich oder fahrlässig
 a.
@@ -1560,6 +1522,20 @@ c.
 in anderer Weise die Hoheitsrechte des Bundes gefährdet,
 wird mit Busse bis zu 10 000 Franken bestraft.
 
+Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+SR 313.0
+
+23
+
+680
+
+Alkoholmonopol
+
 Art. 54
 II. Hinterziehung 1 Wer vorsätzlich oder fahrlässig eine in der Alkoholgesetzgebung
 und Gefährdung
@@ -1569,38 +1545,19 @@ von Abgaben
 einen sonstigen unrechtmässigen Abgabevorteil (Erlass, Rückerstattung u. dgl. von Fiskalabgaben) verschafft, wird mit Busse bis zum
 Fünffachen der hinterzogenen Fiskalabgabe oder des erlangten Vorteils bestraft.93
 
-1bis Wird die Widerhandlung gewerbs- oder gewohnheitsmässig begangen, so wird das Höchstmass der angedrohten Busse um die Hälfte
-erhöht. Zugleich kann auf Gefängnis erkannt werden.94
+1bis Wird die Widerhandlung gewerbs- oder gewohnheitsmässig
+begangen, so wird das Höchstmass der angedrohten Busse um die
+Hälfte erhöht. Zugleich kann auf Gefängnis erkannt werden.94
 2 Wer
 
 die Erhebung einer Fiskalabgabe vorsätzlich oder fahrlässig
-gefährdet oder sich oder einem andern einen sonstigen unrechtmässigen Abgabevorteil zu verschaffen versucht, insbesondere durch unrichtige Buchungen, durch Unterlassung vorgeschriebener Buchungen
-oder Meldungen oder durch falsche Auskünfte, wird mit Busse bis
+gefährdet oder sich oder einem andern einen sonstigen unrechtmässigen Abgabevorteil zu verschaffen versucht, insbesondere durch
+unrichtige Buchungen, durch Unterlassung vorgeschriebener Buchungen oder Meldungen oder durch falsche Auskünfte, wird mit Busse bis
 zum Dreifachen der gefährdeten Abgabe oder Gebühr bestraft.95
 
 3 Die Absätze 1 und 2 finden nur Anwendung, sofern nicht die Straf-
 
 bestimmung von Artikel 14 VStrR96 zutrifft.
-
-93
-94
-95
-96
-
-24
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-SR 313.0
-
-680
-
-Alkoholgesetz
-
 Art. 5597
 III. ...
 
@@ -1614,18 +1571,54 @@ b.99 dass die auf ihnen geschuldete Fiskalabgabe hinterzogen worden ist,
 erwirbt, sich schenken lässt, zum Pfand oder sonst wie in Gewahrsam
 nimmt, verheimlicht, absetzen hilft oder in Verkehr bringt, wird nach
 der Strafandrohung, die auf den Täter Anwendung findet, bestraft.
-Art. 57100
 
+93
+94
+95
+96
+97
+98
+99
+
+24
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+SR 313.0
+Aufgehoben durch Anhang Ziff. 13 des BG vom 5. Okt. 1990 über Finanzhilfen und
+Abgeltungen (Subventionsgesetz – SR 616.1).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+
+680
+
+Alkoholgesetz
+
+Art. 57100
 1 Wer vorsätzlich oder fahrlässig
 V. Missachtung
 der Handels- und
-Werbevora. ohne die erforderliche eidgenössische Bewilligung oder sonst
+Werbevora.101 ohne die erforderliche eidgenössische Bewilligung oder sonst
 schriften
 
-vorschriftswidrig mit gebrannten Wassern Grosshandel oder
-über die Kantonsgrenze hinaus Kleinhandel betreibt,
+vorschriftswidrig
+betreibt;
 
 b.
+
+mit
+
+gebrannten
+
+Wassern
+
+Grosshandel
 
 die Kontrollvorschriften missachtet,
 
@@ -1648,26 +1641,6 @@ gegen die Vorschriften des Artikels 41a Absätze 1 und 2 sowie die
 Verfolgung und Beurteilung dieser Widerhandlungen und der im
 kantonalen Kleinhandel begangenen Verletzungen der Handelsverbote
 nach Artikel 41 sind Sache der Kantone.
-
-97
-
-Aufgehoben durch Anhang Ziff. 13 des BG vom 5. Okt. 1990 über Finanzhilfen und
-Abgeltungen (Subventionsgesetz – SR 616.1).
-98
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-99
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-100 Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
-(AS 1982 694 700; BBl 1979 I 53).
-
-25
-
-680
-
-Alkoholmonopol
-
 Art. 58
 VI. Andere
 Widerhandlungen
@@ -1681,20 +1654,36 @@ können mit einer Verwarnung geahndet werden, womit Kostenauflage
 verbunden werden kann.
 2 Vorbehalten bleibt die Überweisung an den Strafrichter auf Grund
 
-von Artikel 285 oder 286 des Strafgesetzbuches101.
+von Artikel 285 oder 286 des Strafgesetzbuches102.
+
+100
+
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
+(AS 1982 694 700; BBl 1979 I 53).
+101 Fassung gemäss Ziff. I 1 des BG vom 21. Dez. 2007 über die Aufhebung und die
+Vereinfachung von Bewilligungsverfahren, in Kraft seit 1. Juni 2008
+(AS 2008 2265 2268; BBl 2007 315).
+102 SR 311.0
+
+25
+
+680
+
+Alkoholmonopol
+
 Art. 59
 B. Verhältnis
 zum Bundesgesetz über das
 Verwaltungsstrafrecht
 I. Anwendbarkeit
 
-1 Das VStrR102 findet Anwendung, soweit die Artikel 60–63 nicht
+1 Das VStrR103 findet Anwendung, soweit die Artikel 60–63 nicht
 
 abweichende Bestimmungen aufstellen.
 2 Verfolgende und urteilende Verwaltungsbehörde ist, unter Vorbehalt
 
 von Artikel 57 Absatz 3, die Eidgenössische Alkoholverwaltung; sie
-gilt in dieser Hinsicht als Abteilung der Bundesverwaltung.103
+gilt in dieser Hinsicht als Abteilung der Bundesverwaltung.104
 3 Der Bundesrat kann für geringfügige, von den Zollorganen aufge-
 
 deckte Widerhandlungen die Verfolgung und Beurteilung sowie den
@@ -1702,9 +1691,9 @@ Strafvollzug der Zollverwaltung übertragen.
 Art. 60
 II. Verfolgungsverjährung
 
-Die Verfolgungsverjährung gemäss Artikel 11 Absatz 2 VStrR104 gilt
+Die Verfolgungsverjährung gemäss Artikel 11 Absatz 2 VStrR105 gilt
 auch für die Widerhandlungen der Artikel 52, 53, 55 und 56.
-Art. 61105
+Art. 61106
 Art. 62
 
 C. Fiskalausfall;
@@ -1713,35 +1702,42 @@ Beitragsbezug
 
 1 Auf die Entrichtung der Ersatzleistung für den fiskalischen Ausfall,
 
-den die Eidgenössische Alkoholverwaltung infolge einer Widerhandlung erlitten hat, gelten die Vorschriften des VStrR106 betreffend die
+den die Eidgenössische Alkoholverwaltung infolge einer Widerhandlung erlitten hat, gelten die Vorschriften des VStrR107 betreffend die
 Leistungs- und Rückleistungspflicht (Art. 12, 13 und 63) sinngemäss.
 2 Der fiskalische Ausfall wird von der Eidgenössischen Alkoholver-
 
 waltung durch Verfügung im Verwaltungsverfahren geltend gemacht.
+Lässt er sich nicht genau ermitteln, so wird er mittels Schätzung festgelegt.108
+3 Hat jemand sich oder einem anderen zu Unrecht einen in der Alko-
 
-101
-102
+holgesetzgebung vorgesehenen Beitrag (Beihilfe) oder eine anderweitige Vergünstigung verschafft oder zu verschaffen versucht, so kann er
+oder der von ihm vertretene Geschäftsbetrieb während höchstens dreier Jahre vom Bezug von Beiträgen ausgeschlossen werden.109
+
 103
+104
+105
+106
+107
+108
+109
 
-SR 311.0
+26
+
 SR 313.0
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983
 (AS 1982 694 700; BBl 1979 I 53).
-104 SR 313.0
-105 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
-106 SR 313.0
-
-26
+SR 313.0
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
+SR 313.0
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Fassung gemäss Anhang Ziff. 13 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
+1. April 1991 (SR 616.1).
 
 680
 
 Alkoholgesetz
 
-Lässt er sich nicht genau ermitteln, so wird er mittels Schätzung festgelegt.107
-3 Hat jemand sich oder einem anderen zu Unrecht einen in der Alko-
-
-holgesetzgebung vorgesehenen Beitrag (Beihilfe) oder eine anderweitige Vergünstigung verschafft oder zu verschaffen versucht, so kann er
-oder der von ihm vertretene Geschäftsbetrieb während höchstens dreier Jahre vom Bezug von Beiträgen ausgeschlossen werden.108
 Art. 63
 D. Schadenersatz
 
@@ -1750,7 +1746,7 @@ eine geschuldete Abgabe nicht entrichtet, einen Fiskalausfall bewirkt
 oder einen unrechtmässigen Beitrag (Beihilfe) erlangt, ist ihr, ohne
 Rücksicht auf die Strafverfolgung, zu angemessenem Schadenersatz
 verpflichtet. Der Betrag des Schadenersatzes wird durch die Alkoholverwaltung festgesetzt.
-Art. 64109
+Art. 64110
 
 Neunter Abschnitt: Vollstreckung
 Art. 65
@@ -1762,40 +1758,37 @@ setzung vollstreckbar. Die Zahlungspflicht geht auf die Erben des
 Pflichtigen über, auch wenn die Abgabe noch nicht festgesetzt ist. Die
 Erben haften solidarisch für die Abgaben, jedoch nicht über den
 Betrag des Nachlasses hinaus. Ihnen stehen die nämlichen Beschwerden zu wie dem Erblasser.
-2 ...110
+2 …111
 
 Art. 66
-II. Schuldbetreibung111
-
-107
-108
-109
-110
-111
+II. Schuldbetreibung112
 
 1 Für die in diesem Gesetz vorgesehenen Geldforderungen findet auch
 
 gegenüber einem der Konkursbetreibung unterliegenden Schuldner die
 Betreibung auf Pfändung statt, sofern der Konkurs nicht bereits eröffnet ist.
+2 Die rechtskräftig gewordenen Verfügungen und Entscheide der Ver-
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
-Fassung gemäss Anhang Ziff. 13 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
-1. April 1991 (SR 616.1).
+waltungsbehörden, die eine Forderung feststellen, stehen einem vollstreckbaren gerichtlichen Urteil im Sinne des Artikels 80 des Schuldbetreibungs- und Konkursgesetzes (SchKG)113 gleich.
+3 …114
+
+110
+111
+112
+113
+114
+
 Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
 Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
 Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
+SR 281.1
+Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
 
 27
 
 680
 
 Alkoholmonopol
-
-2 Die rechtskräftig gewordenen Verfügungen und Entscheide der Ver-
-
-waltungsbehörden, die eine Forderung feststellen, stehen einem vollstreckbaren gerichtlichen Urteil im Sinne des Artikels 80 des Schuldbetreibungs- und Konkursgesetzes (SchKG)112 gleich.
-3 ...113
 
 Art. 67
 III. Sicherstellungsverfügung
@@ -1808,23 +1801,21 @@ jederzeit Sicherstellung verlangen.
 2 Die Sicherheit ist durch Barhinterlage, Bürgschaft oder Hinterlegung
 
 von Wertpapieren zu leisten. Mit Bezug auf Beschaffenheit und Leistung der Sicherheiten finden die Artikel 66–72 des Bundesgesetzes
-vom 1. Oktober 1925114 über das Zollwesen entsprechende Anwendung. Über Annahme und Wertbemessung der Sicherheit entscheidet
+vom 1. Oktober 1925115 über das Zollwesen entsprechende Anwendung. Über Annahme und Wertbemessung der Sicherheit entscheidet
 die Eidgenössische Alkoholverwaltung.
 3 Die Sicherstellungsverfügung wird dem Leistungspflichtigen durch
 
-eingeschriebenen Brief eröffnet. ...115
+eingeschriebenen Brief eröffnet. ...116
 4 Die Sicherstellungsverfügung ist sofort vollstreckbar und steht einem
 
-gerichtlichen Urteil im Sinne des Artikels 80 SchKG116 gleich. Sie
+gerichtlichen Urteil im Sinne des Artikels 80 SchKG117 gleich. Sie
 stellt einen Arrestgrund im Sinne des Artikels 271 des genannten
 Gesetzes dar. Eine Arrestaufhebungsklage gemäss Artikel 279 des
 gleichen Gesetzes ist nicht zulässig.
-IV. Eingezogene
-Gegenstände
+Art. 68118
+IV. ...
 
-Art. 68117
 Art. 69
-
 V. Rückforderung. Nachforderung.
 Stundung. Erlass
 
@@ -1836,25 +1827,6 @@ Zahlung von der Eidgenössischen Alkoholverwaltung ganz oder teilweise zurückfo
 
 festgesetzt worden, so kann die Eidgenössische Alkoholverwaltung
 den entgangenen Betrag innert Jahresfrist seit Eintritt der Abgabepflicht oder seit der Festsetzung nachfordern. Ebenso kann sie den
-112
-113
-114
-115
-
-SR 281.1
-Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
-SR 631.0. Heute: Zollgesetz (ZG).
-Letzter Satz aufgehoben durch Ziff. II Abs. 1 Ziff. 8 des BG vom 20. Dez. 1968 über die
-Änderung des OG (AS 1969 767).
-116 SR 281.1
-117 Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
-
-28
-
-680
-
-Alkoholgesetz
-
 Betrag, der zuviel zurückvergütet worden ist, innert Jahresfrist seit der
 Vergütung zurückfordern.
 3 Eine Abgabe oder Busse kann durch die Eidgenössische Alkohol-
@@ -1862,24 +1834,40 @@ Vergütung zurückfordern.
 verwaltung ganz oder teilweise gestundet oder erlassen werden, wenn
 besondere Verhältnisse die Eintreibung für den Zahlungspflichtigen
 als grosse Härte erscheinen liessen.
+
+115
+116
+
+SR 631.0. Heute: Zollgesetz (ZG).
+Letzter Satz aufgehoben durch Ziff. II Abs. 1 Ziff. 8 des BG vom 20. Dez. 1968 über die
+Änderung des OG (AS 1969 767).
+117 SR 281.1
+118 Aufgehoben durch Anhang Ziff. 11 VStrR (SR 313.0).
+
+28
+
+680
+
+Alkoholgesetz
+
 4 Eine Stundung kann namentlich für die Steuer auf Spezialitätenbrand
 
 unter Berücksichtigung der Absatzverhältnisse für diese gebrannten
 Wasser gewährt werden.
 5 Eine Abgabe wird dem Abgabepflichtigen, welcher der Aufzeich-
 
-nungspflicht nach diesem Gesetz untersteht, erlassen oder rückvergütet, wenn er nachweist, dass die mit der Abgabe belastete Ware untergegangen ist.118
+nungspflicht nach diesem Gesetz untersteht, erlassen oder rückvergütet, wenn er nachweist, dass die mit der Abgabe belastete Ware untergegangen ist.119
 6 Eine Abgabe wird dem Abgabepflichtigen erlassen oder rückvergü-
 
 tet, wenn die Ware innert fünf Jahren seit Eintritt der Abgabepflicht
 unter Kontrolle der Eidgenössischen Alkoholverwaltung vernichtet
-wird.119
+wird.120
 
 Zehnter Abschnitt: Organisation
 Art. 70
 I. Verwaltungsbehörden
 1. Bundesrat
-und Finanzdepartement120
+und Finanzdepartement121
 
 1 Der Bundesrat sorgt für die Durchführung dieses Gesetzes. Er erlässt
 
@@ -1887,7 +1875,7 @@ alle erforderlichen Bestimmungen und Weisungen, soweit deren
 Erlass nicht andern Behörden übertragen ist.
 2 Das Eidgenössische Finanzdepartement stellt dem Bundesrat Antrag
 
-und vollzieht dessen Beschlüsse.121 Es überwacht die Amtsführung
+und vollzieht dessen Beschlüsse.122 Es überwacht die Amtsführung
 der Eidgenössischen Alkoholverwaltung und erlässt die ihm durch
 dieses Gesetz übertragenen Verfügungen und Entscheidungen.
 Art. 71
@@ -1897,16 +1885,24 @@ Art. 71
 
 Geschäfte werden durch die Eidgenössische Alkoholverwaltung
 besorgt. Sie hat das Recht der Persönlichkeit.
+1bis Die aus der brennlosen Verwendung von Brennereirohstoffen sich
+ergebenden Geschäfte werden durch das Bundesamt für Landwirtschaft besorgt.123
 
-118
+119
+120
+121
+122
+123
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
-119 Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
-120 Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
-121 Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
+(AS 1997 379 389; BBl 1996 I 369).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
 
 29
@@ -1915,21 +1911,19 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 
 Alkoholmonopol
 
-1bis Die aus der brennlosen Verwendung von Brennereirohstoffen sich
-ergebenden Geschäfte werden durch das Bundesamt für Landwirtschaft besorgt.122
 2 Die Beamten und Angestellten der Eidgenössischen Alkoholverwal-
 
-tung unterstehen dem Beamtengesetz vom 30. Juni 1927123.124
+tung unterstehen dem Beamtengesetz vom 30. Juni 1927124.125
 3 Die Eidgenössische Alkoholverwaltung hat eine eigene Rechnung zu
 
 führen. Der Bund hat der Eidgenössischen Alkoholverwaltung die zur
-Durchführung dieses Gesetzes erforderlichen Summen vorzuschiessen.125
+Durchführung dieses Gesetzes erforderlichen Summen vorzuschiessen.126
 4 Die Eidgenössische Alkoholverwaltung ist von jeder Besteuerung
 
 durch Bund, Kantone oder Gemeinden befreit, soweit es sich nicht um
 Steuern für Grundeigentum handelt, das mit dem Geschäftsbetrieb der
 Eidgenössischen Alkoholverwaltung keine unmittelbaren Beziehungen hat.
-5 ...126
+5 …127
 6 Für die Ausübung der Kontrolle der konzessionspflichtigen Brenne-
 
 reien und der Aufsicht über die Hausbrennerei, für die Übernahme
@@ -1937,20 +1931,21 @@ gebrannter Wasser oder die Mitwirkung dabei sowie für die Veranlagung und Erheb
 der Eidgenössischen Alkoholverwaltung örtliche Brennereiaufsichtstellen geschaffen. Der Bundesrat wird die Aufgabe und die
 Verantwortlichkeit dieser Organe sowie die Entschädigung für ihren
 Mühewalt festsetzen. Die Kosten trägt die Eidgenössische Alkoholverwaltung.
-7 ...127
+7 …128
 
-122
-123
+Art. 72129
+3. ...
+
 124
 125
 126
-
 127
+
+128
+129
 
 30
 
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
-(AS 1997 379 389; BBl 1996 I 369).
 SR 172.221.10. Siehe heute das Bundespersonalgesetz vom 24. März 2000
 (SR 172.220.1).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
@@ -1961,13 +1956,11 @@ Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änd
 des Postverkehrsgesetzes vom 2. Okt. 1924 (AS 1967 1485 am Schluss, SchlB Änd. vom
 21. Dez. 1966).
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
 
 680
 
 Alkoholgesetz
-
-Art. 72128
-3. ...
 
 Art. 73
 4. Mitwirkung
@@ -1979,15 +1972,14 @@ Behörden
 auch andere Verwaltungsabteilungen des Bundes sowie die Behörden
 der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge
 fest, welche die Eidgenössische Alkoholverwaltung dafür zu leisten
-hat. ...129.130
+hat. …130.131
 2 Überdies haben die Amtsstellen des Bundes, der Kantone, Bezirke,
 
 Kreise und Gemeinden im Rahmen ihres Wirkungskreises die Eidgenössische Alkoholverwaltung bei der Durchführung ihrer Aufgaben
 zu unterstützen. Insbesondere haben sie Widerhandlungen, die ihnen
 amtlich zur Kenntnis gelangen, der Eidgenössischen Alkoholverwaltung anzuzeigen und dieser bei der Feststellung des Tatbestandes und
 der Verfolgung des Täters beizustehen.
-Art. 74131
-
+Art. 74132
 II. ...
 
 Art. 75
@@ -2002,23 +1994,23 @@ I. Übergangsbestimmungen
 
 1 Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte
 
-und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...132
+und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. …133
 2 Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom
 
-23. Dezember 1886133 betreffend gebrannte Wasser und die seither
-
-128
-129
+23. Dezember 1886134 betreffend gebrannte Wasser und die seither
+durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse
+bleiben bestehen.
 
 130
+
 131
 132
 133
+134
 
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
 Dritter Satz aufgehoben durch Ziff. II 13 des BG vom 6. Okt. 2006 zur Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit
-Wirkung seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA),
+mit Wirkung seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970
 (AS 1970 529 530; BBl 1969 I 995).
 Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
@@ -2032,21 +2024,19 @@ Gegenstandslose UeB.
 
 Alkoholmonopol
 
-durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse
-bleiben bestehen.
 3 Für
 
 die Durchführung der behördlichen Obliegenheiten gilt vom
 Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene
-Verfahren. ...134
+Verfahren. …135
 
 4 Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven
 
-der Eidgenössischen Alkoholverwaltung gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900135 über gebrannte Wasser unter die
+der Eidgenössischen Alkoholverwaltung gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900136 über gebrannte Wasser unter die
 Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt.
 Das übrige Vermögen gilt als Betriebsfonds der Eidgenössischen
 Alkoholverwaltung.
-Art. 76a136
+Art. 76a137
 Ia. Übergangsbestimmungen
 zur Änderung
 vom 4. Oktober
@@ -2066,7 +2056,7 @@ bestehender
 Erlasse
 
 Mit dem Inkrafttreten dieses Gesetzes sind das Bundesgesetz vom
-29. Juni 1900137 über gebrannte Wasser sowie sämtliche übrigen mit
+29. Juni 1900138 über gebrannte Wasser sowie sämtliche übrigen mit
 dem vorliegenden Gesetz im Widerspruch stehenden früheren Erlasse
 aufgehoben.
 Art. 78
@@ -2074,18 +2064,19 @@ Art. 78
 III. Inkrafttreten
 und Vollzug
 
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
-Datum des Inkrafttretens: 1. Januar 1933138
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
+Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
+Datum des Inkrafttretens: 1. Januar 1933139
 
-134
 135
 136
+137
 
 Gegenstandslose UeB.
 [AS 18 297, 23 663]
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
-137 [AS 18 297, 23 663]
-138 Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
+138 [AS 18 297, 23 663]
+139 Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
 
 32
