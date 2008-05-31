@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "fr"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/117342/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/117345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur les contributions à l'exploitation de terrains secs et de zones
 humides (OTSH)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 62 de la loi sur la protection de la nature du 15 septembre 1992 [RSB 426.11] ,
+vu l'article 62 de la loi sur la protection de la nature du 15 septembre 1992 [RSB 426.11],
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Généralités
@@ -24,7 +24,7 @@ Art. 1
 But et objet
 1 La présente ordonnance vise à la conservation des terrains secs et des zones humides au sens des
 
-articles 22ss de la loi sur la protection de la nature [RSB 426.11] .
+articles 22ss de la loi sur la protection de la nature [RSB 426.11].
 2 Elle règle l'établissement des inventaires et le versement des contributions d'exploitation.
 
 Art. 2
@@ -32,12 +32,16 @@ Charges grevant l'exploitation
 1 Les terrains secs et les zones humides régis par un contrat d'exploitation
 
 a
-b
-c
 
 ne doivent pas être traités avec des produits pour le traitement des plantes,
+
+b
+
 ne doivent pas être fumés, à l'exception d'une fumure modérée sur les prés et pâturages
 marécageux à populage,
+
+c
+
 ne doivent être pâturés qu'avec des bovidés, des chèvres ou des chevaux; la pâture est interdite
 pendant la période de repos de la végétation.
 
@@ -61,16 +65,16 @@ humides.
 2 Ces contributions sont versées en sus des contributions écologiques selon les articles 40ss de
 
 l'ordonnance fédérale du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (ordonnance
-sur les paiements directs, OPD) [RS 910.13] . Les exploitants et exploitantes qui sont exclus des paiements
+sur les paiements directs, OPD) [RS 910.13]. Les exploitants et exploitantes qui sont exclus des paiements
 directs selon l'OPD reçoivent une contribution de base particulière.
 3 Les contributions selon les articles 8 ss comprennent le montant des aides financières versées par la
 
-Confédération pour soutenir la qualité biologique particulière et la mise en réseau ainsi que pour protéger
-la faune et la flore indigènes, conformément à l'ordonnance fédérale du 4 avril 2001 sur la promotion
-régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture
-(ordonnance sur la qualité écologique; OQE) [RS 910.14] et à la loi fédérale du 1 er juillet 1966 sur la
+Confédération pour soutenir la qualité biologique particulière, selon l’ordonnance fédérale du 4 avril 2001
+sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique
+dans l’agriculture (ordonnance sur la qualité écologique; OQE) [RS 910.14], ainsi que le montant versé
 
-protection de la nature et du paysage (LPN) [RS 451] . [Teneur du 3. 9. 2003]
+pour protéger la faune et la flore indigènes, selon la loi fédérale du 1er juillet 1966 sur la protection de la
+nature et du paysage (LPN) [RS 451]. [Teneur du 12. 3. 2008]
 Art. 5
 3. Contributions uniques
 Des mesures visant à réduire un embroussaillement excessif peuvent être soutenues par le versement de
@@ -84,17 +88,27 @@ Inventaire des terrains secs
 
 associations végétales suivantes:
 a
-b
-c
-d
-e
-f
 
 pelouse mi-xérophyte à brome (mesobromion),
+
+b
+
 pelouse xérophyte à brome (xerobromion),
+
+c
+
 pelouse à sesleria en exploitation (seslerion),
+
+d
+
 pelouse à laîche ferrugineuse (caricion ferrugineae),
+
+e
+
 pelouse à nard riche en espèces (nardion),
+
+f
+
 pelouse à agrostis et à fétuque riche en espèces (agrostio-festucetum).
 
 2 Les surfaces fauchées et les pâturages d'une surface de moins de dix ares, ainsi que les pâturages
@@ -109,21 +123,35 @@ Inventaire des zones humides
 
 associations végétales suivantes:
 a
-b
-c
-d
-e
-f
-g
-h
 
 roselière lacustre (phragmition),
+
+b
+
 roselière atterrie (pseudophragmition),
+
+c
+
 cariçaie à grandes laîches sans touffes (magnocaricion),
+
+d
+
 cariçaie à laîche brunâtre (caricion fuscae),
+
+e
+
 cariçaie à laîche de Davall (caricion davallianae),
+
+f
+
 pré et pâturage marécageux à populage (calthion),
+
+g
+
 pré marécageux à reine des prés (filipendulion),
+
+h
+
 prairie de molinia bleue (molinion coeruleae).
 
 2 Les surfaces fauchées de moins de 10 ares et les pâturages d'une surface de moins de 20 ares ne sont
@@ -138,23 +166,33 @@ contribution de base et des suppléments.
 2 Les suppléments pour terrains secs sont versés en cas de
 
 a
-b
-c
-d
 
 diversité structurelle (dans les pâturages, sauf lorsqu'ils sont situés dans la zone d'estivage),
+
+b
+
 variété d'espèces particulière (dans les prairies et les pâturages),
+
+c
+
 difficultés de fauchage (dans les prairies),
+
+d
+
 transport du foin rendu plus difficile (dans les prairies).
 
 3 Les suppléments pour zones humides sont versés en cas de
 
 a
-b
-c
 
 variété d'espèces particulière (dans les surfaces de fauche et les pâturages),
+
+b
+
 difficultés d'exploitation (dans les surfaces de fauche),
+
+c
+
 coupes d'entretien avec transport du produit de la fauche (dans les pâturages).
 
 Art. 9
@@ -163,19 +201,30 @@ Contribution de base
 
 est de
 fr.
-a pour les surfaces fauchées (sans prés marécageux à populage)
+a
 
-1000.–
+pour les surfaces fauchées (sans 1000.–
+prés marécageux à populage)
 
-b pour les pâturages (sans pâturages marécageux à populage)
+b
+
+pour les pâturages (sans
+pâturages marécageux à
+populage)
 
 400.–
 
-c pour les prés marécageux à populage
+c
+
+pour les prés marécageux à
+populage
 
 700.–
 
-d pour les pâturages marécageux à populage
+d
+
+pour les pâturages marécageux
+à populage
 
 200.–
 
@@ -183,19 +232,30 @@ d pour les pâturages marécageux à populage
 
 hectare est de
 fr.
-a pour les surfaces fauchées (sans prés marécageux à populage)
+a
 
-1200.–
+pour les surfaces fauchées (sans 1200.–
+prés marécageux à populage)
 
-b pour les pâturages (sans pâturages marécageux à populage)
+b
+
+pour les pâturages (sans
+pâturages marécageux à
+populage)
 
 400.–
 
-c pour les prés marécageux à populage
+c
+
+pour les prés marécageux à
+populage
 
 900.–
 
-d pour les pâturages marécageux à populage
+d
+
+pour les pâturages marécageux
+à populage
 
 200.–
 
@@ -215,6 +275,7 @@ Supplément pour diversité structurelle
 d'arbrisseaux, d'arbustes, de bois mort, d'amoncellements de pierres ou d'autres éléments structurels
 importants.
 Art. 11
+
 Supplément pour variété d'espèces particulière
 Pour les terrains secs et les zones humides à variété d'espèces particulière, un supplément de 300 francs
 au maximum par hectare peut être versé pour la conservation et la promotion d'espèces rares ou
@@ -224,22 +285,23 @@ Supplément pour difficultés de fauchage
 1 Le supplément pour difficultés de fauchage est de
 
 a
-b
 
 200 francs par hectare de prés et de prairies sauvages pour 5 à 100 obstacles par hectare
 (difficulté moyenne),
+
+b
+
 400 francs par hectare de prés et de prairies sauvages pour plus de 100 obstacles par hectare
 (grande difficulté).
 
 2 Les obstacles à la fauche sont des éléments structurels qui empêchent le passage d'une faucheuse à
 
 moteur.
-
 Art. 13
 Supplément pour transport de foin rendu plus difficile
-1 Le supplément pour le transport du foin fait manuellement, sur une distance d'au moins 30 mètres, est de
+1 Le supplément pour le transport du foin fait manuellement, sur une distance d'au moins 30 mètres, est
 
-300 francs par hectare de pâturages ou de prairies sauvages.
+de 300 francs par hectare de pâturages ou de prairies sauvages.
 2 Si le transport du foin demande beaucoup d'efforts (en particulier le transport au moyen d'un treuil), le
 
 supplément est de 600 francs par hectare.
@@ -275,6 +337,7 @@ d'exploitation ne sont pas respectées.
 
 des experts ou à des organismes spécialisés appropriés.
 4. Dispositions transitoires et dispositions finales
+
 Art. 18
 Année de subventionnement 2001
 1 Les exploitants et exploitantes qui ont déjà passé un contrat d'exploitation avant l'entrée en vigueur de la
@@ -289,14 +352,18 @@ L'ordonnance du 17 mai 1989 sur les contributions à l'exploitation de terrains 
 (OTSH; RSB 426.112) est abrogée.
 Art. 20
 Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1 er mai 2001.
-
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er mai 2001.
 Berne, le 12 septembre 2001
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 Appendice
-12. 9. 2001 O ROB 01–68; en vigueur dès le 1. 5. 2001
-Modification
-3. 9. 2003 O ROB 03–84 (II.); O sur la préservation des bases naturelles de la vie et des paysages
-(OPBNP); en vigueur dès le 1. 10. 2003
+12.9.2001 O
+ROB 01–68; en vigueur dès le 1. 5. 2001
+Modifications
+3.9.2003 O
+ROB 03–84 (II.); O sur la préservation des bases naturelles de la vie et des paysages (OPBNP); en
+vigueur dès le 1. 10. 2003
+12.3.2008 O
+ROB 08–39 (II.); O sur la préservation des bases naturelles de la vie et des paysages (OPBNP); en
+vigueur dès le 1. 6. 2008
