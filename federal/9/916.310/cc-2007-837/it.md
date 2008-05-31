@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordinanza del 14 novembre 2007 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080101-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 14 novembre 2007 (Stato 1° gennaio 2008)
+del 14 novembre 2007 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 144 capoverso 2, 146 e 177 della legge federale del
@@ -54,6 +54,22 @@ miglioramento della qualità dei prodotti dell’economia animale.
 2 Nel quadro dei crediti autorizzati, possono essere sostenuti progetti riguardanti le
 
 risorse zoogenetiche nell’ambito della ricerca agraria.
+3 Nel quadro dei crediti autorizzati possono essere sostenute con contributi le orga-
+
+nizzazioni d’allevamento riconosciute per provvedimenti di salvaguardia della salute
+degli effettivi.2
+
+RU 2007 6411
+1
+RS 910.1
+2
+Introdotto dal n. II 1 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
+
+1
+
+916.310
+
+Agricoltura
 
 Sezione 2: Riconoscimento delle organizzazioni di allevamento
 Art. 2
@@ -67,16 +83,6 @@ conigli, volatili, api mellifere e camelidi del nuovo mondo se questa:
 a.
 
 è concepita quale organizzazione di mutua assistenza e si compone di allevatori attivi;
-
-RU 2007 6411
-1
-RS 910.1
-
-1
-
-916.310
-
-Agricoltura
 
 b.
 
@@ -133,6 +139,13 @@ Tenuta del libro genealogico
 
 sull’identificazione, sulle prestazioni, sulla qualità e sulla conformazione degli
 animali da allevamento di una razza o di una popolazione zootecnica.
+
+2
+
+Allevamento di animali
+
+916.310
+
 2 Oltre agli animali di razza pura e conformi alla razza, in rubriche o sezioni separate
 
 del libro genealogico possono essere iscritti anche incroci e animali di ascendenza
@@ -147,11 +160,6 @@ designati in quanto tali.
 5 Le disposizioni relative alla tenuta del libro genealogico devono essere stabilite in
 
 un regolamento e comprendono almeno:
-
-2
-
-Allevamento di animali
-
 a.
 
 la definizione delle caratteristiche tipiche della razza;
@@ -159,8 +167,6 @@ la definizione delle caratteristiche tipiche della razza;
 b.
 
 la definizione degli obiettivi zootecnici;
-
-916.310
 
 c.
 
@@ -230,6 +236,11 @@ il periodo d’esame o la data dell’esame;
 g.
 
 il metodo scelto per l’esame dei prodotti in caso di programmi di incrocio;
+3
+
+916.310
+
+Agricoltura
 
 h.
 
@@ -249,13 +260,6 @@ riconosciuti scientificamente e internazionalmente.
 2 Sentite le stazioni di inseminazione dedite alla produzione in Svizzera, le organiz-
 
 zazioni di allevamento devono stabilire in un regolamento:
-
-3
-
-916.310
-
-Agricoltura
-
 a.
 
 il genere e la portata della stima dei valori genetici;
@@ -331,6 +335,13 @@ f.
 
 versato per ogni vacca appartenente a un’azienda che tiene il libro genealogico e per
 ogni periodo di lattazione.
+
+4
+
+Allevamento di animali
+
+916.310
+
 4 Nei seguenti casi è versata al massimo la metà del contributo per campione di latte:
 
 a.
@@ -345,13 +356,7 @@ se l’esame dell’attitudine lattifera è effettuato senza rilevazione della c
 5 In caso di concomitanza delle due circostanze citate nel capoverso 4, non è versato
 alcun contributo.
 
-4
-
-Allevamento di animali
-
 Art. 7
-
-916.310
 
 Contributi per l’allevamento di equini
 
@@ -422,6 +427,12 @@ Contributi per l’allevamento di caprini e di pecore da latte
 1 L’importo annuo massimo destinato all’allevamento di caprini e di pecore da latte
 
 ammonta a 1 800 000 franchi.
+5
+
+916.310
+
+Agricoltura
+
 2 I contributi massimi sono i seguenti:
 
 a.
@@ -439,13 +450,6 @@ c.
 3 Nei seguenti casi è versata al massimo la metà del contributo per ogni esame
 
 dell’attitudine lattifera:
-
-5
-
-916.310
-
-Agricoltura
-
 a.
 
 per gli animali non iscritti nel libro genealogico facenti parte di effettivi che
@@ -498,6 +502,13 @@ Disposizioni comuni
 zazione di allevamento riconosciuta non sono versati. Fanno eccezione i contributi
 alle organizzazioni di allevamento di razze svizzere. Se un’organizzazione o un’impresa fornisce prestazioni di natura zootecnica su incarico di una o più organizzazioni di allevamento riconosciute, la soglia dei 30 000 franchi si applica a ogni singola
 organizzazione di allevamento riconosciuta.
+
+6
+
+Allevamento di animali
+
+916.310
+
 2 Se gli importi massimi per categoria di animali riportati negli articoli 6–12 non
 
 sono sufficienti a coprire i contributi massimi previsti, i contributi sono ridotti proporzionalmente dall’UFAG. L’UFAG precisa i criteri per la riduzione dei contributi.
@@ -509,12 +520,6 @@ Domande
 
 Le domande di contributi di cui agli articoli 6–12 devono essere presentate
 all’UFAG entro il 31 ottobre dell’anno che precede quello di contribuzione.
-
-6
-
-Allevamento di animali
-
-916.310
 
 Sezione 4: Contributi per la conservazione delle razze svizzere
 Art. 15
@@ -560,6 +565,13 @@ allevamento è documentato in Svizzera da almeno 50 anni.
 
 zioni riconosciuti che realizzano progetti per la conservazione di razze svizzere,
 possono ricevere contributi limitati nel tempo.
+
+7
+
+916.310
+
+Agricoltura
+
 4 In particolare, sono sostenute le seguenti misure di conservazione:
 
 a.
@@ -582,12 +594,6 @@ e.
 
 programmi di conservazione in situ ed ex situ, nonché studi scientifici.
 
-7
-
-916.310
-
-Agricoltura
-
 Sezione 5: Contributi per progetti di ricerca
 Art. 17
 L’importo annuo massimo destinato ai progetti riguardanti risorse zoogenetiche
@@ -599,6 +605,9 @@ Art. 18
 2 L’Istituto federale di allevamento equino è al servizio di una selezione mirata delle
 
 razze e completa come segue le misure in favore della tenuta di cavalli nell’agricoltura:
+
+8
+
 a.
 
 seleziona e acquista stalloni pregiati, segnatamente della razza delle Franches Montagnes, o tiene depositi di sperma, mettendoli a disposizione degli
@@ -628,19 +637,13 @@ f.
 mette a disposizione le sue installazioni per l’addestramento, gli esami funzionali e la promozione delle vendite dei cavalli indigeni, segnatamente della
 razza delle Franches Montagnes.
 
-3 Per le prestazioni che fornisce e le relative spese riscuote tasse stabilite in base
-
-all’ordinanza del 16 giugno 20062 sulle tasse UFAG.
-
-2
-
-8
-
-RS 910.11
-
 Allevamento di animali
 
 916.310
+
+3 Per le prestazioni che fornisce e le relative spese riscuote tasse stabilite in base
+
+all’ordinanza del 16 giugno 20063 sulle tasse UFAG.
 
 Capitolo 3:
 Immissione in commercio di animali da allevamento, sperma, ovuli non
@@ -711,6 +714,9 @@ ascendenza: numeri del libro genealogico dei genitori e dei nonni;
 
 m. risultati degli esami funzionali con indicazione dell’organo che ha effettuato
 l’esame, nonché i valori zootecnici dell’animale, dei genitori e dei nonni;
+
+3
+
 n.
 
 nel caso di animali gravidi, data dell’inseminazione o della monta, oltre ai
@@ -720,17 +726,20 @@ o.
 
 data del rilascio;
 
+RS 910.11
+
+9
+
+916.310
+
+Agricoltura
+
 p.
 
 nome, in stampatello, dell’organo che ha rilasciato il certificato nonché firma
 giuridicamente valida.
 
-9
-
-916.310
 Art. 21
-
-Agricoltura
 
 Certificato di ascendenza e genealogico per lo sperma e gli ovuli
 di animali da allevamento
@@ -798,8 +807,7 @@ Art. 25
 Eccezioni al permesso generale d’importazione
 
 Per l’importazione di animali che fanno parte di masserizie in trasloco, di beni
-d’equipaggiamento o di un’eredità non è necessario un permesso generale
-d’importazione.
+d’equipaggiamento o di un’eredità non è necessario un permesso generale d’importazione.
 Art. 26
 
 Attribuzione di quote del contingente doganale
@@ -951,7 +959,7 @@ Art. 33
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19983 concernente l’allevamento di animali è abrogata.
+L’ordinanza del 7 dicembre 19984 concernente l’allevamento di animali è abrogata.
 Art. 34
 
 Disposizione transitoria relativa alle organizzazioni di allevamento
@@ -977,7 +985,7 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’articolo 13 capoverso 1 entra in vigore il 1° gennaio 2009.
 
-3
+4
 
 [RU 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 n. III 4861]
 

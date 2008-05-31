@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordonnance du 14 novembre 2007 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080101-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 sur l’élevage
-(OE)
 
 916.310
 
-du 14 novembre 2007 (Etat le 1er janvier 2008)
+(OE)
+du 14 novembre 2007 (Etat le 1er juin 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 144, al. 2, 146 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -57,6 +57,22 @@ amélioration de la qualité des produits de l’économie animale.
 2 Dans le cadre des crédits autorisés, un soutien peut être accordé à des projets de la
 
 recherche agronomique dans le domaine des ressources zoogénétiques.
+3 Dans le cadre des crédits autorisés, les organisations d’élevage reconnues peuvent
+
+bénéficier de contributions pour les mesures destinées à préserver la santé des troupeaux.2
+
+RO 2007 6411
+1
+RS 910.1
+2
+Introduit par le ch. II 1 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
+(RO 2008 2275).
+
+1
+
+916.310
+
+Agriculture
 
 Section 2
 
@@ -78,16 +94,6 @@ actifs;
 b.
 
 a la personnalité juridique et son siège en Suisse;
-
-RO 2007 6411
-1
-RS 910.1
-
-1
-
-916.310
-
-Agriculture
 
 c.
 
@@ -144,6 +150,12 @@ performances quantitatives et qualitatives et à la conformation des animaux rep
 
 dans des sections ou chapitres distincts, les animaux hybrides ou d’ascendance
 inconnue qui possèdent des signes distinctifs de la race concernée.
+2
+
+916.310
+
+O sur l’élevage
+
 3 A l’intérieur d’une section ou d’un chapitre, les animaux peuvent être inscrits
 
 séparément selon les classes de qualité, compte tenu de leur ascendance, de leur
@@ -152,9 +164,6 @@ identification et de leurs performances.
 5 La gestion du herd-book fait l’objet de règlements comprenant au moins les points
 
 suivants:
-
-2
-
 a.
 
 définition des caractéristiques des races;
@@ -166,10 +175,6 @@ définition des buts de l’élevage;
 c.
 
 identification par un marquage uniforme des animaux;
-
-916.310
-
-O sur l'élevage
 
 d.
 
@@ -237,6 +242,12 @@ g.
 procédure à suivre lorsque l’épreuve concerne le produit d’un programme de
 croisement;
 
+3
+
+916.310
+
+Agriculture
+
 h.
 
 contrôles en relation avec l’épreuve;
@@ -255,13 +266,6 @@ nues au plan international.
 2 Après consultation des centres d’insémination qui produisent dans le pays, les
 
 organisations d’élevage édictent des règlements comprenant les points suivants:
-
-3
-
-916.310
-
-Agriculture
-
 a.
 
 genre et ampleur de l’estimation de la valeur d’élevage;
@@ -335,6 +339,13 @@ f.
 
 octroyée pour chaque vache gardée dans une exploitation affiliée au herd-book et par
 période de lactation.
+
+4
+
+916.310
+
+O sur l’élevage
+
 4 La moitié aux plus de la contribution par échantillon laitier est octroyée pour:
 
 a.
@@ -356,13 +367,6 @@ Contributions pour l’élevage d’équidés
 1 Le montant maximum alloué à l’élevage d’équidés s’élève à 2 200 000 francs par
 
 an.
-
-4
-
-916.310
-
-O sur l'élevage
-
 2 La contribution s’élève au maximum à:
 
 a.
@@ -421,6 +425,13 @@ Contributions pour l’élevage caprin et l’élevage de brebis laitières
 1 Le montant maximum alloué à l’élevage de caprins et de brebis laitières s’élève
 
 à 1 800 000 francs par an.
+
+5
+
+916.310
+
+Agriculture
+
 2 La contribution s’élève au maximum à:
 
 a.
@@ -458,11 +469,6 @@ e.
 
 l’épreuve de performance d’élevage incomplète chez les chèvres (poids à la
 naissance et poids à 40 jours).
-5
-
-916.310
-
-Agriculture
 
 4 Aucune contribution n’est octroyée lorsque deux au moins des conditions mention-
 
@@ -498,6 +504,13 @@ par l’OFAG. L’OFAG précise les critères de réduction.
 3 L’OFAG précise dans une ordonnance les conditions régissant le droit à la contri-
 
 bution.
+
+6
+
+916.310
+
+O sur l’élevage
+
 Art. 14
 
 Demande
@@ -519,13 +532,6 @@ race des Franches-Montagnes s’élève à 1 160 000 francs par an.
 2 La contribution s’élève à 400 francs au maximum par jument suitée. Si le montant
 
 maximum de 1 160 000 francs par an ne suffit pas, l’OFAG réduit proportionnellement la contribution par jument suitée.
-
-6
-
-916.310
-
-O sur l'élevage
-
 3 Toute jument identifiée, inscrite au herd-book, qui a un poulain enregistré durant
 
 l’exercice en question, donne droit à la contribution si le poulain descend d’un étalon
@@ -574,6 +580,12 @@ c.
 
 gestion du herd-book;
 
+7
+
+916.310
+
+Agriculture
+
 d.
 
 création de banques de semence et d’embryons;
@@ -589,13 +601,7 @@ Contributions aux projets de recherche
 Art. 17
 Le montant maximum alloué pour les projets de recherche sur les ressources zoogénétiques est de 100 000 francs par an.
 
-7
-
-916.310
-
 Chapitre 2
-
-Agriculture
 
 Haras fédéral
 
@@ -638,7 +644,17 @@ Franches-Montagnes.
 3 Pour ses services et ses débours, le haras prélève des émoluments conformément à
 
 l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de
-l’agriculture2.
+l’agriculture3.
+
+3
+
+8
+
+RS 910.11
+
+916.310
+
+O sur l’élevage
 
 Chapitre 3
 Mise dans le commerce d’animaux d’élevage, de leur semence,
@@ -651,17 +667,6 @@ Exigence de certificats d’ascendance et d’élevage
 
 Les animaux d’élevage des espèces bovine, porcine, ovine, caprine et équine, de
 même que leur semence, ovules non fécondés ou embryons, doivent être accompagnés d’un certificat d’ascendance et d’élevage lorsqu’ils sont mis dans le commerce.
-
-2
-
-8
-
-RS 910.11
-
-916.310
-
-O sur l'élevage
-
 Art. 20
 
 Certificat d’ascendance et d’élevage pour les animaux reproducteurs
@@ -741,8 +746,12 @@ a.
 
 indications selon l’art. 20, mises à jour, concernant le donneur de semence
 ou la donneuse d’ovules;
+9
 
+916.310
 b.
+
+Agriculture
 
 informations sur la désignation de la semence et des ovules, éventuellement
 aussi du récipient, sur le nombre de doses ou de paillettes, la date du prélèvement, les nom et adresse du centre d’insémination ou de transfert
@@ -756,13 +765,6 @@ reproducteurs
 1 Le certificat d’ascendance et d’élevage pour les embryons d’animaux reproduc-
 
 teurs comporte les indications suivantes:
-
-9
-
-916.310
-
-Agriculture
-
 a.
 
 indications selon l’art. 20, mises à jour, concernant le donneur de semence et
@@ -804,6 +806,13 @@ Art. 25
 Exceptions au permis général d’importation
 
 Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire peuvent être importés sans permis général d’importation.
+
+10
+
+916.310
+
+O sur l’élevage
+
 Art. 26
 
 Attribution de parts de contingent tarifaire
@@ -818,13 +827,6 @@ adjudication.
 3 Ont droit aux parts de contingent tarifaire de semence de taureaux les centres
 
 d’insémination produisant dans le pays, lorsqu’ils:
-
-10
-
-916.310
-
-O sur l'élevage
-
 a.
 
 testent régulièrement des taureaux nés en Suisse, et
@@ -884,16 +886,17 @@ Conditions particulières régissant l’attribution des parts de contingent tar
 1 70 % des parts de contingent tarifaire sont attribués par adjudication avant le début
 
 de la période contingentaire, 30 % au cours du premier semestre de ladite période.
-2 Les veaux des races à viande qui n’ont pas plus de six mois sont importés au taux
-
-du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
-preuves à l’appui.
 
 11
 
 916.310
 
 Agriculture
+
+2 Les veaux des races à viande qui n’ont pas plus de six mois sont importés au taux
+
+du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
+preuves à l’appui.
 
 Chapitre 4
 
@@ -949,6 +952,13 @@ Art. 31
 Exécution
 
 L’OFAG est chargé de l’exécution.
+
+12
+
+916.310
+
+O sur l’élevage
+
 Art. 32
 
 Surveillance des organisations
@@ -956,18 +966,11 @@ Surveillance des organisations
 Les organisations qui obtiennent des contributions en vertu de la présente ordonnance adressent chaque année un rapport d’activité à l’OFAG. Leur gestion et leur
 comptabilité sont soumises à la surveillance de l’OFAG, dans la mesure où elles sont
 liées à l’application de la présente ordonnance.
-
-12
-
-916.310
-
-O sur l'élevage
-
 Art. 33
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur l’élevage3 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’élevage4 est abrogée.
 Art. 34
 
 Disposition transitoire concernant les organisations
@@ -992,7 +995,7 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2008, sous réserve de l’al. 2.
 2 L’art. 13, al. 1, entre en vigueur le 1er janvier 2009.
 
-3
+4
 
 [RO 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 ch. III 4861]
 
