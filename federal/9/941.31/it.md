@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20070501-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e in lavori di metalli preziosi
 941.31
 
 (Legge sul controllo dei metalli preziosi, LCMP)1
-del 20 giugno 1933 (Stato 1° maggio 2007)
+del 20 giugno 1933 (Stato 1° giugno 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31sexies e 34ter lettera g della Costituzione
@@ -357,7 +357,7 @@ Commercio
 
 mandata il proprietario, indicandogli i rimedi di diritto di cui può
 valersi.
-3 ...21
+3 …21
 
 Art. 1322
 Controllo
@@ -461,15 +461,12 @@ all’estero, possono essere introdotti nel commercio interno soltanto se
 sono conformi alle disposizioni della presente legge. Il requisito del
 controllo ufficiale stabilito per le casse d’orologio di cui all’articolo 13
 capoverso 1 è esteso agli orologi finiti, importati dall’estero con siffatte casse.25
-2 Il Consiglio federale può prevedere deroghe per lavori speciali.26
+
 24
 25
-26
 
 Nuovo testo del per. giusta il n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
 
@@ -479,6 +476,7 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 
 Commercio
 
+2 Il Consiglio federale può prevedere deroghe per lavori speciali.26
 3I
 
 lavori sottoposti alla presente legge, quando sono importati in
@@ -515,6 +513,34 @@ prescrizioni vigenti nel Paese di destinazione.
 
 gio che comprovatamente sono esportate direttamente in Stati che ne
 prescrivono il controllo obbligatorio.
+
+26
+27
+28
+29
+
+30
+
+8
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del
+18 mar. 2005 sulle dogane (RS 631.0)
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+
+Metalli preziosi – LF
+
+941.31
+
 Art. 22
 Transito
 
@@ -524,28 +550,6 @@ L’articolo 20 capoverso 3 è applicabile per analogia.31
 2 Queste ultime sono invece applicabili ai lavori che, pure non essendo
 
 introdotti nel commercio interno ed essendo rimasti sotto il controllo
-27
-28
-29
-30
-31
-
-8
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-RS 631.0
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
-delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
-
-Metalli preziosi – LF
-
-941.31
-
 della dogana, vengono rispediti all’estero, non sdoganati, con documenti di trasporto svizzeri.
 3 Per l’uscita di merci da depositi doganali o da depositi franchi doga-
 
@@ -567,42 +571,20 @@ Divieto del
 commercio
 ambulante
 
-È vietato il commercio ambulante di lavori sottoposti alla presente
-legge. Lo stesso dicasi della ricerca d’ordinazioni da parte dei viaggiatori di commercio al minuto.
-
-Capo quarto:
-Commercio delle materie da fondere e dei prodotti
-della fusione
-Art. 24
-I. Commercio
-delle materie
-da fondere e
-dei prodotti
-della fusione
-1. Patente
-
-1 Chiunque vuole, a scopo industriale, comprare e rivendere materie da
-
-fondere e prodotti della fusione, deve possedere una patente per questo
-commercio.
-2 È eccettuato il commercio di metalli preziosi monetati.35
-3 Il Consiglio federale stabilirà disposizioni agevolative per il com-
-
-mercio delle verghe da lavorare e per il metallo preparato la lavorazione tecnica. Viceversa, esso potrà, in caso d’abuso, assoggettare i
-prodotti semifabbricati alle disposizioni applicabili al commercio delle
-materie da fondere.
-
+31
 32
 33
 34
-35
 
+È vietato il commercio ambulante di lavori sottoposti alla presente
+legge. Lo stesso dicasi della ricerca d’ordinazioni da parte dei viaggiatori di commercio al minuto.
+
+Nuovo testo giusta l’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e
+delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
 Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
 indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
 
@@ -612,13 +594,24 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 
 Commercio
 
-Art. 2536
+Capo quarto:
+Fabbricazione di prodotti della fusione35
+Art. 2436
+Fabbricazione di
+prodotti della
+fusione
+1. Patente di
+fonditore
+
+Solo il titolare di una patente di fonditore può fabbricare industrialmente prodotti della fusione.
+
+Art. 2537
 a. Condizioni
 
-1 Possono acquistare la patente di commercio tanto i privati quanto le
+1 Possono ottenere la patente di fonditore tanto i privati quanto le
 
 società commerciali o cooperative costituite secondo il Codice delle
-obbligazioni37, nonché le società straniere comparabili.
+obbligazioni38, nonché le società straniere paragonabili.39
 2 I privati devono essere iscritti nel registro svizzero di commercio e
 
 domiciliati in Svizzera. Devono godere di buona reputazione e offrire
@@ -633,69 +626,65 @@ b. Rilascio.
 Rinnovamento.
 Revoca
 
-1 La patente pel commercio suddetto è rilasciata, a richiesta, dall’Uf-
+1 La patente di fonditore è rilasciata, a richiesta, dall’Ufficio centrale
 
-ficio centrale per la durata di quattro anni. Alla scadenza di questo termine, la patente può essere rinnovata purché sussistano le condizioni
-richieste dalla legge.
+per la durata di quattro anni. Alla scadenza di questo termine, la
+patente può essere rinnovata purché sussistano le condizioni richieste
+dalla legge.40
 2 Se nel frattempo il titolare della patente ha cessato di soddisfare a
 queste condizioni o ha mancato ripetutamente agli obblighi assunti,
 l’autorità che ha rilasciato la patente dovrà revocarla d’ufficio a titolo
 definitivo o temporaneo.
-3 Il rilascio e la revoca di una patente saranno pubblicati nel Foglio
 
-ufficiale svizzero di commercio.
-4 ...38
-
-Art. 27
-c. Obblighi
-del titolare
-
-Il Consiglio federale stabilirà gli obblighi da imporre al titolare di una
-patente come misure di sicurezza nel commercio delle verghe, delle
-materie da fondere e dei prodotti della fusione.
-Art. 28
-
-2. Divieto
-del commercio
-ambulante39
+35
 
 36
+
 37
 38
 39
 
+40
+
 10
 
-1 È vietato andare di casa in casa per comperare o vendere materie da
-
-fondere e prodotti della fusione.
-
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
 RS 220
-Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
 
 Metalli preziosi – LF
 
 941.31
 
-2 I titolari di patenti pel commercio di questi articoli possono però
+3 Il rilascio e la revoca di una patente di fonditore sono pubblicati nel
 
-visitare, allo scopo di comperare materie da fondere, gli stabilimenti
-industriali che producono regolarmente cascami di metalli preziosi.
-Art. 2940
-Art. 30
+Foglio ufficiale svizzero di commercio.41
+4 …42
+
+Art. 2743
+Art. 2844
+2. …
+
+Art. 2945
+Art. 3046
 Fabbricazione
-dei prodotti
-della fusione
-a. Patente
-di fonditore
+dei prodotti della
+fusione
+a. …
 
-1 Solo il titolare di una patente di fonditore può fabbricare industrial-
-
+Art. 31
 b. Obblighi
 del titolare
 della patente.
@@ -703,11 +692,6 @@ Marca
 
 1 Su tutti i prodotti della fusione dev’essere apposta la marca del tito-
 
-mente prodotti della fusione.
-2 Per quanto concerne le condizioni, il rilascio, il rinnovamento e la
-
-revoca della patente si applicheranno per analogia gli articoli 25 e 26.
-Art. 31
 lare della patente. L’impronta su metallo («cliché») della marca va
 depositata all’Ufficio centrale e non potrà essere modificata senza il
 consenso di quest’ultimo. Il deposito sarà pubblicato nel Foglio ufficiale svizzero di commercio.
@@ -720,18 +704,50 @@ dei prodotti
 della fusione
 a. Competenza
 e oggetto
+41
+
+42
+43
+
+44
+
+45
+46
 
 1 Solo gli uffici di controllo e i saggiatori del commercio sono compe-
 
-b. Procedura
-
-1 Il saggiatore verifica anzitutto se il prodotto porta la marca di cui
-
 tenti a determinare il titolo dei prodotti della fusione.
+
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+Abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+FF 2007 309).
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+FF 2007 309).
+Abrogato dal n. I della LF del 17 giu. 1994 (RU 1995 3102; FF 1993 929).
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+FF 2007 309).
+
+11
+
+941.31
+
+Commercio
+
 2 Quest’operazione ha per iscopo di accertare il titolo reale del pro-
 
 dotto.
 Art. 33
+b. Procedura
+
+1 Il saggiatore verifica anzitutto se il prodotto porta la marca di cui
+
 all’articolo 31. Il prodotto che ne è privo dev’essere sequestrato, dandone avviso a chi ha chiesto il controllo. In pari tempo, il caso
 dev’essere sottoposto all’Ufficio centrale che dal canto suo esige dal
 richiedente la prova della provenienza del rispettivo prodotto. Se non
@@ -740,27 +756,15 @@ si riesce a fornire questa prova o se vi sono indizi tali da far conchiudere che
 viene saggiato. Esso è poi munito del marchio dell’ufficio di controllo
 o del saggiatore del commercio. In pari tempo, vi si apporrà l’indicazione del titolo reale.
 
-40
-
-Abrogato dal n. I della LF del 17 giu. 1994 (RU 1995 3102; FF 1993 929).
-
-11
-
-941.31
-
-Commercio
-
 Art. 34
 Procedura per
 le patenti e tasse
 
-1 Il Consiglio federale stabilirà le norme più particolareggiate sulla
+1 Il Consiglio federale stabilisce le norme più particolareggiate sulla
 
 procedura da seguire per il rilascio, il rinnovamento e la revoca delle
-patenti per il commercio delle materie da fondere, dei prodotti della
-fusione e delle patenti di fonditore, come pure per la determinazione di
-titolo. Esso potrà anche stabilire delle norme per il riconoscimento
-delle determinazioni ufficiali di titoli compiuti all’estero.
+patenti di fonditore, come pure per la determinazione del titolo. Esso
+può emanare norme per il riconoscimento delle determinazioni ufficiali di titoli compiute all’estero.47
 2 Il Consiglio federale fisserà l’ammontare delle tasse da riscuotere per
 
 le operazioni menzionate nel capoverso 1. L’articolo 18 capoverso 2 è
@@ -773,10 +777,28 @@ a. Incorporazione
 
 1 Per l’esecuzione della presente legge è aggregato al Dipartimento
 
-federale delle finanze41 un Ufficio centrale. Esso potrà essere incorporato a una divisione già esistente del Dipartimento.
+federale delle finanze48 un Ufficio centrale. Esso potrà essere incorporato a una divisione già esistente del Dipartimento.
 2 Il Consiglio federale determinerà l’organizzazione dell’Ufficio cen-
 
 trale.
+
+47
+
+48
+
+12
+
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
+delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
+(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
+
+Metalli preziosi – LF
+
+941.31
+
 Art. 36
 b. Attribuzioni
 
@@ -786,19 +808,15 @@ lavori di metalli preziosi.
 2 In particolare, esso registra i marchi d’artefice e vigila la verifica-
 
 zione e marchiatura ufficiale dei lavori di metalli preziosi. Spetta pure
-ad esso rilasciare le patenti per il commercio e le patenti di fonditore
-nonché vigilare sulla determinazione del titolo dei prodotti della fusione. Esso invigila la gestione degli uffici di controllo e dei saggiatori
-del commercio. Rilascia i diplomi pei saggiatori giurati e i certificati
-d’abilitazione professionale pei saggiatori del commercio.
+ad esso rilasciare le patenti di fonditore nonché vigilare sulla determinazione del titolo dei prodotti della fusione.49 Esso invigila la gestione
+degli uffici di controllo e dei saggiatori del commercio. Rilascia i
+diplomi pei saggiatori giurati e i certificati d’abilitazione professionale
+pei saggiatori del commercio.
 Art. 37
 Uffici
 di controllo
 a. Istituzione
 Soppressione
-
-41
-
-12
 
 1 Gli uffici di controllo dei lavori di metalli preziosi sono istituiti dai
 
@@ -807,15 +825,6 @@ delle finanze. Quest’ultimo può anche ordinare la soppressione di un
 ufficio di controllo quando il suo impianto o il suo funzionamento non
 siano conformi alle disposizioni vigenti o esso non risponda più a un
 bisogno. Le autorità o associazioni autorizzate a istituire un ufficio di
-
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
-
-Metalli preziosi – LF
-
-941.31
-
 controllo ne sopportano le spese d’impianto e di esercizio. D’altra
 parte, saranno loro devolute le tasse riscosse dall’ufficio stesso.
 2 Il Dipartimento può, di concerto con il Governo cantonale compe-
@@ -836,6 +845,18 @@ il titolo dei prodotti della fusione. La loro attività potrà essere limitata
 ad una determinata zona regionale (circondario). Il controllo dei lavori
 di metalli preziosi e dei prodotti della fusione, fabbricati in questa
 zona, sono di loro competenza. In circostanze speciali l’Ufficio centrale può consentire eccezioni. Agli uffici di controllo non è lecito commerciare in materie da fondere o in prodotti della fusione e neppure
+49
+
+Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+
+13
+
+941.31
+
+Commercio
+
 eseguire fusioni per conto di terzi. In circostanze speciali, il Dipartimento federale delle finanze può autorizzare siffatte fusioni.
 2 Gli uffici di controllo devono aiutare l’Ufficio centrale a vigilare
 
@@ -855,22 +876,10 @@ Saggiatori del
 controllo
 a. Diploma
 
-42
-
 1 I funzionari degli uffici di controllo a cui spetta eseguire la verifica
 
 ufficiale dei lavori di metalli preziosi e dei lavori plurimetallici destinati alla marchiatura ufficiale e determinare il titolo dei prodotti della
-fusione, devono possedere un diploma federale di saggiatore giurato.42
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-13
-
-941.31
-
-Commercio
-
+fusione, devono possedere un diploma federale di saggiatore giurato.50
 Questo diploma è rilasciato dall’Ufficio centrale in seguito ad un
 esame. Il saggiatore diplomato giura o promette all’Ufficio centrale di
 adempiere fedelmente le sue funzioni.
@@ -889,7 +898,21 @@ applicabile per analogia.
 2 L’Ufficio centrale vigila l’attività dei saggiatori. Quando un saggia-
 
 tore commetta gravi mancanze ai doveri della sua carica o si dimostri
-inetto, l’Ufficio centrale può ritirargli il diploma. ...43
+inetto, l’Ufficio centrale può ritirargli il diploma. …51
+50
+51
+
+14
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Per. abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+
+Metalli preziosi – LF
+
+941.31
+
 3I
 
 saggiatori rispondono di ogni danno derivante da loro colpa o
@@ -908,13 +931,12 @@ Per esercitare la professione di saggiatore del commercio occorre il
 permesso dell’Ufficio centrale. Questo permesso non sarà accordato se
 non a chi possieda il diploma federale di saggiatore, abbia domicilio in
 Isvizzera e goda di buona riputazione. Ai saggiatori del commercio è
-lecito ottenere in pari tempo la patente per il commercio delle materie
-da fondere e dei prodotti della fusione o la patente di fonditore. I saggiatori del commercio prestano giuramento o promessa all’Ufficio
-centrale di adempiere fedelmente i doveri della loro professione. Essi
-possono determinare il titolo dei prodotti della fusione riscotendo in
-compenso le tasse previste dal Consiglio federale. Non sono invece
-autorizzati a eseguire verificazioni e marchiature ufficiali di lavori di
-metalli preziosi.
+lecito ottenere in pari tempo la patente di fonditore.52 I saggiatori del
+commercio prestano giuramento o promessa all’Ufficio centrale di
+adempiere fedelmente i doveri della loro professione. Essi possono
+determinare il titolo dei prodotti della fusione riscotendo in compenso
+le tasse previste dal Consiglio federale. Non sono invece autorizzati a
+eseguire verificazioni e marchiature ufficiali di lavori di metalli preziosi.
 
 b. Obblighi.
 Responsabilità
@@ -922,20 +944,7 @@ Responsabilità
 1 I saggiatori del commercio devono tenere un registro delle determi-
 
 Art. 42
-
-43
-
-14
-
 nazioni di titolo eseguite e delle tasse per ciò riscosse. L’Ufficio centrale, come pure le autorità di polizia, possono consultare, a scopo
-
-Per. abrogato dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-
-Metalli preziosi – LF
-
-941.31
-
 d’inchieste ufficiali, i registri tenuti ed esigere schiarimenti circa le
 registrazioni fatte. Le disposizioni sul modo di tenere i registri saranno
 stabilite dal Consiglio federale.
@@ -944,13 +953,32 @@ stabilite dal Consiglio federale.
 giatore sarà ritirato anche il permesso di libero esercizio della professione.
 
 Capo sesto: Ricorsi
-Art. 4344
+Art. 4353
 1 Le decisioni degli uffici di controllo e dei saggiatori del commercio
 
 possono essere impugnate con ricorso all’Ufficio centrale.
-2 e 3 ...45
+2 e 3 …54
 
-Capo settimo: Disposizioni penali46
+52
+
+53
+54
+
+Nuovo testo del per. giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Abrogati dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+
+15
+
+941.31
+
+Commercio
+
+Capo settimo: Disposizioni penali55
 Art. 44
 1. Reati
 a. Frode
@@ -964,51 +992,56 @@ oggetti non conformi alle disposizioni della presente legge,
 chiunque appone su lavori di metalli preziosi o su lavori plurimetallici
 un marchio indicante un titolo superiore a quello reale,
 è punito, se ha agito intenzionalmente, con la detenzione o con la
-multa fino a 100 000 franchi.47
+multa fino a 100 000 franchi.56
 2 Se fa mestiere della frode, l’autore è punito con la detenzione di
 
 durata non inferiore a un mese.
-
-44
-45
-46
-
-47
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Abrogati dal n. 135 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-15
-
-941.31
-
-Commercio
-
 3 Se ha agito per negligenza, è punito con la multa fino a 50 000 fran-
 
-chi.48 Gli sbagli scusabili in cui si incorresse nel processo di fabbricazione non saranno attribuiti a negligenza.
-Art. 4549
+chi.57 Gli sbagli scusabili in cui si incorresse nel processo di fabbricazione non saranno attribuiti a negligenza.
+Art. 4558
 b. Falsificazione
 e contraffazione
 di marchi
 
-Chiunque falsifica o contraffà marchi ufficiali svizzeri, esteri o internazionali o le loro impronte,
+1 Chiunque falsifica o contraffà marchi ufficiali svizzeri, esteri o inter-
+
+nazionali o le loro impronte,
 chiunque fa uso di tali marchi,
 chiunque fabbrica, si procura o cede a terzi strumenti per falsificare o
 contraffare siffatti marchi,
 è punito, se ha agito intenzionalmente, con la detenzione o con la
 multa fino a 100 000 franchi.
-2 Se ha agito per negligenza, è punito con la multa fino a 50 000 franchi.
-3 Non è applicabile l’articolo 246 del Codice penale50.
-Art. 4651
+2 Se ha agito per negligenza, è punito con la multa fino a 50 000 fran-
 
+chi.
+3 Non è applicabile l’articolo 246 del Codice penale59.
+
+55
+
+56
+57
+58
+59
+
+16
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+RS 311.0
+
+Metalli preziosi – LF
+
+941.31
+
+Art. 4660
 c. Uso illecito
 di marchi
 
@@ -1019,7 +1052,7 @@ con la multa fino a 100 000 franchi.
 2 Se ha agito per negligenza, è punito con la multa fino a 50 000 fran-
 
 chi.
-Art. 4752
+Art. 4761
 d. Infrazione
 delle
 disposizioni sui
@@ -1030,14 +1063,6 @@ impronte;
 modificazione di
 marchi
 
-48
-49
-50
-51
-52
-
-16
-
 1 Chiunque
 
 mette in commercio lavori di metallo prezioso privi
@@ -1046,41 +1071,44 @@ di fusione senza indicazione del titolo o non muniti del marchio di
 fonditore o di saggiatore o casse d’orologio senza marchiatura ufficiale,
 chiunque qualifica come tali o mette in circolazione lavori plurimetallici o lavori placcati senza la designazione prescritta o non muniti del
 marchio d’artefice,
-
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-RS 311.0
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
-(RU 1995 3102 3109; FF 1993 II 929).
-
-Metalli preziosi – LF
-
-941.31
-
 chiunque imita o utilizza abusivamente il marchio d’artefice o il marchio di fonditore o di saggiatore del titolare,
 chiunque mette in circolazione lavori di metalli preziosi o prodotti di
 fusione sui quali l’indicazione del titolo o l’impronta di un marchio
 ufficiale è stata modificata o eliminata,
 è punito, se ha agito intenzionalmente, con la detenzione o con la
 multa fino a 100 000 franchi.
+
 2 Se ha agito per negligenza, è punito con la multa fino a 50 000 fran-
 
 chi.
-Art. 48
+Art. 4862
 e. Commercio
-illecito
+senza patente o
+permesso
 
-Chiunque, senza possedere una patente per il commercio delle materie
-da fondere e dei prodotti della fusione, una patente di fonditore o un
-permesso d’esercitare la professione di saggiatore del commercio
-compie operazioni per le quali è necessario uno dei detti documenti, è
-punito con la multa ...53.
+60
+61
+62
+
+Chiunque, senza possedere una patente di fonditore o un permesso
+d’esercitare la professione di saggiatore del commercio, compie operazioni per le quali è necessario uno dei detti documenti, è punito con
+la multa.
+
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
+(RU 1995 3102 3109; FF 1993 II 929).
+Nuovo testo giusta il n. I 5 della LF del 21 dic. 2007 sulla soppressione e la
+semplificazione delle procedure d’autorizzazione, in vigore dal 1° giu. 2008
+(RU 2008 2265 2268; FF 2007 309).
+
+17
+
+941.31
+
+Commercio
+
 Art. 49
-
 f. Reati contro
 il divieto
 del commercio
@@ -1092,16 +1120,16 @@ diretto
 Chiunque contravviene al divieto del commercio ambulante previsto
 negli articoli 23 e 28;
 chiunque viola le disposizioni sull’acquisto diretto di materie da fondere,
-è punito con la multa ...54.
-Art. 50
 
 g. Riproduzione
 illecita di lavori
 
 1 I funzionari dell’Ufficio centrale o di un ufficio di controllo che
 
+è punito con la multa …63.
+Art. 50
 riproducono o fanno riprodurre un lavoro presentato all’Ufficio sono
-puniti con la multa ...55 .
+puniti con la multa …64.
 2 Resta riservato l’articolo 40 capoverso 2.
 
 Art. 51
@@ -1112,82 +1140,95 @@ di persone
 giuridiche e
 di società
 
-53
-54
-55
-
 In caso di reati commessi nell’azienda di una persona giuridica, di una
 società in nome collettivo o di una società in accomandita, le disposizioni penali sono applicabili alle persone che hanno agito o avrebbero
-dovuto agire come rappresentanti, soci od impiegati. La persona giu-
+dovuto agire come rappresentanti, soci od impiegati. La persona giuridica o la società risponde però solidalmente con gli individui condannati, dell’importo del pagamento delle multe e delle spese.
 
-Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
-marchi e delle indicazioni di provenienza (RS 232.11).
-Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
-marchi e delle indicazioni di provenienza (RS 232.11).
-Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
-marchi e delle indicazioni di provenienza (RS 232.11).
-
-17
-
-941.31
-
-Commercio
-
-ridica o la società risponde però solidalmente con gli individui condannati, dell’importo del pagamento delle multe e delle spese.
-Art. 52
 3. Confisca
 di oggetti
 
 1 Gli strumenti per la marchiatura che hanno servito a commettere un
 
+Art. 52
 reato devono essere confiscati.
 2 Nel caso di condanna per frode in applicazione dell’articolo 44, il
 
 giudice può ordinare la confisca dei lavori che hanno servito a commettere il reato. Questi saranno distrutti. L’eventuale ricavo della
 vendita del metallo è devoluto alla Confederazione, fatta salva
-l’applicazione della legge federale del 19 marzo 200456 sulla ripartizione dei valori patrimoniali confiscati.57
+l’applicazione della legge federale del 19 marzo 200465 sulla ripartizione dei valori patrimoniali confiscati.66
+
+63
+64
+65
+66
+
+18
+
+Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
+marchi e delle indicazioni di provenienza (RS 232.11).
+Ammontare abrogato dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei
+marchi e delle indicazioni di provenienza (RS 232.11).
+RS 312.4
+Nuovo testo giusta il n. 5 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+
+Metalli preziosi – LF
+
+941.31
+
 Art. 53
 4. Applicazione
 del Codice
 penale federale
 
 Salvo disposizione contraria della presente legge, sono applicabili le
-disposizioni generali del Codice penale federale del 4 febbraio 185358.
+disposizioni generali del Codice penale federale del 4 febbraio 185367.
 Art. 54
 
 5. Procedimento
 penale
 
-1 e 2 ...59
+1 e 2 …68
 3 L’Ufficio centrale e gli uffici di controllo devono denunziare i reati
 
 da loro accertati all’autorità competente a perseguirli. Sono del resto
 applicabili gli articoli 247–267 della legge federale del 15 giugno
-193460 sulla procedura penale.61
-Art. 5562
+193469 sulla procedura penale.70
+Art. 5571
 6. Inosservanza
 di prescrizioni
 d’ordine
 a. Punibilità
 
-56
-57
-58
-
-59
-60
-61
-62
-
-18
-
 Chiunque, intenzionalmente o per negligenza, disattende una norma
 della presente legge o di un’ordinanza esecutiva, un’istruzione di
 carattere generale emanata in base a norme siffatte o una singola decisione notificatagli sotto comminatoria della pena contemplata nel presente articolo è punito con una multa disciplinare fino a 2000 franchi.
+Art. 5672
 
-RS 312.4
-Nuovo testo giusta il n. 5 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+b. Diritto applicabile e autorità
+incaricata del
+procedimento
+penale
+
+1 Le disposizioni generali della legge federale del 22 marzo 197473 sul
+
+diritto penale amministrativo (art. 2 a 13) sono applicabili.
+2 Le infrazioni a tenore dell’articolo 55 sono perseguite e giudicate
+
+dall’Ufficio centrale, secondo le norme procedurali della legge federale sul diritto penale amministrativo. Gli uffici di controllo sono tenuti a
+denunciare all’Ufficio centrale qualsiasi inosservanza di prescrizioni
+d’ordine da loro accertata. Il medesimo obbligo incombe ai saggiatori
+del controllo e ai saggiatori del commercio.
+
+67
+
+68
+69
+70
+71
+72
+73
+
 [RU III 355, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2
 n. 3, 4 777 art. 61, 7 698 art. 69 n. 4, 7 813 art. 48. RU 54 799 art. 398 cpv. 2 lett. a].
 Ora: le disposizioni generali del CP (art. 334 CP – RS 311.0).
@@ -1197,26 +1238,14 @@ RS 312.0
 Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RS 173.110).
 Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+RS 313.0
 
-Metalli preziosi – LF
+19
 
 941.31
 
-Art. 5663
-b. Diritto applicabile e autorità
-incaricata del
-procedimento
-penale
-
-1 Le disposizioni generali della legge federale del 22 marzo 197464 sul
-
-diritto penale amministrativo (art. 2 a 13) sono applicabili.
-2 Le infrazioni a tenore dell’articolo 55 sono perseguite e giudicate
-
-dall’Ufficio centrale, secondo le norme procedurali della legge federale sul diritto penale amministrativo. Gli uffici di controllo sono tenuti a
-denunciare all’Ufficio centrale qualsiasi inosservanza di prescrizioni
-d’ordine da loro accertata. Il medesimo obbligo incombe ai saggiatori
-del controllo e ai saggiatori del commercio.
+Commercio
 
 Capo ottavo: Disposizioni finali e transitorie
 Art. 57
@@ -1231,12 +1260,8 @@ anno, all’ufficio di controllo per farvi apporre un marchio provvisorio.
 Quest’ultimo autorizza il detentore a mettere i lavori in commercio
 ancora durante tre anni. Le norme più precise a questo proposito
 saranno stabilite dal Consiglio federale.
-2 Le patenti pel commercio delle materie da fondere e dei pro dotti
+2 …74
 
-della fusione e le patenti di fonditore vanno chieste entro tre mesi
-dall’entrata in vigore della presente legge. Trascorso questo termine,
-esse saranno necessarie per tutte le operazioni riservate ai titolari di
-patenti.
 Art. 58
 Abrogazione
 di disposizioni
@@ -1248,29 +1273,10 @@ disposizioni incompatibili con essa.
 2 In
 
 particolare, sono abrogate la legge federale del 23 dicembre
-188065 per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, con la legge federale del 21 dicembre 188666 portante aggiunte
+188075 per il controllo e la garanzia del titolo dei lavori d’oro e d’argento, con la legge federale del 21 dicembre 188676 portante aggiunte
 alla legge federale del 23 dicembre 1880 per il controllo e la garanzia
 del titolo dei lavori d’oro e d’argento, come pure la legge federale del
-17 giugno 188667 sul commercio dei cascami d’oro e d’argento.
-
-63
-64
-65
-66
-67
-
-Nuovo testo giusta il n. 20 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 313.0
-[RU 5 363, 10 45]
-[RU 10 45]
-[RU 9 266]
-
-19
-
-941.31
-
-Commercio
-
+17 giugno 188677 sul commercio dei cascami d’oro e d’argento.
 Art. 59
 Entrata in vigore
 ed esecuzione
@@ -1280,28 +1286,47 @@ ed esecuzione
 legge.
 2 Esso emana le disposizioni necessarie per l’esecuzione.
 
-Data dell’entrata in vigore: 1° luglio 193468
+Data dell’entrata in vigore: 1° luglio 193478
 
-Disposizione finale della modifica del 17 giugno 199469
+74
+
+75
+76
+77
+78
+
+20
+
+Abrogato dal n. I 5 della LF del 21 dic. 2007 sulla soppressione e la semplificazione
+delle procedure d’autorizzazione, con effetto dal 1° giu. 2008 (RU 2008 2265 2268;
+FF 2007 309).
+[RU 5 363, 10 45]
+[RU 10 45]
+[RU 9 266]
+DCF dell’8 mag. 1934 (RU 50 419)
+
+Metalli preziosi – LF
+
+941.31
+
+Disposizione finale della modifica del 17 giugno 199479
 Gli oggetti fabbricati prima dell’entrata in vigore della modificazione
 del 17 giugno 1994, conformi alle precedenti prescrizioni ma non alle
 nuove, possono essere messi in commercio a titolo professionale per
 un periodo massimo di un anno a decorrere dall’entrata in vigore della
 presente modificazione.
 
-68
-69
+79
 
-20
-
-DCF dell’8 mag. 1934 (RU 50 419)
 RU 1995 3102
+
+21
 
 941.31
 
-Metalli preziosi – LF
+Commercio
 
-Allegato 170
+Allegato 180
 (art. 2 cpv. 2)
 
 Requisiti minimi per i lavori placcati
@@ -1327,18 +1352,18 @@ argento:
 
 800 millesimi
 
-70
+80
+
+22
 
 Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
 
-21
-
 941.31
 
-Commercio
+Metalli preziosi – LF
 
-Allegato 271
+Allegato 281
 (art. 3 cpv. 2)
 
 Titoli legali dei lavori di metalli preziosi e dei lavori
@@ -1401,9 +1426,15 @@ minimo
 
 999 millesimi
 
-71
-
-22
+81
 
 Introdotto dalla LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
+
+23
+
+941.31
+
+24
+
+Commercio
