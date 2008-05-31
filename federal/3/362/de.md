@@ -4,8 +4,8 @@ sr: "362"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
 title: "Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-112-20080301-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-112-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesbeschluss
 über die Genehmigung und die Umsetzung der
 bilateralen Abkommen zwischen der Schweiz und der EU
 über die Assoziierung an Schengen und an Dublin
-vom 17. Dezember 2004 (Stand am 1. März 2008)
+vom 17. Dezember 2004 (Stand am 1. Juni 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 166 Absatz 2 der Bundesverfassung1,
@@ -71,7 +71,7 @@ SR 138.1
 
 362
 
-Polizeikoordination und Diensteleistungen
+Polizeikoordination und Dienstleistungen
 
 des Schengen- und Dublin-Besitzstands vor Inkrafttreten dieser Abkommen in einer
 Vereinbarung.
@@ -101,7 +101,8 @@ Art. 3
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 1. Bundesgesetz vom 26. März 19318 über Aufenthalt und Niederlassung
 der Ausländer
-Diese Änderung ist gegenstandslos. Siehe heute das Bundesgesetz vom 16. Dezember 20059 über die Ausländerinnen und Ausländer, insbesondere Art. 127.
+Diese Änderung ist gegenstandslos. Siehe heute das Bundesgesetz vom
+16. Dezember 20059 über die Ausländerinnen und Ausländer, insbesondere Art. 127.
 
 8
 
@@ -111,8 +112,8 @@ Diese Änderung ist gegenstandslos. Siehe heute das Bundesgesetz vom 16. Dezembe
 
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
-2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004
-1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
+2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2,
+2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]
 SR 142.20
@@ -175,10 +176,10 @@ SR 235.1
 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und der
 Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des
 zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz
-gestellten Asylantrags (SR 0.142.392.68); Prot. vom … zum Dublin-Assoziierungsabkommen über die Teilnahme des Königreichs Dänemark an diesem Abkommen (SR …);
-Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
-Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und
-Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur
+gestellten Asylantrags (SR 0.142.392.68); Prot. vom … zum Dublin-Assoziierungsabkommen über die Teilnahme des Königreichs Dänemark an diesem Abkommen
+(SR …); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft,
+der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder
 in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
@@ -186,7 +187,7 @@ in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
 362
 
-Polizeikoordination und Diensteleistungen
+Polizeikoordination und Dienstleistungen
 
 d.
 
@@ -328,7 +329,7 @@ SR 235.1
 
 362
 
-Polizeikoordination und Diensteleistungen
+Polizeikoordination und Dienstleistungen
 
 Art. 107a
 
@@ -405,19 +406,22 @@ gegenüber einem Kanton erlässt die zuständige Behörde des Bundes eine Verfü
 
 18
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
 7
 
 362
 
-Polizeikoordination und Diensteleistungen
+Polizeikoordination und Dienstleistungen
 
 4. Strafgesetzbuch19
 Art. 355 Abs. 3 Bst. f und Abs. 7
@@ -435,31 +439,29 @@ Bundesbehörden, die zoll- und grenzpolizeiliche Aufgaben
 wahrnehmen, dürfen in einem Abrufverfahren abfragen, ob eine
 Person bei den Zentralstellendiensten, beim Interpol-Dienst oder bei
 den Schengen-Dienststellen registriert ist.
-Art. 355a
+Art. 355c-355e 21
+...22
 
-e. ZusammenDie Polizeiorgane des Bundes und der Kantone vollziehen die
-arbeit im Rahmen
-Bestimmungen der Schengen-Assoziierungsabkommen21 nach Massder SchengenAssoziierungsgabe des innerstaatlichen Rechts.
-abkommen
-Zuständigkeit
+5. Kriegsmaterialgesetz vom 13. Dezember 199623
+Art. 17 Abs. 3bis
+3bis Er kann für die Aus- und Durchfuhr aus oder nach bestimmten Ländern erleichterte Bewilligungsverfahren oder Ausnahmen von der Bewilligungspflicht vorsehen.
 
-Art. 355b
-Nationaler Teil
-des Schengener
-Informationssystems
+6. Waffengesetz vom 20. Juni 199724
+Art. 1 Abs. 2 Einleitungssatz
+2 Es regelt den Erwerb, die Ein-, Aus- und Durchfuhr, das Aufbewahren, den Besitz,
 
+das Tragen, das Mitführen, das Vermitteln, die Herstellung von und den Handel mit:
+Art. 4 Abs. 1 Bst. a und 4
+1 Als Waffen gelten:
 19
 20
 
 21
+22
+23
+24
 
 8
-
-1 Das Bundesamt für Polizei errichtet und betreibt unter Mitwirkung
-
-anderer Behörden des Bundes und der Kantone den nationalen Teil
-des Schengener Informationssystems (N-SIS). Der N-SIS ist ein
-automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen und enthält Daten bezüglich gesuchter Personen, Fahrzeuge und weiterer Sachen.
 
 SR 311.0
 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
@@ -467,252 +469,20 @@ der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
 (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
-
-362
-
-2 Der N-SIS dient der Unterstützung von Stellen des Bundes und der
-
-Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
-a.
-
-Verhaftung von Personen oder, falls eine Verhaftung nicht
-möglich ist, Ermittlung ihres Aufenthaltes zu Zwecken der
-Strafuntersuchung, des Straf- und Massnahmenvollzugs oder
-der Auslieferung;
-
-b.
-
-Anordnung und Kontrolle von Einreisesperren und Einreisebeschränkungen gegenüber Personen, die nicht Angehörige
-eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen22 gebunden ist;
-
-c.
-
-Ermittlung des Aufenthaltes vermisster Personen;
-
-d.
-
-Anhaltung und Gewahrsamsnahme von Personen im Interesse
-ihres eigenen Schutzes oder zwecks vormundschaftlicher
-Massnahmen, fürsorgerischen Freiheitsentzugs sowie zur
-Gefahrenabwehr;
-
-e.
-
-Ermittlung des Wohnsitzes oder Aufenthaltes von Zeugen
-sowie von Angeklagten, Beschuldigten oder Verurteilten im
-Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
-
-f.
-
-verdeckte Registrierung oder gezielte Kontrolle von Personen
-und Fahrzeugen zur Strafverfolgung oder zur Abwehr von
-Gefahren für die öffentliche Sicherheit;
-
-g.
-
-Fahndung nach abhanden gekommenen Fahrzeugen und weiteren Sachen.
-
-3 Folgende Stellen können zur Erfüllung der Aufgaben nach Absatz 2
-
-Ausschreibungen für die Eingabe in den N-SIS melden:
-
-22
-
-a.
-
-das Bundesamt für Polizei;
-
-b.
-
-die Bundesanwaltschaft;
-
-c.
-
-das Bundesamt für Justiz;
-
-d.
-
-die Polizei- und Strafverfolgungsbehörden der Kantone;
-
-e.
-
-die Strafvollzugsbehörden;
-
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-
-9
-
-362
-
-Polizeikoordination und Diensteleistungen
-
-f.
-
-die Militärjustizbehörden;
-
-g.
-
-das Bundesamt für Migration;
-
-h.
-
-die schweizerischen Vertretungen im Ausland;
-
-i.
-
-die Fremdenpolizeibehörden der Kantone und Gemeinden;
-
-j.
-
-andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben c
-und d wahrnehmen.
-
-4 Daten aus dem N-SIS können für die Erfüllung der Aufgaben nach
-
-Absatz 2 folgenden Stellen durch ein automatisiertes Abrufverfahren
-bekannt gegeben werden:
-a.
-
-dem Bundesamt für Polizei, der Bundesanwaltschaft, dem
-Bundesamt für Justiz, den Polizei- und Strafverfolgungsbehörden der Kantone sowie den Zoll- und Grenzbehörden;
-
-b.
-
-dem Bundesamt für Migration, den schweizerischen Vertretungen im Ausland sowie den Fremdenpolizeibehörden der
-Kantone und Gemeinden, soweit diese Behörden die Daten zur
-Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe b
-benötigen.
-
-5 Die
-
-Abfrage von Daten des N-SIS kann über eine gemeinsame
-Schnittstelle auf andere polizeiliche Informationssysteme erfolgen,
-soweit die Benützer die entsprechenden Berechtigungen haben.
-
-6 Daten aus dem RIPOL und aus dem Zentralen Ausländerregister
-
-(ZAR) dürfen, soweit erforderlich, in einem automatisierten Verfahren
-in den N-SIS überführt werden.
-7 Der
-
-Bundesrat regelt gestützt auf die Schengen-Assoziierungsabkommen:
-
-10
-
-a.
-
-die Zugriffsberechtigung für die Bearbeitung der verschiedenen Datenkategorien;
-
-b.
-
-die Aufbewahrungsdauer der Daten, die Datensicherheit und
-die Zusammenarbeit mit anderen Bundesbehörden und den
-Kantonen;
-
-c.
-
-welche Behörden nach Absatz 3 welche Datenkategorien
-direkt in den N-SIS eingeben dürfen;
-
-d.
-
-welchen Behörden und welchen Dritten Daten im Einzelfall
-bekannt gegeben werden können;
-
-e.
-
-die Rechte der betroffenen Personen, insbesondere auf Auskunftserteilung, Einsichtnahme, Berichtigung und Vernichtung ihrer Daten;
-
-f.
-
-die Pflicht, betroffene Personen über die Vernichtung von
-Ausschreibungen im N-SIS nach Absatz 3 nachträglich zu
-informieren, wenn:
-
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
-
-1.
-2.
-3.
-g.
-
-362
-
-die Aufnahme der Ausschreibung in den N-SIS für diese
-Personen nicht erkennbar war,
-nicht überwiegende Interessen der Strafverfolgung oder
-Dritter entgegenstehen, und
-die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
-
-die Verantwortung der Organe des Bundes und der Kantone
-für den Datenschutz.
-
-8 Betreffend die Rechte nach Absatz 7 Buchstaben e und f bleiben
-
-Artikel 18 des Bundesgesetzes vom 21. März 199723 über Massnahmen zur Wahrung der inneren Sicherheit und Artikel 14 des Bundesgesetzes vom 7. Oktober 199424 über kriminalpolizeiliche Zentralstellen des Bundes vorbehalten.
-Art. 355c
-SIRENE-Büro
-
-1 Das
-
-Bundesamt für Polizei führt eine zentrale Stelle (SIRENEBüro25), die für den N-SIS zuständig ist.
-
-2 Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultations-
-
-stelle für den Informationsaustausch im Zusammenhang mit den
-Ausschreibungen im SIS. Es überprüft die formelle Zulässigkeit der
-in- und ausländischen Ausschreibungen im SIS.
-5. Kriegsmaterialgesetz vom 13. Dezember 199626
-Art. 17 Abs. 3bis
-3bis Er kann für die Aus- und Durchfuhr aus oder nach bestimmten Ländern erleichterte Bewilligungsverfahren oder Ausnahmen von der Bewilligungspflicht vorsehen.
-
-6. Waffengesetz vom 20. Juni 199727
-Art. 1 Abs. 2 Einleitungssatz
-2 Es regelt den Erwerb, die Ein-, Aus- und Durchfuhr, das Aufbewahren, den Besitz,
-
-das Tragen, das Mitführen, das Vermitteln, die Herstellung von und den Handel mit:
-Art. 4 Abs. 1 Bst. a und 4
-1 Als Waffen gelten:
-
-23
-24
-25
-26
-27
-
-SR 120
-SR 360
-Supplementary Information REquest at the National Entry
-(Anträge auf Zusatzinformationen bei der nationalen Eingangsstelle).
+Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz,
+in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+AS 2008 2179
+Diese Änd. sind eingefügt im genannten BG.
 SR 514.51
 SR 514.54
 
-11
-
-362
-
-Polizeikoordination und Diensteleistungen
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 a.
+
+362
 
 Geräte, mit denen durch Treibladung Geschosse abgegeben werden können
 und die eine einzige Person tragen und bedienen kann, oder Gegenstände,
@@ -771,14 +541,13 @@ sechs Monaten eine Ausnahmebewilligung beantragen.
 
 Frist von Absatz 1 einer berechtigten Person übertragen werden.
 
-12
-
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
-
-Art. 6b
+9
 
 362
+
+Polizeikoordination und Dienstleistungen
+
+Art. 6b
 
 Amtliche Bestätigung
 
@@ -829,13 +598,14 @@ der Waffe oder des wesentlichen Waffenbestandteils berechtigt sind.
 beigebracht werden, so leitet der Kanton die Unterlagen an die Zentralstelle weiter.
 Diese überprüft die Bestätigung oder kann gegebenenfalls eine solche erteilen.
 
-13
+10
 
-362
-
-Polizeikoordination und Diensteleistungen
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 Art. 9b
+
+362
 
 Gültigkeit des Waffenerwerbsscheins
 
@@ -870,7 +640,7 @@ einschüssige und mehrläufige Gewehre sowie Nachbildungen von einschüssigen Vo
 b.
 
 vom Bundesrat bezeichnete Repetiergewehre, die im ausserdienstlichen und
-sportlichen Schiesswesen der nach dem Militärgesetz vom 3. Februar 199528
+sportlichen Schiesswesen der nach dem Militärgesetz vom 3. Februar 199525
 anerkannten Schiessvereine sowie für Jagdzwecke im Inland üblicherweise
 verwendet werden.
 
@@ -892,18 +662,17 @@ wenn die übertragende Person nach den Umständen annehmen darf, dass dem
 Erwerb kein Hinderungsgrund nach Artikel 8 Absatz 2 entgegensteht.
 3 Artikel 9a gilt sinngemäss.
 
-28
-
-14
+25
 
 SR 510.10
 
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
-
-Art. 11
+11
 
 362
+
+Polizeikoordination und Dienstleistungen
+
+Art. 11
 
 Schriftlicher Vertrag
 
@@ -953,11 +722,12 @@ wer den Gegenstand rechtmässig erworben hat.
 Art. 13 und 14
 Aufgehoben
 
-15
+12
+
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 362
-
-Polizeikoordination und Diensteleistungen
 
 Gliederungstitel vor Art. 15
 
@@ -1016,12 +786,11 @@ unmarkierte Feuerwaffen für höchstens ein Jahr eingeführt werden dürfen.
 
 weder entfernt noch abgeändert werden kann.
 
-16
-
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
+13
 
 362
+
+Polizeikoordination und Dienstleistungen
 
 Art. 20 Abs. 1
 1 Der Umbau von halbautomatischen Feuerwaffen zu Seriefeuerwaffen, das Abän-
@@ -1033,7 +802,9 @@ Buchführung
 
 1 Die Inhaber oder Inhaberinnen von Waffenhandelsbewilligungen sind verpflichtet,
 
-über Herstellung, Beschaffung, Verkauf oder sonstigen Vertrieb von Waffen, wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen Buch zu führen.
+über Herstellung, Beschaffung, Verkauf oder sonstigen Vertrieb von Waffen,
+wesentlichen Waffenbestandteilen, Munition und Munitionsbestandteilen Buch zu
+führen.
 2 Die Bücher nach Absatz 1 sowie die Kopien der Waffenerwerbsscheine und der
 
 Ausnahmebewilligungen sind während zehn Jahren aufzubewahren.
@@ -1061,7 +832,7 @@ Begleitschein
 
 1 Wer Feuerwaffen in einen Staat, der durch eines der Schengen-Assoziierungs-
 
-abkommen29 gebunden ist, ausführen will, teilt dies der Zentralstelle vor der geplanten Ausfuhr mit.
+abkommen26 gebunden ist, ausführen will, teilt dies der Zentralstelle vor der geplanten Ausfuhr mit.
 2 Die
 
 Zentralstelle stellt einen Begleitschein aus, der die Feuerwaffen bis zum
@@ -1071,21 +842,24 @@ Bestimmungsort begleiten muss.
 
 Feuerwaffen, die ausgeführt werden sollen, sowie die zur Identifizierung der beteiligten Personen erforderlichen Daten.
 
-29
+26
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+14
+
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
 (SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz,
+in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
-17
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 362
-
-Polizeikoordination und Diensteleistungen
 
 4 Der Begleitschein wird nicht ausgestellt, wenn der Endempfänger nach dem Recht
 
@@ -1105,7 +879,7 @@ einführen will, benötigt eine Bewilligung nach Artikel 25. Diese kann für hö
 ein Jahr sowie für eine oder mehrere Reisen erteilt werden. Nach Ablauf der Bewilligung kann sie jeweils um höchstens ein Jahr verlängert werden.
 2 Für Waffen, die aus einem Staat, der durch eines der Schengen-Assoziierungs-
 
-abkommen30 gebunden ist, mitgeführt werden, wird die Bewilligung nur erteilt,
+abkommen27 gebunden ist, mitgeführt werden, wird die Bewilligung nur erteilt,
 wenn sie im Europäischen Feuerwaffenpass aufgeführt sind. Die Bewilligung ist im
 Europäischen Feuerwaffenpass einzutragen.
 3 Der Bundesrat kann Jäger und Schützen von der Bewilligungspflicht ausnehmen.
@@ -1118,32 +892,37 @@ Vorübergehende Ausfuhr von Feuerwaffen im Reiseverkehr
 
 1 Wer im Reiseverkehr Feuerwaffen und die dazugehörige Munition vorübergehend
 
-in einen Staat, der durch eines der Schengen-Assoziierungsabkommen31 gebunden
-30
+in einen Staat, der durch eines der Schengen-Assoziierungsabkommen28 gebunden
+27
 
-31
+28
 
-18
-
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
+15
 
 362
+
+Polizeikoordination und Dienstleistungen
 
 ist, ausführen will, muss bei der zuständigen Behörde des Wohnsitzkantons einen
 Europäischen Feuerwaffenpass beantragen.
@@ -1169,7 +948,7 @@ die im Inland eine Waffe oder einen wesentlichen Waffenbestandteil erworben habe
 b.
 
 die Identität von Personen mit Wohnsitz in einem anderen Staat, der durch
-eines der Schengen-Assoziierungsabkommen32 gebunden ist, die im Inland
+eines der Schengen-Assoziierungsabkommen29 gebunden ist, die im Inland
 eine Feuerwaffe oder einen wesentlichen Waffenbestandteil erworben
 haben;
 
@@ -1188,23 +967,27 @@ wurden, eine Datenbank.
 
 Vernichtung der Daten.
 
-32
+29
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+16
+
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
-19
-
-362
-
-Polizeikoordination und Diensteleistungen
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 Art. 32c
+
+362
 
 Weitergabe von Daten
 
@@ -1224,7 +1007,7 @@ Bekanntgabe von Personendaten an einen Staat, der durch eines der
 Schengen-Assoziierungsabkommen gebunden ist
 
 Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
-durch eines der Schengen-Assoziierungsabkommen33 gebunden sind, wird der
+durch eines der Schengen-Assoziierungsabkommen30 gebunden sind, wird der
 Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
 Art. 32e
 
@@ -1238,9 +1021,7 @@ ein angemessenes Datenschutzniveau gewährleisten.
 
 Personendaten im Einzelfall bekannt gegeben werden, wenn:
 
-33
-
-20
+30
 
 a.
 
@@ -1257,19 +1038,22 @@ c.
 die Bekanntgabe zur Wahrung überwiegender öffentlicher Interessen oder
 zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor
 Gericht erforderlich ist.
-
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
+17
 
 362
+
+Polizeikoordination und Dienstleistungen
 
 3 Neben den in Absatz 2 genannten Fällen können Personendaten auch bekannt
 
@@ -1319,7 +1103,7 @@ Art. 32g
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach Artikel 8 des Bundesgesetzes vom 19. Juni
-199234 über den Datenschutz (DSG). Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der
+199231 über den Datenschutz (DSG). Der Inhaber oder die Inhaberin der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der
 Daten.
 Art. 32h
 
@@ -1327,30 +1111,31 @@ Einschränkung der Informationspflicht und des Auskunftsrechts
 
 1 Für die Einschränkung der Informationspflicht und des Auskunftsrechts gilt Arti-
 
-kel 9 Absätze 1, 2 und 4 DSG35.
+kel 9 Absätze 1, 2 und 4 DSG32.
 2 Wurde die Information oder die Auskunft verweigert, eingeschränkt oder auf-
 
 geschoben, so ist sie bei Wegfall des entsprechenden Grundes unverzüglich nachzuholen, ausser wenn dies nicht oder nur mit unverhältnismässigem Aufwand
 möglich ist.
 
-34
-35
+31
+32
+
+18
 
 SR 235.1
 SR 235.1
 
-21
-
-362
-
-Polizeikoordination und Diensteleistungen
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 Art. 32i
+
+362
 
 Beschwerderecht des Eidgenössischen Datenschutzbeauftragten
 
 Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5
-DSG36 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
+DSG33 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
 Art. 33 Abs. 1 Bst. a und f sowie 3 Bst. a
 1 Mit Gefängnis oder Busse wird bestraft, wer vorsätzlich:
 
@@ -1384,32 +1169,35 @@ dem Vertrag falsche oder unvollständige Angaben macht;
 
 fbis. seinen Pflichten nach Artikel 22b nicht nachkommt oder den Begleitschein
 mit falschen oder unvollständigen Angaben erschleicht;
-fter. als Reisender aus einem Staat, der durch eines der Schengen-Assoziierungsabkommen37 gebunden ist, Feuerwaffen, wesentliche Waffenbestandteile
-oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25a
-Abs. 4);
-36
-37
+fter. als Reisender aus einem Staat, der durch eines der Schengen-Assoziierungsabkommen34 gebunden ist, Feuerwaffen, wesentliche Waffenbestandteile
 
-22
+33
+34
 
 SR 235.1
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
+19
 
 362
 
+Polizeikoordination und Dienstleistungen
+
+oder Munition ohne Europäischen Feuerwaffenpass mit sich führt (Art. 25a
+Abs. 4);
+i.
+
 seinen Meldepflichten nach den Artikeln 6a, 8 Absatz 2bis, 9c sowie 11
 Absätze 3 und 4 nicht nachkommt.
-
-i.
 
 Art. 38a
 
@@ -1430,7 +1218,7 @@ Art. 39 Abs. 2 Einleitungssatz und Bst. c
 24 Absatz 5, 25 Absatz 3 und 32c insbesondere die folgenden Aufgaben wahr:
 c.
 
-Sie fungiert als zentrale Empfangs- und Meldestelle für den Informationsaustausch mit den übrigen Staaten, die durch eines der SchengenAssoziierungsabkommen38 gebunden sind.
+Sie fungiert als zentrale Empfangs- und Meldestelle für den Informationsaustausch mit den übrigen Staaten, die durch eines der SchengenAssoziierungsabkommen35 gebunden sind.
 
 Art. 40 Abs. 3 zweiter Satz
 3 … Er bestimmt die Behörden, welche Daten direkt in die Datenbank eingeben,
@@ -1447,60 +1235,63 @@ teils nach Artikel 10 ist, muss den Gegenstand innerhalb eines Jahres nach Inkra
 Wohnsitzkantons anmelden.
 2 Nach Absatz 1 nicht anzumelden sind:
 
-a.
+35
 
-38
+20
+
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
+zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
+
+362
+
+a.
 
 Feuerwaffen oder wesentliche Waffenbestandteile, die von einem Inhaber
 oder einer Inhaberin einer Waffenhandelsbewilligung seinerzeit erworben
 wurden;
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
-zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-
-23
-
-362
-
-Polizeikoordination und Diensteleistungen
-
 b.
 
 Ordonnanzfeuerwaffen, die von der Militärverwaltung seinerzeit zu Eigentum abgegeben wurden.
 
-7. Bundesgesetz vom 14. Dezember 199039 über die direkte Bundessteuer
+7. Bundesgesetz vom 14. Dezember 199036 über die direkte Bundessteuer
 Art. 182 Abs. 1 und 2
-...
-8. Bundesgesetz vom 14. Dezember 199040 über die Harmonisierung der
+…
+8. Bundesgesetz vom 14. Dezember 199037 über die Harmonisierung der
 direkten Steuern der Kantone und Gemeinden
 Art. 57bis
-...
-9. Betäubungsmittelgesetz vom 3. Oktober 195141
+…
+9. Betäubungsmittelgesetz vom 3. Oktober 195138
 Art. 5 Abs. 1bis
 1bis Der Bundesrat kann für die Ein- und Ausfuhr von Betäubungsmitteln durch
 kranke Reisende besondere Bestimmungen vorsehen. Das Institut kann besonders
 schützenswerte Personendaten im Zusammenhang mit der Ein- und Ausfuhr von
 Betäubungsmitteln durch kranke Reisende bearbeiten, soweit dies auf Grund internationaler Abkommen notwendig ist.
 
-39
-40
-41
-
-24
+36
+37
+38
 
 SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 812.121
 
-Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
-Assoziierung an Schengen und an Dublin - BB
+21
 
 362
+
+Polizeikoordination und Dienstleistungen
 
 3a. Kapitel:
 Datenschutz im Rahmen der Schengen-Assoziierungsabkommen
@@ -1510,7 +1301,7 @@ Bekanntgabe von Personendaten an einen Staat, der durch eines der
 Schengen-Assoziierungsabkommen gebunden ist
 
 Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
-durch eines der Schengen-Assoziierungsabkommen42 gebunden sind, wird der
+durch eines der Schengen-Assoziierungsabkommen39 gebunden sind, wird der
 Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.
 Art. 18b
 
@@ -1552,35 +1343,39 @@ Art. 18c
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach Artikel 8 des Bundesgesetzes vom 19. Juni
-199243 über den Datenschutz (DSG). Der Inhaber der Datensammlung erteilt auch
+199240 über den Datenschutz (DSG). Der Inhaber der Datensammlung erteilt auch
 Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
 
-42
+39
 
-43
+40
 
-Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
-der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+22
+
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
 zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
-(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in
-Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
 SR 235.1
 
-25
-
-362
-
-Polizeikoordination und Diensteleistungen
+Genehmigung und Umsetzung der bilateralen Abk. mit der EU über die
+Assoziierung an Schengen und an Dublin - BB
 
 Art. 18d
+
+362
 
 Einschränkung der Informationspflicht und des Auskunftsrechts
 
 1 Für die Einschränkung der Informationspflicht und des Auskunftsrechts gilt Arti-
 
-kel 9 Absätze 1, 2 und 4 DSG44.
+kel 9 Absätze 1, 2 und 4 DSG41.
 2 Wurde die Information oder die Auskunft verweigert, eingeschränkt oder aufge-
 
 schoben, so ist sie bei Wegfall des entsprechenden Grundes unverzüglich nachzuholen, ausser wenn dies nicht oder nur mit unverhältnismässigem Aufwand möglich
@@ -1590,26 +1385,35 @@ Art. 18e
 Beschwerderecht des Eidgenössischen Datenschutzbeauftragten
 
 Der Eidgenössische Datenschutzbeauftragte kann einen nach Artikel 27 Absatz 5
-DSG45 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
+DSG42 ergangenen Entscheid sowie den Entscheid der Beschwerdebehörde anfechten.
 Art. 4
 1 Dieser Beschluss untersteht dem fakultativen Staatsvertragsreferendum für Verträ-
 
 ge, die wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den
 Erlass von Bundesgesetzen erfordert, nach den Artikeln 141 Absatz 1 Buchstabe d
 Ziffer 3 und 141a Absatz 2 der Bundesverfassung.
-2 Der Bundesrat bestimmt das Inkrafttreten der in Artikel 3 aufgeführten Bundesge-
+2 Der Bundesrat bestimmt das Inkrafttreten der in Artikel 3 aufgeführten Bundes-
 
-setze.
-Datum des Inkrafttretens:46
-Art. 3 Ziff. 7 und 8: 1. März 2008
+gesetze.
+Datum des Inkrafttretens:
+Art. 3 Ziff. 7 und 8: 1. März 200843
+Art. 3 Ziff. 4 (Art. 355c-355e): 1. Juni 200844
 Die übrigen Gesetzesänderungen zu einem späteren Zeitpunkt.
 
+41
+42
+43
 44
-45
-46
-
-26
 
 SR 235.1
 SR 235.1
-BRB vom 13. Febr. 2008 (AS 2008 478).
+BRB vom 13. Febr. 2008 (AS 2008 479)
+V vom 7. Mai 2008 (AS 2008 2227)
+
+23
+
+362
+
+24
+
+Polizeikoordination und Dienstleistungen
