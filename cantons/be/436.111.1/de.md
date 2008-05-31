@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/114176/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/114185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -127,6 +127,11 @@ kantonale Personalgesetzgebung.
 
 personalrechtliches Reglement erlassen, in dem sie namentlich Altersgrenzen oder Beschäftigungsgrade
 für Dozenten- oder Assistentenkategorien festlegt.
+Art. 5a [Eingefügt am 12. 3. 2008]
+Stellenbewirtschaftung
+1 Die Universitätsleitung ist für die Stellenbewirtschaftung sowie das Personalcontrolling verantwortlich.
+2 Sie legt den Stellenetat fest.
+
 Art. 6
 Anstellung
 1 Die Universitätsleitung ernennt die Mitarbeiterinnen und Mitarbeiter auf Antrag des zuständigen Instituts,
@@ -153,13 +158,12 @@ Vorgesetztenfunktion. Sie sorgt für ein entsprechendes Weiter- und Fortbildungs
 3 Die Universitätsleitung fördert in Zusammenarbeit mit den Fakultäten und deren Instituten sowie den
 
 weiteren Organisationseinheiten die Weiter- und Fortbildung der Mitarbeiterinnen und Mitarbeiter.
+
 2. Dozentinnen und Dozenten
 2.1 Gemeinsame Bestimmungen
-Art. 9
+Art. 9 [Fassung vom 12. 3. 2008]
 Kategorien
-
-1 Dozentinnen und Dozenten sind
-
+Dozentinnen und Dozenten sind
 a
 
 die ordentlichen Professorinnen und Professoren,
@@ -186,13 +190,8 @@ die Gastdozentinnen und Gastdozenten,
 
 g
 
-die Oberärztinnen I und Oberärzte I, welche nicht der Spitalgesetzgebung unterstehen.
-[Eingefügt am 4. 7. 2001]
+die Oberärztinnen l und Oberärzte l, welche nicht der Spitalgesetzgebung unterstehen.
 
-2 Die an der Universität angestellten Titularprofessorinnen und Titularprofessoren sowie
-
-Privatdozentinnen und Privatdozenten gehören den Kategorien der hauptamtlichen Dozentinnen und
-Dozenten oder Lehrbeauftragten an.
 Art. 10
 Dienstort, Arbeitsplatzverlegung
 1 Die Dozentinnen und Dozenten leisten ihre Arbeit grundsätzlich in den Räumlichkeiten der Universität.
@@ -215,6 +214,14 @@ bisherigen Absatz 4]
 Art. 11
 Ferien
 Die Dozentinnen und Dozenten beziehen ihre Ferien grundsätzlich während der vorlesungsfreien Zeit.
+Art. 11a [Eingefügt am 12. 3. 2008]
+Abgeltung von Guthaben und Langzeitkonto
+1 Die Dozentinnen und Dozenten sind von der Regelung betreffend finanzieller Abgeltung von Ferien- und
+
+Zeitguthaben gemäss Artikel 129a und 129b der Personalverordnung vom 18. Mai 2005 (PV [BSG
+153.011.1]) ausgenommen.
+2 Sie sind auch von der Regelung betreffend Langzeitkonti gemäss Artikel 160a ff. PV ausgenommen.
+
 2.2 Ordentliche Professorinnen und Professoren
 Art. 12
 Voraussetzungen
@@ -232,6 +239,7 @@ c
 Führungserfahrung, soweit für die betreffende Stelle notwendig.
 
 Art. 13
+
 Aufgaben
 1 Ordentliche Professorinnen und Professoren nehmen ihre Aufgaben in Lehre, Forschung und
 
@@ -243,7 +251,6 @@ Eine Dienstleistungsverpflichtung besteht nur im Rahmen eines besonderen Dienstl
 4 Ordentliche Professorinnen und Professoren leiten in der Regel als Direktorin oder Direktor
 
 beziehungsweise als Mitdirektorin oder Mitdirektor ein Institut oder eine andere Organisationseinheit.
-
 5 Sie wirken an der Selbstverwaltung der Universität mit.
 
 Art. 14
@@ -299,6 +306,7 @@ auflösen.
 2 Der Regierungsrat kann einer ordentlichen Professorin oder einem ordentlichen Professor aus einem
 
 wichtigen Grund eine kürzere Frist gewähren oder einen anderen Termin genehmigen.
+
 3 Die ordentlichen Professorinnen und Professoren treten spätestens auf Ende des Semesters zurück, in
 
 dem sie ihr 65. Altersjahr vollenden.
@@ -310,7 +318,6 @@ Funktionszulagen
 1 Die Rektorin oder der Rektor erhält eine Funktionszulage von 40 000 Franken jährlich. Die
 
 Vizerektorinnen und Vizerektoren erhalten entsprechend ihrem Beschäftigungsgrad eine Funktionszulage
-
 von höchstens 25 000 Franken jährlich. [Fassung vom 4. 7. 2001]
 2 Die Dekaninnen oder Dekane der grossen Fakultäten erhalten eine Funktionszulage von 8000 Franken
 
@@ -367,6 +374,7 @@ genehmigen. [Fassung vom 4. 7. 2001]
 3 Die ausserordentlichen Professorinnen und Professoren treten spätestens auf Ende des Semesters
 
 zurück, in dem sie ihr 65. Altersjahr vollenden.
+
 4 Die Universitätsleitung kann aus sachlichen Gründen den Rücktritt auf Ende des Monats bewilligen, in
 
 dem die ausserordentliche Professorin oder der ausserordentliche Professor das 65. Altersjahr vollendet.
@@ -375,7 +383,6 @@ Art. 23
 Ziel
 Die Assistenzprofessur dient der Qualifizierung für eine ausserordentliche oder ordentliche Professur.
 Art. 23a [Eingefügt am 27. 8. 2003]
-
 Assistenzprofessur mit “tenure track”
 1 Im Hinblick auf die Übernahme einer bestimmten ordentlichen oder ausserordentlichen Professur
 
@@ -431,6 +438,7 @@ der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“.
 
 ihre oder seine wissenschaftliche Entwicklung zurück, so wandelt die Universitätsleitung die Anstellung in
 eine solche ohne „tenure track“ um oder entlässt die Assistenzprofessorin oder den Assistenzprofessor.
+
 4 Bei gesamtuniversitären Assistenzprofessuren mit „tenure track“ ist die der betreffenden Einheit
 
 zugeordnete ständige Kommission für die Einsetzung eines Fachausschusses und die Berichterstattung
@@ -442,7 +450,6 @@ track“ in eine solche ohne „tenure track“ umzuwandeln oder die Assistenzpr
 Assistenzprofessor zu entlassen ist.
 Art. 27 [Fassung vom 27. 8. 2003]
 Ernennung
-
 1 Für die Vorbereitung der Ernennung von Assistenzprofessorinnen und Assistenzprofessoren mit „tenure
 
 track“ setzt die betroffene Fakultät eine Ernennungskommission ein. Die Artikel 64 und 65 sind
@@ -513,7 +520,6 @@ hauptamtlichen Dozentin oder eines hauptamtlichen Dozenten sowie allfällige wei
 [Fassung vom 13. 4. 2005]
 
 Art. 33
-
 Auflösungstermin, Altersgrenze
 1 Die hauptamtliche Dozentin oder der hauptamtliche Dozent sowie die Universitätsleitung können das
 
@@ -560,6 +566,7 @@ Erziehungsdirektion nach den Vorschriften über die Fortbildung der Lehrerschaft
 Fortbildungsurlaub stellen, im Einvernehmen mit der Erziehungsdirektion einen bezahlten Urlaub
 gewähren.
 Art. 38
+
 Privatrechtlicher Auftrag
 Ein befristeter Lehrauftrag kann durch privatrechtlichen Auftrag erteilt werden.
 2.7 Gastdozentinnen und Gastdozenten
@@ -567,7 +574,6 @@ Art. 39
 Begriff
 Die Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten von anderen, insbesondere
 ausländischen Hochschulen, die vorübergehend an der Universität Bern tätig sind.
-
 Art. 40
 Anstellung, Entschädigung
 1 Die Anstellungsverfügung von Gastdozentinnen und Gastdozenten darf von der Personalgesetzgebung
@@ -636,6 +642,7 @@ Assistentinnen und Assistenten sowie Assistenzärztinnen und Assistenzärzte [Ti
 
 Art. 43
 Ziel
+
 Die Assistenz dient der wissenschaftlichen Weiterqualifizierung und dem Erwerb beruflicher Erfahrung.
 Art. 44
 Voraussetzungen
@@ -644,7 +651,6 @@ Voraussetzungen
 
 Fakultätsdiplom oder einen gleichwertigen ausländischen Studienabschluss und in der Regel einen
 Abschluss als Fachärztin oder als Facharzt voraus. [Fassung vom 4. 7. 2001]
-
 3 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher Assistent setzt ein Lizenziat,
 
 einen Master einer schweizerischen universitären Hochschule, einen gleichwertigen Abschluss einer
@@ -714,7 +720,6 @@ Entstehung des Anstellungsverhältnisses
 1 Mitarbeiterinnen und Mitarbeiter, deren Gehalt durch Drittmittel finanziert wird, werden durch
 
 öffentlichrechtlichen Vertrag angestellt.
-
 2 Vertragsparteien sind die Universität, handelnd durch die Universitätsleitung, und die Mitarbeiterin oder
 
 der Mitarbeiter.
@@ -866,6 +871,7 @@ Organisationseinheit zusteht.
 Organisationseinheiten keine persönlichen Leistungsentgelte ausgerichtet werden.
 III. Nebenbeschäftigungen innerhalb des Fachgebiets
 Art. 53
+
 Anwendbares Recht
 1 Nach dieser Verordnung richten sich die Nebenbeschäftigungen innerhalb des Fachgebiets von
 
@@ -877,7 +883,6 @@ Ausübung öffentlicher Ämter richten sich nach der Personalgesetzgebung.
 3 Die privatärztliche Tätigkeit der in den Universitätsspitälern tätigen ordentlichen Professorinnen und
 
 Professoren richtet sich nach den Bestimmungen der Spitalgesetzgebung.
-
 Art. 54
 Begriff
 1 Als Nebenbeschäftigungen im Sinn dieser Verordnung gelten Tätigkeiten, die
@@ -950,25 +955,29 @@ einer Stellvertreterin oder einem Stellvertreter übertragen werden.
 Beschäftigungsgrad entsprechend herabzusetzen.
 Art. 57
 Selbstdeklaration
-1 Die ordentlichen und ausserordentlichen Professorinnen und Professoren haben der
+1 Die ordentlichen Professorinnen und Professoren haben der Rektorin oder dem Rektor jährlich in Form
 
-Erziehungsdirektion über die Rektorin oder den Rektor jährlich in Form einer Selbstdeklaration über ihre
-Nebenbeschäftigungen Auskunft zu geben.
+einer Selbstdeklaration über ihre Nebenbeschäftigungen Auskunft zu geben. [Fassung vom 12. 3. 2008]
+
 2 Sie haben auf einem Formular die im Berichtsjahr ausgeführten Nebenbeschäftigungen, die dafür
 
 aufgewendete Zeit, die Erträge daraus sowie die dafür beanspruchte Infrastruktur zu melden.
-3 Dies gilt ebenfalls für die übrigen Dozentinnen und Dozenten sowie die Assistentinnen und Assistenten,
+3 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über die Nebenbeschäftigungen der
 
-sofern diese im Berichtsjahr Nebenbeschäftigungen ausübten.
-4 Die ordentlichen und ausserordentlichen Professorinnen und Professoren veranlassen die übrigen
+ordentlichen Professorinnen und Professoren. Die Erziehungsdirektion genehmigt den Bericht und leitet
+allfällige Massnahmen ein. [Fassung vom 12. 3. 2008]
+4 Die übrigen Dozentinnen und Dozenten sowie die Assistentinnen und Assistenten haben der Rektorin
 
-Dozentinnen und Dozenten sowie die Assistentinnen und Assistenten ihres Instituts oder einer anderen
-Organisationseinheit zum Ausfüllen des Formulars, sofern diese im Berichtsjahr Nebenbeschäftigungen
+oder dem Rektor jährlich in Form einer Selbstdeklaration über ihre Nebenbeschäftigungen Auskunft zu
+geben, sofern sie im Berichtsjahr solche ausgeübt haben. [Fassung vom 12. 3. 2008]
+5 Die ordentlichen Professorinnen und Professoren veranlassen die übrigen Dozentinnen und Dozenten
 
-ausübten.
-5 Nebenbeschäftigungen müssen nicht deklariert werden, sofern die Erträge daraus in die Drittmittel
+sowie die Assistentinnen und Assistenten ihres Instituts oder einer anderen Organisationseinheit zum
+Ausfüllen des Formulars, sofern diese im Berichtsjahr Nebenbeschäftigungen ausgeübt haben. [Fassung
+vom 12. 3. 2008]
+6 Nebenbeschäftigungen müssen nicht deklariert werden, sofern die Erträge daraus in die Drittmittel
 
-fliessen.
+fliessen. [Entspricht dem bisherigen Absatz 5]
 Art. 58
 Entschädigung für Infrastruktur
 1 Wird für die Ausführung von Nebenbeschäftigungen die Infrastruktur der Universität benützt, ist dafür
@@ -1022,6 +1031,7 @@ welchen Gründen und mit welchen Mitteln diese geschaffen werden soll.
 3 Die Erarbeitung des Strukturberichts erfolgt gestützt auf die Ziele und Vorgaben des Regierungsrates
 
 und die Leistungsvereinbarung. Bestehen aufgrund der Prüfung wichtige Gründe für ein Abweichen von
+
 den Zielen und Vorgaben des Regierungsrates und der Leistungsvereinbarung, sind diese darzulegen.
 4 Bei gesamtuniversitären Professuren ist die der betreffenden Einheit zugeordnete ständige Kommission
 
@@ -1034,7 +1044,6 @@ Strukturentscheidung
 einer ordentlichen Professur und setzt die Erziehungsdirektion davon in Kenntnis. Bei einer ordentlichen
 Professur mit einem medizinischen Dienstleistungsauftrag an einer Organisationseinheit gemäss Anhang
 2 wird zusätzlich die Gesundheits- und Fürsorgedirektion in Kenntnis gesetzt. [Fassung vom 1. 9. 2004]
-
 2 Sie stellt der Erziehungsdirektion Antrag auf Veränderung, Aufhebung oder Schaffung einer ordentlichen
 
 Professur.
@@ -1109,7 +1118,6 @@ bisherigen Assistenzprofessors mit „tenure track“ verfasst der für die wiss
 zuständige Fachausschuss einen Schlussbericht, der sich insbesondere zur Entwicklung der
 wissenschaftlichen Qualifikation und der didaktischen Eignung der Kandidatin oder des Kandidaten
 äussert.
-
 2 Hält der Fachausschuss eine Kandidatin oder einen Kandidaten für ungeeignet, beantragt er der
 
 Fakultät oder, bei gesamtuniversitären Assistenzprofessuren, der zuständigen Kommission die
@@ -1167,6 +1175,7 @@ Art. 67
 Die Universitätsleitung prüft den Ernennungsantrag für die Besetzung einer ausserordentlichen Professur
 und beschliesst, mit welcher Kandidatin oder welchem Kandidaten sie Ernennungsverhandlungen
 aufnimmt.
+
 Art. 68
 Ernennungsverhandlungen
 1 Die Rektorin oder der Rektor führt die Ernennungsverhandlungen mit der Kandidatin oder dem
@@ -1181,7 +1190,6 @@ zugeordneten ständigen Kommission teil.
 Erziehungsdirektion ein. Bei ordentlichen und ausserordentlichen Professuren mit einem medizinischen
 Dienstleistungsauftrag an den Organisationseinheiten gemäss Anhang 2 lädt die Rektorin oder der Rektor
 eine Vertreterin oder einen Vertreter der Gesundheits- und Fürsorgedirektion ein. [Fassung vom 1. 9. 2004]
-
 4 Die Rektorin oder der Rektor zieht bei Bedarf weitere Vertreterinnen oder Vertreter, namentlich der
 
 betroffenen Fakultäten oder kantonaler Direktionen, bei.
@@ -1229,6 +1237,7 @@ gesamtuniversitären Einheiten die zuständige ständige Kommission. [Fassung vo
 Universitätsleitung die betroffene Spitalleitung an. [Eingefügt am 30. 11. 2005]
 Art. 73
 Gesuch, Berichterstattung
+
 1 Die Dozentin oder der Dozent hat das Urlaubsgesuch der Universitätsleitung auf dem Dienstweg
 
 mindestens sechs Monate vor Beginn des Urlaubs einzureichen.
@@ -1242,7 +1251,6 @@ Art. 74
 Gehaltskürzung
 Während des Bezugs eines Urlaubs wird das Monatsgehalt einer Dozentin oder eines Dozenten,
 einschliesslich des 13. Monatsgehalts, um zehn Prozent gekürzt. Die Sozialzulagen werden nicht gekürzt.
-
 Art. 75
 Stellvertretung
 1 Die Dozentin oder der Dozent hat im Einvernehmen mit dem Institut oder einer anderen
@@ -1289,11 +1297,13 @@ nächstfolgenden Forschungsurlaub entsprechend verkürzt werden.
 
 zum nächstfolgenden Forschungsurlaub entsprechend verlängert. Eine Vorverschiebung ist höchstens bis
 zu einem Jahr zulässig.
-Art. 79
+Art. 79 [Fassung vom 12. 3. 2008]
 Letzter Urlaub vor der Altersgrenze
 Der letzte Forschungsurlaub vor Erreichen der Altersgrenze ist grundsätzlich spätestens drei Jahre vorher
-anzutreten.
+anzutreten. Ausnahmsweise und aus wichtigen Gründen kann von dieser Voraussetzung abgewichen
+werden.
 Art. 80
+
 Anrechnung bisheriger Lehr-und Forschungstätigkeit
 Bei der Ernennung von ordentlichen und ausserordentlichen Professorinnen und Professoren kann die
 bisherige Lehr- und Forschungstätigkeit angemessen an die erforderliche Dienstzeit für den ersten
@@ -1307,7 +1317,6 @@ Vizerektoren nach Ablauf ihrer Amtstätigkeit einen ausserordentlichen Forschung
 
 Amtstätigkeit einen ausserordentlichen Forschungsurlaub gewähren.
 3. Übrige Dozentinnen und Dozenten
-
 Art. 82
 Grundsatz
 Den übrigen Dozentinnen und Dozenten können höchstens drei Forschungs- oder Bildungsurlaube von
@@ -1332,7 +1341,8 @@ mindestens sechs absolvierte Dienstjahre.
 2 Der Forschungs- oder Bildungsurlaub zählt nicht als Dienstzeit.
 3 Der letzte Forschungs- oder Bildungsurlaub vor Erreichen der Altersgrenze ist grundsätzlich spätestens
 
-drei Jahre vorher anzutreten.
+drei Jahre vorher anzutreten. Ausnahmsweise und aus wichtigen Gründen kann von dieser Voraussetzung
+abgewichen werden. [Fassung vom 12. 3. 2008]
 4. Rückzahlungsverpflichtung
 Art. 84
 Grundsatz
@@ -1363,6 +1373,7 @@ bei Austritt im zweiten Jahr nach dem Urlaub: 25 Prozent.
 
 Art. 86
 Befreiung
+
 Bedeutet die Rückzahlungsverpflichtung eine besondere Härte für die Dozentin oder den Dozenten, kann
 die Universitätsleitung im Einvernehmen mit der Erziehungsdirektion teilweise oder ganz auf die
 Rückforderung verzichten.
@@ -1452,7 +1463,6 @@ alle nichtmedizinischen Studiengänge anerkannt.
 
 Studienausweisen nach Bundesrecht.
 Art. 92
-
 2. Anerkennung
 1 Die Universitätsleitung legt unter Berücksichtigung der Gleichwertigkeit mit einer schweizerischen
 
@@ -1481,8 +1491,7 @@ verlangen. [Fassung vom 4. 7. 2001]
 3 ... [Aufgehoben am 4. 7. 2001]
 
 Art. 95
-Eignungsprüfung
-Bei den Studiengängen Sport, Musik und Zeichnen kann zudem eine Eignungsprüfung verlangt werden.
+... [Aufgehoben am 12. 3. 2008]
 Art. 96
 Gaststudierende
 1 Inhaberinnen und Inhaber eines nicht anerkannten oder nicht überprüften Vorbildungs- oder
@@ -1499,6 +1508,7 @@ der betreffenden Hochschule.
 
 begründeten Fällen höchstens um zwei weitere Semester verlängern.
 Art. 97
+
 Fortsetzung des Studiums
 1 Ein als ausreichend beurteilter Ausweis über einen erfolgreich absolvierten Studienabschnitt an einer
 
@@ -1512,7 +1522,6 @@ Nichtzulassung
 Wer an einer anderen Hochschule infolge Nichtbestehens von Leistungskontrollen [Fassung vom 28. 6.
 2006] endgültig vom Weiterstudium in einem Studiengang ausgeschlossen worden ist, wird nicht zum
 Studium in diesem Studiengang zugelassen.
-
 2. Pflicht zur Immatrikulation
 Art. 99
 Studium
@@ -1557,6 +1566,7 @@ wissenschaftliche und gesellschaftliche Bedürfnisse.
 
 Art. 103
 Ziele und Vorgaben
+
 1 Die Ziele und Vorgaben des Regierungsrates legen insbesondere Schwerpunkte in Lehre, Forschung
 
 und Dienstleistung sowie die finanziellen Eckwerte fest. Sie bezeichnen die Fachgebiete, die aufgebaut, im
@@ -1571,7 +1581,6 @@ Einheiten ein Zielportfolio dieser Organisationseinheiten und der Gesamtuniversi
 überarbeitet und den neuen Gegebenheiten angepasst.
 Art. 104
 Leistungsvereinbarung
-
 1 Aufgrund der Ziele und Vorgaben des Regierungsrates schliesst die Erziehungsdirektion mit der
 
 Universität eine Leistungsvereinbarung ab. [Fassung vom 28. 6. 2006]
@@ -1631,7 +1640,6 @@ Nationalfonds stammen, bedürfen der Genehmigung der Universitätsleitung. Die G
 Wissenschaftsfreiheit Rechnung.
 Art. 107c [Eingefügt am 4. 7. 2001]
 Treuhänderische Verwaltung
-
 Die Universitätsleitung kann Mittel, die einen Zusammenhang mit der Erfüllung universitärer Aufgaben
 haben, zur treuhänderischen Verwaltung entgegennehmen. Sie schliesst hierzu Verträge ab.
 Art. 107d [Eingefügt am 4. 7. 2001]
@@ -1667,6 +1675,10 @@ Art. 107g [Eingefügt am 4. 7. 2001]
 Versicherung
 Durch Drittmittel finanzierte Tätigkeiten sind in die Versicherung der Betriebshaftpflicht der Universität
 einzuschliessen. Spezielle Risiken sind zu Lasten der Drittmittel separat zu versichern.
+Vllb. Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
+Art. 107h [Eingefügt am 12. 3. 2008]
+Der Senat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 71 UniG ein
+Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 VIII. Vermögensverwaltung [Titel Fassung von 15. 10. 2003]
 Art. 108... [Aufgehoben am 15. 10. 2003]
 
@@ -1684,7 +1696,6 @@ Anmelde- und Einschreibgebühr
 
 Art. 111
 Studiengebühr
-
 1 Die Studiengebühr beträgt 600 Franken pro Semester.
 2 Für Studierende, welche die durch das Studienreglement vorgesehene Regelstudienzeit ohne wichtigen
 
@@ -1761,7 +1772,6 @@ Doktorandinnen und Doktoranden
 1 Die zur Immatrikulation verpflichteten Doktorandinnen und Doktoranden bezahlen eine
 
 Einschreibgebühr von 100 Franken.
-
 2 Die Doktorandengebühr beträgt 200 Franken pro Semester.
 
 Art. 117
@@ -1806,6 +1816,7 @@ Semestergebühr befreit.
 
 Austauschstipendiaten sind von der Anmelde- und Einschreibgebühr und der Studien- oder
 Doktorandengebühr befreit.
+
 4. Verwendung der durch die Fakultäten erhobenen Gebühren
 Art. 122
 Gebühren für Leistungskontrollen [Fassung vom 28. 6. 2006]
@@ -1824,7 +1835,6 @@ Art. 122a [Eingefügt am 3. 11. 2004]
 Die Erziehungsdirektion erlässt Tarife für die ständigen Dienstleistungen der Universität gemäss Artikel 68
 UniG [BSG 436.11]. Sie kann Tarifvereinbarungen verbindlich erklären, die zwischen Tarifpartnern im
 Gesundheitswesen und in der Tiermedizin getroffen werden.
-
 X. Rekurskommission
 Art. 123
 Stellung
@@ -1865,6 +1875,7 @@ Reglement
 Der Senat erlässt ein Reglement über die Rekurskommission, insbesondere über deren Arbeitsweise und
 das Sekretariat.
 XI. Übergangs- und Schlussbestimmungen
+
 Art. 128
 Übergangsbestimmungen
 1. Beitrag an Einkauf in Pensionskasse
@@ -1919,6 +1930,7 @@ Aufhebung bestehender Erlasse
 Folgende Erlasse werden aufgehoben:
 1. Reglement vom 18. Oktober 1955 über die Disziplin an der Universität Bern,
 2. Verordnung vom 20. September 1978 über die Zulassung zum Studium an der Universität Bern,
+
 3. Verordnung vom 13. Dezember 1978 über das Institut für Leibeserziehung und Sport der
 Universität Bern,
 4. Verordnung vom 17. September 1980 über die Anstellung und Besoldung der Assistenten an der
@@ -1934,7 +1946,6 @@ finanzierten Mitarbeiterinnen und Mitarbeiter der Universität,
 10. Verordnung vom 20. September 1995 über die Weiterbildung an der Universität.
 Art. 134
 Aufhebung bestehender Beschlüsse
-
 1 Folgende Beschlüsse werden aufgehoben:
 
 1. Regierungsratsbeschluss Nr. 3161 vom 19. Juli 1989: Rektoratszulagen,
@@ -1968,6 +1979,7 @@ Bachelorstudium an der Universität
 1. Anerkennung für alle nicht medizinischen Bachelorstudiengänge
 1.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
+
 1.2 Abschluss einer schweizerischen Fachhochschule.
 1.3 Sekundarlehrer- oder Bezirkslehrerpatent, sofern aufgrund einer Hochschulausbildung an einer
 schweizerischen Hochschule erworben.
@@ -1981,7 +1993,6 @@ Sekundarstufe I.
 2. Teilanerkennung für alle nicht medizinischen Lizenziatsund Bachelorstudiengänge
 2.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern nicht von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
-
 2.2 Diplom einer Höheren Technischen Lehranstalt (HTL) oder einer Höheren Wirtschafts- und
 Verwaltungsschule (HWV).
 2.3 Handelsmaturität
@@ -2025,6 +2036,7 @@ Intensivbehandlung und Notfallzentrum
 1.3 Klinik und Poliklinik für Allgemeine Innere Medizin / Psychiatrische Poliklinik
 1.4 Notfallzentrum
 2. Departement Frau, Kind und Endokrinologie
+
 2.1 Klinik und Polikliniken für Frauenheilkunde
 2.2 Klinik und Poliklinik für Kinderheilkunde
 2.3 Klinik und Poliklinik für Kinderchirurgie
@@ -2035,7 +2047,6 @@ Intensivbehandlung und Notfallzentrum
 3.3 Klinik und Poliklinik für Urologie
 3.4 Klinik und Poliklinik für Nephrologie und Hypertonie
 4. Departement Herz und Gefässe
-
 4.1 Klinik und Poliklinik für Kardiologie
 4.2 Klinik und Poliklinik für Herz- und Gefässchirurgie
 4.3 Klinik und Poliklinik für Angiologie
@@ -2062,7 +2073,9 @@ Intensivbehandlung und Notfallzentrum
 8.1 Klinik und Poliklinik für Viszerale- und Transplantationschirurgie
 8.2 Klinik und Poliklinik für Gastroenterologie
 8.3 Klinik und Poliklinik für Thoraxchirurgie
+
 8.4 Klinik und Poliklinik für Pneumologie
+
 9. Departement Radiologie, Neuroradiologie und Nuklearmedizin
 9.1 Institut für Diagnostische, Interventionelle und Pädiatrische Radiologie
 9.2 Institut für Diagnostische und Inverventionelle Neuroradiologie
@@ -2070,8 +2083,8 @@ Intensivbehandlung und Notfallzentrum
 II. Weitere Einheiten mit medizinischem Dienstleistungsauftrag
 1. Spital Bern-Ziegler: Universitäre Klinik für Geriatrie des Kantons Bern
 2. Universitäre Psychiatrische Dienste Bern
-2.1 Direktion Sozial- und Gemeindepsychiatrie
-2.2 Direktion Klinische Psychiatrie
+2.1 Direktion Psychiatrie [Fassung vom 12. 3. 2008]
+2.2 ... [Aufgehoben am 12. 3. 2008]
 2.3 Direktion Kinder- und Jugendpsychiatrie
 
 Anhang 3
@@ -2109,6 +2122,7 @@ BAG 03–82, in Kraft am 1. 3. 2004
 3.11.2004 V
 BAG 04–97, in Kraft am 1. 1. 2005
 1.9.2004 V
+
 BAG 04–68, in Kraft am 1. 3. 2005
 18.5.2005 V
 Personalverordnung, BAG 05–42 (Art. 224), in Kraft am 1. 7. 2005
@@ -2124,7 +2138,6 @@ IV. Übergangsbestimmungen
 1. Ordentliche Professorinnen und Professoren, die im Monat Februar der Jahre 1943 bis 1945
 oder im Monat August der Jahre 1942 bis 1944 geboren wurden, können auf Ende des Monats in
 dem sie das 65. Altersjahr vollenden, zurücktreten.
-
 2. Lizenziate und Diplome, die von der Universität verliehen wurden, sind einem Masterabschluss
 gleichwertig. Die Universität bescheinigt auf Gesuch hin die Gleichwertigkeit. Inhaberinnen und
 Inhaber eines Lizenziats oder Diploms sind berechtigt, anstelle des bisherigen Titels den
@@ -2133,3 +2146,5 @@ Inkrafttreten*
 Diese Änderung tritt mit Ausnahme von Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 am 1.
 September 2006 in Kraft. Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 treten am 1. August 2007
 in Kraft.
+12.3.2008 V
+BAG 08–38, in Kraft am 1. 6. 2008
