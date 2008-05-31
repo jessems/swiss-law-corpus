@@ -1,319 +1,237 @@
 ---
 jurisdiction: "SH"
 number: "354.113"
-title: "Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und der Eidgenössischen Oberzolldirektion betreffend die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps II"
+title: "Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung"
 lang: "de"
-version: "2003-10-13"
-source: "https://www.lexfind.ch/tolv/71034/de"
+version: "2008-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.113/versions/1739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14069"
-format: "pdf"
+format: "lexwork"
 ---
 
-Vereinbarung
-zwischen dem Regierungsrat des Kantons Schaffhausen und der Eidgenössischen Oberzolldirektion
-betreffend die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps II
-vom 30. August / 24. September 2001
-
-gestützt auf Art. 66 der Kantonsverfassung1), Art. 4 des Organisationsgesetzes2), Art. 12 Abs. 2 des
-Polizeiorganisationsgesetzes3), Art. 59 des Zollgesetzes4), Art. 136 und 137 der Verordnung über die
-Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV)5),
-
-treffen der Regierungsrat des Kantons Schaffhausen und die Eidgenössische Oberzolldirektion folgende
-Vereinbarung:
-
-1. Einleitung
-Art. 1
-Ziel und Zweck
-1 Die Vereinbarungspartner streben eine Intensivierung der Zusammenarbeit zwischen der Schaffhauser
-
-Polizei und dem Grenzwachtkorps II an. Durch Vereinfachung der Abläufe und Nutzen von Synergien
-sollen zusätzliche Mittel für den Einsatz gewonnen werden.
-2 Die Zuständigkeiten der kantonalen und kommunalen Verwaltungs- und Justizbehörden bleiben dabei
-
-gewahrt.
-3 Die Zusammenarbeit wird im Rahmen der bestehenden Strukturen und in den durch die Vertragspartner
-
-vereinbarten Zuständigkeiten ausgeübt.
-
-2. Formen der Zusammenarbeit
-Erledigung durch das Grenzwachtkorps
-Art. 2
-Strassenverkehrsrecht
-1 Im Bereich des Strassenverkehrsrechts kann das Grenzwachtkorps folgende Fälle selbstständig bearbeiten:
-
-a) Verstoss gegen das Nachtfahrverbot;
-b) Verstoss gegen das Sonntagsfahrverbot;
-c) Überlänge/Überhöhe;
-d) Mitführen und Benutzen von Radarwarnern;
-e) SVG-Widerhandlungen nach OBG gemäss beschränkter Bussenliste für das GWK6);
-
-f) Beanstandungsrapport.
-
-2 Die durch das Grenzwachtkorps eingezogenen Bussgelder fallen in die Staatskasse des Kantons
-
-Schaffhausen, sofern sie gemäss Ripolausschreibung nicht im Auftrag eines anderen Kantons oder einer
-Gemeinde eingezogen worden sind.
-3 Die Abrechnung erfolgt gemäss Weisung der Schaffhauser Polizei.
-
-Art. 3
-Ripol-Personenausschreibungen
-
-Im Bereich der Ripol-Personenausschreibung kann das Grenzwachtkorps folgende Vollzugshandlungen
-selbstständig vornehmen:
-a) Aufenthaltsnachforschung (Nichtanmeldung);
-b) Zustellungen von Verfügungen;
-c) Bussen und Kosten (Verhaftsbefehle).
-Art. 4
-ANAG
-
-Im Bereich des ANAG kann das Grenzwachtkorps folgende Fälle selbstständig bearbeiten:
-a) Eröffnung von Einreisesperren;
-b) Ein- oder Ausreise mit Ausweis N, F und S;
-c) Rechtswidrige Einreise;
-d) Verdacht der Arbeitsaufnahme bei der Einreise.
-Art. 5
-Waffengesetz
-
-Im Bereich des Waffengesetzes kann das Grenzwachtkorps die Tatbestände des Tragens bzw. Mitführens
-einer Waffe ohne Bewilligung selbstständig bearbeiten.
-Art. 6
-Betäubungsmittelgesetz
-
-Im Bereich des Betäubungsmittelgesetzes kann das Grenzwachtkorps die Tatbestände der Ein-, Aus- und
-Durchfuhr von Betäubungsmitteln in Kleinmengen selbstständig bearbeiten. 9)
-Zusammenarbeit auf Ersuchen
-Art. 7
-Allgemeine Hilfeleistung, Alarmfahndung 9)
-1 Die Schaffhauser Polizei und das Grenzwachtkorps verpflichten sich unter Vorbehalt von Art. 1 sowie im
+354.113
 
-Rahmen der bestehenden Strukturen und in den vereinbarten Bereichen dahingehend, dass sich ihre
-Dienststellen im Interesse der Prävention, Bekämpfung und der Aufklärung von strafbaren Handlungen
-Hilfe leisten.
+Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung
 
-2 Die Organisation der interkantonalen Alarmfahndung und des Grenzalarmes dient der sofortigen
+Vom 13.05.2008 (Stand 01.06.2008)
 
-Auslösung und Durchführung der weiträumigen, alarmmässigen Fahndung im interkantonalen Bereich nach
-bekannten oder identifizierbaren flüchtigen Tätern bei Kapitalverbrechen (z.B. Tötung). Sie wird durch die
-Einsatz- und Verkehrsleitzentrale (EZ/VLS) der Schaffhauser Polizei ausgelöst und erfolgt nach den
-bestehenden Weisungen und gemeinsamen Einsatzplänen. 9)
-3... 10)
+# 1 Allgemeiner Teil: Grundsätze der Zusammenarbeit
 
-Art. 8
-Zurverfügungstellung von Beamten
-1 Auf die Zurverfügungstellung von Grenzwachtbeamten für den Polizeidienst und umgekehrt wird
+###### Art. 1 Zweck
 
-grundsätzlich verzichtet.
-2 Bei Bedarf können die Schaffhauser Polizei und das Grenzwachtkorps gegenseitig Spezialisten wie
+<sup>1</sup> Diese Vereinbarung regelt die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps (GWK) mit dem Ziel, das Sicherheitssystem der Schweiz unter den Abkommen von Schengen und Dublin zu definieren und dabei sicher zu stellen, dass die Synergien, die sich bei der Aufgabenerfüllung beider Parteien erzielen lassen, im Sinne einer Verbesserung der inneren Sicherheit optimal genutzt werden.
 
-beispielsweise Autorevisions-, Ausweisfälschungs-, Betäubungsmittel- und Diensthundespezialisten
-anfordern. Während der Bürozeit ist das Gesuch beim Grenzwachtkorps an den Abschnittchef und bei der
-Schaffhauser Polizei an den zuständigen Abteilungschef zu richten. Ausserhalb der Bürozeit ist beim
-Grenzwachtkorps die Einsatzleitstelle und bei der Schaffhauser Polizei der Pikettoffizier zuständig. 9)
+<sup>2</sup> Für die verstärkte Zusammenarbeit, insbesondere durch Vereinfachung der Abläufe und durch Nutzen von Synergien, sollen zusätzliche Mittel für den Einsatz gewonnen werden.
 
-3. Gegenseitige Unterstützung, Kompetenzen und
-Kontakte
-Art. 9
-Ablauf der Aufgabenteilung
+###### Art. 2 Verantwortlichkeiten
 
-Im Rahmen dieser Vereinbarung regeln das Kommando der Schaffhauser Polizei und jenes des
-Grenzwachtkorps II gemeinsam die Art und Weise des Ablaufs der Aufgabenbearbeitung.
-Art. 10 9)
-Absprache-Ebenen, Ausbildung
-1 Absprachen bezüglich Aus- und Weiterbildung, Nachrichtenaustausch und regelmässiger gemeinsamer
+<sup>1</sup> Die Führungsverantwortung für polizeiliche Aufgaben im Landesinnern liegt beim Kanton Schaffhausen. Das GWK trägt die Führungsverantwortung für die ihm durch Bundesrecht zugewiesenen Aufgaben.
 
-Treffen erfolgen zwischen dem Kommando der Schaffhauser Polizei und jenem des Grenzwachtkorps II.
-2 Absprachen und Erfahrungsaustausch bezüglich operativer Einsätze erfolgen zwischen dem Kommando
+<sup>2</sup> Die Schaffhauser Polizei und das GWK tragen die Einsatzverantwortung für ihre Angehörigen. Abweichende Regelungen in Bezug auf einzelne Einsätze, Aufgaben oder Personen legen die zuständigen Vorgesetzten beider Seiten im gegenseitigen Einvernehmen fest.
 
-der Schaffhauser Polizei und der Führung des zuständigen Abschnittes des Grenzwachtkorps.
-3 Für die Umsetzung und Erledigung der in dieser Vereinbarung geregelten Tatbestände erlassen die
+<sup>3</sup> Das GWK führt die ihm durch den Kanton Schaffhausen übertragenen Aufgaben im Grenzraum gemäss Art. 10 nach den definierten Abläufen selbständig aus.
 
-zuständigen Untersuchungsbehörden in Zusammenarbeit mit dem Grenzwachtkommando soweit notwendig
-entsprechende Empfehlungen.
-Art. 11 9)
-Territorialer Einsatzraum des Grenzwachtkorps
+###### Art. 3 Rechtliche Grundlagen
 
-Der Einsatzraum des Grenzwachtkorps erstreckt sich bezüglich der Erledigung der in dieser Vereinbarung
-erwähnten Tatbestände auf geöffnete und unbesetzte (geschlossene) Grenzübergänge etc. und im mobilen
-Einsatz auf das ganze Kantonsgebiet, sofern die Kontrolltätigkeit in direktem Zusammenhang mit dem
-Grenzübertritt von Personen und Fahrzeugen steht.
+<sup>1</sup> Die Angehörigen der Schaffhauser Polizei und des GWK richten sich bei der Erfüllung ihrer gemeinsamen Aufgaben nach dem massgebenden Recht des Bundes und des Kantons. Zum Zeitpunkt des Abschlusses der Vereinbarung fallen darunter insbesondere die folgenden Bestimmungen:
 
-4. Schlussbestimmungen
-Art. 12
-Rechtsschutz
+- a) Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (BBL 2005 S. 7149; Art 1 Abs. 3)
+- b) Zollgesetz (ZG) vom 18. März 2005 (SR 631.0; Art. 3, Art. 96, 97 und 100 ff)
+- c) Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG; BBl 2005 S. 7365)
+- d) Asylgesetz (AsylG) vom 26. Juni 1998 (SR 142.31)
+- e) Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz VG; SR 170.32)
+- f) Ordnungsbussengesetz (OBG) vom 24. Juni 1970 (SR 741.03)
+- g) Strassenverkehrsgesetz (SVG) vom 19. Dezember 1958 (SR 741.01)
+- h) Verfassung des Kantons Schaffhausen (KV) vom 17. Juni 2002 (SHR 101.000, Art. 65 Abs. 4)
+- i) Gesetz über die Organisation des Polizeiwesens (Polizeiorganisationsgesetz) vom 21. Februar 2000 (SHR 354.100, Art. 12 Abs. 2)
+- j) Strafprozessordnung des Kantons Schaffhausen vom 15. Dezember 1986 (SHR 320.100)
 
-Lassen sich Streitigkeiten über Rechte und Pflichten aus dieser Vereinbarung nicht gütlich beilegen, ist das
-kantonale Verwaltungsgericht als Schiedsgericht anzurufen. Das verwaltungsgerichtliche Verfahren ist
-sinngemäss anzuwenden.
-Art. 13
-Geltungsdauer; Kündigungsmöglichkeit
+###### Art. 4 Informationsaustausch und Koordination der Einsätze
 
-Die vorliegende Vereinbarung wird auf unbestimmte Zeit abgeschlossen. Änderungen dieser Vereinbarung
-sind jederzeit möglich, müssen aber von beiden Vertragspartnern schriftlich genehmigt werden. Jeder
-Vertragspartner kann die Vereinbarung jeweils unter Beachtung einer einjährigen Kündigungsfrist kündigen.
-Art. 14
-Inkrafttreten
-1 Diese Vereinbarung tritt mit der Unterzeichnung durch die beiden Vereinbarungsparteien in Kraft 7) .
-2 Die Vereinbarung ist zu veröffentlichen 8) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>1</sup> Die Schaffhauser Polizei und das GWK tauschen Lageanalysen und Erkenntnisse aus, die für die Erfüllung der gemeinsamen Aufgaben im Bereich der inneren Sicherheit von Belang sind.
 
-Fussnoten:
-Amtsblatt 2001, S. 155
+<sup>2</sup> Das Kommando der Schaffhauser Polizei und das Regionenkommando Schaffhausen / Thurgau des GWK koordinieren die Schwergewichte bei der Einsatzplanung bei Verkehrs-, Personen- und Zollkontrollen.
 
-1) SHR 101.000
+<sup>3</sup> Zur Sicherstellung des Informationsaustausches und der Koordination der Einsatzschwergewichte finden regelmässige gemeinsame Treffen statt. Zusätzlich betreiben die Schaffhauser Polizei und das GWK ein Verbindungsbüro, welches der gegenseitigen Qualitätskontrolle dient und für die Beantwortung allfälliger Fragen im Rahmen der Zusammenarbeit zuständig ist.
 
-2) SHR 172.100
+<sup>4</sup> Wo die eingesetzte Technik es erlaubt, werden die Fahrzeuge des GWK und der Schaffhauser Polizei in den Einsatzzentralen gegenseitig sichtbar gemacht. Wo dies nicht möglich ist, erfolgt die gegenseitige Information über die Standorte der Einsatzmittel über Funk, Telefon oder auf andere geeignete Weise.
 
-3) SHR 354.100
+###### Art. 5 Mobile Kontrollen und gemeinsame Aktionen
 
-4) SR 631.0
+<sup>1</sup> Die Schaffhauser Polizei und das GWK können für gemeinsame Aktionen gemischte Teams einsetzen, welche die Aufgaben beider Seiten gemeinsam erfüllen.
 
-5) SR 741.01
+###### Art. 6 Gegenseitige Unterstützung
 
-6) Anhang 1
+<sup>1</sup> Die Schaffhauser Polizei und das GWK unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Die Einsätze erfolgen nach dem Grundsatz der Zweckmässigkeit.
 
-7) In Kraft getreten am 24. September 2001.
+###### Art. 7 Nutzung des Funknetzes Polycom
 
-8) Amtsblatt 2001, S. 1559.
+<sup>1</sup> Die Schaffhauser Polizei und das GWK nutzen für die Kommunikation zwischen ihren Einsatzkräften wenn möglich das Funknetz Polycom.
 
-9) Fassung gemäss Vereinbarung vom 23. September / 13. Oktober 2003, in
-Kraft getreten am 13. Oktober 2003 (Amtsblatt 2003, S. 1551).
+###### Art. 8 Ausbildung
 
-10) Aufgehoben durch Vereinbarung vom 23. September / 13. Oktober 2003, in
-Kraft getreten am 13. Oktober 2003 (Amtsblatt 2003, S. 1551).
+<sup>1</sup> Wo dies sinnvoll ist und den Bedürfnissen entspricht, werden Ausbildungsmassnahmen gemeinsam durchgeführt.
 
-11) Eingefügt durch Vereinbarung vom 23. September / 13. Oktober 2003, in
-Kraft getreten am 13. Oktober 2003 (Amtsblatt 2003, S. 1551).
+###### Art. 9 Zugriff auf Informationssysteme
 
-Anhang
+<sup>1</sup> Das GWK und die Schaffhauser Polizei gewähren sich gegenseitig Zugriff auf die Informationssysteme, sofern dies für die Erfüllung der Aufgaben nötig und datenschutzrechtlich erlaubt ist.
 
-Ordnungsbussenliste
-zur Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und der eidgenössischen
-Oberzolldirektion betreffend die Zusammenarbeit zwischen der Schaffhauser Polizei und dem
-Grenzwachtkorps II
-1.
+<sup>2</sup> Online-Zugriffe erfolgen nur beim Vorliegen einer entsprechenden formellgesetzlichen Grundlage.
 
-Fahrzeugführerinnen und -führer; administrative Bestimmungen
+<sup>3</sup> Die Einzelheiten des gegenseitigen Informationszugriffes werden in einer separaten Vereinbarung festgelegt.
 
-100
+###### Art. 10 Einsatzraum des GWK
 
-Nichtmitführen
+<sup>1</sup> Der Einsatzraum des GWK für die Wahrnehmung polizeilicher Aufgaben umfasst die Grenzübergänge, das Zwischengelände (grüne Grenze) sowie im mobilen Einsatz das gesamte Kantonsgebiet (Grenzraum), sofern die Kontrolltätigkeit einen Zusammenhang zu einem Grenzübertritt aufweist oder im Rahmen der Aufgaben des GWK gemäss Zollgesetz vom 18. März 2005 stattfindet.
 
-Fr.
+###### Art. 11 Grenzpolizeiliche Kontrollen im Bahnverkehr
 
-100.1
-100.2
-100.3
+<sup>1</sup> Das GWK nimmt die grenzpolizeilichen Kontrollen im internationalen Bahnverkehr (Regionalzüge und internationale Züge) wie bis anhin wahr. Es betreibt hierzu einen Grenzwachtposten im Bahnhof Schaffhausen.
 
-des Führerausweises
-des Lernfahrausweises
-des Fahrzeugausweises
+###### Art. 12 Alarmfahndung
 
-20.-20.-20.--
+<sup>1</sup> Im Fall einer Alarmfahndung besetzt das GWK die Posten gemäss Absprache mit der Schaffhauser Polizei.
 
-2.
+###### Art. 13 Haftung
 
-Motorfahrzeugführerinnen und -führer;
-Verkehrsregeln im Fahrverkehr
+<sup>1</sup> Für Schäden haftet grundsätzlich jene Partei, die sie verursacht.
 
-300
+<sup>2</sup> Für Schäden, die Angehörige der Polizei oder GWK bei der Zusammenarbeit auf Ersuchen der andern Partei verursachen, haftet die Auftrag gebende Partei. Diese kann bei Vorliegen von grobem Verschulden Rückgriff auf die Auftrag nehmende Partei nehmen.
 
-Überschreiten des zulässigen Gewichts
+###### Art. 14 Ersatz der Auslagen; Abwicklung der Überweisungen
 
-300.A
-300.B
+<sup>1</sup> Für Kosten und Auslagen, die im Zusammenhang mit der Bussenerhebung zu Gunsten der Kantone entstehen, entrichtet der Kanton Schaffhausen eine Entschädigung von 15 Prozent der abgelieferten Bussen und Depositen an die Eidgenössische Zollverwaltung.
 
-um mehr als 5, aber nicht mehr als 7%
-um mehr als 7, aber nicht mehr als 9%
+<sup>2</sup> Die Zollorgane stellen sicher, dass die durch sie zugunsten des Kantons Schaffhausen erhobenen Bussen und Depositen an die dafür zuständige zentrale Stelle des Kantons überwiesen werden samt den für die Zuordnung der einzelnen Zahlungen notwendigen Angaben.
 
-100.-200.--
+# 2 Besonderer Teil: Bereiche der Zusammenarbeit
 
-313
+## 2.1 Allgemeines
 
-Nichttragen des Schutzhelmes durch die Führerin oder den
-Führer von Motorrädern und Kleinmotorrädern
+###### Art. 15 Systematik
 
-60.--
+<sup>1</sup> Teil 2 bezeichnet Aufgabenbereiche, welche der Kanton Schaffhausen dem GWK bzw. der Eidgenössischen Zollverwaltung (EZV) zur selbständigen Erledigung übertragen hat. Die Anhänge regeln die technischen Einzelheiten der Zusammenarbeit.
 
-323
-323.1
-323.2
+<sup>2</sup> Die Schaffhauser Polizei und das GWK bzw. die EZV können die Anhänge im gegenseitigen Einvernehmen und nach Rücksprache mit der zuständigen Untersuchungsbehörde anpassen.
 
-Fahren ohne Licht
-bei beleuchteter Strasse nachts
-in einem beleuchteten Tunnel
+###### Art. 16 Zuständigkeit innerhalb der EZV
 
-324
+<sup>1</sup> Fällt eine Aufgabe innerhalb der EZV nicht nur in den Zuständigkeitsbereich des GWK, sondern auch des zivilen Teils der Zollverwaltung, so wird dies nachfolgend durch den Vermerk «(EZV)» bezeichnet.
 
-Fahren mit Standlicht 11)
+###### Art. 17 Befugnisse der Angehörigen des GWK
 
-324.1
+<sup>1</sup> Beim Einsatz in gemischten Teams dürfen die Angehörigen des GWK dieselben polizeilichen Aufgaben ausüben wie die Angehörigen der Schaffhauser Polizei. Sie verfügen dabei über die gleichen Befugnisse. Das kantonale Recht bleibt vorbehalten.
 
-Bei beleuchteter Strasse nachts 11)
+###### Art. 18 Weisungen der Untersuchungsbehörden
 
-40.--
+<sup>1</sup> Für die Umsetzung und Erledigung der in dieser Vereinbarung geregelten Tatbestände erlassen die zuständigen Untersuchungsbehörden in Zusammenarbeit mit dem GWK soweit notwendig entsprechende Weisungen.
 
-324.2
+## 2.2 Selbständige Erledigung durch die Grenzwache
 
-In einem beleuchteten Tunnel 11)
+###### Art. 19 Personen- , Sach- und Fahrzeugfahndung
 
-40.--
+<sup>1</sup> Amtshilfe im Busseninkasso: Anhang 1.
 
-332
+<sup>2</sup> Aufenthaltsnachforschung: Anhang 2.
 
-Missachten des Nachtfahrverbots
+<sup>3</sup> Fernhaltemassnahmen: Anhang 3.
 
-332.A
-332.B
+<sup>4</sup> Eröffnung Einreisesperre: Anhang 4.
 
-bis eine Stunde
-um mehr als eine, aber nicht mehr als 2 Stunden
+###### Art. 20 Widerhandlungen AuG
 
-3.
-402.1
-402.2
+<sup>1</sup> Rechtswidrige Ein- und Ausreise, rechtswidriger Aufenthalt: Anhang 5.
 
-60.-60.--
+<sup>2</sup> Schwarzarbeit: Anhang 6.
 
-100.-200.--
+<sup>3</sup> Schleppertätigkeit: Anhang 7.
 
-Motorfahrzeugführerinnen und -führer; Bau- und Ausrüstungsvorschriften
-Führen eines Motorfahrzeugs mit einem mangelhaften
-Reifen
-Mitführen eines Anhängers mit einem mangelhaften Reifen
+<sup>4</sup> Stellenantritt ohne Bewilligung bzw. Ausreisekontrolle bei Personen mit geregeltem Aufenthalt in der EU: Anhang 8.
 
-100.-100.--
+<sup>5</sup> Gefälschte, verfälschte oder nicht zustehende Ausweise (EZV): Anhang 9.
 
-403
+<sup>6</sup> Ein- und Ausreise mit Ausweis N, F und S: Anhang 10.
 
-Verwenden
+<sup>7</sup> Rücküberstellung/Rückübernahme von Personen : Anhang 11.
 
-eines
+<sup>8</sup> Formlose Wegweisung: Anhang 11a.
 
-Fahrzeugs
+###### Art. 21 Widerhandlung gegen das BetmG (EZV)
 
-mit
+<sup>1</sup> Kleinstmengen von Betäubungsmitteln: Anhang 12.
 
-einer
+###### Art. 22 Widerhandlung gegen die Waffengesetzgebung (EZV)
 
-unerlaubten
+<sup>1</sup> Ein- und Ausfuhr sowie Tragen von Waffen und Waffenbestandteilen: Anhang 13.
 
-akustischen Warnvorrichtung
+<sup>2</sup> Ein- und Ausfuhr von Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver: Anhang 14.
 
-40.--
+###### Art. 23 Strassenverkehrsrecht (EZV)
 
-Wenn Lenker = Halter, ansonsten Beizug der Polizei
+<sup>1</sup> SVG; Fahren in angetrunkenem Zustand und / oder unter Drogeneinfluss: Anhang 15.
 
-4.
+<sup>2</sup> SVG; Fahren ohne den erforderlichen Schweizer Führerausweis; Fahren ohne Führerausweis: Anhang 16.
 
-Radfahrerinnen und Radfahrer, Führerinnen und Führer von Motorfahrrädern; Verkehrsregeln
+<sup>3</sup> SVG; Nichteinhalten der Arbeits- und Ruhezeit Verordnung: Anhang 17.
 
-604
+<sup>4</sup> Abgelaufene Kontrollschilder an Fahrzeugen mit provisorischer Immatrikulation der Schweiz oder des Fürstentums Liechtenstein: Anhang 18.
 
-Fahren ohne Licht
+<sup>5</sup> Widerhandlungen gegen Art. 22 SDR (Gefahrengut): Anhang 19.
 
-604.1
-604.2
+<sup>6</sup> Sonntags- und Nachtfahrverbot: Anhang 20.
 
-bei beleuchteter Strasse nachts
-bei unbeleuchteter Strasse nachts
+<sup>7</sup> SVG; Übermasse und Übergewichte (Länge, Höhe, Breite, Gewicht): Anhang 21.
 
-40.-60.--
+<sup>8</sup> Radarwarngeräte: Anhang 22.
+
+<sup>9</sup> Ordnungsbussen: Anhang 23.
+
+###### Art. 24 Verschiedene Bereiche (EZV)
+
+<sup>1</sup> Pilz- und Pflanzenschutz: Vollzug eidgenössischer und kantonaler Gesetze.
+
+<sup>2</sup> Jagd- und Fischereigesetzgebung: Vollzug eidgenössischer und kantonaler Gesetze.
+
+<sup>3</sup> Schifffahrtspolizeiliche Vorschriften: Vollzug eidgenössischer und kantonaler Gesetze.
+
+## 2.3 Verfahren
+
+###### Art. 25 Übergabe von Personen oder Waren an die Polizei
+
+<sup>1</sup> In der Regel erfolgt die Übergabe von Personen oder Waren an die Polizei bei einer Dienststelle des GWK.
+
+###### Art. 26 Rapportierung
+
+<sup>1</sup> Das GWK bzw. die EZV rapportieren rechtsgenügend nach ihrem System.
+
+###### Art. 27 Information der Öffentlichkeit
+
+<sup>1</sup> Bei Ereignissen, in welche beide Partner involviert sind, wird das Vorgehen bezüglich Medieninformation zwischen den Informationsverantwortlichen gegenseitig abgesprochen.
+
+###### Art. 28 Inkrafttreten und Publikation
+
+<sup>1</sup> Diese Vereinbarung tritt am 1. Juni 2008 in Kraft.
+
+<sup>2</sup> Die Vereinbarung ist zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+# A1 Anhänge 1–23
+
+###### Art. A1-1
+
+<sup>1</sup> Die Anhänge können bei der Schaffhauser Polizei, Chef Zentrale Dienste Sicherheitspolizei, Beckenstube 1, 8200 Schaffhausen, eingesehen werden.
+
+Abl. 2008, S. 881
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.05.2008 | 01.06.2008 | Erlass | Erstfassung | Abl. 2008, S. 881 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.05.2008 | 01.06.2008 | Erstfassung | Abl. 2008, S. 881 |
+
+[^1]: Amtsblatt 2004, S. 293.
