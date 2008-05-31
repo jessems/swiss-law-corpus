@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/129435/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/129442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -183,24 +183,12 @@ Die Arbeit- und Logisgeber sind verpflichtet, die Beendigung des Anstellungsverh
 ausländischen Arbeitskraft, bzw. den Wegzug eines Ausländers, der Fremdenkontrolle der Gemeinde zu
 melden. Es wird diesbezüglich auf die kantonale Verordnung vom 3. März 1971 über die Meldung
 wegziehender Ausländer verwiesen [BSG 122.22].
-Art. 14a [Eingefügt am 16. 12. 1998]
-Elektronische Abrufverfahren der Kantonspolizei
-Für den Zugriff der Kantonspolizei mit elektronischen Abrufverfahren auf Daten der Einwohnerkontrollen
-der Gemeinden gilt Artikel 3a der Verordnung über Aufenthalt und Niederlassung der Schweizer.
-Art. 14b [Eingefügt am 27. 10. 1999]
-Haushalts- und Wohnungsnummern
-1 Die Gemeinden können den in der örtlichen Fremdenkontrolle erfassten Personen die ihnen
-
-entsprechende Haushalts- oder Wohnungsnummer gemäss dem eidgenössischen Gebäude- und
-Wohnungsregister zuordnen.
-2 Es gelten die Vorschriften gemäss Art. 2a der Verordnung vom 18. Juli 1986 über Niederlassung und
-
-Aufenthalt der Schweizer [BSG 122.161] (VNA).
+Art. 14a und 14b
+... [Aufgehoben am 12. 3. 2008]
 III. Besondere Bestimmungen
 Art. 15
 ... [Aufgehoben am 10. 6. 1992]
 Art. 16
-
 Gewerbe- und gesundheitspolizeiliche Bewilligungen
 1 Die fremdenpolizeiliche Bewilligung zur Anwesenheit mit Erwerbstätigkeit kann nicht durch eine
 
@@ -212,6 +200,7 @@ Bewilligung zu erteilen. Dieser Vorbehalt gilt auch in bezug auf die Genehmigung
 
 Einvernehmen mit den für die Erteilung der obgenannten Bewilligung zuständigen Stellen und dem
 kantonalen Arbeitsamt.
+
 Art. 17
 ... [Aufgehoben am 24. 10. 2007]
 Art. 18
@@ -257,7 +246,6 @@ Polizei- und Militärdirektion angefochten werden.
 Ausschaffung, Vorbereitungs- oder Ausschaffungshaft (Art. 13a und 13b Abs. 1 ANAG) [SR 142.20] und
 der Festnahme gemäss Artikel 47 Absatz 2bis des Asylgesetzes vom 5. Oktober 1979 [SR 142.31] sowie
 Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG).
-
 3 Beschwerdeentscheide der Polizei- und Militärdirektion können gemäss den Bestimmungen des
 
 Verwaltungsrechtspflegegesetzes angefochten werden.
@@ -267,13 +255,14 @@ Personenstand [Fassung vom 20. 12. 2000] im erstinstanzlichen Beschwerdeverfahre
 Art. 19a
 ... [Aufgehoben am 21. 12. 1994]
 Art. 20
+
 ... [Aufgehoben am 4. 11. 1998]
 Art. 21 [Fassung vom 10. 6. 1992]
 Legitimation und Kostenvorschuss [Fassung vom 4. 11. 1998]
 1 Die Beschwerdebefugnis richtet sich nach den Vorschriften des Gesetzes über die
 
 Verwaltungsrechtspflege [BSG 155.21] und der bundesrätlichen Verordnung über die Begrenzung der Zahl
-der Ausländer [Fassung vom 10. 6. 1992] .
+der Ausländer [nicht mehr gültig, siehe SR 142.201] .
 2 Von den Beschwerdeführern kann ein Kostenvorschuss erhoben werden, wenn sie keine ordentliche
 
 Bewilligung zum Aufenthalt in der Schweiz besitzen oder diese abgelaufen ist.
@@ -307,13 +296,13 @@ Bern, 19. Juli 1972
 Im Namen des Regierungsrates
 Der Präsident: Kohler
 Der Staatsschreiber: Josi
-
 Vom Bundesrat genehmigt am 3. August 1972
 Anhang
 19.7.1972 V
 GS 1972/252, in Kraft am 6. 9. 1972
 Änderungen
 6.4.1988 V
+
 GS 1988/77, in Kraft am 4. 6. 1988
 10.6.1992 V
 GS 1992/159, in Kraft am 5. 9. 1992
@@ -354,3 +343,5 @@ BAG 06–48, in Kraft am 1. 1. 2007
 BAG 07–27, in Kraft am 1. 4. 2007
 24.10.2007 V
 BAG 07–122, in Kraft am 1. 1. 2008
+12.3.2008 V
+über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
