@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/360"
 title: "Ordonnance du 18 avril 2007 concernant l'importation et le transit d'animaux par voie aérienne en provenance de pays tiers (OITA)"
 short: "OITA"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20070701-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par voie aérienne en provenance de pays tiers
 916.443.12
 
 (OITA)
-du 18 avril 2007 (Etat le 1er juillet 2007)
+du 18 avril 2007 (Etat le 1er juin 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 9 de la loi fédérale du 9 mars 1978 sur la protection des animaux1,
@@ -175,6 +175,10 @@ c.
 
 les mesures de quarantaine à prendre avant et après l’importation des animaux en Suisse.
 
+5 Si les textes législatifs ou les modifications de textes législatifs visés à l’al. 4
+
+concernent des détails techniques mineurs, les références peuvent être publiées par
+l’OVF.8
 Art. 8
 
 Transport
@@ -191,14 +195,24 @@ niformes doit être annoncée au vétérinaire cantonal au moins six jours à l�
 2 Le détenteur d’animaux au lieu de destination doit annoncer l’arrivée des animaux
 
 au vétérinaire cantonal dans les 24 heures qui suivent leur arrivée.
+
+7
+8
+
+http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
+Introduit par le ch. II 4 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
+(RO 2008 2275).
+
+3
+
+916.443.12
 Art. 10
+
+Agriculture
 
 Quarantaine et surveillance vétérinaire officielle
 
 1 Lorsqu’une mise en quarantaine des animaux est prescrite, celle-ci doit avoir lieu:
-
-7
-8
 
 a.
 
@@ -207,23 +221,14 @@ dans une station de quarantaine agréée par l’OVF et remplissant les exigence
 b.
 
 dans un troupeau remplissant les exigences des art. 67 ou 68 de l’ordonnance
-du 27 juin 1995 sur les épizooties8.
-
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
-RS 916.401
-
-3
-
-916.443.12
-
-Agriculture
+du 27 juin 1995 sur les épizooties9.
 
 2 Pour les oiseaux sauvages ou d’ornement, la quarantaine doit être effectuée dans
 
 une installation qui remplit les conditions de l’annexe B de la décision 2000/666/CE
 de la Commission du 16 octobre 2000 arrêtant les conditions de police sanitaire et la
 certification vétérinaire requises pour les importations d’oiseaux, à l’exclusion des
-volailles, ainsi que les conditions de quarantaine9.
+volailles, ainsi que les conditions de quarantaine10.
 3 Le vétérinaire cantonal définit les modalités du transport des animaux du bureau de
 
 douane à la station de quarantaine et fixe les conditions de détention en quarantaine.
@@ -243,7 +248,7 @@ Art. 11
 Identification des animaux
 
 L’identification et l’enregistrement des animaux au sens des art. 7 à 19 de
-l’ordonnance du 27 juin 1995 sur les épizooties10 doivent se faire au lieu de destination des animaux, le cas échéant, dans la station de quarantaine. Les animaux de
+l’ordonnance du 27 juin 1995 sur les épizooties11 doivent se faire au lieu de destination des animaux, le cas échéant, dans la station de quarantaine. Les animaux de
 boucherie et les équidés déjà enregistrés ne doivent pas être identifiés ni enregistrés.
 Art. 12
 
@@ -252,7 +257,24 @@ Certificat d’ascendance et d’élevage
 Au moment de leur mise en libre pratique, les animaux reproducteurs des espèces
 équine, bovine, ovine, caprine et porcine doivent être accompagnés d’un certificat
 d’ascendance et d’élevage au sens de l’art. 20 de l’ordonnance du 7 décembre 1998
-concernant l’élevage11.
+concernant l’élevage12.
+
+9
+10
+11
+12
+
+4
+
+RS 916.401
+JO L 278 du 31.10.2000, p. 26
+RS 916.401
+[RO 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 ch. III 4861. RO 2007 6411
+art. 33]. Voir actuellement l'O du 14 nov. 2007 (RS 916.310).
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
+
+916.443.12
 
 Section 3
 
@@ -271,21 +293,7 @@ Service vétérinaire de frontière pour le contrôle.
 3 Les animaux se trouvant sur l’aéroport ne peuvent quitter le périmètre délimité par
 
 l’Administration des douanes, si leur transport par véhicule routier n’a pas été autorisé.
-9
-10
-11
-
-4
-
-JO L 278 du 31.10.2000, p. 26
-RS 916.401
-RS 916.310
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
 Art. 14
-
-916.443.12
 
 Animaux destinés à un pays tiers
 
@@ -320,6 +328,12 @@ en cas de transbordement, un plan de marche est remis, qui décrit le déchargem
 affouragés, abreuvés ou recevoir d’autres traitements semblables que dans les lieux
 désignés par l’OVF.
 
+5
+
+916.443.12
+
+Agriculture
+
 Section 4
 
 Contrôles et mesures
@@ -331,7 +345,7 @@ Contrôle vétérinaire de frontière
 1 Les animaux doivent être contrôlés au poste d’inspection frontalier par le Service
 
 vétérinaire de frontière à l’emplacement désigné par ce service.
-2 Si les animaux proviennent d’un pays visé à l’art. 16 de la directive 91/496/CEE12,
+2 Si les animaux proviennent d’un pays visé à l’art. 16 de la directive 91/496/CEE13,
 
 l’OVF peut réduire la fréquence des contrôles d’identité et des contrôles physiques.
 3 S’ils remplissent les conditions d’importation ou de transit, les animaux sont
@@ -343,20 +357,7 @@ Lots destinés à la Suisse
 
 Les animaux destinés à la Suisse doivent faire l’objet d’un contrôle documentaire,
 d’un contrôle d’identité et d’un contrôle physique.
-
-12
-
-Directive 91/496/CEE du Conseil, du 15 juillet 1991, fixant les principes relatifs
-à l’organisation des contrôles vétérinaires pour les animaux en provenance des pays tiers
-introduits dans la Communauté et modifiant les directives 89/662/CEE, 90/425/CEE
-et 90/675/CEE (JO L 268 du 24.9.1991, p. 56).
-
-5
-
-916.443.12
 Art. 17
-
-Agriculture
 
 Lots destinés à un Etat membre de l’Union européenne
 
@@ -384,13 +385,30 @@ frontalier agréé du pays de destination selon les dispositions de l’art. 8, 
 de la directive 91/496/CEE du Conseil du 15 juillet 1991 fixant les principes relatifs
 à l’organisation des contrôles vétérinaires pour les animaux en provenance de pays
 tiers introduits dans la Communauté et modifiant les directives 89/662/CEE,
-90/425/CEE et 90/675/CEE13.
+90/425/CEE et 90/675/CEE14.
 3 Si les animaux restent à bord de l’avion, seul un contrôle documentaire est effec-
 
 tué.
 4 Le contrôle vétérinaire de frontière des animaux visé aux al. 2 et 3 est effectué
 
 intégralement à un poste d’inspection frontalier agréé du pays de destination.
+
+13
+
+14
+
+6
+
+Directive 91/496/CEE du Conseil, du 15 juillet 1991, fixant les principes relatifs
+à l’organisation des contrôles vétérinaires pour les animaux en provenance des pays tiers
+introduits dans la Communauté et modifiant les directives 89/662/CEE, 90/425/CEE
+et 90/675/CEE (JO L 268 du 24.9.1991, p. 56).
+JO L 268 du 24.9.1991 p. 56
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
+
+916.443.12
+
 5 Le Service vétérinaire de frontière peut toutefois effectuer un contrôle d’identité ou
 
 un contrôle physique des animaux visés aux al. 2 et 3 si ces contrôles s’avèrent
@@ -418,17 +436,6 @@ Lots destinés à un pays tiers
 faire l’objet d’un contrôle documentaire et d’un contrôle d’identité par le Service
 vétérinaire de frontière, pour autant qu’ils soient déchargés. Ce dernier peut effectuer un contrôle physique des animaux si ce contrôle s’avère nécessaire pour des
 raisons de santé animale, de sécurité alimentaire ou de protection des animaux.
-
-13
-
-6
-
-JO L 268 du 24.9.1991 p. 56
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
-916.443.12
-
 2 Si les animaux restent à bord de l’avion, le Service vétérinaire de frontière peut
 
 effectuer un contrôle documentaire, un contrôle d’identité et un contrôle physique
@@ -465,6 +472,12 @@ c.
 
 rend le DVCE dûment rempli à la personne assujettie à l’obligation de déclarer pour qu’elle le remette au bureau de douane.
 
+7
+
+916.443.12
+
+Agriculture
+
 5 Le bureau de douane rend le DVCE à la personne assujettie à l’obligation de
 
 déclarer après avoir procédé à la taxation douanière.
@@ -486,18 +499,12 @@ Contrôle du transport et du respect des charges
 
 et le respect des charges au lieu de destination. Les contrôles à l’intérieur du pays
 incombent au vétérinaire cantonal.
-2 Le Service vétérinaire de frontière informe par le biais de Traces l’autorité compétente du lieu de destination :
+2 Le Service vétérinaire de frontière informe par le biais de Traces l’autorité compétente du lieu de destination:
 
 a.
 
 que des animaux sont destinés à être transportés dans un Etat membre de
 l’Union européenne ou une région où prévalent des exigences spéciales;
-
-7
-
-916.443.12
-
-Agriculture
 
 b.
 
@@ -533,6 +540,13 @@ européenne informe l’autorité de contrôle compétente de l’arrivée des a
 n’est pas arrivé dans l’exploitation de destination ou au poste d’inspection frontalier
 dans les délais prescrits ou que des charges n’ont pas été respectées, il en informe
 l’autorité de contrôle compétente. Celle-ci prend les mesures qui s’imposent.
+
+8
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
+
+916.443.12
+
 6 Lorsque les autorités de contrôle reçoivent une notification en provenance d’un
 
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné à la
@@ -557,13 +571,6 @@ pas quitté le territoire suisse ou l’Union européenne dans les délais presc
 informe l’Administration des douanes. Celle-ci mène une enquête. Si l’exportation
 du lot de Suisse ou de l’Union européenne ne peut pas être prouvée, l’OVF en
 informe les Etats membres de l’Union européenne par lesquels le lot aurait dû transiter.
-
-8
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
-916.443.12
-
 4 Lorsque les autorités de contrôle reçoivent une notification en provenance d’un
 
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné à
@@ -612,20 +619,22 @@ h.
 que les animaux ne remplissent pas, pour une autre raison, les conditions
 fixées dans la législation sur les épizooties, la protection des animaux,
 l’élevage et les denrées alimentaires.
+9
+
+916.443.12
+
+Agriculture
 
 2 Dans les cas visés à l’al. 1, le Service vétérinaire de frontière ordonne immédiate-
 
 ment:
-
-14
-
 a.
 
 l’isolement des animaux à titre de mesure préventive;
 
 b.
 
-les mesures prévues dans l’ordonnance du 27 juin 1995 sur les épizooties14
+les mesures prévues dans l’ordonnance du 27 juin 1995 sur les épizooties15
 si les animaux:
 1. sont atteints d’une épizootie,
 2. sont suspectés d’être atteints d’une épizootie,
@@ -637,14 +646,7 @@ c.
 l’hébergement, l’alimentation et l’abreuvement des animaux ainsi que les
 soins à leur prodiguer.
 
-RS 916.401
-
-9
-
-916.443.12
 Art. 23
-
-Agriculture
 
 Séquestre
 
@@ -679,6 +681,10 @@ Confiscation
 
 1 Le Service vétérinaire de frontière confisque:
 
+15
+
+10
+
 a.
 
 les animaux qui, pour des motifs prévus par la législation sur les épizooties,
@@ -697,11 +703,17 @@ d.
 
 les animaux qui ont péri.
 
+RS 916.401
+
+Importation et transit d’animaux par voie aérienne en provenance de pays tiers
+
+916.443.12
+
 2 Après avoir effectué un examen des animaux sur pied, le Service vétérinaire de
 
 frontière peut ordonner l’abattage des animaux conformément aux dispositions de
 l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
-des viandes15.
+des viandes16.
 3 S’il s’agit d’animaux de boucherie déclarés impropres à l’abattage ou d’autres
 
 animaux, le Service vétérinaire de frontière ordonne leur mise à mort.
@@ -713,18 +725,7 @@ frontière surveille l’élimination.
 
 nation au centre collecteur désigné par le canton. La Confédération rembourse les
 frais d’élimination au canton.
-
-15
-
-10
-
-RS 817.190
-
-Importation et transit d’animaux par voie aérienne en provenance de pays tiers
-
 Art. 26
-
-916.443.12
 
 Contrôles supplémentaires au lieu de destination
 
@@ -737,7 +738,7 @@ sont pas respectées, l’OVF décide de la suite de la procédure sur demande d
 3 Les
 
 animaux de boucherie sont régis par les dispositions de l’ordonnance du
-23 novembre 2005 concernant l’abattage des animaux et le contrôle des viandes16.
+23 novembre 2005 concernant l’abattage des animaux et le contrôle des viandes17.
 
 Art. 27
 
@@ -754,7 +755,9 @@ Art. 28
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
 16
+17
 
+RS 817.190
 RS 817.190
 
 11
