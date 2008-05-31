@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "122.1"
 title: "Gesetz über die Niederlassung der Schweizer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68362/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/68364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13335"
 format: "pdf"
 ---
@@ -122,14 +122,9 @@ Daten
 1. Erhebung
 
 Das Einwohneramt kann den Schweizerbürger bei der Anmeldung zur Person befragen.
+... 5
+
 Art. 13
-
-2. Datenschutz
-
-1 Das Einwohneramt kann Daten über Namen, Adresse, Bürgerort, Beruf und Alter einzelner Personen an Private
-bekannt geben, wenn diese ein berechtigtes Interesse glaubhaft machen.
-2 Die systematische Weitergabe von Daten zu Werbe- oder Geschäftszwecken ist unzulässig.
-
 IV.
 
 STRAF- UND SCHLUSSBESTIMMUNGEN
@@ -162,9 +157,9 @@ die Aufsicht und Kontrolle;
 
 die Führung der Register;
 
-5.
+5. 5
 
-die Erhebung von Daten und den Datenschutz;
+die Erhebung von Daten;
 
 6.
 
@@ -199,3 +194,7 @@ NG 122.11
 4
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+5
+
+Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
