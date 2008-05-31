@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50819/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/50822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -238,7 +238,8 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz 6 in Kraft 7 .
-Anhang 1 (Art. 10 und 11)
+Anhang 1
+(Art.10 und 11)
 Aufgabenbereiche und Gliederung der Departemente
 I.
 
@@ -340,12 +341,11 @@ Regionalpolitik
 Fördermassnahmen
 
 –
-
-Statistik
-
 g)
 
 B.
+
+Statistik
 
 Raumentwicklung
 –
@@ -437,7 +437,6 @@ b)
 c)
 
 d)
-B.
 
 Justiz
 –
@@ -472,8 +471,9 @@ Zivilstandswesen
 
 Anwalts- und Notariatswesen
 
-Sicherheit
+B.
 
+Sicherheit
 a)
 
 b)
@@ -741,12 +741,13 @@ b)
 
 Archäologie und Denkmalpflege
 
+C.
+
 c)
 
 Staatsarchiv und Kantonsbibliothek
 
 d)
-C.
 
 Kantonale Museen
 
@@ -869,10 +870,6 @@ Strassenbau und -unterhalt
 
 Projektierung
 
-–
-
-Strassenerhaltung
-
 B.
 
 C.
@@ -882,6 +879,10 @@ D.
 E.
 
 6.
+
+–
+
+Strassenerhaltung
 
 –
 
@@ -1034,7 +1035,7 @@ Gliederung der Departemente und der Standeskanzlei
 
 DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND SOZIALES
 
-Das Departement für Volkswirtschaft und Soziales gliedert sich wie folgt:
+Das Departement für Volkswirtschaft und Soziales gliedert 9 sich wie folgt:
 a)
 
 Departementssekretariat
@@ -1045,27 +1046,27 @@ Grundbuchinspektorat und Handelsregister
 
 c)
 
-Amt für Industrie, Gewerbe und Arbeit
+Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof
 
 d)
 
-Amt für Wirtschaft und Tourismus
+Amt für Landwirtschaft und Geoinformation
 
 e)
 
-Amt für Raumentwicklung
+Amt für Lebensmittelsicherheit und Tiergesundheit
 
 f)
 
-Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof
+Amt für Industrie, Gewerbe und Arbeit
 
 g)
 
-Amt für Lebensmittelsicherheit und Tiergesundheit
+Amt für Wirtschaft und Tourismus
 
 h)
 
-Amt für Landwirtschaft und Geoinformation
+Amt für Raumentwicklung
 
 i)
 
@@ -1080,38 +1081,38 @@ Sozialversicherungsanstalt
 
 DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND GESUNDHEIT
 
-Das Departement für Justiz, Sicherheit und Gesundheit gliedert sich wie folgt:
+Das Departement für Justiz, Sicherheit und Gesundheit gliedert 10 sich wie folgt:
 a)
 
 Departementssekretariat
 
 b)
 
-Staatsanwaltschaft
+Amt für Justizvollzug
 
 c)
 
-Amt für Justizvollzug
+Kantonspolizei
 
 d)
 
-Kantonspolizei
+Amt für Polizeiwesen und Zivilrecht
 
 e)
 
-Amt für Polizeiwesen und Zivilrecht
+Strassenverkehrsamt
 
 f)
 
-Strassenverkehrsamt
+Amt für Militär und Zivilschutz
 
 g)
 
-Amt für Militär und Zivilschutz
+Gesundheitsamt
 
 h)
 
-Gesundheitsamt
+Staatsanwaltschaft
 
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
 a)
@@ -1126,7 +1127,7 @@ Gebäudeversicherungsanstalt
 
 ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 
-Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert sich wie folgt:
+Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert 11 sich wie folgt:
 a)
 
 Departementsdienste (inkl. Stabsstelle für Chancengleichheit von Frau und Mann)
@@ -1137,11 +1138,11 @@ Amt für Volksschule und Sport
 
 c)
 
-Amt für Berufsbildung
+Amt für Höhere Bildung
 
 d)
 
-Amt für Höhere Bildung
+Amt für Berufsbildung
 
 e)
 
@@ -1162,44 +1163,44 @@ Pädagogische Hochschule
 
 c)
 
-Hochschule für Technik und Wirtschaft Chur
+12 Hochschule für Technik und Wirtschaft
 
 4.
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
-Das Departement für Finanzen und Gemeinden gliedert sich wie folgt:
+Das Departement für Finanzen und Gemeinden gliedert 13 sich wie folgt:
 a)
 
 Departementssekretariat
 
 b)
 
-Finanzverwaltung
+Amt für Schätzungswesen
 
 c)
 
-Finanzkontrolle
+Finanzverwaltung
 
 d)
 
-Steuerverwaltung
+Personal- und Organisationsamt
 
 e)
 
-Amt für Informatik
+Steuerverwaltung
 
 f)
 
-Personal- und Organisationsamt
+Amt für Informatik
 
 g)
 
 Amt für Gemeinden
 
-h.
+h)
 
-Amt für Schätzungswesen
+Finanzkontrolle
 
 Dem Departement für Finanzen und Gemeinden ist zugewiesen:
 –
@@ -1210,22 +1211,22 @@ Kantonale Pensionskasse
 
 BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 
-Das Bau-, Verkehrs- und Forstdepartement gliedert sich wie folgt:
+Das Bau-, Verkehrs- und Forstdepartement gliedert 14 sich wie folgt:
 a)
 
 Departementssekretariat
 
 b)
 
-Tiefbauamt
+Hochbauamt
 
 c)
 
-Hochbauamt
+Amt für Energie und Verkehr
 
 d)
 
-9 Amt für Energie und Verkehr
+Tiefbauamt
 
 e)
 
@@ -1255,7 +1256,7 @@ Allgemeine Dienste
 
 c)
 
-Sekretariat der Regierung
+15 Sekretariat Kanzleidirektion
 
 d)
 
@@ -1301,4 +1302,28 @@ Neue Bezeichnung "Energieeffizienz", vgl. RB-Nr. 630 vom 22. Mai 2007
 
 9
 
-Fassung gemäss RB vom 22. Mai 2007; tritt am 1. Januar 2008 in Kraft.
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+10
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+11
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+12
+
+Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+13
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+14
+
+Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+
+15
+
+Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
