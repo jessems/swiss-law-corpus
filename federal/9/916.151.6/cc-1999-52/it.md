@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20070601-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e da fibra nonché di barbabietole1
 916.151.6
 
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 1° giugno 2006)
+del 7 dicembre 1998 (Stato 1° giugno 2008)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -45,6 +45,12 @@ Catalogo delle varietà di piante oleaginose e da fibra
 
 Il catalogo delle varietà di cui all’allegato 4 contiene le varietà di piante oleaginose e
 da fibra le cui sementi possono essere certificate e commercializzate.
+Art. 4a4
+
+Catalogo delle varietà di barbabietole
+
+Il catalogo delle varietà di cui all’allegato 5 contiene le varietà di barbabietole le cui
+sementi possono essere commercializzate.
 
 RU 1999 429
 1
@@ -53,19 +59,15 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 RS 916.151
 3
 Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
+4
+Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 
 1
 
 916.151.6
-Art. 4a4
+Art. 4b5
 
 Agricoltura
-
-Catalogo delle varietà di barbabietole
-
-Il catalogo delle varietà di cui all’allegato 5 contiene le varietà di barbabietole le cui
-sementi possono essere commercializzate.
-Art. 4b5
 
 Responsabili della selezione per la conservazione delle varietà
 
@@ -77,12 +79,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-4
 5
 
 2
 
-Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626).
 Introdotto dal n. I dell’O dell’UFAG del 19 mag. 2004 (RU 2004 2711).
 
 916.151.6
@@ -214,7 +214,7 @@ Picasso
 102
 84
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+Nuovo testo giusta il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 3
 
@@ -234,8 +234,6 @@ per la conservazione delle varietà
 
 4. Frumento/Triticum aestivum L.
 Frumento autunnale:
-AIRA.28
-2007
 Allalin
 2004
 Arbola
@@ -248,6 +246,8 @@ Ataro
 2004
 Boval
 1990
+Cassia
+2007 (finora AIRA.28)
 Camino
 1993
 CH Camedo
@@ -260,30 +260,26 @@ CH Nara
 2007
 Cimetta
 2007
+Clivio
+2007 (finora GARAS.21)
 Delloro
 2007
 Drifter
 2002
-1980
-Eiger2
 Fluela
 2006
 Forel
 2007
 Galaxie
 1991
-GARAS.21
-2007
-1998
-Habicht2
+Laurin
+2006 (finora MAA.48)
 Levis
 1997
 Logia
 2006
 Lona
 1994
-MAA.48
-2006
 Mayen
 2007
 Muretto
@@ -316,8 +312,8 @@ Tamaro
 1992
 Taneda
 1997
-TEP.117
-2007
+Tengri
+2007 (finora TEP.117)
 Terza
 1996
 Tirone
@@ -329,40 +325,36 @@ Wiwa
 Zinal
 2003
 
-4
-
-158
 41
 41
 41
 41
-157
+56 (finora 157)
 41
-41
+56 (finora 158)
 41
 41
 41
 41
 41
+41
+56 (finora 158)
 41
 152
 41
 41
-41
 27
-158
-151
+56 (finora 158)
 41
 41
 41
-158
 41
 41
 41
 41
 121
 41
-157
+56 (finora 157)
 41
 41
 41
@@ -372,23 +364,12 @@ Zinal
 41
 41
 41
-158
+56 (finora 158)
 41
 41
 41
 56
 41
-
-916.151.6
-
-O dell’UFAG sul catalogo delle varietà
-
-Designazione
-delle varietà
-
-Ammissione
-
-Osservazioni
 
 Frumento primaverile:
 Albis
@@ -401,40 +382,55 @@ Carasso
 2005
 Casana
 2006
+
+41
+41
+41
+41
+41
+
+4
+
+916.151.6
+
+O dell’UFAG sul catalogo delle varietà
+
+Designazione
+delle varietà
+
+Ammissione
+
+Osservazioni
+
+CH Campala
+CH Rubli
 Fiorina
-2001
-1987
-Frisal2
-2
-1994
-Golin
 Greina
-1994
 Lona
-1991
 Molera
-1997
 Nadro
-2002
 Pizol
-1997
-Rubli
-2007
 Sella
-2007
 Togano
-2004
 Toronit
+Trovat
+
+2008
+2007 (finora Rubli)
+2001
+1994
+1991
+1997
+2002
+1997
+2007
+2004
 1996
+2008
 
 Responsabile della selezione
 per la conservazione delle varietà
 
-41
-41
-41
-41
-56
 41
 41
 41
@@ -479,7 +475,7 @@ Titan
 41
 41
 41
-157
+56 (finora 157)
 56
 56
 
@@ -555,8 +551,6 @@ Precocità
 Responsabile della
 selezione per la conservazione delle varietà
 
-G.I.
-G.G
 G.G
 G.I.
 G.G
@@ -565,12 +559,10 @@ G.G./G.I.
 G.G
 G.G
 G.G
-G.I.
 G.G
 G.G
 G.I.
 G.G
-G.I.
 G.I.
 G.I.
 G.I.
@@ -584,10 +576,7 @@ G.G
 G.I.
 G.I.
 G.G./G.I.
-G.G
-G.G
 G.I.
-G.G
 G.I.
 G.G
 G.G
@@ -595,15 +584,11 @@ G.G./G.I.
 G.G
 G.G
 G.G
-G.G
-G.I.
 
 N
 N
 N
 N
-N
-N
 S
 N
 N
@@ -627,22 +612,13 @@ N
 N
 N
 N
-N
-N
-N
-N
-N
 S
-N
-N
 N
 N
 N
 N
 N
 
-precoce
-semitardiva
 semiprecoce
 semiprecoce
 semitardiva
@@ -651,11 +627,9 @@ semiprecoce
 semitardiva
 precoce
 tardiva
-precoce
 semitardiva
 semiprecoce
 semitardiva
-precoce
 precoce
 precoce
 precoce
@@ -670,35 +644,24 @@ semitardiva
 semiprecoce
 precoce
 semitardiva
-precoce
 semiprecoce
-semiprecoce
-semitardiva
 precoce
 semitardiva
 semiprecoce
 semitardiva
-precoce
-semiprecoce
 precoce
 semiprecoce
 precoce
 
-163
-83
 83
 83
 132
 
 7. Granturco/Zea mays L.
-Abondance2
-Accu Anjou 2462
 Alibi Anjou 230
-Attribut
+Attribut2
 Banguy
 
-2000
-1999
 1999
 1998
 1996
@@ -706,33 +669,29 @@ Banguy
 Benicia
 Birko
 Cecilia
-Diplomat2
 Eurostar
 Fjord
 Gavott
 Goldenso
-Goldion2
 Goldmeru1
-Goldville
+Goldville2
 Justina
 Kuxxar
 LG 2185
 LG 2222
 LG 2234
 LG 22361
-LG 2265
+LG 22652
 LG 2275
 
 1999
 2001
 2001
 1995
-2002
 2001
 2000
 2002
 2002
-1997
 1997
 2003
 2001
@@ -746,32 +705,24 @@ LG 2275
 
 Maeva
 Magister
-Meribel2
-Monopol2
 Oldham
-Olivin2
-Pernel2
+Pralinia
 PR35P12
 PR39G12
 Romario
 Stuard
-Swissgold
+Swissgold2
 Tassilo
-Turini2
 
 2006
 1993
-2003
-1997
 2002
-1999
-2002
+2008
 2002
 2002
 2001
 2007
 2001
-2000
 2000
 
 *
@@ -787,12 +738,10 @@ G.I.:
 107
 116
 106
-78
 164
 78
 78
 41
-161
 161
 161
 107
@@ -805,17 +754,13 @@ G.I.:
 83
 41
 163
-78
-78
 163
-78
-78
+41
 107
 107
 78
 78
 41
-78
 78
 
 Ammissione, sulla base delle prove d’omologazione, come granturco da granella
@@ -826,7 +771,7 @@ Varietà la cui attitudine alla coltura principale al Nord delle Alpi è stata p
 S:
 Varietà la cui attitudine alla coltura principale al Sud delle Alpi è stata provata
 ritirata; commerciabile fino al 1° giugno 2009
-ritirata; commerciabile fino al 1° giugno 2008
+ritirata; commerciabile fino al 1° giugno 2010
 
 916.151.6
 
@@ -848,12 +793,15 @@ Valbona
 Cornera
 Quantum
 Turelli
+Toretta
 
 2007
 2006
 1998
 2006
+2008
 
+41
 41
 41
 41
@@ -944,30 +892,32 @@ Appell
 2000
 Artis
 2000
-Astérix
+2
 1998
+Astérix
 1
 1935
 Bintje
 Blaue St. Galler 2007
-Désirée1
+1
+Désirée
 1961
-Ditta
 1998
+Ditta2
 Fontane
 2001
 1
-1982
 Granola
+1982
+1
 1991
-Matilda1
-Miriam
+Matilda
+Miriam2
 1998
 Naturella
 2001
-1
 1981
-Nicola
+Nicola1
 1
 Ratte
 1997
@@ -986,22 +936,25 @@ Eba1
 1966
 Erntestolz1
 1981
-Fianna
+2
 1998
+Fianna
 1
-1984
 Hermes
+1984
 Lady Rosetta
 1999
-Marena
+2
 1998
+Marena
+2
 Markies
 1998
-1
+Panda1
 1990
-Panda
-Rosella
+2
 1998
+Rosella
 
 7
 
@@ -1046,7 +999,7 @@ varietà per l’orto familiare 45
 141
 14
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+Nuovo testo giusta il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 916.151.6
 
@@ -1057,13 +1010,14 @@ varietà
 
 Ammissione
 
-Santana
+Santana2
 Saturna1
 
 1998
 1971
 
 1
+2
 
 Osservazioni
 
@@ -1074,6 +1028,7 @@ per la conservazione delle varietà
 3
 
 ritirata; commerciabile fino al 1° giugno 2009
+ritirata; commerciabile fino al 1° giugno 2010
 
 9
 
@@ -1173,6 +1128,10 @@ Rapido
 Reda
 1976
 
+8
+
+10
+
 192
 193
 139
@@ -1181,17 +1140,7 @@ Reda
 199
 162
 
-Varietà semitardive e tardive:
-Aber Top1
-1997
-
-191
-
-8
-
-10
-
-Nuovo testo giusta il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+Nuovo testo giusta il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 916.151.6
 
@@ -1207,26 +1156,34 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+Varietà semitardive e tardive:
+Aber Top1
+1997
+1997
 Accord1
-Baraula1
-Foly
-Greenly
-Intensiv1
-Lidacta1
-Pizza1
-Prato
-
-1997
+1
+Baraula
 1970
+Beluga
+2008
+Foly
 2005
+Greenly
 2005
 1997
+Intensiv1
+1
 1978
+Lidacta
+Pizza1
 1986
+Prato
 1986
 
+191
 116
 193
+162
 116
 116
 195
@@ -1315,16 +1272,19 @@ Festuca rossa/Festuca rubra L.
 Bargaret1
 Barpusta1
 1988
-Echo1
+1
+Echo
 1981
 1994
 Reverent1
-Roland1
+1
+Roland
 1981
 Tamara1
 1998
+1
 1998
-Terhi1
+Terhi
 
 193
 193
@@ -1338,23 +1298,11 @@ Lolium multiflorum Lam.
 Loglio italico:
 Abercomo1
 Alces
-Axis
-Caballo1
-Caribu
-Ellire
 
 1995
 2000
-1990
-1995
-2005
-1985
 
 191
-162
-162
-187
-162
 162
 
 11
@@ -1373,6 +1321,10 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+Axis
+Caballo1
+Caribu
+Ellire
 Fedo1
 Gemini
 Lipurus
@@ -1382,6 +1334,10 @@ Rangifer
 Vicugna
 Zebu
 
+1990
+1995
+2005
+1985
 1981
 2000
 1995
@@ -1391,6 +1347,10 @@ Zebu
 1995
 2000
 
+162
+187
+162
+162
 162
 202
 162
@@ -1402,7 +1362,7 @@ Zebu
 
 Loglio Westerwold:
 Barcomet
-Barspirit
+Barspirit2
 Caramba1
 Clipper1
 Ducado
@@ -1510,28 +1470,16 @@ Acento
 Alligator
 Barmetra
 Calibra
-Elgon1
-Fetione
-Missouri1
-Pandora1
 
 2001
 2001
 2001
 2001
-1996
-2001
-1996
-1996
 
 147
 162
 193
 192
-194
-194
-192
-202
 
 12
 
@@ -1544,12 +1492,20 @@ delle varietà
 
 Ammissione
 
+Elgon1
+Fetione
+Missouri1
+Pandora1
 Pastoral1
 Premium
 Proton
 Twins1
 Vercade
 
+1996
+2001
+1996
+1996
 1996
 2001
 2001
@@ -1561,6 +1517,10 @@ Osservazioni
 Responsabile della selezione
 per la conservazione delle varietà
 
+194
+194
+192
+202
 116
 21
 194
@@ -1592,8 +1552,6 @@ Rusa
 2000
 1990
 Siriol1
-Tapirus
-2000
 Tirna
 2000
 
@@ -1609,7 +1567,6 @@ Tirna
 162
 162
 101
-162
 21
 
 Fleolo/Phleum pratense L.
@@ -1686,39 +1643,40 @@ Bonni1
 1998
 1998
 Frilo1
-1
-Lotar
-1998
-1
-Polom
-1998
 
 206
 136
-183
-207
 
 13
 
 916.151.6
 
+Agricoltura
+
 Designazione
 delle varietà
 
-Agricoltura
-
 Ammissione
+
+Lotar1
+Polom1
+
+1998
+1998
 
 Osservazioni
 
 Responsabile della selezione
 per la conservazione delle varietà
 
+183
+207
+
 Lupino bianco/Lupinus albus L.
 1990
 Alban1
-Lublanc1
 1990
+Lublanc1
 
 208
 189
@@ -1729,11 +1687,11 @@ Alize1
 Cannelle
 2001
 1
-1995
 Capri
-1
-Diane
 1995
+1
+1995
+Diane
 Euver1
 1981
 Filla
@@ -1743,28 +1701,28 @@ Filla
 Franken Neu
 Fraver
 2001
-1995
 Mercedes1
+1995
 OS-88
 2001
+1995
 Pécy1
-1995
 1
-1995
 Pondus
-Resis1
+1995
 1981
+Resis1
 1
 Robot
 1995
 1
-1995
 Sanditi
+1995
 Vanda
 2001
 1
-Vela
 1981
+Vela
 
 193
 116
@@ -1790,8 +1748,8 @@ Perly
 1998
 Sépial1
 1
-Visnovsky
 1998
+Visnovsky
 
 196
 182
@@ -1816,8 +1774,8 @@ Decor
 2000
 1997
 DSP 221
-Eiffel1
 1996
+Eiffel1
 Faust
 2000
 Florette
@@ -1860,18 +1818,6 @@ Profi1
 192
 216
 
-Trifoglio alessandrino/Trifolium alexandrinum L.
-1996
-Axi1
-1996
-Belem1
-Elite II
-2001
-
-217
-218
-219
-
 14
 
 916.151.6
@@ -1885,21 +1831,19 @@ Ammissione
 
 Osservazioni
 
-Responsabile della selezione
-per la conservazione delle varietà
-
+Trifoglio alessandrino/Trifolium alexandrinum L.
+1996
+Axi1
+Belem1
+1996
+Elite II
+2001
+1988
 Kastalia1
 Lito1
+1988
 Miriam1
-
-1988
-1988
 1996
-
-220
-220
-221
-
 Nilodi1
 Pinias1
 Sacromonte1
@@ -1914,6 +1858,16 @@ Winner
 2001
 2001
 
+Responsabile della selezione
+per la conservazione delle varietà
+
+217
+218
+219
+220
+220
+221
+
 per 1 unico sfalcio 198
 220
 198
@@ -1925,11 +1879,14 @@ Trifoglio pratense/Trifolium pratense L.
 Diploide, lunga durata:
 Corvus
 1999
+Dafila
+2008
 Formica
 1993
-1
+Fregata
+2008
 1970
-Leisi
+Leisi1
 Merula
 2004
 Milvus
@@ -1941,6 +1898,8 @@ Pica
 Rüttinova
 1984
 
+162
+162
 162
 162
 225
@@ -1980,18 +1939,18 @@ Mont Calme
 Tetraploide, corta durata:
 1988
 Jubilatka1
-1984
 Kvarta1
+1984
 Maro
 1998
-Rotra1
 1980
-1998
+Rotra1
 Sigord1
+1998
 Tedi
 1998
-Titus1
 1993
+Titus1
 
 227
 183
@@ -2005,35 +1964,11 @@ Trifoglio bianco/Trifolium repens L.
 Varietà a foglie piccole-medie:
 Hebe
 2000
-1987
 Menna1
-1
-Milkanova
-1978
-1
 1987
-Milo
-1
-Sonja
-1983
-SW VK 8602
-2000
-Vysocan
-2000
 
 139
 193
-192
-192
-139
-139
-234
-
-Varietà a foglie grandi:
-Alto
-2000
-
-165
 
 15
 
@@ -2046,25 +1981,51 @@ delle varietà
 
 Ammissione
 
-Apis
-Bombus
-Gigante Lodigiano1
-Merit1
-Regal
-Seminole
-
-2000
-2000
-1970
-1987
-1987
-1995
-
 Osservazioni
 
 Responsabile della selezione
 per la conservazione delle varietà
 
+Milkanova1
+Milo1
+Sonja1
+SW VK 8602
+Vysocan
+
+1978
+1987
+1983
+2000
+2000
+
+192
+192
+139
+139
+234
+
+Varietà a foglie grandi:
+Alto
+2000
+Apis
+2000
+Bombus
+2000
+Fiona
+2008
+1
+Gigante Lodigiano
+1970
+1
+1987
+Merit
+Regal
+1987
+Seminole
+1995
+
+165
+162
 162
 162
 198
@@ -2078,25 +2039,25 @@ Trifoglio persico/Trifolium resupinatum L.
 Archibald1
 Ciro
 2001
-223
-Felix1
+per 1 unico sfalcio 223
 1988
 172
+Felix1
+Gorby1
 1996
 217
-Gorby1
-Lara1
 1996
 per 1 unico sfalcio 221
+Lara1
 Lightning
 2001
 219
+Lupers1
 1980
 189
-Lupers1
-Maral1
 1989
 218
+Maral1
 Favetta/Vicia faba L.
 Alfred1
 Aribo1
@@ -2124,10 +2085,12 @@ Nokonova
 2000
 78
 1
+2
 
 16
 
 ritirata; commerciabile fino al 1° giugno 2009
+ritirata; commerciabile fino al 1° giugno 2010
 
 916.151.6
 
@@ -2144,15 +2107,15 @@ Ammissione
 
 1. Canapa/Cannabis sativa
 Beniko
-Fasamo
+Fasamo2
 Fédora 17
 Fédrina 74
-Félina 34
+Félina 342
 Férimon 12
-Futura 77
-Kompolti
+Futura 772
+Kompolti2
 Lovrin 110
-Uniko-B
+Uniko-B2
 USO 31
 
 1999
@@ -2169,8 +2132,8 @@ USO 31
 
 Designazione delle varietà
 
-Responsabile della selezione
 Tenore in THC
+Responsabile della selezione
 (Δ 9-Tetrahydrocannabinol) per la conservazione delle varietà
 
 < 0,3 %
@@ -2278,7 +2241,7 @@ Splendor
 267
 167
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+Nuovo testo giusta il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 17
 
@@ -2295,10 +2258,13 @@ per la conservazione delle varietà
 
 4. Ravizzone/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
+2
 
 18
 
 2000
+
+ritirata; commerciabile fino al 1° giugno 2010
 
 224
 
@@ -2339,7 +2305,7 @@ Risana
 ritirata; commerciabile fino al 1° giugno 2009
 
 Introdotto dal n. I dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626). Nuovo testo giusta
-il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 19
 
@@ -2455,7 +2421,7 @@ Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
 20
 
 Introdotto dal n. I dell’O dell’UFAG del 19 mag. 2004 (RU 2004 2711). Nuovo testo
-giusta il n. I dell’O dell’UFAG del 22 mag. 2007 (RU 2007 2349).
+giusta il n. I dell’O dell’UFAG dell’8 mag. 2008 (RU 2008 2135).
 
 O dell’UFAG sul catalogo delle varietà
 
@@ -2747,6 +2713,9 @@ Responsabile della selezione per la conservazione delle varietà
 265
 266
 267
+268
+269
+271
 
 Saatzucht M. Herz, DE
 CFIAHPD, CA
@@ -2780,6 +2749,9 @@ Genossenschaft Getreidesammelstelle Hüntwangen, Hüntwangen, CH
 Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
 Saaten-Zentrum Schöndorf, Weimar/Thür., DE
 Monsanto SAS, St. Amand Longpré, FR
+Migros-Genossenschaftsbund, Zürich, CH
+Forschungsinstitut für Biologischen Landbau FiBL, Frick, CH
+Südwestsaat GbR, Rastatt, DE
 
 916.151.6
 
