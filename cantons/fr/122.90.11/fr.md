@@ -1,199 +1,84 @@
 ---
 jurisdiction: "FR"
 number: "122.90.11"
-title: "Beschluss über die Haushaltsführung der Verwaltungseinheiten, die versuchsweise die Führung mit Leistungsauftrag anwenden"
+title: "Verordnung über die leistungsorientierte Führung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23329/fr"
+version: "2008-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.11/versions/8386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5314"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.90.11
-Arrêté
-du 11 juillet 2000
 
-relatif aux règles de gestion financière des unités
-administratives appliquant, à titre expérimental, la gestion
-par mandats de prestations
+Ordonnance relative à la gestion par prestations
 
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 29 et 31 à 37 de la loi du 25 novembre 1994 sur les finances
-de l’Etat ;
-Vu le règlement du 12 mars 1996 d’exécution de la loi sur les finances de
-l’Etat ;
-Vu le décret du 8 février 2000 concernant l’introduction dans
-l’administration cantonale, à titre expérimental, de la gestion par mandats
-de prestations ;
-Considérant :
-L’article 11 de la loi du 25 novembre 1994 sur les finances de l’Etat
-énonce les principes de la comptabilité, à savoir notamment l’annualité,
-l’unité, le produit brut et la spécialité.
-La mise en œuvre de la gestion par mandats de prestations exige certaines
-dérogations à ces règles pour tenir compte des spécificités liées à :
-– la transposition du budget actuel par nature comptable en un budget par
-produits et groupes de produits ;
-– la pluriannualité des crédits par groupes de produits ;
-– l’octroi de crédits portant sur des soldes.
-Ces nouveaux mécanismes nécessitent, pour disposer d’une plus grande
-souplesse de gestion, des dérogations à l’application du principe comptable
-des spécialités qualitative, quantitative et temporelle.
-Le principe de la spécialité veut que les crédits ne soient disponibles que
-pour les buts prévus (qualitative), jusqu’à concurrence des montants
-autorisés (quantitative) et uniquement pour l’année budgétaire en cours
-(temporelle).
+du 20.05.2008 (version entrée en vigueur le 01.06.2008)
 
-1
+Le Conseil d'Etat du canton de Fribourg
 
-Gestion par mandats de prestations, règles de gestion financière – A
+Vu la loi du 13 septembre 2007 modifiant certaines dispositions relatives à la gestion par prestations;
 
-122.90.11
+Considérant:
 
-La gestion par mandats de prestations nécessite des dérogations, à
-certaines conditions, à la spécialité qualitative (transfert d’un produit à un
-autre produit), à la spécialité quantitative (compensation d’un crédit
-supplémentaire d’un produit par un autre) et à la spécialité temporelle
-(possibilité de procéder à un report sur l’exercice suivant d’un solde de
-crédit disponible sur un produit et/ou un groupe de produits).
-Il y a lieu de préciser que le crédit budgétaire est une autorisation donnée
-par le Grand Conseil au Conseil d’Etat. Dans la gestion par mandats de
-prestations, cette autorisation se rapporte au solde des charges et des
-revenus de chaque groupe de produits. La loi sur les finances de l’Etat ne
-prévoit pas la possibilité d’introduire, à l’intérieur du crédit ainsi défini,
-des sous-crédits (au niveau des produits). Il s’ensuit que les notions de
-transfert de crédit, de dépassement de crédit et de report de crédit, au sens
-de la loi sur les finances de l’Etat, ne s’appliquent pas à ces derniers
-montants. Il s’agit, dans ces cas, de transfert de moyens financiers à
-l’intérieur d’un même groupe de produits.
-Dans la phase expérimentale, vu les incertitudes encore existantes en
-matière de définition et de calculation des coûts par produits et groupes de
-produits et les difficultés liées à la budgétisation, il n’est pas possible de
-fixer d’emblée des règles portant sur le traitement des écarts budgets–
-comptes. En effet, la gestion de ces différences fait référence à des notions
-nouvelles, notamment celles qui sont relatives à la détermination des
-causes endogènes et exogènes à l’origine des écarts. Ces dernières doivent
-être préalablement mieux cernées et mieux définies. Aussi le Conseil
-d’Etat édictera-t-il ultérieurement des règles concernant la détermination
-du gain ou de la perte et l’utilisation du bonus ou la résorption du malus.
-Le comité de pilotage NGP a été consulté et a donné son aval dans sa
-séance du 3 juillet 2000.
+Les articles 59 et suivants de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA) et 42d de la loi du 25 novembre 1994 sur les finances de l'Etat (LFE), tels qu'ils ont été modifiés par la loi du 13 septembre 2007, prévoient que le Conseil d'Etat précise certains aspects de la mise en œuvre de la gestion par prestations (conditions préalables devant être remplies par les unités administratives, modalités d'octroi de l'autorisation de recourir à ce mode de gestion, conditions et effets pour une unité administrative de l'attribution d'un crédit pluriannuel).
+
+Il s'avère par ailleurs nécessaire de pérenniser les dispositions de l'arrêté du 11 juillet 2000 relatif aux règles de gestion financière des unités administratives appliquant, à titre expérimental, la gestion par mandats de prestations en les transformant, après quelques ajustements mineurs, en dispositions d'exécution de la LFE. Cet arrêté est arrivé à échéance le 31 décembre 2007.
+
+Conformément à l'article 55a LOCEA, tel qu'il a été introduit par la loi du 13 septembre 2007, des précisions s'imposent encore au sujet du catalogue de prestations (contenu, forme, modalités d'établissement et d'actualisation). Elles feront prochainement l'objet d'une autre ordonnance.
+
 Sur la proposition de la Direction des finances,
 
-Arrête :
-Art. 1
-Champ d’application
-Le présent arrêté s’applique aux unités administratives participant, à titre
-expérimental, à la gestion par mandats de prestations.
-Art. 2
-But
-1 Cet arrêté définit les principes de gestion financière applicables lors de
-l’exécution des budgets par produits et groupes de produits.
-2
+Arrête:
 
-Gestion par mandats de prestations, règles de gestion financière – A
+###### Art. 1 Conditions préalables (art. 59 al. 3 LOCEA[^1])
 
-122.90.11
+<sup>1</sup> Les unités administratives susceptibles d'être gérées par prestations font l'objet d'une évaluation préalable portant notamment sur les aspects suivants:
 
-2
+- a) contenu et niveau d'actualisation du catalogue de prestations de l'unité administrative;
+- b) ressources humaines et compétences techniques disponibles;
+- c) réorganisations éventuelles à apporter au sein de l'unité administrative dans la perspective d'un passage à la gestion par prestations;
+- d) motivation et objectifs de l'unité administrative;
+- e) rapport entre les coûts et les bénéfices attendus du recours à la gestion par prestations;
+- f) calendrier de mise en œuvre envisagé.
 
-Il introduit notamment des dérogations au principe comptable des
-spécialités qualitative, quantitative et temporelle.
+<sup>2</sup> Le rapport d'évaluation est réalisé par l'Administration des finances, en étroite collaboration avec l'unité administrative concernée.
 
-Art. 3
+<sup>3</sup> Il est transmis au Conseil d'Etat avec le préavis de la Direction concernée.
 
-Crédits pluriannuels
+###### Art. 2 Autorisation (art. 59 al. 1 et 3 LOCEA[^2])
 
-1 A l’appui du mandat de prestations, l’unité administrative présente un
+<sup>1</sup> Le Conseil d'Etat autorise, par voie d'ordonnance, l'unité administrative à recourir à la gestion par prestations.
 
-crédit pluriannuel pour chaque groupe de produits. Ce crédit peut être
-actualisé périodiquement.
-2 Le Conseil d’Etat adopte les crédits pluriannuels. Ceux-ci ne lient pas le
-Grand Conseil.
-Art. 4
-Comptabilité financière
-La comptabilité financière, fondée sur le modèle comptable harmonisé
-actuel, sert de référence pour tous les contrôles financiers à opérer,
-notamment par rapport aux dérogations autorisées aux articles 9 et 10.
+<sup>2</sup> Il requiert, au préalable, l'avis de la Commission des finances et de gestion.
 
-Art. 5
-Subsidiarité
-Pour autant que le présent arrêté n’en dispose pas autrement, les
-dispositions de la loi sur les finances de l’Etat et de son règlement
-d’exécution sont applicables.
-Art. 6
-Transfert de crédit entre groupes de produits
-Un transfert de crédit entre groupes de produits n’est pas autorisé.
-Art. 7
+###### Art. 3 Gestion financière
 
-Transfert de moyens financiers à l’intérieur d’un même groupe
-de produits
-A l’intérieur d’un même groupe de produits, les transferts de moyens
-financiers entre produits sont autorisés aux conditions suivantes :
-a) le solde de crédit du groupe de produits concerné ne doit pas être
-péjoré ;
-b) les transferts de moyens financiers sont soumis à l’accord préalable de
-la Direction concernée ;
-c) l’Administration des finances est informée.
-Art. 8
-Délégation de compétences
-Les Directions, dans leur sphère respective d’attributions et dans les
-limites des crédits accordés, peuvent déroger à l’article 7 let. b, en
-accordant des délégations de compétences.
+<sup>1</sup> Les principes de gestion financière applicables aux unités administratives gérées par prestations font l'objet de la section 5a du règlement du 12 mars 1996 d'exécution de la loi sur les finances de l'Etat.
 
-3
+###### Art. 4 Modifications
 
-Gestion par mandats de prestations, règles de gestion financière – A
+<sup>1</sup> Le règlement du 12 mars 1996 d'exécution de la loi sur les finances de l'Etat (RFE) (RSF 610.11) est modifié comme il suit:
 
-122.90.11
+...
 
-Art. 9
-Crédit supplémentaire
-1 Le dépassement de crédit prévisible entraînant une aggravation
-(péjoration) du solde des charges et des revenus d’un groupe de produits
-doit faire l’objet d’une demande de crédit supplémentaire.
-2 Le crédit supplémentaire est destiné à compléter un crédit budgétaire
-d’un groupe de produits. Il est octroyé par le Conseil d’Etat, préalablement
-à l’engagement de la dépense.
-3 Le crédit supplémentaire doit être compensé, en principe, par une
-réduction équivalente du crédit budgétaire alloué à un autre groupe de
-produits.
-4 La couverture financière est en priorité recherchée à l’intérieur des
-groupes de produits de l’unité administrative. Elle est fournie par le secteur
-concerné ou la Direction dont il relève et, accessoirement seulement, par
-une autre Direction.
-5 Les crédits supplémentaires sont soumis périodiquement au Grand
-Conseil avec les autres demandes de crédits supplémentaires.
-Art. 10
-Report de crédit sous forme de provision
-1 Pour un même groupe de produits, si les crédits prévus ne sont pas ou que
-partiellement utilisés à la fin d’un exercice comptable, un report de crédit,
-à comptabiliser sous la forme d’une provision, peut être effectué aux
-conditions suivantes :
-a) le solde du groupe de produits reste dans les limites autorisées par le
-budget ;
-b) le report porte sur une dépense en relation directe avec la réalisation de
-l’objectif initial, sous forme d’acquisitions et/ou de réalisations de
-projets ;
-c) la dépense est supérieure à 5000 francs.
-2 Les règles suivantes sont en outre applicables :
-a) la constitution et la dissolution de provisions sont décidées par le
-Conseil d’Etat, sur le préavis de la Direction des finances ;
-b) la création et la dissolution des provisions sont enregistrées dans la
-comptabilité financière ;
-c) les provisions qui ne peuvent pas être utilisées pour réaliser l’objectif
-prévu ou en cas de modification du mandat de prestations sont
-dissoutes au plus tard à la fin de la période expérimentale, soit au
-31 décembre 2004.
+###### Art. 5 Entrée en vigueur
 
-4
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2008.
 
-Gestion par mandats de prestations, règles de gestion financière – A
+2008_055
 
-122.90.11
+# Tableau des modifications – Par date d'adoption
 
-Art. 11
-1 Cet arrêté entre en vigueur le 1er janvier 2001 et expire le 31 décembre
-2007.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 20.05.2008 | Acte | acte de base | 01.06.2008 | 2008_055 |
 
-5
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 20.05.2008 | 01.06.2008 | 2008_055 |
+
+[^1]: RSF 122.0.1
+[^2]: RSF 122.0.1
