@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/21643/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/21645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -64,13 +64,15 @@ CHAPITRE 2
 Principes de la politique et de la gestion financières
 Art. 3
 Politique financière (art. 3 LFE)
-1 Le degré d’autofinancement est considéré comme suffisant lorsque
+Le degré d’autofinancement est considéré comme suffisant lorsque
 l’excédent de revenus du compte de fonctionnement, avant amortissements
 du patrimoine administratif, couvre au moins 60 % des dépenses nettes
 d’investissements.
 2 Les charges financières de l’Etat consacrées au service de la dette
 (intérêts passifs) ne doivent en principe pas dépasser 10 % des impôts
 cantonaux.
+1
+
 Art. 4
 Légalité (art. 4 LFE)
 1 Les Directions, établissements et services vérifient pour toute dépense
@@ -104,7 +106,7 @@ Comptabilité
 I. Dispositions générales
 Art. 6
 Principes (art. 11 al. 2 LFE)
-La comptabilité est établie selon les principes généraux suivants :
+1 La comptabilité est établie selon les principes généraux suivants :
 a) annualité : le budget et les comptes sont établis pour l’année civile ;
 b) antériorité du vote : le budget doit être adopté avant l’exercice qu’il
 concerne ;
@@ -143,6 +145,9 @@ supplémentaire ;
 m) spécialité temporelle : un crédit budgétaire non utilisé est périmé à la
 fin de l’exercice comptable. La disposition relative au report de crédit
 est réservée.
+2 Les unités administratives gérées par prestations peuvent déroger aux
+principes comptables de spécialités qualitative, quantitative et temporelle
+dans les limites fixées aux articles 24a à 24e.
 Art. 7
 Pièces justificatives
 Chaque opération comptable doit être fondée sur une pièce justificative
@@ -162,12 +167,17 @@ sont portés au débit du compte des investissements. Les investissements
 d’un montant moins élevé sont portés au débit du compte de
 fonctionnement.
 Art. 10
+
 Imputations internes (art. 26 LFE)
+
 1 Les imputations internes ont pour but une meilleure comparaison des
+
 coûts et une facturation plus précise à des tiers.
-2 Les prestations effectuées entre les unités administratives de l’Etat
+Les prestations effectuées entre les unités administratives de l’Etat
 doivent être comptabilisées dans les rubriques relatives aux imputations
 internes (390 et 490).
+
+2
 
 4
 
@@ -183,8 +193,11 @@ assurer une gestion économique de certaines tâches.
 2 L’Administration des finances est informée avant l’introduction d’une
 comptabilité analytique.
 Art. 12
+
 Amortissements (art. 27 LFE)
+
 1 Les biens du patrimoine administratif sont en règle générale amortis sur
+
 leur valeur résiduelle au terme de l’année courante.
 2 Les durées et les taux d’amortissements sont les suivants :
 Genres de biens
@@ -389,8 +402,12 @@ activités étatiques ;
 c) les intérêts passifs.
 2 Ces montants ne peuvent dépasser ceux qui ont été inscrits au dernier
 budget adopté par le Grand Conseil.
-Art. 22a Indicateurs conjoncturels (art. 40b al. 4 LFE)
+Art. 22a
+
+Indicateurs conjoncturels (art. 40b al. 4 LFE)
+
 1 Lors de la fixation de ses objectifs budgétaires, le Conseil d’Etat prend en
+
 considération l’évolution de la situation conjoncturelle et de l’emploi ainsi
 que celle des revenus fiscaux, en se référant aux dernières données
 disponibles.
@@ -402,6 +419,7 @@ canton.
 4 Il prend aussi en considération l’estimation des revenus fiscaux du
 Service cantonal des contributions et la statistique des salaires de la Caisse
 cantonale de compensation AVS.
+
 Art. 22b Dérogations à la règle de l’équilibre (art. 40b al. 4 LFE)
 Il peut être dérogé à la règle de l’équilibre du budget lorsqu’au moins une
 des conditions suivantes est remplie :
@@ -441,15 +459,17 @@ Art. 24
 Compte administratif (art. 42 al. 4 LFE)
 Des dépenses et des recettes de l’année en cours peuvent être
 comptabilisées dans le compte de l’année écoulée jusqu’au 20 janvier.
-CHAPITRE 6
-Compétences financières (voir annexe)
-I. Engagement des dépenses
-Art. 25
-Définition
-1 L’engagement d’une dépense est la décision écrite par laquelle l’autorité
-compétente se lie à l’égard d’un tiers.
-2 L’engagement ne peut être pris que dans les limites des crédits
-budgétaires ou des crédits d’engagement.
+CHAPITRE 5a
+Unités administratives gérées par prestations
+Art. 24a Crédits pluriannuels par groupe de prestations
+1 Le Conseil d’Etat peut, dans le cadre du plan financier, octroyer aux
+unités administratives gérées par prestations des crédits portant sur
+plusieurs années.
+2 Les crédits pluriannuels octroyés par le Conseil d’Etat ne lient pas le
+Grand Conseil. Celui-ci se prononce sur les budgets annuels soumis par
+l’unité administrative.
+3 L’unité administrative établit ses budgets annuels en respectant le cadre
+posé par les crédits pluriannuels.
 
 10
 
@@ -457,9 +477,89 @@ Finances de l'Etat – R
 
 610.11
 
+Art. 24b Crédit supplémentaire
+1 Le dépassement de crédit prévisible entraînant une péjoration du solde
+des charges et revenus de l’unité administrative doit faire l’objet d’une
+demande de crédit supplémentaire.
+2 La couverture financière du crédit supplémentaire est fournie par la
+Direction dont relève l’unité administrative et, subsidiairement seulement,
+par une autre Direction.
+Art. 24c
+
+Report de crédit
+
+1 Si les crédits prévus pour un même groupe de prestations ne sont pas ou
+
+que partiellement utilisés à la fin d’un exercice comptable, un report de
+crédit, à comptabiliser sous la forme d’une provision, peut être effectué
+aux conditions suivantes :
+a) le solde du groupe de prestations reste dans les limites autorisées par le
+budget, et l’unité n’est pas au bénéfice d’un crédit supplémentaire ;
+b) le report porte sur une charge en relation directe avec la réalisation de
+l’objectif initial, sous forme d’acquisitions et/ou de réalisations de
+projets ;
+c) la charge est supérieure à 5000 francs.
+2 Les règles suivantes sont en outre applicables :
+a) la constitution et la dissolution des provisions sont soumises
+préalablement à l’Administration des finances par les Directions
+concernées. Le Conseil d’Etat tranche les différends ;
+b) la création et la dissolution des provisions sont enregistrées dans la
+comptabilité financière ;
+c) les provisions qui n’ont pas été utilisées pour réaliser l’objectif prévu
+sont dissoutes au plus tard trois ans après leur création.
+Art. 24d Transfert de crédit
+1 Les transferts de moyens financiers entre prestations à l’intérieur d’un
+même groupe de prestations sont autorisés aux conditions suivantes :
+a) le solde des charges et revenus du groupe de prestations concerné ne
+doit pas être péjoré par rapport au budget ;
+b) la Direction concernée donne son accord ;
+c) l’Administration des finances est informée.
+
+11
+
+Finances de l'Etat – R
+
+610.11
+
+2 Les Directions peuvent déléguer la compétence prévue à l’alinéa 1 let. b
+
+aux unités administratives gérées par prestations qui leur sont
+subordonnées.
+3 Un transfert de crédit entre groupes de prestations n’est pas autorisé.
+Art. 24e
+
+Amortissements analytiques
+
+1 Les unités administratives gérées par prestations peuvent procéder à des
+
+amortissements analytiques pour des acquisitions de biens dont le coût se
+situe entre 20 000 et 250 000 francs et dont la durée d’usage est supérieure
+à une année.
+2 L’amortissement est constant et il est déterminé en fonction de la durée
+d’usage du bien.
+3 L’Administration des finances peut autoriser l’amortissement analytique
+de certaines prestations de service importantes et durables.
+CHAPITRE 6
+Compétences financières (voir annexe)
+I. Engagement des dépenses
+Art. 25
+
+Définition
+
+1 L’engagement d’une dépense est la décision écrite par laquelle l’autorité
+
+compétente se lie à l’égard d’un tiers.
+L’engagement ne peut être pris que dans les limites des crédits
+budgétaires ou des crédits d’engagement.
+
+2
+
 Art. 26
+
 Critères de calcul
+
 1 La compétence d’engagement des dépenses est déterminée par le montant
+
 global de la dépense se rapportant à un seul objet.
 2 Le fractionnement des coûts d’un même objet, pour se maintenir dans les
 limites de compétences, est prohibé.
@@ -469,8 +569,17 @@ Compétences
 a) En général (art. 44 al. 2 let. i LFE)
 1 Le Conseil d’Etat engage toute dépense qui n’est pas expressément de la
 compétence d’une autre autorité.
+
+12
+
+Finances de l'Etat – R
+
+610.11
+
 2 Les dispositions réglementaires relatives à la procédure d’adjudications et
+
 d’attributions de mandats sont réservées.
+
 Art. 28
 b) Charges de fonctionnement (art. 44 al. 3 et 45 al. 3 LFE)
 1 Les Directions sont compétentes pour engager les charges de
@@ -496,13 +605,6 @@ Le Conseil d’Etat et les Directions, dans leur sphère respective
 d’attributions et dans le cadre des crédits budgétaires ayant une base légale
 formelle, peuvent modifier les limites de compétences prévues aux articles
 28 et 29.
-
-11
-
-Finances de l'Etat – R
-
-610.11
-
 Art. 31
 b) Conditions
 1 La subdélégation doit se faire par écrit.
@@ -514,7 +616,15 @@ Art. 32
 Retrait des compétences
 1 Le Conseil d’Etat peut en tout temps retirer, totalement ou partiellement,
 les compétences financières prévues aux articles 28 et 29.
+
+13
+
+Finances de l'Etat – R
+
+610.11
+
 2 Une Direction peut en tout temps retirer, totalement ou partiellement, les
+
 compétences financières qu’elle a déléguées à un service ou à un
 établissement.
 3 La décision de retrait est portée à la connaissance de l’Administration des
@@ -539,13 +649,6 @@ ordres de paiement.
 3 En cas d’empêchement, le suppléant du conseiller d’Etat-Directeur ou, en
 son absence, un autre conseiller d’Etat-Directeur ou le suppléant désigné
 par le directeur d’établissement est autorisé à signer.
-
-12
-
-Finances de l'Etat – R
-
-610.11
-
 Art. 35
 Services
 1 Le chef de service et son suppléant, ou une autre personne désignée par le
@@ -558,6 +661,13 @@ remplaçant désigné par le conseiller d’Etat-Directeur est autorisé à sign
 Art. 36
 Bordereaux de recettes
 Les articles 33 à 35 s’appliquent à la signature des bordereaux de recettes.
+
+14
+
+Finances de l'Etat – R
+
+610.11
+
 Art. 37
 Spécimen de signatures
 Chaque autorité compétente en matière financière remet un spécimen des
@@ -584,13 +694,6 @@ Les projets de lois, de décrets, d’ordonnances ainsi que d’arrêtés, de
 contrats ou de conventions avec incidences financières doivent être soumis
 à l’Administration des finances au moins dix jours avant la date limite
 d’inscription à l’ordre du jour du Conseil d’Etat.
-
-13
-
-Finances de l'Etat – R
-
-610.11
-
 Art. 41
 d) Service des paiements (let. f)
 L’Administration des finances assure le service des paiements de l’Etat.
@@ -602,6 +705,13 @@ e) Liquidités (let. g)
 comptes de chèques postaux et des comptes bancaires des établissements et
 services.
 2 Les fonds disponibles doivent lui être versés sans délai.
+
+15
+
+Finances de l'Etat – R
+
+610.11
+
 Art. 43
 f) Blocage de paiements (let. g)
 Lorsque la situation de trésorerie l’exige, la Direction des finances peut
@@ -632,15 +742,12 @@ comptable doivent, en principe, être assumées par des personnes
 différentes.
 2 Celui qui donne l’ordre de paiement ne peut assumer les fonctions de
 caissier ou de comptable.
-14
-
-Finances de l'Etat – R
-
-610.11
-
 Art. 48
+
 d) Contrôle (let. c)
+
 1 Les établissements et services tiennent un contrôle de leurs engagements
+
 financiers au moyen des documents de base, soit notamment des contrats,
 commandes, adjudications et promesses de subvention.
 2 Ils veillent au respect des crédits budgétaires octroyés.
@@ -648,6 +755,12 @@ commandes, adjudications et promesses de subvention.
 notamment sur :
 a) le solde du crédit ;
 b) l’état des dépenses engagées et leurs échéances probables ;
+16
+
+Finances de l'Etat – R
+
+610.11
+
 c) le volume total des paiements effectués.
 CHAPITRE 7
 Contrôle des finances
@@ -664,8 +777,11 @@ finances.
 2 Les modalités de cette transmission d’informations sont réglées avec
 l’Inspection des finances.
 Art. 51
+
 Rapports de contrôle (art. 53 LFE)
+
 1 Les rapports de l’Inspection des finances sont adressés à la Commission
+
 des finances et de gestion, au Conseil d’Etat, à la Direction concernée, à la
 Direction des finances, à l’Administration des finances et, à moins qu’il
 n’en résulte des risques pour la suite d’une enquête, au responsable du
@@ -674,19 +790,19 @@ rapports sont également adressés au conseiller d’Etat-Directeur suppléant.
 2 Le rapport de contrôle est signé par l’inspecteur qui a effectué la révision.
 Il est visé par le chef de l’Inspection des finances, qui certifie ainsi en
 avoir pris connaissance et en approuver la teneur.
-
-15
-
-Finances de l'Etat – R
-
-610.11
-
 Art. 52
 Découverte d’irrégularités (art. 55 LFE)
 Les mesures conservatoires peuvent consister en un blocage des paiements,
 une suppression du droit à la signature, une mise en sécurité de données et
 de documents comptables, une confiscation de clefs, voire une suspension
 provisoire d’activité.
+
+17
+
+Finances de l'Etat – R
+
+610.11
+
 CHAPITRE 8
 Dispositions transitoires et finales
 Art. 53
@@ -718,16 +834,16 @@ Entrée en vigueur
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
 
-16
+Annexe
+Compétences financières du Conseil d’Etat, des Directions,
+établissements et services en matière d’engagement des dépenses et de
+signatures, selon le règlement LFE
+18
 
 610.11
 
 Finances de l'Etat – R
 
-Annexe
-Compétences financières du Conseil d’Etat, des Directions,
-établissements et services en matière d’engagement des dépenses et de
-signatures, selon le règlement LFE
 Organes
 
 Nature des dépenses
@@ -749,6 +865,38 @@ de fonctionnement
 
 >100 000
 
+Directions Dépenses compte
+d’investissements
+Charges compte
+de fonctionnement
+(y.c. subventions)
+suivantes :
+• nouvelles au
+sens art. 23 LFE
+• ou classe 31
+« Biens, services
+et marchandises »
+Etablisse- Dépenses compte
+ments
+d’investissements
+Charges compte
+de fonctionnement
+(y.c. subventions)
+
+Services
+
+Dépenses compte
+d’investissements
+Charges compte
+de fonctionnement
+(y.c. subventions)
+• charges
+nouvelles
+• charges classe
+31 « Biens,
+services et
+marchandises »
+
 CE : pas de
 compétences en
 pas d’engagement matière de
@@ -756,71 +904,52 @@ de dépenses (art. signature des
 27 et art. 29)
 ordres de
 paiement
-Directions Dépenses compte 50 001 à 100 000 Conseiller d’EtatDirecteur : ordre
-d’investissements
+50 001 à 100 000 Conseiller d’EtatDirecteur : ordre
 > 50 000
 de paiement des
-Charges compte
-de fonctionnement (art. 28 al. 1 et art. services de plus de
+(art. 28 al. 1 et art. services de plus de
+29)
 50 000 francs
-(y.c. subventions) 29)
 signé
-suivantes :
 préalablement par
-• nouvelles au
 le chef de service
-sens art. 23 LFE
 ou son suppléant
-• ou classe 31
 (art. 34 al. 1)
-« Biens, services
-et marchandises »
-Etablisse- Dépenses compte 50 001 à 100 000 Directeur
+50 001 à 100 000
+
+Directeur
 d’établissement et
-ments
-d’investissements
-son suppléant :
-Charges compte
 selon limites
+son suppléant :
+fixées par la
 tous les ordres de
-de fonctionnement fixées par la
+Direction
 paiement (art. 34
-(y.c. subventions) Direction
 (art. 28 al. 3 et art. al. 2)
 29)
-Chef de service et
-Services
-Dépenses compte 50 000 et moins
-suppléant ou une
-d’investissements
-autre personne :
-pas de limites
-Charges compte
-ordre de paiement
-de fonctionnement
-de 50 000 francs
-(y.c. subventions)
-et moins
 50 000 et moins
-• charges
+
+Chef de service et
+suppléant ou une
+pas de limites
+autre personne :
+ordre de paiement
+de 50 000 francs
+50 000 et moins
+et moins
 (art. 28 al. 2 et art. Chef de service ou
-nouvelles
+29)
 suppléant
 avec
-• charges classe 29)
-conseiller d’Etat31 « Biens,
-17
-
-Finances de l'Etat – R
-
-services et
-marchandises »
-
-610.11
-Directeur : ordre
+conseiller d’EtatDirecteur : ordre
 de paiement de
 plus de 50 000
 francs
 (art. 35 al. 1 et 2)
+19
 
-18
+Finances de l'Etat – R
+
+610.11
+
+20
