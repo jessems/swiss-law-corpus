@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.32"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106935/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/106943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20290"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt a
 1)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.32
 §3
@@ -135,7 +135,7 @@ Fassung vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt am 18. Dez. 1
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.32
 c) Angabe des belasteten Grundstücks;
@@ -218,7 +218,7 @@ Heute aufgehoben.
 1)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.32
 3
@@ -317,7 +317,7 @@ Bereinigungsheft entsprechend vorgemerkt.
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.32
 2
@@ -368,8 +368,9 @@ Fassung gemäss RRB vom 1. Dezember 1951 (GS 16, 563), vom Bundesrat genehmigt a
 215.32
 dem Hypothekenbuch oder Servitutenprotokoll übernommenes Recht bestreitet, dieser Eigentümer als Kläger aufzutreten hat.
 2
-Handelt es sich um eine infolge Anmeldung in das Bereinigungsheft
-aufgenommene Ansprache, oder weicht eine Anmeldung von einer Eintragung im Hypothekenbuch oder Servitutenprotokoll ab, so hat der Anmeldende als Kläger aufzutreten.
+Handelt es sich um eine infolge Anmeldung in das Bereinigungsheft aufgenommene Ansprache, oder weicht eine Anmeldung von einer Eintragung
+im Hypothekenbuch oder Servitutenprotokoll ab, so hat der Anmeldende als
+Kläger aufzutreten.
 3
 Bei der Festsetzung des Gesamtwertes einer Grundlast hat der Berechtigte als Kläger aufzutreten.
 4
@@ -403,7 +404,7 @@ Aufgehoben durch Änderung vom 4. Juli 2006 (GS 28, 809).
 1)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.32
 § 29
@@ -428,8 +429,8 @@ Als «alte Nummer» wird die Nummer des Bereinigungsheftes eingetragen.
 1
 
 § 31
-Der Regierungsrat setzt das eidgenössische Grundbuch nach Erledigung
-dieser Arbeiten gestützt auf einen Bericht des Bereinigungsbeamten in Kraft.
+Die Direktion des Innern setzt das eidgenössische Grundbuch nach Erledigung dieser Arbeiten gestützt auf einen Bericht des Bereinigungsbeamten
+in Kraft.2)
 2
 Der Beschluss ist im Amtsblatt zu veröffentlichen und dem eidgenössischen Justiz- und Polizeidepartement mitzuteilen.
 1
@@ -439,14 +440,15 @@ Die Bereinigungshefte sind samt den zugehörigen Akten einzubinden
 und sorgfältig aufzubewahren.
 2
 Die nach Anlage des Grundbuches eingehenden Belege werden gemäss
-Art. 29 der eidgenössischen Grundbuchverordnung2) chronologisch geordnet.
+Art. 29 der eidgenössischen Grundbuchverordnung1) chronologisch geordnet.
 1
 
 1)
 2)
 
 SR 221.432.1
-V vom 22. Febr. 1910 betr. das Grundbuch (SR 211.432.1).
+Fassung gemäss Änderung DelV (Ziffer II) vom 27. Mai 2008 (GS 29, 749); vom Bund genehmigt am
+5. Sept. 2008; in Kraft am 1. Juni 2008.
 
 10
 
@@ -504,4 +506,4 @@ Vom Bundesrat genehmigt am 22. Aug. 1940 (GS 14, 184).
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
