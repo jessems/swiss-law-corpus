@@ -4,8 +4,8 @@ sr: "173.320.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/489"
 title: "Regolamento del 6 agosto 2007 concernente l'organo di conciliazione del Tribunale amministrativo federale"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20070101-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ del Tribunale amministrativo federale
 
 173.320.11
 
-del 6 agosto 2007 (Stato 1° gennaio 2007)
+del 6 agosto 2007 (Stato 1° giugno 2008)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
 sul Tribunale amministrativo federale;
-visti gli articoli 1 lettera a e 9 capoverso 5 del regolamento dell’11 dicembre 20062 del
-Tribunale amministrativo federale,
+visti gli articoli 1 lettera a e 16 capoverso 5 del regolamento del 17 aprile 20082
+del Tribunale amministrativo federale,3
 decreta:
 Art. 1
 
@@ -60,12 +60,14 @@ Apertura della procedura
 
 forma scritta a un membro dell’organo di conciliazione. Nella richiesta devono essere
 indicati i giudici coinvolti e la natura della controversia.
-
 RU 2007 3775
 1
 RS 173.32
 2
 RS 173.320.1
+3
+Nuovo testo giusta l’art. 38 cpv. 2 del Reg. del 17 apr. 2008 del Tribunale amministrativo
+federale, in vigore dal 1° giu. 2008 (RS 173.320.1).
 
 1
 
@@ -102,7 +104,7 @@ Art. 7
 Rifiuto di partecipare alla procedura
 
 I giudici coinvolti nella controversia possono rifiutare di partecipare alla procedura
-senza indicarne i motivi. L’organo di conciliazione decide se indire un'udienza
+senza indicarne i motivi. L’organo di conciliazione decide se indire un’udienza
 nonostante l’assenza di singole persone coinvolte nella controversia.
 Art. 8
 
@@ -132,7 +134,7 @@ forma adeguata, in merito al risultato della procedura di conciliazione.
 
 2
 
-Organo di conciliazione del Tribunale amministrativo federale
+Organo di conciliazione del TFA
 
 Art. 10
 
