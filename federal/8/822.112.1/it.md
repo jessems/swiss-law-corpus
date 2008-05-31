@@ -4,8 +4,8 @@ sr: "822.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/380"
 title: "Ordinanza del DEFR del 16 giugno 2006 per la designazione di stazioni e aeroporti secondo l'articolo 26<i>a</i> capoverso 2 dell'ordinanza 2 concernente la legge sul lavoro"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/380/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-380-20060701-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/380/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-380-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 per la designazione di stazioni e aeroporti
 secondo l’articolo 26a capoverso 2 dell’ordinanza 2
 concernente la legge sul lavoro
-del 16 giugno 2006 (Stato 27 giugno 2006)
+del 16 giugno 2006 (Stato 1° giugno 2008)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 26a capoverso 2 dell’ordinanza 2 del 10 maggio 20001
@@ -24,14 +24,14 @@ Art. 1
 
 Stazioni e aeroporti
 
-1 In ragione del forte traffico viaggiatori, sono considerate centri di trasporto pubbli-
+1 In ragione del forte traffico viaggiatori, sono considerate centri di trasporto pub-
 
-co ai sensi dell’articolo 27 capoverso 1ter della legge del 13 marzo 19642 sul lavoro
-le stazioni seguenti:
-Aarau, Baden, Basilea FFS, Berna, Bellinzona, Bienne, Briga, Coira, Frauenfeld,
+blico ai sensi dell’articolo 27 capoverso 1ter della legge del 13 marzo 19642 sul
+lavoro le stazioni seguenti:
+Aarau, Baden, Basilea FFS, Bellinzona, Berna, Bienne, Briga, Coira, Frauenfeld,
 Friburgo, Ginevra, Ginevra Aeroporto, Losanna, Lucerna, Lugano, Neuchâtel,
-Olten, San Gallo, Sciaffusa, Soletta, Thun, Uster, Wil, Winterthur, Zugo, Zurigo
-Aeroporto, Zurigo Oerlikon, Zurigo Stadelhofen, Zurigo Stazione centrale.
+Olten, San Gallo, Sciaffusa, Soletta, Thun, Uster, Visp, Wil, Winterthur, Zugo,
+Zurigo Aeroporto, Zurigo Enge, Zurigo Oerlikon, Zurigo Stadelhofen, Zurigo Stazione centrale.3
 2 Sono considerati aeroporti:
 
 Berna Belp, Ginevra Cointrin, Lugano Agno, Sion, San Gallo Altenrhein, Zurigo
@@ -44,6 +44,8 @@ RU 2006 2485
 RS 822.112
 2
 RS 822.11
+3
+Nuovo testo giusta il n. I dell’O del DFE del 7 mag. 2008 (RU 2008 2133).
 
 1
 
