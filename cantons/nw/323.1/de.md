@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Verordnung über das Staatsarchiv"
 lang: "de"
-version: "1998-02-01"
-source: "https://www.lexfind.ch/tolv/65892/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/65894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "pdf"
 ---
@@ -22,17 +22,16 @@ ALLGEMEINE BESTIMMUNGEN
 
 Zweck
 
-1 Das Staatsarchiv dient der endgültigen Aufbewahrung der Archivalien der Landsgemeinde, der kantonalen
-Behörden und Kommissionen sowie der kantonalen Amtsstellen, soweit die Archivalien für eine dauerhafte
-dokumentarische Überlieferung von Bedeutung sind.
+1 Das Staatsarchiv dient der endgültigen Aufbewahrung der Archivalien der Landsgemeinde, der kantonalen Behörden
+und Kommissionen sowie der kantonalen Amtsstellen, soweit die Archivalien für eine dauerhafte dokumentarische
+Überlieferung von Bedeutung sind.
 2 Das Staatsarchiv hat die Benützung seiner Bestände durch kantonale Behörden und Amtsstellen zu gewährleisten
 und daneben auch nach Möglichkeit den Forschungsbedürfnissen der Geschichtswissenschaft sowie berechtigten
 Ansprüchen der Öffentlichkeit zu genügen.
-3
+3 Das Staatsarchiv hat die Kantons- und Ortsgeschichte zu pflegen.
 
 § 2
 
-Das Staatsarchiv hat die Kantons- und Ortsgeschichte zu pflegen.
 Sitz
 
 Das Staatsarchiv hat seinen Sitz in Stans.
@@ -44,50 +43,35 @@ ORGANISATION
 
 Regierungsrat
 
-1
-
-Das Staatsarchiv steht unter der Oberaufsicht des Regierungsrates.
-
+1 Das Staatsarchiv steht unter der Oberaufsicht des Regierungsrates.
 2 Dieser erlässt auf Antrag der Archivkommission ein Reglement über die Gliederung und Erschliessung des
 Staatsarchives.
-3
+3 Dem Regierungsrat obliegen im Rahmen seiner Kompetenzen die Entscheide gemäss § 6 Abs. 2 Ziff. 10.
 
 § 4
 
-Dem Regierungsrat obliegen im Rahmen seiner Kompetenzen die Entscheide gemäss § 6 Abs. 2 Ziff. 10.
 Departement
 
 1 Das zuständige Departement übt die unmittelbare Aufsicht über das Staatsarchiv aus, zu welchem Zweck ihm die
 Archivkommission zur Verfügung steht.
-2
+2 Es ist für alle Entscheide und Anordnungen zuständig, die nicht ausdrücklich einer andern Instanz übertragen sind.
 
 § 5
 
-Es ist für alle Entscheide und Anordnungen zuständig, die nicht ausdrücklich einer andern Instanz übertragen sind.
 Archivkommission
 1. Bestand
 
 1 Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine aus drei Mitgliedern bestehende
 Archivkommission; der Vorsteher des zuständigen Departements gehört ihr von Amtes wegen als Präsident an.
-2
-
-Der Staatsarchivar ist in der Regel zu den Sitzungen einzuladen; er hat beratende Stimme.
-
-3
-
-Das Sekretariat wird durch die Kanzlei des zuständigen Departements besorgt.
+2 Der Staatsarchivar ist in der Regel zu den Sitzungen einzuladen; er hat beratende Stimme.
+3 Das Sekretariat wird durch die Kanzlei des zuständigen Departements besorgt.
 
 § 6
 
 2. Aufgaben
 
-1
-
-Die Archivkommission überwacht den gesamten Archivbetrieb.
-
-2
-
-Sie hat insbesondere folgende Aufgaben:
+1 Die Archivkommission überwacht den gesamten Archivbetrieb.
+2 Sie hat insbesondere folgende Aufgaben:
 
 1.
 
@@ -129,10 +113,6 @@ Begutachtung zuhanden des zuständigen Departements:
 
 11.
 
-3
-
-§ 7
-
 a)
 
 des Jahresberichtes des Staatsarchivars;
@@ -173,8 +153,12 @@ der Drucklegung der vom Staatsarchiv vorgeschlagenen wissenschaftlichen Publikat
 
 Stellungnahme zu weiteren Fragen betreffend das Staatsarchiv oder das Archivwesen, die ihr vom Staatsarchivar,
 dem zuständigen Departement oder dem Regierungsrat vorgelegt werden.
-Der Regierungsrat kann der Archivkommission weitere Aufgaben übertragen.
-Staatsarchivarin, Staatsarchivar 2
+
+3 Der Regierungsrat kann der Archivkommission weitere Aufgaben übertragen.
+
+§ 7
+
+Staatsarchivarin, Staatsarchivar 4
 1. Wahl
 
 Der Regierungsrat wählt die Staatsarchivarin beziehungsweise den Staatsarchivar.
@@ -184,9 +168,7 @@ Der Regierungsrat wählt die Staatsarchivarin beziehungsweise den Staatsarchivar
 
 1 Dem Staatsarchivar obliegt im Rahmen der Gesetzgebung die wissenschaftliche und administrative Leitung des
 Staatsarchives.
-2
-
-Er hat insbesondere folgende Aufgaben:
+2 Er hat insbesondere folgende Aufgaben:
 
 1.
 
@@ -237,12 +219,10 @@ Aufnahme des in auswärtigen Archiven liegenden, den Kanton inte-ressierenden Ma
 Abschriften, Fotographien und Fotokopien;
 
 12.
+13. 3
 
 Vervollständigung des Nidwaldner Stammbuches bis zum Jahre 1930;
-
-13.
-
-... 3 ;
+...
 
 14.
 
@@ -260,11 +240,10 @@ Vorbereitung von Massnahmen zur Sicherung der Bestände und Sammlungen im Katast
 
 Vertretung des Staatsarchives nach aussen.
 
-3
+3 Das zuständige Departement kann dem Staatsarchivar weitere Aufgaben übertragen.
 
 § 9
 
-Das zuständige Departement kann dem Staatsarchivar weitere Aufgaben übertragen.
 Rechtsmittel
 
 Verfügungen des Staatsarchivs betreffend Ausschluss von der Archivbenützung sowie Festsetzung von Gebühren
@@ -279,28 +258,23 @@ Obliegenheiten des Staatsarchives
 
 1 Das Staatsarchiv verwaltet die ihm übergebenen Akten der kantonalen Behörden und Amtsstellen und stellt sie im
 Bedarfsfalle diesen Instanzen zur Verfügung.
-2 Aufgrund seiner Bestände und im Rahmen seiner personellen Möglichkeiten erteilt das Staatsarchiv auch
-Auskünfte, erstattet Gutachten und erstellt Dokumentationen.
+2 Aufgrund seiner Bestände und im Rahmen seiner personellen Möglichkeiten erteilt das Staatsarchiv auch Auskünfte,
+erstattet Gutachten und erstellt Dokumentationen.
 
 § 11
 
 Aktenablieferung
 1. Grundsatz
 
-1 Die kantonalen Behörden und Kommissionen sowie Amtsstellen haben ihre Akten periodisch, in der Regel
-frühestens nach fünf Jahren und spätestens nach fünfzehn Jahren dem Staatsarchiv abzuliefern, soweit die Akten von
-langfristiger oder dauernder Bedeutung sind und von den betreffenden Instanzen nicht mehr häufig benötigt werden.
+1 Die kantonalen Behörden und Kommissionen sowie Amtsstellen haben ihre Akten periodisch, in der Regel frühestens
+nach fünf Jahren und spätestens nach fünfzehn Jahren dem Staatsarchiv abzuliefern, soweit die Akten von langfristiger
+oder dauernder Bedeutung sind und von den betreffenden Instanzen nicht mehr häufig benötigt werden.
 2 Als Akten gelten auch Protokolle und andere Amtsbücher, Rechnungen, Pläne, Karteien, Filme, Tonbänder und
 sonstige Informationsträger.
 
 § 12
 
-2. Sperrfrist für die Einsichtnahme durch Dritte
-
-1 Die von den Behörden, Kommissionen und Amtsstellen dem Staatsarchiv übergebenen Akten sind vom Zeitpunkt
-ihrer Anlage an gerechnet während 35 Jahren für private Benützer nicht zugänglich.
-2 Ausnahmebewilligungen werden durch das zuständige Departement erteilt, das für bestimmte Aktentypen auch
-eine längere Sperrfrist festsetzen kann.
+... 6
 
 § 13
 
@@ -309,9 +283,9 @@ eine längere Sperrfrist festsetzen kann.
 1 Die ablieferungspflichtigen Instanzen legen im Einvernehmen mit dem Staatsarchiv Listen über die bei ihnen
 auflaufenden Akten an; darin wird bestimmt, welche Aktentypen das Staatsarchiv vollständig, in Auswahl oder überhaupt
 nicht übernehmen soll.
-2 Für den Fall einer vollständigen oder teilweisen Übernahme ist weiter anzugeben, wie die Akten angelegt und
-welche Erschliessungsmittel dazu vorhanden sind und in welchen zeitlichen Abständen die Abgabe an das Staatsarchiv
-zu erfolgen hat; die abliefernde Stelle kann über die Mindestdauer der Aufbewahrung abgelieferter Akten bestimmen.
+2 Für den Fall einer vollständigen oder teilweisen Übernahme ist weiter anzugeben, wie die Akten angelegt und welche
+Erschliessungsmittel dazu vorhanden sind und in welchen zeitlichen Abständen die Abgabe an das Staatsarchiv zu
+erfolgen hat; die abliefernde Stelle kann über die Mindestdauer der Aufbewahrung abgelieferter Akten bestimmen.
 3 Treten wesentliche Änderungen in den Aufgaben oder der Organisation einer ablieferungspflichtigen Stelle ein, ist
 das Staatsarchiv zu benachrichtigen, damit die entsprechende Liste bereinigt werden kann.
 4 Ergeben sich zwischen einer ablieferungspflichtigen Stelle und dem Staatsarchiv in bezug auf die zu erstellenden
@@ -319,24 +293,22 @@ Listen oder auf abzuliefernde Akten Meinungsverschiedenheiten, die sich nicht g�
 Regierungsrat.
 
 § 14
-1
 
 4. Vollzug der Ablieferung
-Für den Transport der Akten ins Staatsarchiv sorgt die abliefernde Stelle.
 
+1 Für den Transport der Akten ins Staatsarchiv sorgt die abliefernde Stelle.
 2 Diese gibt den in geordnetem Zustand abzuliefernden Akten auf amtlichem Formular ein Verzeichnis im Doppel mit,
 das den Inhalt mit Angabe von Anfangs- und Endjahr summarisch charakterisiert und eine rasche Kontrolle der
 Vollständigkeit ermöglicht; ein Exemplar dieses Verzeichnisses wird der abliefernden Stelle mit der
 Empfangsbestätigung des Staatsarchives zurückgegeben.
-3
+3 Der genaue Zeitpunkt der Ablieferung ist jeweils rechtzeitig mit dem Staatsarchiv zu vereinbaren.
 
 § 15
 
-Der genaue Zeitpunkt der Ablieferung ist jeweils rechtzeitig mit dem Staatsarchiv zu vereinbaren.
 5. Ausnahmen
 
-1 Können ausnahmsweise Akten über die in den Listen vorgesehenen Fristen hinaus nicht abgeliefert werden, ist
-dem Staatsarchiv unter Angabe der Gründe Mitteilung zu machen.
+1 Können ausnahmsweise Akten über die in den Listen vorgesehenen Fristen hinaus nicht abgeliefert werden, ist dem
+Staatsarchiv unter Angabe der Gründe Mitteilung zu machen.
 2 Werden Akten ohne die zugehörigen Erschliessungsmittel abgeliefert, hat die abliefernde Stelle dafür zu sorgen,
 dass die vorhandenen Register oder Karteien bis zu ihrer späteren Ablieferung ungeschmälert erhalten bleiben.
 
@@ -347,6 +319,60 @@ Beratung
 Das Staatsarchiv berät die ablieferungspflichtigen Stellen hinsichtlich der Verwendung dauerhafter Materialien und
 Speicherformen sowie bezüglich der geordneten Ablage und zweckmässigen Aufbewahrung jener Akten, die es von
 ihnen zu übernehmen hat.
+§ 16a
+
+Sperrfristen 6
+1. Grundsatz
+
+Die im Staatsarchiv aufbewahrten Akten sind der Öffentlichkeit nach Ablauf einer Sperrfrist von 30 Jahren seit ihrer
+Entstehung zugänglich, soweit sie nicht bereits vor ihrer Archivierung öffentlich zugänglich waren.
+§ 16b
+
+2. Besondere schützenswerte Personendaten oder
+Persönlichkeitsprofile 6
+
+1 Akten, die besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, unterliegen einer
+verlängerten Sperrfrist von 100 Jahren. Sie entfällt, wenn die betroffene Person einer Einsichtnahme zustimmt.
+2 Die verlängerte Sperrfrist endet vorzeitig, wenn seit dem Tod der betroffenen Person 50 Jahre vergangen sind. Der
+Todesnachweis ist durch diejenige Person zu erbringen, die Einsicht in die Akten nehmen will.
+
+§ 16c
+
+3. Einsichtsrecht der übergabepflichtigen Instanzen 6
+
+1 Den übergabepflichtigen Instanzen steht das Einsichtsrecht an den Akten zu, wenn dies zur Erfüllung ihrer Aufgaben
+erforderlich ist oder im Interesse der betroffenen Person liegt.
+2 Die Akten dürfen nicht mehr verändert werden.
+
+§ 16d
+
+4. Beschränkung der Einsichtnahme 6
+
+1 Das Staatsarchiv kann die Einsichtnahme in die Akten einschränken, aufschieben oder verweigern, sofern:
+
+1.
+
+ein besonders schutzwürdiges Interesse vorliegt;
+
+2.
+
+der Schutz der Archivalien es erfordert.
+
+2 Bei der Beschränkung der Einsichtnahme richtet sich das weitere Vorgehen nach Art. 25 des kantonalen
+Datenschutzgesetzes 5 .
+
+§ 16e
+
+5. Einsichtnahme vor Ablauf der Sperrfrist 6
+
+1 Gebieten es überwiegende öffentliche oder private Interessen, kann das Staatsarchiv auf begründetes Gesuch hin
+vor Ablauf der Sperrfrist die Einsichtnahme in Akten bewilligen. Die Instanz, welche die Akten abgeliefert hat, ist vorher
+anzuhören.
+2 In den Fällen im Sinne von § 16b sind die Bestimmungen über den Datenschutz zu beachten.
+
+Für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, kann das Staatsarchiv die
+Einsichtnahme vor Ablauf der Sperrfrist bewilligen. Es gelten die Bestimmungen von Art. 16 des kantonalen
+Datenschutzgesetzes 5 .
 § 17
 
 Druckschriftensammlung
@@ -354,12 +380,11 @@ Druckschriftensammlung
 1 Das Staatsarchiv übernimmt die vom Bund und andern Kantonen zugehenden Druckschriften, soweit sie für den
 Kanton von Bedeutung sind, und sammelt alle Publikationen, an deren Herausgabe kantonale Stellen in irgendeiner
 Form beteiligt waren.
-2
+2 Die Bestände der Druckschriftensammlung stehen im Sinne einer Präsenzbibliothek der Verwaltung offen.
 
 IV.
 § 18
 
-Die Bestände der Druckschriftensammlung stehen im Sinne einer Präsenzbibliothek der Verwaltung offen.
 AKTEN ANDERER INSTITUTIONEN
 Absprachen mit Instanzen ausserhalb der Verwaltung und Gerichte
 
@@ -380,8 +405,8 @@ Erwerb von Archivalien
 1 Dokumente in Privatbesitz, die als Ergänzung geeignet erscheinen, sucht das Staatsarchiv als Geschenk, als
 Deposita oder durch Kauf zu erwerben; wo dies nicht gelingt, bemüht es sich, Verzeichnisse und allenfalls Kopien zu
 beschaffen.
-2 Dabei ist der Abgrenzung der Sammelgebiete zwischen dem Staatsarchiv einerseits, der Kantonsbibliothek und
-den Gemeindearchiven anderseits Rechnung zu tragen.
+2 Dabei ist der Abgrenzung der Sammelgebiete zwischen dem Staatsarchiv einerseits, der Kantonsbibliothek und den
+Gemeindearchiven anderseits Rechnung zu tragen.
 
 § 21
 
@@ -389,8 +414,8 @@ Erhaltung und Sicherung der Bestände
 
 1 Das Staatsarchiv hat für die Erhaltung seiner Bestände zu sorgen, indem es diese zweckmässig unterbringt,
 kontrolliert und pflegt und geeignete Vorkehren für ihre Rettung im Katastrophenfall trifft.
-2 Besonders wertvolle oder gefährdete Archivalien hat es durch Aufnahme auf Mikrofilm zu sichern; die Filme wie
-auch allfällige Doppel von Originalen sind von den letzteren räumlich getrennt aufzubewahren.
+2 Besonders wertvolle oder gefährdete Archivalien hat es durch Aufnahme auf Mikrofilm zu sichern; die Filme wie auch
+allfällige Doppel von Originalen sind von den letzteren räumlich getrennt aufzubewahren.
 3 Geringwertige Archivbestände dürfen vom Staatsarchiv nach der von der abliefernden Stelle festgesetzten
 Aufbewahrungsdauer mit Bewilligung der Archivkommission beseitigt werden.
 
@@ -407,23 +432,14 @@ VI.
 BENÜTZUNGSORDNUNG
 Zutritt
 
-§ 23
-
-Zutritt
-
 Das Staatsarchiv steht während den durch Anschlag bekanntgegebenen Öffnungszeiten jedermann im Rahmen der
 nachstehenden Bestimmungen und des verfügbaren Platzes zur Benützung offen.
 § 24
 
 Ausweispflicht
 
-1
-
-Die Benützer sind verpflichtet, eine Benützerkarte auszufüllen.
-
-2
-
-Auf Verlangen haben sie sich über ihre Personalien auszuweisen und das Ziel ihrer Arbeit anzugeben.
+1 Die Benützer sind verpflichtet, eine Benützerkarte auszufüllen.
+2 Auf Verlangen haben sie sich über ihre Personalien auszuweisen und das Ziel ihrer Arbeit anzugeben.
 
 § 25
 
@@ -431,26 +447,23 @@ Sorgfaltspflicht
 
 1 Wer Archivalien unsorgfältig behandelt oder sonst in schwerwiegender Weise oder wiederholt gegen die
 Anordnungen des Archivpersonals verstösst, kann von der Benützung ausgeschlossen werden.
-2
+2 Für Beschädigungen haftet der Verursacher.
 
 § 26
 
-Für Beschädigungen haftet der Verursacher.
 Ausleihe
 
-1 Archivalien werden an Private nicht ausgeliehen, Bestände der Handbibliothek und der Druckschriftensammlung
-nur ausnahmsweise und gegen Quittung.
+1 Archivalien werden an Private nicht ausgeliehen, Bestände der Handbibliothek und der Druckschriftensammlung nur
+ausnahmsweise und gegen Quittung.
 2 Das Staatsarchiv unterhält mit andern Archiven, Bibliotheken oder Amtsstellen einen Leihverkehr, soweit diese
 Gegenrecht halten und die Sicherheit der Leihgabe ausreichend gewährleistet ist.
-3
+3 Besonders kostbare, empfindliche oder häufig gebrauchte Archivalien sind vom Leihverkehr ausgeschlossen.
 
 § 27
-1
 
-Besonders kostbare, empfindliche oder häufig gebrauchte Archivalien sind vom Leihverkehr ausgeschlossen.
 Beschränkung der Einsichtnahme
-Für die Vorlage amtlicher Akten an private Benützer gelten die in § 12 erwähnten Sperrfristen.
 
+1 Für die Vorlage amtlicher Akten an private Benützer gelten die in § 12 erwähnten Sperrfristen.
 2 Archivalien nichtamtlicher Herkunft unterliegen besonderen Benützerbeschränkungen, soweit solche mit dem
 Vorbesitzer vereinbart wurden.
 
@@ -458,8 +471,7 @@ Vorbesitzer vereinbart wurden.
 
 Schriftliche Anfragen
 
-1 Schriftliche Anfragen können nur nach Massgabe der verfügbaren Arbeitskräfte und Arbeitszeit beantwortet
-werden.
+1 Schriftliche Anfragen können nur nach Massgabe der verfügbaren Arbeitskräfte und Arbeitszeit beantwortet werden.
 2 Die Antwort kann sich auf die allgemeine Feststellung beschränken, ob über die gestellte Frage im Staatsarchiv
 Material vorhanden ist.
 
@@ -467,30 +479,25 @@ Material vorhanden ist.
 
 Kopien
 
-1 Fotomechanische Kopien einzelner Dokumente werden für den Besteller angefertigt oder vermittelt, soweit dies
-ohne Gefährdung der Originale möglich ist; Aufträge, die einen grösseren Arbeitsaufwand verursachen, können jedoch
-nur ausnahmsweise und unter besonderen Bedingungen erfüllt werden.
-2
-
-Die Negative der Fotos von Archivalien sind in der Regel dem Staatsarchiv zu überlassen.
-
+1 Fotomechanische Kopien einzelner Dokumente werden für den Besteller angefertigt oder vermittelt, soweit dies ohne
+Gefährdung der Originale möglich ist; Aufträge, die einen grösseren Arbeitsaufwand verursachen, können jedoch nur
+ausnahmsweise und unter besonderen Bedingungen erfüllt werden.
+2 Die Negative der Fotos von Archivalien sind in der Regel dem Staatsarchiv zu überlassen.
 3 Wer Archivalien selber fotografieren, Bilder von solchen verbreiten oder Siegel abformen will, bedarf einer
 besonderen Bewilligung der Archivkommission.
 
 § 30
-1
 
 Gebühren und Auslagen
-Die Benützung des Staatsarchivs ist in der Regel unentgeltlich.
 
+1 Die Benützung des Staatsarchivs ist in der Regel unentgeltlich.
 2 Für die Ausführung privater Aufträge oder bei sonstiger ausserordentlicher Beanspruchung des Archivpersonals ist
 nach Massgabe des im Anhang enthaltenen Gebührentarifs unter Berücksichtigung des Zeitaufwandes eine Gebühr zu
 entrichten.
-3
+3 Auslagen sind in jedem Fall zu ersetzen.
 
 § 31
 
-Auslagen sind in jedem Fall zu ersetzen.
 Belegexemplare
 
 Von Veröffentlichungen, für die Bestände des Staatsarchivs mitbenützt werden, ist dem Staatsarchiv ein Belegexemplar
@@ -500,28 +507,50 @@ unentgeltlich abzuliefern.
 Ergänzende Bestimmungen
 
 Das zuständige Departement kann ergänzende Bestimmungen zur Benützungsordnung erlassen.
-
 VII.
-§ 33
 
 FINANZIELLE BESTIMMUNGEN
+
+§ 33
+
 Betriebsmittel
 
 Die für den Archivbetrieb und die Anschaffungen erforderlichen Mittel werden vom Landrat mit dem Staatsvoranschlag
 bewilligt.
 VIII.
-§ 34
 
 SCHLUSSBESTIMMUNG
+
+§ 34
+
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 2 in Kraft.
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 13. Januar
+1951 für den Staatsarchivar und das Reglement vom 13. Januar 1951 für den Stammbuchhalter.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum.
+A 1975, 975, 1243
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 4 in Kraft.
+NG 151.1 (heute aufgehoben)
 
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 13.
-Januar 1951 für den Staatsarchivar und das Reglement vom 13. Januar 1951 für den Stammbuchhalter.
+3
+
+Fassung gemäss Landratsbeschluss vom 3. Dezember 1983, 1113; 1984, 209
+
+4
+
+Fassung gemäss Landratsbeschluss vom 10. Dezember 1997, A 1997, 2112; 1998, 261; in Kraft seit 1. Februar 1998
+
+5
+
+NG 232.1
+
+6
+
+Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
