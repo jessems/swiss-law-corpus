@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/126975/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/126980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -621,19 +621,26 @@ direktionsübergreifende Informatikbelange;
 
 l
 
-ist zuständig für die Organisation und die Koordination des kantonalen Post- und Kurierwesens;
+ist auf kantonaler Ebene zuständig für die Harmonisierung der amtlichen Personenregister und
+für die Registererhebungen der eidgenössischen Volkszählung; [Fassung vom 12. 3. 2008]
 
-m ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem
-Aufgabenbereich;
+m ist zuständig für die Organisation und die Koordination des kantonalen Post- und Kurierwesens;
+[Die Buchstaben m bis o entsprechen den bisherigen Buchstaben l bis n]
+
 n
 
+ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem
+Aufgabenbereich; [Die Buchstaben m bis o entsprechen den bisherigen Buchstaben l bis n]
+
+o
+
 besorgt in seinem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich
-Aufgaben und Mittel sowie das Risikomanagement.
+Aufgaben und Mittel sowie das Risikomanagement. [Die Buchstaben m bis o entsprechen den
+bisherigen Buchstaben l bis n]
 
 Art. 12
 ... [Aufgehoben am 20. 10. 2004]
 Art. 13
-
 ... [Aufgehoben am 1. 11. 2000]
 V. Personal
 Art. 14
@@ -669,14 +676,16 @@ BAG 95–84, in Kraft am 1. 1. 1996
 Änderungen
 29.10.1997 V
 BAG 97–98, in Kraft am 1. 1. 1998
+
 1.11.2000 V
 BAG 00–116, in Kraft am 1. 1. 2001
 2.7.2003 V
 Stellenvermittlungsverordnung, BAG 03–77 (II.), in Kraft am 1. 10. 2003
 20.10.2004 V
-
 BAG 04–86, in Kraft am 1. 1. 2005
 3.11.2004 V
 BAG 04–98, in Kraft am 1. 1. 2005
 27.4.2005 V
 BAG 05–35, in Kraft am 1. 7. 2005
+12.3.2008 V
+über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
