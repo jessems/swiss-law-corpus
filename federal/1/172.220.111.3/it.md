@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordinanza del 3 luglio 2001 sul personale federale (OPers)"
 short: "OPers"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20080101-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale federale
 172.220.111.3
 
 (OPers)
-del 3 luglio 2001 (Stato 1° gennaio 2008)
+del 3 luglio 2001 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -127,7 +127,7 @@ del procuratore generale della Confederazione, dei procuratori generali supplent
 
 h.
 
-...9
+…9
 
 2 Il Consiglio federale decide in merito al trasferimento dei capimissione.
 3 I Dipartimenti prendono tutte le altre decisioni del datore di lavoro per il personale
@@ -580,7 +580,7 @@ tratta le questioni fondamentali relative all’attuazione della politica del pe
 
 d.
 
-...10
+…10
 
 Art. 21
 
@@ -692,7 +692,7 @@ nell’ambito di negoziati internazionali;
 
 f.
 
-...11
+…11
 
 2 I Dipartimenti comunicano al DFF le limitazioni secondo il capoverso 1. Il DFF
 
@@ -1711,7 +1711,7 @@ posti che rientrano nelle classi 1–31 a una classe superiore a quella prevista
 valutazione ordinaria; questa misura può essere decisa solo in caso di ampliamento
 della funzione legato specificamente all’impiegato interessato. Alle stesse condizioni, ogni Dipartimento può assegnare a una classe superiore rispetto alla valutazione ordinaria fino al 5 per cento dei posti delle classi 32 e oltre, a eccezione dei
 posti di cui all’articolo 2 capoverso 1.29
-7 ...30
+7 …30
 8 Per il personale che segue una formazione o è assunto a condizioni particolari, il
 
 DFF può stabilire uno stipendio massimo inferiore all’importo massimo del livello
@@ -2128,22 +2128,24 @@ d’accordo con il datore di lavoro, lavorano a tempo pieno o parziale al propri
 domicilio. La pigione di locali privati utilizzati a fini lavorativi non è rimborsata.
 L’autorità competente ai sensi dell’articolo 2 può, per ragioni importanti, rimborsare
 in via eccezionale la pigione.
-4 I Dipartimenti disciplinano i particolari per i loro settori. Essi determinano in par-
 
-ticolare se esiste la necessità di disporre degli strumenti e dei materiali da utilizzare.
 29
 
 172.220.111.3
-Art. 70
 
 Personale federale
+
+4 I Dipartimenti disciplinano i particolari per i loro settori. Essi determinano in par-
+
+ticolare se esiste la necessità di disporre degli strumenti e dei materiali da utilizzare.
+Art. 70
 
 Indumenti da lavoro
 (art. 18 cpv. 1 e 21 cpv. 1 lett. c LPers)
 
 1 Gli indumenti da lavoro che gli impiegati sono tenuti a portare sono loro forniti
-
 gratuitamente in particolare se:
+
 a.
 
 gli impiegati devono essere riconosciuti dal pubblico;
@@ -2195,6 +2197,8 @@ Spese
 della loro attività.
 2 Il DFF disciplina i rimborsi per:
 
+30
+
 a.
 
 i pasti, l’alloggio e i viaggi;
@@ -2215,7 +2219,11 @@ e.
 
 le spese di rappresentanza.
 
+Ordinanza sul personale federale
+
 Art. 73
+
+172.220.111.3
 
 Premi di fedeltà
 (art. 32 lett. b LPers)
@@ -2224,12 +2232,6 @@ Premi di fedeltà
 
 fino a che l’impiegato ha compiuto il 45° anno d’impiego.
 2 Il premio di fedeltà consiste in:
-
-30
-
-Ordinanza sul personale federale
-
-172.220.111.3
 
 a.
 
@@ -2294,7 +2296,13 @@ sui quali può essere applicata anche una riduzione degli interessi.
 3 I Dipartimenti possono sostenere le iniziative destinate a promuovere i contatti tra
 
 gli impiegati attivi e quelli in pensione.
+
+31
+
+172.220.111.3
 Art. 76
+
+Personale federale
 
 Riduzioni di prezzo su prestazioni e prodotti della Confederazione
 (art. 32 lett. g LPers)
@@ -2305,12 +2313,7 @@ personale.
 2 I Dipartimenti possono, d’intesa con il DFF, concedere ulteriori riduzioni di prezzo
 
 su prestazioni e prodotti dei loro settori di attività.
-31
-
-172.220.111.3
 Art. 77
-
-Personale federale
 
 Spese di procedura e ripetibili
 (art. 18 cpv. 2 LPers)
@@ -2359,6 +2362,9 @@ che hanno più di 50 anni.
 2 In caso di risoluzione del rapporto di lavoro le indennità ai sensi dell’articolo 19
 
 capoverso 5 LPers possono essere versate:
+
+32
+
 a.
 
 ai segretari di Stato;
@@ -2391,7 +2397,11 @@ h.
 
 in casi singoli, ad altri quadri superiori;
 
+Ordinanza sul personale federale
+
 i.
+
+172.220.111.3
 
 agli impiegati con i quali erano state convenute condizioni di assunzione ai
 sensi dell’articolo 26 capoverso 6;
@@ -2407,16 +2417,14 @@ al personale della DSC.
 3 Non è versata alcuna indennità a persone:
 
 a.
-32
 
 che vengono occupate presso un datore di lavoro giusta l’articolo 3 LPers;
 
-Ordinanza sul personale federale
+b.37
 
-172.220.111.3
-
-b.37 che ricevono una rendita intera di invalidità o una rendita intera di vecchiaia
+che ricevono una rendita intera di invalidità o una rendita intera di vecchiaia
 di PUBLICA;
+
 c.
 
 il cui rapporto di lavoro è risolto ai sensi dell’articolo 31.
@@ -2458,31 +2466,30 @@ disdetta.
 persone di età superiore ai 58 anni impiegate da almeno 10 anni in una funzione
 secondo l’articolo 26 capoverso 1 o come segretari generali. La durata dell’assicurazione che l’impiegato avrebbe raggiunto al compimento del 65° anno d’età
 funge da base per il calcolo delle prestazioni. I dipartimenti rimborsano a PUBLICA
+37
+38
+39
+
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+33
+
+172.220.111.3
+
+Personale federale
+
 la parte non finanziata delle prestazioni al momento dello scioglimento del rapporto
 di lavoro. La rendita transitoria non è finanziata dal datore di lavoro.
 6 L’indennità di cui all’articolo 19 capoversi 3 e 4 LPers corrisponde:
 
 a.
 
-37
-38
-39
-40
-
 allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO40, in caso di disdetta in tempo inopportuno secondo l’articolo 14
 capoverso 1 lettera c LPers;
 
-Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
-RS 220
-
-33
-
-172.220.111.3
 b.
-
-Personale federale
 
 almeno a tre stipendi mensili e al massimo a due stipendi annui, negli altri
 casi.
@@ -2528,12 +2535,20 @@ Indennità per le spese
 1 Agli impiegati sono rimborsate le spese collegate al soggiorno all’estero e alla fun-
 
 zione esercitata.
+40
+
+34
+
+RS 220
+
+Ordinanza sul personale federale
+
+172.220.111.3
+
 2 Nello stabilire l’indennità per le spese sostenute sono tenuti in debito conto i mag-
 
 giori o minori costi sorti a seguito di un soggiorno all’estero.
 3 I maggiori costi sono rimborsati segnatamente sotto forma di:
-
-34
 
 a.
 
@@ -2546,10 +2561,6 @@ adeguamento per eccesso del potere d’acquisto;
 c.
 
 importi forfettari per attività di pubbliche relazioni.
-
-Ordinanza sul personale federale
-
-172.220.111.3
 
 4 Sono considerati minori costi:
 
@@ -2604,7 +2615,12 @@ dal soggiorno all’estero del personale distaccato, del coniuge e dei figli che
 diritto ad assegni di custodia.
 2 Il DFAE può disciplinare d’intesa con il DFF, nel quadro di un contratto di assicurazione collettiva, l’obbligo assicurativo, le prestazioni dell’assicurazione e il contributo federale.
 
+35
+
+172.220.111.3
 Art. 87
+
+Personale federale
 
 Risarcimento di danni
 (art. 18 cpv. 2 LPers)
@@ -2615,12 +2631,7 @@ patrimonio subite senza propria colpa, segnatamente in seguito ad azioni di guer
 rivoluzione o tumulti o ad altri motivi connessi al soggiorno all’estero.
 2 Il DFAE stabilisce l’importo dell’indennità nei singoli casi d’intesa con il DFF.
 
-35
-
-172.220.111.3
 Art. 88
-
-Personale federale
 
 Prestazioni per promuovere l’impegno in organizzazioni
 internazionali
@@ -2644,6 +2655,267 @@ beneficiari istituzionali di cui all’articolo 2 capoverso 1 lettere a, b, c, h
 della legge del 22 giugno 200741 sullo Stato ospite che hanno la sede in Svizzera o
 all’estero.42
 
+Capitolo 4a:43 Previdenza professionale
+Sezione 1: Salario determinante
+Art. 88a
+
+Salario assicurabile
+(art. 32g cpv. 5 LPers)
+
+1 Sono assicurati presso PUBLICA, nel quadro delle disposizioni regolamentari, lo
+
+stipendio e le componenti dello stipendio di cui all’allegato 2. Non sono assicurate le
+prestazioni del datore di lavoro ai sensi degli articoli 81–83.44
+2 Se, secondo l’articolo 40 capoverso 1 o 2 oppure l’articolo 52a, a un impiegato non
+viene versata alcuna indennità di rincaro oppure se, secondo l’articolo 56 capoversi 2 e 3, il salario di tale impiegato viene ridotto, il salario assicurabile precedente
+resta invariato fintanto che l’indennità di rincaro è di nuovo versata o il diritto al
+salario in caso di malattia o di infortunio si estingue.
+
+41
+42
+43
+44
+
+36
+
+RS 192.12
+Introdotto dal n. 4 dell’all. all’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Introdotto dal n. I dell'O del 15 giu. 2007, in vigore dal 1° lug. 2008 ( (RU 2007 2871,
+2008 577)
+Nuovo testo giusta il n. II 3 dell'O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
+
+Ordinanza sul personale federale
+
+172.220.111.3
+
+3 Se l’impiegato sceglie un modello con diverse varianti di durata del lavoro secondo
+
+l’articolo 31 dell’ordinanza del DFF del 6 dicembre 200145 concernente l’ordinanza
+sul personale federale, è considerato come salario assicurabile il salario corrispondente all’orario di lavoro normale.
+4 Nel caso di misure legate a ristrutturazioni secondo l’articolo 104, il salario assicu-
+
+rabile è determinato in funzione del piano sociale.
+Art. 88b
+
+Comunicazione
+(art. 32g cpv. 5 LPers)
+
+Il salario assicurabile è comunicato a PUBLICA quale stipendio determinante
+dall’autorità competente secondo l’articolo 2.
+
+Sezione 2: Prestazioni del datore di lavoro
+Art. 88c
+
+Partecipazione al riscatto
+(art. 32 lett. a LPers)
+
+L’autorità competente secondo l’articolo 2 può partecipare al riscatto regolamentare
+finanziandolo mediante i propri crediti per il personale se, in occasione di una nuova
+assunzione, la previdenza sembra inadeguata rispetto all’importanza della funzione e
+delle qualifiche della persona da assumere.
+Art. 88d
+
+Congedo
+(art. 17 e 31 cpv. 5 LPers)
+
+1 In caso di congedo non pagato o parzialmente pagato la copertura assicurativa
+rimane immutata per almeno due mesi.
+2 L’autorità competente secondo l’articolo 2 che accorda un congedo non pagato o
+
+parzialmente pagato di più di due mesi, prima dell’inizio di tale congedo conviene
+con l’impiegato se e come continueranno a sussistere l’assicurazione e l’obbligo di
+pagare i contributi a partire dal terzo mese di congedo.
+3 Se dal terzo mese di congedo l’autorità competente secondo l’articolo 2 non assume più i contributi del datore di lavoro o i premi di rischio, essa comunica il congedo a PUBLICA. La persona assicurata può mantenere la copertura assicurativa avuta
+finora pagando, oltre ai contributi di risparmio, anche i contributi di risparmio del
+datore di lavoro e i premi di rischio, o limitare l’assicurazione alla copertura dei
+rischi di morte e invalidità.
+4 I contributi dovuti dall’impiegato durante il suo congedo sono dedotti dal suo
+
+salario alla ripresa del lavoro.
+
+45
+
+RS 172.220.111.31
+
+37
+
+172.220.111.3
+Art. 88e
+
+Personale federale
+
+Invalidità professionale
+(art. 32j cpv. 2 LPers)
+
+1 L’impiegato ha diritto a una prestazione di invalidità professionale se:
+
+a.
+
+ha raggiunto il 50° anno d’età;
+
+b.
+
+il servizio medico constata, su richiesta dell’autorità competente secondo
+l’articolo 2, che per motivi di salute l’impiegato è incapace di esercitare o
+può esercitare soltanto parzialmente l’attività esercitata finora o un’altra attività ragionevolmente esigibile da lui;
+
+c.
+
+una decisione dell’ufficio AI competente che esclude il diritto a una rendita
+o che prevede soltanto una rendita parziale passa in giudicato; e
+
+d.
+
+i provvedimenti d’integrazione ai sensi dell’articolo 11a sono stati infruttuosi senza che vi fosse colpa dell’impiegato.
+
+2 Le modalità del diritto alla prestazione di invalidità professionale nonché il genere
+
+e l’importo della stessa sono disciplinati nel regolamento previdenziale per gli
+impiegati e i beneficiari di rendite della cassa di previdenza della Confederazione
+(RPIC)46.
+3 D’intesa con il DFF, il DDPS può scostarsi dall’età fissata nel capoverso 1 lettera a
+
+per gli impiegati del servizio di volo.
+Art. 88f
+
+Rendita transitoria
+(art. 32k cpv. 2 LPers)
+
+1 Se una persona percepisce una rendita transitoria intera o una mezza rendita transi-
+
+toria secondo il RPIC, il datore di lavoro assume una parte dei costi per il finanziamento della rendita transitoria effettivamente percepita. L’importo della partecipazione del datore di lavoro è disciplinato nell’allegato.
+2 Il diritto alla partecipazione del datore di lavoro non si applica se la durata del
+rapporto di lavoro che precede immediatamente il pensionamento è inferiore a
+cinque anni.
+
+Sezione 3:
+Pensionamento anticipato di determinate categorie di persone
+Art. 88g
+
+Diritto alla rendita
+(art. 10 cpv. 3 LPers)
+
+1 Gli
+
+impiegati di cui all’articolo 33 hanno diritto a una prestazione secondo
+l’articolo 88i in seguito a un pensionamento anticipato se le condizioni seguenti
+sono soddisfatte:
+
+46
+
+38
+
+Non ancora pubblicato.
+
+Ordinanza sul personale federale
+
+172.220.111.3
+
+a.
+
+gli ufficiali di professione, gli alti ufficiali superiori e i sottufficiali di professione devono avere esercitato la loro funzione per almeno 10 anni
+dall’assolvimento dell’istruzione di base; non sono computati gli anni trascorsi nella funzione di ufficiale di professione specialista e di sottufficiale
+di professione specialista;
+
+b.
+
+i membri del Corpo delle guardie di confine devono aver assolto la formazione di guardia di confine o di ufficiale delle guardie di confine ed esercitato per almeno 10 anni una funzione a livello dei posti o dei settori di guardia
+di confine;
+
+c.
+
+gli impiegati soggetti all’obbligo di trasferimento e il personale soggetto a
+rotazione del DFAE devono avere trascorso 12 anni ponderati in luoghi
+d’impiego dalle condizioni di vita difficili; se gli anni ponderati di soggiorno
+sono compresi tra sei e 12 anni, la prestazione si riduce in modo proporzionale; nel caso di un soggiorno ponderato inferiore a sei anni non sussiste
+alcun diritto alla prestazione.
+
+2 Sono fatti salvi i diritti nei confronti del datore di lavoro e di PUBLICA se il
+
+pensionamento anticipato è dovuto a imperativi di ordine aziendale o a motivi di
+salute.
+Art. 88h
+
+Prestazione del datore di lavoro
+(art. 32k cpv. 3 LPers)
+
+1 Se sussiste un diritto alle prestazioni secondo l’articolo 88i, è versata un’indennità
+
+unica equivalente alla metà di un salario annuo:
+a.
+
+agli impiegati di cui all’articolo 33 capoverso 1 all’inizio del loro prepensionamento secondo l’articolo 34 o al più tardi all’inizio del versamento delle
+prestazioni della cassa pensioni; e
+
+b.
+
+agli impiegati di cui all’articolo 33 capoverso 2 all’inizio del versamento
+delle prestazioni della cassa pensioni.
+
+2 L’indennità unica è calcolata in base all’ultimo salario annuo determinante.
+3 L’indennità
+
+unica è accreditata sull’avere di vecchiaia dell’assicurato presso
+PUBLICA nel quadro della LPP47 o versata direttamente all’assicurato su sua richiesta.
+Art. 88i
+
+Prestazioni della cassa pensioni
+(art. 31 cpv. 5 LPers)
+
+1 Gli impiegati di cui all’articolo 33 capoversi 1 e 2 che adempiono le condizioni
+
+fissate nell’articolo 88g capoverso 1 lettera a o b hanno diritto alla pensione di
+vecchiaia regolamentare e alla rendita transitoria secondo il RPIC.
+2 La parte dell’impiegato destinata al finanziamento della rendita transitoria è assun-
+
+ta dal datore di lavoro. Questi rimborsa a PUBLICA le parti del datore di lavoro e
+dell’impiegato per il finanziamento della rendita transitoria.
+47
+
+RS 831.40
+
+39
+
+172.220.111.3
+
+Personale federale
+
+3 Agli impiegati del DFAE che adempiono le condizioni fissate negli articoli 33
+
+capoverso 3 e 88g capoverso 1 lettera c è versata una pensione di vecchiaia e una
+rendita transitoria secondo l’articolo 64 RPIC.
+4 Il DFAE rimborsa a PUBLICA la parte non finanziata delle prestazioni secondo il
+
+capoverso 3 al momento del pensionamento dell’impiegato.
+Art. 88j
+
+Esclusione e riduzione del diritto alle prestazioni
+
+1 Se il rapporto di lavoro è risolto per colpa dell’impiegato (art. 31) non sussiste
+
+alcun diritto a prestazioni secondo l’articolo 88i.
+2 Se
+
+l’impiegato ha diritto a una rendita intera o a una rendita parziale
+dell’assicurazione invalidità, le prestazioni secondo l’articolo 88i sono soppresse o
+ridotte di conseguenza.
+
+Sezione 4:48
+Organi paritetici dell’Autorità federale di vigilanza sui mercati
+finanziari e dell’Ispettorato federale della sicurezza nucleare
+Art. 88k
+1 L’Autorità federale di vigilanza sui mercati finanziari e l’Ispettorato federale della
+sicurezza nucleare disciplinano la composizione, la procedura di elezione e l’organizzazione dell’organo paritetico della loro cassa di previdenza.
+2 Possono essere eletti membri dell’organo paritetico solo persone competenti e
+
+idonee a svolgere il loro compito dirigenziale. Nella misura del possibile, le lingue
+ufficiali e i sessi devono essere rappresentati in modo adeguato.
+3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
+
+sione della Cassa di PUBLICA
+
 Capitolo 5: Obblighi del personale
 Art. 89
 
@@ -2652,7 +2924,20 @@ Luogo di residenza
 
 I Dipartimenti possono, d’intesa con il DFF, prevedere per singole categorie di personale l’obbligo di risiedere in un determinato luogo in quanto questo sia necessario
 per motivi di servizio.
+
+48
+
+40
+
+Introdotta dal n. II 3 dell'O del 21 mag. 2008 concernente modifiche del diritto federale in
+seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° giu. 2008
+(RU 2008 2181).
+
+Ordinanza sul personale federale
+
 Art. 90
+
+172.220.111.3
 
 Alloggio di servizio
 (art. 21 cpv. 1 lett. b LPers)
@@ -2671,12 +2956,6 @@ Occupazioni accessorie
 
 svolgere altre attività al di fuori del loro rapporto di lavoro con la Confederazione,
 se:
-
-41
-42
-
-36
-
 a.
 
 l’attività in questione è svolta dietro pagamento e li impegna in misura tale
@@ -2686,13 +2965,6 @@ conto della Confederazione;
 b.
 
 il tipo di attività rischia di generare un conflitto con gli interessi del servizio.
-
-RS 192.12
-Introdotto dal n. 4 dell'all. all'O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
-
-Ordinanza sul personale federale
-
-172.220.111.3
 
 2 A meno che nel singolo caso non sia possibile escludere conflitti d’interesse, l’au-
 
@@ -2728,7 +3000,13 @@ razione, gli impiegati possono essere esentati del tutto o in parte dall’obbli
 3 Il DFF stabilisce il reddito da prendere in considerazione e il modo in cui deve
 
 essere versato.
+
+41
+
+172.220.111.3
 Art. 93
+
+Personale federale
 
 Accettazione di vantaggi
 (art. 21 cpv. 3 LPers)
@@ -2757,15 +3035,9 @@ anche dopo la cessazione del rapporto di lavoro.
 3 Senza l’autorizzazione scritta dell’autorità competente ai sensi dell’articolo 2, gli
 
 impiegati non possono deporre in giudizio come parti, testimoni o periti giudiziari
-37
-
-172.220.111.3
-
-Personale federale
-
 intorno a constatazioni attinenti ai loro compiti fatte in virtù di questi ultimi o
 nell’esercizio delle loro funzioni.
-4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 196243 sui rapporti fra i Con-
+4 È fatto salvo l’articolo 47bis delle legge del 23 marzo 196249 sui rapporti fra i Con-
 
 sigli.
 Art. 95
@@ -2791,7 +3063,24 @@ pubblicano testi o rilasciano dichiarazioni pubbliche.
 2 Gli impiegati non devono esercitare cariche pubbliche nel loro luogo di lavoro
 
 all’estero.
+
+49
+
+42
+
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
+1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
+2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
+sul Parlamento (RS 171.10).
+
+Ordinanza sul personale federale
+
 Art. 96
+
+172.220.111.3
 
 Soppressione del diritto di scioperare
 (art. 24 cpv. 1 LPers)
@@ -2815,32 +3104,11 @@ d.
 
 al Corpo delle guardie di confine e al personale civile delle dogane;
 
-e.44 ai membri della squadra di vigilanza, del personale militare della sicurezza
+e.50 ai membri della squadra di vigilanza, del personale militare della sicurezza
 aerea e della formazione di professionisti della sicurezza militare.
 
-43
-
-44
-
-38
-
-[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
-1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
-2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
-sul Parlamento (RS 171.10).
-Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazione e la
-modifica di ordinanze in relazione con la nuova regolamentazione del personale militare
-(RU 2003 5011).
-
-Ordinanza sul personale federale
-
-172.220.111.3
-
 Capitolo 6: Violazione degli obblighi professionali
-Art. 9745
+Art. 9751
 Art. 98
 
 Inchiesta disciplinare
@@ -2852,7 +3120,7 @@ la persona incaricata di svolgerla. L’inchiesta può essere affidata anche a p
 esterne all’Amministrazione federale.
 2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
 
-20 dicembre 196846 sulla procedura amministrativa.
+20 dicembre 196852 sulla procedura amministrativa.
 3 L’inchiesta disciplinare termina automaticamente con la cessazione del rapporto di
 
 lavoro.
@@ -2868,6 +3136,24 @@ Misure disciplinari
 1 Le misure disciplinari possono essere pronunciate soltanto al termine di un’in-
 
 chiesta.
+
+50
+
+51
+52
+
+Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazione e la
+modifica di ordinanze in relazione con la nuova regolamentazione del personale militare
+(RU 2003 5011).
+Abrogato dal n. II dell’O del 10 dic. 2004 (RU 2004 5251).
+RS 172.021
+
+43
+
+172.220.111.3
+
+Personale federale
+
 2 Contro gli impiegati che violano i loro obblighi professionali per negligenza pos-
 
 sono essere prese le seguenti misure disciplinari:
@@ -2887,10 +3173,6 @@ modifica dell’ambito di attività.
 
 per negligenza grave possono essere prese, oltre alle misure di cui al capoverso 2, le
 seguenti misure disciplinari:
-
-45
-46
-
 a.
 
 riduzione dello stipendio del 10 per cento al massimo durante un anno al
@@ -2908,15 +3190,7 @@ d.
 
 cambiamento del luogo di lavoro.
 
-Abrogato dal n. II dell’O del 10 dic. 2004 (RU 2004 5251).
-RS 172.021
-
-39
-
-172.220.111.3
 Art. 100
-
-Personale federale
 
 Prescrizione
 (art. 25 LPers)
@@ -2936,7 +3210,7 @@ Responsabilità degli impiegati
 
 La responsabilità degli impiegati che hanno causato un danno alla Confederazione o
 a terzi e la procedura intesa a far valere questo danno sono determinate secondo la
-legge federale del 14 marzo 195847 sulla responsabilità.
+legge federale del 14 marzo 195853 sulla responsabilità.
 Art. 102
 
 Responsabilità penale
@@ -2948,8 +3222,21 @@ di un reato secondo il diritto penale federale o cantonale, i Dipartimenti trasm
 gli atti, con i verbali degli interrogatori, al Ministero pubblico della Confederazione.
 2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’arti-
 
-colo 7 dell’ordinanza del 30 dicembre 195848 concernente la legge sulla responsabilità.
+colo 7 dell’ordinanza del 30 dicembre 195854 concernente la legge sulla responsabilità.
+
+53
+54
+
+44
+
+RS 170.32
+RS 170.321
+
+Ordinanza sul personale federale
+
 Art. 103
+
+172.220.111.3
 
 Sospensione dal servizio
 (art. 26 LPers)
@@ -2971,18 +3258,6 @@ c.
 è ostacolato un procedimento in corso.
 
 2 Inoltre, essa può ridurre o sopprimere lo stipendio e altre prestazioni.
-
-47
-48
-
-40
-
-RS 170.32
-RS 170.321
-
-Ordinanza sul personale federale
-
-172.220.111.3
 
 Capitolo 7: Ristrutturazioni
 Art. 104
@@ -3034,6 +3309,13 @@ nell’ambito di ristrutturazioni
 
 mente al più presto a partire dal 55° anno d’età in quanto non abbiano rifiutato
 un’altra occupazione adeguata:
+
+45
+
+172.220.111.3
+
+Personale federale
+
 a.
 
 se il loro posto è soppresso;
@@ -3054,13 +3336,7 @@ compimento del 65° anno d’età funge da base di calcolo delle prestazioni.
 3 I Dipartimenti rimborsano alla PUBLICA la parte non finanziata delle prestazioni
 
 secondo il capoverso 2 al momento del pensionamento anticipato.
-
-41
-
-172.220.111.3
 Art. 106
-
-Personale federale
 
 Prestazioni supplementari del datore di lavoro
 (art. 31 cpv. 5 LPers)
@@ -3098,6 +3374,13 @@ Comitato di seguito delle parti sociali
 tato di seguito delle parti sociali quale organo consultivo. Compiti, organizzazione e
 composizione del comitato di seguito costituiscono l’oggetto della dichiarazione
 d’intenti periodica secondo l’articolo 107 capoverso 3.
+
+46
+
+Ordinanza sul personale federale
+
+172.220.111.3
+
 2 Il comitato di seguito segue in particolare la prassi dei colloqui con il collabora-
 
 tore, della valutazione del personale e della rimunerazione.
@@ -3112,13 +3395,6 @@ interessato a un’audizione e può proporre miglioramenti.
 5 Il comitato di seguito può istituire un comitato paritetico per trattare singoli casi.
 
 Ne possono far parte anche persone che non sono membri del comitato di seguito. Il
-
-42
-
-Ordinanza sul personale federale
-
-172.220.111.3
-
 comitato paritetico formula le sue raccomandazioni all’attenzione del comitato di
 seguito.
 Art. 109
@@ -3163,7 +3439,13 @@ b.
 la Direzione generale delle dogane oppure i gruppi per le decisioni di prima
 istanza di organi inferiori.
 
-Art. 11149
+47
+
+172.220.111.3
+
+Personale federale
+
+Art. 11155
 Art. 112
 
 Procedura
@@ -3171,28 +3453,8 @@ Procedura
 
 1 La procedura dinanzi all’istanza di ricorso interna è retta dalla legge federale del
 
-20 dicembre 196850 sulla procedura amministrativa.51
-2 ...52
-
-49
-50
-51
-52
-
-Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
-(RU 2005 4595).
-RS 172.021
-Nuovo testo giusta il n. 1 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
-(RU 2005 4595).
-Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
-(RU 2005 4595).
-
-43
-
-172.220.111.3
-
-Personale federale
-
+20 dicembre 196856 sulla procedura amministrativa.57
+2 …58
 3 Contro le decisioni di trasferimento o altre istruzioni di servizio destinate al perso-
 
 nale soggetto all’obbligo di trasferimento non è ammesso il ricorso.
@@ -3202,7 +3464,7 @@ Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
-dagli articoli 127 e 128 CO53.
+dagli articoli 127 e 128 CO59.
 
 Capitolo 10: Disposizioni d’esecuzione
 Art. 114
@@ -3217,6 +3479,15 @@ degli articoli 81–88.
 
 nale soggetto all’obbligo di trasferimento e per il personale impiegato all’estero nei
 seguenti settori:
+
+55
+56
+57
+58
+59
+
+48
+
 a.
 
 articoli 15–17: colloquio con il collaboratore e valutazione del personale;
@@ -3249,6 +3520,17 @@ h.
 
 articolo 52: valutazione della funzione;
 
+Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
+RS 172.021
+Nuovo testo giusta il n. 1 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
+Abrogato dal n. 1 dell’all. all’O del 7 set. 2005, con effetto dal 1° gen. 2007
+(RU 2005 4595).
+RS 220
+
+Ordinanza sul personale federale
+
 i.
 
 articolo 53: organi di valutazione;
@@ -3265,12 +3547,9 @@ l.
 
 articolo 65: lavoro aggiuntivo e lavoro straordinario;
 
+172.220.111.3
+
 m. articolo 66: giorni di libero;
-
-53
-
-44
-
 n.
 
 articolo 67: vacanze;
@@ -3289,13 +3568,7 @@ q.
 articolo 79 capoverso 2: indennità al personale della DSC per cessazione del
 rapporto di lavoro intervenuta di comune accordo;
 
-RS 220
-
-Ordinanza sul personale federale
-
-172.220.111.3
-
-r.54 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio.
+r.60 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio.
 3 Nel determinare le retribuzioni e altre misure a favore del personale secondo gli
 articoli 63 e 81–88 si tiene conto della situazione peculiare del personale distaccato.
 Il DFAE, d’intesa con il DFF, stabilisce nelle disposizioni d’esecuzione in quale
@@ -3310,6 +3583,9 @@ della popolazione e dello sport (DDPS)
 
 Il DDPS può, d’intesa con il DFF, emanare disposizioni derogatorie applicabili al
 personale militare nei settori seguenti:
+
+60
+
 a.
 
 articolo 4: sviluppo del personale e formazione;
@@ -3350,7 +3626,14 @@ j.
 
 articolo 102: responsabilità penale.
 
+Introdotta dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+49
+
+172.220.111.3
 Art. 116
+
+Personale federale
 
 Dipartimento federale delle finanze (DFF)
 (art. 37 LPers)
@@ -3362,8 +3645,6 @@ disposizioni necessarie all’applicazione unitaria della presente ordinanza.
 
 a.
 
-54
-
 per il personale degli uffici doganali e del Corpo delle guardie di confine nei
 settori seguenti:
 1. articolo 5: promovimento dei quadri e sviluppo delle capacità gestionali;
@@ -3372,18 +3653,9 @@ settori seguenti:
 4. articolo 65: lavoro aggiuntivo e lavoro straordinario;
 5. articolo 69: porto d’armi;
 6. articolo 72: spese;
+7. articolo 102: responsabilità penale;
 
-Introdotta dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-
-45
-
-172.220.111.3
-7.
 b.
-
-Personale federale
-
-articolo 102: responsabilità penale;
 
 per gli ispettori fiscali dell’Amministrazione federale delle contribuzioni nei
 settori seguenti:
@@ -3392,8 +3664,8 @@ settori seguenti:
 3. articolo 65: lavoro aggiuntivo e lavoro straordinario;
 4. articolo 72: spese.
 
-Capitolo 11: Disposizioni finali55
-Art. 116a56
+Capitolo 11: Disposizioni finali61
+Art. 116a62
 
 Disposizione transitoria per gli impiegati nati prima del
 1° giugno 1948 in caso di inquadramento in una classe superiore
@@ -3417,7 +3689,20 @@ assume una funzione inquadrata nelle classi di stipendio 31–38.
 livello di valutazione A della funzione precedente e l’ammontare massimo del
 livello di valutazione A della nuova funzione. All’evoluzione dell’indennità si
 applica per analogia l’articolo 39.
-Art. 116b57
+
+61
+62
+
+50
+
+Originario avanti art 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+Ordinanza sul personale federale
+
+Art. 116b63
+
+172.220.111.3
 
 Disposizioni transitorie relative alle prestazioni versate nel caso
 di disdette di rapporti di lavoro di impiegati secondo l’articolo 26
@@ -3434,20 +3719,6 @@ almeno dieci anni in detta funzione.
 
 una funzione secondo l’articolo 26 capoverso 1 ma il cui contratto di lavoro è disdetto in base all’articolo 26 capoverso 1 hanno diritto a una rendita di PUBLICA al
 posto di un’indennità di partenza se al momento della disdetta sono impiegate da
-55
-56
-57
-
-46
-
-Originario avanti art 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
-
-Ordinanza sul personale federale
-
-172.220.111.3
-
 almeno dieci anni in un’unità amministrativa secondo l’articolo 1. Il calcolo delle
 prestazioni è basato sulla durata assicurativa che l’impiegato avrebbe realizzato al
 compimento del sessantacinquesimo anno di età. I dipartimenti rimborsano a
@@ -3463,10 +3734,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-47
+63
+
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 3).
+
+51
 
 172.220.111.3
 
-48
+52
 
 Personale federale
