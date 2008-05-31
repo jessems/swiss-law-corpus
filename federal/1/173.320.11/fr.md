@@ -4,19 +4,24 @@ sr: "173.320.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/489"
 title: "Règlement du 6 août 2007 du Comité de conciliation du Tribunal administratif fédéral"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20070101-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.320.11
 Règlement
-du Comité de conciliation du Tribunal administratif fédéral
-du 6 août 2007 (Etat le 1er janvier 2007)
+du Comité de conciliation
+du Tribunal administratif fédéral
+
+173.320.11
+
+du 6 août 2007 (Etat le 1er juin 2008)
 
 Le Tribunal administratif fédéral,
-vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral1,
-vu les art. 1, let. a, et 9, al. 5, du règlement du 11 décembre 2006 du Tribunal administratif fédéral2,
+vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral1,
+vu les art. 1, let. a, et 16, al. 5, du règlement du 17 avril 2008
+du Tribunal administratif fédéral2,3
 arrête:
 Art. 1
 
@@ -47,7 +52,22 @@ Légitimation
 
 Tout juge directement ou indirectement concerné par un différend peut saisir le
 Comité de conciliation, indépendamment de sa fonction.
+
+RO 2007 3775
+1
+RS 173.32
+2
+RS 173.320.1
+3
+Nouvelle teneur selon l’art. 38 al. 2 du R du 17 avril 2008 du Tribunal administratif
+fédéral, en vigueur depuis le 1er juin 2008 (RS 173.320.1).
+
+1
+
+173.320.11
 Art. 4
+
+Autorités judiciaires fédérales
 
 Ouverture de la procédure
 
@@ -56,19 +76,7 @@ Ouverture de la procédure
 
 écrit à un membre du Comité de conciliation. Elle doit indiquer les juges concernés
 et la nature du différend.
-
-RO 2007 3775
-1
-RS 173.32
-2
-RS 173.320.1
-
-1
-
-173.320.11
 Art. 5
-
-Autorités judiciaires fédérales
 
 Instruction
 
@@ -117,24 +125,23 @@ la direction d’un médiateur externe.
 
 teur externe peut formuler des recommandations et proposer des solutions aux juges
 concernés.
+
+2
+
+Comité de conciliation du TAF
+
+173.320.11
+
 5 L’issue de la conciliation est consignée dans un procès-verbal signé par toutes les
 
-personnes impliquées, qui est remis aux juges concernés et à la présidence du
-Comité de conciliation.
+personnes impliquées, qui est remis aux juges concernés et à la présidence du Comité de conciliation.
 Art. 9
 
 Information de tiers
 
 Le Comité de conciliation peut, avec le consentement des juges concernés, informer
 adéquatement des tiers de l’issue de la procédure de conciliation.
-
-2
-
-R du Comité de conciliation du Tribunal administratif fédéral
-
 Art. 10
-
-173.320.11
 
 Actes
 

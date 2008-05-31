@@ -4,8 +4,8 @@ sr: "173.320.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/489"
 title: "Reglement vom 6. August 2007 über die Schlichtungsstelle des Bundesverwaltungsgerichts"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20070101-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ des Bundesverwaltungsgerichts
 
 173.320.11
 
-vom 6. August 2007 (Stand am 1. Januar 2007)
+vom 6. August 2007 (Stand am 1. Juni 2008)
 
 Das Bundesverwaltungsgericht,
-gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes
-vom 17. Juni 20051
-und auf die Artikel 1 Buchstabe a und 9 Absatz 5 des Geschäftsreglements
-vom 11. Dezember 20062 für das Bundesverwaltungsgericht,
+gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
+17. Juni 20051 und
+auf die Artikel 1 Buchstabe a und 16 Absatz 5 des Geschäftsreglements vom
+17. April 20082 für das Bundesverwaltungsgericht,3
 beschliesst:
 Art. 1
 
@@ -63,7 +63,10 @@ AS 2007 3775
 1
 SR 173.32
 2
-SR 173.320.1
+SR 173.320
+3
+Fassung gemäss Art. 38 Abs. 2 des Geschäftsreglements des BVGer vom 17. April 2008,
+in Kraft seit 1. Juni 2008 (SR 173.320.1).
 
 1
 
