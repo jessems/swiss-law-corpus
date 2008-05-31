@@ -4,8 +4,8 @@ sr: "362"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
 title: "Arrêté fédéral du 17 décembre 2004 portant approbation et mise en uvre des accords bilatéraux d'association à l'Espace Schengen et à l'Espace Dublin"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-112-20080301-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/112/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-112-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ bilatéraux d’association à l’Espace Schengen et
 
 362
 
-du 17 décembre 2004 (Etat le 1er mars 2008)
+du 17 décembre 2004 (Etat le 1er juin 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 54, al. 1, et 166, al. 2, de la Constitution1,
@@ -40,8 +40,7 @@ c.
 
 l’Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en oeuvre, l’application et
-le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une
-demande d’asile introduite en Suisse, en Islande ou en Norvège5;
+le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège5;
 
 d.
 
@@ -97,8 +96,8 @@ Danemark à cet accord.
 Art. 3
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 1. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers8
-Cette modification est sans objet. Voir actuellement la loi fédérale du 16 décembre
-sur les étrangers9 et, spécialement, l’art. 127.
+Cette modification est sans objet. Voir actuellement la loi fédérale du
+16 décembre sur les étrangers9 et, spécialement, l’art. 127.
 
 7
 8
@@ -111,8 +110,8 @@ RS 138.1
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3, al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
-ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2, ch. 1 1931 art. 18 ch. 1 2197 annexe ch.
-3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437
+ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2, ch. 1 1931 art. 18 ch. 1 2197 annexe
+ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437
 annexe ch. I].
 RS 142.20
 
@@ -179,12 +178,15 @@ le numéro de référence attribué par la Suisse aux empreintes digitales;
 
 RS 142.31
 RS 235.1
-Accord du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne
-relatif aux critères et aux mécanismes permettant de déterminer l’Etat responsable de
-l’examen d’une demande d’asile introduite dans un Etat membre ou en Suisse
-(RS 0.142.392.68); Protocole du … à l’accord d’association à Dublin portant sur la participation du Danemark à cet accord (RS …); Accord du 17 déc. 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre,
-l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile
-introduite en Suisse, en Islande ou en Norvège (RS 0.360.598.1).
+Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif
+aux critères et aux mécanismes permettant de déterminer l’Etat responsable de l’examen
+d’une demande d’asile introduite dans un Etat membre ou en Suisse (RS 0.142.392.68);
+Prot. du … à l’ac. d’association à Dublin portant sur la participation du Danemark à cet
+accord (RS …); Ac. du 17 déc. 2004 entre la Confédération suisse, la République
+d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
+développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
+de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
+en Islande ou en Norvège (RS 0.360.598.1).
 
 3
 
@@ -408,7 +410,6 @@ Art. 19c
 L’autorité fédérale compétente statue sur les droits contestés que des tiers font valoir
 contre la Confédération ou que la Confédération fait valoir contre un canton.
 L’art. 10, al. 1, est applicable par analogie.
-
 4. Code pénal19
 Art. 355, al. 3, let. f, et 7
 3 En
@@ -425,23 +426,23 @@ f.
 
 Schengen, conformément aux accords d’association à Schengen20.
 
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 RS 311.0
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
@@ -458,259 +459,17 @@ Coordination et prestation de service de la police
 douanes et de la police des frontières peuvent consulter le système en
 ligne afin de savoir si une personne est enregistrée auprès des offices
 centraux, du service Interpol ou des services Schengen.
-Art. 355a
-e. Coopération
-dans le cadre des
-accords
-d’association à
-Schengen.
-Droit applicable.
+Art. 355c à 355e 21
+...22
 
-Les organes de police fédéraux et cantonaux appliquent les dispositions des accords d’association à Schengen21 en conformité avec la
-législation nationale.
+.
 
-Art. 355b
-Partie nationale
-du Système
-d’information
-Schengen.
-
-1 L’Office fédéral de la police crée et exploite, en collaboration avec
-
-d’autres autorités fédérales et cantonales, la partie nationale du Système d’information Schengen (N-SIS). Le N-SIS est un système automatisé de traitement des données dans lequel sont enregistrés les
-signalements internationaux; il contient des données relatives aux
-personnes, aux véhicules et aux autres objets recherchés.
-2 Les services fédéraux et cantonaux utilisent le N-SIS dans l’accom-
-
-plissement des tâches légales suivantes:
-
-21
-
-22
-
-8
-
-a.
-
-arrestation de personnes ou, si une arrestation n’est pas possible, recherche de leur lieu de séjour aux fins d’une enquête
-pénale, de l’exécution d’une peine ou d’une mesure ou encore
-d’une extradition;
-
-b.
-
-prononcé et contrôle d’interdictions et de restrictions d’entrée
-à l’encontre de personnes non ressortissantes d’un Etat lié par
-un des accords d’association à Schengen22;
-
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
-28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
-création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
-République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
-développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
-de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
-en Islande ou en Norvège (RS 0.360.598.1).
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
-28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
-création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
-République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
-développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
-de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
-en Islande ou en Norvège (RS 0.360.598.1).
-
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-362
-
-c.
-
-recherche du lieu de séjour de personnes disparues;
-
-d.
-
-internement et mise en détention de personnes afin d’assurer
-leur propre protection ou de faire appliquer des mesures tutélaires, des mesures privatives de liberté ou des mesures visant
-à la prévention de menaces;
-
-e.
-
-recherche du domicile ou du lieu de séjour de témoins, de prévenus, d’inculpés ou de personnes condamnées dans le cadre
-ou au terme d’une procédure pénale;
-
-f.
-
-surveillance discrète ou contrôle ciblé de personnes et de véhicules en vue d’une poursuite pénale ou pour prévenir les risques pour la sécurité publique;
-
-g.
-
-recherche de véhicules et d’objets perdus ou volés.
-
-3 Afin d’accomplir les tâches définies à l’al. 2, les services suivants
-
-peuvent annoncer des signalements en vue de leur enregistrement dans
-le N-SIS:
-a.
-
-Office fédéral de la police;
-
-b.
-
-Ministère public de la Confédération;
-
-c.
-
-Office fédéral de la justice;
-
-d.
-
-autorités cantonales de police et de poursuite pénale;
-
-e.
-
-autorités d’exécution des peines;
-
-f.
-
-autorités de justice militaire;
-
-g.
-
-Office fédéral des migrations;
-
-h.
-
-représentations suisses à l’étranger;
-
-i.
-
-autorités cantonales et communales de police des étrangers;
-
-j.
-
-autres autorités cantonales désignées par une ordonnance du
-Conseil fédéral qui accomplissent les tâches définies à l’al. 2,
-let. c et d.
-
-4 Les services suivants peuvent consulter en ligne les données figurant
-
-dans le N-SIS pour l’accomplissement des tâches définies à l’al. 2:
-a.
-
-Office fédéral de la police, Ministère public de la Confédération, Office fédéral de la justice, autorités cantonales de police
-et de poursuite pénale, autorités douanières et de police des
-frontières;
-
-b.
-
-Office fédéral des migrations, représentations suisses à
-l’étranger, et autorités cantonales et communales de police des
-étrangers, pour autant que ces données leur soient nécessaires
-pour contrôler les signalements conformément à l’al. 2, let. b.
-
-5 La consultation des données du N-SIS peut s’effectuer par le biais
-
-d’une interface commune à d’autres systèmes d’information de police,
-9
-
-362
-
-Coordination et prestation de service de la police
-
-pour autant que les utilisateurs y soient dûment habilités.
-6 Des données contenues dans le RIPOL et dans le Registre central des
-
-étrangers (RCE) peuvent, si nécessaire, être transférées dans le N-SIS
-par une procédure automatisée.
-7 Le Conseil fédéral se fonde sur les accords d’association à Schengen
-
-pour régler les points suivants:
-a.
-
-l’autorisation d’accès concernant le traitement des différentes
-catégories de données;
-
-b.
-
-la durée de conservation des données, la sécurité des données
-et la collaboration avec d’autres autorités fédérales et les cantons;
-
-c.
-
-les autorités énumérées à l’al. 3 qui sont autorisées à saisir des
-catégories de données directement dans le N-SIS;
-
-d.
-
-les autorités et les catégories de tiers auxquelles des données
-peuvent être communiquées dans des cas d’espèce;
-
-e.
-
-les droits des personnes concernées, notamment en matière de
-renseignements et de consultation, de rectification et de destruction de leurs données;
-
-f.
-
-le devoir d’informer après coup les personnes concernées de la
-destruction de leur signalement dans le N-SIS conformément à
-l’al. 3:
-1. lorsque la saisie du signalement dans le N-SIS n’était pas
-reconnaissable pour ces personnes,
-2. lorsqu’aucun intérêt prépondérant de la poursuite pénale
-ou de tiers ne s’y oppose, et
-3. lorsqu’il n’en résulte pas un surcroît de travail disproportionné;
-
-g.
-
-la responsabilité des organes fédéraux et cantonaux chargés de
-la protection des données.
-
-8 S’agissant des droits visés à l’al. 7, let. e et f, l’art. 18 de la loi fédé-
-
-rale du 21 mars 1997 instituant des mesures visant au maintien de la
-sûreté intérieure23 et l’art. 14 de la loi fédérale du 7 octobre 1994 sur
-les Offices centraux de police criminelle de la Confédération24 sont
-réservés.
-Art. 355c
-Bureau SIRENE
-
-23
-24
-25
-
-10
-
-1 L’Office
-
-fédéral de la police gère un service centralisé (bureau
-SIRENE25) responsable du N-SIS.
-
-RS 120
-RS 360
-Supplementary Information REquest at the National Entry (supplément d’information
-requis à l’entrée nationale).
-
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-362
-
-2 Le bureau SIRENE est l’autorité de contact, de coordination et de
-
-consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des
-signalements nationaux et étrangers dans le SIS.
-5. Loi fédérale du 13 décembre 1996 sur le matériel de guerre26
+5. Loi fédérale du 13 décembre 1996 sur le matériel de guerre23
 Art. 17, al. 3bis
 3bis Il peut faciliter la procédure d’autorisation ou prévoir des dérogations au régime
-de l’autorisation concernant l’exportation et le transit par ou vers des pays tiers.
 
-6. Loi du 20 juin 1997 sur les armes27
+de l’autorisation concernant l’exportation et le transit par ou vers des pays tiers.
+6. Loi du 20 juin 1997 sur les armes24
 Art. 1, al. 2, phrase introductive
 2 Elle régit l’acquisition, l’importation, l’exportation, le transit, la conservation, la
 
@@ -734,9 +493,26 @@ Interdictions applicables aux armes et éléments d’armes
 l’importation:
 a.
 
+21
+22
+23
+24
+
+8
+
 des armes à feu automatiques et des armes à feu automatiques transformées
 en armes à feu semi-automatiques, ainsi que leurs composants spécialement
 conçus;
+
+RO 2008 2179
+Insérés dans ledit code.
+RS 514.51
+RS 514.54
+
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
+
+362
 
 1bis Sont également interdites l’acquisition et l’importation d’engins et de lanceurs
 militaires de munitions, de projectiles ou de missiles à effet explosif, d’éléments
@@ -744,18 +520,6 @@ essentiels de ceux-ci ainsi que d’éléments essentiels d’armes à feu autom
 1ter Est également interdite la possession d’armes à feu automatiques, d’armes à feu
 
 imitant un objet d’usage courant, d’engins et de lanceurs militaires de munitions, de
-26
-27
-
-RS 514.51
-RS 514.54
-
-11
-
-362
-
-Coordination et prestation de service de la police
-
 projectiles ou de missiles à effet explosif ainsi que d’éléments essentiels de ces
 armes et engins.
 6 Abrogé
@@ -767,9 +531,7 @@ Restrictions applicables à certains engins et aux munitions spéciales
 Le Conseil fédéral peut interdire ou assujettir à des conditions particulières:
 a.
 
-l’acquisition, la fabrication et l’importation d’engins conçus pour porter
-durablement atteinte à la santé de l’être humain par pulvérisation ou par
-vaporisation de substances (art. 4, al. 1, let. b);
+l’acquisition, la fabrication et l’importation d’engins conçus pour porter durablement atteinte à la santé de l’être humain par pulvérisation ou par vaporisation de substances (art. 4, al. 1, let. b);
 
 b.
 
@@ -799,6 +561,13 @@ domicile l’habilitant à acquérir l’objet en question.
 2 En cas de doute sur l’authenticité de l’attestation ou d’impossibilité d’obtenir cette
 
 dernière, le canton transmet le dossier à l’office central. Celui-ci contrôle l’attestation ou l’octroie le cas échéant.
+
+9
+
+362
+
+Coordination et prestation de service de la police
+
 Titre précédant l’art. 8
 
 Chapitre 2
@@ -810,15 +579,8 @@ Obligation d’être titulaire d’un permis d’acquisition d’armes
 1 Toute personne qui acquiert une arme ou un élément essentiel d’arme doit être
 
 titulaire d’un permis d’acquisition d’armes.
-
-12
-
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-362
-
 1bis Toute personne qui demande un permis d’acquisition pour une arme à feu dans
+
 un but autre que le sport, la chasse ou une collection doit motiver sa demande.
 2bis Toute personne qui acquiert une arme à feu ou un élément essentiel d’arme
 par dévolution successorale doit demander un permis d’acquisition d’armes dans les
@@ -856,7 +618,15 @@ essentiels d’une arme légalement acquise, d’acquisition de plusieurs armes 
 3 Le permis d’acquisition d’armes est valable six mois. L’autorité compétente peut
 
 prolonger la validité de trois mois au plus.
+
+10
+
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
+
 Art. 9c
+
+362
 
 Devoir d’annoncer de l’aliénateur
 
@@ -870,13 +640,6 @@ d’armes
 1 Les armes ci-après ainsi que leurs éléments essentiels peuvent être acquis sans
 
 permis:
-
-13
-
-362
-
-Coordination et prestation de service de la police
-
 a.
 
 les fusils à un coup et à plusieurs canons, ainsi que les copies d’armes à un
@@ -885,7 +648,7 @@ coup se chargeant par la bouche;
 b.
 
 les fusils à répétition désignés par le Conseil fédéral utilisés habituellement
-pour le tir hors service et le tir sportif organisés par les sociétés de tir reconnues au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire28, ainsi que pour la chasse à l’intérieur du pays.
+pour le tir hors service et le tir sportif organisés par les sociétés de tir reconnues au sens de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire25, ainsi que pour la chasse à l’intérieur du pays.
 
 2 Le
 
@@ -915,6 +678,8 @@ permis d’acquisition d’armes (art. 10) doit être consignée dans un contrat
 contrat doit être conservé par chaque partie pendant au moins dix ans.
 2 Le contrat doit contenir les indications suivantes:
 
+25
+
 a.
 
 le nom, les prénoms, la date de naissance, l’adresse ainsi que la signature de
@@ -924,6 +689,14 @@ b.
 
 le nom, les prénoms, la date de naissance, l’adresse ainsi que la signature de
 la personne qui acquiert l’arme ou l’élément essentiel d’arme;
+
+RS 510.10
+
+11
+
+362
+
+Coordination et prestation de service de la police
 
 c.
 
@@ -941,20 +714,7 @@ suivent la conclusion du contrat, une copie de celui-ci au service de communicat
 appropriés.
 4 Les personnes qui acquièrent des armes à feu ou des éléments essentiels d’armes
 
-au sens de l’art. 10 par dévolution successorale transmettent au service de communi-
-
-28
-
-14
-
-RS 510.10
-
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-362
-
-cation les indications mentionnées à l’al. 2, let. a à c, dans un délai de six mois, sauf
+au sens de l’art. 10 par dévolution successorale transmettent au service de communication les indications mentionnées à l’al. 2, let. a à c, dans un délai de six mois, sauf
 si, pendant ce délai, elles aliènent les objets en question à une personne autorisée.
 5 Le service de communication du canton de domicile de l’acquéreur ou, pour les
 
@@ -989,19 +749,19 @@ Art. 16, al. 1
 1 Toute personne qui participe à des manifestations de tir organisées par des sociétés
 
 de tir peut acquérir librement les munitions nécessaires. La société de tir organisatrice exerce un contrôle approprié sur la remise des munitions.
+12
+
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
+
 Art. 16a
+
+362
 
 Autorisation de possession
 
 Toute personne qui a acquis en toute légalité des munitions ou des éléments de
 munitions est autorisée à posséder ces objets.
-
-15
-
-362
-
-Coordination et prestation de service de la police
-
 Art. 18
 
 Fabrication et réparation à titre professionnel
@@ -1060,23 +820,22 @@ c.
 
 après révocation ou retrait de la patente de commerce d’armes.
 
+13
+
+362
+
+Coordination et prestation de service de la police
+
 Art. 22a, al. 2
 2 Les art. 22b, 23, 25a et 25b sont réservés.
 
-16
-
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
 Art. 22b
-
-362
 
 Document de suivi
 
 1 Toute personne qui souhaite exporter des armes à feu vers un Etat lié par un des
 
-accords d’association à Schengen29 doit en informer l’office central avant
+accords d’association à Schengen26 doit en informer l’office central avant
 l’exportation prévue.
 2 L’office central délivre un document de suivi qui accompagne les armes à feu
 
@@ -1104,28 +863,29 @@ armes à feu et les munitions correspondantes doit être titulaire d’une autor
 sens de l’art. 25. Celle-ci est délivrée pour un an au maximum et pour un ou plusieurs voyages. Une fois échue, l’autorisation peut être prolongée pour une durée
 renouvelable d’un an au plus.
 
-29
+26
 
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+14
+
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-17
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
 
 362
 
-Coordination et prestation de service de la police
-
 2 Une autorisation n’est accordée pour les armes transportées à partir d’un Etat lié
 
-par un des accords d’association à Schengen30 que si elles figurent sur la carte
+par un des accords d’association à Schengen27 que si elles figurent sur la carte
 européenne d’armes à feu. L’autorisation doit être inscrite sur cette carte.
 3 Le Conseil fédéral peut exempter les chasseurs et les tireurs de l’obligation d’être
 
@@ -1140,43 +900,42 @@ Exportation provisoire d’armes à feu dans le trafic des voyageurs
 1 Toute personne qui, dans le trafic des voyageurs, exporte provisoirement des armes
 
 à feu et les munitions correspondantes vers un Etat lié par un des accords
-d’association à Schengen31 doit demander une carte européenne d’armes à feu à
+d’association à Schengen28 doit demander une carte européenne d’armes à feu à
 l’autorité compétente de son canton de domicile.
 2 La carte européenne d’armes à feu est délivrée lorsque le requérant rend vraisemblable qu’il est autorisé à posséder l’arme. La carte européenne est valable pour cinq
 ans au plus et sa validité peut être prolongée pour une durée renouvelable de deux
 ans.
 
-30
+27
 
-31
+28
 
-18
-
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
+15
 
 362
+
+Coordination et prestation de service de la police
 
 Chapitre 7a Traitement et protection des données
 Section 1
@@ -1196,7 +955,7 @@ qui ont acquis, en Suisse, une arme ou un élément essentiel d’arme;
 b.
 
 l’identité des personnes domiciliées dans un autre Etat lié par un des accords
-d’association à Schengen32 qui ont acquis, en Suisse, une arme à feu ou un
+d’association à Schengen29 qui ont acquis, en Suisse, une arme à feu ou un
 élément essentiel d’arme;
 
 c.
@@ -1223,24 +982,25 @@ aux autorités compétentes de l’Etat de domicile de l’acquéreur.
 2 Les informations communiquées selon l’art. 32a, let. a, peuvent être transmises aux
 autorités compétentes de l’Etat de domicile de l’acquéreur.
 
-32
+29
 
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+16
+
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-19
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
 
 362
-
-Coordination et prestation de service de la police
 
 Section 2
 Protection des données dans le cadre des accords d’association
@@ -1251,7 +1011,7 @@ Communication de données personnelles à un Etat lié par un des
 accords d’association à Schengen
 
 La communication de données personnelles aux autorités compétentes des Etats liés
-par un des accords d’association à Schengen33 est assimilée à une communication
+par un des accords d’association à Schengen30 est assimilée à une communication
 entre organes fédéraux.
 Art. 32e
 
@@ -1287,27 +1047,26 @@ l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas
 
 lesquelles elles doivent être fournies.
 
-33
+30
 
-20
-
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-Art. 32f
+17
 
 362
+
+Coordination et prestation de service de la police
+
+Art. 32f
 
 Devoir d’informer lors de la collecte de données personnelles
 
@@ -1348,13 +1107,13 @@ Art. 32g
 
 Droit d’accès
 
-Le droit d’accès est régi par l’art. 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)34. En outre, le maître du fichier fournit les informations dont
+Le droit d’accès est régi par l’art. 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)31. En outre, le maître du fichier fournit les informations dont
 il dispose concernant l’origine des données.
 Art. 32h
 
 Restriction du devoir d’informer et du droit d’accès
 
-1 L’art. 9, al. 1, 2 et 4, LPD35 s’applique à la restriction du devoir d’informer et du
+1 L’art. 9, al. 1, 2 et 4, LPD32 s’applique à la restriction du devoir d’informer et du
 
 droit d’accès.
 2 Si une information ou un renseignement sont refusés, restreints ou différés, ils
@@ -1366,32 +1125,31 @@ Art. 32i
 Qualité pour recourir du Préposé fédéral à la protection des données
 
 Le Préposé fédéral à la protection des données a qualité pour recourir contre toute
-décision rendue en vertu de l’art. 27, al. 5, LPD36 et contre celle de l’autorité de
+décision rendue en vertu de l’art. 27, al. 5, LPD33 et contre celle de l’autorité de
 recours.
 
-34
-35
-36
+31
+32
+33
+
+18
 
 RS 235.1
 RS 235.1
 RS 235.1
 
-21
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
 
 362
-
-Coordination et prestation de service de la police
 
 Art. 33, al. 1, let. a et f, et 3, let. a
 1 Sera puni de l’emprisonnement ou de l’amende quiconque, intentionnellement:
 
 a.
 
-aura, sans droit, aliéné, acquis, possédé, fabriqué, réparé, modifié, porté,
-importé des armes, des éléments essentiels d’armes ou des composants
-d’armes spécialement conçus, des accessoires d’armes, des munitions ou des
-éléments de munitions, ou en aura fait le courtage;
+aura, sans droit, aliéné, acquis, possédé, fabriqué, réparé, modifié, porté, importé des armes, des éléments essentiels d’armes ou des composants d’armes
+spécialement conçus, des accessoires d’armes, des munitions ou des éléments de munitions, ou en aura fait le courtage;
 
 f.
 
@@ -1426,33 +1184,32 @@ aura fait figurer des indications fausses ou incomplètes dans le contrat;
 fbis. n’aura pas rempli ses obligations au sens de l’art. 22b ou aura fait figurer des
 informations fausses ou incomplètes dans le document de suivi;
 fter. aura, en sa qualité de voyageur issu d’un Etat lié par un des accords
-d’association à Schengen37, transporté des armes à feu, des éléments essentiels d’armes à feu ou des munitions sans être titulaire d’une carte européenne d’armes à feu (art. 25a, al. 4);
+d’association à Schengen34, transporté des armes à feu, des éléments essentiels d’armes à feu ou des munitions sans être titulaire d’une carte européenne d’armes à feu (art. 25a, al. 4);
 i.
 
-37
-
-22
+34
 
 ne se sera pas conformé à ses obligations d’information selon les art. 6a, 8,
 al. 2bis, 9c et 11, al. 3 et 4.
 
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-Art. 38a
+19
 
 362
+
+Coordination et prestation de service de la police
+
+Art. 38a
 
 Service de communication
 
@@ -1470,7 +1227,7 @@ et 32c, l’office central remplit notamment les tâches suivantes:
 c.
 
 il assure l’échange de renseignements avec les Etats liés par un des accords
-d’association à Schengen38.
+d’association à Schengen35.
 
 Art. 40, al. 3, 2e phrase
 3 … Il désigne les autorités qui peuvent enregistrer et consulter directement des
@@ -1488,7 +1245,9 @@ son canton de domicile dans le délai d’un an à compter de l’entrée en vig
 modification du 17 décembre 2004 de la présente loi.
 2 Ne sont pas soumis à la déclaration obligatoire visée à l’al. 1:
 
-38
+35
+
+20
 
 a.
 
@@ -1499,31 +1258,30 @@ b.
 
 les armes d’ordonnance cédées antérieurement par l’administration militaire.
 
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-23
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
 
 362
 
-Coordination et prestation de service de la police
-
-7. Loi du 14 décembre 1990 sur l’impôt fédéral direct39
+7. Loi du 14 décembre 1990 sur l’impôt fédéral direct36
 Art. 182, al. 1 et 2
-...
+…
 8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des
-cantons et des communes40
+cantons et des communes37
 Art. 57bis
-...
-9. Loi du 3 octobre 1951 sur les stupéfiants41
+…
+9. Loi du 3 octobre 1951 sur les stupéfiants38
 Art. 5, al. 1bis
 1bis Le Conseil fédéral peut prévoir des dispositions spéciales pour l’importation et
 
@@ -1540,35 +1298,34 @@ Communication de données personnelles à un Etat lié par un des
 accords d’association à Schengen
 
 La communication de données personnelles à des autorités compétentes des Etats
-liés par un des accords d’association à Schengen42 est assimilée à une communication entre organes fédéraux.
+liés par un des accords d’association à Schengen39 est assimilée à une communication entre organes fédéraux.
 
+36
+37
+38
 39
-40
-41
-42
-
-24
 
 RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 642.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 812.121
-Accord du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la
-Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre,
-à l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Accord du
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à
+l’application et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
 création de droits et d’obligations entre ces Etats dans le domaine de la coopération
-Schengen (RS 0.360.314.1); Accord du 17 déc. 2004 entre la Confédération suisse, la
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
 République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
 de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
 en Islande ou en Norvège (RS 0.360.598.1).
 
-Approbation et mise en oeuvre des accords bilatéraux d’association
-à Schengen et à Dublin - AF
-
-Art. 18b
+21
 
 362
+
+Coordination et prestation de service de la police
+
+Art. 18b
 
 Devoir d’informer de la collecte de données personnelles
 
@@ -1609,13 +1366,13 @@ Art. 18c
 
 Droit d’accès
 
-Le droit d’accès est régi par l’art. 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)43. En outre, le maître du fichier fournit les informations dont
+Le droit d’accès est régi par l’art. 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)40. En outre, le maître du fichier fournit les informations dont
 il dispose concernant l’origine des données.
 Art. 18d
 
 Restriction du devoir d’informer et du droit d’accès
 
-1 L’art. 9, al. 1, 2 et 4, LPD44 s’applique à la restriction du devoir d’informer et du
+1 L’art. 9, al. 1, 2 et 4, LPD41 s’applique à la restriction du devoir d’informer et du
 
 droit d’accès.
 2 Si une information ou un renseignement sont refusés, restreints ou différés, ils
@@ -1627,22 +1384,23 @@ Art. 18e
 Qualité pour recourir du Préposé fédéral à la protection des données
 
 Le Préposé fédéral à la protection des données a qualité pour recourir contre toute
-décision rendue en vertu de l’art. 27, al. 5, LPD45 et contre celle de l’autorité de
+décision rendue en vertu de l’art. 27, al. 5, LPD42 et contre celle de l’autorité de
 recours.
 
-43
-44
-45
+40
+41
+42
+
+22
 
 RS 235.1
 RS 235.1
 RS 235.1
 
-25
+Approbation et mise en oeuvre des accords bilatéraux d’association
+à Schengen et à Dublin - AF
 
 362
-
-Coordination et prestation de service de la police
 
 Art. 4
 1 Le présent arrêté est sujet au référendum prévu par les art. 141, al. 1, let. d, ch. 3, et
@@ -1653,12 +1411,21 @@ lois fédérales.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur des lois fédérales mention-
 
 nées à l’art. 3.
-Date de l’entrée en vigueur46
-Art. 3, ch. 7et 8: 1er mars 2008.
+Date de l’entrée en vigueur
+Art. 3, ch. 7 et 8: 1er mars 200843
+Art. 3 ch. 4, art. 355c à 355e: 1er juin 200844
 Les autres modifications législatives: ultérieurement
 
-46
+43
+44
 
-26
+ACF du 13 fév. 2008 (RO 2008 479)
+O du 7 mai 2008 (RO 2008 2227)
 
-ACF du 13 fév. 2008 (RO 2008 479).
+23
+
+362
+
+24
+
+Coordination et prestation de service de la police
