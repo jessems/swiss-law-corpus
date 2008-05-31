@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/126975/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/126980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -628,15 +628,21 @@ les questions informatiques interdirectionnelles;
 
 l
 
-est compétent pour l’organisation et la coordination du traitement du courrier cantonal;
+est responsable au plan cantonal de l'harmonisation des registres officiels de personnes et des
+relevés, fondés sur les registres, du recensement fédéral de la population; [Teneur du 12. 3. 2008]
 
-m est compétent pour le service juridique et la préparation de la législation dans son domaine
-d’attribution;
+m est compétent pour l’organisation et la coordination du traitement du courrier cantonal;
+[Anciennes lettres l à n]
 
 n
 
+est compétent pour le service juridique et la préparation de la législation dans son domaine
+d’attribution; [Anciennes lettres l à n]
+
+0
+
 s’occupe, dans son domaine d’activité, de la planification des tâches et des ressources, de leur
-exécution et des rapports y relatifs, ainsi que de la gestion des risques.
+exécution et des rapports y relatifs, ainsi que de la gestion des risques. [Anciennes lettres l à n]
 
 Art. 12
 ... [Abrogé le 20. 10. 2004]
@@ -673,8 +679,8 @@ organigramme
 Appendice
 18.10.1995 O
 ROB 95–84; en vigueur dès le 1. 1. 1996
-Modifications
 
+Modifications
 29.10.1997 O
 ROB 97–98; en vigueur dès le 1. 1. 1998
 1.11.2000 O
@@ -690,3 +696,5 @@ ROB 04–98; O sur la suppression des contrôles des résultats des subventions 
 le 1. 1. 2005
 27.4.2005 O
 ROB 05–35; en vigueur dès le 1. 7. 2005
+12.3.2008 O
+ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
