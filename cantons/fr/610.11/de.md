@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.11"
 title: "Ausführungsreglement zum Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/21643/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/21645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4936"
 format: "pdf"
 ---
@@ -58,7 +58,6 @@ Finanzhaushalt des Staates – R
 
 Das Sekretariat des Grossen Rates und die Staatskanzlei üben in
 finanzieller Hinsicht die Befugnisse einer Direktion aus.
-
 Art. 2
 Teilweise Geltung (Art. 2 Abs. 3 FHG)
 Die Behörde, die über die Erteilung einer Finanzhilfe entscheidet, kann die
@@ -77,9 +76,9 @@ Staatsschatzverwalter (Art. 46 Abs. 2 FHG)
 Der Vorsteher der Finanzverwaltung führt den Titel Staatsschatzverwalter.
 2. KAPITEL
 Grundsätze der Finanzpolitik und der Haushaltsführung
+
 Art. 3
 Finanzpolitik (Art. 3 FHG)
-1
 Der Selbstfinanzierungsgrad gilt als ausreichend, wenn der
 Ertragsüberschuss der Laufenden Rechnung, vor den Abschreibungen auf
 dem
@@ -91,6 +90,8 @@ Nettoinvestitionsausgaben deckt.
 2 Der finanzielle Aufwand des Staates für den Schuldendienst
 (Passivzinsen) darf grundsätzlich nicht mehr als 10 % der Kantonssteuern
 ausmachen.
+1
+
 Art. 4
 
 Gesetzmässigkeit (Art. 4 FHG)
@@ -117,11 +118,8 @@ Finanzhaushalt des Staates – R
 Diese Erlasse bilden keine ausreichende gesetzliche Grundlage für das
 Eingehen von Ausgabenverpflichtungen für einen Neubau.
 Art. 5
-
 Beurteilung der finanziellen Folgen (Art. 8 FHG)
-
 1 Zur Beurteilung der finanziellen Folgen von Gesetzesentwürfen müssen
-
 die wiederkehrenden Ausgaben (insbesondere für Personal, Mieten,
 laufende Ausgaben) für die ersten fünf Jahre des Gesetzesvollzugs
 abgeschätzt werden.
@@ -130,10 +128,9 @@ Geltungsdauer 5 Jahre oder länger ist.
 3. KAPITEL
 Rechnungswesen
 1. Allgemeine Bestimmungen
-
 Art. 6
 Grundsätze (Art. 11 Abs. 2 FHG)
-Das Rechnungswesen ist auf den folgenden allgemeinen Grundsätzen
+1 Das Rechnungswesen ist auf den folgenden allgemeinen Grundsätzen
 aufgebaut:
 a) Jährlichkeit: Der Voranschlag und die Rechnung werden für ein
 Kalenderjahr erstellt.
@@ -177,6 +174,10 @@ vorbehalten.
 m) Zeitliche Bindung: Ein nicht verwendeter Voranschlagskredit verfällt
 am Ende des Rechnungsjahres. Die Bestimmung über die
 Kreditübertragung bleibt vorbehalten.
+2 Die Verwaltungseinheiten mit leistungsorientierter Führung können
+innerhalb der in den Artikeln 24a – 24e festgelegten Grenzen von den
+Rechnungslegungsgrundsätzen der qualitativen, quantitativen und
+zeitlichen Bindung abweichen.
 Art. 7
 Belege
 Jedem Buchungsvorgang muss ein schriftlicher Beleg
@@ -199,7 +200,6 @@ b) Grenze
 Nur Investitionen in einem Betrag von über 250 000 Franken je Objekt
 werden der Investitionsrechnung belastet. Investitionen in einem
 geringeren Betrag werden der Laufenden Rechnung belastet.
-
 4
 
 610.11
@@ -229,8 +229,11 @@ die Anstalten und Dienststellen eine Kostenrechnung führen.
 2 Vor der Einführung der Kostenrechnung muss die Finanzverwaltung
 informiert werden.
 Art. 12
+
 Abschreibungen (Art. 27 FHG)
+
 1 Das Verwaltungsvermögen wird in der Regel auf dem Restbuchwert am
+
 Ende des laufenden Jahres abgeschrieben.
 2 Es gelten folgende Abschreibungsdauer und Abschreibungssätze:
 Art der Vermögensgüter
@@ -391,11 +394,8 @@ IV-Ergänzungsleistungen.
 Nachtragskreditbegehren mindestens zehn Tage, bevor sie in die
 Traktandenliste der Staatsratssitzung aufgenommen werden, zu.
 Art. 19
-
 Kreditübertragung (Art. 37 FHG)
-
 1 Ein Kredit kann nur unter folgenden Bedingungen übertragen werden:
-
 a) Der Kredit entspricht einer im Voranschlag vorgesehenen Investitions-,
 Unterhalts- oder Umbauausgabe.
 b) Die Ausgabenverpflichtung ist bereits eingegangen, aber noch nicht in
@@ -411,11 +411,8 @@ werden. Bei Meinungsverschiedenheit entscheidet der Staatsrat.
 4 Kreditübertragungen sind vor Ablauf des Kalenderjahres mit ordentlicher
 Begründung bei der Finanzverwaltung zu beantragen.
 Art. 20
-
 Kreditabtretung
-
 1 Die Kreditabtretung von einer Budgetposition in eine andere ist nicht
-
 zulässig. Ein Voranschlagskredit kann daher grundsätzlich nur für den
 Zweck verwendet werden, für den er gewährt worden ist.
 2 Die
@@ -525,15 +522,98 @@ Finanzhaushalt des Staates – R
 
 610.11
 
+KAPITEL 5a
+Verwaltungseinheiten mit leistungsorientierter Führung
+Art. 24a Mehrjahreskredite nach Leistungsgruppe
+1 Der Staatsrat kann den Verwaltungseinheiten mit leistungsorientierter
+Führung im Rahmen des Finanzplans Mehrjahreskredite gewähren.
+2 Die vom Staatsrat gewährten Mehrjahreskredite sind für den Grossen Rat
+nicht bindend. Der Grosse Rat entscheidet über die von der
+Verwaltungseinheit vorgelegten Jahresbudgets.
+3 Die Verwaltungseinheit stellt ihre Jahresbudgets im Rahmen der
+Mehrjahreskredite auf.
+Art. 24b Nachtragskredit
+Bei einer vorhersehbaren Kreditüberschreitung, die zu einer
+Verschlechterung des Saldos von Aufwand und Ertrag der
+Verwaltungseinheit führt, muss ein Nachtragskredit beantragt werden.
+2 Die finanzielle Deckung des Nachtragskredits wird von derjenigen
+Direktion sichergestellt, der die Verwaltungseinheit angehört, und nur
+subsidiär von einer anderen Direktion.
+1
+
+Art. 24c
+
+Kreditübertragung
+
+1 Wenn die für ein und dieselbe Leistungsgruppe vorgesehenen Kredite bis
+
+zum Ende eines Rechnungsjahres nicht oder nur teilweise verwendet
+wurden, ist unter folgenden Voraussetzungen eine Kreditübertragung in
+Form einer Rückstellung möglich:
+a) Der Saldo der Leistungsgruppe bleibt in den im Voranschlagsentwurf
+bewilligten Grenzen, und der Einheit wurde kein Nachtragskredit
+gewährt.
+b) Die Übertragung erfolgt für eine Aufwendung, die direkt mit der
+Ausführung des ursprünglichen Ziels zu tun hat, sei das in Form von
+Anschaffungen und/oder Realisierungen von Projekten.
+c) Die Aufwendung ist höher als 5000 Franken.
+2 Ausserdem gelten die folgenden Regeln:
+a) Die betroffenen Direktionen unterbreiten die Bildung und die
+Auflösung der Rückstellungen vorgängig der Finanzverwaltung. Bei
+Uneinigkeit entscheidet der Staatsrat.
+b) Bildung und Auflösung der Rückstellungen werden in der
+Finanzbuchhaltung verbucht.
+11
+
+Finanzhaushalt des Staates – R
+
+610.11
+
+c) Rückstellungen, die nicht für die Realisierung des vorgesehenen Ziels
+verwendet wurden, werden spätestens drei Jahre nach ihrer Bildung
+aufgelöst.
+Art. 24d Kreditabtretung
+1 Innerhalb ein und derselben Leistungsgruppe ist die Abtretung von
+finanziellen Mitteln unter folgenden Voraussetzungen gestattet:
+a) Der Aufwand- und Ertragssaldo der betreffenden Leistungsgruppe darf
+sich gegenüber dem Voranschlag nicht verschlechtern.
+b) Die betroffene Direktion genehmigt die Abtretung.
+c) Die Finanzverwaltung wurde informiert.
+2 Die Direktionen können ihre Befugnis nach Absatz 1 Bst. b an die ihnen
+unterstellten Verwaltungseinheiten mit leistungsorientierter Führung
+übertragen.
+3 Eine Kreditabtretung zwischen Leistungsgruppen ist nicht gestattet.
+Art. 24e Kalkulatorische Abschreibungen
+Die Verwaltungseinheiten mit leistungsorientierter Führung können
+kalkulatorische Abschreibungen auf der Beschaffung von Gütern
+vornehmen, deren Kosten sich zwischen 20 000 und 250 000 Franken
+bewegen und die eine Nutzungsdauer von mehr als einem Jahr haben.
+2 Die Abschreibung erfolgt linear und der Abschreibungssatz bestimmt
+sich nach der Nutzungsdauer.
+3 Die Finanzverwaltung kann kalkulatorische Abschreibungen auf
+gewissen umfangreichen und nachhaltigen Dienstleistungen bewilligen.
+1
+
 6. KAPITEL
 Finanzkompetenzen (s. Anhang)
 1. Eingehen von Ausgabenverpflichtungen
 Art. 25
+
 Begriff
+
 1 Eine Ausgabenverpflichtung ist der schriftliche Entscheid, mit dem sich
+
 die zuständige Behörde einem Dritten gegenüber verpflichtet.
-2 Die Verpflichtung kann nur im Rahmen der Voranschlags- oder
+Die Verpflichtung kann nur im Rahmen der Voranschlags- oder
 Verpflichtungskredite eingegangen werden.
+2
+
+12
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 Art. 26
 Berechnungskriterien
 1 Die Befugnis, Ausgabenverpflichtungen einzugehen, richtet sich nach
@@ -563,12 +643,6 @@ Rahmen der von ihrer Direktion festgesetzten Grenzen zu tätigen.
 Art. 29
 Investitionsausgaben (Art. 44 Abs. 3 und 45 Abs. 3 FHG)
 Eine Investitionsausgabe kann getätigt werden:
-11
-
-Finanzhaushalt des Staates – R
-
-610.11
-
 a) vom Staatsrat, wenn der Betrag 100 000 Franken übersteigt;
 b) von den Direktionen sowie Anstalten, wenn der Betrag zwischen 50
 000 und 100 000 Franken liegt;
@@ -582,6 +656,12 @@ Der Staatsrat und die Direktionen können in ihrem jeweiligen
 Zuständigkeitsbereich und im Rahmen der Voranschlagskredite mit
 formeller rechtlicher Grundlage die Zuständigkeitsgrenzen nach den
 Artikeln 28 und 29 ändern.
+13
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 Art. 31
 b) Voraussetzungen
 1 Die Weiterübertragung von Befugnissen muss schriftlich erfolgen.
@@ -591,8 +671,11 @@ Ausgabenverpflichtungen einzugehen.
 3 Eine Kopie des Entscheides über die Befugnisübertragung wird der
 Finanzverwaltung und dem Finanzinspektorat zugestellt.
 Art. 32
+
 Entzug der Befugnisse
+
 1 Der Staatsrat kann jederzeit die Finanzkompetenzen nach den Artikeln 28
+
 und 29 ganz oder teilweise entziehen.
 2 Eine Direktion kann die Finanzkompetenzen, die sie einer Dienststelle
 oder einer Anstalt übertragen hat, jederzeit ganz oder teilweise entziehen.
@@ -605,16 +688,12 @@ Kontrolle
 Bevor die Anstalten und Dienststellen eine Zahlungsanweisung mit
 Belegen weiterleiten, müssen sie alle formellen und sachlichen internen
 Kontrollen vornehmen.
-
-12
-
-Finanzhaushalt des Staates – R
-
-610.11
-
 Art. 34
+
 Direktionen und Anstalten
+
 1 Alle von den Dienststellen ausgestellten Zahlungsanweisungen von über
+
 50 000 Franken werden vom Direktionsvorsteher gegengezeichnet. Er
 kann diese Befugnis seinem Generalsekretär oder seinem Verwaltungschef
 übertragen. Er kann die Grenze von 50 000 Franken jederzeit herabsetzen
@@ -626,6 +705,13 @@ Anstalt und seinem Stellvertreter gegengezeichnet.
 3 Bei Verhinderung ist der Stellvertreter des Direktionsvorstehers, bei
 dessen Abwesenheit ein anderer Direktionsvorsteher oder der vom
 Direktor der Anstalt bezeichnete Stellvertreter zur Zeichnung befugt.
+
+14
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 Art. 35
 Dienststellen
 1 Der Dienstchef und sein Stellvertreter oder eine vom Direktionsvorsteher
@@ -650,13 +736,6 @@ a) Weisungen (Bst. a und c)
 Der Finanzplan, der Voranschlag, die Rechnung, der Kontenplan, die
 Nachtragskredit- und Verpflichtungskreditbegehren werden nach den von
 der Finanzdirektion erlassenen Richtlinien erstellt.
-
-13
-
-Finanzhaushalt des Staates – R
-
-610.11
-
 Art. 39
 b) Aufbewahrung der Buchungsbelege (Bst. a)
 Die Anstalten und Dienststellen bewahren ihre Bücher und
@@ -674,6 +753,13 @@ c) Prüfung der finanziellen Auswirkungen (Bst. e)
 Gesetzes-, Dekrets- und Verordnungsentwürfe sowie Beschluss-, Vertragsund Vereinbarungsentwürfe mit finanziellen Auswirkungen müssen
 mindestens zehn Tage vor dem Termin für die Aufnahme in die
 Traktandenliste des Staatsrats der Finanzverwaltung unterbreitet werden.
+
+15
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 Art. 41
 d) Zahlungsverkehr (Bst. f)
 Die Finanzverwaltung gewährleistet den Zahlungsverkehr des Staates. Sie
@@ -695,13 +781,6 @@ eines Postcheck- oder eines Bankkontos bedürfen der Zustimmung der
 Finanzverwaltung.
 2 Für alle Kontobewegungen ist die Kollektivunterschrift zu zweien
 erforderlich.
-
-14
-
-Finanzhaushalt des Staates – R
-
-610.11
-
 Art. 45
 
 Anstalten und Dienststellen (Art. 47 Abs. 1 FHG)
@@ -716,11 +795,19 @@ nach Einsicht in die von Unternehmern und Lieferanten im Original
 erstellten Rechnungen und Zwischen- und Schlussrechnungen.
 Art. 47
 c) Ämtertrennung (Bst. c)
-1 Das Amt des Kassiers und das Amt des Buchhalters dürfen in einer
+Amt des Kassiers und das Amt des Buchhalters dürfen in einer
 Anstalt oder einer Dienststelle grundsätzlich nicht von derselben Person
 ausgeübt werden.
 2 Die Person, die die Zahlungsanweisung erteilt, kann nicht das Amt des
 Kassiers oder des Buchhalters übernehmen.
+1 Das
+
+16
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 Art. 48
 d) Kontrolle (Bst. c)
 1 Die Anstalten und Dienststellen führen eine Kontrolle über ihre
@@ -741,12 +828,6 @@ Arbeitsvergebungen und bedeutende Käufe (Art. 51 Abs. 1
 Bst. f FHG)
 Als bedeutend gelten Arbeitsvergebungen sowie Material- und
 Ausrüstungskäufe, wenn sie 200 000 Franken übersteigen.
-15
-
-Finanzhaushalt des Staates – R
-
-610.11
-
 Art. 50
 Informationspflicht (Art. 52 FHG)
 1 Die veröffentlichten und unveröffentlichten Entscheide des Grossen
@@ -767,6 +848,12 @@ werden die Berichte auch dem stellvertretenden Direktionsvorsteher
 zugestellt.
 2 Der Kontrollbericht wird vom Inspektor unterzeichnet, der die Revision
 durchgeführt hat. Er wird vom Vorsteher des Finanzinspektorates visiert,
+17
+
+Finanzhaushalt des Staates – R
+
+610.11
+
 der damit bestätigt, davon Kenntnis genommen und den Inhalt genehmigt
 zu haben.
 Art. 52
@@ -786,13 +873,6 @@ Art. 54
 Gesetzliche Grundlage
 Die Ausgaben, die mit dem Betrieb von bestehenden Institutionen
 zusammenhängen und für die die notwendige gesetzliche Grundlage noch
-
-16
-
-610.11
-
-Finanzhaushalt des Staates – R
-
 fehlt, können bis zum Erlass der Rechtsgrundlage aufrechterhalten werden.
 Diese muss innert fünf Jahren geschaffen werden.
 Art. 55
@@ -810,7 +890,15 @@ Finanzinspektorats (SGF 614.21).
 Art. 56
 Inkrafttreten
 1 Dieses Reglement tritt am 1. Juli 1966 in Kraft.
+
+18
+
+610.11
+
+Finanzhaushalt des Staates – R
+
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 ———————
 
@@ -832,38 +920,6 @@ Ausgaben der
 Investitionsrechnung
 Aufwand der
 Laufenden Rechnung (Beiträge
-
-über 100 000
-
-Unterschriftsberechtigung ohne
-Rückgriff auf die
-Subdelegation
-
-StR: keine Kompetenzen für
-Unterschrift der
-Zahlungsaufträkeine Ausgaben- ge
-verpflichtung
-
-17
-
-610.11
-
-Finanzhaushalt des Staates – R
-
-Organe
-
-Direktionen
-
-Anstalten
-
-Dienststellen
-
-Art der Ausgaben
-
-Ausgabenverpflichtung ohne
-Rückgriff auf die
-Subdelegation
-
 inbegriffen)
 Ausgaben der
 Investitionsrechnung
@@ -878,20 +934,23 @@ Ausgaben der
 Investitionsrechnung
 Aufwand der
 Laufenden Rechnung (Beiträge
-inbegriffen)
 
+über 100 000
+
+Direktionen
+
+Anstalten
+
+Unterschriftsberechtigung ohne
+Rückgriff auf die
+Subdelegation
+
+StR: keine Kompetenzen für
+Unterschrift der
+Zahlungsaufträkeine Ausgaben- ge
+verpflichtung
 (Art. 27 und 29)
 50 001–100 000
-
-Ausgaben der
-Investitionsrechnung
-Aufwand der
-Laufenden Rechnung (Beiträge
-inbegriffen)
-Neue Aufwände
-Aufwand Klasse
-31 «Sachaufwand»
-
 über 50 000
 
 (Art. 28 Abs. 1
@@ -900,17 +959,6 @@ und Art. 29)
 gemäss festgesetzter Grenze
 der Direktion
 (Art. 28 Abs. 3
-und Art. 29)
-50 000 u. weniger
-keine Grenze
-
-50 000 u. weniger
-(Art. 28 Abs. 2
-und Art. 29)
-
-Unterschriftsberechtigung ohne
-Rückgriff auf die
-Subdelegation
 
 Direktionsvorsteher: Zahlungsauftrag der
 Dienststellen
@@ -928,6 +976,44 @@ Stellvertreter:
 alle Zahlungsaufträge
 (Art. 34 Abs. 2)
 
+19
+
+610.11
+
+Finanzhaushalt des Staates – R
+
+Organe
+
+Dienststellen
+
+Art der Ausgaben
+
+Ausgabenverpflichtung ohne
+Rückgriff auf die
+Subdelegation
+
+inbegriffen)
+Ausgaben der
+Investitionsrechnung
+Aufwand der
+Laufenden Rechnung (Beiträge
+inbegriffen)
+Neue Aufwände
+Aufwand Klasse
+31 «Sachaufwand»
+
+und Art. 29)
+50 000 u. weniger
+keine Grenze
+
+50 000 u. weniger
+(Art. 28 Abs. 2
+und Art. 29)
+
+Unterschriftsberechtigung ohne
+Rückgriff auf die
+Subdelegation
+
 Dienstchef und
 Stellvertreter
 oder eine andere
@@ -941,24 +1027,6 @@ Direktionsvorsteher: Zahlungsaufträge
 von über 50 000
 Franken
 (Art. 35 Abs. 1
-18
-
-610.11
-
-Finanzhaushalt des Staates – R
-
-Organe
-
-Art der Ausgaben
-
-Ausgabenverpflichtung ohne
-Rückgriff auf die
-Subdelegation
-
-Unterschriftsberechtigung ohne
-Rückgriff auf die
-Subdelegation
-
 u. 2)
 
-19
+20
