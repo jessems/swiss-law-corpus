@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.21"
 title: "Verordnung zum Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "1965-08-01"
-source: "https://zh.odat.ch/cc/722.21-060.html"
+version: "2008-06-01"
+source: "https://zh.odat.ch/cc/722.21-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22412"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -168,17 +168,7 @@ Der Regierungsrat bestimmt den Zeitpunkt der Übergabe der Nationalstrassen an d
 
 # IV. Unterhalt und Betrieb der Nationalstrassen
 
-###### § 27 Zuständigkeit
-
-Unterhalt und Betrieb der Nationalstrassen und ihrer technischen Einrichtungen sind, soweit sie nicht in den Städten Zürich und Winterthur diesen Städten übertragen werden, Sache der Direktion der öffentlichen Bauten.
-
-###### § 28 Massnahmen zur Gewährleistung der Verkehrssicherheit
-
-Handhabung der Vorschriften des Bundesgesetzes über die Nationalstrassen[^4] betreffend Massnahmen zur Gewährleistung der Verkehrssicherheit ist Sache der Direktion der öffentlichen Bauten im Einvernehmen mit den übrigen beteiligten Direktionen.
-
-###### § 29 Aufsichtsbefugnisse der Baudirektion
-
-Die Direktion der öffentlichen Bauten übt die Aufsicht über die von den Städten zu unterhaltenden und betreibenden Teilstrecken der Nationalstrassen aus.
+§§ 27–29.[^6]
 
 # V. Schlussbestimmungen
 
@@ -192,14 +182,15 @@ Die Direktion der öffentlichen Bauten übt die Aufsicht über die von den Städ
 
 ###### § 31 Inkrafttreten
 
-Diese Verordnung tritt nach ihrer Genehmigung durch den Kantonsrat[^6] und den Bundesrat[^7] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^8].
+Diese Verordnung tritt nach ihrer Genehmigung durch den Kantonsrat[^7] und den Bundesrat[^8] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
 
 [^1]: OS 42, 49 und GS V, 448.
 [^2]: Heute: Verwaltungsgerichtsgesetz vom 17. Juni 2005 (SR 173.32); vgl. Art. 14 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960 (SR 725.11).
 [^3]: SR 711.
 [^4]: SR 725.11.
 [^5]: LS 722.2.
-[^6]: Vom Kantonsrat genehmigt am 12. April 1965.
-[^7]: Vom Bundesrat genehmigt am 16. Juni 1965.
-[^8]: In Kraft seit 1. August 1965.
-[^9]: SR 210.
+[^6]: Aufgehoben durch RRB vom 19. Dezember 2007 (OS 63, 193; ABl 2008, 15). In Kraft seit 1. Juni 2008.
+[^7]: Vom Kantonsrat genehmigt am 12. April 1965.
+[^8]: Vom Bundesrat genehmigt am 16. Juni 1965.
+[^9]: In Kraft seit 1. August 1965.
+[^10]: SR 210.
