@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/129466/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/129472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -32,39 +32,40 @@ Tenue du registre
 Doivent être inscrits dans le registre des habitants:
 a
 
-les éléments de l'état civil figurant dans l'acte ou le certificat d'origine, le numéro d'AVS, la
-profession, la confession (appartenance à une Eglise nationale ou à une communauté religieuse
-reconnue de droit public), l'adresse exacte, la date de l'arrivée et celle de l'annonce, le domicile
-précédent, la nature des pièces d'identité déposées et de l'attestation délivrée;
+les données indiquées à l’article 6 de la loi fédérale du 23 juin 2006 sur l’harmonisation des
+registres des habitants et d’autres registres officiels de personnes (loi sur l’harmonisation de
+registres, LHR) [RS 431.02]; [Teneur du 12. 3. 2008]
 
 b
 
-les éléments de l'état civil des enfants mineurs dont les parents sont mariés ensemble, selon le
-certificat de famille ou le livret de famille des parents; [Teneur du 27. 10. 2004]
+le numéro GCP de la Gestion centrale des personnes de l’administration cantonale, le numéro
+physique de logement, la langue de correspondance, la date de l’annonce, la nature des pièces
+d’identité déposées et de l’attestation délivrée; [Teneur du 12. 3. 2008]
 
 c
 
-s'il s'agit de personnes sous tutelle, sous conseil légal ou sous curatelle, la date et les motifs de
-la décision et de sa mainlevée éventuelle, l'autorité compétente, le nom et l'adresse du tuteur, du
-conseil légal ou du curateur;
+les éléments de l'état civil des enfants mineurs dont les parents sont mariés ensemble, selon le
+certificat de famille ou le livret de famille des parents; [Anciennes lettres b à d]
 
 d
 
+s'il s'agit de personnes sous tutelle, sous conseil légal ou sous curatelle, la date et les motifs de
+la décision et de sa mainlevée éventuelle, l'autorité compétente, le nom et l'adresse du tuteur, du
+conseil légal ou du curateur; [Anciennes lettres b à d]
+
+e
+
 lors du départ, la date de l'annonce du départ et de la restitution des pièces, le nouveau domicile.
+[Anciennes lettres b à d]
 
-Art. 2a [Introduit le 27. 10. 1999]
-Numéros de ménage et numéros de logement
-1 Les communes peuvent attribuer aux personnes inscrites dans le registre des habitants le numéro de
-
-ménage ou de logement correspondant qui figure dans le registre fédéral des bâtiments et des logements.
-2 Ces données et leur couplage avec d'autres données ne peuvent être utilisés qu'à des fins statistiques.
-3 La vérification des données concernant les personnes enregistrées sous un numéro déterminé de
-
-ménage ou de logement n'est admissible que pour mettre le registre à jour. La prise d'autres mesures, ou
-les communications faites à d'autres services sur la base d'une telle vérification, sont illicites.
+Art. 2a
+... [Abrogé le 12. 3. 2008]
 Art. 3
 Communications d'office
-1 Le contrôle des habitants communique les départs au nouveau domicile.
+1 Le contrôle des habitants communique à l’Office de l’information géographique de la Direction des
+
+travaux publics, des transports et de l’énergie les adresses qui lui ont été annoncées et qui ne se trouvent
+pas dans le registre des bâtiments et des logements. [Teneur du 12. 3. 2008]
 2 Dès qu'il a connaissance d'un cas de décès, le contrôle des habitants en donne communication
 
 immédiate à l'organe responsable des scellés et lui transmet une copie de l'avis de décès de l'office de
@@ -72,95 +73,13 @@ l'état civil qui a enregistré l'événement. [Teneur du 27. 10. 2004]
 3 Le greffier communique au contrôle des habitants les interdictions de disposer des pièces d'identité
 
 ordonnées par le juge.
+Art. 3a
+... [Abrogé le 12. 3. 2008]
 
-Art. 3a [Introduit le 16 .12. 1998]
-Procédure d'appel informatisée de la Police cantonale
-1 Les communes peuvent accorder à la Police cantonale, dans la mesure où cette dernière en a besoin
-
-pour accomplir ses tâches au sens de l'article premier, 1er alinéa, lettres a à e de la loi sur la police [RSB
-551.1], le droit d'accéder par l'intermédiaire de son service compétent aux données du contrôle des
-habitants par une procédure d'appel informatisée.
-2 L'accès aux données suivantes peut être autorisé:
-
-a
-
-nom,
-
-b
-
-prénom,
-
-c
-
-sexe,
-
-d
-
-profession,
-
-e
-
-adresse,
-
-f
-
-état civil,
-
-g
-
-langue,
-
-h
-
-nationalité,
-
-i
-
-lieu d'origine ou de naissance,
-
-k
-
-date d'arrivée et provenance, date de départ et destination,
-
-l
-
-date de naissance,
-
-m exercice des droits civils,
-n
-
-nom et adresse des parents, du conjoint et des enfants, et
-
-o
-
-nom de l'employeur.
-
-3 Les critères de recherche suivants sont admis:
-
-a
-
-nom,
-
-b
-
-prénom,
-
-c
-
-date de naissance et
-
-d
-
-rue et numéro de l'immeuble.
-
-4 La directive S02 de l'Office fédéral de l'informatique s'applique aux mesures de sécurité des données.
-5 La commune règle les détails par voie contractuelle.
-
-Art. 4
+Art. 4 [Teneur du 12. 3. 2008]
 Formules
-Les communes sont libres, compte tenu de l'article 2, d'adopter pour les formules des registres et des
-attestations, la présentation de leur choix ou de se procurer les formules officielles auprès de la
-Chancellerie d'Etat.
+Les communes peuvent adopter, pour les formules des attestations, la présentation de leur choix ou se
+procurer les formules officielles auprès de la Chancellerie d’Etat.
 Art. 5 [Teneur du 27. 10. 2004]
 Saisie des données personnelles [Teneur du 27. 10. 2004]
 1 Toute personne domiciliée dans le canton de Berne et possédant la citoyenneté suisse doit déposer un
@@ -177,7 +96,6 @@ commun des parents doivent déposer un acte d'origine.
 4 L'identité d'une personne qui dépose son acte d'origine doit être vérifiée d'office. L'utilisation abusive
 
 d'un acte d'origine est punissable pour obtention frauduleuse d’une constatation fausse.
-
 Art. 5a [Introduit le 27. 10. 2004]
 Modification de l'état civil, du nom et du droit de cité
 1 En cas de modification de l'état civil, du nom ou du droit de cité, les personnes mineures et majeures
@@ -190,15 +108,17 @@ Décès ou départ
 1 L'acte d'origine d'une personne décédée doit être détruit ou, au besoin, rendu inutilisable. Sur demande,
 
 il peut être remis à un tiers.
-2 En cas de départ pour une autre commune, l'acte d'origine doit être confié à la personne concernée. Si
+2 En cas de départ pour une autre commune, l’acte d’origine doit être confié à la personne concernée.
 
-une personne quitte une commune sans annoncer son départ et que sa destination n'est pas connue,
-l'acte d'origine est conservé jusqu'à nouvel ordre. S’il n’y a plus lieu de s'attendre à ce qu’il soit réclamé ou
-puisse être envoyé, l'acte d'origine peut être détruit. La remise de l'acte d'origine ou sa destruction doivent
-être mentionnées dans le registre des habitants.
-3 En cas de départ à l'étranger, l'acte d'origine doit être confié à la personne concernée pour qu'elle le
+[Teneur du 12. 3. 2008]
+3 En cas de départ à l’étranger, l’acte d’origine doit être confié à la personne concernée pour qu’elle le
 
-conserve. Il peut être utilisé pour l'annonce auprès d’une représentation suisse à l'étranger.
+conserve. Il peut être utilisé pour l’annonce auprès d’une représentation consulaire ou diplomatique suisse
+à l’étranger. [Teneur du 12. 3. 2008]
+4 Si une personne quitte une commune sans annoncer son départ et que sa destination n’est pas connue,
+
+l’acte d’origine peut être détruit dix ans après son départ. La remise de l’acte d’origine ou sa destruction
+doit être mentionnée dans le registre des habitants. [Introduit le 12. 3. 2008]
 Art. 6
 Personnes suivant une formation
 Les écoliers, personnes fréquentant des cours, volontaires, apprentis, étudiants, qui séjournent dans un
@@ -214,6 +134,7 @@ Pensionnaires de foyers et d'établissements
 
 établissement analogue ou un foyer, sont dispensés de l'obligation de s'annoncer quelle que soit la durée
 de leur séjour, conformément à l'article 2 LES [RSB 122.11].
+
 2 Celui qui entend faire du foyer ou de l'établissement où il séjourne, le centre de son existence et de ses
 
 intérêts, dépose son acte d'origine dans la commune où se trouve le foyer ou l'établissement.
@@ -233,12 +154,11 @@ Art. 11
 Rapport avec les autres domiciles
 Le domicile civil, le domicile politique, le domicile fiscal et le domicile de l'assistance se déterminent en
 principe indépendamment du type de l'annonce faite à la police.
-
-Art. 12 [Alinéa 1 selon teneur du 26. 4. 1995]
+Art. 12
 Emoluments
 1 Pour les opérations à entreprendre en relation avec l'établissement et le séjour, les communes
 
-perçoivent les émoluments suivants:
+perçoivent les émoluments suivants: [Alinéa 1 selon teneur du 12. 3. 2008]
 1.
 2.
 
@@ -250,26 +170,28 @@ perçoivent les émoluments suivants:
 
 8.
 
-fr.
+CHF
+14.–
+14.–
+
 attestation d'établissement
-12.–
-renouvellement de l'attestation d'établissement en cas 12.–
-de modification de l'état civil ou du droit de cité et
-remplacement de l'attestation en cas de perte
+renouvellement de l’attestation d’établissement en
+cas de modification de l’état civil ou du droit de cité et
+remplacement de l’attestation en cas de perte
 attestation de séjour
-12.–
+14.–
 prolongation de l'attestation de séjour
-6.–
+8.–
 certificat d'origine
-12.–
-prolongation du certificat d'origine ou modification au 6.–
+14.–
+prolongation du certificat d'origine ou modification au 8.–
 nom d'une autre commune
 convocation pour régularisation des conditions de
-6.–
+8.–
 présence, sommation de remise ou de
-renouvellement des pièces, envoi de ces dernières
+renouvellement des pièces, envoi des pièces
 attestations de domicile et autres
-12.–
+14.–
 
 2 Les frais de port sont comptabilisés séparément.
 3 Il peut être fait remise intégrale ou partielle des émoluments aux personnes de condition modeste.
@@ -288,6 +210,7 @@ Au nom du Conseil-exécutif,
 le président: Bärtschi
 le chancelier: Nuspliger
 Appendice
+
 18.6.1986 O
 BL 1986/233; en vigueur dès le 1. 7. 1986
 Modifications
@@ -300,3 +223,5 @@ ROB 99–93 (art. 4); Oi de la loi fédérale sur le recensement fédéral de la
 1. 2000
 27.10.2004 O
 ROB 04–90 (art. 25); O sur le service de l'état civil (O sur l'état civil, OCEC); en vigueur dès le 1. 1. 2005
+12.3.2008 O
+ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
