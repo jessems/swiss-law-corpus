@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/361"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)"
 short: "OITPA"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20070701-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Ordinanza
 concernente l’importazione e il transito per via aerea
 di prodotti animali provenienti da Paesi terzi
 (OITPA)
-del 18 aprile 2007 (Stato 1° luglio 2007)
+del 18 aprile 2007 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19662 sulle epizoozie;
-in applicazione dell’allegato 11 dell’Accordo del 21 giugno 19993 tra la
-Confederazione Svizzera e la Comunità europea sul commercio di prodotti
+in applicazione dell’allegato 11 dell’Accordo del 21 giugno 19993
+tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti
 agricoli (Accordo),
 ordina:
 
@@ -223,23 +223,28 @@ b.
 
 i certificati.
 
+5 Se i testi legislativi o le modifiche di testi legislativi di cui al capoverso 4 riguar-
+
+dano dettagli tecnici d’importanza secondaria, i riferimenti possono essere pubblicati
+dall’UFV.7
+6
+7
+
+http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
+Introdotto dal n. II 5 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
+
+3
+
+916.443.13
 Art. 9
+
+Agricoltura
 
 Reimportazione di partite respinte
 
 1 Il servizio veterinario di confine autorizza la reimportazione delle partite che sono
 
 state respinte da un Paese terzo se:
-6
-
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
-
-3
-
-916.443.13
-
-Agricoltura
-
 a.
 
 si è in presenza di un certificato rilasciato dall’autorità che ha respinto la
@@ -267,7 +272,7 @@ Le derrate alimentari di origine animale destinate alla ristorazione del persona
 dei viaggiatori a bordo degli aeromobili operanti nel traffico internazionale, nonché
 gli scarti alimentari, devono restare a bordo se l’aeromobile prosegue la sua rotta
 oppure devono essere eliminati secondo l’articolo 13 dell’ordinanza del 23 giugno
-20047 concernente l’eliminazione dei sottoprodotti di origine animale (OESA).
+20048 concernente l’eliminazione dei sottoprodotti di origine animale (OESA).
 Art. 11
 
 Campioni commerciali e campioni da analizzare
@@ -291,21 +296,13 @@ l’alimentazione umana.
 3 L’UFV stabilisce, dopo aver consultato l’autorità cantonale competente, le condi-
 
 zioni per la riesportazione verso un Paese terzo o per l’eliminazione secondo le
-disposizioni dell’OESA8. Fanno eccezione i quantitativi usati durante le analisi.
+disposizioni dell’OESA9. Fanno eccezione i quantitativi usati durante le analisi.
 4 L’UFV informa le autorità cantonali competenti sui permessi rilasciati. Le autorità
 
 cantonali controllano il rispetto degli oneri.
-Art. 12
 
-Importazione nel traffico turistico
-
-1 Le derrate alimentari di origine animale e quelle contenenti una parte di derrate
-
-alimentari di origine animale che vengono importate nel traffico turistico sono
-soggette alle disposizioni dell’allegato.
-2 L’UFV provvede a informare i viaggiatori.
-7
 8
+9
 
 4
 
@@ -315,9 +312,19 @@ RS 916.441.22
 Importazione e transito per via aerea
 di prodotti animali provenienti da Paesi terzi
 
-Art. 13
+Art. 12
 
 916.443.13
+
+Importazione nel traffico turistico
+
+1 Le derrate alimentari di origine animale e quelle contenenti una parte di derrate
+
+alimentari di origine animale che vengono importate nel traffico turistico sono
+soggette alle disposizioni dell’allegato.
+2 L’UFV provvede a informare i viaggiatori.
+
+Art. 13
 
 Partite destinate a privati
 
@@ -372,6 +379,11 @@ a.
 
 la partita proviene da un Paese terzo da cui l’importazione non è vietata per
 ragioni di polizia sanitaria;
+5
+
+916.443.13
+
+Agricoltura
 
 b.
 
@@ -384,12 +396,6 @@ si è in presenza, qualora fosse necessario, di un certificato attestante il ris
 
 4 Le partite non devono essere presentate al servizio veterinario di confine a fini di
 controllo se:
-
-5
-
-916.443.13
-
-Agricoltura
 
 a.
 
@@ -428,8 +434,19 @@ pratica senza ulteriori controlli da parte del servizio veterinario di confine.
 
 in un deposito franco doganale o in un deposito doganale di uno Stato membro
 dell’Unione europea, si applicano gli articoli 12 e 13 della direttiva 97/78/CE del
-Consiglio del 18 dicembre 19979 che fissa i principi relativi all’organizzazione dei
+Consiglio del 18 dicembre 199710 che fissa i principi relativi all’organizzazione dei
 controlli veterinari per i prodotti che provengono dai paesi terzi e che sono introdotti nella Comunità.
+
+10
+
+6
+
+GU L 24 del 30 gen. 1998, pag. 9.
+
+Importazione e transito per via aerea
+di prodotti animali provenienti da Paesi terzi
+
+916.443.13
 
 Sezione 5: Controlli e misure
 Art. 17
@@ -442,23 +459,7 @@ confine presso il posto d’ispezione frontaliero nel luogo stabilito dal serviz
 2 L’UFV può ridurre la frequenza dei controlli fisici e d’identità per l’importazione
 
 di prodotti animali in conformità con la decisione 94/360/CE della Commissione del
-20 maggio 199410.
-
-9
-10
-
-6
-
-GU L 24 del 30 gen. 1998, pag. 9.
-Decisione 94/360/CE della Commissione del 20.5.1994 relativa alla riduzione di
-frequenza dei controlli materiali sulle partite di taluni prodotti importati da paesi terzi,
-in forza della direttiva 90/675/CCE del Consiglio, GU L 158 del 25 giu. 1994, pag. 41.
-
-Importazione e transito per via aerea
-di prodotti animali provenienti da Paesi terzi
-
-916.443.13
-
+20 maggio 199411.
 3 Le partite che soddisfano le condizioni d’importazione o di transito vengono rilasciate dal servizio veterinario di confine.
 
 Art. 18
@@ -500,7 +501,19 @@ eseguito presso un posto d’ispezione frontaliero riconosciuto nel Paese di des
 5 L’UFV può concordare con l’autorità competente del Paese di destinazione che il
 controllo d’identità e il controllo fisico siano eseguiti anche in altri casi presso un
 posto d’ispezione frontaliero riconosciuto del Paese di destinazione.
+
+11
+
+Decisione 94/360/CE della Commissione del 20.5.1994 relativa alla riduzione di
+frequenza dei controlli materiali sulle partite di taluni prodotti importati da paesi terzi,
+in forza della direttiva 90/675/CCE del Consiglio, GU L 158 del 25 giu. 1994, pag. 41.
+
+7
+
+916.443.13
 Art. 20
+
+Agricoltura
 
 Partite destinate a Paesi terzi
 
@@ -525,12 +538,7 @@ legislazione sulle epizoozie, sulla protezione degli animali e sulle derrate ali
 4 Il controllo documentale, il controllo d’identità e il controllo fisico sono obbligato-
 
 ri per le partite il cui trasporto dall’aeroporto prosegue su strada.
-7
-
-916.443.13
 Art. 21
-
-Agricoltura
 
 DVCE
 
@@ -576,6 +584,14 @@ caso, indicazioni sui trattamenti previsti.
 
 confine esterno dell’Unione europea, salvo in caso di trasporto aereo diretto dalla
 Svizzera in un Paese terzo.
+
+8
+
+Importazione e transito per via aerea
+di prodotti animali provenienti da Paesi terzi
+
+916.443.13
+
 8 In caso di immagazzinamento in un deposito doganale aperto o in un deposito
 franco doganale, il DVCE va presentato all’ufficio doganale competente.
 
@@ -585,7 +601,7 @@ Controllo della selvaggina
 
 La selvaggina di pelo importata con la pelle e la selvaggina di piuma non spennata
 devono essere oggetto di autocontrollo nell’azienda di destinazione secondo le
-disposizioni dell’ordinanza del 23 novembre 200511 concernente la macellazione e il
+disposizioni dell’ordinanza del 23 novembre 200512 concernente la macellazione e il
 controllo delle carni, nonché di una sorveglianza veterinaria ufficiale.
 Art. 23
 
@@ -594,22 +610,10 @@ Controlli da parte dell’ufficio doganale
 1 Il controllo delle partite di cui agli articoli 12 e 13 è effettuato dall’ufficio doga-
 
 nale.
-
-11
-
-8
-
-RS 817.190
-
-Importazione e transito per via aerea
-di prodotti animali provenienti da Paesi terzi
-
-916.443.13
-
 2 Le partite non conformi alle disposizioni dell’allegato sono confiscate dall’ufficio
 
 doganale ed eliminate dal servizio veterinario di confine secondo le disposizioni
-dell’OESA12.
+dell’OESA13.
 Art. 24
 
 Prodotti animali sotto custodia dell’ufficio doganale
@@ -645,6 +649,10 @@ articoli 7, 18 e 19 e l’adempimento degli oneri nel luogo di destinazione.
 3 Il servizio veterinario di confine informa mediante Traces l’autorità di controllo
 
 competente:
+
+12
+13
+
 a.
 
 del Paese di destinazione, se si tratta di uno Stato membro dell’Unione europea;
@@ -653,7 +661,15 @@ b.
 
 del Cantone di destinazione, se l’azienda si trova in Svizzera; oppure
 
+RS 817.190
+RS 916.441.22
+
+9
+
+916.443.13
 c.
+
+Agricoltura
 
 del posto d’ispezione frontaliero di uno Stato membro dell’Unione europea
 presso il quale deve arrivare una partita secondo l’articolo 19 il cui controllo
@@ -666,17 +682,6 @@ l’adempimento degli oneri ed entro 15 giorni, o 10 giorni in caso di riesporta
 partite respinte, notifica al servizio veterinario di confine, tramite Traces, l’arrivo
 della partita e il risultato dei controlli. Il posto d’ispezione frontaliero dell’Unione
 europea informa l’autorità di controllo competente dell’arrivo di una partita conformemente al capoverso 3 lettera c.
-
-12
-
-RS 916.441.22
-
-9
-
-916.443.13
-
-Agricoltura
-
 5 Se ha motivo di ritenere che una partita non sia giunta all’azienda di destinazione o
 
 al posto d’ispezione frontaliero entro i termini prestabiliti, oppure che non siano stati
@@ -697,7 +702,7 @@ all’articolo 20.
 
 2 Il trasporto delle partite è soggetto inoltre alla procedura T1 di cui all’articolo 2
 
-numero 2 della Convenzione del 20 maggio 198713 relativa ad un regime comune di
+numero 2 della Convenzione del 20 maggio 198714 relativa ad un regime comune di
 transito se il loro trasporto non prosegue per via aerea.
 3 Il servizio veterinario di confine informa mediante Traces il posto d’ispezione
 frontaliero dal quale la partita lascerà la Svizzera o l’Unione europea a destinazione
@@ -714,15 +719,23 @@ cui doveva transitare la partita.
 ricevono una notificazione da parte di un posto d’ispezione frontaliero
 dell’Unione europea concernente una determinata partita destinata alla Svizzera, le
 autorità di controllo gli confermano l’arrivo e il risultato dei controlli.
+
+14
+
+10
+
+RS 0.631.242.04
+
+Importazione e transito per via aerea
+di prodotti animali provenienti da Paesi terzi
+
 Art. 27
+
+916.443.13
 
 Partite non conformi
 
 1 L’importazione e il transito sono vietati se dai controlli risulta che:
-
-13
-
-10
 
 a.
 
@@ -744,13 +757,6 @@ vigenti; oppure
 e.
 
 il posto d’ispezione frontaliero non è riconosciuto per il controllo della categoria di prodotti animali in questione.
-
-RS 0.631.242.04
-
-Importazione e transito per via aerea
-di prodotti animali provenienti da Paesi terzi
-
-916.443.13
 
 2 Nei casi di cui al capoverso 1 il servizio veterinario di confine ordina senza indu-
 
@@ -793,7 +799,13 @@ Il servizio veterinario di confine decide il respingimento dei prodotti animali 
 un termine che esso deve stabilire, non superiore tuttavia a 60 giorni, purché non vi
 si oppongano ragioni contemplate dalla legislazione sulle epizoozie, sulla protezione
 degli animali e sulle derrate alimentari.
+
+11
+
+916.443.13
 Art. 30
+
+Agricoltura
 
 Trattamento
 
@@ -810,13 +822,7 @@ una trasformazione per scopi diversi dall’alimentazione umana o animale.
 2 Per il trattamento possono essere utilizzati soltanto i metodi ammessi dal diritto in
 
 materia di derrate alimentari, di alimenti per animali e di epizoozie. È vietato effettuare diluizioni.
-
-11
-
-916.443.13
 Art. 31
-
-Agricoltura
 
 Confisca
 
@@ -856,14 +862,14 @@ Disposizioni transitorie
 I prodotti animali immagazzinati in depositi doganali aperti o in depositi franchi
 doganali e non conformi alle condizioni d’importazione devono essere trasferiti
 entro il 31 dicembre 2007, esportati verso un Paese terzo o eliminati secondo le
-disposizioni dell’OESA14.
+disposizioni dell’OESA15.
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-14
+15
 
 12
 
