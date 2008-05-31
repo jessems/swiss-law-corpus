@@ -3,220 +3,180 @@ jurisdiction: "NE"
 number: "152.100.001"
 title: "Règlement sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2005-03-16"
-source: "https://www.lexfind.ch/tolv/60601/fr"
+version: "2008-06-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.001.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11469"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.100.001
-16
-mars
-2005
+16 mars 2005
 
-Règlement
-sur l'organisation du Conseil d'Etat
+Règlement sur l'organisation du Conseil d'Etat
+
+[^1]
+
+Etat au 1<sup>er</sup> juin 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19831);
+
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars 1983[^2];
+
 sur la proposition de sa présidente,
+
 arrête:
 
-Séances
+# CHAPITRE PREMIER[^3] Généralités[^4]
 
-Article premier 1Le Conseil d'Etat tient séance aussi souvent que son
-activité l'exige mais en principe au moins une fois par semaine.
-2
+###### Article premier Séances
 
-Il délibère sur la base d'un ordre du jour fixé par son président ou sa
-présidente après consultation des autres membres.
-Examen préalable
-des départements
+<sup>1</sup> Le Conseil d'Etat tient séance aussi souvent que son activité l'exige mais en principe au moins une fois par semaine.
 
-Art. 2 1Sauf cas d'urgence, aucune affaire ne peut être traitée par le Conseil
-d'Etat sans avoir été préalablement examinée par le département dont elle
-relève.
-2
+<sup>2</sup> Il délibère sur la base d'un ordre du jour fixé par son président ou sa présidente après consultation des autres membres.
 
-Le Conseil d'Etat renvoie au département compétent une affaire qui lui serait
-présentée par un autre département.
-Procédure de vote
+###### Art. 2 Examen préalable des départements
 
-Art. 3 1Sous réserve des cas de récusation, chaque membre présent du
-Conseil d'Etat est tenu de se prononcer sur les objets soumis à la décision du
-Conseil d'Etat.
-2
+<sup>1</sup> Sauf cas d'urgence, aucune affaire ne peut être traitée par le Conseil d'Etat sans avoir été préalablement examinée par le département dont elle relève.
 
-Les membres absents ne votent pas.
+<sup>2</sup> Le Conseil d'Etat renvoie au département compétent une affaire qui lui serait présentée par un autre département.
 
-Ordre de parole
+###### Art. 3 Procédure de vote
 
-Art. 4 1Les membres du Conseil d'Etat s'expriment sur les sujets en
-délibération dans l'ordre suivant: vice-président ou vice-présidente, membres
-selon l'ordre de préséance défini à l'article 16 de la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, président ou présidente.
-2
+<sup>1</sup> Sous réserve des cas de récusation, chaque membre présent du Conseil d'Etat est tenu de se prononcer sur les objets soumis à la décision du Conseil d'Etat.
 
-Pour les affaires relevant de la chancellerie, le chancelier ou la chancelière
-s'exprime avant le président ou la présidente.
-Majorité
+<sup>2</sup> Les membres absents ne votent pas.
 
-Art. 5 1Le Conseil d'Etat prend ses décisions à la majorité des voix de ses
-membres.
-2
+###### Art. 4 Ordre de parole
 
-Le président ou la présidente vote. En cas d'égalité des voix, son vote compte
-double.
-Rapport d'une
-décision
+<sup>1</sup> Les membres du Conseil d'Etat s'expriment sur les sujets en délibération dans l'ordre suivant: vice-président ou vice-présidente, membres selon l'ordre de préséance défini à l'article 16 de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, président ou présidente.
 
-Art. 6 1Une décision qui n'a pas encore déployé ses effets peut être
-rapportée.
-FO 2005 No 22
-1)
-RSN 152.100
+<sup>2</sup> Pour les affaires relevant de la chancellerie, le chancelier ou la chancelière s'exprime avant le président ou la présidente.
 
-1
+###### Art. 5 Majorité
 
-152.100.001
-2
+<sup>1</sup> Le Conseil d'Etat prend ses décisions à la majorité des voix de ses membres.
 
-La proposition de rapport doit recueillir au moins trois voix.
+<sup>2</sup> Le président ou la présidente vote. En cas d'égalité des voix, son vote compte double.
 
-Protocole
+###### Art. 6 Rapport d'une décision
 
-Art. 7 1Le chancelier ou la chancelière dresse un protocole sommaire des
-actes du Conseil d'Etat.
-2
+<sup>1</sup> Une décision qui n'a pas encore déployé ses effets peut être rapportée.
 
-Il ou elle rédige également des notes de séance indiquant les objets traités et
-les décisions prises.
-3
+<sup>2</sup> La proposition de rapport doit recueillir au moins trois voix.
 
-Les opinions divergentes ne sont pas mentionnées.
+###### Art. 7 Protocole
 
-Election du bureau Art. 8
+<sup>1</sup> Le chancelier ou la chancelière dresse un protocole sommaire des actes du Conseil d'Etat.
 
-1
+<sup>2</sup> Il ou elle rédige également des notes de séance indiquant les objets traités et les décisions prises.
 
-Le Conseil d'Etat élit son président ou sa présidente, et son viceprésident ou sa vice-présidente, lors de la première séance de la législature,
-puis chaque année lors de sa dernière séance du mois de mai et, en outre,
-chaque fois que les circonstances le justifient.
+<sup>3</sup> Les opinions divergentes ne sont pas mentionnées.
 
-2
+###### Art. 8 Election du bureau
 
-L'élection a lieu au scrutin secret, à la majorité des membres présents.
+<sup>1</sup> Le Conseil d'Etat élit son président ou sa présidente, et son vice-président ou sa vice-présidente, lors de la première séance de la législature, puis chaque année lors de sa dernière séance du mois de mai et, en outre, chaque fois que les circonstances le justifient.
 
-3
+<sup>2</sup> L'élection a lieu au scrutin secret, à la majorité des membres présents.
 
-Le président ou la présidente, le vice-président ou la vice-présidente ne sont
-pas rééligibles pendant la même législature sauf s'ils ou si elles ont exercé leur
-fonction durant moins de 6 mois.
-Répartition des
-départements
+<sup>3</sup> Le président ou la présidente, le vice-président ou la vice-présidente ne sont pas rééligibles pendant la même législature sauf s'ils ou si elles ont exercé leur fonction durant moins de 6 mois.
 
-Art. 9 Le Conseil d'Etat attribue la direction des départements et désigne un
-suppléant ou une suppléante pour chaque chef et cheffe de département lors
-de la première séance de la législature et, en outre, chaque fois que les
-circonstances le justifient.
+###### Art. 9 Répartition des départements
 
-Suppléance
-Art. 10 En cas d'absence ou d'empêchement, le président ou la présidente, le
-1. Présidence et
-vice-président ou la vice-présidente sont remplacés dans leurs fonctions par
-vice-présidence
+Le Conseil d'Etat attribue la direction des départements et désigne un suppléant ou une suppléante pour chaque chef et cheffe de département lors de la première séance de la législature et, en outre, chaque fois que les circonstances le justifient.
 
-un autre membre du Conseil d'Etat en suivant le rang occupé au sein du
-Conseil.
+###### Art. 10 Suppléance – 1. Présidence et vice-présidence
 
-2. Membres du
-Conseil d'Etat
+En cas d'absence ou d'empêchement, le président ou la présidente, le vice-président ou la vice-présidente sont remplacés dans leurs fonctions par un autre membre du Conseil d'Etat en suivant le rang occupé au sein du Conseil.
 
-Art. 11 1En cas d'absence ou d'empêchement, les membres du Conseil d'Etat
-sont remplacés dans leurs fonctions par leur suppléante ou suppléant désigné.
-2
+###### Art. 11 2. Membres du Conseil d'Etat
 
-En cas d'absence ou d'empêchement simultané d'un membre du Conseil
-d'Etat et de la suppléante ou du suppléant désigné, le remplacement est opéré
-par un autre membre du Conseil d'Etat qui assume une suppléance
-extraordinaire.
-3
+<sup>1</sup> En cas d'absence ou d'empêchement, les membres du Conseil d'Etat sont remplacés dans leurs fonctions par leur suppléante ou suppléant désigné.
 
-Cette charge est assumée d'office par les membres du Conseil d'Etat dans
-l'ordre protocolaire et en fonction de leur disponibilité.
-Tâches de la
-présidence
+<sup>2</sup> En cas d'absence ou d'empêchement simultané d'un membre du Conseil d'Etat et de la suppléante ou du suppléant désigné, le remplacement est opéré par un autre membre du Conseil d'Etat qui assume une suppléance extraordinaire.
 
-Art. 12 Le président ou la présidente du Conseil d'Etat:
-– prépare et dirige les séances de cette autorité;
-– veille à l'accomplissement des tâches qui lui sont confiées;
-– exerce la surveillance générale sur la chancellerie d'Etat.
+<sup>3</sup> Cette charge est assumée d'office par les membres du Conseil d'Etat dans l'ordre protocolaire et en fonction de leur disponibilité.
 
-Décisions
-présidentielles
+###### Art. 12 Tâches de la présidence
 
-Art. 13
-peut:
+Le président ou la présidente du Conseil d'Etat:
 
-1
+- prépare et dirige les séances de cette autorité;
+- veille à l'accomplissement des tâches qui lui sont confiées;
+- exerce la surveillance générale sur la chancellerie d'Etat.
 
-En cas d'urgence, le président ou la présidente du Conseil d'Etat
+###### Art. 13 Décisions présidentielles
 
-– ordonner des mesures provisionnelles;
-– prendre une décision à la place du Conseil d'Etat, si ce dernier n'a pas la
-possibilité de le faire;
-– recourir à une autre procédure pour les délibérations du Conseil d'Etat.
-2
+<sup>1</sup> En cas d'urgence, le président ou la présidente du Conseil d'Etat peut:
 
-152.100.001
-2
+- ordonner des mesures provisionnelles;
+- prendre une décision à la place du Conseil d'Etat, si ce dernier n'a pas la possibilité de le faire;
+- recourir à une autre procédure pour les délibérations du Conseil d'Etat.
 
-Le Conseil d'Etat est au plus tard informé de ces mesures ou décisions lors
-de la première séance qui suit celles-ci.
-3
+<sup>2</sup> Le Conseil d'Etat est au plus tard informé de ces mesures ou décisions lors de la première séance qui suit celles-ci.
 
-Il peut révoquer les décisions présidentielles.
+<sup>3</sup> Il peut révoquer les décisions présidentielles.
 
-Remboursement
-de frais ou
-d'indemnités par
-les membres du
-Conseil d'Etat
+###### Art. 14 Remboursement de frais ou d'indemnités par les membres du Conseil d'Etat
 
-Art. 14 1Les membres du Conseil d'Etat reversent à la caisse de l'Etat
-l'intégralité des indemnités (jetons de présence), des participations financières
-et tantièmes et des frais de déplacement qui leur sont versés par des sociétés,
-institutions, comités ou commissions auxquels ils appartiennent en qualité de
-représentants de l'Etat de Neuchâtel en vertu de leur mandat.
-2
+<sup>1</sup> Les membres du Conseil d'Etat reversent à la caisse de l'Etat l'intégralité des indemnités (jetons de présence), des participations financières et tantièmes et des frais de déplacement qui leur sont versés par des sociétés, institutions, comités ou commissions auxquels ils appartiennent en qualité de représentants de l'Etat de Neuchâtel en vertu de leur mandat.
 
-Ils établissent un décompte en fin d'année qu'ils remettent au chef ou à la
-cheffe du Département des finances.
-3
+<sup>2</sup> Ils établissent un décompte en fin d'année qu'ils remettent au chef ou à la cheffe du département en charge des finances.
 
-Le versement des sommes dues à la caisse de l'Etat se fait jusqu'au
-31 décembre de l'année en cours.
-Abrogation
+<sup>3</sup> Le versement des sommes dues à la caisse de l'Etat se fait jusqu'au 31 décembre de l'année en cours.
 
-Art. 15 L'arrêté fixant les modalités de suppléance des membres du Conseil
-d'Etat, du 26 juin 20032), est abrogé.
+# CHAPITRE 2[^5] Dossiers transversaux[^6]
 
-Entrée en vigueur
+###### Art. 14a[^7] Définition
 
-Art. 16
+Les dossiers transversaux sont les dossiers dont les objets concernent plusieurs départements et qui sont désignés comme tels par le Conseil d’Etat.
 
-1
+###### Art. 14b[^8] Direction
 
-Le présent règlement entre en vigueur immédiatement.
+<sup>1</sup> Le Conseil d’Etat désigne le département à qui incombe la responsabilité d’assumer la direction du dossier transversal.
 
-2
+<sup>2</sup> Cette désignation intervient sur proposition des chefs de département concernés.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 14c[^9] Relations avec les services ou les offices
 
-2)
+<sup>1</sup> La cheffe ou le chef du département désigné peut confier directement l’exécution des tâches que l’évolution du dossier transversal requiert à un service ou à un office dépendant d’un département concerné.
 
-FO 2003 N° 50
+<sup>2</sup> Lorque ces tâches sortent de la marche ordinaire du service, elle ou il demande au préalable l'accord de la cheffe ou du chef du département concerné.
 
-3
+###### Art. 14d[^10] Information du Conseil d’Etat
+
+La cheffe ou le chef du département désigné informe régulièrement et de manière complète le Conseil d’Etat sur l’avancement du dossier transversal.
+
+###### Art. 14e[^11] Rapports avec le Grand Conseil
+
+<sup>1</sup> La cheffe ou le chef du département désigné intervient au Grand Conseil lors de la discussion du rapport relatif au dossier transversal.
+
+<sup>2</sup> Les autres chefs de département concernés peuvent également intervenir.
+
+###### Art. 14f[^12] Autres mesures d’organisation
+
+Pour le surplus, les chefs de département concernés s’organisent eux-mêmes.
+
+# Chapitre 3[^13] Dispositions finales[^14]
+
+###### Art. 15 Abrogation
+
+L'arrêté fixant les modalités de suppléance des membres du Conseil d'Etat, du 26 juin 2003[^15], est abrogé.
+
+###### Art. 16 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur immédiatement.
+
+[^1]: FO 2005 No 22
+[^2]: RSN 152.100
+[^3]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^4]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^5]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^6]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^7]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^8]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^9]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^10]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^11]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^12]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^13]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^14]: Introduit par A du 14 mai 2008 (FO 2008 N° 26)
+[^15]: FO 2003 N° 50
