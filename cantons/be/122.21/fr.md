@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/129435/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/129442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -180,24 +180,12 @@ Obligation de l'employeur et du logeur
 L'employeur et le logeur sont tenus de déclarer au contrôle des étrangers de la commune respectivement
 la fin des rapports de service et le départ d'un étranger. A cet égard, il y a lieu de se référer à l'ordonnance
 cantonale du 3 mars 1971 concernant la déclaration du départ des étrangers [RSB 122.22].
-Art. 14a [Introduit le 16. 12. 1998]
-Procédure d'appel informatisée de la Police cantonale
-L'article 3a de l'ordonnance sur l'établissement et le séjour des Suisses est applicable au droit de la Police
-cantonale d'accéder aux données du contrôle des habitants par une procédure d'appel informatisée.
-Art. 14b [Introduit le 27. 10. 1999]
-Numéros de ménage et numéros de logement
-1 Les communes peuvent attribuer aux personnes inscrites dans leur registre du contrôle des étrangers le
-
-numéro de ménage ou de logement correspondant qui figure dans le registre fédéral des bâtiments et des
-logements.
-2 Les dispositions de l'article 2a de l'ordonnance du 18 juillet 1986 sur l'établissement et le séjour des
-
-Suisses (OES) [RSB 122.161] sont applicables.
+Art. 14a et 14b
+... [Abrogés le 12. 3. 2008]
 III. Dispositions spéciales
 Art. 15
 ... [Abrogé le 10. 6. 1992]
 Art. 16
-
 Autorisations de police du commerce et de police sanitaire
 1 L'autorisation délivrée par la police des étrangers en vue de l'exercice d'une activité lucrative ne peut
 
@@ -211,6 +199,7 @@ des étrangers. L'approbation des contrats d'apprentissage est également soumis
 
 Art. 17
 ... [Abrogé le 24. 10. 2007]
+
 Art. 18
 Droit de convoquer
 Les autorités de police des étrangers ont la faculté de convoquer les étrangers et, au besoin, les Suisses
@@ -254,7 +243,6 @@ fondées sur la présente ordonnance.
 refoulement (art. 13a et 13b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
 alinéa 2bis de la loi du 5 octobre 1979 sur l'asile [RS 142.31] ainsi qu'une prolongation de la détention en
 vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours administratif.
-
 3 Recours peut être formé contre les décisions sur recours de la Direction de la police et des affaires
 
 militaires conformément aux dispositions de la loi sur la procédure et la juridiction administratives [RSB
@@ -266,6 +254,7 @@ instance.
 Art. 19a
 ... [Abrogé le 21. 12. 1994]
 Art. 20
+
 ... [Abrogé le 4. 11. 1998]
 Art. 21 [Teneur du 10. 6. 1992]
 Légitimation et avance de frais [Teneur du 4. 11. 1998]
@@ -302,7 +291,6 @@ La présente ordonnance remplace celle du 12 mai 1959. Elle entrera en vigueur, 
 par le Conseil fédéral, le jour de sa publication dans la feuille officielle [6. 9. 1972]. La Direction de la police
 et des affaires militaires [Teneur du 31. 3. 1993] est chargée de son exécution.
 Berne, 19 juillet 1972
-
 Au nom du Conseil-exécutif,
 le président: Kohler
 le chancelier: Josi
@@ -313,6 +301,7 @@ BL 1972/252; en vigueur dès le 6. 9. 1972
 Modifications
 6.4.1988 O
 BL 1988/77; en vigueur dès le 4. 6. 1988
+
 10.6.1992 O
 BL 1992/164; en vigueur dès le 5. 9. 1992
 Dispositions transitoires (ch. II)
@@ -352,6 +341,7 @@ de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1
 ROB 06–48; en vigueur dès le 1. 1. 2007
 24.1.2006 O
 ROB 07–27; en vigueur dès le 1. 4. 2007
-
 24.10.2007 O
 ROB 07–122; en vigueur dès le 1. 1. 2008
+12.3.2008 O
+ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
