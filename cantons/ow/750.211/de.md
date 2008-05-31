@@ -1,89 +1,75 @@
 ---
 jurisdiction: "OW"
 number: "750.211"
-title: "Ausführungsbestimmungen über die Wärmegewinnung mittels Erdsonden"
+title: "Ausführungsbestimmungen über die Wärmenutzung aus dem Untergrund"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66373/de"
+version: "2008-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/750.211/versions/606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12888"
-format: "pdf"
+format: "lexwork"
 ---
 
 750.211
-Ausführungsbestimmungen
-über die Wärmegewinnung mittels Erdsonden
-vom 14. August 19841
+
+Ausführungsbestimmungen<br>über die Wärmenutzung aus dem Untergrund
+
+vom 13.05.2008 (Stand 01.06.2008)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 1, 7 und 97 der Verordnung über den Schutz der
-Gewässer vor wassergefährdenden Flüssigkeiten (VWF) vom 28. September 19812,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung von Artikel 19 Absatz 2 des Gewässerschutzgesetzes (GSchG) vom 24. Januar 1991[^1] und Artikel 32 Absatz 2 der Gewässerschutzverordnung (GSchV) vom 28. Oktober 1998[^2],
+
+gestützt auf Artikel 2 Absatz 1 Buchstabe d der kantonalen Gewässerschutzverordnung vom 16. März 2006[^3],
+
 beschliesst:
-Art. 1
 
-Zuständigkeit
+###### Art. 1 Grundsatz
 
-Die Erstellung von Erdsonden für die Wärmegewinnung bedarf einer
-Bewilligung des Amtes für Landwirtschaft und Umwelt.4
-Art. 2
+<sup>1</sup> Wärmenutzung mittels Erdsonden, Erdregistern und Energiepfählen (Wärmenutzung aus dem Untergrund) ist bewilligungspflichtig.
 
-Verfahren
+###### Art. 2 Zuständigkeit und Verfahren
 
-1
+<sup>1</sup> Gesuche zur Wärmenutzung aus dem Untergrund sind an das Amt für Landwirtschaft und Umwelt zu richten. Ist die Wärmenutzung Teil eines bewilligungspflichtigen Bauvorhabens, so ist das Gesuch beim Bauamt der Gemeinde einzureichen.
 
-Projekte für Erdsonden, die in weniger als 5 m Abstand
-Nachbargrundstücken erstellt werden, sind öffentlich aufzulegen.
+<sup>2</sup> Projekte zur Wärmenutzung aus dem Untergrund, die in weniger als 3.0 m Abstand zu Nachbargrundstücken geplant sind, werden mit dem Hinweis auf die Einsprachemöglichkeit innert 10 Tagen im Amtsblatt veröffentlicht.
 
-zu
+<sup>3</sup> Die öffentliche Auflage entfällt, wenn die Grundeigentümerinnen bzw. die Grundeigentümer der betroffenen Nachbargrundstücke dem Projekt im Unterabstandsbereich schriftlich zugestimmt haben.
 
-2
+###### Art. 3 Bewilligungsvoraussetzungen
 
-Die Bewilligungen werden auf höchstens 15 Jahre erteilt. Auf Gesuch hin
-können sie verlängert werden.
-Art. 3
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt beurteilt die Zulässigkeit der Wärmenutzung aus dem Untergrund anhand der Übersichtskarte für Wärmenutzung aus dem Untergrund und bewilligt sie, sofern keine öffentlichen Interessen verletzt werden.
 
-Grundwasserschutz
+<sup>2</sup> In Grundwasserschutzzonen und Grundwasserschutzarealen wird keine Wärmenutzung aus dem Untergrund bewilligt.
 
-In den Grundwasserschutzzonen S, den Grundwasserschutzarealen und der
-Trinkwasserschutzzone Sarnen werden keine Erdsonden bewilligt.
-Art. 4
+###### Art. 4 Aufhebung bisherigen Rechts
 
-Gebühren
+<sup>1</sup> Es werden aufgehoben:
 
-Die einmalige Bewilligungsgebühr richtet sich nach der Verwaltungsverfahrensverordnung5. 6
-Art. 5
+- a. die Ausführungsbestimmungen über die Wärmegewinnung mittels Erdsonden vom 14. August 1984[^4];
+- b. der Regierungsratsbeschluss über die Bewilligungspraxis für die Erstellung von Wärmepumpenanlagen vom 26. Oktober 1976[^5];
+- c. der Regierungsratsbeschluss über die Ausscheidung einer Trinkwasserschutzzone in der Gemeinde Sarnen vom 16. Februar 1982[^6].
 
-Kataster
+###### Art. 5 Inkrafttreten
 
-Das Amt für Landwirtschaft und Umwelt führt einen Kataster über die
-Erdsonden.7
-Art. 6
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2008 in Kraft.
 
-Inkrafttreten
+OGS 2008, 40
 
-Diese Ausführungsbestimmungen treten nach der Genehmigung durch den
-Bundesrat in Kraft.8
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.05.2008 | 01.06.2008 | Erlass | Erstfassung | OGS 2008, 40 |
 
-2
-3
-4
-5
-6
-7
-8
+# Änderungstabelle - Nach Artikel
 
-LB XIX, 46; geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
-(ABl 2007, 810 und 1003)
-AS 1981, 1644
-GDB 101
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
-GDB 133.21
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
-Vom Bundesrat genehmigt am 25. Oktober 1984
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.05.2008 | 01.06.2008 | Erstfassung | OGS 2008, 40 |
+
+[^1]: SR 814.20
+[^2]: SR 814.201
+[^3]: GDB 783.11
+[^4]: OGS 1986, 20, OGS 2007, 26
+[^5]: OGS 1976, 92, OGS 2007, 26
+[^6]: OGS 1983, 35
