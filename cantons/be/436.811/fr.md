@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/113739/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/113745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -179,9 +179,9 @@ Gestion des postes
 1 Le recteur ou la rectrice est responsable de la gestion des postes et du controlling du personnel du
 
 rectorat et des départements cantonaux.
-2 Le recteur ou la rectrice fixe l’état des postes par département dans les limites de l’état des postes
+2 Il ou elle fixe l’état des postes pour les départements dans le cadre des mandats de prestations, ainsi
 
-autorisé par le Conseil-exécutif.
+que pour le rectorat. [Teneur du 12. 3. 2008]
 Art. 13
 Compétences
 1. Engagement
@@ -212,7 +212,7 @@ Art. 15
 Autorisation d’exercer des activités annexes
 1 L’autorisation d’exercer une activité annexe soumise à autorisation est délivrée aux enseignants et
 
-enseignantes par la Direction de l’instruction publique.
+enseignantes par le recteur ou la rectrice [Teneur du 12. 3. 2008] .
 2 L’autorisation d’exercer une activité annexe soumise à autorisation est délivrée aux autres
 
 collaborateurs et collaboratrices par le supérieur ou la supérieure hiérarchique.
@@ -307,26 +307,26 @@ taux d’occupation.
 
 temps de travail annuel, c’est le taux d’occupation effectif actuel à l’intérieur de la fourchette qui est
 déterminant.
-Art. 22b [Introduit le 13. 9. 2006]
-Indemnisation financière du solde de vacances
-Le recteur ou la rectrice peut, sur proposition du ou de la responsable de département compétente
-autoriser cas par cas l’indemnisation financière d’un solde de vacances si
+Art. 22b [Teneur du 12. 3. 2008]
+Indemnisation financière du solde de vacances ou du solde horaire [Teneur du 12. 3. 2008]
+Le recteur ou la rectrice peut, sur proposition du ou de la responsable de département compétent,
+autoriser au cas par cas l’indemnisation financière d’un solde de vacances ou d’un solde horaire si
 a
 
 celui-ci résulte d’un mandat de tiers,
 
 b
 
-des raisons de service empêchent la personne de prendre ces vacances,
+des raisons de service empêchent la personne de prendre ce solde,
 
 c
 
-un transfert au compte épargne-temps conformément à l’article 160a OPers [RSB 153.011.1]
-n’est pas opportun, et
+un report sur le compte épargne-temps selon l’article 160a de l’ordonnance du 18 mai 2005 sur le
+personnel (OPers) [RSB 153.011.1] n’est pas judicieux ou est impossible, et
 
 d
 
-l’indemnité peut être financée par des fonds de tiers.
+l’indemnisation peut être financée par des fonds de tiers.
 
 Art. 23
 Titre
@@ -338,14 +338,12 @@ porter le titre de professeur ou de professeure.
 de porter le titre de professeur ou de professeure.
 Art. 24
 Octroi d’indemnités de fonction
-1 Les enseignants et les enseignantes qui assument la direction d’une filière d’études peuvent être
+1 Les enseignants et les enseignantes qui assument des fonctions de direction dans l’enseignement, la
 
-déchargés de leur mandat d’enseignement et de recherche et perçoivent une indemnité de fonction de 2
-000 à 13 000 francs.
-2 Les enseignants et les enseignantes qui assument la direction d’un domaine de spécialité peuvent être
-
-déchargés de leur mandat d’enseignement et de recherche et perçoivent une indemnité de fonction de 7
-000 à 20 000 francs.
+recherche et le développement, les services ou la formation continue, peuvent être déchargés de certaines
+parties de leur mandat et perçoivent une indemnité de fonction annuelle de 2000 à 20 000 francs. [Teneur
+du 12. 3. 2008]
+2 ... [Abrogé le 12. 3. 2008]
 3 Le conseil de l’école fixe l’ampleur de l’allégement horaire et le montant de l’indemnité de fonction dans
 
 un règlement qui doit être porté à la connaissance de la Direction de l’instruction publique et de la
@@ -360,6 +358,7 @@ spécialité en étant déchargé de toute obligation d’enseignement.
 2 La compétence d’accorder des congés de recherche ou de formation à des enseignants ou
 
 enseignantes est dévolue au recteur ou à la rectrice.
+
 3 Un enseignant ou une enseignante ne peut obtenir plus de 18 mois de congé pendant toute la durée de
 
 son engagement à la Haute école spécialisée bernoise.
@@ -436,8 +435,8 @@ Activités annexes dans le domaine de spécialité
 1 Sont considérées comme activités annexes dans le domaine de spécialité les activités qui s’inscrivent
 
 dans le cadre du mandat prévu dans la décision d’engagement de l’enseignant ou de l’enseignante
-
 concernée mais qui ne sont pas directement liées à l’accomplissement de ce mandat et qui sont exercées
+
 pour l’essentiel par la personne elle-même.
 2 Constituent des activités annexes dans le domaine de spécialité notamment
 
@@ -485,8 +484,8 @@ Art. 32
 1 Les autres activités annexes, notamment des mandats permanents en matière de conseil ou de
 
 formation continue ainsi que des mandats d’administrateur ou d’administratrice, sont soumises à
-l’autorisation de la Direction de l’instruction publique. Les demandes en ce sens doivent être présentées
-par la voie de service.
+l’autorisation du recteur ou de la rectrice [Teneur du 12. 3. 2008] . Les demandes en ce sens doivent être
+présentées par la voie de service.
 2 Si l’activité annexe mobilise durablement et substantiellement la personne intéressée, il y a
 
 généralement lieu de réduire son degré d’occupation en conséquence.
@@ -505,15 +504,15 @@ personnelle. Ils indiquent le temps qui y a été consacré, les revenus qui en 
 l’infrastructure qu’ils ont utilisée à la Haute école spécialisée bernoise.
 2 Le recteur ou la rectrice établit chaque année un rapport consolidé sur les activités annexes et le
 
-transmet avec ses propositions à la Direction de l’instruction publique.
-3 La Direction de l’instruction publique approuve le rapport et prend d’éventuelles mesures.
+transmet pour information à l’Office de l’enseignement supérieur [Teneur du 12. 3. 2008] .
+3 ... [Abrogé le 12. 3. 2008]
 
 Art. 35
 6. Assurance
 Il incombe à l’enseignant ou l’enseignante exerçant une activité annexe de s’assurer contre les risques
 inhérents à cette activité.
-
 Art. 36
+
 7. Indemnité pour l’utilisation de l’infrastructure
 1 Quiconque utilise l’infrastructure de la Haute école spécialisée bernoise pour l’exercice d’activités
 
@@ -583,6 +582,7 @@ durée de l’engagement de deux ans au maximum.
 3 En règle générale, les assistants et les assistantes prennent leurs vacances en dehors des périodes de
 
 cours.
+
 3 Chacune des parties peut résilier l’engagement pour la fin d’un mois, moyennant les délais de préavis
 
 suivants:
@@ -653,6 +653,7 @@ Prévoyance professionnelle
 1 Dans des cas motivés, le recteur ou la rectrice peut dispenser un collaborateur ou une collaboratrice
 
 dont le traitement est financé par des contributions de tiers d’adhérer à la Caisse de pension bernoise.
+
 2 En pareils cas, la prévoyance professionnelle est conforme au minimum exigé par la loi fédérale du 25
 
 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40]. Elle est
@@ -698,160 +699,43 @@ auprès d’un département.
 désirent changer de filière en cours d’études.
 4 Les préinscriptions hors délais sont prises en compte en présence de justes motifs.
 
-Art. 49
-Conditions d’admission aux études de bachelor
-1. Maturité professionnelle [Teneur du 28. 6. 2006]
-1 Est admis sans examen aux études de bachelor [Teneur du 28. 6. 2006] quiconque
+Art. 49 [Teneur du 12. 3. 2008]
+Admission aux études de bachelor [Teneur du 12. 3. 2008]
+1 L’admission aux études de bachelor est régie par la législation fédérale. L’alinéa 2 et l’article 58 sont
 
-a
+réservés.
+2 Le conseil de l’école édicte un règlement d’admission aux études de bachelor qui détermine, pour
 
-a suivi une formation initiale dans une profession ayant un lien avec les études choisies et
-
-b
-
-possède une maturité professionnelle reconnue par la Confédération.
-
-2 Si la formation initiale n’a pas été suivie dans une profession ayant un lien avec les études choisies, le
-
-candidat ou la candidate doit justifier, dans une profession apparentée aux études choisies, d’une
-expérience professionnelle d’une année au minimum acquise dans des conditions réglementées et
-sanctionnée par une qualification.
-3 La liste des certificats et des qualifications de formation professionnelle ayant un lien avec chaque filière
-
-d’études proposée figure dans l’annexe 1.
-Art. 50
-2. Maturité gymnasiale
-Est admis sans examen aux études de bachelor [Teneur du 28. 6. 2006] quiconque
-
-a
-
-possède une maturité gymnasiale reconnue par la Confédération et
-
-b
-
-peut justifier d’un certificat fédéral de capacité ou, dans une profession ayant un lien avec les
-études choisies au sens de l’annexe 1, d’au moins une année d’expérience professionnelle
-acquise dans des conditions réglementées et sanctionnée par une qualification.
-
-Art. 51
-3. Maturité spécialisée
-1 Est admis sans examen aux études de bachelor [Teneur du 28. 6. 2006] quiconque possède une maturité
-
-spécialisée dans le champ d’activité professionnelle correspondant aux études choisies.
-2 Si la maturité spécialisée n’a pas été acquise dans le champ d’activité professionnelle correspondant
-
-aux études choisies, il convient de justifier avant le début des études d’une d’expérience professionnelle
-d’au moins une année acquise dans des conditions réglementées et sanctionnée par une qualification,
-dans une profession ayant un lien avec les études choisies au sens de l’annexe 1.
-Art. 52
-4. Formation préalable et expérience équivalentes
-1 Est admis sans examen aux études de bachelor [Teneur du 28. 6. 2006] quiconque
-
-a
-
-a accompli une formation équivalente à une maturité professionnelle, une maturité gymnasiale ou
-une maturité spécialisée et
-
-b
-
-peut justifier d’au moins une année d’expérience professionnelle acquise dans des conditions
-réglementées et sanctionnée par une qualification, dans une profession ayant un lien avec les
-études choisies au sens de l’annexe 1.
-
-2 La liste des formations équivalentes à une maturité professionnelle, une maturité gymnasiale ou une
-
-maturité spécialisée figure à l’annexe 2.
-3 Si les formations sont reconnues partiellement équivalentes, il convient de justifier d’une expérience
-
-professionnelle réduite en conséquence, acquise dans des conditions réglementées et sanctionnée par
-une qualification.
-4 Les candidats et les candidates aux études doivent fournir eux-mêmes les justifications nécessaires à la
-
-reconnaissance.
+chaque type d’études, les professions apparentées et les filières équivalant aux formations préalables
+prévues par la législation fédérale.
+Art. 50 à 52
+... [Abrogés le 12. 3. 2008]
 Art. 53
-5. Examen d’admission
-1 Est admis aux études de bachelor [Teneur du 28. 6. 2006] quiconque
+Examen d’admission [Teneur du 12. 3. 2008]
+1 et 2 ... [Abrogés le 12. 3. 2008]
+3 La Haute école spécialisée bernoise organise en français ou en allemand, avec le concours de la
 
-a
-
-peut justifier d’un certificat fédéral de capacité ou, dans une profession ayant un lien avec les
-études choisies au sens de l’annexe 1, d’au moins une année d’expérience professionnelle
-acquise dans des conditions réglementées et sanctionnée par une qualification dans le domaine
-des études choisies et
-
-b
-
-a réussi l’examen d’admission correspondant.
-
-2 Est admis à passer l’examen d’admission quiconque a achevé une formation d’au moins trois ans au
-
-cycle secondaire II.
-3 Avec la Commission cantonale de maturité professionnelle, la Haute école spécialisée bernoise
-
-organise les examens d’admission en français ou en allemand. Le niveau requis auxdits examens
-correspond à celui des examens de maturité professionnelle.
+Commission cantonale de maturité professionnelle, les examens d’admission prévus par la législation
+fédérale pour l’admission aux études de bachelor. [Teneur du 12. 3. 2008]
 4 Le conseil de l’école fixe les modalités de l’examen d’admission dans un règlement soumis à
 
 l’approbation de la Direction de l’instruction publique.
 Art. 54
-6. Expérience professionnelle
-1 L’expérience professionnelle requise pour l’admission aux études de bachelor [Teneur du 28. 6. 2006]
+... [Abrogé le 12. 3. 2008]
+Art. 55 [Teneur du 12. 3. 2008]
+Examen d’aptitude [Teneur du 12. 3. 2008]
+Le conseil de l’école fixe, dans un règlement soumis à l’approbation de la Direction de l’instruction
+publique, le contenu et les modalités des examens d’aptitude prévus par la législation fédérale pour
+l’admission aux études de bachelor.
+Art. 56 [Teneur du 12. 3. 2008]
+Reconnaissance d’études [Teneur du 12. 3. 2008]
+La reconnaissance d’études suivies dans d’autres institutions de formation est fixée dans les règlements
+d’études et d’examens.
+Art. 56a [Teneur du 12. 3. 2008]
+Admission aux études de master [Teneur du 12. 3. 2008]
+1 L’admission aux études de master est régie par la législation fédérale.
+2 Les règlements d’études et d’examens peuvent fixer des conditions d’admission supplémentaires.
 
-peut être acquise dans une entreprise ou une école de métiers.
-2 Une expérience professionnelle est considérée comme réglementée et sanctionnée par une qualification
-
-lorsqu’elle est documentée par le candidat ou la candidate sur la base d’un rapport et attestée par
-
-l’employeur.
-3 Le recteur ou la rectrice édicte des dispositions d’exécution relatives à l’expérience professionnelle
-
-acquise dans des conditions réglementées et sanctionnée par une qualification.
-Art. 55
-Conditions d’admission supplémentaires
-1. Examen d’aptitude et expérience professionnelle
-1 Les filières de bachelor qui requièrent des aptitudes ou une expérience professionnelle particulière sont
-
-soumises aux conditions d’admission supplémentaires suivantes: [Teneur du 28. 6. 2006]
-a
-
-quiconque désire être admis dans le domaine Sport doit faire la preuve de ses aptitudes;
-
-b
-
-quiconque désire être admis dans une filière de bachelor [Teneur du 28. 6. 2006] du domaine
-Musique et art dramatique doit faire la preuve de ses aptitudes; une expérience professionnelle
-n’est indispensable que dans certains cas;
-
-c
-
-quiconque désire être admis dans le domaine Conservation / restauration et dans le domaine
-Arts visuels et arts appliqués doit faire la preuve de ses aptitudes, un stage en restauration ou un
-cours préparatoire pouvant également être exigé;
-
-d
-
-quiconque désire être admis dans la filière de bachelor [Teneur du 28. 6. 2006] Service social doit
-justifier d’au moins une année d’expérience pratique ou professionnelle et faire la preuve de ses
-aptitudes;
-
-e
-
-quiconque désire être admis dans une filière de bachelor Santé doit faire la preuve de ses
-aptitudes. [Introduite le 28. 6. 2006]
-
-2 Le conseil de l’école fixe le contenu et les modalités des examens d’aptitude dans un règlement soumis
-
-à l’approbation de la Direction de l’instruction publique.
-Art. 56
-2. Reconnaissance d’études
-Le conseil de l’école édicte un règlement sur la reconnaissance d’études suivies dans d’autres institutions
-de formation. Pour ce faire, elle se réfère aux directives et aux recommandations pour la mise en œuvre
-de la déclaration de Bologne.
-Art. 56a [Introduit le 28. 6. 2006]
-Conditions d’admission supplémentaires pour les études de master
-Pour être admis aux études de master, il faut avoir obtenu un diplôme de bachelor d’une haute école
-spécialisée suisse ou un titre équivalent d’une haute école suisse dans le même domaine d’études. Les
-règlements d’études peuvent poser des conditions d’admission supplémentaires.
 Art. 57
 Immatriculation
 L’immatriculation s’effectue par l’intermédiaire du recteur ou de la rectrice.
@@ -895,6 +779,7 @@ considérée avant ou après l’admission.
 3 Elle est prescrite sur le plan du contenu par les départements et coordonnée par la direction de la haute
 
 école spécialisée. Sur proposition de cette dernière, le conseil de l’école édicte un règlement approuvé par
+
 la Direction de l’instruction publique.
 3.3.3 ... [Abrogé le 28. 6. 2006]
 Art. 61
@@ -955,6 +840,7 @@ juillet.
 
 et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
 peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études.
+
 5. Plan de développement et financement
 5.1 Dispositions générales
 Art. 67
@@ -994,7 +880,6 @@ Taxe d’inscription et taxe d’immatriculation
 
 Art. 71
 Examen d’admission
-
 1 La taxe d’inscription aux examens d’admission s’élève à 50 francs.
 2 La taxe d’examen s’élève à 150 francs.
 3 Si le candidat ou la candidate réussit l’examen, la taxe d’inscription est déduite de la taxe d’examen.
@@ -1013,6 +898,7 @@ b
 
 Art. 72
 Taxe pour les études de bachelor et de master [Teneur du 28. 6. 2006]
+
 1 La taxe prélevée pour les études de bachelor et de master [Teneur du 28. 6. 2006] se monte à 600 francs
 
 par semestre.
@@ -1024,6 +910,13 @@ hautes écoles spécialisées (AHES); RSB 439.21].
 3 En cas d’interruption des études, la taxe n’est en règle générale pas remboursée. Les exceptions
 
 relèvent du ou de la responsable de département. [Introduit le 28. 6. 2006]
+Art. 72a [Introduit le 12. 3. 2008]
+Taxe de mise en congé
+1 La taxe de mise en congé s’élève à 100 francs par semestre.
+2 Les étudiants et étudiantes mis en congé et qui font partie de l’Association des étudiants et des
+
+étudiantes de la Haute école spécialisée bernoise s’acquittent de surcroît de la taxe visée à l’article 28,
+alinéa 3 LHESB [RSB 435.411].
 Art. 73 [Teneur du 28. 6. 2006]
 Dispense de taxes
 Les étudiants et les étudiantes qui sont immatriculés dans une autre haute école spécialisée ou dans une
@@ -1037,9 +930,10 @@ Taxes d’examen
 2 Les taxes d’examen perçues pour une filière d’études achevée sans répétition d’examen ne doivent pas
 
 excéder un total de 500 francs [Teneur du 13. 4. 2005] .
-3 Si un candidat ou une candidate retire à temps son inscription à l’examen, la taxe d’examen lui est
+3 Si un candidat ou une candidate ne se présente pas à l’examen, la taxe d’examen ne lui est
 
-remboursée. Le délai de retrait admis est fixé dans les règlements d’études.
+généralement pas remboursée. Le ou la responsable de département statue sur les exceptions pour de
+justes motifs. [Teneur du 12. 3. 2008]
 Art. 75
 2. Utilisation
 Les taxes d’examen prélevées ne sont pas considérées comme des contributions de tiers.
@@ -1056,12 +950,12 @@ compris les coûts indirects.
 responsable de département.
 Art. 77
 Auditeurs et auditrices
-
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours pour lesquels elles
 manifestent un intérêt. Elles s’acquittent de 100 francs par heure de cours hebdomadaire sur un semestre.
 Art. 78
 Tarifs des prestations de service de droit public
 L’approbation des tarifs fixés pour les prestations de service de droit public est dévolue à la Direction de
+
 l’instruction publique.
 5.3 Pour mille du salaire
 Art. 79 [Teneur du 13. 4. 2005]
@@ -1074,6 +968,10 @@ désignées dans les statuts de l’école.
 2 Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions
 
 sociales, culturelles et sportives désignées dans les statuts de l’école.
+5.3a Legs et fondations non autonomes [Introduit le 12. 3. 2008]
+Art. 79a [Introduit le 12. 3. 2008]
+Le conseil de l’école édicte un règlement pour chaque legs et fondation non autonome au sens de l’article
+55 LHESB [RSB 435.411], en le portant à la connaissance de la Direction de l’instruction publique.
 6. Procédure, voies de droit et dispositions pénales
 Art. 80
 Composition, désignation des membres et statut
@@ -1117,8 +1015,8 @@ Art. 83
 1 Le transfert de l’ancien au nouveau système de rémunération conformément à l’article 18 en corrélation
 
 avec l’article 66, alinéas 1 à 3 LHESB [RSB 435.411] s’applique à tous les rapports de service au 1er
-
 décembre 2004.
+
 2 Ce transfert ainsi que la garantie nominale des droits acquis visée à l’article 66 LHESB interviennent
 
 dans le cadre des décisions d’engagement actuelles, sur la base du degré d’occupation déterminant le 30
@@ -1162,1470 +1060,27 @@ Berne, le 5 mai 2004
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
-Annexe 1 [Teneur du 28. 6. 2006]
-Liste des certificats de formation professionnelle ayant un lien avec la filière d’études choisie
-selon les articles 49, alinéa 3, 50, lettre b, 51, alinéa 2 et 52, alinéa 1, lettre b de l’ordonnance sur la
-Haute école spécialisée bernoise
-Professions ayant un lien avec la filière d’études:
-
-Le certificat de formation professionnelle permet
-l’accès à la filière d’études choisie.
-
-Professions non mentionnées:
-
-Pour accéder à la filière d’études choisie, au
-moins une année d’expérience professionnelle
-dans une profession ayant un lien avec cette
-filière, acquise dans des conditions réglementées
-et sanctionnée par une qualification, est requise.
-
-Professions ayant partiellement un lien avec la
-filière d’études:
-
-Pour accéder à la filière d’études choisie, une
-expérience professionnelle de moins d’une année
-dans une profession ayant un lien avec cette
-filière, acquise dans des conditions réglementées
-et sanctionnée par une qualification, est requise.
-
-Seules les professions figurant dans la liste des professions de l’OFFT (état: janvier 2004) sont prises en
-considération. En cas de doute, en particulier pour les professions qui ne figurent pas dans la liste
-suivante, il est recommandé de s’informer auprès du ou de la responsable de la filière d’études.
-DÉPARTEMENT TECHNIQUE ET INFORMATIQUE
-Filière Technique automobile
-professions ayant un lien avec la 46304/5
-filière d’études
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-Mécanicien(ne) d’automobiles
-
-46603
-
-Mécanicien(ne) en machines de
-chantier
-
-47302
-
-Electricien(ne)-électronicien(ne)
-en véhicules
-
-44902
-
-Serrurier(ère) sur véhicules
-
-64205
-
-Constructeur/constructrice
-
-43902
-
-Mécanicien(ne) en machines
-agricoles
-
-46604
-
-Mécanicien(ne) d’appareils à
-moteur
-
-46203
-
-Mécanicien(ne) en motocycles
-
-47408
-
-Automaticien(ne)
-
-44502
-
-Constructeur/trice métallique
-
-45702
-
-Polymécanicien(ne)
-
-Filière Electricité et systèmes de communication
-professions ayant un lien avec la 47408
-filière d’études
-
-Automaticien(ne)
-
-46304/5
-
-Mécanicien(ne) d’automobiles
-
-47412
-
-Monteur-électricien/monteuseélectricienne
-
-46502
-
-Electronicien(ne)
-
-64503
-
-Dessinateurélectricien/dessinatriceélectricienne
-
-46420
-
-Elektropraktiker/in
-
-47302
-
-Electricien(ne)-électronicien(ne)
-en véhicules
-
-47103
-
-Agent(e) de maintenance
-d’appareils informatiques
-
-47102
-
-Informaticien(ne)
-
-47110
-
-Informaticien(ne) z
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-64205
-
-Constructeur/trice
-
-47109
-
-Médiamaticien(ne)
-
-49302
-
-Micromécanicien(ne)
-
-65017
-
-Dessinateurconstructeur/dessinatriceconstructrice en microtechnique
-
-47407
-
-Electricien(ne) de montage
-
-46604
-
-Mécanicien(ne) d’appareils à
-moteur
-
-46203
-
-Mécanicien(ne) en motocycles
-
-47005
-
-Electronicien(ne) en multimédia
-
-47406
-
-Electricien(ne) de réseau
-
-65321-3
-
-Laborant(e) en physique
-
-45702
-
-Polymécanicien(ne)
-
-47108
-
-Télématicien(ne)
-
-49003/4
-
-Horloger/horlogère
-
-44725
-
-Constructeur/trice d’appareils
-industriels
-
-85503
-
-Opticien(ne)
-
-46306-7
-
-Réparateur/trice d’automobiles
-
-46603
-
-Mécanicien(ne) en machines de
-chantier
-
-95001
-
-Betriebspraktiker/in
-
-65309
-
-Laborant(e) en biologie
-
-54202
-
-Facteur/trice d’instruments de
-musique en cuivre
-
-30403
-
-Constructeur/trice de bateaux
-
-43101
-
-Armurier/armurière
-
-45302
-
-Tôlier/tôlière en carrosserie
-
-65307
-
-Laboratin(ne) en chimie
-
-37003
-
-Opérateur/trice en chimie
-
-34117-24
-
-Techno-imprimeur/technoimprimeuse
-
-44902
-
-Serrurier/serrurière sur véhicules
-
-40311
-
-Opticien(ne) en instruments
-
-35200–2
-
-Photographe de laboratoire
-
-41304
-
-Technologue de fonderie
-
-64610–4
-
-Projeteur/projeteuse en technique
-du bâtiment
-
-47602
-
-Monteur/monteuse en chauffage
-
-47802
-
-Monteur/monteuse frigoriste
-
-38302
-
-Agent(e) technique des matières
-synthétiques
-
-43902
-
-Mécanicien(ne) en machines
-agricoles
-
-21414
-
-Technologue en denrées
-alimentaires
-
-47905
-
-Constructeur/trice d’installations
-de ventilation
-
-45710–5
-
-Mécapraticien(ne)
-
-44502
-
-Constructeur/trice métallique
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-47702
-
-Monteur/monteuse sanitaire
-
-44004
-
-Forgeron(ne)
-
-50102
-
-Orfèvre en argenterie
-
-45401/2
-
-Ferblantier/ferblantière
-
-30902
-
-Modeleur/modeleuse technique
-
-25704
-
-Mécanicien(ne) de l’industrie
-textile
-
-49702
-
-Mécanicien-boîtier/mécanicienneboîtière
-
-49203
-
-Horloger-practicien/horlogèrepracticienne
-
-46103/4
-
-Mécanicien(ne) deux-roues
-
-Filière Informatique
-professions ayant un lien avec la 44725
-filière d’études
-
-Constructeur/trice d’appareils
-industriels
-
-85503
-
-Opticien(ne)
-
-47408
-
-Automaticien(ne)
-
-46304/5
-
-Mécanicien(ne) d’automobiles
-
-74110
-
-Agent(e) du mouvement
-ferroviaire
-
-64005
-
-Dessinateur/trice en génie civil
-
-65309
-
-Laborant(e) en biologie
-
-35303–5
-
-Relieur/relieuse
-
-43101
-
-Armurier/armurière
-
-65307
-
-Laborantin(e) en chimie
-
-37003
-
-Opérateur/trice en chimie
-
-70200
-
-Gestionnaire de vente
-
-70603
-
-Droguiste
-
-34117-24
-
-Techno-imprimeur/technoimprimeuse
-
-47412
-
-Monteur-électricien/monteuseélectricienne
-
-46502
-
-Electronicien(ne)
-
-64503
-
-Dessinateurélectricien/dessinatriceélectricienne
-
-86801
-
-Technicien(ne) en radiologie
-médicale, dipl. CRS
-
-47302
-
-Electricien(ne)-électronicien(ne)
-en véhicules
-
-44902
-
-Serrurier(ère) sur véhicules
-
-40311
-
-Opticien(ne) en instruments
-
-33308/9
-
-Flexographe
-
-35200-2
-
-Photographe de laboratoire
-
-47103
-
-Agent(e) de maintenance
-d’appareils informatiques
-
-64103
-
-Géomaticien(ne)
-
-90304
-
-Graphiste
-
-64610-4
-
-Projeteur/projeteuse en technique
-du bâtiment
-
-64004
-
-Dessinateur/trice en bâtiment
-
-47102
-
-Informaticien(ne)
-
-47110
-
-Informaticien(ne) z
-
-64802
-
-Dessinateur/trice d’intérieurs
-
-34803
-
-Cartographe
-
-68200/300
-
-Employé(e) de commerce
-
-64205
-
-Constructeur/constructrice
-
-38302
-
-Agent(e) technique des matières
-synthétiques
-
-45710-5
-
-Mécapraticien(ne)
-
-47109
-
-Médiamaticien(ne)
-
-86700
-
-Hygiéniste dentaire, dipl. CRS
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-49302
-
-Micromécanicien(ne)
-
-65017
-
-Dessinateurconstructeur/dessinatriceconstructrice en microtechnique
-
-46604
-
-Mécanicien(ne) d’appareils à
-moteur
-
-46203
-
-Mécanicien(ne) en motocycles
-
-47005
-
-Electronicien(ne) en multimédia
-
-47406
-
-Electricien(ne) de réseau
-
-33002/3
-
-Papiertechnologe/in
-
-70402
-
-Assistant(e) en pharmacie
-
-65321-3
-
-Laborant(e) en physique
-
-34705
-
-Polygraphe
-
-45702
-
-Polymécanicien(ne)
-
-65021
-
-Dessinateur/trice en
-aménagement du territoire
-
-34106
-
-Reprographe
-
-30503
-
-Menuisier-ébéniste/menuisièreébéniste, Meubles et
-aménagements d’intérieur
-
-34410
-
-Sérigraphe
-
-30902
-
-Modeleur/modeleuse technique
-
-65320
-
-Laborantin(e) en textile
-
-25704
-
-Mécanicien(ne) de l’industrie
-textile
-
-49702
-
-Mécanicien-boîtier/mécanicienneboîtière
-
-49003/4
-
-Horloger/horlogère
-
-49203
-
-Horloger-practicien/horlogèrepracticienne
-
-46103/4
-
-Mécanicien(ne) deux-roues
-
-Filière Mécanique
-professions ayant un lien avec la 44725
-filière d’études
-
-Constructeur/trice d’appareils
-industriels
-
-47408
-
-Automaticien(ne)
-
-46304/5
-
-Mécanicien(ne) d’automobiles
-
-46603
-
-Mécanicien(ne) en machines de
-chantier
-
-43101
-
-Armurier/armurière
-
-34117-24
-
-Techno-imprimeur/technoimprimeuse
-
-64503
-
-Dessinateurélectricien/dessinatriceélectricienne
-
-44902
-
-Serrurier(ère) sur véhicules
-
-41205-7
-
-Mouleur/mouleuse de fonderie
-
-41304
-
-Technologue de fonderie
-
-64610–4
-
-Projeteur/projeteuse en technique
-du bâtiment
-
-47602
-
-Monteur/monteuse en chauffage
-
-47802
-
-Monteur/monteuse frigoriste
-
-64205
-
-Constructeur/constructrice
-
-38302
-
-Agent(e) technique des matières
-synthétiques
-
-43902
-
-Mécanicien(ne) en machines
-agricoles
-
-47905
-
-Constructeur/trice d’installations
-de ventilation
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-45710-5
-
-Mécapraticien(ne)
-
-44502
-
-Constructeur/trice métallique
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-49302
-
-Micromécanicien(ne)
-
-65017
-
-Dessinateurconstructeur/dessinatriceconstructrice en microtechnique
-
-46604
-
-Mécanicien(ne) d’appareils à
-moteur
-
-46203
-
-Mécanicien(ne) en motocycles
-
-65321-3
-
-Laborant(e) en physique
-
-45702
-
-Polymécanicien(ne)
-
-47702
-
-Monteur/monteuse sanitaire
-
-30902
-
-Modeleur/modeleuse technique
-
-25704
-
-Mécanicien(ne) de l’industrie
-textile
-
-49702
-
-Mécanicien-boîtier/mécanicienneboîtière
-
-49003/4
-
-Horloger/horlogère
-
-49203
-
-Horloger-practicien/horlogèrepracticienne
-
-46103/4
-
-Mécanicien(ne) deux-roues
-
-30403
-
-Constructeur/trice de bateaux
-
-45302
-
-Tôlier/tôlière en carrosserie
-
-65307
-
-Laborantin(e) en chimie
-
-37003
-
-Opérateur/trice en chimie
-
-47412
-
-Monteur-électricien/monteuseélectricienne
-
-46502
-
-Electronicien(ne)
-
-46420
-
-Elektropraktiker/in
-
-47302
-
-Electricien(ne)-électronicien(ne)
-en véhicules
-
-40311
-
-Opticien(ne) en instruments
-
-47103
-
-Agent(e) de maintenance
-d’appareils informatiques
-
-47102
-
-Informaticien(ne)
-
-47110
-
-Informaticien(ne) z
-
-47109
-
-Médiamaticien(ne)
-
-47005
-
-Electronicien(ne) en multimédia
-
-44004
-
-Forgeron(ne)
-
-43702
-
-Maréchal-forgeron/maréchaleforgeronne
-
-45401/2
-
-Ferblantier/ferblantière
-
-Filière Microtechnique
-professions ayant un lien avec la 44725
-filière d’études
-
-Constructeur/trice d’appareils
-industriels
-
-85503
-
-Opticien(ne)
-
-47408
-
-Automaticien(ne)
-
-46304/5
-
-Mécanicien(ne) d’automobiles
-
-46603
-
-Mécanicien(ne) en machines de
-chantier
-
-43101
-
-Armurier/armurière
-
-65307
-
-Laborantin(e) en chimie
-
-37003
-
-Opérateur/trice en chimie
-
-34117-24
-
-Techno-imprimeur/technoimprimeuse
-
-47412
-
-Monteur-électricien/monteuseélectricienne
-
-46502
-
-Electronicien(ne)
-
-64503
-
-Dessinateurélectricien/dessinatriceélectricienne
-
-86801
-
-Technicien(ne) en radiologie
-médicale, dipl. CRS
-
-44902
-
-Serrurier(ère) sur véhicules
-
-40311
-
-Opticien(ne) en instruments
-
-35200–2
-
-Photographe de laboratoire
-
-64103
-
-Géomaticien(ne)
-
-41304
-
-Technologue de fonderie
-
-64610–4
-
-Projeteur/projeteuse en technique
-du bâtiment
-
-47602
-
-Monteur/monteuse en chauffage
-
-64004
-
-Dessinateur/trice en bâtiment
-
-47102
-
-Informaticien(ne)
-
-47802
-
-Monteur/monteuse frigoriste
-
-64205
-
-Constructeur/constructrice
-
-38302
-
-Agent(e) technique des matières
-synthétiquesl
-
-43902
-
-Mécanicien(ne) en machines
-agricoles
-
-47905
-
-Constructeur/trice d’installations
-de ventilation
-
-45710-5
-
-Mécapraticien(ne)
-
-47109
-
-Médiamaticien(ne)
-
-86700
-
-Hygiéniste dentaire, dipl. CRS
-
-44502
-
-Constructeur/trice métallique
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-49302
-
-Micromécanicien(ne)in
-
-65017
-
-Dessinateurconstructeur/dessinatriceconstructrice en microtechnique
-
-46604
-
-Mécanicien(ne) d’appareils à
-moteur
-
-46203
-
-Mécanicien(ne) en motocycles
-
-47005
-
-Electronicien(ne) en multimédia
-
-65321-3
-
-Laborant(e) en physique
-
-45702
-
-Polymécanicien(ne)
-
-30902
-
-Modeleur/modeleuse technique
-
-25704
-
-Mécanicien(ne) de l’industrie
-textile
-
-49702
-
-Mécanicien-boîtier/mécanicienneboîtière
-
-49003/4
-
-Horloger/horlogère
-
-49203
-
-Horloger-practicien/horlogèrepracticienne
-
-46103/4
-
-Mécanicien(ne) deux-roues
-
-47302
-
-Electricien(ne)-électronicien(ne)
-en véhicules
-
-DÉPARTEMENT ÉCONOMIE ET ADMINISTRATION, SANTÉ, TRAVAIL SOCIAL
-Filière Economie d’entreprise
-Sont considérés comme ayant un lien avec la filière d’études tous les certificats de formation
-professionnelle assortis de la maturité professionnelle commerciale. Les candidats et les candidates ne
-disposant pas de la maturité professionnelle commerciale doivent justifier d’une année d’expérience
-professionnelle dans le domaine commercial.
-Filière Informatique de gestion
-Sont considérés comme ayant un lien avec la filière d’études tous les certificats de formation
-professionnelle assortis de la maturité professionnelle commerciale ou technique. Les candidats et les
-candidates titulaires d’une maturité gymnasiale doivent justifier d’une année d’expérience professionnelle.
-DÉPARTEMENT ARCHITECTURE, GÉNIE CIVIL ET BOIS
-Filière Architecture
-professions ayant un lien avec la 64004
-filière d’études
-
-Dessinateur/trice en bâtiment
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-64005
-
-Dessinateur/trice en génie civil
-
-64802
-
-Dessinateur/trice d’intérieurs
-
-51002/3
-
-Maçon(ne)
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-30504
-
-Menuisier-ébéniste/menuisièreébéniste, Eléments de bâtiment
-et fenêtres
-
-30302
-
-Charpentier/charpentière
-
-Filière Génie civil
-
-professions ayant un lien avec la 64005
-filière d’études
-
-Dessinateur/trice en génie civil
-
-64103
-
-Géomaticien(ne)
-
-51405
-
-Constructeur/trice de fondations
-
-64004
-
-Dessinateur/trice en bâtiment
-
-51002/3
-
-Maçon(ne)
-
-64402
-
-Dessinateurconstructeur/dessinatriceconstructrice sur métal
-
-51402
-
-Constructeur/trice de routes
-
-30302
-
-Charpentier/charpentière
-
-Filière Bois
-professions ayant un lien avec la 30403
-filière d’études
-
-Constructeur/trice de bateaux
-
-30202
-
-Tourneur/tourneuse sur bois
-
-54207
-
-Luthier/luthière
-
-54204
-
-Facteur/factrice de pianos
-
-31711
-
-Tonnelier/tonnelière
-
-54205
-
-Facteur/factrice d’orgues
-
-30002
-
-Scieur/scieuse
-
-30504
-
-Menuisier-ébéniste/menuisièreébéniste, Eléments de bâtiment
-et fenêtres
-
-30503
-
-Menuisier-ébéniste/menuisièreébéniste, Meubles et
-aménagements d’intérieur
-
-30902
-
-Modeleur/modeleuse technique
-
-31401
-
-Charron(ne)
-
-30302
-
-Charpentier/charpentière
-
-HAUTE ECOLE SPECIALISEE FEDERALE DE SPORT DE MACOLIN (HESS)
-Filière Sport
-Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
-candidats et candidates doivent passer avec succès un test d’aptitude.
-HAUTE ECOLE DES ARTS DE BERNE (HEAB)
-Filière Arts visuels et arts appliqués
-Aucun certificat professionnel n’est considéré comme ayant un lien avec la filière d’études. Tous les
-candidats et candidates doivent avoir obtenu une maturité gymnasiale, accompli un stage spécialisé d’une
-année réglementé et sanctionné par une qualification et avoir passé avec succès un test d’aptitude.
-Filière Conservation
-Sont considérés ayant un lien avec la filière d’études tous les certificats de formation professionnelle
-obtenus dans un métier manuel ayant trait à la conservation. Les candidats et candidates ne possédant
-pas un tel certificat professionnel doivent avoir accompli un stage spécialisé d’une année réglementé et
-sanctionné par une qualification et avoir passé succès un tes t d’aptitude.
-Filière Art
-Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
-candidats et candidates doivent passer avec succès un test d’aptitude.
-Filière Musique
-Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
-candidats et candidates doivent passer avec succès un test d’aptitude.
-Filière Musique et art électronique
-Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
-
-candidats et candidates doivent passer avec succès un test d’aptitude.
-Filière Art dramatique
-Tous les certificats professionnels sont considérés comme ayant un lien avec la filière d’études. Tous les
-candidats et candidates doivent passer avec succès un test d’aptitude.
-Filière Conservation et restauration des textiles
-professions ayant un lien avec la 27115–8
-filière d’études
-
-Créateur/trice de vêtements
-
-28414
-
-Décorateur/trice d’intérieurs,
-bourrage
-
-28417
-
-Décorateur/trice d’intérieurs,
-rideaux
-
-25804
-
-Créateur/trice en tissage
-
-Test d’aptitude obligatoire.
-Filière Communication visuelle
-Seule la maturité professionnelle artistique est considérée comme certificat professionnel ayant un lien
-avec la filière d’études. Les candidats et les candidates ne disposant pas de la maturité professionnelle
-artistique doivent avoir accompli un stage préalable d’une année réglementé et sanctionné par une
-qualification professionnelle.
-Test d’aptitude obligatoire.
-HAUTE ECOLE SUISSE D’AGRONOMIE (HESA)
-Filière Agronomie
-professions ayant un lien avec la 15003
-filière d’études
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-Agriculteur/trice
-
-15004
-
-Agriculteur/trice avec
-spécialisation en agriculture
-biologique
-
-16002
-
-Arboriculteur/trice
-
-16102
-
-Viticullteur/trice
-
-16402
-
-Aviculteur/trice
-
-17006
-
-Maraîcher/maraîchère
-
-18101
-
-Ecuyer/écuyère
-
-18102
-
-Palefrenier/palefrenière
-
-18103
-
-Gardien(ne) d’animaux
-
-21502
-
-Fromager/fromagère
-
-21602
-
-Laitier/laitière
-
-21603
-
-Technologue en industrie laitière
-
-43902
-
-Mécanicien(ne) en machines
-agricoles
-
-65309
-
-Laborant(e) en biologie
-
-Filière Economie forestière
-professions ayant un lien avec la 19101
-filière d’études
-
-Forestier-bûcheron/forestièrebûcheronne
-
-professions ayant partiellement
-un lien avec la filière d’études
-
-17008
-
-Horticulteur/trice, pépinière
-
-17009
-
-Horticulteur/trice, plantes vivaces
-
-17010
-
-Horticulteur/trice, paysagisme
-
-30002
-
-Scieur/scieuse
-
-30302
-
-Charpentier/charpentière
-
-Filière Technologie en denrées alimentaires
-professions ayant un lien avec la 21502
-filière d’études
-
-Fromager/fromagère (jusqu’en
-2003)
-
-21602
-
-Laitier/laitière (jusqu’en 2003)
-
-21603
-
-Technologue en industrie laitière
-
-21103
-
-Boulanger-pâtissier/boulangèrepâtissière
-
-21203
-
-Pâtissier-confiseur/pâtissièreconfiseuse
-
-21414
-
-Technologue en denrées
-alimentaires
-
-21803
-
-Boucher-charcutier/bouchèrecharcutière, option production
-
-21804
-
-Boucher-charcutier/bouchèrecharcutière, option transformation
-
-21805
-
-Boucher-charcutier/bouchèrecharcutière, option charcuterietraiteur
-
-21003
-
-Meunier/meunière, denrées
-alimentaires
-
-21004
-
-Meunier/meunière, alimentation
-animale
-
-22602
-
-Caviste
-
-37003
-
-Opérateur/trice en chimie
-
-65309
-
-Laborant(e) en biologie
-
-65307
-
-Laborantin(e) en chimie
-
-70603
-
-Droguiste
-
-70402
-
-Assistante en pharmacie
-
-79003
-
-Cuisinier/cuisinière
-
-15003
-
-Agriculteur/trice
-
-15004
-
-Agriculteur/trice avec
-spécialisation en agriculture
-biologique
-
-79613
-
-Gestionnaire en intendance CFC
-
-68200
-
-Employé(e) de commerce,
-formation élargie
-
-68300
-
-Employé(e) de commerce,
-formation de base
-
-profession ayant partiellement
-un lien avec la filière d’études
-
-71200
-
-Gestionnaire du commerce de
-détail CFC, conseil à la clientèle
-dans le groupe de branches
-Denrées alimentaires (produits
-nutritifs et stimulants,
-boulangerie- pâtisserieconfiserie, économie carnée,
-kiosque); les autres professions
-d’employé(e) du commerce de
-détail sont considérées comme
-ayant partiellement un lien avec
-la filière d’études
-
-71300
-
-Gestionnaire du commerce de
-détail CFC, gestion des
-marchandises dans le groupe de
-branches Denrées alimentaires
-(produits nutritifs et stimulants,
-boulangerie-pâtisserie-confiserie,
-économie carnée, kiosque); les
-autres professions d’employé(e)
-du commerce de détail sont
-considérées comme ayant
-partiellement un lien avec la
-filière d’études
-
-78704
-
-Spécialiste en restauration
-
-Annexe 2
-à l’article 52, alinéa 2 de l’ordonnance sur la Haute école spécialisée bernoise
-Formation scolaire préalable et formation professionnelle équivalentes / titres de fin d’études
-comparables à la maturité professionnelle, gymnasiale ou spécialisée
-1. Reconnaissance de formations scolaires préalables
-1.1 Sont également considérés comme équivalents au certificat de maturité spécialisée reconnu par
-la CDIP les titres de fin d’études délivrés en trois ans par une école du degré diplôme ou une
-école de maturité spécialisée reconnue par la CDIP.
-1.2 Pour les filières d’études réglementées par le canton dans les domaines Musique et Art
-dramatique, Travail social, Arts visuels et Arts appliqués, les dispositions de la CDIP s’appliquent.
-1.3 Diplôme d’une école technique, d’une école supérieure d’économie ou d’une école supérieure
-d’arts appliqués.
-1.4 Brevet d’enseignement primaire, brevet de maîtresse /maître de jardin d’enfants et brevet
-d’enseignement ménager.
-1.5 Diplôme d’une haute école spécialisée ou d’une école préparatoire.
-1.6 Diplôme sanctionnant une formation de base obtenu dans une institution bernoise de formation
-du corps enseignant.
-1.7 Certificats de formation préparatoire étrangers, qui permettent de suivre des études dans une
-haute école universitaire suisse conformément à la liste établie par la Conférence des recteurs
-des universités suisses (CRUS), Commission d’admission et d’équivalences.
-1.8 Certificats de formation préparatoires étrangers, pour lesquels l’Office de la formation
-professionnelle et de la technologie (OFFT) atteste l’équivalence à une maturité professionnelle
-suisse.
-2. Reconnaissance de formations professionnelles
-2.1 Certificats étrangers pour lesquels l’instance responsable de la reconnaissance a attesté
-l’équivalence à un certificat fédéral de capacité professionnelle dans une profession apparentée
-aux études choisies.
-
-2.2 Sont considérés comme équivalents au certificat fédéral de capacité professionnelle les
-certificats étrangers reconnus, si la formation a duré au moins trois ans et s’est terminée par un
-examen reconnu par l’Etat dans lequel elle a été dispensée.
+Annexes 1 et 2 [Abrogées le 12. 3. 2008]
 Appendice
 5.5.2004 O
 ROB 04–30; en vigueur dès le 1. 7. 2004, le 1. 9. 2004 et le 1. 12. 2004
 Modifications
 13.4.2005 O
 ROB 05–34 (art. 63); O sur la Haute école pédagogique germanophone (OHEP); en vigueur dès le 1. 9.
+
 2005
 28.6.2006 O
 ROB 06–78; en vigueur dès le 1. 9. 2006 et le 1. 8. 2007 [article 66, alinéas 1 et 2]
 13.9.2006 O
 ROB 06–100 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2007
+12.3.2008 O
+ROB 08–36; en vigueur dès le 1. 6. 2008
+Dispositions transitoires
+1. La Direction de l’instruction publique statue sur les demandes d’exercer une activité annexe
+soumise à autorisation, déposées par des enseignants ou des enseignantes avant le 1er juin
+2008.
+2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l’objet d’une indemnisation
+financière selon l’article 22b.
+3. Le conseil de l’école exerce la compétence visée à l’article 49, alinéa 2 la première fois en
+prévision du début de l’année d’études 2008/2009. Les dispositions actuelles restent applicables
+jusqu’à la fin de l’année d’études 2007/2008.
