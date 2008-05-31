@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/128804/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/128810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -85,11 +85,8 @@ Annotation
 2 L'annotation est radiée lorsque l'incapacité d'exercer une fonction ou une charge prend fin.
 
 Art. 10
-Informations, obligation de renseigner [Teneur du 23. 10. 2002]
-1 Le service chargé de la tenue du registre des électeurs annonce le départ des personnes jouissant du
-
-droit de vote ainsi que des personnes incapables d'exercer une fonction au service compétent du lieu
-d'arrivée. [Teneur du 23. 10. 2002]
+Obligation de renseigner [Teneur du 12. 3. 2008]
+1 ... [Abrogé le 12. 3. 2008]
 2 Les services chargés de la tenue du registre des électeurs ont le devoir de se renseigner mutuellement.
 
 [Teneur du 23. 10. 2002]
@@ -126,6 +123,7 @@ Domicile politique
 
 provisoires, etc.), n'obtient le domicile politique dans cette commune que s'il prouve par écrit qu'il n'est pas
 inscrit dans le registre des électeurs du lieu où est déposé l'acte d'origine.
+
 3 Les interdits ne peuvent se créer un domicile politique différent de leur domicile civil (siège de l'autorité
 
 tutélaire) que s'ils prouvent par écrit qu'ils ne sont pas inscrits dans le registre des électeurs de leur
@@ -171,8 +169,13 @@ les dates auxquelles il a obtenu le droit de vote en matière fédérale, canton
 
 g
 
+le numéro GCP de la Gestion centrale des personnes de l'administration cantonale; [Teneur du
+12. 3. 2008]
+
+h
+
 en cas de radiation de l'inscription, la date et le motif de la radiation; en cas d'annotation, la durée
-de celle-ci.
+de celle-ci. [Ancienne lettre g]
 
 2 En outre, le conseil communal peut exiger la mention de la profession.
 
@@ -316,3 +319,5 @@ ROB 94–94; en vigueur dès le 1. 1. 1995
 ROB 94–126; O sur l'information du public (art. 35); en vigueur dès le 1. 1. 1995
 23.10.2002 O
 ROB 02–80; en vigueur dès le 1. 1. 2003
+12.3.2008 O
+ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
