@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "461.11"
 title: "Ausführungsreglement zur Bundesgesetzgebung über die Förderung von Turnen und Sport in den Schulen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/21196/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/21198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4838"
 format: "pdf"
 ---
@@ -108,11 +108,16 @@ Sporthalbtage oder Sporttage
 2 In den Kindergärten, den Primar- und Orientierungsschulen sowie in den
 Gymnasien und Lehrerseminarien sind pro Woche mindestens drei
 Stunden Turnunterricht zu erteilen.
-2bis Indessen wird für die Klassen des 3. Orientierungsschuljahres sowie in
-einem Jahr der Mittelschulausbildung der Turnunterricht um eine Stunde
-pro Woche gekürzt.
+2bis Als Übergangslösung, jedoch längstens bis zum Beginn des
+Schuljahres 2009/10, wird für die 3. Klassen der Orientierungsschulen, die
+nicht über die nötige Infrastruktur verfügen, die Kürzung von einer
+Lektion pro Woche beibehalten.
 2ter In den Kindergärten ist der Unterricht auf die Woche verteilt und
 umfasst den Unterricht von Turnen, Rhythmik und Bewegung.
+2quater Übergangsweise wird für die Klassen der Sekundarstufe II in den
+beiden letzten Jahren eine Kürzung von einer Lektion pro Woche
+beibehalten, solange aufgrund der mangelnden Infrastruktur dieser Schulen
+nicht sämtliche Lektionen erteilt werden können.
 3 Die in Artikel 1 Abs. 2 der Verordnung vom 26. Juni 1972 zum
 Bundesgesetz über die Förderung von Turnen und Sport vorgesehenen
 Sporthalbtage oder Sporttage werden einmal pro Monat durchgeführt, mit
@@ -130,21 +135,27 @@ Sportlager.
 lokalen Behörden, dem Schulinspektor oder dem Schuldirektor
 veranstaltet. Das Programm muss vom kantonalen Inspektor geprüft und
 genehmigt werden.
-3 Die Sportlager können die in Artikel 6 dieses Reglementes vorgesehenen
-Sporthalbtage oder Sporttage ganz oder zum Teil ersetzen.
-
 3
 
 Turnen und Sport in den Schulen – R
 
 461.11
 
+3 Die Sportlager können die in Artikel 6 dieses Reglementes vorgesehenen
+
+Sporthalbtage oder Sporttage ganz oder zum Teil ersetzen.
 Art. 8
+
 Leistungsprüfung der Schüler
+
 1 Die körperliche Leistungsfähigkeit der Schüler wird mindestens einmal
+
 pro Jahr gemäss den Anweisungen des kantonalen Inspektors geprüft.
-2 Am Ende der obligatorischen Schulpflicht müssen die Schüler eine
+Am Ende der obligatorischen Schulpflicht müssen die Schüler eine
 Leistungsprüfung ablegen.
+
+2
+
 Art. 9
 Dispensen
 Wird die Befreiung von Turnstunden, Leistungsprüfungen
@@ -154,7 +165,7 @@ oder
 
 Art. 10
 Freiwilliger Schulsport
-1 Die Schulen können während der obligatorischen Schulwochen, aber
+Die Schulen können während der obligatorischen Schulwochen, aber
 ausserhalb der Unterrichtsstunden, den freiwilligen Schulsport
 organisieren.
 2 Die Hälfte der Entschädigungen für die Leiter wird vom Bund
@@ -166,6 +177,8 @@ Entschädigungen, die den Leitern der Gymnasien und der
 Lehrerseminarien ausbezahlt werden.
 3 Die als freiwilliger Schulsport angemeldeten Kurse gelangen nicht in den
 Genuss der Entschädigungen von Jugend und Sport.
+1
+
 III. Ausbildung des Lehrpersonals
 Art. 11
 Praktische, theoretische und didaktische Ausbildung
@@ -177,8 +190,6 @@ Art. 12
 Prüfung
 Das Reglement betreffend die Primarlehrerpatentprüfungen enthält die
 Bestimmungen für die Prüfung gemäss Artikel 13 der Verordnung des
-eidgenössischen Militärdepartementes vom 21. Dezember 1972 über
-Turnen und Sport in der Schule.
 
 4
 
@@ -186,6 +197,8 @@ Turnen und Sport in den Schulen – R
 
 461.11
 
+eidgenössischen Militärdepartementes vom 21. Dezember 1972 über
+Turnen und Sport in der Schule.
 Art. 13
 Zuteilung des Unterrichts
 1 In den Primarschulklassen wird in der Regel das Lehrpersonal mit dem
@@ -196,10 +209,12 @@ von Lehrern erteilt, die im Besitze eines eidgenössischen oder eines von
 der Direktion anerkannten Diploms sind.
 Art. 14
 Fortbildungskurse
-1 Der kantonale Inspektor sieht für das Lehrpersonal regelmässig
+Der kantonale Inspektor sieht für das Lehrpersonal regelmässig
 Fortbildungskurse vor.
 2 Diese Kurse werden grundsätzlich von der freiburgischen Vereinigung
 für Turn- und Sportunterricht organisiert.
+1
+
 IV. Schlussbestimmung
 Art. 15–18
 …
