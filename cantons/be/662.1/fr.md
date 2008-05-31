@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109152/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/109157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
 format: "pdf"
 ---
@@ -193,7 +193,7 @@ les legs,
 d
 
 les frais d’entretien des personnes faisant ménage commun avec le défunt ou avec la défunte
-conformément à l’article 606 du Code civil suisse [RS 210] (CCS),
+conformément à l’article 606 du Code civil suisse (CCS) [RS 210],
 
 e
 
@@ -228,7 +228,7 @@ d’entreprise par succession.
 alinéa, lettre c, que s’il s’agit d’un sous-legs.
 Art. 17
 Déductions personnelles
-1 10 000 francs sont déductibles des libéralités. [Teneur du 23. 11. 2004]
+1 12 000 francs [Teneur du 13. 8. 2008] sont déductibles des libéralités. [Teneur du 23. 11. 2004]
 2 Lorsqu’une personne reçoit à plusieurs reprises des libéralités d’une même personne, l’exonération du
 
 montant de ces libéralités n’est accordée qu’une seule fois sur une période de cinq ans. Cette règle est
@@ -237,7 +237,7 @@ dispositions de la présente loi.
 3 ... [Abrogé le 23. 11. 2004]
 
 VI. Calcul de l’impôt
-Art. 18
+Art. 18 [Teneur du 13. 8. 2008]
 Barème
 Le barème de l’impôt sur les successions et donations est le suivant:
 Taux
@@ -248,27 +248,27 @@ en francs
 
 1,00 pour les premiers
 
-100 000
+110 600
 
 1,25 pour les
 
-100 000 suivants
+110 600 suivants
 
 1,50 pour les
 
-100 000 suivants
+110 600 suivants
 
 1,75 pour les
 
-100 000 suivants
+110 600 suivants
 
 2,00 pour les
 
-100 000 suivants
+110 600 suivants
 
 2,25 pour les
 
-100 000 suivants
+110 600 suivants
 
 2,50 pour le surplus
 Art. 19
@@ -483,3 +483,5 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 24.2.2008 L
 ROB 08–28 (II.); L sur les impôts (LI); en vigueur dès le 1. 1. 2008
+13.8.2008 L
+ROB 08–87; en vigueur dès le 1. 6. 2008
