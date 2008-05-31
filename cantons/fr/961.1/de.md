@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "961.1"
 title: "Gesetz über die Freiburger Kantonalbank"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27084/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/27086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5867"
 format: "pdf"
 ---
@@ -66,8 +66,11 @@ Die Bank muss nach den für die Kapitalgesellschaften geltenden
 Vorschriften Staats-, Gemeinde- und Kirchensteuern auf dem Gewinn und
 dem Kapital entrichten.
 Art. 7
+
 Hinterlegungsgelder
+
 1 Kein anderes Finanzinstitut als die Bank kann Gelder entgegennehmen,
+
 die von Gerichtsbehörden hinterlegt werden.
 2 Die für die Beziehungen mit den Gerichtsbehörden zuständige
 Direktion 1) sorgt dafür, dass diese Vorschrift strikt eingehalten wird.
@@ -118,13 +121,14 @@ nur im Rahmen der allgemein branchenüblichen Grundsätze gewähren.
 Aufsicht und Verwaltung
 Art. 13
 Aufsicht
-1 Die Bank untersteht vollumfänglich der Aufsicht der Eidgenössischen
+Bank untersteht vollumfänglich der Aufsicht der Eidgenössischen
 Bankenkommission gemäss Artikel 3a Abs. 2 des Bundesgesetzes über die
 Banken und Sparkassen.
 2 Der Staatsrat gewährt seine administrative Unterstützung, um den
 Vollzug der Entscheide und Massnahmen der Eidgenössischen
 Bankenkommission zu gewährleisten. Er sorgt ausserdem dafür, dass die
 Bank die kantonalen gesetzlichen Vorschriften einhält.
+1 Die
 
 3
 
@@ -144,8 +148,11 @@ a) der Verwaltungsrat;
 b) die Generaldirektion;
 c) die externe Revisionsstelle.
 Art. 16
+
 Unvereinbarkeit
+
 1 Den Organen der Bank können nicht angehören:
+
 a) Mitglieder von Steuerkommissionen und andere Personen, die einer
 Steuerbehörde angehören;
 b) die Mitglieder der Verwaltungsräte und Ausschüsse, die Direktoren,
@@ -188,17 +195,27 @@ Fachkenntnisse verfügen.
 4 Die Mitglieder des Verwaltungsrates werden für eine Amtsperiode von
 höchstens vier Jahren ernannt, die normalerweise am 1. Juni eines Jahres
 beginnt. Sie sind wieder wählbar, aber die Gesamtdauer ihres Mandats ist
-in jedem Fall auf zwölf Jahre begrenzt. Davon ausgenommen ist der
-Verwaltungsratspräsident, der die laufende Amtsperiode beenden kann.
+in jedem Fall auf zwölf Jahre begrenzt.
+5 Die Bestimmungen über die Mandatsdauer nach Absatz 4 gelten auch für
+den Verwaltungsratspräsidenten. Die Grenze für die Gesamtdauer seines
+Mandats wird jedoch auf sechzehn Jahre festgesetzt, wenn er während
+mindestens den ersten vier Jahren seines Mandats lediglich Mitglied des
+Verwaltungsrats war.
 Art. 21
+
 Wahl des Präsidenten und Amtsdauer
+
 1 Der Präsident des Verwaltungsrates wird vom Staatsrat auf Vorschlag des
-Verwaltungsrates für eine Amtszeit von vier Jahren gewählt.
+
+Verwaltungsrates im Prinzip für eine Amtszeit von vier Jahren gewählt.
+
 2 Er hat regelmässig Kontakt mit dem Präsidenten der Generaldirektion
+
 und gibt zu allen wichtigen Geschäften seine Meinung ab. Sie informieren
 beide in regelmässigen Abständen die für die Beziehungen mit der Bank
 zuständige Direktion 1).
 1) Heute: Finanzdirektion.
+
 3 Der
 
 Verwaltungsrat bezeichnet jeweils für die Dauer von vier Jahren
@@ -213,28 +230,37 @@ Jahr. Er ruft ihn ferner zusammen, wenn zwei Mitglieder des
 Verwaltungsrats oder die Generaldirektion dies verlangen.
 2 Der Verwaltungsrat ist beschlussfähig, wenn mindestens vier Mitglieder
 anwesend sind.
-3 Bei Stimmengleichheit hat der Präsident den Stichentscheid.
-
 5
 
 Freiburger Kantonalbank – G
 
 961.1
 
+3 Bei Stimmengleichheit hat der Präsident den Stichentscheid.
+
 Art. 23
 Beratende Stimme
 Der Präsident und die Mitglieder der Generaldirektion wohnen den
 Sitzungen des Verwaltungsrats mit beratender Stimme bei.
 Art. 24
+
 Sekretär
+
 1 Der Verwaltungsrat bezeichnet einen Sekretär.
-2 Das Protokoll jeder Sitzung wird vom Präsidenten und vom Sekretär
+2
+
+Das Protokoll jeder Sitzung wird vom Präsidenten und vom Sekretär
 unterzeichnet.
 Art. 25
+
 Kompetenzen
+
 1 Dem Verwaltungsrat obliegt die Oberleitung und die allgemeine Aufsicht
+
 der Bank. Er legt die Grundsätze der Bankpolitik fest.
+
 2 Er entscheidet in allen Angelegenheiten, die aufgrund dieses Gesetzes
+
 oder des Geschäftsreglementes nicht ausdrücklich einem anderen Organ
 vorbehalten sind.
 3 Er hat insbesondere folgende Befugnisse:
@@ -256,8 +282,6 @@ g) ...
 h) er erteilt Vollmacht zur Einleitung des gerichtlichen Verfahrens in
 Angelegenheiten, die in seine Zuständigkeit fallen, sowie zur
 Erledigung bestimmter Geschäfte;
-i) er bezeichnet die Personen, deren Unterschrift die Bank gegenüber
-Drittpersonen verpflichtet;
 
 6
 
@@ -265,6 +289,8 @@ Freiburger Kantonalbank – G
 
 961.1
 
+i) er bezeichnet die Personen, deren Unterschrift die Bank gegenüber
+Drittpersonen verpflichtet;
 j) er entscheidet über Kauf und Verkauf von Bankliegenschaften und
 über die Unterhalts- und Renovationsarbeiten von Liegenschaften,
 wenn die Kosten über dem im Geschäftsreglement festgesetzten Betrag
@@ -291,10 +317,12 @@ Revision fest. Er kann die Überprüfung dieser Aufgabe einem
 Ausschuss nach Artikel 26 Abs. 2 übertragen.
 Art. 26
 Kompetenzdelegation
-1 Ein Teil der Befugnisse des Verwaltungsrates kann über das
+Ein Teil der Befugnisse des Verwaltungsrates kann über das
 Geschäftsreglement der Generaldirektion, dem Präsidenten der
 Generaldirektion oder den Direktoren übertragen werden.
 2 Der Verwaltungsrat kann auch Sonderausschüsse bilden.
+1
+
 B. Bankausschuss
 Art. 27-31
 …
@@ -484,3 +512,9 @@ Art. 50
 1) Datum des Inkrafttretens: 1. Juli 1989 (StRB 28.3.1989).
 
 11
+
+Freiburger Kantonalbank – G
+
+961.1
+
+12
