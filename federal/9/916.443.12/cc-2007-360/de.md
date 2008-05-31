@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/360"
 title: "Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr (EDTV)"
 short: "EDTV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20070701-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/360/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-360-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Drittstaaten im Luftverkehr
 916.443.12
 
 (EDTV)
-vom 18. April 2007 (Stand am 1. Juli 2007)
+vom 18. April 2007 (Stand am 1. Juni 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 9 des Tierschutzgesetzes vom 9. März 19781,
@@ -170,6 +170,10 @@ c.
 die vorgeschriebenen Quarantänemassnahmen vor und nach dem Verbringen
 in die Schweiz.
 
+5 Betreffen die Erlasse oder die Änderungen von Erlassen nach Absatz 4 technische
+
+Einzelheiten von untergeordneter Bedeutung, so können die Fundstellen vom BVET
+veröffentlicht werden.8
 Art. 8
 
 Transport
@@ -200,19 +204,18 @@ in einer vom BVET zugelassenen Quarantänestation; diese muss den Anforderungen 
 b.
 
 in einem Tierbestand, der den Anforderungen der Artikel 67 oder 68 der
-Tierseuchenverordnung vom 27. Juni 19958 entspricht.
+Tierseuchenverordnung vom 27. Juni 19959 entspricht.
 
 2 Für Zier- und Wildvögel ist die Quarantäne in einer Einrichtung durchzuführen,
 
-die dem Anhang B der Entscheidung der Kommission 2000/666/EG vom 16. Oktober 20009 zur Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
-sowie der Quarantänebedingungen für die Einfuhr von anderen Vogelarten als
-Geflügel entspricht.
-3 Die Kantonstierärztin oder der Kantonstierarzt bestimmt, wie die Tiere von der
+die dem Anhang B der Entscheidung der Kommission 2000/666/EG vom 16. Oktober 200010 zur Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
 
-Zollstelle in die Quarantäne zu befördern sind und legt die Bedingungen für die
-Quarantäne fest. Wenn die vorgeschrieben Fristen abgelaufen sind und die Unter8
+8
 9
+10
 
+Eingefügt durch Ziff. II 4 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
 SR 916.401
 ABl. L 278 vom 31.10.2000, S. 26
 
@@ -222,7 +225,12 @@ ABl. L 278 vom 31.10.2000, S. 26
 
 Landwirtschaft
 
-suchungen der Tiere ein befriedigendes Ergebnis gezeigt haben, verfügt sie oder er
+sowie der Quarantänebedingungen für die Einfuhr von anderen Vogelarten als
+Geflügel entspricht.
+3 Die Kantonstierärztin oder der Kantonstierarzt bestimmt, wie die Tiere von der
+
+Zollstelle in die Quarantäne zu befördern sind und legt die Bedingungen für die
+Quarantäne fest. Wenn die vorgeschrieben Fristen abgelaufen sind und die Untersuchungen der Tiere ein befriedigendes Ergebnis gezeigt haben, verfügt sie oder er
 das Ende der Quarantäne.
 4 Die Quarantäne nach den Absätzen 1 Buchstabe b und 2 muss von der Kan-
 
@@ -238,13 +246,13 @@ Art. 11
 
 Tierkennzeichnung
 
-Die Kennzeichnung und Registrierung der Tiere nach den Artikeln 7–19 der Tierseuchenverordnung vom 27. Juni 199510 müssen am Bestimmungsort oder gegebenenfalls in der Quarantäne vorgenommen werden. Nicht gekennzeichnet und registriert werden müssen Schlachttiere und bereits registrierte Pferde.
+Die Kennzeichnung und Registrierung der Tiere nach den Artikeln 7–19 der Tierseuchenverordnung vom 27. Juni 199511 müssen am Bestimmungsort oder gegebenenfalls in der Quarantäne vorgenommen werden. Nicht gekennzeichnet und registriert werden müssen Schlachttiere und bereits registrierte Pferde.
 Art. 12
 
 Abstammungs- und Zuchtbescheinigung
 
 Zuchttiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung müssen beim
-Überführen in den zollrechtlich freien Verkehr von einer Abstammungs- und Zuchtbescheinigung nach Artikel 20 der Verordnung vom 7. Dezember 199811 über die
+Überführen in den zollrechtlich freien Verkehr von einer Abstammungs- und Zuchtbescheinigung nach Artikel 20 der Verordnung vom 7. Dezember 199812 über die
 Tierzucht begleitet sein.
 
 3. Abschnitt: Durchfuhr
@@ -263,7 +271,21 @@ grenztierärztlichen Dienst zur Kontrolle vorgewiesen werden.
 Tiere dürfen auf dem Flugplatz nicht über die von der Zollverwaltung
 bezeichneten Grenzen verbracht werden, sofern sie nicht zur Beförderung mit einem
 Strassenfahrzeug freigegeben worden sind.
+
+11
+12
+
+4
+
+SR 916.401
+[AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861. AS 2007 6411
+Art. 33]. Siehe heute: die V vom 14. Nov. 2007 (SR 916.310).
+
+Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
+
 Art. 14
+
+916.443.12
 
 Sendungen nach einem Drittstaat
 
@@ -271,18 +293,6 @@ Sendungen nach einem Drittstaat
 
 bedarf einer Bewilligung des grenztierärztlichen Dienstes. Ein entsprechendes
 Gesuch muss mindestens 48 Stunden vor der geplanten Durchfuhr eingereicht werden.
-10
-11
-
-4
-
-SR 916.401
-SR 916.310
-
-Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
-
-916.443.12
-
 2 Die Bewilligung wird erteilt, wenn:
 
 a.
@@ -320,7 +330,7 @@ vom grenztierärztlichen Dienst bezeichneten Kontrollpunkt kontrolliert werden.
 2 Das
 
 BVET kann für Tiere aus Ländern, die nach Artikel 16 der Richtlinie
-91/496/EWG12 festgelegt worden sind, die Häufigkeit der Identitätskontrollen und
+91/496/EWG13 festgelegt worden sind, die Häufigkeit der Identitätskontrollen und
 der physischen Kontrollen reduzieren.
 
 3 Tiere, die den Einfuhr- oder Durchfuhrbestimmungen entsprechen, werden vom
@@ -331,20 +341,8 @@ Art. 16
 Sendungen für die Schweiz
 
 Sind die Tiere für die Schweiz bestimmt, so müssen eine Dokumenten- und Identitätskontrolle und eine physische Kontrolle durchgeführt werden.
-Art. 17
 
-Sendungen nach Mitgliedstaaten der Europäischen Union
-
-1 Eine
-
-Dokumenten- und Identitätskontrolle und eine physische Kontrolle sind
-obligatorisch für Sendungen nach Mitgliedstaaten der Europäischen Union, die:
-a.
-
-12
-
-aus dem Luftfahrzeug ausgeladen werden, sofern keine Vereinbarung nach
-Absatz 2 getroffen wird;
+13
 
 Richtlinie des Rates 91/496/EWG vom 15. Juli 1991 zur Festlegung von Grundregeln für
 die Veterinärkontrollen von aus Drittländern in die Gemeinschaft eingeführten Tieren und
@@ -354,8 +352,20 @@ vom 24.9.1991, S. 56.
 5
 
 916.443.12
+Art. 17
 
 Landwirtschaft
+
+Sendungen nach Mitgliedstaaten der Europäischen Union
+
+1 Eine
+
+Dokumenten- und Identitätskontrolle und eine physische Kontrolle sind
+obligatorisch für Sendungen nach Mitgliedstaaten der Europäischen Union, die:
+a.
+
+aus dem Luftfahrzeug ausgeladen werden, sofern keine Vereinbarung nach
+Absatz 2 getroffen wird;
 
 b.
 
@@ -369,7 +379,7 @@ vom Flugplatz aus auf der Strasse weiterbefördert werden.
 
 ren, dass die Identitätskontrolle und die physische Kontrolle bei einer zugelassenen
 Grenzkontrollstelle des Bestimmungslandes nach den Bestimmungen von Artikel 8
-Ziffer 1 Buchstabe b der Richtlinie des Rates 91/496/EWG vom 15. Juli 199113 zur
+Ziffer 1 Buchstabe b der Richtlinie des Rates 91/496/EWG vom 15. Juli 199114 zur
 Festlegung von Grundregeln für die Veterinärkontrollen von aus Drittländern in die
 Gemeinschaft eingeführten Tieren und zur Änderung der Richtlinien 89/662/EWG,
 90/425/EWG und 90/675/EWG durchgeführt wird.
@@ -412,7 +422,18 @@ die Tiere im Luftfahrzeug, so kann der grenztierärztliche Dienst eine
 Dokumenten- und Identitätskontrolle und eine physische Kontrolle durchführen,
 wenn dies aus Gründen der Tiergesundheit, der Lebensmittelsicherheit oder des
 Tierschutzes nötig ist.
+
+14
+
+6
+
+ABl. L 268 vom 24.9.1991, S. 56
+
+Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
+
 Art. 19
+
+916.443.12
 
 GVDE
 
@@ -421,16 +442,6 @@ GVDE
 tierärztlichen Dienst kontrolliert werden muss, vollständig auszufüllen. Teil 1 ist von
 der anmeldepflichtigen Person oder in ihrem Auftrag, die weiteren Teile sind vom
 grenztierärztlichen Dienst auszufüllen.
-13
-
-6
-
-ABl. L 268 vom 24.9.1991, S. 56
-
-Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
-
-916.443.12
-
 2 Teil 1 des GVDE muss vor der Einfuhr elektronisch via Traces ausgefüllt werden.
 3 Die anmeldepflichtige Person übermittelt Teil 1 des GVDE dem grenztierärzt-
 
@@ -489,7 +500,12 @@ c.
 es sich um Tiere zu bestimmten, bewilligten Zwecken handelt, für welche
 der zuständigen Behörde zusätzliche Informationen geliefert werden müssen; oder
 
+7
+
+916.443.12
 d.
+
+Landwirtschaft
 
 die Tiere nach einem Zwischenhalt ohne abgeschlossene grenztierärztliche
 Kontrolle auf dem Luftweg zu einer weiteren Grenzkontrollstelle befördert
@@ -502,12 +518,6 @@ tierärztlichen Dienst des Bestimmungslandes der Tiere mitgeteilt werden.
 
 Bestimmungsbetrieb informiert die zuständige Kontrollbehörde über die
 Ankunft von Tieren nach Absatz 2 Buchstaben a–c. Diese kontrolliert namentlich
-7
-
-916.443.12
-
-Landwirtschaft
-
 den Eingang und die Erfüllung der Auflagen und meldet dem grenztierärztlichen
 Dienst innerhalb von 15 Tagen die Ankunft der Tiere und das Ergebnis der Kontrollen über Traces. Die Grenzkontrollstelle der Europäischen Union informiert die
 zuständige Kontrollbehörde über die Ankunft einer Sendung nach Absatz 2 Buchstabe d.
@@ -541,13 +551,18 @@ Europäischen Union nicht belegt werden, so informiert das BVET die Mitgliedstaa
 
 päischen Union über eine zur Durchfuhr durch die Schweiz bestimmte Sendung ein,
 so bestätigen ihr die Kontrollbehörden die Ankunft der Sendung und den Kontrollbefund.
+
+8
+
+Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
+
 Art. 22
+
+916.443.12
 
 Sendungen mit Mängeln
 
 1 Die Einfuhr oder Durchfuhr sind verboten, wenn die Kontrollen ergeben, dass:
-
-8
 
 a.
 
@@ -571,10 +586,6 @@ e.
 
 die Tiere nicht transportfähig sind;
 
-Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
-
-916.443.12
-
 f.
 
 die amtstierärztlichen Bescheinigungen oder das GVDE nicht den Vorschriften entsprechen;
@@ -596,7 +607,7 @@ eine vorsorgliche Absonderung;
 
 b.
 
-die in der Tierseuchenverordnung vom 27. Juni 199514 vorgesehenen Massnahmen, falls:
+die in der Tierseuchenverordnung vom 27. Juni 199515 vorgesehenen Massnahmen, falls:
 1. die Tiere an einer Seuche erkrankt sind,
 2. der Verdacht auf eine Seuche besteht,
 3. der Verdacht besteht, dass die Tiere Träger eines Seuchenerregers sind,
@@ -629,7 +640,16 @@ Person unter.
 3 Er trifft anschliessend je nach Sachlage eine Massnahme nach den Artikeln 24 oder
 
 25 oder gibt die Tiere frei.
+15
+
+SR 916.401
+
+9
+
+916.443.12
 Art. 24
+
+Landwirtschaft
 
 Rückweisung
 
@@ -643,18 +663,9 @@ Einziehung
 
 a.
 
-14
-
 Tiere, die aus Gründen des Tierseuchen-, Tierschutz- oder Lebensmittelrechts nicht zurückgesandt werden können;
 
-SR 916.401
-
-9
-
-916.443.12
 b.
-
-Landwirtschaft
 
 beschlagnahmte Tiere, sofern sie nicht innerhalb der festgelegten Frist
 zurückgesandt worden sind;
@@ -670,7 +681,7 @@ verendete Tiere.
 2 Der grenztierärztliche Dienst kann nach Durchführung einer Schlachttieruntersu-
 
 chung die Schlachtung von Tieren nach den Bestimmungen der Verordnung vom
-23. November 200515 über das Schlachten und die Fleischkontrolle anordnen.
+23. November 200516 über das Schlachten und die Fleischkontrolle anordnen.
 3 Bei Schlachttieren, die nicht als geeignet zur Schlachtung befunden werden, und
 
 bei allen anderen Tieren ordnet der grenztierärztliche Dienst die Tötung der Tiere
@@ -694,7 +705,7 @@ trollen in der Quarantäne und bei der amtstierärztlichen Überwachung.
 über das weitere Vorgehen, wenn die Bedingungen und Auflagen der Quarantäneverfügung nicht erfüllt werden.
 3 Für Schlachttiere gelten die Bestimmungen der Verordnung vom 23. November
 
-200516 über das Schlachten und die Fleischkontrolle.
+200517 über das Schlachten und die Fleischkontrolle.
 Art. 27
 
 Kosten
@@ -702,21 +713,27 @@ Kosten
 Die Kosten für die Massnahmen nach den Artikeln 23–26 gehen zu Lasten der
 anmeldepflichtigen Person.
 
-5. Abschnitt: Inkrafttreten
-Art. 28
-Diese Verordnung tritt am 1. Juli 2007 in Kraft.
-
-15
 16
+17
 
 10
 
 SR 817.190
 SR 817.190
 
+Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
+
 916.443.12
 
-Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr
+5. Abschnitt: Inkrafttreten
+Art. 28
+Diese Verordnung tritt am 1. Juli 2007 in Kraft.
+
+11
+
+916.443.12
+
+Landwirtschaft
 
 Anhang
 (Art. 10 Abs. 1 Bst. a)
@@ -739,6 +756,8 @@ c.
 über ein ausreichendes Kontrollsystem über die Tiere verfügen.
 
 2 Sie muss verfügen über:
+
+12
 
 a.
 
@@ -769,11 +788,3 @@ Traces mit den Grenzkontrollstellen und den zuständigen Veterinärbehörden; un
 f.
 
 Reinigungs- und Desinfektionsgeräte und -vorrichtungen.
-
-11
-
-916.443.12
-
-12
-
-Landwirtschaft
