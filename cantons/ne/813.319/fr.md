@@ -1,142 +1,180 @@
 ---
 jurisdiction: "NE"
 number: "813.319"
-title: "Arrêté concernant les émoluments prélevés par l'office de la main-d'œuvre étrangère en application de l'ordonnance fédérale limitant le nombre des étrangers"
+title: "Arrêté fixant les émoluments pour l'octroi d'autorisations en matière de main-d'œuvre étrangère"
 lang: "fr"
-version: "1996-12-18"
-source: "https://www.lexfind.ch/tolv/52974/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/52977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9964"
 format: "pdf"
 ---
 
 813.319
-18
-décembre
-1996
+26
+mai
+2008
 
 Arrêté
-concernant les émoluments prélevés par
-l'office de la main-d'œuvre étrangère en application de
-l'ordonnance fédérale limitant le nombre des étrangers
+fixant les émoluments pour l'octroi d'autorisations
+en matière de main-d'œuvre étrangère
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'ordonnance fédérale limitant le nombre des étrangers (OLE), du 6 octobre
-19861);
-vu la loi concernant les émoluments, du 10 novembre 19202);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 20051);
+vu l’ordonnance fédérale sur les émoluments perçus en application de la loi sur
+les étrangers (Tarif sur les émoluments LEtr, Oem-LEtr), du 24 octobre 20072);
+vu l’ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une
+activité lucrative (OASA), du 24 octobre 20073);
+vu la loi sur les émoluments, du 10 novembre 19204);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
-Article premier Les émoluments dus par les employeurs et prélevés par
-l'office de la main-d'œuvre étrangère sont les suivants:
-Fr.
-
-Fr.
-
-a) octroi d'une autorisation annuelle .................................
-
-200.– à
-
-600.–
-
-b) octroi d'une autorisation frontalière ...............................
-
-100.–
-
-c) octroi d'une autorisation saisonnière ............................
-
-70.–
-
-d) octroi d'une autorisation de courte durée ......................
-
-100.–
-
-e) octroi d'une autorisation temporaire de un à quatre mois
-
-50.–
-
-f) octroi d'une autorisation pour jeunes gens au pair de 12
-à 18 mois ......................................................................
-
-100.– à
-
-200.–
-
-g) octroi d'une autorisation sur contingent fédéral ............
-
-100.– à
-
-300.–
-
-h) octroi d'une autorisation pour artistes de cabaret .........
-
-100.– à
+Article premier Le présent arrêté fixe les émoluments perçus auprès de
+l’employeur pour chaque décision rendue et prestation fournie en matière de
+main-d'œuvre étrangère par le service des migrations.
+Art. 2 Les émoluments perçus pour les décisions d'autorisation de travail
+rendues en application de l'ordonnance fédérale relative à l'admission, au
+séjour et à l'exercice d'une activité lucrative, sont les suivants:
+a) décision préalable pour l'exercice d'une activité lucrative
+salariée initiale (art. 83, let. a, OASA) ...............................
 
 400.–
 
-i) octroi d'une autorisation pour conjoint ou enfant ..........
+b) décision préalable pour l'exercice d'une activité lucrative
+indépendante initiale (art. 83, let. a, OASA) ......................
 
-50.– à
+400.–
 
-150.–
+c) décision préalable pour l'exercice d'une activité lucrative
+de courte durée salariée (art. 19 OASA) ...........................
 
-j) octroi d'une autorisation pour changement d'employeur
+200.–
 
-50.– à
+d) autorisation d'exercer une activité non contingentée de
+quatre mois au maximum .................................................
 
-150.–
+200.–
 
-k) renouvellement d'une autorisation de travail ................
+e) autorisation de passage d'une activité lucrative salariée à
+une activité lucrative à titre d'indépendant (art 83, let. c,
+OASA) ..............................................................................
 
-50.– à
+200.–
 
-150.–
+f) autorisation de travail frontalière .......................................
 
-l) décisions de refus .........................................................
+200.–
 
-150.– à
+g) décision préalable pour l'exercice d'une activité lucrative,
+de son renouvellement et de changement d'emploi pour
+les requérants d'asile et les personnes admises à titre
+provisoire (art. 83, al. 2, OASA) ........................................
 
-600.–
+100.–
 
-m) autres décisions ............................................................
+o
 
-100.– à
-
-300.–
-
-Art. 2 Un émolument allant jusqu'au double des montants maximaux indiqués
-à l'article premier peut être prélevé lorsque l'office de la main-d'œuvre
-étrangère se heurte à des difficultés particulières.
-
-FO 1996 No 97
+FO 2008 N 28
 1)
-RS 823.21
+RS 142.20
 2)
-RSN 152.130
+RS 142.209
+3)
+RS 142.201
+4)
+RSN 152.150
 
 1
 
 813.319
-Art. 3 Les émoluments dus selon les articles premier et 2 du présent arrêté
-sont à la charge exclusive de l'employeur.
-Art. 4 Si des circonstances particulières le justifient, les émoluments prélevés
+h) renouvellement de l'autorisation de travail frontalière .......
+
+100.–
+
+i) décision préalable pour l'exercice d'une activité lucrative
+accessoire pour étudiants .................................................
+
+100.–
+
+j) décision tendant à la fixation, à la confirmation ou à la
+modification du nombre maximal d'artistes de cabaret (art.
+34 OASA) .........................................................................
+
+400.–
+
+k) autorisation de travail pour artiste de cabaret (art. 34
+OASA) ..............................................................................
+
+200.–
+
+l) autres autorisations d'exercer une activité lucrative ..........
+
+200.–
+
+m) décision de refus ..............................................................
+
+150.– à 400.–
+
+n) autres décisions ...............................................................
+
+200.– à 400.–
+
+Art. 3 Un émolument est perçu lorsqu'une sanction ou une menace de
+sanction est prononcée, en application de l'article 122 LEtr, à l'égard de
+l'employeur:
+a) menace (avertissement) de décision de rejet ou de rejet
+partiel de demandes d'autorisation de travail concernant
+des travailleurs étrangers .................................................
+
+100.– à 300.–
+
+b) décision de rejet ou de rejet partiel de demandes
+d'autorisation de travail concernant des travailleurs
+étrangers (sanction) ..........................................................
+
+100.– à 500.–
+
+Art. 4 Les émoluments prélevés pour les décisions rendues et les prestations
+fournies peuvent être majorés jusqu'au double des montants maximaux pour
+les procédures et les prestations d'une étendue extraordinaire ou présentant
+des difficultés particulières.
+Art. 5 Si des circonstances particulières le justifient, les émoluments prélevés
 en vertu du présent arrêté peuvent être réduits ou supprimés.
-Art. 5 L'arrêté concernant les émoluments prélevés par l'office cantonal du
-travail, section de la main-d'œuvre, en application de l'ordonnance fédérale
-limitant le nombre des étrangers, du 6 septembre 19893), est abrogé.
-Art. 6
+Art. 6 1Les émoluments peuvent être
+remboursement ou au moyen d'une facture.
+
+perçus
+
+d'avance,
+
+contre
+
+2
+
+Le service des migrations fixe le mode de paiement.
+
+Art. 7 Les émoluments sont à la charge exclusive de l'employeur qui ne peut
+en réclamer le remboursement au travailleur étranger.
+Art. 8 Les demandes déposées après le 1er juin 2008 sont soumises aux
+nouveaux émoluments.
+Art. 9 L'arrêté concernant les émoluments prélevés par l'office de la maind'œuvre étrangère en application de l'ordonnance fédérale limitant le nombre
+des étrangers, du 18 décembre 19965), est abrogé.
+
+5)
+
+2
+
+FO 1996 N° 97
+
+813.319
+Art. 10
 
 1
 
-Le présent arrêté entre immédiatement en vigueur.
+Le présent arrêté entre en vigueur le 1er juin 2008.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
-
-2
-
-RLN XIV 314
+3
