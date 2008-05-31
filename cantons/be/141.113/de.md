@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/128804/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/128810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -75,10 +75,8 @@ werden im Stimmregister angemerkt. [Fassung vom 23. 10. 2002]
 2 Fällt die Amtsunfähigkeit dahin, wird die Anmerkung gelöscht.
 
 Art. 10 [Fassung vom 23. 10. 2002]
-Meldungen, Auskunftspflicht
-1 Die stimmregisterführende Stelle meldet Wegzüge von Stimmberechtigten sowie amtsunfähigen
-
-Personen der zuständigen Stelle am Zuzugsort.
+Auskunftspflicht [Fassung vom 12. 3. 2008]
+1 ... [Aufgehoben am 12. 3. 2008]
 2 Die stimmregisterführenden Stellen sind gegenseitig zur Auskunftserteilung verpflichtet.
 3 Neu angemeldeten Stimmberechtigten übergibt die Zuzugsgemeinde den Stimmrechtsausweis nur,
 
@@ -157,7 +155,13 @@ Gemeindeangelegenheiten;
 
 g
 
+die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung; [Fassung vom 12. 3.
+2008]
+
+h
+
 bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.
+[Entspricht dem bisherigen Buchstaben g]
 
 2 Der Gemeinderat kann ausserdem die Angabe des Berufes vorschreiben. [Fassung vom 23. 10. 2002]
 
@@ -200,11 +204,11 @@ Entscheid
 1 Die stimmregisterführende Stelle entscheidet über das Begehren und gibt den Betroffenen davon
 
 Kenntnis.
-2 ... [Aufgehoben am 23. 10. 2003]
+2 ... [Aufgehoben am 23. 10. 2002]
 
 Art. 18
-Abschluss des Stimmregisters
 
+Abschluss des Stimmregisters
 1 Vor einer Abstimmung oder Wahl ist das Stimmregister rechtzeitig abzuschliessen (Art. 15 Abs. 2).
 2 Eintragungen sind vorzunehmen, wenn feststeht, dass die Teilnahmevoraussetzungen am
 
@@ -268,8 +272,8 @@ Kirchgemeinden
 Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss anwendbar, soweit die
 Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben durch V vom 31. 5. 2006 über die
 Pfarrwahlen, BSG 410.131] nicht etwas anderes bestimmt. [Fassung vom 23. 10. 2002]
-Art. 25
 
+Art. 25
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1981 in Kraft. Sie ersetzt diejenige vom 30. Oktober 1918.
 Bern, 10. Dezember 1980
@@ -293,3 +297,5 @@ BAG 94–94; in Kraft am 1. 1. 1995
 über die Information der Bevölkerung, BAG 94–126 (Art. 35), in Kraft am 1. 1. 1995
 23.10.2002 V
 BAG 02–80, in Kraft am 1. 1. 2003
+12.3.2008 V
+über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
