@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20070401-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ relative à l’imputation forfaitaire d’impôt1
 
 672.201.1
 
-du 6 décembre 1967 (Etat le 1er avril 2007)
+du 6 décembre 1967 (Etat le 1er juin 2008)
 
 Le Département fédéral des finances2,
 vu les art. 9, 10, 11 et 24 de l’ordonnance du 22 août 1967 relative à l’imputation
@@ -37,16 +37,16 @@ déduction des intérêts passifs et des frais (art. 11, al. 1, de l’O du Cons
 fixée à la moitié du montant brut de ces revenus.8 Reste réservée la preuve que la
 part aux intérêts passifs, aux frais et autres déductions, est notablement supérieure ou
 inférieure.
-4 Lorsque les déductions désignées à l’art. 11, al. 3, de l’ordonnance du Conseil fé-
+4 Lorsque les déductions désignées à l’art. 11, al. 3, de l’ordonnance du Conseil
 
-déral sont prises en considération pour le calcul du montant maximum, les amortissements et pertes en capital peuvent être compensés avec les plus-values et gains en
-capital correspondants.
+fédéral sont prises en considération pour le calcul du montant maximum, les amortissements et pertes en capital peuvent être compensés avec les plus-values et gains
+en capital correspondants.
 
 RO 1967 1759
 1
 Nouvelle teneur selon le ch. I de l’O du DFF du 14 déc. 1981 (RO 1981 1999).
 2
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
 RS 672.201
 4
@@ -122,7 +122,6 @@ de 128 000 à 138 999
 de 139 000 à 151 999
 de 152 000 à 165 999
 de 166 000 à 182 999
-de 183 000 à 204 999
 
 3*
 5
@@ -150,7 +149,6 @@ de 183 000 à 204 999
 27
 28
 29
-30
 
 *
 
@@ -158,8 +156,10 @@ Seulement à la charge des cantons.
 
 9
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 10 mars 1988 (RO 1988 604). Le nouveau tarif s’applique aux revenus échus après le 31 déc. 1986 (ch. II al. 1 de ladite modification). Mise à jour par le ch. II de l’O du DFF du 23 mars 2001, en vigueur depuis le
-1er janv. 2001 (RO 2001 1065).
+Nouvelle teneur selon le ch. I de l’O du DFF du 10 mars 1988 (RO 1988 604).
+Le nouveau tarif s’applique aux revenus échus après le 31 déc. 1986 (ch. II al. 1 de ladite
+modification). Mise à jour par le ch. II de l’O du DFF du 23 mars 2001, en vigueur
+depuis le 1er janv. 2001 (RO 2001 1065).
 
 3
 
@@ -175,12 +175,14 @@ Taux d’impôt déterminant
 pour le montant maximum
 %
 
+de 183 000 à 204 999
 de 205 000 à 229 999
 de 230 000 à 254 999
 de 255 000 à 286 999
 de 287 000 à 331 999
 332 000 et plus
 
+30
 31
 32
 33
@@ -194,7 +196,7 @@ de 287 000 à 331 999
 Imputation forfaitaire d'impôt – O 1
 
 II. 10 Liste des Etats contractants
-(Etat le 1er avril 2007; valable pour les revenus échus au cours de l’année 200611)
+(Etat le 1er avril 2008; valable pour les revenus échus au cours de l’année 200711)
 L’imputation forfaitaire d’impôt doit actuellement être appliquée sur la base des
 conventions de double imposition mentionnées dans la liste ci-dessous; elle est
 accordée pour les revenus et impôts indiqués pour chaque Etat contractant.12
@@ -223,16 +225,12 @@ Dividendes
 – autres
 Intérêts
 Dividendes
+– de filiales (dès 25 %)
+– autres
 Intérêts
 Redevances de licences
 Dividendes
-– de filiales (dès 20 %)
-– autres
 Intérêts
-– d’emprunts convertibles et d’obligations
-participant aux bénéfices
-– hypothécaires
-– autres
 Redevances de licences
 
 Allemagne
@@ -240,10 +238,11 @@ Allemagne
 
 Argentine
 23.4.97
+Arménie
+12.6.06
+
 Australie
 28.2.80
-Autriche
-30.1.74
 
 10
 11
@@ -262,31 +261,31 @@ contractants
 5
 5
 0
-21.1 [16]
+21,1 [16]
 15
 10 [40]
 15 [40]
 12 [3] [40]
-[19]
-10
-10
-0
-15
-0
-0
-0
 5
+15
+10
+5
+10
+10
 
-Nouvelle teneur selon le ch. I de l’O de l’AFC du 5 mars 2007 (RO 2007 899).
-Pour les revenus échus en 2005, voir RO 2006 2903.
+[19]
+
+Nouvelle teneur selon le ch. I de l’O de l’AFC du 29 avril 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2121).
+Pour les revenus échus en 2006, voir RO 2007 899.
 Cette liste présente les dégrèvements des impôts sur la base des conventions de double
-imposition conclues par la Suisse. Sous certaines conditions l’art. 15 de l'ac. du 26 oct.
-2004 entre la Suisse et la CE concernant la fiscalité de l’épargne (RS 0.641.926.81)
-prévoit une imposition exclusive dans l’Etat de résidence de la personne qui reçoit des
-dividendes, intérêts et redevances de licence payés entre des entreprises associés. Il va de
-soi qu'une société suisse qui reçoit des dividendes, intérêts, redevances de licence
-exonérés de l’impôt à la source étranger sur la base de l’art. 15 de l'accord susmentionné
-ne peut pas faire valoir l’imputation forfaitaire d’impôt.
+imposition conclues par la Suisse. Sous certaines conditions l’art. 15 de l’ac. du
+26 oct. 2004 entre la Suisse et la CE concernant la fiscalité de l’épargne
+(RS 0.641.926.81) prévoit une imposition exclusive dans l’Etat de résidence de la
+personne qui reçoit des dividendes, intérêts et redevances de licence payés entre des
+entreprises associés. Il va de soi qu’une société suisse qui reçoit des dividendes, intérêts,
+redevances de licence exonérés de l’impôt à la source étranger sur la base de l’art. 15 de
+l’accord susmentionné ne peut pas faire valoir l’imputation forfaitaire d’impôt.
 Les notes se trouvent à la fin de la liste.
 
 5
@@ -298,11 +297,25 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
-Bélarus
-26.4.99
+Autriche
+30.1.74
 
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+– d’emprunts convertibles et d’obligations
+participant aux bénéfices
+– hypothécaires
+– autres
+Redevances de licences
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
 Dividendes
 – de filiales (dès 25 %)
 – autres
@@ -335,22 +348,13 @@ Redevances de licences
 Dividendes
 Intérêts
 Redevances de licences
-Intérêts payés à des personnes
-morales [42]
-Intérêts
-Redevances de licences
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
+Intérêts payés à des personnes morales [42]
+
+Azerbaïdjan
+23.2.06
+
+Bélarus
+26.4.99
 
 Belgique
 28.8.78
@@ -368,15 +372,6 @@ Côte d’Ivoire
 23.11.87
 Croatie
 12.3.99
-Egypte
-20.5.87
-Equateur
-28.11.94
-Espagne
-26.4.66
-
-Estonie
-11.6.02
 
 6
 
@@ -385,6 +380,16 @@ récupérables des Etats
 contractants
 % [2]
 
+0
+15
+0
+0
+0
+5
+5
+15
+10 [34]
+10 [4]
 5
 15
 8 [3] [34]
@@ -412,18 +417,6 @@ contractants
 15 [3] [11]
 10
 5
-15 [3] [18]
-9,75
-10 [3]
-10
-10
-15
-10 [3] [18]
-5
-0
-15
-10 [3] [45]
-10 [46]
 
 672.201.1
 
@@ -432,11 +425,34 @@ Imputation forfaitaire d'impôt – O 1
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
-Etats-Unis
-2.10.96
+Impôts non
+récupérables des Etats
+contractants
+% [2]
 
+Egypte
+20.5.87
+Equateur
+28.11.94
+Espagne
+26.4.66
+
+Intérêts
+Redevances de licences
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
 Dividendes
 – de filiales (dès 10 %)
 – autres
@@ -470,16 +486,17 @@ Dividendes
 Intérêts
 Redevances de licences
 Paiements pour services
-Dividendes
-– de filiales (dès 15 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– payés à des personnes physiques
-– payés à des personnes morales
 
+15 [3] [18]
+9,75
+10 [3]
+10
+
+Estonie
+11.6.02
+
+Etats-Unis
+2.10.96
 Finlande
 16.12.91
 France
@@ -497,17 +514,14 @@ Inde
 Indonésie
 29.8.88
 
-Iran
-27.10.02
-
-Islande
-3.6.88
-
-Impôts non
-récupérables des Etats
-contractants
-% [2]
-
+10 [49]
+15
+10 [3] [18] [49]
+5
+0
+15
+10 [3] [45]
+10 [46]
 5 [35]
 15 [35] [44]
 0
@@ -533,13 +547,6 @@ contractants
 10
 12,5 [32]
 5
-5
-15
-10 [3]
-5
-15 [24]
-10
-15
 
 7
 
@@ -550,11 +557,20 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
-Israël
-2.7.03
+Iran
+27.10.02
 
+Dividendes
+– de filiales (dès 15 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– payés à des personnes physiques
+– payés à des personnes morales
 Dividendes
 – de filiales (dès 10 %)
 – de filiales (dès 10 %), en cas d’imposition
@@ -594,14 +610,11 @@ Dividendes
 – autres
 Intérêts
 Redevances de licences
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
+
+Islande
+3.6.88
+Israël
+2.7.03
 
 Italie
 9.3.76/28.4.78
@@ -620,12 +633,6 @@ Kirghizistan
 Lettonie
 31.1.02
 
-Lituanie
-27.5.02
-
-Luxembourg
-21.1.93
-
 8
 
 Impôts non
@@ -633,6 +640,13 @@ récupérables des Etats
 contractants
 % [2]
 
+5
+15
+10 [3]
+5
+15 [24]
+10
+15
 5
 10
 15
@@ -666,12 +680,6 @@ contractants
 15
 10 [3] [45]
 10 [46]
-5
-15
-10 [3] [45]
-10 [4] [46]
-0 [22]
-15
 
 672.201.1
 
@@ -680,60 +688,64 @@ Imputation forfaitaire d'impôt – O 1
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
+Lituanie
+27.5.02
+
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Dividendes
+– versés à des personnes physiques
+– versés à des personnes morales
+Intérêts
+– versés à des personnes physiques
+– versés à des personnes morales
+Dividendes
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Dividendes
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 20 %)
+– autres
+Intérêts
+Redevances de licences
+
+Luxembourg
+21.1.93
 Macédoine
 14.4.00
-
-Dividendes
-– versés à des personnes physiques
-– versés à des personnes morales
-Intérêts
-– versés à des personnes physiques
-– versés à des personnes morales
-Dividendes
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Dividendes
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 20 %)
-– autres
-Intérêts
-Redevances de licences
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts d’obligations participant aux bénéfices
-Dividendes
-– de filiales (dès 10 %)
-– autres
-Intérêts
-Redevances de licences
 
 Malaisie
 30.12.74
@@ -746,7 +758,7 @@ Moldova
 13.1.99
 Mongolie
 20.9.99
-Monténégro [49]
+(Serbie et) Monténégro
 13.4.05
 Norvège
 7.9.87
@@ -755,16 +767,17 @@ Nouvelle-Zélande
 Ouzbékistan
 3.4.02
 
-Pays-Bas
-12.11.51/22.6.66
-Philippines
-24.6.98
-
 Impôts non
 récupérables des Etats
 contractants
 % [2]
 
+5
+15
+10 [3] [45]
+10 [4] [46]
+0 [22]
+15
 15
 0
 10 [3]
@@ -797,13 +810,6 @@ contractants
 15
 10 [3]
 5
-0
-15
-5
-10
-15
-10
-15 [23]
 
 9
 
@@ -814,14 +820,23 @@ Double imposition
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
-Pologne
-2.9.91
+Pays-Bas
+12.11.51/22.6.66
 
 Dividendes
 – de filiales (dès 25 %)
 – autres
+Intérêts d’obligations participant aux bénéfices
+Dividendes
+– de filiales (dès 10 %)
+– autres
+Intérêts
+Redevances de licences
+Dividendes
+– de filiales (dès 25 %)
+– autres
 Intérêts
 Dividendes
 – de filiales (dès 25 %)
@@ -840,8 +855,8 @@ Redevances de licences
 Dividendes
 Intérêts
 Dividendes
-– de filiales (dès 20 % et d’une valeur
-excédant 200 000 francs)
+– de filiales (dès 20 % et 200 000 francs au
+moins d’investissements étrangers)
 – autres
 Intérêts
 Dividendes
@@ -855,18 +870,12 @@ Dividendes
 – de filiales (dès 25 %)
 – autres
 Intérêts
-Dividendes
-– de filiales (dès 25 %)
-– autres
-Intérêts
-– payés à des banques
-– autres
-Redevances de licences
-Paiements pour services
-Dividendes
-– de filiales (dès 25 %)
-– autres
 
+Philippines
+24.6.98
+
+Pologne
+2.9.91
 Portugal
 26.9.74
 
@@ -881,17 +890,11 @@ Russie
 15.11.95
 
 Serbie (et Monténégro)
-[49]
 13.4.05
 Singapour
 25.11.75
 Slovénie
 12.6.96
-Sri Lanka
-11.1.83
-
-Suède
-7.5.65/10.3.92
 
 10
 
@@ -900,6 +903,13 @@ récupérables des Etats
 contractants
 % [2]
 
+0
+15
+5
+10
+15
+10
+15 [23]
 5
 15
 10
@@ -928,31 +938,41 @@ contractants
 5
 15
 5
-10
-15
-5
-10
-10
-5
-0
-15
+
+672.201.1
 
 Imputation forfaitaire d'impôt – O 1
 
 Etats contractants
 date de la convention
 
-Revenus [1]13
+Revenus [1]
 
-Thaïlande
-12.2.96
+Sri Lanka
+11.1.83
 
+Dividendes
+– de filiales (dès 25 %)
+– autres
+Intérêts
+– payés à des banques
+– autres
+Redevances de licences
+Paiements pour services
+Dividendes
+– de filiales (dès 25 %)
+– autres
 Dividendes
 – de filiales (dès 10 %)
 – autres
 Intérêts
-Redevances de licences
 
+Suède
+7.5.65/10.3.92
+Thaïlande
+12.2.96
+
+Redevances de licences
 Trinité-et-Tobago
 1.2.73
 
@@ -988,13 +1008,19 @@ Dividendes
 Intérêts
 Redevances de licences
 
-672.201.1
-
 Impôts non
 récupérables des Etats
 contractants
 % [2]
 
+10
+15
+5
+10
+10
+5
+0
+15
 5 [38]
 15 [38]
 15 [3] [11]
@@ -1065,7 +1091,7 @@ Singapour, la Thaïlande, Trinité-et-Tobago, la Tunisie et le Vietnam (voir not
 Pour les intérêts qui sont exonérés, d’après la convention, de l’impôt de l’Etat d’où ils
 proviennent, aucune imputation forfaitaire n’est accordée.
 5 % pour les paiements concernant les brevets, modèles, plans, formules ou procédés
-secrets ainsi quel know-how.
+secrets ainsi que le know-how.
 Peut être de 15 % en cas d’intérêts étrangers prépondérants par des personnes domiciliées hors de l’UE dans la société suisse (art. 11, al. 2, let. b (ii)).Voir aussi la note 3, au
 début de la liste.
 Ce taux se calcule sur le montant du dividende mis en paiement, augmenté du crédit
@@ -1145,7 +1171,7 @@ pas d’impôt à la source sur les dividendes.
 [41] Dès le 1er janvier 1999, les intérêts d’obligations d’Etat ne sont plus soumis à l’impôt à
 la source grec. Il en va de même des obligations émises par des sociétés dès le 1er janvier
 2000. Dans ces cas, pas d’imputation forfaitaire.
-[42] Selon le droit croate, les paiements d'intérêts à des personnes physiques ne sont soumis à
+[42] Selon le droit croate, les paiements d’intérêts à des personnes physiques ne sont soumis à
 aucun impôt à la source.
 [43] Pas d’impôt à la source pour les dividendes de participations dès 50 % et d’une valeur
 d’au moins l million de dollars américains, si l’investissement a été approuvé par le
@@ -1168,8 +1194,8 @@ modèles, plans, formules ou procédés secrets ainsi que pour des informations 
 à une expérience acquise dans le domaine industriel, commercial ou scientifique.
 [48] 7 % pour les dividendes de sociétés japonaises cotées en Bourse qui sont versés entre le
 1er janvier 2004 et le 31 mars 2008 à des personnes morales ou à des personnes physiques détenant une participation inférieure à 5 %.
-[49] La convention avec la Serbie et Monténégro est actuellement provisoirement applicable
-au Monténégro.
+[49] Pas d’imputation forfaitaire pour les dividendes de participations dès 25 % ni pour les
+intérêts dès le 1er juin 2007 et bénéficiant d’un taux 0 selon la convention.
 
 III.14 Art. 9 de l’ordonnance du Conseil fédéral, dans sa teneur
 du 6 décembre 1967
@@ -1182,7 +1208,8 @@ les impôts suisses sur le revenu dus pour l’année d’échéance.
 
 a.
 
-pour les sociétés anonymes, les sociétés en commandite par actions, les sociétés à responsabilité limitée, les coopératives, les associations et les fondations: par l’addition des taux d’impôts sur le revenu perçus par la Confédération, le canton et la commune, et dus pour l’année d’échéance dans la
+pour les sociétés anonymes, les sociétés en commandite par actions, les
+sociétés à responsabilité limitée, les coopératives, les associations et les fondations: par l’addition des taux d’impôts sur le revenu perçus par la Confédération, le canton et la commune, et dus pour l’année d’échéance dans la
 commune de leur siège;
 
 b.
