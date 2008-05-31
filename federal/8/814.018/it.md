@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20070501-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organici volatili
 814.018
 
 (OCOV)
-del 12 novembre 1997 (Stato 1° maggio 2007)
+del 12 novembre 1997 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a e 35c della legge federale del 7 ottobre 19831 sulla protezione
@@ -497,30 +497,73 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 200
 
 Protezione dell’equilibrio ecologico
 
-3 Chi inoltra un bilancio dei COV incompleto o non lo inoltra entro il termine deve
-
-pagare posticipatamente la tassa, compresi gli interessi di mora, su tutti i COV temporaneamente esenti dalla tassa.
+3 ...14
 4 I documenti relativi alla procedura per l’acquisto di COV temporaneamente non
 
 gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del
-bilancio dei COV.14
-Art. 22a15
+bilancio dei COV.15
+Art. 22a16
 
 Rettifica della dichiarazione doganale
 
 La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione
 doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo
-200516 sulle dogane deve provare che, al momento della dichiarazione doganale
+200517 sulle dogane deve provare che, al momento della dichiarazione doganale
 originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non
 gravati dalla tassa.
+Art. 22b18
+
+Presentazione di un bilancio dei COV incompleto
+
+1 Se un bilancio dei COV è presentato in maniera incompleta o oltre il termine di
+
+scadenza, l’autorizzazione secondo l’articolo 21 è sospesa per tre anni a decorrere
+dall’inizio dell’anno d’esercizio successivo.
+2 La Direzione generale delle dogane stabilisce una proroga per la presentazione di
+
+un bilancio dei COV completo.
+3 Per le tasse che secondo l’articolo 22 capoverso 2 sono da pagare posticipatamente
+
+sulla base del bilancio presentato oltre il termine di scadenza è dovuto un interesse di
+mora. Tale interesse è dovuto a decorrere dalla scadenza del termine di consegna
+conformemente all’articolo 22 capoverso 1.
+4 Se il periodo di proroga secondo il capoverso 2 trascorre inutilizzato, la Direzione
+
+generale delle dogane stabilisce la tassa da pagare posticipatamente in base a una
+valutazione coscienziosa e in considerazione delle uscite degli anni precedenti
+gravate dalla tassa.
 
 Sezione 8: Distribuzione del prodotto della tassa
-Art. 2317
+Art. 2319
 1 Gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la legge
 
-federale del 18 marzo 199418 sull’assicurazione malattie distribuiscono, su incarico e
+federale del 18 marzo 199420 sull’assicurazione malattie distribuiscono, su incarico e
 sotto la vigilanza dell’Ufficio federale, il prodotto della tassa alla popolazione. Il
-prodotto della tassa viene distribuito annualmente quale prodotto di un anno, costituito dall’ammontare delle entrate al 31 dicembre compresi gli interessi. La distribuzione avviene due anni dopo (anno di distribuzione). Il prodotto degli anni 2000 e
+prodotto della tassa viene distribuito annualmente quale prodotto di un anno, costi14
+15
+16
+17
+18
+19
+20
+
+8
+
+Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Introdotto dal n. 43 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+RS 631.0
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
+(RU 2002 3117).
+RS 832.10
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
+tuito dall’ammontare delle entrate al 31 dicembre compresi gli interessi. La distribuzione avviene due anni dopo (anno di distribuzione). Il prodotto degli anni 2000 e
 2001 viene distribuito congiuntamente nel 2003.
 2 Gli assicuratori distribuiscono il prodotto di un anno accreditandolo ai premi degli
 
@@ -538,31 +581,8 @@ sono domiciliati o dimorano abitualmente in Svizzera.
 3 Gli
 
 assicuratori comunicano, entro il 20 marzo di ogni anno di distribuzione,
-all’Ufficio federale della sanità pubblica19 il numero di assicurati che adempiono le
+all’Ufficio federale della sanità pubblica21 il numero di assicurati che adempiono le
 premesse giusta il capoverso 2.
-14
-15
-16
-17
-18
-19
-
-8
-
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Introdotto dal n. 43 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-RS 631.0
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3117).
-RS 832.10
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-Tassa d’incentivazione sui composti organici volatili
-
-814.018
-
 4 Il prodotto della tassa è distribuito agli assicuratori in proporzione alla loro quota
 
 entro il 30 aprile di ogni anno di distribuzione. Gli interessi sulla quota del prodotto
@@ -583,10 +603,13 @@ Entrata in vigore e prima riscossione della tassa d’incentivazione
 1 La presente ordinanza entra in vigore il 1° gennaio 1998.
 2 La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima
 
-volta il 1° gennaio 2000.20
+volta il 1° gennaio 2000.22
 
-20
+21
+22
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 
 9
@@ -595,12 +618,12 @@ Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 
 Protezione dell’equilibrio ecologico
 
-Allegato 121
+Allegato 123
 (art. 2 lett. a)
 
 Elenco delle sostanze (composti organici volatili, COV,
 che sono soggetti alla tassa)
-N. di tariffa22
+N. di tariffa24
 
 COV
 
@@ -665,9 +688,9 @@ ex 2902.9099 + ex 3805.9000
 2902.7090
 2903.1200
 
-21
+23
 
-22
+24
 
 10
 
@@ -920,12 +943,12 @@ diversi
 Tassa d’incentivazione sui composti organici volatili
 
 814.018
-Allegato 223
+Allegato 225
 (art. 2 lett. b)
 
 Elenco dei prodotti (miscele o oggetti importati contenenti COV
 soggetti alla tassa)
-N. di tariffa24
+N. di tariffa26
 
 Prodotto(i)/Gruppo(i) di prodotti
 
@@ -995,9 +1018,9 @@ ex 2208.
 00 10
 00 90
 
-23
+25
 
-24
+26
 
 Testo adattatato dall’UFAM giusta l’O del 27 nov. 2001 (RU 2001 2834).
 Aggiornato dal n. II 10 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
