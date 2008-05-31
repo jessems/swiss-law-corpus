@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "662.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109152/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/109157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20524"
 format: "pdf"
 ---
@@ -228,7 +228,7 @@ dieses Gesetzes besteuert worden sind.
 3 ... [Aufgehoben am 23. 11. 2004]
 
 VI. Steuerberechnung
-Art. 18
+Art. 18 [Fassung vom 13. 8. 2008]
 Tarif
 Der Ansatz der zu entrichtenden Erbschafts- und Schenkungssteuer beträgt
 Steuersatz
@@ -239,27 +239,27 @@ in Franken
 
 1,00 für die ersten
 
-100 000
+110 600
 
 1,25 für die weiteren
 
-100 000
+110 600
 
 1,50 für die weiteren
 
-100 000
+110 600
 
 1,75 für die weiteren
 
-100 000
+110 600
 
 2,00 für die weiteren
 
-100 000
+110 600
 
 2,25 für die weiteren
 
-100 000
+110 600
 
 2,50 für jeden weiteren Vermögenserwerb
 Art. 19
