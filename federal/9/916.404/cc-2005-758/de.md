@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080101-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.404
 
 (TVD-Verordnung)
-vom 23. November 2005 (Stand am 1. Januar 2008)
+vom 23. November 2005 (Stand am 1. Juni 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15a Absatz 4 und 53 Absatz 1 des Tierseuchengesetzes
@@ -127,15 +127,15 @@ Absatz 2 der Verordnung vom 23. November 20055 über das Schlachten und
 die Fleischkontrolle;
 
 h.6 BVD-Status von Tieren der Rindergattung und von Tierhaltungen mit Tieren
-der Rindergattung.
+der Rindergattung;
+i.7
+
+Impfstatus bezüglich Blauzungenkrankheit bei Tieren der Rindergattung.
+
 2 Die Daten nach Absatz 1 Buchstaben a–f und deren Mutationen sind von den
 
 Kantonen dem Bundesamt für Landwirtschaft (Bundesamt) zu melden. Sie werden
 vom Bundesamt dem Betreiber übermittelt.
-3 Die Daten nach Absatz 1 Buchstaben g und h sind von den Kantonen dem Betreiber
-
-zu melden. Die Daten nach Absatz 1 Buchstabe h sind innert einer Woche nach
-Vorliegen der Laborergebnisse zu melden.7
 
 3
 4
@@ -150,18 +150,24 @@ SR 510.625
 SR 817.190
 Eingefügt durch Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 4659).
-Fassung gemäss Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 4659).
+Eingefügt durch Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
 
 TVD-Verordnung
 
-Art. 4
-
 916.404
+
+3 Die Daten nach Absatz 1 Buchstaben g–i sind von den Kantonen dem Betreiber zu
+
+melden. Die Daten nach Absatz 1 Buchstabe h sind innert einer Woche nach Vorliegen der Laborergebnisse und die Daten nach Absatz 1 Buchstabe i innert einer
+Woche nach der Impfung zu melden.8
+Art. 4
 
 Von den Tierhaltern zu meldende Daten
 
 1 Die folgenden Daten werden in die Datenbank aufgenommen:
+
+8
 
 a.
 
@@ -204,6 +210,15 @@ beim Abgang eines Tieres:
 4. die Abgangsart,
 5. das Datum der Meldung;
 
+Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+3
+
+916.404
+
+Landwirtschaft
+
 e.
 
 bei der Schlachtung eines Tieres:
@@ -217,18 +232,9 @@ f.
 
 bei der Verendung eines Tieres:
 1. die Nummer der Tierhaltung,
-3
-
-916.404
-2.
-3.
-4.
-
-Landwirtschaft
-
-die Identifikationsnummer des Tieres,
-das Verendungsdatum,
-das Datum der Meldung;
+2. die Identifikationsnummer des Tieres,
+3. das Verendungsdatum,
+4. das Datum der Meldung;
 
 g.
 
@@ -261,15 +267,28 @@ Art. 6
 
 Allgemeine Berechtigung
 
-1 In die Tiergeschichte und in den BVD-Status eines einzelnen Tieres sowie in den
+1 In die Tiergeschichte, den BVD-Status und den Impfstatus bezüglich Blauzungen-
 
-BVD-Status der Tierhaltung darf jedermann Einsicht nehmen.8
+krankheit eines einzelnen Tieres sowie in den BVD-Status der Tierhaltung darf
+jedermann Einsicht nehmen.9
 2 Bis zu 30 Abfragen je Person und Tag sind kostenlos.
 3 Die Nummer der Tierhaltung oder die Identifikationsnummer des Tieres dient als
 
 Schlüssel für die Einsichtnahme in die Daten. Der Anwender beschafft die Schlüssel
 selber.
+
+9
+
+4
+
+Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+TVD-Verordnung
+
 Art. 7
+
+916.404
 
 Amtsstellen
 
@@ -281,18 +300,7 @@ Erfüllung ihrer Aufgaben benötigen.
 3 Die zuständigen kantonalen Organe dürfen die Daten nach Artikeln 3 und 4 ver-
 
 wenden, die sie für den Vollzug der Tierseuchen-, Tierschutz-, Lebensmittel-, Heilmittel- und Landwirtschaftsgesetzgebung benötigen.
-8
-
-4
-
-Fassung gemäss Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 4659).
-
-TVD-Verordnung
-
 Art. 8
-
-916.404
 
 Zucht-, Produzenten- und Labelorganisationen
 sowie Tiergesundheitsdienste
@@ -339,12 +347,23 @@ Tierhalter
 1 Die Tierhalter dürfen unbeschränkt und ohne Kostenfolge Einsicht nehmen in die
 
 Daten betreffend die eigene Person, die eigene Tierhaltung, die Tiere, die sich bei
-ihnen befinden oder befunden haben, sowie deren Tiergeschichte und deren
-BVD-Status.9
+ihnen befinden oder befunden haben, sowie deren Tiergeschichte, deren BVD-Status
+und deren Impfstatus bezüglich Blauzungenkrankheit.10
 2 Sie dürfen unbeschränkt Einsicht nehmen in die Auflistung des eigenen Tier-
 
 bestandes zum aktuellen oder zu einem früheren Zeitpunkt.
+
+10
+
+Fassung gemäss Ziff. II 2 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+5
+
+916.404
 Art. 10
+
+Landwirtschaft
 
 Einsichtnahme Dritter
 
@@ -352,17 +371,6 @@ Das Bundesamt kann auf Gesuch hin Dritten die Erlaubnis geben, für Zucht- oder
 wissenschaftliche Untersuchungszwecke in Daten über die Tiergeschichte hinaus
 Einblick zu nehmen, sofern der Abnehmer sich schriftlich für die Einhaltung der
 Datenschutzbestimmungen verpflichtet.
-
-9
-
-Fassung gemäss Ziff. II der V vom 12. Sept. 2007, in Kraft seit. 1. Jan. 2008
-(AS 2007 4659).
-
-5
-
-916.404
-
-Landwirtschaft
 
 4. Abschnitt: Betrieb der Datenbank
 Art. 11
@@ -410,6 +418,13 @@ der Betreiber der zuständigen kantonalen Stelle Meldung.
 2 Der Betreiber nimmt die Bestellung von Ohrmarken entgegen und beliefert die
 
 Tierhalter mit Ohrmarken.
+
+6
+
+TVD-Verordnung
+
+916.404
+
 3 Er bereitet Tierpässe für Tiere der Rindergattung vor, die für die Ausfuhr bestimmt
 
 sind.
@@ -421,12 +436,6 @@ Archivierung der Daten
 2 Sobald der Betreiber keine Vollzugaufgaben des Bundes mehr erfüllt, sind die Daten
 
 dem Bundesarchiv anzubieten.
-6
-
-TVD-Verordnung
-
-916.404
-
 3 Vom Bundesarchiv als nicht archivwürdig beurteilte Daten sind dem Bundesamt
 
 auszuhändigen.
@@ -476,32 +485,18 @@ Amtliche Kontrolle
 1 Das Bundesamt kann beim Betreiber ohne Voranmeldung Kontrollen durchführen.
 2 Das Bundesamt für Veterinärwesen legt die Art der Inspektionen bei den Tierhal-
 
-tungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.10
+tungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.11
 3 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
 
-vom 14. November 200711.12
-4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
+vom 14. November 200712.13
 
-Norm ISO/IEC 1702013 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199614 akkreditiert sind.15
-
-10
 11
 12
 13
 
-14
-15
-
 Fassung gemäss Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 SR 910.15
-Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
-14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
-Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
-SR 946.512
 Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 
@@ -510,6 +505,11 @@ Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
 916.404
 
 Landwirtschaft
+
+4 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
+
+Norm ISO/IEC 1702014 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199615 akkreditiert sind.16
 
 5. Abschnitt: Schlussbestimmungen
 Art. 17
@@ -521,19 +521,29 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. August 199916 über die Tierverkehr-Datenbank wird aufgehoben.
-Art. 19 und 2017
+Die Verordnung vom 18. August 199917 über die Tierverkehr-Datenbank wird aufgehoben.
+Art. 19 und 2018
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+14
+
+15
 16
 17
+18
 
 8
 
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
+Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
+SR 946.512
+Eingefügt durch Anhang Ziff. 3 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
 [AS 1999 2622, 2001 1349 Art. 7, 2002 4321]
 Aufgehoben durch Ziff. IV 75 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).

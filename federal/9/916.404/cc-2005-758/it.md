@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080101-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404
 
 (Ordinanza BDTA)
-del 23 novembre 2005 (Stato 1° gennaio 2008)
+del 23 novembre 2005 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -123,16 +123,21 @@ risultati delle ispezioni delle carni e degli animali da macello giusta
 l’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 20055 concernente
 la macellazione e il controllo delle carni;
 
-h.6 stato sanitario riguardo alla BVD dell’animale della specie bovina e dell’azienda detentrice di animali della specie bovina.
+h.6 stato sanitario riguardo alla BVD dell’animale della specie bovina e dell’azienda detentrice di animali della specie bovina;
+i.7
+
+stato della vaccinazione riguardo alla Blue tongue per animali della specie
+bovina.
+
 2 I dati giusta il capoverso 1 lettere a–f e le rispettive mutazioni vanno notificati dai
 
 Cantoni all’Ufficio federale dell’agricoltura (Ufficio federale). Essi sono trasmessi
 dall’Ufficio federale al gestore.
-
 3
 4
 5
 6
+7
 
 2
 
@@ -140,22 +145,24 @@ RS 916.401
 RS 510.625
 RS 817.190
 Introdotta dal n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4659).
+Introdotta dal n. II 2 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
 
 Ordinanza BDTA
 
 916.404
 
-3 dati di cui al capoverso 1 lettere g e h vanno notificati dai Cantoni al gestore. I dati
+3 I dati di cui al capoverso 1 lettere g–i vanno notificati dai Cantoni al gestore. I dati
 
 di cui al capoverso 1 lettera h vanno notificati entro una settimana dal momento in
-cui i risultati di laboratorio sono noti.7
+cui i risultati di laboratorio sono noti e i dati di cui al capoverso 1 lettera i vanno
+notificati entro una settimana dalla vaccinazione.8
 Art. 4
 
 Dati notificati dai detentori di animali
 
 1 Nella banca dati sono registrati i seguenti dati:
 
-7
+8
 
 a.
 
@@ -198,28 +205,23 @@ all’uscita di un animale:
 4. tipo d’uscita,
 5. data della notifica;
 
-e.
-
-alla macellazione di un animale:
-Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4659).
+Nuovo testo giusta il n. II 2 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
 
 3
 
 916.404
-1.
-2.
-3.
-4.
-5.
 
 Agricoltura
 
-numero dell’azienda detentrice dell’animale,
-numero dell’azienda detentrice di provenienza dell’animale,
-numero d’identificazione dell’animale,
-data di macellazione,
-data della notifica;
+e.
+
+alla macellazione di un animale:
+1. numero dell’azienda detentrice dell’animale,
+2. numero dell’azienda detentrice di provenienza dell’animale,
+3. numero d’identificazione dell’animale,
+4. data di macellazione,
+5. data della notifica;
 
 f.
 
@@ -263,17 +265,17 @@ Diritto generale
 1 La tracciabilità e lo stato sanitario di un singolo animale riguardo alla BVD, come
 
 pure lo stato sanitario dell’azienda detentrice di animali riguardo alla BVD possono
-essere consultati da chiunque.8
+essere consultati da chiunque.9
 2 Trenta consultazioni al massimo per persona e al giorno sono gratuite.
 3 Il numero dell’azienda detentrice di animali o il numero d’identificazione dell’animale funge da codice per la consultazione dei dati. L’utente si procura da solo tale
 codice.
 
-8
+9
 
 4
 
-Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4659).
+Nuovo testo giusta il n. II 2 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
 
 Ordinanza BDTA
 
@@ -341,15 +343,15 @@ Detentori di animali
 1 I detentori di animali possono consultare illimitatamente e gratuitamente i dati
 
 concernenti la loro persona, la loro azienda, gli animali che vi si trovano o vi si sono
-trovati nonché la rispettiva tracciabilità e lo stato sanitario riguardo alla BVD.9
+trovati nonché la rispettiva tracciabilità e lo stato sanitario riguardo alla BVD e lo
+stato della vaccinazione riguardo alla Blue tongue.10
 2 Essi possono consultare illimitatamente l’elenco del loro effettivo di animali allo
 
 stato attuale o anteriore.
+10
 
-9
-
-Nuovo testo giusta il n. II dell’O del 12 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4659).
+Nuovo testo giusta il n. II 2 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
 
 5
 
@@ -475,26 +477,20 @@ Controllo ufficiale
 
 1 L’Ufficio federale può eseguire senza preavviso controlli presso il gestore.
 2 L’Ufficio federale di veterinaria stabilisce il tipo di controlli presso le aziende
-detentrici di animali da parte degli organi incaricati dell’esecuzione della legislazione sulle epizoozie.10
-3 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200711
+detentrici di animali da parte degli organi incaricati dell’esecuzione della legislazione sulle epizoozie.11
+3 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200712
 
-sul coordinamento dei controlli.12
-4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+sul coordinamento dei controlli.13
 
-do la norma europea ISO/IEC 1702013 «Criteri generali per il funzionamento dei
-10
 11
 12
 13
 
-Nuovo testo giusta il n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli,
+Nuovo testo giusta il n. 3 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
 in vigore dal 1° gen. 2008 (RS 910.15).
 RS 910.15
-Introdotto dal n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
-vigore dal 1° gen. 2008 (RS 910.15).
-Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
-fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+Introdotto dal n. 3 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RS 910.15).
 
 7
 
@@ -502,8 +498,11 @@ fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
 
 Agricoltura
 
+4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+
+do la norma europea ISO/IEC 1702014 «Criteri generali per il funzionamento dei
 vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
-17 giugno 199614 sull’accreditamento e sulla designazione.15
+17 giugno 199615 sull’accreditamento e sulla designazione.16
 
 Sezione 5: Disposizioni finali
 Art. 17
@@ -515,9 +514,9 @@ Art. 18
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 agosto 199916 concernente la banca dati sul traffico di animali è
+L’ordinanza del 18 agosto 199917 concernente la banca dati sul traffico di animali è
 abrogata.
-Art. 19 e 2017
+Art. 19 e 2018
 Art. 21
 
 Entrata in vigore
@@ -525,15 +524,20 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 14
+
 15
 16
 17
+18
 
 8
 
+Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
 RS 946.512
-Introdotto dal n. 3 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
-vigore dal 1° gen. 2008 (RS 910.15).
+Introdotto dal n. 3 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RS 910.15).
 [RU 1999 2622, 2001 1349 art. 7, 2002 4321]
 Abrogati dal n. IV 75 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).

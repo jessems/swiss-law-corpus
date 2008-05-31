@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080101-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant la banque de données sur le trafic des animaux
 (Ordonnance sur la BDTA)
-du 23 novembre 2005 (Etat le 1er janvier 2008)
+du 23 novembre 2005 (Etat le 1er juin 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 15a, al. 4, et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -132,16 +132,16 @@ visées à l’art. 60, al. 2, de l’ordonnance du 23 novembre 2005 sur l’aba
 et le contrôle de la viande5;
 
 h.6 le statut BVD des animaux de l’espèce bovine et celui des unités d’élevage
-comprenant des animaux de l’espèce bovine.
+comprenant des animaux de l’espèce bovine;
+i.7
+
+le statut vaccinal des animaux de l’espèce bovine à l’égard de la fièvre
+catarrhale du mouton.
+
 2 Les
 
 cantons annoncent à l’Office fédéral de l’agriculture (office) les données
 visées à l’al. 1, let. a à f, ainsi que les mutations correspondantes. L’office les transmet à l’exploitant.
-
-3 Les cantons annoncent à l’exploitant les données visées à l’al. 1, let. g et h. Les
-
-données visées à l’al. 1, let. h, doivent être communiquées dans la semaine qui suit
-l’obtention des résultats de laboratoire.7
 
 3
 4
@@ -156,18 +156,25 @@ RS 510.625
 RS 817.190
 Introduite par le ch. II de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4659).
-Nouvelle teneur selon le ch. II de l’O du 12 sept. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 4659).
+Introduite par le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
+(RO 2008 2275).
 
 Ordonnance sur la BDTA
 
-Art. 4
-
 916.404
+
+3 Les cantons annoncent à l’exploitant les données visées à l’al. 1, let. g à i. Les
+
+données visées à l’al. 1, let. h, doivent être communiquées dans la semaine qui suit
+l’obtention des résultats des examens de laboratoire et celles visées à l’al. 1, let. i,
+dans la semaine qui suit la vaccination.8
+Art. 4
 
 Données notifiées par le détenteur de l’animal
 
 1 Les données ci-après sont saisies dans la banque de données:
+
+8
 
 a.
 
@@ -209,6 +216,15 @@ lors de la sortie d’un animal:
 4. la raison de la sortie,
 5. la date de la notification;
 
+Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2275).
+
+3
+
+916.404
+
+Agriculture
+
 e.
 
 lors de l’abattage d’un animal:
@@ -222,19 +238,9 @@ f.
 
 lors de la mort d’un animal:
 1. le numéro de l’unité d’élevage,
-
-3
-
-916.404
-2.
-3.
-4.
-
-Agriculture
-
-le numéro d’identification de l’animal,
-la date de la mort,
-la date de la notification;
+2. le numéro d’identification de l’animal,
+3. la date de la mort,
+4. la date de la notification;
 
 g.
 
@@ -271,15 +277,27 @@ Art. 6
 
 Autorisation générale
 
-1 L’historique de chaque animal et son statut BVD de même que le statut BVD de
+1 L’historique de chaque animal, son statut BVD et son statut vaccinal à l’égard de la
 
-chaque unité d’élevage peuvent être consultés à tout moment par le public.8
+fièvre catarrhale du mouton, de même que le statut BVD de chaque unité d’élevage
+peuvent être consultés à tout moment par le public.9
 2 Trente consultations au maximum par personne et par jour sont gratuites.
 3 Le numéro de l’unité d’élevage ou le numéro d’identification de l’animal servent
 
 de code d’accès pour la consultation des données. L’utilisateur se procure lui-même
 ces codes.
+9
+
+4
+
+Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2275).
+
+Ordonnance sur la BDTA
+
 Art. 7
+
+916.404
 
 Instances publiques
 
@@ -289,18 +307,6 @@ Instances publiques
 publique, l’Office fédéral pour l’approvisionnement économique du pays, le Bureau
 fédéral de la consommation et Swissmedic peuvent utiliser les données visées aux
 art. 3 et 4 dont ils ont besoin dans l’accomplissement de leurs tâches.
-
-8
-
-4
-
-Nouvelle teneur selon le ch. II de l’O du 12 sept. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 4659).
-
-Ordonnance sur la BDTA
-
-916.404
-
 3 Les organes cantonaux compétents peuvent consulter et utiliser les données visées
 
 aux art. 3 et 4 dont ils ont besoin dans l’application des législations sur les épizooties, la protection des animaux, les denrées alimentaires, les produits thérapeutiques
@@ -353,28 +359,29 @@ Détenteur de l’animal
 1 Le détenteur de l’animal peut consulter, sans restriction et sans frais, les données
 
 relatives à sa personne, à sa propre unité d’élevage et aux animaux qui séjournent ou
-qui ont séjourné chez lui, ainsi que l’historique de ces animaux et leur statut BVD.9
+qui ont séjourné chez lui, ainsi que l’historique de ces animaux et leur statut BVD de
+même que leur statut vaccinal à l’égard de la fièvre catarrhale du mouton.10
 2 Il peut consulter sans restriction la liste de son propre effectif, à la date du jour ou à
 
 une date antérieure.
+
+10
+
+Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2275).
+
+5
+
+916.404
 Art. 10
+
+Agriculture
 
 Consultation par des tiers
 
 Sur demande, l’office peut autoriser des tiers à consulter des données autres que
 l’historique, à des fins zootechniques ou de recherches scientifiques, pour autant que
 les bénéficiaires s’engagent par écrit à respecter les dispositions relatives à la protection des données.
-
-9
-
-Nouvelle teneur selon le ch. II de l’O du 12 sept. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 4659).
-
-5
-
-916.404
-
-Agriculture
 
 Section 4
 
@@ -424,18 +431,19 @@ Autres tâches de l’exploitant
 1 S’il soupçonne une infraction à la législation sur les épizooties, l’exploitant en
 
 informe le service cantonal compétent.
-2 Il réceptionne les commandes de marques auriculaires et fournit ces dernières aux
-
-détenteurs d’animaux.
-3 Il prépare les passeports des animaux de l’espèce bovine destinés à l’exportation.
 
 6
 
 Ordonnance sur la BDTA
 
-Art. 14
-
 916.404
+
+2 Il réceptionne les commandes de marques auriculaires et fournit ces dernières aux
+
+détenteurs d’animaux.
+3 Il prépare les passeports des animaux de l’espèce bovine destinés à l’exportation.
+
+Art. 14
 
 Archivage des données
 
@@ -491,20 +499,19 @@ Contrôle officiel
 1 L’office peut effectuer des contrôles sans préavis chez l’exploitant.
 2 L’Office vétérinaire fédéral fixe le type d’inspections à effectuer dans les unités
 
-d’élevage par les organes chargés de l’exécution de la législation sur les épizooties.10
+d’élevage par les organes chargés de l’exécution de la législation sur les épizooties.11
 3 La fréquence des inspections est fixée conformément à l’ordonnance du 14 no-
 
-vembre 2007 sur la coordination des inspections11.12
+vembre 2007 sur la coordination des inspections12.13
 
-10
 11
 12
+13
 
-Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 14 nov. 2007 sur la coordination des
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 RS 910.15
-Introduit par le ch. 3 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
-en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 
 7
 
@@ -514,9 +521,9 @@ Agriculture
 
 4 Les cantons peuvent déléguer les inspections à des services accrédités conformé-
 
-ment à la norme ISO/IEC 1702013 «Critères généraux pour le fonctionnement de
+ment à la norme ISO/IEC 1702014 «Critères généraux pour le fonctionnement de
 différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation14.15
+1996 sur l’accréditation et la désignation15.16
 
 Section 5
 
@@ -532,20 +539,20 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux16 est abrogée.
-Art. 19 et 2017
+animaux17 est abrogée.
+Art. 19 et 2018
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-13
-
 14
+
 15
 16
 17
+18
 
 8
 
@@ -553,8 +560,8 @@ Le texte de cette norme est disponible auprès de l’Association suisse de norm
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
 fax: 052 224 54 74, courriel: verkauf@snv.ch.
 RS 946.512
-Introduit par le ch. 3 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
-en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
+inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 [RO 1999 2622, 2001 1349 art. 7, 2002 4321]
 Abrogés par le ch. IV 75 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
