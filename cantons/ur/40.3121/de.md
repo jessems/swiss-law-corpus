@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.3121"
 title: "REGLEMENT über die Ausübung der Jagd"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/89792/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/89795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18111"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 REGLEMENT
 über die Ausübung der Jagd
 (Jagdbetriebsvorschriften)
-(vom 19. Juni 20011; Stand am 1. Januar 2007)
+(vom 19. Juni 2001 1 ; Stand am 1. Juni 2008)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 und 36 Absatz 3 der Verordnung vom 14. Dezember
-1988 zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, KJSV)2 und Artikel 28 Buchstabe d der
-Kantonalen Tierseuchenverordnung vom 17. Dezember 1997 (KTSV)3,
+1988 zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, KJSV) 2 und Artikel 28 Buchstabe d der
+Kantonalen Tierseuchenverordnung vom 17. Dezember 1997 (KTSV) 3 ,
 beschliesst:
 1. Abschnitt:
 
@@ -31,7 +31,7 @@ Einschränkungen der Jagdpatente
 Die Jagdpatente im Sinne von Artikel 7 der Jagdverordnung werden wie
 folgt eingeschränkt:
 a) das Hochwildjagdpatent bezüglich der Jagd auf:
-1. Gämsen:4
+1. Gämsen: 4
 auf 2 Tiere
 Pro Patent dürfen höchstens:
 – 1 Gämsbock mit Krickeln von 20 cm und mehr
@@ -66,14 +66,15 @@ Fassung gemäss RRB vom 10. Mai 2005, in Kraft gesetzt auf den 1. August 2005
 1
 
 40.3121
-Artikel 1a5
+c) das Wasserwildpatent bezüglich der Jagd auf Haubentaucher. Das Wasserwildjagdpatent berechtigt zur Jagd auf Stockenten, Reiherenten,
+Blässhühner und Kormorane, nicht aber zur Jagd auf Haubentaucher. 5
+Artikel 1a 6
 
 Ausgabe der Jagdpatente
 
 1 Die Standeskanzlei veröffentlicht im Amtsblatt die Zeitspanne, innert wel-
 
 cher die Jagdpatente ausgegeben werden.
-
 2 Ausserhalb dieser Zeit werden keine Jagdpatente ausgegeben, sofern die
 
 gesuchstellende Person nicht einen wichtigen Grund geltend macht und
@@ -92,9 +93,10 @@ b) für Drucksachen
 Fr. 20.–
 c) für den Hundeausweis
 Fr. 10.–
-d) für das Depot der Abschusskarte6
+d) für das Depot der Abschusskarte 7
 Fr. 10.–
-e) für den Ersatz der Abschusskarte7
+8
+e) für den Ersatz der Abschusskarte
 Fr. 50.–
 Artikel 3
 
@@ -105,33 +107,23 @@ bei irrtümlich erlegtem Wild
 
 a) für einen Hirschstier pro kg des Gesamtgewichtes
 Fr. 2.–
-geschütztes Wild im Sinne von Artikel 15a der Jagdverordnung
-irrtümlich erlegt, hat folgende Beträge zu bezahlen:
-a) für eine Hirschkuh pro kg des Gesamtgewichtes8
+2 Wer geschütztes Wild im Sinne von Artikel 15a der Jagdverordnung irrtümlich erlegt, hat folgende Beträge zu bezahlen:
+a) für eine Hirschkuh pro kg des Gesamtgewichtes 9
 Fr. 6.–
-9
-b) für ein Hirschkalb pro kg des Gesamtgewichtes
-Fr. 6.–
-c) für die übrigen Tiere pro kg des Gesamtgewichtes
-Fr. 10.–
-mindestens aber
-Fr. 100.–
-2 Wer
-
 ___________
 5
 
+Eingefügt durch RRB vom 20. Mai 2008, in Kraft gesetzt auf den 1. Juni 2008
+(AB vom 30. Mai 2008).
+6
 Eingefügt durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-6
+7
 Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
-7
+8
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-8
-Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
 9
 Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
@@ -139,8 +131,13 @@ Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 2
 
 40.3121
+b) für ein Hirschkalb pro kg des Gesamtgewichtes 10
+Fr. 6.–
+c) für die übrigen Tiere pro kg des Gesamtgewichtes
+Fr. 10.–
+mindestens aber
+Fr. 100.–
 3 Als Gesamtgewicht gilt das aufgebrochene und vollständig ausgeweidete
-
 Tier in der Decke.
 Artikel 4
 
@@ -163,7 +160,7 @@ Artikel 6
 
 Geschützte Tiere
 
-1 Geschützt sind:10
+1 Geschützt sind: 11
 
 a) melke Hirschkühe;
 b) mit Halsband markiertes Hirschwild;
@@ -174,8 +171,20 @@ f) Gämsböcke mit Krickeln von 14,1 bis 19,9 cm;
 g) melke Rehgeissen;
 h) Murmeltiere unter 1 ½ Jahren;
 i) Albinos.
-2 Geschützt sind überdies alle Tiere, die nicht zu einer jagdbaren Art
-gehören.
+2 Geschützt sind überdies alle Tiere, die nicht zu einer jagdbaren Art gehören.
+
+___________
+10
+
+Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
+(AB vom 21. Juni 2002).
+11
+Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
+(AB vom 4. Juli 2003).
+
+3
+
+40.3121
 Artikel 7
 
 Schongebiete
@@ -188,17 +197,7 @@ b) in den kantonalen Banngebieten gemäss Anhang 2;
 c) in den engeren Festungsgebieten;
 d) in der Nähe von Truppenunterkünften;
 e) auf den von den Truppen belegten militärischen Übungsplätzen.
-___________
-10
-
-Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
-(AB vom 4. Juli 2003).
-
-3
-
-40.3121
 2 Die kantonalen und die partiellen eidgenössischen Banngebiete können
-
 während der Hochwildjagd und während der besonderen Nachjagd ganz
 oder teilweise für die Hirschjagd geöffnet werden.
 Artikel 8
@@ -224,7 +223,6 @@ d) für Wasserwild
 1 Die Wasserwildjagd ist auf sämtlichen Gewässern mit Ausnahme des Ur-
 
 nersees verboten.
-
 2 Auf dem Urnersee ist die Wasserwildjagd im Abstand von 200 m zu Wohn-
 
 gebäuden untersagt.
@@ -246,21 +244,21 @@ a) auf der Hochwildjagd
 von 06.00 bis 20.00 Uhr
 b) auf der Niederwildjagd
 von 07.00 bis 19.00 Uhr
+4
+
+40.3121
 c) auf der Passjagd
-von 17.30 bis 06.30 Uhr
 d) auf der Wasserwildjagd
-von 08.00 bis 17.00 Uhr
 Artikel 13
+
+von 17.30 bis 06.30 Uhr
+von 08.00 bis 17.00 Uhr
 
 Kennzeichnung des Motorfahrzeuges
 
 Der Jäger oder die Jägerin hat das von ihm oder ihr für die Jagdausübung
 benützte Motorfahrzeug mit der von der Standeskanzlei abgegebenen Karte
 (Kleber) deutlich sichtbar zu kennzeichnen.
-
-4
-
-40.3121
 Artikel 14
 
 Zeitliche Beschränkung zur Benützung von Motorfahrzeugen
@@ -300,6 +298,9 @@ Schiessverbot
 
 Verboten sind:
 a) Schüsse auf Tiere, die nicht genau ansprechbar sind, und
+5
+
+40.3121
 b) Treibschüsse.
 Artikel 18
 
@@ -308,16 +309,11 @@ Jagdwaffen-Kaliber
 1 Auf der Hochwildjagd sind Büchsen und kombinierte Waffen zulässig, die
 
 einen Kugellauf mit einem Kaliber von mindestens 7 mm aufweisen.
-
 2 Auf der Niederwild-, Wasserwild- und Passjagd sind ein- und zweiläufige
 
 Flinten mit Kaliber 12, 16 und 20 sowie Büchsen und kombinierte Waffen
 zulässig, die einen Kugellauf mit einem Kaliber von mindestens 7 mm aufweisen.
-5
-
-40.3121
 3 Auf der Hochwildjagd darf das Wild nur mit der Kugel erlegt werden. Das
-
 Geschossgewicht muss mindestens 9,7 g und auf 200 m eine Auftreffenergie von mindestens 2'000 E (J) betragen.
 4 Auf Federwild, auf den Schneehasen und bei der Passjagd ist nur der
 Schrotschuss erlaubt.
@@ -357,8 +353,10 @@ Artikel 22
 Betreten des Jagdgebietes mit der Jagdwaffe
 
 Erlaubt ist, sich am Tag vor der Jagd mit der Jagdwaffe zu Häusern, Jagdhütten und jagdlich bewilligten Unterständen zu begeben und die Waffen
-während der Zeit der Hochwildjagd und der Jagd auf Rehwild sowie
-während der Schontage innerhalb dieser Jagdzeiten in Häusern, Jagdhütten
+während der Zeit der Hochwildjagd und der Jagd auf Rehwild sowie wäh6
+
+40.3121
+rend der Schontage innerhalb dieser Jagdzeiten in Häusern, Jagdhütten
 und bewilligten Unterständen aufzubewahren.
 Artikel 23
 
@@ -369,9 +367,6 @@ Für die Jagd verbotene Hilfsmittel
 a) Skier;
 b) Hängegleiter;
 c) Deltasegler;
-6
-
-40.3121
 d) Helikopter;
 e) Knallkörper jeglicher Art.
 2 Ausnahmsweise, wenn besondere Gründe das rechtfertigen, darf erlegtes
@@ -399,8 +394,7 @@ Passjagd
 
 1 Der Jäger oder die Jägerin darf ausserhalb der eigenen Grundstücke die
 
-Passjagd höchstens von sechs anerkannten Bauten aus betreiben. Die
-Bauten dürfen nur in genügendem Abstand voneinander genehmigt werden.
+Passjagd höchstens von sechs anerkannten Bauten aus betreiben. Die Bauten dürfen nur in genügendem Abstand voneinander genehmigt werden.
 2 Für die Passjagd von fremden Bauten aus ist dem Amt für Forst und Jagd
 die Zustimmung des Eigentümers oder der Eigentümerin vorzuweisen.
 Artikel 27
@@ -408,7 +402,10 @@ Artikel 27
 Verletztes und krankes Wild
 
 Während der Hoch- und Niederwildjagd ist der Jäger oder die Jägerin berechtigt, offensichtlich verletztes und krankes Hirsch-, Reh- und Gämswild
-zu erlegen. Solches Wild muss dem gebietszuständigen Wildhutorgan gleichentags vorgewiesen werden. Solche Stücke können aber auch zu wesentlich reduziertem Preis vom Jäger oder von der Jägerin zurückgekauft
+zu erlegen. Solches Wild muss dem gebietszuständigen Wildhutorgan gleichentags vorgewiesen werden. Solche Stücke können aber auch zu we7
+
+40.3121
+sentlich reduziertem Preis vom Jäger oder von der Jägerin zurückgekauft
 werden. Die Trophäen sind in zweifelhaften Fällen abzuliefern.
 Artikel 28
 
@@ -416,10 +413,6 @@ Verpflichtung zur Wildnachsuche
 
 Führt die eigene Nachsuche von angeschweisstem Wild nicht zum Erfolg,
 muss der Jäger oder die Jägerin einen geprüften Schweisshund anfordern.
-
-7
-
-40.3121
 4. Abschnitt:
 
 Abschusskontrolle
@@ -431,7 +424,6 @@ Abschussmarke
 1 Gämsen, Murmeltiere und Rehe sind vom Jäger oder von der Jägerin am
 
 Ort der Erlegung sofort mit einer Abschussmarke zu kennzeichnen.
-
 2 Die Abschussmarken sind innerhalb der Jagdgruppe übertragbar. Wer die
 
 Abschussmarke abgibt, muss sich an der Jagd persönlich beteiligen. Der
@@ -443,7 +435,7 @@ Vorweisungspflicht
 1 Jagdbare Rothirsche sind am gleichen Tag einem vom Amt für Forst und
 
 Jagd bezeichneten Wildhutorgan oder einer vom Amt für Forst und Jagd bezeichneten Wildkontrollstelle vorzuweisen. Irrtümlich erlegte Tiere sind unverzüglich vorzuweisen. Im begründeten Verhinderungsfalle muss das zuständige Wildhutorgan benachrichtigt und das Tier nach dessen Anweisung
-vorgewiesen werden.11
+vorgewiesen werden. 12
 2 Vor der Kontrolle ist es verboten, das Geweih, das Gehörn oder die Milchdrüsen des Tieres zu entfernen.
 3 Das Tier ist bei der Kontrolle in der Decke, sauber aufgebrochen, vorzuweisen.
 4 Zur Beurteilung von Grenzfällen wird ein eidgenössisches Wildhutorgan
@@ -462,12 +454,8 @@ Abschusskarte
 einzutragen und zwar:
 a) Hirsche, Gämsen, Murmeltiere, Rehe, Schneehühner und Schneehasen
 unmittelbar nach dem Aufbrechen oder dem Abschuss;
-b) das übrige erlegte Wild spätestens vor Ende des Abschusstages.
-2 In der Abschusskarte sind Tierart, Geschlecht, trocken oder nass, Geweih,
-Alter, Ort der Erlegung mit Lokalname und Gemeinde, Tag und Zeit, einzutragen. Das Gewicht kann später nachgeführt werden.
-
 ___________
-11
+12
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
@@ -475,10 +463,11 @@ Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 8
 
 40.3121
-3 Falsche Eintragungen beim Hirsch-, Gäms- und Rehwild sind zu korrigie-
-
-ren. Das entsprechende Tier ist den Aufsichtsorganen unverzüglich zu zeigen. Diese entscheiden über das weitere Vorgehen.12
-3a Als falsche Eintragungen gelten namentlich:13
+b) das übrige erlegte Wild spätestens vor Ende des Abschusstages.
+2 In der Abschusskarte sind Tierart, Geschlecht, trocken oder nass, Geweih,
+Alter, Ort der Erlegung mit Lokalname und Gemeinde, Tag und Zeit, einzutragen. Das Gewicht kann später nachgeführt werden.
+3 Falsche Eintragungen beim Hirsch-, Gäms- und Rehwild sind zu korrigieren. Das entsprechende Tier ist den Aufsichtsorganen unverzüglich zu zeigen. Diese entscheiden über das weitere Vorgehen. 13
+3a Als falsche Eintragungen gelten namentlich: 14
 a) nachträgliche Korrekturen beim Geschlecht, in der Rubrik «trocken oder
 nass» und beim Geweih bzw. Krickelmass von Hirsch-, Gäms- und Rehwild, sofern diese Korrekturen ohne Unterschrift des für das betreffende
 Gebiet zuständigen Aufsichtsorganes vorgenommen worden sind;
@@ -513,11 +502,11 @@ vorzuweisen. Diese stellen dem Jäger oder der Jägerin Gutscheine aus, die
 er oder sie beim Amt für Forst und Jagd in der gleichen Jagdsaison bis spätestens 31. Mai einlösen kann.
 
 ___________
-12
+13
 
 Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
-13
+14
 Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
 
@@ -562,7 +551,6 @@ Ablehnung und Verzeigung
 1 Die Polizeiorgane sind verpflichtet, dem Täter oder der Täterin mitzuteilen,
 
 dass er oder sie das Ordnungsbussenverfahren ablehnen kann.
-
 2 Lehnt der Täter oder die Täterin das Verfahren ab, so wird das ordentliche
 
 Strafverfahren eingeleitet.
@@ -572,8 +560,7 @@ Bussenformulare und Einzahlungsschein
 
 1 Die Bussenformulare müssen mindestens folgende Angaben enthalten:
 
-a) Name, Vorname, Geburtsdatum und Wohnort des Täters oder der
-Täterin;
+a) Name, Vorname, Geburtsdatum und Wohnort des Täters oder der Täterin;
 b) Art, Zeit und Ort der Widerhandlung sowie die einschlägige(n) Ziffer(n)
 der Bussenliste;
 c) Bussenbetrag;
@@ -591,13 +578,14 @@ Artikel 41
 
 Bezahlung
 
-1 Der
+1 Der Täter oder die Täterin kann die Busse sofort oder innert dreissig Ta-
 
-Täter oder die Täterin kann die Busse sofort oder innert dreissig
-Tagen bezahlen.
+gen bezahlen.
 2 Bei sofortiger Bezahlung wird eine Quittung ausgestellt, die den Namen
+
 des Täters nicht nennt.
 3 Bezahlt der Täter oder die Täterin die Busse nicht sofort, so erhält er oder
+
 sie eine Bedenkfrist von dreissig Tagen. Zahlt er oder sie innert dieser Frist,
 so wird das ausgestellte Bussenformular vernichtet. Andernfalls wird das ordentliche Verfahren eingeleitet.
 Artikel 42
@@ -612,7 +600,6 @@ Rechtskraft
 1 Mit der Bezahlung wird die Busse unter Vorbehalt von Absatz 2 rechts-
 
 kräftig.
-
 2 Stellt die richterliche Behörde auf Veranlassung einer von der Tat betroffe-
 
 nen Person oder des Täters oder der Täterin fest, dass Artikel 44a Absatz 2
@@ -622,7 +609,7 @@ und wendet das ordentliche Verfahren an.
 
 Schlussbestimmungen
 
-Artikel 4414
+Artikel 44 15
 
 Anhänge
 
@@ -635,7 +622,7 @@ Die Strafbarkeit von Widerhandlungen gegen dieses Reglement richtet sich
 nach Artikel 44 Absatz 2 Buchstabe h der Jagdverordnung.
 
 ___________
-14
+15
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
@@ -653,12 +640,13 @@ Artikel 47
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften)15 wird aufgehoben.
+Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften) 16 wird aufgehoben.
 Artikel 48
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes16.
+Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes 17 .
+
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
 Der Kanzleidirektor: Dr. Peter Huber
@@ -667,25 +655,26 @@ Anhänge
 – eidgenössische Banngebiete (Anhang 1)
 – kantonale Banngebiete (Anhang 2)
 – Liste der verbotenen Seilbahnen (Anhang 3)
-– Wildkontrollstellen (Anhang 4)17
+– Wildkontrollstellen (Anhang 4) 18
 – Bussenliste (Anhang 5)
 – Liste des Wertersatzes (Anhang 6)
 
 ___________
-15
+16
 
 RB 40.3121
 Vom Bund genehmigt am 19. Dezember 2002.
-17
+18
 Aufgehoben durch RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-16
+17
 
 12
 
 40.3121
 Anhang 1
 (zu Art. 7)
+
 Eidgenössische Jagdbanngebiete
 1.
 
@@ -694,34 +683,28 @@ Eidgenössische Jagdbanngebiete
 1.1 Banngebiet Urirotstock
 Grenze: Von der Einmündung des Chlitalbaches in den Isenthalerbach, dem
 Isenthalerbach entlang aufwärts bis zur Brücke der Grosstalstrasse, P. 969,
-im Schattenberg der Grosstalstrasse entlang aufwärts bis zur Brücke
-Chimiboden, P. 1206, von dort wieder dem Isenthalerbach aufwärts bis hinter Steinhüttli, dem Schlossberggletscherbach östlich dem Gross Schloss,
+im Schattenberg der Grosstalstrasse entlang aufwärts bis zur Brücke Chimiboden, P. 1206, von dort wieder dem Isenthalerbach aufwärts bis hin-ter
+Steinhüttli, dem Schlossberggletscherbach östlich dem Gross Schloss,
 P. 2393, entlang aufwärts bis zum Schlossfirn und dem Ostrand des
 Schlossfirnes entlang zum Schloss Stock, P. 2653, von hier über die
 P. 2759, P. 2665, Schlossstocklücke, P. 2755, P. 2617 zum Blackenstock
 P. 2930, dem Felsgrat entlang über P. 2870, P. 2952, Brunnistock, P. 2907,
-Gitschenhöreli, P. 2753, P. 2536, P. 2673, P. 2471, P. 2572.9, P. 2443,
-Gitschentor, P. 2519, P. 2513, Gitschen, von dort über die nordöstlich
-abfallende Kante bis zum Bergweg, diesem entlang abwärts in Richtung
-Rinderstöckli und ab Höhenkote 1960 m.ü.M. dem Bergweg entlang in
-Richtung Oberberg, P. 1804.7, von dort Richtung Weidegg, von dort dem
-Weg entlang zum Rohnenrütitöbeli, diesem entlang abwärts zum unteren
-Fussweg zur Gietisflue; unter der Gietisflue dem Waldrand entlang zum
-Rüteli, bis zum Hinterschwändelenbach, dem Bach entlang abwärts zum
-Chlitalbach, diesem entlang abwärts zur Mündung des Roseggbaches,
-diesem entlang aufwärts bis zur Höhenkote 1140 m ü.M., von dort der
-markierten Linie dem Waldrand entlang um die Waldlichtung der «Heulegi»
-hinunter zur Chlitalstrasse, dem bergseitigem Strassenrand abwärts bis zur
-Brücke über den Chlitalbach, dem Bach entlang abwärts zum Ursprung.18
+Gitschenhöreli, P. 2753, P. 2536, P. 2673, P. 2471, P. 2572.9, P. 2443, Gitschentor, P. 2519, P. 2513, Gitschen, von dort über die nordöstlich abfallende Kante bis zum Bergweg, diesem entlang abwärts in Richtung Rinderstöckli und ab Höhenkote 1960 m.ü.M. dem Bergweg entlang in Richtung
+Oberberg, P. 1804.7, von dort Richtung Weidegg, von dort dem Weg entlang zum Rohnenrütitöbeli, diesem entlang abwärts zum unteren Fussweg
+zur Gietisflue; unter der Gietisflue dem Waldrand entlang zum Rüteli, bis
+zum Hinterschwändelenbach, dem Bach entlang abwärts zum Chlitalbach,
+diesem entlang abwärts zur Mündung des Roseggbaches, diesem entlang
+aufwärts bis zur Höhenkote 1140 m ü.M., von dort der markierten Linie dem
+Waldrand entlang um die Waldlichtung der «Heulegi» hinunter zur Chlitalstrasse, dem bergseitigem Strassenrand abwärts bis zur Brücke über den
+Chlitalbach, dem Bach entlang abwärts zum Ursprung. 19
 1.2 Partielles Banngebiet Urirotstock
 Grenze: Von der Einmündung des Chlitalbaches in den Isenthalerbach, dem
 Isenthalerbach entlang aufwärts bis zur Brücke der Grosstalstrasse, P. 969,
-im Schattenberg der Grosstalstrasse entlang aufwärts bis zur Brücke
-Chimiboden, P. 1206, von dort dem Fussweg (in die Biwaldalp) entlang aufwärts bis ins Witental, dem Witental aufwärts ins Jäntli, von dort in nördlicher Richtung auf den oberen Rand des Abbruchs gegen das Ricktal, dem
+im Schattenberg der Grosstalstrasse entlang aufwärts bis zur Brücke Chimiboden, P. 1206, von dort dem Fussweg (in die Biwaldalp) entlang aufwärts bis ins Witental, dem Witental aufwärts ins Jäntli, von dort in nördlicher Richtung auf den oberen Rand des Abbruchs gegen das Ricktal, dem
 oberen Abbruchrand entlang bis zum Gebiet Rick, von dort am Fusse der
 Felswand unter der Chulm entlang bis unter die Felswand unter Rappenegg, unter der Felswand weiter bis zum Gebiet Sattel, weiter unter der Felswand unterhalb Platten, von dort in direkter östlicher Fortsetzung unter die
 Felswand unterhalb der Wandflue, dieser entlang weiter bis ins Rosegg___________
-18
+19
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
@@ -730,39 +713,36 @@ Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 
 40.3121
 tobel, dem Roseggtobel entlang in den Chlitalbach, dem Chlitalbach entlang
-abwärts bis zur Einmündung in den Isenthalerbach.19
+abwärts bis zur Einmündung in den Isenthalerbach. 20
 1.3 Banngebiet Fellital
 Grenze: Von der Einmündung des Teiftalbaches in die Reuss, dem Teiftalbach entlang aufwärts, über das Grosstal, P. 2406, zum Bristen, P. 3072.5,
 von hier über P. 3026, P. 2808, Chlüserlücke, P. 2824, P. 2812, Ruchen,
 P. 2506, Börtlilücke, P. 2810, P. 2911.2, Sunnig Wichel, P. 2700, P. 2683,
 P. 3000, P. 3096.2, Schattig Wichel, P. 3084, P. 2966, P. 3061, P. 3011,
-P. 2773, P. 2985, Fedenstock, P. 2852, P. 2969, P. 2826, P. 2918, P.
-Tiarms, über den südlichen Grat zur Fellilücke, P. 2478 (rote Markierung),
+P. 2773, P. 2985, Fedenstock, P. 2852, P. 2969, P. 2826, P. 2918, P. Tiarms, über den südlichen Grat zur Fellilücke, P. 2478 (rote Markierung),
 dem Grat entlang aufwärts zum Schneehühnerstock, P. 2773.3, über P.
 2700 zum Schijenstock, P. 2885, über die Rientallücke, P. 2700, Bächenstock, P. 2944, Rienenstock, P. 2957, auf P. 2624, von hier über den West/Nordwest abfallenden Grat in den Standeltalbach, diesem entlang bis zur
 Reuss und von hier der Reuss abwärts bis zur Einmündung des Teiftalbaches.
 1.4 Partielles Banngebiet Fellital
-Grenze: Von der Einmündung des Teiftalbaches in die Reuss dem
-Teiftalbach entlang aufwärts bis in den Fussweg Langlaui-Bristenberg
-(Mittelegg), dem Fussweg entlang abwärts gegen den Bristenberg bis zur
-Querung des Baches nordöstlich des Bristenbergs, diesem Bach entlang
-aufwärts bis Höhenkote 1700 im Oberstafel, von dort dem Fussweg entlang
-zur Krete südlich des Oberstafels, von dort in direkter Linie ins Gitschenchäli, dem Chäli entlang abwärts ins Fellitobel, von dort in südwestlicher
-Richtung unter die Felliberge, von dort dem alten Felliweg nördlich der
-Felliberge entlang aufwärts bis zum Rinnsal, welches südöstlich des oberen
-Felliberges den Weg quert, dem Rinnsal entlang in südwestlicher Richtung
-aufwärts bis unter das Felsband, welches auf der Höhe von 1260 m.ü.M. um
-die bewaldete Kuppe über den Fellibergen führt zum felsigen Couloir
-nördlich des Steinbruchs, diesem entlang abwärts bis in den Steinbruch
-Güetli, von dort unter dem steil aufsteigenden Felsband entlang, in
-südwestlicher Richtung bis ins Grosstal, wo die Höhenkote 1000 das
-Grosstal quert, dem Grosstal entlang in östlicher Richtung aufwärts bis zur
-Querung der Höhenkote 1500, der Höhenkote 1500 in südwestlicher
-Richtung entlang bis zum Standeltal, dem Standeltal entlang hinunter zur
-Reuss, der Reuss entlang abwärts bis zur Mündung des Teiftalbaches.
+Grenze: Von der Einmündung des Teiftalbaches in die Reuss dem Teiftalbach entlang aufwärts bis in den Fussweg Langlaui-Bristenberg (Mittelegg),
+dem Fussweg entlang abwärts gegen den Bristenberg bis zur Querung des
+Baches nordöstlich des Bristenbergs, diesem Bach entlang aufwärts bis
+Höhenkote 1700 im Oberstafel, von dort dem Fussweg entlang zur Krete
+südlich des Oberstafels, von dort in direkter Linie ins Gitschenchäli, dem
+Chäli entlang abwärts ins Fellitobel, von dort in südwestlicher Richtung unter
+die Felliberge, von dort dem alten Felliweg nördlich der Felliberge entlang
+aufwärts bis zum Rinnsal, welches südöstlich des oberen Felliberges den
+Weg quert, dem Rinnsal entlang in südwestlicher Richtung aufwärts bis unter das Felsband, welches auf der Höhe von 1260 m.ü.M. um die bewaldete
+Kuppe über den Fellibergen führt zum felsigen Couloir nördlich des Steinbruchs, diesem entlang abwärts bis in den Steinbruch Güetli, von dort unter
+dem steil aufsteigenden Felsband entlang, in südwestlicher Richtung bis ins
+Grosstal, wo die Höhenkote 1000 das Grosstal quert, dem Grosstal entlang
+in östlicher Richtung aufwärts bis zur Querung der Höhenkote 1500, der
+Höhenkote 1500 in südwestlicher Richtung entlang bis zum Standeltal, dem
+Standeltal entlang hinunter zur Reuss, der Reuss entlang abwärts bis zur
+Mündung des Teiftalbaches.
 
 ___________
-19
+20
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
@@ -785,8 +765,7 @@ zum Wegweiser auf der Schön Chulm, von dort in nordwestlicher Richtung
 auf den Diepen, weiter zum Rophaien, von dort über den Grat auf das Blutstöckli, P. 1884, vom Blutstöckli in nördlicher Richtung über die Krete auf
 den Butzenstock, P. 1757, von dort durch das nord-nordwestlich abfallende
 Tal bis auf den Fussweg vom Buggi in den Butzen, dem Weg entlang in das
-Gebiet Butzen, von dort über den Fussweg Butzen-Alplen bis zum
-Ursprung.20
+Gebiet Butzen, von dort über den Fussweg Butzen-Alplen bis zum Ursprung. 21
 2.2 Banngebiet Urnersee
 Grenze: Von der Mündung des Isenthalerbaches der Bauerstrasse entlang
 südwärts bis zur Unterführung unter der N2 in Seedorf, von dort dem Nordrand der N2 bis zur Unterführung der Giessenstrasse, dieser entlang um
@@ -806,7 +785,7 @@ südöstlicher Richtung auf P. 1845, von dort in südsüdöstlicher Richtung auf
 P. 2009, P. 2164, ob den Chammlisiten auf Chammlihöreli, P. 2342.7, auf
 P. 2386, von dort in gleicher Richtung auf den Tierälpligrat, von dort in südlicher Richtung auf P. 2633 und von dort weiter zum Chammliberg,
 ___________
-20
+21
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
@@ -817,8 +796,7 @@ Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 P. 3169.3, über P. 3214, Chammlilücke, P. 2854, zum Schärhorn,
 P. 3294.5, über P. 3234, P. 2799, P. 2867.7, auf den Chli Ruchen, P. 2880,
 von dort in die Ruch Chälen, P. 2614, über P. 2643, P. 2825, P. 2842, auf
-den Gross Ruchen, P. 3138.1, von dort in gerader Linie hinunter zum
-Hinterschächen, dem Hinterschächen entlang abwärts bis zum Rüttital, dem
+den Gross Ruchen, P. 3138.1, von dort in gerader Linie hinunter zum Hinterschächen, dem Hinterschächen entlang abwärts bis zum Rüttital, dem
 Rüttital entlang aufwärts in den Wanderweg Trogen-Wannelen-Nideralp,
 von dort dem Schilterweg unterhalb der Niederalp entlang abwärts bis zur
 Querung des Rütitales, diesem entlang abwärts in den Vorderschächen.
@@ -827,11 +805,10 @@ Grenze: Vom Bälmeten, P. 2414.0, über den nordwestlich abfallenden Grat
 in den Schneebodenkeller, bis zum Fussweg vom Öfeli auf den Schwarz
 Grat, bei Kote 2000, von dort über die westlich abfallenden Kuppen ins Gebiet Wurmälpeli, von dort in westlicher Richtung unter das Felsband 240 m
 unterhalb bzw. südlich des Schwarz Grats, von dort dem Felsband entlang
-in nordwestlicher Richtung auf P. 2017.8, von dort in das Leidtal, dem
-Leidtal entlang abwärts bis an den Fuss der Felswand, auf Kote 1250, am
-Fusse der Felswand, bzw. am oberen Waldrand in südöstlicher Richtung bis
-in das Bruusttal, unter dem Ofenlochhorn, dem Bruusttal entlang aufwärts,
-über P. 2089, von dort über den Südwestgrat des Bälmeten zum Ursprung.
+in nordwestlicher Richtung auf P. 2017.8, von dort in das Leidtal, dem Leidtal entlang abwärts bis an den Fuss der Felswand, auf Kote 1250, am Fusse
+der Felswand, bzw. am oberen Waldrand in südöstlicher Richtung bis in das
+Bruusttal, unter dem Ofenlochhorn, dem Bruusttal entlang aufwärts, über P.
+2089, von dort über den Südwestgrat des Bälmeten zum Ursprung.
 2.6 Banngebiet Guggital-Waldnacht
 Grenze: Von der Mündung des Gerinnes im Getschwiler, 350 m westlich der
 Lang Hütte entlang, dem Gerinne entlang aufwärts zum Rund Stöckli, von
@@ -844,12 +821,12 @@ dem Angibach entlang abwärts bis zum Ursprung.
 Grenze: Vom Golzersteg über den Chärstelenbach, diesem entlang aufwärts bis zum Trittbach, dem Trittbach entlang aufwärts bis unter die Felsen
 der Alpgnofer Platte, von dort unter den Felsplatten in Richtung Nordost
 über den Schwerzifad zum Fuss der südöstlich abfallenden Felskrete unter
-dem Alpgnofer Stock, von dort über P. 2343, über Eggen, P. 2454,
-Alpgnofer Stock, P. 2767, auf den Gross Ruchen, P. 3138, von dort in westlicher Richtung, auf die Grosse Windgälle, P. 3187.7, von dort in südlicher
-Richtung auf das Schwarzstöckli, P. 2613.8, von dort der südöstlich
-abfallenden Chäle in den Stäfelbach (Grenze markiert), dem Stäfelbach
-entlang abwärts bis zum Fussweg Golzeren-Windgällenhütte, von dort dem
-Fussweg entlang abwärts bis zu den Nossplatten, von dort durch die Chiächäle in direkter Richtung auf den Golzersteg.
+dem Alpgnofer Stock, von dort über P. 2343, über Eggen, P. 2454, Alpgnofer Stock, P. 2767, auf den Gross Ruchen, P. 3138, von dort in westlicher
+Richtung, auf die Grosse Windgälle, P. 3187.7, von dort in südlicher Richtung auf das Schwarzstöckli, P. 2613.8, von dort der südöstlich abfallenden
+Chäle in den Stäfelbach (Grenze markiert), dem Stäfelbach entlang abwärts
+bis zum Fussweg Golzeren-Windgällenhütte, von dort dem Fussweg entlang
+abwärts bis zu den Nossplatten, von dort durch die Chiächäle in direkter
+Richtung auf den Golzersteg.
 16
 
 40.3121
@@ -863,7 +840,7 @@ Uss. Tüfeltal entlang aufwärts bis zum oberen Ende auf 2000 m.ü.M., von
 dort in direkter, nordwestlicher Linie auf P. 1821.2 unter der Gotthardleitung
 der ATEL AG, von dort der ATEL-Leitung in nördlicher Richtung entlang bis
 zum südlichen Ast des Steglauibaches, diesem Bach entlang abwärts zur
-Reuss und der Reuss entlang abwärts21 bis zum FO-Depot.
+Reuss und der Reuss entlang abwärts 22 bis zum FO-Depot.
 2.9 Banngebiet Göscheneralp
 Grenze: Von der Jäntelbrücke dem Weg ins Börtli entlang aufwärts bis zum
 Jänteltal, von dort dem Bach entlang aufwärts auf den Hinteren Lockstock,
@@ -877,31 +854,27 @@ Westseite abwärts bis zum Absenkstollen, von dort dem Bach entlang bis
 zur Jäntelbrücke.
 2.10 Banngebiet Leitschach-Intschialp
 Grenze: Von Torli über den Höhenweg Zuglegni aufwärts bis Twären,
-P 1878, von dort am westlichen Waldrand abwärts durch den Chängel
-(gelbe Markierung) bis Stall Staldi, weiter über den Fussweg Richtung
-Oberchäseren, von dort dem Fussweg entlang aufwärts bis zur Wichelhütte,
-von dort über den Südgrad aufwärts zum Mittelstock, P. 2584, von dort auf
-den Furtstock, P. 2413, von dort über den Südostgrat auf P. 2208, von dort
-abwärts durch die vordere Rosschelen zum Leitschach Fussweg, dem
-Fussweg entlang zum Heitersbüelstall, von dort dem Fussweg entlang
-abwärts bis zum Ursprung.22
+P 1878, von dort am westlichen Waldrand abwärts durch den Chängel (gelbe Markierung) bis Stall Staldi, weiter über den Fussweg Richtung Oberchäseren, von dort dem Fussweg entlang aufwärts bis zur Wichelhütte, von
+dort über den Südgrad aufwärts zum Mittelstock, P. 2584, von dort auf den
+Furtstock, P. 2413, von dort über den Südostgrat auf P. 2208, von dort abwärts durch die vordere Rosschelen zum Leitschach Fussweg, dem Fussweg entlang zum Heitersbüelstall, von dort dem Fussweg entlang abwärts
+bis zum Ursprung. 23
 3.
 3.1
-...23
+... 24
 
 Banngebiet für Niederwild
 Banngebiet Leitschach-Rostwald-Intschialp
 
 ___________
-21
+22
 
 Richtig: aufwärts
 Eingefügt durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-23
+24
 Aufgehoben durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-22
+23
 
 17
 
@@ -913,6 +886,7 @@ Grat entlang bis P. 3008.2, von dort dem Bächenstock entlang, über den
 Miesplanggen St. bis zum Rot Bergli, P. 2407, von dort in Richtung auf den
 Bach unter den Laucheren, dem Bach entlang abwärts zur Kantonsstrasse,
 von dort der Kantonsstrasse entlang zurück zum Ursprung.
+
 4.
 
 Banngebiet für Gämsen und Murmeltiere
@@ -924,23 +898,19 @@ bis zum Steg über den Guspisbach, dem Bach entlang aufwärts über Bi den
 Hüttlenen bis zur Einmündung des Chastelhornbaches in den Guspisbach,
 dem Chastelhornbach entlang aufwärts über den Grat, P. 2494, zum
 Chastelhorn, P. 2973.1, weiter über den Gemsstock zum Gurschenstock,
-über den Älpligrat auf P. 2585.4, der Krete zwischen dem vorderen und
-hinteren Gurschenälpetli entlang abwärts ins Vordere-Älpetlistal, dem Bach
+über den Älpligrat auf P. 2585.4, der Krete zwischen dem vorderen und hinteren Gurschenälpetli entlang abwärts ins Vordere-Älpetlistal, dem Bach
 entlang bis zur Einmündung in die Unteralpreuss, dieser entlang abwärts bis
 zur Mündung des Gurschenbaches, dem Gurschenbach entlang aufwärts
 bis zu den Alpgebäuden beim Gurschenbach, von dort dem Weg entlang
-über die Gurschenalp zum Mändli, P. 2034.1, von dort dem Fussweg
-entlang auf P. 1907, bis in den St. Annabach, dem St. Annabach entlang
-aufwärts bis zum Seitenbach aus dem Gebiet Vorder Älpetli, dem Bach
-entlang aufwärts auf das Vorder Älpetli auf Höhenkote 2180, von dort in
-nordwestlicher Richtung über P. 2037, von dort in südwestlicher Richtung
-ins Steibental, diesem entlang zum Ursprung.
+über die Gurschenalp zum Mändli, P. 2034.1, von dort dem Fussweg entlang auf P. 1907, bis in den St. Annabach, dem St. Annabach entlang aufwärts bis zum Seitenbach aus dem Gebiet Vorder Älpetli, dem Bach entlang
+aufwärts auf das Vorder Älpetli auf Höhenkote 2180, von dort in nordwestlicher Richtung über P. 2037, von dort in südwestlicher Richtung ins Steibental, diesem entlang zum Ursprung.
 
 18
 
 40.3121
 Anhang 3
 (zu Art. 16)
+
 Liste der verbotenen Seilbahnen
 Folgende Seilbahnen dürfen für die Zufahrt ins Jagdgebiet nicht benützt
 werden:
@@ -962,6 +932,7 @@ Meien-Rinistock (Einwohnergemeinde)
 
 40.3121
 Anhang 5 (zu Art. 36)
+
 Bussenliste
 Ausweispflicht
 1.
@@ -1033,6 +1004,7 @@ ohne Abschusskarte aus dem Jagdgebiet bringen lässt
 100.00
 
 50.00
+
 50.00
 
 50.00
@@ -1050,12 +1022,12 @@ Fr.
 mit Motorfahrzeugen zwischen 8.30 und 16.00 Uhr
 zu Jagdzwecken ins Jagdgebiet fährt oder von
 einem Jagdgebiet in ein anderes fährt oder sich
-fahren lässt (Art. 17 Abs. 1 KJSV und Art. 14
-Jagdbetriebsvorschriften)
+fahren lässt (Art. 17 Abs. 1 KJSV und
+Art. 14 Jagdbetriebsvorschriften)
 Fr.
 13. Wer während der Jagdzeit Strassen und Fahrwege
-mit Fahrverbot unberechtigterweise mit Motorfahrzeugen benützt (Art. 17 Abs. 2 KJSV und Art. 15
-Jagdbetriebsvorschriften)
+mit Fahrverbot unberechtigterweise mit Motorfahrzeugen benützt (Art. 17 Abs. 2 KJSV und
+Art. 15 Jagdbetriebsvorschriften)
 Fr.
 14. Wer das zur Jagd benützte Motorfahrzeug mit der
 von der Standeskanzlei abgegebenen Karte (Kleber)
@@ -1063,9 +1035,17 @@ nicht kennzeichnet (Art. 17 KJSV und Art. 13
 Jagdbetriebsvorschriften)
 Fr.
 15. Wer eine verbotene Seilbahn für die Zufahrt ins
-Jagdgebiet benützt (Art. 17 KJSV und Art. 16
-Jagdbetriebsvorschriften)
+Jagdgebiet benützt (Art. 17 KJSV und
+Art. 16 Jagdbetriebsvorschriften)
 Fr.
+
+100.00
+
+100.00
+
+100.00
+
+30.00
 
 100.00
 
@@ -1081,8 +1061,6 @@ abgibt, nicht an der Jagd persönlich beteiligt
 Jagdbetriebsvorschriften)
 Fr.
 
-50.00
-
 150.00
 
 Vorweisungspflicht
@@ -1091,21 +1069,16 @@ einem vom Amt für Forst und Jagd bezeichneten
 Wildhutorgan oder einer vom Amt für Forst und
 Jagd bezeichneten Wildkontrollstelle vorweist.
 (Art. 24 KJSV und Art. 30 Abs. 1
-Jagdbetriebsvorschriften)24
+Jagdbetriebsvorschriften) 25
 
 100.00
 
 Fr.
 
-100.00
-
-100.00
-
-30.00
-100.00
+50.00
 
 ___________
-24
+25
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
@@ -1114,9 +1087,11 @@ Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 
 40.3121
 19.
+
 20.
 
 21.
+
 22.
 
 Wer irrtümlich erlegte Tiere nicht unverzüglich
@@ -1194,14 +1169,18 @@ Fr.
 100.00
 
 100.00
+
 100.00
+
 100.00
 
 30.00
 
 40.3121
 31.
+
 32.
+
 33.
 
 Wer den Ort der Erlegung in der Abschusskarte
@@ -1218,6 +1197,7 @@ Jagdbetriebsvorschriften)
 Fr.
 
 30.00
+
 50.00
 
 30.00
@@ -1246,20 +1226,20 @@ Fr.
 30.00
 
 Wildruhezonen
-37. Wer in den vom Regierungsrat verfügten Wildruhezonen
-und während der geschützten Zeit folgende Sportaktivitäten
-betreibt (Art. 28 KJSV)
+37. Wer in den vom Regierungsrat verfügten Wildruhezonen und während der geschützten Zeit folgende
+Sportaktivitäten betreibt (Art. 28 KJSV)
 37.1 Skifahren
-Fr.
 37.2 Snowboarden
-Fr.
 37.3 Skiwandern
-Fr.
 37.4 Schneeschuhlaufen
-Fr.
 37.5 Wandern
-Fr.
 37.6 Deltasegler
+
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
 Fr.
 
 150.00
@@ -1269,20 +1249,23 @@ Fr.
 100.00
 100.00
 
-Einschiessen der Jagdwaffen25
+Einschiessen der Jagdwaffen 26
 38. Wer ausserhalb der Jagdzeiten und ausserhalb
 öffentlicher Schiessanlagen Jagdwaffen auf einem
 Schiessplatz einschiesst, der vom Amt für Forst und
-Jagd nicht bewilligt worden ist1)
 Fr.
+Jagd nicht bewilligt worden ist 27
 
 100.00
 
 100.00
 
 ___________
-25
+26
 
+Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
+(AB vom 21. Juni 2002).
+27
 Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
 
@@ -1291,6 +1274,7 @@ Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 40.3121
 Anhang 6
 (zu Art. 4)
+
 Liste Wertersatz
 Tierart
 Auerwild
