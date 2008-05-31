@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/361"
 title: "Ordonnance du 18 avril 2007 concernant l'importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA)"
 short: "OITPA"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20070701-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation et le transit de produits animaux
 par voie aérienne en provenance de pays tiers
 (OITPA)
-du 18 avril 2007 (Etat le 1er juillet 2007)
+du 18 avril 2007 (Etat le 1er juin 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -247,6 +247,10 @@ b.
 
 les certificats.
 
+5 Si les textes législatifs ou les modifications de textes législatifs visés à l’al. 4
+
+concernent des détails techniques mineurs, les références peuvent être publiées par
+l’OVF.7
 Art. 9
 
 Réimportation de lots refoulés
@@ -279,7 +283,7 @@ Les denrées alimentaires d’origine animale destinées au ravitaillement du pe
 ou des passagers à bord des avions opérant au niveau international, de même que les
 déchets alimentaires, doivent rester à bord; s’ils sont déchargés, ils doivent être
 éliminés conformément à l’art. 13 de l’ordonnance du 23 juin 2004 concernant
-l’élimination des sous-produits animaux (OESPA)7.
+l’élimination des sous-produits animaux (OESPA)8.
 Art. 11
 
 Echantillons à usage commercial et échantillons à analyser
@@ -288,6 +292,12 @@ Echantillons à usage commercial et échantillons à analyser
 
 let. b et c, moyennant le respect de certaines charges si ces produits ne remplissent
 pas les conditions fixées à l’art. 8 et seront utilisés:
+
+7
+8
+
+4
+
 a.
 
 à titre d’échantillons à usage commercial ou destinés à des expositions, ou
@@ -296,19 +306,8 @@ b.
 
 pour des études spéciales ou des analyses.
 
-2 Les denrées alimentaires visées à l’al. 1 ne doivent pas être utilisées à d’autres fins
-
-que celle fixée dans l’autorisation. Elles ne doivent pas être utilisées pour l’alimentation humaine.
-3 Après avoir consulté l’autorité cantonale compétente, l’OVF fixe les conditions de
-
-leur réexportation vers un pays tiers ou de leur élimination selon les dispositions de
-l’OESPA8. Cette règle ne s’applique pas aux quantités utilisées pour les analyses.
-7
-8
-
-4
-
-RS 916.441.22
+Introduit par le ch. II 5 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
+(RO 2008 2275).
 RS 916.441.22
 
 Importation et transit de produits animaux par voie aérienne en provenance
@@ -316,6 +315,13 @@ de pays tiers
 
 916.443.13
 
+2 Les denrées alimentaires visées à l’al. 1 ne doivent pas être utilisées à d’autres fins
+
+que celle fixée dans l’autorisation. Elles ne doivent pas être utilisées pour l’alimentation humaine.
+3 Après avoir consulté l’autorité cantonale compétente, l’OVF fixe les conditions de
+
+leur réexportation vers un pays tiers ou de leur élimination selon les dispositions de
+l’OESPA9. Cette règle ne s’applique pas aux quantités utilisées pour les analyses.
 4 L’OVF
 
 informe les autorités cantonales compétentes des autorisations qu’il a
@@ -367,7 +373,17 @@ des douanes.
 5 Si les lots poursuivent leur route dans un véhicule routier, les conditions applica-
 
 bles au transit sont les mêmes que celles qui régissent l’importation en Suisse.
+
+9
+
+RS 916.441.22
+
+5
+
+916.443.13
 Art. 15
+
+Agriculture
 
 Lots destinés à un pays tiers
 
@@ -379,13 +395,6 @@ fondent sur la législation sur les épizooties.
 
 site une autorisation du Service vétérinaire de frontière. La demande d’autorisation
 doit être présentée audit service au moins 48 heures avant la date prévue du transit.
-
-5
-
-916.443.13
-
-Agriculture
-
 3 L’autorisation est délivrée:
 
 a.
@@ -444,21 +453,20 @@ Art. 16
 francs sous douane que les lots contrôlés et libérés à l’importation par le Service
 vétérinaire de frontière. Ces lots pourront ensuite être mis en libre pratique sans
 devoir être à nouveau contrôlés par le Service vétérinaire de frontière.
-2 Les art. 12 et 13 de la directive 97/78/CE du Conseil du 18 décembre 1997 fixant
-
-les principes relatifs à l’organisation des contrôles vétérinaires pour les produits en
-provenance des pays tiers introduits dans l’Union européenne9 s’appliquent aux lots
-destinés à être entreposés dans une zone franche, un dépôt franc sous douane ou un
-entrepôt douanier situé dans un Etat membre de l’Union européenne.
-
-9
 
 6
 
-JOCE L 24 du 30.1.1998, p. 9.
-
 Importation et transit de produits animaux par voie aérienne en provenance
 de pays tiers
+
+916.443.13
+
+2 Les art. 12 et 13 de la directive 97/78/CE du Conseil du 18 décembre 1997 fixant
+
+les principes relatifs à l’organisation des contrôles vétérinaires pour les produits en
+provenance des pays tiers introduits dans l’Union européenne10 s’appliquent aux lots
+destinés à être entreposés dans une zone franche, un dépôt franc sous douane ou un
+entrepôt douanier situé dans un Etat membre de l’Union européenne.
 
 Section 5
 
@@ -468,15 +476,13 @@ Art. 17
 
 Contrôle vétérinaire de frontière
 
-916.443.13
-
 1 Les lots doivent être contrôlés au poste d’inspection frontalier par le Service vété-
 
 rinaire de frontière à l’emplacement désigné par ce service.
 2 Lorsque
 
 des produits animaux sont importés conformément à la décision
-94/360/CE de la Commission du 20 mai 199410, l’OVF peut réduire la fréquence des
+94/360/CE de la Commission du 20 mai 199411, l’OVF peut réduire la fréquence des
 contrôles d’identité et des contrôles physiques.
 
 3 S’ils remplissent les conditions d’importation ou de transit, les lots sont libérés par
@@ -513,6 +519,21 @@ s’ils doivent quitter l’aéroport et poursuivre leur route dans un véhicule
 vice vétérinaire de frontière effectue un contrôle documentaire. Il peut néanmoins
 effectuer un contrôle d’identité et un contrôle physique si ces contrôles s’avèrent
 nécessaires pour des raisons de santé animale, de sécurité alimentaire ou de protection des animaux.
+
+10
+11
+
+JOCE L 24 du 30.1.1998, p. 9.
+Décision 94/360/CE de la Commission, du 20 mai 1994, relative à la fréquence réduite
+des contrôles physiques des lots de certains produits lors de l’importation en provenance
+de pays tiers au titre de la directive 90/675/CEE, JO L 158 du 25.6.1994, p. 41.
+
+7
+
+916.443.13
+
+Agriculture
+
 3 Si le lot reste à bord de l’avion ou sur l’aéroport moins de 12 heures, le Service
 
 vétérinaire de frontière peut effectuer un contrôle documentaire, un contrôle d’identité et un contrôle physique si ces contrôles s’avèrent nécessaires pour des raisons de
@@ -523,18 +544,7 @@ lement à un poste d’inspection frontalier agréé du pays de destination.
 5 L’OVF peut convenir avec l’autorité compétente du pays de destination que le
 
 contrôle d’identité et le contrôle physique seront effectués dans d’autres cas également à un poste d’inspection frontalier agréé du pays de destination.
-10
-
-Décision 94/360/CE de la Commission, du 20 mai 1994, relative à la fréquence réduite
-des contrôles physiques des lots de certains produits lors de l’importation en provenance
-de pays tiers au titre de la directive 90/675/CEE, JO L 158 du 25.6.1994, p. 41.
-
-7
-
-916.443.13
 Art. 20
-
-Agriculture
 
 Lots destinés à un pays tiers
 
@@ -579,6 +589,8 @@ Service vétérinaire de frontière par fax au plus tard 24 heures avant l’arr
 titre d’annonce du lot.
 4 Le Service vétérinaire de frontière:
 
+8
+
 a.
 
 remplit la partie 2 et les autres parties requises du DVCE et les signe une
@@ -588,7 +600,12 @@ b.
 
 saisit les données du DVCE dans Traces, et
 
+Importation et transit de produits animaux par voie aérienne en provenance
+de pays tiers
+
 c.
+
+916.443.13
 
 rend le DVCE dûment rempli à la personne assujettie à l’obligation de déclarer pour qu’elle le remette au bureau de douane.
 
@@ -598,14 +615,6 @@ déclarer après avoir procédé à la taxation douanière.
 6 Le DVCE accompagne le lot jusqu’à l’entreprise de destination en Suisse ou dans
 
 un pays membre de l’Union européenne qui est mentionnée sur le DVCE. Il mentionne les traitements que le lot a subis, si cette information est requise.
-
-8
-
-Importation et transit de produits animaux par voie aérienne en provenance
-de pays tiers
-
-916.443.13
-
 7 Si le lot poursuit sa route à destination d’un pays tiers, le DVCE l’accompagne
 
 jusqu’à la frontière extérieure de l’Union européenne, sauf si le lot est acheminé
@@ -620,7 +629,7 @@ Contrôle du gibier
 Le gibier à poil non dépouillé et les oiseaux sauvages non plumés doivent faire
 l’objet d’un autocontrôle de la part de l’entreprise de destination conformément aux
 dispositions de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux
-et le contrôle des viandes11 ainsi que d’un contrôle vétérinaire officiel.
+et le contrôle des viandes12 ainsi que d’un contrôle vétérinaire officiel.
 Art. 23
 
 Contrôle par le bureau de douane
@@ -629,7 +638,7 @@ Contrôle par le bureau de douane
 2 Les lots non conformes aux dispositions de l’annexe sont confisqués par le bureau
 
 de douane et éliminés par le Service vétérinaire de frontière selon les dispositions de
-l’OESPA12.
+l’OESPA13.
 Art. 24
 
 Produits animaux sous la garde du bureau de douane
@@ -656,17 +665,9 @@ pagner chaque partie du lot. La personne assujettie à l’obligation de déclar
 demander cette copie au Service vétérinaire de frontière, qui la lui remet moyennant
 le paiement d’un émolument. Cette copie doit être complétée par des informations
 relatives à la quantité ou au poids révisés.
-Art. 25
 
-Contrôle du transport et du respect des charges
-
-1 Le Service vétérinaire de frontière surveille le transport des lots visés aux art. 7, 18
-
-et 19 et le respect des charges au lieu de destination.
-2 Le transport des lots est effectué sous surveillance douanière.
-
-11
 12
+13
 
 RS 817.190
 RS 916.441.22
@@ -674,9 +675,16 @@ RS 916.441.22
 9
 
 916.443.13
+Art. 25
 
 Agriculture
 
+Contrôle du transport et du respect des charges
+
+1 Le Service vétérinaire de frontière surveille le transport des lots visés aux art. 7, 18
+
+et 19 et le respect des charges au lieu de destination.
+2 Le transport des lots est effectué sous surveillance douanière.
 3 Le Service vétérinaire de frontière informe par Traces l’autorité de contrôle compétente:
 
 a.
@@ -717,7 +725,7 @@ Contrôle du transport des lots destinés à des pays tiers
 1 Le Service vétérinaire de frontière surveille le transport des lots visés à l’art. 20.
 2 Le transport des lots doit être effectué selon la procédure T1 visée à l’art. 2, ch. 2,
 
-de la Convention du 20 mai 1987 relative à un régime de transit commun13, pour
+de la Convention du 20 mai 1987 relative à un régime de transit commun14, pour
 autant que les lots ne soient pas transportés par voie aérienne.
 3 Le Service vétérinaire de frontière informe par Traces le poste d’inspection fronta-
 
@@ -729,9 +737,7 @@ lot a quitté l’Union européenne.
 pas quitté le territoire suisse ou l’Union européenne dans les délais prescrits, il en
 informe l’Administration des douanes. Celle-ci mène une enquête. Si l’exportation
 du lot de Suisse ou de l’Union européenne ne peut pas être prouvée, l’OVF en
-informe les Etats membres de l’Union européenne par lesquels le lot aurait dû transiter.
-
-13
+14
 
 10
 
@@ -742,6 +748,7 @@ de pays tiers
 
 916.443.13
 
+informe les Etats membres de l’Union européenne par lesquels le lot aurait dû transiter.
 5 Lorsque les autorités de contrôle reçoivent une notification en provenance d’un
 
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné à la
@@ -895,14 +902,14 @@ Disposition transitoire
 Les produits animaux se trouvant dans des entrepôts douaniers ouverts ou des dépôts
 francs sous douane et ne remplissant pas les conditions d’importation doivent être
 sortis de l’entrepôt ou du dépôt, exportés vers un pays tiers ou éliminés selon les
-dispositions de l’OESPA14 d’ici au 31 décembre 2007.
+dispositions de l’OESPA15 d’ici au 31 décembre 2007.
 Art. 34
 
 Entré en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-14
+15
 
 RS 916.441.22
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/361"
 title: "Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV)"
 short: "EDTpV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20070701-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/361/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-361-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Drittstaaten im Luftverkehr
 916.443.13
 
 (EDTpV)
-vom 18. April 2007 (Stand am 1. Juli 2007)
+vom 18. April 2007 (Stand am 1. Juni 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -229,9 +229,14 @@ http://www.bvet.admin.ch/ein_ausfuhr/?lang=de
 3
 
 916.443.13
-Art. 9
 
 Landwirtschaft
+
+5 Betreffen die Erlasse oder die Änderungen von Erlassen nach Absatz 4 technische
+
+Einzelheiten von untergeordneter Bedeutung, so können die Fundstellen vom BVET
+veröffentlicht werden.7
+Art. 9
 
 Wiedereinfuhr zurückgewiesener Sendungen
 
@@ -258,7 +263,7 @@ Lebensmittel von Bordbuffets
 
 Lebensmittel tierischer Herkunft, die zur Verpflegung des Personals oder der Reisenden in Luftfahrzeugen im grenzüberschreitenden Verkehr bestimmt sind, sowie
 Lebensmittelabfälle müssen mit dem gleichen Luftfahrzeug weiterbefördert oder
-nach Artikel 13 der Verordnung vom 23. Juni 20047 über die Entsorgung von tierischen Nebenprodukten (VTNP) entsorgt werden.
+nach Artikel 13 der Verordnung vom 23. Juni 20048 über die Entsorgung von tierischen Nebenprodukten (VTNP) entsorgt werden.
 Art. 11
 
 Mustersendungen, Proben für Untersuchungen
@@ -280,6 +285,20 @@ für besondere Studien oder für Analysen vorgesehen sind.
 
 der Bewilligung festgelegten zugeführt werden. Ihre Verwendung zur menschlichen
 Ernährung ist verboten.
+
+7
+8
+
+4
+
+Eingefügt durch Ziff. II 5 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+SR 916.441.22
+
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+
+916.443.13
+
 3 Das BVET legt nach Rücksprache mit der zuständigen kantonalen Behörde die
 
 Bedingungen für die Wiederausfuhr nach einem Drittstaat oder für die Entsorgung
@@ -288,18 +307,7 @@ Analyse verwendeten Mengen.
 4 Das BVET informiert die zuständigen kantonalen Behörden über erteilte Bewil-
 
 ligungen. Die kantonalen Behörden überwachen die Einhaltung der Auflagen.
-
-7
-
-4
-
-SR 916.441.22
-
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
-
 Art. 12
-
-916.443.13
 
 Einfuhr im Reiseverkehr
 
@@ -351,17 +359,16 @@ Sendungen nach einem Drittstaat
 1 Für Sendungen aus Drittstaaten, deren Bestimmungsort in einem Drittstaat liegt,
 
 gelten die Artikel 8 Absätze 1, 3 und 4 sowie 11–13, soweit sie tierseuchenpolizeilich begründet sind.
-2 Die Durchfuhr einer Sendung aus einem Drittstaat nach einem anderen Drittstaat
-
-bedarf einer Bewilligung des grenztierärztlichen Dienstes. Gesuche sind 48 Stunden
-vorher an diesen Dienst zu richten.
-
 5
 
 916.443.13
 
 Landwirtschaft
 
+2 Die Durchfuhr einer Sendung aus einem Drittstaat nach einem anderen Drittstaat
+
+bedarf einer Bewilligung des grenztierärztlichen Dienstes. Gesuche sind 48 Stunden
+vorher an diesen Dienst zu richten.
 3 Die Bewilligung wird erteilt, wenn:
 
 a.
@@ -418,11 +425,11 @@ Dienst in den zollrechtlich freien Verkehr übergeführt werden.
 2 Für Sendungen, die zur Einlagerung in eine Freizone, ein Freilager oder ein Zoll-
 
 lager in einem Mitgliedstaat der Europäischen Union bestimmt sind, gelten die
-Artikel 12 und 13 der Richtlinie des Rates 97/78/EG vom 18. Dezember 19978 zur
+Artikel 12 und 13 der Richtlinie des Rates 97/78/EG vom 18. Dezember 19979 zur
 Festlegung von Grundregeln für die Veterinärkontrollen von aus Drittländern in die
 Gemeinschaft eingeführten Erzeugnissen.
 
-8
+9
 
 6
 
@@ -444,7 +451,7 @@ Grenzkontrollstelle an dem vom grenztierärztlichen Dienst bezeichneten Ort kont
 
 2 Das BVET kann für die Einfuhr von Tierprodukten in Übereinstimmung mit der
 
-Entscheidung 94/360/EG der Kommission vom 20. Mai 19949 die Häufigkeit der
+Entscheidung 94/360/EG der Kommission vom 20. Mai 199410 die Häufigkeit der
 Identitätskontrollen und der physischen Kontrollen reduzieren.
 3 Sendungen, die den Einfuhr- oder Durchfuhrbestimmungen entsprechen, werden
 
@@ -490,12 +497,8 @@ Dokumenten- und Identitätskontrolle oder eine physische Kontrolle durchführen.
 
 abschliessend bei einer zugelassenen Grenzkontrollstelle im Bestimmungsland
 durchgeführt.
-5 Das BVET kann mit der zuständigen Behörde des Bestimmungslandes vereinba-
 
-ren, dass auch in anderen Fällen die Identitätskontrolle und die physische Kontrolle
-bei einer zugelassenen Grenzkontrollstelle des Bestimmungslandes durchgeführt
-wird.
-9
+10
 
 Entscheidung der Kommission 94/360/EG vom 20. Mai 1994 betreffend die Verringerung
 der Kontrollhäufigkeit bei bestimmten Erzeugnissendungen aus Drittländern gemäss der
@@ -504,9 +507,15 @@ Richtlinie 90/675/EWG des Rates, ABl. L 158 vom 25.6.1994, S. 41.
 7
 
 916.443.13
-Art. 20
 
 Landwirtschaft
+
+5 Das BVET kann mit der zuständigen Behörde des Bestimmungslandes vereinba-
+
+ren, dass auch in anderen Fällen die Identitätskontrolle und die physische Kontrolle
+bei einer zugelassenen Grenzkontrollstelle des Bestimmungslandes durchgeführt
+wird.
+Art. 20
 
 Sendungen nach Drittstaaten
 
@@ -569,17 +578,16 @@ zur Weiterleitung an die Zollstelle.
 5 Die Zollstelle gibt das GVDE der anmeldepflichtigen Person nach der Zollveran-
 
 lagung zurück.
-6 Das GVDE begleitet die Sendung bis zum Bestimmungsbetrieb in der Schweiz
-
-oder in einem Mitgliedstaat der Europäischen Union, der auf dem GVDE angegeben
-ist. Es enthält wenn nötig einen Hinweis über vorgeschriebene Behandlungen.
-
 8
 
 Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
 916.443.13
 
+6 Das GVDE begleitet die Sendung bis zum Bestimmungsbetrieb in der Schweiz
+
+oder in einem Mitgliedstaat der Europäischen Union, der auf dem GVDE angegeben
+ist. Es enthält wenn nötig einen Hinweis über vorgeschriebene Behandlungen.
 7 Bei der Durchfuhr nach einem Drittstaat begleitet das GVDE die Sendung bis zur
 
 Aussengrenze der Europäischen Union, soweit die Sendung nicht von der Schweiz
@@ -591,7 +599,7 @@ Art. 22
 
 Kontrolle von Wild
 
-Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200510
+Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200511
 über das Schlachten und die Fleischkontrolle im Rahmen der Selbstkontrolle und
 amtlich überwacht werden.
 Art. 23
@@ -603,7 +611,7 @@ Kontrollen durch die Zollstelle
 stelle durchgeführt.
 2 Sendungen, die den Bestimmungen des Anhangs nicht entsprechen, werden von
 
-der Zollstelle eingezogen und nach den Bestimmungen der VTNP11 durch den
+der Zollstelle eingezogen und nach den Bestimmungen der VTNP12 durch den
 grenztierärztlichen Dienst entsorgt.
 Art. 24
 
@@ -637,10 +645,8 @@ Kontrolle des Transports und von Auflagen
 1 Der grenztierärztliche Dienst überwacht den Transport der Sendungen nach den
 
 Artikeln 7, 18 und 19 sowie die Erfüllung von Auflagen am Bestimmungsort.
-2 Der Transport der Sendungen erfolgt unter Zollaufsicht.
-
-10
 11
+12
 
 SR 817.190
 SR 916.441.22
@@ -651,6 +657,7 @@ SR 916.441.22
 
 Landwirtschaft
 
+2 Der Transport der Sendungen erfolgt unter Zollaufsicht.
 3 Der
 
 grenztierärztliche Dienst informiert über Traces die zuständige Kontrollbehörde:
@@ -696,7 +703,7 @@ Kontrolle des Transports von Sendungen nach Drittstaaten
 kel 20.
 2 Der Transport der Sendungen untersteht dem T1-Verfahren nach Artikel 2 Ziffer 2
 
-des Übereinkommens vom 20. Mai 198712 über ein gemeinsames Versandverfahren,
+des Übereinkommens vom 20. Mai 198713 über ein gemeinsames Versandverfahren,
 soweit sie nicht im Luftverkehr weiter befördert werden.
 3 Der grenztierärztliche Dienst informiert über Traces die Grenzkontrollstelle, bei
 welcher eine Sendung die Schweiz oder die Europäische Union nach einem Drittstaat verlassen wird. Die Grenzkontrollstelle informiert den schweizerischen grenztierärztlichen Dienst, wenn die Sendung die Europäische Union verlassen hat.
@@ -705,9 +712,8 @@ welcher eine Sendung die Schweiz oder die Europäische Union nach einem Drittsta
 der grenztierärztliche Dienst Anhaltspunkte dafür, dass eine Sendung das
 Gebiet der Schweiz oder der Europäischen Union nicht innerhalb der vorgeschriebenen Fristen verlassen hat, so informiert er die Zollverwaltung. Diese führt weitere
 Abklärungen durch. Kann die Ausfuhr aus der Schweiz oder das Verlassen der
-Europäischen Union nicht belegt werden, so informiert das BVET die Mitgliedstaaten der Europäischen Union, durch die der Transport führen sollte.
 
-12
+13
 
 10
 
@@ -717,6 +723,7 @@ Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 
 916.443.13
 
+Europäischen Union nicht belegt werden, so informiert das BVET die Mitgliedstaaten der Europäischen Union, durch die der Transport führen sollte.
 5 Trifft bei den Kontrollbehörden eine Meldung einer Grenzkontrollstelle der Euro-
 
 päischen Union über eine für die Schweiz bestimmte Sendung ein, so bestätigen ihr
@@ -784,7 +791,13 @@ sofern es nicht das Herkunftsland ist.
 
 sind, der zuständigen kantonalen Behörde oder der Behörde des Bestimmungslandes
 Meldung erstatten und die Beschlagnahme verlangen.
+
+11
+
+916.443.13
 Art. 29
+
+Landwirtschaft
 
 Rückweisung
 
@@ -792,12 +805,7 @@ Der grenztierärztliche Dienst verfügt die Rückweisung der Tierprodukte innerh
 einer von ihm festzulegenden Frist, längstens aber innerhalb von 60 Tagen, sofern
 keine Gründe der Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung dagegen
 sprechen.
-11
-
-916.443.13
 Art. 30
-
-Landwirtschaft
 
 Behandlung
 
@@ -849,6 +857,12 @@ Kosten
 Die Kosten für die Massnahmen nach den Artikeln 28–31 gehen zu Lasten der
 anmeldepflichtigen Person.
 
+12
+
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+
+916.443.13
+
 6. Abschnitt: Schlussbestimmungen
 Art. 33
 
@@ -856,22 +870,22 @@ Art. 33
 
 Tierprodukte in offenen Zolllagern und Zollfreilagern, die den Einfuhrbedingungen
 nicht entsprechen, müssen bis zum 31. Dezember 2007 ausgelagert, nach einem
-Drittstaat ausgeführt oder nach den Bestimmungen der VTNP13 entsorgt werden.
+Drittstaat ausgeführt oder nach den Bestimmungen der VTNP14 entsorgt werden.
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-13
-
-12
+14
 
 SR 916.441.22
 
+13
+
 916.443.13
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Landwirtschaft
 
 Anhang
 (Art. 12 Abs. 1)
@@ -942,12 +956,6 @@ ohne GTK*
 
 *
 
-GTK = Kontrolle durch den grenztierärztlichen Dienst
-
-13
-
-916.443.13
-
 14
 
-Landwirtschaft
+GTK = Kontrolle durch den grenztierärztlichen Dienst
