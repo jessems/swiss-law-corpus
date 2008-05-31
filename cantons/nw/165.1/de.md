@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/67880/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/67881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -607,6 +607,12 @@ in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse 
 in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder
 verschwägert ist sowie in Sachen der Ehegatten und der Ehegatten von Geschwistern;
 
+2a. 14
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft;
+2b. 14
+in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+Partnerschaft von Geschwistern;
 3.
 
 in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
@@ -617,12 +623,11 @@ Beirat oder Beistand sie sind;
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der sie als Organ angehören, und in
 Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
 
-5.
-
-in Sachen, in denen sie mit der Anwältin beziehungsweise dem Anwalt oder der bevollmächtigten Person einer
-Partei in einem Verwandtschaftsverhältnis gemäss Ziffer 2 stehen;
-
+5. 14
 6.
+
+in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer
+Partei in einem Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
 
 in Sachen, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit den
 Ausstand verlangen.
@@ -638,6 +643,7 @@ Art. 54
 Beendigungsarten
 
 Das Arbeitsverhältnis endet durch:
+
 1.
 
 Kündigung;
@@ -848,8 +854,8 @@ Folge der ordnungsgemässen Durchsetzung gesetzlicher oder behördlicher Erlasse
 
 wegen einer Eigenschaft ausgesprochen wird, die der Mitarbeiterin beziehungsweise dem Mitarbeiter kraft der
 eigenen Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem
-
 Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb;
+
 3.
 
 ausschliesslich ausgesprochen wird, um die Entstehung von Ansprüchen der Mitarbeiterin beziehungsweise des
@@ -929,6 +935,7 @@ ausbezahlt, wobei das durchschnittliche Arbeitspensum der letzten fünf Jahre ma
 3 Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen
 Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten Leistungen von Pensionskasse,
 AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
+
 4 Bei einer vorzeitigen Pensionierung im gegenseitigen Einvernehmen kann der Regierungsrat zusätzlich eine
 Abgeltung vereinbaren.
 
@@ -1023,11 +1030,10 @@ VIII.
 Art. 80
 
 Anpassung bisherigen Rechts
-1. Landratsgesetz
 
+1. Landratsgesetz
 Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 5
 wird wie folgt geändert: ...
-
 Art. 81
 
 2. Behördengesetz
@@ -1122,7 +1128,11 @@ die Benützung von Parkplätzen durch Mitarbeiterinnen und Mitarbeiter;
 
 Detailbestimmungen betreffend das interne Verfahren gemäss Art. 18;
 
-17. die Bewilligung der Mitgliedschaft in Behörden.
+16a. 15 Detailbestimmungen betreffend den Datenschutz;
+17.
+
+die Bewilligung der Mitgliedschaft in Behörden.
+
 Art. 85
 
 Gesamtarbeitsverträge
@@ -1130,6 +1140,7 @@ Gesamtarbeitsverträge
 1 Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den Personalverbänden Gesamtarbeitsverträge für das
 gesamte Personal oder einzelne Personalkategorien abschliessen.
 2 Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
+
 3 Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der Rechtspflege werden vom Regierungsrat zusammen
 mit dem Obergericht abgeschlossen.
 4 Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist
@@ -1148,9 +1159,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 2 Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April
+
 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz) 8 und die Vollziehungsverordnung
 vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung) 9 .
-
 Endnoten
 1
 
@@ -1203,3 +1214,11 @@ NG 762.1
 13
 
 Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1815, A 2006, 249; in Kraft seit 1. März 2006
+
+14
+
+Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+15
+
+Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
