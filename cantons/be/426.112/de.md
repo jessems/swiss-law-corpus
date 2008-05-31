@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/117342/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/117345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
 format: "pdf"
 ---
@@ -31,12 +31,16 @@ Bewirtschaftungsauflagen
 1 Unter Vertrag genommene Trockenstandorte und Feuchtgebiete dürfen
 
 a
-b
-c
 
 nicht mit Pflanzenbehandlungsmitteln behandelt werden,
+
+b
+
 nicht gedüngt werden, mit Ausnahme einer mässigen Mistgabe auf Sumpfdotterblumenwiesen
 und -weiden,
+
+c
+
 nur mit Tieren der Rindergattung sowie mit Ziegen und Pferden beweidet werden, wobei die
 Beweidung während der Vegetationsruhe untersagt ist.
 
@@ -62,14 +66,14 @@ Feuchtgebiete abgegolten.
 Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft
 (Direktzahlungsverordnung, DZV [SR 910.13] ) ausgerichtet. Gemäss DZV nicht beitragsberechtigte
 Bewirtschaftende erhalten einen besonderen Grundbeitrag.
-3 In den Beiträgen nach den Artikeln 8 ff. enthalten ist der Betrag der vom Bund ausgerichteten
+3 In den Beiträgen nach den Artikeln 8 ff. enthalten sind der Betrag der vom Bund ausgerichteten
 
-Finanzhilfen zur Unterstützung der besonderen biologischen Qualität und der Vernetzung sowie für den
-Schutz der einheimischen Tier- und Pflanzenwelt gemäss der eidgenössischen Verordnung vom 4. April
-2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen
-in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV) [SR 910.14] und dem Bundesgesetz vom 1. Juli
-1966 über den Natur- und Heimatschutz [SR 451] (NHG). [Fassung vom 3. 9. 2003]
+Finanzhilfen zur Unterstützung der besonderen biologischen Qualität nach der eidgenössischen
+Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von
+ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung; ÖQV [SR 910.14]) sowie
+der Betrag für den Schutz der einheimischen Tier- und Pflanzenwelt nach dem Bundesgesetz vom 1. Juli
 
+1966 über den Natur- und Heimatschutz (NHG [SR 451]). [Fassung vom 12. 3. 2008]
 Art. 5
 3. Einmalige Beiträge
 Massnahmen zur Verminderung einer übermässigen Verbuschung können durch einmalige, höchstens
@@ -83,20 +87,30 @@ Inventar der Trockenstandorte
 
 Pflanzengesellschaften aufgenommen
 a
-b
-c
-d
-e
-f
-:
 
 Trespen-Halbtrockenrasen (Mesobromion),
+
+b
+
 Trespen-Trockenrasen (Xerobromion),
+
+c
+
 bewirtschaftete Blaugrasrasen (Seslerion),
+
+d
+
 Rostseggenrasen (Caricion ferrugineae),
+
+e
+
 artenreicher Borstgrasrasen (Nardion),
+
+f
+
 artenreicher Straussgras-Rotschwingelrasen (Agrostio-Festucetum).
 
+:
 2 Gemähte Flächen und Weideland von unter 10 Aren sowie Sömmerungsweiden mit einer Fläche von
 
 unter 100 Aren werden nicht inventarisiert.
@@ -109,21 +123,35 @@ Inventar der Feuchtgebiete
 
 aufgenommen:
 a
-b
-c
-d
-e
-f
-g
-h
 
 Schilfröhricht (Phragmition),
+
+b
+
 Landröhricht (Pseudophragmition),
+
+c
+
 Grosseggenried (Magnocaricion),
+
+d
+
 Braunseggenried (Caricion fuscae),
+
+e
+
 Davallseggenried (Caricion davallianae),
+
+f
+
 Sumpfdotterblumenwiese und -weide (Calthion),
+
+g
+
 Spierstaudenried (Filipendulion),
+
+h
+
 Pfeifengraswiese (Molinion coeruleae).
 
 2 Gemähte Flächen unter 10 Aren und Weideland mit einer Fläche unter 20 Aren werden nicht
@@ -138,13 +166,19 @@ Grundbeitrag und den Zuschlägen.
 2 Zuschläge für Trockenstandorte werden ausgerichtet für
 
 a
-b
-c
-d
 
 Strukturvielfalt (bei Weiden mit Ausnahme solcher im Sömmerungsgebiet),
+
+b
+
 besondere Artenvielfalt (bei Wiesen und Weiden),
+
+c
+
 Mahdhindernisse (bei Wiesen),
+
+d
+
 erschwerten Heutransport (bei Wiesen).
 
 3 Zuschläge für Feuchtgebiete werden ausgerichtet für
@@ -154,9 +188,11 @@ a
 besondere Artenvielfalt (bei Mähflächen und Weiden),
 
 b
-c
 
 Bewirtschaftungserschwernisse (bei Mähflächen),
+
+c
+
 Pflegeschnitt mit Abtransport des Schnittgutes (bei Weiden).
 
 Art. 9
@@ -166,72 +202,89 @@ Grundbeitrag
 Fr.
 a
 
-für gemähte Flächen (ohne 1000.Sumpfdotterblumenwiesen)
+für gemähte Flächen (ohne
+Sumpfdotterblumenwiesen)
+
+1000.-
 
 b
 
 für Weideland (ohne
-400.Sumpfdotterblumenweiden)
+Sumpfdotterblumenweiden)
+
+400.-
 
 c
 
-für
-700.Sumpfdotterblumenwiesen
+für Sumpfdotterblumenwiesen
+
+700.-
 
 d
 
-für
-200.Sumpfdotterblumenweiden
+für Sumpfdotterblumenweiden
+
+200.-
 
 2 Für Personen, welche nach der DZV nicht beitragsberechtigt sind, beträgt der Grundbeitrag pro Hektare
 
 Fr.
 a
 
-für gemähte Flächen (ohne 1200.Sumpfdotterblumenwiesen)
+für gemähte Flächen (ohne
+Sumpfdotterblumenwiesen)
+
+1200.-
 
 b
 
 für Weideland (ohne
-400.Sumpfdotterblumenweiden)
+Sumpfdotterblumenweiden)
+
+400.-
 
 c
 
-für
-900.Sumpfdotterblumenwiesen
+für Sumpfdotterblumenwiesen
+
+900.-
 
 d
 
-für
-200.Sumpfdotterblumenweiden
+für Sumpfdotterblumenweiden
 
-3 Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der Grundbeitrag
+200.-
 
-um 150 Franken pro Hektare herabgesetzt. Als mittlerer Entwässerungseingriff gilt der Unterhalt von
-bestehenden, maximal 30 Zentimeter tiefen und 40 Zentimeter breiten Abzugsgräben, die ausschliesslich dem
-Abführen von Oberflächenwasser dienen.
+3 Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der
+
+Grundbeitrag um 150 Franken pro Hektare herabgesetzt. Als mittlerer Entwässerungseingriff gilt der
+Unterhalt von bestehenden, maximal 30 Zentimeter tiefen und 40 Zentimeter breiten Abzugsgräben, die
+ausschliesslich dem Abführen von Oberflächenwasser dienen.
 4 Bei Feuchtgebieten mit grossen Entwässerungseingriffen werden weder Grundbeitrag noch Zuschläge
 
 ausgerichtet.
 Art. 10
 Zuschlag für Strukturvielfalt
 1 Der Zuschlag für Strukturvielfalt beträgt 200 Franken pro Hektare Weideland.
-2 Als Weideland mit Strukturvielfalt gelten Flächen, die zu 3 bis 20 Prozent mit kleinen Bäumen, Sträuchern,
+2 Als Weideland mit Strukturvielfalt gelten Flächen, die zu 3 bis 20 Prozent mit kleinen Bäumen,
 
-Totholz, Lesesteinhaufen oder weiteren wertvollen Strukturelementen bedeckt sind.
+Sträuchern, Totholz, Lesesteinhaufen oder weiteren wertvollen Strukturelementen bedeckt sind.
 Art. 11
 Zuschlag für besondere Artenvielfalt
-Für Trockenstandorte und Feuchtgebiete mit besonderer Artenvielfalt kann zur Erhaltung und Förderung von
-seltenen oder gefährdeten Arten ein Zuschlag von maximal 300 Franken pro Hektare ausbezahlt werden.
+Für Trockenstandorte und Feuchtgebiete mit besonderer Artenvielfalt kann zur Erhaltung und Förderung
+von seltenen oder gefährdeten Arten ein Zuschlag von maximal 300 Franken pro Hektare ausbezahlt
+werden.
 Art. 12
 Zuschlag für Mahdhindernisse
 1 Der Zuschlag für Mahdhindernisse beträgt
 
 a
-b
 
 200 Franken pro Hektare Wiesland und Wildheufläche bei 5 bis 100 Hindernissen pro Hektare
 (mittlere Erschwernis),
+
+b
+
 400 Franken pro Hektare Wiesland und Wildheufläche bei über 100 Hindernissen pro Hektare
 (grosse Erschwernis).
 
@@ -239,12 +292,12 @@ b
 
 Art. 13
 Zuschlag für erschwerten Heutransport
-1 Der Zuschlag für Heutransport von Hand über eine Distanz von mindestens 30 Metern beträgt 300 Franken
+1 Der Zuschlag für Heutransport von Hand über eine Distanz von mindestens 30 Metern beträgt 300
 
-pro Hektare Wiesland oder Wildheufläche.
-2 Ist der Heutransport besonders aufwändig (insbesondere Transport mit dem Heuseil), beträgt der Zuschlag
+Franken pro Hektare Wiesland oder Wildheufläche.
+2 Ist der Heutransport besonders aufwändig (insbesondere Transport mit dem Heuseil), beträgt der
 
-600 Franken pro Hektare.
+Zuschlag 600 Franken pro Hektare.
 Art. 14
 Zuschlag für Bewirtschaftungserschwernisse
 1 Der Zuschlag für Bewirtschaftungserschwernisse beträgt 600 Franken pro Hektare gemähte Fläche.
@@ -253,16 +306,16 @@ Zuschlag für Bewirtschaftungserschwernisse
 Schnittgutes, Abtransport des Schnittgutes) von Hand erfolgt.
 Art. 15
 Zuschlag für Pflegeschnitt mit Abtransport des Schnittgutes
-1 Der Zuschlag für die Vornahme des Pflegeschnittes einschliesslich Abtransport des Schnittgutes beträgt 500
+1 Der Zuschlag für die Vornahme des Pflegeschnittes einschliesslich Abtransport des Schnittgutes beträgt
 
-Franken pro Hektare Weideland.
+500 Franken pro Hektare Weideland.
 2 Der Zuschlag wird höchstens für 75 Prozent der beitragsberechtigten Weidefläche ausbezahlt.
 
 Art. 16
 Abzug für Fremdvegetation
 Ist in einem Trockenstandort oder einem Feuchtgebiet Vegetation vorhanden, welche nicht den
-Pflanzengesellschaften nach den Artikeln 6 und 7 zugeordnet werden kann, so wird die beitragsberechtigte
-Fläche entsprechend herabgesetzt.
+Pflanzengesellschaften nach den Artikeln 6 und 7 zugeordnet werden kann, so wird die
+beitragsberechtigte Fläche entsprechend herabgesetzt.
 Art. 17
 Vollzug
 1 Das NSI erstellt die kantonalen Inventare der Trockenstandorte und Feuchtgebiete.
@@ -270,22 +323,22 @@ Vollzug
 3 Es kann die Beiträge kürzen, verweigern oder zurückfordern, wenn die Bewirtschaftungsauflagen nicht
 
 eingehalten werden.
-4 Das NSI kann Aufgaben, insbesondere im Bereich der Kontrolle, mittels Leistungsvereinbarung an geeignete
+4 Das NSI kann Aufgaben, insbesondere im Bereich der Kontrolle, mittels Leistungsvereinbarung an
 
-Fachpersonen und -organisationen übertragen.
+geeignete Fachpersonen und -organisationen übertragen.
 4. Übergangs- und Schlussbestimmungen
 Art. 18
 Beitragsjahr 2001
 1 Bewirtschafterinnen und Bewirtschafter, die bereits vor Inkrafttreten dieser Verordnung einen
 
-Bewirtschaftungsvertrag abgeschlossen haben, erhalten im Beitragsjahr 2001 die neuen Beiträge, sofern diese
-höher sind als die bisherigen.
-
+Bewirtschaftungsvertrag abgeschlossen haben, erhalten im Beitragsjahr 2001 die neuen Beiträge, sofern
+diese höher sind als die bisherigen.
 2 Ab dem Beitragsjahr 2002 werden nur noch die neuen Beiträge ausgerichtet.
 
 Art. 19
 Aufhebung eines Erlasses
 Die Verordnung vom 17. Mai 1989 über Beiträge an Trockenstandorte und Feuchtgebiete (VTF) wird
+
 aufgehoben.
 Art. 20
 Inkrafttreten
@@ -295,7 +348,11 @@ Im Namen des Regierungsrats
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
-12. 9. 2001 V BAG 01–68, in Kraft am 1. 5. 2001
-Änderung
-3. 9. 2003 V über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft, BAG 03–84 (II.), in Kraft am
-1. 10. 2003
+12.9.2001 V
+BAG 01–68, in Kraft am 1. 5. 2001
+Änderungen
+3.9.2003 V
+über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft, BAG 03–84 (II.), in Kraft am 1. 10.
+2003
+12.3.2008 V
+über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft, BAG 08–39 (II.), in Kraft am 1. 6. 2008
