@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "de"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/100388/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/100397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -14,52 +14,72 @@ format: "pdf"
 
 Direktionsverordnung über die Jagd (JaDV)
 Die Volkswirtschaftsdirektion des Kantons Bern,
-gestützt auf Artikel 36 der Jagdverordnung vom 26. Februar 2003 (JaV) [BSG 922.111] ,
+gestützt auf Artikel 36 der Jagdverordnung vom 26. Februar 2003 (JaV) [BSG 922.111],
 beschliesst:
 1. Kategorien von jagdbaren Tierarten
 Art. 1
 1 Der Abschuss von Gämsen mit dem Patent A kann für folgende Kategorien bewilligt werden:
 
 a
-b
-c
 
 Gämsbock älter als 2 Jahre (Kategorie A1),
+
+b
+
 Gämsgeiss älter als 2 Jahre (Kategorie A2),
+
+c
+
 Gämsjährling (Kategorie A3).
 
 2 Der Abschuss von Rehen mit dem Patent B kann für folgende Kategorien bewilligt werden:
 
 a
-b
-c
 
 Rehbock (Kategorie B1),
+
+b
+
 Rehgeiss (Kategorie B2),
+
+c
+
 Rehkitz (Kategorie B3).
 
 3 Der Abschuss von Rothirschen mit dem Patent C kann für folgende Kategorien bewilligt werden:
 
 a
-b
-c
-d
-e
 
 Kronenhirsch mit beidseitiger Krone (Kategorie C1),
+
+b
+
 Spiesser (Kategorie C2),
+
+c
+
 übrige Stiere (Kategorie C3),
+
+d
+
 Hirschkuh (Kategorie C4),
+
+e
+
 Hirschkalb (Kategorie C5).
 
 4 Der Abschuss von Wildschweinen mit dem Patent D kann für folgende Kategorien bewilligt werden:
 
 a
-b
-c
 
 Keiler schwerer als 40 Kilogramm (Kategorie D1),
+
+b
+
 Bache schwerer als 40 Kilogramm (Kategorie D2),
+
+c
+
 Wildschweine bis 40 Kilogramm (Kategorie D3).
 
 5 Die Volkswirtschaftsdirektion kann mit der Festlegung der jährlichen Jagdkontingente weitere Auflagen
@@ -81,24 +101,28 @@ angegebene Ort.
 5 Nach Behandlung aller Patentanträge noch vorhandene, nicht ausgegebene Zusatzpatente können bis
 
 spätestens zehn Tage vor Jagdende beim Jagdinspektorat nachbestellt werden.
+
 Art. 3
 Ausgabe von Zusatzpatenten
 1 Die Zusatzpatente werden für bestimmte Wildräume und Wildtierkategorien ausgegeben.
-
 2 Übersteigt die voraussichtliche Nachfrage nach Zusatzpatenten das Angebot, kann das Jagdinspektorat
 
 die Vergabe nach folgenden Kriterien vornehmen:
 a
-b
-c
 
 pro Patent A oder B vorerst nur ein Zusatzpatent,
+
+b
+
 Reihenfolge der Bestellungen,
+
+c
+
 besondere, in der jährlichen Jagdplanung festgelegte Kriterien.
 
-3 Um die Nachfrage nach Zusatzpatenten in bestimmten Wildräumen ohne Einschränkungen im Sinne von
+3 Um die Nachfrage nach Zusatzpatenten in bestimmten Wildräumen ohne Einschränkungen im Sinne
 
-Absatz 2 befriedigen zu können, darf die festgelegte Anzahl Zusatzpatente um bis zu 30 Prozent
+von Absatz 2 befriedigen zu können, darf die festgelegte Anzahl Zusatzpatente um bis zu 30 Prozent
 überschritten werden.
 Art. 4
 Gästekarten
@@ -125,9 +149,9 @@ gemeldet worden sind.
 3 Während der Vollmondperiode darf höchstens einer der Ansitzorte gewechselt werden, sofern der
 
 Wechsel spätestens bis 18 Uhr des Vorabends gemeldet worden ist.
-4 Auf dem Nachtansitz ist die Schussabgabe bei genügender Sicht von 21 Uhr bis 5 Uhr gestattet. Dies gilt
+4 Auf dem Nachtansitz ist die Schussabgabe bei genügender Sicht von 21 Uhr bis 5 Uhr gestattet. Dies
 
-auch an den Schontagen im November.
+gilt auch an den Schontagen im November.
 3.2 Einsatz von Jagdhunden
 Art. 6
 Jagdhunde
@@ -135,27 +159,41 @@ Jagdhunde
 
 (FCI) in folgende Gruppen eingeteilten Hunderassen:
 a
-b
-c
-d
-e
 
 Terrier (Gruppe 3),
+
+b
+
 Dachshunde (Gruppe 4),
+
+c
+
 Lauf- und Schweisshunde (Gruppe 6),
+
+d
+
 Vorstehhunde (Gruppe 7),
+
+e
+
 Apportier-, Stöber- und Wasserhunde (Gruppe 8).
 
 2 Für die Jagd ungeeignet und somit nicht zugelassen sind:
 
 a
-b
-c
-d
 
 Rehhetzer,
+
+b
+
 stumm jagende Jagdhunde für die Jagd auf Schalen- und Haarraubwild,
+
+c
+
 Mischlinge aus jagdlich ungeeigneten Kreuzungen,
+
+d
+
 Jagdhunde, die ausserhalb der ordentlichen Rehjagd vorwiegend Rehwild jagen,
 
 e
@@ -166,28 +204,39 @@ Jagdhunde, die während der Rehjagd vorwiegend Gämsen oberhalb der Waldgrenze j
 
 Art. 7
 Einsatz und Mitführen von Jagdhunden
-1 Pro Jägerin oder Jäger dürfen gleichzeitig höchstens zwei geeignete Jagdhunde, gleichgültig welcher
+1 Pro Jägerin oder Jäger dürfen vorbehältlich von Artikel 16a Absatz 1 Buchstabe b JaV gleichzeitig
 
-Jagdhunderasse, eingesetzt werden.
-2 Für die Jagd auf Haarraubwild und Wildschweine dürfen ab dem 1. Dezember in einer Jagdgruppe
+höchstens zwei geeignete Jagdhunde, gleichgültig welcher Jagdhunderasse, eingesetzt werden. [Fassung
+vom 9. 4. 2008]
+2 Für die Jagd auf Haarraubwild und Wildschweine dürfen im Dezember [Fassung vom 9. 4. 2008] in einer
 
-insgesamt nicht mehr als zwei Jagdhunde gleichzeitig eingesetzt werden.
+Jagdgruppe insgesamt nicht mehr als zwei Jagdhunde gleichzeitig eingesetzt werden.
 3 Der Einsatz von Jagdhunden ist verboten für die Jagd
 
 a
-b
-
-c
-d
 
 mit Patent A (Gämse) und C (Hirsch),
+
+b
+
 mit dem Basispatent und dem Patent D (Wildschwein) in der Zeit vom 2. August bis zum 30.
 September, soweit es sich nicht um einen gebrauchstüchtigen, jagdlich abgeführten Apporteur
 handelt, gleichgültig welcher Jagdhunderasse,
+
+c
+
 auf Schwimmvögel mit Patent E, soweit es sich nicht um einen gebrauchstüchtigen, jagdlich
 abgeführten Apporteur handelt, gleichgültig welcher Jagdhunderasse,
-am Dienstag, Donnerstag und Freitag in den Monaten Dezember bis Februar, ausgenommen die
-Jagd mit dem Patent E im Dezember.
+
+d
+
+am Dienstag, Donnerstag und Freitag im Dezember, ausgenommen die Jagd mit dem Patent E,
+[Fassung vom 9. 4. 2008]
+
+e
+
+in den Monaten Januar und Februar, mit Ausnahme des Einsatzes von Apporteuren mit dem
+Patent E oder ausserhalb des Waldes mit dem Basispatent. [Eingefügt am 9. 4. 2008]
 
 4 Das Mitführen von Jagdhunden und der Einsatz eines auf Schweiss geprüften Hundes ist während der
 
@@ -198,9 +247,9 @@ Jagdhunde, welche Wildtiere in ein Gebiet mit Jagdverbot hinein verfolgen, dürf
 Zurücklassung der Waffe angenommen werden.
 Art. 9
 Anlernen von jungen Jagdhunden
-1 Das Anlernen von jungen Jagdhunden ist einzeln an Werktagen im September mit Bewilligung der örtlich
+1 Das Anlernen von jungen Jagdhunden ist einzeln an Werktagen im September mit Bewilligung der
 
-zuständigen Wildhüterin oder des örtlich zuständigen Wildhüters gestattet.
+örtlich zuständigen Wildhüterin oder des örtlich zuständigen Wildhüters gestattet.
 2 Die Bewilligung legt das Gebiet, den Zeitpunkt, die Dauer und die Auflagen des Hundeeinsatzes fest.
 
 3.3 Waffen, Munition, Fallen und Lockmittel
@@ -208,20 +257,31 @@ Art. 10
 Jagdwaffen
 Als Jagdwaffen dürfen verwendet werden
 a
-b
-c
-d
-e
-f
-g
 
 ein- oder mehrläufige Kugelgewehre,
+
+b
+
 Repetierkugelgewehre,
+
+c
+
 kombinierte Waffen mit je einem oder zwei Kugel- und Schrotläufen,
+
+d
+
 ein- oder mehrläufige Schrotflinten,
-zweischüssige, repetierbare und selbstladende Schrotflinten, Faustfeuerwaffen, Einsteckläufe
-und Fangschussgeber für den Fangschuss auf kurze Distanz,
+
+e
+
+zweischüssige, repetierbare und selbstladende Schrotflinten,
+
+f
+
 Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss auf kurze Distanz,
+
+g
+
 Einsteckläufe, welche die Anforderungen nach den Artikeln 11 und 12 erfüllen (Kugelpatrone,
 Schrotpatrone).
 
@@ -231,34 +291,35 @@ Kugelpatronen
 
 Tierart
 
-Minimalenergie Entfernung
+Minimalenergie
+
+Entfernung
 in Metern
 
-Rothirsch,
-200 mkg (
-Wildschwein, 1962 J )
-Damhirsch,
-Sikahirsch,
-Mufflon
+Rothirsch, Wildschwein,
+Damhirsch, Sikahirsch, Mufflon
+
+200 mkg ( 1962 J )
 
 200
 
 Gämse
 
-150 mkg (
-1472 J )
+150 mkg ( 1472 J )
 
 150
 
 Reh
 
-100 mkg ( 981 100
-J)
+100 mkg ( 981 J )
+
+100
 
 Murmeltier
 
-30 mkg ( 295 J 100
-)
+30 mkg ( 295 J )
+
+100
 
 2 Die Wahl der Kugelpatronen für das Erlegen der übrigen Wildarten richtet sich nach den
 
@@ -288,11 +349,12 @@ Jagdgruppen, Gäste und Dritte
 
 a
 
-b
-
 Vom 1. September bis Ende November: höchstens fünf Jagdberechtigte; zusätzlich dürfen sich
 zwei Personen aktiv an der Jagd beteiligen, die entweder eine Gästekarte besitzen oder sich in
 der jagdlichen Ausbildung befinden (maximal sieben Personen).
+
+b
+
 Vom 1. Dezember bis Ende Februar: Unbeschränkte Anzahl Jagdberechtigte; zusätzlich dürfen
 sich auf je fünf Jagdberechtigte zwei Personen aktiv an der Jagd beteiligen, die entweder eine
 Gästekarte besitzen oder sich in der jagdlichen Ausbildung befinden, und eine weitere Person
@@ -312,7 +374,6 @@ bewilligen.
 
 Datums, des Jagdgebietes, der zu bejagenden Wildarten sowie der verantwortlichen Jagdleitung. Falls die
 Gesellschaftsjagd ausserhalb des eigenen Vereinsgebietes durchgeführt werden soll, ist dem Gesuch das
-
 schriftliche Einverständnis des anderen Vereins beizulegen.
 3 Der Abschuss von Rehen zu Lasten einer anderen jadgberechtigten Person der Jagdgesellschaft ist
 
@@ -329,12 +390,13 @@ dem Jagdabbruch getroffen werden.
 3 Stellt die jagdberechtigte Person aufgrund der Pirschzeichen fest, dass beschossenes Schalenwild
 
 verletzt ist, muss die Nachsuche mit einem auf Schweiss geprüften Hund ausgeführt werden.
-4 Die Wildhüterin oder der Wildhüter ist innert Tagesfrist über erfolglos durchgeführte Nachsuchen auf
+4 Die Wildhüterin oder der Wildhüter ist am Tag der Schussabgabe über erfolglos durchgeführte
 
-Schalenwild sowie über alle Fehlschüsse auf Rothirsche zu benachrichtigen.
-5 Wird das ordnungsgemäss nachgesuchte und gemeldete Schalenwild später verendet aufgefunden, wird
+Nachsuchen auf Schalenwild sowie über alle Fehlschüsse auf Schalenwild zu benachrichtigen. [Fassung
+vom 9. 4. 2008]
+5 Wird das ordnungsgemäss nachgesuchte und gemeldete Schalenwild später verendet aufgefunden,
 
-auf den Einzug der Wildmarke verzichtet.
+wird auf den Einzug der Wildmarke verzichtet.
 Art. 17
 Abschusskontrolle, Markierung
 1 Alle erlegten Wildtiere sind vor Besitzergreifung unter Angabe aller verlangten Informationen mit
@@ -347,8 +409,9 @@ Wildmarke versehen werden. Mit dem Anbringen der Wildmarke müssen Abschusstag u
 Abtrennen der entsprechend beschrifteten Laschen angegeben werden.
 3 Das persönliche, mit allen erforderlichen Eintragungen versehene und unterzeichnete
 
-Abschusskontrollheft und die codierte Seitenlasche aller nicht benutzten Wildmarken sind spätestens bis
-zum 10. März an das Jagdinspektorat einzusenden.
+Abschusskontrollheft ist spätestens bis zum 10. März an das Jagdinspektorat einzusenden. [Fassung vom
+9. 4. 2008]
+
 Art. 18
 Vorweisungspflicht
 1 Rothirsche und nicht der vorgeschriebenen Kategorie entsprechend erlegte Gämsen, Rehe und
@@ -370,54 +433,47 @@ eingetragen und mit der Wildmarke versehen werden.
 den Eintrag in der Abschusskontrolle korrigieren.
 4. Abschussgebühren für Hegeabschüsse
 Art. 20
+
 1 Für Hegeabschüsse von Steinwild werden folgende Gebühren erhoben:
 
 Franken
-
-Grundgebühr
-100
-Spezialbewilligung
-Abschussgebühr
-für Jungtiere, 1bis 2-jährig
+Grundgebühr Spezialbewilligung
 
 100
 
-Abschussgebühr
-für Geissen, 3jährig oder älter
+Abschussgebühr für Jungtiere, 1- bis 2-jährig
+
+100
+
+Abschussgebühr für Geissen, 3-jährig oder älter
 
 150
 
-Abschussgebühr 300
-für Böcke I, 3- bis
-5-jährig
-Abschussgebühr
-für Böcke II, 6bis10-jährig
+Abschussgebühr für Böcke I, 3- bis 5-jährig
+
+300
+
+Abschussgebühr für Böcke II, 6- bis10-jährig
 
 450
 
-Abschussgebühr
-für Böcke III, 11jährig oder älter
-
-500
-
+Abschussgebühr für Böcke III, 11-jährig oder älter 500
 2 Für Hegeabschüsse von Gämsen in Wildschutzgebieten werden folgende Gebühren erhoben:
 
 Franken
-Grundgebühr
+Grundgebühr Spezialbewilligung
+
 50
-Spezialbewilligung
-Abschussgebühr
-für Gämsbock
+
+Abschussgebühr für Gämsbock
 
 200
 
-Abschussgebühr
-für Gämsgeiss
+Abschussgebühr für Gämsgeiss
 
 150
 
-Abschussgebühr
-für Gämsjährling
+Abschussgebühr für Gämsjährling
 
 100
 
@@ -432,41 +488,43 @@ Die Volkswirtschaftsdirektorin:
 Zölch-Balmer
 Anhang 1
 zu Artikel 21
-Gebiete mit vollständigem Jagdverbot
-(Art. 15 Abs. 1 Bst. b JaV [BSG 922.111] ):
+Gebiete mit vollständigem Jagdverbot(Art. 15 Abs. 1 Bst. b JaV [BSG 922.111]):
 1. Wildquerung Islerenhölzli (Strasse T10 zwischen Ins und Gampelen)
+LK 1:25 000, Blatt:
 
-LK 1145 Bieler See
-1:25
-000,
-Blatt:
+1145 Bieler See
 
 1165 Murten
 
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der Überführung.
 2. Wildquerungen Birchiwald A17.1 (SBB-Neubaustrecke) und A17.2 (A1 und Kantonsstrasse Nr.1)
-LK 1147 Burgdorf
-1:25
-000,
-Blatt:
+LK 1:25 000, Blatt:
+
+1147 Burgdorf
+
 Grenzen: Im Umkreis von jeweils 350 Metern von den Scheitelpunkten in der Mitte der Überführungen.
 3. Wildquerung Neu-Ischlag A35 (SBB-Neubaustrecke und A1, bei Utzenstorf)
-LK 1127 Solothurn
-1:25
-000,
-Blatt:
+LK 1:25 000, Blatt:
+
+1127 Solothurn
+
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der Überführung.
 4. Wildquerung Grauholz (A1 zwischen Bern und Schönbühl)
-LK 1167 Worb
-1:25
-000,
-Blatt:
+LK 1:25 000, Blatt:
+
+1167 Worb
+
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der Überführung.
 5. Wildquerung Stöck (A5 zwischen Pieterlen und Biel)
+
 LK 1:25 000, Blatt:
 
 1126 Büren a. A.
 
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der Überführung.
 Anhang 2
-27. 3. 2003 DV BAG 03–36, in Kraft am 1. 6. 2003
+27.3.2003 DV
+BAG 03–36, in Kraft am 1. 6. 2003
+Änderungen
+9.4.2008 DV
+BAG 08–44, in Kraft am 1. 6. 2008
