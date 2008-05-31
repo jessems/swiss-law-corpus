@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.60"
-title: "Arrêté étendant le champ d'application de la convention collective de travail du secteur des parcs et jardins, de pépinières et de l'arboriculture conclue à Genève le 21 février 2007"
+title: "Arrêté étendant le champ d'application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture conclue à Genève le 21 février 2007"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/179154/fr"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/179157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31774"
 format: "pdf"
 ---
 
 Arrêté étendant le champ d'application de la
 convention collective de travail du secteur des
-parcs et jardins, de pépinières et de
+parcs et jardins, des pépinières et de
 l'arboriculture conclue à Genève le 21 février 2007
 (ArCCT-PJ)
 
@@ -21,45 +21,88 @@ Tableau historique
 du 19 septembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
-LE CONSEIL D'ÉTAT,
-vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
-vu la loi sur l'inspection et les relations du travail, du 12 mars 2004;
-vu la requête du 12 juillet 2007, présentée par la Commission paritaire des entrepreneurs de parcs et jardins, pépiniéristes et arboriculteurs (CPPJ), en vue de l'extension du champ
-d'application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture conclue à Genève le 21 février 2007;
-vu la publication de la requête dans la Feuille d'avis officielle du canton de Genève N° 80 du 16 juillet 2007, publication signalée dans la Feuille officielle suisse du commerce N° 153 du
+LE CONSEIL D’ÉTAT,
+vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+vu la requête du 12 juillet 2007, présentée par la Commission paritaire des entrepreneurs de parcs et jardins, pépiniéristes et arboriculteurs (CPPJ), en vue de l’extension du champ
+d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007;
+vu la publication de la requête dans la Feuille d’avis officielle du canton de Genève N° 80 du 16 juillet 2007, publication signalée dans la Feuille officielle suisse du commerce N° 153 du
 10 août 2007;
-considérant qu'aucune opposition n'a été formée contre cette demande dans le délai de 30 jours à dater de la publication susmentionnée;
+considérant qu’aucune opposition n’a été formée contre cette demande dans le délai de 30 jours à dater de la publication susmentionnée;
 considérant que les conditions de la loi fédérale précitée sont remplies;
-sur la proposition du département de la solidarité et de l'emploi,
+sur la proposition du département de la solidarité et de l’emploi,
 arrête :
 Art. 1
-Le champ d'application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture conclue à Genève le 21 février 2007, reproduite en
-annexe, est étendu, à l'exception des passages imprimés en caractères italiques.
+Le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007, reproduite en
+annexe, est étendu, à l’exception des passages imprimés en caractères italiques.
 Art. 2
-Le présent arrêté s'applique à tout le territoire du canton de Genève.
+Le présent arrêté s’applique à tout le territoire du canton de Genève.
 Art. 3
-Les clauses étendues s'appliquent aux rapports de travail entre,
-d'une part,
-tous les employeurs, les entreprises qui exécutent à titre principal des travaux de parcs et jardins (création et entretien), des pépinières, de l'arboriculture, terrains de sport et de jeux,
-pose de piscines préfabriquées, l'arrosage intégré et, dans les garden center, les travaux de parcs et jardins réalisés à l'extérieur de l'établissement
+Les clauses étendues s’appliquent aux rapports de travail entre
+d’une part :
+tous les employeurs, les entreprises qui exécutent à titre principal des travaux de parcs et jardins (création et entretien), des pépinières, de l’arboriculture, terrains de sport et de jeux,
+pose de piscines préfabriquées, l’arrosage intégré et, dans les garden center, les travaux de parcs et jardins réalisés à l’extérieur de l’établissement
 ayant leur siège, une succursale ou un établissement dans le canton de Genève;
-et, d'autre part,
-l'ensemble du personnel d'exploitation actif dans les domaines susmentionnés et occupé par l'une des entreprises mentionnées ci-dessus, ainsi que les apprentis sauf, pour ces
+et, d’autre part :
+l’ensemble du personnel d’exploitation actif dans les domaines susmentionnés et occupé par l’une des entreprises mentionnées ci-dessus, ainsi que les apprentis sauf, pour ces
 derniers, les articles 4, 6 et 15.
 Art. 4
-Sont également applicables aux employeurs ayant leur siège en Suisse, mais à l'extérieur de Genève, ainsi qu'à leurs employés, pour autant qu'ils exécutent un travail dans le canton de
-Genève, les dispositions étendues de la CCT, reproduite en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l'article 2 de la loi fédérale sur les
-travailleurs détachés (Ldét - RS 823.20), et des articles 1 et 2 de son ordonnance (Odét - 823.201). La Commission paritaire de la CCT du secteur des parcs et jardins, des pépinières
-et de l'arboriculture (CPPJ) est compétente pour effectuer le contrôle de ces dispositions étendues.
+Sont également applicables aux employeurs ayant leur siège en Suisse, mais à l’extérieur de Genève, ainsi qu’à leurs employés, pour autant qu’ils exécutent un travail dans le canton
+de Genève, les dispositions étendues de la CCT, reproduite en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l’article 2 de la loi fédérale sur les
+travailleurs détachés (Ldét – RS 823.20), et des articles 1 et 2 de son ordonnance (Odét – 823.201). La Commission paritaire de la CCT du secteur des parcs et jardins, des pépinières
+et de l’arboriculture (CPPJ) est compétente pour effectuer le contrôle de ces dispositions étendues.
 Art. 5
-Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l'office cantonal de l'inspection et des relations du travail au sujet de la
-contribution professionnelle (article 26). Ces comptes doivent être complétés par le rapport d'une institution de révision reconnue. L'office susmentionné peut en outre requérir la
-consultation d'autres pièces et demander des renseignements complémentaires.
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l’office cantonal de l’inspection et des relations du travail au sujet de la
+contribution professionnelle (article 26). Ces comptes doivent être complétés par le rapport d’une institution de révision reconnue. L’office susmentionné peut en outre requérir la
+consultation d’autres pièces et demander des renseignements complémentaires.
 Art. 6
-1 Après approbation par le Département fédéral de l'économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d'avis officielle. Il
-porte effet jusqu'au 31 décembre 2009.
-2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+1 Après approbation par le Département fédéral de l’économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d’avis officielle. Il
+porte effet jusqu’au 31 décembre 2009.
+2 Il est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l'économie le 15 octobre 2007.
+
+Arrêté étendant le champ d’application de diverses modifications à la convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture conclue à
+Genève le 21 février 2007
+du 23 avril 2008 (1)
+(Entrée en vigueur : 1 er juin 2008)
+
+LE CONSEIL D’ÉTAT,
+vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+vu son arrêté du 19 septembre 2007 étendant le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture;
+vu la requête présentée le 14 mars 2008 par la Commission paritaire des entrepreneurs de parcs et jardins, pépiniéristes et arboriculteurs (CPPJ), et sollicitant l’extension du champ
+d’application de diverses modifications à ladite convention;
+vu la publication de la requête dans la Feuille d’avis officielle du canton de Genève N° 34 du 26 mars 2008, publication signalée dans la Feuille officielle suisse du commerce N° 64 du 3
+avril 2008;
+considérant qu’aucune opposition n’a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de la solidarité et de l’emploi,
+arrête :
+Art. 1
+Le champ d’application des clauses reproduites en annexe, qui modifient la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture, est
+étendu, à l’exception des passages imprimés en caractères italiques.
+Art. 2
+Le présent arrêté s’applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s’appliquent aux rapports de travail entre
+d’une part :
+tous les employeurs, les entreprises qui exécutent à titre principal des travaux de parcs et jardins (création et entretien), des pépinières, de l’arboriculture, terrains de sport et de jeux,
+pose de piscines préfabriquées, l’arrosage intégré et, dans les garden center, les travaux de parcs et jardins réalisés à l’extérieur de l’établissement
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+et, d’autre part :
+l’ensemble du personnel d’exploitation actif dans les domaines susmentionnés et occupé par l’une des entreprises mentionnées ci-dessus, ainsi que les apprentis sauf, pour ces
+derniers, les articles 4, 6 et 15.
+Art. 4
+Sont également applicables aux employeurs ayant leur siège en Suisse, mais à l’extérieur de Genève, ainsi qu’à leurs employés, pour autant qu’ils exécutent un travail dans le canton
+de Genève, les dispositions étendues de la CCT, reproduite en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l’article 2 de la loi fédérale sur les
+travailleurs détachés (Ldét – RS 823.20), et des articles 1 et 2 de son ordonnance (Odét – 823.201). La Commission paritaire de la CCT du secteur des parcs et jardins, des pépinières
+et de l’arboriculture (CPPJ) est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 5
+
+1 Après approbation par le Département fédéral de l’économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d’avis officielle. Il
+porte effet jusqu’au 31 décembre 2009.
+2 Il est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l’économie le 26 mai 2008.
 
 RSG
 
@@ -70,12 +113,20 @@ J 1 50.60
 Arrêté étendant le champ d'application de la convention collective de travail du secteur des parcs et jardins,
 des pépinières et de l’arboriculture conclue à Genève le 21 février 2007
 
-Modification : néant
-
 Date
 d'adoption
-19.09.2007
 
 Entrée en
 vigueur
+
+19.09.2007
+
 01.01.2008
+
+23.04.2008
+
+01.06.2008
+
+Modification :
+1. arrêté étendant le champ d’application de diverses modifications à la convention collective de travail du secteur des parcs et jardins, des pépinières et de
+l’arboriculture conclue à Genève le 21 février 2007
