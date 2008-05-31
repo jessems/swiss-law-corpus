@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50819/rm"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/50822/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ Art.
 
 1
 
-Lieu e di da las sesidas
+Lieu e di
+da las sesidas
 
 Las sesidas han lieu per regla il mardi en la chasa grischa a Cuira.
 Art.
@@ -59,7 +60,8 @@ Art.
 
 5
 
-Exposiziun da las actas
+Exposiziun
+da las actas
 
 Las actas da sesida vegnan exponidas en la chasa grischa per prender invista. Propostas e documents centrals ston
 ultra da quai star a disposiziun en furma electronica.
@@ -108,7 +110,6 @@ regenza e da la chanceliera u dal chancelier.
 3 Per la reproducziun electronica u mecanica dal conclus po la suttascripziun succeder cun in model electronic u cun in
 
 bul da facsimile, sche la suttascripziun a maun n'è betg prescritta stringentamain.
-
 II.
 Art.
 
@@ -209,20 +210,22 @@ Art.
 
 16
 
-2. disposiziuns en massa
+2. disposiziuns
+en massa
 
 Disposiziuns che vegnan relaschadas en in grond dumber sin via electronica u mecanica pon vegnir suttascrittas cun in
 bul da facsimile u cun in model electronic ubain na ston avair nagina suttascripziun.
 III.
-Art.
 
 Disposiziuns finalas
+
+Art.
+
 17
 
 Aboliziun dal dretg vertent
 
 Ils suandants relaschs vegnan abolids:
-
 a)
 
 conclus davart l'assegnaziun da secturs specifics als departaments dals 15 da december 1986 3 ;
@@ -272,8 +275,6 @@ c)
 d)
 
 e)
-
-f)
 
 –
 
@@ -342,15 +343,18 @@ concepts da svilup
 
 marketing dal lieu
 
+f)
+
+g)
+
+B.
+
 politica regiunala
 –
 
 mesiras da promoziun
 
 –
-g)
-
-B.
 
 statistica
 
@@ -443,8 +447,6 @@ b)
 
 c)
 
-d)
-
 giustia
 –
 
@@ -473,12 +475,10 @@ dretg da burgais e dretg civil
 natiralisaziuns
 
 –
-
-stadi civil
+d)
+B.
 
 fatgs d'advocatas e d'advocats e fatgs da notariat
-
-B.
 
 Segirezza
 a)
@@ -580,6 +580,8 @@ l)
 
 C.
 
+stadi civil
+
 commando cirquital
 
 protecziun civila
@@ -605,6 +607,7 @@ stab directiv chantunal
 stabs directivs communals
 
 Sanadad
+
 a)
 
 chasas da persunas attempadas e da tgira
@@ -740,6 +743,9 @@ d)
 sport e promoziun dal sport
 
 Cultura
+
+C.
+
 a)
 
 cultura e promoziun da la lingua
@@ -747,8 +753,6 @@ cultura e promoziun da la lingua
 b)
 
 archeologia e tgira da monuments
-
-C.
 
 c)
 
@@ -870,12 +874,8 @@ DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
 A.
 
 Construcziun
+
 a)
-
-construcziun e mantegniment da las vias
-–
-
-projectaziun
 
 B.
 
@@ -886,6 +886,11 @@ D.
 E.
 
 6.
+
+construcziun e mantegniment da las vias
+–
+
+projectaziun
 
 –
 
@@ -1042,7 +1047,7 @@ Structuraziun dals departaments e da la chanzlia chantunala
 
 DEPARTAMENT D'ECONOMIA PUBLICA E FATGS SOCIALS
 
-Il departament d'economia publica e fatgs socials è structurà sco suonda:
+Il departament d'economia publica e fatgs socials è structurà sco suonda 9 :
 a)
 
 secretariat dal departament
@@ -1053,27 +1058,27 @@ inspecturat dal register funsil e register da commerzi
 
 c)
 
-uffizi per industria, mastergn e lavur
+center da furmaziun e cussegliaziun agricula Plantahof
 
 d)
 
-uffizi per economia e turissem
+uffizi d'agricultura e da geoinfurmaziun
 
 e)
 
-uffizi per il svilup dal territori
+uffizi per la segirezza da victualias e per la sanadad d'animals
 
 f)
 
-center da furmaziun e cussegliaziun agricula Plantahof
+uffizi per industria, mastergn e lavur
 
 g)
 
-uffizi per la segirezza da victualias e per la sanadad d'animals
+uffizi per economia e turissem
 
 h)
 
-uffizi d'agricultura e da geoinfurmaziun
+uffizi per il svilup dal territori
 
 i)
 
@@ -1088,38 +1093,38 @@ l'institut d'assicuranza sociala
 
 DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
 
-Il departament da giustia, segirezza e sanadad è structurà sco suonda:
+Il departament da giustia, segirezza e sanadad è structurà sco suonda 10 :
 a)
 
 secretariat dal departament
 
 b)
 
-procura publica
+uffizi per l'execuziun giudiziala
 
 c)
 
-uffizi per l'execuziun giudiziala
+polizia chantunala
 
 d)
 
-polizia chantunala
+uffizi da fatgs da polizia e da dretg civil
 
 e)
 
-uffizi da fatgs da polizia e da dretg civil
+uffizi per il traffic sin via
 
 f)
 
-uffizi per il traffic sin via
+uffizi da militar e da protecziun civila
 
 g)
 
-uffizi da militar e da protecziun civila
+uffizi da sanadad
 
 h)
 
-uffizi da sanadad
+procura publica
 
 Al departament da giustia, segirezza e sanadad èn attribuids:
 a)
@@ -1134,7 +1139,7 @@ l'institut d'assicuranza d'edifizis
 
 DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
 
-Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda:
+Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda 11 :
 a)
 
 servetschs dal departament (incl. post da stab per l'egualitad da las schanzas)
@@ -1145,11 +1150,11 @@ uffizi per la scola populara ed il sport
 
 c)
 
-uffizi per la furmaziun professiunala
+uffizi per la furmaziun media-superiura
 
 d)
 
-uffizi per la furmaziun media-superiura
+uffizi per la furmaziun professiunala
 
 e)
 
@@ -1170,36 +1175,36 @@ la scola auta da pedagogia
 
 c)
 
-la scola auta da tecnica ed economia a Cuira
+12 la scola auta da tecnica ed economia
 
 4.
 
 DEPARTAMENT DA FINANZAS E VISCHNANCAS
 
-Il departament da finanzas e vischnancas è structurà sco suonda:
+Il departament da finanzas e vischnancas è structurà sco suonda 13 :
 a)
 
 secretariat dal departament
 
 b)
 
-administraziun da finanzas
+uffizi da stimaziun
 
 c)
 
-controlla da finanzas
+administraziun da finanzas
 
 d)
 
-administraziun da taglia
+uffizi da persunal e d'organisaziun
 
 e)
 
-uffizi d'informatica
+administraziun da taglia
 
 f)
 
-uffizi da persunal e d'organisaziun
+uffizi d'informatica
 
 g)
 
@@ -1207,7 +1212,7 @@ uffizi da vischnancas
 
 h)
 
-uffizi da stimaziun
+controlla da finanzas
 
 Al departament da finanzas e vischnancas è attribuida:
 –
@@ -1218,22 +1223,22 @@ la cassa da pensiun chantunala
 
 DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
 
-Il departament da construcziun, traffic e selvicultura è structurà sco suonda:
+Il departament da construcziun, traffic e selvicultura è structurà sco suonda 14 :
 a)
 
 secretariat dal departament
 
 b)
 
-uffizi da construcziun bassa
+uffizi da construcziun auta
 
 c)
 
-uffizi da construcziun auta
+uffizi d'energia e da traffic
 
 d)
 
-9 uffizi d'energia e da traffic
+uffizi da construcziun bassa
 
 e)
 
@@ -1263,7 +1268,7 @@ servetschs generals
 
 c)
 
-secretariat da la regenza
+15 secretariat da la direcziun da la chanzlia
 
 d)
 
@@ -1309,4 +1314,28 @@ nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
 
 9
 
-versiun tenor CR dals 22 da matg 2007; entrà en vigur il 1. da schaner 2008
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+10
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+11
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+12
+
+versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+13
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+14
+
+successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+
+15
+
+versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50819/it"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/50822/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -212,7 +212,8 @@ Art.
 Disposizioni finali
 17
 
-Abrogazione del diritto previgente
+Abrogazione del
+diritto previgente
 
 I seguenti atti normativi vengono abrogati:
 a)
@@ -222,8 +223,8 @@ Decreto concernente l'assegnazione dei settori specifici ai dipartimenti del 15 
 b)
 
 Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici del 31 gennaio
-1995 4 .
 
+1995 4 .
 Art.
 
 18
@@ -346,11 +347,12 @@ misure di promozione
 statistica
 
 Sviluppo del territorio
+
+B.
+
 –
 
 politica cantonale d'assetto del territorio
-
-B.
 
 –
 
@@ -476,11 +478,12 @@ Sicurezza
 a)
 
 Polizia cantonale
+
+b)
+
 –
 
 compiti generali di polizia
-
-b)
 
 –
 
@@ -599,6 +602,8 @@ Stati maggiori comunali di direzione
 Sanità
 a)
 
+b)
+
 Case per anziani e di cura
 –
 
@@ -607,8 +612,6 @@ sussidi
 –
 
 pianificazione
-
-b)
 
 Sepolture
 
@@ -715,8 +718,6 @@ Educazione
 
 B.
 
-C.
-
 a)
 
 Scuola popolare, scuola dell'infanzia e scolarizzazione speciale
@@ -750,8 +751,9 @@ d)
 
 Musei cantonali
 
-Protezione dell'ambiente
+C.
 
+Protezione dell'ambiente
 a)
 
 Natura e paesaggio
@@ -880,8 +882,6 @@ direzione generale dei lavori
 
 –
 
-acquisto terreni e amministrazione
-
 B.
 
 C.
@@ -891,6 +891,8 @@ D.
 E.
 
 6.
+
+acquisto terreni e amministrazione
 
 b)
 
@@ -1035,7 +1037,7 @@ Articolazione dei Dipartimenti e della Cancelleria dello Stato
 
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E SOCIALITà
 
-Il Dipartimento dell'economia pubblica e socialità si articola come segue:
+Il Dipartimento dell'economia pubblica e socialità si articola 9 come segue:
 a)
 
 Segretariato del Dipartimento
@@ -1046,27 +1048,27 @@ Ispettorato del registro fondiario e registro di commercio
 
 c)
 
-Ufficio per l'industria, arti e mestieri e lavoro
+Centro di formazione e consulenza agraria Plantahof
 
 d)
 
-Ufficio dell'economia e del turismo
+Ufficio per l'agricoltura e la geoinformazione
 
 e)
 
-Ufficio per lo sviluppo del territorio
+Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
 
 f)
 
-Centro di formazione e consulenza agraria Plantahof
+Ufficio per l'industria, arti e mestieri e lavoro
 
 g)
 
-Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+Ufficio dell'economia e del turismo
 
 h)
 
-Ufficio per l'agricoltura e la geoinformazione
+Ufficio per lo sviluppo del territorio
 
 i)
 
@@ -1081,38 +1083,38 @@ Istituto delle assicurazioni sociali
 
 DIPARTIMENTO DI GIUSTIZIA, SICUREZZA E SANITà
 
-Il Dipartimento di giustizia, sicurezza e sanità si articola come segue:
+Il Dipartimento di giustizia, sicurezza e sanità si articola 10 come segue:
 a)
 
 Segretariato del Dipartimento
 
 b)
 
-Procura pubblica
+Ufficio per l'esecuzione giudiziaria
 
 c)
 
-Ufficio per l'esecuzione giudiziaria
+Polizia cantonale
 
 d)
 
-Polizia cantonale
+Ufficio per questioni di polizia e di diritto civile
 
 e)
 
-Ufficio per questioni di polizia e di diritto civile
+Ufficio della circolazione
 
 f)
 
-Ufficio della circolazione
+Ufficio del militare e della protezione civile
 
 g)
 
-Ufficio del militare e della protezione civile
+Ufficio dell'igiene pubblica
 
 h)
 
-Ufficio dell'igiene pubblica
+Procura pubblica
 
 Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
 a)
@@ -1127,7 +1129,8 @@ Assicurazione fabbricati
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E PROTEZIONE DELL'AMBIENTE
 
-Il Dipartimento dell'educazione, cultura e protezione dell'ambiente si articola come segue:
+Il Dipartimento dell'educazione, cultura e protezione dell'ambiente 11 si articola come segue:
+
 a)
 
 Servizi dipartimentali (incl. Ufficio di coordinamento per le pari opportunità)
@@ -1138,11 +1141,11 @@ Ufficio per la scuola popolare e lo sport
 
 c)
 
-Ufficio della formazione professionale
+Ufficio della formazione medio-superiore
 
 d)
 
-Ufficio della formazione medio-superiore
+Ufficio della formazione professionale
 
 e)
 
@@ -1163,44 +1166,44 @@ Alta scuola pedagogica
 
 c)
 
-Scuola universitaria per la tecnica e l'economia di Coira
+12 Scuola universitaria per la tecnica e l'economia
 
 4.
 
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
 
-Il Dipartimento delle finanze e dei comuni si articola come segue:
+Il Dipartimento delle finanze e dei comuni si articola 13 come segue:
 a)
 
 Segretariato del Dipartimento
 
 b)
 
-Amministrazione delle finanze
+Ufficio delle stime
 
 c)
 
-Controllo delle finanze
+Amministrazione delle finanze
 
 d)
 
-Amministrazione delle imposte
+Ufficio del personale e dell'organizzazione
 
 e)
 
-Ufficio d'informatica
+Amministrazione delle imposte
 
 f)
 
-Ufficio del personale e dell'organizzazione
+Ufficio d'informatica
 
 g)
 
 Ufficio per i comuni
 
-h.
+h)
 
-Ufficio delle stime
+Controllo delle finanze
 
 Al Dipartimento delle finanze e dei comuni è attribuita:
 –
@@ -1211,22 +1214,22 @@ Cassa cantonale pensioni
 
 DIPARTIMENTO COSTRUZIONI, TRASPORTI E FORESTE
 
-Il Dipartimento costruzioni, trasporti e foreste si articola come segue:
+Il Dipartimento costruzioni, trasporti e foreste si articola 14 come segue:
 a)
 
 Segretariato del Dipartimento
 
 b)
 
-Ufficio tecnico
+Ufficio edile
 
 c)
 
-Ufficio edile
+Ufficio dell'energia e dei trasporti
 
 d)
 
-9 Ufficio dell'energia e dei trasporti
+Ufficio tecnico
 
 e)
 
@@ -1246,7 +1249,6 @@ Centro di formazione forestale Maienfeld
 CANCELLERIA DELLO STATO
 
 La Cancelleria dello Stato si articola come segue:
-
 a)
 
 Sostegno alla direzione
@@ -1257,7 +1259,7 @@ Servizi generali
 
 c)
 
-Segretariato del Governo
+15 Segreteria Direzione della Cancelleria
 
 d)
 
@@ -1303,4 +1305,28 @@ Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 mag. 2007
 
 9
 
-Testo giusta DG del 22 mag. 2007; entra in vigore il 1° gen. 2008.
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+10
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+11
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+12
+
+Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+13
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+14
+
+Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+15
+
+Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
