@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070701-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er juillet 2007)
+du 18 avril 2007 (Etat le 1er juin 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 9 de la loi fédérale du 9 mars 1978 sur la protection des animaux1,
@@ -372,7 +372,7 @@ Principe
 1 Les animaux et les produits animaux présentés à l’importation doivent remplir les
 
 conditions d’importation.
-2 Peuvent être importés les animaux et les produits animaux :
+2 Peuvent être importés les animaux et les produits animaux:
 
 a.
 
@@ -1296,8 +1296,8 @@ Voies de droit
 1 La personne assujettie à l’obligation de déclarer et le propriétaire des animaux ou
 
 des produits animaux contestés peuvent former opposition auprès de l’OVF contre la
-décision du Service vétérinaire de frontière dans les dix jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur
-demande.
+décision du Service vétérinaire de frontière dans les cinq jours et par écrit. L’opposition n’a pas d’effet suspensif; ce dernier peut être accordé par l’OVF sur
+demande.38
 2 Les recours et oppositions relevant du champ d’application de la loi du 9 octobre
 
 1992 sur les denrées alimentaires sont régis par les art. 52 et 55 de ladite loi.
@@ -1318,30 +1318,34 @@ autorités cantonales compétentes chargées de l’exécution de la législatio
 denrées alimentaires et les épizooties, de même que l’Administration des douanes.
 Celles-ci prennent immédiatement les mesures d’urgence nécessaires pour protéger
 la santé de l’être humain et des animaux, telles que quarantaine, examens, abattage,
-mise à mort ou élimination conformément aux dispositions de l’OESPA38.
+mise à mort ou élimination conformément aux dispositions de l’OESPA39.
 3 Si les autorités cantonales découvrent en Suisse des animaux ou des produits
 
 animaux importés illégalement, elles les séquestrent et prennent immédiatement les
 mesures d’urgence nécessaires pour protéger la santé de l’être humain et des animaux et dénoncent les faits à l’OVF. Si une enquête pénale administrative a déjà été
 ouverte, l’autorité qui mène l’enquête séquestre dans la mesure du possible les
 animaux ou les produits animaux et prend, après consultation des autorités cantonales, les mesures qui s’imposent.
-4 L’autorité qui a ordonné le séquestre héberge les animaux et entrepose les produits
 
-animaux séquestrés, aux frais et risques de l’intéressé, à l’endroit qu’elle aura désigné. Elle prend les mesures nécessaires pour protéger la santé de l’être humain et des
-animaux.
 37
 38
+39
 
 18
 
 RS 172.021
+Nouvelle teneur selon le ch. II 3 de l’O du 14 mai 2008, en vigueur depuis le
+1er juin 2008 (RO 2008 2275).
 RS 916.441.22
 
 Importation, transit et exportation d’animaux et de produits animaux
 
-Art. 47
-
 916.443.10
+
+4 L’autorité qui a ordonné le séquestre héberge les animaux et entrepose les produits
+
+animaux séquestrés, aux frais et risques de l’intéressé, à l’endroit qu’elle aura désigné. Elle prend les mesures nécessaires pour protéger la santé de l’être humain et des
+animaux.
+Art. 47
 
 Annonce des infractions
 
@@ -1366,10 +1370,10 @@ Poursuite pénale
 
 1 L’art. 52, al. 2, de la loi du 1er juillet 1966 sur les épizooties s’applique à toutes les
 
-infractions à la présente ordonnance, commises à la frontière douanière suisse. L’art.
-32, al. 2, de la loi du 9 mars 1978 sur la protection des animaux s’applique aux
+infractions à la présente ordonnance, commises à la frontière douanière suisse.
+L’art. 32, al. 2, de la loi du 9 mars 1978 sur la protection des animaux s’applique aux
 infractions aux art. 66a et 66b de l’ordonnance du 27 mai 1981 sur la protection des
-animaux39. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes40, l’Administration des douanes mène l’enquête, le cas échéant avec la collaboration de l’OVF.
+animaux40. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes41, l’Administration des douanes mène l’enquête, le cas échéant avec la collaboration de l’OVF.
 2 L’Administration des douanes notifie et exécute, pour le compte de l’OVF, les
 
 mandats de répression et les prononcés pénaux pour les infractions ayant fait l’objet
@@ -1390,34 +1394,30 @@ douanes.
 2 L’OVF édicte les dispositions d’exécution de caractère technique nécessaires à une
 
 exécution adéquate et uniforme.
-Art. 50
 
-Abrogation du droit en vigueur
-
-L’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation
-d’animaux et de produits animaux41 est abrogée, sous réserve de l’art. 53, al. 3.
-Art. 51
-
-Modification du droit en vigueur
-
-La modification du droit en vigueur est réglée dans l’annexe 3.
-39
 40
 41
 
 RS 455.1
 RS 631.0
-[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
-3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
-2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
-2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
 
 19
 
 916.443.10
-Art. 52
+Art. 50
 
 Agriculture
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation
+d’animaux et de produits animaux42 est abrogée, sous réserve de l’art. 53, al. 3.
+Art. 51
+
+Modification du droit en vigueur
+
+La modification du droit en vigueur est réglée dans l’annexe 3.
+Art. 52
 
 Dispositions transitoires
 
@@ -1431,6 +1431,8 @@ let. b et c, peuvent rattraper la formation exigée à l’art. 35, al. 1, d’i
 réciproquement leurs contrôles vétérinaires de frontière, les dispositions suivantes
 s’appliquent aux lots en provenance des Etats membres de l’Union européenne
 couverts par l’Accord:
+
+42
 
 20
 
@@ -1465,8 +1467,17 @@ e.
 Le Service vétérinaire de frontière et l’Administration des douanes conviennent que le contrôle documentaire, le contrôle d’identité et le contrôle physique des lots mentionnés à l’al. 2, let. d, seront effectués certains jours et par
 sondage. Lorsque le vétérinaire de frontière est absent, ces lots peuvent être
 dédouanés sans avoir été préalablement contrôlés par le Service vétérinaire
-de frontière. L’Administration des douanes appose son cachet sur les documents exigés par la présente ordonnance.
 
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
+
+Importation, transit et exportation d’animaux et de produits animaux
+
+916.443.10
+
+de frontière. L’Administration des douanes appose son cachet sur les documents exigés par la présente ordonnance.
 f.
 
 Les dispositions des art. 13 à 19, 21 et 23 à 25 sont applicables:
@@ -1474,24 +1485,22 @@ Les dispositions des art. 13 à 19, 21 et 23 à 25 sont applicables:
 2. aux lots de poissons et de produits de la pêche en provenance de
 l’Islande.
 
-Importation, transit et exportation d’animaux et de produits animaux
-
-916.443.10
-
 g.
 
 Lorsque des dispositions de l’ordonnance du 18 avril 2007 concernant
 l’importation et le transit d’animaux par voie aérienne en provenance de
-pays tiers42 et de l’ordonnance du 18 avril 2007 concernant l’importation et
+pays tiers43 et de l’ordonnance du 18 avril 2007 concernant l’importation et
 le transit de produits animaux par voie aérienne en provenance de pays
-tiers43 mentionnent les Etats membres de l’Union européenne, ces dispositions sont applicables également:
+tiers44 mentionnent les Etats membres de l’Union européenne, ces dispositions sont applicables également:
 1. aux lots en provenance de la Norvège et à destination de ce pays; et
 2. aux lots de poissons et de produits de la pêche en provenance de
 l’Islande.
 
 h.
 
-Il ne faut pas établir de DVCE ni de message Traces en rapport avec ce document, lorsque les lots ne sont pas importés par avion directement en provenance de pays tiers.
+Il ne faut pas établir de DVCE ni de message Traces en rapport avec ce
+document, lorsque les lots ne sont pas importés par avion directement en
+provenance de pays tiers.
 
 i.
 
@@ -1510,12 +1519,12 @@ et 3.
 2 Les art. 23 à 30 entrent en vigueur le 1er mai 2007.
 3 Les art. 64 à 75 de l’ordonnance du 20 avril 1988 concernant l’importation, le
 
-transit et l’exportation d’animaux et de produits animaux44 sont abrogés le 1er mai
+transit et l’exportation d’animaux et de produits animaux45 sont abrogés le 1er mai
 2007.
 
-42
 43
 44
+45
 
 RS 916.443.12
 RS 916.443.13
@@ -1681,8 +1690,7 @@ doivent se situer à une distance utile les uns des autres.
 4 Les postes d’inspection frontaliers agréés pour manipuler des catégories de pro-
 
 duits réfrigérés, congelés ou à température ambiante doivent être capables de stocker
-simultanément des volumes adéquats de produits pour chaque catégorie de température. Le vétérinaire officiel doit pouvoir disposer en tout temps du volume
-d’entreposage dont il a besoin.
+simultanément des volumes adéquats de produits pour chaque catégorie de température. Le vétérinaire officiel doit pouvoir disposer en tout temps du volume d’entreposage dont il a besoin.
 5 Pour les produits sous contrôle d’une température définie, destinés à la consommation humaine, la jonction entre le moyen de transport et les zones de déchargement
 doit être protégée ou isolée de l’environnement extérieur.
 6 Les postes d’inspection frontaliers devront disposer:
@@ -1710,7 +1718,7 @@ humaine, ni au fumier et au guano transportés en vrac, ni aux huiles et graisse
 d.
 
 d’un local d’inspection dans lequel les produits peuvent être examinés et des
-échantillons prélevés pour des tests ultérieurs ; le lieu de prélèvement des
+échantillons prélevés pour des tests ultérieurs; le lieu de prélèvement des
 échantillons peut se situer dans le local de contrôle;
 
 Importation, transit et exportation d’animaux et de produits animaux
@@ -1754,7 +1762,7 @@ par le biais de Traces;
 k.
 
 des services d’une entreprise apte à procéder aux traitements prévus par
-l’OESPA45;
+l’OESPA46;
 
 l.
 
@@ -1767,7 +1775,7 @@ m. d’installations pour l’entreposage temporaire des échantillons sous cont
 de la température dans l’attente de leur envoi au laboratoire, ainsi que de
 conteneurs adaptés au transport de ces échantillons.
 
-45
+46
 
 RS 916.441.22
 
@@ -1783,23 +1791,23 @@ Annexe 3
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 27 mai 1981 sur la protection des animaux46
+1. Ordonnance du 27 mai 1981 sur la protection des animaux47
 Titre précédant l’art. 57
-...
+…
 Art. 57
-...
+…
 Art. 57a à 57g
-...
+…
 Art. 66a et 66b
-...
+…
 
 2. Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine
-des médicaments47
+des médicaments48
 Art. 35, al. 2 et 3
-...
+…
 
-46
 47
+48
 
 26
 
@@ -1812,18 +1820,18 @@ Importation, transit et exportation d’animaux et de produits animaux
 
 916.443.10
 
-3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie48
+3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie49
 Titre précédant l’art. 25a
-...
+…
 Art. 25a
-...
+…
 
-4. Ordonnance du 27 juin 1995 sur les épizooties49
+4. Ordonnance du 27 juin 1995 sur les épizooties50
 Art. 303
-...
+…
 
-48
 49
+50
 
 RS 916.341. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
