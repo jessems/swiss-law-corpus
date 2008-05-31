@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080301-fr-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mars 2008)
+du 4 avril 2007 (Etat le 1er juin 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -780,7 +780,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721), du 31 août 2007
 (RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
-(RO 2008 3) et de la DGD du 27 fév. 2008 (RO 2008 687).
+(RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687) et du 29 mai 2008, en vigueur
+depuis le 1er juin 2008 (RO 2008 2625).
 RS 632.10 annexe
 
 11
@@ -1182,7 +1183,7 @@ exempt
 2.—
 1.85
 —.50
-exempt
+—.50
 
 —.60
 
@@ -1192,7 +1193,7 @@ exempt
 
 6.00
 
-exempt
+4.—
 
 631.012
 
@@ -1221,49 +1222,6 @@ pour l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-
-exempt
-
-pour la fabrication de
-pâtes
-pour usages techniques
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour la fabrication
-d’alcool ou pour usages
-techniques
-
-48.—
-
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-
-40.—
-
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-pour usages techniques
-
-10.—
-
-pour usages techniques
-pour usages techniques
-
-40.—
-40.—
 
 1102.
 1102.
@@ -1307,9 +1265,52 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+1.50
+
 20.—
 20.—
 20.—
+
+pour la fabrication de
+pâtes
+pour usages techniques
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication
+d’alcool ou pour usages
+techniques
+
+48.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+40.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
+pour usages techniques
+pour usages techniques
+
+40.—
+40.—
 
 4.50
 40.—
@@ -1533,7 +1534,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-3.—
+8.40
 
 10.—
 10.—
