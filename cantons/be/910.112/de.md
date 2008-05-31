@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101108/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/101125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Verordnung
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft
 (LKV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41, 44, und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 [BSG
-910.1] (KLwG),
+gestützt auf Artikel 41, 44, und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG
+[BSG 910.1]),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 1. Gegenstand
@@ -95,12 +95,11 @@ werden,
 
 c
 
-nicht in einem nationalen oder kantonalen Biotopinventar aufgenommen sind,
+... [Aufgehoben am 12. 3. 2008]
 
 d
 
-nicht anderweitig als Naturschutzflächen oder -objekte mit einem kantonalen
-Bewirtschaftungsvertrag gesichert sind,
+... [Aufgehoben am 12. 3. 2008]
 
 e
 
@@ -120,28 +119,26 @@ Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und de
 ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV [SR 910.14])
 festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei gemeindeübergreifende
 Lösungen anzustreben sind.
-2 Im Vernetzungsprojekt sind der Ausgangszustand, der Sollzustand und die im Rahmen von Absatz 3 zu
+2 Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 2 zur ÖQV der
 
-erreichenden Ziele darzustellen und zu begründen sowie die Schritte für die Umsetzung zu beschreiben.
-3 Zielsetzung hat die Förderung und Erhaltung der botanischen und faunistischen Vielfalt zu sein, wobei
+Ausgangszustand und der Sollzustand darzustellen sowie die Ziele und die Umsetzung zu beschreiben.
+[Fassung vom 12. 3. 2008]
+3 ... [Aufgehoben am 12. 3. 2008]
+4 ... [Aufgehoben am 12. 3. 2008]
 
-das spezifische Entwicklungspotenzial für Flora und Fauna des betreffenden Gebietes zu berücksichtigen
-ist.
-4 Insbesondere in Gebieten mit wenig Landschaftsstrukturen und einer geringen Biodiversität sowie in
-
-Gegenden, in denen gefährdete Tier- und Pflanzenarten vorkommen, ist die Vielfalt mittels Förderung und
-Erhaltung von ausgewählten Tier- und Pflanzenarten anzustreben.
 Art. 15 [Fassung vom 3. 9. 2003]
 2. Bewirtschaftungsregeln und Lage
 1 Im Vernetzungsprojekt sind die besonderen Bewirtschaftungsregeln aufzuführen, die zur Förderung der
 
 im Vernetzungsprojekt bezeichneten Tier- und Pflanzenarten notwendig sind.
-
 2 Soweit dies den Zielsetzungen nach Artikel 14 oder anderen übergeordneten Zielen nicht widerspricht,
 
 sind die Flächen und Objekte vorzugsweise entlang von Gewässern, Waldrändern oder zur Erweiterung
 von bestehenden ökologischen Ausgleichs- und Naturschutzflächen anzulegen.
-3 ... [Aufgehoben am 3. 9. 2003]
+3 Das LANAT kann im Einvernehmen mit dem Amt für Gemeinden und Raumordnung (AGR)
+
+verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen.
+[Fassung vom 12. 3. 2008]
 
 Art. 15a [Fassung vom 3. 9. 2003]
 3. Trägerschaft
@@ -158,11 +155,11 @@ zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig i
 
 Art. 16 [Fassung vom 3. 9. 2003]
 4. Genehmigung und Umsetzung
-1 Die Trägerschaft reicht das Vernetzungsprojekt dem Amt für Gemeinden und Raumordnung (AGR)
+1 Die Trägerschaft reicht das Vernetzungsprojekt dem AGR [Fassung vom 12. 3. 2008] sowohl in
 
-sowohl in Papierform als auch elektronisch gemäss den Vorgaben der FöA bis spätestens Ende
-Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur
-Genehmigung ein. [Fassung vom 18. 10. 2006]
+Papierform als auch elektronisch gemäss den Vorgaben der FöA bis spätestens Ende Dezember vor dem
+Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur Genehmigung ein.
+[Fassung vom 18. 10. 2006]
 2 Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert
 
 vorgängig die vom Vollzug direkt betroffenen kantonalen Fachstellen.
@@ -204,10 +201,10 @@ Anerkennung von Fachorganisationen
 empfiehlt allfällige Weiterbildungsmassnahmen.
 Art. 18 [Fassung vom 12. 3. 2008]
 Beitragshöhe
-
 1 Für die Vernetzung kann der Kanton höchstens die Beiträge nach Artikel 7 Absatz 2 ÖQV ausrichten;
 
 darin enthalten ist die Finanzhilfe des Bundes nach Artikel 7 Absatz 1 ÖQV.
+
 2 Die Beiträge werden aufgrund der Verhältnisse am Stichtag im Sinne von Artikel 9 ÖQV festgesetzt.
 
 Art. 19 [Fassung vom 3. 9. 2003]
@@ -276,9 +273,9 @@ Beitragsberechtigung
 Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf
 Direktzahlungen nach der DZV haben.
 Art. 20c [Fassung vom 3. 9. 2003]
-
 Beitragsberechtigte Flächen und Objekte
 Beitragsberechtigt sind ökologische Ausgleichsflächen und -Objekte nach Artikel 40 DZV [SR 910.13] und
+
 Ziffer 3.1 des Anhangs zur DZV, sofern sie, [Einleitungssatz Fassung vom 12. 3. 2008]
 a
 
@@ -357,8 +354,8 @@ eine Qualitätsbescheinigung.
 
 erteilt. Mit dieser Bescheinigung wird bestätigt, dass die Anforderungen an die biologische Qualität nach
 Artikel 20d erfüllt sind.
-
 4.3 Fachstelle, Kontrolle und Beitragszahlung [Titel eingefügt am 3. 9. 2003]
+
 Art. 20i [Fassung vom 3. 9. 2003]
 Fachstelle für ökologischen Ausgleich in der Landwirtschaft (FöA)
 1 Die FöA nimmt die Aufgaben wahr, welche die ÖQV und die DZV der kantonalen Fachstelle für
@@ -420,23 +417,51 @@ Vernetzungsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht z
 bestätigt hat (Art. 20 Abs. 4), kann das LANAT [Fassung vom 18. 10. 2006] die zuviel ausgezahlten Beiträge
 von ihr zurückfordern.
 5. Landwirtschaftlicher Pflanzenschutz
-
 Art. 21
-Grundsatz, Fachstelle für Pflanzenschutz [Fassung vom 18. 10. 2006]
+
+Vollzugsorgane [Fassung vom 12. 3. 2008]
 1 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich genutzten Flächen vor
 
 Schadorganismen unterhält das LANAT eine Fachstelle für Pflanzenschutz, welche zweckmässige und
 umweltschonende Vorsorge- und Bekämpfungsmassnahmen nach der eidgenössischen Verordnung vom
 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV [SR 916.20]) durchführt. [Fassung
 vom 18. 10. 2006]
-2 ... [Aufgehoben am 18. 10. 2006]
+2 Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur Bekämpfung
+
+des Feuerbrands: [Absatz 2 Fassung vom 12. 3. 2008]
+a
+
+Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation,
+Massnahmen und Vorgehen zur Bekämpfung,
+
+b
+
+Annahme und Bearbeitung von Verdachtsmeldungen,
+
+c
+
+Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
+
+d
+
+Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
+
+e
+
+Gebietsüberwachung,
+
+f
+
+Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b an die Fachstelle für
+Pflanzenschutz.
+
 3 Das LANAT [Fassung vom 22. 10. 2003] kann für einzelne Aufgaben weitere Personen und
 
-Organisationen heranziehen und diese abgelten.
-4 Zur Überwachung des Gesundheitszustandes der Kulturpflanzen bzw. der Gefährdungslage der
+Organisationen heranziehen und diese abgelten. [Fassung vom 18. 10. 2006]
+4 Zur Überwachung des Gesundheitszustands der Kulturpflanzen und der Gefährdungslage der
 
-landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT befugt,
-Grundstücke jederzeit ohne Anmeldung zu betreten. [Fassung vom 18. 10. 2006]
+landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT und der
+Gemeinden befugt, Grundstücke jederzeit ohne Anmeldung zu betreten. [Fassung vom 12. 3. 2008]
 Art. 22
 Meldepflicht
 Bewirtschafterinnen und Bewirtschafter, welche auf ihren oder angrenzenden Grundstücken besonders
@@ -477,16 +502,66 @@ Eigentümern zu treffen.
 4 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so
 
 sind diese einzuhalten.
-Art. 23
-... [Aufgehoben am 18. 10. 2006]
+
+Art. 23 [Fassung vom 12. 3. 2008]
+3. Bekämpfung des Feuerbrands
+1 Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer Umgebung im Umkreis von
+
+500 Metern zum Gegenstand; Schutzobjekte sind insbesondere
+a
+
+Erwerbsobstanlagen des Kernobstbaus,
+
+b
+
+Baumschulen mit Feuerbrandwirtspflanzen,
+
+c
+
+besonders wertvolle Hochstammkernobstgärten.
+
+2 Im ganzen Kantonsgebiet sind der Anbau und das Anpflanzen besonders anfälliger Wirtspflanzen des
+
+Feuerbrands nach Anhang 1 verboten. [Soweit nicht bereits die Verordnung des Eidgenössischen
+Volkswirtschaftsdepartements (EVD) vom 15. April 2002 über die verbotenen Pflanzen [SR 916.205.1] Anbau- und
+Anpflanzverbote enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.]
+3 Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
+
+a
+
+in Absprache mit der Kantonstierärztin oder dem Kantonstierarzt und den Imkervereinigungen
+zeitliche und örtliche Beschränkungen des Verstellens von Bienenvölkern verfügen,
+
+b
+
+eine vorbeugende Rodung des Cotoneasters Ehrh. (Stein-, Zwergmispel) verfügen.
+
+4 Das LANAT kann nach Anhörung der kommunalen Verbände verwaltungsinterne Weisungen erlassen,
+
+insbesondere über
+a
+
+die Ausscheidung von Schutzobjekten,
+
+b
+
+die Gebietsüberwachung,
+
+c
+
+die Berichterstattung,
+
+d
+
+das Gesuchs- und Abrechnungswesen.
+
 Art. 24
 Kantonsbeiträge
 1. Als Voraussetzung von Bundesbeiträgen
 Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die
 von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
-
 Art. 25
-3. Beiträge an die Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001]
+2. Beiträge an die Prävention, die Bekämpfung und die Ersatzpflanzungen [Fassung vom 12. 3. 2008]
 1 An die Kosten der Prävention und Bekämpfung von Schadorganismen [Fassung vom 12. 9. 2001] kann
 
 der Kanton Beiträge leisten, wenn
@@ -508,12 +583,17 @@ Pflanzenschutzmassnahmen durchgeführt werden.
 
 ihrem Wert verringert oder vernichtet werden, kann der Eigentümerin oder dem Eigentümer eine Abfindung
 nach Billigkeit ausgerichtet werden. [Fassung vom 12. 9. 2001]
+4 Gemeinden, die geeignete Ersatzpflanzungen für im Rahmen der Feuerbrandbekämpfung gefällte
+
+Hochstammkernobstbäume finanziell unterstützen, kann ein Beitrag von höchstens 50 Prozent der daraus
+entstehenden Kosten, höchstens aber 50 Franken je Baum, gewährt werden. [Eingefügt am 12. 3. 2008]
 Art. 26
 3. Beitragsgesuche
 1 Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle für Pflanzenschutz
 
 einzureichen.
 2 ... [Aufgehoben am 18. 10. 2006]
+
 3 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens,
 
 spätestens aber innert Jahresfrist seit Durchführung der schädigenden Massnahme einzureichen und zu
@@ -525,6 +605,36 @@ Art. 26a [Eingefügt am 18. 10. 2006]
 
 Gegenstände zu bevorzugen, soweit die Ausrichtung von Kantonsbeiträgen eine Voraussetzung zur
 Auslösung von Bundesbeiträgen darstellt.
+Art. 26b [Eingefügt am 12. 3. 2008]
+Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des Feuerbrands
+1 An die Kosten für die vollständige oder bodenebene Entfernung befallener Pflanzen, welche die
+
+Bewirtschafterin oder der Bewirtschafter in Absprache mit der Kontrollperson der Gemeinde selbst
+vornimmt, können folgende pauschalen Abgeltungen gewährt werden:
+a
+
+je nach Umfang 50 bis 300 Franken je Baum,
+
+b
+
+40 Franken je Strauch,
+
+c
+
+12.50 Franken je Quadratmeter für bodendeckende Pflanzen.
+
+2 Der Personalaufwand der Gemeinden für Kontrollen und Bekämpfungsmassnahmen wird je nach den
+
+Anforderungen an das eingesetzte Personal mit einem Pauschalansatz zwischen 25 und höchstens 50
+Franken pro Stunde abgegolten; die Ansätze für die Vergütung von Spesen richten sich nach Artikel 6
+Absatz 1 der eidgenössischen Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen
+nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung [SR 916.013]).
+3 Der den Gemeinden und den von ihnen beauftragten Personen anfallende Maschinenaufwand wird
+
+nach Massgabe der jeweiligen Einsatzkosten abgegolten, die aufgrund des Anschaffungspreises, der
+Nutzungsdauer, der jährlichen Auslastung und der Betriebskosten der betroffenen Maschine zu berechnen
+sind; die von der Forschungsanstalt Agroscope Reckenholz-Tänikon (ART) empfohlenen Ansätze gelten
+als Richtwerte.
 6. Bewirtschaftungsbeiträge
 Art. 27 [Fassung vom 18. 10. 2006]
 Grundsatz
@@ -556,6 +666,7 @@ Höhe der Bewirtschaftungsbeiträge [Fassung vom 18. 10. 2006]
 2 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die entsprechenden
 
 Beitragssätze pro Hektare und Jahr fest. Die Schwerpunktregionen bestimmen sich nach der
+
 Sozialverträglichkeit des Strukturwandels aufgrund regionalwirtschaftlicher, demografischer und
 landwirtschaftlicher Kriterien. [Fassung vom 18. 10. 2006]
 3 ... [Aufgehoben am 28. 6. 2000]
@@ -621,6 +732,7 @@ Beitragsempfängerinnen und Beitragsempfänger.
 2 Wirken andere kantonale Fachstellen, Gemeinden oder Kontrollorganisationen bei der Erhebung und
 
 Kontrolle der Daten für die Ausrichtung der Beiträge nach dieser Verordnung mit, so kann ihnen das
+
 LANAT [Fassung vom 22. 10. 2003] seine mit der Beitragsausrichtung zusammenhängenden Datenbanken
 mit einem Abrufverfahren zugänglich machen, jedoch nur im Umfang der sich aus der Mitwirkung
 ergebenden Bearbeitungserfordernisse. Das LANAT [Fassung vom 22. 10. 2003] führt eine Liste mit den
@@ -645,42 +757,13 @@ das Bundesverwaltungsgericht [Fassung vom 18. 10. 2006] .
 
 Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21].
 9. Übergangs- und Schlussbestimmungen
-Art. 36
-Ökologische Ausgleichsmassnahmen lokaler oder regionaler Trägerschaften
-1. Eingeleitete Landschaftsplanung und neue Grundwasserschutzzonen
-1 Ist die kommunale Landschaftsplanung nicht abgeschlossen oder nicht auf eine neu errichtete
-
-Grundwasserschutzzone abgestimmt oder erfüllt eine bereits genehmigte Landschaftsplanung noch nicht
-alle Anforderungen von Anhang 2 der ÖQV [SR 910.14], so können Beiträge entrichtet werden, wenn die
-Voraussetzungen gemäss Artikel 12 Buchstaben b bis d erfüllt sind. [Fassung vom 12. 9. 2001]
-2 Sollen neu zu schaffende Flächen und Objekte unter Vertrag genommen werden, ist dem Amt für
-
-Gemeinden und Raumordnung ein Konzeptentwurf für den ökologischen Ausgleich zur Prüfung der
-Zweckmässigkeit einzureichen.
-3 Die Bestätigung des Amtes für Gemeinden und Raumordnung über die Zweckmässigkeit des
-
-Konzeptentwurfes oder die Bestätigung der Trägerschaft darüber, dass sie sich auf bereits bestehende
-Flächen und Objekte beschränkt, ist der Voranmeldung beizulegen.
-4 Nach dieser Regelung werden Kantonsbeiträge längstens bis zum 31. Dezember 2003 ausbezahlt.
-
-[Fassung vom 12. 9. 2001]
-
-Art. 37
-2. Beitragsjahr 1998
-1 Für das Beitragsjahr 1998 ist keine Voranmeldung erforderlich.
-2 Die Bestätigungen nach Artikel 36 Absatz 3 sind dem Beitragsgesuch beizulegen.
-
-Art. 38
-3. Verbot von Einzelstockbehandlungen mit Pflanzen- behandlungsmitteln
-Soweit die Trägerschaften vor Inkrafttreten dieser Verordnung Verträge über extensive Flächen,
-Ackerschonstreifen und Buntbrachen abgeschlossen haben, gilt Artikel 16 Absatz 1 Buchstabe c für die
-erste Vertragsdauer nicht.
+Art. 36 bis 38
+... [Aufgehoben am 12. 3. 2008]
 Art. 39
 ... [Aufgehoben am 3. 9. 2003]
 Art. 40
 Änderung eines Erlasses
 Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: [BSG 825.111]
-
 Art. 41
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -698,7 +781,18 @@ Bern, 5. November 1997
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
-Anhang
+Anhang 1 [Eingefügt am 12. 3. 2008]
+zu Artikel 23
+Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
+
+Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
+Cotoneaster Ehrh. (Stein-, Zwergmispel)
+Crataegus L. (Weissdorn)
+Eriobotrya Lindl. (Wollmispel)
+Photinia davidiana und Photinia nussia (Stranvaesia)
+Pyracantha Roem. (Feuerdorn)
+Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
+Anhang 2
 5.11.1997 V
 BAG 97–111, in Kraft am 1. 1. 1998
 Änderungen
@@ -724,7 +818,6 @@ ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
 3.9.2003 V
 BAG 03–84, in Kraft am 1. 10. 2003
 Übergangsbestimmungen
-
 1. Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum 30. September 2003
 geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer
 Übergangsperiode von drei Jahren vom LANA kostenlos beraten
@@ -749,6 +842,7 @@ infolge der Änderung der Artikel 12 ff. LKV aufgelöst werden, wird während dr
 Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erteilt.
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
+
 26.1.2005 V
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
 18.10.2006 V
@@ -758,4 +852,15 @@ Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen, so wird s
 genehmigt, wenn das Vernetzungsprojekt entgegen den Vorschriften von Artikel 16 Absatz 1 nicht in
 elektronischer Form eingereicht worden ist.
 12.3.2008 V
-BAG 08–39, in Kraft am 1. 1. 2008
+BAG 08–39, in Kraft am 1. 1. 2008 bzw. 1. 6. 2008
+Übergangsbestimmung
+Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD) vom 15.
+April 2002 über die verbotenen PflanzenSR 916.205.1 Anbau- und Anpflanzverbote enthält, gilt das
+Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
+Inkrafttreten
+1. Diese Änderung tritt mit Ausnahme der Artikel 17 Absatz 2, 18, 20c, 20d Absatz 2 und 20e am 1.
+Juni 2008 in Kraft.
+2. Die Artikel 17 Absatz 2, 18, 20c, 20d Absatz 2 und 20e treten rückwirkend auf den 1. Januar
+2008 in Kraft.
+Befristung
+Artikel 25 Absatz 4 tritt am 31. Dezember 2013 ohne Weiteres ausser Kraft.
