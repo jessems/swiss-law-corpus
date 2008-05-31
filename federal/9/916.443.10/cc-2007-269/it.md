@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali (OITE)"
 short: "OITE"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20070701-it-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20080601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali
 (OITE)
-del 18 aprile 2007 (Stato 1° luglio 2007)
+del 18 aprile 2007 (Stato 1° giugno 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 9 della legge federale del 9 marzo 19781 sulla protezione
@@ -1248,19 +1248,19 @@ Art. 45
 
 Rimedi giuridici
 
-1 Contro
+1 Contro le decisioni del servizio veterinario di confine la persona soggetta all’ob-
 
-le decisioni del servizio veterinario di confine la persona soggetta
-all’obbligo di dichiarazione e il proprietario degli animali o dei prodotti animali
-contestati possono fare opposizione per scritto presso l’UFV entro dieci giorni.
-L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato
-dall’UFV su domanda.
-
+bligo di dichiarazione e il proprietario degli animali o dei prodotti animali contestati
+possono fare opposizione per iscritto presso l’UFV entro cinque giorni. L’opposizione non ha effetto sospensivo; quest’ultimo può essere accordato dall’UFV su
+domanda.39
 37
 38
+39
 
 RS 916.472
 RS 172.021
+Nuovo testo giusta il n. II 3 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008
+(RU 2008 2275).
 
 17
 
@@ -1287,7 +1287,7 @@ prodotti animali importati illegalmente scoperti in Svizzera e informa le autori
 cantonali competenti per l’esecuzione della legislazione sulle epizoozie e sulle
 derrate alimentari nonché l’Amministrazione delle dogane. Queste prendono immediatamente i provvedimenti d’urgenza per salvaguardare la salute umana e degli
 animali, quali la quarantena, ulteriori analisi, la macellazione, l’abbattimento o
-l’eliminazione secondo le disposizioni dell’OESA39.
+l’eliminazione secondo le disposizioni dell’OESA40.
 3 Se scoprono in Svizzera animali o prodotti animali importati illegalmente, le
 autorità cantonali li sequestrano, prendono immediatamente i provvedimenti
 d’urgenza per salvaguardare la salute umana e animale e denunciano i fatti all’UFV.
@@ -1324,9 +1324,9 @@ Perseguimento penale
 
 alle infrazioni alla presente ordinanza commesse al confine doganale. L’articolo 32
 capoverso 2 della legge del 9 marzo 1978 sulla protezione degli animali si applica
-alle infrazioni agli articoli 66a e 66b dell’ordinanza del 27 maggio 198140 sulla
-39
+alle infrazioni agli articoli 66a e 66b dell’ordinanza del 27 maggio 198141 sulla
 40
+41
 
 18
 
@@ -1338,7 +1338,7 @@ Importazione, il transito ed esportazione di animali e prodotti animali
 916.443.10
 
 protezione degli animali. Ove fosse simultaneamente commessa un’infrazione alla
-legge del 18 marzo 200541 sulle dogane, l’inchiesta è condotta dall’Amministrazione
+legge del 18 marzo 200542 sulle dogane, l’inchiesta è condotta dall’Amministrazione
 delle dogane, se del caso con la partecipazione dell’UFV.
 2 L’Amministrazione delle dogane notifica ed esegue su incarico dell’UFV i decreti
 
@@ -1361,7 +1361,7 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198842 concernente
+Fatto salvo l’articolo 53 capoverso 3, l’ordinanza del 20 aprile 198843 concernente
 l’importazione, il transito e l’esportazione di animali e prodotti animali è abrogata.
 Art. 51
 
@@ -1383,8 +1383,8 @@ camente i controlli veterinari di confine, per le partite contemplate nell’Acc
 provenienti da Stati membri dell’Unione europea si applicano le disposizioni
 seguenti:
 
-41
 42
+43
 
 a.
 
@@ -1407,8 +1407,8 @@ art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1
 
 916.443.10
 
-43
 44
+45
 
 20
 
@@ -1450,8 +1450,8 @@ le norme degli articoli 13–19, 21 e 23–25 si applicano:
 
 g.
 
-se nell’ordinanza del 18 aprile 200743 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e nell’ordinanza del
-18 aprile 200744 concernente l’importazione e il transito per via aerea di
+se nell’ordinanza del 18 aprile 200744 concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi e nell’ordinanza del
+18 aprile 200745 concernente l’importazione e il transito per via aerea di
 prodotti animali provenienti da Paesi terzi sono menzionati gli Stati membri
 dell’Unione europea, le disposizioni in questione si applicano anche:
 1. alle partite da e verso la Norvegia,
@@ -1483,11 +1483,11 @@ Entrata in vigore
 
 1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° luglio 2007.
 2 Gli articoli 23–30 entrano in vigore il 1° maggio 2007.
-3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198845 concernente l’importazione,
+3 Gli articoli 64–75 dell’ordinanza del 20 aprile 198846 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali sono abrogati il 1° maggio
 2007.
 
-45
+46
 
 [RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
 art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
@@ -1710,7 +1710,7 @@ attrezzature adeguate che consentano scambi rapidi di informazioni mediante Trac
 k.
 
 i servizi di un’azienda che sia in grado di effettuare i trattamenti previsti
-nell’OESA46;
+nell’OESA47;
 
 l.
 
@@ -1720,7 +1720,7 @@ pulizia e disinfezione ad opera di un’impresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a controllo della temperatura in attesa del loro invio al laboratorio; dovranno inoltre
 essere disponibili contenitori adeguati al trasporto di tali campioni.
 
-46
+47
 
 RS 916.441.22
 
@@ -1736,29 +1736,29 @@ Allegato 3
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 27 maggio 198147 sulla protezione degli animali
+1. Ordinanza del 27 maggio 198148 sulla protezione degli animali
 Titolo prima dell’art. 57
-...
+…
 Art. 57
-....
+…
 Art. 57a a 57g
-....
+…
 Art. 66a e 66b
-...
+…
 
-2. Ordinanza del 17 ottobre 200148 sull’autorizzazione dei medicamenti
+2. Ordinanza del 17 ottobre 200149 sull’autorizzazione dei medicamenti
 Art. 35 cpv. 2 e 3
-...
+…
 
-3. Ordinanza del 26 novembre 200349 sul bestiame da macello
+3. Ordinanza del 26 novembre 200350 sul bestiame da macello
 Titolo prima dell’art. 25a
-...
+…
 Art. 25a
-...
+…
 
-47
 48
 49
+50
 
 26
 
@@ -1770,11 +1770,11 @@ Importazione, il transito ed esportazione di animali e prodotti animali
 
 916.443.10
 
-4. Ordinanza del 27 giugno 199550 sulle epizoozie
+4. Ordinanza del 27 giugno 199551 sulle epizoozie
 Art. 303
-...
+…
 
-50
+51
 
 RS 916.401. La modifica qui appresso é inserita nell’O menzionata.
 
