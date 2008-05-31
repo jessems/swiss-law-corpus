@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.21"
 title: "Verordnung zum Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "1965-08-01"
-source: "https://www.lexfind.ch/tolv/124924/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/124926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22412"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ der Projektierungszonen unverzüglich einzustellen und der Direktion
 der öffentlichen Bauten Bericht zu erstatten. Die Baudirektion trifft
 die weiteren Anordnungen.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 1
 
@@ -142,7 +142,7 @@ Gebiete oder Grundstücke im Sinne von Art. 31 Abs. 1 des Bundes6
 gesetzes über die Nationalstrassen in das Verfahren einzubeziehen
 sind, sowie über die Art des anzuwendenden Verfahrens.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 3
 
@@ -242,48 +242,26 @@ III. Bau der Nationalstrassen
 § 25. 1 Die Direktion der öffentlichen Bauten überwacht die Bau- Befugnisse der
 arbeiten nach den vom Bundesrat bestimmten Grundsätzen; sie ist für Baudirektion
 die notwendigen Schutzvorkehren besorgt.
-
-1. 4. 08 - 60
-
-5
-
-722.21
-
-Verordnung zum Einführungsgesetz zum Nationalstrassengesetz
-
 2 Die Direktion der öffentlichen Bauten beaufsichtigt den Bau der
 auf dem Gebiet der Städte Zürich und Winterthur gelegenen Teilstrecken,
 soweit der Regierungsrat die Ausführung diesen Städten überträgt.
 
+1. 7. 08 - 61
+
+5
+
+722.21
 Übergabe der
 Strassen an den
 Verkehr
+
+Verordnung zum Einführungsgesetz zum Nationalstrassengesetz
 
 § 26. Der Regierungsrat bestimmt den Zeitpunkt der Übergabe
 der Nationalstrassen an den Verkehr.
 
 IV. Unterhalt und Betrieb der Nationalstrassen
-Zuständigkeit
-
-§ 27. Unterhalt und Betrieb der Nationalstrassen und ihrer technischen Einrichtungen sind, soweit sie nicht in den Städten Zürich und
-Winterthur diesen Städten übertragen werden, Sache der Direktion
-der öffentlichen Bauten.
-
-Massnahmen
-zur Gewährleistung der
-Verkehrssicherheit
-
-§ 28. Handhabung der Vorschriften des Bundesgesetzes über die
-Nationalstrassen6 betreffend Massnahmen zur Gewährleistung der
-Verkehrssicherheit ist Sache der Direktion der öffentlichen Bauten im
-Einvernehmen mit den übrigen beteiligten Direktionen.
-
-Aufsichtsbefugnisse der
-Baudirektion
-
-§ 29. Die Direktion der öffentlichen Bauten übt die Aufsicht über
-die von den Städten zu unterhaltenden und betreibenden Teilstrecken
-der Nationalstrassen aus.
+§§ 27–29.10
 
 V. Schlussbestimmungen
 Verfahren bei
@@ -298,13 +276,9 @@ Massnahmen.
 von Art. 15 Abs. 2, Art. 23 Abs. 2 und Art. 44 Abs. 3 des Bundesgesetzes über die Nationalstrassen6 obliegt der Direktion der öffentlichen
 Bauten.
 
-6
+Inkrafttreten
 
-Verordnung zum Einführungsgesetz zum Nationalstrassengesetz
-
-722.21
-
-§ 31. Diese Verordnung tritt nach ihrer Genehmigung durch den Inkrafttreten
+§ 31. Diese Verordnung tritt nach ihrer Genehmigung durch den
 Kantonsrat7 und den Bundesrat8 auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft9.
 
 1
@@ -319,8 +293,8 @@ des Bundesgesetzes über die Nationalstrassen vom 8. März 1960 (SR 725.11).
 7 Vom Kantonsrat genehmigt am 12. April 1965.
 8 Vom Bundesrat genehmigt am 16. Juni 1965.
 9 In Kraft seit 1. August 1965.
+10 Aufgehoben durch RRB vom 19. Dezember 2007 (OS 63, 193; ABl 2008, 15).
+In Kraft seit 1. Juni 2008.
 2
 
-1. 4. 08 - 60
-
-7
+6
