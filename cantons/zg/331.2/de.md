@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.2"
 title: "Verordnung über den Straf- und Massnahmenvollzug und die Schutzaufsicht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108799/de"
+version: "2008-06-01"
+source: "https://www.lexfind.ch/tolv/108803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20469"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 §3
@@ -120,7 +120,7 @@ BGS 332.32
 BGS 332.33
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 § 11
@@ -181,8 +181,8 @@ Umstände es rechtfertigen, kann der Verurteilte beim Antritt der Strafe zur
 Leistung eines angemessenen Kostenvorschusses verpflichtet werden.
 § 16
 Arbeitserziehungsanstalt
-Das Einzelrichteramt1) vollzieht die Vorschriften des Bundesrechts und
-bestimmt die entsprechende Anstalt.
+Das Amt für Straf- und Masnahmenvollzug vollzieht die Vorschriften des
+Bundesrechts und bestimmt die entsprechende Anstalt.1)
 § 17
 Andere Massnahmen
 Bei nicht freiheitsentziehenden Massnahmen überwacht der zuständige
@@ -198,11 +198,11 @@ Die Schutzaufsicht wird vom Schutzaufsichtsbeamten organisiert.
 1)
 2)
 
-Terminologie in Angleichung an § 19 GO.
+Fassung gemäss Änderung DelV (Ziffer II) vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
 Aufgehoben durch Änderung vom 13. Nov. 2007 (GS 29, 403); in Kraft am 1. Jan. 2008.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 § 32
@@ -279,7 +279,7 @@ Der Schutzaufsichtsbeamte kann einen Schützling der Schutzaufsicht zuführen la
 BGS 154.21
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 § 40
@@ -343,7 +343,7 @@ nicht missbrauchen,
 – dass die verurteilte Person einer geregelten Arbeit nachgeht oder sich in
 Ausbildung befindet.
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 3. Bewilligungsverfahren
@@ -402,7 +402,7 @@ Die Richtlinien treten am 1. Juli 1996 in Kraft.
 Bern/Aarau, 26. April 1996
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 Anhang II
@@ -448,7 +448,11 @@ eine Hausordnung verfügen.
 
 3. Anmelde- und Aufnahmeverfahren
 Die zuständige Vollzugsbehörde meldet nach der Bewilligung der «Halbgefangenschaft» die betroffene Person der privaten Institution unter Bekanntgabe der Vollzugsdaten, des Arbeits- bzw. Ausbildungsortes und allfälliger
-besonderer Anordnungen (z.B. vollzugsbegleitende medizinische/psychiatrische Versorgung, Durchführung von Urinproben).
+besonderer
+Anordnungen
+(z.B.
+vollzugsbegleitende
+medizinische/psychiatrische Versorgung, Durchführung von Urinproben).
 Die Institution nimmt die verurteilte Person aufgrund der Halbgefangenschafts-Verfügung zum Vollzug auf und informiert diese mündlich oder
 schriftlich über die während des Aufenthaltes zu beachtenden Vorschriften.
 
@@ -457,7 +461,7 @@ Die private Institution ist für den vorschriftsgemässen Vollzug der Halbgefang
 Mitteilung zwecks Prüfung der Frage der Versetzung in den Normalvollzug.
 Bei Einreichung eines Gesuches um bedingte Entlassung durch die eingewiesene Person, jedenfalls aber auf das Datum der frühest möglichen
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 bedingten Entlassung, erstattet die Leitung der Institution der zuständigen
@@ -497,10 +501,10 @@ Leitung der Institution richtet sich nach dem Recht des Standortkantons
 10. Schlussbestimmungen
 Die vorliegenden Richtlinien sind von der Konkordatskonferenz am
 26. April 1996 genehmigt worden. Sie treten am 1. Juli 1996 in Kraft.
-Bern/Aarau, 26. April 1996
+Bern /Aarau, 26. April 1996
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 Anhang III
@@ -561,7 +565,7 @@ Arbeit» fallen Arbeitsbereiche in Betracht, die gemeinnützig bzw. nicht gewinn
 Die zuständige Behörde schliesst mit der Einrichtung, die die «Gemeinnützige Arbeit» durchführt, einen Vertrag ab. Diese überwacht und kontrolliert die Ausführung der Arbeit und erstattet nach Beendigung der «Gemeinnützigen Arbeit» der zuständigen Behörde Bericht; Unregelmässigkeiten
 meldet sie unverzüglich der zuständigen Behörde.
 Die verurteilte Person hat sich den Anordnungen der zuständigen Behörde und des Arbeitgebers strikte zu unterziehen. Verstösse gegen die festge17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 8. 2008 – 5
 
 331.2
 legten Vollzugsbedingungen haben in der Regel die Aufhebung des Sondervollzuges der «Gemeinnützigen Arbeit» und den Vollzug der Reststrafe im
