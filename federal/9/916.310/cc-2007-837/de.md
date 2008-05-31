@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Verordnung vom 14. November 2007 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080101-de-pdf-a.pdf"
+version: "2008-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 14. November 2007 (Stand am 1. Januar 2008)
+vom 14. November 2007 (Stand am 1. Juni 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 144 Absatz 2, 146 und 177 des Landwirtschaftsgesetzes
@@ -56,6 +56,24 @@ Verbesserung der Qualität viehwirtschaftlicher Produkte.
 Rahmen der bewilligten Kredite können Projekte der Agrarforschung im
 Bereich der tiergenetischen Ressourcen unterstützt werden.
 
+3 Im Rahmen der bewilligten Kredite können die anerkannten Zuchtorganisationen
+
+für Massnahmen zur Gesunderhaltung von Tierbeständen mit Beiträgen unterstützt
+werden.2
+
+AS 2007 6411
+1
+SR 910.1
+2
+Eingefügt durch Ziff. II 1 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
+(AS 2008 2275).
+
+1
+
+916.310
+
+Landwirtschaft
+
 2. Abschnitt: Anerkennung von Zuchtorganisationen
 Art. 2
 
@@ -68,16 +86,6 @@ Kaninchen, Geflügel, Honigbienen und Neuweltkameliden, wenn sie:
 a.
 
 eine Selbsthilfeorganisation ist und sich aus aktiven Züchterinnen und Züchtern zusammensetzt;
-
-AS 2007 6411
-1
-SR 910.1
-
-1
-
-916.310
-
-Landwirtschaft
 
 b.
 
@@ -138,6 +146,13 @@ Herdebuchführung
 
 kation, Leistungs- und Qualitätsmerkmale sowie Körperform der Zuchttiere einer
 Rasse oder Zuchtpopulation einzutragen.
+
+2
+
+Tierzuchtverordnung
+
+916.310
+
 2 Im Herdebuch können neben reinrassigen und rassenkonformen Tieren in getrenn-
 
 ten Abteilungen oder Sektionen auch Kreuzungen sowie Tiere unbekannter
@@ -151,13 +166,8 @@ getrennt werden.
 
 und müssen mindestens umfassen:
 a.
-2
 
 Definition der Rassenmerkmale;
-
-Tierzuchtverordnung
-
-916.310
 
 b.
 
@@ -225,6 +235,12 @@ f.
 
 den Prüfzeitraum bzw. den Prüftermin;
 
+3
+
+916.310
+
+Landwirtschaft
+
 g.
 
 das Vorgehen bei der Produktprüfung im Falle von Kreuzungsprogrammen;
@@ -257,12 +273,6 @@ die Art und den Umfang der Zuchtwertschätzung;
 b.
 
 die Beschreibung der Zuchtwertschätzungsverfahren;
-
-3
-
-916.310
-
-Landwirtschaft
 
 c.
 
@@ -338,6 +348,13 @@ Fleischleistungsprüfung
 3 Der Beitrag je Milchprobe im Rahmen der Milchleistungsprüfung wird für jede in
 
 Herdebuchbetrieben stehende Kuh und Laktation ausgerichtet.
+
+4
+
+916.310
+
+Tierzuchtverordnung
+
 4 Höchstens der halbe Beitrag je Milchprobe wird ausgerichtet:
 
 a.
@@ -363,8 +380,6 @@ ausgerichtet.
 
 2 Der Beitrag beträgt höchstens je:
 
-4
-
 a.
 
 identifiziertes und registriertes Fohlen
@@ -376,10 +391,6 @@ b.
 Leistungsprüfung
 
 20 Franken
-
-916.310
-
-Tierzuchtverordnung
 
 c.
 
@@ -440,6 +451,12 @@ Beiträge an die Ziegen- und Milchschafzucht
 die Ziegen- und Milchschafzucht werden insgesamt höchstens 1 800 000
 Franken pro Jahr ausgerichtet.
 
+5
+
+916.310
+
+Landwirtschaft
+
 2 Der Beitrag beträgt höchstens je:
 
 a.
@@ -484,12 +501,6 @@ e.
 
 bei unvollständiger Aufzuchtleistungsprüfung in der Ziegenzucht (Geburtsgewicht und 40-Tage-Gewicht).
 
-5
-
-916.310
-
-Landwirtschaft
-
 4 Kein
 
 Beitrag für Milchleistungsprüfungen wird ausgerichtet, wenn gleichzeitig
@@ -516,18 +527,25 @@ Gemeinsame Bestimmungen
 
 1 Beiträge nach den Artikeln 6–12 unter 30 000 Franken pro Jahr an eine anerkannte
 
-Zuchtorganisation werden nicht ausgerichtet. Ausgenommen sind Beiträge an
-Zuchtorganisationen von Schweizer Rassen. Sofern züchterische Dienstleistungen
-von Organisationen oder Unternehmen im Auftrag einer oder mehrerer anerkannten
+Zuchtorganisation werden nicht ausgerichtet. Ausgenommen sind Beiträge an Zuchtorganisationen von Schweizer Rassen. Sofern züchterische Dienstleistungen von
+Organisationen oder Unternehmen im Auftrag einer oder mehrerer anerkannten
 Zuchtorganisation ausgeführt werden, so gilt die Mindestbeitragsgrenze 30 000
 Franken für jede einzelne, anerkannte Zuchtorganisation.
 2 Genügen die Höchstbeträge je Tierkategorie nach den Artikeln 6–12 nicht, um die
 
-Höchstansätze auszurichten, so werden die Beiträge vom BLW entsprechend gekürzt. Das BLW präzisiert die Kriterien für die Kürzung.
+Höchstansätze auszurichten, so werden die Beiträge vom BLW entsprechend
+gekürzt. Das BLW präzisiert die Kriterien für die Kürzung.
 3 Das BLW präzisiert in einer Verordnung die Bedingungen für die Beitragsberech-
 
 tigung.
+
+6
+
+Tierzuchtverordnung
+
 Art. 14
+
+916.310
 
 Gesuchseinreichung
 
@@ -546,13 +564,6 @@ Beiträge zur Erhaltung der Freibergerrasse
 
 der Höchstbetrag von 1 160 000 Franken pro Jahr nicht, so wird der Beitrag je Stute
 mit Fohlen bei Fuss vom BLW entsprechend gekürzt.
-
-6
-
-Tierzuchtverordnung
-
-916.310
-
 3 Zu Beiträgen berechtigen im Herdebuch eingetragene, identifizierte Stuten mit
 
 einem im Beitragsjahr registrierten Fohlen, das von einem im Herdebuch der Freibergerrasse eingetragenen Hengst abstammt. Keine Beiträge werden für Tiere ausgerichtet, die angebunden gehalten werden.
@@ -600,17 +611,16 @@ Aufbau von Sperma- und Embryonenbanken;
 e.
 
 in situ und ex situ Erhaltungsprogramme sowie wissenschaftliche Untersuchungen.
-
-5. Abschnitt: Beiträge für Forschungsprojekte
-Art. 17
-Für Forschungsprojekte über tiergenetische Ressourcen werden insgesamt höchstens
-100 000 Franken pro Jahr ausgerichtet.
-
 7
 
 916.310
 
 Landwirtschaft
+
+5. Abschnitt: Beiträge für Forschungsprojekte
+Art. 17
+Für Forschungsprojekte über tiergenetische Ressourcen werden insgesamt höchstens
+100 000 Franken pro Jahr ausgerichtet.
 
 2. Kapitel: Eidgenössisches Gestüt
 Art. 18
@@ -651,8 +661,18 @@ seine Einrichtungen für die Ausbildung, Leistungsprüfungen und Verkaufsförder
 
 3 Für seine Dienstleistungen und Auslagen erhebt das Gestüt Gebühren; diese richten
 
-sich nach der Verordnung vom 16. Juni 20062 über Gebühren des Bundesamtes für
+sich nach der Verordnung vom 16. Juni 20063 über Gebühren des Bundesamtes für
 Landwirtschaft.
+
+3
+
+8
+
+SR 910.11
+
+Tierzuchtverordnung
+
+916.310
 
 3. Kapitel:
 Inverkehrbringen von Zuchttieren sowie von deren Samen,
@@ -664,18 +684,7 @@ Erfordernis von Abstammungs- und Zuchtbescheinigungen
 
 Zuchttiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung und von Equiden
 sowie deren Samen, unbefruchtete Eizellen und Embryonen müssen beim Inverkehrbringen von einer Abstammungs- und Zuchtbescheinigung begleitet sein.
-
-2
-
-8
-
-SR 910.11
-
-Tierzuchtverordnung
-
 Art. 20
-
-916.310
 
 Abstammungs- und Zuchtbescheinigung für Zuchttiere
 
@@ -751,6 +760,12 @@ Abstammungs- und Zuchtbescheinigung für Samen bzw. Eizellen
 von Zuchttieren
 
 Eine Abstammungs- und Zuchtbescheinigung für Samen bzw. unbefruchtete Eizellen von Zuchttieren muss folgende Angaben enthalten:
+9
+
+916.310
+
+Landwirtschaft
+
 a.
 
 die auf den letzten Stand gebrachten Angaben nach Artikel 20 über die
@@ -762,12 +777,7 @@ Informationen zur Kennzeichnung des Samens bzw. der Eizellen, evtl. auch
 Bezeichnung des Behälters, Anzahl Dosen oder Pailletten, Zeitpunkt der
 Entnahme, Name und Adresse der Besamungsstation oder des EmbryoTransfer-Zentrums (ET-Zentrum) sowie der Abnehmerin und des Abnehmers.
 
-9
-
-916.310
 Art. 22
-
-Landwirtschaft
 
 Abstammungs- und Zuchtbescheinigung für Embryonen
 von Zuchttieren
@@ -810,7 +820,13 @@ Art. 25
 Ausnahmen von der Generaleinfuhrbewilligung
 
 Tiere aus Übersiedlungs-, Ausstattungs- und Erbschaftsgut können ohne Generaleinfuhrbewilligung eingeführt werden.
+10
+
+Tierzuchtverordnung
+
 Art. 26
+
+916.310
 
 Zuteilung von Zollkontingentsanteilen
 
@@ -819,13 +835,6 @@ Zuteilung von Zollkontingentsanteilen
 Stieren werden in der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt
 (Windhundverfahren).
 2 Das Teilzollkontingent für Tiere der Rindviehgattung wird versteigert.
-
-10
-
-Tierzuchtverordnung
-
-916.310
-
 3 Zollkontingentanteilsberechtigt für Samen von Stieren sind im Inland produzieren-
 
 de Besamungsstationen, wenn:
@@ -891,15 +900,16 @@ von Zollkontingentsanteilen für Tiere der Rindviehgattung
 1 70 Prozent der Zollkontingentsanteile werden vor Beginn der Kontingentsperiode
 
 und 30 Prozent im ersten Halbjahr der Kontingentsperiode versteigert.
-2 Kälber der Fleischrinderrassen bei Fuss können bis zum Alter von sechs Monaten
-
-ohne Anrechung an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie nachweislich vom importierten Muttertier abstammen.
 
 11
 
 916.310
 
 Landwirtschaft
+
+2 Kälber der Fleischrinderrassen bei Fuss können bis zum Alter von sechs Monaten
+
+ohne Anrechung an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie nachweislich vom importierten Muttertier abstammen.
 
 4. Kapitel: Ausfuhr von Zuchttieren
 Art. 29
@@ -941,7 +951,14 @@ Art. 31
 Vollzug
 
 Das BLW ist mit dem Vollzug beauftragt.
+
+12
+
+Tierzuchtverordnung
+
 Art. 32
+
+916.310
 
 Aufsicht über die Organisationen
 
@@ -949,18 +966,11 @@ Die nach dieser Verordnung mit Beiträgen unterstützten Zuchtorganisationen hab
 dem BLW jährlich Bericht über ihre Tätigkeit zu erstatten. Ihre Geschäfts- und
 Rechnungsführung untersteht, soweit sie mit der Durchführung dieser Verordnung
 im Zusammenhang steht, der Aufsicht des BLW.
-
-12
-
-Tierzuchtverordnung
-
 Art. 33
-
-916.310
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19983 über die Tierzucht wird aufgehoben.
+Die Verordnung vom 7. Dezember 19984 über die Tierzucht wird aufgehoben.
 Art. 34
 
 Übergangsbestimmung für anerkannte Zuchtorganisationen
@@ -984,7 +994,7 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2008 in Kraft.
 2 Artikel 13 Absatz 1 tritt am 1. Januar 2009 in Kraft.
 
-3
+4
 
 [AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
 
