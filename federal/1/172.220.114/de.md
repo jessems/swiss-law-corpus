@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger)"
 short: "PVBger"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20070101-de-pdf-a.pdf"
+version: "2008-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20080602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20080602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Personalverordnung des Bundesgerichts
 172.220.114
 
 (PVBger)
-vom 27. August 2001 (Stand am 27. Dezember 2006)
+vom 27. August 2001 (Stand am 2. Juni 2008)
 
 Das Schweizerische Bundesgericht,
 gestützt auf Artikel 37 Absatz 2 des Bundespersonalgesetzes vom
@@ -606,17 +606,17 @@ Ortszuschlag
 (Art. 15 BPG)
 
 Es wird der Ortszuschlag ausgerichtet, den der Bundesrat für den Dienstort Lausanne vorsieht.
-Art. 29
+Art. 2912
 
-Teuerungsausgleich
+Teuerungsausgleich und Reallohnerhöhung
 (Art. 16 BPG)
 
-1 Das Bundesgericht richtet den gleichen Teuerungsausgleich aus, den der Bundesrat
+1 Das Bundesgericht richtet den gleichen Teuerungsausgleich und die gleiche Real-
 
-für das Personal der allgemeinen Bundesverwaltung beschliesst.
-2 Bei Ausrichtung eines Teuerungsausgleichs werden der Lohn, der Ortszuschlag
+lohnerhöhung aus, wie sie vom Bundesrat für das Personal der allgemeinen Bundesverwaltung beschlossen werden.
+2 Ortszuschlag und Betreuungszulagen werden in gleichem Umfang wie für die
 
-und die Betreuungszulagen entsprechend angepasst.
+allgemeine Bundesverwaltung angepasst.
 Art. 30
 
 Vergütungen
@@ -632,7 +632,7 @@ b.
 
 Pikettdienst.
 
-2 Die Grundsätze des EFD werden sinngemäss angewendet.12
+2 Die Grundsätze des EFD werden sinngemäss angewendet.13
 
 Art. 31
 
@@ -647,20 +647,20 @@ tragen.
 2 Wenn die Gesamtbeurteilung ungenügend ist, wird der Lohn in den Lohnklassen
 
 29 und höher gekürzt. Die Kürzung beträgt im ersten Jahr ein Prozent und ab dem
-zweiten Jahr zwei Prozent.13
+zweiten Jahr zwei Prozent.14
 3 Führen die Massnahmen nicht zu besseren Leistungen, wird das Arbeitsverhältnis
 
-gekündigt.14
+gekündigt.15
 
 12
 13
 14
 
+Fassung gemäss Ziff. I der V des BGer vom 2. Juni 2008, in Kraft seit 2. Juni 2008
+(AS 2008 2921).
 Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5627).
 Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5627).
 
 9
@@ -695,9 +695,9 @@ Einsatzprämie
 Höchstbetrags der Lohnklasse abgegolten werden.
 2 Zur spontanen Auszeichnung besonderer Einsätze können kleinere Naturalprämien
 
-ausgerichtet werden.15
-3 Die Einsatzprämie kann auch an Gruppen von Angestellten ausgerichtet werden.16
-4 Die Grundsätze des EFD werden sinngemäss angewendet.17
+ausgerichtet werden.16
+3 Die Einsatzprämie kann auch an Gruppen von Angestellten ausgerichtet werden.17
+4 Die Grundsätze des EFD werden sinngemäss angewendet.18
 
 Art. 34
 
@@ -706,7 +706,7 @@ Anerkennungsprämie
 
 1 Hat die Lohnentwicklung den Höchstbetrag der Lohnklasse erreicht, kann eine
 
-Anerkennungsprämie ausgerichtet werden, wenn die Leistungen der Beurteilungsstufe A+ oder A++ entsprechen.18
+Anerkennungsprämie ausgerichtet werden, wenn die Leistungen der Beurteilungsstufe A+ oder A++ entsprechen.19
 2 Der Anerkennungsprämie beträgt bis zu 6 % des Höchstbetrages der Lohnklasse.
 3 Auf
 
@@ -722,9 +722,12 @@ können höchstens an 18% der Gerichtsschreiber sowie
 16
 17
 18
+19
 
 10
 
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
 Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5627).
 Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -751,7 +754,7 @@ Betreuungszulage
 
 1 Für jedes Kind, das in der Obhut der angestellten Person steht und zu dem ein Kin-
 
-desverhältnis nach Artikel 252 des Zivilgesetzbuches19 besteht, wird eine Betreuungszulage ausgerichtet. Diesen Kindern sind Stief- und Pflegekinder gleichgestellt,
+desverhältnis nach Artikel 252 des Zivilgesetzbuches20 besteht, wird eine Betreuungszulage ausgerichtet. Diesen Kindern sind Stief- und Pflegekinder gleichgestellt,
 die von der angestellten Person finanziell abhängig sind.
 2 Die Zulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet. Für in
 
@@ -787,7 +790,7 @@ oder Betreuungszulage geltend machen, so wird die Zulage nur soweit ausgerichtet
 als diese zusammen mit der anderswo einforderbaren Zulage den Betrag nach
 Absatz 4 nicht übersteigt.
 
-19
+20
 
 SR 210
 
@@ -852,14 +855,13 @@ zugleichen.
 3 Ist der Ausgleich durch Freizeit nicht möglich, können Ausgleichstage auf das
 
 nächste Kalenderjahr übertragen oder in begründeten Fällen Barvergütungen ausgerichtet werden.
+4 Die Barvergütungen betragen:
 
 12
 
 Personalverordnung des Bundesgerichts
 
 172.220.114
-
-4 Die Barvergütungen betragen:
 
 a.
 
@@ -898,14 +900,14 @@ mehr als 63 Sonn- und Feiertage, so verringert sich der Ferienanspruch entsprech
 2 In Lausanne gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
 
 Auffahrt, Pfingstmontag, Bundesfeiertag, Bettagmontag, Weihnachten und der
-Stephanstag. Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.20
+Stephanstag. Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.21
 3 In Luzern gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
 
 Auffahrt, Pfingstmontag, Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Leodegar, Allerheiligen, Mariä Empfängnis, Weihnachten und der Stephanstag. Ebenfalls arbeitsfrei sind je ein halber Arbeitstag am Schmutzigen Donnerstag und
-Güdismontag sowie die Nachmittage von Heiligabend und Sylvester.21
+Güdismontag sowie die Nachmittage von Heiligabend und Sylvester.22
 4 Für Angestellte des Bundesgerichts an anderen Arbeitsorten gelten die am jeweili-
 
-gen Standort massgeblichen Bundesvorschriften.22
+gen Standort massgeblichen Bundesvorschriften.23
 Art. 41
 
 Ferien
@@ -915,11 +917,12 @@ Ferien
 
 a.
 
-20
 21
 22
+23
 
 6 Wochen bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden;
+
 Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5627).
 Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1191,7 +1194,7 @@ die Entschädigung:
 a.
 
 bei Kündigung zur Unzeit nach Artikel 14 Absatz 1 Buchstabe c BPG den
-während des Kündigungsschutzes nach Artikel 336c OR23 geschuldeten
+während des Kündigungsschutzes nach Artikel 336c OR24 geschuldeten
 Lohn;
 
 b.
@@ -1233,7 +1236,7 @@ Dienstwohnung
 
 Die Grundsätze des EFD betreffend die Nutzung von Dienstwohnungen und die
 Entschädigungen werden sinngemäss angewendet.
-23
+24
 
 SR 220
 
@@ -1324,8 +1327,8 @@ Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehen, nur
 äussern, wenn sie der Arbeitgeber schriftlich dazu ermächtigt hat.
 4 Vorbehalten bleiben Artikel 150−156 in Verbindung mit Artikel 162 Absatz 1
 
-Buchstabe c des Parlamentsgesetzes vom 13. Dezember 200224.25
-Art. 5926
+Buchstabe c des Parlamentsgesetzes vom 13. Dezember 200225.26
+Art. 5927
 
 12. Abschnitt: Verletzung der arbeitsrechtlichen Pflichten
 Art. 60
@@ -1343,7 +1346,7 @@ im betreffenden Aufgabenbereich tätig sind. Mit der Untersuchung können ausser
 4 Das
 
 Verfahren richtet sich sinngemäss nach dem Verwaltungsverfahrensgesetz
-vom 20. Dezember 196827.
+vom 20. Dezember 196828.
 
 Art. 61
 
@@ -1356,7 +1359,7 @@ der Untersuchung beauftragt wird. Mit der Untersuchung können ausserhalb des
 Gerichts stehende Personen betraut werden.
 2 Das erstinstanzliche Disziplinarverfahren richtet sich nach dem Verwaltungsver-
 
-fahrensgesetz vom 20. Dezember 196828.
+fahrensgesetz vom 20. Dezember 196829.
 3 Endet das Arbeitsverhältnis, so fällt das Disziplinarverfahren dahin.
 4 Führt die Verletzung arbeitsrechtlicher Pflichten gleichzeitig zu einer Disziplinar-
 
@@ -1364,11 +1367,11 @@ untersuchung und zu einem strafrechtlichen Verfahren, so wird der Entscheid übe
 die disziplinarische Massnahme bis zur Beendigung des strafrechtlichen Verfahrens
 aufgeschoben. Aus wichtigen Gründen kann ausnahmsweise vor Beendigung des
 
-24
 25
 26
 27
 28
+29
 
 SR 171.10
 Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1419,7 +1422,7 @@ b.
 
 Busse bis zu einem Fünftel eines monatlichen Bruttolohnes;
 
-c.29 Änderung der Arbeitszeit.
+c.30 Änderung der Arbeitszeit.
 Art. 63
 
 Verjährung
@@ -1440,7 +1443,7 @@ Haftung der Angestellten
 
 Die Haftung der Angestellten für Schaden, den sie dem Bund oder einem Dritten
 zufügen, sowie das Verfahren zur Geltendmachung dieses Schadens richten sich
-nach dem Verantwortlichkeitsgesetz vom 14. März 195830.
+nach dem Verantwortlichkeitsgesetz vom 14. März 195831.
 Art. 65
 
 Strafrechtliche Verantwortlichkeit
@@ -1449,8 +1452,8 @@ Strafrechtliche Verantwortlichkeit
 1 Wenn bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbestand
 einer strafbaren Handlung nach einem eidgenössischen oder kantonalen Strafgesetz
 
-29
 30
+31
 
 20
 
@@ -1465,7 +1468,7 @@ Personalverordnung des Bundesgerichts
 in Betracht kommt, so sind die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft zu überweisen.
 2 Ist gegen eine angestellte Person ein Strafverfahren einzuleiten, richtet sich das
 
-Verfahren nach Artikel 7 der Verordnung vom 30. Dezember 195831 zum Verantwortlichkeitsgesetz.
+Verfahren nach Artikel 7 der Verordnung vom 30. Dezember 195832 zum Verantwortlichkeitsgesetz.
 Art. 66
 
 Freistellung vom Dienst
@@ -1520,7 +1523,7 @@ bestehen des Arbeitsverhältnisses kein Anspruch auf Lohn mehr. Eine wenigstens
 hälftige Wiederaufnahme der Arbeit während mindestens drei Monaten unterbricht
 die Arbeitsaussetzung.
 
-31
+32
 
 SR 170.321
 
@@ -1639,7 +1642,7 @@ Art. 74
 Leistungen bei Berufsunfall
 (Art. 29 Abs. 1 BPG)
 
-Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 Bundespersonalverordnung vom 3. Juli 200132.
+Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 Bundespersonalverordnung vom 3. Juli 200133.
 Art. 75
 
 Ersatz von Schäden
@@ -1651,7 +1654,7 @@ ohne Verschulden eine Vermögenseinbusse erlitten hat, kann eine Entschädigung
 gewährt werden.
 2 Die Entschädigung wird im Einvernehmen mit dem EFD geregelt.
 
-32
+33
 
 SR 172.220.111.3
 
@@ -1666,7 +1669,7 @@ Verjährung
 (Art. 34 BPG)
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
-den Artikeln 127 und 128 OR33.
+den Artikeln 127 und 128 OR34.
 
 14. Abschnitt: Umstrukturierungen
 Art. 77
@@ -1696,7 +1699,7 @@ d.
 
 die vorzeitige Pensionierung.
 
-3 ...34
+3 ...35
 4 Die
 
 Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie arbeiten
@@ -1705,7 +1708,7 @@ aktiv an den eingeleiteten Massnahmen mit und entwickeln Eigeninitiative, insbes
 5 Zuständig
 
 für die Ausarbeitung und Unterzeichnung des Sozialplanes mit den
-Sozialpartnern ist die Verwaltungskommission.35
+Sozialpartnern ist die Verwaltungskommission.36
 
 Art. 78
 
@@ -1716,10 +1719,10 @@ Leistungen bei vorzeitiger Pensionierung
 
 endeten 55. Altersjahr vorzeitig pensioniert werden, sofern diese nicht eine zumutbare andere Stelle abgelehnt haben:
 
-33
 34
-
 35
+
+36
 
 24
 
@@ -1756,7 +1759,7 @@ Absatz 2 im Zeitpunkt des vorzeitigen Ausscheidens der Angestellten zurück.
 4 In Härtefällen können weitere Leistungen erbracht werden.
 
 15. Abschnitt: Mitwirkung und Sozialpartnerschaft
-Art. 7936
+Art. 7937
 
 Sozialpartnerschaft
 (Art. 33 BPG)
@@ -1786,7 +1789,7 @@ Personaldelegation
 tung erfolgt zuhanden der zuständigen Verwaltungsorgane. Die Personaldelegation
 äussert sich zu:
 
-36
+37
 
 a.
 
@@ -1806,13 +1809,13 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2
 25
 
 172.220.114
-Art. 80a37
+Art. 80a38
 
 Bundespersonal
 
 Schlichtungskommission gemäss Gleichstellungsgesetz
 
-1 Die Schlichtungskommission gemäss dem Bundesgesetz vom 24. März 199538
+1 Die Schlichtungskommission gemäss dem Bundesgesetz vom 24. März 199539
 
 über die Gleichstellung von Mann und Frau besteht aus vier Mitgliedern. Sie zählt
 gleich viele Frauen wie Männer.
@@ -1823,7 +1826,7 @@ zwei Mitglieder, davon mindestens eines aus ihrer Mitte und mindestens einen
 Gerichtsschreiber. Der Vorsitz wird vom Personalchef ausgeübt.
 3 Für das Verfahren sind die Bestimmungen der Verordnung vom 10. Dezember
 
-200439 über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss
+200440 über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss
 anwendbar.
 
 16. Abschnitt: Rechtsschutz
@@ -1841,21 +1844,21 @@ Beschwerde ist ausgeschlossen bei nichtdisziplinarischen Versetzungsentscheiden 
 
 3 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes über das
 
-Verwaltungsverfahren vom 20. Dezember 196840.
+Verwaltungsverfahren vom 20. Dezember 196841.
 
 17. Abschnitt: Kompetenzordnung
-Art. 8241
+Art. 8242
 
 Gesamtgericht
 
 Das Gesamtgericht ist zuständig für die Begründung, Änderung und Beendigung des
 Arbeitsverhältnisses des Generalsekretärs und seines Stellvertreters.
 
-37
 38
 39
 40
 41
+42
 
 26
 
@@ -1871,14 +1874,14 @@ Personalverordnung des Bundesgerichts
 
 172.220.114
 
-Art. 8342
+Art. 8343
 Art. 84
 
 Verwaltungskommission
 
 1 Die Verwaltungskommission ist zuständig zur Behandlung der Personalangelegen-
 
-heiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.43 Sie entscheidet insbesondere über:
+heiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.44 Sie entscheidet insbesondere über:
 a.
 
 die Anstellung (Art. 13);
@@ -1938,10 +1941,10 @@ Antragsrecht
 
 1 In Personalangelegenheiten steht ein Antragsrecht zu:
 
-42
-
 43
+
 44
+45
 
 a.
 
@@ -1950,7 +1953,7 @@ Stellvertreters;
 
 b.
 
-... 44
+... 45
 
 Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. Jan.
 2007
@@ -1967,20 +1970,20 @@ Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit 1. J
 
 Bundespersonal
 
-c.45 jeder Abteilung für die Anstellung und die Zuteilung ihrer Gerichtsschreiber;
+c.46 jeder Abteilung für die Anstellung und die Zuteilung ihrer Gerichtsschreiber;
 d.
 
 den Abteilungspräsidenten für ihre Mitarbeiter;
 
 e.
 
-... 46
+... 47
 
 f.
 
 den Leitern der Dienste für ihre Mitarbeiter.
 
-2 ...47
+2 ...48
 
 Art. 87
 
@@ -1988,7 +1991,7 @@ Ausführungsvorschriften
 
 1 Die Verwaltungskommission erlässt die Richtlinien betreffend Anstellungsvoraus-
 
-setzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).48
+setzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).49
 2 Verwaltungskommission
 
 und Generalsekretär erlassen je die Weisungen und
@@ -2040,10 +2043,10 @@ Art. 88
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-45
 46
 47
 48
+49
 
 28
 
@@ -2060,7 +2063,7 @@ Personalverordnung des Bundesgerichts
 
 172.220.114
 
-1. Reglement vom 14. Dezember 197849 für das Schweizerische Bundesgericht
+1. Reglement vom 14. Dezember 197850 für das Schweizerische Bundesgericht
 Art. 3 Ziff. 1 zweites Lemma
 ...
 Art. 10
@@ -2083,7 +2086,7 @@ Art. 34
 Art. 35
 ...
 
-49
+50
 
 [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
 2004 2343, 2005 483, 2006 2343. AS 2006 5635 Art. 65 Ziff. 1]
@@ -2094,7 +2097,7 @@ Art. 35
 
 Bundespersonal
 
-2. Richtlinien vom 24. August 199450 betreffend die Gerichtsberichterstattung
+2. Richtlinien vom 24. August 199451 betreffend die Gerichtsberichterstattung
 am Bundesgericht
 Art. 19
 ...
@@ -2104,7 +2107,7 @@ Art. 89
 
 1 Die bisherigen Dienstverhältnisse werden sinngemäss nach der Überführungsver-
 
-ordnung BtG-BPG vom 3. Juli 200151 mit Wirkung auf den 1. Januar 2002 in ein
+ordnung BtG-BPG vom 3. Juli 200152 mit Wirkung auf den 1. Januar 2002 in ein
 Arbeitsverhältnis nach neuem Recht überführt.
 2 Vorbehalten bleibt die Amtsdauer der auf Amtsdauer gewählten Gerichtsschreiber
 
@@ -2124,8 +2127,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-50
 51
+52
 
 30
 
