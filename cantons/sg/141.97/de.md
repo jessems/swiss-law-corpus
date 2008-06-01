@@ -3,69 +3,64 @@ jurisdiction: "SG"
 number: "141.97"
 title: "Kantonsratsbeschluss über Erwerb sowie Neu- und Umbau von Liegenschaften am Oberen Graben und an der Frongartenstrasse in St.Gallen"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/82842/de"
+version: "2008-06-02"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.97/versions/578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16785"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.97
 
-Kantonsratsbeschluss
-über Erwerb sowie Neu- und Umbau von Liegenschaften am Oberen
-Graben und an der Frongartenstrasse in St.Gallen
-vom 1. Juni 2008 1
+Kantonsratsbeschluss<br>über Erwerb sowie Neu- und Umbau von Liegenschaften am Oberen Graben und an der Frongartenstrasse in St.Gallen
+
+vom 01.06.2008 (Stand 02.06.2008)
+
 Der Kantonsrat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 14. August 2007 2 Kenntnis
-genommen und
-beschliesst:
 
-1.
-1 Projekt und Kostenvoranschlag von Fr. 57 200 000.- für Erwerb sowie Neuund Umbau von Liegenschaften am Oberen Graben und an der
-Frongartenstrasse in St.Gallen werden genehmigt.
-2 Der zusätzliche Mietaufwand von Fr. 1 100 000.- während der Bau- und
-Umzugsphase wird genehmigt.
-2.
-1 Zur Deckung der Kosten wird ein Kredit von Fr. 58 300 000.- gewährt.
-2 Der Kredit wird der Investitionsrechnung belastet und ab dem Jahr 2009
-innert 10 Jahren abgeschrieben.
-3.
-1 Der Kantonsrat gewährt Nachtragskredite für Mehrkosten, die auf
-ausserordentliche, nicht vorhersehbare Umstände zurückgehen,
-abschliessend.
-2 Mehrkosten infolge ausgewiesener Teuerung bedürfen keines
-Nachtragskredits.
-4.
-1 Die Regierung wird ermächtigt, im Rahmen des Kostenvoranschlags
-Änderungen am Projekt zu beschliessen, soweit diese aus betrieblichen oder
-architektonischen Gründen notwendig sind und das Gesamtprojekt dadurch
-nicht wesentlich umgestaltet wird.
-5.
-1 Dieser Erlass untersteht dem obligatorischen Finanzreferendum. 3
-Die Präsidentin des Kantonsrates:
-Marie-Theres Huser
-Der Staatssekretär:
-Martin Gehrer
-Die Regierung des Kantons St.Gallen
-erklärt:4
-Der Kantonsratsbeschluss über Erwerb sowie Neu- und Umbau von
-Liegenschaften am Oberen Graben und an der Frongartenstrasse in St.Gallen5
-ist in der Volksabstimmung vom 1. Juni 2008 mit 73 150 Ja- gegen 29 914
-Nein-Stimmen angenommen worden6 und demnach am 1. Juni 2008
-rechtsgültig geworden.
-Der Erlass wird ab 2. Juni 2008 angewendet.
-St.Gallen, 24. Juni 2008
-Die Präsidentin der Regierung:
-Heidi Hanselmann
-Der Vizestaatssekretär:
-Georg Wanner
+hat von der Botschaft der Regierung vom 14. August 2007[^1] Kenntnis genommen und
 
-1 Vom Kantonsrat erlassen am 20. Februar 2008, in der Volksabstimmung
+beschliesst:[^2]
 
-angenommen und rechtsgültig geworden am 1. Juni 2008; in Vollzug ab
-2. Juni 2008.
-2 ABl 2007, 2544.
-3 Art. 6 RIG, sGS 125.1.
-4 Siehe ABl 2008, 2513 f.
-5 Abstimmungsvorlage siehe ABl 2008, 1730 ff.
-6 Abstimmungsergebnis siehe ABl 2008, 2168 ff.
+###### Ziff. 1
+
+<sup>1</sup> Projekt und Kostenvoranschlag von Fr. 57 200 000.– für Erwerb sowie Neu- und Umbau von Liegenschaften am Oberen Graben und an der Frongartenstrasse in St.Gallen werden genehmigt.
+
+<sup>2</sup> Der zusätzliche Mietaufwand von Fr. 1 100 000.– während der Bau- und Umzugsphase wird genehmigt.
+
+###### Ziff. 2
+
+<sup>1</sup> Zur Deckung der Kosten wird ein Kredit von Fr. 58 300 000.– gewährt.
+
+<sup>2</sup> Der Kredit wird der Investitionsrechnung belastet und ab dem Jahr 2009 innert 10 Jahren abgeschrieben.
+
+###### Ziff. 3
+
+<sup>1</sup> Der Kantonsrat gewährt Nachtragskredite für Mehrkosten, die auf ausserordentliche, nicht vorhersehbare Umstände zurückgehen, abschliessend.
+
+<sup>2</sup> Mehrkosten infolge ausgewiesener Teuerung bedürfen keines Nachtragskredits.
+
+###### Ziff. 4
+
+<sup>1</sup> Die Regierung wird ermächtigt, im Rahmen des Kostenvoranschlags Änderungen am Projekt zu beschliessen, soweit diese aus betrieblichen oder architektonischen Gründen notwendig sind und das Gesamtprojekt dadurch nicht wesentlich umgestaltet wird.
+
+###### Ziff. 5
+
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^3]
+
+nGS 43–111
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 43–111 | 01.06.2008 | 02.06.2008 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 01.06.2008 | 02.06.2008 | Erlass | Grunderlass | 43–111 |
+
+[^1]: ABl 2007, 2544.
+[^2]: Vom Kantonsrat erlassen am 20. Februar 2008, in der Volksabstimmung angenommen worden und rechtsgültig geworden am 1. Juni 2008; in Vollzug ab 2. Juni 2008.
+[^3]: Art. 6 RIG, sGS 125.1.
