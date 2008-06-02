@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "903"
 title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57484/de"
+version: "2008-06-03"
+source: "https://www.lexfind.ch/tolv/57487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10881"
 format: "pdf"
 ---
@@ -1172,18 +1172,20 @@ Bodenrecht 59 zu verlangen.
 
 Entwicklung der Verkaufspreise
 
-1 Das Schatzungsamt verfolgt die Entwicklung der Verkaufspreise landwirtschaftlicher Grundstücke und
+1 Die Abteilung Immobilienbewertung der Dienststelle Steuern 59a verfolgt die Entwicklung der
 
-Gewerbe und führt die notwendigen Erhebungen durch.
+Verkaufspreise landwirtschaftlicher Grundstücke und Gewerbe und führt die notwendigen Erhebungen
+durch.
 
-2 Es stellt der Dienststelle Landwirtschaft und Wald die Daten zur Verfügung, welche diese für den Vollzug
+2 Sie stellt der Dienststelle Landwirtschaft und Wald die Daten zur Verfügung, welche diese für den Vollzug
 
 des bäuerlichen Bodenrechts benötigt. 60
 § 110
 
 Schätzung des Ertragswertes
 
-Die Schätzung des Ertragswertes wird vom Schatzungsamt durchgeführt oder genehmigt.
+Die Schätzung des Ertragswertes wird von der Abteilung Immobilienbewertung der Dienststelle Steuern
+durchgeführt oder genehmigt.
 
 3. Landwirtschaftliche Pacht
 
@@ -1225,7 +1227,6 @@ Anerkennung und Bestreitung, Klage
 1 Das Vorpachtrecht gilt als anerkannt, wenn es die Verpächterin oder der Verpächter nicht innert 30 Tagen
 
 seit Empfang der Ausübungserklärung unter Angabe der Gründe gegenüber der vorpachtsberechtigten Person
-
 schriftlich bestreitet.
 
 2 Bestreitet die Verpächterin oder der Verpächter das Vorpachtrecht, kann der Nachkomme innert 30 Tagen
@@ -1328,7 +1329,6 @@ Ein Ausschluss ist nur aus wichtigen Gründen zulässig. 68a
 2. Förderungsmassnahmen
 
 §§ 125 und 126 68b
-
 § 127
 
 Förderung arbeitsteiliger Produktion
@@ -1386,7 +1386,6 @@ c.
 organisiert und überwacht die amtliche Weinlesekontrolle,
 
 d. behandelt Gesuche um Pflanzbewilligungen,
-
 e.
 
 führt einen Rebbaukataster und ein Reblagenverzeichnis.
@@ -1441,7 +1440,6 @@ Finanzhilfen
 
 Der Kanton unterstützt Massnahmen gemäss der Verordnung über den Schutz von Ursprungsbezeichnungen
 und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche
-
 Erzeugnisse vom 28. Mai 1997 81 im Rahmen der verfügbaren Mittel durch Finanzhilfen.
 
 2. Elementarschäden
@@ -1492,8 +1490,8 @@ b. Veranstaltungen und landwirtschaftliche Ausstellungen von regionaler und übe
 gemäss § 85 des Kantonalen Landwirtschaftsgesetzes,
 c. Massnahmen zur Einsparung von Energie und zur Produktion von Alternativenergien in der
 Landwirtschaft gemäss § 86 des Kantonalen Landwirtschaftsgesetzes,
-d. Selbsthilfe- und Sozialmassnahmen gemäss § 90 des Kantonalen Landwirtschaftsgesetzes,
 
+d. Selbsthilfe- und Sozialmassnahmen gemäss § 90 des Kantonalen Landwirtschaftsgesetzes,
 e. Tätigkeiten zur Erhaltung und Fortentwicklung der bäuerlichen Kultur gemäss § 92 des Kantonalen
 Landwirtschaftsgesetzes.
 
@@ -1548,6 +1546,7 @@ p. Vollziehungsverordnung zum Bundesratsbeschluss über die Ausrichtung von Beit
 Kälbermäster vom 1. Mai 1972 99 ,
 q. Beschluss über die Festsetzung der Bergzuschläge für die Viehversicherung vom 23. November 195 9 100
 ,
+
 r.
 
 Beschluss über die Unterstützung der Pferdeversicherung vom 3. Januar 196 3 101 ,
@@ -1665,15 +1664,18 @@ Bezeichnung «Kantonsforstamt» durch «Dienststelle Landwirtschaft und Wald» e
 April 2004 (G 2004 254), aufgehoben.
 58a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 59 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+59a Gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 109 und 110 die Bezeichnung
+«Schatzungsamt»durch die Bezeichnung «Abteilung Immobilienbewertung der Dienststelle Steuern» ersetzt. Die Änderung trat am 3. Juni
+2008 in Kraft.
 60 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 61 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 62 Der Zwischentitel «1. Ökologie in der Landwirtschaft» und § 116 wurden durch Änderung vom 17. Dezember 2002, in Kraft seit dem 1.
 Januar 2003 (G 2002 667), aufgehoben.
 63 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 64 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
+
 65 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 65a Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 435).
-
 66 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 254).
 67 Aufgehoben durch Änderung vom 18. Juni 1999, in Kraft seit dem 1. Juli 1999 (G 1999 207).
 68 Fassung gemäss Änderung vom 25. September 2001, in Kraft seit dem 1. Januar 2002 (G 2001 469).
@@ -1702,9 +1704,9 @@ seit dem 1. April 2004 (G 2004 254), aufgehoben.
 85 G 1978 101 (SRL Nr. 430)
 86 G 1993 436 (SRL Nr. 906)
 87 G 1986 180 (SRL Nr. 908)
+
 88 G 1990 425 (SRL Nr. 909)
 89 V XVI 594 (SRL Nr. 910)
-
 90 G 1982 208 (SRL Nr. 915)
 91 V XIV 570 (SRL Nr. 916)
 92 V XIII 495 (SRL Nr. 917)
