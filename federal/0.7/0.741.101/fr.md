@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-fr-pdf-a.pdf"
+version: "2008-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20080605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20080605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entré en vigueur pour la Suisse le Il décembre 1992
 
-(Etat le 28 mars 2006)
+(Etat le 8 novembre 2008)
 
 Les Parties contractantes,
 Parties à la Convention sur la circulation routière ouverte à la signature à Vienne le 8
@@ -922,7 +922,7 @@ internationale sur leurs territoires de toute automobile d’une masse maximum a
 
 Circulation routière
 
-Champ d’application de l’accord le 25 juin 2004
+Champ d'application le 8 novembre 20085
 Etats parties
 
 Ratification
@@ -930,6 +930,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Albanie
 Allemagne*
 Autriche*
 Bélarus*
@@ -948,84 +951,70 @@ Lettonie
 Lituanie
 Luxembourg
 Macédoine
+Moldova*
 Monaco
+Monténégro
+Pays-Bas* a
 Pologne
 République tchèque
 Roumanie*
 Russie*
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Suède*
-Suisse
-Ukraine*
 
+27 octobre
+2005 A
 3 août
-11 août
-17 décembre
-16 novembre
-1er septembre
-28 décembre
-23 novembre
-3 novembre
-14 mars
-1er avril
-16 janvier
-18 décembre
-16 mars
-2 octobre
-7 décembre
-31 janvier
-25 novembre
-20 décembre
-6 juin
-23 août
-2 juin
-9 décembre
-27 septembre
-12 mars
-28 mai
-1er juillet
-25 juillet
-11 décembre
-30 décembre
-
-*
-
-22
-
-Entrée en vigueur
-
 1978
+11 août
 1981
-1974 A
-1988
-1993 S
-1978 A
-1992 S
-1986
+17 décembre 1974 A
+16 novembre 1988
+1er septembre 1993 S
+28 décembre 1978 A
+23 novembre 1992 S
+3 novembre 1986
+14 mars
 2003 A
+1er avril
 1985
+16 janvier
 1974
-1986 A
+18 décembre 1986 A
+16 mars
 1976
+2 octobre
 1996 A
-2001 A
+7 décembre 2001 A
+31 janvier
 1992 A
-1975
-1999 S
+25 novembre 1975
+20 décembre 1999 S
+25 avril
+2007 A
+6 juin
 1978 A
+23 octobre
+2006 S
+8 novembre 2007 A
+23 août
 1984 A
+2 juin
 1993 S
-1980
-1974 A
+9 décembre 1980
+27 septembre 1974 A
+12 mars
 2001 S
+28 mai
 1993 S
+1 juillet
 1992 S
+25 juillet
 1985
-1991
-1974 A
 
+27 octobre
 3 août
 11 août
 7 juin
@@ -1044,18 +1033,24 @@ Entrée en vigueur
 31 janvier
 7 juin
 17 novembre
+25 avril
 7 juin
+3 juin
+8 novembre
 23 août
 1er janvier
 9 décembre
 7 juin
 27 avril
 1er janvier
-25 juin
+1er juin
 25 juillet
-11 décembre
-7 juin
 
+5
+
+22
+
+2006
 1979
 1982
 1979
@@ -1074,7 +1069,10 @@ Entrée en vigueur
 1993
 1979
 1991
+2008
 1979
+2006
+2008
 1985
 1993
 1981
@@ -1083,6 +1081,39 @@ Entrée en vigueur
 1993
 1991
 1986
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+0.741.101
+
+Accord européen
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Suisse
+Ukraine*
+
+11 décembre
+30 décembre
+
+*
+
+a
+
+Entrée en vigueur
+
+1991
+1974 A
+
+11 décembre
+7 juin
+
 1992
 1979
 
@@ -1091,3 +1122,12 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+23
+
+0.741.101
+
+24
+
+Circulation routière

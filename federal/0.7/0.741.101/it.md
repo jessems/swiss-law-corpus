@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l'8 novembre 1968 (con. All.)"
 lang: "it"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-it-pdf-a.pdf"
+version: "2008-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20080605/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20080605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 28 marzo 2006)
+(Stato 8 novembre 2008)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla circolazione stradale aperta alla firma a Vienna
@@ -920,7 +920,7 @@ efficaci per la guida d’inverno.»
 
 Acc. europeo
 
-Campo d’applicazione dell’accordo del 25 giugno 2004
+Campo d'applicazione l'8 novembre 20086
 Stati partecipanti
 
 Ratifica
@@ -928,6 +928,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Austria*
 Belarus*
 Belgio
@@ -946,11 +947,14 @@ Lettonia
 Lituania
 Lussemburgo
 Macedonia
+Moldova*
 Monaco
+Montenegro
+Paesi Bassi* a
 Polonia
 Romania*
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Svezia*
@@ -958,6 +962,7 @@ Svizzera
 Ucraina*
 Ungheria*
 
+27 ottobre
 11 agosto
 17 dicembre
 16 novembre
@@ -976,13 +981,16 @@ Ungheria*
 31 gennaio
 25 novembre
 20 dicembre
+25 aprile
 6 giugno
+23 ottobre
+8 novembre
 23 agosto
 9 dicembre
 27 settembre
 12 marzo
 28 maggio
-1 luglio
+1° luglio
 25 luglio
 11 dicembre
 30 dicembre
@@ -990,8 +998,13 @@ Ungheria*
 
 *
 
+a
+
+6
+
 Entrata in vigore
 
+2005 A
 1981
 1974 A
 1988
@@ -1010,7 +1023,10 @@ Entrata in vigore
 1992 A
 1975
 1999 S
+2007 A
 1978 A
+2006 S
+2007 A
 1984 A
 1980
 1974 A
@@ -1022,6 +1038,7 @@ Entrata in vigore
 1974 A
 1976
 
+27 ottobre
 11 agosto
 7 giugno
 16 novembre
@@ -1040,7 +1057,10 @@ Entrata in vigore
 31 gennaio
 7 giugno
 17 novembre
+25 aprile
 7 giugno
+3 giugno
+8 novembre
 23 agosto
 9 dicembre
 7 giugno
@@ -1052,6 +1072,7 @@ Entrata in vigore
 7 giugno
 7 giugno
 
+2006
 1982
 1979
 1989
@@ -1070,7 +1091,10 @@ Entrata in vigore
 1993
 1979
 1991
+2008
 1979
+2006
+2008
 1985
 1981
 1979
@@ -1083,52 +1107,19 @@ Entrata in vigore
 1979
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 21
 
 0.741.101
 
-Circolazione stradale
-
-Comunicazioni delle Parti contraenti6
-Germania
-La Repubblica federale di Germania accetta gli emendamenti proposti dalla Polonia
-all’Accordo europeo del 1° maggio 1971 che completa la Convenzione sulla circolazione stradale dell’8 novembre 1968 con le seguenti riserve:
-1.
-
-La Repubblica federale di Germania non si considera vincolata, per determinate categorie di veicoli, dal punto 10 dell’allegato relativo all’articolo Il
-della Convenzione (Sorpasso e circolazione in file).
-
-2.
-
-La Repubblica federale di Germania non si considera vincolata dal punto
-18b) dell’allegato relativo all’articolo 23 della Convenzione (Fermata e sosta), nella misura in cui la patente deve menzionare il nome del proprietario.
-
-3.
-
-La Repubblica federale di Germania non si considera vincolata, per quanto
-concerne le strade che possono essere assimilate ad autostrade, dal punto
-19b) dell’allegato relativo al paragrafo addizionale all’articolo 25, da inserire
-immediatamente dopo il paragrafo 3.
-
-Danimarca
-Il Governo danese accetta gli emendamenti proposti, salvo per quanto concerne
-l’articolo 11 paragrafo 11a) (punto 10), che respinge.
-Finlandia
-La Finlandia ha espresso le seguenti riserve, conformemente al paragrafo 2
-dell’articolo 11 dell’Accordo:
-La Finlandia non si considera vincolata dal primo periodo del comma a) dell’emendamento proposto nel paragrafo 10 dell’allegato all’Accordo europeo (concernente
-l’articolo 11 della Convenzione).
-La Finlandia non si considera vincolata dal comma f) del nuovo paragrafo 20bis
-proposto nell’allegato all’Accordo europeo (concernente l’articolo 27bis della Convenzione).
-
-6
-
 22
 
-RU 1993 3433. Queste comunicazioni si riferiscono alle modificazioni degli emendamenti
-entrati in vigore per la Svizzera il 28 agosto 1993.
+Circolazione stradale
