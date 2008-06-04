@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über den Strassenverkehr, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-de-pdf-a.pdf"
+version: "2008-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20080605/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20080605-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 28. März 2006)
+(Stand am 8. November 2008)
 
 Die Vertragsparteien,
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -837,13 +837,20 @@ Strassenverkehr
 andere gleichermassen wirksame Vorrichtungen bei winterlichen Verhältnissen mit
 sich führen.»
 
-Geltungsbereich des Zusatzübereinkommens am 25. Juni 2004
+20
+
+0.741.101
+
+Europäisches Zusatzübereinkommen
+
+Geltungsbereich am 8. November 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Albanien
 Belarus*
 Belgien
 Bosnien und Herzegowina
@@ -860,7 +867,10 @@ Lettland
 Litauen
 Luxemburg
 Mazedonien
+Moldau*
 Monaco
+Montenegro
+Niederlande* a
 Österreich*
 Polen
 Rumänien*
@@ -874,6 +884,7 @@ Tschechische Republik
 Ukraine*
 Ungarn*
 
+27. Oktober
 17. Dezember
 16. November
 1. September
@@ -890,7 +901,10 @@ Ungarn*
 31. Januar
 25. November
 20. Dezember
+25. April
 6. Juni
+23. Oktober
+8. November
 11. August
 23. August
 9. Dezember
@@ -906,10 +920,13 @@ Ungarn*
 
 *
 
-20
+a
 
-In-Kraft-Treten
+6
 
+Inkrafttreten
+
+2005 B
 1974 B
 1988
 1993 N
@@ -926,7 +943,10 @@ In-Kraft-Treten
 1992 B
 1975
 1999 N
+2007 B
 1978 B
+2006 N
+2007 B
 1981
 1984 B
 1980
@@ -940,6 +960,7 @@ In-Kraft-Treten
 1974 B
 1976
 
+27. Oktober
 7. Juni
 16. November
 6. März
@@ -956,7 +977,10 @@ In-Kraft-Treten
 31. Januar
 7. Juni
 17. November
+25. April
 7. Juni
+3. Juni
+8. November
 11. August
 23. August
 9. Dezember
@@ -970,6 +994,7 @@ In-Kraft-Treten
 7. Juni
 7. Juni
 
+2006
 1979
 1989
 1992
@@ -986,7 +1011,10 @@ In-Kraft-Treten
 1993
 1979
 1991
+2008
 1979
+2006
+2008
 1982
 1985
 1981
@@ -1004,3 +1032,15 @@ Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+21
+
+0.741.101
+
+22
+
+Strassenverkehr
