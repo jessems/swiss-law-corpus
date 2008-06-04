@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "123.200"
 title: "Verordnung betreffend Einführung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180746/de"
+version: "2008-06-05"
+source: "https://www.lexfind.ch/tolv/180747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32092"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ SR 120.
 SR 120.2.
 
 1
-1. 1. 2007 75
+1. 10. 2008 80
 
 123.200
 
@@ -111,7 +111,7 @@ Innere Sicherheit. V
 
 7
 
-Zuständig für die Überprüfung der Rechtmässigkeit des Polizeigewahrsams ist die Haftrichterin oder der Haftrichter. Für die Überprüfung der Rechtmässigkeit des Polizeigewahrsams ist § 68 der Strafprozessordnung analog anwendbar.
+Zuständig für die Überprüfung der Rechtmässigkeit des Polizeigewahrsams ist das Verwaltungsgericht3).
 8
 Die Kantonspolizei meldet dem Bundesamt für Polizei, Hauptabteilung Dienst für Analyse und Prävention, die auf dem Kantonsgebiet
 verfügten resp. wieder aufgehobenen Polizeigewahrsame. Sie meldet
@@ -120,10 +120,15 @@ entsprechenden Strafentscheide.
 Rechtsmittel
 § 5. Gegen Verfügungen gemäss §§ 2 und 3 dieser Verordnung kann
 die betroffene Person Rekurs erheben. Die einschlägigen Bestimmungen des Organisationsgesetzes sowie des Verwaltungsrechtspflegegesetzes sind analog anwendbar.
-§ 6. Gegen Entscheide der Haftrichterin oder des Haftrichters gemäss § 4 Abs. 7 dieser Verordnung kann die betroffene Person innert
-10 Tagen Beschwerde beim Appellationsgericht erheben. Die einschlägigen Bestimmungen der Strafprozessordnung sind analog anwendbar.
+§ 6.4)
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2007
 wirksam.
 
+3)
+4)
+
+§ 4 Abs. 7 in der Fassung des RRB vom 27. 5. 2008 (wirksam seit 5. 6. 2008).
+§ 6 aufgehoben durch RRB vom 27. 5. 2008 (wirksam seit 5. 6. 2008).
+
 3
-1. 1. 2007 75
+1. 10. 2008 80
