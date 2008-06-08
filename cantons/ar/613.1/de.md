@@ -3,251 +3,97 @@ jurisdiction: "AR"
 number: "613.1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/7504/de"
+version: "2008-06-09"
+source: "https://www.lexfind.ch/tolv/187001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2063"
 format: "pdf"
 ---
 
-772
+Anhang
+1086
 
-Ausserrhodische Gesetzessammlung
+AusserrhodischeGesetzessammlung
+Gesetzessammlung
+Ausserrhodische
 
 613.1
 
 Gesetz
-über den Finanzausgleich
-zwischen dem Kanton und den Gemeinden
+über den Finanzausgleich zwischen
+dem Kanton und den Gemeinden
 (Finanzausgleichsgesetz)
-vom 13. Mai 2002
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 104 der Verfassung des Kantons Appenzell A.Rh. vom
-30. April 1995,1)
-beschliesst:
-I. Allgemeine Bestimmungen
-Art. 1
-
-Geltungsbereich
-
-Dieses Gesetz regelt den Finanzausgleich zwischen dem Kanton und den Gemeinden.
+Änderung vom 1. Juni 2008
+Die Stimmberechtigten von Appenzell Ausserrhoden
+beschliessen:
+I.
+Das Gesetz vom 13. Mai 2002 über den Finanzausgleich zwischen dem Kanton und den Gemeinden (Finanzausgleichsgesetz) wird wie folgt geändert:
 Art. 2
-
-Grundsatz
-
-1
-
-Durch einen Finanzausgleich ist ein ausgewogenes Verhältnis der Steuerbelastung unter den Gemeinden anzustreben.2)
-2
-Gemeinden mit einer unterdurchschnittlichen Steuerkraft erhalten aus dem
-Finanzausgleich Mittel für eine Mindestausstattung.
-3
-Gemeinden mit einer überdurchschnittlichen Anzahl Lernender erhalten aus
-dem Finanzausgleich Mittel für einen Schulkostenausgleich.
+(Abs. 1–3 unverändert)
+3bis
+Gemeinden mit überdurchschnittlichen Nettoaufwendungen bei den Geldleistungen für die wirtschaftliche Sozialhilfe1) erhalten aus dem Finanzausgleich Mittel für einen Soziallastenausgleich.
 4
-Der Finanzausgleich wird durch den Kanton und über einen Disparitätenabbau von Gemeinden mit überdurchschnittlicher Steuerkraft finanziert.
-5
-Die Durchführung des Finanzausgleichs obliegt dem Kanton.
+
+Der Finanzausgleich wird durch den Kanton sowie von Gemeinden mit überdurchschnittlicher Steuerkraft oder mit unterdurchschnittlichen Nettoaufwendungen bei den Geldleistungen für die wirtschaftliche Sozialhilfe finanziert.
+(Abs. 5 unverändert)
 Art. 3
-
-Steuerkraft
-
-1
-
-Die Steuerkraft der Gemeinden wird in Franken pro Einwohnerin bzw. Einwohner bestimmt.
-
-1)
-2)
-
-Kantonsverfassung (KV; bGS 111.1)
-Vgl. Art. 104 KV
-
-1
-
-613.1
-
-Finanzausgleichsgesetz
-
-772
+(Abs. 1 unverändert)
 
 2
 
 Basis für die Berechnung der Steuerkraft einer Gemeinde bildet die Summe
 aus:
-a) dem Ertrag einer Steuereinheit1) der ordentlichen Steuern;
-b) dem durch den mittleren Steuerfuss der natürlichen Personen aller Gemeinden dividierten Ertrag der Spezialsteuern.
+(lit. a unverändert)
 
-3
+1)
 
-Die ordentlichen Steuern umfassen die Einkommens- und Vermögenssteuern einschliesslich den Quellensteuern der natürlichen Personen sowie
-die Gewinn- und Kapitalsteuern der juristischen Personen. Eingeschlossen
-sind ebenfalls die Nach- und Strafsteuern.
+Art. 14 Sozialhilfegesetz (bGS 851.1)
+
+1
+
+613.1
+
+Finanzausgleichsgesetz
+
+1086
+
+abis) dem Gemeindeanteil am Kantonsertrag der Gewinnsteuern der Kapitalgesellschaften und Genossenschaften1) dividiert durch den Steuerfuss des
+Kantons;
+(lit. b unverändert)
+(Abs. 3–8 unverändert)
+
+Art. 6a
+
+Soziallastenausgleich
+
+1
+
+Gemeinden, deren Nettoaufwendungen bei den Geldleistungen für die wirtschaftliche Sozialhilfe über dem Mittel aller Gemeinden liegen, erhalten Beiträge aus dem Finanzausgleich. Der Beitragsanspruch richtet sich nach ihrer
+Steuerkraft.
+
+2
+
+Gemeinden, deren Nettoaufwendungen bei den Geldleistungen für die wirtschaftliche Sozialhilfe unter dem Mittel aller Gemeinden liegen, leisten Beiträge an den Finanzausgleich.
+
+Art. 7
+(Abs. 1–3 unverändert)
 4
-Die Berechnung des Ertrages einer Steuereinheit basiert auf dem Nettosteuerertrag. Dieser errechnet sich ausgehend vom Total der während eines
-Jahres in Rechnung gestellten Steuern für das laufende Jahr und die Vorjahre durch die Berücksichtigung der verbuchten Zinsen, Erlasse und Verluste
-sowie Skonti.
-5
-Die Spezialsteuern umfassen die Erbschafts- und Schenkungssteuern, die
-Grundstückgewinn- sowie die Handänderungssteuern.
-6
-Die massgebende Steuerkraft einer Gemeinde entspricht dem gesamten
-Steuerertrag gemäss Abs. 2 dividiert durch die Anzahl Einwohnerinnen und
-Einwohner.
-7
-Das Mittel der Steuerkraft aller Gemeinden entspricht der Summe des
-gesamten Steuerertrages gemäss Abs. 2 aller Gemeinden dividiert durch die
-Anzahl Einwohnerinnen und Einwohner aller Gemeinden.
-8
-Das Mittel des Steuerfusses mehrerer oder aller Gemeinden wird nach der
-Anzahl Einwohnerinnen und Einwohner gewichtet.
-Art. 4
 
-Mindestausstattung
+Grundlage für den Soziallastenausgleich bilden die Nettoaufwendungen aus
+den Geldleistungen für die wirtschaftliche Sozialhilfe, die Zahl der Einwohnerinnen und Einwohner und die Steuerkraft der Gemeinde.
 
-Jede Gemeinde hat zur Erfüllung ihrer Aufgaben Anrecht auf eine Mindestausstattung an Steuerkraft. Diese wird in einem Minimalanteil am Mittel
-der Steuerkraft aller Gemeinden festgelegt.
-Art. 5
-
-Disparitätenabbau
-
-Gemeinden, deren Steuerkraft über dem Mittel aller Gemeinden liegt, leisten
-finanzielle Beiträge an den Finanzausgleich. Diese Beiträge werden in einem
-Anteil an der über dem Mittel aller Gemeinden liegenden Steuerkraft bestimmt.
 1)
 
 2
 
-vgl. Art. 2 des Steuergesetzes (bGS 621.11)
+Art. 77 Steuergesetz (bGS 621.11)
 
-772
-Art. 6
+1086
 
 Finanzausgleichsgesetz
 
 613.1
 
-Schulkostenausgleich
-
-Gemeinden, deren Anteil Lernende pro Einwohnerin bzw. Einwohner über
-dem Mittel aller Gemeinden liegt, erhalten Beiträge aus dem Finanzausgleich.
-Der Beitragsanspruch richtet sich nach ihrer Steuerkraft.
-Art. 7
-
-Berechnungsgrundlagen und Bemessungsverfahren
-
-1
-
-Grundlage für alle Berechnungen und Bemessungen ist das Mittel der drei
-Vorjahre.
-2
-Grundlage für die Festlegung der Mindestausstattung sowie des Disparitätenabbaus ist die Steuerkraft pro Einwohnerin bzw. Einwohner der Gemeinde.
-3
-Grundlage für die Festlegung des Schulkostenausgleichs ist die Gesamtzahl der Lernenden, die Zahl der Einwohnerinnen und Einwohner und die
-Steuerkraft der Gemeinde.
-
-II. Mindestausstattung
-Art. 8
-
-Anspruch auf Beiträge aus dem Finanzausgleich
-
-1
-
-Unterschreitet die Steuerkraft pro Einwohnerin bzw. Einwohner einer Gemeinde die in Art. 9 festgelegte Mindestausstattung, hat sie Anspruch auf
-Beiträge aus dem Finanzausgleich.
-
-2
-
-Der Betrag der Unterschreitung der Mindestausstattung gemäss Art. 9,
-multipliziert mit der Anzahl der Einwohnerinnen und Einwohner der Gemeinde und dem Steuerfuss für die Mindestausstattung, ergibt den Beitrag aus
-dem Finanzausgleich.
-
-3
-
-Der Anspruch der Gemeinde wird um 7,5 % gekürzt, um einen Anreiz für
-eigene Anstrengungen zur Steuerkraftverstärkung zu setzen.
-
-4
-
-Der Steuerfuss für die Mindestausstattung entspricht dem Mittel der
-Steuerfüsse für natürliche Personen aller anspruchsberechtigten Gemeinden,
-abgerundet auf den nächsten Zehntel.
-Art. 9
-
-Bemessung
-
-Die Mindestausstattung wird für jede Gemeinde aufgrund ihrer Anzahl Einwohnerinnen und Einwohner in Prozent der mittleren Steuerkraft aller Gemeinden festgelegt.
-3
-
-613.1
-
-Einwohnerinnen/Einwohner
-in der Gemeinde
-501
-626
-751
-876
-1001
-1251
-1501
-1751
-
-772
-
-Finanzausgleichsgesetz
-
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-bis
-über
-
-500
-625
-750
-875
-1000
-1250
-1500
-1750
-2000
-2000
-
-Mindestausstattung
-95.00 %
-94.00 %
-93.00 %
-92.00 %
-91.00 %
-90.00 %
-88.75 %
-87.50 %
-86.25 %
-85.00 %
-
-III. Disparitätenabbau und Steuerkraftabschöpfung
-Art. 10
-
-Verpflichtung zur Leistung von Beiträgen an den Finanzausgleich
-
-1
-
-Liegt die Steuerkraft pro Einwohnerin bzw. Einwohner einer Gemeinde über
-dem Mittel aller Gemeinden, leistet sie von dem das Mittel übersteigenden
-Betrag gemäss Art. 11 einen Beitrag an den Finanzausgleich.
-2
-Der das Mittel übersteigende Betrag, multipliziert mit dem Abschöpfungsgrad gemäss Art. 11, der Anzahl der Einwohnerinnen und Einwohner der Gemeinde und dem Steuerfuss für den Disparitätenabbau, ergibt den Beitrag an
-den Finanzausgleich.
-3
-Der Steuerfuss für den Disparitätenabbau entspricht dem Mittel der
-Steuerfüsse für natürliche Personen aller beitragenden Gemeinden, abgerundet auf den nächsten Zehntel.
 Art. 11
-
-Bemessung
-
 Die Steuerkraftabschöpfung wird für jede Gemeinde in Prozent ihres Anteils
 über der mittleren Steuerkraft aller Gemeinden festgelegt.
 Steuerkraftanteil am Mittelwert
@@ -257,7 +103,9 @@ Steuerkraftanteil am Mittelwert
 115.01
 120.01
 125.01
-4
+130.01
+135.01
+140.01
 
 bis
 bis
@@ -265,6 +113,10 @@ bis
 bis
 bis
 bis
+bis
+bis
+bis
+über
 
 105.00 %
 110.00 %
@@ -272,53 +124,29 @@ bis
 120.00 %
 125.00 %
 130.00 %
-
-Abschöpfungsgrad
-(Progression)
-10.00 %
-11.00 %
-12.00 %
-13.00 %
-14.00 %
-15.00 %
-
-772
-130.01
-135.01
-140.01
-
-613.1
-
-Finanzausgleichsgesetz
-bis
-bis
-bis
-über
-
 135.00 %
 140.00 %
 150.00 %
 150.00 %
 
+Abschöpfungsgrad
+(Progression)
+15.00 %
 16.00 %
 17.00 %
 18.00 %
+19.00 %
 20.00 %
+21.00 %
+22.00 %
+23.00 %
+25.00 %
 
-IV. Schulkostenausgleich
-Art. 12
-
-Anspruch auf den Schulkostenausgleich
-
-Gemeinden, deren Anzahl Lernende über dem Mittel aller Gemeinden liegt,
-haben Anspruch auf einen Schulkostenausgleich gemäss Art. 13.
 Art. 13
-
-Bemessung
-
 Der Schulkostenausgleich wird für jede Gemeinde aufgrund der Anzahl Lernender pro Einwohnerin bzw. Einwohner über dem Mittel aller Gemeinden sowie aufgrund der Steuerkraft der Gemeinde, gemessen am Mittel aller Gemeinden, festgelegt.
-Anteil Lernender pro Einwohnerin/
-Einwohner, gemessen am Mittel
+Anteil Lernender
+pro Einwohnerin / Einwohner
+gemessen am Mittel
 100.01
 102.51
 105.01
@@ -351,136 +179,282 @@ bis
 122.50 %
 122.50 %
 
-Steuerkraft gemessen am Mittel
-aller Gemeinden
-85.01
-100.01
-
-bis
-bis
-bis
-über
-
-85.00 %
-100.00 %
-115.00 %
-115.00 %
-
 Ausgleichsgrundbetrag
-pro Lernende/Lernenden
+pro Lernende / Lernenden
 über dem Mittel
-1000 Fr.
-1500 Fr.
-2000 Fr.
-2500 Fr.
 3000 Fr.
 3500 Fr.
 4000 Fr.
 4500 Fr.
 5000 Fr.
 5500 Fr.
-Ausgleichsanspruch in %
-des Grundbetrags
-100%
-70%
-40%
-10%
+6000 Fr.
+6500 Fr.
+7000 Fr.
+7500 Fr.
+3
+
+613.1
+
+Finanzausgleichsgesetz
+
+Steuerkraft
+gemessen am Mittel aller Gemeinden
+bis
+85.00 %
+85.01
+bis
+100.00 %
+100.01
+bis
+115.00 %
+über
+115.00 %
+
+1086
+
+Ausgleichsanspruch
+in % des Grundbetrags
+100.00 %
+70.00 %
+40.00 %
+10.00 %
+
+IVa. Soziallastenausgleich
+Art. 13a
+
+Anspruch auf und Verpflichtung zur Leistung an den Soziallastenausgleich
+
+1
+
+Überschreiten die Nettoaufwendungen aus den Geldleistungen für die wirtschaftliche Sozialhilfe pro Einwohnerin und Einwohner einer Gemeinde das
+Mittel aller Gemeinden, hat die Gemeinde Anspruch auf Leistungen aus dem
+Finanzausgleich gemäss Art. 13b. Das Mittel aller Gemeinden entspricht dem
+Faktor 1.00.
+
+2
+
+Unterschreiten die Nettoaufwendungen aus den Geldleistungen für die wirtschaftliche Sozialhilfe einer Gemeinde das Mittel aller Gemeinden, leistet die
+Gemeinde einen Beitrag an den Finanzausgleich gemäss Art. 13b.
+
+Art. 13b
+
+Bemessung
+
+1
+
+Der Anspruch aus dem Soziallastenausgleich wird für jede Gemeinde aufgrund ihrer Nettoaufwendungen aus den Geldleistungen für die wirtschaftliche Sozialhilfe über dem Mittel aller Gemeinden (grösser Faktor 1.00) sowie
+aufgrund der Steuerkraft, gemessen am Mittel aller Gemeinden, festgelegt.
+Faktor
+gemessen am Mittel
+1.01
+bis
+1.20
+1.21
+bis
+1.40
+1.41
+bis
+1.60
+1.61
+bis
+1.80
+1.81
+bis
+2.00
+über
+2.00
+
+4
+
+Ausgleichsgrundanspruch für die
+Nettoaufwendungen über dem Mittel
+50.00 %
+55.00 %
+60.00 %
+65.00 %
+70.00 %
+75.00 %
+
+1086
+
+Finanzausgleichsgesetz
+
+Steuerkraft
+gemessen am Mittel aller Gemeinden
+bis
+85.00 %
+85.01
+bis
+100.00 %
+100.01
+bis
+115.00 %
+über
+115.00 %
+
+613.1
+
+Ausgleichsanspruch
+in % des Grundanspruchs
+100.00 %
+70.00 %
+40.00 %
+10.00 %
+
+2
+
+Diejenigen Gemeinden, deren Nettoaufwendungen für die wirtschaftliche
+Sozialhilfe unter dem Mittel aller Gemeinden liegen (kleiner Faktor 1.00), leisten einen Beitrag an den Finanzausgleich. Massgebend für die Leistungspflicht einer Gemeinde ist die Summe der Ansprüche gemäss Abs. 1 im Verhältnis ihrer Anzahl Einwohnerinnen und Einwohner. Die Leistungspflicht einer
+Gemeinde endet in jedem Fall beim Faktor 1.00.
+
+Art. 14
+(Abs. 1 unverändert)
+2
+
+Er orientiert den Kantonsrat jährlich über die Wirksamkeit des Finanzausgleichs sowie den Stand der Aufgabenentflechtung zwischen Kanton und Gemeinden. Er zeigt gleichzeitig Lösungsmöglichkeiten für Verbesserungen
+auf.
+
+Art. 17
+Die Auszahlung der Leistungen des Kantons an die anspruchsberechtigten
+Gemeinden sowie die Verrechnung der geschuldeten Beiträge der Gemeinden mit der Steuerablieferung des Kantons erfolgen in der Regel per 30. Juni
+des laufenden Jahres.
+
+Art. 18
+Die Leistungen des Kantons dürfen 30 % und jene einer Gemeinde 45 % des
+Ertrags einer Steuereinheit nicht überschreiten. Sobald diese Bemessungsgrenzen überschritten werden, sind die Leistungen an die anspruchsberechtigten Gemeinden entsprechend zu kürzen.
+
 5
 
 613.1
 
+1086
+
 Finanzausgleichsgesetz
 
-772
-
-V. Vollzugsbestimmungen
-Art. 14
-
-Regierungsrat
-
-1
-
-Der Regierungsrat erlässt die zum Vollzug notwendigen Bestimmungen und
-beaufsichtigt den Vollzug dieses Gesetzes.
-2
-Er orientiert den Kantonsrat jährlich über die Wirksamkeit des Finanzausgleichs.
-Art. 15
-
-Finanzdirektion
-
-1
-
-Die Finanzdirektion vollzieht dieses Gesetz.
-Sie erstattet dem Regierungsrat regelmässig Bericht über die Wirksamkeit
-des Finanzausgleichs und des Vollzuges.
-
-2
-
-Art. 16
-
-Beratende Kommission
-
-Der Regierungsrat setzt zur Überprüfung der Wirksamkeit des Finanzausgleichs und des Vollzuges eine beratende Kommission ein.
-Art. 17
-
-Auszahlungsverfahren
-
-Die Auszahlung der Leistungen des Kantons an die anspruchsberechtigten
-Gemeinden sowie die Verrechnung der geschuldeten Beiträge der Gemeinden aus dem Disparitätenabbau mit der Steuerablieferung des Kantons erfolgen in der Regel per 30. Juni des laufenden Jahres.
-Art. 18
-
-Bemessungsgrenzen
-
-Die Leistungen des Kantons dürfen 25 % und jene einer Gemeinde 35 % des
-Ertrages einer Steuereinheit nicht überschreiten. Sobald diese Bemessungsgrenzen überschritten werden, sind die Leistungen an die anspruchsberechtigten Gemeinden entsprechend zu kürzen.
 Art. 19
+(Abs. 1–4 unverändert)
+5
+
+Die Nettoaufwendungen aus den Geldleistungen für die wirtschaftliche Sozialhilfe basieren auf den Jahresrechnungen der Gemeinden. Es werden nur
+die ausbezahlten und die zurückerstatteten Geldleistungen angerechnet.
+Nicht angerechnet werden insbesondere die Alimentenbevorschussung, die
+Aufwendungen für das Asyl- und Flüchtlingswesen und die Verwaltungskosten. Der Kanton erstellt in Zusammenarbeit mit den Gemeinden Richtlinien für
+den Kontenplan im Bereich Sozialhilfe.
+Art. 19a
+
+Härteausgleich
+
 1
 
-Zahlengrundlagen und Datenquellen
-
-Die Daten für die ordentlichen Steuern, die Erbschafts- und Schenkungssteuern sowie die Grundstückgewinnsteuern werden durch die Kantonale Steuerverwaltung ermittelt.
+An die Mehrbelastung der Gemeinden, die sich per Saldo aus der Revision
+von Gesetzen und Verordnungen infolge der NFA/KFA-Umsetzung sowie des
+Steuergesetzes1), des Nationalbankgoldgesetzes2), des Gesundheitsgesetzes3), des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung4)
+und des Soziallastenausgleichs ergibt, leistet der Kanton während vier Jahren
+nach Inkrafttreten der NFA fixe Beiträge in der Art eines Härteausgleichs.
 2
-Die Daten für die Handänderungssteuern sowie die Anzahl Einwohnerinnen
-und Einwohner werden bei den Gemeinden erhoben.
-3
-Die Anzahl Einwohnerinnen und Einwohner entspricht der Wohnbevölkerung am 31. Dezember und umfasst alle Personen mit zivilrechtlichem Wohn6
 
-772
+Als Härteausgleich erhalten diese Gemeinden folgende Zahlungen:
+
+Jahr
+Bühler
+Heiden
+Herisau
+Reute
+Schönengrund
+Speicher
+Teufen
+Trogen
+Urnäsch
+Waldstatt
+Walzenhausen
+Wolfhalden
+1)
+
+2008
+
+2009
+
+2010
+
+2011
+
+88 000
+434 000
+567 000
+7 000
+52 000
+98 000
+109 000
+170 000
+80 000
+279 000
+146 000
+62 000
+
+53 000
+299 000
+109 000
+3 000
+47 000
+44 000
+0
+127 000
+46 000
+197 000
+90 000
+31 000
+
+19 000
+165 000
+0
+0
+43 000
+0
+0
+84 000
+13 000
+115 000
+35 000
+0
+
+0
+30 000
+0
+0
+38 000
+0
+0
+40 000
+0
+33 000
+0
+0
+
+bGS 621.11
+Abl 2007, S. 449 ff., 827 f.
+3)
+bGS 811.11
+4)
+EG zum BBG (bGS 414.11)
+2)
+
+6
+
+1086
 
 Finanzausgleichsgesetz
 
 613.1
 
-sitz in der Gemeinde ohne Aufenthalterinnen und Aufenthalter mit zivilrechtlichem Wohnsitz in einer anderen Gemeinde.1)
-4
-Die Anzahl der Lernenden richtet sich nach den Erhebungen des Kantons
-für die Beiträge an die öffentlichen Volksschulen.2)
+II.
+Diese Änderung untersteht dem obligatorischen Referendum.
+Der Regierungsrat bestimmt das Inkrafttreten.1)
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 20
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung zu Art. 29 der Kantonsverfassung vom 17. Juni 1985 (Finanzausgleichsverordnung) 3) wird aufgehoben.
-Art. 21
-1
-2
-
-Referendum und Inkrafttreten
-
-Das Gesetz untersteht dem fakultativen Referendum. 4)
-Der Regierungsrat bestimmt das Inkrafttreten. 5)
-
-Eidgenössische Statistik des jährlichen Bevölkerungsstandes
-Vgl. Art. 45 des Gesetzes über Schule und Bildung (Schulgesetz; bGS 411.0)
-3)
-bGS 613.1 (lf. Nr. 189)
-4)
-Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom
-13. August 2002)
-5)
-1. Januar 2003 (RRB vom 13. August 2002)
 1)
-2)
+
+9. Juni 2008 (RRB vom 9. Juni 2008, Abl 2008, S. 551)
 
 7
+
+8
