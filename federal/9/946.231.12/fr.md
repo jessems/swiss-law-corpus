@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2007-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20071023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20071023-fr-pdf-a.pdf"
+version: "2008-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20080610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20080610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 23 octobre 2007)
+du 22 juin 2005 (Etat le 10 juin 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -222,14 +222,6 @@ ALIAS
 DATE/LIEU DE
 NAISSANCE
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 oct. 2007 (RO 2007 4757).
-
-PRÉNOM
-
-NOM
-
-A. Personnes physiques
-
 Known as:
 «Commandant Jérôme»
 
@@ -238,9 +230,18 @@ Congolese
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
-946.231.12
-Annexe5
-(art. 2, al. 1, et 4, al. 1)
+Nouvelle teneur selon le ch. I de l’O du DFE du 27 mai 2008, en vigueur depuis le 10 juin 2008 (RO 2008 2485).
+
+PRÉNOM
+
+NOM
+
+A. Personnes physiques
+
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues
+aux art. 2 et 4
+
+Commerce extérieur
 
 Former RCD-ML leader,
 exercising influence over
@@ -262,13 +263,13 @@ the FAPC, he exercises
 influence over policies and
 maintains command and
 control over the activities of
-FAPC forces, which have
 
 FONCTION/JUSTIFICATION
 
-Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+Annexe5
+(art. 2, al. 1, et 4, al. 1)
 
-Commerce extérieur
+946.231.12
 
 5
 
@@ -276,62 +277,77 @@ PRÉNOM
 
 Germain
 
-Kisoni
-
 Thomas
+
+Khawa Panga
 
 NOM
 
 KATANGA
 
-KAMBALE
-
 LUBANGA
+
+MANDRO
 
 Mesures à l'encontre du Congo
 
-Kambale KISONI
+Kawa Mandro
 
-Kidubai
+Kawa Panga Mandro
 
-Dr. Kisoni
+Kawa Panga
 
 ALIAS
 
-Ituri
+20 August 1973,
+Bunia
 
-24 May 1961,
-Mulashe, DRC
+Ituri
 
 DATE/LIEU DE
 NAISSANCE
 
-Arrested in Kinshasa in
-March 2005 for UPC/L involvement in human rights abuses.
+Known as:
+«Chief Kahwa»
+«Kawa»
 
 Congolese
 
-Deceased on 5 July 2007 in
-Butembo , DRC.
+Arrested in Kinshasa in
+March 2005 for UPC/L involvement in human rights abuses.
 
-Gold trader, owner of Butembo
-Airlines and Congocom Trading
-House in Butembo.
-
-Passport Number:
-C0323172
+Surrendered by Government of
+the DRC to the International
+Criminal Court on 18 October
+2007.
+Congolese
 
 Under house arrest in Kinshasa
 since March 2005 for FRPI
 involvement in human rights
 abuses.
-Congolese
 
 Congolese
 
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
+President of the UPC/L, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003), involved in the
+trafficking of arms, in
+violation of the arms
+embargo.
+Ex-President of PUSIC, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003) involved in arms
+trafficking, in violation of the
+
+FAPC forces, which have
 been involved in arms
 trafficking and, consequently,
 in violations of the arms
@@ -344,24 +360,6 @@ December 2004. Involved in
 weapons transfers, in
 violation of the arms
 embargo.
-Kisoni participated in militia
-financing through gold
-trading (buying from the FNI
-and selling to Uganda Commercial Impex (UCI Ltd) and
-smuggling across the
-DRC/Uganda border. Kison’s
-support of an illegal armed
-group (FNI) through a personal commercial relationship
-with Floribert Ngabu Njabu is
-in breach of the arms
-embargo of resolutions 1493
-(2003) and 1596 (2005).
-President of the UPC/L, one
-of the armed groups and
-militias referred to in
-paragraph 20 of Res. 1493
-(2003), involved in the
-trafficking of arms, in violation of the arms embargo.
 
 FONCTION/JUSTIFICATION
 
@@ -371,21 +369,23 @@ FONCTION/JUSTIFICATION
 
 PRÉNOM
 
-Khawa Panga
-
 Iruta Douglas
 
 Sylvestre
 
-NOM
+Dr. Ignace
 
-MANDRO
+NOM
 
 MPAMO
 
 MUDACUMURA
 
+MURWANASHYAKA
+
 Commerce extérieur
+
+Ignace
 
 Douglas Iruta Mpamo
 
@@ -393,17 +393,16 @@ Yves Khawa Panga
 Mandro
 Mpano
 
+Yves Andoul Karim
 Mandro Panga Kahwa
 
-Yves Andoul Karim
-
-Kawa Mandro
-
-Kawa Panga Mandro
-
-Kawa Panga
-
 ALIAS
+
+Ngoma, Butare
+
+14 May 1963,
+Butera
+(Rwanda)
 
 29 December
 1965, Goma,
@@ -414,11 +413,12 @@ Zaire)
 1965, Bashali,
 Masisi
 
-20 August 1973,
-Bunia
-
 DATE/LIEU DE
 NAISSANCE
+
+Resident in Germany
+
+Rwandan
 
 Known as:
 «Radja»
@@ -431,12 +431,6 @@ Address:
 Bld Kanyamuhanga 52, Goma
 
 Based in Goma
-
-Congolese
-
-Known as:
-«Chief Kahwa»
-«Kawa»
 
 Congolese
 
@@ -456,21 +450,22 @@ disguising information on
 flights and cargo apparently
 to allow for the violation of
 the arms embargo.
-FDLR Commander on the
-ground, exercising influence
-over policies, and maintaining
+FDLR Commander, exercising influence over policies,
+and maintaining command
+and control over the activities
+of FDLR forces, one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003), involved in
+trafficking of arms, in
+violation of the arms
+embargo.
+President of FDLR,
+exercising influence over
+policies, and maintaining
 command and control over
 the activities of FDLR forces,
-one of the armed groups and
-militias referred to in paragraph 20 of Res. 1493 (2003),
-involved in trafficking of
 
-Ex-President of PUSIC, one
-of the armed groups and
-militias referred to in
-paragraph 20 of Res. 1493
-(2003) involved in arms
-trafficking, in violation of the
 arms embargo. In prison in
 Bunia since 04/05 for
 sabotage of the Ituri peace
@@ -484,15 +479,11 @@ FONCTION/JUSTIFICATION
 
 PRÉNOM
 
-Dr. Ignace
-
 Straton
 
 Jules
 
 NOM
-
-MURWANASHYAKA
 
 MUSONI
 
@@ -506,8 +497,6 @@ Jules Mutebusi
 
 IO Musoni
 
-Ignace
-
 ALIAS
 
 South Kivu
@@ -517,11 +506,7 @@ South Kivu
 1961), Mugambazi, Kigali,
 Rwanda
 
-Ngoma, Butare
 (Rwanda)
-
-14 May 1963,
-Butera (Rwanda)
 
 DATE/LIEU DE
 NAISSANCE
@@ -538,27 +523,15 @@ Resident in Neuffen, Germany
 Rwandan passport expired on
 10 September 2004
 
-Resident in Germany
-
-Rwandan
-
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
-arms, in violation of the arms
-embargo.
-President of FDLR,
-exercising influence over
-policies, and maintaining
-command and control over
-the activities of FDLR forces,
 one of the armed groups and
 militias referred to in
 paragraph 20 of Res. 1493
 (2003), involved in
 trafficking of arms, in
-violation of the arms
-embargo.
+violation of the arms embargo.
 1st Vice President of Forces
 démocratiques de libération
 du Rwanda (FDLR) in
@@ -571,11 +544,19 @@ combatants belonging to
 those groups, in breach of
 resolution 1649 (2005).
 Former FARDC Deputy
-Military Regional Commander of 10th MR in April 2004,
-dismissed for indiscipline and
-joined forces with other
-renegade elements of former
-RCD-G to take town of
+Military Regional
+Commander of 10th MR in
+April 2004, dismissed for
+indiscipline and joined forces
+with other renegade elements
+of former RCD-G to take
+town of Bukavu in May 2004
+by force. Implicated in the
+receipt of weapons outside of
+FARDC structures and
+provision of supplies to
+armed groups and militia
+mentioned in paragraph 20 of
 
 FONCTION/JUSTIFICATION
 
@@ -601,7 +582,20 @@ NKUNDA
 
 Commerce extérieur
 
+2 February 1967
+
+Laurent Nkunda Mahoro
+Batware
+Laurent Nkunda Batware
+
 Laurent Nkundabatware
+
+6 February
+1967, North
+Kivu/Rutshuru
+
+DATE/LIEU DE
+NAISSANCE
 
 Laurent Nkunda Bwatare
 
@@ -615,12 +609,8 @@ Cui Ngudjolo
 
 ALIAS
 
-6 February
-1967, North
-Kivu/Rutshuru
-
-DATE/LIEU DE
-NAISSANCE
+Known as:
+«General Nkunda»
 
 Currently unlocated. Sightings
 in Rwanda and Goma.
@@ -636,13 +626,6 @@ March 2005, for FNI involvement in human rights abuses.
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
-Bukavu in May 2004 by
-force. Implicated in the
-receipt of weapons outside of
-FARDC structures and
-provision of supplies to
-armed groups and militia
-mentioned in paragraph 20 of
 Res. 1493 (2003), in violation
 of the arms embargo.
 FNI Chief of Staff and former
@@ -669,6 +652,10 @@ Former RCD-G General.
 Joined forces with other
 renegade elements of former
 RCD-G to take Bukavu in
+May 2004 by force. In receipt
+of weapons outside of
+FARDC in violation of the
+arms embargo.
 
 FONCTION/JUSTIFICATION
 
@@ -692,19 +679,13 @@ Mesures à l'encontre du Congo
 
 Ozia Mazio
 
+ALIAS
+
 6 June 1949,
 Ariwara, DRC
 
-2 February 1967
-
-Laurent Nkunda Mahoro
-Batware
-Laurent Nkunda Batware
-
 DATE/LIEU DE
 NAISSANCE
-
-ALIAS
 
 Known as:
 «Omari»
@@ -714,16 +695,9 @@ Congolese
 
 Ugandan
 
-Known as:
-«General Nkunda»
-
 PASSEPORT/INFORMATIONS
 D’IDENTIFICATION
 
-May 2004 by force. In receipt
-of weapons outside of
-FARDC in violation of the
-arms embargo.
 Founder, National Congress
 for the People’s Defense,
 2006; Senior Officer, Rally
@@ -751,6 +725,10 @@ and FAPC and smuggling
 across the DRC/Uganda
 border, allowing supplies and
 cash to be made available to
+Commandant Jérôme and his
+troops. Violation of the arms
+embargo, including by
+providing assistance to armed
 
 FONCTION/JUSTIFICATION
 
@@ -786,10 +764,6 @@ Bosco Ntaganda
 
 ALIAS
 
-Commandant Jérôme and his
-troops. Violation of the arms
-embargo, including by
-providing assistance to armed
 groups and militia referred to
 in paragraph 20 of Res. 1493
 (2003).
@@ -817,23 +791,9 @@ Butembo, DRC
 Butembo, DRC,
 Tel.: +253 (0) 99 983 784
 
-CAGL, Avenue Président Mobutu,
-Goma, DRC (CAGL also has an
-office in Gisenyi, Rwanda)
-
-GLBC, PO Box 315, Goma, DRC
-(GLBC also has an office in Gisenyi,
-Rwanda)
-
 BUTEMBO AIRLINES (BAL)
 
 CONGOCOM TRADING HOUSE
-
-COMPAGNIE AERIENNE DES
-GRANDS LACS (CAGL)
-
-GREAT LAKES BUSINESS
-COMPANY (GLBC)
 
 11
 
@@ -850,27 +810,77 @@ Gold trading house in Butembo
 Privately-owned airline, operates out
 of Butembo
 
-INFORMATIONS D’’’’IDENTIFICATION
+INFORMATIONS D’IDENTIFICATION
 
-Kambale Kisoni used his airline to
-transport FNI gold, rations and
-weapons between Mongbwalu and
-Butembo. This constitutes «provision
-of assistance» to illegal armed groups
-in breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-Congocom is owned by Kambale
-Kisoni. Kisoni acquires almost all the
-gold production in the Mongbwalu
-district, which is controlled by the
-FNI. The FNI derive substantial
-income from taxes imposed on this
-production. This constitutes
+Kisoni Kambale (deceased on 5 July
+2007 and subsequently de-listed on
+24 April 2008 by the Security Council Committee established pursuant to
+resolution 1533 (2004)) used his
+airline to transport FNI gold, rations
+and weapons between Mongbwalu
+and Butembo. This constitutes
 «provision of assistance» to illegal
 armed groups in breach of the arms
 embargo of resolutions 1493 (2003)
 and 1596 (2005).
+Congocom was owned by Kisoni
+Kambale (deceased on 5 July 2007
+and subsequently de-listed on 24
+April 2008by the Security Council
+Committee established pursuant to
+resolution 1533 (2004)). Kambale
+acquired almost all the gold production in the Mongbwalu district, which
+is controlled by the FNI. The FNI
+derive substantial income from taxes
+imposed on this production. This
+constitutes
+«provision of assistance» to illegal
+armed groups in breach of the arms
+embargo of resolutions 1493 (2003)
+and 1596 (2005).
+
+JUSTIFICATION
+
+946.231.12
+
+CAGL, Avenue Président Mobutu,
+Goma, DRC (CAGL also has an
+office in Gisenyi, Rwanda)
+
+GLBC, PO Box 315, Goma, DRC
+(GLBC also has an office in Gisenyi,
+Rwanda)
+
+Kampala, Uganda
+
+Goma, North Kivu
+
+COMPAGNIE AERIENNE DES
+GRANDS LACS (CAGL)
+
+GREAT LAKES BUSINESS
+COMPANY (GLBC)
+
+MACHANGA
+
+TOUS POUR LA PAIX ET LE
+DEVELOPPEMENT (TPD)
+
+12
+
+ADRESSE
+
+NOM
+
+Commerce extérieur
+
+Gold export company in Kampala
+(Director: Mr. Rajua)
+
+INFORMATIONS D’IDENTIFICATION
+
+JUSTIFICATION
+
 CAGL is a company owned by
 Douglas Mpamo. CAGL was used to
 transport arms and ammunition in
@@ -883,46 +893,6 @@ transport arms and ammunition in
 violation of the arms embargo of
 resolutions 1493 (2003) and 1596
 (2005).
-
-JUSTIFICATION
-
-946.231.12
-
-Goma, North Kivu
-
-Kajoka Street, Kisemente, Kampala,
-Uganda; Tel.: +256 41 533 578/9
-
-TOUS POUR LA PAIX ET LE
-DEVELOPPEMENT (TPD)
-
-UGANDA COMMERCIAL IMPEX
-(UCI) LTD
-
-12
-
-Kampala, Uganda
-
-MACHANGA
-
-Alternative address: PO Box 22709,
-Kampala, Uganda
-
-ADRESSE
-
-NOM
-
-Commerce extérieur
-
-Gold export company in Kampala
-
-Gold export company in Kampala
-(Director: Mr. Rajua)
-
-INFORMATIONS D’’’’IDENTIFICATION
-
-JUSTIFICATION
-
 Machanga bought gold through a
 regular commercial relationship with
 traders in the DRC tightly linked to
@@ -937,14 +907,8 @@ assistance to RCD-G, particularly in
 supplying trucks to transport arms
 and troops, and also by transporting
 weapons to be distributed to parts of
-the population in Masisi and Rutshuru, North Kivu, in early 2005.
-UCI bought gold through a regular
-commercial relationship with traders
-in the DRC tightly linked to militias.
-This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
+the population in Masisi and
+Rutshuru, North Kivu, in early 2005.
 
 946.231.12
 
@@ -960,6 +924,7 @@ FNI
 FRPI
 GLBC
 MR
+NGO
 PUSIC
 RCD-G
 RCD-ML
@@ -971,6 +936,16 @@ UPC/L
 
 Abréviations:
 
+Kajoka Street, Kisemente, Kampala,
+Uganda; Tel.: +256 41 533 578/9
+
+UGANDA COMMERCIAL IMPEX
+(UCI) LTD
+
+INFORMATIONS D’IDENTIFICATION
+
+Gold export company in Kampala
+
 Compagnie aérienne des Grands Lacs
 Democratic Republic of the Congo
 Forces armées du peuple congolais
@@ -981,6 +956,7 @@ Front des nationalistes et intégrationnistes
 Front de résistance patriotique du Congo
 Great Lakes Business Company
 military region
+Non-governmental organization
 Parti pour l’unité et la sauvegarde de l’intégrité du Congo
 Rassemblement congolais pour la démocratie-Goma
 Rassemblement congolais pour la démocratie-Mouvement de libération
@@ -990,7 +966,24 @@ Union des Congolais pour la démocratie
 Uganda Commercial Impex
 Union des patriotes congolais/faction Lubanga
 
+Alternative address: PO Box 22709,
+Kampala, Uganda
+
+ADRESSE
+
+NOM
+
 Mesures à l'encontre du Congo
+
+JUSTIFICATION
+
+UCI bought gold through a regular
+commercial relationship with traders
+in the DRC tightly linked to militias.
+This constitutes «provision of assistance» to illegal armed groups in
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 
 946.231.12
 
