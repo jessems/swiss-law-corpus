@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Accord européen du 20 avril 1959 relatif à la suppression des visas pour les réfugiés"
 lang: "fr"
-version: "2007-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-fr-pdf-a.pdf"
+version: "2008-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20080610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20080610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entré en vigueur pour la Suisse le 21 janvier 1967
 
-(Etat le 27 février 2007)
+(Etat le 10 juin 2008)
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe, désireux de faciliter les voyages des réfugiés résidant sur leurs territoires,
 Sont convenus de ce qui suit:
@@ -64,16 +64,22 @@ RS 0.142.37
 Réfugiés
 
 Art. 4
-1. Les dispositions du présent Accord ne portent pas atteinte aux prescriptions légales et réglementaires relatives au séjour des étrangers sur le territoire de chacune
+1. Les dispositions du présent Accord ne portent pas atteinte aux prescriptions
+légales et réglementaires relatives au séjour des étrangers sur le territoire de chacune
 des Parties Contractantes.
-2. Chacune des Parties Contractantes se réserve le droit de refuser l’accès ou le séjour sur son territoire aux personnes qu’elle considère comme indésirables.
+2. Chacune des Parties Contractantes se réserve le droit de refuser l’accès ou le
+séjour sur son territoire aux personnes qu’elle considère comme indésirables.
 Art. 5
-Les réfugiés qui se sont rendus sur le territoire d’une Partie Contractante sous le bénéfice des dispositions du présent Accord seront réadmis à tout moment sur le territoire de la Partie Contractante dont les autorités leur ont délivré un titre de voyage,
-sur simple demande de la première Partie Contractante, à moins que celle-ci n’ait
-autorisé les intéressés à s’établir sur son territoire.
+Les réfugiés qui se sont rendus sur le territoire d’une Partie Contractante sous le
+bénéfice des dispositions du présent Accord seront réadmis à tout moment sur le
+territoire de la Partie Contractante dont les autorités leur ont délivré un titre de
+voyage, sur simple demande de la première Partie Contractante, à moins que celle-ci
+n’ait autorisé les intéressés à s’établir sur son territoire.
 Art. 6
 Les dispositions du présent Accord ne portent pas atteinte aux dispositions des législations nationales, des traités, conventions ou accords bilatéraux ou multilatéraux
-qui sont, ou entreront en vigueur, en vertu desquels des mesures plus favorables seraient appliquées aux réfugiés résidant régulièrement sur le territoire d’une des Parties Contractantes en ce qui concerne le franchissement de la frontière.
+qui sont, ou entreront en vigueur, en vertu desquels des mesures plus favorables
+seraient appliquées aux réfugiés résidant régulièrement sur le territoire d’une des
+Parties Contractantes en ce qui concerne le franchissement de la frontière.
 Art. 7
 1. Chacune des Parties Contractantes se réserve la faculté, pour des raisons relatives
 à l’ordre public, à la sécurité ou à la santé publique, de ne pas appliquer immédiatement le présent Accord ou d’en suspendre temporairement l’application à l’égard
@@ -112,7 +118,8 @@ l’Europe peut inviter, par un vote pris à l’unanimité, tout gouvernement n
 du Conseil qui est Partie soit à la Convention relative au Statut des Réfugiés du
 28 juillet 19514, soit à l’Accord concernant la délivrance d’un titre de voyage aux
 réfugiés du 15 octobre 19465 à adhérer au présent Accord. L’adhésion prendra effet
-un mois après la date du dépôt de l’instrument d’adhésion auprès du Secrétaire Général du Conseil de l’Europe.
+un mois après la date du dépôt de l’instrument d’adhésion auprès du Secrétaire
+Général du Conseil de l’Europe.
 Art. 11
 Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et
 aux Etats adhérents:
@@ -135,8 +142,6 @@ Art. 12
 Toute Partie Contractante pourra mettre fin en ce qui la concerne à l’application du
 présent Accord, moyennant un préavis de trois mois, donné par une notification au
 Secrétaire Général du Conseil de l’Europe.
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
 
 4
 5
@@ -150,13 +155,21 @@ RS 0.142.37
 
 Réfugiés
 
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
+Convention.
 Fait à Strasbourg, le 20 avril 1959, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil en enverra copie certifiée conforme aux
 Gouvernements signataires.
 (Suivent les signatures)
 
-Champ d’application le 26 janvier 20076
+4
+
+0.142.38
+
+Suppression des visas
+
+Champ d’application le 10 juin 20086
 Etats parties
 
 Ratification
@@ -172,7 +185,6 @@ Belgique
 Danemark*
 Espagne
 Finlande*
-France*
 Irlande
 Islande
 Italie
@@ -185,7 +197,6 @@ Pologne*
 Portugal*
 République tchèque
 Roumanie
-Royaume-Uni*
 Slovaquie*
 Suède*
 Suisse*
@@ -195,7 +206,6 @@ Suisse*
 30 novembre
 30 juin
 4 juillet
-20 avril
 29 octobre
 8 septembre
 1er juin
@@ -208,7 +218,6 @@ Suisse*
 12 octobre
 9 mars
 24 avril
-26 août
 27 janvier
 30 novembre
 20 décembre
@@ -218,7 +227,6 @@ Suisse*
 1er janvier
 1er août
 5 août
-3 septembre
 30 novembre
 9 octobre
 2 juillet
@@ -231,23 +239,15 @@ Suisse*
 13 novembre
 10 avril
 25 mai
-27 septembre
 28 février
 1er janvier
 21 janvier
-
-*
-
-6
-
-4
 
 1961
 1959 Si
 1960 Si
 1982
 1990
-1959 Si
 1969 Si
 1966
 1965
@@ -260,7 +260,6 @@ Suisse*
 1981
 1999 Si
 2001
-1968 Si
 2005
 1960 Si
 1966
@@ -270,7 +269,6 @@ Suisse*
 1961
 1982
 1990
-1960
 1969
 1966
 1965
@@ -283,22 +281,28 @@ Suisse*
 1981
 1999
 2001
-1968
 2005
 1961
 1967
 
+*
+
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du
-Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+6
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
-Suppression des visas
+5
 
 0.142.38
+
+Réfugiés
 
 Réserves et déclarations
 Suisse
@@ -309,10 +313,4 @@ Haute Partie Contractante, afin d’y fréquenter des établissements d’enseig
 des maisons de cure ou de convalescence ou d’autres établissements analogues, ne
 constitue pas un établissement au sens de l’art. 5 sus-visé.
 
-5
-
-0.142.38
-
 6
-
-Réfugiés
