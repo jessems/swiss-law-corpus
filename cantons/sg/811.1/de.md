@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80939/de"
+version: "2008-06-10"
+source: "https://www.lexfind.ch/tolv/80942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "pdf"
 ---
@@ -4398,21 +4398,33 @@ Art. 316.
 Die Vergnügungssteuer wird nach bisherigem Recht erhoben, bis der
 notwendige rechtsetzende Erlass angewendet werden kann, längstens bis 31.
 Dezember 2000.
+Rückwirkung neuen Rechts
+Art. 316bis.125
+1
+Art. 48 Abs. 1 Bst. c und Art. 50 Abs. 4 dieses Erlasses in der Fassung
+gemäss II. Nachtrag vom 24. September 2006126 sowie Art. 52 dieses Erlasses
+in der Fassung gemäss Verordnung über die Änderung des Steuergesetzes
+vom 22. November 2005127 werden rückwirkend auf alle rechtskräftigen und
+noch nicht rechtskräftigen Veranlagungen der Steuerperioden 2001 bis 2006
+angewendet. Die Anwendung bisherigen Rechts bleibt vorbehalten, wenn
+dieses für den Steuerpflichtigen eine tiefere Steuerbelastung zur Folge hat.
 Anpassung an veränderte Verhältnisse
 Art. 317.
+
 1
+
 Wenn sich der Landesindex der Konsumentenpreise gegenüber dem Index
 des Monats September 2001 um wenigstens 8 Prozent verändert, unterbreitet
 die Regierung dem Grossen Rat Bericht und Antrag, ob und wie bei der
 Steuer vom Einkommen der natürlichen Personen die Steuersätze sowie die in
 Frankenbeträgen festgesetzten Abzüge den veränderten Verhältnissen
 anzupassen sind. Die Anpassung erfolgt auf die übernächste Steuerperiode.
-2 Ist eine Anpassung erfolgt und hat sich der Landesindex der
+2
+Ist eine Anpassung erfolgt und hat sich der Landesindex der
 Konsumentenpreise nach dem Stand für den Monat September eines Jahres
 erneut um wenigstens 8 Prozent verändert, unter
 3
 breitet die Regierung wieder Bericht und Antrag für eine allfällige weitere
-
 Anpassung auf die übernächste Steuerperiode.
 4
 Der Grosse Rat behandelt und verabschiedet die Gesetzesvorlage bis
@@ -4424,8 +4436,7 @@ Art. 318.
 Die Regierung erlässt die Vorschriften, deren Festsetzung dieses Gesetz
 durch Verordnung vorsieht, sowie die weiteren, zum Vollzug dieses Gesetzes
 erforderlichen Vorschriften.
-2
-Die Regierung erlässt auch die zum Vollzug der Steuergesetzgebung des
+2 Die Regierung erlässt auch die zum Vollzug der Steuergesetzgebung des
 Bundes erforderlichen kantonalen Vorschriften, soweit dieses Gesetz und
 andere kantonale Gesetze keine Regelung vorsehen.
 3
@@ -4436,13 +4447,13 @@ Art. 319.
 1
 Dieses Gesetz wird ab 1. Januar 1999 angewendet.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 26. Mai 2000125
+Schlussbestimmungen des Nachtragsgesetzes vom 26. Mai 2000128
 II.
 Angewendet werden:
 a) Art. 33 Abs. 1 lit. a, Art. 290 Abs. 2, Art. 291 Abs. 2, Art. 314 Abs. 1 und
 Art. 315 ab 1. Januar 1999;
 b) Art. 40 Abs. 3 und Art. 84 Abs. 3 ab dem Inkrafttreten des Bundesgesetzes
-über die Unzulässigkeit steuerlicher Abzüge von Bestechungsgeldern126;
+über die Unzulässigkeit steuerlicher Abzüge von Bestechungsgeldern129;
 c) die übrigen Bestimmungen dieses Nachtragsgesetzes ab 1. Januar 2001.
 
 1 nGS 33-116; nGS 36-91. Vom Grossen Rat erlassen am 18. Februar 1998;
@@ -4452,7 +4463,8 @@ in Vollzug ab 1. Januar 1999. Geändert durch NG vom 26. Mai 2000, nGS
 IV. NG zum EG-BB vom 24. September 2000, nGS 36-75 (sGS 231.1);
 Abschnitt I der V über die Änderung des Steuergesetzes vom 22. November
 2005, nGS 41-18 (sGS 811.110); II. Nachtrag vom 24. September 2006, nGS
-41-85; Art. 61 FAG vom 23. September 2007, nGS 43-38 (sGS 813.1).
+41-85; Art. 61 FAG vom 23. September 2007, nGS 43-38 (sGS 813.1); IV.
+Nachtrag vom 10. Juni 2008, nGS 43-140.
 2 ABl 1997, 937.
 3 ABl 1997, 1405.
 4 ABl 1998, 87.
@@ -4472,6 +4484,7 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 17 Fassung gemäss NG.
 18 Fassung gemäss NG.
 19 Fassung gemäss II. Nachtrag.
+
 20 Fassung gemäss NG; Art. 33 Abs. 1 lit. a in Vollzug ab 1. Januar 1999.
 21 SR 642.21.
 22 SR 642.21.
@@ -4483,7 +4496,6 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 28 Fassung gemäss II. Nachtrag.
 29 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982, SR 831.40.
-
 30 Fassung gemäss II. Nachtrag.
 31 SR 151.3.
 32 Fassung gemäss II. Nachtrag.
@@ -4545,6 +4557,7 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 83 sGS 951.1.
 84 Fassung gemäss NG.
 85 Fassung gemäss NG.
+
 86 Fassung gemäss NG.
 87 Fassung gemäss II. Nachtrag.
 88 Fassung gemäss II. Nachtrag.
@@ -4556,7 +4569,6 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 94 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
 95 Fassung gemäss NG.
 96 BG über die Harmonisierung der direkten Steuern der Kantone und
-
 Gemeinden vom 14. Dezember 1990, SR 642.14.
 97 Fassung gemäss II. Nachtrag.
 98 Aufgehoben durch II. Nachtrag.
@@ -4589,7 +4601,10 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 122 nGS 29-70.
 123 Fassung gemäss NG; Art. 314 Abs. 1 in Vollzug ab 1. Januar 1999.
 124 Fassung gemäss NG; Art. 315 in Vollzug ab 1. Januar 1999.
-125 nGS 35-63.
-126 BG über die Unzulässigkeit steuerlicher Abzüge von
+125 Eingefügt durch IV. Nachtrag.
+126 nGS 41-85 (sGS 811.1).
+127 nGS 41-18 (sGS 811.110).
+128 nGS 35-63.
+129 BG über die Unzulässigkeit steuerlicher Abzüge von
 Bestechungsgeldern vom 22. Dezember 1999; in Vollzug ab 1. Januar 2001
 (AS 2000, 2147).
