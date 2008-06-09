@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "L 5 25.01"
-title: "Règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
+title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2006-07-06"
-source: "https://www.lexfind.ch/tolv/170666/fr"
+version: "2008-06-10"
+source: "https://www.lexfind.ch/tolv/170667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur le ramonage
+Règlement d’application de la loi sur le ramonage
 et les contrôles spécifiques des émanations de
 fumée
 (RRam)
@@ -20,63 +20,64 @@ Tableau historique
 du 24 mars 1982
 (Entrée en vigueur : 3 avril 1982)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983; (12)
-vu l'ordonnance sur la protection de l'air, du 16 décembre 1985; (12)
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983; (12)
+vu l’ordonnance sur la protection de l’air, du 16 décembre 1985; (12)
 vu la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (12)
 arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (11) Département
-1 Le département des constructions et des technologies de l'information (ci‑après : département) est chargé de l'application du présent règlement.
+1 Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l'application du présent règlement.
 2 Il dispose du concours de la sécurité civile et d'une commission consultative.
 3 Il peut déléguer certains travaux à d'autres départements.
 Art. 2 Commission consultative
 1 Sont membres de la commission consultative :
 a) le directeur de la sécurité civile;
-b) le directeur du service cantonal de protection de l'air;
-c) le chef du service de l'énergie de la Ville de Genève;
-d) le président de l'Association des maîtres ramoneurs du canton de Genève;
-e) le président de la commission technique de l'Association des maîtres ramoneurs du canton de Genève;
+b) le directeur du service cantonal de protection de l’air;
+c) le chef du service de l’énergie de la Ville de Genève;
+d) le président de l’Association des maîtres ramoneurs du canton de Genève;
+e) le président de la commission technique de l’Association des maîtres ramoneurs du canton de Genève;
 f) le président du syndicat des ouvriers ramoneurs;
-g) un membre de la commission technique de l'Association professionnelle des gérants et courtiers en immeubles;
-h) le président du rassemblement en faveur d'une politique sociale du logement;
-i) un représentant d'associations de techniciens en chauffage et en climatisation. (12)
+g) un membre de la commission technique de l’Association professionnelle des gérants et courtiers en immeubles;
+h) le président du rassemblement en faveur d’une politique sociale du logement;
+i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
+j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
 2 La présidence de la commission est assurée de droit par le directeur de la sécurité civile. (11)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois par année.
-4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d'égalité des voix.
+4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d’égalité des voix.
 5 Elle peut demander des avis extérieurs.
 6 Le secrétariat est tenu par la sécurité civile. (11)
 
 Chapitre II Concession et arrondissements
 Art. 3 (6) Requête
-1 Le candidat doit, pour obtenir une concession, adresser au département une requête écrite à laquelle il joint un certificat attestant qu'il est au bénéfice de la maîtrise fédérale de maître
-ramoneur ou d'un diplôme jugé équivalent.
-2 Le département peut exiger, en outre, la production d'autres documents attestant notamment de l'honorabilité du candidat.
+1 Le candidat doit, pour obtenir une concession, adresser au département une requête écrite à laquelle il joint un certificat attestant qu’il est au bénéfice de la maîtrise fédérale de maître
+ramoneur ou d’un diplôme jugé équivalent.
+2 Le département peut exiger, en outre, la production d’autres documents attestant notamment de l’honorabilité du candidat.
 Art. 4 Octroi de la concession
 1 Le département est compétent pour accorder ou refuser la concession.
-2 Si aucun arrondissement de ramonage n'est vacant par suite de décès du titulaire ou pour d'autres motifs et si le département estime qu'il n'y a pas lieu de proposer au Conseil d'Etat
+2 Si aucun arrondissement de ramonage n’est vacant par suite de décès du titulaire ou pour d’autres motifs et si le département estime qu’il n’y a pas lieu de proposer au Conseil d’Etat
 une augmentation du nombre des arrondissements, la requête est rejetée.
-3 L'avis du département, selon lequel il n'y a pas lieu d'augmenter le nombre des arrondissements, peut être déféré, dans les 30 jours, par le requérant au Conseil d'Etat.
-4 Si le nombre des requérants excède le nombre des arrondissements vacants, le département accorde la ou les concessions en fonction de l'expérience et des capacités
+3 L’avis du département, selon lequel il n’y a pas lieu d’augmenter le nombre des arrondissements, peut être déféré, dans les 30 jours, par le requérant au Conseil d’Etat.
+4 Si le nombre des requérants excède le nombre des arrondissements vacants, le département accorde la ou les concessions en fonction de l’expérience et des capacités
 professionnelles des requérants.
 Art. 5 Légitimation
 1 Le maître ramoneur officiel reçoit du département, après que la concession lui a été accordée, une carte de légitimation.
-2 Chaque ouvrier ramoneur reçoit du maître ramoneur officiel une pièce justifiant sa profession et son appartenance à l'entreprise.
+2 Chaque ouvrier ramoneur reçoit du maître ramoneur officiel une pièce justifiant sa profession et son appartenance à l’entreprise.
 Art. 6 Redevance
 1 Le maître ramoneur officiel paie au département une redevance annuelle de 5 000 F. (8)
 2 La redevance est payable, semestriellement, par avance.
 Art. 7 Ramonage par arrondissement
-1 Le maître ramoneur officiel exerce son activité dans l'arrondissement qui lui est concédé.
-2 Le département peut déroger à l'alinéa 1, dans des cas spéciaux et à la demande du propriétaire, du locataire ou du maître ramoneur officiel, en autorisant un maître ramoneur officiel
+1 Le maître ramoneur officiel exerce son activité dans l’arrondissement qui lui est concédé.
+2 Le département peut déroger à l’alinéa 1, dans des cas spéciaux et à la demande du propriétaire, du locataire ou du maître ramoneur officiel, en autorisant un maître ramoneur officiel
 à exécuter des travaux dans un autre arrondissement que le sien.
-3 Le maître ramoneur officiel de l'arrondissement concerné doit être informé de la dérogation accordée par le département.
-Art. 8 (12) Nombre d'arrondissements
+3 Le maître ramoneur officiel de l’arrondissement concerné doit être informé de la dérogation accordée par le département.
+Art. 8 (12) Nombre d’arrondissements
 1 Le territoire est divisé en 7 arrondissements de ramonage.
 2 La carte des arrondissements peut être consultée auprès du département.
 Art. 9 Retrait
 1 Le département peut retirer, en tout temps, la concession accordée au maître ramoneur officiel qui a contrevenu de façon grave ou répétée aux devoirs de sa fonction.
-2 Le retrait de la concession peut être accompagné d'une amende. Il ne donne droit à aucune indemnité.
+2 Le retrait de la concession peut être accompagné d’une amende. Il ne donne droit à aucune indemnité.
 
 Chapitre III Travaux exécutés par le maître ramoneur officiel
 Art. 10 Obligations du maître ramoneur officiel
@@ -84,28 +85,28 @@ Le maître ramoneur officiel doit, dans les limites de sa concession :
 a) procéder aux ramonages obligatoires;
 b) procéder aux contrôles spécifiques;
 c) vérifier les cheminées et les chaufferies avant leur mise en service;
-d) tenir l'inventaire des installations de chauffage de l'arrondissement quant à leur nombre et à leurs caractéristiques principales;
+d) tenir l’inventaire des installations de chauffage de l’arrondissement quant à leur nombre et à leurs caractéristiques principales;
 e) faire rapport aux intéressés avec copie au département sur les défectuosités et anomalies constatées lors des ramonages et des contrôles spécifiques ainsi que sur les
-difficultés de ramonage et les risques d'incendie;
-f) donner suite à toute requête d'un intéressé ou d'un service public;
-g) annoncer son passage aux intéressés 48 heures à l'avance au moins; (8)
+difficultés de ramonage et les risques d’incendie;
+f) donner suite à toute requête d’un intéressé ou d’un service public;
+g) annoncer son passage aux intéressés 48 heures à l’avance au moins; (8)
 h) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur date et le prix détaillé et remettre le bulletin détachable aux intéressés;
 i) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la loi sur le ramonage et les contrôles spécifiques des émanations de
-fumées, du 17 décembre 1981, et le présent règlement;
-j) engager exclusivement des ouvriers ramoneurs au bénéfice d'un certificat de fin d'apprentissage (certificat fédéral de capacité ou équivalent), sous réserve de dérogations
 
-accordées par le département en cas de pénurie de main-d'oeuvre;
-k) tenir son personnel au courant de toutes les dispositions légales fédérales et cantonales ainsi que des directives intéressant l'exécution du travail;
-l) participer, ainsi que son personnel, aux cours d'instruction organisés par le département qui en assume les charges;
-m) faire appliquer et faire respecter dans son entreprise les conditions d'hygiène et de sécurité du travail que la profession impose.
+fumées, du 17 décembre 1981, et le présent règlement;
+j) engager exclusivement des ouvriers ramoneurs au bénéfice d’un certificat de fin d’apprentissage (certificat fédéral de capacité ou équivalent), sous réserve de dérogations
+accordées par le département en cas de pénurie de main-d’oeuvre;
+k) tenir son personnel au courant de toutes les dispositions légales fédérales et cantonales ainsi que des directives intéressant l’exécution du travail;
+l) participer, ainsi que son personnel, aux cours d’instruction organisés par le département qui en assume les charges;
+m) faire appliquer et faire respecter dans son entreprise les conditions d’hygiène et de sécurité du travail que la profession impose.
 Art. 11 Fonctionnement défectueux
-1 Lorsque le maître ramoneur officiel constate des défectuosités sur les installations, des difficultés d'exécution des travaux de ramonage et des contrôles spécifiques ou des risques
-d'incendie, il établit un rapport qu'il remet aux intéressés et au département.
+1 Lorsque le maître ramoneur officiel constate des défectuosités sur les installations, des difficultés d’exécution des travaux de ramonage et des contrôles spécifiques ou des risques
+d’incendie, il établit un rapport qu’il remet aux intéressés et au département.
 2 Le maître ramoneur officiel impartit un délai raisonnable aux intéressés pour faire remettre leur installation en état.
-3 En cas d'inexécution des travaux dans le délai imparti, le département ordonne les mesures nécessaires.
+3 En cas d’inexécution des travaux dans le délai imparti, le département ordonne les mesures nécessaires.
 4 Les frais de remise en état sont à la charge des intéressés.
 Art. 12 Opposition
-1 Les intéressés peuvent s'opposer aux travaux prescrits par le maître ramoneur officiel.
+1 Les intéressés peuvent s’opposer aux travaux prescrits par le maître ramoneur officiel.
 2 Ils en avisent le département dans les 5 jours dès réception du rapport du maître ramoneur officiel.
 Art. 13 Obligations des intéressés
 1 Les intéressés sont tenus de prendre les dispositions nécessaires afin que le ramonage et les contrôles spécifiques puissent se faire au jour indiqué et sans projection de suie.
@@ -113,16 +114,16 @@ Art. 13 Obligations des intéressés
 3 Le département peut exceptionnellement déroger aux fréquences lorsque les circonstances le justifient.
 Art. 13A(1) Refus de laisser ramoner
 Les propriétaires ou les personnes qui refusent de laisser ramoner aux époques réglementaires sont tenus, sauf empêchement réel, de laisser visiter leur cheminée et leur appareil
-producteur de chaleur par le maître ramoneur officiel de l'arrondissement, afin que celui-ci puisse s'assurer si le ramonage est nécessaire.
+producteur de chaleur par le maître ramoneur officiel de l’arrondissement, afin que celui-ci puisse s’assurer si le ramonage est nécessaire.
 Art. 14 Plainte
 Les intéressés chez lesquels le maître ramoneur officiel ne passe pas en temps voulu ou qui estiment avoir à se plaindre de son travail ou de son attitude en avisent le département.
 Art. 15 Décisions
 1 Le département statue sur les oppositions et les plaintes dans un délai de 30 jours dès leur réception, sous réserve des cas urgents.
-2 Il tranche également tout litige entre les intéressés et un maître ramoneur officiel sur la nécessité d'un ramonage, d'un contrôle spécifique ou l'application du tarif.
+2 Il tranche également tout litige entre les intéressés et un maître ramoneur officiel sur la nécessité d’un ramonage, d’un contrôle spécifique ou l’application du tarif.
 
 Chapitre IV Installations de production de chaleur
 Section 1 Installations à ramoner
-Art. 16 Champ d'application
+Art. 16 Champ d’application
 Doivent être ramonées les installations suivantes :
 a) les cheminées et autres conduits de fumée en maçonnerie ainsi que les tuyaux métalliques surmontant les souches;
 b) les appareils producteurs de chaleur, alimentés en combustible solide, liquide ou gazeux et leurs tuyaux de fumée;
@@ -132,7 +133,7 @@ d) les installations spéciales.
 Section 2 Classification des installations de chauffage
 § 1 Installations ménagères de production de chaleur
 Art. 17(12) Définition
-Les installations ménagères de production de chaleur sont destinées au chauffage des locaux, à la production d'eau chaude sanitaire et à la cuisson à l'exception des cuisinières à gaz.
+Les installations ménagères de production de chaleur sont destinées au chauffage des locaux, à la production d’eau chaude sanitaire et à la cuisson à l’exception des cuisinières à gaz.
 Art. 18(12) Fréquence minimale
 La fréquence minimale de ramonage des installations ménagères de production de chaleur est la suivante :
 Fréquences
@@ -157,7 +158,7 @@ b) Installations à combustible liquide uniquement
 
 2
 
-3° Installations avec brûleur à évaporation d'huile (calorifères à mazout)
+3° Installations avec brûleur à évaporation d’huile (calorifères à mazout)
 
 2
 
@@ -172,16 +173,16 @@ tous les 2 ans
 1
 
 d) Installations à combustibles solides, liquides et gazeux
-Le ramonage d'une chaudière mixte est effectué à la fréquence correspondant au genre de combustible employé.
+Le ramonage d’une chaudière mixte est effectué à la fréquence correspondant au genre de combustible employé.
 
 § 2(12)
 [Art. 19, 20] (12)
 
-§ 3 Installations professionnelles de production de chaleur(12)
+§ 3 Installations professionnelles de production de chaleur (12)
 Art. 21(12) Définition
-Les installations professionnelles de production de chaleur sont destinées à l'exécution d'opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée
-à l'aide de fluides caloporteurs (eau chaude - eau surchauffée - vapeur d'eau - fluide organique - air, notamment).
+Les installations professionnelles de production de chaleur sont destinées à l’exécution d’opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée
 
+à l’aide de fluides caloporteurs (eau chaude - eau surchauffée - vapeur d’eau - fluide organique - air, notamment).
 Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
 Fréquences
@@ -213,7 +214,7 @@ Four de pizzeria
 
 d)
 
-Fourneau potager d'hôtel
+Fourneau potager d’hôtel
 
 4
 
@@ -238,40 +239,40 @@ Four de peinture
 
 1
 
-2 Les équipements non prévus à l'alinéa 1 sont des installations spéciales au sens du présent règlement.
+2 Les équipements non prévus à l’alinéa 1 sont des installations spéciales au sens du présent règlement.
 
 § 4 Centrales thermiques industrielles
 Art. 23 Définition
 1 Les centrales thermiques industrielles (centrales chaleur uniquement, centrales de chauffage à distance, centrales combinées force/chaleur, notamment) sont destinées à la
-production de la chaleur nécessaire à l'exécution de processus de nature industrielle, la chaleur produite étant transportée à l'aide de fluides caloporteurs (eau chaude - eau
-surchauffée - vapeur d'eau - fluide organique - air, notamment).
+production de la chaleur nécessaire à l’exécution de processus de nature industrielle, la chaleur produite étant transportée à l’aide de fluides caloporteurs (eau chaude – eau
+surchauffée – vapeur d’eau – fluide organique – air, notamment).
 2 Cette catégorie concerne les équipements dont la puissance calorifique est supérieure à 1 MW par chaudière. (12)
 Art. 24 Fréquence
-1 Quels que soient les combustibles utilisés, la fréquence, les limites de ramonage, les contrôles spécifiques et les tarifs sont fixés d'un commun accord entre l'exploitant, le
+1 Quels que soient les combustibles utilisés, la fréquence, les limites de ramonage, les contrôles spécifiques et les tarifs sont fixés d’un commun accord entre l’exploitant, le
 département et le maître ramoneur officiel.
-2 A défaut d'entente entre les intéressés, le département statue.
+2 A défaut d’entente entre les intéressés, le département statue.
 3 La commission consultative en matière de ramonage peut être consultée.
 
 § 5 Installations spéciales
 Art. 25 Définition
 1 Les installations spéciales sont les équipements dans lesquels il y a production de chaleur par combustion avec mise en oeuvre de procédés et processus particuliers, la chaleur
-produite n'étant pas nécessairement utilisée.
-2 Les équipements visés à l'alinéa 1 sont ceux qui se rapportent notamment aux installations suivantes :
-a) installations d'incinération;
+produite n’étant pas nécessairement utilisée.
+2 Les équipements visés à l’alinéa 1 sont ceux qui se rapportent notamment aux installations suivantes :
+a) installations d’incinération;
 b) installations de traitement de déchets industriels;
 c) fours crématoires;
 d) équipements de traitement des métaux et des matériaux (fonderies, trempages, cimenteries, notamment);
 e) équipements de traitement de produits pétroliers (raffineries, notamment).
 Art. 26 Fréquence
-1 La fréquence, les limites de ramonage et les tarifs sont fixés d'un commun accord entre l'exploitant, le département et le maître ramoneur officiel.
-2 A défaut d'entente entre les intéressés, le département statue.
+1 La fréquence, les limites de ramonage et les tarifs sont fixés d’un commun accord entre l’exploitant, le département et le maître ramoneur officiel.
+2 A défaut d’entente entre les intéressés, le département statue.
 3 La commission consultative en matière de ramonage peut être consultée.
 
-§ 6 Conduits d'évacuation
+§ 6 Conduits d’évacuation
 Art. 27 Définition
-Les conduits d'évacuation sont les cheminées, les traînasses et les tuyaux de fumée.
+Les conduits d’évacuation sont les cheminées, les traînasses et les tuyaux de fumée.
 Art. 28(12) Fréquence
-1 Pour les catégories d'installations figurant aux § 1, 3, 4, 5, les conduits d'évacuation doivent être ramonés aux mêmes fréquences que ces installations.
+1 Pour les catégories d’installations figurant aux § 1, 3, 4, 5, les conduits d’évacuation doivent être ramonés aux mêmes fréquences que ces installations.
 2 Pour les autres cas énumérés ci-dessous, la fréquence minimale est la suivante :
 Fréquences
 annuelles
@@ -289,25 +290,24 @@ c) Cheminée ménagère
 
 1
 
-d) Conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux
+d) Conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux
 
 tous les 2 ans
 (contrôles visuel et du tirage)
 
 Section 3 Brûlage de cheminée
-
 Art. 29 Brûlage de cheminée
-1 Aucun brûlage de cheminée bistrée ne peut avoir lieu sans l'autorisation écrite du département.
+1 Aucun brûlage de cheminée bistrée ne peut avoir lieu sans l’autorisation écrite du département.
 Autorisation
 
-2 L'autorisation doit être demandée au département au moins 48 heures avant l'exécution des travaux.
+2 L’autorisation doit être demandée au département au moins 48 heures avant l’exécution des travaux.
 3 Elle est délivrée contre un émolument administratif de 15 F.
-4 Elle est établie en 3 exemplaires, à charge par le requérant d'en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
+4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu, 1 au poste de gendarmerie du quartier ou de la commune, au plus tard 24
 heures avant le brûlage.
 Mesures de précaution
 
-5 Avant de procéder à un brûlage, l'entreprise chargée du travail doit placer un fanion rouge, bien visible, au-dessus de la porte d'entrée de l'immeuble.
-6 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d'incendie.
+5 Avant de procéder à un brûlage, l’entreprise chargée du travail doit placer un fanion rouge, bien visible, au-dessus de la porte d’entrée de l’immeuble.
+6 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d’incendie.
 
 Chapitre V Contrôles spécifiques
 Section 1(3) Généralités
@@ -317,15 +317,15 @@ Art. 30A(8) Compétence
 Les contrôles spécifiques sont effectués par tout maître ramoneur officiel ou tout ouvrier ramoneur qui a subi avec succès le cours de formation organisé par le département à cet effet
 ou par un organisme reconnu par lui.
 Art. 30B(10) Fréquence
-Les contrôles sont effectués une fois tous les 2 ans. En cas de modification notable des émissions d'une installation, le délai peut être modifié en ce qui la concerne.
-Art. 30C(12) Types d'installations
+Les contrôles sont effectués une fois tous les 2 ans. En cas de modification notable des émissions d’une installation, le délai peut être modifié en ce qui la concerne.
+Art. 30C(12) Types d’installations
 1 Les installations de puissance calorifique inférieure ou égale à 1 MW sont systématiquement contrôlées par les entreprises de ramonage.
-2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l'air, du 19 juin 2002.
+2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l’air, du 19 juin 2002.
 
-Section 2(3) Valeurs limites d'émissions - Exigences
-Art. 30D(12) Valeurs limites d'émissions pour l'huile « extra-légère » et le
+Section 2(3) Valeurs limites d’émissions – Exigences
+Art. 30D(12) Valeurs limites d’émissions pour l’huile « extra-légère » et le
 gaz
-Les valeurs limites d'émissions admises pour les installations fonctionnant à l'huile « extra-légère » et au gaz sont fixées dans l'annexe 3 de l'ordonnance sur la protection de l'air, du 16
+Les valeurs limites d’émissions admises pour les installations fonctionnant à l’huile « extra-légère » et au gaz sont fixées dans l’annexe 3 de l’ordonnance sur la protection de l’air, du 16
 décembre 1985.
 
 Section 3(3) Méthodes de mesures
@@ -334,16 +334,16 @@ Les contrôles spécifiques sont effectués selon les recommandations fédérale
 [Art. 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54] (6)
 
 Section 4 Dispositions communes
-Art. 55(3) Remise en état de l'installation
-1 Si l'une des exigences définies au chiffre 4, points 411, 412, 413 et 414 et au chiffre 6, points 61, 62 et 63 de l'annexe 3 de l'ordonnance sur la protection de l'air n'est pas remplie, le
-maître ramoneur ordonne la remise en état de l'installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec succès un
-cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l'exécution des travaux.(12)
-2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l'entreprise spécialisée ou par le maître ramoneur. (8)
+Art. 55(3) Remise en état de l’installation
+1 Si l’une des exigences définies au chiffre 4, points 411, 412, 413 et 414 et au chiffre 6, points 61, 62 et 63 de l’annexe 3 de l’ordonnance sur la protection de l’air n’est pas remplie, le
+maître ramoneur ordonne la remise en état de l’installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec succès un
+cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l’exécution des travaux.(12)
+2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l’entreprise spécialisée ou par le maître ramoneur. (8)
 3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis à la sécurité civile pour quittance. (11)
-4 Si l'installation ne peut être remise en état, un délai d'assainissement est alors fixé par le département conformément aux articles 8 et 10 de l'ordonnance fédérale sur la protection de
-l'air.(6)
+4 Si l’installation ne peut être remise en état, un délai d’assainissement est alors fixé par le département conformément aux articles 8 et 10 de l’ordonnance fédérale sur la protection de
+l’air.(6)
 Art. 56(5) Contrôle des appareils
-1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l'office fédéral de métrologie et d'accréditation. (12)
+1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l’office fédéral de métrologie et d’accréditation. (12)
 2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée à la sécurité civile avant le 30 septembre de chaque année. (11)
 3 Les frais sont à la charge des maîtres ramoneurs et entreprises spécialisées.
 Art. 57(5)
@@ -351,7 +351,7 @@ Art. 57(5)
 Chapitre VI Tarifs
 Art. 58(12) Tarifs
 Le maître ramoneur officiel exécute les travaux prévus par le présent règlement aux tarifs fixés ci-après. Les tarifs sont énoncés taxe à la valeur ajoutée (TVA) non incluse.
-1° Cheminée pour installations ménagères de production de chaleur d'une puissance calorifique jusqu'à 70 kW par chaudière et installations professionnelles
+1° Cheminée pour installations ménagères de production de chaleur d’une puissance calorifique jusqu’à 70 kW par chaudière et installations professionnelles
 
 cheminée seule
 
@@ -367,7 +367,8 @@ pièce
 
 26,25 F
 
-conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d'une puissance calorifique jusqu'à 70 kW
+conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique jusqu’à 70
+kW
 contrôles visuel et du tirage
 un seul conduit
 
@@ -377,7 +378,7 @@ par conduit supplémentaire
 
 15 F
 
-2° Cheminée pour installations ménagères de production de chaleur d'une puissance calorifique supérieure à 70 kW par chaudière
+2° Cheminée pour installations ménagères de production de chaleur d’une puissance calorifique supérieure à 70 kW par chaudière
 
 supplément par étage
 2.1°
@@ -388,7 +389,7 @@ pièce
 16,80 F
 2,10 F
 
-conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d'une puissance calorifique supérieure à
+conduit d’évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d’une puissance calorifique supérieure à
 70 kW
 contrôles visuel et du tirage
 un seul conduit
@@ -413,7 +414,7 @@ Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueu
 
 4.2°
 
-cheminée de salon sans récupérateur de chaleur, ramonage effectué avec celui de l'installation de chauffage
+cheminée de salon sans récupérateur de chaleur, ramonage effectué avec celui de l’installation de chauffage
 
 35 F
 
@@ -423,7 +424,7 @@ ramonage effectué seul
 
 cheminée de salon avec récupérateur de chaleur
 
-tarif à l'heure
+tarif à l’heure
 
 5° Cheminée pour centrales thermiques industrielles
 
@@ -466,48 +467,48 @@ mètre
 Les fractions de mètre de traînasse ou de tuyaux ainsi que 2 coudes comptent pour 1 mètre (chiffres 7 à 9)
 10° Récupérateur de suie, suivant la grandeur
 
-tarif à l'heure
+tarif à l’heure
 
 Installations professionnelles de production de chaleur
 11° Fumoir de charcuterie
 
-tarif à l'heure
+tarif à l’heure
 
 12° Four de boulangerie
 
-tarif à l'heure
+tarif à l’heure
 
 13° Four de pizzeria
 
-tarif à l'heure
+tarif à l’heure
 
-14° Fourneau potager d'hôtel
+14° Fourneau potager d’hôtel
 
-tarif à l'heure
+tarif à l’heure
 
 15° Potager de cuisine
 
-tarif à l'heure
+tarif à l’heure
 
 16° Calorifère à mazout
 
-tarif à l'heure
+tarif à l’heure
 
 17° Calorifère à combustible solide
 
-tarif à l'heure
+tarif à l’heure
 
-Chauffages centraux et services d'eaux chaudes
+Chauffages centraux et services d’eaux chaudes
 18° Appareil de chauffage à foyer non surpressé
-L'unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
-chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu'un appareil ne peut être tarifé
+L’unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
+chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu’un appareil ne peut être tarifé
 selon le présent règlement, ni selon les publications de la Société suisse des maîtres ramoneurs, on calcule :
 18.1° si la surface de chauffe est connue, 1 unité de tarif par m 2 ,
 18.2° si la surface de chauffe est inconnue, 1 unité de tarif pour 12 kW, quel que soit le combustible utilisé,
-18.3° si la puissance de l'installation est également inconnue, un devis préalable doit être établi.
-Les fractions d'unité sont comptées comme unité complète.
+18.3° si la puissance de l’installation est également inconnue, un devis préalable doit être établi.
+Les fractions d’unité sont comptées comme unité complète.
 19° Appareils de chauffage à foyer surpressé
-jusqu'à 250 kW
+jusqu’à 250 kW
 
 1 unité = 12 kW
 
@@ -519,10 +520,10 @@ plus de 600 kW
 
 1 unité = 27 kW
 
-Les fractions d'unité sont comptées comme unité complète.
+Les fractions d’unité sont comptées comme unité complète.
 20° a)
 
-chaudières surpressées, jusqu'à 3 unités, prix global unique
+chaudières surpressées, jusqu’à 3 unités, prix global unique
 
 38,85 F
 
@@ -555,7 +556,7 @@ plus de 70 unités, supplément par unité
 
 1,05 F
 
-22.1° chicane de carneau par mètre ou fraction de mètre jusqu'à 70 kW
+22.1° chicane de carneau par mètre ou fraction de mètre jusqu’à 70 kW
 
 1,05 F
 
@@ -563,16 +564,16 @@ plus de 70 unités, supplément par unité
 
 3,15 F
 
-22.3° foyer sec jusqu'à 70 kW
+22.3° foyer sec jusqu’à 70 kW
+
+22.4° foyer sec au-dessus de 70 kW
+
+23° Les briques réfractaires
 
 la
 pièce
 
 3,15 F
-
-22.4° foyer sec au-dessus de 70 kW
-
-23° Les briques réfractaires
 
 la
 pièce
@@ -588,7 +589,7 @@ tarif de base
 
 55 F
 
-24° Contrôle spécifique des émanations de fumée des installations jusqu'à 70 kW
+24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
 24.1° 1 re installation
 24.2° par installation suivante (dans le même local et pour le même utilisateur)
 
@@ -620,7 +621,7 @@ Contrôle spécifique des émanations de fumée des installations de plus de 70 
 27 F
 
 Autres contrôles
-24.9° contrôle de l'indice de suie d'un brûleur à évaporation atmosphérique sans ventilateur
+24.9° contrôle de l’indice de suie d’un brûleur à évaporation atmosphérique sans ventilateur
 
 26,25 F
 
@@ -637,7 +638,7 @@ Divers
 
 13,65 F
 
-27° Travail à l'heure pour travaux non tarifés, l'heure
+27° Travail à l’heure pour travaux non tarifés, l’heure
 
 70 F
 
@@ -669,10 +670,10 @@ b)
 
 dans les autres communes :
 21 F par intervention et 1,60 par kilomètre. Les kilomètres sont comptés à partir de la limite territoriale extérieure des communes mentionnées sous lettre a. Le retour
-n'intervient pas dans le calcul.
+n’intervient pas dans le calcul.
 
 Art. 58A(7) Tarifs
-Le département peut adapter les tarifs en fonction de l'indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points, dès le 1 er janvier de l'année
+Le département peut adapter les tarifs en fonction de l’indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points, dès le 1 er janvier de l’année
 suivante.
 
 Chapitre VII Dispositions finales
@@ -731,6 +732,10 @@ Entrée en vigueur
 01.03.2002
 06.07.2006
 
+02.06.2008
+
+10.06.2008
+
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
 2. n. : 58A; n.t. : 58/4°, 58/d 20°
@@ -753,3 +758,4 @@ a. : 30E, 32-54
 11. n.t. : 1, 2/1a-b, 2/2, 2/6, 28/2d, 55/3, 56/2, 58
 12. n.t. : 1°-3°cons., 2/1, 8, 17, 18, paragraphe 3 de la section 2 du chap. IV, 21, 22, 23/2, 28, 30C, 30D, 31, 55/1, 56/1, 58,
 a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
+13. n. : 2/1j
