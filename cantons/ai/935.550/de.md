@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "935.550"
 title: "Gesetz über das Geldspiel in öffentlichen Lokalen"
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/5628/de"
+version: "2008-06-10"
+source: "https://www.lexfind.ch/tolv/5630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1488"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 Gesetz
 über das Geldspiel in öffentlichen Lokalen (SpG)
-vom 27. April 2008
+vom 27. April 2008 1
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 60 Abs. 3 des Bundesgesetzes über Glücksspiele und Spielbanken
@@ -49,6 +49,7 @@ Ablauf oder Ausgang von der Geschicklichkeit des Spielers ∗ abhängt und das d
 Ausschüttung eines Geldgewinnes oder eines geldwerten Vorteils in Aussicht stellt
 und dem unabhängig davon ein Unterhaltungswert zukommt.
 
+1 Mit Revision vom 10. Juni 2008.
 ∗ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Geschicklichkeitsspielautomaten
@@ -348,14 +349,6 @@ Art. 22
 Inkrafttreten
 
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
-Art. 23
+Art. 23 1
 
-Aufhebung bisherigen Rechts
-
-1
-
-Mit Inkrafttreten dieses Gesetzes wird Art. 44 Abs. 2 des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz, GaG)
-vom 24. April 1994 aufgehoben.
-2
-
-Die Standeskommission hebt Art. 23 dieses Gesetzes nach dessen Vollzug auf.
+1 Aufgehoben durch StKB vom 10. Juni 2008.
