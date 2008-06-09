@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Accordo del 20 aprile 1959 sulla soppressione dei visti per i rifugiati"
 lang: "it"
-version: "2007-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-it-pdf-a.pdf"
+version: "2008-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20080610/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20080610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,14 @@ Approvato dall’Assemblea federale il 27 settembre 19662
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrato in vigore per la Svizzera il 21 gennaio 1967
 
-(Stato 27 febbraio 2007)
+(Stato 10 giugno 2008)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 animati dal desiderio di agevolare i viaggi dei rifugiati sul loro territorio,
 hanno convenuto quanto segue:
 Art. 1
-1. I rifugiati residenti regolarmente sul territorio di una delle Parti Contraenti saranno dispensati, secondo il presente Accordo sotto condizione di reciprocità, dalle
+1. I rifugiati residenti regolarmente sul territorio di una delle Parti Contraenti
+saranno dispensati, secondo il presente Accordo sotto condizione di reciprocità, dalle
 formalità dei visti per entrare sul territorio delle altre Parti Contraenti e uscirne da
 tutte le frontiere, in quanto:
 a.
@@ -141,8 +142,6 @@ degli articoli 2, 7, 12 e la data alla quale essa esplicherà effetto.
 
 Art. 12
 Ciascuna Parte Contraente potrà mettere fine, per quanto la concerne, all’applicazione del presente Accordo, mediante un preavviso di tre mesi, dato con notificazione al Segretario Generale del Consiglio d’Europa.
-In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato la
-presente Convenzione.
 
 5
 6
@@ -156,6 +155,8 @@ RS 0.142.37
 
 Rifugiati
 
+In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato la
+presente Convenzione.
 Fatto a Strasburgo, il 20 aprile 1959, nelle lingue francese e inglese, i cui testi fanno
 ugualmente fede, in un solo esemplare che sarà depositato all’archivio del Consiglio
 d’Europa. Il Segretario Generale del Consiglio trasmetterà copia certificata conforme ai Governi firmatari.
@@ -167,7 +168,7 @@ d’Europa. Il Segretario Generale del Consiglio trasmetterà copia certificata 
 
 Abolizione del visto
 
-Campo d'applicazione il 26 gennaio 20077
+Campo d'applicazione il 10 giugno 20087
 Stati partecipanti
 
 Ratifica
@@ -179,7 +180,6 @@ Belgio
 Ceca, Repubblica
 Danimarca*
 Finlandia*
-Francia*
 Germania
 Irlanda
 Islanda
@@ -188,10 +188,10 @@ Liechtenstein*
 Lussemburgo
 Malta*
 Norvegia*
-Paesi Bassi
+Paesi Bassia
 Polonia*
 Portogallo*
-Regno Unito*
+Azzorre e Madera
 Romania
 Slovacchia*
 Spagna
@@ -202,7 +202,6 @@ Svizzera*
 9 marzo
 30 novembre
 4 luglio
-20 aprile
 6 novembre
 29 ottobre
 8 settembre
@@ -214,14 +213,12 @@ Svizzera*
 3 agosto
 20 aprile
 12 ottobre
-26 agosto
+1° dicembre
 24 aprile
 27 gennaio
 30 giugno
 30 novembre
 20 dicembre
-
-*
 
 Entrata in vigore
 
@@ -229,7 +226,6 @@ Entrata in vigore
 1999 F
 1960 F
 1990
-1959 F
 1961
 1969 F
 1966
@@ -241,7 +237,7 @@ Entrata in vigore
 1960
 2005
 1981
-1968 F
+1981
 2001
 2005
 1982
@@ -252,7 +248,6 @@ Entrata in vigore
 10 aprile
 1° gennaio
 5 agosto
-3 settembre
 7 dicembre
 30 novembre
 9 ottobre
@@ -264,7 +259,7 @@ Entrata in vigore
 3 settembre
 21 maggio
 13 novembre
-27 settembre
+13 novembre
 25 maggio
 28 febbraio
 1° agosto
@@ -275,7 +270,6 @@ Entrata in vigore
 1999
 1961
 1990
-1960
 1961
 1969
 1966
@@ -287,28 +281,31 @@ Entrata in vigore
 1960
 2005
 1981
-1968
+1981
 2001
 2005
 1982
 1961
 1967
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
 
 Riserve e dichiarazioni
 Svizzera
 Il domicilio, giusta l’articolo 5 dell’Accordo europeo sulla soppressione dei visti per
 i rifugiati, è valutato tenendo conto del luogo ove è il centro degli interessi personali
-del rifugiato. Conseguentemente, la presenza nel territorio d’un’altra Parte Contraente, per soggiorno in istituti d’educazione, di cura, di riposo o analoghi, non è domicilio secondo la predetta accezione.
+del rifugiato. Conseguentemente, la presenza nel territorio d’un’altra Parte Contraente, per soggiorno in istituti d’educazione, di cura, di riposo o analoghi, non è
+domicilio secondo la predetta accezione.
+
 7
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 

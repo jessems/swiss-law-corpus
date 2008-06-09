@@ -4,8 +4,8 @@ sr: "0.142.38"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/851_893_886"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Abschaffung des Visumszwanges für Flüchtlinge"
 lang: "de"
-version: "2007-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20070126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20070126-de-pdf-a.pdf"
+version: "2008-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/851_893_886/20080610/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-851_893_886-20080610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 21. Juni 1967
 
-(Stand am 27. Februar 2007)
+(Stand am 10. Juni 2008)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates, in dem Wunsch, die
 Reisen der Flüchtlinge, die in ihrem Hoheitsgebiet wohnhaft sind, zu erleichtern,
@@ -33,8 +33,8 @@ Visumspflicht befreit, sofern
 a.
 
 sie im Besitz eines gültigen Reiseausweises nach dem Abkommen vom
-28. Juli 19513 über die Rechtsstellung der Flüchtlinge oder dem Übereinkommen vom 15. Oktober 19464 betreffend die Ausstellung eines Reiseausweises an Flüchtlinge sind, der von den Behörden der Vertragspartei, in deren Hoheitsgebiet sie ihren ordnungsgemässen Aufenthalt haben, ausgestellt
-ist;
+28. Juli 19513 über die Rechtsstellung der Flüchtlinge oder dem Übereinkommen vom 15. Oktober 19464 betreffend die Ausstellung eines Reiseausweises an Flüchtlinge sind, der von den Behörden der Vertragspartei, in
+deren Hoheitsgebiet sie ihren ordnungsgemässen Aufenthalt haben, ausgestellt ist;
 
 b.
 
@@ -164,20 +164,20 @@ den unterzeichnenden Regierungen beglaubigte Abschriften.
 
 Abschaffung des Visumzwanges
 
-Geltungsbereich des Übereinkommens am 26. Januar 20077
+Geltungsbereich des Übereinkommens am 10. Juni 20087
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Belgien
 Deutschland
 Dänemark*
 Finnland*
-Frankreich*
 Irland
 Island
 Italien
@@ -194,112 +194,90 @@ Schweiz*
 Slowakei*
 Spanien
 Tschechische Republik
-Vereinigtes Königreich*
 
 20. April
-6. November
-30. November
+1959 U
+6. November 1961
+30. November 1960 U
 4. Juli
-20. April
+1990
 29. Oktober
-8. September
-1. Juni
-28. Oktober
-24. April
-17. Januar
-3. August
-25. November
-20. April
-12. Oktober
-24. April
-30. November
-20. Dezember
-27. Januar
-30. Juni
-9. März
-26. August
-
-In-Kraft-Treten
-
-1959 U
-1961
-1960 U
-1990
-1959 U
 1969 U
-1966
+8. September 1966
+1. Juni
 1965
+28. Oktober
 1969 B
+24. April
 1961
+17. Januar
 1989 U
+3. August
 1960
-1960 U
+25. November 1960 U
+20. April
 2005
+12. Oktober
 1981
+24. April
 2001
-1960 U
-1966
+30. November 1960 U
+20. Dezember 1966
+27. Januar
 2005
+30. Juni
 1982
+9. März
 1999 U
-1968 U
 
-3. September
-7. Dezember
+3. September 1960
+7. Dezember 1961
 1. Januar
+1961
 5. August
-3. September
-30. November
-9. Oktober
-2. Juli
-29. November
-25. Mai
-18. Februar
-3. September
-1. Januar
-21. Mai
-13. November
-25. Mai
-1. Januar
-21. Januar
-28. Februar
-1. August
-10. April
-27. September
-
-1960
-1961
-1961
 1990
-1960
-1969
+30. November 1969
+9. Oktober
 1966
+2. Juli
 1965
-1969
+29. November 1969
+25. Mai
 1961
+18. Februar
 1989
-1960
+3. September 1960
+1. Januar
 1961
+21. Mai
 2005
-1981
+13. November 1981
+25. Mai
 2001
+1. Januar
 1961
+21. Januar
 1967
+28. Februar
 2005
+1. August
 1982
+10. April
 1999
-1968
 
-* Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Haager Konferenz: www.hcch.net./f/status eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+*
+
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz.
+Die französischen und englischen Texte können auf der Internetseite der Haager
+Konferenz: http://www.hcch.net./index_fr.php?act=conventions.listing eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 7
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html)
+EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
