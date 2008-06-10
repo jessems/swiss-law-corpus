@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2007-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-fr-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 20 avril 2007)
+(Etat le 21 octobre 2008)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -603,7 +603,7 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre - Prot. V
 
-Champ d’application le 20 avril 20076
+Champ d’application le 21 octobre 20086
 Etats parties
 
 Ratification
@@ -611,7 +611,10 @@ Ratification
 Albanie
 Allemagne
 Australie
+Autriche
+Bosnie et Herzégovine
 Bulgarie
+Corée (Sud)
 Croatie
 Danemark
 El Salvador
@@ -619,6 +622,7 @@ Espagne
 Estonie
 Finlande
 France
+Guatemala
 Hongrie
 Inde
 Irlande
@@ -627,11 +631,17 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malte
+Moldova
 Nicaragua
 Norvège
+Nouvelle-Zélande
+Tokelau
 Pays-Basa
+Portugal
 République tchèque
+Roumanie
 Saint-Siège*
 Sierra Leone
 Slovaquie
@@ -639,12 +649,14 @@ Slovénie
 Suède
 Suisse
 Tadjikistan
-Ukraine
 
 12 mai
 3 mars
 4 janvier
+1er octobre
+28 novembre
 7 novembre
+23 janvier
 7 février
 28 juin
 23 mars
@@ -652,6 +664,7 @@ Ukraine
 18 décembre
 23 mars
 31 octobre
+28 février
 13 novembre
 18 mai
 8 novembre
@@ -660,11 +673,17 @@ Ukraine
 29 septembre
 13 juin
 19 mars
+14 mars
 22 septembre
+21 avril
 15 septembre
 8 décembre
+2 octobre
+2 octobre
 18 juillet
+22 février
 6 juin
+29 janvier
 13 décembre
 30 septembre
 23 mars
@@ -672,11 +691,6 @@ Ukraine
 2 juin
 12 mai
 18 mai
-17 mai
-
-*
-
-a
 
 6
 
@@ -685,7 +699,10 @@ Entrée en vigueur
 2006
 2005
 2007
+2007
+2007
 2005
+2008
 2005
 2005
 2006
@@ -693,6 +710,7 @@ Entrée en vigueur
 2006
 2005
 2006
+2008
 2006
 2005
 2006
@@ -701,11 +719,17 @@ Entrée en vigueur
 2004
 2005
 2007
+2008
 2006
+2008
 2005
 2005
+2007
+2007
 2005
+2008
 2006
+2008
 2005
 2004
 2006
@@ -713,12 +737,14 @@ Entrée en vigueur
 2004
 2006
 2006
-2005
 
 12 novembre
 12 novembre
 4 juillet
+1er avril
+28 mai
 12 novembre
+23 juillet
 12 novembre
 12 novembre
 12 novembre
@@ -726,6 +752,7 @@ Entrée en vigueur
 18 juin
 12 novembre
 30 avril
+28 août
 13 mai
 12 novembre
 8 mai
@@ -734,11 +761,17 @@ Entrée en vigueur
 12 novembre
 12 novembre
 19 septembre
+14 septembre
 22 mars
+21 octobre
 12 novembre
 12 novembre
+2 avril
+2 avril
 12 novembre
+22 août
 6 décembre
+29 juillet
 12 novembre
 12 novembre
 12 novembre
@@ -746,32 +779,41 @@ Entrée en vigueur
 12 novembre
 12 novembre
 18 novembre
-12 novembre
 
 2006
 2006
 2007
+2008
+2008
 2006
-2006
-2006
-2006
-2007
-2007
-2006
-2007
-2007
-2006
-2007
-2006
+2008
 2006
 2006
 2006
 2007
 2007
 2006
+2007
+2008
+2007
+2006
+2007
 2006
 2006
 2006
+2006
+2007
+2008
+2007
+2008
+2006
+2006
+2008
+2008
+2006
+2008
+2006
+2008
 2006
 2006
 2006
@@ -779,7 +821,44 @@ Entrée en vigueur
 2006
 2006
 2006
-2006
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+13
+
+0.515.091.4
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
+Etats parties
+
+Ratification
+
+Tunisie
+Ukraine
+Uruguay
+
+7 mars
+17 mai
+7 août
+
+*
+
+a
+
+14
+
+Entrée en vigueur
+
+2008
+2005
+2007
+
+7 septembre 2008
+12 novembre 2006
+7 février
+2008
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -787,14 +866,3 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-13
-
-0.515.091.4
-
-14
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
