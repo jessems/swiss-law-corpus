@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Convenzione del 2 ottobre 1973 concernente il riconoscimento e l'esecuzione delle decisioni in materia di obbligazioni alimentari"
 lang: "it"
-version: "2004-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20041005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20041005-it-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 1° agosto 1976
 
-(Stato 15 febbraio 2005)
+(Stato 1° agosto 2008)
 
 Gli Stati firmatari della presente Convenzione,
 Desiderosi di stabilire disposizioni comuni per disciplinare il riconoscimento e l’esecuzione reciproci di decisioni inerenti alle obbligazioni alimentari verso gli adulti,
 Desiderosi di coordinare queste disposizioni e quelle della Convenzione del 15 aprile
-19583 concernente il riconoscimento e l’esecuzione delle decisioni in materia di obbligazioni alimentari verso i figli,
+19583 concernente il riconoscimento e l’esecuzione delle decisioni in materia di
+obbligazioni alimentari verso i figli,
 hanno deciso di concludere una convenzione a tal fine e hanno convenuto
 le seguenti disposizioni:
 
@@ -52,7 +53,7 @@ RU 1976 1559; FF 1975 II 1365
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Art. 2 cpv. 1 del DF del 4 mar. 1976 (RS 292.021.11).
+Art. 2 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1557).
 3
 RS 0.211.221.432
 
@@ -111,10 +112,11 @@ dinanzi a un’autorità dello Stato richiesto, adita per prima; o
 
 se la decisione è incompatibile con una decisione resa tra le stesse parti e
 vertente sul medesimo oggetto, sia nello Stato richiesto sia in un altro Stato,
-qualora, in quest’ultimo caso, essa adempia le condizioni necessarie per il riconoscimento e l’esecuzione nello Stato richiesto.
+qualora, in quest’ultimo caso, essa adempia le condizioni necessarie per il
+riconoscimento e l’esecuzione nello Stato richiesto.
 
-Riconoscimento e esecuzione delle decisioni
-in materia di obbligazioni alimentari
+Riconoscimento ed esecuzione delle decisioni
+in materia d'obbligazioni alimentari
 
 0.211.213.02
 
@@ -155,7 +157,7 @@ Qualora la decisione abbia ordinato la prestazione di alimenti con pagamenti per
 
 4
 
-Vedi RS 292.021.11 art. 2 cpv. 3.
+Vedi RU 1976 1557 art. 2 cpv. 3.
 
 3
 
@@ -175,8 +177,9 @@ Art. 14
 Il riconoscimento o l’esecuzione parziale di una decisione può sempre essere chiesto.
 Art. 15
 Il creditore d’alimenti che, nello Stato d’origine, ha beneficiato completamente o
-parzialmente dell’assistenza giudiziaria o di un’esenzione dei costi e delle spese beneficia, in qualsiasi procedura di riconoscimento o d’esecuzione, dell’assistenza più
-favorevole o dell’esenzione più ampia prevista dal diritto dello Stato richiesto.
+parzialmente dell’assistenza giudiziaria o di un’esenzione dei costi e delle spese
+beneficia, in qualsiasi procedura di riconoscimento o d’esecuzione, dell’assistenza
+più favorevole o dell’esenzione più ampia prevista dal diritto dello Stato richiesto.
 Art. 16
 Nessuna cauzione né alcun deposito, indipendentemente dalla denominazione, può
 essere imposto per garantire il pagamento dei costi e delle spese nelle procedure
@@ -193,8 +196,9 @@ una copia completa e conforme della decisione;
 
 2.
 
-qualsiasi documento atto a provare che la decisione non può più essere oggetto di un ricorso ordinario nello Stato d’origine e, all’occorrenza, ch’essa
-vi è esecutoria;
+qualsiasi documento atto a provare che la decisione non può più essere
+oggetto di un ricorso ordinario nello Stato d’origine e, all’occorrenza,
+ch’essa vi è esecutoria;
 
 3.
 
@@ -202,8 +206,8 @@ se si tratta di una decisione in contumacia, l’originale o una copia certifica
 conforme del documento atto a provare che l’atto introduttivo dell’istanza,
 contenente gli elementi essenziali della domanda, è stato regolarmente notificato o significato alla parte contumace secondo il diritto dello Stato d’origine;
 
-Riconoscimento e esecuzione delle decisioni
-in materia di obbligazioni alimentari
+Riconoscimento ed esecuzione delle decisioni
+in materia d'obbligazioni alimentari
 
 0.211.213.02
 
@@ -232,11 +236,15 @@ la regge; e
 
 2.
 
-se l’esistenza di un’obbligazione alimentare fra questo creditore e questo debitore è prevista dalla legge interna designata dal diritto internazionale privato dello Stato richiesto.
+se l’esistenza di un’obbligazione alimentare fra questo creditore e questo
+debitore è prevista dalla legge interna designata dal diritto internazionale privato dello Stato richiesto.
 
 Art. 19
-Un’istituzione pubblica può, nella misura delle prestazioni fornite al creditore, domandare il riconoscimento o l’esecuzione di una decisione resa tra il creditore e il
-debitore d’alimenti se, secondo la legge che la regge, essa è di diritto abilitata a invocare il riconoscimento o a domandare l’esecuzione della decisione in vece del creditore.
+Un’istituzione pubblica può, nella misura delle prestazioni fornite al creditore,
+domandare il riconoscimento o l’esecuzione di una decisione resa tra il creditore e il
+debitore d’alimenti se, secondo la legge che la regge, essa è di diritto abilitata a
+invocare il riconoscimento o a domandare l’esecuzione della decisione in vece del
+creditore.
 Art. 20
 Impregiudicate le disposizioni dell’articolo 17, l’istituzione pubblica che invoca il
 riconoscimento o domanda l’esecuzione deve produrre ogni documento atto a provare ch’essa adempie le condizioni previste nell’articolo 18 numero 1 o nell’articolo 19
@@ -266,7 +274,8 @@ Stato d’origine e lo Stato richiesto o il diritto non convenzionale dello Stat
 siano invocati per ottenere il riconoscimento o l’esecuzione di una decisione o di una
 transazione.
 Art. 24
-La convenzione è applicabile indipendentemente dalla data in cui è stata resa la decisione.
+La convenzione è applicabile indipendentemente dalla data in cui è stata resa la
+decisione.
 La decisione resa prima dell’entrata in vigore della convenzione nei rapporti tra lo
 Stato d’origine e lo Stato richiesto è dichiarata esecutoria in quest’ultimo Stato soltanto per i pagamenti che giungeranno a scadenza dopo questa entrata in vigore.
 Art. 25
@@ -281,14 +290,15 @@ non riconoscere né dichiarare esecutorie:
 
 6
 
-Riconoscimento e esecuzione delle decisioni
-in materia di obbligazioni alimentari
+Riconoscimento ed esecuzione delle decisioni
+in materia d'obbligazioni alimentari
 
 0.211.213.02
 
 1.
 
-le decisioni e le transazioni vertenti sugli alimenti dovuti per il periodo posteriore al matrimonio o al ventunesimo anniversario del creditore da parte
+le decisioni e le transazioni vertenti sugli alimenti dovuti per il periodo
+posteriore al matrimonio o al ventunesimo anniversario del creditore da parte
 di un debitore che non sia il coniuge o l’ex coniuge del creditore;
 
 2.
@@ -321,7 +331,8 @@ cui è stata resa la decisione;
 
 2.
 
-qualsiasi riferimento alla legge, alla procedura o all’autorità dello Stato richiesto concerne la legge, la procedura o l’autorità dell’unità territoriale in
+qualsiasi riferimento alla legge, alla procedura o all’autorità dello Stato
+richiesto concerne la legge, la procedura o l’autorità dell’unità territoriale in
 cui è invocato il riconoscimento o l’esecuzione;
 
 3.
@@ -364,7 +375,9 @@ dell’articolo 35 alinea 1.
 Lo strumento d’adesione sarà depositato presso il Ministero degli Affari Esteri dei
 Paesi Bassi.
 L’adesione avrà effetto soltanto nei rapporti fra lo Stato aderente e gli Stati contraenti che non vi avranno mosso obiezione nei dodici mesi dopo la ricezione della
-notificazione prevista nel numero 3 dell’articolo 37. Una tale obiezione potrà parimente essere mossa da qualsiasi Stato membro al momento di una ratificazione, accettazione o approvazione della convenzione, successiva all’adesione. Queste obiezioni saranno notificate al Ministero degli Affari Esteri dei Paesi Bassi.
+notificazione prevista nel numero 3 dell’articolo 37. Una tale obiezione potrà parimente essere mossa da qualsiasi Stato membro al momento di una ratificazione,
+accettazione o approvazione della convenzione, successiva all’adesione. Queste
+obiezioni saranno notificate al Ministero degli Affari Esteri dei Paesi Bassi.
 Art. 32
 Qualsiasi Stato, al momento della firma, ratificazione, approvazione, accettazione o
 adesione, potrà dichiarare che la convenzione si estende all’insieme dei territori da
@@ -380,8 +393,8 @@ Affari Esteri dei Paesi Bassi.
 
 RS 0.193.501
 
-Riconoscimento e esecuzione delle decisioni
-in materia di obbligazioni alimentari
+Riconoscimento ed esecuzione delle decisioni
+in materia d'obbligazioni alimentari
 
 0.211.213.02
 
@@ -401,13 +414,14 @@ dichiarazioni sono notificate al Ministero degli Affari Esteri dei Paesi Bassi e
 Gli altri Stati contraenti possono negare il riconoscimento di una decisione in materia di obbligazioni alimentari se, al momento in cui è invocato il riconoscimento, la
 convenzione non è applicabile all’unità territoriale in cui è stata ottenuta la decisione.
 Art. 34
-Qualsiasi Stato potrà, il più tardi al momento della ratificazione, accettazione, approvazione o adesione, fare una o più delle riserve previste nell’articolo 26. Nessuna
-altra riserva è ammessa.
+Qualsiasi Stato potrà, il più tardi al momento della ratificazione, accettazione,
+approvazione o adesione, fare una o più delle riserve previste nell’articolo 26. Nessuna altra riserva è ammessa.
 Parimente, qualsiasi Stato potrà, notificando un’estensione della convenzione conformemente all’articolo 32, fare una o più di queste riserve con effetto limitato ai
 territori o a certi territori compresi nell’estensione.
 Qualsiasi Stato contraente può, in qualsiasi momento, ritirare una riserva già fatta.
 Questo ritiro è notificato al Ministero degli Affari Esteri dei Paesi Bassi.
-L’effetto della riserva cessa il primo giorno del terzo mese di calendario dopo la notificazione menzionata nell’alinea precedente.
+L’effetto della riserva cessa il primo giorno del terzo mese di calendario dopo la
+notificazione menzionata nell’alinea precedente.
 Art. 35
 La convenzione entra in vigore il primo giorno del terzo mese di calendario successivo al deposito del terzo strumento di ratificazione, accettazione o approvazione
 previsto nell’articolo 30.
@@ -421,11 +435,13 @@ Diritto delle persone, di famiglia e successorio. Diritti reali
 Successivamente la convenzione entrerà in vigore:
 –
 
-per ogni Stato firmatario che la ratificherà, accetterà o approverà successivamente, il primo giorno del terzo mese di calendario dopo il deposito del rispettivo strumento di ratificazione, accettazione o approvazione;
+per ogni Stato firmatario che la ratificherà, accetterà o approverà successivamente, il primo giorno del terzo mese di calendario dopo il deposito del
+rispettivo strumento di ratificazione, accettazione o approvazione;
 
 –
 
-per qualsiasi Stato aderente, il primo giorno del terzo mese di calendario dopo la scadenza del termine di cui all’articolo 31;
+per qualsiasi Stato aderente, il primo giorno del terzo mese di calendario
+dopo la scadenza del termine di cui all’articolo 31;
 
 –
 
@@ -442,14 +458,19 @@ notificata al Ministero degli Affari Esteri dei Paesi Bassi. Essa potrà restrin
 certi territori cui s’applica la convenzione.
 La disdetta avrà effetto soltanto riguardo allo Stato che l’avrà notificata. La convenzione rimarrà in vigore per gli altri Stati contraenti.
 Art. 37
-Il Ministero degli Affari Esteri dei Paesi Bassi notifica agli Stati membri della Conferenza, come anche agli altri Stati che vi avranno aderito conformemente alle disposizioni dell’articolo 31:
+Il Ministero degli Affari Esteri dei Paesi Bassi notifica agli Stati membri della Conferenza, come anche agli altri Stati che vi avranno aderito conformemente alle
+disposizioni dell’articolo 31:
+
+10
+
 1.
 
 le firme, ratificazioni, accettazioni e approvazioni di cui all’articolo 30;
 
 2.
 
-la data in cui la presente convenzione entra in vigore conformemente alle disposizioni dell’articolo 35;
+la data in cui la presente convenzione entra in vigore conformemente alle
+disposizioni dell’articolo 35;
 
 3.
 
@@ -475,15 +496,12 @@ le disdette di cui all’articolo 36;
 
 le riserve previste negli articoli 26 e 34 e il ritiro delle riserve previsto nell’articolo 34.
 
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
-
-10
-
-Riconoscimento e esecuzione delle decisioni
-in materia di obbligazioni alimentari
+Riconoscimento ed esecuzione delle decisioni
+in materia d'obbligazioni alimentari
 
 0.211.213.02
 
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
 Fatto all’Aia, il 2 ottobre 1973, in francese e in inglese, i due testi facenti parimente
 fede, in un solo esemplare che sarà depositato negli archivi del Governo dei Paesi
 Bassi e di cui copia certificata conforme sarà consegnata, per via diplomatica, a ciascuno Stato membro della Conferenza dell’Aia di diritto internazionale privato in
@@ -496,7 +514,7 @@ occasione della sua Dodicesima sessione.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d’applicazione della convenzione il 5 ottobre 2004
+Campo d'applicazione il 1° agosto 20086
 Stati partecipanti
 
 Ratifica
@@ -505,6 +523,7 @@ Dichiarazione di
 successione (S)
 
 Australia*
+Ceca, Repubblica*
 Danimarca*
 Isole Faeröer*
 Estonia*
@@ -523,14 +542,16 @@ Polonia*
 Portogallo*
 Regno Unito*
 Isola di Man*
-Repubblica Ceca*
+Jersey
 Slovacchia*
 Spagna
 Svezia*
 Svizzera
 Turchia*
+Ucraina*
 
 20 ottobre
+28 gennaio
 7 ottobre
 7 ottobre
 17 dicembre
@@ -549,20 +570,18 @@ Turchia*
 4 dicembre
 21 dicembre
 5 gennaio
-28 gennaio
+15 agosto
 26 aprile
 16 giugno
 17 febbraio
 18 maggio
 23 agosto
-
-*
-
-12
+3 aprile
 
 Entrata in vigore
 
 2000 A
+1993 S
 1987
 1987
 1996 A
@@ -581,67 +600,69 @@ Entrata in vigore
 1975
 1979
 1984
-1993 S
-1993 S
-1987
-1977
-1976
-1983
-
-1° febbraio
-1° gennaio
-1° gennaio
-1° aprile
-1° luglio
-1° ottobre
-1° aprile
-1° febbraio
-1° gennaio
-1° ottobre
-1° giugno
-1° luglio
-1° marzo
-1° marzo
-1° marzo
-1° luglio
-1° agosto
-1° marzo
-1° aprile
-1° gennaio
-1° gennaio
-1° settembre
-1° maggio
-1° agosto
-1° novembre
-
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-2002
-1988
-1988
-1998
-1983
-1977
-1987
-2004
-1982
 2003
-1981
-1978
-1981
-1981
-1981
-1996
-1976
-1980
-1985
-1993
-1993
+1993 S
 1987
 1977
 1976
 1983
+2007 A
+
+1° febbraio 2002
+1° gennaio 1993
+1° gennaio 1988
+1° gennaio 1988
+1° aprile
+1998
+1° luglio
+1983
+1° ottobre
+1977
+1° aprile
+1987
+1° febbraio 2004
+1° gennaio 1982
+1° ottobre
+2003
+1° giugno
+1981
+1° luglio
+1978
+1° marzo
+1981
+1° marzo
+1981
+1° marzo
+1981
+1° luglio
+1996
+1° agosto
+1976
+1° marzo
+1980
+1° aprile
+1985
+1° novembre 2003
+1° gennaio 1993
+1° settembre 1987
+1° maggio
+1977
+1° agosto
+1976
+1° novembre 1983
+1° agosto
+2008
+
+*
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultare sul sito Internet della Conferenza dell’Aja: http://hcch.evision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+6
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+12

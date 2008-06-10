@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Convention du 2 octobre 1973 concernant la reconnaissance et l'exécution de décisions relatives aux obligations alimentaires"
 lang: "fr"
-version: "2004-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20041005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20041005-fr-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19761
 Instrument de ratification déposé par la Suisse le 18 mai 1976
 Entrée en vigueur pour la Suisse le 1er août 1976
 
-(Etat le 15 février 2005)
+(Etat le 1er août 2008)
 
 Les Etats signataires de la présente Convention,
 Désirant établir des dispositions communes pour régler la reconnaissance et l’exécution réciproques de décisions relatives aux obligations alimentaires envers les adultes,
@@ -50,7 +50,7 @@ autorités et entre ces personnes,
 
 RO 1976 1559 ; FF 1975 II 1405
 1
-Art. 2 al. 1 de l’AF du 4 mars 1976 (RS 292.021.11)
+Art. 2 al. 1 de l’AF du 4 mars 1976 (RO 1976 1557)
 2
 RS 0.211.221.432
 
@@ -61,7 +61,8 @@ RS 0.211.221.432
 Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 2
-La convention s’applique aux décisions et aux transactions, quelle que soit leur dénomination.
+La convention s’applique aux décisions et aux transactions, quelle que soit leur
+dénomination.
 Elle s’applique également aux décisions ou transactions modifiant une décision ou
 une transaction antérieure, même au cas où celle-ci proviendrait d’un Etat non contractant.
 Elle s’applique sans égard au caractère international ou interne de la réclamation
@@ -77,14 +78,15 @@ La décision rendue dans un Etat contractant doit être reconnue ou déclarée e
 1.
 
 si elle a été rendue par une autorité considérée comme compétente au sens
-des articles 7 ou 8; et
+des art. 7 ou 8; et
 
 2.
 
 si elle ne peut plus faire l’objet d’un recours ordinaire dans l’Etat d’origine.
 
 Les décisions exécutoires par provision et les mesures provisionnelles sont, quoique
-susceptibles de recours ordinaire, reconnues ou déclarées exécutoires dans l’Etat requis si pareilles décisions peuvent y être rendues et exécutées.
+susceptibles de recours ordinaire, reconnues ou déclarées exécutoires dans l’Etat
+requis si pareilles décisions peuvent y être rendues et exécutées.
 Art. 5
 La reconnaissance ou l’exécution de la décision peut néanmoins être refusée:
 1.
@@ -114,8 +116,8 @@ aux obligations alimentaires
 0.211.213.02
 
 Art. 6
-Sans préjudice des dispositions de l’article 5, une décision par défaut n’est reconnue
-ou déclarée exécutoire que si l’acte introductif d’instance contenant les éléments essentiels de la demande a été notifié ou signifié à la partie défaillante selon le droit de
+Sans préjudice des dispositions de l’art. 5, une décision par défaut n’est reconnue ou
+déclarée exécutoire que si l’acte introductif d’instance contenant les éléments essentiels de la demande a été notifié ou signifié à la partie défaillante selon le droit de
 l’Etat d’origine et si, compte tenu des circonstances, cette partie a disposé d’un délai
 suffisant pour présenter sa défense.
 Art. 7
@@ -134,22 +136,26 @@ si le débiteur et le créancier d’aliments avaient la nationalité de l’Eta
 si le défendeur s’est soumis à la compétence de cette autorité soit expressément, soit en s’expliquant sur le fond sans réserves touchant à la compétence.
 
 Art. 8
-Sans préjudice des dispositions de l’article 7, les autorités d’un Etat contractant qui
-ont statué sur la réclamation en aliments sont considérées comme compétentes au
-sens de la convention si ces aliments sont dus en raison d’un divorce, d’une séparation de corps, d’une annulation ou d’une nullité de mariage intervenu devant une
-autorité de cet Etat reconnue comme compétente en cette matière selon le droit de
-l’Etat requis.
+Sans préjudice des dispositions de l’art. 7, les autorités d’un Etat contractant qui ont
+statué sur la réclamation en aliments sont considérées comme compétentes au sens
+de la convention si ces aliments sont dus en raison d’un divorce, d’une séparation de
+corps, d’une annulation ou d’une nullité de mariage intervenu devant une autorité de
+cet Etat reconnue comme compétente en cette matière selon le droit de l’Etat requis.
 Art. 9
 L’autorité de l’Etat requis est liée par les constatations de fait sur lesquelles
 l’autorité de l’Etat d’origine a fondé sa compétence.
 Art. 10
-Lorsque la décision porte sur plusieurs chefs de la demande en aliments et que la reconnaissance ou l’exécution ne peut être accordée pour le tout, l’autorité de l’Etat requis applique la convention à la partie de la décision qui peut être reconnue ou déclarée exécutoire.
+Lorsque la décision porte sur plusieurs chefs de la demande en aliments et que la
+reconnaissance ou l’exécution ne peut être accordée pour le tout, l’autorité de l’Etat
+requis applique la convention à la partie de la décision qui peut être reconnue ou
+déclarée exécutoire.
 Art. 113
 Lorsque la décision a ordonné la prestation d’aliments par paiements périodiques,
 l’exécution est accordée tant pour les paiements échus que pour ceux à échoir.
+
 3
 
-Voir RS 292.021.11 art. 2 al. 3.
+Voir RO 1976 1557 art. 2 al. 3.
 
 3
 
@@ -242,10 +248,10 @@ et le débiteur d’aliments si, d’après la loi qui la régit, elle est de pl
 à invoquer la reconnaissance ou à demander l’exécution de la décision à la place du
 créancier.
 Art. 20
-Sans préjudice des dispositions de l’article 17, l’institution publique qui invoque la
+Sans préjudice des dispositions de l’art. 17, l’institution publique qui invoque la
 reconnaissance ou qui demande l’exécution doit produire tout document de nature à
-prouver qu’elle répond aux conditions prévues par l’article 18, chiffre 1, ou par
-l’article 19, et que les prestations ont été fournies au créancier d’aliments.
+prouver qu’elle répond aux conditions prévues par l’art. 18, ch. 1, ou par l’art. 19, et
+que les prestations ont été fournies au créancier d’aliments.
 
 5
 
@@ -262,7 +268,8 @@ applicables.
 Chapitre VI
 Dispositions diverses
 Art. 22
-Les Etats contractants dont la loi impose des restrictions aux transferts de fonds accorderont la priorité la plus élevée aux transferts de fonds destinés à être versés
+Les Etats contractants dont la loi impose des restrictions aux transferts de fonds
+accorderont la priorité la plus élevée aux transferts de fonds destinés à être versés
 comme aliments ou à couvrir des frais et dépens encourus pour toute demande régie
 par la convention.
 Art. 23
@@ -277,8 +284,8 @@ Tout Etat contractant peut, à tout moment, déclarer que les dispositions de la
 reçu et exécutoire dans l’Etat d’origine, dans la mesure où ces dispositions peuvent
 être appliquées à ces actes.
 Art. 26
-Tout Etat contractant pourra, conformément à l’article 34, se réserver le droit de ne
-pas reconnaître ni déclarer exécutoires:
+Tout Etat contractant pourra, conformément à l’art. 34, se réserver le droit de ne pas
+reconnaître ni déclarer exécutoires:
 
 6
 
@@ -325,7 +332,7 @@ loi, la procédure ou l’autorité de l’unité territoriale dans laquelle la 
 
 3.
 
-toute référence faite, dans l’application des chiffres 1 et 2, soit à la loi ou à la
+toute référence faite, dans l’application des ch. 1 et 2, soit à la loi ou à la
 procédure de l’Etat d’origine, soit à la loi ou à la procédure de l’Etat requis,
 doit être interprétée comme comprenant tous les règles et principes légaux
 appropriés de l’Etat contractant qui régissent les unités territoriales qui le
@@ -360,12 +367,14 @@ Tout Etat qui n’est devenu membre de la Conférence qu’après la Douzième s
 ou qui appartient à l’Organisation des Nations Unies ou à une institution spécialisée
 de celle-ci, ou est Partie au Statut de la Cour internationale de Justice4, du 26 juin
 1945 pourra adhérer à la présente convention après son entrée en vigueur en vertu de
-l’article 35, alinéa premier.
+l’art. 35, al. 1.
 L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Etrangères
 des Pays-Bas.
 L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui n’auront pas élevé d’objection à son encontre dans les douze mois après
-la réception de la notification prévue au chiffre 3 de l’article 37. Une telle objection
-pourra également être élevée par tout Etat membre au moment d’une ratification, acceptation ou approbation de la convention, ultérieure à l’adhésion. Ces objections seront notifiées au Ministère des Affaires Etrangères des Pays-Bas.
+la réception de la notification prévue au ch. 3 de l’art. 37. Une telle objection pourra
+également être élevée par tout Etat membre au moment d’une ratification,
+acceptation ou approbation de la convention, ultérieure à l’adhésion. Ces objections
+seront notifiées au Ministère des Affaires Etrangères des Pays-Bas.
 Art. 32
 Tout Etat, au moment de la signature, de la ratification, de l’approbation, de l’acceptation ou de l’adhésion, pourra déclarer que la convention s’étendra à l’ensemble des
 territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre
@@ -386,15 +395,18 @@ aux obligations alimentaires
 0.211.213.02
 
 L’extension aura effet dans les rapports entre les Etats contractants qui, dans les
-douze mois après la réception de la notification prévue à l’article 37, chiffre 4, n’auront pas élevé d’objection à son encontre, et le territoire ou les territoires dont les
-relations internationales sont assurées par l’Etat en question, et pour lequel ou lesquels la notification aura été faite.
+douze mois après la réception de la notification prévue à l’art. 37, ch. 4, n’auront pas
+élevé d’objection à son encontre, et le territoire ou les territoires dont les relations
+internationales sont assurées par l’Etat en question, et pour lequel ou lesquels la
+notification aura été faite.
 Une telle objection pourra également être élevée par tout Etat membre au moment
 d’une ratification, acceptation ou approbation ultérieure à l’extension.
 Ces objections seront notifiées au Ministère des Affaires Etrangères des Pays-Bas.
 Art. 33
 Tout Etat contractant qui comprend deux ou plusieurs unités territoriales dans lesquelles des systèmes de droit différents s’appliquent en ce qui concerne la reconnaissance et l’exécution de décisions en matière d’obligations alimentaires pourra, au
 moment de la signature, de la ratification, de l’acceptation, de l’approbation ou de
-l’adhésion, déclarer que la présente convention s’étendra à toutes ces unités territoriales ou seulement à l’une ou à plusieurs d’entre elles et pourra, à tout moment, modifier cette déclaration en faisant une nouvelle déclaration.
+l’adhésion, déclarer que la présente convention s’étendra à toutes ces unités territoriales ou seulement à l’une ou à plusieurs d’entre elles et pourra, à tout moment,
+modifier cette déclaration en faisant une nouvelle déclaration.
 Ces déclarations seront notifiées au Ministère des Affaires Etrangères des Pays-Bas
 et indiqueront expressément l’unité territoriale à laquelle la convention s’applique.
 Les autres Etats contractants pourront refuser de reconnaître une décision en matière
@@ -402,23 +414,24 @@ d’obligations alimentaires si, à la date à laquelle la reconnaissance est in
 convention n’est pas applicable à l’unité territoriale dans laquelle la décision a été
 obtenue.
 Art. 34
-Tout Etat pourra, au plus tard au moment de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, faire une ou plusieurs des réserves prévues à l’article 26.
+Tout Etat pourra, au plus tard au moment de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, faire une ou plusieurs des réserves prévues à l’art. 26.
 Aucune autre réserve ne sera admise.
-Tout Etat pourra également, en notifiant une extension de la convention conformément à l’article 32, faire une ou plusieurs de ces réserves avec effet limité aux territoires ou à certains des territoires visés par l’extension.
+Tout Etat pourra également, en notifiant une extension de la convention conformément à l’art. 32, faire une ou plusieurs de ces réserves avec effet limité aux territoires ou à certains des territoires visés par l’extension.
 Tout Etat contractant pourra, à tout moment, retirer une réserve qu’il aura faite. Ce
 retrait sera notifié au Ministère des Affaires Etrangères des Pays-Bas.
 L’effet de la réserve cessera le premier jour du troisième mois du calendrier après la
 notification mentionnée à l’alinéa précèdent.
 Art. 35
 La convention entrera en vigueur le premier jour du troisième mois du calendrier
-suivant le dépôt du troisième instrument de ratification d’acceptation ou d’approbation prévu par l’article 30.
-Ensuite, la convention entrera en vigueur:
+suivant le dépôt du troisième instrument de ratification d’acceptation ou d’approbation prévu par l’art. 30.
+
 9
 
 0.211.213.02
 
 Droit des personnes, de la famille et des successions. Droits réels
 
+Ensuite, la convention entrera en vigueur:
 –
 
 pour chaque Etat signataire ratifiant, acceptant ou approuvant postérieurement, le premier jour du troisième mois du calendrier après le dépôt de son
@@ -427,60 +440,62 @@ instrument de ratification, d’acceptation ou d’approbation;
 –
 
 pour tout Etat adhérant, le premier jour du troisième mois du calendrier
-après l’expiration du délai visé à l’article 31;
+après l’expiration du délai visé à l’art. 31;
 
 –
 
 pour les territoires auxquels la convention a été étendue conformément à
-l’article 32, le premier jour du troisième mois du calendrier qui suit l’expiration du délai visé audit article.
+l’art. 32, le premier jour du troisième mois du calendrier qui suit l’expiration
+du délai visé audit article.
 
 Art. 36
 La convention aura une durée de cinq ans à partir de la date de son entrée en vigueur
-conformément à l’article 35, alinéa premier, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+conformément à l’art. 35, alinéa premier, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas. Elle pourra se limiter à
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas. Elle pourra se limiter à
 certains territoires auxquels s’applique la convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La convention restera en vigueur pour les autres Etats contractants.
 Art. 37
 Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats membres de la
 Conférence, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
-l’article 31:
+l’art. 31:
 
 10
 
 1.
 
-les signatures, ratifications, acceptations et approbations visées à l’article 30;
+les signatures, ratifications, acceptations et approbations visées à l’art. 30;
 
 2.
 
 la date à laquelle la présente convention entrera en vigueur conformément
-aux dispositions de l’article 35;
+aux dispositions de l’art. 35;
 
 3.
 
-les adhésions visées à l’article 31 et la date à laquelle elles auront effet;
+les adhésions visées à l’art. 31 et la date à laquelle elles auront effet;
 
 4.
 
-les extensions visées à l’article 32 et la date à laquelle elles auront effet;
+les extensions visées à l’art. 32 et la date à laquelle elles auront effet;
 
 5.
 
-les objections aux adhésions et aux extensions visées aux articles 31 et 32;
+les objections aux adhésions et aux extensions visées aux art. 31 et 32;
 
 6.
 
-les déclarations mentionnées aux articles 25 et 32;
+les déclarations mentionnées aux art. 25 et 32;
 
 7.
 
-les dénonciations visées à l’article 36;
+les dénonciations visées à l’art. 36;
 
 8.
 
-les réserves prévues aux articles 26 et 34, et le retrait des réserves prévu à
-l’article 34.
+les réserves prévues aux art. 26 et 34, et le retrait des réserves prévu à
+l’art. 34.
 
 Reconnaissance et exécution de décisions relatives
 aux obligations alimentaires
@@ -500,7 +515,7 @@ international privé lors de sa Douzième session.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application de la convention le 5 octobre 2004
+Champ d'application le 1er août 20085
 Etats parties
 
 Ratification
@@ -521,18 +536,20 @@ Italie*
 Lituanie*
 Luxembourg*
 Norvège*
-Pays-Bas*
+Pays-Bas* a
 Antilles néerlandaises
 Aruba
 Pologne*
 Portugal*
 République tchèque*
 Royaume-Uni*
-Ile de Man
+Ile de Man*
+Jersey
 Slovaquie*
 Suède*
 Suisse
 Turquie*
+Ukraine*
 
 28 janvier
 20 octobre
@@ -555,12 +572,18 @@ Turquie*
 28 janvier
 21 décembre
 5 janvier
+15 août
 26 avril
 17 février
 18 mai
 23 août
+3 avril
 
 *
+
+a
+
+5
 
 12
 
@@ -587,65 +610,69 @@ Entrée en vigueur
 1993 S
 1979
 1984
+2003
 1993 S
 1977
 1976
 1983
+2007 A
 
 1er avril
-1er février
-1er janvier
-1er janvier
-1er septembre
-1er avril
-1er juillet
-1er octobre
-1er février
-1er janvier
-1er octobre
-1er juin
-1er juillet
-1er mars
-1er mars
-1er mars
-1er juillet
-1er août
-1er janvier
-1er mars
-1er avril
-1er janvier
-1er mai
-1er août
-1er novembre
-
 1987
+1er février
 2002
+1er janvier
 1988
+1er janvier
 1988
-1987
+1er septembre 1987
+1er avril
 1998
+1er juillet
 1983
-1977
+1er octobre 1977
+1er février
 2004
+1er janvier
 1982
-2003
+1er octobre 2003
+1er juin
 1981
+1er juillet
 1978
+1er mars
 1981
+1er mars
 1981
+1er mars
 1981
+1er juillet
 1996
+1er août
 1976
+1er janvier
 1993
+1er mars
 1980
+1er avril
 1985
+1er novembre 2003
+1er janvier
 1993
+1er mai
 1977
+1er août
 1976
-1983
+1er novembre 1983
+1er août
+2008
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
