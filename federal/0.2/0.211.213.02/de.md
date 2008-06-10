@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Übereinkommen vom 2. Oktober 1973 über die Anerkennung und Vollstreckung von Unterhaltsentscheidungen"
 lang: "de"
-version: "2004-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20041005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20041005-de-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,15 @@ format: "pdf"
 
 0.211.213.02
 
-Übereinkommen über die Anerkennung und Vollstreckung
+Übereinkommen
+über die Anerkennung und Vollstreckung
 von Unterhaltsentscheidungen
 Abgeschlossen in Den Haag am 2. Oktober 1973
 Von der Bundesversammlung genehmigt am 4. März 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Mai 1976
 In Kraft getreten für die Schweiz am 1. August 1976
 
-(Stand am 15. Februar 2005)
+(Stand am 1. August 2008)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, gemeinsame Bestimmungen zur Regelung der gegenseitigen Anerkennung und Vollstreckung von Entscheidungen über die Unterhaltspflicht gegenüber Erwachsenen aufzustellen,
@@ -48,13 +49,12 @@ wahrnehmenden Einrichtung, die die Erstattung der einem Unterhaltsberechtigten e
 
 Es ist auch anzuwenden auf Vergleiche auf diesem Gebiet, die vor diesen Behörden
 und zwischen diesen Personen geschlossen worden sind.
-
 AS 1976 1559; BB1 1975 II 1395
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Art. 2 Abs. 1 des BB vom 4. März 1976 (SR 292.021.11)
+Art. 2 Abs. 1 des BB vom 4. März 1976 (AS 1976 1557)
 3
 SR 0.211.221.432
 
@@ -88,9 +88,12 @@ als zuständig anzusehen ist, und
 
 2.
 
-wenn gegen sie im Ursprungsstaat kein ordentliches Rechtsmittel mehr zulässig ist.
+wenn gegen sie im Ursprungsstaat kein ordentliches Rechtsmittel mehr
+zulässig ist.
 
-Vorläufig vollstreckbare Entscheidungen und einstweilige Massnahmen sind, obwohl gegen sie ein ordentliches Rechtsmittel zulässig ist, im Vollstreckungsstaat anzuerkennen oder für vollstreckbar zu erklären/zu vollstrecken, wenn dort gleichartige Entscheidungen erlassen und vollstreckt werden können.
+Vorläufig vollstreckbare Entscheidungen und einstweilige Massnahmen sind,
+obwohl gegen sie ein ordentliches Rechtsmittel zulässig ist, im Vollstreckungsstaat
+anzuerkennen oder für vollstreckbar zu erklären/zu vollstrecken, wenn dort gleichartige Entscheidungen erlassen und vollstreckt werden können.
 Art. 5
 Die Anerkennung oder Vollstreckung der Entscheidung darf jedoch versagt werden,
 
@@ -118,9 +121,10 @@ Anerkennung und Vollstreckung von Unterhaltsentscheidungen
 0.211.213.02
 
 wenn die Entscheidung unvereinbar ist mit einer Entscheidung, die zwischen
-denselben Parteien über denselben Gegenstand entweder in dem Vollstrekkungsstaat oder in einem anderen Staat ergangen ist, im letztgenannten
+denselben Parteien über denselben Gegenstand entweder in dem Vollstreckungsstaat oder in einem anderen Staat ergangen ist, im letztgenannten
 Fall jedoch nur, sofern diese Entscheidung die für die Anerkennung und
-Vollstreckung im Vollstreckungsstaat erforderlichen Voraussetzungen erfüllt.
+Vollstreckung im Vollstreckungsstaat erforderlichen Voraussetzungen
+erfüllt.
 
 Art. 6
 Eine Versäumnisentscheidung wird nur anerkannt oder für vollstreckbar erklärt/vollstreckt, wenn das das Verfahren einleitende Schriftstück mit den wesentlichen
@@ -152,7 +156,8 @@ Trennung ohne Auflösung des Ehebandes, Nichtigkeit oder Ungültigkeit der Ehe
 geschuldet und wenn die diesbezügliche Zuständigkeit der Behörde nach dem Recht
 des Vollstreckungsstaates anerkannt wird; Artikel 7 bleibt unberührt.
 Art. 9
-Die Behörde des Vollstreckungsstaates ist an die tatsächlichen Feststellungen gebunden, auf welche die Behörde des Ursprungsstaates ihre Zuständigkeit gestützt
+Die Behörde des Vollstreckungsstaates ist an die tatsächlichen Feststellungen
+gebunden, auf welche die Behörde des Ursprungsstaates ihre Zuständigkeit gestützt
 hat.
 
 3
@@ -195,7 +200,7 @@ auch immer, geleistet zu werden.
 
 4
 
-Siehe SR 292.021.11 Art. 2 Abs. 3.
+Siehe AS 1976 1557 Art. 2 Abs. 3.
 
 Anerkennung und Vollstreckung von Unterhaltsentscheidungen
 
@@ -209,18 +214,20 @@ eine vollständige, mit der Urschrift übereinstimmende Ausfertigung der Entsche
 
 2.
 
-die Urkunden, aus denen sich ergibt, dass gegen die Entscheidung im Ursprungsstaat kein ordentliches Rechtsmittel mehr zulässig ist und, gegebenenfalls, dass die Entscheidung dort vollstreckbar ist;
+die Urkunden, aus denen sich ergibt, dass gegen die Entscheidung im
+Ursprungsstaat kein ordentliches Rechtsmittel mehr zulässig ist und, gegebenenfalls, dass die Entscheidung dort vollstreckbar ist;
 
 3.
 
 wenn es sich um eine Versäumnisentscheidung handelt, die Urschrift oder
 eine beglaubigte Abschrift der Urkunde, aus der sich ergibt, dass das das
-Verfahren einleitende Schriftstück mit den wesentlichen Gründen des Begehrens der säumigen Partei nach dem Recht des Ursprungsstaates ordnungsgemäss zugestellt worden ist;
+Verfahren einleitende Schriftstück mit den wesentlichen Gründen des
+Begehrens der säumigen Partei nach dem Recht des Ursprungsstaates ordnungsgemäss zugestellt worden ist;
 
 4.
 
-gegebenenfalls jedes Schriftstück, aus dem sich ergibt, dass die Partei im Ursprungsstaat Verfahrenshilfe oder Befreiung von Verfahrenskosten erhalten
-hat;
+gegebenenfalls jedes Schriftstück, aus dem sich ergibt, dass die Partei im
+Ursprungsstaat Verfahrenshilfe oder Befreiung von Verfahrenskosten erhalten hat;
 
 5.
 
@@ -292,7 +299,8 @@ Anerkennung und Vollstreckung von Unterhaltsentscheidungen
 Art. 24
 Dieses Übereinkommen ist unabhängig von dem Zeitpunkt anzuwenden, in dem die
 Entscheidung ergangen ist.
-Ist die Entscheidung ergangen, bevor dieses Übereinkommen zwischen dem Ursprungsstaat und dem Vollstreckungsstaat in Kraft getreten ist, so ist sie im letztgenannten Staat nur hinsichtlich der nach diesem Inkrafttreten fällig werdenden
+Ist die Entscheidung ergangen, bevor dieses Übereinkommen zwischen dem
+Ursprungsstaat und dem Vollstreckungsstaat in Kraft getreten ist, so ist sie im letztgenannten Staat nur hinsichtlich der nach diesem Inkrafttreten fällig werdenden
 Zahlungen für vollstreckbar zu erklären/zu vollstrecken.
 Art. 25
 Jeder Vertragsstaat kann jederzeit erklären, dass er in seinen Beziehungen zu den
@@ -315,7 +323,8 @@ b. zwischen Verschwägerten;
 
 3.
 
-Entscheidungen und Vergleiche, die die Unterhaltsleistung nicht durch regelmässig wiederkehrende Zahlungen vorsehen.
+Entscheidungen und Vergleiche, die die Unterhaltsleistung nicht durch
+regelmässig wiederkehrende Zahlungen vorsehen.
 
 Ein Vertragsstaat, der einen Vorbehalt angebracht hat, kann nicht verlangen, dass
 das Übereinkommen auf Entscheidungen und Vergleiche angewendet wird, die er
@@ -335,15 +344,19 @@ Art. 28
 Besteht ein Vertragsstaat aus zwei oder mehr Gebietseinheiten, in denen verschiedene Rechtsordnungen für die Anerkennung und Vollstreckung von Unterhaltsentscheidungen gelten, so ist
 1.
 
-eine Verweisung auf das Recht, das Verfahren oder die Behörde des Ursprungsstaates als Verweisung auf das Recht, das Verfahren oder die Behörde der Gebietseinheit zu verstehen, in der die Entscheidung ergangen ist;
+eine Verweisung auf das Recht, das Verfahren oder die Behörde des
+Ursprungsstaates als Verweisung auf das Recht, das Verfahren oder die
+Behörde der Gebietseinheit zu verstehen, in der die Entscheidung ergangen
+ist;
 
 2.
 
-eine Verweisung auf das Recht, das Verfahren oder die Behörde des Vollstreckungsstaates als Verweisung auf das Recht, das Verfahren oder die Behörde der Gebietseinheit zu verstehen, in der die Anerkennung oder Vollstreckung beantragt wird;
+eine Verweisung auf das Recht, das Verfahren oder die Behörde des Vollstreckungsstaates als Verweisung auf das Recht, das Verfahren oder die
+Behörde der Gebietseinheit zu verstehen, in der die Anerkennung oder Vollstreckung beantragt wird;
 
 3.
 
-ine Verweisung nach den Ziffern 1 und 2 auf das Recht oder das Verfahren
+eine Verweisung nach den Ziffern 1 und 2 auf das Recht oder das Verfahren
 des Ursprungsstaates oder des Vollstreckungsstaates in dem Sinne zu verstehen, dass auch auf die einschlägigen Rechtsvorschriften und -grundsätze
 des Vertragsstaates, die für dessen Gebietseinheiten gelten, verwiesen ist;
 
@@ -353,7 +366,8 @@ eine Verweisung auf den gewöhnlichen Aufenthalt des Unterhaltsberechtigten oder
 auf den gewöhnlichen Aufenthalt in der Gebietseinheit zu verstehen, in der
 die Entscheidung ergangen ist.
 
-Jeder Vertragsstaat kann jederzeit erklären, dass er eine oder mehrere dieser Vorschriften auf eine oder mehrere Bestimmungen dieses Übereinkommens nicht anwenden wird.
+Jeder Vertragsstaat kann jederzeit erklären, dass er eine oder mehrere dieser Vorschriften auf eine oder mehrere Bestimmungen dieses Übereinkommens nicht
+anwenden wird.
 Art. 29
 Dieses Übereinkommen ersetzt in den Beziehungen zwischen den Staaten, die Vertragsparteien sind, das Haager Übereinkommen vom 15. April 1958 über die Anerkennung und Vollstreckung von Entscheidungen auf dem Gebiet der Unterhaltspflicht gegenüber Kindern.
 
@@ -363,7 +377,9 @@ Art. 30
 Dieses Übereinkommen liegt für die Staaten zur Unterzeichnung auf, die Mitglieder
 der Haager Konferenz für Internationales Privatrecht zur Zeit ihrer Zwölften Tagung
 waren.
-Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-, Annahme- oder Genehmigungsurkunden sind beim Ministerium für Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
+Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
+Annahme- oder Genehmigungsurkunden sind beim Ministerium für Auswärtige
+Angelegenheiten der Niederlande zu hinterlegen.
 
 8
 
@@ -382,9 +398,9 @@ Zeitpunkt erhoben werden, in dem er das Übereinkommen ratifiziert, annimmt oder
 genehmigt. Die Einsprüche sind dem Ministerium für Auswärtige Angelegenheiten
 der Niederlande zu notifizieren.
 Art. 32
-Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass sich dieses Übereinkommen auf alle Gebiete, deren internationale Beziehungen er wahrnimmt, oder auf eines oder mehrere
-dieser Gebiete erstreckt. Diese Erklärung wird wirksam, sobald das Übereinkommen
-für den betreffenden Staat in Kraft tritt.
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
+Genehmigung oder dem Beitritt erklären, dass sich dieses Übereinkommen auf alle
+Gebiete, deren internationale Beziehungen er wahrnimmt, oder auf eines oder mehrere dieser Gebiete erstreckt. Diese Erklärung wird wirksam, sobald das Übereinkommen für den betreffenden Staat in Kraft tritt.
 Jede spätere Erstreckung dieser Art ist dem Ministerium für Auswärtige Angelegenheiten der Niederlande zu notifizieren.
 Die Erstreckung wirkt im Verhältnis zwischen den Vertragsstaaten, die innerhalb
 von zwölf Monaten nach Empfang der in Artikel 37 Ziffer 4 vorgesehenen Notifikation keinen Einspruch dagegen erhoben haben, und dem oder den Gebieten, deren
@@ -418,9 +434,9 @@ geltend gemacht wird, für die Gebietseinheit, in der die Entscheidung ergangen 
 nicht gilt.
 Art. 34
 Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
-oder dem Beitritt einen oder mehrere der in Artikel 26 vorgesehenen Vorbehalte anbringen. Andere Vorbehalte sind nicht zulässig.
-Jeder Staat kann ferner, wenn er eine Erstreckung des Übereinkommens nach Artikel
-32 notifiziert, die Wirkung eines oder mehrerer dieser Vorbehalte auf alle oder
+oder dem Beitritt einen oder mehrere der in Artikel 26 vorgesehenen Vorbehalte
+anbringen. Andere Vorbehalte sind nicht zulässig.
+Jeder Staat kann ferner, wenn er eine Erstreckung des Übereinkommens nach Artikel 32 notifiziert, die Wirkung eines oder mehrerer dieser Vorbehalte auf alle oder
 einige der von der Erstreckung erfassten Hoheitsgebiete beschränken.
 Jeder Vertragsstaat kann einen von ihm angebrachten Vorbehalt jederzeit zurückziehen. Ein solcher Rückzug ist dem Ministerium für Auswärtige Angelegenheiten der
 Niederlande zu notifizieren.
@@ -443,7 +459,8 @@ Ablauf der in Artikel 31 bestimmten Frist;
 
 –
 
-für die Gebiete, auf die das Übereinkommen nach Artikel 32 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach Ablauf der im genannten Artikel bestimmten Frist.
+für die Gebiete, auf die das Übereinkommen nach Artikel 32 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach Ablauf der im
+genannten Artikel bestimmten Frist.
 
 Art. 36
 Dieses Übereinkommen gilt für die Dauer von fünf Jahren, vom Tag seines Inkrafttretens nach Artikel 35 Absatz 1 an gerechnet, und zwar auch für die Staaten, die es
@@ -458,7 +475,7 @@ später ratifiziert, angenommen oder genehmigt haben oder ihm später beigetrete
 sind.
 Die Geltungsdauer des Übereinkommens verlängert sich, ausser im Fall der Kündigung, stillschweigend um jeweils fünf Jahre.
 Die Kündigung ist spätestens sechs Monate vor Ablauf der fünf Jahre dem Ministerium für Auswärtige Angelegenheiten der Niederlande zu notifizieren. Sie kann sich
-aufbestimmte Gebiete beschränken, für die das Übereinkommen gilt.
+auf bestimmte Gebiete beschränken, für die das Übereinkommen gilt.
 Die Kündigung wirkt nur für den Staat, der sie notifiziert hat. Für die anderen Vertragsstaaten bleibt das Übereinkommen in Kraft.
 Art. 37
 Das Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert den
@@ -497,7 +514,8 @@ jede Kündigung nach Artikel 36;
 
 jeden Vorbehalt nach den Artikeln 26 und 34 sowie den Rückzug von Vorbehalten nach Artikel 34.
 
-Zu Urkund dessen haben die gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
+Zu Urkund dessen haben die gehörig Bevollmächtigten dieses Übereinkommen
+unterzeichnet.
 Geschehen in Den Haag am 2. Oktober 1973 in französischer und englischer Sprache, wobei beide Texte in gleicher Weise massgebend sind, in einer Urschrift, die im
 Archiv der Regierung der Niederlande hinterlegt wird; diese übermittelt jedem Staat,
 der Mitglied der Haager Konferenz für Internationales Privatrecht zur Zeit ihrer
@@ -510,12 +528,15 @@ Zwölften Tagung war, auf diplomatischem Weg eine beglaubigte Abschrift.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich des Übereinkommens am 5. Oktober 2004
+Geltungsbereich des Übereinkommens am 11. Juni 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Australien*
 Dänemark*
@@ -540,121 +561,121 @@ Slowakei*
 Spanien
 Tschechische Republik*
 Türkei*
+Ukraine*
 Vereinigtes Königreich*
 Insel Man*
+Jersey
 
 20. Oktober
+2000 B
 7. Oktober
+1987
 7. Oktober
+1987
 28. Januar
-17. Dezember
+1987
+17. Dezember 1996 B
 29. April
+1983
 19. Juli
-13. November
+1977
+13. November 2003
 2. Oktober
+1981
 5. Juni
+2002 B
 19. März
-12. Dezember
-12. Dezember
-12. Dezember
+1981
+12. Dezember 1980
+12. Dezember 1980
+12. Dezember 1980
 12. April
+1978
 14. Februar
-4. Dezember
+1995 B
+4. Dezember 1975
 17. Februar
+1977
 18. Mai
+1976
 26. April
+1993 N
 16. Juni
+1987
 28. Januar
+1993 N
 23. August
-21. Dezember
+1983
+3. April
+2007
+21. Dezember 1979
 5. Januar
+1984
+15. August
+2003
+
+1. Februar
+2002
+1. Januar
+1988
+1. Januar
+1988
+1. April
+1987
+1. April
+1998
+1. Juli
+1983
+1. Oktober
+1977
+1. Februar
+2004
+1. Januar
+1982
+1. Oktober
+2003
+1. Juni
+1981
+1. März
+1981
+1. März
+1981
+1. März
+1981
+1. Juli
+1978
+1. Juli
+1996
+1. August
+1976
+1. Mai
+1977
+1. August
+1976
+1. Januar
+1993
+1. September 1987
+1. Januar
+1993
+1. November 1983
+1. August
+2008
+1. März
+1980
+1. April
+1985
+1. November 2003
 
 *
 
-12
-
-In-Kraft-Treten
-
-2000 B
-1987
-1987
-1987
-1996 B
-1983
-1977
-2003
-1981
-2002 B
-1981
-1980
-1980
-1980
-1978
-1995 B
-1975
-1977
-1976
-1993 N
-1987
-1993 N
-1983
-1979
-1984
-
-1. Februar
-1. Januar
-1. Januar
-1. April
-1. April
-1. Juli
-1. Oktober
-1. Februar
-1. Januar
-1. Oktober
-1. Juni
-1. März
-1. März
-1. März
-1. Juli
-1. Juli
-1. August
-1. Mai
-1. August
-1. Januar
-1. September
-1. Januar
-1. November
-1. März
-1. April
-
-2002
-1988
-1988
-1987
-1998
-1983
-1977
-2004
-1982
-2003
-1981
-1981
-1981
-1981
-1978
-1996
-1976
-1977
-1976
-1993
-1987
-1993
-1983
-1980
-1985
-
 Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php?act=conventions.listing eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+12
