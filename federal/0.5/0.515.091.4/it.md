@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2007-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-it-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 20 aprile 2007)
+(Stato 21 ottobre 2008)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -125,7 +125,7 @@ RS 0.515.091
 RS 0.515.091.3
 RS 0.515.091.2
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
 0.515.091.4
 
@@ -235,7 +235,7 @@ e organizzazioni internazionali competenti, e di ricevere da tali Parti, Stati o
 
 4
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
 0.515.091.4
 
@@ -335,7 +335,7 @@ adeguata.
 
 6
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
 Art. 11
 
@@ -404,7 +404,7 @@ nelle zone fatte bersaglio;
 3) metodo d’identificazione delle munizioni esplosive, compresi il
 colore, le dimensioni e la forma, nonché altre caratteristiche pertinenti;
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
 0.515.091.4
 
@@ -509,7 +509,7 @@ j)
 Occorrerebbe istituire una struttura appropriata che si assumesse la responsabilità della sorveglianza e della manutenzione dei sistemi di demarcazione
 permanenti e temporanei integrati nei programmi nazionali e locali di sensibilizzazione ai rischi.
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
 0.515.091.4
 
@@ -596,17 +596,20 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 0.515.091.4
 
-Residuati bellici esplosivi - Prot. V
+Residuati bellici esplosivi. Prot. V
 
-Campo d’applicazione il 20 aprile 20077
+Campo d’applicazione il 21 ottobre 20077
 Stati partecipanti
 
 Ratifica
 
 Albania
 Australia
+Austria
+Bosnia ed Erzegovina
 Bulgaria
 Ceca, Repubblica
+Corea (Sud)
 Croazia
 Danimarca
 El Salvador
@@ -614,6 +617,7 @@ Estonia
 Finlandia
 Francia
 Germania
+Guatemala
 India
 Irlanda
 Liberia
@@ -621,10 +625,16 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Malta
+Moldova
 Nicaragua
 Norvegia
+Nuova Zelanda
+Tokelau
 Paesi Bassia
+Portogallo
+Romania
 Santa Sede*
 Sierra Leone
 Slovacchia
@@ -633,13 +643,15 @@ Spagna
 Svezia
 Svizzera
 Tagikistan
-Ucraina
-Ungheria
+Tunisia
 
 12 maggio
 4 gennaio
+1° ottobre
+28 novembre
 7 novembre
 6 giugno
+23 gennaio
 7 febbraio
 28 giugno
 23 marzo
@@ -647,6 +659,7 @@ Ungheria
 23 marzo
 31 ottobre
 3 marzo
+28 febbraio
 18 maggio
 8 novembre
 16 settembre
@@ -654,10 +667,16 @@ Ungheria
 29 settembre
 13 giugno
 19 marzo
+14 marzo
 22 settembre
+21 aprile
 15 settembre
 8 dicembre
+2 ottobre
+2 ottobre
 18 luglio
+22 febbraio
+29 gennaio
 13 dicembre
 30 settembre
 23 marzo
@@ -666,12 +685,7 @@ Ungheria
 2 giugno
 12 maggio
 18 maggio
-17 maggio
-13 novembre
-
-*
-
-a
+7 marzo
 
 7
 
@@ -679,15 +693,19 @@ Entrata in vigore
 
 2006
 2007
+2007
+2007
+2005
+2006
+2008
+2005
+2005
+2006
+2006
 2005
 2006
 2005
-2005
-2006
-2006
-2005
-2006
-2005
+2008
 2005
 2006
 2005
@@ -695,10 +713,16 @@ Entrata in vigore
 2004
 2005
 2007
+2008
 2006
+2008
 2005
 2005
+2007
+2007
 2005
+2008
+2008
 2005
 2004
 2006
@@ -707,13 +731,15 @@ Entrata in vigore
 2004
 2006
 2006
-2005
-2006
+2008
 
 12 novembre
 4 luglio
+1° aprile
+28 maggio
 12 novembre
 6 dicembre
+23 luglio
 12 novembre
 12 novembre
 12 novembre
@@ -721,6 +747,7 @@ Entrata in vigore
 12 novembre
 30 aprile
 12 novembre
+28 agosto
 12 novembre
 8 maggio
 12 novembre
@@ -728,10 +755,16 @@ Entrata in vigore
 12 novembre
 12 novembre
 19 settembre
+14 settembre
 22 marzo
+21 ottobre
 12 novembre
 12 novembre
+2 aprile
+2 aprile
 12 novembre
+22 agosto
+29 luglio
 12 novembre
 12 novembre
 12 novembre
@@ -740,41 +773,90 @@ Entrata in vigore
 12 novembre
 12 novembre
 18 novembre
-12 novembre
-13 maggio
+7 settembre
 
 2006
 2007
+2008
+2008
 2006
 2006
-2006
-2006
-2006
-2007
-2006
-2007
-2006
-2006
-2007
-2006
+2008
 2006
 2006
 2006
 2007
-2007
-2006
-2006
-2006
-2006
-2006
 2006
 2007
+2006
+2008
+2006
 2007
 2006
 2006
 2006
 2006
 2007
+2008
+2007
+2008
+2006
+2006
+2008
+2008
+2006
+2008
+2008
+2006
+2006
+2006
+2007
+2007
+2006
+2006
+2006
+2008
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+13
+
+0.515.091.4
+
+Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+
+Stati partecipanti
+
+Ratifica
+
+Ucraina
+Ungheria
+Uruguay
+
+17 maggio
+13 novembre
+7 agosto
+
+*
+
+a
+
+14
+
+Entrata in vigore
+
+2005
+2006
+2007
+
+12 novembre
+13 maggio
+7 febbraio
+
+2006
+2007
+2008
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
@@ -782,14 +864,3 @@ essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-13
-
-0.515.091.4
-
-14
-
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità

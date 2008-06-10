@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2007-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20070420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20070420-de-pdf-a.pdf"
+version: "2008-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20080611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20080611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 20. April 2007)
+(Stand am 11. Juni 2008)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten
@@ -603,7 +603,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände - Prot. V
 
-Geltungsbereich am 20. April 20077
+Geltungsbereich am 21. Oktober 20087
 Vertragsstaaten
 
 Ratifikation
@@ -612,6 +612,7 @@ Inkrafttreten
 
 Albanien
 Australien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark
 Deutschland
@@ -619,19 +620,28 @@ Estland
 El Salvador
 Finnland
 Frankreich
+Guatemala
 Heiliger Stuhl*
 Indien
 Irland
+Korea (Süd-)
 Kroatien
 Liberia
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
 Malta
 Mazedonien
+Moldau
+Neuseeland
+Tokelau
 Nicaragua
 Niederlandea
 Norwegen
+Österreich
+Portugal
+Rumänien
 Schweden
 Schweiz
 Sierra Leone
@@ -640,13 +650,13 @@ Slowenien
 Spanien
 Tadschikistan
 Tschechische Republik
-Ukraine
-Ungarn
+Tunesien
 
 12. Mai
 2006
 4. Januar
 2007
+28. November 2007
 7. November 2005
 28. Juni
 2005
@@ -659,10 +669,14 @@ Ungarn
 2005
 31. Oktober
 2006
+28. Februar
+2008
 13. Dezember 2005
 18. Mai
 2005
 8. November 2006
+23. Januar
+2008
 7. Februar
 2005
 16. September 2005
@@ -671,13 +685,27 @@ Ungarn
 29. September 2004
 13. Juni
 2005
+14. März
+2008
 22. September 2006
 19. März
+2007
+21. April
+2008
+2. Oktober
+2007
+2. Oktober
 2007
 15. September 2005
 18. Juli
 2005
 8. Dezember 2005
+1. Oktober
+2007
+22. Februar
+2008
+29. Januar
+2008
 2. Juni
 2004
 12. Mai
@@ -693,13 +721,14 @@ Ungarn
 2006
 6. Juni
 2006
-17. Mai
-2005
-13. November 2006
+7. März
+2008
 
 12. November 2006
 4. Juli
 2007
+28. Mai
+2008
 12. November 2006
 12. November 2006
 12. November 2006
@@ -709,21 +738,38 @@ Ungarn
 12. November 2006
 30. April
 2007
+28. August
+2008
 12. November 2006
 12. November 2006
 8. Mai
 2007
+23. Juli
+2008
 12. November 2006
 12. November 2006
 12. November 2006
 12. November 2006
 12. November 2006
+14. September 2008
 22. März
 2007
 19. September 2007
+21. Oktober
+2008
+2. April
+2008
+2. April
+2008
 12. November 2006
 12. November 2006
 12. November 2006
+1. April
+2008
+22. August
+2008
+29. Juli
+2008
 12. November 2006
 12. November 2006
 12. November 2006
@@ -734,29 +780,49 @@ Ungarn
 2007
 18. November 2006
 6. Dezember 2006
-12. November 2006
-13. Mai
-2007
-
-*
-
-a
+7. September 2008
 
 7
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
 0.515.091.4
 
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Ukraine
+Ungarn
+Uruguay
+
+17. Mai
+2005
+13. November 2006
+7. August
+2007
+
+12. November 2006
+13. Mai
+2007
+7. Februar
+2008
+
+*
+
+a
+
 14
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa.
