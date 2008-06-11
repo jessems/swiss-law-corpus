@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/101477/de"
+version: "2008-06-12"
+source: "https://www.lexfind.ch/tolv/101479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -54,13 +54,13 @@ Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 20
 3)
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 412.113
 2
 Die Leistungsnoten werden in ganzen und halben Noten mit den Ziffern
-6 bis 1 bewertet, wobei im Zeugnis für die halben Noten die Schreibweise 5–
-6, 4–5 usw. gilt.
+6 bis 1 bewertet, wobei im Zeugnis für die halben Noten die Schreibweise
+5–6, 4–5 usw. gilt.
 3
 Im Religionsunterricht richtet sich die Pflicht zur Notengebung nach den
 Weisungen des römisch-katholischen Dekanats bzw. der evangelisch-reformierten Kirchgemeinde.
@@ -84,26 +84,30 @@ Eintrag:
 3
 Für Ausländerkinder sind die Noten für den Reintegrationsunterricht
 (z. B. Lingua e cultura italiana) ins Zeugnis einzutragen.
-§ 51)
+§ 52)
 Sonderfälle
 1
-Kann eine schulische Leistung aufgrund einer vom Logopädischen
-Dienst festgestellten schweren Sprachstörung im Sinne der Invalidenversicherungsgesetzgebung nicht bewertet werden, wird auf die Notengebung im
-entsprechenden Fach während der Dauer der Therapie verzichtet.
+Wenn eine schulische Leistung aufgrund einer schweren Sprachstörung
+oder einer Lernbehinderung, die Lernzielanpassungen notwendig macht,
+nicht sinnvoll bewertet werden kann, entscheidet der Rektor, ob auf die
+Notengebung im entsprechenden Fach während der Dauer der Therapie bzw.
+der Heilpädagogischen Förderung zu verzichten ist. Die Eltern sind jedoch
+durch den Klassenlehrer über den Lernerfolg im Rahmen eines Lernberichtes
+zu informieren.
 2
-Ist bei heilpädagogischem Stütz- und Förderunterricht eine Notengebung mit vergleichbaren Leistungsnoten nicht möglich oder nicht sinnvoll,
-sind die Eltern durch den Klassenlehrer und den schulischen Heilpädagogen
-über den Lernerfolg schriftlich mit Angaben zur Sach-, Selbst- und Sozialkompetenz im Rahmen eines Lernberichts zu informieren.
+Im Zeugnis ist der Vermerk «Logopädieunterricht» bzw. «Integrative
+Schulungsform mit individuellen Lernzielen» einzutragen.
 3
-Im Zeugnis ist der Vermerk «Logopädietherapie» bzw. «Heilpädagogische Schülerhilfe» einzutragen.
-4
-In begründeten Fällen kann der leitende Schulinspektor auf Gesuch des
-Rektorates Abweichungen in der Notengebung bewilligen.
+In begründeten Fällen kann der Leiter der Schulaufsicht auf Gesuch des
+Rektors Abweichungen in der Notengebung bewilligen.
+
 1)
+2)
 
 2
 
 Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
+Fassung gemäss Änderung vom 19. Juni 2008 (GS 29, 823); in Kraft am 12. Juni 2008.
 
 412.113
 §6
@@ -147,7 +151,7 @@ Technik, Lebenskunde, Bibel)
 Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 412.113
 Mathematik
@@ -241,7 +245,7 @@ Deutsch Förderstunde
 Informatik
 Studium
 5
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 412.113
 § 231)
@@ -329,7 +333,7 @@ Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 20
 2)
 
 7
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 412.113
 § 291)
@@ -419,7 +423,7 @@ Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2
 1)
 
 9
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 412.113
 6. Abschnitt
