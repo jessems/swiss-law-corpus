@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000"
 lang: "fr"
-version: "2006-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20060612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20060612-fr-pdf-a.pdf"
+version: "2008-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20080612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20080612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la République et Canton de Neuchâtel
 
 131.233
 
-du 24 septembre 2000 (Etat le 11 juillet 2006)
+du 24 septembre 2000 (Etat le 12 juin 2008)
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine,
@@ -631,31 +631,37 @@ Art. 40
 Initiative
 populaire
 
-1 L’initiative populaire appartient à 6000 électrices ou électeurs, dont
+1 L’initiative populaire appartient à 4500 électrices ou électeurs, dont
 
-les signatures doivent être réunies dans un délai de six mois.
+les signatures doivent être réunies dans un délai de six mois.1
 2 L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet
 
 l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil
 qui est lui-même exposé à un référendum populaire facultatif en vertu
-de l’art. 42, al. 2, let. a à c.
+de l’art. 42, al. 3, let. a à c.
 3 L’initiative revêt la forme d’un projet rédigé ou celle d’une proposi-
 
 tion générale. Elle doit respecter le principe de l’unité de la matière.
 4 Sont réservées les dispositions sur la révision de la Constitution.
 
-Art. 41
-Motion populaire
+1
 
-Cent électrices ou électeurs peuvent adresser une motion au Grand
-Conseil. Le Grand Conseil traite la motion populaire comme l’initiative d’un de ses membres.
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+
 9
 
 131.233
 
 Constitutions cantonales
 
+Art. 41
+Motion populaire
+
+Cent électrices ou électeurs peuvent adresser une motion au Grand
+Conseil. Le Grand Conseil traite la motion populaire comme l’initiative d’un de ses membres.
 Art. 42
+
 Référendum
 populaire
 facultatif
@@ -663,10 +669,13 @@ facultatif
 1 La faculté de demander le vote populaire appartient à 4500 électrices
 
 ou électeurs, dont les signatures doivent être réunies dans un délai de
-quarante jours à compter de la publication de l’acte attaqué.
-2 La demande de vote populaire peut avoir pour objet un acte du Grand
+nonante jours à compter de la publication de l’acte attaqué.2
+2 La demande de vote populaire doit faire l’objet d’une annonce pré-
 
+alable dans les vingt jours à compter de la publication de l’acte attaqué; la loi règle la procédure d’annonce.3
+3 La demande de vote populaire peut avoir pour objet un acte du Grand
 Conseil parmi les suivants:
+
 a.
 
 les lois;
@@ -695,12 +704,31 @@ les décrets d’approbation des concordats conclus avec les Eglises et les autr
 g.
 
 d’autres actes du Grand Conseil, si trente-cinq de ses membres
-en décident ainsi.
+en décident ainsi.4
 
-3 Sont toutefois exclus du référendum le budget, les comptes, les élec-
+4 Sont toutefois exclus du référendum le budget, les comptes, les élec-
 
 tions, l’amnistie, la grâce, les décisions de nature juridictionnelle et les
-décisions de procédure.
+décisions de procédure.5
+
+2
+3
+4
+5
+
+10
+
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+Anciennement al. 2.
+Anciennement al. 3.
+
+131.233
+
+Neuchâtel
+
 Art. 43
 Clause d’urgence 1 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être
 
@@ -715,8 +743,6 @@ Référendum
 populaire
 obligatoire
 
-10
-
 1 Sont soumis de plein droit au vote populaire:
 
 a.
@@ -727,10 +753,6 @@ peut alors leur opposer un contre-projet;
 b.
 
 les modifications du territoire cantonal;
-
-131.233
-
-Neuchâtel
 
 c.
 
@@ -761,15 +783,20 @@ séparation des pouvoirs.
 2 Dans l’exercice de leur charge, les autorités judiciaires sont indépen-
 
 dantes du Grand Conseil et du Conseil d’Etat.
-Art. 47
+
+11
+
+131.233
+
+Constitutions cantonales
+
+Art. 476
 Conditions
 d’éligibilité
 
-Sont éligibles comme membres des autorités cantonales les électrices
-et les électeurs de nationalité suisse. La loi peut étendre l’éligibilité
-aux étrangères et aux étrangers pour les autorités judiciaires. Elle peut
-aussi déclarer éligibles au Conseil d’Etat et aux autorités judiciaires
-des personnes qui sont domiciliées dans un autre canton suisse.
+Toutes les électrices et tous les électeurs sont éligibles comme membres des autorités cantonales. La loi peut étendre l’éligibilité au
+Conseil d’Etat et aux autorités judiciaires à des personnes qui sont
+domiciliées dans un autre canton suisse.
 Art. 48
 
 1 Nul ne peut être membre simultanément du Grand Conseil, du ConCas
@@ -786,12 +813,6 @@ d’exceptions fixées par la loi, d’aucune autorité judiciaire. Ils peuvent
 être membres du Grand Conseil, à l’exception du personnel d’encadrement, des membres du personnel qui disposent d’un pouvoir décisionnel ou de police, du personnel des autorités judiciaires et des services du Grand Conseil, ainsi que des collaboratrices et des collaborateurs de l’entourage immédiat du Conseil d’Etat et de la chancellerie
 d’Etat; la loi définit ces catégories.
 3 La loi peut prévoir d’autres cas d’incompatibilité.
-
-11
-
-131.233
-
-Constitutions cantonales
 
 Art. 49
 Récusation
@@ -817,7 +838,18 @@ Art. 51
 Devoir
 d’information
 
+6
+
+12
+
 Les autorités cantonales sont tenues de donner au public des informations suffisantes sur leurs activités.
+
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+
+131.233
+
+Neuchâtel
 
 Chapitre 2 Le Grand Conseil
 A. Composition
@@ -846,13 +878,7 @@ Art. 54
 Indépendance
 des membres
 
-12
-
 Les membres du Grand Conseil délibèrent et votent sans instructions.
-
-131.233
-
-Neuchâtel
 
 B. Compétences
 Art. 55
@@ -880,55 +906,53 @@ rise le recours à l’emprunt et fixe la limite de l’endettement.
 
 domaine public, sauf les cas qui relèvent de la compétence exclusive
 du Conseil d’Etat.
-3 Doivent être votés à la majorité des trois cinquièmes des membres du
-
-Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses
-importantes pour le canton, une diminution ou une augmentation
-importante de ses recettes fiscales. La loi définit les notions de dépense
-nouvelle importante, de diminution et d’augmentation importantes des
-recettes fiscales.1
-4 La même majorité est requise pour l’adoption de tout budget annuel
-
-dérogeant aux dispositions prévues par la loi en matière de limite de
-l’endettement.2
-Art. 58
-Planification
-
-Le Grand Conseil exerce les compétences de planification que la loi
-lui attribue.
-Art. 59
-
-Haute
-surveillance
-
-1
-2
-
-Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil
-d’Etat et de l’administration. Il exerce également la haute surveillance
-sur la gestion du Tribunal cantonal.
-
-Accepté en votation populaire du 5 juin 2005. Garanti par l'Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 6 2725).
-Accepté en votation populaire du 5 juin 2005. Garanti par l'Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 6 2725).
-
 13
 
 131.233
 
 Constitutions cantonales
 
+3 Doivent être votés à la majorité des trois cinquièmes des membres du
+
+Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses
+importantes pour le canton, une diminution ou une augmentation
+importante de ses recettes fiscales. La loi définit les notions de dépense
+nouvelle importante, de diminution et d’augmentation importantes des
+recettes fiscales.7
+4 La même majorité est requise pour l’adoption de tout budget annuel
+
+dérogeant aux dispositions prévues par la loi en matière de limite de
+l’endettement.8
+Art. 58
+Planification
+
+Le Grand Conseil exerce les compétences de planification que la loi
+lui attribue.
+Art. 599
+
+Haute
+surveillance
+
+Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil
+d’Etat et de l’administration.
 Art. 60
+
 Elections
 
 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptions prévues par la loi.
-Art. 61
 
 Autres
 compétences
 
 1 Le Grand Conseil:
+
+Art. 61
+
+7
+8
+9
+
+14
 
 a.
 
@@ -957,6 +981,17 @@ communautés religieuses reconnues;
 f.
 
 décrète l’amnistie et accorde la grâce;
+
+Accepté en votation populaire du 5 juin 2005. Garanti par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 6 2725).
+Accepté en votation populaire du 5 juin 2005. Garanti par l’Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 6 2725).
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+
+131.233
+
+Neuchâtel
 
 g.
 
@@ -993,12 +1028,6 @@ politiques.
 
 tif des groupes, des commissions, qui ont en particulier pour tâche de
 préparer ses délibérations.
-14
-
-131.233
-
-Neuchâtel
-
 Art. 64
 Initiative
 
@@ -1021,6 +1050,12 @@ délibérations
 
 Les délibérations du Grand Conseil sont publiques. La loi règle les
 exceptions.
+
+15
+
+131.233
+
+Constitutions cantonales
 
 Chapitre 3 Le Conseil d’Etat
 A. Composition
@@ -1059,16 +1094,11 @@ Législation
 1 Le Conseil d’Etat prépare, en règle générale, les projets de lois.
 2 Il édicte des ordonnances dans le cadre de la Constitution et des lois.
 
-15
-
-131.233
-
-Constitutions cantonales
-
 Art. 70
 Traités
 
 1 Le Conseil d’Etat négocie, conclut et ratifie les traités internationaux
+
 et les traités intercantonaux.
 2 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou
 
@@ -1078,6 +1108,13 @@ un traité approuvé par le Grand Conseil n’en dispose autrement.
 intentions en matière de politique extérieure et notamment des traités
 qu’il se propose de conclure. La loi prévoit les cas dans lesquels il
 consulte le Grand Conseil ou l’une de ses commissions.
+
+16
+
+131.233
+
+Neuchâtel
+
 Art. 71
 Finances
 
@@ -1100,8 +1137,6 @@ Art. 74
 
 Autres
 compétences
-
-16
 
 Le Conseil d’Etat:
 a.
@@ -1136,10 +1171,6 @@ g.
 
 exerce les autres compétences que lui attribuent les lois.
 
-131.233
-
-Neuchâtel
-
 Art. 75
 Pouvoirs
 exceptionnels en
@@ -1153,6 +1184,12 @@ prend toutes les mesures nécessaires pour protéger la population.
 2 La situation extraordinaire est constatée par le Grand Conseil, s’il
 
 peut se réunir.
+
+17
+
+131.233
+
+Constitutions cantonales
 
 C. Organisation
 Art. 76
@@ -1201,13 +1238,6 @@ après avoir entendu le Conseil d’Etat.
 2 Le droit individuel des membres du Grand Conseil à obtenir des
 
 informations est réglé par la loi.
-
-17
-
-131.233
-
-Constitutions cantonales
-
 Art. 80
 Programme de
 législature et
@@ -1221,6 +1251,13 @@ programme d’un plan financier.
 2 Le Grand Conseil prend connaissance du programme et du plan. Il en
 
 fait l’objet d’un débat.
+
+18
+
+131.233
+
+Neuchâtel
+
 Art. 81
 Motion et
 recommandation
@@ -1277,22 +1314,22 @@ audiences,
 motivation des
 jugements
 
-18
-
 Les audiences des tribunaux sont publiques. Les jugements doivent
 être motivés par écrit. La loi règle les exceptions.
-
-131.233
-
-Neuchâtel
-
 Art. 86
+
 Droit applicable
 
 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils
 n’appliquent pas les dispositions législatives ou réglementaires qui
 sont contraires à un droit supérieur. Sont réservées les règles du droit
 fédéral relatives à l’application des lois fédérales.
+
+19
+
+131.233
+
+Constitutions cantonales
 
 Titre V
 Chapitre 1
@@ -1348,14 +1385,8 @@ des communes
 aucune fusion ni division de communes, non plus
 qu’aucune cession de territoire d’une commune à une autre, ne peut
 avoir lieu sans le consentement des communes touchées.
-
-19
-
-131.233
-
-Constitutions cantonales
-
 Art. 92
+
 Collaboration
 intercommunale
 
@@ -1365,6 +1396,12 @@ syndicats ou d’autres types de regroupements.
 2 La
 
 collaboration peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l’accomplissement des tâches des communes.
+
+20
+
+131.233
+
+Neuchâtel
 
 3 Dans
 
@@ -1405,7 +1442,8 @@ peuple ou par le Conseil général et fixe le système électoral.
 5 La loi détermine le corps électoral communal et règle la procédure
 
 électorale, de même que ce qui a trait à l’initiative et au référendum
-populaires.
+populaires. Toutes les électrices et tous les électeurs sont éligibles
+comme membres des autorités communales.10
 Art. 96
 Surveillance
 de l’Etat
@@ -1422,11 +1460,17 @@ des actes communaux.
 
 été dûment invitées, ne prendraient pas les mesures que la législation
 leur impose.
-20
+
+10
+
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 4 1265).
+
+21
 
 131.233
 
-Neuchâtel
+Constitutions cantonales
 
 Titre VI
 Etat, Eglises reconnues et autres communautés religieuses
@@ -1485,11 +1529,11 @@ tiellement.
 
 tière.
 
-21
+22
 
 131.233
 
-Constitutions cantonales
+Neuchâtel
 
 Art. 101
 Révision totale
@@ -1548,16 +1592,16 @@ Art. 104
 Référendum
 final
 
-22
-
 Dans tous les cas, la nouvelle Constitution ou la partie révisée de la
 Constitution ne peut entrer en vigueur que si elle a été acceptée, en
 vote populaire, par la majorité des électrices et des électeurs qui se
 sont prononcés.
 
+23
+
 131.233
 
-Neuchâtel
+Constitutions cantonales
 
 Titre VIII
 
@@ -1597,18 +1641,18 @@ Art. 107
 Entrée en
 vigueur
 
-3
+11
+
+24
 
 1 La présente Constitution est soumise au vote du peuple.
-2 Le Grand Conseil fixe la date de son entrée en vigueur.3
+2 Le Grand Conseil fixe la date de son entrée en vigueur.11
 
 Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
 
-23
-
 131.233
 
-Constitutions cantonales
+Neuchâtel
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
@@ -1623,7 +1667,7 @@ Administration
 – informations 79
 Age
 – corps électoral 37
-Amnistie (grâce) 423, 611
+Amnistie (grâce) 424, 611
 Armoiries 3
 Arrestations
 – garanties 30
@@ -1644,7 +1688,7 @@ Autorités
 Biens communaux
 – administration 892
 Budget
-– exclusion du référendum 423
+– exclusion du référendum 424
 – de l’Etat 57, 71
 Canton
 – principe 1
@@ -1659,8 +1703,6 @@ Commissions
 – consultation du Conseil d’Etat 703
 – droit à l’information 791
 
-24
-
 – participation du Conseil d’Etat 82
 Communes
 – division du canton 14
@@ -1672,12 +1714,12 @@ Communes
 – généralités 89 à 96
 – participation financière aux Eglises 983
 Comptes
-– exclusion du référendum 423
+– exclusion du référendum 424
 – approbation par le Grand Conseil 571
 – présentation par le Conseil d’Etat 711
 Concordats
-– avec les Eglises reconnues 422, 611, 74,
-985,
+– avec les Eglises reconnues 423, 611, 74,
+985
 – avec d’autres communautés religieuses 99
 v. aussi Traités
 Confédération
@@ -1707,11 +1749,12 @@ Constitution
 – révision de la constitution cantonale
 100 à 104
 – adaptations formelles 106
+
+25
+
+131.233
 Contre-projet
 – du Grand Conseil 44, 102
-
-Neuchâtel
-
 Corps électoral 37
 Correspondance
 – droit 111
@@ -1723,7 +1766,7 @@ Débat
 – – révision de la constitution 103
 v. aussi Délibérations
 Décrets
-– référendum facultatif 422
+– référendum facultatif 423
 – référendum obligatoire 441
 Délibération
 – du Grand Conseil 633, 74
@@ -1763,12 +1806,15 @@ télécommunications 11
 – – de l’enfant 14
 – – liberté d’établissement 15
 – – liberté religieuse 16
+
+26
+
+Constitutions cantonales
+
 – – liberté de communication et
 d’information 17
 – – à l’information 18
 – – liberté d’association 19
-
-131.233
 – – liberté de réunion et de manifestation 20
 – – de pétition 21
 – – liberté de l’enseignement et
@@ -1780,8 +1826,8 @@ de la recherche scientifique 22
 – – liberté syndicale 27
 – – garanties générales de procédure 28
 – – garanties de procédure judiciaire 29
-– – garanties en cas de privation de liberté
-30
+– – garanties en cas de privation de
+liberté 30
 – – garanties pénales 31
 – – champ d’application 32
 – – restrictions 33
@@ -1799,7 +1845,7 @@ Elections, nominations
 – – Grand Conseil 38, 52
 – – Conseil d’Etat 38, 66
 – – Conseil des Etats 39
-– – exclusion du référendum 422
+– – exclusion du référendum 424
 – – Conseil général 95
 – – Conseil communal 95
 – – assemblée constituante 1012
@@ -1822,14 +1868,13 @@ Eligibilité
 Emploi
 – libre choix 262
 – création 51
+
+Neuchâtel
+
 Emprunts
 – compétence du Grand Conseil 57
 Endettement
 – limite 57
-
-25
-
-131.233
 Energie
 – tâche de l’Etat 51
 Enfant
@@ -1880,15 +1925,12 @@ Grand Conseil
 – organisation 62 à 65
 – rapports avec le Conseil d’Etat 79 à 82
 – révision de la constitution 101 à 103
+
+131.233
 Grève
 – droit 273
 Handicapés 36
 Immunité 50
-
-26
-
-Constitutions cantonales
-
 Impôts
 – pouvoir fiscal, péréquation financière 51,
 93
@@ -1906,7 +1948,7 @@ Initiative
 – du Grand Conseil 64
 – du Conseil d’Etat 64
 – des communes 64
-Installation atomique 42, 61
+Installation atomique 423, 61
 Interdiction
 – torture 7
 – discrimination 8
@@ -1938,13 +1980,14 @@ Lois
 – législation 55, 69
 Mariage
 – droit 12
+
+27
+
+131.233
 Majorité
 – votation finale de la constitution 104
 – des deux tiers du Grand Conseil, clause
 d’urgence 43
-
-Neuchâtel
-
 – des trois cinquièmes du Grand Conseil,
 nouvelle dépense, modification
 importantes de recettes fiscales 57
@@ -1992,14 +2035,18 @@ peuple 1
 – fiscal 93
 Privation de liberté 30
 Procédure
+– annonce de vote populaire 422
 – garanties 28
+
+28
+
+Constitutions cantonales
+
 – juridique 29, 304, 372
-– exclusion du référendum 423
+– exclusion du référendum 424
 Profession
 – libre choix 262
 Programme de législature 80
-
-131.233
 Proportionnalité
 – principe 33
 Propriété
@@ -2047,15 +2094,18 @@ Science et recherche
 – tâche de l’Etat 51
 Sécurité et ordre publics
 – tâche de l’Etat 51, 74
+
+Neuchâtel
+
 Séparation des pouvoirs 46
+Signatures
+– pétition 21
+– initiative populaire 40
+– référendum populaire facultatif 42
 Sport
 – tâche de l’Etat 51
 Surveillance
 – par le Grand Conseil 59, 79
-
-27
-
-131.233
 – par le Conseil d’Etat 73, 77
 – par le Tribunal cantonal 83
 – des autorités communales 96
@@ -2073,23 +2123,19 @@ Territoire
 Torture
 – interdiction 72
 Traités
+
+131.233
 – référendum 42, 44
 – approbation 56
 – ratification 70
 Transports
 – tâche de l’Etat 51
-
-28
-
-Constitutions cantonales
-
 Travail
 – tâche de l’Etat 51
 – égalité 82
 – mesures 341
 – liberté syndicale 27
 Tribunal cantonal
-– surveillance du Grand Conseil 59
 – surveillance des autorités judiciaires 83
 Tribunaux
 – garanties de procédure 28 à 30
@@ -2105,3 +2151,11 @@ Vote
 – corps électoral 37
 – populaire 42, 43, 44, 45, 101, 102, 104
 – du Grand Conseil 54, 57, 103
+
+29
+
+131.233
+
+30
+
+Constitutions cantonales
