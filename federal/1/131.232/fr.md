@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Constitution du canton du Valais, du 8 mars 1907"
 lang: "fr"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20080306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20080306-fr-pdf-a.pdf"
+version: "2008-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20080612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20080612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ du Canton du Valais
 
 131.232
 
-du 8 mars 1907 (Etat le 6 mars 2008)
+du 8 mars 1907 (Etat le 12 juin 2008)
 
 Au nom de Dieu tout-puissant!
 
@@ -443,20 +443,18 @@ n’entre pas dans le domaine d’un acte pouvant faire l’objet d’une initia
 4 Lorsqu’une demande d’initiative doit entraîner de nouvelles dépenses ou la sup-
 
 pression de recettes existantes mettant en péril l’équilibre financier, le Grand Conseil
-doit compléter l’initiative en proposant de nouvelle ressources, la réduction de tâches
-incombant à l’Etat ou d’autres mesures d’économie.
+doit compléter l’initiative en proposant de nouvelles ressources, la réduction de tâches incombant à l’Etat ou d’autres mesures d’économie.
 Art. 34
-1 L’initiative peut être rédigée de toutes pièce, sauf si elle vise une décision.
-2 Si le Grand Conseil y adhère, le vote n’a lieu qu’à la demande de trois mille
+1 L’initiative peut être rédigée de toute pièce, sauf si elle vise une décision.
+2 Si le Grand Conseil y adhère, le vote n’a lieu qu’à la demande de trois mille ci-
 
-citoyens actifs ou de la majorité du Grand Conseil.
+toyens actifs ou de la majorité du Grand Conseil.
 3 Si le Grand Conseil n’y adhère pas, il doit soumettre l’initiative telle quelle au vote
 
 du peuple, mais il peut en recommander le rejet ou également lui opposer un contreprojet.
-4 Lorsque
+4 Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à ré-
 
-le Grand Conseil adopte un contre-projet, les citoyens sont invités à
-répondre, sur le même bulletin de vote, aux trois questions suivantes:
+pondre, sur le même bulletin de vote, aux trois questions suivantes:
 
 14
 
@@ -473,8 +471,7 @@ acceptez-vous le contre-projet?
 c.
 
 au cas où les deux textes obtiennent la majorité absolue des électeurs ayant
-votés valablement, est-ce l’initiative ou le contre-projet qui doit entrer en
-vigueur?
+votés valablement, est-ce l’initiative ou le contre-projet qui doit entrer en vigueur?
 
 Accepté en votation populaire du 24 oct. 1993. Garanti par l’Ass. féd. le 12 juin 1995
 (FF 1995 III 560 art. 1 ch. 5, I 957).
@@ -819,8 +816,7 @@ Valais
 
 3.
 
-il représente l’Etat, conclut les traités, concordats et conventions de droit
-public, et répond aux consultations requises du canton;
+il représente l’Etat, conclut les traités, concordats et conventions de droit public, et répond aux consultations requises du canton;
 
 4.
 
@@ -1009,8 +1005,7 @@ droit.
 Art. 7433
 1 Les communes ont la faculté d’introduire le droit d’initiative. Dans les communes
 
-connaissant ce droit, les citoyens peuvent adresser au conseil communal des initiatives conçues en termes généraux, portant sur l’adoption ou la modification de
-règlements qui sont de la compétence de l’assemblée communale.
+connaissant ce droit, les citoyens peuvent adresser au conseil communal des initiatives conçues en termes généraux, portant sur l’adoption ou la modification de règlements qui sont de la compétence de l’assemblée communale.
 2 La loi règle les modalités d’introduction et d’exercice de ce droit.
 
 30
@@ -1301,24 +1296,19 @@ dimanche de mars, pour chaque renouvellement de législature.
 
 constitutive.
 Art. 8754
-1 Les élections municipales et bourgeoisiales ont lieu tous les quatre ans, le premier
+1 Les membres du conseil général sont élus par le corps électoral selon le système
 
-dimanche de décembre. Dans la règle, le principe applicable est celui de la représentation proportionnelle. Toutefois, si le vote majoritaire est demandé par le cinquième
-au moins des électeurs, l’assemblée primaire ou bourgeoisiale décide, à la majorité
-des 4/5, si elle veut accepter ce mode de vote.
-2 Le système majoritaire, une fois acquis, est maintenu jusqu’à ce que le cinquième
+proportionnel.
+2 Les membres du conseil municipal et bourgeoisial sont élus par le corps électoral
 
-au moins des électeurs demande l’adoption du vote proportionnel.
-3 Il sera considéré comme acquis au sens qui précède, dans les communes où il sera
+selon le système proportionnel. Dans les communes bourgeoisiales et dans les communes municipales dont la population est inférieure au nombre fixé dans la loi, le
+corps électoral peut, à la majorité de ses membres, décider un changement du système d’élection aux conditions fixées par la loi. Le système majoritaire est maintenu
+dans les communes bourgeoisiales et dans les communes municipales qui connaissent ce système à l’entrée en vigueur de la présente réforme.
+3 Le président, le vice-président, le juge et le vice-juge sont élus par le corps électo-
 
-en vigueur au moment de l’entrée en force de la présente revision constitutionnelle.
-4 Le mode d’application de ce principe est déterminé par la loi.
-5 Les autorités communales entrent en fonctions le premier jour de l’année qui suit
+ral selon le système majoritaire.
+4 La loi fixe les modalités d’élection et la date du scrutin.
 
-leur élection.
-6 S’il y a plainte, le Conseil d’Etat décide quelles sont les autorités qui doivent fonc-
-
-tionner jusqu’au jugement à intervenir.
 Art. 8855
 1 Les citoyens et citoyennes exercent leurs droits politiques à l’âge de 18 ans révolus.
 2 Tout électeur et toute électrice est éligible aux fonctions publiques.
@@ -1333,8 +1323,8 @@ Art. 8956
 56
 57
 
-Accepté en votation populaire du 14 sept. 1969 et entré en vigueur le 28 oct. 1970
-(T. LXIII 60, LXIV 139). Garanti par l’Ass. féd. le 17 juin 1970 (FF 1970 II 50 I 1230).
+Accepté en votation populaire du 21 oct. 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 3 1265).
 Accepté en votation populaire du 2 juin 1991 et entré en vigueur le 16 août 1991.
 Garanti par l’Ass. féd. le 3 oct. 1991 (FF 1991 IV 196 art. 1 ch. 5, III 1113).
 Accepté en votation populaire du 10 juin 1990 et entré en vigeur le 1er août 1993.
@@ -1476,10 +1466,9 @@ Accepté en votation populaire du 24 oct. 1993. Garanti par l’Ass. féd. le 12
 
 Constitutions cantonales
 
-4 Lorsque
+4 Lorsque le Grand Conseil adopte un contre-projet, les citoyens sont invités à ré-
 
-le Grand Conseil adopte un contre-projet, les citoyens sont invités à
-répondre, sur le même bulletin de vote, aux trois questions suivantes:
+pondre, sur le même bulletin de vote, aux trois questions suivantes:
 a.
 
 acceptez-vous l’initiative populaire?
@@ -1597,7 +1586,7 @@ Bien-fonds
 – vente, échange, etc. 78
 Bourgeois
 – réception de nouveaux bourgeois 81
-– conseils de bourgeoisie 82, 85
+– conseils de bourgeoisie 82, 85, 87
 – assemblée bourgeoisiale 81, 82
 – communes bourgeoisiales 80
 Budget
@@ -1623,10 +1612,11 @@ Citoyen
 – liberté d’établissement 10
 Communes
 – généralités 69 à 82
+– élections 87
 – division des districts 26
 – juge de commune 62, 63
 – nomination du conseil de district 66
-– autorités communales 72, 73
+– autorités communales 72, 73, 87
 – communes municipales 29
 – impôts communaux 24
 – responsabilité 21
@@ -1662,11 +1652,11 @@ Constitution
 – revision de la constitution cantonale 101
 à 107
 – assemblée constituante 101, 103, 105
-Départements
-– du Conseil d’Etat 534
 
 Valais
 
+Départements
+– du Conseil d’Etat 534
 Dépenses
 – couverture des dépenses de l’Etat 23
 – frein aux - 25
@@ -1710,7 +1700,7 @@ Elections, nominations
 – Conseil des Etats 85bis
 – Conseil de district 66
 – Conseil communal, Conseil général 72,
-73, 78
+73, 78, 87
 – assemblée constituante 103
 – élections tacites 527, 85bis3
 – par le Grand Conseil
@@ -1721,10 +1711,10 @@ Elections, nominations
 Eligibilité
 – généralités 88
 – inéligibilité 90
-Emprunts
-– compétence du Grand Conseil 413
 
 131.232
+Emprunts
+– compétence du Grand Conseil 413
 – compétence des communes 78
 Endettement
 – frein à l’- 25
@@ -1777,12 +1767,12 @@ législative 33 à 35
 – législature, durée 85
 – entrée en fonction 86
 – revision de la constitution 100 à 107
-Immunité
-– membres du Grand Conseil 50
 
 29
 
 131.232
+Immunité
+– membres du Grand Conseil 50
 Impôts
 – couverture des dépenses de l’Etat 23
 – impôts de l’Etat et des communes 24
@@ -1834,14 +1824,14 @@ pouvoirs 90
 Paroisses 2
 Peuple
 – ensemble 1
-– acceptation du peuple
-– généralités 31
-– initiative populaire 33 à 35
 
 30
 
 Constitutions cantonales
 
+– acceptation du peuple
+– généralités 31
+– initiative populaire 33 à 35
 – constitution 30, 100 à 102, 105, 106
 – assemblée primaire 78
 – élections par le peuple cf. élections
@@ -1864,7 +1854,7 @@ Publication
 – budget, comptes 411
 – lois 57, 58
 Publicité
-éférendum
+Référendum
 – référendum (= acceptation du peuple)
 – obligatoire 30
 – facultatif 30 à 32
@@ -1876,7 +1866,6 @@ fédéraux 383
 Religion 2
 Représentation proportionnelle
 – au Grand Conseil 84
-– élections municipales et bourgeoisiales 87
 Responsabilité
 – des collectivités publiques et de leurs
 agents 21
@@ -1894,20 +1883,28 @@ Surveillance
 – sur les communes 75
 – par l’Etat
 – sur l’instruction publique 13
-Travail protection 14
 
 Valais
 
+Système majoritaire
+– au Conseil d’Etat 52
+– au Conseil des Etats 85bis
+– dans certaines communes bourgeoisiales
+et municipales 87
+Système proportionnel
+– au conseil général 87
+– au conseil municipal et bourgeoisial 87
+Travail protection 14
 Tribunaux
 – généralités 60 à 65
 – Tribunal cantonal
+
+131.232
 – siège 27
 – nomination 392
 – incompatibilités 63, 90
 – rapport sur l’administration
 judiciaire 61
-
-131.232
 – connaissance des 2 langues
 officielles 62
 – tribunaux de districts, de commune 62, 63
