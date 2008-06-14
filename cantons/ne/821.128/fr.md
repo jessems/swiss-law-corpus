@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.128"
 title: "Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)"
 lang: "fr"
-version: "2007-09-12"
-source: "https://www.lexfind.ch/tolv/59797/fr"
+version: "2008-06-15"
+source: "https://www.lexfind.ch/tolv/59799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11320"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Arrêté
 fixant la procédure d'autorisation des hospitalisations
 hors canton (art. 41, al. 3, LAMal)
+
+Etat au
+15 juin 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -75,10 +78,6 @@ Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service
 cantonal de la santé publique, les personnes soumises au secret médical et/ou
 au secret de fonction à renseigner, dans le cadre de la demande de garantie,
 le médecin cantonal et les personnes collaborant à l'établissement des faits.
-3
-
-A défaut, la garantie de paiement peut être refusée.
-
 FO 2007 No 69
 1)
 RS 832.10
@@ -92,6 +91,10 @@ RSN 821.128.01
 1
 
 821.128
+3
+
+A défaut, la garantie de paiement peut être refusée.
+
 Décision
 
 Art. 5 1En cas d’acceptation de la garantie de paiement, le médecin cantonal
@@ -110,16 +113,15 @@ opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
 
 Recours
 
-Art. 7 La décision sur opposition rendue par le médecin cantonal peut faire
-l’objet d’un recours auprès du Département de la santé et des affaires
-sociales, puis auprès du Tribunal administratif, dans les 30 jours à compter de
-sa notification.
+Art. 75) La décision sur opposition rendue par le médecin cantonal peut faire
+l’objet d’un recours auprès du Tribunal administratif, dans les 30 jours à
+compter de sa notification.
 
 Procédure
 
 Art. 8 1La procédure est régie par la loi fédérale sur la partie générale des
-assurances sociales (LPGA), du 6 octobre 20005), ainsi qu'au surplus par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+assurances sociales (LPGA), du 6 octobre 20006), ainsi qu'au surplus par la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797).
 2
 
 Elle est en principe gratuite; des frais peuvent toutefois être mis à la charge
@@ -127,7 +129,7 @@ du recourant téméraire ou qui témoigne de légèreté.
 Abrogation
 
 Art. 9 L'arrêté cantonal fixant la procédure d'autorisation des hospitalisations
-extracantonales, du 26 mars 20077), est abrogé.
+extracantonales, du 26 mars 20078), est abrogé.
 
 Entrée en vigueur
 
@@ -145,9 +147,11 @@ neuchâteloise.
 5)
 6)
 7)
+8)
 
 2
 
+Teneur selon A du 2 juin 2008 (FO 2008 N° 29)
 RS 830.11
 RSN 152.130
 FO 2007 N° 24
