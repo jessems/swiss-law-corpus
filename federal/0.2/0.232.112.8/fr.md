@@ -4,14 +4,15 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2003-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20030625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20030625-fr-pdf-a.pdf"
+version: "2008-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20080616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20080616-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.232.112.8
+
 Texte original1
 
-0.232.112.8
 Arrangement de Nice
 concernant la classification internationale des produits et
 des services aux fins de l’enregistrement des marques revisé
@@ -21,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 2 décembre 19693
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entré en vigueur pour la Suisse le 4 mai 1970
 
-(Etat le 23 septembre 2003)
+(Etat le 16 juin 2008)
 
 Art. 1
 
@@ -46,23 +47,23 @@ dans lesquelles ils sont rangés.
 4) La liste des classes et la liste alphabétique des produits sont celles qui ont été
 éditées en 1935 par le Bureau international pour la protection de la propriété industrielle.
 5) La liste des classes et la liste alphabétique des produits et des services pourront
-être modifiées ou complétées par le Comité d’experts institué par l’article 3 du présent Arrangement et selon la procédure fixée par cet article.
+être modifiées ou complétées par le Comité d’experts institué par l’art. 3 du présent
+Arrangement et selon la procédure fixée par cet article.
 6) La classification sera établie en langue française et, sur la demande de chaque
 pays contractants, une traduction officielle en sa langue pourra en être publiée par le
-Bureau international de la propriété intellectuelle (ci-après dénommé «le Bureau international») visé dans la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle4 (ci-après dénommé «l’Organisation»), en accord avec l’Administration nationale intéressée. Chaque traduction de la liste des produits et des
-
-RO 1970 683; FF 1968 II 917
+Bureau international de la propriété intellectuelle (ci-après dénommé «le Bureau
+international») visé dans la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle4 (ci-après dénommé «l’Organisation»), en accord avec l’AdmiRO 1970 683; FF 1968 II 917
+1
 Des titres ont été ajoutés aux articles de l’arrangement afin d’en faciliter la lecture;
 le texte original ne contient pas de titres.
 2
 Le présent arrangement ne reste applicable pour la Suisse que dans les rapports avec les
-Etats contractants qui ne sont pas parties à l’arrangement de Nice revisé en 1977 à
-Genève (RS 0.232.112.9).
+Etats contractants qui ne sont pas parties à l’arrangement de Nice revisé en 1977
+à Genève (RS 0.232.112.9).
 3
 Art. 1 ch. 7 de l’AF du 2 déc. 1969 (RO 1970 601)
 4
 RS 0.230
-1
 
 1
 
@@ -70,9 +71,9 @@ RS 0.230
 
 Propriété industrielle
 
-services mentionnera, en regard de chaque produit ou service, outre le numéro
-d’ordre propre à l’énumération alphabétique dans la langue considérée, le numéro
-d’ordre qu’il porte dans la liste établie en langue française.
+nistration nationale intéressée. Chaque traduction de la liste des produits et des services mentionnera, en regard de chaque produit ou service, outre le numéro d’ordre
+propre à l’énumération alphabétique dans la langue considérée, le numéro d’ordre
+qu’il porte dans la liste établie en langue française.
 Art. 2
 
 [Portée juridique et application de la classification internationale]
@@ -128,7 +129,8 @@ notifiés aux Administrations des pays contractants par le Bureau international.
 L’entrée en vigueur des décisions aura lieu, en ce qui concerne les compléments, dès
 la réception de la notification et, en ce qui concerne les modifications, dans un délai
 de six mois à compter de la date d’envoi de la notification.
-2) Le Bureau international, en sa qualité de dépositaire de la classification des produits et des services, y incorpore les modifications et les compléments entrés en vigueur. Ces modifications et ces compléments font l’objet d’avis publiés dans les
+2) Le Bureau international, en sa qualité de dépositaire de la classification des produits et des services, y incorpore les modifications et les compléments entrés en
+vigueur. Ces modifications et ces compléments font l’objet d’avis publiés dans les
 deux périodiques La Propriété industrielle et Les Marques internationales.
 Art. 5
 
@@ -151,7 +153,7 @@ l’a désignée.
 
 2) a)
 
-Sous réserve des dispositions des articles 3 et 4, l’Assemblée:
+Sous réserve des dispositions des art. 3 et 4, l’Assemblée:
 i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement;
 ii) donne au Bureau international des directives concernant la préparation
 des conférences de revision, compte étant dûment tenu des observations
@@ -164,8 +166,9 @@ questions de la compétence de l’Union particulière;
 iv) arrête le programme, adopte le budget triennal de l’Union particulière et
 approuve ses comptes de clôture;
 v) adopte le règlement financier de l’Union particulière;
-vi) crée, outre le Comité d’experts mentionné à l’article 3, les autres comités d’experts et les groupes de travail qu’elle juge utiles à la réalisation
-des objectifs de l’Union particulière;
+vi) crée, outre le Comité d’experts mentionné à l’art. 3, les autres comités
+d’experts et les groupes de travail qu’elle juge utiles à la réalisation des
+objectifs de l’Union particulière;
 
 3
 
@@ -173,11 +176,10 @@ des objectifs de l’Union particulière;
 
 Propriété industrielle
 
-vii) décide quels sont les pays non membres de l’Union particulière et
-quelles sont les organisations intergouvernementales et internationales
-non gouvernementales qui peuvent être admis à ses réunions en qualité
+vii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
+gouvernementales qui peuvent être admis à ses réunions en qualité
 d’observateurs;
-viii) adopte les modifications des articles 5 à 8;
+viii) adopte les modifications des art. 5 à 8;
 ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union particulière;
 x) s’acquitte de toutes autres tâches qu’implique le présent Arrangement.
@@ -201,12 +203,13 @@ toutefois, les décisions de l’Assemblée, à l’exception de celles qui conc
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste
+acquise.
 
 d)
 
-Sous réserve des dispositions de l’article 8.2), les décisions de l’Assemblée
-sont prises à la majorité des deux tiers des votes exprimés.
+Sous réserve des dispositions de l’art. 8.2), les décisions de l’Assemblée sont
+prises à la majorité des deux tiers des votes exprimés.
 
 e)
 
@@ -239,7 +242,6 @@ c)
 L’ordre du jour de chaque session est préparé par le Directeur général.
 
 5) L’Assemblée adopte son règlement intérieur.
-
 4
 
 Classification internationale des produits et des services –
@@ -275,7 +277,8 @@ désigné par lui est d’office secrétaire de ces organes.
 3) a)
 
 Le Bureau international, selon les directives de l’Assemblée, prépare les
-conférences de revision des dispositions de l’Arrangement autres que les articles 5 à 8.
+conférences de revision des dispositions de l’Arrangement autres que les
+art. 5 à 8.
 
 b)
 
@@ -333,7 +336,7 @@ les loyers, intérêts et autres revenus divers.
 
 4) a)
 
-Pour déterminer sa part contributive au sens de l’alinéa 3) i), chaque pays de
+Pour déterminer sa part contributive au sens de l’al. 3) i), chaque pays de
 l’Union particulière appartient à la classe dans laquelle il est rangé pour ce
 qui concerne l’Union de Paris pour la protection de la propriété industrielle,
 et paie ses contributions annuelles sur la base du nombre d’unités déterminé
@@ -394,28 +397,31 @@ Arrangement de Nice revisé à Stockholm
 7) a)
 
 L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation
-a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays
+accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
 entre le pays en cause et l’Organisation.
 
 b)
 
-Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances moyennant notification par
-écrit. La dénonciation prend effet trois ans après la fin de l’année au cours
-de laquelle elle a été notifiée.
+Le pays visé au sous-alinéa a) et l’Organisation ont chacun le droit de
+dénoncer l’engagement d’accorder des avances moyennant notification par
+écrit. La dénonciation prend effet trois ans après la fin de l’année au cours de
+laquelle elle a été notifiée.
 
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union particulière ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 Art. 8
 
-[Modification des articles 5 à 8]
+[Modification des art. 5 à 8]
 
-1) Des propositions de modification des articles 5, 6, 7 et du présent article peuvent
-être présentées par tout pays membre de l’Assemblée ou par le Directeur général.
-Ces propositions sont communiquées par ce dernier aux pays membres de l’Assemblée six mois au moins avant d’être soumises à l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+1) Des propositions de modification des art. 5, 6, 7 et du présent article peuvent être
+présentées par tout pays membre de l’Assemblée ou par le Directeur général. Ces
+propositions sont communiquées par ce dernier aux pays membres de l’Assemblée
+six mois au moins avant d’être soumises à l’examen de l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
-de l’article 5 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuée
+de l’art. 5 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
 quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
 été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
@@ -433,7 +439,6 @@ protection de la propriété industrielle5, peut adhérer au présent Acte et de
 fait, membre de l’Union particulière.
 3) Les instruments de ratification et d’adhésion sont déposés auprès du Directeur
 général.
-
 5
 
 RS 0.232.01/.04
@@ -460,15 +465,14 @@ Acte entre en vigueur, à l’égard de ce pays, à la date ainsi indiquée.
 
 5) La ratification ou l’adhésion emporte de plein droit accession à toutes les clauses
 et admission à tous les avantages stipulés par le présent Acte.
-6) Après l’entrée en vigueur du présent Acte, un pays ne peut adhérer à l’Acte du 15
-juin 19576 du présent Arrangement que conjointement avec la ratification du présent
-Acte ou l’adhésion à celui-ci.
+6) Après l’entrée en vigueur du présent Acte, un pays ne peut adhérer à l’Acte du
+15 juin 19576 du présent Arrangement que conjointement avec la ratification du présent Acte ou l’adhésion à celui-ci.
 Art. 10
 
 [Force et durée]
 
 Le présent Arrangement a la même force et durée que la Convention de Paris pour la
-protection de la propriété industrielle7 .
+protection de la propriété industrielle7.
 Art. 11
 
 [Revision]
@@ -524,21 +528,21 @@ particulière.
 2) La dénonciation prend effet un an après le jour où le Directeur général a reçu la
 notification.
 3) La faculté de dénonciation prévue par le présent article ne peut être exercée par
-un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il
-est devenu membre de l’Union particulière.
+un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est
+devenu membre de l’Union particulière.
 Art. 14
 
-[Renvoi à l’article 24 de la Convention de Paris (Territoires)]
+[Renvoi à l’art. 24 de la Convention de Paris (Territoires)]
 
-Les dispositions de l’article 24 de la Convention de Paris pour la protection de la
-propriété industrielle10 s’appliquent au présent Arrangement.
+Les dispositions de l’art. 24 de la Convention de Paris pour la protection de la propriété industrielle10 s’appliquent au présent Arrangement.
 Art. 15
 
 [Signature. Langues. Fonctions du dépositaire]
 
 1) a)
 
-Le présent Acte est signé en un seul exemplaire en langue française et déposé auprès du Gouvernement de la Suède.
+Le présent Acte est signé en un seul exemplaire en langue française et
+déposé auprès du Gouvernement de la Suède.
 
 b)
 
@@ -552,7 +556,8 @@ pourra indiquer.
 pays de l’Union particulière et, sur demande, au Gouvernement de tout autre pays.
 4) Le Directeur général fait enregistrer le présent Acte auprès du Secrétariat de l’Organisation des Nations Unies.
 5) Le Directeur général notifie aux Gouvernements de tous les pays de l’Union particulière les signatures, les dépôts d’instruments de ratification ou d’adhésion,
-l’entrée en vigueur de toutes dispositions du présent Acte, et les notifications de dénonciation.
+l’entrée en vigueur de toutes dispositions du présent Acte, et les notifications de
+dénonciation.
 
 9
 10
@@ -563,7 +568,6 @@ RS 0.232.04 et 0.232.01/.03 art. 16bis
 9
 
 0.232.112.8
-
 Art. 16
 
 Propriété industrielle
@@ -603,7 +607,8 @@ Produits
 Classe 1. Produits chimiques destinés à l’industrie, aux sciences, à la photographie,
 ainsi qu’à l’agriculture, l’horticulture et la sylviculture; résines artificielles à l’état
 brut, matières plastiques à l’état brut; engrais pour les terres; compositions extinctrices; préparations pour la trempe et la soudure des métaux; produits chimiques destinés à conserver les aliments; matières tannantes; adhésifs (matières collantes) destinés à l’industrie.
-Classe 2. Couleurs, vernis, laques; préservatifs contre la rouille et contre la détérioration du bois; matières tinctoriales; mordants; résines naturelles à l’état brut; métaux en feuilles et en poudre pour peintres, décorateurs, imprimeurs et artistes.
+Classe 2. Couleurs, vernis, laques; préservatifs contre la rouille et contre la détérioration du bois; matières tinctoriales; mordants; résines naturelles à l’état brut;
+métaux en feuilles et en poudre pour peintres, décorateurs, imprimeurs et artistes.
 Classe 3. Préparations pour blanchir et autres substances pour lessiver; préparations
 pour nettoyer, polir, dégraisser et abraser; savons; parfumerie, huiles essentielles,
 cosmétiques, lotions pour les cheveux; dentifrices.
@@ -615,11 +620,13 @@ médecine; substances diététiques à usage médical, aliments pour bébés; em
 matériel pour pansements; matières pour plomber les dents et pour empreintes dentaires; désinfectants; produits pour la destruction des animaux nuisibles; fongicides,
 herbicides.
 Classe 6. Métaux communs et leurs alliages; matériaux de construction métalliques;
-constructions transportables métalliques; matériaux métalliques pour les voies ferrées; câbles et fils métalliques non électriques; serrurerie et quincaillerie métalliques; tuyaux métalliques; coffres-forts; produits métalliques non compris dans
-d’autres classes; minerais.
+constructions transportables métalliques; matériaux métalliques pour les voies ferrées; câbles et fils métalliques non électriques; serrurerie et quincaillerie métalliques;
+tuyaux métalliques; coffres-forts; produits métalliques non compris dans d’autres
+classes; minerais.
 Classe 7. Machines et machines-outils; moteurs (à l’exception des moteurs pour
 véhicules terrestres); accouplements et organes de transmission (à l’exception de
-ceux pour véhicules terrestres); instruments agricoles autres que ceux actionnés manuellement; couveuses pour les œufs.
+ceux pour véhicules terrestres); instruments agricoles autres que ceux actionnés
+manuellement; couveuses pour les œufs.
 Classe 8. Outils et instruments à main entraînés manuellement; coutellerie, fourchettes et cuillers; armes blanches; rasoirs.
 
 RO 2003 632
@@ -636,7 +643,8 @@ ou la commande du courant électrique; appareils pour l’enregistrement, la tra
 disques acoustiques; distributeurs automatiques et mécanismes pour appareils à prépaiement; caisses enregistreuses, machines à calculer, équipement pour le traitement
 de l’information et les ordinateurs; extincteurs.
 Classe 10. Appareils et instruments chirurgicaux, médicaux, dentaires et vétérinaires, membres, yeux et dents artificiels; articles orthopédiques; matériel de suture.
-Classe 11. Appareils d’éclairage, de chauffage, de production de vapeur, de cuisson, de réfrigération, de séchage, de ventilation, de distribution d’eau et installations
+Classe 11. Appareils d’éclairage, de chauffage, de production de vapeur, de cuisson,
+de réfrigération, de séchage, de ventilation, de distribution d’eau et installations
 sanitaires.
 Classe 12. Véhicules; appareils de locomotion par terre, par air ou par eau.
 Classe 13. Armes à feu; munitions et projectiles; explosifs; feux d’artifice.
@@ -648,8 +656,9 @@ adhésifs (matières collantes) pour la papeterie ou le ménage; matériel pour 
 matériel d’instruction ou d’enseignement (à l’exception des appareils); matières
 plastiques pour l’emballage (non comprises dans d’autres classes); caractères
 d’imprimerie; clichés.
-Classe 17. Caoutchouc, gutta-percha, gomme, amiante, mica et produits en ces matières non compris dans d’autres classes; produits en matières plastiques mi-ouvrées;
-matières à calfeutrer, à étouper et à isoler; tuyaux flexibles non métalliques.
+Classe 17. Caoutchouc, gutta-percha, gomme, amiante, mica et produits en ces
+matières non compris dans d’autres classes; produits en matières plastiques
+mi-ouvrées; matières à calfeutrer, à étouper et à isoler; tuyaux flexibles non métalliques.
 Classe 18. Cuir et imitations du cuir, produits en ces matières non compris dans
 d’autres classes; peaux d’animaux; malles et valises; parapluies, parasols et cannes;
 fouets et sellerie.
@@ -666,17 +675,20 @@ Arrangement de Nice revisé à Stockholm
 
 0.232.112.8
 
-Classe 21. Ustensiles et récipients pour le ménage ou la cuisine (ni en métaux précieux, ni en plaqué); peignes et éponges; brosses (à l’exception des pinceaux); matériaux pour la brosserie; matériel de nettoyage; paille de fer; verre brut ou mi-ouvré
-(à l’exception du verre de construction); verrerie, porcelaine et faïence non comprises dans d’autres classes.
+Classe 21. Ustensiles et récipients pour le ménage ou la cuisine (ni en métaux précieux, ni en plaqué); peignes et éponges; brosses (à l’exception des pinceaux); matériaux pour la brosserie; matériel de nettoyage; paille de fer; verre brut ou mi-ouvré (à
+l’exception du verre de construction); verrerie, porcelaine et faïence non comprises
+dans d’autres classes.
 Classe 22. Cordes, ficelles, filets, tentes, bâches, voiles, sacs (non compris dans
-d’autres classes); matières de rembourrage (à l’exception du caoutchouc ou des matières plastiques); matières textiles fibreuses brutes.
+d’autres classes); matières de rembourrage (à l’exception du caoutchouc ou des
+matières plastiques); matières textiles fibreuses brutes.
 Classe 23. Fils à usage textile.
 Classe 24. Tissus et produits textiles non compris dans d’autres classes; couvertures
 de lit et de table.
 Classe 25. Vêtements, chaussures, chapellerie.
 Classe 26. Dentelles et broderies, rubans et lacets; boutons, crochets et œillets,
 épingles et aiguilles; fleurs artificielles.
-Classe 27. Tapis, paillassons, nattes, linoléum et autres revêtements de sols; tentures murales non en matières textiles.
+Classe 27. Tapis, paillassons, nattes, linoléum et autres revêtements de sols; tentures
+murales non en matières textiles.
 Classe 28. Jeux, jouets; articles de gymnastique et de sport non compris dans
 d’autres classes; décorations pour arbres de Noël.
 Classe 29. Viande, poisson, volaille et gibier; extraits de viande; fruits et légumes
@@ -693,14 +705,15 @@ boissons de fruits et jus de fruits; sirops et autres préparations pour faire d
 Classe 33. Boissons alcooliques (à l’exception des bières).
 Classe 34. Tabac; articles pour fumeurs; allumettes.
 
+Services
+Classe 35. Publicité; gestion des affaires commerciales; administration commerciale; travaux de bureau.
+
 13
 
 0.232.112.8
 
 Propriété industrielle
 
-Services
-Classe 35. Publicité; gestion des affaires commerciales; administration commerciale; travaux de bureau.
 Classe 36. Assurances; affaires financières; affaires monétaires; affaires immobilières.
 Classe 37. Construction; réparation; services d’installation.
 Classe 38. Télécommunications.
@@ -714,9 +727,17 @@ Classe 43. Services de restauration (alimentation); hébergement temporaire.
 Classe 44. Services médicaux; services vétérinaires; soins d’hygiène et de beauté
 pour êtres humains ou pour animaux; services d’agriculture, d’horticulture et de sylviculture.
 Classe 45. Services personnels et sociaux rendus par des tiers destinés à satisfaire
-les besoins des individus; services de sécurité pour la protection des biens et des individus.
+les besoins des individus; services de sécurité pour la protection des biens et des
+individus.
 
-Champ d’application de l'arrangement le 25 juin 2003
+14
+
+0.232.112.8
+
+Classification internationale des produits et des services –
+Arrangement de Nice revisé à Stockholm
+
+Champ d'application le 16 juin 200812
 Etats parties
 
 Ratification
@@ -725,18 +746,42 @@ Déclaration de
 succession (S)
 
 Algérie
-Allemagne a
-Australie a
-Autriche a
-Belgique a
-Bosnie et Herzégovine a
-Croatie a
-Danemark a
+Allemagnea
+Australiea
+Autrichea
+Belgiquea
+Bosnie et Herzégovinea
+Croatiea
+Danemark
 Iles Féroé
-Espagne a
-Etats-Unis a
-Finlande a
-France a
+Espagnea
+Etats-Unisa
+Finlandea
+Francea
+Guadeloupe
+Guyana (française)
+Iles de Wallis-et-Futuna
+Martinique
+Nouvelle-Calédonie
+Polynésie française
+Réunion
+Saint-Pierre-et-Miquelon
+Terres australes et antarctiques
+françaises
+Hongriea
+Irlandea
+Israël
+Italiea
+Liechtensteina
+Luxembourga
+Macédoine
+Maroc
+Monacoa
+Monténégro
+Norvègea
+Pays-Basa
+République tchèquea
+Royaume-Uni
 
 24 mars
 19 juin
@@ -751,10 +796,14 @@ France a
 23 février
 16 mai
 2 mai
-
-14
-
-Entrée en vigueur
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
+2 mai
 
 1972 A
 1970
@@ -768,6 +817,14 @@ Entrée en vigueur
 1979
 1972 A
 1973 A
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+1975
 1975
 
 5 juillet
@@ -783,6 +840,14 @@ Entrée en vigueur
 25 mai
 18 août
 12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
+12 août
 
 1972
 1970
@@ -797,78 +862,6 @@ Entrée en vigueur
 1972
 1973
 1975
-
-0.232.112.8
-
-Classification internationale des produits et des services –
-Arrangement de Nice revisé à Stockholm
-
-Etats parties
-
-Guadeloupe
-Guyana (française)
-Iles de Wallis-et-Futuna
-Martinique
-Nouvelle-Calédonie
-Polynésie française
-Réunion
-Saint-Pierre-et-Miquelon
-Terres australes et antarctiques françaises
-Hongrie a
-Irlande a
-Israël
-Italie a
-Liechtenstein a
-Luxembourg a
-Macédoine a
-Maroc
-Monaco a
-Norvège a
-Pays-Bas a
-République tchèque a
-Royaume-Uni a
-Russie a
-Serbie-et-Monténégro
-Slovénie a
-Suède a
-Suisse
-Tchécoslovaquie a
-a
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
-2 mai
-2 mai
-2 mai
-2 mai
-2 mai
-2 mai
-2 mai
-2 mai
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-
-12 août
-12 août
-12 août
-12 août
-12 août
-12 août
-12 août
-12 août
-
 1975
 1975
 1975
@@ -888,16 +881,11 @@ Entrée en vigueur
 23 juillet
 16 octobre
 27 juin
+4 décembre
 8 mars
 4 décembre
 1er janvier
 26 février
-8 avril
-14 juin
-12 juin
-12 août
-26 janvier
-22 septembre
 
 1975
 1969
@@ -909,16 +897,11 @@ Entrée en vigueur
 1993 S
 1975
 1975
+2006 S
 1974
 1974
 1993 S
 1969
-1971 A
-2001 S
-1992 S
-1969
-1970
-1970 A
 
 12 août
 19 avril
@@ -930,16 +913,11 @@ Entrée en vigueur
 8 septembre
 24 janvier
 4 octobre
+3 juin
 13 juin
 6 mars
 29 décembre
 12 novembre
-26 juillet
-27 avril
-25 juin
-12 novembre
-4 mai
-29 décembre
 
 1975
 1970
@@ -951,24 +929,68 @@ Entrée en vigueur
 1991
 1976
 1975
+2006
 1974
 1975
 1970
 1969
-1971
-1992
-1991
-1969
-1970
-1970
 
-Cet Etat a, comme la Suisse, ratifié l'arrangement de Nice, revisé en 1977 à Genève
-(RS 0.232.112.9), ou y a adhéré. Dès lors, ledit arrangement remplace le présent arrangement dans les rapports entre la Suisse et cet Etat.
+12
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 15
 
 0.232.112.8
 
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Russiea
+Serbie
+Slovéniea
+Suèdea
+Suisse
+
+8 avril
+14 juin
+12 juin
+12 août
+26 janvier
+
+a
+
 16
 
-Propriété industrielle
+Entrée en vigueur
+
+1971 A
+2001 S
+1992 S
+1969
+1970
+
+26 juillet
+27 avril
+25 juin
+12 novembre
+4 mai
+
+Cet Etat a, comme la Suisse, ratifié l’arrangement de Nice, revisé en 1977 à Genève
+(RS 0.232.112.9), ou y a adhéré. Dès lors, ledit arrangement remplace le présent
+arrangement dans les rapports entre la Suisse et cet Etat.
+
+1971
+1992
+1991
+1969
+1970

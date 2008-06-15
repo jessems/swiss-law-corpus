@@ -4,8 +4,8 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Abkommen von Nizza über die Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2003-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20030625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20030625-de-pdf-a.pdf"
+version: "2008-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20080616/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20080616-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19693
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 4. Mai 1970
 
-(Stand am 23. September 2003)
+(Stand am 16. Juni 2008)
 
 Art. 1
 
@@ -30,8 +30,8 @@ Art. 1
 Annahme der Internationalen Klassifikation – Sprachen]
 
 1) Die Länder, auf die dieses Abkommen Anwendung findet, bilden einen besonderen Verband.
-2) Sie nehmen für die Eintragung von Marken dieselbe Klassifikation der Waren und
-Dienstleistungen an.
+2) Sie nehmen für die Eintragung von Marken dieselbe Klassifikation der Waren
+und Dienstleistungen an.
 3) Diese Klassifikation besteht aus:
 a)
 
@@ -47,13 +47,10 @@ Klasse, in die sie eingeordnet sind.
 5) Die Klasseneinteilung und die alphabetische Liste der Waren und Dienstleistungen können von dem gemäss Artikel 3 dieses Abkommens gebildeten Sachverständigenausschuss in dem durch diesen Artikel festgelegten Verfahren geändert oder
 ergänzt werden.
 6) Die Klassifikation wird in französischer Sprache abgefasst; auf Verlangen jedes
-Vertragslandes kann eine amtliche Übersetzung in seiner Sprache von dem im
-Übereinkommen zur Errichtung der Weltorganisation für geistiges Eigentum4 (im
-folgenden als «die Organisation» bezeichnet) vorgesehenen Internationalen Büro für
-AS 1970 985; BBl 1968 II 897
+Vertragslandes kann eine amtliche Übersetzung in seiner Sprache von dem im Übereinkommen zur Errichtung der Weltorganisation für geistiges Eigentum4 (im folgenden als «die Organisation» bezeichnet) vorgesehenen Internationalen Büro für geisAS 1970 985; BBl 1968 II 897
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung. Die Artikel des Übereinkommens sind mit Übershriften versehen
+dieser Sammlung. Die Artikel des Übereinkommens sind mit Überschriften versehen
 worden, um die Benützung des Textes zu erleichtern; der Originaltext enthält keine
 Artikelüberschriften.
 2
@@ -70,12 +67,9 @@ SR 0.230
 
 Gewerblicher Rechtsschutz
 
-geistiges Eigentum (im folgenden als «das Internationale Büro» bezeichnet) im
-Einvernehmen mit der beteiligten nationalen Behörde veröffentlicht werden. Jede
-Übersetzung der Liste der Waren und Dienstleistungen gibt bei jeder Ware oder
-Dienstleistung neben der entsprechenden Ordnungsnummer der alphabetischen
-Aufzählung in der betreffenden Sprache die Ordnungsnummer an, die sie in der in
-französischer Sprache abgefassten Liste trägt.
+tiges Eigentum (im folgenden als «das Internationale Büro» bezeichnet) im Einvernehmen mit der beteiligten nationalen Behörde veröffentlicht werden. Jede Übersetzung der Liste der Waren und Dienstleistungen gibt bei jeder Ware oder Dienstleistung neben der entsprechenden Ordnungsnummer der alphabetischen Aufzählung in
+der betreffenden Sprache die Ordnungsnummer an, die sie in der in französischer
+Sprache abgefassten Liste trägt.
 Art. 2
 
 [Rechtliche Bedeutung und Anwendung der Internationalen
@@ -97,24 +91,26 @@ Art. 3
 [Änderungen und Ergänzungen der Internationalen
 Klassifikation – Sachverständigenausschuss]
 
-1) Beim Internationalen Büro wird ein Sachverständigenausschuss gebildet, der über
-alle Änderungen oder Ergänzungen der Internationalen Klassifikation der Waren
-und Dienstleistungen zu beschliessen hat. Jedes Vertragsland ist in dem Sachverständigenausschuss vertreten; dieser gibt sich eine Geschäftsordnung, deren Annahme der Mehrheit der vertretenen Länder bedarf. Das Internationale Büro ist in
+1) Beim Internationalen Büro wird ein Sachverständigenausschuss gebildet, der
+über alle Änderungen oder Ergänzungen der Internationalen Klassifikation der
+Waren und Dienstleistungen zu beschliessen hat. Jedes Vertragsland ist in dem
+Sachverständigenausschuss vertreten; dieser gibt sich eine Geschäftsordnung, deren
+Annahme der Mehrheit der vertretenen Länder bedarf. Das Internationale Büro ist in
 dem Ausschuss vertreten.
 2) Die Änderungs- oder Ergänzungsvorschläge sind von den Behörden der Vertragsländer an das Internationale Büro zu richten; dieses hat sie den Mitgliedern des
 Sachverständigenausschusses spätestens zwei Monate vor der Sitzung, in der diese
 Vorschläge geprüft werden sollen, zu übermitteln.
-3) Die Beschlüsse des Ausschusses über Änderungen der Klassifikation bedürfen der
-Einstimmigkeit der Vertragsländer. Als Änderung ist jede Überführung von Waren
-aus einer Klasse in eine andere oder jede Bildung einer neuen Klasse, die eine solche
-Überführung zur Folge hat, anzusehen.
+3) Die Beschlüsse des Ausschusses über Änderungen der Klassifikation bedürfen
+der Einstimmigkeit der Vertragsländer. Als Änderung ist jede Überführung von
+Waren aus einer Klasse in eine andere oder jede Bildung einer neuen Klasse, die
+eine solche Überführung zur Folge hat, anzusehen.
 4) Die Beschlüsse des Ausschusses über Ergänzungen der Klassifikation bedürfen
 der Mehrheit der Vertragsländer.
 
 2
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -142,7 +138,8 @@ Art. 5
 
 1) a)
 
-Der besondere Verband hat eine Versammlung, die sich aus den Ländern zusammensetzt, die diese Fassung des Abkommens ratifiziert haben oder ihr
+Der besondere Verband hat eine Versammlung, die sich aus den Ländern
+zusammensetzt, die diese Fassung des Abkommens ratifiziert haben oder ihr
 beigetreten sind.
 
 b)
@@ -163,8 +160,9 @@ ii) erteilt dem Internationalen Büro Weisungen für die Vorbereitung der
 Revisionskonferenzen unter gebührender Berücksichtigung der Stellungnahmen der Länder des besonderen Verbandes, die diese Fassung
 des Abkommens weder ratifiziert haben noch ihr beigetreten sind;
 iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
-Organisation (im folgenden als «der Generaldirektor» bezeichnet) betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen
-Weisungen in Fragen, die in die Zuständigkeit des besonderen Verbandes fallen;
+Organisation (im folgenden als «der Generaldirektor» bezeichnet)
+betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des besonderen
+Verbandes fallen;
 iv) legt das Programm fest, beschliesst den Dreijahres-Haushaltsplan des
 besonderen Verbandes und billigt seine Rechnungsabschlüsse;
 3
@@ -180,8 +178,10 @@ zur Verwirklichung der Ziele des besonderen Verbandes für zweckdienlich hält;
 vii) bestimmt, welche Nichtmitgliedländer des besonderen Verbandes, welche zwischenstaatlichen und welche internationalen nichtstaatlichen
 Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 viii) beschliesst Änderungen der Artikel 5 bis 8;
-ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des besonderen Verbandes geeignet ist;
-x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen ergeben.
+ix) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des
+besonderen Verbandes geeignet ist;
+x) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen
+ergeben.
 b)
 
 3) a)
@@ -208,11 +208,13 @@ lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilu
 Entspricht nach Ablauf der Frist die Zahl der Länder, die auf diese Weise
 ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der
 Zahl der Länder, die für die Erreichung des Quorums während der Tagung
-gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die
+erforderliche Mehrheit noch vorhanden ist.
 
 d)
 
-Vorbehaltlich des Artikels 8 Absatz 2) fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+Vorbehaltlich des Artikels 8 Absatz 2) fasst die Versammlung ihre
+Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 e)
 
@@ -220,15 +222,16 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 f)
 
-Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
+Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen
+abstimmen.
 
 g)
 
 Die Länder des besonderen Verbandes, die nicht Mitglied der Versammlung
 sind, werden zu den Sitzungen der Versammlung als Beobachter zugelassen.
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -292,7 +295,6 @@ werden.
 5
 
 0.232.112.8
-
 Art. 7
 1) a)
 
@@ -303,9 +305,8 @@ Der besondere Verband hat einen Haushaltsplan.
 
 b)
 
-Der Haushaltsplan des besonderen Verbandes umfasst die eigenen Einnahmen und Ausgaben des besonderen Verbandes, dessen Beitrag zum
-Haushaltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls den dem Haushaltsplan der Konferenz der Organisation zur Verfügung
-gestellten Betrag.
+Der Haushaltsplan des besonderen Verbandes umfasst die eigenen Einnahmen und Ausgaben des besonderen Verbandes, dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls
+den dem Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
 
 c)
 
@@ -358,17 +359,18 @@ Ein Land, das mit der Zahlung seiner Beiträge im Rückstand ist, kann sein
 Stimmrecht in keinem der Organe des besonderen Verbandes ausüben, wenn
 der rückständige Betrag die Summe der von ihm für die zwei vorhergehenden vollen Jahre geschuldeten Beiträge erreicht oder übersteigt. Jedoch kann
 jedes dieser Organe einem solchen Land gestatten, das Stimmrecht in diesem
-Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der
+Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der Zah-
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
-Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände ist.
+lungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände ist.
 e)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres
+beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
 Finanzvorschriften übernommen.
 
 5) Die Höhe der Gebühren und Beträge für Dienstleistungen des Internationalen
@@ -404,12 +406,14 @@ Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
 Jahres wirksam, in dem sie notifiziert worden ist.
 
 8) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
-oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung bestimmt werden.
+oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung
+bestimmt werden.
 Art. 8
 
 [Änderungen der Artikel 5 bis 8]
 
-1) Vorschläge zur Änderung der Artikel 5, 6, 7 und dieses Artikels können von jedem Mitgliedland der Versammlung oder vom Generaldirektor vorgelegt werden.
+1) Vorschläge zur Änderung der Artikel 5, 6, 7 und dieses Artikels können von
+jedem Mitgliedland der Versammlung oder vom Generaldirektor vorgelegt werden.
 Diese Vorschläge werden vom Generaldirektor mindestens sechs Monate bevor sie
 in der Versammlung beraten werden, den Mitgliedländern der Versammlung mitgeteilt.
 
@@ -443,8 +447,7 @@ des Abkommens beitreten und dadurch Mitglied des besonderen Verbandes werden.
 4) a)
 
 Für die ersten fünf Länder, die ihre Ratifikations- oder Beitrittsurkunden
-hinterlegt haben, tritt diese Fassung des Abkommens drei Monate nach
-Hinterlegung der fünften solchen Urkunde in Kraft.
+hinterlegt haben, tritt diese Fassung des Abkommens drei Monate nach Hinterlegung der fünften solchen Urkunde in Kraft.
 
 b)
 
@@ -466,8 +469,8 @@ diese Fassung des Abkommens ratifiziert oder ihr beitritt.
 SR 0.232.01/.04
 SR 0.232.112.7
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 Art. 10
 
@@ -526,7 +529,6 @@ SR 0.232.112.7
 9
 
 0.232.112.8
-
 Art. 14
 
 Gewerblicher Rechtsschutz
@@ -562,10 +564,10 @@ Art. 16
 
 [Übergangsbestimmungen]
 
-1) Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen in
-dieser Fassung des Abkommens auf das Internationale Büro der Organisation oder
-den Generaldirektor als Bezugnahmen auf das Büro des durch die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums errichteten Verbandes
-oder seinen Direktor.
+1) Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen
+in dieser Fassung des Abkommens auf das Internationale Büro der Organisation oder
+den Generaldirektor als Bezugnahmen auf das Büro des durch die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums errichteten Verbandes oder
+seinen Direktor.
 2) Die Länder des besonderen Verbandes, die diese Fassung des Abkommens weder
 ratifiziert haben noch ihr beigetreten sind, können, wenn sie dies wünschen, während
 eines Zeitraums von fünf Jahren, gerechnet vom Zeitpunkt des Inkrafttretens des
@@ -583,8 +585,8 @@ der genannten Frist als Mitglied der Versammlung.
 SR 0.232.04 und 0.232.01/.03 Art. 16bis
 SR 0.230
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -623,7 +625,7 @@ für Landfahrzeuge); Kupplungen und Vorrichtungen zur Kraftübertragung (ausgeno
 Brutapparate für Eier.
 Klasse 8. Handbetätigte Werkzeuge und Geräte; Messerschmiedewaren, Gabeln und
 Löffel; Hieb- und Stichwaffen; Rasierapparate.
-Klasse 9. Wissenschaftliche, Schiffahrts-, Vermessungs-, photographische, Film-,
+Klasse 9. Wissenschaftliche, Schifffahrts-, Vermessungs-, photographische, Film-,
 optische, Wäge-, Mess-, Signal-, Kontroll-, Rettungs- und Unterrichtsapparate und
 -instrumente; Geräte zur Aufzeichnung, Übertragung und Wiedergabe von Ton und
 Bild; Apparate und Instrumente für die Leitung, die Verteilung, die Umwandlung,
@@ -633,16 +635,14 @@ Bild; Apparate und Instrumente für die Leitung, die Verteilung, die Umwandlung,
 
 AS 2003 632
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
-die Speicherung, die regulierung oder die Steuerung von elektrischem Strom;
-Magnetaufzeichnungsträger, Schallplatten; Verkaufsautomaten und Mechaniken für
+die Speicherung, die Regulierung oder die Steuerung von elektrischem Strom; Magnetaufzeichnungsträger, Schallplatten; Verkaufsautomaten und Mechaniken für
 geldbetätigte Apparate; Registrierkassen, Rechenmaschinen, Datenverarbeitungsgeräte und Computer; Feuerlöschgeräte.
-Klasse 10. Chirurgische, ärztliche, zahn- und tierärztliche Instrumente und Apparate, künstliche Gliedmassen, Augen und Zähne; orthopädische Artikel; chirurgisches
-Nahtmaterial.
+Klasse 10. Chirurgische, ärztliche, zahn- und tierärztliche Instrumente und Apparate, künstliche Gliedmassen, Augen und Zähne; orthopädische Artikel; chirurgisches Nahtmaterial.
 Klasse 11. Beleuchtungs-, Heizungs-, Dampferzeugungs-, Koch-, Kühl-, Trocken-,
 Lüftungs- und Wasserleitungsgeräte sowie sanitäre Anlagen.
 Klasse 12. Fahrzeuge; Apparate zur Beförderung auf dem Lande, in der Luft oder
@@ -663,8 +663,7 @@ Klasse 17. Kautschuk, Guttapercha, Gummi, Asbest, Glimmer und Waren daraus,
 soweit sie nicht in anderen Klassen enthalten sind; Waren aus Kunststoffen (Halbfabrikate); Dichtungs-, Packungs- und Isoliermaterial; Schläuche (nicht aus Metall).
 Klasse 18. Leder und Lederimitationen sowie Waren daraus, soweit sie nicht in
 anderen Klassen enthalten sind; Häute und Felle; Reise- und Handkoffer; Regenschirme, Sonnenschirme und Spazierstöcke; Peitschen, Pferdegeschirre und Sattlerwaren.
-Klasse 19. Baumaterialien (nicht aus Metall); Rohre (nicht aus Metall) für Bauzwecke; Asphalt, Pech und Bitumen; transportable Bauten (nicht aus Metall);
-Denkmäler (nicht aus Metall).
+Klasse 19. Baumaterialien (nicht aus Metall); Rohre (nicht aus Metall) für Bauzwecke; Asphalt, Pech und Bitumen; transportable Bauten (nicht aus Metall); Denkmäler (nicht aus Metall).
 Klasse 20. Möbel, Spiegel, Rahmen; Waren, soweit sie nicht in anderen Klassen
 enthalten sind, aus Holz, Kork, Rohr, Binsen, Weide, Horn, Knochen, Elfenbein,
 Fischbein, Schildpatt, Bernstein, Perlmutter, Meerschaum und deren Ersatzstoffen
@@ -691,7 +690,8 @@ Klasse 27. Teppiche, Fussmatten, Matten, Linoleum und andere Bodenbeläge;
 Tapeten (ausgenommen aus textilem Material).
 Klasse 28. Spiele, Spielzeug; Turn- und Sportartikel, soweit sie nicht in anderen
 Klassen enthalten sind; Christbaumschmuck.
-Klasse 29. Fleisch, Fisch, Geflügel und Wild; Fleischextrakte; konserviertes, getrocknetes und gekochtes Obst und Gemüse; Gallerten (Gelees), Konfitüren,
+Klasse 29. Fleisch, Fisch, Geflügel und Wild; Fleischextrakte; konserviertes,
+getrocknetes und gekochtes Obst und Gemüse; Gallerten (Gelees), Konfitüren,
 Fruchtmuse; Eier, Milch und Milchprodukte; Speiseöle und -fette.
 Klasse 30. Kaffee, Tee, Kakao, Zucker, Reis, Tapioka, Sago, Kaffee-Ersatzmittel;
 Mehle und Getreidepräparate, Brot, feine Backwaren und Konditorwaren, Speiseeis;
@@ -715,8 +715,8 @@ von Reisen.
 
 14
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 0.232.112.8
 
@@ -726,7 +726,8 @@ Klasse 42. Dienstleistungen im Bereich der Wissenschaft und der Technologie,
 sowie diesbezügliche Forschungs- und Entwicklungsdienstleistungen; industrielle
 Analysen und Forschung; Entwurf und Entwicklung von Computern und Computerprogrammen; Rechtsberatung und -vertretung.
 Klasse 43. Verpflegung; Beherbergung von Gästen.
-Klasse 44. Dienstleistungen eines Arztes; Dienstleistungen eines Tierarztes; Gesundheits- und Schönheitspflege für Menschen und Tiere; Dienstleistungen im
+Klasse 44. Dienstleistungen eines Arztes; Dienstleistungen eines Tierarztes;
+Gesundheits- und Schönheitspflege für Menschen und Tiere; Dienstleistungen im
 Bereich der Land-, Garten- und Forstwirtschaft.
 Klasse 45. Von Dritten erbrachte, persönliche und gesellschaftliche Dienstleistungen zur Befriedigung persönlicher Bedürfnisse; Sicherheitsdienstleistungen für den
 Schutz von Sachwerten und Individuen.
@@ -737,12 +738,13 @@ Schutz von Sachwerten und Individuen.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Abkommens am 25. Juni 2003
+Geltungsbereich am 16. Juni 200813
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Algerien
 Australiena
@@ -772,18 +774,15 @@ Luxemburga
 Marokko
 Mazedoniena
 Monacoa
+Montenegro
 Niederlandea
 Norwegena
 Österreicha
 Russlanda
 Schwedena
 Schweiz
-Serbien und Montenegro
+Serbien
 Sloweniena
-Spaniena
-Tschechische Republika
-Tschechoslowakei
-Ungarna
 
 24. März
 10. Mai
@@ -796,6 +795,12 @@ Ungarna
 2. Mai
 2. Mai
 2. Mai
+
+13
+
+16
+
+Inkrafttreten
 
 1972 B
 1972 B
@@ -810,178 +815,165 @@ Ungarna
 1975
 
 5. Juli
+1972
 25. August
+1972
 12. Februar
+1975
 1. März
+1992
 4. Mai
+1970
 28. Oktober
-19. September
+1972
+19. September 1970
 18. August
-12. August
-12. August
-12. August
-
-1972
-1972
-1975
-1992
-1970
-1972
-1970
 1973
+12. August
 1975
+12. August
 1975
+12. August
 1975
 
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 27. März
-30. Juli
-20. Januar
-28. Juli
-21. Februar
-19. Dezember
-16. Oktober
-23. Juli
-27. Juni
-4. Dezember
-8. März
-11. Mai
-8. April
-12. August
-26. Januar
-14. Juni
-12. Juni
-2. Februar
-1. Januar
-22. September
-18. Dezember
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
 1968
+30. Juli
 1969
+20. Januar
 1977
+28. Juli
 1992 N
+21. Februar
 1972 B
-1974 B
+19. Dezember 1974 B
+16. Oktober
 1975
+23. Juli
 1993 N
+27. Juni
 1975
+4. Dezember 2006 N
+4. Dezember 1974
+8. März
 1974
-1974
+11. Mai
 1973 B
+8. April
 1971 B
+12. August
 1969
+26. Januar
 1970
+14. Juni
 2001 N
+12. Juni
 1992 N
-1979
-1993 N
-1970 B
-1969
 
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
-12. November
-12. November
+1975
+12. November 1969
+12. November 1969
 24. April
-8. Oktober
-25. Mai
-24. März
-24. Januar
-8. September
-4. Oktober
-6. März
-13. Juni
-18. August
-26. Juli
-12. November
-4. Mai
-27. April
-25. Juni
-9. Mai
-29. Dezember
-29. Dezember
-19. April
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1969
-1969
 1977
+8. Oktober
 1991
+25. Mai
 1972
+24. März
 1975
+24. Januar
 1976
-1991
+8. September 1991
+4. Oktober
 1975
+3. Juni
+2006
+6. März
 1975
+13. Juni
 1974
+18. August
 1973
+26. Juli
 1971
-1969
+12. November 1969
+4. Mai
 1970
+27. April
 1992
+25. Juni
 1991
-1979
-1970
-1970
-1970
 
-16
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-In-Kraft-Treten
+0.232.112.8
 
-Internationale Klassifikation von Waren und Dienstleistungen –
-Abkommen von Nizza, revidiert in Stockholm
+Internationale Klassifikation von Waren und Dienstleistungen.
+Abk. von Nizza, revidiert in Stockholm
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Spaniena
+Tschechische Republika
+Ungarna
 Vereinigtes Königreicha
 Vereinigte Staatena
 
+2. Februar
+1979
+1. Januar
+1993 N
+18. Dezember 1969
 26. Februar
-23. Februar
-
-a
-
-0.232.112.8
-
-In-Kraft-Treten
-
 1969
+23. Februar
 1972 B
 
-12. November
+9. Mai
+1979
+29. Dezember 1970
+19. April
+1970
+12. November 1969
 25. Mai
-
-1969
 1972
+
+a
 
 Dieser Staat hat wie die Schweiz das 1977 in Genf revidierte Abkommen von Nizza
 (SR 0.232.112.9) ratifiziert oder ist diesem beigetreten. Daher ersetzt das genannte

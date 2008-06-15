@@ -4,14 +4,15 @@ sr: "0.232.112.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/685_683_684"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai quali si applicano i marchi di fabbrica o di commercio, riveduto a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2003-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20030625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20030625-it-pdf-a.pdf"
+version: "2008-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/685_683_684/20080616/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-685_683_684-20080616-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.232.112.8
+
 Traduzione1
 
-0.232.112.8
 Accordo di Nizza
 sulla classificazione internazionale dei prodotti e dei servizi
 ai quali si applicano i marchi di fabbrica o di commercio
@@ -21,12 +22,13 @@ Approvato dall’Assemblea federale il 2 dicembre 19693
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrato in vigore per la Svizzera il 4 maggio 1970
 
-(Stato 23 settembre 2003)
+(Stato 16 giugno 2008)
 
 Art. 1
 
 [Istituzione d’una Unione particolare. Adozione d’una
-classificazione internazionale. Definizione della classificazione internazionale. Lingue]
+classificazione internazionale. Definizione della classificazione
+internazionale. Lingue]
 
 1) I paesi ai quali si applica il presente Accordo sono costituiti in Unione particolare.
 2) Essi adottano, in vista della registrazione dei marchi, una identica classificazione
@@ -47,22 +49,21 @@ esperti, istituito dall’articolo 3 del presente Accordo, seguendo la procedura
 da detto articolo.
 6) La classificazione sarà redatta in francese ma, a domanda d’un paese contraente,
 una traduzione ufficiale nella lingua del medesimo potrà essere pubblicata dall’Ufficio internazionale della proprietà intellettuale (denominato inseguito: «Ufficio
-internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale4 (denominata in seguito: «Organizzazione»), in
-accordo con l’Amministrazione nazionale interessata. Ciascuna traduzione del reperRU 1970 684; FF 1968 II 905
+internazionale») contemplato dalla Convenzione istitutiva dell’Organizzazione Mon-
+
+RU 1970 684; FF 1968 II 905
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta. La presente traduzione è stata allestita congiuntamente dalle competenti
-Amministrazioni d’Italia e della Svizzera d’intesa con i BIRPI. Dei titoli sono stati
-aggiunti agli articoli al fine di facilitarne l’identificazione. Il testo originale è privo di
-titoli.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta. La presente traduzione è stata allestita congiuntamente dalle
+competenti Amministrazioni d’Italia e della Svizzera d’intesa con i BIRPI. Dei titoli sono
+stati aggiunti agli art. al fine di facilitarne l’identificazione. Il testo originale è privo
+di titoli.
 2
-Il presente acc. è ancora applicabile per la Svizzera solo nei rapporti con gli Stati
-contraenti che non hanno aderito all’acc. di Nizza riveduto a Ginevra nel 1977
+Il presente Acc. è ancora applicabile per la Svizzera solo nei rapporti con gli Stati
+contraenti che non hanno aderito all’Acc. di Nizza riveduto a Ginevra nel 1977
 (RS 0.232.112.9).
 3
 Art. 1 n. 7 del DF del 2 dic. 1969 (RU 1970 601).
-4
-RS 0.230
 
 1
 
@@ -70,24 +71,18 @@ RS 0.230
 
 Proprietà industriale
 
-torio indicherà, a fianco d’ogni prodotto o servizio, oltre il numero d’ordine come
-risulta dall’enumerazione alfabetica nella lingua considerata, anche il numero
-d’ordine dell’originale francese.
+diale della Proprietà Intellettuale4 (denominata in seguito: «Organizzazione»), in
+accordo con l’Amministrazione nazionale interessata. Ciascuna traduzione del repertorio indicherà, a fianco d’ogni prodotto o servizio, oltre il numero d’ordine come
+risulta dall’enumerazione alfabetica nella lingua considerata, anche il numero d’ordine dell’originale francese.
 Art. 2
 
 [Portata giuridica e applicazione della classificazione internazionale]
 
-1) Riservati gli obblighi imposti dal presente Accordo, la portata della classificazione internazionale è quella attribuitale da ciascun paese contraente. In
-particolare, la classificazione internazionale non vincola i paesi contraenti né quanto
-alla valutazione dei limiti della protezione del marchio, né quanto al riconoscimento
-dei marchi di servizio.
-2) Ciascun paese contraente si riserva la facoltà di applicare la classificazione
-internazionale dei prodotti e dei servizi a titolo di sistema principale o di sistema
-ausiliario.
-3) Le Amministrazioni dei paesi contraenti faranno figurare, nei titoli e nelle
-pubblicazioni ufficiali delle registrazioni dei marchi, i numeri delle classi della
-classificazione internazionale alle quali appartengono i prodotti o i servizi per i quali
-il marchio è registrato.
+1) Riservati gli obblighi imposti dal presente Accordo, la portata della classificazione internazionale è quella attribuitale da ciascun paese contraente. In particolare, la classificazione internazionale non vincola i paesi contraenti né quanto alla
+valutazione dei limiti della protezione del marchio, né quanto al riconoscimento dei
+marchi di servizio.
+2) Ciascun paese contraente si riserva la facoltà di applicare la classificazione internazionale dei prodotti e dei servizi a titolo di sistema principale o di sistema ausiliario.
+3) Le Amministrazioni dei paesi contraenti faranno figurare, nei titoli e nelle pubblicazioni ufficiali delle registrazioni dei marchi, i numeri delle classi della classificazione internazionale alle quali appartengono i prodotti o i servizi per i quali il marchio è registrato.
 4) Il fatto che una denominazione figura nel repertorio alfabetico dei prodotti e dei
 servizi non pregiudica affatto i diritti che potessero esistere su tale denominazione.
 Art. 3
@@ -107,18 +102,21 @@ intendere qualsiasi trasferimento di prodotti da una classe all’altra, o la cr
 una nuova classe implicante un tale trasferimento.
 4) Le decisioni del Comitato, concernenti le aggiunte da apportare alla classificazione, sono prese con la maggioranza semplice dei paesi contraenti.
 5) Gli esperti hanno la facoltà di far conoscere il loro parere per iscritto o di delegare i loro poteri all’esperto di un altro paese.
-6) Qualora un paese non abbia designato il proprio esperto, o l’esperto designato
-non abbia fatto conoscere la sua opinione nel termine stabilito dal regolamento
-interno, si riterrà che il paese in questione ha accettato la decisione del Comitato.
+4
 
 2
 
-Classificazione internazionale dei prodotti e dei servizi –
+RS 0.230
+
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
-Art. 4
-
 0.232.112.8
+
+6) Qualora un paese non abbia designato il proprio esperto, o l’esperto designato
+non abbia fatto conoscere la sua opinione nel termine stabilito dal regolamento
+interno, si riterrà che il paese in questione ha accettato la decisione del Comitato.
+Art. 4
 
 [Notificazione, entrata in vigore e pubblicazione delle modificazioni
 e delle aggiunte]
@@ -126,8 +124,7 @@ e delle aggiunte]
 1) Tutte le modificazioni ed aggiunte decise dal Comitato di esperti sono notificate
 alle Amministrazioni dei paesi contraenti dall’Ufficio internazionale. L’entrata in
 vigore delle decisioni avverrà, per quanto riguarda le aggiunte, alla ricezione della
-notificazione e, per quanto riguarda le modificazioni, entro sei mesi dalla data
-d’invio della notificazione.
+notificazione e, per quanto riguarda le modificazioni, entro sei mesi dalla data d’invio della notificazione.
 2) L’Ufficio internazionale, nella sua qualità di depositario della classificazione dei
 prodotti e dei servizi, v’inserisce le modificazioni e le aggiunte entrate in vigore.
 Queste modificazioni e queste aggiunte fanno l’oggetto di avvisi pubblicati nei due
@@ -142,32 +139,24 @@ L’Unione particolare ha un’Assemblea composta dei paesi che hanno ratificato
 
 b)
 
-Il Governo di ogni paese è rappresentato da un delegato, che può essere
-assistito da supplenti, consiglieri ed esperti.
+Il Governo di ogni paese è rappresentato da un delegato, che può essere assistito da supplenti, consiglieri ed esperti.
 
 c)
 
-Le spese di ciascuna delegazione sono a carico del Governo che l’ha
-designata.
+Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 
 2) a)
 
 Riservate le disposizioni degli articoli 3 e 4, l’Assemblea:
 i) tratta le questioni concernenti il mantenimento e lo sviluppo dell’Unione particolare e l’applicazione del presente Accordo;
-ii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei paesi dell’Unione particolare che non hanno ratificato il
-presente Atto o non vi hanno aderito;
+ii) impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei paesi dell’Unione particolare che non hanno ratificato il presente Atto o non vi hanno aderito;
 iii) esamina e approva le relazioni e le attività del Direttore generale
-dell’Organizzazione (denominato in seguito: «Direttore generale»)
-relative all’Unione particolare e gli impartisce le necessarie direttive
-sulle questioni che sono di competenza dell’Unione particolare;
+dell’Organizzazione (denominato in seguito: «Direttore generale») relative all’Unione particolare e gli impartisce le necessarie direttive sulle
+questioni che sono di competenza dell’Unione particolare;
 iv) stabilisce il programma, adotta il bilancio triennale dell’Unione particolare e ne approvai conti di chiusura;
 v) adotta il regolamento finanziario dell’Unione particolare;
-vi) crea, oltre il Comitato di esperti indicato nell’articolo 3, gli altri
-comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli
-scopi dell’Unione particolare;
-vii) decide quali paesi non membri dell’Unione particolare, quali organizzazioni intergovernative e quali organizzazioni internazionali non
-governative possono essere ammessi alle riunioni come osservatori;
-viii) adotta le modificazioni degli articoli 5 a 8;
+vi) crea, oltre il Comitato di esperti indicato nell’articolo 3, gli altri comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli scopi
+dell’Unione particolare;
 
 3
 
@@ -175,6 +164,9 @@ viii) adotta le modificazioni degli articoli 5 a 8;
 
 Proprietà industriale
 
+vii) decide quali paesi non membri dell’Unione particolare, quali organizzazioni intergovernative e quali organizzazioni internazionali non
+governative possono essere ammessi alle riunioni come osservatori;
+viii) adotta le modificazioni degli articoli 5 a 8;
 ix) intraprende qualsiasi altra azione intesa al conseguimento degli scopi
 dell’Unione particolare;
 x) svolge qualsiasi altro compito che il presente Accordo comporta.
@@ -192,20 +184,21 @@ La metà dei paesi membri dell’Assemblea costituisce il quorum.
 
 c)
 
-Nonostante le disposizioni del comma b), qualora il numero dei paesi
-rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
-seguenti: L’Ufficio internazionale comunica dette risoluzioni ai paesi membri dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+Nonostante le disposizioni del comma b), qualora il numero dei paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
+un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
+risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
+divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
+L’Ufficio internazionale comunica dette risoluzioni ai paesi membri
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
 astensione. Se, allo scadere del termine, il numero dei paesi che hanno
 espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
-risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
-maggioranza necessaria.
+risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 
 d)
 
-Riservate le disposizioni dell’articolo 8.2, l’Assemblea decide con la
-maggioranza dei due terzi dei voti espressi.
+Riservate le disposizioni dell’articolo 8.2, l’Assemblea decide con la maggioranza dei due terzi dei voti espressi.
 
 e)
 
@@ -240,7 +233,7 @@ L’ordine del giorno di ogni sessione è predisposto dal Direttore generale.
 
 4
 
-Classificazione internazionale dei prodotti e dei servizi –
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
 Art. 6
@@ -278,8 +271,7 @@ degli articoli 5 a 8.
 b)
 
 L’Ufficio internazionale può consultare organizzazioni intergovernative e
-organizzazioni internazionali non governative sulla preparazione delle
-conferenze di revisione.
+organizzazioni internazionali non governative sulla preparazione delle conferenze di revisione.
 
 c)
 
@@ -295,10 +287,8 @@ L’Unione particolare ha un bilancio preventivo.
 
 b)
 
-Il bilancio preventivo dell’Unione particolare comprende gli introiti e le
-spese proprie dell’Unione particolare, il suo contributo al bilancio delle
-spese comuni alle Unioni e, se è il caso, la somma messa a disposizione del
-bilancio della Conferenza dell’Organizzazione.
+Il bilancio preventivo dell’Unione particolare comprende gli introiti e le spese proprie dell’Unione particolare, il suo contributo al bilancio delle spese
+comuni alle Unioni e, se è il caso, la somma messa a disposizione del bilancio della Conferenza dell’Organizzazione.
 
 c)
 
@@ -341,9 +331,9 @@ b)
 
 Il rapporto tra l’ammontare del contributo annuo di ciascuno dei paesi
 dell’Unione particolare e il totale dei contributi annui al bilancio dell’Unione
-particolare pagati da questi paesi è uguale al rapporto tra il
-numero di unità della classe in cui il paese è posto e il numero totale di unità
-dell’insieme dei paesi.
+particolare pagati da questi paesi è uguale al rapporto tra il numero di unità
+della classe in cui il paese è posto e il numero totale di unità dell’insieme dei
+paesi.
 
 c)
 
@@ -352,11 +342,10 @@ I contributi sono esigibili al 1° gennaio di ogni anno.
 d)
 
 Un paese in mora nel pagamento dei contributi non può esercitare il suo
-diritto di voto, in nessuno degli organi dell’Unione particolare, se
-l’ammontare del suo arretrato risulta uguale o superiore a quello dei contributi da esso dovuti per i due anni completi trascorsi. Tuttavia, un tale paese
-può essere autorizzato a conservare l’esercizio del suo diritto di voto in seno
-a detto organo finché quest’ultimo ritiene il ritardo attribuibile a circostanze
-eccezionali e inevitabili.
+diritto di voto, in nessuno degli organi dell’Unione particolare, se l’ammontare del suo arretrato risulta uguale o superiore a quello dei contributi da esso
+dovuti per i due anni completi trascorsi. Tuttavia, un tale paese può essere
+autorizzato a conservare l’esercizio del suo diritto di voto in seno a detto
+organo finché quest’ultimo ritiene il ritardo attribuibile a circostanze eccezionali e inevitabili.
 
 e)
 
@@ -385,13 +374,13 @@ proposta del Direttore generale e dopo aver consultato il Comitato di coordiname
 7) a)
 
 L’Accordo di sede concluso con il paese sul cui territorio l’Organizzazione è
-stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente,
-questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e
-le condizioni di concessione saranno oggetto, di volta in volta, di un particolare accordo tra questo paese e l’Organizzazione.
+stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente, questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e le
+condizioni di concessione saranno oggetto, di volta in volta, di un particolare
+accordo tra questo paese e l’Organizzazione.
 
 6
 
-Classificazione internazionale dei prodotti e dei servizi –
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
 b)
@@ -414,8 +403,7 @@ essere presentate da ciascun paese membro dell’Assemblea o dal Direttore gener
 Questi comunica le proposte ai paesi membri dell’Assemblea almeno sei mesi prima
 che vengano sottoposte all’esame della medesima.
 2) Qualsiasi modificazione degli articoli elencati nell’alinea 1)va adottata dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; tuttavia, le
-modificazioni dell’articolo 5 e del presente alinea esigono la maggioranza dei
-quattro quinti dei voti espressi.
+modificazioni dell’articolo 5 e del presente alinea esigono la maggioranza dei quattro quinti dei voti espressi.
 3) Ogni modificazione degli articoli elencati nell’alinea 1)entra in vigore un mese
 dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni d’accettazione, effettuate conformemente alle rispettive regole costituzionali da parte di tre
 quarti dei paesi che erano membri dell’Assemblea al momento in cui la modificazione è stata adottata. Una modificazione degli articoli in tal modo accettata vincola
@@ -427,8 +415,7 @@ Art. 9
 [Ratifica e adesione. Entrata in vigore. Effetti. Adesione all’Atto
 del 1957]
 
-1) Ciascun paese dell’Unione particolare può ratificare il presente Atto, se lo ha
-firmato, oppure aderirvi.
+1) Ciascun paese dell’Unione particolare può ratificare il presente Atto, se lo ha firmato, oppure aderirvi.
 2) Qualsiasi paese estraneo all’Unione particolare, partecipe della Convenzione di
 Parigi per la protezione della proprietà industriale5, può aderire al presente Atto e
 divenire così membro dell’Unione particolare.
@@ -446,22 +433,20 @@ RS 0.232.01/.04
 7
 
 0.232.112.8
-
 b)
 
 Proprietà industriale
 
 Nei riguardi di qualsiasi altro paese, il presente Atto entra in vigore tre mesi
 dopo la data della notificazione, da parte del Direttore generale, della ratifica
-o dell’adesione, salvo che una data posteriore sia stata indicata nello
-strumento di ratifica o d’adesione. In quest’ultimo caso, il presente Atto
-entra in vigore, nei riguardi di detto paese, alla data così indicata.
+o dell’adesione, salvo che una data posteriore sia stata indicata nello strumento di ratifica o d’adesione. In quest’ultimo caso, il presente Atto entra in
+vigore, nei riguardi di detto paese, alla data così indicata.
 
 5) La ratifica o l’adesione implica, di pieno diritto, l’accessione a tutte le clausole e
 a tutti i benefici riconosciuti nel presente Atto.
-6) Dopo l’entrata in vigore del presente Atto, un paese può aderire all’Atto del 15
-giugno 19576 del presente Accordo solo se, contemporaneamente, ratifica il presente
-Atto o vi aderisce.
+6) Dopo l’entrata in vigore del presente Atto, un paese può aderire all’Atto del
+15 giugno 19576 del presente Accordo solo se, contemporaneamente, ratifica il
+presente Atto o vi aderisce.
 Art. 10
 
 [Forza e durata]
@@ -487,9 +472,8 @@ che l’hanno ratificato o vi hanno aderito, l’Atto del 15 giugno 19578.
 b)
 
 Tuttavia, ciascun paese dell’Unione particolare, che ha ratificato il presente
-Atto o vi ha aderito, è vincolato dall’Atto del 15 giugno 1957 nei suoi
-rapporti con i paesi dell’Unione particolare che non hanno ratificato il
-presente Atto o non vi hanno aderito.
+Atto o vi ha aderito, è vincolato dall’Atto del 15 giugno 1957 nei suoi rapporti con i paesi dell’Unione particolare che non hanno ratificato il presente
+Atto o non vi hanno aderito.
 
 2) I paesi estranei all’Unione particolare, che divengono participi del presente Atto,
 l’applicano nei riguardi di ogni paese dell’Unione suddetta non partecipe del presente Atto. Tali paesi ammettono che quest’ultimo applichi, nei suoi rapporti con loro,
@@ -498,8 +482,8 @@ Art. 13
 
 [Denuncia]
 
-1) Ciascun paese potrà denunciare il presente Atto mediante notificazione indirizzata al Direttore generale. Tale denuncia implica anche la denuncia dell’Atto del 15
-giugno 19579 del presente Accordo e avrà effetto solo nei riguardi del paese che
+1) Ciascun paese potrà denunciare il presente Atto mediante notificazione indirizzata al Direttore generale. Tale denuncia implica anche la denuncia dell’Atto del
+15 giugno 19579 del presente Accordo e avrà effetto solo nei riguardi del paese che
 
 6
 7
@@ -513,7 +497,7 @@ RS 0.232.01/.04
 RS 0.232.112.7
 RS 0.232.112.7
 
-Classificazione internazionale dei prodotti e dei servizi –
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
 0.232.112.8
@@ -559,13 +543,13 @@ all’Ufficio internazionale o al Direttore generale vanno intesi come fatti ris
 della proprietà industriale o al suo Direttore.
 2) I paesi dell’Unione particolare, che non hanno ratificato il presente Atto o non vi
 hanno aderito, possono, durante cinque anni dall’entrata in vigore della Convenzione
-che istituisce l’Organizzazione11, esercitare, se lo desiderano, i diritti previsti
-dagli articoli 5 a 8 del presente Atto come se fossero vincolati da questi articoli.
-Ogni paese che intenda valersi di questa facoltà, depositerà a tal fine presso il
+che istituisce l’Organizzazione11, esercitare, se lo desiderano, i diritti previsti dagli
+articoli 5 a 8 del presente Atto come se fossero vincolati da questi articoli. Ogni
+paese che intenda valersi di questa facoltà, depositerà a tal fine presso il Direttore
 10
 11
 
-RS 0.232.04 et 0.232.01/.03 art. 16bis
+RS 0.232.04 e 0.232.01/.03 art. 16bis
 RS 0.230
 
 9
@@ -574,16 +558,15 @@ RS 0.230
 
 Proprietà industriale
 
-Direttore generale una notificazione scritta che prende effetto dalla data del suo
-ricevimento. Tali paesi sono considerati membri dell’Assemblea fino allo scadere
-del detto periodo.
+generale una notificazione scritta che prende effetto dalla data del suo ricevimento.
+Tali paesi sono considerati membri dell’Assemblea fino allo scadere del detto periodo.
 In fede di che, i sottoscritti, a tal fine autorizzati, hanno firmato il presente Atto.
 Fatto a Stoccolma, il 14 luglio 1967.
 (Seguono le firme)
 
 10
 
-Classificazione internazionale dei prodotti e dei servizi –
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
 0.232.112.8
@@ -606,8 +589,7 @@ Classe 4. Olii e grassi industriali; lubrificanti; prodotti per assorbire, bagna
 legare la polvere; combustibili (comprese le benzine per motori) e materie illuminanti; candele e stoppini per l’illuminazione.
 Classe 5. Prodotti farmaceutici e veterinari; prodotti igienici per la medicina;
 sostanze dietetiche per uso medico, alimenti per bebé; impiastri, materiale per
-fasciature; materiali per otturare i denti e per impronte dentarie; disinfettanti;
-prodotti per la distruzione degli animali nocivi; fungicidi, erbicidi.
+fasciature; materiali per otturare i denti e per impronte dentarie; disinfettanti; prodotti per la distruzione degli animali nocivi; fungicidi, erbicidi.
 Classe 6. Metalli comuni e loro leghe; materiali per costruzione metallici; costruzioni trasportabili metalliche; materiali metallici per ferrovie; cavi e fili metallici
 non elettrici; serrami e chincaglieria metallica; tubi metallici; casseforti; prodotti
 metallici non compresi in altre classi; minerali.
@@ -668,15 +650,15 @@ non comprese in altre classi.
 Classe 22. Corde, spaghi, reti, tende, teloni, vele, sacchi (non compresi in altre
 classi); materiale d’imbottitura (tranne il caucciù o le materie plastiche); fibre tessili
 grezze.
+Classe 23. Fili per uso tessile.
 
 12
 
-Classificazione internazionale dei prodotti e dei servizi –
+Classificazione internazionale dei prodotti e dei servizi.
 Acc. di Nizza rivedutto a Stoccolma
 
 0.232.112.8
 
-Classe 23. Fili per uso tessile.
 Classe 24. Tessuti e prodotti tessili non compresi in altre classi; coperte da letto e
 copritavoli.
 Classe 25. Articoli di abbigliamento, scarpe, cappelleria.
@@ -708,21 +690,25 @@ Classe 39. Trasporto; imballaggio e deposito di merci; organizzazione di viaggi.
 Classe 40. Trattamento di materiali.
 Classe 41. Educazione; formazione; divertimento; attività sportive e culturali.
 Classe 42. Servizi scientifici e tecnologici e relativi servizi di ricerca e di sviluppo;
-servizi di analisi e di ricerca industriali; servizi di progettazione e sviluppo di
-computer e programmi informatici; servizi giuridici.
-
+servizi di analisi e di ricerca industriali; servizi di progettazione e sviluppo di computer e programmi informatici; servizi giuridici.
+Classe 43. Servizi di ristorazione (alimentazione); alloggi temporanei.
 13
 
 0.232.112.8
 
 Proprietà industriale
 
-Classe 43. Servizi di ristorazione (alimentazione); alloggi temporanei.
-Classe 44. Servizi medici; servizi veterinari; servizi d’igiene e di bellezza per
-persone o per animali; servizi di agricoltura, di orticoltura e di selvicoltura.
+Classe 44. Servizi medici; servizi veterinari; servizi d’igiene e di bellezza per persone o per animali; servizi di agricoltura, di orticoltura e di selvicoltura.
 Classe 45. Servizi personali e sociali resi da terzi per soddisfare esigenze individuali; servizi di sicurezza per la protezione di beni e di individui.
 
-Campo di applicazione dell’accordo il 25 giugno 2003
+14
+
+0.232.112.8
+
+Classificazione internazionale dei prodotti e dei servizi.
+Acc. di Nizza rivedutto a Stoccolma
+
+Campo d'applicazione il 16 giugno 200813
 Stati partecipanti
 
 Ratifica
@@ -731,77 +717,83 @@ Dichiarazione di
 successione (S)
 
 Algeria
+Australiaa
+Austriaa
+Belgioa
+Bosnia e Erzegovinaa
+Ceca, Repubblicaa
+Croaziaa
+Danimarcaa
+Isole Féroé
+Finlandiaa
+Franciaa
+Guadalupa
+Guayana francese
+Isole Wallis e Futuna
+Martinica
+Nuova Caledonia
+Polinesia francese
+Riunione
+St. Pierre e Miquelon
+Territori Australi e Antartici
+Francesi
+Germaniaa
+Irlandaa
+Israele
+Italiaa
+Liechtensteina
+Lussemburgoa
+Macedoniaa
+Marocco
+Monacoa
+Montenegro
+Norvegiaa
+Paesi Bassia
+Regno Unitoa
+Russiaa
+Serbia
+Sloveniaa
+Spagnaa
+
 24 marzo
 10 maggio
-Australia a
 11 maggio
-Austria a
 31 ottobre
-Belgio a
 2 giugno
-Bosnia e Erzegovina a
-22 settembre
-Cecoslovacchia a
+1° gennaio
 28 luglio
-Croazia a
 26 gennaio
-Danimarca a
-Isole Féroé
+28 luglio
 16 maggio
-Finlandia a
 2 maggio
-Francia a
-Guadalupa
 2 maggio
-Guayana francese
 2 maggio
-Isole Wallis e Futuna
 2 maggio
-Martinica
 2 maggio
-Nuova Caledonia
 2 maggio
-Polinesia francese
 2 maggio
-Riunione
 2 maggio
-St. Pierre e Miquelon
 2 maggio
-Territori Australi e Antartici
-2 maggio
-Francesi
-19 giugno
-Germania a
-27 marzo
-Irlanda a
-Israele
-30 luglio
-20 gennaio
-Italia a
-21 febbraio
-Liechtenstein a
-19 dicembre
-Lussemburgo a
-23 luglio
-Macedonia a
-Marocco
-16 ottobre
-27 giugno
-Monaco a
-8 marzo
-Norvegia a
-14
-
-Entrata in vigore
 
 1972 A
 1972 A
 1973 A
 1974
 1993 S
-1970 A
+1993 S
 1992 S
 1970
+1972
+1973 A
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+1975
+1975
 
 5 luglio
 25 agosto
@@ -811,27 +803,7 @@ Entrata in vigore
 29 dicembre
 8 ottobre
 4 maggio
-
-1972
-1972
-1973
-1975
-1992
-1970
-1991
-1970
-
-1973 A
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-
+28 ottobre
 18 agosto
 12 agosto
 12 agosto
@@ -843,6 +815,15 @@ Entrata in vigore
 12 agosto
 12 agosto
 
+1972
+1972
+1973
+1975
+1992
+1970
+1991
+1970
+1972
 1973
 1975
 1975
@@ -853,6 +834,25 @@ Entrata in vigore
 1975
 1975
 1975
+
+2 maggio
+19 giugno
+27 marzo
+30 luglio
+20 gennaio
+21 febbraio
+19 dicembre
+23 luglio
+16 ottobre
+27 giugno
+4 dicembre
+8 marzo
+4 dicembre
+26 febbraio
+8 aprile
+14 giugno
+12 giugno
+2 febbraio
 
 1975
 1970
@@ -864,7 +864,14 @@ Entrata in vigore
 1993 S
 1975
 1975
+2006 S
 1974
+1974
+1969
+1971 A
+2001 S
+1992 S
+1979
 
 12 agosto
 19 settembre
@@ -876,7 +883,14 @@ Entrata in vigore
 8 settembre
 24 gennaio
 4 ottobre
+3 giugno
 13 giugno
+6 marzo
+12 novembre
+26 luglio
+27 aprile
+25 giugno
+9 maggio
 
 1975
 1970
@@ -888,10 +902,27 @@ Entrata in vigore
 1991
 1976
 1975
+2006
 1974
+1975
+1969
+1971
+1992
+1991
+1979
 
-Classificazione internazionale dei prodotti e dei servizi –
-Acc. di Nizza rivedutto a Stoccolma
+13
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+15
+
+0.232.112.8
+
+Proprietà industriale
 
 Stati partecipanti
 
@@ -900,25 +931,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Paesi Bassi a
-Regno Unito a
-Repubblica Ceca a
-Russia a
-Serbia e Montenegro
-Slovenia a
-Spagna a
-Stati Uniti a
-Svezia a
+Stati Unitia
+Sveziaa
 Svizzera
-Ungheria a
+Ungheriaa
 
-4 dicembre
-26 febbraio
-1° gennaio
-8 aprile
-14 giugno
-12 giugno
-2 febbraio
 23 febbraio
 12 agosto
 26 gennaio
@@ -926,54 +943,25 @@ Ungheria a
 
 a
 
-0.232.112.8
+16
 
 Entrata in vigore
 
-1974
-1969
-1993 S
-1971 A
-2001 S
-1992 S
-1979
 1972 A
 1969
 1970
 1969
 
-6 marzo
-12 novembre
-29 dicembre
-26 luglio
-27 aprile
-25 giugno
-9 maggio
 25 maggio
 12 novembre
 4 maggio
 19 aprile
 
-1975
-1969
-1970
-1971
-1992
-1991
-1979
 1972
 1969
 1970
 1970
 
-Questo Stato ha, come la Svizzera, ratificato l’acc. di Nizza, riveduto a Ginevra nel 1977
-(RS 0.232.112.9) o vi ha aderito. Da allora il detto acc. sostituisce il presente acc. nei
+Questo Stato ha, come la Svizzera, ratificato l'Acc. di Nizza, riveduto a Ginevra nel 1977
+(RS 0.232.112.9) o vi ha aderito. Da allora il detto Acc. sostituisce il presente Acc. nei
 rapporti tra la Svizzera e questo Stato.
-
-15
-
-0.232.112.8
-
-16
-
-Proprietà industriale
