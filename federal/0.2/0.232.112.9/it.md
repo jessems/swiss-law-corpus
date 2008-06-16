@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977"
 lang: "it"
-version: "2005-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20051012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20051012-it-pdf-a.pdf"
+version: "2008-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20080617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20080617-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 16 settembre 19852
 Istrumenti di ratificazione depositati dalla Svizzera il 22 gennaio 1986
 Entrato in vigore per la Svizzera il 22 aprile 1986
 
-(Stato 8 novembre 2005)
+(Stato 17 giugno 2008)
 
 Art. 1
 
@@ -79,7 +79,8 @@ RS 0.232.112.8
 Proprietà industriale
 
 iii) i cambiamenti apportati successivamente in virtù dell’articolo 3 del presente
-Atto e che entrano in vigore conformemente all’articolo 4.1) del presente Atto.
+Atto e che entrano in vigore conformemente all’articolo 4.1) del presente
+Atto.
 4) La classificazione è in lingua francese e inglese; i due testi fanno ugualmente
 fede.
 5) a)
@@ -137,7 +138,7 @@ dei marchi di servizio.
 2
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 0.232.112.9
 
@@ -169,7 +170,8 @@ Comitato d’esperti.
 c)
 
 Il Direttore generale può e, su richiesta del Comitato d’esperti, deve invitare
-rappresentanti d’altre organizzazioni intergovernative e di organizzazioni internazionali non governative a prendere parte alle discussioni che le interessano.
+rappresentanti d’altre organizzazioni intergovernative e di organizzazioni
+internazionali non governative a prendere parte alle discussioni che le interessano.
 
 3) Il Comitato d’esperti:
 i)
@@ -263,7 +265,7 @@ dell’Unione particolare e l’applicazione del presente Accordo;
 4
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 0.232.112.9
 
@@ -305,7 +307,8 @@ un terzo dei Paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
 risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
 divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
 l’Ufficio internazionale comunica dette risoluzioni ai Paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
 astensione. Se, allo scadere del termine, il numero dei Paesi che hanno
 espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 Paesi mancanti per il conseguimento del quorum durante la sessione, le dette
@@ -396,7 +399,7 @@ di voto, alle discussioni di dette conferenze.
 6
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 Art. 7
 1) a)
@@ -427,7 +430,8 @@ i contributi dei Paesi dell’Unione particolare;
 
 ii)
 
-le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in relazione all’Unione particolare;
+le tasse e le somme riscosse per servizi resi dall’Ufficio internazionale in
+relazione all’Unione particolare;
 
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale concernenti l’Unione particolare e i diritti inerenti a queste pubblicazioni;
 iv) i doni, i lasciti e le sovvenzioni;
@@ -456,11 +460,10 @@ I contributi sono esigibili il 1° gennaio di ogni anno.
 d)
 
 Un Paese in ritardo nel pagamento dei contributi non può esercitare il suo
-diritto di voto in nessuno degli organi dell’Unione particolare se
-l’ammontare del suo arretrato risulta uguale o superiore a quello dei contributi da esso dovuti per i due anni completi trascorsi. Tuttavia, un tale Paese
-può essere autorizzato a conservare l’esercizio del suo diritto di voto in seno
-a detto organo finché quest’ultimo ritiene il ritardo attribuibile a circostanze
-eccezionali e inevitabili.
+diritto di voto in nessuno degli organi dell’Unione particolare se l’ammontare del suo arretrato risulta uguale o superiore a quello dei contributi da esso
+dovuti per i due anni completi trascorsi. Tuttavia, un tale Paese può essere
+autorizzato a conservare l’esercizio del suo diritto di voto in seno a detto
+organo finché quest’ultimo ritiene il ritardo attribuibile a circostanze eccezionali e inevitabili.
 
 e)
 
@@ -530,7 +533,7 @@ una modificazione che aumenti gli obblighi finanziari dei Paesi dell’Unione pa
 8
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 Art. 9
 
@@ -657,7 +660,7 @@ RS 0.232.04
 RS 0.230
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 0.232.112.9
 
@@ -694,7 +697,7 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
-Campo d'applicazione il 12 ottobre 2005
+Campo d'applicazione il 17 giugno 200811
 Stati partecipanti
 
 Ratifica
@@ -705,6 +708,7 @@ successione (S)
 Entrata in vigore
 
 Albania
+Argentina
 Armenia
 Australia
 Austria
@@ -716,6 +720,7 @@ Belgio
 Benin
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cina
 Macao
 Corea (Nord)
@@ -732,6 +737,7 @@ Dipartimenti e territori d'oltre
 mare
 Georgia
 Germania
+Giamaica
 Giappone
 Grecia
 Guinea
@@ -740,14 +746,11 @@ Islanda
 Italia
 Kazakstan
 Kirghizistan
-Lettonia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
 
 19 giugno
 2003 A
+24 ottobre
+2007 A
 6 dicembre 2004 A
 4 gennaio
 1978
@@ -766,6 +769,7 @@ Macedonia
 2 giugno
 1993 S
 27 novembre 2000 A
+18 dicembre 1992 S
 5 maggio
 1994 A
 1° novembre 1999
@@ -790,6 +794,7 @@ Macedonia
 1980
 
 19 settembre
+24 gennaio
 6 marzo
 6 febbraio
 21 agosto
@@ -801,6 +806,7 @@ Macedonia
 6 febbraio
 6 marzo
 27 febbraio
+1° gennaio
 9 agosto
 20 dicembre
 6 giugno
@@ -815,6 +821,7 @@ Macedonia
 22 aprile
 
 2003
+2008
 2005
 1979
 1982
@@ -826,6 +833,7 @@ Macedonia
 1979
 1992
 2001
+1993
 1994
 1999
 1997
@@ -842,6 +850,7 @@ Macedonia
 18 gennaio
 29 novembre
 28 settembre
+7 novembre
 17 novembre
 7 agosto
 5 agosto
@@ -850,15 +859,11 @@ Macedonia
 18 novembre
 24 gennaio
 10 settembre
-29 settembre
-14 novembre
-22 novembre
-16 settembre
-23 luglio
 
 22 aprile
 28 febbraio
 12 gennaio
+7 febbraio
 20 febbraio
 7 novembre
 5 novembre
@@ -867,15 +872,11 @@ Macedonia
 19 febbraio
 24 aprile
 10 dicembre
-1° gennaio
-14 febbraio
-22 febbraio
-21 dicembre
-8 settembre
 
 1980
 2003
 1982
+2006
 1990
 1998
 1996
@@ -884,17 +885,15 @@ Macedonia
 1983
 2002
 1998
-1995
-1987
-1997
-1983
-1991
+
+11
 
 12
 
 1980
 2002 A
 1981
+2005 A
 1989 A
 1998 A
 1996 A
@@ -903,16 +902,14 @@ Macedonia
 1982
 2002 A
 1998 A
-1994 A
-1986 A
-1996 A
-1983
-1993
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.232.112.9
 
 Classificazione internazionale dei prodotti e
-dei servizi - Acc. di Nizza riveduto a Ginevra
+dei servizi. Acc. di Nizza riveduto a Ginevra
 
 Stati partecipanti
 
@@ -921,7 +918,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
 Malawi
+Malaysia
 Messico
 Moldova
 Monaco
@@ -933,12 +936,12 @@ Aruba
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
 Saint Kitts e Nevis
 Saint Lucia
 Singapore
+Siria
 Slovacchia
 Slovenia
 Spagna
@@ -950,12 +953,19 @@ Tagikistan
 Tanzania
 Trinidad e Tobago
 Turchia
+Turkmenistan
 Ucraina
 Ungheria
 Uruguay
 Uzbekistan
 
+29 settembre
+14 novembre
+22 novembre
+16 settembre
+23 luglio
 24 luglio
+28 giugno
 21 dicembre
 1° settembre
 5 febbraio
@@ -967,12 +977,12 @@ Uzbekistan
 4 dicembre
 30 aprile
 30 marzo
-18 dicembre
 31 marzo
 23 settembre
 27 luglio
 18 dicembre
 18 dicembre
+28 dicembre
 30 dicembre
 12 giugno
 2 febbraio
@@ -984,6 +994,7 @@ Uzbekistan
 14 giugno
 20 dicembre
 1° ottobre
+7 marzo
 29 settembre
 19 maggio
 19 ottobre
@@ -991,7 +1002,13 @@ Uzbekistan
 
 Entrata in vigore
 
+1994 A
+1986 A
+1996 A
+1983
+1993
 1995 A
+2007 A
 2000 A
 1997 A
 1981
@@ -1003,12 +1020,12 @@ Entrata in vigore
 1996 A
 1982
 1979
-1992 S
 1998 A
 1987
 2005 A
 2000 A
 1998 A
+2004 A
 1992 S
 1992 S
 1979
@@ -1020,12 +1037,19 @@ Entrata in vigore
 1999 A
 1995 A
 1995 A
+2006 A
 2000 A
 1982
 1999 A
 2001 A
 
+1° gennaio
+14 febbraio
+22 febbraio
+21 dicembre
+8 settembre
 24 ottobre
+28 settembre
 21 marzo
 1° dicembre
 9 maggio
@@ -1037,12 +1061,12 @@ Entrata in vigore
 4 marzo
 30 luglio
 3 luglio
-1° gennaio
 30 giugno
 30 dicembre
 27 ottobre
 18 marzo
 18 marzo
+28 marzo
 1° gennaio
 25 giugno
 9 maggio
@@ -1054,12 +1078,19 @@ Entrata in vigore
 14 settembre
 20 marzo
 1° gennaio
+7 giugno
 29 dicembre
 21 agosto
 19 gennaio
 12 gennaio
 
 1995
+1987
+1997
+1983
+1991
+1995
+2007
 2001
 1997
 1981
@@ -1071,12 +1102,12 @@ Entrata in vigore
 1997
 1982
 1979
-1993
 1998
 1987
 2005
 2001
 1999
+2005
 1993
 1991
 1979
@@ -1088,6 +1119,7 @@ Entrata in vigore
 1999
 1996
 1996
+2006
 2000
 1982
 2000
