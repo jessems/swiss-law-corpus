@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20070910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20070910-de-pdf-a.pdf"
+version: "2008-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 10. September 2007)
+(Stand am 17. Juni 2008)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -288,7 +288,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 10. September 20078
+Geltungsbereich am 17. Juni 20088
 Vertragsstaaten
 
 Ratifikation
@@ -299,6 +299,7 @@ Inkrafttreten
 Afghanistan*
 Ägypten*
 Andorra*
+Angola*
 Argentinien*
 Armenien*
 Aserbaidschan*
@@ -316,6 +317,9 @@ Brasilien*
 Bulgarien*
 Burkina Faso*
 Chile*
+China*
+Hongkong
+Macau
 Costa Rica*
 Dänemark*
 Färöer
@@ -332,16 +336,14 @@ Guatemala*
 Heiliger Stuhl*
 Honduras*
 Indien*
-Irland*
-Island*
-Israel*
-Italien*
 
 24. September 2003 B
 6. Februar
 2007 B
 30. April
 2001
+11. Oktober
+2007 B
 10. September 2002
 30. September 2005
 3. Juli
@@ -369,6 +371,12 @@ Italien*
 2007
 31. Juli
 2003
+20. Februar
+2008
+20. Februar
+2008
+20. Februar
+2008
 24. Januar
 2003
 27. August
@@ -398,13 +406,6 @@ Italien*
 14. August
 2002 B
 30. November 2005
-18. November 2002
-1. Oktober
-2001
-18. Juli
-2005
-9. Mai
-2002
 
 24. Oktober
 2003
@@ -412,6 +413,7 @@ Italien*
 2007
 12. Februar
 2002
+11. November 2007
 10. Oktober
 2002
 30. Oktober
@@ -444,6 +446,12 @@ Italien*
 2007
 31. August
 2003
+20. März
+2008
+20. März
+2008
+20. März
+2008
 24. Februar
 2003
 27. September 2002
@@ -470,20 +478,13 @@ Italien*
 2002
 14. September 2002
 30. Dezember 2005
-18. Dezember 2002
-12. Februar
-2002
-18. August
-2005
-9. Juni
-2002
 
 8
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.107.1
 
@@ -497,6 +498,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Irland*
+Island*
+Israel*
+Italien*
 Jamaika*
 Japan*
 Jemen*
@@ -535,13 +540,14 @@ Montenegro*
 Mosambik*
 Namibia*
 Nepal*
-Neuseeland* b
-Nicaragua*
-Norwegen* **
-Oman*
-Österreich*
-Panama*
 
+18. November 2002
+1. Oktober
+2001
+18. Juli
+2005
+9. Mai
+2002
 9. Mai
 2002
 2. August
@@ -610,16 +616,14 @@ Panama*
 2002
 3. Januar
 2007
-12. November 2001
-17. März
-2005 B
-23. September 2003
-17. September 2004 B
-1. Februar
-2002
-8. August
-2001
 
+18. Dezember 2002
+12. Februar
+2002
+18. August
+2005
+9. Juni
+2002
 9. Juni
 2002
 2. September 2004
@@ -689,18 +693,7 @@ Panama*
 2002
 3. Februar
 2007
-12. Februar
-2002
-17. April
-2005
-23. Oktober
-2003
-17. Oktober
-2004
-12. Februar
-2002
-12. Februar
-2002
+
 9
 
 0.107.1
@@ -714,6 +707,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Neuseeland* b
+Nicaragua*
+Norwegen* **
+Oman*
+Österreich*
+Panama*
 Paraguay*
 Peru*
 Philippinen*
@@ -745,11 +744,19 @@ Turkmenistan*
 Uganda*
 Ukraine*
 Uruguay*
+Vanuatu*
 Venezuela*
 Vereinigte Staaten*
-Vereinigtes Königreich* **
-Vietnam*
 
+12. November 2001
+17. März
+2005 B
+23. September 2003
+17. September 2004 B
+1. Februar
+2002
+8. August
+2001
 27. September 2002
 8. Mai
 2002
@@ -804,12 +811,22 @@ Vietnam*
 11. Juli
 2005
 9. September 2003
+26. September 2007
 23. September 2003
 23. Dezember 2002
-24. Juni
-2003
-20. Dezember 2001
 
+12. Februar
+2002
+17. April
+2005
+23. Oktober
+2003
+17. Oktober
+2004
+12. Februar
+2002
+12. Februar
+2002
 27. Oktober
 2002
 8. Juni
@@ -864,14 +881,36 @@ Vietnam*
 2005
 9. Oktober
 2003
+26. Oktober
+2007
 23. Oktober
 2003
 23. Januar
 2003
-24. Juli
+
+10
+
+0.107.1
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich* **
+Vietnam*
+
+24. Juni
 2003
+20. Dezember 2001
+
+24. Juli
 12. Februar
-2002
 
 *
 **
@@ -880,23 +919,20 @@ a
 
 b
 
-10
+2003
+2002
 
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
-eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
 Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
-
-Beteiligung von Kindern an bewaffneten Konflikten.
-Fakultativprot. zum Übereink. über die Rechte des Kindes
-
-0.107.1
 
 Vorbehalte und Erklärungen
 Schweiz9

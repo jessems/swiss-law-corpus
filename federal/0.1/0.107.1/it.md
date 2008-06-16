@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20070910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20070910-it-pdf-a.pdf"
+version: "2008-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 10 settembre 2007)
+(Stato 17 giugno 2008)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -106,7 +106,7 @@ hanno convenuto quanto segue:
 RS 0.822.728.2
 RS 0.120
 
-Partecipazione di fanciulli a conflitti armati –
+Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
 0.107.1
@@ -197,7 +197,7 @@ fondo volontario istituito conformemente alle regole definite dall’Assemblea g
 
 4
 
-Partecipazione di fanciulli a conflitti armati –
+Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
 0.107.1
@@ -272,10 +272,10 @@ gli Stati che hanno firmato la Convenzione.
 
 0.107.1
 
-Partecipazione di fanciulli a conflitti armati –
+Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
-Campo d’applicazione il 10 settembre 20077
+Campo d’applicazione il 17 giugno 20087
 Stati partecipanti
 
 Ratifica
@@ -283,6 +283,7 @@ Adesione (A)
 
 Afghanistan*
 Andorra*
+Angola*
 Argentina*
 Armenia*
 Australia*
@@ -306,19 +307,19 @@ Capo Verde*
 Ceca, Repubblica*
 Ciad*
 Cile*
+Cina*
+Hong Kong
+Macao
 Colombia*
 Congo (Kinshasa)*
 Corea (Sud)*
 Costa Rica*
 Croazia*
 Cuba*
-Danimarca*
-Groenlandia
-Isole Faeröer
-Dominica*
 
 24 settembre
 30 aprile
+11 ottobre
 10 settembre
 30 settembre
 26 settembre
@@ -342,16 +343,15 @@ Dominica*
 30 novembre
 28 agosto
 31 luglio
+20 febbraio
+20 febbraio
+20 febbraio
 25 maggio
 11 novembre
 24 settembre
 24 gennaio
 13 maggio
 9 febbraio
-27 agosto
-23 ottobre
-23 ottobre
-20 settembre
 
 7
 
@@ -359,6 +359,7 @@ Entrata in vigore
 
 2003 A
 2001
+2007 A
 2002
 2005
 2006
@@ -382,19 +383,19 @@ Entrata in vigore
 2001
 2002
 2003
+2008
+2008
+2008
 2005
 2001
 2004
 2003
 2002
 2007
-2002
-2004
-2004
-2002 A
 
 24 ottobre
 12 febbraio
+11 novembre
 10 ottobre
 30 ottobre
 26 ottobre
@@ -418,19 +419,19 @@ Entrata in vigore
 12 febbraio
 28 settembre
 31 agosto
+20 marzo
+20 marzo
+20 marzo
 25 giugno
 12 febbraio
 24 ottobre
 24 febbraio
 13 giugno
 9 marzo
-27 settembre
-23 novembre
-23 novembre
-20 ottobre
 
 2003
 2002
+2007
 2002
 2005
 2006
@@ -454,19 +455,18 @@ Entrata in vigore
 2002
 2002
 2003
+2008
+2008
+2008
 2005
 2002
 2004
 2003
 2002
 2007
-2002
-2004
-2004
-2002
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -479,6 +479,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Danimarca*
+Groenlandia
+Isole Faeröer
+Dominica*
 Ecuador*
 Egitto*
 El Salvador*
@@ -516,11 +520,11 @@ Mali*
 Malta*
 Marocco*
 Messico*
-Moldova*
-Monaco*
-Mongolia*
-Montenegro*
 
+27 agosto
+23 ottobre
+23 ottobre
+20 settembre
 7 giugno
 6 febbraio
 18 aprile
@@ -558,15 +562,15 @@ Montenegro*
 9 maggio
 22 maggio
 15 marzo
-7 aprile
-13 novembre
-6 ottobre
-2 maggio
 
 8
 
 Entrata in vigore
 
+2002
+2004
+2004
+2002 A
 2004
 2007 A
 2002
@@ -604,11 +608,11 @@ Entrata in vigore
 2002
 2002
 2002
-2004
-2001
-2004
-2007 S
 
+27 settembre
+23 novembre
+23 novembre
+20 ottobre
 7 luglio
 6 marzo
 18 maggio
@@ -646,11 +650,11 @@ Entrata in vigore
 9 giugno
 22 giugno
 15 aprile
-7 maggio
-12 febbraio
-6 novembre
-3 giugno
 
+2002
+2004
+2004
+2002
 2004
 2007
 2002
@@ -688,14 +692,10 @@ Entrata in vigore
 2002
 2002
 2002
-2004
-2002
-2004
-2007
 
 0.107.1
 
-Partecipazione di fanciulli a conflitti armati –
+Partecipazione di fanciulli a conflitti armati.
 Prot. facoltativo alla Conv. sui diritti del fanciullo
 
 Stati partecipanti
@@ -703,6 +703,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova*
+Monaco*
+Mongolia*
+Montenegro*
 Mozambico*
 Namibia*
 Nepal*
@@ -739,11 +743,11 @@ Timor-Leste*
 Togo*
 Tunisia*
 Turchia*
-Turkmenistan*
-Ucraina*
-Uganda*
-Uruguay*
 
+7 aprile
+13 novembre
+6 ottobre
+2 maggio
 19 ottobre
 16 aprile
 3 gennaio
@@ -780,13 +784,13 @@ Uruguay*
 28 novembre
 2 gennaio
 4 maggio
-29 aprile
-11 luglio
-6 maggio
-9 settembre
 
 Entrata in vigore
 
+2004
+2001
+2004
+2007 S
 2004 A
 2002
 2007
@@ -823,11 +827,11 @@ Entrata in vigore
 2005
 2003
 2004
-2005 A
-2005
-2002 A
-2003
 
+7 maggio
+12 febbraio
+6 novembre
+3 giugno
 19 novembre
 16 maggio
 3 febbraio
@@ -864,11 +868,11 @@ Entrata in vigore
 28 dicembre
 2 febbraio
 4 giugno
-29 maggio
-11 agosto
-6 giugno
-9 ottobre
 
+2004
+2002
+2004
+2007
 2004
 2002
 2007
@@ -905,10 +909,6 @@ Entrata in vigore
 2005
 2003
 2004
-2005
-2005
-2002
-2003
 
 9
 
@@ -921,10 +921,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turkmenistan*
+Ucraina*
+Uganda*
+Uruguay*
+Vanuatu*
 Venezuela*
 Vietnam*
 Yemen*
 
+29 aprile
+11 luglio
+6 maggio
+9 settembre
+26 settembre
 23 settembre
 20 dicembre
 2 marzo
@@ -937,26 +947,40 @@ b
 
 Entrata in vigore
 
+2005 A
+2005
+2002 A
+2003
+2007
 2003
 2001
 2007 A
 
+29 maggio
+11 agosto
+6 giugno
+9 ottobre
+26 ottobre
 23 ottobre
 12 febbraio
 2 aprile
 
+2005
+2005
+2002
+2003
+2007
 2003
 2002
 2007
 
 Riserve e dichiarazioni.
 Obiezioni.
-Riserve e dichiarazioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il

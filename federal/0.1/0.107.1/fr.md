@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2007-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20070910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20070910-fr-pdf-a.pdf"
+version: "2008-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20080617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20080617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 10 septembre 2007)
+(Etat le 17 juin 2008)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -270,7 +270,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d’application le 10 septembre 20076
+Champ d’application le 17 juin 20086
 Etats parties
 
 Ratification
@@ -279,6 +279,7 @@ Adhésion (A)
 Afghanistan*
 Allemagne* **
 Andorre*
+Angola*
 Argentine*
 Arménie*
 Australie*
@@ -300,6 +301,9 @@ Cambodge*
 Canada*
 Cap-Vert*
 Chili*
+Chine*
+Hong Kong
+Macao
 Colombie*
 Congo (Kinshasa)*
 Corée (Sud)*
@@ -311,12 +315,11 @@ Groenland
 Iles Féroé
 Dominique*
 Egypte*
-El Salvador*
-Equateur*
 
 24 septembre
 13 décembre
 30 avril
+11 octobre
 10 septembre
 30 septembre
 26 septembre
@@ -338,6 +341,9 @@ Equateur*
 7 juillet
 10 mai
 31 juillet
+20 février
+20 février
+20 février
 25 mai
 11 novembre
 24 septembre
@@ -349,8 +355,6 @@ Equateur*
 23 octobre
 20 septembre
 6 février
-18 avril
-7 juin
 
 6
 
@@ -359,6 +363,7 @@ Entrée en vigueur
 2003 A
 2004
 2001
+2007 A
 2002
 2005
 2006
@@ -380,6 +385,9 @@ Entrée en vigueur
 2000
 2002 A
 2003
+2008
+2008
+2008
 2005
 2001
 2004
@@ -391,12 +399,11 @@ Entrée en vigueur
 2004
 2002 A
 2007 A
-2002
-2004
 
 24 octobre
 13 janvier
 12 février
+11 novembre
 10 octobre
 30 octobre
 26 octobre
@@ -418,6 +425,9 @@ Entrée en vigueur
 12 février
 10 juin
 31 août
+20 mars
+20 mars
+20 mars
 25 juin
 12 février
 24 octobre
@@ -429,12 +439,11 @@ Entrée en vigueur
 23 novembre
 20 octobre
 6 mars
-18 mai
-7 juillet
 
 2003
 2005
 2002
+2007
 2002
 2005
 2006
@@ -456,6 +465,9 @@ Entrée en vigueur
 2002
 2002
 2003
+2008
+2008
+2008
 2005
 2002
 2004
@@ -467,11 +479,9 @@ Entrée en vigueur
 2004
 2002
 2007
-2002
-2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
@@ -484,6 +494,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+El Salvador*
+Equateur*
 Erythrée*
 Espagne* **
 Etats-Unis*
@@ -527,6 +539,8 @@ Namibie*
 Népal*
 Nicaragua*
 
+18 avril
+7 juin
 16 février
 8 mars
 23 décembre
@@ -574,6 +588,8 @@ Nicaragua*
 
 Entrée en vigueur
 
+2002
+2004
 2005 A
 2002
 2002
@@ -617,6 +633,8 @@ Entrée en vigueur
 2007
 2005 A
 
+18 mai
+7 juillet
 16 mars
 8 avril
 23 janvier
@@ -660,6 +678,8 @@ Entrée en vigueur
 3 février
 17 avril
 
+2002
+2004
 2005
 2002
 2003
@@ -749,6 +769,7 @@ Turkménistan*
 Turquie*
 Ukraine*
 Uruguay*
+Vanuatu*
 Venezuela*
 
 23 septembre
@@ -788,6 +809,7 @@ Venezuela*
 4 mai
 11 juillet
 9 septembre
+26 septembre
 23 septembre
 
 Entrée en vigueur
@@ -829,6 +851,7 @@ Entrée en vigueur
 2004
 2005
 2003
+2007
 2003
 
 23 octobre
@@ -868,6 +891,7 @@ Entrée en vigueur
 4 juin
 11 août
 9 octobre
+26 octobre
 23 octobre
 
 2003
@@ -907,6 +931,7 @@ Entrée en vigueur
 2004
 2005
 2003
+2007
 2003
 
 9
