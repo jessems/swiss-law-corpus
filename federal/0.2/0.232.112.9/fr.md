@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2005-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20051012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20051012-fr-pdf-a.pdf"
+version: "2008-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20080617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20080617-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 16 septembre 19851
 Instrument de ratification déposé par la Suisse le 22 janvier 1986
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 8 novembre 2005)
+(Etat le 17 juin 2008)
 
 Art. 1
 
@@ -49,12 +49,12 @@ la classification qui a été publiée en 1971 par le Bureau international de la
 propriété intellectuelle (ci-après dénommé «Bureau international») visé dans
 la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle2, étant entendu, toutefois, que les notes explicatives de la liste des
 classes qui figurent dans cette publication seront considérées comme provisoires et comme étant des recommandations jusqu’à ce que des notes explicatives de la liste des classes soient établies par le Comité d’experts visé à
-l’article 3,
+l’art. 3,
 
 ii)
 
 les modifications et compléments qui sont entrés en vigueur, conformément
-à l’article 4. 1) de l’Arrangement de Nice du 15 juin 19573 et de l’Acte de
+à l’art. 4. 1) de l’Arrangement de Nice du 15 juin 19573 et de l’Acte de
 Stockholm du 14 juillet 19674 de cet Arrangement, avant l’entrée en vigueur
 du présent Acte;
 
@@ -74,29 +74,34 @@ RS 0.232.112.8
 
 Propriété industrielle
 
-iii) les changements apportés par la suite en vertu de l’article 3 du présent Acte
-et qui entrent en vigueur conformément à l’article 4.1) du présent Acte.
+iii) les changements apportés par la suite en vertu de l’art. 3 du présent Acte et
+qui entrent en vigueur conformément à l’art. 4.1) du présent Acte.
 4) La classification est en langue française et anglaise, les deux textes faisant également foi.
 5) a)
 
-La classification visée à l’alinéa 3) i), ainsi que les modifications et compléments visés à l’alinéa 3) ii) qui sont entrés en vigueur avant la date à laquelle le présent Acte est ouvert à la signature, sont contenus dans un exemplaire authentique, en langue française, déposé auprès du Directeur général
-de l’Organisation Mondiale de la Propriété Intellectuelle (ci-après dénommés respectivement «Directeur général» et «Organisation»). Les modifications et compléments visés à l’alinéa 3) ii) qui entrent en vigueur après la
-date à laquelle le présent Acte est ouvert à la signature sont également déposés en un exemplaire authentique, en langue française, auprès du Directeur
-général.
+La classification visée à l’al. 3) i), ainsi que les modifications et compléments visés à l’al. 3) ii) qui sont entrés en vigueur avant la date à laquelle
+le présent Acte est ouvert à la signature, sont contenus dans un exemplaire
+authentique, en langue française, déposé auprès du Directeur général de
+l’Organisation Mondiale de la Propriété Intellectuelle (ci-après dénommés
+respectivement «Directeur général» et «Organisation»). Les modifications et
+compléments visés à l’al. 3) ii) qui entrent en vigueur après la date à laquelle
+le présent Acte est ouvert à la signature sont également déposés en un exemplaire authentique, en langue française, auprès du Directeur général.
 
 b)
 
-La version anglaise des textes visés au sous-alinéa a) est établie par le Comité d’experts visé à l’article 3 à bref délai après l’entrée en vigueur du présent Acte. Son exemplaire authentique est déposé auprès du Directeur général.
+La version anglaise des textes visés au sous-alinéa a) est établie par le Comité d’experts visé à l’art. 3 à bref délai après l’entrée en vigueur du présent
+Acte. Son exemplaire authentique est déposé auprès du Directeur général.
 
 c)
 
-Les changements visés à l’alinéa 3) iii) sont déposés en un exemplaire authentique, en langues française et anglaise, auprès du Directeur général.
+Les changements visés à l’al. 3) iii) sont déposés en un exemplaire authentique, en langues française et anglaise, auprès du Directeur général.
 
 6) Le Directeur général établit, après consultation des gouvernements intéressés,
-soit sur la base d’une traduction proposée par ces gouvernements, soit en ayant recours à tout autre moyen qui n’aurait aucune incidence financière sur le budget de
+soit sur la base d’une traduction proposée par ces gouvernements, soit en ayant
+recours à tout autre moyen qui n’aurait aucune incidence financière sur le budget de
 l’Union particulière ou pour l’Organisation, des textes officiels de la classification
 dans les langues allemande, arabe, espagnole, italienne, portugaise, russe et dans les
-autres langues que pourra désigner l’Assemblée visée à l’article 5.
+autres langues que pourra désigner l’Assemblée visée à l’art. 5.
 7) La liste alphabétique mentionne, en regard de chaque indication de produit ou de
 service, un numéro d’ordre propre à la langue dans laquelle elle est établie, avec:
 i)
@@ -107,8 +112,9 @@ langue française, et vice versa;
 
 ii)
 
-s’il s’agit d’une liste alphabétique établie conformément à l’alinéa 6), le numéro d’ordre que la même indication porte dans la liste alphabétique établie
-en langue française ou dans la liste alphabétique établie en langue anglaise.
+s’il s’agit d’une liste alphabétique établie conformément à l’al. 6), le numéro
+d’ordre que la même indication porte dans la liste alphabétique établie en
+langue française ou dans la liste alphabétique établie en langue anglaise.
 
 Art. 2
 
@@ -119,6 +125,7 @@ classification est celle qui lui est attribuée par chaque pays de l’Union par
 Notamment, la classification ne lie les pays de l’Union particulière ni quant à
 l’appréciation de l’étendue de la protection de la marque, ni quant à la reconnaissance des marques de service.
 2) Chacun des pays de l’Union particulière se réserve la faculté d’appliquer la classification à titre de système principal ou de système auxiliaire.
+
 2
 
 Classification internationale des produits et des services –
@@ -163,17 +170,18 @@ décide des changements à apporter à la classification;
 
 ii)
 
-adresse aux pays de l’Union particulière des recommandations tendant à faciliter l’utilisation de la classification et à en promouvoir l’application uniforme,
+adresse aux pays de l’Union particulière des recommandations tendant à
+faciliter l’utilisation de la classification et à en promouvoir l’application uniforme,
 
 iii) prend toutes autres mesures qui, sans avoir d’incidences financières sur le
 budget de l’Union particulière ou pour l’Organisation, sont de nature à faciliter l’application de la classification par les pays en développement;
 iv) est habilité à instituer des sous-comités et des groupes de travail.
-4) Le Comité d’experts adopte son règlement intérieur. Ce dernier donne aux organisations intergouvernementales mentionnées à l’alinéa 2) b) qui peuvent apporter
-une contribution substantielle au développement de la classification la possibilité de
+4) Le Comité d’experts adopte son règlement intérieur. Ce dernier donne aux organisations intergouvernementales mentionnées à l’al. 2) b) qui peuvent apporter une
+contribution substantielle au développement de la classification la possibilité de
 prendre part aux réunions des sous-comités et groupes de travail du Comité
 d’experts.
-
-5
+5) Les propositions de changements à apporter à la classification peuvent être faites
+par l’administration compétente de tout pays de l’Union particulière, le Bureau in5
 
 RS 0.232.01/.04
 
@@ -183,13 +191,11 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-5) Les propositions de changements à apporter à la classification peuvent être faites
-par l’administration compétente de tout pays de l’Union particulière, le Bureau international, les organisations intergouvernementales représentées au Comité
-d’experts en vertu de l’alinéa 2) b) et tout pays ou organisation spécialement invité
-par le Comité d’experts à formuler de telles propositions. Les propositions sont
-communiquées au Bureau international, qui les soumet aux membres du Comité
-d’experts et aux observateurs au plus tard deux mois avant la session du Comité
-d’experts au cours de laquelle elles seront examinées.
+ternational, les organisations intergouvernementales représentées au Comité
+d’experts en vertu de l’al. 2) b) et tout pays ou organisation spécialement invité par
+le Comité d’experts à formuler de telles propositions. Les propositions sont communiquées au Bureau international, qui les soumet aux membres du Comité d’experts et
+aux observateurs au plus tard deux mois avant la session du Comité d’experts au
+cours de laquelle elles seront examinées.
 6) Chaque pays de l’Union particulière dispose d’une voix.
 7) a)
 
@@ -205,8 +211,8 @@ toute nouvelle classe.
 
 c)
 
-Le règlement intérieur visé à l’alinéa 4) prévoit que, sauf cas spéciaux, les
-modifications de la classification sont adoptées à la fin de périodes déterminées; le Comité d’experts fixe la longueur de chaque période.
+Le règlement intérieur visé à l’al. 4) prévoit que, sauf cas spéciaux, les modifications de la classification sont adoptées à la fin de périodes déterminées;
+le Comité d’experts fixe la longueur de chaque période.
 
 8) L’abstention n’est pas considérée comme un vote.
 Art. 4
@@ -214,10 +220,12 @@ Art. 4
 Notification, entrée en vigueur et publication des changements
 
 1) Les changements décidés par le Comité d’experts, de même que les recommandations du Comité d’experts, sont notifiés aux administrations compétentes des pays
-de l’Union particulière par le Bureau international. Les modifications entrent en vigueur six mois après la date de l’envoi de la notification. Tout autre changement entre en vigueur à la date que fixe le Comité d’experts au moment où le changement
+de l’Union particulière par le Bureau international. Les modifications entrent en
+vigueur six mois après la date de l’envoi de la notification. Tout autre changement
+entre en vigueur à la date que fixe le Comité d’experts au moment où le changement
 est adopté.
 2) Le Bureau international incorpore dans la classification les changements entrés
-en vigueur. Ces changements font l’objet d’avis publiés dans les périodiques désignés par l’Assemblée visée à l’article 5.
+en vigueur. Ces changements font l’objet d’avis publiés dans les périodiques désignés par l’Assemblée visée à l’art. 5.
 Art. 5
 
 Assemblée de l’Union particulière
@@ -237,18 +245,21 @@ c)
 Les dépenses de chaque délégation sont supportées par le Gouvernement qui
 l’a désignée.
 
+2) a)
+
+Sous réserve des dispositions des art. 3 et 4, l’Assemblée:
+i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement,
+
 4
 
 Classification internationale des produits et des services –
 Arrangement de Nice revisé à Genève
 
-2) a)
-
 0.232.112.9
 
-Sous réserve des dispositions des articles 3 et 4, l’Assemblée:
-i) traite de toutes les questions concernant le maintien et le développement de l’Union particulière et l’application du présent Arrangement,
-ii) donne au Bureau international des directives concernant la préparation
+ii)
+
+donne au Bureau international des directives concernant la préparation
 des conférences de revision, compte étant dûment tenu des observations
 des pays de l’Union particulière qui n’ont pas ratifié le présent Acte ou
 n’y ont pas adhéré;
@@ -259,23 +270,25 @@ questions de la compétence de l’Union particulière;
 iv) arrête le programme, adopte le budget biennal6 de l’Union particulière
 et approuve ses comptes de clôture;
 v) adopte le règlement financier de l’Union particulière;
-vi) crée, outre le Comité d’experts mentionné à l’article 3, les autres comités d’experts et les groupes de travail qu’elle juge utiles à la réalisation
-des objectifs de l’Union particulière;
+vi) crée, outre le Comité d’experts mentionné à l’art. 3, les autres comités
+d’experts et les groupes de travail qu’elle juge utiles à la réalisation des
+objectifs de l’Union particulière;
 vii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
 gouvernementales, qui peuvent être admis à ses réunions en qualité
 d’observateurs;
-viii) adopte les modifications des articles 5 à 8,
+viii) adopte les modifications des art. 5 à 8,
 ix) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union particulière;
 x) s’acquitte de toutes autres tâches qu’implique le présent Arrangement.
+b)
 
-b) Sur les questions qui intéressent également d’autres Unions administrées par
-l’Organisation, l’Assemblée statue connaissance prise de l’avis du Comité de
-coordination de l’Organisation.
 3) a)
 
 6
 
+Sur les questions qui intéressent également d’autres Unions administrées par
+l’Organisation, l’Assemblée statue connaissance prise de l’avis du Comité de
+coordination de l’Organisation.
 Chaque pays membre de l’Assemblée dispose d’une voix.
 
 b)
@@ -291,20 +304,20 @@ toutefois, les décisions de l’Assemblée, à l’exception de celles qui conc
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
+pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste
+acquise.
 
 Modification du 2 oct. 1979.
 
 5
 
 0.232.112.9
+d)
 
 Propriété industrielle
 
-pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
-d)
-
-Sous réserve des dispositions de l’article 8.2), les décisions de l’Assemblée
-sont prises à la majorité des deux tiers des votes exprimés.
+Sous réserve des dispositions de l’art. 8.2), les décisions de l’Assemblée sont
+prises à la majorité des deux tiers des votes exprimés.
 
 e)
 
@@ -364,12 +377,19 @@ lui est d’office secrétaire de ces organes.
 3) a)
 
 Le Bureau international, selon les directives de l’Assemblée, prépare les
-conférences de revision des dispositions de l’Arrangement autres que les articles 5 à 8.
+conférences de revision des dispositions de l’Arrangement autres que les
+art. 5 à 8.
 
 b)
 
 Le Bureau international peut consulter des organisations intergouvernementales et internationales non gouvernementales sur la préparation des conférences de revision.
 
+c)
+
+Le Directeur général et les personnes désignées par lui prennent part, sans
+droit de vote, aux délibérations dans ces conférences.
+
+4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
 7
 
 6
@@ -379,16 +399,10 @@ Modification du 2 oct. 1979.
 Classification internationale des produits et des services –
 Arrangement de Nice revisé à Genève
 
-c)
-
-0.232.112.9
-
-Le Directeur général et les personnes désignées par lui prennent part, sans
-droit de vote, aux délibérations dans ces conférences.
-
-4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
 Art. 7
 1) a)
+
+0.232.112.9
 
 Finances
 L’Union particulière a un budget.
@@ -426,7 +440,7 @@ les loyers, intérêts et autres revenus divers.
 
 4) a)
 
-Pour déterminer sa part contributive au sens de l’alinéa 3) i), chaque pays de
+Pour déterminer sa part contributive au sens de l’al. 3) i), chaque pays de
 l’Union particulière appartient à la classe dans laquelle il est rangé pour ce
 qui concerne l’Union de Paris pour la protection de la propriété industrielle,
 et paie ses contributions annuelles sur la base du nombre d’unités déterminé
@@ -449,19 +463,21 @@ d)
 Un pays en retard dans le paiement de ses contributions ne peut exercer son
 droit de vote dans aucun des organes de l’Union particulière si le montant de
 son arriéré est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées.
+Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
+de vote au sein dudit organe aussi longtemps que ce dernier estime que le
+retard résulte de circonstances exceptionnelles et inévitables.
+
 7
 
 0.232.112.9
+e)
 
 Propriété industrielle
 
-Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit
-de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
-e)
-
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
-5) Le montant des taxes et sommes dues pour des services rendus par le Bureau international au titre de l’Union particulière est fixé par le Directeur général, qui fait
+5) Le montant des taxes et sommes dues pour des services rendus par le Bureau
+international au titre de l’Union particulière est fixé par le Directeur général, qui fait
 rapport à l’Assemblée.
 6) a)
 
@@ -484,7 +500,8 @@ de l’Organisation.
 7) a)
 
 L’Accord de siège conclu avec le pays sur le territoire duquel l’Organisation
-a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+a son siège prévoit que, si le fonds de roulement est insuffisant, ce pays
+accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
 entre le pays en cause et l’Organisation.
 
 b)
@@ -496,18 +513,21 @@ laquelle elle a été notifiée.
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union particulière ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 Art. 8
 
-Modification des articles 5 à 8
+Modification des art. 5 à 8
 
-1) Des positions de modification des articles 5, 6, 7 et du présent article peuvent être
+1) Des positions de modification des art. 5, 6, 7 et du présent article peuvent être
 présentées par tout pays membre de l’Assemblée ou par le Directeur général. Ces
 propositions sont communiquées par ce dernier aux pays membres de l’Assemblée
 six mois au moins avant d’être soumises à l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
 de l’article 5 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuée
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
+quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
+été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
+sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 8
 
 Classification internationale des produits et des services –
@@ -515,9 +535,6 @@ Arrangement de Nice revisé à Genève
 
 0.232.112.9
 
-quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
-été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
-sont membres de l’Assemblée au moment où la modification entre en vigueur ou qui
 en deviennent membres à une date ultérieure; toutefois, toute modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux
 d’entre eux qui ont notifié leur acceptation de ladite modification.
 Art. 9
@@ -559,6 +576,7 @@ Art. 10
 Durée
 
 Le présent Arrangement a la même durée que la Convention de Paris pour la protection de la propriété industrielle9.
+
 8
 9
 
@@ -577,8 +595,8 @@ Revision
 1) Le présent Arrangement peut être revisé périodiquement par des conférences des
 pays de l’Union particulière.
 2) La convocation des conférences de revision est décidée par l’Assemblée.
-3) Les articles 5 à 8 peuvent être modifiés soit par une conférence de revision, soit
-conformément à l’article 8.
+3) Les art. 5 à 8 peuvent être modifiés soit par une conférence de revision, soit
+conformément à l’art. 8.
 Art. 12
 
 Dénonciation
@@ -595,10 +613,10 @@ un pays avant l’expiration d’un délai de cinq ans à compter de la date à 
 devenu pays de l’Union particulière.
 Art. 13
 
-Renvoi à l’article 24 de la Convention de Paris
+Renvoi à l’art. 24 de la Convention de Paris
 
-Les dispositions de l’article 24 de l’Acte de Stockholm de 196710 de la Convention
-de Paris pour la protection de la propriété industrielle s’appliquent au présent Arrangement; toutefois, si ces dispositions sont amendées à l’avenir, le dernier amendement en date s’applique au présent Arrangement à l’égard des pays de l’Union particulière qui sont liés par cet amendement.
+Les dispositions de l’art. 24 de l’Acte de Stockholm de 196710 de la Convention de
+Paris pour la protection de la propriété industrielle s’appliquent au présent Arrangement; toutefois, si ces dispositions sont amendées à l’avenir, le dernier amendement en date s’applique au présent Arrangement à l’égard des pays de l’Union particulière qui sont liés par cet amendement.
 Art. 14
 
 Signature; langues; fonctions de dépositaire; notifications
@@ -653,19 +671,19 @@ et, sur demande, au gouvernement de tout autre pays.
 Convention de Paris pour la protection de la propriété industrielle12:
 i)
 
-les signatures apposées selon l’alinéa 1);
+les signatures apposées selon l’al. 1);
 
 ii)
 
-le dépôt d’instruments de ratification ou d’adhésion selon l’article 9.3);
+le dépôt d’instruments de ratification ou d’adhésion selon l’art. 9.3);
 
-iii) la date d’entrée en vigueur du présent Acte selon l’article 9.4)a);
-iv) les acceptations des modifications du présent Acte selon l’article 8.3);
+iii) la date d’entrée en vigueur du présent Acte selon l’art. 9.4)a);
+iv) les acceptations des modifications du présent Acte selon l’art. 8.3);
 v)
 
 les dates auxquelles ces modifications entrent en vigueur,
 
-vi) les dénonciations reçues selon l’article 12.
+vi) les dénonciations reçues selon l’art. 12.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Acte.
 Fait à Genève, le 13 mai 1977.
 (Suivent les signatures)
@@ -680,7 +698,7 @@ RS 0.232.01/.04
 
 Propriété industrielle
 
-Champ d’application le 12 octobre 2005
+Champ d'application le 17 juin 200813
 Etats parties
 
 Ratification
@@ -688,8 +706,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Albanie
 Allemagne
+Argentine
 Arménie
 Australie
 Autriche
@@ -715,8 +736,7 @@ Estonie
 Etats-Unis
 Finlande
 France
-Départements et territoires
-d’outre-mer
+Départements et territoires d'outre-mer
 Géorgie
 Grèce
 Guinée
@@ -724,70 +744,60 @@ Hongrie
 Irlande
 Islande
 Italie
-Japon
-Kazakhstan
-Kirghizistan
-Lettonie
-Liechtenstein
+Jamaïque
 
 19 juin
-28 septembre
-6 décembre
+2003 A
+28 septembre 1981
+24 octobre
+2007 A
+6 décembre 2004 A
 4 janvier
+1978
 19 mai
-14 juillet
-15 septembre
-12 décembre
-12 mars
-9 août
-3 avril
-2 juin
-27 novembre
-5 mai
-1er novembre
-6 mars
-8 octobre
-28 juillet
-26 septembre
-3 mars
-8 juin
-18 mars
-2 février
-24 février
-29 novembre
-12 juillet
-18 janvier
-
-2003 A
-1981
-2004 A
-1978
 1982
+14 juillet
 2003 A
-2005 A
-1984 A
+15 septembre 2005 A
+12 décembre 1984 A
+12 mars
 1998 A
+9 août
 1984
+3 avril
 1978 A
+2 juin
 1993 S
-2000 A
+27 novembre 2000 A
+5 mai
 1994 A
-1999
+1er novembre 1999
+6 mars
 1997 A
+8 octobre
 1998 A
+28 juillet
 1992 S
-1995 A
+26 septembre 1995 A
+3 mars
 1981 A
+8 juin
 2000 A
+18 mars
 2005 A
+2 février
 1979
+24 février
 1996 A
-1983
+29 novembre 1983
+12 juillet
 1978
+18 janvier
 1980
 
 19 septembre
 12 janvier
+24 janvier
 6 mars
 6 février
 21 août
@@ -816,6 +826,7 @@ Liechtenstein
 
 2003
 1982
+2008
 2005
 1979
 1982
@@ -850,25 +861,7 @@ Liechtenstein
 31 octobre
 23 décembre
 18 novembre
-17 novembre
-24 janvier
-10 septembre
-29 septembre
-14 novembre
-
-1980
-2002 A
-1998 A
-1996 A
-1982
-1978
-1994 A
-1982
-1989 A
-2002 A
-1998 A
-1994 A
-1986 A
+7 novembre
 
 22 avril
 28 février
@@ -878,11 +871,7 @@ Liechtenstein
 6 février
 9 avril
 19 février
-20 février
-24 avril
-10 décembre
-1er janvier
-14 février
+7 février
 
 1980
 2003
@@ -892,18 +881,29 @@ Liechtenstein
 1979
 1995
 1983
-1990
-2002
-1998
-1995
-1987
+2006
+
+13
 
 12
 
-Entrée en vigueur
+1980
+2002 A
+1998 A
+1996 A
+1982
+1978
+1994 A
+1982
+2005 A
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Classification internationale des produits et des services –
 Arrangement de Nice revisé à Genève
+
+0.232.112.9
 
 Etats parties
 
@@ -912,9 +912,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Japon
+Kazakhstan
+Kirghizistan
+Lettonie
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Malaisie
 Malawi
 Mexique
 Moldova
@@ -931,159 +939,158 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Sainte-Lucie
 Saint-Kitts-et-Nevis
+Sainte-Lucie
 Singapour
 Slovaquie
 Slovénie
 Suède
 Suisse
 Suriname
+Syrie
 Tadjikistan
 Tanzanie
 Trinité-et-Tobago
+Turkménistan
 Turquie
 Ukraine
 Uruguay
 
-22 novembre
-16 septembre
+17 novembre 1989 A
+24 janvier
+2002 A
+10 septembre 1998 A
+29 septembre 1994 A
+14 novembre 1986 A
+22 novembre 1996 A
+16 septembre 1983
 23 juillet
+1993
+28 juin
+2007 A
 24 juillet
-21 décembre
-1er septembre
+1995 A
+21 décembre 2000 A
+1er septembre 1997 A
 5 février
+1981
 16 mars
+2001 A
 18 octobre
+2001 A
 6 avril
+1981
 12 octobre
+2001 A
 11 mai
+1979
 2 février
-4 décembre
+1994
+4 décembre 1996 A
 30 avril
-18 décembre
+1982
+18 décembre 1992 S
 31 mars
+1998 A
 30 mars
-23 septembre
-18 décembre
+1979
+23 septembre 1987
 27 juillet
-18 décembre
-30 décembre
-12 juin
-6 novembre
-22 janvier
-24 juillet
-14 février
-14 juin
-20 décembre
-1er octobre
-29 septembre
-19 octobre
-
-0.232.112.9
-
-Entrée en vigueur
-
-1996 A
-1983
-1993
-1995 A
-2000 A
-1997 A
-1981
-2001 A
-2001 A
-1981
-2001 A
-1979
-1994
-1996 A
-1982
-1992 S
-1998 A
-1979
-1987
-2000 A
 2005 A
-1998 A
+18 décembre 2000 A
+18 décembre 1998 A
+30 décembre 1992 S
+12 juin
 1992 S
-1992 S
-1978
+6 novembre 1978
+22 janvier
 1986
+24 juillet
 1981 A
+28 décembre 2004 A
+14 février
 1994 S
+14 juin
 1999 A
-1995 A
-1995 A
-2000 A
+20 décembre 1995 A
+7 mars
+2006 A
+1er octobre 1995 A
+29 septembre 2000 A
+19 octobre
 1999 A
 
-22 février
-21 décembre
-8 septembre
-24 octobre
-21 mars
-1er décembre
-9 mai
-16 juin
-18 janvier
-7 juillet
-12 janvier
-15 août
-28 février
-4 mars
-30 juillet
+20 février
+1990
+24 avril
+2002
+10 décembre 1998
 1er janvier
-30 juin
-3 juillet
-30 décembre
-18 mars
-27 octobre
-18 mars
-1er janvier
-25 juin
-6 février
-22 avril
-16 décembre
-25 décembre
-14 septembre
-20 mars
-1er janvier
-29 décembre
-19 janvier
-
-1997
-1983
-1991
 1995
-2001
-1997
-1981
-2001
-2002
-1981
-2002
-1979
-1994
-1997
-1982
-1993
-1998
-1979
+14 février
 1987
+22 février
+1997
+21 décembre 1983
+8 septembre 1991
+28 septembre 2007
+24 octobre
+1995
+21 mars
 2001
-2005
-1999
-1993
-1991
-1979
-1986
+1er décembre 1997
+9 mai
 1981
-1991
+16 juin
+2001
+18 janvier
+2002
+7 juillet
+1981
+12 janvier
+2002
+15 août
+1979
+28 février
+1994
+4 mars
+1997
+30 juillet
+1982
+1er janvier
+1993
+30 juin
+1998
+3 juillet
+1979
+30 décembre 1987
+27 octobre
+2005
+18 mars
+2001
+18 mars
 1999
+1er janvier
+1993
+25 juin
+1991
+6 février
+1979
+22 avril
+1986
+16 décembre 1981
+28 mars
+2005
+25 décembre 1991
+14 septembre 1999
+20 mars
 1996
+7 juin
+2006
+1er janvier
 1996
-2000
+29 décembre 2000
+19 janvier
 2000
 
 13
