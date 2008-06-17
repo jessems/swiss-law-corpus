@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080318/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080318-de-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080618-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19752
 Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 18. März 2008)
+(Stand am 18. Dezember 2015)
 
 Gründung
 Art. 1
@@ -37,16 +37,14 @@ Zwecke
 Art. 3
 1. Hauptzweck der Organisation ist die Förderung und Entwicklung des Tourismus
 mit dem Ziel, zur wirtschaftlichen Entwicklung, zur internationalen Verständigung,
-zum Frieden, zum Wohlstand und zur allgemeinen Achtung und Wahrung der
-Menschenrechte und Grundfreiheiten für alle, ohne Unterschied der Rasse, des
-Geschlechts, der Sprache oder der Religion, beizutragen. Die Organisation trifft alle
+zum Frieden, zum Wohlstand und zur allgemeinen Achtung und Wahrung der Menschenrechte und Grundfreiheiten für alle, ohne Unterschied der Rasse, des Geschlechts, der Sprache oder der Religion, beizutragen. Die Organisation trifft alle
 Massnahmen, um dieses Ziel zu erreichen.
 2. Zu diesem Zweck wird sich die Organisation vor allem der Interessen der Entwicklungsländer auf dem Gebiet des Tourismus annehmen.
-
+3. Um ihre führende Rolle auf dem Gebiet des Tourismus zur Geltung zu bringen,
+begründet und unterhält die Organisation eine wirksame Zusammenarbeit mit den
 AS 1976 96; BBl 1975 II 150
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung aus dem französischen Originaltext.
 2
 AS 1976 94
 
@@ -54,10 +52,8 @@ AS 1976 94
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
-3. Um ihre führende Rolle auf dem Gebiet des Tourismus zur Geltung zu bringen,
-begründet und unterhält die Organisation eine wirksame Zusammenarbeit mit den
 zuständigen Organen der Vereinten Nationen und ihrer Sonderorganisationen. In
 diesem Zusammenhang strebt die Organisation ein Zusammenwirken mit dem
 Entwicklungsprogramm der Vereinten Nationen und eine Teilnahme daran als
@@ -91,24 +87,23 @@ Bewerbung von der Generalversammlung mit Zweidrittelmehrheit der anwesenden
 und abstimmenden Vollmitglieder genehmigt wird, wobei diese Mehrheit derjenigen
 der Vollmitglieder der Organisation entsprechen muss.
 Art. 6
-1. Die assoziierte Mitgliedschaft in der Organisation kann von allen Hoheitsgebieten oder Gruppen von Hoheitsgebieten erworben werden, die nicht selbst für ihre
-auswärtigen Beziehungen verantwortlich sind.
+1. Die assoziierte Mitgliedschaft in der Organisation kann von allen Hoheitsgebieten oder Gruppen von Hoheitsgebieten erworben werden, die nicht selbst für
+ihre auswärtigen Beziehungen verantwortlich sind.
 2. Hoheitsgebiete oder Gruppen von Hoheitsgebieten, deren eigene Organisationen
 für Tourismus bei der Annahme dieser Statuten durch die ausserordentliche Generalversammlung der IUOTO Vollmitglieder der IUOTO sind, haben das Recht, ohne
 das Erfordernis einer Abstimmung assoziierte Mitglieder der Organisation zu werden, sofern diejenigen Staaten, die für die auswärtigen Beziehungen dieser Hoheitsgebiete oder Gruppen von Hoheitsgebieten verantwortlich sind, ihre Mitgliedschaft
 genehmigen und in ihrem Namen erklären, dass die Hoheitsgebiete oder Gruppen
+von Hoheitsgebieten die Statuten der Organisation annehmen und die sich aus der
+Mitgliedschaft ergebenden Verpflichtungen eingehen.
 
 2
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
-von Hoheitsgebieten die Statuten der Organisation annehmen und die sich aus der
-Mitgliedschaft ergebenden Verpflichtungen eingehen.
 3. Hoheitsgebiete oder Gruppen von Hoheitsgebieten können assoziierte Mitglieder
-der Organisation werden, wenn ihre Bewerbung zuvor von dem Mitgliedstaat
-genehmigt wird, der für ihre auswärtigen Beziehungen verantwortlich ist, und wenn
+der Organisation werden, wenn ihre Bewerbung zuvor von dem Mitgliedstaat genehmigt wird, der für ihre auswärtigen Beziehungen verantwortlich ist, und wenn
 dieser Staat in ihrem Namen erklärt, dass diese Hoheitsgebiete oder Gruppen von
 Hoheitsgebieten die Statuten der Organisation annehmen und die sich aus der Mitgliedschaft ergebenden Verpflichtungen eingehen. Solche Bewerbungen müssen von
 der Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vollmitglieder genehmigt werden, wobei diese Mehrheit derjenigen der Vollmitglieder
@@ -134,16 +129,16 @@ eingereicht und von dem Staat unterstützt wird, in dem sich der Sitz des Bewerb
 befindet. Solche Bewerbungen müssen von der Generalversammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vollmitglieder genehmigt werden,
 wobei diese Mehrheit derjenigen der Vollmitglieder der Organisation entsprechen
 muss.
+5. Es kann ein Ausschuss der affiliierten Mitglieder eingesetzt werden, der sich ein
+Geschäftsreglement gibt und diese der Generalversammlung zur Genehmigung
+vorlegt. Der Ausschuss kann bei den Sitzungen der Organisation vertreten sein. Er
 
 3
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
-5. Es kann ein Ausschuss der affiliierten Mitglieder eingesetzt werden, der sich ein
-Geschäftsreglement gibt und diese der Generalversammlung zur Genehmigung
-vorlegt. Der Ausschuss kann bei den Sitzungen der Organisation vertreten sein. Er
 kann die Aufnahme von bestimmten Fragen in die Tagesordnung solcher Sitzungen
 beantragen. Er kann auch Empfehlungen zu den Sitzungen abgeben.
 6. Affiliierte Mitglieder können sich einzeln oder gruppenweise im Ausschuss der
@@ -179,15 +174,15 @@ affiliierte Mitglied kann einen Beobachter bezeichnen, die sich an den Beratunge
 der Versammlung beteiligen können.
 Art. 10
 Die Versammlung tritt alle zwei Jahre zu einer ordentlichen Tagung zusammen; sie
-tritt ausserdem zu ausserordentlichen Tagungen zusammen, wenn besondere
-Umstände dies erfordern. Ausserordentliche Tagungen können auf Verlangen des
-Rates oder aufgrund eines Mehrheitsbeschlusses der Vollmitglieder der Organisation
+tritt ausserdem zu ausserordentlichen Tagungen zusammen, wenn besondere Umstände dies erfordern. Ausserordentliche Tagungen können auf Verlangen des Rates
+oder aufgrund eines Mehrheitsbeschlusses der Vollmitglieder der Organisation
 angesetzt werden.
 Art. 11
 Die Versammlung gibt sich ein Geschäftsreglement.
+
 4
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
@@ -247,8 +242,7 @@ Genehmigung oder Ermächtigung zur Genehmigung des Abschlusses von
 Übereinkünften mit Regierungen und internationalen Organisationen;
 
 m) Genehmigung oder Ermächtigung zur Genehmigung des Abschlusses von
-Übereinkünften mit privaten Organisationen oder sonstigen privaten
-Rechtsträgern;
+Übereinkünften mit privaten Organisationen oder sonstigen privaten Rechtsträgern;
 n)
 
 Vorbereitung und Empfehlung von internationalen Übereinkünften über alle
@@ -260,8 +254,7 @@ Beschlüsse über Anträge auf Mitgliedschaft entsprechend diesen Statuten.
 
 Art. 13
 1. Die Versammlung wählt zu Beginn jeder Tagung ihren Präsidenten und die Vizepräsidenten.
-2. Der Präsident leitet die Versammlung und nimmt die ihm obliegenden Pflichten
-wahr.
+2. Der Präsident leitet die Versammlung und nimmt die ihm obliegenden Pflichten wahr.
 3. Der Präsident ist während der Tagung gegenüber der Versammlung verantwortlich.
 4. Der Präsident vertritt die Organisation für die Dauer seiner Amtszeit in allen
 Veranstaltungen, in denen dies notwendig ist.
@@ -270,7 +263,7 @@ Veranstaltungen, in denen dies notwendig ist.
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 Exekutivrat
 Art. 14
@@ -302,14 +295,11 @@ Ausser den ihm durch andere Bestimmungen dieser Statuten zugewiesenen Aufgaben n
 
 a)
 
-Einleitung aller erforderlichen Massnahmen im Einvernehmen mit dem
-Generalsekretär zur Durchführung der Beschlüsse und Empfehlungen der
-Versammlung und Berichterstattung an die Versammlung;
+Einleitung aller erforderlichen Massnahmen im Einvernehmen mit dem Generalsekretär zur Durchführung der Beschlüsse und Empfehlungen der Versammlung und Berichterstattung an die Versammlung;
 
 b)
 
-Entgegennahme der Berichte des Generalsekretärs über die Tätigkeit der
-Organisation;
+Entgegennahme der Berichte des Generalsekretärs über die Tätigkeit der Organisation;
 
 c)
 
@@ -320,7 +310,7 @@ d)
 Prüfung des vom Generalsekretär erstellten allgemeinen Arbeitsprogramms
 der Organisation vor seiner Unterbreitung an die Versammlung;
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
@@ -331,13 +321,11 @@ Haushaltsvoranschlag der Organisation an die Versammlung;
 
 f)
 
-Einrichtung nachgeordneter Stellen, soweit sie aufgrund seiner eigenen
-Tätigkeit als notwendig erscheinen;
+Einrichtung nachgeordneter Stellen, soweit sie aufgrund seiner eigenen Tätigkeit als notwendig erscheinen;
 
 g)
 
-Durchführung aller anderen Aufgaben, die ihm von der Versammlung
-übertragen werden.
+Durchführung aller anderen Aufgaben, die ihm von der Versammlung übertragen werden.
 
 Art. 20
 Zwischen den Tagungen der Versammlung und soweit Bestimmungen dieser Statuten nicht entgegenstehen, fasst der Rat die im Rahmen der Aufgaben und der finanziellen Mittel der Organisation notwendigen verwaltungsmässigen und fachlichen
@@ -354,20 +342,23 @@ anwesenden und abstimmenden Vollmitglieder der Versammlung für die Dauer von
 vier Jahren ernannt. Seine Wiederernennung ist zulässig.
 Art. 23
 1. Der Generalsekretär ist der Versammlung und dem Rat verantwortlich.
-2. Der Generalsekretär hat die Weisungen der Versammlung und des Rates auszuführen. Er legt dem Rat die Berichte über die Tätigkeit der Organisation, die Rechnungslegung, den Entwurf des allgemeinen Arbeitsprogramms und den Haushaltsvoranschlag der Organisation vor.
+2. Der Generalsekretär hat die Weisungen der Versammlung und des Rates auszuführen. Er legt dem Rat die Berichte über die Tätigkeit der Organisation, die
+Rechnungslegung, den Entwurf des allgemeinen Arbeitsprogramms und den Haushaltsvoranschlag der Organisation vor.
 3. Der Generalsekretär nimmt die rechtliche Vertretung der Organisation wahr.
 Art. 24
 1. Der Generalsekretär stellt das Sekretariatspersonal entsprechend dem von der
 Versammlung genehmigten Personalreglement ein.
 2. Das Personal der Organisation untersteht dem Generalsekretär.
-3. Bei der Einstellung des Personals und bei der Bestimmung des Dienstverhältnisses ist insbesondere dem Erfordernis Rechnung zu tragen, ein Höchstmass an Leistungsfähigkeit, Fachwissen und Zuverlässigkeit zu gewährleisten. Abgesehen von
+3. Bei der Einstellung des Personals und bei der Bestimmung des Dienstverhältnisses ist insbesondere dem Erfordernis Rechnung zu tragen, ein Höchstmass an
+Leistungsfähigkeit, Fachwissen und Zuverlässigkeit zu gewährleisten. Abgesehen
 7
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
-diesem Erfordernis ist bei der Einstellung des Personals gebührend auf eine möglichst weite geographische Verteilung zu achten.
+von diesem Erfordernis ist bei der Einstellung des Personals gebührend auf eine
+möglichst weite geographische Verteilung zu achten.
 4. Bei der Erfüllung ihrer Aufgaben dürfen der Generalsekretär und das Personal
 von einer Regierung oder einer anderen Stelle ausserhalb der Organisation weder
 Weisungen annehmen noch um solche ersuchen. Sie haben sich jeder Tätigkeit zu
@@ -402,7 +393,7 @@ Sitzung anwesend ist.
 
 8
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
@@ -435,7 +426,7 @@ ihrer Prüfung durch die Versammlung zuleitet.
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 2. Eine Änderung bedarf der Annahme durch die Zweidrittelmehrheit der anwesenden und abstimmenden Vollmitglieder der Versammlung.
 3. Eine Änderung tritt für alle Mitglieder in Kraft, wenn zwei Drittel der Mitgliedstaaten der Depositarregierung mitgeteilt haben, dass sie die Änderung genehmigen.
@@ -467,7 +458,7 @@ der Mitgliedschaft ergebenden Verpflichtungen mitgeteilt haben.
 
 10
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
@@ -478,8 +469,9 @@ hinterlegt.
 2. Die Schweizer Regierung notifiziert allen hierzu berechtigten Staaten den Eingang dieser Erklärungen und das Datum des Inkrafttretens dieser Statuten.
 
 Auslegung und Sprachen
-Art. 38
-Die Amtssprachen der Organisation sind Englisch, Französisch, Russisch und Spanisch.
+Art. 383
+Die Amtssprachen der Organisation sind Französisch, Englisch, Arabisch, Spanisch
+und Russisch.
 Art. 39
 Der englische, französische, russische und spanische Wortlaut dieser Statuten gilt als
 gleichermassen verbindlich.
@@ -497,15 +489,19 @@ Erfordernis einer Abstimmung Vollmitglieder der Organisation zu werden, indem
 sie förmlich erklären, dass sie deren Statuten annehmen und die sich aus der Mitgliedschaft ergebenden Verpflichtungen eingehen.
 Art. 42
 Während des auf das Inkrafttreten dieser Statuten folgenden Jahres können Staaten,
-deren eigene Organisationen für Tourismus bei der Annahme dieser Statuten Mitglieder der IUOTO waren und die diese Statuten unter dem Vorbehalt der Genehmigung angenommen haben, mit den Rechten und Pflichten eines Vollmitglieds an der
-Arbeit der Organisation teilnehmen.
+deren eigene Organisationen für Tourismus bei der Annahme dieser Statuten Mit3
+
+Fassung gemäss Beschluss vom 25. Sept. 1979, in Kraft seit 18. Juni 2008
+(AS 2017 3395).
 
 11
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
+glieder der IUOTO waren und die diese Statuten unter dem Vorbehalt der Genehmigung angenommen haben, mit den Rechten und Pflichten eines Vollmitglieds an der
+Arbeit der Organisation teilnehmen.
 Art. 43
 Während des auf das Inkrafttreten dieser Statuten folgenden Jahres können Hoheitsgebiete oder Gruppen von Hoheitsgebieten, die nicht selbst für ihre auswärtigen
 Beziehungen verantwortlich sind, deren Organisationen für Tourismus jedoch Vollmitglied der IUOTO waren und deshalb Anspruch auf assoziierte Mitgliedschaft
@@ -536,7 +532,7 @@ Robert C. Lonati
 
 12
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 0.935.21
 Anhang
@@ -578,14 +574,13 @@ weitergeleitet. Die Prüfer haben dem Rat und der Versammlung Bericht zu legen.
 
 0.935.21
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
-12. Die Mitglieder der Organisation haben ihren Beitrag im ersten Monat des
-Finanzjahres, für den er fällig ist, zu bezahlen. Die Mitglieder sind von der Höhe
-ihres Beitrages, wie dieser von der Versammlung festgelegt wurde, sechs Monate
-vor Beginn des Finanzjahres, auf welches er sich bezieht, zu informieren. Der Rat
-kann jedoch berechtigte Fälle von Rückständen aufgrund anderer Finanzjahre in
-einzelnen Staaten anerkennen.
+12. Die Mitglieder der Organisation haben ihren Beitrag im ersten Monat des Finanzjahres, für den er fällig ist, zu bezahlen. Die Mitglieder sind von der Höhe ihres
+Beitrages, wie dieser von der Versammlung festgelegt wurde, sechs Monate vor
+Beginn des Finanzjahres, auf welches er sich bezieht, zu informieren. Der Rat kann
+jedoch berechtigte Fälle von Rückständen aufgrund anderer Finanzjahre in einzelnen
+Staaten anerkennen.
 13. Ein Mitglied, welches mit der Zahlung seiner Beiträge zum Schaden der Organisation im Rückstand ist, verliert die Privilegien, die die Mitglieder in Form von
 Leistungen und Stimmrecht in Versammlung und Rat geniessen, wenn der Rückstand der Beitragshöhe des Landes für die beiden vorausgegangenen Finanzjahre
 entspricht oder diese übersteigt. Auf Ersuchen des Rates kann die Versammlung
@@ -616,16 +611,16 @@ Robert C. Lonati
 
 0.935.21
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
-Geltungsbereich am 18. März 20083
+Geltungsbereich am 18. Dezember 20154
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
 
 Inkrafttreten
+
+Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
@@ -642,9 +637,10 @@ Australien
 Bahamas
 Bahrain
 Bangladesch
+Barbados
 Belarus
 Belgien
-Region Flanderna
+Region Flandern a
 Benin
 Bhutan
 Bolivien
@@ -657,15 +653,14 @@ Burkina Faso
 Burundi
 Chile
 China
-Hongkonga b
-Macaua c
+Hongkong a b
+Macau a c
 Costa Rica
 Côte d’Ivoire
 Deutschland
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
+4
 
 8. Mai
 1973
@@ -693,6 +688,7 @@ El Salvador
 29. September 2001
 19. Februar
 1975
+17. September 2015
 9. Juni
 2005
 
@@ -723,6 +719,7 @@ El Salvador
 29. September 2001
 19. Februar
 1975
+17. September 2015
 14. Juni
 2005
 
@@ -761,9 +758,6 @@ El Salvador
 1975
 30. Mai
 1997
-11. Februar
-1975
-10. Dezember 1992
 
 24. Oktober
 1997
@@ -802,30 +796,27 @@ El Salvador
 1975
 24. Oktober
 1997
-11. Februar
-1975
-8. Oktober
-1993
 
-3
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
+2005 2097, 2008 2385 und 2016 469. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
 0.935.21
 
-Industrie und Gewerbe
-
 Vertragsstaaten
 
+Dienstleistungsgewerbe
+
 Ratifikation
-Nachfolgeerklärung
-(N)
 
 Inkrafttreten
 
+Nachfolgeerklärung (N)
+
+Ecuador
+El Salvador
 Eritrea
 Fidschi
 Frankreich
@@ -838,7 +829,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Haiti
-Heiliger Stuhl
+Heiliger Stuhl d
 Honduras
 Indien
 Indonesien
@@ -852,7 +843,6 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada
 Kap Verde
 Kasachstan
 Katar
@@ -868,9 +858,12 @@ Kuba
 Kuwait
 Laos
 Lesotho
-Lettland
 Libanon
+16
 
+11. Februar
+1975
+10. Dezember 1992
 14. März
 1995
 30. April
@@ -913,8 +906,6 @@ Libanon
 24. April
 1972
 28. November 1973
-28. Januar
-2000
 29. September 2001
 2. September 1993
 1. Januar
@@ -939,11 +930,13 @@ Libanon
 27. September 1973
 11. Juli
 1980
-1. Januar
-2005
 18. Juni
 1974
 
+11. Februar
+1975
+8. Oktober
+1993
 21. Oktober
 1995
 24. Oktober
@@ -994,8 +987,6 @@ Libanon
 1975
 2. Januar
 1975
-28. Januar
-2000
 29. September 2001
 8. Oktober
 1993
@@ -1022,25 +1013,22 @@ Libanon
 2. Januar
 1975
 17. September 1981
-1. Januar
-2005
 2. Januar
 1975
 
-16
-
 0.935.21
 
-Weltorganisation für Tourismus – Statuten
+Weltorganisation für Tourismus. Statuten
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
 
 Inkrafttreten
 
+Nachfolgeerklärung (N)
+
+Liberia
 Libyen
 Litauen
 Madagaskar
@@ -1059,12 +1047,16 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nepal
 Nicaragua
 Niederlande
-Arubaa
-Niederländische Antillena
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Oman
@@ -1077,15 +1069,10 @@ Peru
 Philippinen
 Polen
 Portugal
-Madeiraa
-Ruanda
-Rumänien
-Russland
-Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
+Madeira a
 
+14. Oktober
+2011
 21. April
 1977
 26. September 2003
@@ -1117,6 +1104,8 @@ Saudi-Arabien
 29. November 2007
 21. Oktober
 1995
+1. Juni
+2012
 24. September 1997
 14. März
 1972
@@ -1128,39 +1117,9 @@ Saudi-Arabien
 1987
 19. Februar
 1979
-13. Juli
-1978
-22. September 1971
-20. Januar
-2004
-22. Dezember 1975
-2. April
-1971
-17. Oktober
-1996
-2. Dezember 2005
-26. Juni
-1992
-30. Mai
-1974
-23. Oktober
-1991
-10. Februar
-1976
-11. November 1976
-21. November 1994
-6. Juni
-1975
-13. September 1974
-29. Dezember 1975
-31. August
-1973
-20. Juli
-1971
-9. Dezember 1983
-17. Juni
-2002
 
+14. Oktober
+2011
 21. April
 1977
 6. Oktober
@@ -1194,6 +1153,8 @@ Saudi-Arabien
 29. November 2007
 21. Oktober
 1995
+1. Juni
+2012
 24. Oktober
 1997
 2. Januar
@@ -1204,6 +1165,35 @@ Saudi-Arabien
 1976
 1. Oktober
 1987
+5. September 1979
+
+19. Februar
+1979
+19. Februar
+1979
+13. Juli
+1978
+22. September 1971
+20. Januar
+2004
+22. Dezember 1975
+2. April
+1971
+17. Oktober
+1996
+2. Dezember 2005
+26. Juni
+1992
+30. Mai
+1974
+23. Oktober
+1991
+10. Februar
+1976
+11. November 1976
+21. November 1994
+
+5. September 1979
 5. September 1979
 20. September 1979
 2. Januar
@@ -1227,32 +1217,28 @@ Saudi-Arabien
 11. November 1976
 21. Oktober
 1995
-6. Juni
-1975
-2. Januar
-1975
-29. Dezember 1975
-2. Januar
-1975
-2. Januar
-1975
-26. September 1985
-17. Juni
-2002
+
 17
 
 0.935.21
 
-Industrie und Gewerbe
-
 Vertragsstaaten
 
-Ratifikation
-Nachfolgeerklärung
-(N)
+Dienstleistungsgewerbe
 
 Inkrafttreten
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
 Schweiz
 Senegal
 Serbien
@@ -1272,6 +1258,7 @@ Tansania
 Thailand
 Timor-Leste
 Togo
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1282,14 +1269,25 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Staaten
-Puerto Ricoa
-Vereinigtes Königreich
-Vietnam
-Zentralafrikanische Republik
-Zypern
+Puerto Rico a
 
+18
+
+6. Juni
+1975
+13. September 1974
+29. Dezember 1975
+31. August
+1973
+17. September 2015
+20. Juli
+1971
+9. Dezember 1983
+17. Juni
+2002
 12. Januar
 1976
 5. April
@@ -1321,6 +1319,8 @@ Zypern
 2. Dezember 2005
 16. April
 1975
+22. April
+2013
 10. September 1985
 8. Februar
 1993 N
@@ -1335,9 +1335,24 @@ Zypern
 18. Mai
 1977
 2. September 1993
+8. Oktober
+2009
 20. Juni
 1974
 
+6. Juni
+1975
+2. Januar
+1975
+29. Dezember 1975
+2. Januar
+1975
+17. September 2015
+2. Januar
+1975
+26. September 1985
+17. Juni
+2002
 12. Januar
 1976
 2. Januar
@@ -1372,6 +1387,8 @@ Zypern
 2. Dezember 2005
 16. April
 1975
+22. April
+2013
 26. September 1985
 1. Januar
 1993
@@ -1390,34 +1407,60 @@ Zypern
 1977
 8. Oktober
 1993
+8. Oktober
+2009
 2. Januar
 1975
 
 20. Mai
+
+20. Mai
+
 2002
-25. November 2005
+
+2002
+
+0.935.21
+
+Weltorganisation für Tourismus. Statuten
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Nachfolgeerklärung (N)
+
+Vietnam
+Zentralafrikanische Republik
+Zypern
+a
+b
+c
+d
+
 26. März
 1981
 29. September 1995
 4. September 1974
 
-20. Mai
-2002
-25. November 2005
 17. September 1981
 21. Oktober
 1995
 12. Januar
 1975
 
-a
-b
-c
-
-18
-
 Assoziiertes Mitglied nach Art. 6 Abs. 2
 Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China.
-Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China.
+Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Der Heilige Stuhl ist ein ständiger Beobachter und nicht ein Vertragsstaat.
+
+19
+
+0.935.21
+
+20
+
+Dienstleistungsgewerbe
