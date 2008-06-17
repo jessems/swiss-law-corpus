@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protokoll über das Verbot oder die Beschränkung des Einsatzes von Minen, Sprengfallen und anderen Vorrichtungen in der am 3. Mai 1996 geänderten Fassung (Protokoll II in der am 3. Mai 1996 geänderten Fassung) zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-de-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20080618/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20080618-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 3. Dezember 1998
 
-(Stand am 7. März 2006)
+(Stand am 14. September 2008)
 
 Art. 1
 
@@ -323,7 +323,9 @@ Beschränkungen des Einsatzes fernverlegter Minen
 Buchstabe b des Technischen Anhangs aufgezeichnet werden.
 2. Es ist verboten, fernverlegte Anti-Personenminen einzusetzen, die nicht den
 Bestimmungen in dem Technischen Anhang über Selbstzerstörung und Selbstdeaktivierung entsprechen.
-3. Es ist verboten, fernverlegte Minen, die keine Anti-Personenminen sind, einzusetzen, sofern sie nicht, soweit praktisch möglich, mit einem wirksamen Selbstzerstörungs- oder Selbstneutralisierungsmechanismus ausgestattet sind und eine zusätzliche Selbstdeaktivierungsvorrichtung haben, die so entworfen ist, dass die Mine
+3. Es ist verboten, fernverlegte Minen, die keine Anti-Personenminen sind, einzusetzen, sofern sie nicht, soweit praktisch möglich, mit einem wirksamen
+Selbstzerstörungs- oder Selbstneutralisierungsmechanismus ausgestattet sind und
+eine zusätzliche Selbstdeaktivierungsvorrichtung haben, die so entworfen ist, dass
 6
 
 Verbot oder Beschränkung des Einsatzes
@@ -331,8 +333,8 @@ von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
 
 0.515.091.2
 
-nicht mehr als Mine wirkt, wenn sie nicht mehr dem militärischen Zweck dient, für
-den sie verlegt wurde.
+die Mine nicht mehr als Mine wirkt, wenn sie nicht mehr dem militärischen Zweck
+dient, für den sie verlegt wurde.
 4. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung vorausgehen, es sei denn, die Umstände erlauben dies nicht.
 Art. 7
 
@@ -919,7 +921,7 @@ Dieses geänderte Protokoll tritt nach Artikel 8 Absatz 1 Buchstabe b des Übere
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 11. Oktober 2005
+Geltungsbereich am 14. September 20088
 Vertragsstaaten
 
 Ratifikation
@@ -959,15 +961,14 @@ Italien*
 Japan
 Jordanien
 Kambodscha
+Kamerun
 Kanada*
 Kap Verde
 Kolumbien
 Korea (Süd-)*
 Kroatien
-Lettland*
+Lettland
 Liberia
-Liechtenstein*
-Litauen
 
 28. August
 2002
@@ -1024,6 +1025,7 @@ Litauen
 6. September 2000
 25. März
 1997
+7. Dezember 2006
 5. Januar
 1998
 16. September 1997
@@ -1036,9 +1038,6 @@ Litauen
 22. August
 2002
 16. September 2005
-19. November 1997
-3. Juni
-1998
 
 28. Februar
 2003
@@ -1095,6 +1094,8 @@ Litauen
 6. März
 2001
 3. Dezember 1998
+7. Juni
+2007
 3. Dezember 1998
 3. Dezember 1998
 6. September 2000
@@ -1105,10 +1106,13 @@ Litauen
 2003
 16. März
 2006
-3. Dezember 1998
-3. Dezember 1998
+
+8
 
 20
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.515.091.2
 
@@ -1122,7 +1126,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liechtenstein*
+Litauen
 Luxemburg
+Madagaskar
 Malediven
 Mali
 Malta
@@ -1134,6 +1141,7 @@ Nauru
 Neuseeland
 Nicaragua
 Niederlande*
+Niger
 Norwegen
 Österreich*
 Pakistan*
@@ -1157,16 +1165,19 @@ Sri Lanka
 Südafrika*
 Tadschikistan
 Tschechische Republik
+Tunesien
 Türkei
 Turkmenistan
 Ukraine*
 Ungarn*
-Uruguay
-Venezuela
-Vereinigte Staaten*
 
+19. November 1997
+3. Juni
+1998
 5. August
 1999
+14. März
+2008
 7. September 2000
 24. Oktober
 2001
@@ -1185,6 +1196,7 @@ Vereinigte Staaten*
 5. Dezember 2000
 25. März
 1999
+18. September 2007
 20. April
 1998
 27. Juli
@@ -1224,6 +1236,8 @@ Vereinigte Staaten*
 1999
 10. August
 1998
+23. März
+2006
 2. März
 2005
 19. März
@@ -1231,15 +1245,12 @@ Vereinigte Staaten*
 15. Dezember 1999
 30. Januar
 1998
-18. August
-1998
-19. April
-2005 B
-24. Mai
-1999
 
+3. Dezember 1998
+3. Dezember 1998
 5. Februar
 2000
+14. September 2008
 7. März
 2001
 24. April
@@ -1257,6 +1268,8 @@ Vereinigte Staaten*
 5. Juni
 2001
 25. September 1999
+18. März
+2008
 3. Dezember 1998
 27. Januar
 1998
@@ -1292,17 +1305,12 @@ Vereinigte Staaten*
 2000
 10. Februar
 1999
+23. September 2006
 2. September 2005
 19. September 2004
 15. Juni
 2000
 3. Dezember 1998
-18. Februar
-1999
-19. Oktober
-2005
-24. November 1999
-
 21
 
 0.515.091.2
@@ -1314,9 +1322,15 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Uruguay
+Venezuela
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+18. August
+19. April
+24. Mai
 11. Februar
 22. Juli
 
@@ -1324,20 +1338,27 @@ Zypern
 
 Inkrafttreten
 
+1998
+2005
+1999
 1999
 2003
 
-11. August
-22. Januar
-
+18. Februar
 1999
+19. Oktober
+2005
+24. November 1999
+11. August
+1999
+22. Januar
 2004
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Schweizerische Erklärung
 Auslegende Erklärung zu Artikel 2 Absatz 3

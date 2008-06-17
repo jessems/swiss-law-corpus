@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocole sur l'interdiction ou la limitation de l'emploi des mines, pièges et autres dispositifs, tel qu'il a été modifié le 3 mai 1996 (Protocole II, tel qu'il a été modifié le 3 mai 1996), annexé à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-fr-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20080618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20080618-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 3 décembre 1998
 
-(Etat le 7 mars 2006)
+(Etat le 14 septembre 2008)
 
 Art. 1
 
@@ -61,7 +61,7 @@ RS 0.518.12, 0.518.23, 0.518.42 et 0.518.51
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 3. Dans le cas de conflits armés qui ne revêtent pas un caractère international et se
 produisent sur le territoire de l’une des Hautes Parties contractantes, chaque partie
@@ -184,7 +184,7 @@ les pièges et autres dispositifs qu’elle a employés et s’engage à les enl
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 3. Il est interdit en toutes circonstances d’employer des mines, des pièges ou
 d’autres dispositifs qui sont conçus pour causer des maux superflus ou des souffrances inutiles, ou sont de nature à causer de tels maux ou de telles souffrances.
@@ -295,7 +295,7 @@ Si cette partie reconquiert le contrôle de la zone, elle est de nouveau tenue d
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 vent, dans toute la mesure possible, entretenir et, au besoin, établir les moyens de
 protection requis par le présent article jusqu’à ce que ces armes aient été enlevées.
@@ -437,7 +437,7 @@ des normes du droit international humanitaire applicables.
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 2. Si une Haute Partie contractante déclare qu’elle différera le respect de dispositions spécifiques relatives à l’emploi de certaines mines, comme le prévoit l’Annexe
 technique, l’al. a) du par. 1 du présent article s’applique cependant à de telles mines.
@@ -527,7 +527,7 @@ techniques en vue de faciliter l’application des interdictions et des restrict
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 7. Chaque Haute Partie contractante a le droit, s’il y a lieu, de chercher à obtenir et
 de recevoir d’une autre Haute Partie contractante une assistance technique, autant
@@ -652,7 +652,7 @@ RS 0.518.521 et 0.518.522
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 ii)
 
@@ -773,7 +773,7 @@ l’application des dispositions du présent Protocole.
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Annexe technique
 1. Enregistrement
@@ -879,7 +879,7 @@ concernent l’autodésactivation dans le cas des mines antipersonnel mi-
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 ses en place à distance et satisfait, au minimum, aux exigences concernant l’autodésactivation dans le cas des autres mines antipersonnel.
 4. Signalisation internationale des champs de mines et des zones minées
@@ -928,7 +928,7 @@ Signal de danger pour les zones où des mines ont été placées
 0.515.091.2
 Art. 2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Entrée en vigueur
 
@@ -942,7 +942,7 @@ Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
 
 0.515.091.2
 
-Champ d'application le 11 octobre 2005
+Champ d’application le 14 septembre 20087
 Etats parties
 
 Ratification
@@ -963,6 +963,7 @@ Brésil
 Bulgarie
 Burkina Faso
 Cambodge
+Cameroun
 Canada*
 Cap-Vert
 Chili
@@ -987,10 +988,6 @@ Hongrie*
 Inde
 Irlande*
 Israël*
-Italie*
-Japon
-Jordanie
-Lettonie*
 
 26 juin
 28 août
@@ -1007,6 +1004,7 @@ Lettonie*
 3 décembre
 26 novembre
 25 mars
+7 décembre
 5 janvier
 16 septembre
 15 octobre
@@ -1031,10 +1029,8 @@ Lettonie*
 2 septembre
 27 mars
 30 octobre
-13 janvier
-10 juin
-6 septembre
-22 août
+
+7
 
 Entrée en vigueur
 
@@ -1053,6 +1049,7 @@ Entrée en vigueur
 1998
 2003
 1997
+2006
 1998
 1997
 2003
@@ -1077,10 +1074,6 @@ Entrée en vigueur
 1999
 1997
 2000
-1999
-1997
-2000
-2002
 
 26 décembre
 28 février
@@ -1097,6 +1090,7 @@ Entrée en vigueur
 3 juin
 26 mai
 3 décembre
+7 juin
 3 décembre
 3 décembre
 15 avril
@@ -1121,10 +1115,6 @@ Entrée en vigueur
 2 mars
 3 décembre
 30 avril
-13 juillet
-3 décembre
-6 mars
-22 février
 
 1998
 2003
@@ -1141,6 +1131,7 @@ Entrée en vigueur
 1999
 2004
 1998
+2007
 1998
 1998
 2004
@@ -1165,26 +1156,31 @@ Entrée en vigueur
 2000
 1998
 2001
-1999
-1998
-2001
-2003
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 19
 
 0.515.091.2
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Italie*
+Japon
+Jordanie
+Lettonie
 Libéria
 Liechtenstein*
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Maldives
 Mali
 Malte
@@ -1193,6 +1189,7 @@ Moldova
 Monaco
 Nauru
 Nicaragua
+Niger
 Norvège
 Nouvelle-Zélande
 Pakistan*
@@ -1217,13 +1214,19 @@ Sri Lanka
 Suède*
 Suisse*
 Tadjikistan
+Tunisie
 Turkménistan
 
+13 janvier
+10 juin
+6 septembre
+22 août
 16 septembre
 19 novembre
 3 juin
 5 août
 31 mai
+14 mars
 7 septembre
 24 octobre
 24 septembre
@@ -1232,6 +1235,7 @@ Turkménistan
 12 août
 12 novembre
 5 décembre
+18 septembre
 20 avril
 8 janvier
 9 mars
@@ -1256,17 +1260,23 @@ Turkménistan
 16 juillet
 24 mars
 12 octobre
+23 mars
 19 mars
 
 20
 
 Entrée en vigueur
 
+1999
+1997
+2000
+2002
 2005
 1997
 1998
 1999
 2005
+2008
 2000
 2001
 2004
@@ -1275,6 +1285,7 @@ Entrée en vigueur
 1997
 2001
 2000
+2007
 1998
 1998
 1999
@@ -1299,13 +1310,19 @@ Entrée en vigueur
 1997
 1998
 1999
+2006
 2004
 
+13 juillet
+3 décembre
+6 mars
+22 février
 16 mars
 3 décembre
 3 décembre
 5 février
 30 novembre
+14 septembre
 7 mars
 24 avril
 24 mars
@@ -1314,6 +1331,7 @@ Entrée en vigueur
 3 décembre
 12 mai
 5 juin
+18 mars
 3 décembre
 3 décembre
 9 septembre
@@ -1338,13 +1356,19 @@ Entrée en vigueur
 3 décembre
 3 décembre
 12 avril
+23 septembre
 19 septembre
 
+1999
+1998
+2001
+2003
 2006
 1998
 1998
 2000
 2005
+2008
 2001
 2002
 2005
@@ -1353,6 +1377,7 @@ Entrée en vigueur
 1998
 2002
 2001
+2008
 1998
 1998
 1999
@@ -1377,6 +1402,7 @@ Entrée en vigueur
 1998
 1998
 2000
+2006
 2004
 
 Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
@@ -1405,7 +1431,7 @@ Entrée en vigueur
 2005
 1999
 1998
-2005 A
+2005
 
 2 septembre
 15 juin
@@ -1418,7 +1444,7 @@ Entrée en vigueur
 2005
 
 Réserves et déclarations
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
@@ -1435,4 +1461,4 @@ véhicule, lorsqu’elle est équipée d’un dispositif antimanipulation.
 
 22
 
-Prévention de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité

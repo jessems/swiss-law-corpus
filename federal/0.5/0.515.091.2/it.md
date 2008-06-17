@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocollo sul divieto o la limitazione dell'impiego di mine, trappole e altri dispositivi nella versione modificata il 3 maggio 1996 (Protocollo II, nella versione modificata il 3 maggio 1996), allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20051011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20051011-it-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20080618-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approvato dall’Assemblea federale il 8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 3 dicembre 1998
 
-(Stato 7 marzo 2006)
+(Stato 14 settembre 2008)
 
 Art. 1
 
@@ -67,7 +67,7 @@ RS 0.518.12, 0.518.23, 0.518.42 e 0.518.51
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 di tensione e di disordini interni, quali sommosse, atti di violenza isolati e sporadici
 e altri atti di carattere analogo, che non sono conflitti armati.
@@ -187,7 +187,7 @@ e altri dispositivi che ha impiegato e si impegna a rimuoverli, sgomberarli, dis
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 3. È vietato in qualsiasi circostanza impiegare mine, trappole o altri dispositivi che
 siano concepiti allo scopo o siano in grado di provocare mali superflui o sofferenze
@@ -312,7 +312,7 @@ sistema o materiale utilizzato per segnare il perimetro di una zona.
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 6. Le armi cui si applica il presente articolo e che emettono frammenti secondo un
 arco orizzontale inferiore a 90 gradi e sono poste sul suolo o al di sopra del suolo
@@ -455,7 +455,7 @@ quali, dopo la cessazione delle ostilità attive, prendono senza indugio tutte l
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 necessarie e appropriate, inclusa l’utilizzazione di dette informazioni, per proteggere
 i civili contro gli effetti di campi minati, zone minate, mine, trappole e altri dispositivi nelle zone sotto il loro controllo.
@@ -556,7 +556,7 @@ che non siano Alte Parti contraenti non modifica né esplicitamente né implicit
 0.515.091.2
 c)
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Le disposizioni del presente articolo si applicano senza pregiudicare quelle
 del diritto internazionale umanitario in vigore o di altri strumenti internazionali applicabili o di decisioni del Consiglio di sicurezza dell’Organizzazione
@@ -668,7 +668,7 @@ RS 0.518.521, 0.518.522
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 alla forza o alla missione considerata senza l’autorizzazione espressa di chi le ha
 fornite.
@@ -792,7 +792,7 @@ file; l’ubicazione esatta e il meccanismo di funzionamento di ogni trappola so
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
@@ -909,7 +909,7 @@ un civile che si avvicina alla zona.»
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Appendice
 
@@ -934,9 +934,9 @@ dell’articolo 8 della Convenzione.
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d'applicazione l'11 ottobre 2005
+Campo d'applicazione il 14 settembre 20088
 Stati partecipanti
 
 Ratifica
@@ -955,8 +955,10 @@ Brasile
 Bulgaria
 Burkina Faso
 Cambogia
+Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Cipro
@@ -978,11 +980,6 @@ Grecia*
 Guatemala
 Honduras
 India
-Irlanda*
-Israele*
-Italia*
-Lettonia*
-Liberia
 
 28 agosto
 21 ottobre
@@ -997,8 +994,10 @@ Liberia
 3 dicembre
 26 novembre
 25 marzo
+7 dicembre
 5 gennaio
 16 settembre
+10 agosto
 15 ottobre
 4 novembre
 22 luglio
@@ -1020,11 +1019,8 @@ Liberia
 29 ottobre
 30 ottobre
 2 settembre
-27 marzo
-30 ottobre
-13 gennaio
-22 agosto
-16 settembre
+
+8
 
 18
 
@@ -1043,8 +1039,10 @@ Entrata in vigore
 1998
 2003
 1997
+2006
 1998
 1997
+1998
 2003
 1998
 2003
@@ -1066,11 +1064,6 @@ Entrata in vigore
 2001
 2003
 1999
-1997
-2000
-1999
-2002
-2005
 
 28 febbraio
 21 aprile
@@ -1085,8 +1078,10 @@ Entrata in vigore
 3 giugno
 26 maggio
 3 dicembre
+7 giugno
 3 dicembre
 3 dicembre
+10 febbraio
 15 aprile
 4 maggio
 22 gennaio
@@ -1108,11 +1103,9 @@ Entrata in vigore
 29 aprile
 30 aprile
 2 marzo
-3 dicembre
-30 aprile
-13 luglio
-22 febbraio
-16 marzo
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1999
@@ -1127,8 +1120,10 @@ Entrata in vigore
 1999
 2004
 1998
+2007
 1998
 1998
+1999
 2004
 1999
 2004
@@ -1150,11 +1145,6 @@ Entrata in vigore
 2002
 2004
 2000
-1998
-2001
-1999
-2003
-2006
 
 0.515.091.2
 
@@ -1166,10 +1156,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda*
+Israele*
+Italia*
+Lettonia
+Liberia
 Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Maldive
 Mali
 Malta
@@ -1178,6 +1174,7 @@ Moldova
 Monaco
 Nauru
 Nicaragua
+Niger
 Norvegia
 Nuova Zelanda
 Paesi Bassi*
@@ -1188,7 +1185,6 @@ Perù
 Polonia
 Portogallo
 Regno Unito*
-Repubblica Ceca
 Romania
 Russia*
 Santa Sede
@@ -1202,17 +1198,17 @@ Sri Lanka
 Stati Uniti*
 Sudafrica*
 Svezia*
-Svizzera*
-Tagikistan
-Turchia
-Turkmenistan
-Ucraina*
-Ungheria*
 
+27 marzo
+30 ottobre
+13 gennaio
+22 agosto
+16 settembre
 19 novembre
 3 giugno
 5 agosto
 31 maggio
+14 marzo
 7 settembre
 24 ottobre
 24 settembre
@@ -1221,6 +1217,7 @@ Ungheria*
 12 agosto
 12 novembre
 5 dicembre
+18 settembre
 20 aprile
 8 gennaio
 25 marzo
@@ -1231,7 +1228,6 @@ Ungheria*
 14 ottobre
 31 marzo
 11 febbraio
-10 agosto
 25 agosto
 2 marzo
 22 luglio
@@ -1245,19 +1241,19 @@ Ungheria*
 24 maggio
 26 giugno
 16 luglio
-24 marzo
-12 ottobre
-2 marzo
-19 marzo
-15 dicembre
-30 gennaio
 
 Entrata in vigore
 
 1997
+2000
+1999
+2002
+2005
+1997
 1998
 1999
 2005
+2008
 2000
 2001
 2004
@@ -1266,6 +1262,7 @@ Entrata in vigore
 1997
 2001
 2000
+2007
 1998
 1998
 1999
@@ -1276,7 +1273,6 @@ Entrata in vigore
 2003
 1999
 1999
-1998
 2003
 2005
 1997
@@ -1290,17 +1286,17 @@ Entrata in vigore
 1999
 1998
 1997
-1998
-1999
-2005
-2004
-1999
-1998
 
+3 dicembre
+30 aprile
+13 luglio
+22 febbraio
+16 marzo
 3 dicembre
 3 dicembre
 5 febbraio
 30 novembre
+14 settembre
 7 marzo
 24 aprile
 24 marzo
@@ -1309,6 +1305,7 @@ Entrata in vigore
 3 dicembre
 12 maggio
 5 giugno
+18 marzo
 3 dicembre
 3 dicembre
 25 settembre
@@ -1319,7 +1316,6 @@ Entrata in vigore
 14 aprile
 30 settembre
 11 agosto
-10 febbraio
 25 febbraio
 2 settembre
 22 gennaio
@@ -1333,17 +1329,17 @@ Entrata in vigore
 24 novembre
 26 dicembre
 3 dicembre
-3 dicembre
-12 aprile
-2 settembre
-19 settembre
-15 giugno
-3 dicembre
 
+1998
+2001
+1999
+2003
+2006
 1998
 1998
 2000
 2005
+2008
 2001
 2002
 2005
@@ -1352,6 +1348,7 @@ Entrata in vigore
 1998
 2002
 2001
+2008
 1998
 1998
 1999
@@ -1360,7 +1357,6 @@ Entrata in vigore
 2005
 1998
 2004
-1999
 1999
 1999
 2004
@@ -1376,27 +1372,35 @@ Entrata in vigore
 1999
 1998
 1998
-1998
-2000
-2005
-2004
-2000
-1998
 
 19
 
 0.515.091.2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Svizzera*
+Tagikistan
+Tunisia
+Turchia
+Turkmenistan
+Ucraina*
+Ungheria*
 Uruguay
 Venezuela
 
+24 marzo
+12 ottobre
+23 marzo
+2 marzo
+19 marzo
+15 dicembre
+30 gennaio
 18 agosto
 19 aprile
 
@@ -1405,11 +1409,32 @@ Venezuela
 Entrata in vigore
 
 1998
-2005 A
+1999
+2006
+2005
+2004
+1999
+1998
+1998
+2005
 
+3 dicembre
+12 aprile
+23 settembre
+2 settembre
+19 settembre
+15 giugno
+3 dicembre
 18 febbraio
 19 ottobre
 
+1998
+2000
+2006
+2005
+2004
+2000
+1998
 1999
 2005
 
@@ -1419,7 +1444,7 @@ RU. I testi francese e inglese si possono consultare sul Sito Internet dell’Or
 delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-Dichiarazioni svizzera
+Dichiarazione svizzera
 Dichiarazione interpretativa relativa all’articolo 2 paragrafo 3
 La Svizzera interpreta la definizione di mina antiuomo come escludente qualsiasi
 mina concepita per esplodere per effetto della presenza, della vicinanza o del contatto di un veicolo, quando munita di dispositivo antimanipolazione.
