@@ -5,13 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080318-it-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080618-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.935.21
 Traduzione1
+
+0.935.21
 
 Statuti
 dell’Organizzazione mondiale del turismo (OMT)
@@ -20,7 +21,7 @@ Approvati dall’Assemblea federale il 18 dicembre 19752
 Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976
 Entrati in vigore per la Svizzera il 12 gennaio 1976
 
-(Stato 18 marzo 2008)
+(Stato 18 dicembre 2015)
 
 Costituzione
 Art. 1
@@ -43,11 +44,11 @@ delle libertà umane fondamentali senza distinzione di razza, sesso, lingua o re
 questo scopo.
 2. Perseguendo questo scopo, l’Organizzazione rivolgerà particolare attenzione agli
 interessi dei paesi in via di sviluppo nel campo turistico.
-
+3. Per affermare il ruolo centrale ch’essa è chiamata a svolgere nel campo turistico,
+l’Organizzazione allestirà e manterrà una cooperazione efficace con gli organi
 RU 1976 96; FF 1975 II 151
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presenteRaccolta.
+Dal testo originale francese.
 2
 RU 1976 94
 
@@ -55,10 +56,8 @@ RU 1976 94
 
 0.935.21
 
-Industria
+Servizi
 
-3. Per affermare il ruolo centrale ch’essa è chiamata a svolgere nel campo turistico,
-l’Organizzazione allestirà e manterrà una cooperazione efficace con gli organi
 competenti delle Nazioni Unite e le sue istituzioni specializzate. A tal fine,
 l’Organizzazione cercherà di allacciare rapporti di cooperazione e partecipazione
 con il Programma delle Nazioni Unite per lo Sviluppo, come organizzazione partecipante e incaricata dell’esecuzione del Programma.
@@ -99,14 +98,14 @@ dello Stato che assume la responsabilità delle loro relazioni esterne, il quale
 pure dichiarare, in loro nome, che tali territori o gruppi di territori accettano gli
 Statuti dell’Organizzazione e gli obblighi inerenti alla qualità di Membro.
 3. Territori o gruppi di territori possono divenire Membri associati dell’Organizzazione se la loro candidatura è preliminarmente approvata dallo Stato Membro che
-2
+assume la responsabilità delle loro relazioni esterne, il quale deve pure dichiarare, in
+loro nome, che tali territori o gruppi di territori accettano gli Statuti dell’Organizza2
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 0.935.21
 
-assume la responsabilità delle loro relazioni esterne, il quale deve pure dichiarare, in
-loro nome, che tali territori o gruppi di territori accettano gli Statuti dell’Organizzazione e gli obblighi inerenti alla qualità di Membro. L’Assemblea deve approvare
+zione e gli obblighi inerenti alla qualità di Membro. L’Assemblea deve approvare
 queste candidature alla maggioranza dei due terzi dei Membri effettivi presenti e
 votanti, con la riserva che la detta maggioranza comprenda la maggioranza dei
 Membri effettivi dell’Organizzazione.
@@ -141,15 +140,14 @@ proprio regolamento, sottoposto all’approvazione dell’Assemblea. Il Comitato
 essere rappresentato alle riunioni dell’Organizzazione. Può chiedere l’iscrizione di
 questioni nell’ordine del giorno di queste riunioni. Può parimente formulare
 raccomandazioni a queste riunioni.
+6. I Membri affiliati possono partecipare, a titolo individuale o raggruppati in seno
+al Comitato dei Membri affiliati, alle attività dell’Organizzazione.
 
 3
 
 0.935.21
 
-Industria
-
-6. I Membri affiliati possono partecipare, a titolo individuale o raggruppati in seno
-al Comitato dei Membri affiliati, alle attività dell’Organizzazione.
+Servizi
 
 Organi
 Art. 8
@@ -190,8 +188,6 @@ qualsiasi oggetto di competenza dell’Organizzazione. Oltre alle attribuzioni c
 
 4
 
-Organizzazione mondiale del turismo – Statuti
-
 a.
 
 Elegge il suo Presidente e i suoi Vicepresidenti;
@@ -204,11 +200,13 @@ c.
 
 Nomina il Segretario generale su raccomandazione del Consiglio;
 
+Organizzazione mondiale del turismo. Statuti
+
+0.935.21
+
 d.
 
 Approva il Regolamento finanziario dell’Organizzazione;
-
-0.935.21
 
 e.
 
@@ -265,12 +263,6 @@ questa.
 4. Il Presidente rappresenta l’Organizzazione durante il suo mandato in tutte le
 manifestazioni in cui questa rappresentanza è necessaria.
 
-5
-
-0.935.21
-
-Industria
-
 Consiglio esecutivo
 Art. 14
 1. Il Consiglio si compone di Membri effettivi eletti dall’Assemblea in ragione di un
@@ -278,6 +270,13 @@ Membro per cinque Membri effettivi, conformemente al Regolamento emanato
 dall’Assemblea, al fine di conseguire una ripartizione geografica giusta ed equa.
 2. Un membro associato, designato dai Membri associati dell’Organizzazione, può
 partecipare ai lavori del Consiglio, senza diritto di voto.
+
+5
+
+0.935.21
+
+Servizi
+
 3. Un rappresentante del Comitato dei Membri affiliati può partecipare lavori del
 Consiglio, senza diritto di voto.
 Art. 15
@@ -293,9 +292,6 @@ Art. 18
 Il Consiglio adotta il suo proprio Regolamento.
 Art. 19
 Il Consiglio, oltre alle funzioni per altro conferitegli nei presenti Statuti:
-
-6
-
 a.
 
 Prende, previa consultazione con il Segretario generale, tutti i provvedimenti
@@ -327,15 +323,17 @@ g.
 
 Esercita qualsiasi altra funzione che possa essergli affidata dall’Assemblea.
 
-Organizzazione mondiale del turismo – Statuti
-
-0.935.21
-
 Art. 20
 Fra le sessione dell’Assemblea e salvo disposizione contraria dei presenti Statuti, il
 Consiglio prende le decisioni d’ordine amministrativo e tecnico che possono essere
 necessarie, nell’ambito delle attribuzioni e delle risorse finanziarie dell’Organizzazione, e fa rapporto alla prossima sessione dell’Assemblea, per approvazione, sulle
 decisioni prese.
+
+6
+
+Organizzazione mondiale del turismo. Statuti
+
+0.935.21
 
 Segretariato
 Art. 21
@@ -368,7 +366,7 @@ funzionari internazionali e rispondono soltanto verso l’Organizzazione.
 
 0.935.21
 
-Industria
+Servizi
 
 Bilancio di previsione e spese
 Art. 25
@@ -403,7 +401,7 @@ e votanti.
 
 8
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 0.935.21
 
@@ -440,7 +438,7 @@ degli Statuti, l’Assemblea può, con risoluzione accettata alla maggioranza de
 
 0.935.21
 
-Industria
+Servizi
 
 terzi dei Membri effettivi presenti e votanti, sospendere questo Membro, privandolo
 dell’esercizio dei diritti e della fruizione dei privilegi inerenti alla qualità di
@@ -477,14 +475,13 @@ Statuti.
 
 10
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 0.935.21
 
 Lingue ed interpretazione
-Art. 38
-Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, lo spagnolo e il
-russo.
+Art. 383
+Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, l’arabo, lo spagnolo e il russo.
 Art. 39
 I testi francese, inglese, spagnolo e russo dei presenti Statuti fanno parimente fede.
 
@@ -510,15 +507,19 @@ gruppi di territori non responsabili delle loro relazioni esterne ma i cui organ
 nazionali del turismo erano Membri effettivi dell’UIOUT al momento dell’accettazione dei presenti Statuti, e che, conseguentemente, hanno diritto alla qualità di
 Membro associato e hanno accettato i presenti Statuti con riserva d’approvazione da
 parte dello Stato che assume la responsabilità delle loro relazioni esterne, possono
-partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
-inerenti alla qualità di Membro associato.
+3
+
+Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 2008
+(RU 2017 3395).
 
 11
 
 0.935.21
 
-Industria
+Servizi
 
+partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
+inerenti alla qualità di Membro associato.
 Art. 44
 A contare dall’entrata in vigore dei presenti Statuti, i diritti e gli obblighi
 dell’UIOUT sono devoluti all’Organizzazione.
@@ -534,7 +535,8 @@ degli organismi ufficiali del turismo:
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali del turismo:
+degli organismi ufficiali
+del turismo:
 
 Georges Faddoul
 
@@ -542,7 +544,7 @@ Robert C. Lonati
 
 12
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 0.935.21
 Allegato
@@ -587,7 +589,7 @@ I Revisori dei conti fanno rapporto al Consiglio e all’Assemblea.
 
 0.935.21
 
-Industria
+Servizi
 
 12. I Membri dell’Organizzazione effettuano il versamento del loro contributo nel
 primo mese dell’esercizio finanziario per cui tale contributo è dovuto. L’importo di
@@ -614,7 +616,8 @@ degli organismi ufficiali del turismo:
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali del turismo:
+degli organismi ufficiali
+del turismo:
 
 Georges Faddoul
 
@@ -624,9 +627,9 @@ Robert C. Lonati
 
 0.935.21
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
-Campo d'applicazione il 18 marzo 20083
+Campo d’applicazione il 18 dicembre 20154
 Stati partecipanti
 
 Ratifica
@@ -647,9 +650,10 @@ Azerbaigian
 Bahamas
 Bahrein
 Bangladesh
+Barbados
 Belarus
 Belgio
-Comunità fiammingaa
+Comunità fiamminga a
 Benin
 Bhutan
 Bolivia
@@ -662,14 +666,13 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
 Cina
-Hong Konga b
-Macaoa c
+Hong Kong a b
+Macao a c
 
 8 maggio
 4 giugno
@@ -685,6 +688,7 @@ Macaoa c
 24 maggio
 29 settembre
 19 febbraio
+17 settembre
 9 giugno
 
 1973
@@ -701,6 +705,7 @@ Macaoa c
 2005
 2001
 1975
+2015
 2005
 
 2 gennaio
@@ -717,6 +722,7 @@ Macaoa c
 24 maggio
 29 settembre
 19 febbraio
+17 settembre
 14 giugno
 
 1975
@@ -733,6 +739,7 @@ Macaoa c
 2005
 2001
 1975
+2015
 2005
 
 24 ottobre
@@ -748,7 +755,6 @@ Macaoa c
 30 ottobre
 24 aprile
 28 novembre
-28 gennaio
 29 settembre
 8 febbraio
 10 settembre
@@ -770,7 +776,6 @@ Macaoa c
 1974
 1972
 1973
-2000
 2001
 1993 S
 1985
@@ -792,7 +797,6 @@ Macaoa c
 2 gennaio
 2 gennaio
 2 gennaio
-28 gennaio
 29 settembre
 1° gennaio
 26 settembre
@@ -814,7 +818,6 @@ Macaoa c
 1975
 1975
 1975
-2000
 2001
 1993
 1985
@@ -823,18 +826,20 @@ Macaoa c
 1999
 1981
 
-3
+4
 
 Entrata in vigore
 
-Una versione del campo di applicazione aggiornata è pubblicata sul Sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986, 2005
+2097, 2008 2385 e 2016 469.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
 0.935.21
 
-Industria
+Servizi
 
 Stati partecipanti
 
@@ -1063,7 +1068,7 @@ Entrata in vigore
 
 0.935.21
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 Stati partecipanti
 
@@ -1071,13 +1076,15 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Kenya
 Kirghizistan
 Kuwait
 Laos
 Lesotho
-Lettonia
 Libano
+Liberia
 Libia
 Lituania
 Macedonia
@@ -1091,6 +1098,7 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Myanmar
 Moldova
 Monaco
 Mongolia
@@ -1103,24 +1111,22 @@ Niger
 Nigeria
 Oman
 Paesi Bassi
-Antille olandesia
-Arubaa
+Aruba a
+Curaçao a
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba) a
+Sint Maartena
 Pakistan
 Panama
 Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Maderaa
 
 24 settembre
 2 settembre
 3 marzo
 27 settembre
 11 luglio
-1° gennaio
 18 giugno
+14 ottobre
 21 aprile
 26 settembre
 21 ottobre
@@ -1134,6 +1140,7 @@ Maderaa
 9 luglio
 26 luglio
 20 novembre
+1° giugno
 2 settembre
 5 maggio
 27 marzo
@@ -1146,26 +1153,16 @@ Maderaa
 22 settembre
 20 gennaio
 10 maggio
-19 febbraio
 14 agosto
-2 aprile
-17 ottobre
-2 dicembre
-26 giugno
-30 maggio
-10 febbraio
-11 novembre
-21 novembre
-
-Entrata in vigore
+19 febbraio
 
 1971
 1993
 2003
 1973
 1980
-2005
 1974
+2011
 1977
 2003
 1995
@@ -1179,6 +1176,7 @@ Entrata in vigore
 1976
 1973
 1970
+2012
 1993
 2000
 1990
@@ -1191,24 +1189,16 @@ Entrata in vigore
 1971
 2004
 1976
-1979
 1987
-1971
-1996
-2005
-1992
-1974
-1976
-1976
-1994
+1979
 
 2 gennaio
 8 ottobre
 3 marzo
 2 gennaio
 17 settembre
-1° gennaio
 2 gennaio
+14 ottobre
 21 aprile
 6 ottobre
 21 ottobre
@@ -1222,6 +1212,7 @@ Entrata in vigore
 9 luglio
 2 gennaio
 2 gennaio
+1° giugno
 8 ottobre
 1° gennaio
 27 marzo
@@ -1234,24 +1225,16 @@ Entrata in vigore
 2 gennaio
 1° luglio
 10 maggio
-5 settembre
 1° ottobre
-2 gennaio
-17 ottobre
-2 dicembre
-26 giugno
-2 gennaio
-10 febbraio
-11 novembre
-21 ottobre
+5 settembre
 
 1975
 1993
 2003
 1975
 1981
-2005
 1975
+2011
 1977
 2003
 1995
@@ -1265,6 +1248,7 @@ Entrata in vigore
 1976
 1975
 1975
+2012
 1993
 2001
 1990
@@ -1277,22 +1261,38 @@ Entrata in vigore
 1975
 2004
 1976
-1979
 1987
+1979
+
+19 febbraio
+19 febbraio
+2 aprile
+17 ottobre
+2 dicembre
+
+1979
+1979
+1971
+1996
+2005
+
+5 settembre
+5 settembre
+2 gennaio
+17 ottobre
+2 dicembre
+
+1979
+1979
 1975
 1996
 2005
-1992
-1975
-1976
-1976
-1995
 
 17
 
 0.935.21
 
-Industria
+Servizi
 
 Stati partecipanti
 
@@ -1300,14 +1300,19 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Paraguay
+Perù
+Polonia
+Portogallo
+Madera a
 Qatar
-Regno Unito
 Rep. Centrafricana
 Romania
 Ruanda
 Russia
+Samoa
 San Marino
-Santa Sede
+Santa Sede d
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1319,7 +1324,7 @@ Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
-Portoricoa
+Portorico a
 Sudafrica
 Sudan
 Svizzera
@@ -1329,6 +1334,7 @@ Tanzania
 Thailandia
 Timor-Leste
 Togo
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -1336,17 +1342,18 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Yemen
 
+26 giugno
+30 maggio
+10 febbraio
+11 novembre
+21 novembre
 1° gennaio
-25 novembre
 29 settembre
 13 settembre
 6 giugno
 29 dicembre
+17 settembre
 20 luglio
 25 settembre
 9 dicembre
@@ -1360,12 +1367,17 @@ Yemen
 4 luglio
 5 dicembre
 
+1992
+1974
+1976
+1976
+1994
 2002
-2005
 1995
 1974
 1975
 1975
+2015
 1971
 1973
 1983
@@ -1379,12 +1391,17 @@ Yemen
 1974
 1972
 
+26 giugno
+2 gennaio
+10 febbraio
+11 novembre
+21 ottobre
 1° gennaio
-25 novembre
 21 ottobre
 2 gennaio
 6 giugno
 29 dicembre
+17 settembre
 2 gennaio
 2 gennaio
 26 settembre
@@ -1398,12 +1415,17 @@ Yemen
 2 gennaio
 2 gennaio
 
+1992
+1975
+1976
+1976
+1995
 2002
-2005
 1995
 1975
 1975
 1975
+2015
 1975
 1975
 1985
@@ -1432,6 +1454,7 @@ Yemen
 22 maggio
 2 dicembre
 16 aprile
+22 aprile
 29 maggio
 6 novembre
 24 settembre
@@ -1439,16 +1462,13 @@ Yemen
 12 dicembre
 8 settembre
 18 maggio
-2 settembre
-20 giugno
-26 marzo
-9 marzo
 
 2007
 1972
 1996
 2005
 1975
+2013
 1972
 1973
 1993
@@ -1456,10 +1476,6 @@ Yemen
 1974
 1975
 1977
-1993
-1974
-1981
-1971
 
 20 maggio
 12 aprile
@@ -1471,6 +1487,7 @@ Yemen
 1° giugno
 2 dicembre
 16 aprile
+22 aprile
 2 gennaio
 2 gennaio
 8 ottobre
@@ -1478,10 +1495,6 @@ Yemen
 2 gennaio
 8 settembre
 18 maggio
-8 ottobre
-2 gennaio
-17 settembre
-2 gennaio
 
 2002
 1994
@@ -1493,6 +1506,7 @@ Yemen
 1996
 2005
 1975
+2013
 1975
 1975
 1993
@@ -1500,10 +1514,6 @@ Yemen
 1975
 1975
 1977
-1993
-1975
-1981
-1975
 
 18
 
@@ -1511,7 +1521,7 @@ Entrata in vigore
 
 0.935.21
 
-Organizzazione mondiale del turismo – Statuti
+Organizzazione mondiale del turismo. Statuti
 
 Stati partecipanti
 
@@ -1519,32 +1529,59 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+2 settembre
+8 ottobre
+20 giugno
+26 marzo
+9 marzo
 31 agosto
 30 giugno
 
 a
 b
 c
+d
 
 Entrata in vigore
 
+1993
+2009
+1974
+1981
+1971
 1973
 1981
 
+8 ottobre
+8 ottobre
+2 gennaio
+17 settembre
+2 gennaio
 2 gennaio
 17 settembre
 
+1993
+2009
+1975
+1981
+1975
 1975
 1981
 
 Membro associato in applicazione dell’art. 6 par. 2.
-Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale
-(RAS) della Repubblica Popolare Cinese.
-Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS)
-della Repubblica Popolare Cinese.
+Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
+Repubblica Popolare Cinese.
+Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della
+Repubblica Popolare Cinese.
+Membro osservatore permanente e non uno Stato parte degli Statuti dell’OMT.
 
 19
 
@@ -1552,4 +1589,4 @@ della Repubblica Popolare Cinese.
 
 20
 
-Industria
+Servizi
