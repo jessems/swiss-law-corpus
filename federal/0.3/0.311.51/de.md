@@ -4,8 +4,8 @@ sr: "0.311.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105"
 title: "Internationales Abkommen vom 20. April 1929 zur Bekämpfung der Falschmünzerei (mit Prot.)"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20040701-de-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20080618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20080618-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,19 +20,27 @@ Von der Bundesversammlung genehmigt am 5. Oktober 19482
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1948
 In Kraft getreten für die Schweiz am 1. April 1949
 
-(Stand am 14. September 2004)
+(Stand am 18. Juni 2008)
 
-Seine Majestät der König von Albanien, der Deutsche Reichspräsident, der Präsident der Vereinigten Staaten von Amerika, der Bundespräsident der Republik Österreich, Seine Majestät der König der Belgier, Seine Majestät der König von Grossbritannien, Irland und der britischen überseeischen Besitzungen, Kaiser von Indien,
-Seine Majestät der König der Bulgaren, der Präsident der Nationalregierung der
-Republik China, der Präsident der Republik Kolumbien, der Präsident der Republik
-Kuba, Seine Majestät der König von Dänemark, der Präsident der Republik Polen
-für die Freie Stadt Danzig, Seine Majestät der König von Spanien, der Präsident der
-Französischen Republik, der Präsident der Griechischen Republik, Seine Durchlaucht der Reichsverweser des Königreichs Ungarn, Seine Majestät der König von
-Italien, Seine Majestät der Kaiser von Japan, Ihre Königliche Hoheit die Grossherzogin von Luxemburg, Seine Durchlaucht der Fürst von Monaco, Seine Majestät der
-König von Norwegen, der Präsident der Republik Panama, Ihre Majestät die Königin der Niederlande, der Präsident der Republik Polen, der Präsident der Portugiesischen Republik, Seine Majestät der König von Rumänien, Seine Majestät der
-König der Serben, Kroaten und Slowenen, das Zentralexekutivkomitee der Union der
-Sozialistischen Sowjetrepubliken, der Schweizerische Bundesrat, der Präsident der
-Tschechoslowakischen Republik,
+Seine Majestät der König von Albanien, der Deutsche Reichspräsident,
+der Präsident der Vereinigten Staaten von Amerika, der Bundespräsident
+der Republik Österreich, Seine Majestät der König der Belgier, Seine Majestät
+der König von Grossbritannien, Irland und der britischen überseeischen
+Besitzungen, Kaiser von Indien, Seine Majestät der König der Bulgaren,
+der Präsident der Nationalregierung der Republik China, der Präsident
+der Republik Kolumbien, der Präsident der Republik Kuba, Seine Majestät
+der König von Dänemark, der Präsident der Republik Polen für die Freie Stadt
+Danzig, Seine Majestät der König von Spanien, der Präsident der Französischen
+Republik, der Präsident der Griechischen Republik, Seine Durchlaucht
+der Reichsverweser des Königreichs Ungarn, Seine Majestät der König von Italien,
+Seine Majestät der Kaiser von Japan, Ihre Königliche Hoheit die Grossherzogin von
+Luxemburg, Seine Durchlaucht der Fürst von Monaco, Seine Majestät
+der König von Norwegen, der Präsident der Republik Panama, Ihre Majestät
+die Königin der Niederlande, der Präsident der Republik Polen, der Präsident
+der Portugiesischen Republik, Seine Majestät der König von Rumänien,
+Seine Majestät der König der Serben, Kroaten und Slowenen,
+das Zentralexekutivkomitee der Union der Sozialistischen Sowjetrepubliken,
+der Schweizerische Bundesrat, der Präsident der Tschechoslowakischen Republik,
 haben in dem Bestreben, die Verhütung und Bestrafung der Falschmünzerei immer
 wirksamer zu gestalten, zu ihren Bevollmächtigten ernannt:
 (Es folgen die Namen der Bevollmächtigten)
@@ -44,7 +52,7 @@ AS 1949 II 1082; BBl 1948 II 261
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-SR 351.55
+AS 1949 II 1081
 
 1
 
@@ -70,7 +78,8 @@ wer betrügerisch falsches oder verfälschtes Geld in Umlauf bringt;
 
 3.
 
-wer falsches oder verfälschtes Geld, das er als solches erkennt, einführt, annimmt oder sich verschafft, um es in Umlauf zu bringen;
+wer falsches oder verfälschtes Geld, das er als solches erkennt, einführt,
+annimmt oder sich verschafft, um es in Umlauf zu bringen;
 
 4.
 
@@ -78,18 +87,20 @@ wer eine dieser strafbaren Handlungen zu begehen versucht und wer vorsätzlich d
 
 5.
 
-wer betrügerisch Gerätschaften oder andere Gegenstände, die ihrer Beschaffenheit nach zur Fälschung oder Verfälschung von Geld bestimmt sind, anfertigt, annimmt oder sich verschafft.
+wer betrügerisch Gerätschaften oder andere Gegenstände, die ihrer Beschaffenheit nach zur Fälschung oder Verfälschung von Geld bestimmt sind,
+anfertigt, annimmt oder sich verschafft.
 
 Art. 4
-Werden die im Artikel 3 bezeichneten Handlungen in verschiedenen Ländern begangen, so soll jede von ihnen als selbständiges Verbrechen gelten.
+Werden die im Artikel 3 bezeichneten Handlungen in verschiedenen Ländern
+begangen, so soll jede von ihnen als selbständiges Verbrechen gelten.
 Art. 5
 In den Strafbestimmungen gegen die im Artikel 3 bezeichneten Handlungen soll
 zwischen inländischem und ausländischem Geld nicht unterschieden werden; diese
 Gleichstellung darf nicht davon abhängig gemacht werden, dass gesetzlich oder vertraglich die Gegenseitigkeit gesichert ist.4
 Art. 6
 Länder, die grundsätzlich auch Auslandstaten für die Strafschärfung wegen Rückfalls berücksichtigen, sollen eine Verurteilung, die im Ausland wegen einer nach
-Artikel 3 strafbaren Handlung ausgesprochen ist, nach Massgabe ihrer inneren Gesetzgebung als rückfallbegründend anerkennen.
-
+Artikel 3 strafbaren Handlung ausgesprochen ist, nach Massgabe ihrer inneren
+Gesetzgebung als rückfallbegründend anerkennen.
 3
 4
 
@@ -106,7 +117,8 @@ Art. 7
 Soweit die innere Gesetzgebung eines Landes dritten Personen eine Beteiligung am
 Strafverfahren gestattet, sollen ausländische Beteiligte, und zwar gegebenenfalls
 auch der vertragschliessende Teil, dessen Geld gefälscht oder verfälscht worden ist,
-alle Rechte ausüben können, die nach den Gesetzen des Landes, in dem der Fall abgeurteilt wird, den Inländern zustehen.
+alle Rechte ausüben können, die nach den Gesetzen des Landes, in dem der Fall
+abgeurteilt wird, den Inländern zustehen.
 Art. 8
 Länder, die grundsätzlich die Auslieferung ihrer eigenen Staatsangehörigen nicht
 zulassen, sollen einen Staatsangehörigen, wenn er im Ausland eine nach Artikel 3
@@ -116,9 +128,11 @@ Diese Bestimmung findet keine Anwendung, wenn unter entsprechenden Umständen
 die Auslieferung eines Ausländers nicht bewilligt werden könnte.
 Art. 9
 Ein Ausländer, der eine nach Artikel 3 strafbare Handlung im Ausland begangen hat
-und sich im Gebiet eines Landes befindet, dessen Gesetzgebung als allgemeine Regel die Strafverfolgung von Auslandstaten zulässt, soll ebenso bestraft werden, wie
-wenn er die Tat im Gebiet dieses Landes begangen hätte.
-Die Pflicht zur Strafverfolgung besteht nur, wenn ein Ersuchen um Auslieferung gestellt worden ist und der ersuchte Staat wegen eines Umstandes, der mit der Tat
+und sich im Gebiet eines Landes befindet, dessen Gesetzgebung als allgemeine
+Regel die Strafverfolgung von Auslandstaten zulässt, soll ebenso bestraft werden,
+wie wenn er die Tat im Gebiet dieses Landes begangen hätte.
+Die Pflicht zur Strafverfolgung besteht nur, wenn ein Ersuchen um Auslieferung
+gestellt worden ist und der ersuchte Staat wegen eines Umstandes, der mit der Tat
 selbst nicht zusammenhängt, die Auslieferung nicht durchführen kann.
 Art. 10
 Die im Artikel 3 bezeichneten strafbaren Handlungen sind ohne weiteres als Taten,
@@ -131,7 +145,7 @@ Für die Bewilligung der Auslieferung soll das Recht des ersuchten Landes massge
 
 5
 
-Siehe Art. 6 StGB (SR 311.0).
+Siehe Art. 7 StGB (SR 311.0).
 
 3
 
@@ -140,10 +154,10 @@ Siehe Art. 6 StGB (SR 311.0).
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Art. 11
-Falsches und verfälschtes Geld, die Gerätschaften und die andern im Artikel 3 Ziffer
-5 bezeichneten Gegenstände sollen beschlagnahmt und eingezogen werden. Auf entsprechendes Ersuchen sollen das Geld, die Gerätschaften und die sonstigen Gegenstände nach der Einziehung an die Regierung oder Ausgabebank, um deren Geld es
-sich handelt, herausgegeben werden; ausgenommen sind die Beweisstücke, die nach
-den Gesetzen des Landes, in dem die Strafverfolgung stattgefunden hat, bei den
+Falsches und verfälschtes Geld, die Gerätschaften und die andern im Artikel 3 Ziffer 5 bezeichneten Gegenstände sollen beschlagnahmt und eingezogen werden. Auf
+entsprechendes Ersuchen sollen das Geld, die Gerätschaften und die sonstigen Gegenstände nach der Einziehung an die Regierung oder Ausgabebank, um deren Geld
+es sich handelt, herausgegeben werden; ausgenommen sind die Beweisstücke, die
+nach den Gesetzen des Landes, in dem die Strafverfolgung stattgefunden hat, bei den
 Akten oder in den Archiven verwahrt werden müssen, und die Musterstücke, deren
 Übersendung an die im Artikel 12 genannte Zentralstelle zweckmässig erscheint.
 Auf jeden Fall sollen alle diese Gegenstände unbrauchbar gemacht werden.6
@@ -171,7 +185,8 @@ Die Zentralstellen der einzelnen Länder sollen unmittelbar miteinander verkehre
 Art. 14
 Jede Zentralstelle soll in dem ihr zweckdienlich erscheinenden Umfang den Zentralstellen der anderen Länder eine Sammlung von entwerteten echten Musterstücken
 des in ihrem Land umlaufenden Geldes übermitteln.
-In gleichem Umfang soll sie den ausländischen Zentralstellen regelmässig unter Angabe aller erforderlichen Einzelheiten mitteilen:
+In gleichem Umfang soll sie den ausländischen Zentralstellen regelmässig unter
+Angabe aller erforderlichen Einzelheiten mitteilen:
 a)
 
 jede neue Ausgabe von Geld in ihrem Lande;
@@ -188,10 +203,10 @@ zweckdienlich erscheinenden Umfang den ausländischen Zentralstellen mitteilen:
 
 4
 
-Siehe die Art. 58 und 249 StGB (SR 311.0).
+Siehe die Art. 69 und 249 StGB (SR 311.0).
 Als schweizerische Zentralstelle im Sinne dieses Artikels wurde das Bundesamt für
-Polizei bezeichnet (Art. 2 des BB vom 5. Okt. 1948 – SR 351.55; Art. 4a der
-Publikationsverordnung vom 15. Juni 1998 - SR 170.512.1 angepasst).
+Polizei bezeichnet (Art. 2 des BB vom 5. Okt. 1948 – AS 1949 II 1081; Die Bezeichnung
+der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 – SR 170.512.1 – angepasst.).
 
 Bekämpfung der Falschmünzerei
 
@@ -235,7 +250,9 @@ c)
 
 durch Vermittlung des diplomatischen oder konsularischen Vertreters des
 ersuchenden Landes im ersuchten Lande; dieser Vertreter sendet das Ersuchen um Rechtshilfe unmittelbar an die zuständige oder an die von der
-Regierung des ersuchten Landes bezeichnete Gerichtsbehörde und erhält unmittelbar von dieser Behörde die Schriftstücke über die Erledigung des Ersuchens.
+Regierung des ersuchten Landes bezeichnete Gerichtsbehörde und erhält
+unmittelbar von dieser Behörde die Schriftstücke über die Erledigung des
+Ersuchens.
 
 In den Fällen a und c soll stets gleichzeitig eine Abschrift des Ersuchens an die
 oberste Behörde des ersuchten Landes übersandt werden.
@@ -250,7 +267,8 @@ Wenn nichts anderes vereinbart ist, soll das Rechtshilfeersuchen in der Sprache 
 ersuchenden Behörde abgefasst werden mit der Massgabe, dass das ersuchte Land
 die Beifügung einer von der ersuchenden Behörde beglaubigten Übersetzung in
 seine eigene Sprache verlangen kann.
-Jeder vertragschliessende Teil wird jedem anderen vertragschliessenden Teil bekanntgeben, welche der vorerwähnten Arten der Übermittlung von Rechtshilfeersuchen er ihm gestattet.
+Jeder vertragschliessende Teil wird jedem anderen vertragschliessenden Teil
+bekanntgeben, welche der vorerwähnten Arten der Übermittlung von Rechtshilfeersuchen er ihm gestattet.
 Solange eine solche Bekanntgabe durch einen vertragschliessenden Teil nicht erfolgt
 ist, behält es bei der bisherigen Art der Übermittlung von Rechtshilfeersuchen sein
 Bewenden.
@@ -337,10 +355,12 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Art. 23
 Die Ratifikation dieses Abkommens durch einen vertragschliessenden Teil oder sein
-Beitritt zu dem Abkommen setzt voraus, dass sich seine Gesetzgebung und der Aufbau seiner Verwaltung im Einklang mit den in dem Abkommen enthaltenen Bestimmungen befinden.
+Beitritt zu dem Abkommen setzt voraus, dass sich seine Gesetzgebung und der Aufbau seiner Verwaltung im Einklang mit den in dem Abkommen enthaltenen
+Bestimmungen befinden.
 Art. 24
 Sofern ein vertragschliessender Teil bei der Unterzeichnung, bei der Ratifikation
-oder bei dem Beitritt nichts anderes erklärt, gelten die Bestimmungen dieses Abkommens nicht für seine Kolonien, überseeischen Gebiete, Protektorate oder die
+oder bei dem Beitritt nichts anderes erklärt, gelten die Bestimmungen dieses
+Abkommens nicht für seine Kolonien, überseeischen Gebiete, Protektorate oder die
 unter seiner Oberhoheit oder seinem Mandat stehenden Gebiete.
 Die vertragschliessenden Teile behalten sich jedoch vor, dem Abkommen nach den
 Bestimmungen der Artikel 21 und 23 für ihre Kolonien, überseeischen Gebiete,
@@ -379,7 +399,8 @@ Bekämpfung der Falschmünzerei
 
 Zu Urkund dessen haben die vorgenannten Bevollmächtigten dieses Abkommen
 unterzeichnet.
-Geschehen in Genf, am zwanzigsten April neunzehnhundertneunundzwanzig, in einer einzigen Ausfertigung, die im Archiv des Sekretariats des Völkerbunds17 hinterlegt bleibt und in beglaubigter Abschrift allen Mitgliedern des Völkerbunds und
+Geschehen in Genf, am zwanzigsten April neunzehnhundertneunundzwanzig, in
+einer einzigen Ausfertigung, die im Archiv des Sekretariats des Völkerbunds17 hinterlegt bleibt und in beglaubigter Abschrift allen Mitgliedern des Völkerbunds und
 den im Artikel 20 bezeichneten Nichtmitgliedstaaten zugehen wird.
 (Es folgen die Unterschriften)
 
@@ -419,11 +440,13 @@ da dort der gesetzgebenden Gewalt die Zuständigkeit fehlt, die diesem Artikel e
 der Ausgang der Verhandlungen über die Abschaffung der Konsulargerichtsbarkeit,
 die noch zugunsten der Staatsangehörigen einiger Mächte besteht, ungewiss ist, da
 Artikel 10 eine allgemeine Verpflichtung für die Regierung enthält, die Auslieferung
-eines Ausländers zu bewilligen, der von einem dritten Staat der Falschmünzerei beschuldigt ist.
-3. Die Abordnung der Union der Sozialistischen Sowjetrepubliken behält ihrer Regierung hinsichtlich des Artikels 20 das Recht vor, die Ratifikationsurkunde, wenn
-ihr das angezeigt erscheint, einem anderen Signatarstaat mitzuteilen, damit dieser
-eine Abschrift der Urkunde dem Generalsekretär des Völkerbunds zur Bekanntgabe
-an alle Signatar- oder beitretenden Staaten übermittelt.
+eines Ausländers zu bewilligen, der von einem dritten Staat der Falschmünzerei
+beschuldigt ist.
+3. Die Abordnung der Union der Sozialistischen Sowjetrepubliken behält ihrer
+Regierung hinsichtlich des Artikels 20 das Recht vor, die Ratifikationsurkunde,
+wenn ihr das angezeigt erscheint, einem anderen Signatarstaat mitzuteilen, damit
+dieser eine Abschrift der Urkunde dem Generalsekretär des Völkerbunds zur
+Bekanntgabe an alle Signatar- oder beitretenden Staaten übermittelt.
 
 10
 
@@ -434,11 +457,13 @@ Bekämpfung der Falschmünzerei
 III. Erklärungen
 Schweiz
 Bei Unterzeichnung des Abkommens hat der Vertreter der Schweiz folgende Erklärung abgegeben:
-«Der Schweizerische Bundesrat kann hinsichtlich der strafrechtlichen Bestimmungen des Abkommens keine Verpflichtung übernehmen, solange
+«Der Schweizerische Bundesrat kann hinsichtlich der strafrechtlichen
+Bestimmungen des Abkommens keine Verpflichtung übernehmen, solange
 nicht die Frage der Einführung eines einheitlichen schweizerischen Strafgesetzbuchs18 in bejahendem Sinne entschieden ist; er weist deshalb darauf
 hin, dass die Ratifikation des Abkommens nicht innerhalb einer bestimmten
 Frist erfolgen kann.
-Der Schweizerische Bundesrat ist jedoch bereit, nach Massgabe seiner Zuständigkeit die verwaltungsrechtlichen Bestimmungen des Abkommens
+Der Schweizerische Bundesrat ist jedoch bereit, nach Massgabe seiner
+Zuständigkeit die verwaltungsrechtlichen Bestimmungen des Abkommens
 durchzuführen, sobald dieses nach Artikel 25 in Kraft tritt.»
 Union der Sozialistischen Sowjetrepubliken
 Bei Unterzeichnung des Abkommens hat der Vertreter der Union der Sozialistischen
@@ -453,8 +478,6 @@ Soweit dieses Protokoll Verpflichtungen zwischen den vertragschliessenden Teilen
 erzeugt, hat es dieselbe Wirksamkeit, rechtliche Bedeutung und Geltungsdauer wie
 das heute abgeschlossene Abkommen, von dem es einen wesentlichen Bestandteil
 bildet.
-Zu Urkund dessen haben die Unterzeichneten dieses Protokoll mit ihrer Unterschrift
-versehen.
 
 18
 
@@ -466,7 +489,10 @@ Das Schweizerische Strafgesetzbuch ist am 1. Jan. 1942 in Kraft getreten.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geschehen in Genf, am zwanzigsten April neunzehnhundertneunundzwanzig, in einer einzigen Ausfertigung, die im Archiv des Sekretariats des Völkerbunds19 hinterlegt wird; gleichlautende Abschrift wird allen Mitgliedern des Völkerbunds und
+Zu Urkund dessen haben die Unterzeichneten dieses Protokoll mit ihrer Unterschrift
+versehen.
+Geschehen in Genf, am zwanzigsten April neunzehnhundertneunundzwanzig, in
+einer einzigen Ausfertigung, die im Archiv des Sekretariats des Völkerbunds19 hinterlegt wird; gleichlautende Abschrift wird allen Mitgliedern des Völkerbunds und
 allen auf der Konferenz vertretenen Nichtmitgliedstaaten zugehen.
 (Es folgen die Unterschriften)
 
@@ -480,15 +506,19 @@ Siehe Fussnote in Art. 21 des Abkommens.
 
 Bekämpfung der Falschmünzerei
 
-Geltungsbereich des Abkommens am 1. Juli 2004
+Geltungsbereich am 18. Juni 200820
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Algerien*
+Andorra*
 Australien
 Bahamas
 Belarus*
@@ -521,183 +551,150 @@ Kuba
 Kuwait
 Lettland
 Libanon
+Liberia
 Litauen
 Luxemburg*
-Malawi
-Malaysia*
-Mali
-Marokko*
-Mauritius
 
 15. Juli
-17. März
-5. Januar
-9. Juli
-23. August
-6. Juni
-17. März
-1. Juli
-22. Mai
-8. Dezember
-23. Mai
-19. Februar
-3. Oktober
-25. September
-30. August
-25. März
-25. September
-28. März
-11. August
-20. Juli
-9. Juli
-19. Mai
-3. August
-14. Mai
-24. Juli
-10. Februar
-27. Dezember
-10. November
-9. Juni
-30. Dezember
-13. Juni
-9. Dezember
-22. Juli
-6. Oktober
-2. April
-14. März
-18. November
-4. Juli
-6. Januar
-4. Mai
-18. Juli
-
-In-Kraft-Treten
-
 1957 B
+17. März
 1965 B
+3. Oktober
+2007 B
+5. Januar
 1982 B
+9. Juli
 1975 N
+23. August
 2001 N
+6. Juni
 1932
+17. März
 1966 B
+1. Juli
 1938 B
+22. Mai
 1930
+8. Dezember 1964 B
+23. Mai
 1964 B
-1964 B
+19. Februar
 1931
+3. Oktober
 1933
-1937 B
+25. September 1937 B
+30. August
 1930 B
+25. März
 1971 N
-1936 B
+25. September 1936 B
+28. März
 1958
+11. August
 1964 B
+20. Juli
 2000 B
+9. Juli
 1964 B
+19. Mai
 1931
+3. August
 1982 B
+14. Mai
 1965 B
+24. Juli
 1934 B
+10. Februar
 1965 B
-1935
-1977 B
+27. Dezember 1935
+10. November 1977 B
+9. Juni
 1932
-2003 N
+30. Dezember 2003 N
+13. Juni
 1933
-1968 B
+9. Dezember 1968 B
+22. Juli
 1939 B
+6. Oktober
 1966 B
+16. September 2005 B
+2. April
 2004 B
+14. März
 2002
-1965 B
-1972 B
-1970 B
-1976 B
-1969
 
 13. Oktober
-15. Juni
-5. April
-10. Juli
-25. Dezember
-4. September
-15. Juni
-29. September
-22. Februar
-8. März
-23. August
-1. Januar
-1. Januar
-24. Dezember
-22. Februar
-10. Oktober
-24. Dezember
-26. Juni
-9. November
-18. Oktober
-7. Oktober
-17. August
-1. November
-12. August
-22. Oktober
-11. Mai
-26. März
-8. Februar
-7. September
-8. Oktober
-11. September
-9. März
-20. Oktober
-4. Januar
-1. Juli
-12. Juni
-16. Februar
-2. Oktober
-6. April
-2. August
-12. März
-
 1957
+15. Juni
 1965
+1. Januar
+2008
+5. April
 1982
+10. Juli
 1973
-1991
-1932
+25. Dezember 1991
+4. September 1932
+15. Juni
 1966
-1938
+29. September 1938
+22. Februar
 1931
+8. März
 1965
+23. August
 1964
+1. Januar
 1933
+1. Januar
 1934
-1937
+24. Dezember 1937
+22. Februar
 1931
+10. Oktober
 1970
-1936
+24. Dezember 1936
+26. Juni
 1958
-1964
+9. November 1964
+18. Oktober
 2000
+7. Oktober
 1964
+17. August
 1931
-1982
+1. November 1982
+12. August
 1965
+22. Oktober
 1934
+11. Mai
 1965
+26. März
 1936
+8. Februar
 1978
-1932
+7. September 1932
+8. Oktober
 1991
-1933
+11. September 1933
+9. März
 1969
+20. Oktober
 1939
+4. Januar
 1967
+15. Dezember 2005
+1. Juli
 2004
+12. Juni
 2002
-1966
-1972
-1970
-1976
-1969
+
+20
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -709,8 +706,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Malawi
+Malaysia*
+Mali
+Marokko*
+Mauritius
+Mazedonien
 Mexiko
 Monaco
 Niederlande
@@ -723,16 +729,17 @@ Philippinen*
 Polen
 Portugal
 Rumänien
-Russland*
+Russland
 Salomoninseln
 San Marino
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Simbabwe
 Singapur
 Slowakei
+Slowenien
 Spanien
 Sri Lanka
 Südafrika
@@ -746,194 +753,175 @@ Ungarn
 Vatikanstadt
 Vereinigtes Königreich
 Anguilla
-Antigua und Barbuda
 Bermudas
 Britische Jungferninseln
-Falklandinseln
-Gibraltar
-Montserrat
-St. Christoph und Nevis
-(St. Kitts und Nevis)
 
-30. März
-21. Oktober
-30. April
-22. März
-5. Mai
-16. März
-25. Juni
-11. Mai
-5. Mai
-15. Juni
-18. September
-7. März
-13. Juli
-3. September
-18. Oktober
-15. März
-30. Dezember
-25. August
-24. November
-1. Dezember
-12. Februar
-28. Mai
-28. April
-2. Juni
-29. August
-14. August
-6. Juni
-3. Oktober
-9. Februar
-21. Januar
-15. April
-14. Juni
-1. März
-28. Juli
-13. Oktober
-13. Oktober
-13. Oktober
-13. Oktober
-13. Oktober
-13. Oktober
-13. Oktober
-
-1936 B
-1931
-1932
-1954
-1969 B
-1931
-1931
+18. November 1965 B
+4. Juli
+1972 B
+6. Januar
 1970 B
-1971 B
-1934
-1930
-1939
-1931
-1981
-1967 B
-2001 B
-1948
-1965 B
-1930
-1998 N
-1979 N
-1993 N
-1930
-1967 B
-1967 B
-1964 N
-1963 B
-1978 B
-1996 N
-1937 B
-1965 B
-1933
-1965 B
-1959
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-1960 B
-
-28. Juni
-19. Januar
-29. Juli
-20. Juni
-3. August
-14. Juni
-23. September
-9. August
-3. August
-13. September
-22. Februar
-5. Juni
-11. Oktober
-7. Juli
-16. Januar
-13. Juni
-1. April
-23. November
-22. Februar
-18. April
-9. August
-1. Januar
-22. Februar
-31. August
-27. November
-20. Juni
-4. September
-1. Januar
-1. Januar
-21. April
-14. Juli
-12. September
-30. Mai
-26. Oktober
-11. Januar
-11. Januar
-11. Januar
-11. Januar
-11. Januar
-11. Januar
-11. Januar
-
-1936
-1932
-1932
-1954
+4. Mai
+1976 B
+18. Juli
 1969
+7. März
+2005 N
+30. März
+1936 B
+21. Oktober
 1931
+30. April
+1932
+22. März
+1954
+5. Mai
+1969 B
+16. März
 1931
-1970
-1971
+25. Juni
+1931
+11. Mai
+1970 B
+5. Mai
+1971 B
+15. Juni
 1934
-1931
+18. September 1930
+7. März
 1939
+13. Juli
 1931
-1978
-1968
-2001
-1949
-1965
-1931
-1980
-1965
-1993
-1931
-1967
-1967
-1959
-1963
-1979
-1993
-1937
-1965
+3. September 1981
+18. Oktober
+1967 B
+15. März
+2001 B
+30. Dezember 1948
+25. August
+1965 B
+24. November 1930
+1. Dezember 1998 N
+12. Februar
+1979 N
+28. Mai
+1993 N
+9. Mai
+2006 N
+28. April
+1930
+2. Juni
+1967 B
+29. August
+1967 B
+14. August
+1964 N
+6. Juni
+1963 B
+3. Oktober
+1978 B
+9. Februar
+1996 N
+21. Januar
+1937 B
+15. April
+1965 B
+14. Juni
 1933
-1965
+1. März
+1965 B
+28. Juli
 1959
-1961
-1961
-1961
-1961
-1961
-1961
-1961
-
 13. Oktober
-
+1960 B
+13. Oktober
+1960 B
+13. Oktober
 1960 B
 
+16. Februar
+1966
+2. Oktober
+1972
+6. April
+1970
+2. August
+1976
+12. März
+1969
+17. November 1991
+28. Juni
+1936
+19. Januar
+1932
+29. Juli
+1932
+20. Juni
+1954
+3. August
+1969
+14. Juni
+1931
+23. September 1931
+9. August
+1970
+3. August
+1971
+13. September 1934
+22. Februar
+1931
+5. Juni
+1939
+11. Oktober
+1931
+7. Juli
+1978
+16. Januar
+1968
+13. Juni
+2001
+1. April
+1949
+23. November 1965
+22. Februar
+1931
+18. April
+1980
+9. August
+1965
+1. Januar
+1993
+25. Juni
+1991
+22. Februar
+1931
+31. August
+1967
+27. November 1967
+20. Juni
+1959
+4. September 1963
+1. Januar
+1979
+1. Januar
+1993
+21. April
+1937
+14. Juli
+1965
+12. September 1933
+30. Mai
+1965
+26. Oktober
+1959
 11. Januar
-
+1961
+11. Januar
+1961
+11. Januar
 1961
 
 14
-
-In-Kraft-Treten
 
 0.311.51
 
@@ -943,27 +931,43 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Falklandinseln
+Gibraltar
+Montserrat
 Zypern
 
+13. Oktober
+13. Oktober
+13. Oktober
 10. Juni
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+1960 B
+1960 B
+1960 B
 1965 B
 
+11. Januar
+11. Januar
+11. Januar
 8. September
 
+1961
+1961
+1961
 1965
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 15
 
