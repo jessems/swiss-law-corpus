@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2007-05-29"
-source: "https://www.lexfind.ch/tolv/54677/fr"
+version: "2008-06-18"
+source: "https://www.lexfind.ch/tolv/54679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-29 mai 2007
+18 juin 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -68,19 +68,20 @@ Môtiers, Rochefort, Saint-Sulpice,
 Savagnier, Thielle-Wavre, Valangin,
 Vaumarcus, Villiers
 
-La Goule St-Imier
-
-Les Brenets
-
 FO 2004 No 85
 1)
 RSN 731.270
 2)
-Teneur selon A du 8 mars 2006 (FO 2006 N° 19) et A du 29 mai 2007 (FO 2007 N° 39)
+Teneur selon A du 8 mars 2006 (FO 2006 N° 19), A du 29 mai 2007 (FO 2007 N° 39) et A
+du 18 juin 2008 (FO 2008 N° 31)
 
 1
 
 731.270.1
+La Goule St-Imier
+
+Les Brenets
+
 Service Electrique
 du Val-de-Travers SA
 
@@ -127,14 +128,11 @@ SI Saint-Blaise
 
 Saint-Blaise
 
-SIM SA
+Viteos SA
 
-La Chaux-de-Fonds, Le Locle, Les
-Planchettes, une partie du CerneuxPéquignot
-
-SI Neuchâtel
-
-Hauterive, Neuchâtel
+Hauterive, La Chaux-de-Fonds, Le
+Locle, Les Planchettes, Neuchâtel,
+une partie du Cerneux-Péquignot
 
 b) Répertoire
 
@@ -173,9 +171,6 @@ Entrée en vigueur
 et publication
 
 Art. 7
-
-2
-
 2
 
 1
@@ -184,3 +179,5 @@ Le présent arrêté entre en vigueur le 27 octobre 2004.
 
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+2
