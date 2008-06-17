@@ -4,8 +4,8 @@ sr: "0.311.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105"
 title: "Convenzione internazionale del 20 aprile 1929 per la lotta contro la falsificazione delle monete (con Protocollo)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20040701-it-pdf-a.pdf"
+version: "2008-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/1082_1174_1105/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-1082_1174_1105-20080618-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,42 +14,47 @@ Traduzione1
 0.311.51
 
 Convenzione internazionale
-per la lotta
-contro la falsificazione delle monete
+per la lotta contro la falsificazione delle monete
 Conchiusa a Ginevra il 20 aprile 1929
 Approvata dall’Assemblea federale il 5 ottobre 19482
 Istrumento di ratificazione depositato dalla Svizzera il 30 dicembre 1948
 Entrata in vigore per la Svizzera il 1° aprile 1949
 
-(Stato 14 settembre 2004)
+(Stato 18 giugno 2008)
 
-Sua Maestà il Re d’Albania; il Presidente del Reich germanico; il Presidente degli
-Stati Uniti d’America; il Presidente federale della Repubblica d’Austria; Sua Maestà
-il Re del Belgio; Sua Maestà il Re di Gran Bretagna, d’Irlanda e dei Territori britannici d’oltre mare, Imperatore delle Indie; Sua Maestà il Re di Bulgaria; il Presidente
-del Governo nazionale della Repubblica cinese; il Presidente della Repubblica di
-Colombia; il Presidente della Repubblica di Cuba; Sua Maestà il Re di Danimarca; il
-Presidente della Repubblica di Polonia, per la Città libera di Danzica; Sua Maestà il
-Re di Spagna; il Presidente della Repubblica francese; il Presidente della Repubblica
-greca; Sua Altezza Serenissima il Reggente del Regno di Ungheria; Sua Maestà il Re
-d’Italia; Sua Maestà l’Imperatore del Giappone; Sua Altezza Reale la Granduchessa
-del Lussemburgo; Sua Altezza Serenissima il Principe di Monaco; Sua Maestà il Re di
-Norvegia; il Presidente della Repubblica di Panama; Sua Maestà la Regina dei Paesi
-Bassi; il Presidente della Repubblica di Polonia; il Presidente della Repubblica
-portoghese; Sua Maestà il Re di Romania; Sua Maestà il Re dei Serbi, Croati e
-Sloveni; il Comitato centrale esecutivo dell’Unione delle Repubbliche Socialiste dei
-Sovieti; il Consiglio federale svizzero; il Presidente della Repubblica cecoslovacca,
+Sua Maestà il Re d’Albania; il Presidente del Reich germanico; il Presidente
+degli Stati Uniti d’America; il Presidente federale della Repubblica d’Austria;
+Sua Maestà il Re del Belgio; Sua Maestà il Re di Gran Bretagna, d’Irlanda e dei
+Territori britannici d’oltre mare, Imperatore delle Indie; Sua Maestà il Re
+di Bulgaria; il Presidente del Governo nazionale della Repubblica cinese;
+il Presidente della Repubblica di Colombia; il Presidente della Repubblica di Cuba;
+Sua Maestà il Re di Danimarca; il Presidente della Repubblica di Polonia,
+per la Città libera di Danzica; Sua Maestà il Re di Spagna; il Presidente della
+Repubblica francese; il Presidente della Repubblica greca; Sua Altezza Serenissima
+il Reggente del Regno di Ungheria; Sua Maestà il Re d’Italia; Sua Maestà
+l’Imperatore del Giappone; Sua Altezza Reale la Granduchessa del Lussemburgo;
+Sua Altezza Serenissima il Principe di Monaco; Sua Maestà il Re di Norvegia;
+il Presidente della Repubblica di Panama; Sua Maestà la Regina dei Paesi Bassi;
+il Presidente della Repubblica di Polonia; il Presidente della Repubblica portoghese;
+Sua Maestà il Re di Romania; Sua Maestà il Re dei Serbi, Croati e Sloveni;
+il Comitato centrale esecutivo dell’Unione delle Repubbliche Socialiste dei Sovieti;
+il Consiglio federale svizzero; il Presidente della Repubblica cecoslovacca,
 Animati dal desiderio di prendere sempre più efficaci provvedimenti per prevenire e
 punire la falsificazione delle monete hanno nominato come loro Plenipotenziari:
 (seguono i nomi dei plenipotenziari)
 i quali, scambiatisi i loro pieni poteri e trovatili in buona e debita forma, hanno
 convenuto le disposizioni seguenti:
 
+Parte prima
+Art. 1
+Le Alte Parti contraenti riconoscono che le norme contenute nella prima parte della
+presente Convenzione sono, nelle attuali circostanze, il mezzo più efficace per prevenire e punire i delitti per falsificazione di monete.
 RU 1949 II 1105; FF 1948 II 261 ediz. ted. 241 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-RS 172.213.55
+RU 1949 II 1103
 
 1
 
@@ -57,38 +62,35 @@ RS 172.213.55
 
 Repressione di taluni reati
 
-Parte prima
-Art. 1
-Le Alte Parti contraenti riconoscono che le norme contenute nella prima parte della
-presente Convenzione sono, nelle attuali circostanze, il mezzo più efficace per prevenire e punire i delitti per falsificazione di monete.
 Art. 2
 Per «moneta», nel senso della presente Convenzione, s’intende tanto la carta moneta,
 comprese le banconote, quanto la moneta metallica, che abbiano corso in virtù d’una
 legge.
 Art. 3
 Sarà punito conformemente alle prescrizioni generali del diritto penale:3
-1°
+1.
 
 chi falsifica od altera moneta in modo fraudolento, quali che siano i mezzi
 impiegati;
 
-2°
+2.
 
 chi fraudolentemente mette in circolazione moneta falsa od alterata;
 
-3°
+3.
 
 chi introduce nel paese, riceve o si procura moneta falsa od alterata, che
 riconosce come tale, nell’intento di metterla in circolazione;
 
-4°
+4.
 
 chi tenta di commettere queste infrazioni o vi partecipa intenzionalmente;
 
-5°
+5.
 
 chi fraudolentemente fabbrica, riceve o si procura strumenti od altri oggetti
-destinati per la loro stessa natura alla falsificazione o all’alterazione di monete.
+destinati per la loro stessa natura alla falsificazione o all’alterazione di
+monete.
 
 Art. 4
 Se i fatti previsti dall’articolo 3 sono commessi in differenti paesi essi devono essere
@@ -102,6 +104,12 @@ I paesi che ammettono il principio della recidiva internazionale riconoscono, ne
 condizioni previste dalle loro rispettive legislazioni, come generatrici di una siffatta
 recidiva le condanne pronunciate all’estero in conseguenza di uno dei fatti indicati
 nell’articolo 3.
+Art. 7
+Per quanto la costituzione delle parti civili sia ammessa dalla legislazione interna, le
+parti civili straniere, compresa eventualmente l’Alta Parte contraente la cui moneta è
+stata falsificata, devono poter esercitare tutti i diritti conferiti agli indigeni dalle leggi
+del paese dove il caso è giudicato.
+
 3
 4
 
@@ -114,17 +122,11 @@ Lotta contro la falsificazione delle monete
 
 0.311.51
 
-Art. 7
-Per quanto la costituzione delle parti civili sia ammessa dalla legislazione interna, le
-parti civili straniere, compresa eventualmente l’Alta Parte contraente la cui moneta è
-stata falsificata, devono poter esercitare tutti i diritti conferiti agli indigeni dalle leggi
-del paese dove il caso è giudicato.
 Art. 8
 Gli attinenti dei paesi che non ammettono il principio dell’estradizione dei loro propri
 cittadini, che rientrano in patria dopo essersi resi colpevoli dei fatti indicati
 nell’articolo 3, devono essere puniti come se il fatto fosse stato commesso nel loro
-paese di origine, e ciò anche nel caso in cui il colpevole avesse acquistato la sua
-nazionalità dopo aver commesso l’infrazione.5
+paese di origine, e ciò anche nel caso in cui il colpevole avesse acquistato la sua nazionalità dopo aver commesso l’infrazione.5
 Questa disposizione non è applicabile qualora, in analoghe circostanze, non si possa
 accordare l’estradizione di uno straniero.
 Art. 9
@@ -147,10 +149,14 @@ Le monete false, nonché gli strumenti e gli altri oggetti indicati nell’artic
 devono essere sequestrati e confiscati. Dopo la confisca, queste monete, questi strumenti e questi oggetti devono essere consegnati, se ne è fatta domanda, sia al governo,
 sia alla banca di emissione delle monete di cui si tratta, eccettuati i documenti giustificativi per i quali la legge del paese dove ha avuto luogo il perseguimento prescrive
 che siano custoditi negli archivi criminali, ed i modelli originali annullati la cui
+trasmissione all’ufficio centrale indicato nell’articolo 12 sia considerata inutile. Ad
+ogni modo tutti questi oggetti devono essere posti fuori uso.6
 
 5
+6
 
-Vedi l’art. 6 CP (RS 311.0).
+Vedi l’art. 7 CP (RS 311.0).
+Vedi gli art. 69 e 249 CP (RS 311.0).
 
 3
 
@@ -158,8 +164,6 @@ Vedi l’art. 6 CP (RS 311.0).
 
 Repressione di taluni reati
 
-trasmissione all’ufficio centrale indicato nell’articolo 12 sia considerata inutile. Ad
-ogni modo tutti questi oggetti devono essere posti fuori uso.6
 Art. 12
 In ogni paese le indagini in materia di falsificazione delle monete devono, nei limiti
 della legislazione nazionale, essere organizzate da un ufficio centrale.7
@@ -197,39 +201,38 @@ il ritiro e la prescrizione di monete.
 Tranne per i casi di interesse puramente locale, ogni ufficio centrale deve notificare
 agli uffici centrali esteri, entro i limiti che reputa opportuni:
 
-6
 7
 
 4
 
-1°
+1.
 
 Le scoperte di monete false. La denuncia di falsificazione di banconote o di
 biglietti di Stato deve essere accompagnata da una descrizione tecnica dei
 falsi fornita esclusivamente dall’ente di emissione i cui biglietti sono stati
 falsificati; deve parimente essere trasmesso una riproduzione fotografica o, se
 possibile, un esemplare della banconota falsa. In caso d’urgenza possono
-essere trasmessi agli uffici centrali interessati, in via confidenziale, un
-avvertimento e una descrizione sommaria emanati dalle autorità di polizia,
-restando impregiudicate la denuncia e la descrizione tecnica di cui sopra;
+essere trasmessi agli uffici centrali interessati, in via confidenziale, un avvertimento e una descrizione sommaria emanati dalle autorità di polizia, restando
+impregiudicate la denuncia e la descrizione tecnica di cui sopra;
 
-2°
+2.
 
 Le ricerche, i perseguimenti, gli arresti, le condanne e le espulsioni di falsari,
 come pure i loro eventuali spostamenti e tutte le indicazioni utili, segnatamente i connotati, le impronte digitali e fotografie di falsari;
 
-Vedi gli art. 58 e 249 CP (RS 311.0).
-L’Ufficio federale di polizia è stato designato come Ufficio centrale agli effetti del presente
-articolo (art. 2 del DF del 5 ott. 1948 – RS 172.213.55).
-
-Lotta contro la falsificazione delle monete
-
-3°
-
-0.311.51
+3.
 
 Le scoperte particolareggiate di fabbricazione, indicando se le stesse hanno
 reso possibile il sequestro integrale dei falsi messi in circolazione.
+
+L’Ufficio federale di polizia è stato designato come Ufficio centrale agli effetti del presente
+articolo (art. 2 del DF del 5 ott. 1948 – RU 1949 II 1103). La designazione dell’unità
+amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004
+sulle pubblicazioni ufficiali (RS 170.512.1).
+
+Lotta contro la falsificazione delle monete
+
+0.311.51
 
 Art. 15
 Nell’intento di assicurare, di perfezionare e di promuovere la diretta collaborazione
@@ -336,9 +339,7 @@ Lotta contro la falsificazione delle monete
 
 0.311.51
 
-La presente Convenzione sarà ratificata. Gli strumenti di ratificazione saranno
-trasmessi al Segretariato generale della Società delle Nazioni che ne notificherà il
-ricevimento a tutti i Membri della Società come pure agli Stati non membri di cui al
+La presente Convenzione sarà ratificata. Gli strumenti di ratificazione saranno trasmessi al Segretariato generale della Società delle Nazioni che ne notificherà il ricevimento a tutti i Membri della Società come pure agli Stati non membri di cui al
 capoverso precedente.
 Art. 21
 A contare dal 1° gennaio 1930 potrà accedere alla presente Convenzione ogni Membro della Società delle Nazioni o ciascun Stato non membro di cui all’articolo 20, che
@@ -364,8 +365,7 @@ Salvo dichiarazione contraria di un’Alta Parte contraente all’atto della fir
 ratificazione o dell’accessione, le disposizioni della presente Convenzione non sono
 applicabili alle colonie, ai territori d’oltre mare, protettorati o territori sotto sovranità
 o mandato.
-Tuttavia, le Alte Parti contraenti si riservano il diritto di accedere alla Convenzione,
-conformemente alle condizioni previste dagli articoli 21 e 23, per le loro colonie, i
+
 13
 
 14
@@ -383,6 +383,8 @@ Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui
 
 Repressione di taluni reati
 
+Tuttavia, le Alte Parti contraenti si riservano il diritto di accedere alla Convenzione,
+conformemente alle condizioni previste dagli articoli 21 e 23, per le loro colonie, i
 territori d’oltre mare, protettorati o territori sotto sovranità o mandato. Esse si riservano parimente il diritto di disdirla separatamente, in conformità delle disposizioni
 dell’articolo 27.
 Art. 25
@@ -410,7 +412,6 @@ resterà depositato nell’archivio del Segretariato della Società delle Nazion
 copie certificate conformi saranno rilasciate a tutti i Membri della Società delle
 Nazioni e agli Stati non membri di cui all’articolo 20.
 (Seguono le firme)
-
 15
 16
 17
@@ -430,33 +431,33 @@ I. Interpretazioni
 All’atto della firma della Convenzione in data odierna, i sottoscritti Plenipotenziari
 dichiarano di accettare le seguenti interpretazioni delle disposizioni della Convenzione.
 Resta inteso:
-1° Che l’applicazione su di una banconota di un bollo falsificato grazie al quale essa
+1. Che l’applicazione su di una banconota di un bollo falsificato grazie al quale essa
 diventa valida in un determinato paese costituisce una falsificazione della banconota
 stessa.
-2° Che la Convenzione non tocca il diritto delle Alte Parti contraenti di regolare, nella
+2. Che la Convenzione non tocca il diritto delle Alte Parti contraenti di regolare, nella
 loro legislazione interna e secondo il loro libero apprezzamento, le condizioni per
 l’attenuazione della pena, per l’impunità e per la rinuncia all’azione penale, nonché il
 diritto di grazia e d’amnistia.
-3° Che le disposizioni previste dall’articolo 4 non implicano nessuna modificazione
+3. Che le disposizioni previste dall’articolo 4 non implicano nessuna modificazione
 delle prescrizioni interne che fissano le pene in caso di concorso d’infrazioni. Esse
 non impediscono che l’individuo, falsario e nel contempo spacciatore, sia perseguito
 soltanto come falsario.
-4° Che le Alte Parti contraenti sono tenute al disbrigo delle domande d’assistenza
+4. Che le Alte Parti contraenti sono tenute al disbrigo delle domande d’assistenza
 giudiziaria soltanto nei limiti previsti dalla loro legislazione nazionale.
 
 II. Riserve
 Le Alte Parti contraenti che formulano le riserve qui appresso vi subordinano
 l’accettazione della Convenzione da parte loro; la loro partecipazione, con queste
 riserve, è accettata dalle altre Parti contraenti.
-1° Il Governo dell’India formula la riserva che l’articolo 9 non è applicabile all’India,
+1. Il Governo dell’India formula la riserva che l’articolo 9 non è applicabile all’India,
 poiché in detto paese non spetta al potere legislativo di sancire le prescrizioni legali
 previste nell’articolo sopra indicato.
-2° In attesa del risultato dei negoziati concernenti l’abolizione della giurisdizione
+2. In attesa del risultato dei negoziati concernenti l’abolizione della giurisdizione
 consolare esistente attualmente ancora a favore dei cittadini di determinate Potenze, il
 Governo Cinese non è in grado di accettare l’articolo 10, che contiene l’impegno
 generale per un governo di concedere l’estradizione di uno straniero accusato da un
 terzo Stato di falsificazione di monete.
-3° Per quanto concerne le disposizioni previste dall’articolo 20, la delegazione
+3. Per quanto concerne le disposizioni previste dall’articolo 20, la delegazione
 dell’Unione delle Repubbliche Socialiste dei Sovieti si riserva per il suo Governo la
 facoltà, qualora lo ritenga opportuno, di mandare lo strumento di ratificazione a un
 altro Stato firmatario, affinché quest’ultimo ne trasmetta copia al Segretario generale
@@ -494,7 +495,7 @@ quella della Corte permanente di Giustizia internazionale, la delegazione
 dell’Unione delle Repubbliche Socialiste dei Sovieti dichiara espressamente
 che l’accettazione di questa disposizione non dovrà essere interpretata come
 una modificazione dell’opinione del Governo dell’Unione circa il problema
-generale dell’arbitrato come mezzo di soluzione di controversie fra Stati».
+dell’arbitrato come mezzo di soluzione di controversie fra Stati».
 Il presente Protocollo per quanto esso crei impegni tra le Alte Parti contraenti, avrà la
 stessa forza, validità, e durata della Convenzione conchiusa in data odierna e della
 quale deve essere considerato come parte integrante.
@@ -526,7 +527,7 @@ Vedi la nota all’art. 21 della conv.
 
 Repressione di taluni reati
 
-Campo d'applicazione della convenzione il 1° luglio 2004
+Campo d'applicazione il 18 giugno 200820
 Stati partecipanti
 
 Ratifica
@@ -535,6 +536,7 @@ Dichiarazione di
 successione (S)
 
 Algeria*
+Andorra*
 Australia
 Austria
 Bahamas
@@ -544,12 +546,13 @@ Benin
 Brasile
 Bulgaria
 Burkina Faso
+Ceca, Repubblica
 Cipro
 Città del Vaticano
 Colombia
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Ecuador
 Egitto
@@ -571,10 +574,9 @@ Italia
 Kenya
 Kuwait
 Lettonia
-Libano
-Lituania
 
 17 marzo
+3 ottobre
 5 gennaio
 25 giugno
 9 luglio
@@ -584,12 +586,13 @@ Lituania
 1° luglio
 22 maggio
 8 dicembre
+9 febbraio
 10 giugno
 1° marzo
 9 giugno
+23 maggio
 30 dicembre
 13 giugno
-23 maggio
 19 febbraio
 25 settembre
 15 luglio
@@ -611,14 +614,15 @@ Lituania
 10 novembre
 9 dicembre
 22 luglio
-6 ottobre
-2 aprile
+
+20
 
 12
 
 Entrata in vigore
 
 1965 A
+2007 A
 1982 A
 1931
 1975 S
@@ -628,12 +632,13 @@ Entrata in vigore
 1938 A
 1930
 1964 A
+1996 S
 1965 A
 1965 A
 1932
+1964 A
 2003 S
 1933
-1964 A
 1931
 1937 A
 1957 A
@@ -655,88 +660,74 @@ Entrata in vigore
 1977 A
 1968 A
 1939 A
-1966 A
-2004 A
 
 15 giugno
+1965
+1° gennaio
+2008
 5 aprile
-23 settembre
+1982
+23 settembre 1931
 10 luglio
-25 dicembre
-4 settembre
-15 giugno
-29 settembre
-22 febbraio
-8 marzo
-8 settembre
-30 maggio
-7 settembre
-8 ottobre
-11 settembre
-23 agosto
-1° gennaio
-24 dicembre
-13 ottobre
-22 febbraio
-10 ottobre
-3 agosto
-24 dicembre
-26 giugno
-9 novembre
-18 ottobre
-1° gennaio
-7 ottobre
-17 agosto
-1° novembre
-12 agosto
-22 ottobre
-11 maggio
-26 marzo
-8 febbraio
-9 marzo
-20 ottobre
-4 gennaio
-1° luglio
-
-1965
-1982
-1931
 1973
-1991
-1932
+25 dicembre 1991
+4 settembre 1932
+15 giugno
 1966
-1938
+29 settembre 1938
+22 febbraio
 1931
+8 marzo
 1965
+1° gennaio 1993
+8 settembre 1965
+30 maggio
 1965
-1965
-1932
+7 settembre 1932
+23 agosto
+1964
+8 ottobre
 1991
-1933
-1964
-1933
-1937
+11 settembre 1933
+1° gennaio 1933
+24 dicembre 1937
+13 ottobre
 1957
+22 febbraio
 1931
+10 ottobre
 1970
+3 agosto
 1971
-1936
+24 dicembre 1936
+26 giugno
 1958
-1964
+9 novembre 1964
+18 ottobre
 2000
-1934
+1° gennaio 1934
+7 ottobre
 1964
+17 agosto
 1931
-1982
+1° novembre 1982
+12 agosto
 1965
+22 ottobre
 1934
+11 maggio
 1965
+26 marzo
 1936
+8 febbraio
 1978
+9 marzo
 1969
+20 ottobre
 1939
-1967
-2004
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.311.51
 
@@ -751,7 +742,11 @@ successione (S)
 
 Entrata in vigore
 
+Libano
+Liberia
+Lituania
 Lussemburgo*
+Macedonia
 Malawi
 Malaysia*
 Mali
@@ -776,25 +771,27 @@ Isole Vergini britanniche
 Montserrat
 San Cristoforo e Nevis
 (Saint-Kitts e Nevis)
-Repubblica Ceca
 Romania
-Russia*
+Russia
 Salomone, Isole
 San Marino
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
 Siria
 Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Sudafrica
 Svezia
 Svizzera
-Thailandia
-Togo
 
+6 ottobre
+16 settembre
+2 aprile
 14 marzo
+7 marzo
 18 novembre
 4 luglio
 6 gennaio
@@ -818,7 +815,11 @@ Togo
 13 ottobre
 13 ottobre
 
+1966 A
+2005 A
+2004 A
 2002
+2005 S
 1965 A
 1972 A
 1970 A
@@ -842,7 +843,11 @@ Togo
 1960 A
 1960 A
 
+4 gennaio
+15 dicembre
+1° luglio
 12 giugno
+17 novembre
 16 febbraio
 2 ottobre
 6 aprile
@@ -866,7 +871,11 @@ Togo
 11 gennaio
 11 gennaio
 
+1967
+2005
+2004
 2002
+1991
 1966
 1972
 1970
@@ -891,7 +900,6 @@ Togo
 1961
 
 13 ottobre
-9 febbraio
 7 marzo
 13 luglio
 3 settembre
@@ -901,16 +909,14 @@ Togo
 12 febbraio
 14 agosto
 28 maggio
+9 maggio
 28 aprile
 2 giugno
 29 agosto
 15 marzo
 30 dicembre
-6 giugno
-3 ottobre
 
 1960 A
-1996 S
 1939
 1931
 1981
@@ -920,16 +926,14 @@ Togo
 1979 S
 1964 S
 1993 S
+2006 S
 1930
 1967 A
 1967 A
 2001 A
 1948
-1963 A
-1978 A
 
 11 gennaio
-1° gennaio
 5 giugno
 11 ottobre
 7 luglio
@@ -939,16 +943,14 @@ Togo
 9 agosto
 20 giugno
 1° gennaio
+25 giugno
 22 febbraio
 31 agosto
 27 novembre
 13 giugno
 1° aprile
-4 settembre
-1° gennaio
 
 1961
-1993
 1939
 1931
 1978
@@ -958,14 +960,12 @@ Togo
 1965
 1959
 1993
+1991
 1931
 1967
 1967
 2001
 1949
-1963
-1979
-
 13
 
 0.311.51
@@ -979,11 +979,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Thailandia
+Togo
 Turchia
 Uganda
 Ungheria
 Zimbabwe
 
+6 giugno
+3 ottobre
 21 gennaio
 15 aprile
 14 giugno
@@ -995,22 +999,29 @@ Zimbabwe
 
 Entrata in vigore
 
+1963 A
+1978 A
 1937 A
 1965 A
 1933
 1998 S
 
+4 settembre
+1° gennaio
 21 aprile
 14 luglio
 12 settembre
 18 aprile
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
+1963
+1979
 1937
 1965
 1933
 1980
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
+Nazioni Unite: http://untreaty.un.org/ oppure ottenenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
