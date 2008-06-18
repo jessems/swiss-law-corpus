@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-de-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 10. Oktober 2007)
+(Stand am 19. Juni 2008)
 
 Art. 1
 
@@ -82,8 +82,7 @@ f)
 
 bezeichnet der Ausdruck «Einfrieren» oder «Beschlagnahme» das vorübergehende Verbot der Übertragung, Umwandlung oder Bewegung von Vermögensgegenständen oder der Verfügung darüber oder die vorübergehende
 Verwahrung oder Kontrolle von Vermögensgegenständen auf Grund einer
-von einem Gericht oder einer anderen zuständigen Behörde getroffenen
-Entscheidung;
+von einem Gericht oder einer anderen zuständigen Behörde getroffenen Entscheidung;
 
 g)
 
@@ -204,11 +203,11 @@ objektiven tatsächlichen Umständen geschlossen werden.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-(3) Vertragsstaaten, deren innerstaatliches Recht für das Vorliegen der in Übereinstimmung mit Absatz 1 Buchstabe a Ziffer i umschriebenen Straftaten die Mitwirkung einer organisierten kriminellen Gruppe verlangt, stellen sicher, dass ihr
-innerstaatliches Recht alle schweren Straftaten erfasst, an denen organisierte kriminelle Gruppen mitwirken. Diese Vertragsstaaten sowie die Vertragsstaaten, deren
-innerstaatliches Recht für das Vorliegen der in Übereinstimmung mit Absatz 1 Buchstabe a Ziffer i umschriebenen Straftaten eine Handlung zur Förderung der Verabredung verlangt, setzen den Generalsekretär der Vereinten Nationen von diesem
-Umstand in Kenntnis, wenn sie dieses Übereinkommen unterzeichnen oder wenn sie
-ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dazu hinterlegen.
+(3) Vertragsstaaten, deren innerstaatliches Recht für das Vorliegen der in Übereinstimmung mit Absatz 1 Buchstabe a Ziffer i umschriebenen Straftaten die Mitwirkung einer organisierten kriminellen Gruppe verlangt, stellen sicher, dass ihr innerstaatliches Recht alle schweren Straftaten erfasst, an denen organisierte kriminelle
+Gruppen mitwirken. Diese Vertragsstaaten sowie die Vertragsstaaten, deren innerstaatliches Recht für das Vorliegen der in Übereinstimmung mit Absatz 1 Buchstabe a
+Ziffer i umschriebenen Straftaten eine Handlung zur Förderung der Verabredung
+verlangt, setzen den Generalsekretär der Vereinten Nationen von diesem Umstand in
+Kenntnis, wenn sie dieses Übereinkommen unterzeichnen oder wenn sie ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dazu hinterlegen.
 Art. 6
 
 Kriminalisierung des Waschens der Erträge aus Straftaten
@@ -267,8 +266,8 @@ c)
 
 für die Zwecke des Buchstabens b schliessen Haupttaten sowohl innerhalb als
 auch ausserhalb der Gerichtsbarkeit des betreffenden Vertragsstaats begangene Straftaten ein. Ausserhalb der Gerichtsbarkeit eines Vertragsstaats begangene Straftaten stellen jedoch nur dann Haupttaten dar, wenn die betreffende Handlung eine Straftat nach dem innerstaatlichen Recht des Staates ist,
-in dem sie begangen wurde, und wenn sie eine Straftat nach dem innerstaatlichen Recht des Vertragsstaats, der diesen Artikel anwendet, wäre, wenn sie
-dort begangen worden wäre;
+in dem sie begangen wurde, und wenn sie eine Straftat nach dem innerstaatlichen Recht des Vertragsstaats, der diesen Artikel anwendet, wäre,
+wenn sie dort begangen worden wäre;
 
 d)
 
@@ -460,9 +459,8 @@ das Einfrieren oder die Beschlagnahme der in Absatz 1 genannten Gegenstände zu
 ermöglichen, damit sie gegebenenfalls eingezogen werden können.
 (3) Sind Erträge aus Straftaten zum Teil oder ganz in andere Vermögensgegenstände
 umgeformt oder umgewandelt worden, so können anstelle der Erträge diese Vermögensgegenstände den in diesem Artikel genannten Massnahmen unterliegen.
-(4) Sind Erträge aus Straftaten mit aus rechtmässigen Quellen erworbenen Vermögensgegenständen vermischt worden, so können diese Vermögensgegenstände
-unbeschadet der Befugnisse in Bezug auf Einfrieren oder Beschlagnahme bis zur
-Höhe des Schätzwerts der Erträge, die vermischt worden sind, eingezogen werden.
+(4) Sind Erträge aus Straftaten mit aus rechtmässigen Quellen erworbenen Vermögensgegenständen vermischt worden, so können diese Vermögensgegenstände unbeschadet der Befugnisse in Bezug auf Einfrieren oder Beschlagnahme bis zur Höhe
+des Schätzwerts der Erträge, die vermischt worden sind, eingezogen werden.
 (5) Einkommen oder andere Gewinne, die aus Erträgen aus Straftaten, aus Vermögensgegenständen, in die Erträge aus Straftaten umgeformt oder umgewandelt
 worden sind, oder aus Vermögensgegenständen, mit denen Erträge aus Straftaten
 vermischt worden sind, stammen, können in der gleichen Weise und im gleichen
@@ -512,20 +510,22 @@ oder andere Tatwerkzeuge nach Artikel 12 Absatz 1 bezieht, die sich im Hoheitsge
 
 (2) Auf Ersuchen eines anderen Vertragsstaats, der über eine Straftat nach diesem
 Übereinkommen Gerichtsbarkeit hat, trifft der ersuchte Vertragsstaat Massnahmen,
-um die Erträge aus Straftaten, Vermögensgegenstände, Geräte oder anderen Tatwerkzeuge nach Artikel 12 Absatz 1 zu ermitteln, einzufrieren oder zu beschlagnahmen, damit sie entweder auf Grund einer Entscheidung des ersuchenden Vertragsstaats oder, im Fall eines nach Absatz 1 gestellten Ersuchens, auf Grund einer
-Entscheidung des ersuchten Vertragsstaats gegebenenfalls eingezogen werden können.
+um die Erträge aus Straftaten, Vermögensgegenstände, Geräte oder anderen Tatwerkzeuge nach Artikel 12 Absatz 1 zu ermitteln, einzufrieren oder zu beschlagnahmen,
+damit sie entweder auf Grund einer Entscheidung des ersuchenden Vertragsstaats
+oder, im Fall eines nach Absatz 1 gestellten Ersuchens, auf Grund einer Entscheidung
+des ersuchten Vertragsstaats gegebenenfalls eingezogen werden können.
 (3) Artikel 18 gilt sinngemäss. Neben den in Artikel 18 Absatz 15 aufgeführten
 Angaben enthalten die nach diesem Artikel gestellten Ersuchen Folgendes:
 a)
 
 im Fall eines Ersuchens nach Absatz 1 Buchstabe a eine Beschreibung der
-einzuziehenden Vermögensgegenstände und eine Darstellung des Sachver9
+einzuziehenden Vermögensgegenstände und eine Darstellung des Sachverhalts, auf den sich der ersuchende Vertragsstaat stützt, die es dem ersuchten
+9
 
 0.311.54
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-halts, auf den sich der ersuchende Vertragsstaat stützt, die es dem ersuchten
 Vertragsstaat ermöglichen, nach seinem innerstaatlichen Recht eine Einziehungsentscheidung zu erwirken;
 b)
 
@@ -569,6 +569,7 @@ innerstaatlichen Recht und seinen Verwaltungsverfahren.
 Artikel 13 tätig, so ziehen sie, soweit dies nach ihrem innerstaatlichen Recht zulässig
 ist und darum ersucht wurde, vorrangig in Erwägung, die eingezogenen Erträge aus
 Straftaten oder Vermögensgegenstände dem ersuchenden Vertragsstaat zurückzugeben, damit er die Opfer der Straftat entschädigen oder diese Erträge oder Vermögensgegenstände den rechtmässigen Eigentümern zurückgeben kann.
+
 10
 
 Grenzüberschreitende organisierte Kriminalität - Übereink.
@@ -711,8 +712,7 @@ Strafverfolgung zu unterbreiten. Diese Behörden treffen ihre Entscheidung und
 führen ihr Verfahren in derselben Weise wie im Fall jeder anderen Straftat schwerer
 Art nach dem innerstaatlichen Recht dieses Vertragsstaats. Die betreffenden Vertragsstaaten arbeiten insbesondere in das Verfahren und die Beweiserhebung betreffenden Fragen zusammen, um die Effizienz der Strafverfolgung zu gewährleisten.
 (11) Darf ein Vertragsstaat nach seinem innerstaatlichen Recht eigene Staatsangehörige nur unter dem Vorbehalt ausliefern oder auf sonstige Art überstellen, dass die
-betreffende Person an diesen Staat rücküberstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird,
-dessentwegen um ihre Auslieferung oder Überstellung ersucht wurde, und sind dieser
+betreffende Person an diesen Staat rücküberstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird, dessentwegen um ihre Auslieferung oder Überstellung ersucht wurde, und sind dieser
 Vertragsstaat und der um Auslieferung ersuchende Vertragsstaat mit dieser Vorgehensweise und etwaigen anderen Bedingungen, die sie für zweckmässig erachten,
 einverstanden, so gilt die Verpflichtung nach Absatz 10 mit dieser bedingten Auslieferung oder Überstellung als erfüllt.
 (12) Wird die Auslieferung, um die zur Vollstreckung einer Strafe ersucht wird, mit
@@ -750,8 +750,8 @@ Art. 17
 Überstellung von Verurteilten
 
 Die Vertragsstaaten können erwägen, zwei- oder mehrseitige Übereinkünfte zu
-schliessen, auf Grund deren Personen, die wegen Straftaten nach diesem Übereinkommen zu einer Freiheitsstrafe oder sonstigen Formen des Freiheitsentzugs verurteilt sind, in ihr Hoheitsgebiet überstellt werden, um dort ihre Reststrafe verbüssen zu
-können.
+schliessen, auf Grund deren Personen, die wegen Straftaten nach diesem Übereinkommen zu einer Freiheitsstrafe oder sonstigen Formen des Freiheitsentzugs verurteilt sind, in ihr Hoheitsgebiet überstellt werden, um dort ihre Reststrafe verbüssen
+zu können.
 Art. 18
 
 Rechtshilfe
@@ -913,8 +913,7 @@ befugt ist, Rechtshilfeersuchen entgegenzunehmen und sie entweder zu erledigen
 oder den zuständigen Behörden zur Erledigung zu übermitteln. Hat ein Vertragsstaat
 eine besondere Region oder ein besonderes Hoheitsgebiet mit einem unterschiedlichen Rechtshilfesystem, so kann er eine gesonderte zentrale Behörde bestimmen,
 welche dieselbe Aufgabe für die Region oder das Hoheitsgebiet wahrnimmt. Die
-zentralen Behörden stellen die rasche und ordnungsgemässe Erledigung oder Übermittlung der eingegangenen Ersuchen sicher. Wenn die zentrale Behörde das Ersuchen einer zuständigen Behörde zur Erledigung übermittelt, fordert sie diese zur
-raschen und ordnungsgemässen Erledigung des Ersuchens auf. Die für diesen Zweck
+zentralen Behörden stellen die rasche und ordnungsgemässe Erledigung oder Übermittlung der eingegangenen Ersuchen sicher. Wenn die zentrale Behörde das Ersuchen einer zuständigen Behörde zur Erledigung übermittelt, fordert sie diese zur raschen und ordnungsgemässen Erledigung des Ersuchens auf. Die für diesen Zweck
 bestimmte zentrale Behörde wird von jedem Vertragsstaat bei der Hinterlegung seiner
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen dem Generalsekretär der Vereinten Nationen notifiziert. Die Rechtshilfeersuchen und alle damit zusammenhängenden Mitteilungen werden den von den
 Vertragsstaaten bestimmten zentralen Behörden übermittelt. Diese Vorschrift lässt
@@ -1006,7 +1005,8 @@ Ordnung (ordre public) oder andere wesentliche Interessen zu beeinträchtigen;
 c)
 
 wenn es den Behörden des ersuchten Vertragsstaats nach seinem innerstaatlichen Recht untersagt wäre, die Massnahme, um die ersucht wurde, in Bezug
-auf eine vergleichbare Straftat zu ergreifen, die Gegenstand von Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren unter seiner eigenen Gerichtsbarkeit wäre;
+auf eine vergleichbare Straftat zu ergreifen, die Gegenstand von Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren unter seiner
+eigenen Gerichtsbarkeit wäre;
 
 d)
 
@@ -1024,8 +1024,7 @@ erbetene Rechtshilfe nicht mehr notwendig ist.
 (25) Die Rechtshilfe kann vom ersuchten Vertragsstaat mit der Begründung aufgeschoben werden, dass sie laufende Ermittlungen, Strafverfolgungsmassnahmen oder
 Gerichtsverfahren beeinträchtigt.
 (26) Bevor der ersuchte Vertragsstaat ein Ersuchen nach Absatz 21 ablehnt oder
-seine Erledigung nach Absatz 25 aufschiebt, konsultiert er den ersuchenden Vertragsstaat, um festzustellen, ob die Rechtshilfe unter den von ihm als erforderlich
-erachteten Bedingungen geleistet werden kann. Nimmt der ersuchende Vertragsstaat
+seine Erledigung nach Absatz 25 aufschiebt, konsultiert er den ersuchenden Vertragsstaat, um festzustellen, ob die Rechtshilfe unter den von ihm als erforderlich erachteten Bedingungen geleistet werden kann. Nimmt der ersuchende Vertragsstaat
 die Rechtshilfe unter diesen Bedingungen an, so muss er sich an die Bedingungen
 halten.
 (27) Unbeschadet der Anwendung des Absatzes 12 dürfen Zeugen, Sachverständige
@@ -1051,9 +1050,9 @@ heitsgebiet des ersuchenden Staates zu verlassen, und trotzdem freiwillig dort b
 oder wenn sie nach Verlassen dieses Gebiets freiwillig dorthin zurückgekehrt sind.
 (28) Der ersuchte Vertragsstaat trägt die gewöhnlichen Kosten der Erledigung eines
 Ersuchens, sofern die Vertragsstaaten nichts anderes vereinbaren. Sind oder werden
-bei der Erledigung eines Ersuchens erhebliche oder aussergewöhnliche Aufwendungen erforderlich, so konsultieren die Vertragsstaaten einander, um festzulegen,
-unter welchen Bedingungen das Ersuchen erledigt wird und auf welche Weise die
-Kosten getragen werden.
+bei der Erledigung eines Ersuchens erhebliche oder aussergewöhnliche Aufwendungen erforderlich, so konsultieren die Vertragsstaaten einander, um festzulegen, unter
+welchen Bedingungen das Ersuchen erledigt wird und auf welche Weise die Kosten
+getragen werden.
 (29) Der ersuchte Vertragsstaat:
 a)
 
@@ -1132,8 +1131,7 @@ Art. 23
 
 Kriminalisierung der Behinderung der Justiz
 
-Jeder Vertragsstaat trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftaten zu
-umschreiben:
+Jeder Vertragsstaat trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftaten zu umschreiben:
 a)
 
 die Anwendung von körperlicher Gewalt, Bedrohungen oder Einschüchterung oder das Versprechen, Anbieten oder Gewähren eines ungerechtfertigten
@@ -1169,8 +1167,7 @@ a)
 Verfahren zum physischen Schutz der betreffenden Personen, beispielsweise,
 soweit notwendig und durchführbar, ihre Umsiedlung und gegebenenfalls die
 Erteilung der Erlaubnis, dass Informationen betreffend die Identität und den
-Aufenthaltsort dieser Personen nicht oder nur in beschränktem Mass offen
-gelegt werden;
+Aufenthaltsort dieser Personen nicht oder nur in beschränktem Mass offen gelegt werden;
 
 b)
 
@@ -1280,8 +1277,7 @@ und Ämtern zu erleichtern und den Austausch von Personal und Sachverständigen,
 e)
 
 um mit anderen Vertragsstaaten Informationen über die von organisierten
-kriminellen Gruppen eingesetzten spezifischen Mittel und Methoden auszutauschen, einschliesslich gegebenenfalls der benutzten Wege und Beförderungsmittel und der Verwendung falscher Identitäten, veränderter oder
-gefälschter Dokumente oder sonstiger Mittel zur Verschleierung ihrer Tätigkeit;
+kriminellen Gruppen eingesetzten spezifischen Mittel und Methoden auszutauschen, einschliesslich gegebenenfalls der benutzten Wege und Beförderungsmittel und der Verwendung falscher Identitäten, veränderter oder gefälschter Dokumente oder sonstiger Mittel zur Verschleierung ihrer Tätigkeit;
 
 f)
 
@@ -1306,6 +1302,7 @@ das Wesen der organisierten Kriminalität
 seinem Hoheitsgebiet, die Verhältnisse, in denen organisierte Kriminalität stattfindet,
 sowie die beteiligten Berufsgruppen und die verwendeten Techniken in Konsultation
 mit der wissenschaftlichen und akademischen Fachwelt zu analysieren.
+
 24
 
 Grenzüberschreitende organisierte Kriminalität - Übereink.
@@ -1324,8 +1321,7 @@ Ausbildung und technische Hilfe
 
 (1) Jeder Vertragsstaat entwickelt oder verbessert, soweit erforderlich, besondere
 Ausbildungsprogramme für das Personal seiner Strafverfolgungsbehörden, einschliesslich Staatsanwälten, Untersuchungsrichtern und Zollpersonal, sowie für
-sonstiges Personal, das mit der Verhütung, Aufdeckung und Bekämpfung der Straftaten nach diesem Übereinkommen betraut ist. Diese Programme können die Abordnung und den Austausch von Personal umfassen. Sie befassen sich, soweit nach
-innerstaatlichem Recht zulässig, insbesondere mit Folgendem:
+sonstiges Personal, das mit der Verhütung, Aufdeckung und Bekämpfung der Straftaten nach diesem Übereinkommen betraut ist. Diese Programme können die Abordnung und den Austausch von Personal umfassen. Sie befassen sich, soweit nach innerstaatlichem Recht zulässig, insbesondere mit Folgendem:
 a)
 
 Methoden zur Verhütung, Aufdeckung und Bekämpfung der Straftaten nach
@@ -1426,13 +1422,13 @@ d)
 
 um andere Staaten und gegebenenfalls Finanzinstitutionen dazu zu ermutigen
 und zu bewegen, sich den im Einklang mit diesem Artikel unternommenen
-Anstrengungen anzuschliessen, indem sie insbesondere mehr Ausbildungsprogramme und moderne Ausrüstung für die Entwicklungsländer bereitstel-
+Anstrengungen anzuschliessen, indem sie insbesondere mehr Ausbildungsprogramme und moderne Ausrüstung für die Entwicklungsländer be-
 
 Grenzüberschreitende organisierte Kriminalität - Übereink.
 
 0.311.54
 
-len, um ihnen bei der Verwirklichung der Ziele dieses Übereinkommens behilflich zu sein.
+reitstellen, um ihnen bei der Verwirklichung der Ziele dieses Übereinkommens behilflich zu sein.
 (3) Diese Massnahmen werden, soweit möglich, unbeschadet bestehender Zusagen
 auf dem Gebiet der Auslandshilfe oder sonstiger Übereinkünfte über finanzielle
 Zusammenarbeit auf bilateraler, regionaler oder internationaler Ebene getroffen.
@@ -1500,14 +1496,15 @@ gegebenenfalls über die Medien und durch die Ergreifung von Massnahmen zur
 Förderung der Mitwirkung der Öffentlichkeit an den Verhütungs- und Bekämpfungsmassnahmen tun.
 (6) Jeder Vertragsstaat unterrichtet den Generalsekretär der Vereinten Nationen über
 die Bezeichnung und die Adresse der Behörde oder Behörden, die anderen Vertragsstaaten bei der Ausarbeitung von Massnahmen zur Verhütung der grenzüberschreitenden organisierten Kriminalität behilflich sein können.
-(7) Die Vertragsstaaten arbeiten gegebenenfalls untereinander und mit den zuständigen internationalen und regionalen Organisationen bei der Förderung und Ausarbeitung der in diesem Artikel genannten Massnahmen zusammen. Dies umfasst auch
-die Mitwirkung an internationalen Vorhaben mit dem Ziel der Verhütung der grenzüberschreitenden organisierten Kriminalität, beispielsweise durch die Entschärfung
-der Umstände, die gesellschaftliche Randgruppen für die Tätigkeit der grenzüberschreitenden organisierten Kriminalität anfällig werden lassen.
+(7) Die Vertragsstaaten arbeiten gegebenenfalls untereinander und mit den zuständigen internationalen und regionalen Organisationen bei der Förderung und Ausarbeitung der in diesem Artikel genannten Massnahmen zusammen. Dies umfasst auch die
+Mitwirkung an internationalen Vorhaben mit dem Ziel der Verhütung der grenzüberschreitenden organisierten Kriminalität, beispielsweise durch die Entschärfung der
+Umstände, die gesellschaftliche Randgruppen für die Tätigkeit der grenzüberschreitenden organisierten Kriminalität anfällig werden lassen.
 Art. 32
 
 Konferenz der Vertragsparteien des Übereinkommens
 
-(1) Hiermit wird eine Konferenz der Vertragsparteien des Übereinkommens eingerichtet, um die Vertragsstaaten besser in die Lage zu versetzen, die grenzüberschreitende internationale Kriminalität zu bekämpfen, und die Anwendung dieses Übereinkommens zu fördern und zu überprüfen.
+(1) Hiermit wird eine Konferenz der Vertragsparteien des Übereinkommens eingerichtet, um die Vertragsstaaten besser in die Lage zu versetzen, die grenzüberschreitende internationale Kriminalität zu bekämpfen, und die Anwendung dieses
+Übereinkommens zu fördern und zu überprüfen.
 (2) Die Konferenz der Vertragsparteien wird vom Generalsekretär der Vereinten
 Nationen spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberufen.
 Die Konferenz der Vertragsparteien gibt sich eine Geschäftsordnung und beschliesst
@@ -1566,8 +1563,7 @@ unterstützt die Konferenz der Vertragsparteien bei den in Artikel 32 beschriebe
 b)
 
 unterstützt die Vertragsstaaten auf ihr Ersuchen bei der Übermittlung von
-Informationen für die Konferenz der Vertragsparteien, wie in Artikel 32
-Absatz 5 vorgesehen, und
+Informationen für die Konferenz der Vertragsparteien, wie in Artikel 32 Absatz 5 vorgesehen, und
 
 c)
 
@@ -1602,10 +1598,9 @@ Anwendung dieses Übereinkommens durch Verhandlungen beizulegen.
 (2) Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
 oder Anwendung dieses Übereinkommens, die nicht innerhalb einer angemessenen
 Frist durch Verhandlungen beigelegt werden kann, wird auf Verlangen eines dieser
-Vertragsstaaten einem Schiedsverfahren unterworfen. Können sich die Vertragsstaaten binnen sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren
-verlangt worden ist, über seine Ausgestaltung nicht einigen, so kann jeder dieser
-Vertragsstaaten die Streitigkeit dem Internationalen Gerichtshof unterbreiten, indem
-er einen seinem Statut entsprechenden Antrag stellt.
+Vertragsstaaten einem Schiedsverfahren unterworfen. Können sich die Vertragsstaaten binnen sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren verlangt
+worden ist, über seine Ausgestaltung nicht einigen, so kann jeder dieser Vertragsstaaten die Streitigkeit dem Internationalen Gerichtshof unterbreiten, indem er einen
+seinem Statut entsprechenden Antrag stellt.
 (3) Jeder Vertragsstaat kann bei der Unterzeichnung, Ratifikation, Annahme oder
 Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er
 sich durch Absatz 2 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
@@ -1739,7 +1734,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 10. Oktober 200712
+Geltungsbereich am 19. Juni 200812
 Vertragsstaaten
 
 Ratifikation
@@ -1769,6 +1764,7 @@ Bolivien*
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Chile
@@ -1787,7 +1783,6 @@ Europäische Gemeinschaft
 (EG/EU/EWG)*
 Finnland
 Frankreich
-Gabun
 
 24. September 2003
 5. März
@@ -1826,6 +1821,8 @@ Gabun
 2002
 29. Januar
 2004
+25. März
+2008 B
 5. Dezember 2001
 15. Mai
 2002
@@ -1875,6 +1872,8 @@ Gabun
 29. September 2003
 28. Februar
 2004
+24. April
+2008
 29. September 2003
 29. September 2003
 29. Dezember 2004
@@ -1897,27 +1896,25 @@ Gabun
 29. September 2003
 
 21. Mai
-2004
 10. Februar
-2004
 29. Oktober
-2002
-15. Dezember 2004 B
 
 20. Juni
 2004
 11. März
 2004
 29. September 2003
-14. Januar
-2005
 
 12
 
 34
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+2004
+2004
+2002
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.311.54
 
@@ -1932,6 +1929,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Gabun
 Gambia
 Georgien
 Grenada
@@ -1940,6 +1938,7 @@ Guinea
 Guinea-Bissau
 Guyana
 Honduras
+Irak
 Israel*
 Italien
 Jamaika
@@ -1947,6 +1946,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Katar*
 Kenia
 Kirgisistan
 Kiribati
@@ -1962,6 +1962,7 @@ Lettland
 Libanon
 Liberia
 Libyen
+Liechtenstein
 Litauen*
 Madagaskar
 Malawi
@@ -1971,11 +1972,8 @@ Malta
 Marokko
 Mauretanien
 Mauritius
-Mazedonien*
-Mexiko
-Mikronesien*
-Moldau*
 
+15. Dezember 2004 B
 5. Mai
 2003
 5. September 2006
@@ -1986,6 +1984,8 @@ Moldau*
 10. September 2007
 14. September 2004 B
 2. Dezember 2003
+17. März
+2008 B
 27. Dezember 2006
 2. August
 2006
@@ -1997,6 +1997,8 @@ Moldau*
 2002
 15. Juli
 2004
+10. März
+2008 B
 16. Juni
 2004 B
 2. Oktober
@@ -2021,6 +2023,8 @@ Moldau*
 22. September 2004 B
 18. Juni
 2004
+20. Februar
+2008
 9. Mai
 2002
 15. September 2005
@@ -2035,14 +2039,9 @@ Moldau*
 2005 B
 21. April
 2003
-12. Januar
-2005
-4. März
-2003
-24. Mai
-2004 B
-16. September 2005
 
+14. Januar
+2005
 29. September 2003
 5. Oktober
 2006
@@ -2057,6 +2056,8 @@ Moldau*
 2004
 1. Januar
 2004
+16. April
+2008
 26. Januar
 2007
 1. September 2006
@@ -2069,6 +2070,8 @@ Moldau*
 29. September 2003
 14. August
 2004
+9. April
+2008
 16. Juli
 2004
 1. November 2003
@@ -2093,6 +2096,8 @@ Moldau*
 2004
 18. Juli
 2004
+21. März
+2008
 29. September 2003
 15. Oktober
 2005
@@ -2107,13 +2112,6 @@ Moldau*
 21. August
 2005
 29. September 2003
-11. Februar
-2005
-29. September 2003
-23. Juni
-2004
-16. Oktober
-2005
 
 35
 
@@ -2130,6 +2128,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mazedonien*
+Mexiko
+Mikronesien*
+Moldau*
 Monaco
 Montenegro
 Mosambik
@@ -2162,18 +2164,21 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Simbabwe
 Singapur*
 Slowakei*
 Slowenien
-Spanien
+Spanien*
 Sri Lanka
 St. Kitts und Nevis
-Südafrika*
-Sudan
-Suriname
-Tadschikistan
-Tansania
 
+12. Januar
+2005
+4. März
+2003
+24. Mai
+2004 B
+16. September 2005
 5. Juni
 2001
 23. Oktober
@@ -2228,6 +2233,7 @@ Tansania
 6. September 2001
 22. April
 2003
+12. Dezember 2007
 28. August
 2007
 3. Dezember 2003
@@ -2238,16 +2244,14 @@ Tansania
 22. September 2006
 21. Mai
 2004
-20. Februar
-2004
-10. Dezember 2004
-25. Mai
-2007 B
-8. Juli
-2002
-24. Mai
-2006
 
+11. Februar
+2005
+29. September 2003
+23. Juni
+2004
+16. Oktober
+2005
 29. September 2003
 3. Juni
 2006
@@ -2298,6 +2302,8 @@ Tansania
 26. November 2003
 29. September 2003
 29. September 2003
+11. Januar
+2008
 27. September 2007
 2. Januar
 2004
@@ -2308,15 +2314,6 @@ Tansania
 2006
 20. Juni
 2004
-21. März
-2004
-9. Januar
-2005
-24. Juni
-2007
-29. September 2003
-23. Juni
-2006
 
 36
 
@@ -2333,7 +2330,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Südafrika*
+Sudan
+Suriname
+Tadschikistan
+Tansania
 Togo
+Trinidad und Tobago
 Tunesien*
 Türkei
 Turkmenistan
@@ -2347,12 +2350,23 @@ Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
 Vereinigtes Königreich
+Gibraltar
 Falklandinseln
 Zentralafrikanische Republik
 Zypern
 
+20. Februar
+2004
+10. Dezember 2004
+25. Mai
+2007 B
+8. Juli
+2002
+24. Mai
+2006
 2. Juli
 2004
+6. November 2007
 19. Juni
 2003
 25. März
@@ -2376,14 +2390,25 @@ Zypern
 3. November 2005
 9. Februar
 2006
+27. November 2007
 11. Januar
 2007
 14. September 2004 B
 22. April
 2003
 
+21. März
+2004
+9. Januar
+2005
+24. Juni
+2007
+29. September 2003
+23. Juni
+2006
 1. August
 2004
+6. Dezember 2007
 29. September 2003
 29. September 2003
 27. April
@@ -2406,6 +2431,7 @@ Zypern
 3. Dezember 2005
 11. März
 2006
+27. November 2007
 11. Januar
 2007
 14. Oktober
@@ -2421,12 +2447,18 @@ c
 Vorbehalte und Erklärungen
 Die Vorbehalte, Erklärungen und Notifizierungen gemäss den Artikeln 5, 16, 18 und 31
 werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für Grönland und die Färöer.
 Das Übereinkommen gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+37
+
+0.311.54
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Notifizierung auf Grund des Artikels 18
 Schweiz
@@ -2438,10 +2470,4 @@ Schweiz gerichteten Rechtshilfeersuchen und die dazugehörenden Dokumente von
 einer beglaubigten Übersetzung ins Deutsche, Französische oder Italienische begleitet
 sein, falls sie nicht in einer von diesen Sprachen abgefasst worden sind.
 
-37
-
-0.311.54
-
 38
-
-Unterdrückung von bestimmten Verbrechen und Vergehen

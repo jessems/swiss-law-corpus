@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-fr-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 10 octobre 2007)
+(Etat le 19 juin 2008)
 
 Art. 1
 
@@ -1703,7 +1703,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 10 octobre 20072
+Champ d’application le 19 juin 20082
 Etats parties
 
 Ratification
@@ -1732,6 +1732,7 @@ Bolivie*
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Cambodge
@@ -1745,11 +1746,10 @@ Macao
 Chypre
 Colombie*
 Communauté européenne
-(CE/UE/CEE)*
+(CE/UE/CEE) *
 Comores
 Congo (Kinshasa)
 Costa Rica
-Croatie
 
 24 septembre
 20 février
@@ -1772,6 +1772,7 @@ Croatie
 24 avril
 29 août
 29 janvier
+25 mars
 5 décembre
 15 mai
 12 décembre
@@ -1806,6 +1807,7 @@ Croatie
 2002
 2002
 2004
+2008 A
 2001
 2002
 2005
@@ -1840,6 +1842,7 @@ Croatie
 29 septembre
 29 septembre
 28 février
+24 avril
 29 septembre
 29 septembre
 11 janvier
@@ -1874,6 +1877,7 @@ Croatie
 2003
 2003
 2004
+2008
 2003
 2003
 2006
@@ -1891,24 +1895,20 @@ Croatie
 25 septembre
 28 octobre
 24 juillet
-24 janvier
 
 2004
 2003 A
 2005 A
-2003
 2003
 
 20 juin
 25 octobre
 27 novembre
 29 septembre
-29 septembre
 
 2004
 2003
 2005
-2003
 2003
 
 2
@@ -1918,7 +1918,7 @@ Croatie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.311.54
 
@@ -1931,6 +1931,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Croatie
 Cuba*
 Danemarka
 Djibouti
@@ -1938,7 +1939,7 @@ Egypte
 El Salvador*
 Emirats arabes unis*
 Equateur*
-Espagne
+Espagne*
 Estonie
 Etats-Unis*
 Ethiopie*
@@ -1955,6 +1956,7 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Iraq
 Israël*
 Italie
 Jamaïque
@@ -1968,13 +1970,12 @@ Lettonie
 Liban
 Libéria
 Libye
+Liechtenstein
 Lituanie*
 Macédoine*
 Madagascar
-Malaisie*
-Malawi
-Mali
 
+24 janvier
 9 février
 30 septembre
 20 avril
@@ -1999,6 +2000,7 @@ Mali
 14 septembre
 2 décembre
 22 décembre
+17 mars
 27 décembre
 2 août
 29 septembre
@@ -2012,15 +2014,14 @@ Mali
 5 octobre
 22 septembre
 18 juin
+20 février
 9 mai
 12 janvier
 15 septembre
-24 septembre
-17 mars
-12 avril
 
 Entrée en vigueur
 
+2003
 2007
 2003
 2005 A
@@ -2045,6 +2046,7 @@ Entrée en vigueur
 2004 A
 2003
 2006
+2008 A
 2006
 2006
 2003
@@ -2058,13 +2060,12 @@ Entrée en vigueur
 2005
 2004 A
 2004
+2008
 2002
 2005
 2005
-2004
-2005
-2002
 
+29 septembre
 11 mars
 30 octobre
 20 mai
@@ -2089,6 +2090,7 @@ Entrée en vigueur
 14 octobre
 1er janvier
 21 janvier
+16 avril
 26 janvier
 1er septembre
 29 octobre
@@ -2102,13 +2104,12 @@ Entrée en vigueur
 4 novembre
 22 octobre
 18 juillet
+21 mars
 29 septembre
 11 février
 15 octobre
-24 octobre
-16 avril
-29 septembre
 
+2003
 2007
 2003
 2005
@@ -2133,6 +2134,7 @@ Entrée en vigueur
 2004
 2004
 2007
+2008
 2007
 2006
 2003
@@ -2146,12 +2148,10 @@ Entrée en vigueur
 2005
 2004
 2004
+2008
 2003
 2005
 2005
-2004
-2005
-2003
 
 33
 
@@ -2166,6 +2166,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Malaisie*
+Malawi
+Mali
 Malte
 Maroc
 Maurice
@@ -2195,21 +2198,21 @@ Pérou
 Philippines
 Pologne
 Portugal
+Qatar*
 République centrafricaine
 République dominicaine
 Roumanie
 Royaume-Uni
+Gibraltar
 Iles Falkland
 Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Singapour*
-Slovaquie*
 
+24 septembre
+17 mars
+12 avril
 24 septembre
 19 septembre
 21 avril
@@ -2239,25 +2242,25 @@ Slovaquie*
 28 mai
 12 novembre
 10 mai
+10 mars
 14 septembre
 26 octobre
 4 décembre
 9 février
+27 novembre
 11 janvier
 26 mai
 26 septembre
 21 mai
 12 avril
-27 octobre
-6 septembre
-22 avril
-28 août
-3 décembre
 
 34
 
 Entrée en vigueur
 
+2004
+2005
+2002
 2003
 2002
 2003
@@ -2287,21 +2290,21 @@ Entrée en vigueur
 2002
 2001
 2004
+2008 A
 2004 A
 2006
 2002
 2006
 2007
+2007
 2004
 2003
 2004
 2006 A
-2003
-2001
-2003
-2007
-2003
 
+24 octobre
+16 avril
+29 septembre
 24 octobre
 29 septembre
 29 septembre
@@ -2331,21 +2334,21 @@ Entrée en vigueur
 29 septembre
 29 septembre
 9 juin
+9 avril
 14 octobre
 25 novembre
 29 septembre
 11 mars
+27 novembre
 11 janvier
 25 juin
 26 octobre
 20 juin
 12 mai
-26 novembre
-29 septembre
-29 septembre
-27 septembre
-2 janvier
 
+2004
+2005
+2003
 2003
 2003
 2003
@@ -2375,20 +2378,17 @@ Entrée en vigueur
 2003
 2003
 2004
+2008
 2004
 2006
 2003
 2006
 2007
+2007
 2004
 2003
 2004
 2006
-2003
-2003
-2003
-2007
-2004
 
 0.311.54
 
@@ -2401,6 +2401,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Seychelles
+Singapour*
+Slovaquie*
 Slovénie
 Soudan
 Sri Lanka
@@ -2410,6 +2415,7 @@ Suriname
 Tadjikistan
 Tanzanie
 Togo
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
@@ -2418,7 +2424,13 @@ Uruguay
 Vanuatu
 Venezuela*
 Zambie
+Zimbabwe
 
+27 octobre
+6 septembre
+22 avril
+28 août
+3 décembre
 21 mai
 10 décembre
 22 septembre
@@ -2428,6 +2440,7 @@ Zambie
 8 juillet
 24 mai
 2 juillet
+6 novembre
 19 juin
 28 mars
 25 mars
@@ -2436,6 +2449,7 @@ Zambie
 4 janvier
 13 mai
 24 avril
+12 décembre
 
 *
 
@@ -2445,6 +2459,11 @@ c
 
 Entrée en vigueur
 
+2003
+2001
+2003
+2007
+2003
 2004
 2004
 2006
@@ -2454,6 +2473,7 @@ Entrée en vigueur
 2002
 2006
 2004
+2007
 2003
 2005 A
 2003
@@ -2462,7 +2482,13 @@ Entrée en vigueur
 2006 A
 2002
 2005 A
+2007
 
+26 novembre
+29 septembre
+29 septembre
+27 septembre
+2 janvier
 20 juin
 9 janvier
 22 octobre
@@ -2472,6 +2498,7 @@ Entrée en vigueur
 29 septembre
 23 juin
 1er août
+6 décembre
 29 septembre
 27 avril
 29 septembre
@@ -2480,7 +2507,13 @@ Entrée en vigueur
 3 février
 29 septembre
 24 mai
+11 janvier
 
+2003
+2003
+2003
+2007
+2004
 2004
 2005
 2006
@@ -2490,6 +2523,7 @@ Entrée en vigueur
 2003
 2006
 2004
+2007
 2003
 2005
 2003
@@ -2498,6 +2532,7 @@ Entrée en vigueur
 2006
 2003
 2005
+2008
 
 Réserves et déclarations.
 Les réserves, déclarations et les notifications en vertu des art. 5, 16 18 et 31, à l’exception
@@ -2508,6 +2543,12 @@ Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à Groënland et aux Iles Féroé.
 La convention ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
+
+35
+
+0.311.54
+
+Répression de certains délits
 
 Notification en vertu de l’art 18
 Suisse
@@ -2520,10 +2561,4 @@ judiciaire et les documents qui y sont joints doivent être adressés à la Suis
 même temps que leur traduction certifiée conforme en français, allemand ou italien,
 s’ils n’ont pas été établis dans l’une de ces langues.
 
-35
-
-0.311.54
-
 36
-
-Répression de certains délits
