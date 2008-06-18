@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2007-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-it-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 31 ottobre 2007)
+(Stato 19 giugno 2008)
 
 Art. 1
 
@@ -150,7 +150,7 @@ intervento negli affari interni di altri Stati.
 
 2
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -267,7 +267,7 @@ la conoscenza, l’intenzione o lo scopo, in quanto elementi di un reato di cui
 al paragrafo 1 del presente articolo, possono essere dedotti da circostanze
 obiettive basate su fatti.
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 Art. 7
 
@@ -360,7 +360,7 @@ responsabili ai sensi del presente articolo siano soggette a sanzioni efficaci, 
 
 6
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 Art. 11
 
@@ -466,7 +466,7 @@ presente Convenzione ai fini di un’eventuale confisca decretata o dallo Stato 
 
 8
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -586,7 +586,7 @@ ii) uno di quelli stabiliti ai sensi dell’articolo 6 paragrafo 1 b) ii), della
 di commettere un reato stabilito ai sensi dell’articolo 6 paragrafo 1 a) i)
 o ii) o b) i) della presente Convenzione sul suo territorio.
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -678,7 +678,7 @@ dell’ordinamento della Parte richiedente.
 
 12
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -795,7 +795,7 @@ prevista dal presente articolo sulla base del segreto bancario.
 
 14
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -922,7 +922,7 @@ auspicabile per l’individuo in questione comparire di persona nel territorio d
 Stato Parte richiedente. Gli Stati Parte possono accordarsi perché l’audizione sia
 16
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -1028,7 +1028,7 @@ territorio tale indagine ha luogo.
 
 18
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 Art. 20
 
@@ -1141,7 +1141,7 @@ all’indennizzo e al risarcimento alle vittime dei reati trattati nella present
 
 20
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -1260,7 +1260,7 @@ accademica e scientifica, di tendenze della criminalità organizzata nel proprio
 utilizzate.
 22
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -1386,7 +1386,7 @@ finanziaria a livello bilaterale, regionale o internazionale.
 
 24
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -1501,7 +1501,7 @@ e)
 avanzare raccomandazioni per migliorare la presente Convenzione e la sua
 attuazione.
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 0.311.54
 
@@ -1600,7 +1600,7 @@ rilevante dell’ambito della sua competenza.
 
 28
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 Art. 37
 
@@ -1688,9 +1688,9 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 0.311.54
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
-Campo d’applicazione il 10 ottobre 20073
+Campo d’applicazione il 19 giugno 20083
 Stati partecipanti
 
 Ratifica
@@ -1717,13 +1717,14 @@ Bolivia*
 Bosnia ed Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Cambogia
 Camerun
 Canada
 Capo Verde
-Centrafricana Repubblica
+Centrafricana, Repubblica
 Cile
 Cina*
 Hong Kong
@@ -1736,7 +1737,6 @@ Congo (Kinshasa)
 Costa Rica
 Croazia
 Cuba*
-Danimarcaa
 
 24 settembre
 21 agosto
@@ -1757,6 +1757,7 @@ Danimarcaa
 24 aprile
 29 agosto
 29 gennaio
+25 marzo
 5 dicembre
 15 maggio
 12 dicembre
@@ -1776,7 +1777,6 @@ Danimarcaa
 24 luglio
 24 gennaio
 9 febbraio
-30 settembre
 
 3
 
@@ -1801,6 +1801,7 @@ Entrata in vigore
 2002
 2002
 2004
+2008 A
 2001
 2002
 2005
@@ -1820,7 +1821,6 @@ Entrata in vigore
 2003
 2003
 2007
-2003
 
 24 ottobre
 29 settembre
@@ -1841,6 +1841,7 @@ Entrata in vigore
 29 settembre
 29 settembre
 28 febbraio
+24 aprile
 29 settembre
 29 settembre
 11 gennaio
@@ -1860,7 +1861,6 @@ Entrata in vigore
 29 settembre
 29 settembre
 11 marzo
-30 ottobre
 
 2003
 2003
@@ -1881,6 +1881,7 @@ Entrata in vigore
 2003
 2003
 2004
+2008
 2003
 2003
 2006
@@ -1900,10 +1901,9 @@ Entrata in vigore
 2003
 2003
 2007
-2003
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 31
 
@@ -1918,6 +1918,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarcaa
 Dominicana, Repubblica
 Ecuador*
 Egitto
@@ -1941,6 +1942,7 @@ Guinea Equatoriale
 Guinea-Bissau
 Guyana
 Honduras
+Iraq
 Israele*
 Italia
 Kenya
@@ -1953,15 +1955,14 @@ Lettonia
 Libano
 Liberia
 Libia
+Liechtenstein
 Lituania*
 Macedonia*
 Madagascar
 Malawi
 Malaysia*
-Mali
-Malta
-Marocco
 
+30 settembre
 26 ottobre
 17 settembre
 5 marzo
@@ -1985,6 +1986,7 @@ Marocco
 10 settembre
 14 settembre
 2 dicembre
+17 marzo
 27 dicembre
 2 agosto
 16 giugno
@@ -1997,19 +1999,18 @@ Marocco
 5 ottobre
 22 settembre
 18 giugno
+20 febbraio
 9 maggio
 12 gennaio
 15 settembre
 17 marzo
 24 settembre
-12 aprile
-24 settembre
-19 settembre
 
 32
 
 Entrata in vigore
 
+2003
 2006
 2002
 2004
@@ -2033,6 +2034,7 @@ Entrata in vigore
 2007
 2004 A
 2003
+2008 A
 2006
 2006
 2004 A
@@ -2045,15 +2047,14 @@ Entrata in vigore
 2005
 2004 A
 2004
+2008
 2002
 2005
 2005
 2005
 2004
-2002
-2003
-2002
 
+30 ottobre
 25 novembre
 29 settembre
 4 aprile
@@ -2077,6 +2078,7 @@ Entrata in vigore
 10 ottobre
 14 ottobre
 1° gennaio
+16 aprile
 26 gennaio
 1° settembre
 16 luglio
@@ -2089,15 +2091,14 @@ Entrata in vigore
 4 novembre
 22 ottobre
 18 luglio
+21 marzo
 29 settembre
 11 febbraio
 15 ottobre
 16 aprile
 24 ottobre
-29 settembre
-24 ottobre
-29 settembre
 
+2003
 2006
 2003
 2004
@@ -2121,6 +2122,7 @@ Entrata in vigore
 2007
 2004
 2004
+2008
 2007
 2006
 2004
@@ -2133,18 +2135,16 @@ Entrata in vigore
 2005
 2004
 2004
+2008
 2003
 2005
 2005
 2005
 2004
-2003
-2003
-2003
 
 0.311.54
 
-Criminalità organizzata transnazionale – Conv.
+Criminalità organizzata transnazionale. Conv.
 
 Stati partecipanti
 
@@ -2153,6 +2153,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mali
+Malta
+Marocco
 Mauritania
 Maurizio
 Messico
@@ -2177,8 +2180,10 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar*
 Regno Unito
 Falkland, Isole
+Gibilterra
 Romania
 Ruanda
 Russia*
@@ -2190,13 +2195,11 @@ Serbia
 Singapore*
 Slovacchia*
 Slovenia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica*
-Sudan
-Suriname
+Spagna*
 
+12 aprile
+24 settembre
+19 settembre
 22 luglio
 21 aprile
 4 marzo
@@ -2221,8 +2224,10 @@ Suriname
 23 gennaio
 12 novembre
 10 maggio
+10 marzo
 9 febbraio
 11 gennaio
+27 novembre
 4 dicembre
 26 settembre
 26 maggio
@@ -2235,14 +2240,12 @@ Suriname
 3 dicembre
 21 maggio
 1° marzo
-22 settembre
-3 novembre
-20 febbraio
-10 dicembre
-25 maggio
 
 Entrata in vigore
 
+2002
+2003
+2002
 2005 A
 2003
 2003
@@ -2267,7 +2270,9 @@ Entrata in vigore
 2002
 2001
 2004
+2008 A
 2006
+2007
 2007
 2002
 2003
@@ -2281,12 +2286,10 @@ Entrata in vigore
 2003
 2004
 2002
-2006
-2005
-2004
-2004
-2007 A
 
+29 settembre
+24 ottobre
+29 settembre
 21 agosto
 29 settembre
 29 settembre
@@ -2311,8 +2314,10 @@ Entrata in vigore
 29 settembre
 29 settembre
 9 giugno
+9 aprile
 11 marzo
 11 gennaio
+27 novembre
 29 settembre
 26 ottobre
 25 giugno
@@ -2325,12 +2330,10 @@ Entrata in vigore
 2 gennaio
 20 giugno
 29 settembre
-22 ottobre
-3 dicembre
-21 marzo
-9 gennaio
-24 giugno
 
+2003
+2003
+2003
 2005
 2003
 2003
@@ -2355,7 +2358,9 @@ Entrata in vigore
 2003
 2003
 2004
+2008
 2006
+2007
 2007
 2003
 2003
@@ -2369,11 +2374,6 @@ Entrata in vigore
 2004
 2004
 2003
-2006
-2005
-2004
-2005
-2007
 
 33
 
@@ -2388,11 +2388,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sri Lanka
+Stati Uniti*
+Sudafrica*
+Sudan
+Suriname
 Svezia
 Svizzera
 Tagikistan
 Tanzania
 Togo
+Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
@@ -2404,12 +2410,19 @@ Uzbekistan*
 Vanuatu
 Venezuela*
 Zambia
+Zimbabwe
 
+22 settembre
+3 novembre
+20 febbraio
+10 dicembre
+25 maggio
 30 aprile
 27 ottobre
 8 luglio
 24 maggio
 2 luglio
+6 novembre
 19 giugno
 25 marzo
 28 marzo
@@ -2421,6 +2434,7 @@ Zambia
 4 gennaio
 13 maggio
 24 aprile
+12 dicembre
 
 *
 
@@ -2430,11 +2444,17 @@ c
 
 Entrata in vigore
 
+2006
+2005
+2004
+2004
+2007 A
 2004
 2006
 2002
 2006
 2004
+2007
 2003
 2003
 2005 A
@@ -2446,12 +2466,19 @@ Entrata in vigore
 2006 A
 2002
 2005 A
+2007
 
+22 ottobre
+3 dicembre
+21 marzo
+9 gennaio
+24 giugno
 30 maggio
 26 novembre
 29 settembre
 23 giugno
 1° agosto
+6 dicembre
 29 settembre
 29 settembre
 27 aprile
@@ -2463,12 +2490,19 @@ Entrata in vigore
 3 febbraio
 29 settembre
 24 maggio
+11 gennaio
 
+2006
+2005
+2004
+2005
+2007
 2004
 2006
 2003
 2006
 2004
+2007
 2003
 2003
 2005
@@ -2480,12 +2514,13 @@ Entrata in vigore
 2006
 2003
 2005
+2008
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e notificazioni in virtù degli art. 5, 16, 18 e 31, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org
+oppure ottenenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 La Conv. non vale per la Groenlandia e le Isole Faeröer.
 La Conv. non vale per il Tokelau.
 Per il Regno in Europa.
@@ -2497,7 +2532,20 @@ giudiziaria, in applicazione dell’articolo 18 paragrafo 13 della presente Conv
 è:
 Ufficio federale di giustizia
 CH – 3003 Berna
+
+34
+
+Criminalità organizzata transnazionale. Conv.
+
+0.311.54
+
 Conformemente all’articolo 18 paragrafo 14 della presente Convenzione, le domande di assistenza giudiziaria e i relativi documenti allegati devono essere indirizzati
 alla Svizzera unitamente alla loro traduzione certificata conforme in francese, tedesco o italiano, qualora non fossero redatti in una di tali lingue.
 
-34
+35
+
+0.311.54
+
+36
+
+Repressione di taluni reati
