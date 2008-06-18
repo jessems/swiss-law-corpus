@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20071005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20071005-it-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 9 gennaio 2008)
+(Stato 19 giugno 2008)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -115,8 +115,8 @@ o rilasciare il documento di viaggio o di identità per conto dello Stato, o
 
 RS 0.311.54
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 0.311.541
 
@@ -238,8 +238,8 @@ b)
 
 ispezionare la nave; e
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 c)
 
@@ -360,8 +360,8 @@ e)
 le esperienze, le prassi e le misure di carattere legislativo per prevenire e
 contrastare le condotte di cui all’articolo 6 del presente Protocollo; e
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 f)
 
@@ -471,8 +471,8 @@ Altre misure di prevenzione
 fatto che le condotte di cui all’articolo 6 del presente Protocollo sono un’attività
 8
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 0.311.541
 
@@ -570,8 +570,8 @@ Clausola di salvaguardia
 responsabilità degli Stati e individui ai sensi del diritto internazionale, compreso il
 10
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 0.311.541
 
@@ -668,8 +668,8 @@ con un numero di voti pari al numero dei loro Stati membri che sono Parte del
 
 12
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 0.311.541
 
@@ -709,7 +709,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 9 gennaio 20088
+Campo d’applicazione il 19 giugno 20088
 Stati partecipanti
 
 Ratifica
@@ -746,6 +746,7 @@ Congo (Kinshasa)
 Costa Rica
 Croazia
 Danimarcaa
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
@@ -754,7 +755,6 @@ Filippine
 Finlandia
 Francia
 Gambia
-Georgia
 
 21 agosto
 9 marzo
@@ -861,6 +861,7 @@ Georgia
 7 agosto
 24 gennaio
 8 dicembre
+10 dicembre
 17 settembre
 1° marzo
 18 marzo
@@ -869,13 +870,13 @@ Georgia
 7 settembre
 29 ottobre
 5 maggio
-5 settembre
 
 2006
 2005 A
 2003
 2003
 2006
+2007
 2002
 2005 A
 2004
@@ -884,13 +885,13 @@ Georgia
 2006
 2002
 2003
-2006
 
 6 ottobre
 27 novembre
 28 gennaio
 28 gennaio
 7 gennaio
+9 gennaio
 28 gennaio
 31 marzo
 17 aprile
@@ -899,13 +900,13 @@ Georgia
 7 ottobre
 28 gennaio
 28 gennaio
-5 ottobre
 
 2006
 2005
 2004
 2004
 2007
+2008
 2004
 2005
 2004
@@ -914,7 +915,6 @@ Georgia
 2006
 2004
 2004
-2006
 
 8
 
@@ -922,13 +922,13 @@ Georgia
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.311.541
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 Stati partecipanti
 
@@ -936,12 +936,14 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Georgia
 Germania
 Giamaica
 Gibuti
 Grenada
 Guatemala
 Guinea
+Guyana
 Italia
 Kenya
 Kirghizistan
@@ -953,6 +955,7 @@ Lettonia
 Libano
 Liberia
 Libia
+Liechtenstein
 Lituania*
 Macedonia
 Madagascar
@@ -976,16 +979,15 @@ Oman
 Paesi Bassic
 Aruba
 Panama
-Perù
-Polonia
-Portogallo
 
+5 settembre
 14 giugno
 29 settembre
 20 aprile
 21 maggio
 1° aprile
 8 giugno
+16 aprile
 2 agosto
 5 gennaio
 2 ottobre
@@ -997,6 +999,7 @@ Portogallo
 5 ottobre
 22 settembre
 24 settembre
+20 febbraio
 12 maggio
 12 gennaio
 15 settembre
@@ -1020,18 +1023,17 @@ Portogallo
 27 luglio
 18 gennaio
 18 agosto
-23 gennaio
-26 settembre
-10 maggio
 
 Entrata in vigore
 
+2006
 2006
 2003
 2005 A
 2004 A
 2004 A
 2005 A
+2008 A
 2006
 2005 A
 2003
@@ -1043,6 +1045,7 @@ Entrata in vigore
 2005
 2004 A
 2004
+2008
 2003
 2005
 2005
@@ -1066,16 +1069,15 @@ Entrata in vigore
 2005
 2007
 2004
-2002
-2003
-2004
 
+5 ottobre
 14 luglio
 28 gennaio
 20 maggio
 20 giugno
 1° maggio
 8 luglio
+16 maggio
 1° settembre
 4 febbraio
 28 gennaio
@@ -1087,6 +1089,7 @@ Entrata in vigore
 4 novembre
 22 ottobre
 24 ottobre
+21 marzo
 28 gennaio
 11 febbraio
 15 ottobre
@@ -1110,16 +1113,15 @@ Entrata in vigore
 26 agosto
 18 gennaio
 17 settembre
-28 gennaio
-28 gennaio
-9 giugno
 
 2006
+2006
 2004
 2005
 2004
 2004
 2005
+2008
 2006
 2005
 2004
@@ -1131,6 +1133,7 @@ Entrata in vigore
 2005
 2004
 2004
+2008
 2004
 2005
 2005
@@ -1154,9 +1157,6 @@ Entrata in vigore
 2005
 2007
 2004
-2004
-2004
-2004
 15
 
 0.311.541
@@ -1169,9 +1169,11 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Perù
+Polonia
+Portogallo
 Regno Unito
 Rep. Centrafricana
-Rep. Dominicana
 Romania
 Ruanda
 Russia
@@ -1200,9 +1202,11 @@ Uruguay
 Venezuela*
 Zambia
 
+23 gennaio
+26 settembre
+10 maggio
 9 febbraio
 6 ottobre
-10 dicembre
 4 dicembre
 4 ottobre
 26 maggio
@@ -1241,9 +1245,11 @@ c
 
 Entrata in vigore
 
+2002
+2003
+2004
 2006
 2006 A
-2007
 2002
 2006
 2004
@@ -1272,9 +1278,11 @@ Entrata in vigore
 2005
 2005 A
 
+28 gennaio
+28 gennaio
+9 giugno
 11 marzo
 5 novembre
-9 gennaio
 28 gennaio
 3 novembre
 25 giugno
@@ -1303,9 +1311,11 @@ Entrata in vigore
 19 maggio
 24 maggio
 
+2004
+2004
+2004
 2006
 2006
-2008
 2004
 2006
 2004
@@ -1343,8 +1353,8 @@ Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.
 
-Criminalità organizzata transnazionale. Traffico di migranti –
-Prot. add
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
 
 0.311.541
 
