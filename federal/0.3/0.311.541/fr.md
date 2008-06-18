@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20071005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20071005-fr-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 9 janvier 2008)
+(Etat le 19 juin 2008)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -83,9 +83,8 @@ Art. 2
 
 Objet
 
-Le présent Protocole a pour objet de prévenir et combattre le trafic illicite de
-migrants, ainsi que de promouvoir la coopération entre les Etats parties à cette fin,
-tout en protégeant les droits des migrants objet d’un tel trafic.
+Le présent Protocole a pour objet de prévenir et combattre le trafic illicite de migrants, ainsi que de promouvoir la coopération entre les Etats parties à cette fin, tout
+en protégeant les droits des migrants objet d’un tel trafic.
 Art. 3
 
 Terminologie
@@ -121,8 +120,7 @@ document de voyage ou d’identité:
 i) qui a été contrefait ou modifié de manière substantielle par quiconque
 autre qu’une personne ou une autorité légalement habilitée à établir ou
 à délivrer le document de voyage ou d’identité au nom d’un Etat, ou
-ii) qui a été délivré ou obtenu de manière irrégulière moyennant fausse
-déclaration, corruption ou contrainte, ou de toute autre manière illégale,
+ii) qui a été délivré ou obtenu de manière irrégulière moyennant fausse déclaration, corruption ou contrainte, ou de toute autre manière illégale,
 ou
 iii) qui est utilisé par une personne autre que le titulaire légitime;
 
@@ -130,8 +128,7 @@ d)
 
 le terme «navire» désigne tout type d’engin aquatique, y compris un engin
 sans tirant d’eau et un hydravion, utilisé ou capable d’être utilisé comme
-moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un
-navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou
+moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou
 exploité par lui, tant qu’il est utilisé exclusivement pour un service public
 non commercial.
 
@@ -163,8 +160,7 @@ au trafic illicite de migrants;
 
 b)
 
-lorsque les actes ont été commis afin de permettre le trafic illicite de
-migrants:
+lorsque les actes ont été commis afin de permettre le trafic illicite de migrants:
 i) à la fabrication d’un document de voyage ou d’identité frauduleux,
 ii) au fait de procurer, de fournir ou de posséder un tel document;
 
@@ -205,8 +201,7 @@ fondamentaux de son système juridique, des infractions établies conformément 
 al. b) et c) du par. 2 du présent article:
 a)
 
-au fait de mettre en danger ou de risquer de mettre en danger la vie ou la
-sécurité des migrants concernés; ou
+au fait de mettre en danger ou de risquer de mettre en danger la vie ou la sécurité des migrants concernés; ou
 
 b)
 
@@ -232,8 +227,7 @@ Mesures contre le trafic illicite de migrants par mer
 1. Un Etat partie qui a des motifs raisonnables de soupçonner qu’un navire battant
 son pavillon ou se prévalant de l’immatriculation sur son registre, sans nationalité,
 ou possédant en réalité la nationalité de l’Etat partie en question bien qu’il batte un
-pavillon étranger ou refuse d’arborer son pavillon, se livre au trafic illicite de
-migrants par mer peut demander à d’autres Etats parties de l’aider à mettre fin à
+pavillon étranger ou refuse d’arborer son pavillon, se livre au trafic illicite de migrants par mer peut demander à d’autres Etats parties de l’aider à mettre fin à
 l’utilisation dudit navire dans ce but. Les Etats parties ainsi requis fournissent cette
 assistance dans la mesure du possible compte tenu des moyens dont ils disposent.
 
@@ -386,8 +380,7 @@ tendant à prévenir et à combattre les actes énoncés à l’art. 6 du prése
 f)
 
 des questions scientifiques et techniques présentant une utilité pour la détection et la répression, afin de renforcer mutuellement leur capacité à prévenir
-et détecter les actes énoncés à l’art. 6 du présent Protocole, à mener des
-enquêtes sur ces actes et à en poursuivre les auteurs.
+et détecter les actes énoncés à l’art. 6 du présent Protocole, à mener des enquêtes sur ces actes et à en poursuivre les auteurs.
 
 2. Un Etat partie qui reçoit des informations se conforme à toute demande de l’Etat
 partie qui les a communiquées soumettant leur usage à des restrictions.
@@ -427,8 +420,7 @@ Chaque Etat partie prend les mesures nécessaires, selon les moyens disponibles:
 a)
 
 pour faire en sorte que les documents de voyage ou d’identité qu’il délivre
-soient d’une qualité telle qu’on ne puisse facilement en faire un usage
-impropre et les falsifier ou les modifier, les reproduire ou les délivrer illicitement; et
+soient d’une qualité telle qu’on ne puisse facilement en faire un usage impropre et les falsifier ou les modifier, les reproduire ou les délivrer illicitement; et
 
 b)
 
@@ -755,7 +747,7 @@ Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
 0.311.541
 
-Champ d’application le 9 janvier 20087
+Champ d’application le 19 juin 20087
 Etats parties
 
 Ratification
@@ -968,7 +960,7 @@ Etats-Unis*
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 15
 
@@ -990,6 +982,7 @@ Géorgie
 Grenade
 Guatemala
 Guinée
+Guyana
 Hongrie
 Italie
 Jamaïque
@@ -1003,6 +996,7 @@ Lettonie
 Liban
 Libéria
 Libye
+Liechtenstein
 Lituanie*
 Macédoine
 Madagascar
@@ -1024,8 +1018,6 @@ Norvège
 Nouvelle-Zélandea
 Oman
 Panama
-Pays-Bas
-Aruba
 
 7 septembre
 29 octobre
@@ -1034,6 +1026,7 @@ Aruba
 21 mai
 1er avril
 8 juin
+16 avril
 22 décembre
 2 août
 29 septembre
@@ -1047,6 +1040,7 @@ Aruba
 5 octobre
 22 septembre
 24 septembre
+20 février
 12 mai
 12 janvier
 15 septembre
@@ -1068,8 +1062,6 @@ Aruba
 19 juillet
 13 mai
 18 août
-27 juillet
-18 janvier
 
 16
 
@@ -1082,6 +1074,7 @@ Entrée en vigueur
 2004 A
 2004 A
 2005 A
+2008 A
 2006
 2006
 2003
@@ -1095,6 +1088,7 @@ Entrée en vigueur
 2005
 2004 A
 2004
+2008
 2003
 2005
 2005
@@ -1116,8 +1110,6 @@ Entrée en vigueur
 2002
 2005 A
 2004
-2005
-2007
 
 7 octobre
 28 janvier
@@ -1126,6 +1118,7 @@ Entrée en vigueur
 20 juin
 1er mai
 8 juillet
+16 mai
 21 janvier
 1er septembre
 28 janvier
@@ -1139,6 +1132,7 @@ Entrée en vigueur
 4 novembre
 22 octobre
 24 octobre
+21 mars
 28 janvier
 11 février
 15 octobre
@@ -1160,8 +1154,6 @@ Entrée en vigueur
 28 janvier
 12 juin
 17 septembre
-26 août
-18 janvier
 
 2006
 2004
@@ -1170,6 +1162,7 @@ Entrée en vigueur
 2004
 2004
 2005
+2008
 2007
 2006
 2004
@@ -1183,6 +1176,7 @@ Entrée en vigueur
 2005
 2004
 2004
+2008
 2004
 2005
 2005
@@ -1204,8 +1198,6 @@ Entrée en vigueur
 2004
 2005
 2004
-2005
-2007
 
 Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
@@ -1216,6 +1208,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas
+Aruba
 Pérou
 Philippines
 Pologne
@@ -1247,6 +1241,8 @@ Uruguay
 Venezuela*
 Zambie
 
+27 juillet
+18 janvier
 23 janvier
 28 mai
 26 septembre
@@ -1269,7 +1265,7 @@ Zambie
 25 mai
 8 juillet
 24 mai
-6 décembre
+6 novembre
 14 juillet
 28 mars
 25 mars
@@ -1286,6 +1282,8 @@ a
 
 Entrée en vigueur
 
+2005
+2007
 2002
 2002
 2003
@@ -1317,6 +1315,8 @@ Entrée en vigueur
 2005
 2005 A
 
+26 août
+18 janvier
 28 janvier
 28 janvier
 28 janvier
@@ -1348,6 +1348,8 @@ Entrée en vigueur
 19 mai
 24 mai
 
+2005
+2007
 2004
 2004
 2004
@@ -1384,7 +1386,7 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux îles Féroé et au Groënland..
+Le protocole ne s’applique pas aux îles Féroé et au Groënland.
 
 17
 

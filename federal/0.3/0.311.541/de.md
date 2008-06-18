@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20071005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20071005-de-pdf-a.pdf"
+version: "2008-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 9. Januar 2008)
+(Stand am 19. Juni 2008)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -166,14 +166,16 @@ Kriminalisierung
 Massnahmen, um folgende Handlungen, wenn vorsätzlich und zur unmittelbaren
 oder mittelbaren Erlangung eines finanziellen oder sonstigen materiellen Vorteils
 begangen, als Straftaten zu umschreiben:
-a)
 
-die Schleusung von Migranten;
 3
 
 0.311.541
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+a)
+
+die Schleusung von Migranten;
 
 b)
 
@@ -227,6 +229,13 @@ die unmenschliche oder erniedrigende Behandlung dieser Migranten, einschliesslic
 eine Person zu ergreifen, deren Handlungen nach seinem innerstaatlichen Recht eine
 Straftat darstellen.
 
+4
+
+Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
+auf dem Land-, See- und Luftweg - Zusatzprotokoll
+
+0.311.541
+
 II. Schleusung von Migranten auf dem Seeweg
 Art. 7
 
@@ -234,14 +243,7 @@ Zusammenarbeit
 
 Die Vertragsstaaten arbeiten so weit wie irgend möglich zusammen, um die Schleusung von Migranten auf dem Seeweg im Einklang mit dem Internationalen Seerecht
 zu verhüten und zu bekämpfen.
-4
-
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
-
 Art. 8
-
-0.311.541
 
 Massnahmen gegen die Schleusung von Migranten auf dem Seeweg
 
@@ -279,18 +281,18 @@ eine Genehmigung nach Absatz 2.
 (5) Ein Flaggenstaat kann in Übereinstimmung mit Artikel 7 seine Genehmigung
 von Bedingungen abhängig machen, die von ihm und dem ersuchenden Staat zu
 vereinbaren sind, einschliesslich Bedingungen im Zusammenhang mit der Verantwortlichkeit und dem Umfang der zu treffenden wirksamen Massnahmen. Ein Vertragsstaat trifft ohne ausdrückliche Genehmigung durch den Flaggenstaat keine
-zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittelbare Gefahr für das Leben von Personen abzuwenden, oder die sich aus einschlägigen zwei- oder mehrseitigen Übereinkünften ableiten.
-(6) Jeder Vertragsstaat bestimmt eine oder gegebenenfalls mehrere Behörden, die
-Ersuchen um Hilfe, um die Bestätigung der Registrierung oder des Rechts eines
-Schiffes, seine Flagge zu führen, sowie um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Der Generalsekretär notifiziert
-die so bestimmten Behörden innerhalb eines Monats nach deren Bestimmung allen
-anderen Vertragsstaaten.
-5
+zusätzlichen Massnahmen ausser solchen, die erforderlich sind, um eine unmittel5
 
 0.311.541
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+bare Gefahr für das Leben von Personen abzuwenden, oder die sich aus einschlägigen zwei- oder mehrseitigen Übereinkünften ableiten.
+(6) Jeder Vertragsstaat bestimmt eine oder gegebenenfalls mehrere Behörden, die
+Ersuchen um Hilfe, um die Bestätigung der Registrierung oder des Rechts eines
+Schiffes, seine Flagge zu führen, sowie um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Der Generalsekretär notifiziert
+die so bestimmten Behörden innerhalb eines Monats nach deren Bestimmung allen
+anderen Vertragsstaaten.
 (7) Ein Vertragsstaat, der den begründeten Verdacht hat, dass ein Schiff für die
 Schleusung von Migranten auf dem Seeweg benutzt wird und keine Staatszugehörigkeit besitzt oder einem Schiff ohne Staatszugehörigkeit gleichgestellt werden
 kann, kann das Schiff anhalten und es durchsuchen. Werden Beweise gefunden, die
@@ -326,6 +328,9 @@ unbegründet, so ist gegenüber dem Schiff ein etwaiger Verlust oder Schaden zu
 ersetzen, es sei denn, von Seiten des Schiffes wurde eine die getroffenen Massnahmen rechtfertigende Handlung begangen.
 (3) Jede nach diesem Kapitel getroffene, beschlossene oder durchgeführte Massnahme trägt der Notwendigkeit gebührend Rechnung, Folgendes nicht zu behindern
 oder zu beeinträchtigen:
+
+6
+
 a)
 
 die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse der
@@ -336,17 +341,15 @@ b)
 die Befugnis des Flaggenstaats, die Hoheitsgewalt und Kontrolle in verwaltungsmässigen, technischen und sozialen Angelegenheiten in Bezug auf das
 Schiff auszuüben.
 
-(4) Jede Massnahme auf See nach diesem Kapitel wird nur von Kriegsschiffen oder
-Militärluftfahrzeugen oder von anderen Schiffen oder Luftfahrzeugen durchgeführt,
-die deutlich als im Staatsdienst stehend gekennzeichnet und als solche erkennbar
-und die hierzu befugt sind.
-
-6
-
 Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
 auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
 0.311.541
+
+(4) Jede Massnahme auf See nach diesem Kapitel wird nur von Kriegsschiffen oder
+Militärluftfahrzeugen oder von anderen Schiffen oder Luftfahrzeugen durchgeführt,
+die deutlich als im Staatsdienst stehend gekennzeichnet und als solche erkennbar
+und die hierzu befugt sind.
 
 III. Verhütung, Zusammenarbeit und sonstige Massnahmen
 Art. 10
@@ -391,20 +394,20 @@ Handlungen zu verhüten, aufzudecken und zu untersuchen und die Beteiligten stra
 
 (2) Ein Vertragsstaat, der Informationen erhält, kommt jedem Ersuchen des die
 Informationen übermittelnden Vertragsstaats nach, das ihren Gebrauch Einschränkungen unterwirft.
+
+7
+
+0.311.541
 Art. 11
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Massnahmen an den Grenzen
 
 (1) Unbeschadet der internationalen Verpflichtungen betreffend den freien Personenverkehr verstärken die Vertragsstaaten so weit wie möglich die Grenzkontrollen,
 die zur Verhütung und Aufdeckung der Schleusung von Migranten erforderlich sind.
 (2) Jeder Vertragsstaat trifft gesetzgeberische oder andere geeignete Massnahmen,
-um so weit wie möglich zu verhindern, dass die von gewerblichen Beförderungsunternehmern betriebenen Beförderungsmittel für die Begehung der in Überein7
-
-0.311.541
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-stimmung mit Artikel 6 Absatz 1 Buchstabe a) umschriebenen Straftat benutzt
+um so weit wie möglich zu verhindern, dass die von gewerblichen Beförderungsunternehmern betriebenen Beförderungsmittel für die Begehung der in Übereinstimmung mit Artikel 6 Absatz 1 Buchstabe a) umschriebenen Straftat benutzt
 werden.
 (3) Gegebenenfalls und unbeschadet der anwendbaren internationalen Übereinkünfte gehört zu diesen Massnahmen auch die Verpflichtung gewerblicher Beförderungsunternehmer, einschliesslich Beförderungsunternehmen und Besitzer oder
 Betreiber aller Arten von Beförderungsmitteln, sich dessen zu vergewissern, dass
@@ -442,14 +445,6 @@ Art. 13
 Rechtmässigkeit und Gültigkeit von Dokumenten
 
 Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen Recht innerhalb eines angemessenen Zeitraums die Rechtmässigkeit und Gültigkeit von Reise- oder Identitätsdokumenten,
-die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für die in Artikel 6 genannten Handlungen benutzt werden.
-Art. 14
-
-Ausbildung und technische Zusammenarbeit
-
-(1) Die Vertragsstaaten gewährleisten oder verstärken die besondere Ausbildung für
-die Bediensteten der Einwanderungs- und sonstigen zuständigen Behörden auf dem
-Gebiet der Verhütung der in Artikel 6 genannten Handlungen und der menschlichen
 
 8
 
@@ -458,6 +453,14 @@ auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
 0.311.541
 
+die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für die in Artikel 6 genannten Handlungen benutzt werden.
+Art. 14
+
+Ausbildung und technische Zusammenarbeit
+
+(1) Die Vertragsstaaten gewährleisten oder verstärken die besondere Ausbildung für
+die Bediensteten der Einwanderungs- und sonstigen zuständigen Behörden auf dem
+Gebiet der Verhütung der in Artikel 6 genannten Handlungen und der menschlichen
 Behandlung der Migranten, die Gegenstand dieser Handlungen geworden sind, bei
 gleichzeitiger Achtung ihrer in diesem Protokoll festgelegten Rechte.
 (2) Die Vertragsstaaten arbeiten untereinander sowie gegebenenfalls mit den
@@ -500,12 +503,6 @@ Art. 15
 Sonstige Verhütungsmassnahmen
 
 (1) Jeder Vertragsstaat sorgt durch entsprechende Massnahmen für die Bereitstellung oder Verstärkung von Aufklärungsprogrammen, um der Öffentlichkeit bewusster zu machen, dass die in Artikel 6 genannten Handlungen eine kriminelle Tätigkeit
-darstellen, die häufig von organisierten kriminellen Gruppen zu Gewinnzwecken
-betrieben wird und die mit schwerwiegenden Risiken für die betroffenen Migranten
-verbunden ist.
-(2) In Übereinstimmung mit Artikel 31 des Übereinkommens arbeiten die Vertragsstaaten auf dem Gebiet der Öffentlichkeitsarbeit zusammen, um zu verhindern, dass
-potentielle Migranten Opfer organisierter krimineller Gruppen werden.
-
 6
 
 Für Österreich und die Schweiz: geschleppter
@@ -516,6 +513,11 @@ Für Österreich und die Schweiz: geschleppter
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+darstellen, die häufig von organisierten kriminellen Gruppen zu Gewinnzwecken
+betrieben wird und die mit schwerwiegenden Risiken für die betroffenen Migranten
+verbunden ist.
+(2) In Übereinstimmung mit Artikel 31 des Übereinkommens arbeiten die Vertragsstaaten auf dem Gebiet der Öffentlichkeitsarbeit zusammen, um zu verhindern, dass
+potentielle Migranten Opfer organisierter krimineller Gruppen werden.
 (3) Jeder Vertragsstaat fördert beziehungsweise verstärkt die Entwicklungsprogramme und die Zusammenarbeit auf nationaler, regionaler und internationaler
 Ebene und trägt dabei den sozioökonomischen Realitäten der Migration Rechnung
 und widmet den wirtschaftlich und sozial schwachen Gebieten besondere Aufmerksamkeit, um die tieferen sozioökonomischen Ursachen der Schleusung von Migranten, wie Armut und Unterentwicklung, zu bekämpfen.
@@ -552,6 +554,13 @@ Die Vertragsstaaten erwägen den Abschluss zweiseitiger oder regionaler Überein
 
 10
 
+SR 0.191.02
+
+Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
+auf dem Land-, See- und Luftweg - Zusatzprotokoll
+
+0.311.541
+
 a)
 
 die geeignetsten und wirksamsten Massnahmen zur Verhütung und Bekämpfung der in Artikel 6 genannten Handlungen zu ergreifen; oder
@@ -560,14 +569,7 @@ b)
 
 die Bestimmungen dieses Protokolls untereinander zu verstärken.
 
-SR 0.191.02
-
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
-
 Art. 18
-
-0.311.541
 
 Rückführung geschleuster Migranten
 
@@ -747,7 +749,7 @@ auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 9. Januar 200813
+Geltungsbereich am 19. Juni 200813
 Vertragsstaaten
 
 Ratifikation
@@ -792,9 +794,9 @@ Georgien
 Grenada
 Guatemala
 Guinea
+Guyana
 Italien
 Jamaika
-Kambodscha
 
 1. März
 2005 B
@@ -905,10 +907,11 @@ Kambodscha
 2004 B
 8. Juni
 2005 B
+16. April
+2008 B
 2. August
 2006
 29. September 2003
-12. Dezember 2005
 
 6. Oktober
 2006
@@ -926,16 +929,16 @@ Kambodscha
 2004
 8. Juli
 2005
+16. Mai
+2008
 1. September 2006
 28. Januar
 2004
-11. Januar
-2006
 
 13
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -952,6 +955,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -967,6 +971,7 @@ Lettland
 Libanon
 Liberia
 Libyen
+Liechtenstein
 Litauen*
 Madagaskar
 Malawi*
@@ -993,9 +998,8 @@ Oman
 Panama
 Peru
 Philippinen
-Polen
-Portugal
 
+12. Dezember 2005
 6. Februar
 2006
 13. Mai
@@ -1021,6 +1025,8 @@ Portugal
 2005
 22. September 2004 B
 24. September 2004
+20. Februar
+2008
 12. Mai
 2003
 15. September 2005
@@ -1065,10 +1071,9 @@ Portugal
 2002
 28. Mai
 2002
-26. September 2003
-10. Mai
-2004
 
+11. Januar
+2006
 8. März
 2006
 28. Januar
@@ -1097,6 +1102,8 @@ Portugal
 2004
 24. Oktober
 2004
+21. März
+2008
 28. Januar
 2004
 15. Oktober
@@ -1147,10 +1154,6 @@ Portugal
 2004
 28. Januar
 2004
-28. Januar
-2004
-9. Juni
-2004
 
 16
 
@@ -1168,6 +1171,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland
@@ -1200,6 +1205,9 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+26. September 2003
+10. Mai
+2004
 4. Oktober
 2006
 4. Dezember 2002
@@ -1256,6 +1264,10 @@ Zypern
 6. August
 2003
 
+28. Januar
+2004
+9. Juni
+2004
 3. November 2006
 28. Januar
 2004
