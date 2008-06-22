@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20060701-de-pdf-a.pdf"
+version: "2008-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20080623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20080623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 20. Juni 2006)
+(Stand am 1. August 2008)
 
 Die Mitgliedstaaten des Europarats
 und
@@ -50,10 +50,10 @@ Schiedsrichter zwecks Entscheidung vorzulegen.
 3. Wird der Ausdruck «Schöffe»4 entsprechend dem innerstaatlichen Recht der
 Vertragsparteien dieses Protokolls ausgelegt, wobei er aber in jedem Fall einen
 Laien umfasst, der als Angehöriger eines Kollegialorgans tätig ist, welches dafür
-
 AS 2006 2393; BBl 2004 6983
 1
-Übersetzung des französischen Originaltextes (RO 2006 2393).
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 Art. 1 Abs. 2 des BB vom 7. Okt. 2005 (AS 2006 2371).
 3
@@ -154,16 +154,19 @@ Unterzeichnung und Inkrafttreten
 
 1. Dieses Protokoll liegt für die Unterzeichnerstaaten des Übereinkommens zur
 Unterzeichnung auf. Diese können ihre Zustimmung, gebunden zu sein, ausdrücken:
+
+3
+
+0.311.551
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 a.
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnen; oder
-3
 
-0.311.551
 b.
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 indem sie es unter Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
@@ -207,16 +210,16 @@ dem Tag folgt, an dem diese Erklärung bei Generalsekretär eingegangen ist.
 3. Jede nach den Ziffern 1 und 2 abgegebene Erklärung kann in Bezug auf jedes in
 der Erklärung bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des
 Europarates gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird
-am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten
-nach Eingang der Notifikation beim Generalsekretär des Europarates folgt.
 
 4
 
 Strafrechtsübereink. über Korruption - Zusatzübereink.
 
-Art. 13
-
 0.311.551
+
+am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten
+nach Eingang der Notifikation beim Generalsekretär des Europarates folgt.
+Art. 13
 
 Kündigung
 
@@ -265,7 +268,7 @@ beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 1. Juli 2006
+Geltungsbereich am 1. August 20085
 Vertragsstaaten
 
 Ratifikation
@@ -274,35 +277,49 @@ Albanien
 Armenien
 Bulgarien
 Dänemark*
+Frankreich
+Griechenland*
 Irland
 Kroatien
+Lettland
 Luxemburg
 Mazedonien
+Moldau
+Montenegro
 Niederlande*
 Norwegen
 Rumänien
 Schweden*
 Schweiz*
+Serbien
 Slowakei
 Slowenien
 Vereinigtes Königreich
+Zypern
 
 15. November
 9. Januar
 4. Februar
 16. November
+25. April
+10. Juli
 11. Juli
 10. Mai
+27. Juli
 13. Juli
 14. November
+22. August
+17. März
 16. November
 2. März
 29. November
 25. Juni
 31. März
+9. Januar
 7. April
 11. Oktober
 9. Dezember
+21. November
 
 *
 
@@ -312,66 +329,90 @@ Inkrafttreten
 2006
 2004
 2005
+2008
+2007
 2005
 2005
+2006
 2005
 2005
+2007
+2008
 2005
 2004
 2004
 2004
 2006
+2008
 2005
 2004
 2003
+2006
 
 1. März
 1. Mai
 1. Februar
 1. März
+1. August
+1. November
 1. November
 1. September
 1. November
+1. November
 1. März
+1. Dezember
+1. Juli
 1. März
 1. Februar
 1. März
 1. Februar
 1. Juli
+1. Mai
 1. August
 1. Februar
 1. Februar
+1. März
 
 2005
 2006
 2005
 2006
-2005
-2005
-2005
-2006
-2006
-2005
+2008
+2007
 2005
 2005
 2006
 2005
+2006
+2007
+2008
+2006
 2005
 2005
+2005
+2006
+2008
+2005
+2005
+2005
+2007
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Erklärung
-Schweiz5
+Schweiz6
 Die Schweiz erklärt, dass sie die Taten im Sinne der Artikel 4 und 6 nur insoweit
 bestraft, als das Verhalten der bestochenen Person eine pflichtwidrige oder eine im
 Ermessen stehende Handlung oder Unterlassung bildet.
 
 5
+6
 
 6
 
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 Art. 1 Abs. 2 des BB vom 7. Okt. 2005 (AS 2006 2371).
