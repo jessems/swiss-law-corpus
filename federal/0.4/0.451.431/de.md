@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-de-pdf-a.pdf"
+version: "2008-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 7. Mai 2007)
+(Stand am 25. Juni 2008)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -1339,7 +1339,7 @@ klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben 
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich am 7. Mai 20074
+Geltungsbereich am 25. Juni 20084
 Vertragsstaaten
 
 Ratifikation
@@ -1385,8 +1385,8 @@ Europäische Gemeinschaft
 Fidschi
 Finnland
 Frankreich
+Gabun
 Gambia
-Ghana
 
 23. Dezember 2003
 8. Februar
@@ -1497,16 +1497,17 @@ Ghana
 5. Juni
 9. Juli
 7. April
+2. Mai
 9. Juni
-30. Mai
 
 11. September 2003
 11. September 2003
 7. Oktober
 2004
 11. September 2003
+31. Juli
+2007
 7. September 2004
-11. September 2003
 
 4
 
@@ -1514,11 +1515,11 @@ Ghana
 2001
 2004
 2003
+2007 B
 2004
-2003 B
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 29
 
@@ -1535,9 +1536,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
+Guyana
 Indien
 Indonesien
 Iran
@@ -1557,6 +1561,7 @@ Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
+Korea (Süd-)
 Kroatien
 Kuba
 Laos
@@ -1574,18 +1579,18 @@ Malta
 Marshallinseln
 Mauretanien
 Mauritius
-Mazedonien
-Mexiko
-Moldau
-Mongolei
-Montenegro
 
+30. Mai
+2003 B
 5. Februar
 2004
 21. Mai
 2004
 28. Oktober
 2004 B
+11. Dezember 2007
+18. März
+2008 B
 17. Januar
 2003
 3. Dezember 2004
@@ -1616,6 +1621,8 @@ Montenegro
 2005 B
 29. Juli
 2003
+3. Oktober
+2007
 29. August
 2002
 17. September 2002
@@ -1644,23 +1651,18 @@ Montenegro
 2005 B
 11. April
 2002 B
-14. Juni
-2005
-27. August
-2002
-4. März
-2003
-22. Juli
-2003 B
-23. Oktober
-2006 N
 
+11. September 2003
 5. Mai
 2004
 19. August
 2004
 26. Januar
 2005
+10. März
+2008
+16. Juni
+2008
 11. September 2003
 3. März
 2005
@@ -1694,6 +1696,8 @@ Montenegro
 2005
 27. Oktober
 2003
+1. Januar
+2008
 11. September 2003
 11. September 2003
 1. November 2004
@@ -1716,13 +1720,6 @@ Montenegro
 20. Oktober
 2005
 11. September 2003
-12. September 2005
-11. September 2003
-11. September 2003
-20. Oktober
-2003
-3. Juni
-2006
 
 30
 
@@ -1739,7 +1736,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Mazedonien
+Mexiko
+Moldau
+Mongolei
+Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Neuseelandc
@@ -1764,6 +1767,7 @@ Rumänien
 Salomoninseln
 Sambia
 Samoa
+Saudi-Arabien
 Schweden
 Schweiz
 Senegal
@@ -1775,17 +1779,21 @@ Slowenien
 Spanien
 Sri Lanka
 St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Sudan
-Südafrika
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
 
+14. Juni
+2005
+27. August
+2002
+4. März
+2003
+22. Juli
+2003 B
+23. Oktober
+2006 N
 21. Oktober
 2002
+13. Februar
+2008
 10. Februar
 2005
 12. November 2001 B
@@ -1830,6 +1838,8 @@ Tansania
 2004 B
 30. Mai
 2002
+9. August
+2007 B
 8. August
 2002
 26. März
@@ -1850,24 +1860,17 @@ Tansania
 2004
 23. Mai
 2001 B
-16. Juni
-2005 B
-27. August
-2003 B
-13. Juni
-2005 B
-14. August
-2003 B
-13. Januar
-2006 B
-1. April
-2004 B
-12. Februar
-2004 B
-24. April
-2003 B
 
+12. September 2005
 11. September 2003
+11. September 2003
+20. Oktober
+2003
+3. Juni
+2006
+11. September 2003
+13. Mai
+2008
 11. Mai
 2005
 11. September 2003
@@ -1903,6 +1906,7 @@ Tansania
 25. Juli
 2004
 11. September 2003
+7. November 2007
 11. September 2003
 11. September 2003
 6. Januar
@@ -1920,17 +1924,7 @@ Tansania
 26. Juli
 2004
 11. September 2003
-14. September 2005
-25. November 2003
-11. September 2005
-12. November 2003
-13. April
-2006
-30. Juni
-2004
-12. Mai
-2004
-11. September 2003
+
 31
 
 0.451.431
@@ -1946,6 +1940,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+St. Lucia
+St. Vincent und die Grenadinen
+Sudan
+Südafrika
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
 Thailand
 Togo
 Tonga
@@ -1962,6 +1965,24 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+16. Juni
+2005 B
+27. August
+2003 B
+13. Juni
+2005 B
+14. August
+2003 B
+27. März
+2008 B
+13. Januar
+2006 B
+1. April
+2004 B
+12. Februar
+2004 B
+24. April
+2003 B
 10. November 2005 B
 2. Juli
 2004
@@ -1986,6 +2007,19 @@ Zypern
 2004 B
 5. Dezember 2003 B
 
+14. September 2005
+25. November 2003
+11. September 2005
+12. November 2003
+25. Juni
+2008
+13. April
+2006
+30. Juni
+2004
+12. Mai
+2004
+11. September 2003
 8. Februar
 2006
 30. September 2004
@@ -2018,9 +2052,10 @@ c
 32
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für Macau und Hongkong, besonderen Verwaltungsregionen der
 Volkrepublik China.
 Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.

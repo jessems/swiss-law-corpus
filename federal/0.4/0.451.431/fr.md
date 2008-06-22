@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-fr-pdf-a.pdf"
+version: "2008-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 7 mai 2007)
+(Etat le 25 juin 2008)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -1333,7 +1333,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d’application le 7 mai 20073
+Champ d’application le 25 juin 20083
 Etats parties
 
 Ratification
@@ -1346,6 +1346,7 @@ Albanie
 Algérie
 Allemagne
 Antigua-et-Barbuda
+Arabie Saoudite
 Arménie
 Autriche
 Azerbaïdjan
@@ -1373,14 +1374,13 @@ Communauté européenne
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
 Costa Rica
 Croatie
 Cuba
 Danemarkb
 Djibouti
 Dominique
-Egypte
-El Salvador
 
 14 août
 2003 A
@@ -1390,6 +1390,8 @@ El Salvador
 2004
 20 novembre 2003
 10 septembre 2003
+9 août
+2007 A
 30 avril
 2004 A
 27 août
@@ -1435,6 +1437,7 @@ El Salvador
 3 novembre
 18 février
 9 décembre
+7 novembre
 29 juillet
 11 septembre
 30 juin
@@ -1463,6 +1466,7 @@ El Salvador
 2004
 2004
 2003
+2007
 2004
 2003
 2005
@@ -1490,40 +1494,37 @@ El Salvador
 13 juillet
 23 mars
 29 juillet
+3 octobre
 6 février
 29 août
 17 septembre
 27 août
 8 avril
 13 juillet
-23 décembre
-26 septembre
 
 11 septembre
 11 octobre
 21 juin
 27 octobre
+1er janvier
 7 mai
 11 septembre
 11 septembre
 11 septembre
 11 septembre
 11 octobre
-22 mars
-25 décembre
 
 2003
 2006
 2005
 2003
+2008
 2007
 2003
 2003
 2003
 2003
 2004
-2004
-2003
 
 3
 
@@ -1532,16 +1533,15 @@ El Salvador
 2005 A
 2003
 2007
+2007
 2002
 2002
 2002
 2002 A
 2004 A
-2003
-2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 27
 
@@ -1554,6 +1554,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Egypte
+El Salvador
 Equateur
 Erythrée
 Espagne
@@ -1562,11 +1564,14 @@ Ethiopie
 Fidji
 Finlande
 France
+Gabon
 Gambie
 Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
+Guyana
 Hongrie
 Iles Marshall
 Inde
@@ -1594,12 +1599,9 @@ Mali
 Malte
 Maurice
 Mauritanie
-Mexique
-Moldova
-Mongolie
-Monténégro
-Mozambique
 
+23 décembre
+26 septembre
 30 janvier
 10 mars
 16 janvier
@@ -1608,11 +1610,14 @@ Mozambique
 5 juin
 9 juillet
 7 avril
+2 mai
 9 juin
 30 mai
 21 mai
 5 février
 28 octobre
+11 décembre
+18 mars
 13 janvier
 27 janvier
 17 janvier
@@ -1640,16 +1645,13 @@ Mozambique
 5 janvier
 11 avril
 22 juillet
-27 août
-4 mars
-22 juillet
-23 octobre
-21 octobre
 
 28
 
 Entrée en vigueur
 
+2003
+2003
 2003
 2005 A
 2002
@@ -1658,11 +1660,14 @@ Entrée en vigueur
 2001
 2004
 2003
+2007 A
 2004
 2003 A
 2004
 2004
 2004 A
+2007
+2008 A
 2004
 2003 A
 2003
@@ -1690,12 +1695,10 @@ Entrée en vigueur
 2007 A
 2002 A
 2005 A
-2002
-2003
-2003 A
-2006 S
-2002
 
+22 mars
+2004
+25 décembre 2003
 11 septembre 2003
 8 juin
 2005
@@ -1708,6 +1711,8 @@ Entrée en vigueur
 7 octobre
 2004
 11 septembre 2003
+31 juillet
+2007
 7 septembre 2004
 11 septembre 2003
 19 août
@@ -1716,6 +1721,10 @@ Entrée en vigueur
 2004
 26 janvier
 2005
+10 mars
+2008
+16 juin
+2008
 12 avril
 2004
 11 septembre 2003
@@ -1757,13 +1766,6 @@ Entrée en vigueur
 11 septembre 2003
 20 octobre
 2005
-11 septembre 2003
-11 septembre 2003
-20 octobre
-2003
-3 juin
-2006
-11 septembre 2003
 
 0.451.431
 
@@ -1774,6 +1776,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mexique
+Moldova
+Mongolie
+Monténégro
+Mozambique
+Myanmar
 Namibie
 Nauru
 Nicaragua
@@ -1793,6 +1801,7 @@ Pérou
 Philippines
 Pologne
 Portugal
+Qatar
 République dominicaine
 République tchèque
 Roumanie
@@ -1812,14 +1821,13 @@ Soudan
 Sri Lanka
 Suède
 Suisse
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
 
+27 août
+4 mars
+22 juillet
+23 octobre
+21 octobre
+13 février
 10 février
 12 novembre
 28 août
@@ -1839,6 +1847,7 @@ Togo
 5 octobre
 10 décembre
 30 septembre
+14 mars
 20 juin
 8 octobre
 30 juin
@@ -1858,16 +1867,15 @@ Togo
 28 avril
 8 août
 26 mars
-13 janvier
-1er avril
-12 février
-24 avril
-1er novembre
-10 novembre
-2 juillet
 
 Entrée en vigueur
 
+2002
+2003
+2003 A
+2006 S
+2002
+2008
 2005
 2001 A
 2002
@@ -1887,6 +1895,7 @@ Entrée en vigueur
 2006
 2003
 2004
+2007 A
 2006 A
 2001
 2003
@@ -1906,14 +1915,13 @@ Entrée en vigueur
 2004
 2002
 2002
-2006 A
-2004 A
-2004 A
-2003 A
-2006
-2005 A
-2004
 
+11 septembre
+11 septembre
+20 octobre
+3 juin
+11 septembre
+13 mai
 11 mai
 11 septembre
 11 septembre
@@ -1933,6 +1941,7 @@ Entrée en vigueur
 3 janvier
 9 mars
 29 décembre
+12 juin
 18 septembre
 11 septembre
 28 septembre
@@ -1952,14 +1961,13 @@ Entrée en vigueur
 26 juillet
 11 septembre
 11 septembre
-13 avril
-30 juin
-12 mai
-11 septembre
-30 janvier
-8 février
-30 septembre
 
+2003
+2003
+2003
+2006
+2003
+2008
 2005
 2003
 2003
@@ -1979,32 +1987,26 @@ Entrée en vigueur
 2007
 2004
 2004
-2006
-2003
-2003
-2004
-2004
-2005
-2003
-2003
-2004
-2003
-2004
-2006
-2004
-2004
-2003
-2005
-2004
-2003
-2003
-2006
-2004
-2004
-2003
 2007
 2006
+2003
+2003
 2004
+2004
+2005
+2003
+2003
+2004
+2003
+2004
+2006
+2004
+2004
+2003
+2005
+2004
+2003
+2003
 29
 
 0.451.431
@@ -2016,6 +2018,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suriname
+Swaziland
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
@@ -2027,6 +2037,14 @@ Yémen
 Zambie
 Zimbabwe
 
+27 mars
+13 janvier
+1er avril
+12 février
+24 avril
+1er novembre
+10 novembre
+2 juillet
 18 septembre
 5 octobre
 22 janvier
@@ -2040,6 +2058,14 @@ Zimbabwe
 
 Entrée en vigueur
 
+2008 A
+2006 A
+2004 A
+2004 A
+2003 A
+2006
+2005 A
+2004
 2003 A
 2000 A
 2003
@@ -2051,6 +2077,14 @@ Entrée en vigueur
 2004 A
 2005
 
+25 juin
+13 avril
+30 juin
+12 mai
+11 septembre
+30 janvier
+8 février
+30 septembre
 17 décembre
 11 septembre
 11 septembre
@@ -2062,6 +2096,14 @@ Entrée en vigueur
 25 juillet
 26 mai
 
+2008
+2006
+2004
+2004
+2003
+2007
+2006
+2004
 2003
 2003
 2003

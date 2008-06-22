@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20070320/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20070320-it-pdf-a.pdf"
+version: "2008-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 7 maggio 2007)
+(Stato 25 giugno 2008)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -100,7 +100,7 @@ per quanto riguarda i rischi per la salute umana.
 
 2
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Art. 3
 
@@ -223,7 +223,7 @@ organismi viventi modificati destinati a essere utilizzati direttamente per l’
 
 4
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 
@@ -345,7 +345,7 @@ trasmette per scritto una copia di tale informazione ai punti focali nazionali d
 Parti che hanno precedentemente informato il Segretariato sul fatto che esse non
 6
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 
@@ -448,7 +448,7 @@ nell’allegato I.
 
 8
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Art. 14
 
@@ -556,7 +556,7 @@ sulla conservazione e l’uso sostenibile della diversità biologica, compresi i
 rischi per la salute umana, nonché qualsiasi informazione disponibile in
 merito alle possibili misure di gestione del rischio;
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 
@@ -670,7 +670,7 @@ centri di diversità genetica.
 rendere nota l’informazione ai fini stabiliti dal comma 1. Tale Centro consente
 12
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 
@@ -785,7 +785,7 @@ a economia in transizione dovranno anche essere prese pienamente in considerazio
 
 14
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Art. 23
 
@@ -885,7 +885,7 @@ state approvate prima dell’adozione del presente Protocollo, si applicano, mut
 mutandis, alle disposizioni del presente articolo.
 16
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 
@@ -989,7 +989,7 @@ Protocollo è sostituito da un nuovo membro eletto fra di loro dalle Parti al Pr
 
 18
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Art. 31
 
@@ -1092,7 +1092,7 @@ Fatto a Montreal, il 29 gennaio 2000.
 
 20
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 Allegato I
@@ -1235,7 +1235,7 @@ I metodi proposti per la manipolazione, il deposito, il trasporto e l’utilizza
 documentazione, i metodi di eliminazione e le procedure da seguire in caso
 di emergenza, ove appropriato.
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 0.451.431
 Allegato III
@@ -1352,7 +1352,7 @@ informazione relativa all’utilizzazione prevista: informazione relativa
 all’utilizzazione prevista dell’organismo vivente modificato, compresa ogni
 nuova utilizzazione diversa da quella dell’organismo ricevente o parentale;
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 h)
 
@@ -1368,7 +1368,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 7 maggio 20074
+Campo d’applicazione il 25 giugno 20084
 Stati partecipanti
 
 Ratifica
@@ -1377,6 +1377,7 @@ Adesione (A)
 Albania
 Algeria
 Antigua e Barbuda
+Arabia Saudita
 Armenia
 Austria
 Azerbaigian
@@ -1396,6 +1397,7 @@ Burkina Faso
 Cambogia
 Camerun
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cinaa
 Cipro
@@ -1405,19 +1407,18 @@ Comunità europea
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
+Corea (Sud)
 Costa Rica
 Croazia
 Cuba
 Danimarcab
 Dominica
-Ecuador
-Egitto
-El Salvador
-Eritrea
+Dominicana, Repubblica
 
 8 febbraio
 5 agosto
 10 settembre
+9 agosto
 30 aprile
 27 agosto
 1° aprile
@@ -1437,6 +1438,7 @@ Eritrea
 17 settembre
 20 febbraio
 1° novembre
+8 ottobre
 1° novembre
 8 giugno
 5 dicembre
@@ -1446,6 +1448,7 @@ Eritrea
 2005 A
 2004
 2003
+2007 A
 2004 A
 2002
 2005 A
@@ -1465,6 +1468,7 @@ Eritrea
 2003 A
 2003
 2005 A
+2001
 2006
 2005
 2003 A
@@ -1474,6 +1478,7 @@ Eritrea
 9 maggio
 3 novembre
 9 dicembre
+7 novembre
 29 luglio
 11 settembre
 30 giugno
@@ -1493,6 +1498,7 @@ Eritrea
 16 dicembre
 11 settembre
 30 gennaio
+11 settembre
 30 gennaio
 6 settembre
 4 marzo
@@ -1502,6 +1508,7 @@ Eritrea
 2005
 2004
 2003
+2007
 2004
 2003
 2005
@@ -1521,63 +1528,50 @@ Eritrea
 2003
 2003
 2006
-2007
-2005
-2004
-2003
-2003
 
 13 luglio
 23 marzo
 29 luglio
+3 ottobre
 6 febbraio
 29 agosto
 17 settembre
 27 agosto
 13 luglio
-30 gennaio
-23 dicembre
-26 settembre
-10 marzo
+20 giugno
 
 2006
 2005 A
 2003
+2007
 2007
 2002
 2002
 2002
 2004 A
-2003
-2003
-2003
-2005 A
+2006 A
 
 11 ottobre
 21 giugno
 27 ottobre
+1° gennaio
 7 maggio
 11 settembre
 11 settembre
 11 settembre
 11 ottobre
-11 settembre
-22 marzo
-25 dicembre
-8 giugno
+18 settembre
 
 2006
 2005
 2003
+2008
 2007
 2003
 2003
 2003
 2004
-2003
-2004
-2003
-2005
+2006
 
 4
 
@@ -1585,24 +1579,35 @@ Eritrea
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+
+2007
+2005
+2004
+2003
+2003
 
 0.451.431
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ecuador
+Egitto
+El Salvador
+Eritrea
 Estonia
 Etiopia
 Figi
 Filippine
 Finlandia
 Francia
+Gabon
 Gambia
 Germania
 Ghana
@@ -1612,6 +1617,8 @@ Giordania
 Grecia
 Grenada
 Guatemala
+Guinea
+Guyana
 India
 Indonesia
 Iran
@@ -1635,20 +1642,18 @@ Maldive
 Mali
 Malta
 Mauritania
-Maurizio
-Messico
-Moldova
-Mongolia
-Montenegro
-Mozambico
-Namibia
 
+30 gennaio
+23 dicembre
+26 settembre
+10 marzo
 24 marzo
 9 ottobre
 5 giugno
 5 ottobre
 9 luglio
 7 aprile
+2 maggio
 9 giugno
 20 novembre
 30 maggio
@@ -1658,6 +1663,8 @@ Namibia
 21 maggio
 5 febbraio
 28 ottobre
+11 dicembre
+18 marzo
 17 gennaio
 3 dicembre
 20 novembre
@@ -1681,22 +1688,20 @@ Namibia
 28 agosto
 5 gennaio
 22 luglio
-11 aprile
-27 agosto
-4 marzo
-22 luglio
-23 ottobre
-21 ottobre
-10 febbraio
 
 Entrata in vigore
 
+2003
+2003
+2003
+2005 A
 2004
 2003
 2001
 2006
 2004
 2003
+2007 A
 2004
 2003
 2003 A
@@ -1706,6 +1711,8 @@ Entrata in vigore
 2004
 2004
 2004 A
+2007
+2008 A
 2003
 2004
 2003
@@ -1729,20 +1736,18 @@ Entrata in vigore
 2002
 2007 A
 2005 A
-2002 A
-2002
-2003
-2003 A
-2006 S
-2002
-2005
 
+11 settembre
+22 marzo
+25 dicembre
+8 giugno
 22 giugno
 7 gennaio
 11 settembre
 3 gennaio
 7 ottobre
 11 settembre
+31 luglio
 7 settembre
 18 febbraio
 11 settembre
@@ -1752,6 +1757,8 @@ Entrata in vigore
 19 agosto
 5 maggio
 26 gennaio
+10 marzo
+16 giugno
 11 settembre
 3 marzo
 18 febbraio
@@ -1775,20 +1782,18 @@ Entrata in vigore
 11 settembre
 5 aprile
 20 ottobre
-11 settembre
-11 settembre
-11 settembre
-20 ottobre
-3 giugno
-11 settembre
-11 maggio
 
+2003
+2004
+2003
+2005
 2004
 2004
 2003
 2007
 2004
 2003
+2007
 2004
 2004
 2003
@@ -1798,6 +1803,8 @@ Entrata in vigore
 2004
 2004
 2005
+2008
+2008
 2003
 2005
 2004
@@ -1820,13 +1827,6 @@ Entrata in vigore
 2003
 2003
 2007
-2005
-2003
-2003
-2003
-2003
-2006
-2003
 2005
 27
 
@@ -1839,6 +1839,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Maurizio
+Messico
+Moldova
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
 Nauru
 Nicaragua
 Niger
@@ -1855,9 +1863,8 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Saint Kitts e Nevis
@@ -1875,16 +1882,17 @@ Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Suriname
 Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
 
+11 aprile
+27 agosto
+4 marzo
+22 luglio
+23 ottobre
+21 ottobre
+13 febbraio
+10 febbraio
 12 novembre
 28 agosto
 30 settembre
@@ -1901,9 +1909,8 @@ Trinidad e Tobago
 14 aprile
 10 dicembre
 30 settembre
+14 marzo
 19 novembre
-8 ottobre
-20 giugno
 30 giugno
 22 luglio
 23 maggio
@@ -1921,20 +1928,21 @@ Trinidad e Tobago
 28 aprile
 14 agosto
 13 giugno
+27 marzo
 8 agosto
-26 marzo
-13 gennaio
-12 febbraio
-24 aprile
-10 novembre
-2 luglio
-18 settembre
-5 ottobre
 
 28
 
 Entrata in vigore
 
+2002 A
+2002
+2003
+2003 A
+2006 S
+2002
+2008
+2005
 2001 A
 2002
 2004
@@ -1951,9 +1959,8 @@ Entrata in vigore
 2004
 2003
 2004
+2007 A
 2003
-2001
-2006 A
 2003
 2004
 2001 A
@@ -1971,16 +1978,17 @@ Entrata in vigore
 2004
 2003 A
 2005 A
+2008 A
 2002
-2002
-2006 A
-2004 A
-2003 A
-2005 A
-2004
-2003 A
-2000 A
 
+11 settembre
+11 settembre
+11 settembre
+20 ottobre
+3 giugno
+11 settembre
+13 maggio
+11 maggio
 11 settembre
 11 settembre
 29 dicembre
@@ -1997,9 +2005,8 @@ Entrata in vigore
 13 luglio
 9 marzo
 29 dicembre
+12 giugno
 17 febbraio
-11 settembre
-18 settembre
 28 settembre
 20 ottobre
 11 settembre
@@ -2017,18 +2024,19 @@ Entrata in vigore
 26 luglio
 12 novembre
 11 settembre
-11 settembre
-11 settembre
-13 aprile
-12 maggio
-11 settembre
-8 febbraio
-30 settembre
-17 dicembre
+25 giugno
 11 settembre
 
 2003
 2003
+2003
+2003
+2006
+2003
+2008
+2005
+2003
+2003
 2004
 2003
 2003
@@ -2043,9 +2051,8 @@ Entrata in vigore
 2004
 2004
 2004
+2007
 2004
-2003
-2006
 2003
 2004
 2003
@@ -2063,25 +2070,26 @@ Entrata in vigore
 2004
 2003
 2005
-2003
-2003
-2006
-2004
-2003
-2006
-2004
-2003
+2008
 2003
 
 0.451.431
 
-Biosicurezza nella diversità biologica – Prot.
+Biosicurezza nella diversità biologica. Prot.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
@@ -2093,6 +2101,14 @@ Yemen
 Zambia
 Zimbabwe
 
+26 marzo
+13 gennaio
+12 febbraio
+24 aprile
+10 novembre
+2 luglio
+18 settembre
+5 ottobre
 22 gennaio
 24 ottobre
 6 dicembre
@@ -2106,6 +2122,14 @@ Zimbabwe
 
 Entrata in vigore
 
+2002
+2006 A
+2004 A
+2003 A
+2005 A
+2004
+2003 A
+2000 A
 2003
 2003
 2002 A
@@ -2118,6 +2142,14 @@ Entrata in vigore
 2005
 
 11 settembre
+13 aprile
+12 maggio
+11 settembre
+8 febbraio
+30 settembre
+17 dicembre
+11 settembre
+11 settembre
 24 gennaio
 11 settembre
 11 settembre
@@ -2128,6 +2160,14 @@ Entrata in vigore
 25 luglio
 26 maggio
 
+2003
+2006
+2004
+2003
+2006
+2004
+2003
+2003
 2003
 2004
 2003
@@ -2141,12 +2181,12 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
+essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non s’applica a Macao e Hong Kong, Regioni amministrative speciali della
 Repubblica popolare di Cina.
-b Il Prot. non si applica alle Isole Faroer e alla Groenlandia.
+b Il Prot. non s'applica alle Isole Faroer né alla Groenlandia.
 c Il Prot. non s’applica a Tokelau.
 
 29
