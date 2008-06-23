@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/175733/fr"
+version: "2008-06-24"
+source: "https://www.lexfind.ch/tolv/175734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -95,12 +95,11 @@ cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions
 
 accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la
 loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à
-l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre
-1968;de laloi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur le séjour et l'établissement des étrangers, du 26 mars 1931; du règlement
-d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 26 mai 2004; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
-recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique, du 18 mars 1996; de la loi sur l'aide à domicile, du 16 février 1992; de la loi sur le
-revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005,
-et son ordonnance d'application, du 6 septembre 2006, respectivement :(8)
+l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968;
+de laloi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
+d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique,
+du 18 mars 1996; de la loi sur l'aide à domicile, du 16 février 1992; de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale
+concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006, respectivement :(9)
 a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique;
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
@@ -183,8 +182,8 @@ Art. 18 Droit d’être entendu et offre de preuves
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 Art. 19 Notification
-
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
+
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
 3 Le département peut exiger que le contribuable qui a son domicile ou son siège à l’étranger désigne un représentant en Suisse.
 4 Lorsque le contribuable n’a pas de domicile connu ou qu’il se trouve à l’étranger, sans avoir de représentant ou de domicile de notification en Suisse, les décisions ou prononcés lui
@@ -265,8 +264,8 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
-
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
+
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
@@ -350,9 +349,9 @@ représentation diplomatique ou consulaire suisse à l’étranger le dernier jo
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
-
 3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
+
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des circonstances, que la taxation était inexacte.
@@ -429,9 +428,9 @@ notification de la décision attaquée, au Tribunal administratif.
 audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
 3 L’article 41 s’applique par analogie.
 4 Pour le surplus, les articles 57 à 65 de la loi sur la procédure administrative, du 12 septembre 1985, sont directement applicables.
-
 Art. 54 Pouvoirs de décision du Tribunal administratif et recours au Tribunal fédéral
 1 Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
+
 également modifier la taxation au désavantage de ce dernier.
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure. Dans le cas visé à l’alinéa 3 du présent article, la décision est notifiée à
 l’Administration fédérale des contributions.
@@ -510,9 +509,9 @@ décès.
 2 Les faits revêtant de l’importance pour la taxation sont établis et mentionnés dans l’inventaire.
 
 Chapitre III Procédure
-
 Art. 64 Mesures conservatoires
 1 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en disposer, avant l’inventaire, sans l’assentiment du département.
+
 2 Afin d’assurer l’exactitude de l’inventaire, le département peut ordonner l’apposition immédiate de scellés.
 Art. 65 Obligation de collaborer
 1 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession et l’exécuteur testamentaire doivent :
@@ -676,6 +675,7 @@ Entrée en vigueur
 6. n.t. : 12/1 phr. 1, 12/1i
 7. n.t. : 12/1 phr. 1
 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
+9. n.t. : 12/1 phr. 1
 
 19.05.2005
 30.05.2006
@@ -685,6 +685,7 @@ Entrée en vigueur
 22.03.2007
 15.06.2007
 25.01.2008
+25.04.2008
 
 01.01.2007
 30.05.2006
@@ -694,5 +695,6 @@ Entrée en vigueur
 19.06.2007
 01.01.2008
 08.04.2008
+24.06.2008
 
 Modifications :
