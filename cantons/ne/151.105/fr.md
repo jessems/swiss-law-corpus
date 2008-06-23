@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.105"
 title: "Règlement de fonctionnement de la commission de gestion et des finances"
 lang: "fr"
-version: "2004-10-18"
-source: "https://www.lexfind.ch/tolv/59500/fr"
+version: "2008-06-24"
+source: "https://www.lexfind.ch/tolv/59501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11262"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement de fonctionnement
 de la commission de gestion et des finances
 
 Etat au
-18 octobre 2004
+24 juin 2008
 
 La commission de gestion et des finances du Grand Conseil de la République
 et Canton de Neuchâtel,
@@ -37,37 +37,54 @@ règle générale:
 
 La commission de gestion et des finances se réunit en
 
-– au mois de juin pour prendre connaissance de l'état de préparation du
-budget;
-– avant la session d'automne pour l'examen de ce dernier;
-– avant la session de printemps pour l'examen des comptes et de la gestion;
-– à l'occasion de l'examen de la planification financière;
-– à la demande de son bureau, d'une sous-commission, d'un tiers de ses
+a) au mois de mars pour fixer ses propres objectifs budgétaires, discuter de
+l'importance des enveloppes des différents départements et donner
+d'éventuels mandats aux sous-commissions;
+b) aux mois d'avril, mai, juin et septembre pour prendre connaissance de l'état
+de préparation du budget;
+c) avant la session de décembre pour l'examen du budget;
+d) avant la session d'avril, ou de mars l'année des élections générales, pour
+l'examen des comptes et de la gestion;
+e) à l'occasion de l'examen de la planification financière;
+f) à la demande de son bureau, d'une sous-commission, d'un tiers de ses
 membres ou du Conseil d'Etat.
+1bis
+
+Les séances destinées à la gestion ont lieu une fois par mois à l'exception
+des mois de juillet et août, un jour de session du Grand Conseil.
 2
 
 Au début de la législature et à mi-législature, la commission désigne son
-bureau, composé d'un président, d'un vice-président et d'un rapporteur, pour
-une durée de deux ans.
-Sous-commissions Art. 2
+bureau, composé d'une présidente ou d'un président, d'une vice-présidente ou
+d'un vice-président et d'une rapporteure ou d'un rapporteur, pour une durée de
+deux ans.
+Souscommissions
+
+Art. 23) 1Au début de la législature, la commission se constitue en cinq souscommissions chargées chacune de l'examen du budget et des comptes, ainsi
+que de la gestion d'un département.
+2
+
+Les sous-commissions désignent au début de chaque exercice une présidenterapporteure ou un président-rapporteur rééligible.
+FO 1998 No 85
+1)
+RSN 151.10
+2)
+Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
+3)
+Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
 
 1
 
-Au début de la législature, la commission se constitue en cinq souscommissions chargées chacune de l'examen du budget et des comptes, ainsi
-que de la gestion d'un département.
-
-2
-
-Les sous-commissions désignent au début de chaque exercice un présidentrapporteur rééligible.
+151.105
 3
 
-Dans la mesure du possible, il est tenu compte, lors de la constitution des
-sous-commissions et de la désignation de la présidence, du parti du chef du
-département concerné. On évitera toute surreprésentation politique.
+Dans la mesure du possible, il est tenu compte, lors de la constitution des souscommissions et de la désignation de la présidence, du parti de la cheffe ou du
+chef du département concerné. On évitera toute surreprésentation politique.
 4
 
-Les sous-commissions se réunissent en principe six fois par année en
-présence du chef du département dont elles assument le contrôle.
+Les sous-commissions se réunissent au moins quatre fois par année en
+présence de la cheffe ou du chef du département dont elles assument le
+contrôle.
 5
 
 Elles peuvent recevoir des mandats particuliers de la commission.
@@ -76,49 +93,52 @@ Rapports
 a) de la
 commission
 
-Art. 3 1La commission présente au Grand Conseil un rapport écrit à
-l'occasion de la présentation du budget, des comptes et de la planification
-financière.
-FO 1998 No 85
-1)
-RSN 151.10
-2)
-Teneur selon R du 18 octobre 2004 (FO 2004 N° 91)
-
-1
-
-151.105
+Art. 3 1La commission présente au Grand Conseil un rapport écrit à l'occasion
+de la présentation du budget, des comptes et de la planification financière.
 2
 
-Elle peut également établir un rapport de sa propre initiative sur d'autres
-objets ou lorsqu'elle est saisie par le Grand Conseil ou le Conseil d'Etat. Elle
-prend alors l'avis du Conseil d'Etat.
+Elle peut également établir un rapport de sa propre initiative sur d'autres objets
+ou lorsqu'elle est saisie par le Grand Conseil ou le Conseil d'Etat. Elle prend
+alors l'avis du Conseil d'Etat.
 b) des souscommissions
 
-Art. 4 1En vue de la session de printemps du Grand Conseil, les souscommissions présentent à la commission un rapport écrit sur la gestion du
-département dont elles assument le contrôle.
+Art. 44) 1En vue de la session du Grand Conseil réservée à l'examen des
+comptes et de la gestion, les sous-commissions présentent à la commission un
+rapport écrit sur la gestion du département dont elles assument le contrôle.
+1bis
+
+Elles peuvent aussi évoquer la gestion du département dont elles assument le
+contrôle dans le rapport préparé en vue de la session réservée à la
+présentation du budget.
 2
 
 Les rapports des sous-commissions sont discutés en séance plénière et
 adoptés par la commission, le cas échéant après avoir été amendés.
-Rapports de
-l'inspection des
-finances
+Rapports du
+contrôle cantonal
+des finances
 
-Art. 5 1Le service de l'inspection des finances établit à l'intention de la
-commission un rapport semestriel d'activité.
+Art. 55) 1Le contrôle cantonal des finances établit à l'intention de la commission
+un rapport annuel d'activité.
 2
 
-Les sous-commissions ont accès aux rapports de l'inspection des finances
-concernant les services du département dont elles assument le contrôle.
+Les sous-commissions ont accès aux rapports du contrôle cantonal des
+finances concernant les services du département dont elles assument le
+contrôle.
 3
 
-Le Conseil d'Etat met les documents nécessaires à la disposition des
-membres des sous-commissions suffisamment tôt avant le début de leurs
-séances.
+Abrogé
+
 4
 
 Il n'est fait aucune diffusion de ces documents.
+
+Mise à disposition
+des documents
+
+Art. 5a6) Le Conseil d'Etat met les documents nécessaires à la disposition des
+membres de la commission et de ses sous-commissions suffisamment tôt avant
+le début de leurs séances.
 
 Droits de la
 commission et de
@@ -130,6 +150,18 @@ a) toutes les pièces nécessaires à l'exercice de ce dernier;
 b) des études de la part de l'administration cantonale (y compris le service de
 l'inspection des finances et le service d'organisation), de l'Institut du
 fédéralisme ou de tout autre tiers;
+
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
+Teneur selon A du 24 juin 2008 (FO 2009 N° 8)
+Introduit par A du 24 juin 2008 (FO 2009 N° 8)
+
+151.105
 c) la participation à leurs réunions des fonctionnaires dont elles estiment la
 présence souhaitable ou nécessaire.
 2
@@ -145,12 +177,12 @@ demandées, il soumet la requête au Conseil d'Etat qui tranche en motivant son
 Féminisation des
 titres et fonctions
 
-Art. 7 Les titres et fonctions cités dans le présent règlement s'entendent
-aussi bien au féminin qu'au masculin.
+Art. 7 Les titres et fonctions cités dans le présent règlement s'entendent aussi
+bien au féminin qu'au masculin.
 
 Entrée en vigueur
 
 Art. 8 Le présent règlement entre en vigueur dès son adoption par la
 commission.
 
-2
+3
