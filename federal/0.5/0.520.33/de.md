@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-de-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20080625/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20080625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20043
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 20. Februar 2007)
+(Stand am 25. Juni 2008)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
@@ -132,19 +132,19 @@ dieses Protokoll gebunden, so bleiben dessen Vertragsparteien in ihren gegenseit
 gegenüber einem an dem Konflikt beteiligten Staat gebunden, der nicht durch das
 Protokoll gebunden ist, sofern er dessen Bestimmungen annimmt und solange er sie
 anwendet.
-
-2
-
-Zweites Protokoll zum Haager Abkommen
-
 Art. 4
-
-0.520.33
 
 Verhältnis von Kapitel 3 zu anderen Bestimmungen
 des Abkommens und dieses Protokolls
 
 Die Anwendung des Kapitels 3 dieses Protokolls berührt nicht
+
+2
+
+Zweites Protokoll zum Haager Abkommen
+
+0.520.33
+
 a)
 
 die Anwendung des Kapitels I des Abkommens und des Kapitels 2 dieses
@@ -192,11 +192,6 @@ den Verpflichtungen auf Grund der zwingenden militärischen Notwendigkeit
 nach Artikel 4 Absatz 2 des Abkommens nur geltend gemacht werden,
 sofern und solange keine Möglichkeit besteht, zwischen dieser Verwendung
 des Kulturguts und einer anderen praktisch möglichen Methode zur Erlangung eines vergleichbaren militärischen Vorteils zu wählen;
-3
-
-0.520.33
-
-Schutz von Kulturgut
 
 c)
 
@@ -204,15 +199,18 @@ ist die Entscheidung, eine zwingende militärische Notwendigkeit geltend zu
 machen, nur vom Kommandanten einer militärischen Einheit zu treffen, die
 der Grösse nach einem Bataillon oder einer höheren Einheit oder, wenn die
 Umstände nichts anderes erlauben, einer kleineren Einheit entspricht;
+3
 
+0.520.33
 d)
+
+Art. 7
+
+Schutz von Kulturgut
 
 muss im Fall eines Angriffs auf Grund einer nach Buchstabe a getroffenen
 Entscheidung eine wirksame Warnung vorausgehen, sofern die Umstände es
 erlauben.
-
-Art. 7
-
 Vorsichtsmassnahmen beim Angriff
 
 Unbeschadet der durch das humanitäre Völkerrecht erforderlichen anderen Vorsichtsmassnahmen bei der Durchführung militärischer Operationen hat jede an
@@ -271,10 +269,6 @@ Teil besetzt hält, in Bezug auf das besetzte Gebiet Folgendes:
 
 4
 
-Zweites Protokoll zum Haager Abkommen
-
-0.520.33
-
 a)
 
 jede unerlaubte Ausfuhr oder sonstige Entfernung von Kulturgut oder die
@@ -284,7 +278,11 @@ b)
 
 jede archäologische Ausgrabung, ausser wenn sie unumgänglich ist, um Kulturgut zu sichern, zu erfassen oder zu erhalten;
 
+Zweites Protokoll zum Haager Abkommen
+
 c)
+
+0.520.33
 
 jede Veränderung von Kulturgut oder die Änderung seiner Verwendung mit
 dem Ziel, kulturelle, historische oder wissenschaftliche Belege zu verbergen
@@ -304,8 +302,7 @@ Kulturgut kann unter verstärkten Schutz gestellt werden, sofern es die folgende
 Voraussetzungen erfüllt:
 a)
 
-Es handelt sich um kulturelles Erbe von höchster Bedeutung für die
-Menschheit;
+Es handelt sich um kulturelles Erbe von höchster Bedeutung für die Menschheit;
 
 b)
 
@@ -330,16 +327,17 @@ Vertragspartei auffordern, die Aufnahme eines Kulturguts in die Liste zu beantra
 (3) Andere Vertragsparteien, das Internationale Komitee vom Blauen Schild und
 andere nichtstaatliche Organisationen mit einschlägiger Erfahrung können dem
 Ausschuss ein bestimmtes Kulturgut empfehlen. In diesen Fällen kann der Ausschuss beschliessen, eine Vertragspartei aufzufordern, die Aufnahme dieses Kulturguts in die Liste zu beantragen.
+(4) Die Rechte der Streitparteien werden weder von dem Antrag auf Aufnahme
+eines Kulturguts, das sich in einem Gebiet befindet, über das von mehr als einem
+Staat Souveränität oder Hoheitsgewalt beansprucht wird, noch von seiner Aufnahme
+in die Liste berührt.
+
 5
 
 0.520.33
 
 Schutz von Kulturgut
 
-(4) Die Rechte der Streitparteien werden weder von dem Antrag auf Aufnahme
-eines Kulturguts, das sich in einem Gebiet befindet, über das von mehr als einem
-Staat Souveränität oder Hoheitsgewalt beansprucht wird, noch von seiner Aufnahme
-in die Liste berührt.
 (5) Hat der Ausschuss einen Antrag auf Aufnahme in die Liste erhalten, so unterrichtet er alle Vertragsparteien davon. Die Vertragsparteien können dem Ausschuss
 innerhalb von sechzig Tagen ihre Einwände gegen diesen Antrag zuleiten. Diese
 Einwände dürfen nur auf der Grundlage der Kriterien des Artikels 10 erhoben werden. Sie müssen bestimmt sein und sich auf Tatsachen beziehen. Der Ausschuss
@@ -370,17 +368,18 @@ Liste aufgenommen worden ist.
 und allen Vertragsparteien unverzüglich jeden Beschluss des Ausschusses über die
 Aufnahme von Kulturgut in die Liste.
 
-6
-
-Zweites Protokoll zum Haager Abkommen
-
 Art. 12
-
-0.520.33
 
 Unverletzlichkeit des Kulturguts unter verstärktem Schutz
 
 Die an einem Konflikt beteiligten Vertragsparteien gewährleisten die Unverletzlichkeit des unter verstärktem Schutz stehenden Kulturguts, indem sie dieses Gut weder
+
+6
+
+Zweites Protokoll zum Haager Abkommen
+
+0.520.33
+
 zum Ziel eines Angriffs machen noch das Gut oder seine unmittelbare Umgebung
 zur Unterstützung militärischer Handlungen verwenden.
 Art. 13
@@ -429,15 +428,13 @@ Kulturgut unter verstärktem Schutz zur Unterstützung militärischer Handlungen
 kann der Ausschuss den Status des verstärkten Schutzes aussetzen. Sind diese Verstösse anhaltend, so kann der Ausschuss den Status des verstärkten Schutzes ausnahmsweise aufheben, indem er das Kulturgut von der Liste streicht.
 (3) Der Generaldirektor notifiziert dem Generalsekretär der Vereinten Nationen und
 allen Vertragsparteien dieses Protokolls unverzüglich jeden Beschluss des Ausschusses über die Aussetzung oder Aufhebung des verstärkten Schutzes.
+(4) Bevor der Ausschuss einen solchen Beschluss fasst, gibt er den Vertragsparteien Gelegenheit zur Stellungnahme.
 
 7
 
 0.520.33
 
 Schutz von Kulturgut
-
-(4) Bevor der Ausschuss einen solchen Beschluss fasst, gibt er den Vertragsparteien
-Gelegenheit zur Stellungnahme.
 
 Kapitel 4: Strafrechtliche Verantwortlichkeit und Gerichtsbarkeit
 Art. 15
@@ -491,28 +488,30 @@ c)
 wenn sich bei den in Artikel 15 Absatz 1 Buchstaben a–c genannten Straftaten die verdächtige Person in ihrem Hoheitsgebiet befindet.
 
 (2) Im Hinblick auf die Ausübung der Gerichtsbarkeit und unbeschadet des Artikels 28 des Abkommens
-a)
 
 8
+
+a)
 
 schliesst dieses Protokoll weder aus, dass nach anwendbarem innerstaatlichen Recht oder Völkerrecht individuelle strafrechtliche Verantwortlichkeit
 begründet oder Gerichtsbarkeit ausgeübt wird, noch berührt es die Ausübung
 der Gerichtsbarkeit nach dem Völkergewohnheitsrecht;
 
-Zweites Protokoll zum Haager Abkommen
-
 b)
-
-Art. 17
-
-0.520.33
 
 entsteht für die Mitglieder der Streitkräfte und die Angehörigen eines Nichtvertragsstaats, mit Ausnahme derjenigen seiner Staatsangehörigen, die in
 den Streitkräften eines Vertragsstaats Dienst tun, nach diesem Protokoll
 keine individuelle strafrechtliche Verantwortlichkeit, und macht dieses Protokoll es nicht zur Pflicht, die Gerichtsbarkeit über solche Personen zu
 begründen oder sie auszuliefern; dies gilt nicht, wenn ein Staat, der nicht
+
+Zweites Protokoll zum Haager Abkommen
+
+0.520.33
+
 Vertragspartei dieses Protokolls ist, dessen Bestimmungen nach Artikel 3
 Absatz 2 annimmt und anwendet.
+Art. 17
+
 Strafverfolgung
 
 (1) Die Vertragspartei, in deren Hoheitsgebiet sich die Person, die einer der in
@@ -521,9 +520,9 @@ unterbreitet den Fall, wenn sie diese Person nicht ausliefert, ausnahmslos und u
 einem Verfahren nach ihrem innerstaatlichen Recht oder nach den einschlägigen
 Regeln des Völkerrechts, falls diese anwendbar sind.
 (2) Unbeschadet der einschlägigen Regeln des Völkerrechts, sofern anwendbar,
-werden jeder Person, gegen die ein Verfahren im Zusammenhang mit dem Abkommen oder diesem Protokoll eingeleitet wird, in allen Verfahrensstufen faire Behandlung und ein faires Gerichtsverfahren in Übereinstimmung mit dem innerstaatlichen
-Recht und dem Völkerrecht gewährleistet; keinesfalls geniesst eine solche Person
-weniger vorteilhafte Garantien, als ihr durch das Völkerrecht zuerkannt werden.
+werden jeder Person, gegen die ein Verfahren im Zusammenhang mit dem Abkommen oder diesem Protokoll eingeleitet wird, in allen Verfahrensstufen faire Behandlung und ein faires Gerichtsverfahren in Übereinstimmung mit dem innerstaatlichen Recht und dem Völkerrecht gewährleistet; keinesfalls geniesst eine solche
+Person weniger vorteilhafte Garantien, als ihr durch das Völkerrecht zuerkannt
+werden.
 Art. 18
 
 Auslieferung
@@ -544,18 +543,18 @@ Zwecke der Auslieferung zwischen den Vertragsparteien nötigenfalls so behandelt
 als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, begangen worden,
 sondern auch in den Hoheitsgebieten der Vertragsparteien, die ihre Gerichtsbarkeit
 nach Artikel 16 Absatz 1 begründet haben.
-
-9
-
-0.520.33
 Art. 19
-
-Schutz von Kulturgut
 
 Rechtshilfe
 
 (1) Die Vertragsparteien gewähren einander die weitestgehende Hilfe im Zusammenhang mit Ermittlungen sowie Straf- und Auslieferungsverfahren, die in Bezug
 auf die in Artikel 15 genannten Straftaten eingeleitet werden, einschliesslich der
+9
+
+0.520.33
+
+Schutz von Kulturgut
+
 Hilfe bei der Beschaffung der ihnen zur Verfügung stehenden und für das Verfahren
 erforderlichen Beweismittel.
 (2) Die Vertragsparteien erfüllen ihre Verpflichtungen nach Absatz 1 im Einklang
@@ -781,8 +780,7 @@ der Bergung und Sicherung unmittelbar nach Ende der Feindseligkeiten unter ander
 UNESCO dar.
 (3) Die Auszahlungen aus dem Fonds werden nur für die vom Ausschuss nach den
 Richtlinien im Sinne des Artikels 23 Absatz 3 Buchstabe c beschlossenen Zwecke
-verwendet. Der Ausschuss kann Beiträge entgegennehmen, die nur für ein bestimmtes Programm oder Vorhaben verwendet werden sollen, sofern er die Durchführung
-dieses Programms oder Vorhabens beschlossen hat.
+verwendet. Der Ausschuss kann Beiträge entgegennehmen, die nur für ein bestimmtes Programm oder Vorhaben verwendet werden sollen, sofern er die Durchführung dieses Programms oder Vorhabens beschlossen hat.
 (4) Die Mittel des Fonds bestehen aus
 a)
 
@@ -841,13 +839,13 @@ Friedenszeiten entwickeln und durchführen;
 
 c)
 
-einander über den Generaldirektor Informationen über die nach den Buchstaben a und b erlassenen Gesetze oder Verwaltungsvorschriften und die
-nach den Buchstaben a und b getroffenen Massnahmen übermitteln;
+einander über den Generaldirektor Informationen über die nach den Buchstaben a und b erlassenen Gesetze oder Verwaltungsvorschriften und die nach
+den Buchstaben a und b getroffenen Massnahmen übermitteln;
 
 d)
 
-einander über den Generaldirektor so bald wie möglich die Gesetze und
-Verwaltungsvorschriften übermitteln, die sie zur Sicherstellung der Anwendung dieses Protokolls erlassen werden.
+einander über den Generaldirektor so bald wie möglich die Gesetze und Verwaltungsvorschriften übermitteln, die sie zur Sicherstellung der Anwendung
+dieses Protokolls erlassen werden.
 
 Art. 31
 
@@ -928,19 +926,18 @@ oder Vermittlung handeln, um die Meinungsverschiedenheit beizulegen.
 Zusammenkunft ihrer Vertreter und insbesondere den für den Schutz des Kulturguts
 verantwortlichen Behörden vorschlagen, gegebenenfalls im Hoheitsgebiet eines
 Staates, der nicht an dem Konflikt beteiligt ist.
-
-16
-
-Zweites Protokoll zum Haager Abkommen
-
 Art. 37
-
-0.520.33
 
 Übersetzung und Berichte
 
 (1) Die Vertragsparteien übersetzen dieses Protokoll in ihre Amtssprachen und
 übermitteln dem Generaldirektor diese amtlichen Übersetzungen.
+16
+
+Zweites Protokoll zum Haager Abkommen
+
+0.520.33
+
 (2) Die Vertragsparteien legen dem Ausschuss alle vier Jahre einen Bericht über die
 Durchführung dieses Protokolls vor.
 Art. 38
@@ -978,20 +975,20 @@ Beitritt
 (1) Dieses Protokoll steht den anderen Hohen Vertragsparteien ab dem 1. Januar
 2000 zum Beitritt offen.
 (2) Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generaldirektor.
-
-17
-
-0.520.33
 Art. 43
-
-Schutz von Kulturgut
 
 Inkrafttreten
 
 (1) Dieses Protokoll tritt drei Monate nach Hinterlegung von zwanzig Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden in Kraft.
 (2) Danach tritt es für jede Vertragspartei drei Monate nach Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+
+17
+
+0.520.33
 Art. 44
+
+Schutz von Kulturgut
 
 Inkrafttreten während bewaffneter Konflikte
 
@@ -1024,25 +1021,19 @@ Registrierung bei den Vereinten Nationen
 Dieses Protokoll wird auf Ersuchen des Generaldirektors nach Artikel 102 der
 Charta der Vereinten Nationen beim Sekretariat der Vereinten Nationen registriert.
 
-18
-
-Zweites Protokoll zum Haager Abkommen
-
-0.520.33
-
 Zu Urkund dessen haben die gehörig befugten Unterzeichneten dieses Protokoll
 unterschrieben.
 Geschehen zu Den Haag am 26. März 1999 in einer Urschrift, die im Archiv der
 UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparteien übermittelt.
 (Es folgen die Unterschriften)
 
-19
+18
 
 0.520.33
 
-Schutz von Kulturgut
+Zweites Protokoll zum Haager Abkommen
 
-Geltungsbereich am 20. September 20066
+Geltungsbereich am 25. Juni 20086
 Vertragsstaaten
 
 Ratifikation
@@ -1068,6 +1059,7 @@ Griechenland
 Guatemala
 Honduras
 Iran*
+Japan
 Kanada
 Katar
 Kroatien
@@ -1076,18 +1068,19 @@ Litauen
 Luxemburg
 Mazedonien
 Mexiko
+Montenegro
 Nicaragua
+Niederlande
+Niger
 Nigeria
 Österreich*
 Panama
 Paraguay
 Peru
 Rumänien
+Saudi-Arabien
 Schweiz
 Serbien
-Slowakei
-Slowenien
-Spanien
 
 3. August
 2005
@@ -1121,6 +1114,7 @@ Spanien
 2003 B
 24. Mai
 2005 B
+10. September 2007
 29. November 2005 B
 4. September 2000
 8. Februar
@@ -1135,8 +1129,14 @@ Spanien
 2002
 7. Oktober
 2003 B
+26. April
+2007 N
 1. Juni
 2001 B
+30. Januar
+2007
+16. Juni
+2006 B
 21. Oktober
 2005
 1. März
@@ -1148,15 +1148,10 @@ Spanien
 2005
 7. August
 2006
+6. November 2007 B
 9. Juli
 2004
 2. September 1999 B
-11. Februar
-2004
-13. April
-2004 B
-6. Juli
-2001
 
 3. November 2005
 9. März
@@ -1190,6 +1185,7 @@ Spanien
 2004
 24. August
 2005
+10. Dezember 2007
 28. Februar
 2006
 9. März
@@ -1205,8 +1201,13 @@ Spanien
 2004
 9. März
 2004
+3. Juni
+2006
 9. März
 2004
+30. April
+2007
+16. September 2006
 21. Januar
 2006
 9. März
@@ -1218,68 +1219,79 @@ Spanien
 24. August
 2005
 7. November 2006
+6. Februar
+2008
 9. Oktober
-2004
-9. März
-2004
-11. Mai
-2004
-13. Juli
 2004
 9. März
 2004
 
 6
 
-20
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+19
 
 0.520.33
 
-Zweites Protokoll zum Haager Abkommen
+Schutz von Kulturgut
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Slowakei
+Slowenien
+Spanien
 Tadschikistan
+Tschechische Republik
 Ungarn
+Uruguay
 Zypern
 
+11. Februar
+13. April
+6. Juli
 21. Februar
+8. Juni
 26. Oktober
+3. Januar
 16. Mai
 
 *
 
+20
+
 Inkrafttreten
 
+2004
+2004 B
+2001
 2006 B
+2007 B
 2005
+2007 B
 2001
 
-21. Mai
-26. Januar
+11. Mai
+2004
+13. Juli
+2004
 9. März
-
+2004
+21. Mai
 2006
+8. September 2007
+26. Januar
 2006
+3. April
+2007
+9. März
 2004
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur: http://portal.unesco.org/en/ev.phpURL_ID=12025&URL_DO=DO_TOPIC&URL_SECTION=-471.html
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-
-21
-
-0.520.33
-
-22
-
-Schutz von Kulturgut
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur: http://portal.unesco.org/fr/ev.phpURL_ID=15207&URL_DO=DO_TOPIC&URL_SECTION=201.html eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.

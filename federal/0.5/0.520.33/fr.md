@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-fr-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20080625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20080625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 20 février 2007)
+(Etat le 25 juin 2008)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -1047,12 +1047,13 @@ et dont des copies certifiées conformes seront remises à toutes les Hautes Par
 contractantes.
 (Suivent les signatures)
 
-Champ d'application le 20 septembre 20065
+Champ d’application le 25 juin 20085
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Arabie Saoudite
 Argentine
 Arménie
 Autriche*
@@ -1077,10 +1078,10 @@ Guinée équatoriale
 Honduras
 Hongrie
 Iran*
+Japon
 Libye
-Lituanie
-Luxembourg
 
+6 novembre
 7 janvier
 18 mai
 1er mars
@@ -1105,9 +1106,8 @@ Luxembourg
 26 janvier
 26 octobre
 24 mai
+10 septembre
 20 juillet
-13 mars
-30 juin
 
 5
 
@@ -1115,6 +1115,7 @@ Luxembourg
 
 Entrée en vigueur
 
+2007 A
 2002 A
 2006
 2002
@@ -1139,10 +1140,10 @@ Entrée en vigueur
 2003 A
 2005
 2005 A
+2007
 2001 A
-2002 A
-2005
 
+6 février
 9 mars
 18 août
 9 mars
@@ -1167,10 +1168,10 @@ Entrée en vigueur
 9 mars
 26 janvier
 24 août
+10 décembre
 9 mars
-9 mars
-30 septembre
 
+2008
 2004
 2006
 2004
@@ -1195,12 +1196,11 @@ Entrée en vigueur
 2004
 2006
 2005
+2007
 2004
-2004
-2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html.)
+(http://www.dfae.admin.ch/traites).
 
 0.520.33
 
@@ -1211,84 +1211,119 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lituanie
+Luxembourg
 Macédoine
 Mexique
+Monténégro
 Nicaragua
+Niger
 Nigéria
 Panama
 Paraguay
+Pays-Bas
 Pérou
 Qatar
+République tchèque
 Roumanie
 Serbie
 Slovaquie
 Slovénie
 Suisse
 Tadjikistan
+Uruguay
 
+13 mars
+30 juin
 19 avril
 7 octobre
+26 avril
 1er juin
+16 juin
 21 octobre
 8 mars
 9 novembre
+30 janvier
 24 mai
 4 septembre
+8 juin
 7 août
 2 septembre
 11 février
 13 avril
 9 juillet
 21 février
+3 janvier
 
 *
 
 Entrée en vigueur
 
+2002 A
+2005
 2002
 2003 A
+2007 S
 2001 A
+2006 A
 2005
 2001 A
 2004 A
+2007
 2005
 2000
+2007 A
 2006
 1999 A
 2004
 2004 A
 2004
 2006 A
+2007 A
 
 9 mars
+30 septembre
 9 mars
 9 mars
+3 juin
+9 mars
+16 septembre
 21 janvier
 9 mars
 9 février
+30 avril
 24 août
 9 mars
+8 septembre
 7 novembre
 9 mars
 11 mai
 13 juillet
 9 octobre
 21 mai
+3 avril
 
 2004
+2005
 2004
 2004
+2006
+2004
+2006
 2006
 2004
 2005
+2007
 2005
 2004
+2007
 2006
 2004
 2004
 2004
 2004
 2006
+2007
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
