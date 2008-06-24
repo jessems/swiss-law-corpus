@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-it-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20080625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20080625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 20 febbraio 2007)
+(Stato 25 giugno 2008)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
@@ -57,7 +57,7 @@ c)
 «Convenzione», la Convenzione per la protezione dei beni culturali in caso di
 conflitto armato, adottata all’Aia il 14 maggio 1954;
 
-RU 2004 149; FF 2003 5299
+RU 2005 149; FF 2003 5299
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
@@ -1038,12 +1038,13 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d'applicazione il 20 settembre 20065
+Campo d'applicazione il 25 giugno 20085
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Arabia Saudita
 Argentina
 Armenia
 Austria*
@@ -1052,6 +1053,7 @@ Belarus
 Brasile
 Bulgaria
 Canada
+Ceca, Repubblica
 Cipro
 Costa Rica
 Croazia
@@ -1061,6 +1063,7 @@ El Salvador
 Estonia
 Finlandia
 Gabon
+Giappone
 Grecia
 Guatemala
 Guinea equatoriale
@@ -1071,19 +1074,18 @@ Lituania
 Lussemburgo
 Macedonia
 Messico
+Montenegro
 Nicaragua
+Niger
 Nigeria
+Paesi Bassi
 Panama
 Paraguay
 Perù
 Qatar
 Romania
-Serbia
-Slovacchia
-Slovenia
-Spagna
-Svizzera
 
+6 novembre
 7 gennaio
 18 maggio
 1° marzo
@@ -1092,6 +1094,7 @@ Svizzera
 23 settembre
 14 giugno
 29 novembre
+8 giugno
 16 maggio
 9 dicembre
 8 febbraio
@@ -1101,6 +1104,7 @@ Svizzera
 17 gennaio
 27 agosto
 29 agosto
+10 settembre
 20 aprile
 4 febbraio
 19 novembre
@@ -1111,18 +1115,16 @@ Svizzera
 30 giugno
 19 aprile
 7 ottobre
+26 aprile
 1° giugno
+16 giugno
 21 ottobre
+30 gennaio
 8 marzo
 9 novembre
 24 maggio
 4 settembre
 7 agosto
-2 settembre
-11 febbraio
-13 aprile
-6 luglio
-9 luglio
 
 5
 
@@ -1130,6 +1132,7 @@ Svizzera
 
 Entrata in vigore
 
+2007 A
 2002 A
 2006
 2002
@@ -1138,6 +1141,7 @@ Entrata in vigore
 2005 A
 2000
 2005 A
+2007 A
 2001
 2003 A
 2006
@@ -1147,6 +1151,7 @@ Entrata in vigore
 2005
 2004
 2003 A
+2007
 2005
 2005 A
 2003 A
@@ -1157,19 +1162,18 @@ Entrata in vigore
 2005
 2002
 2003 A
+2007 S
 2001 A
+2006 A
 2005
+2007
 2001 A
 2004 A
 2005
 2000
 2006
-1999 A
-2004
-2004 A
-2001
-2004
 
+6 febbraio
 9 marzo
 18 agosto
 9 marzo
@@ -1178,6 +1182,7 @@ Entrata in vigore
 23 dicembre
 9 marzo
 28 febbraio
+8 settembre
 9 marzo
 9 marzo
 8 maggio
@@ -1187,6 +1192,7 @@ Entrata in vigore
 17 aprile
 27 novembre
 9 marzo
+10 dicembre
 20 luglio
 4 maggio
 9 marzo
@@ -1197,61 +1203,60 @@ Entrata in vigore
 30 settembre
 9 marzo
 9 marzo
+3 giugno
 9 marzo
+16 settembre
 21 gennaio
+30 aprile
 9 marzo
 9 febbraio
 24 agosto
 9 marzo
 7 novembre
-9 marzo
-11 maggio
-13 luglio
-9 marzo
-9 ottobre
 
-2004
-2006
-2004
-2004
-2004
-2005
-2004
-2006
-2004
-2004
-2006
-2004
-2005
-2004
-2005
-2004
-2004
-2005
-2005
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2004
-2006
-2004
-2005
-2005
-2004
-2006
-2004
-2004
-2004
-2004
-2004
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+2008
+2004
+2006
+2004
+2004
+2004
+2005
+2004
+2006
+2007
+2004
+2004
+2006
+2004
+2005
+2004
+2005
+2004
+2004
+2007
+2005
+2005
+2004
+2004
+2005
+2004
+2004
+2005
+2004
+2004
+2006
+2004
+2006
+2006
+2007
+2004
+2005
+2005
+2004
+2006
 
 0.520.33
 
@@ -1262,24 +1267,54 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Svizzera
 Tagikistan
 Ungheria
+Uruguay
 
+2 settembre
+11 febbraio
+13 aprile
+6 luglio
+9 luglio
 21 febbraio
 26 ottobre
+3 gennaio
 
 *
 
 Entrata in vigore
 
+1999 A
+2004
+2004 A
+2001
+2004
 2006 A
 2005
+2007 A
 
+9 marzo
+11 maggio
+13 luglio
+9 marzo
+9 ottobre
 21 maggio
 26 gennaio
+3 aprile
 
+2004
+2004
+2004
+2004
+2004
 2006
 2006
+2007
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
