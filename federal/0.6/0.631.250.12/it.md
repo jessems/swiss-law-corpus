@@ -4,8 +4,8 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Convenzione europea del 9 dicembre 1960 concernente il trattamento doganale delle palette impiegate nei trasporti internazionali"
 lang: "it"
-version: "2004-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20040813/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20040813-it-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20080625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20080625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 7 marzo 19632
 Istrumento di ratificazione depositato dalla Svizzera il 24 aprile 1963
 Entrata in vigore per la Svizzera il 23 luglio 1963
 
-(Stato 8 marzo 2005)
+(Stato 25 giugno 2008)
 
 Le Parti contraenti,
 Avendo notato la divulgazione dell’impiego delle palette nei trasporti internazionali
@@ -235,23 +235,24 @@ nelle lingue inglese e francese, i cui testi fanno ugualmente fede.
 
 Palette impiegate nei trasporti internazionali
 
-Campo d'applicazione della convenzione il 13 agosto 2004
+Campo d'applicazione il 25 giugno 20083
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Australia
 Austria
 Belgio
 Bosnia e Erzegovina
 Bulgariaa
+Ceca, Repubblica*
 Cina
-Hong Kongb
+Hong Konga
 Croazia
 Cuba*
 Danimarca
@@ -260,51 +261,53 @@ Francia
 Germania
 Italia
 Lussemburgo
+Montenegro
 Norvegia
 Paesi Bassi
 Antille olandesi
-Aruba
+Arubab
 Polonia
 Portogallo
 Regno Unito
-Grenada
 Isola di Man
-Isole Falkland
 Isole del Canale
+Isole Falkland
 Montserrat
-Repubblica Ceca*
 Romania*
-Serbia e Montenegro
+Serbia
 Slovacchia*
 Slovenia
 Spagna
 Svezia
 Svizzera*
-Turchia
 
 1° ottobre
 7 ottobre
 14 marzo
 12 gennaio
 28 febbraio
+2 giugno
 
 1969 A
 1963 A
 1962
 1994 S
 1961 F
+1993 S
 
 30 dicembre
 5 gennaio
 12 giugno
 6 marzo
 12 giugno
+1° gennaio
 
 1969
 1964
 1962
 1992
 1962
+1993
 
 6 giugno
 31 agosto
@@ -315,6 +318,7 @@ Turchia
 29 settembre
 5 gennaio
 31 luglio
+23 ottobre
 27 ottobre
 22 ottobre
 22 ottobre
@@ -326,8 +330,6 @@ Turchia
 1° ottobre
 1° ottobre
 1° ottobre
-1° ottobre
-2 giugno
 15 maggio
 12 marzo
 28 maggio
@@ -335,7 +337,6 @@ Turchia
 2 febbraio
 1° marzo
 24 aprile
-10 ottobre
 
 1997
 1994 S
@@ -346,6 +347,7 @@ Turchia
 1964
 1967
 1962
+2006 S
 1964 A
 1962
 1962
@@ -357,8 +359,6 @@ Turchia
 1962 A
 1962 A
 1962 A
-1962 A
-1993 S
 1964 A
 2001 S
 1993 S
@@ -366,7 +366,6 @@ Turchia
 1973 A
 1961 F
 1963
-1974 A
 
 1° luglio
 8 ottobre
@@ -377,6 +376,7 @@ Turchia
 28 dicembre
 5 aprile
 29 ottobre
+3 giugno
 25 gennaio
 20 gennaio
 20 gennaio
@@ -388,8 +388,6 @@ Turchia
 30 dicembre
 30 dicembre
 30 dicembre
-30 dicembre
-1° gennaio
 13 agosto
 27 aprile
 1° gennaio
@@ -397,7 +395,6 @@ Turchia
 3 maggio
 12 giugno
 23 luglio
-8 gennaio
 
 1997
 1991
@@ -408,6 +405,7 @@ Turchia
 1964
 1967
 1962
+2006
 1965
 1963
 1963
@@ -419,8 +417,6 @@ Turchia
 1962
 1962
 1962
-1962
-1993
 1964
 1992
 1993
@@ -428,9 +424,13 @@ Turchia
 1973
 1962
 1963
-1975
+
+3
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -444,11 +444,13 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Turchia
 Ungheria*
 
+10 ottobre
 26 luglio
 
 *
@@ -459,13 +461,16 @@ b
 
 Entrata in vigore
 
+1974 A
 1963 A
 
+8 gennaio
 24 ottobre
 
+1975
 1963
 
-Riserve e dichiarazioni
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. I testi francese e inglese possono essere consultati sul sito internet della
 Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso
@@ -480,8 +485,7 @@ Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha
 l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
 unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
-Riserve e dichiarazioni
-Svizzera
+Dichiarazione svizzera
 La convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso
 sarà vincolato alla Svizzera da un trattato d’unione doganale.
 

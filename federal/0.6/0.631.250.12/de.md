@@ -4,8 +4,8 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Europäisches Abkommen vom 9. Dezember 1960 über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden"
 lang: "de"
-version: "2004-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20040813/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20040813-de-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20080625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20080625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 7. März 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 24. April 1963
 In Kraft getreten für die Schweiz am 23. Juli 1963
 
-(Stand am 8. März 2005)
+(Stand am 25. Juni 2008)
 
 Die Vertragsparteien,
 in Anbetracht dessen, dass Paletten, insbesondere infolge ihres gemeinschaftlichen
@@ -267,7 +267,7 @@ gleicher Weise authentisch ist.
 
 Zollordnung im allgemeinen
 
-Geltungsbereich des Abkommens am 13. August 2004
+Geltungsbereich des Abkommens am 25. Juni 20083
 Vertragsstaaten
 
 Ratifikation
@@ -291,6 +291,7 @@ Italien
 Kroatien
 Kuba*
 Luxemburg
+Montenegro
 Niederlande
 Arubab
 Niederländische Antillen
@@ -301,19 +302,13 @@ Portugal
 Rumänien*
 Schweden
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei*
 Slowenien
 Spanien
 Tschechische Republik*
 Türkei
 Ungarn*
-Vereinigtes Königreich
-Falklandinseln
-Grenada
-Insel Man
-Kanalinseln
-Montserrat
 
 1. Oktober
 14. März
@@ -344,6 +339,7 @@ Montserrat
 31. August
 26. September
 31. Juli
+23. Oktober
 22. Oktober
 30. Dezember
 22. Oktober
@@ -361,12 +357,6 @@ Montserrat
 2. Juni
 10. Oktober
 26. Juli
-1. Oktober
-1. Oktober
-1. Oktober
-1. Oktober
-1. Oktober
-1. Oktober
 
 1997
 1961 U
@@ -377,6 +367,7 @@ Montserrat
 1994 N
 1963 B
 1962
+2006 N
 1962
 1985
 1962
@@ -394,12 +385,6 @@ Montserrat
 1993 N
 1974 B
 1963 B
-1962
-1962 B
-1962 B
-1962 B
-1962 B
-1962 B
 
 1. Juli
 12. Juni
@@ -410,6 +395,7 @@ Montserrat
 8. Oktober
 25. Dezember
 29. Oktober
+3. Juni
 20. Januar
 1. Januar
 20. Januar
@@ -427,12 +413,6 @@ Montserrat
 1. Januar
 8. Januar
 24. Oktober
-30. Dezember
-30. Dezember
-30. Dezember
-30. Dezember
-30. Dezember
-30. Dezember
 
 1997
 1962
@@ -443,6 +423,7 @@ Montserrat
 1991
 1963
 1962
+2006
 1963
 1986
 1963
@@ -460,29 +441,73 @@ Montserrat
 1993
 1975
 1963
-1962
-1962
-1962
-1962
-1962
-1962
 
-*
+3
 
 8
 
-Vorbehalte und Erklärungen.
+Inkrafttreten
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
+
+0.631.250.12
 
 Paletten im internationalen Verkehr
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Vereinigtes Königreich
+Falklandinseln
+Grenada
+Insel Man
+Kanalinseln
+Montserrat
+
+1. Oktober
+1. Oktober
+1. Oktober
+1. Oktober
+1. Oktober
+1. Oktober
+
+*
 
 a
 
 b
 
-0.631.250.12
+Inkrafttreten
 
+1962
+1962 B
+1962 B
+1962 B
+1962 B
+1962 B
+
+30. Dezember
+30. Dezember
+30. Dezember
+30. Dezember
+30. Dezember
+30. Dezember
+
+1962
+1962
+1962
+1962
+1962
+1962
+
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
@@ -495,8 +520,7 @@ die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
 betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
 der Niederlande.
 
-Vorbehalte und Erklärungen
-Schweiz
+Schweizerische Erklärung
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses
 durch einen Zollanschlussvertrag mit der Schweiz verbunden ist.
 

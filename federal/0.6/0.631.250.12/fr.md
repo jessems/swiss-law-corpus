@@ -4,8 +4,8 @@ sr: "0.631.250.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/512_508_524"
 title: "Convention européenne du 9 décembre 1960 relative au régime douanier des palettes utilisées dans les transports internationaux"
 lang: "fr"
-version: "2004-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20040813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20040813-fr-pdf-a.pdf"
+version: "2008-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/512_508_524/20080625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-512_508_524-20080625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 7 mars 19631
 Instrument de ratification déposé par la Suisse le 24 avril 1963
 Entrée en vigueur pour la Suisse le 23 juillet 1963
 
-(Etat le 8 mars 2005)
+(Etat le 25 juin 2008)
 
 Les Parties contractantes,
 Constatant l’extension de l’emploi des palettes dans les transports internationaux,
@@ -145,8 +145,10 @@ Art. 10
 1. Tout pays pourra, lorsqu’il signera la présente Convention sans réserve de ratification ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout
 moment ultérieur, déclarer, par notification adressée au Secrétaire général de
 l’Organisation des Nations Unies, que la présente Convention sera applicable à tout
-ou partie des territoire qu’il représente sur le plan international. La présente Convention sera applicable au territoire ou aux territoires mentionnés dans la notification à
-dater du quatre-vingt-dixième jour après réception de cette notification par le Secrétaire général ou, si à ce jour la présente Convention n’est pas encore entrée en vigueur, à dater de son entrée en vigueur.
+ou partie des territoires qu’il représente sur le plan international. La présente
+Convention sera applicable au territoire ou aux territoires mentionnés dans la notification à dater du quatre-vingt-dixième jour après réception de cette notification par
+le Secrétaire général ou, si à ce jour la présente Convention n’est pas encore entrée
+en vigueur, à dater de son entrée en vigueur.
 2. Tout pays qui aura fait, conformément au paragraphe précédent, une déclaration
 ayant pour effet de rendre la présente Convention applicable à un territoire qu’il
 représente sur le plan international pourra, conformément à son article 8, dénoncer la
@@ -275,15 +277,18 @@ langues anglaise et française, les deux textes faisant également foi.
 
 Régime général
 
-Champ d’application de la convention le 13 août 2004
+Champ d'application le 25 juin 20082
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
 
 Allemagne
 Australie
@@ -302,6 +307,7 @@ France
 Hongrie*
 Italie
 Luxembourg
+Monténégro
 Norvège
 Pays-Bas
 Antilles néerlandaises
@@ -311,12 +317,11 @@ Portugal
 République tchèque*
 Roumanie*
 Royaume-Uni
-Grenade
 Ile de Man
 Iles Falkland
 Iles de la Manche
 Montserrat
-Serbie-et-Monténégro
+Serbie
 Slovaquie*
 Slovénie
 Suède
@@ -359,6 +364,7 @@ Suède
 26 juillet
 5 janvier
 31 juillet
+23 octobre
 27 octobre
 22 octobre
 22 octobre
@@ -367,7 +373,6 @@ Suède
 15 janvier
 2 juin
 15 mai
-1er octobre
 1er octobre
 1er octobre
 1er octobre
@@ -388,6 +393,7 @@ Suède
 1963 A
 1967
 1962
+2006 S
 1964 A
 1962
 1962
@@ -397,7 +403,6 @@ Suède
 1993 S
 1964 A
 1962
-1962 A
 1962 A
 1962 A
 1962 A
@@ -417,6 +422,7 @@ Suède
 24 octobre
 5 avril
 29 octobre
+3 juin
 25 janvier
 20 janvier
 20 janvier
@@ -425,7 +431,6 @@ Suède
 14 avril
 1er janvier
 13 août
-30 décembre
 30 décembre
 30 décembre
 30 décembre
@@ -446,6 +451,7 @@ Suède
 1963
 1967
 1962
+2006
 1965
 1963
 1963
@@ -459,15 +465,17 @@ Suède
 1962
 1962
 1962
-1962
 1992
 1993
 1991
 1962
 
+2
+
 8
 
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.631.250.12
 
@@ -479,8 +487,9 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Suisse*
 Turquie
@@ -506,24 +515,23 @@ Entrée en vigueur
 1975
 
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Du 30 déc. 1962 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
+Du 30 déc. 1962 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
-Réserves et déclarations
-Suisse
-La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière2.
+Déclaration suisse
+La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière3.
 
-2
+3
 
 RS 0.631.112.514
 
