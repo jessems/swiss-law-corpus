@@ -3,124 +3,163 @@ jurisdiction: "BS"
 number: "811.110"
 title: "Verordnung zum Gesetz über öffentliche Ruhetage und Ladenöffnung"
 lang: "de"
-version: "2005-08-14"
-source: "https://www.lexfind.ch/tolv/19596/de"
+version: "2008-06-29"
+source: "https://www.lexfind.ch/tolv/19599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4537"
 format: "pdf"
 ---
 
-Ruhetage und Ladenöffnung. V
+Ruhetage und Ladenöffnung: Verordnung
 
 811.110
 
-Verordnung zum Gesetz über öffentliche Ruhetage
-und Ladenöffnung
-Vom 30. August 2005
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 10 des
-Gesetzes über öffentliche Ruhetage und Ladenöffnung vom 29. Juni
-20051), beschliesst:
+Verordnung zum Gesetz über öffentliche Ruhetage und
+Ladenöffnung
+Vom 30. August 2005 (Stand 29. Juni 2008)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf § 10 des Gesetzes über öffentliche Ruhetage und Ladenöffnung vom 29. Juni 2005 1),
+beschliesst:
 
-i. allgemeines
+I. Allgemeines
+§ 1.
+
 Zuständigkeit
-§ 1. Zuständig für den Vollzug des Gesetzes und der Verordnung ist
-das Amt für Wirtschaft und Arbeit.
+
+Zuständig für den Vollzug des Gesetzes und der Verordnung ist das
+Amt für Wirtschaft und Arbeit.
+1
+
+§ 2.
+
 Verkaufslokale
-§ 2. Als Verkaufslokale im Sinne des Gesetzes gelten:
-a) Ladengeschäfte aller Art wie Verkaufsgeschäfte des Detail- und
-Engroshandels, Warenhäuser, Verkaufsareale, Abhollager,
-Kioske und offene Verkaufsstellen;
-b) Reisebüros;
-c) Ausstellungen und Vorführungen mit Verkauf.
+
+Als Verkaufslokale im Sinne des Gesetzes gelten:
+a)
+Ladengeschäfte aller Art wie Verkaufsgeschäfte des Detailund Engroshandels, Warenhäuser, Verkaufsareale, Abhollager, Kioske und offene Verkaufsstellen;
+b)
+Reisebüros;
+c)
+Ausstellungen und Vorführungen mit Verkauf.
 2
 Nicht als Verkaufslokale im Sinne des Gesetzes gelten:
-a) an Tankstellen angegliederte Detailverkaufsgeschäfte mit dem üblichen Tankstellensortiment bis zu 100 m2 Verkaufsfläche;
-b) Kunstgalerien und Kunstausstellungen.
+a)
+an Tankstellen angegliederte Detailverkaufsgeschäfte mit
+dem üblichen Tankstellensortiment bis zu 100 m² Verkaufsfläche;
+b)
+Kunstgalerien und Kunstausstellungen.
+1
+
+§ 3.
+
 Allgemeine Verkaufseinschränkungen
-§ 3. Betriebe, die nicht den Ladenschlussbestimmungen des Gesetzes
-unterstehen, wie Museen, Kinos, Sportanlagen, Fitnesscenter und dergleichen, dürfen ausserhalb der allgemeinen Ladenöffnungszeiten nur
-Waren abgeben, die in direktem Zusammenhang mit der speziellen Betriebsart stehen bzw. unmittelbar ge- und verbraucht werden.
+
+Betriebe, die nicht den Ladenschlussbestimmungen des Gesetzes unterstehen, wie Museen, Kinos, Sportanlagen, Fitnesscenter und dergleichen, dürfen ausserhalb der allgemeinen Ladenöffnungszeiten nur
+Waren abgeben, die in direktem Zusammenhang mit der speziellen
+Betriebsart stehen bzw. unmittelbar ge- und verbraucht werden.
+1
 
 1)
 
 SG 811.100.
 
 1
-1. 10. 2005 71
 
 811.110
 
 Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
-ii. öffentliche ruhetage
+II. Öffentliche Ruhetage
+§ 4.
+
 Ausnahmebewilligungen
-§ 4. Gemäss § 4 Abs. 2 des Gesetzes können Ausnahmebewilligungen
-erteilt werden, namentlich für:
-a) das Betreiben offener Verkaufsstände;
-b) den Verkauf von Waren an Vereinsfesten und dergleichen;
-c) zusätzliche Öffnungszeiten von Bäckereien, Konditoreien, Blumengeschäften und Kiosken;
-d) zusätzliche Öffnungszeiten für Betriebe oder für Anlässe und Veranstaltungen, welche der Gesundheit, der Erholung, dem Sport,
-der Kultur oder der Unterhaltung dienen.
+
+Gemäss § 4 Abs. 2 des Gesetzes können Ausnahmebewilligungen erteilt werden, namentlich für:
+a)
+das Betreiben offener Verkaufsstände;
+b)
+den Verkauf von Waren an Vereinsfesten und dergleichen
+c)
+zusätzliche Öffnungszeiten von Bäckereien, Konditoreien,
+Blumengeschäften und Kiosken;
+d)
+zusätzliche Öffnungszeiten für Betriebe oder für Anlässe und
+Veranstaltungen, welche der Gesundheit, der Erholung, dem
+Sport, der Kultur oder der Unterhaltung dienen.
 2
 Für die hohen Feiertage werden Ausnahmebewilligungen nur erteilt,
-wenn auch in Berücksichtigung der erwünschten besonderen Feiertagsruhe im Sinne der Zweckbestimmung des Gesetzes eine besondere
-Dringlichkeit oder eine hohe Notwendigkeit nachgewiesen ist und eine
-Beeinträchtigung der Nachbarschaft oder der weiteren Umgebung
-möglichst ausgeschlossen ist.
+wenn auch in Berücksichtigung der erwünschten besonderen Feiertagsruhe im Sinne der Zweckbestimmung des Gesetzes eine besondere Dringlichkeit oder eine hohe Notwendigkeit nachgewiesen ist und
+eine Beeinträchtigung der Nachbarschaft oder der weiteren Umgebung möglichst ausgeschlossen ist.
+1
 
-iii. zusätzliches offenhalten von verkaufslokalen an werktagen
+III. Zusätzliches Offenhalten von Verkaufslokalen an Werktagen
+§ 5.
+
 Ausnahmebewilligungen
-§ 5. Gemäss § 6 des Gesetzes können Ausnahmebewilligungen erteilt
-werden, namentlich für:
-a) das Betreiben offener Verkaufsstände und Kioske;
-b) Anlässe und Veranstaltungen, welche der Gesundheit, der Erholung, dem Sport, der Kultur oder der Unterhaltung dienen;
-c) den Verkauf von Waren an Vereinsfesten und dergleichen;
-d) die Durchführung von Werbeveranstaltungen, Ausstellungen,
-Vorführungen und dergleichen ausserhalb der eigenen Geschäftsräume;
-e) die Verlängerung der Öffnungszeiten eines Verkaufslokales beim
-Vorliegen besonderer Gründe, wie Abschluss eines Umbaues,
-Neueröffnung, Modellwechsel, Jubiläum und dergleichen.
 
-iv. besondere regelungen
+Gemäss § 6 des Gesetzes können Ausnahmebewilligungen erteilt
+werden, namentlich für:
+a)
+das Betreiben offener Verkaufsstände und Kioske;
+b)
+Anlässe und Veranstaltungen, welche der Gesundheit, der Erholung, dem Sport, der Kultur oder der Unterhaltung dienen;
+c)
+den Verkauf von Waren an Vereinsfesten und dergleichen;
+d)
+die Durchführung von Werbeveranstaltungen, Ausstellungen,
+Vorführungen und dergleichen ausserhalb der eigenen Geschäftsräume;
+e)
+die Verlängerung der Öffnungszeiten eines Verkaufslokales
+beim Vorliegen besonderer Gründe, wie Abschluss eines Umbaues, Neueröffnung, Modellwechsel, Jubiläum und dergleichen.
+1
+
+IV. Besondere Regelungen
+§ 6.
+
 Familienbetriebe
-§ 6. Der zulässige Zeitrahmen für Bewilligungen laut § 7 des Gesetzes beträgt für alle Wochentage 6.00 Uhr bis 22.00 Uhr.
+
+Der zulässige Zeitrahmen für Bewilligungen laut § 7 des Gesetzes
+beträgt für alle Wochentage 6.00 Uhr bis 22.00 Uhr.
+1
+
+§ 7.
+1
+
 Bahnhöfe
-§ 7. Die Perimeter gemäss § 8 des Gesetzes sind im Anhang festgelegt.
+
+Die Perimeter gemäss § 8 des Gesetzes sind im Anhang festgelegt.
 
 2
 
-Ruhetage und Ladenöffnung. V
+Ruhetage und Ladenöffnung: Verordnung
 
 811.110
 
-v. schlussbestimmungen
-Diese Verordnung ist zu publizieren; sie wird am 14. August 2005
-wirksam.2) Gleichzeitig wird die Verordnung zum Gesetz betreffend die
+V. Schlussbestimmungen
+
+Diese Verordnung ist zu publizieren; sie wird am 14. August 2005 wirksam. 2) Gleichzeitig wird die Verordnung zum Gesetz betreffend die
 öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussverordnung) vom
 7. Dezember 1993 aufgehoben.
-
-Anhang zur Verordnung zum Gesetz
-über öffentliche Ruhetage und Ladenöffnung
-Bahnhofsperimeter Basel SBB/SNCF (RailCity Basel):
-Centralbahnstrasse – Elisabethenanlage – Nauenstrasse – Gartenstrasse
 
 2)
 
 Publiziert am 3. 9. 2005.
 
 3
-1. 10. 2005 71
 
-Ruhetage und Ladenöffnung. V
+Ruhetage und Ladenöffnung: Verordnung
 
-811.110
-
-5
-1. 10. 2005 71
+Anhang
 
 811.110
 
-6
+Anhang1) zur Verordnung zum Gesetz über öffentliche Ruhetage und Ladenöffnung
+Bahnhofsperimeter Basel SBB/SNCF (RailCity Basel):
+Centralbahnplatz
+Centralbahnstrasse – Elisabethenanlage – Nauenstrasse – Gartenstrasse
+Meret Oppenheim-Platz
+Güterstrasse zwischen Froben- und Sempacherstrasse sowie Süd-Park
 
-Arbeitszeit / Ruhetage / Ladenschlusszeiten
+1)
 
-1. 10. 2005 71
+Anhang in der Fassung des RRB vom 24. 6. 2008 (wirksam seit 29. 6. 2008).
+1
