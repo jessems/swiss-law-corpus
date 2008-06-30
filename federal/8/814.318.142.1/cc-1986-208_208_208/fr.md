@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 1er janvier 2008)
+du 16 décembre 1985 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection
@@ -979,24 +979,33 @@ ble du pays et sur son évolution.
 
 recherches gère le Réseau national d’observation des polluants atmosphériques
 (NABEL).
+Art. 39a32
+
+Géoinformation
+
+L’office fédéral prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation33.
 
 Section 2
 
 Modification et abrogation du droit en vigueur
 
-Art. 4032
+Art. 4034
 Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 décembre 198433 sur la lutte contre la pollution atmosphérique
+L’ordonnance du 10 décembre 198435 sur la lutte contre la pollution atmosphérique
 due aux chauffages est abrogée.
-
 29
 30
 31
 32
 33
+34
+35
 
 14
 
@@ -1006,6 +1015,9 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 (RO 2004 3561).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 1991, en vigueur depuis le 1er fév. 1992
 (RO 1992 124).
+Introduit par le ch. 8 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur
+depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
 Abrogé par le ch. IV 30 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1984 1516]
@@ -1039,19 +1051,19 @@ Entrée en vigueur
 Art. 43
 La présente ordonnance entre en vigueur le 1er mars 1986.
 
-Dispositions finales de la modification du 20 novembre 199134
-Dispositions finales de la modification du 15 décembre 199735
-Dispositions finales de la modification du 25 août 199936
-Dispositions finales de la modification du 30 avril 200337
+Dispositions finales de la modification du 20 novembre 199136
+Dispositions finales de la modification du 15 décembre 199737
+Dispositions finales de la modification du 25 août 199938
+Dispositions finales de la modification du 30 avril 200339
 1 Les installations exigeant un permis de construire ou une approbation des plans, et
 pour lesquelles il n’a pas encore été pris de décision juridiquement contraignante au
 moment de l’entrée en vigueur de la présente modification, doivent répondre aux
 exigences du nouveau droit.
 
-34
-35
 36
 37
+38
+39
 
 RO 1992 124. Abrogées par le ch. IV 30 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
@@ -1073,7 +1085,7 @@ ans pour les installations qui doivent être assainies après le 1er juillet 200
 satisfont déjà aux limitations préventives des émissions au sens des dispositions
 actuelles de l’ordonnance. Les dispositions de l’art. 10, al. 2, let. a et c, sont réservées.
 
-Dispositions finales de la modification du 23 juin 200438
+Dispositions finales de la modification du 23 juin 200440
 1 En dérogation à l’art. 10, l’autorité accorde des délais d’assainissement de six à dix
 ans pour les installations qui doivent être assainies conformément à la modification
 du 23 juin 2004, mais qui satisfont déjà aux limitations préventives des émissions au
@@ -1081,15 +1093,15 @@ sens des anciennes dispositions de l’ordonnance. Les dispositions de l’art. 
 let. a et c, sont réservées.
 2 Les installations selon l’art. 20 qui ont satisfait aux exigences de l’expertise-type au
 
-sens des anciennes dispositions de la présente ordonnance39 peuvent continuer d’être
+sens des anciennes dispositions de la présente ordonnance41 peuvent continuer d’être
 mises dans le commerce.
 3 L’essence pour moteurs et l’huile diesel, qui répondent aux anciennes exigences
 
-selon l’annexe 5 de la présente ordonnance40, peuvent être mises dans le commerce à
+selon l’annexe 5 de la présente ordonnance42, peuvent être mises dans le commerce à
 partir d’entrepôts agréés, de réserves obligatoires ou d’entrepôts de l’armée jusqu’au
 31 décembre 2008.
 
-Dispositions finales de la modification du 4 juillet 200741
+Dispositions finales de la modification du 4 juillet 200743
 1 En dérogation à l’art. 10, l’autorité accorde un délai d’assainissement de cinq à dix
 
 ans pour les installations qui doivent être assainies aux termes de la modification du
@@ -1107,10 +1119,10 @@ exigences sont réputées remplies si les chauffages au bois ont obtenu le label
 qualité («Qualitätssiegel») pour les chauffages au bois d’Energie-bois Suisse après le
 31 décembre 2003.
 
-38
-39
 40
 41
+42
+43
 
 16
 
@@ -1122,7 +1134,7 @@ RO 2007 3875
 Protection de l’air
 
 814.318.142.1
-Annexe 142
+Annexe 144
 (art. 3, al. 1)
 
 Limitation préventive générale des émissions
@@ -1178,7 +1190,7 @@ c.
 facteur d’émission:
 rapport entre la masse des substances émises et la masse des produits fabriqués ou traités (p. ex., en kilogrammes par tonne [kg/t]);
 
-42
+44
 
 Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124), du 15 déc. 1997
 (RO 1998 223), du 23 juin 2004 (RO 2004 3561), le ch. II 10 de l’O du 18 mai 2005
@@ -1731,11 +1743,11 @@ seulement satisfaire aux exigences des al. 1 et 2, mais encore ne pas dépasser 
 valeur limite de 150 mg/m3.
 5 Les émissions de substances dont on a de bonnes raisons de croire qu’elles peuvent
 
-être cancérigènes43 mais qui ne sont pas mentionnées au ch. 72 comme faisant partie
+être cancérigènes45 mais qui ne sont pas mentionnées au ch. 72 comme faisant partie
 de la classe 1, seront limitées selon l’al. 1, let. a.
 6 Les émissions de substances qui, au sens de l’annexe 1.4 de l’ordonnance du
 
-18 mai 2005 sur la réduction des risques liés aux produits chimiques44, appauvrissent
+18 mai 2005 sur la réduction des risques liés aux produits chimiques46, appauvrissent
 la couche d’ozone, et qui ne sont pas mentionnées au ch. 72 comme faisant partie de
 la classe 1, seront limitées selon le l’al. 1, let. a. Les dispositions du ch. 8 sont réservées.
 
@@ -1822,9 +1834,9 @@ C4H6O2
 
 Acroléine (v. 2-Propénal)
 
-43
+45
 
-44
+46
 
 Par substances dont on a de bonnes raisons de croire qu’elles peuvent être cancérigènes,
 on entend notamment les substances énumérées à la section III (Stoffe, die wegen
@@ -2462,7 +2474,7 @@ Substances cancérigènes
 Définition
 
 Sont réputées cancérigènes les substances répertoriées comme telles (ca) dans la liste
-des valeurs limites d’exposition au poste de travail45 de la Caisse nationale suisse
+des valeurs limites d’exposition au poste de travail47 de la Caisse nationale suisse
 d’assurance en cas d’accidents (CNA).
 
 82
@@ -2478,7 +2490,7 @@ et l’exploitation, et où cela est économiquement supportable.
 manière que la concentration des émissions ne dépasse pas les valeurs suivantes et
 qu’elle leur soit si possible inférieure:
 
-45
+47
 
 28
 
@@ -2749,7 +2761,7 @@ C6H9NO
 Protection de l’air
 
 814.318.142.1
-Annexe 246
+Annexe 248
 (art. 3, al. 2, let. a)
 
 Limitation complémentaire et dérogatoire des émissions
@@ -2847,7 +2859,7 @@ Installations de fusion pour les métaux non ferreux
 
 Installations de zingage
 
-46
+48
 
 Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124) et du 15 déc. 1997
 (RO 1998 223), le ch. 5 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires [RO 1999 2045], le ch. II de l’O du 30 avril 2003 (RO 2003 1345), le ch. II 5 de
@@ -3505,7 +3517,7 @@ l’air libre pendant le fonctionnement normal;
 b.
 
 pendant le ravitaillement des véhicules équipés d’orifices de remplissage
-normalisés47, les émissions de substances organiques ne dépassent pas 10 %
+normalisés49, les émissions de substances organiques ne dépassent pas 10 %
 du total des substances organiques contenues dans les vapeurs refoulées.
 Cette condition est réputée satisfaite lorsque les résultats des mesures effectuées par un service officiel l’attestent et que le système de récupération des
 vapeurs est installé et exploité comme il se doit.
@@ -3545,7 +3557,7 @@ n’est pas applicable.
 
 de métal fondu, les valeurs limites suivantes:
 
-47
+49
 
 Norme US SAE 1140
 Source: SAE European Office, 27-29 Knowl Piece, Wilbury Way, Hitchin, Herts SG4
@@ -3762,7 +3774,7 @@ Distances minimales
 1 Lors de la construction d’une installation, il y a lieu de respecter les distances
 
 minimales jusqu’à la zone habitée, requises par les règles de l’élevage. Sont notamment considérées comme telles les recommandations de la Station fédérale de
-recherche d’économie d’entreprise et de génie rural48.
+recherche d’économie d’entreprise et de génie rural50.
 2 Si l’air évacué, chargé d’odeurs pénétrantes, est épuré, il est alors permis de ne pas
 
 respecter les distances minimales exigées.
@@ -3771,7 +3783,7 @@ respecter les distances minimales exigées.
 
 Systèmes d’aération
 
-Les systèmes d’aération doivent répondre aux règles de la technique. Sont notamment considérées comme telles les recommandations de la «Schweizerische Stallklima-Norm»49. Elles existent uniquement en allemand.
+Les systèmes d’aération doivent répondre aux règles de la technique. Sont notamment considérées comme telles les recommandations de la «Schweizerische Stallklima-Norm»51. Elles existent uniquement en allemand.
 
 52
 521
@@ -3799,8 +3811,8 @@ a.
 b.
 c.
 
-48
-49
+50
+51
 
 46
 
@@ -4098,7 +4110,7 @@ les déchets selon l’annexe 5, ch. 3, al. 2, let. b.
 
 3 Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des
 
-déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)50.
+déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)52.
 
 712
 
@@ -4117,7 +4129,7 @@ Grandeur de référence et évaluation des émissions
 
 gazeux comme il suit:
 
-50
+52
 
 50
 
@@ -4227,7 +4239,7 @@ monoxyde de carbone:
 l.
 
 dioxines et furanes, exprimés en somme des équivalents
-de toxicité selon la norme EN 1948-151:
+de toxicité selon la norme EN 1948-153:
 
 0,1 ng/m3
 
@@ -4238,7 +4250,7 @@ dioxyde), exprimés en dioxyde d’azote, de 1000 mg/m3 ou plus dans le gaz brut
 l’autorité peut, en dérogation de l’al. 1, let. h, fixer une valeur limite d’émission
 moins sévère pour l’ammoniac et les composés de l’ammonium.
 
-51
+53
 
 Source: Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour.
 
@@ -4877,7 +4889,7 @@ supportable. L’office fédéral édicte des directives à ce sujet.
 Protection de l’air
 
 814.318.142.1
-Annexe 352
+Annexe 354
 (art. 3, al. 2, let. b)
 
 Limitation complémentaire et dérogatoire des émissions
@@ -4937,7 +4949,7 @@ les installations de combustion dont la puissance calorifique ne dépasse pas
 c. et d ...
 e.
 
-52
+54
 
 les chauffages au charbon ayant une puissance calorifique ne dépassant pas
 70 kW;
@@ -5900,7 +5912,7 @@ une teneur en oxygène B1
 
 Gm
 
-G1, G2 ... Gn = valeur limite d’émission des différents combustibles53
+G1, G2 ... Gn = valeur limite d’émission des différents combustibles55
 E1, E2 ... En
 
 = énergie fournie par combustible et par heure
@@ -5916,7 +5928,7 @@ autres combustibles)
 
 soufre.
 
-53
+55
 
 Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes:
 a. Pour l’huile «extra-légère»:
@@ -5931,7 +5943,7 @@ G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (%
 
 Protection de l'équilibre écologique
 
-Annexe 454
+Annexe 456
 (art. 3, al. 2, let. c)
 
 Normes relatives aux installations de combustion
@@ -5955,7 +5967,7 @@ indiquées dans le tableau ci-après.
 Type d’installation
 
 Norme européenne Exigences spéciales (valeurs limites
-déterminante55
+déterminante57
 d’émission) pour les oxydes d’azote (NOx),
 exprimées en dioxyde d’azote (NO2), et pour
 le monoxyde de carbone (CO)
@@ -5983,9 +5995,9 @@ combustibles gazeux avec
 brûleurs atmosphériques
 (art. 20, al. 1, let. d)
 
-54
+56
 
-55
+57
 
 72
 
@@ -6065,7 +6077,7 @@ Type d’installation
 
 Norme
 européenne
-déterminante56
+déterminante58
 
 Exigences spéciales (valeurs limites d’émission)a pour le
 monoxyde de carbone (CO) et pour les particules solides
@@ -6097,7 +6109,7 @@ combustibles solides
 Fourneau de chauffage central EN 12815
 pour combustibles solides
 
-56
+58
 
 CO: 800 mg/m3
 CO: 800 mg/m3
@@ -6178,7 +6190,7 @@ autres chaudières
 Protection de l’air
 
 814.318.142.1
-Annexe 557
+Annexe 559
 (art. 21 et 24)
 
 Normes relatives aux combustibles et aux carburants
@@ -6216,7 +6228,7 @@ Autres combustibles liquides
 Définition
 
 Sont réputés autres combustibles liquides les composés organiques liquides qui brûlent comme l’huile de chauffage «extra-légère» et qui répondent aux exigences du
-ch. 15258.
+ch. 15260.
 
 132
 
@@ -6227,9 +6239,9 @@ Normes
 d’émissions de substances nocives plus élevées ou autres que celles qui proviennent
 de l’huile de chauffage «extra-légère».
 
-57
+59
 
-58
+60
 
 Mise à jour selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124), le ch. I de l’O du
 25 août 1999 (RO 1999 2498), le ch. II des O du 23 juin 2004 (RO 2004 3561) et
@@ -6270,7 +6282,7 @@ polychlorés (p. ex. le PCB)
 
 Applicabilité de l’annexe 2, ch. 71
 
-Les autres combustibles liquides qui ne répondent pas aux exigences du ch. 15259
+Les autres combustibles liquides qui ne répondent pas aux exigences du ch. 15261
 sont réputés déchets spéciaux.
 
 2
@@ -6290,7 +6302,7 @@ Définitions
 
 1 Sont réputés bois de chauffage:
 
-59
+61
 
 76
 
@@ -6639,7 +6651,7 @@ au moins aux exigences des normes EN 590 et SN 181 160-1.
 Protection de l’air
 
 814.318.142.1
-Annexe 660
+Annexe 662
 (art. 6, al. 3)
 
 Hauteur minimale des cheminées industrielles
@@ -6677,7 +6689,7 @@ défavorables pour l’air (conditions d’émission et conditions dues au combu
 les de courte durée dues à l’installation. Pour calculer Ho, on utilisera les valeurs de
 S selon le ch. 9.
 
-60
+62
 
 Mise à jour selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
 (RO 1998 223).
@@ -6931,7 +6943,7 @@ H1 = hauteur minimale de la cheminée en terrain plat sans obstacles (ch. 4)
 
 Protection de l’air
 
-Annexe 761
+Annexe 763
 (art. 2, al. 5)
 
 Valeurs limites d’immission
@@ -6989,7 +7001,7 @@ Poussières en suspension
 20 µg/m3
 50 µg/m3
 
-61
+63
 
 Moyenne annuelle (moyenne
 arithmétique)
