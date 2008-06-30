@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "150.211"
 title: "Regierungsratsbeschluss über den Amtseinweis und die Vereidigung von Bezirks- und Gemeindebehörden"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/81609/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16556"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1[^3]
 
-Die Bezirksammänner werden vom Vorsteher des Justizdepartements, die Gemeindepräsidenten und Notare vom Bezirksammann in das Amt eingewiesen und vereidigt.
+Die Bezirksammänner werden vom Vorsteher des Sicherheitsdepartements, die Gemeindepräsidenten und Notare vom Bezirksammann in das Amt eingewiesen und vereidigt.
 
 ###### § 2
 
@@ -52,12 +52,13 @@ Die vereidigten Bezirksammänner und Gemeindepräsidenten verwenden bei der Vere
 
 ###### § 6
 
-<sup>1</sup> Dieser Beschluss tritt sofort in Kraft.
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft.[^6]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 16-414 mit Änderungen vom 20. August 1979 (GS 17-157) und vom 15. Dezember 1998 (AbI 1998 1775).
+[^1]: GS 16-414 mit Änderungen vom 20. August 1979 (GS 17-157), vom 15. Dezember 1998 (GS 19-354) und vom 17. Juni 2008 (GS 22-22c).
 [^2]: GS 15-683.
 [^3]: Fassung vom 15. Dezember 1998; in Kraft getreten am 1. Januar 1999.
 [^4]: Fassung vom 15. Dezember 1998; in Kraft getreten am 1. Januar 1999.
 [^5]: Abs. 2 in der Fassung vom 15. Dezember 1998.
+[^6]: Inkrafttreten der Änderungen: vom 15. Dezember 1998 am 1. Januar 1999 und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
