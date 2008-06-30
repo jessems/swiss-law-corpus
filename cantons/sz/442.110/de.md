@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.110"
 title: "Strassenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83861/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16983"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Hauptstrassen
 1
 Hauptstrassen im Sinne dieser Verordnung sind Strassen mit Durchgangsfunktion von kantonaler oder interkantonaler Bedeutung.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -196,7 +196,7 @@ Auflagepflichtig sind Projekte für den Neubau, den Ausbau oder den Wiederaufbau
 2
 Das Verfahren nach den §§ 78 und 79 PBG gilt sinngemäss.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -323,7 +323,7 @@ steht.
 2
 Der Gemeingebrauch der Strassen ist im Rahmen der Widmung und der geltenden Rechtsordnung unbeschränkt zulässig.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -443,7 +443,7 @@ Verkehrsanordnungen von Gemeinden und Bezirken bedürfen der Genehmigung des vom
 Der Genehmigungsbeschluss wird vom Amt während 20 Tagen öffentlich aufgelegt. Während der Auflagefrist kann beim Regierungsrat Beschwerde erhoben
 werden.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -555,7 +555,7 @@ Die zwangsweise Entfernung einer rechtmässigen, aber verkehrsstörenden
 Baute oder Anlage hat gegen volle Entschädigung zu erfolgen.
 
 3. Reklamen
-§ 46
+§ 46 6
 
 Bewilligungspflicht
 
@@ -563,13 +563,13 @@ Bewilligungspflicht
 Das Anbringen von Reklamen, Ankündigungen und Wegweisern im Bereich von
 Strassen bedarf einer Bewilligung.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
 442.110
-Ist der Kanton Strassenträger, entscheidet das vom Regierungsrat bezeichnete
-Amt.
+Ist der Kanton Strassenträger, findet das Verfahren nach den Bestimmungen
+der Planungs- und Baugesetzgebung Anwendung.
 3
 Bei anderen Strassen entscheidet der Gemeinderat nach Anhören des vom
 Regierungsrat bezeichneten Amtes.
@@ -640,8 +640,8 @@ benutzt werden muss.
 
 Lärmsanierung
 
-Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 6 vom Strassenträger zu tragen.
-§ 53a 7
+Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 7 vom Strassenträger zu tragen.
+§ 53a 8
 
 Programmvereinbarungen mit dem Bund
 
@@ -685,7 +685,7 @@ Die Kostenaufteilung trägt den bestehenden Verkehrsarten des zu umfahrenden Geb
 67 Prozent und der Binnenverkehr zu 100 Prozent angerechnet.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
 
@@ -802,7 +802,7 @@ Beiträge an Belagskosten und die Erstellungskosten für Strassenbeleuchtungen
 sowie zwei Jahre für Beiträge an Ausbaukosten.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 13
 
@@ -830,13 +830,13 @@ Aufhebung und Änderung bisherigen Rechts
 1
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April
-1964;8
+1964;9
 b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom
-17. September 1981;9
+17. September 1981;10
 c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur
-Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.10
+Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.11
 2
-Das Planungs- und Baugesetz 11 wird wie folgt geändert:
+Das Planungs- und Baugesetz 12 wird wie folgt geändert:
 
 § 68 Abs. 3, 2. Satz
 wird aufgehoben
@@ -855,7 +855,7 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.12
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.13
 1
 
 14
@@ -863,7 +863,7 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.12
 442.110
 Anhang
 Als Hauptstrassen im Sinne von § 5 gelten:
-- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)13
+- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)14
 - Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
 - Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
 - Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
@@ -884,8 +884,9 @@ Als Hauptstrassen im Sinne von § 5 gelten:
 - Biberbrugg-Raten (Zugergrenze)
 
 1
-
-GS 19-422 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115f).
+GS 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f) und vom 19.
+September 2007 (PBG; GS 21-146g).
+2
 SRSZ 100.000.
 3
 SRSZ 400.100.
@@ -894,24 +895,25 @@ SRSZ 234.110
 5
 SRSZ 470.100.
 6
-SR 814.41.
+Abs. 2 in der Fassung vom 19. September 2007.
 7
-Neu eingefügt am 28. März 2007.
+SR 814.41.
 8
-GS 14-851.
+Neu eingefügt am 28. März 2007.
 9
-GS 17-321.
+GS 14-851.
 10
-GS 14-48.
+GS 17-321.
 11
-SRSZ 400.100.
+GS 14-48.
 12
-1. Januar 2000 (Abl 2000 76). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl
-2007 2398) in Kraft getreten.
+SRSZ 400.100.
 13
+1. Januar 2000 (Abl 2000 76). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl
+2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
+14
 Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
-2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 15
