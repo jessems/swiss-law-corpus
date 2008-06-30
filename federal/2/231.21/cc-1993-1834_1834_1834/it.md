@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordinanza del 26 aprile 1993 sulla protezione delle topografie di prodotti a semiconduttori (Ordinanza sulle topografie, OTo)"
 short: "OTo"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ a semiconduttori
 231.21
 
 (Ordinanza sulle topografie, OTo)
-del 26 aprile 1993 (Stato 1° maggio 2007)
+del 26 aprile 1993 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 12 e 18 della legge federale del 9 ottobre 19921
@@ -260,18 +260,18 @@ Pubblicazione
 3 Su domanda e previo rimborso delle spese, l’Istituto esegue copie su carta dei dati
 
 pubblicati esclusivamente in forma elettronica.13
-4 ...14
+4 …14
 
 Art. 12
 
 Modifica e radiazione di iscrizioni nel registro
 
-1 e 2 ...15
+1 e 2 …15
 3 Le modifiche determinate da una sentenza che ha forza esecutiva o da un provvedimento esecutivo, nonché le restrizioni della facoltà di disporre pronunciate da
 tribunali e autorità d’esecuzione sono iscritte fornendo una copia della sentenza con
 l’attestato relativo all’esecutività.16
 4 Le modifiche sono riportate nel fascicolo, iscritte nel registro e attestate dall’Istituto.
-5 ...17
+5 …17
 
 12
 13
@@ -326,22 +326,18 @@ oggetti depositati vengono distrutti insieme agli atti.
 Sezione 4: Intervento dell’Amministrazione delle dogane
 Art. 1619
 
-Portata
+Campo d’applicazione
 
-L’intervento dell’Amministrazione delle dogane copre l’importazione e l’esportazione di prodotti a semiconduttori in merito ai quali esiste il sospetto che la messa in
-circolazione violi la legislazione vigente in Svizzera relativa alla protezione di
-topografie di prodotti a semiconduttori, nonché l’immagazzinamento di siffatti
-prodotti in un deposito doganale aperto, in un deposito di merci di gran consumo o
-in un deposito franco doganale.
+L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale e all’asportazione da esso di prodotti a semiconduttori
+in merito ai quali esiste il sospetto che la messa in circolazione violi la legislazione
+vigente in Svizzera relativa alla protezione di topografie di prodotti a semiconduttori.
 Art. 17
 
 Domanda d’intervento
 
-1 Gli aventi diritto devono presentare la domanda d’intervento alla Direzione gene-
+1 I produttori o i titolari di una licenza legittimati ad agire (richiedenti) devono
 
-rale delle dogane. In casi urgenti, la domanda può essere presentata direttamente
-all’ufficio doganale attraverso il quale si presume che i prodotti a semiconduttori
-sospetti siano importati o esportati.20
+presentare la domanda d’intervento alla Direzione generale delle dogane.20
 2 La domanda ha effetto per due anni, a meno che all’atto del deposito sia stata fissa-
 
 ta una durata inferiore. La domanda è rinnovabile.
@@ -352,10 +348,10 @@ ta una durata inferiore. La domanda è rinnovabile.
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4477).
-Nuovo testo giusta il n. 2 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1779).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
 
 5
 
@@ -364,42 +360,111 @@ Art. 18
 
 Proprietà intellettuale
 
-Ritenzione
+Ritenzione di prodotti a semiconduttori21
 
-1 Se l’ufficio doganale trattiene prodotti a semiconduttori, ne assume la custodia
+1 In caso di ritenzione di prodotti a semiconduttori, l’ufficio doganale li custodisce
 
-dietro pagamento di un emolumento oppure li affida a terzi, a spese del richiedente.21
-2 Il richiedente è autorizzato ad esaminare i prodotti a semiconduttori trattenuti. Gli
+esso stesso contro pagamento di una tassa oppure li fa custodire da terzi a spese del
+richiedente.
+2 L’ufficio doganale comunica al richiedente il nome e l’indirizzo del depositante,
 
-aventi diritto a disporre dei prodotti a semiconduttori possono assistere all’esame.
-3 Qualora, prima della scadenza del termine previsto all’articolo 77 capoverso 2 e al
+del detentore o del proprietario, una descrizione precisa, la quantità e il nome del
+mittente in Svizzera o all’estero dei prodotti a semiconduttori ritenuti.
+3 Se già prima della scadenza del termine giusta l’articolo 77 capoverso 2, rispetti-
 
-capoverso 2bis legge del 9 ottobre 199222 sul diritto d’autore, risulti che il richiedente
-non possa ottenere provvedimenti cautelari, i prodotti a semiconduttori sono sbloccati immediatamente.23
-Art. 1924
+vamente 2bis della legge del 9 ottobre 199222 sul diritto d’autore è chiaro che il
+richiedente non può ottenere provvedimenti cautelari, l’ufficio doganale libera
+immediatamente i prodotti a semiconduttori.
+Art. 18a23
 
-Emolumenti
+Campioni
 
-Gli emolumenti riscossi per una domanda d’intervento, nonché per la custodia di
-prodotti a semiconduttori trattenuti, sono stabiliti nell’ordinanza del 22 agosto
-198425 sulle tasse dell’amministrazione delle dogane.
+1 Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame
 
-Sezione 5: Entrata in vigore
-Art. 20
-La presente ordinanza entra in vigore il 1° luglio 1993.
+oppure può chiedere di ispezionare i prodotti a semiconduttori ritenuti. Invece di
+campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie
+dei prodotti a semiconduttori ritenuti, se queste ne consentono l’esame.
+2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione
+
+generale delle dogane o, durante la ritenzione dei prodotti a semiconduttori, direttamente all’ufficio doganale che trattiene i prodotti a semiconduttori.
+Art. 18b24
+
+Tutela dei segreti di fabbricazione e di affari
+
+1 L’Amministrazione delle dogane informa il depositante, il detentore o il proprieta-
+
+rio dei prodotti a semiconduttori della possibilità di presentare una richiesta motivata
+per rifiutare il prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un
+termine adeguato.
+2 Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare i
+
+prodotti a semiconduttori ritenuti, per stabilire il momento dell’esame tiene conto in
+maniera adeguata degli interessi del richiedente e del depositante, del detentore o del
+proprietario.
 
 21
 22
 23
 24
-25
 
 6
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
 RS 231.1
-Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
-(RU 1995 1779).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5037).
-[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi attualmente l’O del 4 apr. 2007 sugli
-emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
+Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
+Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
+
+231.21
+
+Topografie – O
+
+Art. 18c25
+
+Conservazione dei mezzi di prova in caso di distruzione dei prodotti
+a semiconduttori
+
+1 L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un
+
+anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 77 capoverso 1 della legge del 9 ottobre 199226 sul diritto d’autore. Allo
+scadere di tale termine l’Amministrazione delle dogane invita il depositante, il
+detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i
+costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi
+per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
+2 Invece di prelevare campioni l’Amministrazione delle dogane può fotografare i
+
+prodotti a semiconduttori distrutti, a condizione che ciò consenta di garantire la
+conservazione dei mezzi di prova.
+Art. 1927
+
+Emolumenti
+
+Gli emolumenti per l’intervento dell’Amministrazione delle dogane sono retti
+dall’ordinanza del 4 aprile 200728 sugli emolumenti dell’Amministrazione federale
+delle dogane.
+
+Sezione 5: Entrata in vigore
+Art. 20
+La presente ordinanza entra in vigore il 1° luglio 1993.
+
+25
+26
+27
+28
+
+Introdotto testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
+RS 231.1
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2543).
+RS 631.035
+
+7
+
+231.21
+
+8
+
+Proprietà intellettuale
