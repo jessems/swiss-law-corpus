@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes
 
 631.035
 
-du 4 avril 2007 (Etat le 1er mai 2007)
+du 4 avril 2007 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 89, al. 2 et 3, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -92,7 +92,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 Emoluments de l’Administration fédérale des douanes
 
-Annexe
+Annexe5
 (art. 1, al. 2)
 
 Tarif des émoluments
@@ -108,24 +108,24 @@ Chiffre
 
 1.23
 
-1.3
-1.31
+5
 
 Emolument
 
 Emoluments calculés selon le tarif horaire
-Un émolument est perçu pour:
-– les opérations officielles exécutées hors de l’emplacement
-officiel;
-– les escortes, surveillances et contrôles;
-– la mise en place ou la tenue de contrôles incombant à
-l’assujetti, mais que celui-ci n’a pas exécutés ou qu’il a
+Un émolument est perçu:
+– pour les opérations officielles exécutées hors de
+l’emplacement officiel;
+– pour les escortes, surveillances et contrôles;
+– pour la mise en place ou la tenue de contrôles incombant
+à l’assujetti, mais que celui-ci n’a pas exécutés ou qu’il a
 exécutés de manière non conforme aux prescriptions;
-– les rectifications et des annulations, y compris dans les
-procédures avec le système e-dec import (e-dec) ou avec
-le nouveau système de transit informatisé (NCTS);
-– les analyses chimico-techniques;
-– le traitement de demandes d’intervention de l’administration des douanes en matière de propriété intellectuelle;
+– pour les rectifications et des annulations, y compris dans
+les procédures avec le système e-dec import (e-dec) ou
+avec le nouveau système de transit informatisé (NCTS);
+– pour les analyses chimico-techniques;
+– pour l’intervention de l’administration des douanes en
+matière de propriété intellectuelle (ch. 12)
 par quart d’heure et par employé:
 a. durant les heures d’ouverture
 b. en dehors des heures d’ouverture
@@ -150,9 +150,6 @@ dépasse 20 pièces par envoi;
 par quart d’heure et par employé:
 a. durant les heures d’ouverture
 b. en dehors des heures d’ouverture
-Aucun émolument n’est perçu:
-pour les opérations officielles imputables à une erreur
-de l’administration des douanes;
 
 22 fr.
 27 fr.
@@ -165,6 +162,9 @@ de l’administration des douanes;
 
 11 fr.
 13.50 fr.
+
+Mise à jour selon le ch. III 1 de l’O du 30 janv. 2008 (RO 2008 583) et le ch. I de l'O du
+21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2627).
 
 3
 
@@ -174,6 +174,8 @@ Régime général
 
 Chiffre
 
+1.3
+1.31
 1.32
 1.321
 1.322
@@ -195,20 +197,21 @@ Chiffre
 2.2
 2.21
 2.22
-2.23
-2.24
 
 4
 
 Emolument
 
+Aucun émolument n’est perçu:
+pour les opérations officielles imputables à une erreur
+de l’administration des douanes;
 dans la procédure e-dec:
 pour les corrections de déclarations en douane sélectionnées
 (bloqué ou libre/avec) avant l’examen formel de déclaration
 en douane;
-pour la transformation après l’échéance, de taxations provisoires en taxations définitives apurées automatiquement par
-e-dec;
-pour la taxation dans le régime de l'exportation et du transit
+pour la transformation après l’échéance, de taxations
+provisoires en taxations définitives apurées automatiquement par e-dec;
+pour la taxation dans le régime de l’exportation et du transit
 NCTS:
 pour l’annulation des annonces de transit qui sont traitées
 automatiquement dans le NCTS;
@@ -225,7 +228,7 @@ des expéditeurs/destinataires agréés ou dans des entrepôts
 douaniers ouverts sur ordre du bureau de douane;
 pour la taxation durant les heures d’ouverture des bureaux
 de douane d’expositions;
-pour l’apposition, par l'administration des douanes,
+pour l’apposition, par l’administration des douanes,
 de scellés et de marques douanières, selon ch. 1.23
 (dont le nombre n’excède pas 20 pièces par envoi);
 dans le trafic par chemin de fer, pour autant que
@@ -247,9 +250,6 @@ Aucun émolument n’est perçu:
 pour les marchandises dans le trafic touristique et le courrier
 diplomatique ou consulaire;
 pour le trafic d’emprunt du territoire suisse ou étranger;
-pour le transit direct dans le trafic par chemin de fer et
-le trafic par eau;
-pour le transit international sous carnet ATA;
 
 30 fr. par taxation
 
@@ -259,6 +259,8 @@ Emoluments de l’Administration fédérale des douanes
 
 Chiffre
 
+2.23
+2.24
 2.25
 2.26
 2.27
@@ -276,8 +278,13 @@ Chiffre
 
 Emolument
 
+pour le transit direct dans le trafic par chemin de fer et
+le trafic par eau;
+pour le transit international sous carnet ATA;
 pour l’importation et l’exportation de journaux et de revues;
-pour l’attestation de passages de la frontière sur des documents d’admission temporaire valables pour des franchissements réitérés;
+pour l’attestation de passages de la frontière sur des
+documents d’admission temporaire valables pour des
+franchissements réitérés;
 dans le trafic par chemin de fer et le trafic par eau, pour
 autant que du personnel supplémentaire ne doive pas y être
 affecté:
@@ -286,7 +293,8 @@ pour les marchandises sujettes à prompte détérioration;
 dans le trafic aérien:
 pour les aéronefs militaires, les aéronefs au service
 de l’Office fédéral de l’aviation civile et les aéronefs
-de gouvernements étrangers, de l’ONU et de leurs organisations, en mission officielle;
+de gouvernements étrangers, de l’ONU et de leurs
+organisations, en mission officielle;
 dans le trafic aérien de ligne: pour les aéronefs et
 les bagages des passagers;
 dans le trafic aérien autre que de ligne: pour les aéronefs et
@@ -320,15 +328,9 @@ pour l’utilisation, par l’assujetti, d’un chariot élévateur
 Aucun émolument n’est perçu:
 pour les tarages sur ponts-bascules et sur balances à pesage
 par roues;
-pour les pesages/tarages sur ponts-bascules et sur balances à
-pesage par roues lors de pesages de contrôle ordonnés par la
-douane ou par la police, pour autant que le poids constaté ne
-soit pas contesté;
 
 3.1
 3.11
-
-3.22
 
 30 fr. par pesage
 2 fr. par 100 kg ou
@@ -353,6 +355,8 @@ Régime général
 
 Chiffre
 
+3.22
+
 3.23
 
 3.24
@@ -372,12 +376,15 @@ Chiffre
 
 4.25
 4.26
-4.27
 
 6
 
 Emolument
 
+pour les pesages/tarages sur ponts-bascules et sur balances à
+pesage par roues lors de pesages de contrôle ordonnés par la
+douane ou par la police, pour autant que le poids constaté ne
+soit pas contesté;
 pour les pesages sur des balances placées dans les halles ou
 sur les quais:
 – effectués par l’assujetti sous sa responsabilité (sans
@@ -385,7 +392,7 @@ surveillance de la douane);
 – dans le trafic avec les entreprises publiques de transport;
 – pour les pesages de contrôle, lorsque la différence de
 poids n’excède pas 3 % du poids annoncé;
-– dans le régime du transit national ou de l'admission
+– dans le régime du transit national ou de l’admission
 temporaire;
 – pour les marchandises dans le trafic touristique et le trafic
 de frontière;
@@ -406,13 +413,15 @@ pour le transbordement de marchandises de camion à
 camion, par 100 kg ou fraction de cette quantité
 Aucun émolument n’est perçu:
 pour les véhicules et combinaisons de véhicules dans la zone
-d’attente du bureau de douane, avant la déclaration sommaire;
+d’attente du bureau de douane, avant la déclaration
+sommaire;
 pour les véhicules et combinaisons de véhicules qui sont
 enlevés de l’emplacement officiel le jour qui suit celui
 de la présentation en douane;
-pour les marchandises ainsi que les véhicules et combinaisons de véhicules aussi longtemps qu’ils ne peuvent être
-enlevés en raison de la vérification ou pour d’autres motifs
-dépendant du bureau de douane;
+pour les marchandises ainsi que les véhicules et
+combinaisons de véhicules aussi longtemps qu’ils ne
+peuvent être enlevés en raison de la vérification ou pour
+d’autres motifs dépendant du bureau de douane;
 pour les marchandises déchargées sur un quai ou dans une
 halle douanière en vue de la taxation sur la base du poids
 net, d’un examen, d’un prélèvement d’échantillons ou pour
@@ -421,10 +430,6 @@ d’arrivée;
 pour les marchandises auxquelles l’assujetti à l’obligation de
 déclarer renonce;
 pour les marchandises du trafic touristique laissées en dépôt;
-pour les marchandises séquestrées, en tant qu’elles ne sont
-pas retenues dans le cadre de la collaboration de
-l’administration des douanes, en vertu de la législation
-applicable en matière de propriété intellectuelle.
 
 2 fr. min.
 7 fr.
@@ -438,6 +443,15 @@ applicable en matière de propriété intellectuelle.
 Emoluments de l’Administration fédérale des douanes
 
 Chiffre
+
+Emolument
+
+4.27
+
+pour les marchandises séquestrées, en tant qu’elles ne sont
+pas retenues dans le cadre de la collaboration de
+l’administration des douanes, en vertu de la législation
+applicable en matière de propriété intellectuelle.
 
 5
 5.1
@@ -469,10 +483,8 @@ pour la prolongation de délais
 6.1
 6.2
 
-5
 6
-
-Emolument
+7
 
 Un émolument réduit est perçu:
 pour les autorisations permettant d’utiliser un véhicule à
@@ -481,8 +493,8 @@ pour les autorisations permettant de franchir la frontière dans
 le terrain avec des chevaux (form. 13.01)
 pour la prolongation du délai de déclaration
 Aucun émolument n’est perçu:
-dans le régime de l’admission temporaire: pour les autorisations accordées par les bureaux de douane et les directions
-d’arrondissement;
+dans le régime de l’admission temporaire: pour les autorisations accordées par les bureaux de douane et les
+directions d’arrondissement;
 dans le trafic de perfectionnement actif ou passif: pour les
 autorisations accordées par les bureaux de douane;
 pour les autorisations de franchissement de la frontière dans
@@ -491,14 +503,15 @@ le terrain:
 – dans le trafic de pacage frontalier;
 – pour des franchissements isolés de la frontière;
 pour la prolongation de délais:
-– pour les marchandises du trafic touristique et les certificats de prise en note pour chevaux (form. 13.01);
+– pour les marchandises du trafic touristique et les
+certificats de prise en note pour chevaux (form. 13.01);
 – pour les envois destinés aux diplomates;
 – lorsque le délai de déclaration n’a pas pu être observé
 en raison d’une erreur d’une entreprise publique
 de transports;
 pour l’octroi de délais supplémentaires en vertu des art. 52
-et 53 de la loi fédérale du 20 décembre 1968 sur la procédure administrative5 et des art. 61 et 68 de la loi fédérale
-du 22 mars 1974 sur le droit pénal administratif 6.
+et 53 de la loi fédérale du 20 décembre 1968 sur la procédure administrative6 et des art. 61 et 68 de la loi fédérale
+du 22 mars 1974 sur le droit pénal administratif 7.
 Cautionnements
 Un émolument est perçu: pour l’acceptation
 de cautionnements
@@ -537,12 +550,20 @@ Chiffre
 7.1
 7.11
 7.12
+7.13
+
 7.2
 7.21
 7.22
 7.23
 
 7.24
+
+8
+8.1
+8.11
+
+8
 
 Emolument
 
@@ -561,6 +582,14 @@ d’un engagement d’emploi
 pour l’approbation d’une déclaration de garantie ou d’une
 déclaration particulière en vertu de la législation sur
 l’imposition des huiles minérales
+pour le traitement de demandes concernant l’octroi
+d’allégements fiscaux fondés sur la législation sur
+l’imposition des huiles minérales aux carburants issus de
+matières premières renouvelables:
+a. demandes pour carburants fondées sur l’art. 19b,
+al. 2, de l’ordonnance sur l’imposition des huiles
+minérales
+b. demandes pour autres carburants
 Aucun émolument n’est perçu:
 pour les marchandises bénéficiant d’un allégement douanier
 qui sont taxées sur la base de la désignation de l’emploi dans
@@ -569,51 +598,29 @@ pour les marchandises bénéficiant d’un allégement douanier
 et pour lesquelles la perception d’un émolument serait
 disproportionnée;
 pour l’approbation d’une déclaration de garantie pour l’huile
-de chauffage extra-légère destinée à la propulsion de groupes électrogènes stationnaires ou de moteurs dans les systèmes de couplage chaleur-force;
+de chauffage extra-légère destinée à la propulsion de
+groupes électrogènes stationnaires ou de moteurs dans les
+systèmes de couplage chaleur-force;
 pour l’approbation d’une déclaration de garantie ou d’une
 déclaration particulière pour le gaz naturel destiné à la
 propulsion de turbines à gaz ou de moteurs à gaz de groupes
 électrogènes stationnaires ou de moteurs à gaz dans les
 systèmes de couplage chaleur-force.
-
-8
-8.1
-8.11
-
 Remboursements
 Un émolument est perçu:
 pour les remboursements effectués en vertu de la législation
 sur l’imposition des huiles minérales
-
-8.12
-
-pour les remboursements effectués dans le trafic de perfectionnement actif selon la procédure spéciale pour la mise en
-œuvre de produits et de matières premières agricoles
-
-8.13
-
-pour les autres remboursements
-
-8
 
 15 ct. par 100 kg
 brut, min 7 fr. par
 envoi
 100 fr.
 
+300 fr.
+1000 fr.
+
 5 % du montant
 remboursable
-min. 30 fr.
-max. 500 fr.
-5 % du montant
-remboursable
-min. 30 fr.
-max. 1000 fr.
-5 % du montant à
-rembourser ou de
-celui dont le
-cautionnement sera
-déchargé
 min. 30 fr.
 max. 500 fr.
 
@@ -624,6 +631,16 @@ Emoluments de l’Administration fédérale des douanes
 Chiffre
 
 Emolument
+
+8.12
+
+pour les remboursements effectués dans le trafic de
+perfectionnement actif selon la procédure spéciale pour la
+mise en œuvre de produits et de matières premières agricoles
+
+8.13
+
+pour les autres remboursements
 
 8.2
 8.21
@@ -636,7 +653,8 @@ naturelle ou la pêche professionnelle
 8.22
 
 dans le trafic postal, lors de la réexportation de produits
-demeurés sous la garde de la Poste ou de l’entreprise concessionnaire, pour le remboursement des redevances
+demeurés sous la garde de la Poste ou de l’entreprise
+concessionnaire, pour le remboursement des redevances
 d’entrée débitées du compte – PCD (procédure centralisée
 de décompte) de la Poste ou de l’entreprise concessionnaire
 pour l’admission subséquente en franchise d’effets de
@@ -657,10 +675,18 @@ succession
 
 8.34
 8.35
-8.36
 
-7
-
+5 % du montant
+remboursable
+min. 30 fr.
+max. 1000 fr.
+5 % du montant à
+rembourser ou de
+celui dont le
+cautionnement sera
+déchargé
+min. 30 fr.
+max. 500 fr.
 3 % du montant
 remboursable
 min 25 fr.
@@ -675,7 +701,8 @@ min 25 fr.
 max. 150 fr.
 
 Aucun émolument n’est perçu:
-pour les remboursements de taxations dans le trafic touristique et le trafic de frontière
+pour les remboursements de taxations dans le trafic
+touristique et le trafic de frontière
 pour les remboursements ou décharges de cautionnements:
 – par suite d’apurement réglementaire de documents de
 transit national ou de documents d’admission temporaire;
@@ -686,7 +713,9 @@ pour invalides;
 lors de mises en compte:
 de redevances garanties dans le régime du transit national ou
 dans le régime de l’admission temporaire;
-dans le régime du transit national, lorsque la taxation définitive n’a pas lieu par mise en compte des redevances garanties mais par application du numéro ou groupe tarifaire
+dans le régime du transit national, lorsque la taxation
+définitive n’a pas lieu par mise en compte des redevances
+garanties mais par application du numéro ou groupe tarifaire
 entrant réellement en ligne de compte;
 de redevances garanties pour des marchandises taxées
 provisoirement dans les cas où la taxation provisoire est
@@ -695,12 +724,6 @@ de la TVA;
 lors de remboursements imputables à une erreur de
 l’administration des douanes;
 lors de remises de droits selon l’art. 86 LD;
-lors de remboursements de l’impôt sur les véhicules automobiles en vertu de l’art. 19, al. 2, de la loi fédérale du
-21 juin 1996 sur l’imposition des véhicules automobiles7
-(y compris les remboursements en cas de réduction subséquente de la contre-prestation) et de remboursements de
-l’impôt sur les véhicules automobiles perçu lors de la réimportation (marchandises indigènes en retour);
-
-RS 641.51
 
 9
 
@@ -709,6 +732,8 @@ RS 641.51
 Régime général
 
 Chiffre
+
+8.36
 
 8.37
 
@@ -720,14 +745,25 @@ Chiffre
 9.12
 9.13
 9.14
-9.15
+
+8
+9
+10
+
+10
 
 Emolument
 
+lors de remboursements de l’impôt sur les véhicules automobiles en vertu de l’art. 19, al. 2, de la loi fédérale du
+21 juin 1996 sur l’imposition des véhicules automobiles8
+(y compris les remboursements en cas de réduction
+subséquente de la contre-prestation) et de remboursements
+de l’impôt sur les véhicules automobiles perçu lors de la
+réimportation (marchandises indigènes en retour);
 lors de remboursements et remises de la TVA:
 – liés à une modification de la contre-prestation, au sens de
 l’art. 76, al. 2, de la loi du 2 septembre 1999 sur la TVA
-(LTVA)8;
+(LTVA)9;
 – liés à l’adaptation de l’impôt perçu sur des livraisons
 de remplacement;
 – effectués parce que l’administration des douanes
@@ -740,19 +776,21 @@ lors de remboursements de l’impôt sur les huiles minérales:
 entrepôt agréé ou aux marchandises réacheminées vers un
 entrepôt agréé, en vertu de l’art. 18, al. 1, let. a et b, de la
 loi du 21 juin 1996 sur l’imposition des huiles minérales
-(Limpmin)9 pour autant que la mise en compte ait lieu
+(Limpmin)10 pour autant que la mise en compte ait lieu
 avec la déclaration fiscale périodique;
 – liés à des remises de l’impôt, en vertu de l’art. 26
 Limpmin;
 – liés à la rectification subséquente d’une déclaration
 fiscale périodique;
-– liés à la transformation d’un entrepôt de réserves obligatoires en un entrepôt agréé;
+– liés à la transformation d’un entrepôt de réserves
+obligatoires en un entrepôt agréé;
 – liés à un rinçage effectué avec du carburant imposé.
 Attestations, authentifications, duplicata, photocopies et
 photographies
 Un émolument est perçu:
-pour l’établissement de certificats d’agrément (reconnaissance des scellements) concernant des véhicules et des
-conteneurs
+pour l’établissement de certificats d’agrément
+(reconnaissance des scellements) concernant des véhicules et
+des conteneurs
 pour l’établissement et l’authentification de form. 13.20 A,
 15.10 et 15.15 lors de la taxation
 pour l’établissement immédiat, lors de la sortie de Suisse,
@@ -760,22 +798,7 @@ de justificatifs de paiement pour la redevance sur le trafic
 des poids lourds liée aux prestations
 pour l’établissement d’autres attestations et authentifications
 
-9.16
-
-pour l’établissement de duplicata et de documents de remplacement de décisions de taxation, d’autorisations pour le
-trafic de perfectionnement et de form. 13.20 A, 15.10 et
-15.15; déclaration de taxation-export
-pour des photographies
-
-9.17
-
-pour des photocopies
-
-8
-9
-
-10
-
+RS 641.51
 RS 641.20
 RS 641.61
 
@@ -785,17 +808,28 @@ RS 641.61
 justificatif
 25 fr. par
 document
-30 fr. par document
-5 fr. par
-photographie
-50 ct. par
-photocopie
 
 631.035
 
 Emoluments de l’Administration fédérale des douanes
 
 Chiffre
+
+9.15
+
+Emolument
+
+9.16
+
+pour l’établissement de duplicata et de documents de
+remplacement de décisions de taxation, d’autorisations pour
+le trafic de perfectionnement et de form. 13.20 A, 15.10 et
+15.15; déclaration de taxation-export
+pour des photographies
+
+9.17
+
+pour des photocopies
 
 9.2
 9.21
@@ -840,18 +874,12 @@ transmission par e-dec.
 
 10.113
 10.114
-10.2
-10.21
 
-10
 11
-12
-
-Emolument
 
 Application d’accords internationaux:
 Convention du 20 mai 1987 relative à un régime
-de transit commun10
+de transit commun11
 Un émolument est perçu pour:
 l’authentification subséquente de documents T2L
 pour l’authentification de duplicata de:
@@ -865,11 +893,12 @@ pour la répartition de DDA dans le NCTS et les documents
 T2L
 pour la décharge subséquente de DDA dans le NCTS en cas
 d’inobservation de la procédure ou du délai
-Convention ATA du 6 décembre 196111; Convention
-du 26 juin 1990 relative à l’admission temporaire12
-Un émolument est perçu pour la régularisation des carnets
-ATA des redevances d’entrée
 
+30 fr. par document
+5 fr. par
+photographie
+50 ct. par
+photocopie
 7 fr.
 5 fr.
 
@@ -887,13 +916,7 @@ document
 émolument selon
 ch. 1
 
-5 % des redevances d’entrée
-min. 20 fr.
-max. 100 fr.
-
 RS 0.631.242.04
-RS 0.631.244.57
-RS 0.631.24
 
 11
 
@@ -903,6 +926,9 @@ Régime général
 
 Chiffre
 
+10.2
+10.21
+
 10.3
 10.31
 10.311
@@ -910,8 +936,12 @@ Chiffre
 
 Emolument
 
+Convention ATA du 6 décembre 196112; Convention
+du 26 juin 1990 relative à l’admission temporaire13
+Un émolument est perçu pour la régularisation des carnets
+ATA des redevances d’entrée
 Accords de libre-échange: ordonnance du 28 mai 1997
-sur l’établissement des preuves d’origine13
+sur l’établissement des preuves d’origine14
 Un émolument est perçu:
 pour l’examen préalable du certificat de circulation des
 marchandises (CCM)
@@ -932,7 +962,7 @@ pour la répartition de CCM
 
 pour l’établissement de duplicata de CCM
 Système généralisé de préférences (SGP): ordonnance
-du 17 avril 1996 relative aux règles d’origine14
+du 17 avril 1996 relative aux règles d’origine15
 Un émolument est perçu:
 pour l’établissement subséquent de CO
 pour la répartition de CO
@@ -953,16 +983,13 @@ certificat RPLP) lors de la sortie de Suisse
 de la RPLP et pour le remplacement ou l’établissement
 de cartes à puce supplémentaires
 – de rappels en cas de dépassement du délai de déclaration
-ou d'inobservation du délai de paiement
+ou d’inobservation du délai de paiement
 pour l’établissement:
 – de duplicata de documents en rapport avec la perception
 de la RPLF;
 – de rappels en cas d’inobservation du délai de paiement
 Pour d’autres activités en rapport avec la perception
 de la RPLP ou de la RPLF:
-– acceptation de cautionnements généraux en tant que
-sûreté d’un compte RPLP ou PCD
-– remboursements ordinaires
 
 11.1
 11.11
@@ -971,13 +998,21 @@ sûreté d’un compte RPLP ou PCD
 
 11.2
 
+12
 13
 14
+15
 
 12
 
+RS 0.631.244.57
+RS 0.631.24
 RS 632.411.3
 RS 946.39
+
+5 % des redevances d’entrée
+min. 20 fr.
+max. 100 fr.
 
 40 fr.
 émolument selon
@@ -1003,31 +1038,34 @@ document ou carte
 document
 20 fr. par rappel
 
-émolument selon
-ch. 6
-émolument selon
-ch. 8.13, compte
-tenu du ch. 8.34
-
 631.035
 
 Emoluments de l’Administration fédérale des douanes
 
 Chiffre
 
+Emolument
+
+– acceptation de cautionnements généraux en tant que
+sûreté d’un compte RPLP ou PCD
+– remboursements ordinaires
 11.3
 11.31
 
 11.32
 
-Emolument
+12
+
+12.1
+12.11
 
 Aucun émolument n’est perçu:
 RPLP:
 – pour l’annulation du justificatif du terminal de traitement
 lors de l’entrée;
 – pour l’octroi d’autorisations exceptionnelles pour le
-passage dans des offices de douane inoccupés ou sporadiquement occupés;
+passage dans des offices de douane inoccupés ou
+sporadiquement occupés;
 – pour l’attestation de franchissements de la frontière pour
 des véhicules avec carnet de route et TAG;
 – pour l’attestation d’une modification du poids RPLP dans
@@ -1043,11 +1081,117 @@ RPLF:
 (TCNA) ou pour les transports de bois brut;
 – pour les remboursements de la RPLF pour les courses
 à l’étranger.
+Intervention de l’administration des douanes en matière
+de propriété intellectuelle (lois sur le droit d’auteur,
+sur les topographies, sur la protection des marques,
+sur les designs et sur les brevets)
+Le requérant de l’intervention est tenu de s’acquitter
+d’un émolument:
+pour le traitement d’une demande d’intervention de
+l’administration des douanes
+
+12.12
+
+pour chaque renouvellement d’une demande d’intervention
+de l’administration des douanes
+
+12.13
+
+pour l’extension d’une demande d’intervention à des
+œuvres, topographies, marques, designs ou inventions
+additionnels
+pour chaque communication au requérant, y compris la
+rétention d’envois suspects
+pour la prolongation du délai de rétention d’envois suspects
+
+12.14
+12.15
+12.16
+12.17
+
+émolument selon
+ch. 6
+émolument selon
+ch. 8.13, compte
+tenu du ch. 8.34
+
+pour le traitement d’une demande de refus de remise
+d’échantillons
+pour le prélèvement d’échantillons et la remise ou l’envoi au
+requérant
+
+selon ch. 1.1,
+au min. 1500 fr.,
+au max. 3000 fr.
+selon ch. 1.1,
+au min. 500 fr.,
+au max. 1500 fr.
+selon ch. 1.1,
+au min. 750 fr.,
+au max. 3000 fr.
+selon ch. 1.1,
+au min. 50 fr.
+30 fr. par
+prolongation
+100 fr.
+selon ch. 1.1,
+au min. 100 fr.
 
 13
 
 631.035
 
+Régime général
+
+Chiffre
+
+Emolument
+
+12.18
+
+pour la prise d’images numériques et l’envoi au requérant
+
+12.19
+
+pour l’organisation d’inspections et la participation de
+personnel douanier à des inspections
+pour le traitement d’un refus du déclarant, du possesseur ou
+du titulaire de détruire la marchandise
+pour la destruction de marchandises ou la surveillance de la
+destruction, y compris le prélèvement d’échantillons à des
+fins de preuve
+pour l’acceptation d’un cautionnement (sûreté)
+
+12.20
+12.21
+12.22
+12.23
+12.3
+12.31
+12.4
+12.41
+12.42
+
 14
 
-Régime général
+pour le dépôt de marchandises retenues
+Un émolument est perçu auprès du déclarant,
+du possesseur ou du propriétaire pour:
+les échantillons conservés au-delà du délai d’un an
+Aucun émolument n’est perçu:
+pour les communications aux titulaires sans demande
+d’intervention
+pour l’acceptation d’une déclaration de responsabilité
+
+selon ch. 1.1,
+au min. 50 fr.
+selon ch. 1.1,
+au min. 100 fr.
+100 fr.
+selon ch. 1.1,
+au min. 50 fr.
+30 fr. par
+cautionnement
+selon ch. 4.1
+
+selon ch. 4.1
