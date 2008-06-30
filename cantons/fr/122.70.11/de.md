@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23081/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/23082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2532,10 +2532,13 @@ Kostenentwicklung angepasst.
 
 6. Dienstwohnung
 Art. 133
-1 Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu
+Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu
 benützende Dienstwohnung wird vom Hochbauamt aufgrund der
 Marktpreise und mit Rücksicht auf allfällige dienstliche Vor- und
 Nachteile festgesetzt.
+
+1
+
 50
 
 Staatspersonal – R
@@ -2997,7 +3000,7 @@ Gefahrene km für Dienstfahrten
 seit Kalenderjahrbeginn
 
 Rp. pro km
-(Stand am 1.1.2000)
+(Stand am 1.7.2008)
 
 von
 
@@ -3007,7 +3010,7 @@ bis
 
 2 000
 
-65
+70
 
 von
 
@@ -3017,7 +3020,7 @@ bis
 
 4 000
 
-62
+66
 
 von
 
@@ -3027,7 +3030,7 @@ bis
 
 6 000
 
-58
+62
 
 von
 
@@ -3037,7 +3040,7 @@ bis
 
 8 000
 
-55
+59
 
 von
 
@@ -3047,7 +3050,7 @@ bis
 
 10 000
 
-53
+57
 
 von
 
@@ -3057,7 +3060,7 @@ bis
 
 12 000
 
-51
+55
 
 von
 
@@ -3067,7 +3070,7 @@ bis
 
 14 000
 
-49
+53
 
 von
 
@@ -3077,7 +3080,7 @@ bis
 
 16 000
 
-47
+52
 
 von
 
@@ -3087,7 +3090,7 @@ bis
 
 18 000
 
-46
+50
 
 von
 
@@ -3097,25 +3100,18 @@ bis
 
 20 000
 
-45
+49
 
 ab
 
 20 001
 
-Bei Ausrichtung der
-Pauschalentschädigung nach Artikel
-126 Abs. 2
+48
 
-44
+Bei Ausrichtung der Pauschalentschädigung
+nach Artikel 126 Abs. 2
 
-25
-
-60
-
-122.70.11
-
-Staatspersonal – R
+30
 
 ANHANG III
 Verschiedene Entschädigungen
@@ -3124,11 +3120,18 @@ dienstfreien Tagen (Art. 48)
 – Für jede in der Nacht
 geleistete Stunde
 – Für jede am Tag geleistete
-Stunde
 
 5.80 Fr.
 
 Index November 2007
+
+60
+
+122.70.11
+
+Staatspersonal – R
+
+Stunde
 
 3 Fr.
 
@@ -3163,11 +3166,6 @@ Index November 2007
 
 Index November 2007
 
-1350 Fr.
-
-Stand am 1.1.2000
-
-Umzugsentschädigung (Art. 118)
 – Für verheiratete oder in
 eingetragener Partnerschaft
 lebende Mitarbeiterinnen und
@@ -3179,11 +3177,9 @@ Unterhalt sie aufgrund einer
 gesetzlichen Pflicht
 aufkommen
 
-61
+1350 Fr.
 
-122.70.11
-
-Staatspersonal – R
+Stand am 1.1.2000
 
 – Für alle übrigen
 Mitarbeiterinnen und
@@ -3192,6 +3188,8 @@ Mitarbeiter
 338 Fr.
 
 Stand am 1.1.2000
+
+Umzugsentschädigung (Art. 118)
 
 Verpflegungsentschädigung (Art. 129)
 – Für das Frühstück
@@ -3202,6 +3200,12 @@ Verpflegungsentschädigung (Art. 129)
 
 Stand am 1.1.2000
 Stand am 1.1.2000
+
+61
+
+122.70.11
+
+Staatspersonal – R
 
 Entschädigungen für die Verpflegung am Arbeitsort
 1. Entschädigung für ein Mittagessen bei Tagesarbeit mit mobilem
@@ -3244,17 +3248,18 @@ Wildhüter-Fischereiaufseher (Art. 137)
 
 Index November 2007
 
+Reglement vom 10. Juli 1985 für das Staatspersonal (StPR)
+Bestimmungen, die bis zum Inkrafttreten der Verordnungen über die
+Weiterbildung und über die Einführung eines Systems zur Förderung von
+Erfindungen und Vorschlägen des Personals weitergelten (Art. 156 Abs. 1
+StPR)
+
 62
 
 Staatspersonal – R
 
 122.70.11
 
-Reglement vom 10. Juli 1985 für das Staatspersonal (StPR)
-Bestimmungen, die bis zum Inkrafttreten der Verordnungen über die
-Weiterbildung und über die Einführung eines Systems zur Förderung von
-Erfindungen und Vorschlägen des Personals weitergelten (Art. 156 Abs. 1
-StPR)
 [IX. KAPITEL
 Verschiedene Bestimmungen]
 6. Berufliche Fortbildung (Art. 48 StPG)
@@ -3282,13 +3287,6 @@ für Personal und Organisation.
 Art. 138 c) Obligatorische Teilnahme
 Die obligatorischen Kurse und Seminare von kurzer Dauer sind für die
 Mitarbeiter kostenlos.
-
-63
-
-Staatspersonal – R
-
-122.70.11
-
 Art. 139 d) Erlaubte Teilnahme
 1 Wird einem Mitarbeiter die Teilnahme an einem Kurs oder Seminar von
 kurzer Dauer erlaubt, so gewährt ihm die zuständige Behörde einen
@@ -3296,6 +3294,13 @@ bezahlten Urlaub und kann die Kosten ganz oder teilweise übernehmen.
 2 Der Beitrag des Staates richtet sich nach dem Nutzen des Kurses oder
 Seminars für die Ausführung der gegenwärtigen oder zukünftigen
 dienstlichen Aufgaben des Mitarbeiters.
+
+63
+
+Staatspersonal – R
+
+122.70.11
+
 Art. 140
 
 Längerfristige Ausbildung
@@ -3311,7 +3316,7 @@ Art. 141 b) Zuständigkeit
 Für Entscheide über eine längerfristige Ausbildung ist der Staatsrat
 zuständig.
 Art. 142 c) Rückerstattung
-Der Mitarbeiter hat die ihm gemäss Artikel 140 zugesprochenen
+1 Der Mitarbeiter hat die ihm gemäss Artikel 140 zugesprochenen
 Leistungen ganz oder teilweise zurückzuerstatten, falls er:
 a) die Ausbildung aus einem ihm zuzuschreibenden Grund nicht beendet;
 b) die Examen wegen grobfahrlässigen Fehlern nicht besteht;
@@ -3320,14 +3325,6 @@ verlässt.
 2 In Härtefällen sowie bei überwiegendem Interesse des Staates an der
 beruflichen Ausbildung kann dieser auf eine Rückerstattung dieser
 Leistung verzichten.
-1
-
-64
-
-Staatspersonal – R
-
-122.70.11
-
 7. Erfindungen und Verbesserungsvorschläge
 Art. 143 Erfindungen
 1 Für Erfindungen von Mitarbeitern ist Artikel 332 des Obligationenrechts
@@ -3336,16 +3333,18 @@ sinngemäss anwendbar.
 Obligationenrechts für den Staat von erheblicher wirtschaftlicher
 Bedeutung, so gewährt der Staatsrat dem Erfinder darüber hinaus eine
 angemessene Vergütung.
-Art. 144
 
-Anregungen
+64
 
+Staatspersonal – R
+
+122.70.11
+
+Art. 144 Anregungen
 1 Macht ein Mitarbeiter eine Anregung, die geeignet ist, die Methoden oder
-
 Arbeitsmittel einer Dienststelle dauernd und vorteilhaft zu verändern, so
 kann ihm eine angemessene Belohnung gewährt werden.
 2 Der Staatsrat entscheidet über deren Gewährung und den Betrag.
-
 Art. 145 Stellungnahme und Antrag
 Die in den Artikel 143 und 144 vorgesehenen Entscheide werden nach
 Stellungnahme durch die ständige beratende Kommission für
