@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SZ"
 number: "100.000"
-title: "Verfassung des eidgenössischen Standes Schwyz"
+title: "Verfassung des eidgenössischen Standes Schwyz --> 100.100"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/84928/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17212"
 format: "pdf"
 ---
@@ -455,22 +455,22 @@ fünf Mitglieder anwesend sein.
 
 c) Kantonale Gerichte 30
 § 60 31
+1
 Das Kantonsgericht ist oberste kantonale Behörde der Zivil- und Strafrechtspflege. Es übt die Aufsicht über gerichtliche Behörden und weitere Justizaufgaben nach Gesetz aus.
 2
 Die Bezirke Schwyz, March und Höfe wählen auf die Dauer von vier Jahren je
 zwei und die übrigen Bezirke je einen Kantonsrichter. Der Kantonsrat wählt die
 weiteren Kantonsrichter.
-1
 
 § 61 32
 Das Verwaltungsgericht ist oberste kantonale Behörde der Verwaltungsrechtspflege. Es übt die Aufsicht über gerichtliche Behörden und weitere Justizaufgaben nach Gesetz aus.
+§ 62 33
+Das Strafgericht ist kantonale Behörde der erstinstanzlichen Strafrechtspflege.
 SRSZ 1.2.2009
 
 11
 
 100.000
-§ 62 33
-Das Strafgericht ist kantonale Behörde der erstinstanzlichen Strafrechtspflege.
 § 63 34
 Das Gesetz kann weitere gerichtliche Behörden vorsehen. Es bestimmt deren
 Wahl und Aufgaben.
@@ -489,8 +489,10 @@ oder eine gemeinsame Anstalt betreiben.
 Das Gesetz regelt die Voraussetzungen und die Aufsicht über die Zweckverbände.
 1
 
-§ 72
-Wahlen und Abstimmungen werden an der Bezirksgemeinde und an der Gemeindeversammlung mit offenem Handmehr vorgenommen.
+§ 72 37
+1
+Wahlen und Abstimmungen werden an der Bezirksgemeinde und an der Gemeindeversammlung mit offenem Handmehr vorgenommen. Die Bezirksgemeinde oder Gemeindeversammlung kann geheime Wahl oder Abstimmung
+beschliessen.
 2
 Den Bezirken und Gemeinden steht es frei, für die Wahlen das Urnensystem
 einzuführen.
@@ -499,14 +501,14 @@ Für die Sachgeschäfte der Bezirksgemeinde oder der Gemeindeversammlung,
 ausgenommen Voranschlag und Rechnung sowie Erteilung des Ehrenbürgerrechts durch die Gemeindeversammlung, kann das Urnensystem allgemein oder
 für besondere Fälle eingeführt werden.
 4
-Das Gesetz regelt das Verfahren für die Urnenabstimmungen.
-1
+Das Gesetz regelt das Verfahren für die geheimen Wahlen und Abstimmungen
+sowie für die Urnenabstimmungen.
 
 § 73
+1
 Jeder Stimmberechtigte ist befugt, beim Bezirksrat oder Gemeinderat ein
 schriftliches lnitiativbegehren einzureichen, weIches sich auf einen Gegenstand
 bezieht, der in die Zuständigkeit der Bezirksgemeinde oder der Gemeindeversammlung fällt.
-1
 
 12
 
@@ -519,8 +521,8 @@ Im Übrigen regelt das Gesetz die Voraussetzungen des lnitiativrechts.
 2
 
 § 74
-Die stimmberechtigten Einwohner eines Bezirkes bilden die Bezirksgemeinde,
-die stimmberechtigten Einwohner einer Gemeinde die Gemeindeversammlung.
+1
+Die stimmberechtigten Einwohner eines Bezirkes bilden die Bezirksgemeinde, die stimmberechtigten Einwohner einer Gemeinde die Gemeindeversammlung.
 2
 Bezirksgemeinden und Gemeindeversammlungen werden ordentlicherweise
 jährlich bis spätestens am ersten Sonntag im Mai einberufen. Aus wichtigen
@@ -528,7 +530,6 @@ Gründen kann der Regierungsrat Ausnahmen gestatten.
 3
 Ausserordentliche Bezirksgemeinden und Gemeindeversammlungen werden in
 den durch das Gesetz vorgeschriebenen Fällen einberufen.
-1
 
 § 75
 Bezirke und Gemeinden mit mehr als fünfzehnhundert Stimmberechtigten
@@ -543,7 +544,7 @@ Die Bezirks- oder Gemeindeordnung regelt die Bestellung, die Befugnisse und
 das Verfahren des Bezirks- oder Gemeindeparlaments.
 4
 Für die Wahlen in das Bezirksparlament bildet jede Gemeinde des Bezirkes
-einen Wahlkreis und hat Anspruch auf mindestens einen Sitz; im übrigen gelten
+einen Wahlkreis und hat Anspruch auf mindestens einen Sitz; im Übrigen gelten
 § 26 Abs. 1 und 4 dieser Verfassung sinngemäss.
 1
 
@@ -552,24 +553,24 @@ Die übrigen Behörden und die Beamten der Bezirke und Gemeinden werden
 nach dem Mehrheitssystem gewählt.
 § 77
 Die Bezirks- und Gemeinderäte werden alle zwei Jahre je zur Hälfte erneuert.
-Die Amtsdauer des Bezirksammanns, des Bezirksstatthalters, des Bezirkssäckelmeisters, des Gemeindepräsidenten, des Gemeindevizepräsidenten und des
-Gemeindesäckelmeisters beträgt zwei Jahre.
+Die Amtsdauer des Bezirksammanns, des Bezirksstatthalters, des Bezirkssäckelmeisters, des Gemeindepräsidenten, des Gemeindevizepräsidenten und
+des Gemeindesäckelmeisters beträgt zwei Jahre.
 3
 Die Amtsdauer aller übrigen Behördemitglieder und Beamten beträgt 4 Jahre,
 sofern das Gesetz keine andere Regelung trifft.
 1
 2
 
-§ 78
-Die Mitglieder der Behörden und die Beamten der Bezirke und Gemeinden sind
-wieder wählbar, ausgenommen der Bezirksammann und der Bezirksstatthalter,
-die nur für eine weitere Amtsdauer wieder wählbar sind.
 SRSZ 1.2.2009
 
 13
 
 100.000
-§ 79 37
+§ 78
+Die Mitglieder der Behörden und die Beamten der Bezirke und Gemeinden sind
+wieder wählbar, ausgenommen der Bezirksammann und der Bezirksstatthalter,
+die nur für eine weitere Amtsdauer wieder wählbar sind.
+§ 79 38
 Die Bezirks- und Gemeindebehörden sind beschlussfähig, wenn die Mehrheit der
 Mitglieder anwesend sind.
 § 80
@@ -587,7 +588,7 @@ Bezirke, weIche mehrere Gemeinden umfassen, können zudem Aufgaben
 § 82
 In den Bezirken Gersau, Küssnacht und Einsiedeln erfüllen die Bezirksorgane
 gleichzeitig die der politischen oder Einheitsgemeinde obliegenden Aufgaben.
-§ 83 38
+§ 83 39
 Der Bezirksgemeinde obliegen:
 a) Erlass von Rechtssätzen im Bereich der dem Bezirk zukommenden Aufgaben, soweit nicht nach kantonalem Recht ein anderes Organ zuständig ist;
 b) Wahl des Bezirksammanns, des Bezirksstatthalters, des Bezirkssäckelmeisters und der übrigen Mitglieder des Bezirksrates;
@@ -601,21 +602,22 @@ h) Beschlussfassung über weitere durch das Gesetz vorgesehene Verwaltungsgesch�
 1
 Der Bezirksrat besteht aus dem Bezirksammann, dem Bezirksstatthalter, dem
 Bezirkssäckelmeister und weiteren 4 bis 12 Mitgliedern.
-2
-Er ist vollziehendes und verwaltendes Organ des Bezirkes.
-3
-Ihm stehen alle Befugnisse zu, die nicht durch kantonales Recht einem anderen Bezirksorgan zugewiesen sind.
 
 14
 
 100.000
-§ 85 39
+Er ist vollziehendes und verwaltendes Organ des Bezirkes.
+Ihm stehen alle Befugnisse zu, die nicht durch kantonales Recht einem anderen Bezirksorgan zugewiesen sind.
+2
+3
+
+§ 85 40
 Das Bezirksgericht besteht aus dem Präsidenten und 6 weiteren Mitgliedern
 sowie 7 Ersatzmännern.
 
 C. Gemeinden
-§ 86 40
-§ 87 41
+§ 86 41
+§ 87 42
 Die Gemeinde erfüllt die sich aus ihrer Autonomie ergebenden örtlichen Obliegenheiten sowie die Aufgaben, die ihr durch Rechtssatz übertragen sind.
 § 88
 Der Gemeindeversammlung obliegen:
@@ -630,7 +632,6 @@ e) Genehmigung der Gemeinderechnung;
 f) Festsetzung des jährlichen Voranschlages und der Gemeindesteuern;
 g) Beschlussfassung über weitere durch das Gesetz vorgesehene Verwaltungsgeschäfte.
 § 89
-1
 Der Gemeinderat besteht aus dem Präsidenten, dem Säckelmeister und aus
 drei bis zehn weiteren Mitgliedern.
 2
@@ -638,17 +639,18 @@ Er ist vollziehendes und verwaltendes Organ der Gemeinde.
 3
 Ihm stehen alle Befugnisse zu, die nicht durch kantonales Recht einem andern
 Gemeindeorgan zugewiesen sind.
+1
 
-§ 90
-Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 SRSZ 1.2.2009
 
 15
 
 100.000
-IV. Titel 42
-Staat und Kirchen 43
-§ 91 44
+§ 90
+Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
+IV. Titel 43
+Staat und Kirchen 44
+§ 91 45
 Die römisch-katholische und die evangelisch-reformierte Kirche werden als
 Kantonalkirchen anerkannt. Sie sind öffentlichrechtliche Körperschaften mit
 eigener Rechtspersönlichkeit.
@@ -656,7 +658,7 @@ eigener Rechtspersönlichkeit.
 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 1
 
-§ 92 45
+§ 92 46
 1
 Die Kantonalkirchen organisieren sich im Rahmen von Verfassung und Gesetz
 nach demokratischen Grundsätzen selbständig.
@@ -665,7 +667,7 @@ Sie geben sich ein Organisationsstatut, dessen Erlass und Änderung der Genehmig
 3
 Die Kantonalkirchen unterstehen der Oberaufsicht des Kantons.
 
-§ 93 46
+§ 93 47
 1
 Kantonseinwohner gehören der Kantonalkirche ihrer Konfession an, wenn sie
 die im Organisationsstatut genannten Erfordernisse erfüllen.
@@ -675,7 +677,7 @@ Kirchgemeinde erfolgen.
 3
 Das Stimm- und Wahlrecht wird durch das Organisationsstatut geregelt.
 
-§ 94 47
+§ 94 48
 1
 Die Kantonalkirchen gliedern sich für den ganzen Kanton nach den Bestimmungen des Organisationsstatuts in Kirchgemeinden.
 2
@@ -686,26 +688,26 @@ Die Kirchgemeinden wählen nach demokratischen Grundsätzen ihre Organe;
 ausserdem obliegen mindestens der Erlass von Rechtssätzen, die Genehmigung
 der Jahresrechnung, die Festsetzung des jährlichen Voranschlags und der Kirchgemeindesteuern den Stimmberechtigten.
 
-§ 95 48
+§ 95 49
 Für die Erfüllung kirchlicher Aufgaben, die im Organisationsstatut aufgezählt
 sind, können die Kirchgemeinden Steuern erheben.
 2
 Die Steuerpflicht richtet sich nach der staatlichen Steuergesetzgebung und veranlagung.
-3
-Den Kantonalkirchen steht das Recht zu, von ihren Kirchgemeinden gleichmässige Beiträge zu beziehen.
 1
 
 16
 
 100.000
+Den Kantonalkirchen steht das Recht zu, von ihren Kirchgemeinden gleichmässige Beiträge zu beziehen.
+4
 Die Kantonalkirchen sind für einen Finanzausgleich unter den Kirchgemeinden
 besorgt.
 5
 Die Kantonalkirchen und die Kirchgemeinden verwalten ihr Vermögen und ihre
 Einkünfte nach den staatlichen Grundsätzen einer geordneten Haushaltführung.
-4
+3
 
-§ 96 49
+§ 96 50
 Die Kantonalkirchen sind für einen genügenden Rechtsschutz der Konfessionsangehörigen und der Kirchgemeinden besorgt.
 2
 Letztinstanzliche Entscheide der kantonalkirchlichen Behörden sind nach
@@ -713,9 +715,10 @@ Massgabe des kantonalen Rechts an das Verwaltungsgericht weiterziehbar.
 Diesem steht die Rechtskontrolle zu.
 1
 
-§§ 97-101 50
-§ 101a 51
-V. Titel 52
+§§ 97-101 51
+§ 101a 52
+
+V. Titel 53
 Revision der Verfassung
 § 102
 Die Verfassung wird einer Totalrevision unterstellt:
@@ -732,16 +735,17 @@ Wird die Totalrevision durch die Volksinitiative verlangt und beschlossen, so is
 dieselbe einem Verfassungsrat zu übertragen. Derselbe wird nach dem gleichen
 Wahlverfahren und in gleicher Weise wie der Kantonsrat in den Gemeinden
 gewählt.
-§ 105
-Jede Partialrevision und die Totalrevision nach § 102 lit. b geschieht durch den
-Kantonsrat selbst.
 SRSZ 1.2.2009
 
 17
 
 100.000
+§ 105
+Jede Partialrevision und die Totalrevision nach § 102 lit. b geschieht durch den
+Kantonsrat selbst.
 § 106
 Die Total- oder Partialrevision der Verfassung muss in einer spätern Versammlung der Behörde einer zweiten Beratung unterstellt werden, bevor sie zur Abstimmung an das Volk gebracht werden kann.
+
 Übergangsbestimmungen
 §1
 Mit Annahme der vorstehend enthaltenen Abänderungen an der bestehenden
@@ -762,27 +766,26 @@ Diese Partialrevision der Verfassung ist dem Volke zur Annahme oder Verwerfung
 vorzulegen.
 §5
 Der Regierungsrat ist mit der Vollziehung und Veröffentlichung beauftragt.
+18
+
+100.000
 Übergangsbestimmungen zur Änderung vom 25. März 1992.
-1
 Die Ausarbeitung des Organisationsstatuts erfolgt durch einen aus Vertretern
 der Kirch- und Einheitsgemeinden zusammengesetzten Rat. Die Mitglieder
 werden von den der jeweiligen Konfession angehörigen Stimmberechtigten gewählt. Der Regierungsrat legt das Wahlverfahren sowie die Geschäftsordnung
 fest.
-
-18
-
-100.000
+2
 Das Organisationsstatut gilt als angenommen, wenn ihm die Mehrheit der an
 der Abstimmung teilnehmenden Stimmberechtigten der jeweiligen Konfession
-zustimmt. 53
+zustimmt. 54
 3
 Kommt innert fünf Jahren nach der Annahme dieser Verfassungsvorlage die
 Gründung der Kantonalkirchen nicht zustande, erlässt der Kantonsrat auf Antrag
-des Regierungsrates das erforderliche Organisationsstatut. 54
+des Regierungsrates das erforderliche Organisationsstatut. 55
 4
 Mit dem Inkrafttreten des Organisationsstatuts der römisch-katholischen Kantonalkirche gelten die noch vorhandenen Einheitsgemeinden als aufgelöst. Der
 Regierungsrat erlässt die erforderlichen Übergangsbestimmungen.
-2
+1
 
 1
 
@@ -809,9 +812,17 @@ am 11. Dezember 1972 gewährleistet.
 vom 24. September 1972 mit 9264 Ja gegen 3620 Nein (AbI 1972 1007). Von der Bundesversammlung am 11. Dezember 1972 gewährleistet.
 10. Kantonsratsbeschluss vom 25. März 1992 (GS 18-297), angenommen in der Volksabstimmung vom 27. September 1992 mit 21 618 Ja gegen 11 652 Nein (AbI 1992 1221). Von der
 Bundesversammlung am 14. Dezember 1993 gewährleistet.
-11. Kantonsratsbeschluss vom 22. März 2006 (GS 21-63), angenommen in der Volksabstimmung vom 21. Mai 2006 mit 20 868 Ja gegen 7268 Nein (Abl 2006 883). Am 4. Juni 2007
-vom Ständerat und am 18. Juni 2007 vom Nationalrat gewährleistet. In Kraft getreten am
-1. April 2008 (Abl 2008 659).
+2
+
+SRSZ 1.2.2009
+
+19
+
+100.000
+11. Kantonsratsbeschluss vom 22. März 2006 (GS 21-63), angenommen in der Volksabstimmung vom 21. Mai 2006 mit 20 868 Ja gegen 7268 Nein (Abl 2006 883). Von der Bundesversammlung am 18. Juni 2007 gewährleistet. In Kraft getreten am 1. April 2008 (Abl 2008 659).
+12. Kantonsratsbeschluss vom 13. Dezember 2006 (GS 21-119), angenommen in der Volksabstimmung vom 17. Juni 2007 mit 19 308 Ja gegen 11 514 Nein (Abl 2007 1083). Von der
+Bundesversammlung am 6. März 2008 gewährleistet. In Kraft getreten am 1. Juli 2008 (Abl
+2008 802).
 5
 Kantonsratsbeschluss vom 11. August 1898.
 6
@@ -821,16 +832,9 @@ Fassung vom 25. März 1992.
 8
 Abs. 1 in der Fassung vom 23. April 1971; Abs. 2 und 3 in der Fassung vom 29. Oktober
 1969.
-2
-
-SRSZ 1.2.2009
-
-19
-
-100.000
 9
-
 Aufgehoben am 20. Februar 1970.
+10
 Fassung vom 18. Mai 1972.
 11
 Abs. 3 in der Fassung vom 12. März 1908.
@@ -886,48 +890,50 @@ Aufgehoben am 18. Mai 1972.
 36
 §§ 70-94 in der Fassung vom 29. Oktober 1969.
 37
-Fassung vom 18. Mai 1972.
+Abs. 1 und 4 in der Fassung vom 13. Dezember 2006.
 38
-Bst. d in der Fassung vom 22. März 2006.
-39
 Fassung vom 18. Mai 1972.
+39
+Bst. d in der Fassung vom 22. März 2006.
 40
-Aufgehoben am 25. März 1992.
+Fassung vom 18. Mai 1972.
 41
-Fassung vom 25. März 1992.
+Aufgehoben am 25. März 1992.
 42
-Neu eingefügt am 25. März 1992.
+Fassung vom 25. März 1992.
 43
 Neu eingefügt am 25. März 1992.
 44
-Fassung vom 25. März 1992.
+Neu eingefügt am 25. März 1992.
 45
 Fassung vom 25. März 1992.
+20
+
+100.000
+
 46
+
 Fassung vom 25. März 1992.
-47
 Fassung vom 25. März 1992.
 48
 Fassung vom 25. März 1992.
 49
 Fassung vom 25. März 1992.
 50
-Aufgehoben am 29. Oktober 1969.
-51
-Aufgehoben am 18. Mai 1972.
-52
 Fassung vom 25. März 1992.
+51
+Aufgehoben am 29. Oktober 1969.
+52
+Aufgehoben am 18. Mai 1972.
 53
-Von den evangelisch-reformierten Stimmberechtigten an der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein angenommen; für die Evangelisch-reformierte Kantonalkirche auf den 1. Januar 1998 in Kraft gesetzt (AbI 1997 1862 und 1870).
-10
-
-20
-
-100.000
+Fassung vom 25. März 1992.
 54
+Von den evangelisch-reformierten Stimmberechtigten an der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein angenommen; für die Evangelisch-reformierte Kantonalkirche auf den 1. Januar 1998 in Kraft gesetzt (AbI 1997 1862 und 1870).
+55
 Für die Römisch-katholische Kantonalkirche vom Kantonsrat am 8. April 1998 erlassen (AbI
 1998 508) mit sofortiger Inkraftsetzung der §§ 4, 38, 39, 41 Abs. 3, 5, 6 und 7 und 42 Abs. 2
 sowie der Anhänge I bis IV; im Übrigen auf den 1. Januar 1999 in Kraft gesetzt.
+47
 
 SRSZ 1.2.2009
 
