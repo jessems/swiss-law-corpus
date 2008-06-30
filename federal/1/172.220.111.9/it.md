@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20060101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale impiegato per la promozione
 della pace, il rafforzamento dei diritti dell’uomo
 e l’aiuto umanitario
 (OPers-PRA)
-del 2 dicembre 2005 (Stato 20 dicembre 2005)
+del 2 dicembre 2005 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale
@@ -62,32 +62,28 @@ RS 510.10
 4
 RS 974.0
 5
-RS 974.1
+[RU 1998 868, 2000 1915 alle. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del
+24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
 6
 RS 193.9
 
 1
 
 172.220.111.9
-Art. 2
+Art. 27
 
 Personale federale
 
 Diritto applicabile
 
-1 Oltre alle presenti disposizioni si applicano per analogia gli articoli 3, 9, 25, 27, 29,
+1 Oltre alle presenti disposizioni si applicano per analogia gli articoli 3, 9, 25, 27,
 
-30, 31, 36, 44, 51, 56–63, 77, 91–103, 110, 112 e 113 dell’ordinanza del 3 luglio
-20017 sul personale federale (OPers) e le relative disposizioni d’esecuzione.
-2 Si
+29–31, 36, 44, 51, 56–63, 77, 88a, 88b, 91–103, 110, 112 e 113 dell’ordinanza del
+3 luglio 20018 sul personale della Confederazione (OPers).
+2 Se il rapporto di lavoro del personale messo a disposizione è disciplinato da un’or-
 
-applicano parimenti le disposizioni dell’ordinanza del 18 dicembre 20028
-sull’assicurazione degli impiegati dell’Amministrazione federale nella Cassa pensioni della Confederazione PUBLICA (OAIP).
-
-3 Se le condizioni di lavoro del personale messo a disposizione vengono disciplinate
-
-da un’organizzazione internazionale o da terzi, il servizio competente precisa nel
-contratto di lavoro il diritto applicabile.
+ganizzazione internazionale o da terzi, il servizio competente precisa nel contratto di
+lavoro il diritto applicabile.
 Art. 3
 
 Impieghi
@@ -136,12 +132,15 @@ cipa al trattamento delle questioni relative alla situazione internazionale e al
 internazionale.
 
 7
+
 8
 
 2
 
+Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
 RS 172.220.111.3
-RS 172.222.020
 
 Promozione della pace, rafforzamento dei diritti dell’uomo
 e aiuto umanitario
@@ -319,7 +318,7 @@ Art. 11
 Visita medica
 
 La persona in via d’assunzione deve compilare un questionario medico. Deve sottoporsi alle visite mediche e ai trattamenti profilattici e terapeutici ritenuti necessari
-dal servizio medico dell’Amministrazione federale o dal servizio competente per
+dal servizio medico dell’Amministrazione federale11 o dal servizio competente per
 l’impiego.
 
 Capitolo 3: Inizio del rapporto di lavoro
@@ -346,6 +345,10 @@ bambini nel luogo d’impiego. La possibilità di operare un ricongiungimento fa
 2 Se necessario all’adempimento di compiti di sovranità nazionale, il servizio com-
 
 petente può riservare l’assunzione alle persone di nazionalità svizzera.
+
+11
+
+MedicalService (AeD)
 
 5
 
@@ -401,11 +404,11 @@ un anno d’impiego oppure se la persona assume una funzione attribuita a una cl
 di stipendio superiore.
 2 Gli
 
-aumenti di stipendio non possono superare l’evoluzione prevista dall’articolo 39 capoverso 2 OPers11 per il livello di valutazione A. Quando la persona
+aumenti di stipendio non possono superare l’evoluzione prevista dall’articolo 39 capoverso 2 OPers12 per il livello di valutazione A. Quando la persona
 assume una funzione attribuita a una classe di stipendio superiore, il servizio competente può derogare a questa regola se lo stipendio non corrisponde al valore effettivo
 della funzione.
 
-11
+12
 
 6
 
@@ -468,9 +471,9 @@ Art. 20
 Indennità versate da terzi
 
 Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi
-devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers12.
+devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers13.
 
-12
+13
 
 RS 172.220.111.3
 
@@ -483,30 +486,22 @@ Personale federale
 Sezione 3: Prestazioni sociali
 Art. 21
 
-Cassa pensione
+Cassa pensione14
 
-1 Per la durata del rapporto di lavoro il personale è assicurato presso la Cassa pen-
+1 Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pen-
 
-sioni della Confederazione PUBLICA ai sensi dell’ordinanza del 25 aprile 200113
-concernente l’assicurazione nel piano di base della Cassa pensioni della Confederazione (OCPC 1) e dell’ordinanza del 25 aprile 200114 concernente l’assicurazione
-nel piano complementare della Cassa pensioni della Confederazione (OCPC 2).
-2 Se il salario annuo determinante durante l’impiego di una persona di cui all’arti-
+sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200715 per gli impiegati e gli aventi diritto alle
+rendite della cassa di previdenza della Confederazione.
+2 Se il salario annuo determinante di un dipendente della Confederazione subisce
 
-colo 12 capoverso 2 è superiore a quello percepito prima dell’impiego presso l’altro
-servizio della Confederazione, la differenza è assicurata nel piano complementare
-OCPC 2 indipendentemente dalla durata dell’impiego.
-3 Se il salario annuo determinante durante l’impiego di una persona di cui all’arti-
-
-colo 12 capoverso 2 è inferiore a quello percepito prima dell’impiego presso l’altro
-servizio della Confederazione, l’adeguamento del rapporto di previdenza avviene
-conformemente all’articolo 13 capoverso 3 OCPC 1 o all’articolo 12 capoverso 1
-OCPC 2 indipendentemente dalla durata dell’impiego.
-4 Se l’impiego dura al massimo tre mesi e la persona assunta è assicurata presso un
+una modifica a causa di un impiego, il guadagno assicurato è nuovamente stabilito
+indipendentemente dalla durata dell’impiego.
+3 Se l’impiego dura al massimo tre mesi e la persona assunta è assicurata presso un
 
 altro istituto di previdenza, il servizio competente versa i contributi del datore di
 lavoro all’altro istituto di previdenza, sempre che il relativo regolamento lo consenta, ma al massimo fino all’importo che altrimenti dovrebbe versare a PUBLICA per
 il membro interessato.
-5 Le
+4 Le
 
 indennità versate da terzi ai sensi dell’articolo 20 non sono assicurate da
 PUBLICA.
@@ -516,7 +511,7 @@ Assicurazione
 
 1 Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale
 
-del 19 giugno 199215 sull’assicurazione militare.
+del 19 giugno 199216 sull’assicurazione militare.
 2 Il DFAE coordina, d’intesa con il DFF, la conclusione di eventuali assicurazioni
 
 complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non
@@ -529,23 +524,7 @@ Orario di lavoro
 
 L’orario di lavoro e il piano di servizio dipendono dalle esigenze dell’impiego. Il
 piano di servizio viene stabilito per la regione d’impiego dal servizio competente.
-
-13
-14
-15
-
-8
-
-RS 172.222.034.1
-RS 172.222.034.2
-RS 833.1
-
-Promozione della pace, rafforzamento dei diritti dell’uomo
-e aiuto umanitario
-
 Art. 24
-
-172.220.111.9
 
 Vacanze
 
@@ -553,6 +532,25 @@ Vacanze
 
 sentono, il servizio competente può concedere eccezionalmente una settimana di
 vacanza supplementare a partire dal compimento del 50° anno di età.
+
+14
+
+15
+16
+
+8
+
+Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
+Non ancora pubblicato.
+RS 833.1
+
+Promozione della pace, rafforzamento dei diritti dell’uomo
+e aiuto umanitario
+
+172.220.111.9
+
 2 Con questo diritto sono compensati i giorni festivi nel luogo d’impiego. I giorni
 
 festivi ufficiali svizzeri che cadono in un giorno lavorativo possono essere compensati mediante tempo libero, sempre che le esigenze di servizio lo consentano.
@@ -603,11 +601,6 @@ a.
 
 due giorni lavorativi per fare e disfare i bagagli, sia all’inizio che al termine
 dell’impiego;
-9
-
-172.220.111.9
-
-Personale federale
 
 b.
 
@@ -616,6 +609,12 @@ due giorni lavorativi per il proprio matrimonio, compreso il matrimonio civile;
 c.
 
 due giorni lavorativi per la nascita di un figlio proprio (padre);
+
+9
+
+172.220.111.9
+
+Personale federale
 
 d.
 
@@ -674,19 +673,7 @@ Spese di viaggio
 1 Il servizio competente assume i costi del viaggio diretto andata e ritorno, calcolati
 
 in conformità degli articoli 45, 46 e 47 capoverso 1 dell’ordinanza del DFF del
-6 dicembre 200116 concernente l’ordinanza sul personale federale (O-OPers).
-
-16
-
-10
-
-RS 172.220.111.31
-
-Promozione della pace, rafforzamento dei diritti dell’uomo
-e aiuto umanitario
-
-172.220.111.9
-
+6 dicembre 200117 concernente l’ordinanza sul personale federale (O-OPers).
 2 Se i costi effettivi di un viaggio autorizzato con il proprio veicolo superano, per-
 
 nottamenti e pasti compresi, i costi del volo diretto, il servizio competente versa al
@@ -695,7 +682,18 @@ capoverso 1.
 3 Il servizio competente non assume costi di viaggio quando è data la possibilità di
 
 viaggiare gratuitamente.
+17
+
+10
+
+RS 172.220.111.31
+
+Promozione della pace, rafforzamento dei diritti dell’uomo
+e aiuto umanitario
+
 Art. 30
+
+172.220.111.9
 
 Spese per il trasporto degli effetti personali
 
@@ -736,13 +734,7 @@ Costi dei viaggi di servizio ordinati
 
 Per i costi dei viaggi di servizio ordinati si applicano gli articoli 29 e 30 capoversi 1
 e 2.
-
-11
-
-172.220.111.9
 Art. 33
-
-Personale federale
 
 Costi di formazione dei figli
 
@@ -750,11 +742,23 @@ Costi di formazione dei figli
 
 massimo di 24 000 franchi all’anno per figlio se il contratto di lavoro prevede
 espressamente il ricongiungimento familiare sul luogo d’impiego ed è versato un
-assegno di custodia conformemente all’articolo 51 OPers17.
+assegno di custodia conformemente all’articolo 51 OPers18.
 2 Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del
 
-20 settembre 200218 concernente l’ordinanza sul personale federale (O-OPersDFAE).
+20 settembre 200219 concernente l’ordinanza sul personale federale (O-OPersDFAE).
+
+18
+19
+
+RS 172.220.111.3
+RS 172.220.111.343.3
+
+11
+
+172.220.111.9
 Art. 34
+
+Personale federale
 
 Costi accessori
 
@@ -787,28 +791,14 @@ costi di cui agli articoli 28–35, il servizio competente va informato senza in
 Queste indennità vengono compensate con le prestazioni previste dalla presente
 ordinanza.
 
-17
-18
-
-12
-
-RS 172.220.111.3
-RS 172.220.111.343.3
-
-Promozione della pace, rafforzamento dei diritti dell’uomo
-e aiuto umanitario
-
-172.220.111.9
-
 Capitolo 5: Obblighi del personale
 Art. 37
 
 Responsabilità
 
 La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo
-195819 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
-legge militare del 3 febbraio 1995 e dal codice penale militare20.
-
+195820 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
+legge militare del 3 febbraio 1995 e dal codice penale militare21.
 Art. 38
 
 Segreto d’ufficio
@@ -818,6 +808,19 @@ Segreto d’ufficio
 partecipato a un impiego a divulgare esperienze di servizio. Gli interessi della Confederazione e di altri Paesi o organizzazioni coinvolti nell’impiego devono essere
 salvaguardati all’atto del rilascio dell’autorizzazione nonché dal resoconto da parte
 del personale.
+20
+21
+
+12
+
+RS 170.32
+RS 321.0
+
+Promozione della pace, rafforzamento dei diritti dell’uomo
+e aiuto umanitario
+
+172.220.111.9
+
 2 Il contratto di lavoro deve rendere attente le persone assunte sulle conseguenze
 
 penali e disciplinari che la violazione del segreto d’ufficio comporta.
@@ -847,40 +850,43 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 aprile 199621 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+L’ordinanza del 24 aprile 199622 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
 
-19
-20
-21
-
-RS 170.32
-RS 321.0
-[RU 1996 1343, 1999 2449, 2001 121]
-
-13
-
-172.220.111.9
 Art. 42
-
-Personale federale
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 3 luglio 200122 sul personale federale (OPers)
+1. Ordinanza del 3 luglio 200123 sul personale federale (OPers)
 Art. 1 cpv. 2 lett. f
-...
-2. Ordinanza del 18 dicembre 200223 sull’assicurazione degli impiegati
+…
+2. Ordinanza del 18 dicembre 200224 sull’assicurazione degli impiegati
 dell’Amministrazione federale nella Cassa pensione della Confederazione
 PUBLICA (OAIP)
 Art. 1 cpv. 2 lett. d
-...
+…
+
+22
+23
+24
+
+[RU 1996 1343, 1999 2449, 2001 121]
+RS 172.220.111.3. La modifica qui appresso è stata inserita nell’O menzionata.
+[RU 2003 241, 2005 3 9 4595 all. n. 5 5607 art. 42 n. 2, 2007 7017 art. 5. RU 2007 2871
+all. n. I 2].
+
+13
+
+172.220.111.9
+
+Personale federale
+
 Allegato 1 lett. a
-...
+…
 Allegato 2 lett. e, k, l, m e n
 ...
 Allegato 3 lett. i
-...
+…
 Art. 43
 
 Disposizioni transitorie
@@ -905,13 +911,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-22
-23
-
 14
-
-RS 172.220.111.3. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 172.222.020. Le modificazioni qui appresso sono state inserite nell’O menzionata.
 
 Promozione della pace, rafforzamento dei diritti dell’uomo
 e aiuto umanitario
@@ -1044,7 +1044,7 @@ Ne fanno parte ad esempio autisti, allrounder, magazzinieri, corrieri.
 Fascia di funzione 2
 Classi di stipendio di riferimento 10–14
 Impiegati che hanno assolto una formazione professionale e con formazione specifica, che sono chiamati a svolgere, in un contesto internazionale e in modo indipendente, lavori professionali più o meno difficili oppure che dirigono un gruppo di piccole o medie dimensioni.
-Ne fanno parte ad esempio artigiani, impiegati di commercio, personale infermieristico ND I, personale di vigilanza e di sicurezza,
+Ne fanno parte ad esempio artigiani, impiegati di commercio, personale infermieristico ND I, personale di vigilanza e di sicurezza.
 Fascia di funzione 3
 Classi di stipendio di riferimento 15–17
 Impiegati con formazione ed esperienza necessarie e con formazione specifica, che
