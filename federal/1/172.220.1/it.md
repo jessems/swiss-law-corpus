@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Legge del 24 marzo 2000 sul personale federale (LPers)"
 short: "LPers"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sul personale federale
 172.220.1
 
 (LPers)
-del 24 marzo 2000 (Stato 1° maggio 2007)
+del 24 marzo 2000 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1,
@@ -1082,9 +1082,9 @@ nome del Consiglio federale.
 27
 28
 
-Introdotta dall'all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per
-l'art. 32e cpv. 3 (RS 172.221.1). L'entrata in vigore delle altre disposizioni sarà fissata
-ulteriormente.
+Introdotta dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per
+l’art. 32e cpv. 3 (RS 172.221.1) e dal 1° lug. 2008 per le altre disposizioni
+(RU 2008 577).
 RS 172.222.1
 RS 172.222.1
 
@@ -1356,7 +1356,7 @@ finanziamento dell’adeguamento straordinario al rincaro.
 4 Non hanno diritto all’adeguamento straordinario al rincaro gli aventi diritto alle
 
 rendite che sono rimasti affiliati su base volontaria (art. 6 cpv. 3 degli Statuti della
-CPC del 24 ago. 199437 e art. 10 dell'O del 25 apr. 200138 concernente l'assicurazione nel piano di base della Cassa pensioni della Confederazione, OCPC 1) oppure che
+CPC del 24 ago. 199437 e art. 10 dell’O del 25 apr. 200138 concernente l’assicurazione nel piano di base della Cassa pensioni della Confederazione, OCPC 1) oppure che
 hanno mantenuto su base volontaria il guadagno assicurato soppresso dopo una
 diminuzione dello stipendio a causa di una riduzione del grado di occupazione
 oppure a causa di una modifica delle condizioni di servizio (art. 25 cpv. 2 e 3 degli
@@ -1555,17 +1555,18 @@ Art. 40
 
 Modifica del diritto vigente
 
-1. La legge federale del 20 dicembre 196845 sulla procedura amministrativa è modificata come segue:
+1. La legge federale del 20 dicembre 196845 sulla procedura amministrativa è
+modificata come segue:
 Ingresso
-...
+…
 Art. 71c cpv. 4
-...
+…
 2. La legge federale del 6 ottobre 198946 concernente la retribuzione e la previdenza
 professionale dei magistrati è modificata come segue:
 Ingresso
-...
+…
 Art. 1 cpv. 1 e 4
-1 ...
+1…
 4 Abrogato
 
 44
@@ -1574,7 +1575,7 @@ Art. 1 cpv. 1 e 4
 46
 
 RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
-cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale - RS 172.220.111.2).
+cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale – RS 172.220.111.2).
 RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 172.121. Le modifiche qui appresso sono inserite nella L menzionata.
 
@@ -1587,15 +1588,15 @@ Personale federale
 3. La legge federale del 16 dicembre 194347 sull’organizzazione giudiziaria è
 modificata come segue:
 Ingresso
-...
+…
 Art. 100 cpv. 1 lett. e
-...
+…
 Art. 104 lett. c n. 2
 Abrogato
 4. La legge federale del 4 ottobre 197448 a sostegno di provvedimenti per
 migliorare le finanze federali è modificata come segue:
 Ingresso
-...
+…
 Art. 2 e 2a
 Abrogati
 Art. 41
@@ -1621,14 +1622,14 @@ dal regolamento degli impiegati del 10 novembre 195949;
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art.
-36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
-art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1,
-1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2,
-1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1
-3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894
-art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1,
-2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
+art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
+1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all.
+n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all.
+n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all.
+n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4
+894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all.
+n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del
 17 giu. 2005 sul Tribunale federale (RS 173.110).
 RS 611.010. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -1705,8 +1706,8 @@ regolamentari non vanno comunque superati.
 RS 781.611/.637
 RS 172.221.10. L’ordinamento dei funzionari è abrogato. Solo gli art. 6, cpv. 3, 14a e 36,
 cpv. 2 dell’ordinamento permangono in vigore (art. 2 e 3 dell’O del 3 lug. 2001 concernente l’entrata in vigore della LPers per l’Amministrazione federale – RS 172.220.111.2).
-Introdotto dall'all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il
-cpv. 1 (RS 172.221.1). L'entrata in vigore dei rimanenti cpv. sarà fissata ulteriormente.
+Introdotto dall’all. alla L del 20 dic. 2006 su PUBLICA, in vigore dal 1° mag. 2007 per il
+cpv. 1 (RS 172.221.1), dal 1° lug. 2008 per i rimanenti cpv. (RU 2008 577).
 RS 172.222.1
 
 25
@@ -1733,6 +1734,6 @@ federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del Parl
 
 26
 
-Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RS 172.220.112).
-Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RS 172.220.111.2)
+Art. 1 cpv. 1 dell’O del 20 dic. 2000 (RU 2001 917).
+Art. 1 cpv. 1 dell’O del 3 lug. 2001 (RU 2001 2197)
 Art. 1 cpv. 1 dell’O del 21 nov. 2001 (RS 172.220.116)
