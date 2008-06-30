@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/32925/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/32926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
 format: "pdf"
 ---
@@ -94,9 +94,9 @@ Lebensmittel- und Giftkontrolle (Lebensmittelinspektorat) ein.
 
 Art. 8
 Bewilligung
-1 Die
+1
 
-Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
+Die Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
 2
 Sie wird in der Regel auf unbestimmte Zeit erteilt.
 2
@@ -190,24 +190,20 @@ IX B/22/1
 Art. 16
 Verbot der Abgabe von alkoholischen Getränken
 1 Es dürfen keine alkoholischen Getränke abgegeben werden:
-
 a. an betrunkene, psychischkranke, alkohol- oder drogenabhängige Personen;
 b. an Jugendliche unter 16 Jahren.
-2
-An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
-D. Besondere Bestimmungen
-Art. 17
-Gästekontrolle
-1 Wer gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen
-Ankunft einen Meldeschein ausfüllen zu lassen.
-2 Die Meldescheine sind der Polizei und den beauftragten Organen vierzehntäglich zur Erhebung der Beherbergungs- und Kurtaxen zur Verfügung
-zu stellen. Die Doppel sind fünf Jahre aufzubewahren.
+2 An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
 
+D. Besondere Bestimmungen
+Art. 17 *
+Gästekontrolle
+Wer gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen
+Ankunft gemäss den einschlägigen Vorschriften einen Meldeschein ausfüllen zu lassen und denselben der Kantonspolizei und den weiteren
+berechtigten Behörden zur Verfügung zu stellen.
 Art. 18
 Spiel und Wette
 1 Glücksspielunternehmungen richten sich nach den Bestimmungen der eidgenössischen Lotteriegesetzgebung.
-2
-Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für
+2 Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für
 die Eröffnung und den Betrieb von Spielsalons und ähnlichen Lokalen
 besondere Bestimmungen1), insbesondere zum Schutze der Jugend und zur
 Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
@@ -222,13 +218,11 @@ III. Kleinhandel mit gebrannten Wassern
 Art. 19
 Bewilligungspflicht
 Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des Bundesrechts bewilligungspflichtig.
-1)
 
-GS IX B/22/7
-
+1) GS IX B/22/7
 2) GS IX B/22/8
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 5
 
@@ -321,7 +315,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 3. Mai 1964
 
 GS III G/1
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 7
 
@@ -333,9 +327,13 @@ Art. 28
 Inkrafttreten
 Der Regierungsrat setzt das Inkrafttreten fest.
 Datum des Inkrafttretens: 1. Januar 19991)
-Änderung des Gesetzes:
+Änderungen des Gesetzes:
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 5, 18 Abs. 3 und 4, 23, 25 Abs. 1 in Kraft ab LG 2006
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 479)
+Art. 17 in Kraft ab 1. Juli 2008 (EG zum BG über die Ausländerinnen
+und Ausländer und zum Asylgesetz)
 
 1) B des RR vom 11. Mai 1998
 
