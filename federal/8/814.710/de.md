@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV)"
 short: "NISV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.710
 
 (NISV)
-vom 23. Dezember 1999 (Stand am 1. Januar 2008)
+vom 23. Dezember 1999 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 38 Absatz 3 und
@@ -410,10 +410,16 @@ Koordination zuständige Behörde.
 
 2 Die koordinierende Behörde geht nach den Koordinationsgrundsätzen des Raum-
 
-planungsgesetzes vom 22. Juni 1979 vor.
+planungsgesetzes vom 22. Juni 1979 vor
+Art. 19a5
+
+Geoinformation
+
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20086 als Fachstelle des Bundes bezeichnet ist.
 
 2. Abschnitt: Übergangsbestimmung und Inkrafttreten
-Art. 205
+Art. 207
 Art. 21
 
 Inkrafttreten
@@ -421,7 +427,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Februar 2000 in Kraft.
 
 5
+6
+7
 
+Eingefügt durch Anhang 2 Ziff. 12 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
+SR 510.620
 Aufgehoben durch Ziff. IV 34 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
@@ -431,7 +442,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 16
+Anhang 18
 (Art. 4, 6, 8 Abs. 1, 9, 11, 12 und 16)
 
 Vorsorgliche Emissionsbegrenzungen
@@ -485,7 +496,7 @@ Massgebender Betriebszustand
 
 Leitungsstränge, wobei jeder Leitungsstrang betrieben wird:
 
-6
+8
 
 8
 
@@ -671,7 +682,7 @@ Elektrische Hausinstallationen
 Geltungsbereich
 
 Die Bestimmungen dieser Ziffer gelten für Hausinstallationen nach Artikel 14 des
-Elektrizitätsgesetzes vom 24. Juni 19027 unter Ausschluss von fest angeschlossenen
+Elektrizitätsgesetzes vom 24. Juni 19029 unter Ausschluss von fest angeschlossenen
 sowie gesteckten ortsfesten Erzeugnissen.
 
 42
@@ -680,7 +691,7 @@ Neue Anlagen
 
 Neue Hausinstallationen sind nach dem anerkannten Stand der Technik auszuführen.
 Insbesondere müssen folgende Massnahmen ergriffen werden:
-7
+9
 
 SR 734.0
 
@@ -717,7 +728,7 @@ Begriffe
 
 1 Als Anlage gelten die Fahrleitungsanlage nach Artikel 3 der Verordnung vom
 
-5. Dezember 19948 über elektrische Anlagen von Bahnen sowie die Traktionsstromrückleiter.
+5. Dezember 199410 über elektrische Anlagen von Bahnen sowie die Traktionsstromrückleiter.
 2 Als Änderung gilt der Ausbau auf mehr Spuren.
 
 53
@@ -742,7 +753,7 @@ Neue Anlagen
 licher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
-8
+10
 
 12
 
@@ -1037,7 +1048,7 @@ BG,f (µT)
 
 40 000
 
-–9
+–11
 
 1–8 Hz
 
@@ -1169,7 +1180,7 @@ f
 
 Dabei bedeutet f die Frequenz in der in der ersten Tabellenspalte angegebenen Einheit.
 
-9
+11
 
 Massgebend ist der höchste Effektivwert (Art. 14 Abs. 5).
 
@@ -1502,8 +1513,8 @@ Pulsdauer
 ∑
 1Hz
 
-10
-11
+12
+13
 
 BG , f
 
@@ -1513,7 +1524,7 @@ BG , f
 
 +
 
-–10
+–12
 
 Ef
 
@@ -1542,7 +1553,7 @@ Mittelungsdauer
 
 I B, f
 
-–11
+–13
 
 I B ,G , f
 
