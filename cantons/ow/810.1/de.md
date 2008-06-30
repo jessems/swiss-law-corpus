@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/69057/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/69058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "pdf"
 ---
@@ -428,21 +428,27 @@ Versicherungsschutz untergebracht sind, einen Beitrag, der den Unterschied
 zwischen den Taxen für Ausserkantonale im Kantonsspital Stans und der
 Taxe für Kantonseinwohner im Kantonsspital Sarnen ausgleicht.
 C. Pflege- und Betagtenheime
-Art. 21
+Art. 2155
 
-Baubeiträge des Kantons
+Förderung der Betagtenbetreuung durch den Kanton
 
 1
 
 Der Kanton leistet an die Kosten für den Neubau oder für wesentliche
-Erweiterungen von Betagtenheimen Beiträge je Betagtenbett. Die
+Erweiterungen von Betagtenheimen einen Beitrag je Betagtenbett. Die
 Beitragshöhe wird vom Kantonsrat festgelegt.
 2
 
-Dieser Beitrag wird ausgerichtet, sofern die bauliche Massnahme einem
-ausgewiesenen Bedarf zur genügenden Versorgung mit Betagtenbetten für
-Kantonseinwohner entspricht.
-Art. 2255
+Der Beitrag nach Absatz 1 wird ausgerichtet, sofern die bauliche
+Massnahme einem ausgewiesenen Bedarf zur genügenden Versorgung mit
+Betagtenbetten für Kantonseinwohner entspricht. Beiträge nach Absatz 1
+werden längstens bis 31. Dezember 2012 ausgerichtet.
+3
+
+Der Kanton fördert die Betagtenbetreuung durch Beiträge. Der Kantonsrat
+regelt die Einzelheiten, insbesondere die Voraussetzungen und die
+Beitragshöhe, durch Verordnung.
+Art. 2256
 
 Pflegebedingte Mehraufwendungen der Betagtenheime
 
@@ -450,8 +456,8 @@ Die Einwohnergemeinden beteiligen sich an den durch die erhobenen Taxen
 nicht gedeckten pflegebedingten Mehraufwendungen für leicht-, mittelschwer- und schwerpflegebedürftige Kantonseinwohner in anerkannten
 Betagtenheimen im Kanton. Die bereitzustellende notwendige Anzahl von
 Pflegeplätzen im Kanton bedarf der Genehmigung des Kantonsrates.
-D. Organisationen der Hilfe und Pflege zu Hause56
-Art. 22a57
+D. Organisationen der Hilfe und Pflege zu Hause57
+Art. 22a58
 
 Beiträge des Kantons
 
@@ -461,30 +467,29 @@ Der Kanton gewährt leistungsorientierte Beiträge an Organisationen der
 Hilfe und Pflege zu Hause, mit welchen die Einwohnergemeinden
 gemeinsam eine Leistungsvereinbarung abgeschlossen haben. Beiträge
 werden namentlich geleistet für:
-a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung58;
+a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung59;
 b. die hauswirtschaftlichen Dienstleistungen.
 2
 
 Der Kanton gewährt der kantonalen Spitexträgerorganisation einen
 Pauschalbeitrag an die leistungsunabhängigen Grundleistungen.
 3
+
 Der Kanton gewährt Beiträge an Organisationen, die Mahlzeitendienste
 anbieten, wenn die Dienstleistungen im Rahmen einer Leistungsvereinbarung mit den Einwohnergemeinden erbracht werden.
 4
-
 Der Regierungsrat legt die Höhe der Beiträge nach Anhören der
 Einwohnergemeinden in Ausführungsbestimmungen fest und regelt die
 Abrechnungsmodalitäten.
-Art. 22b59
+
+Gesundheitsgesetz
+Art. 22b60
+
+810.1
 
 Beiträge der Einwohnergemeinden
 
 Die Einwohnergemeinden übernehmen im Rahmen von Leistungsvereinbarungen die Kosten der Hilfe und Pflege zu Hause, soweit sie nicht durch
-
-Gesundheitsgesetz
-
-810.1
-
 Erträge der Organisation, gesetzliche Verpflichtung Dritter und die Beiträge
 des Kantons gedeckt sind.
 
@@ -604,7 +609,7 @@ Tarife
 
 Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für
 Leistungen in der Gesundheitspflege erlassen. Vorbehalten bleiben die
-Bestimmungen der Bundesgesetze über die Kranken- und Unfallversicherung.60
+Bestimmungen der Bundesgesetze über die Kranken- und Unfallversicherung.61
 
 B. Besondere Bestimmungen für Ärzte, Zahnärzte, Tierärzte,
 Apotheker und Chiropraktoren
@@ -710,7 +715,7 @@ Chiropraktoren
 Die Bewilligung zur Berufsausübung wird Chiropraktoren erteilt, welche die
 interkantonale Prüfung bestanden haben oder über einen andern
 anerkannten Fähigkeitsausweis verfügen, der gemäss bundesrechtlicher
-Bestimmungen61 berechtigt, für die Krankenversicherung tätig zu sein.
+Bestimmungen62 berechtigt, für die Krankenversicherung tätig zu sein.
 2
 Der Chiropraktor ist im Rahmen seiner Ausbildung und Berufsausübungsbewilligung zur diagnostischen Untersuchung und chiropraktischen
 Behandlung von Patienten befugt.
@@ -796,7 +801,7 @@ Gesundheitsgesetz
 810.1
 
 VII. Rechte und Pflichten der Patienten
-Art. 4462
+Art. 4463
 
 Patientenrechte
 
@@ -908,8 +913,8 @@ Departement erhoben werden.
 
 Gegen Verfügungen und Entscheide des Departementes und der
 Aufsichtskommission kann innert 20 Tagen schriftlich und begründet
-Beschwerde beim Regierungsrat erhoben werden.63
-Art. 5264
+Beschwerde beim Regierungsrat erhoben werden.64
+Art. 5265
 
 Art. 53
 
@@ -919,7 +924,7 @@ Strafbares Verhalten, Mitteilungspflicht
 
 Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
 gegen Vollzugsbestimmungen verstösst, wird gemäss dem Gesetz über das
-kantonale Strafrecht65 mit Busse bestraft.66
+kantonale Strafrecht66 mit Busse bestraft.67
 2
 Die Strafbestimmungen interkantonaler Vereinbarungen sind anwendbar,
 wenn der Kanton der Vereinbarung durch die Genehmigung des
@@ -942,11 +947,11 @@ Vorschriften, so können sie durch das zuständige Departement entschädigungslo
 Das zuständige Departement ist befugt, die erforderlichen Kontrollen
 durchzuführen.
 
-Art. 54a67
+Art. 54a68
 
 Änderung bisherigen Rechts
 
-Das Gesetz über Schule und Bildung (Schulgesetz) vom 28. Mai 197868 wird
+Das Gesetz über Schule und Bildung (Schulgesetz) vom 28. Mai 197869 wird
 wie folgt geändert:
 a. Art. 57
 Aufgehoben.
@@ -958,15 +963,15 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkraftreten dieses Gesetzes werden die ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere:
-a. das Gesetz betreffend das öffentliche Gesundheitswesen (Medizinalgesetz) vom 15. Mai 195569;
+a. das Gesetz betreffend das öffentliche Gesundheitswesen (Medizinalgesetz) vom 15. Mai 195570;
 
 Gesundheitsgesetz
 
 810.1
 
 b. das Gesetz über das Kantonsspital, die Kranken- und Pflegeheime
-(Spitalgesetz) vom 5. März 197270,
-c. die Verordnung über den Schulgesundheitsdienst und die Schulzahnpflege (Schulgesundheitsverordnung) vom 25. Mai 198871.72
+(Spitalgesetz) vom 5. März 197271,
+c. die Verordnung über den Schulgesundheitsdienst und die Schulzahnpflege (Schulgesundheitsverordnung) vom 25. Mai 198872.73
 Art. 56
 
 Übergangsbestimmungen
@@ -990,9 +995,9 @@ geforderten Voraussetzungen nicht erfüllt sind.
 4
 
 Baubeiträge an Betagtenheime nach Art. 21 dieses Gesetzes können
-ausgerichtet werden für Bauten, die keine Beiträge aufgrund des Bundesgesetzes über die Alters- und Hinterlassenenversicherung73 erhalten haben
+ausgerichtet werden für Bauten, die keine Beiträge aufgrund des Bundesgesetzes über die Alters- und Hinterlassenenversicherung74 erhalten haben
 und nach dem 1. Januar 1990 begonnen wurden.
-Art. 56a74
+Art. 56a75
 
 Vorbehalt der Aufgabenteilung
 
@@ -1006,11 +1011,9 @@ Art. 57
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.75
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.76
 
 1
-
-2
 
 LB XXI, 248; geändert durch Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit
 1. Juli 1997 (LB XXIV, 320), Nachtrag vom 27. Mai 1999, in Kraft seit 1. Januar 2000
@@ -1031,14 +1034,15 @@ seit 1. Januar 2005 (ABl 2004, 1286), das Allgemeine Gebührengesetz vom 21. Apr
 Kraft seit 15. November 2005 (ABl 2005, 1226), Nachtrag vom 27. Januar 2006, in
 Kraft rückwirkend seit 1. Januar 2006 (ABl 2006, 138), das Einführungsgesetz zur
 Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
-AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), und
-das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der
+AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), das
+Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1114)
-SR 832.10
+1. Januar 2008 (ABl 2007, 1114), und Nachtrag vom 27. Juni 2008, in Kraft seit 1. Juli
+2008 (ABl 2008, 1104)
 
 Gesundheitsgesetz
 
+2
 3
 4
 5
@@ -1103,10 +1107,10 @@ Gesundheitsgesetz
 63
 64
 65
-66
 
 810.1
 
+SR 832.10
 Eingefügt durch Nachtrag vom 26. Januar 2001
 GDB 101
 Fassung gemäss Nachtrag vom 29. Juni 2001
@@ -1171,6 +1175,7 @@ Fassung gemäss Nachtrag vom 22. September 2005
 Fassung gemäss Nachtrag vom 26. Januar 2001
 Aufgehoben durch Nachtrag vom 18. Dezember 2003
 Aufgehoben durch Nachtrag vom 25. Juni 2004
+Fassung gemäss Nachtrag vom 27. Juni 2008
 Fassung gemäss Art. 8 Bst. e des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. III. 5.c.)
@@ -1182,11 +1187,10 @@ SR 832.10
 Fassung gemäss Nachtrag vom 27. Januar 2006
 Geändert durch Nachtrag vom 26. Januar 2001
 Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.3.)
-GDB 310.1
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 13.)
 
 Gesundheitsgesetz
 
+66
 67
 68
 69
@@ -1196,7 +1200,10 @@ Gesundheitsgesetz
 73
 74
 75
+76
 
+GDB 310.1
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 13.)
 Eingefügt durch Nachtrag vom 29. Juni 2001
 LB XVI, 121, XX, 96, XXII, 126, XXIV, 76 und 320, XXV, 410
 LB IX, 302, XII, 334, und XIV, 32
