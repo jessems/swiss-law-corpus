@@ -1,316 +1,207 @@
 ---
 jurisdiction: "GR"
 number: "170.420"
-title: "Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden"
+title: "Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49812/rm"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/49817/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9410"
 format: "pdf"
 ---
 
-170.420 Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun
-sa basond sin ils art. 2, 68 e 69 da l'ordinaziun dal persunal (OP) 1
-relaschada da la regenza ils 23 da december 1991
-Art.
+170.420
+
+Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun
+sa basond sin l'art. 69 da la lescha dal persunal 1)
+relaschada da la regenza ils 27 da matg 2008
+Art. 1
+Questa ordinaziun regla las relaziuns d'uffizi da dretg public da las colla- Champ
+vuraturas e dals collavuraturs en uffizi accessoric tenor l'artitgel 3 alinea 4 d'applicaziun,
+natira giuridica
+da la lescha dal persunal 2).
+Art. 2
+L'agiunta 3) da questa ordinaziun cun la survista da las categorias da colla- Agiunta
+vuraturas e da collavuraturs en uffizi accessoric è ina part integrala da
+questa ordinaziun.
+Art. 3
+L'instanza ch'è cumpetenta per novas elecziuns e per reelecziuns è per re- Instanza
+gla determinada en la lescha u en l'agiunta. Nua che quai manca, è il de- electorala
+partament l'instanza electorala.
+Art. 4
+1
+Las cumissiuns permanentas vegnan elegidas per ina perioda d'uffizi da Durada da las
+4 onns. En cas spezials pon er vegnir elegidas autras categorias da colla- relaziuns d'uffizi
+vuraturas e da collavuraturs en uffizi accessoric per ina perioda d'uffizi.
+2
+Novas elecziuns entaifer la perioda d'uffizi valan per il rest da quella.
+3
+Las ulteriuras collavuraturas ed ils ulteriurs collavuraturs en uffizi accessoric, che adempleschan ina incumbensa administrativa extendida per ina
+durada pli lunga, vegnan elegids per in temp illimità. Sche l'incumbensa è
+da natira temporara, ha lieu in'elecziun limitada.
+Art. 5
+La perioda d'uffizi finescha ils 30 da zercladur. I n'exista betg in dretg sin Fin da la relaziun
+d'uffizi
+reelecziun.
+1. scadenza da la
+1
+
+perioda d'uffizi
+
+1) DG 170.400
+2) DG 170.400
+3) l'agiunta è publitgada per tudestg en l'internet sut www.poa.gr.ch, Publikationen
+
+1-7-2009
 
 1
 
-Champ d'applicaziun
+170.420
 
-Questa ordinaziun regla las relaziuns d'uffizi da las collavuraturas e dals collavuraturs en uffizi accessoric tenor l'artitgel
-2 alinea 4 OP.
-Art.
+Collavuraturas e collavuraturs en uffizi accessoric dal chantun Grischun
+Ina nunreelecziun sto per regla vegnir communitgada a la persuna pertutgada almain 2 mais ordavant.
+2
+
+2. relaziun
+d'uffizi limitada
+
+3. schliaziun
+
+4. cuntanscher la
+limita da vegliadetgna
+
+5. per motivs
+impurtants
+
+6. aboliziun da
+l'incumbensa
+
+7. instanza
+cumpetenta
+
+Applicaziun dal
+dretg dal persunal
 
 2
 
-Natira giuridica
-
-Las relaziuns d'uffizi èn da natira da dretg public.
-Art.
-
-3
-
-Durada da la relaziun d'uffizi
-
-1 Cumissiuns permanentas vegnan elegidas per ina perioda d'uffizi da quatter onns. En cas spezials pon er vegnir
-
-elegids autras purtaders ed auters purtaders d'incumbensas per ina perioda d'uffizi.
-2 Ulteriuras purtadras ed ulteriurs purtaders d'incumbensas che adempleschan ina incumbensa administrativa per ina
-
-durada pli lunga, vegnan elegids per in temp illimità. Sche l'incumbensa è da natira temporara, ha lieu in'elecziun
-limitada.
-Art.
-
-4
-
-Particularitads tar elecziuns per ina perioda d'uffizi
-
-1 Novas elecziuns entaifer la perioda d'uffizi valan per il rest da quella.
-2 Per la reelecziun è cumpetenta l'instanza electorala. I n'exista nagin dretg sin reelecziun.
-
-Art.
-
-5
-
-Fin da la relaziun d'uffizi
-a) tras scadenza da la perioda d'uffizi
-
-La perioda d'uffizi finescha ils 30 da zercladur. Sche la collavuratura u sch'il collavuratur en uffizi accessoric na vegn
-betg reelegì, sto quai vegnir communitgà ad ella u ad el almain quatter mais ordavant.
-Art.
-
-6
-
-b) tras ina relaziun d'uffizi limitada
-
+Art. 6
 Relaziuns d'uffizi limitadas fineschan cun il termin da la limitaziun.
-Art.
-
-7
-
-c) tras schliaziun
-
-Il termin per schliar la relaziun d'uffizi da las ulteriuras collavuraturas e dals ulteriurs collavuraturs en uffizi accessoric
-importa per omaduas varts quatter mais.
-Art.
-
-8
-
-d) tras cuntanscher la limita da vegliadetgna
-
-La limita da vegliadetgna vegn cuntanschida la fin dal mais da naschientscha, il qual vegn cumplenì il 70avel onn da
-vegliadetgna. En cas motivads po l'instanza electorala divergiar da questa regulaziun.
-Art.
-
-9
-
-e) per motivs impurtants
-
-1 Per motivs impurtants po la relaziun d'uffizi da las collavuraturas e dals collavuraturs en uffizi accessoric vegnir
-
-schliada dad omaduas varts, e quai da tut temp e senza observar il termin.
-2 In motiv è impurtant, sche la cuntinuaziun da la relaziun d'uffizi è insupportabla.
-
-Art.
-
-10
-
-f) tras aboliziun da l'incumbensa
-
-L'aboliziun da l'incumbensa sto vegnir communitgada a la collavuratura u al collavuratur en uffizi accessoric almain
-quatter mais ordavant.
-Art.
-
-11
-
-Instanza cumpetenta per abolir relaziuns d'uffizi
-
-1 Per abolir relaziuns d'uffizi è cumpetenta l'instanza electorala.
+Art. 7
+La relaziun d'uffizi po vegnir schliada tras omaduas varts per la fin d'in
+mais, observond in termin da 2 mais.
+Art. 8
+1
+La limita da vegliadetgna vegn cuntanschida la fin dal mais da naschientscha ch'il 70avel onn da vegliadetgna vegn cumplenì. En cas motivads po
+l'instanza electorala divergiar da questa regulaziun.
 2
-
-2 Cunter decisiuns davart l'aboliziun da relaziuns d'uffizi po vegnir fatg recurs administrativ. La regenza decida
-
-definitivamain.
-Art.
-
-12
-
-Instanza electorala
-
-Sch'i n'è fixà nagut auter en la lescha u en l'agiunta 3 tar questa ordinaziun, fixescha il departament superiur l'instanza
-
-electorala.
-Art.
-
-13
-
-Obligaziun dal secret professiunal, ediziun d'actas, perditga davant dretgira, infurmaziun da las
-medias
-
-Per l'obligaziun dal secret professiunal e per l'ediziun d'actas, per la perditga davant dretgira e per l'infurmaziun da las
-medias valan confurm al senn las disposiziuns da l'ordinaziun dal persunal e las disposiziuns executivas
-correspundentas.
-Art.
-
-14
-
-Indemnisaziun da lavur
-a) tariffas
-
-1 Las indemnisaziuns da lavur per di importan:
-
-classa
-
-francs
-
+Las collavuraturas ed ils collavuraturs chantunals pon per regla exercitar
+ina funcziun en uffizi accessoric il pli ditg fin ch'ellas e ch'els extreschan
+da la plazza chantunala, sch'ellas e sch'els han questa funcziun en uffizi
+accessoric pervia da lur plazza tar il chantun.
+Art. 9
+Per motivs impurtants po la relaziun d'uffizi da las collavuraturas e dals
+collavuraturs en uffizi accessoric vegnir schliada tras omaduas varts, e
+quai da tut temp e senza observar il termin.
+2
+In motiv è impurtant, sche cunzunt la cuntinuaziun da la relaziun d'uffizi
+è insupportabla.
 1
 
-200.–
-
+Art. 10
+L'aboliziun da l'incumbensa sto per regla vegnir communitgada a la persuna pertutgada almain 2 mais ordavant.
+Art. 11
+1
+Per schliar las relaziuns d'uffizi è cumpetenta l'instanza electorala.
 2
+Las decisiuns davart la schliaziun da relaziuns d'uffizi pon vegnir contestadas cun in recurs administrativ. Sche la regenza decida en emprima instanza, è questa decisiun definitiva.
+Art. 12
+Per l'obligaziun dal secret professiunal, per l'ediziun d'actas, per dar perditga davant dretgira, per l'infurmaziun da las medias, per l'assistenza giuridica, per la recusaziun e per la protecziun da datas valan confurm al senn
 
-175.–
+1-7-2009
+
+Collavuraturas e collavuraturs en uffizi accessoric dal chantun Grischun
+
+170.420
+
+las disposiziuns da la lescha dal persunal 1) e da l'ordinaziun dal
+persunal 2) sco er da la lescha chantunala davart la protecziun da datas 3).
+Art. 13
+1
+Las tariffas da las indemnisaziuns da lavur per di sa drizzan tenor la le- Indemnisaziun
+da lavur
+scha dal persunal 4).
+1. tariffas
+2
+L'instanza electorala è cumpetenta per la classificaziun da novas funcziuns en las classas, e quai suenter avair tadlà l'uffizi da persunal e d'organisaziun (UPO).
+Art. 14
+1
+Sche la lavur inclusiv il temp da viadi dura main che 4 uras, vegn pajada 2. calculaziun
+mo la mesadad da l'indemnisaziun da lavur per di.
+2
+Sch'i han lieu il medem di differentas sesidas u differentas inspecziuns al
+lieu, vegn pajada mo in'entira respectivamain ina mesa indemnisaziun da
+lavur per di.
+3
+Il studi d'actas e l'elavuraziun da propostas, da decisiuns e da rapports
+vegnan indemnisads tenor il temp impundì. Sco tariffa per ura vala l'otgavla part da l'indemnisaziun da lavur per di.
+Art. 15
+1
+Empè u ultra da l'indemnisaziun da lavur per di po l'instanza electorala 3. excepziuns
+fixar ina pauschala annuala ubain indemnisar las taxas u parts da las taxas.
+2
+Eventualas pauschalas annualas sa drizzan tenor ils custs.
+Art. 16
+Las spesas d'alloschi, d'alimentaziun e da viadi sa drizzan tenor las directi- Indemnisaziun
+da las spesas
+vas da l'ordinaziun dal persunal 5).
+Art. 17
+Las collavuraturas ed ils collavuraturs chantunals han mo il dretg sin ina Indemnisaziun a
+ed
+indemnisaziun da lavur, sche las activitads – sco la participaziun a sesidas, collavuraturas
+a collavuraturs
+il studi d'actas e l'elavuraziun da propostas, da rapports, da decisiuns e.u.v. chantunals
+– han lieu ordaifer il temp da manaschi tenor l'ordinaziun davart il temp
+da lavur 6) e sche la cooperaziun na fa betg part dal champ d'incumbensas
+sco tal.
+1) DG 170.400
+2) DG 170.410
+3) DG 171.100
+4) DG 170.400
+5) DG 170.410
+6) DG 170.415
+
+1-7-2009
 
 3
 
-150.–
+170.420
 
-4
+Pajament
 
-140.–
+Preparaziun
+da decisiuns
 
-5
+Entrada en vigur,
+aboliziun dal
+dretg vertent
 
-125.–
+Collavuraturas e collavuraturs en uffizi accessoric dal chantun Grischun
 
-2 L'instanza electorala è – suenter avair tadlà l'uffizi da persunal e d'organisaziun – cumpetenta per la classificaziun da
-
-novas funcziuns en las classas.
-Art.
-
-15
-
-b) lavur e calculaziun
-
-1 Sche la lavur inclusiv il temp da viadi dura main che quatter uras, vegn pajada mo la mesa indemnisaziun da lavur.
-2 Sch'i han lieu il medem di differentas sesidas u inspecziuns e.u.v., vegn pajada mo in'entira respectivamain ina mesa
-
-indemnisaziun da lavur.
-3 Il studi d'actas e l'elavuraziun da propostas, da decisiuns e da rapports vegnan indemnisads tenor il temp impundì. Sco
-
-tariffa per ura vala l'otgavla part da l'indemnisaziun da lavur.
-Art.
-
-16
-
-c) en cas spezials
-
-1 En cas spezials po l'instanza electorala surlaschar taxas u parts da taxas sco indemnisaziun u determinar ina summa
-
-fixa empè da l'indemnisaziun da lavur.
-2 Per collavuraturas e per collavuraturs en uffizi accessoric cun funcziuns spezialas – sco presidentas e presidents da
-
-cumissiuns u actuaras ed actuars – po l'instanza electorala concluder excepziunalmain ina indemnisaziun pauschala
-annuala.
-Art.
-
-17
-
-d) indemnisaziun da spesas
-1. alloschi, alimentaziun ed expensas accessoricas
-
-Las spesas per l'alloschi e per l'alimentaziun sco er las expensas accessoricas sa drizzan tenor ils artitgels 28 ss.
-DERtOP 4 .
-Art.
-
-18
-
-2. spesas da viadi
-
-1 Indemnisads vegnan viadis cun tren en la 1. classa ed ils custs effectivs d'auters meds da transport publics.
-2 Per il diever da vehichels privats e da vehichels da servetsch valan las disposiziuns dals artitgels 32 ss. DERtOP 5 .
-
-Art.
-
-19
-
-Indemnisaziun a collavuraturas ed a collavuraturs chantunals
-
-1 Collavuraturas e collavuraturs chantunals han mo il dretg sin ina indemnisaziun da lavur, sche las activitads – sco la
-
-participaziun a sesidas, il studi d'actas e l'elavuraziun da propostas, da rapports, da decisiuns e.u.v. – han lieu ordaifer il
-temp da lavur ordinari e sche la cooperaziun na fa betg part dal champ d'incumbensas sco tal.
-2 Eventualas indemnisaziuns pauschalas sa drizzan tenor ils custs entaifer ed ordaifer il temp da lavur ordinari.
-
-Art.
-
-20
-
-Scuntrada da las indemnisaziuns da lavur e dal pajament
-
-1 Las indemnisaziuns pauschalas annualas vegnan pajadas il november tras il biro da salaris da l'uffizi da persunal e
-
-d'organisaziun.
-2 Ils posts da servetsch superiurs han da metter a quint las ulteriuras indemnisaziuns da lavur da cas a cas. Il motiv, il
-
-lieu, la spezia da l'activitad (sesida, studi d'actas e.u.v.), la data e la durada da la lavur ston vegnir inditgads. Tar la
-durada da la lavur ston vegnir communitgads il cumenzament e la fin sco er il dumber d'uras exact.
-Art.
-
-21
-
-Preparaziun da decisiuns d'elecziun e schliaziuns da relaziuns d'uffizi
-
-1 Decisiuns d'elecziun e schliaziuns da relaziuns d'uffizi, per las qualas la regenza è cumpetenta, vegnan preparadas da
-
-l'uffizi da persunal e d'organisaziun sin proposta dal departament superiur.
-2 En tut ils ulteriurs cas nominescha il departament superiur il post da preparaziun.
-
-Art.
-
-22
-
-Part integrala da questa ordinaziun
-
-L'agiunta tar questa ordinaziun è ina part integrala da questa ordinaziun.
-Art.
-
-23
-
-Disposiziuns transitoricas e finalas
-a) aboliziun dal dretg vertent
-
-Cur che questa ordinaziun entra en vigur, vegnan abolidas tut las disposiziuns da la regenza che stattan en
-cuntradicziun cun ella, en spezial la reglamentaziun transitorica per l'indemnisaziun da las collavuraturas e dals
-collavuraturs en uffizi accessoric dals 10 da fanadur 1990 sco er periodas d'uffizi ch'èn vegnidas fixadas cun conclus
-spezials da la regenza.
-Art.
-
-24
-
-b) fin da la perioda d'uffizi currenta, relaziuns d'uffizi illimitadas
-
-1 La perioda d'uffizi currenta finescha ils 30 da zercladur 1992.
-2 Fin a questa data ston las decisiuns d'elecziun vegnir tramessas a las collavuraturas ed als collavuraturs en uffizi
-
-accessoric cun relaziun d'uffizi illimitada.
-Art.
-
-25
-
-c) entrada en vigur
-
-1 Cun resalva dals alineas 2 e 3 entra questa ordinaziun en vigur il 1. da mars 1992.
-2
-
-6 L'agiunta tar questa ordinaziun entra en vigur retroactivamain a partir dal 1. da schaner 1992.
-
-3 Sche las novas indemnisaziuns da lavur èn pli bassas, valan per ils mais da schaner e da favrer 1992 las tariffas da fin
-
-ussa.
-annotaziun finala
+Art. 18
 1
-
-DG 170.400
-
+Las indemnisaziuns pauschalas annualas vegnan pajadas dal UPO il
+quart quartal.
 2
+Per pajar las ulteriuras indemnisaziuns èn responsabels ils departaments
+ed ils posts da servetsch.
+Art. 19
+Las decisiuns davart elecziuns e davart schliaziuns da relaziuns d'uffizi
+vegnan preparadas dal UPO.
+Art. 20
+Questa ordinaziun entra en vigur il 1. da fanadur 2008 e remplazza l'ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric
+dal chantun Grischun dals 23 da december 1991 1).
 
-versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns da la regenza a la lescha davart la giurisdicziun
-administrativa; CUL 2006, FUC 2006_5025; entrà en vigur il 1. da schaner 2007
-
-3
-
-betg cuntegnida en il DG
+1) CUL 1991, 2616
 
 4
 
-DG 170.410
-
-5
-
-DG 170.410
-
-6
-
-betg cuntegnida en il DG
+1-7-2009
