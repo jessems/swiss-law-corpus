@@ -5,23 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/121"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 18 décembre 2002 sur la prévention du blanchiment d'argent et du financement du terrorisme dans le domaine des banques, des négociants en valeurs mobilières et des placements collectifs (Ordonnance 1 de la FINMA sur le blanchiment d'argent, OBA-FINMA 1)"
 short: "OBA-FINMA"
 lang: "fr"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20030701-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 de la Commission fédérale des banques
 en matière de lutte contre le blanchiment d’argent
+et le financement du terrorisme
 
 955.022
 
-(Ordonnance de la CFB sur le blanchiment d’argent, OBA-CFB)
-du 18 décembre 2002 (Etat le 1er avril 2003)
+(Ordonnance de la CFB sur le blanchiment d’argent, OBA-CFB)1
+du 18 décembre 2002 (Etat le 1er juillet 2008)
 
 La Commission fédérale des banques,
 vu les art. 16, al. 1, et 41 de la loi du 10 octobre 1997 sur le blanchiment d’argent
-(LBA)1,
+(LBA)2,
 arrête:
 
 Chapitre 1
@@ -52,7 +53,7 @@ revenu importants;
 c.
 
 organisations terroristes: organisations criminelles au sens de l’art. 260ter du
-code pénal2;
+code pénal3;
 
 d.
 
@@ -62,30 +63,36 @@ intermédiaire financier au sens de l’art. 2, al. 1.
 
 RO 2003 554
 1
-RS 955.0
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
 2
+RS 955.0
+3
 RS 311.0
 
 1
 
 955.022
+Art. 24
 
-Art. 2
-
-Blanchiment d’argent
+Blanchiment d'argent
 
 Champ d’application
 
 1 La présente ordonnance s’applique aux intermédiaires financiers au sens de l’art. 2,
 
-al. 2, let. a, b et d, LBA, à l’exception des directions de fonds de placement lorsque
-les obligations résultant de la présente ordonnance et de la loi sur le blanchiment
-d’argent sont assumées par la banque dépositaire.
-2 Une société suisse appartenant au même groupe qu’un intermédiaire financier au
-sens de l’al. 1 peut, à sa requête, être assujettie à la surveillance de la Commission
-fédérale des banques (ci-après: commission des banques) en ce qui concerne
-l’observation des obligations résultant de la présente ordonnance, dans la mesure où:
+al. 2, let. a, b, bbis et d, LBA.
+2 La Commission fédérale des banques (ci-après: commission des banques) tient
 
+compte, dans l’application de la présente ordonnance, notamment aux intermédiaires
+financiers au sens de l’art. 2, al. 2, let. b et bbis, LBA, des particularités liées à leurs
+activités.
+3 La commission des banques rend publique sa pratique en la matière.
+4 Une société suisse appartenant au même groupe qu’un intermédiaire financier au
+
+sens de l’al. 1 peut, à sa requête, être assujettie à la surveillance de la commission
+des banques en ce qui concerne l’observation des obligations résultant de la présente
+ordonnance, dans la mesure où:
 a.
 
 elle exerce une activité financière au sens de l’art. 2, al. 3, LBA;
@@ -110,7 +117,7 @@ le groupe garantit qu’il chargera ses réviseurs externes de contrôler que la
 présente ordonnance est respectée et de se déterminer à ce sujet dans le rapport de révision du groupe, pour chacune des sociétés du groupe concernées
 prise séparément.
 
-3 La commission des banques publie une liste des sociétés de groupe dont elle assure
+5 La commission des banques publie une liste des sociétés de groupe dont elle assure
 
 la surveillance en vertu de l’al. 2.
 Art. 3
@@ -120,7 +127,50 @@ Succursales et sociétés de groupe à l’étranger
 1 L’intermédiaire financier veille à ce que ses succursales à l’étranger ainsi que les
 
 sociétés étrangères de son groupe déployant une activité dans le secteur financier se
-conforment aux principes fondamentaux de la présente ordonnance.
+conforment aux principes suivants de la loi sur le blanchiment d’argent et de la
+présente ordonnance:
+
+4
+
+2
+
+a.
+
+l’interdiction d’accepter des valeurs patrimoniales provenant de crimes ou
+servant au financement du terrorisme;
+
+b.
+
+l’interdiction de financer le terrorisme et d’entretenir des relations d’affaires
+avec des organisations criminelles;
+
+c.
+
+l’interdiction d’entretenir des relations d’affaires avec des banques fictives;
+
+d.
+
+la vérification de l’identité du cocontractant;
+
+e.
+
+l’identification de l’ayant droit économique;
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+f.
+
+le recours à une approche fondée sur les risques;
+
+g.
+
+les devoirs de clarification spéciaux en cas de risques accrus.5
+
+955.022
+
 2 Il informe la commission des banques:
 
 a.
@@ -145,41 +195,60 @@ Interdiction de l’acceptation de valeurs patrimoniales provenant
 de la corruption et d’autres crimes
 
 1 Il est interdit à l’intermédiaire financier d’accepter des valeurs patrimoniales dont
+
 il sait ou doit présumer qu’elles proviennent d’un crime, même si celui-ci a été
 commis à l’étranger.
+2 Sont notamment considérées comme provenant d’un crime, les valeurs patrimo-
 
-2
-
-Ordonnance de la CFB sur le blanchiment d’argent
-
-955.022
-
-2 Sont notamment considérées comme provenant d’un crime, les valeurs patrimoniales qui proviennent de la corruption, d’un détournement de fonds publics, d’un
+niales qui proviennent de la corruption, d’un détournement de fonds publics, d’un
 abus d’autorité ou d’une gestion déloyale des intérêts publics.
 3 L’acceptation par négligence de valeurs patrimoniales provenant d’un crime peut
+
 remettre en question la garantie d’une activité irréprochable exigée de l’intermédiaire financier.
+Art. 56
 
-Art. 5
-
-Interdiction de relations d’affaires avec des organisations criminelles
-ou terroristes
+Interdiction du financement du terrorisme et de relations d’affaires
+avec des organisations criminelles
 
 L’intermédiaire financier ne doit entretenir aucune relation d’affaires avec des
-entreprises ou des personnes dont il sait ou doit présumer qu’elles constituent une
-organisation terroriste ou une organisation criminelle d’un autre type, qu’elles sont
-membres d’une telle organisation, qu’elles la soutiennent ou qu’elles la financent.
+entreprises ou des personnes dont il sait ou doit présumer qu’elles financent le
+terrorisme ou constituent une organisation criminelle, qu’elles sont membres d’une
+telle organisation ou qu’elles la soutiennent.
+Art. 5bis7
+
+Interdiction de relations d’affaires avec des banques fictives
+
+L’intermédiaire financier ne doit entretenir aucune relation d’affaires avec des
+banques qui n’ont pas de présence physique dans l’Etat selon le droit duquel elles
+sont organisées (banques fictives), à moins qu’elles ne fassent partie d’un groupe
+financier faisant l’objet d’une surveillance consolidée adéquate.
+5
+6
+7
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+3
+
+955.022
 Art. 6
+
+Blanchiment d'argent
 
 Relations avec des banques correspondantes
 
 1 Les dispositions de la présente ordonnance s’appliquent également aux relations
 
 avec des banques correspondantes.
-2 L’intermédiaire financier ne doit entretenir aucune relation d’affaires avec des
+2 L’intermédiaire financier qui effectue des opérations de banque correspondante
 
-banques qui n’ont pas de présence physique dans l’Etat selon le droit duquel elles
-sont organisées, à moins qu’elles ne fassent partie d’un groupe financier faisant
-l’objet d’une surveillance consolidée adéquate.
+pour un intermédiaire financier étranger s’assure de manière appropriée qu’il lui est
+interdit d’entrer en relations d’affaires avec des banques fictives.8
 
 Chapitre 3
 
@@ -193,8 +262,8 @@ Relations d’affaires comportant des risques accrus
 
 ques et de risques de réputation accrus.
 2 Entrent notamment en considération, selon le domaine d’activité de l’intermédiaire
-financier, les critères suivants:
 
+financier, les critères suivants:
 a.
 
 le siège ou le domicile du cocontractant et de l’ayant droit économique ou
@@ -225,15 +294,11 @@ g.
 
 le pays d’origine ou de destination de paiements fréquents.
 
-3
+3 Les relations d’affaires avec des personnes politiquement exposées de même que
 
-955.022
-
-Blanchiment d’argent
-
-3 Les relations d’affaires avec des personnes politiquement exposées doivent être
-
-considérées dans tous les cas comme comportant des risques accrus.
+les relations d’affaires avec des intermédiaires financiers étrangers pour lesquels un
+intermédiaire financier suisse effectue des opérations de banque correspondante
+doivent être considérées dans tous les cas comme comportant des risques accrus.9
 4 L’intermédiaire financier détermine les relations d’affaires comportant des risques
 
 accrus en vertu des al. 2 et 3 et les désigne comme telles pour l’usage interne.
@@ -244,9 +309,24 @@ Transactions présentant des risques accrus
 1 L’intermédiaire financier fixe des critères de détection des transactions présentant
 
 des risques juridiques et des risques de réputation accrus.
-2 Entrent notamment en considération, selon le domaine d’activité de l’intermédiaire
-financier, les critères suivants:
 
+8
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+955.022
+
+2 Entrent notamment en considération, selon le domaine d’activité de l’intermédiaire
+
+financier, les critères suivants:
 a.
 
 l’importance des entrées et sorties de valeurs patrimoniales;
@@ -269,7 +349,8 @@ actions:
 a.
 
 dans le cadre desquelles, au début d’une relation d’affaires, des valeurs
-patrimoniales d’une contre-valeur supérieure à 100 000 francs sont apportées physiquement en une fois ou de manière échelonnée;
+patrimoniales d’une contre-valeur supérieure à 100 000 francs sont apportées
+physiquement en une fois ou de manière échelonnée;
 
 b.
 
@@ -285,8 +366,6 @@ groupe financier comprenant des sociétés étrangères, doit déterminer, limit
 blanchiment d’argent et au financement du terrorisme auxquels il est exposé.
 2 Il doit s’assurer que:
 
-4
-
 a.
 
 les organes de contrôle internes et les réviseurs externes du groupe disposent, en cas de besoin, d’un accès aux informations concernant les relations
@@ -300,27 +379,31 @@ b.
 les sociétés du groupe mettent à la disposition des organes compétents du
 groupe les informations nécessaires à la gestion globale des risques juridiques et des risques de réputation.
 
-Ordonnance de la CFB sur le blanchiment d’argent
-
-955.022
-
 3 Lorsqu’un intermédiaire financier constate que l’accès aux informations relatives
+
 aux cocontractants ou aux ayants droit économiques est, dans certains pays, exclu ou
 sérieusement entravé pour des motifs d’ordre juridique ou pratique, il en informe
 sans délai la commission des banques.
-4 L’intermédiaire financier qui fait partie d’un groupe financier suisse ou international garantit aux organes de contrôle internes ou aux réviseurs externes du groupe
+4 L’intermédiaire financier qui fait partie d’un groupe financier suisse ou internatio-
+
+nal garantit aux organes de contrôle internes ou aux réviseurs externes du groupe
 l’accès, en cas de besoin, aux informations concernant des relations d’affaires
 déterminées, dans la mesure nécessaire à la gestion globale des risques juridiques et
 des risques de réputation.
 
+5
+
+955.022
 Art. 10
+
+Blanchiment d'argent
 
 Directives internes en matière de lutte contre le blanchiment
 
 1 L’intermédiaire financier émet des directives internes en matière de lutte contre le
 
-blanchiment et les communique aux conseillers à la clientèle ainsi qu’à tous les
-autres collaborateurs concernés.
+blanchiment d’argent et le financement du terrorisme et les communique aux
+conseillers à la clientèle ainsi qu’à tous les autres collaborateurs concernés.10
 2 Il y règle en particulier:
 
 a.
@@ -368,21 +451,38 @@ les montants limites selon les art. 7, al. 2, let. e et f, et 8, al. 2, let. a.
 3 Les directives doivent être émises par le conseil d’administration ou par la direc-
 
 tion à son plus haut niveau.
-Art. 11
+Art. 1111
 
-Formation du personnel
+Intégrité et formation du personnel
 
-L’intermédiaire financier veille à ce que les conseillers à la clientèle et tous les
-autres collaborateurs concernés reçoivent une formation régulière. Cette formation
-couvre les aspects essentiels pour eux de la lutte contre le blanchiment d’argent.
+La lutte contre le blanchiment d’argent et le financement du terrorisme exige un
+personnel intègre et formé de manière adéquate. L’intermédiaire financier veille à ce
+que le personnel soit sélectionné avec soin et que les conseillers à la clientèle et tous
+les autres collaborateurs concernés reçoivent une formation régulière; cette formation couvre les aspects essentiels pour eux de la lutte contre le blanchiment d’argent
+et le financement du terrorisme.
 
-5
+10
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+Art. 11bis12
 
 955.022
 
-Art. 12
+Nouvelles technologies
 
-Blanchiment d’argent
+L’intermédiaire financier s’assure, notamment lors d’opérations effectuées sans
+contact personnel avec le cocontractant, que les risques liés à l’utilisation des nouvelles technologies sont identifiés, limités et contrôlés de manière adéquate dans le
+cadre de la gestion des risques.
+Art. 12
 
 Systèmes de surveillance des transactions
 
@@ -390,7 +490,6 @@ Systèmes de surveillance des transactions
 
 transactions et utilise un système informatique aidant à détecter les transactions présentant des risques accrus selon l’art. 8, al. 1, al. 2 et al. 3, let. a.
 2 Les transactions détectées par le système de surveillance doivent être examinées
-
 dans un délai raisonnable. Au besoin, des clarifications complémentaires selon
 l’art. 17 doivent être entreprises.
 3 Les intermédiaires financiers ayant peu de cocontractants et d’ayants droit écono-
@@ -410,23 +509,36 @@ direction pour la mise en oeuvre de la présente ordonnance, sans toutefois dég
 ceux-ci de leur responsabilité en la matière.
 2 Le service interne de lutte contre le blanchiment:
 
-a.
-
-prépare les directives internes en matière de lutte contre le blanchiment;
-
-b.
-
-surveille l’exécution des directives internes en matière de lutte contre le
-blanchiment en accord avec l’organe de révision interne, les réviseurs externes et les responsables des lignes hiérarchiques;
-
-c.
-
-planifie et surveille la formation interne en matière de lutte contre le blanchiment;
-
+a.13 prépare les directives internes en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
+b.14 surveille l’exécution des directives internes en matière de lutte contre le
+blanchiment d’argent et le financement du terrorisme en accord avec
+l’organe de révision interne, les réviseurs externes et les responsables des
+lignes hiérarchiques;
+c.15 planifie et surveille la formation interne en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
 d.
+
+12
+13
+14
+15
 
 définit les paramètres du système de surveillance des transactions visé à
 l’art. 12;
+
+Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+7
+
+955.022
+
+Blanchiment d'argent
 
 e.
 
@@ -442,10 +554,9 @@ g.
 s’assure que l’organe de direction compétent pour décider de l’admission ou
 de la poursuite de relations d’affaires selon l’art. 22, al. 1, reçoit l’information nécessaire pour prendre sa décision.
 
-3 L’intermédiaire financier peut également, sous sa responsabilité, confier à des spécialistes externes les tâches du service interne de lutte contre le blanchiment lorsque:
+3 L’intermédiaire financier peut également, sous sa responsabilité, confier à des spé-
 
-6
-
+cialistes externes les tâches du service interne de lutte contre le blanchiment lorsque:
 a.
 
 en raison de sa taille ou de son organisation, il n’est pas en mesure de mettre
@@ -455,37 +566,65 @@ b.
 
 la création d’un tel service ne serait pas appropriée.
 
-Ordonnance de la CFB sur le blanchiment d’argent
-
-955.022
-
 Chapitre 4
 
 Obligations de diligence générales
 
-Art. 14
+Art. 1416
 
-Vérification de l’identité du cocontractant et identification de
-l’ayant droit économique
+Vérification de l’identité du cocontractant et identification de l’ayant
+droit économique
 
-1 Les dispositions sur la vérification de l’identité des cocontractants et l’identification des ayants droit économiques de la Convention du 2 décembre 2002 relative à
-l’obligation de diligence des banques (CDB 2003), conclue entre les banques et
-l’Association suisse des banquiers, sont applicables à tous les intermédiaires financiers.
-2 La violation de la CDB 2003 peut remettre en question la garantie d’une activité
-irréprochable exigée de l’intermédiaire financier.
+1 Les dispositions sur la vérification de l’identité des cocontractants et l’identifica-
 
-Art. 15
+tion des ayants droit économiques de la Convention du 7 avril 2008 relative à l’obligation de diligence des banques (CDB 2008), conclue entre les banques et l’Association suisse des banquiers, sont applicables à tous les intermédiaires financiers.
+2 La commission des banques peut autoriser des intermédiaires financiers au sens de
+
+l’art. 2, al. 2, let. b, bbis et d, LBA à appliquer en lieu et place de la CDB 2008
+d’autres normes d’autorégulation reconnues équivalentes.
+3 La violation de la CDB 2008 ou d’une norme d’autorégulation équivalente peut
+
+remettre en question la garantie d’une activité irréprochable exigée de l’intermédiaire financier.
+Art. 1517
 
 Indication des donneurs d’ordre lors de virements
 
-1 Pour tous les virements effectués vers l’étranger, l’intermédiaire financier indique
+1 Pour tous les ordres de virement de plus de 1500 francs, l’intermédiaire financier
 
-le nom, le numéro de compte et le domicile du cocontractant donneur d’ordre ou le
-nom et un numéro d’identification de celui-ci.
-2 L’intermédiaire financier peut renoncer à faire figurer ces indications pour des
-motifs légitimes, notamment en cas d’ordre permanent. Il doit clarifier ces motifs et
-les documenter.
+indique le nom, le numéro de compte et l’adresse du cocontractant donneur d’ordre
+(donneur d’ordre). En l’absence de numéro de compte, l’intermédiaire financier doit
+indiquer un numéro d’identification unique. L’adresse peut être remplacée par le lieu
+et la date de naissance du donneur d’ordre, par son numéro de client ou par son
+numéro d’identité national.
 
+16
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+955.022
+
+2
+
+Pour les ordres de virement nationaux, l’intermédiaire financier peut se limiter à
+l’indication du numéro de compte ou d’un numéro d’identification, pour autant qu’il
+soit en mesure de fournir les indications restantes à l’intermédiaire financier du
+bénéficiaire, à sa demande, dans un délai de trois jours ouvrables.
+
+3 L’intermédiaire financier renseigne de manière adéquate ses clients sur la trans-
+
+mission des données relatives au donneur d’ordre dans le trafic des paiements.
+4 L’intermédiaire financier règle la procédure à suivre en cas de réception d’ordres
+
+de virement contenant des informations sur le donneur d’ordre incomplètes au sens
+de l’al. 1. Il suit dans ce cadre une approche fondée sur les risques.
 Art. 16
 
 Commerce professionnel de billets de banque
@@ -494,33 +633,34 @@ Commerce professionnel de billets de banque
 
 ciants en billets de banque qui remplissent les critères d’une relation de correspondance bancaire digne de confiance.
 2 Avant d’établir la relation, l’intermédiaire financier doit se renseigner sur l’activité
+
 commerciale du négociant en billets de banque et se procurer des renseignements
 commerciaux et des références.
 3 L’intermédiaire financier fixe des limites de chiffre d’affaires et de crédit pour son
+
 commerce professionnel de billets de banque dans sa totalité et pour chaque partie
 contractante. Il doit réexaminer ces limites au moins une fois par an et veiller en
 permanence à ce qu’elles soient respectées.
-4 L’intermédiaire financier qui pratique le commerce de billets de banques de
+4 L’intermédiaire
+
+financier qui pratique le commerce de billets de banques de
 manière professionnelle élabore des directives à cet effet. Celles-ci doivent en principe être adoptées par la direction à son plus haut niveau.
 
 Chapitre 5
 
 Obligations de diligence accrues
 
-Art. 17
+Art. 1718
 
 Clarifications complémentaires en cas de risques accrus
 
 1 L’intermédiaire financier entreprend, dans une mesure proportionnée aux circons-
 
-tances, les clarifications complémentaires relatives aux relations ou transactions présentant des risques accrus.
-7
-
-955.022
-
-Blanchiment d’argent
-
+tances, les clarifications complémentaires relatives aux relations ou transactions
+présentant des risques accrus.
 2 Selon les circonstances, il y a lieu d’établir notamment:
+
+18
 
 a.
 
@@ -539,6 +679,15 @@ d.
 
 si les versements entrants importants sont plausibles;
 
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+9
+
+955.022
+
+Blanchiment d'argent
+
 e.
 
 quelle est l’origine de la fortune du cocontractant et de l’ayant droit économique;
@@ -554,8 +703,19 @@ si le cocontractant ou l’ayant droit économique sont des personnes politiquem
 
 h.
 
-pour les personnes morales: par qui elles sont contrôlées.
+pour les personnes morales: par qui elles sont contrôlées;
 
+i.
+
+dans les relations de banque correspondante: quels sont les contrôles relatifs
+à la lutte contre le blanchiment d’argent et le financement du terrorisme que
+la partie cocontractante effectue.
+
+3 Dans les relations de banque correspondante pour des intermédiaires financiers
+
+étrangers, il y a lieu d’examiner si ceux-ci sont soumis à une surveillance et à une
+réglementation adéquates en matière de lutte contre le blanchiment d’argent et le
+financement du terrorisme.
 Art. 18
 
 Moyens de clarification
@@ -610,9 +770,9 @@ il peut contrôler que les clarifications sont effectuées avec diligence.
 
 2 La sous-délégation par le mandataire est interdite.
 
-8
+10
 
-Ordonnance de la CFB sur le blanchiment d’argent
+Ordonnance de la CFB sur le blanchiment d'argent
 
 955.022
 
@@ -648,21 +808,24 @@ des personnes politiquement exposées;
 
 b.
 
-de la mise en oeuvre, de la surveillance et de l’évaluation des contrôles
-réguliers de toutes les relations d’affaires comportant des risques accrus.
+de la mise en oeuvre, de la surveillance et de l’évaluation des contrôles réguliers de toutes les relations d’affaires comportant des risques accrus.
 
-2 Les intermédiaires financiers ayant une activité de gestion de fortune très importante et des structures comportant de nombreux niveaux hiérarchiques peuvent déléguer cette responsabilité à la direction d’une unité d’affaires.
+2 Les intermédiaires financiers ayant une activité de gestion de fortune très impor-
+
+tante et des structures comportant de nombreux niveaux hiérarchiques peuvent déléguer cette responsabilité à la direction d’une unité d’affaires.
 
 Chapitre 6
 
 Devoirs de documentation
 
-Art. 23
-
-Disponibilité de l’information
-
+Art. 2319
 L’intermédiaire financier organise sa documentation de façon à être en mesure
-d’indiquer dans un délai raisonnable, documents à l’appui, aux autorités de poursuite pénale ou à d’autres autorités habilitées si une entreprise ou personne:
+d’indiquer dans un délai raisonnable, documents à l’appui, aux autorités de poursuite
+pénale ou à d’autres autorités habilitées qui est le donneur d’ordre d’un virement
+sortant et si une entreprise ou personne:
+
+19
+
 a.
 
 est un cocontractant ou un ayant droit économique;
@@ -677,31 +840,19 @@ c.
 dispose d’une procuration durable sur un compte ou un dépôt, dans la
 mesure où celle-ci ne ressort pas déjà d’un registre officiel.
 
-9
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+11
 
 955.022
 
-Blanchiment d’argent
+Blanchiment d'argent
 
 Chapitre 7
-Comportement en présence d’indices de blanchiment ou de liens
-avec des organisations terroristes
-Art. 24
-
-Communication lors de l’établissement d’une relation d’affaires
-
-Lorsque l’intermédiaire financier rompt des négociations visant à établir une relation
-d’affaires en raison de soupçons fondés manifestes de blanchiment ou de lien avec
-une organisation terroriste ou une organisation criminelle d’un autre type, il adresse
-sans retard une communication au Bureau de communication en matière de blanchiment d’argent.
-Art. 25
-
-Liens avec une organisation terroriste
-
-Lorsque la clarification de l’arrière-plan économique de transactions inhabituelles
-révèle un lien avec une organisation terroriste, l’intermédiaire financier adresse sans
-tarder une communication au Bureau de communication en matière de blanchiment
-d’argent.
+Comportement en présence d’indices de blanchiment d’argent ou de
+financement du terrorisme20
+Art. 24 et 2521
 Art. 26
 
 Comportement en l’absence de décision des autorités
@@ -715,12 +866,14 @@ Art. 27
 Doutes sur la qualité d’une relation d’affaires et
 droit de communication
 
-1 Lorsqu’un intermédiaire financier n’a pas de soupçons fondés de blanchiment au
-sujet d’une relation d’affaires mais possède des indices fondant le soupçon que des
-valeurs patrimoniales proviennent d’un crime, il peut faire usage de son droit de
-communication au sens de l’art. 305ter, al. 2, du code pénal3, et communiquer ces
-indices aux autorités de poursuite pénale et au Bureau de communication en matière
-de blanchiment d’argent.
+1 Lorsqu’un intermédiaire financier n’a pas de soupçons fondés de blanchiment
+
+d’argent ou de financement du terrorisme au sujet d’une relation d’affaires mais
+possède des indices fondant le soupçon que des valeurs patrimoniales proviennent
+d’un crime ou que des capitaux légaux sont utilisés à des fins criminelles, il peut
+faire usage de son droit de communication au sens de l’art. 305ter, al. 2, du code
+pénal22, et communiquer ces indices aux autorités de poursuite pénale et au Bureau
+de communication en matière de blanchiment d’argent.23
 2 L’intermédiaire financier examine l’exercice de son droit de communication en
 particulier dans le cas de relations d’affaires comportant d’importantes valeurs
 patrimoniales. Il documente le résultat de cet examen.
@@ -731,24 +884,37 @@ Rupture de relations d’affaires douteuses
 
 1 Lorsqu’un intermédiaire financier met un terme à une relation d’affaires douteuse
 
-sans procéder à une communication faute de disposer de soupçons fondés de blanchiment, il ne peut autoriser le retrait d’importantes valeurs patrimoniales que sous
-une forme qui permette aux autorités de poursuite pénale, le cas échéant, d’en suivre
-la trace («paper trail»).
-3
-
-10
-
-RS 311.0
-
-Ordonnance de la CFB sur le blanchiment d’argent
-
-955.022
-
+sans procéder à une communication faute de disposer de soupçons fondés de blanchiment d’argent ou de financement du terrorisme, il ne peut autoriser le retrait
+d’importantes valeurs patrimoniales que sous une forme qui permette aux autorités
+de poursuite pénale, le cas échéant, d’en suivre la trace («paper trail»).24
 2 L’intermédiaire financier ne doit pas rompre une relation d’affaires douteuse ni
+
 autoriser le retrait de montants importants lorsqu’il existe des signes concrets de
 l’imminence de mesures de sûreté d’une autorité.
 
+20
+21
+22
+23
+24
+
+12
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Abrogés par le ch. I de l’O de la CFB du 20 déc. 2007, avec effet au 1er juillet 2008
+(RO 2008 2017).
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
 Art. 29
+
+955.022
 
 Poursuite de relations d’affaires douteuses
 
@@ -786,23 +952,15 @@ Dispositions transitoires
 
 15 et 17 à 22 le 30 juin 2004 au plus tard. La commission des banques peut prolonger ce délai sur requête motivée.
 2 Les intermédiaires financiers doivent déterminer les relations d’affaires comportant
+
 des risques accrus et les désigner comme telles pour l’usage interne le 30 juin 2004
 au plus tard. En principe, ils peuvent se fonder sur des données actuelles et ne sont
 pas tenus d’analyser rétroactivement les transactions.
 3 Les systèmes de surveillance des transactions visés à l’art. 12 ne doivent porter que
-
 sur les transactions effectuées après le 30 juin 2004.
 4 Les intermédiaires financiers font examiner les mesures et le calendrier de mise en
-
 œuvre de la présente ordonnance par leurs réviseurs externes et déposent un rapport
 y relatif à la commission des banques le 30 septembre 2003 au plus tard.
-
-11
-
-955.022
-
-Blanchiment d’argent
-
 5 Dans leur rapport de révision pour l’année 2004, les réviseurs externes doivent:
 
 a.
@@ -813,25 +971,42 @@ intermédiaires financiers;
 b.
 
 indiquer si ces derniers satisfont ainsi aux exigences de la présente ordonnance.
+13
 
-6 Les sociétés d’un groupe qui, lors de l’entrée en vigueur de la présente ordon-
+955.022
 
-nance, exercent une activité au sens de l’art. 2, al. 3, LBA, et qui veulent être assujetties à la surveillance de la commission des banques en vertu de l’art. 2, al. 2, de la
-présente ordonnance ou le sont déjà en application de la circulaire 98/1 de la commission des banques doivent déposer une requête motivée auprès de cette dernière le
-30 septembre 2003 au plus tard. Les requêtes peuvent être soumises par le groupe
-financier de manière centralisée.
+Blanchiment d'argent
+
+6 Les sociétés d’un groupe qui, lors de l’entrée en vigueur de la présente ordonnance,
+
+exercent une activité au sens de l’art. 2, al. 3, LBA, et qui veulent être assujetties à la
+surveillance de la commission des banques en vertu de l’art. 2, al. 2, de la présente
+ordonnance ou le sont déjà en application de la circulaire 98/1 de la commission des
+banques doivent déposer une requête motivée auprès de cette dernière le 30 septembre 2003 au plus tard. Les requêtes peuvent être soumises par le groupe financier de
+manière centralisée.
+Art. 32a25
+
+Disposition transitoire concernant la modification
+du 20 décembre 2007
+
+Les intermédiaires financiers ont jusqu’au 1er janvier 2009 pour se conformer aux
+exigences prévues aux art. 7 et 15 de la présente ordonnance.
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur au 1er juillet 2003.
 
-12
+25
 
-Ordonnance de la CFB sur le blanchiment d’argent
+14
+
+Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
 
 955.022
-
 Annexe
 
 Indices de blanchiment d’argent
@@ -865,11 +1040,11 @@ devient très actif sans que l’on puisse en percevoir une raison plausible;
 A7
 lorsqu’elles ne sont pas compatibles avec les informations et les expériences de
 l’intermédiaire financier concernant le client ou le but de la relation d’affaires.
-13
+15
 
 955.022
 
-Blanchiment d’argent
+Blanchiment d'argent
 
 A8
 En outre, doit être considéré comme suspect tout client qui donne à l’intermédiaire
@@ -903,9 +1078,9 @@ inférieurs à la limite au-dessus de laquelle l’identification du client est 
 A16
 Acquisition de titres au porteur avec livraison physique.
 
-14
+16
 
-Ordonnance de la CFB sur le blanchiment d’argent
+Ordonnance de la CFB sur le blanchiment d'argent
 
 955.022
 
@@ -923,8 +1098,9 @@ A20
 Structure économiquement absurde des relations d’affaires entre un client et la banque (grand nombre de comptes auprès du même établissement, transferts fréquents
 entre différents comptes, liquidités excessives, etc.).
 A21
-Fourniture de garanties (gages, cautions, etc.) par des tiers inconnus de la banque
-qui ne paraissent pas être en relation étroite avec le client ni avoir de raison plausible de donner de telles garanties.
+Fourniture de garanties (gages, cautions, etc.) par des tiers inconnus de la banque qui
+ne paraissent pas être en relation étroite avec le client ni avoir de raison plausible de
+donner de telles garanties.
 A22
 Virements vers une autre banque sans indication du bénéficiaire.
 A23
@@ -941,12 +1117,11 @@ entre tiers, non conformes au marché.
 A27
 Versements en espèces par un grand nombre de personnes différentes sur un seul et
 même compte.
-
-15
+17
 
 955.022
 
-Blanchiment d’argent
+Blanchiment d'argent
 
 A28
 Remboursement inattendu et sans explications convaincantes d’un crédit compromis.
@@ -978,9 +1153,9 @@ A36
 Souhait du client d’effectuer des ordres de paiement avec indication d’un donneur
 d’ordre inexact.
 
-16
+18
 
-Ordonnance de la CFB sur le blanchiment d’argent
+Ordonnance de la CFB sur le blanchiment d'argent
 
 955.022
 
@@ -996,10 +1171,10 @@ A39
 Poursuites pénales dirigées contre un client de l’intermédiaire financier pour crime,
 corruption ou détournement de fonds publics.
 
-17
+19
 
 955.022
 
-18
+20
 
-Blanchiment d’argent
+Blanchiment d'argent
