@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Organisationsverordnung vom 11. Dezember 2000 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 11. Dezember 2000 (Stand am 1. Mai 2007)
+vom 11. Dezember 2000 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -374,7 +374,7 @@ d.
 
 die IV-Stelle für Versicherte im Ausland.
 
-SR 613.1, 613.11, 613.12, 613.13, 613.14
+Siehe SR 613
 
 5
 
@@ -447,10 +447,10 @@ c.
 Es koordiniert die Beziehungen zu den Sozialpartnern.
 
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff.
-7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 Ziff. I 6 1985
-Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das BG vom 7. Okt. 2005
-(SR 611.0).
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 4265 5191, 2004 1633
+Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das BG vom
+7. Okt. 2005 (SR 611.0).
 
 Organisationsverordnung für das EFD
 
@@ -494,7 +494,7 @@ f.
 
 Es führt eine Personal- und Sozialberatung.
 
-4. Abschnitt:15 ...
+4. Abschnitt:15 …
 Art. 14–16
 
 5. Abschnitt: Eidgenössische Steuerverwaltung
@@ -940,14 +940,14 @@ Spezialgesetze21 selbstständig die Banken, Börsen und Effektenhändler, die Of
 und das Pfandbriefwesen.
 
 4. Abschnitt:22 Pensionskasse des Bundes PUBLICA
-Art. 30a
-1 Die Pensionskasse des Bundes PUBLICA führt für ihre Mitglieder die berufliche
+Art. 30a23
+1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-Vorsorge nach dem Bundesgesetz vom 23. Juni 200023 über die Pensionskasse des
-Bundes (PKB-Gesetz) durch.
-2 Sie erfüllt weitere ihr nach Artikel 8 Absatz 4 des PKB-Gesetzes vom Bundesrat
+des PUBLICA-Gesetzes vom 20. Dezember 200624 die berufliche Vorsorge durch.
+2 Sie
 
-übertragene Aufgaben.
+erfüllt weitere ihr nach Artikel 3 Absatz 2 des PUBLICA-Gesetzes vom
+20. Dezember 2006 vom Bundesrat übertragene Aufgaben.
 
 4. Kapitel: Schlussbestimmungen
 Art. 31
@@ -960,77 +960,98 @@ Art. 32
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
-
-die Verordnung vom 9. Mai 197924 über die Aufgaben der Departemente,
-Gruppen und Ämter;
-
-b.
-
-die Verordnung vom 16. Februar 198325 über Änderungen von Erlassen im
-Zusammenhang mit der Neugliederung der Bundesverwaltung;
-
-c.
-
-die Delegationsverordnung vom 28. März 199026;
 
 21
 22
 23
 24
+25
+
+26
+27
+
+a.
+
+die Verordnung vom 9. Mai 197925 über die Aufgaben der Departemente,
+Gruppen und Ämter;
+
+b.
+
+die Verordnung vom 16. Februar 198326 über Änderungen von Erlassen im
+Zusammenhang mit der Neugliederung der Bundesverwaltung;
+
+c.
+
+die Delegationsverordnung vom 28. März 199027;
 
 SR 211.423.4, 951.31, 952.0, 954.1
 Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2122).
-SR 172.222.0
+Fassung gemäss Ziff. II 1 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+SR 172.222.1
 [AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
 Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang
 Ziff. 3 291 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1]
-25
 [AS 1983 1055 1714]
-26 [AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
+[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
 Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
 
 13
 
 172.215.1
 
-27
+Bundeskanzlei und eidgenössische Departemente
+
+d.
+
+der Bundesratsbeschluss vom 13. Oktober 195128 betreffend Aufhebung von
+Zuständigkeiten der Verwaltungsabteilungen zum Erlass allgemein verpflichtender Vorschriften;
+
+e.
+
+der Bundesratsbeschluss vom 30. Oktober 197529 über die Organisation der
+Eidgenössischen Versicherungskasse im Eidgenössischen Finanz- und Zolldepartement;
+
+f.
+
+der Bundesratsbeschluss vom 2. April 196930 über die Organisation der Eidgenössischen Steuerverwaltung;
+
+g.
+
+die Verordnung vom 8. November 194631 über die Organisation der Zollverwaltung;
+
+h.
+
+die Verordnung vom 31. August 199432 über die Zollkreiseinteilung;
+
+i.
+
+die Verordnung vom 21. August 196233 über die Berechnung, die Ausführung und den Unterhalt der der Aufsicht des Bundes unterstellten Bauten
+(Baunormen-Verordnung).
+
+Art. 33
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:
+1. Regierungs- und Verwaltungsorganisationsverordnung vom
+25. November 199834
+Anhang
+…
+2. Finanzhaushaltverordnung vom 11. Juni 199035
+Art. 14 Abs. 2
+…
+3. Verordnung vom 10. Juli 192636 zum Zollgesetz
+Art. 3 Abs. 2, 2bis und 2ter
+…
 28
 29
 30
 31
 32
-
-14
-
-Bundeskanzlei und eidgenössische Departemente
-
-d.
-
-der Bundesratsbeschluss vom 13. Oktober 195127 betreffend Aufhebung von
-Zuständigkeiten der Verwaltungsabteilungen zum Erlass allgemein verpflichtender Vorschriften;
-
-e.
-
-der Bundesratsbeschluss vom 30. Oktober 197528 über die Organisation der
-Eidgenössischen Versicherungskasse im Eidgenössischen Finanz- und Zolldepartement;
-
-f.
-
-der Bundesratsbeschluss vom 2. April 196929 über die Organisation der Eidgenössischen Steuerverwaltung;
-
-g.
-
-die Verordnung vom 8. November 194630 über die Organisation der Zollverwaltung;
-
-h.
-
-die Verordnung vom 31. August 199431 über die Zollkreiseinteilung;
-
-i.
-
-die Verordnung vom 21. August 196232 über die Berechnung, die Ausführung und den Unterhalt der der Aufsicht des Bundes unterstellten Bauten
-(Baunormen-Verordnung).
+33
+34
+35
 
 [AS 1951 968]
 [AS 1975 2301]
@@ -1038,43 +1059,27 @@ die Verordnung vom 21. August 196232 über die Berechnung, die Ausführung und d
 [BS 1 412; AS 1957 499, 1996 2243 Ziff. I 41]
 [AS 1994 1068]
 [AS 1962 900, 1997 2779]
-
-Organisationsverordnung für das EFD
-
-Art. 33
-
-172.215.1
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199833
-Anhang
-...
-2. Finanzhaushaltverordnung vom 11. Juni 199034
-Art. 14 Abs. 2
-...
-3. Verordnung vom 10. Juli 192635 zum Zollgesetz
-Art. 3 Abs. 2, 2bis und 2ter
-...
-Art. 34
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 2001 in Kraft.
-
-33
-34
-
 SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167
 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2003 537, 2004 4471 Art. 15. AS 2006 1295
 Art. 76].
-35
-[BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651, 1974
-1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15, 2001 267
-Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1. AS 2007 1411 Anhang 3 Ziff. 1]
+36
+[BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651,
+1974 1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15,
+2001 267 Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1. AS 2007 1411 Anhang 3
+Ziff. 1]
+
+14
+
+Organisationsverordnung für das EFD
+
+Art. 34
+
+172.215.1
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
 15
 
