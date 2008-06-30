@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29616/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "pdf"
 ---
@@ -119,13 +119,13 @@ insbesondere im Bereich der amtlichen Publikationen, überträgt, und
 diejenigen, die sich aus seiner Stellung als zentraler Dienst ergeben.
 3. Information
 Art. 7
+1
 Die Direktionen sorgen gemäss der Gesetzgebung über die
 Veröffentlichung der Erlasse für die Information der Personen, die von
 bedeutenden Erlassen unmittelbar betroffen werden.
 2 Die Information der Öffentlichkeit und die Veröffentlichung im Internet
 richten sich nach der Spezialgesetzgebung. Die Artikel 26, 30 und 31 Abs.
 4 bleiben vorbehalten.
-1
 
 3
 
@@ -146,8 +146,11 @@ die angemessene Rechtsetzungsstufe sowie die voraussichtlichen
 Auswirkungen für den Staat, die Gemeinden und die direkt betroffenen
 Kreise im Kanton.
 Art. 9
+
 Prüfung
+
 1 Die Direktionen tragen insbesondere durch das Koordinationsverfahren
+
 die sachdienlichen Überlegungen und Meinungsäusserungen zusammen
 (Art. 63 SVOG).
 2 Sie stellen sicher, dass das Vorhaben dem übergeordneten Recht
@@ -160,8 +163,11 @@ den Gemeinden, die Familie, die Gesundheit, die Umwelt und die Energie.
 4 Sie schlagen wirksame und effiziente Lösungen und wenn nötig
 Varianten vor.
 Art. 10
+
 Abfassung
+
 1 Der Text wird klar und knapp gefasst. Die Verteilung des Inhalts richtet
+
 sich in der Regel nach einer Standardgliederung, die durch die
 gesetzestechnischen Richtlinien näher bestimmt wird.
 2 Die verwendete Terminologie ist kohärent sowohl unter den
@@ -182,11 +188,14 @@ Bei bedeutenderen Vorhaben prüfen die Direktionen die
 Zweckmässigkeit, eine Redaktionsgruppe zu bilden, in der unter anderen
 die Staatskanzlei und das Amt für Gesetzgebung vertreten sind.
 Art. 11
+
 Zweisprachigkeit
+
 1 Die Direktionen verfassen die Texte in beiden Amtssprachen und achten
+
 auf die Übereinstimmung zwischen den Sprachfassungen. Die
-Staatskanzlei ist für die Kontrolle verantwortlich (Art. 5 Bst. e und 15 Abs.
-1 Bst. d).
+Staatskanzlei ist für die Kontrolle verantwortlich (Art. 5 Bst. e und 15 Bst.
+d).
 2 Die verwaltungsinternen Dokumente, insbesondere diejenigen eines
 verwaltungsinternen Vernehmlassungsverfahrens (Art. 32 f.), können in
 nur einer Sprache verfasst werden.
@@ -198,17 +207,23 @@ genug beigezogen, damit allfällige Rückwirkungen der Übersetzung auf
 den Ausgangstext noch berücksichtigt werden können.
 Art. 12
 Vernehmlassungsverfahren und Einholen von Stellungnahmen
-1 Über die Entwürfe wird nach den Voraussetzungen und Einzelheiten
+Über die Entwürfe wird nach den Voraussetzungen und Einzelheiten
 gemäss den Artikeln 22 ff. ein externes oder internes
 Vernehmlassungsverfahren durchgeführt.
 2 Das Einholen von Stellungnahmen und die übrigen besonderen
 Konsultationsarten, die in der Spezialgesetzgebung vorgesehen sind,
 bleiben vorbehalten.
+1
+
 Art. 13
+
 Botschaften und erläuternde Berichte
+
 1 Der Inhalt der Botschaften des Staatsrats an den Grossen Rat ist in der
+
 Gesetzgebung über den Grossen Rat festgelegt.
 2 Zu bedeutenderen Verordnungsentwürfen wird ein erläuternder Bericht
+
 verfasst, der in knapper Form mindestens folgende Punkte behandelt:
 a) Ursprung und Notwendigkeit des Entwurfs;
 b) die wichtigsten ausgeführten Tätigkeiten;
@@ -272,8 +287,8 @@ Art. 18
 Fachliche Begleitung
 1 Die fachliche Begleitung vor dem Staatsrat besteht im Allgemeinen darin,
 auf Verlangen Varianten oder ergänzende Aktennotizen zu verfassen.
-2 Mit Zustimmung der Präsidentin oder des Präsidenten kann sie auch darin
-bestehen, dass eine Mitarbeiterin oder ein Mitarbeiter an der Sitzung
+2 Mit Zustimmung der Präsidentin oder des Präsidenten kann sie auch
+darin bestehen, dass eine Mitarbeiterin oder ein Mitarbeiter an der Sitzung
 anwesend ist, um die vorgeschlagenen Bestimmungen zu erläutern und
 Fragen zu beantworten.
 4. Behandlung und Verabschiedung durch den Grossen Rat
@@ -283,7 +298,7 @@ Die Behandlung der Entwürfe durch den Grossen Rat richtet sich nach der
 Gesetzgebung über den Grossen Rat.
 Art. 20
 Fachliche Begleitung
-1 Die Kantonsverwaltung stellt eine fachliche Begleitung des Entwurfs
+Die Kantonsverwaltung stellt eine fachliche Begleitung des Entwurfs
 während der Arbeiten des Grossen Rates sicher.
 2
 Die fachliche Begleitung besteht in der Unterstützung der
@@ -295,9 +310,12 @@ auf die Kohärenz des Entwurfs, und Information des Staatsrats über die
 Anträge;
 c) Verfolgung der Beratungen im Plenum des Grossen Rates und
 allfällige Zusammenarbeit mit der Redaktionskommission.
+1
+
 5. Bereinigung der Texte
 Art. 21
 1 Die Direktionen sorgen für die Bereinigung der Texte, die vom Staatsrat
+
 verabschiedet worden sind. Punktuelle Änderungen, die der Staatsrat
 beschlossen hat, werden jedoch von der Staatskanzlei eingefügt; diese
 übermittelt der federführenden Direktion eine elektronische Kopie des
@@ -319,7 +337,7 @@ Vernehmlassungsverfahren
 1. Externes Vernehmlassungsverfahren
 Art. 22
 Grundsätze
-1 Ein externes Vernehmlassungsverfahren wird eröffnet, um die
+Ein externes Vernehmlassungsverfahren wird eröffnet, um die
 betroffenen Kreise an der Ausarbeitung eines bedeutenderen Erlasses zu
 beteiligen und um zu prüfen, ob der Entwurf materiell richtig ist und
 voraussichtlich gut aufgenommen wird. Die in der Spezialgesetzgebung
@@ -335,9 +353,14 @@ eingeschränkten Vernehmlassungsverfahren.
 Vernehmlassungsunterlagen bei; gegebenenfalls gibt sie ihre Absicht an,
 eine konferenzielle Vernehmlassung durchzuführen, und begründet diesen
 Antrag (Art. 27 Abs. 3).
+1
+
 Art. 23
+
 Vernehmlassungsadressaten
+
 1 Die Vernehmlassungsunterlagen werden den Kreisen zugestellt, die vom
+
 Entwurf unmittelbar betroffen werden, insbesondere den Organisationen,
 die auf kantonaler Ebene im betreffenden Bereich tätig sind, und den
 Adressaten der internen Vernehmlassungsverfahren (Art. 32 Abs. 2).
@@ -364,16 +387,18 @@ Die Staatskanzlei verwaltet ein Verzeichnis der ordentlichen
 Vernehmlassungsadressaten.
 Art. 24
 Weitere Interessierte
-1 Jede Person oder Organisation kann die in die Vernehmlassung
+Jede Person oder Organisation kann die in die Vernehmlassung
 gegebenen Texte bei der zuständigen Direktion konsultieren.
 2 Jede Direktion achtet in ihren Zuständigkeitsbereichen darauf, dass die
 vom Entwurf betroffenen Kreise zur Vernehmlassung eingeladen oder
 darüber informiert werden. Sie holt zudem die Stellungnahme ihrer
 Verwaltungseinheiten und Kommissionen, die vom Entwurf betroffen
 werden, ein.
+1
+
 Art. 25
 Vernehmlassungsunterlagen
-1 Die Vernehmlassungsunterlagen werden in beiden Amtssprachen in
+Die Vernehmlassungsunterlagen werden in beiden Amtssprachen in
 Papierform und in elektronischer Form erstellt.
 2 Sie umfassen in der Regel:
 a) ein Begleitschreiben, das insbesondere die Vernehmlassungsfrist
@@ -384,20 +409,23 @@ d) das Verzeichnis der Adressaten.
 3 Sind die Unterlagen umfangreich, so kann die Direktion die Zahl der
 verteilten Exemplare begrenzen oder gewisse Dokumente nur in
 elektronischer Form zugänglich machen.
+1
+
 Art. 26
 Ankündigung
-1
-Die Staatskanzlei kündigt die vom Staatsrat bewilligten
+Die Staatskanzlei kündigt die vom Staatsrat
 Vernehmlassungsverfahren im Amtsblatt und im Internet an.
-2 Mit Hilfe der Direktionen erstellt sie zweimal pro Jahr das Verzeichnis
-der
-für
-die
-nächsten
-zwölf
-Monate
-vorgesehenen
-Vernehmlassungsverfahren.
+2…
+1
+
+bewilligten
+
+Art. 27
+Form der Stellungnahmen
+Die Stellungnahmen werden schriftlich und unterzeichnet eingereicht;
+wenn möglich werden sie zusätzlich in elektronischer Form eingereicht.
+
+1
 
 9
 
@@ -405,11 +433,8 @@ Ausarbeitung der Erlasse – R
 
 122.0.21
 
-Art. 27
-Form der Stellungnahmen
-1 Die Stellungnahmen werden schriftlich und unterzeichnet eingereicht;
-wenn möglich werden sie zusätzlich in elektronischer Form eingereicht.
 2 Die Kantonsverwaltung reicht ihre Stellungnahmen in der Regel nur auf
+
 elektronischem Weg ein. Die Direktionen halten zudem die Vorschriften
 von Artikel 33 Abs. 3 ein.
 3
@@ -418,7 +443,7 @@ konferenzieller Form durchgeführt, so werden die geäusserten Meinungen
 in knapper Form schriftlich festgehalten.
 Art. 28
 Vernehmlassungsfrist
-1 Die Vernehmlassungsfrist beträgt zwei Monate ab dem Versand der
+1 Die Vernehmlassungsfrist beträgt drei Monate ab dem Versand der
 Dokumente.
 2 Ist das Vorhaben dringlich oder erfordert es der Inhalt oder der Umfang
 des Entwurfs, so kann eine andere Frist gesetzt werden. Den üblichen
@@ -427,33 +452,44 @@ Ferienzeiten wird zudem angemessen Rechnung getragen.
 gewähren. Ist eine Fristverlängerung von vornherein ausgeschlossen, so
 wird im Begleitschreiben darauf hingewiesen.
 Art. 29
+
 Auswertung der Ergebnisse
+
 1 Die Direktion wertet die Vernehmlassungsergebnisse aus und entscheidet
+
 über das weitere Vorgehen.
-2 Rechtfertigt es der Umfang der Antworten oder die Tragweite des
+Rechtfertigt es der Umfang der Antworten oder die Tragweite des
 Vorhabens, so erstellt sie ausserdem einen kurzen Synthesebericht, den sie
 den Vernehmlassungsadressaten zur Verfügung stellt.
+
+2
+
 Art. 30
 Öffentlichkeit
 Die Vernehmlassungsunterlagen sind im Internet abrufbar, sobald sie an
 die Adressaten verschickt worden sind.
 Art. 31
+
 Eingeschränktes Vernehmlassungsverfahren
+
 1 Das Vernehmlassungsverfahren kann eingeschränkt werden:
+
 a) wenn es eine technische Einzelfrage betrifft;
 b) oder wenn es nur sehr wenige verwaltungsexterne Adressaten betrifft.
 2 Eine Ermächtigung des Staatsrats ist nicht erforderlich.
 3 Die Vernehmlassungsunterlagen können in nur einer Sprache erstellt
 werden, und es kann vorgesehen werden, Unterlagen und Stellungnahmen
+nur in elektronischer Form abzugeben bzw. entgegenzunehmen. Die
+Veröffentlichung der Vernehmlassungsunterlagen im Internet ist fakultativ.
+
 10
 
 Ausarbeitung der Erlasse – R
 
 122.0.21
 
-nur in elektronischer Form abzugeben bzw. entgegenzunehmen. Die
-Veröffentlichung der Vernehmlassungsunterlagen im Internet ist fakultativ.
 4 Die eingeschränkten Vernehmlassungsverfahren werden soweit möglich
+
 im Verzeichnis der vorgesehenen Vernehmlassungsverfahren erwähnt.
 2. Internes Vernehmlassungsverfahren
 Art. 32
@@ -477,10 +513,14 @@ werden, ein.
 4 Die Vernehmlassung kann auf verwaltungsexterne staatliche Organe
 ausgedehnt werden.
 Art. 33
+
 Einzelheiten
+
 1 Die Vernehmlassungsfrist beträgt in der Regel vier Wochen. Im Übrigen
+
 gilt Artikel 28 sinngemäss.
 2 Die Vernehmlassungsunterlagen bestimmen sich nach Artikel 25 Abs. 2.
+
 Das Vernehmlassungsverfahren wird so weit wie möglich auf
 elektronischem Weg durchgeführt.
 3 Die Direktionen geben die Verwaltungseinheiten und Institutionen an, die
