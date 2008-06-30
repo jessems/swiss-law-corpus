@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.110"
 title: "Strassenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83861/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16983"
 format: "pdf-layout"
 ---
@@ -341,11 +341,11 @@ Der Strassenabstand wird mit Baulinien im Nutzungsplanverfahren nach PBG oder su
 
 ## 3. Reklamen
 
-###### § 46 Bewilligungspflicht
+###### § 46[^6] Bewilligungspflicht
 
 <sup>1</sup> Das Anbringen von Reklamen, Ankündigungen und Wegweisern im Bereich von Strassen bedarf einer Bewilligung.
 
-<sup>2</sup> Ist der Kanton Strassenträger, entscheidet das vom Regierungsrat bezeichnete Amt.
+<sup>2</sup> Ist der Kanton Strassenträger, findet das Verfahren nach den Bestimmungen der Planungs- und Baugesetzgebung Anwendung.
 
 <sup>3</sup> Bei anderen Strassen entscheidet der Gemeinderat nach Anhören des vom Regierungsrat bezeichneten Amtes.
 
@@ -387,9 +387,9 @@ Kosten für bauliche Massnahmen an bestehenden Strassen, die wegen geänderten V
 
 ###### § 53 Lärmsanierung
 
-Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung[^6] vom Strassenträger zu tragen.
+Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung[^7] vom Strassenträger zu tragen.
 
-###### § 53a[^7] Programmvereinbarungen mit dem Bund
+###### § 53a[^8] Programmvereinbarungen mit dem Bund
 
 <sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne von Art. 50 Abs. 1 Bst. b des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983.
 
@@ -502,11 +502,11 @@ Bis zum Erlass der Vollzugsvorschriften zur Gesetzgebung über Fuss- und Wanderw
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964;[^8]
-- b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom 17. September 1981;[^9]
-- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.[^10]
+- a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964;[^9]
+- b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom 17. September 1981;[^10]
+- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.[^11]
 
-<sup>2</sup> Das Planungs- und Baugesetz[^11] wird wie folgt geändert:
+<sup>2</sup> Das Planungs- und Baugesetz[^12] wird wie folgt geändert:
 
 § 68 Abs. 3, 2. Satz wird aufgehoben
 
@@ -520,13 +520,13 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
 # Anhang
 
 Als Hauptstrassen im Sinne von § 5 gelten:
 
-- - Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)[^13]
+- - Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)[^14]
 - - Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
 - - Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
 - - Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
@@ -546,16 +546,17 @@ Als Hauptstrassen im Sinne von § 5 gelten:
 - - Schindellegi-Hütten
 - - Biberbrugg-Raten (Zugergrenze)
 
-[^1]: GS 19-422 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115f).
+[^1]: GS 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f) und vom 19. September 2007 (PBG; GS 21-146g).
 [^2]: SRSZ 100.000.
 [^3]: SRSZ 400.100.
 [^4]: SRSZ 234.110
 [^5]: SRSZ 470.100.
-[^6]: SR 814.41.
-[^7]: Neu eingefügt am 28. März 2007.
-[^8]: GS 14-851.
-[^9]: GS 17-321.
-[^10]: GS 14-48.
-[^11]: SRSZ 400.100.
-[^12]: 1. Januar 2000 (Abl 2000 76). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
-[^13]: Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
+[^6]: Abs. 2 in der Fassung vom 19. September 2007.
+[^7]: SR 814.41.
+[^8]: Neu eingefügt am 28. März 2007.
+[^9]: GS 14-851.
+[^10]: GS 17-321.
+[^11]: GS 14-48.
+[^12]: SRSZ 400.100.
+[^13]: 1. Januar 2000 (Abl 2000 76). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
+[^14]: Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
