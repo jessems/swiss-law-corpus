@@ -1,133 +1,81 @@
 ---
 jurisdiction: "VD"
 number: "173.01.4"
-title: "RÈGLEMENT sur les activités diverses des magistrats permanents de l'ordre judiciaire"
+title: "RÈGLEMENT sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire"
 lang: "fr"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/104797/fr"
+version: "2008-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4d45eddd-767c-4a0f-8351-bf1e30734fc4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20077"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 09.03.1999, entrée en vigueur le 01.04.1999 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-sur les activités diverses des magistrats permanents de l'ordre judiciaire
+
+sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire
+
 (RAMOJ)
 
-173.01.4
-
-du 9 mars 1999
+du 27 mai 2008
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu les articles 19 et 122 de la loi d'organisation judiciaire du 12 décembre 1979 (OJV)A
+vu les articles 19 et 122 de la loi d'organisation judiciaire du 12 décembre 1979 (LOJV)[^1]
+
 arrête
 
-Art. 1
-Champ d'application
-1
-Le présent règlement définit les conditions auxquelles les magistrats permanents (art. 17, al. 1er, OJV)A peuvent exercer
-une activité accessoire.
-Art. 2
-Principe
-1
-Les magistrats judiciaires permanents ne peuvent participer à aucune activité qui soit de nature à nuire à l'exercice de leur
-charge, à compromettre leur situation officielle, à gêner leur indépendance ou à les empêcher de se consacrer entièrement à
-leur fonction.
-Art. 3
-Annonce
-1
-L'acceptation d'un mandat onéreux ou d'une autre activité lucrative par un magistrat judiciaire permanent doit être
-annoncée.
-Art. 4
-Procédure d'annonce
-1
-L'annonce est adressée au président du Tribunal cantonal. Elle contient les indications nécessaires sur la nature et l'objet
-de l'activité accessoire, ainsi que sur le temps probablement nécessaire à son exécution.
-Art. 5
-Contrôle
-1
-Le secrétaire général tient un rôle des activités accessoires annoncées. Le rôle n'est pas public.
-2
+###### Art. 1 Champ d'application
 
-La Cour administrative peut exiger des magistrats judiciaires permanents des renseignements sur le temps consacré à une
-activité accessoire annoncée.
-3
+<sup>1</sup> Le présent règlement définit les conditions auxquelles les magistrats professionnels (art. 17 al. 1er LOJV[^1] ) peuvent exercer une autre activité lucrative.
 
-La résiliation ou la fin d'un mandat onéreux ou de toute autre activité lucrative doit être annoncée au président du Tribunal
-cantonal. Le magistrat judiciaire permanent indique alors les revenus perçus.
-Art. 6
-Devoir de cession
-1
-Les revenus provenant d'activités accessoires appartiennent au magistrat judiciaire permanent, sous réserve de l'alinéa 3.
-2
+###### Art. 2 Principe
 
-Le décompte des revenus est établi une fois par année. Il n'est pas tenu compte des indemnités pour frais. Lorsqu'un
-mandat s'étend sur plusieurs années, les revenus sont répartis par année d'exercice du mandat.
-3
+<sup>1</sup> Les magistrats professionnels ne peuvent participer à aucune autre activité lucrative qui soit de nature à nuire à l'exercice de leur charge, à compromettre leur situation officielle, à gêner leur indépendance ou à les empêcher de se consacrer à leur fonction.
 
-Le magistrat judiciaire permanent qui réalise globalement, au cours d'une année déterminée, grâce à ses gains provenant
-d'activités accessoires et à son traitement, un revenu net supérieur à cent dix pour cent du montant de son traitement net
-doit céder l'excédent à la caisse de l'Etat de Vaud.
-Art. 7
-Magistrats judiciaires à temps partiel
-1
-Les dispositions qui précèdent s'appliquent par analogie aux magistrats judiciaires à temps partiel, à l'exception de l'article
-6.
-Art. 8
-Dispositions transitoires
-1
-Les activités accessoires en cours doivent être annoncées. Au surplus, le présent règlement leur est applicable dès son
-entrée en vigueur.
-Art. 9
-1
+###### Art. 3 Autres activités lucratives
 
-Le présent règlement entre en vigueur le 1er avril 1999.
+<sup>1</sup> Constitue une autre activité lucrative toute activité qu'un magistrat professionnel à plein temps ou à temps partiel exerce contre rémunération.
 
-Retour
+<sup>2</sup> La rédaction d'ouvrages ou de commentaires juridiques est assimilée à une autre activité lucrative.
 
-Table des matières > Aucun résultat
+###### Art. 4 Annonce
 
-Aucun résultat
+<sup>1</sup> Toute autre activité lucrative doit être annoncée.
 
-Tableau des modifications (RAMOJ)
+<sup>2</sup> L'obligation d'annonce vaut tant pour le début d'une activité que pour sa modification.
 
-173.01.4
+<sup>3</sup> L'annonce est adressée au président du Tribunal cantonal. Elle contient les indications nécessaires sur la nature et l'objet de l'activité, ainsi que sur le temps probablement nécessaire à son exécution.
 
-en vigueur
-Etat au 01.04.2004
+###### Art. 5 Autorisation[^2]
 
-lien vers actes liés
+<sup>1</sup> L'exercice des autres activités lucratives est soumis à l'autorisation préalable du Tribunal cantonal.
 
-Règlement sur les activités diverses des magistrats permanents de l'ordre
-judiciaire (RAMOJ)
-lien vers acte en vigueur
+###### Art. 6 Contrôle
 
-du 09.03.1999
+<sup>1</sup> Le secrétaire général tient un rôle des autres activités lucratives autorisées. Le rôle n'est pas public.
 
-(RA/FAO 1999 112)
+<sup>2</sup> Le Tribunal cantonal peut exiger des magistrats professionnels des renseignements sur le temps consacré à une autre activité lucrative autorisée.
 
-Entrée en vigueur le 01.04.1999
+<sup>3</sup> La fin d'une autre activité lucrative doit être annoncée au président du Tribunal cantonal.
 
-(RA/FAO 1999 112)
+###### Art. 7 Obligation de remise
 
-173.01.4
+<sup>1</sup> Les revenus provenant d'autres activités lucratives appartiennent au magistrat professionnel, sous réserve de l'alinéa 2.
 
-Tableau des commentaires (RAMOJ)
+<sup>2</sup> Le magistrat qui réalise globalement, au cours d'une année déterminée, grâce à ses gains provenant d'autres activités lucratives et à son traitement calculé sur la base d'une fonction exercée à plein temps, un revenu net supérieur à cent vingt pour cent du montant de ce traitement net doit verser l'excédent à l'Etat de Vaud. Il n'est pas tenu compte des indemnités pour frais.
 
-en vigueur
+<sup>3</sup> Les droits d'auteur ne sont pas soumis à l'alinéa 2 ci-dessus.
 
-lien vers acte en vigueur
+<sup>4</sup> Le décompte des revenus, y compris les droits d'auteur, est établi à la fin de chaque année civile. Il est adressé au président du Tribunal cantonal.
 
-Règlement sur les activités diverses des magistrats permanents de l'ordre
-judiciaire (RAMOJ)
-du 09.03.1999
-Préambule
-Comm. A :
+###### Art. 8 Dispositions transitoires
 
-Art. 1
+<sup>1</sup> Les autres activités lucratives en cours doivent être annoncées et faire l'objet d'une autorisation. Le présent règlement leur est applicable dès son entrée en vigueur.
 
-lien vers article
+###### Art. 9 Entrée en vigueur
 
-Comm. A :
+<sup>1</sup> Le présent règlement entre en vigueur le 1er juillet 2008.
+
+<sup>2</sup> Il abroge le règlement du 9 mars 1999 sur les activités diverses des magistrats permanents de l'ordre judiciaire.
+
+[^1]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^2]: Historique: Modif. 1 du 26.05.2023 (Modification Al. 1; entrée en vigueur au 01.07.2023)
