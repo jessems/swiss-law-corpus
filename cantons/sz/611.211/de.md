@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Vollzugsverordnung zur Verordnung über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84977/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ vom 19. Oktober 2005,2
 
 beschliesst:
 I. Volksschule
-§1
+§13
 
 Klassengrösse
 
@@ -57,16 +57,15 @@ Halbklassen, für welche die Richtzahl 14 gilt. Für den Hauswirtschaftsunterric
 gilt die Richtzahl 16.
 3
 Werden die Richtzahlen während mehr als einem Jahr überschritten oder um
-mehr als 50 % unterschritten, so ist beim Erziehungsdepartement eine Genehmigung zur Führung dieser Klassen einzuholen.
+mehr als 50 % unterschritten, so ist beim Bildungsdepartement eine Genehmigung zur Führung dieser Klassen einzuholen.
 1
 
-§2
+§24
 
 Schulorte der Sekundarstufe I
 
 Die Sekundarstufe I wird in regionalen Mittelpunktschulen an folgenden Schulorten geführt:
-a) im Bezirk Schwyz: Schwyz, Oberarth, Ingenbohl, Muotathal, Steinen und
-Unteriberg;
+a) im Bezirk Schwyz: Schwyz, Oberarth, Ingenbohl, Muotathal, Steinen, Rothenthurm und Unteriberg;
 b) im Bezirk Gersau: Gersau (die erste und zweite Klasse);
 c) im Bezirk March: Lachen, Siebnen und Buttikon;
 d) im Bezirk Einsiedeln: Einsiedeln;
@@ -74,7 +73,7 @@ e) im Bezirk Küssnacht: Küssnacht;
 f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -146,7 +145,7 @@ d) spezielle Lerngruppen.
 2
 Auf der Sekundarstufe I werden die besonderen Klassen als Werkschule oder
 Stammklasse mit Grundansprüchen bezeichnet.
-§8
+§85
 
 Umfang
 
@@ -164,15 +163,15 @@ für den Pensenpool bereitgestellt werden.
 Fremdsprachige Schulkinder haben Anspruch auf Förderung in der Unterrichtssprache, sofern sie dem Unterricht nicht zu folgen vermögen. Für die besonderen Klassen zur Förderung und Integration fremdsprachiger Kinder sind pro
 Schulkind maximal 0.08 Lektionen für den Pensenpool bereitzustellen.
 5
-Das Amt für Volksschulen kann auf ein begründetes Gesuch hin Abweichungen
-vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
+Das Amt für Volksschulen und Sport kann auf ein begründetes Gesuch hin
+Abweichungen vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
 6
 Die Schulleitung kontrolliert die Einhaltung des Umfanges der festgelegten
 Förderangebote und prüft die angeordneten Massnahmen auf ihre Notwendigkeit
 und Wirksamkeit.
 1
 
-§9
+§96
 
 Zuweisung
 a) Integrative Förderung und besondere Klassen
@@ -182,10 +181,11 @@ erfolgt durch die Schulleitung auf Antrag der Klassenlehrperson und im Einverst�
 2
 Falls über die integrative Förderung oder den Besuch einer besonderen Klasse
 mit den Erziehungsberechtigten keine Einigung zustande kommt, entscheidet
-der Schulrat gestützt auf eine Abklärung des schulpsychologischen Beratungsdienstes und den Bericht der Klassenlehrperson.
+der Schulrat gestützt auf eine Abklärung der Abteilung Schulpsychologie und
+den Bericht der Klassenlehrperson.
 1
 
-§ 10
+§ 10 7
 
 b) Psychomotoriktherapie
 
@@ -194,11 +194,11 @@ nach Abklärung durch die zuständige Fachperson und im Einverständnis mit den
 Erziehungsberechtigten. Es kann zusätzlich eine ärztliche Begutachtung verlangt
 werden.
 2
-Die Klassenlehrperson oder der schulpsychologische Beratungsdienst können
-im Einverständnis mit den Erziehungsberechtigten Antrag auf Therapiezuweisung bei der Schulleitung stellen.
+Die Klassenlehrperson oder die Abteilung Schulpsychologie können im Einverständnis mit den Erziehungsberechtigten Antrag auf Therapiezuweisung bei der
+Schulleitung stellen.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -208,35 +208,38 @@ Einigung zustande kommt, entscheidet der Schulrat.
 3
 
 III. Sonderschulung
-§ 11
+§ 11 8
 
 Verfahren
 a) Abklärung
 
-Die im Zusammenhang mit einer Sonderschulung notwendigen Abklärungen
-führt der Dienst für Sonderschulung durch. Er schlägt die notwendigen sonderschulischen Massnahmen vor.
-2
-Die im Zusammenhang mit einer Sprachheilschulung notwendigen Abklärungen führt der Logopädische Dienst durch. Er schlägt die notwendigen Massnahmen vor.
 1
+Die im Zusammenhang mit einer Sonderschulung notwendigen Abklärungen
+führt die Abteilung Schulpsychologie durch. Sie schlägt die notwendigen sonderschulischen Massnahmen vor.
+2
+Die im Zusammenhang mit einer Sprachheilschulung notwendigen Abklärungen führt die Abteilung Logopädie durch. Sie schlägt die notwendigen Massnahmen vor.
 
-§ 12
+§ 12 9
 
 b) Zuweisung
 
-1
-Das Amt für Schuldienste entscheidet über die Zuweisung in eine Sonderschule oder über sonderschulische Massnahmen nach Anhören des Schulträgers und
-der Erziehungsberechtigten sowie gestützt auf den Antrag des Dienstes für Sonderschulung.
+Das Amt für Volksschulen und Sport entscheidet über die Zuweisung in eine
+Sonderschule oder über sonderschulische Massnahmen nach Anhören des
+Schulträgers und der Erziehungsberechtigten sowie gestützt auf den Antrag der
+Abteilung Schulpsychologie.
 2
-Die Zuweisung in eine Sprachheilschule erfolgt durch das Amt für Schuldienste
-nach Anhören des Schulträgers und der Erziehungsberechtigten sowie gestützt
-auf den Antrag des Logopädischen Dienstes.
+Die Zuweisung in eine Sprachheilschule erfolgt durch das Amt für Volksschulen
+und Sport nach Anhören des Schulträgers und der Erziehungsberechtigten sowie
+gestützt auf den Antrag der Abteilung Logopädie.
 3
-Das Amt für Schuldienste legt den Durchführungsort nach Anhören der Erziehungsberechtigten und des Schulträgers fest.
+Das Amt für Volksschulen und Sport legt den Durchführungsort nach Anhören
+der Erziehungsberechtigten und des Schulträgers fest.
 4
 Es entscheidet im gleichen Verfahren über die Aufhebung der Sonderschulung
 oder der sonderschulischen Massnahmen und kann in diesen Fällen nach Anhören des Schulträgers die Zuweisung in eine besondere Klasse direkt vornehmen.
+1
 
-§ 13 3
+§ 13 10
 
 Finanzierung
 a) Angebote im Bereich Sonderschulung
@@ -247,13 +250,13 @@ Der Regierungsrat kann zur Sicherung der Angebote im Bereich der Sonderschulung 
 b) Gemeindebeitrag
 
 Der Regierungsrat legt jährlich für das kommende Rechnungsjahr die notwendigen Bemessungsgrundlagen fest.
-§ 15
+§ 15 11
 
 c) Beitrag der Erziehungsberechtigten
 
+1
 Bei Sonderschulung in einer Tagesschule oder in einem Internat leisten die
 Erziehungsberechtigten einen Beitrag, der sich an den durchschnittlichen Aufwendungen einer Familie für die Verpflegung und Unterkunft eines Kindes orientiert.
-1
 
 4
 
@@ -262,6 +265,15 @@ Der Beitrag beträgt pro Jahr bei interner Schulung Fr. 2 700.-- und bei externe
 3
 Wenn ein Kind nicht das ganze Schuljahr in einer Sonderschule verbringt, wird
 der jährliche Beitrag anteilmässig nach Schulwochen berechnet.
+4
+Entrichtet die Invalidenversicherung bei interner Sonderschulung an die Erziehungsberechtigten eine halbe Hilflosenentschädigung und einen Kostgeldbeitrag
+gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung,12
+erhöht sich der Beitrag der Erziehungsberechtigten gemäss Abs. 1 um diese
+Beträge.
+5
+Die Erziehungsberechtigten erteilen der Sonderschule und dem zuständigen
+Amt Auskunft über die IV-Beiträge gemäss Abs. 4. Sie richten den erhaltenen
+Beitrag der Sonderschule aus oder ermächtigen die IV-Stelle zur direkten Auszahlung.
 2
 
 § 16
@@ -272,31 +284,25 @@ Erziehungsberechtigte haben die Mehrkosten der Sonderschulung zu übernehmen, di
 - sie eine andere Institution der vom zuständigen Amt festgelegten vorziehen;
 - sie eine Heimplatzierung dem externen Besuch einer Sonderschule oder der
 Durchführung von ambulanten Massnahmen vorziehen.
-§ 17
+§ 17 13
 
 Kantonale Sonderschulen
 a) Schulorte
 
-Der Kanton führt folgende Sonderschulen als unselbstständig öffentlichrechtliche Anstalten:
-- heilpädagogische Tagesschule in Schwyz;
-- heilpädagogische Tagesschule in Freienbach.
-§ 18
+Der Kanton führt folgende Sonderschulen als unselbständig öffentlich-rechtliche
+Anstalten:
+- Heilpädagogisches Zentrum in Schwyz;
+- Heilpädagogisches Zentrum in Freienbach.
+§ 18 14
 
 b) Schulrat
 
-Für die kantonalen Sonderschulen wird ein Schulrat eingesetzt, dem mindestens fünf Mitglieder angehören. Die Vorsteherin oder der Vorsteher des Amtes für
-Schuldienste präsidiert den Schulrat.
-2
-Der Schulrat nimmt folgende Aufgaben wahr:
-- langfristige Planung der Schulen;
-- Prüfung des Budgetentwurfs der Schulleitung und der Rechnung;
-- Vorbereitung der Anstellung der Schulleitung;
-- Entscheid über die Leitbilder;
-- Entscheid über die Organisationsstatute;
-- Entscheid über die Qualitätskonzepte.
-1
-
-§ 19
+Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des
+Schulrates wahr. Ihm kommen in dieser Funktion folgende Aufgaben zu:
+- Festlegung der Organisation der Schulen;
+- Genehmigung des Qualitätskonzepts;
+- Erlass von Hausordnungen.
+§ 19 15
 
 c) Schulleitung
 
@@ -306,19 +312,23 @@ nicht einem anderen Organ zugewiesen sind.
 Sie nimmt insbesondere folgende Aufgaben wahr:
 - Umsetzung des Bildungs- sowie des Leistungsauftrags;
 - Weiterentwickeln des Schulkonzepts;
-- Vorbereiten der langfristigen Planung der Schule;
-- Verwaltung der zugeteilten finanziellen Mittel;
-- Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
-Stellenplans;
-- Umsetzung des Qualitätskonzepts, insbesondere Beurteilung der Lehrpersonen sowie Förderung und Koordination der Weiterbildung der Lehrpersonen;
-- Zusammenarbeit mit den anderen kantonalen Sonderschulen.
+- Vorbereiten der langfristigen Planung der Schulangebote;
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
 611.211
+-
+
+Verwaltung der zugeteilten finanziellen Mittel;
+Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
+Stellenplans;
+Umsetzung der Qualitätskonzepte, insbesondere Beurteilung der Lehr- und
+Fachpersonen sowie Förderung und Koordination der Weiterbildung der Lehrund Fachpersonen;
+Zusammenarbeit mit den anderen kantonalen Sonderschulen.
+
 IV. Übergangs- und Schlussbestimmungen
 § 20
 
@@ -333,29 +343,21 @@ Förderung der Schulträger (ab Schuljahr 2010/2011) betragen die Faktoren für
 die integrative Förderung in Abweichung von § 8 Abs. 2 minimal 0.12 und maximal 0.2 Lektionen.
 1
 
-§ 21
-
-Amtsdauer
-
-Die Amtsdauer der nach bisherigem Recht bestellten Schulkommissionen der
-Heilpädagogischen Tagesschulen Innerschwyz und Ausserschwyz endet per
-31. Juli 2006.
+§ 21 16
 § 22
 
 Aufhebung und Änderung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss
 betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut)
-vom 18. Februar 19744 und die Verordnung über die Verteilung der Kosten der
-Sonderschulung vom 21. April 19985 aufgehoben.
+vom 18. Februar 197417 und die Verordnung über die Verteilung der Kosten der
+Sonderschulung vom 21. April 199818 aufgehoben.
 2
-Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 20026 wird wie folgt geändert:
+Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 200219 wird wie folgt geändert:
 1
 
 § 8a
-
 Weiterbildung
-
 1
 Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage
 Weiterbildung pro Jahr zu besuchen.
@@ -366,47 +368,73 @@ Lehrperson die Mehrkosten zu übernehmen.
 Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse und der Intensivweiterbildung trägt der Kanton.
 4
 Die Kursspesen tragen die teilnehmenden Lehrpersonen.
-
 § 8b
-
 Zusatzausbildung
-
+1
 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
 gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
-2
-An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens
-einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
-1
-
 6
 
 611.211
+
+An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens
+einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
+2
+
 § 23
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. August 20067 in Kraft.
+Dieser Beschluss tritt am 1. August 200620 in Kraft.
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
-
-GS 21-69 mit Änderung vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c).
+GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17.
+Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w) und vom 25. November 2008 (GS
+22-46).
+2
 SRSZ 611.210.
 3
-Fassung vom 11. Dezember 2007.
+Abs. 3 in der Fassung vom 17. Juni 2008.
 4
-GS 16-375.
+Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 5
-GS 19-304.
+Abs. 5 in der Fassung vom 17. Juni 2008.
 6
-GS 20-319.
+Abs. 2 in der Fassung vom 17. Juni 2008.
 7
-Abl 2006 1064. Änderung vom 11. Dezember 2007 ist am 1. Januar 2008 (Abl 2007 2402)
-in Kraft getreten.
-2
+Abs. 2 in der Fassung vom 17. Juni 2008.
+8
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+9
+Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
+10
+Fassung vom 11. Dezember 2007.
+11
+Abs. 4 und 5 neu eingefügt am 25. November 2008.
+12
+SR 831.20.
+13
+Fassung vom 17. Juni 2008.
+14
+Fassung vom 17. Juni 2008; Abs. 2 aufgehoben.
+15
+Abs. 2 in der Fassung vom 17. Juni 2008.
+16
+Aufgehoben am 17. Juni 2008.
+17
+GS 16-375.
+18
+GS 19-304.
+19
+GS 20-319.
+20
+Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
+2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339) und vom 25. November
+2008 am 1. Januar 2008 (Abl 2008 2503) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
