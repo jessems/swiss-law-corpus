@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.211"
 title: "Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82432/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ a) die Beantragung der Erteilung einer Aufenthaltsbewilligung in Härtefällen
 b) die Beantragung der Erteilung einer Aufenthaltsbewilligung von vorläufig
 Aufgenommenen (Art. 84 Abs. 5 AuG).
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -159,7 +159,7 @@ f) die nachträgliche Beurteilung der kurzfristigen Festhaltung auf Gesuch hin
 (Art. 73 Abs. 5 AuG).
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -209,8 +209,7 @@ III. Übergangs- und Schlussbestimmungen
 Ab 1. Juli 2008 gehen die in dieser Verordnung genannten Aufgaben des
 Militär- und Polizeidepartements (§ 2) und des Departements des Innern (§ 4)
 an das Volkswirtschaftsdepartement, jene der kantonalen Fremdenpolizei (§ 3)
-an das Amt für Migration und jene des KIGA (§ 5) an das Amt für Wirtschaft
-über.
+an das Amt für Migration und jene des KIGA (§ 5) an das Amt für Arbeit über.
 2
 Die Haft-, Straf- und Massnahmevollzugsverordnung (HSMV) vom 19. Dezember 200621 wird wie folgt geändert:
 1
@@ -238,14 +237,14 @@ Inkrafttretens dieser Verordnung aufgehoben.
 
 Inkraftsetzung
 
+1
 Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bundesrat 23 am 1. Januar 1990 in Kraft.24
 2
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-1
 
 1
 GS 18-70 mit Änderungen vom 21. März 1995 (GS 19-35), vom 5. November 2002 (GS 20331), vom 13. Januar 2004 (GS 20-507), vom 6. April 2004 (GS 20-508), vom 12. Dezember
-2006 (GS 21-104) und vom 18. Dezember 2007 (GS 21-169)..
+2006 (GS 21-104), vom 18. Dezember 2007 (GS 21-169) und vom 17. Juni 2008 (GS 22-22a).
 2
 Erlasstitel in der Fassung vom 18. Dezember 2007.
 3
@@ -266,7 +265,7 @@ Fassung vom 18. Dezember 2007; Abs. 3 Bst. l und m aufgehoben.
 10
 Fassung vom 18. Dezember 2007; Abs. 3 aufgehoben.
 11
-Fassung vom 18. Dezember 2007.
+Fassung vom 17. Juni 2008.
 12
 Fassung vom 18. Dezember 2007.
 13
@@ -288,22 +287,24 @@ Fassung vom 18. Dezember 2007.
 Fassung vom 18. Dezember 2007.
 20
 Fassung vom 18. Dezember 2007.
+21
+SRSZ 250.311; GS 21-106.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
 111.211
-21
+22
 
-SRSZ 250.311; GS 21-106.
 GS 15-293.
-23
 Vom Bundesrat genehmigt am 4. Oktober 1990.
 24
 Änderungen vom 5. November 2002 sind am 15. November 2002 (Abl 2002 1890), vom 13.
 Januar 2004 am 1. Februar 2004 (Abl 2004 77), vom 6. April 2004 am 16. April 2004 (Abl
-2004 610), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2172) und vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 33) in Kraft getreten.
-22
+2004 610), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2172), vom 18. Dezember
+2007 am 1. Januar 2008 (Abl 2008 33) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008
+1339) in Kraft getreten.
+23
 
 6
