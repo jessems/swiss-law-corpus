@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Verordnung vom 13. Dezember 1999 über das Plangenehmigungsverfahren für militärische Bauten und Anlagen (Militärische Plangenehmigungsverordnung, MPV)"
 short: "MPV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-15-20000101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-15-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 über das Plangenehmigungsverfahren für militärische
 Bauten und Anlagen
 (Militärische Plangenehmigungsverordnung, MPV)
-vom 13. Dezember 1999 (Stand am 18. Januar 2000)
+vom 13. Dezember 1999 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 126–130 und 151 Absatz 4 des Militärgesetzes vom
-3. Februar 1995 1 (MG),
+3. Februar 19951 (MG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -66,9 +66,8 @@ Verfahrensarten und anwendbares Recht
 
 kann auch Teile des Enteignungsverfahrens umfassen (kombiniertes Verfahren).
 AS 2000 69
-SR 510.10
-
 1
+SR 510.10
 
 1
 
@@ -79,11 +78,14 @@ Organisation und Verwaltung
 2 Das vereinfachte Plangenehmigungsverfahren wird in den in Artikel 128 Absätze 1
 
 und 2 MG vorgesehenen Fällen angewendet.
-3 Subsidiär gelten die Vorschriften des Verwaltungsverfahrensgesetzes2.
+3 Subsidiär
+
+gelten die Vorschriften des Verwaltungsverfahrensgesetzes vom
+20. Dezember 19682.
 4 Soweit zivile Nutzungen dem militärischen Plangenehmigungsverfahren unterlie-
 
 gen, gelten die materiellen Bestimmungen des Raumplanungsrechts, insbesondere
-die Artikel 22 und 24 des Raumplanungsgesetzes vom 22. Juni 1979 3.
+die Artikel 22 und 24 des Raumplanungsgesetzes vom 22. Juni 19793.
 Art. 4
 
 Schutz militärischer Anlagen
@@ -123,10 +125,11 @@ Art. 6
 
 Sachplan Militär
 
-1 Das VBS stellt die Grobplanung und -abstimmung von militärischen Vorhaben,
+1 Das VBS stellt die Grobplanung und -abstimmung von militärischen Vorhaben, die
 
-die sich erheblich auf Raumordnung und Umwelt auswirken, mittels Sachplan Militär sicher. Ausgenommen sind Vorhaben, auf die das Bundesgesetz vom 23. Juni
-19504 über den Schutz militärischer Anlagen anwendbar ist.
+sich erheblich auf Raumordnung und Umwelt auswirken, mittels Sachplan Militär
+sicher. Ausgenommen sind Vorhaben, auf die das Bundesgesetz vom 23. Juni 19504
+über den Schutz militärischer Anlagen anwendbar ist.
 2 Die Festsetzung eines Vorhabens im Sachplan Militär hat grundsätzlich vor Ein-
 
 reichung des Plangenehmigungsgesuchs zu erfolgen.
@@ -157,9 +160,9 @@ Militärische Plangenehmigungsverordnung
 
 510.51
 
-5 Die Genehmigungsbehörde sorgt für die Koordination von Sachplan- und Plange-
+5 Die Genehmigungsbehörde sorgt für die Koordination von Sachplan- und Plan-
 
-nehmigungsverfahren.
+genehmigungsverfahren.
 
 2. Kapitel: Ordentliches Plangenehmigungsverfahren
 1. Abschnitt: Vorprüfung
@@ -193,9 +196,9 @@ f.
 Angaben darüber, ob Massnahmen zum Arbeitnehmerschutz notwendig sein
 könnten.
 
-2 Auf Grund der eingereichten Unterlagen befindet die Genehmigungsbehörde ins-
+2 Auf Grund der eingereichten Unterlagen befindet die Genehmigungsbehörde insbe-
 
-besondere über:
+sondere über:
 a.
 
 das anwendbare Verfahren;
@@ -229,6 +232,7 @@ Einreichung des Gesuchs
 1 Das
 
 Gesuch mit sämtlichen erforderlichen Unterlagen ist der Genehmigungsbehörde in der Regel in achtfacher Ausfertigung frühzeitig einzureichen.
+
 2 Die Genehmigungsbehörde kann verlangen, dass die Unterlagen ergänzt oder über-
 
 arbeitet werden.
@@ -275,8 +279,7 @@ Massstab 1:100;
 g.
 
 Umweltverträglichkeitsbericht im Sinne der Verordnung vom 19. Oktober
-19886 über die Umweltverträglichkeitsprüfung oder Bericht über die Auswirkungen von Bau und Betrieb auf Raumordnung und Umwelt sowie diesbezüglich vorgesehene Massnahmen, einschliesslich allfälliger Untersuchungsergebnisse über Altlasten, Lärm-, Boden-, Luft-, Gewässerbelastungen und Risikoanalysen nach der Störfallverordnung vom 27. Februar
-19917;
+19886 über die Umweltverträglichkeitsprüfung oder Bericht über die Auswirkungen von Bau und Betrieb auf Raumordnung und Umwelt sowie diesbezüglich vorgesehene Massnahmen, einschliesslich allfälliger Untersuchungsergebnisse über Altlasten, Lärm-, Boden-, Luft-, Gewässerbelastungen und Risikoanalysen nach der Störfallverordnung vom 27. Februar 19917;
 
 h.
 
@@ -390,7 +393,6 @@ enthalten.
 5
 
 510.51
-
 Art. 15
 
 Organisation und Verwaltung
@@ -427,10 +429,10 @@ Art. 18
 
 Anhörung der Fachbehörden des Bundes
 
-1 Das
+1 Das Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62a
 
-Anhörungs- und das Bereinigungsverfahren richten sich nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 19979.
+und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
+19979.
 2 Die Genehmigungsbehörde unterbreitet den Fachbehörden des Bundes die Stel-
 
 lungnahmen der Kantone und Gemeinden sowie die Einsprachen und Anregungen
@@ -443,9 +445,9 @@ Fristen
 1 Aus wichtigen Gründen kann die Genehmigungsbehörde die Anhörungsfristen ver-
 
 längern.
-2 Abweichende Fristen
+2 Abweichende
 
-nach der Verordnung vom 19. Oktober 198810 über die
+Fristen nach der Verordnung vom 19. Oktober 198810 über die
 Umweltverträglichkeitsprüfung bleiben vorbehalten.
 
 9
@@ -466,6 +468,7 @@ Art. 20
 
 Genehmigungsbehörde stellt den Sachverhalt fest. Sie kann insbesondere
 Augenscheine anordnen.
+
 2 Sie kann Einigungsverhandlungen einberufen. Sie vermittelt zwischen den Par-
 
 teien.
@@ -516,11 +519,8 @@ Art. 24
 
 Aussteckung
 
-Die Aussteckung wird vom Gesuchsteller vorgenommen und richtet sich
-nach Artikel 126c MG. Bei Hochbauten oder wenn die Einwirkungen auf die nicht
-enteigneten Grundstücksteile und Nachbargrundstücke sowie auf die öffentlichen
-Wege und Einrichtungen anders nicht leicht beurteilt werden können, hat er Profile
-aufzustellen.
+Die Aussteckung wird vom Gesuchsteller vorgenommen und richtet sich nach Artikel 126c MG. Bei Hochbauten oder wenn die Einwirkungen auf die nicht enteigneten Grundstücksteile und Nachbargrundstücke sowie auf die öffentlichen Wege und
+Einrichtungen anders nicht leicht beurteilt werden können, hat er Profile aufzustellen.
 Art. 25
 
 Einsprachen, Begehren und Forderungen
@@ -537,7 +537,7 @@ Begehren, die eine Planänderung bezwecken;
 
 c.
 
-Begehren nach den Artikeln 7–10 EntG 12;
+Begehren nach den Artikeln 7–10 EntG12;
 
 d.
 
@@ -548,7 +548,7 @@ Art. 26
 Abgekürztes Verfahren
 
 Die Genehmigungsbehörde kann die Durchführung des abgekürzten Verfahrens
-nach den Artikeln 33 und 34 EntG 13 bewilligen.
+nach den Artikeln 33 und 34 EntG13 bewilligen.
 Art. 27
 
 Einigungsverfahren
@@ -597,7 +597,7 @@ allenfalls den Entscheid über die Umweltverträglichkeit;
 b.
 
 die Entscheide über die im Einigungsverfahren streitig gebliebenen Einsprachen gegen Enteignungen sowie über Planänderungsbegehren und Begehren
-nach den Artikeln 7–10 EntG 15;
+nach den Artikeln 7–10 EntG15;
 
 c.
 
@@ -668,7 +668,6 @@ SR 711
 9
 
 510.51
-
 Art. 32
 
 Organisation und Verwaltung
@@ -677,13 +676,20 @@ Nachträgliche Projektanpassungen
 
 Nachträgliche Projektanpassungen sind der Genehmigungsbehörde anzuzeigen. Bei
 wesentlichen Anpassungen ordnet sie ein neues Plangenehmigungsverfahren an.
+Art. 32a16
+
+Meldung des Bauabschlusses
+
+Die zuständige Stelle des VBS orientiert die für die Aufsicht über die amtliche
+Vermessung zuständige kantonale Stelle innert 30 Tagen nach Abschluss der Bauarbeiten über Veränderungen, die eine Nachführung der amtlichen Vermessung
+notwendig machen.
 
 6. Kapitel: Schlussbestimmungen
 Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. September 199516 über das Bewilligungsverfahren für
+Die Verordnung vom 25. September 199517 über das Bewilligungsverfahren für
 militärische Bauten und Anlagen wird aufgehoben.
 Art. 34
 
@@ -699,7 +705,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 16
+17
 
 10
 
+Eingefügt gemäss Anhang Ziff. 2 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
 [AS 1995 4784]
