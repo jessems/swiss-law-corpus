@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.110"
 title: "Verordnung über das Energiesparen bei Bauten und Anlagen"
 lang: "de"
-version: "2001-02-01"
-source: "https://www.lexfind.ch/tolv/83201/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16846"
 format: "pdf"
 ---
@@ -16,50 +16,55 @@ Verordnung über das Energiesparen bei Bauten und Anlagen
 
 (Vom 15. Dezember 1993)
 
-Der Kantonsrat des Kantons Schwyz,
-
-2
-
-3
-
-gestützt auf § 90 Bst. c des Planungs- und Baugesetzes (PBG), in Ausführung
-4
-des Energiegesetzes des Bundes (EnG), nach Einsicht in Bericht und Vorlage
+Der Kantonsrat des Kantons Schwyz,2
+gestützt auf § 90 Bst. c des Planungs- und Baugesetzes (PBG),3 in Ausführung
+des Energiegesetzes des Bundes (EnG),4 nach Einsicht in Bericht und Vorlage
 des Regierungsrates,
 
 beschliesst:
-I. Organisation
-§1
 
-5
+I. Organisation
+
+§15
 
 Regierungsrat
-
-1
 
 Der Regierungsrat erlässt die nach dieser Verordnung erforderlichen Ausführungsvorschriften.
 2
 Der Regierungsrat ist zuständig für die Festlegung der Anschlussbedingungen
 für unabhängige Produzenten in Streitfällen (Art. 7 Abs. 6 EnG) und die angemessene Reduktion der Vergütung in Einzelfällen (Art. 7 Abs. 4 EnG).
+1
+
 §2
 
 Departement
 
 Das vom Regierungsrat bezeichnete Departement ist für Energiefragen zuständig.
+
 §3
 
 Fachstelle
 
 Der Regierungsrat richtet eine Energiefachstelle ein, die Behörden und Private
 informiert und berät.
-§4
+
+§46
 
 Gemeinderat
 
-Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen,
-vollzieht der Gemeinderat die Vorschriften über eine sparsame und rationelle
-Energienutzung.
+1
+Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen, vollzieht der Gemeinderat die Vorschriften über eine sparsame und rationelle Energienutzung.
+2
+Werden zur Förderung der Energieeffizienz bauliche Massnahmen getroffen,
+die sich auf die Berechnung des Nutzungsmasses auswirken, so werden die
+dafür erforderlichen Grundflächen gegenüber einer konventionellen Bauweise
+nicht angerechnet.
 
+SRSZ 1.2.2009
+
+1
+
+420.110
 II. Anforderungen an den Wärmeschutz von Bauten und an haustechnische
 Anlagen
 §5
@@ -69,30 +74,24 @@ Anlagen
 Bauten, welche beheizt oder gekühlt werden, sowie haustechnische Anlagen
 sind so zu planen, auszuführen und zu betreiben, dass die Energie rationell und
 haushälterisch genutzt wird.
-SRSZ 1.2.2001
-
-1
-
-420.110
 §6
 
 2. Stand der Technik
 
 1
-
 Die gemäss dieser Verordnung notwendigen Massnahmen sind nach dem Stand
 der Technik auszuführen.
 2
 Der Regierungsrat legt den massgebenden Stand der Technik fest. Er stützt
 sich dabei in der Regel auf die minimalen Anforderungen der Normen und
 Richtlinien von Fachverbänden und Fachstellen.
+
 §7
 
 3. Wärmeschutz von Bauten
 a) Geltungsbereich
 
 1
-
 Die nachfolgenden Anforderungen gelten für Neubauten und nach § 75 Abs. 2
 PBG baubewilligungspflichtige Umbauten und Umnutzungen von bestehenden
 Gebäuden, welche beheizt oder gekühlt werden.
@@ -102,6 +101,7 @@ noch kein Baugesuch eingereicht worden ist.
 3
 Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen,
 gelten als Neubauten und haben die Anforderungen für Neubauten zu erfüllen.
+
 §8
 
 b) Ausnahmen
@@ -114,8 +114,6 @@ b) Fahrnisbauten (Hütten, Buden, Baracken).
 
 c) Nachweis des Wärmeschutzes
 
-1
-
 Für den Nachweis eines ausreichenden Wärmeschutzes sind unter Vorbehalt
 von Absatz 2 folgende zwei Verfahren zugelassen:
 a) Einhaltung einer Systemanforderung in Form eines spezifischen Heizenergiebedarfs, wobei von den Einzelanforderungen abgewichen werden darf.
@@ -125,22 +123,25 @@ Teile der Gebäudehülle.
 Bei Neubauten ist der Nachweis der Einzelanforderungen nur zulässig, wenn
 das Flächenverhältnis aller lichtdurchlässigen Bauteile zur Energiebezugsfläche
 (Af/EBF) 20 % nicht überschreitet.
-3
+1
+
+2
+
+420.110
 Der Regierungsrat erlässt Bestimmungen über das Berechnungsverfahren und
 die einzuhaltenden Werte.
+3
+
 § 10
-1
 
 d) Erleichterungen
 
+1
 Erleichterungen bei den Anforderungen an den Wärmeschutz können von der
 zuständigen Baubewilligungsbehörde zugelassen werden für:
 a) Bauten, die auf weniger als 10° C beheizt werden;
 b) Bauten, die höchstens während dreier Jahre beheizt oder gekühlt werden
 (provisorische Bauten);
-2
-
-420.110
 c) denkmalpflegerisch schützenswerte Bauten, falls das Erscheinungsbild
 beeinträchtigt würde;
 d) Bauten und Anlagen mit spezieller Nutzung wie Gewächshäuser oder Kühlräume;
@@ -152,6 +153,7 @@ einem sinnwidrigen Ergebnis führen würde.
 2
 Gesuche für Erleichterungen nach Abs. 1 haben einen bauteilbezogenen
 Nachweis der Problemlage sowie einen objektbezogenen Vorschlag für angemessene Wärmeschutzmassnahmen zu enthalten.
+
 § 11
 
 4. Haustechnische Anlagen
@@ -162,21 +164,15 @@ a) Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung
 von Wärme, Kälte, Warmwasser und Raumluft;
 b) Erneuerung oder Änderung haustechnischer Anlagen, soweit es technisch
 und betrieblich möglich und der Aufwand verhältnismässig ist.
-§ 12
-
-6
+§ 12 7
 
 b) Dimensionierung
 
 Die Dimensionierung, Ausstattung und Ausrüstung von haustechnischen Anlagen
 hat nach dem Stand der Technik zu erfolgen.
-§ 13
-
-7
+§ 13 8
 
 c) Wärmeerzeugung und -speicherung
-
-1
 
 Wärmeerzeuger, Wassererwärmer, Warmwasser- und Wärmespeicher, für die
 nach Bundesrecht keine Anforderungen bestehen, müssen die vom Regierungsrat festgelegten Anforderungen erfüllen.
@@ -187,12 +183,18 @@ ausnützen können, soweit dies technisch und betrieblich sinnvoll ist.
 Wassererwärmer sind für eine Betriebstemperatur von max. 60° C auszulegen.
 Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder
 hygienischen Gründen höher sein muss.
+1
+
+SRSZ 1.2.2009
+
+3
+
+420.110
 § 14
 
 d) Wärmeverteilung
 
 1
-
 Die Vorlauftemperaturen für die Raumheizung dürfen bei der massgebenden
 Auslegetemperatur höchstens 60° C betragen. Höhere Vorlauftemperaturen sind
 zulässig, sofern nachgewiesen wird, dass der jährliche Energieverbrauch nicht
@@ -200,21 +202,14 @@ zunimmt.
 2
 Verteilleitungen und Armaturen für die Heizung, ausgenommen Umwälzpumpen und Mischventile, sind in unbeheizten Räumen und im Freien durchgehend
 gegen Wärmeverluste zu dämmen.
-SRSZ 1.2.2001
-
 3
-
-420.110
-3
-
 Verteilleitungen, Armaturen und Leitungen von Zirkulationssystemen sowie
 solche mit Begleitheizungen für die Warmwasserversorgung, ausgenommen
 Umwälzpumpen und Mischventile, sind in allen Räumen und im Freien durchgehend gegen Wärmeverluste zu dämmen.
 4
 Der Regierungsrat regelt die Einzelheiten und bestimmt die Ausnahmen.
-§ 15
 
-8
+§ 15 9
 
 e) Steuerung und Regelung
 
@@ -226,13 +221,9 @@ f) Abwärmenutzung
 
 In Bauten anfallende Abwärme, wie durch Erzeugung von Kälte oder aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch und
 betrieblich sinnvoll und wirtschaftlich tragbar ist.
-§ 17
-
-9
+§ 17 10
 
 g) Mechanische Entlüftungen, Lüftungstechnische Anlagen
-
-1
 
 Der Bedarf für Kühlung und Befeuchtung der Raumluft ist nachzuweisen.
 Für Räume mit lüftungstechnischen Anlagen, die eine unterschiedliche Nutzung oder verschiedene Betriebszeiten aufweisen, sind Einrichtungen zu installieren, die einen individuellen Betrieb ermöglichen.
@@ -245,53 +236,49 @@ lüftungstechnischen Anlagen mit Wärmerückgewinnung auszurüsten sind.
 5
 Auf Einrichtungen, die einen individuellen Betrieb der Lüftungsanlage gemäss
 Abs. 2 ermöglichen, kann verzichtet werden, wenn die Lüftungsanlage im Bereich des natürlichen Luftwechsels betrieben wird.
+1
 2
 
 § 18
 
 h) Betrieb und Unterhalt
 
-1
-
 Haustechnische Anlagen sind fachgerecht in Betrieb zu setzen, einzuregeln
 und mit einer vollständigen Betriebsdokumentation zu versehen.
 2
 Haustechnische Anlagen müssen abgenommen werden. Das Abnahmeprotokoll
 bestätigt die Einhaltung der energierechtlichen Vorschriften. Es ist der zuständigen Behörde auf Verlangen einzureichen.
-§ 19
 1
-
-10
-
-i) Wärmenutzung bei mit fossilen Brennstoffen betriebenen
-Elektrizitätserzeugungsanlagen
-
-Bewilligungspflichtig ist der Bau neuer oder die Änderung stationärer Elektrizitätserzeugungsanlagen, die mit fossilen Brennstoffen betrieben werden, mit
-mehr als 100 kW elektrischer Leistung und mehr als 50 Betriebsstunden pro
-Jahr, Betrieb zur Notstromversorgung bei Netzausfall nicht eingerechnet.
 
 4
 
 420.110
-2
+§ 19 11
 
+i) Wärmenutzung bei mit fossilen Brennstoffen betriebenen
+Elektrizitätserzeugungsanlagen
+
+Bewilligungspflichtig ist der Bau neuer oder die Änderung stationärer
+Elektrizitätserzeugungsanlagen, die mit fossilen Brennstoffen betrieben werden,
+mit mehr als 100 kW elektrischer Leistung und mehr als 50 Betriebsstunden pro Jahr, Betrieb zur Notstromversorgung bei Netzausfall nicht eingerechnet.
+2
 Das vom Regierungsrat bezeichnete Amt erteilt die Bewilligung, wenn:
 a) die Wärme fachgerecht und weitgehend genutzt wird, oder
 b) die Anlage über keine oder eine ungenügende Verbindung zum öffentlichen
 Elektrizitätsnetz verfügt.
-§ 20
+1
 
-11
+§ 20 12
 
 k) Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-
-1
 
 Neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung mit fünf
 und mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs (Heizenergie und Warmwasser) auszurüsten.
 2
-Bestehen in Bauten und Gebäudegruppen mit zentraler Wärmeversorgung die
-erforderlichen messtechnischen Einrichtungen, sind die Kosten für den Wärmeverbrauch (Heizenergie und Warmwasser) zu mindestens 60 % nach dem tatsächlichen Verbrauch der einzelnen Nutzeinheiten abzurechnen.
+Bestehen in Bauten und Gebäudegruppen mit zentraler Wärmeversorgung
+die erforderlichen messtechnischen Einrichtungen, sind die Kosten für den
+Wärmeverbrauch (Heizenergie und Warmwasser) zu mindestens 60 % nach
+dem tatsächlichen Verbrauch der einzelnen Nutzeinheiten abzurechnen.
 3
 Beheizte Räume sind mit Einrichtungen zu versehen, die es ermöglichen, die
 Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizung mit einer
@@ -300,31 +287,32 @@ Vorlauftemperatur von höchstens 35°C beheizt werden.
 Von der Ausrüstungs- und Abrechnungspflicht nach Abs. 1 und 2 befreit sind
 Bauten:
 a) deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 20
-2
-Watt pro m Energiebezugsfläche beträgt;
+Watt pro m2 Energiebezugsfläche beträgt;
 b) mit einem Anteil von mindestens 50 Prozent erneuerbarer Energie am Energiebedarf für Heizung und Warmwasser;
-2
-c) bei Einhaltung des MINERGIE-Standards (Wohnbauten: 45 kWh/m a,
-2
-Dienstleistungsbauten: 40 kWh/m a).
+c) bei Einhaltung des MINERGIE-Standards (Wohnbauten: 45 kWh/m2a,
+Dienstleistungsbauten: 40 kWh/m2a).
 5
 Der Regierungsrat regelt die Einzelheiten.
-§ 20a
+1
 
-12
+§ 20a 13
 
 l) Beheizte Freiluftbäder
 
 1
-
 Der Bau neuer sowie der Ersatz und die wesentliche Änderung der technischen
 Einrichtungen bestehender beheizter Freiluftbäder mit einem Inhalt von mehr
-3
-als 30 m sind bewilligungspflichtig.
+als 30 m3 sind bewilligungspflichtig.
 2
 Heizungen von Freiluftbädern sind mit erneuerbaren Energien oder nicht anders nutzbarer Abwärme zu betreiben. Vom 1. Mai bis 30. September dürfen
 elektrische Wärmepumpen eingesetzt werden, in diesem Fall ist eine Abdeckung
 gegen Wärmeverluste erforderlich.
+
+SRSZ 1.2.2009
+
+5
+
+420.110
 III. Vollzug
 § 21
 
@@ -337,36 +325,27 @@ vollzogen.
 Nachweispflicht
 
 1
-
 Vor Erteilung der Baubewilligung ist der Nachweis zu leisten, dass die Vorschriften dieser Verordnung eingehalten werden.
-
-SRSZ 1.2.2001
-
-5
-
-420.110
 2
-
 Werden haustechnische Anlagen oder wesentliche Teile davon ausserhalb eines
 Baubewilligungsverfahrens ersetzt oder umgebaut, so ist der Nachweis mit dem
 feuerpolizeilichen Bewilligungsgesuch einzureichen.
+
 § 23
 
 Vollzugskompetenz
 
 1
-
 lst der Nachweis, dass die Vorschriften dieser Verordnung eingehalten werden,
 im Baubewilligungsverfahren zu leisten, so ist die Baubewilligungsbehörde für
 den Vollzug zuständig.
 2
 Ist der Nachweis ausserhalb eines Baubewilligungsverfahrens zu erbringen, so
 ist für den Vollzug jene Behörde zuständig, welche die feuerpolizeiliche Bewilligung erteilt.
+
 § 24
 
 Überprüfungs- und Kontrollpflicht
-
-1
 
 Die Vollzugsbehörde überprüft den Nachweis auf seine Vollständigkeit.
 Sie kontrolliert stichprobenweise, ob die Anforderungen dieser Verordnung
@@ -375,28 +354,30 @@ werden.
 3
 Die Vollzugsbehörde kann zur Erfüllung ihrer Kontrollaufgaben aussenstehende
 Fachleute beiziehen.
+1
 2
 
 IV. Schlussbestimmungen
-§ 25
+§ 25 14
 § 26
-
-13
 
 Referendum, Inkrafttreten
 
 1
-
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-14
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-1
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 15
 
-GS 18-363 mit Änderung vom 22. November 2000 (Abl 2000 1853).
+6
+
+420.110
+1
+GS 18-363 mit Änderungen vom 22. November 2000 (GS 19-641) und vom 19. September
+2007 (PBG, GS 21-146k).
+2
 Ingress in der Fassung vom 20. November 2000.
 3
 SRSZ 400.100.
@@ -405,32 +386,28 @@ SR 730.0.
 5
 Abs. 2 in der Fassung vom 22. November 2000.
 6
-Fassung vom 22. November 2000.
+Abs. 2 neu eingefügt am 19. September 2007.
 7
-Abs. 4 aufgehoben am 22. November 2000.
-8
-Abs. 2 aufgehoben am 22. November 2000.
-9
-Abs. 5 neu eingefügt am 22. November 2000.
-10
 Fassung vom 22. November 2000.
+8
+Abs. 4 aufgehoben am 22. November 2000.
+9
+Abs. 2 aufgehoben am 22. November 2000.
+10
+Abs. 5 neu eingefügt am 22. November 2000.
 11
 Fassung vom 22. November 2000.
 12
-Neu eingefügt am 22. November 2000.
-2
-
-6
-
-420.110
+Fassung vom 22. November 2000.
 13
-
-Aufgehoben am 20. November 2000.
-In Kraft getreten am 1. Januar 1995 (Abl 1994 994); Änderung vom 22. November 2000 am
-1. Februar 2001 (Abl 2001 92).
-
+Neu eingefügt am 22. November 2000.
 14
+Aufgehoben am 20. November 2000.
+15
+In Kraft getreten am 1. Januar 1995 (Abl 1994 994); Änderungen vom 22. November 2000
+am 1. Februar 2001 (Abl 2001 92) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008
+1314).
 
-SRSZ 1.2.2001
+SRSZ 1.2.2009
 
 7
