@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/29616/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "pdf"
 ---
@@ -115,17 +115,22 @@ notamment dans le domaine des publications officielles, et celles qui
 résultent de son statut de service central.
 3. Information
 Art. 7
-1 Les Directions veillent à l’information des personnes directement
+Les Directions veillent à l’information des personnes directement
 concernées par des actes importants, conformément à la législation sur la
 publication des actes législatifs.
 2 L’information du public et la publication sur l’Internet sont régies par la
 législation spéciale. Les articles 26, 30 et 31 al. 4 sont réservés.
+1
+
 CHAPITRE 2
 Déroulement des opérations
 1. Etude et rédaction des propositions
 Art. 8
+
 Opérations préliminaires
+
 1 Les Directions analysent la situation existante et évaluent les besoins
+
 ainsi que les principaux effets attendus de la législation envisagée.
 
 3
@@ -140,7 +145,7 @@ le niveau des règles à adopter ainsi que les implications prévisibles pour
 l’Etat, les communes et les milieux directement concernés dans le canton.
 Art. 9
 Etude
-1 Les Directions rassemblent les éléments de réflexion et les avis
+Les Directions rassemblent les éléments de réflexion et les avis
 pertinents, notamment par la procédure de coordination (art. 63 LOCEA).
 2 Elles s’assurent de la conformité du projet au droit supérieur ainsi que de
 son insertion harmonieuse dans la législation existante. Elles examinent
@@ -151,6 +156,8 @@ domaines comme la répartition des tâches Etat-communes, la famille, la
 santé, l’environnement ou l’énergie.
 4 Elles proposent des solutions efficaces et efficientes et, si nécessaire, des
 variantes.
+1
+
 Art. 10
 
 Rédaction
@@ -170,10 +177,13 @@ l’opportunité de constituer une équipe de rédaction comprenant, entre
 autres, des représentants de la Chancellerie d’Etat et du Service de
 législation.
 Art. 11
+
 Bilinguisme
+
 1 Les Directions établissent les textes dans les deux langues officielles et
+
 veillent à la concordance entre les versions linguistiques. La Chancellerie
-d’Etat en assure la vérification (art. 5 let. e et 15 al. 1 let. d).
+d’Etat en assure la vérification (art. 5 let. e et 15 let. d).
 2 Les documents internes à l’administration, en particulier les documents
 mis en consultation interne (art. 32s.), peuvent être rédigés dans une seule
 langue.
@@ -199,10 +209,14 @@ suivants.
 2 Les préavis et les autres modes particuliers de consultation prévus par la
 législation spéciale demeurent réservés.
 Art. 13
+
 Messages et rapports explicatifs
+
 1 Le contenu des messages du Conseil d’Etat au Grand Conseil est fixé par
+
 la législation sur le Grand Conseil.
 2 Les projets d’ordonnances d’une certaine importance sont accompagnés
+
 d’un rapport explicatif, qui, sous une forme succincte, mentionne au moins
 les éléments suivants :
 a) l’origine et la nécessité du projet ;
@@ -213,13 +227,12 @@ e) la conformité au droit supérieur.
 2. Soumission pour vérification
 Art. 14
 Remise
-Les Directions mettent les projets à la disposition de la Chancellerie
+1 Les Directions mettent les projets à la disposition de la Chancellerie
 d’Etat, dans les deux langues officielles, le plus tôt possible, mais au moins
 dix jours avant la date limite d’inscription à l’ordre du jour du Conseil
 d’Etat.
 2 La Chancellerie d’Etat peut accorder des dérogations pour des projets de
 faible ampleur ainsi que pour les documents qui accompagnent des projets.
-1
 
 5
 
@@ -297,13 +310,15 @@ Procédure de consultation
 1. Consultation externe
 Art. 22
 Principes
-1 Une procédure de consultation externe est ouverte pour associer les
+Une procédure de consultation externe est ouverte pour associer les
 milieux concernés à l’élaboration d’un acte d’une certaine importance et
 pour vérifier que le projet est matériellement correct et susceptible d’être
 bien accepté. Les cas prévus par la législation spéciale sont en outre
 réservés.
 2 Sont considérés comme d’une certaine importance notamment les projets
 visés par l’article 64 LOCEA, ceux dont l’exécution est confiée en grande
+1
+
 7
 
 Elaboration des actes législatifs – R
@@ -318,8 +333,11 @@ d’Etat. L’article 31, relatif aux consultations restreintes, est réservé.
 d’autorisation ; elle indique, le cas échéant, qu’elle entend recourir à une
 audience consultative et motive cette proposition (art. 27 al. 3).
 Art. 23
+
 Destinataires
+
 1 Le dossier de consultation est adressé aux milieux directement concernés
+
 par le projet, notamment aux organisations œuvrant au niveau cantonal
 dans le domaine concerné, et aux destinataires des consultations internes
 (art. 32 al. 2).
@@ -337,16 +355,23 @@ déterminé de communes ou pour l’ensemble des communes du canton sont
 4 La Chancellerie d’Etat gère un répertoire des destinataires ordinaires des
 consultations.
 Art. 24
+
 Autres intéressés
+
 1 Toute personne ou organisation peut consulter, auprès de la Direction
+
 concernée, les textes mis en consultation.
 2 Chaque Direction veille à ce que, dans ses domaines de compétence, les
+
 milieux concernés par le projet soient consultés ou informés de la
 consultation. Elle recueille en outre l’avis de ses unités et commissions
 concernées par le projet.
 Art. 25
+
 Dossier de consultation
+
 1 Le dossier de consultation est établi dans les deux langues officielles,
+
 sous forme imprimée et sous forme électronique.
 8
 
@@ -365,24 +390,34 @@ d) la liste des destinataires.
 d’exemplaires distribués ou ne diffuser certains documents que sous forme
 électronique.
 Art. 26
+
 Annonce
+
 1 La Chancellerie d’Etat annonce dans la Feuille officielle et sur l’Internet
+
 les consultations autorisées par le Conseil d’Etat.
-2 Avec le concours des Directions, elle établit deux fois par an une liste
-prévisionnelle des consultations pour les douze mois suivants.
+2…
+
 Art. 27
+
 Forme des réponses
+
 1 Les réponses sont fournies sous forme imprimée et signées ; elles sont, si
+
 possible, également fournies sous forme électronique.
 2 L’administration cantonale fournit d’ordinaire ses réponses uniquement
+
 par voie électronique. Les Directions se conforment en outre aux exigences
 de l’article 33 al. 3.
 3 Si la consultation est organisée, en tout ou partie, sous la forme d’une
 audience consultative, les opinions émises lors de l’audience font l’objet
 d’une transcription succincte.
 Art. 28
+
 Délai de réponse
-1 Le délai de réponse est de deux mois à compter de la date d’envoi des
+
+1 Le délai de réponse est de trois mois à compter de la date d’envoi des
+
 documents.
 2 La durée du délai peut être différente en cas d’urgence, ou en raison de la
 teneur ou de l’ampleur du projet. En outre, il est tenu compte de manière
@@ -390,18 +425,21 @@ appropriée des périodes usuelles de vacances.
 3 La Direction peut accorder une brève prolongation du délai, sur demande
 motivée. Si une prolongation est exclue par avance, il en est fait mention
 dans le courrier d’accompagnement.
+Art. 29
 
+Evaluation des résultats
+
+1 La Direction évalue les résultats de la consultation et décide de la suite à
+
+donner au projet.
 9
 
 Elaboration des actes législatifs – R
 
 122.0.21
 
-Art. 29
-Evaluation des résultats
-1 La Direction évalue les résultats de la consultation et décide de la suite à
-donner au projet.
 2 Si l’ampleur des réponses ou la portée de l’objet le justifie, elle établit en
+
 outre un bref rapport de synthèse qu’elle met à la disposition des
 destinataires de la consultation.
 Art. 30
@@ -409,8 +447,11 @@ Publicité
 Le dossier de consultation est disponible sur l’Internet dès l’envoi des
 documents aux destinataires.
 Art. 31
+
 Consultation restreinte
+
 1 La consultation peut être restreinte :
+
 a) lorsqu’elle porte sur un point technique particulier ;
 b) ou qu’elle ne concerne qu’un nombre très limité de destinataires
 externes à l’administration.
@@ -424,7 +465,7 @@ mentionnées dans la liste prévisionnelle des consultations.
 2. Consultation interne
 Art. 32
 Principes
-1 La Direction organise une procédure de consultation limitée à
+La Direction organise une procédure de consultation limitée à
 l’administration cantonale si le projet présente une certaine importance,
 mais n’a que des incidences mineures pour les organisations externes à
 l’administration.
@@ -432,6 +473,12 @@ l’administration.
 a) les Directions, la Chancellerie d’Etat, le Service de législation, le
 Bureau de l’égalité hommes-femmes et de la famille et l’Autorité
 cantonale de surveillance en matière de protection des données ;
+b) et, dans la mesure où le projet les concerne particulièrement, les autres
+services centraux, la Conférence des préfets et le Service des
+communes.
+3 Les Directions et la Chancellerie d’Etat recueillent l’avis de leurs unités
+et commissions concernées par le projet.
+1
 
 10
 
@@ -439,16 +486,12 @@ Elaboration des actes législatifs – R
 
 122.0.21
 
-b) et, dans la mesure où le projet les concerne particulièrement, les autres
-services centraux, la Conférence des préfets et le Service des
-communes.
-3 Les Directions et la Chancellerie d’Etat recueillent l’avis de leurs unités
-et commissions concernées par le projet.
 4 La consultation interne peut être étendue à des organes de l’Etat externes
+
 à l’administration.
 Art. 33
 Modalités
-1 La durée de la consultation est, d’ordinaire, de quatre semaines. Au
+La durée de la consultation est, d’ordinaire, de quatre semaines. Au
 surplus, l’article 28 est applicable par analogie.
 2 Le dossier de consultation est constitué conformément à l’article 25 al. 2.
 La consultation a lieu, autant que possible, par voie électronique.
@@ -458,6 +501,8 @@ pris l’avis pour rédiger leur réponse.
 donner au projet. Si l’ampleur des réponses ou la portée de l’objet le
 justifie, elle établit un bref rapport de synthèse qu’elle met à la disposition
 des destinataires de la consultation.
+1
+
 CHAPITRE 4
 Actes des autres autorités
 Art. 34
@@ -473,14 +518,15 @@ Abrogations
 Sont abrogés :
 a) l’arrêté du 10 octobre 1995 concernant l’examen de l’eurocompatibilité
 des textes législatifs (RSF 122.0.21) ;
+b) l’arrêté du 14 janvier 1958 créant un Service de législation (RSF
+122.23.41).
+
 11
 
 Elaboration des actes législatifs – R
 
 122.0.21
 
-b) l’arrêté du 14 janvier 1958 créant un Service de législation (RSF
-122.23.41).
 Art. 36
 
 Modifications
@@ -499,8 +545,11 @@ Le règlement du 22 août 2000 sur les subventions (RSub ; RSF 616.11) est
 modifié comme il suit :
 …
 Art. 39
+
 Droit transitoire
+
 1 La Chancellerie d’Etat et les Directions disposent d’un délai d’une année
+
 pour mettre en œuvre les règles concernant l’annonce et la publicité des
 consultations externes (art. 26 al. 1 et 30).
 2 Au surplus, les règles relatives à la consultation ne sont obligatoires que
