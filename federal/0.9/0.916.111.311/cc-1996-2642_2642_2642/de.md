@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 1. Juli 2007)
+(Stand am 1. Juli 2008)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -42,8 +42,8 @@ Verfahren vorgelegt wird.
 
 AS 1996 2642; BBl 1995 IV 1732
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen
+Ausgabe dieser Sammlung.
 2
 [AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70],
 [AS 1968 640], [AS 1972 487]
@@ -884,8 +884,9 @@ Verhältnis der Präambel zum Übereinkommen
 Die Präambel des Internationalen Getreideabkommens von 1995 ist Bestandteil dieses Übereinkommens.
 9
 
-Verlängert bis zum 30. Juni 2007 durch Beschluss des Internationalen Getreiderats vom
-13./14. Juni 2005 (AS 2005 2597) und bis zum 30. Juni 2009 durch den Beschluss des Internationalen Getreiderats vom 11. Juni 2007 (AS 2007 3349).
+Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005
+(AS 2005 2597) bis zum 30. Juni 2007 und durch den vom 11. Juni 2007 (AS 2007 3349)
+bis zum 30. Juni 2009.
 
 17
 
@@ -2182,16 +2183,18 @@ f)
 
 Bei Ausserkrafttreten dieses Übereinkommens bleibt der Ausschuss so lange
 weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle
-Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
+
 AS 1996 2643
-Verlängert bis zum 30. Juni 2007 durch Beschluss des Nahrungsmittelhilfe-Ausschusses
-vom 13./14. Juni 2005 (AS 2005 2597) sowie bis zum 30. Juni 2008 durch den Beschluss
-des Nahrungsmittelhilfe-Ausschusses vom 1. Juni 2007 (AS 2007 3349).
+Verlängert durch den Beschluss des Nahrungsmittelhilfe-Ausschusses vom 13./14. Juni
+2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den vom 11. Juni 2007 (AS 2007
+3349) bis zum 30. Juni 2008 und durch den vom 6. Juni 2008 (AS 2008 3763) bis zum 30.
+Juni 2009.
 
 Internationales Getreide-Abkommen
 
 0.916.111.311
 
+Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 g)
 
 Ein Mitglied kann am Ende jedes Jahres durch eine mindestens 90 Tage vor
@@ -2353,5 +2356,5 @@ Spanien
 Vereinigtes Königreich
 Vereinigte Staaten
 
-Der ausführliche Geltungsbereich wird mit dem endgültigen In-Kraft-Treten dieses
+Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
 Übereink. veröffentlicht werden.

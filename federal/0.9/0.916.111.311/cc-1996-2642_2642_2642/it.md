@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2007)
+(Stato 1° luglio 2008)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -888,8 +888,8 @@ poteri e esercita le funzioni necessarie a tale scopo.
 8
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
-13/14 giu. 2005 (RU 2005 2597) e fino al 30 giu. 2009 dalla Dec. del Consiglio
-internazionale dei cereali del 11 giu. 2007 (RU 2007 3349).
+13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
+internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349).
 
 17
 
@@ -1137,7 +1137,7 @@ Ungheria
 Comunità europea
 
 Il campo d’applicazione dettagliato sarà pubblicato all’entrata in vigore definitiva della
-Convenzione.
+Conv.
 
 Acc. internazionale sui cereali
 
@@ -2186,23 +2186,23 @@ convenzione sul commercio dei cereali del 1995 o una nuova convenzione
 sul commercio dei cereali sostitutiva di quest’ultima resti in vigore sino alla
 fine del periodo di proroga.
 
-c)
-
-Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
-impegni dei membri di cui all’articolo III, lettera e), potranno essere sottopo-
-
 RU 1996 2643
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
-13/14 giu. 2005 (RU 2005 2597) e fino al 30 giu. 2008 dalla Dec. del Consiglio
-internazionale dei cereali del 11 giu. 2007 (RU 2007 3349).
+13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2008 dalla Dec. del Consiglio
+internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349) e fino al 30 giu. 2009 dalla
+Dec. del Comitato dell’aiuto alimentare del 6 giu. 2008 (RU 2008 3763).
 
 Acc. internazionale sui cereali
 
 0.916.111.311
 
-sti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
+c)
+
+Se la presente convenzione verrà prorogata in virtù del presente articolo, gli
+impegni dei membri di cui all’articolo III, lettera e), potranno essere sottoposti a revisione da parte dei membri prima dell’entrata in vigore di ciascuna
 proroga. Gli impegni individuali, nella loro forma così riveduta, rimarranno
 invariati per l’intera durata di ciascuna proroga.
+
 d)
 
 L’applicazione delle presente convenzione sarà oggetto di costante verifica,
@@ -2249,7 +2249,6 @@ I testi della presente convenzione in lingua inglese, francese, russa e spagnola
 ugualmente fede.
 Fatto a Londra, il 13 aprile 1999.
 (Seguono le firme)
-
 16
 
 RU 1996 2642
@@ -2381,5 +2380,5 @@ Stati Uniti d’America
 Svezia
 Svizzera
 
-Il campo d’applicazione dettagliato sarà pubblicato quando la Convenzione sarà entrata
+Il campo d’applicazione dettagliato sarà pubblicato quando la Conv. sarà entrata
 definitivamente in vigore.
