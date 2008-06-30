@@ -1,34 +1,29 @@
 ---
 jurisdiction: "ZH"
 number: "812.31"
-title: "Verfügung der Direktion des Gesundheitswesens über die verschärfte Rezeptpflicht von Rohypnol ®"
+title: "Verfügung der Gesundheitsdirektion über die verschärfte Rezeptpflicht von Rohypnol®"
 lang: "de"
-version: "1984-02-27"
-source: "https://www.lexfind.ch/tolv/120217/de"
+version: "2008-07-01"
+source: "https://zh.odat.ch/cc/812.31-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21764"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-812.31
-Verfügung
-der Direktion des Gesundheitswesens
-über die verschärfte Rezeptpflicht von Rohypnol®
-(vom 27. Februar 1984)1
-Auf Antrag der kantonalen Drogenkommission sowie gestützt auf § 70
-des Gesetzes über das Gesundheitswesen vom 4. November 19622
-verfügt die Direktion des Gesundheitswesens:
-I. Das Hypnotikum Rohypnol® wird der verschärften Rezeptpflicht
-(NR, ne repetatur) unterstellt.
-II. Diese Verfügung tritt mit ihrer Veröffentlichung im Amtsblatt
-in Kraft.
-III. Veröffentlichung im Amtsblatt und in der Gesetzessammlung.
+Verfügung der Gesundheitsdirektion über die verschärfte Rezeptpflicht von Rohypnol
 
-1
-2
+# <sup>®</sup>
 
-OS 49, 29.
-810.1.
+(vom 30. Mai 2008)[^1]
 
-X. X. 03 - xx
+Die Gesundheitsdirektion,
 
-1
+gestützt auf Art. 68 a Abs. 3 der Verordnung über die Betäubungsmittel und die psychotropen Stoffe vom 29. Mai 1996[^2],
+
+verfügt:
+
+- I. Das Hypnotikum Rohypnol <sup>®</sup> wird der verschärften Rezeptpflicht (NR, ne repetatur) unterstellt.
+- II. Diese Verfügung tritt am 1. Juli 2008 in Kraft und ersetzt die Verfügung der Direktion des Gesundheitswesens über die verschärfte Rezeptpflicht von Rohypnol <sup>®</sup> vom 27. Februar 1984.
+
+[^1]: OS 63, 260.
+[^2]: SR 812.121.1.
