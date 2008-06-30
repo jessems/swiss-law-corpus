@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "461.11"
 title: "Ausführungsreglement zur Bundesgesetzgebung über die Förderung von Turnen und Sport in den Schulen"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/21198/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/21201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4838"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Vu l’ordonnance du Conseil fédéral du 26 juin 1972 concernant la loi
 fédérale sur l’encouragement de la gymnastique et des sports ;
 Vu l’ordonnance du Conseil fédéral du 20 décembre 1972 réglant l’octroi
 de subventions pour les places de sport ;
-Vu l’ordonnance du Département militaire fédéral du 21 décembre 1972
-sur l’éducation physique à l’école ;
+Vu l’ordonnance du Département militaire fédéral du 21 décembre 1972 sur
+l’éducation physique à l’école ;
 Vu l’ordonnance du Département militaire fédéral du 21 décembre 1972
 réglant l’octroi de subventions aux fédérations civiles de gymnastique et de
 sport, ainsi qu’à d’autres organisations sportives ;
@@ -37,20 +37,23 @@ Sur la proposition de la Direction de l’instruction publique et des cultes,
 Arrête :
 I. Dispositions générales
 Art. 1
+
 But
+
 Le présent règlement a pour but d’organiser et de promouvoir l’éducation
 physique et les sports dans les écoles du canton.
+Art. 2
 
+Haute surveillance
+
+La Direction de l’instruction publique, de la culture et du sport (ci-après : la
+Direction) veille, par le Service du sport, à l’application de la législation
 1
 
 Education physique et sport dans les écoles – R
 
 461.11
 
-Art. 2
-Haute surveillance
-La Direction de l’instruction publique, de la culture et du sport (ci-après :
-la Direction) veille, par le Service du sport, à l’application de la législation
 fédérale concernant la gymnastique et les sports dans les domaines
 suivants :
 a) l’éducation physique obligatoire et les camps de sport dans les écoles
@@ -64,8 +67,12 @@ leur équipement que leur financement.
 Art. 3 et 4
 ...
 Art. 5
+
 Inspecteur cantonal
-1 L’inspecteur cantonal de l’éducation physique et du sport (ci-après :
+
+1
+
+L’inspecteur cantonal de l’éducation physique et du sport (ci-après :
 l’inspecteur cantonal) a, sous réserve de compétences qui appartiennent à
 d’autres autorités cantonales ou communales, les attributions de
 surveillance immédiate, d’organisation, de coordination et d’administration
@@ -79,30 +86,28 @@ c) surveillance de l’exécution par les communes des obligations qui leur
 incombent ;
 d) surveillance du sport scolaire facultatif ;
 e) collaboration avec la Commission fédérale de gymnastique et des
-sports, l’Ecole fédérale de gymnastique et des sports et les
-Universités ;
+sports, l’Ecole fédérale de gymnastique et des sports et les Universités ;
 f) ...
 g) collaboration avec les organes chargés de l’information en matière
 d’éducation physique et de sports ;
-
+h) établissement périodique des rapports prévus par l’article 6 al. 3 de la
+loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports.
+2 L’inspecteur cantonal prend part en tant que membre aux séances de la
+Commission cantonale du sport et de l’éducation physique et de la
+Commission des constructions scolaires.
 2
 
 Education physique et sport dans les écoles – R
 
 461.11
 
-h) établissement périodique des rapports prévus par l’article 6 al. 3 de la
-loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports.
-2 L’inspecteur cantonal prend part en tant que membre aux séances de la
-Commission cantonale du sport et de l’éducation physique et de la
-Commission des constructions scolaires.
 II. Education physique obligatoire
 Art. 6
 Demi-journées ou journées de sport
 1 L’éducation physique est obligatoire pour les élèves des deux sexes.
 2 L’enseignement de cette discipline se donne à raison de trois leçons au
 moins par semaine dans les écoles enfantines, primaires et du cycle
-d’orientation, et dans les gymnases et les écoles normales.
+d’orientation, et dans les gymnases et la Haute Ecole pédagogique.
 2bis Transitoirement, mais au plus tard jusqu’au début de l’année scolaire
 2009/10, une réduction d’une leçon par semaine est applicable aux classes
 de troisième année des écoles du cycle d’orientation qui ne bénéficient pas
@@ -112,8 +117,8 @@ semaine et comprend l’enseignement de l’éducation physique, de la
 rythmique et du mouvement.
 2quater Transitoirement, tant que les infrastructures ne permettent pas
 l'enseignement de l’ensemble des leçons, une réduction d’une leçon par
-semaine est applicable aux classes des écoles du degré secondaire
-supérieur durant les deux dernières années de formation.
+semaine est applicable aux classes des écoles du degré secondaire supérieur
+durant les deux dernières années de formation.
 3 Les demi-journées ou journées de sport prévues par l’article premier al 2
 de l’ordonnance du Conseil fédéral du 26 juin 1972 concernant la loi
 fédérale sur l’encouragement de la gymnastique et des sports sont
@@ -127,32 +132,30 @@ Camps de sport
 sport prévus par l’article premier al. 2 de l’ordonnance du Conseil fédéral
 du 26 juin 1972 concernant la loi fédérale sur l’encouragement de la
 gymnastique et des sports.
+2 Les camps de sport sont organisés en accord avec le personnel enseignant,
+les autorités locales, l’inspecteur scolaire ou le directeur d’école. Leur
+programme est approuvé et contrôlé par l’inspecteur cantonal.
+3 Les camps de sport peuvent remplacer en tout ou en partie les demijournées ou les journées de sport prévues à l’article 6 du présent règlement.
 
 3
 
 Education physique et sport dans les écoles – R
 
-461.11
-
-2
-
-Les camps de sport sont organisés en accord avec le personnel
-enseignant, les autorités locales, l’inspecteur scolaire ou le directeur
-d’école. Leur programme est approuvé et contrôlé par l’inspecteur
-cantonal.
-3 Les camps de sport peuvent remplacer en tout ou en partie les demijournées ou les journées de sport prévues à l’article 6 du présent règlement.
 Art. 8
+
+461.11
 
 Contrôle des aptitudes physiques des élèves
 
 1 Les aptitudes physiques des élèves sont contrôlées, au moins une fois par
 
 an, selon les directives de l’inspecteur cantonal.
-
 2 Elles sont sanctionnées en fin de scolarité obligatoire par un examen.
 
 Art. 9
+
 Dispenses
+
 En cas de demande de dispense de leçons, d’examens ou de camps, un
 certificat médical peut être exigé.
 Art. 10
@@ -166,19 +169,34 @@ La moitié des indemnités versées aux moniteurs est supportée par la
 Confédération, le solde est réparti entre l’Etat et les communes selon les
 normes en vigueur dans les écoles primaires et le cycle d’orientation pour
 la prise en charge des traitements du personnel enseignant. L’Etat supporte
-seul le solde des indemnités versées aux moniteurs des gymnases et des
-écoles normales.
+seul le solde des indemnités versées aux moniteurs des gymnases et de la
+Haute Ecole pédagogique.
 3 Les cours annoncés au sport scolaire facultatif ne bénéficient pas des
 indemnités de Jeunesse et Sport.
 2
 
 III. Formation des enseignants
 Art. 11
+
 Formation pratique, théorique et didactique
-La formation pratique des élèves des écoles normales comporte, en
-principe, 3 heures par semaine. Une heure supplémentaire est consacrée
+
+La formation pratique des élèves de la Haute Ecole pédagogique comporte,
+en principe, 3 heures par semaine. Une heure supplémentaire est consacrée
 normalement, durant les deux dernières années, à la formation théorique et
 didactique des élèves.
+Art. 12
+Examen
+Le règlement des examens du brevet de capacité fixe les détails de
+l’examen prévu à l’article 13 de l’ordonnance du Département militaire
+fédéral du 21 décembre 1972 sur l’éducation physique à l’école.
+Art. 13
+
+Attribution de l’enseignement
+
+1 En règle générale, l’enseignement de l’éducation physique et des sports
+
+est confié, dans les classes primaires, au personnel enseignant, sous réserve
+de dispenses accordées par la Direction.
 
 4
 
@@ -186,32 +204,28 @@ Education physique et sport dans les écoles – R
 
 461.11
 
-Art. 12
-Examen
-Le règlement des examens du brevet de capacité fixe les détails de
-l’examen prévu à l’article 13 de l’ordonnance du Département militaire
-fédéral du 21 décembre 1972 sur l’éducation physique à l’école.
-Art. 13
-Attribution de l’enseignement
-1 En règle générale, l’enseignement de l’éducation physique et des sports
-est confié, dans les classes primaires, au personnel enseignant, sous réserve
-de dispenses accordées par la Direction.
-2 Dans le cycle d’orientation et dans les écoles secondaires du degré
+2
+
+Dans le cycle d’orientation et dans les écoles secondaires du degré
 supérieur, cet enseignement est dispensé par des maîtres titulaires d’un
 diplôme fédéral ou d’un diplôme reconnu par la Direction.
 Art. 14
+
 Cours de perfectionnement
+
+1
+
 L’inspecteur cantonal prévoit régulièrement des cours de
 perfectionnement à l’intention des enseignants.
 2 Ces cours sont organisés, en principe, par l’Association fribourgeoise
 d’éducation physique et de sports.
-1
-
 IV. Disposition finale
 Art. 15 à 18
 …
 Art. 19
+
 Entrée en vigueur
+
 Le présent règlement, qui entre en vigueur dès sa publication 1), sera publié
 dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en
 livrets.
