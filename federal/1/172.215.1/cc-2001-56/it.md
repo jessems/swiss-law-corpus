@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/56"
 title: "Ordinanza dell' 11 dicembre 2000 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/56/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-56-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale delle finanze
 (Org-DFF)
-dell’11 dicembre 2000 (Stato 1° maggio 2007)
+dell’11 dicembre 2000 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -370,7 +370,7 @@ b.
 
 la Cassa federale di compensazione;
 
-RS 613.1, 613.11, 613.12, 613.13, 613.14
+Vedi RS 613
 
 5
 
@@ -449,8 +449,8 @@ coordina le relazioni con i partner sociali.
 
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi
-ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
 
 Organizzazione del DFF
 
@@ -497,7 +497,7 @@ f.
 
 gestisce un servizio di consulenza sociale per il personale.
 
-Sezione 4:15...
+Sezione 4:15…
 Art. 14 a 16
 
 Sezione 5: Amministrazione federale delle contribuzioni
@@ -898,7 +898,8 @@ commercio e la pubblicità nel settore delle bevande spiritose;
 b.
 
 mette a disposizione delle amministrazioni pubbliche e dell’economia le basi
-e le informazioni destinate al promovimento e alla garanzia della qualità delle bevande distillate.
+e le informazioni destinate al promovimento e alla garanzia della qualità
+delle bevande distillate.
 
 Art. 27
 
@@ -947,14 +948,14 @@ valori mobiliari, la pubblicazione di partecipazioni importanti, le offerte pubb
 d’acquisto, i fondi d’investimento e le obbligazioni fondiarie.
 
 Sezione 4:22 Cassa pensioni della Confederazione PUBLICA
-Art. 30a
-1 La Cassa pensioni della Confederazione PUBLICA attua per i suoi membri la
+Art. 30a23
+1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
 
-previdenza professionale secondo la legge federale del 23 giugno 200023 sulla CPC.
-2 Essa
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200624 su
+PUBLICA.
+2 Adempie inoltre altri compiti che il Consiglio federale le affida in virtù dell’arti-
 
-adempie gli altri compiti che il Consiglio federale le affida in virtù
-dell’articolo 8 capoverso 4 della legge federale del 23 giugno 2000 sulla CPC.
+colo 3 capoverso 2 della legge del 20 dicembre 2006 su PUBLICA.
 
 Capitolo 4: Disposizioni finali
 Art. 31
@@ -968,9 +969,14 @@ OLOGA.
 22
 23
 
+24
+
 RS 211.423.4, 951.31, 952.0, 954.1
 Introdotta dal n. I dell’O del 25 giu. 2003 (RU 2003 2122)
-RS 172.222.0
+Nuovo testo giusta il n. II 1 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
+RS 172.222.1
 
 13
 
@@ -985,44 +991,44 @@ Diritto previgente: abrogazione
 Sono abrogati:
 a.
 
-l’ordinanza del 9 maggio 197924 sui compiti dei dipartimenti, dei gruppi e
+l’ordinanza del 9 maggio 197925 sui compiti dei dipartimenti, dei gruppi e
 degli uffici;
 
 b.
 
-l’ordinanza del 16 febbraio 198325 concernente la modificazione di normative connesse con la riorganizzazione dell’amministrazione federale;
+l’ordinanza del 16 febbraio 198326 concernente la modificazione di normative connesse con la riorganizzazione dell’amministrazione federale;
 
 c.
 
-l’ordinanza del 28 marzo 199026 sulla delega di competenze;
+l’ordinanza del 28 marzo 199027 sulla delega di competenze;
 
 d.
 
-il decreto del Consiglio federale del 13 ottobre 195127 che revoca la competenza di servizi dell’amministrazione a emanare disposizioni di carattere
+il decreto del Consiglio federale del 13 ottobre 195128 che revoca la competenza di servizi dell’amministrazione a emanare disposizioni di carattere
 obbligatorio generale;
 
 e.
 
-il decreto del Consiglio federale del 30 ottobre 197528 sull’organizzazione
+il decreto del Consiglio federale del 30 ottobre 197529 sull’organizzazione
 della Cassa federale d’assicurazione del Dipartimento federale delle finanze
 e delle dogane;
 
 f.
 
-il decreto del Consiglio federale del 2 aprile 196929 sull’organizzazione
+il decreto del Consiglio federale del 2 aprile 196930 sull’organizzazione
 dell’Amministrazione federale delle contribuzioni;
 
 g.
 
-l’ordinanza dell’8 novembre 194630 sull’organizzazione dell’Amministrazione delle dogane;
+l’ordinanza dell’8 novembre 194631 sull’organizzazione dell’Amministrazione delle dogane;
 
 h.
 
-l’ordinanza del 31 agosto 199431 sulla suddivisione dei circondari doganali;
+l’ordinanza del 31 agosto 199432 sulla suddivisione dei circondari doganali;
 
 i.
 
-l’ordinanza del 21 agosto 196232 concernente il calcolo, l’esecuzione e la
+l’ordinanza del 21 agosto 196233 concernente il calcolo, l’esecuzione e la
 manutenzione delle costruzioni sottoposte alla vigilanza della Confederazione (ordinanza sulle norme edilizie).
 
 Art. 33
@@ -1030,14 +1036,13 @@ Art. 33
 Modifica del diritto vigente
 
 I seguenti atti normativi sono modificati come segue:
-1. Ordinanza del 25 novembre 199833 sulla riforma del Governo e
+1. Ordinanza del 25 novembre 199834 sulla riforma del Governo e
 dell’Amministrazione
 Allegato
-...
-
-24
+…
 
 25
+
 26
 27
 28
@@ -1046,6 +1051,7 @@ Allegato
 31
 32
 33
+34
 
 14
 
@@ -1067,26 +1073,26 @@ Organizzazione del DFF
 
 172.215.1
 
-2. Ordinanza dell’11 giugno 199034 sulle finanze della Confederazione
+2. Ordinanza dell’11 giugno 199035 sulle finanze della Confederazione
 Art. 14 cpv. 2
-...
-3. Ordinanza del 10 luglio 192635 della legge sulle dogane
+…
+3. Ordinanza del 10 luglio 192636 della legge sulle dogane
 Art. 3 cpv. 2, 2bis e 2ter
-...
+…
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2001.
 
-34
 35
+36
 
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2003 537, 2004 4471 art. 15. RU 2006 1295 art. 76].
-[CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
-1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
-2002 326 328 all. 2 n. 1. RU 2007 1469 all. 3 n. 1].
+[CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651,
+1974 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35,
+1999 704 n. II 15, 2002 326 328 all. 2 n. 1. RU 2007 1469 all. 3 n. 1].
 
 15
 
