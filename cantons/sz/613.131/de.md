@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/85413/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
@@ -21,11 +21,11 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Grundsatz
+###### § 1[^4] Grundsatz
 
 <sup>1</sup> Die Schulträger entwickeln im Rahmen der kantonalen Vorgaben ein Konzept zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen. Dieses beschreibt das Angebot und die Zuständigkeiten auf der lokalen Ebene.
 
-<sup>2</sup> Der Schulträger legt das Konzept dem Amt für Volksschulen zur Genehmigung vor.
+<sup>2</sup> Der Schulträger legt das Konzept dem Amt für Volksschulen und Sport zur Genehmigung vor.
 
 <sup>3</sup> Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement gelten wegleitend.
 
@@ -64,13 +64,13 @@ beschliesst:
 
 <sup>3</sup> Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt. Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
 
-###### § 5 Förderbedürfnis
+###### § 5[^5] Förderbedürfnis
 
 <sup>1</sup> Grundlage für die Ermittlung der besonderen Förderbedürfnisse einer Schülerin oder eines Schülers bildet die förderdiagnostische Planung durch die Klassenlehrperson und die Fachperson für integrative Förderung.
 
-<sup>2</sup> Für eine integrative Förderung, die länger als ein halbes Jahr dauert, ist eine Abklärung durch den Schulpsychologischen Beratungsdienst Voraussetzung. Spätestens nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich.
+<sup>2</sup> Für eine integrative Förderung, die länger als ein halbes Jahr dauert, ist eine Abklärung durch die Abteilung Schulpsychologie Voraussetzung. Spätestens nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich.
 
-<sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie der Schulpsychologische Beratungsdienst können beigezogen werden.
+<sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
 
 ###### § 6 Aufgaben der Beteiligten
 
@@ -102,9 +102,9 @@ beschliesst:
 
 <sup>3</sup> Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine Kosten.
 
-###### § 8 Abklärung
+###### § 8[^6] Abklärung
 
-<sup>1</sup> Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch die Erziehungsberechtigten, die Klassenlehrperson, den Schulpsychologischen Beratungsdienst oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
+<sup>1</sup> Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch die Erziehungsberechtigten, die Klassenlehrperson, die Abteilung Schulpsychologie oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
 
 <sup>2</sup> Die Fachperson für Psychomotorik erfasst die psychomotorischen Störungen mittels klinischer Beobachtungsverfahren und informiert die Schulleitung über ihre Abklärungsbefunde.
 
@@ -119,13 +119,13 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
 # IV. Besondere Klassen
 
-###### § 10 Grundsätze
+###### § 10[^7] Grundsätze
 
 <sup>1</sup> Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
 
 <sup>2</sup> Besondere Klassen sind ausserhalb der Regelklassen geführte Lerngruppen oder Kleinklassen. Auf der Sekundarstufe I entsprechen diese den Werkschulklassen oder den Stammklassen C.
 
-<sup>3</sup> Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Der Schulpsychologische Beratungsdienst und die Fachstelle Schulaufsicht können beigezogen werden.
+<sup>3</sup> Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung Schulpsychologie und die Schulaufsicht können beigezogen werden.
 
 <sup>4</sup> Die individuell angepassten Lernziele werden durch die Klassenlehrperson in Form einer Förderplanung festgelegt.
 
@@ -149,7 +149,7 @@ Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauf
 
 Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
 
-###### § 15 d) Unterrichtszeit
+###### § 15[^8] d) Unterrichtszeit
 
 <sup>1</sup> Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse und Woche.
 
@@ -165,7 +165,7 @@ Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und
 
 <sup>3</sup> Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 
-<sup>4</sup> Die Fachstelle Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
+<sup>4</sup> Die Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
 
 ###### § 16 Lerngruppen – a) Allgemeines
 
@@ -187,14 +187,19 @@ Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Sch�
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^4]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^9]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^5] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^10] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-84.
+[^1]: GS 21-84 mit Änderung vom 2. Juli 2008 (GS 22-23a).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 611.211.
-[^4]: 1. August 2006 (Abl 2006 1227).
-[^5]: GS 17-17.
+[^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^5]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+[^6]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^7]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^8]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^9]: 1. August 2006 (Abl 2006 1227); Änderung vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512).
+[^10]: GS 17-17.
