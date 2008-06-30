@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.111"
 title: "Verordnung über Abgeltungen und Bewirtschaftungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84998/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17228"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ erhöhter Bewirtschaftungsbeitrag ausgerichtet. Der Auszahlungsmodus wird in
 den Bewirtschaftungsverträgen festgelegt.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -112,35 +112,29 @@ Sömmerungsgebiet
 15 - 17
 18 - 19
 20 - 25
+Zuschläge:
 
 -.--.50
 1.-1.-1.-1.50
 1.50
 2.-2.-2.50
-3.--
+3.-a)
+b)
 
 -.--.50
 1.-1.-1.50
 1.50
 2.-2.50
 3.-4.50
-5.--
+5.-15.-9.--
 
--.-1.-2.-3.-4.-5.-6.-7.-8.-9.-9.--
+-.-1.-2.-3.-4.-5.-6.-7.-8.-9.-9.-13.-6.--
 
--.-1.-2.-4.-5.-6.-8.-9.-10.-11.-12.--
-
-Zuschläge: a)
-b)
-
-15.-9.--
-
-13.-6.--
-
-9.-4.--
+-.-1.-2.-4.-5.-6.-8.-9.-10.-11.-12.-9.-4.--
 
 7.-2.--
 
+2
 Zuschläge gemäss Absatz 1 werden für Flächen ausbezahlt, bei denen kein
 Anspruch auf Ökobeiträge nach der Verordnung über Direktzahlungen an die
 Landwirtschaft (DZV) vom 7. Dezember 1998 besteht:
@@ -153,18 +147,18 @@ den Beiträgen nach der Landwirtschaftsgesetzgebung wie folgt jährliche Pflegeb
 a) Fr. 20.-- pro Are für Elemente wie Hecken, Feld- und Ufergehölze, Trockensteinmauern und Lesesteinhaufen, sofern sie nicht innerhalb einer Fläche
 liegen, für welche bereits Beiträge gemäss Absatz 1 ausgerichtet werden;
 b) Fr. 20.-- pro Baum für Hochstamm-Feldobstbäume sowie für andere landschaftsprägende Einzelbäume.
-2
 
 §57
 
 Beitragshöhe für provisorische Schutzmassnahmen
 
 Bei provisorischen Schutzmassnahmen wird, sofern kein Anspruch auf Ökobeiträge nach DZV besteht, im ersten Bewirtschaftungsjahr nach Inkrafttreten der
-provisorischen Schutzmassnahme ein Beitrag in der Höhe der Ansätze nach § 49
-DZV ausgerichtet. Ab dem zweiten Bewirtschaftungsjahr werden die Bewirtschaftungsbeiträge auf Grund der Bonitierung gemäss den Ansätzen nach § 4 ausgerichtet.
+provisorischen Schutzmassnahme ein Beitrag in der Höhe der Ansätze nach
 2
 
 721.111
+§ 49 DZV ausgerichtet. Ab dem zweiten Bewirtschaftungsjahr werden die Bewirtschaftungsbeiträge auf Grund der Bonitierung gemäss den Ansätzen nach § 4
+ausgerichtet.
 §6
 
 Verzeichnis
@@ -208,17 +202,18 @@ Kommunale Abgeltungen und Bewirtschaftungsbeiträge
 1
 Die Regelungen dieser Verordnung gelten nach § 19 der Verordnung über den
 Biotopschutz und den ökologischen Ausgleich auch für Abgeltungen und Bewirtschaftungsbeiträge der Gemeinden.
-2
-Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde
-die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafter, rechnet die
-Bundessubventionen ab und stellt der Gemeinde die Nettobeiträge gesamthaft
-in Rechnung.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
 721.111
+Die kantonale Fachstelle für den Naturschutz kann auf Antrag der Gemeinde
+die jährlichen Auszahlungen durchführen. Sie veranlasst gestützt auf die Vereinbarungen der Gemeinde die Auszahlungen an die Bewirtschafter, rechnet die
+Bundessubventionen ab und stellt der Gemeinde die Nettobeiträge gesamthaft
+in Rechnung.
+2
+
 § 11a 10
 
 Bundesbeiträge an Gemeinden und Dritte
@@ -250,39 +245,39 @@ Januar 2003 ausbezahlt werden.
 Verfahren
 
 Auf das Verfahren finden die Vorschriften der Verordnung über die Verwaltungsrechtspflege Anwendung.
-§ 14
+§ 14 12
 
 Vollzug
 
-Für den Vollzug dieser Verordnung wird das Justizdepartement als zuständig
+Für den Vollzug dieser Verordnung wird das Umweltdepartement als zuständig
 erklärt.
 § 15
 
 Veröffentlichung, Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt mit der Veröffentlichung in Kraft.12
+Sie tritt mit der Veröffentlichung in Kraft.13
 3
 Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und
-Abgeltungen in Naturschutzgebieten vom 2. Juli 198513 aufgehoben.
+Abgeltungen in Naturschutzgebieten vom 2. Juli 198514 aufgehoben.
 1
-GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20226) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d).
+
+4
+
+721.111
+1
+GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d) und vom 17. Juni 2008 (GS 2222ae).
 2
 Erlasstitel in der Fassung vom 4. Juni 2002.
 3
 SRSZ 721.110.
 4
 Abs. 1 in der Fassung vom 4. Juni 2002.
-
-4
-
-721.111
 5
-
 Abs. 1 und 3 in der Fassung vom 4. Juni 2002.
+6
 Fassung vom 4. Juni 2002.
 7
 Fassung vom 4. Juni 2002.
@@ -295,13 +290,14 @@ Neu eingefügt am 11. Dezember 2007.
 11
 Fassung vom 4. Juni 2002.
 12
-In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März
-2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) und vom 11.
-Dezember 2007 am 1. Januar 2008 (Abl 2007 2402).
+Fassung vom 17. Juni 2008.
 13
+In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März
+2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 17. Juni 2008 am 1. Juli 2008 (Abl
+2008 1339).
+14
 GS 17-550.
-6
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
