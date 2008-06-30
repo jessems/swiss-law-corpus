@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Legge federale del 20 dicembre 1985 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC)"
 short: "LCRC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20070101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ beneficianti di sgravi fiscali
 823.33
 
 (LCRC)
-del 20 dicembre 1985 (Stato 13 giugno 2006)
+del 20 dicembre 1985 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 31quinquies capoversi 1, 2 e 4 della Costituzione federale1;
@@ -118,7 +118,7 @@ negli obblighi di cui alla presente legge.
 
 RS 220. Vedi ora l’art. 671, nel testo del 4 ott. 1991.
 
-Riserve di crisi beneficianti di sgravi fiscali – LF
+Riserve di crisi beneficianti di sgravi fiscali . LF
 
 823.33
 
@@ -259,7 +259,7 @@ Gli sgravi fiscali sono ripartiti, secondo i principi concernenti il divieto del
 imposizione, tra i Cantoni nei quali sono situati gli stabilimenti d’impresa.
 4
 
-Riserve di crisi beneficianti di sgravi fiscali – LF
+Riserve di crisi beneficianti di sgravi fiscali . LF
 
 823.33
 
@@ -376,7 +376,7 @@ RS 641.10. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 642.21. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 823.32. Le modifiche qui appresso sono inserite nella L menzionata.
 
-Riserve di crisi beneficianti di sgravi fiscali – LF
+Riserve di crisi beneficianti di sgravi fiscali . LF
 
 823.33
 
@@ -384,6 +384,19 @@ Art. 5a
 ...
 Art. 12 titolo e cpv. 113
 ...
+Art. 26a14
+
+Disposizione transitoria
+
+1 Le riserve secondo la presente legge possono essere costituite solo sino all’entrata
+
+in vigore della presente disposizione.
+2 Il Consiglio federale disciplina lo scioglimento delle riserve esistenti. Al riguardo
+
+può derogare all’articolo 13.
+3 Il Consiglio federale è legittimato ad abrogare la presente legge dopo lo sciogli-
+
+mento delle riserve.
 Art. 27
 
 Referendum ed entrata in vigore
@@ -391,12 +404,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 198814
+Data dell’entrata in vigore: 1° ottobre 198815
 
 13
 14
+15
 
 Questo art. è abrogato.
+Introdotto dal n. II 5 della LF del 23 mar. 2007 (riforma II dell’imposizione delle
+imprese), in vigore dal 1° lug. 2008 (RU 2008 2893 2902; FF 2005 4241).
 DCF del 9 agosto 1988 (RU 1988 1427).
 
 7
