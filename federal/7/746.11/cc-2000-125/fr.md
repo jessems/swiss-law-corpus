@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordonnance du 2 février 2000 sur les installations de transport par conduites (OITC)"
 short: "OITC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20070101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de transport par conduites
 746.11
 
 (OITC)
-du 2 février 2000 (Etat le 12 décembre 2006)
+du 2 février 2000 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 52, al. 2, de la loi fédérale du 4 octobre 1963 sur les installations
@@ -54,7 +54,8 @@ critères de la lettre a.
 2 Si des installations de transport par conduites sont constituées de conduites qui
 
 satisfont aux critères de l’al. 1 et d’autres conduites qui n’y satisfont pas, l’Office
-fédéral de l’énergie (office), après avoir consulté le canton, soumet l’installation entière aux règles qui régissent les parties les plus importantes de l’installation.
+fédéral de l’énergie (office), après avoir consulté le canton, soumet l’installation
+entière aux règles qui régissent les parties les plus importantes de l’installation.
 
 RO 2000 746
 1
@@ -188,6 +189,7 @@ Rapport relatif à l’impact sur l’environnement
 Le rapport relatif à l’impact sur l’environnement comprend:
 
 2
+
 3
 4
 5
@@ -219,7 +221,9 @@ e.
 des cartes de la protection des sols selon les directives en la matière publiées
 par l’office le 1er janvier 19975.
 
-RS 746.2
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
+concernant les prescriptions de sécurité pour les installations de transports par conduites
+(RS 746.12).
 RS 814.011
 RS 814.012
 A retirer auprès de l’Office fédéral de l’énergie, Monbijoustrasse 74, 3003 Berne
@@ -306,7 +310,9 @@ b.
 les limites et les numéros des parcelles, leur appartenance à la commune ou
 au canton, le nom et l’adresse de leur propriétaire;
 
-RS 746.2
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
+concernant les prescriptions de sécurité pour les installations de transports par conduites
+(RS 746.12).
 
 746.11
 
@@ -400,20 +406,23 @@ Piquetage
 1 Le piquetage des projets de transport par conduites doit respecter les conditions
 
 suivantes:
-a.
 
 7
 
-l’axe de la conduite doit être marqué d’une manière bien visible par des
-piquets orange;
-
-RS 746.2
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
+concernant les prescriptions de sécurité pour les installations de transports par conduites
+(RS 746.12).
 
 5
 
 746.11
 
 Installations de transport par conduites
+
+a.
+
+l’axe de la conduite doit être marqué d’une manière bien visible par des
+piquets orange;
 
 b.
 
@@ -485,15 +494,15 @@ Délais de traitement
 
 En règle générale, l’office traite les demandes d’approbation des plans dans les
 délais suivants:
-a.
-
 6
-
-dix jours ouvrables entre la réception de la demande complète et sa transmission aux cantons et aux services fédéraux concernés;
 
 746.11
 
 Ordonnance
+
+a.
+
+dix jours ouvrables entre la réception de la demande complète et sa transmission aux cantons et aux services fédéraux concernés;
 
 b.
 
@@ -503,7 +512,7 @@ Section 3
 
 Construction
 
-Art. 17
+Art. 178
 
 Plans de construction
 
@@ -511,7 +520,9 @@ Plans de construction
 
 l’office en exécution de la décision relative à l’approbation.
 2 L’office contrôle la conformité des plans avec ceux qui ont été approuvés.
+3 Au terme de son contrôle, il transmet un jeu des plans au service cantonal compé-
 
+tent pour la surveillance de la mensuration officielle.
 Art. 18
 
 Surveillance de la construction
@@ -546,6 +557,8 @@ Demande de permis d’exploitation
 d’exploitation existant.
 2 La demande doit être accompagnée:
 
+8
+
 a.
 
 du règlement d’exploitation;
@@ -554,7 +567,15 @@ b.
 
 d’une pièce attestant la conclusion d’une assurance responsabilité civile;
 
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 21 mai 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 2745).
+
+7
+
+746.11
 c.
+
+Installations de transport par conduites
 
 d’une confirmation que les cartes générales à l’échelle 1 : 25 000 sur lesquelles figurent les balises ont été distribuées aux communes et aux services
 de sauvetage concernés.
@@ -565,13 +586,6 @@ Epreuve de réception
 
 Avant de délivrer le permis d’exploitation, l’inspection procède à une épreuve de
 réception. Celle-ci comprend notamment:
-
-7
-
-746.11
-
-Installations de transport par conduites
-
 a.
 
 un contrôle de la conformité de l’installation avec la décision d’approbation
@@ -651,6 +665,10 @@ fournir des informations sur:
 
 8
 
+746.11
+
+Ordonnance
+
 a.
 
 l’exploitation, l’occupation, les compétences et les responsabilités de chaque
@@ -667,10 +685,6 @@ le cahier des charges pour le contrôle et l’entretien des stations et des con
 d.
 
 l’information des propriétaires fonciers et des communes concernés;
-
-746.11
-
-Ordonnance
 
 e.
 
@@ -756,6 +770,12 @@ les plans des bâtiments.
 3 Les documents destinés à l’inspection doivent comprendre, en plus, les plans et les
 
 schémas du tubage.
+9
+
+746.11
+
+Installations de transport par conduites
+
 Art. 24
 
 Surveillance de l’exploitation
@@ -768,12 +788,7 @@ a.
 un contrôle des documents tels que le règlement d’exploitation, les plans et
 les schémas;
 
-9
-
-746.11
 b.
-
-Installations de transport par conduites
 
 un contrôle du tracé (marquage, modifications du terrain, construction de
 tiers, plantation);
@@ -839,17 +854,17 @@ sens de l’art. 28 de la loi doivent demander l’autorisation de l’office su
 tôt avant le début des travaux.
 2 Sont réputés projets de construction au sens de l’art. 28 de la loi:
 
-a.
-
 10
-
-les travaux de fouille (y compris le labourage en profondeur et l’ameublissement du sol), de remblayage, d’excavation souterrains ainsi que les modifications importantes de l’affectation du sol à l’intérieur d’une bande de terrain de 10 m, mesurée horizontalement de part et d’autre de la conduite, ou à
-l’intérieur de la zone de protection des installations annexes et du portail des
-galeries;
 
 746.11
 
 Ordonnance
+
+a.
+
+les travaux de fouille (y compris le labourage en profondeur et l’ameublissement du sol), de remblayage, d’excavation souterrains ainsi que les modifications importantes de l’affectation du sol à l’intérieur d’une bande de terrain de 10 m, mesurée horizontalement de part et d’autre de la conduite, ou à
+l’intérieur de la zone de protection des installations annexes et du portail des
+galeries;
 
 b.
 
@@ -895,22 +910,17 @@ définie à l’art. 26, al. 2, let. a, autour d’une installation de transport
 comportant une pression d’exploitation de plus de 500 000 Pa (5 bars), l’autorisation
 doit être demandée au service cantonal compétent. Les conditions d’octroi de l’autorisation sont fixées à l’art. 27.
 
-Section 78
-
-...
-
-Art. 29 à 33
-
-8
-
-Abrogée par le ch. 4 de l'annexe 2 à l'O du 22 nov. 2006 sur les émoluments de l'OFEN,
-avec effet au 1er janv. 2007 (RS 730.05).
-
 11
 
 746.11
 
 Installations de transport par conduites
+
+Section 79
+
+…
+
+Art. 29 à 33
 
 Section 8
 
@@ -963,6 +973,8 @@ Dispositions pénales
 Art. 36
 Est punissable au sens de l’art. 45 de la loi:
 
+9
+
 12
 
 a.
@@ -974,6 +986,13 @@ b.
 celui qui ne fournit pas les informations exigées à l’art. 24, al. 4, ou qui
 fournit des informations inexactes ou incomplètes;
 
+Abrogée par le ch. 4 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
+avec effet au 1er janv. 2007 (RS 730.05).
+
+746.11
+
+Ordonnance
+
 c.
 
 celui qui réalise des projets de travaux relevant de l’art. 26, al. 1, sans
@@ -984,10 +1003,6 @@ d.
 celui qui ne satisfait pas au devoir d’informer imposé par l’art. 26, al. 4,
 malgré un avertissement.
 
-746.11
-
-Ordonnance
-
 Section 10
 
 Dispositions finales
@@ -996,7 +1011,7 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites9
+L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites10
 est abrogée.
 Art. 38
 
@@ -1018,7 +1033,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
-9
+10
 
 [RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
 1993 879 annexe 3 ch. 15 2609, 1996 2418]
