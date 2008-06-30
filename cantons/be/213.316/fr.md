@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/121614/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/121619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -350,9 +350,9 @@ Pour connaître des recours, il est institué à titre de juridiction cantonale 
 recours.
 Art. 36
 Composition, élection [Titre marginal selon teneur du 14. 3. 1995]
-1 La commission de recours se compose du président ou de la présidente, de trois vice-présidents ou
+1 La commission de recours se compose du président ou de la présidente, de quatre [Teneur du 22. 11.
 
-vice-présidentes et de 12 à 15 juges spécialisés. [Teneur du 16. 4. 2003]
+2007] vice-présidents ou vice-présidentes et de 12 à 15 juges spécialisés. [Teneur du 16. 4. 2003]
 2 Les membres de la commission de recours exercent leur fonction à titre accessoire.
 
 Art. 37
@@ -557,3 +557,5 @@ ROB 04–8; en vigueur dès le 1. 3. 2004
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+22.11.2007 L
+ROB 08–48; en vigueur dès le 1. 7. 2008
