@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2008-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20080602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20080602-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel du Tribunal fédéral
 172.220.114
 
 (OPersTF)
-du 27 août 2001 (Etat le 2 juin 2008)
+du 27 août 2001 (Etat le 1er juillet 2008)
 
 Le Tribunal fédéral suisse,
 vu l’art. 37, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -119,23 +119,31 @@ de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes7. 
 
 Art. 4
 
-Service médical
+Service médical et mesures de réadaptation8
 (art. 4, al. 2, let. g, LPers)
 
-Le Tribunal fédéral désigne un service médical pour étudier et appliquer les mesures
-à prendre dans le domaine de la médecine du travail.
+1 Le Tribunal fédéral désigne un service médical pour étudier et appliquer les mesu-
 
+res à prendre dans le domaine de la médecine du travail.
 7
+8
 
 2
 
 RS 151.1
+Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299).
 
 Personnel du Tribunal fédéral
 
-Art. 5
-
 172.220.114
+
+2 Si un employé est empêché de travailler pour cause de maladie ou d’accident, tous
+
+les moyens pertinents et raisonnables pour le réintégrer dans le monde du travail
+(mesures de réadaptation) sont mis en œuvre. Il peut être fait appel à des services
+spécialisés pour mener des examens. 9
+Art. 5
 
 Responsabilités familiales et engagements sociaux
 (art. 4, al. 2, let. i, LPers)
@@ -185,10 +193,15 @@ teurs, et procèdent à leur évaluation.
 évaluation et de la progression de son salaire.
 3 Le secrétariat général veille au développement des méthodes appropriées.
 
+9
+
+Introduit par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299).
+
 3
 
 172.220.114
-Art. 98
+Art. 910
 
 Personnel fédéral
 
@@ -263,7 +276,7 @@ Conditions d’engagement
 Les fonctions du Secrétaire général et de son remplaçant sont réservées aux citoyens
 suisses.
 
-8
+10
 
 4
 
@@ -374,7 +387,7 @@ doit résilier ses rapports de travail avec le Tribunal fédéral.
 résiliation de l’art. 12, al. 2 et 3, LPers sont déterminants.
 3 Lorsque les rapports de travail antérieurs sont remplacés sans interruption par un
 
-nouvel engagement, les dispositions de l’art. 336c CO9 sont applicables aussi pendant le temps d’essai convenu.
+nouvel engagement, les dispositions de l’art. 336c CO11 sont applicables aussi pendant le temps d’essai convenu.
 4 En cas d’engagement temporaire au service d’une unité administrative de la Con-
 
 fédération, il n’est pas nécessaire de résilier les rapports de travail avec le Tribunal
@@ -425,7 +438,7 @@ pas d’exiger la continuation des rapports de travail.
 3 Pour des motifs importants, l’employeur peut décider que la résiliation, dans les
 
 cas prévus à l’al. 2, n’est pas consécutive à une faute.
-9
+11
 
 6
 
@@ -487,7 +500,7 @@ Classes de salaire
 (art. 15 LPers)
 
 Le salaire est fixé dans le cadre des classes de salaire prévues par l’art. 36 de
-l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération10 (échelon
+l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération12 (échelon
 d’appréciation A).
 Art. 23
 
@@ -500,7 +513,7 @@ situation du marché de l’emploi.
 2 En cas de changement de fonction, les directives du Département fédéral des
 
 finances concernant la fixation des salaires sont applicables par analogie.
-10
+12
 
 RS 172.220.111.3
 
@@ -520,7 +533,7 @@ tions correspondent au taux d’activité.
 2 Lorsque l’activité est irrégulière, un salaire journalier, moyen ou horaire peut être
 
 convenu avec l’employé.
-Art. 2511
+Art. 2513
 
 Evolution du salaire
 (art. 15, LPers)
@@ -596,7 +609,7 @@ trois pour cent en cas d’excellentes prestations.
 
 sont réduites en conséquence.
 
-11
+13
 
 8
 
@@ -629,14 +642,14 @@ Paiement
 (art. 15 LPers)
 
 Le salaire est versé en treize parts.
-Art. 28
+Art. 2814
 
 Indemnité de résidence
 (art. 15 LPers)
 
 Une indemnité de résidence est versée, correspondant à celle fixée par le Conseil
-fédéral pour Lausanne.
-Art. 2912
+fédéral pour les lieux de travail respectifs.
+Art. 2915
 
 Compensation du renchérissement et augmentation du salaire réel
 (art. 16 LPers)
@@ -663,11 +676,14 @@ b.
 
 le service de piquet.
 
-2 Les principes du Département fédéral des finances sont appliqués par analogie.13
+2 Les principes du Département fédéral des finances sont appliqués par analogie.16
 
-12
-13
+14
+15
+16
 
+Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299).
 Nouvelle teneur selon le ch. I de l’O du TF du 2 juin 2008, en vigueur depuis le
 2 juin 2008 (RO 2008 2921).
 Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
@@ -690,10 +706,10 @@ d’autres mesures adéquates. Les cas sociaux sont résolus de façon appropri�
 2 En cas de prestations insuffisantes, le salaire sera réduit en classe de salaire 29 et
 
 dans les classes supérieures. La diminution est de un pour cent la première année et
-de deux pour cent dès la deuxième année.14
+de deux pour cent dès la deuxième année.17
 3 Lorsque les mesures prises n’apportent pas d’amélioration, les rapports de travail
 
-sont résiliés.15
+sont résiliés.18
 
 Section 7
 
@@ -723,15 +739,15 @@ Prime de prestations
 laire, peut être versée pour des prestations particulières.
 2 De modestes primes en nature peuvent être accordées pour récompenser sponta-
 
-nément des prestations particulières.16
-3 La prime de prestations peut également être attribuée à un groupe d’employés.17
-4 Les principes du Département fédéral des finances sont appliqués par analogie.18
+nément des prestations particulières.19
+3 La prime de prestations peut également être attribuée à un groupe d’employés.20
+4 Les principes du Département fédéral des finances sont appliqués par analogie.21
 
-14
-15
-16
 17
 18
+19
+20
+21
 
 10
 
@@ -758,7 +774,7 @@ Prime de reconnaissance
 1 Lorsque le salaire a progressé jusqu’au maximum de la classe, une prime de recon-
 
 naissance peut être versée, si les prestations correspondent à l’échelon A+ ou à
-A++.19
+A++.22
 2 La prime de reconnaissance s’élève au plus à 6 % du maximum de la classe.
 3 L’employé n’a aucun droit à la prime de reconnaissance. Chaque année, celle-ci
 
@@ -781,7 +797,7 @@ Allocation pour charge d’entretien
 
 allocation pour charge d’entretien est versée pour chaque enfant dont
 l’employé a la garde et qui se trouve avec lui dans un rapport de filiation selon
-l’art. 252 du code civil20. L’allocation est également versée pour chaque enfant du
+l’art. 252 du code civil23. L’allocation est également versée pour chaque enfant du
 conjoint ou enfant recueilli dont l’entretien est assumé par l’employé.
 
 2 L’allocation est versée jusqu’à l’âge de 18 ans révolus. Pour l’enfant en formation,
@@ -799,6 +815,9 @@ contribution correspondant au moins au double de l’allocation déterminée con
 fédérale. Il correspond au taux d’activité de l’employé.
 5 Une allocation réduite de moitié peut être versée à l’employé:
 
+22
+23
+
 a.
 
 dont le conjoint est durablement empêché d’exercer une activité lucrative en
@@ -807,12 +826,6 @@ raison d’une maladie grave;
 b.
 
 qui, par décision de l’autorité, fournit assistance à de proches parents.
-
-6 Si l’employé à temps partiel ne peut par ailleurs prétendre à aucune allocation pour
-
-charge d’entretien et que son taux d’activité atteint 50 % au moins, l’allocation
-19
-20
 
 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5627).
@@ -824,6 +837,9 @@ RS 210
 
 Personnel fédéral
 
+6 Si l’employé à temps partiel ne peut par ailleurs prétendre à aucune allocation pour
+
+charge d’entretien et que son taux d’activité atteint 50 % au moins, l’allocation
 entière lui est versée. Dans des cas de rigueur, l’allocation entière peut être versée
 également si le taux d’activité est inférieur à 50 %.
 7 Si l’employé peut par ailleurs prétendre à une allocation pour enfant, familiale ou
@@ -874,7 +890,14 @@ supplémentaires avec réduction du salaire.
 4 En règle générale, les greffiers et les autres collaborateurs scientifiques contrôlent
 
 eux-mêmes leur temps de travail.
+
+12
+
+Personnel du Tribunal fédéral
+
 Art. 39
+
+172.220.114
 
 Heures d’appoint et heures supplémentaires
 (art. 17 LPers)
@@ -883,12 +906,6 @@ Heures d’appoint et heures supplémentaires
 
 supplémentaires sont exigées en cas de charge de travail extraordinaire ou de travail
 urgent.
-12
-
-Personnel du Tribunal fédéral
-
-172.220.114
-
 2 En règle générale, des heures d’appoint ou supplémentaires sont compensées par
 un congé de même durée.
 3 Si la compensation en congé n’est pas possible, les jours de compensation peuvent
@@ -937,34 +954,30 @@ sur les vacances.
 
 dredi-Saint, le lundi de Pâques, l’Ascension, le lundi de Pentecôte, le 1er août, le
 lundi du Jeûne fédéral, Noël et le 26 décembre. Le personnel a également congé les
-après-midi du 24 et du 31 décembre.21
+après-midi du 24 et du 31 décembre.24
 3 A Lucerne, sont considérés comme jours fériés Nouvel-an, le 2 janvier, le Vendre-
 
 di-Saint, le lundi de Pâques, l’Ascension, le lundi de Pentecôte, la Fête-Dieu, le
 1er août, l’Assomption, le 2 octobre, la Toussaint, l’Immaculée conception, Noël et
 le 26 décembre. Le personnel a également congé une demi-journée ouvrable le
-«Schmutziger Donnerstag» et le «Güdismontag» ainsi que les après-midi du 24 et du
-31 décembre.22
-4 Pour les employés du Tribunal fédéral travaillant à d’autres endroits, les prescrip-
 
-tions fédérales valables dans ces lieux sont applicables.23
-21
-22
-23
+24
 
 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5627).
 
 13
 
 172.220.114
-Art. 41
 
 Personnel fédéral
+
+«Schmutziger Donnerstag» et le «Güdismontag» ainsi que les après-midi du 24 et du
+31 décembre.25
+4 Pour les employés du Tribunal fédéral travaillant à d’autres endroits, les prescrip-
+
+tions fédérales valables dans ces lieux sont applicables.26
+Art. 41
 
 Vacances
 (art. 17 LPers)
@@ -1023,20 +1036,28 @@ Instruments de travail, matériel
 2 Une indemnité peut être versée lorsqu’ils emploient, d’entente avec l’employeur,
 
 leurs propres instruments de travail.
+
+25
+26
+
+14
+
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+
+Personnel du Tribunal fédéral
+
 Art. 44
+
+172.220.114
 
 Tenue de service
 (art. 18, al. 1 et art. 21, al. 1, let. c, LPers)
 
 Les huissiers et les collaborateurs du service d’immeuble portent une tenue de service. Elle leur est fournie gratuitement.
-
-14
-
-Personnel du Tribunal fédéral
-
 Art. 45
-
-172.220.114
 
 Frais
 (art. 18, al. 2, LPers)
@@ -1103,16 +1124,16 @@ Propositions d’améliorations
 1 Par des mesures appropriées, les cadres favorisent un comportement innovateur et
 
 encouragent les propositions d’améliorations.
-2 Les propositions retenues peuvent être récompensées par une prime ou par d’autres
-
-prestations équivalentes.
-
 15
 
 172.220.114
-Art. 48
 
 Personnel fédéral
+
+2 Les propositions retenues peuvent être récompensées par une prime ou par d’autres
+
+prestations équivalentes.
+Art. 48
 
 Equipements collectifs en faveur du personnel
 (art. 32, let. e et f, LPers)
@@ -1213,7 +1234,7 @@ LPers;
 
 b.
 
-l’intéressé perçoit une rente d’invalidité de la Caisse fédérale de pensions;
+l’intéressé perçoit une rente d’invalidité de PUBLICA27;
 
 c.
 
@@ -1236,7 +1257,7 @@ deux ans de salaire.
 a.
 
 au salaire dû pendant la période où la résiliation est exclue selon l’art. 336c
-CO24, en cas de résiliation en temps inopportun au sens de l’art. 14, al. 1,
+CO28, en cas de résiliation en temps inopportun au sens de l’art. 14, al. 1,
 let. c, LPers;
 
 b.
@@ -1253,7 +1274,9 @@ internationales
 Pour favoriser la collaboration d’employés auprès d’organisations internationales,
 l’employeur peut accorder, notamment, les prestations suivantes:
 
-24
+27
+
+28
 
 a.
 
@@ -1264,6 +1287,9 @@ b.
 
 la prise en charge de frais extraordinaires liés à l’engagement, dans la mesure où ils ne sont pas couverts par l’organisation internationale.
 
+Nouvelle expression selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299). Il a été tenu compte de cette modification dans tout le
+présent texte.
 RS 220
 
 17
@@ -1272,12 +1298,125 @@ RS 220
 
 Personnel fédéral
 
+Section 10a29 Prévoyance professionnelle
+Art. 52a
+
+Salaire assurable
+(art. 32g, al. 5, LPers)
+
+1 Sont assurés auprès de PUBLICA, dans le cadre des dispositions réglementaires, le
+salaire ainsi que les éléments du salaire selon l’annexe 2 de l’ordonnance du 3 juillet
+2001 sur le personnel de la Confédération30.
+2 Si aucune compensation du renchérissement n’est versée à un employé en vertu de
+
+l’art. 26, al. 2, ou si le salaire d’un employé est réduit en vertu de l’art. 67, al. 2 ou 3,
+le salaire assurable précédent reste inchangé jusqu’à ce que la compensation du
+renchérissement soit à nouveau versée ou que le droit au salaire en cas de maladie ou
+d’accident s’éteigne.
+3 Si l’employé choisit un horaire de travail relevant du système de menus définis à
+
+l’art. 38, al. 3, le salaire correspondant à l’horaire de travail normal est considéré
+comme salaire assurable.
+4 En cas de mesures liées à des restructurations selon l’art. 77, le salaire assurable est
+
+déterminé en fonction du plan social.
+Art. 52b
+
+Annonce
+
+Le salaire assurable est annoncé à PUBLICA en tant que salaire déterminant par le
+service du personnel du Tribunal fédéral.
+Art. 52c
+
+Participation au rachat
+(Art. 32, let. a, LPers)
+
+L’employeur peut participer au rachat réglementaire en le finançant par les crédits
+de personnel si, lors d’un nouvel engagement, la prévoyance semble inadéquate au
+regard de l’importance de la fonction et des qualifications de la personne à engager.
+Art. 52d
+
+Couverture d’assurance durant les congés
+(Art. 17 et 31, al. 5, LPers)
+
+1 En cas de congé non payé ou partiellement payé, la couverture d’assurance reste
+
+inchangée pendant deux mois au minimum.
+2 Si l’employeur accorde à l’employé un congé non payé ou partiellement payé de
+
+plus de deux mois, il convient avec lui, avant le début du congé, du maintien ou non
+de l’assurance et de l’obligation de cotiser à partir du troisième mois de congé et, le
+cas échéant, des modalités de ce maintien.
+3 Lorsque l’employeur ne prend plus en charge ses cotisations ou la prime de risque
+
+à partir du troisième mois de congé, il annonce le congé à PUBLICA. L’employé
+peut maintenir la couverture d’assurance qu’il avait jusqu’alors en payant, en plus de
+29
+30
+
+18
+
+Introduite par le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299).
+RS 172.220.111.3
+
+Personnel du Tribunal fédéral
+
+172.220.114
+
+sa propre cotisation d’épargne, la cotisation de l’employeur et la prime de risque, ou
+limiter l’assurance à la couverture des risques de décès et d’invalidité.
+4 Les cotisations dues par l’employé pendant son congé sont déduites de son salaire
+
+dès la reprise du travail.
+Art. 52e
+
+Invalidité professionnelle
+(Art. 32j, al. 2, LPers)
+
+1 L’employé a droit à une prestation d’invalidité professionnelle:
+
+a.
+
+s’il a atteint l’âge de 50 ans;
+
+b.
+
+si le service médical constate, à la demande de l’employeur, que pour des
+raisons de santé l’employé est incapable d’exercer ou ne peut exercer que
+partiellement l’activité qu’il exerçait jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
+
+c.
+
+si une décision de l’office AI compétent excluant le droit à une rente ou ne
+prévoyant qu’une rente partielle est entrée en force, et
+
+d.
+
+si les mesures de réadaptation au sens de l’art. 4, al. 2, n’ont pas eu d’effet,
+sans qu’il y ait faute de l’employé.
+
+2 Les modalités du droit aux rentes d’invalidité professionnelle ainsi que leur nature
+
+et leur montant sont fixés dans le Règlement de prévoyance pour les employés et les
+bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC).
+Art. 52f
+
+Rente transitoire
+(Art. 32k, al. 2, LPers)
+
+1 Si une personne perçoit une rente transitoire complète ou une demi-rente transitoire
+
+selon le RPEC, l’employeur assume une partie des coûts de financement de la rente
+transitoire effectivement perçue. Le montant de la participation de l’employeur est
+réglé à l’annexe 1 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération31.
+2 Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de
+travail qui précède immédiatement l’âge de la retraite est inférieure à cinq ans.
+
 Section 11
-
-Autres obligations du personnel
-
 Art. 53
 
+Autres obligations du personnel
 Domicile
 (art. 21, al. 1, let. a, et art. 24, al. 2, let. a, LPers)
 
@@ -1285,7 +1424,17 @@ Domicile
 2 Le chef du service d’immeuble et son remplaçant sont tenus d’occuper l’apparte-
 
 ment de fonction qui leur est attribué.
+
+31
+
+RS 172.220.111.3
+
+19
+
+172.220.114
 Art. 54
+
+Personnel fédéral
 
 Appartement de fonction
 (art. 21, al. 1, let. b, LPers)
@@ -1335,14 +1484,7 @@ rétrocéder une partie du revenu correspondant.
 
 faveur de tiers, l’employé peut être totalement ou partiellement libéré de l’obligation
 de rétrocéder.
-
-18
-
-Personnel du Tribunal fédéral
-
 Art. 57
-
-172.220.114
 
 Acceptation d’avantages
 (art. 21, al. 3, LPers)
@@ -1353,12 +1495,20 @@ ne constituent pas des dons ou autres avantages selon l’art. 21, al. 3, LPers.
 2 Si la possibilité d’accepter un présent est douteuse, l’employé éclaircit le cas avec
 
 son supérieur.
+
+20
+
+Personnel du Tribunal fédéral
+
 Art. 58
+
+172.220.114
 
 Secret professionnel et de fonction
 (art. 22 LPers)
 
 1 Il est interdit à l’employé de divulguer les affaires professionnelles ou judiciaires
+
 qui doivent être tenues secrètes en raison de leur nature ou en vertu de dispositions
 légales spécifiques.
 2 L’obligation de garder le secret professionnel ou de fonction subsiste aussi après la
@@ -1370,8 +1520,8 @@ d’expert sur des faits venus à sa connaissance dans l’accomplissement de so
 en rapport avec celui-ci, sauf si l’employeur lui en a donné l’autorisation écrite.
 4 Les art. 150 à 156 en relation avec l’art. 162, al. 1, let. c, de la loi du 13 décembre
 
-2002 sur le Parlement25 sont réservés.26
-Art. 5927
+2002 sur le Parlement32 sont réservés.33
+Art. 5934
 
 Section 12
 Art. 60
@@ -1389,26 +1539,8 @@ tion de l’employeur, dans l’intérêt public, est réalisée.
 concerné. Elle peut être confiée à une personne extérieure au Tribunal fédéral.
 4 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative28, appliquée par analogie.
-
-25
-26
-27
-28
-
-RS 171.10
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 5627).
-RS 172.021
-
-19
-
-172.220.114
+administrative35, appliquée par analogie.
 Art. 61
-
-Personnel fédéral
 
 Enquête disciplinaire
 (art. 25 LPers)
@@ -1418,8 +1550,29 @@ Enquête disciplinaire
 gée. Elle peut être confiée à une personne extérieure au Tribunal fédéral.
 2 La procédure disciplinaire de première instance est régie par la loi fédérale du
 
-20 décembre 1968 sur la procédure administrative29.
+20 décembre 1968 sur la procédure administrative36.
 3 L’enquête disciplinaire prend fin en cas de cessation des rapports de travail.
+
+32
+33
+34
+35
+36
+
+RS 171.10
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
+(RO 2006 5627).
+RS 172.021
+RS 172.021
+
+21
+
+172.220.114
+
+Personnel fédéral
+
 4 Lorsqu’une violation des devoirs professionnels entraîne simultanément une en-
 
 quête disciplinaire et une procédure pénale, la décision concernant la mesure disciplinaire est suspendue jusqu’à l’issue de cette procédure. Pour des motifs importants,
@@ -1457,7 +1610,7 @@ b.
 
 l’amende jusqu’à 1/5 du salaire mensuel brut;
 
-c.30 le changement de temps de travail.
+c.37 le changement de temps de travail.
 Art. 63
 
 Prescription
@@ -1470,29 +1623,29 @@ ans après la dernière violation.
 2 La prescription est suspendue aussi longtemps qu’une procédure pénale est en
 
 cours à raison des mêmes faits ou qu’un recours demeure pendant contre une décision prise dans la procédure disciplinaire.
-
-29
-30
-
-20
-
-RS 172.021
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-
-Personnel du Tribunal fédéral
-
 Art. 64
-
-172.220.114
 
 Responsabilité civile
 (art. 25 LPers)
 
 La responsabilité de l’employé pour le dommage causé à la Confédération ou à un
 tiers, de même que la procédure tendant à la réparation de ce dommage, sont régies
-par la loi fédérale du 14 mars 1958 sur la responsabilité31.
+par la loi fédérale du 14 mars 1958 sur la responsabilité38.
+
+37
+38
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5627).
+RS 170.32
+
+Personnel du Tribunal fédéral
+
 Art. 65
+
+172.220.114
 
 Responsabilité pénale
 (art. 25 LPers)
@@ -1502,7 +1655,7 @@ Responsabilité pénale
 tion punissable selon le droit pénal fédéral ou cantonal, les pièces et les procès-verbaux d’auditions doivent être transmis au Ministère public de la Confédération.
 2 Lorsqu’une procédure pénale doit être ouverte contre un employé, la procédure est
 
-régie par l’ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité32.
+régie par l’ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité39.
 Art. 66
 
 Suspension
@@ -1542,23 +1695,12 @@ l’employeur verse 100 % du salaire selon les art. 15 et 16 LPers pendant 12 mo
 2 Au delà de ce délai, l’employeur verse encore, pendant la même durée, 90 % du
 
 salaire. Le salaire ainsi réduit ne doit pas être inférieur aux prestations de
-l’assurance-accidents obligatoire ou à celles de la Caisse fédérale de pensions auxquelles l’employé aurait droit en cas d’invalidité.
+l’assurance-accidents obligatoire ou à celles de PUBLICA auxquelles l’employé
+aurait droit en cas d’invalidité.
 3 Dans des cas exceptionnels, le maintien du salaire selon l’al. 2 peut être prolongé
 
 jusqu’à l’achèvement des constatations médicales ou jusqu’à l’attribution d’une
 rente, mais au plus pendant 12 mois supplémentaires.
-31
-32
-
-RS 170.32
-RS 170.321
-
-21
-
-172.220.114
-
-Personnel fédéral
-
 4 Les prestations selon les al. 1 à 3 sont subordonnées à la production d’un certificat
 
 médical et au respect des prescriptions du médecin. L’employeur peut demander une
@@ -1567,6 +1709,17 @@ enquête d’un médecin-conseil ou du service médical.
 
 de la continuation des rapports de travail. Une reprise de l’activité au taux de 50 %
 au moins, pendant trois mois au minimum, met fin à l’empêchement de travailler.
+
+39
+
+RS 170.321
+
+23
+
+172.220.114
+
+Personnel fédéral
+
 6 La réglementation du Département fédéral des finances est applicable par analogie
 
 au maintien du salaire en cas de rapports de travail de durée déterminée.
@@ -1614,19 +1767,18 @@ réduction. Les allocations légales pour perte de gain sont versées à l’emp
 
 tion militaire de base, dans la mesure où ce salaire excède les allocations pour perte
 de gain, si les rapports de travail ont duré moins de quatre ans.
-
-22
-
-Personnel du Tribunal fédéral
-
-172.220.114
-
 4 En cas de service volontaire, le salaire peut être versé pendant au plus dix jours
 
 ouvrables par année.
 5 Les allocations sociales sont versées sans réduction.
 
+24
+
+Personnel du Tribunal fédéral
+
 Art. 71
+
+172.220.114
 
 Maintien du salaire en cas de maternité
 (art. 29, al. 1, LPers)
@@ -1671,34 +1823,31 @@ Prestations en cas d’accident professionnel
 (art. 29, al. 1, LPers)
 
 Les prestations en cas d’accident professionnel sont déterminées par analogie
-d’après l’art. 63 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération33.
-
-33
-
-RS 172.220.111.3
-
-23
-
-172.220.114
+d’après l’art. 63 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération40.
 Art. 75
-
-Personnel fédéral
 
 Versement d’indemnités
 (art. 18, al. 2, LPers)
 
-1 Une indemnité peut être versée à l’employé qui est chargé de participer à une con-
-
-férence ou à une autre manifestation à l’étranger et qui, sans sa faute, subit un dommage patrimonial à la suite de cette participation.
+1 Une indemnité peut être versée à l’employé qui est chargé de participer à une conférence ou à une autre manifestation à l’étranger et qui, sans sa faute, subit un dommage patrimonial à la suite de cette participation.
 2 L’indemnisation est réglée d’entente avec le Département fédéral des finances.
 
+40
+
+RS 172.220.111.3
+
+25
+
+172.220.114
 Art. 76
+
+Personnel fédéral
 
 Prescription
 (art. 34 LPers)
 
 Les créances résultant des rapports de travail se prescrivent conformément aux
-art. 127 et 128 CO34.
+art. 127 et 128 CO41.
 
 Section 14
 
@@ -1730,32 +1879,15 @@ d.
 
 la retraite anticipée.
 
-3 ...35
+3 ...42
 4 Les employés soutiennent les efforts de l’employeur. Ils collaborent activement
 
 aux mesures adoptées et font preuve d’initiative, en particulier dans la recherche
 d’un nouveau poste.
 5 La Commission administrative est compétente pour l’élaboration et la signature
 
-d’un plan social avec les partenaires sociaux.36
-
-34
-35
-36
-
-24
-
-RS 220
-Abrogé par le ch. I de l’O du TF du 24 mai 2004, avec effet au 1er juillet 2004
-(RO 2004 2995).
-Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2995).
-
-Personnel du Tribunal fédéral
-
+d’un plan social avec les partenaires sociaux.43
 Art. 78
-
-172.220.114
 
 Prestations en cas de retraite anticipée
 (art. 19, al. 8, art. 31, al. 5, LPers)
@@ -1764,6 +1896,13 @@ Prestations en cas de retraite anticipée
 
 buée à l’employé au plus tôt dès l’âge de 55 ans révolus, pour autant qu’il n’ait pas
 refusé un autre poste convenable:
+
+41
+42
+43
+
+26
+
 a.
 
 si son poste est supprimé, ou
@@ -1776,20 +1915,30 @@ c.
 
 si la mesure intervient dans le cadre d’une action de solidarité avec des employés plus jeunes, dont les postes sont supprimés.
 
-2 Une rente de la Caisse fédérale de pensions et une rente-pont non remboursable
+RS 220
+Abrogé par le ch. I de l’O du TF du 24 mai 2004, avec effet au 1er juillet 2004
+(RO 2004 2995).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2995).
 
-sont versées à l’employé. Les prestations sont calculées sur la base de la durée
-d’assurance que l’employé aurait atteinte à l’âge de 65 ans révolus.
-3 Le Tribunal fédéral rembourse à la Caisse fédérale de pensions la partie non cou-
+Personnel du Tribunal fédéral
 
-verte, au moment de la retraite anticipée, des prestations selon l’al. 2.
+172.220.114
+
+2 Une rente de PUBLICA et une rente transitoire non remboursable selon l’art. 64
+
+RPEC sont versées à l’employé. Cette rente de vieillesse est calculée comme une
+rente d’invalidité selon l’art. 57 RPEC. 44
+3 Le Tribunal fédéral rembourse à PUBLICA la partie non couverte, au moment de
+
+la retraite anticipée, des prestations selon l’al. 2.
 4 Des prestations plus étendues peuvent être versées dans des cas de rigueur.
 
 Section 15
 
 Participation et partenariat social
 
-Art. 7937
+Art. 7945
 
 Partenariat social
 (art. 33 LPers)
@@ -1819,16 +1968,9 @@ Délégation du personnel
 2 Le rôle de la délégation est en principe consultatif. Elle s’adresse à l’organe admi-
 
 nistratif compétent. Elle se prononce sur:
-37
 
-Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2995).
-
-25
-
-172.220.114
-
-Personnel fédéral
+44
+45
 
 a.
 
@@ -1844,13 +1986,23 @@ c.
 
 les questions relatives à la santé et à la formation.
 
-Art. 80a38
+Nouvelle teneur selon le ch. I de l’O du TF du 21 août 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 4299).
+Nouvelle teneur selon le ch. I de l’O du TF du 24 mai 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2995).
+
+27
+
+172.220.114
+Art. 80a46
+
+Personnel fédéral
 
 Commission de conciliation selon la loi sur l’égalité
 
 1 La Commission de conciliation prévue par la loi fédérale du 24 mars 1995 sur
 
-l’égalité entre femmes et hommes39 se compose de quatre membres. Elle compte
+l’égalité entre femmes et hommes47 se compose de quatre membres. Elle compte
 autant de femmes que d’hommes.
 2 L’employeur est représenté par deux collaborateurs scientifiques du Secrétariat
 
@@ -1858,7 +2010,7 @@ général de sexe différent. La Délégation du personnel désigne deux membres
 l’un au moins en son sein et au moins un greffier. Le chef du personnel préside.
 3 La procédure est réglée par les dispositions de l’ordonnance du 10 décembre 2004
 
-sur la commission de conciliation40 prévue par la loi sur l’égalité, applicables par
+sur la commission de conciliation48 prévue par la loi sur l’égalité, applicables par
 analogie.
 
 Section 16
@@ -1878,25 +2030,26 @@ Recours interne
 service.
 3 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative41.
+administrative49.
 
 Section 17
 
 Compétences
 
-Art. 8242
+Art. 8250
 
 Cour plénière
 
 La Cour plénière est compétente pour la création, la modification et la cessation des
 rapports de travail du Secrétaire général et de son remplaçant.
-38
-39
-40
-41
-42
 
-26
+46
+47
+48
+49
+50
+
+28
 
 Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5627).
@@ -1910,7 +2063,7 @@ Personnel du Tribunal fédéral
 
 172.220.114
 
-Art. 8343
+Art. 8351
 Art. 84
 
 Commission administrative
@@ -1918,7 +2071,7 @@ Commission administrative
 1 La Commission administrative est compétente pour les affaires concernant les
 
 greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire
-général.44 Sa compétence porte notamment sur:
+général.52 Sa compétence porte notamment sur:
 a.
 
 l’engagement (art. 13);
@@ -1978,9 +2131,9 @@ Droit de proposition
 
 1 Pour les affaires concernant le personnel, le droit de proposition appartient:
 
-43
-44
-45
+51
+52
+53
 
 a.
 
@@ -1989,7 +2142,7 @@ de son remplaçant;
 
 b.
 
-...45
+...53
 
 Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 5627).
@@ -1998,26 +2151,26 @@ Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis
 Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 5627).
 
-27
+29
 
 172.220.114
 
 Personnel fédéral
 
-c.46 à chaque cour pour l’engagement et l’attribution de ses greffiers;
+c.54 à chaque cour pour l’engagement et l’attribution de ses greffiers;
 d.
 
 aux présidents de cours, pour leurs collaborateurs;
 
 e.
 
-...47
+...55
 
 f.
 
 aux chefs de service, pour leurs collaborateurs.
 
-2 ...48
+2 ...56
 
 Art. 87
 
@@ -2026,18 +2179,18 @@ Prescriptions d’exécution
 1 La
 
 Commission administrative édicte les directives relatives aux conditions
-d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).49
+d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).57
 
 2 La Commission administrative et le Secrétaire général adoptent, dans leurs domai-
 
 nes respectifs, des circulaires et des directives en complément de la présente ordonnance, concernant notamment:
 
-46
-47
-48
-49
+54
+55
+56
+57
 
-28
+30
 
 a.
 
@@ -2101,7 +2254,7 @@ Modification du droit en vigueur
 172.220.114
 
 Les actes législatifs suivants sont modifiés comme suit:
-1. Règlement du Tribunal fédéral, du 14 décembre 197850
+1. Règlement du Tribunal fédéral, du 14 décembre 197858
 Art. 3, ch. 1, 2e tiret
 ...
 Art. 10
@@ -2129,12 +2282,12 @@ Art. 33
 Art. 34
 ...
 
-50
+58
 
 [RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1,
 2004 2343, 2005 483, 2006 2343. RO 2006 5635 art. 65 ch. 1]
 
-29
+31
 
 172.220.114
 
@@ -2143,7 +2296,7 @@ Personnel fédéral
 Art. 35
 ...
 2. Directives du 24 août 1994 concernant la chronique de l’activité judiciaire
-du Tribunal fédéral51
+du Tribunal fédéral59
 Art. 19
 ...
 Art. 89
@@ -2154,7 +2307,7 @@ Dispositions introductives et transitoires
 
 nouveau droit dès le 1er janvier 2002, conformément à l’ordonnance du 3 juillet
 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires
-en rapports de travail fondés sur la loi sur le personnel de la Confédération52, appliquée par analogie.
+en rapports de travail fondés sur la loi sur le personnel de la Confédération60, appliquée par analogie.
 2 La période administrative du Secrétaire général et des greffiers nommés fonction-
 
 naires est réservée. Ces personnes demeurent soumises, jusqu’à fin 2002, aux dispositions antérieures sur la cessation des rapports de service. La conversion de leur
@@ -2172,10 +2325,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-51
-52
+59
+60
 
-30
+32
 
 [RO 1994 2152, 2001 3258 art. 88 ch. 2. RO 2006 5663 art. 16]
 RS 172.220.111.1
