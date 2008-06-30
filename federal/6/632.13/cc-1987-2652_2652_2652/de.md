@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070701-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 1. Juli 2007)
+vom 4. November 1987 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -189,8 +189,10 @@ Anhang13
 4
 
 Fassung gemäss Anhang 4 Ziff. II 5 der V vom 28. Juni 2006 (AS 2006 2995). Bereinigt
-gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006 (SR 631.01) und Art. 2
-der V vom 8. Juni 2007 (AS 2007 2885).
+gemäss Anhang 4 Ziff. 18 der Zollverordnung vom 1. Nov. 2006 (SR 631.01), Art. 2 der
+V vom 8. Juni 2007 (AS 2007 2885) und der V vom 16. Mai 2007 über die Änderung des
+Zolltarifs im Anhang zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit
+Dinkel, in Kraft seit 1. Juli 2008 (AS 2007 2271).
 
 632.13
 
@@ -325,7 +327,7 @@ Tarifnummer
 0910.1000/3000
 0910.9100/9900
 1001.1011/1101.0041
-1101.0049
+1101.0043/0048
 1101.0051/0090
 1102.1041/1051
 1102.1059/1090
@@ -344,7 +346,7 @@ Tarifnummer
 1104.1911/1919
 1104.1921/2290
 1104.2310/2390
-1104.2911/2919
+1104.2911/2918
 1104.2921/3099
 1105.1011/1019
 1105.2011/2019
@@ -715,7 +717,7 @@ Tarifnummer
 2845.1000/2846.9090
 2847.0000/2849.1000
 2849.2000
-2849.9010/2852.0090
+2849. 9010/2852.0090
 2853.0000
 2901.1011/1019
 2901.1091/1099

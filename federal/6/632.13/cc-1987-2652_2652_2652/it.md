@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070701-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 1° luglio 2007)
+del 4 novembre 1987 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -189,8 +189,10 @@ Allegato13
 4
 
 Nuovo testo giusta il n. II 5 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995). Aggiornato
-dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RS 631.01) e dall'art. 2 dell'O
-dell'8 giu. 2007 (RU 2007 2885).
+dal n. 18 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RS 631.01), dall’art. 2 dell’O
+dell’8 giu. 2007 (RU 2007 2885) e dell’O del 16 mag. 2007 che modifica la tariffa
+doganale in allegato alla L sulla tariffa delle dogane e altri atti normativi concernenti la
+spelta, in vigore dal 1° lug. 2008 (RU 2007 2271).
 
 632.13
 
@@ -326,7 +328,7 @@ di tara
 0910.1000/3000
 0910.9100/9900
 1001.1011/1101.0041
-1101.0049
+1101.0043/0048
 1101.0051/0090
 1102.1041/1051
 1102.1059/1090
@@ -345,7 +347,7 @@ di tara
 1104.1911/1919
 1104.1921/2290
 1104.2310/2390
-1104.2911/2919
+1104.2911/2918
 1104.2921/3099
 1105.1011/1019
 1105.2011/2019
@@ -2380,7 +2382,7 @@ Ordinanza sulla tara
 
 Greggi = 0 %; imbianchiti = 5 %
 Con asfalto, catrame o materie simili = 0 %; altri =5 %
-Di pietre naturali = 0%; altri = 5 %
+Di pietre naturali = 0 %; altri = 5 %
 In carri completi, in compartimenti di carri, in contenitori, impacchettati, collocati alla
 rinfusa nella paglia o in lana di legno oppure imballati in scatole di 12: tara add. 5 % della
 massa lorda.
