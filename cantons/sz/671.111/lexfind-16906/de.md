@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/83481/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Reglement über den Fonds zur Förderung der Kultur
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 27 Abs. 3 der Verordnung über den Finanzhaushalt vom
-2
-22. Oktober 1986,
+22. Oktober 1986, 2
 
 beschliesst:
 §1
@@ -27,12 +26,12 @@ beschliesst:
 1. Zweck
 
 1
-
 Es besteht ein «Fonds zur Förderung der Kultur» (Kulturfonds) als Spezialfonds
 im Sinne von § 27 der Verordnung über den Finanzhaushalt.
 2
 Die Mittel des Fonds sind zur Förderung des künstlerischen Schaffens und der
 kulturellen Bestrebungen zu verwenden.
+
 §2
 
 2. Einlagen
@@ -69,7 +68,7 @@ e) Angewandte Kunst,
 f) Foto, Film und Video,
 g) Kunsthandwerk,
 h) Brauchtum, Volks- und Landeskunde.
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 1
 
@@ -84,22 +83,18 @@ Beiträge können ausgerichtet werden an Personen und Institutionen, die Wohnsit
 
 b) Beitragsverfahren
 
-1
-
 Beitragsgesuche sind der Geschäftsstelle der Kulturkommission einzureichen.
 Das Gesuch muss enthalten:
 a) Angaben über die Trägerschaft,
 b) Projektbeschrieb und Dokumentation,
 c) Budget,
 d) Finanzierungsplan.
-
+1
 2
 
 §7
 
 c) Beitragsleistungen
-
-1
 
 Wird ein Gesuch bewilligt, werden Beiträge zugesichert oder Defizitgarantien
 übernommen.
@@ -109,39 +104,41 @@ Finanzierungsanstrengungen der Empfänger voraus.
 3
 Die Zusicherung und Auszahlung richtet sich nach den verfügbaren Mitteln des
 Fonds.
+1
+
 §8
 
 5. Regierungsrat
-
-1
 
 Der Regierungsrat wählt eine Kulturkommission.
 Er beschliesst auf Antrag der Kulturkommission über Ausgaben, die den Betrag
 von Fr. 20 000.- übersteigen.
 3
 Er entscheidet über die Auszeichnung von Personen und Institutionen.
+1
 2
 
-§9
+§93
 
-6. Erziehungsdepartement
+6. Bildungsdepartement
 
 1
-
-Das Erziehungsdepartement entscheidet über Ausgaben bis zum Betrag von
-Fr. 2000.-.
+Das Bildungsdepartement entscheidet über Ausgaben bis zum Betrag von Fr.
+2000.-.
 2
-Das Sekretariat des Erziehungsdepartementes ist die Geschäftsstelle der Kulturkommission.
-§ 10
-1
+Das Sekretariat des Bildungsdepartementes ist die Geschäftsstelle der Kulturkommission.
+
+§ 10 4
 
 7. Kulturkommission
 a) Zusammensetzung
 
 Die Kulturkommission besteht aus sieben Mitgliedern.
-Der Vorsteher des Erziehungsdepartementes ist Präsident der Kulturkommission.
+Der Vorsteher des Bildungsdepartementes ist Präsident der Kulturkommission.
 3
-Die Geschäftsstelle und der Vertreter des Amtes für Kulturpflege haben beratende Stimme.
+Die Geschäftsstelle und der Vertreter des Amtes für Kultur haben beratende
+Stimme.
+1
 2
 
 2
@@ -150,8 +147,6 @@ Die Geschäftsstelle und der Vertreter des Amtes für Kulturpflege haben beraten
 § 11
 
 b) Aufgaben
-
-1
 
 Die Kulturkommission begutachtet wichtige Fragen im Zusammenhang mit der
 Förderung des kulturellen Lebens.
@@ -164,6 +159,8 @@ stellt dem Regierungsrat Antrag für höhere Ausgaben sowie für die Auszeichnun
 von Personen und Institutionen.
 4
 Sie informiert über ihre Tätigkeit und pflegt Kontakte mit anderen Fachgremien, Kultur- und Kunstschaffenden.
+1
+
 § 12
 
 c) Aufwand
@@ -174,24 +171,27 @@ Der Aufwand der Kulturkommission wird dem Fonds belastet.
 8. Schlussbestimmungen
 
 1
-
-3
-
-Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966
+Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 19665
 wird aufgehoben.
 2
-Dieses Reglement tritt am 1. Januar 1997 in Kraft.
+Dieses Reglement tritt am 1. Januar 1997 in Kraft.6
 3
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-Abl 1996 979.
+GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab).
 SRSZ 144.110.
 3
+Fassung vom 17. Juni 2008.
+4
+Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+5
 GS 15-284.
+6
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 3
