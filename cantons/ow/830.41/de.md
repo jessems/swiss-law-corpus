@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "830.41"
 title: "Verordnung über Baubeiträge an Betagtenheime"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/65814/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/65815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12757"
 format: "pdf"
 ---
@@ -85,30 +85,38 @@ Rückerstattung
 Wird das Gebäude vor Ablauf von 25 Jahren seit der Beitragsleistung
 seiner Zweckbestimmung entfremdet oder werden die Mittel zweckwidrig
 eingesetzt, so sind die Beiträge zurückzuerstatten.
-
 2
-
 Die Rückerstattung entspricht dem Kantonsbeitrag, abzüglich vier Prozent
 Abschreibung je Jahr.
+
 Art. 8
 
 Vollzug
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
-Art. 9
+Art. 95
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.5
+1
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.6
+
+2
+
+Sie gilt bis zum 31. Dezember 2012.
 
 1
 2
 3
 4
 5
+6
 
-LB XXI, 302
-LB XXI, 248
+LB XXI, 302; geändert durch die Verordnung über die Förderung der
+Betagtenbetreuung vom 27. Juni 2008, in Kraft seit 1. Juli 2008 (ABl 2008, 1105)
+GDB 810.1
 LB XVI, 105
-LB XIII, 1, und XIX, 316
+GDB 101
+Fassung gemäss Art. 10 der Verordnung über die Förderung der Betagtenbetreuung
 Vom Regierungsrat auf 1. Januar 1992 in Kraft gesetzt
