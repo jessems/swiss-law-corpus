@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordonnance du 26 août 1998 sur l'assainissement des sites pollués (Ordonnance sur les sites contaminés, OSites)"
 short: "OSites"
 lang: "fr"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20000301-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,17 @@ sur l’assainissement des sites pollués
 814.680
 
 (Ordonnance sur les sites contaminés, OSites1)
-du 26 août 1998 (Etat le 28
-
-mars 2000)
+du 26 août 1998 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu les articles 32c, 1er alinéa, deuxième phrase, et 39, 1er alinéa, de la loi
+vu les art. 32c, al. 1, deuxième phrase, et 39, al. 1, de la loi
 du 7 octobre 19832 sur la protection de l’environnement (LPE),
 arrête:
 
-Section 1: Dispositions générales
+Section 1
+
+Dispositions générales
+
 Art. 1
 
 But et objet
@@ -61,7 +62,8 @@ Définitions
 déchets. Ces sites comprennent:
 a.3 les sites de stockage définitifs: décharges désaffectées ou encore exploitées
 et tout autre lieu de stockage définitif de déchets; sont exclus les sites dans
-lesquels sont déposés exclusivement des matériaux d’excavation et des déblais non pollués;
+lesquels sont déposés exclusivement des matériaux d’excavation et des
+déblais non pollués;
 b.
 
 les aires d’exploitations: sites pollués par des installations ou des exploitations désaffectées ou encore exploitées dans lesquelles ont été utilisées des
@@ -86,7 +88,9 @@ RO 1999 2251
 
 Protection de l’équilibre écologique
 
-2 Les sites pollués nécessitent un assainissement s’ils engendrent des atteintes nuisibles ou incommodantes ou s’il existe un danger concret que de telles atteintes apparaissent.
+2 Les sites pollués nécessitent un assainissement s’ils engendrent des atteintes nuisi-
+
+bles ou incommodantes ou s’il existe un danger concret que de telles atteintes apparaissent.
 3 Les sites contaminés sont des sites pollués qui nécessitent un assainissement.
 
 Art. 3
@@ -97,7 +101,8 @@ Les sites pollués ne peuvent être modifiés par la création ou la transformat
 constructions et d’installations que:
 a.
 
-s’ils ne nécessitent pas d’assainissement et si le projet n’engendre pas de besoin d’assainissement, ou
+s’ils ne nécessitent pas d’assainissement et si le projet n’engendre pas de
+besoin d’assainissement, ou
 
 b.
 
@@ -113,7 +118,10 @@ Les mesures d’investigation, de surveillance et d’assainissement prises en v
 présente ordonnance doivent correspondre à l’état de la technique et être consignées
 par les personnes qui sont tenues de les prendre.
 
-Section 2: Cadastre des sites pollués
+Section 2
+
+Cadastre des sites pollués
+
 Art. 5
 
 Etablissement du cadastre
@@ -123,10 +131,12 @@ Etablissement du cadastre
 que cartes, inventaires et informations. Elle peut demander des renseignements aux
 détenteurs des sites ou à des tiers.
 2 Elle communique au détenteur les données qu’elle prévoit d’inscrire au cadastre et
-lui donne la possibilité de se prononcer et de fournir des éclaircissements. A la demande du détenteur, elle rend une décision en constatation.
+
+lui donne la possibilité de se prononcer et de fournir des éclaircissements. A la
+demande du détenteur, elle rend une décision en constatation.
 3 Elle inscrit au cadastre les sites dont la pollution est établie ou très probable selon
 
-les 1er et 2e alinéas. L’inscription doit renseigner dans la mesure du possible sur:
+les al. 1 et 2. L’inscription doit renseigner dans la mesure du possible sur:
 
 2
 
@@ -165,9 +175,9 @@ les événements particuliers tels que l’incinération de déchets, les glisse
 de terrain, les inondations, les incendies ou les accidents majeurs.
 
 4 Sur la base des indications figurant dans le cadastre, en particulier de celles qui
+
 concernent les types de déchets déposés sur le site et leur quantité, l’autorité classe
 les sites pollués en deux catégories:
-
 a.
 
 les sites pour lesquels on ne s’attend à aucune atteinte nuisible ou incommodante, et
@@ -177,10 +187,11 @@ b.
 les sites pour lesquels il faut procéder à une investigation afin de déterminer
 s’ils nécessitent une surveillance ou un assainissement.
 
-5 L’autorité établit une liste de priorités pour l’exécution des investigations. Ce faisant, elle tient compte, selon les informations figurant dans le cadastre, du type et de
+5 L’autorité établit une liste de priorités pour l’exécution des investigations. Ce fai-
+
+sant, elle tient compte, selon les informations figurant dans le cadastre, du type et de
 la quantité de déchets déposés sur le site pollué, de la possibilité de dissémination de
 substances ainsi que de l’importance des domaines de l’environnement concernés.
-
 Art. 6
 
 Gestion du cadastre
@@ -197,8 +208,7 @@ les buts et l’urgence de l’assainissement;
 
 c.
 
-les mesures qu’elle a prises ou prescrites en vue de protéger
-l’environnement.
+les mesures qu’elle a prises ou prescrites en vue de protéger l’environnement.
 
 2 Elle supprime l’inscription d’un site pollué au cadastre:
 
@@ -211,7 +221,10 @@ b.
 
 si les substances dangereuses pour l’environnement ont été éliminées.
 
-Section 3: Besoins de surveillance et d’assainissement
+Section 3
+
+Besoins de surveillance et d’assainissement
+
 Art. 7
 
 Investigation préalable
@@ -219,11 +232,12 @@ Investigation préalable
 1 Sur la base de la liste de priorités, l’autorité demande qu’une investigation préala-
 
 ble des sites nécessitant une investigation soit effectuée dans un délai approprié;
-cette opération comprend généralement une investigation historique et une investigation technique. Celles-ci permettent d’identifier les données nécessaires pour apprécier les besoins de surveillance et d’assainissement (art. 8) et de les évaluer du
+cette opération comprend généralement une investigation historique et une investigation technique. Celles-ci permettent d’identifier les données nécessaires pour
+apprécier les besoins de surveillance et d’assainissement (art. 8) et de les évaluer du
 point de vue de la mise en danger de l’environnement (estimation de la mise en danger).
 2 L’investigation historique permet d’identifier les causes probables de la pollution
-du site, en particulier:
 
+du site, en particulier:
 a.
 
 les événements ainsi que l’évolution des activités sur le site dans l’espace et
@@ -236,22 +250,23 @@ b.
 
 Protection de l’équilibre écologique
 
-les procédés au cours desquels des substances dangereuses pour
-l’environnement ont été utilisées.
+les procédés au cours desquels des substances dangereuses pour l’environnement ont été utilisées.
 
 3 Un cahier des charges mentionnant l’objet et l’ampleur de l’investigation technique
+
 ainsi que les méthodes utilisées est établi sur la base de l’investigation historique. Il
 est soumis à l’autorité pour avis.
-4 L’investigation technique sert à identifier le type et la quantité de substances présentes sur le site, leur possibilité de dissémination ainsi que l’importance des domaines de l’environnement concernés.
+4 L’investigation technique sert à identifier le type et la quantité de substances pré-
 
+sentes sur le site, leur possibilité de dissémination ainsi que l’importance des domaines de l’environnement concernés.
 Art. 8
 
 Appréciation des besoins de surveillance et d’assainissement
 
 1 L’autorité examine, sur la base de l’investigation préalable, si le site pollué néces-
 
-site une surveillance ou un assainissement en vertu des articles 9 à 12. Ce faisant,
-elle tient compte des atteintes causées par d’autres sites pollués ou par des tiers.
+site une surveillance ou un assainissement en vertu des art. 9 à 12. Ce faisant, elle
+tient compte des atteintes causées par d’autres sites pollués ou par des tiers.
 2 Elle mentionne dans le cadastre que le site pollué:
 
 a.
@@ -283,14 +298,14 @@ si l’on constate, en aval du site, la présence de substances provenant de ce
 site et susceptibles de polluer les eaux.
 
 2 Un site pollué nécessite un assainissement du point de vue de la protection des
-eaux souterraines:
 
+eaux souterraines:
 a.
 
 si, dans les captages d’eaux souterraines destinés à l’usage public, on constate la présence de substances provenant du site et susceptibles de polluer les
 eaux;
 
-b. 4 si, dans les eaux souterraines situées dans le secteur Au5 de protection des
+b.4 si, dans les eaux souterraines situées dans le secteur Au5 de protection des
 eaux, la concentration des substances s’écoulant du site dépasse, en aval à
 proximité du site, la moitié de la valeur de concentration mentionnée dans
 l’annexe 1;
@@ -300,10 +315,10 @@ l’annexe 1;
 
 4
 
-Nouvelle teneur selon le ch. 5 de l'annexe 5 à l'O du 28 oct. 1998 sur la protection des
+Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
 eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
-Conformément à l'art. 29 al. 1 let. a de l'O du 28 oct. 1998 sur la protection des eaux (RS
-814.201).
+Conformément à l’art. 29 al. 1 let. a de l’O du 28 oct. 1998 sur la protection des eaux
+(RS 814.201).
 
 Ordonnance sur les sites contaminés
 
@@ -315,8 +330,9 @@ proximité du site, le double de la valeur de concentration mentionnée dans
 l’annexe 1, ou
 d.
 
-si, selon le 1er alinéa, lettre a, le site nécessite une surveillance et qu’il présente un danger concret de pollution des eaux souterraines en raison d’une
-rétention ou d’une dégradation insuffisante des substances provenant du site.
+si, selon l’al. 1, let. a, le site nécessite une surveillance et qu’il présente un
+danger concret de pollution des eaux souterraines en raison d’une rétention
+ou d’une dégradation insuffisante des substances provenant du site.
 
 Art. 10
 
@@ -338,8 +354,8 @@ substances provenant du site dépasse la valeur de concentration mentionnée
 à l’annexe 1.
 
 2 Un site pollué nécessite un assainissement du point de vue de la protection des
-eaux de surface:
 
+eaux de surface:
 a.
 
 si, dans l’eau qui s’écoule dans des eaux de surface, la concentration des
@@ -348,7 +364,9 @@ mentionnée à l’annexe 1, ou
 
 b.
 
-si, selon le 1er alinéa, lettre a, le site nécessite une surveillance et qu’il présente un danger concret de pollution des eaux de surface en raison d’une rétention ou d’une dégradation insuffisante des substances provenant du site.
+si, selon l’al. 1, let. a, le site nécessite une surveillance et qu’il présente un
+danger concret de pollution des eaux de surface en raison d’une rétention ou
+d’une dégradation insuffisante des substances provenant du site.
 
 Art. 11
 
@@ -363,11 +381,11 @@ Protection contre les atteintes portées aux sols
 
 Les atteintes portées aux sols par des sites pollués, ainsi que les atteintes portées à
 l’homme, aux animaux et aux plantes par des sols réputés sites pollués sont évaluées
-selon les articles 34 et 35 LPE.
+selon les art. 34 et 35 LPE.
 
 6
 
-Nouvelle teneur selon le ch. 5 de l'annexe 5 à l'O du 28 oct. 1998 sur la protection des
+Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
 eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
 
 5
@@ -382,7 +400,7 @@ Démarche de l’autorité
 1 Si un site pollué nécessite une surveillance, l’autorité exige que soient prises les
 
 mesures permettant d’identifier un danger concret d’atteintes nuisibles ou incommodantes avant que celui-ci ne se présente. Les mesures de surveillance doivent être
-appliquées jusqu’à ce que les besoins de surveillance visés aux articles 9 à 12 aient
+appliquées jusqu’à ce que les besoins de surveillance visés aux art. 9 à 12 aient
 disparu.
 2 Si un site pollué nécessite un assainissement (site contaminé), l’autorité demande:
 
@@ -394,7 +412,10 @@ b.
 
 que le site soit surveillé jusqu’à la fin de l’assainissement.
 
-Section 4: Buts et urgence de l’assainissement
+Section 4
+
+Buts et urgence de l’assainissement
+
 Art. 14
 
 Investigation de détail
@@ -419,7 +440,7 @@ emplacement et importance des domaines environnementaux menacés.
 
 les résultats de l’investigation de détail divergent fortement de ceux de
 l’investigation préalable, l’autorité réexamine si le site doit être assaini ou non selon
-les articles 9 à 12.
+les art. 9 à 12.
 Art. 15
 
 Buts et urgence de l’assainissement
@@ -428,10 +449,11 @@ Buts et urgence de l’assainissement
 
 a pour but d’éliminer les atteintes, ou les dangers concrets
 d’apparition de telles atteintes, qui ont été à l’origine des besoins d’assainissement
-visés aux articles 9 à 12.
-2 Quand l’assainissement vise à protéger les eaux souterraines, on s’écartera de ce
-but:
+visés aux art. 9 à 12.
 
+2 Quand l’assainissement vise à protéger les eaux souterraines, on s’écartera de ce
+
+but:
 a.
 
 si, ce faisant, on réduit globalement la pollution de l’environnement;
@@ -448,7 +470,7 @@ eaux souterraines situées hors du secteur Au de protection des eaux satisfont
 
 6
 
-Nouvelle teneur selon le ch. 5 de l'annexe 5 à l'O du 28 oct. 1998 sur la protection des
+Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
 eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
 
 Ordonnance sur les sites contaminés
@@ -473,11 +495,16 @@ si les eaux satisfont aux exigences relatives à la qualité des eaux formulées
 dans la législation sur la protection des eaux.
 
 4 Les assainissements sont particulièrement urgents lorsqu’une utilisation existante
+
 est entravée ou directement menacée.
 5 Sur la base de l’investigation de détail, l’autorité évalue les buts et l’urgence de
+
 l’assainissement.
 
-Section 5: Assainissement
+Section 5
+
+Assainissement
+
 Art. 16
 
 Mesures d’assainissement
@@ -494,7 +521,7 @@ dangereuses dans l’environnement (confinement), ou
 
 c.
 
-de restreindre l’utilisation du sol lorsque celui-ci est atteint (art. 34, 2e al.,
+de restreindre l’utilisation du sol lorsque celui-ci est atteint (art. 34, al. 2,
 LPE).
 
 Art. 17
@@ -519,22 +546,20 @@ les dangers subsistant pour l’environnement après l’assainissement;
 
 d.
 
-les parts de responsabilité des personnes impliquées par rapport au site contaminé si la personne tenue d’assainir le site exige une décision sur la répartition des coûts (art. 32d, 3e al., LPE).
+les parts de responsabilité des personnes impliquées par rapport au site contaminé si la personne tenue d’assainir le site exige une décision sur la répartition des coûts (art. 32d, al. 3, LPE).
 
+7
+
+814.680
 Art. 18
+
+Protection de l’équilibre écologique
 
 Détermination des mesures à prendre
 
 1 L’autorité évalue le projet d’assainissement. Ce faisant, elle tient compte en parti-
 
 culier:
-
-7
-
-814.680
-
-Protection de l’équilibre écologique
-
 a.
 
 de l’effet des mesures sur l’environnement;
@@ -556,8 +581,7 @@ pour les mesures prévues;
 e.
 
 de ce que les conditions permettant de s’écarter de l’objectif fixé pour
-l’assainissement en vertu de l’article 15, 2e et 3e alinéas, sont remplies ou
-non.
+l’assainissement en vertu de l’art. 15, al. 2 et 3, sont remplies ou non.
 
 2 Se basant sur l’évaluation, elle rend une décision fixant en particulier:
 
@@ -571,8 +595,7 @@ les mesures d’assainissement, le suivi ainsi que les délais à respecter;
 
 c.
 
-les autres charges et conditions à remplir pour la protection de
-l’environnement.
+les autres charges et conditions à remplir pour la protection de l’environnement.
 
 Art. 19
 
@@ -580,50 +603,65 @@ Suivi et devoir d’information
 
 1 Les personnes tenues d’assainir le site doivent informer l’autorité des mesures
 
-d’assainissement prises et prouver que les objectifs de l’assainissement ont été atteints. L’autorité prend position.
-2 L’autorité communique à l’office fédéral de l’environnement, des forêts et du paysage (office) les sites assainis, les indications mentionnées à l’article 17 ainsi que les
-mesures prescrites.
+d’assainissement prises et prouver que les objectifs de l’assainissement ont été
+atteints. L’autorité prend position.
+2 L’autorité communique à l’office fédéral de l’environnement8 (office) les sites
 
-Section 6:
+assainis, les indications mentionnées à l’art. 17 ainsi que les mesures prescrites.
+
+Section 6
 Obligation de prendre des mesures d’investigation, de surveillance et
 d’assainissement
 Art. 20
-1 Les mesures d’investigation, de surveillance et d’assainissement doivent être exécutées par le détenteur du site pollué.
+1 Les mesures d’investigation, de surveillance et d’assainissement doivent être exé-
+
+cutées par le détenteur du site pollué.
 2 L’autorité peut obliger des tiers à procéder à l’investigation préalable, à exécuter
 
 les mesures de surveillance ou à effectuer l’investigation de détail lorsqu’il y a lieu
 de penser que leur comportement est à l’origine de la pollution du site.
-3 Elle peut, avec l’accord du détenteur, obliger des tiers à élaborer le projet
-d’assainissement et à exécuter les mesures d’assainissement lorsque leur comportement est à l’origine de la pollution du site.
 
 8
+
+8
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Ordonnance sur les sites contaminés
 
 814.680
 
-Section 7: Dispositions finales
-Art. 218
+3 Elle
+
+peut, avec l’accord du détenteur, obliger des tiers à élaborer le projet
+d’assainissement et à exécuter les mesures d’assainissement lorsque leur comportement est à l’origine de la pollution du site.
+
+Section 7
+
+Dispositions finales
+
+Art. 219
 
 Exécution
 
-1 Les cantons exécutent la présente ordonnance, à moins
-
-que celle-ci ne confie
+1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
 
 l’exécution à la Confédération.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
-légales sur l’obligation de garder le secret sont réservées. Lorsque les autorités fédérales renoncent à rendre une décision pour fixer des mesures d’assainissement (art.
-23, al. 3), elles consultent l’office et les cantons concernés au sujet des mesures prévues.
+légales sur l’obligation de garder le secret sont réservées. Lorsque les autorités fédérales renoncent à rendre une décision pour fixer des mesures d’assainissement
+(art. 23, al. 3), elles consultent l’office et les cantons concernés au sujet des mesures
+prévues.
 3 Les autorités fédérales déterminent la marche à suivre pour le classement des sites
+
 pollués (art. 5, al. 4), l’établissement d’une liste de priorités (art. 5, al. 5) et la suppression d’une inscription au cadastre (art. 6, al. 2) après avoir consulté l’office.
 4 Elles renseignent régulièrement les cantons concernés sur les indications figurant
 
 dans le cadastre (art. 5 et 6). Ceux-ci inscrivent dans leur cadastre une annotation
 renvoyant aux sites pollués correspondants.
-Art. 229
+Art. 2210
 Art. 23
 
 Collaboration avec les personnes concernées
@@ -634,32 +672,36 @@ sonnes directement concernées. Elles examinent en particulier l’opportunité
 d’appliquer, pour l’exécution de la présente ordonnance, les mesures prévues dans
 les accords conclus de plein gré par les secteurs économiques.
 2 Les autorités s’attachent à s’entendre avec les personnes directement concernées
+
 sur les évaluations à effectuer et sur les mesures à prendre pour satisfaire aux exigences de la présente ordonnance. A cet effet, elles consultent le plus tôt possible les
 personnes directement concernées.
-3 Elles peuvent renoncer à rendre des décisions si l’exécution des mesures
+3 Elles
+
+peuvent renoncer à rendre des décisions si l’exécution des mesures
 d’investigation, de surveillance et d’assainissement requises est assurée d’une autre
 manière.
 
-Art. 24
-
-Dérogation aux règles de procédure
-
-Il peut être dérogé à la procédure régie par la présente ordonnance lorsque:
-a.
-8
 9
+10
 
-des mesures d’urgence sont nécessaires pour protéger l’environnement;
-Nouvelle teneur selon le ch. II 16 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
+Nouvelle teneur selon le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
-Abrogé par le ch. II 16 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Abrogé par le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
 
 9
 
 814.680
+Art. 24
 
 Protection de l’équilibre écologique
+
+Dérogation aux règles de procédure
+
+Il peut être dérogé à la procédure régie par la présente ordonnance lorsque:
+a.
+
+des mesures d’urgence sont nécessaires pour protéger l’environnement;
 
 b.
 
@@ -681,13 +723,21 @@ Directives
 
 Pour élaborer des directives concernant l’application de la présente ordonnance,
 l’office collabore avec les cantons et les organisations économiques concernées.
+Art. 25a11
+
+Géoinformation
+
+L’office prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation12.
 Art. 26
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 décembre 199010 sur le traitement des déchets est modifiée
+L’ordonnance du 10 décembre 199013 sur le traitement des déchets est modifiée
 comme suit:
-Art. 23, 1er al., deuxième phrase, 2e al., phrase introductive
+Art. 23, al. 1, deuxième phrase, al. 2, phrase introductive
 ...
 Art. 23, 3e al.
 abrogé
@@ -701,11 +751,15 @@ Art. 28
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1998.
+11
+12
+13
 
 10
 
-10
-
+Introduit par le ch. 11 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
 RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
@@ -715,16 +769,18 @@ Ordonnance sur les sites contaminés
 Annexe 1
 (art. 9 et 10)
 
-Valeurs de concentration pour l’évaluation des atteintes portées aux
-eaux par les sites pollués
+Valeurs de concentration pour l’évaluation des atteintes portées
+aux eaux par les sites pollués
 1 Pour évaluer les atteintes portées aux eaux par les sites pollués, on se basera sur les
+
 valeurs de concentration indiquées dans le tableau ci-après. Si aucune valeur de
 concentration n’a été déterminée pour certaines substances pouvant polluer les eaux
 et se trouvant sur un site, on se référera aux prescriptions de la législation sur la
 protection des eaux pour évaluer les besoins de surveillance et d’assainissement du
 site.
-2 Si l’évaluation se réfère au lixiviat des matériaux présents sur le site, le prélèvement d’échantillons, la préparation et l’analyse des lixiviats seront soumis aux exigences suivantes:
+2 Si l’évaluation se réfère au lixiviat des matériaux présents sur le site, le prélève-
 
+ment d’échantillons, la préparation et l’analyse des lixiviats seront soumis aux exigences suivantes:
 a.
 
 on choisira le nombre d’échantillons et le lieu où ils seront prélevés de sorte
@@ -734,8 +790,7 @@ b.
 
 le lixiviat sera préparé au moyen d’un essai de lixiviation sur colonne.
 Comme agent de lixiviation, on utilisera de l’eau désionisée et désoxygénée.
-Celle-ci devra en principe traverser la colonne de bas en haut à un débit
-donné. Le lixiviat ne devra être en général ni centrifugé ni filtré par un microfiltre avant l’analyse;
+Celle-ci devra en principe traverser la colonne de bas en haut à un débit donné. Le lixiviat ne devra être en général ni centrifugé ni filtré par un microfiltre avant l’analyse;
 
 c.
 
@@ -744,25 +799,23 @@ s’attendre à trouver sur le site sur la base de l’investigation historique.
 l’on analyse uniquement des paramètres totaux, le critère d’évaluation valable sera toujours la valeur de concentration la plus basse des différentes
 substances.
 
-3
+3 S’il est possible de prélever des échantillons de l’eau de percolation sur des sites à
 
-S’il est possible de prélever des échantillons de l’eau de percolation sur des sites à
 pollution particulièrement hétérogène (p. ex. les sites de stockage définitifs), ces
 échantillons pourront être considérés comme des lixiviats.
-
-4 Pour évaluer les atteintes causées par des substances volatiles11 , on considère l’eau
+4 Pour évaluer les atteintes causées par des substances volatiles14, on considère l’eau
 de percolation comme lixiviat; s’il n’est pas possible de prélever des échantillons de
-l’eau de percolation, la concentration de cette dernière sera calculée à partir des mesures de la concentration de l’air interstitiel.
-5 Il est possible de renoncer à une analyse du lixiviat selon le 2e alinéa lorsque l’on
+l’eau de percolation, la concentration de cette dernière sera calculée à partir des
+mesures de la concentration de l’air interstitiel.
+5 Il est possible de renoncer à une analyse du lixiviat selon l’al. 2 lorsque l’on peut
 
-peut constater, sur la base d’autres indications telles que la composition ou la provenance des matériaux présents sur le site, les paramètres totaux, les analyses écotoxicologiques ou les déductions mathématiques à partir des teneurs globales, que la
+constater, sur la base d’autres indications telles que la composition ou la provenance
+des matériaux présents sur le site, les paramètres totaux, les analyses écotoxicologiques ou les déductions mathématiques à partir des teneurs globales, que la
 valeur de concentration a été dépassée ou non.
 6 L’office édicte des directives sur le prélèvement d’échantillons, la préparation des
-
 lixiviats et leur analyse ainsi que sur l’évaluation des atteintes par des substances
 volatiles.
-
-11
+14
 
 Signalées par un * dans le tableau
 
@@ -789,6 +842,10 @@ Mercure
 Argent
 Zinc
 Etain
+Ammonium
+Cyanure (libre)
+Fluorure
+Nitrite
 
 0,01 mg Sb/l
 0,05 mg As/l
@@ -802,19 +859,13 @@ Etain
 0,1 mg Ag/l
 5 mg Zn/l
 20 mg Sn/l
-
-Ammonium
-Cyanure (libre)
-Fluorure
-Nitrite
-
 0,5 mg NH4+/l
 0,05 mg CN-/l
 1,5 mg F-/l
 0,1 mg NO2-/l
 
 Substances organiques
-Hydrocarbures aliphatiques: somme (C5 – C10)
+Hydrocarbures aliphatiques: somme (C5–C10)
 Tert-butylméthyléther (MTBE)
 
 2 mg/l
@@ -829,7 +880,7 @@ Amines
 
 Hydrocarbures halogénés
 – 1,2-dibrométhane (EDB)
-– 1,1-dichloréthane∗
+– 1,1-dichloréthane*
 – 1,2-dichloréthane (EDC)*
 – 1,1-dichloréthène*
 – 1,2-dichloréthènes*
@@ -842,9 +893,8 @@ Hydrocarbures halogénés
 – Trichloréthène (Tri)*
 – Trichlorméthane (chloroforme)*
 – Chlorure de vinyle*
-– Chlorobenzène
 
-0,05 µg/l12
+0,05 µg/l1
 3 mg/l
 0,003 mg/l
 0,03 mg/l
@@ -858,29 +908,32 @@ Hydrocarbures halogénés
 0,07 mg/l
 0,04 mg/l
 0,1 µg/l
-0,7 mg/l
 
-12
-∗
+1
+
+*
 
 12
 
 Seuil de quantification.
-Evalué selon le 4e alinéa.
+Evalué selon l’al. 4.
 
 Ordonnance sur les sites contaminés
 
 Substance
 
 814.680
+
 Valeur de concentration
 
+– Chlorobenzène
 – 1,2-dichlorobenzène
 – 1,3-dichlorobenzène
 – 1,4-dichlorobenzène
 – 1,2,4-trichlorobenzène
-– diphényles polychlorés (PCB)13
+– diphényles polychlorés (PCB)1
 
+0,7 mg/l
 3 mg/l
 3 mg/l
 0,01 mg/l
@@ -888,7 +941,7 @@ Valeur de concentration
 0,1 µg/l
 
 Hydrocarbures aromatiques monocycliques (BTEX)
-– Benzène∗
+– Benzène*
 – Toluène
 – Ethylbenzène
 – Xylènes
@@ -953,16 +1006,13 @@ Hydrocarbures aromatiques polycycliques (HAP)
 1 mg/l
 0,5 µg/l1
 1 mg/l
-1 mg/l14
+1 mg/l2
 
-13
-∗
-
-14
+1
+2
 
 PCB: la somme des 6 isomères 28, 52, 101, 138, 153 et 180 multipliée par 4.3 ne doit pas
 dépasser la valeur de concentration.
-Evalué selon le 4e alinéa.
 En principe indécelable dans le lixiviat à de telles concentrations.
 
 13
@@ -974,9 +1024,11 @@ Protection de l’équilibre écologique
 Annexe 2
 (art. 11)
 
-Valeurs de concentration pour l’évaluation de l’air interstitiel des sites
-pollués
-1 Pour évaluer l’air interstitiel des sites pollués, on se basera sur les valeurs de concentration du tableau ci-après. Si le site dégage des émissions pour lesquelles aucune
+Valeurs de concentration pour l’évaluation de l’air interstitiel
+des sites pollués
+1 Pour évaluer l’air interstitiel des sites pollués, on se basera sur les valeurs de con-
+
+centration du tableau ci-après. Si le site dégage des émissions pour lesquelles aucune
 valeur de concentration n’a été déterminée, par exemple des odeurs ou de la poussière, il nécessite un assainissement lorsque les émissions risquent de devenir des
 immissions excessives au sens de l’ordonnance du 16 décembre 198515 sur la protection de l’air.
 2 Le prélèvement d’échantillons et l’analyse de l’air interstitiel sont soumis aux exigences suivantes:
@@ -994,9 +1046,11 @@ le site est probable d’après l’investigation historique. Si l’on analyse 
 la valeur de concentration la plus basse des différentes substances.
 
 3 Il est possible de renoncer au prélèvement d’air interstitiel si l’on dispose d’une
+
 autre preuve que les valeurs de concentration dans l’air interstitiel ne peuvent pas
 être dépassées, notamment si l’on connaît exactement la composition et la provenance des matériaux présents sur le site.
 4 L’office édicte des directives sur le prélèvement d’échantillons et l’analyse de l’air
+
 interstitiel.
 Substance
 
@@ -1004,55 +1058,39 @@ Valeur de concentration
 
 Substances inorganiques
 Mercure
-
-0,005 ml/m
-
 Dioxyde de carbone
 Acide sulfhydrique
 
-5000 ml/m
-3
-10 ml/m
+0,005 ml/m3
+5000 ml/m3
+10 ml/m3
 
 Substances organiques
 Essence (exempte de composants aromatiques)
 Essence minérale légère
-(teneur en composants aromatiques 0-10% vol.)
+(teneur en composants aromatiques 0–10 % vol.)
 Méthane
 
-500 ml/m
-3
-500 ml/m
-
-Hydrocarbures halogénés
-– Chlorobenzène
 15
 
 14
 
 RS 814.318.142.1
 
-3
-3
-
-3
-
-3
-
-10 000 ml/m
-
-3
-
-10 ml/m
+500 ml/m3
+500 ml/m3
+10 000 ml/m3
 
 Ordonnance sur les sites contaminés
 
 Substance
 
 814.680
-Valeur de concentration
-3
 
+Valeur de concentration
+
+Hydrocarbures halogénés
+– Chlorobenzène
 – 1,1-dichloréthane
 – 1,2-dichloréthane (EDC)
 – 1,1-dichloréthène
@@ -1067,31 +1105,20 @@ Valeur de concentration
 – Trichlorométhane
 – Chlorure de vinyle
 
-100 ml/m
-3
-5 ml/m
-3
-2 ml/m
-3
-200 ml/m
-3
-100 ml/m
-3
-75 ml/m
-3
-1 ml/m
-3
-50 ml/m
-3
-5 ml/m
-3
-200 ml/m
-3
-50 ml/m
-3
-10 ml/m
-3
-2 ml/m
+10 ml/m3
+100 ml/m3
+5 ml/m3
+2 ml/m3
+200 ml/m3
+100 ml/m3
+75 ml/m3
+1 ml/m3
+50 ml/m3
+5 ml/m3
+200 ml/m3
+50 ml/m3
+10 ml/m3
+2 ml/m3
 
 Hydrocarbures aromatiques monocycliques (BTEX)
 – Benzène
@@ -1099,25 +1126,17 @@ Hydrocarbures aromatiques monocycliques (BTEX)
 – Ethylbenzène
 – Xylènes
 
-1 ml/m
-3
-50 ml/m
-3
-100 ml/m
-3
-100 ml/m
+1 ml/m3
+50 ml/m3
+100 ml/m3
+100 ml/m3
 
 Hydocarbures aromatiques polycycliques (HAP)
 – Benzo(a)pyrène
 – Naphtalène
 
-3
-
-3
-
-0,0002 ml/m
-3
-10 ml/m
+0,0002 ml/m3
+10 ml/m3
 
 15
 
