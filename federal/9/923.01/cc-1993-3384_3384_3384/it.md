@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP)"
 short: "OLFP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 concernente la legge federale sulla pesca
 (OLFP)
-del 24 novembre 1993 (Stato 1° gennaio 2008)
+del 24 novembre 1993 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 1 e 2, 5 capoverso 1, 6 capoverso 3 e 21 capoverso 1
@@ -418,6 +418,7 @@ Rilevamenti sulle popolazioni di pesci e di gamberi
 ittici, il Cantone comunica all’Ufficio federale i dati seguenti:
 
 24
+
 25
 
 6
@@ -434,6 +435,19 @@ c.
 
 il numero di animali che si vuole marcare;
 
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
+art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
+3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006
+3951 n. III 4705 n. II 104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50]. Vedi ora l'O del
+18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti
+animali (RS 916.443.10)
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
+923.01
+
+Ordinanza
+
 d.
 
 i contrassegni in caso di marcatura individuale;
@@ -445,13 +459,6 @@ l’inizio e la durata del rilevamento;
 f.
 
 le modalità di valutazione dei risultati.
-RS 916.443.11
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-923.01
-
-Ordinanza
 
 2 L’Ufficio federale emana d’intesa con l’Ufficio federale di veterinaria direttive sui
 
@@ -710,9 +717,17 @@ scrizioni e misure da essi emanate, sempreché queste non impediscano loro di ad
 
 pesca, le autorità federali consultano l’Ufficio federale.
 5 Il Dipartimento vigila sull’esecuzione degli accordi sulla pesca.
+6 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
+
+minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
+quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
+del 21 maggio 200839 sulla geoinformazione.40
 
 37
 38
+
+39
+40
 
 10
 
@@ -721,13 +736,16 @@ e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani
 (RU 2000 703).
+RS 510.620
+Introdotto dal n. 15 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
 
 923.01
 
 Ordinanza
 
-Sezione 539: Disposizioni finali
-Art. 1840
+Sezione 541: Disposizioni finali
+Art. 1842
 
 Abrogazione e modificazione del diritto vigente
 
@@ -735,36 +753,36 @@ Abrogazione e modificazione del diritto vigente
 
 a.
 
-l’ordinanza dell’8 dicembre 197541 concernente la legge federale sulla
+l’ordinanza dell’8 dicembre 197543 concernente la legge federale sulla
 pesca;
 
 b.
 
-l’ordinanza del 27 settembre 197642 concernente l’immissione di pesci erbivori nelle acque svizzere;
+l’ordinanza del 27 settembre 197644 concernente l’immissione di pesci erbivori nelle acque svizzere;
 
 c.
 
-l’ordinanza dell’11 novembre 197643 del DFI concernente il perfezionamento dei pescatori professionisti;
+l’ordinanza dell’11 novembre 197645 del DFI concernente il perfezionamento dei pescatori professionisti;
 
 d.
 
-l’ordinanza del 7 novembre 197744 del DFI sulla pesca elettrica.
+l’ordinanza del 7 novembre 197746 del DFI sulla pesca elettrica.
 
 2 Le modificazioni del diritto federale vigente figurano nell’allegato 4.
 
-Art. 1945
+Art. 1947
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
 
-39
-40
 41
 42
 43
 44
 45
+46
+47
 
 Originaria sezione 4.
 Originario art. 13.
@@ -780,7 +798,7 @@ Originario art. 14.
 
 Pesca
 
-Allegato 146
+Allegato 148
 (art. 2a, 5, 5b, 6–8)
 
 Specie indigene di pesci e di gamberi
@@ -823,7 +841,7 @@ Cavedano
 Leucisco
 Strigione
 
-46
+48
 
 12
 
@@ -1153,7 +1171,7 @@ secondo la Convenzione di Berna.
 
 Ordinanza
 
-Allegato 247
+Allegato 249
 (art. 7 e 8)
 
 Pesci per i quali non è necessaria l’autorizzazione
@@ -1209,7 +1227,7 @@ Ido
 Cyprinus carpio
 (varietà d’allevamento)
 
-47
+49
 
 Carassius carassius
 Carassius auratus auratus
@@ -1230,7 +1248,7 @@ Nuovo testo giusta il n. II dell’O del 30 ago. 2006, in vigore dal 1° gen. 20
 
 Pesca
 
-Allegato 348
+Allegato 350
 (art. 7 e 8)
 
 Specie, razze e varietà di pesci e di gamberi la cui presenza
@@ -1262,7 +1280,7 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia senza Astacus astacus, Austropotamobius pallipes, Austropotamobius torrentium
 
-48
+50
 
 16
 
@@ -1272,12 +1290,12 @@ Nuovo testo giusta il n. II dell’O del 30 ago. 2006, in vigore dal 1° gen. 20
 Ordinanza
 
 923.01
-Allegato 449
+Allegato 451
 (art. 18)
 
 Modificazione di altre normative
 1. a 5. ...
-6. Ordinanza del 20 aprile 198850 concernente l’importazione,
+6. Ordinanza del 20 aprile 198852 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali
 Art. 1 cifra 1 lett. n
 ...
@@ -1286,11 +1304,14 @@ Art. 25 cpv. 1 lett. c e 3 lett. e
 Art. 50 cpv. 2 lett. c
 ...
 
-49
-50
+51
+52
 
 Aggiornato dal n. II dell’O del 10 set. 1997, in vigore dal 15 nov. 1997 (RU 1997 2278).
-RS 916.443.11. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5, 1995 2050 n. III 3716 art. 314 n. 2, 1997
+1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5 3294 n. II 16, 2002
+1411 4065 n. III 2, 2003 1598, 2004 3113, 2005 5493 n. II 4, 2006 3951 n. III 4705 n. II
+104, 2007 1469 all. 4 n. 60. RU 2007 1847 art. 50].
 
 17
 

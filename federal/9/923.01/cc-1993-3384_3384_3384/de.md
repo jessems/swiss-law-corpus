@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 1. Januar 2008)
+vom 24. November 1993 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und
@@ -421,6 +421,7 @@ Erhebungen über Fisch- und Krebsbestände
 kieren, teilen sie dem Bundesamt folgende Angaben mit:
 
 24
+
 25
 
 6
@@ -441,6 +442,19 @@ d.
 
 die Bezeichnungen bei individueller Markierung;
 
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
+Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
+1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007
+1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50]. Siehe heute: die V
+vom 18. April 2007 (SR 916.443.10).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+923.01
+
+Verordnung
+
 e.
 
 den Beginn und die Dauer der Erhebung;
@@ -448,14 +462,6 @@ den Beginn und die Dauer der Erhebung;
 f.
 
 die Organisation der Auswertung.
-
-SR 916.443.11
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-923.01
-
-Verordnung
 
 2 Das Bundesamt erlässt im Einvernehmen mit dem Bundesamt für Veterinärwesen
 
@@ -696,9 +702,14 @@ und Massnahmen, soweit dadurch die Erfüllung der Aufgaben des Bundes nicht veru
 
 sungen, welche die Fischerei betreffen, so hören sie das Bundesamt an.
 5 Das Departement beaufsichtigt den Vollzug der Fischereiabkommen.
+6 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
+
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200839 als Fachstelle des Bundes bezeichnet ist.40
 
 37
 38
+39
+40
 
 10
 
@@ -706,13 +717,16 @@ Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
 die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
 die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 15 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
 
 923.01
 
 Verordnung
 
-5. Abschnitt:39 Schlussbestimmungen
-Art. 1840
+5. Abschnitt:41 Schlussbestimmungen
+Art. 1842
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -720,37 +734,37 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 8. Dezember 197541 zum Bundesgesetz über die
+die Verordnung vom 8. Dezember 197543 zum Bundesgesetz über die
 Fischerei;
 
 b.
 
-die Verordnung vom 27. September 197642 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
+die Verordnung vom 27. September 197644 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
 
 c.
 
-die Verordnung des EDI vom 11. November 197643 über die Weiterbildung
+die Verordnung des EDI vom 11. November 197645 über die Weiterbildung
 von Berufsfischern;
 
 d.
 
-die Verordnung des EDI vom 7. November 197744 über die Elektrofischerei.
+die Verordnung des EDI vom 7. November 197746 über die Elektrofischerei.
 
 2 Änderungen des geltenden Bundesrechts finden sich in Anhang 4.
 
-Art. 1945
+Art. 1947
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-39
-40
 41
 42
 43
 44
 45
+46
+47
 
 Ursprünglich 4. Abschn.
 Ursprünglich Art. 13.
@@ -766,7 +780,7 @@ Ursprünglich Art. 14.
 
 Fischerei
 
-Anhang 146
+Anhang 148
 (Art. 2a, 5, 5b, 6–8)
 
 Einheimische Arten von Fischen und Krebsen
@@ -812,7 +826,7 @@ Moderlieschen
 Alet
 Hasel
 
-46
+48
 
 12
 
@@ -1161,7 +1175,7 @@ Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
 
 Verordnung
 
-Anhang 247
+Anhang 249
 (Art. 7 und 8)
 
 Fische, für welche die Bewilligungspflicht für das Einsetzen
@@ -1214,7 +1228,7 @@ Goldorfe
 Cyprinus carpio
 (Zuchtformen)
 
-47
+49
 
 Salvelinus fontinalis
 
@@ -1236,7 +1250,7 @@ Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 
 Fischerei
 
-Anhang 348
+Anhang 350
 (Art. 7 und 8)
 
 Arten, Rassen und Varietäten von Fischen und Krebsen, deren
@@ -1269,7 +1283,7 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia ohne Astacus astacus, Austropotamobius pallipes, Austropotamobius torrentium
 
-48
+50
 
 16
 
@@ -1279,12 +1293,12 @@ Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 Verordnung
 
 923.01
-Anhang 449
+Anhang 451
 (Art. 18)
 
 Änderung anderer Erlasse
 1.–5. ...
-6. Verordnung vom 20. April 198850 über die Ein-, Durch- und Ausfuhr
+6. Verordnung vom 20. April 198852 über die Ein-, Durch- und Ausfuhr
 von Tieren und Tierprodukten
 Art. 1 Ziff. 1 Bst. n
 ...
@@ -1293,8 +1307,8 @@ Art. 25 Abs. 1 Bst. c und 3 Bst. e
 Art. 50 Abs. 2 Bst. c
 ...
 
-49
-50
+51
+52
 
 Bereinigt gemäss Ziff. II der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 (AS 1997 2278).
