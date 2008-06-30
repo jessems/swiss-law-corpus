@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.121
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 1. Mai 2007)
+vom 8. März 2002 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
@@ -241,8 +241,7 @@ Erlöschen des Prioritätsanspruchs
 Der Prioritätsanspruch erlischt, wenn:
 a.
 
-die Prioritätserklärung nicht im Zeitpunkt der Hinterlegung des Designs
-abgegeben wird;
+die Prioritätserklärung nicht im Zeitpunkt der Hinterlegung des Designs abgegeben wird;
 
 b.
 
@@ -313,8 +312,8 @@ b.
 
 gegebenenfalls der Veröffentlichungsgebühr;
 
-c.−d. ...6.
-3 ...7
+c.−d. …6.
+3 …7
 4 Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist
 
 vor der Veröffentlichung die Veröffentlichungsgebühr zu bezahlen.8
@@ -369,10 +368,9 @@ Gewerblicher Rechtsschutz
 3 Bei Sammelhinterlegungen (Art. 20 Designgesetz) kann der Schutz nach Ablauf
 
 des Aufschubs der Veröffentlichung auf Antrag auch nur für einzelne Designs aufrechterhalten werden.
-4 Wird
+4 Wird die Veröffentlichungsgebühr nicht bis zum letzten Tag des Aufschubs be-
 
-die Veröffentlichungsgebühr nicht bis zum letzten Tag des Aufschubs
-bezahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die
+zahlt oder werden nicht spätestens zwei Monate vor Ablauf des Aufschubs die
 erforderlichen Abbildungen nachgereicht, so löscht das Institut die Eintragung.
 
 2. Abschnitt: Verlängerung der Schutzdauer
@@ -428,7 +426,7 @@ die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
 andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag ausgesondert. Die Aussonderung wird
 im Aktenheft vermerkt.12
 
-3 ...13
+3 …13
 
 Art. 23
 
@@ -461,7 +459,7 @@ schobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
 4 Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 ent-
 
 scheidet das Institut nach Anhörung der Rechtsinhaberin.
-5 ...14
+5 …14
 
 Art. 24
 
@@ -475,7 +473,7 @@ Original oder in Kopie während fünf Jahren nach der Löschung auf.
 sen wurden oder auf die das Institut nicht eingetreten ist, im Original oder in Kopie
 während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten
 auf.
-3 ...15
+3 …15
 4 Auf Antrag gibt das Institut die eingereichten Abbildungen und Exemplare der
 
 Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der
@@ -583,9 +581,9 @@ die vollständige oder teilweise Übertragung des Designrechts;
 d.
 
 die Erteilung einer Lizenz oder Unterlizenz, unter Angabe des Namens und
-Vornamens oder der Firma sowie der Adresse der Person, welcher die
-Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass
-es sich um eine ausschliessliche Lizenz handelt, und im Falle einer Teillizenz mit der Angabe der lizenzierten Rechte;
+Vornamens oder der Firma sowie der Adresse der Person, welcher die Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass es
+sich um eine ausschliessliche Lizenz handelt, und im Falle einer Teillizenz
+mit der Angabe der lizenzierten Rechte;
 
 e.
 
@@ -607,7 +605,7 @@ g.
 Änderungen, die eingetragene Angaben betreffen.
 
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
-5 ...17
+5 …17
 
 Art. 26
 
@@ -619,7 +617,7 @@ gen Eintragungen, deren Veröffentlichung aufgeschoben ist.
 2 Das Institut erteilt auf Antrag Auskünfte über den Inhalt des Registers und erstellt
 
 Auszüge aus dem Register.
-3 ...18
+3 …18
 
 3. Abschnitt: Änderungen der Designeintragung
 Art. 27
@@ -720,8 +718,8 @@ Berichtigungen
 Amtes wegen.
 
 Art. 32
-1 ...19
-2−3 ...20
+1 …19
+2−3 …20
 
 Art. 3321
 
@@ -743,7 +741,7 @@ Designverordnung
 
 4. Abschnitt: Löschung des Designs
 Art. 34
-1 ...22
+1 …22
 2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
 
 eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.23
@@ -806,29 +804,20 @@ Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
 Gewerblicher Rechtsschutz
 
 5. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 37
+Art. 3725
 
 Bereich
 
-Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf:
-a.
-
-die Ein-, Aus- oder Durchfuhr von widerrechtlich hergestellten Gegenständen;
-
-b.25 die Lagerung solcher Gegenstände in einem offenen Zolllager, einem Lager
-für Massengüter oder einem Zollfreilager.
-Art. 38
+Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das
+Verbringen von widerrechtlich hergestellten Gegenständen ins oder aus dem Zollgebiet.
+Art. 3826
 
 Antrag auf Hilfeleistung
 
-1 Die Rechtsinhaberin oder Lizenznehmerin (Antragstellerin) muss den Antrag auf
+1 Die Rechtsinhaberin oder die klageberechtigte Lizenznehmerin (Antragstellerin)
 
-Hilfeleistung bei der Oberzolldirektion stellen. In dringenden Fällen kann der Antrag
-unmittelbar bei der Zollstelle gestellt werden, bei der die widerrechtlich hergestellten Gegenstände ein-, aus- oder durchgeführt werden sollen.26
-2 Die Antragstellerin muss ihre Berechtigung mittels Registerauszug belegen und ihr
-
-Rechtsschutzinteresse darlegen.
-3 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
+muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
+2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
 Art. 39
@@ -838,47 +827,110 @@ Zurückbehaltung der Gegenstände
 1 Behält die Zollstelle Gegenstände zurück, so verwahrt sie sie gegen Gebühr selbst
 
 oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.27
-2 Die Antragstellerin ist berechtigt, die zurückbehaltenen Gegenstände zu besichti-
+2 Sie teilt der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder
 
-gen. Die zur Verfügung über die Gegenstände berechtigte Person kann an der
-Besichtigung teilnehmen.
+Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine
+genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der
+zurückbehaltenen Gegenstände mit.28
 3 Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 Designgesetz fest,
 
 dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden
 die Gegenstände unverzüglich freigegeben.
-Art. 40
+Art. 39a29
 
-Gebühren
+Proben oder Muster
 
-Die Gebühren für die Behandlung des Antrages auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-198428 über die Gebühren der Zollverwaltung.
+1 Die Antragstellerin kann die Übergabe oder Zusendung von Proben oder Mustern
 
+zur Prüfung oder die Besichtigung der Gegenstände beantragen. Anstelle von Proben
+oder Mustern kann die Zollverwaltung der Antragstellerin auch Fotografien der
+zurückbehaltenen Gegenstände übergeben, wenn diese eine Prüfung durch die
+Antragstellerin ermöglichen.
+2 Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll-
+
+direktion oder während des Zurückbehaltens der Gegenstände direkt bei der Zollstelle gestellt werden, welche die Gegenstände zurückbehält.
 25
 26
 27
 28
+29
 
 12
 
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
 Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 4 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
-(SR 631.035).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+
+Designverordnung
+
+Art. 39b30
 
 232.121
 
-Designverordnung
+Wahrung von Fabrikations- und Geschäftsgeheimnissen
+
+1 Die Zollverwaltung weist die Anmelderin, Besitzerin oder Eigentümerin bezie-
+
+hungsweise den Anmelder, Besitzer oder Eigentümer der Gegenstände auf die
+Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von
+Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags
+eine angemessene Frist.
+2 Gestattet die Zollverwaltung der Antragstellerin die Besichtigung der zurückbehal-
+
+tenen Gegenstände, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+Art. 39c31
+
+Aufbewahrung von Beweismitteln bei Vernichtung der Gegenstände
+
+1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
+
+Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin
+beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 48 Absatz 1 des Designgesetzes auf. Nach Ablauf dieser Frist fordert sie die Anmelderin,
+Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin,
+Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise er sich innerhalb von
+30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
+2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
+
+fien der vernichteten Gegenstände erstellen, soweit damit der Zweck der Sicherung
+von Beweismitteln gewährleistet ist.
+Art. 4032
+
+Gebühren
+
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200733 über die Gebühren der Zollverwaltung.
+
+30
+31
+32
+33
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2549).
+SR 631.035
+
+13
+
+232.121
+
+Gewerblicher Rechtsschutz
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 190029 über die gewerblichen Muster und Modelle
+Die Verordnung vom 27. Juli 190034 über die gewerblichen Muster und Modelle
 wird aufgehoben.
 Art. 42
 
@@ -891,82 +943,68 @@ Art. 43
 
 Fristen, die vom Institut angesetzt wurden und die am Tag des Inkrafttretens dieser
 Verordnung laufen, bleiben unverändert.
-Art. 43a30
-
-Übergangsbestimmung zur Änderung vom 18. Oktober 2006
-
-Bei einem Gesuch um Akteneinsicht sondert das Institut Beweisurkunden, die
-Fabrikations- und Geschäftsgeheimnisse offenbaren oder andere Angaben enthalten,
-an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, bis zum
-30. Juni 2007 weiterhin von Amtes wegen aus.
+Art. 43a35
 Art. 44
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-29
-30
+34
+35
+
+14
 
 [BS 2 881; AS 1956 806, 1962 460, 1968 603, 1972 2447, 1977 1994, 1978 20,
 1995 1789 5161]
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4481).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch
+Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
 
-13
+Designverordnung
 
 232.121
-
-Gewerblicher Rechtsschutz
-
 Anhang
 (Art. 42)
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 26. April 199331 über den Schutz von Topographien
+1. Verordnung vom 26. April 199336 über den Schutz von Topographien
 von Halbleitererzeugnissen (Topographienverordnung, ToV)
 Art. 7 Bst. g
-...
+…
 Art. 11
-...
+…
 
-2. Verordnung vom 19. Oktober 197732 über die Erfindungspatente
+2. Verordnung vom 19. Oktober 197737 über die Erfindungspatente
 (Patentverordnung, PatV)
 Art. 6
-...
+…
 Art. 108 Abs. 1
-...
+…
 Art. 109 Abs. 1 zweiter Satz
-...
+…
 Art. 121 Abs. 2 zweiter Satz
-...
+…
 
-31
-32
-
-14
+36
+37
 
 SR 231.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Designverordnung
-
-232.121
-
-3. Sortenschutzverordnung vom 11. Mai 197733
-Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
-...
-
-33
-
-SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 15
 
 232.121
 
+Gewerblicher Rechtsschutz
+
+3. Sortenschutzverordnung vom 11. Mai 197738
+Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
+…
+
+38
+
 16
 
-Gewerblicher Rechtsschutz
+SR 232.161. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
