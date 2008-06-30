@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/119799/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/119802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ A. Stellenplan
 § 3.
 enthält:
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 1
 
@@ -136,7 +136,7 @@ die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wied
 a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 3
 
@@ -218,19 +218,18 @@ verkürzt werden.
 2 Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
 3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn
 die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
-§ 17.20 1 Die Abfindung wird festgesetzt durch:
-Abfindung,
-Entschädigung
-a. den Regierungsrat für das von ihm angestellte Personal,
-bei nicht
-b. die obersten kantonalen Gerichte für das Personal der Gerichte, gerechtfertigter
-c. die vorgesetzte Direktion im Einvernehmen mit dem Personalamt Kündigung
-für das übrige Personal.
-2 Die Abfindung wird als Einmalzahlung mit der Beendigung des
-Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
-eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
+§ 16 a.26 1 Für Restrukturierungen und Stellenabbau gemäss § 16 Restrukturierung,
+Abs. 1 lit. b gelten die §§ 16 b–17.
+Stellenabbau,
+2 Bei unverschuldeten Entlassungen in Einzelfällen gelten die
+unverschuldete
+Entlassung
+§§ 16 b und 16 e–17.
+3 Bezieht eine Institution Staatsbeiträge, gelten die Kosten für einen a. Geltungsbereich
+Sozialplan, der in Übereinstimmung mit den vorliegenden Regelungen
+ergeht, als ordentliche Personalkosten.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 5
 
@@ -238,11 +237,146 @@ eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
 Vollzugsverordnung zum Personalgesetz
 
+b. Vermeiden
+von
+Entlassungen
+
+§ 16 b.26 1 Beschliesst der Kanton eine Restrukturierung oder
+einen Stellenabbau, prüft er alle Massnahmen zur Vermeidung von
+Kündigungen, insbesondere die Vermittlung von Arbeitsstellen, Versetzungen, Pensenreduktionen oder besondere Arbeitszeitmodelle.
+2 Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer staatlicher
+Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie
+externe Bewerberinnen oder Bewerber. Die Direktionen und die
+Gerichte informieren über freie Stellen.
+
+c. Information
+
+§ 16 c.26 1 Beschliesst der Kanton eine Restrukturierung oder einen
+Stellenabbau, informiert er die betroffenen Angestellten frühzeitig
+darüber und über die geplanten Massnahmen zu ihren Gunsten.
+2 Beabsichtigt er Entlassungen, informiert er in der Regel gleichzeitig die betroffenen Angestellten und weist sie auf das Beratungsangebot nach § 16 e Abs. 1 hin. Machen die Angestellten davon
+Gebrauch, beachtet der Kanton in der Regel eine Frist von neun
+Monaten zwischen der Mitteilung der Entlassung und dem Ende der
+Anstellung, sofern dies die dienstlichen Verhältnisse gestatten.
+3 Ist ein Sozialplan erforderlich, informiert er in der Regel gleichzeitig die Sozialpartner.
+
+d. Sozialplan
+
+§ 16 d.26 1 Führt eine Restrukturierung oder ein Stellenabbau bei
+mindestens fünf Angestellten zur Kündigung oder zu einer Weiterbeschäftigung unter schlechteren Bedingungen, erarbeitet die Direktion
+oder das oberste kantonale Gericht einen Sozialplan. Die Personalverbände werden beigezogen. Das Personalamt leistet Unterstützung.
+2 Beabsichtigt der Kanton eine Massenentlassung im Sinne von
+Art. 335 d OR8, darf er Kündigungen erst aussprechen, nachdem die
+Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f
+Abs. 2 OR8 zu unterbreiten. Für die Stellungnahme der Sozialpartner
+gilt in der Regel eine Frist von 20 Tagen.
+
+e. Begleitangebote
+
+§ 16 e.26 1 Der Kanton stellt ein Beratungsangebot zur Verfügung,
+um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
+2 Für weitergehende Unterstützungsmassnahmen wie Aus- oder
+Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder
+psychologische Beratungen kann der Kanton Beiträge bis zu höchstens
+vier Monatslöhnen leisten.
+3 Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000
+liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
+
+6
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
+§ 16 f.26 Geraten Mitarbeitende durch eine Entlassung in eine f. Härtefälle
+Notlage, die durch die Leistungen gemäss den übrigen Bestimmungen
+dieser Verordnung nicht genügend aufgefangen wird, kann die Direktion im Einvernehmen mit dem Personalamt besondere Regelungen
+treffen.
+§ 16 g.26 1 Die Abfindung nach § 26 des Personalgesetzes2 und § 7 g. Höhe der
+der Personalverordnung3 wird in Monatslöhnen berechnet. Als Monats- Abfindung
+lohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
+2 Die Abfindung wird innerhalb des folgenden Rahmens anhand
+der persönlichen Verhältnisse festgesetzt:
+Dienstalter:
+Alter:
+
+5–8
+
+9–13
+
+14–18
+
+19–23
+
+24–28
+
+ab 29
+
+35–39
+40–44
+45–49
+50–59
+ab 60
+
+1–4
+4–8
+5–8
+6–10
+7–11
+
+2–5
+5–8
+5–9
+7–11
+8–12
+
+2–6
+5–9
+6–10
+8–12
+8–13
+
+5–9
+6–11
+8–13
+9–13
+
+6–10
+7–11
+9–14
+10–14
+
+9–15
+10–15
+
+3 Berücksichtigt werden im Rahmen der persönlichen Verhältnisse
+insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
+Stellenverlusts.
+
+§ 17.20 1 Die Abfindung wird festgesetzt durch:
+h. Verfahren;
+Kürzung27
+a. den Regierungsrat für das von ihm angestellte Personal,
+b. die obersten kantonalen Gerichte für das Personal der Gerichte,
+c. die vorgesetzte Direktion im Einvernehmen mit dem Personalamt
+für das übrige Personal.
+2 Die Abfindung wird als Einmalzahlung mit der Beendigung des
+Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
+eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 3 Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
 vom bisherigen und neuen Beschäftigungsgrad um das während der
 Abfindungsdauer erzielte Erwerbseinkommen gekürzt.
 4 In den übrigen Fällen wird die Abfindung um die Hälfte des
 während der Abfindungsdauer erzielten Erwerbseinkommens gekürzt.
+
+1. 7. 08 - 61
+
+7
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 5 Unterlässt die oder der Angestellte die Information der verfügenden Stelle, so erkundigt sich diese nach Ablauf der Abfindungsdauer
 nach dem erzielten Einkommen und verfügt die Rückforderung.
 
@@ -270,18 +404,21 @@ Stellungnahme ein. Ergeben sich auf Grund der Anhörung oder anderer Umstände e
 trifft die zur Kündigung zuständige Instanz von Amtes wegen die
 erforderlichen Abklärungen.
 
-6
+Invalidität
 
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-§ 19.25 1 Die Direktion, das zuständige oberste kantonale Gericht Invalidität
+§ 19.25 1 Die Direktion, das zuständige oberste kantonale Gericht
 oder die von ihnen ermächtigten Amtsstellen können eine vertrauensärztliche Untersuchung veranlassen.
 2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
 Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad
 der Invalidität ganz oder teilweise aufzulösen. Dabei wird geprüft, ob
 eine Neuanstellung im Rahmen des Sozialstellenplans möglich ist.
+
+8
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
 Invaliderklärung folgenden Monats. Falls der Invaliderklärung eine
 Dienstaussetzung von mehr als drei Monaten vorausgegangen ist,
@@ -305,23 +442,22 @@ Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 4. 08 - 60
+E. Datenschutz
+§ 21. 1 Personalakten im Sinne dieser Verordnung sind alle Doku- Begriffe und
+mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsätze
+a. Personalakten
+2 Zu den Personalakten gehören insbesondere
+a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
+b. Bewerbungsunterlagen,
 
-7
+1. 7. 08 - 61
+
+9
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-E. Datenschutz
-Begriffe und
-Grundsätze
-a. Personalakten
-
-§ 21. 1 Personalakten im Sinne dieser Verordnung sind alle Dokumente, die sich mit Angestellten und deren Arbeitsverhältnis befassen.
-2 Zu den Personalakten gehören insbesondere
-a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-b. Bewerbungsunterlagen,
 c. Akten, die im Rahmen des Anstellungsverfahrens angelegt werden, wie zusätzlich eingeholte Informationen, grafologische Gutachten, andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen über Einstellungsgespräche, Auszüge aus dem Strafregister
 und Leumundsberichte,
 d. Verfügungen sowie die dazu gehörenden Akten,
@@ -333,7 +469,6 @@ h. Akten über Aus- und Weiterbildung sowie Karriereplanung,
 i. ärztliche Zeugnisse und Gutachten,
 j. Korrespondenz zwischen Angestellten und Arbeitgeber,
 k. Akten über besondere Ereignisse und Verfahren.
-
 b. Personaldossier
 
 § 22. 1 Für alle Angestellten wird ein Personaldossier geführt. Es
@@ -349,18 +484,22 @@ ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe
 oder Gedächtnisstütze, bestimmt sind und andern Stellen nicht bekannt gegeben werden dürfen. Sie sind zu vernichten, wenn
 a. sie in ihrer ursprünglichen oder einer andern Form zum Hauptoder Nebendossier gegeben werden,
 b. sie ihren Zweck erfüllt oder ihre Aktualität verloren haben,
-8
+c. der oder die Angestellte die Stelle wechselt,
+d. seit der Erstellung zwei Jahre vergangen sind.
+5 Grundsätzlich darf niemand sein eigenes Personaldossier führen.
+
+c. Elektronisch
+geführte Datensammlungen
+
+§ 23. Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung
+von Personendaten gelten auch für elektronisch geführte Datensammlungen.
+
+10
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-c. der oder die Angestellte die Stelle wechselt,
-d. seit der Erstellung zwei Jahre vergangen sind.
-5 Grundsätzlich darf niemand sein eigenes Personaldossier führen.
-§ 23. Die Bestimmungen über die Personalakten und Personal- c. Elektronisch
-dossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung geführte Datenvon Personendaten gelten auch für elektronisch geführte Datensamm- sammlungen
-lungen.
 § 24. 1 Die Direktion, das zuständige oberste kantonale Gericht Organisasowie das Notariatsinspektorat bezeichnen für ihren Bereich die zur torische und
 Führung der Personaldossiers zuständigen Stellen und regeln den Zu- technische
 Massnahmen
@@ -386,16 +525,17 @@ sind die zur Beurteilung notwendigen Personalakten, bei Beförderun- von Persone
 zuständige Dienststelle periodisch zu überprüfen. Personalakten, die der Daten
 weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive
 gemäss Archivgesetz6 und Archivverordnung7.
-1. 4. 08 - 60
+2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
+Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-9
+1. 7. 08 - 61
+
+11
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr auf Grund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der
-Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 3 Die noch notwendigen Unterlagen werden anschliessend während einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres
 verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis
 über diese Unterlagen an.
@@ -425,21 +565,22 @@ i. Ausbildung und berufliche Laufbahn,
 j. Personalentwicklung und -förderung, insbesondere Aus- und Weiterbildung,
 k. Absenzen und Urlaube,
 l. Bezüge der Angestellten, wie Dienstkleider oder Schlüssel,
+m. Bewilligungen, insbesondere für Nebenbeschäftigungen und öffentliche Ämter,
+n. Mitarbeiterbeurteilung,
+o. weitere im Rahmen des Personalcontrollings notwendige Angaben.
 
-10
+12
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-m. Bewilligungen, insbesondere für Nebenbeschäftigungen und öffentliche Ämter,
-n. Mitarbeiterbeurteilung,
-o. weitere im Rahmen des Personalcontrollings notwendige Angaben.
 3 Zusätzlich werden die Daten zum Arbeitsverhältnis und zur
 Stelle bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1
 notwendig ist, insbesondere die Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
 4 Die Direktionen und die obersten kantonalen Gerichte sowie die
 Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Sie regeln die Zugriffsrechte im Einzelnen.
+
 § 30.20 1 Zur Unterstützung ihres Personalwesens können die Dezentrale
 obersten kantonalen Gerichte sowie im Einvernehmen mit dem Per- Personalsonalamt die Direktionen folgende Daten in dezentralen Informa- informationssysteme
 tionssystemen bearbeiten:
@@ -460,40 +601,31 @@ nur zur Gebührenverrechnung erhoben werden.
 und Kontrolle der Angestellten ist durch organisatorische und technische Massnahmen zu unterbinden.
 4 Bei begründetem Verdacht auf missbräuchliche private Benützungen können Kontrollen durchgeführt werden.
 
-1. 4. 08 - 60
+III. Lohn
+A. Allgemeine Bestimmungen
+§ 32. 1 Die Funktionen werden in folgende Bereiche gegliedert:
+1: Administrative Funktionen,
+2: Technische und handwerkliche Funktionen,
+3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
+1. 7. 08 - 61
 
-11
+13
+
+Funktionsbereiche,
+Richtpositionsumschreibungen
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-III. Lohn
-A. Allgemeine Bestimmungen
-Funktionsbereiche,
-Richtpositionsumschreibungen
-
-1:
-2:
-3:
-4:
-5:
-6:
-
-§ 32. 1 Die Funktionen werden in folgende Bereiche gegliedert:
-Administrative Funktionen,
-Technische und handwerkliche Funktionen,
-Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-Medizinische, erzieherische und soziale Funktionen sowie Funktionen der Forschung,
-Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
+4: Medizinische, erzieherische und soziale Funktionen sowie Funktionen der Forschung,
+5: Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
 des Hausdienstes,
-Funktionen der Rechtspflege.
+6: Funktionen der Rechtspflege.
 2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
-
 zu.
 3 Der Regierungsrat umschreibt die Richtpositionen für die Funktionsbereiche 1 bis 5, die obersten kantonalen Gerichte umschreiben
 übereinstimmend diejenigen für den Funktionsbereich 6.
-
 Klassenrahmen
 
 § 33. 1 Die zur Festsetzung des Stellenplans zuständige Instanz
@@ -516,18 +648,20 @@ Lohnklasse
 
 § 35. Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse der Angestellten massgebend, soweit nichts anderes bestimmt ist.
 
-12
+Anfangslohn
+
+§ 36. 1 Anfangseinreihungen in den Leistungsstufen der Einreihungsklasse oder in einer Leistungsklasse müssen besonders begründet und in einer Leistungsklasse überdies von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt
+werden.
+2 Der Regierungsrat und die obersten kantonalen Gerichte können
+nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des
+Anfangslohnes erlassen.
+
+14
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-§ 36. 1 Anfangseinreihungen in den Leistungsstufen der Einrei- Anfangslohn
-hungsklasse oder in einer Leistungsklasse müssen besonders begründet und in einer Leistungsklasse überdies von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt
-werden.
-2 Der Regierungsrat und die obersten kantonalen Gerichte können
-nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des
-Anfangslohnes erlassen.
 § 37. 1 Ordentliche Beförderungstermine sind der 1. Januar und Termine für
 Beförderungen,
 der 1. Juli.
@@ -559,22 +693,20 @@ Richtlinien der Finanzdirektion festgesetzt.
 3 Mit der Auflösung des Arbeitsverhältnisses haben die Angestellten die Dienstwohnung zu verlassen; die vorgesetzte Direktion ist bei
 der Suche nach einer angemessenen Ersatzwohnung behilflich. Vorbehalten bleiben angemessene Übergangslösungen bei Invalidität, Tod
 oder andern besondern Umständen.
-1. 4. 08 - 60
+§ 40. 1 Der Monatslohn wird in der Regel am 25. Tag des Kalender- Lohnauszahlung
+monats ausbezahlt.
+a. Zeitpunkt,
+2 Vorschüsse dürfen nur für den laufenden Monat und im Falle einer Vorschüsse
+Notlage der oder des Angestellten ausbezahlt werden. Der Vorschuss
+muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 
-13
+1. 7. 08 - 61
+
+15
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
-
-Lohnauszahlung
-a. Zeitpunkt,
-Vorschüsse
-
-§ 40. 1 Der Monatslohn wird in der Regel am 25. Tag des Kalendermonats ausbezahlt.
-2 Vorschüsse dürfen nur für den laufenden Monat und im Falle einer
-Notlage der oder des Angestellten ausbezahlt werden. Der Vorschuss
-muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 
 b. Zeitpunkt
 des Ein- und
@@ -614,24 +746,28 @@ Sie ist nicht VKS-versichert, jedoch AHV- und steuerpflichtig.
 2 Voraussetzung der Zulage sind besondere, die Erwartungen übersteigende qualitative oder quantitative Leistungen, wie die umfassende und effiziente Erfüllung des Leistungsauftrages oder von Zielvereinbarungen, die Bewältigung anspruchsvoller und erfolgreicher
 Projektarbeiten oder ein besonderes Engagement, das zu Leistungssteigerungen führt oder sich positiv auf das Arbeitsklima auswirkt.
 Eine Mitarbeiterbeurteilung ist nicht erforderlich.
-
-14
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 3 An Stelle einer Zulage gemäss § 26 Abs. 3 oder 4 der Personalverordnung kann bezahlter Urlaub gewährt oder bis zu einem Wert
 von Fr. 500 ein Naturalgeschenk ausgerichtet werden. Urlaub ist zu
 gewähren, sofern die oder der Angestellte dies wünscht und der
 Betrieb es zulässt.20
 
-§ 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn Dienstalterszuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, geschenk
+Dienstaltersgeschenk
 a. Bemessung
+
+§ 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn
+zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter,
 jedoch ohne Kinderzulage, berechnet.
+
+16
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 2 Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25
 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des
 Jahresgrundlohnes.17
+
 § 46. 1 Bei unterschiedlichem Beschäftigungsgrad richtet sich die b. UnterHöhe des Dienstaltersgeschenkes nach dem durchschnittlichen Be- schiedlicher
 Beschäftigungsschäftigungsgrad der letzten zehn bzw. fünf Jahre.
 grad, Sonder2 In besondern Fällen wird das Dienstaltersgeschenk von der fälle
@@ -657,23 +793,21 @@ Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann
 einen Aufschub bis zu einem weiteren Jahr gewähren.
 3 Die Dienstzeit während des Urlaubs wird angerechnet, und der
 Versicherungsschutz bleibt aufrechterhalten.
-
-1. 4. 08 - 60
-
-15
-
-177.111
-e. Auszahlung
-
-Vollzugsverordnung zum Personalgesetz
-
-§ 49. 1 Die Auszahlung oder Teilauszahlung des Dienstaltersgeschenkes erfolgt im Monat der Fälligkeit.
+§ 49. 1 Die Auszahlung oder Teilauszahlung des Dienstalters- e. Auszahlung
+geschenkes erfolgt im Monat der Fälligkeit.
 2 Die oder der Angestellte muss in der Regel bis spätestens drei
 Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
-§ 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet.
+§ 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-Auszahlung
+1. 7. 08 - 61
+
+17
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+
 Besondere
 Anwendungsfälle
 
@@ -710,19 +844,19 @@ Spesen
 2 Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss
 den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet.
 Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
-
-16
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 3 Besondere Arbeiten im Auftrag der Kommission werden mit Fr. 70
 pro Stunde entschädigt. Die Kommission kann im Einvernehmen mit
 der Direktion oder den obersten kantonalen Gerichten pauschale
 Stundenzahlen pro Aufgabe festlegen sowie für die Bearbeitung besonders anspruchsvoller Aufgaben den Stundenansatz auf höchstens
 das Doppelte erhöhen.
 4 Die Direktion und das Verwaltungsgericht können für die Übernahme besonderer Funktionen wie Präsidium oder Aktuariat pauschale Jahresentschädigungen bis höchstens Fr. 12 000 vorsehen.
+
+18
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 5 Den Kommissionen steht der Ersatz der Fahrauslagen vom
 Wohnort zum Sitzungsort zu.
 6 Beträgt die voraussichtliche oder tatsächliche Entschädigung der
@@ -756,22 +890,21 @@ die Finanzdirektion und beim Personal der Rechtspflege die obersten
 kantonalen Gerichte.
 15
 
-1. 4. 08 - 60
+B. Kinderzulagen
+§ 58. 1 Bei Eintritt oder Austritt im Laufe eines Kalendermonats Anspruch,
+Teilzeitwird die Zulage anteilmässig ausgerichtet.
+beschäftigung
+2 Bei Lohnkürzung wegen Krankheit, Unfall oder Militärdienst
+wird die Zulage ungekürzt ausgerichtet.
 
-17
+1. 7. 08 - 61
+
+19
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-B. Kinderzulagen
-Anspruch,
-Teilzeitbeschäftigung
-
-§ 58. 1 Bei Eintritt oder Austritt im Laufe eines Kalendermonats
-wird die Zulage anteilmässig ausgerichtet.
-2 Bei Lohnkürzung wegen Krankheit, Unfall oder Militärdienst
-wird die Zulage ungekürzt ausgerichtet.
 3 Angestellte mit einem Beschäftigungsgrad von weniger als 44%
 erhalten die Zulage im Verhältnis der tatsächlichen zu der für eine
 volle Zulage massgebenden Beschäftigung.
@@ -813,21 +946,23 @@ Betrag rückwirkend auf fünf Jahre nachfordern, gerechnet ab dem
 Zeitpunkt, da die Forderung bei der Finanzdirektion schriftlich geltend gemacht wird.
 2 Eine zu Unrecht bezogene Zulage ist zurückzuerstatten. In Härtefällen können die Finanzdirektion für Personal der Verwaltung und die
 obersten kantonalen Gerichte für Personal der Rechtspflege die Rückerstattung ganz oder teilweise erlassen.
+3 Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die
+Zahlstelle davon Kenntnis erhalten hat, spätestens jedoch fünf Jahre
+seit der unrechtmässigen Zahlung.
 
-18
+Festsetzung der
+Zulage, Abzüge,
+Zweifelsfälle
+
+§ 63. 1 Die Zulage wird durch die Zahlstelle festgesetzt, welche
+den Lohn berechnet.
+
+20
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-3 Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die
-Zahlstelle davon Kenntnis erhalten hat, spätestens jedoch fünf Jahre
-seit der unrechtmässigen Zahlung.
-
-§ 63. 1 Die Zulage wird durch die Zahlstelle festgesetzt, welche Festsetzung der
-Zulage, Abzüge,
-den Lohn berechnet.
-Zweifelsfälle
 2 Für die Alters-, Hinterlassenen- und Invalidenversicherung, für
 die Arbeitslosenversicherung sowie für die Versicherungskasse für das
 Staatspersonal bildet die Zulage nicht Bestandteil des anrechenbaren
@@ -856,23 +991,20 @@ Klasse verrechnet werden.
 2 Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt,
 erhält die Kosten eines Halbtaxabonnements vergütet. In diesen Fällen werden Billette zur halben Taxe entschädigt, in den übrigen Fällen
 zur vollen Taxe.
+3 Die Direktion oder das oberste kantonale Gericht können bei
+dienstlichem Interesse Beiträge an weitere Abonnements bewilligen
+oder solche zur Verfügung stellen.
+§ 67. 1 Bei Benützung von Flugzeugen werden grundsätzlich die b. Flugzeuge
+Kosten der Economy-Klasse entschädigt. Die Vergütung der BusinessKlasse ist in Ausnahmefällen zulässig.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-19
+21
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-3 Die Direktion oder das oberste kantonale Gericht können bei
-dienstlichem Interesse Beiträge an weitere Abonnements bewilligen
-oder solche zur Verfügung stellen.
-
-b. Flugzeuge
-
-§ 67. 1 Bei Benützung von Flugzeugen werden grundsätzlich die
-Kosten der Economy-Klasse entschädigt. Die Vergütung der BusinessKlasse ist in Ausnahmefällen zulässig.
 2 Es sind die günstigsten Flugverbindungen zu wählen, wobei
 Rabattvereinbarungen mit Fluggesellschaften zu berücksichtigen sind.
 3 Die Finanzdirektion informiert über Rabattvereinbarungen und
@@ -906,17 +1038,17 @@ Verpflegungskosten
 § 69. 1 Ein genereller Anspruch auf Entschädigung der auswärtigen Verpflegung besteht nicht.
 2 Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
 übersteigen, höchstens aber Fr. 30, vergütet.
-20
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 nach übereinstimmenden Grundsätzen die Ausrichtung von Beiträgen
 an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
+
+22
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
 
 § 70. 1 Für Übernachtungen werden in der Regel die Ansätze für ÜbernachtungsHotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenhei- kosten
 ten können ausnahmsweise die Kosten einer höheren Preiskategorie
@@ -946,25 +1078,23 @@ f. weitere Auslagen, wie Vergütungen für das Übernachten.
 § 74. 1 Die Direktionen orientieren das Personalamt über Rege- Besondere
 lungen, die sie zum Vollzug der Vorschriften über den Ersatz von Bar- Regelungen
 auslagen erlassen.
+2 Sonderfälle, die durch die vorstehenden Bestimmungen nicht erfasst werden, werden von der Direktion im Einvernehmen mit dem
+Personalamt sowie von den obersten kantonalen Gerichten geregelt.
+§ 75. 1 Die private Benützung von Telekommunikationsmitteln Private
+Benützung
+ist zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
 
-1. 4. 08 - 60
+von Telefon, Fax
+und Computer
 
-21
+1. 7. 08 - 61
+
+23
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
 
-2 Sonderfälle, die durch die vorstehenden Bestimmungen nicht erfasst werden, werden von der Direktion im Einvernehmen mit dem
-Personalamt sowie von den obersten kantonalen Gerichten geregelt.
-
-Private
-Benützung
-von Telefon, Fax
-und Computer
-
-§ 75. 1 Die private Benützung von Telekommunikationsmitteln
-ist zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
 2 Die Direktionen und die obersten kantonalen Gerichte regeln
 den regelmässigen Einzug dieser Taxen und deren Ablieferung an die
 Staatskasse.
@@ -1006,18 +1136,19 @@ Bis und mit dem Kalenderjahr, in dem sie das
 Vom Beginn des Kalenderjahres an, in dem sie das
 21. Altersjahr vollenden
 4 Wochen
-22
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 Vom Beginn des Kalenderjahres an, in dem sie das
 50. Altersjahr vollenden
 5 Wochen
 Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
+
+24
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 2 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis
 zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel
 bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung
@@ -1032,6 +1163,7 @@ wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen weg
 nächsten vollen Tag, ein Bruchteil eines ganzen Tages auf den nächsten
 halben Tag abgerundet. Sind die Ferien im laufenden Jahr bereits
 bezogen, erfolgt der Abzug vom Ferienanspruch des folgenden Jahres.
+
 § 80. 1 Der Ferienanspruch von Angestellten im Stundenlohn Stundenlohn
 wird unter Vorbehalt von Abs. 2 tageweise wie folgt berechnet:
 a. bei vier Wochen Ferien im Jahr: ein Ferientag auf 109 Arbeitsstunden,
@@ -1045,18 +1177,17 @@ zum Stundenlohn berücksichtigt werden.
 ohne Anstellung von Aushilfen gegenseitig vertreten können. Grund- der Ferien
 sätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im
 laufenden Kalenderjahr zu beziehen.
+2 Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in
+der Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen werden. Übertragungen sowie der ausnahmsweise Vorbezug
+von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-23
+25
 
 177.111
 
 Vollzugsverordnung zum Personalgesetz
-
-2 Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in
-der Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen werden. Übertragungen sowie der ausnahmsweise Vorbezug
-von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
 
 Ruhetage,
 Krankheit,
@@ -1102,41 +1233,52 @@ eingetragenen Partners, solche im Zusammenhang mit der Ehegattin
 bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.22
 2 Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt,
 die zueinander in einem Verhältnis nach Abs. 1 stehen.
+3 Für familiäre Ereignisse wird wie folgt Urlaub gewährt:
+a.
 
-24
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-3
-
-Für familiäre Ereignisse wird wie folgt Urlaub gewährt:22
+26
 
 Ereignis
 
 Urlaub
 
-a. Eigene Hochzeit oder Eintragung
+Eigene Hochzeit oder Eintragung
 der eigenen Partnerschaft
 
 3 Arbeitstage
 
-b. Hochzeit oder Eintragung der
+177.111
+
+Vollzugsverordnung zum Personalgesetz
+Ereignis
+
+b.
+
+Urlaub
+
+Hochzeit oder Eintragung der
+1 Arbeitstag
 Partnerschaft eines eigenen Kindes,
 von Geschwistern, Vater oder Mutter
 
-1 Arbeitstag
+c.28 Geburt eines eigenen Kindes
 
-c. Geburt eines eigenen Kindes
+5 Arbeitstage für den Vater
+im 1. Lebensjahr des
+Kindes
 
-3 Arbeitstage für den Vater
+d.28 Aufnahme eines Kindes in ein
+unentgeltliches dauerhaftes
+Pflegeverhältnis
 
-d. Aufnahme eines Kindes
-in ein Pflegeverhältnis
+5 Arbeitstage für den Vater
+und die Mutter in den
+ersten zwei Monaten seit
+Aufnahme des Kindes
 
-2 Arbeitstage für den Vater
+e.
 
-e. Krankheit oder Unfall in der Familie
+Krankheit oder Unfall in der Familie
 – wenn andere Hilfe fehlt
 
 – bei Familien mit eigenen
@@ -1144,7 +1286,6 @@ Kleinkindern oder Kindern
 im schulpflichtigen Alter
 – wenn ein Familienmitglied
 im Sterben liegt
-f.
 
 die notwendige Zeit,
 höchstens 2 Arbeitstage
@@ -1154,6 +1295,8 @@ höchstens 5 Arbeitstage
 pro Ereignis
 2 Arbeitstage
 
+f.
+
 Tod der Ehegattin oder des
 Ehegatten, der eingetragenen
 Partnerin oder des eingetragenen
@@ -1162,12 +1305,16 @@ Eltern
 
 3 Arbeitstage
 
-g. Tod der Schwiegereltern,
+g.
+
+Tod der Schwiegereltern,
 von Schwiegertöchtern, Schwiegersöhnen und Geschwistern
 
 2 Arbeitstage
 
-h. Tod von Grosseltern, Ehegatten
+h.
+
+Tod von Grosseltern, Ehegatten
 oder eingetragenen Partnerinnen
 und Partnern von Geschwistern,
 Geschwistern der Ehegattin, des
@@ -1183,17 +1330,17 @@ mit dem Todesfall
 
 i.
 
+Tod anderer Verwandter
+oder von Dritten
+
 die notwendige Zeit
 zur Teilnahme an der
 Beerdigung, höchstens
 1 Arbeitstag
 
-Tod anderer Verwandter
-oder von Dritten
+1. 7. 08 - 61
 
-1. 4. 08 - 60
-
-25
+27
 
 177.111
 b. Persönliche
@@ -1263,7 +1410,7 @@ Tätigkeiten
 § 89.20 1 Für die Teilnahme an Feuerwehrübungen und Kaderkursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-26
+28
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1304,9 +1451,9 @@ Weiterbildungszahlter Urlaub und Beiträge gewährt werden.
 
 veranstaltungen
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-27
+29
 
 177.111
 
@@ -1352,7 +1499,7 @@ den Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-28
+30
 
 177.111
 
@@ -1397,9 +1544,9 @@ im zweiten Dienstjahr
 3 Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn
 während längstens zwölf Monaten.20
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-29
+31
 
 177.111
 
@@ -1440,7 +1587,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-30
+32
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1481,9 +1628,9 @@ den von der Finanzdirektion abgeschlossen.
 2 Der Staat übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
 3 Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu
 dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-31
+33
 
 177.111
 
@@ -1524,7 +1671,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-32
+34
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1564,9 +1711,9 @@ werden.
 trollen sowie Austrittsuntersuchungen anordnen.
 2 Angestellten, die sich solchen Kontrollen nicht unterziehen, können die bei Krankheit vorgesehenen Leistungen verweigert werden.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-33
+35
 
 177.111
 
@@ -1615,7 +1762,7 @@ drei darauf folgenden Monate ausgerichtet.20
 vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch
 auf Ausrichtung eines Dienstaltersgeschenkes.
 
-34
+36
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1653,9 +1800,9 @@ ausgerichtete Entschädigung fällt in die Staatskasse. Ist der Lohnanspruch nie
 2 Die Angestellten übergeben dem zuständigen Personaldienst die
 zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-35
+37
 
 177.111
 
@@ -1696,7 +1843,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-36
+38
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1735,9 +1882,9 @@ Vorgesetzten ausgedehnt werden.
 Arbeitszeitsaldo im Umfang von höchstens zwei Wochen-Sollzeiten Ausgleich und
 Vergütung
 übertragen werden.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-37
+39
 
 177.111
 
@@ -1791,7 +1938,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-38
+40
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1829,9 +1976,9 @@ durch ihr Visum.
 3 Die Zeitverwaltung erfolgt manuell oder unter Zuhilfenahme der
 bestehenden EDV-Infrastruktur.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-39
+41
 
 177.111
 
@@ -1880,7 +2027,7 @@ Pikettdienst
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-40
+42
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1922,9 +2069,9 @@ einer Administrativuntersuchung beantragen.
 Gesetz und Verordnungen eine zusätzliche Mitarbeiterbeurteilung a. Grundsatz
 vorschreiben.
 2 Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals sowie die Beurteilung der Leistungen und des Verhaltens.
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-41
+43
 
 177.111
 
@@ -1965,7 +2112,7 @@ Austrittsgespräch geführt.
 Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-42
+44
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -1999,9 +2146,9 @@ b. für das Personal der Rechtspflege das zuständige oberste kantonale Gericht 
 eingeholt werden muss. Sie kann auch nachträglich und von sich aus
 das Einholen einer Bewilligung verlangen.20
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-43
+45
 
 177.111
 
@@ -2045,7 +2192,7 @@ Tätigkeit eine Erfindung oder wirken sie daran mit, so steht die Erfindung im E
 ausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-44
+46
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2080,9 +2227,9 @@ erfordern, holt es von den Direktionen und Ämtern die notwendigen
 Informationen ein. Es nimmt Einsicht in die Verfügungen und in die
 Daten des zentralen Personalinformationssystems.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-45
+47
 
 177.111
 
@@ -2124,7 +2271,7 @@ Personalcontrolling
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-46
+48
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2163,9 +2310,9 @@ tinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion
 im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des
 Verhältnisses zur Versicherungskasse für das Staatspersonal4 vorbehalten.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-47
+49
 
 177.111
 
@@ -2224,7 +2371,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-48
+50
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2265,9 +2412,9 @@ obersten kantonalen Gerichte im Einvernehmen mit der Finanzdirektion geregelt.
 § 163. 1 Lehrstellen nach der Bundesgesetzgebung über die Be- Lehrlinge
 rufsbildung9 sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-49
+51
 
 177.111
 
@@ -2319,7 +2466,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen,
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-50
+52
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2365,9 +2512,9 @@ LS 177.10.
 1. Januar 2005.
 2
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-51
+53
 
 177.111
 20
@@ -2386,8 +2533,14 @@ In Kraft seit 1. Januar 2007.
 Kraft seit 1. April 2008.
 25 Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In
 Kraft seit 1. April 2008.
+26 Eingefügt durch RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft
+seit 1. Juli 2008.
+27 Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft
+seit 1. Juli 2008.
+28 Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft
+seit 1. Juli 2008.
 
-52
+54
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2430,9 +2583,9 @@ Sicherheitsangestellte/r
 Technische/r Angestellte/r
 Tierpflegergehilfe/-gehilfin
 Waldarbeiter/in
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-53
+55
 
 177.111
 
@@ -2481,7 +2634,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-54
+56
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2530,9 +2683,9 @@ Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
 Operator/in
 Pflegeassistent/in
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-55
+57
 
 177.111
 
@@ -2580,7 +2733,7 @@ Forstwart/in mbA
 Gärtner/in
 Hausmeister/in
 Hauswirtschaftliche/r Equipenchef/in
-56
+58
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2629,9 +2782,9 @@ Laborant/in
 Laborant/in mbA
 Landwirtschaftliche/r Angestellte/r mbA
 Magazinchef/in
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-57
+59
 
 177.111
 
@@ -2680,7 +2833,7 @@ Polizeisoldat des Polizeikorps
 Programmierer/in
 Rechnungsführer/in
 Revisionsassistent/in
-58
+60
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2729,9 +2882,9 @@ Programmierer/in mbA
 Rechnungssekretär/in
 Revisionsassistent/in
 Sozialarbeiter/in
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-59
+61
 
 177.111
 
@@ -2780,7 +2933,7 @@ Stationsleiter/in
 Techniker/in
 Therapeut/in mbA
 Unterrichtsassistent/in
-60
+62
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2829,9 +2982,9 @@ Stellvertreter/in des/der Pikettchefs/-chefin der Berufsfeuerwehr
 Stellvertreter/in des/der Sanitätschefs/-chefin
 Steuerkommissär/in
 Therapeut/in mbA
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-61
+63
 
 177.111
 
@@ -2880,7 +3033,7 @@ Revisor/in
 Sanitätschef/in
 Sektorleiter/in
 Stationsleiter/in
-62
+64
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -2927,9 +3080,9 @@ Steuerkommissär/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-63
+65
 
 177.111
 
@@ -2977,7 +3130,7 @@ Chef/in des Rechnungswesens
 Controller/in mbA
 Habilitierte/r Oberassistent/in
 
-64
+66
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -3026,9 +3179,9 @@ Oberleutnant des Polizeikorps
 Revisor/in mbA
 Stellvertreter/in des/der Betreibungsinspektors/-inspektorin
 Steuerkommissär/in mbA
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-65
+67
 
 177.111
 
@@ -3076,7 +3229,7 @@ Leiter/in des Pflegedienstes
 Notar/in
 Staatsanwalt/-anwältin
 Statthalter/in
-66
+68
 
 Vollzugsverordnung zum Personalgesetz
 
@@ -3123,9 +3276,9 @@ Amtschef/in
 Chefarzt/-ärztin
 Generalsekretär/in
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
-67
+69
 
 177.111
 
@@ -3143,9 +3296,9 @@ Präsident/in des Kirchenrates
 Staatsschreiber/in
 Verwaltungsdirektor/in des Universitätsspitals
 
-68
+70
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 64 546
 63 253
@@ -3509,9 +3662,9 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-69
+71
 
-70
+72
 
 112 481
 110 169
