@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordinanza del 16 gennaio 1991 sulla protezione della natura e del paesaggio (OPN)"
 short: "OPN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451.1
 
 (OPN)
-del 16 gennaio 1991 (Stato 1° gennaio 2008)
+del 16 gennaio 1991 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge federale del 1° luglio 19661 sulla protezione
@@ -73,7 +73,6 @@ della protezione del paesaggio e della conservazione dei monumenti
 storici8
 
 1 L’Ufficio federale dell’ambiente (UFAM)9, l’Ufficio federale della cultura (UFC) e
-
 l’Ufficio federale delle strade (USTRA)10 sono a disposizione delle competenti
 autorità incaricate di adempiere i compiti della Confederazione per consulenza.
 2 Le competenti autorità della Confederazione chiedono un parere tecnico ai Cantoni
@@ -96,8 +95,11 @@ Art. 314
 10
 
 11
+
 12
+
 13
+
 14
 
 2
@@ -105,14 +107,20 @@ Art. 314
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta modificazione é stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 Abrogato dal n.I dell’O del 18 dic. 1995 (RU 1996 225).
 
 451.1
@@ -187,10 +195,10 @@ concessione di aiuti finanziari nel singolo caso, nonché alle informazioni e ai
 
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Introdotto dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 
@@ -284,13 +292,13 @@ misure.
 
 4
 
-Introdotto dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Introdotto dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 
@@ -302,9 +310,9 @@ Art. 7
 
 Disposizioni accessorie
 
-1 L’assegnazione di un aiuto finanziario per un oggetto può segnatamente essere su-
+1 L’assegnazione di un aiuto finanziario per un oggetto può segnatamente essere
 
-bordinata ai seguenti oneri e condizioni:
+subordinata ai seguenti oneri e condizioni:
 a.
 
 l’oggetto è messo sotto protezione permanente o per una durata determinata;
@@ -323,7 +331,7 @@ d.21 una persona designata dall’UFAM, dall’UFC o dall’USTRA può effettuar
 opportune ispezioni durante l’esecuzione di lavori all’oggetto;
 e.
 
-...22
+…22
 
 f.23
 
@@ -345,7 +353,8 @@ lo stato dell’oggetto può essere controllato;
 
 l.
 
-l’oggetto è reso accessibile al pubblico in misura compatibile con la sua destinazione.
+l’oggetto è reso accessibile al pubblico in misura compatibile con la sua
+destinazione.
 
 2 L’UFAM, l’UFC e l’USTRA possono rinunciare a una documentazione ai sensi del
 
@@ -389,8 +398,9 @@ Art. 927
 Competenza per la concessione di sussidi28
 
 1 La concessione degli aiuti finanziari spetta all’UFAM, all’UFC o all’USTRA.29
-2 La presente disposizione vale anche per l’esecuzione degli articoli 14, 14a e, purché non si tratti dell’apertura di una procedura d’espropriazione, 15 LPN.
+2 La presente disposizione vale anche per l’esecuzione degli articoli 14, 14a e, pur-
 
+ché non si tratti dell’apertura di una procedura d’espropriazione, 15 LPN.
 Art. 1030
 
 Pagamento
@@ -454,19 +464,19 @@ un termine adeguato.
 
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Introdotto dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 
@@ -485,13 +495,15 @@ Sussidi a organizzazioni34
 1 Le organizzazioni di protezione della natura, di protezione del paesaggio e di con-
 
 servazione dei monumenti storici di importanza nazionale che fanno valere il diritto
-a un aiuto finanziario giusta l’articolo 14 LPN devono inoltrare una domanda motivata all’UFAM, all’UFC o all’USTRA.35 Alla domanda devono essere allegate informazioni dettagliate (conti e rapporti) sull’attività dell’associazione, grazie alle
+a un aiuto finanziario giusta l’articolo 14 LPN devono inoltrare una domanda motivata all’UFAM, all’UFC o all’USTRA.35 Alla domanda devono essere allegate
+informazioni dettagliate (conti e rapporti) sull’attività dell’associazione, grazie alle
 quali si possa valutare in che misura prestazioni d’interesse pubblico possono beneficiare di sussidi.
 2 Aiuti finanziari per attività d’interesse nazionale possono essere concessi anche a:
 
 a.
 
-organizzazioni internazionali di protezione della natura, di protezione del paesaggio e di conservazione dei monumenti storici;
+organizzazioni internazionali di protezione della natura, di protezione del
+paesaggio e di conservazione dei monumenti storici;
 
 b.
 
@@ -502,15 +514,11 @@ Art. 12a37
 
 Ricerca, formazione, relazioni pubbliche
 
-1 Le domande per gli aiuti finanziari previsti dall’articolo 14a capoverso 1 LPN de-
+1 Le domande per gli aiuti finanziari previsti dall’articolo 14a capoverso 1 LPN
 
-vono essere inoltrate all’UFAM, all’UFC o all’USTRA.
-1bis
-2
-
-I sussidi sono concessi nel singolo caso.38
-
-Per il rimanente, si applicano gli articoli 6, 9, 10a e 11 capoverso 3.39
+devono essere inoltrate all’UFAM, all’UFC o all’USTRA.
+1bis I sussidi sono concessi nel singolo caso.38
+2 Per il rimanente, si applicano gli articoli 6, 9, 10a e 11 capoverso 3.39
 
 33
 34
@@ -529,10 +537,10 @@ Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 199
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-Introdotto dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Introdotto dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 
@@ -607,7 +615,7 @@ e.
 di altri criteri, quali le esigenze legate alla migrazione delle specie oppure il
 collegamento fra i biotopi.
 
-4 I Cantoni possono adattare gli elenchi conformemente al capoverso 3 lettere a-d
+4 I Cantoni possono adattare gli elenchi conformemente al capoverso 3 lettere a–d
 
 alle particolarità regionali.
 5 I Cantoni prevedono un’adeguata procedura d’accertamento, che permetta di pre-
@@ -618,8 +626,8 @@ venire eventuali danni a biotopi degni di protezione oppure violazioni delle dis
 
 8
 
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000
-1869).
+Nuovo testo giusta il n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
+(RU 2000 1869).
 
 451.1
 
@@ -657,10 +665,10 @@ Compensazione ecologica
 
 collegare fra di loro biotopi isolati, se necessario creando nuovi biotopi, di favorire la
 varietà delle specie, di ottenere un impiego del suolo il più possibile naturale e moderato, d’integrare elementi naturali nelle zone urbanizzate e di animare il paesaggio.
-2 Ai sussidi per le prestazioni ecologiche particolari nell’agricoltura si applica la de-
+2 Ai sussidi per le prestazioni ecologiche particolari nell’agricoltura si applica la
 
-finizione della compensazione ecologica data nell’ordinanza del 26 aprile 199341 sui
-contributi a fini ecologici.42
+definizione della compensazione ecologica data nell’ordinanza del 26 aprile 199341
+sui contributi a fini ecologici.42
 Art. 16
 
 Designazione dei biotopi d’importanza nazionale
@@ -678,7 +686,7 @@ Protezione e manutenzione dei biotopi d’importanza nazionale
 1 I Cantoni, previa consultazione dell’UFAM, disciplinano i provvedimenti di prote-
 
 zione e di manutenzione dei biotopi d’importanza nazionale e ne regolano il finanziamento.
-2 e 3 ... 43
+2 e 3 …43
 
 41
 42
@@ -687,7 +695,7 @@ zione e di manutenzione dei biotopi d’importanza nazionale e ne regolano il fi
 [RU 1993 1581, 1994 766 1688 all. 2 n. 2, 1995 917, 1996 1007 art. 41] . Vedi ora l’O del
 7 dic. 1998 sui pagamenti diretti (RS 910.13).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
-Abrogati dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Abrogati dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
 
@@ -701,9 +709,9 @@ Art. 1844
 
 Indennità per i biotopi e per la compensazione ecologica
 
-1 L’ammontare delle indennità globali per la protezione e la manutenzione dei bioto-
+1 L’ammontare delle indennità globali per la protezione e la manutenzione dei bio-
 
-pi, nonché per la compensazione ecologica è stabilito in base:
+topi, nonché per la compensazione ecologica è stabilito in base:
 a.
 
 all’importanza nazionale, regionale o locale degli oggetti da proteggere;
@@ -741,9 +749,9 @@ Art. 20
 
 Protezione delle specie
 
-1 È vietato, senza autorizzazione, raccogliere, dissotterrare, sradicare, trasportare, of-
+1 È vietato, senza autorizzazione, raccogliere, dissotterrare, sradicare, trasportare,
 
-frire in vendita, vendere, acquistare o distruggere, segnatamente con interventi di
+offrire in vendita, vendere, acquistare o distruggere, segnatamente con interventi di
 natura tecnica, le piante selvatiche delle specie designate nell’allegato 2.
 2 Oltre agli animali protetti menzionati nella legge sulla caccia del 20 giugno 198648,
 
@@ -759,8 +767,8 @@ portare con sé, spedire, offrire in vendita, esportare, consegnare ad altre per
 uova, larve, pupe e nidi, o partecipare a simili azioni.
 
 3 L’autorità competente può accordare altre autorizzazioni eccezionali, oltre a quelle
-
 previste dall’articolo 22 capoverso 1 LPN:
+
 44
 
 45
@@ -771,10 +779,10 @@ previste dall’articolo 22 capoverso 1 LPN:
 
 10
 
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 RS 910.13
@@ -842,7 +850,7 @@ Nuovo testo giusta il n. II dell’O del 2 feb. 2000 relativa alla LF sul coordi
 semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 Introdotta dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 Introdotto dal n. I dell’O del 18 dic. 1995 (RU 1996 225). Nuovo testo giusta il n. I 4
-dell'O del 7 nov. 2007 che adegua il diritto regolamentare alla Nuova impostazione
+dell’O del 7 nov. 2007 che adegua il diritto regolamentare alla Nuova impostazione
 della perequazione finanziaria e ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 
@@ -892,9 +900,8 @@ Art. 2358
 
 Organi federali
 
-1 Gli
+1 Gli organi federali incaricati della protezione della natura, della protezione del
 
-organi federali incaricati della protezione della natura, della protezione del
 paesaggio e della conservazione dei monumenti storici sono:
 
 54
@@ -908,24 +915,15 @@ paesaggio e della conservazione dei monumenti storici sono:
 
 12
 
-a.
-
-l’UFAM per quel che concerne la protezione della natura e del paesaggio;
-
-b.
-
-l’UFC per quel che concerne la protezione dei monumenti storici,
-l’archeologia e la protezione degli insediamenti;
-
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Introdotto dal n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 4 dell'O del 7 nov. 2007 che adegua il diritto regolamentare
+Nuovo testo giusta il n. I 4 dell’O del 7 nov. 2007 che adegua il diritto regolamentare
 alla Nuova impostazione della perequazione finanziaria e ripartizione dei compiti tra
 Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
 Aggiornato giusta il n. I dell’O del 18 dic. 1995 (RU 1996 225), il n. II 1 dell’O del
@@ -936,6 +934,15 @@ procedure d’approvazione dei piani (RU 2000 703) e l’art. 16 cpv. 3 dell’O
 451.1
 
 Ordinanza
+
+a.
+
+l’UFAM per quel che concerne la protezione della natura e del paesaggio;
+
+b.
+
+l’UFC per quel che concerne la protezione dei monumenti storici,
+l’archeologia e la protezione degli insediamenti;
 
 c.
 
@@ -960,9 +967,9 @@ Organizzazione della CFNP e della CFMS
 composizione si tiene conto delle conoscenze tecniche, dei vari campi d’attività e
 delle diverse regioni linguistiche. Il Consiglio federale nomina i membri e designa il
 presidente. Per il resto le commissioni si organizzano autonomamente.
-2 L’UFAM, l’UFC e l’USTRA possono, su proposta della CFNP e della CFMS, no-
+2 L’UFAM, l’UFC e l’USTRA possono, su proposta della CFNP e della CFMS,
 
-minare persone con conoscenze specialistiche come consulenti stabili. Esse consigliano le commissioni nonché l’UFAM, l’UFC e l’USTRA nei loro settori di specializzazione.
+nominare persone con conoscenze specialistiche come consulenti stabili. Esse consigliano le commissioni nonché l’UFAM, l’UFC e l’USTRA nei loro settori di specializzazione.
 3 Il DATEC approva il regolamento interno della CFNP e il Dipartimento federale
 
 dell’interno (DFI) approva quello della CFMS.60
@@ -978,24 +985,23 @@ Compiti della CFNP e della CFMS 62
 
 1 La CFNP e la CFMS hanno segnatamente i seguenti compiti:
 
-a.63 consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
-b.
-
 59
 60
+
 61
+
 62
-63
-
-collaborano consultivamente all’applicazione della LPN;
 
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Nuovo testo giusta il n. II1dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
 13
 
@@ -1003,20 +1009,28 @@ Nuovo testo giusta il n. II1dell’O del 2 feb. 2000 relativa alla legge federal
 
 Protezione della natura e del paesaggio
 
+a.63 consigliano i Dipartimenti nelle questioni fondamentali riguardanti la protezione della natura, la protezione del paesaggio e la conservazione dei monumenti storici;
+b.
+
+collaborano consultivamente all’applicazione della LPN;
+
 c.
 
 collaborano all’elaborazione e all’aggiornamento degli inventari di oggetti
 d’importanza nazionale;
 
 d.64 elaborano perizie su questioni di protezione della natura, di protezione del
-paesaggio e di conservazione dei monumenti storici ad uso delle autorità federali e cantonali incaricate di adempiere i compiti della Confederazione secondo l’articolo 2 LPN (art. 7 e 8 LPN);
+paesaggio e di conservazione dei monumenti storici ad uso delle autorità
+federali e cantonali incaricate di adempiere i compiti della Confederazione
+secondo l’articolo 2 LPN (art. 7 e 8 LPN);
 e.65 elaborano perizie speciali (art. 17a LPN) allorché un progetto che non costituisce un compito della Confederazione giusta l’articolo 2 LPN potrebbe
 danneggiare un oggetto figurante in un inventario della Confederazione giusta l’articolo 5 LPN o che riveste altrimenti un’importanza particolare.
 2 La CFMS ha inoltre i seguenti compiti:
 
 a.
 
-su richiesta dell’UFC, dà il proprio parere in merito a domande di aiuto finanziario relative alla conservazione dei monumenti storici;
+su richiesta dell’UFC, dà il proprio parere in merito a domande di aiuto
+finanziario relative alla conservazione dei monumenti storici;
 
 b.
 
@@ -1038,10 +1052,12 @@ monumenti storici e li comunicano all’UFAM, all’UFC o all’USTRA.68
 2 I Cantoni, nelle loro attività d’incidenza territoriale (art. 1 dell’O del 2 ott. 198969
 sulla pianificazione del territorio), prendono in considerazione le misure per le quali
 la Confederazione accorda aiuti finanziari o sussidi secondo la presente ordinanza.
-Vigilano segnatamente affinché i piani e le prescrizioni che disciplinano l’utilizzazione ammissibile del suolo secondo la legislazione sulla pianificazione del territorio
-tengano conto delle misure di protezione.
+Vigilano segnatamente affinché i piani e le prescrizioni che disciplinano l’utilizza-
+
+63
 
 64
+
 65
 66
 67
@@ -1050,7 +1066,12 @@ tengano conto delle misure di protezione.
 
 14
 
-Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. II1dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 Introdotta dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
@@ -1063,20 +1084,24 @@ Nuovo testo del per. giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1°
 
 Ordinanza
 
+zione ammissibile del suolo secondo la legislazione sulla pianificazione del territorio
+tengano conto delle misure di protezione.
 Art. 27
 
 Comunicazione di testi legali e decisioni
 
-1 I Cantoni comunicano all’UFAM, all’UFC o all’USTRA i loro atti legislativi ri-
+1I
 
-guardanti la protezione della natura, la protezione del paesaggio e la conservazione
+Cantoni comunicano all’UFAM, all’UFC o all’USTRA i loro atti legislativi
+riguardanti la protezione della natura, la protezione del paesaggio e la conservazione
 dei monumenti storici.70
+
 2 Le autorità competenti comunicano all’UFAM le seguenti decisioni:
 
 a.
 
-eccezioni relative alle disposizioni della protezione delle specie (art. 22 cpv.
-1 e 3 LPN; art. 20 cpv. 3);
+eccezioni relative alle disposizioni della protezione delle specie (art. 22
+cpv. 1 e 3 LPN; art. 20 cpv. 3);
 
 b.
 
@@ -1090,8 +1115,11 @@ d.
 
 decisioni riguardanti il ripristino (art. 24e LPN);
 
-e.71 decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18a LPN) o nelle
+e.71
+
+decisioni riguardanti le costruzioni, gli impianti e le modifiche della configurazione del terreno nei biotopi d’importanza nazionale (art. 18a LPN) o nelle
 zone palustri (art. 23b LPN).
+
 3 Se la CFNP, la CFMS, l’UFAM, l’UFC e l’USTRA hanno collaborato ad un pro-
 
 getto giusta l’articolo 2, l’autorità competente comunica loro, su domanda, le relative
@@ -1100,14 +1128,39 @@ Art. 27a72
 
 Sorveglianza e controllo dei risultati
 
-1 L’UFAM provvede alla sorveglianza della diversità biologica e si adopera per co-
+1 L’UFAM provvede alla sorveglianza della diversità biologica e si adopera per
 
-ordinarla con altre misure relative al monitoraggio ambientale. I Cantoni possono
+coordinarla con altre misure relative al monitoraggio ambientale. I Cantoni possono
 completare tale sorveglianza. Essi la coordinano con l’UFAM mettendogli a disposizione i propri atti.
-2 L’UFAM, l’UFC e l’USTRA effettuano i controlli dei risultati, finalizzati alla ve-
+2 L’UFAM, l’UFC e l’USTRA effettuano i controlli dei risultati, finalizzati alla
 
-rifica delle misure legali e della loro idoneità. Essi collaborano strettamente con gli
+verifica delle misure legali e della loro idoneità. Essi collaborano strettamente con gli
 Uffici federali e i Cantoni interessati.
+
+70
+71
+72
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
+(RU 1996 225).
+Introdotto dal n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
+
+15
+
+451.1
+
+Protezione della natura e del paesaggio
+
+Art. 27b73
+
+Geoinformazione
+
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
+geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
+specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
+200874 sulla geoinformazione.
 
 Sezione 5: Disposizioni finali
 Art. 28
@@ -1117,30 +1170,12 @@ Abrogazione del diritto previgente
 Sono abrogate:
 a.
 
-70
-71
-72
-73
-
-l’ordinanza d’esecuzione del 27 dicembre 196673 della legge federale sulla
+l’ordinanza d’esecuzione del 27 dicembre 196675 della legge federale sulla
 protezione della natura e del paesaggio;
-
-Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
-(RU 1996 225).
-Introdotto dal n. II 1 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. I dell’O del 19 giu. 2000, in vigore dal 1° ago 2000 (RU 2000 1869).
-[RU 1966 1688, 1967 282, 1977 2273 n. I 41, 1985 670 n. I 5, 1986 988]
-
-15
-
-451.1
-
-Protezione della natura e del paesaggio
 
 b.
 
-la decisione del Consiglio federale del 6 giugno 198874 concernente l’applicazione dell’articolo 18d LPN.
+la decisione del Consiglio federale del 6 giugno 198876 concernente l’applicazione dell’articolo 18d LPN.
 
 Art. 29
 
@@ -1155,31 +1190,30 @@ a.
 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato dei biotopi considerati d’importanza nazionale in base alle informazioni e
 alla documentazione disponibili non si deteriori;
 
-b.75 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
+b.77 in caso di domande di sussidi l’UFAM stabilisce l’importanza di un biotopo
 o di una zona palustre, caso per caso, sulla base delle informazioni e della
 documentazione disponibili;
-c.76 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza nazionale in base alle informazioni e alla documentazione disponibili non si deteriori.
+c.78 i Cantoni provvedono con adeguati provvedimenti d’urgenza affinché lo stato delle zone palustri considerate di particolare bellezza e d’importanza
+nazionale in base alle informazioni e alla documentazione disponibili non si
+deteriori.
 2 Il finanziamento secondo il capoverso 1 lettere a e b è disciplinato dall’articolo 17,
 
-quello secondo il capoverso 1 lettera c dall’articolo 22.77
-3 Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e
-aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli
-ambiti che competono loro in virtù della speciale legislazione federale in materia.78
+quello secondo il capoverso 1 lettera c dall’articolo 22.79
 
-Art. 30
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° febbraio 1991.
-
+73
 74
 75
 76
 77
 78
+79
 
 16
 
+Introdotto dal n. 2 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+RS 510.620
+[RU 1966 1688, 1967 282, 1977 2273 n. I 41, 1985 670 n. I 5, 1986 988]
 Non pubblicata nella RU.
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
@@ -1187,13 +1221,32 @@ Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 199
 (RU 1996 225).
 Nuovo testo giusta il n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
-Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
 
 451.1
 
 Ordinanza
 
-Allegato 179
+3 Le autorità e i servizi ufficiali della Confederazione come pure i suoi istituti e
+aziende adottano i provvedimenti d’urgenza di cui al capoverso 1 lettere a e c negli
+ambiti che competono loro in virtù della speciale legislazione federale in materia.80
+
+Art. 30
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° febbraio 1991.
+
+80
+
+Introdotto dal n. I dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+
+17
+
+451.1
+
+Protezione della natura e del paesaggio
+
+Allegato 181
 (art. 14 cpv. 3)
 
 Elenco degli ambienti naturali degni di protezione
@@ -1203,27 +1256,29 @@ Italiano
 
 Sorgenti, risorgenze e ambienti acquatici
 Adiantion
+Cratoneurion (commutati)
+Cardamino-Montion
+Ranunculion fluitantis
+Glycerio-Sparganion
+Charion
+Potamion
+Lemnion
+Nymphaeion
+
 Stillicidi delle rupi calcaree
 con copertura vegetale
-Cratoneurion (commutati)
 Sorgenti alcaline con copertura vegetale
-Cardamino-Montion
 Sorgenti acide con copertura vegetale
-Ranunculion fluitantis
 Zona del barbo e dell’abramide
-Glycerio-Sparganion
 Rive delle acque correnti con copertura
 vegetale
-Charion
 Acque con vegetazione di piante non
 vascolari sommerse
-Potamion
 Acque con vegetazione di piante
 vascolari sommerse
-Lemnion
 Acque con vegetazione natante
-Nymphaeion
 Acque con vegetazione stagnante
+
 Torbiere alte e di transizione
 Sphagnion magellanici
 Caricion lasiocarpae
@@ -1232,6 +1287,14 @@ Betulion pubescentis
 Piceo-Vaccinienion uliginosi
 (Sphagno-Pinetum mugi)
 Sphagno-Piceetum
+
+Torbiere a sfagni
+Torbiere di transizione
+Depressioni allagate a erba-vescica
+Boschi di betulla su suolo torboso
+Pinete a pino montano su suolo torboso
+Peccete su suolo torboso
+
 Rive, zone d’interramento e paludi
 Phragmition
 Phalaridion
@@ -1244,14 +1307,10 @@ Calthion
 Molinion
 Filipendulion
 
-79
+81
 
-Torbiere a sfagni
-Torbiere di transizione
-Depressioni allagate a erba-vescica
-Boschi di betulla su suolo torboso
-Pinete a pino montano su suolo torboso
-Peccete su suolo torboso
+18
+
 Canneti litorali
 Canneti palustri
 Greti con copertura vegetale temporanea
@@ -1266,10 +1325,13 @@ Prati acquitrinosi a erbe alte (olmaria)
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869).
 
-17
-
 451.1
+
+Ordinanza
+
 Nome scientifico
+
+Italiano
 
 Prati aridi e magri, pascoli
 Alysso-Sedion
@@ -1282,21 +1344,6 @@ Cirsio-Brachypodion
 Xerobromion
 Diplachnion
 Mesobromion
-Vegetazione e suoli golenali
-Epilobion fleischeri
-Caricion bicolori-atrofuscae
-Nanocyperion
-Bidention
-Salicion elaeagni
-Salicion cinereae
-Alnion glutinosae
-Salicion albae
-Alnion incanae
-Fraxinion
-
-Protezione della natura e del paesaggio
-
-Italiano
 
 Tavolati calcarei di bassa altitudine con
 copertura vegetale
@@ -1310,7 +1357,21 @@ Praterie steppiche tipiche
 Praterie continentali semiaride
 Praterie medioeuropee aride a forasacco
 Prati insubrici aridi su suolo acido
-Praterie medioeuropee semiaride a forasacco
+Praterie medioeuropee semiaride a
+forasacco
+
+Vegetazione e suoli golenali
+Epilobion fleischeri
+Caricion bicolori-atrofuscae
+Nanocyperion
+Bidention
+Salicion elaeagni
+Salicion cinereae
+Alnion glutinosae
+Salicion albae
+Alnion incanae
+Fraxinion
+
 Suoli alluvionali con vegetazione
 pioniera erbacea
 Rive dei torrenti alpini con vegetazione
@@ -1329,36 +1390,35 @@ Frassineti umidi
 
 Boschi di gola, di pendio ripido, termofili
 Lunario-Acerion
+Tilion platyphylli
+Cephalanthero-Fagenion
+Carpinion betuli
+Quercion pubescenti-petraeae
+
 Acerete di forra meso-igrofile (boschi di
 acero su suolo detritico, boschi di forra a
 lunaria
-Tilion platyphylli
 Boschi misti termofili su suolo detritico a
 tiglio
-Cephalanthero-Fagenion
 Faggete xero-termofile su suolo calcareo
 a orchidee
-Carpinion betuli
 Quercete a carpino
-Quercion pubescenti-petraeae
 Quercete a roverella e quercia rovere
-Orno-Ostryon
-Boschi sudalpini a carpino nero e orno
-(ostrieto)
 
-18
+19
 
 451.1
 
-Ordinanza
+Protezione della natura e del paesaggio
 
 Nome scientifico
 
 Italiano
 
-Molinio-Pinion (incl. CephalantheroPinion)
-Erico-Pinion sylvestris, Cytiso-Pinion
+Orno-Ostryon
 
+Boschi sudalpini a carpino nero e orno
+(ostrieto)
 Pinete subatlantiche su pendii marnosi a
 gramigna alta
 Pinete subcontinentali basofile (di bassa
@@ -1369,8 +1429,11 @@ Boschi misti di peccio e abete bianco su
 suolo con detriti di pendio
 Boschi di larice comune e pino cembro,
 cembrete
-Boscaglie a pino montano e cardo tuberoso
+Boscaglie a pino montano e cardo
+tuberoso
 
+Molinio-Pinion (incl. CephalantheroPinion)
+Erico-Pinion sylvestris, Cytiso-Pinion
 Ononido-Pinion
 Dicrano-Pinion
 Asplenio-Abieti-Piceetum
@@ -1381,60 +1444,65 @@ Cirsio tuberosi-Pinetum montanae
 
 Margini di bosco, radure, cespuglieti e brughiere
 Aegopodion, Alliarion
-Margini nitro-mesofili
 Geranion sanguinei
-Margini magri e xero-termofili
 Berberidion
+Calluno-Genistion
+Juniperion sabinae
+Ericion (carneae)
+Juniperion nanae
+Rhododendro-Vaccinion
+Loiseleurio-Vaccinion
+
+Margini nitro-mesofili
+Margini magri e xero-termofili
 Cespuglieti xero-termofili su suolo
 calcareo (a crespino)
-Calluno-Genistion
 Brughiere subatlantiche acidofile
-Juniperion sabinae
 Brughiere continentali a ginepro sabino
-Ericion (carneae)
 Brughiere subalpine su suolo calcareo
-Juniperion nanae
 Brughiere subalpine xerofile su suolo
 acido a ginepro nano
-Rhododendro-Vaccinion
 Brughiere subalpine meso-igrofile su
 suolo acido a rododendro e mirtillo nero
-Loiseleurio-Vaccinion
 Brughiere alpine ventose (brughiere
 artico-alpine di arbusti nani, brughiere a
 loiseleuria)
+
 Rocce, ghiaioni, tavolati e campi solcati
 Asplenion serpentini
-Rocce serpentinose a piante rupicole
 Sedo-Veronicion
+Thlaspion rotundifolii
+Drabion hoppeanae
+Petasition paradoxi
+Androsacion alpinae
+Galeopsion segetum
+
+20
+
+Rocce serpentinose a piante rupicole
 Tavolati silicatici di bassa altitudine con
 copertura vegetale
-Thlaspion rotundifolii
 Ghiaioni calcarei d’altitudine
-Drabion hoppeanae
 Ghiaioni di calcescisti d’altitudine
-Petasition paradoxi
-Ghiaioni calcarei con vegetazione igrofila
-Androsacion alpinae
-Ghiaioni silicatici d’altitudine ad androsace alpina
-Galeopsion segetum
-Ghiaioni silicatici a vegetazione termofila
-
-19
+Ghiaioni calcarei con vegetazione
+igrofila
+Ghiaioni silicatici d’altitudine ad
+androsace alpina
+Ghiaioni silicatici a vegetazione
+termofila
 
 451.1
+
+Ordinanza
+
 Nome scientifico
+
+Italiano
 
 Vegetazione segetale e ruderale
 Chenopodion rubri
 Agropyro-Rumicion
 Onopordion (acanthii)
-
-20
-
-Protezione della natura e del paesaggio
-
-Italiano
 
 Luoghi con vegetazione avventizia su
 suoli argillosi da neutri ad acidi
@@ -1442,11 +1510,13 @@ Luoghi calpestati umidi (praterie umide
 a gramigna e romice)
 Luoghi a vegetazione ruderale pluriennale termofila (onopordo tomentoso)
 
+21
+
 451.1
 
-Ordinanza
+Protezione della natura e del paesaggio
 
-Allegato 280
+Allegato 282
 (art. 20 cpv. 1)
 
 Elenco delle specie vegetali protette
@@ -1455,6 +1525,9 @@ Nome scientifico
 Italiano
 
 Angiospermae
+
+Angiosperme
+
 Adonis vernalis L.
 Androsace sp.
 Anemone sylvestris L.
@@ -1489,7 +1562,6 @@ Iris sibirica L.
 Leucojum aestivum L.
 Lilium bulbiferum L. s.l.
 
-Angiosperme
 Adonide gialla
 Androsace, tutte le specie
 Anemone silvestre
@@ -1525,27 +1597,25 @@ Campanelle maggiori
 Giglio di San Giovanni (ambedue
 le sottospecie Giglio rosso e cróceo)
 Giglio martagone
-Vandellia palustre
-Spigarola violacea
 
 Lilium martagon L.
-Lindernia procumbens (Krock.) Philcox
-Melampyrum nemorosum L.
-80
+82
+
+22
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869, 2001 1662).
 
-21
-
 451.1
 
-Protezione della natura e del paesaggio
+Ordinanza
 
 Nome scientifico
 
 Italiano
 
+Lindernia procumbens (Krock.) Philcox
+Melampyrum nemorosum L.
 Myosotis rehsteineri Wartm.
 Nuphar sp.
 Nymphaea alba L.
@@ -1569,23 +1639,14 @@ Typha minima Hoppe
 Typha shuttleworthii W. D. J. Koch &
 Sond.
 
+Vandellia palustre
+Spigarola violacea
 Nontiscordardimè di Rehsteiner
 Ninfea (tutte le specie)
 Ninfea comune
 Orchidacee (tutte le specie)
 Peonia selvatica
 Papaveri delle Alpi (tutte le specie)
-
-Pteridophyta
-Adiantum capillus-veneris L.
-Botrychium sp.
-(salvo B. lunaria)
-Marsilea quadrifolia L.
-Matteuccia struthiopteris (L.) Tod.
-Phyllitis scolopendrium (L.) Newman
-Polystichum braunii (Spenn.) Fée
-Polystichum setiferum (Forssk.) Woyn.
-
 Paradisia
 Pulsatilla comune
 Sassifraga delle torbiere
@@ -1599,7 +1660,20 @@ Trifoglio dei greti
 Tulipano (tutte le specie)
 Lisca minore
 Lisca di Shuttleworth
+
+Pteridophyta
+
 Pteridofite (felci)
+
+Adiantum capillus-veneris L.
+Botrychium sp.
+(salvo B. lunaria)
+Marsilea quadrifolia L.
+Matteuccia struthiopteris (L.) Tod.
+Phyllitis scolopendrium (L.) Newman
+Polystichum braunii (Spenn.) Fée
+Polystichum setiferum (Forssk.) Woyn.
+
 Capelvenere comune
 Botrichio
 (tutte le specie salvo la B. lunaria)
@@ -1610,7 +1684,9 @@ Felce di Braun
 Felce setifera
 
 Bryophyta
+
 Briofite (muschi, epatiche, antocerote)
+
 Barbula asperifolia Mitt.
 Breutelia chrysocoma (Hedw.) Lindb.
 Bryum versicolor B. & S.
@@ -1620,22 +1696,24 @@ Leucobryum glaucum aggr.
 Phaeoceros laevis ssp. carolinianus
 (Michx.) Prosk.
 Riccia breidleri Steph.
+23
+
+451.1
+
+Nome scientifico
+
+Protezione della natura e del paesaggio
+
+Italiano
+
 Ricciocarpos natans (L.) Corda
 Sphagnum sp.
 Sfagni (tutte le specie)
 Tayloria rudolphiana (Garov.) B., S. & G.
-22
-
-451.1
-
-Ordinanza
-
-Nome scientifico
-
-Italiano
-
 Lichenes
+
 Licheni
+
 Gyalecta ulmi (Sw.) Zahlbr.
 Heterodermia sp.
 (tutte le specie)
@@ -1665,6 +1743,9 @@ Usnea longissima Ach.
 Ghirlanda
 Usnea wasmuthii (Räsänen)
 Basidiomycetes
+
+Basidiomiceti
+
 Boletus regius Krombholz
 Clavaria zollingeri Léveille
 Hygrocybe calyptraeformis
@@ -1681,8 +1762,9 @@ Tricholoma colossum (Fr.) Quélet
 Verpa conica Swartz ex Pers.
 (=V. digitaliformis)
 
-Basidiomiceti
 Boleto regale
+
+24
 
 Agarico officinale
 
@@ -1690,13 +1772,11 @@ Boleto lacrimante
 Agarico calzato
 Agarico gigante
 
-23
-
 451.1
 
-Protezione della natura e del paesaggio
+Ordinanza
 
-Allegato 381
+Allegato 383
 (art. 20 cpv. 2)
 
 Elenco delle specie animali protette
@@ -1709,6 +1789,9 @@ Invertebrata
 Invertebrati
 
 Mollusca
+
+Molluschi (gasteropodi e bivalvi)
+
 Charpentieria thomasiana (Pini)
 Tandonia nigra (K. Pfeiffer)
 Trichia biconica (Eder)
@@ -1716,13 +1799,14 @@ Unio crassus Philipsson
 Unio mancus Lamarck
 Zoogenetes harpa (Say)
 
-Molluschi (gasteropodi e bivalvi)
-
 Insecta
 
 Insetti
 
 Odonata
+
+Odonati (libellule)
+
 Aeshna caerulea Ström.
 Aeshna subarctica Walker
 Boyeria irene Fonsc.
@@ -1746,7 +1830,6 @@ Sympecma braueri Bianchi
 Sympetrum depressiusculum Selys
 Sympetrum flaveolum L.
 
-Odonati (libellule)
 Aeshna celeste
 Aeshna subarctica
 Aeshna pacifica
@@ -1770,28 +1853,33 @@ Leste di Brauer
 Simpetro a corpo depresso
 Simpetro dorato
 
-81
-
-24
+83
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869).
 
+25
+
 451.1
 
-Ordinanza
+Protezione della natura e del paesaggio
 
 Nome scientifico
 
 Italiano
 
 Mantodea
-Mantis religiosa L.
 
 Mantidi
+
+Mantis religiosa L.
+
 Mantide religiosa
 
 Orthoptera
+
+Ortotteri (grilli e cavallette)
+
 Aiolopus thalassinus (Fabr.)
 Calliptamus italicus (L.)
 Calliptamus siciliae Ramme
@@ -1812,15 +1900,20 @@ Sphingonotus caerulans (L.)
 Stethophyma grossum (L.)
 Tettigonia caudata (Charp.)
 
-Ortotteri (grilli e cavallette)
+Locusta
 
 Neuroptera, Ascalaphidae
-Libelloides sp.
 
 Neurotteri
+
+Libelloides sp.
+
 Ascalafo (ambedue le specie)
 
 Lepidoptera, Papilionidea
+
+Lepidotteri (farfalle diurne)
+
 Arethusana arethusa Denis & Schiff.
 Chazara briseis L.
 Coenonympha hero L.
@@ -1837,24 +1930,19 @@ Lycaena dispar Haworth
 Maculinea alcon (Denis & Schiff.)
 Maculinea arion L.
 Maculinea nausithous Bergstr.
-Maculinea teleius Bergstr.
-
-Lepidotteri (farfalle diurne)
-
-Locusta
+26
 
 Briseide
 
-25
-
 451.1
 
-Protezione della natura e del paesaggio
+Ordinanza
 
 Nome scientifico
 
 Italiano
 
+Maculinea teleius Bergstr.
 Mellicta britomartis Assmann
 Mellicta deione Dup.
 Parnassius apollo L.
@@ -1864,23 +1952,26 @@ Apollo
 Mnemosine
 
 Lepidoptera, Hesperioidea
-Carcharodus baeticus Rambur
-Pyrgus cirsii Rambur
 
 Farfalle diurne, esperidi
 
+Carcharodus baeticus Rambur
+Pyrgus cirsii Rambur
 Lepidoptera, Sphingidae
-Hyles hippophaes Esper
-Proserpinus proserpina Pallas
 
 Farfalle notturne, sfingidi
 
+Hyles hippophaes Esper
+Proserpinus proserpina Pallas
 Lepidoptera, Lasiocampidae
-Eriogaster catax L.
 
 Farfalle notturne, lasiocampidi
 
+Eriogaster catax L.
 Coleoptera, Carabidae
+
+Coleotteri, carabidi
+
 Abax oblongus Dej.
 Calosoma inquisitor (L.)
 Calosoma sycophanta (L.)
@@ -1892,15 +1983,15 @@ Nebria crenatostriata Bassi
 Platynus cyaneus (Dej.)
 Poecilus kugelanni (Panz.)
 Trechus laevipes Jeann.
-
-Coleotteri, carabidi
-
 Coleoptera, Dysticidae
-Graphoderus bilineatus (Geer)
 
 Coleotteri acquatici
 
+Graphoderus bilineatus (Geer)
 Coleoptera, Buprestidae
+
+Coleotteri, buprestidi
+
 Anthaxia candens (Panz.)
 Anthaxia hungarica (Scop.)
 Anthaxia manca (L.)
@@ -1911,41 +2002,43 @@ Dicerca aenea (L.)
 Dicerca alni (Fischer)
 Dicerca berolinensis (Herbst)
 Dicerca furcata (Thunberg)
-Dicerca moesta (Fabr.)
-Eurythyrea austriaca (L.)
-Eurythyrea micans (Fabr.)
-
-Coleotteri, buprestidi
-
-26
+27
 
 451.1
 
-Ordinanza
-
 Nome scientifico
+
+Protezione della natura e del paesaggio
 
 Italiano
 
+Dicerca moesta (Fabr.)
+Eurythyrea austriaca (L.)
+Eurythyrea micans (Fabr.)
 Eurythyrea quercus (Hbst.)
 Poecilonota variolosa (Paykull)
 Scintillatrix dives (Guillebeau)
 Scintillatrix mirifica (Mulsant)
 Scintillatrix rutilans (Fabr.)
 Coleoptera, Scarabaeidae
-Oryctes nasicornis (L.)
-Osmoderma eremita (Scop.)
-Polyphylla fullo (L.)
 
 Coleotteri, scarabei
 
+Oryctes nasicornis (L.)
+Osmoderma eremita (Scop.)
+Polyphylla fullo (L.)
 Coleoptera, Lucanidae
-Lucanus cervus (L.)
 
 Coleotteri, lucanidi
+
+Lucanus cervus (L.)
+
 Cervo volante
 
 Coleoptera, Cerambycidae
+
+Coleotteri, cerambici
+
 Akimerus schaefferi (Laich.)
 Cerambyx cerdo L.
 Cerambyx miles Bonelli
@@ -1972,27 +2065,27 @@ Saperda punctata (L.)
 Saperda similis Laich.
 Tragosoma depsarium (L.)
 
-Coleotteri, cerambici
+28
+
+451.1
+
+Ordinanza
+
+Nome scientifico
+
+Italiano
 
 Hymenoptera, Formicidae
+
+Imenotteri, formiche
+
 Formica s.str. (rufa, aquilonia, lugubris,
 paralugubris, polyctena, pratensis,
 truncorum)
 Polyergus rufescens (Latr.)
 
-Imenotteri, formiche
 Formiche rosse dei boschi
 (del gruppo Formica rufa)
-
-27
-
-451.1
-
-Protezione della natura e del paesaggio
-
-Nome scientifico
-
-Italiano
 
 Vertebrata
 
@@ -2012,36 +2105,42 @@ Mammalia
 Mammiferi
 
 Insectivora
+
+Insettivori
+
 Crocidura leucodon (Hermann)
 Crocidura suaveolens (Pallas)
 Neomys anomalus Cabrera
 Neomys fodiens Pennant
 
-Insettivori
 Crocidura ventre bianco
 Crocidura minore
 Toporagno acquatico di Miller
 Toporagno d’acqua
 
 Rodentia
+
+Roditori
+
 Dryomys nitedula (Pallas)
 Micromys minutus (Pallas)
 Muscardinus avellanarius L.
-Chiroptera
 
-Roditori
 Driomio
 Topolino delle risaie
 Moscardino
+
+Chiroptera
+
 Chirotteri (pipistrelli) (tutte le specie)
 
-28
+29
 
 451.1
 
-Ordinanza
+Protezione della natura e del paesaggio
 
-Allegato 482
+Allegato 484
 (art. 20 cpv. 4)
 
 Elenco delle specie da proteggere a livello cantonale
@@ -2051,28 +2150,32 @@ Nome scientifico
 Italiano
 
 Angiospermae
-Bromus grossus DC.
-Caldesia parnassifolia (L.) Parl.
-Najas flexilis (Willd.) Rostk. & W.L.E.
-Schmidt
 
 Angiosperme
+
+Bromus grossus DC.
+Caldesia parnassifolia (L.) Parl.
+Najas flexilis (Willd.)
+Rostk. & W.L.E. Schmidt
+
 Forasacco del farro
 Mestolaccia minore
 Ranocchina flessibile
 
 Bryophyta
+
 Briofite (muschi, ecc.)
+
 Andreaea blyttii Schimp. ssp. angustata
 (Limpr.) Schultze-Mot. (=A. heinemannii)
 Andreaea rothii Web. & Mohr
 Atractylocarpus alpinus (Milde) Lindb.
 Barbula rigidula ssp. verbana
 (Nich.&Dix.) Podp.
-Bryum argenteum ssp. veronense (De
-Not.) Amann
-Buxbaumia viridis (Lam. & DC.) Moug. &
-Nestl.
+Bryum argenteum ssp. veronense
+(De Not.) Amann
+Buxbaumia viridis (Lam. & DC.)
+Moug. & Nestl.
 Dicranum viride (Sull. & Lesq.) Lindb.
 Distichophyllum carinatum Dix. & Nich.
 Frullania cesatiana De Not.
@@ -2091,18 +2194,18 @@ Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
 
-82
+84
+
+30
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 2000, in vigore dal 1° ago 2000
 (RU 2000 1869, 2001 1662).
 
-29
-
 451.1
 
-Nome scientifico
+Ordinanza
 
-Protezione della natura e del paesaggio
+Nome scientifico
 
 Italiano
 
@@ -2119,9 +2222,11 @@ Hirudo officinalis L.
 Sanguisuga
 
 Mollusca
-Helix pomatia L.
 
 Molluschi
+
+Helix pomatia L.
+
 Lumaca («di Borgogna»)
 
 Mammalia
@@ -2129,17 +2234,27 @@ Mammalia
 Mammiferi
 
 Insectivora
+
+Insettivori
+
 Erinaceus europaeus L.
 Soricidae, sp.
 
-Insettivori
 Riccio europeo
 Toporagni (tutte le specie)
 
 Rodentia
-Gliridae, sp.
 
 Roditori
+
+Gliridae, sp.
+
 Gliridi (tutte le specie)
 
-30
+31
+
+451.1
+
+32
+
+Protezione della natura e del paesaggio
