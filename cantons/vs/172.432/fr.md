@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.432"
 title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Strassen- und Flussbau festlegt"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/95466/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/95468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 -1-
 
 Règlement
-fixant les indemnités diverses et de déplacement
-à verser au personnel ouvrier et aux cantonniers du
+fixant les indemnités diverses et de déplacement à
+verser au personnel ouvrier et aux cantonniers du
 Service des routes et des cours d’eau
 du 17 décembre 1997
-
+______________________________________________________________
 Le Conseil d’Etat du canton du Valais
 vu les articles 25 et 26 de la loi du 12 novembre 1982 fixant le traitement des
 fonctionnaires et employés de l’Etat du Valais;
@@ -101,8 +101,7 @@ Le travail de nuit, de 20 h à 6 h, du samedi dès 18 h, du dimanche ou des jour
 fériés est compensé, en congé, à raison de 125 pour cent.
 
 172.432
--3Art. 52,3
-Permanence et service de piquet
+-3Art. 52,3,4 Permanence et service de piquet
 1
 La permanence peut s’assurer depuis le lieu de travail ou, lorsque la situation
 le permet, depuis le domicile du responsable.
@@ -119,33 +118,32 @@ L’indemnité est fixée à six francs par heure.
 2. un service d’attente
 L’ouvrier doit se tenir à disposition, à son domicile ou aux environs et doit
 être atteignable.
-Le temps de déplacement et d’intervention est compensé, en congé, à raison
-de 125 pour cent.
-L’indemnité est fixée à 1,25 franc par heure. Cette indemnité tombe en cas
-d’intervention.
 4
 Pour les cantonniers, lorsque la situation l’exige, un service d’attente ou de
-surveillance à domicile est organisé par secteur et planifié par le voyer
-d’arrondissement, selon une rotation.
+surveillance à domicile est organisé par secteur et planifié par le supérieur hiérarchique en appliquant le principe de rotation.
 5
-Une indemnité de piquet forfaitaire de 12,50 francs est versée au cantonnier
-qui assure le service d’attente à domicile, pour une durée de plus de huit heures, la nuit entre 20 heures et 6 heures.
-Une indemnité de service de piquet d'attente de 1,25 franc par heure est versée
-au cantonnier le samedi dès 6 heures, le dimanche, les jours fériés ou chômés
-jusqu'au prochain jour ouvrable à 6 heures.
+Pour les ouvriers et les cantonniers, une indemnité forfaitaire de piquet de 30
+francs par jour de travail ordinaire et de 48 francs par jour entier (24 heures)
+durant le week-end et les jours fériés ou chômés, est versée pour le service
+d’attente à domicile ou dans les environs de celui-ci. Pour les heures isolées,
+l’indemnité est de deux francs par heure.
 6
-Le cumul des compensations horaires et des indemnités prévues à l’article 5
-n’est pas autorisé.
+Le temps de déplacement et d’intervention est compensé, en congé, à raison
+de 125 pour cent. L’indemnité pour le service d’attente est comptabilisée également en cas d’intervention pendant le service de piquet.
 Art. 6
 Collation de nuit
 Le personnel ouvrier ainsi que les cantonniers occupés à des travaux spéciaux
 (déblaiement des neiges, sablage, salage, éboulement et autres), entre 20 h et
 6 h et en dehors d’un service de piquet, reçoit une indemnité unique et forfaitaire de six francs, pour un minimum de trois heures consécutives de travail.
-Art. 7
+Art. 74
 Habillement
 1
 L’Etat fournit gratuitement à l’ouvrier et au cantonnier les habits de travail
-nécessaires à l’accomplissement de sa fonction.
+nécessaires à l’accomplissement de sa fonction. L’ouvrier ou le cantonnier
+touche une indemnité forfaitaire annuelle de 100 francs pour s’équiper de
+chaussures de sécurité S3 conformes à la norme. Ce montant sera porté par le
+bénéficiaire, sur sa note de frais du mois d’octobre de chaque année. Les particularités et les exceptions seront traitées par la direction du Service des routes
+et des cours d’eau.
 2
 L’entretien des habits de travail est à la charge des ouvriers et des cantonniers.
 
@@ -183,6 +181,8 @@ modification du 7 juillet 1999; a.: art. 2, al. 1
 modification du 14 mars 2001: n.t.: art. 2, 5
 3
 modification du 15 octobre 2003 / 24 novembre 2004: n.t.: art. 5
+4
+modification du 23 avril 2008: n.t.: art. 5, 7
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -201,6 +201,8 @@ RO/VS 2001, 185
 1.7.1999
 1.1.2001
 
-BO No 49/2004
+RO/VS 2004, 274
+BO No 26/2008
 
 1.1.2005
+1.7.2008
