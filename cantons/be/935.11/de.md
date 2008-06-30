@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99843/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/99853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -102,9 +102,8 @@ Sitzplätzen,
 
 g
 
-Lokale von Vereinen, die nicht zum Eintrag ins Handelsregister verpflichtet sind, sofern nur
-Mitglieder sowie einzelne Gäste in deren Begleitung aufgenommen werden und das Lokal auf
-Rechnung des Vereins geführt wird,
+Lokale von Vereinen, sofern sie der Bewilligungsbehörde gemeldet sind und die in der
+Gastgewerbeverordnung umschriebenen Einschränkungen einhalten, [Fassung vom 21. 11. 2007]
 
 h
 
@@ -319,25 +318,16 @@ Freinächte.
 3 Die Gemeinden bestimmen die lokalen Freinächte.
 4 Anstelle der Freinacht kann eine Verlängerung der Öffnungszeit bewilligt werden.
 
-Art. 14
+Art. 14 [Fassung vom 21. 11. 2007]
 Überzeit
-1 Die Bewilligungsbehörde kann längere Öffnungszeiten bis spätestens 03.30 Uhr des folgenden Tages
+1 Die Bewilligungsbehörde kann für 24 frei wählbare Anlässe pro Jahr längere Öffnungszeiten bis
 
-bewilligen durch
-a
-
-höchstens 24 Verlängerungen für frei wählbare Anlässe oder
-
-b
-
-generelle Überzeit.
-
-2 Sie kann für besondere Veranstaltungen zusätzliche Einzelbewilligungen ausstellen.
-3 Die Bewilligungen für die frei wählbaren Verlängerungen
+spätestens 03.30 Uhr des folgenden Tages bewilligen.
+2 Die Bewilligungen für die frei wählbaren Anlässe
 
 a
 
-sind im voraus zu bezahlen,
+sind im Voraus zu bezahlen,
 
 b
 
@@ -347,6 +337,10 @@ c
 
 sind nicht auf einen anderen Betrieb übertragbar.
 
+3 Die Bewilligungsbehörde kann längere Öffnungszeiten bis spätestens 05.00 Uhr des folgenden Tages
+
+bewilligen durch zusätzliche Einzelbewilligungen für besondere Veranstaltungen oder durch generelle
+Überzeitbewilligungen.
 Art. 15
 Ausnahmen
 1 Keine Überzeitbewilligung ist erforderlich für
@@ -371,13 +365,11 @@ eingeladen werden.
 2 Autobahnrestaurants und Gastgewerbebetriebe auf Bahngebiet können ihre Öffnungszeiten im Rahmen
 
 der Bundesgesetzgebung frei wählen.
-3 Bei besonderen Veranstaltungen kann ausnahmsweise eine Verlängerung über 03.30 Uhr hinaus
+3 ... [Aufgehoben am 21. 11. 2007]
 
-bewilligt werden.
 IV. Sonderfälle
 Art. 16
 Degustationen
-
 1 Für Degustationen alkoholischer Getränke ist eine Bewilligung erforderlich. [Fassung vom 10. 4. 2000]
 2 Degustationen sind ohne zusätzliche Bewilligung zulässig
 
@@ -529,11 +521,11 @@ Vertreter zum Besuch des Betriebs ermächtigt sind.
 Art. 27
 Nichtraucherzonen
 Auf die Anliegen der Nichtraucherinnen und Nichtraucher ist Rücksicht zu nehmen, beispielsweise durch
-
 die Ausscheidung von Nichtraucherzonen.
 Art. 28
 Alkoholfreie Getränke
 Gastgewerbebetriebe mit Alkoholausschank haben mindestens drei alkoholfreie Getränke billiger
+
 anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge.
 Art. 29
 Alkoholabgabeverbote
@@ -556,23 +548,32 @@ d
 
 alkoholischer Getränke mittels Automaten, die öffentlich zugänglich sind.
 
-2 Den Gästen dürfen keine alkoholischen Getränke aufgedrängt werden; verboten ist es insbesondere,
+2 Zudem ist es verboten, [Absatz 2 Fassung vom 21. 11. 2007]
 
 a
 
-Animierdamen und -herren zu beschäftigen oder im Betrieb zu dulden;
+Trinkspiele durchzuführen,
 
 b
 
-das Personal zum Trinken mit den Gästen zu verpflichten oder dafür zu entlöhnen sowie
+alkoholische Getränke gratis oder zu einem festen Preis ohne Berücksichtigung der
+abgegebenen Menge abzugeben.
 
-c
+3 Den Gästen dürfen keine alkoholischen Getränke aufgedrängt werden; verboten ist es insbesondere,
 
-den Absatz alkoholischer Getränke mit Spielen oder Wettbewerben zu erhöhen.
+[Absatz 3 Fassung vom 21. 11. 2007]
 
-3 In alkoholfreien Gastgewerbebetrieben sind die Abgabe und der Konsum alkoholischer Getränke
+a
 
-verboten.
+Animierdamen und -herren zu beschäftigen oder im Betrieb zu dulden,
+
+b
+
+das Personal zum Trinken mit den Gästen zu verpflichten oder dafür zu entlöhnen.
+
+4 In alkoholfreien Gastgewerbebetrieben sind die Abgabe und der Konsum alkoholischer Getränke
+
+verboten. [Entspricht dem bisherigen Absatz 3]
 Art. 29a [Eingefügt am 12. 6. 2006]
 Werbeverbot
 Für das Werbeverbot gilt das Gesetz über Handel und Gewerbe (HGG [BSG 930.1]).
@@ -601,10 +602,12 @@ Lebensmittelpolizei eingehalten sind. [Fassung vom 10. 4. 2000]
 
 setzt die Bewilligungsbehörde zu deren Erlangung eine Frist von höchstens einem Jahr an. [Fassung vom
 10. 4. 2000]
-3 ... [Aufgehoben am 10. 4. 2000]
+3 Die Bewilligungsbehörde kann die Einräumung einer Frist gemäss Absatz 2 verweigern, wenn für den
+
+gleichen Betrieb innert der letzten fünf Jahre bereits einmal eine solche Frist eingeräumt worden war.
+[Fassung vom 21. 11. 2007]
 
 Art. 33–36
-
 ... [Aufgehoben am 10. 4. 2000]
 VII. Aufsicht und Verwaltungsmassnahmen
 Art. 37
@@ -644,23 +647,26 @@ f
 
 die Abgaben gemäss Artikel 41 trotz schriftlicher Mahnung nicht bezahlt worden sind.
 
-2 Beschwerden gegen Schliessungsverfügungen kommt keine aufschiebende Wirkung zu, sofern in der
+2 Sie kann zudem die befristete Schliessung des Betriebs bis zu drei Monaten verfügen, wenn die
 
-Verfügung nichts anderes angeordnet wird.
-Art. 39
+verantwortliche Person ihre Aufgaben nur ungenügend erfüllt. [Fassung vom 21. 11. 2007]
+3 In der Verfügung ist festzuhalten, ob die Schliessung gestützt auf Absatz 1 oder Absatz 2 erfolgt.
+
+[Eingefügt am 21. 11. 2007]
+4 Beschwerden gegen Schliessungsverfügungen gemäss Absatz 1 kommt keine aufschiebende Wirkung
+
+zu, sofern in der Verfügung nichts anderes angeordnet wird. [Eingefügt am 21. 11. 2007]
+Art. 39 [Fassung vom 21. 11. 2007]
 Vorläufige Schliessung
-1 Die Bewilligungsbehörde oder die Kontrollorgane können die vorläufige Schliessung eines Betriebs
+1 Die Gemeinde oder die Kontrollorgane können die vorläufige Schliessung eines Betriebs anordnen,
 
-verfügen, wenn Gefahr im Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
-2 Bei einer Schliessung durch die Kontrollorgane ist die Bewilligungsbehörde umgehend zu
+wenn Gefahr im Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
+2 Die Bewilligungsbehörde ist umgehend zu benachrichtigen.
+3 Diese hebt die Anordnung auf oder erlässt eine Verfügung gemäss Artikel 38 beziehungsweise 40.
 
-benachrichtigen.
-3 Diese entscheidet, ob der Betrieb geschlossen bleibt.
-
-Art. 40
+Art. 40 [Fassung vom 21. 11. 2007]
 Verwaltungszwang
-1 Die Bewilligungsbehörde kann im Rahmen von Artikel 1 Absatz 2 insbesondere folgendes verfügen:
-
+Die Bewilligungsbehörde kann im Rahmen von Artikel 1 Absatz 2 insbesondere Folgendes verfügen:
 a
 
 Auflagen wie das Schliessen von Fenstern oder das Beschränken der Verstärkerleistung,
@@ -687,26 +693,15 @@ Beschränken des Angebots,
 
 g
 
-Bereitstellen zusätzlicher Parkplätze oder eines Parkdiensts,
+Bereitstellen zusätzlicher Parkplätze oder eines Parkdienstes,
 
 h
 
-Erlangen einer Ausbildung gemäss Artikel 20 oder der Besuch von Fachkursen.
+Erlangen einer Ausbildung gemäss Artikel 20 oder Besuch von Fachkursen,
 
-2 Sind die Störungen auf ein Fehlverhalten der verantwortlichen Person zurückzuführen, kann sie ferner
+i
 
-folgendes verfügen:
-a
-
-Ermahnen,
-
-b
-
-befristetes Schliessen des Betriebs bis zu drei Monaten oder
-
-c
-
-endgültiges Schliessen des Betriebs.
+Bereitstellen eines Ordnungsdienstes.
 
 VIII. Abgaben
 Art. 41
@@ -787,6 +782,7 @@ Nachforderung
 1 Werden diesem Gesetz unterstellte Tätigkeiten ohne die erforderlichen Bewilligungen ausgeübt, wird die
 
 Abgabe nachträglich erhoben.
+
 2 Zusätzlich zur Abgabe kann eine Strafabgabe bis zum fünffachen des ordentlichen Betrags erhoben
 
 werden.
@@ -828,7 +824,7 @@ und des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21]
 
 Art. 49
 Strafbestimmungen [Fassung vom 10. 4. 2000]
-1 Mit Busse von 20 Franken [Fassung vom 10. 4. 2000] bis 20 000 Franken wird bestraft, wer
+1 Mit Busse von 200 Franken [Fassung vom 21. 11. 2007] bis 20 000 Franken wird bestraft, wer
 
 a
 
@@ -850,30 +846,28 @@ die gestützt auf die Artikel 38 bis 40 getroffenen Anordnungen missachtet,
 e
 
 den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer gültigen
-Überzeitbewilligung zu sein, oder
+Überzeitbewilligung zu sein.
 
 f
 
-als Gast einen Gastgewerbebetrieb zur Schliessungsstunde nicht verlassen hat.
+... [Aufgehoben am 21. 11. 2007]
 
-2 In schweren Fällen kann auf Busse bis zu 50 000 Franken erkannt werden. [Fassung vom 14. 12. 2004]
-3 In besonders leichten Fällen kann auf Strafe verzichtet werden.
+2 Mit Busse von 20 Franken bis 2000 Franken wird bestraft, wer als Gast einen Gastgewerbebetrieb zur
+
+Schliessungsstunde nicht verlassen hat. [Fassung vom 21. 11. 2007]
+3 ... [Aufgehoben am 21. 11. 2007]
 
 Art. 50
-Widerhandlungen im Geschäftsbetrieb
-1 Ist die Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder
-
-Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Kosten und Abgaben.
-2 Im Strafverfahren stehen ihr die Rechte einer Partei zu.
-
-Art. 51
+... [Aufgehoben am 21. 11. 2007]
+Art. 51 [Fassung vom 21. 11. 2007]
 Orientierungen
-1 Dem örtlich zuständigen Regierungsstatthalteramt ist von allen gestützt auf die vorliegende
 
-Gesetzgebung ausgefällten Strafurteilen Kenntnis zu geben.
-2 Beim Vollzug dieses Gesetzes erlangte Daten dürfen, soweit sie die Empfänger für die Erfüllung ihrer
+1 Die gestützt auf die vorliegende Gesetzgebung ausgefällten Strafurteile sind dem örtlich zuständigen
 
-gesetzlichen Aufgaben benötigen, weitergegeben werden an
+Regierungsstatthalteramt mitzuteilen.
+2 Beim Vollzug dieses Gesetzes erlangte Daten dürfen, soweit sie die Empfängerinnen und Empfänger für
+
+die Erfüllung ihrer gesetzlichen Aufgaben benötigen, weitergegeben werden an
 a
 
 andere mit dem Vollzug des Gastgewerbegesetzes befasste Behörden,
@@ -888,11 +882,11 @@ die eidgenössische Alkoholverwaltung,
 
 d
 
-das kantonale Amt für Industrie, Gewerbe und Arbeit,
+mit dem Vollzug des Arbeits- und des Ausländerrechts befasste kantonale Stellen,
 
 e
 
-das kantonale Amt für Berufsbildung,
+mit der Berufsbildung befasste kantonale Stellen,
 
 f
 
@@ -902,7 +896,10 @@ g
 
 die Strafverfolgungsbehörden.
 
-3 Die Bewilligungsbehörde ist für die im Alkoholgesetz vorgeschriebenen Mitteilungen zuständig.
+3 Die Eröffnung oder die Übernahme eines Betriebs sowie die Durchführung eines Anlasses dürfen zudem
+
+den Steuerbehörden mitgeteilt werden.
+4 Die Bewilligungsbehörde ist für die im Alkoholgesetz vorgeschriebenen Mitteilungen zuständig.
 
 X. Übergangs- und Schlussbestimmungen
 Art. 52
@@ -968,3 +965,5 @@ BAG 00–74, in Kraft am 1. 12. 2000
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 12.6.2006 G
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
+21.11.2007 G
+BAG 08–51, in Kraft am 1. 7. 2008
