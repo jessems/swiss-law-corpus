@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27042/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/27044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ du 15 novembre 1996
 sur le droit de cité fribourgeois (LDCF)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’article 44 de la Constitution fédérale ;
+Vu l’article 38 de la Constitution fédérale du 18 avril 1999 ;
 Vu la loi fédérale du 29 septembre 1952 sur l’acquisition et la perte de la
 nationalité suisse (loi sur la nationalité) ;
-Vu l’article 45 de la Constitution du canton de Fribourg du 7 mai 1857 ;
+Vu l’article 69 al. 2 et 3 de la Constitution du canton de Fribourg du
+16 mai 2004 ;
 Vu le message du Conseil d’Etat du 8 octobre 1996 ;
 Sur la proposition de cette autorité,
 
@@ -29,8 +30,8 @@ Dispositions générales
 Art. 1
 Objet
 La présente loi règle, sous réserve des dispositions fédérales, les conditions
-d’acquisition et de perte des droits de cité cantonal et communal ainsi que
-la procédure y relative.
+d’acquisition et de perte des droits de cité cantonal et communal et du
+statut de bourgeois, ainsi que la procédure y relative.
 Art. 2
 Modes d’acquisition et de perte des droits de cité
 Le droit de cité cantonal et le droit de cité communal s’acquièrent et se
@@ -40,7 +41,6 @@ la loi sur la nationalité ;
 b) par décision de l’autorité fédérale ;
 c) par décision de l’autorité cantonale ;
 d) par décision de l’autorité communale.
-
 1
 
 Droit de cité fribourgeois – L
@@ -54,7 +54,8 @@ parents étrangers ayant immigré, de même que l’enfant entré en Suisse
 dans la mesure où il a accompli dans notre pays la plus grande partie de sa
 scolarité obligatoire.
 2 Le droit de cité fribourgeois comprend les droits de cité cantonal et
-communal.
+communal, ainsi que le statut de bourgeois dans les communes ayant des
+biens bourgeoisiaux.
 CHAPITRE II
 Acquisition du droit de cité fribourgeois
 SECTION 1
@@ -65,8 +66,11 @@ L’acquisition du droit de cité fribourgeois par le seul effet de la loi est
 régie par la loi sur la nationalité et le code civil suisse, sous réserve de
 l’article 5.
 Art. 5
+
 Enfant trouvé
+
 1 L’enfant de filiation inconnue trouvé sur le territoire du canton acquiert,
+
 outre le droit de cité cantonal, le droit de cité de la commune dans laquelle
 il a été recueilli.
 2 Sur rapport de la Direction compétente en matière de naturalisations 1) (ciaprès : la Direction), le Conseil d’Etat constate le droit de cité fribourgeois.
@@ -78,40 +82,73 @@ A. Naturalisation
 Art. 6
 
 Conditions
-a) pour les étrangers
-Le droit de cité fribourgeois peut être accordé à l’étranger :
-a) s’il remplit les conditions du droit fédéral ;
+a) Conditions générales pour l’étranger
+1 Le droit de cité fribourgeois peut être accordé à l’étranger :
 2
 
 Droit de cité fribourgeois – L
 
 114.1.1
 
+a)
 b)
 c)
 d)
 e)
-f)
 
+s’il remplit les conditions du droit fédéral ;
 s’il remplit les conditions de résidence prévues à l’article 8 ;
-si une commune du canton le reçoit au nombre de ses ressortissants ;
-s’il a avec le canton des attaches qui témoignent de son intégration ;
-s’il est prêt à remplir ses obligations publiques ;
-s’il n’a pas été condamné pour une infraction grave au cours des cinq
-ans qui précèdent le dépôt de sa requête ;
-g) s’il jouit d’une bonne réputation.
+si une commune du canton lui accorde son droit de cité communal ;
+s’il remplit ses obligations publiques ou se déclare prêt à les remplir ;
+si, au cours des cinq ans qui précèdent le dépôt de la requête, il n’a pas
+été condamné pour une infraction révélatrice d’un manque de respect
+de l’ordre juridique ;
+f) s’il jouit d’une bonne réputation ;
+g) s’il remplit les conditions d’intégration.
+2 Les conditions de naturalisation s’étendent au conjoint et aux enfants du
+requérant. Pour de justes motifs, des exceptions peuvent être faites.
+Art. 6a
+
+b) Conditions d’intégration
+
+1 Le droit de cité fribourgeois peut être accordé au requérant qui en fait la
+
+demande s’il s’est intégré à la communauté suisse et fribourgeoise.
+
+2 La notion d’intégration comprend notamment les éléments suivants :
+
+a) la participation à la vie économique, sociale et culturelle ;
+b) l’observation de règles de comportement permettant une vie en société
+sans conflit ;
+c) le respect des principes constitutionnels fondamentaux et du mode de
+vie en Suisse ;
+d) la capacité de s’exprimer dans une des langues officielles du canton ;
+e) des connaissances appropriées de la vie publique et politique.
+3 Les autorités compétentes apprécient la notion d’intégration au regard
+des capacités personnelles du requérant.
 Art. 7
-b) pour les Confédérés
+
+c) Conditions pour les Confédérés
+
 1 Le Confédéré peut demander le droit de cité fribourgeois s’il remplit les
+
 conditions de l’article 6 let. b à g.
 2 Ses enfants mineurs sont compris dans la naturalisation ; dès 16 ans, leur
 consentement écrit est requis. L’assentiment du représentant légal est
 nécessaire si le requérant n’exerce pas l’autorité parentale.
 Art. 8
-c) de résidence
+d) Conditions de résidence
 1 Le requérant doit avoir été domicilié dans le canton pendant trois ans au
 moins, dont deux au cours des cinq ans précédant le dépôt de la requête.
-2 S’il s’agit d’un étranger de la deuxième génération, il doit avoir été
+3
+
+Droit de cité fribourgeois – L
+
+114.1.1
+
+2 S’il
+
+s’agit d’un étranger de la deuxième génération, il doit avoir été
 domicilié dans le canton ou dans un des cantons désignés par le règlement
 d’exécution deux ans en tout, dont un an au cours des deux ans précédant
 le dépôt de la demande.
@@ -124,103 +161,82 @@ de résidence totale.
 5 En principe, le requérant doit résider dans le canton pendant la durée de
 la procédure ; s’il s’agit d’un étranger de la deuxième génération, il doit
 résider en Suisse.
+6 Les communes ne peuvent fixer des conditions de résidence sur le
+territoire communal supérieures à trois années.
+Art. 8a
+e) Titre de séjour
+Le requérant qui dépose une demande de naturalisation doit être au
+bénéfice d’un permis d’établissement, d’un permis de séjour ou d’un titre
+de séjour pour personnel diplomatique ou international.
+2 Pour les personnes bénéficiaires d’une admission provisoire, des
+exceptions peuvent être accordées dans le cas de requérants mineurs ou de
+jeunes adultes en formation, afin que leur avenir professionnel ne soit pas
+pénalisé. Des motifs humanitaires peuvent également justifier des
+exceptions.
+1
+
+Art. 8b
+
+f) Enfants mineurs
+
+1 Les enfants mineurs du requérant sont compris dans sa naturalisation ;
+
+dès 16 ans, leur consentement écrit est requis. L’assentiment du
+représentant légal est nécessaire si le requérant n’exerce pas l’autorité
+parentale.
+2 Une personne mineure peut déposer une demande de naturalisation à titre
+individuel dès l’âge de 14 ans. Le consentement de son représentant légal
+est toutefois nécessaire.
 Art. 9
 
 Procédure ordinaire
 a) Dépôt de la demande
 Le requérant à la naturalisation introduit sa demande auprès du Service de
 l’état civil et des naturalisations (ci-après : le Service) au moyen de la
-formule de demande d’autorisation fédérale de naturalisation, complétée
-des documents désignés par le règlement d’exécution.
-3
-
-Droit de cité fribourgeois – L
-
-114.1.1
-
-Art. 10
-b) Enquêtes et préavis communal
-1 Dès réception de la demande, le Service requiert de la Police cantonale un
-rapport d’enquête sur la situation du requérant et le préavis de la commune
-dont le droit de cité est sollicité.
-2 Le Service procède en outre au contrôle des données d’état civil du
-requérant.
-Art. 11
-c) Préavis cantonal
-Sitôt en possession du rapport d’enquête et du préavis communal, le
-Service émet un préavis et adresse le dossier à l’autorité fédérale en vue de
-la délivrance de l’autorisation fédérale de naturalisation.
-Art. 12
-d) Examen par le Conseil d’Etat
-Lorsque l’autorisation fédérale de naturalisation a été délivrée au
-requérant, le Service s’assure que le droit de cité communal lui a été
-accordé et prépare le dossier en vue de son examen par le Conseil d’Etat.
-Art. 13
-e) Décision de naturalisation par le Grand Conseil
-1 Sur la proposition du Conseil d’Etat, le dossier est soumis au Grand
-Conseil sous la forme d’un projet de décret.
-2 La Commission des naturalisations du Grand Conseil examine
-préalablement le dossier et entend le requérant.
-3 Sur rapport de la Commission des naturalisations, le Grand Conseil
-décide de l’octroi du droit de cité cantonal.
-Art. 14
-
-Procédure simplifiée
-a) pour les étrangers de la deuxième génération
-Pour l’étranger de la deuxième génération, la procédure ordinaire est
-applicable, sous réserve des dispositions suivantes :
-a) la Commission des naturalisations du Grand Conseil peut renoncer à
-entendre le requérant ;
-b) les dispositions relatives au denier de naturalisation et à l’autorité
-compétente pour décider du droit de cité communal sont réservées.
-Art. 15
-b) pour les Confédérés
-Pour le Confédéré, la procédure ordinaire est applicable, sous réserve des
-dispositions suivantes :
-
 4
 
 Droit de cité fribourgeois – L
 
 114.1.1
 
-a) la délivrance de l’autorisation fédérale de naturalisation n’est pas
-requise ;
-b) la Commission des naturalisations du Grand Conseil peut renoncer à
-entendre le requérant ;
-c) le Service peut renoncer au rapport d’enquête ;
-d) les dispositions relatives au denier de naturalisation et à l’autorité
-compétente pour décider du droit de cité communal sont réservées.
-Art. 16
-Entrée en force
-L’acquisition du droit de cité fribourgeois prend effet à la date de
-l’adoption du décret par le Grand Conseil.
-Art. 17
-Acte de naturalisation
-Sitôt la naturalisation accordée par le Grand Conseil, le Conseil d’Etat
-délivre au nouveau citoyen un acte de naturalisation.
-Art. 18
+formule de demande d’autorisation fédérale de naturalisation, complétée
+des documents désignés par le règlement d’exécution.
+Art. 10
+b) Enquête et vérification des données d’état civil
+1 Dès réception de la demande, le Service établit un rapport d’enquête sur
+la situation du requérant. Il est habilité à récolter les renseignements utiles
+à la constatation de la réalisation des conditions de naturalisation. Il peut
+requérir la coopération de la Police cantonale, des polices communales et
+des services administratifs des communes ou des districts.
+2 L’enquête sur la situation du requérant porte notamment sur les points
+suivants :
+a) la situation personnelle, sociale, professionnelle et familiale ;
+b) la situation scolaire ;
+c) les antécédents judiciaires et les données de police ;
+d) le respect des obligations publiques ;
+e) les connaissances linguistiques et le respect du mode de vie en Suisse.
+3 Le Service procède également à la vérification des données d’état civil du
+requérant. L’enregistrement dans la banque de données de l’état civil
+(Infostar) ne peut être effectué qu’après contrôle des données d’état civil.
+Le cas échéant, les documents d’identité produits peuvent être soumis à la
+procédure d’authentification.
+Art. 11
+c) Décision communale
+Sitôt l’enquête administrative et les vérifications d’état civil effectuées, le
+Service transmet la demande de naturalisation à l’autorité communale, en
+vue de la décision d’octroi du droit de cité communal.
+Art. 11a d) Autorisation fédérale de naturalisation
+Lorsque le droit de cité communal a été accordé, le Service transmet la
+demande de naturalisation à l’autorité fédérale avec le préavis du canton,
+en vue de la délivrance de l’autorisation fédérale de naturalisation.
+Art. 12
 
-Redevances
-a) Denier
-1 Le denier cantonal de naturalisation est de 10 000 francs au plus.
-2 Pour l’étranger de la deuxième génération et le Confédéré :
-a) le denier cantonal ne peut dépasser 2000 francs s’il est âgé de plus de
-25 ans au jour du dépôt de la demande de naturalisation ;
-b) il n’est pas perçu de denier s’il est âgé de 25 ans ou moins au jour du
-dépôt de la demande de naturalisation.
-3 En cas de retrait ou de rejet de la demande, le denier versé par le
-requérant est remboursé.
-4 Le denier communal de naturalisation ne peut dépasser les limites du
-denier cantonal.
-5 Le denier cantonal est fixé par le Conseil d’Etat.
-6 Il est tenu compte, dans chaque cas, de la situation de fortune et des
-revenus du requérant.
-Art. 19
-b) Emoluments
-1 Un émolument administratif peut être perçu par l’Etat et les communes.
-2 En cas de retrait, de renvoi ou de rejet de la demande, l’émolument reste
-dû pour les étapes de la procédure effectuées.
+e) Examen par le Conseil d’Etat
+
+1 Après la délivrance du droit de cité communal et l’octroi de l’autorisation
+
+fédérale de naturalisation, le dossier est transmis au Conseil d’Etat, en vue
+de son examen.
 
 5
 
@@ -228,21 +244,112 @@ Droit de cité fribourgeois – L
 
 114.1.1
 
+2 Le Conseil d’Etat transmet le dossier au Grand Conseil, sous la forme
+
+d’un projet de décret. Le Conseil d’Etat peut délivrer un préavis à
+l’intention du Grand Conseil.
+
+Art. 13
+f) Décision de naturalisation par le Grand Conseil
+La Commission des naturalisations du Grand Conseil examine
+préalablement le dossier et entend le requérant. Elle établit un préavis à
+l’intention du Grand Conseil.
+2 Le Grand Conseil décide de l’octroi du droit de cité cantonal et de la
+nationalité suisse.
+3 Si la Commission des naturalisations du Grand Conseil émet un préavis
+négatif en vue d’une décision formelle de refus, un projet de décision
+motivée est élaboré et soumis au Grand Conseil.
+4 Si le Grand Conseil refuse une demande de naturalisation contre le
+préavis de sa Commission, une décision motivée est rédigée par le
+Secrétariat du Grand Conseil. Les délibérations du Grand Conseil font
+partie intégrante de la décision.
+1
+
+Art. 13a
+
+g) Publication du décret
+
+1 Le décret de naturalisation du Grand Conseil est publié dans la Feuille
+
+officielle. Il ne fait pas l’objet d’une publication électronique.
+
+2 La réglementation relative à la publication des actes officiels est pour le
+
+surplus applicable.
+Art. 14
+
+Procédure simplifiée
+a) pour les étrangers de la deuxième génération
+Pour l’étranger de la deuxième génération, la procédure ordinaire est
+applicable. La Commission des naturalisations du Grand Conseil peut
+toutefois renoncer à entendre le requérant.
+Art. 15
+b) pour les Confédérés
+Pour le Confédéré, la procédure ordinaire est applicable, sous réserve des
+dispositions suivantes :
+a) la délivrance de l’autorisation fédérale de naturalisation n’est pas
+requise ;
+b) la Commission des naturalisations du Grand Conseil peut renoncer à
+entendre le requérant ;
+c) le Service peut renoncer au rapport d’enquête ;
+
+6
+
+Droit de cité fribourgeois – L
+
+114.1.1
+
+d) …
+Art. 16
+Entrée en force
+L’acquisition du droit de cité fribourgeois prend effet à la date de
+l’adoption du décret par le Grand Conseil.
+Art. 17
+Acte de naturalisation
+Sitôt la naturalisation accordée par le Grand Conseil, le Conseil d’Etat
+délivre au nouveau citoyen un acte de naturalisation, qui lui est remis lors
+de la réception officielle.
+Art. 17a Réception officielle
+1 Après l’adoption du décret de naturalisation, le Service invite les
+nouveaux citoyens à une réception officielle.
+2 Le nouveau citoyen est invité à prendre, devant le Conseil d’Etat ou son
+représentant, l’engagement suivant :
+Je m’engage à être fidèle à la Constitution fédérale et à la Constitution
+cantonale ; je m’engage à maintenir et à défendre en toute occasion, en
+loyal et fidèle Confédéré, les droits, les libertés et l’indépendance de ma
+nouvelle patrie et à la servir dignement.
+3 Le Conseil d’Etat arrête les détails de la réception officielle.
+Art. 18
+…
+
+Redevances
+
+Art. 19
+Emoluments
+1 Un émolument administratif peut être perçu par l’Etat et les communes.
+2 En cas de retrait, de renvoi ou de rejet de la demande, l’émolument reste
+dû pour les étapes de la procédure effectuées.
 Art. 20
-c) Délais de paiement
-1 Le denier et l’émolument administratif cantonaux sont versés au Service
-avant le début de la session du Grand Conseil.
+Délais de paiement
+1 L’émolument administratif est versé au Service avant le début de la
+session du Grand Conseil.
 2 En cas de non-paiement dans les délais, la demande de naturalisation est
 retirée de l’ordre du jour du Grand Conseil.
 3 Une dérogation peut être accordée par le Service sur demande écrite et
 motivée du requérant.
+
+7
+
+Droit de cité fribourgeois – L
+
+114.1.1
+
 B. Réintégration de Confédérés
 Art. 21
 Conditions
-1 Le Confédéré qui a perdu le droit de cité fribourgeois par mariage ou qui
-a été contraint de le perdre peut en tout temps, sur demande adressée au
-Service, être réintégré dans son ancien droit de cité.
-2 La commune d’origine est consultée.
+Le Confédéré qui a perdu le droit de cité fribourgeois par mariage ou pour
+toute autre raison peut en tout temps, sur demande adressée au Service,
+être réintégré dans son ancien droit de cité.
 Art. 22
 Autorité compétente
 La réintégration dans le droit de cité fribourgeois est accordée par le
@@ -258,12 +365,16 @@ La décision de réintégration est soumise à émolument.
 SECTION 3
 Acquisition par décision de l’autorité fédérale
 Art. 25
-1 La réintégration d’étrangers et la naturalisation facilitée relèvent de
+La réintégration d’étrangers et la naturalisation facilitée relèvent de
 l’autorité fédérale.
-2 Le Service est compétent pour donner à l’autorité fédérale les préavis
-prévus par les articles 25 et 32 de la loi sur la nationalité.
+2 Le Service est compétent pour :
+a) donner à l’autorité fédérale les préavis prévus par les articles 25 et 32
+de la loi sur la nationalité ;
+b) recourir contre les décisions de naturalisation facilitée prononcées en
+application du droit fédéral.
+1
 
-6
+8
 
 Droit de cité fribourgeois – L
 
@@ -280,22 +391,24 @@ droit de la famille sont réglés par la loi sur la nationalité et le code civi
 suisse.
 Art. 27
 En vertu du droit cantonal
-1 Le Fribourgeois perd son droit de cité fribourgeois par naturalisation dans
-un autre canton, sous réserve d’une déclaration contraire dans les six mois
-qui suivent la communication de l’octroi de son nouveau droit de cité au
-Service.
-2 Le Service informe la personne ayant acquis par naturalisation le droit de
-cité d’un autre canton de son droit de conserver le droit de cité
-fribourgeois.
+1 Le Fribourgeois qui acquiert le droit de cité d’un autre canton par
+naturalisation garde son droit de cité fribourgeois, à moins qu'il n'ait signé
+une déclaration de renonciation avant le prononcé de sa naturalisation.
+2 Le Service prend acte de la renonciation au droit de cité fribourgeois et
+procède aux mises à jour nécessaires.
 SECTION 2
 Perte par décision de l’autorité
 A. Libération
 Art. 28
+
 Nationalité suisse
+
 1 La libération du droit de cité fribourgeois liée à celle de la nationalité
+
 suisse est régie par la loi sur la nationalité.
 2 Le Conseil d’Etat prononce la libération du droit de cité fribourgeois et
 de la nationalité suisse.
+
 Art. 29
 Droit de cité fribourgeois
 1 Le Fribourgeois possédant également un droit de cité d’un autre canton
@@ -303,7 +416,8 @@ peut demander la libération de son droit de cité fribourgeois.
 2 Les enfants mineurs soumis à l’autorité parentale du requérant sont
 compris dans sa libération ; les enfants de plus de 16 ans ne le sont
 toutefois que s’ils y consentent par écrit.
-7
+
+9
 
 Droit de cité fribourgeois – L
 
@@ -323,46 +437,55 @@ La libération du droit de cité fribourgeois prend effet à la notification de
 l’acte de libération.
 B. Annulation et retrait
 Art. 32
-La perte du droit de cité fribourgeois par l’annulation ou le retrait de la
+1 La perte du droit de cité fribourgeois par l’annulation ou le retrait de la
 nationalité suisse est régie par la loi sur la nationalité.
+2 Le Grand Conseil est compétent, en application de l’article 41 al. 2 de la
+loi sur la nationalité, pour annuler la naturalisation ordinaire octroyée.
 CHAPITRE IV
 Droit de cité communal
 SECTION 1
 Acquisition
 A. Acquisition par un étranger au canton
 Art. 33
-Préavis communal
-1 Le conseil communal est compétent pour délivrer le préavis communal
-prévu aux articles 10 et 21 de la présente loi.
-2 S’il délivre un préavis négatif, le conseil communal en donne les raisons.
-3 S’il délivre un préavis favorable, le conseil communal présente le dossier
-du requérant à la prochaine séance de l’assemblée communale ou du
-conseil général, en vue de l’octroi du droit de cité communal.
 
-8
+Autorité compétente
+
+1 Le conseil communal décide de l’octroi du droit de cité communal.
+2 Les décisions de refus doivent être motivées.
+3 Le Conseil d’Etat fixe les règles relatives au traitement de la demande et
+
+à la motivation de la décision.
+
+10
 
 Droit de cité fribourgeois – L
 
 114.1.1
 
 Art. 34
-Audition du requérant
-1 La commune veille à ce que le requérant soit entendu par une autorité
-communale ou une délégation, afin de s’assurer de son intégration.
-2 Elle peut renoncer à entendre l’étranger de deuxième génération et le
-Confédéré.
+Audition par une commission des naturalisations
+1 Chaque commune institue une commission des naturalisations dont les
+membres sont élus par l’assemblée communale ou le conseil général pour
+la durée de la période administrative. La commission des naturalisations
+doit comprendre entre cinq et onze membres choisis parmi les citoyens
+actifs domiciliés dans la commune.
+2 La commune veille à ce que tout requérant soit entendu par la
+commission des naturalisations, afin de s’assurer de son intégration. Elle
+peut renoncer à entendre le Confédéré qui demande le droit de cité.
+3 La commission des naturalisations émet un préavis à l’intention du
+conseil communal.
 Art. 35
+…
+
 Décision
-1 L’assemblée communale ou le conseil général décide de l’octroi du droit
-de cité communal.
-2 Pour un étranger de la deuxième génération ou un Confédéré, le conseil
-communal décide de l’octroi du droit de cité communal.
-3 Le montant du denier de naturalisation est mentionné au procès-verbal
-des délibérations, dont un extrait est communiqué au Service.
+
 B. Acquisition par un Fribourgeois
 Art. 36
+
 Principe
+
 1 Le citoyen d’une commune fribourgeoise peut demander le droit de cité
+
 d’une autre commune du canton.
 2 Ses enfants mineurs sont compris dans sa naturalisation. Dès 16 ans, leur
 consentement écrit est requis. L’assentiment du représentant légal est
@@ -375,12 +498,11 @@ de l’octroi du droit de cité communal.
 2 L’acquisition du droit de cité communal prend effet à la date de son
 octroi par l’autorité communale.
 Art. 38
-Denier et communication
-Le denier de naturalisation perçu par la commune ne peut dépasser 500
-francs. Il est mentionné dans le procès-verbal des délibérations, dont un
-extrait est communiqué au Service.
+…
 
-9
+Denier et communication
+
+11
 
 Droit de cité fribourgeois – L
 
@@ -408,10 +530,22 @@ Service.
 Art. 41
 Gratuité
 La procédure de libération du droit de cité communal est gratuite.
+SECTION 3
+Incidence sur le statut de bourgeois
+Art. 41a
+Dans les communes ayant des biens bourgeoisiaux, le droit de cité
+communal emporte également le statut de bourgeois.
+
+12
+
+Droit de cité fribourgeois – L
+
+114.1.1
+
 CHAPITRE V
-Droit de cité d’honneur et bourgeoisie d’honneur
+Droit de cité d’honneur cantonal et communal
 Art. 42
-Droit de cité d’honneur
+Droit de cité d’honneur cantonal
 1 Le Grand Conseil peut accorder, gratuitement et à titre honorifique, le
 droit de cité d’honneur à l’étranger au canton qui a rendu des services
 signalés ou qui s’est distingué par des mérites exceptionnels.
@@ -419,29 +553,43 @@ signalés ou qui s’est distingué par des mérites exceptionnels.
 dans le cadre d’une procédure de naturalisation. A défaut, il est personnel,
 intransmissible et ne comporte aucune suite d’état civil.
 Art. 43
-Bourgeoisie d’honneur
-1 L’assemblée communale ou le conseil général peut accorder, gratuitement
-et à titre honorifique, la bourgeoisie d’honneur à l’étranger à la commune
-10
+
+Droit de cité d’honneur communal
+
+1 La commune peut accorder, gratuitement et à titre honorifique, le droit de
+
+cité d’honneur communal à l’étranger à la commune qui a rendu des
+services signalés ou qui s’est distingué par des mérites exceptionnels. Les
+articles 33 et 34 sont applicables par analogie.
+2 Le droit de cité d’honneur communal ne comporte des suites d’état civil
+qu’à l’égard d’une personne déjà originaire d’une commune fribourgeoise.
+3 Le droit de cité d’honneur communal accordé à un Confédéré ou à un
+étranger ne comporte des suites d’état civil que dans le cadre d’une
+procédure de naturalisation. A défaut, il est personnel et intransmissible.
+CHAPITRE VI
+Constatation et voies de droit
+Art. 44
+
+Constatation de droit
+
+1 La Direction statue sur les cas douteux de nationalité suisse (art. 49 de la
+
+loi sur la nationalité).
+2 Elle statue en outre sur les cas douteux de droit de cité fribourgeois.
+3 La commune concernée est consultée.
+
+Art. 44a Voies de droit
+1 Les décisions de refus rendues par le conseil communal en application de
+la présente loi sont sujettes à recours auprès du préfet.
+2 Les décisions de refus rendues par le Grand Conseil en application de la
+présente loi sont sujettes à recours auprès du Tribunal cantonal.
+
+13
 
 Droit de cité fribourgeois – L
 
 114.1.1
 
-qui a rendu des services signalés ou qui s’est distingué par des mérites
-exceptionnels.
-2 Le bourgeoisie d’honneur ne comporte des suites d’état civil qu’à l’égard
-d’une personne déjà originaire d’une commune fribourgeoise.
-3 La bourgeoisie d’honneur accordée à un Confédéré ou à un étranger ne
-comporte des suites d’état civil que dans le cadre d’une procédure de
-naturalisation. A défaut, elle est personnelle et intransmissible.
-CHAPITRE VI
-Constatation de droit
-Art. 44
-1 La Direction statue sur les cas douteux de nationalité suisse (art. 49 de la
-loi sur la nationalité).
-2 Elle statue en outre sur les cas douteux de droit de cité fribourgeois.
-3 La commune concernée est consultée.
 CHAPITRE VII
 Dispositions finales
 Art. 45
@@ -459,13 +607,6 @@ la naturalisation et la renonciation à la nationalité fribourgeoise (RSF
 114.1.11) ;
 c) l’arrêté du 14 septembre 1954 concernant le droit de cité de la femme
 et des enfants suisses d’un étranger naturalisé (RSF 114.1.12) ;
-
-11
-
-Droit de cité fribourgeois – L
-
-114.1.1
-
 d) l’arrêté du 30 mars 1965 concernant le droit de cité de la femme suisse
 d’un étranger qui obtient la naturalisation facilitée dans le canton de
 Fribourg (RSF 114.1.13) ;
@@ -486,4 +627,10 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fi
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er juillet 1997 (ACE 8.4.1997).
 
-12
+14
+
+Droit de cité fribourgeois – L
+
+114.1.1
+
+15
