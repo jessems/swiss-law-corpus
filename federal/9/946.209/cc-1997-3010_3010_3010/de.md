@@ -4,8 +4,8 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone"
 lang: "de"
-version: "2004-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20041115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20041115-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209
 
-vom 8. Dezember 1997 (Stand am 9. November 2004)
+vom 8. Dezember 1997 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -29,7 +29,7 @@ Warenverkauf und Warenausfuhr
 und dazugehörigem Material jeglicher Art, einschliesslich Waffen und Munition,
 militärische Fahrzeuge und Ausrüstungsgüter, paramilitärische Ausrüstungsgüter
 und dazugehörige Ersatzteile, nach Sierra Leone sind untersagt.
-2 Das Staatssekretariat für Wirtschaft (seco) kann den Verkauf und den Export von
+2 Das Staatssekretariat für Wirtschaft (SECO) kann den Verkauf und den Export von
 
 Rüstungsgütern und dazugehörigem Material nach Absatz 1 bewilligen:
 a.
@@ -63,7 +63,9 @@ Fassung gemäss Ziff. I der V vom 20. März 2000 (AS 2000 1118).
 [AS 1973 108. AS 1998 794 Art. 44]. Siehe heute das BG vom 13. Dez. 1996
 (SR 514.51).
 5
-SR 732.0
+[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang I Ziff. 1].
+Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 6
 SR 946.202
 
@@ -81,9 +83,9 @@ Einreise und Durchreise
 1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen untersagt.8
-2 Das Bundesamt für Zuwanderung, Integration und Auswanderung9 kann Ausnah-
+2 Das Bundesamt für Migration9 kann Ausnahmen gewähren aus erwiesenen huma-
 
-men gewähren aus erwiesenen humanitären Gründen oder zum Zwecke der Wiedereinsetzung der demokratisch gewählten Regierung und der Rückkehr zur Verfassungsordnung Sierra Leones.
+nitären Gründen oder zum Zwecke der Wiedereinsetzung der demokratisch gewählten Regierung und der Rückkehr zur Verfassungsordnung Sierra Leones.
 Art. 3a10
 
 Kontrolle
@@ -98,7 +100,7 @@ Strafbestimmungen
 1 Wer gegen die Artikel 1 und 3 dieser Verordnung verstösst, wird nach Artikel 9
 
 des Embargogesetzes bestraft.12
-2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 3 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
@@ -120,7 +122,8 @@ Art. 7a14
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2120). Aufgehoben durch
 Ziff. I der V vom 15. Okt. 2003 (AS 2003 3767).
 Fassung gemäss Ziff. I der V vom 15. Okt. 2003 (AS 2003 3767).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3968).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
@@ -187,7 +190,7 @@ Anhang 218
 
 Liste von Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
-The Supreme Council of the Armed Forces Revolutionary Council
+Members of the Supreme Council of the Armed Forces Revolutionary Council
 Name
 
 Title
@@ -208,7 +211,7 @@ KALLAY, K./Sergeant
 KALLON, David G./Mr.
 KALLON, Morris/Major
 KAMARA, Brima Bazzy/Staff Sergeant,
-aka Ibraham Bazzy
+also known as Ibraham Bazzy
 KAMARA, Mohamed Saidu/Mr.
 KARGBO, Samuel/Warrant Officer II
 KHANU, S.B./Sergeant
@@ -247,7 +250,7 @@ Secretary of State, Trade, Industry and State
 Enterprises
 
 Eingefügt durch Ziff. II der V vom 15. Okt. 2003 (AS 2003 3767). Fassung gemäss Ziff. I
-der V des EVD vom 29. Okt. 2004 (AS 2004 4555).
+der V des EVD vom 23. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2929).
 
 5
 
