@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Verordnung vom 28. September 2001 über das Personal des Schweizerischen Heilmittelinstituts"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Schweizerischen Heilmittelinstituts
 
 812.215.4
 
-vom 28. September 2001 (Stand am 1. Mai 2007)
+vom 28. September 2001 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -52,7 +52,8 @@ Mitarbeiter und achtet darauf, dass die verschiedenen Sprachgemeinschaften im
 Institut angemessen vertreten sind.
 4 Das Institut erlässt Richtlinien zur Umsetzung der Personalpolitik und erstattet
 
-dem Institutsrat und dem Eidgenössischen Departement des Innern periodisch Bericht über die erreichten Ziele.
+dem Institutsrat und dem Eidgenössischen Departement des Innern periodisch
+Bericht über die erreichten Ziele.
 
 AS 2001 3010
 1
@@ -78,9 +79,9 @@ Personalkommission
 3 Die Kommission fördert die Zusammenarbeit zwischen der Direktion und dem
 
 Personal und stärkt die Mitwirkungsrechte der Mitarbeiterinnen und Mitarbeiter.
-4 Sie berät Personal-, Ausbildungs- und Gesundheitsfragen und kann dazu Vorschlä-
+4 Sie berät Personal-, Ausbildungs- und Gesundheitsfragen und kann dazu Vor-
 
-ge machen.
+schläge machen.
 Art. 5
 
 Personalverbände
@@ -133,7 +134,8 @@ Dauer
 1 Das Arbeitsverhältnis ist in der Regel unbefristet.
 2 Befristete Arbeitsverhältnisse dürfen für eine Vertragsdauer von längstens drei
 
-Jahren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet. Aneinander gereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
+Jahren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet.
+Aneinander gereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
 Art. 8
 
 Beendigung
@@ -143,10 +145,7 @@ Beendigung
 und schriftlich auf jeden Zeitpunkt beendigen.
 2 Das Arbeitsverhältnis endet ohne Kündigung:
 
-a.
-
-beim Erreichen des AHV-Alters;
-
+a.3 beim Erreichen des ordentlichen Rücktrittsalters;
 b.
 
 beim Tod der angestellten Person;
@@ -155,6 +154,10 @@ c.
 
 mit dem Ablauf der Vertragsdauer.
 
+3 Im Einzelfall kann das Institut das Arbeitsverhältnis im Einvernehmen mit der
+
+betroffenen Person über das ordentliche Rücktrittsalter hinaus bis längstens zum
+70. Altersjahr verlängern.4
 Art. 9
 
 Probezeit und Kündigung während der Probezeit
@@ -190,20 +193,26 @@ werden.
 
 aus, die in der Person der Mitarbeiterin oder des Mitarbeiters oder in der Organisation des Instituts liegen. Das Institut teilt der Mitarbeiterin oder dem Mitarbeiter die
 Gründe in der Kündigung schriftlich mit.
+3
+4
+
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+
+3
+
+812.215.4
 Art. 11
+
+Heilmittel
 
 Massnahmen bei Umstrukturierungen
 
 1 Im Falle von Umstrukturierungen schöpft das Institut alle sinnvollen und zumut-
 
 baren Möglichkeiten der Weiterbeschäftigung seiner Mitarbeiterinnen und Mitarbeiter aus.
-
-3
-
-812.215.4
-
-Heilmittel
-
 2 Ist eine Kündigung dennoch unvermeidbar, so erhält die betroffene Person eine
 
 Entschädigung, wenn das Arbeitsverhältnis mehr als zehn Jahre gedauert oder die
@@ -220,21 +229,23 @@ die die Voraussetzungen nach Absatz 2 nicht erfüllen, sofern damit Härtefälle
 5 Muss grösseren Personalbeständen gekündigt werden, so erlässt das Institut im
 
 Einvernehmen mit den Sozialpartnern einen Sozialplan.
-Art. 12
+Art. 125
 
-Leistungen bei vorzeitiger Pensionierung
-im Falle von Umstrukturierungen
+Leistungen bei vorzeitiger Pensionierung infolge von
+Umstrukturierungen
 
-1 Im Falle von Umstrukturierungen kann den Mitarbeiterinnen und Mitarbeitern ab
+1 Werden Mitarbeiterinnen und Mitarbeiter infolge von Umstrukturierungen vorzei-
 
-dem vollendeten 55. Altersjahr ausnahmsweise eine Rente und eine nichtrückzahlbare Überbrückungsrente nach den Bestimmungen des PKB-Gesetzes vom 23. Juni
-20003 ausgerichtet werden.
-2 Der Berechnung der Leistungen wird die Versicherungsdauer zu Grunde gelegt,
+tig pensioniert, so können ihnen ab dem vollendeten 55. Altersjahr eine Altersrente
+nach Absatz 2 und eine vom Institut vollständig finanzierte Überbrückungsrente
+nach Artikel 61 des Vorsorgereglements für die Angestellten und Rentenbeziehenden des Vorsorgewerks Swissmedic6 (Vorsorgereglement Swissmedic) ausgerichtet
+werden.
+2 Die Altersrente wird wie die Invalidenrente nach Artikel 57 des Vorsorgeregle-
 
-die die angestellte Person bis zum reglementarischen Altersrücktritt erreicht hätte.
-3 Das Institut bezahlt der Pensionskasse des Bundes die durch die vorzeitige Pensio-
+ments Swissmedic berechnet.
+3 Das Institut überweist der Pensionskasse des Bundes PUBLICA das für die Finan-
 
-nierung entstandene Deckungslücke.
+zierung der Altersrente und der Überbrückungsrente notwendige Deckungskapital.
 Art. 13
 
 Missbräuchliche Kündigung
@@ -245,14 +256,23 @@ kann die Gegenpartei bis zum Ablauf der Kündigungsfrist bei der kündigenden
 Partei schriftlich Einsprache erheben.
 2 Die Kündigung ist namentlich missbräuchlich, wenn sie ausgesprochen wird:
 
-3
+a.
+
+5
+6
 
 4
 
-a.
-
 aus Gründen, die in der Persönlichkeit der angestellten Person liegen, soweit
 diese Gründe keinen Bezug haben zum Arbeitsverhältnis und das Arbeitsverhältnis nicht wesentlich beeinträchtigen;
+
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+Anschlussvertrag für das Vorsorgewerk Swissmedic vom 7. Dez. 2007
+
+Personal des Schweizerischen Heilmittelinstituts
+
+812.215.4
 
 b.
 
@@ -263,12 +283,6 @@ c.
 
 weil die angestellte Person gesetzliche Pflichten erfüllt oder weil sie freiwilligen schweizerischen Militär- oder Zivilschutzdienst oder Rotkreuzdienst
 leistet;
-
-SR 172.222.0
-
-Personal des Schweizerischen Heilmittelinstituts
-
-812.215.4
 
 d.
 
@@ -307,7 +321,8 @@ a.
 
 bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem
 Militär- oder Zivilschutzdienst oder bei Rotkreuzdienst: während der Dauer
-der Arbeitsverhinderung und, wenn diese mehr als zwei Arbeitswochen beträgt, während vier Wochen davor und vier Wochen danach;
+der Arbeitsverhinderung und, wenn diese mehr als zwei Arbeitswochen
+beträgt, während vier Wochen davor und vier Wochen danach;
 
 b.
 
@@ -316,7 +331,8 @@ vollendeten fünften Anstellungsjahr, danach während sechs Monaten;
 
 c.
 
-bei Schwangerschaft: während der Schwangerschaft sowie sechzehn Wochen nach der Niederkunft;
+bei Schwangerschaft: während der Schwangerschaft sowie sechzehn
+Wochen nach der Niederkunft;
 
 d.
 
@@ -336,20 +352,22 @@ jederzeit fristlos auflösen. Die fristlose Auflösung muss schriftlich begründ
 
 kündigenden Partei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses
 nicht mehr zugemutet werden kann.
+5
+
+812.215.4
+
+Heilmittel
+
 3 Bei ungerechtfertigter fristloser Auflösung schuldet:
 
 a.
 
 das kündigende Institut: den Lohn, der bis zum Ablauf der ordentlichen
 Kündigungsfrist geschuldet wäre, abzüglich Einkünfte, die die betroffene
-Mitarbeiterin oder der betroffene Mitarbeiter anderweitig erzielt oder absichtlich zu erzielen unterlassen hat;
+Mitarbeiterin oder der betroffene Mitarbeiter anderweitig erzielt oder
+absichtlich zu erzielen unterlassen hat;
 
-5
-
-812.215.4
 b.
-
-Heilmittel
 
 die kündigende Mitarbeiterin oder der kündigende Mitarbeiter: den vollen
 Ersatz des durch die Kündigung entstandenen und vom Institut bewiesenen
@@ -399,9 +417,17 @@ Leistungsunabhängiger Lohnanteil
 1 Der leistungsunabhängige Lohnanteil bestimmt sich nach dem Lebensalter der
 
 Mitarbeiterin oder des Mitarbeiters.
-2 Er wird jährlich angepasst, bis er die Höhe von 15 Prozent des Grundlohns er-
 
-reicht.
+6
+
+Personal des Schweizerischen Heilmittelinstituts
+
+812.215.4
+
+2 Er
+
+wird jährlich angepasst, bis er die Höhe von 15 Prozent des Grundlohns
+erreicht.
 Art. 19
 
 Leistungsabhängiger Lohnanteil
@@ -409,12 +435,6 @@ Leistungsabhängiger Lohnanteil
 1 Der leistungsabhängige Lohnanteil bestimmt sich nach der Leistung der Mitarbei-
 
 terin oder des Mitarbeiters sowie dem Erreichen der vereinbarten Ziele.
-6
-
-Personal des Schweizerischen Heilmittelinstituts
-
-812.215.4
-
 2 Er wird jährlich auf der Grundlage des Personalgesprächs nach Artikel 26 fest-
 
 gelegt und beträgt höchstens 45 Prozent des Grundlohns.
@@ -464,7 +484,13 @@ und die Entwicklung der Löhne der öffentlichen Gemeinwesen und der Privatwirts
 3 Vor der Beschlussfassung über den Teuerungsausgleich und allfälliger weiterer
 
 Lohnmassnahmen verhandelt die Direktion mit den Personalverbänden.
+
+7
+
+812.215.4
 Art. 23
+
+Heilmittel
 
 Lohnfortzahlung
 
@@ -475,12 +501,6 @@ Krankheit oder Unfall bis zur Wiedererlangung der Arbeitsfähigkeit während lä
 
 arbeiter eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein
 Wagnis eingegangen ist.
-7
-
-812.215.4
-
-Heilmittel
-
 3 Bei
 
 Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder
@@ -493,21 +513,56 @@ Mutterschaftsurlaub. Davon können sie höchstens vier Wochen unmittelbar vor de
 Niederkunft beziehen. Der Rest ist unmittelbar nach der Niederkunft zu beziehen.
 5 Leistungen von Versicherungen werden an die Lohnfortzahlung angerechnet.
 
+Art. 23a7
+
+Massnahmen bei Arbeitsverhinderung
+
+1 Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer Mitarbeiterin oder
+
+eines Mitarbeiters schöpft das Institut alle sinnvollen und zumutbaren Möglichkeiten
+aus, um die betroffene Person wieder in den Arbeitsprozess einzugliedern.
+2 Das Institut bezieht geeignete Fachstellen in seine Abklärungen mit ein.
+
 Art. 24
 
 Berufliche Vorsorge
 
-1 Die Mitarbeiterinnen und Mitarbeiter werden nach den Bestimmungen des PKB-
+1 Die Mitarbeiterinnen und Mitarbeiter sind nach den Bestimmungen des PUBLICA-
 
-Gesetzes vom 23. Juni 20004 bei der Pensionskasse des Bundes versichert.
-2 Der für die Versicherung massgebende Lohn entspricht dem Lohn nach Artikel 16.
+Gesetzes vom 20. Dezember 20068 und des 4b. Abschnitts des Bundespersonalgesetzes vom 24. März 20009 gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.10
+2 Der für die Versicherung massgebende Lohn entspricht dem Lohn nach den Arti-
+
+keln 16–19 und dem Teuerungsausgleich nach Artikel 22. Nicht versichert werden
+Betreuungszulagen nach Artikel 20, Prämien nach Artikel 21 und Abgeltungen nach
+Artikel 36.11
+
+7
+8
+9
+10
+11
+
+8
+
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+SR 172.222.1
+SR 172.220.1
+Fassung gemäss Ziff.I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+Fassung gemäss Ziff.I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+
+Personal des Schweizerischen Heilmittelinstituts
+
+812.215.4
+
 3 Die Mitarbeiterinnen und Mitarbeiter sind nach den Bestimmungen der Verord-
 
-nung vom 25. April 20015 über die Versicherung im Kernplan der Pensionskasse des
-Bundes (PKBV 1) im Leistungsprimat und gegebenenfalls nach den Bestimmungen
-der Verordnung vom 25. April 20016 über die Versicherung im Ergänzungsplan der
-Pensionskasse des Bundes (PKBV 2) im Beitragsprimat versichert. Befristet angestellte Personen können im Beitragsprimat versichert werden.
-Art. 24a7
+nung vom 25. April 200112 über die Versicherung im Kernplan der Pensionskasse
+des Bundes (PKBV 1) im Leistungsprimat und gegebenenfalls nach den Bestimmungen der Verordnung vom 25. April 200113 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) im Beitragsprimat versichert.
+Befristet angestellte Personen können im Beitragsprimat versichert werden.
+Art. 24a14
 
 Paritätisches Organ des Vorsorgewerks
 
@@ -521,6 +576,31 @@ nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit mögli
 3 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
 
 Kassenkommission von PUBLICA festgelegt.
+Art. 24b15
+
+Überbrückungsrente
+
+1 Bezieht eine Mitarbeiterin oder ein Mitarbeiter eine ganze oder eine halbe Über-
+
+brückungsrente, so übernimmt das Institut einen Teil der Kosten zur Finanzierung
+der effektiv bezogenen Überbrückungsrente, wenn das Arbeitsverhältnis vor dem
+Altersrücktritt mindestens fünf Jahre gedauert hat.
+2 Die Höhe der Arbeitgeberbeteiligung beträgt:
+
+a.
+
+50 Prozent, wenn der massgebende Lohn nach Artikel 24 Absatz 2 weniger
+als 80 000 Franken beträgt;
+
+b.
+
+25 Prozent, wenn der massgebende Lohn nach Artikel 24 Absatz 2 zwischen
+80 000 und 120 000 Franken beträgt;
+
+c.
+
+10 Prozent, wenn der massgebende Lohn nach Artikel 24 Absatz 2 mehr als
+120 000 Franken beträgt.
 
 2. Abschnitt: Ferien und Personalgespräch
 Art. 25
@@ -530,26 +610,27 @@ Ferien, Urlaub und arbeitsfreie Tage
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf fünf Wochen Ferien pro
 
 Kalenderjahr.
-2 Mitarbeiterinnen und Mitarbeiter von 50 und mehr Altersjahren und Jugendliche
+12
+13
+14
+15
 
-unter 20 Jahren haben Anspruch auf sechs Wochen Ferien pro Kalenderjahr.
-4
-5
-6
-7
-
-8
-
-SR 172.222.0
 SR 172.222.034.1
 SR 172.222.034.2
 Eingefügt durch Anhang Ziff. 2 der V vom 2. Mai 2007 über das paritätische Organ des
 Vorsorgewerks Bund ( SR 172.220.141).
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
 
-Personal des Schweizerischen Heilmittelinstituts
+9
 
 812.215.4
 
+Heilmittel
+
+2 Mitarbeiterinnen und Mitarbeiter von 50 und mehr Altersjahren und Jugendliche
+
+unter 20 Jahren haben Anspruch auf sechs Wochen Ferien pro Kalenderjahr.
 3 Samstag und Sonntag sind arbeitsfrei. Arbeitsfrei sind ferner: 1. und 2. Januar,
 
 Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. August, 24.–26. Dezember
@@ -608,12 +689,13 @@ sammlungen.
 
 werden vor der Einführung oder der Änderung einer Datensammlung angehört.
 
-9
+10
 
-812.215.4
+Personal des Schweizerischen Heilmittelinstituts
+
 Art. 28
 
-Heilmittel
+812.215.4
 
 Auskunftsrecht und Datenberichtigung
 
@@ -662,18 +744,17 @@ Lohnanpassungen, die auf Grund individueller Leistung vorgenommen werden.
 
 zung der Fähigkeiten sowie des beruflichen und persönlichen Potenzials der Mitarbeiterinnen und Mitarbeiter dienen, dürfen nur mit deren Einwilligung durchgeführt
 werden.
-
-10
-
-Personal des Schweizerischen Heilmittelinstituts
-
-812.215.4
-
 4 Für die Aufbewahrung der Daten gelten folgende Fristen:
 
 a.
 
-für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des Arbeitsverhältnisses;
+für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des
+Arbeitsverhältnisses;
+11
+
+812.215.4
+
+Heilmittel
 
 b.
 
@@ -689,20 +770,20 @@ betroffene Person nicht einer längeren Aufbewahrungsfrist schriftlich zugestimm
 die Fristen nach Absatz 4 verlängern.
 6 Nach Ablauf der Aufbewahrungsfrist ist nach Artikel 21 des Datenschutzgesetzes
 
-vom 19. Juni 19928 (DSG) zu verfahren.
+vom 19. Juni 199216 (DSG) zu verfahren.
 7 Daten
 
 von nicht berücksichtigten Stellenbewerberinnen und Stellenbewerbern
 werden mit Ausnahme des Bewerbungsschreibens ohne anders lautende Vereinbarung nach Beendigung des Bewerbungsverfahrens zurückgesandt. Sie können länger
 aufbewahrt werden, wenn sie für die Behandlung von Beschwerden nach Artikel 13
-Absatz 2 des Gleichstellungsgesetzes vom 24. März 19959 benötigt werden.
+Absatz 2 des Gleichstellungsgesetzes vom 24. März 199517 benötigt werden.
 
 Art. 31
 
 Datenzugriff im Abrufverfahren
 
 Mit Ausnahme von besonders schützenswerten Personendaten im Sinne von Artikel
-3 Buchstabe c DSG10 und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d
+3 Buchstabe c DSG18 und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d
 DSG kann der Datenzugriff im Abrufverfahren vorgesehen werden für:
 a.
 
@@ -731,24 +812,24 @@ Gesundheitsdaten
 
 1 Die medizinischen Akten enthalten den Anstellungsfragebogen, die Arztberichte
 
-und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die Eig8
-9
-10
+und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die Eignungsbeurteilung der Mitarbeiterinnen und Mitarbeiter bei der Anstellung und
+während des Arbeitsverhältnisses notwendig sind. Die medizinischen Akten werden
+beim ärztlichen Dienst aufbewahrt.
+2 Die medizinischen Akten werden in Papierform gesammelt.
+16
+17
+18
+
+12
 
 SR 235.1
 SR 151.1
 SR 235.1
 
-11
+Personal des Schweizerischen Heilmittelinstituts
 
 812.215.4
 
-Heilmittel
-
-nungsbeurteilung der Mitarbeiterinnen und Mitarbeiter bei der Anstellung und
-während des Arbeitsverhältnisses notwendig sind. Die medizinischen Akten werden
-beim ärztlichen Dienst aufbewahrt.
-2 Die medizinischen Akten werden in Papierform gesammelt.
 3 Zur Fakturierung oder im Hinblick auf die Erhebung statistischer Daten können die
 
 dafür nötigen Daten, beispielsweise der Name der angestellten Person, in automatisierter Form bearbeitet werden. Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem angeschlossen sein.
@@ -792,13 +873,6 @@ dann vor, wenn die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche über
 3 Geleistete Überstunden und Überzeit sind durch Freizeit von gleicher Dauer zu
 
 kompensieren.
-
-12
-
-Personal des Schweizerischen Heilmittelinstituts
-
-812.215.4
-
 4 Können Überstunden nicht kompensiert werden, so entrichtet das Institut dafür den
 
 Normallohn ohne Zuschlag. Überzeit, die nicht kompensiert werden kann, wird mit
@@ -806,7 +880,13 @@ einem Zuschlag von 25 Prozent vergütet.
 5 Bei Angehörigen des Kaders kann die Auszahlung von Überstunden und Überzeit
 
 im Arbeitsvertrag wegbedungen werden.
+
+13
+
+812.215.4
 Art. 37
+
+Heilmittel
 
 Nachtarbeit, Arbeit an arbeitsfreien Tagen
 
@@ -854,19 +934,16 @@ des Arbeitsverhältnisses ausüben, ganz oder teilweise dem Institut abzuliefern
 3 Die Ausübung einer amtlichen Funktion für einen ausländischen Staat sowie die
 
 Annahme von Titeln und Orden ausländischer Behörden ist verboten.
-
-13
-
-812.215.4
 Art. 41
-
-Heilmittel
 
 Ausstandspflichten
 
 1 Mitarbeiterinnen und Mitarbeiter, die einen Entscheid zu treffen oder vorzuberei-
 
 ten haben, treten in den Ausstand, wenn:
+
+14
+
 a.
 
 sie in der Sache ein unmittelbar persönliches Interesse haben;
@@ -875,6 +952,10 @@ b.
 
 ihre Verwandten oder Verschwägerten in gerader Linie, ihre voll- und halbbürtigen Geschwister oder ihre Ehepartnerinnen und Ehepartner eine leitende oder überwachende Tätigkeit in einer vom Entscheid direkt betroffenen
 Partei ausüben;
+
+Personal des Schweizerischen Heilmittelinstituts
+
+812.215.4
 
 c.
 
@@ -894,7 +975,7 @@ Haftung und strafrechtliche Verfolgung
 
 1 Die Haftung und die strafrechtliche Verfolgung richten sich nach dem Verantwort-
 
-lichkeitsgesetz vom 14. März 195811.
+lichkeitsgesetz vom 14. März 195819.
 2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom Eidgenössischen
 
 Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
@@ -902,31 +983,14 @@ Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
 5. Kapitel: Rechtspflege
 Art. 43
 
-Verfahren12
+Verfahren20
 
 1 Einigen sich die Parteien im Streitfall nicht, so erlässt das Institut eine Verfügung.
 
 Zuständig ist die Direktorin oder der Direktor, für Direktionsmitglieder der Institutsrat.
-2-3 ... 13
-
-11
-12
-
-13
-
-14
-
-SR 170.32
-Fassung gemäss Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Aufgehoben durch Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-
-Personal des Schweizerischen Heilmittelinstituts
+2–3 …21
 
 Art. 44
-
-812.215.4
 
 Verjährung und Verwirkung
 
@@ -946,6 +1010,23 @@ Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
 
 Monaten nach Beendigung des Arbeitsverhältnisses geltend gemacht werden, verwirken.
 
+19
+20
+
+21
+
+SR 170.32
+Fassung gemäss Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. II 79 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+
+15
+
+812.215.4
+
+Heilmittel
+
 6. Kapitel: Schlussbestimmungen
 Art. 45
 
@@ -960,21 +1041,29 @@ Art. 46
 1 Mitarbeiterinnen und Mitarbeiter, die nach Artikel 92 Absatz 3 HMG in das Ins-
 
 titut übertreten und deren Nominallohn des Jahres 2001 über dem neu festgelegten
-Lohn liegt, haben während zwei Jahren seit Inkrafttreten dieser Verordnung Anspruch auf den bisherigen Lohn. Das Institut kann diese Frist für Personen, die ein
-bestimmtes Alter erreicht haben, oder zur Vermeidung von Härtefällen verlängern.
+Lohn liegt, haben während zwei Jahren seit Inkrafttreten dieser Verordnung
+Anspruch auf den bisherigen Lohn. Das Institut kann diese Frist für Personen, die
+ein bestimmtes Alter erreicht haben, oder zur Vermeidung von Härtefällen verlängern.
 2 Für die Ausrichtung der Treueprämie werden die nach bisherigem Recht anerkann-
 
 ten Dienstjahre als Anstellungsjahre beim Institut angerechnet.
+Art. 46a22
+
+Übergangsbestimmungen zur Änderung vom 9. April 2008
+
+Während einer Übergangsfrist von fünf Jahren nach dem vollständigen Inkrafttreten
+des PUBLICA-Gesetzes vom 20. Dezember 200623 übernimmt das Institut unabhängig vom massgebenden Lohn die Hälfte der Kosten zur Finanzierung der Überbrückungsrente nach Artikel 24b.
 Art. 47
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-15
-
-812.215.4
+22
+23
 
 16
 
-Heilmittel
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1919).
+SR 172.222.1

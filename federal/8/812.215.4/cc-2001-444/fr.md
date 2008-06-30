@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordonnance du 28 septembre 2001 sur le personnel de l'Institut suisse des produits thérapeutiques"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des produits thérapeutiques
 
 812.215.4
 
-du 28 septembre 2001 (Etat le 1er mai 2007)
+du 28 septembre 2001 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -126,7 +126,7 @@ compétence à ses collaborateurs.
 
 RS 220
 
-Personnel de l'Institut suisse des produits thérapeutiques
+Personnel de l’Institut suisse des produits thérapeutiques
 
 Art. 7
 
@@ -138,7 +138,8 @@ Durée
 2 Les rapports de travail sont réputés de durée déterminée lorsqu’ils sont conclus
 
 pour une durée de trois ans au maximum. S’ils durent plus de trois ans, ils sont
-réputés de durée indéterminée. Les rapports de travail de durée déterminée reconduits sont réputés de durée indéterminée après trois ans.
+réputés de durée indéterminée. Les rapports de travail de durée déterminée
+reconduits sont réputés de durée indéterminée après trois ans.
 Art. 8
 
 Fin
@@ -148,10 +149,7 @@ Fin
 écrit aux rapports de travail.
 2 Les rapports de travail prennent fin sans résiliation:
 
-a.
-
-à l’âge donnant droit à l’AVS;
-
+a.3 à l’âge ordinaire de la retraite;
 b.
 
 au décès de l’employé;
@@ -160,6 +158,9 @@ c.
 
 à l’expiration de la durée du contrat.
 
+3 Dans des cas particuliers, l’institut peut prolonger les rapports de travail en accord
+
+avec la personne concernée au-delà de l’âge ordinaire de la retraite, mais au maximum jusqu’à l’âge de 70 ans.4
 Art. 9
 
 Période d’essai et résiliation pendant la période d’essai
@@ -193,7 +194,21 @@ par contrat.
 
 personnalité de l’employé ou à l’organisation de l’institut. Il communique par écrit
 les motifs du licenciement à l’employé.
+
+3
+4
+
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+
+3
+
+812.215.4
 Art. 11
+
+Substances thérapeutiques
 
 Mesures en cas de restructuration
 
@@ -203,13 +218,6 @@ Mesures en cas de restructuration
 2 Si le licenciement est inévitable, l’employé reçoit une indemnité lorsque les rap-
 
 ports de travail ont duré plus de dix ans ou qu’il est âgé d’au moins 50 ans.
-
-3
-
-812.215.4
-
-Substances thérapeutiques
-
 3 L’indemnité équivaut au minimum à un salaire mensuel, et au maximum à un
 
 salaire annuel. Elle peut être versée en espèces ou sous forme de contribution au
@@ -220,19 +228,21 @@ de l’al. 3 aux personnes qui ne satisfont pas aux conditions stipulées à l�
 5 En cas de licenciement collectif, l’institut élabore un plan social d’en accord avec
 
 les partenaires sociaux.
-Art. 12
+Art. 125
 
-Prestations pour retraite anticipée en cas de restructuration
+Prestations pour retraite anticipée suite à une restructuration
 
-1 En cas de restructuration, les employés ayant 55 ans révolus peuvent se voir
+1 Si des employés sont mis en retraite anticipée suite à une restructuration, ils peu-
 
-octroyer à titre exceptionnel une rente ainsi qu’une rente transitoire non remboursable conformément aux dispositions de la loi du 23 juin 2000 sur la CFP3.
-2 Les prestations sont calculées en fonction de la période d’assurance que l’employé
+vent se voir octroyer, à partir de 55 ans révolus, une rente de vieillesse selon l’al. 2
+ainsi qu’une rente transitoire entièrement financée par l’institut conformément à
+l’art. 61 du règlement de prévoyance pour les employés et les bénéficiaires de rente
+de la caisse de prévoyance de Swissmedic6 (règlement de prévoyance).
+2 La rente de vieillesse comme la rente d’invalidité sont calculées selon l’art. 57 du
+règlement de prévoyance.
+3 L’institut transfère le capital de couverture requis pour le financement de la rente
 
-aurait atteinte à l’âge réglementaire de la retraite.
-3 L’institut verse à la Caisse fédérale de pensions le défaut de capital de couverture
-
-résultant de la mise à la retraite anticipée.
+de vieillesse et de la rente transitoire à la Caisse fédérale de pensions PUBLICA.
 Art. 13
 
 Résiliation abusive
@@ -242,7 +252,8 @@ Résiliation abusive
 opposition par écrit auprès de la partie ayant signifié le congé, et ce jusqu’à expiration du délai de résiliation.
 2 La résiliation est notamment réputée abusive lorsqu’elle intervient:
 
-3
+5
+6
 
 4
 
@@ -257,6 +268,15 @@ b.
 en raison de l’exercice d’un droit constitutionnel par l’employé, à moins que
 l’exercice de ce droit ne viole ses obligations et ne porte un préjudice grave
 aux rapports de travail;
+
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+Anschlussvertrag für das Vorsorgewerk Swissmedic vom 7. Dez. 2007
+(contrat d’affiliation pour la caisse de prévoyance de Swissmedic; en allemand seulement)
+
+Personnel de l’Institut suisse des produits thérapeutiques
+
+812.215.4
 
 c.
 
@@ -278,12 +298,6 @@ f.
 parce que l’autre partie fait valoir de bonne foi des prétentions résultant des
 rapports de travail.
 
-RS 172.222.0
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
-812.215.4
-
 3 Si, en cas de licenciement abusif, les parties ne parviennent pas à s’entendre,
 
 l’employé congédié peut exiger par voie de droit une indemnité dont le montant ne
@@ -303,7 +317,8 @@ arrive à échéance.
 
 a.
 
-en cas d’accomplissement d’une obligation légale, d’un service militaire facultatif dans l’armée suisse, d’un service facultatif dans la protection civile
+en cas d’accomplissement d’une obligation légale, d’un service militaire
+facultatif dans l’armée suisse, d’un service facultatif dans la protection civile
 ou d’un service pour la Croix-Rouge: la période durant laquelle l’employé
 est empêché de travailler, ainsi que les quatre semaines qui précèdent et les
 quatre semaines qui suivent ce service lorsque celui-ci dure plus de deux
@@ -335,6 +350,13 @@ travail pour de justes motifs. La résiliation immédiate doit être motivée pa
 2 Est notamment réputée comme juste motif toute circonstance qui, selon les règles
 
 de la bonne foi, ne permet pas d’exiger de la partie qui a donné le congé de poursuivre les rapports de travail.
+
+5
+
+812.215.4
+
+Substances thérapeutiques
+
 3 En cas de résiliation immédiate injustifiée des rapports de travail:
 
 a.
@@ -353,12 +375,6 @@ fait de la résiliation et dûment prouvé par l’institut.
 exiger par voie de droit une indemnité dont le montant ne peut excéder son salaire
 annuel.
 5 Sont réservés les éventuels dommages-intérêts dus à un autre titre.
-
-5
-
-812.215.4
-
-Substances thérapeutiques
 
 Chapitre 3
 Section 1
@@ -404,7 +420,13 @@ Elément de rémunération indépendant des prestations
 de l’employé.
 2 Il est adapté chaque année jusqu’à concurrence de 15 % du salaire de base.
 
+6
+
+Personnel de l’Institut suisse des produits thérapeutiques
+
 Art. 19
+
+812.215.4
 
 Elément de rémunération dépendant des prestations
 
@@ -425,12 +447,6 @@ Allocation d’entretien
 
 et avec lequel il a un lien de filiation. Y sont assimilés les enfants du conjoint et les
 enfants recueillis qui dépendent financièrement de l’employé.
-6
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
-812.215.4
-
 2 Pour les employés à plein temps, l’allocation s’élève à 3950 francs par an et par
 
 enfant (état: janvier 2002).
@@ -469,6 +485,13 @@ Maintien du salaire en cas d’empêchement
 
 ont droit au versement du dernier salaire déterminant et de l’allocation d’entretien
 jusqu’au recouvrement de leur capacité de travail, mais pendant 730 jours au maximum.
+
+7
+
+812.215.4
+
+Substances thérapeutiques
+
 2 Le droit au salaire peut être réduit si l’employé a provoqué la maladie ou l’accident
 
 intentionnellement ou par négligence, ou qu’il s’est exposé intentionnellement à un
@@ -483,28 +506,30 @@ peut débuter qu’un mois au plus avant l’accouchement. Le reste du congé do
 pris immédiatement après l’accouchement.
 5 Les prestations d’assurance sont imputées au salaire versé.
 
-7
+Art. 23a7
 
-812.215.4
-Art. 24
+Mesures en cas d’incapacité de travail
 
-Substances thérapeutiques
+1 En cas d’incapacité de travail due à une maladie ou à un accident de l’ employé,
+
+l’institut recherche toutes les solutions pertinentes et raisonnables pour réintégrer la
+personne concernée dans le processus de travail.
+2 L’institut fait appel aux organismes appropriés pour ses recherches.
+
+Art. 248
 
 Prévoyance professionnelle
 
-1 Les employés sont assurés auprès de la Caisse fédérale de pensions conformément
+1 Les employés sont assurés conformément aux dispositions de la loi du 20 décem-
 
-aux dispositions de la loi du 23 juin 2000 sur la CFP4.
-2 Le salaire déterminant pour l’affiliation correspond au salaire défini à l’art. 16.
-3 Les employés sont assurés selon le principe de la primauté des prestations confor-
+bre 2006 relative à PUBLICA9 et de la section 4b de la loi du 24 mars 2000 sur le
+personnel de la Confédération10 contre les conséquences économiques de la vieillesse, de l’invalidité et du décès.
+2 Le salaire déterminant pour l’assurance correspond au salaire défini aux art. 16 à
 
-mément aux dispositions de l’ordonnance du 25 avril 2001 relative à l’assurance
-dans le plan de base de la Caisse fédérale de pensions (OCFP 1)5 et, s’il y a lieu,
-selon le principe de la primauté des cotisations conformément aux dispositions de
-l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan complémentaire de
-la Caisse fédérale de pensions (OCFP 2)6. Les personnes engagées pour une durée
-déterminée peuvent être assurées selon le principe de la primauté des cotisations.
-Art. 24a7
+19 et à la compensation du renchérissement prévue à l’art. 22. Les allocations
+d’entretien visées à l’art. 20, les primes définies à l’art. 21 et les indemnisations
+prévues à l’art. 36 ne sont pas assurées.
+Art. 24a11
 
 Organe paritaire de la caisse de prévoyance
 
@@ -515,9 +540,54 @@ paritaire de sa caisse de prévoyance. Dans le cas des caisses de prévoyance co
 
 tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
 les sexes et les langues officielles doivent être représentés équitablement.
+7
+8
+9
+10
+11
+
+8
+
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+RS 172.222.1
+RS 172.220.1
+Introduit par le ch. 2 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+
+Personnel de l’Institut suisse des produits thérapeutiques
+
+812.215.4
+
 3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
 
 mission de la caisse de PUBLICA.
+Art. 24b12
+
+Rente transitoire
+
+1 Lorsqu’un employé se voit octroyer tout ou moitié d’une rente transitoire, l’institut
+
+prend à sa charge une partie des frais de financement de la rente transitoire effectivement perçue si les rapports de travail ont duré pendant au moins cinq ans avant le
+départ à la retraite.
+2 La participation de l’employeur s’élève:
+
+a.
+
+à 50 %, lorsque le salaire déterminant selon l’art. 24, al. 2, est inférieur à
+80 000 francs;
+
+b.
+
+à 25 %, lorsque le salaire déterminant selon l’art. 24, al. 2, est compris entre
+80 000 et 120’000 francs;
+
+c.
+
+à 10 %, lorsque le salaire déterminant selon l’art. 24, al. 2, est supérieur à
+120 000 francs.
 
 Section 2
 
@@ -539,25 +609,7 @@ l’Ascension, le lundi de Pentecôte, le 1er août, les 24, 25 et 26 décembre 
 4 L’institut règle l’octroi des congés payés et des congés non payés, en particulier le
 
 congé parental et tout autre congé pour obligations familiales.
-
-4
-5
-6
-7
-
-8
-
-RS 172.222.0
-RS 172.222.034.1
-RS 172.222.034.2
-Introduit par le ch. 2 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
 Art. 26
-
-812.215.4
 
 Entretien d’évaluation
 
@@ -567,6 +619,18 @@ hiérarchiques et chacun de leurs collaborateurs.
 2 L’entretien d’évaluation vise à faire le bilan du travail accompli, à encourager le
 
 collaborateur et à évaluer ses prestations; il doit également permettre au collaborateur de se prononcer sur la façon dont son responsable hiérarchique dirige son unité.
+
+12
+
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+
+9
+
+812.215.4
+
+Substances thérapeutiques
+
 3 L’entretien porte notamment sur:
 
 a.
@@ -599,9 +663,9 @@ Principes
 1 L’institut peut exploiter des fichiers comportant les données personnelles et les
 
 données sanitaires de ses employés à des fins de gestion du personnel.
-2 Le service du personnel et les responsables hiérarchiques de l’institut sont les dé-
+2 Le service du personnel et les responsables hiérarchiques de l’institut sont les
 
-tenteurs des fichiers.
+détenteurs des fichiers.
 3 Ils sont responsables des données qu’ils traitent.
 4 L’institut édicte un règlement relatif aux fichiers.
 5 Le directeur tient à jour la liste des fichiers de l’institut. Cette liste est portée à la
@@ -621,20 +685,20 @@ Ces renseignements lui sont fournis gratuitement.
 
 sulter son dossier ou de demander des renseignements sur les données traitées à son
 sujet.
-
-9
-
-812.215.4
-
-Substances thérapeutiques
-
 3 S’il appert que des données sont inexactes ou incomplètes ou qu’elles dérogent au
 
 but du traitement, le détenteur du fichier doit les rectifier ou les détruire immédiatement.
 4 Sont réservées les dispositions de la législation relative au droit d’accès en matière
 
 de protection des données.
+
+10
+
+Personnel de l’Institut suisse des produits thérapeutiques
+
 Art. 29
+
+812.215.4
 
 Publication et communication de données
 
@@ -685,26 +749,30 @@ moins que la personne concernée n’ait consenti par écrit à une durée de co
 5 Dans des cas justifiés, le conseil de l’institut peut, à la demande du service com-
 
 pétent, proroger les délais prévus à l’al. 4.
-
-10
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
-812.215.4
-
 6 Après expiration du délai de conservation, les données archivées doivent être trai-
 
 tées conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
-(LPD)8.
+(LPD)13.
+
+13
+
+RS 235.1
+
+11
+
+812.215.4
+
+Substances thérapeutiques
+
 7 En cas de rejet d’une candidature, toutes les données concernant le candidat lui
 
 sont renvoyées, à l’exception de la lettre de candidature. Sont réservées les dispositions contraires convenues par écrit avec le candidat. Ces données peuvent être conservées plus longtemps si elles sont nécessaires au traitement des recours visés à
-l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité9.
+l’art. 13, al. 2, de la loi du 24 mars 1995 sur l’égalité14.
 Art. 31
 
 Accès aux données par procédure d’appel
 
-A l’exception des données personnelles sensibles au sens de l’art. 3, let. c, LPD10 et
+A l’exception des données personnelles sensibles au sens de l’art. 3, let. c, LPD15 et
 des profils de personnalité au sens de l’art. 3, let. d, LPD, l’accès aux données par
 procédure d’appel peut être envisagé pour:
 a.
@@ -744,27 +812,22 @@ de travail. Le dossier médical est conservé auprès du service médical.
 automatisée à des fins de facturation ou de statistique. Le système automatisé de
 traitement des données médicales doit rester un système clos; il ne doit être relié à
 aucun autre système électronique de traitement des données.
-
-8
-9
-10
-
-RS 235.1
-RS 151.1
-RS 235.1
-
-11
-
-812.215.4
-
-Substances thérapeutiques
-
 4 Seule l’appréciation du service médical est communiquée au service du personnel.
 
 Le contenu du dossier médical n’est communiqué au service du personnel ou à des
 tiers que si l’employé a donné préalablement son consentement. Si l’employé ne
 donne pas son consentement, l’autorisation de communiquer des données sanitaires
 à son sujet relève du conseil de l’institut.
+
+14
+15
+
+12
+
+RS 151.1
+RS 235.1
+
+Personnel de l’Institut suisse des produits thérapeutiques
 
 Chapitre 4
 
@@ -773,6 +836,8 @@ Obligations du personnel
 Art. 34
 
 Devoirs de diligence et de fidélité
+
+812.215.4
 
 Les employés sont tenus d’accomplir avec soin les tâches qui leur sont confiées et de
 sauvegarder fidèlement et consciencieusement les intérêts légitimes de l’institut.
@@ -808,14 +873,7 @@ compensées sont avec moyennant un supplément de 25 %.
 5 La non-rétribution des heures d’appoint et des heures supplémentaires peut être
 
 prévue dans le contrat de travail des cadres.
-
-12
-
-Personnel de l'Institut suisse des produits thérapeutiques
-
 Art. 37
-
-812.215.4
 
 Travail de nuit ou pendant les jours chômés
 
@@ -824,7 +882,12 @@ Travail de nuit ou pendant les jours chômés
 1,25 et compensé par un congé équivalent.
 2 Est réputé travail de nuit le travail fourni entre 22 heures et 6 heures.
 
+13
+
+812.215.4
 Art. 38
+
+Substances thérapeutiques
 
 Secret professionnel, secret d’affaires et secret de fonction
 
@@ -883,12 +946,7 @@ c.
 s’ils ont agi dans la même affaire pour la partie directement concernée par la
 décision;
 
-13
-
-812.215.4
 d.
-
-Substances thérapeutiques
 
 si, pour d’autres raisons, ils pourraient donner l’apparence de prévention en
 faveur de l’une des parties.
@@ -896,13 +954,19 @@ faveur de l’une des parties.
 2 Les employés tenus de se récuser doivent signaler spontanément tout conflit
 d’intérêts. En pareil cas, ils transmettent l’affaire à leur responsable hiérarchique.
 
+14
+
+Personnel de l’Institut suisse des produits thérapeutiques
+
 Art. 42
+
+812.215.4
 
 Responsabilité et poursuite pénale
 
 1 La responsabilité et la poursuite pénale sont régies par la loi du 14 mars 1958 sur la
 
-responsabilité11.
+responsabilité16.
 2 Si l’institut est tenu de porter plainte, il demande l’autorisation requise au Dépar-
 
 tement fédéral de justice et police.
@@ -913,13 +977,13 @@ Juridiction
 
 Art. 43
 
-Procédure12
+Procédure17
 
 1 Lorsque les parties ne parviennent pas à s’entendre en cas de litige, l’institut rend
 
 une décision. Les cas touchant au personnel relèvent du directeur; les cas touchant
 aux membres de la direction relèvent du conseil de l’institut.
-2 et 3 ...13
+2 et 3 …18
 
 Art. 44
 
@@ -942,12 +1006,21 @@ long.
 
 pas annoncées dans les six mois suivant la fin des rapports de travail.
 
-11
-12
+Chapitre 6
 
-13
+Dispositions finales
 
-14
+Art. 45
+
+Règlements de l’institut
+
+Le directeur édicte les règlements d’exécution de la présente ordonnance et règle si
+nécessaire les autres détails concernant le personnel de l’institut.
+
+16
+17
+
+18
 
 RS 170.32
 Nouvelle teneur selon le ch. II 79 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
@@ -957,21 +1030,12 @@ Abrogés par le ch. II 79 de l’O du 8 nov. 2006 portant adaptation d’ordonna
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 
-Personnel de l'Institut suisse des produits thérapeutiques
-
-Chapitre 6
-
-Dispositions finales
-
-Art. 45
-
-Règlements de l’institut
+15
 
 812.215.4
-
-Le directeur édicte les règlements d’exécution de la présente ordonnance et règle si
-nécessaire les autres détails concernant le personnel de l’institut.
 Art. 46
+
+Substances thérapeutiques
 
 Dispositions transitoires
 
@@ -983,16 +1047,25 @@ peut prolonger ce délai pour les personnes ayant atteint un âge déterminé ou
 2 Le calcul de la prime de fidélité tiendra compte des années de travail reconnues
 
 selon l’ancien droit.
+Art. 46a19
+
+Disposition transitoire de la modification du 9 avril 2008
+
+Au cours d’une période transitoire de cinq ans à compter de l’entrée en vigueur
+complète de la loi du 20 décembre 2006 relative à PUBLICA20, l’institut assume la
+moitié des coûts liés au financement de la rente transitoire selon l’art. 24b, quel que
+soit le salaire déterminant.
 Art. 47
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-15
-
-812.215.4
+19
+20
 
 16
 
-Substances thérapeutiques
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1919).
+RS 172.222.1
