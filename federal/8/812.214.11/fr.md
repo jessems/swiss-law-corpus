@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080401-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2008)
+du 9 novembre 2001 (Etat le 1er juillet 2008)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -33,7 +33,9 @@ Pharmacopée
 Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
-Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067 et Supplément 6.1 à la Pharmacopoea Europaea de mars 20077;
+Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, Supplément
+6.1 à la Pharmacopoea Europaea de mars 20077 et Supplément 6.2 à la
+Pharmacopoea Europaea de mars 20077;
 
 b.
 
@@ -55,8 +57,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RS 812.212.24).
 6
-Nouvelle teneur selon le ch. I de l’O de l’institut du 7 déc. 2007, en vigueur depuis le
-1er avril 2008 (RO 2008 555).
+Nouvelle teneur selon le ch. I de l’O de l’institut du 15 fév. 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 783).
 7
 Original publié par le Conseil de l’Europe. On peut obtenir l’édition originale française
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées par l’O du
