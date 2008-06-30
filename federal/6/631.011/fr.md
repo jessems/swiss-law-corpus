@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er mai 2007)
+du 4 avril 2007 (Etat le 1er juillet 2008)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -285,7 +285,8 @@ d’une carte de crédit ou de débit reconnue par l’administration des douane
 
 c.
 
-dans les autres cas: en espèces en francs suisses ou au moyen de chèques reconnus par l’administration des douanes.
+dans les autres cas: en espèces en francs suisses ou au moyen de chèques
+reconnus par l’administration des douanes.
 
 2 Dans des cas exceptionnels, l’administration des douanes peut également accepter
 des monnaies étrangères à des conditions qu’elle définit elle-même.
@@ -607,7 +608,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 Régime général
 
-Annexe 1
+Annexe 18
 (art. 2)
 
 Tarif pour le trafic touristique
@@ -695,14 +696,8 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Pommes, poires, coings, prunes, pruneaux,
-reines-claudes, mirabelles, abricots, cerises, fraises,
-framboises, groseilles, mûres et cassis, frais:
-– par sorte jusqu’à 20 kg par personne
-– quantité excédant 20 kg
-
-en franchise
-3.50 par kg
+Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 693).
 
 631.011
 
@@ -715,7 +710,16 @@ Désignation des marchandises
 
 Taux forfaitaire en francs
 
-9
+8
+
+Pommes, poires, coings, prunes, pruneaux,
+reines-claudes, mirabelles, abricots, cerises, fraises,
+framboises, groseilles, mûres et cassis, frais:
+– par sorte jusqu’à 20 kg par personne
+– quantité excédant 20 kg
+
+en franchise
+3.50 par kg
 
 Produits de pommes de terre tels que farine, flocons,
 pommes-chips, pommes frites:
@@ -748,6 +752,8 @@ sans alcool; cidre de pommes et cidre de poires:
 en franchise
 –.90 par l
 
+9
+
 10
 
 11
@@ -769,7 +775,8 @@ Autres boissons fermentées
 15
 
 Vins doux et vermouths ainsi qu’autres vins de raisins
-frais préparés à l’aide de plantes ou d’autres substances aromatiques:
+frais préparés à l’aide de plantes ou d’autres
+substances aromatiques:
 – jusqu’à 22 % vol
 – de plus de 22 % vol
 
@@ -805,11 +812,22 @@ Tabacs manufacturés:
 15.— par kg
 136.— par kg
 11.— par kg
+11
+
+631.011
+
+Régime général
+
+Groupe
+tarifaire
+
+Désignation des marchandises
+
+Taux forfaitaire en francs
 
 18
 
-Essence, huile diesel, destinées à être utilisées comme
-carburant
+Carburants
 
 –.75 par l
 
@@ -819,11 +837,11 @@ Autres marchandises
 
 en franchise
 
-11
+12
 
 631.011
 
-Régime général
+O du DFF sur les douanes
 
 Annexe 2
 (art. 27, al. 1)
@@ -897,11 +915,11 @@ Chef du trafic touristique
 
 Sergent-major du Cgfr
 
-12
+13
 
 631.011
 
-O du DFF sur les douanes
+Régime général
 
 Fonctions
 
@@ -923,22 +941,20 @@ spéciales
 Garde-frontière
 Collaborateur spécialisé
 
+14
+
 Caporal du Cgfr, appointé du Cgfr
 ou garde-frontière
 
-13
+O du DFF sur les douanes
 
 631.011
-
-Régime général
-
 Annexe 3
 (art. 30)
 
 Abrogation du droit en vigueur
 Sont abrogés:
 
-8
 9
 10
 11
@@ -946,47 +962,46 @@ Sont abrogés:
 13
 14
 15
-
-14
+16
 
 1.
 
 l’ordonnance du DFF du 5 octobre 1959 concernant la région de Samnaun et
-de Sampuoir exclue du territoire douanier suisse8;
+de Sampuoir exclue du territoire douanier suisse9;
 
 2.
 
-l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement9;
+l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement10;
 
 3.
 
 l’ordonnance du DFF du 1er mars 1968 concernant l’entreposage en transit
-dans les ports rhénans10;
+dans les ports rhénans11;
 
 4.
 
 l’ordonnance du DFF du 31 décembre 1964 concernant l’entreposage en
 transit, dans les ports rhénans, de céréales et de marchandises similaires de
-grande consommation11;
+grande consommation12;
 
 5.
 
 l’ordonnance du 4 avril 1972 concernant le traitement douanier du bétail
-d’estivage et d’hivernage12;
+d’estivage et d’hivernage13;
 
 6.
 
-l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs13;
+l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs14;
 
 7.
 
 l’ordonnance du DFF du 10 décembre 2002 réglant les compétences de
-l’administration des douanes en matière pénale14;
+l’administration des douanes en matière pénale15;
 
 8.
 
 le règlement du 2 décembre 1971 concernant l’importation en franchise de
-matériel de guerre destiné à la Confédération15.
+matériel de guerre destiné à la Confédération16.
 
 [RO 1959 908]
 [RO 1973 1389, 1988 1774]
@@ -996,3 +1011,11 @@ matériel de guerre destiné à la Confédération15.
 [RO 2002 335, 2007 35 37]
 [RO 2002 4206]
 Recueil de la Feuille officielle militaire (RFM) 88 982
+
+15
+
+631.011
+
+16
+
+Régime général

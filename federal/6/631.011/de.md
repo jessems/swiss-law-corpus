@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Mai 2007)
+vom 4. April 2007 (Stand am 1. Juli 2008)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -188,10 +188,9 @@ Art. 10
 Viehregister
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-1 Die Tierhalterin oder der Tierhalter muss während der Dauer des Grenzweidegan-
+1 Die Tierhalterin oder der Tierhalter muss während der Dauer des Grenzweide-
 
-ges ein Viehregister führen. Alle Veränderungen in der Zahl der Tiere, namentlich
-Geburt, Tod oder Verkauf, sind unter Angabe des Datums einzutragen.
+ganges ein Viehregister führen. Alle Veränderungen in der Zahl der Tiere, namentlich Geburt, Tod oder Verkauf, sind unter Angabe des Datums einzutragen.
 2 Bei der Rückkehr der Tiere in das Herkunftsland muss die Tierhalterin oder der
 
 Tierhalter das Register der Zollstelle vorlegen.
@@ -232,7 +231,9 @@ Art. 13
 Tote Tiere
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-1 Frisches Fleisch, rohe Häute und Felle von im Zollausland gestorbenen oder notgeschlachteten inländischen Tieren sind zollfrei.
+1 Frisches Fleisch, rohe Häute und Felle von im Zollausland gestorbenen oder not-
+
+geschlachteten inländischen Tieren sind zollfrei.
 2 Im Zollgebiet gestorbene oder notgeschlachtete ausländische Tiere müssen nicht
 
 ausgeführt werden, wenn sie im Zollgebiet vernichtet werden. Der Zollstelle ist eine
@@ -565,8 +566,7 @@ dritter Zollkreis, mit Direktionssitz in Genf: er umfasst die Kantone Freiburg, 
 
 d.
 
-vierter Zollkreis, mit Direktionssitz in Lugano: er umfasst den Kanton
-Tessin sowie den bündnerischen Bezirk Moësa.
+vierter Zollkreis, mit Direktionssitz in Lugano: er umfasst den Kanton Tessin sowie den bündnerischen Bezirk Moësa.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 30
@@ -586,7 +586,7 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 Zollordnung im Allgemeinen
 
-Anhang 1
+Anhang 18
 (Art. 2)
 
 Zolltarif für den Reiseverkehr
@@ -629,7 +629,7 @@ Tieren der Zolltarifgruppe 1 und Hausgeflügel;
 
 6
 
-7
+8
 
 10
 
@@ -669,12 +669,8 @@ Schnittblumen:
 zollfrei
 35.— je kg
 
-Gemüse, frisch oder gefroren:
-– je Sorte bis 20 kg pro Person
-– 20 kg übersteigende Menge
-
-zollfrei
-3.70 je kg
+Bereinigt gemäss Ziff. III der V des EFD vom 3. März 2008, in Kraft seit 1. Juli 2008
+(AS 2008 693).
 
 631.011
 
@@ -684,7 +680,14 @@ Zolltarifgruppe
 
 Warenbezeichnung
 
-8
+7
+
+Gemüse, frisch oder gefroren:
+– je Sorte bis 20 kg pro Person
+– 20 kg übersteigende Menge
+
+zollfrei
+3.70 je kg
 
 Äpfel, Birnen, Quitten, Pflaumen, Zwetschgen,
 Reineclauden, Mirabellen, Aprikosen, Kirschen,
@@ -725,6 +728,8 @@ ohne Alkohol; Apfel- und Birnenwein:
 
 zollfrei
 –. 90 je l
+
+8
 
 9
 
@@ -799,7 +804,7 @@ Tabakwaren:
 
 18
 
-Benzin, Dieselöl, zur Verwendung als Treibstoff
+Treibstoffe
 
 19
 
@@ -927,7 +932,6 @@ Anhang 3
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 
-8
 9
 10
 11
@@ -935,41 +939,42 @@ Folgende Erlasse werden aufgehoben:
 13
 14
 15
+16
 
 1.
 
-Verfügung des EFZD vom 5. Oktober 19598 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+Verfügung des EFZD vom 5. Oktober 19599 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
 
 2.
 
-Verordnung vom 24. August 19739 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+Verordnung vom 24. August 197310 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
 
 3.
 
-Verfügung des EFZD vom 1. März 196810 über die Transitlagerung in den
+Verfügung des EFZD vom 1. März 196811 über die Transitlagerung in den
 Rheinhäfen
 
 4.
 
-Verfügung des EFZD vom 31. Dezember 196411 über die Transitlagerung
+Verfügung des EFZD vom 31. Dezember 196412 über die Transitlagerung
 von Getreide und ähnlichen Massengütern in den Rheinhäfen
 
 5.
 
-Verordnung vom 4. April 197212 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+Verordnung vom 4. April 197213 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
 
 6.
 
-Verordnung des EFD vom 1. Februar 200213 über den Zolltarif für den Reisendenverkehr
+Verordnung des EFD vom 1. Februar 200214 über den Zolltarif für den Reisendenverkehr
 
 7.
 
-Verordnung des EFD vom 10. Dezember 200214 über die Strafkompetenzen
+Verordnung des EFD vom 10. Dezember 200215 über die Strafkompetenzen
 der Zollverwaltung
 
 8.
 
-Reglement vom 2. Dezember 197115 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
+Reglement vom 2. Dezember 197116 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
 [AS 1959 877]
 [AS 1973 1389]
