@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20060101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.012
 
 (Störfallverordnung, StFV)
-vom 27. Februar 1991 (Stand am 23. August 2005)
+vom 27. Februar 1991 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 und 39 Absatz 1 des Bundesgesetzes vom
@@ -272,6 +272,11 @@ Schädigungen der Bevölkerung oder der Umwelt.
 3 Der Inhaber muss den Kurzbericht ergänzen, wenn sich die Verhältnisse wesent-
 
 lich geändert haben oder relevante neue Erkenntnisse vorliegen.
+Art. 6
+
+Beurteilung des Kurzberichts, Risikoermittlung
+
+1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
 
 17
 
@@ -289,13 +294,8 @@ SR 814.912
 
 Störfallverordnung
 
-Art. 6
-
 814.012
 
-Beurteilung des Kurzberichts, Risikoermittlung
-
-1 Die Vollzugsbehörde prüft, ob der Kurzbericht vollständig und richtig ist.
 2 Insbesondere prüft sie:
 
 a.
@@ -331,7 +331,7 @@ bar ist. Sie hält ihre Beurteilung in einem Kontrollbericht fest.
 2 Bei der Beurteilung der Tragbarkeit des Risikos berücksichtigt sie die Risiken in
 
 der Umgebung und beachtet namentlich, dass die Wahrscheinlichkeit, mit der ein
-Störfall eintritt, um so geringer sein muss, je:
+Störfall eintritt, umso geringer sein muss, je:
 a.
 
 schwerer die Schutzbedürfnisse der Bevölkerung oder der Umwelt vor
@@ -361,6 +361,7 @@ Information über die Kontrollergebnisse
 
 Die Vollzugsbehörde gibt auf Anfrage die Zusammenfassung der Risikoermittlung
 nach Anhang 4 und den Kontrollbericht bekannt. Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
+
 5
 
 814.012
@@ -390,12 +391,12 @@ auf Ersuchen alle weiteren zur Ermittlung und Beurteilung des Risikos erforderli
 
 3 Bei
 
-den Dienststellen des Eidgenössischen Departementes für Verteidigung,
+den Dienststellen des Eidgenössischen Departements für Verteidigung,
 Bevölkerungsschutz und Sport23, die gefährliche Güter nach SDR oder nach der
 Verordnung vom 1. Juni 198324 über den militärischen Strassenverkehr transportieren, sorgt die Direktion der Eidgenössischen Militärverwaltung auf Ersuchen des
-Bundesamtes für Umwelt, Wald und Landschaft (Bundesamt) für die Erhebung der
-Angaben nach Absatz 2.
-4 Der Transportunternehmer, der gefährliche Güter nach ADNR25 transportiert, muss
+Bundesamtes für Umwelt25 (Bundesamt) für die Erhebung der Angaben nach Absatz
+2.
+4 Der Transportunternehmer, der gefährliche Güter nach ADNR26 transportiert, muss
 der Vollzugsbehörde mitteilen:
 
 a.
@@ -417,6 +418,7 @@ Art. 11
 23
 24
 25
+26
 
 6
 
@@ -428,6 +430,8 @@ SR 741.621
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 [AS 1983 627, 1985 890, 1986 22, 1991 95, 1992 1737. AS 1994 2211 Art. 63 Ziff. 1]
 Siehe heute die V vom 11. Febr. 2004 (SR 510.710).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom
 29. Nov. 2001 (SR 747.224.141).
 
@@ -571,11 +575,11 @@ Fachkommissionen
 
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion26 kann zur Beratung des Bundesamtes Fachkommissionen einsetzen, in welchen
+tion27 kann zur Beratung des Bundesamtes Fachkommissionen einsetzen, in welchen
 die interessierten Kreise angemessen vertreten sind.
 2 Beratungsstelle für Betriebe, in denen eine Tätigkeit mit gentechnisch veränderten
 
-oder pathogenen Mikroorganismen durchgeführt wird, ist die Eidgenössische Fachkommission für biologische Sicherheit.27
+oder pathogenen Mikroorganismen durchgeführt wird, ist die Eidgenössische Fachkommission für biologische Sicherheit.28
 Art. 22
 
 Richtlinien
@@ -585,7 +589,7 @@ Bestimmungen der Verordnung erläutern; dazu gehören insbesondere die Bestimmun
 Kurzberichts und der Risikoermittlung sowie deren Prüfung und Beurteilung.
 
 6. Abschnitt: Schlussbestimmungen
-Art. 2328
+Art. 2329
 
 Vollzug
 
@@ -597,39 +601,45 @@ Bund überträgt.
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so
 vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes
 und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
-Art. 24
 
-Änderung bisherigen Rechts
+3 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
 
-1. Die Verordnung vom 19. Dezember 198329 über die Verhütung von Unfällen und
-Berufskrankheiten wird wie folgt geändert:
-Art. 101 Abs. 2 Bst. e
-...
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200830 als Fachstelle des Bundes bezeichnet ist.31
 
-26
 27
 28
 29
+30
+31
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.912).
 Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die
 Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 832.30. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (SR 510.620).
 
 9
 
 814.012
+Art. 24
 
 Schutz des ökologischen Gleichgewichts
 
-2. Die Rohrleitungsverordnung vom 11. September 196830 wird wie folgt geändert:
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 19. Dezember 198332 über die Verhütung von Unfällen und
+Berufskrankheiten wird wie folgt geändert:
+Art. 101 Abs. 2 Bst. e
+…
+2. Die Rohrleitungsverordnung vom 11. September 196833 wird wie folgt geändert:
 Art. 14 Ziff. 16
-...
+…
 Art. 26 Abs. 1 Ziff. 9 und Abs. 3
-...
+…
 Art. 25
 
 Übergangsbestimmungen
@@ -642,12 +652,12 @@ für Betriebe bis 1. April 1993;
 
 b.
 
-für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes vom 20. Dezember 195731 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
+für Eisenbahnanlagen, die dem inländischen und internationalen Durchgangsverkehr dienen wie Hauptbahnen nach Artikel 2 des Eisenbahngesetzes vom 20. Dezember 195734 bis 1. April 1993; für die übrigen Eisenbahnanlagen bis 1. April 1994;
 
 c.
 
 für Europastrassen, Autobahnen und Autostrassen nach der Verordnung vom
-6. Juni 198332 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
+6. Juni 198335 über die Durchgangsstrassen bis 1. April 1993; für die übrigen Durchgangsstrassen bis 1. April 1994;
 
 d.
 
@@ -666,12 +676,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1991 in Kraft.
 
-30
-31
 32
+33
+34
+35
 
 10
 
+SR 832.30. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24
 Ziff. 2, 1993 879 Anhang 3 Ziff. 15 2609, 1996 2418. AS 2000 746 Art. 37]
 SR 742.101
@@ -683,13 +695,13 @@ Störfallverordnung
 Anhang 1
 
 Geltungsbereich und Kurzbericht
-Anhang 1.133
+Anhang 1.136
 (Art. 1 und 5)
 
 Mengenschwellen für Stoffe, Zubereitungen oder Sonderabfälle
 1
 
-...
+…
 
 2
 21
@@ -719,11 +731,10 @@ werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverh�
 
 Sonderabfälle
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200534 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es
-berücksichtigt dabei insbesondere deren:
-33
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 200537 über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere deren:
+36
 
-34
+37
 
 Bereinigt gemäss Ziff. II 8 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes
@@ -1034,15 +1045,15 @@ Mittlere effektive Konzentration der Schwimmunfähigkeit für 50 % der Daphnien
 Die Bestimmungen der Tierschutzgesetzgebung sind zu beachten
 Mittlere letale Konzentration
 
-...
+…
 
 Störfallverordnung
 
 814.012
-Anhang 1.235
+Anhang 1.238
 (Art. 1 und 5)
 
-35
+38
 
 Aufgehoben durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999
 (SR 814.912).
@@ -1056,7 +1067,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 2
 
 Grundsätze beim Treffen allgemeiner Sicherheitsmassnahmen
-Anhang 2.136
+Anhang 2.139
 (Art. 3)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1064,7 +1075,7 @@ Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss
 beim Treffen der allgemeinen Sicherheitsmassnahmen insbesondere die folgenden
 Grundsätze berücksichtigen; er muss:
 
-36
+39
 
 16
 
@@ -1143,15 +1154,15 @@ und sich mit den Ereignisdiensten absprechen.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.237
+Anhang 2.240
 (Art. 3)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-37
-38
+40
+41
 
 18
 
@@ -1167,7 +1178,7 @@ ersetzen;
 c.
 
 die Sicherheitsmassnahmen nach Anhang 4 der Einschliessungsverordnung
-vom 25. August 199938 ergreifen;
+vom 25. August 199941 ergreifen;
 
 d.
 
@@ -1240,13 +1251,13 @@ Schutz des ökologischen Gleichgewichts
 Anhang 3
 
 Besondere Sicherheitsmassnahmen
-Anhang 3.139
+Anhang 3.142
 (Art. 4)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
 Der Inhaber eines Betriebs mit Stoffen, Zubereitungen oder Sonderabfällen muss:
 
-39
+42
 
 20
 
@@ -1290,14 +1301,14 @@ in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 Störfallverordnung
 
 814.012
-Anhang 3.240
+Anhang 3.243
 (Art. 4)
 
 Betriebe mit Mikroorganismen
 Der Inhaber eines Betriebs, in dem eine Tätigkeit mit gentechnisch veränderten oder
 pathogenen Mikroorganismen durchgeführt wird, muss:
 
-40
+43
 
 a.
 
@@ -1339,7 +1350,7 @@ Schutz des ökologischen Gleichgewichts
 Anhang 4
 
 Risikoermittlung
-Anhang 4.141
+Anhang 4.144
 (Art. 6)
 
 Betriebe mit Stoffen, Zubereitungen oder Sonderabfällen
@@ -1367,7 +1378,7 @@ für die Vollzugsbehörde bereitzuhalten.
 2
 21
 
-41
+44
 
 22
 
@@ -1569,7 +1580,7 @@ Einschätzung des vom gesamten Betrieb ausgehenden Risikos.
 Störfallverordnung
 
 814.012
-Anhang 4.242
+Anhang 4.245
 (Art. 6)
 
 Betriebe mit Mikroorganismen
@@ -1618,14 +1629,14 @@ Angaben zur Umgebung mit Übersichtsplan.
 Tätigkeiten mit Mikroorganismen
 –
 
-42
-43
+45
+46
 
 Bezeichnung des Betriebs mit Situationsplan, einschliesslich vorhandener
 Bewilligungen oder Plangenehmigungen,
 
 Risikobewertung nach Artikel 8 der Einschliessungsverordnung vom
-25. August 199943, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
+25. August 199946, insbesondere Identität und Eigenschaften der Mikroorganismen sowie Art und Umfang der Tätigkeit:
 
 Bereinigt durch Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 25. Aug. 1999,
 in Kraft seit 1. Nov. 1999 (SR 814.912).
@@ -1665,11 +1676,11 @@ Beschreibung der Teile der Anlagen,
 
 –
 
-...
+…
 
 *
 
-...
+…
 
 *
 
@@ -1681,7 +1692,7 @@ unmittelbar mit den Mikroorganismen arbeiten.
 Abfälle, Abwasser und Abluft
 –
 
-...
+…
 
 –
 
@@ -1697,11 +1708,11 @@ Sicherheitsmassnahmen
 –
 
 Klasse der Tätigkeit nach der Einschliessungsverordnung vom 25. August
-199944
+199947
 
 –
 
-Massnahmen nach der Einschliessungsverordnung ,
+Massnahmen nach der Einschliessungsverordnung,
 
 –
 
@@ -1718,7 +1729,7 @@ Analyse
 Methoden
 –
 
-44
+47
 
 26
 
