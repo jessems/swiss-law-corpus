@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 1. Januar 2008)
+vom 29. Februar 1988 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Bundesgesetzes vom 20. Juni 19861
@@ -566,29 +566,31 @@ Bundesamt14
 erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11
 Absatz 1.15
 
+3 Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisda-
+
+ten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200816 als Fachstelle des Bundes bezeichnet ist.17
+
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 197116 zum Bundesgesetz über Jagd und
+Die Vollziehungsverordnung vom 7. Juni 197118 zum Bundesgesetz über Jagd und
 Vogelschutz wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-1. Die Artenschutzverordnung vom 19. August 198117 wird wie folgt geändert:
+1. Die Artenschutzverordnung vom 19. August 198119 wird wie folgt geändert:
 Ingress, dritte Zeile
-...
-Art. 1 Abs. 1 Einleitung und Bst. c. sowie Abs. 2
-...
-
 14
 
 15
 
 16
 17
+18
+19
 
 8
 
@@ -598,6 +600,9 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
 [AS 1971 848]
 [AS 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1993 879 Anhang 3 Ziff. 11, 1998
 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51 Ziff. 1, 2006 4705 Ziff. II 33,
@@ -607,14 +612,17 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 
 Verordnung
 
+...
+Art. 1 Abs. 1 Einleitung und Bst. c. sowie Abs. 2
+...
 Art. 5 Bst. d–f
 ...
 Art. 7
 ...
 Art. 7a
 ...
-2. ...18
-3. Die Verordnung vom 19. August 198119 über die eidgenössischen
+2. ...20
+3. Die Verordnung vom 19. August 198121 über die eidgenössischen
 Jagdbanngebiete wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
@@ -622,9 +630,9 @@ Art. 21
 
 Übergangsrecht
 
-1 ...20
-2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.21
-3 ...22
+1 ...22
+2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.23
+3 ...24
 
 Art. 22
 
@@ -632,11 +640,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
-18
-19
 20
 21
 22
+23
+24
 
 Aufgehoben durch Art. 6 Abs. 2 der V vom 1. Nov. 1989 über die Mitteilung kantonaler
 Strafentscheide [AS 1989 2328].
