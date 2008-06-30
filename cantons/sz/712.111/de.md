@@ -3,33 +3,27 @@ jurisdiction: "SZ"
 number: "712.111"
 title: "Vollzugsverordnung zur Kantonalen Verordnung zum Gewässerschutzgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/85264/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17297"
 format: "pdf"
 ---
 
 712.111
 Vollzugsverordnung zur Kantonalen Verordnung zum Gewässerschutzgesetz
-1
-(GSchG-VV)
+(GSchG-VV) 1
 (Vom 3. Juli 2001)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 45 des Bundesgesetzes über den Schutz der Gewässer vom
-2
-24. Januar 1991 (GSchG) und § 3 Abs. 1 der Kantonalen Verordnung zum
-3
-Bundesgesetz über den Schutz der Gewässer vom 19. April 2000 (KVzGSchG),
+24. Januar 1991 (GSchG)2 und § 3 Abs. 1 der Kantonalen Verordnung zum
+Bundesgesetz über den Schutz der Gewässer vom 19. April 2000 (KVzGSchG),3
 
 beschliesst:
-
 I. Allgemeine Bestimmung
-§1
+§14
 
-Zweck
-
-1
+Zweck und Geltungsbereich
 
 Diese Vollzugsverordnung schafft die organisatorischen Voraussetzungen für
 den Vollzug der Gewässerschutzvorschriften durch kantonale sowie kommunale
@@ -37,17 +31,17 @@ Behörden und Amtsstellen.
 2
 Sie regelt nicht den Vollzug von Vorschriften, die Bundesstellen vorbehalten
 sind.
+3
+Im Baubewilligungsverfahren geben die in dieser Vollzugsverordnung als zuständig bezeichneten Behörden an Stelle einer Bewilligung oder einer Zustimmung eine Stellungnahme ab. Im Übrigen richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
+1
 
 II. Zuständige Behörden
 §2
 
 1. Kantons- und Regierungsrat
 
-1
-
 Der Kantonsrat sichert bei Wasserentnahmen aus Gewässern eine angemessene
-Restwassermenge (Art. 29 ff. GSchG), soweit er nach der Wasserrechtsgesetzge4
-bung eine Konzession erteilt.
+Restwassermenge (Art. 29 ff. GSchG), soweit er nach der Wasserrechtsgesetzgebung5 eine Konzession erteilt.
 2
 Der Regierungsrat übt die ihm nach Bundesrecht und kantonalem Recht direkt
 zustehenden Befugnisse aus.
@@ -58,29 +52,41 @@ Gewässern, soweit er nach der Wasserrechtsgesetzgebung eine Konzession
 erteilt (Art. 29 ff. GSchG);
 b) die generelle Herabsetzung der zulässigen Düngergrossvieheinheiten
 (Art. 14 Abs. 6 GSchG).
-§3
+1
 
-2. Departement des Innern
+§36
 
-Das Departement des Innern ist zuständig für:
+2. Umweltdepartement
+
+Das Umweltdepartement ist zuständig für:
 a) die Koordination des Vollzugs in den zuständigen Departementen und Amtsstellen;
-b) die Aufteilung des Kantonsgebietes in Gewässerschutzbereiche (Art. 19
-Abs. 1 GSchG; § 21 Abs. 1 KVzGSchG);
-SRSZ 31.1.2002
+1
+
+SRSZ 1.2.2009
 
 1
 
 712.111
+b) die Aufteilung des Kantonsgebietes in Gewässerschutzbereiche (Art. 19
+Abs. 1 GSchG; § 21 Abs. 1 KVzGSchG);
 c) die Ausscheidung der Grundwasserschutzareale und die Überwälzung von
 Entschädigungen bei Eigentumsbeschränkungen (Art. 21 GSchG; § 21
 Abs. 1 KVzGSchG);
 d) die Abgabe von Kontrollausweisen (§ 43 KVzGSchG);
 e) die Androhung und Anordnung der Ersatzvornahme gegenüber säumigen
 Gemeinwesen (§ 46 KVzGSchG).
-§4
-1
-
+2
+Es ist zuständig für die Sicherung angemessener Restwassermengen (Art. 29
+ff. GSchG), soweit dafür nicht der Kantons- oder Regierungsrat zuständig ist.
+3
+Es legt die Restwassermenge im Bewilligungs- oder Sanierungsverfahren sowie
+im Konzessionsverfahren der Bezirke fest (§ 30 Abs. 3 KVzGSchG).
+4
+Es prüft entsprechende Massnahmen für Anlagen, bei denen kein Konzessionsverfahren notwendig ist (z.B. ehehafte Rechte).
 5
+Es ist zuständig für den Vollzug der Verordnung über die Trinkwasserversorgung
+in Notlagen (VTN) mit Ausnahme von Art. 8 VTN.
+§47
 
 3. Amt für Umweltschutz
 
@@ -100,8 +106,7 @@ c) die Bewilligung für Bauten und Anlagen in den besonders gefährdeten Gewäss
 GSchG);
 d) die Bewilligung für den Bau, die Änderung und die Erweiterung von Anlagen
 mit wassergefährdenden Flüssigkeiten (Art. 22 Abs. 2 GSchG) sowie deren
-6
-Abnahme (Art 11. Abs. 1 VWF );
+Abnahme (Art 11. Abs. 1 VWF8);
 e) die Führung eines Katasters der Anlagen mit wassergefährdenden Flüssigkeiten (Art. 12 VWF);
 f) die Revisions- und Kontrollmassnahmen bei Anlagen mit wassergefährdenden Flüssigkeiten, die eine besondere Gefahr für die Gewässer darstellen
 (Art 16 Abs. 3 VWF);
@@ -109,17 +114,20 @@ g) die Erteilung, die Beschränkung und der Entzug der Bewilligung von Revisions
 h) die Bewilligung zum Einbringen fester Stoffe in Seen (Art. 39 GSchG);
 i) die Bewilligung zur Ausbeutung von Kies, Sand und anderem Material
 (Art. 44 GSchG);
-j) die Durchführung von Erhebungen, die für den Vollzug des Gewässerschutzgesetzes erforderlich sind, und die Mitteilung der Ergebnisse (Art. 58 Abs. 1
-GSchG);
-k) das Erstellen der Inventare über die Wasserversorgungsanlagen, die Grundwasservorkommen und die Quellen für die Trinkwasserversorgung in Not7
-lagen (Art. 58 Abs. 2 GSchG; Art. 8 VTN );
-l)
-die Bewilligung der Einleitung von verschmutztem Abwasser in ein Gewäs8
-ser (Art. 6 Abs. 1 GSchV ) sowie von Industrieabwasser und anderem Abwasser in die öffentliche Kanalisation (Art. 7 Abs. 1 GSchV);
-m) die Verschärfung oder Ergänzung der Anforderungen an die Einleitung in ein
+1
+
 2
 
 712.111
+j)
+
+die Durchführung von Erhebungen, die für den Vollzug des Gewässerschutzgesetzes erforderlich sind, und die Mitteilung der Ergebnisse (Art. 58 Abs. 1
+GSchG);
+k) das Erstellen der Inventare über die Wasserversorgungsanlagen, die Grundwasservorkommen und die Quellen für die Trinkwasserversorgung in Notlagen (Art. 58 Abs. 2 GSchG; Art. 8 VTN9);
+l) die Bewilligung der Einleitung von verschmutztem Abwasser in ein Gewässer
+(Art. 6 Abs. 1 GSchV10) sowie von Industrieabwasser und anderem Abwasser
+in die öffentliche Kanalisation (Art. 7 Abs. 1 GSchV);
+m) Verschärfung oder Ergänzung der Anforderungen an die Einleitung in ein
 Gewässer (Art. 6 Abs. 2 GSchV) oder in die öffentliche Kanalisation (Art. 7
 Abs. 2 GSchV);
 n) die Erleichterung der Anforderungen an die Einleitung in ein Gewässer
@@ -154,7 +162,14 @@ sowie die Vorbereitung zu ihrer Genehmigung;
 e) die Prüfung der Notwendigkeit einer Vorbehandlung und Vorreinigung
 von Abwasser aus industriellen und gewerblichen Anlagen (§ 15 Abs. 2
 KVzGSchG);
-f) die Bewilligung für die Erstellung oder Änderung von öffentlichen Abwasseranlagen mit Ausnahme der Kanalisationen innerhalb der Bauzonen (§ 17
+SRSZ 1.2.2009
+
+3
+
+712.111
+f)
+
+die Bewilligung für die Erstellung oder Änderung von öffentlichen Abwasseranlagen mit Ausnahme der Kanalisationen innerhalb der Bauzonen (§ 17
 Abs. 2 Bst. a KVzGSchG);
 g) die Bewilligung für die Erstellung oder Änderung von privaten Anlagen,
 deren behandeltes Abwasser in ein Gewässer eingeleitet oder versickert wird
@@ -163,46 +178,28 @@ h) die Bewilligung für die Zuleitung von stetig anfallendem, unverschmutztem
 Abwasser zu einer zentralen Abwasserreinigungsanlage (§ 17 Abs. 2 Bst. c
 KVzGSchG);
 i) die Bewilligung für die Einleitung von industriellem oder gewerblichem Abwasser in die öffentliche Kanalisation (§ 17 Abs. 2 Bst. d KVzGSchG);
-SRSZ 31.1.2002
-
-3
-
-712.111
-j)
-
 die Bewilligung für die Einleitung von unverschmutztem Abwasser in ein
 Oberflächengewässer, sofern der generelle Entwässerungsplan dies nicht allgemein zulässt (§ 17 Abs. 2 Bst. e KVzGSchG);
-k) den Erlass der Weisungen zur Überwachung und Kontrolle aller Abwasseranlagen (§ 18 KVzGSchG);
-l) die Bewilligung für die Ein- und Ausfuhr von Klärschlamm generell oder im
+j) den Erlass der Weisungen zur Überwachung und Kontrolle aller Abwasseranlagen (§ 18 KVzGSchG);
+k) die Bewilligung für die Ein- und Ausfuhr von Klärschlamm generell oder im
 Einzelfall (§ 19 Abs. 3 KVzGSchG);
-m) die Vorprüfung von Grundwasserschutzzonen und -reglementen (§ 22 Abs. 1
+l) die Vorprüfung von Grundwasserschutzzonen und -reglementen (§ 22 Abs. 1
 KVzGSchG);
-n) die Abgabe und Erneuerung von Tankvignetten (§ 27 KVzGSchG);
-o) die Anhörung bei der Bewilligung von Bauten und Anlagen ausserhalb der
+m) die Abgabe und Erneuerung von Tankvignetten (§ 27 KVzGSchG);
+n) die Anhörung bei der Bewilligung von Bauten und Anlagen ausserhalb der
 besonders gefährdeten Gewässerschutzbereiche (§ 29 Abs. 2 KVzGSchG);
-p) die Zusicherung und Rückforderung von Kantonsbeiträgen (§ 37 Abs. 2,
+o) die Zusicherung und Rückforderung von Kantonsbeiträgen (§ 37 Abs. 2,
 § 38 Abs. 2 KVzGSchG);
-q) die Anordnung betreffend Mitteilungspflicht von Verfügungen und Entscheiden der Gemeinden und Bezirke (§ 39 Abs. 3 KVzGSchG);
-r) die Ausübung der Behördenbeschwerde gegen Verfügungen und Entscheide
+p) die Anordnung betreffend Mitteilungspflicht von Verfügungen und Entscheiden der Gemeinden und Bezirke (§ 39 Abs. 3 KVzGSchG);
+q) die Ausübung der Behördenbeschwerde gegen Verfügungen und Entscheide
 der Gemeinden und Bezirke (§ 40 KVzGSchG);
-s) die Ausübung der Parteirechte im Strafverfahren (§ 48 Abs. 2 KVzGSchG).
-§5
+r) die Ausübung der Parteirechte im Strafverfahren (§ 48 Abs. 2 KVzGSchG).
+§ 5 11
+§ 6 12
 
-4. Baudepartement
+4. Amt für Wasserbau
 
-1
-
-Das Baudepartement ist zuständig für die Sicherung angemessener Restwassermengen (Art. 29 ff. GSchG), soweit dafür nicht der Kantons- oder Regierungsrat zuständig ist.
-2
-Es legt die Restwassermenge im Bewilligungs- oder Sanierungsverfahren sowie
-im Konzessionsverfahren der Bezirke fest (§ 30 Abs. 3 KVzGSchG).
-3
-Es prüft entsprechende Massnahmen für Anlagen, bei denen kein Konzessionsverfahren notwendig ist (z.B. ehehafte Rechte).
-§6
-
-5. Dienststelle Wasserbau
-
-Die Dienststelle Wasserbau
+Das Amt für Wasserbau
 a) erteilt die Bewilligung der Spülung und Entleerung von Stauräumen (Art. 40
 GSchG);
 b) ordnet die erforderlichen Massnahmen zur Einsammlung von Treibgut bei
@@ -214,22 +211,20 @@ Fliessgewässern ohne ständige Wasserführung (Art. 37 GSchV);
 d) beurteilt und stellt die Sanierungsbedürftigkeit der bestehenden, inventarisierten Wasserentnahmen fest und erstellt den Bericht zuhanden der nach
 dem Wasserrechtsgesetz zuständigen Behörden sowie des Bundes (Art. 82
 Abs. 2 GSchG);
-e) nimmt Stellung zur Einleitung von unverschmutztem Abwasser in Fliessgewässer (Art. 6 Abs. 1 GSchV und § 17 Abs. 2 KVzGSchG);
-f) begleitet zusammen mit der Gewässerschutzfachstelle, interessierten Amtsstellen und betroffenen Dritten wie Eigentümern, Wuhrkorporationen usw.
-
 4
 
 712.111
+e) nimmt Stellung zur Einleitung von unverschmutztem Abwasser in Fliessgewässer (Art. 6 Abs. 1 GSchV und § 17 Abs. 2 KVzGSchG);
+f) begleitet zusammen mit der Gewässerschutzfachstelle, interessierten Amtsstellen und betroffenen Dritten wie Eigentümern, Wuhrkorporationen usw.
 mögliche Projekte zur Renaturierung von Oberflächengewässern und Öffnung
 eingedolter Gewässer (Anhang 1 GSchV);
 g) prüft Gesuche um Beiträge an die Renaturierung von Oberflächengewässern
-9
-und an die Öffnung eingedolter Gewässer (§ 58 WRG ).
-§7
+und an die Öffnung eingedolter Gewässer (§ 58 WRG13).
+§ 7 14
 
-6. Landwirtschaftsamt
+5. Amt für Landwirtschaft
 
-Das Landwirtschaftsamt
+Das Amt für Landwirtschaft
 a) ordnet die Erhöhung von Lagerkapazitäten für Hofdünger an (Art. 14 Abs. 3
 GSchG);
 b) bewilligt kleinere Lagerkapazitäten für Hofdünger (Art. 14 Abs. 3 GSchG);
@@ -253,71 +248,62 @@ Hofdünger sowie Rauhfuttersilos und ordnet wenn nötig deren Sanierung an
 j) sorgt für die fristgerechte Sanierung der bestehenden Lagereinrichtungen
 (Art. 77 GSchG) und die Anpassung der höchstzulässigen Düngermenge (Art.
 78 GSchG).
-§8
+2
+Es ist zuständig für die Beratung sowie die Aus- und Weiterbildung im Bereich
+der landwirtschaftlichen Bodenbewirtschaftung (Art. 27 und 51 GSchG).
+1
 
-7. Amt für landwirtschaftliche Bildung und Beratung
-
-Das Amt für landwirtschaftliche Bildung und Beratung ist zuständig für die
-Beratung sowie die Aus- und Weiterbildung im Bereich der landwirtschaftlichen
-Bodenbewirtschaftung (Art. 27 und 51 GSchG).
-§9
-
-8. Militär- und Polizeidepartement
-
-Das Militär- und Polizeidepartement ist zuständig für den Vollzug der Verordnung über die Trinkwasserversorgung in Notlagen (VTN) mit Ausnahme von
-Art. 8 VTN.
+§ 8 15
+§ 9 16
 § 10
 
 9. Umweltschutz- und Seepolizei
 
 1
-
-Die Umweltschutz- und Seepolizei erfüllt die gewässerschutzpolizeilichen Auf10
-gaben im Sinne der Polizeigesetzgebung (Art. 49 GSchG).
+Die Umweltschutz- und Seepolizei erfüllt die gewässerschutzpolizeilichen Aufgaben im Sinne der Polizeigesetzgebung17 (Art. 49 GSchG).
 2
 Sie ist im Übrigen zuständig für die Anordnung der Beseitigung von Treibgut
 aus Seen, sofern eine unmittelbare Beeinträchtigung der Schifffahrt droht.
-SRSZ 31.1.2002
+
+SRSZ 1.2.2009
 
 5
 
 712.111
 II. Gewässerschutzbereiche und Grundwasserschutzareale
-§ 11
+§ 11 18
 
 1. Bezeichnung der Gewässerschutzbereiche
-
-1
 
 Das Amt für Umweltschutz arbeitet den Entwurf für die Gewässerschutzbereiche aus. Es bezeichnet die besonders gefährdeten und die übrigen Bereiche
 (Art. 29 GSchV).
 2
 Es stellt den Entwurf den Bezirken und Gemeinden sowie den betroffenen
-Amtsstellen zur Stellungnahme zu, bevor das Departement des Innern die Gewässerschutzbereiche festlegt.
+Amtsstellen zur Stellungnahme zu, bevor das Umweltdepartement die Gewässerschutzbereiche festlegt.
 3
 Die Ausscheidung der Gewässerschutzbereiche ist periodisch, aber mindestens
 alle 10 Jahre zu überprüfen und falls notwendig zu überarbeiten.
-§ 12
+1
+
+§ 12 19
 
 2. Ausscheidung von Grundwasserschutzarealen
-
-1
 
 Das Amt für Umweltschutz prüft die Ausscheidung von Grundwasserschutzarealen und legt nach Anhörung der betroffenen Gemeinden und Wasserversorgungen den Entwurf für den Plan mit den Vorschriften während 30 Tagen
 öffentlich auf. Die Auflage erfolgt beim Amt für Umweltschutz und den betroffenen Gemeinden.
 2
-Während der Auflagefrist können die betroffenen Gemeinden und Wasserversorgungen sowie unmittelbar betroffene Grundeigentümer beim Departement des
-Innern schriftlich Einsprache erheben.
+Während der Auflagefrist können die betroffenen Gemeinden und Wasserversorgungen sowie unmittelbar betroffene Grundeigentümer beim Umweltdepartement schriftlich Einsprache erheben.
 3
-Das Departement des Innern legt die Grundwasserschutzareale fest und entscheidet gleichzeitig über die Einsprachen. Dagegen sind die Rechtsmittel ge11
-mäss der Verordnung über die Verwaltungsrechtspflege zulässig.
+Das Umweltdepartement legt die Grundwasserschutzareale fest und entscheidet gleichzeitig über die Einsprachen. Dagegen sind die Rechtsmittel gemäss
+der Verordnung über die Verwaltungsrechtspflege20 zulässig.
+1
+
 III. Verschiedene Bestimmungen
 § 13
 
 1. Zustandskontrollen und Schutzmassnahmen
 
 1
-
 Die Gemeinde kontrolliert periodisch den Zustand der Gewässer sowie der
 Abwasseranlagen im besiedelten Gebiet. Sie prüft dabei insbesondere alle Einleitungen in die Gewässer sowie allfällige Fehlanschlüsse.
 2
@@ -326,27 +312,26 @@ unternimmt sie die entsprechenden organisatorischen und baulichen Gegenmassnahme
 3
 Verschmutzungen sowie Gegenmassnahmen sind dem Amt für Umweltschutz
 sowie der Umweltschutz- und Seepolizei zu melden.
+
 § 14
-1
 
 2. Verzeichnis der öffentlichen Gebäude sowie Strassen und
 Plätze (§ 32 Abs. 4 KVzGSchG)
 
 Die Gemeinden erstellen ein Verzeichnis der öffentlichen Gebäude sowie aller
 öffentlichen und privaten Strassen und Plätze, die zusammen eine Fläche von
-2
-mehr als 500 m ergeben, und die der öffentlichen Kanalisation angeschlossen
+mehr als 500 m2 ergeben, und die der öffentlichen Kanalisation angeschlossen
 sind.
 2
 Sie führen das Verzeichnis periodisch nach.
+1
+
 6
 
 712.111
 § 15
 
 3. Zutrittsrecht und Kontrollausweise
-
-1
 
 Die Vollzugsstellen der kantonalen Verwaltung, die Umweltschutzbeauftragten
 der Gemeinden sowie mit Vollzugsaufgaben beauftragte Dritte erhalten befristete
@@ -355,22 +340,24 @@ und persönliche Kontrollausweise.
 Die Polizeiorgane weisen sich mit ihrem Polizeiausweis aus, welcher diesem
 Kontrollausweis gleichgestellt ist.
 3
-Für Kontrollen und Zutritt zu Anlagen haben die Zutrittsberechtigten den Kontrollausweis vorzuweisen. In der Regel erfolgt die Kontrolle auf Voranmeldung.
+Für Kontrollen und Zutritt zu Anlagen haben die Zutrittsberechtigten den
+Kontrollausweis vorzuweisen. In der Regel erfolgt die Kontrolle auf Voranmeldung.
+1
+
 § 16
 
 4. Informationsrechte und -pflichten
 
-1
-
 Die Bezirke und Gemeinden sowie die andern Amtsstellen informieren das Amt
 für Umweltschutz über ihre Vollzugstätigkeiten.
+2
 Verfügungen und Urteile der Strafbehörden sind dem Amt für Umweltschutz
 und dem betreffenden Gemeinwesen gleichzeitig wie dem Beklagten zuzustellen
 (§ 48 KVzGSchG).
 3
 Kantonale und kommunale Behörden und Amtsstellen sind zur Weitergabe von
 Akten sowie Anzeigen und Strafentscheiden an andere Behörden und Amtsstellen berechtigt, soweit sie für deren Vollzugsaufgaben erforderlich sind.
-2
+1
 
 IV. Abgeltungen und Beiträge
 § 17
@@ -379,18 +366,17 @@ IV. Abgeltungen und Beiträge
 a) Kantonsbeiträge nach § 36 Abs. 1 KVzGSchG
 
 1
-
 Die Kantonsbeiträge werden gestützt auf den Entscheid des Bundes festgesetzt.
 2
 Soweit die kantonale Verordnung oder diese Vollzugsverordnung nichts anderes
 bestimmen, gelten für die Kantonsbeiträge die einschlägigen Bestimmungen des
 Bundesrechts.
+
 § 18
 
 b) Kantonsbeiträge nach § 36 Abs. 2 KVzGSchG
 
 1
-
 Die Kantonsbeiträge für abwassertechnische Sanierungen werden für die Projektierungs- und Baukosten zugesichert, welche pro angeschlossenem Einwohnergleichwert über Fr. 6 000.- liegen.
 2
 Bei gewerblichen Betrieben wie Restaurants, Hotels usw. werden Beiträge für
@@ -399,29 +385,25 @@ Verkehrswerts der Gebäudeschatzung der Gesamtanlage sind.
 3
 Der Gemeinderat entscheidet nach Massgabe des kommunalen Abwasserreglements innert eines Jahres nach der Beitragszusicherung des Kantons über den
 Beitrag der Gemeinde.
-§ 19
 
-c) Kantonsbeiträge nach § 36 Abs. 3 KVzGSchG
-
-1
-
-Kantonsbeiträge werden gewährt, wenn die generelle Planung den eidgenössischen und kantonalen Vorgaben entspricht, einen sachgemässen Gewässerschutz gewährleistet und dem Stand der Technik entspricht.
-
-SRSZ 31.1.2002
+SRSZ 1.2.2009
 
 7
 
 712.111
-2
+§ 19
 
+c) Kantonsbeiträge nach § 36 Abs. 3 KVzGSchG
+
+Kantonsbeiträge werden gewährt, wenn die generelle Planung den eidgenössischen und kantonalen Vorgaben entspricht, einen sachgemässen Gewässerschutz gewährleistet und dem Stand der Technik entspricht.
+2
 Gestützt auf den Kostenvoranschlag für die Vorbereitungsarbeiten und die
 Planungsstudien werden die Kantonsbeiträge pauschal festgesetzt.
+1
 
-§ 20
+§ 20 21
 
 2. Beitragsgesuche und Zusicherungen
-
-1
 
 Gesuche um eine Beitragszusicherung sind dem Amt für Umweltschutz einzureichen. Dem Gesuch sind alle für die Überprüfung notwendigen Unterlagen
 beizulegen (Projektpläne, technischer Bericht, Kostenvoranschlag, hydraulische
@@ -429,22 +411,25 @@ und weitere erforderliche Berechnungen). Vor wesentlichen Änderungen ist die
 Zustimmung der zuständigen Behörde einzuholen.
 2
 Beitragsgesuche sind durch den Gemeinderat oder den Verbandsvorstand zu
-stellen. Das Amt für Umweltschutz leitet Gesuche für Bundesabgeltungen an
-das zuständige Bundesamt weiter und sorgt für die Vermittlung der Abgeltungen.
+stellen. Das Amt für Umweltschutz leitet Gesuche für Bundesabgeltungen an das
+zuständige Bundesamt weiter und sorgt für die Vermittlung der Abgeltungen.
 3
 Über kantonale Zusicherungen entscheidet:
 a) das Amt für Umweltschutz bis Fr. 80 000.-;
-b) das Departement des Innern bis Fr. 200 000.-;
+b) das Umweltdepartement bis Fr. 200 000.-;
 c) der Regierungsrat ab Fr. 200 000.- .
-§ 21
+1
+
+§ 21 22
 
 3. Verwirkung des Beitragsanspruchs
 
 1
-
 Wird ein Vorhaben vor der Zusicherung des Kantonsbeitrages in Angriff genommen, so verfällt der Beitragsanspruch.
 2
-Das Departement des Innern kann auf begründetes Gesuch hin einen vorzeitigen Arbeitsbeginn bewilligen (§ 37 Abs. 2 KVzGSchG).
+Das Umweltdepartement kann auf begründetes Gesuch hin einen vorzeitigen
+Arbeitsbeginn bewilligen (§ 37 Abs. 2 KVzGSchG).
+
 § 22
 
 4. Arbeitsablauf
@@ -452,7 +437,6 @@ Das Departement des Innern kann auf begründetes Gesuch hin einen vorzeitigen Ar
 Das Amt für Umweltschutz kann jederzeit in die Arbeiten, für die Beiträge des
 Bundes oder des Kantons zugesichert wurden, Einblick nehmen.
 § 23
-1
 
 5. Abrechnung
 
@@ -463,27 +447,27 @@ c) für abwassertechnische Sanierungen ausserhalb des Baugebietes die Beitragszu
 2
 Die Auszahlung der Kantonsbeiträge erfolgt nach den verfügbaren Voranschlagskrediten. Sofern sich Arbeiten über längere Zeit erstrecken, kann das
 Amt für Umweltschutz Teilzahlungen gewähren.
-3
-Die Auszahlung von Bundesabgeltungen richtet sich nach den Bestimmungen
-des Bundes.
+1
 
 8
 
 712.111
-V. Schlussbestimmungen
+Die Auszahlung von Bundesabgeltungen richtet sich nach den Bestimmungen
+des Bundes.
 
+3
+
+V. Schlussbestimmungen
 § 24
 
 1. Änderung von Erlassen
-12
 
-Die Vollzugsverordnung zum Wasserrechtsgesetz vom 13. September 1976
+Die Vollzugsverordnung zum Wasserrechtsgesetz vom 13. September 197623
 wird wie folgt geändert:
 
 § 13a und Überschrift
 6a. Beiträge an Gewässerverbauungen und Renaturierungen
 1
-
 Die Kantons- und Bezirksbeiträge an Gewässerverbauungen gemäss § 57 des
 Gesetzes werden wie folgt abgestuft:
 20 % im Normalfall
@@ -499,29 +483,21 @@ besonderem ökologischem Wert wie Vernetzung intakter Lebensräume, Beseitigung 
 3
 Die Dienststelle Wasserbau klärt die Beitragsvoraussetzungen ab und holt dazu
 die Stellungnahmen des Amtes für Umweltschutz und bei Bedarf weiterer interessierter Amtsstellen ein.
-§ 13b (neu)
-
-6b. Grundlagenbeschaffung
-
+§ 13b (neu) 6b. Grundlagenbeschaffung
 1
-
 Die Dienststelle Wasserbau zusammen mit den Bezirken erhebt die Grundlagen
 für den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau
-13
-vom 2. November 1994.
+vom 2. November 1994.24
 2
 Es beantragt den für die Richt- und Nutzungsplanung zuständigen Behörden
 die Berücksichtigung der Gefahrengebiete und des Raumbedarfs der Gewässer.
-
 § 25
 
 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur kantonalen Vollzugsverordnung zum Bundesgesetz über den Schutz
-14
-der Gewässer vom 5. Dezember 1995 aufgehoben.
-
-SRSZ 31.1.2002
+der Gewässer vom 5. Dezember 199525 aufgehoben.
+SRSZ 1.2.2009
 
 9
 
@@ -530,45 +506,69 @@ SRSZ 31.1.2002
 
 3. Inkrafttreten
 
-1
-
 Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
-15
-Sie tritt rückwirkend auf den 1. Juli 2001 in Kraft.
+Sie tritt rückwirkend auf den 1. Juli 2001 in Kraft.26
 1
 
-Abl 2001 1165 mit Änderung vom 18. Dezember 2001 (Abl. 2002 10).
+1
+GS 20-124 mit Änderungen vom 18. Dezember 2001 (GS 20-180), vom 17. Juni 2008 (GS
+22-22ad) und vom 18. Juni 2008 (VVzPBG, GS 22-19i).
+2
 SR 814.20.
 3
 SRSZ 712.110.
 4
-Wasserrechtsgesetz vom 11. September 1973, WRG, SRSZ 451.100.
+Überschrift und Abs. 3 (neu) in der Fassung vom 18. Juni 2008.
 5
-Abs. 2 Bst. b und c in der Fassung vom 18. Dezember 2001.
+Wasserrechtsgesetz vom 11. September 1973, WRG, SRSZ 451.100.
 6
+Überschrift und Einleitung zu Abs. 1 in der Fassung vom sowie Abs. 2 bis 5 neu eingefügt am
+17. Juni 2008.
+7
+Abs. 2 Bst. b und c in der Fassung vom 18. Dezember 2001.
+8
 Verordnung über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli
 1998, SR 814.202.
-7
+9
 Verordnung über die Sicherstellung der Wasserversorgung in Notlagen vom 20. November 1991,
 SR 531.32.
-8
-SR 814.201.
-9
-Wasserrechtsgesetz vom 11. September 1973, SRSZ 451.100.
 10
+SR 814.201.
+11
+Aufgehoben am 17. Juni 2008.
+12
+Überschrift und Einleitung in der Fassung vom 17. Juni 2008.
+13
+Wasserrechtsgesetz vom 11. September 1973, SRSZ 451.100.
+14
+Überschrift und Einleitung zu Abs. 1 in der Fassung vom sowie Abs. 2 neu eingefügt am 17.
+Juni 2008.
+15
+Aufgehoben am 17. Juni 2008.
+16
+Aufgehoben am 17. Juni 2008.
+17
 Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März 2000, SRSZ 520.110;
 Dienstreglement der Kantonspolizei (DR) vom 23. Januar 2001, SRSZ 520.111.
-11
+18
+Abs. 2 in der Fassung vom 17. Juni 2008.
+19
+Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+20
 SRSZ 234.110.
-12
+21
+Abs. 3 Bst. b in der Fassung vom 17. Juni 2008.
+22
+Abs. 2 in der Fassung vom 17. Juni 2008.
+23
 SRSZ 451.111.
-13
+24
 SR 721.100.1.
-14
+25
 Abl 1995 1747.
-15
-Abl 2001 1174; Änderung vom 18. Dezember 2001 ist am 1. Januar 2002 in Kraft getreten.
-2
+26
+Abl 2001 1174; Änderungen vom 18. Dezember 2001 sind am 1. Januar 2002 und vom 17.
+und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
 
 10
