@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "152.113"
 title: "Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/83265/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16859"
 format: "pdf-layout"
 ---
@@ -31,7 +31,7 @@ beschliesst:
 
 Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
 
-###### § 3 3. Wahlvoraussetzung
+###### § 3[^3] 3. Wahlvoraussetzung
 
 <sup>1</sup> Zur Wahl als Gemeindeschreiber sind zugelassen:
 
@@ -39,17 +39,17 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
 - b) Inhaber des Rechtsanwaltspatentes;
 - c) Bewerber, welche die Fachprüfung einer anerkannten Verwaltungsschule erfolgreich abgelegt haben.
 
-<sup>2</sup> Das Justizdepartement spricht die Anerkennung von Verwaltungsschulen nach Absatz 1 lit. c aus.
+<sup>2</sup> Das Sicherheitsdepartement spricht die Anerkennung von Verwaltungsschulen nach Absatz 1 lit. c aus.
 
-<sup>3</sup> Das Justizdepartement stellt auf Verlangen Wahlfähigkeitszeugnisse aus.
+<sup>3</sup> Das Sicherheitsdepartement stellt auf Verlangen Wahlfähigkeitszeugnisse aus.
 
 # II. Gemeindeschreiberprüfung
 
-###### § 4 1. Prüfungskommission
+###### § 4[^4] 1. Prüfungskommission
 
-<sup>1</sup> Das Justizdepartement wählt für die Amtsdauer von vier Jahren eine Prüfungskommission.
+<sup>1</sup> Das Sicherheitsdepartement wählt für die Amtsdauer von vier Jahren eine Prüfungskommission.
 
-<sup>2</sup> Der Prüfungskommission gehören ein Vertreter des Justizdepartementes sowie ein amtierender oder früherer Gemeindepräsident und ein Gemeindeschreiber an. Für jedes Mitglied wird ausserdem ein Ersatzmitglied bestimmt.
+<sup>2</sup> Der Prüfungskommission gehören ein Vertreter des Sicherheitsdepartementes sowie ein amtierender oder früherer Gemeindepräsident und ein Gemeindeschreiber an. Für jedes Mitglied wird ausserdem ein Ersatzmitglied bestimmt.
 
 ###### § 5 2. Gegenstand der Prüfung
 
@@ -57,15 +57,15 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
 
 <sup>2</sup> Die Prüfungskommission umschreibt in einem Merkblatt den Prüfungsstoff näher.
 
-###### § 6 3. Prüfungstermine
+###### § 6[^5] 3. Prüfungstermine
 
-<sup>1</sup> Das Justizdepartement legt jährlich im November für das kommende Jahr zwei Prüfungstermine für die Monate März und Oktober fest und veröffentlicht sie unter Hinweis auf das Anmeldeverfahren im kantonalen Amtsblatt.
+<sup>1</sup> Das Sicherheitsdepartement legt jährlich im November für das kommende Jahr zwei Prüfungstermine für die Monate März und Oktober fest und veröffentlicht sie unter Hinweis auf das Anmeldeverfahren im kantonalen Amtsblatt.
 
-<sup>2</sup> Bei ausgewiesenem Bedarf kann das Justizdepartement ausnahmsweise einen ausserordentlichen Prüfungstermin bestimmen.
+<sup>2</sup> Bei ausgewiesenem Bedarf kann das Sicherheitsdepartement ausnahmsweise einen ausserordentlichen Prüfungstermin bestimmen.
 
-###### § 7 4. Anmeldung
+###### § 7[^6] 4. Anmeldung
 
-Bewerber haben sich wenigstens drei Monate vor dem Prüfungstermin schriftlich beim Justizdepartement für die Prüfung anzumelden. Der Anmeldung sind beizulegen:
+Bewerber haben sich wenigstens drei Monate vor dem Prüfungstermin schriftlich beim Sicherheitsdepartement für die Prüfung anzumelden. Der Anmeldung sind beizulegen:
 
 - a) eine kurze Darstellung des beruflichen Werdeganges;
 - b) ein Beleg für die Einzahlung der Prüfungsgebühr.
@@ -83,14 +83,17 @@ Bewerber haben sich wenigstens drei Monate vor dem Prüfungstermin schriftlich b
 
 <sup>1</sup> Die schriftlichen Arbeiten und die mündlichen Leistungen werden wie folgt bewertet, wobei halbe Noten zulässig sind:
 
-| Note | Leistung |
+Note Leistung
+
+| 6 | sehr gut und vollständig; 5 gut, zweckentsprechend; |
 |---|---|
-| 6 | sehr gut und vollständig; |
-| 5 | gut, zweckentsprechend; |
 | 4 | den Mindestanforderungen entsprechend; |
-| 3 | schwach, unvollständig; |
-| 2 | sehr schwach; |
-| 1 | unbrauchbar. |
+
+3 schwach, unvollständig;
+
+2 sehr schwach;
+
+1 unbrauchbar.
 
 <sup>2</sup> Die Prüfung gilt als bestanden, wenn die Durchschnittsnote den Wert 4 erreicht. Unabhängig von der Durchschnittsnote gilt jedoch eine Prüfung nicht als bestanden, wenn eine Note unter 3 vorkommt.
 
@@ -126,22 +129,28 @@ Die Gemeinderäte informieren die Stimmberechtigten ausgewogen und rechtzeitig �
 
 # IV. Schlussbestimmungen
 
-###### § 15 1. Anerkennung von Wahlfähigkeitszeugnissen
+###### § 15[^7] 1. Anerkennung von Wahlfähigkeitszeugnissen
 
 <sup>1</sup> Wer die Gemeindeschreiberprüfung für eine Gemeinde im Kanton Schwyz vor dem Inkrafttreten dieses Reglementes bestanden hat, gilt in allen Gemeinden als wahlfähig.
 
-<sup>2</sup> Das Justizdepartement kann Wahlfähigkeitsausweise für Gemeindeschreiber, die von anderen Kantonen ausgestellt wurden, anerkennen.
+<sup>2</sup> Das Sicherheitsdepartement kann Wahlfähigkeitsausweise für Gemeindeschreiber, die von anderen Kantonen ausgestellt wurden, anerkennen.
 
 ###### § 16 2. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Reglementes wird das Prüfungsreglement für Bezirks- und Gemeindeschreiber vom 3. Mai 1934[^3] aufgehoben.
+Mit dem Inkrafttreten dieses Reglementes wird das Prüfungsreglement für Bezirks- und Gemeindeschreiber vom 3. Mai 1934[^8] aufgehoben.
 
 ###### § 17 3. Inkrafttreten
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt auf den 1. Januar 1998 in Kraft.
+<sup>2</sup> Es tritt auf den 1. Januar 1998 in Kraft.[^9]
 
-[^1]: Abl 1997 1605.
+[^1]: GS 19-223 mit Änderung vom 17. Juni 2008 (GS 22-22d).
 [^2]: SRSZ 152.100.
-[^3]: GS 11-254.
+[^3]: Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+[^4]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^5]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^6]: Fassung vom 17. Juni 2008.
+[^7]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^8]: GS 11-254.
+[^9]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
