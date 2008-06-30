@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2326/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/2329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -244,8 +244,7 @@ Einzelfall an sich ziehen. Mit dem Verzicht darauf wird der Kommissionsentscheid
 Öffentlichkeit
 Kommissionssitzungen und deren Protokolle sind nicht öffentlich.
 2
-Die Kommissionen können die Öffentlichkeit über ihre Beratungen
-informieren.
+Die Kommissionen haben die Öffentlichkeit über wichtige Angelegenheiten von öffentlichem Interesse zu informieren. 2)
 § 16
 1
 Wenn Vorkommnisse von grosser Tragweite der besonderen Klärung Parlamentarische
@@ -264,23 +263,27 @@ bilden.
 Aufgabe
 2
 Jedes Mitglied des Grossen Rates kann nur einer Fraktion angehören.
-3
-Die Fraktionen befassen sich mit der Vorberatung der Geschäfte.
-
 1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
+2) Fassung gemäss Ziff. II./2. des Gesetzes über die Information der Öffentlichkeit,
+
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 65).
 
 5
 
 152.200
 
-Entschädigungen
-
 Geschäftsverkehrsgesetz (GVG)
 
+3
+
+Entschädigungen
+
+Die Fraktionen befassen sich mit der Vorberatung der Geschäfte.
+
 § 18
-1
 Die Fraktionen erhalten für ihre Arbeit einen Beitrag von insgesamt
 Fr. 250'000.– pro Jahr. Dieser Betrag kann durch den Grossen Rat jeweils
 auf die neue Legislaturperiode der Teuerung angepasst werden. 1)
@@ -289,6 +292,7 @@ Der Beitrag wird auf die Fraktionen wie folgt verteilt:
 a) 2) jede Fraktion erhält Fr. 1'500.– pro Fraktionsmitglied;
 b) der Restbetrag wird als Grundentschädigung zu gleichen Teilen auf
 die Fraktionen verteilt.
+1
 
 V. Protokollführung und Parlamentsdienst 3)
 
@@ -309,7 +313,7 @@ seiner Organe, insbesondere die Protokollführung. 6)
 Der Parlamentsdienst erfüllt seine Aufgaben nach den Weisungen des
 Büros. 7)
 3
-Der Parlamentsdienst wird vom Ratssekretär geleitet. 8)
+Der Parlamentsdienst wird vom Ratssekretär geleitet. 1)
 1
 
 1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
@@ -333,9 +337,6 @@ Der Parlamentsdienst wird vom Ratssekretär geleitet. 8)
 7) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
-8) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 203).
 
 6
 
@@ -344,9 +345,9 @@ Geschäftsverkehrsgesetz (GVG)
 152.200
 
 4
-Das Büro stellt den Ratssekretär und die weiteren Mitarbeiter des Parlamentsdienstes an. Für das Dienstverhältnis gilt die kantonale Personalgesetzgebung. 1)
+Das Büro stellt den Ratssekretär und die weiteren Mitarbeiter des Parlamentsdienstes an. Für das Dienstverhältnis gilt die kantonale Personalgesetzgebung. 2)
 
-§ 21 2)
+§ 21 3)
 1
 Der Regierungsrat stellt dem Grossen Rat und dessen Organen die für Übrige Dienste
 ihre Tätigkeit erforderlichen Dienste in Ergänzung zum Parlamentsdienst
@@ -357,7 +358,7 @@ beim Rechtsdienst des Regierungsrates Rechtsauskünfte einholen. Der
 Regierungsrat ist darüber in Kenntnis zu setzen.
 
 C. Informationsrechte und Amtsverschwiegenheit
-I. Ratsmitglieder und Angehörige des Parlamentsdienstes 3)
+I. Ratsmitglieder und Angehörige des Parlamentsdienstes 4)
 § 22
 1
 Die Ratsmitglieder haben gegenüber der Verwaltung im Rahmen ihrer Auskünfte
@@ -365,19 +366,18 @@ parlamentarischen Arbeit und unter Vorbehalt des Amtsgeheimnisses das
 Recht auf Auskünfte.
 2
 Die Angehörigen des Parlamentsdienstes verfügen über dieselben Informationsrechte wie die Organe des Grossen Rates, in deren Auftrag sie
-tätig sind. 4)
+tätig sind. 5)
 3
 Wird die Auskunft ganz oder teilweise verweigert, entscheidet auf
 Antrag das Büro nach Anhörung des Ratsmitgliedes oder der Angehörigen
-des Parlamentsdienstes und des Regierungsrates. 5)
+des Parlamentsdienstes und des Regierungsrates. 6)
 4
 Die Pflicht zur Amtsverschwiegenheit gemäss § 24 Abs. 3 GVG
-erstreckt sich auch auf die Angehörigen des Parlamentsdienstes. 6)
-
-1) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+erstreckt sich auch auf die Angehörigen des Parlamentsdienstes. 7)
+1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
-2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+2) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 3) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
@@ -386,10 +386,13 @@ erstreckt sich auch auf die Angehörigen des Parlamentsdienstes. 6)
 4) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
-5) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+5) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 6) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 203).
+7) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 
