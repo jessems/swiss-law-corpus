@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.211"
 title: "Reglement über die Berufsmaturität im Kanton Schwyz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84394/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17082"
 format: "pdf-layout"
 ---
@@ -45,9 +45,9 @@ II. Zuständigkeiten
 
 ###### § 4[^7]
 
-###### § 5[^8] Erziehungsdepartement
+###### § 5[^8] Bildungsdepartement
 
-Das Erziehungsdepartement:
+Das Bildungsdepartement:
 
 - a) stellt die Verbindungen zu den eidgenössischen und regionalen Berufsmaturitätsgremien sicher;
 - b) stellt den Antrag um eidgenössische Anerkennung der Berufsschulen an das Bundesamt für Berufsbildung und Technologie;
@@ -75,7 +75,7 @@ Das Erziehungsdepartement:
 - a) ein eidgenössisches Fähigkeitszeugnis einer mindestens dreijährigen Grundbildung vorweist;
 - b) eine schriftliche Aufnahmeprüfung besteht, vorbehältlich § 7b.
 
-<sup>3</sup> Die Schulleitung beurteilt (im Sinne der Weisungen der eidgenössischen Berufsmaturitätsverordnung und des Erziehungsdepartements) Gesuche über die teilweise oder vollständige Dispensation von der Aufnahmeprüfung.
+<sup>3</sup> Die Schulleitung beurteilt (im Sinne der Weisungen der eidgenössischen Berufsmaturitätsverordnung und des Bildungsdepartements) Gesuche über die teilweise oder vollständige Dispensation von der Aufnahmeprüfung.
 
 ###### § 7[^10] Aufnahmeprüfung
 
@@ -98,7 +98,7 @@ Das Erziehungsdepartement:
 
 <sup>2</sup> Ein positives Prüfungsergebnis berechtigt während des laufenden sowie des folgenden Kalenderjahres zur Aufnahme der Berufsmaturitätsausbildung. Wer die Ausbildung später aufnehmen will, muss erneut eine Aufnahmeprüfung ablegen.
 
-<sup>3</sup> Die Schulleitung entscheidet nach bestandener Aufnahmeprüfung über die Aufnahme in die Berufsmaturitätsschule. Sie beurteilt im Sinne der Weisungen des Erziehungsdepartements Gesuche über die Aufnahme in ein höheres Semester.
+<sup>3</sup> Die Schulleitung entscheidet nach bestandener Aufnahmeprüfung über die Aufnahme in die Berufsmaturitätsschule. Sie beurteilt im Sinne der Weisungen des Bildungsdepartements Gesuche über die Aufnahme in ein höheres Semester.
 
 <sup>4</sup> Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
 
@@ -146,13 +146,13 @@ Leistungsbeurteilungen (für Aufnahmeprüfungen, Semesterzeugnisnoten und schrif
 
 # VI. Prüfungen
 
-###### § 12 Berufsmaturitätsprüfung
+###### § 12[^14] Berufsmaturitätsprüfung
 
-<sup>1</sup> Die Berufsmaturitätsprüfung findet am Ende der Berufsmaturitätsausbildung statt. Höchstens drei Prüfungsfächer können vorher abgeschlossen werden. Das Erziehungsdepartement legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+<sup>1</sup> Die Berufsmaturitätsprüfung findet am Ende der Berufsmaturitätsausbildung statt. Höchstens drei Prüfungsfächer können vorher abgeschlossen werden. Das Bildungsdepartement legt die vorgängig abzuschliessenden Prüfungsfächer fest.
 
-<sup>2</sup> Die Berufsmaturitätsprüfungen sind nicht öffentlich. Jederzeit Zutritt zu den Prüfungen haben die Schulleitungen sowie die zuständigen Vertreter des Bundes und des Kantons. Das Erziehungsdepartement kann weiteren Personen den Besuch der Berufsmaturitätsprüfungen erlauben.
+<sup>2</sup> Die Berufsmaturitätsprüfungen sind nicht öffentlich. Jederzeit Zutritt zu den Prüfungen haben die Schulleitungen sowie die zuständigen Vertreter des Bundes und des Kantons. Das Bildungsdepartement kann weiteren Personen den Besuch der Berufsmaturitätsprüfungen erlauben.
 
-###### § 13[^14] Zulassung zur Berufsmaturitätsprüfung
+###### § 13[^15] Zulassung zur Berufsmaturitätsprüfung
 
 <sup>1</sup> Zu den Berufsmaturitätsprüfungen wird zugelassen, wer während oder nach der Berufslehre den entsprechenden Ausbildungsgang an einer Berufsfachschule im Kanton Schwyz regelmässig besucht.
 
@@ -160,11 +160,11 @@ Leistungsbeurteilungen (für Aufnahmeprüfungen, Semesterzeugnisnoten und schrif
 
 <sup>3</sup> Die Prüfung wird an jener Berufsmaturitätsschule abgelegt, an welcher der Unterricht zuletzt besucht wurde.
 
-###### § 14 Prüfungsstoff
+###### § 14[^16] Prüfungsstoff
 
-<sup>1</sup> Der Prüfungsstoff orientiert sich an den Rahmenlehrplänen des Bundesamtes für Berufsbildung und Technologie. Das Erziehungsdepartement legt die zu prüfenden Schwerpunktfächer fest.
+Der Prüfungsstoff orientiert sich an den Rahmenlehrplänen des Bundesamtes für Berufsbildung und Technologie. Das Bildungsdepartement legt die zu prüfenden Schwerpunktfächer fest.
 
-###### § 15[^15] Prüfungsorganisation
+###### § 15[^17] Prüfungsorganisation
 
 <sup>1</sup> Die Schulen erlassen Wegleitungen für die Abschlussprüfungen.
 
@@ -184,11 +184,11 @@ Leistungsbeurteilungen (für Aufnahmeprüfungen, Semesterzeugnisnoten und schrif
 
 <sup>2</sup> Die Zensurkonferenz setzt sich zusammen aus einem Mitglied der Schulleitung und den Fachlehrpersonen.
 
-###### § 18 Berufsmaturitätszeugnis
+###### § 18[^18] Berufsmaturitätszeugnis
 
 <sup>1</sup> Wer die vorgeschriebene Ausbildung an einer Berufsmaturitätsschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
 
-<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturität. Es wird vom Erziehungsdepartement ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturität. Es wird vom Bildungsdepartement ausgestellt und von der Schulleitung mitunterzeichnet.
 
 <sup>3</sup> Das Berufsmaturitätszeugnis enthält die Maturitätsnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
 
@@ -210,7 +210,7 @@ Die Wiederholung findet in der Regel frühestens nach einem Jahr an derselben Sc
 
 # VII. Besondere Bestimmungen
 
-###### § 21[^16] Gebühren
+###### § 21[^19] Gebühren
 
 Bei unbegründetem Fernbleiben oder Zurücktreten von der Prüfung erheben die Schulen eine vom Regierungsrat festgesetzte Gebühr.
 
@@ -220,29 +220,32 @@ Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den V
 
 # IX. Schlussbestimmungen
 
-###### § 23[^17]
+###### § 23[^20]
 
 ###### § 24 Veröffentlichung und Inkrafttreten
 
 <sup>1</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Das Reglement tritt am 1. Oktober 2000 in Kraft.[^18]
+<sup>2</sup> Das Reglement tritt am 1. Oktober 2000 in Kraft.[^21]
 
-[^1]: GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460) und 25. April 2006 (GS 21-65).
+[^1]: GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460), vom 25. April 2006 (GS 21-65) und vom 17. Juni 2008 (GS 22-22z).
 [^2]: SR 412.103.1.
 [^3]: SRSZ 622.110.
 [^4]: Fassung vom 25. April 2006.
 [^5]: Abs. 1 in der Fassung vom 25. April 2006.
 [^6]: Abs. 2 Bst. b in der Fassung vom 25. April 2006.
 [^7]: Aufgehoben am 25. April 2006.
-[^8]: Bst. j aufgehoben am 25. April 2006.
-[^9]: Abs. 1 und 2 Bst. a in der Fassung vom und Abs. 3 neu eingefügt am 25. November 2003; Abs. 2 Bst. b in der Fassung vom 25. April 2006.
+[^8]: Überschrift und Einleitung in der Fassung vom 17. Juni 2008; Bst. j aufgehoben am 25. April 2006.
+[^9]: Abs. 1 und 2 Bst. a in der Fassung vom 25. November 2003; Abs. 2 Bst. b in der Fassung vom 25. April 2006 und Abs. 3 in der Fassung vom 17. Juni 2008.
 [^10]: Abs. 1 Bst. b und Abs. 3 in vom und Abs. 1 Bst. c neu eingefügt am 25. April 2006.
-[^11]: Neu eingefügt am 25. November 2003.
+[^11]: Neu eingefügt am 25. November 2003. Abs. 3 in der Fassung vom 17. Juni 2008.
 [^12]: Neu eingefügt am 25. April 2006
 [^13]: SR 412.103.1.
-[^14]: Abs. 1 in der Fassung vom 25. April 2006.
-[^15]: Abs. 4 aufgehoben am 25. April 2006.
-[^16]: Fassung vom 25. April 2006; bisheriger Abs. 2 aufgehoben.
-[^17]: Aufgehoben am 25. November 2003.
-[^18]: Abl 2000 1499; Inkrafttreten der Änderungen: vom 25. November 2003 am 1. Januar 2004 (Abl 2003 1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756).
+[^14]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^15]: Abs. 1 in der Fassung vom 25. April 2006.
+[^16]: Fassung vom 17. Juni 2008.
+[^17]: Abs. 4 aufgehoben am 25. April 2006.
+[^18]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^19]: Fassung vom 25. April 2006; bisheriger Abs. 2 aufgehoben.
+[^20]: Aufgehoben am 25. November 2003.
+[^21]: Abl 2000 1499; Änderungen vom 25. November 2003 sind am 1. Januar 2004 (Abl 2003 1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
