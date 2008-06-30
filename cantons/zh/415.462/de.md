@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.462"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2007-09-15"
-source: "https://zh.odat.ch/cc/415.462-058.html"
+version: "2008-07-01"
+source: "https://zh.odat.ch/cc/415.462-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21819"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -89,6 +89,7 @@ Es wird unterschieden zwischen:
 - MSc in Computergestützten Wissenschaften / Master of Science in Computational Sciences
 - MSc in Computergestützter Biologie und Bioinformatik / Master of Science in Computational Biology and Bioinformatics
 - MSc in Neuronalen Systemen und Informationsverarbeitung / Master of Science in Neural Systems and Computation
+- MSc in Statistik / Master of Science in Statistics
 
 <sup>2</sup> Diese Titel können mit zusätzlichen Spezifikationen versehen werden. Die Studienordnung regelt die Einzelheiten. Der englische Titel «Master of Science» wird mit «MSc» abgekürzt.
 
@@ -400,10 +401,11 @@ Zu jedem Diplom wird ein «Diploma supplement» (Diplomzusatz) in deutscher und 
 <sup>2</sup> Studierende, die auf das Wintersemester 2005/06 in die Masterstudiengänge in Umweltwissenschaften und Medizinischer Biologie aufgenommen worden sind, setzen ihr Studium ab Wintersemester 2006/07 im zweiten Studienjahr gemäss den in der Studienordnung festgelegten Bedingungen fort.[^8]
 
 [^1]: OS 59, 220.
-[^2]: Fassung gemäss URB vom 20. August 2007 (OS 62, 378). In Kraft seit 15. September 2007.
+[^2]: Fassung gemäss URB vom 19. Mai 2008 (OS 63, 242). In Kraft seit 1. Juli 2008.
 [^3]: LS 415.31.
 [^4]: Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
 [^5]: SR 414.205.1.
 [^6]: LS 415.111.7.
 [^7]: LS 415.464.
 [^8]: Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+[^9]: Fassung gemäss URB vom 20. August 2007 (OS 62, 378). In Kraft seit 15. September 2007.
