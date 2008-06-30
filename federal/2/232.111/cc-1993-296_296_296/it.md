@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM)"
 short: "OPM"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei marchi
 232.111
 
 (OPM)
-del 23 dicembre 1992 (Stato 1° maggio 2007)
+del 23 dicembre 1992 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 38 capoversi 2 e 3, 39 capoverso 5, 51 e 73 della legge federale
@@ -33,7 +33,7 @@ Competenza
 1 L’Istituto federale della proprietà intellettuale (Istituto) esegue i compiti ammini-
 
 strativi derivanti dalla LPM e dalla presente ordinanza.4
-2 Gli articoli 70a 72 della legge e gli articoli 54a 57 della presente ordinanza sono di
+2 Gli articoli 70 a 72 della legge e gli articoli 54 a 57 della presente ordinanza sono di
 
 competenza dell’Amministrazione federale delle dogane.
 Art. 25
@@ -189,7 +189,7 @@ modalità di pagamento;
 
 d.
 
-...18
+…18
 
 2 Se del caso, essa deve essere completata con:
 
@@ -518,20 +518,21 @@ Proprietà industriale
 3 Se l’opposizione si fonda su un deposito di marchio, l’Istituto può sospendere la
 
 procedura d’opposizione finché il marchio è registrato.
-Art. 24
+Art. 2433
 
-Spese ripetibili e tassa di opposizione33
+Restituzione della tassa di opposizione
 
-1 L’Istituto stabilisce l’importo delle spese ripetibili che assegna giusta l’articolo 8
+1 Se un’opposizione non è presentata entro i termini o la tassa di opposizione non è
 
-dell’ordinanza del 10 settembre 196934 sulle tasse e spese nella procedura amministrativa.
-2 Se il resistente richiede, entro la scadenza del termine giusta l’articolo 22 capoverso
+pagata tempestivamente, l’opposizione è considerata non presentata. Non sono
+riscosse spese e la tassa di opposizione già pagata è restituita.
+2 Se una causa diviene priva d’oggetto o è risolta per mezzo di una transazione
 
-1, la cancellazione della registrazione del marchio impugnata, la metà della tassa
-d’opposizione è restituita all’opponente.35
+giudiziale o con il versamento di un’indennità, la metà della tassa d’opposizione è
+restituita.
 
 Sezione 3: Proroga della registrazione
-Art. 2536
+Art. 2534
 
 Comunicazione della scadenza della registrazione
 
@@ -539,19 +540,17 @@ Prima della scadenza della durata di validità della registrazione, l’Istituto
 possibilità di una proroga. L’Istituto può inviare tali comunicazioni anche all’estero.
 Art. 26
 
-Procedura37
+Procedura35
 
 1 La domanda di proroga della registrazione del marchio può essere presentata al piú
 
-presto dodici mesi prima della scadenza della durata di validità.38
+presto dodici mesi prima della scadenza della durata di validità.36
 2 La proroga diventa effettiva allo scadere del periodo di protezione precedente.
 3 L’Istituto rilascia al titolare un attestante relativo alla proroga della registrazione.
-4 Per la proroga deve essere pagato un emolumento di proroga come anche even-
-
-tualmente un emolumento di classe (art. 18 cpv. 2).39
+4 Per la proroga deve essere pagato un emolumento di proroga.37
 5 Se è presentata una domanda di proroga dopo la scadenza della registrazione, deve
 
-essere pagato un emolumento supplementare.40
+essere pagato un emolumento supplementare.38
 
 33
 34
@@ -559,15 +558,11 @@ essere pagato un emolumento supplementare.40
 36
 37
 38
-39
-40
 
 8
 
-Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997
-(RU 1997 865).
-RS 172.041.0
-Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1893).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4479).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
@@ -575,26 +570,20 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
 (RU 2002 1119).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5019).
+del 14 mar. 2008, in vigore dal 1° lug. 2008 (RU 2008 1893).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O
 del 3 dic. 2004 (RU 2004 5019).
 
 Protezione dei marchi – O
 
-Art. 2741
+Art. 2739
 
 232.111
 
-Restituzione dell’emolumento di classe e dell’emolumento
-di proroga
+Restituzione dell’emolumento di proroga
 
 Se è stata presentata una domanda di proroga, ma la registrazione non è prorogata,
-sono restituiti:
-a.
-
-l’emolumento di classe;
-
-b.42 l’emolumento di proroga.
+l’emolumento di proroga è restituito.
 
 Sezione 4: Modificazione della registrazione
 Art. 28
@@ -652,25 +641,24 @@ territorio per i quali la licenza è stata rilasciata.
 2 Il capoverso 1 si applica parimenti alla registrazione di sottolicenze. Inoltre, deve
 
 essere provato il diritto del licenziatario di rilasciare sottolicenze.
-
-41
-42
-
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4479).
-
-9
-
-232.111
 Art. 30
-
-Proprietà industriale
 
 Altre modificazioni della registrazione
 
 In seguito ad una corrispondente dichiarazione del titolare o ad un altro documento
 appropriato sono registrati:
+
+39
+
+Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1893).
+
+9
+
+232.111
+
+Proprietà industriale
+
 a.
 
 l’usufrutto e il diritto di pegno che gravano sul marchio;
@@ -699,12 +687,12 @@ Rettifiche
 indugio.
 2 Se l’errore è imputabile all’Istituto, la rettifica avviene d’ufficio.
 
-Art. 33 e 3443
+Art. 33 e 3440
 
 Sezione 5: Cancellazione della registrazione
-Art. 3544
-1 La cancellazione completa della registrazione di un marchio è esente da emolumenti.
-2 Per una cancellazione parziale, l’Istituto riscuote un emolumento.
+Art. 3541
+La cancellazione completa o parziale della registrazione di un marchio è esente da
+emolumenti.
 
 Capitolo 3: Fascicolo e registro dei marchi
 Sezione 1: Fascicolo
@@ -715,29 +703,31 @@ Contenuto
 1 Per ogni domanda di registrazione e per ogni registrazione di marchi l’Istituto tiene
 
 un fascicolo nel quale sono raccolti lo svolgimento della procedura di deposito e di
-un’eventuale procedura d’opposizione, la proroga e la cancellazione della registra-
+un’eventuale procedura d’opposizione, la proroga e la cancellazione della registrazione, il fatto di un’eventuale registrazione internazionale, le modificazioni del diritto
+al marchio nonché qualsiasi altra modificazione della registrazione.42
+2 Il regolamento di un marchio di garanzia o di un marchio collettivo fa parimenti
 
-43
-44
+parte del fascicolo.
+40
+41
+42
 
 10
 
 Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4479).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
+Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1893).
+Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997
+(RU 1997 865).
 
 Protezione dei marchi – O
 
 232.111
 
-zione, il fatto di un’eventuale registrazione internazionale, le modificazioni del diritto
-al marchio nonché qualsiasi altra modificazione della registrazione.45
-2 Il regolamento di un marchio di garanzia o di un marchio collettivo fa parimenti
-
-parte del fascicolo.
 3 Su domanda, i documenti di prova che contengono segreti di fabbricazione o d’affari
 
-sono conservati separatamente. Questo fatto è menzionato nel fascicolo.46
-4 ...47
+sono conservati separatamente. Questo fatto è menzionato nel fascicolo.43
+4 …44
 
 Art. 37
 
@@ -764,7 +754,7 @@ atti relativi alle domande ritirate o respinte.
 4 Se è richiesta la consultazione di documenti di prova conservati separatamente
 
 (art. 36 cpv. 3), l’Istituto decide dopo aver sentito il depositario o il titolare del marchio.
-5 Su domanda, la consultazione è autorizzata mediante la consegna di copie.48
+5 Su domanda, la consultazione è autorizzata mediante la consegna di copie.45
 
 Art. 38
 
@@ -772,19 +762,23 @@ Informazioni su domande di registrazione
 
 1 L’Istituto dà informazioni a terzi sulle domande di registrazione, comprese le
 
-domande ritirate o respinte.49
+domande ritirate o respinte.46
 2 Queste informazioni sono limitate alle indicazioni che successivamente sono pub-
 
 blicate in caso di registrazione del marchio.
+Art. 39
 
+Conservazione degli atti
+
+1 Per i documenti relativi a registrazioni totalmente cancellate, l’Istituto conserva
+
+l’originale o la copia per cinque anni dalla cancellazione.
+
+43
+44
 45
 46
-47
-48
-49
 
-Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997
-(RU 1997 865).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4479).
 Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del
@@ -797,20 +791,14 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 200
 11
 
 232.111
-Art. 39
 
 Proprietà industriale
 
-Conservazione degli atti
-
-1 Per i documenti relativi a registrazioni totalmente cancellate, l’Istituto conserva
-
-l’originale o la copia per cinque anni dalla cancellazione.
 2 Per i documenti relativi a domande ritirate o respinte nonché a registrazioni total-
 
 mente revocate (art. 33 LPM), esso conserva l’originale o la copia per cinque anni dal
 ritiro, dal rigetto o dalla revoca, ma almeno per dieci anni a partire dal deposito.
-3 ...50
+3 …47
 
 Sezione 2: Registro dei marchi
 Art. 40
@@ -842,42 +830,42 @@ la riproduzione del marchio;
 f.
 
 i prodotti e i servizi per i quali il marchio è rivendicato, nell’ordine e con
-l’indicazione delle classi secondo la classificazione di Nizza51;
+l’indicazione delle classi secondo la classificazione di Nizza48;
 
 g.
 
 la data di pubblicazione della registrazione.
 
-h.52
-
-i dati riguardanti la sostituzione di una registrazione nazionale precedente con
+h.49 i dati riguardanti la sostituzione di una registrazione nazionale precedente con
 una registrazione internazionale;
-
-i.53 la data della registrazione;
-k.54 il numero della domanda di registrazione.
-2 La registrazione è eventualmente completata con:55
-
-50
-51
-52
-53
-54
-55
-56
-
-12
+i.50 la data della registrazione;
+k.51 il numero della domanda di registrazione.
+2 La registrazione è eventualmente completata con:52
 
 a.
 
 l’indicazione del colore o della combinazione di colori rivendicati;
 
-b.56
+b.53 la menzione «marchio tridimensionale» o con un’altra indicazione specificante il tipo particolare del marchio;
 
-la menzione «marchio tridimensionale» o con un’altra indicazione specificante il tipo particolare del marchio;
+47
+48
+49
+50
+51
+52
+53
+
+12
 
 c.
 
 l’indicazione «marchio imposto»;
+
+d.
+
+l’indicazione che si tratta di un marchio di garanzia o di un marchio collettivo;
+
 Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del
 3 dic. 2004 (RU 2004 5019).
 RS 0.232.112.7/.9
@@ -893,10 +881,6 @@ Protezione dei marchi – O
 
 232.111
 
-d.
-
-l’indicazione che si tratta di un marchio di garanzia o di un marchio collettivo;
-
 e.
 
 indicazioni relative alla rivendicazione di priorità giusta gli articoli 7 e 8
@@ -904,7 +888,7 @@ LPM;
 
 f.
 
-...57
+…54
 
 3 Sono inoltre iscritti nel registro con la data di pubblicazione:
 
@@ -950,8 +934,8 @@ il rinvio a una modificazione del regolamento del marchio.
 
 4 L’Istituto può registrare altre indicazioni di pubblico interesse.
 
-Art. 40a58
-Art. 4159
+Art. 40a55
+Art. 4156
 
 Consultazione del registro; estratti
 
@@ -959,16 +943,16 @@ Consultazione del registro; estratti
 2 L’Istituto comunica informazioni sul contenuto del registro dei marchi e allestisce
 
 degli estratti.
-Art. 41a60
+Art. 41a57
 
 Documento di priorità relativo alla prima registrazione in Svizzera
 
 Su domanda, l’Istituto rilascia un documento di priorità relativo a una prima registrazione in Svizzera.
 
+54
+55
+56
 57
-58
-59
-60
 
 Abrogata dal n. I dell’O del 22 gen. 1997 (RU 1997 865).
 Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del
@@ -1002,7 +986,7 @@ c.
 
 le indicazioni secondo l’articolo 40 capoverso 4, se la loro pubblicazione sembra utile.
 
-Art. 4361
+Art. 4358
 
 Organo di pubblicazione
 
@@ -1010,10 +994,10 @@ Organo di pubblicazione
 2 Su domanda e previo rimborso delle spese, l’Istituto esegue copie su carta dei dati
 
 pubblicati esclusivamente in forma elettronica.
-Art. 4462
+Art. 4459
 
-Capitolo 5: ...
-Art. 45 e 4663
+Capitolo 5: …
+Art. 45 e 4660
 
 Capitolo 6: Registrazione internazionale dei marchi
 Sezione 1: Domanda di registrazione internazionale
@@ -1024,18 +1008,18 @@ Deposito della domanda
 1 La domanda di registrazione internazionale di un marchio o di una domanda di
 
 registrazione deve essere inoltrata all’Istituto se la Svizzera è il Paese d’origine ai
-sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid del 14 luglio 196764 per la
+sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid del 14 luglio 196761 per la
 registrazione internazionale dei marchi (Accordo di Madrid) o ai sensi dell’articolo 2
-capoverso 1 del Protocollo del 27 giugno 198965 all’Accordo di Madrid per la registrazione internazionale dei marchi (Protocollo di Madrid).66
+capoverso 1 del Protocollo del 27 giugno 198962 all’Accordo di Madrid per la registrazione internazionale dei marchi (Protocollo di Madrid).63
 2 La domanda deve essere presentata sul formulario officiale o su un formulario
 
 autorizzato dall’Istituto.
+58
+59
+60
 61
 62
 63
-64
-65
-66
 
 14
 
@@ -1053,10 +1037,10 @@ Protezione dei marchi – O
 
 3 L’Istituto stabilisce la lingua in cui si devono indicare i prodotti e i servizi ai quali
 
-sono destinati il marchio o la domanda di registrazione.67
+sono destinati il marchio o la domanda di registrazione.64
 4 La tassa nazionale (art. 45 cpv. 2 LPM) deve essere pagata dopo l’ingiunzione
 
-dell’Istituto.68
+dell’Istituto.65
 Art. 48
 
 Esame da parte dell’Istituto
@@ -1064,9 +1048,9 @@ Esame da parte dell’Istituto
 1 Se una domanda inoltrata all’Istituto non soddisfa le esigenze formali previste dalla
 
 LPM o dalla presente ordinanza o dal regolamento d’esecuzione del 18 gennaio
-1996 69 dell’Accordo di Madrid e del Protocollo di Madrid, o se gli emolumenti
+1996 66 dell’Accordo di Madrid e del Protocollo di Madrid, o se gli emolumenti
 prescritti non sono stati pagati, l’Istituto impartisce al richiedente un termine per
-eliminare il difetto.70
+eliminare il difetto.67
 2 Se il difetto non è eliminato entro il termine stabilito, la domanda è respinta.
 L’Istituto può eccezionalmente impartire termini supplementari.
 
@@ -1077,7 +1061,7 @@ Fascicolo
 1 L’Istituto tiene un fascicolo per ogni marchio iscritto nel registro internazionale e di
 
 cui la Svizzera è il Paese d’origine.
-2 ...71
+2 …68
 
 Sezione 2: Effetto della registrazione internazionale in Svizzera
 Art. 50
@@ -1091,14 +1075,14 @@ mese seguente quello in cui l’ufficio internazionale ha pubblicato il marchio 
 2 L’Istituto tiene un fascicolo che raccoglie lo svolgimento della procedura di oppo-
 
 sizione.
-3 ...72
+3 …69
 
+64
+65
+66
 67
 68
 69
-70
-71
-72
 
 Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997
 (RU 1997 865).
@@ -1126,7 +1110,7 @@ protezione provvisorio da parte dell’Istituto, quest’ultimo può sospendere 
 protezione.
 2 Se la registrazione internazionale decade ed è possibile, ai sensi dell’articolo 46a
 LPM, trasformarla in domanda di registrazione, l’Istituto può sospendere la decisione
-in merito all’opposizione fino alla trasformazione.73
+in merito all’opposizione fino alla trasformazione.70
 
 Art. 52
 
@@ -1152,7 +1136,7 @@ Contrassegno del produttore su orologi e movimenti d’orologi
 Art. 53
 1 Gli orologi svizzeri e i movimenti svizzeri ai sensi dell’ordinanza del 23 dicembre
 
-1971 74 concernente l’utilizzazione della designazione «Svizzera» per gli orologi
+1971 71 concernente l’utilizzazione della designazione «Svizzera» per gli orologi
 devono essere muniti del contrassegno del produttore. Per gli orologi, il contrassegno
 deve essere apposto sulla cassa o sul quadrante.
 2 Il contrassegno del produttore deve essere apposto in modo indelebile e ben visibile.
@@ -1166,8 +1150,8 @@ duttore e tiene il corrispondente registro.
 
 contrassegni del produttore.
 
-73
-74
+70
+71
 
 16
 
@@ -1179,22 +1163,20 @@ Protezione dei marchi – O
 232.111
 
 Capitolo 8: Intervento dell’Amministrazione delle dogane
-Art. 5475
+Art. 5472
 
-Depositi doganali e depositi franchi doganali
+Campo d’applicazione
 
-L’intervento dell’Amministrazione delle dogane si estende all’importazione e
-all’esportazione di merci munite di un marchio o di un’indicazione di provenienza
-illeciti nonché al deposito di simili merci in un deposito doganale aperto, in un
-deposito di merci di gran consumo o in un deposito franco doganale.
+L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di merci munite di un marchio
+o di un’indicazione di provenienza illeciti.
 Art. 55
 
 Domanda d’intervento
 
-1 L’avente diritto deve presentare la domanda d’intervento alla Direzione generale
+1 Il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure
 
-delle dogane. Nei casi urgenti, può presentare la domanda direttamente all’ufficio
-doganale presso il quale devono essere importati o esportati i prodotti muniti illecitamente del marchio o dell’indicazione di provenienza.
+un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 LPM o il titolare di una licenza legittimato ad agire (richiedente) deve presentare
+la domanda d’intervento alla Direzione generale delle dogane.73
 2 La domanda è valevole due anni se non è stata presentata per un periodo più breve.
 
 Può essere rinnovata.
@@ -1204,41 +1186,83 @@ Ritenzione
 
 1 Se l’ufficio doganale trattiene dei prodotti, ne assume la custodia dietro pagamento
 
-di un emolumento oppure affida tale compito a terzi a spese del richiedente.76
-2 Il richiedente è autorizzato a esaminare i prodotti trattenuti. La persona autorizzata a
+di un emolumento oppure affida tale compito a terzi a spese del richiedente.74
+2 Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del
 
-disporre dei prodotti può assistere all’esame.
+proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o
+all’estero della merce trattenuta.75
 3 Qualora, prima della scadenza del termine previsto all’articolo 72 capoversi 2 e 2bis
-
 LPM, risulti che il richiedente non possa ottenere provvedimenti cautelari, i prodotti
-sono sbloccati immediatamente.77
-Art. 5778
+sono sbloccati immediatamente.76
 
-Emolumenti
+Art. 56a77
 
-Gli emolumenti riscossi per una domanda d’intervento e per il deposito dei prodotti
-trattenuti sono stabiliti nell’ordinanza del 22 agosto 198479 sulle tasse dell’Amministrazione delle dogane.
+Campioni
 
+1 Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame
+
+oppure può chiedere di ispezionare la merce ritenuta. Invece di campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie della merce ritenuta,
+se queste ne consentono l’esame.
+2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione
+
+generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio
+doganale che trattiene la merce.
+72
+73
+74
 75
 76
 77
-78
-79
 
-Nuovo testo giusta il n. 3 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2547).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2547).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2547).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1783).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
-[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti
-dell’Amministrazione federale delle dogane (RS 631.035).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
 
 17
 
 232.111
+Art. 56b78
 
 Proprietà industriale
+
+Tutela dei segreti di fabbricazione e di affari
+
+1 L’Amministrazione delle dogane informa il dichiarante, il detentore o il proprietario
+
+della merce della possibilità di presentare una richiesta motivata per rifiutare il
+prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
+2 Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare la
+
+merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata
+degli interessi del richiedente e del dichiarante, del detentore o del proprietario.
+Art. 56c79
+
+Conservazione dei mezzi di prova in caso di distruzione della merce
+
+1 L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un
+
+anno dalla notifica del dichiarante, del detentore o del proprietario in virtù dell’articolo 72 capoverso 1 LPM. Allo scadere di tale termine l’Amministrazione delle
+dogane invita il depositante, il detentore o il proprietario a prendere in custodia i
+campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni
+oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30
+giorni, l’Amministrazione delle dogane distrugge i campioni.
+2 Invece di prelevare campioni essa può fotografare la merce distrutta, a condizione
+
+che ciò consenta di garantire la conservazione dei mezzi di prova.
+Art. 5780
+
+Emolumenti
+
+Gli emolumenti per l’intervento dell’Amministrazione delle dogane sono retti
+dall’ordinanza del 4 aprile 200781 sugli emolumenti dell’Amministrazione federale
+delle dogane.
 
 Capitolo 9: Disposizioni finali
 Sezione 1: Abrogazione del diritto previgente
@@ -1246,12 +1270,32 @@ Art. 58
 Sono abrogati:
 a.
 
-l’ordinanza del 24 aprile 192980 sulla protezione delle marche di fabbrica e di
+78
+79
+80
+81
+82
+
+18
+
+l’ordinanza del 24 aprile 192982 sulla protezione delle marche di fabbrica e di
 commercio (OMFC);
+
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2547).
+RS 631.035
+[CS 2 840; RU 1951 933, 1959 2193, 1962 1098, 1968 617, 1972 2274, 1977 1989,
+1983 1478 II n. 2, 1986 526]
+
+Protezione dei marchi – O
 
 b.
 
-il decreto del Consiglio federale del 4 novembre 196681 relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di
+232.111
+
+il decreto del Consiglio federale del 4 novembre 196683 relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di
 fabbrica e di commercio.
 
 Sezione 2: Disposizioni transitorie
@@ -1271,37 +1315,22 @@ il momento a partire dal quale il marchio è stato usato è registrato e pubblic
 registro dei marchi.
 2 Se si tratta di un marchio che figura nel registro internazionale, la relativa segna-
 
-lazione deve pervenire all’Istituto entro la fine del mese di pubblicazione della registrazione internazionale82; il momento a partire dal quale il marchio è stato usato è
+lazione deve pervenire all’Istituto entro la fine del mese di pubblicazione della registrazione internazionale84; il momento a partire dal quale il marchio è stato usato è
 iscritto in uno speciale registro e pubblicato.
-Art. 60a83
-
-Disposizione transitoria relativa alla modifica del 18 ottobre 2006
-
-Nel caso di una richiesta concernente la consultazione degli atti, l’Istituto continua a
-separare d’ufficio fino al 30 giugno 2007 i documenti di prova che contengono segreti
-di fabbricazione o d’affari.
-
-80
-81
-82
-83
-
-18
-
-[CS 2 840; RU 1951 933, 1959 2193, 1962 1098, 1968 617, 1972 2274, 1977 1989,
-1983 1478 II n. 2, 1986 526]
-[RU 1966 1451, 1973 1839, 1977 1992]
-RU 1993 1050
-Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4479).
-
-Protezione dei marchi – O
-
-232.111
+Art. 60a85
 
 Sezione 3: Entrata in vigore
 Art. 61
 La presente ordinanza entra in vigore il 1° aprile 1993.
+
+83
+84
+85
+
+[RU 1966 1451, 1973 1839, 1977 1992]
+RU 1993 1050
+Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4479). Abrogato dal n. I dell’O del
+14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1893).
 
 19
 
