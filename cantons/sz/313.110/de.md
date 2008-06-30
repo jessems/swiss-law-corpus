@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82593/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16749"
 format: "pdf-layout"
 ---
@@ -39,13 +39,13 @@ In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf beide Ge
 
 # II. Waldfeststellung und Rodung
 
-###### § 4 Verfahren
+###### § 4[^5] Verfahren
 
-<sup>1</sup> Waldfeststellungs- und Rodungsgesuche sind beim zuständigen Amt und bei den betroffenen Gemeinden während 20 Tagen öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekannt zu geben.
+<sup>1</sup> Ist in einem Nutzungsplan- oder Baubewilligungsverfahren ein Waldfeststellungs- oder Rodungsgesuch erforderlich, so erfolgt die öffentliche Auflage gleichzeitig mit dem Nutzungsplanentwurf oder dem Baugesuch.
 
-<sup>2</sup> Ist für ein bewilligungspflichtiges Bauvorhaben ein Waldfeststellungs- oder Rodungsgesuch erforderlich, so erfolgt die öffentliche Auflage gleichzeitig mit dem Baugesuch.
+<sup>2</sup> Die Gesuchsunterlagen sind bei der betroffenen Gemeinde aufzulegen. Während der Auflagefrist kann bei der zuständigen Stelle Einsprache erhoben werden.
 
-<sup>3</sup> Während der Auflagefrist kann beim zuständigen Amt Einsprache erhoben werden.
+<sup>3</sup> Im Übrigen findet das Verfahren nach den Bestimmungen der Planungs- und Baugesetzgebung Anwendung.
 
 ###### § 5 Ausgleich
 
@@ -59,11 +59,19 @@ In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf beide Ge
 
 <sup>1</sup> Ersatz- und Ausgleichsabgaben werden mit Rodungsbeginn fällig.
 
-<sup>2</sup> Zu ihrer Sicherstellung steht dem Kanton ein gesetzliches Pfandrecht am Rodungsgrundstück zu (Art. 836 ZGB[^5] und § 77a EGzZGB).
+<sup>2</sup> Zu ihrer Sicherstellung steht dem Kanton ein gesetzliches Pfandrecht am Rodungsgrundstück zu (Art. 836 ZGB[^6] und § 77a EGzZGB).
 
 ###### § 7 Verwendung von Ersatz- und Ausgleichsabgaben
 
 Ersatz- und Ausgleichsabgaben sind zur Finanzierung von Förderungsmassnahmen nach § 16 zu verwenden.
+
+###### § 7a[^7] Gefahrenkarten
+
+<sup>1</sup> Gefahrenkarten zeigen, welche Gebiete durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind.
+
+<sup>2</sup> Öffentlichkeit und Grundeigentümer sind in die Erarbeitung der Gefahrenkarten einzubeziehen. Die Entwürfe werden während 30 Tagen öffentlich aufgelegt. Während der Auflagefrist können alle Interessierten dem zuständigen Amt eine schriftliche Stellungnahme unterbreiten.
+
+<sup>3</sup> Die Kosten für die Erarbeitung der Gefahrenkarten trägt der Kanton.
 
 # III. Schutz vor Naturereignissen
 
@@ -73,7 +81,7 @@ Ersatz- und Ausgleichsabgaben sind zur Finanzierung von Förderungsmassnahmen na
 
 <sup>2</sup> Massgebend für die Kostenverteilung sind in der Regel der Ertrags- beziehungsweise der Verkehrswert der Grundstücke, die auf die Grundstücke entfallenden Kosten sowie das Interesse an der Massnahme.
 
-<sup>3</sup> § 68 EGzZGB und die Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung,[^6] namentlich die Bestimmungen über den Kostenverteilplan und die Integralprojekte, gelten sinngemäss.
+<sup>3</sup> § 68 EGzZGB und die Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung,[^8] namentlich die Bestimmungen über den Kostenverteilplan und die Integralprojekte, gelten sinngemäss.
 
 # IV. Pflege und Nutzung des Waldes
 
@@ -111,13 +119,13 @@ Wo es die Schubfunktion erfordert, sorgen die Waldeigentümer auf Anordnung des 
 
 ###### § 13 Veräusserung und Teilung
 
-Bedarf die Veräusserung oder Teilung von Wald (Art. 25 WaG) zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB),[^7] ergeht eine Gesamtverfügung. Das Beschwerdeverfahren richtet sich nach der Allgemeinen Landwirtschaftsverordnung (ALV).[^8]
+Bedarf die Veräusserung oder Teilung von Wald (Art. 25 WaG) zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB),[^9] ergeht eine Gesamtverfügung. Das Beschwerdeverfahren richtet sich nach der Allgemeinen Landwirtschaftsverordnung (ALV).[^10]
 
 ###### § 14 Wildschäden
 
 Die nach der Wald- und Jagdgesetzgebung zuständigen kantonalen Behörden beurteilen regelmässig die Wildschadensituation. Stellen sie trotz Regulierung der Wildbestände (Art. 27 Abs. 2 WaG) untragbare Schäden fest, erarbeiten sie Konzepte zu ihrer Verhütung (Art. 31 WaV).
 
-###### § 14a[^9] Feuer- und Feuerwerksverbot
+###### § 14a[^11] Feuer- und Feuerwerksverbot
 
 Bei anhaltender Trockenheit kann das zuständige Amt das Entfachen von Feuern und das Abbrennen von Feuerwerk im Freien verbieten.
 
@@ -127,7 +135,7 @@ Bei anhaltender Trockenheit kann das zuständige Amt das Entfachen von Feuern un
 
 Der Kanton kann Untersuchungen über den Zustand und die Bewirtschaftung des Waldes durchführen lassen und Aufträge erteilen für die Information der Behörden und der Öffentlichkeit.
 
-###### § 16[^10] Beiträge
+###### § 16[^12] Beiträge
 
 <sup>1</sup> Der Kanton leistet im Rahmen der bewilligten Kredite Beiträge an Massnahmen nach der Waldgesetzgebung des Bundes.
 
@@ -145,7 +153,7 @@ Der Regierungsrat regelt die Beitragsvoraussetzungen sowie die Zuständigkeit f�
 
 # Vl. Organisation und Verfahren
 
-###### § 19[^11] Regierungsrat
+###### § 19[^13] Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der Waldgesetzgebung aus und erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -183,17 +191,17 @@ Das zuständige Amt vollzieht die Waldgesetzgebung, soweit diese Verordnung oder
 
 ###### § 22 Verfahren
 
-<sup>1</sup> Soweit diese Verordnung keine abweichende Regelung enthält, bestimmt sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (VRP[^12]).
+<sup>1</sup> Soweit diese Verordnung keine abweichende Regelung enthält, bestimmt sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege (VRP[^14]).
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen des Bundesrechts.
 
-###### § 23[^13] Gebühren und Entschädigungen
+###### § 23[^15] Gebühren und Entschädigungen
 
-Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen Gebührenordnung.<sup>14</sup>
+Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen Gebührenordnung.<sup>16</sup>
 
 # Vll. Schlussbestimmungen
 
-###### § 23a[^15] Strafbestimmung
+###### § 23a[^17] Strafbestimmung
 
 Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Haft oder Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
@@ -217,12 +225,12 @@ Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden von den nach
 
 Es werden aufgehoben:
 
-- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^16]
-- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^17]
+- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^18]
+- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^19]
 
 ###### § 27 Änderung bisherigen Rechts
 
-- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^18] wird wie folgt geändert:
+- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^20] wird wie folgt geändert:
 
 § 4 Abs. 1 und 2
 
@@ -241,7 +249,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Der Regierungsrat setzt die Gebühren für die Jagdpatente nach Abs. 1 fest. Sie haben mittelfristig den Aufwand für die Jagd und Wildhut zu decken.
 
-- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^19] wird wie folgt geändert:
+- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^21] wird wie folgt geändert:
 
 § 1 Abs. 2 (neu)
 
@@ -249,33 +257,35 @@ Es werden aufgehoben:
 
 § 3 Bst. b
 
-- b) auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen anderer Art, die sich für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich nicht dafür bestimmt sind sowie im offenen Gelände.
+- c) auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen anderer Art, die sich für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich nicht dafür bestimmt sind sowie im offenen Gelände.
 
 ###### § 28 Referendum und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^20] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^22] in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604) und vom 28. März 2007 (Umsetzung NFA, GS 115d).
+[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d) und vom 19. September 2007 (PBG, GS 21-146h).
 [^2]: SR 921.0 (WaV: SR 921.1).
 [^3]: SRSZ 100.000.
 [^4]: SRSZ 210.100.
-[^5]: SR 210.
-[^6]: SRSZ 312.310.
-[^7]: SR 211.412.41.
-[^8]: SRSZ 312.110.
-[^9]: Neu eingefügt am 14. November 2004.
-[^10]: Abs. 2 und 3 in der Fassung vom 28. März 2007 aufgehoben; bisheriger Abs. 4 wird zu Abs. 2.
-[^11]: Abs. 2 Ziffer 9 am 14. November 2004 aufgehoben; Abs. 3 Ziffer 5 in der Fassung vom 16. Oktober 2002.
-[^12]: SRSZ 234.110.
-[^13]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
-[^14]: SRSZ 173.111.
-[^15]: Neu eingefügt am 14. November 2004.
-[^16]: GS 15-399.
-[^17]: GS 18-357.
-[^18]: SRSZ 761.110.
-[^19]: SRSZ 782.120.
-[^20]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
+[^5]: Fassung vom 19. September 2007.
+[^6]: SR 210.
+[^7]: Neu eingefügt am 19. September 2007.
+[^8]: SRSZ 312.310.
+[^9]: SR 211.412.41.
+[^10]: SRSZ 312.110.
+[^11]: Neu eingefügt am 14. November 2004.
+[^12]: Abs. 2 und 3 in der Fassung vom 28. März 2007 aufgehoben; bisheriger Abs. 4 wird zu Abs. 2.
+[^13]: Abs. 2 Ziffer 9 am 14. November 2004 aufgehoben; Abs. 3 Ziffer 5 in der Fassung vom 16. Oktober 2002.
+[^14]: SRSZ 234.110.
+[^15]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
+[^16]: SRSZ 173.111.
+[^17]: Neu eingefügt am 14. November 2004.
+[^18]: GS 15-399.
+[^19]: GS 18-357.
+[^20]: SRSZ 761.110.
+[^21]: SRSZ 782.120.
+[^22]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
