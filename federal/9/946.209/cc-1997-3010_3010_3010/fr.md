@@ -4,15 +4,15 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone"
 lang: "fr"
-version: "2004-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20041115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20041115-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordonnance
 instituant des mesures à l’encontre de la Sierra Leone
-du 8 décembre 1997 (Etat le 9 novembre 2004)
+du 8 décembre 1997 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -28,9 +28,8 @@ vente, l’exportation et le transport, à destination de la Sierra Leone,
 d’armements et de matériel connexe de tous types, y compris d’armes et de munitions, de véhicules et d’équipements militaires, d’équipements paramilitaires ainsi
 que les pièces détachées y afférentes sont interdits.
 
-2 Le
+2 Le Secrétariat d’Etat à l’économie (SECO) peut toutefois autoriser la vente et
 
-Secrétariat d’Etat à l’économie (seco) peut toutefois autoriser la vente et
 l’exportation des armements et du matériel connexe cités à l’al. 1:
 a.
 
@@ -48,9 +47,9 @@ Art. 2
 Champ d’application de l’art. 1
 
 L’art. 1 ne s’applique que dans la mesure où la loi fédérale du 30 juin 19724 sur le
-matériel de guerre, la loi du 23 décembre 19595 sur l’énergie atomique, la loi du 13
-décembre 19966 sur le contrôle des biens ainsi que leurs ordonnances d’exécution ne
-sont pas applicables.
+matériel de guerre, la loi du 23 décembre 19595 sur l’énergie atomique, la loi du
+13 décembre 19966 sur le contrôle des biens ainsi que leurs ordonnances d’exécution
+ne sont pas applicables.
 
 RO 1997 3010
 1
@@ -64,7 +63,10 @@ Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1118).
 [RO 1973 107. RO 1998 794 art. 44]. Voir actuellement la LF du 13 déc. 1996 sur le
 matériel de guerre (RS 514.51).
 5
-RS 732.0
+[RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
+1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4.
+RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie
+nucléaire (RS 732.1).
 6
 RS 946.202
 
@@ -84,14 +86,15 @@ Entrée en Suisse et transit
 l’annexe 2.8
 2 L’entrée ou le passage en transit de l’une quelconque de ces personnes en Suisse
 
-peuvent néanmoins être autorisés par l’Office fédéral de l’immigration, de l’intégration et de l’émigration (IMES)9 pour des raisons humanitaires avérés ou à des fins
-compatibles avec le rétablissement du gouvernement démocratiquement élu et le
-retour à l’ordre constitutionnel en Sierra Leone.
+peuvent néanmoins être autorisés par l’Office fédéral des migrations9 pour des
+raisons humanitaires avérés ou à des fins compatibles avec le rétablissement du
+gouvernement démocratiquement élu et le retour à l’ordre constitutionnel en Sierra
+Leone.
 Art. 3a10
 
 Contrôles
 
-1 Le seco procède aux contrôles.
+1 Le SECO procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
 Art. 411
@@ -101,10 +104,10 @@ Dispositions pénales
 1 Quiconque aura violé les dispositions des art. 1 et 3 sera puni conformément à l’art.
 
 9 de la loi sur les embargos.12
-2 Le seco est chargé de la poursuite et du jugement des infractions
+2 Le SECO est chargé de la poursuite et du jugement des infractions
 
-au sens des art. 9
-et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+au sens des art.
+9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
@@ -123,8 +126,8 @@ Art. 5 à 713
 Introduit par le ch. I de l’O du 23 août 2000 (RO 2000 2120). Abrogé par le ch. I de l’O
 du 15 oct. 2003 (RO 2003 3767).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2003 (RO 2003 3767).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3968).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
@@ -193,89 +196,42 @@ Annexe 219
 (art. 3, al. 1)
 
 Liste des personnes visées par l’interdiction d’entrée et de transit
-The Supreme Council of the Armed Forces Revolutionary Council
+Members of the Supreme Council of the Armed Forces Revolutionary Council
 Name
 
 Title
 
-ADAMS, George/Sergeant
-BANGURA, Kandeh Sorie-Sebba/Mr.
-BANGURA, K./Sergeant
-BANGURA, Momoh/Corporal
-BOB-LAHAI, Hector/Lance Corporal
 BRIMA, Alex Tamba/Staff Sergeant
-
-Arrested
-
-COLLINS, Eldred/Lieutenant
-CONTEH, Franklyn/Warrant Officer II
-KABIA, Moses/Staff Sergeant
-KALLAY, K./Sergeant
-KALLON, David G./Mr.
-KALLON, Morris/Major
-KAMARA, Brima Bazzy/Staff Sergeant,
-aka Ibraham Bazzy
-KAMARA, Mohamed Saidu/Mr.
-KARGBO, Samuel/Warrant Officer II
-KHANU, S.B./Sergeant
-KOROMA, Johnny Paul/Major
-
-KURRARY-BANGURA, Bai Hinga/Mr.
-LAMIN, Michael S./Colonel
-MASSAQUOI, Gibril/Colonel
-MUNU, Abdulai Michael/Mr.
-SESAY, Abdul M./Lance Corporal
-SESAY, Ibrahim D./Lance Corporal
-SESAY, Issa H./Colonel
-TURAY, Sulaiman/Sergeant
-WOMANDIA, Lawrence S./Captain
-
-19
 
 Principal Liaison Officer II, Works and
 Labour, Sierra Tel, Customs and Excise,
 SALPOST
-Secretary of State, Works, Energy & Power
-(RUF, Liberian)
-Chief Security Officer
+
+KALLON, Morris/Major
+KAMARA, Brima Bazzy/Staff Sergeant,
+also known as Ibraham Bazzy
+KHANU, S.B./Sergeant
+KOROMA, Johnny Paul/Major
 
 Principal Liaison Officer III, Agriculture
 Forestry and Fisheries, Energy and Power,
 Lotto and Income Tax
-
 Chairman of the Supreme Council of the
 Armed Forces Revolutionary Council
 (AFRC), Head of State & Commander-inChief
-Member of the People’s Army Leadership
-Arrested
 
-Secretary of State, Trade, Industry and State
-Enterprises
+SESAY, Issa H./Colonel
+
+19
 
 Intoduite par le ch. II de l’O du 15 oct. 2003 (RO 2003 3767). Nouvelle teneur selon le
-ch. I de l’O du DFE du 29 oct. 2004 (RO 2004 4555).
+ch. I de l’O du DFE du 23 juin 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2929).
 
 5
 
 946.209
 
-Commerce extérieur
-
-Secretaries of State
-Name
-
-Title
-
-BANGURA, David/Reverend
-BANGURA, Kandeh S./Mr.
-
-Secretary of State, Religious Affairs
-Secretary of State, Information, Tourism and
-Cultural Affairs
-Secretary of State, Eastern Region
-Secretary of State, Marine Resources
-
-MANSARAY, A.Y.K./Captain
-THOMAS, Paul/Captain
-
 6
+
+Commerce extérieur
