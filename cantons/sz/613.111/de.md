@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/82309/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -39,11 +39,11 @@ beschliesst:
 
 Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrpläne und ergänzenden Vorgaben.
 
-###### § 4 Lehrmittel, Materialien
+###### § 4[^3] Lehrmittel, Materialien
 
 <sup>1</sup> Der Erziehungsrat legt für einzelne Fächer und Klassen die obligatorischen Lehrmittel fest. Diese sind im Unterricht gemäss Lehrplananforderungen einzusetzen. Als Ergänzung und in den übrigen Fächern können zusätzliche geeignete Lehrmittel eingesetzt werden.
 
-<sup>2</sup> Das Amt für Volksschulen veröffentlicht periodisch eine Lehrmittelliste mit den obligatorischen und weiteren empfohlenen Lehrmitteln.
+<sup>2</sup> Das Amt für Volksschulen und Sport veröffentlicht periodisch eine Lehrmittelliste mit den obligatorischen und weiteren empfohlenen Lehrmitteln.
 
 <sup>3</sup> Der Erziehungsrat erlässt minimale Vorgaben zum allgemeinen Verbrauchsmaterial und zu den speziellen Krediten für Technisches Gestalten und Hauswirtschaft sowie für den Kindergarten.
 
@@ -122,9 +122,9 @@ Block C Mathematik
 
 <sup>2</sup> Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei Schuljahren.
 
-###### § 11 b) Zuweisung
+###### § 11[^4] b) Zuweisung
 
-Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt keine Einigung über die Zuweisung zustande, ist eine Abklärung durch den schulpsychologischen Beratungsdienst vorzunehmen.
+Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
 
 ###### § 12 c) Lehrplan und Unterrichtszeit
 
@@ -166,27 +166,29 @@ Stütz- und Förderkurse
 
 <sup>2</sup> Die dreiteilige Sekundarstufe I strebt Durchlässigkeit an. Schülerinnen und Schüler können in der 1. Klasse ohne Zeitverlust in den nächst höheren Schultyp aufsteigen. Dafür kann ein Förderpool eingesetzt werden, der maximal 80 Lektionen pro Schulort und Schuljahr umfasst.
 
-###### § 16[^3] Unterrichtszeit
+###### § 16[^5] Unterrichtszeit
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
-| Fachbereiche | 7. Schuljahr Sek Real KOS | 8. Schuljahr Sek Real KOS | 9. Schuljahr Sek KOS | Real | 2 2 2-3 |
-|---|---|---|---|---|---|
-| Sprachen - Deutsch - Französisch - Englisch - Italienisch Mathematik - Mathematik - Geom. Zeichnen Mensch u. Umwelt - Lebenskunde - KL-Stunde - Naturlehre - Geografie/Gesch. - Tast./Informatik Musik, Gest., Sport - Musik - Bildn. Gestalten - Techn. Gestalten - Hauswirtschaft - Turnen und Sport | 4 5 /2E 4 0 /4WF 3 3 6 6 1 1 1 1 2 2 3 3 1 1 1 1 2 3 0 0 3 3 | 4 5 4 0 /2WF 3 6 6 1 1 1 1 2 2 3 3 0 1 1 2 3 2 3 4 4 3 3 | Obl WF 5 mind. 3-4 3 3 3-4 3 7 2 1 1 2 2 4 2 1 1-2 2-3 2 3 | Obl WF 7 2-3 3 7 2 1 1 2 2 4 2 1-2 2-4 3 | 2-3 26 25 |
-| Verbindliche Lektionenzahl | 34 33/35 | 34 33/35 | 32–34 | 32–34 |  |
+| Fachbereiche | 7. Schuljahr Sek Real KOS | 8. Schuljahr Sek Real KOS | 9. Schuljahr Sek KOS |  | Real | 2 2 2 2 |
+|---|---|---|---|---|---|---|
+| Sprachen - Deutsch - Französisch - Englisch - Italienisch Mathematik - Mathematik - Geom. Zeichnen Mensch u. Umwelt - Lebenskunde - KL-Stunde - Naturlehre - Geografie/Gesch. - Tast./Informatik Musik, Gest., Sport - Musik - Bildn. Gestalten - Techn. Gestalten - Hauswirtschaft - Turnen und Sport | 4 5 /2E 4 0 /4WF 3 3 6 6 1 1 1 1 2 2 3 3 1 1 1 1 2 3 0 0 3 3 | 4 4 0 /2WF 3 6 6 1 1 1 1 2 2 3 3 0 1 1 1 2 3 2 3 4 4 3 3 | Obl WF 5 5 mind. 3-4 3 3 3-4 3 7 1 1 2 2 4 2 1-2 2 3 | 26 | Obl WF 7 2-3 2-3 3 7 1 1 2 2 4 2 1-2 2-3 2-3 2-4 3 |  |
+|  |  |  |  |  | 25 |  |
+| Verbindliche Lektionenzahl | 34 33/35 | 34 33/35 | 32–34 |  | 32–34 |  |
 
-| KOS = Kooperative Sekundarstufe I | WF = Wahlfachangebot |
-|---|---|
-| Obl = Obligatorische Lektionen | E = Ersatz (für Französisch) |
-| KL-Stunde = Klassenlehrerstunde | Tast. = Tastaturschreiben |
+| KOS | = Kooperative Sekundarstufe I | WF = Wahlfachangebot |
+|---|---|---|
+| Obl | = Obligatorische Lektionen | E = Ersatz (für Französisch) |
 
-<sup>2</sup> Die Fachstelle Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+KL-Stunde = Klassenlehrerstunde Tast. = Tastaturschreiben
+
+<sup>2</sup> Die Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
 
 <sup>3</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 
-###### § 17 Verteilung der Unterrichtszeit
+###### § 17[^6] Verteilung der Unterrichtszeit
 
-Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Fachstelle Schulaufsicht Ausnahmen bewilligen.
+Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Schulaufsicht Ausnahmen bewilligen.
 
 ###### § 18 Einführung der kooperativen Sekundarstufe I
 
@@ -208,24 +210,27 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^4]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^7]
 
 <sup>2</sup> Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^5]
-- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^6]
-- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^7]
-- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^8]
-- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^9]
+- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^8]
+- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^9]
+- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^10]
+- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^11]
+- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^12]
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123).
+[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123) und Änderung vom 2. Juli 2008 (GS 22-23c).
 [^2]: SRSZ 611.210.
-[^3]: Berichtigte Fassung vom 23. November 2006.
-[^4]: 1. August 2006 (Abl 2006 1111).
-[^5]: GS 16-407.
-[^6]: GS 17-763.
-[^7]: GS 18-333.
-[^8]: GS 16-613.
-[^9]: GS 20-229.
+[^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^4]: Fassung vom 2. Juli 2008.
+[^5]: Berichtigte Fassung vom 23. November 2006; Abs. 2 in der Fassung vom 2. Juli 2008.
+[^6]: Fassung vom 2. Juli 2008.
+[^7]: 1. August 2006 (Abl 2006 1111); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1512) in Kraft getreten.
+[^8]: GS 16-407.
+[^9]: GS 17-763.
+[^10]: GS 18-333.
+[^11]: GS 16-613.
+[^12]: GS 20-229.
