@@ -3,22 +3,20 @@ jurisdiction: "SZ"
 number: "214.111"
 title: "Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/191142/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/191143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32909"
 format: "pdf"
 ---
 
 214.111
 Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer
-1 2
-(VLAN)
+(VLAN) 1 2
 (Vom 17. August 1999)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 7 Abs. 3 und 4 der Verordnung über die amtliche Vermessung im
-3
-Kanton Schwyz (KVAV),
+Kanton Schwyz3 (KVAV),
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -59,11 +57,11 @@ Bezirk March
 Nachführung von Vermessungen alter Ordnung
 
 1
-
 Vollständig numerische Vermessungen sind vollständig numerisch nachzuführen.
 2
 Bei halbgraphischen und teilnumerischen Vermessungen sind die Liegenschaften und Bauten numerisch nachzuführen. Die Koordinaten der übrigen aufgenommenen Punkte sind zu rechnen.
-SRSZ 1.2.2006
+
+SRSZ 1.2.2009
 
 1
 
@@ -76,17 +74,14 @@ In Gebieten, für welche kein rechtskräftiges Vermessungswerk vorliegt, ist die
 Dokumentation von Grenzänderungen, Teilungen oder Vereinigungen von Grundstücken und Errichtung selbstständiger und dauernder Rechte bis zum Abschluss der späteren Ersterhebung aufzubewahren.
 
 II. Nachführungsgeometer
-§6
-
-4
+§64
 
 Auftrag
 
 1
-
-Der Regierungsrat beauftragt den Nachführungsgeometer auf unbestimmte
-Zeit mit der laufenden Nachführung und dem Unterhalt des Vermessungswerkes
-im Nachführungskreis.
+Der Regierungsrat beauftragt den Nachführungsgeometer auf unbestimmte Zeit
+mit der laufenden Nachführung und dem Unterhalt des Vermessungswerkes im
+Nachführungskreis.
 2
 Gegenseitig kann das Auftragsverhältnis unter Einhaltung einer Kündigungsfrist von zwölf Monaten auf Ende eines Kalenderjahres gekündigt werden.
 3
@@ -94,25 +89,23 @@ Bei Aufhebung des Auftragsverhältnisses hat der Nachführungsgeometer alle
 Originaldaten und Dokumente sofort, vollständig und entschädigungslos herauszugeben und die Daten auf allen Speichermedien zu löschen.
 4
 Die Rechte und Pflichten beider Parteien werden in einem Vertrag geregelt.
-§7
 
-5
+§75
 
 Treuhänderische Verwaltung
-
-1
 
 Die Originaldaten des Grunddatensatzes für den Kanton Schwyz und die dazugehörigen Dokumente sowie die Unterlagen der Vermessungen alten Rechtes
 stehen im Eigentum des Kantons.
 2
 Der Nachführungsgeometer verwaltet die Originaldokumente und Originaldaten
 der amtlichen Vermessung treuhänderisch im Auftrag des Kantons.
+1
+
 §8
 
 Haftung
 
 1
-
 Der Nachführungsgeometer haftet persönlich für die richtige Erfüllung des
 Auftrags.
 2
@@ -121,18 +114,17 @@ Vermögensschäden zu sorgen.
 
 III. Durchführung der Nachführungsarbeiten
 §9
-1
 
 Auftragserteilung
 
+1
 Änderungen der Grenzen von Grundstücken und flächenmässig ausgeschiedenen selbstständigen und dauernden Bau- und Quellenrechten vollzieht der
 Nachführungsgeometer auf Grund einer Meldung des Grundeigentümers oder
 des Grundbuchverwalters.
+
 2
 
 214.111
-2
-
 Änderungen von nachzuführenden Objekten gemäss § 21 Abs. 1 KVAV, die
 einer behördlichen Bewilligung bedürfen, vollzieht der Nachführungsgeometer
 auf Grund einer Meldung der zuständigen Behörde.
@@ -142,27 +134,26 @@ Abs. 2 periodisch nachgeführt.
 4
 Den Unterhalt der Lagefixpunkte 3 besorgt der Nachführungsgeometer von
 Amtes wegen.
+2
+
 § 10
 
 Grenzänderungen
 
 1
-
 Änderungen der Grenzen von Grundstücken und flächenmässig ausgeschiedenen selbstständigen und dauernden Bau- und Quellenrechten werden in der Regel an Ort und Stelle und im Beisein der Grundeigentümer festgelegt.
 2
 Änderungen können gestützt auf Pläne oder andere geeignete Grundlagen
 festgelegt werden, wenn die betroffenen Grundeigentümer damit einverstanden
 sind.
-§ 10a
 
-6
+§ 10a 6
 
 Fixpunkte Kategorie 1 und 2
 
 Die Fixpunkte 1 und 2 im Sinne von Art. 7, Abs. 1 Bst. a und Anhang A der
-7
-technischen Verordnung des VBS über die amtliche Vermessung (TVAV) können
-im Auftrage der Dienststelle Vermessung und Geoinformation im Grundbuch angemerkt werden.
+technischen Verordnung des VBS über die amtliche Vermessung7 (TVAV) können
+im Auftrage des Amtes für Vermessung und Geoinformation im Grundbuch angemerkt werden.
 § 11
 
 Verzeichnisse
@@ -172,25 +163,25 @@ a) das Mutationsverzeichnis
 b) das Eigentümerverzeichnis
 c) das Verzeichnis „Kosten der Nachführung“
 d) den Liegenschaftsbeschrieb oder das Flächenverzeichnis nach altem Recht
-§ 12
-
-8
+§ 12 8
 
 Verifikation
 
-1
-
 Die Verifikation der Nachführungs- und Unterhaltsarbeiten sowie die Prüfung
 der Nachführungs- und Unterhaltsabrechnungen erfolgen stichprobenweise
-jährlich durch die Dienststelle Vermessung und Geoinformation.
+jährlich durch das Amt für Vermessung und Geoinformation.
 2
 Die Nachführungsgeometer führen eine separate detaillierte Rechnung pro
 Gemeinde für Nachführung und Unterhalt.
 3
-Die Nachführungsgeometer haben der Dienststelle Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
+Die Nachführungsgeometer haben dem Amt für Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
 4
-Die Dienststelle Vermessung und Geoinformation erstellt die Jahresabrechnung und den Jahresbericht zuhanden des Regierungsrates und der eidgenössischen Vermessungsdirektion.
-SRSZ 1.2.2006
+Das Amt für Vermessung und Geoinformation erstellt die Jahresabrechnung
+und den Jahresbericht zuhanden des Regierungsrates und der eidgenössischen
+Vermessungsdirektion.
+1
+
+SRSZ 1.2.2009
 
 3
 
@@ -201,20 +192,17 @@ IV. Verkehr des Nachführungsgeometers mit dem Grundbuchamt
 Änderungen des Grundeigentümers
 
 1
-
 Der Grundbuchverwalter teilt dem Nachführungsgeometer periodisch die Änderungen in der Person der Grundeigentümer mit.
 2
 Der Nachführungsgeometer trägt die Änderungen im Eigentümerverzeichnis
 und im Flächenverzeichnis nach altem Recht ein.
+
 § 14
 
 Nummerierung
 
-1
-
 Der Nachführungsgeometer ist zuständig für die Nummerierung der Liegenschaften nach den Grundsätzen von §§ 51 und 52 der Verordnung über die
-Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössi9
-schen Grundbuches vom 26. Februar 1958.
+Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches vom 26. Februar 1958.9
 2
 Für die Nummerierung der neu entstandenen Liegenschaften ist das Fortnummerierungssystem anzuwenden.
 3
@@ -222,17 +210,16 @@ Durch Zusammenlegung (Liegenschaftsvereinigung) eingegangene Liegenschaftsnummer
 4
 Für die Stammliegenschaften dürfen neue Nummern nur ausnahmsweise und
 mit ausdrücklicher Zustimmung des Grundbuchverwalters verwendet werden.
-§ 15
+1
 
-10
+§ 15 10
 
 Technischer Vollzug
 
 1
-
-Der Nachführungsgeometer stellt dem Grundbuchverwalter die Mutationstabelle und den Mutationsplan sofort nach der Erstellung zu. Der Grundbuchverwalter meldet dem Nachführungsgeometer die grundbuchliche Erledigung der
-Mutation. Hierauf trägt der Nachführungsgeometer den rechtsgültigen Zustand
-im Vermessungswerk nach.
+Der Nachführungsgeometer stellt dem Grundbuchverwalter die Mutationstabelle und den Mutationsplan sofort nach der Erstellung zu. Der Grundbuchverwalter
+meldet dem Nachführungsgeometer die grundbuchliche Erledigung der Mutation. Hierauf trägt der Nachführungsgeometer den rechtsgültigen Zustand im
+Vermessungswerk nach.
 2
 Die Änderungen der Ebene Bodenbedeckung meldet der Nachführungsgeometer dem Grundbuchverwalter von Zeit zu Zeit.
 3
@@ -243,42 +230,36 @@ Nicht innerhalb von 12 Monaten vollzogene Mutationen sind vom Grundbuchverwalter
 wegen rückgängig zu machen.
 5
 Die Kosten der Rückmutation trägt der Auftraggeber der Mutation.
-V. Entgelt für die Nachführungsarbeit
-§ 16
-1
 
-11
+V. Entgelt für die Nachführungsarbeit
+§ 16 11
 
 Anwendungsbereich
 
 Die Akkordansätze der §§ 18 bis 23 werden angewendet für Aufträge bis
 höchstens Fr. 15 000.--.
+1
 
 4
 
 214.111
-2
-
 Bei Nachführungsarbeiten über Fr. 15'000.-- ist durch den Nachführungsgeometer eine Offerte zu erstellen. Die Akkordansätze und Stundenansätze nach
 § 24 gelten als Kostendach.
 3
-Die Dienststelle Vermessung und Geoinformation wirkt auf Anfrage bei der
-Preisfestsetzung mit.
+Das Amt für Vermessung und Geoinformation wirkt auf Anfrage bei der Preisfestsetzung mit.
+2
 
 § 17
 
 Kostenpflichtiger Verursacher
 
-1
-
 Kostenpflichtiger Verursacher im Sinne von § 22 KVAV ist der Grundeigentümer im Zeitpunkt der Abnahme der vollendeten Baute oder Anlage durch die
 Gemeinde.
 2
 Die Gemeinde meldet dem Nachführungsgeometer die erfolgte Bauabnahme.
+1
 
-§ 18
-
-12
+§ 18 12
 
 Auftrag
 
@@ -294,9 +275,7 @@ Gebäudemutation
 Situationsmutation
 Rekonstruktion
 
-§ 19
-
-13
+§ 19 13
 
 HG
 Fr.
@@ -342,8 +321,7 @@ Höhenbestimmung tachymetrisch
 Rekognoszierung und Messung Neupunkt
 Messung auf Anschlusspunkt
 Messung der Rückversicherung
-
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 22.20
 44.30
@@ -359,7 +337,6 @@ SRSZ 1.2.2006
 158.30
 88.30
 66.50
-
 5
 
 214.111
@@ -392,9 +369,7 @@ Fr.
 Aufnahme/Einmessung von Situations-/Gebäudepunkten
 Doppelaufnahme von Situations-/ Gebäudepunkten
 
-§ 20
-
-14
+§ 20 14
 
 8.80
 13.30
@@ -482,8 +457,6 @@ Ausbesserung einer Mauer nach Entfernung eines Steines
 
 Zuschläge zu den Feldarbeiten
 
-1
-
 Es werden folgende Zuschläge in Prozent der Feldkosten geschuldet:
 a) ein Neigungszuschlag entsprechend der Geländeneigung in Prozent bei Neigungen über 15 %
 b) ein Zuschlag von 10 % bis 40 % für Sichtbehinderung
@@ -491,9 +464,9 @@ c) ein Zuschlag von 10 % bis 20 % für Verkehrsbehinderung
 d) ein Zuschlag von 8 % als Dislokationsentschädigung (Personalkosten)
 2
 Die Zuschläge nach Buchstaben b und c dürfen nur bei erheblichen Erschwernissen verrechnet werden.
-§ 22
+1
 
-15
+§ 22 15
 
 Material
 
@@ -519,7 +492,7 @@ Nivellierbolzen
 Vermessungsrohr 20 cm lang
 Plastikkappe zu Vermessungsrohr
 Plastikpflock
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 139.90
 86.20
@@ -543,16 +516,12 @@ SRSZ 1.2.2006
 7
 
 214.111
-Fr.
-
 Bohren eines Grenzpunktloches
 Markierungsbalken für Luftaufnahmen
 Zentrumstafel für Luftaufnahmen
 Planrolle und Porto (pro Lieferung)
 Extra-Kopien A4/A3 ab 11 Stück (pro Stück)
-§ 23
-
-16
+§ 23 16
 
 3.50
 2.30
@@ -563,7 +532,6 @@ Extra-Kopien A4/A3 ab 11 Stück (pro Stück)
 Büroarbeiten
 
 a) Je Lagefixpunkte werden folgende Vergütungen geschuldet:
-
 Berechnung Abriss
 Höhenberechnung
 Nachführung der Dateien und Pläne
@@ -696,7 +664,6 @@ Fr.
 6.60
 
 b) Je Grenzpunkt werden folgende Vergütungen geschuldet:
-
 Berechnung der Absteckungselemente für
 Rekonstruktionen
 Nachführung der Dateien und Pläne bei
@@ -712,7 +679,6 @@ Berechnung der Absteckungselemente
 Kontrolle nach erfolgter Versicherung
 Berechnung von Kreisradien
 (pro Kreiszentrum)
-
 8
 
 214.111
@@ -759,7 +725,6 @@ Fr.
 10.00
 
 c) Je Situationspunkt (inklusive Gebäude) werden folgende Vergütungen geschuldet:
-
 Berechnung Situationspunkt
 Berechnung kontrollierter Situationspunkte
 Berechnung aus geometrischen Bedingungen
@@ -850,7 +815,6 @@ Fr.
 8.80
 
 d) Je Flächen werden folgende Vergütungen geschuldet:
-
 Flächenberechnung inklusive Dateien
 und Mutationstabelle, je Parzelle
 Berechnung von Teilflächen, je Teilfläche
@@ -860,10 +824,8 @@ Nachführung Doppel Flächenverzeichnis/
 Liegenschaftsverzeichnis
 Handänderung ausserhalb von Mutationen,
 je Parzelle
-§ 24
+§ 24 17
 1
-
-17
 
 Honorierung nach dem Zeitaufwand
 
@@ -877,20 +839,20 @@ Qualifizierter selbstständiger Fachmann für Vermessung
 Fachmann für Vermessung, qualifizierte Messgehilfen,
 Sekretariatspersonal
 Technisches Hilfspersonal, Messgehilfen
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 Fr./Std.
 
 141.-- bis 178.-98.-- bis 141.-84.-- bis 117.-75.-- bis 98.-65.-- bis 84.-9
 
 214.111
-2
-
 Es wird der Arbeitsaufwand entsprechend der Funktion und nicht der ausführenden Person verrechnet.
 3
 Wenn die Arbeit ganz oder teilweise nach Aufwand verrechnet wird, erstellt der
 Nachführungsgeometer zuhanden des Verursachers der Nachführung eine
 schriftliche Offerte.
+2
+
 § 25
 
 Mehrwertsteuer
@@ -901,7 +863,6 @@ Die Mehrwertsteuer ist in den Ansätzen nicht enthalten.
 Rechnungsstellung
 
 1
-
 Der Nachführungsgeometer stellt das Entgelt für die Nachführungsarbeit im
 eigenen Namen mittels Verfügung in Rechnung.
 2
@@ -911,6 +872,7 @@ Einzelobjekte-Linienelemente ein Situationsplan mit eingezeichneter Mutation
 gratis beizulegen.
 3
 Nicht einbringliche Entgelte trägt der Nachführungsgeometer selbst.
+
 VI. Kostentragung für den Unterhalt des Vermessungswerkes
 § 27
 
@@ -929,15 +891,13 @@ EDV - Datensicherung
 
 Für die Datensicherung der originalen amtlichen Vermessungsdaten gemäss der
 SNV-Norm 612 010 über „Datensicherheit in der amtlichen Vermessung“ vergütet die Gemeinde dem Nachführungsgeometer Fr. 500.-- pro Jahr.
-§ 29a
-1
-
-18
+§ 29a 18
 
 Datenabgabe an Internet-Server
 
 Für die automatisierte Übermittlung numerischer Daten der amtlichen Vermessung an den Internet-Server vergütet der Kanton dem Nachführungsgeometer
 eine Pauschale von Fr. 500.-- bis Fr. 700.-- pro Gemeinde pro Jahr.
+1
 
 10
 
@@ -956,8 +916,6 @@ c) über 6 000 ha
 
 Plankopien
 
-1
-
 Die bei den Bezirken oder Gemeinden und im Grundbuchamt aufbewahrten
 Kopien der Grundbuchpläne werden durch neue Kopien wenn notwendig alljährlich ersetzt.
 2
@@ -967,9 +925,9 @@ Anstelle von Plankopien kann die Lieferung von EDV-Datensätzen vereinbart
 werden.
 4
 Die Kosten trägt die Gemeinde.
-§ 31
+1
 
-19
+§ 31 19
 
 Inkasso
 
@@ -982,70 +940,66 @@ VII. Übergangs- und Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Die Weisungen über die Nachführung der Grundbuchvermessungen im Kanton
-20
-Schwyz vom 30. Oktober 1972 werden aufgehoben.
+Schwyz vom 30. Oktober 197220 werden aufgehoben.
 § 33
 
 Inkrafttreten
 
-1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-21
-Sie tritt am 1. Oktober 1999 in Kraft.
+Sie tritt am 1. Oktober 1999 in Kraft.21
+1
 
 1
+GS 19-406 mit Änderungen vom 22. März 2005 (GS 21-16) und vom 17. Juni 2008 (GS 2222f).
 2
-3
-4
-5
-6
-7
-8
-9
-
-GS 19-406 mit Änderung vom 22. März 2005 (Abl 2005 506).
 Erlasstitel in der Fassung vom 22. März 2005.
+3
 SRSZ 214.110.
+4
 Abs. 4 neu eingefügt am 22. März 2005.
+5
 Abs. 3 aufgehoben am 22. März 2005.
-Neu eingefügt am 22. März 2005.
+6
+Fassung vom 17. Juni 2008.
+7
 SR 211.432.21.
-Abs. 1, 3 und 4 in der Fassung vom 22. März 2005.
+8
+Abs. 1, 3 und 4 in der Fassung vom 17. Juni 2008.
+9
 SRSZ 213.410.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 11
 
 214.111
-
 10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
 
 Abs. 3 bis 5 neu eingefügt am 22. März 2005.
-Abs. 2 und 3 in der Fassung vom 22. März 2005.
+Abs. 2 in der Fassung vom 22. März 2005 und Abs. 3 in der Fassung vom 17. Juni 2008.
+12
 Fassung vom 22. März 2005.
+13
 Fassung vom 22. März 2005.
+14
 Fassung vom 22. März 2005.
+15
 Fassung vom 22. März 2005.
+16
 Fassung vom 22. März 2005.
+17
 Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 22. März 2005.
+18
 Neu eingefügt am 22. März 2005.
+19
 Fassung vom 22. März 2005.
+20
 GS 17-1.
-Änderung vom 22. März 2005 ist am 1. April 2005 (Abl 2005 511) in Kraft getreten.
+21
+Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 511) und vom 17. Juni
+2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+11
 
 12
