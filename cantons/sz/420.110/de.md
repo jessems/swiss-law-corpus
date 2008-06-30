@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.110"
 title: "Verordnung über das Energiesparen bei Bauten und Anlagen"
 lang: "de"
-version: "2001-02-01"
-source: "https://www.lexfind.ch/tolv/83201/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16846"
 format: "pdf-layout"
 ---
@@ -35,9 +35,11 @@ Das vom Regierungsrat bezeichnete Departement ist für Energiefragen zuständig.
 
 Der Regierungsrat richtet eine Energiefachstelle ein, die Behörden und Private informiert und berät.
 
-###### § 4 Gemeinderat
+###### § 4[^6] Gemeinderat
 
-Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen, vollzieht der Gemeinderat die Vorschriften über eine sparsame und rationelle Energienutzung.
+<sup>1</sup> Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen, vollzieht der Gemeinderat die Vorschriften über eine sparsame und rationelle Energienutzung.
+
+<sup>2</sup> Werden zur Förderung der Energieeffizienz bauliche Massnahmen getroffen, die sich auf die Berechnung des Nutzungsmasses auswirken, so werden die dafür erforderlichen Grundflächen gegenüber einer konventionellen Bauweise nicht angerechnet.
 
 # II. Anforderungen an den Wärmeschutz von Bauten und an haustechnische Anlagen
 
@@ -97,11 +99,11 @@ Die nachfolgenden Anforderungen gelten bei
 - a) Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft;
 - b) Erneuerung oder Änderung haustechnischer Anlagen, soweit es technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
 
-###### § 12[^6] b) Dimensionierung
+###### § 12[^7] b) Dimensionierung
 
 Die Dimensionierung, Ausstattung und Ausrüstung von haustechnischen Anlagen hat nach dem Stand der Technik zu erfolgen.
 
-###### § 13[^7] c) Wärmeerzeugung und -speicherung
+###### § 13[^8] c) Wärmeerzeugung und -speicherung
 
 <sup>1</sup> Wärmeerzeuger, Wassererwärmer, Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine Anforderungen bestehen, müssen die vom Regierungsrat festgelegten Anforderungen erfüllen.
 
@@ -119,7 +121,7 @@ Die Dimensionierung, Ausstattung und Ausrüstung von haustechnischen Anlagen hat
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten und bestimmt die Ausnahmen.
 
-###### § 15[^8] e) Steuerung und Regelung
+###### § 15[^9] e) Steuerung und Regelung
 
 Die Wärmeverteilung und die Wärmeabgabe sind automatisch so zu steuern und zu regeln, dass die Energieverluste möglichst klein sind.
 
@@ -127,7 +129,7 @@ Die Wärmeverteilung und die Wärmeabgabe sind automatisch so zu steuern und zu 
 
 In Bauten anfallende Abwärme, wie durch Erzeugung von Kälte oder aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch und betrieblich sinnvoll und wirtschaftlich tragbar ist.
 
-###### § 17[^9] g) Mechanische Entlüftungen, Lüftungstechnische Anlagen
+###### § 17[^10] g) Mechanische Entlüftungen, Lüftungstechnische Anlagen
 
 <sup>1</sup> Der Bedarf für Kühlung und Befeuchtung der Raumluft ist nachzuweisen.
 
@@ -145,7 +147,7 @@ In Bauten anfallende Abwärme, wie durch Erzeugung von Kälte oder aus gewerblic
 
 <sup>2</sup> Haustechnische Anlagen müssen abgenommen werden. Das Abnahmeprotokoll bestätigt die Einhaltung der energierechtlichen Vorschriften. Es ist der zuständigen Behörde auf Verlangen einzureichen.
 
-###### § 19[^10] i) Wärmenutzung bei mit fossilen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen
+###### § 19[^11] i) Wärmenutzung bei mit fossilen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen
 
 <sup>1</sup> Bewilligungspflichtig ist der Bau neuer oder die Änderung stationärer Elektrizitätserzeugungsanlagen, die mit fossilen Brennstoffen betrieben werden, mit mehr als 100 kW elektrischer Leistung und mehr als 50 Betriebsstunden pro Jahr, Betrieb zur Notstromversorgung bei Netzausfall nicht eingerechnet.
 
@@ -154,7 +156,7 @@ In Bauten anfallende Abwärme, wie durch Erzeugung von Kälte oder aus gewerblic
 - a) die Wärme fachgerecht und weitgehend genutzt wird, oder
 - b) die Anlage über keine oder eine ungenügende Verbindung zum öffentlichen Elektrizitätsnetz verfügt.
 
-###### § 20[^11] k) Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+###### § 20[^12] k) Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
 <sup>1</sup> Neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung mit fünf und mehr Nutzeinheiten sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs (Heizenergie und Warmwasser) auszurüsten.
 
@@ -170,7 +172,7 @@ In Bauten anfallende Abwärme, wie durch Erzeugung von Kälte oder aus gewerblic
 
 <sup>5</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 20a[^12] l) Beheizte Freiluftbäder
+###### § 20a[^13] l) Beheizte Freiluftbäder
 
 <sup>1</sup> Der Bau neuer sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen bestehender beheizter Freiluftbäder mit einem Inhalt von mehr als 30 m<sup>3</sup> sind bewilligungspflichtig.
 
@@ -204,7 +206,7 @@ In der Regel wird diese Verordnung im Rahmen des Baubewilligungsverfahrens vollz
 
 # IV. Schlussbestimmungen
 
-###### § 25[^13]
+###### § 25[^14]
 
 ###### § 26 Referendum, Inkrafttreten
 
@@ -212,19 +214,20 @@ In der Regel wird diese Verordnung im Rahmen des Baubewilligungsverfahrens vollz
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^15]
 
-[^1]: GS 18-363 mit Änderung vom 22. November 2000 (Abl 2000 1853).
+[^1]: GS 18-363 mit Änderungen vom 22. November 2000 (GS 19-641) und vom 19. September 2007 (PBG, GS 21-146k).
 [^2]: Ingress in der Fassung vom 20. November 2000.
 [^3]: SRSZ 400.100.
 [^4]: SR 730.0.
 [^5]: Abs. 2 in der Fassung vom 22. November 2000.
-[^6]: Fassung vom 22. November 2000.
-[^7]: Abs. 4 aufgehoben am 22. November 2000.
-[^8]: Abs. 2 aufgehoben am 22. November 2000.
-[^9]: Abs. 5 neu eingefügt am 22. November 2000.
-[^10]: Fassung vom 22. November 2000.
+[^6]: Abs. 2 neu eingefügt am 19. September 2007.
+[^7]: Fassung vom 22. November 2000.
+[^8]: Abs. 4 aufgehoben am 22. November 2000.
+[^9]: Abs. 2 aufgehoben am 22. November 2000.
+[^10]: Abs. 5 neu eingefügt am 22. November 2000.
 [^11]: Fassung vom 22. November 2000.
-[^12]: Neu eingefügt am 22. November 2000.
-[^13]: Aufgehoben am 20. November 2000.
-[^14]: In Kraft getreten am 1. Januar 1995 (Abl 1994 994); Änderung vom 22. November 2000 am 1. Februar 2001 (Abl 2001 92).
+[^12]: Fassung vom 22. November 2000.
+[^13]: Neu eingefügt am 22. November 2000.
+[^14]: Aufgehoben am 20. November 2000.
+[^15]: In Kraft getreten am 1. Januar 1995 (Abl 1994 994); Änderungen vom 22. November 2000 am 1. Februar 2001 (Abl 2001 92) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
