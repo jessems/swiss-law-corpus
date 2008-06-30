@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Ordonnance du 26 avril 1993 sur la protection des topographies de produits semi-conducteurs (Ordonnance sur les topographies, OTo)"
 short: "OTo"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ semi-conducteurs
 231.21
 
 (Ordonnance sur les topographies, OTo)
-du 26 avril 1993 (Etat le 1er mai 2007)
+du 26 avril 1993 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 12 et 18 de la loi du 9 octobre 1992 sur les topographies (LTo)1,
@@ -135,7 +135,8 @@ produit semi-conducteur;
 
 b.
 
-dessins ou photographies de masques ou de parties de masques servant à fabriquer le produit semi-conducteur;
+dessins ou photographies de masques ou de parties de masques servant à
+fabriquer le produit semi-conducteur;
 
 c.
 
@@ -270,13 +271,13 @@ Publication
 3 Sur demande et contre indemnisation des frais, il établit des copies sur papier de
 
 données publiées exclusivement sous forme électronique.13
-4 ...14
+4 …14
 
 Art. 12
 
 Modification et radiation d’inscriptions enregistrées
 
-1 et 2 ...15
+1 et 2 …15
 3 Les modifications découlant d’un jugement entré en force ou les restrictions au
 
 pouvoir de disposition ordonnées par des tribunaux et des autorités chargées de
@@ -285,7 +286,7 @@ d’une attestation d’entrée en force.16
 4 Les modifications sont versées au dossier, inscrites au registre et attestées par
 
 l’Institut.
-5 ...17
+5 …17
 
 12
 13
@@ -343,63 +344,128 @@ Intervention de l’Administration des douanes
 
 Art. 1619
 
-Etendue
+Domaine d’application
 
-L’intervention de l’Administration des douanes s’étend à l’importation et à
-l’exportation de produits semi-conducteurs lorsqu’il y a lieu de soupçonner que la
-mise en circulation de ces produits contrevient à la législation en vigueur en Suisse
-concernant la protection des topographies de produits semi-conducteurs. Elle s’étend
-également à l’entreposage de tels produits dans un entrepôt douanier ouvert, dans un
-entrepôt de marchandises de grande consommation ou dans un dépôt franc sous
-douane.
+L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
+territoire douanier et de sortie dudit territoire de produits semi-conducteurs lorsqu’il
+y a lieu de soupçonner que la mise en circulation de ces produits contrevient à la
+législation suisse sur la protection des topographies de produits semi-conducteurs.
 Art. 17
 
 Demande d’intervention
 
-1 Les ayants droit doivent déposer leur demande d’intervention auprès de la Direc-
+1 Le producteur ou le preneur de licence ayant qualité pour agir (requérant) doit
 
-tion générale des douanes. Dans les cas urgents, la demande peut être déposée directement auprès du bureau de douane par lequel les produits semi-conducteurs suspects doivent être importés ou exportés.20
+présenter la demande d’intervention à la Direction générale des douanes.20
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
 
 plus courte. Elle peut être renouvelée.
+
 18
 19
 20
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4477).
-Nouvelle teneur selon le ch. 2 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1779).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
 
 5
 
 231.21
-Art. 18
+Art. 1821
 
 Droit d’auteur
 
-Rétention
+Rétention de produits semi-conducteurs
 
-1 Lorsque le bureau de douane retient des produits semi-conducteurs, il en assume la
+1 Lorsque le bureau de douane retient des produits semi-conducteurs, il les garde en
 
-garde moyennant le paiement d’une taxe ou confie cette tâche à un tiers au frais du
+dépôt contre perception d’un émolument ou confie cette tâche à un tiers au frais du
 requérant.
-2 Le requérant est autorisé à examiner les produits semi-conducteurs retenus. La per-
+2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
-sonne en droit de disposer des produits semi-conducteurs peut assister à l’examen.
-3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis, de la
+propriétaire, une description précise et la quantité des produits semi-conducteurs
+retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits produits.
+3 S’il s’avère, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis de la loi du
 
-loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins21, que le
-requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits semiconducteurs sont immédiatement libérés.22
-Art. 19
+9 octobre 1992 sur le droit d’auteur22, que le requérant ne pourra pas obtenir des
+mesures provisionnelles, le bureau de douane restitue les marchandises sans délai.
+Art. 18a23
 
-Taxes
+Echantillons
 
-Les taxes perçues pour une demande d’intervention ainsi que pour l’entreposage des
-produits semi-conducteurs sont fixées dans l’ordonnance du 22 août 1984 sur les
-taxes de l’Administration des douanes23.
+1 Le
+
+requérant peut présenter une demande pour solliciter la remise ou l’envoi
+d’échantillons à des fins d’examen ou l’inspection des produits semi-conducteurs
+retenus. Au lieu d’échantillons, l’Administration des douanes peut aussi lui remettre
+des photographies desdits produits semi-conducteurs si elles lui permettent d’effectuer cet examen.
+
+2 Le requérant peut présenter cette demande à la Direction générale des douanes en
+
+même temps que la demande d’intervention ou, pendant la rétention des produits
+semi-conducteurs, directement au bureau de douane qui retient les produits semiconducteurs.
+Art. 18b24
+
+Protection des secrets de fabrication et d’affaires
+
+1 L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire
+
+des produits semi-conducteurs de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable
+pour présenter cette demande.
+2 Si l’Administration des douanes autorise le requérant à inspecter les produits semi-
+
+conducteurs retenus, elle tient compte, pour fixer le moment de l’inspection, de
+manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du
+possesseur ou du propriétaire, d’autre part.
+
+21
+22
+23
+24
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
+RS 231.1
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
+
+Topographies – O
+
+Art. 18c25
+
+231.21
+
+Conservation des moyens de preuve en cas de destruction des
+produits semi-conducteurs
+
+1 L’Administration des douanes conserve les échantillons prélevés durant un an à
+
+compter de la communication adressée au déclarant, au possesseur ou au propriétaire
+conformément à l’art. 77, al. 1 de la loi du 9 octobre 1992 sur le droit d’auteur26.
+Après expiration de ce délai, elle invite le déclarant, le possesseur ou le propriétaire
+à reprendre possession des échantillons ou à supporter les frais pour la poursuite de
+leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite
+à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours,
+l’Administration des douanes détruit les échantillons.
+2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
+
+photographies des produits semi-conducteurs détruits pour autant que cette mesure
+permette de garantir la conservation des moyens de preuve.
+Art. 1927
+
+Emoluments
+
+Les émoluments perçus pour l’intervention de l’Administration des douanes sont
+fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
+fédérale des douanes28.
 
 Section 5
 
@@ -408,14 +474,22 @@ Entrée en vigueur
 Art. 20
 La présente ordonnance entre en vigueur le 1er juillet 1993.
 
-21
-22
-23
+25
+26
+27
+28
 
-6
-
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
 RS 231.1
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1779).
-[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
-sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2543).
+RS 631.035
+
+7
+
+231.21
+
+8
+
+Droit d’auteur
