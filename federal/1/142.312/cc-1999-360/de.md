@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 1. Januar 2007)
+vom 11. August 1999 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -327,7 +327,7 @@ Bürgerrecht. Niederlassung und Aufenthalt
 Verwaltung der Vermögenswertabnahme einem Dritten.
 3 Soweit das BFM die Erfüllung dieser Aufgaben Dritten überträgt, handeln diese als
 
-Bundesamt. Sie gelten als Behörden im Sinne von Artikel 1 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196819 (VwVG).
+Bundesamt. Sie gelten als Behörden im Sinne von Artikel 1 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196819.
 Art. 12
 
 Informationssystem über die Sonderabgabe
@@ -394,8 +394,10 @@ Asylverordnung 2
 142.312
 
 Absatz 2 der bisherigen Erwerbstätigkeit beträgt, namentlich Leistungen nach dem
-Arbeitslosenversicherungsgesetz vom 25. Juni 198222 (AVIG) sowie dem Bundesgesetz vom 19. Juni 195923 über die Invalidenversicherung (IVG). Gleiches gilt für
-Entschädigungen für Arbeitseinsätze, für welche keine individuellen Arbeitsbewilligungen notwendig sind. Das BFM kann weitere Ausnahmen bestimmen.
+Arbeitslosenversicherungsgesetz vom 25. Juni 198222 sowie dem Bundesgesetz vom
+19. Juni 195923 über die Invalidenversicherung. Gleiches gilt für Entschädigungen
+für Arbeitseinsätze, für welche keine individuellen Arbeitsbewilligungen notwendig
+sind. Das BFM kann weitere Ausnahmen bestimmen.
 4 Die Arbeitgeber sind verpflichtet:
 
 a.
@@ -680,8 +682,8 @@ Höhe und Anpassung der Globalpauschale
 
 1 Der Bund vergütet den Kantonen für jede sozialhilfeabhängige Person eine Glo-
 
-balpauschale. Sie beträgt im gesamtschweizerischen Durchschnitt 48,36 Franken
-(Indexstand: 31. Okt. 2004).
+balpauschale. Sie beträgt im gesamtschweizerischen Durchschnitt 51,04 Franken
+(Indexstand: 31. Okt. 2004).27
 2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
 
 einem Anteil für die Sozialhilfe- und Betreuungskosten und einem Anteil für die
@@ -704,6 +706,9 @@ Graubünden
 Jura
 Luzern
 Neuenburg
+
+26
+27
 
 in Prozent
 
@@ -753,11 +758,9 @@ in Prozent
 120,0
 113,9
 
-Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das BFM die
-kantonale Abstufung gestützt auf die vom Bundesamt für Statistik (BfS) veröffentlichten Mietpreis-Strukturerhebungen anpassen.
-26
-
-Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
+Siehe auch die UeB Änd. 24.10.2007 und 12.12.2008 am Ende dieses Textes.
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Juli 2008
+(AS 2009 235).
 
 11
 
@@ -765,17 +768,19 @@ Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das BFM die
+kantonale Abstufung gestützt auf die vom Bundesamt für Statistik (BfS) veröffentlichten Mietpreis-Strukturerhebungen anpassen.
 4 Der Anteil für die Krankenversicherungsprämien, Selbstbehalte und Franchisen
 
-wird aufgrund der vom Bundesamt für Gesundheit (BAG) publizierten Durchschnittsprämien27, der vollen Beträge der Mindestfranchise und der Selbstbehalte
-nach Artikel 64 des Bundesgesetzes vom 18. März 199428 über die Krankenversicherung (KVG) sowie der Anzahl Minderjähriger, junger Erwachsener und Erwachsener kantonal abgestuft. Die Anpassung erfolgt jeweils Ende Jahr für das nachfolgende Kalenderjahr.
-5 Der Anteil für die Mietkosten beträgt 8,22 Franken, und der Anteil für die Sozial-
+wird aufgrund der vom Bundesamt für Gesundheit publizierten Durchschnittsprämien28, der vollen Beträge der Mindestfranchise und der Selbstbehalte nach Artikel 64 KVG29 sowie der Anzahl Minderjähriger, junger Erwachsener und Erwachsener kantonal abgestuft. Die Anpassung erfolgt jeweils Ende Jahr für das
+nachfolgende Kalenderjahr.
+5 Der Anteil für die Mietkosten beträgt 8,22 Franken und der Anteil für die Sozial-
 
-hilfekosten beträgt 31,29 Franken. Sie basieren auf dem Stand des Landesindexes
-der Konsumentenpreise von 110,6 Punkten (Indexstand: 31. Okt. 2004). Das BFM
-passt diese Anteile der Globalpauschale jeweils Ende des Jahres für das folgende
-Kalenderjahr diesem Index an.
-Art. 2329
+hilfe- und Betreuungskosten beträgt 33,97 Franken. Sie basieren auf dem Stand des
+Landesindexes der Konsumentenpreise von 110,6 Punkten (Indexstand: 31. Okt.
+2004). Das BFM passt diese Anteile der Globalpauschale jeweils Ende des Jahres
+für das folgende Kalenderjahr diesem Index an.30
+Art. 2331
 
 Berechnung des Gesamtbetrages
 
@@ -799,6 +804,14 @@ SP = P – [E ×
 2
 
 In der Formel bedeuten:
+
+28
+29
+30
+31
+
+12
+
 P
 
 =
@@ -827,29 +840,34 @@ F
 
 Faktor der Familienstruktur pro Kanton.
 
-3 Die Festsetzung des Faktors der Familienstruktur erfolgt aufgrund der Zahl der
-
-jeweils am 31. Oktober im Kanton anwesenden Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung gemäss dem Datensystem des BFM im Verhältnis zur Anzahl der entsprechenden Dossiers (Anzahl
-27
-28
-29
-
-12
-
-V des EDI vom 24. Okt. 2006 über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
+V des EDI vom 31. Okt. 2008 über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
 SR 832.10
-Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Juli 2008
+(AS 2009 235).
+Siehe auch die UeB Änd. 12.12.2008 am Ende dieses Textes.
 
 Asylverordnung 2
 
 142.312
 
+3 Die Festsetzung des Faktors der Familienstruktur erfolgt aufgrund der Zahl der
+
+jeweils am 31. Oktober im Kanton anwesenden Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung gemäss dem Datensystem des BFM im Verhältnis zur Anzahl der entsprechenden Dossiers (Anzahl
 Personen: Anzahl Dossiers). Der Faktor wird vom BFM jeweils Ende Jahr für das
 folgende Kalenderjahr angepasst.
 4 Bei wesentlichen Veränderungen kann das Eidgenössische Justiz- und Polizeide-
 
 partement (EJPD) den Faktor W gestützt auf die nach Artikel 5a erhobenen Daten
 anpassen.
+Art. 23a32
+
+Sockelbeitrag an Betreuungskosten
+
+Für die Aufrechterhaltung einer minimalen Betreuungsstruktur vergütet der Bund
+jedem Kanton pro Quartal eine Pauschale von 80 194 Franken als Sockelbeitrag. Sie
+basiert auf dem Stand des Landesindexes der Konsumentenpreise von 110,6 Punkten
+(Indexstand: 31. Okt. 2004). Das BFM passt diese Pauschale jeweils Ende des Jahres
+für das folgende Kalenderjahr diesem Index an.
 
 2. Abschnitt:
 Flüchtlinge, vorläufig aufgenommene Flüchtlinge, Staatenlose und
@@ -864,9 +882,12 @@ Tag des Entscheids über die Anerkennung als Flüchtling, über die Aufnahme als
 vorläufig aufgenommener Flüchtling oder über die Anerkennung als Staatenloser bis
 und mit dem Tag, an dem:
 
+32
+33
+
 a.
 
-ein Flüchtling erstmals eine Niederlassungsbewilligung erhält oder nach Artikel 60 Absatz 2 des AsylG oder nach Artikel 43 Absatz 3 AuG30 ein Anspruch darauf besteht;
+ein Flüchtling erstmals eine Niederlassungsbewilligung erhält oder nach Artikel 60 Absatz 2 des AsylG oder nach Artikel 43 Absatz 3 AuG33 ein Anspruch darauf besteht;
 
 b.
 
@@ -878,6 +899,16 @@ c.
 
 ein Staatenloser erstmals eine Niederlassungsbewilligung erhält oder nach
 Artikel 31 Absatz 3 AuG ein Anspruch darauf besteht;
+
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Juli 2008
+(AS 2009 235). Siehe auch die UeB Änd. 12.12.2008 am Ende dieses Textes.
+SR 142.20
+
+13
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 d.
 
@@ -899,16 +930,6 @@ des Verweigerungsgrundes.
 
 gung die Hälfte der Globalpauschale nach Artikel 26 vom Tag an, an dem diese nach
 Artikel 74 Absatz 2 des AsylG einen Anspruch auf die Erteilung einer Aufenthaltsbewilligung haben, bis und mit dem Tag, an dem sie erstmals eine Niederlassungsbewilligung erhalten oder ein Anspruch darauf besteht, längstens aber bis zum
-30
-
-SR 142.20
-
-13
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
 Zeitpunkt, in dem eine solche nach Artikel 74 Absatz 3 des AsylG erteilt werden
 könnte.
 4 Der Bund vergütet den Kantonen eine Globalpauschale auch nach Erteilung der
@@ -938,7 +959,7 @@ Umfang der Kostenerstattungspflicht
 
 Mit der Globalpauschale nach Artikel 26 sind sämtliche vergütbaren Aufwendungen
 der Kantone für die Sozialhilfe bei kostengünstigen Lösungen abgegolten.
-Art. 2631
+Art. 2634
 
 Höhe und Anpassung der Globalpauschale
 
@@ -946,15 +967,7 @@ Höhe und Anpassung der Globalpauschale
 
 balpauschale. Sie beträgt im gesamtschweizerischen Durchschnitt 52,94 Franken
 (Indexstand: 31. Okt. 2004).
-2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
-
-einem Anteil für die Sozialhilfe- Betreuungs- und Verwaltungskosten und einem
-Anteil für die Selbstbehalte und Franchisen.
-3 Der Anteil für die Mietkosten wird unter Berücksichtigung einer Bandbreite zwi-
-
-schen 80 und 120 Prozent wie folgt kantonal abgestuft:
-
-31
+34
 
 14
 
@@ -964,6 +977,13 @@ Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
 
 Asylverordnung 2
 
+2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
+
+einem Anteil für die Sozialhilfe- Betreuungs- und Verwaltungskosten und einem
+Anteil für die Selbstbehalte und Franchisen.
+3 Der Anteil für die Mietkosten wird unter Berücksichtigung einer Bandbreite zwi-
+
+schen 80 und 120 Prozent wie folgt kantonal abgestuft:
 Kanton
 
 in Prozent
@@ -1031,7 +1051,7 @@ in Prozent
 Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das BFM die
 kantonale Abstufung gestützt auf die vom BfS veröffentlichten Mietpreis-Strukturerhebungen anpassen.
 4 Die Festsetzung der vollen Beträge der Mindestfranchise und der Selbstbehalte
-erfolgt nach Artikel 64 KVG32 sowie der Anzahl Minderjährigen und Erwachsenen.
+erfolgt nach Artikel 64 KVG35 sowie der Anzahl Minderjährigen und Erwachsenen.
 Die Anpassung erfolgt jeweils Ende Jahr für das nachfolgende Kalenderjahr.
 5 Der Anteil für die Mietkosten beträgt 11,33 Franken und der Anteil für die Sozial-
 
@@ -1039,7 +1059,7 @@ hilfekosten beträgt 39,59 Franken. Sie basieren auf dem Stand des Landesindexes
 der Konsumentenpreise von 110,6 Punkten (Indexstand: 31. Okt. 2004). Das BFM
 passt diese Anteile der Globalpauschale jeweils Ende des Jahres für das folgende
 Kalenderjahr an diesen Index an.
-Art. 2733
+Art. 2736
 
 Berechnung des Gesamtbetrages
 
@@ -1049,22 +1069,13 @@ Globalpauschale wird quartalsweise vergütet. Der Gesamtbetrag (B) pro
 Kanton und Quartal berechnet sich nach folgender Formel:
 B
 
+35
+36
+
 =
 
 Anzahl sozialhilfeabhängige Personen (SP) × Anzahl Tage pro Quartal ×
 kantonal abgestufte Globalpauschale (Franken)
-
-2 Die Anzahl sozialhilfeabhängigen Personen (SP) berechnet sich nach der Formel:
-
-SP = P – [E ×
-
-(W + F)
-]
-2
-
-In der Formel bedeuten:
-32
-33
 
 SR 832.10
 Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
@@ -1075,6 +1086,15 @@ Siehe auch die UeB Änd. 24.10.2007 am Ende dieses Textes.
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+2 Die Anzahl sozialhilfeabhängigen Personen (SP) berechnet sich nach der Formel:
+
+SP = P – [E ×
+
+(W + F)
+]
+2
+
+In der Formel bedeuten:
 P
 
 =
@@ -1117,6 +1137,9 @@ Nothilfepauschale
 (Art. 88 Abs. 4 und 5 AsylG)
 
 Der Bund richtet den Kantonen eine einmalige Pauschale aus für jede Person:
+
+16
+
 a.
 
 auf deren Asylgesuch nach den Artikeln 32–35a des AsylG nicht eingetreten
@@ -1134,7 +1157,11 @@ c.
 deren vorläufige Aufnahme rechtskräftig aufgehoben wurde und der eine
 Ausreisefrist angesetzt worden ist.
 
+Asylverordnung 2
+
 Art. 29
+
+142.312
 
 Umfang, Höhe und Anpassung der Nothilfepauschale
 
@@ -1146,13 +1173,6 @@ Pauschale jeweils Ende des Jahres für das folgende Kalenderjahr an diesen Index
 
 ken und einem Ausgleichsanteil von 2000 Franken. Der Ausgleichsanteil dient
 namentlich dem Ausgleich der unterschiedlichen Belastungen der Kantone.
-
-16
-
-Asylverordnung 2
-
-142.312
-
 3 Der
 
 Basisanteil wird dem für den Vollzug zuständigen Kanton quartalsweise
@@ -1165,7 +1185,7 @@ sich über die Verteilung des Ausgleichsanteils. Sie melden dem BFM jeweils bis
 Ende des Kalenderjahres den Verteilschlüssel.
 5 Erfolgt die Meldung nach Absatz 4 nicht rechtzeitig oder können sich die Konfe-
 
-renzen nicht einigen, so kommt für die Auszahlung der Verteilschlüssel nach Artikel 21 Asylverordnung 1 vom 11. August 199934 (AsylV 1) zur Anwendung.
+renzen nicht einigen, so kommt für die Auszahlung der Verteilschlüssel nach Artikel 21 Asylverordnung 1 vom 11. August 199937 (AsylV 1) zur Anwendung.
 Art. 30
 
 Monitoring Sozialhilfestopp
@@ -1200,27 +1220,9 @@ gen Daten nach Absatz 3 mit.
 terinnen und Mitarbeiter des BFM und der Kantone, die mit dem Monitoring befasst
 sind.
 
-2. Kapitel: Verwaltungskosten35
-(Art. 91 Abs. 2bis AsylG)
-
-Art. 3136
-
-Verwaltungskosten für Asylsuchende und Schutzbedürftige ohne
-Aufenthaltsbewilligung
-
-1 Verwaltungskosten sind Kosten, die den Kantonen aus dem Vollzug des AsylG
-
-entstehen und nicht nach besonderen Bestimmungen abgegolten werden.
-
-34
-35
-36
+37
 
 SR 142.311
-Ursprünglich vor Art. 29. Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
 
 17
 
@@ -1228,6 +1230,17 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+2. Kapitel: Verwaltungskosten38
+(Art. 91 Abs. 2bis AsylG)
+
+Art. 3139
+
+Verwaltungskosten für Asylsuchende und Schutzbedürftige ohne
+Aufenthaltsbewilligung
+
+1 Verwaltungskosten sind Kosten, die den Kantonen aus dem Vollzug des AsylG
+
+entstehen und nicht nach besonderen Bestimmungen abgegolten werden.
 2 Der Bund beteiligt sich an diesen Kosten mit einem jährlichen Pauschalbeitrag.
 
 Dieser wird nach der Formel P x G x Y: 100 berechnet, wobei gilt:
@@ -1273,6 +1286,21 @@ Unterkünfte
 
 pflicht nach den asyl- und ausländerrechtlichen Bestimmungen zu Lasten des Bundes mindestens zehn Personen nach den Grundsätzen eines gemeinschaftlichen
 Haushaltes unterbringen, können vom Bund ganz oder teilweise finanziert werden.
+
+38
+39
+
+18
+
+Ursprünglich vor Art. 29. Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+Asylverordnung 2
+
+142.312
+
 2 Werden
 
 Unterkünfte nach den Bestimmungen dieses Teils finanziert, sind die
@@ -1296,12 +1324,6 @@ Art. 35
 Bau- und Erwerbskosten
 
 1 Als Bau- und Erwerbskosten gelten die notwendigen Kosten für:
-
-18
-
-Asylverordnung 2
-
-142.312
 
 a.
 
@@ -1342,7 +1364,7 @@ Verwaltungsaufwendungen der kantonalen Behörden;
 
 b.
 
-Projektierung von Unterkünften, für welche das BFM37 keine Finanzierungszusicherung erteilt hat oder deren Realisierung trotz Zusicherung nicht
+Projektierung von Unterkünften, für welche das BFM40 keine Finanzierungszusicherung erteilt hat oder deren Realisierung trotz Zusicherung nicht
 binnen der vom BFM festgesetzten Verwirkungsfrist erfolgt ist.
 
 Art. 36
@@ -1350,6 +1372,17 @@ Art. 36
 Gestehungs- und Nebenkosten für den Landerwerb
 
 Ist kein Miet-, Pacht- oder Baurechtsverhältnis möglich, kann das BFM die Gestehungs- und Nebenkosten für den Landerwerb vergüten. Vorbehalten bleibt Artikel 40.
+
+40
+
+Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+19
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 2. Abschnitt: Das Bewilligungsverfahren
 Art. 37
@@ -1370,17 +1403,7 @@ liegen besonderer Umstände ganz oder teilweise vergütet.
 Projektänderungen sind dem BFM umgehend anzuzeigen und zu
 
 begründen.
-37
-
-Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007
-5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-19
-
-142.312
 Art. 38
-
-Bürgerrecht. Niederlassung und Aufenthalt
 
 Zusicherung der Abgeltung
 
@@ -1411,7 +1434,14 @@ kredite auf Gesuch hin Teilzahlungen bis zu höchstens 80 Prozent der zugesicher
 Finanzierung. Nach Überprüfung der Schlussabrechnung auf Grund der Belege setzt
 es den definitiven Betrag der Finanzierung fest und veranlasst die Überweisung des
 Guthabens an den Kanton.
+
+20
+
+Asylverordnung 2
+
 Art. 40
+
+142.312
 
 Rückerstattung
 
@@ -1420,26 +1450,15 @@ Rückerstattung
 und während der festgesetzten Dauer der Zweckbindung in gleichen Raten zurückzuerstatten. Der Zinssatz für das folgende Jahr richtet sich nach dem am 1. Dezember des laufenden Jahres publizierten Renditesatzes des Swiss-Bond-Index für Bundesanleihen.
 2 Die ratenweisen Rückerstattungen werden pro Kanton gesamthaft mit den Zahlun-
 
-gen nach dem 3. Titel verrechnet.38
+gen nach dem 3. Titel verrechnet.41
 3 Das BFM kann mit den Kantonen abweichende Rückzahlungsmodalitäten verein-
 
 baren. Es setzt die Mindestanforderungen für die Rückzahlung fest.
 
-38
-
-20
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-
-Asylverordnung 2
-
-142.312
-
 4. Kapitel: Weitere Beiträge
-Art. 41–4339
+Art. 41–4342
 
-1. Abschnitt: Einrichtungen für traumatisierte Personen40
+1. Abschnitt: Einrichtungen für traumatisierte Personen43
 (Art. 91 Abs. 3)
 
 Art. 44
@@ -1448,17 +1467,40 @@ Art. 44
 Behandlung traumatisierter Personen ausrichten.
 2 Der Beitrag des Bundes bezweckt namentlich die Förderung der Lehr- und For-
 
-schungstätigkeit auf dem Gebiet der speziellen Betreuung traumatisierter Personen.41
-Art. 4542
+schungstätigkeit auf dem Gebiet der speziellen Betreuung traumatisierter Personen.44
+Art. 4545
 
-2. Abschnitt: Entscheidvorbereitung durch die Kantone43
+41
+42
+43
+44
+45
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5585).
+
+21
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
+2. Abschnitt: Entscheidvorbereitung durch die Kantone46
 (Art. 31 und 91 Abs. 6)
 
 Art. 46
 
 Vertrag
 
-Das EJPD44 schliesst mit Kantonen, in denen Angestellte unter der Leitung des
+Das EJPD47 schliesst mit Kantonen, in denen Angestellte unter der Leitung des
 BFM Entscheide nach den Artikeln 32–40 des Gesetzes vorbereiten, im Rahmen der
 nachstehenden Bestimmungen einen schriftlichen Vertrag ab.
 Art. 47
@@ -1471,33 +1513,6 @@ Entscheidvorbereitung aufzuwenden.
 2 Die Angestellten haben die gleichen Leistungsanforderungen zu erfüllen wie das
 
 Bundespersonal.
-
-39
-40
-41
-42
-43
-44
-
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007
-5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-21
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
 3 Für die Vorbereitung von Asylentscheiden und die Aus- und Weiterbildung ist das
 
 BFM gegenüber den kantonalen Angestellten weisungsberechtigt.
@@ -1525,6 +1540,11 @@ personellen, räumlichen und betrieblichen Infrastruktur.
 
 2 Der Bund übernimmt im Weiteren:
 
+46
+47
+
+22
+
 a.
 
 die Kosten für die Beschaffung, die Inbetriebnahme, den Betrieb und die
@@ -1535,7 +1555,16 @@ b.
 
 die Kosten für die Aus- und Weiterbildung nach Artikel 47 Absatz 3.
 
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007
+5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+Asylverordnung 2
+
 Art. 49
+
+142.312
 
 Verfahren
 
@@ -1571,25 +1600,18 @@ Art. 50
 Abrechnung
 
 1 Der Kanton stellt dem Bund nach den Weisungen des BFM halbjährlich Rechnung.
-
-22
-
-Asylverordnung 2
-
-142.312
-
 2 Das BFM gewährt quartalsweise Teilzahlungen in der Höhe von 80 Prozent der
 
 vorgesehenen Kosten.
 
-3. Abschnitt: Internationale Zusammenarbeit45
+3. Abschnitt: Internationale Zusammenarbeit48
 (Art. 91 Abs. 7)
 
 Art. 51
 
 Bundesbeiträge
 
-1 …46
+1 …49
 2 Das BFM kann Beiträge ausrichten an:
 
 a.
@@ -1602,20 +1624,10 @@ internationale Organisationen, die im Bereiche der internationalen Koordination 
 
 3 Das BFM kann Projekte wissenschaftlicher Institutionen, namentlich im Bereich
 
-der Früherkennung und Steuerung von grenzüberschreitenden unkontrollierten
-Flucht- und Migrationsbewegungen, der Festlegung von Standards bei der Behandlung von Asylsuchenden und Flüchtlingen sowie der Politikevaluation, ganz oder
-teilweise finanzieren. Ziel der Forschungsprojekte ist insbesondere die Bereitstellung von Entscheidgrundlagen für die Ausgestaltung von Recht und Praxis im Asylund Migrationsbereich.
-Art. 52
-
-Prüfung des Gesuches durch das BFM
-
-Das BFM behandelt das Gesuch nach den Grundsätzen der Notwendigkeit und
-Zweckmässigkeit sowie nach dem zu erwartenden Nutzen. Bei Gesuchen um Beiträge an international ausgerichtete Projekte prüft es zudem, ob eine ausreichende
-Projektfinanzierung von Seiten Dritter sichergestellt ist und die Grundsätze eines
-professionellen Projektmanagements eingehalten sind.
-
-45
-46
+der Früherkennung und Steuerung von grenzüberschreitenden unkontrollierten Fluchtund Migrationsbewegungen, der Festlegung von Standards bei der Behandlung von
+Asylsuchenden und Flüchtlingen sowie der Politikevaluation, ganz oder teilweise
+48
+49
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
@@ -1628,13 +1640,25 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+finanzieren. Ziel der Forschungsprojekte ist insbesondere die Bereitstellung von
+Entscheidgrundlagen für die Ausgestaltung von Recht und Praxis im Asyl- und
+Migrationsbereich.
+Art. 52
+
+Prüfung des Gesuches durch das BFM
+
+Das BFM behandelt das Gesuch nach den Grundsätzen der Notwendigkeit und
+Zweckmässigkeit sowie nach dem zu erwartenden Nutzen. Bei Gesuchen um Beiträge an international ausgerichtete Projekte prüft es zudem, ob eine ausreichende
+Projektfinanzierung von Seiten Dritter sichergestellt ist und die Grundsätze eines
+professionellen Projektmanagements eingehalten sind.
+
 5. Kapitel: Kosten für die Ein- und Ausreise
 (Art. 92)
 
 1. Abschnitt: Einreisekosten
 Art. 53
 
-Grundsatz47
+Grundsatz50
 
 Der Bund kann die notwendigen Kosten für die direkte Einreise in die Schweiz
 übernehmen, namentlich für:
@@ -1650,15 +1674,12 @@ c.
 
 Schutzbedürftige im Ausland nach Artikel 68 des Gesetzes;
 
-d.48
-
-Personen, denen die Einreise in die Schweiz zwecks Durchführung eines
+d.51 Personen, denen die Einreise in die Schweiz zwecks Durchführung eines
 Asylverfahrens nach Artikel 20 Absatz 2 des AsylG oder im Rahmen der
 Familienzusammenführung mit anerkannten Flüchtlingen nach Artikel 51
-Absatz 4 des AsylG oder nach Artikel 85 Absatz 7 des AuG49 bewilligt
+Absatz 4 des AsylG oder nach Artikel 85 Absatz 7 des AuG52 bewilligt
 wird.
-
-Art. 53a50
+Art. 53a53
 
 Kosten der Unterbringung am Flughafen
 
@@ -1666,7 +1687,26 @@ Im Rahmen der Zuweisung eines Aufenthaltsortes am Flughafen in einer angemessene
 während längstens 60 Tagen die Kosten:
 a.
 
+50
+51
+52
+53
+
+24
+
 für die Unterbringung und die Betreuung;
+
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+SR 142.20
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+Asylverordnung 2
+
+142.312
 
 b.
 
@@ -1685,26 +1725,6 @@ Zuständigkeit
 
 ten, welche durch die Ausreise aus der Schweiz der in Artikel 92 Absatz 2 des
 Gesetzes erwähnten Personengruppen entstehen.
-
-47
-48
-49
-50
-
-24
-
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-SR 142.20
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-
-Asylverordnung 2
-
-142.312
-
 2 Die Vergütungen im Rahmen dieser Verordnung können nur von den kantonalen
 
 Fremdenpolizei- oder Fürsorgebehörden verlangt werden.
@@ -1721,7 +1741,7 @@ keine konkreten Anhaltspunkte vorliegen.
 2 Die ausländische Person muss mit ihren verfügbaren Mitteln die Ausreisekosten
 
 selbst bezahlen. In jedem Fall wird ihr ein Betrag in der Höhe des Reisegeldes nach
-Artikel 59 Absatz 1 Buchstabe b belassen.51
+Artikel 59 Absatz 1 Buchstabe b belassen.54
 Art. 56
 
 Umfang
@@ -1736,14 +1756,24 @@ die vorgängige Zustimmung des BFM vorbehalten.
 3 In allen Fällen ist die kostengünstigste Variante zu wählen, sofern sie den Umstän-
 
 den (Gesundheitszustand, anwendbare Bestimmungen für den Transit durch Drittländer und für die Aufnahme im Bestimmungsland) angemessen ist.
-Art. 5752
+Art. 5755
 
 Beschaffung von Reisepapieren
 
 Der Bund vergütet:
+54
+55
 
-51
-52
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+
+25
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 a.
 
@@ -1759,18 +1789,8 @@ Wohnort zur nächstgelegenen zuständigen konsularischen Vertretung des
 entsprechenden Staates, sofern das persönliche Erscheinen vorausgesetzt
 wird.
 
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 933).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 933).
-
-25
-
-142.312
-Art. 5853
+Art. 5856
 1 Der
-
-Bürgerrecht. Niederlassung und Aufenthalt
 
 Kosten für die Begleitung
 
@@ -1802,22 +1822,13 @@ den Heimat-, Herkunfts- oder Drittstaat als Beitrag an die Kosten für Mahlzeite
 3 Stimmt das BFM auf Antrag des mit dem Vollzug der Weg- oder Ausweisung
 
 beauftragten Kantons einer medizinischen Begleitung zu, so vergütet es einen Pauschalbetrag von maximal 1200 Franken pro Tag und Begleitperson als Entschädigung, wenn die Begleitperson über eine ärztliche Berufsausübungsbewilligung in der Schweiz (oder in einem Nachbarland) verfügt. Das BFM vergütet maximal 800 Franken pro Tag und Begleitperson als Entschädigung, wenn die
-Begleitperson über die Qualifikation als diplomierte Rettungssänitäterin oder diplomierter Rettungssanitäter IVR des Schweizerischen Roten Kreuzes (SRK) verfügt.54
+Begleitperson über die Qualifikation als diplomierte Rettungssänitäterin oder diplomierter Rettungssanitäter IVR des Schweizerischen Roten Kreuzes (SRK) verfügt.57
 4 Befindet sich der Zielort im gleichen Kanton, in welchem sich die ausländische
 
 Person aufhält, so beträgt die Begleitpauschale nach den Absätzen 1 und 2 Buchstabe a 50 Franken.
-5 Will ein Kanton eine andere Gruppe als diejenige nach Absatz 1 Buchstabe b
 
-sozial begleiten lassen und dafür eine Begleitpauschale beanspruchen, so muss er
-vorgängig die Einwilligung des BFM einholen.
-6 Die Kosten im Zusammenhang mit Transporten zwischen Kantonen oder innerhalb
-
-eines Kantons, insbesondere wegen richterlicher Vorladung, Verschiebung in eine
-andere Unterkunft oder Vorladung durch eine kantonale Amtsstelle, werden nicht
-vergütet.
-
-53
-54
+56
+57
 
 26
 
@@ -1830,7 +1841,16 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Asylverordnung 2
 
-Art. 58a55
+5 Will ein Kanton eine andere Gruppe als diejenige nach Absatz 1 Buchstabe b
+
+sozial begleiten lassen und dafür eine Begleitpauschale beanspruchen, so muss er
+vorgängig die Einwilligung des BFM einholen.
+6 Die Kosten im Zusammenhang mit Transporten zwischen Kantonen oder innerhalb
+
+eines Kantons, insbesondere wegen richterlicher Vorladung, Verschiebung in eine
+andere Unterkunft oder Vorladung durch eine kantonale Amtsstelle, werden nicht
+vergütet.
+Art. 58a58
 
 Kosten für die Identitätsabklärung
 
@@ -1841,13 +1861,19 @@ des Asylverfahrens.
 2 Der Bund vergütet dem für den Vollzug der Wegweisung zuständigen Kanton eine
 
 Pauschale von 300 Franken, wenn die ausreisepflichtige Person am Ort der Identitätsabklärung übernachten muss. In dieser Pauschale ist die Haftpauschale nach
-Artikel 15 Absatz 1 der Verordnung vom 11. August 199956 über den Vollzug der
+Artikel 15 Absatz 1 der Verordnung vom 11. August 199959 über den Vollzug der
 Weg- und Ausweisung von ausländischen Personen bereits enthalten.
-Art. 5957
+Art. 5960
 
 Vergütbare Kosten
 
 1 Der Bund vergütet die Kosten für:
+
+58
+59
+60
+61
+62
 
 a.
 
@@ -1857,7 +1883,7 @@ im Heimat- oder Herkunftsstaat;
 
 b.
 
-…58
+…61
 
 c.
 
@@ -1868,27 +1894,8 @@ pro Kind, höchstens jedoch bis zu einem Betrag von 500 Franken pro Familie;
 d.
 
 jede notwendige Übernachtung in der Übernachtungsstation eines Flughafengefängnisses mit einer Pauschale von 300 Franken; in dieser Pauschale
-ist die Haftpauschale nach Artikel 15 Absatz 1 der Verordnung vom 11. August 199959 über den Vollzug der Weg- und Ausweisung von ausländischen
+ist die Haftpauschale nach Artikel 15 Absatz 1 der Verordnung vom 11. August 199962 über den Vollzug der Weg- und Ausweisung von ausländischen
 Personen enthalten;
-
-e.
-
-die unterstützende kantonale Flughafenbehörde mit einer Pauschale von
-250 Franken für jede Person, welche polizeilich an den Flughafen begleitet
-werden muss.
-
-2 Nicht vergütet werden in der Regel die Kosten für den Transfer im Bestimmungs-
-
-land.
-3 Erscheint eine ausreisepflichtige Person nicht zum Ausreisetermin, so stellt das
-
-BFM dem Kanton die Flugannullierungskosten in Rechnung, falls der Kanton die
-Annullierung hätte verhindern können.
-55
-56
-57
-58
-59
 
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 933).
@@ -1902,14 +1909,26 @@ SR 142.281
 27
 
 142.312
+e.
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-4 …60
+die unterstützende kantonale Flughafenbehörde mit einer Pauschale von
+250 Franken für jede Person, welche polizeilich an den Flughafen begleitet
+werden muss.
+
+2 Nicht vergütet werden in der Regel die Kosten für den Transfer im Bestimmungs-
+
+land.
+3 Erscheint eine ausreisepflichtige Person nicht zum Ausreisetermin, so stellt das
+
+BFM dem Kanton die Flugannullierungskosten in Rechnung, falls der Kanton die
+Annullierung hätte verhindern können.
+4 …63
 5 Das BFM regelt die Modalitäten der Bestellung von Reisebilletten und der Rou-
 
 tenwahl.
-Art. 59a61
+Art. 59a64
 
 Reisegeld
 
@@ -1923,7 +1942,7 @@ damit aus besonderen, insbesondere länderspezifischen oder gesundheitlichen Gr�
 3 Die Pauschalbeiträge nach den Absätzen 1 und 2 werden den betroffenen Personen
 
 vom BFM direkt vergütet.
-Art. 59b62
+Art. 59b65
 
 Interkantonale Transporte für inhaftierte Personen
 
@@ -1938,7 +1957,25 @@ Beitrag an die KKJPD.
 
 men der Transportbetreiber mit den interkantonalen Häftlingstransporten transportiert werden können, die aber trotzdem polizeilich begleitet werden, richtet das BFM
 keine Begleitpauschale nach Artikel 58 Absatz 2 Buchstabe a aus.
-Art. 6063
+
+63
+64
+65
+
+28
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5585).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+Asylverordnung 2
+
+142.312
+
+Art. 6066
 Art. 61
 
 Kontrolle
@@ -1949,25 +1986,6 @@ Angaben oder Belege anfordern.
 2 Bei ungenügender Organisation der Ausreise oder Nichtbeachtung der vorliegen-
 
 den Vorschriften verweigert das BFM eine vollumfängliche oder teilweise Vergütung.
-60
-61
-62
-63
-
-28
-
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5585).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
-(AS 2006 933).
-
-Asylverordnung 2
-
-142.312
 
 6. Kapitel: Rückkehrhilfe und Wiedereingliederung
 (Art. 93)
@@ -1982,36 +2000,53 @@ Zweck der Rückkehrhilfe
 pflichtgemässen Rückkehr in den Heimat-, Herkunfts- oder einen Drittstaat von Personen nach Artikel 63.
 2 Selbständige Rückkehr bedeutet, dass eine Person aus eigenem Antrieb oder auf-
 
-grund einer entsprechenden Verfügung die Schweiz verlässt.64
+grund einer entsprechenden Verfügung die Schweiz verlässt.67
 3 Rückkehrhilfemassnahmen können auch Leistungen umfassen, die den Wiederein-
 
-gliederungsprozess der rückkehrenden Person unterstützen.65
+gliederungsprozess der rückkehrenden Person unterstützen.68
 4 Rückkehrhilfe wird nur einmal gewährt. Reisen die Begünstigten nicht aus oder
 
-wieder ein, so haben sie die ausbezahlten Beträge rückzuerstatten.66
-Art. 6367
+wieder ein, so haben sie die ausbezahlten Beträge rückzuerstatten.69
+Art. 6370
 
 Begünstigte
 
 Begünstigte von Rückkehrhilfeleistungen sind Personen, deren Anwesenheitsverhältnis nach dem AsylG oder nach den Bestimmungen der vorläufigen Aufnahmen
-des AuG68 geregelt ist.
-Art. 64
+des AuG71 geregelt ist.
 
-Einschränkungen
-
-1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:69
-
-64
-65
 66
 67
 68
 69
 70
+71
+
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+SR 142.20
+
+29
+
+142.312
+Art. 64
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
+Einschränkungen
+
+1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:72
 
 a.
 
-…70
+…73
 
 b.
 
@@ -2022,42 +2057,18 @@ c.
 die sich offensichtlich missbräuchlich verhalten haben, insbesondere wenn
 sie:
 1. die Mitwirkungspflicht nach Artikel 8 des Gesetzes grob verletzt haben,
+2. sich weigern, der zuständigen Stelle über ihre wirtschaftlichen Verhältnisse Auskunft zu erteilen, oder sie nicht ermächtigen, Auskünfte einzuholen,
+3. eine zumutbare Arbeit nicht annehmen,
+4. die Fürsorgeleistungen missbräuchlich verwenden;
 
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-SR 142.20
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 933).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5585).
-
-29
-
-142.312
-2.
-3.
-4.
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
-sich weigern, der zuständigen Stelle über ihre wirtschaftlichen Verhältnisse Auskunft zu erteilen, oder sie nicht ermächtigen, Auskünfte einzuholen,
-eine zumutbare Arbeit nicht annehmen,
-die Fürsorgeleistungen missbräuchlich verwenden;
-
-d.71 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
-2 ...72
+d.74 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
+2 …75
 3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
 
 bewirken.
-4 ...73
+4 …76
 
-2. Abschnitt:74 Rückkehrberatung
+2. Abschnitt:77 Rückkehrberatung
 (Art. 93 Abs. 1 Bst. a AsylG)
 
 Art. 65
@@ -2068,8 +2079,34 @@ Rückkehrberatung
 
 Rückkehrberatungsstellen in den Kantonen, in den Empfangsstellen und an den
 Flughäfen Zürich-Kloten und Genf-Cointrin sorgen für die Verbreitung von Informationen über Rückkehr und Rückkehrhilfe bei kantonalen Behörden, interessierten
+72
+73
+74
+75
+76
+77
+
+30
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5585).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+142.312
+
+Asylverordnung 2
+
 privaten Institutionen und bei Personen aus dem Asylbereich sowie bei Personen
-nach Artikel 60 AuG75. Die Rückkehrberatungsstellen führen individuelle Rückkehrberatungen für Interessierte durch.
+nach Artikel 60 AuG78. Die Rückkehrberatungsstellen führen individuelle Rückkehrberatungen für Interessierte durch.
 Art. 67
 
 Zuständigkeiten
@@ -2080,29 +2117,6 @@ die ausschliesslichen Ansprechpartner für das BFM.
 2 Die Kantone können sich zum Zweck der Schaffung und Unterhaltung der für die
 
 Rückkehrberatung notwendigen Strukturen zusammenschliessen oder Dritte damit
-
-71
-72
-73
-74
-75
-
-30
-
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 933).
-Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
-(AS 2006 933).
-Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
-(AS 2006 933).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-SR 142.20
-
-142.312
-
-Asylverordnung 2
-
 beauftragen. Sie stellen sicher, dass die Rückkehrberatungsstellen Zugang zu den für
 ihre Arbeit notwendigen Daten, namentlich Personalien und Verfahrensstand, haben.
 3 Zuständig für die Rückkehrberatungsstellen in den Empfangsstellen und an den
@@ -2137,6 +2151,8 @@ Graubünden
 Jura
 Luzern
 Neuenburg
+
+78
 
 Franken
 
@@ -2186,19 +2202,7 @@ Franken
 50 143
 312 312
 
-4 Die Leistungspauschale beträgt 600 Franken pro im Vorjahr ausgereiste Person.
-5 Die Auszahlung der Pauschalen nach den Absätzen 3 und 4 erfolgt jeweils im
-
-ersten Quartal des laufenden Kalenderjahres im Umfang von 80 Prozent auf die
-Ausgleichskonten der Kantone beim Eidgenössischen Kassen- und Rechnungswesen. Der Restbetrag wird jeweils am Ende des Kalenderjahres ausbezahlt, soweit
-der Beitrag gemäss Bundesgesetz vom 5. Oktober 199076 über Finanzhilfen und
-Abgeltungen (Subventionsgesetz; SuG) nicht gekürzt oder zurückgefordert wird.
-6 Voraussetzung für die Entrichtung der Bundesbeiträge nach Absatz 5 ist das Vor-
-
-liegen eines Tätigkeitsberichtes der Kantone für das vorhergehende Kalenderjahr.
-76
-
-SR 616.1
+SR 142.20
 
 31
 
@@ -2206,6 +2210,16 @@ SR 616.1
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+4 Die Leistungspauschale beträgt 600 Franken pro im Vorjahr ausgereiste Person.
+5 Die Auszahlung der Pauschalen nach den Absätzen 3 und 4 erfolgt jeweils im
+
+ersten Quartal des laufenden Kalenderjahres im Umfang von 80 Prozent auf die
+Ausgleichskonten der Kantone beim Eidgenössischen Kassen- und Rechnungswesen. Der Restbetrag wird jeweils am Ende des Kalenderjahres ausbezahlt, soweit
+der Beitrag gemäss Bundesgesetz vom 5. Oktober 199079 über Finanzhilfen und
+Abgeltungen nicht gekürzt oder zurückgefordert wird.
+6 Voraussetzung für die Entrichtung der Bundesbeiträge nach Absatz 5 ist das Vor-
+
+liegen eines Tätigkeitsberichtes der Kantone für das vorhergehende Kalenderjahr.
 7 Bei einem wesentlichen Anstieg oder Rückgang der Asylgesuche kann das EJPD
 
 die Pauschalen nach den Absätzen 3 und 4 anpassen.
@@ -2231,7 +2245,7 @@ unterbreiten. Dieses äussert sich zur Zweckmässigkeit des Projektes und entsch
 Art. 69 und 70
 Aufgehoben
 
-3. Abschnitt:77 Programme im Ausland
+3. Abschnitt:80 Programme im Ausland
 (Art. 93 Abs. 1 Bst. c AsylG)
 
 Art. 71
@@ -2242,6 +2256,20 @@ Allgemeines
 
 bestimmter Personengruppen im Heimat-, Herkunfts- oder Drittstaat und sind zeitlich befristet. Einzelne Teile solcher Programme können auch vor der Ausreise der
 betreffenden Personen stattfinden.
+
+79
+80
+
+32
+
+SR 616.1
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+Asylverordnung 2
+
+142.312
+
 2 Programme im Ausland können insbesondere eine oder mehrere der folgenden
 
 Massnahmen zu Gunsten der Rückkehrenden umfassen:
@@ -2256,18 +2284,6 @@ die Unterstützung der schulischen, beruflichen und sozialen Wiedereingliederung
 3 Programme im Ausland können auch Hilfeleistungen zu Gunsten der heimatlichen
 
 Behörden oder der einheimischen Bevölkerung in Form von Strukturhilfe beinhalten.
-
-77
-
-32
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-
-Asylverordnung 2
-
-142.312
-
 4 Als Programm im Ausland gelten ebenfalls Massnahmen, die in Herkunfts- oder
 
 Transitländern zur Prävention von irregulärer Migration in die Schweiz beitragen,
@@ -2285,7 +2301,7 @@ Programme im Sinne von Artikel 71.
 tements für auswärtige Angelegenheiten plant die Programme im Ausland und setzt
 sie um. Dabei handelt sie im Einvernehmen mit dem BFM.
 
-4. Abschnitt:78 Individuelle Rückkehrhilfe
+4. Abschnitt:81 Individuelle Rückkehrhilfe
 (Art. 93 Abs. 1 Bst. d AsylG)
 
 Art. 73
@@ -2308,7 +2324,20 @@ Budgets in Form eines Pauschalbetrags gewährt.
 Alter und Aufenthaltsdauer.
 3 Bei Personen, die sich mindestens drei Monate in der Schweiz aufhalten, kann die
 
-Pauschale durch eine materielle Zusatzhilfe ergänzt werden. Darunter fallen individuelle Massnahmen namentlich in den Bereichen Beruf, Ausbildung, und Wohnraum.
+Pauschale durch eine materielle Zusatzhilfe ergänzt werden. Darunter fallen indivi-
+
+81
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5585).
+
+33
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
+duelle Massnahmen namentlich in den Bereichen Beruf, Ausbildung, und Wohnraum.
 4 Die materielle Zusatzhilfe wird im Wert bis maximal 3000 Franken pro Person
 oder Familie gewährt. In begründeten Einzelfällen, insbesondere bei Personen, die
 aufgrund ihrer familiären Situation, ihres Alters oder ihres Gesundheitszustandes als
@@ -2318,18 +2347,7 @@ des bewilligten Kredits angemessen erhöhen.
 
 materielle Zusatzhilfe Personen gewährt werden, die sich weniger als drei Monate in
 der Schweiz aufhalten.
-
-78
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5585).
-
-33
-
-142.312
 Art. 74a
-
-Bürgerrecht. Niederlassung und Aufenthalt
 
 Verhältnis zu den Ausreisekosten
 
@@ -2375,6 +2393,13 @@ Zuständigkeit
 
 richtung individueller Rückkehrhilfe erfüllt sind, kein Ausschlussgrund vorliegt und
 entscheiden über die Gewährung der Pauschale nach Artikel 74.
+
+34
+
+Asylverordnung 2
+
+142.312
+
 2 Das BFM entscheidet auf Gesuch der zuständigen kantonalen Stellen über die
 
 Gewährung von materieller Zusatzhilfe nach Artikel 74.
@@ -2385,12 +2410,6 @@ Auszahlung
 Das BFM kann individuelle Rückkehrhilfebeträge auf den internationalen Flughäfen
 Zürich-Kloten und Genf-Cointrin oder im Bestimmungsland auszahlen und diese
 Aufgabe Dritten übertragen.
-
-34
-
-Asylverordnung 2
-
-142.312
 
 7. Kapitel:
 Beiträge an Hilfswerke für die Mitwirkung bei der Anhörung
@@ -2403,7 +2422,7 @@ Aufgaben der Hilfswerke
 1 Die Schweizerische Flüchtlingshilfe (SFH) ist zuständig für die Koordination und
 
 Sicherstellung der Aufgaben, die den zugelassenen Flüchtlingshilfsorganisationen
-(Hilfswerke) nach Artikel 24 der Asylverordnung 1 vom 11. August 199979 übertragen sind.
+(Hilfswerke) nach Artikel 24 der AsylV 182 übertragen sind.
 2 Die Hilfswerke sind zuständig für die Rekrutierung, die Instruktion und die Kon-
 
 trolle ihrer Vertretungen.
@@ -2415,9 +2434,12 @@ Entschädigung
 
 lichen Pauschalbeitrag an die Personal- und Arbeitsplatzkosten. Das BFM setzt den
 Pauschalbeitrag fest.
-2 Für jede Anhörung werden die Hilfswerke mit einem Pauschalbeitrag von 232.55
+2 Für
 
-Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim Bundespersonal der Teuerung angepasst.
+jede Anhörung werden die Hilfswerke mit einem Pauschalbeitrag von
+232.55 Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim
+Bundespersonal der Teuerung angepasst.
+
 3 Die Pauschalbeiträge nach Absatz 2 werden von der SFH dem BFM quartalsweise
 
 in Rechnung gestellt. Dieses überprüft die Abrechnung und veranlasst die Auszahlung.
@@ -2429,8 +2451,20 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 199180 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 199183 wird aufgehoben.
+
+82
+83
+
+SR 142.311
+[AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+
+35
+
+142.312
 Art. 82
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 Übergangsbestimmungen
 
@@ -2442,21 +2476,7 @@ Absatz 2 nach dem Inkrafttreten dieser Verordnung zu veranlassen hat.
 
 2 Fürsorgekosten, die asylsuchende, vorläufig aufgenommene oder schutzbedürftige
 
-Personen im Zeitpunkt der Erteilung oder Verlängerung einer Bewilligung zur vorläufigen Aufnahme einer Erwerbstätigkeit nach Artikel 11 Absatz 1 bereits zurückerstattet haben, werden vom Betrag nach Artikel 9 Absätze 2 und 3 in Abzug ge-
-
-79
-80
-
-SR 142.311
-[AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
-
-35
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
-bracht. Übersteigen die geleisteten Rückerstattungen diesen Betrag, wird die Differenz nicht ausbezahlt.
+Personen im Zeitpunkt der Erteilung oder Verlängerung einer Bewilligung zur vorläufigen Aufnahme einer Erwerbstätigkeit nach Artikel 11 Absatz 1 bereits zurückerstattet haben, werden vom Betrag nach Artikel 9 Absätze 2 und 3 in Abzug gebracht. Übersteigen die geleisteten Rückerstattungen diesen Betrag, wird die Differenz nicht ausbezahlt.
 3 Bis zum Inkrafttreten der Artikel 41–43 findet das alte Recht Anwendung. Das
 
 BFM kann mit einzelnen Kantonen Vereinbarungen im Sinne eines Pilotversuches
@@ -2491,8 +2511,6 @@ der Inkraftsetzung dieser Verordnung trotz Erteilung der Niederlassungsbewilligu
 berechtigterweise aufgekommen ist, übernimmt er auch weiterhin die entsprechenden Kosten im Sinne von Artikel 2.
 10 Die bis zum Zeitpunkt des Inkrafttretens dieser Verordnung gewährten und pro
 rata auszurichtenden Stipendien werden vom Bund an die Kantone rückerstattet.
-11 Die vor Inkrafttreten an die Kantone ausgerichteten Bundesbeiträge für die Finanzierung von Unterkünften sind mit Ausnahme der Verzinsung nach Artikel 40 rückzuerstatten, soweit sie nach den Bestimmungen des bisherigen Rechts noch nicht
-amortisiert sind. Das BFM setzt für jedes einzelne Subventionsverhältnis den rückerstattungspflichtigen Betrag sowie pro Kanton den Gesamtbetrag und die quartalsweise zu verrechnenden Raten fest.
 
 36
 
@@ -2500,6 +2518,8 @@ Asylverordnung 2
 
 142.312
 
+11 Die vor Inkrafttreten an die Kantone ausgerichteten Bundesbeiträge für die Finanzierung von Unterkünften sind mit Ausnahme der Verzinsung nach Artikel 40 rückzuerstatten, soweit sie nach den Bestimmungen des bisherigen Rechts noch nicht
+amortisiert sind. Das BFM setzt für jedes einzelne Subventionsverhältnis den rückerstattungspflichtigen Betrag sowie pro Kanton den Gesamtbetrag und die quartalsweise zu verrechnenden Raten fest.
 12 Für die Bestimmung des Rückerstattungsbetrages nach Absatz 11 werden im Falle
 von Erwerb von Bauland die in der Zusicherungsverfügung festgelegten Gestehungs- und Nebenkosten für den Landerwerb erhöht um die Differenz zwischen dem
 Stand des Landesindexes der Konsumentenpreise im Zeitpunkt der Zusicherungsverfügung und demjenigen im Zeitpunkt des Inkrafttretens dieser Verordnung.
@@ -2514,25 +2534,20 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
 
-Schlussbestimmungen zur Änderung vom 24. März 200481
+Schlussbestimmungen zur Änderung vom 24. März 200484
 Für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren
 Wegweisungsentscheid nach Artikel 44 des Gesetzes vor Inkrafttreten dieser Verordnungsänderung rechtskräftig wurde, richtet der Bund den Kantonen die Pauschalen für Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Gesetzes bis
 längstens zum Ablauf der Ausreisefrist aus. Hat der Bund den Kantonen im Rahmen
-der Vollzugsunterstützung nach Artikel 22a ANAG82 die weitere Abgeltung der
+der Vollzugsunterstützung nach Artikel 22a des Bundesgesetzes vom 26. März
+193185 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der
 Sozialhilfekosten zugesichert, so richtet er ihnen die Pauschalen nach Artikel 88
 Absatz 1 Buchstabe a des Gesetzes bis längstens neun Monate nach Inkrafttreten
 dieser Verordnungsänderung aus. Voraussetzung dazu ist, dass die Kantone das
 Gesuch um Vollzugsunterstützung inklusive Kostenübernahme bis spätestens Ende
 des Monats, in dem diese Verordnung in Kraft tritt, eingereicht haben.
 
-Schlussbestimmung zur Änderung vom 3. Dezember 200483
-Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
-dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
-
-81
-82
-
-83
+84
+85
 
 AS 2004 1657
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff.
@@ -2541,7 +2556,6 @@ II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. I
 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art.
 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über
 die Ausländerinnen und Ausländer (SR 142.20).
-AS 2004 5007
 
 37
 
@@ -2549,7 +2563,11 @@ AS 2004 5007
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Übergangsbestimmung zur Änderung vom 24. Oktober 200784
+Schlussbestimmung zur Änderung vom 3. Dezember 200486
+Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
+dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
+
+Übergangsbestimmung zur Änderung vom 24. Oktober 200787
 1 Der Bund richtet den Kantonen für jede Person, deren Asyl- und Wegweisungsent-
 
 scheid vor dem 1. Januar 2008 rechtskräftig geworden ist oder deren vorläufige
@@ -2581,21 +2599,43 @@ Rechtskraft der Verfügung über eine erste Vermögenswertabnahme an die Dauer d
 Sonderabgabepflicht angerechnet.
 7 Rückerstattungen, welche gestützt auf eine Zwischenabrechnung nach Artikel 16
 
-AsylV 2 in der Fassung vom 11. August 199985 geleistet wurden, werden den von
+AsylV 2 in der Fassung vom 11. August 199988 geleistet wurden, werden den von
 dieser Zwischenabrechnung betroffenen, sonderabgabepflichtigen Personen vollumfänglich an die Sonderabgabepflicht angerechnet.
 8 Sicherheitsleistungen nach den Artikeln 86 Asylgesetz in der Fassung vom 26. Juni
 
-199886 und 14c Absatz 6 ANAG87 werden unter Anrechung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Franken vom Bund vereinnahmt und vollumfänglich an die Sonderabgabepflicht angerechnet. Die über den Betrag von 15 000 Franken hinausgehenden Sicherheitsleistungen werden den Kontoinhaberinnen und -inhabern ausbezahlt oder an die
-Sonderabgabepflicht des Ehegatten angerechnet.
-
-84
-85
-86
+199889 und 14c Absatz 6 ANAG90 werden unter Anrechung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Fran86
 87
+88
+89
+90
 
 38
 
+AS 2004 5007
 AS 2007 5585
 AS 1999 2318
 AS 1999 2262
 AS 1999 2262
+
+Asylverordnung 2
+
+142.312
+
+ken vom Bund vereinnahmt und vollumfänglich an die Sonderabgabepflicht angerechnet. Die über den Betrag von 15 000 Franken hinausgehenden Sicherheitsleistungen werden den Kontoinhaberinnen und -inhabern ausbezahlt oder an die
+Sonderabgabepflicht des Ehegatten angerechnet.
+
+Übergangsbestimmung zur Änderung vom 12. Dezember 200891
+Die Pauschalen nach den Artikeln 22 und 23a werden rückwirkend ab dem 1. Juli
+2008 dem Stand der Teuerung per 31. Oktober 2007 angepasst.
+
+91
+
+AS 2009 235
+
+39
+
+142.312
+
+40
+
+Bürgerrecht. Niederlassung und Aufenthalt
