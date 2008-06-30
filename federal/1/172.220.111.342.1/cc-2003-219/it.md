@@ -4,8 +4,8 @@ sr: "172.220.111.342.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/219"
 title: "Ordinanza del DDPS del 15 maggio 2003 sulle indennità per il servizio di volo e il servizio di lancio con il paracadute del DDPS (Ordinanza sulle indennità di volo del DDPS)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/219/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-219-20050101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/219/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-219-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DDPS
 sulle indennità per il servizio di volo e il servizio di lancio
 con il paracadute del DDPS
 (Ordinanza sulle indennità di volo del DDPS)
-del 15 maggio 2003 (Stato 21 dicembre 2004)
+del 15 maggio 2003 (Stato 1° luglio 2008)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -73,17 +73,18 @@ RU 2003 1271
 1
 RS 172.220.111.3
 2
-Introdotta dal n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5009).
+Introdotta dal n. I dell’O del DDPS del 3 dic. 2004, in vigore il 1° gen. 2005
+(RU 2004 5009).
 3
-Nuova espr. giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5009). Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DDPS del 3 dic. 2004, in vigore il 1° gen. 2005
+(RU 2004 5009). Di detta mod. é stato tenuto conto in tutto il presente testo.
 
 1
 
 172.220.111.342.1
 d.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 membri dell’equipaggio che a bordo dell’aeromobile contribuiscono all’adempimento dell’ordine di volo.
 
@@ -124,22 +125,34 @@ alcun diritto all’indennità di cui al capoverso 1.
 pimento dell’ordine di volo ricevono un’indennità per ogni minuto di volo conformemente all’allegato 3.
 Art. 35
 
-Inizio del diritto all’indennità
+Durata del diritto all’indennità6
 
-Hanno diritto all’indennità conformemente all’allegato 1 i piloti militari di professione dopo aver concluso con successo la scuola per piloti delle Forze aeree, i piloti da
+1 Hanno diritto all’indennità conformemente all’allegato 1 i piloti militari di profes-
+
+sione dopo aver concluso con successo la scuola per piloti delle Forze aeree, i piloti da
 trasporto civili dello STAC dall’inizio dell’impiego, gli esploratori paracadutisti di
 professione dopo il periodo di prova e gli altri aventi diritto dopo l’ottenimento del
 brevetto.
+2 L’indennità, in quanto parte integrante della continuazione del pagamento dello
 
+stipendio, continua a essere versata durante il prepensionamento secondo l’articolo 34a OPers.7
 4
 5
+6
+7
 
 2
 
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5009).
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5009).
+Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004, in vigore il 1° gen. 2005
+(RU 2004 5009).
+Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004, in vigore il 1° gen. 2005
+(RU 2004 5009).
+Nuovo testo giusta il n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2741).
+Introdotto dal n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2741).
 
-Indennità di volo del DDPS
+O delle indennità di volo del DDPS
 
 172.220.111.342.1
 
@@ -165,12 +178,11 @@ Gli operatori di bordo S+T ricevono un’indennità conformemente all’allegato
 particolare impegno in relazione con il servizio di volo.
 
 Sezione 4: Disposizioni comuni
-Art. 7
+Art. 78
 
 Assicurazione
 
-L’assicurabilità delle indennità si fonda sull’ordinanza del 18 dicembre 20026 sull’assicurazione degli impiegati dell’Amministrazione federale nella Cassa pensioni
-della Confederazione PUBLICA (OAIP).
+L’assicurabilità delle indennità si fonda sull’articolo 88a capoverso 1 OPers.
 Art. 8
 
 Sospensione dal servizio di volo
@@ -183,37 +195,41 @@ della diminuzione della capacità di prestazione fisica o psichica, ma continua 
 impiegato presso l’Amministrazione federale, ha diritto all’indennità secondo
 l’articolo 2 capoverso 1 e gli articoli 4 e 6 per la stessa durata per la quale ha diritto
 alla prestazione che il datore di lavoro versa agli impiegati in caso di impedimento al
-lavoro secondo l’articolo 29 capoverso 1 della legge del 24 marzo 20007 sul personale
-federale (LPers).
+lavoro secondo l’articolo 29 capoverso 1 della legge del 24 marzo 20009 sul personale federale (LPers).
 2 Chi è definitivamente sospeso dal servizio di volo per motivi medico-aeronautici e
-non ha diritto a una pensione dell’AI, in caso di accertata invalidità professionale
-totale o parziale ai sensi dell’articolo 48 dell’ordinanza del 25 aprile 20018 concernente l’assicurazione nel piano di base della Cassa pensioni della Confederazione
+non ha diritto a una rendita dell’AI, in caso di accertata invalidità professionale totale
+o parziale secondo l’articolo 88e OPers ha diritto, indipendentemente dall’età, a una
+pensione d’invalidità professionale della PUBLICA.10
 
-6
-7
 8
+9
+10
 
-RS 172.222.020
+Nuovo testo giusta il n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2741).
 RS 172.220.1
-RS 172.222.034.1
+Nuovo testo giusta il n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2741).
 
 3
 
 172.220.111.342.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-(OCPC 1) o dell’articolo 42 dell’ordinanza del 25 aprile 2001 9 concernente
-l’assicurazione nel piano complementare della Cassa pensioni della Confederazione
-(OCPC 2) ha diritto, indipendentemente dall’età, a una pensione d’invalidità professionale della PUBLICA.
+3 Se, dopo il compimento del 58° anno d’età, i piloti collaudatori sono definitivamente
+
+sospesi dal servizio di volo per motivi medico-aeronautici, l’indennità di cui
+all’allegato 2 è versata fintanto che rimangono impiegati nell’Amministrazione federale. L’indennità è tuttavia esclusa dalla compensazione del rincaro e dagli aumenti
+reali dello stipendio.11
 
 Sezione 5: Disposizioni finali
 Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 gennaio 199610 concernente le indennità per prestazioni straordinarie dei piloti collaudatori dell’Aggruppamento dell’armamento e il regolamento
-del 19 dicembre 1972 11 sul servizio di volo dell’Aggruppamento dell’armamento
+L’ordinanza del 12 gennaio 199612 concernente le indennità per prestazioni straordinarie dei piloti collaudatori dell’Aggruppamento dell’armamento e il regolamento
+del 19 dicembre 197213 sul servizio di volo dell’Aggruppamento dell’armamento
 sono abrogati.
 Art. 10
 
@@ -224,7 +240,7 @@ Disposizioni transitorie
 caso di un’eventuale riduzione dello stipendio complessivo, comprese le
 indennità, i diritti acquisiti nominali sono garantiti per la durata di due anni. Non sono
 considerate indennità le indennità previste dall’articolo 22 dell’ordinanza del
-5 dicembre 199412 sul servizio di volo militare.
+5 dicembre 199414 sul servizio di volo militare.
 
 2 Nel caso di impiegati che al momento della scadenza della garanzia dei diritti
 
@@ -240,24 +256,24 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2003.
 
-9
-10
 11
 12
+13
+14
 
 4
 
-RS 172.222.034.2
+Introdotto dal n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2741).
 Non pubblicata.
 Non pubblicato.
 [RU 1995 98, 1996 806 1227, 1999 883, 2000 1743, 2002 1, RU 2003 1302 art. 33].
 Attualmente l’O del 9 mag. 2003 (RS 512.271).
 
+O delle indennità di volo del DDPS
+
 172.220.111.342.1
-
-Indennità di volo del DDPS
-
-Allegato 113
+Allegato 115
 (art. 2 e 6)
 
 Indennità per il personale delle Forze aeree e della S+T
@@ -267,15 +283,10 @@ Fr.
 
 1. Piloti militari di professione
 
-a.
-b.
-c.
-d.
-
-dal primo al terzo anno
-dal quarto al sesto anno
-dal settimo al nono anno
-a partire dal decimo anno
+a. dal primo al terzo anno
+b. dal quarto al sesto anno
+c. dal settimo al nono anno
+d. a partire dal decimo anno
 
 27 000
 37 000
@@ -307,7 +318,7 @@ c. a partire dal settimo anno
 6. Fotografi di bordo di professione
 7. Piloti da trasporto civili dello STAC
 
-13
+15
 
 11 226
 a. dal primo al terzo anno
@@ -318,13 +329,14 @@ c. a partire dal settimo anno
 19 211
 36 715
 
-Aggiornato dal n. II dell’O del DDPS del 3 dic. 2004 (RU 2004 5009).
+Aggiornato dal n. II dell’O del DDPS del 3 dic. 2004, in vigore il 1° gen. 2005
+(RU 2004 5009).
 
 5
 
 172.220.111.342.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 2
 (art. 4)
@@ -355,7 +367,7 @@ Fr.
 
 6
 
-Indennità di volo del DDPS
+O delle indennità di volo del DDPS
 
 172.220.111.342.1
 Allegato 3
@@ -382,8 +394,8 @@ Per voli con aeromobili regolarmente ammessi alla circolazione:
 a. nell’ambito di prove o di compiti aeronautici di armasuisse,
 compresi i sorvoli finalizzati all’approntamento e all’esercizio di
 aeromobili su piazze esterne;
-b. nell’ambito dell’esercizio di volo delle Forze aeree, per esempio
-in qualità di membro dell’equipaggio nella funzione di
+b. nell’ambito dell’esercizio di volo delle Forze aeree, per esempio in
+qualità di membro dell’equipaggio nella funzione di
 meccanico accompagnatore.
 
 7
@@ -392,4 +404,4 @@ meccanico accompagnatore.
 
 8
 
-Personale federale
+Consiglio federale e Amministrazione federale
