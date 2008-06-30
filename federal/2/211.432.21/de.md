@@ -5,2711 +5,1267 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864"
 title: "Technische Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV)"
 short: "TVAV"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1864_1864_1864-20030401-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864/20080701/de/xml/fedlex-data-admin-ch-eli-cc-1994-1864_1864_1864-20080701-de-xml-8.xml"
+format: "akn"
 ---
 
-Technische Verordnung des VBS
-über die amtliche Vermessung1
-
 211.432.21
+
+Technische Verordnung des VBS <br>über die amtliche Vermessung[^1]
 
 (TVAV)
-vom 10. Juni 1994 (Stand am 25. März 2003)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,2
-gestützt auf die Artikel 2 Absatz 2, 6bis, 26 Absatz 2, 31 Absatz 2, 51 Absatz 3
-und 56 Absatz 4 der Verordnung vom 18. November 19923 über die amtliche
-Vermessung (VAV),4
+vom 10. Juni 1994 (Stand am 1. Juli 2008)
+
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,[^2]
+
+gestützt auf die Artikel 3 Absatz 3, 6*a*, 26 Absatz 2, 31 Absatz 2, 37 Absatz 3, <br>51 Absatz 3 und 56 Absatz 4 der Verordnung vom 18. November 1992[^3] über die amtliche Vermessung (VAV),[^4]
+
 verordnet:
 
-1. Titel: Grundsätze und Zuständigkeiten
-1. Kapitel: Grundsätze
-Art. 1
+# 1. Titel: Grundsätze und Zuständigkeiten
 
-Arbeitsgrundsatz
+## 1. Kapitel: Grundsätze
+
+###### Art. 1 Arbeitsgrundsatz
 
 Die Vermessungsarbeiten sind nach den Regeln der Kunst und unter Berücksichtigung der Wirtschaftlichkeit durchzuführen.
-Art. 25
 
-Realisierungspläne
+###### Art. 2[^5] Kantonaler Umsetzungsplan
+
+Der kantonale Umsetzungsplan gibt Auskunft über Art, Umfang, Termine und Kosten der Arbeiten der amtlichen Vermessung, insbesondere über:
+
+- a. die Arbeiten der Ersterhebung;
+- b. die Arbeiten der Erneuerung;
+- c. besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse;
+- d. die periodische Nachführung;
+- e. den Ersatz von provisorischen Numerisierungen durch eine Ersterhebung oder Erneuerung;
+- f. die generelle Kostenschätzung.
+
+###### Art. 3 Einteilung in Toleranzstufen
+
+Das Territorium der Eidgenossenschaft wird für die amtliche Vermessung in Gebiete mit folgenden Toleranzstufen (TS) eingeteilt:
+
+- TS 1: Stadtgebiete
+- TS 2: Überbaute Gebiete und Bauzonen
+- TS 3: Intensiv genutzte Landwirtschafts- und Forstwirtschaftsgebiete
+- TS 4: Extensiv genutzte Landwirtschafts- und Forstwirtschaftsgebiete
+- TS 5:[^6] Das Sömmerungsgebiet und unproduktive Gebiete
+
+###### Art. 3<sup>bis</sup>[^7] Nummerierungsbereich
+
+Ein Nummerierungsbereich ist Bestandteil eines Identifikatoren-System mit zugeordneter Geometrie, das die Gültigkeitsbereiche eindeutiger Identifikatoren definiert. Die Nummerierungsbereiche werden vom Bund und den Kantonen vergeben.
+
+## 2. Kapitel: Zuständigkeiten
 
-1 Der langfristige Realisierungsplan gibt Auskunft über die Realisierung der amt-
+###### Art. 4 Eidgenössische Vermessungsdirektion[^8]
 
-lichen Vermessung nach neuer Ordnung, insbesondere über Zeitpunkt und allfällige
-Etappierungen der Ersterhebung, Erneuerung, periodische Nachführung und provisorischen Numerisierung sowie deren Ersetzung durch eine Ersterhebung oder Erneuerung wie auch über eine generelle Kostenschätzung.
-2 Der mittelfristige Realisierungsplan gibt insbesondere Auskunft über den Stand der
+Die Eidgenössische Vermessungsdirektion:[^9]
 
-Vermessung, die beabsichtigten Arbeiten sowie über eine entsprechende Kostenschätzung.
-Art. 3
+- a.[^10] …
+- b. entscheidet im Einzelfall über die Befreiung von der Erhebungspflicht nach Artikel 10;
+- c.[^11] sorgt für die Verbreitung und Weiterentwicklung des Datenmodells der amtlichen Vermessung insbesondere für die Beschreibungssprache und den Transfermechanismus INTERLIS sowie für die entsprechende Dokumentation (Art. 42);
+- d.[^12] entscheidet über die einzureichenden Unterlagen für die einzelnen Leistungen (Art. 111) und für die Anerkennung (Art. 109) sowie die Zusicherung der Abgeltung und deren Auszahlung (Art. 111 und 112);
+- e. entscheidet über Teilzahlungen (Art. 112);
+- f.[^13] legt die Grundsätze eindeutiger Benutzerschlüssel fest und vergibt die überkantonalen Nummerierungsbereiche (Art. 3<sup>bis</sup>);
+- g.[^14] schliesst mit der zuständigen kantonalen Stelle die Programmvereinbarung ab;
+- h.[^15] entscheidet über eine vereinfachte Erhebung nach Artikel 24 Absatz 2.
 
-Einteilung in Toleranzstufen
+###### Art. 5 Kanton
 
-Das Territorium der Eidgenossenschaft wird für die amtliche Vermessung in Gebiete
-mit folgenden Toleranzstufen (TS) eingeteilt:
-TS 1:
-TS 2:
-TS 3:
+Der Kanton ist zuständig für:[^16]
 
-Stadtgebiete
-Überbaute Gebiete und Bauzonen
-Intensiv genutzte Landwirtschafts- und Forstwirtschaftsgebiete
+- a. die Zuordnung der Toleranzstufen im Einzelfall (Art. 3 und 26);
+- b. die Festlegung der Anforderungen an die Toleranzstufe 1 (Art. 3 und 25);
+- c.[^17] die Beschreibung der kantonalen Erweiterungen zum Datenmodell des Bundes in der Datenbeschreibungssprache INTERLIS (Art. 43);
+- d. die Sicherstellung des Datenaustauschs über die amtliche Vermessungsschnittstelle (Art. 44 und 45);
+- e. die Genehmigung der Messanordnung und des Messverfahrens für die Informationsebene «Fixpunkte» nach den Artikeln 48 und 52;
+- f. den Entscheid über die Behandlung von Differenzen in den Liegenschaftsflächen beim Flächenvergleich nach Artikel 71 und bei der provisorischen Numerisierung;
+- g.[^18] die Gewährleistung der Nachführung und Verwaltung der amtlichen Vermessung (Art. 80–88);
+- h.[^19] die Ablösung des bestehenden Grundbuchplanes durch einen neuen Grundbuchplan bei einer provisorischen Numerisierung (Art. 91);
+- i.[^20] die Bestimmung der bei der provisorischen Numerisierung zu erhebenden Objekte (Art. 95);
+- j.[^21] vergibt die kantonsinternen Nummerierungsbereiche (Art. 3<sup>bis</sup>).
 
-AS 1994 1864
-1
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-2
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-3
-SR 211.432.2
-4
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-5
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+###### Art. 6[^22]
 
-1
+###### Art. 6<sup>bis</sup>[^23]
 
-211.432.21
+# 2. Titel: Objektkatalog[^24]
 
-TS 4:
-TS 5:6
+## 1. Kapitel: Objektkatalog und kantonale Erweiterungen[^25]
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 7[^26] Datenmodell der amtlichen Vermessung
 
-Extensiv genutzte Landwirtschafts- und Forstwirtschaftsgebiete
-Das Sömmerungsgebiet und unproduktive Gebiete
+<sup>1</sup>
 
-Art. 3bis7
+Eine Informationsebene des Objektkatalogs (Art. 6 Abs. 2 VAV) besteht aus einem oder mehreren Themen; ein Thema besteht aus einem oder mehreren Objekten. Die Themen und Objekte der Informationsebenen werden wie folgt festgelegt:
 
-Nummerierungsbereich
+- a.
+  Informationsebene «Fixpunkte»:
+  - 1. Lage- und Höhenfixpunkte der Kategorie 1 (LFP1, HFP1),
+  - 2. Lage- und Höhenfixpunkte der Kategorie 2 (LFP2, HFP2),
+  - 3. Lage- und Höhenfixpunkte der Kategorie 3 (LFP3, HFP3);
+- b.
+  Informationsebene «Bodenbedeckung»:
+  - 1. Gebäude,
+  - 2. befestigte Flächen, unterteilt in: Strasse/Weg, Trottoir, Verkehrsinsel, Bahn, Flugplatz, Wasserbecken sowie übrige befestigte Flächen,
+  - 3. humusierte Flächen, unterteilt in: Acker/Wiese/Weide, Intensivkulturen (weiter unterteilt in Reben und übrige Intensivkulturen), Gartenanlage, Hoch-/Flachmoor sowie übrige humusierte Flächen,
+  - 4. Gewässer, unterteilt in: stehendes Gewässer, fliessendes Gewässer, Schilfgürtel,
+  - 5. bestockte Flächen, unterteilt in: geschlossener Wald, bestockte Weide bzw. Wytweide (weiter unterteilt in «dicht bestockte Weide» und «offen bestockte Weide» ) sowie übrige bestockte Flächen,
+  - 6. vegetationslose Flächen, unterteilt in: Fels, Gletscher/Firn, Geröll/Sand, Abbau/Deponie sowie übrige vegetationslose Flächen;
+- c. Informationsebene «Einzelobjekte»: Mauer, unterirdisches Gebäude, übriger Gebäudeteil, eingedoltes Gewässer, wichtige Treppe, Tunnel/Unterführung/Galerie, Brücke/Passerelle, Bahnsteig, Brunnen, Reservoir (sofern kein Gebäude), Pfeiler, Unterstand, Silo/ Turm/Gasometer (sofern kein Gebäude), Hochkamin, Denkmal, Mast/ Antenne, Aussichtsturm, Uferverbauung, Schwelle, Lawinenverbauung, massiver Sockel, Ruine/archäologisches Objekt, Landungssteg, einzelner Fels, schmale bestockte Fläche, Rinnsal, schmaler Weg, Hochspannungsfreileitung, oberirdische Druckleitung von Wasserkraftanlagen, Bahngeleise, Luftseilbahn, Gondelbahn/Sesselbahn, Materialseilbahn, Skilift, Fähre, Grotte/Höhleneingang, Achse, wichtiger Einzelbaum, Bildstock/Kruzifix, Quelle, Bezugspunkt öffentlicher Institutionen sowie weitere Einzelobjekte;
+- d. Informationsebene «Höhen»: flächendeckendes digitales Terrainmodell (DTM);
+- e. Informationsebene «Nomenklatur»: Flurname, Ortsname, Geländename;
+- f.
+  Informationsebene «Liegenschaften»:
+  - 1. Liegenschaft,
+  - 2. selbstständiges und dauerndes Recht,
+  - 3. Bergwerk,
+  - 4. Grenzpunkt;
+- g.
+  Informationsebene «Rohrleitungen»:
+  - 1. Ölleitung, Gasleitung sowie weitere Leitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963[^27] unterstehen,
+  - 2. Signalpunkte zur Kennzeichnung der Lage der Leitungen;
+- h.
+  Informationsebene «Hoheitsgrenzen»:
+  - 1. Gemeindegrenzen, einschliesslich Hoheitsgrenzpunkte,
+  - 2. Bezirksgrenzen,
+  - 3. Kantonsgrenzen,
+  - 4. Landesgrenze;
+- i. Informationsebene «dauernde Bodenverschiebungen»: dauernde Bodenverschiebungen im Sinne von Artikel 660*a* des Zivilgesetzbuchs[^28];
+- j. Informationsebene «Gebäudeadressen»: Gebäudeadressen gemäss Schweizer Norm SN 612040 (Ausgabe 2004-6)[^29];
+- k.
+  Informationsebene «administrative Einteilungen»:
+  - 1. Nummerierungsbereiche,
+  - 2. Planeinteilungen,
+  - 3. Toleranzstufeneinteilung,
+  - 4. Planrahmen: Angaben für die Beschriftung des Plans für das Grundbuch.
 
-Ein Nummerierungsbereich ist Bestandteil eines Identifikatoren-System mit zugeordneter Geometrie, das die Gültigkeitsbereiche eindeutiger Identifikatoren definiert.
-Die Nummerierungsbereiche werden vom Bund und den Kantonen vergeben.
+<sup>2</sup> Für die verbindliche Beschreibung der Objekte und ihrer Attribute mit den für den Datenaustausch notwendigen Informationen gilt das Datenmodell im Anhang A.
 
-2. Kapitel: Zuständigkeiten
-Art. 4
+###### Art. 8[^30] Spezielle Bedingungen für einzelne Objekte
 
-Eidgenössische Vermessungsdirektion8
+<sup>1</sup> Projektierte Objekte der Informationsebenen «Bodenbedeckung» und «Liegenschaften» sowie des Themas «Gemeindegrenzen» sind Bestandteile des Objektkataloges der amtlichen Vermessung. Für projektierte Gebäude wird zudem die Informationsebene «Gebäudeadressen» geführt. Die Kantone regeln das Meldewesen.[^31]
 
-Die Eidgenössische Vermessungsdirektion (V+D):
-a.9 genehmigt die Verträge und Dienstanweisungen nach Artikel 44 Absatz 3
-VAV;
-b.
+<sup>2</sup> Wo HFP3 vorhanden sind, kann auf die Höhenbestimmung der LFP3 verzichtet werden.
 
-entscheidet im Einzelfall über die Befreiung von der Erhebungspflicht nach
-Artikel 10;
+<sup>3</sup> Objekte der Informationsebenen «Einzelobjekte» und «Rohrleitungen» sind entsprechend ihrer Ausgestaltung als Flächen-, Linien- oder Punktobjekt zu unterscheiden.
 
-c.10 sorgt für die Verbreitung und Weiterentwicklung des Datenmodells der amtlichen Vermessung insbesondere für die Beschreibungssprache und den
-Transfermechanismus INTERLIS sowie für die entsprechende Dokumentation (Art. 42);
-d.11 entscheidet über die einzureichenden Unterlagen für die einzelnen Leistungen (Art. 111) und für die Anerkennung (Art. 109) sowie die Zusicherung
-der Abgeltung und deren Auszahlung (Art. 111 und 112);
-e.
+<sup>4</sup> Ausgewählte, qualifizierte Einzelpunkte können in den Informationsebenen «Bodenbedeckung», «Einzelobjekte» oder «Rohrleitungen» eingegliedert werden.
 
-entscheidet über Teilzahlungen (Art. 112);
+<sup>5</sup> Attribute, die vom Kanton festgelegt werden müssen, sind im Anhang A mit «Vergabe durch Kanton» bezeichnet.
 
-f.12 legt die Grundsätze eindeutiger Benutzerschlüssel fest und vergibt die überkantonalen Nummerierungsbereiche (Art. 3bis);
-g.13 vereinbart mit den Kantonen die Realisierungspläne (Art. 3 VAV).
-Art. 5
+<sup>6</sup> Liegenschaften und Hoheitsgrenzen müssen durch Grenzpunkte oder Hoheitsgrenzpunkte definiert sein.
 
-Kanton
+###### Art. 9[^32] Kantonale Erweiterungen des Datenmodells des Bundes
 
-Der Kanton ist im Rahmen dieser Verordnung insbesondere zuständig für:
+<sup>1</sup> Als Erweiterungen nach Artikel 10 VAV können die Kantone unter anderem weitere Informationsebenen, weitere Unterteilungen der Objekte nach Anhang A oder weitere Attribute der Objekte nach Anhang A festlegen.
 
-6
-7
-8
-9
-10
-11
-12
-13
+<sup>2</sup> Erweiterungen sind so weit zulässig, als sie die Anforderungen des Datenmodells des Bundes nicht verletzen und mit den Festlegungen des Departements bezüglich der normierten Datenbeschreibungssprache und der amtlichen Vermessungsschnittstelle (AVS) nach Artikel 6<sup>bis</sup> Absatz 2 VAV kompatibel sind.
 
-2
+## 2. Kapitel: Definitionen und Detaillierungsgrad
 
-a.
+### 1. Abschnitt: Erhebungsvoraussetzungen
 
-die Zuordnung der Toleranzstufen im Einzelfall (Art. 3 und 26);
+###### Art. 10 Erhebungskriterien
 
-b.
+<sup>1</sup>
 
-die Festlegung der Anforderungen an die Toleranzstufe 1 (Art. 3 und 25);
+Objekte nach Artikel 7 sind zu erheben, wenn sie:
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+- a. einer Bewilligungs- oder öffentlichen Auflagepflicht unterstehen;
+- b. wichtige Funktionen erfüllen und für eine Vielzahl von Benutzern wichtige Informationen liefern; oder
+- c. im Gelände als wichtige Orientierungshilfe dienen.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> In begründeten Fällen kann die Eidgenössische Vermessungsdirektion[^33] Objekte nach Absatz 1 Buchstabe a von der Erhebungspflicht befreien.
 
-211.432.21
+<sup>3</sup> Für Objekte, die den Kriterien nach Absatz 1 nicht entsprechen, gelten die Artikel 13–23.
 
-c.14 die Beschreibung der kantonalen Erweiterungen zum Datenmodell des Bundes in der Datenbeschreibungssprache INTERLIS (Art. 43);
-d.
+###### Art. 11 Geometrische Voraussetzungen
 
-die Sicherstellung des Datenaustauschs über die amtliche Vermessungsschnittstelle (Art. 44 und 45);
+<sup>1</sup> Als linienförmige geometrische Elemente sind der Kreisbogen und die Gerade zugelassen.
 
-e.
+<sup>2</sup>
 
-die Genehmigung der Messanordnung und des Messverfahrens für die Informationsebene «Fixpunkte» nach den Artikeln 48 und 52;
+Kreisbogen und Gerade von gleichen Objekten dürfen sich wie folgt überschneiden:
 
-f.
+- a. innerhalb der Informationsebene «Bodenbedeckung»: 5 cm;
+- b.[^34] innerhalb der Informationsebene «Einzelobjekte»: 5 cm;
+- c. innerhalb der Informationsebene «Nomenklatur»: 20 cm;
+- d. innerhalb der Informationsebene «Liegenschaften»: 5 cm;
+- e.[^35] innerhalb der Informationsebene «Hoheitsgrenzen»: 5 cm;
+- f.[^36] innerhalb der Informationsebene «dauernde Bodenverschiebungen»: 20 cm;
+- g.[^37] innerhalb der Informationsebene «Gebäudeadressen»: 50 cm;
+- h.[^38] innerhalb der Informationsebene «administrative Einteilungen»: 20 cm.
 
-den Entscheid über die Behandlung von Differenzen in den Liegenschaftsflächen beim Flächenvergleich nach Artikel 71 und bei der provisorischen
-Numerisierung;
+###### Art. 12 Zusammenlegung von Linien
 
-g.
+<sup>1</sup> Linien von verschiedenen Objekten aus verschiedenen Informationsebenen dürfen bei der Erhebung zusammengelegt werden, wenn sie innerhalb des dreifachen Genauigkeitswertes nach Artikel 29 liegen.
 
-die Massnahmen zur Sicherstellung des Unterhalts der amtlichen Vermessung (Art. 80–88);
+<sup>2</sup> Linien der Informationsebene «Liegenschaften» und Linien der Informationsebenen «Bodenbedeckung» und «Einzelobjekte», die im Gelände aus exakt definierten Punkten bestehen, dürfen nicht zusammengelegt werden.[^39]
 
-h.15 die Ablösung des bestehenden Grundbuchplanes durch einen neuen Grundbuchplan bei einer provisorischen Numerisierung (Art. 91);
-i.16 die Bestimmung der bei der provisorischen Numerisierung zu erhebenden
-Objekte (Art. 95);
-j.17 vergibt die kantonsinternen Nummerierungsbereiche (Art. 3bis).
-Art. 6
+### 2. Abschnitt: Informationsebene «Bodenbedeckung»
 
-Flugdienst
+###### Art. 13 Minimalfläche
 
-1 Der
+<sup>1</sup>
 
-Flugdienst des Bundesamtes für Landestopographie steht dem Bund, den
-Kantonen und Privaten gegen Entgelt für Luftbildaufträge zur Verfügung.18
-2 Der Flugdienst koordiniert die Luftbildaufträge und wirkt mit bei der technischen
-und methodischen Weiterentwicklung von Luftbildaufnahmeverfahren und der Weiterverwendung der Luftbilder.
-3 ...19
+Zu erheben sind Flächen, die ungefähr folgende Mindestgrösse aufweisen:
 
-Art. 6bis20
+- a. TS 2 >100 m<sup>2</sup>
+- b. TS 3 >1000 m<sup>2</sup>
+- c. TS 4 und 5 >2500 m<sup>2</sup>
 
-Geodätisches Bezugssystem und Bezugsrahmen
+<sup>2</sup> Vorbehalten bleiben die Artikel 14 Absatz 2 und 21.
 
-1 Die Verwendung des neuen Bezugssystem CH1903+ (mit E = 2 600 000.000 m
+###### Art. 14[^40] Gebäude
 
-und N = 1 200 000.000 m) und dessen Lagebezugsrahmen (LV95) in der amtlichen
-Vermessung obliegt der Bewilligung durch die V+D.
-2 Auszüge und Auswertungen müssen in jedem Fall im Bezugsrahmen LV03 abge-
+<sup>1</sup>
 
-geben werden können.
-3 Die Höhenwerte werden ausschliesslich im Bezugsrahmen LN02 verwaltet und
+Als Gebäude gelten:
 
-herausgegeben.
+- a. Gebäude im Sinne von Artikel 2 Buchstabe b der Verordnung vom 9. Juni 2017[^41] über das eidgenössische Gebäude- und Wohnungsregister;
+- b. weitere auf Dauer angelegte, mit dem Boden fest verbundene überdachte Bauten, die einem bestimmten Zweck dienen.
 
-14
-15
-16
-17
-18
-19
-20
+<sup>2</sup>
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Aufgehoben durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+Die Gebäudefläche wird durch die Hauptfassadenteile mit der jeweils äusseren grössten vertikalen Fläche gebildet. Fassadenversetzungen von mehr als 10 cm in den TS 2 und 3 und mehr als 50 cm in den TS 4 und 5 sind zu erheben. Einzelheiten entlang von Fassaden sind zu erheben, wenn folgende Voraussetzungen erfüllt sind:
 
-3
+- a. Vor- und Rücksprünge, Pfeiler von mehr als 50 cm in den TS 2 und 3 und mehr als 100 cm in den TS 4 und 5;
+- b. Auskragungen, Erker, Vorbauten von mehr als 50 cm in der TS 2 und mehr als 100 cm in den TS 3, 4 und 5.
 
-211.432.21
+###### Art. 15 Befestigte Flächen
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Als befestigt gelten künstlich hergerichtete Flächen, insbesondere asphaltierte, betonierte, bekieste, gemergelte oder mit Steinen oder Platten belegte Flächen. Bei den befestigten Flächen werden insbesondere folgende Objekte unterschieden:
 
-2. Titel: Objektkatalog21
-1. Kapitel: Objektkatalog und kantonale Erweiterungen22
-Art. 7
+- a.[^42] Objekt «Strasse/Weg»: Flächen mit Erschliessungsfunktionen für den Fussgänger- und/oder den Fahrzeugverkehr, wie Strassen (eingeschlossen Parkstreifen), Flurwege, Waldwege, Walderschliessungsstrassen, weitere Wege (mit verdichteter Bodenfläche) von öffentlichem Interesse und deren Abschlüsse wie Rinnsteine und Stellsteine;
+- a<sup>bis</sup>.[^43] Objekt «Trottoir»: Fläche mit Erschliessungsfunktion für den Fussgänger;
+- a<sup>ter</sup>.[^44] Objekt «Verkehrsinsel»: Fläche mit Verkehrsleitfunktion;
+- b. Objekt «Bahn»: Das gesamte Geleisegebiet bis zum Übergang in andere Bodenbedeckungsarten, eingeschlossen die Kofferung, die mit Schotter, Kies oder Sand belegten Flächen und die Bahnsteige, die zwischen oder neben den Geleisen liegen;
+- c. Objekt «Flugplatz»: Künstlich befestigte Pisten, Rollwege und Abstellflächen für Flugzeuge;
+- d. Objekt «Wasserbecken»: Die künstlichen Anlagen samt Umrandung, insbesondere Schwimm- und Sprungbecken öffentlicher Badeanstalten, Bassins (auf öffentlichem und privatem Grund), Klärbecken von Abwasserreinigungsanlagen, Feuerweiher;
+- e. Objekt «übrige befestigte Flächen»: Alle Flächen, die die Anforderungen nach dem ersten Absatz dieser Bestimmung erfüllen, keine Objekte nach den Buchstaben a–d dieser Bestimmung sind und die Minimalfläche nach Artikel 13 übersteigen, insbesondere die dem Fahrzeugverkehr dienenden Parkplätze, Verkehrserschliessungen zu Gebäuden, Abstell-, Rast- und Vorplätze oder Sportanlagen.
 
-Daten im allgemeinen
+###### Art. 16 Humusierte Flächen
 
-1 Eine Informationsebene besteht aus einem oder mehreren Themen, ein Thema aus
+<sup>1</sup> Humusierte Flächen umfassen den gewachsenen Boden ohne die bestockten Flächen.
 
-einem oder mehreren Objekten. Informationsebenen, Themen und Objekte sind wie
-folgt definiert (Art. 6 Abs. 2 VAV):23
-a.24 Informationsebene «Fixpunkte»:
-1. Lage- und Höhenfixpunkte der Kategorie 1 (LFP1, HFP1);
-2. Lage- und Höhenfixpunkte der Kategorie 2 (LFP2, HFP2);
-3. Lage- und Höhenfixpunkte der Kategorie 3 (LFP3, HFP3).
-b.
-
-Informationsebene «Bodenbedeckung»:
-1. Gebäude;
-2. befestigte Flächen unterteilt in: Strasse/Weg, Trottoir, Verkehrsinsel,
-Bahn, Flugplatz, Wasserbecken sowie übrige befestigte Flächen;
-3. humusierte Flächen unterteilt in: Acker/Wiese/Weide, Intensivkulturen
-(weiter unterteilt in Reben und übrige Intensivkulturen), Gartenanlage,
-Hoch-/Flachmoor sowie übrige humusierte Flächen;
-4. Gewässer unterteilt in: stehendes Gewässer, fliessendes Gewässer sowie
-Schilfgürtel;
-5. bestockte Flächen unterteilt in: geschlossener Wald sowie übrige bestockte Flächen;
-6. vegetationslose Flächen unterteilt in: Fels, Gletscher/Firn, Geröll/Sand,
-Abbau/Deponie sowie übrige vegetationslose Flächen.
+<sup>2</sup> Zum Objekt «übrige Intensivkulturen» gehören insbesondere Obstkulturen oder Gärtnereien.
 
-c.25 Informationsebene «Einzelobjekte»:
-Mauer, unterirdisches Gebäude, übriger Gebäudeteil, eingedoltes öffentliches Gewässer, wichtige Treppe, Tunnel/Unterführung/Galerie, Brücke/
-Passerelle, Bahnsteig, Brunnen, Reservoir (sofern kein Gebäude), Pfeiler,
-Unterstand, Silo/Turm/Gasometer (sofern kein Gebäude), Hochkamin,
-Denkmal, Mast/Antenne, Aussichtsturm, Uferverbauung, Schwelle, Lawinenverbauung, massiver Sockel, Ruine/archäologisches Objekt, Landungssteg, einzelner Fels, schmale bestockte Fläche, Rinnsal, schmaler Weg,
-Hochspannungsfreileitung, oberirdische Druckleitung von Wasserkraftanlagen, Bahngeleise, Luftseilbahn, Gondelbahn/Sesselbahn; Materialseilbahn, Skilift, Fähre, Grotte/Höhleneingang, Achse, wichtiger Einzelbaum,
-Bildstock/Kruzifix, Quelle, Bezugspunkt öffentlicher Institutionen sowie
-weitere Einzelobjekte.
+<sup>3</sup> Zum Objekt «Gartenanlagen» gehören insbesondere Freizeitgärten, Parkanlagen, Kinderspielplätze, Gebüsche, Gartenbestockungen, Gartengebüsche, Rasen, Hausumschwung.
 
-21
-22
-23
-24
-25
+<sup>4</sup> Zum Objekt «übrige humusierte Fläche» gehören insbesondere Grünstreifen bei Verkehrsanlagen oder Bachborde.
 
-4
+###### Art. 17 Gewässer
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>1</sup> Gewässer umfassen alle Wasserflächen ohne die künstlichen Wasserbecken.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> Zum Objekt «fliessendes Gewässer» gehören insbesondere Flüsse, Bäche und Kanäle, und zum Objekt «stehendes Gewässer» gehören insbesondere Seen und Weiher. Geometrisch werden diese in der Regel bei unbefestigten Ufern nach der an der Bodenbeschaffenheit erkennbaren Abgrenzung und bei befestigten Ufern nach der Befestigung abgegrenzt. Angrenzende Uferbefestigungen sind ihren Bodenbedeckungsarten zuzuordnen.
 
-d.
+<sup>3</sup> Zum Objekt «Schilfgürtel» gehören die mit Schilf bedeckten Flächen, die den Übergang zwischen dem offenen Gewässer und der landseitigen Bodenbedeckung bilden. In der Gewässerfläche stehende isolierte Schilfbestände werden nicht erhoben.
 
-211.432.21
+###### Art. 18 Bestockte Flächen
 
-Informationsebene «Höhen»:
-1. Höhenpunkt mit – wenn vorhanden – Kotenanschrift;
-2.26 Geländekante unterteilt in: Bruchkante (hart), Strukturlinie (weich) sowie weitere Kanten.
+<sup>1</sup> Bestockte Flächen umfassen den Wald im Sinne von Artikel 2 Absatz 1 des Bundesgesetzes vom 4. Oktober 1991[^45] über den Wald (Waldgesetz, WaG).
 
-e.
+<sup>2</sup> Flächen, für die eine Aufforstungspflicht besteht (Art. 2 Abs. 2 Bst. c WaG), gelten als projektierte Objekte.
 
-Informationsebene «Nomenklatur»: Flurname, Ortsname, Geländename;
+<sup>3</sup> Die geometrische Abgrenzung des Waldes hat bei Bedarf mit den zuständigen Forstorganen zu erfolgen.
 
-f.
+<sup>4</sup> Grossflächige Windschutzhecken im nicht überbauten Gebiet sind als bestockte Flächen zu erheben.
 
-Informationsebene «Liegenschaften»:
-1. Liegenschaft;
-2.27 selbständiges und dauerndes Recht, wie namentlich Baurecht und
-Quellenrecht;
-3.28 Bergwerke;
-4.29 Grenzpunkt.
+<sup>5</sup> Als Objekt «bestockte Weide» (Wytweide) gelten Flächen nach Artikel 2 der Waldverordnung vom 30. November 1992[^46].[^47]
 
-g.
+<sup>6</sup> Die Fläche des Objekts «bestockte Weide» wird rein kartografisch in die Objekte «dicht bestockte Weide» und «offen bestockte Weide» unterteilt.[^48]
 
-Informationsebene «Rohrleitungen»:
-1. Ölleitung, Gasleitung sowie weitere Leitungen, die der Gesetzgebung
-über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger
-Brenn- und Treibstoffe30 unterstehen;
-2. Signalpunkt zur Kennzeichnung der Lage der Leitungen.
+<sup>7</sup> Zum Objekt «übrige bestockte Flächen» gehören Weidwälder, Bestockungen von Ufer- und Bachzonen, die Mischzonen zwischen Wald und Weide, Fels oder Geröll sowie Übergangszonen bei der klimatischen Waldgrenze, sofern die Flächen nicht den Objekten «geschlossener Wald» oder «bestockte Weide» zugeordnet werden können.[^49]
 
-h.31 Informationsebene «Administrative Einteilungen»:
-1. Nummerierungsbereiche;
-2. Gemeindegrenzen inkl. Hoheitsgrenzpunkte;
-3. Bezirksgrenzen;
-4. Kantonsgrenzen;
-5. Landesgrenzen;
-6. Planeinteilungen;
-7. Toleranzstufeneinteilung;
-8. Rutschgebiete gemäss Artikel 660a des Zivilgesetzbuches (ZGB)32;
-9. Gebäudeadressen gemäss Schweizer Norm SN 612040 sowie Strassenachsen;
-10. Planrahmen (Angaben für die Beschriftung des Plans für das Grundbuch).
-2 Für die verbindliche Beschreibung der Objekte und ihrer Attribute mit den für den
+###### Art. 19 Vegetationslose Flächen
 
-Datenaustausch notwendigen Informationen gilt das Datenmodell im Anhang A.33
+<sup>1</sup> Als vegetationslos gelten die land- und forstwirtschaftlich nicht nutzbaren Flächen.
 
-26
-27
-28
-29
-30
-31
-32
-33
+<sup>2</sup> Zum Objekt «übrige vegetationslose Flächen» gehören die Mischzonen zwischen Gras und Fels/Geröll, insbesondere verbuschte Flächen, verfelste Flächen, Übergangszonen bei der klimatischen Pflanzengrenze.
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-SR 746.1 und 746.11
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-SR 210
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514). In der AS
-nicht veröffentlicht. Separatdrucke mit Einschluss des Anhangs A sind bei der
-Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern erhältlich.
+### 3. Abschnitt: Informationsebene «Einzelobjekte»[^50]
 
-5
+###### Art. 20[^51] Verhältnis zur Informationsebene «Bodenbedeckung»
 
-211.432.21
+Die Informationsebene «Einzelobjekte» umfasst Objekte, die Merkmale der Bodenbedeckung enthalten, aufgrund ihrer Eigenschaft oder Ausdehnung aber keine oder nur eine unwesentliche flächenmässige Bedeutung haben.
 
-Art. 834
+###### Art. 21 Objekte
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Der Informationsebene «Einzelobjekte» sind Objekte insbesondere zuzuordnen, wenn:[^52]
 
-Spezielle Bedingungen für einzelne Objekte
+- a. sie nicht als Gebäude nach Artikel 14 gelten, beispielsweise unterirdische Gebäude, Erker oder Balkone;
+- b. die Abgrenzung als Fläche nicht eindeutig möglich ist oder die Aufnahme als Flächenobjekt einen unverhältnismässigen Aufwand bringen würde, beispielsweise bei Rinnsalen, Trampelpfaden, unregelmässig verlaufenden Fusswegen und Bachläufen oder Bergbächen;
+- c. sie linienhaft ausgeprägt sind, beispielsweise Geleiseachsen; oder
+- d. sie im Plan für das Grundbuch durch Symbole dargestellt werden, beispielsweise wichtige Einzelbäume.
 
-1 Projektierte Objekte der Informationsebenen
+### 4. Abschnitt: Informationsebene «Höhen»
 
-«Bodenbedeckung», «Liegenschaften» und des Themas «Gemeindegrenzen» sind Bestandteile des Objektkataloges der
-amtlichen Vermessung.
+###### Art. 22[^53] Begriff und Inhalt
 
-2 Wo HFP3 vorhanden sind, kann auf die Höhenbestimmung der LFP3 verzichtet
+<sup>1</sup> Die Informationsebene «Höhen» wird durch ein DTM gebildet.
 
-werden.
-3 Objekte der Informationsebenen «Einzelobjekte» und «Rohrleitungen» sind ent-
+<sup>2</sup> Die Daten aus dem DTM müssen im 2-Meter-Gitter abgegeben werden können.
 
-sprechend ihrer Ausgestaltung als Flächen-, Linien- oder Punktobjekt zu unterscheiden.
-4 Ausgewählte,
+<sup>3</sup>
 
-qualifizierte Einzelpunkte können in den Informationsebenen
-«Bodenbedeckung», «Einzelobjekte» oder «Rohrleitungen» eingegliedert werden.
-5 Attribute, die vom Kanton festgelegt werden müssen, sind im Anhang A mit «Ver-
+Der Referenzpunkt des 2-Meter-Gitters hat folgende Landeskoordinaten:
 
-gabe durch Kanton» bezeichnet.
-6 Liegenschaften
+- a. im Bezugsrahmen LV03 y = 600 000.00 m (Rechtswert) und x = 200 000.00 m (Hochwert);
+- b. im Bezugsrahmen LV95 E = 2 600 000.00 m (Rechtswert) und N = 1 200 000.00 m (Hochwert).
 
-und Hoheitsgrenzen müssen durch Grenzpunkte oder Hoheitsgrenzpunkte definiert sein.
-Art. 935
+<sup>4</sup> Die Kantone können die Daten zusätzlich in anderer aus dem DTM abgeleiteter Form anbieten.
 
-Kantonale Erweiterungen des Datenmodells des Bundes
+###### Art. 23[^54]
 
-1 Als Erweiterungen nach Artikel 10 VAV können die Kantone unter anderem wei-
+## 3. Kapitel: Genauigkeit und Zuverlässigkeit
 
-tere Informationsebenen, weitere Unterteilungen der Objekte nach Anhang A oder
-weitere Attribute der Objekte nach Anhang A festlegen.
-2 Erweiterungen sind so weit zulässig, als sie die Anforderungen des Datenmodells
+### 1. Abschnitt: Toleranzen
 
-des Bundes nicht verletzen und mit den Festlegungen des Departements bezüglich
-der normierten Datenbeschreibungssprache und der amtlichen Vermessungsschnittstelle (AVS) nach Artikel 6bis Absatz 2 VAV kompatibel sind.
+###### Art. 24 Grundsatz
 
-2. Kapitel: Definitionen und Detaillierungsgrad
-1. Abschnitt: Erhebungsvoraussetzungen
-Art. 10
+<sup>1</sup> Die Genauigkeits- und Zuverlässigkeitsanforderungen richten sich nach den Toleranzstufen.
 
-Erhebungskriterien
+<sup>2</sup> Über Gebiete mit sehr geringem Bodenwert und von beträchtlicher Ausdehnung, für die eine toleranzstufengemässe Genauigkeit und Zuverlässigkeit nicht erforderlich ist, kann mit Zustimmung der Eidgenössischen Vermessungsdirektion eine vereinfachte Erhebung durchgeführt werden.[^55]
 
-1 Objekte nach Artikel 7 sind zu erheben, wenn sie:
+###### Art. 25 Mindestanforderung der TS 1
 
-a.
+<sup>1</sup> Die Anforderungen der TS 1 (Stadtgebiete) müssen mindestens diejenigen der TS 2 erfüllen.
 
-einer Bewilligungs- oder öffentlichen Auflagepflicht unterstehen;
+<sup>2</sup> Artikel 28 bleibt vorbehalten.
 
-b.
+###### Art. 26[^56] Zuordnung
 
-wichtige Funktionen erfüllen und für eine Vielzahl von Benutzern wichtige
-Informationen liefern; oder
+<sup>1</sup> Der Kanton ordnet die TS im Einzelfall zu.
 
-c.
+<sup>2</sup> Er bezeichnet die Gebiete nach Artikel 24 Absatz 2.
 
-im Gelände als wichtige Orientierungshilfe dienen.
+### 2. Abschnitt: Genauigkeit
 
-2 In begründeten Fällen kann die V+D Objekte nach Absatz 1 Buchstabe a von der
+###### Art. 27 Grundsatz
 
-Erhebungspflicht befreien.
+Die Anforderungen an die Genauigkeit der Punkte der amtlichen Vermessung sind als mittlere Fehler (Standardabweichungen) definiert und beziehen sich auf die Anschlusspunkte. Sie gelten für Neuberechnungen.
 
-34
-35
+###### Art. 28[^57] Informationsebene «Fixpunkte»
 
-6
+<sup>1</sup> Die absolute Lagegenauigkeit (grosse Halbachse der Konfidenzellipse [mittlere Fehlerellipse MFA, 1 Sigma] in cm) beträgt:
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+| Punktkategorie | TS1 | TS2 | TS3 | TS4 | TS5 |
+|---|---|---|---|---|---|
+| LFP2 | 3 | 3 | 3 | 8 | 8 |
+| LFP3 | * | 5 | 5 | 10 | 10 |
+| HFP 1/2/3** | * | 10 | 20 | 50 | 100 |
+| * gemäss kantonalen Vorschriften, mindestens aber wie TS2 |  |  |  |  |  |
+| ** gemäss Genauigkeitsanforderungen für die Informationsebenen «Bodenbedeckung» und «Einzelobjekte» |  |  |  |  |  |
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> Die Höhengenauigkeit (Standardabweichung [mittlerer Fehler, 1 Sigma] für die Höhe MFH in cm) beträgt:
 
-211.432.21
+| Punktkategorie | TS1 | TS2 | TS3 | TS4 | TS5 |
+|---|---|---|---|---|---|
+| LFP2 | 4,5 | 4,5 | 4,5 | 12 | 12 |
+| LFP3** | * | 7,5 | 7,5 | 15 | 15 |
+| HFP2 (nivelliert) | * | 0,5 | 0,5 | – | – |
+| HFP2 (GNSS) | 3,0 | 3,0 | 4,0 | 5,0 | – |
+| HFP3 | * | 0,5 | – | – | – |
+| * gemäss kantonalen Vorschriften, mindestens aber wie TS2 |  |  |  |  |  |
+| ** sofern keine HFP3 vorhanden sind |  |  |  |  |  |
 
-3 Für Objekte, die den Kriterien nach Absatz 1 nicht entsprechen, gelten die Arti-
+<sup>3</sup> Die erreichten Genauigkeiten sind rechnerisch nach der Methode der kleinsten Quadrate nachzuweisen. Sie dürfen die Werte nach den Absätzen 1 und 2 nicht überschreiten.
 
-kel 13–23.
-Art. 11
+<sup>4</sup> Als Toleranzwert für die Beurteilung einzelner Koordinaten- resp. Höhenwidersprüche gilt der dreifache Betrag der Werte nach den Absätzen 1 und 2.
 
-Geometrische Voraussetzungen
+###### Art. 29 Informationsebenen «Bodenbedeckung» sowie «Einzelobjekte»[^58]
 
-1 Als linienförmige geometrische Elemente sind der Kreisbogen und die Gerade zu-
+<sup>1</sup> Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände exakt definierten Punkt, insbesondere Gebäudeecke, Mauerpunkt:
 
-gelassen.
-2 Kreisbogen
+| TS2 | TS3 | TS4 | TS5 |
+|---|---|---|---|
+| 10 | 20 | 50 | 100 |
 
-und Gerade von gleichen Objekten dürfen sich wie folgt über-
+<sup>2</sup> Bei Objekten, die im Gelände nicht genau festgelegt werden können, entspricht die Lagegenauigkeit der Feststellungsgenauigkeit.[^59]
 
-schneiden:
-a.
-b.36
-c.
-d.
-e.37
+<sup>3</sup> Die Lagegenauigkeit *a priori* der Mess- und Berechnungsmethode ist nachzuweisen.
 
-Art. 12
+###### Art. 30[^60] Informationsebene «Höhen»
 
-innerhalb der Informationsebene «Bodenbedeckung»:
-innerhalb der Informationsebene «Einzelobjekte»:
-innerhalb der Informationsebene «Nomenklatur»:
-innerhalb der Informationsebene «Liegenschaften»:
-innerhalb der Informationsebene «administrative Einteilungen»:
-–
-generell:
-–
-Themen «Nummerierungsbereiche» und
-«Planeinteilungen» sowie alle Hoheitsgrenzen:
+<sup>1</sup> In den Gebieten bis 2000 m über Meer der TS 2–4 beträgt die Höhengenauigkeit des DTM für im Gelände genau definierte Terrains, beispielsweise Strassen: 80 cm (Standardabweichung 1σ).
 
-5 cm;
-5 cm;
-20 cm;
-5 cm;
-20 cm,
-5 cm.
+<sup>2</sup> In den Gebieten bis 2000 m über Meer der TS 2–4 beträgt die Höhengenauigkeit des DTM für im Gelände nicht genau definierte Terrains, beispielsweise steile Terrains oder Waldböden: 200 cm (Standardabweichung 1σ).
 
-Zusammenlegung von Linien
+<sup>3</sup> In den Gebieten über 2000 m über Meer und in den Gebieten der TS 5 beträgt die Höhengenauigkeit des DTM: 10 m (Standardabweichung 1σ).
 
-1 Linien von verschiedenen Objekten aus verschiedenen Informationsebenen dürfen
+<sup>4</sup> Die Differenz zwischen einer direkt gemessenen Höhe und dem entsprechenden, aus dem DTM abgeleiteten Wert darf höchstens den dreifachen Betrag der Standardabweichung nach den Absätzen 1–3 aufweisen.
 
-bei der Erhebung zusammengelegt werden, wenn sie innerhalb des dreifachen Genauigkeitswertes nach Artikel 29 liegen.
-2 Linien
+###### Art. 31 Informationsebenen «Liegenschaften» und «Rohrleitungen»
 
-der Informationsebene «Liegenschaften» und Linien der Informationsebenen «Bodenbedeckung» und «Einzelobjekte», die im Gelände aus exakt definierten Punkten bestehen, dürfen nicht zusammengelegt werden.38
+<sup>1</sup> Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände exakt definierten Punkt:
 
-2. Abschnitt: Informationsebene «Bodenbedeckung»
-Art. 13
+| TS2 | TS3 | TS4 | TS5 |
+|---|---|---|---|
+| 3.5 | 7 | 15 | 35 |
 
-Minimalfläche
+<sup>2</sup> Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände nicht exakt definierten Grenzpunkt längs Strassenrändern, Bachufern, Kreten, usw.:
 
-1 Zu erheben sind Flächen, die ungefähr folgende Mindestgrösse aufweisen:
+| TS2 | TS3 | TS4 | TS5 |
+|---|---|---|---|
+| 20 | 35 | 75 | 150 |
 
-a.
-b.
-c.
+<sup>3</sup> Die Genauigkeit der Mess- und Berechnungsmethode und die *a posteriori* erreichte Lagegenauigkeit sind für jeden Punkt rechnerisch nachzuweisen.
 
-TS 2
-TS 3
-TS 4 und 5
+<sup>4</sup> Als Toleranzgrenze für die Beurteilung einzelner Widersprüche gilt die dreifache Standardabweichung, welche sich aus den Absätzen 1 oder 2 ergeben.
 
->100 m2
->1000 m2
->2500 m2
+###### Art. 32[^61] Informationsebene «Hoheitsgrenzen»[^62]
 
-2 Vorbehalten bleiben die Artikel 14 Absatz 2 und 21.
+Für die Hoheitsgrenzen gelten die gleichen Genauigkeitsanforderungen wie für die Informationsebene «Liegenschaften».
 
-Art. 14
+### 3. Abschnitt: Zuverlässigkeit
 
-Gebäude
+###### Art. 33[^63] Grundsatz
 
-1 Gebäude sind auf Dauer angelegte, mit dem Boden fest verbundene Bauten, die im
+<sup>1</sup> Messungen und Berechnungen sind so durchzuführen, dass jeder einzelne Punkt durch unabhängige überschüssige Bestimmungsstücke genügend vor groben Fehlern geschützt ist.
 
-weitesten Sinn der wohnlichen, gewerblichen oder industriellen Nutzung dienen.
-36
-37
-38
+<sup>2</sup> Zum Schutz vor systematischen Fehlern müssen die Instrumente periodisch geprüft und geeicht werden.
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>3</sup> Die Zuverlässigkeit ist für alle Punkte der Informationsebenen «Fixpunkte» (ohne Lagegenauigkeit der HFP), «Liegenschaften» und «Hoheitsgrenzen» sowie für Einzelpunkte nach Artikel 8 Absatz 4 nachzuweisen.
 
-7
+###### Art. 34 Informationsebene «Fixpunkte»
 
-211.432.21
+Die äussere Zuverlässigkeit jedes einzelnen Punktes ist durch geeignete statistische Kenngrössen nachzuweisen. Verfälschungen der Ergebnisse durch nicht erkennbare grobe Fehler dürfen den dreifachen Wert für die in Artikel 28 festgelegte Lage- bzw. Höhengenauigkeit nicht überschreiten.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 35 Informationsebene «Liegenschaften»
 
-2 Die Gebäudefläche wird durch die Hauptfassadenteile mit der jeweils äusseren
+Die äussere Zuverlässigkeit jedes einzelnen Punktes ist durch geeignete Kenngrössen nachzuweisen. Verfälschungen der Ergebnisse durch nicht erkennbare grobe Fehler dürfen den fünffachen Wert für die in Artikel 31 Absätze 1 und 2 festgelegte Lagegenauigkeit nicht überschreiten.
 
-grössten vertikalen Fläche gebildet. Fassadenversetzungen von mehr als 10 cm in
-den Toleranzstufen 2 und 3 und 50 cm in der Toleranzstufen 4 und 5 sind zu erheben. Details entlang von Fassaden, wie Erker, Pfeiler oder weitere Vor- und Rücksprünge, sind zu erheben, wenn sie grösser sind als 50 cm bei der TS 2 und 100 cm
-bei den TS 3, 4 und 5.39
-Art. 15
-
-Befestigte Flächen
-
-Als befestigt gelten künstlich hergerichtete Flächen, insbesondere asphaltierte, betonierte, bekieste, gemergelte oder mit Steinen oder Platten belegte Flächen. Bei den
-befestigten Flächen werden insbesondere folgende Objekte unterschieden:
-a.
-
-Objekt «Strasse/Weg»: Flächen mit Erschliessungsfunktionen für den Fussgänger- und/oder den Fahrzeugverkehr, wie Strassen (eingeschlossen Parkstreifen), Flurwege, Waldwege, Walderschliessungsstrassen, unbefestigte
-Wege (verdichtete Bodenflächen) und deren Abschlüsse wie Rinnsteine,
-Stellsteine. Gartenwege, die nicht von öffentlichem Interesse sind, werden
-nicht erhoben.
-
-b.
-
-Objekt «Bahn»: Das gesamte Geleisegebiet bis zum Übergang in andere Bodenbedeckungsarten, eingeschlossen die Kofferung, die mit Schotter, Kies
-oder Sand belegten Flächen und die Bahnsteige, die zwischen oder neben
-den Geleisen liegen.
-
-c.
-
-Objekt «Flugplatz»: Künstlich befestigte Pisten, Rollwege und Abstellflächen für Flugzeuge.
-
-d.
-
-Objekt «Wasserbecken»: Die künstlichen Anlagen samt Umrandung, insbesondere Schwimm- und Sprungbecken öffentlicher Badeanstalten, Bassins
-(auf öffentlichem und privatem Grund), Klärbecken von Abwasserreinigungsanlagen, Feuerweiher.
-
-e.
-
-Objekt «übrige befestigte Flächen»: Alle Flächen, die die Anforderungen
-nach dem ersten Absatz dieser Bestimmung erfüllen, keine Objekte nach den
-Buchstaben a–d dieser Bestimmung sind und die Minimalfläche nach Artikel 13 übersteigen, insbesondere die dem Fahrzeugverkehr dienenden Parkplätze, Verkehrserschliessungen zu Gebäuden, Abstell-, Rast- und Vorplätze
-oder Sportanlagen.
-
-Art. 16
-
-Humusierte Flächen
-
-1 Humusierte
-
-Flächen umfassen den gewachsenen Boden ohne die bestockten
-
-Flächen.
-2 Zum Objekt «übrige Intensivkulturen» gehören insbesondere Obstkulturen oder
-
-Gärtnereien.
-
-39
-
-8
-
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-3 Zum Objekt «Gartenanlagen» gehören insbesondere Freizeitgärten, Parkanlagen,
-
-Kinderspielplätze, Gebüsche, Gartenbestockungen, Gartengebüsche, Rasen, Hausumschwung.
-4 Zum Objekt «übrige humusierte Fläche» gehören insbesondere Grünstreifen bei
-
-Verkehrsanlagen oder Bachborde.
-Art. 17
-
-Gewässer
-
-1 Gewässer umfassen alle Wasserflächen ohne die künstlichen Wasserbecken.
-2 Zum
-
-Objekt «fliessendes Gewässer» gehören insbesondere Flüsse, Bäche und
-Kanäle, und zum Objekt «stehendes Gewässer» gehören insbesondere Seen und
-Weiher. Geometrisch werden diese in der Regel bei unbefestigten Ufern nach der an
-der Bodenbeschaffenheit erkennbaren Abgrenzung und bei befestigten Ufern nach
-der Befestigung abgegrenzt. Angrenzende Uferbefestigungen sind ihren Bodenbedeckungsarten zuzuordnen.
-
-3 Zum Objekt «Schilfgürtel» gehören die mit Schilf bedeckten Flächen, die den
-
-Übergang zwischen dem offenen Gewässer und der landseitigen Bodenbedeckung
-bilden. In der Gewässerfläche stehende isolierte Schilfbestände werden nicht erhoben.
-Art. 18
-
-Bestockte Flächen
-
-1 Bestockte Flächen umfassen den Wald im Sinne von Artikel 2 Absatz 1 des Bun-
-
-desgesetzes vom 4. Oktober 199140 über den Wald (Waldgesetz, WaG).
-2 Flächen, für die eine Aufforstungspflicht besteht (Art. 2 Abs. 2 Bst. c WaG), gelten
-
-als projektierte Objekte.
-3 Die geometrische Abgrenzung des Waldes hat bei Bedarf mit den zuständigen
-
-Forstorganen zu erfolgen.
-4 Grossflächige Windschutzhecken im nicht überbauten Gebiet sind als bestockte
-
-Flächen zu erheben.
-5 Zum Objekt «übrige bestockte Flächen» gehören insbesondere Weidwald, Parkan-
-
-lagen mit Bäumen, Bestockungen von Ufer- und Bachzonen, die Mischzonen zwischen Wald und Weide/Fels/Geröll und Übergangszonen bei der klimatischen
-Waldgrenze, bei denen weniger als 50 Prozent der Fläche durch Baumkronen abgedeckt ist.
-Art. 19
-
-Vegetationslose Flächen
-
-1 Als vegetationslos gelten die land- und forstwirtschaftlich nicht nutzbaren Flächen.
-2 Zum Objekt «übrige vegetationslose Flächen» gehören die Mischzonen zwischen
-
-Gras und Fels/Geröll, insbesondere verbuschte Flächen, verfelste Flächen, Übergangszonen bei der klimatischen Pflanzengrenze.
-
-40
-
-SR 921.0
-
-9
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3. Abschnitt: Informationsebene «Einzelobjekte»41
-Art. 2042
-
-Verhältnis zur Informationsebene «Bodenbedeckung»
-
-Die Informationsebene «Einzelobjekte» umfasst Objekte, die Merkmale der Bodenbedeckung enthalten, aufgrund ihrer Eigenschaft oder Ausdehnung aber keine oder
-nur eine unwesentliche flächenmässige Bedeutung haben.
-Art. 21
-
-Objekte
-
-Der Informationsebene «Einzelobjekte» sind Objekte insbesondere zuzuordnen,
-wenn:43
-a.
-
-sie nicht als Gebäude nach Artikel 14 gelten, beispielsweise unterirdische
-Gebäude, Erker oder Balkone;
-
-b.
-
-die Abgrenzung als Fläche nicht eindeutig möglich ist oder die Aufnahme
-als Flächenobjekt einen unverhältnismässigen Aufwand bringen würde, beispielsweise bei Rinnsalen, Trampelpfaden, unregelmässig verlaufenden
-Fusswegen und Bachläufen oder Bergbächen;
-
-c.
-
-sie linienhaft ausgeprägt sind, beispielsweise Geleiseachsen; oder
-
-d.
-
-sie im Plan für das Grundbuch durch Symbole dargestellt werden, beispielsweise wichtige Einzelbäume.
-
-4. Abschnitt: Informationsebene «Höhen»
-Art. 22
-
-Begriff und Inhalt
-
-Die Informationsebene «Höhen» wird durch ein flächendeckendes digitales
-Terrainmodell (DTM) gebildet und beinhaltet:
-a.
-
-Bruchkanten, wie klar definierte Geländebrüche, Kreten, Seekonturen, Mauern oder Böschungskanten;
-
-b.
-
-Strukturlinien, wie sanfte Neigungsübergänge, «Rücken» oder Einschnitte;
-und
-
-c.
-
-ausgewählte Einzelpunkte.
-
-Art. 23
-
-Detaillierungsgrad
-
-1 In überbauten Bauzonen ist das Gelände mit Bruchkanten nur längs Strassen und
-
-Wegen und bei grösseren Geländestufen sowie – ausserhalb der Strassen – mit denjenigen Einzelpunkten zu erheben, die für die Charakterisierung des Geländes erforderlich sind.
-41
-42
-43
-
-10
-
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-2 In nicht überbauten Bauzonen und in Land- und Forstwirtschaftsgebieten ist das
-
-Gelände mit allen markanten Bruchkanten und Strukturlinien sowie mit denjenigen
-Einzelpunkten zu erheben, die für die Charakterisierung des Geländes erforderlich
-sind.44
-3 Im Sömmerungsgebiet und in unproduktiven Gebieten ist das Gelände grob detail-
-
-liert – Bruchkanten nur längs Strassen, Wegen und bei grösseren Geländestufen – zu
-erheben. Es sind nur wenige Einzelpunkte zu erheben. Dabei sind bestehende Produkte zu übernehmen, soweit sie die Anforderungen nach Artikel 30 erfüllen.45
-
-3. Kapitel: Genauigkeit und Zuverlässigkeit
-1. Abschnitt: Toleranzen
-Art. 24
-
-Grundsatz
-
-Die Genauigkeits- und Zuverlässigkeitsanforderungen richten sich nach den Toleranzstufen.
-Art. 25
-
-Mindestanforderung der TS 1
-
-1 Die Anforderungen
-
-der TS 1 (Stadtgebiete) müssen mindestens diejenigen der
-
-TS 2 erfüllen.
-2 Artikel 28 bleibt vorbehalten.
-
-Art. 26
-
-Zuordnung
-
-Der Kanton ordnet die Toleranzstufen im Einzelfall zu.
-
-2. Abschnitt: Genauigkeit
-Art. 27
-
-Grundsatz
-
-Die Anforderungen an die Genauigkeit der Punkte der amtlichen Vermessung sind
-als mittlere Fehler (Standardabweichungen) definiert und beziehen sich auf die Anschlusspunkte. Sie gelten für Neuberechnungen.
-Art. 28
-
-Informationsebene «Fixpunkte»
-
-1 Die Lagegenauigkeit (Standardabweichung in cm) der LFP2 und der LFP3 wird
-
-nach folgender Formel bestimmt:
-
-44
-45
-
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-11
-
-211.432.21
-
-LFP2
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-TS1
-
-TS2
-
-0.7+s46
-
-1.7+2s
-1.8+5.7 s′ 47
-
-LFP3
-
-TS3
-
-TS4
-
-TS5
-
-1.7+2s
-
-3.3+2s
-
-3.3+2s
-
-1.8+5.7 s′
-
-3.5+10.6 s′ 3.5+10.6 s′ 48
-
-1bis Die Lagegenauigkeit (Standardabweichung in cm) der Höhenfixpunkte (HFP1,
-
-HFP2, HFP3) entspricht der Lagegenauigkeit für einen im Gelände exakt definierten
-Punkt der Informationsebenen «Bodenbedeckung» oder «Einzelobjekte».49
-2 Die Höhengenauigkeit (Standardabweichung in cm) der LFP2 und der LFP3 sowie
-
-der HFP2 und der HFP3 wird nach folgender Formel bestimmt:
-
-LFP2
-LFP350
-HFP2
-HFP3
-
-TS1
-
-TS2
-
-TS3
-
-TS4
-
-TS5
-
-1.7+2s
-
-1.7+2.7s
-5+8s"
-0.03+0.3s
-2s
-
-1.7+2.7s
-5+8s"
-0.03+0.3s
-
-3.3+2.7s
-10+15s"
-
-3.3+2.7s
-10+15s"
-
-3 Die a posteriori erreichten Genauigkeiten sind rechnerisch nach der Methode der
-kleinsten Quadrate nachzuweisen. Sie dürfen die Werte gemäss Absatz 1 und/oder 2
-nicht überschreiten (grosse Halbachse der mittleren Fehlerellipse MFA für die Lage
-und mittlerer Höhenfehler MFH für die Höhe).
-4 Als Toleranzgrenze für die Beurteilung einzelner Widersprüche gilt die dreifache
-
-Standardabweichung, welche sich aus den Formeln nach den Absätzen 1 und 2 berechnet.
-Informationsebenen «Bodenbedeckung» sowie «Einzelobjekte»51
-
-Art. 29
-
-1 Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände
-
-exakt definierten Punkt, insbesondere Gebäudeecke, Mauerpunkt:
-TS2
-
-TS3
-
-TS4
-
-TS5
-
-10
-
-20
-
-50
-
-100
-
-2 Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände
-
-nicht exakt definierten Punkt, insbesondere Wald-, Wiesen- oder Weiderand:
-TS2
-
-TS3
-
-TS4
-
-TS5
-
-25
-
-50
-
-100
-
-200
-
-46
-47
-48
-49
-50
-51
-
-12
-
-s = Distanz in Kilometern zwischen zwei beliebigen benachbarten Punkten.
-s' = Distanz in Kilometern zwischen dem betreffenden Punkt und dem nächsten
-Anschlusspunkt.
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Sofern keine kommunalen HFP vorhanden sind.
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-3 Die
-
-Lagegenauigkeit a priori der Mess- und Berechnungsmethode ist nachzuweisen.
-Art. 30
-
-Informationsebene «Höhen»
-
-1 In der TS 2 beträgt die Höhengenauigkeit (Standardabweichung in cm) für einen
-
-im Gelände exakt definierten Punkt (beispielsweise Strassenpunkt) 20 cm. Für die
-anderen Punkte richtet sich die Höhengenauigkeit nach Absatz 2.
-2 In den TS 2, 3 und 4 beträgt die Höhengenauigkeit (Standardabweichung in m) für
-
-einen im Gelände nicht exakt definierten Punkt: 1+3.5 tg α52
-
-3 Die Differenz zwischen einer direkt gemessenen Höhe und dem entsprechenden,
-
-aus dem digitalen Geländemodell abgeleiteten Wert, darf höchstens die dreifache
-Standardabweichung nach den Absätzen 1 und 2 betragen.
-4 In der TS 5 ist die Höhengenauigkeit des DHM 25 massgebend.
-
-Art. 31
-
-Informationsebenen «Liegenschaften» und «Rohrleitungen»
-
-1 Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände
-
-exakt definierten Punkt:
-TS2
-
-TS3
-
-TS4
-
-TS5
-
-3.5
-
-7
-
-15
-
-35
-
-2 Die Lagegenauigkeit (Standardabweichung in cm) beträgt für einen im Gelände
-
-nicht exakt definierten Grenzpunkt längs Strassenrändern, Bachufern, Kreten, usw.:
-TS2
-
-TS3
-
-TS4
-
-TS5
-
-20
-
-35
-
-75
-
-150
-
-3 Die Genauigkeit der Mess- und Berechnungsmethode und die a posteriori erreichte Lagegenauigkeit sind für jeden Punkt rechnerisch nachzuweisen.
-4 Als Toleranzgrenze für die Beurteilung einzelner Widersprüche gilt die dreifache
-
-Standardabweichung, welche sich aus den Absätzen 1 oder 2 ergeben.
-Art. 3253
-
-Informationsebene «administrative Einteilungen»
-
-Für die Hoheitsgrenzen gelten die gleichen Genauigkeitsanforderungen wie für die
-Informationsebene «Liegenschaften».
-
-52
-53
-
-α = Winkel der mittleren Neigung in gon.
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-13
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3. Abschnitt: Zuverlässigkeit
-Art. 33
-
-Grundsatz
-
-1 Die Zuverlässigkeit ist für alle Punkte der Informationsebenen «Fixpunkte», «Lie-
-
-genschaften» und für die Hoheitsgrenzen der Informationsebene «administrative
-Einteilungen» sowie für Einzelpunkte nach Artikel 8 Absatz 4 nachzuweisen.54
-2 Messungen und Berechnungen sind so durchzuführen, dass jeder einzelne Punkt
-
-durch unabhängige, überschüssige Bestimmungsstücke genügend vor groben Fehlern geschützt ist.
-3 Zum Schutz vor systematischen Fehlern sind die Instrumente periodisch zu prüfen
-und zu eichen.
-
-Art. 34
-
-Informationsebene «Fixpunkte»
-
-Die äussere Zuverlässigkeit jedes einzelnen Punktes ist durch geeignete statistische
-Kenngrössen nachzuweisen. Verfälschungen der Ergebnisse durch nicht erkennbare
-grobe Fehler dürfen den dreifachen Wert für die in Artikel 28 festgelegte Lagebzw. Höhengenauigkeit nicht überschreiten.
-Art. 35
-
-Informationsebene «Liegenschaften»
-
-Die äussere Zuverlässigkeit jedes einzelnen Punktes ist durch geeignete Kenngrössen nachzuweisen. Verfälschungen der Ergebnisse durch nicht erkennbare grobe
-Fehler dürfen den fünffachen Wert für die in Artikel 31 Absätze 1 und 2 festgelegte
-Lagegenauigkeit nicht überschreiten.
-Art. 3655
-
-Informationsebene «administrative Einteilungen»
+###### Art. 36[^64] Informationsebene «Hoheitsgrenzen»[^65]
 
 Für die Hoheitsgrenzen gelten die gleichen Anforderungen wie für die Informationsebene «Liegenschaften».
 
-4. Kapitel: Erneuerung
-Art. 37
+## 4. Kapitel: Erneuerung
 
-Grundsätze
+###### Art. 37 Grundsätze
 
-1 Die Erneuerung dient dazu, aus definitiv anerkannten Vermessungen alter Ord-
+<sup>1</sup> Die Erneuerung dient dazu, aus definitiv anerkannten Vermessungen alter Ordnung die Bestandteile der amtlichen Vermessung neuer Ordnung zu erstellen.
 
-nung die Bestandteile der amtlichen Vermessung neuer Ordnung zu erstellen.
-2 Es sind alle brauchbaren Bestandteile der Vermessung alter Ordnung beizuziehen
-und zu verwenden und nach den Vorschriften dieser Verordnung zu ergänzen und
-zu aktualisieren.
+<sup>2</sup> Es sind alle brauchbaren Bestandteile der Vermessung alter Ordnung beizuziehen und zu verwenden und nach den Vorschriften dieser Verordnung zu ergänzen und zu aktualisieren.
 
-54
-55
+<sup>3</sup> Die Bestimmungen über Definitionen und Detaillierungsgrad (Art. 10–23) sowie über die Genauigkeit und Zuverlässigkeit (Art. 27–36) sind unter Vorbehalt der Artikel 38–41 einzuhalten.
 
-14
+###### Art. 38 Informationsebene «Fixpunkte»
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>1</sup> Die Einhaltung der Genauigkeits- und Zuverlässigkeitsanforderungen nach neuer Ordnung muss aufgrund der vorhandenen Unterlagen des anerkannten Vermessungswerks nachgewiesen werden können. Andernfalls sind ergänzende Messungen und Berechnungen durchzuführen.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> Fehlende Attribute sind zu ergänzen.
 
-211.432.21
+<sup>3</sup> Die Dichte der bestehenden Fixpunkte ist den Anforderungen nach Artikel 49 anzupassen. Fehlende oder beschädigte Fixpunktzeichen sind wiederherzustellen, soweit sie übernommen werden. Sekundäre Fixpunktzeichen sind anzubringen, soweit sie notwendig sind.
 
-3 Die Bestimmungen über Definitionen und Detaillierungsgrad (Art. 10–23) sowie
+<sup>4</sup> Bei der etappenweisen Erneuerung der Informationsebenen sind diejenigen Fixpunkte zu erneuern, die für die Erneuerung der Daten der Etappe und deren Nachführung notwendig sind.
 
-über die Genauigkeit und Zuverlässigkeit (Art. 27–36) sind unter Vorbehalt der
-Artikel 38–41 einzuhalten.
-Art. 38
+###### Art. 39 Informationsebene «Liegenschaften»
 
-Informationsebene «Fixpunkte»
+<sup>1</sup> Die Einhaltung der Genauigkeits- und Zuverlässigkeitsanforderungen nach neuer Ordnung kann aufgrund der vorhandenen Unterlagen des anerkannten Vermessungswerks nachgewiesen werden. Als Unterlagen dienen insbesondere Feldbücher, Feldblätter, Berechnungen, Handrisse und Grundbuchpläne.
 
-1 Die Einhaltung der Genauigkeits- und Zuverlässigkeitsanforderungen nach neuer
+<sup>2</sup> Fehlende oder beschädigte Grenzpunktzeichen müssen nicht wiederhergestellt werden.
 
-Ordnung muss aufgrund der vorhandenen Unterlagen des anerkannten Vermessungswerks nachgewiesen werden können. Andernfalls sind ergänzende Messungen
-und Berechnungen durchzuführen.
-2 Fehlende Attribute sind zu ergänzen.
-3 Die Dichte der bestehenden Fixpunkte ist den Anforderungen nach Artikel 49 an-
+###### Art. 40 Informationsebenen «Bodenbedeckung» und «Einzelobjekte»[^66]
 
-zupassen. Fehlende oder beschädigte Fixpunktzeichen sind wiederherzustellen, soweit sie übernommen werden. Sekundäre Fixpunktzeichen sind anzubringen, soweit
-sie notwendig sind.
-4 Bei der etappenweisen Erneuerung der Informationsebenen sind diejenigen Fix-
+<sup>1</sup> Fehlende Objekte sind zu ergänzen, überflüssige zu entfernen.
 
-punkte zu erneuern, die für die Erneuerung der Daten der Etappe und deren Nachführung notwendig sind.
-Art. 39
+<sup>2</sup> Zur Ergänzung dienen vorhandene aktuelle Unterlagen des anerkannten Vermessungswerks sowie weitere geeignete Unterlagen, beispielsweise Luftbilder oder Ausführungspläne.
 
-Informationsebene «Liegenschaften»
+###### Art. 41 Informationsebene «Nomenklatur»
 
-1 Die Einhaltung der Genauigkeits- und Zuverlässigkeitsanforderungen nach neuer
+<sup>1</sup> Wird die Nomenklatur überarbeitet, so ist das Vorgehen mit der Nomenklaturkommission zu vereinbaren.
 
-Ordnung kann aufgrund der vorhandenen Unterlagen des anerkannten Vermessungswerks nachgewiesen werden. Als Unterlagen dienen insbesondere Feldbücher,
-Feldblätter, Berechnungen, Handrisse und Grundbuchpläne.
-2 Fehlende oder beschädigte Grenzpunktzeichen müssen nicht wiederhergestellt
-werden.
+<sup>2</sup> Wird die Nomenklatur anlässlich der Erneuerung nicht überarbeitet, so werden die im Zeitpunkt der Erneuerung gültigen, von der Nomenklaturkommission bereits früher genehmigten Nomenklaturen übernommen.
 
-Art. 40
+# 3. Titel: Normierte Datenbeschreibung der amtlichen Vermessung und AVS[^67]
 
-Informationsebenen «Bodenbedeckung» und «Einzelobjekte»56
+## 1. Kapitel:[^68] Allgemeines
 
-1 Fehlende Objekte sind zu ergänzen, überflüssige zu entfernen.
-2 Zur Ergänzung dienen vorhandene aktuelle Unterlagen des anerkannten Vermes-
+###### Art. 42 Definition
 
-sungswerks sowie weitere geeignete Unterlagen, beispielsweise Luftbilder oder
-Ausführungspläne.
-Art. 41
+<sup>1</sup> Zur Beschreibung des Datenmodells der amtlichen Vermessung dient die Beschreibungssprache INTERLIS gemäss den Schweizer Normen SN 612030 (Ausgabe 1998) und SN 612031 (Ausgabe 2006)[^69].[^70]
 
-Informationsebene «Nomenklatur»
+<sup>2</sup> Die AVS wird definiert durch das in INTERLIS beschriebene Datenmodell der amtlichen Vermessung (Anhang A) sowie die Beschreibung des entsprechenden Transferformats anhand des INTERLIS-Compilers.
 
-1 Wird die Nomenklatur überarbeitet, so ist das Vorgehen mit der Nomenklatur-
+###### Art. 43 Kantonale Erweiterungen des Datenmodells des Bundes
 
-kommission zu vereinbaren.
-2 Wird die Nomenklatur anlässlich der Erneuerung nicht überarbeitet, so werden die
+Der Kanton hat seine Erweiterungen in der Datenbeschreibungssprache INTERLIS zu beschreiben.
 
-im Zeitpunkt der Erneuerung gültigen, von der Nomenklaturkommission bereits früher genehmigten Nomenklaturen übernommen.
+## 2. Kapitel: Datenaustausch
 
-56
+###### Art. 44 Grundsatz
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>1</sup> Wer Daten von der amtlichen Vermessung beziehen will, hat das Recht, sie über die AVS zu erhalten.
 
-15
+<sup>2</sup> Wer Daten für die amtliche Vermessung liefert, hat das Recht, dass sie über die AVS übernommen werden.
 
-211.432.21
+<sup>3</sup> Für den Datenaustausch sind die Medien, die Zeichensätze und die Protokolle zu vereinbaren.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 45 AVS-Tauglichkeit
 
-3. Titel:
-Normierte Datenbeschreibung der amtlichen Vermessung und AVS57
-1. Kapitel:58 Allgemeines
-Art. 42
+<sup>1</sup>
 
-Definition
+Die Informatiksysteme, die für den Datenaustausch in der amtlichen Vermessung eingesetzt werden, müssen folgende Voraussetzungen erfüllen:
 
-1 Zur
+- a. Daten von der AVS übernehmen können;
+- b. Daten auf die AVS liefern können; und
+- c. Daten von der AVS übernehmen und bearbeitet wieder auf die AVS liefern können.
 
-Beschreibung des Datenmodells der amtlichen Vermessung dient die Beschreibungssprache INTERLIS gemäss Schweizer Norm SN 612030.
-2 Die AVS wird definiert durch das in INTERLIS beschriebene Datenmodell der
-amtlichen Vermessung (Anhang A) sowie die Beschreibung des entsprechenden
-Transferformats anhand des INTERLIS-Compilers.
+<sup>2</sup> …[^71]
 
-Art. 43
+# 4. Titel: Fixpunkte
 
-Kantonale Erweiterungen des Datenmodells des Bundes
+## 1. Kapitel: Allgemeines
 
-Der Kanton hat seine Erweiterungen in der Datenbeschreibungssprache INTERLIS
-zu beschreiben.
+###### Art. 46 Definition
 
-2. Kapitel: Datenaustausch
-Art. 44
+<sup>1</sup> Fixpunkte sind Anschlusspunkte der amtlichen Vermessung, die durch Messungen und Ausgleichungsverfahren im Bezugssystem der schweizerischen Landesvermessung bestimmt und im Feld durch Fixpunktzeichen dauerhaft und eindeutig gekennzeichnet sind.
 
-Grundsatz
+<sup>2</sup> Fixpunkte sind nach Lage und/oder Höhe bestimmt.
 
-1 Wer Daten von der amtlichen Vermessung beziehen will, hat das Recht, sie über
+###### Art. 47 Gliederung
 
-die AVS zu erhalten.
-2 Wer Daten für die amtliche Vermessung liefert, hat das Recht, dass sie über die
+<sup>1</sup> Die Fixpunkte gliedern sich einerseits in solche der Landesvermessung und andererseits in solche der amtlichen Vermessung. In der Regel werden von den Lagefixpunkten (LFP) die Lage-Koordinaten und die Meereshöhe, von den Höhenfixpunkten (HFP) die Meereshöhe, mit geringer Genauigkeit auch die Lage-Koordinaten bestimmt.
 
-AVS übernommen werden.
-3 Für den Datenaustausch sind die Medien, die Zeichensätze und die Protokolle zu
-vereinbaren.
+<sup>2</sup> Die Lagefixpunkte gliedern sich in solche der Landesvermessung (Kategorie 1: LFP1) und solche der amtlichen Vermessung (Kategorie 2: LFP2 und Kategorie 3: LFP3).
 
-Art. 45
+<sup>3</sup> Die Höhenfixpunkte gliedern sich in solche der Landesvermessung (Kategorie 1: HFP1) und solche der amtlichen Vermessung (Kategorie 2: HFP2 und Kategorie 3: HFP3).
 
-AVS-Tauglichkeit
+<sup>4</sup> Weitere, nicht dauerhaft gekennzeichnete Punkte, die für Detailaufnahmen, Absteckungen und Netzversteifungen notwendig sind, müssen den gleichen Bestimmungsanforderungen genügen wie die LFP.
 
-1 Die Informatiksysteme, die für den Datenaustausch in der amtlichen Vermessung
+###### Art. 48 Zuständigkeiten
 
-eingesetzt werden, müssen folgende Voraussetzungen erfüllen:
-a.
+<sup>1</sup> Das Bundesamt für Landestopographie ist zuständig für die Ersterhebung, die Erneuerung und die Nachführung der Fixpunkte der Kategorie 1 sowie die Verifikation der Fixpunkte der Kategorie 2.[^72]
 
-Daten von der AVS übernehmen können;
+<sup>2</sup> Der Kanton ist zuständig für die Ersterhebung, die Erneuerung und die Nachführung der Fixpunkte der Kategorien 2 und 3 sowie für die Verifikation der Fixpunkte der Kategorie 3.
 
-b.
+## 2. Kapitel: Dichte und Messanordnung
 
-Daten auf die AVS liefern können; und
+###### Art. 49 Dichte der Lagefixpunkte
 
-c.
+<sup>1</sup> Die Anzahl der Lagefixpunkte pro Quadratkilometer richtet sich nach den Bedürfnissen der Nachführung im Rahmen folgender Richtwerte:
 
-Daten von der AVS übernehmen und bearbeitet wieder auf die AVS liefern
-können.
+| Gebietstyp | LFP3/km<sup>2</sup><br>(inkl. LFP2) | Durchschnittlicher<br>Punktabstand<br>(gerundete Werte)<sup>[^73]</sup> |
+|---|---|---|
+| TS 1 | 150 | 100 m |
+| TS 2 | 70 | 150 m |
+| TS 3 | 20 | 250 m |
+| TS 4 | 10 | 400 m |
+| TS 5 | 2 | 850 m |
 
-2 Die V+D sorgt für die Weiterentwicklung von INTERLIS.59
+<sup>2</sup> Die Punktdichte ist klein zu halten und soll höchstens 0.5 LFP1 und LFP2 pro Quadratkilometer betragen.[^74]
 
-57
-58
-59
+<sup>3</sup> In Gebieten mit bestehendem Fixpunktnetz ist die Punktdichte im Rahmen der Nachführung den Richtwerten nach Absatz 1 anzupassen.
 
-16
+###### Art. 50[^75] Dichte der Höhenfixpunkte
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>1</sup> Der Kanton legt die notwendige Dichte der HFP2 und HFP3 im Einzelfall fest.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> Er erstellt bei Bedarf die notwendigen HFP2.
 
-211.432.21
+###### Art. 51 Messanordnung
 
-4. Titel: Fixpunkte
-1. Kapitel: Allgemeines
-Art. 46
+<sup>1</sup> Messungen sind so anzuordnen, dass die Anforderungen an Genauigkeit und Zuverlässigkeit (Art. 28 und 34) eingehalten werden.
 
-Definition
+<sup>2</sup> Bestehende benachbarte Fixpunkte sind in die Messanordnung einzubeziehen (Prinzip der Nachbarschaft).
 
-1 Fixpunkte sind Anschlusspunkte der amtlichen Vermessung, die durch Messungen
+<sup>3</sup> Die Messanordnungen müssen so konzipiert werden, dass die Anschlusspunkte in Bezug auf Lage-Koordinaten und Meereshöhen kontrolliert sind.[^76]
 
-und Ausgleichungsverfahren im Bezugssystem der schweizerischen Landesvermessung bestimmt und im Feld durch Fixpunktzeichen dauerhaft und eindeutig gekennzeichnet sind.
-2 Fixpunkte sind nach Lage und/oder Höhe bestimmt.
+###### Art. 52 Genehmigung
 
-Art. 47
+Bei der Ersterhebung und der Erneuerung muss die Messanordnung durch die nach Artikel 48 zuständige Stelle genehmigt werden.
 
-Gliederung
+## 3. Kapitel: Anbringen der Zeichen
 
-1 Die Fixpunkte gliedern sich einerseits in solche der Landesvermessung und ande-
+###### Art. 53[^77]
 
-rerseits in solche der amtlichen Vermessung. In der Regel werden von den Lagefixpunkten (LFP) die Lage-Koordinaten und die Meereshöhe, von den Höhenfixpunkten (HFP) die Meereshöhe, mit geringer Genauigkeit auch die Lage-Koordinaten bestimmt.
-2 Die Lagefixpunkte gliedern sich in solche der Landesvermessung (Kategorie 1:
+<sup>1</sup> Jeder Fixpunkt muss vor Messbeginn im Feld an einem möglichst stabilen Standort errichtet und dauerhaft gekennzeichnet werden.
 
-LFP1) und solche der amtlichen Vermessung (Kategorie 2: LFP2 und Kategorie 3:
-LFP3).
-3 Die Höhenfixpunkte gliedern sich in solche der Landesvermessung (Kategorie 1:
+<sup>2</sup> Bei den LFP2 und den HFP2 müssen Punktprotokolle erstellt werden.
 
-HFP1) und solche der amtlichen Vermessung (Kategorie 2: HFP2 und Kategorie 3:
-HFP3).
-4 Weitere, nicht dauerhaft gekennzeichnete Punkte, die für Detailaufnahmen, Ab-
+## 4. Kapitel: Auswertungen
 
-steckungen und Netzversteifungen notwendig sind, müssen den gleichen Bestimmungsanforderungen genügen wie die LFP.
-Art. 48
+###### Art. 54 Mathematisches Modell
 
-Zuständigkeiten
+<sup>1</sup> Die Berechnung erfolgt nach der Methode der kleinsten Quadrate.
 
-1 Das Bundesamt für Landestopographie ist zuständig für die Ersterhebung, die Er-
+<sup>2</sup> Jede Messung muss mit einem realistischen mittleren Fehler *a priori* versehen werden.
 
-neuerung und die Nachführung der Fixpunkte der Kategorie 1 sowie die Verifikation
-der Fixpunkte der Kategorie 2.60
-2 Der Kanton ist zuständig für die Ersterhebung, die Erneuerung und die Nachfüh-
+<sup>3</sup> Nach erfolgter Überprüfung gelten die Anschlusspunkte (Lage/Höhe) als fehlerlos.
 
-rung der Fixpunkte der Kategorien 2 und 3 sowie für die Verifikation der Fixpunkte
-der Kategorie 3.
+###### Art. 55 Test der Messungen
 
-2. Kapitel: Dichte und Messanordnung
-Art. 49
+<sup>1</sup> Es ist der Nachweis zu erbringen, dass bei zwangsfreier Netzlagerung die standardisierten Verbesserungen den vorgegebenen Grenzwert nicht überschreiten.
 
-Dichte der Lagefixpunkte
+<sup>2</sup> Als Grenzwert für die standardisierte Verbesserung gilt der Wert 3.5. Das Irrtumsrisiko zweiter Art beträgt 5 Prozent.
 
-1 Die Anzahl der Lagefixpunkte pro Quadratkilometer richtet sich nach den Bedürf-
+###### Art. 56 Qualitätsnachweis
 
-nissen der Nachführung im Rahmen folgender Richtwerte:
-60
+<sup>1</sup> Für jeden Punkt muss in der definitiven Ausgleichung der Nachweis erbracht werden, dass die Genauigkeits- und Zuverlässigkeitsanforderungen eingehalten werden.
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>2</sup> Das Ausgleichungsprogramm muss, in Abhängigkeit der Punktkategorie und der Toleranzstufe, eine Statistik der erreichten Genauigkeits- und Zuverlässigkeitswerte liefern. Werte, die ausserhalb der Toleranz liegen, müssen speziell gekennzeichnet werden.
 
-17
+## 5. Kapitel: Meldedienst und periodische Nachführung
 
-211.432.21
+###### Art. 57 Meldedienst
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+<sup>1</sup> Das Bundesamt für Landestopographie meldet den Kantonen die an Fixpunkten der Kategorie 1 vorgenommenen Änderungen.
 
-Gebietstyp
+<sup>2</sup> Festgestellte Schäden oder Gefährdungen von Fixpunkten der Kategorie 1 sind durch die Kantone dem Bundesamt für Landestopographie zu melden.
 
-LFP3/km2
-(inkl. LFP2)
+<sup>3</sup> Die Kantone melden dem Bundesamt für Landestopografie die an Fixpunkten der Kategorie 2 vorgenommenen Änderungen.[^78]
 
-Durchschnittlicher
-Punktabstand
-(gerundete Werte) 61
+<sup>4</sup> Die Vermessungsfachleute sind verpflichtet, Beschädigungen, Veränderungen und Gefährdungen von Fixpunkten der Kategorien 1 und 2 der Vermessungsaufsicht zu melden.
 
-TS 1
-TS 2
-TS 3
-TS 4
-TS 5
-
-150
-70
-20
-10
-2
-
-100 m
-150 m
-250 m
-400 m
-850 m
-
-2 Für die LFP2 beträgt der Richtwert 1.5 Punkte pro Quadratkilometer.
-3 In Gebieten mit bestehendem Fixpunktnetz ist die Punktdichte im Rahmen der
-Nachführung den Richtwerten nach Absatz 1 anzupassen.
-
-Art. 50
-
-Dichte der Höhenfixpunkte
-
-1 Die Dichte der HFP2 ist so zu wählen, dass in jeder grösseren Ortschaft wenigstens
-
-eine Gruppe von HFP2 zur Verfügung steht.
-2 Der mittlere Punktabstand bei HFP3-Netzen beträgt 150–250 m.
-
-Art. 51
-
-Messanordnung
-
-1 Messungen sind so anzuordnen, dass die Anforderungen an Genauigkeit und Zu-
-
-verlässigkeit (Art. 28 und 34) eingehalten werden.
-2 Bestehende benachbarte Fixpunkte sind in die Messanordnung einzubeziehen
-(Prinzip der Nachbarschaft).
-3 Die Messanordnungen müssen so konzipiert werden, dass die Anschlusspunkte in
-
-Bezug auf Lage-Koordinaten und Meereshöhen kontrolliert sind.62
-Art. 52
-
-Genehmigung
-
-Bei der Ersterhebung und der Erneuerung muss die Messanordnung durch die nach
-Artikel 48 zuständige Stelle genehmigt werden.
-
-3. Kapitel: Anbringen der Zeichen
-Art. 53
-1 Jeder Fixpunkt muss vor Messbeginn im Feld an einem möglichst stabilen Standort
-errichtet und dauerhaft gekennzeichnet werden.
-
-61
-62
-
-18
-
-Bei angenommener homogener Verteilung in einem Quadratmuster.
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-2 Die Kennzeichnung besteht aus primären und eventuell sekundären Zeichen. Die
-
-primären dienen dazu, die Punkte für die weitere Benützung eindeutig zu kennzeichnen. Die sekundären bezwecken das Wiederherstellen der primären Zeichen
-mit der erforderlichen Genauigkeit im Falle einer Zerstörung oder Beschädigung.
-3 Alle LFP2 und eine Auswahl von LFP3 werden mit sekundären Zeichen versehen.
-
-Bei den HFP2 und HFP3 gibt es nur primäre Zeichen.
-4 Bei den HFP2 und HFP3 sowie den LFP2 und LFP3 mit sekundären Zeichen müs-
-
-sen Punktprotokolle erstellt werden.
-
-4. Kapitel: Auswertungen
-Art. 54
-
-Mathematisches Modell
-
-1 Die Berechnung erfolgt nach der Methode der kleinsten Quadrate.
-2 Jede Messung muss mit einem realistischen mittleren Fehler a priori versehen
-werden.
-3 Nach erfolgter Überprüfung gelten die Anschlusspunkte (Lage/Höhe) als fehlerlos.
-
-Art. 55
-
-Test der Messungen
-
-1 Es ist der Nachweis zu erbringen, dass bei zwangsfreier Netzlagerung die standar-
-
-disierten Verbesserungen den vorgegebenen Grenzwert nicht überschreiten.
-2 Als Grenzwert für die standardisierte Verbesserung gilt der Wert 3.5. Das Irrtums-
-
-risiko zweiter Art beträgt 5 Prozent.
-Art. 56
-
-Qualitätsnachweis
-
-1 Für jeden Punkt muss in der definitiven Ausgleichung der Nachweis erbracht wer-
-
-den, dass die Genauigkeits- und Zuverlässigkeitsanforderungen eingehalten werden.
-2 Das Ausgleichungsprogramm muss, in Abhängigkeit der Punktkategorie und der
-
-Toleranzstufe, eine Statistik der erreichten Genauigkeits- und Zuverlässigkeitswerte
-liefern. Werte, die ausserhalb der Toleranz liegen, müssen speziell gekennzeichnet
-werden.
-
-5. Kapitel: Meldedienst und periodische Nachführung
-Art. 57
-
-Meldedienst
-
-1 Das Bundesamt für Landestopographie meldet den Kantonen die an Fixpunkten
-
-der Kategorie 1 vorgenommenen Änderungen.
-2 Festgestellte Schäden oder Gefährdungen von Fixpunkten der Kategorie 1 sind
-
-durch die Kantone dem Bundesamt für Landestopographie zu melden.
-
-19
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3 Die Kantone liefern dem Bundesamt für Landestopographie periodisch eine Kopie
-
-der nachgeführten Punktprotokolle der Fixpunkte der Kategorie 2.
-4 Die Vermessungsfachleute sind verpflichtet, Beschädigungen, Veränderungen und
-
-Gefährdungen von Fixpunkten der Kategorien 1 und 2 der Vermessungsaufsicht zu
-melden.
-Art. 58
-
-Periodische Nachführung
+###### Art. 58 Periodische Nachführung
 
 Zur Nachführung gehört eine periodische Begehung der Fixpunkte.
 
-6. Kapitel: Sonderfälle
-Art. 5963
+## 6. Kapitel: Sonderfälle
 
-Rutschgebiete
+###### Art. 59[^79] Gebiete mit dauernden Bodenverschiebungen
 
-In Rutschgebieten nach Artikel 660a ZGB64 ist unmittelbar vor der Vermessung ein
-den spezifischen Gegebenheiten angepasstes Fixpunktnetz aufzubauen.
-Art. 60
+In Gebieten mit dauernden Bodenverschiebungen wird unmittelbar vor der Vermessung ein den spezifischen Gegebenheiten angepasstes Fixpunktnetz aufgebaut.
 
-Fixpunkte für besondere Zwecke
+###### Art. 60 Fixpunkte für besondere Zwecke
 
-Fixpunkte, die für besondere Zwecke ausserhalb der amtlichen Vermessung angelegt
-wurden, sind in die amtliche Vermessung aufzunehmen, wenn dies sinnvoll ist und
-sie deren Anforderungen erfüllen.
+Fixpunkte, die für besondere Zwecke ausserhalb der amtlichen Vermessung angelegt wurden, sind in die amtliche Vermessung aufzunehmen, wenn dies sinnvoll ist und sie deren Anforderungen erfüllen.
 
-5. Titel: Weitere Auszüge und technische Dokumentation
-1. Kapitel: Geltungsbereich und Definitionen
-Art. 61
+# 5. Titel: Auszüge und technische Dokumentation[^80]
 
-Geltungsbereich
+## 1. Kapitel: Geltungsbereich und Definitionen
 
-1 Die Bestimmungen dieses Titels gelten für die weiteren Auszüge und die techni-
+###### Art. 61 Geltungsbereich
 
-sche Dokumentation nach Artikel 9 VAV.
-2 Sie sind nicht anwendbar für den Plan für das Grundbuch und die Dokumente der
+<sup>1</sup> Die Bestimmungen dieses Titels gelten für die Auszüge und die technische Dokumentation nach Artikel 6*a* Absatz 3 VAV.[^81]
 
-provisorischen Numerisierung.
-Art. 62
+<sup>2</sup> Sie sind nicht anwendbar für den Plan für das Grundbuch und die Dokumente der provisorischen Numerisierung.
 
-Auszüge
+###### Art. 62[^82] Auszüge
 
-Als weitere Auszüge nach Artikel 9 VAV gelten der Liegenschaftsbeschrieb, der
-Mutationsplan und die Mutationstabelle sowie der Perimeterplan Rutschgebiete.
+Als Auszüge nach Artikel 6*a* Absatz 3 VAV gelten die Grundstückbeschreibung, der Mutationsplan und die Mutationstabelle sowie der Perimeterplan für Gebiete mit dauernden Bodenverschiebungen.
 
-63
-64
+###### Art. 63[^83] Technische Dokumentation
 
-20
+Als technische Dokumentation nach Artikel 6*a* Absatz 3 VAV gelten die Prüfprotokolle, die Originale der Messdokumentation, die Arbeitsunterlagen und Kontrolldokumente, der Flächenvergleich bei Erneuerung, die Planeinteilung und der Unternehmerbericht.
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-SR 210
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-Art. 63
-
-211.432.21
-
-Technische Dokumentation
-
-Als technische Dokumentation nach Artikel 9 VAV gelten die Prüfprotokolle, die
-Originalmessdokumentation, die Arbeitsunterlagen und Kontrolldokumente, der
-Flächenvergleich bei Erneuerung, die Planeinteilung und der Unternehmerbericht.
-Art. 64
-
-Erstellung und Nachführung
+###### Art. 64 Erstellung und Nachführung
 
 Anhang B bezeichnet für jede Informationsebene die Auszüge und Dokumentationen, die zu erstellen und nachzuführen sind.
 
-2. Kapitel: Auszüge für die Grundbuchführung
-Art. 65
+## 2. Kapitel: Auszüge für die Grundbuchführung
 
-Liegenschaftsbeschrieb
+###### Art. 65[^84] Grundstückbeschreibung
 
-1 Der Liegenschaftsbeschrieb umfasst:
+<sup>1</sup>
 
-a.
+Die Grundstückbeschreibung umfasst:
 
-den Gemeindenamen;
+- a. den Gemeindenamen;
+- b. die Zuordnung zur Nummer des Plans für das Grundbuch;
+- c. die Nummer und Fläche in Quadratmetern des Grundstücks oder des selbständigen und dauernden Rechtes;
+- d. eine geeignete Information über die Lokalisierung der betroffenen Objekte wie Lokal- oder Strassenname;
+- e. die Gebäudenummer oder einen anderen Identifikator für die Gebäude; und
+- f. eine Liste der Objekte der Informationsebene «Bodenbedeckung».
 
-b.
+<sup>2</sup> Die Grundstückbeschreibung ist zu datieren.
 
-die Zuordnung zur Nummer des Planes für das Grundbuch;
+<sup>3</sup> Für den elektronischen Datenaustausch zwischen der amtlichen Vermessung und dem Grundbuch gelten die Vorschriften der Technischen Verordnung des EJPD und des VBS vom 6. Juni 2007[^85] über das Grundbuch (TGBV).
 
-c.
+###### Art. 66 Mutationsplan und Mutationstabelle
 
-die Nummer und Fläche in Quadratmetern der Liegenschaft bzw. des selbständigen und dauernden Rechtes;
+<sup>1</sup> Mutationsplan und Mutationstabelle geben Auskunft über Änderungen an Objekten der Informationsebene «Liegenschaften».
 
-d.
+<sup>2</sup>
 
-eine geeignete Information über die Lokalisierung der betroffenen Objekte
-wie Lokal- oder Strassenname;
+Der Mutationsplan enthält insbesondere:
 
-e.
+- a. den Gemeindenamen und die Mutationsnummer;
+- b. den alten und neuen Zustand der betroffenen Objekte mit grafischer Kennzeichnung projektierter Änderungen;
+- c. die alten und neuen Objektnummern;
+- d. eine geeignete Information über die Lokalisierung der betroffenen Objekte wie Lokal- oder Strassenname;
+- e. die Nordrichtung, den Planmassstab; und
+- f. das Erstellungsdatum und die Unterschrift des Ingenieur-Geometers oder der Ingenieur-Geometerin.
 
-die Gebäudenummer oder einen anderen Identifikator für die Gebäude; und
+<sup>3</sup>
 
-f.
+Die Mutationstabelle enthält insbesondere:
 
-eine Liste der Objekte der Informationsebene «Bodenbedeckung».
+- a. den Gemeindenamen und die Mutationsnummer;
+- b. die flächenmässigen Zu- und Abgänge der betroffenen Objekte;
+- c. allfällige Rundungsdifferenzen und
+- d. das Erstellungsdatum und die Unterschrift des Ingenieur-Geometers oder der Ingenieur-Geometerin.
 
-2 Der Liegenschaftsbeschrieb ist zu datieren.
+<sup>4</sup> Für den elektronischen Datenaustausch zwischen der amtlichen Vermessung und dem Grundbuch gelten die Vorschriften der TGBV[^86].[^87]
 
-Art. 66
+###### Art. 67[^88] Perimeterplan für Gebiete mit dauernden Bodenverschiebungen
 
-Mutationsplan und Mutationstabelle
+Über Gebiete mit dauernden Bodenverschiebungen wird ein Perimeterplan angelegt.
 
-1 Mutationsplan und Mutationstabelle geben Auskunft über Änderungen an Objek-
+## 3. Kapitel: Technische Dokumentation
 
-ten der Informationsebene «Liegenschaften».
-2 Der Mutationsplan enthält insbesondere:
+###### Art. 68 Prüfprotokoll
 
-a.
+Es sind Prüfprotokolle zu führen, die Auskunft geben über die Prüfung und Eichung der in der amtlichen Vermessung zum Einsatz gelangenden Datenerfassungs- und Datenausgabeinstrumente.
 
-den Gemeindenamen und die Mutationsnummer;
-
-b.
-
-den alten und neuen Zustand der betroffenen Objekte mit grafischer Kennzeichnung projektierter Änderungen;
-
-c.
-
-die alten und neuen Objektnummern;
-
-d.
-
-eine geeignete Information über die Lokalisierung der betroffenen Objekte
-wie Lokal- oder Strassenname;
-
-e.
-
-die Nordrichtung, den Planmassstab; und
-
-f.
-
-das Erstellungsdatum und die Unterschrift des Ingenieur-Geometers oder der
-Ingenieur-Geometerin.
-
-21
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3 Die Mutationstabelle enthält insbesondere:
-
-a.
-
-den Gemeindenamen und die Mutationsnummer;
-
-b.
-
-die flächenmässigen Zu- und Abgänge der betroffenen Objekte;
-
-c.
-
-allfällige Rundungsdifferenzen und
-
-d.
-
-das Erstellungsdatum und die Unterschrift des Ingenieur-Geometers oder der
-Ingenieur-Geometerin.
-
-Art. 67
-
-Perimeterplan Rutschgebiete
-
-Über Rutschgebiete nach Artikel 660a ZGB65 ist ein Perimeterplan anzulegen.
-
-3. Kapitel: Technische Dokumentation
-Art. 68
-
-Prüfprotokoll
-
-Es sind Prüfprotokolle zu führen, die Auskunft geben über die Prüfung und Eichung
-der in der amtlichen Vermessung zum Einsatz gelangenden Datenerfassungs- und
-Datenausgabeinstrumente.
-Art. 69
-
-Originalmessungen
+###### Art. 69 Originalmessungen
 
 Originalmessungen sind zu dokumentieren. Die Art der Dokumentation ist freigestellt.
-Art. 7066
 
-Arbeitsunterlagen und Kontrolldokumente
+###### Art. 70[^89] Arbeitsunterlagen und Kontrolldokumente
 
-Als Arbeitsunterlagen gelten namentlich diejenigen technischen Dokumente, mit denen der Nachweis der Vollständigkeit, der Plausibilität (Richtigkeit der Daten und
-ihre widerspruchslose Einordnung im Datenbestand), der Qualität und der Konsistenz der Daten der amtlichen Vermessung nachgewiesen wird (Einpassprotokolle,
-Kontrollzeichnungen, Vektorpläne und dergleichen).
-Art. 71
+Als Arbeitsunterlagen gelten namentlich diejenigen technischen Dokumente, mit denen der Nachweis der Vollständigkeit, der Plausibilität (Richtigkeit der Daten und ihre widerspruchslose Einordnung im Datenbestand), der Qualität und der Konsistenz der Daten der amtlichen Vermessung nachgewiesen wird (Einpassprotokolle, Kontrollzeichnungen, Vektorpläne und dergleichen).
 
-Flächenvergleich bei der Erneuerung
+###### Art. 71 Flächenvergleich bei der Erneuerung
 
-Bei der Erneuerung sind die alten und neuen Liegenschaftsflächen pro Plan einander
-gegenüberzustellen und deren Differenzen und Toleranzen auszuweisen.
-Art. 72
+Bei der Erneuerung sind die alten und neuen Liegenschaftsflächen pro Plan einander gegenüberzustellen und deren Differenzen und Toleranzen auszuweisen.
 
-Planeinteilung
+###### Art. 72 Planeinteilung
 
-Für die Einteilung der Pläne für das Grundbuch ist ein kleinmassstäblicher Plan zu
-erstellen.
+Für die Einteilung der Pläne für das Grundbuch ist ein kleinmassstäblicher Plan zu erstellen.
 
-65
-66
+###### Art. 73 Unternehmerbericht
 
-22
+<sup>1</sup> Im Unternehmerbericht sind die wichtigsten, im Laufe der ausgeführten Vermessungsarbeiten getroffenen Massnahmen, Entscheidungen und Arbeitsresultate darzustellen.
 
-SR 210
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>2</sup>
 
-Technische Verordnung des VBS über die amtliche Vermessung
+Der Unternehmerbericht enthält insbesondere:
 
-Art. 73
+- a. die Ausgangslage und das Ziel der Vermessungsarbeiten;
+- b. eine Beschreibung der Vermessungsarbeiten, der Methoden und der Resultate;
+- c. Angaben zur Datenverwaltung und zur Nachführung;
+- d. Wirtschaftlichkeitsüberlegungen über die Vermessungsarbeiten;
+- e. eine Gesamtbeurteilung; und
+- f. das Aktenverzeichnis.
 
-211.432.21
+###### Art. 73a[^90] Gebühren
 
-Unternehmerbericht
+Die einheitliche Gebühr nach Artikel 38 Absatz 1 VAV für die Beglaubigung eines analogen Auszugs beträgt 50 Franken für das erste und 5 Franken für jedes weitere Exemplar.
 
-1 Im Unternehmerbericht sind die wichtigsten, im Laufe der ausgeführten Vermes-
+# 6. Titel: Landumlegungen (Art. 2 Abs. 2 VAV)
 
-sungsarbeiten getroffenen Massnahmen, Entscheidungen und Arbeitsresultate darzustellen.
-2 Der Unternehmerbericht enthält insbesondere:
+###### Art. 74 Grundsätze der vereinfachten Erhebungen
 
-a.
+Bei der Informationsebene «Fixpunkte» kann die Punktdichte und bei der Informationsebene «Liegenschaften» die Genauigkeit und Zuverlässigkeit im Rahmen der Artikel 75, 76 und 77 reduziert werden.
 
-die Ausgangslage und das Ziel der Vermessungsarbeiten;
-
-b.
-
-eine Beschreibung der Vermessungsarbeiten, der Methoden und der Resultate;
-
-c.
-
-Angaben zur Datenverwaltung und zur Nachführung;
-
-d.
-
-Wirtschaftlichkeitsüberlegungen über die Vermessungsarbeiten;
-
-e.
-
-eine Gesamtbeurteilung; und
-
-f.
-
-das Aktenverzeichnis.
-
-6. Titel: Landumlegungen (Art. 2 Abs. 2 VAV)
-Art. 74
-
-Grundsätze der vereinfachten Erhebungen
-
-Bei der Informationsebene «Fixpunkte» kann die Punktdichte und bei der Informationsebene «Liegenschaften» die Genauigkeit und Zuverlässigkeit im Rahmen der
-Artikel 75, 76 und 77 reduziert werden.
-Art. 75
-
-Informationsebene «Fixpunkte»
+###### Art. 75 Informationsebene «Fixpunkte»
 
 Die Punktdichte des Fixpunktnetzes muss den Bedürfnissen des Umlegungsverfahrens, insbesondere der Bestimmung des Perimeters, der Projektierung und Durchführung der technischen Massnahmen und der wirtschaftlichen Erhebung der übrigen Informationsebenen dienen.
-Art. 76
 
-Informationsebene «Liegenschaften» in unvermessenen Gebieten
+###### Art. 76 Informationsebene «Liegenschaften» in unvermessenen Gebieten
 
-1 In unvermessenen Gebieten sind nur diejenigen Grenzen zu vermarken, die von der
+<sup>1</sup> In unvermessenen Gebieten sind nur diejenigen Grenzen zu vermarken, die von der Landumlegung voraussichtlich nicht betroffen werden.
 
-Landumlegung voraussichtlich nicht betroffen werden.
-2 Die Kantone können die Genauigkeitsanforderungen nach Artikel 31 im Rahmen
+<sup>2</sup> Die Kantone können die Genauigkeitsanforderungen nach Artikel 31 im Rahmen der Toleranzstufen herabsetzen.
 
-der Toleranzstufen herabsetzen.
-3 Der Zuverlässigkeitsnachweis nach Artikel 35 ist nicht erforderlich.
+<sup>3</sup> Der Zuverlässigkeitsnachweis nach Artikel 35 ist nicht erforderlich.
 
-Art. 77
+###### Art. 77 Informationsebene «Liegenschaften» in vermessenen Gebieten
 
-Informationsebene «Liegenschaften» in vermessenen Gebieten
+In vermessenen Gebieten kann die Informationsebene «Liegenschaften» nach den Vorschriften über die provisorische Numerisierung (Art. 89–108) bearbeitet werden.
 
-In vermessenen Gebieten kann die Informationsebene «Liegenschaften» nach den
-Vorschriften über die provisorische Numerisierung (Art. 89–108) bearbeitet werden.
-
-23
-
-211.432.21
-
-Art. 78
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Arbeiten nach der Landumlegung
+###### Art. 78 Arbeiten nach der Landumlegung
 
 Nach der Landumlegung sind:
-a.
 
-die Grenzen der Informationsebene «Liegenschaften» abzustecken, zu verpflocken und die Grenzzeichen gemäss den Vorschriften der VAV anzubringen; und
+- a. die Grenzen der Informationsebene «Liegenschaften» abzustecken, zu verpflocken und die Grenzzeichen gemäss den Vorschriften der VAV anzubringen; und
+- b. die Daten aller Informationsebenen so zu vervollständigen, dass sie die Anforderungen an die amtliche Vermessung erfüllen.
 
-b.
+###### Art. 79 Koordination bei kombiniertem Verfahren
 
-die Daten aller Informationsebenen so zu vervollständigen, dass sie die Anforderungen an die amtliche Vermessung erfüllen.
+Die Eidgenössische Vermessungsdirektion koordiniert die Abgeltungen der vermessungstechnischen Arbeiten, wenn Vermessungen gleichzeitig mit einer land- oder forstwirtschaftlichen Landumlegung durchgeführt werden.
 
-Art. 79
+# 7. Titel: Verwaltung der amtlichen Vermessung, Archivierung und<br>Historisierung[^91]
 
-Koordination bei kombiniertem Verfahren
+## 1. Kapitel: Allgemeines
 
-Die V+D koordiniert die Abgeltungen der vermessungstechnischen Arbeiten, wenn
-Vermessungen gleichzeitig mit einer land- oder forstwirtschaftlichen Landumlegung
-durchgeführt werden.
+###### Art. 80[^92] Begriff
 
-7. Titel:
-Unterhalt der amtlichen Vermessung und Archivierung der Dokumente
-1. Kapitel: Allgemeines
-Art. 80
+Die Verwaltung der amtlichen Vermessung umfasst die organisatorischen und technischen Massnahmen zum Zweck der Datenverwaltung, der Aufbewahrung, der Archivierung, der Historisierung und der Sicherung der Bestandteile zur Erhaltung des Wertes der amtlichen Vermessung.
 
-Begriff
-
-Der Unterhalt der amtlichen Vermessung umfasst die organisatorischen und technischen Massnahmen zum Zweck der Datenverwaltung, der Aufbewahrung, der Archivierung und der Sicherung der Bestandteile zur Erhaltung des Wertes der amtlichen Vermessung.
-Art. 81
-
-Aufsicht
+###### Art. 81 Aufsicht
 
 Die Kantone überprüfen periodisch insbesondere die Datenverwaltung nach den Artikeln 83 und 84 und die Datensicherheit gemäss Artikel 85.
-Art. 82
 
-Verwaltungseinheit
+###### Art. 82 Verwaltungseinheit
 
-Die kleinste Verwaltungseinheit für Bestandteile der amtlichen Vermessung bildet
-die Gemeinde.
+Die kleinste Verwaltungseinheit für Bestandteile der amtlichen Vermessung bildet die Gemeinde.
 
-2. Kapitel: Unterhalt der Daten der amtlichen Vermessung67
-Art. 83
+## 2. Kapitel: Verwaltung der Daten der amtlichen Vermessung[^93]
 
-Datenverwaltungsdokument
+###### Art. 83 Datenverwaltungsdokument
 
-Es sind Datenverwaltungsdokumente mit folgendem Mindestinhalt zu führen und
-dauernd zu aktualisieren:
+Es sind Datenverwaltungsdokumente mit folgendem Mindestinhalt zu führen und laufend zu aktualisieren:[^94]
 
-67
+- a.[^95] Ausgangslage bei der Anlegung des numerischen Datenbestandes einer oder mehrerer Gemeinden mit einer Beurteilung der Qualität, Aktualität und Vollständigkeit der bisherigen Werke sowie mit einer Beschreibung der Dokumentation, der Archivierungs- und der Historisierungsart der bestehenden Unterlagen;
+- b. Verantwortlichkeit bei der Datenverwaltung;
+- c. Zuständigkeit für Zugriffe und Änderungen;
+- d. Übersicht über die betriebsinterne Organisation der Datennachführung;
+- e.[^96] Beschrieb der technischen Dokumentation, die bei der Durchführung der amtlichen Vermessung erstellt wurde und bei der Nachführung zu erstellen ist, sowie Angaben zu deren Archivierung und Historisierung;
+- f. Verhaltensanweisungen bei Datenfehlern und erkannten Widersprüchen im Datenbestand;
+- g. Betriebsprotokoll.
 
-24
+###### Art. 84 Kontrolle der Änderung am Datenbestand
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+<sup>1</sup> Nach Änderungen am Datenbestand hat der Verantwortliche die Vollständigkeit, Konsistenz, Plausibilität sowie die Qualität zu kontrollieren und protokollarisch festzuhalten.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+<sup>2</sup> Mindestens die Plausibilitätskontrollen nach Absatz 1 müssen automatisiert erfolgen.
 
-211.432.21
+###### Art. 85 Datensicherheit
 
-a.
+<sup>1</sup> Wer Daten der amtlichen Vermessung verwaltet, ist verpflichtet, angemessene Sicherungsmassnahmen nach anerkannten Grundsätzen und entsprechend dem jeweiligen Stand der Technik zu ergreifen.
 
-Ausgangslage bei der Anlegung des numerischen Datenbestandes einer oder
-mehrerer Gemeinden mit einer Beurteilung der Qualität, Aktualität und Vollständigkeit der bisherigen Werke sowie mit einer Beschreibung der Dokumentation und Archivierungsart der bestehenden Unterlagen;
+<sup>2</sup> Es ist ein Informatiksicherheitskonzept zu führen, dessen Inhalt sich nach der gültigen Schweizer Norm SN 612010 richtet.[^97]
 
-b.
+## 3. Kapitel: Verwaltung der übrigen Bestandteile der amtlichen Vermessung[^98]
 
-Verantwortlichkeit bei der Datenverwaltung;
-
-c.
-
-Zuständigkeit für Zugriffe und Änderungen;
-
-d.
-
-Übersicht über die betriebsinterne Organisation der Datennachführung;
-
-e.
-
-Beschrieb der technischen Dokumentation, die bei der Durchführung der
-amtlichen Vermessung erstellt wurde und bei der Nachführung zu erstellen
-ist, sowie Angaben zu deren Archivierung;
-
-f.
-
-Verhaltensanweisungen bei Datenfehlern und erkannten Widersprüchen im
-Datenbestand;
-
-g.
-
-Betriebsprotokoll.
-
-Art. 84
-
-Kontrolle der Änderung am Datenbestand
-
-1 Nach Änderungen am Datenbestand hat der Verantwortliche die Vollständigkeit,
-
-Konsistenz, Plausibilität sowie die Qualität zu kontrollieren und protokollarisch
-festzuhalten.
-2 Mindestens die Plausibilitätskontrollen nach Absatz 1 müssen automatisiert erfolgen.
-
-Art. 85
-
-Datensicherheit
-
-1 Wer
-
-Daten der amtlichen Vermessung verwaltet, ist verpflichtet, angemessene
-Sicherungsmassnahmen nach anerkannten Grundsätzen und entsprechend dem jeweiligen Stand der Technik zu ergreifen.
-2 Es ist ein Informatiksicherheitskonzept zu führen, dessen Inhalt sich nach der gül-
-
-tigen Schweizer Norm SN 612010 richtet.68
-
-3. Kapitel:
-Unterhalt der übrigen Bestandteile der amtlichen Vermessung
-Art. 86
-
-Fixpunkt- und Grenzzeichen
+###### Art. 86 Fixpunkt- und Grenzzeichen
 
 Die Kantone treffen die erforderlichen Massnahmen zum Schutz und für den Unterhalt der Fixpunkt- und der Grenzzeichen.
-Art. 87
 
-Pläne, Dokumente und Bestandteile alter Ordnung
+###### Art. 87[^99] Pläne, Dokumente und Bestandteile alter Ordnung
 
-1 Der Kanton erlässt die erforderlichen Weisungen für den Unterhalt:
+<sup>1</sup>
 
-a.
-68
+Der Kanton erlässt die erforderlichen Weisungen über die Verwaltung:
 
-der Pläne für das Grundbuch;
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+- a. der Pläne für das Grundbuch;
+- b. der weiteren zum Zwecke der Grundbuchführung erstellten Auszüge; und
+- c. der technischen Dokumentation.
 
-25
+<sup>2</sup> Er erlässt Weisungen über die Archivierung und Historisierung der Bestandteile der amtlichen Vermessung alter Ordnung.
 
-211.432.21
+## 4. Kapitel: Archivierung und Historisierung[^100]
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 88
 
-b.
+<sup>1</sup> Die Archivierung und Historisierung der technischen Dokumentation stellt sicher, dass während der Aufbewahrungsfrist nach Absatz 2 sämtliche Änderungen nachvollzogen werden können.[^101]
 
-der weiteren zum Zwecke der Grundbuchführung erstellten Auszüge; und
+<sup>2</sup> Die Dokumentationen nach den Artikeln 68, 70 und 71 sind bis zur Genehmigung des Vermessungswerkes, diejenigen nach den Artikeln 69, 72 und 73 bis zur Erneuerung der entsprechenden Informationsebenen aufzubewahren.
 
-c.
+<sup>3</sup> Die für die Bestimmung der Fixpunkte verwendeten Messungen und Berechnungen nach den Artikeln 54–56 sind vollständig und in geeigneter Form zu archivieren.
 
-der technischen Dokumentation.
+<sup>4</sup> Die Kantone regeln die Archivierung und Historisierung der Auszüge nach den Artikeln 65–67. Vorbehalten bleiben die Vorschriften der TGBV[^102].[^103]
 
-2 Der Kanton erlässt Weisungen für die Archivierung der Bestandteile der amtlichen
+# 8. Titel: Provisorische Numerisierung
 
-Vermessung alter Ordnung.
+## 1. Kapitel: Allgemeines
 
-4. Kapitel: Archivierung
-Art. 88
-1 Die Archivierung der technischen Dokumentation soll sicherstellen, dass während
+###### Art. 89 Zweck
 
-der Aufbewahrungsfrist nach Absatz 2 sämtliche Änderungen nachvollzogen werden
-können.
-2 Die Dokumentationen nach den Artikeln 68, 70 und 71 sind bis zur Genehmigung
-des Vermessungswerkes, diejenigen nach den Artikeln 69, 72 und 73 bis zur
-Erneuerung der entsprechenden Informationsebenen aufzubewahren.
-3 Die für die Bestimmung der Fixpunkte verwendeten Messungen und Berechnungen nach den Artikeln 54–56 sind vollständig und in geeigneter Form zu archivieren.
-4 Die Kantone regeln die Archivierung der Auszüge nach den Artikeln 65–67.
+<sup>1</sup>
 
-8. Titel: Provisorische Numerisierung
-1. Kapitel: Allgemeines
-Art. 89
+Die provisorische Numerisierung ist den Vermessungswerken alter Ordnung vorbehalten und dient:
 
-Zweck
+- a. der Erhaltung des Vermessungswerkes;
+- b. der Datensicherheit;
+- c. der Abgabe digitaler Daten; und
+- d. der Errichtung von Landinformationssystemen.
 
-1 Die provisorische Numerisierung ist den Vermessungswerken alter Ordnung vor-
+<sup>2</sup> Die provisorische Numerisierung beschränkt sich in erster Linie auf die Umsetzung des Grundbuchplanes in digitale vektorielle Form.
 
-behalten und dient:
-a.
+###### Art. 90[^104] Ersetzen der provisorischen Numerisierungen
 
-der Erhaltung des Vermessungswerkes;
+<sup>1</sup> Provisorisch numerisierte Werke werden durch eine Ersterhebung oder Erneuerung ersetzt.
 
-b.
+<sup>2</sup> Die Kantone legen den Zeitpunkt des Ersatzes in ihrem Umsetzungsplan fest.
 
-der Datensicherheit;
+## 2. Kapitel: Grundsätze
 
-c.
+###### Art. 91 Allgemeine Bestimmungen
 
-der Abgabe digitaler Daten; und
+<sup>1</sup> Die Daten sind im Sinne von Artikel 6 Absatz 2 VAV zu strukturieren und in der Datenbeschreibungssprache INTERLIS zu beschreiben.[^105]
 
-d.
+<sup>2</sup> Die Genauigkeit des Grundbuchplanes ist zu bewahren.
 
-der Errichtung von Landinformationssystemen.
+<sup>3</sup> Die Kantone entscheiden über die Ablösung des Grundbuchplanes durch einen neuen Grundbuchplan in gleichem oder kleinerem Massstab. Falls Daten in einem grösseren Massstab publiziert werden, ist ein diesbezüglicher Vermerk, d. h. aufgrund welches Planmassstabes die Daten erhoben worden sind, anzubringen.[^106]
 
-2 Die provisorische Numerisierung beschränkt sich in erster Linie auf die Umsetzung
+<sup>4</sup> Vorhandene Koordinatenwerte sind zu übernehmen, sofern sie die Qualitätsanforderungen alter Ordnung erfüllen.
 
-des Grundbuchplanes in digitale vektorielle Form.
-Art. 90
+###### Art. 92 Informationsebene «Fixpunkte»
 
-Ersetzen der provisorischen Numerisierungen
+<sup>1</sup> Das Fixpunktnetz wird in der Regel von der bestehenden Vermessung übernommen.
 
-Provisorisch numerisierte Werke sind innert angemessener Frist durch eine Erneuerung oder eine Ersterhebung zu ersetzen.
+<sup>2</sup> In Gebieten mit fehlendem oder ungenügendem Netz der bestehenden Vermessung werden diejenigen Fixpunkte und Passpunkte bestimmt, die den Bezug zum geodätischen Bezugssystem herstellen und für die provisorische Numerisierung notwendig sind.[^107]
 
-26
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-2. Kapitel: Grundsätze
-Art. 91
-
-Allgemeine Bestimmungen
-
-1 Die Daten sind im Sinne von Artikel 6 Absatz 2 VAV zu strukturieren und in der
-
-Datenbeschreibungssprache INTERLIS zu beschreiben.69
-2 Die Genauigkeit des Grundbuchplanes ist zu bewahren.
-3 Die Kantone entscheiden über die Ablösung des Grundbuchplanes durch einen
-
-neuen Grundbuchplan in gleichem oder kleinerem Massstab. Falls Daten in einem
-grösseren Massstab publiziert werden, ist ein diesbezüglicher Vermerk, d. h. aufgrund welches Planmassstabes die Daten erhoben worden sind, anzubringen.70
-4 Vorhandene Koordinatenwerte sind zu übernehmen, sofern sie die Qualitätsanfor-
-
-derungen alter Ordnung erfüllen.
-Art. 92
-
-Informationsebene «Fixpunkte»
-
-1 Das Fixpunktnetz wird in der Regel von der bestehenden Vermessung übernom-
-
-men.
-2 In Gebieten mit fehlendem oder ungenügendem Netz der bestehenden Vermessung
-
-sind diejenigen Fixpunkte zu bestimmen, die den Bezug zum geodätischen Bezugssystem (Art. 20 VAV) herstellen und für die provisorische Numerisierung notwendig sind.
-Art. 93
-
-Informationsebenen «Bodenbedeckung» und «Liegenschaften»
+###### Art. 93 Informationsebene «Liegenschaften»[^108]
 
 Die Daten werden aus dem Grundbuchplan erhoben.
-Art. 94
 
-Informationsebenen «Einzelobjekte» und «Rohrleitungen»71
+###### Art. 94 Informationsebenen «Bodenbedeckung», «Einzelobjekte» und «Rohrleitungen»[^109]
 
-1 Die Daten werden aus dem Grundbuchplan nur soweit erfasst, als sie noch aktuell
+<sup>1</sup> Die Daten werden aus dem Grundbuchplan nur soweit erfasst, als sie noch aktuell sind.
 
-sind.
-2 Fehlende Objekte auf dem Grundbuchplan werden in der Regel nicht neu erhoben.
+<sup>2</sup> Fehlende Objekte auf dem Grundbuchplan werden in der Regel nicht neu erhoben.
 
-Art. 9572
+###### Art. 95[^110] Umfang der Datenübernahme
 
-Umfang der Datenübernahme
+<sup>1</sup> Die Kantone bestimmen aufgrund des Datenmodells des Bundes und ihrer Erweiterungen, wie weit der vorhandene Planinhalt zu übernehmen ist.
 
-1 Die Kantone bestimmen aufgrund des Datenmodells des Bundes und ihrer Erweite-
+<sup>2</sup> Die Qualität der Daten muss mit dem entsprechenden Attribut eindeutig gekennzeichnet werden.
 
-rungen, wie weit der vorhandene Planinhalt zu übernehmen ist.
-2 Die Qualität der Daten muss mit dem entsprechenden Attribut eindeutig gekenn-
-
-zeichnet werden.
-
-69
-70
-71
-72
-
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-27
-
-211.432.21
-
-Art. 96
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Planeinteilung
+###### Art. 96 Planeinteilung
 
 Die bestehende Planeinteilung wird in der Regel beibehalten.
-Art. 97
 
-Planabgriff
+###### Art. 97 Planabgriff
 
 Der Planabgriff stützt sich auf den Originalplan.
 
-3. Kapitel: Genauigkeits- und Zuverlässigkeitsanforderungen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 98
+## 3. Kapitel: Genauigkeits- und Zuverlässigkeitsanforderungen
 
-Passpunkte
+### 1. Abschnitt: Allgemeine Bestimmungen
+
+###### Art. 98 Passpunkte
 
 Eine Transformation hat aufgrund einer höchstmöglichen Anzahl gut verteilter Passpunkte (mindestens fünf Punkte) zu erfolgen. Extrapolationen sind zu vermeiden.
-Art. 99
 
-Genauigkeit
+###### Art. 99 Genauigkeit
 
-Die Genauigkeit bestimmt sich nach den Richtwerten der Artikel 101 und 103. Können diese nicht eingehalten werden, so ist das weitere Vorgehen mit der kantonalen
-Vermessungsaufsicht abzusprechen.
-Art. 100
+Die Genauigkeit bestimmt sich nach den Richtwerten der Artikel 101 und 103. Können diese nicht eingehalten werden, so ist das weitere Vorgehen mit der kantonalen Vermessungsaufsicht abzusprechen.
 
-Zuverlässigkeit
+###### Art. 100 Zuverlässigkeit
 
 Folgende Kontrollen sind auszuführen:
-a.
 
-Kontrollzeichnungen im Massstab und Format des Grundbuchplanes;
+- a. Kontrollzeichnungen im Massstab und Format des Grundbuchplanes;
+- b. Konsistenztest über den gesamten Perimeter für die Informationsebene «Liegenschaften»;
+- c. Vergleich der alten und neuen Liegenschaftsflächen. Die Kantone entscheiden über die Behandlung der Differenzen.
 
-b.
+### 2. Abschnitt: Genauigkeit bei halbgrafischen und teilnumerischen<br>Vermessungswerken
 
-Konsistenztest über den gesamten Perimeter für die Informationsebene «Liegenschaften»;
+###### Art. 101 Planeinpassung
 
-c.
+<sup>1</sup>
 
-Vergleich der alten und neuen Liegenschaftsflächen. Die Kantone entscheiden über die Behandlung der Differenzen.
+Bei Kartonplänen müssen die Lagegenauigkeit (Standardabweichung) der Passpunkte sowie der maximale Betrag des Restfehlervektors bei Transformationen (Einpassungen) die folgenden Richtwerte einhalten:
 
-2. Abschnitt:
-Genauigkeit bei halbgrafischen und teilnumerischen
-Vermessungswerken
-Art. 101
+- 1 : 500 8,0 cm max. 24,0 cm
+- 1 : 1000 16,0 cm max. 48,0 cm
+- 1 : 2000 32,0 cm max. 96,0 cm
 
-Planeinpassung
+<sup>2</sup> Bei Plänen auf Alu-Platten werden die Richtwerte nach Absatz 1 um 25 Prozent herabgesetzt.
 
-1 Bei Kartonplänen müssen die Lagegenauigkeit (Standardabweichung) der Pass-
+###### Art. 102 Koordinatenvergleich von berechneten Punkten
 
-punkte sowie der maximale Betrag des Restfehlervektors bei Transformationen
-(Einpassungen) die folgenden Richtwerte einhalten:
-1 : 500
-8,0 cm
-max. 24,0 cm
-1 : 1000
-16,0 cm
-max. 48,0 cm
-1 : 2000
-32,0 cm
-max. 96,0 cm
-2 Bei Plänen auf Alu-Platten werden die Richtwerte nach Absatz 1 um 25 Prozent
-herabgesetzt.
+<sup>1</sup> Die Übereinstimmung der Koordinaten numerisierter und bereits berechneter Punkte ist zu kontrollieren.
 
-28
+<sup>2</sup> Die Richtwerte nach Artikel 101 müssen eingehalten werden. Der maximale Wert entspricht dabei der grössten Differenz eines Einzelpunktes.
 
-Technische Verordnung des VBS über die amtliche Vermessung
+### 3. Abschnitt: Genauigkeit bei grafischen Vermessungswerken
 
-Art. 102
+###### Art. 103 Planeinpassung
 
-211.432.21
+Die Lagegenauigkeit (Standardabweichung) der Passpunkte sowie der maximale Betrag des Restfehlervektors müssen bei Transformationen (Einpassungen) die doppelten Richtwerte nach Artikel 101 einhalten.
 
-Koordinatenvergleich von berechneten Punkten
+## 4. Kapitel: Ablauf der Arbeiten
 
-1 Die
+###### Art. 104 Pflichtenheft
 
-Übereinstimmung der Koordinaten numerisierter und bereits berechneter
-Punkte ist zu kontrollieren.
-2 Die Richtwerte nach Artikel 101 müssen eingehalten werden. Der maximale Wert
+Die Beschreibung der Arbeiten wird anhand der Ausgangsprodukte und einer Zustandsanalyse des Vermessungswerks vor der Numerisierung in einem Pflichtenheft vertraglich festgelegt. Dieses regelt:
 
-entspricht dabei der grössten Differenz eines Einzelpunktes.
+- a. die Vorbereitungsarbeiten (u. a. Planinventar);
+- b. die eigentliche Numerisierung;
+- c. die notwendigen Kontrollen (Qualität, Konsistenz, usw.);
+- d. die Abschlussarbeiten; und
+- e.[^111] die kantonalen Erweiterungen.
 
-3. Abschnitt: Genauigkeit bei grafischen Vermessungswerken
-Art. 103
-
-Planeinpassung
-
-Die Lagegenauigkeit (Standardabweichung) der Passpunkte sowie der maximale
-Betrag des Restfehlervektors müssen bei Transformationen (Einpassungen) die doppelten Richtwerte nach Artikel 101 einhalten.
-
-4. Kapitel: Ablauf der Arbeiten
-Art. 104
-
-Pflichtenheft
-
-Die Beschreibung der Arbeiten wird anhand der Ausgangsprodukte und einer Zustandsanalyse des Vermessungswerks vor der Numerisierung in einem Pflichtenheft
-vertraglich festgelegt. Dieses regelt:
-a.
-
-die Vorbereitungsarbeiten (u. a. Planinventar);
-
-b.
-
-die eigentliche Numerisierung;
-
-c.
-
-die notwendigen Kontrollen (Qualität, Konsistenz, usw.);
-
-d.
-
-die Abschlussarbeiten; und
-
-e.73 die kantonalen Erweiterungen.
-Art. 105
-
-Abzuliefernde Dokumente
+###### Art. 105 Abzuliefernde Dokumente
 
 Es sind folgende Schlussdokumente abzuliefern:
 
-73
+- a. ein technischer Bericht, inkl. Zustandsanalyse des Vermessungswerkes vor der Numerisierung;
+- b. eine Dokumentation zum Fixpunktnetz bei einer Neubestimmung;
+- c. ein Prüfprotokoll der eingesetzten Geräte und Instrumente;
+- d. eine Statistik der Planeinpassung mit Angabe der Lagegenauigkeit pro Passpunkt und des maximalen Betrages;
+- e. Konsistenztests für die Informationsebene «Liegenschaften», pro Plan und für das ganze Operat;
+- f. eine Gegenüberstellung der alten und neuen Liegenschaftsflächen pro Plan sowie ein Ausweis über die Differenzen und Toleranzen;
+- g. Daten im Rasterformat (sofern vorhanden);
+- h. Kontrollzeichnung und/oder neuer Grundbuchplan.
 
-a.
+## 5. Kapitel: Nachführung
 
-ein technischer Bericht, inkl. Zustandsanalyse des Vermessungswerkes vor
-der Numerisierung;
+###### Art. 106 Grundsatz
 
-b.
+<sup>1</sup> Alle Bestandteile des provisorisch numerisierten Werkes sind nachzuführen.
 
-eine Dokumentation zum Fixpunktnetz bei einer Neubestimmung;
+<sup>2</sup> Die Wiederherstellung der Vermarkung von Grenzpunkten hat sich auf die Originalvermessung abzustützen.
 
-c.
+###### Art. 107 Allgemeine Bestimmung
 
-ein Prüfprotokoll der eingesetzten Geräte und Instrumente;
+Alle Mutationen müssen so in das Fixpunktnetz des der provisorischen Numerisierung zugrundeliegenden Referenzsystems integriert werden, dass das Prinzip der Nachbarschaft gewährleistet ist.
 
-d.
+###### Art. 108 Grenzmutationen
 
-eine Statistik der Planeinpassung mit Angabe der Lagegenauigkeit pro Passpunkt und des maximalen Betrages;
+Die aus der provisorischen Numerisierung ermittelten Koordinaten der Grenzpunkte sind durch berechnete Werte aus den vorhandenen, originären Messunterlagen zu ersetzen.
 
-e.
+# 9. Titel: Anerkennung und Abgeltung
 
-Konsistenztests für die Informationsebene «Liegenschaften», pro Plan und
-für das ganze Operat;
+## 1. Kapitel: Anerkennung[^112]
 
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
+###### Art. 109[^113]
 
-29
+<sup>1</sup>
 
-211.432.21
+Für die Anerkennung nach Artikel 30 VAV müssen bei der Eidgenössischen Vermessungsdirektion eingereicht werden:
 
-f.
+- a. das Gesuch um Anerkennung;
+- b. im Bedarfsfall eine Bestätigung, dass die bei einer Vorprüfung nach Artikel 27 VAV festgestellten Mängel behoben wurden;
+- c. alle Unterlagen der kantonalen Genehmigung, einschliesslich des Berichts der kantonalen Vermessungsaufsicht über die Durchführung und Verifikation der amtlichen Vermessung;
+- d. das Datenprüfungsprotokoll eines von der Eidgenössischen Vermessungsdirektion bezeichneten Prüfdienstes, das ausweist, dass die Daten der amtlichen Vermessung formell fehlerfrei im Datenmodell des Bundes vorhanden sind;
+- e. die Schlussabrechnung.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+<sup>2</sup> Die Eidgenössische Vermessungsdirektion kann in der Programmvereinbarung mit dem Kanton festlegen, dass weitere Unterlagen und Daten eingereicht werden müssen.
 
-eine Gegenüberstellung der alten und neuen Liegenschaftsflächen pro Plan
-sowie ein Ausweis über die Differenzen und Toleranzen;
+## 2. Kapitel: Abgeltung
 
-g.
+###### Art. 110[^114] Unterlagen
 
-Daten im Rasterformat (sofern vorhanden);
+Die Abgeltung wird gestützt auf die Unterlagen nach Artikel 109 abgerechnet.
 
-h.
+###### Art. 111[^115] Zusicherung der Abgeltung
 
-Kontrollzeichnung und/oder neuer Grundbuchplan.
+<sup>1</sup> Abgeltungen werden im Rahmen der Vereinbarungen nach Artikel 30<sup>bis.</sup>[^116] VAV zugesichert.
 
-5. Kapitel: Nachführung
-Art. 106
+<sup>2</sup> Die Vereinbarungen enthalten mindestens Aussagen über die Vertragsparteien, die gegenseitig zu erbringenden Leistungen, die Zahlungsvoraussetzungen und den Zahlungsmodus sowie den Leistungsnachweis.
 
-Grundsatz
+<sup>3</sup> Die Eidgenössische Vermessungsdirektion bezeichnet die für die einzelnen Leistungen abzuliefernden Unterlagen.
 
-1 Alle Bestandteile des provisorisch numerisierten Werkes sind nachzuführen.
-2 Die Wiederherstellung der Vermarkung von Grenzpunkten hat sich auf die Originalvermessung abzustützen.
+###### Art. 112[^117]
 
-Art. 107
+# 10. Titel: Schlussbestimmungen
 
-Allgemeine Bestimmung
+## 1. Kapitel: Aufhebung bisherigen Rechts
 
-Alle Mutationen müssen so in das Fixpunktnetz des der provisorischen Numerisierung zugrundeliegenden Referenzsystems integriert werden, dass das Prinzip der
-Nachbarschaft gewährleistet ist.
-Art. 108
+###### Art. 113
 
-Grenzmutationen
-
-Die aus der provisorischen Numerisierung ermittelten Koordinaten der Grenzpunkte
-sind durch berechnete Werte aus den vorhandenen, originären Messunterlagen zu ersetzen.
-
-9. Titel: Anerkennung und Abgeltung
-1. Kapitel: Anerkennung74
-Art. 109
-1 Für die Anerkennung und Abgeltung nach Artikel 30 VAV sind bei der V+D
-zwingend einzureichen:75
-
-a.
-
-das Anerkennungsgesuch;
-
-b.76 eine Bestätigung der erfolgten Mängelbehebung gemäss allfälligem Bericht
-nach Artikel 27 VAV;
-
-74
-75
-76
-77
-
-30
-
-c.77
-
-alle kantonalen Genehmigungsunterlagen inklusive Verifikationsbericht;
-
-d.
-
-die Schlussabrechnung.
-
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-2 Die V+D kann weitere Unterlagen verlangen.78
-
-2. Kapitel: Abgeltung
-Art. 11079
-Art. 11180
-
-Zusicherung der Abgeltung
-
-1 Abgeltungen werden im Rahmen der Vereinbarungen nach Artikel 30bis VAV zu-
-
-gesichert.
-2 Die Vereinbarungen enthalten mindestens Aussagen über die Vertragsparteien, die
-
-gegenseitig zu erbringenden Leistungen, die Zahlungsvoraussetzungen und den
-Zahlungsmodus sowie den Leistungsnachweis.
-3 Die V+D bezeichnet die für die einzelnen Leistungen abzuliefernden Unterlagen.
-
-Art. 11281
-
-Teilzahlungen
-
-Die V+D kann an laufende Arbeiten der amtlichen Vermessung Teilzahlungen ausrichten.
-
-10. Titel: Schlussbestimmungen
-1. Kapitel: Aufhebung bisherigen Rechts
-Art. 113
 Es werden aufgehoben:
 
-78
-79
-80
-81
-82
-83
-84
-85
+- a. die Weisungen vom 29. August 1925[^118] für die Vermarkung, Parzellarvermessung und Nachführung des Gebietes der Schweizerischen Bundesbahnen;
+- b. die Weisungen vom 21. Mai 1927[^119] für die Erstellung von Plankopien im Massstab 1 : 1000 über das Bahngebiet;
+- c. die Anleitung vom 18. Oktober 1927[^120] für die Anwendung der Polarkoordinatenmethode mit optischer Distanzmessung bei Grundbuchvermessungen;
+- d. die Anleitung vom 24. Dezember 1927[^121] für die Erstellung des Übersichtsplanes bei Grundbuchvermessungen;
+- e. die Weisungen vom 14. März 1932[^122] für die Nachführung der Vermessungsfixpunkte;
+- f. die Weisungen vom 23. Dezember 1932[^123] für die Nachführung der Plankopien im Massstab 1 : 1000 und der Vermessungsfixpunkte des Bahngebietes;
+- g. die Weisungen vom 30. Juni 1967[^124] über die Verwendung des Personals bei Grundbuchvermessungen;
+- h. das Reglement vom 30. Juni 1967[^125] für die Erteilung der Bewilligung an Geometer-Techniker HTL zur Tätigkeit in der Grundbuchvermessung;
+- i. die Weisungen vom 28. November 1974[^126] für die Vervielfältigung und Nachführung des Übersichtsplanes bei Grundbuchvermessungen;
+- k. die Weisungen vom 28. November 1974[^127] für die Anwendung der automatischen Datenverarbeitung in der Parzellarvermessung.
 
-a.
+## 2. Kapitel: Übergangsbestimmungen
 
-die Weisungen vom 29. August 192582 für die Vermarkung, Parzellarvermessung und Nachführung des Gebietes der Schweizerischen Bundesbahnen;
+###### Art. 114 Ersterhebung bei definitiv anerkannten Vermessungen
 
-b.
+<sup>1</sup> Definitiv anerkannte Vermessungen, die gemäss den vor dem 15. Dezember 1910 geltenden Vorschriften erstellt worden sind, müssen durch eine Ersterhebung nach neuer Ordnung ersetzt werden.
 
-die Weisungen vom 21. Mai 192783 für die Erstellung von Plankopien im
-Massstab 1 : 1000 über das Bahngebiet;
+<sup>2</sup>
 
-c.
+Andere definitiv anerkannte Vermessungen, die gemäss den vor dem 10. Juni 1919 geltenden Vorschriften erstellt worden sind, müssen durch eine Ersterhebung nach neuer Ordnung ersetzt werden, wenn:
 
-die Anleitung vom 18. Oktober 192784 für die Anwendung der Polarkoordinatenmethode mit optischer Distanzmessung bei Grundbuchvermessungen;
+- a. die ursprüngliche Bestimmung deren Polygonzüge und Detailpunkte die 1919 geltenden Toleranzen überschreitet; oder
+- b. die Detailaufnahme in der Instruktionszone II gemäss Buchstabe a nach dem Messtischverfahren erfolgt ist.
 
-d.
+###### Art. 114<sup>bis</sup>[^128]
 
-die Anleitung vom 24. Dezember 192785 für die Erstellung des Übersichtsplanes bei Grundbuchvermessungen;
+###### Art. 115 Weitergeltung alten Rechts
 
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Aufgehoben durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-Fassung gemäss Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-In der AS nicht veröffentlicht.
-In der AS nicht veröffentlicht.
-In der AS nicht veröffentlicht.
-[BS 2 613; AS 1955 801 Art. 22, 1975 109 Art. 20 Abs. 1]
+Für Arbeiten, die nach alter Ordnung durch- oder weitergeführt werden, gelten weiter:
 
-31
+- a. die Anleitung vom 24. Dezember 1927[^129] für die Erstellung des Übersichtsplanes bei Grundbuchvermessungen;
+- b. die Weisungen vom 28. November 1974[^130] für die Vervielfältigung und Nachführung des Übersichtsplanes bei Grundbuchvermessungen;
+- c. die Weisungen vom 28. November 1974[^131] für die Anwendung der automatischen Datenverarbeitung in der Parzellarvermessung.
 
-211.432.21
+###### Art. 115a[^132] Übergangsbestimmung zur Änderung vom 5. Juni 2008
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Der Abschluss der technischen Änderungen, die durch die Änderung vom 21. Mai 2008[^133] der VAV und dieser Verordnung bedingt sind, wird in der Programmvereinbarung festgelegt.
 
-e.
+## 3. Kapitel: Inkrafttreten
 
-die Weisungen vom 14. März 193286 für die Nachführung der Vermessungsfixpunkte;
+###### Art. 116
 
-f.
-
-die Weisungen vom 23. Dezember 193287 für die Nachführung der Plankopien im Massstab 1 : 1000 und der Vermessungsfixpunkte des Bahngebietes;
-
-g.
-
-die Weisungen vom 30. Juni 196788 über die Verwendung des Personals bei
-Grundbuchvermessungen;
-
-h.
-
-das Reglement vom 30. Juni 196789 für die Erteilung der Bewilligung an
-Geometer-Techniker HTL zur Tätigkeit in der Grundbuchvermessung;
-
-i.
-
-die Weisungen vom 28. November 197490 für die Vervielfältigung und
-Nachführung des Übersichtsplanes bei Grundbuchvermessungen;
-
-k.
-
-die Weisungen vom 28. November 197491 für die Anwendung der automatischen Datenverarbeitung in der Parzellarvermessung.
-
-2. Kapitel: Übergangsbestimmungen
-Art. 114
-
-Ersterhebung bei definitiv anerkannten Vermessungen
-
-1 Definitiv anerkannte Vermessungen, die gemäss den vor dem 15. Dezember 1910
-
-geltenden Vorschriften erstellt worden sind, müssen durch eine Ersterhebung nach
-neuer Ordnung ersetzt werden.
-2 Andere definitiv anerkannte Vermessungen, die gemäss den vor dem 10. Juni 1919
-
-geltenden Vorschriften erstellt worden sind, müssen durch eine Ersterhebung nach
-neuer Ordnung ersetzt werden, wenn:
-a.
-
-die ursprüngliche Bestimmung deren Polygonzüge und Detailpunkte die
-1919 geltenden Toleranzen überschreitet; oder
-
-b.
-
-die Detailaufnahme in der Instruktionszone II gemäss Buchstabe a nach dem
-Messtischverfahren erfolgt ist.
-
-Art. 114bis92
-
-Erneuerung
-
-Bestehende, anerkannte Vermessungswerke im Datenmodell 1993 sollen bis am
-31. Dezember 2007 in Vermessungswerke im Datenmodell 2001 (Datenmodell des
-Bundes sowie kantonale Erweiterungen) konvertiert werden. Die anrechenbaren
-Kosten dieser Arbeiten werden durch den Bund mit Abgeltungssätzen entsprechend
-Erneuerungsarbeiten mitfinanziert.
-
-86
-87
-88
-89
-90
-91
-92
-
-32
-
-[BS 2 588]
-[BS 2 622]
-[AS 1967 1025]
-[AS 1967 1028]
-[AS 1975 109]
-[AS 1975 115]
-Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-Art. 115
-
-211.432.21
-
-Weitergeltung alten Rechts
-
-Für Arbeiten, die nach alter Ordnung durch- oder weitergeführt werden, gelten
-weiter:
-a.
-
-die Anleitung vom 24. Dezember 192793 für die Erstellung des Übersichtsplanes bei Grundbuchvermessungen;
-
-b.
-
-die Weisungen vom 28. November 197494 für die Vervielfältigung und
-Nachführung des Übersichtsplanes bei Grundbuchvermessungen;
-
-c.
-
-die Weisungen vom 28. November 197495 für die Anwendung der automatischen Datenverarbeitung in der Parzellarvermessung.
-
-3. Kapitel: Inkrafttreten
-Art. 116
 Diese Verordnung tritt am 1. Juli 1994 in Kraft.
 
-93
-94
-95
+Anhang A
 
-[BS 2 613; AS 1955 801 Art. 22, 1975 109 Art. 20 Abs. 1]
-[AS 1975 109]
-[AS 1975 115]
-
-33
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Anhang A96
 (Art. 7 Abs. 2, 8 Abs. 5, 9 Abs. 1)
 
-Datenmodell des Bundes in INTERLIS beschrieben
+# Datenmodell des Bundes in INTERLIS beschrieben
 
-96
+Anhang B
 
-34
-
-Dieser Anhang gilt in der Fassung vom 18. Dez. 2001. Der Text dieses Anhangs wird in
-der AS nicht veröffentlicht. Separatdrucke der Verordnung mit Einschluss des Anhangs
-A sind bei der V+D, 3084 Wabern, erhältlich (siehe AS 2003 514).
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-211.432.21
-
-Anhang B97
 (Art. 64)
 
-Auszüge für die Grundbuchführung
-und technische Dokumentation
-Ersterhebung
+# Auszüge für die Grundbuchführung <br>und technische Dokumentation
 
-Erneuerung
+| Ersterhebung | Erneuerung | laufende Nachführung | periodische Nachführung |
+|---|---|---|---|
+| Informationsebene: | Fixpunkte |  |  |
+| – Prüfprotokolle Instrumente– Messanordnung– Vorschlag für Fixpunktzeichen– Originalmessungen– Originalberechnungen– Netzplan/<br>Vektorplan– Punktkarte/-plan<sup>a</sup>– Punktprotokolle<sup>a</sup>– Unternehmerbericht | – Prüfprotokolle <br>Instrumente– Messanordnung– Vorschlag für Fixpunktzeichen– Erneuerungsmessungen– Erneuerungsberechnungen– Netzplan/<br>Vektorplan– Punktkarte/-plan<sup>a</sup>– Punktprotokolle<sup>a</sup>– Unternehmerbericht | – Messanordnung– Nachführungsmessungen– Nachführungsberechnungen– Ausschnitt Netzplan/Vektorplan– Punktkarte/-plan<sup>a</sup>– Punkteprotokolle<sup>a</sup> | – Punktkarte/-plan<sup>a</sup>– Punktprotokolle<sup>a</sup>– Unternehmerbericht |
+| Informationsebene: | Bodenbedeckung |  |  |
+| – Prüfprotokolle <br>Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Kontrolldokumente– Einpassprotokolle– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Kontrolldokumente– Einpassprotokolle– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen– Kontrolldokumente | – originale Arbeitspläne– Luftbilder– Nachführungsmessungen– Nachführungsberechnungen– Kontrolldokumente– Unternehmerbericht |
+| [tab] | [tab] | [tab] | [tab] |
+| [tab] | [tab] | [tab] | [tab] |
+| [tab] | [tab] | [tab] | [tab] |
+| [tab] | [tab] | [tab] | [tab] |
+| [tab] | [tab] | [tab] | [tab] |
+| [tab] | [tab] | [tab] | [tab] |
+| Informationsebene: | Einzelobjekte |  |  |
+| – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Einpassprotokolle– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Einpassprotokolle– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen | – originale Arbeitspläne– Luftbilder– Nachführungsmessungen– Nachführungsberechnungen– Unternehmerbericht |
+| Informationsebene: | Höhen |  |  |
+| – Prüfprotokolle <br>Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen | – originale Arbeitspläne– Luftbilder– Nachführungsmessungen– Nachführungsberechnungen– Unternehmerbericht |
+| Informationsebene: | Nomenklatur |  |  |
+| – Nomenklaturplan– Kontrolldokumente– Unternehmerbericht | – Nomenklaturplan– Kontrolldokumente– Unternehmer-<br>bericht | – Auszug aus <br>Nomenklaturplan mit altem/neuem Zustand– Kontrolldokumente | [tab] |
+| Informationsebene: | Liegenschaften |  |  |
+| – Prüfprotokolle <br>Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Kontrolldokumente– Einpassprotokolle– Liegenschaftsbeschrieb– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Flächenvergleich– Kontrolldokumente– Einpassprotokolle– Liegenschaftsbeschrieb– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen– Kontrolldokumente– Mutationsplan <br>und -tabelle | [tab] |
+| Informationsebene: | Rohrleitungen |  |  |
+| – Prüfprotokolle <br>Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Einpassprotokolle– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Einpassprotokolle– Kontrolldokumente– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen | [tab] |
+| Informationsebene: | Hoheitsgrenzen |  |  |
+| – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Einpassprotokolle– Unternehmerbericht | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Einpassprotokolle– Kontrolldokumente– Unternehmerbericht | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen– Mutationsplan <br>und ‑tabelle– Planausschnitt für die Eidgenössische Vermessungsdirektion alte/neue <br>Hoheitsgrenzen | [tab] |
+| Informationsebene: | Dauernde Bodenverschiebungen |  |  |
+| – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Originalmessungen– Originalberechnungen– Einpassprotokolle– Unternehmerbericht– Perimeterplan | – Prüfprotokolle Instrumente– originale Arbeitspläne– Luftbilder– Erneuerungsmessungen– Erneuerungsberechnungen– Einpassprotokolle– Kontrolldokumente– Unternehmerbericht– Perimeterplan | – originale Arbeitspläne– Nachführungsmessungen– Nachführungsberechnungen– Mutationsplan <br>und ‑tabelle– Perimeterplan | [tab] |
+| Informationsebene: | Gebäudeadressen |  |  |
+| – Lokalisationsplan und Lokalisationsverzeichnis– Unternehmerbericht | – Lokalisationsplan und Lokalisationsverzeichnis– Unternehmerbericht | – Lokalisationsplan und Lokalisationsverzeichnis | [tab] |
+| Informationsebene: | Administrative Einteilungen |  |  |
+| – Planeinteilung<sup>a</sup>– Kontrolldokumente– Unternehmerbericht | – Planeinteilung<sup>a</sup>– Kontrolldokumente– Unternehmerbericht | – Planeinteilung<sup>a</sup>– Kontrolldokumente | [tab] |
+| <sup>a</sup> | Als Dokument nachzuführen |  |  |
 
-Informationsebene: Fixpunkte
-– Prüfprotokolle
-– Prüfprotokolle
-Instrumente
-Instrumente
-– Messanordnung
-– Messanordnung
-– Vorschlag für
-– Vorschlag für
-Fixpunktzeichen
-Fixpunktzeichen
-– Originalmessungen – Erneuerungsmessungen
-– Originalberechnungen
-– Erneuerungsberechnungen
-– Netzplan/
-Vektorplan
-– Netzplan/
-Vektorplan
-– Punktkarte/-plana
-– Punktkarte/-plana
-– Punktprotokollea
-– Punktprotokollea
-– Unternehmerbericht
-– Unternehmerbericht
+Anhang C
 
-laufende Nachführung
-
-periodische Nachführung
-
-– Messanordnung
-– Nachführungsmessungen
-– Nachführungsberechnungen
-– Ausschnitt Netzplan/Vektorplan
-– Punktkarte/-plana
-– Punkteprotokollea
-
-– Punktkarte/-plana
-– Punktprotokollea
-– Unternehmerbericht
-
-Informationsebene: Bodenbedeckung
-– Prüfprotokolle
-– Prüfprotokolle
-– originale ArbeitsInstrumente
-Instrumente
-pläne
-– originale Arbeits- – Nachführungs– originale
-pläne
-Arbeitspläne
-messungen
-– Luftbilder
-– Luftbilder
-– Nachführungsberechnungen
-– Erneuerungsmes– Originalsungen
-messungen
-– Kontrolldokumente
-– Erneuerungs– Originalberechnungen
-berechnungen
-– Kontrolldokumente – Kontrolldokumente
-– Einpassprotokolle – Einpassprotokolle
-– Unternehmerbericht
-– Unternehmerbericht
-
-– originale Arbeitspläne
-– Luftbilder
-– Nachführungsmessungen
-– Nachführungsberechnungen
-– Kontrolldokumente
-– Unternehmerbericht
-
-a
-
-Als Dokument nachzuführen.
-
-97
-
-Fassung gemäss Ziff. II Abs. 2 der V des VBS vom 11. März 2003 (AS 2003 514).
-
-35
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Ersterhebung
-
-Erneuerung
-
-Informationsebene:
-– Prüfprotokolle
-Instrumente
-– originale Arbeitspläne
-– Luftbilder
-– Originalmessungen
-– Originalberechnungen
-– Einpassprotokolle
-– Unternehmerbericht
-
-Einzelobjekte
-– originale Arbeits– Prüfprotokolle
-pläne
-Instrumente
-– originale Arbeits- – Nachführungsmessungen
-pläne
-– Nachführungs– Luftbilder
-berechnungen
-– Erneuerungsmessungen
-– Erneuerungsberechnungen
-– Einpassprotokolle
-– Unternehmerbericht
-
-Informationsebene:
-– Prüfprotokolle
-Instrumente
-– originale Arbeitspläne
-– Luftbilder
-– Originalmessungen
-– Originalberechnungen
-– Unternehmerbericht
-
-Höhen
-– originale Arbeits– Prüfprotokolle
-pläne
-Instrumente
-– originale Arbeits- – Nachführungsmessungen
-pläne
-– Nachführungs– Luftbilder
-berechnungen
-– Erneuerungsmessungen
-– Erneuerungsberechnungen
-– Unternehmerbericht
-
-Informationsebene:
-– Nomenklaturplan
-– Kontrolldokumente
-– Unternehmerbericht
-
-Nomenklatur
-– Nomenklaturplan
-– Kontrolldokumente
-– Unternehmerbericht
-
-36
-
-laufende Nachführung
-
-– Auszug aus
-Nomenklaturplan
-mit altem/neuem
-Zustand
-– Kontrolldokumente
-
-periodische Nachführung
-
-– originale Arbeitspläne
-– Luftbilder
-– Nachführungsmessungen
-– Nachführungsberechnungen
-– Unternehmerbericht
-
-– originale Arbeitspläne
-– Luftbilder
-– Nachführungsmessungen
-– Nachführungsberechnungen
-– Unternehmerbericht
-
-– Auszug aus
-Nomenklaturplan
-mit altem/neuem
-Zustand
-– Kontrolldokumente
-– Unternehmerbericht
-
-Technische Verordnung des VBS über die amtliche Vermessung
-
-Ersterhebung
-
-Erneuerung
-
-laufende Nachführung
-
-211.432.21
-
-periodische Nachführung
-
-Informationsebene: Liegenschaften
-– Prüfprotokolle
-– Prüfprotokolle
-– originale Arbeits- – originale ArbeitsInstrumente
-pläne
-Instrumente
-pläne
-– Nachführungs– originale Arbeits- – originale Arbeits- – Nachführungspläne
-messungen
-pläne
-messungen
-– Luftbilder
-– Nachführungs– Luftbilder
-– Nachführungsberechnungen
-berechnungen
-– Erneuerungs– Originalmessungen
-messungen
-– Kontrolldokumente – Kontrolldokumente
-– Erneuerungs– Mutationsplan
-– Original– Mutationsplan
-berechnungen
-und -tabelle
-berechnungen
-und -tabelle
-– Kontrolldokumente – Flächenvergleich
-– Einpassprotokolle – Kontrolldokumente
-– Einpassprotokolle
-– Liegenschaftsbeschrieb
-– Liegenschafts– Unternehmerbericht beschrieb
-– Unternehmerbericht
-Informationsebene: Rohrleitungen
-– Prüfprotokolle
-– Prüfprotokolle
-– originale Arbeits- – originale ArbeitsInstrumente
-Instrumente
-pläne
-pläne
-– originale Arbeits- – originale Arbeits- – Nachführungs– Nachführungspläne
-pläne
-messungen
-messungen
-– Luftbilder
-– Luftbilder
-– Nachführungs– Nachführungsberechnungen
-berechnungen
-– Erneuerungs– Originalmessungen
-messungen
-– Unternehmerbericht
-– Erneuerungs– Originalberechnungen
-berechnungen
-– Einpassprotokolle – Einpassprotokolle
-– Unternehmerbericht – Kontrolldokumente
-– Unternehmerbericht
-Informationsebene: Administrative Einteilungen
-– Planeinteilunga
-– Perimeterplan
-– Planeinteilunga
-– Planeinteilunga
-Rutschgebietea
-– Perimeterplan
-– Perimeterplan
-– Perimeterplan
-a
-a
-a
-Rutschgebiete
-Rutschgebiete
-Rutschgebiete
-– Kontroll– Kontroll– originale Arbeitsdokumente
-dokumente
-pläne Rutschgebiete
-– Unternehmer– Unternehmer– Mutationsplan
-bericht
-bericht
-und -tabelle von
-Hoheitsgrenzen
-– Planausschnitt für
-die V+D/L+T
-alter/neuer Hoheitsgrenzen
-– Kontrolldokumente
-a
-
-Als Dokument nachzuführen.
-
-37
-
-211.432.21
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Anhang C98
-(Art. 6 Abs. 1)
-
-Tarif für Luftbildaufträge
-Preisliste Vermessungsflugdienst V+D
-Flugpreise:
-Pro Flugminute Bildflug
-Materialpreise:
-1 Schwarzweiss-Negativ
-bei einer Anzahl von:
-1 Schwarzweiss-Kopie
-(1 : 1 mit Kontrastausgleich)
-bei einer Anzahl von:
-
-1 Farb-Dia
-bei einer Anzahl von:
-1 Falschfarben-Dia
-bei einer Anzahl von:
-
-Fr. 105.–
-
-0–10
-Fr. 19.–
-
-11–50
-Fr. 15.–
-
-51–100
-Fr. 12.–
-
->100
-Fr. 10.–
-
-≤ 25
-≥ 25
-Fr. 24.–
-Fr. 19.–
-für eine
-2. Kopie
-reduzieren
-sich die
-Preise um
-je Fr. 5.–
-≤ 100
-Fr. 38.–
-
-≥ 100
-Fr. 35.–
-
-≤ 100
-Fr. 43.–
-
-≥ 100
-Fr. 40.–
-
-Preise für Papierkopien ab Farb- oder Falschfarben-Dia auf Anfrage (externe Verarbeitung).
-
-98
-
-38
-
-Bereinigt gemäss Ziff. I der V des EJPD vom 22. März 1995 (AS 1995 1226).
+[^1]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^2]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^3]: SR 211.432.2
+[^4]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^5]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^6]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^7]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^8]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^9]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^10]: Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^11]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^12]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^13]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^14]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514). Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^15]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^16]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^17]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^18]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^19]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^20]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^21]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^22]: Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^23]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514). Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^24]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^25]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^26]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^27]: SR 746.1
+[^28]: SR 210
+[^29]: Der Text der Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^30]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^31]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^32]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^33]: Ausdruck gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^34]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^35]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^36]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^37]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^38]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^39]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^40]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^41]: SR 431.841. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli. 2017 angepasst.
+[^42]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^43]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^44]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^45]: SR 921.0
+[^46]: SR 921.01
+[^47]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^48]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^49]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^50]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^51]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^52]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^53]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^54]: Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^55]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^56]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^57]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^58]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^59]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^60]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^61]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^62]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^63]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^64]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^65]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^66]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^67]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^68]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^69]: Der Text der Normen kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^70]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^71]: Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^72]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^73]: Bei angenommener homogener Verteilung in einem Quadratmuster.
+[^74]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^75]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^76]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^77]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^78]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^79]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^80]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^81]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^82]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^83]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^84]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^85]: [AS 2007 3353. AS 2013 9 Art. 25 ]. Siehe heute: die V vom 28. Dez. 2012 (SR 211.432.11).
+[^86]: [AS 2007 3353. AS 2013 9 Art. 25 ]. Siehe heute: die V vom 28. Dez. 2012 (SR 211.432.11).
+[^87]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^88]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^89]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^90]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^91]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^92]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^93]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^94]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^95]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^96]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^97]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^98]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^99]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^100]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^101]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^102]: [AS 2007 3353. AS 2013 9 Art. 25 ]. Siehe heute: die V vom 28. Dez. 2012 (SR 211.432.11).
+[^103]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^104]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^105]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^106]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^107]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^108]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^109]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^110]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^111]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^112]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^113]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^114]: Fassung gemäss Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^115]: Fassung gemäss Ziff. I der V des VBS vom 11. März 2003, in Kraft seit 1. April 2003 (AS 2003 514).
+[^116]: Dieser Art. ist heute aufgehoben.
+[^117]: Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2759).
+[^118]: In der AS nicht veröffentlicht.
+[^119]: In der AS nicht veröffentlicht.
+[^120]: In der AS nicht veröffentlicht.
+[^121]: [BS 2 613; AS 1955 801 Art. 22, 1975 109 Art. 20 Abs. 1]
+[^122]: [BS 2 588]
+[^123]: [BS 2 622]
+[^124]: [AS 1967 1025]
+[^125]: [AS 1967 1028]
+[^126]: [AS 1975 109]
+[^127]: [AS 1975 115]
+[^128]: Eingefügt durch Ziff. I der V des VBS vom 11. März 2003 (AS 2003 514). Aufgehoben durch Ziff. I der V des VBS vom 5. Juni 2008, mit Wirkung seit seit 1. Juli 2008 (AS 2008 2759).
+[^129]: [BS 2 613; AS 1955 801 Art. 22, 1975 109 Art. 20 Abs. 1]
+[^130]: [AS 1975 109]
+[^131]: [AS 1975 115]
+[^132]: Eingefügt durch Ziff. I der V des VBS vom 5. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2008 2759).
+[^133]: AS 2008 2745

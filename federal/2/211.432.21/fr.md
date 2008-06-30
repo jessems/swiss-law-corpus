@@ -5,2931 +5,1265 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864"
 title: "Ordonnance technique du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO)"
 short: "OTEMO"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1864_1864_1864-20030401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1864_1864_1864/20080701/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1864_1864_1864-20080701-fr-xml-8.xml"
+format: "akn"
 ---
 
-Ordonnance technique du DDPS
-sur la mensuration officielle1
-
 211.432.21
+
+Ordonnance technique du DDPS<br>sur la mensuration officielle<sup>[^1]</sup>
 
 (OTEMO)
-du 10 juin 1994 (Etat le 25 mars 2003)
 
-Le Département fédéral de la défense, de la protection de la population et des
-sports (département),2
-vu les art. 2, al. 2, 6bis, 26, al. 2, 31 al. 2, 51, al. 3, et 56, al. 4, de l’ordonnance du
-18 novembre 1992 sur la mensuration officielle (OMO)3,4
+du 10 juin 1994 (État le 1<sup>er</sup> juillet 2008)
+
+Le Département fédéral de la défense, de la protection de la population et des sports (département),[^2]
+
+vu les art. 3, al. 3, 6*a*, 26, al. 2, 31, al. 2, 37, al. 3, 51, al. 3 et 56, al. 4, de l’ordonnance du 18 novembre 1992 sur la mensuration officielle (OMO)[^3],[^4]
+
 arrête:
 
-Titre premier
-Chapitre 1
+# Titre premier Principes et attributions
 
-Principes et attributions
-Principes
+## Chapitre 1 Principes
 
-Art. 1
+###### Art. 1 Principe de base
 
-Principe de base
+Les travaux de mensuration sont à exécuter dans les règles de l’art et dans le respect du principe de rentabilité.
 
-Les travaux de mensuration sont à exécuter dans les règles de l’art et dans le respect
-du principe de rentabilité.
-Art. 25
+###### Art. 2[^5] Plan cantonal de mise en œuvre
 
-Plans de réalisation
+Le plan cantonal de mise en œuvre fournit des informations sur la nature, l’étendue, le calendrier et le coût des travaux de la mensuration officielle, en particulier concernant:
 
-1 Le plan de réalisation à long terme donne des informations sur la réalisation de la
+- a. les travaux de premier relevé;
+- b. les travaux de renouvellement;
+- c. des adaptations particulières qui présentent un intérêt national exceptionnellement élevé;
+- d. la mise à jour périodique;
+- e. le remplacement de numérisations préalables par un premier relevé ou un renouvellement;
+- f. l’estimation générale des frais.
 
-mensuration officielle selon les nouvelles dispositions, notamment sur le calendrier
-et les éventuelles étapes du premier relevé, du renouvellement, de la mise à jour périodique et de la numérisation préalable ainsi que de son remplacement par un premier relevé ou un renouvellement, ainsi que sur l’estimation générale des frais.
-2 Le plan de réalisation à moyen terme donne notamment des informations sur l’état
-
-de la mensuration, les travaux envisagés et l’estimation de leur coût.
-Art. 3
-
-Répartition des niveaux de tolérance
+###### Art. 3 Répartition des niveaux de tolérance
 
 Le territoire de la Confédération est réparti, pour les besoins de la mensuration officielle, en régions de niveaux de tolérance différents (NT), à savoir:
+
 NT 1: régions urbaines
+
 NT 2: régions construites et zones à bâtir
 
-RO 1994 1864
-1
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-2
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-3
-RS 211.432.2
-4
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-5
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-
-1
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
 NT 3: régions agricoles et forestières d’exploitation intensive
+
 NT 4: régions agricoles et forestières d’exploitation extensive
-NT 5:6 régions d’estivage et régions improductives.
-Art. 3bis7
 
-Domaine de numérotation
+NT 5:[^6] régions d’estivage et régions improductives.
+
+###### Art. 3<sup>bis</sup>[^7] Domaine de numérotation
+
+Un domaine de numérotation est un élément d’un système d’identification, avec une géométrie correspondante, définissant les champs d’application d’identificateurs univoques. Les domaines de numérotation sont attribués par la Confédération et les cantons.
+
+## Chapitre 2 Attributions
 
-Un domaine de numérotation est un élément d’un système d’identification, avec une
-géométrie correspondante, définissant les champs d’application d’identificateurs
-univoques. Les domaines de numérotation sont attribués par la Confédération et les
-cantons.
+###### Art. 4 Direction fédérale des mensurations cadastrales[^8]
 
-Chapitre 2
+La Direction fédérale des mensurations cadastrales[^9]:
 
-Attributions
+- a.[^10] …
+- b. se prononce dans certains cas particuliers sur l’exemption de l’obligation de levé au sens de l’article 10;
+- c.[^11] veille à l’utilisation à large échelle et au développement du modèle de données de la mensuration officielle, en particulier en ce qui concerne le langage de description des données et le mécanisme de transfert INTERLIS ainsi que la documentation y afférente (art. 42);
+- d.[^12] décide des documents à déposer pour les différentes prestations (art. 111) et pour la reconnaissance (art. 109) et la garantie des indemnités et de leur paiement (art. 111 et 112);
+- e. se prononce sur le versement d’acomptes (art. 112);
+- f.[^13] arrête les principes régissant les clés utilisateurs univoques et attribue les domaines de numérotation intercantonaux (art. 3<sup>bis</sup>);
+- g.[^14] conclut la convention-programme avec le service cantonal compétent;
+- h.[^15] décide d’une saisie simplifiée au sens de l’art. 24, al. 2.
 
-Art. 4
+###### Art. 5 Canton
 
-Direction fédérale des mensurations cadastrales8
+Le canton est compétent pour:[^16]
 
-La Direction fédérale des mensurations cadastrales (D+M):9
-a.10 approuve les contrats et les règlements de service au sens de l’art. 44, al. 3,
-OMO;
-b.
+- a. fixer les niveaux de tolérance dans chaque cas particulier (art. 3 et 26);
+- b. fixer les exigences relatives au niveau de tolérance 1 (art. 3 et 25);
+- c.[^17] décrire les extensions cantonales du modèle de données de la Confédération dans le langage de description des données INTERLIS (art. 43);
+- d. assurer l’échange de données par l’interface de la mensuration officielle (art. 44 et 45);
+- e. approuver la disposition et les procédés de mesure pour la couche d’information «points fixes» selon les articles 48 et 52;
+- f. se prononcer sur le traitement des différences de surface des biens-fonds lors de la comparaison des surfaces au sens de l’article 71 et lors de numérisations préalables;
+- g.[^18] garantir la mise à jour et la gestion de la mensuration officielle (art. 80 à 88).
+- h.[^19] remplacer le plan cadastral existant qui a été numérisé préalablement par un nouveau plan cadastral (art. 91);
+- i.[^20] déterminer les objets à saisir pour la numérisation préalable (art. 95);
+- j.[^21] attribuer les domaines de numérotation propres au canton (art. 3<sup>bis</sup>).
 
-se prononce dans certains cas particuliers sur l’exemption de l’obligation de
-levé au sens de l’article 10;
+###### Art. 6[^22]
 
-c.11 veille à l’utilisation à large échelle et au développement du modèle de données de la mensuration officielle, en particulier en ce qui concerne le langage
-de description des données et le mécanisme de transfert INTERLIS ainsi que
-la documentation y afférente (art. 42);
-d.12 décide des documents à déposer pour les différentes prestations (art. 111) et
-pour la reconnaissance (art. 109) et la garantie des indemnités et de leur
-paiement (art. 111 et 112);
-e.
+###### Art. 6<sup>bis</sup>[^23]
 
-se prononce sur le versement d’acomptes (art. 112);
+# Titre deuxième Catalogue des objets[^24]
 
-f.13 arrête les principes régissant les clés utilisateurs univoques et attribue les
-domaines de numérotation intercantonaux (art. 3bis);
-g.14 convient des plans de réalisation avec les cantons (art. 3 OMO).
+## Chapitre 1 Catalogue des objets et extensions cantonales[^25]
 
-6
-7
-8
-9
-10
-11
-12
-13
-14
+###### Art. 7[^26] Modèle de données de la mensuration officielle
 
-2
+<sup>1</sup>
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduite par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduite par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+Une couche d’information du catalogue des objets (art. 6, al. 2, OMO) se compose d’un ou de plusieurs thèmes, un thème comportant à son tour un ou plusieurs objets. Les thèmes et les objets des couches d’information sont définis comme suit:
 
-Ordonnance technique du DDPS sur la mensuration officielle
+- a.
+  couche d’information «points fixes»:
+  - 1. points fixes planimétriques et altimétriques de catégorie 1 (PFP1, PFA1),
+  - 2. points fixes planimétriques et altimétriques de catégorie 2 (PFP2, PFA2),
+  - 3. points fixes planimétriques et altimétriques de catégorie 3 (PFP3, PFA3);
+- b.
+  couche d’information «couverture du sol»:
+  - 1. bâtiments,
+  - 2. surfaces à revêtement dur, subdivisées en: route/chemin, trottoir, îlot, chemin de fer, place d’aviation, bassin et autres surfaces à revêtement dur,
+  - 3. surfaces vertes, subdivisées en: champ/pré/pâturage, culture intensive (elle-même subdivisée en vigne et autre culture intensive), jardin, haut- et bas-marais et autre surface verte,
+  - 4. eaux, subdivisées en: eau stagnante, cours d’eau et roselière,
+  - 5. surfaces boisées, subdivisées en: forêt dense, pâturage boisé (lui-même subdivisé en «pâturage boisé dense» et «pâturage boisé ouvert») et autre surface boisée,
+  - 6. surfaces sans végétation, subdivisées en: rocher, glacier/névé, éboulis/sable, extraction de matériaux/décharge et autre surface sans végétation;
+- c. couche d’information «objets divers»: mur, bâtiment souterrain, autre corps de bâtiment, eau canalisée souterraine, escalier important, tunnel/passage inférieur/galerie, pont/passerelle, quai, fontaine, réservoir (s’il ne s’agit pas d’un bâtiment), pilier, couvert, silo/tour/gazomètre (s’il ne s’agit pas d’un bâtiment), haute cheminée, monument, mât/antenne, tour panoramique, ouvrage de protection des rives, seuil, paravalanche, socle massif, ruine/objet archéologique, débarcadère, rocher isolé, cordon boisé, ru, sentier, ligne aérienne à haute tension, conduite forcée d’installations hydrauliques, voie ferrée, téléphérique, télécabine/télésiège, téléphérique de chantier, skilift, bac, grotte/entrée de caverne, axe, arbre isolé important, statue/crucifix, source, point de référence d’institutions publiques ainsi que d’autres objets divers;
+- d. couche d’information «altimétrie»: modèle numérique de terrain (MNT) couvrant l’intégralité du territoire;
+- e. couche d’information «nomenclature»: nom local, nom de lieu, lieu-dit;
+- f.
+  couche d’information «biens-fonds»:
+  - 1. bien-fonds,
+  - 2. droit distinct et permanent,
+  - 3. mine,
+  - 4. point limite;
+- g.
+  couche d’information «conduites»:
+  - 1. conduite de pétrole, de gaz et autres conduites régies par la loi du 4 octobre 1963 sur les installations de transport par conduites[^27],
+  - 2. signaux indiquant la position des conduites;
+- h.
+  couche d’information «limites territoriales»:
+  - 1. limites de communes, y compris les points de limite territoriale,
+  - 2. limites de districts,
+  - 3. limites de cantons,
+  - 4. limites nationales;
+- i. couche d’information «territoires en mouvement permanent»: territoires en mouvement permanent au sens de l’art. 660*a* du code civil[^28];
+- j. couche d’information «adresses de bâtiments»: adresses de bâtiments selon la norme suisse SN 612040 (édition 2004-6)[^29];
+- k.
+  couche d’information «divisions administratives»:
+  - 1. domaines de numérotation,
+  - 2. répartitions des plans,
+  - 3. répartition des niveaux de tolérance,
+  - 4. bord de plan: indications sur le titre du plan du registre foncier.
 
-Art. 5
+<sup>2</sup> Le modèle de données de l’annexe A est déterminant pour la description des objets et de leurs attributs, ainsi que pour les informations nécessaires à l’échange de données.
 
-211.432.21
+###### Art. 8[^30] Conditions spéciales pour certains objets
 
-Canton
+<sup>1</sup> Les objets projetés des couches d’information «couverture du sol» et «biens-fonds», ainsi que ceux du thème «limites de communes», font partie intégrante du catalogue des objets de la mensuration officielle. Les bâtiments projetés sont aussi gérés dans la couche d’information «adresses de bâtiments». Les cantons règlent le système d’annonces.[^31]
 
-Le canton est, dans les limites des dispositions de la présente ordonnance, compétent
-pour:15
-a.
+<sup>2</sup> Il est possible de renoncer à déterminer l’altitude des PFP3 s’il existe des PFA3.
 
-fixer les niveaux de tolérance dans chaque cas particulier (art. 3 et 26);
+<sup>3</sup> Les objets des couches d’information «objets divers» et «conduites» sont à différencier selon qu’ils constituent des surfaces, des lignes ou des points.
 
-b.
+<sup>4</sup> Certains points particuliers bien déterminés peuvent être inclus dans les couches d’information «couverture du sol», «objets divers» ou «conduites».
 
-fixer les exigences relatives au niveau de tolérance 1 (art. 3 et 25);
+<sup>5</sup> Les attributs qui doivent être fixés par le canton sont indiqués dans l’annexe A par «attribution par le canton».
 
-c.16 décrire les extensions cantonales du modèle de données de la Confédération
-dans le langage de description des données INTERLIS (art. 43);
-d.
+<sup>6</sup> Biens-fonds et limites territoriales doivent être définis par des points limites ou des points de limite territoriale.
 
-assurer l’échange de données par l’interface de la mensuration officielle
-(art. 44 et 45);
+###### Art. 9[^32] Extensions cantonales du modèle de données de la Confédération
 
-e.
+<sup>1</sup> Les cantons peuvent définir au titre d’extensions au sens de l’art. 10 OMO entre autres d’autres couches d’information, d’autres subdivisions des objets de l’annexe A ou d’autres attributs pour les objets de l’annexe A.
 
-approuver la disposition et les procédés de mesure pour la couche
-d’information «points fixes» selon les articles 48 et 52;
+<sup>2</sup> Les extensions sont autorisées dans la mesure où elles ne violent pas les exigences du modèle de données de la Confédération et sont compatibles avec les décisions du département concernant le langage normalisé de description des données et l’interface de la mensuration officielle (IMO) selon l’art. 6<sup>bis</sup>, al. 2, OMO.
 
-f.
+## Chapitre 2 Définitions et degré de spécification
 
-se prononcer sur le traitement des différences de surface des biens-fonds lors
-de la comparaison des surfaces au sens de l’article 71 et lors de numérisations préalables;
+### Section 1 Conditions de levé
 
-g.
+###### Art. 10 Critères de levé
 
-assurer la conservation de la mensuration officielle (art. 80 à 88);
+<sup>1</sup>
 
-h.17 remplacer le plan cadastral existant qui a été numérisé préalablement par un
-nouveau plan cadastral (art. 91);
-i.18
-
-déterminer les objets à saisir pour la numérisation préalable (art. 95);
-
-j.19 attribuer les domaines de numérotation propres au canton (art. 3bis).
-Art. 6
-
-Service de vol
-
-1 Le service de vol de l’Office fédéral de topographie est à la disposition de la Con-
-
-fédération, des cantons et des particuliers pour effectuer, contre rémunération, toute
-prise de vue aérienne.20
-2 Le service de vol coordonne les prises de vues aériennes et collabore au dévelop-
-
-pement technique et méthodique des prises de vues aériennes et de leur réutilisation.
-3 ...21
-
-Art. 6bis22
-
-Système de référence géodésique et cadre de référence
-
-1 L’utilisation
-
-dans la mensuration officielle du nouveau système de référence
-CH1903+ (avec E = 2 600 000.000 m et N = 1 200 000.000 m) et de son cadre de
-référence planimétrique (MN95) est subordonnée à l’autorisation de la D+M.
-
-15
-16
-17
-18
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduite par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Abrogé par le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduit par le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
+Les objets au sens de l’art. 7 doivent faire l’objet d’un levé s’ils:
 
-3
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
-2 Extraits et restitutions doivent en tout cas pouvoir être remis dans le cadre de référence MN03.
-3 Les valeurs altimétriques sont exclusivement exploitées et publiées dans le cadre
-
-de référence NF02.
-
-Titre deuxième Catalogue des objets23
-Chapitre 1
-Catalogue des objets et extensions cantonales24
-Art. 7
-
-Description générale des objets25
-
-1 Une couche d’information comprend un ou plusieurs thèmes, un thème comprend
-
-un ou plusieurs objets. Couches d’information, thèmes et objets sont définis comme
-suit (art. 6, al. 2, OMO):26
-a.27 couche d’information «points fixes»:
-1. points fixes planimétriques et altimétriques de la catégorie 1 (PFP1,
-PFA1);
-2. points fixes planimétriques et altimétriques de la catégorie 2 (PFP2,
-PFA2);
-3. points fixes planimétriques et altimétriques de la catégorie 3 (PFP3,
-PFA3);
-b.
-
-couche d’information «couverture du sol»:
-1. bâtiments,
-2. surfaces à revêtement dur subdivisées en: route/chemin, trottoir, îlot,
-chemin de fer, place d’aviation, bassin et autre surface à revêtement
-dur,
-3. surfaces vertes subdivisées en: pré/champ/pâturage, culture intensive
-(elle-même subdivisée en vigne et autre culture intensive), jardin, tourbière et autre surface verte,
-4. eaux subdivisées en: eau stagnante, cours d’eau et roselière,
-5. surfaces boisées subdivisées en: forêt dense et autre surface boisée,
-6. surfaces sans végétation subdivisées en: rocher, glacier/névé, éboulis/sable, gravière/décharge et autre surface sans végétation;
-
-c.28 couche d’information «objets divers»:
-Mur, bâtiment souterrain, autre corps de bâtiment, eau canalisée souterraine,
-escalier important, tunnel/passage inférieur/galerie, pont/passerelle, quai,
-fontaine, réservoir (si ce n’est pas un bâtiment), pilier, couvert indépendant,
-silo/ tour/gazomètre (si ce n’est pas un bâtiment), cheminée, monument,
-23
-24
-25
-26
-27
-28
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+- a. sont soumis à une procédure d’autorisation ou de mise à l’enquête officielle,
+- b. remplissent une fonction essentielle et fournissent une information importante pour un grand nombre d’utilisateurs ou
+- c. ont une fonction d’orientation importante dans le terrain.
 
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
+<sup>2</sup> Dans des cas justifiés, la Direction fédérale des mensurations cadastrales[^33] peut supprimer l’obligation de levé pour certains objets au sens de l’al. 1, let. a.
 
-mât/antenne, tour panoramique, ouvrage de protection des rives, seuil, paravalanche, socle massif, ruine/objet archéologique, débarcadère, bloc erratique, cordon boisé, ru, sentier, ligne aérienne à haute tension, conduite forcée
-en surface, voie ferrée, téléphérique, télécabine/télésiège; téléphérique de
-chantier, skilift, bac, grotte/entrée de caverne, axe, arbre isolé important,
-statue/crucifix, source, point de référence d’institutions publiques ainsi que
-d’autres objets divers.
-d.
+<sup>3</sup> Les art. 13 à 23 s’appliquent aux objets qui ne répondent pas aux critères prévus à l’al. 1.
 
-couche d’information «altimétrie»:
-1. point coté, avec inscription de la cote, si elle existe,
-2.29 arête de terrain subdivisée en: ligne de rupture (cassure) et ligne de
-structure (douce) ainsi que d’autres arêtes.
+###### Art. 11 Conditions géométriques
 
-e.
+<sup>1</sup> Seuls les droites et les arcs de cercle sont autorisés comme éléments géométriques linéaires.
 
-couche d’information «nomenclature»: nom local, nom de lieu, lieu-dit;
+<sup>2</sup>
 
-f.
+Un arc de cercle ou une droite d’un même objet ne peuvent se recouper que de la manière suivante:
 
-couche d’information «biens-fonds»:
-1. bien-fonds,
-2.30 droit distinct et permanent comme spécialement droit de superficie et
-droit de source;
-3.31 mines;
-4.32 point limite.
+- a. dans la couche d’information «couverture du sol»: 5 cm;
+- b.[^34] dans la couche d’information «objets divers»: 5 cm;
+- c. dans la couche d’information «nomenclature»: 20 cm;
+- d. dans la couche d’information «biens-fonds»: 5 cm;
+- e.[^35] dans la couche d’information «limites territoriales»: 5 cm;
+- f.[^36] dans la couche d’information «territoires en mouvement permanent»: 20 cm;
+- g.[^37] dans la couche d’information «adresses de bâtiments»: 50 cm;
+- h.[^38] dans la couche d’information «divisions administratives»: 20 cm.
 
-g.
+###### Art. 12 Superposition de lignes
 
-couche d’information «conduites»:
-1. conduite de pétrole, de gaz et autres conduites régies par la législation
-sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux33,
-2. signal indiquant la situation des conduites;
+<sup>1</sup> Les lignes d’objets différents de couches d’information différentes peuvent être superposées lors du levé lorsque la distance entre elles ne dépasse pas trois fois l’erreur moyenne admise en vertu de l’art. 29.
 
-h.34 couche d’information «divisions administratives»:
-1. domaines de numérotation;
-2. limites communales y compris points de limite territoriale;
-3. limites de districts;
-4. limites de cantons;
-5. limites nationales;
-6. répartitions des plans;
-7. répartition des niveaux de tolérance;
-8. zones de glissement de terrain selon l’art. 660a du code civil (CC)35;
-9. adresses de bâtiment selon la norme suisse SN 612040 et axes de routes;
-10. bord de plan (indications sur le titre du plan pour le registre foncier).
-29
-30
-31
-32
-33
-34
-35
+<sup>2</sup> Les lignes de la couche d’information «biens-fonds» et les lignes des couches d’information «couverture du sol» et «objets divers» qui résultent de points exactement définis sur le terrain ne doivent pas être superposées.[^39]
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-RS 746.1 et 746.11
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-RS 210
+### Section 2 Couche d’information «couverture du sol»
 
-5
+###### Art. 13 Surface minimale
 
-211.432.21
+<sup>1</sup>
 
-Dispositions complémentaires et d'exécution du CC
+Font l’objet d’un levé les surfaces minimales approximatives suivantes:
 
-2 Le modèle de données de l’annexe A est déterminant pour la description des objets
+- a. NT 2 > 100 m<sup>2</sup>
+- b. NT 3 > 1000 m<sup>2</sup>
+- c. NT 4 et 5 > 2500 m<sup>2</sup>
 
-et de leurs attributs ainsi que pour les informations nécessaires à l’échange de données.36
-Art. 837
+<sup>2</sup> Sont réservés les art. 14, al. 2, et 21.
 
-Conditions spéciales pour certains objets
+###### Art. 14[^40] Bâtiments
 
-1 Les objets projetés des couches d’information «couverture du sol», «biens-fonds»
+<sup>1</sup>
 
-et du thème «limites communales» font partie intégrante du catalogue des objets de
-la mensuration officielle.
-2 Il est possible de renoncer à déterminer l’attitude des PFP3 s’il existe des PFA3.
-3 Les objets des couches d’information «objets divers» et «conduites» sont à diffé-
+Par bâtiments, on entend:
 
-rencier selon qu’ils constituent des surfaces, des lignes ou des points.
-4 Certains points particuliers bien déterminés peuvent être inclus dans les couches
+- a. les bâtiments au sens de l’art. 2 let. b de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^41];
+- b. d’autres constructions durables, bien ancrées dans le sol, couvertes d’un toit et utilisées dans un but déterminé.
 
-d’information «couverture du sol», «objets divers» ou «conduites».
-5 Les attributs qui doivent être fixés par le canton sont indiqués dans l’annexe A par
+<sup>2</sup>
 
-«attribution par le canton».
-6 Biens-fonds et limites territoriales doivent être définis par des points limites ou des
+La surface du bâtiment est déterminée par les parties de la façade principale dotées de la plus grande surface extérieure verticale. Les décrochements de façade de plus de 10 cm pour les NT 2 et 3 et de plus de 50 cm pour les NT 4 et 5 sont levés. Les détails le long des façades sont levés si les conditions suivantes sont remplies:
 
-points de limite territoriale.
-Art. 938
+- a. les saillies, les niches et les piliers excèdent 50 cm pour les NT 2 et 3 et 100 cm pour les NT 4 et 5;
+- b. les décrochements, les encorbellements et les avant-corps excèdent 50 cm pour le NT 2 et 100 cm pour les NT 3, 4 et 5.
 
-Extensions cantonales du modèle de données de la Confédération
+###### Art. 15 Surfaces à revêtement dur
 
-1 Les cantons peuvent définir au titre d’extensions au sens de l’art. 10 OMO entre
+Une surface à revêtement dur est une surface aménagée artificiellement, notamment une surface asphaltée, bétonnée, gravelée ou couverte de pierres ou de dalles. Les surfaces à revêtement dur sont notamment différenciées selon les objets suivants:
 
-autres d’autres couches d’information, d’autres subdivisions des objets de
-l’annexe A ou d’autres attributs pour les objets de l’annexe A.
-2 Les extensions sont autorisées dans la mesure où elles ne violent pas les exigences
+- a.[^42] objet «route/chemin»: surfaces remplissant une fonction de desserte pour la circulation des piétons et/ou des véhicules, telles que routes (y compris les bandes de stationnement), chemins agricoles, forestiers et de débardage, autres chemins (en terre battue) d’intérêt public et leurs écoulements, à savoir caniveaux et bordures en pierre;
+- a<sup>bis</sup>.[^43] objet «trottoir»: surfaces remplissant une fonction de desserte pour les piétons;
+- a<sup>ter</sup>.[^44] objet «îlot»: surfaces remplissant une fonction de contrôle du trafic;
+- b. objet «chemin de fer»: ensemble des installations ferroviaires jusqu’à la transition à d’autres genres de couverture du sol, y compris les fondations, les surfaces couvertes de gravier, sable ou ballast et les quais qui se trouvent entre ou à côté des voies;
+- c. objet «place d’aviation»: pistes d’envol et d’atterrissage, voies de roulement et aires de stationnement pour autant qu’il s’agisse de surfaces aménagées artificiellement;
+- d. objet «bassin»: ouvrages artificiels, y compris leurs bordures, tels que piscines et plongeoirs des bains publics, bassins (sur domaine public et privé), bassins de décantation des stations d’épuration des eaux, réservoirs pour la lutte contre le feu;
+- e. objet «autre surface à revêtement dur»: toutes les surfaces respectant les exigences de cette disposition, mais ne correspondant pas à un des objets décrits sous lettres a à d et dépassant la surface minimale au sens de l’art. 13, notamment les places de parc destinées aux véhicules, les routes d’accès et de desserte des bâtiments, les places de dépôt, aires de repos, esplanades ou installations sportives.
 
-du modèle de données de la Confédération et sont compatibles avec les décisions du
-département concernant le langage normalisé de description des données et l’interface de la mensuration officielle (IMO) selon l’art. 6bis, al. 2, OMO.
+###### Art. 16 Surfaces vertes
 
-Chapitre 2
-Section 1
+<sup>1</sup> Les surfaces vertes comprennent les sols naturels, sans les surfaces boisées.
 
-Définitions et degré de spécification
-Conditions de levé
+<sup>2</sup> L’objet «autre culture intensive» comprend notamment les cultures fruitières ou maraîchères.
 
-Art. 10
+<sup>3</sup> L’objet «jardin» comprend notamment les jardins d’agrément, les parcs, les jardins pour enfants, les buissons, les plantations de jardin, les arbustes, les gazons, les abords extérieurs des maisons.
 
-Critères de levé
+<sup>4</sup> L’objet «autre surface verte» comprend notamment les bermes centrales herbeuses des voies de circulation ou les berges.
 
-1 Les objets au sens de l’article 7 doivent faire l’objet d’un levé s’ils:
+###### Art. 17 Eaux
 
-36
-37
-38
+<sup>1</sup> Les surfaces d’eau comprennent toutes les eaux, sauf les bassins artificiels.
 
-6
+<sup>2</sup> L’objet «cours d’eau» comprend toutes les eaux courantes, telles que les rivières, les ruisseaux et les canaux, et l’objet «eau stagnante» comprend les eaux calmes, telles que les lacs et les étangs. En règle générale, la délimitation géométrique est reconnaissable, pour les rives naturelles, par le changement du genre de couverture du sol, et pour les rives artificielles, par le lit du cours d’eau. Les ouvrages de stabilisation des rives sont classés dans le genre de couverture du sol qui leur correspond.
 
-a.
+<sup>3</sup> L’objet «roselière» comprend les surfaces couvertes de roseaux servant de transition entre les eaux libres et la terre ferme. Les roseaux qui croissent en eau libre ne sont pas levés.
 
-sont soumis à une procédure d’autorisation ou de mise à l’enquête officielle,
+###### Art. 18 Surfaces boisées
 
-b.
+<sup>1</sup> Les surfaces boisées comprennent la forêt au sens de l’art. 2, al. 1, de la loi fédérale du 4 octobre 1991[^45] sur les forêts (loi sur les forêts, LFo).
 
-remplissent une fonction essentielle et fournissent une information importante pour un grand nombre d’utilisateurs ou
+<sup>2</sup> Les surfaces assujetties à une obligation de reboisement (art. 2, al. 2, let. c, LFo) sont considérées comme des objets projetés.
 
-c.
+<sup>3</sup> La délimitation géométrique de la forêt est effectuée, au besoin, d’entente avec les organes forestiers compétents.
 
-ont une fonction d’orientation importante dans le terrain.
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+<sup>4</sup> Les rideaux-abris de dimensions importantes en zone non bâtie sont levés et considérés comme des surfaces boisées.
 
-Ordonnance technique du DDPS sur la mensuration officielle
+<sup>5</sup> L’objet «pâturage boisé» englobe les surfaces au sens de l’art. 2 de l’ordonnance du 30 novembre 1992 sur les forêts[^46].[^47]
 
-211.432.21
+<sup>6</sup> La surface de l’objet «pâturage boisé» est subdivisée, de façon purement cartographique, en objets «pâturage boisé dense» et «pâturage boisé ouvert».[^48]
 
-2 Dans des cas justifiés, la D+M peut supprimer l’obligation de levé pour certains
+<sup>7</sup> L’objet «autre surface boisée» comprend les forêts pâturées, les zones boisées le long des rives et cours d’eau, les zones mixtes comprises entre la forêt et les pâturages, les rochers ou les éboulis ainsi que les zones de transition en altitude, à la limite climatique de la forêt, pour autant que ces surfaces ne puissent être affectées aux objets «forêt dense» ou «pâturage boisé».[^49]
 
-objets au sens du 1er alinéa, lettre a.
-3 Les articles 13 à 23 s’appliquent aux objets qui ne répondent pas aux critères pré-
+###### Art. 19 Surfaces sans végétation
 
-vus au 1er alinéa.
-Art. 11
+<sup>1</sup> On comprend par «surface sans végétation» toute surface du sol naturel qui ne peut être utilisée ni pour l’agriculture, ni pour la sylviculture.
 
-Conditions géométriques
+<sup>2</sup> L’objet «autre surface sans végétation» comprend notamment les zones mixtes entre herbe et rochers/éboulis, telles que les surfaces de buisson, les zones rocheuses et les zones de transition à la limite climatique de la végétation.
 
-1 Seuls les droites et les arcs de cercle sont autorisés comme éléments géométriques
+### Section 3 Couche d’information «objets divers»[^50]
 
-linéaires.
-2 Un arc de cercle ou une droite d’un même objet ne peuvent se recouper que de la
+###### Art. 20[^51] Rapport avec la couche d’information «couverture du sol»
 
-manière suivante:
-a.
+La couche d’information «objets divers» comprend les objets qui présentent une certaine importance pour la description de la couverture du sol, mais qui, vu leurs dimensions et leurs propriétés, sont négligeables ou n’ont qu’une portée secondaire au niveau de la partition du territoire.
 
-dans la couche d’information «couverture du sol»:
+###### Art. 21 Objets
 
-b.39
+Sont à classer dans la couche d’information «objets divers» notamment les objets:[^52]
 
-5 cm;
+- a. qui ne sont pas des bâtiments au sens de l’art. 14, par exemple les bâtiments souterrains, les encorbellements ou les balcons,
+- b.[^53] dont la délimitation précise comme surface n’est pas possible ou dont le levé comme surface entraînerait des frais disproportionnés, par exemple pour les rus et les sentes, et pour les chemins, les cours d’eau ou les torrents de montagne irréguliers,
+- c. qui sont de forme linéaire comme les voies ferrées ou
+- d. qui sont représentés dans le plan du registre foncier par des symboles, par exemple pour les arbres isolés importants.
 
-dans la couche d’information «objets divers»:
+### Section 4 Couche d’information «altimétrie»
 
-5 cm;
+###### Art. 22[^54] Définition et contenu
 
-c.
+<sup>1</sup> La couche d’information «altimétrie» est formée par un MNT.
 
-dans la couche d’information «nomenclature»:
+<sup>2</sup> Les données du MNT doivent pouvoir être diffusées dans le maillage à pas de 2 mètres.
 
-20 cm;
+<sup>3</sup>
 
-d.
+Le point de référence du maillage à pas de 2 mètres possède les coordonnées nationales suivantes:
 
-dans la couche d’information «biens-fonds»:
+- a. y = 600 000,00 m (coordonnée Est) et x = 200 000,00 m (coordonnée Nord) dans le cadre de référence MN03;
+- b. E = 2 600 000,00 m (coordonnée Est) et N = 1 200 000,00 m (coordonnée Nord) dans le cadre de référence MN95.
 
-5 cm;
+<sup>4</sup> Les cantons peuvent en plus proposer les données sous une autre forme déduite du MNT.
 
-e.40 dans la couche d’information «divisions administratives »:
-– en général:
-20 cm,
-– thèmes «domaines de numérotation» et «répartitions des plans» ainsi
-que toutes les limites territoriales
-5 cm.
-Art. 12
+###### Art. 23[^55]
 
-Superposition de lignes
+## Chapitre 3 Précision et fiabilité
 
-1 Les lignes d’objets différents de couches d’information différentes peuvent être su-
+### Section 1 Tolérances
 
-perposées lors du levé lorsque la distance entre elles ne dépasse pas trois fois
-l’erreur moyenne admise en vertu de l’article 29.
-2 Les lignes de la couche d’information «biens-fonds» et les lignes des couches
+###### Art. 24 Principe
 
-d’information «couverture du sol» et «objets divers» qui résultent de points exactement définis sur le terrain ne doivent pas être superposées.41
+<sup>1</sup> Les exigences de précision et de fiabilité sont régies par les niveaux de tolérance.
 
-Section 2
+<sup>2</sup> Les régions de très grande étendue où les sols ont une très faible valeur, pour lesquelles il n’est pas nécessaire que la précision et la fiabilité soient en rapport avec les niveaux de tolérances définis, peuvent faire l’objet d’un relevé simplifié si la Direction fédérale des mensurations cadastrales y consent.[^56]
 
-Couche d’information «couverture du sol»
+###### Art. 25 Exigence minimale pour le NT 1
 
-Art. 13
+<sup>1</sup> Le NT 1 (régions urbaines) doit satisfaire au moins aux exigences du NT 2.
 
-Surface minimale
+<sup>2</sup> L’art. 28 est réservé.
 
-1 Font l’objet d’un levé les surfaces minimales approximatives suivantes:
+###### Art. 26[^57] Attribution
 
-a.
+<sup>1</sup> Le canton fixe les NT pour chaque cas particulier.
 
-NT 2
+<sup>2</sup> Il désigne les régions visées à l’art. 24, al. 2.
 
-> 100 m2
+### Section 2 Précision
 
-b.
+###### Art. 27 Principe
 
-NT 3
+Les exigences de précision des points de la mensuration officielle sont définies par l’erreur moyenne (écart-type) et se réfèrent aux points de rattachement. Elles s’appliquent aux nouveaux calculs.
 
->1000 m2
+###### Art. 28[^58] Couche d’information «points fixes»
 
-c.
+<sup>1</sup> La précision planimétrique absolue (demi-grand axe de l’ellipse de confiance [ellipse d’erreur moyenne EMA, 1 sigma] en cm) s’élève à:
 
-NT 4 et 5
+| Catégorie de point | NT1 | NT2 | NT3 | NT4 | NT5 |
+|---|---|---|---|---|---|
+| PFP2 | 3 | 3 | 3 | 8 | 8 |
+| PFP3 | * | 5 | 5 | 10 | 10 |
+| PFA 1/2/3** | * | 10 | 20 | 50 | 100 |
+| * selon les prescriptions cantonales, mais au moins équivalent au NT2 |  |  |  |  |  |
+| ** selon les exigences de précision applicables aux couches d’information «couverture du sol» et «objets divers» |  |  |  |  |  |
 
->2500 m2
+<sup>2</sup> La précision altimétrique (écart-type [erreur moyenne, 1 sigma] altimétrique EMH en cm) s’élève à:
 
-2 Sont réservés les articles 14, 2e alinéa, et 21.
+| Catégorie de point | NT1 | NT2 | NT3 | NT4 | NT5 |
+|---|---|---|---|---|---|
+| PFP2 | 4,5 | 4,5 | 4,5 | 12 | 12 |
+| PFP3** | * | 7,5 | 7,5 | 15 | 15 |
+| PFA2 (nivelé) | * | 0,5 | 0,5 | – | – |
+| PFA2 (GNSS) | 3,0 | 3,0 | 4,0 | 5,0 | – |
+| PFA3 | * | 0,5 | – | – | – |
+| * selon les prescriptions cantonales, mais au moins équivalent au NT2 |  |  |  |  |  |
+| ** pour autant qu’aucun PFA3 ne soit disponible |  |  |  |  |  |
 
-39
-40
-41
+<sup>3</sup> Les précisions obtenues sont justifiées numériquement au moyen de la méthode des moindres carrés. Elles ne doivent pas dépasser les valeurs citées aux al. 1 et 2.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+<sup>4</sup> La limite de tolérance acceptée pour l’appréciation d’erreurs éventuelles sur les coordonnées resp. d’erreurs altimétriques éventuelles est égale à trois fois les valeurs citées aux al. 1 et 2.
 
-7
+###### Art. 29 Couches d’information «couverture du sol» et «objet divers»[^59]
 
-211.432.21
+<sup>1</sup> La précision planimétrique (écart-type en cm) pour un point défini exactement sur le terrain, comme un angle de bâtiment ou de mur, est la suivante:
 
-Art. 14
+| NT 2 | NT 3 | NT 4 | NT 5 |
+|---|---|---|---|
+| 10 | 20 | 50 | 100 |
 
-Dispositions complémentaires et d'exécution du CC
+<sup>2</sup> Dans le cas d’objets que l’on ne peut déterminer avec précision sur le terrain, la précision planimétrique correspond à la précision de détermination.[^60]
 
-Bâtiments
+<sup>3</sup> La précision planimétrique a priori des méthodes de mesure et de calcul doit être justifiée.
 
-1 Les bâtiments sont des constructions durables, bien ancrées dans le sol et servant à
+###### Art. 30[^61] Couche d’information «altimétrie»
 
-l’habitat, à l’artisanat ou à l’industrie au sens large.
-2 La surface du bâtiment est déterminée par la façade principale dotée de la plus
+<sup>1</sup> Dans les régions de NT 2 à 4 dont l’altitude est inférieure à 2000 m, la précision altimétrique du MNT valant pour des types de terrain définis avec précision in situ, par exemple des routes, s’élève à 80 cm (écart-type 1σ).
 
-grande surface extérieure verticale. Les décrochements de façade de plus de 10 cm
-pour les NT 2 et 3, et de 50 cm pour les NT 4 et 5, sont levés. Les détails le long des
-façades, tels que les encorbellements, les piliers ou autres saillies et niches, sont levés s’ils dépassent 50 cm pour le NT 2 et 100 cm pour les NT 3, 4 et 5.42
-Art. 15
+<sup>2</sup> Dans les régions de NT 2 à 4 dont l’altitude est inférieure à 2000 m, la précision altimétrique du MNT valant pour des types de terrain non définis avec précision in situ, par exemple des versants abrupts ou des sols forestiers, s’élève à 200 cm (écart-type 1σ).
 
-Surfaces à revêtement dur
+<sup>3</sup> Dans les régions dont l’altitude excède 2000 m et dans les régions de NT5, la précision altimétrique du MNT s’élève à 10 m (écart-type 1σ).
 
-Une surface à revêtement dur est une surface aménagée artificiellement, notamment
-une surface asphaltée, bétonnée, gravelée ou couverte de pierres ou de dalles. Les
-surfaces à revêtement dur sont notamment différenciées selon les objets suivants:
-a.
+<sup>4</sup> La différence entre une altitude mesurée directement et la valeur correspondante déduite du MNT doit au plus s’élever au triple de l’écart-type selon les al. 1 à 3.
 
-objet «route/chemin»: surfaces remplissant une fonction de desserte pour la
-circulation des piétons et des véhicules, telles que routes (y compris les bandes de stationnement), chemins agricoles, forestiers et de débardage, sentiers
-(surfaces en terre battue) et leurs écoulements, à savoir caniveaux et bordures en pierre. Les chemins de jardins qui ne sont pas d’intérêt public ne sont
-pas levés.
+###### Art. 31 Couches d’information «biens-fonds» et «conduites»
 
-b.
+<sup>1</sup> La précision planimétrique (écart-type en cm) pour un point défini exactement dans le terrain est:
 
-objet «chemin de fer»: ensemble des installations ferroviaires jusqu’à la transition à d’autres genres de couverture du sol, y compris les fondations, les
-surfaces couvertes de gravier, sable ou ballast et les quais qui se trouvent
-entre ou à côté des voies.
+| NT 2 | NT 3 | NT 4 | NT 5 |
+|---|---|---|---|
+| 3.5 | 7 | 15 | 35 |
 
-c.
+<sup>2</sup> La précision planimétrique (écart-type en cm) pour un point non défini exactement dans le terrain, en bordure d’une route, d’un ruisseau ou le long d’une crête, est:
 
-objet «place d’aviation»: pistes d’envol et d’atterrissage, voies de roulement
-et aires de stationnement pour autant qu’il s’agisse de surfaces aménagées
-artificiellement.
+| NT 2 | NT 3 | NT 4 | NT 5 |
+|---|---|---|---|
+| 20 | 35 | 75 | 150 |
 
-d.
+<sup>3</sup> La précision des méthodes de mesure et de calcul et la précision planimétrique obtenue a posteriori doivent être justifiées numériquement pour chaque point.
 
-objet «bassin»: ouvrages artificiels, y compris leurs bordures, tels que piscines et plongeoirs des bains publics, bassins (sur domaine public et privé),
-bassins de décantation des stations d’épuration des eaux, réservoirs pour la
-lutte contre le feu.
+<sup>4</sup> La limite de tolérance acceptée pour l’appréciation d’erreurs éventuelles est égale à trois fois l’écart-type calculé au sens des al. 1 et 2.
 
-e.
+###### Art. 32[^62] Couche d’information «limites territoriales»[^63]
 
-objet «autre surface à revêtement dur»: toutes les surfaces respectant les exigences de cette disposition, mais ne correspondant pas à un des objets décrits sous lettres a à d et dépassant la surface minimale au sens de l’article
-13, notamment les places de parc destinées aux véhicules, les routes d’accès
-et de desserte des bâtiments, les places de dépôt, aires de repos, esplanades
-ou installations sportives.
+Les exigences de précision de la couche d’information «biens-fonds» s’appliquent aux limites territoriales.
 
-Art. 16
+### Section 3 Fiabilité
 
-Surfaces vertes
+###### Art. 33[^64] Principe
 
-1 Les surfaces vertes comprennent les sols naturels, sans les surfaces boisées.
-2 L’objet «autre culture intensive» comprend notamment les cultures fruitières ou
+<sup>1</sup> Les mesures et les calculs sont effectués de telle sorte que, grâce aux déterminations surabondantes et indépendantes, tous les points bénéficient d’une protection suffisante contre les erreurs grossières.
 
-maraîchères.
-42
+<sup>2</sup> Les instruments doivent être périodiquement contrôlés et étalonnés afin d’éviter les erreurs systématiques.
 
-8
+<sup>3</sup> Une preuve de fiabilité doit être apportée pour tous les points des couches d’information «points fixes» (sans la précision planimétrique des PFA), «biens-fonds» et «limites territoriales», ainsi que pour les points particuliers au sens de l’art. 8, al. 4.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+###### Art. 34 Couche d’information «points fixes»
 
-Ordonnance technique du DDPS sur la mensuration officielle
+La fiabilité externe de chaque point est à justifier au moyen de valeurs statistiques appropriées. La déformation des résultats par des erreurs grossières non décelées ne doit pas dépasser trois fois la valeur de la précision planimétrique ou altimétrique fixée à l’art. 28.
 
-211.432.21
+###### Art. 35 Couche d’information «biens-fonds»
 
-3 L’objet «jardin» comprend notamment les jardins d’agrément, les parcs, les jardins
+La fiabilité externe de chaque point est à justifier au moyen de valeurs appropriées. La déformation des résultats par des erreurs grossières non décelées ne doit pas dépasser cinq fois la valeur de la précision planimétrique fixée à l’art. 31, al. 1 et 2.
 
-pour enfants, les buissons, les plantations de jardin, les arbustes, les gazons, les
-abords extérieurs des maisons.
-4 L’objet «autre surface verte» comprend notamment les bermes centrales herbeuses
+###### Art. 36[^65] Couche d’information «limites territoriales»[^66]
 
-des voies de circulation ou les berges.
-Art. 17
+Les exigences de la couche d’information «biens-fonds» s’appliquent aux limites territoriales.
 
-Eaux
+## Chapitre 4 Renouvellement
 
-1 Les surfaces d’eau comprennent toutes les eaux, sauf les bassins artificiels.
-2 L’objet «cours d’eau» comprend toutes les eaux courantes, telles que les rivières,
+###### Art. 37 Principes
 
-les ruisseaux et les canaux, et l’objet «eau stagnante» comprend les eaux calmes,
-telles que les lacs et les étangs. En règle générale, la délimitation géométrique est
-reconnaissable, pour les rives naturelles, par le changement du genre de couverture
-du sol, et pour les rives artificielles, par le lit du cours d’eau. Les ouvrages de stabilisation des rives sont classés dans le genre de couverture du sol qui leur correspond.
-3 L’objet «roselière» comprend les surfaces couvertes de roseaux servant de transi-
+<sup>1</sup> Le renouvellement sert à créer les éléments de la mensuration officielle selon les nouvelles dispositions à partir de mensurations approuvées définitivement selon les anciennes dispositions.
 
-tion entre les eaux libres et la terre ferme. Les roseaux qui croissent en eau libre ne
-sont pas levés.
-Art. 18
+<sup>2</sup> Il faut reprendre et réutiliser tous les éléments de l’ancienne mensuration et les compléter ou les actualiser conformément aux dispositions de la présente ordonnance.
 
-Surfaces boisées
+<sup>3</sup> Les dispositions sur les définitions et le degré de spécification (art. 10 à 23) ainsi que sur la précision et la fiabilité (art. 27 à 36) seront respectées sous réserve des art. 38 à 41.
 
-1 Les surfaces boisées comprennent la forêt au sens de l’article 2, 1er alinéa, de la loi
+###### Art. 38 Couche d’information «points fixes»
 
-fédérale du 4 octobre 199143 sur les forêts (loi sur les forêts, LFo).
-2 Les surfaces assujetties à une obligation de reboisement (art. 2, 2e al., let. c, LFo)
+<sup>1</sup> La preuve du respect des exigences de précision et de fiabilité selon les nouvelles dispositions doit pouvoir être apportée compte tenu des documents existants de la mensuration définitivement approuvée. Sinon, des mesures et des calculs complémentaires doivent être effectués.
 
-sont considérées comme des objets projetés.
-3 La délimitation géométrique de la forêt est effectuée, au besoin, d’entente avec les
+<sup>2</sup> Les attributs manquants sont complétés.
 
-organes forestiers compétents.
-4 Les rideaux-abris de dimensions importantes en zone non bâtie sont levés et consi-
+<sup>3</sup> La densité des points fixes existants est adaptée aux exigences prévues à l’art. 49. Les points fixes manquants ou endommagés sont rétablis pour autant qu’ils soient repris. Les repères secondaires devenus nécessaires sont matérialisés.
 
-dérés comme des surfaces boisées.
-5 L’objet «autre surface boisée» comprend notamment les pâturages boisés, les parcs
+<sup>4</sup> Lors du renouvellement par étapes des autres couches d’information, seuls les points fixes nécessaires au renouvellement des données de l’étape et à leur mise à jour sont renouvelés.
 
-boisés, les zones boisées le long des rives et cours d’eau, les zones mixtes comprises
-entre la forêt et les pâturages/rochers/éboulis et les zones de transition en altitude, à
-la limite climatique de la forêt, où moins de 50 pour cent de la surface du sol est recouverte par les couronnes des arbres.
-Art. 19
+###### Art. 39 Couche d’information «biens-fonds»
 
-Surfaces sans végétation
+<sup>1</sup> La preuve du respect des exigences de précision et de fiabilité selon les nouvelles dispositions peut être apportée compte tenu des documents existants de la mensuration définitivement approuvée. Servent notamment de documents les carnets de terrain, les protocoles de levé, les calculs, les esquisses et les plans cadastraux.
 
-1 On comprend par «surface sans végétation» toute surface du sol naturel qui ne peut
+<sup>2</sup> Les signes de démarcation manquants ou endommagés ne doivent pas être remplacés.
 
-être utilisée ni pour l’agriculture, ni pour la sylviculture.
-2 L’objet «autre surface sans végétation» comprend notamment les zones mixtes en-
+###### Art. 40 Couches d’information «couverture du sol» et «objets divers»[^67]
 
-tre herbe et rochers/éboulis, telles que les surfaces de buisson, les zones rocheuses et
-les zones de transition à la limite climatique de la végétation.
+<sup>1</sup> Les objets manquants sont à compléter, les objets superflus à éliminer.
 
-43
+<sup>2</sup> Les documents existants et mis à jour des mensurations définitivement approuvées, ainsi que d’autres documents appropriés comme les photos aériennes ou les plans d’exécution, permettent d’apporter ces compléments.
 
-RS 921.0
+###### Art. 41 Couche d’information «nomenclature»
 
-9
+<sup>1</sup> Si la nomenclature est révisée lors du renouvellement, la procédure est discutée avec la commission de nomenclature.
 
-211.432.21
+<sup>2</sup> Si la nomenclature n’est pas révisée, les noms valables au moment du renouvellement et déjà approuvés par la commission de nomenclature sont repris.
 
-Dispositions complémentaires et d'exécution du CC
+# Titre troisième Description normalisée des données de la mensuration officielle et IMO[^68]
 
-Section 3
+## Chapitre 1[^69] Généralités
 
-Couche d’information «objets divers»44
+###### Art. 42 Définition
 
-Art. 2045
+<sup>1</sup> La description du modèle de données de la mensuration officielle est assurée par le langage de description de données INTERLIS défini par les normes suisses SN 612030 (édition 1998) et SN 612031 (édition 2006)[^70].[^71]
 
-Rapport avec la couche d’information «couverture du sol»
+<sup>2</sup> L’IMO est définie par le modèle de données de la mensuration officielle décrit en INTERLIS (annexe A) ainsi que par la description du format de transfert y relatif selon le compilateur INTERLIS.
 
-La couche d’information «objets divers» comprend les objets qui présentent une
-certaine importance pour la description de la couverture du sol, mais qui, vu leurs
-dimensions et leurs propriétés, sont négligeables ou n’ont qu’une portée secondaire
-au niveau de la partition du territoire.
-Art. 21
+###### Art. 43 Extensions cantonales du modèle de données de la Confédération
 
-Objets
+Le canton doit décrire ses extensions dans le langage de description des données INTERLIS.
 
-Sont à classer dans la couche d’information «objets divers» notamment les objets:46
-a.
+## Chapitre 2 Echange de données
 
-qui ne sont pas des bâtiments au sens de l’article 14, par exemple les bâtiments souterrains, les encorbellements ou les balcons,
+###### Art. 44 Principe
 
-b.
+<sup>1</sup> Celui qui souhaite obtenir des données de la mensuration officielle a le droit d’exiger qu’elles lui soient fournies par l’IMO.
 
-dont la délimitation précise de la surface n’est pas possible ou dont le classement dans les surfaces entraînerait des frais disproportionnés, par exemple
-pour les rus et les sentes, et pour les chemins, les cours d’eau ou les torrents
-de montagne irréguliers,
+<sup>2</sup> Celui qui fournit des données pour la mensuration officielle a le droit d’exiger que le destinataire accepte ces données par le biais de l’IMO.
 
-c.
+<sup>3</sup> En vue de l’échange de données, les parties conviennent des supports, des polices de caractères et des protocoles.
 
-qui sont de forme linéaire comme les voies ferrées ou
+###### Art. 45 Compatibilité avec l’IMO
 
-d.
+<sup>1</sup>
 
-qui sont représentés dans le plan du registre foncier par des symboles, par
-exemple pour les arbres isolés importants.
+Les systèmes informatiques qui servent à l’échange de données de la mensuration officielle doivent remplir les conditions suivantes:
 
-Section 4
+- a. accepter des données de l’IMO,
+- b. produire des données pour l’IMO et
+- c. accepter des données de l’IMO et reproduire ces données retraitées pour l’IMO.
 
-Couche d’information «altimétrie»
+<sup>2</sup> …[^72]
 
-Art. 22
+# Titre quatrième Points fixes
 
-Définition et contenu
+## Chapitre 1 Généralités
 
-La couche d’information «altimétrie» comprend un modèle numérique de terrain
-(MNT) couvrant l’ensemble du territoire et indiquant:
-a.
+###### Art. 46 Définition
 
-les lignes de rupture, telles que les ruptures de terrain bien définies, les crêtes, les bords de lac, les murs ou les bords de talus,
+<sup>1</sup> Les points fixes sont des points de rattachement pour la mensuration officielle qui sont déterminés par des mesures et des méthodes de compensation dans le système de référence de la mensuration nationale et qui sont matérialisés durablement sur le terrain par la pose de repères fixes.
 
-b.
+<sup>2</sup> Les points fixes sont déterminés en planimétrie et, le cas échéant, en altitude.
 
-les lignes de structure, telles que les légères ruptures de pente, les bosses ou
-les dépressions,
+###### Art. 47 Classification
 
-c.
+<sup>1</sup> Les points fixes comprennent les points de la mensuration nationale et ceux de la mensuration officielle. On détermine en général les coordonnées planimétriques et l’altitude des points fixes planimétriques (PFP), l’altitude et, avec une précision moindre, les coordonnées planimétriques des points fixes altimétriques (PFA).
 
-les points isolés caractéristiques.
+<sup>2</sup> Les points fixes planimétriques sont répartis en points de la mensuration nationale (catégorie 1: PFP1) et points de la mensuration officielle (catégorie 2: PFP2 et catégorie 3: PFP3).
 
-Art. 23
+<sup>3</sup> Les points fixes altimétriques sont répartis en points de la mensuration nationale (catégorie 1: PFA1) et points de la mensuration officielle (catégorie 2: PFA2 et catégorie 3: PFA3).
 
-Degré de spécification
+<sup>4</sup> Les autres points qui ne sont pas matérialisés de façon durable, mais qui servent au levé de détail, au piquetage ou à une consolidation du réseau, doivent répondre aux mêmes exigences que les PFP.
 
-1 Dans les zones à bâtir construites, seules les lignes de rupture le long des routes et
+###### Art. 48 Attributions
 
-chemins et les ruptures importantes de terrains sont prises en considération, tandis
-qu’en dehors des routes, seuls quelques points isolés indispensables à la détermination des caractéristiques du terrain sont levés.
-44
-45
-46
+<sup>1</sup> L’Office fédéral de topographie est responsable des premiers relevés, des renouvellements et de la mise à jour des points fixes de la catégorie 1 ainsi que de la vérification des points fixes de la catégorie 2.[^73]
 
-10
+<sup>2</sup> Le canton est responsable des premiers relevés, des renouvellements et de la mise à jour des points fixes des catégories 2 et 3 ainsi que de la vérification des points fixes de la catégorie 3.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+## Chapitre 2 Densité et disposition des mesures
 
-Ordonnance technique du DDPS sur la mensuration officielle
+###### Art. 49 Densité des points fixes planimétriques
 
-211.432.21
+<sup>1</sup> Le nombre de points fixes planimétriques par km<sup>2</sup> est fixé pour les besoins de la mise à jour compte tenu des valeurs indicatives suivantes:
 
-2 Dans les zones à bâtir non construites ainsi que dans les régions agricoles et fores-
+| Type de terrain | PFP3/km<sup>2</sup> (PFP2 inclus) | Distance moyenne entre points<sup>[^74]</sup> (valeurs arrondies) |
+|---|---|---|
+| NT 1 | 150 | 100 m |
+| NT 2 | 70 | 150 m |
+| NT 3 | 20 | 250 m |
+| NT 4 | 10 | 400 m |
+| NT 5 | 2 | 850 m |
 
-tières, toutes les lignes de rupture et de structure marquantes ainsi que les points
-isolés indispensables à la détermination des caractéristiques du terrain sont levés.47
-3 Dans les régions d’estivage et dans les régions improductives, les détails du terrain
+<sup>2</sup> La densité de points doit être maintenue à un faible niveau et atteindre au plus 0,5 PFP1 et PFP2 par km<sup>2</sup>.[^75]
 
-sont levés en gros, et seules les ruptures le long des routes et des chemins ainsi que
-les ruptures importantes sont levées. Seuls quelques rares points isolés sont pris en
-considération. Il s’agit de reprendre des produits existants dans la mesure où ils
-remplissent les exigences de l’art. 30.48
+<sup>3</sup> Dans les régions où le réseau des points fixes existe, la densité des points peut être adaptée aux valeurs indicatives selon l’al. 1 lors de la mise à jour.
 
-Chapitre 3
-Section 1
+###### Art. 50[^76] Densité des points fixes altimétriques
 
-Précision et fiabilité
-Tolérances
+<sup>1</sup> Le canton fixe dans chaque cas la densité requise de PFA2 et de PFA3.
 
-Art. 24
+<sup>2</sup> Il établit au besoin les PFA2 requis.
 
-Principe
+###### Art. 51 Disposition des mesures
 
-Les exigences de précision et de fiabilité sont régies par les niveaux de tolérance.
-Art. 25
+<sup>1</sup> Les mesures doivent être disposées de telle façon que les exigences de précision et de fiabilité (art. 28 et 34) soient respectées.
 
-Exigence minimale pour le NT 1
+<sup>2</sup> La disposition des mesures doit tenir compte des points fixes existants (principe de voisinage).
 
-1 Le NT 1 (régions urbaines) doit satisfaire au moins aux exigences du NT 2.
-2 L’article 28 est réservé.
+<sup>3</sup> La disposition des mesures doit être conçue de manière à ce que les coordonnées planimétriques et les altitudes des points de rattachement soient contrôlées.
 
-Art. 26
+###### Art. 52 Approbation
 
-Attribution
+Lors d’un premier relevé ou d’un renouvellement, la disposition des mesures doit être approuvée par l’autorité compétente au sens de l’art. 48.
 
-Le canton fixe les niveaux de tolérance pour chaque cas particulier.
+## Chapitre 3 Matérialisation
 
-Section 2
+###### Art. 53[^77]
 
-Précision
+<sup>1</sup> Chaque point fixe doit être matérialisé de façon durable et à un emplacement stable avant le début des mesures.
 
-Art. 27
+<sup>2</sup> Des fiches signalétiques sont établies pour les PFP2 et les PFA2.
 
-Principe
+## Chapitre 4 Analyses et calculs
 
-Les exigences de précision des points de la mensuration officielle sont définies par
-l’erreur moyenne (écart-type) et se réfèrent aux points de rattachement. Elles s’appliquent aux nouveaux calculs.
+###### Art. 54 Modèle mathématique
 
-47
-48
+<sup>1</sup> Le calcul se fait par la méthode des moindres carrés.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+<sup>2</sup> Toutes les mesures seront introduites avec une erreur moyenne a priori réaliste.
 
-11
+<sup>3</sup> Après contrôle des points de rattachement (en planimétrie et altimétrie), ceux-ci sont considérés comme fixes.
 
-211.432.21
+###### Art. 55 Test des mesures
 
-Dispositions complémentaires et d'exécution du CC
+<sup>1</sup> La preuve doit être apportée que, dans la compensation libre, aucun écart-type ne dépasse la limite admise.
 
-Art. 28
+<sup>2</sup> Comme valeur limite de l’écart-type, on admet la valeur 3,5. Le risque d’erreur de 2<sup>e</sup> type est fixé à 5 %.
 
-Couche d’information «points fixes»
+###### Art. 56 Preuve de qualité
 
-1 La précision planimétrique (écart-type en cm) des PFP2 et PFP3 est calculée selon
+<sup>1</sup> Dans la compensation définitive, il faut prouver que les exigences de précision et de fiabilité ont été respectées pour chaque point.
 
-la formule suivante:
+<sup>2</sup> Indépendamment de la catégorie des points et du niveau de tolérance, le programme de compensation doit fournir une statistique des valeurs de précision et de fiabilité atteintes. Les valeurs hors tolérance sont signalées spécialement.
 
-PFP2
+## Chapitre 5 Service d’annonce et mise à jour périodique
 
-NT1
+###### Art. 57 Service d’annonce
 
-NT2
+<sup>1</sup> L’Office fédéral de topographie annonce aux cantons les modifications apportées aux points de la catégorie 1.
 
-0.7+s49
+<sup>2</sup> Les cantons annoncent à l’Office fédéral de topographie les dégâts constatés ou les mises en danger des points fixes de la catégorie 1.
 
-1.7+2s
+<sup>3</sup> Les cantons annoncent à l’Office fédéral de topographie toute modification apportée à des points fixes de catégorie 2.[^78]
 
-PFP3
+<sup>4</sup> Les spécialistes de la mensuration officielle annoncent à l’autorité de surveillance compétente les dégâts, modifications ou mises en danger des points fixes des catégories 1 et 2.
 
-1.8+5.7 s′
-
-50
-
-NT3
-
-NT4
-
-NT5
-
-1.7+2s
-
-3.3+2s
-
-3.3+2s
-
-1.8+5.7 s′
-
-3.5+10.6 s′
-
-3.5+10.6 s′ .51
-
-1bis La précision
-
-planimétrique (écart-type en cm) des points fixes altimétriques
-(PFA1, PFA2, PFA3) correspond à la précision planimétrique pour un point défini
-avec exactitude dans le terrain des couches d’information «couverture du sol» ou
-«objets divers».52
-2 La précision altimétrique (écart-type en cm) des PFP2 et PFP3 ainsi que des PFA2
-
-et PFA3 est calculée selon la formule suivante:
-
-PFP2
-PFP353
-PFA2
-PFA3
-
-NT1
-
-NT2
-
-NT3
-
-NT4
-
-NT5
-
-1.7+2s
-
-1.7+2.7s
-5+8s′
-0.03+0.3s
-2s
-
-1.7+2.7s
-5+8s′
-0.03+0.3s
-
-3.3+2.7s
-10+15s′
-
-3.3+2.7s
-10+15s′
-
-3 Les précisions obtenues a posteriori sont justifiées numériquement au moyen de la
-méthode des moindres carrés. Elles ne dépasseront pas les valeurs selon le 1er et le 2e
-alinéas (demi grand axe de l’ellipse d’erreur moyenne planimétrique EMA pour la
-planimétrie et erreur moyenne altimétrique EMH pour l’altimétrie).
-4 La limite de tolérance acceptée pour l’appréciation d’erreurs éventuelles est égale à
-
-trois fois l’écart-type calculé selon les formules des 1er et 2e alinéas.
-Couches d’information «couverture du sol» et «objet divers»54
-
-Art. 29
-
-1 La précision planimétrique (écart-type en cm) pour un point défini exactement sur
-
-le terrain, comme un angle de bâtiment ou de mur, est la suivante:
-NT 2
-
-NT 3
-
-NT 4
-
-NT 5
-
-10
-
-20
-
-50
-
-100
-
-49
-50
-51
-52
-53
-54
-
-12
-
-s = Distance en km entre deux points voisins quelconques.
-s’ = Distance en km entre le point considéré et le point de rattachement le plus proche.
-Nouvelle teneur selon le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduit par le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-Pour autant qu’il n’existe pas de PFA communaux.
-Nouvelle teneur selon le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
-
-2 La précision planimétrique (écart-type en cm) pour un point non défini exactement
-sur le terrain, comme un bord de forêt, de pré ou de pâturage, est la suivante:
-
-NT 2
-
-NT 3
-
-NT 4
-
-NT 5
-
-20
-
-50
-
-100
-
-200
-
-3 La précision planimétrique a priori des méthodes de mesure et de calcul doit être
-
-justifiée.
-Art. 30
-
-Couche d’information «altimétrie»
-
-1 Dans le NT 2, la précision altimétrique (écart-type en cm) est de 20 cm pour un
-
-point défini exactement sur le terrain (p. ex. point de route). Pour les autres points,
-le 2e alinéa régit la précision altimétrique.
-2 Dans les NT 2, 3 et 4, la précision altimétrique (écart-type en m) pour un point non
-
-défini exactement sur le terrain est: 1+3.5 tg α55.
-
-3 La différence entre une altitude mesurée directement et la valeur correspondante
-
-interpolée du modèle numérique de terrain ne doit pas dépasser trois fois l’écart-type
-au sens des 1er et 2e alinéas.
-4 Dans le NT 5, la précision altimétrique du MNT 25 est déterminante.
-
-Art. 31
-
-Couches d’information «biens-fonds» et «conduites»
-
-1 La précision planimétrique (écart-type en cm)
-
-pour un point défini exactement
-
-dans le terrain est:
-NT 2
-
-NT 3
-
-NT 4
-
-NT 5
-
-3.5
-
-7
-
-15
-
-35
-
-2 La précision planimétrique (écart-type en cm) pour un point non défini exactement
-dans le terrain, en bordure d’une route, d’un ruisseau ou le long d’une crête, est:
-
-NT 2
-
-NT 3
-
-NT 4
-
-NT 5
-
-20
-
-35
-
-75
-
-150
-
-3 La précision des méthodes de mesure et de calcul et la précision planimétrique obtenue a posteriori doivent être justifiées numériquement pour chaque point.
-4 La limite de tolérance acceptée pour l’appréciation d’erreurs éventuelles est égale à
-
-trois fois l’écart-type calculé au sens des 1er et 2e alinéas.
-
-55
-
-Angle de déclivité moyenne du terrain en gon.
-
-13
-
-211.432.21
-
-Art. 3256
-
-Dispositions complémentaires et d'exécution du CC
-
-Couche d’information «divisions administratives»
-
-Les exigences de précision de la couche d’information «biens-fonds» s’appliquent
-aux limites territoriales.
-
-Section 3
-
-Fiabilité
-
-Art. 33
-
-Principe
-
-1 La
-
-preuve de fiabilité doit être apportée pour chaque point des couches
-d’information «points fixes», «biens-fonds» et pour les limites territoriales de la
-couche d’information «divisions administratives», ainsi que pour les points particuliers conformément à l’art. 8, al. 4.57
-2 Les mesures et les calculs sont effectués de telle sorte que la détermination des
-
-points par des mesures indépendantes et surabondantes se fasse sans erreur grossière.
-3 Les instruments sont périodiquement contrôlés et étalonnés afin d’éviter les erreurs
-systématiques.
-
-Art. 34
-
-Couche d’information «points fixes»
-
-La fiabilité externe de chaque point est à justifier au moyen de valeurs statistiques
-appropriées. La déformation des résultats par des erreurs grossières non décelées ne
-doit pas dépasser trois fois la valeur de la précision planimétrique ou altimétrique
-fixée à l’article 28.
-Art. 35
-
-Couche d’information «biens-fonds»
-
-La fiabilité externe de chaque point est à justifier au moyen de valeurs appropriées.
-La déformation des résultats par des erreurs grossières non décelées ne doit pas dépasser cinq fois la valeur de la précision planimétrique fixée à l’article 31, 2e et 3e
-alinéas.
-Art. 3658
-
-Couche d’information «divisions administratives»
-
-Les exigences de la couche d’information «biens-fonds» s’appliquent aux limites
-territoriales.
-
-56
-57
-58
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-Chapitre 4
-
-Renouvellement
-
-Art. 37
-
-Principes
-
-211.432.21
-
-1 Le renouvellement sert à créer les éléments de la mensuration officielle selon les
-
-nouvelles dispositions à partir de mensurations approuvées définitivement selon les
-anciennes dispositions.
-2 Il faut reprendre et réutiliser tous les éléments de l’ancienne mensuration et les
-compléter ou les actualiser conformément aux dispositions de la présente ordonnance.
-3 Les dispositions sur les définitions et le degré de spécification (art. 10 à 23) ainsi
-que sur la précision et la fiabilité (art. 27 à 36) seront respectées sous réserve des
-articles 38 à 41.
-
-Art. 38
-
-Couche d’information «points fixes»
-
-1 La preuve du respect des exigences de précision et de fiabilité selon les nouvelles
-
-dispositions doit pouvoir être apportée compte tenu des documents existants de la
-mensuration définitivement approuvée. Sinon, des mesures et des calculs complémentaires doivent être effectués.
-2 Les attributs manquants sont complétés.
-3 La densité des points fixes existants est adaptée aux exigences prévues à l’article
-49. Les points fixes manquants ou endommagés sont rétablis pour autant qu’ils
-soient repris. Les repères secondaires devenus nécessaires sont matérialisés.
-4 Lors du
-
-renouvellement par étapes des autres couches d’information, seuls les
-points fixes nécessaires au renouvellement des données de l’étape et à leur mise à
-jour sont renouvelés.
-Art. 39
-
-Couche d’information «biens-fonds»
-
-1 La preuve du respect des exigences de précision et de fiabilité selon les nouvelles
-
-dispositions peut être apportée compte tenu des documents existants de la mensuration définitivement approuvée. Servent notamment de documents les carnets de terrain, les protocoles de levé, les calculs, les esquisses et les plans cadastraux.
-2 Les signes de démarcation manquants ou endommagés ne doivent pas être rempla-
-
-cés.
-Art. 40
-
-Couches d’information «couverture du sol» et «objets divers»59
-
-1 Les objets manquants sont à compléter, les objets superflus à éliminer.
-2 Les documents existants et mis à jour des mensurations définitivement approuvées,
-
-ainsi que d’autres documents appropriés comme les photos aériennes ou les plans
-d’exécution, permettent d’apporter ces compléments.
-
-59
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-
-15
-
-211.432.21
-
-Art. 41
-
-Dispositions complémentaires et d'exécution du CC
-
-Couche d’information «nomenclature»
-
-1 Si la nomenclature est révisée lors du renouvellement, la procédure est discutée
-
-avec la commission de nomenclature.
-2 Si la nomenclature n’est pas révisée, les noms valables au moment du renouvelle-
-
-ment et déjà approuvés par la commission de nomenclature sont repris.
-
-Titre troisième
-Description normalisée des données de la mensuration officielle
-et IMO60
-Chapitre 161 Généralités
-Art. 42
-
-Définition
-
-1 La description du modèle de données de la mensuration officielle est assurée par le
-
-langage de description des données INTERLIS selon la norme suisse SN 612030.
-2 L’IMO est définie par le modèle de données de la mensuration officielle décrit en
-
-INTERLIS (annexe A) ainsi que par la description du format de transfert y relatif
-selon le compilateur INTERLIS.
-Art. 43
-
-Extensions cantonales du modèle de données de la Confédération
-
-Le canton doit décrire ses extensions dans le langage de description des données
-INTERLIS.
-
-Chapitre 2
-
-Echange de données
-
-Art. 44
-
-Principe
-
-1 Celui qui souhaite obtenir des données de la mensuration officielle a le droit d’exi-
-
-ger qu’elles lui soient fournies par l’IMO.
-2 Celui qui fournit des données pour la mensuration officielle a le droit d’exiger que
-le destinataire accepte ces données par le biais de l’IMO.
-3 En vue de l’échange de données, les parties conviennent des supports, des polices
-de caractères et des protocoles.
-
-Art. 45
-
-Compatibilité avec l’IMO
-
-1 Les systèmes informatiques qui servent à l’échange de données de la mensuration
-
-officielle doivent remplir les conditions suivantes:
-a.
-60
-61
-
-16
-
-accepter des données de l’IMO,
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
-
-b.
-
-produire des données pour l’IMO et
-
-c.
-
-accepter des données de l’IMO et reproduire ces données retraitées pour
-l’IMO.
-
-2 La D+M veille au développement d’INTERLIS.62
-
-Titre quatrième Points fixes
-Chapitre 1
-Généralités
-Art. 46
-
-Définition
-
-1 Les points fixes sont des points de rattachement pour la mensuration officielle qui
-
-sont déterminés par des mesures et des méthodes de compensation dans le système
-de référence de la mensuration nationale et qui sont matérialisés durablement sur le
-terrain par la pose de repères fixes.
-2 Les points fixes sont déterminés en planimétrie et, le cas échéant, en altitude.
-
-Art. 47
-
-Classification
-
-1 Les points fixes comprennent les points de la mensuration nationale et ceux de la
-
-mensuration officielle. On détermine en général les coordonnées planimétriques et
-l’altitude des points fixes planimétriques (PFP), l’altitude et, avec une précision
-moindre, les coordonnées planimétriques des points fixes altimétriques (PFA).
-2 Les points fixes planimétriques sont répartis en points de la mensuration nationale
-
-(catégorie 1: PFP1) et points de la mensuration officielle (catégorie 2: PFP2 et catégorie 3: PFP3).
-3 Les points fixes altimétriques sont répartis en points de la mensuration nationale
-
-(catégorie 1: PFA1) et points de la mensuration officielle (catégorie 2: PFA2 et catégorie 3: PFA3).
-4 Les autres points qui ne sont pas matérialisés de façon durable, mais qui servent au
-
-levé de détail, au piquetage ou à une consolidation du réseau, doivent répondre aux
-mêmes exigences que les PFP.
-Art. 48
-
-Attributions
-
-1 L’Office fédéral de topographie est responsable des premiers relevés, des renou-
-
-vellements et de la mise à jour des points fixes de la catégorie 1 ainsi que de la vérification des points fixes de la catégorie 2.63
-2 Le canton est responsable des premiers relevés, des renouvellements et de la mise à
-
-jour des points fixes des catégories 2 et 3 ainsi que de la vérification des points fixes
-de la catégorie 3.
-
-62
-63
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-
-17
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
-Chapitre 2
-
-Densité et disposition des mesures
-
-Art. 49
-
-Densité des points fixes planimétriques
-
-1 Le nombre de points fixes planimétriques par km2 est fixé pour les besoins de la
-
-mise à jour compte tenu des valeurs indicatives suivantes:
-Type de terrain
-
-PFP3/km2
-(PFP2 inclus)
-
-Distance moyenne entre
-points64 (valeurs arrondies)
-
-NT 1
-NT 2
-NT 3
-NT 4
-NT 5
-
-150
-70
-20
-10
-2
-
-100 m
-150 m
-250 m
-400 m
-850 m
-
-2 Le nombre de PFP2 ne devrait pas dépasser 1,5 point par km2.
-3 Dans les régions où le réseau des points fixes existe, la densité des points peut être
-
-adaptée aux valeurs indicatives selon le 1er alinéa lors de la mise à jour.
-Art. 50
-
-Densité des points fixes altimétriques
-
-1 On choisira la densité des PFA2 de manière à ce que, dans chaque localité impor-
-
-tante, au moins un groupe de PFA2 soit à disposition.
-2 La distance moyenne entre les PFA3 peut varier entre 150 et 250 m.
-
-Art. 51
-
-Disposition des mesures
-
-1 Les mesures doivent être disposées de telle façon que les exigences de précision et
-
-de fiabilité (art. 28 et 34) soient respectées.
-2 La disposition des mesures doit tenir compte des points fixes existants (principe de
-
-voisinage).
-3 La disposition des mesures doit être conçue de manière à ce que les coordonnées
-
-planimétriques et les altitudes des points de rattachement soient contrôlées.
-Art. 52
-
-Approbation
-
-Lors d’un premier relevé ou d’un renouvellement, la disposition des mesures doit
-être approuvée par l’autorité compétente au sens de l’article 48.
-
-64
-
-18
-
-En supposant une répartition homogène en carré.
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-Chapitre 3
-
-211.432.21
-
-Matérialisation
-
-Art. 53
-1 Chaque point fixe doit être matérialisé de façon durable et à un emplacement stable
-
-avant le début des mesures.
-2 La matérialisation est constituée par des repères primaires et éventuellement des
-
-repères secondaires. Les premiers servent à l’identification univoque du point. Les
-seconds servent à la reconstruction du repère primaire, avec la précision exigée, en
-cas de disparition ou de détérioration de ce dernier.
-3 Tous les PFP2 et un choix de PFP3 sont pourvus de repères secondaires. Les PFA2
-
-et PFA3 ne sont matérialisés que par des repères primaires.
-4 Des fiches signalétiques sont établies pour les PFA2 et PFA3 ainsi que pour les
-
-PFP2 et PFP3 pourvus de repères secondaires.
-
-Chapitre 4
-
-Analyses et calculs
-
-Art. 54
-
-Modèle mathématique
-
-1 Le calcul se fait par la méthode des moindres carrés.
-2 Toutes les mesures seront introduites avec une erreur moyenne a priori réaliste.
-3 Après contrôle des points de rattachement (en planimétrie et altimétrie), ceux-ci
-
-sont considérés comme fixes.
-Art. 55
-
-Test des mesures
-
-1 La preuve doit être apportée que, dans la compensation libre, aucun écart-type ne
-
-dépasse la limite admise.
-2 Comme valeur limite de l’écart-type, on admet la valeur 3,5. Le risque d’erreur de
-
-2e type est fixé à 5 pour cent.
-Art. 56
-
-Preuve de qualité
-
-1 Dans la compensation définitive, il faut prouver que les exigences de précision et
-
-de fiabilité ont été respectées pour chaque point.
-2 Indépendamment
-
-de la catégorie des points et du niveau de tolérance, le programme de compensation doit fournir une statistique des valeurs de précision et de
-fiabilité atteintes. Les valeurs hors tolérance sont signalées spécialement.
-
-19
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
-Chapitre 5
-
-Service d’annonce et mise à jour périodique
-
-Art. 57
-
-Service d’annonce
-
-1 L’Office fédéral de topographie annonce aux cantons les modifications apportées
-
-aux points de la catégorie 1.
-2 Les cantons annoncent à l’Office fédéral de topographie les dégâts constatés ou les
-mises en danger des points fixes de la catégorie 1.
-3 Les cantons livrent périodiquement à l’Office fédéral de topographie une copie des
-
-fiches signalétiques modifiées des points fixes de la catégorie 2.
-4 Les spécialistes de la mensuration officielle annoncent à l’autorité de surveillance
-
-compétente les dégâts, modifications ou mises en danger des points fixes des catégories 1 et 2.
-Art. 58
-
-Mise à jour périodique
+###### Art. 58 Mise à jour périodique
 
 La mise à jour inclut une visite périodique des points fixes.
 
-Chapitre 6
+## Chapitre 6 Cas particuliers
 
-Cas particuliers
+###### Art. 59[^79] Zones de territoires en mouvement permanent
 
-Art. 5965
+Dans les zones de territoires en mouvement permanent, un réseau de points fixes adapté aux conditions spécifiques est mis en place immédiatement avant l’exécution de la mensuration.
 
-Zones de glissement
+###### Art. 60 Points fixes pour des besoins particuliers
 
-Dans les zones de glissement au sens de l’art. 660a CC66, un réseau adapté aux conditions spécifiques est établi avant la mise en œuvre de la mensuration officielle.
-Art. 60
+Les points fixes établis en dehors de la mensuration officielle pour des besoins particuliers sont à intégrer à la mensuration officielle pour autant que cela soit judicieux et qu’ils répondent aux exigences de celle-ci.
 
-Points fixes pour des besoins particuliers
+# Titre cinquième Extraits et documentation technique[^80]
 
-Les points fixes établis en dehors de la mensuration officielle pour des besoins particuliers sont à intégrer à la mensuration officielle pour autant que cela soit judicieux
-et qu’ils répondent aux exigences de celle-ci.
+## Chapitre 1 Champ d’application et définitions
 
-Titre cinquième Autres extraits et documentation technique
-Chapitre 1 Champ d’application et définitions
-Art. 61
+###### Art. 61 Champ d’application
 
-Champ d’application
+<sup>1</sup> Les dispositions du présent titre s’appliquent aux extraits et aux documents techniques visés à l’art. 6*a*, al. 3, OMO.[^81]
 
-1 Les dispositions de ce titre s’appliquent aux autres extraits et aux documents tech-
+<sup>2</sup> Elles ne s’appliquent ni au plan du registre foncier ni aux documents de la numérisation préalable.
 
-niques au sens de l’article 9 OMO.
-2 Elles ne s’appliquent ni au plan du registre foncier ni aux documents de la numéri-
+###### Art. 62[^82] Extraits
 
-sation préalable.
+Sont considérés comme des extraits au sens de l’art. 6*a*, al. 3, OMO, l’état descriptif de l’immeuble, le plan et le tableau de mutation, ainsi que le plan des périmètres des zones de territoires en mouvement permanent.
 
-65
-66
+###### Art. 63[^83] Documentation technique
 
-20
+Sont considérés comme des documents techniques au sens de l’art. 6*a*, al. 3, OMO, les procès-verbaux de contrôle, les originaux des documents de mesure, les documents de travail et de contrôle, la comparaison des surfaces en cas de renouvellement, la répartition des plans et le rapport de l’adjudicataire.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-RS 210
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-Art. 62
-
-211.432.21
-
-Extraits
-
-Sont considérés comme d’autres extraits au sens de l’article 9 OMO, l’état descriptif
-du bien-fonds, le plan et le tableau de mutation ainsi que le plan des zones de glissement.
-Art. 63
-
-Documentation technique
-
-Sont considérés comme documentation technique au sens de l’article 9 OMO, les
-procès-verbaux de contrôle, la documentation des mesures originales, les documents
-de travail et de contrôle, la comparaison des surfaces en cas de renouvellement, le
-plan de répartition et le rapport de l’adjudicataire.
-Art. 64
-
-Etablissement et mise à jour
+###### Art. 64 Etablissement et mise à jour
 
 L’annexe B indique pour chaque couche d’information les extraits et la documentation à établir et mettre à jour.
 
-Chapitre 2
+## Chapitre 2 Extraits pour la tenue du registre foncier
 
-Extraits pour la tenue du registre foncier
+###### Art. 65[^84] Etat descriptif de l’immeuble
 
-Art. 65
+<sup>1</sup>
 
-Etat descriptif des biens-fonds
+L’état descriptif de l’immeuble comprend:
 
-1 L’état descriptif du bien-fonds comprend
+- a. le nom de la commune;
+- b. le numéro du plan du registre foncier;
+- c. le numéro et la surface en m<sup>2</sup> de l’immeuble ou du droit distinct et permanent;
+- d. une information adéquate sur la localisation des objets concernés, par exemple le nom local ou le nom de rue;
+- e. le numéro ou tout autre identificateur des bâtiments;
+- f. une liste des objets de la couche d’information «couverture du sol».
 
-a.
+<sup>2</sup> L’état descriptif de l’immeuble doit être daté.
 
-le nom de la commune;
+<sup>3</sup> Les prescriptions de l’ordonnance technique du DFJP et du DDPS du 6 juin 2007 concernant le registre foncier (OTRF)[^85] s’appliquent pour l’échange de données électronique entre la mensuration officielle et le registre foncier.
 
-b.
+###### Art. 66 Plan et tableau de mutation
 
-le numéro du plan du registre foncier;
+<sup>1</sup> Le plan et le tableau de mutation renseignent sur les modifications intervenues sur les objets de la couche d’information «biens-fonds».
 
-c.
+<sup>2</sup>
 
-le numéro et la surface en m2 du bien-fonds et, le cas échéant, du droit distinct et permanent;
+Le plan de mutation contient notamment:
 
-d.
+- a. le nom de la commune et le numéro de mutation;
+- b. l’ancien et le nouvel état des objets concernés avec mise en évidence graphique des modifications envisagées;
+- c. l’ancien et le nouveau numéro de chaque objet;
+- d. une information adéquate sur la localisation des objets concernés, par exemple le nom local ou le nom de rue;
+- e. la direction du nord, l’échelle du plan et
+- f. la date d’exécution et la signature de l’ingénieur géomètre.
 
-une information adéquate sur la localisation des objets concernés, par exemple le nom local ou le nom de rue;
+<sup>3</sup>
 
-e.
+Le tableau de mutation contient notamment:
 
-le numéro ou tout autre identificateur des bâtiments et
+- a. le nom de la commune et le numéro de mutation;
+- b. les surfaces ajoutées ou retranchées à chaque objet;
+- c. les éventuelles différences d’arrondis;
+- d. la date d’exécution et la signature de l’ingénieur géomètre.
 
-f.
+<sup>4</sup> Les prescriptions de l’OTRF[^86] s’appliquent pour l’échange de données électronique entre la mensuration officielle et le registre foncier.[^87]
 
-une liste des objets de la couche d’information «couverture du sol».
+###### Art. 67[^88] Plan des périmètres des zones de territoires en mouvement permanent
 
-2 L’état descriptif du bien-fonds doit être daté.
+Un plan des périmètres est établi pour les zones de territoires en mouvement permanent.
 
-Art. 66
+## Chapitre 3 Documentation technique
 
-Plan et tableau de mutation
-
-1 Le plan et le tableau de mutation renseignent sur les modifications intervenues sur
-
-les objets de la couche d’information «biens-fonds».
-2 Le plan de mutation contient notamment:
-
-a.
-
-le nom de la commune et le numéro de mutation;
-
-b.
-
-l’ancien et le nouvel état des objets concernés avec mise en évidence graphique des modifications envisagées;
-
-c.
-
-l’ancien et le nouveau numéro de chaque objet;
-
-21
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
-d.
-
-une information adéquate sur la localisation des objets concernés, par exemple le nom local ou le nom de rue;
-
-e.
-
-la direction du nord, l’échelle du plan et
-
-f.
-
-la date d’exécution et la signature de l’ingénieur géomètre.
-
-3 Le tableau de mutation contient notamment:
-
-a.
-
-le nom de la commune et le numéro de mutation;
-
-b.
-
-les surfaces ajoutées ou retranchées à chaque objet;
-
-c.
-
-les éventuelles différences d’arrondis;
-
-d.
-
-la date d’exécution et la signature de l’ingénieur géomètre.
-
-Art. 67
-
-Plan des zones de glissement
-
-Un plan des zones de glissement au sens de l’article 660a CC67 doit être établi.
-
-Chapitre 3
-
-Documentation technique
-
-Art. 68
-
-Procès-verbaux de contrôle
+###### Art. 68 Procès-verbaux de contrôle
 
 Des procès-verbaux de contrôle donnant des indications sur le contrôle et l’étalonnage des instruments utilisés pour la saisie et la diffusion des données de la mensuration officielle doivent être dressés.
-Art. 69
 
-Mesures originales
+###### Art. 69 Mesures originales
 
 Les mesures originales doivent être conservées. Le genre de documentation est libre.
-Art. 7068
 
-Documents de travail et de contrôle
+###### Art. 70[^89] Documents de travail et de contrôle
 
-Sont considérés comme des documents de travail notamment les documents techniques prouvant l’exhaustivité, la plausibilité (conformité et concordance des données
-avec la base de données), la qualité et la cohérence des données de la mensuration
-officielle (procès-verbaux d’ajustage, dessins de contrôle, plans des vecteurs, etc.).
-Art. 71
+Sont considérés comme des documents de travail notamment les documents techniques prouvant l’exhaustivité, la plausibilité (conformité et concordance des données avec la base de données), la qualité et la cohérence des données de la mensuration officielle (procès-verbaux d’ajustage, dessins de contrôle, plans des vecteurs, etc.).
 
-Comparaison des surfaces lors d’un renouvellement
+###### Art. 71 Comparaison des surfaces lors d’un renouvellement
 
-Lors d’un renouvellement, les anciennes et les nouvelles surfaces des biens-fonds
-sont comparées plan par plan et les différences et tolérances qui en résultent sont
-mises en évidence.
+Lors d’un renouvellement, les anciennes et les nouvelles surfaces des biens-fonds sont comparées plan par plan et les différences et tolérances qui en résultent sont mises en évidence.
 
-67
-68
+###### Art. 72 Répartition des plans
 
-22
+La répartition des plans du registre foncier sera documentée sur un plan à petite échelle.
 
-RS 210
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+###### Art. 73 Rapport de l’adjudicataire
 
-Ordonnance technique du DDPS sur la mensuration officielle
+<sup>1</sup> Le rapport de l’adjudicataire présente les principales dispositions et décisions prises ainsi que les résultats obtenus au cours des travaux de mensuration.
 
-Art. 72
+<sup>2</sup>
 
-211.432.21
+Le rapport de l’adjudicataire comporte notamment:
 
-Répartition des plans
+- a. la situation de départ et le but des travaux de mensuration;
+- b. une description des travaux de mensuration, des méthodes et des résultats;
+- c. une information sur la gestion et la mise à jour des données;
+- d. des considérations sur la rentabilité des travaux de mensuration;
+- e. une appréciation globale et
+- f. le répertoire des documents.
 
-La répartition des plans du registre foncier sera documentée sur un plan à petite
-échelle.
-Art. 73
+###### Art. 73a[^90] Emoluments
 
-Rapport de l’adjudicataire
+L’émolument uniforme prévu à l’art. 38, al. 1, OMO pour le certificat de conformité d’un extrait sous forme analogique s’élève à 50 francs pour le premier exemplaire, puis à 5 francs pour chaque exemplaire supplémentaire.
 
-1 Le rapport de l’adjudicataire présente les principales dispositions et décisions pri-
+# Titre sixième Remaniements parcellaires (art. 2, al. 2, OMO)
 
-ses ainsi que les résultats obtenus au cours des travaux de mensuration.
-2 Le rapport de l’adjudicataire comporte notamment:
+###### Art. 74 Principes de simplification des levés
 
-a.
+La densité des points pour la couche d’information «points fixes» ainsi que la précision et la fiabilité pour la couche d’information «biens-fonds» peuvent être réduites au sens des art. 75, 76 et 77.
 
-la situation de départ et le but des travaux de mensuration;
+###### Art. 75 Couche d’information «points fixes»
 
-b.
+La densité des points du réseau de points fixes doit répondre aux besoins de la procédure de remaniement, notamment la détermination du périmètre, la préparation et l’exécution des dispositions techniques et la saisie rationnelle des données des autres couches d’information.
 
-une description des travaux de mensuration, des méthodes et des résultats;
+###### Art. 76 Couche d’information «biens-fonds» dans des zones hors mensuration
 
-c.
+<sup>1</sup> Dans les zones hors mensuration, seules les limites censées ne pas être touchées par le remaniement parcellaire sont abornées.
 
-une information sur la gestion et la mise à jour des données;
+<sup>2</sup> Les cantons peuvent réduire les exigences de précision au sens de l’art. 31 dans les limites des niveaux de tolérance.
 
-d.
+<sup>3</sup> La preuve de la fiabilité au sens de l’art. 35 n’est pas obligatoire.
 
-des considérations sur la rentabilité des travaux de mensuration;
+###### Art. 77 Couche d’information «biens-fonds» dans les zones de mensuration
 
-e.
+Dans les zones où une mensuration existe déjà, la couche d’information «biens-fonds» peut être traitée selon les dispositions de la numérisation préalable (art. 89 à 108).
 
-une appréciation globale et
-
-f.
-
-le répertoire des documents.
-
-Titre sixième Remaniements parcellaires (art. 2, 2e al., OMO)
-Art. 74
-
-Principes de simplification des levés
-
-La densité des points pour la couche d’information «points fixes» ainsi que la précision et la fiabilité pour la couche d’information «biens-fonds» peuvent être réduites
-au sens des articles 75, 76 et 77.
-Art. 75
-
-Couche d’information «points fixes»
-
-La densité des points du réseau de points fixes doit répondre aux besoins de la procédure de remaniement, notamment la détermination du périmètre, la préparation et
-l’exécution des dispositions techniques et la saisie rationnelle des données des autres
-couches d’information.
-Art. 76
-
-Couche d’information «biens-fonds» dans des zones hors
-mensuration
-
-1 Dans les zones hors mensuration, seules les limites censées ne pas être touchées
-par le remaniement parcellaire sont abornées.
-2 Les cantons peuvent réduire les exigences de précision au sens de l’article 31 dans
-les limites des niveaux de tolérance.
-3 La preuve de la fiabilité au sens de l’article 35 n’est pas obligatoire.
-
-23
-
-211.432.21
-
-Art. 77
-
-Dispositions complémentaires et d'exécution du CC
-
-Couche d’information «biens-fonds» dans les zones de mensuration
-
-Dans les zones où une mensuration existe déjà, la couche d’information «biensfonds» peut être traitée selon les dispositions de la numérisation préalable (art. 89 à
-108).
-Art. 78
-
-Travaux après remaniement parcellaire
+###### Art. 78 Travaux après remaniement parcellaire
 
 Après remaniement parcellaire:
-a.
 
-les limites de la couche d’information «biens-fonds» sont déterminées, les
-points limites sont piquetés et matérialisés conformément aux dispositions
-de l’OMO et
+- a. les limites de la couche d’information «biens-fonds» sont déterminées, les points limites sont piquetés et matérialisés conformément aux dispositions de l’OMO et
+- b. les données de toutes les couches d’information sont complétées de façon à ce qu’elles remplissent les exigences de la mensuration officielle.
 
-b.
+###### Art. 79 Coordination des procédures
 
-les données de toutes les couches d’information sont complétées de façon à
-ce qu’elles remplissent les exigences de la mensuration officielle.
+La Direction fédérale des mensurations cadastrales coordonne les indemnités versées pour les travaux techniques de la mensuration lorsqu’ils sont effectués en même temps que des remaniements parcellaires agricoles ou sylvicoles.
 
-Art. 79
+# Titre septième Gestion de la mensuration officielle, archivage et établissement d’un historique[^91]
 
-Coordination des procédures
+## Chapitre 1 Généralités
 
-La D+M coordonne les indemnités versées pour les travaux techniques de la mensuration lorsqu’ils sont effectués en même temps que des remaniements parcellaires
-agricoles ou sylvicoles.
+###### Art. 80[^92] Définition
 
-Titre septième:
-Conservation de la mensuration officielle et archivage des documents
-Chapitre 1 Généralités
-Art. 80
+La gestion de la mensuration officielle comprend les mesures d’ordre technique et organisationnel visant à la gestion des données, à la conservation, à l’archivage, à l’établissement d’un historique et à la sécurité des éléments de la mensuration officielle afin d’en maintenir la valeur.
 
-Définition
+###### Art. 81 Surveillance
 
-La conservation comprend les mesures techniques et organisationnelles utiles à la
-gestion des données ainsi qu’à la garde, à l’archivage et à la sécurité des éléments de
-la mensuration officielle afin d’en maintenir la valeur.
-Art. 81
+Les cantons vérifient périodiquement la gestion des données selon les art. 83 et 84 ainsi que la sécurité des données au sens de l’art. 85.
 
-Surveillance
-
-Les cantons vérifient périodiquement la gestion des données selon les articles 83 et
-84 ainsi que la sécurité des données au sens de l’article 85.
-Art. 82
-
-Unité de gestion
+###### Art. 82 Unité de gestion
 
 La commune est la plus petite unité de gestion des éléments de la mensuration officielle.
 
-24
+## Chapitre 2 Gestion des données de la mensuration officielle[^93]
 
-Ordonnance technique du DDPS sur la mensuration officielle
+###### Art. 83 Document de gestion des données
 
-211.432.21
+Des documents de gestion des données doivent être établis et actualisés en permanence; leur teneur minimale est la suivante:[^94]
 
-Chapitre 2
+- a.[^95] situation de départ au moment de l’élaboration de la base de données numériques d’une ou de plusieurs communes, avec appréciation de la qualité, de l’actualité et du caractère complet des travaux antérieurs et description de la documentation et des modes d’archivage et d’établissement d’un historique des documents existants;
+- b. responsabilité de la gestion des données;
+- c. compétence pour toute intervention ou modification;
+- d. diagramme de l’organisation interne pour la mise à jour des données;
+- e.[^96] description de la documentation technique établie lors de l’exécution de la mensuration officielle et à établir lors des mises à jour, indications concernant l’archivage et l’établissement d’un historique de cette documentation;
+- f. directives en cas d’erreurs dans les données ou de contradictions dans la base de données et
+- g. procès-verbal d’exploitation.
 
-Entretien des données de la mensuration officielle69
+###### Art. 84 Contrôle des modifications des données
 
-Art. 83
+<sup>1</sup> Après modification des données, le responsable doit en contrôler le caractère exhaustif, la cohérence, la plausibilité et la qualité et consigner cela dans un procès-verbal.
 
-Document de gestion des données
+<sup>2</sup> Des processus informatisés doivent être utilisés au moins pour le contrôle de la plausibilité selon l’al. 1.
 
-Des documents de gestion des données doivent être établis et constamment actualisés; leur teneur minimale est la suivante:
-a.
+###### Art. 85 Sécurité des données
 
-situation de départ au moment de l’élaboration de la base de données numériques d’une ou de plusieurs communes avec appréciation de la qualité, de
-l’actualité et du caractère complet des travaux antérieurs et description de la
-documentation et du mode d’archivage des documents existants;
+<sup>1</sup> Celui qui est chargé de la gestion des données de la mensuration officielle a l’obligation de prendre des mesures de sécurité conformes aux principes reconnus en la matière et correspondant aux techniques du moment.
 
-b.
+<sup>2</sup> Un plan de sécurité informatique doit être établi, dont la teneur sera axée sur la norme suisse SN 612010 en vigueur.[^97]
 
-responsabilité de la gestion des données;
+## Chapitre 3 Gestion des autres éléments de la mensuration officielle[^98]
 
-c.
+###### Art. 86 Repères des points fixes et signes de démarcation
 
-compétence pour toute intervention ou modification;
+Les cantons prennent les dispositions nécessaires à la protection et à l’entretien des repères des points fixes et des signes de démarcation.
 
-d.
+###### Art. 87[^99] Plans, documents et éléments de l’ancienne mensuration officielle
 
-diagramme de l’organisation interne pour la mise à jour des données;
+<sup>1</sup>
 
-e.
+Le canton édicte les prescriptions nécessaires à la gestion:
 
-description de la documentation technique établie lors de l’exécution de la
-mensuration officielle et à établir lors des mises à jour, indications concernant l’archivage de cette documentation;
+- a. des plans du registre foncier;
+- b. des autres extraits établis en vue de la tenue du registre foncier, et
+- c. de la documentation technique.
 
-f.
+<sup>2</sup> Il édicte des directives sur l’archivage et sur l’établissement d’un historique pour les éléments de la mensuration officielle établis selon les anciennes dispositions.
 
-directives en cas d’erreurs dans les données ou de contradictions dans la
-base de données et
+## Chapitre 4 Archivage et établissement d’un historique[^100]
 
-g.
+###### Art. 88
 
-procès-verbal d’exploitation.
+<sup>1</sup> L’archivage des documents techniques et l’établissement de leur historique garantissent le suivi de toutes les modifications entreprises pendant le délai de garde visé à l’al. 2.[^101]
 
-Art. 84
+<sup>2</sup> Les documents établis selon les art. 68, 70 et 71 sont gardés jusqu’à l’approbation de la mensuration, ceux qui sont établis selon les art. 69, 72 et 73 le sont jusqu’au renouvellement des couches d’information correspondantes.
 
-Contrôle des modifications des données
+<sup>3</sup> Les mesures et calculs effectués pour la détermination des points fixes selon les art. 54 à 56 sont archivés de manière complète et adéquate.
 
-1 Après modification des données, le responsable doit en contrôler le caractère ex-
+<sup>4</sup> Les cantons règlent l’archivage des extraits visés aux art. 65 à 67, ainsi que l’établissement de leur historique. Les prescriptions de l’OTRF[^102] sont réservées.[^103]
 
-haustif, la cohérence, la plausibilité et la qualité et consigner cela dans un procèsverbal.
-2 Des processus informatisés doivent être utilisés au moins pour le contrôle de la
+# Titre huitième Numérisation préalable de la mensuration officielle
 
-plausibilité selon le 1er alinéa.
-Art. 85
+## Chapitre 1 Généralités
 
-Sécurité des données
+###### Art. 89 But
 
-1 Celui qui est chargé de la gestion des données de la mensuration officielle a l’obli-
+<sup>1</sup>
 
-gation de prendre des mesures de sécurité conformes aux principes reconnus en la
-matière et correspondant aux techniques du moment.
-2 Un plan de sécurité informatique doit être établi, dont la teneur sera axée sur la
+La numérisation préalable est réservée aux mensurations effectuées selon les anciennes dispositions et sert à:
 
-norme suisse SN 612010 en vigueur.70
+- a. la conservation de l’œuvre cadastrale;
+- b. la sécurité des données;
+- c. la diffusion de données numérisées;
+- d. la constitution de systèmes d’information du territoire.
 
-69
-70
+<sup>2</sup> La numérisation préalable se limite pour l’essentiel à la transposition du plan cadastral en une forme numérisée vectorielle.
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+###### Art. 90[^104] Remplacement des numérisations préalables
 
-25
+<sup>1</sup> Les numérisations préalables sont à remplacer par un premier relevé ou un renouvellement.
 
-211.432.21
+<sup>2</sup> Les cantons fixent le calendrier de ce remplacement dans leur plan de mise en œuvre.
 
-Dispositions complémentaires et d'exécution du CC
+## Chapitre 2 Principes
 
-Chapitre 3
+###### Art. 91 Dispositions générales
 
-Entretien des autres éléments de la mensuration officielle
+<sup>1</sup> Les données doivent être structurées au sens de l’art. 6, al. 2, OMO et décrites dans le langage de description des données INTERLIS.[^105]
 
-Art. 86
+<sup>2</sup> La précision du plan cadastral doit être conservée.
 
-Repères des points fixes et signes de démarcation
+<sup>3</sup> Les cantons décident du remplacement du plan cadastral par un nouveau plan d’échelle égale ou plus petite. Si des données sont publiées à plus grande échelle, une mention à ce sujet doit être faite, précisant l’échelle utilisée pour le levé de celles-ci.[^106]
 
-Les cantons prennent les dispositions nécessaires à la protection et à l’entretien des
-repères des points fixes et des signes de démarcation.
-Art. 87
+<sup>4</sup> Les coordonnées existantes seront reprises pour autant qu’elles remplissent les exigences de qualité des anciennes dispositions.
 
-Plans, documents et éléments de l’ancienne mensuration officielle
+###### Art. 92 Couche d’information «points fixes»
 
-1 Chaque canton édicte les directives nécessaires à l’entretien
+<sup>1</sup> Le réseau des points fixes est en règle générale repris de la mensuration existante.
 
-a.
+<sup>2</sup> Dans les régions où le réseau de la mensuration est inexistant ou insuffisant, on détermine les points fixes et les points de calage permettant de faire référence au système géodésique et nécessaires à la numérisation préalable.[^107]
 
-des plans du registre foncier;
-
-b.
-
-des autres extraits établis en vue de la tenue du registre foncier et
-
-c.
-
-de la documentation technique.
-
-2 Le canton édicte des directives sur l’archivage des éléments de la mensuration officielle établis selon les anciennes dispositions.
-
-Chapitre 4
-
-Archivage
-
-Art. 88
-1 L’archivage des documents techniques doit permettre de reconstituer toutes les
-modifications intervenues pendant la période de garde citée au 2e alinéa.
-2 Les documents établis selon les articles 68, 70 et 71 sont gardés jusqu’à l’approbation de la mensuration, ceux qui sont établis selon les articles 69, 72 et 73 le sont
-jusqu’au renouvellement des couches d’information correspondantes.
-3 Les mesures et calculs effectués pour la détermination des points fixes selon les
-
-articles 54 à 56 sont archivés de manière complète et adéquate.
-4 Les cantons règlent l’archivage des extraits établis selon les articles 65 à 67.
-
-Titre huitième Numérisation préalable de la mensuration officielle
-Chapitre 1
-Généralités
-Art. 89
-
-But
-
-1 La numérisation préalable est réservée aux mensurations effectuées selon les an-
-
-ciennes dispositions et sert à:
-
-26
-
-a.
-
-la conservation de l’œuvre cadastrale;
-
-b.
-
-la sécurité des données;
-
-c.
-
-la diffusion de données numérisées;
-
-d.
-
-la constitution de systèmes d’information du territoire.
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
-
-2 La numérisation préalable se limite pour l’essentiel à la transposition du plan cadastral en une forme numérisée vectorielle.
-
-Art. 90
-
-Remplacement des numérisations préalables
-
-Les numérisations préalables seront renouvelées ou remplacées par un premier relevé dans un délai approprié.
-
-Chapitre 2
-
-Principes
-
-Art. 91
-
-Dispositions générales
-
-1 Les données doivent être structurées au sens de l’art. 6, al. 2, OMO et décrites dans
-
-le langage de description des données INTERLIS.71
-2 La précision du plan cadastral doit être conservée.
-
-3 Les cantons décident du remplacement du plan cadastral par un nouveau plan
-
-d’échelle égale ou plus petite. Si des données sont publiées à plus grande échelle,
-une mention à ce sujet doit être faite, précisant l’échelle utilisée pour le levé de celles-ci.72
-4 Les coordonnées existantes seront reprises pour autant qu’elles remplissent les exi-
-
-gences de qualité des anciennes dispositions.
-Art. 92
-
-Couche d’information «points fixes»
-
-1 Le réseau des points fixes est en règle générale repris de la mensuration existante.
-2 Dans les régions où le réseau de la mensuration est inexistant ou insuffisant, il
-convient de déterminer les points fixes permettant de faire référence au système géodésique (art. 20 OMO) et nécessaires à la numérisation préalable.
-
-Art. 93
-
-Couches d’information «couverture du sol» et «biens-fonds»
+###### Art. 93 Couches d’information «biens-fonds»[^108]
 
 Les données sont reprises du plan cadastral.
-Art. 94
 
-Couches d’information «objets divers» et «conduites»73
+###### Art. 94 Couches d’information «couverture du sol», «objets divers» et «conduites»[^109]
 
-1 Les données ne sont reprises du plan cadastral que dans la mesure où elles sont
+<sup>1</sup> Les données ne sont reprises du plan cadastral que dans la mesure où elles sont encore actuelles.
 
-encore actuelles.
-2 En règle générale, les objets manquants sur le plan cadastral ne sont pas relevés.
+<sup>2</sup> En règle générale, les objets manquants sur le plan cadastral ne sont pas relevés.
 
-71
-72
-73
+###### Art. 95[^110] Ampleur de la reprise des données
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+<sup>1</sup> Les cantons définissent ce qui peut être repris du plan existant, compte tenu du modèle de données de la Confédération et des extensions cantonales.
 
-27
+<sup>2</sup> L’attribut doit permettre de reconnaître clairement la qualité des données.
 
-211.432.21
-
-Art. 9574
-
-Dispositions complémentaires et d'exécution du CC
-
-Ampleur de la reprise des données
-
-1 Les cantons définissent ce qui peut être repris du plan existant, compte tenu du
-
-modèle de données de la Confédération et des extensions cantonales.
-2 L’attribut doit permettre de reconnaître clairement la qualité des données.
-
-Art. 96
-
-Répartition des plans
+###### Art. 96 Répartition des plans
 
 En règle générale, la répartition des plans est maintenue.
-Art. 97
 
-Saisie
+###### Art. 97 Saisie
 
 La saisie se fait sur la base du plan original.
 
-Chapitre 3
-Section 1
+## Chapitre 3 Exigences de précision et de fiabilité
 
-Exigences de précision et de fiabilité
-Dispositions générales
+### Section 1 Dispositions générales
 
-Art. 98
+###### Art. 98 Points d’ajustage
 
-Points d’ajustage
+Une transformation n’est effectuée que sur la base du plus grand nombre possible de points d’ajustage bien répartis (au moins 5 points). Les extrapolations sont à éviter.
 
-Une transformation n’est effectuée que sur la base du plus grand nombre possible de
-points d’ajustage bien répartis (au moins 5 points). Les extrapolations sont à éviter.
-Art. 99
+###### Art. 99 Précision
 
-Précision
+La précision est définie par les valeurs indicatives mentionnées aux art. 101 et 103. Si celles-ci ne peuvent être respectées, la suite des opérations est définie d’entente avec le service cantonal du cadastre.
 
-La précision est définie par les valeurs indicatives mentionnées aux articles 101 et
-103. Si celles-ci ne peuvent être respectées, la suite des opérations est définie d’entente avec le service cantonal du cadastre.
-Art. 100
-
-Fiabilité
+###### Art. 100 Fiabilité
 
 Les contrôles suivants sont à exécuter:
 
-74
+- a. dessins de contrôle à l’échelle et au format du plan cadastral;
+- b. tests de cohérence sur l’ensemble du périmètre pour la couche d’information «biens-fonds»;
+- c. comparaison des anciennes et nouvelles surfaces des biens-fonds. Les cantons décident du traitement des différences qui en résultent.
 
-28
+### Section 2 Précision des mensurations semi-numériques et partiellement numériques
 
-a.
+###### Art. 101 Ajustage des plans
 
-dessins de contrôle à l’échelle et au format du plan cadastral;
+<sup>1</sup>
 
-b.
+La précision planimétrique (écart-type) des points d’ajustage et la valeur maximale des vecteurs résiduels des transformations (ajustages) doivent respecter, pour les plans cartons, les valeurs indicatives suivantes:
 
-tests de cohérence sur l’ensemble du périmètre pour la couche d’information
-«biens-fonds»;
+- 1 : 500 8,0 cm max. 24,0 cm
+- 1 : 1000 16,0 cm max. 48,0 cm
+- 1 : 2000 32,0 cm max. 96,0 cm
 
-c.
+<sup>2</sup> Pour les plans sur plaque aluminium, les valeurs indicatives de l’al. 1 sont réduites de 25 %.
 
-comparaison des anciennes et nouvelles surfaces des biens-fonds. Les cantons décident du traitement des différences qui en résultent.
+###### Art. 102 Comparaison de coordonnées de points déjà calculés
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+<sup>1</sup> La concordance des coordonnées des points numérisés et des points identiques déjà calculés est à contrôler.
 
-Ordonnance technique du DDPS sur la mensuration officielle
+<sup>2</sup> Les valeurs obtenues doivent correspondre à celles qui ont été définies à l’art. 101. La valeur maximale correspond à la plus grande différence sur un point isolé.
 
-211.432.21
+### Section 3 Précision des mensurations graphiques
 
-Section 2:
-Précision des mensurations semi-numériques et partiellement
-numériques
-Art. 101
+###### Art. 103 Ajustage des plans
 
-Ajustage des plans
+La précision planimétrique (écart-type) des points d’ajustage et la valeur maximale des vecteurs résiduels des transformations (ajustages) doivent respecter le double des valeurs indicatives à l’art. 101.
 
-1 La précision planimétrique (écart-type) des points d’ajustage et la valeur maximale
+## Chapitre 4 Déroulement des travaux
 
-des vecteurs résiduels des transformations (ajustages) doivent respecter, pour les
-plans cartons, les valeurs indicatives suivantes:
-1: 500
-8.0 cm
-max. 24.0 cm
-1:1000
-16.0 cm
-48.0 cm
-1:2000
-32.0 cm
-96.0 cm
-2 Pour les plans sur plaque aluminium, les valeurs indicatives du 1er alinéa sont réduites de 25 pour cent.
+###### Art. 104 Cahier des charges
 
-Art. 102
+Les travaux sont décrits contractuellement dans un cahier des charges, compte tenu des documents de base et de l’analyse de l’état de la mensuration avant la numérisation. Ce cahier des charges règle:
 
-Comparaison de coordonnées de points déjà calculés
+- a. les travaux préparatoires (entre autres l’inventaire des plans);
+- b. la numérisation proprement dite;
+- c. les contrôles nécessaires (qualité, cohérence, etc.);
+- d. les travaux de clôture et
+- e.[^111] les extensions cantonales.
 
-1 La concordance des coordonnées des points numérisés et des points identiques déjà
-
-calculés est à contrôler.
-2 Les valeurs obtenues doivent correspondre à celles qui ont été définies à l’article
-
-101. La valeur maximale correspond à la plus grande différence sur un point isolé.
-
-Section 3
-
-Précision des mensurations graphiques
-
-Art. 103
-
-Ajustage des plans
-
-La précision planimétrique (écart-type) des points d’ajustage et la valeur maximale
-des vecteurs résiduels des transformations (ajustages) doivent respecter le double
-des valeurs indicatives à l’article 101.
-
-Chapitre 4
-
-Déroulement des travaux
-
-Art. 104
-
-Cahier des charges
-
-Les travaux sont décrits contractuellement dans un cahier des charges, compte tenu
-des documents de base et de l’analyse de l’état de la mensuration avant la numérisation. Ce cahier des charges règle:
-a.
-
-les travaux préparatoires (entre autres l’inventaire des plans);
-
-b.
-
-la numérisation proprement dite;
-
-c.
-
-les contrôles nécessaires (qualité, cohérence, etc.);
-
-29
-
-211.432.21
-
-d.
-
-Dispositions complémentaires et d'exécution du CC
-
-les travaux de clôture et
-
-e.75 les extensions cantonales.
-Art. 105
-
-Documents à livrer
+###### Art. 105 Documents à livrer
 
 Les documents suivants sont à livrer:
-a.
 
-un rapport technique, y compris une analyse de l’état de la mensuration
-avant la numérisation;
+- a. un rapport technique, y compris une analyse de l’état de la mensuration avant la numérisation;
+- b. une documentation sur le réseau des points fixes en cas de nouvelle détermination;
+- c. les procès-verbaux de contrôle des instruments et appareils utilisés;
+- d. une statistique des ajustages de plans avec la précision planimétrique sur chaque point d’ajustage et la valeur maximum correspondante;
+- e. les tests de cohérence pour la couche d’information «biens-fonds», par plan et pour l’entreprise entière;
+- f. une comparaison des anciennes et nouvelles surfaces des biens-fonds par plan, avec indication des différences et tolérances;
+- g. le fichier des données sous forme tramée (s’il existe);
+- h. les dessins de contrôle et, le cas échéant, les nouveaux plans cadastraux.
 
-b.
+## Chapitre 5 Mise à jour
 
-une documentation sur le réseau des points fixes en cas de nouvelle détermination;
+###### Art. 106 Principe de base
 
-c.
+<sup>1</sup> Tous les éléments de la numérisation préalable sont à mettre à jour.
 
-les procès-verbaux de contrôle des instruments et appareils utilisés;
+<sup>2</sup> Le rétablissement des points limites se base sur la mensuration originale.
 
-d.
+###### Art. 107 Disposition générale
 
-une statistique des ajustages de plans avec la précision planimétrique sur
-chaque point d’ajustage et la valeur maximum correspondante;
+Toute mutation doit être intégrée au réseau de points fixes du système de référence choisi pour la numérisation préalable de façon à ce que le principe de précision du voisinage soit respecté.
 
-e.
-
-les tests de cohérence pour la couche d’information «biens-fonds», par plan
-et pour l’entreprise entière;
-
-f.
-
-une comparaison des anciennes et nouvelles surfaces des biens-fonds par
-plan, avec indication des différences et tolérances;
-
-g.
-
-le fichier des données sous forme tramée (s’il existe);
-
-h.
-
-les dessins de contrôle et, le cas échéant, les nouveaux plans cadastraux.
-
-Chapitre 5
-
-Mise à jour
-
-Art. 106
-
-Principe de base
-
-1 Tous les éléments de la numérisation préalable sont à mettre à jour.
-2 Le rétablissement des points limites se base sur la mensuration originale.
-
-Art. 107
-
-Disposition générale
-
-Toute mutation doit être intégrée au réseau de points fixes du système de référence
-choisi pour la numérisation préalable de façon à ce que le principe de précision du
-voisinage soit respecté.
-Art. 108
-
-Mutations de limites
+###### Art. 108 Mutations de limites
 
 Les coordonnées des points limites issues de la numérisation préalable sont à remplacer par les coordonnées calculées sur la base des documents de mesures originaux.
 
-75
+# Titre neuvième Reconnaissance et indemnisation
 
-30
+## Chapitre 1 Reconnaissance[^112]
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
+###### Art. 109[^113]
 
-Ordonnance technique du DDPS sur la mensuration officielle
+<sup>1</sup>
 
-211.432.21
+En vue de la reconnaissance visée à l’art. 30 OMO, les documents suivants doivent être remis à la Direction fédérale des mensurations cadastrales:
 
-Titre neuvième Reconnaissance et indemnisation
-Chapitre 1
-Reconnaissance76
-Art. 109
-1 En vue de la reconnaissance au sens de l’art. 30 OMO, les documents suivants sont
-à transmettre impérativement à la D+M:77
+- a. la demande de reconnaissance;
+- b. au besoin, une attestation confirmant l’élimination des défauts relevés lors de l’examen préalable visé à l’art. 27 OMO;
+- c. tous les documents de l’approbation cantonale, y compris le rapport du service cantonal du cadastre relatif à l’exécution et à la vérification de la mensuration officielle;
+- d. le procès-verbal de contrôle des données dressé par un service de contrôle désigné par la Direction fédérale des mensurations cadastrales, attestant que les données de la mensuration officielle sont disponibles dans le modèle de données de la Confédération et exemptes de toute erreur formelle;
+- e. le décompte final.
 
-a.
+<sup>2</sup> La Direction fédérale des mensurations cadastrales peut stipuler dans la convention-programme conclue avec le canton que d’autres documents et données doivent être fournis.
 
-la demande de reconnaissance;
+## Chapitre 2 Indemnisation
 
-b.78 une attestation confirmant l’élimination des défauts selon rapport éventuel
-au sens de l’art. 27 OMO;
-c.79 tous les documents de l’approbation cantonale, y compris le rapport de vérification;
-d.
+###### Art. 110[^114] Documents
 
-le décompte final.
+Le calcul de l’indemnité se fonde sur les documents visés à l’art. 109.
 
-2 La D+M peut exiger des documents supplémentaires.80
+###### Art. 111[^115] Garantie de l’indemnisation
 
-Chapitre 2
+<sup>1</sup> La garantie est donnée dans les limites des conventions au sens de l’art. 30<sup>bis</sup> OMO[^116].
 
-Indemnisation
+<sup>2</sup> Les conventions comportent pour le moins des indications sur les parties contractantes, les prestations à fournir de part et d’autre, les conditions relatives aux paiements et les modalités de ceux-ci ainsi que la preuve de la fourniture des prestations.
 
-Art. 11081
-Art. 11182
+<sup>3</sup> La Direction fédérale des mensurations cadastrales définit les documents à produire pour les diverses prestations.
 
-Garantie de l’indemnisation
+###### Art. 112[^117]
 
-1 La garantie est donnée dans les limites des conventions au sens de l’art. 30bis
+# Titre dixième Dispositions finales
 
-OMO.
-2 Les conventions comportent pour le moins des indications sur les parties contrac-
+## Chapitre 1 Abrogation du droit en vigueur
 
-tantes, les prestations à fournir de part et d’autre, les conditions relatives aux paiements et les modalités de ceux-ci ainsi que la preuve de la fourniture des prestations.
-3 La D+M définit les documents à produire pour les diverses prestations.
+###### Art. 113
 
-Art. 11283
-
-Versement d’acomptes
-
-La D+M peut verser des acomptes sur les travaux au cours de la mensuration officielle.
-
-76
-77
-78
-79
-80
-81
-82
-83
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-Abrogé par le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-
-31
-
-211.432.21
-
-Titre dixième
-Chapitre 1
-
-Dispositions complémentaires et d'exécution du CC
-
-Dispositions finales
-Abrogation du droit en vigueur
-
-Art. 113
 Sont abrogés:
 
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
+- a. les dispositions spéciales du 29 août 1925[^118] pour l’abornement, la mensuration et la conservation du cadastre du territoire des Chemins de fer fédéraux;
+- b. les dispositions spéciales du 21 mai 1927[^119] réglant la confection de copies à l’échelle 1:1000 des plans cadastraux sur lesquels figure le territoire des chemins de fer;
+- c. l’instruction du 18 octobre 1927[^120] pour l’emploi de la méthode des coordonnées polaires avec mesure optique des distances dans les mensurations cadastrales suisses;
+- d. l’instruction du 24 décembre 1927[^121] pour l’établissement des plans d’ensemble des mensurations cadastrales;
+- e. les prescriptions du 14 mars 1932[^122] pour la conservation des points fixes de mensuration;
+- f. les prescriptions du 23 décembre 1932[^123] pour la mise à jour des copies à l’échelle du 1:1000 des plans cadastraux figurant sur le territoire des chemins de fer et pour la conservation des points fixes de mensuration situés sur ce territoire;
+- g. les prescriptions du 30 juin 1967[^124] concernant les occupations du personnel dans les mensurations cadastrales;
+- h. le règlement du 30 juin 1967[^125] concernant la remise de l’autorisation aux géomètres-techniciens ETS pour leur activité dans la mensuration cadastrale;
+- i. les instructions du 28 novembre 1974[^126] sur la reproduction et la mise à jour du plan d’ensemble des mensurations cadastrales;
+- k. les instructions du 28 novembre 1974[^127] sur l’application du traitement automatique de l’information dans la mensuration parcellaire.
 
-32
+## Chapitre 2 Dispositions transitoires
 
-a.
+###### Art. 114 Premier relevé de mensurations définitivement approuvées
 
-les dispositions spéciales du 29 août 192584 pour l’abornement, la mensuration et la conservation du cadastre du territoire des Chemins de fer fédéraux;
+<sup>1</sup> Les mensurations définitivement approuvées et établies selon les dispositions antérieures au 15 décembre 1910 font l’objet d’un premier relevé selon les nouvelles dispositions.
 
-b.
+<sup>2</sup>
 
-les dispositions spéciales du 21 mai 192785 réglant la confection de copies à
-l’échelle 1:1000 des plans cadastraux sur lesquels figure le territoire des chemins de fer;
+Les autres mensurations définitivement approuvées et établies selon les dispositions antérieures au 10 juin 1919 font l’objet d’un premier relevé selon les présentes dispositions lorsque:
 
-c.
+- a. les tolérances originales pour les polygonales et les points de détail dépassent celles de 1919 ou
+- b. le levé de détail a été effectué à la planchette dans la zone d’instruction II selon la let. a.
 
-l’instruction du 18 octobre 192786 pour l’emploi de la méthode des coordonnées polaires avec mesure optique des distances dans les mensurations cadastrales suisses;
+###### Art. 114<sup>bis</sup>[^128]
 
-d.
+###### Art. 115 Validité des anciennes dispositions
 
-l’instruction du 24 décembre 192787 pour l’établissement des plans d’ensemble des mensurations cadastrales;
+Pour les travaux réalisés ou mis à jour selon l’ancien droit, les dispositions suivantes restent en vigueur:
 
-e.
+- a. l’instruction du 24 décembre 1927[^129] pour l’établissement des plans d’ensemble des mensurations cadastrales;
+- b. les instructions du 28 novembre 1974[^130] sur la reproduction et la mise à jour du plan d’ensemble des mensurations cadastrales;
+- c. les instructions du 28 novembre 1974[^131] sur l’application du traitement automatique de l’information dans la mensuration parcellaire.
 
-les prescriptions du 14 mars 193288 pour la conservation des points fixes de
-mensuration;
+###### Art. 115a[^132] Disposition transitoire relative à la modification du 5 juin 2008
 
-f.
+La date d’achèvement des modifications techniques résultant de la modification du 21 mai 2008 de l’OMO[^133] et de la présente ordonnance est fixée dans la convention-programme.
 
-les prescriptions du 23 décembre 193289 pour la mise à jour des copies à
-l’échelle du 1:1000 des plans cadastraux figurant sur le territoire des chemins de fer et pour la conservation des points fixes de mensuration situés sur
-ce territoire;
+## Chapitre 3 Entrée en vigueur
 
-g.
+###### Art. 116
 
-les prescriptions du 30 juin 196790 concernant les occupations du personnel
-dans les mensurations cadastrales;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1994.
 
-h.
+Annexe A
 
-le règlement du 30 juin 196791 concernant la remise de l’autorisation aux
-géomètres-techniciens ETS pour leur activité dans la mensuration cadastrale;
-
-i.
-
-les instructions du 28 novembre 197492 sur la reproduction et la mise à jour
-du plan d’ensemble des mensurations cadastrales;
-
-k.
-
-les instructions du 28 novembre 197493 sur l’application du traitement automatique de l’information dans la mensuration parcellaire.
-
-Non publiées au RO
-Non publiées au RO
-Non publiée au RO
-[RS 2 597; RO 1955 823 art. 22, 1975 109 art. 20 al. 1]
-[RS 2 571]
-[RS 2 607]
-[RO 1967 1065]
-[RO 1967 1068]
-[RO 1975 109]
-[RO 1975 115]
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
-
-Chapitre 2
-
-Dispositions transitoires
-
-Art. 114
-
-Premier relevé de mensurations définitivement approuvées
-
-1 Les mensurations définitivement approuvées et établies selon les dispositions anté-
-
-rieures au 15 décembre 1910 font l’objet d’un premier relevé selon les nouvelles dispositions.
-2 Les autres mensurations définitivement approuvées et établies selon les dispositions antérieures au 10 juin 1919 font l’objet d’un premier relevé selon les présentes
-dispositions lorsque:
-
-a.
-
-les tolérances originales pour les polygonales et les points de détail dépassent celles de 1919 ou
-
-b.
-
-le levé de détail a été effectué à la planchette dans la zone d’instruction II
-selon la lettre a.
-
-Art. 114bis94
-
-Renouvellement
-
-Les mensurations existantes reconnues selon le modèle de données de 1993 doivent
-être converties d’ici au 31 décembre 2007 en mensurations selon le modèle de données 2001 (modèle de données de la Confédération et extensions cantonales). Les
-coûts liés à ces travaux sont cofinancés par la Confédération, le taux d’indemnisation appliqué s’alignant sur celui des travaux de renouvellement.
-Art. 115
-
-Validité des anciennes dispositions
-
-Pour les travaux réalisés ou mis à jour selon l’ancien droit, les dispositions suivantes
-restent en vigueur:
-a.
-
-l’instruction du 24 décembre 192795 pour l’établissement des plans d’ensemble des mensurations cadastrales;
-
-b.
-
-les instructions du 28 novembre 197496 sur la reproduction et la mise à jour
-du plan d’ensemble des mensurations cadastrales;
-
-c.
-
-les instructions du 28 novembre 197497 sur l’application du traitement automatique de l’information dans la mensuration parcellaire.
-
-Chapitre 3
-
-Entrée en vigueur
-
-Art. 116
-La présente ordonnance entre en vigueur le 1er juillet 1994.
-
-94
-95
-96
-97
-
-Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514).
-[RS 2 597; RO 1955 823 art. 22, 1975 109 art. 20 al. 1]
-[RO 1975 109]
-[RO 1975 115]
-
-33
-
-211.432.21
-
-Dispositions complémentaires et d'exécution du CC
-
-Annexe A98
 (art. 7, al. 2, 8, al. 5, 9, al. 1)
 
-Modèle de données de la Confédération décrit en INTERLIS
+# Modèle de données de la Confédération décrit en INTERLIS
 
-98
+Annexe B
 
-34
-
-Le texte de cette annexe n’est pas publié au RO. Des tirés à part de l’ordonnance avec
-l’annexe A peuvent être obtenus auprès de la D+M, 3084 Wabern (voir RO 2003 514).
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-211.432.21
-
-Annexe B99
 (art. 64)
 
-Extraits pour la tenue du registre foncier
-et documentation technique
-Premier relevé
+# Extraits pour la tenue du registre foncier et documentation technique
 
-Renouvellement
+| Premier relevé | Renouvellement | Mise à jour permanente | Mise à jour périodique |
+|---|---|---|---|
+| Couche d’information: | Points fixes |  |  |
+| – Procès-verbal de contrôle des instruments– Disposition des mesures– Proposition de matérialisation– Mesures originales– Calculs originaux – Canevas/plan des vecteurs– Carte/plan des points<sup>a</sup>– Fiches signalétiques des points<sup>a</sup>– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Disposition des mesures– Proposition de matérialisation– Mesures de renouvellement– Calculs de renouvellement– Canevas/plan des vecteurs | – Disposition des mesures– Mesures de mise à jour– Calculs de mise à jour– Extrait du canevas/ plan des vecteurs– Carte/plan des points<sup>a</sup>– Fiches signalétiques des points<sup>a</sup> | – Carte/plan des points<sup>a</sup>– Fiches signalétiques des points<sup>a</sup>– Rapport de l’adjudicataire |
+| Couche d’information: | Couverture du sol |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Documents de contrôle– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement – Calculs de renouvellement– Documents de contrôle– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour– Documents de contrôle | – Plans de travail originaux– Photos aériennes– Mesures de mise à jour– Calculs de mise à jour– Documents de contrôle– Rapport de l’adjudicataire |
+| Couche d’information: | Objets divers |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennesMesures originales– Calculs originaux– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement – Calculs de renouvellement– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour | – Plans de travail originaux– Photos aériennes– Mesures de mise à jour– Calculs de mise à jour– Rapport de l’adjudicataire |
+| Couche d’information: | Altimétrie |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement – Calculs de renouvellement– Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour[tab] | – Plans de travail originaux– Photos aériennes– Mesures de mise à jour– Calculs de mise à jour– Rapport de l’adjudicataire |
+| Couche d’information: | Nomenclature |  |  |
+| – Plan de nomenclature– Documents de contrôle – Rapport de l’adjudicataire | – Plan de nomenclature– Documents de contrôle – Rapport de l’adjudicataire | – Extrait du plan de nomenclature avec ancien/nouvel état– Documents de contrôle | [tab] |
+| Couche d’information: | Biens-fonds |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Documents de contrôle – Procès-verbaux d’ajustage– Etat descriptif de bien-fonds– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement– Calculs de renouvellement– Comparaison des surfaces– Documents de contrôle – Procès-verbaux d’ajustage– Etat descriptif de bien-fonds– Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour – Documents de contrôle – Plan et tableau de mutation | [tab] |
+| Couche d’information: | Conduites |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement– Calculs de renouvellement– Procès-verbaux d’ajustage– Documents de contrôle– Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour | [tab] |
+| Couche d’information: | Limites territoriales |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Procès-verbaux d’ajustage– Rapport de l’adjudicataire | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement– Calculs de renouvellement– Procès-verbaux d’ajustage– Documents de contrôle – Rapport de l’adjudicataire | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour – Plan et tableau de mutation– Extrait de plan pour les anciennes/ nouvelles limites territoriales (Direction fédérale des mensurations cadastrales/ swisstopo) | [tab] |
+| Couche d’information: | Territoires en mouvement permanent |  |  |
+| – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures originales– Calculs originaux– Procès-verbaux d’ajustage– Rapport de l’adjudicataire– Plan des périmètres des zones de territoires en mouvement permanent | – Procès-verbal de contrôle des instruments– Plans de travail originaux– Photos aériennes– Mesures de renouvellement– Calculs de renouvellement– Procès-verbaux d’ajustage– Documents de contrôle – Rapport de l’adjudicataire– Plan des périmètres des zones de territoires en mouvement permanent | – Plans de travail originaux– Mesures de mise à jour– Calculs de mise à jour – Plan et tableau de mutation– Plan des périmètres des zones de territoires en mouvement permanent | [tab] |
+| Couche d’information: | Adresses de bâtiments |  |  |
+| – Plan et répertoire de localisation– Rapport de l’adjudicataire | – Plan et répertoire de localisation– Rapport de l’adjudicataire | – Plan et répertoire de localisation | [tab] |
+| Couche d’information: | Divisions administratives |  |  |
+| – Répartition des plans<sup>a</sup>– Documents de contrôle – Rapport de l’adjudicataire | – Répartition des plans<sup>a</sup>– Documents de contrôle – Rapport de l’adjudicataire | – Répartition des plans<sup>a</sup>– Documents de contrôle | [tab] |
+| <sup>a</sup> Document à mettre à jour |  |  |  |
 
-Mise à jour permanente
+Annexe C
 
-Mise à jour périodique
-
-Couche d’information: Points fixes
-– procès-verbal
-– procès-verbal
-– disposition des
-– carte/plan des
-de contrôle des
-de contrôle des
-mesures
-pointsa
-instruments
-instruments
-– mesures de mise
-– fiches signalétiques
-– disposition des
-– disposition des
-à jour
-des pointsa
-mesures
-mesures
-– calculs de mise
-– rapport technique
-– proposition de
-– proposition de
-à jour
-matérialisation
-matérialisation
-– extrait du canevas
-– mesures originales – mesures de
-et écarts
-renouvellement
-– calculs originaux
-– carte/plan des
-pointsa
-– canevas du réseau – calculs de
-renouvellement
-et écarts
-– fiches signalétiques
-– canevas du réseau
-des pointsa
-– carte/plan des
-et écarts
-pointsa
-des
-– fiches signalétiques – carte/plan
-pointsa
-des pointsa
-– rapport technique – fiches signalétiques
-des pointsa
-– rapport technique
-Couche d’information: Couverture du sol
-– plans de travail
-– procès-verbal
-– procès-verbal
-originaux
-de contrôle des
-de contrôle des
-instruments
-instruments
-– mesures de mise
-à jour
-– plans de travail
-– plans de travail
-originaux
-originaux
-– calcul de mise
-à jour
-– photos aériennes
-– photos aériennes
-– documents de
-– mesures originales – mesures de
-contrôle
-renouvellement
-– calculs originaux
-– calculs de
-– documents de
-renouvellement
-contrôle
-– documents de
-– procès-verbaux
-contrôle
-d’ajustage
-–
-procès-verbaux
-– rapport technique
-d’ajustage
-– rapport technique
-
-– plans de travail
-originaux
-– photos aériennes
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– documents de
-contrôle
-– rapport technique
-
-a
-
-Document à mettre à jour.
-
-99
-
-Nouvelle teneur selon le ch. II al. 2 de l'O du DDPS du 11 mars 2003 (RO 2003 514).
-
-35
-
-211.432.21
-
-Premier relevé
-
-Dispositions complémentaires et d'exécution du CC
-
-Renouvellement
-
-Couche d’information: Objets divers
-– procès-verbal
-– procès-verbal
-de contrôle des
-de contrôle des
-instruments
-instruments
-– plans de travail
-– plans de travail
-originaux
-originaux
-– photos aériennes
-– photos aériennes
-– mesures originales – mesures de
-renouvellement
-– calculs originaux
-–
-calculs de
-– procès-verbaux
-renouvellement
-d’ajustage
-–
-procès-verbaux
-– rapport technique
-d’ajustage
-– rapport technique
-Couche d’information: Altimétrie
-– Procès-verbal
-– procès-verbal
-de contrôle des
-de contrôle des
-instruments
-instruments
-– plans de travail
-– plans de travail
-originaux
-originaux
-– photos aériennes
-– photos aériennes
-– mesures originales – mesures de
-renouvellement
-– calculs originaux
-– rapport technique – calculs de
-renouvellement
-– rapport technique
-Couche d’information: Nomenclature
-– plan de
-– plan de
-nomenclature
-nomenclature
-– documents de
-– documents de
-contrôle
-contrôle
-– rapport technique – rapport technique
-
-36
-
-Mise à jour permanente
-
-Mise à jour périodique
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-
-– plans de travail
-originaux
-– photos aériennes
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– rapport technique
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-
-– plans de travail
-originaux
-– photos aériennes
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– rapport technique
-
-– Extrait du plan de – extrait du plan de
-nomenclature avec
-nomenclature avec
-ancien/nouvel état
-ancien/nouvel état
-– documents de
-– documents de
-contrôle
-contrôle
-– rapport technique
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-Premier relevé
-
-Renouvellement
-
-Couche d’information: Biens-fonds
-– procès-verbal
-– procès-verbal
-de contrôle des
-de contrôle des
-instruments
-instruments
-– plans de travail
-– plans de travail
-originaux
-originaux
-– photos aériennes
-– photos aériennes
-– mesures originales – mesures de
-renouvellement
-– calculs originaux
-–
-calculs de
-– documents de
-renouvellement
-contrôle
-–
-comparaison
-– procès-verbaux
-des surfaces
-d’ajustage
-– documents de
-– description des
-contrôle
-biens-fonds
-– rapport technique – procès-verbaux
-d’ajustage
-– description des
-biens-fonds
-– rapport technique
-Couche d’information: Conduites
-– procès-verbal
-– procès-verbal
-du contrôle des
-du contrôle des
-instruments
-instruments
-– plans de travail
-– plans de travail
-originaux
-originaux
-– photos aériennes
-– photos aériennes
-– mesures originales – mesures de
-renouvellement
-– calculs originaux
-–
-calculs de
-– procès-verbaux
-renouvellement
-d’ajustage
-– rapport technique – procès-verbaux
-d’ajustage
-– documents de
-contrôle
-– rapport technique
-
-211.432.21
-
-Mise à jour permanente
-
-Mise à jour périodique
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– documents de
-contrôle
-– plan et tableau
-de mutation
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– documents de
-contrôle
-– plan et tableau
-de mutation
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-
-– plans de travail
-originaux
-– mesures de mise
-à jour
-– calculs de mise
-à jour
-– rapport technique
-
-37
-
-211.432.21
-
-Premier relevé
-
-Dispositions complémentaires et d'exécution du CC
-
-Renouvellement
-
-Mise à jour permanente
-
-Mise à jour périodique
-
-Couche d’information: Divisions administratives
-– plan des zones
-– répartition des
-– répartition des
-– répartition des
-de glissementa
-plansa
-plansa
-plansa
-– plan des zones
-– plan des zones de – plan des zones de
-de glissementa
-glissementa
-glissementa
-– documents de
-– documents de
-– plans de travail
-contrôle
-contrôle
-originaux des zones
-de glissement
-– rapport technique – rapport technique
-– plan et tableau de
-mutation des limites
-territoriales
-– extraits pour
-D+M/S+T des
-anciennes et
-nouvelles limites
-territoriales
-– documents de
-contrôle
-a
-
-38
-
-Document à mettre à jour.
-
-211.432.21
-
-Ordonnance technique du DDPS sur la mensuration officielle
-
-Annexe C100
-(art. 6, 1er al.)
-
-Tarif pour prises de vues aériennes
-Liste de prix du service de vol de la D+M
-Prix des vols:
-Par minute de vol pour prise de vue aérienne: Fr. 105.––
-Matériel:
-1 négatif noir blanc
-pour un nombre de:
-
-0–10
-Fr. 19.––
-
-11–50
-Fr. 15.––
-
-51–100
-Fr. 12.––
-
->100
-Fr. 10.––
-
-1 copie noir blanc (1:1 avec traitement des contrastes)
-pour un nombre de:
-≤25
-≥25
-Fr. 24.––
-Fr. 19.––
-Réduction de prix de Fr. 5.–– par copie pour une
-2e copie
-1 dia couleur
-pour un nombre de:
-1 dia fausse couleur
-pour un nombre de:
-
-100
-
-≤100
-Fr. 38.––
-
-≥100
-Fr. 35.––
-
-≤100
-≥100
-Fr. 43.––
-Fr. 40.––
-Sur demande: prix pour copie papier à partir de dia
-couleur ou fausse couleur (traitement externe).
-
-Mise à jour selon le ch. I de l’O du DFJP du 22 mars 1995 (RO 1995 1226).
-
-39
-
-211.432.21
-
-40
-
-Dispositions complémentaires et d'exécution du CC
+[^1]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^2]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^3]: RS 211.432.2
+[^4]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^7]: Introduit par le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^10]: Abrogée par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759)
+[^11]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^13]: Introduite par le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^14]: Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514). Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^15]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^21]: Introduite par le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^22]: Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^23]: Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514). Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^24]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^27]: RS 746.1
+[^28]: RS 210
+[^29]: Le texte de la norme peut être consulté gratuitement ou obtenu contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^30]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^33]: Nouvelle expression selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759). Il été tenu compte de cette mod. dans tout le texte.
+[^34]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^36]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^37]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^38]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^39]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^41]: RS 431.841.Le renvoi a été adapté au 1er juil. 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^43]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^44]: Introduite par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^45]: RS 921.0
+[^46]: RS 921.01
+[^47]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^48]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^49]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^50]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^51]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^52]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^53]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^55]: Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^56]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^57]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^58]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^59]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^62]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^63]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^64]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^66]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^67]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^68]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^69]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^70]: Le texte des normes peut être consulté gratuitement ou obtenu contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^71]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^72]: Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^74]: En supposant une répartition homogène en carré.
+[^75]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^77]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^78]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^79]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^80]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^82]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^83]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^84]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^85]: [RO 2007 3353. RO 2013 9 art. 25 ]. Voir actuellement l’O du 28 déc. 2012 (RS 211.432.11).
+[^86]: [RO 2007 3353. RO 2013 9 art. 25 ]. Voir actuellement l’O du 28 déc. 2012 (RS 211.432.11).
+[^87]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^88]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^89]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^90]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^91]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^92]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^93]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^94]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^95]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^96]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^97]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^98]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^99]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^100]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^101]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^102]: [RO 2007 3353. RO 2013 9 art. 25 ]. Voir actuellement l’O du 28 déc. 2012 (RS 211.432.11).
+[^103]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^104]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^105]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^106]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^107]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^108]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^109]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^110]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^111]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^112]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^113]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^114]: Nouvelle teneur selon le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^115]: Nouvelle teneur selon le ch. I de l’O du DDPS du 11 mars 2003, en vigueur depuis le 1er avr. 2003 (RO 2003 514).
+[^116]: Cet art. est actuellement abrogé.
+[^117]: Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^118]: Non publiées au RO
+[^119]: Non publiées au RO
+[^120]: Non publiée au RO
+[^121]: [RS 2 597; RO 1955 823 art. 22, 1975 109 art. 20 al. 1]
+[^122]: [RS 2 571]
+[^123]: [RS 2 607]
+[^124]: [RO 1967 1065]
+[^125]: [RO 1967 1068]
+[^126]: [RO 1975 109]
+[^127]: [RO 1975 115]
+[^128]: Introduit par le ch. I de l’O du DDPS du 11 mars 2003 (RO 2003 514). Abrogé par le ch. I de l’O du DDPS du 5 juin 2008, avec effet au 1er juil. 2008 (RO 2008 2759).
+[^129]: [RS 2 597; RO 1955 823 art. 22, 1975 109 art. 20 al. 1]
+[^130]: [RO 1975 109]
+[^131]: [RO 1975 115]
+[^132]: Introduit par le ch. I de l’O du DDPS du 5 juin 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2759).
+[^133]: RO 2008 2745
