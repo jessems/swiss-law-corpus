@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23081/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/23082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2296,8 +2296,8 @@ est tenu-e d’occuper est fixé par le Service des bâtiments, conformément
 au prix du marché et compte tenu d’éventuels avantages ou inconvénients
 de service.
 2 Il est adapté tous les deux ans à l’évolution du prix du marché.
-7. Prestation en cas de décès consécutif à un accident professionnel ou
-à une maladie professionnelle
+7. Prestation en cas de décès consécutif à un accident professionnel ou à
+une maladie professionnelle
 Art. 134
 L’Etat prend en charge les frais d’inhumation du collaborateur ou de la
 collaboratrice victime d’un accident professionnel ou d’une maladie
@@ -2504,10 +2504,10 @@ dispositions spéciales sont en outre réservées.
 Personnel de l'Etat – R
 
 122.70.11
-
-2. Décompte des années de service pour la période précédant le
 er
-1 janvier 2003
+
+2. Décompte des années de service pour la période précédant le 1 janvier
+2003
 Art. 149
 1 Le décompte des années de service accomplies par le personnel soumis à
 la LStP avant le 1er janvier 2003 se fait conformément à la LStP, sous
@@ -2743,7 +2743,7 @@ en déplacement de service
 depuis le début de l’année civile
 
 Centimes par kilomètre
-(état au 1.1.2000)
+(état au 1.7.2008)
 
 de
 
@@ -2753,7 +2753,7 @@ de
 
 2 000
 
-65
+70
 
 de
 
@@ -2763,7 +2763,7 @@ de
 
 4 000
 
-62
+66
 
 de
 
@@ -2773,7 +2773,7 @@ de
 
 6 000
 
-58
+62
 
 de
 
@@ -2783,7 +2783,7 @@ de
 
 8 000
 
-55
+59
 
 de
 
@@ -2793,7 +2793,7 @@ de
 
 10 000
 
-53
+57
 
 de
 
@@ -2803,7 +2803,7 @@ de
 
 12 000
 
-51
+55
 
 de
 
@@ -2813,7 +2813,7 @@ de
 
 14 000
 
-49
+53
 
 de
 
@@ -2823,7 +2823,7 @@ de
 
 16 000
 
-47
+52
 
 de
 
@@ -2833,7 +2833,7 @@ de
 
 18 000
 
-46
+50
 
 de
 
@@ -2843,7 +2843,7 @@ de
 
 20 000
 
-45
+49
 
 dès
 
@@ -2852,14 +2852,8 @@ dès
 En cas d’octroi de l’indemnité
 forfaitaire prévue à l’article 126 al. 2
 
-44
-25
-
-57
-
-122.70.11
-
-Personnel de l'Etat – R
+48
+30
 
 ANNEXE III
 Indemnités diverses
@@ -2871,6 +2865,13 @@ indice de novembre 2007
 – par heure accomplie le jour
 3 francs
 indice de novembre 2007
+
+57
+
+122.70.11
+
+Personnel de l'Etat – R
+
 Heure supplémentaire accomplie la nuit, le dimanche ou un jour
 chômé (art. 51)
 – par heure
@@ -2907,21 +2908,14 @@ son ménage
 collaborateur ou toute
 338 francs
 autre collaboratrice
-
-état au 1.1.2000
-état au 1.1.2000
-
-58
-
-Personnel de l'Etat – R
-
 Indemnité de subsistance (art. 129)
 – pour le petit déjeuner
 7 fr. 90
 – pour un repas principal
 23 francs
 
-122.70.11
+état au 1.1.2000
+état au 1.1.2000
 
 état au 1.1.2000
 état au 1.1.2000
@@ -2937,14 +2931,25 @@ hiérarchique
 23 francs
 état au 1.1.2000
 2. Indemnité de collation et de repas la nuit (art. 129b)
+58
+
+122.70.11
+
+Personnel de l'Etat – R
+
 – durant le travail de nuit
 pour une collation
-4 francs
-état au 1.1.2007
 – durant le travail de nuit
 pour un repas
-11 fr. 50
+
+4 francs
+
 état au 1.1.2007
+
+11 fr. 50
+
+état au 1.1.2007
+
 Indemnité de service des agents et agentes de détention du Service des
 prisons (art. 136)
 – pour les agents et agentes
@@ -2963,13 +2968,6 @@ Dispositions applicables jusqu’à l’entrée en vigueur de l’ordonnance
 relative à la formation continue et à l’introduction d’un système
 d’encouragement des inventions et suggestions du personnel
 (art. 156 al. 1 du RPers)
-
-59
-
-Personnel de l'Etat – R
-
-122.70.11
-
 [CHAPITRE IX
 Dispositions diverses]
 6. Formation professionnelle (LStP art. 48)
@@ -2981,6 +2979,12 @@ d’organisation étudient et proposent au Conseil d’Etat les mesures propres
 mesures relatives à la formation professionnelle, prête son concours aux
 services et informe, selon la procédure de l’article 10, les collaborateurs
 des possibilités de formation existantes.
+59
+
+Personnel de l'Etat – R
+
+122.70.11
+
 Art. 136
 
 Cours et séminaires de courte durée
@@ -2996,24 +3000,13 @@ d’organisation.
 Art. 138 c) Participation obligatoire
 Les cours et séminaires obligatoires de courte durée n’entraînent pas de
 frais pour le collaborateur.
-Art. 139
-
-d) Participation autorisée
-
+Art. 139 d) Participation autorisée
 1 Si le collaborateur est autorisé à participer à un cours ou à un séminaire
-
 de courte durée, l’autorité compétente lui accorde un congé payé et peut
 prendre en charge ses frais, en tout ou en partie.
 2 La contribution de l’Etat est fonction du degré d’utilité du cours ou du
 séminaire pour l’accomplissement des tâches actuelles ou futures du
 collaborateur au service de l’Etat.
-
-60
-
-Personnel de l'Etat – R
-
-122.70.11
-
 Art. 140
 
 Formation de longue durée
@@ -3028,6 +3021,13 @@ c) congés payés.
 Art. 141 b) Compétence
 La compétence de prendre les décisions relatives à la formation de longue
 durée appartient au Conseil d’Etat.
+
+60
+
+Personnel de l'Etat – R
+
+122.70.11
+
 Art. 142 c) Remboursement
 1 Le collaborateur est tenu de restituer, en tout ou en partie, les prestations
 accordées en vertu de l’article 140 lorsque :
@@ -3047,14 +3047,12 @@ des obligations présente une valeur économique notable pour l’Etat, le
 Conseil d’Etat alloue une récompense équitable à l’auteur.
 1
 
-61
+Art. 144
 
-Personnel de l'Etat – R
+Suggestions
 
-122.70.11
-
-Art. 144 Suggestions
 1 Lorsqu’un collaborateur formule une suggestion propre à améliorer les
+
 méthodes ou les moyens de travail de manière durablement avantageuse
 pour un service, une rétribution équitable peut lui être octroyée.
 2 La compétence d’allouer la rétribution et d’en arrêter le montant
@@ -3063,5 +3061,11 @@ Art. 145 Préavis et proposition
 Les décisions fondées sur les articles 143 et 144 sont prises sur préavis de
 la Commission consultative permanente pour les questions de personnel et
 sur proposition de la Direction intéressée.
+
+61
+
+Personnel de l'Etat – R
+
+122.70.11
 
 62
