@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/79602/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/79604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. August 2006)
+RRB vom 23. September 2002 (Stand 1. Juli 2008)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -564,7 +564,8 @@ Inkfrafttreten der Änderungen vom:
 - 12. Juli 2005 (Anhänge) am 1. August 2005; die Änderungen betreffend 'Bildungswesen im Bereich der Gesundheitsberufe' sowie 'Schulkommission des
 Bildungszentrums für Gesundheitsberufe' und 'Kantonale Ethikkommission'
 am 1. Januar 2006, jene betreffend 'Finanzausgleich' und 'Finanzausgleichskommission' sowie 'Stiftungsräte der 4 Spitäler' am 1. August 2006;
-- 30. August 2005 am 1. Januar 2006.
+- 30. August 2005 am 1. Januar 2006;
+- 22. April 2008 am 1. Juli 2008.
 
 126.511.31
 Anhang 1
@@ -575,44 +576,46 @@ Gerichte in eine Kategorie nach § 2 der Verordnung
 
 Bau- und Justizdepartement
 Kategorie 2: 100 Franken pro Sitzung:
-Prüfungskommission für Verwaltungsbeamte der Amtsgerichte
 1
+... )
+2
 ... )
 Raumplanungskommission
 Verkehrskoordinationskommission
 Kategorie 3: 120 Franken pro Sitzung:
 Arbeitsgerichte
-2
+3
 Jugendgericht )
 Kategorie 4: 140 Franken pro Sitzung:
 Amtsgerichte
-3
-... )
-Schätzungskommission des Kantons Solothurn
 4
 ... )
+Schätzungskommission des Kantons Solothurn
 5
+... )
+6
 ... )
 Anwaltskammer
 Juristische Prüfungskommission
 Kategorie 5: 160 Franken pro Sitzung:
 Kantonales Steuergericht
-6
+7
 ... )
 Kantonales Versicherungsgericht; Suppleanten
-7
+8
 ... )
 Obergericht, Suppleanten
 Kantonales Verwaltungsgericht; Suppleanten
 Schiedsgericht in der Kranken und Unfallversicherung
-
 ________________
 1
 
 )
+
+2
+
 )
 )
-4
 )
 5
 )
@@ -620,9 +623,13 @@ ________________
 )
 7
 )
-2
+8
+)
 3
+4
 
+'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
+am 22. April 2008 JPV.
 'Kantonale Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
 Bezeichnung Fassung vom 12. Juli 2005.
 'Finanzausgleichsrekurskommission' aufgehoben am 12. Juli 2005.
@@ -925,21 +932,17 @@ Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
 Aufgabe, pro Aufgabenlösung
 Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
 
+250
+70
+40
 105
 
-Prüfungskommission für Verwaltungsbeamte der Amtsgerichte
-Mitglieder: für das Stellen und die Korrektur einer schriftlichen Aufgabe
-Mitglieder: für die Vorbereitung der mündlichen Prüfung
+1
 
-320
-75
-
+... )
 Flurnamenkommission
 Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
-
-100
-
-1
+2
 
 ... )
 
@@ -948,13 +951,17 @@ ________________
 
 )
 
+2
+
+)
+
 14
 
+Abschnitt 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte'
+aufgehoben am 22. April 2008 JPV.
 Abschnitt 'Einbürgerungskommission' aufgehoben am 21. Oktober 2003.
 
-250
-70
-40
+100
 
 126.511.31
 Departement für Bildung und Kultur
