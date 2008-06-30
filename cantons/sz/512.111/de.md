@@ -3,21 +3,19 @@ jurisdiction: "SZ"
 number: "512.111"
 title: "Vollzugsverordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81519/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16543"
 format: "pdf"
 ---
 
 512.111
-Vollzugsverordnung zum Gesetz über den Bevölkerungsschutz und den Zivil1
-schutz
+Vollzugsverordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz 1
 (Vom 29. November 2005)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 26 des Gesetzes über den Bevölkerungsschutz und den Zivilschutz
-2
-vom 16. März 2005,
+vom 16. März 2005,2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -26,12 +24,8 @@ I. Allgemeine Bestimmungen
 Gegenstand
 
 Diese Verordnung regelt den Vollzug des kantonalen Gesetzes über den Bevölkerungsschutz und den Zivilschutz (GBZ) sowie der Bundesgesetzgebung über den
-3
-4
-Bevölkerungsschutz und den Zivilschutz (BZG ; ZSV ) und über den Schutz der
-5
-6
-Kulturgüter bei bewaffneten Konflikten (KGSG ; KGSV ).
+Bevölkerungsschutz und den Zivilschutz (BZG3; ZSV4) und über den Schutz der
+Kulturgüter bei bewaffneten Konflikten (KGSG5; KGSV6).
 §2
 
 Gleichstellung
@@ -42,8 +36,6 @@ II. Zuständigkeiten des Kantons
 §3
 
 Regierungsrat
-
-1
 
 Der Regierungsrat übt die Oberaufsicht über den Bevölkerungsschutz und den
 Zivilschutz sowie den Kulturgüterschutz aus.
@@ -62,25 +54,24 @@ e) die Bezeichnung der auf dem Kantonsgebiet liegenden Kulturgüter (Art. 4
 Abs. 1 KGSG)
 f) die Verpflichtung der Eigentümer und Besitzer unbeweglicher oder beweglicher Kulturgüter, bauliche Massnahmen zu deren Schutz zu treffen oder zu
 dulden (Art. 14 KGSG; Art. 46 Abs. 3 BZG);
-g) die Gewährung von Beiträgen an die Schutzmassnahmen für Kulturgüter
-(Art. 23 Abs. 1 KGSG).
-SRSZ 1.2.2006
+1
+
+SRSZ 1.1.2015
 
 1
 
 512.111
-§4
+g) die Gewährung von Beiträgen an die Schutzmassnahmen für Kulturgüter
+(Art. 23 Abs. 1 KGSG).
+§47
 
 Departemente
 
-Dem Militär- und Polizeidepartement obliegt die Aufsicht über den Vollzug der
-Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, dem
-Justizdepartement diejenige über den Vollzug der Gesetzgebung über den Kulturgüterschutz und dem Departement des Innern diejenige über den sanitätsdienstlichen Bereich.
-§5
+Dem Sicherheitsdepartement obliegt die Aufsicht über den Vollzug der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, dem Bildungsdepartement diejenige über den Vollzug der Gesetzgebung über den Kulturgüterschutz und dem Departement des Innern diejenige über den sanitätsdienstlichen
+Bereich.
+§58
 
 Amt für Militär, Feuer- und Zivilschutz
-
-1
 
 So weit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären, vollzieht das Amt für Militär, Feuer- und Zivilschutz die Vorschriften über den Bevölkerungsschutz und den Zivilschutz.
 2
@@ -107,20 +98,21 @@ i) die Schlusskontrolle der neuen und erneuerten Schutzräume, Schutzanlagen
 und Kulturgüterschutzräume sowie die periodische Kontrolle der Betriebsbereitschaft und des Unterhalts der bestehenden Schutzbauten (§ 21 Abs. 1
 GBZ; Art. 27 ff. und Art. 34 ff. ZSV);
 j) den Erlass der notwendigen Fachweisungen und Reglemente.
-§6
+3
+Im Übrigen richtet sich bei der Erstellung von Bauten und Anlagen das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 1
+
+2
+
+512.111
+§6
 
 Amt für Kulturpflege
 
 Das Amt für Kulturpflege vollzieht die Vorschriften über den Kulturgüterschutz,
 so weit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig
 erklären (Art. 4 Abs. 1 KGSG).
-
 2
-
-512.111
-2
-
 Es ist insbesondere zuständig für:
 a) die Mitwirkung in der fachtechnischen Ausbildung des Kulturgüterschutzpersonals in den Bereichen der Inventarisierung, Dokumentation, Evakuation
 und Einsatzplanung (Art. 5 Abs. 3 und Art. 8 KGSG; Art. 10 KGSV);
@@ -130,12 +122,11 @@ und Beratung der Kulturgüterdienste des Zivilschutzes bei der Erarbeitung
 von Sicherstellungsdokumentationen von unbeweglichen und beweglichen Kulturgütern von regionaler und lokaler Bedeutung (Art. 10 und 11
 KGSG);
 c) die fachliche Beratung und Begleitung bei Projekten und baulichen Massnahmen zum Schutze von Kulturgütern (Art. 12 ff. KGSG).
+1
 
 §7
 
 Amt für Gesundheit und Soziales
-
-1
 
 Das Amt für Gesundheit und Soziales ist in fachlicher und medizinischer Zusammenarbeit mit dem kantonsärztlichen Dienst für die sanitätsdienstlichen
 Aufgaben bei Katastrophen, Notlagen und in bewaffneten Konflikten zuständig
@@ -152,6 +143,7 @@ von Führungsorganen und Einsatzkräften in sanitätsdienstlichen Belangen;
 e) die Verpflichtung von Diensten des Gesundheitswesens, Spitälern und Medizinalpersonen zur Teilnahme an gemeinsamen Übungen;
 f) die Koordination der Katastrophenorganisation der Spitäler;
 g) die Inbetriebnahme von geschützten Spitälern und Sanitätsstellen bei Katastrophen, Notlagen und in bewaffneten Konflikten.
+1
 
 §8
 
@@ -159,25 +151,25 @@ Kantonaler Führungsstab
 1. Organisation
 a) Führungsstab
 
-1
-
 Der kantonale Führungsstab besteht aus dem Kernstab Katastrophenhilfe,
 einer Führungsunterstützung mit Logistik sowie aus Fachspezialisten der Verwaltung.
-2
-Im Ereignisfall können je nach Bedarf und Dringlichkeit weitere Fachspezialisten der kantonalen und kommunalen Verwaltung sowie Berater privater Organisationen zur Unterstützung beigezogen werden.
-3
-Der kantonale Führungsstab steht unter der Aufsicht des Regierungsrates bzw.
-der von diesem bezeichneten Delegation.
-SRSZ 1.2.2006
+
+1
+
+SRSZ 1.1.2015
 
 3
 
 512.111
+Im Ereignisfall können je nach Bedarf und Dringlichkeit weitere Fachspezialisten der kantonalen und kommunalen Verwaltung sowie Berater privater Organisationen zur Unterstützung beigezogen werden.
+3
+Der kantonale Führungsstab steht unter der Aufsicht des Regierungsrates bzw.
+der von diesem bezeichneten Delegation.
+2
+
 §9
 
 b) Kernstab
-
-1
 
 Der Kernstab setzt sich zusammen aus:
 a) dem Stabschef und dessen Stellvertreter;
@@ -193,17 +185,19 @@ Stabsmitgliedern:
 - Informationsbeauftragter.
 2
 Für die Behandlung spezieller Sachgebiete können weitere Personen beigezogen werden.
+1
+
 § 10
 
 c) Führungsunterstützung
-
-1
 
 Die Führungsunterstützung wird so weit als möglich durch Angehörige der
 kantonalen Verwaltung gebildet.
 2
 Für besondere Fachbereiche können Angehörige des Zivilschutzes beigezogen
 werden.
+1
+
 § 11
 
 2. Aufgaben
@@ -219,6 +213,9 @@ c) die Sicherstellung der zeit- und lagegerechten Führung;
 d) die Vorbereitung und Durchführung der Ausbildung der Stäbe;
 e) die Förderung und Pflege der interkantonalen Zusammenarbeit;
 f) die Vorbereitung der Verträge mit privaten Firmen sowie Hilfs- und Rettungsorganisationen über ihre Mitwirkung im Rahmen der Organisation der Katastrophenhilfe.
+4
+
+512.111
 § 12
 
 b) Im Einsatzfall
@@ -227,9 +224,6 @@ Bei Katastrophen, Notlagen und in bewaffneten Konflikten stellt der kantonale
 Führungsstab die operative Führung sicher (§ 11 Abs. 1 und 3 GBZ). Ihm obliegen insbesondere:
 a) die Lagebeurteilung und Entschlussfassung für Hilfeleistungen innerhalb des
 Kantons;
-4
-
-512.111
 b) die Koordination und Aufteilung der vorhandenen Mittel;
 c) die Beratung, Information und Umsetzung der Entscheide der politischen
 Führung;
@@ -242,8 +236,6 @@ III. Zuständigkeiten der Gemeinden
 § 13
 
 Gemeinderat
-
-1
 
 So weit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären, vollzieht der Gemeinderat die ortsgebundenen Aufgaben im Bevölkerungsschutz, Zivilschutz und Kulturgüterschutz.
 2
@@ -258,29 +250,31 @@ f) die Planung und Durchführung von Massnahmen zum Schutz der eigenen
 und anvertrauten Kulturgüter (Art. 4 Abs. 1 KGSV);
 g) die Erstellung der Verzeichnisse der Kulturgüter von lokaler Bedeutung (Art.
 3 Abs. 3 KGSV).
+1
 
 IV. Grundausbildung und Weiterbildung
 § 14
 
 Grundsatz
 
-1
-
 Die Einsatzbereitschaft der Führungsorgane und Einsatzkräfte ist in Ergänzung
 zu den Kursen des Bundes durch kantonsinterne Grundausbildung und Weiterbildung (Ausbildung) sicherzustellen.
-2
+
+1
+
+SRSZ 1.1.2015
+
+5
+
+512.111
 Die Vorbereitung und Durchführung der Ausbildung der Angehörigen des Zivilschutzes erfolgt nach den Vorgaben des Bundes.
 3
 Die Partnerorganisationen bilden ihre Angehörigen nach der jeweiligen Spezialgesetzgebung und weiteren fachspezifischen Vorgaben des Kantons selbstständig aus.
 4
 Die Kaderangehörigen der Führungsorgane besuchen neben den kantonalen
 Kursen die vom Bundesamt für Bevölkerungsschutz angebotene Ausbildung.
+2
 
-SRSZ 1.2.2006
-
-5
-
-512.111
 § 15
 
 Stabsübungen
@@ -290,20 +284,18 @@ Die Weiterbildung der Führungsorgane erfolgt vorab im Rahmen von Stabsübungen 
 
 Kombinierte Übungen
 
-1
-
 Der Regierungsrat legt periodisch kombinierte Übungen aller Partnerorganisationen mit mehreren Gemeinden oder Regionen fest.
 2
 Er ernennt die Übungsleitung und bestimmt, wer die Vorbereitungen zu treffen
 und das Aufgebot für die kombinierten Übungen zu erlassen hat.
 3
 Er regelt die Kostenbeteiligung der Übungsteilnehmer.
+1
+
 V. Einsatzformationen
 § 17
 
 Organisation und Aufgebot
-
-1
 
 Das Amt für Militär, Feuer- und Zivilschutz stellt die Zuteilung der Schutzdienstpflichtigen, die Organisation und Führung, die Alarmierung sowie die
 personelle und materielle Bereitschaft der Einsatzformationen sicher (§ 19
@@ -315,12 +307,12 @@ Einsätze bis zu sieben Tagen;
 b) dem zuständigen Departementsvorsteher für verlängerte Einsätze bis zu
 sieben weiteren Tagen;
 c) dem Regierungsrat für länger dauernde Einsätze.
+1
+
 § 18
 
 Unterstützungsbegehren
 a) für Einsatzfälle der Gemeinden
-
-1
 
 Unterstützungsbegehren der Gemeinden für materielle oder personelle Mittel
 der Einsatzkompanien oder anderweitige Mittel sind an den kantonalen Führungsstab zu richten.
@@ -328,38 +320,37 @@ der Einsatzkompanien oder anderweitige Mittel sind an den kantonalen Führungsst
 Der kantonale Führungsstab beurteilt die Begehren unter Berücksichtigung der
 Gesamtschadensituation, gewährt gegebenenfalls Unterstützung und orientiert
 umgehend den Regierungsrat.
-§ 19
 1
+
+6
+
+512.111
+§ 19
 
 b) für ausserkantonale Einsatzfälle
 
 Unterstützungsbegehren für ausserkantonale Einsatzfälle sind an den kantonalen Führungsstab zu richten. Dieser prüft die Begehren und stellt dem Regierungsrat Antrag.
 2
 Der Regierungsrat entscheidet über Einsatzmittel, Einsatzdauer und Kostentragung. Der kantonale Führungsstab vollzieht den Entscheid.
-6
+1
 
-512.111
 § 20
 
 c) für Einsätze zu Gunsten der Gemeinschaft
 
-1
-
 Für Unterstützungsbegehren für Einsätze zu Gunsten der Gemeinschaft gilt die
 Verordnung über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft
-7
-(VEZG). Sie sind an das Amt für Militär, Feuer- und Zivilschutz zu richten.
+(VEZG).9 Sie sind an das Amt für Militär, Feuer- und Zivilschutz zu richten.
 Dieses prüft die Voraussetzungen und stellt dem Regierungsrat Antrag.
 2
-Der Regierungsrat entscheidet über das Begehren und legt die Kostenaufteilung
-fest. Das Amt für Militär, Feuer- und Zivilschutz vollzieht den Entscheid.
+Der Regierungsrat entscheidet über das Begehren und legt die Kostenaufteilung fest. Das Amt für Militär, Feuer- und Zivilschutz vollzieht den Entscheid.
+1
+
 VI. Schutzbauten
 § 21
 
 1. Schutzräume
 a) Steuerung des Schutzraumbaus
-
-1
 
 Die Steuerung des Schutzraumbaus und die Erstellung, Ausrüstung und der
 Unterhalt der Schutzräume obliegt den Gemeinden. Sie erarbeiten die erforderlichen Unterlagen und führen sie laufend nach.
@@ -369,23 +360,30 @@ die Gemeinden und kontrolliert die Planungsunterlagen auf deren Rechtmässigkeit
 3
 Die bestehenden Schutzräume sind nach den Weisungen des Bundesamtes für
 Bevölkerungsschutz periodisch zu kontrollieren.
+1
+
 § 22
 
 b) Zuweisungsplanung
-
-1
 
 Die Gemeinden erstellen nach den Vorgaben des Bundes eine Zuweisungsplanung (ZUPLA). Sie ist alle vier bis sechs Jahre zu überprüfen und der neuen
 Situation anzupassen.
 2
 Die Gemeinden bezeichnen eine Auskunftsstelle für Anfragen bezüglich der
 Schutzplatzzuteilung.
+1
+
 § 23
 
 c) Aufhebung öffentlicher Schutzräume
 
 Werden öffentliche Schutzräume, die den Mindestanforderungen entsprechen,
 aufgehoben, so sind die für den Bau ausgerichteten Bundes- und Kantonsbeiträge zurückzuerstatten.
+SRSZ 1.1.2015
+
+7
+
+512.111
 § 24
 
 d) Ersatzbeiträge
@@ -398,19 +396,10 @@ Abs. 4 und 5 BZG; Art. 21 ZSV).
 
 bb) Verwendung der Ersatzbeiträge
 
-1
-
 Die bei den Gemeinden vorhandenen Ersatzbeiträge für Schutzräume dürfen
 nur für Zivilschutzmassnahmen verwendet werden (§§ 22 und 26 Abs. 2 Bst. g
 GBZ; Art. 47 Abs. 5 BZG).
-
-SRSZ 1.2.2006
-
-7
-
-512.111
 2
-
 Als zweckgebunden gilt insbesondere deren Verwendung für den Bau, die
 Erneuerung und die Ausrüstung von öffentlichen Sammelschutzräumen zwecks
 Reduktion örtlicher Schutzplatzdefizite sowie für den Unterhalt und Reparaturen
@@ -437,22 +426,24 @@ k) die Kosten für Ernstfalleinsätze im Rahmen der ortsgebundenen Aufgaben.
 4
 Ergreifen mehrere Gemeinden diese Zivilschutzmassnahmen gemeinsam, werden die Kosten im Verhältnis zu den Einwohnerzahlen gemäss der jährlichen
 Statistik des Volkswirtschaftsdepartements auf die betroffenen Gemeinden aufgeteilt.
+1
+
 § 26
 
 2. Schutzanlagen
 a) Anlagen des Zivilschutzes
 
-1
-
 Der Bedarf an Schutzanlagen richtet sich nach den Vorgaben des Bundes und
 der jeweiligen Organisation des Zivilschutzes (§ 21 GBZ; Art. 47 BZG).
+2
 Der Regierungsrat erlässt ein entsprechendes Dispositiv, das vom Amt für
 Militär, Feuer- und Zivilschutz erarbeitet und laufend überprüft wird.
-
-2
-
-§ 27
 1
+
+8
+
+512.111
+§ 27
 
 b) Anlagen des Sanitätsdienstes
 
@@ -463,15 +454,11 @@ Die den Eigentümern der Anlagen des Sanitätsdienstes anfallenden Kosten an
 deren Unterhalt und Werterhaltung werden im Verhältnis zu den Einwohnerzahlen gemäss der jährlichen Statistik des Volkswirtschaftsdepartements auf alle
 Gemeinden aufgeteilt (§ 24 Abs. 1 Bst. f GBZ). Der Vollzug obliegt dem Amt für
 Militär, Feuer- und Zivilschutz.
+1
 
-8
-
-512.111
 § 28
 
 c) Schutzbauten des Kulturgüterschutzes
-
-1
 
 Die Eigentümer und Besitzer unbeweglicher und beweglicher Kulturgüter sind
 für vorsorgliche Schutzmassnahmen, für die Sicherstellungsdokumentation und
@@ -485,6 +472,8 @@ Das Amt für Kulturpflege prüft im Einzelfall nach Anhörung des Amtes für
 Militär, Feuer- und Zivilschutz die Notwendigkeit baulicher Massnahmen zum
 Schutz unbeweglicher und beweglicher Kulturgüter (§ 26 Abs. 2 Bst. d GBZ;
 Art. 46 Abs. 3 BZG; Art. 14 KGSG).
+1
+
 VII. Schlussbestimmungen
 § 29
 
@@ -494,26 +483,30 @@ Mit dem Inkrafttreten dieser Vollzugsverordnung werden aufgehoben:
 a) Vollzugsverordnung zum Einführungsgesetz zu den Bundesgesetzen über den
 Zivilschutz, über die baulichen Massnahmen im Zivilschutz und über
 den Schutz der Kulturgüter bei bewaffneten Konflikten vom 25. November
-8
-1997;
+1997;10
 b) Vollzugsverordnung über Massnahmen bei schweren Unglücksfällen und
-9
-Katastrophen vom 17. Mai 1994.
+Katastrophen vom 17. Mai 1994.11
 § 30
 
 Publikation und Inkrafttreten
 
-1
-
 Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 2
-10
-Sie tritt auf den 1. Januar 2006 in Kraft.
+Sie tritt auf den 1. Januar 2006 in Kraft.12
 1
 
-GS 21-45.
+1
+GS 21-45 mit Änderungen vom 17. Juni 2008 (GS 22-22t) und vom 18. Juni 2008 (VVzPBG,
+GS 22-19g).
+
+SRSZ 1.1.2015
+
+9
+
+512.111
+2
+
 GS 21-18.
-3
 SR 520.1.
 4
 SR 520.11.
@@ -522,15 +515,18 @@ SR 520.3.
 6
 SR 520.31.
 7
-SR 520.14.
+Fassung vom 17. Juni 2008.
 8
-GS 19-240.
+Abs. 3 neu eingefügt am 18. Juni 2008.
 9
-GS 18-441.
+SR 520.14.
 10
-Abl 2005 2020.
-2
+GS 19-240.
+11
+GS 18-441.
+12
+Abl 2005 2020; Änderungen vom 17. und 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008
+1323, 1339) in Kraft getreten.
+3
 
-SRSZ 1.2.2006
-
-9
+10
