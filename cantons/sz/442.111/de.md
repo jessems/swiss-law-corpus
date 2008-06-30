@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Vollzugsverordnung zur Strassenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82249/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ oder auf Gesuch hin Änderungen des Netzes beschliessen. Änderungen treten
 jeweils auf den ersten Januar des folgenden Jahres in Kraft.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -138,14 +138,14 @@ an das Verwaltungsgericht.
 
 442.111
 IV. Planungshoheit
-§ 10
+§ 10 5
 
 Strassen des Kantons
 
 1
-Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz.5
+Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz.6
 2
-Die Planung erfolgt unter der Federführung des Justizdepartements durch die
+Die Planung erfolgt unter der Federführung des Baudepartementes durch die
 Fachstelle.
 3
 Die Planungskosten werden der Strassenspezialfinanzierung belastet.
@@ -189,7 +189,7 @@ die Einspracheverhandlung zuständige Stelle das Einspracheverfahren als gegenst
 Unerledigte Einsprachen werden mit der Projektgenehmigung entschieden.
 1
 
-§ 14
+§ 14 7
 
 Koordinationsverfahren
 
@@ -197,11 +197,12 @@ Koordinationsverfahren
 Die Projektunterlagen sind der kantonalen Baukontrolle für das kantonale
 Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
 2
-Das Amt für Raumplanung erteilt die Zustimmung nach § 14 der Strassenverordnung.
+Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 der Strassenverordnung.
 3
-Das Koordinationsverfahren richtet sich im Übrigen nach §§ 40 ff. der Vollzugsverordnung zum Planungs- und Baugesetz.
+Das Koordinationsverfahren richtet sich im Übrigen nach den Bestimmungen
+der Planungs- und Baugesetzgebung.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -237,7 +238,7 @@ Vorverträge zur Sicherung der Rechte sind zulässig.
 Grundsatz der Preisbestimmung
 
 Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den
-Grundsätzen des Expropriationsgesetzes.6
+Grundsätzen des Expropriationsgesetzes.8
 
 VII. Verkehrsanordnungen
 § 18
@@ -261,7 +262,7 @@ Verkehrsanordnungen wegen Baustellen ordnet bei Hauptstrassen die Fachstelle, be
 2
 Umzüge, Veranstaltungen und dergleichen, die Verkehrsbeschränkungen oder
 Verkehrsumleitungen erfordern, bedürfen der Bewilligung der Kantonspolizei.
-Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.7
+Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.9
 
 4
 
@@ -322,7 +323,7 @@ untersagt.
 3
 Bei anderen Strassen entscheidet der Gemeinderat nach Anhören der Kantonspolizei. Die Anhörung kann schriftlich oder mündlich erfolgen.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -360,7 +361,7 @@ der Strassenverordnung sind mit der Bewilligung für die Zufahrt oder den Zugang
 
 Beleuchtung
 
-Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.8 Diese Vorgaben können unterschritten
+Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.10 Diese Vorgaben können unterschritten
 werden, wenn die Fussgängersicherheit und eine gleichmässige Beleuchtungsintensität gewährleistet ist.
 2
 Als Errichtung gilt das erstmalige Erstellen der Beleuchtungsanlage, samt Zuleitungen.
@@ -391,8 +392,8 @@ Der Bezirksrat beziehungsweise der Gemeinderat legt die Höhe der Vorteilsabgabe
 Der Verkehrswert wird auf Grund einer Schätzung der kantonalen Güterschatzungskommission festgelegt.
 2
 
-IXa. Programmvereinbarungen 9
-§ 28a 10
+IXa. Programmvereinbarungen 11
+§ 28a 12
 
 Lärmschutzmassnahmen der Bezirke und Gemeinden
 
@@ -402,7 +403,7 @@ aufgenommen werden sollen.
 2
 Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmvereinbarungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet werden, an diese weiter.
 
-§ 28b 11
+§ 28b 13
 
 Aufgaben des Tiefbauamtes
 
@@ -419,13 +420,13 @@ X. Übergangsbestimmungen
 Aufhebung
 
 Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den
-Vollzug der Strassengesetzgebung vom 26. Mai 1965 12 aufgehoben.
+Vollzug der Strassengesetzgebung vom 26. Mai 1965 14 aufgehoben.
 § 30
 
 Änderung bisherigen Rechts
 
-Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung 13 wird wie folgt geändert:
-SRSZ 1.2.2008
+Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung 15 wird wie folgt geändert:
+SRSZ 1.2.2009
 
 7
 
@@ -467,7 +468,7 @@ Regierungsrat
 Gemeinde-/Bezirksrat
 (§ 21 StrV)
 
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.14
+Diese Verordnung tritt am 1. Januar 2000 in Kraft.16
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
@@ -620,23 +621,12 @@ Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee
 3044
 83
 
-Hauptstrasse
+Hauptstrasse Nr. 2
 (Seewen)
 
+Steinerstrasse
+
 548
-
-545
-3672
-
-Gemeinde Schwyz
-Bienenheimstrasse
-
-Nr.
-
-2 Steinerstrasse
-
-Gemeinde Muotathal 15
-Bisisthalerstrasse
 
 Stützli
 
@@ -679,13 +669,22 @@ Brunni
 
 5725
 
+545
+3672
+
+Gemeinde Schwyz
+Bienenheimstrasse
+
+Gemeinde Muotathal 17
+Bisisthalerstrasse
+
 Gemeinde Steinen
 Rossbergstrasse
 
 Gemeinde Sattel
 Steinerstrasse
 
-Gemeinde Unteriberg 16
+Gemeinde Unteriberg 18
 Studenstrasse
 Waagtalstrasse
 
@@ -694,7 +693,7 @@ Morschacherstrasse
 
 Gemeinde Alpthal
 Alpthalerstrasse
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
@@ -782,14 +781,14 @@ Gemeinde Feusisberg
 Brandstrasse
 
 Oberallmeindkorporation
-Schwyz 17
+Schwyz 19
 
-Genossame Muotathal 18
+Genossame Muotathal 20
 
 Elektrizitätswerk des
-Bezirkes Schwyz 19
+Bezirkes Schwyz 21
 
-Etzelwerk AG, Altendorf 20
+Etzelwerk AG, Altendorf 22
 
 10
 
@@ -825,8 +824,9 @@ Total Länge
 90 847
 
 1
-GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90)
-und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a).
+GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90),
+vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a) und vom 18. Juni 2008 (VVzPBG, GS
+22-19e).
 2
 SRSZ 442.110.
 3
@@ -834,40 +834,45 @@ SRSZ 400.100.
 4
 Fassung vom 7. Januar 2002.
 5
-SRSZ 400.111.
+Abs. 2 in der Fassung vom 18. Juni 2008.
 6
-SRSZ 470.100.
+SRSZ 400.111.
 7
-SR 742.01.
+Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
 8
-Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+SRSZ 470.100.
 9
-Neu eingefügt am 11. Dezember 2007.
+SR 742.01.
 10
-Neu eingefügt am 11. Dezember 2007.
+Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
 11
 Neu eingefügt am 11. Dezember 2007.
 12
-GS 15-110.
+Neu eingefügt am 11. Dezember 2007.
 13
-SRSZ 711.114.
+Neu eingefügt am 11. Dezember 2007.
 14
+GS 15-110.
+15
+SRSZ 711.114.
+16
 Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November
 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl
-2006 1902) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
-15
-Fassung vom 29. November 2005.
-16
-Fassung vom 24. Oktober 2006.
+2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 18. Juni
+2008 am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
 17
-Aufgehoben am 29. November 2005.
+Fassung vom 29. November 2005.
 18
-Aufgehoben am 29. November 2005.
+Fassung vom 24. Oktober 2006.
 19
 Aufgehoben am 29. November 2005.
 20
+Aufgehoben am 29. November 2005.
+21
+Aufgehoben am 29. November 2005.
+22
 Aufgehoben am 24. Oktober 2006.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
