@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/266"
 title: "Ordonnance du 4 avril 2007 concernant les prescriptions de sécurité pour les installations de transport par conduites (Ordonnance sur la sécurité des installations de transport par conduites, OSITC)"
 short: "OSITC"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les installations de transport par conduites
 746.12
 
 (OSITC)
-du 4 avril 2007 (Etat le 1er mai 2007)
+du 4 avril 2007 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 52, al. 2, ch. 2, de la loi du 4 octobre 1963 sur les installations de transport
@@ -56,7 +56,7 @@ forme liquide que gazeuse, la catégorie est fixée par l’autorité de surveil
 
 tation d’une installation de transport par conduites. Elles sont fixées par l’autorité de
 surveillance technique.
-5 Les indications de pression se réfèrent à la pression effective.
+5 Les indications de pression se réfèrent à la pression relative.
 6 Les distances données désignent la plus courte distance entre le bord extérieur d’un
 
 objet et le côté extérieur de la conduite (espace libre).
@@ -149,10 +149,10 @@ Art. 6
 
 Dérogations
 
-1 L’l’autorité de surveillance peut ordonner des mesures complémentaires dépassant
+1 L’autorité de surveillance peut ordonner des mesures complémentaires dépassant le
 
-le cadre des prescriptions de la présente ordonnance afin de protéger des personnes
-et des biens.
+cadre des prescriptions de la présente ordonnance afin de protéger des personnes et
+des biens.
 2 Elle peut autoriser à titre exceptionnel des dérogations aux prescriptions de la
 
 présente ordonnance si les conditions locales ou les progrès techniques le permettent
@@ -231,7 +231,7 @@ la distance de sécurité est fixée en accord avec l’IFP, en fonction du type
 diamètre des conduites, du programme et du procédé de construction.
 2 En cas de croisement avec d’autres conduites, la distance verticale doit être d’au
 
-moins 30 cm. L’installation de transport parla conduite doit passer en dessous des
+moins 30 cm. L’installation de transport par la conduite doit passer en dessous des
 autres conduites.
 3 Les distances mentionnées en annexe sont applicables aux installations électriques.
 
@@ -378,7 +378,7 @@ Contrôle à l’usine
 1 L’adéquation des éléments de conduites et du revêtement extérieur aux exigences
 
 posées est contrôlée à l’usine.
-2 La nature du à l’contrôles usine, son ampleur et la méthode appliquée sont déter-
+2 La nature des contrôles à l’usine, leur ampleur et la méthode appliquée sont déter-
 
 minées en accord avec l’IFP.
 3 Les certificats attestant que les contrôles ont eu lieu et mentionnant les résultats de
@@ -453,12 +453,10 @@ séismes ou les chutes de pierres.
 2 Dans les régions où il y a danger d’affaissement ou de glissement de terrain, la
 
 conduite doit être protégée par une construction appropriée.
-3 Les
+3 Les installations annexes et les conduites à l’air libre doivent être protégées no-
 
-installations annexes et les conduites à l’air libre doivent être protégées
-notamment contre les dommages dus à des collisions de véhicules ou à des chutes
+tamment contre les dommages dus à des collisions de véhicules ou à des chutes
 d’arbres.
-
 4 Si les conduites croisent des chemins ou des routes, des mesures spéciales de
 
 protection de la conduite doivent être prises, telles que des dalles de protection, des
@@ -504,9 +502,8 @@ matériaux incombustibles. Ils doivent être suffisamment aérés et équipés d
 annexes par des routes ou des chemins consolidés.
 4 Dans les secteurs exposés au risque d’explosion (installations annexes), les sources
 
-d’inflammation doivent être évitées ou des mesures permettant d’exclure une
-inflammation doivent être prises. Les équipements électriques doivent être antidéflagrants et les appareils électriques doivent appartenir à une catégorie autorisée
-pour leur secteur d’utilisation. Ces secteurs sont déterminés avec l’IFP.
+d’inflammation doivent être évitées ou des mesures permettant d’exclure une inflammation doivent être prises. Les équipements électriques doivent être antidéflagrants et les appareils électriques doivent appartenir à une catégorie autorisée pour
+leur secteur d’utilisation. Ces secteurs sont déterminés avec l’IFP.
 Art. 28
 
 Sécurité des installations annexes
@@ -675,11 +672,11 @@ Art. 39
 
 Pose de la conduite
 
-1 Lala conduite doit être enterrée. Le recouvrement doit être d’au moins un mètre
+1 La conduite doit être enterrée. Le recouvrement doit être d’au moins un mètre mais
 
-mais de quatre mètres au plus à partir de la génératrice supérieure du tube; il doit
-être adapté aux conditions locales. S’agissant des cours d’eau, la distance se calcule
-de la génératrice supérieure du tube au fond du cours d’eau.
+de quatre mètres au plus à partir de la génératrice supérieure du tube; il doit être
+adapté aux conditions locales. S’agissant des cours d’eau, la distance se calcule de la
+génératrice supérieure du tube au fond du cours d’eau.
 2 La conduite doit être accessible pour les réparations.
 
 10
@@ -709,13 +706,13 @@ principales, des voies de chemin de fer et des cours d’eau, la conduite doit �
 balisée avec précision.
 4 Les balises doivent être orange.
 
-Art. 41
+Art. 414
 
-Mensuration de la conduite
+Mesure de la conduite
 
-La position de la conduite doit être mesurée en coordonnées fédérales par les soins
-de géomètres qualifiés et inscrite dans le registre foncier ainsi que dans les plans du
-registre foncier.
+La position de la conduite doit être mesurée en coordonnées nationales par des
+spécialistes en mensuration qualifiés, inscrite au registre foncier et enregistrée au
+sein des données de la mensuration officielle.
 Art. 42
 
 Procédés de construction et méthodes de contrôle
@@ -743,15 +740,22 @@ classé par la suite en zone à bâtir.
 
 plans d’affectation applicables, des modifications prévues desdits plans et des projets de construction pouvant compromettre l’état ou l’exploitation des installations
 de transport par conduites.
-4 Il informe les autorités locales et l’autorité de surveillance des incompatibilités
 
-possibles entre les nouveaux plans directeurs ou les projets de changement d’affectation de zone et les installations de transport par conduites.
+4
+
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 21 mai 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 2745).
+
 11
 
 746.12
-Art. 44
 
 Installations de transport par conduites
+
+4 Il informe les autorités locales et l’autorité de surveillance des incompatibilités
+
+possibles entre les nouveaux plans directeurs ou les projets de changement d’affectation de zone et les installations de transport par conduites.
+Art. 44
 
 Raclage
 
@@ -803,7 +807,14 @@ Les installations de transport par conduites dont la construction ou l’exploit
 respecte pas en tout ou partie les dispositions concernant les installations dont la
 pression de service dépasse 0,5 MPa (5 bar) ne peuvent pas être exploitées à une
 pression excédant 0,5 MPa (5 bar).
+
+12
+
+Prescriptions de sécurité
+
 Art. 50
+
+746.12
 
 Contrôle de la sécurité d’exploitation et de l’état des conduites
 
@@ -813,13 +824,7 @@ conduites, des installations annexes, de la protection cathodique anticorrosion 
 équipements de surveillance, de télétransmission et de télécommande.
 2 Les contrôles doivent être documentés.
 
-12
-
-Prescriptions de sécurité
-
 Art. 51
-
-746.12
 
 Contrôle du tracé et des installations annexes
 
@@ -850,11 +855,9 @@ Art. 53
 
 Citernes et réservoirs
 
-1 Les
+1 Les citernes d’oléoducs sont révisées conformément aux prescriptions en la ma-
 
-citernes d’oléoducs sont révisées conformément aux prescriptions en la
-matière. Le rapport de révision est remis à l’IFP.
-
+tière. Le rapport de révision est remis à l’IFP.
 2 Les réservoirs sous pression des installations de transport par conduites sont sou-
 
 mis à un contrôle intérieur tous les huit ans au moins. L’IFP peut prolonger le délai
@@ -869,6 +872,12 @@ de protection cathodique est exploitée, entretenue et contrôlée
 conformément à la directive C1 de la SGK.
 
 2 Les contrôles sont effectués en accord avec l’IFP.
+
+13
+
+746.12
+
+Installations de transport par conduites
 
 Section 10
 
@@ -887,13 +896,6 @@ Equipes d’intervention
 1 L’exploitant doit mettre sur pied une équipe d’intervention formée et équipée pour
 
 limiter les dommages.
-
-13
-
-746.12
-
-Installations de transport par conduites
-
 2 L’équipe d’intervention est prête à intervenir à tout moment; elle est reliée en
 
 permanence à un poste central de commande.
@@ -939,14 +941,18 @@ fuites de substances liquides ou gazeuses.
 pour l’installation de transport par conduites.
 3 Il informe l’OFEN.
 
+14
+
+Prescriptions de sécurité
+
 Section 11
+
+746.12
 
 Dispositions pénales
 
 Art. 61
 1 En vertu de l’art. 45 LITC, est puni:
-
-14
 
 a.
 
@@ -958,11 +964,8 @@ b.
 
 celui qui accomplit un acte non autorisé sur une conduite.
 
-Prescriptions de sécurité
+2 La loi fédérale du 22 mars 1974 sur le droit pénal administratif5 est applicable.
 
-746.12
-
-2 La loi fédérale du 22 mars 1974 sur le droit pénal administratif4 est applicable.
 L’OFEN est l’autorité chargée de poursuivre et de juger les infractions.
 
 Section 12
@@ -974,12 +977,12 @@ Art. 62
 Abrogation du droit en vigueur
 
 L’ordonnance du 20 avril 1983 concernant les prescriptions de sécurité pour les
-installations de transport par conduites5 est abrogée.
+installations de transport par conduites6 est abrogée.
 Art. 63
 
 Modification du droit en vigueur
 
-L’annexe 19 de l’ordonnance du 30 mars 1994 sur les lignes électriques6 est remplacée par la version ci-jointe.
+L’annexe 19 de l’ordonnance du 30 mars 1994 sur les lignes électriques7 est remplacée par la version ci-jointe.
 Art. 64
 
 Dispositions transitoires
@@ -1004,10 +1007,9 @@ Art. 65
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
-
-4
 5
 6
+7
 
 RS 313.0
 [RO 1983 579, 1996 2422]
@@ -1078,7 +1080,7 @@ supérieures à 50 kV
 Supports de lignes
 aériennes, y compris
 mise à la terre:
-jusqu’à kV
+jusqu’à 50 kV
 supérieures à 50 kV
 
 2
@@ -1132,6 +1134,6 @@ une conduite
 0,5 m
 
 Lorsque la ligne en câbles est dotée d’une isolation supplémentaire, la distance peut être
-réduite à 0,5 m de couche de terre. L’art. 11 SOITC est réservé.
+réduite à 0,5 m de couche de terre. L’art. 11 OSITC est réservé.
 
 16
