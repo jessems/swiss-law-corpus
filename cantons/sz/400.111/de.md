@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/85679/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf"
 ---
@@ -16,14 +16,9 @@ Vollzugsverordnung zum Planungs- und Baugesetz
 
 (Vom 2. Dezember 1997)
 
-Der Regierungsrat des Kantons Schwyz,
-
-2
-
-gestützt auf §§ 83 Abs. 2 und 91 des Planungs- und Baugesetzes vom 14. Mai
-3
-1987 sowie Art. 24d und 36 Abs. 2 des Bundesgesetzes über die Raumpla4
-nung vom 22. Juni 1979,
+Der Regierungsrat des Kantons Schwyz, 2
+gestützt auf §§ 83 Abs. 3 und 91 des Planungs- und Baugesetzes vom 14. Mai
+1987,3
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -32,43 +27,43 @@ I. Allgemeine Bestimmungen
 Geltungsbereich
 
 1
-
 Diese Verordnung bezeichnet die zuständigen kantonalen Behörden für die
 Planung und Bewilligung raumwirksamer Tätigkeiten, legt die Mindestanforderungen an die Planungs- und Baubewilligungsverfahren fest und bestimmt die
 Zuständigkeiten zum Erlass von Weisungen und technischen Richtlinien.
 2
-Sie gilt für alle Planungs- und Baubewilligungsverfahren nach dem Bundesge5
-setz über die Raumplanung vom 22. Juni 1979 (RPG) und dem Planungs- und
+Sie gilt für alle Planungs- und Baubewilligungsverfahren nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979 (RPG)4 und dem Planungs- und
 Baugesetz vom 14. Mai 1987 (PBG).
-§2
+
+§25
 
 Begriffe
-
-1
 
 Die zuständige Behörde gemäss Gesetz und dieser Verordnung ist verfahrensleitend und sorgt für eine koordinierte Anwendung des massgebenden Rechts,
 namentlich des Planungs- und Baurechts.
 2
 Die materielle Koordination ist die Berücksichtigung und inhaltliche Abstimmung der Anwendung aller auf eine raumwirksame Tätigkeit anwendbaren bauund umweltrechtlichen Vorschriften im Rahmen einer umfassenden Interessenabwägung.
 3
-Die formelle Koordination stellt die gleichzeitige Beurteilung durch die zuständigen Instanzen sicher. Die Entscheide werden in der Regel gleichzeitig und
-aufeinander abgestimmt allen Parteien eröffnet.
-§3
+Mit der formellen Koordination werden die gleichzeitige Beurteilung durch die
+zuständigen Stellen, die gegenseitige Abstimmung ihrer Stellungnahmen und
+der Erlass eines kantonalen Gesamtentscheids sichergestellt.
+1
+
+§36
 
 Fach- und Koordinationsstelle
 
 1
-
-Das Amt für Raumplanung ist die kantonale Fachstelle für Raumplanung
-(Art. 31 RPG) und koordiniert alle Planungs- und Baubewilligungsverfahren. Es
-berät und unterstützt Behörden und Amtsstellen von Kanton, Bezirken und
-Gemeinden, die sich mit Planungs- und Baufragen befassen.
+Das Amt für Raumentwicklung ist die kantonale Fachstelle für Raumplanung
+(Art. 31 RPG). Für die Abwicklung der Planungs- und Baubewilligungsverfahren
+ist die ihm unterstellte Baugesuchszentrale zuständig.
 2
-Jede an einem Verfahren beteiligte Stelle ist von sich aus zur gegenseitigen
-Information und Koordination verpflichtet.
+Das Amt für Raumentwicklung berät und unterstützt Behörden und Amtsstellen von Kanton, Bezirken und Gemeinden, die sich mit Planungs- und Baufragen
+befassen.
 3
-Das Justizdepartement erlässt für alle Planungs- und Baubewilligungsverfahren und deren Koordination generelle Weisungen, die für alle Verfahrensbeteiligten verbindlich sind. Im Einzelfall kann das Amt für Raumplanung die erforderlichen Anordnungen treffen (Art. 25a RPG).
-SRSZ 1.2.2005
+Das Volkswirtschaftsdepartement erlässt für alle Planungs- und Baubewilligungsverfahren generelle Weisungen, die für alle Verfahrensbeteiligten verbindlich sind. Im Einzelfall kann das Amt für Raumentwicklung die erforderlichen
+Anordnungen treffen (Art. 25a RPG).
+
+SRSZ 1.2.2009
 
 1
 
@@ -76,65 +71,70 @@ SRSZ 1.2.2005
 II. Kantonalplanung
 
 A. Richtplanung
-§4
+§47
 
 Zuständigkeiten
 
+Das Volkswirtschaftsdepartement ist für die Erarbeitung der Grundlagen zur
+interkantonalen, kantonalen und regionalen Planung gemäss Planungs- und
+Baugesetz verantwortlich. Es unterbreitet dem Regierungsrat Bericht und Antrag
+zur Erstellung, Überarbeitung, Anpassung und Nachführung des kantonalen
+Richtplanes und orientiert die zuständige Kommission des Kantonsrates periodisch über den Stand der Richtplanung.
+2
+Die übrigen Departemente und Amtsstellen sind zur Zusammenarbeit verpflichtet und erstatten die in ihrem Zuständigkeitsbereich liegenden Fachbeiträge.
+Das Volkswirtschaftsdepartement legt die Arbeitsprogramme fest.
+3
+Das Amt für Raumentwicklung koordiniert die Fachbeiträge der kantonalen
+Verwaltung, der Bezirke und Gemeinden, der Nachbarkantone und der Bundesstellen. Es koordiniert die Information und Mitwirkung der Bevölkerung.
 1
 
-Das Justizdepartement ist für die Erarbeitung der Grundlagen zur Richtplanung verantwortlich und unterbreitet dem Regierungsrat Bericht und Antrag zur
-Erstellung, Überarbeitung, Anpassung und Nachführung des kantonalen Richtplanes. Es orientiert die zuständige Kommission des Kantonsrates periodisch
-über den Stand der Richtplanung.
-2
-Die übrigen Departemente und Amtsstellen sind zur Zusammenarbeit verpflichtet und erstatten die in ihrem Zuständigkeitsbereich liegenden Fachbeiträge. Das Justizdepartement legt die Arbeitsprogramme fest.
-3
-Das Amt für Raumplanung koordiniert die Fachbeiträge der kantonalen Verwaltung, der Bezirke und Gemeinden, der Nachbarkantone und der Bundesstellen.
-Es koordiniert die Information und Mitwirkung der Bevölkerung.
-§5
+§58
 
 Verfahren
 
-1
-
-Wird der Richtplan in Einzelfällen angepasst, so ist der Entwurf den davon
-betroffenen Bezirks- und Gemeinderäten zur Stellungnahme zu unterbreiten.
-Der bereinigte Entwurf wird während 30 Tagen öffentlich aufgelegt. Dazu kann
-sich jedermann schriftlich beim Regierungsrat äussern.
+Vor der öffentlichen Auflage einzelner Richtplananpassungen ist der Entwurf
+den davon betroffenen Bezirks- und Gemeinderäten zur Stellungnahme zu unterbreiten.
 2
 Im Richtplan selbst kann ein von Absatz 1 abweichendes Verfahren festgelegt
 werden.
 3
 Für die Fortschreibung einzelner Richtplangeschäfte genügt die Publikation im
 Amtsblatt.
+1
 
 B. Nutzungsplanung
-§6
+§69
 
-6
+Zuständigkeiten
 
-Das Justizdepartement erlässt die kantonalen Nutzungspläne (§ 10 und 11
-PBG) und Planungszonen (§ 12 PBG), soweit nicht eine andere Stelle zuständig
-ist.
-§7
+1
+Das Volkswirtschaftsdepartement erlässt die kantonalen Nutzungspläne (§ 10
+und 11 PBG) und Planungszonen (§ 12 PBG), soweit mehrere Sachgebiete
+betroffen sind oder nicht eine andere Stelle gemäss Abs. 2 und 3 zuständig ist.
+Ist die Zuständigkeit umstritten, entscheidet der Regierungsrat.
+2
+Das Baudepartement erlässt kantonale Nutzungspläne und Planungszonen
+gemäss der Strassengesetzgebung.
+3
+Das Umweltdepartement erlässt kantonale Nutzungspläne und Planungszonen
+gemäss der Natur- und Heimatschutzgesetzgebung.
 
-7
-
-Das Justizdepartement bzw. die zuständige Stelle erarbeitet die Planentwürfe
-und sorgt für die Koordination, indem es namentlich:
-a) verfahrensleitende Anordnungen trifft,
-b) umfassende Stellungnahmen einholt, und
-c) für eine inhaltliche Abstimmung sorgt.
+§ 7 10
+Das nach § 6 zuständige Departement erarbeitet die Planentwürfe und sorgt für
+die Koordination, indem es namentlich:
 2
 
 400.111
+a) verfahrensleitende Anordnungen trifft,
+b) umfassende Stellungnahmen einholt, und
+c) für eine inhaltliche Abstimmung sorgt.
+
 III. Kommunalplanung
 
 A. Allgemeine Bestimmungen
-§8
+§ 8 11
 
 Information und Mitwirkung
-
-1
 
 Die Gemeinden orientieren die Öffentlichkeit periodisch über den Stand, die
 Ziele und den Ablauf ihrer Planungen (§ 2 Abs. 1 PBG).
@@ -142,24 +142,23 @@ Ziele und den Ablauf ihrer Planungen (§ 2 Abs. 1 PBG).
 Im Planerlassverfahren erstattet die Gemeinde zudem Bericht über die Anregungen aus der Bevölkerung und wie diese berücksichtigt wurden.
 3
 Die Gemeinden erstellen periodisch Übersichten zur räumlichen Entwicklung
-und geben die Ergebnisse dem Amt für Raumplanung bekannt.
+und geben die Ergebnisse dem Amt für Raumentwicklung bekannt.
+1
+
 §9
 
 Vorprüfungen und Genehmigungen
-
-1
 
 Sieht das Gesetz oder diese Verordnung eine Vorprüfung oder eine Genehmigung vor, so überprüft die zuständige Stelle Pläne und Vorschriften auf ihre
 Rechtmässigkeit und auf ihre Übereinstimmung mit kantonalen Plänen.
 2
 Soweit erforderlich holt sie Mitberichte ein.
+1
 
 B. Richtplanung
 § 10
 
 Inhalt
-
-1
 
 Der kommunale Richtplan gibt gesamtheitlich Auskunft über den Stand und
 die anzustrebende räumliche Entwicklung der Siedlung, der Landschaft, des
@@ -170,123 +169,125 @@ Nachbargemeinden berücksichtigen.
 3
 Bei geänderten Verhältnissen oder neuen Aufgaben ist er zu überprüfen und
 nötigenfalls anzupassen.
-§ 11
+1
+
+§ 11 12
 
 Verfahren
 
 1
-
 Sofern die Gemeinde keine andere Zuständigkeit festlegt, erlässt der Gemeinderat den Richtplan.
 2
-Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumplanung zur Vorprüfung unterbreitet werden.
+Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumentwicklung zur Vorprüfung unterbreitet werden.
 3
 Der Richtplanentwurf ist während mindestens 30 Tagen öffentlich bekannt zu
 machen. Jedermann kann sich dazu schriftlich äussern.
+
+SRSZ 1.2.2009
+
+3
+
+400.111
 § 12
 
 Genehmigung und Verbindlichkeit
 
 Der Richtplan wird mit der Genehmigung durch den Regierungsrat für die kommunalen und kantonalen Behörden sowie die Behörden der Nachbargemeinden
 verbindlich.
-SRSZ 1.2.2005
-
-3
-
-400.111
 
 C. Nutzungsplanung
-§ 13
+§ 13 13
 
 1. Allgemeine Bestimmungen: Vorprüfung
 
+Nach dem Mitwirkungsverfahren (§ 25 Abs. 1 PBG) reicht der Gemeinderat
+den Entwurf für Zonen- und Erschliessungspläne mit den zugehörigen Vorschriften und einem Bericht dem Volkswirtschaftsdepartement zur Vorprüfung ein. Der
+Bericht hat sinngemäss den Anforderungen von Art. 47 der Raumplanungsverordnung vom 28. Juni 2000 (RPV)14 zu entsprechen.
+2
+Vorprüfungsberichte des Volkswirtschaftsdepartementes sind öffentlich und
+den Auflageakten beizulegen.
 1
 
-Nach dem Mitwirkungsverfahren (§ 25 Abs. 1 PBG) reicht der Gemeinderat
-den Entwurf für Zonen- und Erschliessungspläne mit den zugehörigen Vorschriften und einem Bericht dem Justizdepartement zur Vorprüfung ein. Der Bericht
-8
-hat sinngemäss den Anforderungen von Art. 26 RPV zu entsprechen.
-2
-Der Vorprüfungsbericht des Justizdepartementes ist öffentlich und ist den
-Auflageakten beizulegen.
-§ 14
+§ 14 15
 
 Abtrennung
 
 1
-
-Will der Gemeinderat der Gemeindeversammlung Gebiete vorzeitig zur Beschlussfassung vorlegen, so sind in einem Bericht ans Amt für Raumplanung
+Will der Gemeinderat der Gemeindeversammlung Gebiete vorzeitig zur Beschlussfassung vorlegen, so sind in einem Bericht ans Amt für Raumentwicklung
 nachzuweisen, dass
-a) gegen diese Gebiete keine Einsprachen eingereicht wurden oder die
-Einsprachen rechtskräftig erledigt sind, und
+a) gegen diese Gebiete keine Einsprachen eingereicht wurden oder die Einsprachen rechtskräftig erledigt sind, und
 b) diese Gebiete ohne nachteilige Auswirkungen auf die noch verbleibenden
 Gebiete zur Abstimmung gebracht werden können.
 2
 Neben einem Bericht sind die Pläne des Auflageverfahrens mit den zugehörigen Vorschriften sowie der Entwurf der zur Abstimmung gelangenden Pläne und
 Reglemente einzureichen.
 3
-Die Stellungnahme des Amtes für Raumplanung ist öffentlich.
-§ 15
+Die Stellungnahme des Amtes für Raumentwicklung ist öffentlich.
+
+§ 15 16
 
 Genehmigung
 
-1
-
 Für die Genehmigung sind dem Regierungsrat die Pläne mit den zugehörigen
-9
-Vorschriften sowie ein Bericht gemäss Art. 26 RPV einzureichen.
+Vorschriften sowie ein Bericht gemäss Art. 47 RPV einzureichen.
 2
 Im Bericht ist zudem das Ergebnis des Auflageverfahrens darzustellen.
-§ 16
+1
+
+§ 16 17
 
 2. Zonenpläne: Bau-, Landwirtschafts- und Schutzzonen
 
 1
-
 Die Gemeinden legen im Baureglement fest, welche Zonen zu den Bauzonen
 gemäss § 18 PBG gehören.
 2
-Ist ein Gebiet weder einer Bau-, Landwirtschafts- noch Schutzzone zugeordnet, so gilt es als übriges Gebiet, das den Bestimmungen über das Bauen ausserhalb der Bauzonen unterliegt.
-3
-Wird Land neu einer Bauzone zugewiesen, so ist die Erschliessbarkeit nachzuweisen.
-§ 17
-1
+Ist ein Gebiet weder einer Bau-, Landwirtschafts- noch Schutzzone zugeordnet,
+so gilt es als übriges Gebiet, das den Bestimmungen über das Bauen ausserhalb
+der Bauzonen unterliegt.
 
-Offene Bauzonen
-
-Die Gemeinden können Gebiete als blosse Wohn- oder gemischte Zonen ausscheiden. Die genaue Nutzungsart gemäss Baureglement wird in einem späteren Zeitpunkt durch einen Gestaltungsplan bestimmt.
-2
-Der Gemeinderat prüft einen Gestaltungsplan in einer offenen Bauzone zusätzlich auf die Verträglichkeit und Einpassung in die Nachbarzonen und die
-Vereinbarkeit mit der Erschliessungsplanung.
 4
 
 400.111
+Wird Land neu einer Bauzone zugewiesen oder die bisherige Nutzung wesentlich erhöht, so ist nötigenfalls der Erschliessungsplan gleichzeitig anzupassen.
+3
+
+§ 17
+
+Offene Bauzonen
+
+Die Gemeinden können Gebiete als blosse Wohn- oder gemischte Zonen ausscheiden. Die genaue Nutzungsart gemäss Baureglement wird in einem späteren
+Zeitpunkt durch einen Gestaltungsplan bestimmt.
+2
+Der Gemeinderat prüft einen Gestaltungsplan in einer offenen Bauzone zusätzlich auf die Verträglichkeit und Einpassung in die Nachbarzonen und die Vereinbarkeit mit der Erschliessungsplanung.
+1
+
 § 18
 
 Änderungen und Nachführungspflicht
-
-1
 
 Geringfügige Korrekturen an Zonengrenzen und die Festlegung ungenauer
 Zonengrenzen bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungsrates (§ 29 Abs. 2 PBG).
 2
 Die Nutzungspläne sind in einer Gesamtübersicht periodisch nachzuführen.
-§ 19
+1
+
+§ 19 18
 
 3. Erschliessungspläne: Teilerschliessungspläne
 
-1
-
-Nach öffentlicher Auflage eines Erschliessungsplanes im Sinne von Absatz 1
-der Übergangsbestimmungen zur Änderung des Planungs- und Baugesetzes vom
-8. Mai 1996 sind Erschliessungspläne für einzelne Gebiete oder für Teilbereiche der Erschliessung zulässig.
+Erschliessungspläne für einzelne Gebiete oder für Teilbereiche der Erschliessung können erst dann erlassen werden, wenn die Gemeinde über einen für das
+ganze Baugebiet der Gemeinde genehmigten Erschliessungsplan verfügt. Über
+Ausnahmen entscheidet das Volkswirtschaftsdepartement.
 2
 Für das Verfahren gelten die §§ 25 ff. PBG.
+1
+
 § 20
 
 Ausgabenbewilligung
 
 1
-
 Sollen zusammen mit dem Erschliessungsplan die Ausgaben einzelner Ausbauetappen bewilligt werden, so ist der Gemeindeversammlung für jede Etappe
 vorzulegen:
 a) ein Grobprojekt mit Angabe der notwendigen Ausgaben,
@@ -298,59 +299,58 @@ Die Gemeindeversammlung kann für verschiedene Groberschliessungsanlagen
 einen einzigen Verpflichtungskredit (Rahmenkredit) bewilligen.
 3
 Im übrigen gelten die Vorschriften des Gesetzes über den Finanzhaushalt der
-10
-Bezirke und Gemeinden vom 27. Januar 1994.
+Bezirke und Gemeinden vom 27. Januar 1994.19
+
 § 21
 
 Enteignungswirkung
 
 1
-
 Für Land, das im Erschliessungsplan für Anlagen der Groberschliessung bestimmt ist, gelten die Abtretungspflicht und Eigentumsbeschränkungen gemäss
 § 32 ff. PBG.
-2
-Der Gemeinderat kann das Enteignungsrecht auch für solche Anlagen der
-Groberschliessung ausüben, die gemäss § 38 Abs. 2 PBG von den Grundeigentümern auf eigene Kosten durchzuführen sind.
 
-D. Gestaltungspläne
-§ 22
-
-1. Verfahren: Fakultative Vorprüfung
-
-Der Gemeinderat kann einen Gestaltungsplan vor der öffentlichen Auflage mit
-seiner Beurteilung dem Amt für Raumplanung zur Vorprüfung einreichen.
-§ 23
-
-Vorentscheide
-
-1
-
-Zur Abklärung wichtiger Planungsfragen kann dem Gemeinderat ein Gesuch
-um Vorentscheid zu einem Gestaltungsplan eingereicht werden.
-SRSZ 1.2.2005
+SRSZ 1.2.2009
 
 5
 
 400.111
+Der Gemeinderat kann das Enteignungsrecht auch für solche Anlagen der
+Groberschliessung ausüben, die gemäss § 38 Abs. 2 PBG von den Grundeigentümern auf eigene Kosten durchzuführen sind.
 2
 
+D. Gestaltungspläne
+§ 22 20
+
+1. Verfahren: Fakultative Vorprüfung
+
+Der Gemeinderat kann einen Gestaltungsplan vor der öffentlichen Auflage
+mit seiner Beurteilung dem Amt für Raumentwicklung zur Vorprüfung einreichen.
+§ 23
+
+Vorentscheide
+
+Zur Abklärung wichtiger Planungsfragen kann dem Gemeinderat ein Gesuch
+um Vorentscheid zu einem Gestaltungsplan eingereicht werden.
+2
 Das Gesuch um einen Vorentscheid ist gemäss § 30 Abs. 2 PBG öffentlich
 aufzulegen.
 3
 Mit der Genehmigung durch den Regierungsrat wird der Vorentscheid auch
 gegenüber Dritten verbindlich.
+1
+
 § 24
 
 Aufhebung
 
 1
-
 Ein Gestaltungsplan kann auf Antrag einzelner Grundeigentümer aufgehoben
 werden, wenn bereits erstellte Bauten und Anlagen dem geltenden Planungsund Baurecht entsprechen und berechtigtes Vertrauen in den Plan nicht verletzt
 wird.
 2
 Das Gesuch um Aufhebung ist gemäss § 30 Abs. 2 PBG öffentlich aufzulegen.
 Die Aufhebung bedarf der Genehmigung des Regierungsrates.
+
 § 25
 
 2. Inhalt: Richtprojekt
@@ -361,13 +361,16 @@ Dies kann durch ein Richtprojekt erfolgen.
 
 Gestaltungsplan und Baugesuch
 
-1
-
 Der Entwurf eines Gestaltungsplanes und darauf gestützte Baugesuche können
 gleichzeitig öffentlich aufgelegt werden.
 2
 Eine Baubewilligung darf jedoch erst erteilt werden, wenn der Gestaltungsplan
 rechtskräftig genehmigt ist.
+1
+
+6
+
+400.111
 IV. Erschliessung
 
 A. Durchführung der Erschliessung
@@ -376,7 +379,6 @@ A. Durchführung der Erschliessung
 Groberschliessungsanlagen
 
 1
-
 Anlagen der Groberschliessung sind in der Regel ins Eigentum der Gemeinde
 oder eines konzessionierten Versorgungswerkes zu übernehmen.
 2
@@ -388,48 +390,50 @@ Gemeinde vorgesehen werden.
 Kommt der Dritte seinen Verpflichtungen nicht zeitgerecht nach, so ist die
 Gemeinde ermächtigt, anstelle des Dritten den Ausbau vorzunehmen. Sie legt
 die Kostenbeteiligung des Dritten und allenfalls die Bedingungen der Übernahme der Anlage fest.
+
 § 28
-1
 
 Vorzeitige Mitbenützung und Besitzeseinweisung
 
 Die zuständige Schatzungskommission des Bezirkes bewilligt die vorzeitige
-Mitbenützung der Erschliessungsanlage und die Besitzeseinweisung (§ 41
-PBG),
-
-6
-
-400.111
+Mitbenützung der Erschliessungsanlage und die Besitzeseinweisung (§ 41 PBG),
 wenn die Enteignungsverfügung des Gemeinderates rechtskräftig ist und die
 mutmassliche Entschädigungssumme hinterlegt oder sichergestellt wird sowie
 die erforderlichen Beweise erhoben sind. Für den Zeitraum bis zum definitiven
 Entscheid ist eine Unterhaltsregelung zu treffen.
 2
 Der Entscheid kann innert zehn Tagen nach seiner Zustellung beim Verwaltungsgericht mit Beschwerde angefochten werden.
+1
 
 B. Konzessionen mit Versorgungswerken
-§ 29
-
-11
+§ 29 21
 
 Fakultative Vorprüfung
 
+1
 Der Gemeinderat kann Reglemente zur Erteilung von Konzessionsverträgen und
-einzelne Konzessionsverträge dem Justizdepartement zur Vorprüfung einreichen.
+einzelne Konzessionsverträge dem Volkswirtschaftsdepartement zur Vorprüfung
+einreichen.
+2
 Der Konzessionär kann zur Stellungnahme eingeladen werden.
+
 § 30
 
 Beschlussfassung und Genehmigung
 
 1
-
 Die Gemeindeversammlung beschliesst über:
 a) Reglemente zur Erteilung von Konzessionsverträgen,
 b) Konzessionsverträge, die sich nicht auf ein Reglement stützen.
 2
-Reglemente und Konzessionsverträge gemäss Abs. 1 Buchst. b bedürfen zu
-ihrer Verbindlichkeit der Genehmigung des Regierungsrates.
+Reglemente und Konzessionsverträge gemäss Abs. 1 Bst. b bedürfen zu ihrer
+Verbindlichkeit der Genehmigung des Regierungsrates.
 
+SRSZ 1.2.2009
+
+7
+
+400.111
 V. Kantonale Bauvorschriften
 
 A. Abstandsvorschriften
@@ -438,48 +442,42 @@ A. Abstandsvorschriften
 Gültigkeit der kantonalen Messweisen
 
 1
-
 Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvorschriften verbindlich
 2
 Sieht das Baureglement der Gemeinde weitere Nutzungsmasse wie Firsthöhen
-usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben
-(Messpunkte usw.) zu verwenden.
-§ 32
+usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben (Messpunkte usw.) zu verwenden.
+
+§ 32 22
 
 Abweichungen von kantonalen Mindestvorschriften
 
 1
-
-Begründete Fälle im Sinne von § 52 Abs. 3 Buchst. b PBG liegen namentlich
-vor, wenn
+Begründete Fälle im Sinne von § 52 Abs. 2 Bst. b PBG liegen namentlich vor,
+wenn
 a) bereits bestehende Bauten die kantonalen Mindestvorschriften unterschreiten;
 b) in Dorfkernen die Bildung geschlossener Strassenzüge ermöglicht werden
 soll.
-SRSZ 1.2.2005
-
-7
-
-400.111
 2
+Das Volkswirtschaftsdepartement prüft alle Abweichungen von kantonalen
+Mindestvorschriften im Rahmen der Vorprüfung und hört die zuständigen kantonalen Amtsstellen oder Bezirke an.
+3
+Der Regierungsrat genehmigt die Abweichungen zusammen mit dem Zonenplan und den zugehörigen Vorschriften (§§ 25 und 28 PBG).
 
-Das Justizdepartement prüft alle Abweichungen von kantonalen Mindestvorschriften im Rahmen der Vorprüfung und hört die zuständigen kantonalen Amtsstellen oder Bezirke an. Der Regierungsrat genehmigt die Abweichungen zusammen mit dem Zonenplan und den zugehörigen Vorschriften (§§ 25 und 28
-PBG).
 § 33
 
 Grenzabstand
-
-1
 
 Bei über die Fassade vorspringenden Gebäudeteilen wird die Ausladung, die
 mehr als 1.50 m beträgt, zum Grenzabstand hinzugerechnet.
 2
 Für Vordächer zu Hauseingängen und Balkone, die mit Stützen auf den gewachsenen oder gestalteten Boden abgestützt werden, gilt § 59 Abs. 2 PBG.
+1
+
 § 34
 
 Gewässerabstand
 
 1
-
 Für die Bemessung der Gewässerabstände gegenüber Seen und fliessenden
 Gewässern ist § 59 PBG sinngemäss anwendbar.
 2
@@ -490,53 +488,52 @@ Meer als Grenze der Wasserzone (§ 66 PBG).
 3
 Gegenüber eingedolten Gewässern ist der Gewässerabstand mittels Baulinien
 festzulegen. Fehlen Baulinien, so beträgt der Abstand 3 m gegenüber der Mittelachse der Eindolung.
-§ 35
-
-Waldabstand
-
-1
-
-Die Waldgrenzen werden gemäss den Bestimmungen der Waldgesetzgebung
-festgestellt. Das Verfahren erfolgt im Einzelfall auf Gesuch hin oder generell
-beim Erlass von Zonenplänen.
-2
-Die im Waldfeststellungsverfahren vermessene Stockgrenze wird im Grundbuchplan eingetragen. Die Waldgrenze verläuft 2 m ausserhalb der Stockgrenze
-und ist für die Bemessung des Waldabstandes verbindlich.
-3
-In den Zonenplänen werden in der Regel die Waldgrenzen eingetragen.
-
-B. Besondere Anforderungen an Bauten
-§ 36
-1
-
-Behindertengerechtes Bauen
-
-Beim behindertengerechten Bauen sind insbesondere die Bedürfnisse der
-Körper-, Hör- und Sehbehinderten zu berücksichtigen.
-2
-Für die baulichen Anforderungen gelten die Normen über behindertengerechtes Bauen als Richtlinien.
 
 8
 
 400.111
+§ 35 23
+
+Waldabstand
+
+1
+Die Waldgrenzen werden gemäss den Bestimmungen der Waldgesetzgebung
+festgestellt. Das Verfahren erfolgt im Einzelfall auf Gesuch hin oder generell
+beim Erlass von Zonenplänen.
+2
+Die Waldgrenze verläuft 2 m ausserhalb der im Waldfeststellungsverfahren
+vermessenen Stockgrenze.
+3
+In den Grundbuchplänen und in den Zonenplänen werden in der Regel die
+Stock- und Waldgrenze eingetragen. In den Zonenplänen kann zusätzlich eine
+Waldabstandslinie eingezeichnet werden.
+
+B. Besondere Anforderungen an Bauten
+§ 36 24
+
+Behindertengerechtes Bauen
+
+1
+Beim behindertengerechten Bauen sind insbesondere die Bedürfnisse der
+Körper-, Hör- und Sehbehinderten zu berücksichtigen.
+2
+Für die baulichen Anforderungen gelten die Normen über behindertengerechtes Bauen als Richtlinien.
+3
+Das Volkswirtschaftsdepartement bezeichnet die Normen.
+
 § 37
 
 Hochhäuser
 
 1
-
 Jedem Baugesuch für ein Hochhaus ist eine Darstellung des Schattenwurfes
 (Schattendiagramm) beizulegen.
 2
-Das Schattendiagramm hat den Schattenwurf auf die umliegenden Grundstükke und Bauten zwischen 9.00 und 16.00 Uhr zur Tag- und Nachtgleiche
+Das Schattendiagramm hat den Schattenwurf auf die umliegenden Grundstücke und Bauten zwischen 9.00 und 16.00 Uhr zur Tag- und Nachtgleiche
 (21. März und 23. September) darzustellen.
 
-C. Ausnahmen ausserhalb der Bauzonen
-§ 37a
-
-13
-
-12
+C. Ausnahmen ausserhalb der Bauzonen 25
+§ 37a 26
 
 Änderung landwirtschaftlicher Wohnbauten und geschützter
 Bauten
@@ -551,195 +548,225 @@ Inventar der geschützten Bauten und Objekte (KIGBO) aufgeführt sind
 (Art. 24d Abs. 2 RPG).
 2
 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraussetzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
-
-VI. Baubewilligungsverfahren
-
-A. Allgemeine Bestimmungen
-§ 38
-
-Ordentliches Verfahren
-
-1
-
-Innert zehn Tagen nach Abschluss der öffentlichen Auflage leitet die Gemeinde die vollständigen Gesuchsakten mit ihrem ersten Prüfbericht an die kantonale Baukontrolle weiter. Sind Einsprachen eingegangen, so erfolgt die Weiterleitung der Akten innert zehn Tagen nach Eingang der Stellungnahme der Bauherrschaft.
-2
-Während des kantonalen Koordinationsverfahrens prüft die Bewilligungsbehörde der Gemeinde das Baugesuch auf die Einhaltung der in ihren Zuständigkeitsbereich fallenden Planungs- und Bauvorschriften. Sie kann zusammen mit
-anderen zuständigen Stellen auch Einspracheverhandlungen durchführen.
-§ 39
-
-Meldeverfahren
-
-1
-
-Der Gemeinde gemeldete, geringfügige Bauvorhaben sind umgehend der kantonalen Baukontrolle weiterzuleiten.
-2
-Ein einer unzuständigen Bewilligungsbehörde gemeldetes, geringfügiges Bauvorhaben ist unverzüglich an die zuständige Stelle weiterzuleiten mit dem HinSRSZ 1.2.2005
+SRSZ 1.2.2009
 
 9
 
 400.111
-weis an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75
+VI. Baubewilligungsverfahren
+
+A. Ordentliches Verfahren 27
+§ 38 28
+
+Baueingabe und Vollständigkeitsprüfung
+
+Baugesuche für alle bewilligungspflichtigen Bauten und Anlagen sind auf dem
+offiziellen Gesuchsformular bei der Gemeinde einzureichen. Bei anderen Stellen
+eingereichte Gesuche sind unverzüglich an die zuständige Gemeinde weiterzuleiten.
+2
+Die Gemeinde prüft die Gesuchsunterlagen auf ihre formelle Vollständigkeit.
+3
+Sind die Unterlagen vollständig, publiziert die Gemeinde das Gesuch.
+1
+
+§ 39 29
+
+Koordinationssitzung
+
+Die Baugesuchszentrale beurteilt an wöchentlichen Koordinationssitzungen
+zusammen mit den kantonalen Fachstellen, ob ein Gesuch grundsätzlich weiter
+behandelt werden kann oder der Ergänzung bedarf.
+2
+Ergänzende Unterlagen sind der Gemeinde einzureichen, die diese an die
+Baugesuchszentrale weiterleitet.
+1
+
+§ 40 30
+
+Stellungnahmen der Fachstellen
+
+1
+Die kantonalen Fachstellen beurteilen ein Bauvorhaben auf die Vereinbarkeit
+mit jenen öffentlich-rechtlichen Vorschriften, für die sie zuständig sind.
+2
+In der Stellungnahme an die Baugesuchszentrale ist festzuhalten, ob:
+a) das Bauvorhaben zu bewilligen oder zu verweigern ist;
+b) Nebenbestimmungen in die kantonale Baubewilligung aufzunehmen sind;
+c) eine Ausnahmebewilligung erteilt werden kann.
+3
+Für Bereiche, die in die Zuständigkeit der Gemeinde fallen, kann eine kantonale Fachstelle die Aufnahme einer Bestimmung in die kommunale Baubewilligung
+beantragen.
+
+§ 41 31
+
+Einsprache- und Beschwerdeverfahren
+
+Die Gemeinde hat Einsprachen gegen ein Bauvorhaben umgehend der Baugesuchszentrale zuzustellen und beim Gesuchsteller eine Vernehmlassung einzuholen. Die Vernehmlassung ist ebenfalls der Baugesuchszentrale zuzustellen.
+2
+Bei Bauvorhaben ausserhalb der Bauzonen leitet die Baugesuchszentrale die
+Behandlung von Einsprachen, bei Bauvorhaben innerhalb der Bauzonen die
+Gemeinde.
+3
+Das Amt für Raumentwicklung vertritt den Kanton in Beschwerdeverfahren. Es
+zieht nach Bedarf die kantonalen Fachinstanzen bei.
+1
+
+10
+
+400.111
+§ 42 32
+
+Fristunterbruch
+
+Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckungen
+wird nicht an die Verfahrensdauer angerechnet.
+§ 43 33
+
+Kantonale Baubewilligung
+
+Das Amt für Raumentwicklung verfasst gestützt auf die Stellungnahmen der
+kantonalen Fachinstanzen die kantonale Baubewilligung.
+2
+Ergibt sich bei einem Bauvorhaben ein Widerspruch zwischen einzelnen Stellungnahmen, so entscheidet das Volkswirtschaftsdepartement.
+3
+In der kantonalen Baubewilligung werden die Gebühren und Auslagen der
+kantonalen Stellen gesamthaft festgelegt.
+4
+Die Vorteilsabgaben nach der Strassengesetzgebung und der Ausgleich nach
+der Waldgesetzgebung können separat festgelegt werden.
+1
+
+§ 44 34
+
+Technische Bewilligungen und Baufreigabe
+
+Technische Bewilligungen (§ 81 Abs. 3 PBG) sind ergänzende Konkretisierungen der Baubewilligung, welche Erschliessung, Lage, Dimension und Erscheinungsbild eines Bauvorhabens nicht verändern.
+2
+In der Baubewilligung ist festzustellen, welche technischen Bewilligungen für
+die Baufreigabe vorbehalten bleiben.
+3
+Die technischen Bewilligungen werden der Gemeinde durch die Baugesuchszentrale zur Eröffnung an die Gesuchsteller und zur Baufreigabe zugestellt.
+1
+
+B. Meldeverfahren 35
+§ 45 36
+
+Meldeverfahren
+
+1
+Der Gemeinde gemeldete, geringfügige Bauvorhaben sind umgehend der Baugesuchszentrale weiterzuleiten.
+2
+Ein einer unzuständigen Bewilligungsbehörde gemeldetes, geringfügiges Bauvorhaben ist unverzüglich an die zuständige Stelle weiterzuleiten mit dem Hinweis an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75
 Abs. 6 PBG verlängert wird.
 3
 Im Widerspruch ist dem Gesuchsteller mitzuteilen, ob das Bauvorhaben materielle Bauvorschriften verletzt oder in welches andere Verfahren das Bauvorhaben verwiesen wird.
 
-B. Verfahrenskoordination
-§ 40
+C. Kantonale Zuständigkeiten 37
+§ 46 38
 
-Kantonale Baukontrolle
+Baugesuche ausserhalb der Bauzonen
 
-1
-
-Für die Koordination des Baubewilligungsverfahrens auf kantonaler Stufe
-besteht im Amt für Raumplanung die kantonale Baukontrolle.
+Die Baugesuchszentrale weist Baugesuche ausserhalb der Bauzonen zur raumplanerischen Beurteilung den zuständigen Ämtern gemäss Anhang dieser Verordnung zu.
 2
-Der gesamte Verkehr zwischen den Gemeinden und Bundesstellen sowie dem
-Kanton erfolgt über die kantonale Baukontrolle.
-§ 41
-
-Kantonales Koordinationsverfahren; Gesamtentscheid
-
-1
-
-Die kantonale Baukontrolle registriert die eingereichten Gesuche und leitet sie
-umgehend an die zuständigen Instanzen weiter. Diese prüfen die formelle und
-materielle Vollständigkeit der Gesuche
-2
-An wöchentlichen Koordinationssitzungen wird durch die zuständigen Instanzen beurteilt, ob ein Gesuch grundsätzlich weiter behandelt werden kann oder
-der Ergänzung bedarf. Gleichzeitig wird das weitere Verfahren festgelegt. Alle
-zuständigen Instanzen sind verpflichtet, an den Koordinationssitzungen teilzunehmen.
+Das Amt für Landwirtschaft ist zuständig für landwirtschaftliche Bauvorhaben
+und das Amt für Wasserbau für Bauvorhaben in und an fliessenden Gewässern.
 3
-Die erforderlichen Verfügungen und Stellungnahmen sind innert 14 Tagen
-nach der Koordinationssitzung der kantonalen Baukontrolle unter Angabe der
-Gebühren und Kosten zuzustellen. Im Säumnisfalle erfolgt eine Mahnung durch
-die kantonale Baukontrolle unter Ansetzung einer Nachfrist.
-4
-Die kantonale Baukontrolle überprüft die inhaltliche Abstimmung der kantonalen Bewilligungen. Ergibt sich bei einem Bauvorhaben ein Widerspruch zwischen einzelnen Verfügungen oder Stellungnahmen, so erlässt das Justizdepartement einen Gesamtentscheid.
-§ 42
+Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
+1
 
-Zustellung an Gemeinde
+SRSZ 1.2.2009
 
-Liegen alle erforderlichen Verfügungen und Stellungnahmen vor, so werden sie
-durch die kantonale Baukontrolle der Gemeinde zuhanden der Bauherrschaft
-gegen Rechnungsstellung für die entstandenen Gebühren und Kosten unverzüglich zugestellt.
-§ 43
-
-Koordination mit Verfahren auf Bundesstufe
-
-Die Bewilligungsverfahren eidgenössischer Instanzen sind mit dem kantonalen
-Verfahren so abzustimmen, dass ein einheitliches Rechtsmittelverfahren gewährleistet ist.
-10
+11
 
 400.111
-
-C. Kantonale Zuständigkeiten
-§ 44
-
-14
-
-Raumplanungsbewilligung
-
-1
-
-Die kantonale Baukontrolle weist die Baugesuche ausserhalb der Bauzonen
-gemäss Anhang dieser Verordnung den zuständigen Stellen zu.
-2
-Das Meliorationsamt beurteilt die landwirtschaftlichen Bauvorhaben und die
-Dienststelle Wasserbau Bauvorhaben in und an fliessenden Gewässern.
-3
-Das Amt für Raumplanung ist zuständig für alle übrigen Bauvorhaben.
-§ 45
+§ 47 39
 
 Zustimmung zu Ausnahmen
 
-1
-
 Für die vorgängige Zustimmung zu Ausnahmen im Sinne von § 76 Abs. 3 PBG
-sind der kantonalen Baukontrolle zusammen mit dem Baugesuch einzureichen:
+hat die Gemeinde der Baugesuchszentrale spätestens für die Koordinationssitzung einzureichen:
 a) Begründung der Bauherrschaft für die beanspruchte Ausnahme;
 b) Stellungnahme der Gemeinde;
 c) alle für die Beurteilung erforderlichen Planunterlagen.
 2
-Über die Zustimmung wird im Koordinationsverfahren entschieden.
+Über die Zustimmung wird mit der kantonalen Baubewilligung entschieden.
 3
-Die Zustimmung zu Ausnahmen vom Waldabstand erteilt das Oberforstamt, die
-übrigen Zustimmungen das Amt für Raumplanung. Die Verweigerung einer
-Zustimmung kann nur zusammen mit der ablehnenden Baubewilligungsverfügung angefochten werden.
-§ 46
+Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Naturgefahren,
+zu den übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
+1
+
+§ 48 40
 
 Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
 1
-
 Der Bezirksrat ist zuständige Bewilligungsbehörde für die Beseitigung von
 Ufervegetation an fliessenden Gewässern.
 2
-Das Amt für Raumplanung ist zuständig für die übrigen Ausnahmebewilligungen nach Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz vom
-15
-1. Juli 1966.
+Die Baugesuchszentrale stellt das Gesuch dem Bezirksrat zu, der seinen Entscheid der Baugesuchszentrale zur Eröffnung an die Parteien zustellt.
+3
+Im Übrigen beurteilt das Amt für Natur, Jagd und Fischerei Gesuche nach
+Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli
+1966.41
+
 VII. Schlussbestimmungen
-§ 47
+§ 49 42
 
 Übergangsbestimmungen
 
 1
-
 Bestehende Reglemente zur Erteilung von Konzessionsverträgen und Konzessionsverträge, die vor dem 26. April 1994 erlassen und vom Regierungsrat noch
 nicht genehmigt wurden, bleiben bis zu ihrer nachträglichen Genehmigung in
 Rechtskraft.
 2
 Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung
 dem Regierungsrat zur Genehmigung einzureichen.
-§ 48
+
+§ 50 43
 
 Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle
-16
-vom 18. September 1972;
-SRSZ 1.2.2005
-
-11
-
-400.111
+vom 18. September 1972;44
 b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August
-17
-1978.
-§ 49
-1
+1978.45
+§ 51 46
 
 Inkrafttreten
-18
 
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.47
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1
 2
 
 12
 
 400.111
-Anhang: Aufteilung der Zuständigkeiten für die Beurteilung von Baugesuchen
-ausserhalb der Bauzonen gemäss § 44, insbesondere zwischen Meliorationsamt
-(Melamt) und Amt für Raumplanung (ARP)
-Melamt
 
-ARP
+Übergangsbestimmung zur Änderung vom 18. Juni 2008
+Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
+
+Anhang 48
+
+Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft
+(AFL), Amt für Raumentwicklung (ARE) und Amt für Wasserbau
+AFL
+
+ARE
 
 Wohnhaus
-- Landwirtschaftsbetrieb mit Tierhaltung (über 4 ha)
-- Landwirtschaftsbetrieb mit Tierhaltung (unter 4 ha)
-- Gemüsebau, Gartenbau, Obstbau und Rebbau
+- Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB49
+- Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obstoder Rebbau) mit tieferem Arbeitsaufkommen
 - Land verpachtet
 
-x
 x
 x
 x
 
 Stall
 - Neubau, Anbau oder Umbau von Stallgebäuden
-(inkl. Kleintierställe)
+(inklusive Kleintierställe)
 
 x
 
@@ -755,35 +782,18 @@ x
 x
 
 Weitere Bauten
-- Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung) x
+- Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung)
 - Alpgebäude (nichtlandwirtschaftliche Nutzung)
 - Remise/Garage (zu Landwirtschaftsbetrieb)
-x
 - Futtersilo
-x
 - Jauchegrube
-x
-- Neue Bauten für innere Aufstockungen (Maststall, Fischzucht) x
+- Neue Bauten für innere Aufstockungen (Maststall, Fischzucht)
 - Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser,
 Gewerbebauten usw.)
+- Bauten und Anlagen im Waldareal
+SRSZ 1.2.2009
 
 x
-
-x
-
-Anlagen
-- Forstwege ausserhalb des Waldes
-- Güterwege, Alpwege, Bewirtschaftungswege
-(landwirtschaftlich bedingt)
-- Erschliessungsstrassen für Bauzonen, Militär,
-Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten
-- Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
-- Bodenveränderungen (übrige)
-- Panzersperren beseitigen:
-• landwirtschaftliche Nutzung
-• nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
-SRSZ 1.2.2005
-
 x
 x
 x
@@ -794,6 +804,27 @@ x
 13
 
 400.111
+AFL
+
+ARE
+
+Anlagen
+- Güterwege, Alpwege, Bewirtschaftungswege
+(landwirtschaftlich bedingt)
+- Erschliessungsstrassen für Bauzonen, Militär,
+Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten
+- Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
+- Bodenveränderungen (übrige)
+- Panzersperren beseitigen:
+• landwirtschaftliche Nutzung
+• nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
+
+x
+x
+x
+x
+x
+x
 
 Vorabklärungen
 - Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen
@@ -801,67 +832,126 @@ Vorabklärungen
 um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der
 zuständigen Amtsstelle zugewiesen werden, damit eine effiziente
 Beratung erfolgen kann.
-
 Eingriffe in Gewässer
-
-19
+Amt für
+Wasserbau
 
 - Alle technischen Eingriffe in fliessende Gewässer
-(Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen
-für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
-
-Dienststelle
-Wasserbau
+(Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in
+Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur
+Grundwasserentnahme.
 
 x
 
 1
-
-GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; Abl 2001 1175), vom 7. Januar
-2002 (mit VV Aufgaben und Gliederung der Departemente, Abl 2002 53), vom 23. September
-2003 (Abl 2003 1538) und vom 21. Dezember 2004 (Abl 2004 2194).
+GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
+(mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS
+20-424, vom 21. Dezember 2004 (GS 20-625) und vom 18. Juni 2008 (GS 22-19).
 2
-Ingress in der Fassung vom 23. September 2003.
+Ingress in der Fassung vom 18. Juni 2008.
 3
-4
-5
-6
-7
-8
-9
-
 SRSZ 400.100.
+4
 SR 700.
-SR 700.
-Fassung vom 21. Dezember 2004.
-Fassung vom 21. Dezember 2004.
-Verordnung über die Raumplanung vom 2. Oktober 1989, SR 700.1.
-Verordnung über die Raumplanung vom 2. Oktober 1989, SR 700.1.
-
+5
+Abs. 3 in der Fassung vom 18. Juni 2008.
+6
+Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
+7
+Abs. 1 bis 3 in der Fassung vom 18. Juni 2008.
+8
+Abs. 1 in der Fassung vom 18. Juni 2008.
+9
+Fassung vom 18. Juni 2008 (Überschrift sowie Abs. 2 und 3 neu).
 10
+Fassung vom 18. Juni 2008.
 11
+Abs. 3 in der Fassung vom 18. Juni 2008.
 12
+Abs. 2 in der Fassung vom 18. Juni 2008.
 13
+Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
+
 14
-15
+
+400.111
+14
+
+SR 700.1.
+Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
 16
+Abs. 1 in der Fassung vom 18. Juni 2008.
 17
-
-SRSZ 153.100.
-Fassung vom 3. Juli 2001.
-Neu eingefügt am 23. September 2003.
-Neu eingefügt am 23. September 2003.
-Abs. 2 in der Fassung vom 7. Januar 2002.
-Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
-GS 16-161.
-GS 17-72, 788, 18-124, 256.
-
+Abs. 3 in der Fassung vom 18. Juni 2008.
 18
-
-Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am
-1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538)
-und vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194) in Kraft getreten.
+Abs. 1 in der Fassung vom 18. Juni 2008.
 19
-Zuständigkeit neu definiert in der Fassung vom 7. Januar 2002.
+SRSZ 153.100.
+20
+Fassung vom 18. Juni 2008.
+21
+Fassung vom 18. Juni 2008.
+22
+Abs. 1, 2 und 3 (neu) in der Fassung vom 18. Juni 2008.
+23
+Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
+24
+Abs. 3 neu eingefügt am 18. Juni 2008.
+25
+Neu eingefügt am 23. September 2003.
+26
+Neu eingefügt am 23. September 2003.
+27
+Fassung vom 18. Juni 2008.
+28
+Fassung vom 18. Juni 2008 (Abs. 3 neu).
+29
+Fassung vom 18. Juni 2008.
+30
+Fassung vom 18. Juni 2008.
+31
+Fassung vom 18. Juni 2008.
+32
+Fassung vom 18. Juni 2008.
+33
+Fassung vom 18. Juni 2008.
+34
+Fassung vom 18. Juni 2008.
+35
+Neu eingefügt am 18. Juni 2008.
+36
+Fassung vom 18. Juni 2008.
+37
+Neu eingefügt am 18. Juni 2008.
+38
+Fassung vom 18. Juni 2008.
+39
+Fassung vom 18. Juni 2008.
+40
+Fassung vom 18. Juni 2008.
+41
+Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+42
+Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
+43
+Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
+44
+GS 16-161.
+45
+GS 17-72, 788, 18-124, 256.
+46
+Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
+47
+Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002
+am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003
+1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194) und vom 18. Juni 2008
+am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
+48
+Fassung vom 18. Juni 2008.
+49
+Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+15
 
-14
+SRSZ 1.2.2009
+
+15
