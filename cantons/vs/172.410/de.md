@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/182000/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/182001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -445,23 +445,23 @@ Ruheort aufzuhalten.
 5
 Pikettdienst ist nur in den in Artikel 29 erwähnten oder in anderen vom
 Staatsrat bezeichneten Organisationseinheiten erlaubt.
-Art. 29ter3 Pikettdienst – Entschädigung und Zeitausgleich
+Art. 29ter3,14 Pikettdienst – Entschädigung und Zeitausgleich
 1
-Die Vergütung für Bereitschaftsdienst beträgt 1,25 Franken pro Stunde, jedoch höchstens 15 Franken pro ordentlichen Arbeitstag (während der Woche)
-und 30 Franken für einen ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die Vergütung für Präsenzdienst beträgt 4
-Franken pro Stunde.
+Die pauschale Vergütung für Bereitschaftsdienst beträgt 30 Franken pro ordentlichen Arbeitstag (während der Woche) und 48 Franken für einen ganzen
+Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen.
+Die Vergütung für einzelne Stunden beträgt zwei Franken pro Stunde. Die
+Vergütung für Präsenzdienst beträgt sechs Franken pro Stunde.
 2
 Die Einsatzzeit, einschliesslich der Reisezeit, wird zu 125 Prozent durch
 Freizeit ausgeglichen, soweit die Bedürfnisse der Dienststelle es erlauben.
 Andernfalls wird diese Zeit zu 125 Prozent der Besoldung vergütet.
 3
-Die verschiedenen Entschädigungen und Zeitausgleiche für Pikettdienst dür-
+Die verschiedenen Entschädigungen für den Pikettdienst werden im Falle
 
 172.410
-- 10 fen weder unter sich noch mit den in Artikel 29 der vorliegenden Verordnung
-vorgesehenen Vergütungen kumuliert werden.
+- 10 eines Einsatzes während des Pikettdienstes ebenfalls ausgerichtet.
 4
-Die Zahlungsmodalitäten werden durch das Finanz- und Volkswirtschaftsdepartement festgelegt.
+Die Zahlungsmodalitäten werden durch das für die Kantonsfinanzen zuständige Departement festgelegt.
 5
 Die Vergütungen für das Unterhaltspersonal der Dienststelle für Strassen und
 Flussbau werden in einem speziellen Reglement des Staatsrates festgelegt.
@@ -509,11 +509,11 @@ Der Beamte, der beauftragt ist, Lehrkurse zu geben, darf während der Arbeitszei
 Vorbereitung und Korrekturen mit dem guten Lauf der Dienststelle nicht vereinbar, so wird der Lehrbeauftragte auf der Grundlage der im Absatz 2 vorgesehenen Tarife entschädigt. Die betroffenen Dienststellen setzen von Fall zu
 Fall nach Einholung der Vormeinung der Schulleitung, die entsprechende
 Stundenzahl für die Vorbereitung und Korrekturen fest.
+4
+Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusam-
 
 172.410
-- 11 4
-
-Der Beamte, der ausserhalb der üblichen Arbeitszeit Vorträge im Zusammenhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
+- 11 menhang mit seiner Funktion gibt, erhält hierfür keine Entschädigung. Hingegen kann er die dem Vortrag gewidmete Zeit, soweit dies mit dem guten Lauf
 der Dienststelle vereinbar ist, durch Freizeit kompensieren.
 5
 Der Betroffene gelangt in den Genuss der Bestimmungen über die üblichen
@@ -558,10 +558,10 @@ Die Bewilligung ist an folgenden Bedingungen angeknüpft:
 a) der Kurs- oder Seminarstoff muss der Funktion des Inhabers vorteilhaft
 sein oder gegebenenfalls einem Interesse des Staates dienen;
 b) die Zeit der Abwesenheit des Stelleninhabers darf den guten Lauf der Arbeit nicht stören; sie ist durch Ferien oder gegebenenfalls durch Überzeit
+zu kompensieren;
 
 172.410
-- 12 zu kompensieren;
-c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
+- 12 c) wenn die bezogene Entschädigung Fr. 3000.-- pro Jahr nicht übersteigt,
 verbleibt diese dem Stelleninhaber;
 d) jede Bewilligung ist für eine Verwaltungsperiode gültig und von Jahr zu
 Jahr zu erneuern.
@@ -607,11 +607,11 @@ Vater oder Mutter
 3 Arbeitstage
 Bruder oder Schwester
 2 Arbeitstage
+Schwiegervater oder -mutter
+2 Arbeitstage
 
 172.410
-- 13 Schwiegervater oder -mutter
-2 Arbeitstage
-b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
+- 13 b) Im Todesfall, sofern die Beerdigung auf einen Arbeitstag fällt:
 Grosskinder
 1 Tag
 Grossvater oder Grossmutter
@@ -640,7 +640,7 @@ Neffe oder Nichte
 (aufgehoben)
 d) Vaterschaftsurlaub
 5 Arbeitstage
-gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung, wobei der Sonderurlaub im Folgemonat der Niederkunft zu
+gegen Vorweisung der Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung, wobei der Sonderurlaub im Folge monat der Niederkunft zu
 beziehen ist
 e) Umzug der Hauptwohnung
 1 Arbeitstag
@@ -845,4 +845,8 @@ Abl. Nr. 6/2007
 Änderung vom 29. Januar 2008: n.W.: Art. 25
 Abl. Nr. 17/2008
 1.5.2008
+14
+Änderung vom 23. April 2008: n.W.: Art. 29ter
+Abl. Nr. 26/2008
+1.7.2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
