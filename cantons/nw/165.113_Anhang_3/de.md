@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113_Anhang_3"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 3: Leistungslohnbänder)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67747/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/67758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13203"
 format: "pdf"
 ---
@@ -14,4 +14,4 @@ format: "pdf"
 Endnoten
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1881; in Kraft seit 1. Januar 2008
+Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1557; in Kraft seit 1. Juli 2008
