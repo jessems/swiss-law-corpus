@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Technische Verordnung vom 10. Dezember 1990 über Abfälle (TVA)"
 short: "TVA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technische Verordnung
 814.600
 
 (TVA)
-vom 10. Dezember 1990 (Stand am 1. Januar 2008)
+vom 10. Dezember 1990 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 30b, 30c, 30d, 30h Absatz 1, 39 Absatz 1, 45 und 46
@@ -829,9 +829,18 @@ Art. 3024
 Für Standort, Errichtung und Abschluss von Deponien gelten die Anforderungen
 nach Anhang 2. Vorbehalten bleiben die Vorschriften über das Vergraben nach der
 Verordnung vom 23. Juni 200425 über die Entsorgung von tierischen Nebenprodukten.
+Art. 31
+
+Mindestgrösse
+
+1 Neue Deponien müssen mindestens die folgenden nutzbaren Volumen aufweisen:
+
+a.
 
 24
 25
+
+Inertstoffdeponien und Reststoffdeponien: 100 000 m3;
 
 Fassung gemäss Art. 43 Abs. 2 Ziff. 2 der V vom 23. Juni 2004 über die Entsorgung von
 tierischen Nebenprodukten (SR 916.441.22).
@@ -840,19 +849,9 @@ SR 916.441.22
 11
 
 814.600
-Art. 31
+b.
 
 Schutz des ökologischen Gleichgewichts
-
-Mindestgrösse
-
-1 Neue Deponien müssen mindestens die folgenden nutzbaren Volumen aufweisen:
-
-a.
-
-Inertstoffdeponien und Reststoffdeponien: 100 000 m3;
-
-b.
 
 Reaktordeponien: 500 000 m3.
 
@@ -886,20 +885,14 @@ c.
 
 infektiöse Abfälle;
 
-d.26
-
-Tierische Nebenprodukte, die nach der Verordnung vom 23. Juni 200427
+d.26 Tierische Nebenprodukte, die nach der Verordnung vom 23. Juni 200427
 über die Entsorgung von tierischen Nebenprodukten entsorgt werden müssen;
-
 e.
 
 Abfälle, die nach der Strahlenschutzgesetzgebung behandelt werden müssen.
 
-f.28
-
-Siedlungsabfälle, Klärschlamm, brennbare Bauabfälle und andere brennbare
+f.28 Siedlungsabfälle, Klärschlamm, brennbare Bauabfälle und andere brennbare
 Abfälle.
-
 Art. 33
 
 Nachweis der Zulassung
@@ -913,6 +906,10 @@ Anhang 1 abzustützen.
 
 dabei den Nachweis nach Absatz 1 erbringen und Abfallproben zur Verfügung
 stellen.
+3 Ein Inhaber, der regelmässig gleiche Abfälle abgibt, kann mit dem Inhaber der
+
+Deponie vereinbaren, wie häufig er den Nachweis, die Untersuchungen, die Voranmeldung und die Abfallproben nach den Absätzen 1 und 2 vorlegt. Vorbehalten
+bleiben die besonderen Anforderungen in der Betriebsbewilligung.
 
 26
 27
@@ -928,13 +925,9 @@ Eingefügt durch Ziff. I der V vom 14. Febr. 1996, in Kraft seit 1. April 1996
 
 Technische Verordnung über Abfälle
 
-814.600
-
-3 Ein Inhaber, der regelmässig gleiche Abfälle abgibt, kann mit dem Inhaber der
-
-Deponie vereinbaren, wie häufig er den Nachweis, die Untersuchungen, die Voranmeldung und die Abfallproben nach den Absätzen 1 und 2 vorlegt. Vorbehalten
-bleiben die besonderen Anforderungen in der Betriebsbewilligung.
 Art. 34
+
+814.600
 
 Betrieb
 
@@ -1003,13 +996,7 @@ genügen regelmässige Stichproben.
 3 Er muss die Abfälle sachgemäss einbauen und die Einbauzone der einzelnen Liefe-
 
 rungen dokumentierten.
-
-13
-
-814.600
 Art. 36
-
-Schutz des ökologischen Gleichgewichts
 
 Zusätzliche Anforderungen an den Betrieb von Reaktordeponien
 
@@ -1021,8 +1008,13 @@ einem Sachverständigen kontrollieren und schriftlich bestätigen lassen.
 4 Er muss Schlacke nach Anhang 1 Ziffer 3 Absatz 1 Buchstabe b so ablagern, dass
 
 ein Stoffaustausch mit anderen Abfällen ausgeschlossen ist.
-5 Wenn er Reststoffe oder Sonderabfälle ablagert (Anhang 1 Ziff. 3 Abs. 2 und 3), so
+13
 
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
+5 Wenn er Reststoffe oder Sonderabfälle ablagert (Anhang 1 Ziff. 3 Abs. 2 und 3), so
 gelten zusätzlich die Anforderungen nach Artikel 35.
 
 4. Kapitel: Zwischenlager
@@ -1064,9 +1056,6 @@ für Siedlungsabfälle
 1 Der Inhaber einer Verbrennungsanlage für Siedlungsabfälle muss die Anlage so
 
 errichten und betreiben, dass:
-
-14
-
 a.
 
 die bei der Verbrennung anfallende Wärme genutzt wird;
@@ -1076,16 +1065,14 @@ b.
 die Schlacke höchstens drei Gewichtsprozent unverbrannte Anteile, gemessen als Glühverlust bei 550 °C oder als totaler organischer Kohlenstoff
 (TOC), enthält;
 
-Technische Verordnung über Abfälle
-
 c.
-
-814.600
 
 die Schlacke nicht mit Kesselstaub, Filterstaub und Rauchgasreinigungsrückständen vermischt wird; die Behörde kann Ausnahmen gestatten, wenn
 der Inhaber nachweist, dass die in Kesselstaub, Filterstaub und Rauchgasreinigungsrückständen enthaltenen Schadstoffe weitgehend entfernt werden.
 
 2 Er muss überdies:
+
+14
 
 a.
 
@@ -1094,6 +1081,10 @@ a.
 b.
 
 bei der Annahme von Abfällen kontrollieren, ob diese zugelassen sind;
+
+Technische Verordnung über Abfälle
+
+814.600
 
 c.
 
@@ -1138,11 +1129,6 @@ für Siedlungsabfälle
 werden, wenn sie:
 a.29 weniger als 50 ppm der in Anhang 1.1 der Chemikalien-RisikoreduktionsVerordnung vom 18. Mai 200530 (ChemRRV) genannten halogenierten
 organischen Verbindungen enthalten;
-
-29
-
-30
-
 b.
 
 weniger als 1 Gewichtsprozent an organisch gebundenen Halogenen enthalten, wobei halogenierte organische Polymere nicht berücksichtigt werden;
@@ -1151,16 +1137,6 @@ c.
 
 die Rauchgasreinigung sowie die Aufbereitung von Kesselstaub, Filterstaub
 und Rauchgasreinigungsrückständen nicht wesentlich erschweren.
-Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-SR 814.81
-
-15
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
 
 2 Flüssige Sonderabfälle, die nicht mittels spezieller technischer Einrichtungen (z. B.
 
@@ -1175,6 +1151,20 @@ b.
 ihr Gewichtsanteil höchstens 5 Gewichtsprozent der gesamthaft pro Tag verbrannten Abfälle ausmacht.
 
 3 Für die Annahme von Sonderabfällen gilt Artikel 41 Absatz 3.
+29
+
+30
+
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+SR 814.81
+
+15
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
 
 Art. 41
 
@@ -1240,13 +1230,7 @@ dafür sorgen, dass die bei der Verbrennung und Rauchgasreinigung entstehen, den
 
 a.
 
-16
-
 der Abgeber sie vorgängig angemeldet hat und dabei aufgrund von Untersuchungen und Abfallproben nachgewiesen hat, dass sie zugelassen sind;
-
-Technische Verordnung über Abfälle
-
-814.600
 
 b.
 
@@ -1264,6 +1248,12 @@ Art. 42
 1 Die Behörde kontrolliert mindestens zweimal jährlich die Abfallverbrennungsanla-
 
 gen und deren Betrieb.
+16
+
+Technische Verordnung über Abfälle
+
+814.600
+
 2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
 
 zu beheben.
@@ -1313,12 +1303,6 @@ c.
 mindestens einmal jährlich den Gehalt des Kompostes an Schwermetallen
 und an Nährstoffen feststellen lassen.
 
-17
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 2 Darf der Kompost nach Anhang 2.6 der ChemRRV31 nicht abgegeben werden, so
 muss der Inhaber die Behörde informieren.32
 3 Bei Vorliegen besonderer Umstände verlangt die Behörde häufigere Untersuchun-
@@ -1333,6 +1317,20 @@ Art. 45
 Behörde kontrolliert regelmässig die Kompostierungsanlagen und deren
 Betrieb.
 
+31
+32
+
+SR 814.81
+Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
+in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+
+17
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
 2 Stellt sie Mängel fest, fordert sie den Inhaber auf, diese innert angemessener Frist
 
 zu beheben.
@@ -1344,6 +1342,9 @@ Schliessung sofort.
 7. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 4633
+
+Zuständigkeiten von Bund und Kantonen34
+
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
@@ -1351,32 +1352,43 @@ Bund überträgt.
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
+Art. 46a35
 
-31
-32
+Geoinformation
+
+Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200836 als Fachstelle des Bundes bezeichnet ist.
+
+2. Abschnitt: Änderung bisherigen Rechts
+Art. 47
+1. Die Verordnung vom 12. November 198637 über den Verkehr mit Sonderabfällen
+(VVS) wird wie folgt geändert:
+Ersatz eines Ausdrucks
+In den Artikeln 1 Absätze 1 und 3 sowie 30 Absatz 1 wird «Anhang 3» durch ...2)
+ersetzt.
 
 33
+34
+35
+36
+37
 
 18
 
-SR 814.81
-Fassung gemäss Ziff. II 11 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 Fassung gemäss Ziff. II 15 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Anhang 2 Ziff. 10 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
+Eingefügt durch Anhang 2 Ziff. 10 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (SR 510.620).
+SR 510.620
+[AS 1987 55, 1991 169 Art. 47 Ziff. 1 1981 Ziff. II 1, 1992 1749 Ziff. II 5,
+1995 5505 Ziff. II 1, 1996 903, 2005 2695 Ziff. II 12. AS 2005 4199 Anhang 3 Ziff. I]
 
 Technische Verordnung über Abfälle
 
 814.600
 
-2. Abschnitt: Änderung bisherigen Rechts
-Art. 47
-1. Die Verordnung vom 12. November 198634 über den Verkehr mit Sonderabfällen
-(VVS) wird wie folgt geändert:
-Ersatz eines Ausdrucks
-In den Artikeln 1 Absätze 1 und 3 sowie 30 Absatz 1 wird «Anhang 3» durch ...2)
-ersetzt.
 Art. 1 Abs. 4
 ...
 Art. 2 Abs. 1 Bst. a und g
@@ -1399,18 +1411,6 @@ Anhang 3 Ziff. 21 Kategorie 8, Code 2240
 ...
 Anhang 3 Ziff. 21 Kategorie 11, Code 2850
 ...
-
-34
-
-[AS 1987 55, 1991 169 Art. 47 Ziff. 1 1981 Ziff. II 1, 1992 1749 Ziff. II 5,
-1995 5505 Ziff. II 1, 1996 903, 2005 2695 Ziff. II 12. AS 2005 4199 Anhang 3 Ziff. I]
-
-19
-
-814.600
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 3 Ziff. 21 Kategorie 12, Code 3020 und 3043
 ...
 3043
@@ -1420,18 +1420,25 @@ Aufgehoben
 Anhang 3 Ziff. 21 Kategorie 13, Code 3210, 3212 und 3250
 ...
 Anhang 3 wird zu Anhang 2
-2. Die Stoffverordnung vom 9. Juni 198635 wird wie folgt geändert:
+
+19
+
+814.600
+
+Schutz des ökologischen Gleichgewichts
+
+2. Die Stoffverordnung vom 9. Juni 198638 wird wie folgt geändert:
 Anhang 4.3 Ziff. 3 Abs. 2 Bst. c
 Betrifft nur den französischen Text.
 Anhang 4.10 Ziff. 32 Abs. 2 und 3
 ...
-3. Die Verordnung vom 19. Oktober 198836 über die Umweltverträglichkeitsprüfung
+3. Die Verordnung vom 19. Oktober 198839 über die Umweltverträglichkeitsprüfung
 (UVPV) wird wie folgt geändert:
 Anhang Nr. 40.4, 40.5 und 40.6
 ...
 
 3. Abschnitt: Übergangsbestimmungen
-Art. 48–5037
+Art. 48–5040
 Art. 51
 
 Neue Deponien
@@ -1439,33 +1446,20 @@ Neue Deponien
 Sobald eine Abfallplanung besteht, spätestens aber ab 1. Februar 1996, dürfen die
 Kantone die Errichtung neuer Deponien nur noch bewilligen, wenn diese in der
 Abfallplanung ausgewiesen sind.
-
-35
-
-36
-37
-
-20
-
-[AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678,
-1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863
-Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22
-Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2,
-2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
-SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-Technische Verordnung über Abfälle
-
-814.600
-
-Art. 5238
+Art. 5241
 Art. 53
 
 Betriebsbewilligung für bestehende Deponien
 
 1 Die Behörde erteilt eine Betriebsbewilligung nach Artikel 27, wenn:
+
+38
+
+39
+40
+41
+
+20
 
 a.
 
@@ -1485,6 +1479,21 @@ d.
 allfällige spätere Sanierungsmassnahmen am bestehenden Deponieteil nicht
 wesentlich erschwert werden;
 
+[AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678,
+1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863
+Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22
+Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2,
+2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
+SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+Technische Verordnung über Abfälle
+
+814.600
+
 e.
 
 für neue Etappen die Anforderungen nach Anhang 2 Ziffern 2 und 3 erfüllt
@@ -1498,20 +1507,17 @@ für den bestehenden Deponieteil die Anforderungen nach Anhang 2 Ziffer
 2 Sind lediglich die Anforderungen nach Absatz 1 Buchstaben a–e erfüllt, kann sie
 
 die Betriebsbewilligung erteilen und setzt dem Inhaber für die Erfüllung der Anforderungen nach Absatz 1 Buchstabe f eine Frist von längstens drei Jahren.
-Art. 53a39
-Art. 54–5740
+Art. 53a42
+Art. 54–5743
 
 4. Abschnitt: Inkrafttreten
 Art. 58
 Diese Verordnung tritt am 1. Februar 1991 in Kraft.
 
-38
-39
+42
 
-40
+43
 
-Aufgehoben durch Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 14. Febr. 1996 (AS 1996 905). Aufgehoben durch
 Ziff. IV 32 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit
 Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -1524,7 +1530,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 141
+Anhang 144
 (Art. 32)
 
 Auf Deponien zugelassene Abfälle
@@ -1562,7 +1568,7 @@ die Schwermetallgrenzwerte der Tabelle nicht überschritten werden;
 
 c.
 
-41
+44
 
 22
 
@@ -1995,7 +2001,7 @@ vergleichbar ist.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 242
+Anhang 245
 (Art. 30)
 
 Anforderungen an Standort, Errichtung und Abschluss
@@ -2022,7 +2028,7 @@ schlag-, rutschungs-, lawinen- oder besonders erosionsgefährdeten Gebiet liegt.
 4 Es ist nachzuweisen, dass der Standort ausserhalb des Gewässerschutzbereiches Au
 
 gemäss Artikel 29 Absatz 1 Buchstabe a der Gewässerschutzverordnung vom
-28. Oktober 199843 liegt; vorbehalten bleibt Absatz 5.
+28. Oktober 199846 liegt; vorbehalten bleibt Absatz 5.
 5 Inertstoffdeponien dürfen im Randgebiet des Gewässerschutzbereiches Au errichtet
 werden, wenn:
 
@@ -2040,8 +2046,8 @@ geschüttete, homogene, mineralische Einbauschichten (mittlerer Durchlässigkeit
 
 a.
 
-42
-43
+45
+46
 
 28
 

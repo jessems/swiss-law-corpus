@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/169_169_169"
 title: "Ordinanza tecnica del 10 dicembre 1990 sui rifiuti (OTR)"
 short: "OTR"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/169_169_169/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-169_169_169-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui rifiuti
 814.600
 
 (OTR)
-del 10 dicembre 1990 (Stato 1° gennaio 2008)
+del 10 dicembre 1990 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30b, 30c, 30d, 30h capoverso 1, 39 capoverso 1, 45 e 46
@@ -1347,17 +1347,8 @@ congruo termine.
 
 due anni, l’autorità decide la chiusura dell’impianto. Nei casi urgenti ordina la chiusura immediata.
 
-Capitolo 7: Disposizioni finali
-Sezione 1: Esecuzione
-Art. 4634
-1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
-
-ti alla Confederazione.
-
 32
 33
-
-34
 
 18
 
@@ -1365,23 +1356,38 @@ RS 814.81
 Nuovo testo giusta il n. II 11 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
-Nuovo testo giusta il n. II 15 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 
 O tecnica sui rifiuti
 
 814.600
 
+Capitolo 7: Disposizioni finali
+Sezione 1: Esecuzione
+Art. 4634
+
+Competenze della Confederazione e dei Cantoni35
+
+1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
+
+ti alla Confederazione.
 2
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
+Art. 46a36
+
+Geoinformazione
+
+L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
+minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
+quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
+del 21 maggio 200837 sulla geoinformazione.
 
 Sezione 2: Modifiche del diritto vigente
 Art. 47
-1. L’ordinanza del 12 novembre 198635 sul traffico dei rifiuti speciali (OTRS) è
+1. L’ordinanza del 12 novembre 198638 sul traffico dei rifiuti speciali (OTRS) è
 modificata come segue:
 Modificazione di un’espressione
 ....
@@ -1389,6 +1395,29 @@ Art. 1 cpv. 4
 ...
 Art. 2 cpv. 1 lett. a e g
 ...
+
+34
+35
+36
+37
+38
+
+Nuovo testo giusta il n. II 15 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotta dal n. 10 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+Introdotto dal n. 10 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+RS 510.620
+[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
+1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
+
+19
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 Art. 6 cpv. 2 lett. c
 ...
 Art. 23
@@ -1403,18 +1432,6 @@ Allegato 3 cifra 21 Categoria 3, Codice 1472 e 1473
 ...
 Allegato 3 cifra 21 Categoria 6, titolo
 ...
-
-35
-
-[RU 1987 55, 1991 169 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
-1996 903, 2005 2695 n. II 12. RU 2005 4199 all. 3 n. I].
-
-19
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 Allegato 3 cifra 21 Categoria 8, Codice 2240
 ...
 Allegato 3 cifra 21 Categoria 11, Codice 2850
@@ -1425,28 +1442,11 @@ Allegato 3 cifra 21 Categoria 12, Codice 3020 e 3043
 Allegato 3 cifra 21 Categoria 13, Codice 3210, 3212 e 3250
 ...
 L’allegato 3 diventa allegato 2
-2. L’ordinanza del 9 giugno 198636 sulle sostanze è modificata come segue:
+2. L’ordinanza del 9 giugno 198639 sulle sostanze è modificata come segue:
 Allegato 4.10 cifra 32 cpv. 2 e 3
 ...
-3. L’ordinanza del 19 ottobre 198837 concernente l’esame dell’impatto
-sull’ambiente (OEIA) è modificata come segue:
-Allegato n. 40.4, 40.5 e 40.6
-...
 
-Sezione 3: Disposizioni transitorie
-Art. 48 a 5038
-Art. 51
-
-Nuove discariche
-
-A partire dal momento in cui esiste il piano di gestione dei rifiuti, ma al più tardi
-entro il 1° febbraio 1996, i Cantoni possono autorizzare la sistemazione di una
-nuova discarica soltanto se quest’ultima figura nel piano di gestione dei rifiuti.
-
-36
-
-37
-38
+39
 
 20
 
@@ -1455,15 +1455,26 @@ nuova discarica soltanto se quest’ultima figura nel piano di gestione dei rifi
 1999 39 1362 2045 all. 2 n. 3, 2000 703 n. II 9 1949 art. 22 cpv. 2, 2001 522 all. n. 2
 1758 3294 n. II 6, 2003 940 1345 5421 n. II 2, 2004 3209 4037 n I 7. RU 2005 2695
 n. I 1]
-RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 O tecnica sui rifiuti
 
 814.600
 
-Art. 5239
+3. L’ordinanza del 19 ottobre 198840 concernente l’esame dell’impatto
+sull’ambiente (OEIA) è modificata come segue:
+Allegato n. 40.4, 40.5 e 40.6
+...
+
+Sezione 3: Disposizioni transitorie
+Art. 48 a 5041
+Art. 51
+
+Nuove discariche
+
+A partire dal momento in cui esiste il piano di gestione dei rifiuti, ma al più tardi
+entro il 1° febbraio 1996, i Cantoni possono autorizzare la sistemazione di una
+nuova discarica soltanto se quest’ultima figura nel piano di gestione dei rifiuti.
+Art. 5242
 Art. 53
 
 Autorizzazione di gestire discariche esistenti
@@ -1502,24 +1513,15 @@ l’allegato 2 cifra 23 capoversi 6–9 e cifre 24 e 3.
 2 Se sono soddisfatte soltanto le esigenze di cui al capoverso 1 lettere a–e, l’autorità
 
 può accordare l’autorizzazione di gestione, imponendo tuttavia all’esercente un termine massimo di tre anni per soddisfare le esigenze di cui al capoverso 1 lettera f.
-Art. 53a40
-Art. 54 a 5741
 
-Sezione 4: Entrata in vigore
-Art. 58
-La presente ordinanza entra in vigore il 1° febbraio 1991.
-
-39
 40
-
 41
+42
 
-Abrogato dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 14 feb. 1996 (RU 1996 905). Abrogato dal n. IV 32 dell’O
-del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto
-dal 1° gen. 2008 (RU 2007 4477).
+RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
 Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Abrogato dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 21
@@ -1528,7 +1530,30 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Protezione dell'equilibrio ecologico
 
-Allegato 142
+Art. 53a43
+Art. 54 a 5744
+
+Sezione 4: Entrata in vigore
+Art. 58
+La presente ordinanza entra in vigore il 1° febbraio 1991.
+
+43
+
+44
+
+22
+
+Introdotto dal n. I dell’O del 14 feb. 1996 (RU 1996 905). Abrogato dal n. IV 32 dell’O
+del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto
+dal 1° gen. 2008 (RU 2007 4477).
+Abrogati dal n. IV 32 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+814.600
+
+O tecnica sui rifiuti
+
+Allegato 145
 (art. 32)
 
 Rifiuti autorizzati nei vari tipi di discarica
@@ -1555,9 +1580,7 @@ Materiali inerti
 
 I rifiuti sono considerati materiali inerti se, mediante analisi chimica, è provato che:
 
-42
-
-22
+45
 
 a.
 
@@ -1604,9 +1627,11 @@ limite siano osservati quando in base alla composizione e alla provenienza
 Aggiornato dal n. II dell’O del 14 feb. 1996 (RU 1996 905) e dal n. I dell’O
 dell’ 8 giu. 2007 (RU 2007 2929).
 
+23
+
 814.600
 
-O tecnica sui rifiuti
+Protezione dell'equilibrio ecologico
 
 dei rifiuti è provato che detti valori limite non possono essere superati.
 L’Ufficio federale emana direttive sull’esecuzione dei test di eluizione.
@@ -1685,11 +1710,11 @@ Rifiuti edili
 
 1 I rifiuti edili possono essere depositati in una discarica per materiali inerti se soddisfano le seguenti esigenze:
 
-23
+24
 
 814.600
 
-Protezione dell'equilibrio ecologico
+O tecnica sui rifiuti
 
 a.
 
@@ -1715,9 +1740,6 @@ Residui vetrificati
 
 I residui vetrificati possono essere depositati nelle discariche per materiali inerti se
 sono soddisfatte le seguenti esigenze:
-
-24
-
 a.
 
 i residui vetrificati devono derivare da un processo dal quale risulta una
@@ -1768,9 +1790,11 @@ Zinco
 500 mg/kg
 6000 mg/kg
 
-O tecnica sui rifiuti
+25
 
 814.600
+
+Protezione dell'equilibrio ecologico
 
 Nell’ambito dell’autorizzazione di gestione, l’autorità può, nei singoli casi e
 previo consenso dell’Ufficio federale, ammettere concentrazioni di metalli
@@ -1825,11 +1849,11 @@ base alla composizione e alla provenienza dei rifiuti è provato che detti valor
 non possono essere superati. L’Ufficio federale emana direttive sull’esecuzione dei
 test di eluizione.
 
-25
+26
 
 814.600
 
-Protezione dell'equilibrio ecologico
+O tecnica sui rifiuti
 
 Test 1
 Sostanza
@@ -1896,8 +1920,6 @@ Valore pH
 6–12
 5 Occorre provare:
 
-26
-
 a.
 
 mediante un test di tossicità batteriologica (p. es. test di respirazione, test dei
@@ -1907,9 +1929,11 @@ b.
 
 che la composizione e la provenienza del rifiuto esclude qualsiasi effetto tossico.
 
-O tecnica sui rifiuti
+27
 
 814.600
+
+Protezione dell'equilibrio ecologico
 
 6 L’autorità può abbassare i valori limite di cui al capoverso 3 lettere a e b, se:
 
@@ -1969,6 +1993,9 @@ escludere qualsiasi interreazione con altri rifiuti.
 3 L’autorità può permettere in via eccezionale che l’esercente di una discarica reatto-
 
 re depositi in quantità limitata un determinato rifiuto speciale, se:
+
+28
+
 a.
 
 detto rifiuto non può né essere riciclato né essere trattato in altro modo;
@@ -1982,13 +2009,10 @@ c.
 è provato che detto rifiuto per quanto concerne la composizione, la solubilità
 nell’acqua e la reattività è assimilabile ai rifiuti ai sensi delle lettere a–c.
 
-27
+O tecnica sui rifiuti
 
 814.600
-
-Protezione dell'equilibrio ecologico
-
-Allegato 243
+Allegato 246
 (art. 30)
 
 Esigenze concernenti l’ubicazione, la sistemazione
@@ -2013,7 +2037,7 @@ derivanti dall’invecchiamento e dalle intemperie.
 rischi di inondazione, di caduta di pietre, di smottamenti, di caduta di valanghe o
 d’erosione particolarmente gravi.
 4 Occorre provare che la prevista ubicazione si trova al di fuori del settore di protezione delle acque Au secondo l’articolo 29 capoverso 1 lettera a dell’ordinanza del
-28 ottobre 199844 sulla protezione delle acque; sono fatte salve le disposizioni di cui
+28 ottobre 199847 sulla protezione delle acque; sono fatte salve le disposizioni di cui
 al capoverso 5.
 5 Le discariche per materiali inerti possono essere sistemate nella zona limitrofa del
 
@@ -2036,10 +2060,8 @@ inoltre provare che:
 
 a.
 
-43
-44
-
-28
+46
+47
 
 è presente una barriera geologica naturale spessa almeno 7 m e in larga
 parte omogenea (con un coefficiente di permeabilità medio k di al massimo
@@ -2048,11 +2070,12 @@ parte omogenea (con un coefficiente di permeabilità medio k di al massimo
 Aggiornato dal n. I dell’O dell’ 8 giu. 2007 (RU 2007 2929).
 RS 814.201
 
-O tecnica sui rifiuti
-
-b.
+29
 
 814.600
+b.
+
+Protezione dell'equilibrio ecologico
 
 una barriera geologica naturale spessa almeno 2 m e in larga parte omogenea
 (con un coefficiente di permeabilità medio k di al massimo 1,0 × 10-7 m/s in
@@ -2100,16 +2123,16 @@ pendenza del fondo e dei fianchi della discarica nonché delle caratteristiche d
 strato di drenaggio. Di solito è sufficiente una delle seguenti impermeabilizzazioni:
 a.
 
+30
+
 impermeabilizzazione minerale: deve avere uno spessore di almeno 80 cm e
 un coefficiente di permeabilità k inferiore o pari a 1 × 10-9 m/s e deve essere
 formata da almeno tre strati ognuno dei quali è impermeabilizzato e protetto
 individualmente contro l’essiccamento;
 
-29
+O tecnica sui rifiuti
 
 814.600
-
-Protezione dell'equilibrio ecologico
 
 b.
 
@@ -2170,11 +2193,11 @@ sestamento del terreno presentino una pendenza di almeno il 2 per cento.
 
 naggio si devono poter effettuare, in qualsiasi momento, controlli e lavori di manutenzione.
 
-30
-
-O tecnica sui rifiuti
+31
 
 814.600
+
+Protezione dell'equilibrio ecologico
 
 6 L’acqua raccolta e convogliata grazie al dispositivo di drenaggio deve, se necessa-
 
@@ -2228,15 +2251,21 @@ va a sua volta ricoperto di uno strato di copertura adatto alla coltura. Quest�
 strato va concepito in modo tale da escludere, anche a lungo termine, che l’impiego
 previsto danneggi l’impermeabilizzazione.
 
-31
+32
+
+O tecnica sui rifiuti
 
 814.600
-
-Protezione dell'equilibrio ecologico
 
 4 La superficie di una discarica chiusa definitivamente va sistemata in modo che
 
 sembri il più naturale possibile e, se non viene sfruttata a scopi agricoli, coperta con
 una vegetazione consona al luogo.
 
-32
+33
+
+814.600
+
+34
+
+Protezione dell'equilibrio ecologico
