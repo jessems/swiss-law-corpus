@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.410"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/65927/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/65929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12777"
 format: "pdf"
 ---
@@ -298,33 +298,44 @@ Art. 17a17
 
 213.41
 
-Veröffentlichung: Ausnahmen und Kosten18
+Veröffentlichung und Kosten
 
 1
 
-Zusätzlich zu den vom Bundesrecht vorgesehenen Ausnahmen von der
-Veröffentlichungspflicht wird der Erwerb kleiner Flächen sowie geringfügiger
-Anteile oder Wertquoten nicht veröffentlicht. Darunter fallen insbesondere:
+Im Amtsblatt, ausgenommen in der elektronischen Fassung im Internet,
+wird innert angemessener Frist der Erwerb von Grundstücken veröffentlicht.
+2
+
+Die Veröffentlichung umfasst:
+a. die Nummer, die Fläche, die Art und die Ortsbezeichnung des
+Grundstücks sowie die Art der in der Liegenschaftsbezeichnung
+aufgeführten Gebäude;
+b. die Namen und den Wohnort oder den Sitz der Personen, die das
+Eigentum veräussern und derjenigen, die es erwerben;
+c. bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
+3
+Nicht veröffentlicht werden der Erwerb durch Erbgang, der Erwerb kleiner
+Flächen sowie geringfügiger Anteile oder Wertquoten, wie insbesondere:
 a. der Erwerb von Strassenparzellen;
 b. Flächenarrondierungen bei Erstellung eines öffentlichen Werkes;
 c. der Erwerb von kleinen Grundstücken oder Grundstückteilen bis
-höchstens 200 m² bei nichtlandwirtschaftlichen und bis höchstens 2000
-m² bei landwirtschaftlichen Grundstücken;
+höchstens 200 m² bei nicht landwirtschaftlichen sowie bis höchstens
+2000 m² bei wald- und landwirtschaftlichen Grundstücken;
 d. der Erwerb geringfügiger Miteigentumsanteile bis zu höchstens einem
 Zehntel des gemeinschaftlichen Grundstücks und bei Stockwerkeigentum der Erwerb einzelner Räume, Abstellplätze und dergleichen.
-2
+4
 
 Für die Veröffentlichungen des Erwerbs von Grundstücken ist das
 Grundbuchamt zuständig.
-3
+5
 
 Für die Veröffentlichung des Grundstückerwerbs im Amtsblatt wird je
 Handänderung eine Publikationsgebühr von pauschal Fr. 40.– erhoben. Sie
 ist vom Grundbuchamt gemäss Art. 11 der Verordnung über die
-Beurkundungs-, Grundbuch- und Schätzungsgebühren19 als Auslage in
+Beurkundungs-, Grundbuch- und Schätzungsgebühren18 als Auslage in
 Rechnung zu stellen und quartalsweise mit dem Amtsblattverlag
-abzurechnen.20
-Art. 17b21
+abzurechnen.
+Art. 17b19
 
 Zugriff
 
@@ -334,18 +345,18 @@ Der Regierungsrat entscheidet über Art und Umfang des Zugriffs auf Daten
 des Hauptbuches für Grundbuchgeometer, Amtsstellen des Kantons,
 Gemeinden, andere öffentlich-rechtliche Körperschaften und Urkundspersonen.
 2
-
 Er kann im Rahmen der bundesrechtlichen Bestimmungen weiteren
 Personen und Behörden einen direkten oder mittelbaren Zugriff gewähren.
 Er hört dabei zuvor das Grundbuchamt und den Datenschutzbeauftragten
 an.
-Art. 17c22
+
+Art. 17c20
 
 Datenschutz und Datensicherheit
 
 Der Regierungsrat erlässt ein Datenschutz- und Datensicherheitskonzept
 und ordnet die erforderlichen Massnahmen an.
-Art. 1823
+Art. 1821
 
 Vorschriften für das Papiergrundbuch
 
@@ -356,14 +367,15 @@ b. das Hauptbuch des eidgenössischen Grundbuches wird in Loseblattform
 geführt; der Regierungsrat bestimmt das Muster der losen Blätter;
 c. die Hilfsregister gemäss Art. 108 GBV werden computerunterstützt
 geführt;
-d. die Eintragungen in das Tagebuch und Hauptbuch sind durch
-periodische Mikroverfilmung sämtlicher Grundbuchblätter und durch
-Einlagerung des Filmgutes gemäss Weisung des Regierungsrates
-sicherzustellen.
 
 Verordnung über das Grundbuch
 
 213.41
+
+d. die Eintragungen in das Tagebuch und Hauptbuch sind durch
+periodische Mikroverfilmung sämtlicher Grundbuchblätter und durch
+Einlagerung des Filmgutes gemäss Weisung des Regierungsrates
+sicherzustellen.
 
 III. Übergangs- und Schlussbestimmungen
 Art. 19
@@ -385,19 +397,19 @@ sachgemäss anwendbar.
 
 Das bisherige kantonale Grundbuch darf bis zur Einführung des
 eidgenössischen Grundbuches in Buch- oder Loseblattform weitergeführt
-werden.24
+werden.22
 4
+
 Im bisherigen kantonalen Grundbuch kann die Übereinstimmung der
 Grundbuch- und Vermessungsparzellen in Umfang und Numerierung fehlen.
-
-Art. 20 bis 2225
+Art. 20 bis 2223
 
 Art. 23
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung zum kantonalen Einführungsgesetz des Schweizerischen
-Zivilgesetzbuches vom 16. Dezember 191126 wird aufgehoben, soweit sie
+Zivilgesetzbuches vom 16. Dezember 191124 wird aufgehoben, soweit sie
 dieser Verordnung widerspricht, insbesondere die Art. 1 bis 19, 29, 32, 33
 und 34.
 Art. 24
@@ -409,17 +421,35 @@ Art. 25
 
 Genehmigung durch den Bundesrat
 
-Diese Verordnung unterliegt der Genehmigung durch den Bundesrat.27
+Diese Verordnung unterliegt der Genehmigung durch den Bundesrat.25
 Art. 26
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.28
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.26
 
 1
 
 2
 3
+
+LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
+Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
+Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
+seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
+für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
+1486), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), Nachtrag vom 29. November 2007, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 26. Februar 2008, in Kraft seit 1. Februar 2008
+(ABl 2007, 1972), und Nachtrag vom 25. April 2008, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 2. Juli 2008, in Kraft seit 1. Juli 2008 (ABl 2008,
+703)
+SR 210
+GDB 101
+
+Verordnung über das Grundbuch
+
 4
 5
 6
@@ -429,31 +459,6 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.28
 10
 11
 12
-
-LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
-Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
-Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
-seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
-für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
-1486), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), und Nachtrag vom 29. November 2007, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 26. Februar 2008, in Kraft seit 1. Februar 2008
-(ABl 2007, 1972)
-SR 210
-GDB 101
-GDB 210.1
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
-Aufgehoben durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 211.432.1
-Eingefügt durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
-
-Verordnung über das Grundbuch
-
 13
 14
 15
@@ -468,21 +473,22 @@ Verordnung über das Grundbuch
 24
 25
 26
-27
-28
 
-213.41
-
+GDB 210.1
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
+Aufgehoben durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+SR 211.432.1
+Eingefügt durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
-Eingefügt durch Nachtrag vom 19. November 1993
-Geändert durch das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 2.a)
+Fassung gemäss Nachtrag vom 25. April 2008
 GDB 213.61
-Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 2.b)
 Eingefügt durch Nachtrag vom 29. November 2007
 Eingefügt durch Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
@@ -491,3 +497,5 @@ Aufgehoben durch Nachtrag vom 11. September 1997
 LB V, 85 und 431, sowie VIII, 383
 Vom Bundesrat am 1. Mai 1980 genehmigt
 Vom Regierungsrat auf 1. Januar 1981 in Kraft gesetzt
+
+213.41
