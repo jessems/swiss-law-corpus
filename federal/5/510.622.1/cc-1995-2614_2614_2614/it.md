@@ -4,8 +4,8 @@ sr: "510.622.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614"
 title: "Ordinanza del 24 maggio 1995 sull'utilizzazione delle carte federali"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20040101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,103 +14,23 @@ sull’utilizzazione delle carte federali
 
 510.622.1
 
-del 24 maggio 1995 (Stato 2 dicembre 2003)
+del 24 maggio 1995 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 capoverso 2 della legge federale del 21 giugno 19351
-concernente l’allestimento di nuove carte nazionali,
+visto l’articolo 15 capoverso 3 della legge federale del 5 ottobre 20071 sulla geoinformazione (LGI),2
 ordina:
 
 Sezione 1: Oggetto e definizioni
-Art. 1
+Art. 13
 
 Oggetto
 
-1 La presente ordinanza regola l’utilizzazione delle carte federali (dette qui di seguito
-
-«carte»).
-2 Le carte nazionali, le serie di dati geotopografici e cartografici dell’Ufficio federale
-
-di topografia, nonché i loro elementi e le loro basi in forma analogica e digitale (detti
-qui di seguito «dati cartografici») sono considerati carte.2
-Art. 23
-
-Definizioni
-
-1 Per elementi e basi s’intendono:
-
-a.
-
-le fotografie;
-
-b.
-
-le ortofotografie;
-
-c.
-
-le registrazioni digitali e analogiche;
-
-d.
-
-i documenti e le banche di dati geodetici e topografici;
-
-e.
-
-le rappresentazioni cartografiche non pubblicate.
-
-2 Per
-
-utilizzazione s’intendono la riproduzione, la digitalizzazione, la copia, la
-trasformazione o la visualizzazione di dati cartografici in forma analogica o digitale,
-nonché la loro riduzione o il loro ingrandimento su supporti di dati.
-
-3 Le trasformazioni sono prodotti cartografici in forma grafica interamente nuova o
-
-in forma digitale sostanzialmente semplificata, con una presentazione diversa da
-quella dei dati cartografici.
-
-RU 1995 2614
-1
-RS 510.62
-2
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-3
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-
-1
-
-510.622.1
-
-Organizzazione e amministrazione
+La presente ordinanza disciplina gli emolumenti per l’utilizzazione di geodati di
+base, geoservizi e altre prestazioni ufficiali della misurazione nazionale.
+Art. 24
 
 Sezione 2: Autorizzazione
-Art. 3
-
-Obbligo
-
-1 Un’autorizzazione dell’Ufficio federale di topografia (Ufficio federale) è necessa-
-
-ria per:
-a.
-
-l’utilizzazione di dati cartografici4;
-
-b.
-
-il commercio in Svizzera di prodotti confezionati all’estero con l’utilizzazione di dati cartografici.
-
-2 L’autorizzazione per il commercio di prodotti esteri secondo il capoverso 1 let-
-
-tera b dev’essere richiesta dall’importatore o dal fornitore di dati.5
-Art. 4
-
-Diritto all’autorizzazione
-
-1 Esiste un diritto all’autorizzazione unicamente per le trasformazioni.
-2 L’autorizzazione è rifiutata se vi si oppongono motivi attinenti alla tutela del segre-
-
-to o altri interessi pubblici.
+Art. 3 e 45
 Art. 5
 
 Libera utilizzazione delle carte e dei dati cartografici6
@@ -122,6 +42,34 @@ considerati analoghi a carte stampate in scala inferiore a 1:300 000;
 b.
 
 carte modificate che non eccedono 3,2 dm2 (formato A5);
+
+RU 1995 2614
+1
+RS 510.62
+2
+Nuovo testo giusta il n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale,
+in vigore dal 1° lug. 2008 (RS 510.626).
+3
+Nuovo testo giusta il n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale,
+in vigore dal 1° lug. 2008 (RS 510.626).
+4
+Abrogato dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
+5
+Abrogati dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
+6
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+7
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+8
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+
+1
+
+510.622.1
+
+Organizzazione e amministrazione
 
 b.bis9carte modificate che non eccedono 12,5 dm2 (formato A3) e con una tiratura
 inferiore a 100 esemplari;
@@ -138,66 +86,22 @@ e.
 settori di carte per fini scolastici fino a 6,3 dm2 (formato A4) e una tiratura
 massima di 50 esemplari.
 
-Art. 610
-
-Estensione dell’autorizzazione
-
-1 L’autorizzazione è valevole soltanto per un’edizione o un’unica registrazione. Essa
-
-dev’essere rinnovata per ogni edizione o registrazione suppletiva o successiva.
-4
-5
-6
-7
-8
-9
-10
-
-2
-
-Nuovo termine giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Introdotta dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-
-Utilizzazione delle carte federali
-
-510.622.1
-
-2 In casi giustificati, l’Ufficio federale, invece dell’autorizzazione per il caso speci-
-
-fico, può concedere un’autorizzazione globale o annuale. Esso vi stabilisce le modalità per la riproduzione e l’utilizzazione previste.
-Art. 7
-
-Indicazione dell’autorizzazione
-
-1 Su ogni esemplare pubblicato deve apparire in modo ben visibile e leggibile l’indi-
-
-cazione, prescritta dall’ufficio federale, concernente l’autorizzazione.
-2 Se sono visualizzati o riprodotti dati cartografici digitali, deve essere apposta l’in-
-
-dicazione relativa alla protezione giuridica prescritta dall’Ufficio federale e agli utilizzatori deve essere indicato, in forma appropriata e ben leggibile, l’obbligo di
-chiedere un’autorizzazione in vista della riproduzione e dell’ulteriore diffusione.11
-Art. 8
-
-Scadenza dell’autorizzazione
-
-La validità dell’autorizzazione inutilizzata scade dopo un anno.
+Art. 6 a 810
 
 Sezione 3: Tasse
 Art. 9
 
 Tasse
 
-1 L’ufficio federale riscuote le tasse secondo l’appendice per l’utilizzazione di dati
+1 L’Ufficio federale di topografia (Ufficio federale) riscuote emolumenti conforme-
 
-cartografici sottoposti all’autorizzazione e per il commercio di prodotti esteri secondo l’articolo 3 capoverso 1 lettera b.
-2 Il pagamento delle tasse per il commercio di prodotti esteri giusta l’articolo 3 ca-
+mente all’allegato per l’utilizzazione dei dati cartografici soggetti ad autorizzazione
+e per il commercio di prodotti confezionati all’estero con l’utilizzazione di dati
+cartografici.11
+2 Il pagamento degli emolumenti per il commercio di prodotti confezionati all’estero
 
-poverso 1 lettera b incombe all’importatore o al fornitore di dati.12
+con l’utilizzazione di dati cartografici è a carico dell’importatore o del fornitore di
+dati.12
 3 La tassa è calcolata secondo:
 
 a.
@@ -230,9 +134,13 @@ Esenzione e riduzione della tassa
 
 1 E’ esente da tassa l’utilizzazione di:
 
+9
+10
 11
 12
 13
+
+2
 
 a.
 
@@ -242,15 +150,16 @@ b.
 
 dati cartografici per il commento di oggetti in votazione;
 
+Introdotta dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Abrogati dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
+Nuovo testo giusta il n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale,
+in vigore dal 1° lug. 2008 (RS 510.626).
+Nuovo testo giusta il n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale,
+in vigore dal 1° lug. 2008 (RS 510.626).
 Introdotto dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Introdotto dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
 
-3
-
-510.622.1
-
-Organizzazione e amministrazione
+Utilizzazione delle carte federali
 
 c.
 
@@ -260,44 +169,17 @@ d.
 
 dati cartografici modificati, la cui esportazione è comprovata.
 
+510.622.1
+
 2 Se la situazione finanziaria del richiedente è gravemente compromessa dalla riscossione della tassa, questa può essere ridotta o soppressa dall’ufficio federale.
 
 Sezione 4: Procedura
-Art. 11
-
-Domanda d’autorizzazione
-
-1 La domanda d’autorizzazione deve contenere le indicazioni seguenti:
-
-a.
-
-la scala delle carte da allestire o delle basi per le registrazioni analogiche o
-digitali;
-
-b.
-
-l’estensione geografica;
-
-c.14
-
-la tiratura e il formato finale;
-
-d.
-
-l’utilizzazione prevista;
-
-e.15 il numero dei posti di lavoro, presso l’utilizzatore finale, sui quali i prodotti
-digitali saranno utilizzati;
-f.16 il supporto per l’edizione così come il genere o il formato di registrazione
-(formato analogico, formato reticolato, formato vettore).
-2 Per le trasformazioni occorre allegare alla domanda uno schizzo dell’esecuzione
-
-(maquette).
-Art. 1217
+Art. 1114
+Art. 1215
 
 Preventivo
 
-Se l’utilizzazione richiesta comporta presumibilmente tasse elevate, l’Ufficio federale sottopone un preventivo.
+Se l’utilizzazione richiesta comporta presumibilmente tasse elevate, l’Ufficio federale della topografia (Ufficio federale) sottopone un preventivo.
 Art. 13
 
 Anticipazione
@@ -309,24 +191,7 @@ Decisione
 
 La decisione sulle tasse è notificata, di regola, immediatamente dopo il rilascio
 dell’autorizzazione.
-
-14
-15
-16
-17
-
-4
-
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-
-Utilizzazione delle carte federali
-
-Art. 1518
-
-510.622.1
+Art. 1516
 
 Conteggio ed esigibilità
 
@@ -354,7 +219,21 @@ se la decisione è stata impugnata, non appena la decisione sul ricorso ha acqui
 3 Il termine di pagamento è di 30 giorni a contare dall’esigibilità. In seguito è dovuto
 un interesse di mora del 5 per cento.
 
+14
+15
+16
+
+Abrogato dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
+
+3
+
+510.622.1
 Art. 16
+
+Organizzazione e amministrazione
 
 Incasso
 
@@ -368,41 +247,12 @@ Prescrizione
 
 credito.
 
-Sezione 5: Disposizioni penali e misure amministrative
-Art. 18
+Sezione 5:17 ...
+Art. 18 e 19
 
-Infrazioni e azione penale
-
-1 Chiunque, intenzionalmente o per negligenza, utilizza dati cartografici senza auto-
-
-rizzazione è punito con la multa fino a 5000 franchi. L’azione penale spetta ai cantoni.
-2 In caso d’infrazione, l’Ufficio federale può inoltre fatturare i costi che ha dovuto
-sopportare per gli oneri amministrativi. 19
-
-Art. 1920
-
-Confisca
-
-Se l’autorizzazione sarebbe stata negata nonostante debita domanda, i prodotti realizzati indebitamente mediante utilizzazione illecita di dati cartografici possono essere confiscati; inoltre, può essere ordinata la cancellazione dei dati.
-
-18
-19
-20
-
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Introdotto dal n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2001 (RU 2001 1643).
-
-5
-
-510.622.1
-
-Organizzazione e amministrazione
-
-Sezione 5a: 21 Scambio internazionale di dati cartografici
+Sezione 5a:18 ...
 Art. 19a
-L’Ufficio federale è autorizzato a concludere autonomamente convenzioni sullo
-scambio di dati cartografici con altri Paesi.
+.
 
 Sezione 6: Disposizioni finali
 Art. 20
@@ -414,32 +264,50 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 novembre 199122 sull’utilizzazione delle carte federali è abrogata.
-Art. 22
+L’ordinanza del 6 novembre 199119 sull’utilizzazione delle carte federali è abrogata.
+Art. 2220
 
-Disposizione transitoria
+17
+18
+19
+20
 
-Alle domande di autorizzazione presentate prima dell’entrata in vigore della presente
-ordinanza è applicabile la vecchia tariffa.
-Art. 23
+4
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 1995.
-
-21
-22
-
-6
-
-Introdotta dal n. I dell'O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4183).
+Abrogata dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
+Introdotta dal n. I dell’O del 5 nov. 2003 (RU 2003 4183). Abrogata dal n. 2 dell'all. all.'O
+del 21 mag. 2008 sulla misurazione ufficiale, con effetto dal 1° lug. 2008 (RS 510.626).
 [RU 1991 2480]
-
-510.622.1
+Abrogato dal n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale, con effetto
+dal 1° lug. 2008 (RS 510.626).
 
 Utilizzazione delle carte federali
 
-Appendice23
+Art. 2321
+
+510.622.1
+
+Entrata in vigore e durata di validità
+
+1 La presente ordinanza entra in vigore il 1° luglio 1995.
+2 Essa si applica fino all’entrata in vigore delle nuove disposizioni sugli emolumenti
+
+per l’utilizzazione di geoinformazioni della Confederazione, ma al più tardi fino al
+31 dicembre 2009.
+
+21
+
+Nuovo testo giusta il n. 2 dell'all. all.'O del 21 mag. 2008 sulla misurazione ufficiale,
+in vigore dal 1° lug. 2008 (RS 510.626).
+
+5
+
+510.622.1
+
+Organizzazione e amministrazione
+
+Appendice22
 (art. 9 cpv. 1)
 
 Tariffa per l’utilizzazione dei dati cartografici
@@ -532,16 +400,16 @@ Tasse globali
 Settori di carte per manifestazioni non commerciali, riproduzioni in
 prospetti e libri
 
-23
+22
+
+6
 
 Nuovo testo giusta il n. II dell’O del 5 giu. 2001 (RU 2001 1643). Aggiornata dal n. II
-dell'O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4183).
-
-7
+dell’O del 5 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4183).
 
 510.622.1
 
-Organizzazione e amministrazione
+Utilizzazione delle carte federali
 
 a.
 
@@ -603,8 +471,6 @@ per il livello «curve di livello» (bruno)
 per il livello «vegetazione» (verde)
 per la tinta del rilievo (grigio)
 
-8
-
 60
 50
 5
@@ -612,9 +478,11 @@ per la tinta del rilievo (grigio)
 15
 10
 
+7
+
 510.622.1
 
-Utilizzazione delle carte federali
+Organizzazione e amministrazione
 
 42
 
@@ -687,13 +555,13 @@ Per scopi attinenti alle pubbliche relazioni, gli stampati sottoposti ad
 autorizzazione che vengono diffusi dalle organizzazioni turistiche sono
 esenti da tassa nella misura del 2 al 5 per cento della tiratura.
 
-9
+8
 
-510.622.1
+Utilizzazione delle carte federali
 
 6
 
-Organizzazione e amministrazione
+510.622.1
 
 Fotografie aeree e ortofotografie
 La tassa per un’unica riproduzione analogica di fotografie aeree originali
@@ -717,4 +585,10 @@ Imposta sul valore aggiunto
 Alle tasse e alle spese secondo il numero 7 è aggiunta l’imposta sul
 valore aggiunto.
 
+9
+
+510.622.1
+
 10
+
+Organizzazione e amministrazione

@@ -4,8 +4,8 @@ sr: "510.622.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614"
 title: "Ordonnance du 24 mai 1995 réglant l'utilisation des cartes fédérales"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20040101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,66 +14,57 @@ réglant l’utilisation des cartes fédérales
 
 510.622.1
 
-du 24 mai 1995 (Etat le 2 décembre 2003)
+du 24 mai 1995 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 2, al. 2, de la loi fédérale du 21 juin 19351 concernant l’établissement de
-nouvelles cartes nationales,
+vu l’art. 15, al. 3, de la loi du 5 octobre 2007 sur la géoinformation (LGéo)1,2
 arrête:
 
 Section 1
 
 Champ d’application et définitions
 
-Art. 1
+Art. 13
 
 Champ d’application
 
-1 La présente ordonnance règle l’utilisation des cartes fédérales (cartes).
-2 Font partie des cartes les cartes nationales, les jeux de données géotopographiques
+La présente ordonnance régit les émoluments perçus pour l’utilisation de géodonnées de base, de géoservices et d’autres prestations officielles de la mensuration
+nationale.
+Art. 24
 
-et cartographiques de l’Office fédéral de topographie ainsi que leurs parties intégrantes et bases sous forme analogique et numérique (ci-après désignés par données
-cartographiques).2
-Art. 23
+Section 2
 
-Définitions
+Autorisation
 
-1 Sont considérés comme des parties intégrantes et bases:
+Art. 3 et 45
+Art. 5
 
-a.
+Libre utilisation des cartes et des données cartographiques6
 
-les prises de vue photographiques;
-
-b.
-
-les orthophotos;
-
-c.
-
-les enregistrements numériques ou analogiques;
-
-d.
-
-les documents et banques de données géodésiques et topographiques;
-
-e.
-
-les représentations de terrain non publiées.
-
-2 Par utilisation, on entend la reproduction, la numérisation, la copie, la transforma-
-
-tion ou la visualisation de données cartographiques sous forme analogique ou numérique ainsi que leurs réductions ou agrandissements sur des supports de données.
-3 Par transformation, on entend l’établissement de produits cartographiques sous une
-
-forme graphique entièrement nouvelle ou numérique substantiellement simplifiée, de
-présentation différente de celle des données cartographiques.
+Aucune autorisation n’est nécessaire pour établir:7
+a.8 des cartes transformées d’une échelle inférieure à 1:300 000 ou des données
+cartographiques transformées qui présentent une teneur en informations si
 
 RO 1995 2614
 1
 RS 510.62
 2
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+Nouvelle teneur selon le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration
+nationale, en vigueur depuis le 1er juillet 2008 (RS 510.626).
 3
+Nouvelle teneur selon le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration
+nationale, en vigueur depuis le 1er juillet 2008 (RS 510.626).
+4
+Abrogé par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+5
+Abrogés par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+6
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+7
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+8
 Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
 
 1
@@ -82,42 +73,6 @@ Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
 
 Organisation et administration
 
-Section 2
-
-Autorisation
-
-Art. 3
-
-Assujettissement
-
-1 Une autorisation de l’Office fédéral de topographie (office) est nécessaire pour:
-
-a.
-
-utiliser les données cartographiques4;
-
-b.
-
-diffuser en Suisse des produits confectionnés à l’étranger à l’aide des données cartographiques.
-
-2 La demande de l’autorisation de diffuser des produits étrangers visés à l’ al. 1, let.
-
-b, incombe à l’importateur ou au fournisseur de données.5
-Art. 4
-
-Droit à l’autorisation
-
-1 Un droit à l’autorisation n’existe que pour les transformations.
-2 L’autorisation est refusée si la sauvegarde du secret ou d’autres intérêts publics s’y
-
-opposent.
-Art. 5
-
-Libre utilisation des cartes et des données cartographiques6
-
-Aucune autorisation n’est nécessaire pour établir:7
-a.8 des cartes transformées d’une échelle inférieure à 1:300 000 ou des données
-cartographiques transformées qui présentent une teneur en informations si
 réduite qu’elles correspondent à des cartes imprimées d’une échelle inférieure à 1:300 000;
 b.
 
@@ -125,16 +80,6 @@ des cartes transformées n’excédant pas 3,2 dm2 (format A5);
 
 bbis.9des cartes transformées n’excédant pas 12,5 dm2 (format A3) et d’un tirage
 inférieur à 100 exemplaires;
-
-4
-5
-6
-7
-8
-9
-
-2
-
 c.
 
 des croquis sommaires qui ne sont pas à l’échelle numérique;
@@ -147,46 +92,7 @@ e.
 
 des fragments de cartes jusqu’à 6,3 dm2 (format A4), reproduits à 50 exemplaires au maximum à des fins scolaires.
 
-Nouveau terme selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Introduite par le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-
-Utilisation des cartes fédérales
-
-Art. 610
-
-510.622.1
-
-Etendue de l’autorisation
-
-1 L’autorisation ne vaut que pour une édition ou pour un seul enregistrement. Elle
-
-doit être renouvelée pour chaque nouvelle édition ou nouvel enregistrement.
-2 Dans des cas justifiés, l’office peut, en lieu et place de l’autorisation, dans un cas
-
-d’espèce, accorder une autorisation globale ou annuelle. Il y fixe les modalités de la
-reproduction et de l’utilisation prévues.
-Art. 7
-
-Mention de l’autorisation
-
-1 La mention de l’autorisation doit être apposée de manière visible et lisible sur tous
-
-les exemplaires publiés, selon les prescriptions de l’office.
-2 Si des données cartographiques numériques sont visualisées ou reproduites, il y a
-
-lieu d’apposer une mention relative à la protection juridique prescrite par l’office et
-de signaler aux usagers, sous une forme appropriée et bien visible, l’obligation pour
-eux de solliciter une autorisation en vue de la reproduction et de la diffusion.11
-Art. 8
-
-Extinction de l’autorisation
-
-La validité de l’autorisation inutilisée s’éteint après une année.
+Art. 6 à 810
 
 Section 3
 
@@ -196,19 +102,23 @@ Art. 9
 
 Emoluments
 
-1 L’office perçoit des émoluments pour l’utilisation des données cartographiques
+1 L’Office fédéral de topographie (office) perçoit des émoluments en application du
 
-soumises à l’autorisation et pour le commerce de produits étrangers selon l’art. 3, al.
-1, let. b, en application du tarif figurant en annexe.
-2 Le paiement des émoluments frappant la diffusion des produits étrangers visés à
+tarif figurant en annexe pour l’utilisation des données cartographiques soumises à
+autorisation et pour le commerce de produits qui ont été confectionnés à l’étranger à
+l’aide des données cartographiques.11
+2 Le paiement des émoluments perçus pour la diffusion de produits qui ont été
 
-l’art. 3, al. 1, let. b, incombe à l’importateur ou au fournisseur de données.12
+confectionnés à l’étranger à l’aide de données cartographiques incombe à l’importateur ou au fournisseur de données.12
 3 L’émolument est calculé selon:
 
+9
 10
 11
 12
 13
+
+2
 
 a.
 
@@ -232,19 +142,22 @@ le but de l’utilisation;
 
 f.
 
-le tirage et le format. 13
+le tirage et le format.13
 
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+Introduite par le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+Abrogés par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+Nouvelle teneur selon le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration
+nationale, en vigueur depuis le 1er juillet 2008 (RS 510.626).
+Nouvelle teneur selon le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration
+nationale, en vigueur depuis le 1er juillet 2008 (RS 510.626).
 Introduit par le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Introduit par le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
 
-3
+Utilisation des cartes fédérales
 
-510.622.1
 Art. 10
 
-Organisation et administration
+510.622.1
 
 Exemption et réduction d’émoluments
 
@@ -275,56 +188,14 @@ Section 4
 
 Procédure
 
-Art. 11
-
-Demande d’autorisation
-
-1 La demande d’autorisation doit indiquer:14
-
-a.
-
-l’échelle des cartes qui seront établies ou des documents qui seront enregistrés sous forme numérique ou analogique;
-
-b.
-
-l’étendue géographique;
-
-c.15 le tirage et le format final;
-d.
-
-le but de l’utilisation;
-
-e.16 le nombre de postes de travail auxquels les produits numériques seront utilisés par l’utilisateur final.;
-f.17 le support d’édition ainsi que le mode ou le format d’enregistrement (format
-analogique, format tramé, format vecteur).
-2 S’il s’agit de transformations, une esquisse (maquette) doit accompagner la de-
-
-mande.
-Art. 1218
+Art. 1114
+Art. 1215
 
 Devis
 
-L’office établit un devis lorsqu’il est probable qu’une demande d’utilisation entraînera des émoluments élevés.
-
-14
-15
-16
-17
-18
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-
-Utilisation des cartes fédérales
-
+L’Office fédéral de topographie (office) établit un devis lorsqu’il est probable
+qu’une demande d’utilisation entraînera des émoluments élevés.
 Art. 13
-
-510.622.1
 
 Avance
 
@@ -335,13 +206,18 @@ Art. 14
 Décision d’émoluments
 
 En principe, la décision d’émolument est notifiée sitôt l’autorisation accordée.
-Art. 1519
+Art. 1516
 
 Décompte et échéance
 
 1 Dans des cas justifiés, les décomptes suivants peuvent être convenus par contrat et
 
 l’office peut exiger des sûretés appropriées:
+
+14
+15
+16
+
 a.
 
 un décompte des émoluments postérieur à la vente;
@@ -349,6 +225,17 @@ un décompte des émoluments postérieur à la vente;
 b.
 
 des émoluments d’utilisation avec échéance périodique.
+
+Abrogé par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
+
+3
+
+510.622.1
+
+Organisation et administration
 
 2 L’émolument est échu:
 
@@ -376,45 +263,14 @@ Prescription
 1 La créance d’émoluments se prescrit par cinq ans.
 2 La prescription est interrompue par tout acte administratif invoquant la créance.
 
-Section 5
+Section 517
 
-Dispositions pénales et mesures administratives
+...
 
-Art. 18
+Art. 18 et 19
 
-Infractions et poursuite
-
-1 Quiconque aura, sciemment ou par négligence, utilisé des données cartographiques
-
-sans autorisation sera puni de l’amende jusqu’à concurrence de 5000 francs. La
-poursuite incombe aux cantons.
-2 En cas d’infraction, l’office
-
-peut en outre porter en compte les frais qu’il a encourus pour les dépenses administratives.20
-
-19
-20
-
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Introduit par le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-
-5
-
-510.622.1
-Art. 1921
-
-Organisation et administration
-
-Confiscation
-
-Si, malgré une demande présentée en bonne et due forme, l’autorisation n’a pas été
-donnée, les produits générés par l’utilisation illicite de données cartographiques
-pourront être confisqués; un effacement des données pourra de surcroît être ordonné.
-
-Section 5a22 Echange international de données cartographiques
+Section 5a18 ...
 Art. 19a
-L’office est habilité à conclure de manière autonome des accords d’échange de
-données cartographiques avec d’autres pays.
 
 Section 6
 
@@ -425,40 +281,56 @@ Art. 20
 Exécution
 
 L’office est chargé de l’exécution.
-Art. 21
 
-Abrogation
+17
+18
 
-L’ordonnance du 6 novembre 199123 réglant l’utilisation des cartes fédérales est
-abrogée.
-Art. 22
+4
 
-Dispositions transitoires
-
-L’ancien tarif sera appliqué à toute demande d’autorisation déposée avant l’entrée en
-vigueur de la présente ordonnance.
-Art. 23
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 1995.
-
-21
-22
-23
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 5 juin 2001 (RO 2001 1643).
-Introduite par le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4183).
-[RO 1991 2480]
-
-510.622.1
+Abrogée par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+Introduite par le ch. I de l’O du 5 nov. 2003 (RO 2003 4183). Abrogée par le ch. 2 à
+l'annexe de l’O du 21 mai 2008 sur la mensuration nationale, avec effet au 1er juillet 2008
+(RS 510.626).
 
 Utilisation des cartes fédérales
 
-Annexe24
+Art. 21
+
+510.622.1
+
+Abrogation
+
+L’ordonnance du 6 novembre 199119 réglant l’utilisation des cartes fédérales est
+abrogée.
+Art. 2220
+Art. 2321
+
+Entrée en vigueur et validité
+
+1 La présente ordonnance entre en vigueur le 1er juillet 1995.
+2 Elle
+
+a effet jusqu’à l’entrée en vigueur de nouvelles dispositions d’exécution
+régissant les émoluments perçus pour l’utilisation des géoinformations de la Confédération, mais au plus tard jusqu’au 31 décembre 2009.
+
+19
+20
+21
+
+[RO 1991 2480]
+Abrogé par le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration nationale,
+avec effet au 1er juillet 2008 (RS 510.626).
+Nouvelle teneur selon le ch. 2 à l'annexe de l’O du 21 mai 2008 sur la mensuration
+nationale, en vigueur depuis le 1er juillet 2008 (RS 510.626).
+
+5
+
+510.622.1
+
+Organisation et administration
+
+Annexe22
 (art. 9, al. 1)
 
 Tarif de l’utilisation de données cartographiques
@@ -545,16 +417,16 @@ Pour l’utilisation de données cartographiques numériques, il est perçu un
 de données ainsi que du but de l’utilisation. Cet émolument est réglé par
 contrat.
 
-24
+22
 
 Nouvelle teneur selon le ch. II de l’O du 5 juin 2001 (RO 2001 1643). Mise à jour selon le
-ch. II de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4183).
+ch. II de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4183).
 
-7
+6
 
 510.622.1
 
-Organisation et administration
+Utilisation des cartes fédérales
 
 3
 
@@ -613,7 +485,6 @@ niveau cours d’eau (bleu)
 niveau courbes de niveau (brun)
 niveau végétation (vert)
 teinte de relief (gris)
-8
 
 60
 50
@@ -621,10 +492,11 @@ teinte de relief (gris)
 20
 15
 10
+7
 
 510.622.1
 
-Utilisation des cartes fédérales
+Organisation et administration
 
 42
 
@@ -648,9 +520,14 @@ Exemplaires
 Réduction de l’émolument
 par exemplaire
 
-du 15 001e au 25 000e 15 %
-du 25 001e au 50 000e 30 %
-du 50 001e au 100 000e 50 %
+du 15 001e au 25 000e
+du 25 001e au 50 000e
+du 50 001e au 100 000e
+
+15 %
+30 %
+50 %
+
 Pour les tirages supérieurs à 100 000 exemplaires, des rabais plus élevés
 sont accordés de telle manière que les frais d’établissement des données
 cartographiques utilisées ne soient pas dépassés.
@@ -692,13 +569,13 @@ Des facilités de paiement peuvent être accordées pour de grands tirages.
 Deux à cinq pour cent des imprimés soumis à autorisation qui sont commercialisés par les organisations touristiques à des fins publicitaires sont
 francs d’émolument.
 
-9
+8
 
-510.622.1
+Utilisation des cartes fédérales
 
 6
 
-Organisation et administration
+510.622.1
 
 Photographies aériennes et orthophotos
 L’émolument pour une seule reproduction analogique de photographies
@@ -721,4 +598,10 @@ Taxe sur la valeur ajoutée
 La taxe sur la valeur ajoutée s’ajoute aux émoluments ainsi qu’aux frais
 visés au ch. 7.
 
+9
+
+510.622.1
+
 10
+
+Organisation et administration
