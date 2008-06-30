@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordinanza del 2 febbraio 2000 sugli impianti di trasporto in condotta (OITC)"
 short: "OITC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20070101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di trasporto in condotta
 746.11
 
 (OITC)
-del 2 febbraio 2000 (Stato 12 dicembre 2006)
+del 2 febbraio 2000 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52 capoverso 2 della legge federale del 4 ottobre 19631 sugli impianti
@@ -231,8 +231,8 @@ piani d’insieme in scala 1:5000 o 1:10 000;
 c.
 
 piani di situazione secondo l’articolo 10 in scala 1:1000 oppure 1:500;
-
-RS 746.2
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 RS 814.011
 RS 814.012
 Ottenibile presso l’Ufficio federale dell’energia, Monbijoustrasse 74, 3003 Berna.
@@ -314,16 +314,18 @@ f.
 
 la pressione massima di servizio;
 
-g.
-
-il nome dei corsi d’acqua, delle strade, delle piazze come pure altre designazioni utili per identificare gli oggetti;
-
-RS 746.2
-RS 746.2
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
+[RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l'O del 4 apr. 2007
+sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 
 746.11
 
 Ordinanza
+
+g.
+
+il nome dei corsi d’acqua, delle strade, delle piazze come pure altre designazioni utili per identificare gli oggetti;
 
 h.
 
@@ -486,16 +488,19 @@ b.
 Ordinanza
 
 Sezione 3: Costruzione
-Art. 17
+Art. 178
 
 Piani di costruzione
 
-1 Dopo la decisione di approvazione ed in esecuzione della stessa, l’impresa sotto-
+1 Dopo la decisione e in esecuzione della stessa, l’impresa sottopone i piani di
 
-pone i piani di costruzione all’Ufficio federale.
+costruzione all’Ufficio federale.
 2 L’Ufficio federale verifica che i piani di costruzione concordino con la decisione di
 
 approvazione.
+3 Dopo la verifica, trasmette una serie dei piani di costruzione al servizio cantonale
+
+competente per la vigilanza sulla misurazione ufficiale.
 Art. 18
 
 Vigilanza sulla costruzione
@@ -525,6 +530,8 @@ Domanda di permesso d’esercizio
 all’Ufficio federale una domanda di un nuovo permesso d’esercizio o di complemento del permesso già esistente.
 2 Alla domanda devono essere allegati:
 
+8
+
 a.
 
 il regolamento d’esercizio;
@@ -538,7 +545,15 @@ c.
 la conferma che le piante d’insieme in scala 1:25 000 complete dei segnali di
 demarcazione richiesti sono state distribuite ai Comuni ed ai servizi di soccorso interessati.
 
+Nuovo testo giusta il n. 4 dell'all. all'O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2745).
+
+7
+
+746.11
 Art. 20
+
+Impianti di trasporto in condotta
 
 Collaudo
 
@@ -548,11 +563,6 @@ a.
 
 la verifica che l’impianto corrisponda alla decisione di approvazione dei
 piani, incluse le misure predisposte per la protezione dell’ambiente, e ai piani di costruzione controllati;
-7
-
-746.11
-
-Impianti di trasporto in condotta
 
 b.
 
@@ -635,6 +645,10 @@ b.
 
 esercizio e manutenzione delle stazioni e dei diversi segmenti della condotta;
 
+746.11
+
+Ordinanza
+
 c.
 
 elenchi degli obblighi per il controllo e la manutenzione di stazioni e condotte;
@@ -650,10 +664,6 @@ organizzazione delle riparazioni in caso di avarie, piani d’allarme e d’inte
 f.
 
 piano per contenere al minimo i danni;
-
-746.11
-
-Ordinanza
 
 g.
 
@@ -739,6 +749,13 @@ Vigilanza sull’esercizio
 1 L’Ispettorato, con o senza preavviso, effettua a scadenze regolari ispezioni che
 
 comprendono in particolare:
+
+9
+
+746.11
+
+Impianti di trasporto in condotta
+
 a.
 
 il controllo di documenti quali regolamento d’esercizio, piani, schemi;
@@ -762,11 +779,6 @@ controlli delle stazioni;
 f.
 
 il controllo dell’anticorrosivo catodico;
-9
-
-746.11
-
-Impianti di trasporto in condotta
 
 g.
 
@@ -817,10 +829,16 @@ dei lavori.
 
 a.
 
+10
+
 lavori di scavo (ivi compresi le arature in profondità e la rimozione del terreno), riporti di terreno, scavi sotterranei nonché modifiche importanti della
 destinazione del suolo all’interno di una striscia di terreno larga 10 metri
 misurata orizzontalmente da entrambi i lati della condotta o, all’interno della
 zona di protezione, dagli impianti accessori e dal portale delle gallerie;
+
+746.11
+
+Ordinanza
 
 b.
 
@@ -834,13 +852,7 @@ condotta.
 decisione di approvazione dei piani diventa definitiva.
 4 Ai proprietari di fondi tenuti a chiedere un consenso secondo il capoverso 1 l’im-
 
-presa ricorda per scritto l’obbligo di chiedere, almeno una volta ogni 4 anni, il con10
-
-746.11
-
-Ordinanza
-
-senso dell’Ufficio federale per l’esecuzione dei lavori di costruzione. Le infrazioni a
+presa ricorda per scritto l’obbligo di chiedere, almeno una volta ogni 4 anni, il consenso dell’Ufficio federale per l’esecuzione dei lavori di costruzione. Le infrazioni a
 quest’obbligo si devono annunciare immediatamente all’Ufficio federale.
 Art. 27
 
@@ -869,8 +881,19 @@ pressione d’esercizio superiore a 500 000 Pa (5 bar), è necessario il consens
 dell’ufficio cantonale competente. Le condizioni da soddisfare sono regolate
 dall’articolo 27.
 
-Sezione 7:8 ...
+Sezione 7:9 …
 Art. 29 a 33
+
+9
+
+Abrogata dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+
+11
+
+746.11
+
+Impianti di trasporto in condotta
 
 Sezione 8: Organizzazione
 Art. 34
@@ -881,17 +904,6 @@ Ispettorato
 
 (ASIT) e ha una contabilità propria. I dettagli sono regolati in un contratto tra l’Ufficio federale e l’ASIT.
 2 L’Ispettorato tratta direttamente con imprese, autorità e terzi. In caso di controversie decide l’Ufficio federale.
-
-8
-
-Abrogata dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
-vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
-
-11
-
-746.11
-
-Impianti di trasporto in condotta
 
 Art. 35
 
@@ -942,7 +954,6 @@ non adempie, nonostante le ingiunzioni, l’obbligo di informare ai sensi
 dell’articolo 26 capoverso 4
 
 è punibile giusta l’articolo 45 della legge.
-
 12
 
 746.11
@@ -954,7 +965,7 @@ Art. 37
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’11 settembre 19689 sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza dell’11 settembre 196810 sugli impianti di trasporto in condotta è abrogata.
 Art. 38
 
 Disposizioni transitorie
@@ -973,7 +984,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-9
+10
 
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436,
 1991 748 art. 24 n. 2, 1993 879 all. 3 n. 15 2609, 1996 2418]
