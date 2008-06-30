@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordinanza del 30 settembre 1996 sullo statuto del personale dell'Istituto federale della proprietà intellettuale (OPer-IPI)"
 short: "OPer-IPI"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sullo statuto del personale
 dell’Istituto federale della proprietà intellettuale
 (OPer-IPI)
-del 30 settembre 1996 (Stato 1° gennaio 2008)
+del 30 settembre 1996 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 8 capoverso 1 della legge federale del 24 marzo 19951
@@ -93,7 +93,7 @@ i.
 
 modalità di disdetta del rapporto d’impiego.
 
-2 ...2
+2 …2
 3 In quanto il contratto d’assunzione e la presente ordinanza non prevedano un
 
 disciplinamento, si applica il Codice delle obbligazioni3 quale diritto pubblico della
@@ -127,9 +127,9 @@ dall’Istituto in virtù dell’articolo 9 capoverso 2.4
 
 nizzazioni professionali, nonché della prassi regionale. L’Istituto può derogarvi in
 favore degli apprendisti.
-4 Agli assegni per i figli si applicano per analogia le disposizioni della Confedera-
+4 All’assegno di custodia si applicano per analogia le disposizioni della Confedera-
 
-zione. L’Istituto può anche pagare importi superiori.
+zione. L’Istituto può anche pagare importi superiori.5
 Art. 5
 
 Componente di base
@@ -144,6 +144,7 @@ riori. Essa provvede alla parità di trattamento nella valutazione di funzioni e
 2
 3
 4
+5
 
 2
 
@@ -152,6 +153,8 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RS 220
 Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
 (RU 2002 1889).
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1891).
 
 Statuto del personale dell’Istituto federale della proprietà intellettuale
 
@@ -178,7 +181,7 @@ Componente delle prestazioni
 1 La componente delle prestazioni si determina a norma delle prestazioni dei singoli
 
 impiegati o dell’unità organizzativa interessata, o di entrambe. Essa è versata nel
-corso del primo trimestre successivo alla chiusura dell’esercizio annuale.5
+corso del primo trimestre successivo alla chiusura dell’esercizio annuale.6
 2 La direzione designa la persona abilitata a fissare nei singoli casi la componente
 
 delle prestazioni. Essa provvede alla parità di trattamento nella valutazione di prestazioni equivalenti e affinché sia tenuto adeguatamente conto di tutti i livelli.
@@ -208,7 +211,7 @@ Indennità di funzione
 
 1 Un’indennità di funzione si può convenire e corrispondere all’impiegato che assu-
 
-me temporaneamente compiti suppletivi.6
+me temporaneamente compiti suppletivi.7
 2 L’ammontare dell’indennità è determinato a norma del profilo oggettivo dei requi-
 
 siti nonché delle qualificazioni personali degli impiegati chiamati alla funzione suppletiva.
@@ -217,8 +220,8 @@ siti nonché delle qualificazioni personali degli impiegati chiamati alla funzio
 funzione. Essa provvede alla parità di trattamento nella valutazione di funzioni e
 qualificazioni equivalenti.
 
-5
 6
+7
 
 Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
 (RU 2002 1889).
@@ -252,16 +255,20 @@ delle prestazioni (art. 25).
 Sezione 3: Assicurazioni sociali
 Art. 10
 
-Previdenza professionale7
+Previdenza professionale8
 
-1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confede-
+1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confedera-
 
-razione.
+zione PUBLICA secondo le disposizioni del regolamento previdenziale per gli
+impiegati e i beneficiari di rendite della cassa di previdenza dell’IPI.9
+1bis Per il computo del salario assicurabile valgono le componenti salariali di cui
+all’articolo 4 capoverso 1 incluso l’adeguamento al rincaro annuale in virtù dell’articolo 9 capoverso 2. Non sono invece considerati salario assicurabile le indennità di
+cui all’articolo 18 capoverso 2 nonché i premi d’anzianità di servizio.10
 2 Se le condizioni quadro aziendali dell’Istituto lo richiedono, la direzione, previa
 
 approvazione del Consiglio federale e della maggioranza dei due terzi dei voti del
 personale espressi per scritto, può decidere di affiliare l’Istituto a un’altra cassa pensione.
-Art. 10a8
+Art. 10a11
 
 Organo paritetico della cassa di previdenza
 
@@ -276,19 +283,49 @@ lingue ufficiali devono essere rappresentati in modo adeguato.
 
 sione della Cassa di PUBLICA.
 
-7
 8
+9
+10
+11
 
 4
 
 Introdotto dal n. 1 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione (RS 172.220.141).
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1891).
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1891).
 Introdotto dal n. 1 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione (RS 172.220.141).
 
 Statuto del personale dell’Istituto federale della proprietà intellettuale
 
+Art. 10b12
+
 172.010.321
+
+Rendita transitoria
+
+1 Se una persona percepisce una rendita transitoria intera o una mezza rendita transi-
+
+toria, l’Istituto assume la metà dei costi per il finanziamento della rendita transitoria
+effettivamente percepita, nella misura in cui:
+a.
+
+la persona interessata ha compiuto 62 anni;
+
+b.
+
+il salario annuo determinante in caso di attività a tempo pieno non supera i
+120 000 franchi; e
+
+c.
+
+il rapporto di lavoro prima del pensionamento è durato almeno 5 anni.
+
+2 Se le condizioni definite al capoverso 1 lettere a o b non sono soddisfatte, l’Istituto
+
+partecipa ai costi nella misura del 10 per cento.
 
 Sezione 4: Fine del rapporto d’impiego
 Art. 11
@@ -336,11 +373,19 @@ di buona fede di esigere la continuazione del contratto da chi dà la disdetta.
 
 a.
 
+12
+
 l’Istituto, se ha dato la disdetta, è tenuto a versare il salario dovuto sino alla
 fine ordinaria del contratto; sono fatte salve le entrate che l’impiegato ha
 conseguito o ha intenzionalmente omesso di conseguire in altro modo;
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1891).
 
+5
+
+172.010.321
 b.
+
+Organizzazione dell’Amministrazione federale
 
 l’impiegato che ha dato la disdetta deve pieno risarcimento del danno comprovato dall’Istituto e cagionato dalla disdetta.
 
@@ -357,13 +402,6 @@ Prescrizione e perenzione
 1 Indipendentemente dalla data di cessazione del rapporto d’impiego, i crediti deri-
 
 vanti dal rapporto d’impiego si prescrivono:
-
-5
-
-172.010.321
-
-Organizzazione dell’Amministrazione federale
-
 a.
 
 in generale, decorsi cinque anni dall’esigibilità della pretesa;
@@ -409,7 +447,14 @@ servizio militare svizzero.
 3 Il salario da versare nel periodo d’impedimento al lavoro intervenuto senza colpa
 
 dell’impiegato comprende la componente di base e la componente della qualificazione; di regola la componente delle prestazioni è versata in funzione delle prestazioni sino ad allora fornite.
+
+6
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
 Art. 16
+
+172.010.321
 
 Eccezione
 
@@ -422,14 +467,7 @@ Art. 17
 Durata normale del lavoro
 
 La durata settimanale del lavoro è normalmente di 41 ore.
-
-6
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
 Art. 18
-
-172.010.321
 
 Ore supplementari
 
@@ -460,12 +498,24 @@ vacanza per anno civile.
 
 contare dall’inizio dell’anno civile in cui ne compie 50, il diritto alle vacanze è di
 cinque settimane; nell’anno civile in cui compie 60 anni, tale diritto sale a sei settimane per anno civile.
-Art. 219
+Art. 2113
 
 Congedo maternità
 
-L’impiegata ha diritto a 98 giorni di congedo maternità pagato, rispettivamente a
-quattro mesi dal 3° anno d’impiego; determinante è la data del parto. Immediatamente prima del parto l’impiegata può prendere al massimo un mese del suo congedo.
+L’impiegata ha diritto a quattro mesi di congedo maternità pagato; determinante è la
+data del parto. Se lo desidera, l’impiegata può sospendere il lavoro al massimo due
+settimane prima della data prevista per il parto.
+
+13
+
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1891).
+
+7
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
 
 Sezione 3: Protezione dalla disdetta
 Art. 22
@@ -479,20 +529,9 @@ tra parte entro la scadenza del termine di disdetta.
 
 a.
 
-9
-
 per ragioni intrinseche alla personalità dell’impiegato, in quanto tali ragioni
 non abbiano connessioni con il rapporto d’impiego e non lo pregiudichino in
 modo sostanziale;
-
-Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-
-7
-
-172.010.321
-
-Organizzazione dell’Amministrazione federale
 
 b.
 
@@ -542,14 +581,18 @@ il termine è sospeso durante il periodo di divieto e si protrae sino alla fine 
 nel quale giunge a scadenza.
 2 Periodi di divieto di disdetta sussistono:
 
-8
-
 a.
+
+8
 
 nel caso di adempimento di obblighi legali, di servizio militare volontario
 nell’esercito svizzero, di servizio volontario di protezione civile o di servizio
 nella Croce Rossa: durante il periodo dell’impedimento al lavoro nonché
 qualora tale periodo duri più di due settimane lavorative, nelle quattro settimane precedenti e seguenti;
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+172.010.321
 
 b.
 
@@ -564,10 +607,6 @@ d.
 
 nel caso di servizio nell’ambito dell’aiuto all’estero autorizzato dall’Istituto:
 durante la durata dell’impedimento al lavoro.
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
-172.010.321
 
 Sezione 4: Promovimento del personale
 Art. 24
@@ -608,18 +647,24 @@ valutazione.
 2 La direzione fissa la procedura di valutazione.
 3 In caso di divergenze gli impiegati hanno diritto di ricorrere presso la direzione.
 
+9
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
+
 Capitolo 4:
 Rapporti con la Confederazione e con terzi; rappresentanza
 del personale
 Sezione 1:
 Rapporto degli impiegati con la Confederazione e con terzi
-Art. 2610
+Art. 2614
 
 Obbligo del segreto e di fedeltà
 
 In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della
 Confederazione al segreto e alla fedeltà secondo gli articoli 20, 21 capoverso 3 e 22
-della legge del 24 marzo 200011 sul personale federale.
+della legge del 24 marzo 200015 sul personale federale.
 Art. 27
 
 Responsabilità civile e perseguimento penale
@@ -627,27 +672,12 @@ Responsabilità civile e perseguimento penale
 1 Responsabilità
 
 civile e perseguimento penale sono disciplinati dalla legge del
-14 marzo 195812 sulla responsabilità.
-
-10
-11
-12
-
-Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-RS 172.220.1
-RS 170.32
-
-9
-
-172.010.321
-
-Organizzazione dell’Amministrazione federale
+14 marzo 195816 sulla responsabilità.
 
 2 Occorre
 
 un’autorizzazione del dipartimento competente qualora l’Istituto fosse
-obbligato a sporgere denuncia penale.13
+obbligato a sporgere denuncia penale.17
 
 Sezione 2: Rapporto annuale dell’Istituto
 Art. 28
@@ -667,9 +697,28 @@ ne disciplina composizione e compiti.
 degli aventi diritti di voto. Il consiglio si compone di tre rappresentanti nominati dal
 personale e di tre rappresentanti nominati dalla direzione; il consiglio elegge nel suo
 seno un presidente.
+
+14
+15
+16
+17
+
+10
+
+Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+RS 172.220.1
+RS 170.32
+Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+
+Statuto del personale dell’Istituto federale della proprietà intellettuale
+
+172.010.321
+
 3 Il regolamento permane applicabile sino all’entrata in vigore di un nuovo regola-
 
-mento riveduto.14
+mento riveduto.18
 Art. 30
 
 Associazioni del personale
@@ -680,27 +729,10 @@ dell’Istituto; quest’ultimo può istituire a tal fine un organo adeguato.
 2 Le associazioni del personale sono autorizzate a rappresentare i loro membri per
 
 quanto attiene alla difesa degli interessi individuali.
-3 ...15
+3 …19
 4 Se la componente di base non può adeguarsi al rincaro annuale a ragione dell’an-
 
 damento degli affari o per altri motivi, le associazioni del personale vanno consultate.
-
-13
-14
-15
-
-10
-
-Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-Abrogato dal n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-Statuto del personale dell’Istituto federale della proprietà intellettuale
-
-172.010.321
 
 Capitolo 5: Protezione giuridica e procedura
 Art. 31
@@ -710,30 +742,45 @@ zione è competente per il personale; il Consiglio dell’istituto, per i membri
 direzione.
 2 La decisione soggiace a ricorso secondo le disposizioni generali sull’organizzazio-
 
-ne giudiziaria.16
+ne giudiziaria.20
 
 Capitolo 6: Disposizioni finali
-Art. 3217
+Art. 3221
+
+Disposizione transitoria della modifica del 9 aprile 2008
+
+Durante un termine transitorio di cinque anni dall’entrata in vigore integrale della
+legge del 20 dicembre 200622 su PUBLICA, l’Istituto assume la metà dei costi per il
+finanziamento della rendita transitoria (art. 10b) a partire dal compimento dei
+60 anni e indipendentemente dal salario annuo determinante.
+
+18
+19
+20
+
+21
+22
+
+Nuovo testo giusta il n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+Abrogato dal n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. II 9 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1891).
+RS 172.222.1
+
+11
+
+172.010.321
 Art. 33
+
+Organizzazione dell’Amministrazione federale
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-16
-
-17
-
-Nuovo testo giusta il n. II 9 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogato dal n. IV 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-11
-
-172.010.321
-
 12
-
-Organizzazione dell’Amministrazione federale

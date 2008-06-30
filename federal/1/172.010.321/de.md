@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV)"
 short: "IGE-PersV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über das Statut des Personals des
 Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-PersV)
-vom 30. September 1996 (Stand am 1. Januar 2008)
+vom 30. September 1996 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absatz 1 des Bundesgesetzes vom 24. März 19951 über Statut
@@ -90,7 +90,7 @@ i.
 
 Kündigungsmodalitäten.
 
-2 ...2
+2 …2
 3 Soweit der Anstellungsvertrag und diese Verordnung keine Regelung enthalten,
 
 gilt das Obligationenrecht3 als öffentliches Recht des Bundes.
@@ -123,9 +123,9 @@ generell ausgeglichenen Teuerung an.4
 
 Berufsverbände und nach der regionalen Praxis. Das Institut kann zugunsten der
 Lehrlinge davon abweichen.
-4 Bezüglich der Kinderzulage finden die Bestimmungen des Bundes sinngemässe
+4 Für die Betreuungszulage gelten die Bestimmungen des Bundes sinngemäss. Das
 
-Anwendung. Das Institut kann höhere Beiträge bezahlen.
+Institut kann höhere Beiträge bezahlen.5
 Art. 5
 
 Basiskomponente
@@ -140,6 +140,7 @@ gesetzten. Sie sorgt für die Gleichbewertung von gleichwertigen Funktionen.
 2
 3
 4
+5
 
 2
 
@@ -148,6 +149,8 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 SR 220
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 1889).
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
 
 Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
@@ -171,7 +174,7 @@ Leistungskomponente
 1 Die Leistungskomponente bestimmt sich nach der Leistung der einzelnen Ange-
 
 stellten oder der betreffenden Organisationseinheit oder nach beidem. Sie wird im
-ersten Quartal nach Abschluss des Geschäftsjahres ausbezahlt.5
+ersten Quartal nach Abschluss des Geschäftsjahres ausbezahlt.6
 2 Die Direktion bestimmt, wer im Einzelfall die Leistungskomponente festlegt. Sie
 
 sorgt für die Gleichbehandlung von gleichwertigen Leistungen und für eine angemessene Berücksichtigung aller Stufen.
@@ -201,7 +204,7 @@ Funktionszulage
 
 1 Für die vorübergehende Übernahme zusätzlicher Aufgaben kann eine Funktions-
 
-zulage vereinbart und ausbezahlt werden.6
+zulage vereinbart und ausbezahlt werden.7
 2 Ihre Höhe bestimmt sich nach Massgabe des objektiven Anforderungsprofils und
 
 der persönlichen Qualifikation der Angestellten für die jeweilige Zusatzfunktion.
@@ -209,8 +212,8 @@ der persönlichen Qualifikation der Angestellten für die jeweilige Zusatzfunkti
 
 für die Gleichbewertung von gleichwertigen Funktionen und Qualifikationen.
 
-5
 6
+7
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 1889).
@@ -246,15 +249,20 @@ passt.
 3. Abschnitt: Sozialversicherung
 Art. 10
 
-Berufliche Vorsorge7
+Berufliche Vorsorge8
 
-1 Die Angestellten des Instituts sind bei der Pensionskasse des Bundes versichert.
+1 Die Angestellten des Instituts sind bei der Pensionskasse des Bundes PUBLICA
+
+nach den Bestimmungen des Vorsorgereglements für die Angestellten und die Rentenbeziehenden des Vorsorgewerks IGE versichert.9
+1bis Als versicherbarer Lohn gelten die Lohnkomponenten nach Artikel 4 Absatz 1
+unter Einschluss der Anpassung an die Teuerung nach Artikel 9 Absatz 2. Nicht
+versichert werden Abgeltungen nach Artikel 18 Absatz 2 sowie Dienstaltersgeschenke.10
 2 Sofern es die unternehmerischen Rahmenbedingungen des Instituts erfordern, kann
 
 die Direktion mit Zustimmung des Bundesrates und der Mehrheit von zwei Dritteln
 der im schriftlichen Verfahren abgegebenen Stimmen des Personals beschliessen,
 das Institut einer anderen Pensionskasse anzuschliessen.
-Art. 10a8
+Art. 10a11
 
 Paritätisches Organ des Vorsorgewerks
 
@@ -268,20 +276,50 @@ nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit mögli
 3 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
 
 Kassenkommission von PUBLICA festgelegt.
-
-7
 8
+9
+10
+11
 
 4
 
 Eingefügt durch Anhang Ziff. 1 der V vom 2. Mai 2007 über das paritätische Organ des
 Vorsorgewerks Bund (SR 172.220.141).
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
 Eingefügt durch Anhang Ziff. 1 der V vom 2. Mai 2007 über das paritätische Organ des
 Vorsorgewerks Bund (SR 172.220.141).
 
 Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
+Art. 10b12
+
 172.010.321
+
+Überbrückungsrente
+
+1 Bezieht eine Person eine ganze oder halbe Überbrückungsrente, so übernimmt das
+
+Institut die Hälfte der Kosten zur Finanzierung der effektiv bezogenen Überbrückungsrente, wenn:
+a.
+
+die betroffene Person das 62. Altersjahr vollendet hat;
+
+b.
+
+der massgebende Jahreslohn bei Vollzeitbeschäftigung nicht mehr als
+120 000 Franken beträgt; und
+
+c.
+
+das Arbeitsverhältnis vor dem Altersrücktritt mindestens fünf Jahre gedauert
+hat.
+
+2 Sind die Voraussetzungen nach Absatz 1 Buchstabe a oder b nicht gegeben, so
+
+beteiligt sich das Institut an den Kosten zu 10 Prozent.
 
 4. Abschnitt: Beendigung des Anstellungsverhältnisses
 Art. 11
@@ -298,9 +336,11 @@ Art. 12
 
 Ordentliche Kündigung
 
-1 Während einer vereinbarten Probezeit beträgt die Kündigungsfrist mindestens sie-
+1 Während
 
-ben Kalendertage; das Anstellungsverhältnis endet am Ende einer Kalenderwoche.
+einer vereinbarten Probezeit beträgt die Kündigungsfrist mindestens
+sieben Kalendertage; das Anstellungsverhältnis endet am Ende einer Kalenderwoche.
+
 2 Nach Ablauf der Probezeit gelten für das unbefristete Anstellungsverhältnis min-
 
 destens folgende Kündigungsfristen:
@@ -326,6 +366,17 @@ Ausserordentliche Kündigung
 
 los gekündigt werden. Als wichtige Gründe gelten Umstände, welche der kündigenden Partei eine Fortsetzung des Anstellungsverhältnisses nach Treu und Glauben
 unzumutbar machen.
+12
+
+Eingefügt durch Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
+
+5
+
+172.010.321
+
+Organisation der Bundesverwaltung
+
 2 Bei ungerechtfertigter ausserordentlicher Kündigung schulden:
 
 a.
@@ -345,12 +396,7 @@ Berechnungsperiode geschuldeten Jahreslohn. Die Wiedereinstellung in einer ander
 Verwaltungseinheit des Bundes bleibt vorbehalten.
 4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
-5
-
-172.010.321
 Art. 14
-
-Organisation der Bundesverwaltung
 
 Verjährung und Verwirkung
 
@@ -397,6 +443,12 @@ ab dem 4. Anstellungsjahr für zwölf Monate.
 Gründe sind insbesondere Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, freiwilliger schweizerischer Militär- oder Zivilschutzdienst, Rotkreuzdienst oder Ausübung eines öffentlichen Amtes. Die Dauer für mehrere Verhinderungsgründe pro Anstellungsjahr wird zusammengezählt; ausgenommen ist die
 Erfüllung schweizerischen Militärdienstes.
 
+6
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
+
 3 Der
 
 während der unverschuldeten Arbeitsverhinderung zu bezahlende Lohn
@@ -415,14 +467,7 @@ Art. 17
 Normalarbeitszeit
 
 Die wöchentliche Normalarbeitszeit beträgt 41 Stunden.
-
-6
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
 Art. 18
-
-172.010.321
 
 Überstunden
 
@@ -450,13 +495,24 @@ Ferien
 
 dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch fünf Wochen; ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet
 wird, beträgt er sechs Wochen pro Kalenderjahr.
-Art. 219
+Art. 2113
 
 Mutterschaftsurlaub
 
-Weibliche Angestellte haben Anspruch auf 98 Tage, ab dem 3. Anstellungsjahr auf
-vier Monate bezahlten Mutterschaftsurlaub; massgebend ist der Zeitpunkt der Niederkunft. Die Angestellte kann davon höchstens einen Monat unmittelbar vor der
-Niederkunft beziehen.
+Weibliche Angestellte haben Anspruch auf vier Monate bezahlten Mutterschaftsurlaub; massgebend ist der Zeitpunkt der Niederkunft. Die Angestellte kann auf
+Wunsch maximal zwei Wochen vor dem errechneten Zeitpunkt der Niederkunft die
+Arbeit aussetzen.
+
+13
+
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
+
+7
+
+172.010.321
+
+Organisation der Bundesverwaltung
 
 3. Abschnitt: Kündigungsschutz
 Art. 22
@@ -468,8 +524,6 @@ Missbräuchliche Kündigung
 Ablauf der Kündigungsfrist bei der kündigenden Partei schriftlich Einsprache erheben.
 2 Die Kündigung ist namentlich missbräuchlich, wenn sei ausgesprochen wird:
 
-9
-
 a.
 
 aus Gründen, die in der Persönlichkeit der angestellten Person liegen, soweit
@@ -480,15 +534,6 @@ b.
 
 weil die angestellte Person verfassungsmässige Rechte ausübt, soweit sie
 dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
-
-Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-
-7
-
-172.010.321
-
-Organisation der Bundesverwaltung
 
 c.
 
@@ -533,14 +578,18 @@ gesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich
 zum Ende des Monats, in dem diese endet.
 2 Sperrfristen bestehen:
 
-8
-
 a.
+
+8
 
 bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem
 Militär- oder Zivilschutzdienst oder bei Rotkreuzdienst: während der Dauer
 der Arbeitsverhinderung sowie, wenn diese mehr als zwei Arbeitswochen
 beträgt, während vier Wochen davor und danach;
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.321
 
 b.
 
@@ -556,10 +605,6 @@ d.
 
 bei vom Institut bewilligten Hilfsaktionen im Ausland: während der Dauer
 der Arbeitsverhinderung.
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
 
 4. Abschnitt: Personalförderung
 Art. 24
@@ -604,38 +649,35 @@ festgehalten.
 Verhältnis zum Bund und zu Dritten; Personalvertretung
 1. Abschnitt:
 Verhältnis der Angestellten zum Bund und zu Dritten
-Art. 2610
+Art. 2614
 
 Geheimhaltungs- und Treuepflicht
 
 Die Anstellungsverträge verpflichten die Angestellten, im Verhältnis zum Bund die
 Geheimhaltungs- und Treuepflichten nach den Artikeln 20, 21 Absatz 3 und 22 des
-Bundespersonalgesetzes vom 24. März 200011 einzuhalten.
+Bundespersonalgesetzes vom 24. März 200015 einzuhalten.
+14
+15
+
+Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+SR 172.220.1
+
+9
+
+172.010.321
 Art. 27
+
+Organisation der Bundesverwaltung
 
 Haftung und strafrechtliche Verfolgung
 
 1 Die Haftung und die strafrechtliche Verfolgung richten sich nach dem Verant-
 
-wortlichkeitsgesetz vom 14. März 195812.
+wortlichkeitsgesetz vom 14. März 195816.
 2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom zuständigen Depar-
 
-tement die erforderliche Ermächtigung ein.13
-
-10
-11
-12
-
-Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-SR 172.220.1
-SR 170.32
-
-9
-
-172.010.321
-
-Organisation der Bundesverwaltung
+tement die erforderliche Ermächtigung ein.17
 
 2. Abschnitt: Berichterstattung des Instituts
 Art. 28
@@ -656,7 +698,7 @@ Stimmberechtigten erlassen. Der Rat setzt sich zusammen aus drei von der Belegsc
 seiner Mitte den Vorsitz übernimmt.
 3 Bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils vorhergehende
 
-Reglement.14
+Reglement.18
 Art. 30
 
 Personalverbände
@@ -667,17 +709,16 @@ Personalverbände
 2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung
 
 ihrer Mitglieder berechtigt.
-3 ...15
-4 Kann die Basiskomponente aufgrund des Geschäftsgangs oder anderer Gründe der
+3 …19
 
-jährlichen Teuerung nicht angepasst werden, so sind die Personalverbände zu konsultieren.
-
-13
-14
-15
+16
+17
+18
+19
 
 10
 
+SR 170.32
 Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
 Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
@@ -689,6 +730,10 @@ Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
 172.010.321
 
+4 Kann die Basiskomponente aufgrund des Geschäftsgangs oder anderer Gründe der
+
+jährlichen Teuerung nicht angepasst werden, so sind die Personalverbände zu konsultieren.
+
 5. Kapitel: Rechtsschutz und Verfahren
 Art. 31
 1 Einigen sich die Parteien im Streitfall nicht, so erlässt das Institut eine Verfügung.
@@ -696,24 +741,32 @@ Art. 31
 Zuständig ist die Direktion, für die Direktionsmitglieder der Institutsrat.
 2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.16
+über die Bundesrechtspflege.20
 
 6. Kapitel: Schlussbestimmungen
-Art. 3217
+Art. 3221
+
+Übergangsbestimmung zur Änderung vom 9. April 2008
+
+Während einer Übergangsfrist von fünf Jahren nach dem vollständigen Inkrafttreten
+des PUBLICA-Gesetzes vom 20. Dezember 200622 übernimmt das Institut die
+Hälfte der Kosten zur Finanzierung der Überbrückungsrente (Art. 10b) ab vollendetem 60. Altersjahr und unabhängig vom massgebenden Jahreslohn.
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-16
+20
 
-17
+21
+22
 
 Fassung gemäss Ziff. II 9 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
-Aufgehoben durch Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V vom 9. April 2008, in Kraft seit 1. Juli 2008
+(AS 2008 1891).
+SR 172.222.1
 
 11
 
