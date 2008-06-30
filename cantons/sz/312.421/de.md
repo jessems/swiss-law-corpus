@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.421"
 title: "Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/82023/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16642"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Organisation und Zuständigkeit
 
-###### § 1 Departement
+###### § 1[^3] Departement
 
-Das für den Vollzug zuständige Departement ist das Land- und Forstwirtschaftsdepartement.
+Das für den Vollzug zuständige Departement ist das Departement des Innern.
 
 ###### § 2 Viehinspektoratskreise
 
@@ -106,14 +106,16 @@ Der Kanton leistet Beiträge an folgende Tiergesundheitsdienste:
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-Die Weisung des Regierungsrates über das Rechnungswesen bei der Bekämpfung von Tierseuchen vom 24. Horner 1954[^3] wird aufgehoben.
+Die Weisung des Regierungsrates über das Rechnungswesen bei der Bekämpfung von Tierseuchen vom 24. Horner 1954[^4] wird aufgehoben.
 
 ###### § 13 Inkrafttreten, Veröffentlichung
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf 1. Januar 1992 in Kraft.
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf 1. Januar 1992 in Kraft.[^5]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-212.
+[^1]: GS 18-212 mit Änderung vom 17. Juni 2008 (GS 22-22k).
 [^2]: SRSZ 312.420.
-[^3]: GS 13-504.
+[^3]: Fassung vom 17. Juni 2008.
+[^4]: GS 13-504.
+[^5]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
