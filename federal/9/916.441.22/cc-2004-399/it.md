@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/399"
 title: "Ordinanza del 23 giugno 2004 concernente l'eliminazione dei sottoprodotti di origine animale (OESA)"
 short: "OESA"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20080401-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ origine animale
 916.441.22
 
 (OESA1)
-del 23 giugno 2004 (Stato 1° aprile 2008)
+del 23 giugno 2004 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 1, 10a, 22 e 53 della legge del 1° luglio 19662
@@ -56,7 +56,7 @@ male.
 
 a.
 
-...4
+…4
 
 b.
 
@@ -78,7 +78,7 @@ RS 916.40
 3
 RS 814.01
 4
-Abrogata dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Abrogata dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 1
 
@@ -152,10 +152,10 @@ domestiche. I resti alimentari sono considerati greggi finché non vengono trasf
 Nuovo testo giusta il n. II 9 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti,
 in vigore dal 1° gen. 2006 (RS 814.610).
 RS 814.610
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 RS 814.912
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -214,8 +214,8 @@ e.
 
 sostanze solide separate dalle acque reflue nei macelli per bovini, ovini e
 caprini;
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 RS 916.401
 [RU 2001 17. RU 2005 6043 art. 85 n. 1]. Vedi ora l’O del DFI del 23 nov. 2005 sulle
 derrate alimentari di origine animale (RS 817.022.108).
@@ -263,6 +263,11 @@ Art. 6
 Sottoprodotti di origine animale della categoria 3
 
 I sottoprodotti di origine animale della categoria 3 sono:
+
+16
+
+4
+
 a.
 
 carcasse di animali o parti di esse non appartenenti alle categorie 1 e 2 e che
@@ -286,19 +291,13 @@ d.
 sottoprodotti di origine animale di materiale greggio commestibile, risultanti
 dalla fabbricazione di derrate alimentari;
 
-e.17 derrate alimentari di origine animale o contenenti prodotti di origine animale, ad eccezione dei resti alimentari, che non sono più destinate al con16
-17
-
-4
-
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
 
-sumo umano ma non rappresentano un rischio per la salute umana né per
+e.17 derrate alimentari di origine animale o contenenti prodotti di origine animale, ad eccezione dei resti alimentari, che non sono più destinate al consumo umano ma non rappresentano un rischio per la salute umana né per
 quella animale;
 f.18 resti alimentari diversi da quelli menzionati all’articolo 4 lettera g (resti alimentari provenienti dalla Svizzera).
 Art. 7
@@ -349,6 +348,7 @@ Autorizzazione
 zazione.
 2 Non è necessaria un’autorizzazione per:
 
+17
 18
 
 a.
@@ -370,7 +370,8 @@ d.
 la raccolta e l’immagazzinamento intermedio dei sottoprodotti di origine
 animale provenienti dal proprio macello;
 
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 5
 
@@ -431,11 +432,11 @@ origine animale.
 
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Introdotta dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Introdotta dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -511,8 +512,8 @@ c.
 
 animali da compagnia;
 
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 7
 
@@ -591,7 +592,7 @@ masticare per animali o prodotti tecnici;
 [RU 2001 17. RU 2005 6043 art. 85 n. 1].Vedi ora l’O del DFI del 23 nov. 2005 sulle
 derrate alimentari di origine animale (RS 817.022.108).
 RS 817.021.23
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -666,12 +667,12 @@ alimentati con i prodotti seguenti:
 34
 35
 
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 RS 814.600
 RS 814.610
 RS 814.81
 RS 916.171
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 9
 
@@ -771,7 +772,7 @@ Abrogato dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2
 (RU 2006 5217).
 Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -848,8 +849,8 @@ sono essere utilizzati:
 
 Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 11
 
@@ -860,7 +861,7 @@ Agricoltura
 a.42 sottoprodotti di origine animale della categoria 3 greggi o trasformati conformemente all’allegato 4;
 b.
 
-...43
+…43
 
 c.44 dopo sterilizzazione a pressione conformemente all’allegato 4, i prodotti
 enumerati all’articolo 18 capoverso 2, a condizione che:
@@ -896,7 +897,7 @@ Art. 22
 
 Alimentazione dei pesci
 
-1 ...47
+1 …47
 2 L’articolo 21 capoversi 1 lettera a e 2 è applicabile per analogia all’alimentazione
 
 dei pesci.
@@ -910,14 +911,14 @@ dei pesci.
 
 12
 
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Abrogata dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Abrogata dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 Introdotto dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Abrogato dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Abrogato dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -928,7 +929,7 @@ Art. 23
 
 Condizioni
 
-1 ...48
+1 …48
 2 Per l’esercizio di un impianto per l’eliminazione di sottoprodotti di origine animale
 
 è necessaria un’autorizzazione del Cantone.49
@@ -978,7 +979,7 @@ Abrogato dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
 Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 Abrogati dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
 
@@ -1019,7 +1020,7 @@ cantonale.
 
 a.
 
-...55
+…55
 
 b.
 
@@ -1061,12 +1062,12 @@ dell’Ufficio federale di veterinaria»57.
 
 Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 Introdotto dal n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
 Abrogata dal n. II 2 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 Ottenibile presso l’Ufficio federale di veterinaria, 3003 Berna
 
 Eliminazione dei sottoprodotti di origine animale
@@ -1194,8 +1195,8 @@ di provvedere alla loro eliminazione, devono consegnarli al centro di raccolta d
 Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
 RS 916.307
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -1257,10 +1258,10 @@ origine animale che sono stati sottoposti a sterilizzazione a pressione non è n
 63
 64
 
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 Nuovo testo giusta il n. II 2 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2711).
-Nuovo testo giusta il n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 17
 
@@ -1351,23 +1352,23 @@ animale è abrogata.
 2 Le seguenti ordinanze sono modificate come segue:
 
 1. Ordinanza del 1° marzo 199567 sull’igiene delle carni:
-Modifica di un’espressione (art. 9, 30, 33, 38, 40, all. 1.2, 1.3) :
-...
+Modifica di un’espressione (art. 9, 30, 33, 38, 40, all. 1.2, 1.3):
+…
 Art. 4 cpv. 6 lett. b
-...
+…
 Art. 24 cpv. 1
-...
+…
 Allegato 1.1 cifre 9 e 10
-...
+…
 Disposizioni transitorie della modifica del 23 giugno 2004
-...
+…
 2. Ordinanza tecnica sui rifiuti, del 10 dicembre 199068:
 Art. 16 cpv. 2
-...
+…
 Art. 30
-...
+…
 Art. 32 cpv. 2, lett. d
-...
+…
 
 66
 67
@@ -1423,7 +1424,7 @@ La presente ordinanza entra in vigore il 1° luglio 2004.
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5217).
 RU 2008 1189
-Introdotto dal n. I dell'O del 7 mar. 2008 (RU 2008 1189).
+Introdotto dal n. I dell’O del 7 mar. 2008 (RU 2008 1189).
 
 Eliminazione dei sottoprodotti di origine animale
 
@@ -1447,17 +1448,40 @@ origine animale delle categorie 1, 2 e 3 siano identificabili e rimangano separa
 Durante il trasporto, un’etichetta applicata al veicolo, al contenitore, al
 cartone o ad altro materiale di imballaggio deve indicare chiaramente la
 categoria di sottoprodotti di origine animale. Sull’etichetta devono inoltre
-comparire le scritte:
-a. «destinato solo all’incenerimento» nel caso di sottoprodotti della categoria 1;
-b. «non destinato al consumo animale» nel caso di sottoprodotti di origine
-animale della categoria 2;
-c. «destinato all’alimentazione di (nome dello specifico gruppo di animali
-a cui il materiale è destinato)» nel caso di sottoprodotti di origine animale della categoria 1 ammessi per l’alimentazione dei carnivori
-(art. 13 cpv. 2);
-d. «non destinato al consumo umano» nel caso di sottoprodotti di origine
-animale della categoria 3.
+figurare i colori e le scritte seguenti:
+a. il colore rosso e la scritta «destinato solo all’incenerimento» nel caso di
+sottoprodotti di origine animale della categoria 1;
+b. il colore giallo e la scritta «non destinato al consumo animale» nel caso
+di sottoprodotti di origine animale della categoria 2;
+c. il colore rosso e la scritta «destinato all’alimentazione di (nome della
+categoria specifica di animali a cui è destinato il materiale)» nel caso di
+sottoprodotti di origine animale della categoria 1 ammessi per l’alimentazione degli animali carnivori (art. 13 cpv. 2);
+d. il colore verde e la scritta «non destinato al consumo umano» nel caso
+di sottoprodotti di origine animale della categoria 3.
+
+13
+
+Il materiale delle categorie 1 e 2 che viene sottoposto a una sterilizzazione a
+pressione deve essere marcato con trieptanoato di glicerina (GHT) rispettando le condizioni seguenti:
+a. il GHT deve essere aggiunto dopo che il materiale è stato igienizzato
+con una temperatura di almeno 80 °C;
+b. deve essere garantita una ripartizione uniforme del GHT;
+c. la concentrazione minima nel materiale trasformato deve essere di
+250 mg GHT per chilo di grasso.
+Se dopo la sterilizzazione a pressione il materiale trasformato viene incenerito direttamente nello stesso impianto oppure viene portato all’incenerimento mediante un sistema chiuso, la marcatura con il GHT non è necessaria.
+
+72
+
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. IV cpv. 2
+dell’O del 7 mar. 2008, in vigore dal a° lug. 2008 (RU 2008 1189)..
+
+21
+
+916.441.22
 
 2
+
+Agricoltura
 
 Veicoli e contenitori
 
@@ -1481,17 +1505,6 @@ un determinato sottoprodotto di origine animale trasformato.
 
 I contenitori per sottoprodotti di origine animale non possono essere usati
 per carcasse di animali e prodotti della macellazione destinati ad essere utilizzati come derrate alimentari.
-
-72
-
-Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5217).
-
-21
-
-916.441.22
-
-Agricoltura
 
 25
 
@@ -1523,6 +1536,12 @@ g. nome, indirizzo e numero di controllo dell’impresa di trasporto;
 h. nome, indirizzo e numero di controllo dello stabilimento di destinazione;
 i. eventualmente: tipo e procedimento di trasformazione.
 
+22
+
+Eliminazione dei sottoprodotti di origine animale
+
+916.441.22
+
 32
 
 La scheda d’accompagnamento deve essere rilasciata in almeno tre esemplari (un originale e due copie). L’originale deve accompagnare l’invio fino alla
@@ -1540,14 +1559,8 @@ d. peso del materiale;
 e. uso previsto;
 f. nome, indirizzo e numero di controllo dello stabilimento di destinazione.
 
-22
-
-Eliminazione dei sottoprodotti di origine animale
-
 4
 41
-
-916.441.22
 
 Centri di raccolta
 Sistemazione dei luoghi
@@ -1582,9 +1595,11 @@ I contenitori per il trasporto e le speciali attrezzature dei veicoli per la rac
 materiale resistente alla corrosione e facile da pulire.
 
 43
-431
 
 Pulizia e disinfezione
+
+431
+
 I centri di raccolta devono essere provvisti di installazioni per la pulizia e la
 disinfezione di locali, contenitori e apparecchiature, come pure per lavare le
 mani.
@@ -1592,6 +1607,12 @@ mani.
 432
 
 I centri di raccolta devono essere tenuti puliti e disinfettati regolarmente.
+
+23
+
+916.441.22
+
+Agricoltura
 
 433
 
@@ -1603,12 +1624,11 @@ l’intrusione di uccelli e roditori come pure per combattere gli insetti.
 I centri di raccolta devono disporre di un sistema di evacuazione delle acque
 reflue igienicamente ineccepibile.
 
-23
+24
+
+Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-
-Agricoltura
-
 Allegato 273
 (art. 18c e 24)
 
@@ -1669,15 +1689,15 @@ abbiano dimensioni superiori ad 1 mm (= lunghezza dei lati).
 
 73
 
-24
+Aggiornato dal n. II dell’O del 7 mar. 2008 (RU 2008 1189).
 
-Aggiornato dal n. II dell'O del 7 mar. 2008 (RU 2008 1189).
+25
 
-Eliminazione dei sottoprodotti di origine animale
+916.441.22
 
 13
 
-916.441.22
+Agricoltura
 
 Pulizia e disinfezione
 
@@ -1733,13 +1753,13 @@ corpi di animali infetti.
 Le acque reflue provenienti dalla zona «sporca» dell’impianto devono poter
 essere raccolte e, in caso di epizoozia, sterilizzate.
 
-25
+26
 
-916.441.22
+Eliminazione dei sottoprodotti di origine animale
 
 22
 
-Agricoltura
+916.441.22
 
 Requisiti degli impianti di incenerimento
 
@@ -1802,15 +1822,16 @@ animali tramite un sistema chiuso di condotte o tubi.
 75
 76
 
-26
-
 RS 814.600
 RS 814.600
 RS 814.81
 
-Eliminazione dei sottoprodotti di origine animale
+27
 
 916.441.22
+
+Agricoltura
+
 Allegato 377
 (art. 18c e 24)
 
@@ -1872,14 +1893,14 @@ ricontaminazione.
 
 77
 
-Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell'O
+28
+
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell’O
 del 7 mar. 2008 (RU 2008 1189).
 
-27
+Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-
-Agricoltura
 
 19
 
@@ -1937,11 +1958,11 @@ I requisiti di cui alla cifra 13 non si applicano agli impianti di produzione di
 biogas e agli impianti di compostaggio che trasformano pelli, pelami, pellicce, corna, setole, piume o peli della categoria 3 o prodotti del metabolismo.
 Una contaminazione del prodotto finito deve essere evitata mediante provvedimenti di tipo edilizio o gestionale.
 
-28
-
-Eliminazione dei sottoprodotti di origine animale
+29
 
 916.441.22
+
+Agricoltura
 
 Allegato 478
 (art. 12–15, 18a, 18c, 20 e 21 cpv. 1 e 1bis)
@@ -2002,17 +2023,18 @@ insolubili residue totali non superino lo 0,15 percento in peso.
 
 78
 
-Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell'O del
+30
+
+Aggiornato dal n. 6 dell’all. all’O del 15 nov. 2006 (RU 2006 5217) e dal n. II dell’O del
 7 mar. 2008 (RU 2008 1189).
 
-29
+Eliminazione dei sottoprodotti di origine animale
 
-916.441.22
 313
 
 32
 
-Agricoltura
+916.441.22
 
 Il grasso di animali che non sono mammiferi deve essere sottoposto ad un
 trattamento termico che garantisca la completa denaturazione di tutte le proteine.
@@ -2068,11 +2090,11 @@ esclusi dall’obbligo di sterilizzazione a pressione se prima o durante la ferm
 forma di particelle di 12 mm al massimo, a un trattamento termico con una
 temperatura interna di 70 °C.
 
-30
-
-Eliminazione dei sottoprodotti di origine animale
+31
 
 916.441.22
+
+Agricoltura
 
 344
 
@@ -2123,21 +2145,21 @@ pelli di ruminanti, devono essere prodotte in impianti riservati esclusivamente 
 intensivo, seguito da:
 a. esposizione dei materiali a un pH superiore a 11 per più di 3 ore a una
 temperatura superiore a 80 °C e successivamente ad un trattamento
-termico di oltre 140 °C per 30 minuti a una pressione maggiore di 3,6
-bar; oppure
+termico di oltre 140 °C per 30 minuti a una pressione maggiore di
+3,6 bar; oppure
 
-31
+32
 
-916.441.22
-
-Agricoltura
+Eliminazione dei sottoprodotti di origine animale
 
 b.
 
+37
+
+916.441.22
+
 esposizione dei materiali a un pH compreso tra 1 e 2, poi a un pH superiore a 11, seguita da un trattamento termico a una temperatura di
 140 °C per 30 minuti a una pressione di 3 bar.
-
-37
 
 Fosfato bicalcico
 
@@ -2179,22 +2201,23 @@ il rispetto delle seguenti norme microbiologiche:
 a. Clostridium perfringens: assenza in 1 g (campioni di materiale prelevati
 direttamente dopo il trattamento termico);
 
-32
-
-Eliminazione dei sottoprodotti di origine animale
-
-b.
-c.
-
-39a
+33
 
 916.441.22
+
+Agricoltura
+
+b.
 
 Salmonella spp.: assenza in 25 g: n=5, c=0, m=0, M=0 (campioni di
 materiale prelevati durante o al termine dell’immagazzinamento presso
 l’azienda di trasformazione);
 Enterobacteriaceae: n=5, c=2, m=10, M=300 in 1 g (campioni di materiale prelevati durante o al termine dell’immagazzinamento presso
 l’azienda di trasformazione).
+
+c.
+
+39a
 
 n
 m
@@ -2224,12 +2247,11 @@ contenuto negli altri campioni è uguale o inferiore a m.
 Resti alimentari destinati all’alimentazione animale
 I resti alimentari utilizzati come alimenti per animali devono essere sottoposti a un trattamento la cui efficacia corrisponda a quella di un riscaldamento a temperatura di ebollizione per almeno 20 minuti.
 
-33
+34
+
+Eliminazione dei sottoprodotti di origine animale
 
 916.441.22
-
-Agricoltura
-
 Allegato 5
 (art. 16 cpv. 2)
 
@@ -2278,13 +2300,14 @@ altro modo dall’ambiente circostante.
 
 79
 
-34
-
 RS 814.201
 
-Eliminazione dei sottoprodotti di origine animale
+35
 
 916.441.22
+
+Agricoltura
+
 Allegato 6
 (art. 33 cpv. 4)
 
@@ -2319,10 +2342,4 @@ Le prescrizioni necessarie per la sicurezza dell’eliminazione devono essere
 note ai collaboratori. Il responsabile dello stabilimento deve applicarle e
 verificarne l’adempimento.
 
-35
-
-916.441.22
-
 36
-
-Agricoltura
