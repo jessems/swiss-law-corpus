@@ -1,33 +1,33 @@
 ---
 jurisdiction: "VD"
 number: "810.31.1"
-title: "RÈGLEMENT fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation reconnus d'intérêt public"
+title: "RÈGLEMENT fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse des établissements médico-sociaux, des lits de type C des hôpitaux et des centres de traitement et de réadaptation, reconnus d’intérêt public, ainsi que des homes non médicalisés"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/93452/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/93464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18585"
 format: "pdf"
 ---
 
-Adopté le 18.12.2003, entrée en vigueur le 01.01.2004 - Etat au 01.04.2004 (en vigueur)
+Adopté le 07.05.2008, entrée en vigueur le 01.07.2008 - Etat au 01.07.2008 (en vigueur)
 
 RÈGLEMENT
 810.31.1
-fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des
-établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et
-des centres de traitement et de réadaptation reconnus d'intérêt public
-(RCCMS)
-du 18 décembre 2003
+fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse des
+établissements médico-sociaux, des lits de type C des hôpitaux et des centres de
+traitement et de réadaptation, reconnus d’intérêt public, ainsi que des homes non
+médicalisés
+(RCCMS )
+du 7 mai 2008
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 5 décembre 1978 sur la planification des établissements sanitaires d'intérêt public et des réseaux de soins
-(ci-après : LPFES)A
-vu la loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (ci-après
-: LVPC)B
-vu la loi du 11 décembre 1991 d'aide aux personnes recourant à l'hébergement médico-social (ci-après : LAPRHEMS)C
-vu la loi du 25 mai 1977 sur la prévoyance et l'aide sociales (ci-après : LPAS)D
-vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
+vu la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d’intérêt public (ci-après :
+LPFES) {A}
+vu la loi du 13 novembre 2007 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité
+(ci-après : LVPC) {B}
+vu la loi du 24 janvier 2006 d’aide aux personnes recourant à l’action médico-sociale (ci-après : LAPRAMS) {C}
+vu le préavis du Département de la santé et de l’action sociale (ci-après : le département)
 arrête
 
 Chapitre I
@@ -35,465 +35,484 @@ Chapitre I
 Dispositions générales
 
 Art. 1
-Champ d'application
+Champ d’application
 1
-Sont soumis au présent règlement les établissements médico-sociaux (ci-après : les établissements) et les divisions pour
-malades chroniques des hôpitaux et des centres de traitement et de réadaptation (ci-après : les divisions C), reconnus
-d'intérêt public au sens de l'article 4 de la LPFESAainsi que les entités gérant plusieurs établissements dans le cadre d'un
-regroupement.
+Sont soumis au présent règlement :
+a. les établissements médico-sociaux reconnus d’intérêt public au sens de l’article 4 LPFES ;
+b. les hôpitaux et les centres de traitement et de réadaptation reconnus d’intérêt public au sens de l’article 4 LPFES,
+dans la mesure où ils exploitent des lits de type C ;
+c. les homes non médicalisés au sens de l’article 22 LAPRAMS.
+(ci-après : les établissements).
 2
 
-Seuls les articles 1 à 5, 8 et 14 s'appliquent aux divisions C.
-
+Sont également soumis au présent règlement les entités gérant plusieurs établissements dans le cadre d’un regroupement
+(ci-après : les entités).
+3
+Est exclu du champ d’application du présent règlement le CHUV, dans la mesure où il exploite des lits de type C.
 Art. 2
 But
 1
-Le présent règlement fixe la forme et la teneur des informations comptables et financières que les établissements sont
-tenus de communiquer à l'Etat, afin de satisfaire au contrôle de l'utilisation des subventions et des aides individuelles ainsi
-qu'à l'établissement des bases économiques de la participation financière des résidents et des frais pris en compte au titre de
-la LVPCA, de la LAPRHEMSBet de la LPASC. A cette fin, il définit :
-– les règles relatives à la comptabilité des établissements, concernant en particulier le système d'information et de
-traitement automatique des données comptables et statistiques (ci-après : « reporting ») ainsi que le système de contrôle,
-d'analyse et de validation des données recueillies (ci-après : "controlling");
-– les règles relatives au contrôle des comptes des établissements;
-– les règles relatives à l'analyse des formes juridiques, économiques, comptables et fiscales des établissements;
-– pour les divisions C, ces règles tiennent compte de leur spécificité.
-
-Chapitre II
-
-Comptabilité
-
-Art. 3
-Règles générales de comptabilité
-1
-Les établissements établissent des comptes annuels et remplissent la formule de « reporting ».
+Le présent règlement fixe la forme et la teneur des informations comptables, financières et statistiques que les
+établissements et les entités sont tenus de communiquer à l’Etat, afin de satisfaire au contrôle de l’utilisation des
+subventions et des aides individuelles ainsi qu’à l’établissement des bases économiques de la participation financière des
+résidents et des frais pris en compte au titre de la LVPC et de la LAPRAMS B.
 2
-
-Les comptes annuels et la formule de « reporting » sont dressés conformément aux dispositions légales et aux principes
-comptables applicables à la forme juridique que revêt l'établissement ainsi qu'aux directives comptables édictées par le
-département.
-3
-
-Les divisions C dont la comptabilité est intégrée à celle de l'hôpital responsable, remplissent une formule de « reporting »
-adaptée.
-Art. 4
-Plan comptable
+A cette fin, il définit :
+a. les règles relatives à la comptabilité des établissements et des entités, concernant en particulier le
+système d’information et de traitement automatique des données comptables, financières et statistiques (ci-après : le
+reporting) ainsi que le système de contrôle, d’analyse et de validation des données recueillies ;
+b. les règles relatives à la révision des comptes des établissements et des entités ;
+c. les règles relatives à l’analyse, au contrôle et à la surveillance des aspects juridiques, comptables et financiers des
+établissements et des entités ;
+d. pour les homes non médicalisés, ainsi que pour les hôpitaux et les centres de traitement et de réadaptation exploitant
+des lits de type C, ces règles peuvent tenir compte de leurs spécificités.
+Art. 3
+Autorité compétente
 1
-Les établissements, les divisions C et les entités décrites à l'article 1 sont tenus d'appliquer le plan comptable élaboré par
-le département.
-Art. 5
-Directives comptables
-1
-Le département fixe annuellement les directives comptables applicables aux établissements, aux divisions C et aux entités
-décrites à l'article 1.
+Le Service des assurances sociales et de l’hébergement (ci-après : le SASH) est l’autorité d’application du présent
+règlement.
 
 810.31.1
+Chapitre II
 
 R. contrôle des comptes des établissements médico-sociaux
 
+Comptabilité et reporting
+
+Art. 4
+Principes et directives comptables
+1
+Les établissements et les entités établissent des comptes annuels et remplissent la formule de reporting à l’intention du
+SASH.
+2
+Les comptes annuels et la formule de reporting sont établis conformément aux dispositions légales et aux principes
+comptables applicables à la forme juridique que revêt l’établissement ou l’entité ainsi qu’aux directives comptables
+édictées par le SASH.
+3
+Le SASH fixe annuellement les directives comptables applicables aux établissements et aux entités.
+Art. 5
+Plan comptable
+1
+Les établissements et les entités sont tenus d’appliquer le plan comptable de référence élaboré par le SASH.
 Art. 6
-Formule de « reporting »
+Reporting
 1
-La formule de « reporting » applicable aux établissements se compose du bilan, des comptes d'exploitation,
-d'investissement et de hors exploitation, des annexes, des statistiques, notamment concernant les personnels, et de la
-déclaration d'intégralité.
+La formule de reporting applicable aux établissements et aux entités se compose :
+a. du bilan, des comptes d’exploitation, d’investissement et hors exploitation ;
+b. des annexes et des statistiques, comprenant notamment les données relatives au personnel et aux activités ;
+c. de la déclaration d’intégralité.
 2
-
-La formule de « reporting » se présente sous forme informatique, remise aux établissements. Elle peut être intégrée dans
-leurs logiciels de gestion financière et administrative. Son utilisation est obligatoire pour les établissements et les entités
-décrites à l'article 1.
+La formule de reporting se présente sous une forme informatisée. Son utilisation est obligatoire pour les établissements et
+les entités.
 3
-
-Le département examine annuellement l'opportunité de modifier la formule de « reporting ».
-
+Le SASH examine annuellement l’opportunité de modifier la formule de reporting.
 Art. 7
-Remise des documents
+Documents remis1
 1
-L'établissement doit fournir au département :
-– la formule de « reporting » et ses annexes, validée par la déclaration d'intégralité, sur support papier, dûment datée et
-munie de la signature des personnes responsables de l'établissement;
-– les comptes annuels approuvés par l'instance compétente;
-– le rapport du contrôleur sur les comptes annuels lorsqu'il est exigé par les dispositions légales en la matière;
-– la formule de « reporting », sous forme de fichier informatique.
-2
-
-Les documents requis doivent parvenir au département au plus tard le 30 juin de chaque année.
-
-3
-
-En cas de non-respect de cette échéance ou des exigences du présent règlement, le département peut réclamer la
-restitution de tout ou partie des montants versés lors de l'année en cours, conformément à l'article 25 b de la LPFESA.
+Les établissements et les entités doivent fournir au SASH :
+a. la formule de reporting et ses annexes sur support papier, validée par la déclaration d’intégralité, dûment datée et
+signée par la direction de l’établissement ou de l’entité ;
+b. les comptes annuels approuvés par l’organe suprême de l’établissement ou de l’entité ;
+c. le rapport écrit de l’organe de révision des comptes annuels, tel que défini par l’article 12 du présent règlement ;
+d. la formule de reporting sous forme de fichier informatique.
 Art. 8
-
-Formule de « reporting » spécifique aux divisions C des hôpitaux et des centres de traitement et de
-réadaptation
+Délai pour la remise des documents
 1
-Les divisions C transmettent au département un « reporting » spécifique fondé sur leurs données analytiques, comprenant
-:
-– la fiche d'identification du « reporting »;
-– les charges primaires (ou charges directes) après affectation et charges secondaires (ou charges indirectes) imputées
-après r¿partition (classe de comptes 3 et 4);
-– les produits d'exploitation (classe de comptes 6);
-– la détermination du coût complet économique;
-– la description des clés de répartition différenciées des charges secondaires ou indirectes;
-– la liste des membres du Conseil de fondation et de la direction (voir annexe I-A du « reporting »);
-– la statistique des activités (voir annexe IV du « reporting »);
-– la statistique du personnel et des salaires per capita (voir annexe V du « reporting »);
-– la déclaration d'intégralité spécifique dûment remplie.
+Les documents requis doivent parvenir au SASH au plus tard le 31 mai de chaque année.
 2
-
-Compte tenu du caractère analytique des données transmises, tous les documents requis et validés par le département
-doivent parvenir à ce dernier au plus tard le 30 septembre de chaque année.
-3
-
-En cas de non-respect de cette échéance ou des exigences du présent règlement, le département peut réclamer la
-restitution de tout ou partie des montants versés lors de l'année en cours, conformément à l'article 25 b de la LPFESA.
+En cas de cession d’un établissement en cours d’exercice, l’ancienne direction remet au SASH, une fois les comptes
+clôturés, un reporting correspondant à la période de fin d’activité.
 
 Chapitre III
 
-Contrôle des comptes
+Révision des comptes
 
 Art. 9
-Désignation et conditions
+Organe de révision
 1
-L'organe suprême de l'établissement désigne un contrôleur des comptes.
+L’organe suprême de l’établissement ou de l’entité désigne comme organe de révision un expert-réviseur agréé au sens de
+la loi sur la surveillance de la révision (LSR) et de l’ordonnance sur la surveillance de la révision (OSRev).
 2
-
-Peuvent fonctionner comme contrôleur des comptes les personnes qui ont la formation et la pratique requises.
-
-3
-
-Ont la formation requise les personnes qui :
-a. ont un diplôme d'expert-comptable;
-b. ont un diplôme étranger permettant l'exécution du contrôle légal obligatoire au sens de la huitième directive de la CEE
-ou ont un autre diplôme étranger, reconnu équivalent au diplôme fédéral d'expert-comptable, si elles justifient d'au
-moins trois années de pratique professionnelle et possèdent les connaissances nécessaires de droit suisse;
-c. ont un diplôme fédéral d'expert-fiduciaire, d'expert fiscal ou de comptable/contrôleur de gestion et au moins cinq années
-de pratique professionnelle;
-d. ont accompli des études universitaires en gestion de l'entreprise, en sciences économiques ou en droit ou une formation
-dans une école supérieure d'économie ou d'administration reconnue par la Confédération, et qui justifient d'une pratique
-professionnelle d'au moins 12 ans.
-4
-
-La pratique professionnelle prévue aux lettres b) à d) doit en particulier avoir porté sur le contrôle des comptes
-individuels, de comptes consolidés ou de comptes financiers analogues. Deux tiers au moins de la pratique professionnelle
-doivent avoir été acquis auprès d'un contrôleur remplissant les conditions de formation et de pratique requises par le présent
-article.
-5
-
-Les personnes morales et les sociétés de personnes chargées de contrôler les comptes d'un établissement veillent à ce que
-la personne qui dirige le contrôle des comptes remplisse les exigences susmentionnées.
+Lorsque l’organe de révision désigné est une entreprise de révision, la personne appelée à fournir les prestations en
+matière de révision doit elle-même être un expert-réviseur agréé.
+Art. 10
+Indépendance de l’organe de révision et incompatibilité
+1
+L’organe de révision doit être indépendant et former son appréciation en toute objectivité. A ce titre, il est tenu de
+respecter les conditions posées par l’article 728 du code des obligations (CO) Aen matière d’indépendance des
+experts-réviseurs.
+Art. 11
+Attributions
+1
+L’organe de révision s’assure chaque année :
+a. de l’exactitude de la comptabilité ;
+b. de la concordance du reporting avec la comptabilité ;
+c. de l’intégralité et de l’exactitude des informations ;
+d. de la légalité de la gestion ;
+e. du respect des prescriptions légales et réglementaires concernant l’emploi du bénéfice ;
+f. du respect des prescriptions légales et réglementaires lors de l’élaboration du reporting.
+2
+Dans le cadre de l’examen de l’affectation conforme des ressources allouées, le SASH peut décider annuellement de
+points particuliers de contrôle à examiner par l’organe de révision.
 
 Hébergement médico-social
 
 810.31.1
 
-Art. 10
-Indépendance et incompatibilités
-1
-Le contrôleur des comptes agit et intervient librement sans être influencé par l'établissement soumis à la révision, par ses
-organes responsables ou par des tiers intéressés; il jouit de toute liberté de jugement.
-2
-
-–
-–
-–
-–
-
-La fonction de contrôle d'un établissement est incompatible avec :
-la fonction d'organe, de membre d'un organe ou d'employé de l'établissement;
-le fait d'avoir directement ou indirectement une participation financière dans l'établissement;
-un lien de parenté étroit avec des membres d'un organe de l'établissement;
-le fait de participer à la tenue de la comptabilité ou à la gestion de l'établissement.
-
-3
-
-Ces motifs d'incompatibilité s'étendent à tous les dirigeants du contrôleur des comptes et aux personnes qui participent au
-contrôle.
-4
-
-Aucun employé du contrôleur des comptes ne peut être organe, membre d'un organe ou employé de l'établissement
-contrôlé.
-5
-
-Les entités qui appartiennent au même groupe que le contrôleur des comptes ou que l'établissement leur sont assimilées.
-
-Art. 11
-Attributions
-1
-Le contrôleur des comptes effectue chaque année les contrôles suivants :
-– exactitude de la comptabilité;
-– concordance de la formule de "reporting" avec la comptabilité;
-– intégralité et exactitude des informations;
-– respect des prescriptions légales et réglementaires sur l'établissement de ces documents;
-– légalité de la gestion.
 Art. 12
-Rapport de vérification des comptes annuels et de la formule de « reporting »
+Rapport et vérification des comptes
 1
-Le contrôleur établit un rapport écrit sur le résultat de ses vérifications.
+L’organe de révision établit à l’intention du SASH un rapport écrit sur le résultat de ses vérifications. Le modèle figurant
+en annexe au présent règlement est applicable.
 2
-
-Le contrôleur
-– inclut à son rapport une proposition d'approbation des comptes annuels et de la formule de « reporting » et ses annexes,
-avec ou sans réserves, ou de refus d'approbation. Pour la partie « reporting », le modèle figurant en annexe au présent
-règlement est applicable;
-– signale d'éventuelles violations de la loi, des règlements, des directives, des statuts ou des conventions en les consignant
-dans son rapport;
-– atteste de sa totale indépendance face à l'établissement contrôlé.
+Ce rapport intègre :
+a. toutes les constatations relatives aux points contrôlés en vertu de l’article 11, premier alinéa, du présent règlement ;
+b. des indications attestant de l’indépendance de l’organe de révision ;
+c. une recommandation d’approuver les comptes, avec ou sans réserves, ou de les refuser.
 3
-
-En cas de non-respect du présent règlement par le réviseur, le département peut refuser le rapport présenté et nommer un
-réviseur ad'hoc aux fins de procéder à un nouveau contrôle, aux frais de l'établissement concerné.
+Le résultat du contrôle mentionné à l’article 11, alinéa 2, du présent règlement fait l’objet d’un rapport spécifique
+documenté.
 4
-
-Le contrôleur des comptes remet chaque année son rapport à l'établissement jusqu'au 31 mai au plus tard afin que
-l'établissement puisse respecter l'échéance fixée à l'article 7.
+Si, au cours de ses vérifications, l’organe de révision constate des violations de la loi, des règlements et directives, des
+statuts ou des conventions, il est tenu de le consigner dans son rapport.
+5
+En cas de non-respect du présent règlement par l’organe de révision, le département, par l’intermédiaire du SASH, peut
+refuser le rapport présenté et nommer un organe de révision ad hoc aux fins de procéder à une nouvelle révision des
+comptes, aux frais de l’établissement ou de l’entité concernés.
 Art. 13
-Empêchement d'accomplir un mandat
+Durée de fonction de l’organe de révision
 1
-En cas d'impossibilité d'accomplir son mandat ou lorsqu'il prend fin, le contrôleur des comptes informe immédiatement le
-département.
+Sous réserve des dispositions du droit fédéral, l’organe de révision est élu pour une durée de un à trois exercices
+comptables. Son mandat prend fin avec l’approbation des derniers comptes annuels. Il peut être reconduit dans ses
+fonctions, étant précisé que la personne chargée de la révision ne peut exercer son mandat plus de six ans de suite.
+Art. 14
+Empêchement d’accomplir un mandat
+1
+En cas d’impossibilité d’accomplir son mandat ou lorsqu’il prend fin, l’organe de révision informe immédiatement le
+SASH.
 2
-
-En cas de démission, le contrôleur des comptes en indique les motifs par écrit à l'organe suprême de l'établissement; il
-transmet une copie de ce courrier au département.
+En cas de démission, l’organe de révision en indique les motifs par écrit à l’organe suprême de l’établissement ou de
+l’entité ; il transmet une copie de ce courrier au SASH.
 3
-
-En cas de révocation du contrôleur des comptes par l'organe suprême de l'établissement, ce dernier en indique les motifs
-par écrit au contrôleur des comptes et transmet une copie de ce courrier au département.
+En cas de révocation de l’organe de révision par l’organe suprême de l’établissement ou de l’entité, ce dernier en indique
+les motifs par écrit audit organe et transmet une copie de ce courrier au SASH.
 
 Chapitre IV
 
-Analyses des formes juridiques, économiques, comptables et fiscales des
-établissements, des divisions C et des entités
+Analyse, contrôle et surveillance des aspects juridiques, économiques, comptables et
+financiers des établissements et entités
 
-Art. 14
+Art. 15
 Portée de l'analyse
 1
-Une analyse approfondie de chaque établissement, divisions C et entités est menée par le département. A cet effet, ils ont
-l'obligation de produire toutes les pièces utiles à l'appréciation juridique, économique, comptable et fiscale de leur situation
-en application des articles 25 et suivants de la LPFESA, de la LVPCB, de la LAPRHEMSCet de la LPASD.
+Le département, par l’intermédiaire du SASH, peut mener une analyse approfondie de chaque établissement et entité.
+Cette analyse a pour objectif de contrôler le respect des directives, du cadre conventionnel et de la législation applicables,
+ainsi que de déterminer les conditions à respecter par les établissements et les entités.
 2
-
-L'analyse a notamment pour objectif de déterminer les conditions à respecter par les établissements , les divisions C et les
-entités et de contrôler le respect des directives, du cadre conventionnel et de la législation applicables dans les domaines
-suivants :
-a. les formes juridiques;
-b. la séparation des patrimoines privés et d'exploitation (détermination des actifs et passifs d'exploitation);
-c. le financement, en particulier pour vérifier l'affectation conforme des montants alloués directement ou indirectement par
-les assurances ou régimes sociaux;
-d. la rémunération maximum des fonds propres investis dans les établissements revêtant une forme juridique à but lucratif;
-e. l'organisation de l'établissement, en particulier pour les éléments qui concernent le personnel.
-
-810.31.1
-
-R. contrôle des comptes des établissements médico-sociaux
-
-3
-
-Le département est habilité, si nécessaire, à procéder au sein des établissements , des divisions C et des entités à la
-vérification des données comptables et financières.
-4
-
-Pour le surplus, le département émet des directives de mise en oeuvre; il peut recourir à des appuis extérieurs.
+A cet effet, les établissements et entités ont l’obligation de produire toutes les pièces utiles à l’appréciation juridique,
+économique, comptable et financière de leur situation en application de la LPFES A, de la LVPC et de la LAPRAMS C.
+Art. 16
+Contrôle et surveillance
+1
+Le SASH est habilité à procéder au sein des établissements et des entités à la vérification des données comptables,
+financières et statistiques.
+2
+A cet effet, toute activité ou prestation de soins et socio-hôtelière, y compris sous-traitée, couverte par la LPFES A,
+financée directement ou indirectement par les assurances sociales ou les régimes sociaux, et délivrée par un établissement
+ou une entité, peut faire également l’objet d’une analyse approfondie dans les limites du présent règlement.
+Art. 17
+Mise en oeuvre
+1
+Le SASH peut émettre des directives de mise en œuvre ; il est habilité à recourir à des appuis extérieurs.
+Art. 18
+Comptabilité analytique
+1
+Conformément à l’article 15 de l’ordonnance sur le calcul des coûts et le classement des prestations par les hôpitaux et les
+établissements médico-sociaux dans l’assurance maladie (OCP) du 3 juillet 2002 A, les établissements et les entités
+fournissent au SASH leur statistique des prestations et leur comptabilité analytique.
 
 Chapitre V
 
+Sanctions
+
+Art. 19
+Sanctions
+1
+En cas de non-respect du présent règlement, et notamment de l'échéance prévue à l'article 8, le département peut exiger la
+restitution de tout ou partie de la participation financière accordée à un établissement sanitaire d’intérêt public,
+conformément à l’article 32f de la LPFES A.
+
+810.31.1
+Chapitre VI
+
+R. contrôle des comptes des établissements médico-sociaux
+
 Dispositions transitoires et finales
 
-Art. 15
-Comptabilité analytique
+Art. 20
+Applicabilité du règlement
 1
-Conformément à l'article 15 de l'ordonnance sur le calcul des coûts et le classement des prestations par les hôpitaux et les
-établissements médico-sociaux dans l'assurance maladie (OCP) du 3 juillet 2002A, les établissements fournissent au
-département leur statistique des prestations et leur comptabilité analytique.
-Art. 16
+Le présent règlement est applicable dès l’exercice comptable qui commence le 1er janvier 2008.
+2
+Le règlement du 18 décembre 2003 fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse
+des établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et des centres de traitement et de
+réadaptation reconnus d’intérêt public est applicable à l’exercice 2007.
+Art. 21
 Abrogation
 1
-Le règlement du 12 avril 2000 fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des
-établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et des centres de traitement et de
-réadaptation reconnus d'intérêt public est abrogé.
-Art. 17
+Le règlement du 18 décembre 2003 fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse
+des établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et des centres de traitement et de
+réadaptation reconnus d’intérêt public est abrogé.
+Art. 22
 Entrée en vigueur
 1
-Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
-janvier 2004.
+Le département est chargé de l’exécution du présent règlement qui entre en vigueur le 1er juillet 2008.
 
-Retour
+ANNEXE AU RÈGLEMENT DU 07 MAI 2008
+Rapport d’audit selon l’article 12 du RCCMS à l’intention du SASH sur les
+vérifications au sens de l’article 11 du RCCMS
+de l’EMS…….
 
-Table des matières > Aucun résultat
+Conformément au mandat qui nous a été confié et agissant en tant qu’organe de révision,
+nous avons vérifié selon les attributions de l’article 11 du RCCMS la formule de reporting et
+ses annexes ci-jointes pour l’exercice xxxx comprenant……
 
-Aucun résultat
+Responsabilité du Conseil de fondation/Organe suprême/Direction
+La responsabilité de l’établissement de la formule de reporting et ses annexes conformément
+aux dispositions légales et règlementaires, de l’intégralité et de l’exactitude des informations
+et de la gestion, incombe à l’organe suprême de l’EMS ……. La direction est responsable de
+l’application des lois et méthodes comptables définies dans la Directive entrée en vigueur le
+1er janvier 2008 1) ainsi que des estimations comptables adéquates.
 
-Tableau des modifications (RCCMS)
+Responsabilité de l’organe de révision
+Notre responsabilité consiste, sur la base de notre audit, à émettre une opinion sur la
+formule de reporting et ses annexes, leur concordance avec la comptabilité. Nous avons
+effectué notre audit conformément aux Normes d’audit suisses. Ces normes requièrent de
+planifier et réaliser l’audit de telle manière à obtenir une assurance raisonnable que la
+formule de reporting et ses annexes ne contiennent pas d’anomalies significatives.
+Un audit inclut la mise en œuvre de procédures de vérification en vue de recueillir des
+éléments probants concernant les valeurs et les autres informations contenues dans la
+formule de reporting et ses annexes. Le choix des procédures de vérification relève du
+jugement de l’auditeur. Ceci inclut l’évaluation des risques que les comptes annuels puissent
+contenir des anomalies significatives résultant de fraudes ou d’erreurs. Lors de l’évaluation
+de ces risques, l’auditeur prend en compte le système de contrôle interne, pour autant que
+celui-ci soit déterminant pour l’établissement de la formule de reporting et ses annexes, afin
+de définir les procédures de vérification adaptées aux circonstances et non pas dans le but
+d’exprimer une opinion sur l’efficacité de celui-ci. En outre, l’audit comprend une évaluation
+de l’adéquation des méthodes comptables appliquées en conformité avec la Directive, du
+caractère plausible des estimations comptables effectuées ainsi qu’une appréciation de la
+présentation de la formule de reporting et ses annexes dans leur ensemble. La vérification
+de la gestion consiste à constater si les dispositions légales et réglementaires concernant
+l'organisation et l'administration sont respectées. Nous estimons que les éléments probants
+recueillis constituent une base suffisante et adéquate pour former notre opinion d’audit.
+
+AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
+
+Page 1/2
+
+Opinion d’audit
+Selon notre appréciation, la comptabilité, la formule de reporting et ses annexes, la gestion
+sont conformes à la loi suisse, aux statuts, aux règlements et à la Directive.
+
+Rapport sur d’autres dispositions légales
+Nous attestons que nous remplissons les exigences légales d’agrément conformément à la
+loi sur la surveillance de la révision (LSR) et d’indépendance (art. 69b al. 3 CC en relation
+avec l’art. 728 CO) et qu’il n’existe aucun fait incompatible avec notre indépendance.
+En outre, nous attestons que la proposition relative à l’emploi du bénéfice est conforme à la
+loi suisse, aux statuts et à la Directive et recommandons d’approuver la formule de reporting
+et ses annexes qui vous sont soumises présentant une perte/un bénéfice de CHF ………..
+Le compte perte/bénéfice reporté(e) s’élève à CHF ………. après affectation du résultat. Au
+31 décembre 20.., le montant des fonds propres s’élève à CHF……….
+
+Fiduciaire EMS
+[Signature de l’organe de révision]
+[Mention du réviseur responsable, yc l’indication de son agrément]
+[Lieu et date]
+[Adresse de l’organe de révision]
+
+Annexes :
+• Formule de reporting et ses annexes au 31 décembre 20…
+
+1) Directive règlementant l’information financière, sociale et des activités ainsi que les principes
+comptables et les qualifications et l’indépendance du contrôleur des comptes relatifs à la formule de
+reporting des comptes des EMS, des homes non médicalisés (HNM), des divisions (LITS C) pour
+malades chroniques des hôpitaux et des centres de traitement et de réadaptation (CTR) reconnues
+d’intérêt public
+
+AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
+
+Page 2/2
+
+en vigueur
+Etat au 01.07.2008
+
+Tableau des modifications ( RCCMS )
 
 810.31.1
 
-en vigueur
-Etat au 01.04.2004
+Règlement fixant les normes relatives à la comptabilité, au contrôle
+des comptes et à l’analyse des établissements médico-sociaux, des
+lits de type C des hôpitaux et des centres de traitement et de
+réadaptation, reconnus d’intérêt public, ainsi que des homes non
+médicalisés (RCCMS )
 
-lien vers actes liés
+810.31.1-01
 
-Règlement fixant les normes relatives à la comptabilité, au contrôle des
-comptes et à l'analyse des établissements médico-sociaux et des divisions
-pour malades chroniques des hôpitaux et des centres de traitement et de
-réadaptation reconnus d'intérêt public (RCCMS)
-lien vers acte en vigueur
-
-du 18.12.2003
-
-810.31.1-99
-
-(RA/FAO 2003 902)
-
-acte abrogé le 07.05.2008
-
-lien vers version 99
-
-Art.
-
-Alinéa(s)
-
-Entrée en vigueur le 01.01.2004
+du 07.05.2008
 
 (RA/FAO 13.05.2008)
-lien vers texte FAO
-
-En vigueur le
 
 ev le 01.07.2008
 
-(RA/FAO 2003 902)
-
 (RA/FAO 13.05.2008)
 
+modif. en
+bloc le 26.04.2017
+
+(RA/FAO 16.05.2017)
+
+ev le 01.07.2017
+
+(RA/FAO 16.05.2017)
+Actes liés
+
+Ce règlement fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017).
+Art.
+7
+
+Alinéa(s)
+1 a-c
+
+7
+7
+
+En vigueur le
+
 Etat
+Modification
+
+historique
+
+1d
+
+Abrogation
+
+historique
+
+2
+
+Introduction
+
+historique
 
 810.31.1
 
-Tableau des commentaires (RCCMS)
+Tableau des commentaires (RCCMS )
 
 en vigueur
 
 lien vers acte en vigueur
 
 Règlement fixant les normes relatives à la comptabilité, au contrôle des
-comptes et à l'analyse des établissements médico-sociaux et des divisions
-pour malades chroniques des hôpitaux et des centres de traitement et de
-réadaptation reconnus d'intérêt public (RCCMS)
-du 18.12.2003
-Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+comptes et à l’analyse des établissements médico-sociaux, des lits de type C
+des hôpitaux et des centres de traitement et de réadaptation, reconnus d’intérêt
+public, ainsi que des homes non médicalisés (RCCMS )
+du 07.05.2008
 
-Art. 1
+Art. 2 lien vers article
+Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
 
-lien vers article
+Art. 10 lien vers article
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
-Comm. A :
+Art. 15 lien vers article
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt public
+(RSV 810.01)
+Comm. C : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
-Art. 2
+Art. 16 lien vers article
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt public
+(RSV 810.01)
 
-lien vers article
+Art. 18 lien vers article
+Comm. A : Ordonnance du 03.07.2002 sur le calcul des coûts et le classement des prestations par les hôpitaux
+et les établissements médico-sociaux dans l'assurance-maladie (RS 832.104)
 
-Comm. A :
-Comm. B :
-Comm. C :
+Art. 19 lien vers article
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt public
+(RSV 810.01)
 
-Art. 7
+ANNEXE AU RÈGLEMENT DU 07 MAI 2008
+Rapport d’audit selon l’article 12 du RCCMS à l’intention du SASH sur les
+vérifications au sens de l’article 11 du RCCMS
+de l’EMS…….
 
-lien vers article
+Conformément au mandat qui nous a été confié et agissant en tant qu’organe de révision,
+nous avons vérifié selon les attributions de l’article 11 du RCCMS la formule de reporting et
+ses annexes ci-jointes pour l’exercice xxxx comprenant……
 
-Comm. A :
+Responsabilité du Conseil de fondation/Organe suprême/Direction
+La responsabilité de l’établissement de la formule de reporting et ses annexes conformément
+aux dispositions légales et règlementaires, de l’intégralité et de l’exactitude des informations
+et de la gestion, incombe à l’organe suprême de l’EMS ……. La direction est responsable de
+l’application des lois et méthodes comptables définies dans la Directive entrée en vigueur le
+1er janvier 2008 1) ainsi que des estimations comptables adéquates.
 
-Art. 8
+Responsabilité de l’organe de révision
+Notre responsabilité consiste, sur la base de notre audit, à émettre une opinion sur la
+formule de reporting et ses annexes, leur concordance avec la comptabilité. Nous avons
+effectué notre audit conformément aux Normes d’audit suisses. Ces normes requièrent de
+planifier et réaliser l’audit de telle manière à obtenir une assurance raisonnable que la
+formule de reporting et ses annexes ne contiennent pas d’anomalies significatives.
+Un audit inclut la mise en œuvre de procédures de vérification en vue de recueillir des
+éléments probants concernant les valeurs et les autres informations contenues dans la
+formule de reporting et ses annexes. Le choix des procédures de vérification relève du
+jugement de l’auditeur. Ceci inclut l’évaluation des risques que les comptes annuels puissent
+contenir des anomalies significatives résultant de fraudes ou d’erreurs. Lors de l’évaluation
+de ces risques, l’auditeur prend en compte le système de contrôle interne, pour autant que
+celui-ci soit déterminant pour l’établissement de la formule de reporting et ses annexes, afin
+de définir les procédures de vérification adaptées aux circonstances et non pas dans le but
+d’exprimer une opinion sur l’efficacité de celui-ci. En outre, l’audit comprend une évaluation
+de l’adéquation des méthodes comptables appliquées en conformité avec la Directive, du
+caractère plausible des estimations comptables effectuées ainsi qu’une appréciation de la
+présentation de la formule de reporting et ses annexes dans leur ensemble. La vérification
+de la gestion consiste à constater si les dispositions légales et réglementaires concernant
+l'organisation et l'administration sont respectées. Nous estimons que les éléments probants
+recueillis constituent une base suffisante et adéquate pour former notre opinion d’audit.
 
-lien vers article
+AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
 
-Comm. A :
+Page 1/2
 
-Art. 14
+Opinion d’audit
+Selon notre appréciation, la comptabilité, la formule de reporting et ses annexes, la gestion
+sont conformes à la loi suisse, aux statuts, aux règlements et à la Directive.
 
-lien vers article
+Rapport sur d’autres dispositions légales
+Nous attestons que nous remplissons les exigences légales d’agrément conformément à la
+loi sur la surveillance de la révision (LSR) et d’indépendance (art. 69b al. 3 CC en relation
+avec l’art. 728 CO) et qu’il n’existe aucun fait incompatible avec notre indépendance.
+En outre, nous attestons que la proposition relative à l’emploi du bénéfice est conforme à la
+loi suisse, aux statuts et à la Directive et recommandons d’approuver la formule de reporting
+et ses annexes qui vous sont soumises présentant une perte/un bénéfice de CHF ………..
+Le compte perte/bénéfice reporté(e) s’élève à CHF ………. après affectation du résultat. Au
+31 décembre 20.., le montant des fonds propres s’élève à CHF……….
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Fiduciaire EMS
+[Signature de l’organe de révision]
+[Mention du réviseur responsable, yc l’indication de son agrément]
+[Lieu et date]
+[Adresse de l’organe de révision]
 
-Art. 15
+Annexes :
+• Formule de reporting et ses annexes au 31 décembre 20…
 
-lien vers article
+1) Directive règlementant l’information financière, sociale et des activités ainsi que les principes
+comptables et les qualifications et l’indépendance du contrôleur des comptes relatifs à la formule de
+reporting des comptes des EMS, des homes non médicalisés (HNM), des divisions (LITS C) pour
+malades chroniques des hôpitaux et des centres de traitement et de réadaptation (CTR) reconnues
+d’intérêt public
 
-Comm. A :
+AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
 
-ANNEXE
-Rapport du contrôleur des comptes de l’EMS XY au Département de la
-santé et de l’action sociale
-En notre qualité de contrôleur des comptes, nous avons vérifié la comptabilité, les
-comptes annuels (bilan et compte de profits et pertes et annexes), la formule de reporting
-et ses annexes ainsi que la légalité de la gestion de l’EMS XY pour l’exercice arrêté au
-31 décembre 2XXX.
-La responsabilité de l’établissement des comptes annuels, de la formule de reporting et
-ses annexes ainsi que la gestion incombe à l’organe supérieur de l’EMS, alors que notre
-mission consiste à vérifier ces comptes et cette formule et à émettre une appréciation les
-concernant. Nous attestons que nous remplissons les exigences de qualification et
-d’indépendance prévues notamment par le règlement du Conseil d’Etat du xx.xx.2003
-fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse des
-établissements médico-sociaux et des divisions pour malades chroniques des hôpitaux et
-des centres de traitement et de réadaptation reconnus d’intérêt public.
-Notre révision a été effectuée conformément à la mission du contrôleur des comptes
-définie dans les directives comptables en vigueur et dans les dispositions du présent
-règlement ainsi que selon les normes de la profession en Suisse. Ces dispositions
-requièrent de planifier et de réaliser la vérification de manière telle que des anomalies
-significatives dans les comptes annuels et dans la formule de reporting et ses annexes
-puissent être constatées avec une assurance raisonnable. Nous avons révisé les postes des
-comptes annuels, les rubriques de la formule de reporting et ses annexes ainsi que les
-indications fournies dans ceux-ci en procédant à des analyses et à des examens par
-sondages. En outre, nous avons apprécié la manière dont ont été appliquées les règles
-relatives à la présentation des comptes annuels, les directives relatives à l’établissement
-de la formule de reporting et ses annexes, les décisions significatives en matière
-d’évaluation ainsi que la présentation des comptes annuels dans leur ensemble. La
-vérification de la légalité de la gestion consiste à constater si les dispositions légales et
-réglementaires concernant l’organisation, l’administration et l’utilisation des subsides,
-des aides individuelles de l’Etat ainsi que des versements effectués par les pensionnaires
-de l’établissement sont respectées. Nous estimons que notre contrôle constitue une base
-suffisante pour former notre opinion.
-Selon notre appréciation, la comptabilité, les comptes annuels et la formule de reporting
-et ses annexes ainsi que la gestion sont conformes à la loi, au règlement et aux directives
-en vigueur et aux statuts de l’établissement.
-Nous recommandons d’approuver les comptes annuels qui vous sont soumis présentant
-une perte/bénéfice de Fr. XXX.--. Le compte perte/bénéfice reporté s’élève à Fr. XXX.-après affectaction du résultat de l’exercice. Au 31 décembre 2XXX, le montant des fonds
-propres s’élève à Fr. XXX.--.
-Lausanne, le …
-Fiduciaire XY
-
-1
-
-Annexes
-Formule de reporting au 31 décembre 2XXX
-Annexe I
-Informations complémentaires
-Annexe II
-Immobilisations corporelles, incorporelles ou financières
-Annexe III
-Provisions et réserves
-Annexe IV
-Statistique des activités
-Annexe V
-Statistique du personnel et des salaires
-Annexe VI
-
-Réserves latentes
-
-Annexe VII
-
-Frais et prestations privés de l’exploitant
-
-Annexe VIII
-
-Déclaration d’intégralité
-
-2
+Page 2/2
