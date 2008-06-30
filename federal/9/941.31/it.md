@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Legge federale del 20 giugno 1933 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Legge sul controllo dei metalli preziosi, LCMP)"
 short: "LCMP"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080601-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-345_357_401-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ e in lavori di metalli preziosi
 941.31
 
 (Legge sul controllo dei metalli preziosi, LCMP)1
-del 20 giugno 1933 (Stato 1° giugno 2008)
+del 20 giugno 1933 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 31bis capoverso 2, 31sexies e 34ter lettera g della Costituzione
-federale2;3
+visti gli articoli 31bis capoverso 2, 31sexies e 34ter lettera g
+della Costituzione federale2;3
 decreta:
 
 Capo primo: Definizioni
@@ -555,13 +555,14 @@ della dogana, vengono rispediti all’estero, non sdoganati, con documenti di tr
 
 nali si applicano per analogia gli articoli 20, 21 e 22 capoverso 2.32
 Art. 22a33
-Annuncio
-di invii sospetti
+Denuncia di
+merci sospette
 
-Se l’Ufficio centrale ha il sospetto che un marchio d’artefice o un
-marchio di fusione o verifica di un terzo sia stato apposto illecitamente
-su merci importate, esportate o in transito o sia stato imitato o che vi
-sia violazione delle disposizioni sulla protezione della proprietà intellettuale, esso ne informa la persona lesa. L’invio può essere trattenuto.
+Se ha il sospetto che un marchio d’artefice o un marchio di fusione o
+verifica di un terzo sia stato apposto illecitamente su merci importate,
+esportate o in transito o sia stato imitato o che vi sia violazione delle
+disposizioni sulla protezione della proprietà intellettuale, l’Ufficio
+centrale ne informa la persona lesa. Le merci possono essere trattenute.
 Art. 2334
 
 Divieto del
@@ -574,6 +575,7 @@ ambulante
 31
 32
 33
+
 34
 
 È vietato il commercio ambulante di lavori sottoposti alla presente
@@ -584,7 +586,8 @@ delle indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
 Nuovo testo giusta il n. 19 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 Introdotto dall’art. 75 n. 2 della LF del 28 ago. 1992 sulla protezione dei marchi e delle
-indicazioni di provenienza, in vigore dal 1° apr. 1993 (RS 232.11).
+indicazioni di provenienza (RS 232.11). Nuovo testo giusta il n. 6 dell'all. alla LF del
+22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551 2567; FF 2006 1).
 Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 1995
 (RU 1995 3102 3109; FF 1993 II 929).
 
@@ -594,8 +597,7 @@ Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° ago. 199
 
 Commercio
 
-Capo quarto:
-Fabbricazione di prodotti della fusione35
+Capo quarto: Fabbricazione di prodotti della fusione35
 Art. 2436
 Fabbricazione di
 prodotti della
@@ -916,8 +918,7 @@ Metalli preziosi – LF
 3I
 
 saggiatori rispondono di ogni danno derivante da loro colpa o
-negligenza nell’esercizio della loro attività. Resta riservato l’articolo
-38 capoverso 4.
+negligenza nell’esercizio della loro attività. Resta riservato l’articolo 38 capoverso 4.
 Art. 41
 
 Saggiatori del
