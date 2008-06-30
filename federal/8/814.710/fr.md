@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)"
 short: "ORNI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection contre le rayonnement non ionisant
 (ORNI)
-du 23 décembre 1999 (Etat le 1er janvier 2008)
+du 23 décembre 1999 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 12, al. 2, 13, al. 1, 16, al. 2, 38, al. 3 et 39, al. 1, de la loi
@@ -442,12 +442,20 @@ coordination.
 2 L’autorité de coordination se fonde sur les principes de la coordination de la loi du
 
 22 juin 1979 sur l’aménagement du territoire.
+Art. 19a5
+
+Géoinformation
+
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation6.
 
 Section 2
 
 Disposition transitoire et entrée en vigueur
 
-Art. 205
+Art. 207
 Art. 21
 
 Entrée en vigueur
@@ -455,7 +463,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er février 2000.
 
 5
+6
+7
 
+Introduit par le ch. 12 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
 Abrogé par le ch. IV 34 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
@@ -465,7 +478,7 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Protection de l'équilibre écologique
 
-Annexe 16
+Annexe 18
 (art. 4, 6, 8, al. 1, 9, 11, 12 et 16)
 
 Limitation préventive des émissions
@@ -515,7 +528,7 @@ phase externes.
 
 conducteurs, de l’ordre des phases ou du mode d’exploitation déterminant.
 
-6
+8
 
 8
 
@@ -720,7 +733,7 @@ Installations électriques domestiques
 Champ d’application
 
 Les dispositions du présent chiffre s’appliquent aux installations domestiques au
-sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques7, à
+sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques9, à
 l’exclusion du matériel électrique à connexion fixe ainsi que du matériel électrique
 stationnaire connecté par l’intermédiaire d’une prise.
 
@@ -759,7 +772,7 @@ Définitions
 
 1 Par installation, on entend les installations de ligne de contact au sens de l’art. 3 de
 l’ordonnance du 5 décembre 1994 sur les installations électriques des chemins de
-fer8 ainsi que les conducteurs de retour du courant de traction.
+fer10 ainsi que les conducteurs de retour du courant de traction.
 2 Par modification, on entend une extension du nombre de voies.
 
 53
@@ -769,8 +782,8 @@ Mode d’exploitation déterminant
 Par mode d’exploitation déterminant on entend la circulation selon l’horaire des
 trains assurant le trafic voyageurs et le trafic marchandises.
 
-7
-8
+9
+10
 
 12
 
@@ -1102,7 +1115,7 @@ BG,f (µT)
 
 40 000
 
-–9
+–11
 
 2
 
@@ -1236,7 +1249,7 @@ f
 
 f est la fréquence exprimée dans l’unité qui figure dans la première colonne du tableau.
 
-9
+11
 
 18
 
@@ -1373,7 +1386,7 @@ intensité
 de champ
 électrique
 
-–10
+–12
 
 Intensité de
 champ
@@ -1445,7 +1458,7 @@ de champ
 de champ
 magnétique
 
-10
+12
 
 Prescription de sommation
 
@@ -1544,7 +1557,7 @@ d’impulsion
 
 6 minutes
 
-– 11
+– 13
 
 La sommation est toujours effectuée dans le domaine de fréquence indiqué près du
 symbole de sommation pour toutes les fréquences f qui sont présentes simultanément
@@ -1583,7 +1596,7 @@ IB,G,f
 valeur limite d’immissions pour la valeur efficace du courant de contact en
 mA à la fréquence f selon le ch. 13
 
-11
+13
 
 La valeur efficace la plus élevée est déterminante (art. 14, al. 5)
 
