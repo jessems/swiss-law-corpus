@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "135.11"
 title: "Tarif der Gerichtskosten in Zivilsachen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21595/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/21596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4924"
 format: "pdf"
 ---
@@ -92,7 +92,7 @@ Stempelund
 Einregistrierungsgebühren, welche durch die Gerichtsschreiberei
 vorgeschossen werden.
 2 Die Reiseentschädigungen der Richter und der Gerichtsmitarbeiter sind
-zu 65 Rappen pro Kilometer des kürzesten Weges zu berechnen, sofern der
+zu 70 Rappen pro Kilometer des kürzesten Weges zu berechnen, sofern der
 2
 
 Gerichtskosten in Zivilsachen – T

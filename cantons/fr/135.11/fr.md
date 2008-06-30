@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "135.11"
 title: "Tarif der Gerichtskosten in Zivilsachen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21595/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/21596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4924"
 format: "pdf"
 ---
@@ -35,7 +35,6 @@ b) les émoluments du greffe ;
 c) les débours, y compris les droits dus à l’Etat et fixés par les lois
 spéciales.
 3 Les dispositions du droit fédéral ou des conventions intercantonales en
-
 matière de tarif sont réservées, de même que les dispositions de la
 législation cantonale spéciale.
 Art. 2
@@ -82,9 +81,9 @@ indemnités à verser aux juges et aux collaborateurs de l’ordre judiciaire
 pour les déplacements nécessités par des actes de procédure, les droits de
 timbre et d’enregistrement avancés par le greffe.
 2 Les indemnités de déplacement des juges et des collaborateurs de l’ordre
-judiciaire sont calculées à raison de 65 centimes par kilomètre parcouru
-par le trajet le plus direct, si l’intéressé utilise sa voiture privée, ou selon
-les tarifs effectifs, s’il utilise un autre moyen de transport.
+judiciaire sont calculées à raison de 70 centimes par kilomètre parcouru
+par le trajet le plus direct si l’intéressé utilise sa voiture privée ou selon les
+tarifs effectifs s’il utilise un autre moyen de transport.
 3 L’indemnité de subsistance des juges et collaborateurs de l’ordre
 judiciaire, en cas de déplacement en cours de procédure, est de 23 francs
 par repas. Cette indemnité ne peut être cumulée avec celle qui est prévue
