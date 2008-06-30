@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.111"
 title: "Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen"
 lang: "de"
-version: "1994-12-01"
-source: "https://www.lexfind.ch/tolv/82792/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf-layout"
 ---
@@ -120,9 +120,9 @@ Der Verwalter führt das Rechnungswesen und besorgt die Liegenschaftsverwaltung 
 
 <sup>2</sup> Der Regierungsrat setzt mit besonderen Beschlüssen die wöchentlichen Pflichtstunden sowie deren Kompensation fest.
 
-###### § 12 2. Fortbildung
+###### § 12[^4] 2. Fortbildung
 
-<sup>1</sup> Das Erziehungsdepartement organisiert Fortbildungskurse für Mittelschullehrer in Zusammenarbeit mit dem kantonalen Mittelschullehrerverband oder ermöglicht diesen die Teilnahme an ausserkantonalen Kursen. Es kann sie zur Teilnahme verpflichten.
+<sup>1</sup> Das Bildungsdepartement organisiert Fortbildungskurse für Mittelschullehrer in Zusammenarbeit mit dem kantonalen Mittelschullehrerverband oder ermöglicht diesen die Teilnahme an ausserkantonalen Kursen. Es kann sie zur Teilnahme verpflichten.
 
 <sup>2</sup> Den Lehrern kantonaler Mittelschulen werden die Kurskosten sowie die Kosten für Fahrt, Unterkunft und Verpflegung nach den für das Kantonspersonal geltenden Richtlinien vergütet.
 
@@ -152,17 +152,7 @@ Der Verwalter führt das Rechnungswesen und besorgt die Liegenschaftsverwaltung 
 
 Der Regierungsrat setzt das Schul- und Internatsgeld für die kantonalen Mittelschulen für jedes Schuljahr fest (§ 16 Abs. 1 der Verordnung).
 
-###### § 17[^4] 3. Kostenausgleich gemäss § 6 des Gesetzes
-
-<sup>1</sup> Der Regierungsrat setzt für jedes Schuljahr Ansätze fest, die Schülern, welche im Sinne von § 6 des Gesetzes ausgleichsberechtigt sind, ausgerichtet werden und umschreibt den Kreis der Bezugsberechtigten.
-
-<sup>2</sup> Die Ansätze beziehen sich auf die Unterkunft, die Verpflegung und die Reisespesen.
-
-<sup>3</sup> Den Entscheid über die Entschädigung und deren Ausmass trifft das Erziehungsdepartement.
-
-<sup>4</sup> Soweit die Kosten nicht aus Stipendienkrediten bestritten werden können, werden sie der Staatsrechung belastet.
-
-<sup>5</sup> Das Erziehungsdepartement erlässt die erforderlichen administrativen Weisungen.
+###### § 17[^5]
 
 # V. Verwaltungs- und Hauspersonal
 
@@ -176,13 +166,15 @@ Der Regierungsrat setzt das Schul- und Internatsgeld für die kantonalen Mittels
 
 ###### § 19 1. Inkrafttreten
 
-Dieses Statut tritt mit der Veröffentlichung in Kraft.
+Dieses Statut tritt mit der Veröffentlichung in Kraft.[^6]
 
 ###### § 20 2. Veröffentlichung
 
 Dieses Statut wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 16-339 mit Änderung vom 14. November 1994 (GS 18-491).
+[^1]: GS 16-339 mit Änderungen vom 14. November 1994 (GS 18-491) und vom 17. Juni 2008 (GS 22-22aa).
 [^2]: SRSZ 623.100.
 [^3]: SRSZ 623.110.
-[^4]: Abs. 2 in der Fassung vom 14. November 1994; in Kraft getreten am 1. Dezember 1994.
+[^4]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^5]: Aufgehoben am 17. Juni 2008.
+[^6]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
