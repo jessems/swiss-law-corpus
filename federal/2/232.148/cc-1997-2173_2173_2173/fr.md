@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Règlement du 28 avril 1997 sur les taxes de l'Institut Fédéral de la Propriété Intellectuelle (IPI-RT)"
 short: "IPI-RT"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Règlement
-sur les taxes de l’Institut Fédéral de la Propriété
-Intellectuelle
+sur les taxes de l’Institut Fédéral
+de la Propriété Intellectuelle
 
 232.148
 
 (IPI-RT)
-du 28 avril 1997 (Etat le 1er janvier 2008)
+du 28 avril 1997 (Etat le 1er juillet 2008)
 Approuvé par le Conseil fédéral le 17 septembre 1997
 
 L’Institut Fédéral de la Propriété Intellectuelle,
@@ -67,17 +67,22 @@ fédéral le 25 mai 2005 et en vigueur depuis le 1er juillet 2005 (RO 2005 2323)
 1
 
 232.148
-Art. 3
 
 Propriété industrielle
+
+3 Le Conseil de l’Institut peut adapter les taxes, pour le début de l’exercice suivant
+
+de l’Institut, à l’augmentation de l’indice suisse des prix à la consommation lorsque
+cette augmentation est d’au moins 5 % depuis le 1er juillet 2008 ou depuis la dernière adaptation du présent règlement.8
+Art. 3
 
 Paiement
 
 1 Les taxes doivent être payées au plus tard à la date indiquée par l’Institut.
-2 Les dispositions de la loi du 9 octobre 1992 sur les topographies8, de la loi du
+2 Les dispositions de la loi du 9 octobre 1992 sur les topographies9, de la loi du
 
-28 août 1992 sur la protection des marques9, de la loi du 5 octobre 2001 sur les
-designs10, de la loi fédérale du 25 juin 1954 sur les brevets11 et des ordonnances s’y
+28 août 1992 sur la protection des marques10, de la loi du 5 octobre 2001 sur les
+designs11, de la loi fédérale du 25 juin 1954 sur les brevets12 et des ordonnances s’y
 rapportant sont réservées.
 Art. 4
 
@@ -102,7 +107,7 @@ permettant d’identifier l’objet du paiement.
 2 Si ces données font défaut, l’Institut invite la personne qui a effectué le paiement à
 
 lui communiquer par écrit l’objet du paiement. Si, à la date indiquée par l’Institut,
-cette personne n’a pas donné suite à l’invitation, le paiement est réputé non effectué.12
+cette personne n’a pas donné suite à l’invitation, le paiement est réputé non effectué.13
 Art. 6
 
 Date et validité du paiement
@@ -113,13 +118,7 @@ l’Institut.
 2 Le délai de paiement est observé si, avant son échéance, la somme due est versée à
 
 La Poste Suisse ou débitée en Suisse d’un compte postal ou bancaire en faveur de
-l’Institut.13
-3 L’al. 2 n’est pas applicable lorsqu’un ordre de paiement porte une date de valeur
-
-postérieure à la date indiquée par l’Institut (art. 3).
-4 Le paiement au moyen d’un chèque n’est valable que si celui-ci est honoré par la
-
-banque sur laquelle il est tiré.
+l’Institut.14
 
 8
 9
@@ -127,9 +126,12 @@ banque sur laquelle il est tiré.
 11
 12
 13
+14
 
 2
 
+Introduit par le ch. I de l’O de l’IPI du 20 nov. 2007, approuvé par le CF le
+14 mars 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 1897).
 RS 231.2
 RS 232.11
 RS 232.12
@@ -141,9 +143,14 @@ Nouvelle teneur selon le ch. I de l’O de l’IPI du 30 août 2006, approuvée 
 
 Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
-Art. 6a14
-
 232.148
+
+3 L’al. 2 n’est pas applicable lorsqu’un ordre de paiement porte une date de valeur
+
+postérieure à la date indiquée par l’Institut (art. 3).
+4 …15
+
+Art. 6a16
 
 Paiement par carte de crédit
 
@@ -163,16 +170,36 @@ Art. 7
 
 Paiement effectué à temps
 
-1 Si la totalité de la taxe n’a pas été payée à la date indiquée par l’Institut, le paie-
+1 Si la totalité de la taxe n’a pas été payée à la date indiquée, le paiement est réputé
 
-ment est réputé non effectué.15
+non effectué. L’Institut peut renoncer à recouvrer les impayés peu importants.17
 2 Il incombe au débiteur de prouver que le paiement a été effectué à temps.
 3 Si l’avoir en compte est insuffisant le jour où le compte est débité, le paiement est
 
 néanmoins réputé effectué si le montant total était couvert le jour du paiement et si
 la somme manquante a été versée au plus tard à la date indiquée par l’Institut.
-Art. 816
-Art. 8a17
+Art. 818
+
+15
+16
+17
+18
+
+Abrogé par le ch. I de l’O de l’IPI du 20 nov. 2007, approuvé par le CF le
+14 mars 2008 et avec effet au 1er juillet 2008 (RO 2008 1897).
+Introduit par le ch. I de l’O de l’IPI du 22 mai 2001, approuvé par le CF le 5 sept. 2001 et
+en vigueur depuis le 1er janv. 2002 (RO 2001 2385).
+Nouvelle teneur selon le ch. I de l’O de l’IPI du 20 nov. 2007, approuvée par le CF le
+14 mars 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 1897).
+Abrogé par le ch. I de l’O de l’IPI du 30 août 2006, approuvé par le CF le 18 oct. 2006 et
+avec effet au 1er janv. 2007 (RO 2006 4487).
+
+3
+
+232.148
+Art. 8a19
+
+Propriété industrielle
 
 Réduction des taxes pour les communications par la voie
 électronique
@@ -182,31 +209,8 @@ Réduction des taxes pour les communications par la voie
 accorder une réduction des taxes.
 2 La réduction ne dépassera pas 40 % de la taxe due initialement et ne sera en aucun
 
-cas supérieure à 200 francs.18
-
-14
-15
-16
-17
-18
-
-Introduit par le ch. I de l’O de l’IPI du 22 mai 2001, approuvée par le CF le 5 sept. 2001
-et en vigueur depuis le 1er janv. 2002 (RO 2001 2385).
-Nouvelle teneur selon le ch. I de l’O de l’IPI du 30 août 2006, approuvée par le CF le
-18 oct. 2006 et en vigueur depuis le 1er janv. 2007 (RO 2006 4487).
-Abrogé par le ch. I de l’O de l’IPI du 30 août 2006, approuvée par le CF le 18 oct. 2006 et
-avec effet au 1er janv. 2007 (RO 2006 4487).
-Introduit par le ch. I de l’O de l’IPI du 15 mai 1999, approuvée par le CF le 11 août 1999
-et en vigueur depuis le 1er janv. 2000 (RO 1999 2632).
-Nouvelle teneur selon le ch. I de l’O de l’IPI du 30 août 2006, approuvée par le CF le
-18 oct. 2006 et en vigueur depuis le 1er janv. 2007 (RO 2006 4487).
-
-3
-
-232.148
+cas supérieure à 200 francs.20
 Art. 9
-
-Propriété industrielle
 
 Dispositions transitoires
 
@@ -218,7 +222,7 @@ qui s’est produit avant l’entrée en vigueur du présent règlement sont ré
 mois suivant l’entrée en vigueur du présent règlement, le délai de paiement est
 réputé observé si le solde à payer a été versé au plus tard à la date indiquée par
 l’Institut.
-3 ...19
+3 …21
 
 Art. 10
 
@@ -227,17 +231,22 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1998.
 
 19
+20
+21
 
 4
 
+Introduit par le ch. I de l’O de l’IPI du 15 mai 1999, approuvé par le CF le 11 août 1999 et
+en vigueur depuis le 1er janv. 2000 (RO 1999 2632).
+Nouvelle teneur selon le ch. I de l’O de l’IPI du 30 août 2006, approuvée par le CF le
+18 oct. 2006 et en vigueur depuis le 1er janv. 2007 (RO 2006 4487).
 Abrogé par le ch. VI de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-232.148
-
 Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
-Annexe20
+232.148
+Annexe22
 (art. 2, al. 1)
 
 I. Taxes perçues en matière de marques
@@ -248,8 +257,8 @@ Art. 18, al. 1
 
 Objet
 
-LPM21
-OPM22
+LPM23
+OPM24
 
 Fr.
 
@@ -273,15 +282,6 @@ Taxe pour procédure d’examen accélérée
 
 400.–
 
-Art. 43
-
-LPM
-
-Taxe d’approbation en cas de modification du
-règlement
-
-100.–
-
 Art. 31, al. 2
 
 LPM
@@ -298,7 +298,7 @@ OPM
 
 Taxe de prolongation
 
-700.–
+550.–
 
 Art. 26, al. 5
 
@@ -306,17 +306,7 @@ OPM
 
 – surtaxe de prolongation
 
-100.–
-
-Art. 35
-
-OPM
-
-Taxe de radiation partielle d’un enregistrement
-(limitation de la liste des produits et services)
-par marque
-
-100.–
+50.–
 
 Art. 17a
 
@@ -324,7 +314,7 @@ OPM
 
 Taxe de poursuite de la procédure
 
-200.–
+100.–
 
 Art. 45, al. 2
 Art. 47, al. 4
@@ -335,42 +325,40 @@ OPM
 Taxe nationale pour une demande
 d’enregistrement international
 
-200.–
+100.–
 
 Art. 45, al. 2
 Art. 8, al. 7
 
 LPM
-PM23
+PM25
 
 Taxe individuelle pour la désignation
 de la Suisse
 – pour trois classes
 – pour chaque classe supplémentaire
 
-450.–
+350.–
 50.–
 
 pour le renouvellement
-– pour trois classes
-– pour chaque classe supplémentaire
 
-600.–
-50.–
+350.–
 
-20
-
-21
 22
-23
 
-Nouvelle teneur selon le ch. II de l’O de l’IPI du 30 août 2006, approuvée par le CF le
-18 oct. 2006 (RO 2006 4487). Mise à jour selon ch. VI de l’O du 22 août 2007 relative à
-la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008
-(RO 2007 4477).
+23
+24
+25
+
+Nouvelle teneur selon le ch. II de l’O de l’IPI du 20 nov. 2007, approuvée par le CF le
+14 mars 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 1897). Mise à jour selon le
+ch. I des O de l’IPI du 20 nov. 2007, approuvées par le CF le 21 mai 2008 et en vigueur
+depuis le 1er juillet 2008 (RO 2008 2431 2623).
 RS 232.11
-RS 232.111
-RS 0.232.112.4
+O du 23 déc. 1992 sur la protection des marques (RS 232.111)
+Prot. du 27 juin 1989 relatif à l’Arrangement de Madrid concernant l’enregistrement
+international des marques (RS 0.232.112.4)
 
 5
 
@@ -385,7 +373,7 @@ Objet
 
 Art. 17, al. 1
 
-ODes24
+ODes26
 
 Taxe d’enregistrement
 
@@ -393,7 +381,7 @@ Art. 19, al. 2
 Art. 17, al. 2,
 let. a
 
-LDes25
+LDes27
 
 – Taxe de base pour la première période de
 protection (1re à 5e années)
@@ -444,10 +432,10 @@ Art. 21, al. 3
 
 ODes
 
-– taxe additionnelle en cas de paiement
+– Taxe additionnelle en cas de paiement
 postérieur au délai de protection
 
-100.–
+50.–
 
 Art. 31, al. 2
 
@@ -455,14 +443,14 @@ LDes
 
 Taxe de poursuite de la procédure
 
-200.–
+100.–
 
-24
-25
+26
+27
 
 6
 
-RS 232.121
+O du 8 mars 2002 sur la protection des designs (RS 232.121)
 RS 232.12
 
 Taxes de l’Institut Fédéral de la Propriété Intellectuelle
@@ -472,101 +460,54 @@ Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 III. Taxes perçues en matière de brevets d’invention
 Article
 
-Art. 138, al. 1,
-let. b
-Art. 17a, al. 1,
-let. a
-Art. 21, al. 3bis,
-let. a
-Art. 47, let. b
-Art. 49, al. 1
-Art. 118, al. 1,
-let. a
-Art. 124, al. 1
-Art. 17a, al. 1,
-let. b
-Art. 21, al. 3bis,
-let. a
-Art. 47, let. b
-Art. 49
-Art. 51, al. 4
-Art. 17a, al. 1,
-let. c
-Art. 61a
-Art. 17a, al. 1,
-let. e
-Art. 18–18d
-Art. 18, al. 3
-Art. 18a, al. 3
-Art. 18c, al. 3
-Art. 19a, al. 4
-Art. 118, al. 2
-Art. 130, al. 2
-et 3
-Art. 46a, al. 2
-
 Objet
 
 Fr.
 
-Taxe de dépôt
+Art. 138, al. 1, let. c
+Art. 17a, al. 1, let. a
+Art. 49, al. 1
+Art. 118, al. 1, let. a
+Art. 124, al. 1, let. c
 
-200.–
+LBI28 Taxe de dépôt
+OBI29
+OBI
+OBI
+OBI
+
+Art. 17a, al. 1, let. b
+Art. 53a, al. 2
+Art. 61a, al. 2
+
+OBI
+OBI
+OBI
 
 Taxe de revendication pour chaque
 revendication à partir de la onzième
 
 50.–
 
-Taxe d’examen
+Art. 53, al. 1
+Art. 57, al. 2
+Art. 59, al. 2
+
+OBI
+OBI
+OBI
+
+Taxe de recherche
 
 500.–
 
-LBI26
-OBI27
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
+Art. 17a, al. 1, let. c
+Art. 61a
+
 OBI
 OBI
 
-Annuités
-– de la 7e année à compter du dépôt à la
-20e année à compter du dépôt,
-pour chaque année
-310.–
-– surtaxe
-100.–
-– pour la 5e et la 6e années à compter du dépôt,
-pour chaque année
-100.–
-
-OBI
-LBI
-
-Taxe de poursuite de la procédure
-
-200.–
-
-Art. 15, al. 2
-
-OBI
-
-Taxe de réintégration en l’état antérieur
+Taxe d’examen
 
 500.–
 
@@ -577,6 +518,60 @@ OBI
 Taxe pour procédure d’examen accélérée
 
 200.–
+800.–
+
+Art. 73, al. 2
+
+OBI
+
+Taxe d’opposition
+
+Art. 17a, al. 1, let. e
+Art. 18
+Art. 18a, al. 3
+Art. 118, al. 2
+Art. 118a
+
+OBI
+OBI
+OBI
+OBI
+OBI
+
+Annuités
+– de la 9e année à compter du dépôt à la
+20e année à compter du dépôt,
+pour chaque année
+– pour la 7e et la 8e années à compter du
+dépôt, pour chaque année
+– pour la 5e et la 6e années à compter du
+dépôt, pour chaque année
+surtaxe
+
+200.–
+
+310.–
+200.–
+
+Art. 18, al. 3
+
+OBI
+
+Art. 46a, al. 2
+
+LBI
+
+Taxe de poursuite de la procédure
+
+100.–
+
+Art. 15, al. 2
+
+OBI
+
+Taxe de réintégration en l’état antérieur
+
+500.–
 
 Art. 96, al. 3
 
@@ -587,8 +582,29 @@ renonciation partielle
 
 500.–
 
-26
-27
+Art. 133, al. 2
+Art. 121, al. 1
+
+LBI
+OBI
+
+Taxe de transmission
+
+100.–
+
+Art. 140h, al. 1
+
+LBI
+
+Taxe de dépôt pour les certificats complémentaires de protection
+
+2500.–
+
+28
+29
+
+100.–
+50.–
 
 RS 232.14
 RS 232.141
@@ -606,42 +622,21 @@ Objet
 Fr.
 
 Art. 140h
-
-LBI
-
-Taxe de dépôt pour les certificats
-complémentaires de protection
-
-2500.–
-
-Art. 140h
-Art. 127l–127m
+Art. 127l
 
 LBI
 OBI
 
-Annuités pour les certificats complémentaires
-de protection de la 1re à la 5e années, par année
+Annuités pour les certificats complémentaires de protection de la 1re à la 5e années, 310.–
+par année
 
-310.–
-
-Art. 140h, al. 3
+Art. 127l, al. 3
 
 LBI
 
 – surtaxe
 
-100.–
-
-Art. 133, al. 2
-Art. 121, al. 1
-
-LBI
-OBI
-
-Taxe de transmission
-
-100.–
+50.–
 
 IV. Taxes perçues en matière de topographies
 Article
@@ -650,7 +645,7 @@ Art. 14, al. 2
 
 Objet
 
-LTo28
+LTo30
 
 Fr.
 
@@ -670,16 +665,35 @@ frais
 Copies, traitement de demandes particulières et prestations de services
 au sens de l’art. 2, al. 2, en fonction du temps effectif
 – par unité de temps de 5 minutes commencée
+Surtaxe pour les mandats urgents
 
 15.–
 
-Surtaxe pour les mandats urgents
+jusqu’à concurrence de 50 %
+de la taxe due initialement
 
-28
+Va. Taxes perçues en matière de droit d’auteur
+Article
+
+Art. 13, al. 1
+
+30
 
 8
 
 RS 231.2
 
-jusqu’à concurrence de 50 %
-de la taxe due initialement
+Objet
+
+LIPI
+
+Taxes pour les décisions prises en relation
+avec la surveillance des sociétés de gestion
+– par unité de temps de 5 minutes
+commencée
+Recours à des experts externes
+
+Fr.
+
+15.–
+frais
