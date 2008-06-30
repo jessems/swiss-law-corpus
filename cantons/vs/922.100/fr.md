@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/94904/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/94907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -406,13 +406,14 @@ Sous réserve de dispositions contraires dans l’arrêté quinquennal ou
 l’avenant, les lundi, mercredi et vendredi sont des jours de trêve.
 2
 Il n'y a pas de jours de trêve pour la chasse aux carnassiers et au gibier d'eau.
-Art. 353,4 Chasse de nuit
+Art. 353,4,5 Chasse de nuit
 1
 Hormis la chasse aux carnassiers, la chasse de nuit est interdite, soit:
 – en septembre: de 20 heures 30 à 6 heures 30;
 – du 1er au 15 octobre: de 19 heures 30 à 7 heures;
 – du 16 au 31 octobre: de 19 heures à 7 heures 30;
-– du 1er novembre au 15 février: de 18 heures à 8 heures.
+– du 1er novembre au 30 novembre: de 18 heures à 7 heures;
+– du 1er décembre au 15 février: de 18 heures à 8 heures.
 2
 Le département peut autoriser la pratique de certaines chasses pendant la
 nuit.
@@ -433,10 +434,11 @@ Art. 38
 Appâts
 La pose de nourriture ou de toute substance destinée à attirer, localiser ou
 stabiliser le gibier est interdite à l'exception des appâts admis pour l'exercice
-de la chasse aux carnassiers.
 
 922.100
--9Art. 393
+-9de la chasse
+aux carnassiers.
+Art. 393
 Gibier protégé
 En plus des animaux protégés par la loi fédérale, sont protégés en Valais le
 mouflon, la chèvre et la chevrette allaitantes, le cabri de chamois et le faon de
@@ -479,9 +481,7 @@ La recherche du gibier blessé dans un district franc s'opère sans arme, après
 annonce au garde-chasse. S'il faut abattre le gibier, le concours d'un surveillant de la faune est obligatoire.
 
 922.100
-- 10 3
-
-Art. 43
+- 10 Art. 433
 Gibier à présenter
 Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés conformément aux dispositions de l’arrêté ou de l’avenant.
 Art. 443
@@ -532,10 +532,11 @@ Chats errants
 Pendant la période de chasse, le porteur du permis est autorisé à abattre un
 chat errant à plus de 200 mètres des habitations.
 2
-Hors de la période de chasse, un tel animal pourra être abattu par les personnes habilitées à tuer les animaux causant des dégâts.
+Hors de la période de chasse, un tel animal pourra être abattu par les person-
 
 922.100
-- 11 Art. 48
+- 11 nes habilitées à tuer les animaux causant des dégâts.
+Art. 48
 Arrêté et avenants
 Le Conseil d'Etat fixe pour le surplus, dans l'arrêté périodique et ses avenants,
 ainsi que dans les arrêtés spéciaux, les dispositions régissant la pratique de la
@@ -546,7 +547,7 @@ Art. 49
 Mesures préventives
 1
 Les plantations seront entourées d'une protection efficace ou traitées avec
-des produits rép ulsifs expérimentés et conseillés par les stations arboricoles et
+des produits répulsifs expérimentés et conseillés par les stations arboricoles et
 viticoles; celles-ci rappellent ces mesures préventives en temps opportun par
 des communiqués et donnent périodiquement des conseils aux intéressés.
 2
@@ -588,11 +589,10 @@ Administration de la preuve à futur
 1
 Dès la constatation du dommage, le lésé doit en informer sans délai le service pour permettre à celui-ci de procéder à toutes les constatations utiles en
 vue de prévenir la perte d'un moyen de preuve ou de trop grandes difficultés
-dans l'administration de la preuve.
 
 922.100
-- 12 2
-
+- 12 dans l'administration de la preuve.
+2
 Le service est notamment compétent pour requérir ou faire requérir des informations de personnes entendues à titre de renseignement, procéder ou faire
 procéder à une inspection des lieux ou aménager une expertise; les frais occasionnés sont supportés par l'Etat.
 3
@@ -698,7 +698,7 @@ Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
 R de la loi sur la chasse du 12 décembre 1991
 1
-modification du 17 novembre 1999: n.t.: art. 4,
+modificat ion du 17 novembre 1999: n.t.: art. 4,
 5, 25, 27, 57
 2
 modification du 13 juin 2002: n.t.: art. 34, 40
@@ -708,6 +708,8 @@ art. 26bis, 58bis; n.t.: art. 3, 10-13, 15, 16, 23,
 26-29, 32, 34-37, 39, 40, 42-44, 46, 54, 58
 4
 modification du 13 juin 2007: n.t.: art. 35
+5
+modification du 18 juin 2008: n.t.: art. 35
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -725,6 +727,8 @@ RO/VS 2002, 196
 
 BO No 26/2006
 BO No 25/2007
+BO No 26/2008
 
 1.7.2006
 1.7.2007
+1.7.2008
