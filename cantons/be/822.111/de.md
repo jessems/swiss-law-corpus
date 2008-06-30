@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.111"
 title: "Abfallverordnung"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/104462/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/104465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20044"
 format: "pdf"
 ---
@@ -34,8 +34,7 @@ Amt für Gewässerschutz und Abfallwirtschaft (GSA) periodisch über ihre Zusamm
 2. Abfallentsorgung
 2.1 Abfallplanung des Kantons
 Art. 3
-Grundlage
-Der Abfallplan basiert auf der amtlichen Vermessung.
+... [Aufgehoben am 16. 4. 2008]
 Art. 4
 Anpassung
 Die Abfallplanung ist periodisch zu überprüfen und nötigenfalls anzupassen.
@@ -59,8 +58,8 @@ tragbaren Bedingungen nicht möglich ist.
 2.2 Entsorgungspflichten
 Art. 7
 Entsorgung der Siedlungsabfälle
-
 Die Gemeinden können vorschreiben, dass Siedlungsabfälle sowie andere Abfälle vergleichbarer
+
 Zusammensetzung aus Betrieben (Industrie, Gewerbe, Handel, Dienstleistung usw.) dem kommunalen
 Sammeldienst zu übergeben sind.
 Art. 8
@@ -149,7 +148,7 @@ Kiessand P, Recycling-Kiessand A, Recycling-Kiessand B, Betongranulat und Mischa
 3 Für die Zusammensetzung der einzelnen Recyclingbaustoffe sowie für deren Qualität und
 
 Verwendungsmöglichkeit ist die Richtlinie für die Verwertung mineralischer Bauabfälle des Bundesamtes
-für Umwelt, Wald und Landschaft (BUWAL), Juli 1997, massgebend.
+für Umwelt (BAFU), 2006, massgebend. [Fassung vom 16. 4. 2008]
 4 Wird die erforderliche Qualität nicht erreicht, muss das Material entweder wieder aufbereitet und die
 
 Qualität des neu hergestellten Recyclingbaustoffs vor der Verwendung erneut beurteilt werden oder es ist
@@ -227,9 +226,14 @@ Ausgediente Sachen
 2 Für Fahrzeuge gilt Artikel 36 Absatz 2 der Bauverordnung vom 6. März 1985 (BauV [BSG 721.1] ).
 
 2.4 Abfallanlagen
-Art. 20
-Bewilligungsfreie Abfallanlagen
-Bewilligungsfreie Abfallanlagen sind
+Art. 20 [Fassung vom 16. 4. 2008]
+Bewilligungspflichtige Anlageteile
+Abfallanlagen im Sinne von Artikel 17 des Abfallgesetzes sind auch Teile von Anlagen, die als Ganzes
+keine Abfallanlagen sind, in denen aber Abfälle entsorgt werden (z.B. Zementwerk). Die kantonale
+Betriebsbewilligung wird nur für diese Teile erteilt.
+Art. 20a [Eingefügt am 16. 4. 2008]
+Bewilligungsfreie Anlagen
+Keine kantonale Betriebsbewilligung benötigen insbesondere
 a
 
 Anlagen zur Verwertung von kompostier- oder vergärbaren Abfällen, deren
@@ -237,15 +241,43 @@ Behandlungskapazität weniger als 1000 Tonnen pro Jahr beträgt,
 
 b
 
-Aufbereitungsplätze für mineralische Bauabfälle, die weniger als 100 m3 pro Jahr aufbereiten,
+Aufbereitungsplätze für mineralische Bauabfälle, die weniger als 100 Kubikmeter pro Jahr
+aufbereiten,
 
 c
 
-Rücknahmestellen nach Artikel 13 Absatz 1 des Abfallgesetzes,
+Unternehmen und Sammelstellen nach Artikel 8 Absatz 2 der Verordnung des Bundesrates vom
+22. Juni 2005 über den Verkehr mit Abfällen (VeVA [SR 814.610]),
 
 d
 
-Sammelstellen der Gemeinden.
+Sammelstellen der Gemeinden,
+
+e
+
+Materialabbaustellen, die Aushub zur Auffüllung entgegennehmen,
+
+f
+
+Werkstätten, die Altkleider sortieren,
+
+g
+
+Betriebe, die Bauabfälle nur zwischenlagern,
+
+h
+
+Betriebe, die nur ihre eigenen Produktionsabfälle behandeln,
+
+i
+
+öffentliche Abfallumladestationen,
+
+k
+
+Betriebe, die nur tierische Nebenprodukte im Sinne der Verordnung des Bundesrates vom 23.
+Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP [SR 916.441.22])
+entsorgen.
 
 Art. 21
 Verfahren
@@ -261,6 +293,7 @@ Einreichung des Gesuchs
 2 Wird die Betriebsbewilligung im koordinierten Verfahren nach dem KoG erteilt, ist das Gesuch bei der
 
 Leitbehörde einzureichen.
+
 Art. 23
 Beurteilungsgrundlagen
 1 Das Betriebsbewilligungsgesuch hat alle für die Beurteilung der Abfallbehandlung massgeblichen
@@ -275,9 +308,8 @@ Verfahren
 Für die Deklaration der Entsorgungswege gilt grundsätzlich die Regelung nach Artikel 17 und 18.
 Art. 25
 Deklaration der Entsorgungswege
-
-Zusätzlich zu den Angaben nach Artikel 17 Absatz 2 hat die Deklaration der Entsorgungswege mindestens
-zu enthalten:
+Zusätzlich zu den Angaben nach Artikel 17 Absatz 2 hat die Deklaration der Entsorgungswege
+mindestens zu enthalten:
 a
 
 Angaben zur Menge und Qualität des Aushubs,
@@ -337,8 +369,9 @@ die Beurteilung der bestehenden und der geplanten Meteorentwässerung.
 4. Finanzierung
 Art. 28
 Sicherheitsleistung
-Die Sicherheitsleistung wird freigegeben, wenn die Voraussetzungen für ihre Leistung nicht mehr gegeben
-sind.
+Die Sicherheitsleistung wird freigegeben, wenn die Voraussetzungen für ihre Leistung nicht mehr
+gegeben sind.
+
 Art. 29
 Verträge des Kantons mit ausserkantonalen Anlagen
 1 Die Bau-, Verkehrs- und Energiedirektion (BVE) schliesst mit den Betreiberinnen oder Betreibern
@@ -419,6 +452,7 @@ Art. 34
 1 Das GSA vollzieht das Abfallgesetz, diese Verordnung und die gestützt darauf erlassenen Verfügungen,
 
 soweit diese Aufgaben dem Kanton übertragen sind und soweit der Vollzug nicht einem anderen Amt
+
 obliegt.
 2 Neben den in Artikel 30 Absatz 1 und 2 des Abfallgesetzes genannten Zuständigkeiten ist das GSA
 
@@ -483,6 +517,25 @@ c
 den Behörden jederzeit den freien Zutritt zu allen Abfallanlagen und zu den anderen Anlagen zu
 gewähren, soweit dies für die Abfallbewirtschaftung notwendig ist.
 
+Art. 36a [Eingefügt am 16. 4. 2008]
+Veröffentlichung der Liste der Abfallanlagen
+1 Das GSA kann auf dem Internet eine Liste der Abfallanlagen und der Anlagen, die Abfälle annehmen,
+
+veröffentlichen.
+2 Diese Liste enthält folgende Angaben:
+
+a
+
+Name und Adresse der Abfallanlage,
+
+b
+
+Art der Abfälle, die angenommen oder behandelt werden,
+
+c
+
+Art der Behandlung.
+
 6. Massnahmen
 Art. 37
 Herstellung des rechtmässigen Zustandes
@@ -490,6 +543,7 @@ Herstellung des rechtmässigen Zustandes
 
 Insbesondere ist die Bestimmung über die vorsorglichen Massnahmen (Art. 27 VRPG [BSG 155.21])
 anwendbar.
+
 2 Bei Bauten, Anlagen und Vorkehren, die unter die Bestimmungen der Baugesetzgebung fallen, richtet
 
 sich das Verfahren nach Artikel 46 BauG [BSG 721.0].
@@ -523,7 +577,6 @@ die belasteten Standorte.
 
 7. Schlussbestimmungen
 Art. 40
-
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Verordnung vom 18. September 2002 über die Ordnungsbussen (Kantonale
@@ -544,3 +597,6 @@ April 2004
 Anhang
 11.2.2004 V
 BAG 04–21, in Kraft am 1. 6. 2004
+Änderungen
+16.4.2008 V
+BAG 08–52, in Kraft am 1. 7. 2008
