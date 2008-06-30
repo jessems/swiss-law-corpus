@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "902.1"
 title: "Kantonales Gesetz über Investitionshilfe für Berggebiete"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101254/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/101260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19749"
 format: "pdf"
 ---
@@ -111,6 +111,25 @@ Zuständigkeiten
 für die Infrastrukturvorhaben und -programme.
 3 In allen übrigen Fällen verfügt das zuständige Amt der Volkswirtschaftsdirektion.
 
+Art. 5a [Eingefügt am 17. 6. 2007]
+Regionalkonferenzen
+1 Wo eine Regionalkonferenz nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG
+
+[170.11]) besteht, ist diese für die Erarbeitung der regionalen Entwicklungsstrategien und Programme nach
+den Bestimmungen der Bundesgesetzgebung über die Regionalpolitik zuständig.
+2 Die Regionalkonferenz tritt an die Stelle der bestehenden Bergregionen und übernimmt deren Aufgaben,
+
+Rechte und Pflichten.
+3 Für die Genehmigung der regionalen Entwicklungsstrategien und Programme ist die
+
+Regionalversammlung der Regionalkonferenz zuständig. Bei der Beschlussfassung und Finanzierung
+wirken die aufgrund der Gesetzgebung über die Regionalpolitik ausgeschlossenen Gemeinden nicht mit.
+4 Für die weiteren Aufgaben im Bereich der Berggebietsförderung können eine oder mehrere
+
+Teilkonferenzen gebildet oder Aufträge an andere regionale Träger erteilt werden.
+5 Der Kanton gewährt an die Kosten der Überführung von bestehenden Bergregionen in
+
+Regionalkonferenzen Staatsbeiträge bis zu 75 Prozent.
 Art. 6
 Verfahren
 1 Gesuche sind mit den erforderlichen Unterlagen bei der Geschäftsstelle der Region einzureichen, die sie
@@ -141,7 +160,6 @@ Das Einführungsgesetz vom 6. Mai 1975 zum Bundesgesetz über Investitionshilfe 
 aufgehoben.
 Art. 11
 Inkrafttreten
-
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 16. Juni 1997
 Im Namen des Grossen Rates
@@ -157,3 +175,7 @@ BAG 97-127, in Kraft am 1. 1. 1998
 über den Finanzhaushalt, BAG 97–131 (II.), in Kraft am 1. 1. 1998
 20.6.2005 G
 Torismusentwicklungsgesetz, BAG 05–139 (Art. 32), in Kraft am 1. 1. 2006
+17.6.2007 G
+Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 7. 2008
+RRB Nr. 1214 vom 2. Juli 2008:
+Artikel 5a tritt am 1. Juli 2008 in Kraft.
