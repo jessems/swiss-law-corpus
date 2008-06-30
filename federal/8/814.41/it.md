@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento fonico
 814.41
 
 (OIF)
-del 15 dicembre 1986 (Stato 1° gennaio 2008)
+del 15 dicembre 1986 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 12 capoverso 2, 13 capoverso 1, 16 capoverso 2, 19, 21
@@ -1223,6 +1223,9 @@ Protezione dell'equilibrio ecologico
 Capitolo 8: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 4532
+
+Competenze della Confederazione e dei Cantoni33
+
 1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti
 
 alla Confederazione.
@@ -1248,15 +1251,43 @@ civili;
 c.
 
 il Dipartimento federale della difesa, della protezione della popolazione e
-dello sport33 se le prescrizioni concernono impianti della difesa nazionale.
+dello sport34 se le prescrizioni concernono impianti della difesa nazionale.
 
 4 Se le autorità federali sono competenti per ordinare limitazioni delle emissioni e
 risanamenti e quelle cantonali lo sono per ordinare provvedimenti d’isolamento acustico, le due autorità concordano tra loro i provvedimenti.
 
-Art. 4634
+Art. 4635
+
+Geoinformazione
+
+L’Ufficio federale dell’ambiente stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali
+è designato quale servizio specializzato della Confederazione nell’allegato 1
+dell’ordinanza del 21 maggio 200836 sulla geoinformazione.
+
+32
+33
+34
+35
+36
+
+18
+
+Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotta dal n. 9 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. 9 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RS 510.620).
+RS 510.620
+
+Inquinamento fonico
+
+814.41
 
 Sezione 2: Disposizioni transitorie
-Art. 4735
+Art. 4737
 
 Impianti fissi ed edifici
 
@@ -1264,27 +1295,6 @@ Impianti fissi ed edifici
 
 legge la decisione che autorizza l’inizio dei lavori di costruzione non ha ancora valore
 legale.
-
-32
-33
-34
-35
-
-18
-
-Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Abrogato dal n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
-(RU 2006 3693).
-
-Inquinamento fonico
-
-814.41
-
 2 Per gli impianti fissi che devono essere modificati, gli articoli da 8 a 12 valgono solo
 
 se al momento dell’entrata in vigore della legge la decisione che autorizza la modifica
@@ -1309,13 +1319,13 @@ e d’esercizio militari;
 
 b.
 
-... 36
+... 38
 
 c.
 
-... 37
+... 39
 
-Art. 48a38
+Art. 48a40
 
 Risanamenti e provvedimenti d’isolamento acustico relativi alle
 strade
@@ -1334,15 +1344,14 @@ realizzati entro quattro anni dall’assegnazione dei sussidi stessi.
 3 La prima domanda di cui all’articolo 22 deve contenere informazioni sui sussidi per
 
 i progetti di risanamento delle strade assegnati secondo il diritto anteriore.
-Art. 4939
-
-36
-
 37
 38
 
 39
+40
 
+Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
+(RU 2006 3693).
 Abrogata dal n. 14 n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con
 effetto dal 1° gen. 2008 (RU 2007 5823).
 Abrogata dal n. I dell’O del 12 apr. 2000 (RU 2000 1388).
@@ -1350,8 +1359,6 @@ Introdotto dal n. I dell’O del 1° set. 2004 (RU 2004 4167). Nuovo testo giust
 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008
 (RU 2007 5823).
-Abrogato dal n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 19
 
@@ -1359,17 +1366,24 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Protezione dell'equilibrio ecologico
 
+Art. 4941
+
 Sezione 3: Entrata in vigore
 Art. 50
 La presente ordinanza entra in vigore il 1° aprile 1987.
 
+41
+
 20
+
+Abrogato dal n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 814.41
 
 Inquinamento fonico
 
-Allegato 140
+Allegato 142
 (art. 10 cpv. 1 e 15 cpv. 1)
 
 Esigenze per l’isolamento acustico delle finestre
@@ -1406,7 +1420,7 @@ ad alta frequenza, generato in particolare da strade con limiti di velocità sup
 
 camere da letto.
 
-40
+42
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
 (RU 2006 3693).
@@ -1417,7 +1431,7 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006, in vigore dal 1° 
 
 Protezione dell'equilibrio ecologico
 
-Allegato 241
+Allegato 243
 (art. 38 cpv. 3)
 
 Esigenze relative ai metodi di calcolo e agli strumenti di misura
@@ -1457,13 +1471,13 @@ Strumenti di misura
 1 Per misurare le immissioni foniche (art. 36 e segg.) devono essere utilizzati stru-
 
 menti di misura e di taratura ammessi dall’Ufficio federale di metrologia (METAS)
-secondo l’allegato 5 cifra 1 dell’ordinanza del 15 febbraio 200642 sugli strumenti di
+secondo l’allegato 5 cifra 1 dell’ordinanza del 15 febbraio 200644 sugli strumenti di
 misurazione e verificati da un ente riconosciuto da tale Ufficio.
 2 Gli strumenti di misura vengono ammessi quando:
 
-41
-42
 43
+44
+45
 
 22
 
@@ -1480,7 +1494,7 @@ c.
 
 la loro struttura e le loro caratteristiche metrologiche sono conformi allo stato
 della tecnica, segnatamente a quello indicato nelle raccomandazioni della
-Commissione elettrotecnica internazionale (CEI)43 per gli apparecchi delle
+Commissione elettrotecnica internazionale (CEI)45 per gli apparecchi delle
 classi 1.
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006
@@ -1951,7 +1965,7 @@ frequente
 
 Inquinamento fonico
 
-Allegato 544
+Allegato 546
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli aerodromi civili
@@ -2023,7 +2037,7 @@ globale di velivoli piccoli e grandi
 Oltre ai valori limite d’esposizione in Lrk, per il rumore del traffico globale sugli
 aerodromi civili sui quali circolano velivoli grandi valgono i valori limite d’esposizione seguenti:
 
-44
+46
 
 Nuovo testo giusta il n. I dell’O del 30 mag. 2001 (RU 2001 1610).
 
@@ -2532,7 +2546,7 @@ d.
 
 Inquinamento fonico
 
-Allegato 7 45
+Allegato 7 47
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli impianti di tiro
@@ -2581,7 +2595,7 @@ altre armi da fuoco.
 di tiro e d’esercizio militari permanenti.
 4 Gli impianti di tiro sono considerati pubblici se vi vengono effettuati esercizi di tiro
 
-conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 199546.
+conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 199548.
 
 2
 
@@ -2595,8 +2609,8 @@ II
 III
 IV
 
-45
-46
+47
+48
 
 Valore di pianifica- Valore limite
 zione
@@ -2745,7 +2759,7 @@ determinato sulla base di previsioni relative all’utilizzazione futura.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 847
+Allegato 849
 (art. 40 cpv. 1)
 
 Valori limite d’esposizione al rumore degli aerodromi
@@ -2812,7 +2826,7 @@ Per il rumore del traffico aereo civile degli aerodromi militari, oltre ai valor
 d’esposizione in Lr valgono i valori limite d’esposizione in Lr giusta l’allegato 5, qui
 di seguito denominati Lrz.
 
-47
+49
 
 40
 

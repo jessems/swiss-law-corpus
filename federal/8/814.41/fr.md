@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection contre le bruit
 814.41
 
 (OPB)
-du 15 décembre 1986 (Etat le 1er janvier 2008)
+du 15 décembre 1986 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 12, al. 2, 13, al. 1, 16, al. 2, 19, 21, al. 2, 23, 39, al. 1, 40 et 45 de la loi
@@ -800,7 +800,7 @@ l’Office fédéral de l’environnement peut exiger du canton qu’il renonce 
 désaffectation ou l’annule, dans un délai raisonnable.
 16
 
-Introduits par le ch. I de l'O du 1er sept. 2004 (RO 2004 4167).
+Introduits par le ch. I de l’O du 1er sept. 2004 (RO 2004 4167).
 
 11
 
@@ -1248,7 +1248,11 @@ Dispositions finales
 Exécution
 
 Art. 4532
+
+Compétences de la Confédération et des cantons33
+
 1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
+
 l’exécution à la Confédération.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
@@ -1262,6 +1266,7 @@ détermination et l’évaluation des immissions de bruit (art. 36, 37 et 40):
 30
 31
 32
+33
 
 18
 
@@ -1273,32 +1278,41 @@ b.
 
 l’Office fédéral de l’aviation civile, dans la mesure où les prescriptions concernent les aérodromes civils;
 
-c.
-
-le Département fédéral de la défense, de la protection de la population et des
-sports33, dans la mesure où les prescriptions concernent les installations de la
-défense nationale.
 Nouvelle teneur selon le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 Abrogé par le ch. I de l’O du 27 juin 1995 (RO 1995 3694).
 Nouvelle teneur selon le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur
 la coordination et la simplification des procédures de décision (RO 2000 703).
+Introduit par le ch. 9 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
 
 Protection contre le bruit
 
+c.
+
 814.41
+
+le Département fédéral de la défense, de la protection de la population et des
+sports34, dans la mesure où les prescriptions concernent les installations de la
+défense nationale.
 
 4 Lorsqu’une autorité fédérale est compétente pour ordonner la limitation des émis-
 
 sions et l’assainissement, et que les autorités cantonales prescrivent les mesures
 d’isolation acoustique, les deux autorités coordonnent leurs mesures.
-Art. 4634
+Art. 4635
+
+Géoinformation
+
+L’Office fédéral de l’environnement prescrit les modèles de géodonnées et les
+modèles de représentation minimaux pour les géodonnées de base visées par la
+présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation36.
 
 Section 2
 
 Dispositions transitoires
 
-Art. 4735
+Art. 4737
 
 Installations fixes et bâtiments
 
@@ -1323,45 +1337,40 @@ Délais
 
 Les délais suivants ne commencent à courir qu’à l’entrée en vigueur des valeurs
 limites d’exposition au bruit correspondantes:
+a.
 
-33
 34
 35
 36
-
 37
-
-a.
 
 délais pour réaliser l’assainissement et les mesures d’isolation acoustique
 (art. 17) contre le bruit des aéroports nationaux, des aérodromes militaires
 ainsi que celui des places de tir et d’exercice militaires;
 
-b.
-
-...36
-
-c.
-
-...37
-
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Abrogé par le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. 9 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
 Nouvelle teneur selon le ch. I de l’O du 23 août 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 3693).
-Abrogée par le ch. I 14 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons, avec effet au
-1er janv. 2008 (RO 2007 5823).
-Abrogée par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
 
 19
 
 814.41
-Art. 48a38
 
 Protection de l'équilibre écologique
+
+b.
+
+...38
+
+c.
+
+...39
+
+Art. 48a40
 
 Assainissement et mesures d’isolation acoustique
 concernant les routes
@@ -1376,7 +1385,7 @@ réalisés dans les quatre ans qui ont suivi cette allocation.
 
 ventions allouées selon l’ancien droit applicable aux projets d’assainissement des
 routes.
-Art. 4939
+Art. 4941
 
 Section 3
 
@@ -1388,12 +1397,18 @@ La présente ordonnance entre en vigueur le 1er avril 1987.
 38
 
 39
+40
+
+41
 
 20
 
-Introduit par le ch. I de l'O du 1er sept. 2004 (RO 2004 4167). Nouvelle teneur selon le ch.
-I 14 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition
-des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008
+Abrogée par le ch. I 14 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons, avec effet au
+1er janv. 2008 (RO 2007 5823).
+Abrogée par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
+Introduit par le ch. I de l’O du 1er sept. 2004 (RO 2004 4167). Nouvelle teneur selon le
+ch. I 14 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008
 (RO 2007 5823).
 Abrogé par le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
@@ -1402,7 +1417,7 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Protection contre le bruit
 
-Annexe 140
+Annexe 142
 (art. 10, al. 1, 15, al. 1)
 
 Exigences relatives à l’isolation acoustique des fenêtres
@@ -1445,7 +1460,7 @@ vitesse maximale autorisée dépasse 80 km/h, et celui des chemins de fer.
 6 L’autorité d’exécution peut ordonner le montage d’aérateurs insonorisés dans les
 chambres à coucher.
 
-40
+42
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 23 août 2006, en vigueur depuis le
 1er nov. 2006 (RO 2006 3693).
@@ -1456,7 +1471,7 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du 23 août 2006, en vigueur depu
 
 Protection de l'équilibre écologique
 
-Annexe 241
+Annexe 243
 (art. 38, al. 3)
 
 Exigences relatives aux méthodes de calcul et aux instruments
@@ -1499,12 +1514,12 @@ Instruments de mesure
 
 mesure et d’étalonnage attestés par l’Office fédéral de métrologie (METAS) au sens
 de l’annexe 5, ch. 1, de l’ordonnance du 15 février 2006 sur les instruments de
-mesure42 et approuvés par un organisme reconnu par cet office.
+mesure44 et approuvés par un organisme reconnu par cet office.
 2 Les instruments de mesure sont attestés lorsqu’ils:
 
-41
-42
 43
+44
+45
 
 22
 
@@ -1520,7 +1535,7 @@ c.
 
 correspondent à l’état actuel de la technique, en particulier tel que précisé
 dans les recommandations de la Commission Electrotechnique Internationale
-(CEI)43 pour les appareils de la classe 1.
+(CEI)45 pour les appareils de la classe 1.
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 23 août 2006, en vigueur depuis le
 1er nov. 2006 (RO 2006 3693).
@@ -1990,7 +2005,7 @@ Fréquente
 
 Protection contre le bruit
 
-Annexe 544
+Annexe 546
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des aérodromes civils
@@ -2068,7 +2083,7 @@ du trafic des petits aéronefs et des grands avions, en Lr
 Pour le bruit causé par l’ensemble du trafic sur les aérodromes civils où circulent de
 grands avions, les valeurs limites d’exposition suivantes sont applicables en plus des
 valeurs limites d’exposition en Lrk:
-44
+46
 
 Nouvelle teneur selon le ch. I de l’O du 30 mai 2001 (RO 2001 1610).
 
@@ -2615,7 +2630,7 @@ pour une audibilité forte des composantes impulsives
 
 Protection contre le bruit
 
-Annexe 745
+Annexe 747
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des installations de tir
@@ -2642,7 +2657,7 @@ res qui ont lieu sur des places permanentes de tir et d’exercice militaires.
 4 Les installations de tir sont réputées publiques dès qu’elles accueillent des exerci-
 
 ces de tir selon les art. 62 et 63 de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire46.
+l’administration militaire48.
 
 2
 
@@ -2656,8 +2671,8 @@ II
 III
 IV
 
-45
-46
+47
+48
 
 Valeur de planification
 
@@ -2803,7 +2818,7 @@ l’aide de prévisions sur l’utilisation future.
 
 Protection de l'équilibre écologique
 
-Annexe 847
+Annexe 849
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des aérodromes militaires
@@ -2872,7 +2887,7 @@ Outre les valeurs limites d’exposition en Lr, les valeurs limites d’expositi
 sens de l’annexe 5, nommées ci-après Lrz, sont applicables au bruit dû au trafic civil
 sur les aérodromes militaires.
 
-47
+49
 
 40
 
