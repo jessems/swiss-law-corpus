@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1)"
 short: "TAFV 1"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20070701-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ an Transportmotorwagen und deren Anhänger
 741.412
 
 (TAFV 1)
-vom 19. Juni 1995 (Stand am 1. Juli 2007)
+vom 19. Juni 1995 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 9 Absatz 1, 25 und 106 des Strassenverkehrsgesetzes vom
@@ -185,7 +185,7 @@ Kommunikation9 (UVEK) wird ermächtigt:
 
 1.4.1.1
 
-...10
+…10
 
 1.4.1.2
 
@@ -447,6 +447,9 @@ puffvorrichtung
 Emissionen
 70/220/EWG x
 Benzin/Diesel
+Emissionen/ 715/2007/EG x
+Zugang zu
+Informationen
 Emissionen
 88/77/EWG
 x
@@ -466,10 +469,11 @@ Motorleistung 80/1269/EWG x
 Kraftübertragung
 
 2.5.217
-2.5.318
+2.5.2a18
+2.5.319
 
 2.5.4
-2.5.519
+2.5.520
 
 EG-GrundRichtlinie
 
@@ -497,6 +501,11 @@ ECE-R 51
 ECE-R 59
 ECE-R 83
 
+x
+
+x
+
+x
 x
 
 x
@@ -549,14 +558,21 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.6.1
 2.6.2
-2.6.321
+2.6.322
 
-2.7
+17
+18
+19
+20
+21
+22
+
+6
 
 Rückwärts75/443/EWG
 gang/Geschwin
 digkeitsmesser
-...20
+…21
 Geschwindig- 92/24/EWG
 keitsbegrenzer
 (Vorrichtung)
@@ -585,23 +601,10 @@ x
 
 ECE-R 89
 
-Achsen/Radaufhängung
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.7.1
-
-17
-18
-19
-20
-21
-
-6
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 369).
+Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 369).
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2177).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
@@ -610,11 +613,22 @@ Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
 
-ECE-Regl.Nr.
-
 741.412
 
 Technische Anforderungen an Transportmotorwagen und deren Anhänger
+
+2.7
+
+Achsen/Radaufhängung
+EG-GrundRichtlinie
+
+Anzuwenden auf Fahrzeugklasse
+
+ECE-Regl.Nr.
+
+M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
+
+2.7.1
 
 2.8
 
@@ -627,7 +641,7 @@ ECE-Regl.Nr.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.8.122
+2.8.123
 
 Reifen
 
@@ -715,7 +729,7 @@ ECE-Regl.Nr.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.10.123
+2.10.124
 
 Bremsanlage
 
@@ -723,7 +737,7 @@ Bremsanlage
 
 x
 
-2.10.224
+2.10.225
 
 Bremsanlage
 
@@ -731,12 +745,9 @@ Bremsanlage
 
 x
 
-2.11
-
-Aufbau
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
+23
+24
+25
 
 x
 
@@ -761,42 +772,6 @@ ECE-R 90
 ECE-R
 13H
 
-ECE-Regl.Nr.
-
-M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
-
-2.11.1
-
-22
-23
-24
-
-Hinterer Unter- 70/221/EWG
-fahrschutz /
-Treibstofftank
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-ECE-R 58
-
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
@@ -807,8 +782,11 @@ Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 741.412
 
+2.11
+
 Strassenverkehr
 
+Aufbau
 EG-GrundRichtlinie
 
 Anzuwenden auf Fahrzeugklasse
@@ -817,9 +795,10 @@ ECE-Regl.Nr.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.11.1225
-2.11.1326
-2.11.227
+2.11.1
+2.11.1226
+2.11.1327
+2.11.228
 2.11.3
 2.11.4
 2.11.5
@@ -827,11 +806,14 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.11.7
 2.11.8
 2.11.9
-2.11.1028
-2.11.1129
-2.11.1430
-2.11.1531
+2.11.1029
+2.11.1130
+2.11.1431
+2.11.1532
 
+Hinterer Unter- 70/221/EWG
+fahrschutz /
+Treibstofftank
 Vorderer
 2000/40/EG
 Unterfahrschutz
@@ -859,6 +841,27 @@ Frontschutz- 2005/66/EG
 systeme
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 x
 
 x
@@ -902,6 +905,16 @@ x
 
 x
 
+27
+28
+29
+30
+31
+32
+
+8
+
+ECE-R 11
 ECE-R 26
 
 x
@@ -947,17 +960,9 @@ Gesamtgewicht ≤ 2,5 t.
 ** Von Fahrzeugen der Klasse M1 abgeleitet.
 *** Gesamtgewicht ≤ 3,5 t.
 
-25
 26
-27
-28
-29
-30
-31
 
-8
-
-ECE-R 11
+ECE-R 58
 
 Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3178).
@@ -992,16 +997,16 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 2.12.1
 2.12.2
 2.12.3
-2.12.432
+2.12.433
 
 2.12.5
-2.12.633
+2.12.634
 
-2.12.734
-2.12.835
+2.12.735
+2.12.836
 
-2.12.936
-2.12.1037
+2.12.937
+2.12.1038
 
 Innenaus74/60/EWG
 stattung
@@ -1067,6 +1072,14 @@ x
 
 Emissionen
 aus Klimaanlagen
+*
+
+33
+34
+35
+36
+37
+38
 
 2006/40/EG
 
@@ -1141,14 +1154,7 @@ ECE-R
 
 x*
 
-* Gilt nur für Fahrzeuge der Gruppe I
-
-32
-33
-34
-35
-36
-37
+Gilt nur für Fahrzeuge der Gruppe I
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3178).
@@ -1181,24 +1187,24 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
 2.13.1
 2.13.2
-2.13.338
+2.13.339
 
-2.13.439
-2.13.540
-2.13.641
+2.13.440
+2.13.541
+2.13.642
 
-2.13.742
+2.13.743
 
-2.13.843
+2.13.844
 2.13.9
 2.13.10
 
-38
 39
 40
 41
 42
 43
+44
 
 10
 
@@ -1442,19 +1448,18 @@ ECE-Regl.Nr.
 
 M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 
-2.14.144
-2.14.245
+2.14.145
+2.14.246
 
-2.14.347
+2.14.348
 2.14.4
-2.14.548
-2.14.649
+2.14.549
+2.14.650
 2.14.7
-2.14.850
+2.14.851
 
-2.14.951
+2.14.952
 
-44
 45
 46
 47
@@ -1462,9 +1467,10 @@ M1 M2 M3 N 1 N 2 N 3 O 1 O 2 O 3 O 4
 49
 50
 51
+52
 
 Funkentstörung 72/245/EWG x
-Rückspiegel 71/127/EWG46 x
+Rückspiegel 71/127/EWG47 x
 Einrichtungen 2003/97/EG x
 für indirekte
 Sicht
@@ -1529,10 +1535,6 @@ x
 
 x
 
-ECE-R 18
-ECE-R 97
-ECE-R 116
-
 Verbindungs- 94/20/EG
 einrichtungen
 Abschlepp77/389/EWG
@@ -1557,6 +1559,11 @@ x
 x
 
 x
+
+ECE-R 18
+ECE-R 97
+ECE-R 116
+ECE-R 55
 
 x
 
@@ -1616,7 +1623,8 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3178).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 369).
 Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4177).
 Eingefügt durch Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
@@ -1652,7 +1660,7 @@ Die vor dem 1. Oktober 1995 in Verkehr gesetzten Fahrzeuge müssen
 den Anforderungen des bisherigen Rechts genügen. Die durch diese
 Verordnung eingeführten Erleichterungen werden gewährt, wenn diese
 Fahrzeuge die damit allenfalls verbundenen Bedingungen und Auflagen
-erfüllen. Für die Anwendung der im Anhang 2 VTS52 aufgeführten
+erfüllen. Für die Anwendung der im Anhang 2 VTS53 aufgeführten
 internationalen Regelungen gelten indessen die in diesen Regelungen
 enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den
 Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt
@@ -1661,11 +1669,11 @@ wird.
 3.3.2
 
 EG-Gesamtgenehmigungen, EG-Teilgenehmigungen, andere Genehmigungen und Konformitätszeichen, die von ausländischen Staaten nach
-internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden, sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f53
+internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden, sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f54
 und 14 TGV werden im Rahmen des Typengenehmigungsverfahrens
 bereits ab dem 1. Juli 1995 anerkannt.
 
-3.3.354
+3.3.355
 
 Für die Anwendung der im Anhang 2 VTS aufgeführten internationalen
 Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der
@@ -1676,9 +1684,9 @@ Einfuhr oder der Herstellung in der Schweiz abgestellt wird
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-52
 53
 54
+55
 
 12
 
@@ -1689,9 +1697,9 @@ Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2447).
 Technische Anforderungen an Transportmotorwagen und deren Anhänger
 
 741.412
-Anhang55
+Anhang56
 
-55
+56
 
 Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3178).
 
