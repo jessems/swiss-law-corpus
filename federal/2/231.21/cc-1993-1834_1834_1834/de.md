@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Verordnung vom 26. April 1993 über den Schutz von Topographien von Halbleitererzeugnissen (Topographienverordnung, ToV)"
 short: "ToV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Halbleitererzeugnissen
 231.21
 
 (Topographienverordnung, ToV)
-vom 26. April 1993 (Stand am 1. Mai 2007)
+vom 26. April 1993 (Stand am 1. Juli 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 12 und 18 des Topographiengesetzes vom
@@ -263,13 +263,13 @@ Veröffentlichung
 3 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
 
 elektronisch veröffentlichten Daten.13
-4 ...14
+4 …14
 
 Art. 12
 
 Änderung und Löschung von Einträgen
 
-1−2 ...15
+1−2 …15
 3 Änderungen,
 
 die auf einem vollstreckbaren Gerichtsurteil oder auf einer Vollstreckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von Gerichten
@@ -300,7 +300,7 @@ Topographienverordnung
 4 Änderungen werden im Aktenheft vorgemerkt, im Register eingetragen und vom
 
 Institut bescheinigt.
-5 ...17
+5 …17
 
 Art. 13
 
@@ -332,79 +332,159 @@ werden die hinterlegten Gegenstände zusammen mit den Akten vernichtet.
 4. Abschnitt: Hilfeleistung der Zollverwaltung
 Art. 1619
 
-Umfang
+Bereich
 
-Die Hilfeleistung der Zollverwaltung erstreckt sich auf die Ein- und Ausfuhr von
-Halbleitererzeugnissen, bei denen der Verdacht besteht, dass ihre Verbreitung gegen
-die in der Schweiz geltende Gesetzgebung über den Schutz von Topographien von
-Halbleitererzeugnissen verstösst, sowie auf die Lagerung solcher Halbleitererzeugnisse in einem offenen Zolllager, in einem Lager für Massengüter oder in einem
-Zollfreilager.
+Die Hilfeleistung der Zollverwaltung erstreckt sich auf das Verbringen von Halbleitererzeugnissen, bei denen der Verdacht besteht, dass ihre Verbreitung gegen die
+in der Schweiz geltende Gesetzgebung über den Schutz von Topographien von
+Halbleitererzeugnissen verstösst, ins oder aus dem Zollgebiet.
+Art. 17
 
+Antrag auf Hilfeleistung
+
+1 Die Hersteller und Herstellerinnen oder die klageberechtigten Lizenznehmer und
+
+Lizenznehmerinnen (Antragsteller und Antragstellerinnen) müssen den Antrag auf
+Hilfeleistung bei der Oberzolldirektion stellen.20
 17
 18
 19
+20
 
 Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037). Aufgehoben durch Ziff. I
 der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4477).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4477).
-Fassung gemäss Anhang 4 Ziff. 2 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
 
 5
 
 231.21
-Art. 17
 
 Urheberrecht
 
-Antrag auf Hilfeleistung
-
-1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
-
-stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.20
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
-Art. 18
+Art. 1821
 
 Zurückbehalten von Halbleitererzeugnissen
 
-1 Behält das Zollamt Halbleitererzeugnisse zurück, so verwahrt es sie gegen Gebühr
+1 Behält
 
-selbst oder gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer
-Drittperson in Verwahrung.
-2 Die Antragsteller oder die Antragstellerinnen sind berechtigt, die zurückbehaltenen
+die Zollstelle Halbleitererzeugnisse zurück, so verwahrt sie sie gegen
+Gebühr selbst oder gibt sie auf Kosten des Antragstellers oder der Antragstellerin
+einer Drittperson in Verwahrung.
 
-Halbleitererzeugnisse zu besichtigen. Die zur Verfügung über die Halbleitererzeugnisse Berechtigten können an der Besichtigung teilnehmen.
-3 Steht
+2 Sie teilt dem Antragsteller oder der Antragstellerin Name und Adresse der Anmel-
 
-schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise
-Absatz 2bis des BG vom 9. Oktober 199221 über das Urheberrecht und verwandte
-Schutzrechte fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich freigegeben.22
+derin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder
+Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder
+Ausland der zurückbehaltenen Halbleitererzeugnisse mit.
+3 Steht schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise 2bis des
 
-Art. 19
+Urheberrechtsgesetzes vom 9. Oktober 199222 fest, dass der Antragsteller oder die
+Antragstellerin keine vorsorgliche Massnahme erwirken kann, so gibt die Zollstelle
+die Halbleitererzeugnisse unverzüglich frei.
+Art. 18a23
+
+Proben oder Muster
+
+1 Der Antragsteller oder die Antragstellerin kann die Übergabe oder Zusendung von
+
+Proben oder Mustern zur Prüfung oder die Besichtigung der Halbleitererzeugnisse
+beantragen. Anstelle von Proben oder Mustern kann die Zollverwaltung dem
+Antragsteller oder der Antragstellerin auch Fotografien der zurückbehaltenen Halbleitererzeugnisse übergeben, wenn diese eine Prüfung durch den Antragsteller oder
+die Antragstellerin ermöglichen.
+2 Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll-
+
+direktion oder während des Zurückbehaltens der Halbleitererzeugnisse direkt bei der
+Zollstelle gestellt werden, welche die Halbleitererzeugnisse zurückbehält.
+Art. 18b24
+
+Wahrung von Fabrikations- und Geschäftsgeheimnissen
+
+1 Die Zollverwaltung weist die Anmelderin, Besitzerin oder Eigentümerin bezie-
+
+hungsweise den Anmelder, Besitzer oder Eigentümer der Halbleitererzeugnisse auf
+die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von
+Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags
+eine angemessene Frist.
+2 Gestattet
+
+die Zollverwaltung dem Antragsteller oder der Antragstellerin die
+Besichtigung der zurückbehaltenen Halbleitererzeugnisse, so nimmt sie bei der
+Festlegung des Zeitpunkts auf die Interessen des Antragstellers oder der Antragstel-
+
+21
+22
+23
+24
+
+6
+
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
+SR 231.1
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
+
+Topographienverordnung
+
+231.21
+
+lerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des
+Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+Art. 18c25
+
+Aufbewahrung von Beweismitteln bei Vernichtung
+der Halbleitererzeugnisse
+
+1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
+
+Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin
+beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 77
+Absatz 1 des Urheberrechtsgesetzes vom 9. Oktober 199226 auf. Nach Ablauf dieser
+Frist fordert sie die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den
+Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu
+tragen. Ist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der
+Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise
+er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung
+die Proben oder Muster.
+2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
+
+fien der vernichteten Halbleitererzeugnisse erstellen, soweit damit der Zweck der
+Sicherung von Beweismitteln gewährleistet ist.
+Art. 1927
 
 Gebühren
 
-Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Halbleitererzeugnisse richten sich nach der Verordnung
-vom 22. August 198423 über die Gebühren der Zollverwaltung.
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200728 über die Gebühren der Zollverwaltung.
 
 5. Abschnitt: Inkrafttreten
 Art. 20
 Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 
-20
-21
-22
-23
+25
+26
+27
+28
 
-6
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
+Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
 SR 231.1
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
-[AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007
-(SR 631.035).
+Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2543).
+SR 631.035
+
+7
+
+231.21
+
+8
+
+Urheberrecht
