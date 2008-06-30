@@ -1,341 +1,378 @@
 ---
 jurisdiction: "TI"
 number: "1.5.4.3"
-title: "Regolamento sulla protezione civile"
+title: "Regolamento sulla protezione civile --> 1.5.4.1.1 / 520.110"
 lang: "it"
-version: "2004-04-05"
-source: "https://www.lexfind.ch/tolv/99884/it"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/99889/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19516"
 format: "pdf"
 ---
 
 1.5.4.3
 Regolamento
-sulla protezione civile
-(del 1° febbraio 1994)
+sulla protezione civile (RPCi)
+(del 3 giugno 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli articoli 18 della Legge cantonale di applicazione alla Legge federale del 23 marzo 1962 sulla
-protezione civile e 15 della Legge cantonale di applicazione alla Legge federale sull’edilizia di protezione
-civile e relativa ordinanza,
+vista la legge del 26 febbraio 2007 sulla protezione civile (in seguito LPCi),
 d e c r e t a :
-Capitolo I
-Norme generali e organizzazione
-Competenze1)
-1Al Dipartimento delle Istituzioni è assegnata la direzione generale e l’esecuzione delle
+Capitolo primo
+Disposizioni generali
+Dipartimento competente
+(art. 2 cpv. 1 LPCi)
 Art. 1
-prescrizioni federali e cantonali in materia di protezione civile. Esso emana le necessarie direttive.
-2
-Per tale attività il Dipartimento si avvale dell’Uﬃcio di protezione civile, della Sezione del militare e della
-protezione della popolazione.2)
-Commissione consultiva
-Art. 2
-Il Dipartimento nomina una commissione consultiva per l’esame di problemi generali in materia di
-protezione civile.
+Il Dipartimento delle istituzioni è l’autorità competente per l’applicazione della
+legge sulla protezione civile e emana le necessarie direttive.
 Pianificazione cantonale
-1Il Consiglio di Stato fissa:
-Art. 3
-a)
-le necessità per i rifugi pubblici, gli impianti di condotta e del servizio sanitario coordinato (posti
-comando, impianti di apprestamento, posti sanitari, posti sanitari di soccorso e centri operatori protetti,
-in seguito definiti impianti), da realizzare nelle singole regioni;
+(art. 2 cpv. 2 LPCi)
+1Il Consiglio di Stato approva ogni quattro anni:
+Art. 2
+a) la pianiﬁcazione delle organizzazioni regionali e dell’istruzione per quanto di competenza
+cantonale;
+b) la pianificazione per la realizzazione, il rinnovo e l’equipaggiamento di rifugi e impianti.
+2Il Dipartimento, considerate le necessità delle Regioni di protezione civile, fissa:
+a) l’organizzazione e il coordinamento di tutti gli enti che si occupano dell’applicazione delle
+disposizioni in materia di protezione civile;
 b)
-il piano indicativo di realizzazione di tali rifugi ed impianti con la previsione della partecipazione
-finanziaria del Cantone.
-2Il Dipartimento, considerate le necessità delle regioni, fissa:
-a) il numero regolamentare degli astretti da istruire;
-b) il programma quinquennale per l’istruzione cantonale e quello regionale per quanto di competenza del
-Cantone;
-c) l’organizzazione e il coordinamento di tutti gli enti che si occupano dell’applicazione e delle disposizioni
-in materia di protezione civile;
-d) le necessità per le attrezzature, l’equipaggiamento e i veicoli, coordinandone gli acquisti.
-3La pianificazione cantonale deve essere aggiornata annualmente.
-Organizzazione di protezione civile (regioni)
-1Il Cantone è suddiviso in sei comprensori di protezione civile regionali (regioni) nelle forme
-Art. 4
-previste dalla legge.
-2I comprensori delle regioni sono i seguenti:
-a) Tre Valli:
-Distretti di Riviera, Leventina e Blenio;
-b) Bellinzonese:
-Distretto di Bellinzona, esclusi i Comuni di Isone e Medeglia;
-c) Locarno e Vallemaggia:
-Distretti di Locarno e Vallemaggia;
-d) Lugano-Campagna:
-Circoli della Magliasina, Sessa, Breno, Capriasca, Taverne e Agno; i Comuni di Cadempino, Cureglia,
-Lamone, Isone e Medeglia;3)
-e) Lugano-Città:
-Comune di Lugano e Circoli di Carona, Sonvico e Vezia esclusi i Comuni di Cadempino, Cureglia e
-Lamone;4)
-f) Mendrisiotto:
-
-Distretto di Mendrisio e circolo del Ceresio.
-3Il Dipartimento suddivide le regioni in settori, quartieri e isolati, tenendo conto delle direttive federali e della
-
-pianificazione cantonale.
-Attribuzione della regione
-Art. 5
-La regione esercita tutte le attribuzioni che la legge assegna ai Comuni, riservato quanto previsto
-dall’art. 7 del presente regolamento, ed in particolare:
-a)
-promuove la realizzazione degli impianti e dei rifugi pubblici, secondo la pianiﬁcazione cantonale, in
-collaborazione con il Dipartimento;
-b) fornisce la consulenza ai Comuni per la realizzazione degli impianti e dei rifugi pubblici;
-c)
-procede alla ripartizione delle spese di costruzione degli impianti e, se del caso, dei rifugi pubblici,
-coordinando il versamento delle quote-parti al Comune che ha realizzato l’opera;
-d)
-gestisce gli impianti e, se del caso, i rifugi pubblici, riservate eventuali convenzioni speciali con il
-singolo Comune;
-e) segue dal proﬁlo tecnico la realizzazione di tutte le costruzioni di protezione civile, secondo le direttive
-dell’UPCi;
-f) gestisce il controllo dei dati delle persone tenute a prestare il servizio di PCi;
+il programma quadriennale per l’istruzione cantonale e regionale per quanto di
+competenza del Cantone;
+c) il numero minimo dei militi da istruire;
+d) le esigenze minime per ogni formazione;
+e)
+le necessità per le attrezzature, l’equipaggiamento e i veicoli di valenza cantonale e ne
+coordina gli acquisti;
+f)
+la procedura di chiamata in servizio dei militi e le modalità riguardanti le sanzioni
+disciplinari nei loro confronti;
 g)
-assoggetta e incorpora gli astretti, designa e promuove i quadri e gli specialisti secondo le direttive
-degli Uffici federali e cantonali della protezione civile;
+le necessità e i requisiti tecnici supplementari per i rifugi e gli impianti da realizzare, da
+rinnovare e da equipaggiare;
+h) le modalità riguardanti le sanzioni in materia di edilizia di protezione civile.
+Capitolo secondo
+Organizzazione della protezione civile
+Regioni di protezione civile
+a. Comprensorio
+1Il Cantone è suddiviso in sei comprensori di protezione civile regionali (Regioni di
+Art. 3
+protezione civile) nelle forme previste dalla legge.
+2I comprensori delle Regioni di protezione civile sono i seguenti:
+a) Regione TreValli: Distretti di Riviera, Leventina e Blenio;
+b) Regione Bellinzonese: Distretto di Bellinzona, esclusi i Comuni di Isone e Medeglia;
+c) Regione Locarno e Vallemaggia: Distretti di Locarno e Vallemaggia;
+d)
+Regione Lugano-Campagna: Circoli della Magliasina, Sessa, Breno, Capriasca, Taverne e
+Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone, Isone e
+Medeglia;
+e)
+Regione Lugano-Città: Comuni di Lugano e Muzzano, Circoli di Carona, Sonvico e Vezia,
+esclusi i Comuni di Cadempino, Cureglia e Lamone;
+f)
+Regione Mendrisiotto: Distretto di Mendrisio e Circolo del Ceresio.
+3Le Regioni suddividono il loro territorio tenendo conto delle direttive federali e cantonali.
+b. Compiti
+Art. 4
+La Regione esercita tutte le attribuzioni che la legge assegna ai Comuni, riservato
+quanto previsto dall’articolo 7 del presente regolamento, ed in particolare:
+
+a)
+
+promuove la realizzazione degli impianti e dei rifugi, secondo la pianiﬁcazione cantonale,
+in collaborazione con il Dipartimento;
+b) fornisce la consulenza ai Comuni per la realizzazione dei rifugi pubblici;
+c) gestisce gli impianti, le attrezzature speciali e quelle d’allarme della popolazione e, se del
+caso, i rifugi pubblici, riservate eventuali convenzioni speciali con il singolo Comune;
+d) segue dal proﬁlo tecnico la realizzazione e il rinnovo delle costruzioni di protezione civile,
+secondo le direttive federali e cantonali;
+e) gestisce il controllo dei dati delle persone tenute a prestare il servizio di protezione civile;
+f)
+designa e promuove i quadri e gli specialisti secondo le direttive federali e cantonali di
+protezione civile;
+g)
+mette a disposizione il personale necessario per l’istruzione sulla base di un’apposita
+convenzione con il Cantone;
 h)
-organizza e coordina, sulla base del programma cantonale, l’istruzione dei quadri, degli specialisti e
-degli astretti. L’istruzione pratica viene organizzata di regola presso il centro cantonale d’istruzione di
-Rivera, salvo disposizioni contrarie dell’UPCi;
-i) allestisce un programma quinquennale per l’istruzione che sarà aggiornato annualmente; il programma
-e gli aggiornamenti sono trasmessi all’UPCi;
-l) allestisce e pubblica gli avvisi di chiamata per i servizi di istruzione (rapporti, corsi, esercizi);
-m) istituisce, previa autorizzazione del Dipartimento, la sezione di sorveglianza per il raﬀorzamento della
-Polizia cantonale;
-n)
-istituisce, previa autorizzazione del Dipartimento, i distaccamenti di pronto intervento in caso di
-catastrofe;
-o) propone all’UPCi gli stabilimenti obbligati a istituire gli organismi di protezione;
-p) segnala tempestivamente all’UPCi ogni infrazione alle prescrizioni federali e cantonali in materia;
-q) può stipulare polizze d’assicurazione responsabilità civile per danni a terzi causati dagli astretti e dal
-proprio personale a titolo professionale;
-r)
-collabora con le organizzazioni interessate per garantire i compiti di protezione fuoco deﬁniti dalle
-riforme federali.
-Rapporto annuale
-1La regione presenta al Dipartimento un rapporto annuale sull’attività svolta entro il 30 giugno
+allestisce e pubblica gli avvisi di chiamata per i servizi di istruzione (rapporti, corsi,
+esercizi);
+i)
+istituisce, sulla base delle direttive del Dipartimento, le formazioni di intervento;
+j )
+segnala tempestivamente al Dipartimento ogni infrazione alle prescrizioni federali e
+cantonali in materia;
+k) effettua il collaudo dei rifugi obbligatori;
+l)
+fornisce al Dipartimento i dati della pianiﬁcazione e attribuzione per la gestione dei rifugi
+(PIAT);
+m)
+controlla periodicamente la prontezza operativa e la manutenzione dei rifugi e degli
+impianti secondo le direttive federali e cantonali.
+c. Collaborazione con gli altri partner
+della protezione della popolazione
+Art. 5
+A favore degli altri enti, in particolare per i partner della protezione della
+popolazione, essa esegue i preparativi e svolge anche le seguenti attività:
+condotta: allestimento posti comando e sale di condotta, messa a disposizione di aiuti alla
+condotta e addetti stampa;
+assistenza: collaborazione nella gestione dell’evacuazione, allestimento e gestione di
+centri d’accoglienza, supporto a strutture socio-sanitarie;
+protezione beni culturali: collaborazione e supporto tecnico;
+salvataggio: messa a disposizione di formazioni in base alle richieste dei partner e alla
+tipologia dell’evento;
+logistica: messa a disposizione e gestione di materiale, costruzioni protette e
+infrastrutture di condotta, sussistenza e trasporti in generale;
+altri compiti: messa a disposizione di militi o formazioni specialistiche per compiti
+specifici.
+d. Rapporto annuale
+1La Regione presenta al Dipartimento un rapporto annuale sull’attività svolta.
 Art. 6
-dell’anno successivo.
 2Il Dipartimento ne fissa le modalità e i contenuti.
-Attribuzioni del Comune
+Comuni: compiti
 1Il Comune è competente per:
 Art. 7
-a) concordare con la regione il piano delle realizzazioni di rifugi pubblici, e curarne l’aggiornamento;
+a) concordare con la Regione e il Dipartimento il piano delle realizzazioni dei rifugi e curarne
+l’aggiornamento;
 b) realizzare e gestire i rifugi pubblici;
-c) realizzare gli impianti sulla base delle pianificazioni cantonale e regionale;
-d)
-collaborare con la regione nell’allestimento della pianiﬁcazione dell’attribuzione dei posti protetti alla
-popolazione e di statistiche richieste dalle competenti Autorità federali e cantonali, fornendo i necessari
-dati e documenti.
-2Le attribuzioni di cui al cpv. 1 lett. b) e c) possono essere affidate alle regioni con un accordo tra le parti.
+c) collaborare con la Regione per la realizzazione degli impianti sulla base delle pianiﬁcazioni
+cantonale e regionale;
+d ) collaborare con la Regione e il Cantone nell’allestimento della pianiﬁcazione della
+gestione dei rifugi fornendo i necessari dati e documenti.
+2Le attribuzioni di cui al capoverso 1 lettera b possono essere aﬃdate alle Regioni con un
+accordo tra le parti.
 3Al Comune sono inoltre assegnati i compiti seguenti:
 a) allarmare la popolazione in tempo di pace;
-b) comunicare le mutazioni del controllo degli abitanti concernenti gli astretti alla regione entro 10 giorni;
-c) effettuare tempestivamente i controlli richiesti dalla regione per gli assenti ingiustificati dai servizi;
-d) segnalare all’UPCi ogni modiﬁca o variante eﬀettuata dal proprietario nella realizzazione del progetto di
-costruzione per il quale è stata rilasciata la licenza edilizia;
-e) segnalare all’UPCi tutte le notiﬁche concernenti gli interventi edili che i proprietari di ediﬁci intendono
-effettuare;
-f) effettuare il collaudo dei rifugi obbligatori in edifici privati;
-g) segnalare all’UPCi ogni abuso in materia di edilizia di protezione civile.
-Contributi sostitutivi
-a) ammontare e incasso
+b) comunicare alla Regione le mutazioni del controllo degli abitanti concernenti i militi;
+c)
+eﬀettuare tempestivamente i controlli richiesti dalla Regione per gli assenti ingiustiﬁcati
+dai servizi;
+d)
+segnalare al Dipartimento ogni modiﬁca o variante eﬀettuata dal proprietario nella
+realizzazione del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;
+e) segnalare al Dipartimento tutte le notiﬁche concernenti gli interventi edili che i proprietari
+di edifici intendono effettuare;
+f)
+segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile.
 
-1Il Dipartimento determina l’ammontare dei contributi sostitutivi.
+Commissione cantonale consultiva (CCC)
 Art. 8
-2Il Dipartimento ﬁssa all’inizio di ogni anno i contributi sostitutivi a dipendenza delle dimensioni dei rifugi e
-ne dà pubblicazione sul foglio ufficiale.
-3I contributi sono incassati dal Comune, prima dell’inizio dei lavori, e vengono evidenziati in un conto
-separato.
-4L’incasso e la gestione dei contributi sostitutivi possono essere aﬃdati alla regione che tiene un conto
-particolare dove gli stessi vengono contabilizzati separatamente per Comune.
-
-b) utilizzazione
-1Il Comune utilizza i contributi sostitutivi, secondo le disposizioni di legge, prioritariamente per la
+Il Dipartimento nomina una Commissione cantonale consultiva per l’esame di
+problemi generali in materia di protezione civile e ne definisce i compiti e le competenze.
+Conferenza dei Presidenti delle Regioni
+1Le Regioni costituiscono la Conferenza dei Presidenti.
 Art. 9
-costruzione di rifugi pubblici, per il loro rinnovamento e per il loro equipaggiamento e secondariamente per
-la costruzione di impianti regionali fino a concorrenza della quota parte comunale.
-2I contributi sostitutivi disponibili al momento della liquidazione delle fatture del rifugio pubblico, vengono
-dedotti dalle spese che danno diritto ai sussidi stessi.
-3Se il costruendo rifugio pubblico non copre l’intero fabbisogno del Comune con il consenso dell’UPCi i
-contributi sostitutivi disponibili possono essere utilizzati parzialmente, considerando il rapporto fra i posti
-protetti previsti in tale rifugio e quelli che devono ancora essere attuati.
-Rimedi di diritto
-1Contro le decisioni in materia di contributi sostitutivi è data facoltà di reclamo al Dipartimento
+2Il Cantone e la Conferenza dei Presidenti delle Regioni si riuniscono almeno una volta all’anno
+per discutere sull’impostazione e su altri temi di portata generale.
+Capitolo terzo
+Militi e istruzione
+Volontari e naturalizzati
+1L’incorporazione quale volontario nella protezione civile è di competenza della
 Art. 10
-entro 15 giorni dall’intimazione.
-2La decisione su reclamo è suscettibile di ricorso al Consiglio di Stato nel termine 15 giorni.
-Capitolo II
-Servizi supplementari
-In generale
-1In ogni regione viene istituito un distaccamento di pronto intervento in caso di catastrofe.
+Regione ed è concessa quando necessaria per completare gli eﬀettivi o per garantire esigenze
+particolari.
+2I naturalizzati a partire dal 26° anno di età sottostanno agli obblighi di protezione civile.
+3La decisione d’incorporazione è subordinata all’apprezzamento medico, obbligatorio per tutti
+i candidati, che si svolge al Centro di reclutamento.
+Proscioglimento anticipato
+(art. 11 LPCi)
 Art. 11
-2Il Dipartimento può ordinare alla regione la creazione di una sezione di sorveglianza.
-3A tali distaccamenti o sezioni sono attribuiti gli astretti che vi acconsentono; in questo caso essi svolgono
-servizio di protezione civile.
-4Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le attrezzature
-speciali.
-Distaccamenti di intervento in caso di catastrofe
-a) collaborazione, impiego e istruzione
-1I distaccamenti di pronto intervento in caso di catastrofe possono essere chiamati a collaborare
+Il Dipartimento decide il proscioglimento anticipato dei militi conformemente ai
+requisiti previsti dalla legislazione federale.
+Durata dei corsi
+(art. 14 LPCi)
 Art. 12
-con altri enti di soccorso, in particolare per
-a) il salvataggio delle persone e il loro soccorso;
-b) la salvaguardia dei beni;
-c) il ripristino dei servizi vitali.
-2L’impiego nel comprensorio regionale è deciso dalla regione.
-3Il Consiglio di Stato può ordinare l’impiego al di fuori del comprensorio regionale.
-4L’istruzione è curata dalla regione secondo le modalità fissate dal Dipartimento.
-b) costi
-1I costi per l’equipaggiamento, per le attrezzature, per i veicoli e per l’istruzione, dedotti i sussidi,
+Il Dipartimento deﬁnisce la durata dei singoli corsi, riservati gli articoli da 33 a 36
+della legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione
+civile (LPPC).
+Istruzione
+(art. 15 LPCi)
+1L’iter di formazione dei militi incorporati nella protezione civile si compone dei
 Art. 13
-sono a carico delle regioni.
-2I costi per l’impiego all’interno della regione sono a carico di quest’ultima. Quelli ordinati dal Consiglio di
-Stato al di fuori del comprensorio regionale sono, per principio, a carico di chi ha richiesto l’intervento; il
-Cantone, in casi eccezionali, può assumersi tali oneri.
-Sezioni di sorveglianza
-1Il Consiglio di Stato, su richiesta del Dipartimento, può ordinare la chiamata delle sezioni di
+seguenti moduli:
+istruzione generale di base;
+istruzione tecnica di base;
+istruzione specialistica;
+istruzione quadri.
+2Non esiste il diritto ad accedere automaticamente alla formazione tecnica di base.
+3Il Dipartimento stabilisce i contenuti dell’istruzione e ne sorveglia l’esecuzione.
+Cambiamenti di funzione e di incorporazione
+1La Regione può modiﬁcare la funzione iniziale del milite ﬁno al termine
 Art. 14
-sorveglianza per il raﬀorzamento della polizia, in particolare per il disciplinamento del traﬃco e lo
-sbarramento o la sorveglianza di zone sinistrate.
-2L’istruzione tecnica è curata dalla regione in collaborazione con la Polizia cantonale, secondo le modalità
-fissate dal Dipartimento.
-3I costi per l’equipaggiamento speciale, l’istruzione tecnica e l’impiego, dedotti i sussidi federali, sono a
-carico del Cantone.
-
-Partecipazione agli SMC cantonali o locali
-1Gli astretti alla protezione civile possono essere chiamati, se vi acconsentono, a far parte di stati
+dell’istruzione generale di base, dandone immediata comunicazione al Dipartimento.
+2Il cambiamento di Regione avviene per decisione delle Regioni interessate, con
+comunicazione al Dipartimento.
+Capitolo quarto
+Formazioni specialistiche e di intervento
+In generale
+1In ogni Regione vengono istituite delle formazioni di primo e di secondo scaglione.
 Art. 15
-maggiori di condotta (SMC) cantonale o locali; in questo caso gli astretti svolgono servizio di protezione
-civile.
-2I costi per l’eventuale impiego sono regolati dalla legge per il caso di necessità.
-Capitolo III
-Sussidi
-Sussidi per:
-a) rifugi pubblici
-1Per la costruzione e l’equipaggiamento dei rifugi pubblici il Consiglio di Stato assegna un
+Le formazioni di primo scaglione sono costituite dai primi elementi necessari all’impiego.
+2Il Dipartimento può ordinare alla Regione la creazione di ulteriori formazioni specialistiche.
+3Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le
+attrezzature speciali.
+Costi
+1I costi per l’equipaggiamento, per le attrezzature e per i veicoli sono per principio
 Art. 16
-sussidio del 20 % della spesa sussidiabile riconosciuta.
-b) centri operatori protetti
-2Per la realizzazione e per l’equipaggiamento dei Centri operatori protetti il Consiglio di Stato sussidia, in
-ragione della metà, la quota restante riconosciuta dalla Confederazione ﬁno al massimo del 20 % della
-spesa sussidiata.
-c) altri impianti regionali
-3Per la realizzazione degli impianti di condotta (posti comando, impianti di apprestamento), dei posti sanitari
-e dei posti sanitari di soccorso il Consiglio di Stato sussidia in ragione della metà la quota restante
-riconosciuta dalla Confederazione. Tale criterio di sussidiamento vale anche per eventuali centri d’istruzione
-regionali, alla condizione che vengano riconosciuti dalla Confederazione.
-d) altre costruzioni a uso polivalente
-4Per favorire un uso polivalente dei rifugi pubblici e degli impianti d’apprestamento esistenti o da realizzare
-per scopi estranei alla protezione civile in tempo di pace, il Consiglio di Stato versa un sussidio del 20% del
-costo per l’esecuzione di infrastrutture, arredamenti e servizi supplementari indispensabili non sussidiati
-dalla Confederazione, ritenuto un massimo del 24% dell’importo totale riconosciuto dalla Confederazione, a
-prescindere dalla deduzione di eventuali contributi sostitutivi.
-e) distaccamenti di pronto intervento
-in caso di catastrofe
-5Il Consiglio di Stato per i distaccamenti di pronto intervento in caso di catastrofe versa un sussidio del 50%
-della spesa sussidiabile per l’equipaggiamento e le attrezzature e del 20% di quella per i veicoli.
-Richiesta del sussidio
+a carico delle Regioni;
+2Il Cantone partecipa ai costi del materiale per le formazioni di primo intervento.
+3Il Dipartimento decide in merito all’alienazione di materiale, mezzi ed equipaggiamento
+forniti dal Cantone o da questo ﬁnanziato; in quest’ultimo caso, alla Regione è versata una
+parte del ricavo in proporzione ai costi d’acquisto da essa sostenuti.
+
+Nel caso di vendita, i partner della protezione della popolazione hanno la priorità.
+4I costi per l’impiego ordinato dalla Regione di protezione civile sono a carico di quest’ultima,
+quelli ordinati dal Cantone o da altre Regioni, al di fuori del comprensorio regionale sono, per
+principio, a carico di chi ha ordinato l’intervento; in casi eccezionali, il Cantone può assumersi
+tali oneri.
+Partecipazioni agli Stati maggiori (SM)
 Art. 17
-Il Comune o la regione che intende ottenere un sussidio deve presentare preventivamente
-all’UPCi una domanda, corredata con la necessaria documentazione.
-Modalità di versamento del sussidio
-per le costruzioni
-1Il sussidio per le costruzioni è versato ratealmente al committente in base all’avanzamento dei
+I militi della protezione civile possono essere chiamati, previo accordo con le
+Regioni, a far parte di stati maggiori di condotta cantonali.
+Stato maggiore della protezione civile
 Art. 18
-lavori e alle disponibilità dello Stato.
-2L’ultima rata è versata al termine dei lavori, a collaudo avvenuto e dopo l’approvazione della liquidazione
-finale da parte dell’Ufficio federale della protezione civile.
-Capitolo IV
-Rifugi
-Proprietari e possessori di immobili
-a) sistemazione, equipaggiamento e
-impianti dei rifugi
-1I proprietari di immobili devono sistemare i rifugi ed equipaggiarli con il materiale indicato nelle
+Se le circostanze operative lo giustiﬁcano, il Cantone può far capo allo Stato
+maggiore di condotta della protezione civile per la gestione dell’evento; questo Stato
+maggiore può essere completato con elementi dei partner.
+Capitolo quinto
+Costruzioni protette
+Zone di valutazione
+1La raccolta dei dati e la determinazione delle zone di valutazione sono aggiornate
 Art. 19
-prescrizioni tecniche ed organizzative dell’Ufficio federale della protezione civile.
-2I proprietari e i possessori di immobili devono tollerare impianti ed attrezzature, in particolare gli impianti
-tecnici d’allarme.
-b) sopralluoghi
-1I proprietari e i possessori di immobili sono tenuti ad autorizzare sopralluoghi eﬀettuati da
+di regola ogni quattro anni.
+2Le zone di valutazione possono essere in casi eccezionali estese oltre i conﬁni comunali se
+attraverso questa operazione si ottiene una compensazione ottimale dei posti protetti.
+3Il fabbisogno di posti protetti nelle zone di valutazione è coperto quando esiste un posto
+protetto completo a disposizione di ogni abitante con dimora ﬁssa secondo le normative
+federali.
+Proprietari e possessori di immobili.
+Sistemazione, equipaggiamento e
+infrastrutture dei rifugi
+1I proprietari di immobili devono sistemare i rifugi ed equipaggiarli con il materiale
 Art. 20
-funzionari cantonali e regionali nonché da parte di astretti della protezione civile delle singole regioni, per il
-controllo dei rifugi privati e delle sirene d’allarme.
-2Queste persone devono essere in possesso di una carta di legittimazione.
-
-3Il proprietario e il possessore dell’ediﬁcio devono essere preventivamente avvisati e possono presenziare
-
-al sopralluogo.
-Edifici privi d’interrato
-1Negli ediﬁci privi d’interrato deve essere costruito un rifugio di protezione civile secondo le
+indicato nelle prescrizioni tecniche ed organizzative dell’Uﬃcio federale della protezione della
+popolazione.
+2I proprietari e i possessori di immobili devono tollerare infrastrutture ed attrezzature, in
+particolare gli impianti tecnici d’allarme.
+Sopralluoghi
+1I proprietari e i possessori di immobili sono tenuti a consentire sopralluoghi
 Art. 21
-vigenti istruzioni tecniche emanate dall’Ufficio federale della protezione civile.
-2Se il rifugio non può essere costruito nell’ediﬁcio stesso, l’opera di protezione deve essere eseguita nel
-terreno immediatamente adiacente.
-Rifugi pubblici in edifici privati
-1Con il consenso del Dipartimento, gli enti pubblici possono realizzare impianti di protezione
+eﬀettuati da funzionari cantonali e regionali così come da militi della protezione civile per il
+controllo dei rifugi e delle sirene d’allarme.
+2Le persone che eﬀettuano il controllo devono essere in possesso di un documento di
+legittimazione.
+3Il proprietario e il possessore dell’ediﬁcio devono essere preventivamente avvisati e possono
+presenziare al sopralluogo.
+Raggruppamento di rifugi
 Art. 22
-civile, in particolare rifugi pubblici, in ediﬁci privati. Restano riservate le competenze del Consiglio di Stato di
-cui all’art. 16.
-2In tale caso l’ente pubblico sottoscrive con il privato una convenzione che ne regola la proprietà, l’uso in
-tempo di pace e la manutenzione. La convenzione deve essere approvata dal Dipartimento.
-Capitolo V
-Surrogazione e disposizioni penali
-Inadempienza del Comune e della regione
-1In caso di inadempienza del comune o della regione nell’esecuzione delle misure ordinate o
+Per assicurare entro un congruo termine la realizzazione di rifugi collettivi, il
+proprietario è tenuto a fornire una garanzia ﬁnanziaria per l’importo pari al costo di
+realizzazione del rifugio, ritenuto comunque che la garanzia deve ammontare almeno alla
+somma dei contributi sostitutivi corrispondenti ai posti protetti da realizzare.
+Collaudo
+1Per l’esecuzione del collaudo il Dipartimento ﬁssa una tassa dell’importo massimo
 Art. 23
-nella preparazione dei mezzi, il Dipartimento ne ordina la realizzazione entro un congruo termine.
-2Se il detto termine assegnato cade infruttuosamente, il Dipartimento procede alla realizzazione.
-3I relativi oneri sono a carico del Comune o della regione secondo i criteri di ripartizione ﬁssati nelle
-convenzioni o negli statuti.
-Inadempienza dei privati
-1In caso di inadempienza di un privato nell’esecuzione delle misure ordinate in materia di
+di fr. 500.-- da versare alla Regione che effettua il collaudo.
+2Se il collaudo deve essere ripetuto poiché la costruzione non ottempera le condizioni tecniche
+stabilite dalla legislazione e dalle prescrizioni in materia, la tassa è nuovamente dovuta.
+3Se il collaudo non può essere eseguito per impedimenti causati dal proprietario, l’ente
+incaricato fattura le spese.
+Controlli periodici
 Art. 24
-costruzione di rifugi del loro equipaggiamento ed arredamento e della loro manutenzione, il Dipartimento ne
-ordina la realizzazione entro un congruo termine.
-2Se il termine assegnato scade infruttuosamente, il Dipartimento procede alla realizzazione.
-3Le relative spese sono poste a carico del privato.
-4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Comune il contributo
-sostitutivo.
-5Rimane riservato il procedimento penale.
-Procedimenti penali
-1
+Le Regioni controllano periodicamente la prontezza operativa e la manutenzione
+dei rifugi e degli impianti e la loro conformità con le esigenze tecniche minime stabilite dalla
+legislazione federale.
+Rifugi pubblici o impianti di protezione
+
+in edifici privati
+1Con il consenso del Dipartimento, i Comuni e le Regioni possono realizzare
 Art. 25
-Le infrazioni alle disposizioni federali sono perseguite dal Dipartimento, nei casi di multa o
-ammonimento, secondo la legge di procedura per le contravvenzioni.5)
-2
-Le decisioni penali e le dichiarazioni di non luogo a procedere devono essere inviate in copia integrale al
-Ministero pubblico della Confederazione.
-Capitolo VI
-Entrata in vigore
-Entrata in vigore
+costruzioni protette, in particolare rifugi pubblici, in edifici privati.
+2In tale caso l’ente pubblico sottoscrive con il privato una convenzione che ne regola la
+proprietà, l’uso in tempo di pace e la manutenzione; la convenzione deve essere approvata
+dal Dipartimento.
+Rifugi pubblici per più Comuni
+1In zone particolarmente carenti in posti protetti il Dipartimento promuove la
 Art. 26
-Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.6)
+collaborazione tra Comuni per la realizzazione congiunta di uno o più rifugi pubblici.
+2In tal caso viene sottoscritta una convenzione che ne regola la proprietà, l’uso in tempo di
+pace e la manutenzione; la convenzione deve essere approvata dal Dipartimento.
+Soppressione di rifugi
+1Gli eventuali sussidi devono essere restituiti se il rifugio adempie ai requisiti
+Art. 27
+minimi richiesti dalle normative federali.
+2I proprietari sono tenuti al versamento di un contributo sostitutivo pari ai posti soppressi
+qualora il rifugio adempie ai requisiti minimi richiesti.
+Tasse
+1La tassa della decisione di esonero e di riesame è dovuta dal titolare del
+Art. 28
+permesso di costruzione e è incassata dal Cantone.
+2Il Cantone, per le decisioni riguardanti proprie iniziative edili, è esonerato dal pagamento
+della tassa di decisione.
+3La tassa per ogni collaudo è dovuta dal proprietario dell’immobile alla Regione che ne esegue
+il collaudo.
+Capitolo sesto
+Contributi sostitutivi
+Ammontare e Incasso
+(art. 35 cpv. 1 LPCi)
+1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
+Art. 29
+2Il Dipartimento ﬁssa all’inizio di ogni anno i contributi sostitutivi a dipendenza del numero dei
+posti protetti obbligatori dei rifugi e ne dà pubblicazione sul Foglio ufficiale.
+3I contributi sono incassati dal Comune, prima dell’inizio dei lavori, e ﬁgurano in un conto
+separato.
+4L’incasso e la gestione dei contributi sostitutivi possono essere aﬃdati alla Regione che tiene
+un conto particolare dove gli stessi vengono contabilizzati separatamente per Comune.
+Impiego
+(art. 36 cpv. 1 LPCi)
+Art. 30
+L’impiego dei contributi sostitutivi deve essere approvato e autorizzato dal
+Dipartimento, il quale tiene il controllo dei contributi sostitutivi incassati, conservati e spesi.
+Utilizzo per altri scopi di protezione civile
+(art. 36 cpv. 3 e 4 LPCi)
+Art. 31
+Il Dipartimento, sentiti il Comune interessato, la Regione coinvolta e la
+Commissione consultiva cantonale, potrà deﬁnire le priorità sull’impiego dei contributi
+sostitutivi per altri scopi di protezione civile.
+Modalità di impiego dei contributi sostitutivi
+1I contributi sostitutivi sono versati al beneﬁciario in base all’avanzamento dei
+Art. 32
+lavori o dietro fattura controllata e accettata.
+2L’ultima rata è versata di regola al termine della prestazione riconosciuta e dopo
+l’approvazione della liquidazione finale.
+Rimedi di diritto
+1Contro le decisioni in materia di contributi sostitutivi è data facoltà di reclamo al
+Art. 33
+Dipartimento entro il termine di 15 giorni dalla notificazione.
+2Contro la decisione su reclamo è data facoltà di ricorso al Consiglio di Stato entro il termine di
+15 giorni dalla notificazione.
+Capitolo settimo
+Surrogazione
 
-Pubblicato nel BU 1994, 55
-
-Note:
-1)
-
-Nota marginale modificata dal R 30.3.2004; in vigore dal 5.4.2004 - BU 2004, 163.
-
-2)
-
-Cpv. modificato dal R 30.3.2004; in vigore dal 5.4.2004 - BU 2004, 163.
-
-3)
-
-Let. modificata dal R 30.3.2004; in vigore dal 5.4.2004 - BU 2004, 163.
-
-4)
-
-Let. modificata dal R 30.3.2004; in vigore dal 5.4.2004 - BU 2004, 163.
-
-5)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-
-6)
-
-Entrata in vigore: 8 febbraio 1994 - BU 1994, 55.
+Inadempienza del Comune e della Regione
+1In caso di inadempienza del Comune o della Regione nell’esecuzione delle misure
+Art. 34
+ordinate o nella preparazione dei mezzi, il Dipartimento ne ordina la realizzazione entro un
+congruo termine.
+2Se tale termine scade infruttuosamente, il Dipartimento adotta le misure necessarie.
+3Gli oneri sono a carico dell’ente inadempiente.
+Inadempienza dei privati
+1In caso di inadempienza di un privato nell’esecuzione delle misure ordinate in
+Art. 35
+materia di costruzioni di rifugi, del loro equipaggiamento ed arredamento e della loro
+manutenzione, il Dipartimento ﬁssa un congruo termine per la realizzazione delle misure
+correttive.
+2Se il termine assegnato scade infruttuosamente, il Dipartimento adotta le misure necessarie.
+3Le spese sono a carico del proprietario.
+4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Comune
+il contributo sostitutivo e al Cantone l’eventuale multa.
+5Rimane riservato il procedimento penale.
+Capitolo ottavo
+Disposizioni finali
+Abrogazione
+Art. 36
+Sono abrogati:
+il regolamento del 1° febbraio 1994 sulla protezione civile;
+il decreto esecutivo del 23 marzo 2004 sulla protezione civile.
+Entrata in vigore
+Art. 37
+Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
+esecutivi ed entra in vigore il 1° luglio 2008.
+Pubblicato nel BU 2008, 320.
