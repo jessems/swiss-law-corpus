@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2008)
+del 29 settembre 1995 (Stato 1° luglio 2008)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
 59a, 62, 65 capoverso 3, 71 capoverso 4, 75, 77 capoverso 4 e 105 capoverso 1bis
-dell’ordinanza del 27 giugno 19952 sull’assicurazione malattie (OAMal)3
+dell’ordinanza del 27 giugno 19952 sull’assicurazione malattie (OAMal)3,
 ordina:
 
 Titolo 1: Prestazioni
@@ -633,7 +633,7 @@ d.
 
 per il quarto livello dei bisogni di cure: 40–82.50 franchi.38
 
-3 Ê applicabile l'articolo 44 LAMal.
+3 Ê applicabile l’articolo 44 LAMal.
 
 Sezione 3a:39 Consulenza nutrizionale
 Art. 9b40
@@ -2908,11 +2908,11 @@ determinata misura;
 prestazioni particolarmente costose o difficili, assunte dall’assicurazione
 obligatoria delle cure medico-sanitarie solo se effettuate da fornitori di prestazioni qualificati.
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 9 nov. 2005, in vigore dal
-1° gen. 2006 (RU 2006 23). Aggiornato dal n. II dell’O del DFI del 3 lug. 2006
-(RU 2006 2957), dai n. II cpv. 1 delle O del DFI del 20 dic. 2006 (RU 2006 5769),
-del 28 giu. 2007 (RU 2007 3581) e del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6839).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen.
+2006 (RU 2006 23). Aggiornato dal n. II dell’O del DFI del 3 lug. 2006 (RU 2006 2957),
+dai n. II cpv. 1 delle O del DFI del 20 dic. 2006 (RU 2006 5769), del 28 giu. 2007 (RU
+2007 3581), del 21 nov. 2007 (RU 2007 6839) e del 26 giu. 2008, in vigore dal 1° lug.
+2008 (RU 2008 3553).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -3233,7 +3233,7 @@ Sì
 Trapianto del fegato
 da donatore vivo
 
-Sì
+Si
 
 Trapianto simultaneo
 del pancreas e del rene
@@ -3251,20 +3251,27 @@ necessarie (mediamente 10 trapianti di
 fegato all’anno).
 In valutazione
 Le spese vengono coperte solamente
-previa garanzia speciale dell’assicuratore e previo esplicito accordo del
-medico di fiducia.
+previa garanzia speciale
+dell’assicuratore e previo esplicito
+accordo del medico di fiducia.
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpital Cantonal Universitaire
 di Ginevra.
-Sono incluse le spese d’operazione del
-donatore, compresa la terapia di eventuali complicazioni e un’indennità
-adeguata per la perdita di guadagno
-effettiva. È invece esclusa la responsabilità dell’assicuratore del trapiantato in
-caso di morte del donatore.
+Sono incluse le spese d’operazione sul
+donatore, compreso il trattamento di
+eventuali complicazioni, nonché le
+prestazioni secondo l’articolo 14
+capoversi 1 e 2 della legge sui trapianti
+e secondo l’articolo 12 dell’ordinanza
+sui trapianti.
+È invece esclusa la responsabilità
+dell’assicuratore del trapiantato in caso
+di morte del donatore.
 I fornitori di prestazioni devono presentare all’UFSP un registro di valutazione
 coerente con un rapporto annuale
-(monitoraggio: numero di casi, indicazione, decorso presso i riceventi/i
-donatori, costi globali per riceventi e
+(monitoraggio: numero di casi,
+indicazione, decorso presso i riceventi/
+i donatori, costi globali per riceventi e
 per donatori separatamente).
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpital Cantonal Universitaire
@@ -3315,9 +3322,9 @@ In valutazione
 1.7.2002/
 1.1.2003/
 1.1.2005/
-1.7.2005
-fino al
-30.6.2008
+1.7.2005/
+1.7.2008 bis
+31.12.2011
 
 1.1.2003
 
@@ -3373,8 +3380,9 @@ dell’assicuratore e previo esplicito
 accordo del medico di fiducia.
 Per il trattamento di ulcere venose o
 arterio-venose delle gambe refrattarie a
-terapia conservativa, vale a dire nel caso
-sia indicato un trapianto di pelle autologa o se quest’ultimo non ha avuto
+terapia conservativa, vale a dire nel
+caso sia indicato un trapianto di pelle
+autologa o se quest’ultimo non ha avuto
 successo.
 Piano di valutazione unitario con
 statistica delle quantità e dei costi.
@@ -3458,28 +3466,6 @@ No
 
 1.1.1997
 
-Chifoplastica a
-palloncino per il
-trattamento di fratture
-vertebrali
-
-Si
-
-Gel di piastrine
-per protesi totale
-del ginocchio
-Meniscotomia al laser
-
-No
-
-1.1.2006
-
-No
-
-1.1.2006
-
-50
-
 No
 
 In valutazione
@@ -3514,6 +3500,28 @@ No
 1.1.2008
 
 No
+
+Chifoplastica a
+palloncino per il
+trattamento di fratture
+vertebrali
+
+Si
+
+Gel di piastrine
+per protesi totale
+del ginocchio
+Meniscotomia al laser
+
+No
+
+1.1.2006
+
+No
+
+1.1.2006
+
+50
 
 Fratture recenti e dolorose del corpo
 vertebrale che non rispondono al
@@ -3679,6 +3687,31 @@ Stent urologici
 
 Sì
 
+2
+
+Se un intervento chirurgico è controindicato per comorbidità, per gravi
+limitazioni fisiche o per motivi tecnici.
+
+1.1.2003/
+1.1.2008
+
+1.1.2007
+
+1.8.2007
+
+Medicina interna
+
+2.1
+In generale
+Terapia con iniezione
+di ozono
+Terapia con ossigeno
+iperbarico
+
+52
+
+Sì
+
 Le spese vengono coperte soltanto
 previa garanzia speciale
 dell’assicuratore e previo esplicito
@@ -3709,31 +3742,6 @@ positivo.
 Dopo l’esaurimento delle opzioni di
 trattamento conservative, in un’istituzione specializzata in neurourologia che
 disponga di un’unità d’urodinamica
-
-Se un intervento chirurgico è controindicato per comorbidità, per gravi
-limitazioni fisiche o per motivi tecnici.
-
-1.8.2007
-
-2
-
-1.1.2007
-
-Medicina interna
-
-2.1
-In generale
-Terapia con iniezione
-di ozono
-Terapia con ossigeno
-iperbarico
-
-52
-
-Sì
-
-1.1.2003/
-1.1.2008
 
 No
 Sì
@@ -3836,15 +3844,17 @@ Sì
 1.9.1967
 
 Sì
-Sì
-Sì
 
 27.11.1975
-1.9.1967
-1.3.1995
+
+Sì
+Sì
 
 Se senza impiego di sonda è esclusa una
 sufficiente nutrizione per via orale.
+
+1.9.1967
+1.3.1995
 
 No
 
@@ -4136,9 +4146,9 @@ Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chroni
 fatigue syndrome.
 In valutazione
 In caso di forte sospetto di:
-– turbe nell’addormentarsi e del sonno,
-se la diagnosi iniziale è incerta e se
-la terapia del comportamento o medicamentosa è senza successo
+– turbe nell’addormentarsi e del
+sonno, se la diagnosi iniziale è incerta e se la terapia del comportamento
+o medicamentosa è senza successo
 – turbe persistenti del ritmo circadiano,
 quando la diagnosi clinica è incerta.
 
@@ -4319,9 +4329,8 @@ Sì
 Secondo le direttive del Gruppo di
 per la registrazione di
 lavoro «Stimolazione cardiaca ed
-un elettrocardioelettrofisiologica» della Società svizzera
-gramma sottocutaneo
-di cardiologia del 26 maggio 2000.
+un elettrocardioelettrofisiologica» della Società svizzegramma sottocutaneo
+ra di cardiologia del 26 maggio 2000.
 Sorveglianza telefoNo
 nica dei pazienti con
 stimolatore cardiaco
@@ -4331,7 +4340,8 @@ Sì
 defibrillatore
 PTCA mediante
 Sì
-pompa-pallone intraaortale
+pompa-pallone
+intraaortale
 Rivascolarizzazione
 No
 In valutazione
@@ -4406,9 +4416,10 @@ Sì
 Neurologia, inclusa la terapia del dolore
 Massaggi in caso di
 Sì
-paralisi consecutiva ad
-affezioni del sistema
-nervoso centrale
+paralisi consecutiva
+ad affezioni del
+sistema nervoso
+centrale
 Potenziali evocati
 Sì
 visuali nell’ambito di
@@ -4440,13 +4451,12 @@ di deafferentazione d’origine centrale
 cerebrali profonde
 (ad. es. lesioni del midollo spinale e
 mediante applicazione
-lesioni cerebrali, lacerazione intradurale
-di un sistema di
-del nervo) se esiste una stretta indicaneurostimolazione
-zione e se è stato effettuato un test con
-elettrodo percutaneo. Il cambiamento
-del generatore d’impulsi è compreso
-nella prestazione obbligatoria.
+lesioni cerebrali, lacerazione intraduradi un sistema di
+le del nervo) se esiste una stretta
+neurostimolazione
+indicazione e se è stato effettuato un
+test con elettrodo percutaneo. Il cambiamento del generatore d’impulsi è
+compreso nella prestazione obbligatoria.
 
 1.1.2003
 1.1.2005
@@ -4513,8 +4523,7 @@ mediante il trattamento dopaminergico
 dischinesie on).
 Accertamenti ed esecuzioni in centri
 specializzati che dispongono delle
-necessarie infrastrutture (neurochirurgia
-funzionale, neurologia, neuroradiologia).
+necessarie infrastrutture (neurochirurgia funzionale, neurologia, neuroradiologia).
 Diagnosi stabilita di un tremore cronico
 non causato dal morbo di Parkinson,
 progressione dei sintomi su un minimo
@@ -4522,9 +4531,7 @@ di due anni; controllo insufficiente dei
 sintomi mediante terapia medicamentosa.
 Accertamenti ed esecuzione in centri
 specializzati, che dispongono della
-necessaria infrastruttura (neurochirurgia
-funzionale, neurologia, elettrofisiologia
-neurologica, neuroradiologica).
+necessaria infrastruttura (neurochirurgia funzionale, neurologia, elettrofisiologia neurologica, neuroradiologica).
 Se il paziente utilizza personalmente lo
 stimolatore TENS, l’assicuratore gli
 rimborsa le spese di noleggio
@@ -4582,6 +4589,13 @@ Sì
 
 1.1.1996
 
+In caso di spasticità resistente alla
+terapia
+
+Sì
+
+Sì
+
 Resezione curativa di
 focolai epilettogeni
 
@@ -4595,13 +4609,6 @@ dell’epilessia mediante:
 secondo MorellWhisler
 – stimolazione del
 nervo vago
-
-Sì
-
-In caso di spasticità resistente alla
-terapia
-
-Sì
 
 Sì
 
@@ -4695,13 +4702,13 @@ No
 Protesi del disco
 intervertebrale
 
-Si
-
 62
 
 No
 
 Sì
+
+Si
 
 Cura dei dolori delle articolazioni
 intervertebrali lombari.
@@ -4783,8 +4790,8 @@ Si
 
 Si
 
-Esecuzione dell’intervento solo da parte
-di un operatore certificato dalla
+Esecuzione dell’intervento solo da
+parte di un operatore certificato dalla
 Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera
 d’ortopedia e dalla Società svizzera di
 neurochirurgia.
@@ -4794,8 +4801,8 @@ für Evaluative Forschung in der orthopädischen Chirurgie» dell’Università 
 Berna.
 In valutazione
 
-Esecuzione dell’intervento solo da parte
-di un operatore certificato dalla
+Esecuzione dell’intervento solo da
+parte di un operatore certificato dalla
 Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera
 d’ortopedia e dalla Società svizzera di
 neurochirurgia.
@@ -4804,8 +4811,8 @@ registro nazionale gestito dall’«Institut
 für Evaluative Forschung in der orthopädischen Chirurgie» dell’Università di
 Berna.
 In valutazione
-Esecuzione dell’intervento solo da parte
-di un operatore certificato dalla
+Esecuzione dell’intervento solo da
+parte di un operatore certificato dalla
 Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera
 d’ortopedia e dalla Società svizzera di
 neurochirurgia.
@@ -5161,8 +5168,9 @@ grasso non per causa di alcol, malattie respiratorie, glomerulopatia,
 disturbi alimentari nel corso di un
 trattamento psichiatrico.
 Definizione di adiposità, sovrappeso
-e malattie secondo le linee guida della Società svizzera di pediatria (SSP)
-del 19 dicembre 2006.
+e malattie secondo le linee guida
+della Società svizzera di pediatria
+(SSP) del 19 dicembre 2006.
 
 1.1.2008
 fino al
@@ -5472,6 +5480,7 @@ per stenosi del canale
 lacrimale
 
 No
+Si
 
 Oftalmoscopia a
 scansione laser
@@ -5482,8 +5491,6 @@ Cura del cheratocono
 mediante anelli intrastromali
 
 Sì
-
-Si
 
 7
 Otorinolaringoiatria
@@ -5512,9 +5519,8 @@ per accertamenti prima di un intervento chirurgico
 alla retina
 Controllo condotto nel centro dove
 verrà eseguito l’intervento
-Per correggere l’astigmatismo irregolare
-in caso di cheratocono, unicamente se
-una correzione con occhiali o lenti a
+Per correggere l’astigmatismo irregolare in caso di cheratocono, unicamente
+se una correzione con occhiali o lenti a
 contatto non è possibile oppure se vi è
 incompatibilità con le lenti a contatto.
 Esecuzione in centri/cliniche del tipo A,
@@ -5522,18 +5528,18 @@ B e C (secondo la lista FMH dei centri
 di perfezionamento in oftalmologia
 riconosciuti)
 
-1.1.2006/
-1.1.2008
-
 Se eseguita dal medico o sotto la sua
 direzione e sorveglianza diretta
 (v. anche gli art. 10 e 11 OPre).
 
-23.3.1972
+1.1.2006/
+1.1.2008
 
 1.1.2004
 
 1.8.2007
+
+23.3.1972
 
 Sì
 
@@ -5581,8 +5587,6 @@ Sì
 
 1.1.1993
 
-Sì
-
 Impianto di un apparecchio uditivo
 mediante ancoraggio
 osseo percutaneo
@@ -5590,7 +5594,8 @@ osseo percutaneo
 Sì
 
 Impianto chirurgico
-del sistema d’impianto
+del sistema
+d’impianto
 dell’orecchio medio
 del tipo
 «Vibrant Soundbridge» per il trattamento di ipoacusie
@@ -5598,6 +5603,8 @@ neurosensoriali
 Palatoplastica al laser
 Litotripsia del
 calcolo salivare
+
+Sì
 
 Sì
 
@@ -5746,8 +5753,8 @@ a partire dal
 RimuneraCondizioni
 zione obbligatoria
 
-– determinazione della diagnosi e
-dell’indicazione;
+– determinazione della diagnosi
+e dell’indicazione;
 – approntamento del piano terapico;
 – procedura di domanda d’autorizzazione e approntamento di
 rapporti destinati agli assicuratori-malattie;
@@ -5755,8 +5762,8 @@ rapporti destinati agli assicuratori-malattie;
 – consegna sorvegliata della
 sostanza o del preparato a condizione che non avvenga attraverso un farmacista;
 – garanzia della qualità;
-– terapia di turbe legate all’uso di
-altre sostanze psicotrope;
+– terapia di turbe legate all’uso
+di altre sostanze psicotrope;
 – valutazione del processo
 terapico;
 – richiesta d’informazioni presso
@@ -5820,16 +5827,7 @@ No
 
 1.1.1998
 
-Terapia di rilassamento secondo
-Ajuria-guerra
-Terapia mediante il
-gioco e la pittura per
-fanciulli
-Psicodramma
-Controllo della terapia
-per video
-Musicoterapia
-9
+In valutazione
 
 No
 
@@ -5838,6 +5836,13 @@ No
 Sì
 
 Secondo gli articoli 2 e 3 OPre.
+
+Terapia di rilassamento secondo
+Ajuria-guerra
+Terapia mediante il
+gioco e la pittura per
+fanciulli
+Psicodramma
 
 Sì
 
@@ -5855,6 +5860,10 @@ Sì
 
 Secondo gli articoli 2 e 3 OPre.
 
+Controllo della terapia
+per video
+Musicoterapia
+
 No
 
 13.5.1976/
@@ -5865,9 +5874,7 @@ No
 
 11.12.1980
 
-25.3.1971/
-1.1.1996
-22.3.1973
+9
 
 Radiologia
 
@@ -5885,7 +5892,9 @@ energia ai raggi X
 
 74
 
-In valutazione
+25.3.1971/
+1.1.1996
+22.3.1973
 
 Esclusi gli esami di routine (Screening)
 
@@ -6104,10 +6113,9 @@ di sospetto di disturbo microcircolatorio.
 b. in neurologia:
 – valutazione preoperatoria di
 tumori al cervello;
-– valutazione preoperatoria per la
-chirurgia di rivascolarizzazione
-complessa in caso d’ischemia
-cerebrale;
+– valutazione preoperatoria per
+la chirurgia di rivascolarizzazione complessa in caso
+d’ischemia cerebrale;
 – investigazione di demenze;
 – in caso di epilessia focale resistente alla terapia.
 In valutazione
