@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "900.10"
 title: "Règlement d'application de la loi sur la promotion de l'économie cantonale"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61277/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/61279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11582"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'application
 de la loi sur la promotion de l'économie cantonale
 
 Etat au
-24 mai 2006
+er
+1 juillet 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'économie cantonale, du 10 octobre 19781);
@@ -244,12 +245,26 @@ En principe, ces ventes ont lieu au prix de revient, frais inclus.
 RS 901.1
 
 900.10
-Art. 236) Le Département de l'économie est chargé de veiller à l'application du
+CHAPITRE 4
+Délégation de compétence et disposition finale6)
+Art. 22a7) 1Le Département de l'économie est compétent pour accorder les
+aides financières découlant de l'application de la loi sur la promotion de
+l'économie cantonale, du 10 octobre 1978, et représentant des engagements
+financiers inférieurs à 400.000 francs.
+2
+
+Pour des engagements financiers n'excédant pas 100.000 francs, le
+département peut déléguer cette compétence au service compétent.
+Art. 238) Le Département de l'économie est chargé de veiller à l'application du
 présent arrêté qui entre immédiatement en vigueur et sera publié dans la
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 6)
+7)
+8)
 
+Introduit par A du 18 juin 2008 (FO 2008 N° 31)
+Introduit par A du 18 juin 2008 (FO 2008 N° 31)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 5
