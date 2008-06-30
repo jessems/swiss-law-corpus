@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.111"
 title: "Verordnung über die Leistungen und die Abgeltung der Nachführungsgeometer"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/191142/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/191143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32909"
 format: "pdf-layout"
 ---
@@ -38,11 +38,7 @@ Die Verordnung gilt für die folgenden Vermessungsgenerationen:
 
 Der Kanton ist wie folgt in vier Nachführungskreise eingeteilt:
 
-| Kreis 1: | Gemeinden Schwyz, Ingenbohl, Muotathal, Morschach, Illgau und Riemenstalden. Bezirk Gersau |
-|---|---|
-| Kreis 2: | Gemeinden Arth, Steinen, Sattel, Rothenthurm, Lauerz und Steinerberg. Bezirk Küssnacht |
-| Kreis 3: | Gemeinden Oberiberg, Unteriberg und Alpthal. Bezirke Einsiedeln und Höfe |
-| Kreis 4: | Bezirk March |
+Kreis 1: Gemeinden Schwyz, Ingenbohl, Muotathal, Morschach, Illgau und Riemenstalden. Bezirk Gersau Kreis 2: Gemeinden Arth, Steinen, Sattel, Rothenthurm, Lauerz und Steinerberg. Bezirk Küssnacht Kreis 3: Gemeinden Oberiberg, Unteriberg und Alpthal. Bezirke Einsiedeln und Höfe Kreis 4: Bezirk March
 
 ###### § 4 Nachführung von Vermessungen alter Ordnung
 
@@ -98,7 +94,7 @@ In Gebieten, für welche kein rechtskräftiges Vermessungswerk vorliegt, ist die
 
 ###### § 10a[^6] Fixpunkte Kategorie 1 und 2
 
-Die Fixpunkte 1 und 2 im Sinne von Art. 7, Abs. 1 Bst. a und Anhang A der technischen Verordnung des VBS über die amtliche Vermessung[^7] (TVAV) können im Auftrage der Dienststelle Vermessung und Geoinformation im Grundbuch angemerkt werden.
+Die Fixpunkte 1 und 2 im Sinne von Art. 7, Abs. 1 Bst. a und Anhang A der technischen Verordnung des VBS über die amtliche Vermessung[^7] (TVAV) können im Auftrage des Amtes für Vermessung und Geoinformation im Grundbuch angemerkt werden.
 
 ###### § 11 Verzeichnisse
 
@@ -111,13 +107,13 @@ Der Nachführungsgeometer führt gemeindeweise folgende Verzeichnisse:
 
 ###### § 12[^8] Verifikation
 
-<sup>1</sup> Die Verifikation der Nachführungs- und Unterhaltsarbeiten sowie die Prüfung der Nachführungs- und Unterhaltsabrechnungen erfolgen stichprobenweise jährlich durch die Dienststelle Vermessung und Geoinformation.
+<sup>1</sup> Die Verifikation der Nachführungs- und Unterhaltsarbeiten sowie die Prüfung der Nachführungs- und Unterhaltsabrechnungen erfolgen stichprobenweise jährlich durch das Amt für Vermessung und Geoinformation.
 
 <sup>2</sup> Die Nachführungsgeometer führen eine separate detaillierte Rechnung pro Gemeinde für Nachführung und Unterhalt.
 
-<sup>3</sup> Die Nachführungsgeometer haben der Dienststelle Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
+<sup>3</sup> Die Nachführungsgeometer haben dem Amt für Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
 
-<sup>4</sup> Die Dienststelle Vermessung und Geoinformation erstellt die Jahresabrechnung und den Jahresbericht zuhanden des Regierungsrates und der eidgenössischen Vermessungsdirektion.
+<sup>4</sup> Das Amt für Vermessung und Geoinformation erstellt die Jahresabrechnung und den Jahresbericht zuhanden des Regierungsrates und der eidgenössischen Vermessungsdirektion.
 
 # IV. Verkehr des Nachführungsgeometers mit dem Grundbuchamt
 
@@ -157,7 +153,7 @@ Der Nachführungsgeometer führt gemeindeweise folgende Verzeichnisse:
 
 <sup>2</sup> Bei Nachführungsarbeiten über Fr. 15'000.-- ist durch den Nachführungsgeometer eine Offerte zu erstellen. Die Akkordansätze und Stundenansätze nach § 24 gelten als Kostendach.
 
-<sup>3</sup> Die Dienststelle Vermessung und Geoinformation wirkt auf Anfrage bei der Preisfestsetzung mit.
+<sup>3</sup> Das Amt für Vermessung und Geoinformation wirkt auf Anfrage bei der Preisfestsetzung mit.
 
 ###### § 17 Kostenpflichtiger Verursacher
 
@@ -169,49 +165,41 @@ Der Nachführungsgeometer führt gemeindeweise folgende Verzeichnisse:
 
 Je Auftrag werden folgende Vergütungen geschuldet:
 
-| HG TN | VN/AV93 |
+|  | HG TN VN/AV93 Fr. Fr. Fr. |
 |---|---|
-| Fr. Fr. | Fr. |
-| a) Grenzmutation 429.60 449.50 | 487.20 |
-| b) Gebäudemutation 141.80 155.00 | 197.10 |
-| c) Situationsmutation 181.60 203.70 | 244.70 |
-| d) Rekonstruktion 217.00 230.30 | 229.20 |
+| a) Grenzmutation | 429.60 449.50 487.20 |
+| b) Gebäudemutation | 141.80 155.00 197.10 |
+| c) Situationsmutation | 181.60 203.70 244.70 |
+| d) Rekonstruktion | 217.00 230.30 229.20 |
 
 ###### § 19[^13] Feldarbeiten
 
 - a) Je Lagefixpunkt werden folgende Vergütungen geschuldet:
 
-Fr. Aufsuchen/Signalisieren 22.20
+Fr.
 
-| Aufsuchen mit Hilfsmitteln/Signalisieren | 44.30 |
+| Aufsuchen/Signalisieren | 22.20 |
 |---|---|
+| Aufsuchen mit Hilfsmitteln/Signalisieren | 44.30 |
 | Rekonstruktion mit Instrument | 87.50 |
 | Rekonstruktion ab Rückversicherung | 69.70 |
 | Kontrolle mit einfachen Mitteln oder Instrument | 35.40 |
 | Kontrolle im Rahmen einer periodischen Begehung: Punkt ohne oder mit zentrischer Rückversicherung | 42.10 |
 | Punkt mit exzentrischer Rückversicherung | 69.70 |
 | Tachymetrische Aufnahme für Versicherungsprotokoll | 69.70 |
-
-Stationierung 66.50
-
+| Stationierung | 66.50 |
 | Höhenbestimmung nivellitisch | 104.10 |
-|---|---|
 | Höhenbestimmung tachymetrisch | 22.20 |
 | Rekognoszierung und Messung Neupunkt | 158.30 |
 | Messung auf Anschlusspunkt | 88.30 |
 | Messung der Rückversicherung | 66.50 |
-
-- b) Je Grenzpunkt werden folgende Vergütungen geschuldet:
-
-Fr. Aufsuchen 13.30
-
+| b) Je Grenzpunkt werden folgende Vergütungen geschuldet: |  |
+|  | Fr. |
+| Aufsuchen | 13.30 |
 | Aufsuchen mit Hilfsmitteln | 26.60 |
-|---|---|
-
-Rekonstruktion 42.10 Kontrolle 17.70
-
+| Rekonstruktion | 42.10 |
+| Kontrolle | 17.70 |
 | Direktes Festlegen | 22.20 |
-|---|---|
 | Abstecken mit Bedingungen | 53.10 |
 | Abstecken nach Absteckungselementen | 42.10 |
 | Festlegen des Grenzverlaufes innerhalb von Gebäuden | 88.60 |
@@ -240,35 +228,22 @@ Fr.
 | Setzen eines Messingbolzens mit Dübel | 21.00 |
 | Einlassen eines Messingbolzens | 35.40 |
 | Einlassen eines grossen Messingbolzens | 66.40 |
-
 | Einbetonieren eines Messingbolzens oder einer Eisenröhre mit aufgestecktem Bolzen in Betonsockel zirka 30/30/30 cm | 66.40 |
-|---|---|
 | Einrammen eines kleinen Eisenrohres mit oder ohne Bolzen | 26.60 |
 | Einrammen eines grossen Eisenrohres oder Hartholzpfahles | 35.40 |
 | Einmeisseln und Bemalen eines kleinen Kreuzes | 35.40 |
 | Einmeisseln und Bemalen eines grossen Kreuzes | 50.90 |
 | Nachmeisseln und Bemalen eines vorhandenen Kreuzes | 21.00 |
-
-Setzen einer Kunststoffmarke (Mindestlänge 60 cm) Einschlagen 21.00 Einrammen 33.20
-
-| Einschrauben | 41.00 |
-|---|---|
-| Lochen und Verkeilen | 62.00 |
+| Setzen einer Kunststoffmarke (Mindestlänge 60 cm) Einschlagen | 21.00 |
+| Einrammen | 33.20 |
+| Einschrauben 41.00 Lochen und Verkeilen | 62.00 |
 | Entfernen eines Steines oder einer Kunststoffmarke | 27.70 |
 | Entfernen eines Messingbolzens | 21.00 |
 | Entfernen eines Kreuzes | 21.00 |
-
-- b) Je Stück (Zusatztyp) werden folgende Vergütungen geschuldet:
-
-Fr.
-
+| b) Je Stück (Zusatztyp) werden folgende Vergütungen geschuldet: | Fr. |
 | Einbetonieren eines Steines | 68.70 |
-|---|---|
-
-Abdecken eines Punktes mit Schacht, inkl. Aushub 57.50
-
+| Abdecken eines Punktes mit Schacht, inkl. Aushub | 57.50 |
 | Aufbrechen und Wiederherstellen eines Schwarzbelages | 120.70 |
-|---|---|
 | Abbauen eines Lagersteines oder von Fels | 68.70 |
 | Mindestens 15 cm tieferes Versetzen für Sicherheitsüberdeckung | 46.50 |
 | Zentrisches Versetzen einer Bodenplatte, inkl. Aushub | 76.40 |
@@ -297,36 +272,25 @@ Fr.
 
 | Gussschacht | 139.90 |
 |---|---|
-
-Zementschacht 86.20 Bodenplatte 23.30
-
+| Zementschacht | 86.20 |
+| Bodenplatte | 23.30 |
 | Bolzen D < 4 cm | 5.90 |
-|---|---|
 | Bolzen D > 4 cm | 9.30 |
-
-Dübel-Bolzen 2.90
-
+| Dübel-Bolzen | 2.90 |
 | Markstein 12/12 cm | 17.50 |
-|---|---|
 | Markstein 14/14 cm | 19.80 |
-
-Kunststoffmarke 21.00
-
+| Kunststoffmarke | 21.00 |
 | Röhre bis 50 cm Länge D < 1 Zoll | 8.70 |
-|---|---|
 | Röhre über 50 cm Länge D = 1-1.5 Zoll | 12.30 |
 | Hartholzpfahl Länge > 1 m | 12.30 |
-
-Bodenpfahl 2.30 Zeigerpfahl 2.30 Bodennagel 1.20 Nivellierbolzen 8.20
-
+| Bodenpfahl | 2.30 |
+| Zeigerpfahl | 2.30 |
+| Bodennagel | 1.20 |
+| Nivellierbolzen | 8.20 |
 | Vermessungsrohr 20 cm lang | 3.50 |
-|---|---|
 | Plastikkappe zu Vermessungsrohr | 2.30 |
-
-Plastikpflock 1.20 Fr.
-
+| Plastikpflock | 1.20 |
 | Bohren eines Grenzpunktloches | 3.50 |
-|---|---|
 | Markierungsbalken für Luftaufnahmen | 2.30 |
 | Zentrumstafel für Luftaufnahmen | 2.30 |
 | Planrolle und Porto (pro Lieferung) | 9.30 |
@@ -334,27 +298,29 @@ Plastikpflock 1.20 Fr.
 
 ###### § 23[^16] Büroarbeiten
 
-- a) Je Lagefixpunkte werden folgende Vergütungen geschuldet:
+- a) Je Lagefixpunkte werden folgende Vergütungen geschuldet: HG TN VN/AV93 Fr. Fr. Fr.
 
-|  | HG Fr. | TN Fr. | VN/AV93 Fr. |
+| Berechnung Abriss | 29.90 20.00 20.00 |
+|---|---|
+| Höhenberechnung | 29.90 20.00 20.00 |
+| Nachführung der Dateien und Pläne (bestehende Punkte) | 27.70 31.00 24.40 |
+| - pro weiteren Plan (bestehende Punkte) | 6.60 6.60 6.60 |
+| Nachführung Versicherungskroki | 10.00 10.00 10.00 |
+| Bestimmen neuer Lagefixpunkte mit Höhen | 151.70 132.80 108.50 |
+
+Bestimmen neuer Lagefixpunkte ohne Höhen 141.80 132.80 108.50 Bestimmen neuer Lagefixpunkte ohne
+
+| Versicherung | 66.50 | 56.50 | 56.50 |
 |---|---|---|---|
-| Berechnung Abriss | 29.90 | 20.00 | 20.00 |
-| Höhenberechnung 29.90 |  | 20.00 | 20.00 |
-| Nachführung der Dateien und Pläne (bestehende Punkte) | 27.70 | 31.00 | 24.40 |
-| - pro weiteren Plan (bestehende Punkte) | 6.60 | 6.60 | 6.60 |
-| Nachführung Versicherungskroki | 10.00 | 10.00 | 10.00 |
-| Bestimmen neuer Lagefixpunkte mit Höhen | 151.70 | 132.80 | 108.50 |
-| Bestimmen neuer Lagefixpunkte ohne Höhen | 141.80 | 132.80 | 108.50 |
-
-Bestimmen neuer Lagefixpunkte ohne Versicherung 66.50 56.50 56.50
-
 | - pro weiteren Plan (neue Punkte ohne Versicherung) | 10.00 | 10.00 | 10.00 |
-|---|---|---|---|
 | Erstellen Versicherungskroki | 80.90 | 80.90 | 80.90 |
 | Löschen wegfallender Lagefixpunkte (Datei und Pläne) | 31.00 | 33.20 | 28.80 |
 | - pro weiteren Plan (wegfallende Punkte) | 4.40 | 4.40 | 4.40 |
-| b) Je Grenzpunkt werden folgende Vergütungen geschuldet: |  |  |  |
-|  | HG Fr. | TN Fr. | VN/AV93 Fr. |
+
+- b) Je Grenzpunkt werden folgende Vergütungen geschuldet:
+
+|  | HG | Fr. Fr. Fr. | TN VN/AV93 |
+|---|---|---|---|
 | Berechnung der Absteckungselemente für Rekonstruktionen | 5.60 | 5.60 | 5.60 |
 | Nachführung der Dateien und Pläne bei Rekonstruktionen | 35.40 | 42.10 | 29.90 |
 | - pro weiteren Plan | 12.20 | 12.20 | 12.20 |
@@ -367,7 +333,7 @@ Bestimmen neuer Lagefixpunkte ohne Versicherung 66.50 56.50 56.50
 | Berechnung der Absteckungselemente | 5.60 | 5.60 | 5.60 |
 | Kontrolle nach erfolgter Versicherung | 7.80 | 7.80 | 7.80 |
 | Berechnung von Kreisradien (pro Kreiszentrum) | 7.40 | 7.80 | 6.60 |
-|  | HG Fr. | TN Fr. | VN/AV93 Fr. |
+|  | HG | Fr. Fr. Fr. | TN VN/AV93 |
 | Berechnung von Hilfspunkten, je Punkt | 12.20 | 12.20 | 6.60 |
 | Nachführung der Pläne (neue Grenzpunkte) | 66.50 | 66.50 | 39.90 |
 | - pro weiteren Plan | 12.20 | 12.20 | 12.20 |
@@ -377,7 +343,7 @@ Bestimmen neuer Lagefixpunkte ohne Versicherung 66.50 56.50 56.50
 
 - c) Je Situationspunkt (inklusive Gebäude) werden folgende Vergütungen geschuldet:
 
-|  | HG Fr. | TN Fr. | VN/AV93 Fr. |
+|  | HG | Fr. Fr. Fr. | TN VN/AV93 |
 |---|---|---|---|
 | Berechnung Situationspunkt | 6.60 | 6.60 | 6.60 |
 | Berechnung kontrollierter Situationspunkte | 11.00 | 11.00 | 11.00 |
@@ -389,9 +355,13 @@ Bestimmen neuer Lagefixpunkte ohne Versicherung 66.50 56.50 56.50
 | Löschen der Situationspunktkoordinaten | 3.40 | 3.40 | 3.40 |
 | Nachführung der Pläne (pro gelöschten Punkt) | 14.40 | 14.40 | 10.00 |
 | - pro weiteren Plan | 4.40 | 4.40 | 4.40 |
-| d) Je Flächen werden folgende Vergütungen geschuldet: |  |  |  |
-|  | HG Fr. | TN Fr. | VN/AV93 Fr. |
-| Flächenberechnung inklusive Dateien und Mutationstabelle, je Parzelle | 89.70 | 85.30 | 78.60 |
+
+- d) Je Flächen werden folgende Vergütungen geschuldet:
+
+HG TN VN/AV93 Fr. Fr. Fr. Flächenberechnung inklusive Dateien
+
+| und Mutationstabelle, je Parzelle | 89.70 | 85.30 | 78.60 |
+|---|---|---|---|
 | Berechnung von Teilflächen, je Teilfläche | 32.10 | 29.90 | 16.60 |
 | Kulturflächenberechnung inkl. Nachführen Dateien, je Kulturteilfläche | 48.70 | 48.90 | 46.50 |
 | Nachführung Doppel Flächenverzeichnis/Liegenschaftsverzeichnis | 8.80 | 8.80 | 3.40 |
@@ -478,17 +448,17 @@ Die Weisungen über die Nachführung der Grundbuchvermessungen im Kanton Schwyz 
 
 <sup>2</sup> Sie tritt am 1. Oktober 1999 in Kraft.[^21]
 
-[^1]: GS 19-406 mit Änderung vom 22. März 2005 (Abl 2005 506).
+[^1]: GS 19-406 mit Änderungen vom 22. März 2005 (GS 21-16) und vom 17. Juni 2008 (GS 22-22f).
 [^2]: Erlasstitel in der Fassung vom 22. März 2005.
 [^3]: SRSZ 214.110.
 [^4]: Abs. 4 neu eingefügt am 22. März 2005.
 [^5]: Abs. 3 aufgehoben am 22. März 2005.
-[^6]: Neu eingefügt am 22. März 2005.
+[^6]: Fassung vom 17. Juni 2008.
 [^7]: SR 211.432.21.
-[^8]: Abs. 1, 3 und 4 in der Fassung vom 22. März 2005.
+[^8]: Abs. 1, 3 und 4 in der Fassung vom 17. Juni 2008.
 [^9]: SRSZ 213.410.
 [^10]: Abs. 3 bis 5 neu eingefügt am 22. März 2005.
-[^11]: Abs. 2 und 3 in der Fassung vom 22. März 2005.
+[^11]: Abs. 2 in der Fassung vom 22. März 2005 und Abs. 3 in der Fassung vom 17. Juni 2008.
 [^12]: Fassung vom 22. März 2005.
 [^13]: Fassung vom 22. März 2005.
 [^14]: Fassung vom 22. März 2005.
@@ -498,4 +468,4 @@ Die Weisungen über die Nachführung der Grundbuchvermessungen im Kanton Schwyz 
 [^18]: Neu eingefügt am 22. März 2005.
 [^19]: Fassung vom 22. März 2005.
 [^20]: GS 17-1.
-[^21]: Änderung vom 22. März 2005 ist am 1. April 2005 (Abl 2005 511) in Kraft getreten.
+[^21]: Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 511) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
