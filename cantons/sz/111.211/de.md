@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.211"
 title: "Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82432/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf-layout"
 ---
@@ -124,7 +124,7 @@ Die Gebühren gemäss Art. 8 GebV-AuG werden durch die Einwohnerkontrollen der G
 
 ###### § 11[^20] Änderung von Erlassen
 
-<sup>1</sup> Ab 1. Juli 2008 gehen die in dieser Verordnung genannten Aufgaben des Militär- und Polizeidepartements (§ 2) und des Departements des Innern (§ 4) an das Volkswirtschaftsdepartement, jene der kantonalen Fremdenpolizei (§ 3) an das Amt für Migration und jene des KIGA (§ 5) an das Amt für Wirtschaft über.
+<sup>1</sup> Ab 1. Juli 2008 gehen die in dieser Verordnung genannten Aufgaben des Militär- und Polizeidepartements (§ 2) und des Departements des Innern (§ 4) an das Volkswirtschaftsdepartement, jene der kantonalen Fremdenpolizei (§ 3) an das Amt für Migration und jene des KIGA (§ 5) an das Amt für Arbeit über.
 
 <sup>2</sup> Die Haft-, Straf- und Massnahmevollzugsverordnung (HSMV) vom 19. Dezember 2006[^21] wird wie folgt geändert:
 
@@ -142,7 +142,7 @@ Die kantonale Vollzugsverordnung vom 29. Dezember 1966 zum Bundesgesetz über Au
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-70 mit Änderungen vom 21. März 1995 (GS 19-35), vom 5. November 2002 (GS 20-331), vom 13. Januar 2004 (GS 20-507), vom 6. April 2004 (GS 20-508), vom 12. Dezember 2006 (GS 21-104) und vom 18. Dezember 2007 (GS 21-169)..
+[^1]: GS 18-70 mit Änderungen vom 21. März 1995 (GS 19-35), vom 5. November 2002 (GS 20-331), vom 13. Januar 2004 (GS 20-507), vom 6. April 2004 (GS 20-508), vom 12. Dezember 2006 (GS 21-104), vom 18. Dezember 2007 (GS 21-169) und vom 17. Juni 2008 (GS 22-22a).
 [^2]: Erlasstitel in der Fassung vom 18. Dezember 2007.
 [^3]: Ingress in der Fassung vom 18. Dezember 2007.
 [^4]: SR 142.20.
@@ -152,7 +152,7 @@ Die kantonale Vollzugsverordnung vom 29. Dezember 1966 zum Bundesgesetz über Au
 [^8]: Abs. 1, 2 und 3 (neu) in der Fassung vom 18. Dezember 2007.
 [^9]: Fassung vom 18. Dezember 2007; Abs. 3 Bst. l und m aufgehoben.
 [^10]: Fassung vom 18. Dezember 2007; Abs. 3 aufgehoben.
-[^11]: Fassung vom 18. Dezember 2007.
+[^11]: Fassung vom 17. Juni 2008.
 [^12]: Fassung vom 18. Dezember 2007.
 [^13]: Gesetz über die Sozialhilfe vom 18. Mai 1983 (SRSZ 380.100); Vollziehungsverordnung zum Gesetz über die Sozialhilfe vom 30. Oktober 1984 (SRSZ 380.111).
 [^14]: Abs. 1 in der Fassung vom 18. Dezember 2007; Abs. 2 in der Fassung vom 12. Dezember 2006.
@@ -165,4 +165,4 @@ Die kantonale Vollzugsverordnung vom 29. Dezember 1966 zum Bundesgesetz über Au
 [^21]: SRSZ 250.311; GS 21-106.
 [^22]: GS 15-293.
 [^23]: Vom Bundesrat genehmigt am 4. Oktober 1990.
-[^24]: Änderungen vom 5. November 2002 sind am 15. November 2002 (Abl 2002 1890), vom 13. Januar 2004 am 1. Februar 2004 (Abl 2004 77), vom 6. April 2004 am 16. April 2004 (Abl 2004 610), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2172) und vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 33) in Kraft getreten.
+[^24]: Änderungen vom 5. November 2002 sind am 15. November 2002 (Abl 2002 1890), vom 13. Januar 2004 am 1. Februar 2004 (Abl 2004 77), vom 6. April 2004 am 16. April 2004 (Abl 2004 610), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2172), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 33) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
