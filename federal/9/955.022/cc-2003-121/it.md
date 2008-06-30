@@ -5,22 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/121"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 18 dicembre 2002 sulla prevenzione del riciclaggio di denaro e del finanziamento del terrorismo nel settore delle banche, dei commercianti di valori mobiliari e degli investimenti collettivi (Ordinanza 1 FINMA sul riciclaggio di denaro, ORD-FINMA 1)"
 short: "ORD-FINMA"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20030701-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 della Commissione federale delle banche
 relativa alla lotta contro il riciclaggio di denaro
+e il finanziamento del terrorismo
 
 955.022
 
-(Ordinanza CFB sul riciclaggio di denaro, ORD-CFB)
-del 18 dicembre 2002 (Stato 1° aprile 2003)
+(Ordinanza CFB sul riciclaggio di denaro, ORD-CFB)1
+del 18 dicembre 2002 (Stato 1° luglio 2008)
 
 La Commissione federale delle banche,
-visti gli articoli 16 capoverso 1 e 41 della legge del 10 ottobre 19971 sul riciclaggio
+visti gli articoli 16 capoverso 1 e 41 della legge del 10 ottobre 19972 sul riciclaggio
 di denaro (LRD),
 ordina:
 
@@ -37,8 +38,7 @@ persone politicamente esposte:
 quali: capi di Stato e di Governo, politici di alto rango a livello nazionale, alti funzionari dell’amministrazione, della giustizia, dell’esercito e
 dei partiti a livello nazionale, organi superiori delle imprese pubbliche
 di importanza nazionale,
-2. le imprese e persone che sono riconoscibilmente legate per motivi
-familiari, personali o d’affari alle persone sopra elencate;
+2. le imprese e persone che sono riconoscibilmente legate per motivi familiari, personali o d’affari alle persone sopra elencate;
 
 b.
 
@@ -48,39 +48,45 @@ vendita e acquisto di biglietti di banca una cifra d’affari o un reddito impor
 
 c.
 
-organizzazioni terroristiche: organizzazioni criminali ai sensi dell’articolo 260ter del Codice penale2;
+organizzazioni terroristiche: organizzazioni criminali ai sensi dell’articolo 260ter del Codice penale3;
 
 d.
 
-società del gruppo: società che, secondo i termini delle disposizioni sui fondi propri, sono comprese nel perimetro di consolidazione di un intermediario
+società del gruppo: società che, secondo i termini delle disposizioni sui fondi
+propri, sono comprese nel perimetro di consolidazione di un intermediario
 finanziario ai sensi dell’articolo 2 capoverso 1.
 
 RU 2003 554
 1
-RS 955.0
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
 2
+RS 955.0
+3
 RS 311.0
 
 1
 
 955.022
-
-Art. 2
+Art. 24
 
 Riciclaggio di denaro
 
-Campo di applicazione
+Campo d’applicazione
 
 1 La presente ordinanza si applica agli intermediari finanziari secondo l’articolo 2
 
-capoverso 2 lettere a, b e d LRD, ad eccezione delle direzioni di fondi, quando gli
-obblighi previsti dalla presente ordinanza e dalla LRD sono assunti dalla banca
-depositaria.
-2 Una società svizzera del gruppo comprendente un intermediario finanziario ai sen-
+capoverso 2 lettere a, b, bbis e d LRD.
+2 Nell’applicare l’ordinanza, e in particolare nel caso degli intermediari finanziari
 
-si del capoverso 1 può, su sua richiesta, essere assoggettata alla sorveglianza della
-Commissione federale delle banche per quel che concerne l’osservazione degli
-obblighi derivanti dalla presente ordinanza, nella misura in cui:
+secondo l’articolo 2 capoverso 2 lettere b e bbis LRD, la Commissione federale delle
+banche (Commissione delle banche) tiene conto delle specificità dell’attività esercitata.
+3 La Commissione delle banche rende pubblica la propria prassi.
+4 Una società svizzera del gruppo comprendente un intermediario finanziario ai sensi
+
+del capoverso 1 può, su sua richiesta, essere assoggettata alla sorveglianza della
+Commissione delle banche per quel che concerne l’osservazione degli obblighi
+derivanti dalla presente ordinanza, nella misura in cui:
 a.
 
 essa esercita un’attività finanziaria ai sensi dell’articolo 2 capoverso 3 LRD;
@@ -91,7 +97,8 @@ essa adempie alle condizioni previste all’articolo 14 capoverso 2 LRD;
 
 c.
 
-essa riconosce che la Commissione federale delle banche è abilitata a pronunciare nei suoi confronti le misure previste agli articoli 19 e 20 LRD;
+essa riconosce che la Commissione delle banche è abilitata a pronunciare nei
+suoi confronti le misure previste agli articoli 19 e 20 LRD;
 
 d.
 
@@ -102,19 +109,61 @@ e.
 
 il gruppo assicura che darà mandato al revisore esterno di controllare il
 rispetto della presente ordinanza e di prendere posizione in merito nel rapporto di revisione del gruppo, individualmente per ognuna delle società del
-gruppo coinvolte.
+gruppo interessate.
 
-3 La Commissione federale delle banche pubblica un elenco delle società per le quali
+5 La Commissione delle banche pubblica un elenco delle società del gruppo per le
 
-essa assicura la sorveglianza conformemente al capoverso 2.
+quali essa assicura la sorveglianza conformemente al capoverso 2.
 Art. 3
 
 Succursali e società del gruppo all’estero
 
 1 L’intermediario finanziario vigila affinché le sue succursali all’estero nonché le
 
-società estere del suo gruppo attive nel settore finanziario si conformino ai principi
-fondamentali della presente ordinanza.
+società estere del suo gruppo attive nel settore finanziario si conformino ai seguenti
+principi della legge sul riciclaggio di denaro e della presente ordinanza:
+
+4
+
+2
+
+a.
+
+il divieto di accettazione di valori patrimoniali provenienti da crimini o
+destinati al finanziamento del terrorismo;
+
+b.
+
+il divieto di finanziamento del terrorismo e il divieto d’intrattenere relazioni
+d’affari con organizzazioni criminali;
+
+c.
+
+il divieto d’intrattenere relazioni d’affari con banche fittizie;
+
+d.
+
+l’identificazione della controparte;
+
+e.
+
+la determinazione dell’avente economicamente diritto;
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza CFB sul riciclaggio di denaro
+
+f.
+
+l’applicazione di un approccio basato sul rischio;
+
+g.
+
+gli obblighi di accertamento particolari in caso di rischi superiori.5
+
+955.022
+
 2 Egli informa la Commissione federale delle banche quando:
 
 a.
@@ -137,41 +186,59 @@ Divieto di accettazione di valori patrimoniali provenienti
 dalla corruzione e da altri crimini
 
 1 L’intermediario finanziario non può accettare i valori patrimoniali di cui sa o deve
+
 presumere che provengono da un crimine, anche se questo è stato commesso
 all’estero.
-
-2
-
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
 2 Sono segnatamente considerati di origine criminale i valori patrimoniali che pro-
 
-vengono dalla corruzione, dalla sottrazione di fondi pubblici, dall’abuso di autorità
-o dall’infedeltà nella gestione pubblica.
+vengono dalla corruzione, dalla sottrazione di fondi pubblici, dall’abuso di autorità o
+dall’infedeltà nella gestione pubblica.
 3 L’accettazione per negligenza di valori patrimoniali provenienti da un crimine può
+
 mettere in questione la garanzia di un’attività irreprensibile richiesta all’intermediario finanziario.
+Art. 56
 
-Art. 5
+Divieto di finanziamento del terrorismo e di relazioni d’affari con
+organizzazioni criminali
 
-Divieto di relazioni d’affari con organizzazioni criminali
-o terroristiche
+L’intermediario finanziario non può intrattenere relazioni d’affari con imprese e
+persone di cui sa o deve presumere che finanziano il terrorismo o costituiscono
+un’organizzazione criminale, che sono membri di un’organizzazione di questo tipo o
+la sostengono.
+Art. 5bis 7
 
-L’intermediario finanziario non può intrattenere nessuna relazione d’affari con
-imprese o persone di cui sa o deve presumere che costituiscono un’organizzazione
-terroristica o un’organizzazione criminale di altro genere o che sono membri di
-un’organizzazione di questo tipo, la sostengono o la finanziano.
+Divieto di relazioni d’affari con banche fittizie
+
+L’intermediario finanziario non può intrattenere relazioni d’affari con banche che
+non hanno una presenza fisica nello Stato secondo il diritto del quale sono organizzate (banche fittizie), a meno che facciano parte di un gruppo finanziario che è
+oggetto di una sorveglianza consolidata adeguata.
+5
+6
+7
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+3
+
+955.022
 Art. 6
+
+Riciclaggio di denaro
 
 Relazioni con banche corrispondenti
 
-1 Le disposizioni della presente ordinanza si applicano anche alle relazioni con ban-
+1 Le disposizioni della presente ordinanza si applicano anche alle relazioni con
 
-che corrispondenti.
-2 L’intermediario finanziario non può intrattenere relazioni d’affari con banche che
-non hanno una presenza fisica nello Stato secondo il diritto del quale sono organizzate, ad eccezione delle banche che fanno parte di un gruppo finanziario che è
-oggetto di una sorveglianza consolidata adeguata.
+banche corrispondenti.
+2 Un intermediario finanziario che effettua operazioni quale banca corrispondente
+
+per conto di un intermediario finanziario estero si accerta in modo appropriato che
+questi non possa avviare relazioni d’affari con banche fittizie.8
 
 Sezione 3: Misure di organizzazione
 Art. 7
@@ -182,6 +249,7 @@ Relazioni d’affari che comportano un rischio superiore
 
 finanziario stabilisce criteri per il riconoscimento di relazioni
 d’affari che comportano rischi giuridici e rischi di reputazione superiori.
+
 2 In funzione dell’attività dell’intermediario finanziario entrano in considerazione
 
 segnatamente i criteri seguenti:
@@ -214,18 +282,15 @@ g.
 
 il Paese di origine o di destinazione di pagamenti frequenti.
 
-3
+3 Le relazioni d’affari con persone politicamente esposte e quelle con intermediari
 
-955.022
+finanziari esteri per i quali un intermediario finanziario svizzero effettua operazioni
+quale banca corrispondente sono considerate in ogni caso a rischio superiore.9
+4 L’intermediario
 
-Riciclaggio di denaro
-
-3 Le relazioni d’affari con persone politicamente esposte sono considerate in ogni
-caso a rischio superiore.
-4 L’intermediario finanziario determina le relazioni d’affari che comportano un
+finanziario determina le relazioni d’affari che comportano un
 rischio superiore conformemente ai capoversi 1 e 2 e le designa come tali per l’uso
 interno.
-
 Art. 8
 
 Transazioni che comportano un rischio superiore
@@ -233,6 +298,21 @@ Transazioni che comportano un rischio superiore
 1 L’intermediario finanziario stabilisce criteri per il riconoscimento di transazioni
 
 che comportano rischi giuridici e rischi di reputazione superiori.
+
+8
+9
+
+4
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza CFB sul riciclaggio di denaro
+
+955.022
+
 2 In funzione dell’attività dell’intermediario finanziario entrano in considerazione
 
 segnatamente i criteri seguenti:
@@ -272,9 +352,8 @@ Sorveglianza globale dei rischi giuridici e di reputazione
 finanziario che possiede succursali all’estero oppure dirige un
 gruppo finanziario che comprende società estere, deve determinare, limitare e controllare in maniera globale i suoi rischi giuridici e dei rischi di reputazione legati al
 riciclaggio di denaro e al finanziamento del terrorismo.
-2 Egli deve assicurare che:
 
-4
+2 Egli deve assicurare che:
 
 a.
 
@@ -288,25 +367,31 @@ b.
 le società del gruppo mettono a disposizione degli organi competenti del
 gruppo le informazioni necessarie alla sorveglianza globale dei rischi giuridici e dei rischi di reputazione.
 
-Ordinanza CFB sul riciclaggio di denaro
+3 L’intermediario
 
-955.022
+finanziario deve informare immediatamente la Commissione
+federale delle banche quando constata che l’accesso alle informazioni relative alle
+controparti o agli aventi economicamente diritto è, in certi Paesi, esclusa o seriamente limitata per motivi di ordine giuridico o pratico.
 
-3 L’intermediario finanziario deve informare immediatamente la Commissione federale delle banche quando constata che l’accesso alle informazioni relative alle controparti o agli aventi economicamente diritto è, in certi Paesi, esclusa o seriamente
-limitata per motivi di ordine giuridico o pratico.
 4 L’intermediario finanziario che fa parte di un gruppo finanziario svizzero o estero
 garantisce agli organi di sorveglianza interni o al revisore esterno del gruppo
 l’accesso, in caso di bisogno, alle informazioni concernenti determinate relazioni
 d’affari, nella misura necessaria alla sorveglianza globale dei rischi giuridici e dei
 rischi di reputazione.
 
+5
+
+955.022
 Art. 10
+
+Riciclaggio di denaro
 
 Direttive interne sulla lotta contro il riciclaggio di denaro
 
 1 L’intermediario finanziario emana direttive interne sulla lotta contro il riciclaggio
 
-di denaro e le comunica ai consulenti della clientela nonché a tutti gli altri collaboratori interessati.
+di denaro e il finanziamento del terrorismo e le comunica ai consulenti alla clientela
+e a tutti gli altri collaboratori interessati.10
 2 Disciplina segnatamente:
 
 a.
@@ -352,20 +437,40 @@ all’articolo 8 capoverso 2 lettera a.
 3 Le direttive sono emanate dal consiglio di amministrazione o dalla direzione gene-
 
 rale.
-Art. 11
+Art. 1111
 
-Formazione del personale
+Integrità e formazione del personale
 
-L’intermediario finanziario vigila affinché i consulenti della clientela e tutti i collaboratori interessati ricevano periodicamente una formazione sugli aspetti per essi
-essenziali della lotta contro il riciclaggio.
+La lotta contro il riciclaggio di denaro e il finanziamento del terrorismo esige personale integro e adeguatamente formato. L’intermediario finanziario seleziona accuratamente il personale e si preoccupa della formazione regolare dei consulenti alla
+clientela e di tutti gli altri collaboratori interessati sugli aspetti per loro essenziali
+della lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
+Art. 11bis12
 
-5
+Nuove tecnologie
 
-955.022
+L’intermediario finanziario si accerta, in special modo nel caso di operazioni senza
+contatto personale con la controparte, che i pericoli legati all’utilizzazione di nuove
+tecnologie siano adeguatamente rilevati, limitati e controllati nell’ambito della
+gestione dei rischi.
+
+10
+11
+12
+
+6
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza CFB sul riciclaggio di denaro
 
 Art. 12
 
-Riciclaggio di denaro
+955.022
 
 Sistemi di sorveglianza delle transazioni
 
@@ -373,11 +478,14 @@ Sistemi di sorveglianza delle transazioni
 
 e gestisce un sistema informatico che lo aiuti a rilevare le transazioni che comportano un rischio superiore conformemente all’articolo 8 capoversi 1, 2 e 3 lettera a.
 2 Le transazioni rilevate dal sistema di sorveglianza devono essere valutate entro un
-congruo termine. Se necessario devono essere espletate le chiarificazioni supplementari di cui all’articolo 17.
-3 Gli intermediari finanziari con un numero ristretto di controparti e aventi economicamente diritto o quelli che effettuano un numero limitato di transazioni possono
-rinunciare all’uso di un sistema di sorveglianza informatico, nella misura in cui incaricano il loro revisore esterno di eseguire un controllo annuale approfondito sulla
-loro sorveglianza delle transazioni.
 
+congruo termine. Se necessario devono essere espletate le chiarificazioni supplementari di cui all’articolo 17.
+3 Gli intermediari finanziari con un numero ristretto di controparti e aventi economi-
+
+camente diritto o quelli che effettuano un numero limitato di transazioni possono
+rinunciare all’uso di un sistema di sorveglianza informatico, nella misura in cui
+incaricano il loro revisore esterno di eseguire un controllo annuale approfondito
+sulla loro sorveglianza delle transazioni.
 Art. 13
 
 Servizio interno di lotta contro il riciclaggio di denaro
@@ -389,19 +497,16 @@ sostegno e i consigli necessari al responsabile di linea e alla direzione nell�
 responsabilità.
 2 Il servizio interno di lotta contro il riciclaggio di denaro:
 
-a.
+a.13 prepara le direttive interne sulla lotta contro il riciclaggio di denaro e il
+finanziamento del terrorismo;
+b.14 sorveglia, in accordo con l’organo di revisione interno, il revisore esterno e i
+responsabili di linea, l’applicazione delle direttive interne sulla lotta contro il
+riciclaggio di denaro e il finanziamento del terrorismo;
+c.15 pianifica e sorveglia la formazione interna in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
 
-prepara le direttive interne sulla lotta contro il riciclaggio di denaro;
-
-b.
-
-sorveglia, d’accordo con l’organo di revisione interno, il revisore esterno e i
-responsabili di linea, l’applicazione delle direttive interne sulla lotta contro
-il riciclaggio di denaro;
-
-c.
-
-pianifica e sorveglia la formazione interna in materia di lotta contro il riciclaggio di denaro;
+13
+14
+15
 
 d.
 
@@ -423,10 +528,21 @@ g.
 si assicura che l’organo della direzione competente per decidere l’ammissione o il proseguimento di relazioni d’affari conformemente all’articolo 22
 capoverso 1 riceva le informazioni necessarie per la sua decisione.
 
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+7
+
+955.022
+
+Riciclaggio di denaro
+
 3 L’intermediario finanziario può, sotto la sua responsabilità, incaricare specialisti
 esterni dei compiti del servizio interno di lotta contro il riciclaggio di denaro, se:
-
-6
 
 a.
 
@@ -437,35 +553,64 @@ b.
 
 l’istituzione di un tale servizio non appare appropriata.
 
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
 Sezione 4: Obblighi generali di diligenza
-Art. 14
+Art. 1416
 
 Identificazione della controparte e determinazione dell’avente
 economicamente diritto
 
 1 Le disposizioni in materia di identificazione della controparte e di determinazione
+dell’avente economicamente diritto della «Convenzione del 7 aprile 2008 relativa
+all’obbligo di diligenza delle banche» (CDB 2008), conclusa tra le banche e
+l’Associazione svizzera dei banchieri, sono applicabili a tutti gli intermediari finanziari.
+2
 
-dell’avente economicamente diritto della Convenzione del 2 dicembre 2002 relativa
-all’obbligo di diligenza delle banche (CDB 2003), conclusa tra le banche e l’Associazione svizzera dei banchieri, sono applicabili a tutti gli intermediari finanziari.
-2 La violazione della CDB 2003 può mettere in questione la garanzia di un’attività
-irreprensibile richiesta all’intermediario finanziario.
+La Commissione delle banche può consentire agli intermediari finanziari ai sensi
+dell’articolo 2 capoverso 2 lettere b, bbis e d LRD di applicare, in luogo e vece della
+CDB 2008, altre norme d’autoregolamentazione da essa riconosciute come equivalenti.
+3 La violazione della CDB 2008 o di altre norme d’autoregolamentazione equivalen-
 
-Art. 15
+ti può mettere in questione la garanzia di un’attività irreprensibile richiesta all’intermediario finanziario.
+Art. 1517
 
 Indicazioni sull’ordinante negli ordini di bonifico
 
-1 Per tutti gli ordini di bonifico effettuati verso l’estero l’intermediario finanziario
+1 Per tutti gli ordini di bonifico di importo superiore ai 1500 franchi, l’intermediario
 
-indica il nome, il numero di conto e il domicilio della controparte ordinante oppure
-il nome di quest’ultima e un numero di identificazione.
-2 Per motivi legittimi, segnatamente in caso di ordini permanenti, l’intermediario
-finanziario può rinunciare a indicare tali dati. I motivi devono essere verificati e
-documentati.
+finanziario indica il nome, il numero di conto e l’indirizzo della controparte ordinante (ordinante). Se non possiede il numero di conto dell’ordinante, deve indicare un
+numero di identificazione riferito al cliente. L’indirizzo può essere sostituito dalla
+data di nascita e dal luogo di nascita dell’ordinante, dal suo numero d’identificazione
+come cliente o dal suo numero d’identità nazionale.
+2
 
+Nel caso di ordini di bonifico nazionali l’intermediario finanziario può limitarsi a
+fornire il numero di conto o il numero d’identificazione, nella misura in cui, su
+richiesta, è in grado di fornire le ulteriori indicazioni all’intermediario finanziario
+del beneficiario nel lasso di tempo di tre giorni lavorativi.
+
+3 L’intermediario finanziario informa i propri clienti in modo adeguato circa la
+
+comunicazione di indicazioni relative all’ordinante nel traffico dei pagamenti.
+
+16
+17
+
+8
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza CFB sul riciclaggio di denaro
+
+955.022
+
+4
+
+L’intermediario finanziario disciplina la procedura in caso di ordini con indicazioni
+incomplete sull’ordinante ai sensi del capoverso 1. In tal caso, agisce in funzione del
+rischio.
 Art. 16
 
 Negozio professionale di biglietti di banca
@@ -476,31 +621,27 @@ biglietti di banca che adempiono ai criteri di una relazione di banca di corrisp
 2 Prima dell’ammissione di una relazione l’intermediario finanziario deve informarsi
 sull’attività commerciale del negoziante professionale di biglietti di banca e procurarsi le informazioni commerciali e le referenze.
 3 L’intermediario finanziario fissa i limiti di cifra d’affari e di credito per il proprio
+
 negozio professionale di biglietti di banca nella sua totalità e per ogni controparte.
 Egli deve riesaminare questi limiti almeno una volta l’anno e controllarne il rispetto
 in modo continuo.
 4 L’intermediario finanziario che pratica il negozio professionale di biglietti di banca
+
 emana direttive a questo scopo; di regola tali direttive sono adottate dalla direzione
 generale.
 
 Sezione 5: Obblighi di diligenza particolari
-Art. 17
+Art. 1718
 
 Chiarificazioni complementari in caso di rischi superiori
 
-1 In
+1 L’intermediario finanziario procede, in misura proporzionata alle circostanze, a
 
-misura proporzionata alle circostanze, l’intermediario finanziario procede a
-chiarificazioni complementari riguardanti le relazioni e le transazioni che presentano
-rischi superiori.
-
-7
-
-955.022
-
-Riciclaggio di denaro
-
+chiarificazioni complementari riguardanti le relazioni d’affari o le transazioni che
+presentano rischi superiori.
 2 Secondo le circostanze, occorre chiarire segnatamente:
+
+18
 
 a.
 
@@ -513,7 +654,7 @@ qual è l’origine dei valori patrimoniali consegnati;
 
 c.
 
-a quale scopo i valori patrimoniali prelevati sono utilizzati;
+a quale scopo i valori patrimoniali prelevati vengono utilizzati;
 
 d.
 
@@ -530,13 +671,30 @@ dall’avente economicamente diritto;
 
 g.
 
-se la controparte o l’avente economicamente diritto sono politicamente
-esposti;
+se la controparte o l’avente economicamente diritto sono politicamente esposti;
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+9
+
+955.022
+
+Riciclaggio di denaro
 
 h.
 
-per le persone giuridiche: chi le controlla.
+per le persone giuridiche: chi le controlla;
 
+i.
+
+nelle relazioni con banche corrispondenti: quali controlli effettua la controparte per lottare contro il riciclaggio di denaro e il finanziamento del terrorismo.
+
+3
+
+Nelle relazioni quale banca corrispondente per conto di intermediari finanziari
+esteri, occorre considerare se questi sottostanno a una sorveglianza e a norme adeguate dal profilo della lotta contro il riciclaggio di denaro e il finanziamento del
+terrorismo.
 Art. 18
 
 Mezzi di chiarificazione
@@ -561,12 +719,12 @@ d.
 
 in caso di necessità, informazioni presso persone degne di fiducia.
 
-2 Le chiarificazioni sono effettuate nel rispetto della sfera privata delle persone inte-
+2 Le chiarificazioni sono effettuate nel rispetto della sfera privata delle persone
 
-ressate.
+interessate.
 3 L’intermediario finanziario verifica la plausibilità dei risultati delle chiarificazioni
-e li documenta.
 
+e li documenta.
 Art. 19
 
 Delega delle chiarificazioni complementari a terzi
@@ -589,17 +747,11 @@ può controllare l’esecuzione diligente delle chiarificazioni effettuate dai
 mandatari.
 
 2 La subdelegazione da parte del mandatario è esclusa.
-
-8
-
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
 3 La
 
 documentazione relativa alle chiarificazioni deve essere depositata presso
 l’intermediario finanziario.
+
 4 L’intermediario finanziario verifica la plausibilità dei risultati delle chiarificazioni.
 
 Art. 20
@@ -607,7 +759,13 @@ Art. 20
 Momento delle chiarificazioni complementari
 
 Non appena i rischi superiori di una relazione d’affari diventano visibili, l’intermediario finanziario intraprende le chiarificazioni complementari e le porta a termine al più presto.
+10
+
+Ordinanza CFB sul riciclaggio di denaro
+
 Art. 21
+
+955.022
 
 Ammissione di relazioni d’affari che presentano rischi superiori
 
@@ -616,9 +774,9 @@ Art. 22
 
 Responsabilità della direzione generale
 
-1 La direzione generale o almeno uno dei suoi membri prende le decisioni riguar-
+1 La direzione generale o almeno uno dei suoi membri prende le decisioni riguardan-
 
-danti:
+ti:
 a.
 
 l’ammissione e, annualmente, il proseguimento delle relazioni d’affari con le
@@ -629,16 +787,19 @@ b.
 l’applicazione, la sorveglianza e la valutazione dei controlli regolari di tutte
 le relazioni d’affari che comportano rischi superiori.
 
-2 Gli intermediari finanziari con un’attività di gestione patrimoniale molto importante e strutture con numerosi livelli gerarchici possono delegare questa responsabilità alla direzione di un’unità d’affari.
+2 Gli intermediari finanziari con un’attività di gestione patrimoniale molto importan-
+
+te e strutture con numerosi livelli gerarchici possono delegare questa responsabilità
+alla direzione di un’unità d’affari.
 
 Sezione 6: Obblighi di documentazione
-Art. 23
-
-Disponibilità dell’informazione
-
+Art. 2319
 L’intermediario finanziario organizza la propria documentazione in modo da essere
-in grado di fornire alle autorità penali o ad altre autorità autorizzate, entro un congruo termine, le informazioni e i documenti necessari a stabilire se un’impresa o una
-persona:
+in grado di fornire alle autorità di perseguimento penale o ad altre autorità autorizzate, entro un congruo termine, le informazioni e i documenti necessari a stabilire
+chi è l’ordinante di un ordine di pagamento in uscita e se un’impresa o una persona:
+
+19
+
 a.
 
 è controparte o avente economicamente diritto;
@@ -650,32 +811,21 @@ coinvolte;
 
 c.
 
-è al beneficio di una procura duratura su un conto o un deposito, nella misura in cui questa non risulti già da un registro ufficiale.
+è al beneficio di una procura duratura su un conto o un deposito, nella misura in cui questa non risulti già da un documento ufficiale.
 
-9
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+11
 
 955.022
 
 Riciclaggio di denaro
 
 Sezione 7:
-Comportamento da osservare in caso di sospetto di riciclaggio
-di denaro o di relazioni con organizzazioni terroristiche
-Art. 24
-
-Comunicazione al momento dell’apertura delle relazioni d’affari
-
-Se l’intermediario finanziario interrompe le trattative per l’apertura di una relazione
-d’affari a causa di un sospetto fondato di riciclaggio di denaro oppure di un legame
-con un’organizzazione terroristica o con un’organizzazione criminale di un altro
-tipo, lo comunica senza indugio all’Ufficio di comunicazione in materia di riciclaggio di denaro.
-Art. 25
-
-Relazioni con un’organizzazione terroristica
-
-Se la chiarificazione del retroscena economico di transazioni inusuali rivela una
-relazione con un’organizzazione terroristica, l’intermediario finanziario lo comunica
-senza indugio all’Ufficio di comunicazione in materia di riciclaggio di denaro.
+Comportamento da osservare in caso di sospetto di riciclaggio di
+denaro o finanziamento del terrorismo20
+Art. 24 e 2521
 Art. 26
 
 Comportamento in assenza di una decisione delle autorità
@@ -688,17 +838,16 @@ Art. 27
 
 Relazioni d’affari dubbiose e diritto di comunicazione
 
-1 Se un intermediario finanziario non ha sospetti fondati di riciclaggio di denaro ma
+1 Se un intermediario finanziario non ha sospetti fondati di riciclaggio di denaro o
 
-le sue osservazioni gli permettono di concludere che determinati valori patrimoniali
-provengono da un crimine, egli può fare uso del diritto di comunicazione di cui
-all’articolo 305ter capoverso 2 del Codice penale3 e comunicare le sue osservazioni
-alle autorità di perseguimento penale e all’Ufficio di comunicazione in materia di
-riciclaggio di denaro.
+finanziamento del terrorismo, ma le sue osservazioni gli permettono di concludere
+che determinati valori patrimoniali provengono da un crimine o che capitali legali
+vengono destinati a un fine criminale, egli può fare uso del diritto di comunicazione
+di cui all’articolo 305ter capoverso 2 del Codice penale22 e comunicare le sue osservazioni all’autorità di perseguimento penale e all’Ufficio di comunicazione in materia di riciclaggio di denaro.23
 2 L’intermediario finanziario esamina l’esercizio del suo diritto di comunicazione
+
 segnatamente per le relazioni d’affari che concernono importanti valori patrimoniali
 e documenta il risultato di tale esame.
-
 Art. 28
 
 Interruzione delle relazioni d’affari dubbiose
@@ -706,25 +855,37 @@ Interruzione delle relazioni d’affari dubbiose
 1 Se l’intermediario finanziario pone termine a una relazione d’affari dubbiosa senza
 
 effettuare una comunicazione per mancanza di un sospetto fondato di riciclaggio di
-denaro, egli può autorizzare il prelievo di importanti valori patrimoniali unicamente
-in una maniera che, se necessario, permette alle autorità di perseguimento penale di
-seguirne la traccia («paper trail»).
-
-3
-
-10
-
-RS 311.0
-
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
+denaro o finanziamento del terrorismo, egli può autorizzare il prelievo di importanti
+valori patrimoniali unicamente in una maniera che, se necessario, permette alle
+autorità di perseguimento penale di seguirne la traccia («paper trail»).24
 2 L’intermediario finanziario non può interrompere una relazione d’affari dubbiosa o
+
 autorizzare il prelievo di importanti valori patrimoniali se vi sono segni concreti di
 imminenti misure di sicurezza da parte di un’autorità.
 
+20
+21
+22
+23
+24
+
+12
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Abrogati da l n. I dell’O della CFB del 20 dic. 2007, con effetto dal 1° lug. 2008
+(RU 2008 2017).
+RS 311.0
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza CFB sul riciclaggio di denaro
+
 Art. 29
+
+955.022
 
 Mantenimento delle relazioni d’affari dubbiose
 
@@ -745,7 +906,8 @@ su quella della piazza finanziaria.
 Sezione 8: Revisione
 Art. 31
 I revisori esterni degli intermediari finanziari, nonché quelli delle società del gruppo
-assoggettate alla sorveglianza della Commissione federale delle banche conformemente all’articolo 2 capoverso 2, controllano il rispetto delle disposizioni della presente ordinanza e prendono posizione in merito nel loro rapporto di revisione.
+assoggettate alla sorveglianza della Commissione federale delle banche conformemente all’articolo 2 capoverso 2, controllano il rispetto delle disposizioni della
+presente ordinanza e prendono posizione in merito nel loro rapporto di revisione.
 
 Sezione 9: Disposizioni finali
 Art. 32
@@ -757,55 +919,60 @@ Disposizioni transitorie
 6–13, 15 e 17–22 entro il 30 giugno 2004. La Commissione federale delle banche
 può prorogare questo termine su richiesta motivata.
 2 Gli intermediari finanziari devono determinare le relazioni d’affari che presentano
-
 rischi superiori e designarle ad uso interno entro il 30 giugno 2004. A tale scopo
 possono di regola basarsi sui dati attuali e rinunciare a un’analisi retroattiva delle
 transazioni.
 3 I sistemi di sorveglianza delle transazioni di cui all’articolo 12 devono rilevare le
-
 transazioni effettuate dopo il 30 giugno 2004.
 4 Gli intermediari finanziari fanno esaminare i provvedimenti e lo scadenziario per
-
 l’applicazione della presente ordinanza dai loro revisori esterni e presentano in
 merito un rapporto alla Commissione federale delle banche entro il 30 settembre
 2003.
-11
-
-955.022
-
-Riciclaggio di denaro
-
 5 Nei rapporti di revisione per l’esercizio 2004, i revisori esterni devono:
 
 a.
 
 presentare le misure con cui la presente ordinanza è stata applicata dagli
 intermediari finanziari;
+13
 
+955.022
 b.
+
+Riciclaggio di denaro
 
 indicare se tramite queste misure gli intermediari finanziari rispettano le esigenze della presente ordinanza.
 
-6 Le società del gruppo che, al momento dell’entrata in vigore della presente ordi-
-
-nanza, esercitano un’attività di cui all’articolo 2 capoverso 3 LRD e che desiderano
-essere assoggettate alla sorveglianza della Commissione federale delle banche conformemente all’articolo 2 capoverso 2 della presente ordinanza o lo sono già in
+6 Le società del gruppo che, al momento dell’entrata in vigore della presente ordinanza, esercitano un’attività di cui all’articolo 2 capoverso 3 LRD e che desiderano
+essere assoggettate alla sorveglianza della Commissione federale delle banche
+conformemente all’articolo 2 capoverso 2 della presente ordinanza o lo sono già in
 applicazione della Circolare 98/1 della Commissione federale delle banche devono
 inoltrare una richiesta motivata presso la Commissione federale delle banche entro il
 30 settembre 2003. Le richieste possono essere inoltrate dal gruppo finanziario in
 modo centralizzato.
+
+Art. 32a25
+
+Disposizione transitoria della modifica del 20 dicembre 2007
+
+Gli intermediari finanziari devono conformarsi alle esigenze di cui agli articoli 7 e
+15 della presente ordinanza entro il 1° gennaio 2009.
 Art. 33
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2003
 
-12
+25
+
+14
+
+Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
 
 Ordinanza CFB sul riciclaggio di denaro
 
 955.022
-
 Allegato
 
 Indizi di riciclaggio di denaro
@@ -813,8 +980,8 @@ I. Importanza degli indizi
 A1
 Gli indizi di riciclaggio indicati qui di seguito servono in primo luogo a sensibilizzare gli intermediari finanziari. Essi permettono di segnalare le relazioni d’affari o le
 transazioni che comportano un rischio superiore. Di regola la presenza di un singolo
-indizio non permette di fondare un sospetto sufficiente dell’esistenza di una transazione di riciclaggio. Il concorso di diversi di questi elementi può tuttavia indicarne
-la presenza.
+indizio non permette di fondare un sospetto sufficiente dell’esistenza di una transazione di riciclaggio. Il concorso di diversi di questi elementi può tuttavia indicarne la
+presenza.
 A2
 La plausibilità delle dichiarazioni dei clienti sul retroscena economico di tali operazioni deve essere esaminata. A questo riguardo è importante che non tutte le dichiarazioni del cliente (ad es. un rimando a motivi fiscali o alla legislazione sulle divise)
 siano accettate senza esame.
@@ -837,7 +1004,7 @@ A7
 quando essa non è compatibile con le informazioni e le esperienze dell’intermediario
 finanziario concernenti il cliente o lo scopo della relazione d’affari.
 
-13
+15
 
 955.022
 
@@ -867,14 +1034,15 @@ Acquisto o vendita di grandi quantità di metalli preziosi da clienti occasional
 A13
 Acquisto di chèques bancari per grossi importi da clienti occasionali.
 A14
-Ordini di bonifico all’estero dati da clienti occasionali, senza ragioni legittime apparenti.
+Ordini di bonifico all’estero dati da clienti occasionali, senza ragioni legittime
+apparenti.
 A15
 Frequente conclusione di operazioni di cassa fino a un importo di poco inferiore al
 limite al di sopra del quale è richiesta l’identificazione del cliente.
 A16
 Acquisto di titoli al portatore mediante consegna fisica.
 
-14
+16
 
 Ordinanza CFB sul riciclaggio di denaro
 
@@ -895,8 +1063,8 @@ numero di conti presso lo stesso istituto, frequenti trasferimenti tra conti div
 liquidità eccessiva, ecc.).
 A21
 Fornitura di garanzie (pegni, fideiussioni) da parte di terzi sconosciuti alla banca che
-non appaiono essere in stretta relazione con il cliente né avere un motivo plausibile
-e riconoscibile di fornire tali garanzie.
+non appaiono essere in stretta relazione con il cliente né avere un motivo plausibile e
+riconoscibile di fornire tali garanzie.
 A22
 Bonifici a favore di un’altra banca senza indicazione del beneficiario.
 A23
@@ -915,7 +1083,7 @@ A27
 Versamenti in contanti da parte di un gran numero di persone diverse sul medesimo
 conto.
 
-15
+17
 
 955.022
 
@@ -954,7 +1122,7 @@ A37
 Richiesta del cliente di effettuare un bonifico non direttamente dal proprio conto ma
 da un conto «Nostro» dell’intermediario finanziario o da un conto «Diversi».
 
-16
+18
 
 Ordinanza CFB sul riciclaggio di denaro
 
@@ -964,12 +1132,13 @@ A38
 Richiesta del cliente di accettare o fare documentare garanzie che non corrispondono
 alla realtà economica o di concedere crediti a titolo fiduciario in base a una copertura fittizia.
 A39
-Procedimenti penali contro il cliente dell’intermediario finanziario per crimini, corruzione o sottrazione di fondi pubblici.
+Procedimenti penali contro il cliente dell’intermediario finanziario per crimini,
+corruzione o sottrazione di fondi pubblici.
 
-17
+19
 
 955.022
 
-18
+20
 
 Riciclaggio di denaro
