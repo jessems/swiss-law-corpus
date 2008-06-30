@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "135.61"
 title: "Tarif der Gerichtskosten in Strafsachen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24659/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/24660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5513"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Jugendstrafrechtspflege vom 28. April 1950;
 gestützt auf Artikel 63 der Strafprozessordnung vom 11. Mai 1927;
 gestützt auf das Gesetz zur Vereinfachung der Gesetzgebung betreffend
 den Bezug der Strafgerichtskosten vom 13. November 1969;
-auf Antrag der Direktion des Justiz-, Gemeinde- und Pfarreiwesens und der
-Finanzdirektion,
+auf Antrag der Direktion des Justiz-, Gemeinde- und Pfarreiwesens und
+der Finanzdirektion,
 
 beschliesst:
 I. TITEL
@@ -64,9 +64,13 @@ b) im Verlaufe des Verfahrens, aber ohne dass sie gesetzlich vorgesehen
 oder durch den Richter angeordnet sind.
 2 Sie werden durch den Gerichtsschreiber festgesetzt.
 Art. 5
+
 1 Die Kosten werden durch den Richter oder durch den Präsidenten der
+
 Behörde, welche entschieden hat, festgesetzt.
+
 2 Der Präsident des Kantonsgerichtes oder der angerufenen Abteilung des
+
 Kantonsgerichtes setzt aber nur die Kosten fest, welche das durch diese
 Behörde durchgeführte Verfahren betreffen. Alle anderen Kosten werden
 festgesetzt:
@@ -142,14 +146,13 @@ e) den Oberamtmann als Polizeirichter
 20.– bis 1250.–
 f) den Präsidenten der Jugendstrafkammer
 10.– bis 1000.–
-
+Art. 11
 3
 
 Gerichtskosten in Strafsachen – T
 
 135.61
 
-Art. 11
 Für jeden Entscheid des Kantonsgerichts oder einer seiner Abteilungen
 wird eine Gebühr von 150 bis 7500 Franken erhoben.
 Art. 12
@@ -163,7 +166,7 @@ vorgesehenen Höchstbetrages nicht übersteigen.
 III. TITEL
 Auslagen
 Art. 13
-1 Der Anzeiger, der Kläger, der Dolmetscher und der Zeuge, welche
+Der Anzeiger, der Kläger, der Dolmetscher und der Zeuge, welche
 gerichtlich vorgeladen wurden, sowie der Sachverständige erhalten,
 insofern sie es verlangen, eine angemessene Entschädigung, namentlich
 unter Berücksichtigung ihres Lohnverlustes und ihrer Unterhalts- und
@@ -172,18 +175,27 @@ Reisekosten.
 und die Schwierigkeiten des Auftrages berücksichtigt.
 3 In der Regel werden die Reisekosten gemäss Tarif der öffentlichen
 Transportunternehmungen berechnet.
+1
+
 Art. 14
-1 …
-2 …
-3 Die Polizei stellt gegebenenfalls ihre Kostenrechnung gemäss ihren
+
+1…
+2…
+3
+
+Die Polizei stellt gegebenenfalls ihre Kostenrechnung gemäss ihren
 Tarifen auf.
+
 Art. 15
-1 Für jede durch eine Strafsache verursachte Dienstreise haben die
+Für jede durch eine Strafsache verursachte Dienstreise haben die
 Magistraten und die Gerichtsmitarbeiter Anrecht:
-a) auf eine Fahrkostenentschädigung von 65 Rappen für jeden
+a) auf eine Fahrkostenentschädigung von 70 Rappen für jeden
 zurückgelegten Kilometer, sofern sie ihr privates Motorfahrzeug
 benützen, oder auf Rückvergütung der tatsächlichen Kosten, wenn sie
 ein anderes Transportmittel benützen;
+b) gegebenenfalls auf eine Verpflegungsentschädigung von 23 Franken
+für eine Hauptmahlzeit und von 7 Franken für ein Frühstück.
+1
 
 4
 
@@ -191,9 +203,8 @@ Gerichtskosten in Strafsachen – T
 
 135.61
 
-b) gegebenenfalls auf eine Verpflegungsentschädigung von 23 Franken
-für eine Hauptmahlzeit und von 7 Franken für ein Frühstück.
 2 Für Dienstreisen ausserhalb der ordentlichen Arbeitszeit haben sie zudem
+
 Anrecht:
 a) auf eine Entschädigung von 25 Franken für die zwischen 19 und 22
 Uhr oder samstags unternommenen Reisen;
@@ -226,16 +237,17 @@ geschuldete Höchstbetrag beträgt 5000 Franken.
 V. TITEL
 Gebühren der Gerichtsschreibereien
 Art. 20
+Die Gerichtsschreibereien erheben als Gebühr einen Betrag von 5
+Franken:
+
+1
+
 5
 
 Gerichtskosten in Strafsachen – T
 
 135.61
 
-1
-
-Die Gerichtsschreibereien erheben als Gebühr einen Betrag von 5
-Franken:
 a) pro Seite für einen Brief, Auszug, Bestätigung, Kopie oder
 anderweitige Mitteilung;
 b) pro Auskunft, die Nachforschungen erfordert, deren Dauer eine
@@ -271,14 +283,14 @@ das Verfahren;
 5. der noch nicht aufgehobene Teil der § 10 und 12 des Artikels 5 des
 Vollziehungsbeschlusses vom 17. Januar 1890 des Gesetzes vom 21.
 November 1889 betreffs Reiseentschädigungen;
+6. der Beschluss vom 2. März 1906 betreffend die Anwendung der
+Einstellung des Strafvollzuges bezüglich der Haftunkosten;
 6
 
 Gerichtskosten in Strafsachen – T
 
 135.61
 
-6. der Beschluss vom 2. März 1906 betreffend die Anwendung der
-Einstellung des Strafvollzuges bezüglich der Haftunkosten;
 7. der Artikel 2, insofern er die Staatsanwaltschaft betrifft, des
 Beschlusses vom 2. August 1920 zur Festsetzung der
 Reiseentschädigungen der Gerichtsbehörden und Beamten, sowie der
@@ -301,8 +313,8 @@ der
 Gerichtsgebühren-Tarife, insoweit er Entschädigungen betrifft, welche
 durch den gegenwärtigen Tarif festgesetzt sind;
 11. der Kostentarif für die Jugendstrafkammer, vom 30. Dezember 1952;
-12. der Artikel 1, mit Ausnahme der zwei ersten Positionen, des Tarifes der
-Oberamtsgebühren vom 9. Januar 1968.
+12. der Artikel 1, mit Ausnahme der zwei ersten Positionen, des Tarifes
+der Oberamtsgebühren vom 9. Januar 1968.
 Art. 23
 Der vorliegende Tarif ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.

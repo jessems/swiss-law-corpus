@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "135.61"
 title: "Tarif der Gerichtskosten in Strafsachen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24659/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/24660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5513"
 format: "pdf"
 ---
@@ -63,6 +63,7 @@ ordonnées par le juge.
 Art. 5
 1 Le juge ou le président de l’autorité qui a statué fixe les frais pénaux.
 2 Le président du Tribunal cantonal ou de la section saisie du Tribunal
+
 cantonal ne fixe toutefois les frais pénaux que pour la procédure instruite
 par cette autorité. Tous les autres frais sont fixés :
 a) si la cause n’est pas déférée à un autre juge, par le juge précédemment
@@ -74,6 +75,7 @@ d’échec de la tentative de conciliation, il peut facturer au greffe les débo
 relatifs à cette phase de la procédure.
 Art. 6
 ...
+
 Art. 7
 L’exactitude des postes de la liste de frais et leur conformité au tarif
 peuvent être contestées conformément aux prescriptions du code de
@@ -137,6 +139,7 @@ TITRE III
 Débours
 Art. 13
 1 Le dénonciateur, le plaignant, l’interprète et le témoin cités en justice
+
 ainsi que l’expert qui le désirent, reçoivent une indemnité équitable,
 compte tenu notamment de leur perte de salaire et de leurs frais de
 subsistance et de déplacement.
@@ -148,9 +151,12 @@ Art. 14
 1 ...
 2 ...
 3 La police judiciaire dresse, le cas échéant, sa note de frais conformément
+
 aux tarifs qui la concernent.
 Art. 15
+
 1 Pour tout déplacement effectué dans le cadre d’une affaire pénale, les
+
 magistrats et collaborateurs de l’ordre judiciaire ont droit :
 
 4
@@ -159,7 +165,7 @@ Frais judiciaires en matière pénale – T
 
 135.61
 
-a) à une indemnité de transport de 65 centimes par kilomètre parcouru
+a) à une indemnité de transport de 70 centimes par kilomètre parcouru
 s’ils utilisent leur voiture privée ou au remboursement de leurs frais
 effectifs s’ils utilisent un autre moyen de transport ;
 b) le cas échéant, à une indemnité de subsistance de 23 francs pour un
