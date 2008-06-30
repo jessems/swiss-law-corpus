@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordinanza del 18 dicembre 2002 concernente il fondo di soccorso del personale federale (OFSPers)"
 short: "OFSPers"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20070101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,10 @@ format: "pdf"
 Ordinanza
 concernente il fondo di soccorso del personale federale
 (OFSPers)
-del 18 dicembre 2002 (Stato 27 settembre 2005)
+del 18 dicembre 2002 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 4 capoverso 5 della legge federale del 23 giugno 20001 sulla Cassa
-pensioni della Confederazione;
-visto l’articolo 32 lettera e della legge del 24 marzo 20002 sul personale federale,
+visto l’articolo 32 lettera e della legge del 24 marzo 20021 sul personale federale,2
 ordina:
 
 Sezione 1: Forma giuridica e scopo
@@ -52,11 +50,16 @@ unità amministrative secondo l’articolo 6 dell’ordinanza del 25 novembre
 
 RU 2003 299
 1
-RS 172.222.0
-2
 RS 172.220.1
+2
+Nuovo testo giusta il n. II 5 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008
+(RU 2008 2181).
 3
-RS 611.0
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
 4
 RS 172.010.1
 
@@ -97,6 +100,15 @@ sufficienti.
 consulenza professionale.
 3 Le prestazioni si compongono di:
 
+5
+
+6
+7
+8
+9
+
+2
+
 a.
 
 prestiti vincolati e contributi se il beneficiario o i suoi famigliari, a seguito di
@@ -107,40 +119,42 @@ b.
 
 prestiti vincolati destinati al beneficiario per impedire un presumibile indebitamento o per procedere a uno sdebitamento;
 
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
+688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1,
+2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento
+(RS 171.10).
+Nuovo testo giusta il n. 6 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
+(RU 2005 4595).
+RS 173.71
+RS 173.32
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
+n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
+1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a,
+1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
+4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
+2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11
+cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
+all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7.
+RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale
+(RS 173.110).
+
+Fondo di soccorso
+
 c.
+
+172.222.023
 
 prestiti vincolati e contributi a istituzioni di soccorso del personale federale,
 esclusi i mutui ipotecari.
 
 4 Non sussiste alcun diritto a prestazioni del fondo di soccorso.
 
-5
-
-6
-7
-8
-9
-
-2
-
-[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
-1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
-2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul
-Parlamento (RS 171.10).
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
-(RU 2005 4595).
-RS 173.71
-RS 173.32
-RS 173.110
-
-Fondo di soccorso
-
 Art. 5
-
-172.222.023
 
 Principi
 
@@ -206,7 +220,17 @@ ricavi dalla vendita di oggetti trovati.
 nunciabili di cui all’articolo 4 capoverso 2 lettere a e b, l’UFPER stanzia annualmente
 un credito nel suo preventivo, su proposta del consiglio del fondo (art. 10 segg.), che
 viene messo a disposizione del fondo di soccorso.
+
+10
+
+RS 172.220.111.3
+
+3
+
+172.222.023
 Art. 7
+
+Personale federale
 
 Gestione del patrimonio
 
@@ -219,20 +243,7 @@ capoverso 2 dell’ordinanza dell’11 giugno 199012 sulle finanze della Confede
 3 Gli utili di capitale, gli interessi e gli altri ricavi sono accreditati annualmente al
 
 fondo di soccorso.
-10
-11
-12
-
-RS 172.220.111.3
-RS 611.0
-RS 611.01
-
-3
-
-172.222.023
 Art. 8
-
-Personale federale
 
 Spese amministrative
 
@@ -257,6 +268,13 @@ Art. 10
 Compiti e competenze del consiglio del fondo
 
 Il consiglio del fondo:
+
+11
+
+12
+
+4
+
 a.
 
 stabilisce in un regolamento (regolamento delle prestazioni) i criteri e la
@@ -290,6 +308,18 @@ g.
 allestisce il preventivo e il conto annuale e li sottopone all’UFPER per
 approvazione;
 
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
+art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+
+Fondo di soccorso
+
+172.222.023
+
 h.
 
 allestisce il rapporto annuale;
@@ -320,13 +350,6 @@ Composizione e costituzione del consiglio del fondo
 datori di lavoro e quattro i lavoratori. Le regioni linguistiche e i sessi devono essere
 adeguatamente rappresentati. Il responsabile del segretariato è membro d’ufficio del
 consiglio del fondo con voto consultivo.
-
-4
-
-Fondo di soccorso
-
-172.222.023
-
 2 Il consiglio del fondo si autocostituisce. Nomina il presidente e il vicepresidente
 
 (presidenza), scegliendoli tra i suoi membri. La presidenza deve essere composta di
@@ -357,7 +380,13 @@ seduta.
 
 quarti dei membri approvano una proposta. Queste decisioni devono essere riportate
 nel verbale della riunione successiva.
+
+5
+
+172.222.023
 Art. 14
+
+Personale federale
 
 Segreteria
 
@@ -387,12 +416,6 @@ Procedura di ricorso
 
 essere interposto ricorso al consiglio del fondo.
 2 Il regolamento delle prestazioni disciplina la procedura di ricorso.
-
-5
-
-172.222.023
-
-Personale federale
 
 Sezione 5: Ufficio di revisione del fondo di soccorso
 Art. 16
@@ -424,6 +447,12 @@ Sezione 6: Autorità di sorveglianza del fondo di soccorso
 Art. 18
 Il fondo di soccorso è sottoposto alla sorveglianza del Dipartimento federale dell’interno.
 
+6
+
+Fondo di soccorso
+
+172.222.023
+
 Sezione 7: Disposizioni transitorie ed entrata in vigore
 Art. 19
 
@@ -442,4 +471,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2003.
 
-6
+7
+
+172.222.023
+
+8
+
+Personale federale
