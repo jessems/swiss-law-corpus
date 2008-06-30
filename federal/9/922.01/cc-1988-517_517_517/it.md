@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-922.01
 Ordinanza
 su la caccia e la protezione dei mammiferi
 e degli uccelli selvatici
+
+922.01
+
 (Ordinanza sulla caccia OCP)
-del 29 febbraio 1988 (Stato 1° gennaio 2008)
+del 29 febbraio 1988 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 20 giugno 19861 sulla caccia (legge),
@@ -563,30 +565,26 @@ Ufficio federale15
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
 capoverso 1.16
+3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
+
+geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
+specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
+200817 sulla geoinformazione.18
 
 Sezione 7: Disposizioni finali
 Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197117, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197119, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
-Art. 20
 
-Modificazione del diritto vigente
-
-1. L’ordinanza del 19 agosto 198118 sulla conservazione delle specie è modificata
-come segue:
-Ingresso, terzo comma
-...
-Art. 1 cpv. 1 periodo introduttivo, lett. c e cpv. 2
-...
-Art. 5 lett. d a f
 15
 
 16
 17
 18
+19
 
 8
 
@@ -595,33 +593,44 @@ competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1
 (RU 1996 2243).
 Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+RS 510.620
+Introdotto dal n. 14 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RS 510.620).
 [RU 1971 851]
-[RU 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 n. II 1822 art. 27, 2000
-312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n. 8. RU 2007 2661 art.
-42].
 
 Protezione dei mammiferi e degli uccelli selvatici - O
 
+Art. 20
+
 922.01
 
+Modificazione del diritto vigente
+
+1. L’ordinanza del 19 agosto 198120 sulla conservazione delle specie è modificata
+come segue:
+Ingresso, terzo comma
+...
+Art. 1 cpv. 1 periodo introduttivo, lett. c e cpv. 2
+...
+Art. 5 lett. d a f
 ...
 Art. 7
 ...
 Art. 7a
 ...
-2 . ...19
-3. L’ordinanza del 19 agosto 198120 sulle bandite federali è modificata come segue:
+2 . ...21
+3. L’ordinanza del 19 agosto 198122 sulle bandite federali è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 21
 
 Diritto transitorio
 
-1 ...21
+1 ...23
 2 La pernice, comunemente detta starna, non può essere cacciata sino al 1° aprile
 
-2008.22
-3 ...23
+2008.24
+3 ...25
 
 Art. 22
 
@@ -629,12 +638,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-19
 20
+
 21
 22
 23
+24
+25
 
+[RU 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 n. II 1822 art. 27, 2000
+312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n. 8. RU 2007 2661 art.
+42].
 Abrogato dall’art. 6 cpv. 2 dell’O del 1° nov. 1989 sulla comunicazione [RU 1989 2328].
 [RU 1981 1452, 1986 1440. RU 1991 2304 art. 18].
 Abrogato dal n. IV 77 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
