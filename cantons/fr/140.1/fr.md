@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24290/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/24296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -117,11 +117,8 @@ Attributions
 
 1 L’assemblée communale a les attributions suivantes :
 
-a) elle décide de l’octroi du droit de cité communal et fixe le denier
-communal de naturalisation, conformément à la loi du 15 novembre
-1996 sur le droit de cité fribourgeois ;
-bis
-a ) elle décide de la délégation de tâches communales dévolues par la
+a) …
+abis) elle décide de la délégation de tâches communales dévolues par la
 loi ;
 ter
 elle décide d’un changement du nombre de conseillers
@@ -133,14 +130,14 @@ exercice, les crédits supplémentaires qui s’y rapportent, ainsi que la
 couverture de ces dépenses ;
 d) elle vote les dépenses non prévues au budget, à l’exception de celles
 dont le montant résulte de la loi ;
+e) elle décide des impôts et des autres contributions publiques, à
+l’exception des émoluments de chancellerie ;
 3
 
 Communes – L
 
 140.1
 
-e) elle décide des impôts et des autres contributions publiques, à
-l’exception des émoluments de chancellerie ;
 f) elle adopte les règlements de portée générale ;
 g) elle décide de l’achat, de la vente, de l’échange, de la donation ou du
 partage d’immeubles, de la constitution de droits réels limités et de
@@ -175,21 +172,18 @@ la période administrative.
 compétence d’arrêter le tarif des contributions publiques autres que les
 impôts, à condition qu’elle précise le cercle des assujettis, l’objet, le mode
 de calcul et le montant maximal de la contribution.
-
+4 L’assemblée communale peut déléguer au conseil communal, dans les
+limites financières qu’elle fixe, la compétence d’engager des dépenses
+entraînées par les ententes intercommunales au sens de l’article 108 de la
+présente loi. Le règlement d’exécution précise les modalités de la
 4
 
 Communes – L
 
 140.1
 
-4 L’assemblée communale peut déléguer au conseil communal, dans les
-
-limites financières qu’elle fixe, la compétence d’engager des dépenses
-entraînées par les ententes intercommunales au sens de l’article 108 de la
-présente loi. Le règlement d’exécution précise les modalités de la
 délégation de compétence. Celle-ci expire à la fin de la période
 administrative.
-
 Art. 11
 Séances
 1 L’assemblée communale est convoquée par le conseil communal au
@@ -226,6 +220,7 @@ Présidence
 d’empêchement, le syndic est remplacé par le vice-syndic ou par un autre
 membre du conseil communal.
 2 Le président dirige les délibérations et veille au maintien de l’ordre.
+
 5
 
 Communes – L
@@ -838,9 +833,8 @@ h) de délivrer les certificats de mœurs et les autres certificats prévus par 
 loi ;
 i) de prononcer les amendes prévues par les règlements communaux ;
 j) d’informer la population sur les affaires communales d’intérêt général ;
-k) de décider de l’octroi du droit de cité communal aux étrangers de la
-deuxième génération, aux Confédérés et aux Fribourgeois et de fixer le
-denier communal de naturalisation ;
+k) de décider de l’octroi du droit de cité communal, conformément à la loi
+sur le droit de cité fribourgeois ;
 l) de proposer, le cas échéant, une fusion de communes.
 Art. 61
 
@@ -859,13 +853,13 @@ affaires et l’exécution de ses décisions.
 
 fonctionnement (délibérations, consultation des dossiers, tenue et
 consultation des procès-verbaux, répartition des affaires, procédure en cas
+de conflits internes, remise des dossiers en fin de mandat). Un exemplaire
 18
 
 Communes – L
 
 140.1
 
-de conflits internes, remise des dossiers en fin de mandat). Un exemplaire
 du règlement ainsi que toute modification ultérieure sont communiqués au
 préfet et au Service des communes. Le Conseil d’Etat précise les exigences
 minimales du règlement d’organisation.
@@ -881,12 +875,13 @@ Art. 61a
 Syndic
 
 1 Le syndic dirige les séances du conseil communal.
-2 Il veille au bon fonctionnement du conseil communal et de
+2
+
+Il veille au bon fonctionnement du conseil communal et de
 l’administration communale.
 3 Il prend les mesures nécessaires en cas d’irrégularités (art. 150 et 150a).
 4 En cas d’absence ou de récusation, il est remplacé par le vice-syndic ou,
 le cas échéant, par un autre membre désigné par le conseil communal.
-
 Art. 62
 
 Séances
