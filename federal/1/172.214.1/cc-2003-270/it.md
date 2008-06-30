@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20071201-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° dicembre 2007)
+del 7 marzo 2003 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -208,7 +208,7 @@ sicurezza di altri Dipartimenti.
 
 5
 
-Nuovo testo giusta l'art. 14 dell'O del 24 ott. 2007 sull’organizzazione della condotta
+Nuovo testo giusta l’art. 14 dell’O del 24 ott. 2007 sull’organizzazione della condotta
 in materia di politica di sicurezza del Consiglio federale, in vigore dal 1° dic. 2007
 (RS 120.71).
 RS 120.71
@@ -455,12 +455,13 @@ la vendita e l’eliminazione nei settori specialistici assegnati e offre le pro
 competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
 di messa fuori servizio;
 c.12 Ufficio federale di topografia (swisstopo):
-esegue la misurazione geodetica e topografica nazionale, allestisce le carte
-nazionali, esercita la direzione generale e l’alta vigilanza sulla misurazione
-ufficiale, provvede ai rilevamenti geologici nazionali e fornisce prestazioni
-commerciali nel suo ambito specifico. Coordina i fabbisogni di dati
-dell’Amministrazione federale nel settore dei sistemi di informazione geografica mediante la gestione di un centro di competenza; quest’ultimo ha la
-facoltà di emanare istruzioni.
+esegue la misurazione geodetica, topografica e cartografica nazionale, allestisce le carte nazionali, esercita la direzione generale e l’alta vigilanza sulla
+misurazione ufficiale, provvede ai rilevamenti geologici nazionali e fornisce
+prestazioni commerciali nel suo ambito specifico. Mediante i due rispettivi
+organi di coordinamento aventi la facoltà di impartire istruzioni, coordina i
+fabbisogni dell’Amministrazione federale nei settori della geoinformazione e
+della geologia nazionale. Adempie ulteriori compiti che gli sono assegnati
+dalla legislazione in materia di geoinformazione.
 
 Sezione 7: Ufficio federale della protezione della popolazione
 Art. 14
@@ -503,8 +504,8 @@ civile, per l’istruzione nella protezione civile nonché per il materiale e
 l’edilizia di protezione civile;
 
 Nuovo testo giusta il n. I dell’O del 10 dic. 2004 (RU 2004 5257).
-Nuovo testo giusta il n. II 2 dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5441).
+Nuovo testo giusta il n. 1 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione,
+in vigore dal 1° lug. 2008 (RS 510.620).
 
 7
 
@@ -582,11 +583,11 @@ Allegato
 
 Modifica del diritto vigente
 L’allegato dell’OLOGA15 è modificato come segue:
-...
+…
 
 15
 
-RS 172.010.1. La modifica qui appresso é inserita nell'O menzionata.
+RS 172.010.1. La modifica qui appresso é inserita nell’O menzionata.
 
 9
 

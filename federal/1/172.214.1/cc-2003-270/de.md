@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20071201-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 1. Dezember 2007)
+vom 7. März 2003 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -83,7 +83,8 @@ in Zusammenarbeit mit dem EDA, in sicherheits- und verteidigungspolitischen Frag
 c.
 
 Es unterstützt das Eidgenössische Justiz- und Polizeidepartement und das
-Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
+Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und
+kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
 
 d.
 
@@ -151,7 +152,8 @@ Es sorgt für die Informations- und Dokumentationsbeschaffung, die Informationsp
 
 f.
 
-Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im Departement und in der Armee.
+Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im
+Departement und in der Armee.
 
 g.
 
@@ -185,7 +187,8 @@ Geschäfte folgende Funktionen wahr:
 a.
 
 Sie leitet aus den strategischen Zielen des Bundesrates und des Departementschefs oder der Departementschefin die entsprechenden sicherheitspolitischen Vorgaben zuhanden der Departementsführung ab und unterstützt
-den Departementschef oder die Departementschefin in der Steuerung der inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
+den Departementschef oder die Departementschefin in der Steuerung der
+inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
 Departements.
 
 b.
@@ -238,11 +241,13 @@ der Militärgerichte aus.
 
 b.
 
-Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für deren fachliche Aus- und Weiterbildung.
+Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für
+deren fachliche Aus- und Weiterbildung.
 
 c.
 
-Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der militärischen Strafverfahren.
+Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der
+militärischen Strafverfahren.
 
 d.
 
@@ -254,7 +259,6 @@ Art. 10
 Ziele und Funktionen
 
 1 Die Gruppe Verteidigung wird vom Chef der Armee geführt.
-2 Sie verfolgt entsprechend den politischen Vorgaben folgende Ziele:
 
 6
 
@@ -266,6 +270,8 @@ Organisationsverordnung für das VBS
 
 172.214.1
 
+2 Sie verfolgt entsprechend den politischen Vorgaben folgende Ziele:
+
 a.
 
 Sie stellt die Bereitschaft der Armee sicher im Hinblick auf:
@@ -275,7 +281,8 @@ Sie stellt die Bereitschaft der Armee sicher im Hinblick auf:
 
 b.
 
-Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
+Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige
+Anforderungen sicher.
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 
@@ -336,7 +343,8 @@ der Milizoffiziere.
 e.
 
 Heer:
-Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen sicher.
+Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen
+sicher.
 
 f.
 
@@ -344,20 +352,20 @@ Luftwaffe:
 Sie stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen
 sicher.
 
+5
+
+172.214.1
 g.
+
+Bundeskanzlei und eidgenössische Departemente
 
 Logistikbasis der Armee:
 Sie erfüllt Querschnittsaufgaben des Heeres und der Luftwaffe und unterstützt diese in der Ausbildung und im Einsatz.
 
-5
-
-172.214.1
-
-Bundeskanzlei und eidgenössische Departemente
-
 h.7 Führungsunterstützungsbasis:
 Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
-Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
+Führungsunterstützung der Armee und die technische Unterstützung des
+nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
 Gunsten der Verwaltung im Departement.
 Art. 11a8
 
@@ -395,7 +403,8 @@ dem militärischen Inventar ausscheidende Systeme, Material und Bauten.
 
 b.
 
-Sie unterstützt die Armee und das Departement bei der Planung, beim Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
+Sie unterstützt die Armee und das Departement bei der Planung, beim
+Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
 
 c.
 
@@ -428,10 +437,11 @@ Es stellt die Vorevaluation, die Evaluation, die Beschaffung, die Einführung
 sowie den Verkauf und die Entsorgung im zugewiesenen Fachbereich sicher
 und bringt seine Kompetenzen für die Systemverantwortlichen in der Planungs-, Nutzungs- und Ausserdienststellungsphase ein.
 c.12 Bundesamt für Landestopografie (swisstopo):
-Es führt die geodätische und die topografische Landesvermessung, erstellt
-das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und erbringt kommerzielle Dienstleistungen in seinem Fachgebiet. Es koordiniert
-die Datenbedürfnisse der Bundesverwaltung im Bereich der geografischen
-Informationssysteme, indem es ein Kompetenzzentrum führt; dieses ist weisungsberechtigt.
+Es führt die geodätische, topografische und kartografische Landesvermessung durch, erstellt das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und erbringt gewerbliche Leistungen in seinem Fachgebiet. Es
+koordiniert die Bedürfnisse der Bundesverwaltung in den Bereichen der
+Geoinformation und der Landesgeologie durch je ein weisungsberechtigtes
+Koordinationsorgan. Es erfüllt weitere Aufgaben, die ihm die Gesetzgebung
+über die Geoinformation zuweist.
 
 7. Abschnitt: Bundesamt für Bevölkerungsschutz
 Art. 14
@@ -441,7 +451,8 @@ Bundesamt für Bevölkerungsschutz verfolgt entsprechend den politischen
 Vorgaben folgende Ziele:
 a.
 
-Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
+Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem
+umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
 
 b.
 
@@ -451,24 +462,26 @@ bei.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Bevölkerungsschutz fol-
 
 gende Funktionen wahr:
-a.
 
 10
 11
 12
 
-Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
-deren Abwehr und sorgt für die entsprechende Forschung und Entwicklung.
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
-Fassung gemäss Ziff. II 2 der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5441).
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (SR 510.620).
 
 7
 
 172.214.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+a.
+
+Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
+deren Abwehr und sorgt für die entsprechende Forschung und Entwicklung.
 
 b.
 
@@ -489,7 +502,9 @@ Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und unterstützt sie bei der Ausbildung und beim Einsatz
 der Organisationen des Bevölkerungsschutzes.
 
-e.13 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
+e.13 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen
+Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen
+technischen Infrastrukturen zur Verfügung stellt.
 
 8. Abschnitt: Bundesamt für Sport
 Art. 15
@@ -568,7 +583,7 @@ Anhang
 
 Änderung bisherigen Rechts
 Der Anhang RVOV15 wird wie folgt geändert:
-...
+…
 
 15
 

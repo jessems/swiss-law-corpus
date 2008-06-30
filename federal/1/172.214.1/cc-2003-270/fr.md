@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20071201-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org-DDPS)
-du 7 mars 2003 (Etat le 1er décembre 2007)
+du 7 mars 2003 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi fédérale du 21 mars 1997
@@ -89,7 +89,8 @@ politique de sécurité et de défense;
 
 c.
 
-il soutient le Département fédéral de justice et police et le Département fédéral des finances dans les affaires relevant de la sécurité intérieure, et il coopère en accord avec eux, avec les cantons et les communes;
+il soutient le Département fédéral de justice et police et le Département fédéral des finances dans les affaires relevant de la sécurité intérieure, et il
+coopère en accord avec eux, avec les cantons et les communes;
 
 d.
 
@@ -207,7 +208,7 @@ ral dans les affaires des autres départements relevant de la politique de sécu
 4
 5
 
-Nouvelle teneur selon l'art. 14 de l'O du 24 oct. 2007 sur l'organisation de la conduite de
+Nouvelle teneur selon l’art. 14 de l’O du 24 oct. 2007 sur l’organisation de la conduite de
 la politique de sécurité du Conseil fédéral, en vigueur depuis le 1er déc. 2007 (RS 120.71)
 RS 120.71
 
@@ -452,11 +453,13 @@ b.11 l’Office fédéral des systèmes d’armes, des véhicules et du matérie
 il assure l’évaluation préliminaire, l’évaluation, l’acquisition, l’introduction,
 la vente et l’élimination dans les domaines techniques attribués et fait profiter les responsables des systèmes de ses compétences pour les phases de planification, d’utilisation et de mise hors service;
 c.12 l’Office fédéral de topographie (swisstopo):
-il gère la mensuration nationale géodésique et topographique, établit les cartes nationales, assume la direction générale et la haute surveillance de la
-mensuration officielle, garantit la réalisation d’un relevé géologique du pays
-et fournit des prestations commerciales dans son domaine de spécialisation;
-il coordonne les besoins de l’administration fédérale en matière de données
-dans le secteur des systèmes d’information géographique, en gérant un centre d’expertise habilité à donner des directives.
+Il gère la mensuration nationale géodésique, topographique et cartographique, établit les cartes nationales, assume la direction générale et la haute
+surveillance de la mensuration officielle, garantit la réalisation d’un relevé
+géologique du pays et fournit des prestations commerciales dans son
+domaine de spécialité ; il coordonne les besoins de l’administration fédérale
+dans les domaines de la géoinformation et de la géologie nationale en gérant
+un organe de coordination pour chacun d’entre eux, habilité à donner des
+directives; il accomplit d’autres tâches qui lui sont attribuées par la législation sur la géoinformation.
 
 Section 7
 
@@ -482,8 +485,8 @@ il contribue, avec le concours de ses partenaires, à faire face à de tels év�
 
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004 (RO 2004 5257).
-Nouvelle teneur selon le ch. II 2 de l’O du 26 oct. 2005, en vigueur depuis
-le 1er janv. 2006 (RO 2005 5441).
+Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
 
 7
 
@@ -603,7 +606,7 @@ Annexe
 
 Modification du droit en vigueur
 L’annexe de l’OLOGA16 est modifiée comme suit:
-...
+…
 
 16
 
