@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/249_249_249"
 title: "Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN)"
 short: "OPN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/249_249_249/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-249_249_249-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451.1
 
 (OPN)
-du 16 janvier 1991 (Etat le 1er janvier 2008)
+du 16 janvier 1991 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -80,12 +80,13 @@ leur incombent.
 
 lorsqu’elles remplissent une des tâches fédérales définies à l’art. 2 LPN. La collaboration de l’OFEV, de l’OFC et de l’OFROU est régie par l’art. 3, al. 4, LPN.11
 3 Les cantons veillent à ce que les services chargés de la protection de la nature, de la
-
 protection du paysage et de la conservation des monuments historiques collaborent à
 l’accomplissement des tâches qui leur incombent en vertu de l’art. 1.12
 4 L’OFEV, l’OFC et l’OFROU (al. 2) ainsi que les services cantonaux chargés de la
 
-protection de la nature, de la protection du paysage et de la conservation des monuments historiques (al. 3) déterminent dans le cadre de leur collaboration s’il est nécessaire de demander en vertu de l’art. 7 LPN une expertise de la commission fédérale compétente (art. 23, al. 2).13
+protection de la nature, de la protection du paysage et de la conservation des monuments historiques (al. 3) déterminent dans le cadre de leur collaboration s’il est
+nécessaire de demander en vertu de l’art. 7 LPN une expertise de la commission
+fédérale compétente (art. 23, al. 2).13
 Art. 314
 
 8
@@ -218,7 +219,8 @@ aux objectifs à atteindre;
 
 b.
 
-aux mesures probablement nécessaires pour atteindre les objectifs et leur réalisation;
+aux mesures probablement nécessaires pour atteindre les objectifs et leur
+réalisation;
 
 c.
 
@@ -301,11 +303,13 @@ Dispositions accessoires
 ges et conditions suivantes:
 a.
 
-l’objet est mis sous protection de façon permanente ou pour une période déterminée;
+l’objet est mis sous protection de façon permanente ou pour une période
+déterminée;
 
 b.
 
-l’objet est conservé dans un état conforme au but de la subvention; toute modification de cet état exige l’approbation de l’OFEV, de l’OFC ou de
+l’objet est conservé dans un état conforme au but de la subvention; toute
+modification de cet état exige l’approbation de l’OFEV, de l’OFC ou de
 l’OFROU;
 
 c.
@@ -315,7 +319,7 @@ de l’objet;
 
 d.21 une personne désignée par l’OFEV, l’OFC ou l’OFROU peut, pendant
 l’exécution des travaux, procéder à tout examen qui lui paraîtra approprié;
-e.22 ...
+e.22 …
 f.23 tous les rapports et relevés graphiques et photographiques demandés sont
 remis gratuitement à l’OFEV, à l’OFC ou à l’OFROU;
 g.24 une inscription durable indiquant le concours et la protection de la Confédération est apposée sur le monument.
@@ -340,7 +344,8 @@ destination.
 
 2 L’OFEV, l’OFC et l’OFROU peuvent renoncer à exiger les documents visés à l’al.
 
-1, let. f, si un archivage dans les règles de l’art et l’accès auprès du canton sont garantis.25
+1, let. f, si un archivage dans les règles de l’art et l’accès auprès du canton sont
+garantis.25
 20
 
 21
@@ -472,9 +477,8 @@ Subventions à des organisations33
 1 Les organisations d’importance nationale qui se vouent à la protection de la nature,
 à la protection du paysage ou à la conservation des monuments historiques et qui
 demandent une aide financière en vertu de l’art. 14 LPN déposent leur requête,
-dûment motivée, auprès de l’OFEV de l’OFC ou de l’OFROU.34 La demande contiendra des renseignements détaillés (comptes et rapports) sur l’activité de
-l’association, permettant d’estimer dans quelle mesure cette dernière fournit des
-prestations d’intérêt public donnant droit à une subvention.
+dûment motivée, auprès de l’OFEV de l’OFC ou de l’OFROU.34 La demande contiendra des renseignements détaillés (comptes et rapports) sur l’activité de l’association, permettant d’estimer dans quelle mesure cette dernière fournit des prestations
+d’intérêt public donnant droit à une subvention.
 2 Des aides financières pour des activités intéressant tout le pays peuvent également
 
 être allouées à:
@@ -493,7 +497,8 @@ la protection du paysage ou à la conservation des monuments historiques;
 
 b.
 
-des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des monuments historiques.35
+des secrétariats prévus par les conventions internationales relatives à la protection de la nature, à la protection du paysage et à la conservation des
+monuments historiques.35
 
 Nouvelle teneur selon le ch. I 4 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
@@ -531,7 +536,9 @@ Art. 13
 Principe
 
 La protection de la flore et de la faune indigènes doit si possible être assurée par une
-exploitation agricole et sylvicole appropriée de leur espace vital (biotope). Cette tâche exige une collaboration entre les organes de l’agriculture et de l’économie forestière et ceux de la protection de la nature et du paysage.
+exploitation agricole et sylvicole appropriée de leur espace vital (biotope). Cette
+tâche exige une collaboration entre les organes de l’agriculture et de l’économie
+forestière et ceux de la protection de la nature et du paysage.
 Art. 1439
 
 Protection des biotopes
@@ -640,9 +647,9 @@ d.
 
 sa particularité ou son caractère typique.
 
-7 L’auteur ou le responsable d’une atteinte doit être tenu de prendre des mesures op-
+7 L’auteur ou le responsable d’une atteinte doit être tenu de prendre des mesures
 
-timales pour assurer la protection, la reconstitution ou, à défaut, le remplacement
+optimales pour assurer la protection, la reconstitution ou, à défaut, le remplacement
 adéquat du biotope.
 Art. 15
 
@@ -690,8 +697,9 @@ Protection et entretien des biotopes d’importance nationale
 
 1 Les cantons, après avoir pris l’avis de l’OFEV, règlent les mesures de protection et
 
-d’entretien des biotopes d’importance nationale, ainsi que le financement de ces mesures.
-2 et 3 ...42
+d’entretien des biotopes d’importance nationale, ainsi que le financement de ces
+mesures.
+2 et 3 …42
 
 Art. 1843
 
@@ -728,7 +736,8 @@ Art. 1944
 Rapport avec les prestations écologiques dans l’agriculture
 
 Il convient de déduire, des indemnités prévues à l’art. 18, les contributions versées
-pour la même prestation écologique fournie sur une surface agricole utile conformément aux art. 40 à 54 de l’ordonnance du 7 décembre 1998 sur les paiements directs45 et selon l’ordonnance du 4 avril 2001 sur la qualité écologique46
+pour la même prestation écologique fournie sur une surface agricole utile conformément aux art. 40 à 54 de l’ordonnance du 7 décembre 1998 sur les paiements
+directs45 et selon l’ordonnance du 4 avril 2001 sur la qualité écologique46
 42
 
 43
@@ -766,7 +775,8 @@ vente, vendre, acheter ou détruire, notamment par des atteintes d’ordre techn
 plantes sauvages des espèces désignées dans l’annexe 2.
 2 En plus des animaux protégés figurant dans la loi du 20 juin 1986 sur la chasse47,
 
-les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est interdit:
+les espèces désignées dans l’annexe 3 sont considérées comme protégées. Il est
+interdit:
 a.
 
 de tuer, blesser ou capturer les animaux de ces espèces ainsi que d’endommager, détruire ou enlever leurs oeufs, larves, pupes, nids ou lieux d’incubation;
@@ -819,7 +829,8 @@ que les dispositions juridiques nécessaires soient prises pour assurer la prote
 
 c.
 
-qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité des espèces et la conservation de leurs particularités génétiques.
+qu’il n’en résulte pas d’inconvénients pour le maintien de la diversité des
+espèces et la conservation de leurs particularités génétiques.
 
 RS 922.0
 Nouvelle teneur selon le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
@@ -848,9 +859,9 @@ Art. 2253
 
 Protection des sites marécageux
 
-1 La désignation des sites marécageux d’une beauté particulière et d’importance na-
+1 La désignation des sites marécageux d’une beauté particulière et d’importance
 
-tionale ainsi que la définition des buts visés par la protection sont réglées dans une
+nationale ainsi que la définition des buts visés par la protection sont réglées dans une
 ordonnance séparée (inventaire).
 2 Les cantons, après avoir pris l’avis de l’OFEV, règlent les mesures de protection et
 
@@ -924,16 +935,17 @@ Art. 2357
 
 Organes fédéraux
 
-1 Les services fédéraux chargés de la protection de la nature, de la protection du pa-
+1 Les services fédéraux chargés de la protection de la nature, de la protection du
 
-trimoine culturel et des monuments historiques sont:
+patrimoine culturel et des monuments historiques sont:
 a.
 
 l’OFEV pour la protection de la nature et du paysage;
 
 b.
 
-l’OFC pour les monuments historiques, l’archéologie et la protection des sites construits;
+l’OFC pour les monuments historiques, l’archéologie et la protection des
+sites construits;
 
 c.
 
@@ -975,10 +987,10 @@ dédommagent en imputant les frais aux lignes budgétaires correspondantes.
 58
 59
 
-Mis à jour selon le ch. I de l’O du 18 déc. 1995 (RO 1996 225), le ch. II 1 de l’O du 2 fév.
-2000 relative à la loi fédérale sur la coordination et la simplification des procédures de
-décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les
-publications officielles (RS 170.512.1).
+Mis à jour selon le ch. I de l’O du 18 déc. 1995 (RO 1996 225), le ch. II 1 de l’O du
+2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures
+de décision (RO 2000 703) et en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur
+les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 Nouvelle teneur selon le ch. II 1 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
@@ -990,9 +1002,7 @@ coordination et la simplification des procédures de décision (RO 2000 703).
 
 Protection de la nature et du paysage
 
-5 La CFNP et la CFMH font chaque année rapport respectivement au DETEC
-
-et au
+5 La CFNP et la CFMH font chaque année rapport respectivement au DETEC et au
 
 DFI sur leurs activités.60
 Art. 25
@@ -1076,7 +1086,8 @@ monuments historiques et en informent l’OFEV, l’OFC ou l’OFROU.68
 2 Dans leurs activités ayant des effets sur l’organisation du territoire (art. 1 de l’O du
 
 2 oct. 198969 sur l’aménagement du territoire), les cantons prennent en considération
-les mesures pour lesquelles la Confédération alloue des aides financières ou des indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les
+les mesures pour lesquelles la Confédération alloue des aides financières ou des
+indemnités en vertu de la présente ordonnance. Ils veillent notamment à ce que les
 plans et prescriptions réglant l’utilisation admissible du sol au sens de la législation
 sur l’aménagement du territoire tiennent compte des mesures de protection.
 Art. 27
@@ -1091,8 +1102,8 @@ des monuments historiques.70
 
 a.
 
-exceptions relatives aux dispositions de la protection des espèces (art. 22, al.
-1 et 3, LPN; art. 20, al. 3);
+exceptions relatives aux dispositions de la protection des espèces (art. 22,
+al. 1 et 3, LPN; art. 20, al. 3);
 
 b.
 
@@ -1148,6 +1159,14 @@ dossiers à disposition.
 
 des mesures légales et leur efficacité. Ils y associent étroitement les offices fédéraux
 concernés et les cantons.
+Art. 27b73
+
+Géoinformation
+
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation74.
 
 Section 5
 
@@ -1160,12 +1179,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance d’exécution du 27 décembre 196673 de la loi fédérale sur la
+l’ordonnance d’exécution du 27 décembre 196675 de la loi fédérale sur la
 protection de la nature et du paysage;
 
 b.
 
-la décision du Conseil fédéral du 6 juin 198874 concernant l’application de
+la décision du Conseil fédéral du 6 juin 198876 concernant l’application de
 l’art. 18d LPN.
 
 Art. 29
@@ -1174,17 +1193,9 @@ Disposition transitoire
 
 1 Jusqu’à ce que le Conseil fédéral ait désigné les biotopes d’importance nationale
 
-(art. 16) ainsi que les sites marécageux d’une beauté particulière et d’importance nationale (art. 22) et tant que les différents inventaires ne sont pas complets:
+(art. 16) ainsi que les sites marécageux d’une beauté particulière et d’importance
+nationale (art. 22) et tant que les différents inventaires ne sont pas complets:
 a.
-
-les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
-des biotopes considérés comme étant d’importance nationale sur la base des
-renseignements et des documents disponibles ne se détériore pas;
-
-b.75 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
-c.76 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
-des sites marécageux considérés comme étant d’importance nationale sur la
-base des renseignements et des documents disponibles ne se détériore pas.
 
 72
 73
@@ -1194,25 +1205,32 @@ base des renseignements et des documents disponibles ne se détériore pas.
 
 16
 
+les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
+des biotopes considérés comme étant d’importance nationale sur la base des
+renseignements et des documents disponibles ne se détériore pas;
+
 Introduit par le ch. I de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur
+depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
 [RO 1966 1703, 1967 288, 1970 888, 1977 2273 ch. I 41, 1985 670 ch. I 5, 1986 988]
 Non publiée au RO.
-Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 225).
-Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 225).
 
 451.1
 
 Ordonnance
 
+b.77 lors de demandes de subventions, l’OFEV détermine l’importance d’un biotope ou d’un site marécageux en procédant cas par cas, sur la base des renseignements et des documents disponibles;
+c.78 les cantons veillent, par des mesures immédiates appropriées, à ce que l’état
+des sites marécageux considérés comme étant d’importance nationale sur la
+base des renseignements et des documents disponibles ne se détériore pas.
 2 Le financement de mesures en vertu de l’al. 1, let. a et b, est régi par l’art. 17, en
 
-vertu de l’al. 1, let. c, par l’art. 22a.77
+vertu de l’al. 1, let. c, par l’art. 22a.79
 3 Les autorités, services, instituts et établissements fédéraux prennent les mesures
 
-immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.78
+immédiates prévues à l’al. 1, let. a et c, dans les domaines relevant de leur compétence en vertu de la législation fédérale spéciale y relative.80
 Art. 30
 
 Entrée en vigueur
@@ -1221,7 +1239,13 @@ La présente ordonnance entre en vigueur le 1er février 1991.
 
 77
 78
+79
+80
 
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
+(RO 1996 225).
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
+(RO 1996 225).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 225).
 Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév. 1996
@@ -1233,7 +1257,7 @@ Introduit par le ch. I de l’O du 18 déc. 1995, en vigueur depuis le 1er fév.
 
 Protection de la nature et du paysage
 
-Annexe 179
+Annexe 181
 (art. 14, al. 3)
 
 Liste des milieux naturels dignes de protection
@@ -1255,7 +1279,8 @@ Nymphaeion
 Végétation des rochers calcaires humides
 Végétation des sources alcalines
 Végétation des sources acides
-Zone de la brême et du barbeau (épipotamon)
+Zone de la brême et du barbeau
+(épipotamon)
 Végétation des rives d’eau courante
 Eau avec végétation immergée non
 vasculaire
@@ -1291,7 +1316,7 @@ Calthion
 Molinion
 Filipendulion
 
-79
+81
 
 18
 
@@ -1380,8 +1405,6 @@ Ononido-Pinion
 Dicrano-Pinion
 Asplenio-Abieti-Piceetum (AbietiPiceion)
 Larici-Pinetum cembrae
-Cirsio tuberosi-Pinetum montanae
-(Erico-Pinion mugo)
 
 Erablaie de ravin méso-hygrophile
 Tiliaie thermophile sur éboulis ou lapiez
@@ -1396,17 +1419,21 @@ Pinède continentale xérophile
 Pinède mésophile sur silice
 Pessière-sapinière des éboulis
 Forêt de mélèzes et d’aroles
-Pinède de montagne à cirse tubéreux
 
 19
 
 451.1
 
-Nom scientifique
-
 Protection de la nature et du paysage
 
+Nom scientifique
+
 français
+
+Cirsio tuberosi-Pinetum montanae
+(Erico-Pinion mugo)
+
+Pinède de montagne à cirse tubéreux
 
 Lisières, broussailles et landes
 Aegopodion, Alliarion
@@ -1465,7 +1492,7 @@ Rudérales pluriannuelles thermophiles
 
 Ordonnance
 
-Annexe 280
+Annexe 282
 (art. 20, al. 1)
 
 Liste de la flore protégée
@@ -1551,7 +1578,7 @@ Lis martagon
 Lindernie couchée
 Mélampyre des bois
 
-80
+82
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -1646,8 +1673,7 @@ Phaeoceros laevis ssp. carolinianus
 (Michx.) Prosk.
 Riccia breidleri Steph.
 Ricciocarpos natans (L.) Corda
-Sphagnum sp.
-Sphaigne, toutes les espèces
+
 22
 
 451.1
@@ -1658,6 +1684,8 @@ Nom scientifique
 
 français
 
+Sphagnum sp.
+Sphaigne, toutes les espèces
 Tayloria rudolphiana (Garov.) B., S. & G.
 Lichenes
 
@@ -1730,7 +1758,7 @@ Verpe conique
 
 Protection de la nature et du paysage
 
-Annexe 381
+Annexe 383
 (art. 20, al. 2)
 
 Liste de la faune protégée
@@ -1810,15 +1838,7 @@ Leste enfant
 Sympétrum à corps déprimé
 Sympétrum jaune d’or
 
-Mantodea
-
-Mantes
-
-Mantis religiosa L.
-
-Mante religieuse
-
-81
+83
 
 24
 
@@ -1832,6 +1852,14 @@ Ordonnance
 Nom scientifique
 
 français
+
+Mantodea
+
+Mantes
+
+Mantis religiosa L.
+
+Mante religieuse
 
 Orthoptera
 
@@ -1905,10 +1933,6 @@ Lycaeides argyrognomon Bergstr.
 Lycaena dispar Haworth
 Maculinea alcon (Denis & Schiff.)
 Maculinea arion L.
-Maculinea nausithous Bergstr.
-Maculinea teleius Bergstr.
-Mellicta britomartis Assmann
-Mellicta deione Dup.
 
 Mercure
 Hermite
@@ -1924,10 +1948,6 @@ Azuré des Coronilles
 Cuivré des marais
 Azuré des mouillères
 Azuré du Serpolet
-Azuré des paluds
-Azuré de la Sanguisorbe
-Mélitée des Véroniques
-Mélitée des Linaires
 25
 
 451.1
@@ -1938,9 +1958,17 @@ Nom scientifique
 
 français
 
+Maculinea nausithous Bergstr.
+Maculinea teleius Bergstr.
+Mellicta britomartis Assmann
+Mellicta deione Dup.
 Parnassius apollo L.
 Parnassius mnemosyne L.
 
+Azuré des paluds
+Azuré de la Sanguisorbe
+Mélitée des Véroniques
+Mélitée des Linaires
 Apollon
 Semi Apollon
 
@@ -2000,12 +2028,6 @@ Coroebus undatus (Fabr.)
 Dicerca aenea (L.)
 Dicerca alni (Fischer)
 Dicerca berolinensis (Herbst)
-Dicerca furcata (Thunberg)
-Dicerca moesta (Fabr.)
-Eurythyrea austriaca (L.)
-Eurythyrea micans (Fabr.)
-Eurythyrea quercus (Hbst.)
-Poecilonota variolosa (Paykull)
 26
 
 Buprestes
@@ -2018,6 +2040,12 @@ Nom scientifique
 
 français
 
+Dicerca furcata (Thunberg)
+Dicerca moesta (Fabr.)
+Eurythyrea austriaca (L.)
+Eurythyrea micans (Fabr.)
+Eurythyrea quercus (Hbst.)
+Poecilonota variolosa (Paykull)
 Scintillatrix dives (Guillebeau)
 Scintillatrix mirifica (Mulsant)
 Scintillatrix rutilans (Fabr.)
@@ -2030,6 +2058,7 @@ Osmoderma eremita (Scop.)
 Polyphylla fullo (L.)
 
 Rhinocéros
+Hanneton foulon
 
 Coleoptera, Lucanidae
 
@@ -2069,13 +2098,21 @@ Saperda punctata (L.)
 Saperda similis Laich.
 Tragosoma depsarium (L.)
 
-Hanneton foulon
-
 Grand Capricorne
 
 Dorcadion fuligineux
 
 Rosalie
+
+27
+
+451.1
+
+Protection de la nature et du paysage
+
+Nom scientifique
+
+français
 
 Hyménoptèra, Formicidae
 
@@ -2088,17 +2125,6 @@ Polyergus rufescens (Latr.)
 
 Fourmi rousse des bois (Groupe Formica
 rufa)
-Fourmi amazone
-
-27
-
-451.1
-
-Protection de la nature et du paysage
-
-Nom scientifique
-
-français
 
 Vertebrata
 
@@ -2106,15 +2132,19 @@ Vertébrés
 
 Amphibia
 
-tous les batraciens (grenouilles, crapauds, salamandres, tritons)
+tous les batraciens (grenouilles,
+crapauds, salamandres, tritons)
 
 Reptilia
 
-tous les reptiles (tortues, serpents, lézards, orvets)
+tous les reptiles (tortues, serpents,
+lézards, orvets)
 
 Mammalia
 
 Mammifères
+
+Fourmi amazone
 
 Insectivora
 
@@ -2152,7 +2182,7 @@ toutes les chauves-souris
 
 Ordonnance
 
-Annexe 482
+Annexe 484
 (art. 20, al. 4)
 
 Liste des espèces à protéger au niveau cantonal
@@ -2206,7 +2236,7 @@ Seligeria austriaca Schauer
 Seligeria carniolica (Breidl. & Beck) Nyh.
 Tetrodontium ovatum (Funck) Schwaegr.
 
-82
+84
 
 Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1869, 2001 1662).
@@ -2215,16 +2245,17 @@ Nouvelle teneur selon le ch. II de l’O du 19 juin 2000, en vigueur depuis le 1
 
 451.1
 
+Nom scientifique
+
 Protection de la nature et du paysage
+
+français
 
 Ulota rehmannii Jur. ssp. macrospora
 (Bauer & Warnst.) Podp.
 (=U. macrospora)
+
 Espèces animales
-Nom scientifique
-
-français
-
 Annelida
 
 Annélides
