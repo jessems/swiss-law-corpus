@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18100/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -279,7 +279,7 @@ Fr.
 2. Déplacements :
 – déplacement sur ordre (art. 18 de l’ordonnance
 et 126 RPers)
-0.65/km (dégressif)
+0.70/km (dégressif)
 3. Service de piquet à domicile :
 6
 
@@ -363,6 +363,6 @@ centre d’entretien sur ordre (repas pris au restaurant)
 7.90
 23.–
 
-0.65/km (dégressif)
+0.70/km (dégressif)
 
 8

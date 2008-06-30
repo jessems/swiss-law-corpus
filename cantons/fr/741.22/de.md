@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18100/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -319,7 +319,7 @@ der Verordnung und Art. 126 StPR)
 – pro Nacht von Samstag auf Sonntag
 – pro Tag
 
-0.65/km (degressiv)
+0.70/km (degressiv)
 15.–
 38.60
 52.90
@@ -389,6 +389,6 @@ des Werkhofs auf Anordnung (im Restaurant)
 7.90
 23.–
 
-0.65/km (degressiv)
+0.70/km (degressiv)
 
 8
