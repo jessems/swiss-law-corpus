@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Ordonnance du 2 novembre 1994 sur l'aménagement des cours d'eau (OACE)"
 short: "OACE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,19 @@ sur l’aménagement des cours d’eau
 721.100.1
 
 (OACE)
-du 2 novembre 1994 (Etat le 1er janvier 2008)
+du 2 novembre 1994 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 21 juin 19911 sur l’aménagement des cours d’eau
 (loi),
 arrête:
 
-Chapitre 1 Prestations financières de la Confédération
+Chapitre 1
 Section 1
+
+Prestations financières de la Confédération
 Disposition générale2
+
 Art. 13
 Des indemnités et des aides financières sont allouées lorsque:
 a.
@@ -383,8 +386,8 @@ Introduit par le ch. I 61 de l’O du 26 juin 1996 sur l’attribution de nouvel
 de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
 Introduit par le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et
-de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er
-janv. 2008 (RO 2007 5823).
+de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
+1er janv. 2008 (RO 2007 5823).
 Nouvelle teneur selon le ch. I 9 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
@@ -448,7 +451,8 @@ lorsqu’elles requièrent une étude de l’impact sur l’environnement; ou
 
 d.
 
-lorsqu’elles touchent des zones protégées ou des objets inscrits dans des inventaires fédéraux.
+lorsqu’elles touchent des zones protégées ou des objets inscrits dans des
+inventaires fédéraux.
 
 3 Les cantons peuvent demander à l’office de se prononcer sur d’autres mesures liées
 
@@ -571,11 +575,20 @@ c.
 
 l’établissement du décompte des indemnités et des aides financières.
 
+Art. 20a22
+
+Géoinformation
+
+L’office prescrit les modèles de géodonnées et les modèles de représentation
+minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
+est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
+l’ordonnance du 21 mai 2008 sur la géoinformation23.
+
 Section 2
 
 Exécution par les cantons
 
-Art. 2122
+Art. 2124
 
 Zones dangereuses et espaces pour les cours d’eau
 
@@ -599,7 +612,24 @@ Entretien
 
 Les cantons assurent l’entretien des cours d’eau nécessaire pour se protéger des
 crues. Ce faisant, ils tiennent compte des exigences écologiques.
+
+22
+23
+24
+
+8
+
+Introduit par le ch. 4 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
+Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
+eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
+
+Aménagement des cours d'eau - OACE
+
 Art. 24
+
+721.100.1
 
 Services d’alerte
 
@@ -613,15 +643,6 @@ Dispositions d’exécution
 Les cantons édictent les dispositions d’exécution dans un délai de cinq ans à compter
 de l’entrée en vigueur de la loi.
 
-22
-
-8
-
-Nouvelle teneur selon le ch. 2 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
-eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
-
-Aménagement des cours d'eau - OACE
-
 Chapitre 4
 
 Etudes de base
@@ -630,8 +651,6 @@ Art. 26
 
 Etudes de base effectuées par la Confédération
 
-721.100.1
-
 1 L’office effectue les relevés en rapport avec la protection contre les crues. En
 
 particulier, il lève les profils des cours d’eau.
@@ -639,7 +658,7 @@ particulier, il lève les profils des cours d’eau.
 
 et en assure l’exploitation. Dans la mesure où cela n’entrave pas son activité, il peut
 effectuer contre rémunération des travaux hydrologiques pour le compte d’autorités,
-de sociétés et de particuliers.23
+de sociétés et de particuliers.25
 3 L’office coordonne les inventaires des ouvrages et des installations qui sont impor-
 
 tants pour la sécurité en cas de crues, établis par les cantons.
@@ -681,9 +700,22 @@ contre les crues et en assurent l’exploitation.
 2 Ils tiennent compte des directives techniques et des travaux réalisés par la Confé-
 
 dération.
-3 Ils mettent les données recueillies à la disposition des services fédéraux compé-
 
-tents.
+25
+
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
+Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (RS 172.217.1).
+
+9
+
+721.100.1
+
+Travaux publics
+
+3 Sur demande, ils mettent les données recueillies à la disposition de l’office et les
+
+rendent accessibles au public sous une forme adaptée.26
 
 Chapitre 5
 
@@ -693,26 +725,18 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-Le règlement d’exécution du 8 mars 187924 pour la loi fédérale du 22 juin 1877 concernant la police des eaux dans les régions élevées est abrogé.
-
-23
-
-24
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
-Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (RS 172.217.1).
-[RS 4 975; RO 1979 3 appendice ch. 2, 1985 685 ch. I 7]
-
-9
-
-721.100.1
+Le règlement d’exécution du 8 mars 187927 pour la loi fédérale du 22 juin 1877 concernant la police des eaux dans les régions élevées est abrogé.
 Art. 29
-
-Travaux publics
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 1994.
 
+26
+27
+
 10
+
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
+[RS 4 975; RO 1979 3 appendice ch. 2, 1985 685 ch. I 7]
