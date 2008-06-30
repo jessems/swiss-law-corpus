@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG)"
 short: "ABRG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20070101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Arbeitsbeschaffungsreserven
 823.33
 
 (ABRG)
-vom 20. Dezember 1985 (Stand am 13. Juni 2006)
+vom 20. Dezember 1985 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 31quinquies Absätze 1, 2 und 4 der Bundesverfassung1,
@@ -26,12 +26,10 @@ beschliesst:
 
 1. Abschnitt: Grundsatz
 Art. 1
-1 Zur
+1 Zur Förderung einer ausgeglichenen Konjunktur sowie zur Verhütung und Be-
 
-Förderung einer ausgeglichenen Konjunktur sowie zur Verhütung und
-Bekämpfung von Arbeitslosigkeit bilden die Unternehmen der privaten Wirtschaft
+kämpfung von Arbeitslosigkeit bilden die Unternehmen der privaten Wirtschaft
 durch jährliche Einlagen steuerbegünstigte Arbeitsbeschaffungsreserven («Reserven»).
-
 2 Die Bildung der Reserven ist freiwillig.
 
 2. Abschnitt: Bildung und Anlage
@@ -71,10 +69,9 @@ Berechnungsgrundlage
 1 Berechnungsgrundlage für die Reservenbildung ist der jährliche handelsrechtliche
 
 Reingewinn nach Abzug eines allfälligen Verlustvortrags.
-2 Der
+2 Der Bundesrat regelt, wie Gewinne aus Liegenschaften und ausländischen Be-
 
-Bundesrat regelt, wie Gewinne aus Liegenschaften und ausländischen
-Betriebsstätten zu berücksichtigen sind.
+triebsstätten zu berücksichtigen sind.
 Art. 4
 
 Jährliche Einlage und Höchstbestand
@@ -227,8 +224,7 @@ fungsmassnahmen im Umfang des beanspruchten Reservevermögens nachweisen.
 legten Beweismittel überprüfen.
 3 Zeigt die Überprüfung, dass das Unternehmen das Reservevermögen nicht ord-
 
-nungsgemäss verwendet hat, oder wird der Nachweis nicht erbracht, muss das
-Unternehmen die Reserven nachträglich pauschal versteuern.
+nungsgemäss verwendet hat, oder wird der Nachweis nicht erbracht, muss das Unternehmen die Reserven nachträglich pauschal versteuern.
 
 4. Abschnitt: Steuerliche Behandlung
 Art. 14
@@ -278,10 +274,9 @@ der Kantone auf Verlangen alle zur Anwendung dieses Gesetzes erforderlichen Ausk
 
 Unternehmen haben der Steuerverwaltung mit der Steuererklärung unaufgefordert Bewegungen und Stand der Arbeitsbeschaffungsreserven mitzuteilen.
 
-3 Das
+3 Das Departement kann weitere Meldungen vorschreiben, soweit sie für die An-
 
-Departement kann weitere Meldungen vorschreiben, soweit sie für die
-Anwendung des Gesetzes erforderlich sind.
+wendung des Gesetzes erforderlich sind.
 
 6. Abschnitt: Rechtsschutz und Strafbestimmungen
 Art. 195
@@ -397,6 +392,18 @@ Art. 5a
 ...
 Art. 12 Sachüberschrift und Abs. 113
 ...
+Art. 26a14
+
+Übergangsbestimmung
+
+1 Reserven nach diesem Gesetz können nur bis zum Inkrafttreten dieser Bestimmung
+
+gebildet werden.
+2 Der Bundesrat regelt die Auflösung der bestehenden Reserven. Er kann dabei von
+
+Artikel 13 abweichen.
+3 Er wird ermächtigt, nach Auflösung der Reserven dieses Gesetz aufzuheben.
+
 Art. 27
 
 Referendum und Inkrafttreten
@@ -404,14 +411,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 198814
+Datum des Inkrafttretens: 1. Oktober 198815
 
 12
 13
 14
+15
 
 SR 823.32. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
 Dieser Art. ist aufgehoben.
+Eingefügt durch Ziff. II 5 des BG vom 23. März 2007 (Unternehmenssteuerreformgesetz
+II), in Kraft seit 1. Juli 2008 (AS 2008 2893 2902; BBl 2005 4733).
 BRB vom 9. Aug. 1988 (AS 1988 1427).
 
 7
