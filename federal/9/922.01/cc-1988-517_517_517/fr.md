@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 1er janvier 2008)
+du 29 février 1988 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi du 20 juin 19861 sur la chasse (loi),
@@ -613,6 +613,12 @@ de décision dans l’administration fédérale, en vigueur depuis le 1er août 
 
 Ordonnance
 
+3 Il prescrit les modèles de géodonnées et les modèles de représentation minimaux
+
+pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné
+comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21
+mai 2008 sur la géoinformation16.17
+
 Chapitre 7
 
 Dispositions finales
@@ -621,14 +627,14 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 197116 sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 197118 sur la chasse et la protection des oiseaux est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 19 août 198117 sur la conservation des espèces est modifiée
+1. L’ordonnance du 19 août 198119 sur la conservation des espèces est modifiée
 comme il suit:
-Préambule, 3e point18
+Préambule, 3e point20
 ...
 Art. 1, al. 1, phrase introductive, let. c, et al. 2
 ...
@@ -636,22 +642,22 @@ Art. 5, let. d à f
 ...
 Art. 7
 ...
-Art. 7a19
+Art. 7a21
 ...
-2. ....20
-3. L’ordonnance du 19 août 198121 concernant les districts francs fédéraux est
-modifiée comme il suit:
-Art. 1, al. 2
-...
+2. ....22
 
 16
 17
-
 18
 19
+
 20
 21
+22
 
+RS 510.620
+Introduit par le ch. 14 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
 [RO 1971 850]
 [RO 1981 1248 2072, 1987 1480, 1990 867, 1991 1635, 1998 708 ch. II 1822 art. 27,
 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33, 2007 1469
@@ -659,20 +665,24 @@ annexe 4 ch. 8. RO 2007 2661 art. 42].
 Le préambule a actuellement une nouvelle teneur.
 La let. d du 4e al. a une nouvelle teneur.
 Abrogé par l’art. 6 al. 2 de l’O du 1er nov. 1989 sur la communication [RO 1989 2328].
-[RO 1981 1452, 1986 1440. RO 1991 2304 art. 18]
 
 9
 
 922.01
-Art. 21
 
 Chasse
 
+3. L’ordonnance du 19 août 198123 concernant les districts francs fédéraux est
+modifiée comme il suit:
+Art. 1, al. 2
+...
+Art. 21
+
 Législation transitoire
 
-1 ...22
-2 La chasse à la perdrix est interdite jusqu’au 1er avril 2008.23
-3 ...24
+1 ...24
+2 La chasse à la perdrix est interdite jusqu’au 1er avril 2008.25
+3 ...26
 
 Art. 22
 
@@ -680,12 +690,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1988.
 
-22
 23
 24
+25
+26
 
 10
 
+[RO 1981 1452, 1986 1440. RO 1991 2304 art. 18]
 Abrogé par le ch. IV 77 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril 1998
