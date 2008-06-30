@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/99775/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/99781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -34,12 +34,16 @@ Speisen oder Getränke nicht einzeln verkauft werden sowie Hauslieferungen.
 2 Ebenfalls nicht unter den Begriff des Gastgewerbes fällt ferner die unentgeltliche Abgabe von
 
 a
-b
-c
 
 Speisen und alkoholfreien Getränken als Kostproben,
-alkoholfreien Getränken und Kleingebäck durch Betriebe wie Coiffeursalons, Garagen und
-dergleichen an ihre Kundinnen und Kunden während der Dienstleistung sowie
+
+b
+
+alkoholfreien Getränken und Kleingebäck durch Dienstleistungsbetriebe wie Coiffeursalons oder
+Garagen an ihre Kundinnen und Kunden während der Dienstleistung, [Fassung vom 9. 4. 2008]
+
+c
+
 Speisen und Getränken an Vernissagen, Ausstellungen, Geschäftseröffnungen und dergleichen.
 
 3 Für Werbewirtschaften mit verlängerten Öffnungszeiten ist eine Einzelbewilligung erforderlich.
@@ -64,6 +68,7 @@ Auskunftspflicht
 1 Personen, die eine Ausnahme gemäss Artikel 3 GGG [BSG 935.11] beanspruchen, sind gegenüber den
 
 Behörden zur Auskunft verpflichtet.
+
 2 Die Auskunftspflicht erstreckt sich auf alle Tatsachen, die geeignet sind, die Ausnahme zu bejahen oder
 
 zu verneinen.
@@ -72,40 +77,69 @@ Personalrestaurants
 1 Personalrestaurants dürfen weder von aussen als Gastgewerbebetriebe erkennbar sein noch für ihre
 
 gastgewerblichen Leistungen werben.
-2 Sie haben die Zutrittsberechtigung in geeigneter Weise zu kontrollieren; für Personalrestaurants mit mehr
+2 Sie haben die Zutrittsberechtigung in geeigneter Weise zu kontrollieren; für Personalrestaurants mit
 
-als 50 Sitzplätzen setzt dies zumindest voraus
+mehr als 50 Sitzplätzen setzt dies zumindest voraus
 a
-b
-c
 
 einen überwachten Zugang zum Betriebsareal oder
+
+b
+
 bargeldlose Bezahlung der Konsumation oder
+
+c
+
 persönliche Ausweise, Badges und dergleichen.
 
 3 Für gastgewerbliche Leistungen ausserhalb des Aufgabenbereichs eines Personalrestaurants ist die
 
 entsprechende Bewilligung gemäss dieser Gesetzgebung erforderlich.
-Art. 8
+Art. 8 [Fassung vom 9. 4. 2008]
 Lokale von Vereinen
-1 Lokale von Vereinen dürfen weder von aussen als Gastgewerbebetriebe erkennbar sein noch für ihre
+1 Die Einschränkungen gemäss Artikel 3 Absatz 1 Buchstabe g GGG für Lokale von Vereinen sind:
 
-gastgewerblichen Leistungen werben.
-2 Die Zutrittsberechtigung ist in geeigneter Weise zu kontrollieren.
-3 Es ist anzunehmen, dass keine Ausnahme gemäss Artikel 3 Buchstabe g GGG [BSG 935.11] vorliegt,
-
-wenn
 a
+
+Der Betrieb des Vereinslokals darf nicht den Hauptzweck des Vereins darstellen.
+
 b
+
+Der Verein muss das Lokal selber auf eigene Rechnung führen.
+
 c
+
+Der Umsatz darf 50 000 Franken und die Lokalmiete 18 000 Franken je Jahr nicht übersteigen.
+
 d
 
-der Betrieb einer Klubwirtschaft der Hauptzweck des Vereins darstellt;
-die Mitgliedschaft beim Besuch des Lokals erworben werden kann;
-das Lokal regelmässig über die Polizeistunde gemäss Artikel 11 GGG hinaus offen sein soll oder
-die Lokalmiete einen Drittel des Betrags übersteigt, der die Eintragungspflicht im Handelsregister
-bewirkt.
+Das Lokal darf nach aussen nicht wie ein Gastgewerbebetrieb in Erscheinung treten.
 
+e
+
+Ausserhalb des Lokals darf nicht für das Speise- und Getränkeangebot geworben werden.
+
+f
+
+Das Lokal darf nur Vereinsmitgliedern und ausnahmsweise Gästen in deren Begleitung offen
+stehen.
+
+g
+
+Die Zutrittsberechtigung ist in geeigneter Weise zu kontrollieren.
+
+h
+
+Die Vereinsmitgliedschaft darf nicht beim Besuch des Lokals erworben werden können.
+
+i
+
+Das Lokal darf nicht regelmässig über die Polizeistunde gemäss Artikel 11 GGG hinaus geöffnet
+sein.
+
+2 Die Bewilligungsbehörde verfügt die Schliessung des Lokals gestützt auf Artikel 38 Absatz 1 GGG, wenn
+
+die Meldung gemäss Artikel 3 Absatz 1 Buchstabe g GGG nicht erfolgt ist.
 Art. 9
 Begegnungsstätten
 1 Begegnungsstätten unterstützen den Kanton, die Gemeinden oder die Kirchen in der Erfüllung ihrer
@@ -124,28 +158,15 @@ Ferien- und Erholungsheime
 Ferien- und Erholungsheime sind Beherbergungsbetriebe der öffentlichen Hand oder privater Vereine,
 Genossenschaften und Stiftungen, die von aussen nicht als Gastgewerbebetriebe erkennbar sind und in
 der Regel nur vorangemeldeten Gruppen offen stehen.
-III. Betriebliche Anforderungen gemäss Gastgewerbegesetz
+
+III. Laser und Lichteffekte, Verstärkeranlagen [Fassung vom 9. 4. 2008]
 Art. 12
-Lüftung
-1 Bei Neu- und bewilligungspflichtigen Umbauten sind Ausschankräume mit einer ausreichenden
-
-mechanischen Be- und Entlüftungsanlage zu versehen.
-2 Für Betriebe oder Ausschankräume mit einem Rauchverbot können Erleichterungen gewährt werden.
-
+... [Aufgehoben am 9. 4. 2008]
 Art. 13
-Gästetoiletten
-1 Jeder Gastgewerbebetrieb muss über mindestens eine, den hygienischen Anforderungen genügende
-
-Toilette verfügen.
-2 Bei Betrieben mit mehr als 50 Sitzplätzen müssen die Toiletten nach Geschlechtern getrennt sein.
-3 Die Bewilligungsbehörde kann auf Antrag der Gemeinde oder des Kantonalen Laboratoriums die
-
-Bereitstellung zusätzlicher Toiletten verfügen, wenn die vorhandenen Anlagen nicht ausreichen und es
-dadurch zu unhygienischen Zuständen kommt.
+... [Aufgehoben am 9. 4. 2008]
 Art. 14
 ... [Aufgehoben am 19. 5. 1999]
 Art. 15
-Laser- und Lichteffekte, Verstärkeranlagen [Fassung vom 19. 5. 1999]
 1 Die verantwortliche Person sorgt dafür, dass Laser- und Lichteffekte, Nebelanlagen und dergleichen
 
 nach dem jeweiligen Stand der Technik eingerichtet und betrieben werden, so dass die Gesundheit nicht
@@ -157,17 +178,14 @@ Bericht einer sachverständigen Stelle nachgewiesen ist.
 
 überschreiten. [Eingefügt am 19. 5. 1999]
 Art. 16
-Garderoben für Artistinnen und Artisten
-1 Nachtlokale müssen nach Geschlechtern getrennte Garderoben mit Toilette und Dusche für die
-
-Artistinnen und Artisten aufweisen.
-2 Von der Bühne muss ein direkter Abgang zur Garderobe bestehen.
-
+... [Aufgehoben am 9. 4. 2008]
 Art. 17
 ... [Aufgehoben am 19. 5. 1999]
 IV. Überzeit
 Art. 18
-1 Die Bewilligungen für frei wählbare Verlängerungen müssen spätestens zur Polizeistunde ausgefüllt sein.
+1 Die Bewilligungen für frei wählbare Verlängerungen müssen spätestens zur Polizeistunde ausgefüllt
+
+sein.
 2 Sie sind am folgenden Tag der Bewilligungsbehörde oder einer anderen, von dieser bezeichneten Stelle
 
 einzusenden.
@@ -178,28 +196,42 @@ Ausnahmen
 
 erforderlich für
 a
-b
-c
-d
-e
-f
-g
 
 öffentliche Gastgewerbebetriebe von Spitälern, Alters- und Pflegeheimen,
+
+b
+
 dem Gesetz unterstellte Begegnungsstätten, die mit ehrenamtlich tätigen Mitarbeiterinnen und
 Mitarbeitern geführt werden,
+
+c
+
 öffentliche Gastgewerbebetriebe mit nicht mehr als 30 Sitzplätzen und einem einfachen
 Speiseangebot,
+
+d
+
 öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wander- oder Skigebiet mit nicht
 mehr als 50 Sitzplätzen und einem einfachen Speiseangebot,
+
+e
+
 öffentliche Gastgewerbebetriebe ohne eigene Küche, die nur an Veranstaltungen geöffnet sind,
+
+f
+
 Betriebe, die nicht mehr als 100 Tage im Jahr geöffnet sind,
+
+g
+
 nicht öffentliche Gastgewerbebetriebe mit nicht mehr als 100 Sitzplätzen ohne eigene Küche,
 
 h
-i
 
 Betriebe, für die der Fähigkeitsausweis III als genügend anerkannt worden ist und
+
+i
+
 Betriebe mit Betriebsbewilligung E.
 
 2 Für die Anzahl Sitzplätze werden die Sitzplätze innen und aussen getrennt gezählt, massgebend ist die
@@ -211,69 +243,58 @@ Anerkennung
 
 Berufsverbände als bernische Fähigkeitsausweise, wenn
 a
-b
-c
-d
 
 die Voraussetzungen von Artikel 20 GGG [BSG 935.11] erfüllt sind;
+
+b
+
 Kurse und Prüfung nicht gewinnorientiert durchgeführt werden;
+
+c
+
 der Kursbesuch nicht Voraussetzung für die Zulassung zur Prüfung ist und
+
+d
+
 eine unabhängige Kommission die Prüfungen durchführt und auswertet.
 
 2 Die Verbände können die anerkannten Ausweise mit dem Hinweis «vom Kanton Bern als
 
 gastgewerblicher Fähigkeitsausweis anerkannt» versehen.
-3 Die Anerkennung erfolgt in einer mitwirkungsbedürftigen Verfügung, in welcher insbesondere auch die
+3 ... [Aufgehoben am 9. 4. 2008]
+4 Das beco [Fassung vom 26. 2. 2003] stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach
 
-Berichterstattung geregelt wird.
-4 Das beco [Fassung vom 26. 2. 2003] stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach dem
-
-Abkommen zwischen der Schweiz und der Europäischen Gemeinschaft vom 21. Juni 1999 über die
+dem Abkommen zwischen der Schweiz und der Europäischen Gemeinschaft vom 21. Juni 1999 über die
 Freizügigkeit erforderlich sind. [Eingefügt am 20. 3. 2002]
-VI. Konsumentenschutz
-Art. 21
-Grundsatz
-1 Gastgewerbebetriebe müssen die angebotenen Leistungen so bekanntgeben, dass sich die Gäste ohne
-
-weiteres über Angebot und Preise orientieren können.
-2 Eine Bekanntgabe ist nicht erforderlich, wenn Angebot und Preise im voraus schriftlich mitgeteilt worden
-
-sind.
-3 Vorbehalten bleiben die eidgenössischen Vorschriften über die Deklaration und die Preisbekanntgabe.
-
-Art. 22
-Form der Bekanntgabe
-1 In Betrieben mit Bedienung ist das Angebot zumindest entweder
-
+VI. Alkohol [Fassung vom 9. 4. 2008]
+Art. 21 [Fassung vom 9. 4. 2008]
+Alkoholabgabeverbot
+Nicht unter das Alkoholabgabeverbot von Artikel 29 Absatz 2 Buchstabe b GGG fallen
 a
+
+Degustationen,
+
 b
+
+die Gratisabgabe an Vernissagen, Geschäftseröffnungen und dergleichen,
+
 c
 
-in jedem Ausschankraum auf genügend grossen Anzeigetafeln anzuschlagen;
-mit einer genügenden Zahl von im Ausschankraum aufliegenden Karten bekanntzugeben oder
-den Gästen spätestens bei der Bestellung mittels Karten vorzulegen.
+die Bewirtung von Verwandten und Bekannten, die persönlich eingeladen worden sind,
 
-2 In Betrieben mit Selbstbedienung ist das Speise- und Getränkeangebot zumindest entweder auf
+d
 
-genügend grossen Anzeigetafeln anzuschlagen oder jede einzelne Angebotskategorie deutlich
-anzuschreiben.
-3 Das Beherbergungsangebot ist in jedem Zimmer, beim Empfang oder bei der Kasse anzuschlagen oder
+der Einschluss von Getränken in ein Gesamtangebot, sofern der Getränkeanteil im Verhältnis
+zum Gesamtangebot untergeordnet ist.
 
-aufzulegen.
+Art. 22
+... [Aufgehoben am 9. 4. 2008]
 Art. 23
-Zuschläge
-1 Zuschläge sind nur für Leistungen gestattet, die im Endpreis üblicherweise nicht enthalten sind.
-2 Sie müssen im voraus bekannt gegeben werden.
-3 Zeitliche oder saisonale Abstufungen sind in geeigneter Form bekanntzugeben.
-
-Art. 24
-Einzelheiten
-1 In alkoholfreien Betrieben sind Speisen, zu deren Herstellung Alkohol oder alkoholische Getränke
-
+... [Aufgehoben am 9. 4. 2008]
+Art. 24 [Fassung vom 9. 4. 2008]
+Alkoholhaltige Speisen
+In alkoholfreien Betrieben sind Speisen, zu deren Herstellung Alkohol oder alkoholische Getränke
 verwendet worden sind, als alkoholhaltig zu deklarieren.
-2 Bei Beherbergungen ist der Preis der Übernachtung mit oder ohne Frühstück bzw. für Halb- oder
-
-Vollpension anzugeben.
 VII. Verfahren
 Art. 25
 Gesuche
@@ -281,28 +302,42 @@ Gesuche
 2 Dem Gesuch um Übernahme eines bestehenden Betriebs sind beizulegen
 
 a
-b
-c
 
 die bisherige Betriebsbewilligung,
+
+b
+
 eine Kopie des gastgewerblichen Fähigkeitsausweises und
+
+c
+
 ein Auszug aus dem Strafregister.
 
 3 Dem Gesuch um Eröffnung eines neuen Betriebs sind beizulegen
 
 a
-b
-c
-d
-e
-f
 
 ein Betriebskonzept mit Hinweis auf einen allfälligen Alkoholausschank,
+
+b
+
 die gewünschten Betriebszeiten,
+
+c
+
 eine Liste aller Ausschankräume und Bewirtungsmöglichkeiten im Freien mit der Grundfläche in
 Quadratmetern und der Anzahl Sitzplätze,
+
+d
+
 eine Liste der Gästezimmer und der hotelmässig bewirtschafteten Appartements,
+
+e
+
 Grundriss- und Schnittpläne sowie
+
+f
+
 ein Situationsplan.
 
 Art. 26
@@ -313,9 +348,9 @@ Eröffnung einzureichen.
 2 Gesuche für einen neuen Betrieb sind in der Regel zusammen mit dem Baubewilligungsgesuch,
 
 spätestens jedoch drei Monate vor der geplanten Eröffnung einzureichen.
-3 Auszüge aus dem Strafregister und Mitteilungen von Strafurteilen dürfen längstens fünf Jahre aufbewahrt
+3 Auszüge aus dem Strafregister und Mitteilungen von Strafurteilen dürfen längstens fünf Jahre
 
-werden.
+aufbewahrt werden.
 Art. 27
 ... [Aufgehoben am 20. 3. 2002]
 Art. 28
@@ -346,14 +381,24 @@ sowie das Spielen in Gastgewerbebetrieben.
 Art. 32
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Juli 1994 in Kraft.
+
 Bern, 13. April 1994
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
 Anhang
-13. 4. 1994 V BAG 94–38, in Kraft am 1. 7. 1994
+13.4.1994 V
+BAG 94–38, in Kraft am 1. 7. 1994
 Änderungen
-19. 5. 1999 V BAG 99–52, in Kraft am 1.8.1999
-20. 3. 2002 V BAG 02–24, in Kraft am 1.6.2002
-26. 2. 2003 V über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in
-Kraft am 1. 5. 2003
+19. 5. 1999 V
+BAG 99–52, in Kraft am 1.8.1999
+20. 3. 2002 V
+BAG 02–24, in Kraft am 1.6.2002
+26.2.2003 V
+über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 03–31 (II.), in Kraft am 1. 5.
+2003
+9.4.2008 V
+BAG 08–42, in Kraft am 1. 7. 2008
+Übergangsbestimmung
+Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
+Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
