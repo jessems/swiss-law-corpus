@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18738/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ für die Berufe auf dem Gebiet der Gesundheit und der sozialen Arbeit;
 d) die Berufsausbildung der Lehrpersonen;
 e) die Angelegenheiten der Universität;
 f) die Schul- und Berufsberatung;
-g) die Schulbauten;
+g) …
 h) die Erwachsenenbildung;
 i) die Gewährung der Ausbildungsbeiträge;
 j) die Kulturförderung;
@@ -216,6 +216,7 @@ Raumplanungs-, Umwelt- und Baudirektion
 Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
 umfasst:
 a) die Raumplanung;
+abis) die nachhaltige Entwicklung;
 b) den Umweltschutz;
 c) den Gewässerschutz;
 d) den Natur- und Landschaftsschutz;
@@ -226,6 +227,7 @@ h) die Strassen;
 i) die Strassensignalisation und die Reklamen;
 j) die Gebäude und das Mobiliar des Staates;
 k) die Ausführung der Bauprojekte des Staates;
+kbis) die Schulbauten;
 l) das öffentliche Beschaffungswesen;
 m) die Baupolizei;
 n) die Wahrnehmung der Aktionärsrechte bei den Unternehmen des
@@ -243,14 +245,14 @@ e) den Sprachendienst;
 f) die Koordination der Aussenbeziehungen;
 g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
-i) die Beglaubigungen;
-j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+i) die Beglaubigungen;
+j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
 k) den Weibeldienst und den internen Postdienst,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 3. Schlussbestimmungen

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18738/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ le domaine santé-social ;
 d) la formation professionnelle du personnel enseignant ;
 e) les affaires universitaires ;
 f) l’orientation scolaire et professionnelle ;
-g) les constructions scolaires ;
+g) …
 h) la formation des adultes ;
 i) l’octroi de subsides de formation ;
 j) la promotion des activités culturelles ;
@@ -214,6 +214,7 @@ constructions
 La Direction de l’aménagement, de l’environnement et des constructions a
 dans ses attributions :
 a) l’aménagement du territoire ;
+abis) le développement durable ;
 b) la protection de l’environnement ;
 c) la protection des eaux ;
 d) la protection de la nature et du paysage ;
@@ -224,6 +225,7 @@ h) les routes ;
 i) la signalisation routière et les réclames ;
 j) les bâtiments et le mobilier de l’Etat ;
 k) la réalisation des projets de construction de l’Etat ;
+kbis) les constructions scolaires ;
 l) les marchés publics ;
 m) la police des constructions ;
 n) les relations d’actionnariat avec les compagnies de transports publics,
@@ -240,14 +242,14 @@ e) le service des langues ;
 f) la coordination des relations extérieures ;
 g) les achats de matériel et les imprimés ;
 h) les élections et votations ;
-i) les légalisations ;
-j) le protocole et l’organisation des manifestations officielles ;
 6
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+i) les légalisations ;
+j) le protocole et l’organisation des manifestations officielles ;
 k) le service des huissiers et le courrier interne,
 et les autres tâches placées dans sa compétence.
 3. Dispositions finales
