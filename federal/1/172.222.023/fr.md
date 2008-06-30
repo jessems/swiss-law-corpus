@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération (OFSPers)"
 short: "OFSPers"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20070101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,10 @@ du personnel de la Confédération
 172.222.023
 
 (OFSPers)
-du 18 décembre 2002 (Etat le 27 septembre 2005)
+du 18 décembre 2002 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 4, al. 5, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
-de pensions1,
-vu l’art. 32, let. e, de la loi du 24 mars 2000 sur le personnel de la Confédération2,
+vu l’art. 32, let. e, de la loi du 24 mars 2000 sur le personnel de la Confédération1,2
 arrête:
 
 Section 1
@@ -55,27 +53,33 @@ Peuvent bénéficier des prestations du fonds de secours les personnes qui sont
 employées ou qui étaient employées auprès des unités d’organisations mentionnées
 ci-après jusqu’à leur retraite ou jusqu’à la survenance de leur invalidité, ainsi que
 leurs survivants (bénéficiaires):
+
+RO 2003 299
+1
+RS 172.220.1
+2
+Nouvelle teneur selon le ch. II 5 de l’O du 21 mai 2008 modifiant le droit fédéral à la
+suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2181).
+3
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
+7 oct. 2005 (RS 611.0).
+
+1
+
+172.222.023
+
+Personnel fédéral
+
 a.
 
 unités administratives au sens de l’art. 6 de l’ordonnance du 25 novembre
 1998 sur l’organisation du gouvernement et de l’administration4;
 
-RO 2003 299
-1
-RS 172.222.0
-2
-RS 172.220.1
-3
-RS 611.0
-4
-RS 172.010.1
-
-1
-
-172.222.023
 b.
-
-Personnel fédéral
 
 services du Parlement au sens de l’art. 8novies de la loi fédérale du 23 mars
 1962 sur les rapports entre les conseils5;
@@ -105,6 +109,48 @@ ces prestations ne sont pas suffisantes.
 2 Les prestations ne sont fournies qu’aux bénéficiaires qui sont disposés à coopérer,
 
 et uniquement après consultation d’un conseil professionnel.
+
+4
+5
+
+6
+7
+8
+9
+
+2
+
+RS 172.010.1
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
+art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1
+2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
+2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
+Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
+1er janv. 2007 (RO 2005 4595).
+RS 173.71
+RS 173.32
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
+Tribunal fédéral (RS 173.110).
+
+172.222.023
+
+Fonds de secours
+
 3 Les prestations se composent:
 
 a.
@@ -124,32 +170,6 @@ de prêts et de contributions destinés aux œuvres d’entraide du personnel de
 la Confédération, prêts hypothécaires exceptés.
 
 4 Nul ne peut se prévaloir du droit de bénéficier des prestations du fonds de secours.
-
-5
-
-6
-7
-8
-9
-
-2
-
-[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
-art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
-art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1
-2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
-2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
-Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2005 4595).
-RS 173.71
-RS 173.32
-RS 173.110
-
-172.222.023
-
-Fonds de secours
 
 Art. 5
 
@@ -188,6 +208,8 @@ Financement
 
 1 Le fonds de secours est financé par:
 
+10
+
 a.
 
 les moyens et revenus d’autres fonds spéciaux, caisses et fondations, pour
@@ -214,6 +236,14 @@ f.
 
 le produit de la vente d’objets trouvés.
 
+RS 172.220.111.3
+
+3
+
+172.222.023
+
+Personnel fédéral
+
 2 Si les moyens prévus à l’al. 1 pour financer les prestations indispensables définies
 
 à l’art. 4, al. 3, let. a et b ne suffisent pas, l’OFPER inscrit chaque année à son budget, sur proposition du conseil de gestion du fonds (art. 10 ss), un crédit qui est mis à
@@ -228,21 +258,6 @@ l’Administration fédérale des finances (art. 35, al. 1, LFC11).
 2 Les intérêts du patrimoine du fonds de secours sont régis par l’art. 46, al. 2, de
 
 l’ordonnance du 11 juin 1990 sur les finances de la Confédération12.
-
-10
-11
-12
-
-RS 172.220.111.3
-RS 611.0
-RS 611.01
-
-3
-
-172.222.023
-
-Personnel fédéral
-
 3 Chaque année, les gains en capital, le produit des intérêts et les autres rendements
 
 sont crédités au fonds de secours.
@@ -274,6 +289,13 @@ Art. 10
 Tâches et compétences du conseil de gestion du fonds
 
 Le conseil de gestion du fonds:
+
+11
+
+12
+
+4
+
 a.
 
 définit dans un règlement (règlement des prestations) les critères ainsi que la
@@ -291,6 +313,19 @@ peut instituer des comités et s’assurer le concours d’experts;
 d.
 
 édicte un règlement interne applicable à lui-même et à ses comités;
+
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
+7 oct. 2005 (RS 611.0).
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
+
+172.222.023
+
+Fonds de secours
 
 e.
 
@@ -334,12 +369,6 @@ Composition et constitution du conseil de gestion du fonds
 1 Le conseil de gestion du fonds se compose de huit membres, dont quatre sont des
 
 représentants de l’employeur et quatre des représentants des employés. Les régions
-4
-
-172.222.023
-
-Fonds de secours
-
 linguistiques et les sexes doivent être représentés de manière équitable. Le chef du
 secrétariat est d’office membre du conseil de gestion du fonds avec voix consultative.
 2 Le conseil de gestion du fonds se constitue lui-même. Il désigne parmi ses mem-
@@ -369,6 +398,13 @@ Réunion, quorum
 
 de l’employeur et trois représentants des employés sont présents. Les décisions sont
 prises à la majorité simple. En cas d’égalité des voix, la voix du président est prépondérante.
+
+5
+
+172.222.023
+
+Personnel fédéral
+
 3 Les décisions peuvent également être prises par voie de circulaire. Elles sont adop-
 
 tées si les trois quarts des membres approuvent la proposition. De telles décisions
@@ -404,12 +440,6 @@ Procédure de recours
 secrétariat au sens de l’art. 14, al. 1, let. a.
 2 Le règlement des prestations règle la procédure de recours.
 
-5
-
-172.222.023
-
-Personnel fédéral
-
 Section 5
 
 Service de révision du fonds de secours
@@ -424,6 +454,9 @@ Art. 17
 Tâches et compétences
 
 Le service de révision
+
+6
+
 a.
 
 vérifie que la comptabilité et les comptes annuels sont établis conformément
@@ -439,6 +472,10 @@ c.
 
 établit, à l’intention du conseil de gestion du fonds et de l’autorité de surveillance, un rapport annuel sur les résultats des contrôles qu’il a effectués
 en vertu de la let. a.
+
+172.222.023
+
+Fonds de secours
 
 Section 6
 
@@ -467,4 +504,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2003.
 
-6
+7
+
+172.222.023
+
+8
+
+Personnel fédéral
