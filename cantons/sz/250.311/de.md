@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "250.311"
 title: "Haft-, Straf- und Massnahmevollzugsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84685/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17172"
 format: "pdf"
 ---
@@ -43,25 +43,21 @@ des Strafvollzugskonkordats der Nordwest- und Innerschweiz (Konkordatsrichtlinie
 Personenbezeichnungen in diesem Erlass beziehen sich in gleicher Weise auf
 Männer wie auf Frauen.
 
-§2
+§24
 
 Organisation und Aufsicht
 
-Das Departementssekretariat des Justizdepartements führt und beaufsichtigt
-die Dienststellen Strafvollzug und Kantonsgefängnis.
+1
+Das Amt für Justizvollzug führt und beaufsichtigt den Strafvollzug, den Bewährungsdienst und das Kantonsgefängnis.
 2
-Das Amt für Gesundheit und Soziales führt und beaufsichtigt die Dienststelle
-Bewährungshilfe.
-3
 Zur Durchsetzung und Erfüllung der Vollzugsaufträge können im Rahmen der
 Amtshilfe die Polizeiorgane zugezogen oder Private (Arztdienste, Seelsorge usw.)
 unter Vertrag genommen und eingesetzt werden.
-4
-Die zuständige Aufsichtsinstanz erlässt die notwendigen Weisungen und führt
-Inspektionen durch.
-1
+3
+Die Amtsleitung erlässt die notwendigen organisatorischen und betrieblichen
+Weisungen und führt Inspektionen durch.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -77,7 +73,7 @@ Das Kantonsgefängnis dient dem Vollzug von:
 a) Polizei-, Untersuchungs-, Sicherheits- und Auslieferungshaft sowie prozessualem Freiheitsentzug;
 b) Freiheits- und Ersatzfreiheitsstrafen an Erwachsenen und Freiheitsentzug an
 Jugendlichen;
-c) Arreststrafen gemäss Militärstrafgesetzgebung;4
+c) Arreststrafen gemäss Militärstrafgesetzgebung;5
 d) Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie kurzfristige
 Festhaltungen gemäss Ausländer- und Asylgesetzgebung.
 2
@@ -88,13 +84,14 @@ Nordwest- und Innerschweiz.
 4
 Für die von der Kantonspolizei betriebenen Postenzellen gelten die Bestimmungen dieser Verordnung analog.
 
-§4
+§46
 
 Führung des Kantonsgefängnisses, Hausordnung
 
-Der Dienststellenleiter führt das Kantonsgefängnis nach den Vollzugsgrundsätzen von Art. 74 ff. StGB, den Spezialgesetzen und dieser Verordnung.
+Die Amtsleitung führt das Kantonsgefängnis nach den Vollzugsgrundsätzen von
+Art. 74 ff. StGB, den Spezialgesetzen und dieser Verordnung.
 2
-Das Justizdepartement erlässt eine Hausordnung, welche für jede Haftart
+Das Sicherheitsdepartement erlässt eine Hausordnung, welche für jede Haftart
 insbesondere regelt:
 a) den Eintritt und die Unterbringung;
 b) allgemeine Verhaltensregeln (wie Tages- und Zellenordnung, Rauchen, Einkauf);
@@ -104,12 +101,11 @@ e) Soziales (Gruppenvollzug, Gesundheit, Religion und Fürsorge);
 f) Verkehr mit der Aussenwelt (Besuche, Geschenke, Post, Telefonverkehr);
 g) das Urlaubs- und Disziplinarwesen.
 3
-Das Justizdepartement legt die gemäss § 5 f. SSBG erforderlichen Parameter
-zur Betriebsrechnung fest.
+Das Sicherheitsdepartement legt die gemäss § 5 f. SSBG erforderlichen Parameter zur Betriebsrechnung fest.
 1
 
 B. Durchführung von Freiheitsentzug
-§5
+§57
 
 Aufnahme
 
@@ -121,8 +117,8 @@ einweisender Behörden:
 a) Anordnung einer Untersuchungs- oder Gerichtsbehörde;
 b) Festnahmerapport der Kantonspolizei Schwyz oder eines andern Polizeikorps;
 c) Auslieferungshaftbefehl des zuständigen Bundesamtes;
-d) Strafvollzugsauftrag des Justizdepartements oder eines Bezirksamtes;
-e) Strafvollzugsauftrag des Justizdepartements gemäss MStG oder Verfügung
+d) Strafvollzugsauftrag des Amts für Justizvollzug oder eines Bezirksamtes;
+e) Strafvollzugsauftrag des Amts für Justizvollzug gemäss MStG oder Verfügung
 der zuständigen militärischen Behörde;
 f) Einweisungsverfügung einer Administrativbehörde.
 §6
@@ -178,7 +174,7 @@ kann auch für die übrigen Haftarten Gemeinschaften zur Durchführung gestatten
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -239,14 +235,14 @@ seines Glaubens vermitteln.
 4
 
 250.311
-§ 14
+§ 14 8
 
 Besuche
 
 1
 Verfügt die einweisende Behörde nichts anderes, dürfen die Inhaftierten nach
-Ablauf einer Woche seit Eintritt wöchentlich einen Besuch empfangen. Besprechungen mit dem Rechtsbeistand, Seelsorger, Arzt oder Sozialdienst gelten
-nicht als Besuche.
+Ablauf einer Woche seit Eintritt wöchentlich einen Besuch empfangen. Besprechungen mit dem Rechtsbeistand, Seelsorger, Arzt, Bewährungsdienst oder
+Sozialdienst gelten nicht als Besuche.
 2
 Die Gefängnisleitung kann zusätzliche Besuche gestatten, wenn eine persönliche Angelegenheit des Inhaftierten (Prozesse, familiäre oder geschäftliche Belange) keinen Aufschub duldet und keine Gründe dagegen sprechen.
 3
@@ -297,7 +293,7 @@ C. Disziplinar- und Beschwerdewesen
 Disziplin
 
 Die Inhaftierten haben die Hausordnung einzuhalten, sich anständig zu verhalten und den Anordnungen der Leitung und der Funktionäre des Kantonsgefängnisses Folge zu leisten.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -351,14 +347,15 @@ Umstände zu berücksichtigen. Art. 47 und 48 StGB sind sinngemäss anwendbar.
 6
 
 250.311
-§ 20
+§ 20 9
 
 Zuständigkeit und Verfahren
 
 1
 Zuständig für die Verhängung von Disziplinarsanktionen gegen Inhaftierte ist:
 a) die Gefängnisleitung;
-b) der zuständige Departementsvorsteher, so weit sich Disziplinarverstösse gegen die Gefängnisleitung richten.
+b) die Leitung des Amtes für Justizvollzug, so weit sich Disziplinarverstösse
+gegen die Gefängnisleitung richten.
 2
 Die zuständige Instanz klärt den Sachverhalt ab und hört den Inhaftierten an.
 Sie erlässt die Disziplinarverfügung schriftlich mit kurzer Begründung und
@@ -406,7 +403,7 @@ mit Beschwerde anfechtbar. Die Beschwerde hat keine aufschiebende Wirkung,
 die jedoch von der Rechtsmittelinstanz in begründeten Fällen auf Antrag gewährt werden kann.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -414,106 +411,108 @@ SRSZ 1.2.2008
 III. Straf- und Massnahmevollzug
 
 A. Vollzug von Geldstrafen und Bussen
-§ 24
+§ 24 10
 
 Einzug
 
-Die Dienststelle Strafvollzug und die Bezirksämter oder Gerichte ziehen je nach
+1
+Das Amt für Justizvollzug und die Bezirksämter oder Gerichte ziehen je nach
 Zuständigkeit die im Strafverfahren des Kantons oder des entsprechenden Bezirks rechtskräftig ausgefällten Geldstrafen, Bussen und Kosten ein.
 2
 Entscheidet das Kantonsgericht im Berufungsverfahren in der Sache, obliegt
-der Vollzug der Dienststelle Strafvollzug und die ausgefällten Geldbeträge verfallen dem Kanton.
+der Vollzug dem Amt für Justizvollzug und die ausgefällten Geldbeträge verfallen
+dem Kanton.
 3
 Vorbehalten bleibt der Regierungsratsbeschluss betreffend den Vollzug des
 Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 27. November
-1972.5
-1
+1972.11
 
 B. Vollzug von Freiheitsstrafen und Massnahmen
 1. Einleitung und Beendigung des Vollzugsverfahrens
-§ 25
+§ 25 12
 
 Zustellung der Entscheide zum Vollzug, Abtretung
 
-Gerichte und Strafbehörden des Kantons und der Bezirke stellen je nach Zuständigkeit dem Justizdepartement zu Handen der kantonalen Dienststelle Strafvollzug oder den Bezirksämtern ihre rechtskräftigen Entscheide umgehend zu.
+Gerichte und Strafbehörden des Kantons und der Bezirke stellen je nach Zuständigkeit dem Amt für Justizvollzug oder den Bezirksämtern ihre rechtskräftigen Entscheide umgehend zu.
 2
 Wurden für den Vollzug einschlägige psychiatrische Gutachten erstellt, sind
 diese zusammen mit allenfalls für einen sachgerechten Vollzug notwendigen
 weiteren Informationen ebenfalls weiterzuleiten.
 3
-Die Bezirksämter treten gegen Kostenvergütung jene Vollzugsaufträge der
-Dienststelle Strafvollzug ab, die im Kantonsgefängnis vollzogen werden können
-und den Vollzug von gemeinnütziger Arbeit der Dienststelle Bewährungshilfe.
+Die Bezirksämter treten gegen Kostenvergütung jene Vollzugsaufträge des
+Amtes für Justizvollzug ab, die im Kantonsgefängnis vollzogen werden können
+und den Vollzug von gemeinnütziger Arbeit dem Bewährungsdienst.
 1
 
-§ 26
+§ 26 13
 
 Vorprüfung und Einleitung des Vollzugs
 
-Die Dienststelle Strafvollzug oder das Bezirksamt prüft seine Zuständigkeit, die
+Das Amt für Justizvollzug oder das Bezirksamt prüft seine Zuständigkeit, die
 Vollstreckbarkeit sowie die Frage offener Sanktionen in andern Kantonen und
 regelt allenfalls die Vollzugsübernahme oder -abtretung.
 2
-Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert die
-Dienststelle Strafvollzug oder das Bezirksamt die verurteilte Person und setzt
-Frist zur Gesuchstellung betreffend Vollzugsform.
+Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert das
+Amt für Justizvollzug oder das Bezirksamt die verurteilte Person und setzt Frist
+zur Gesuchstellung betreffend Vollzugsform.
 3
 Die verurteilte Person wird sofort zu einer Besprechung und Organisation des
 Vollzugsantritts aufgeboten und bei Nichterscheinen polizeilich zugeführt.
 4
-Die Dienststelle Strafvollzug oder das Bezirksamt legt zusammen mit dem
-Entscheid zur Hafterstehungsfähigkeit den Strafantritt und die Modalitäten für
-den tageweisen Vollzug, die Halbgefangenschaft, den offenen oder geschlossenen Vollzug, den Massnahmevollzug oder allenfalls den Vollzug in einer abweichenden Form gemäss Art. 80 StGB fest. Dem Verurteilten kann eine ange1
+Das Amt für Justizvollzug oder das Bezirksamt legt zusammen mit dem Entscheid zur Hafterstehungsfähigkeit den Strafantritt und die Modalitäten für den
+tageweisen Vollzug, die Halbgefangenschaft, den offenen oder geschlossenen
+Vollzug, den Massnahmevollzug oder allenfalls den Vollzug in einer abweichenden Form gemäss Art. 80 StGB fest. Dem Verurteilten kann eine ange1
 
 8
 
 250.311
 messene Zeit für die Regelung der beruflichen und persönlichen Angelegenheiten eingeräumt werden, sofern weder der Vollzug der Strafe in Frage steht noch
 erhöhte Sicherheitsrisiken entstehen.
-§ 27
+§ 27 14
 
 Gemeingefährlichkeit
 
-Das Justizdepartement oder das zuständige Bezirksamt stellt gemäss den
+1
+Das Sicherheitsdepartement oder das zuständige Bezirksamt stellt gemäss den
 Konkordatsrichtlinien und nach Anhörung der Fachkommission die Gemeingefährlichkeit von Verurteilten oder Veränderungen bei dieser Einstufung fest.
 2
 Urlaub und andere Vollzugslockerungen werden solchen Verurteilten nur gewährt, wenn sicher davon ausgegangen werden kann, dass Dritte vor einer allenfalls verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
-1
 
-§ 28
+§ 28 15
 
 Ende des Vollzugs
 
-Das Justizdepartement oder das zuständige Bezirksamt entscheidet zu gegebener Zeit in Beachtung der Konkordatsrichtlinien über die bedingte Entlassung
-des Inhaftierten.
+Das Sicherheitsdepartement oder das zuständige Bezirksamt entscheidet zu
+gegebener Zeit in Beachtung der Konkordatsrichtlinien über die bedingte Entlassung des Inhaftierten.
 2. Normalvollzug
-§ 29
+§ 29 16
 
 Strafbeginn und Vollzug im Kantonsgefängnis, Strafunterbruch,
 externer Strafvollzug
 
-1
 Die Strafe ist im Kantonsgefängnis anzutreten und dort oder gemäss den Vorschriften und Richtlinien des Strafvollzugskonkordats der Nordwest- und Innerschweiz in einer Straf- oder Massnahmevollzugsanstalt zu vollziehen.
 2
-Das Justizdepartement auf Antrag der Dienststelle Strafvollzug oder das Bezirksamt entscheidet über den Strafunterbruch gemäss Art. 92 StGB.
+Das Sicherheitsdepartement auf Antrag des Amtes für Justizvollzug oder das
+Bezirksamt entscheidet über den Strafunterbruch gemäss Art. 92 StGB.
 3
 Von der für die Inhaftierung zuständigen Behörde können die Vollzugsprogressionsstufen Arbeitsexternat sowie Wohn- und Arbeitsexternat nach Art. 77a StGB
 laut den Konkordatsrichtlinien gewährt werden.
+1
 
 3. Tageweiser Strafvollzug
-§ 30
+§ 30 17
 
 Voraussetzungen und Durchführung
 
-1
 Freiheitsstrafen bis zu vier Wochen mit Ausnahme des militärischen Arrestes
 können auf Gesuch der verurteilten Person tageweise vollzogen werden.
 2
-Die Dienststelle Strafvollzug teilt die Freiheitsstrafen in höchstens vier Vollzugsabschnitte auf, die auf Ruhe- oder Ferientage der verurteilten Person entfallen.
+Das Amt für Justizvollzug teilt die Freiheitsstrafen in höchstens vier Vollzugsabschnitte auf, die auf Ruhe- oder Ferientage der verurteilten Person entfallen.
 3
 Der tageweise Vollzug ist innert dreier Monate zu beenden.
+1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
@@ -542,7 +541,7 @@ Halbgefangenschaft wird vollzogen, indem der Inhaftierte ausserhalb des Kantonsg
 Ruhe- und Freizeit in der Anstalt verbringt. Die weiteren Modalitäten des Vollzugs richten sich nach der Hausordnung des Kantonsgefängnisses, jene des
 Abbruchs nach den Konkordatsrichtlinien.
 
-§ 32
+§ 32 18
 
 Kostgeld
 
@@ -550,40 +549,40 @@ Kostgeld
 Die verurteilte Person mit Ausnahme des militärischen Arrestanten hat ein
 Kostgeld zu entrichten. Dieses ist bei Strafantritt mit einer oder mehreren Barbevorschussungen sicherzustellen.
 2
-Die Dienststelle Strafvollzug legt in Übereinstimmung mit den Konkordatsrichtlinien die Höhe des Kostgeldes sowie der Barbevorschussung fest.
+Das Amt für Justizvollzug legt in Übereinstimmung mit den Konkordatsrichtlinien die Höhe des Kostgeldes sowie der Barbevorschussung fest.
 3
-Die Dienststelle Strafvollzug kann die verurteilte Person auf Gesuch hin gemäss § 164 Abs. 2 StPO ganz oder teilweise von der Zahlung des Kostgelds und
-der Leistung des Barvorschusses befreien.
+Das Amt für Justizvollzug kann die verurteilte Person auf Gesuch hin gemäss
+§ 164 Abs. 2 StPO ganz oder teilweise von der Zahlung des Kostgelds und der
+Leistung des Barvorschusses befreien.
 
-§ 33
+§ 33 19
 
 Vollzugserleichterungen
 
-Dem Inhaftierten können bei klaglosem Verhalten im Vollzug und am Arbeitsplatz von der Dienststelle Strafvollzug Vollzugserleichterungen im Rahmen der
-Konkordatsrichtlinien gewährt werden.
+Dem Inhaftierten können bei klaglosem Verhalten im Vollzug und am Arbeitsplatz vom Amt für Justizvollzug Vollzugserleichterungen im Rahmen der Konkordatsrichtlinien gewährt werden.
 5. Gemeinnützige Arbeit
-§ 34
+§ 34 20
 
 Verfahren, Zuständigkeit und Kosten
 
-Lautet das Urteil oder die Anordnung auf gemeinnützige Arbeit, erteilt die
-Dienststelle Strafvollzug oder das zuständige Bezirksamt der Dienststelle Bewäh1
+1
+Lautet das Urteil oder die Anordnung auf gemeinnützige Arbeit, erteilt das Amt
+für Justizvollzug oder das zuständige Bezirksamt dem Bewährungsdienst den
 
 10
 
 250.311
-rungshilfe den entsprechenden Vollzugsauftrag. Diese setzt der verurteilten
-Person eine Frist, innert der sie sich zu melden hat.
+entsprechenden Vollzugsauftrag. Dieser setzt der verurteilten Person eine Frist,
+innert der sie sich zu melden hat.
 2
-Daraufhin regelt die Dienststelle Bewährungshilfe die Vollzugsmodalitäten wie
-Zeitraum, Auflagen sowie allenfalls die Beteiligung des abtretenden Bezirkes an
-den entstehenden Kosten.
+Daraufhin regelt der Bewährungsdienst die Vollzugsmodalitäten wie Zeitraum,
+Auflagen sowie allenfalls die Beteiligung des abtretenden Bezirkes an den entstehenden Kosten.
 3
 Fristversäumnis gilt als Verzicht auf diese Sanktion und wird dem Gericht oder
 der Behörde mitgeteilt, welche die gemeinnützige Arbeit angeordnet hat.
 4
 Die verurteilte Person hat bei der Suche nach einer geeigneten Arbeit innerhalb
-der von der Dienststelle Bewährungshilfe festgelegten Vorgaben mitzuwirken.
+der vom Bewährungsdienst festgelegten Vorgaben mitzuwirken.
 § 35
 
 Dauer des Vollzugs
@@ -595,13 +594,11 @@ Die gemeinnützige Arbeit wird neben der normalen Arbeitstätigkeit erbracht.
 Dabei dürfen insbesondere die Vorschriften über Arbeitssicherheit und Gesundheitsschutz nicht unterlaufen werden.
 1
 
-§ 36
+§ 36 21
 
 Vereinbarung, Überwachung
 
-Das Verhältnis zwischen Dienststelle Bewährungshilfe, verurteilter Person und
-arbeitgebender Institution wird mit einer Vereinbarung geregelt. Diese enthält
-insbesondere:
+Das Verhältnis zwischen Bewährungsdienst, verurteilter Person und arbeitgebender Institution wird mit einer Vereinbarung geregelt. Diese enthält insbesondere:
 a) den Namen der verurteilten Person;
 b) den Namen der arbeitgebenden Institution;
 c) Art und Dauer der unentgeltlichen, gemeinnützigen Arbeit;
@@ -613,9 +610,10 @@ f) die Schweigepflicht der Institution und die Folgen deren Verletzung;
 g) die Erklärung des Kantons, für Schäden aufzukommen, die ein Verurteilter
 während der gemeinnützigen Arbeit verursacht.
 2
-Mit der Vereinbarung verpflichtet sich die verurteilte Person, sich den Abmachungen mit der Dienststelle Bewährungshilfe und der arbeitgebenden Institution zu unterziehen.
+Mit der Vereinbarung verpflichtet sich die verurteilte Person, sich den Abmachungen mit dem Bewährungsdienst und der arbeitgebenden Institution zu unterziehen.
 3
-Die Dienststelle Bewährungshilfe überwacht die Ausführung der gemeinnützigen Arbeit. Sie kann am Arbeitsplatz Kontrollen durchführen.
+Der Bewährungsdienst überwacht die Ausführung der gemeinnützigen Arbeit.
+Er kann am Arbeitsplatz Kontrollen durchführen.
 1
 
 § 37
@@ -630,7 +628,7 @@ Die verurteilte Person ist während der Verrichtung der gemeinnützigen Arbeit
 einschliesslich des direkten Weges zu und von der Arbeit durch den Kanton
 gegen Unfall versichert, sofern keine andere Unfallversicherung leistungspflichtig wird.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
 
@@ -641,49 +639,48 @@ Zusätzliche Leistungen der verurteilten Person
 
 Die verurteilte Person trägt selber die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg
 und Verpflegung.
-§ 39
+§ 39 22
 
 Aussetzung
 
 1
-Die arbeitgebende Institution oder die Dienststelle Bewährungshilfe können die
-gemeinnützige Arbeit für höchstens sechs Monate vorläufig aussetzen, wenn die
-verurteilte Person durch ihr Verhalten dazu Anlass gibt oder wenn andere Gründe
-das Erbringen der gemeinnützigen Arbeit behindern.
+Die arbeitgebende Institution oder der Bewährungsdienst können die gemeinnützige Arbeit für höchstens sechs Monate vorläufig aussetzen, wenn die verurteilte Person durch ihr Verhalten dazu Anlass gibt oder wenn andere Gründe das
+Erbringen der gemeinnützigen Arbeit behindern.
 2
-Die Dienststelle Bewährungshilfe entscheidet über das weitere Vorgehen. Sie
-kann die verurteilte Person insbesondere formell verwarnen, Wiederaufnahme
-der Arbeit bei der gleichen Institution, Wechsel des Arbeitsplatzes oder den
-Abbruch der gemeinnützigen Arbeit verfügen.
+Der Bewährungsdienst entscheidet über das weitere Vorgehen. Er kann die
+verurteilte Person insbesondere formell verwarnen, Wiederaufnahme der Arbeit
+bei der gleichen Institution, Wechsel des Arbeitsplatzes oder den Abbruch der
+gemeinnützigen Arbeit verfügen.
 
-§ 40
+§ 40 23
 
 Abbruch der gemeinnützigen Arbeit, Folgen
 
-Der Abbruch der gemeinnützigen Arbeit wird von der Dienststelle Bewährungshilfe insbesondere angeordnet, wenn die verurteilte Person:
+Der Abbruch der gemeinnützigen Arbeit wird vom Bewährungsdienst insbesondere angeordnet, wenn die verurteilte Person:
 a) die Weiterführung der gemeinnützigen Arbeit verweigert oder auf sie verzichtet, wobei die Verzichtserklärung unwiderruflich ist,
 b) den Einsatzplan mit der Institution trotz Mahnung nicht einhält,
 c) die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet,
 d) sich länger als sechs Monate in Untersuchungshaft befindet.
 2
-Der Abbruch wird unter Angabe der Gründe und der geleisteten Anzahl Stunden gemeinnütziger Arbeit der Dienststelle Strafvollzug oder dem zuständigen
+Der Abbruch wird unter Angabe der Gründe und der geleisteten Anzahl Stunden gemeinnütziger Arbeit dem Amt für Justizvollzug oder dem zuständigen
 Bezirksamt mitgeteilt. Gleichzeitig wird der Behörde gemäss § 11 Abs. 5 StPO
 Umwandlung beantragt.
 1
 
-§ 41
+§ 41 24
 
 Beendigung der gemeinnützigen Arbeit
 
-Die arbeitgebende Institution stellt der Dienststelle Bewährungshilfe eine Bescheinigung über die ordentliche Beendigung der gemeinnützigen Arbeit sowie
-auf Verlangen weitere statistische Angaben aus.
+Die arbeitgebende Institution stellt dem Bewährungsdienst eine Bescheinigung
+über die ordentliche Beendigung der gemeinnützigen Arbeit sowie auf Verlangen
+weitere statistische Angaben aus.
 6. Massnahmevollzug
-§ 42
+§ 42 25
 
 Ambulante Massnahmen
 
 Die Durchführung der ambulanten Behandlung mit Strafaufschub wird durch
-die Dienststelle Strafvollzug oder das zuständige Bezirksamt zusammen mit der
+das Amt für Justizvollzug oder das zuständige Bezirksamt zusammen mit der
 verurteilten Person und der behandelnden Stelle in einer Vollzugsregelung festgelegt. Art. 63 Abs. 3 StGB bleibt vorbehalten.
 
 1
@@ -696,15 +693,14 @@ Vollzugsregelung einen Behandlungsvertrag ab, der Ziele, Form und Ablauf der
 Therapie sowie die Entbindung des Behandlungspersonals von der Schweigepflicht regelt. Dies gilt in der Regel auch für freiwillige, deliktpräventiv ausgerichtete Therapien während oder unabhängig von einem Freiheitsentzug.
 2
 
-§ 43
+§ 43 26
 
 Stationäre Massnahmen
 
 1
 Der Vollzug der stationären Massnahme erfolgt in einer dazu geeigneten Massnahmeanstalt, vorzugsweise des Strafvollzugskonkordats der Nordwest- und Innerschweiz.
 2
-Die Dienststelle Strafvollzug oder das zuständige Bezirksamt regelt nach Absprache mit der Massnahmenvollzugsanstalt verbindlich die Durchführung der
-stationären Behandlung. Die Vollzugsregelung richtet sich nach dem Therapiekonzept der Einrichtung, bei Vorliegen besonderer Gründe können weitere Anweisungen gegeben werden.
+Das Amt für Justizvollzug oder das zuständige Bezirksamt regelt nach Absprache mit der Massnahmenvollzugsanstalt verbindlich die Durchführung der stationären Behandlung. Die Vollzugsregelung richtet sich nach dem Therapiekonzept der Einrichtung, bei Vorliegen besonderer Gründe können weitere Anweisungen gegeben werden.
 
 § 44
 
@@ -720,30 +716,30 @@ Freiwillige soziale Betreuung
 
 Die freiwillige soziale Betreuung wird vom Beginn der Strafuntersuchung bis
 zum Ablauf der Probezeit angeboten. Die Strafverfolgungs- und Vollzugsbehörden informieren rechtzeitig über den Bedarf und machen auf das Angebot aufmerksam.
-§ 46
+§ 46 27
 
 Bewährungshilfe
 
 1
 Die nach den Bestimmungen des Schweizerischen Strafgesetzbuches angeordnete Bewährungshilfe resp. Begleitung für Erwachsene und Jugendliche wird
-durch die kantonale Dienststelle Bewährungshilfe ausgeübt.
+durch den kantonalen Bewährungsdienst ausgeübt.
 2
 In einzelnen Fällen können Sozialberatungen auch nach Beendigung des gesetzlichen Auftrages auf Wunsch oder mit dem Einverständnis der verurteilten
 Person weitergeführt werden, wenn die Weiterführung zur Sicherung der Resozialisierung angezeigt und keine andere Fachstelle zuständig ist.
 
-§ 47
+§ 47 28
 
 Sozialbericht
 
-Die Dienststelle Bewährungshilfe kann von den Untersuchungs-, Gerichts- und
-Strafvollzugsbehörden für die Abklärung einer sozialen Situation oder eine notwendige Betreuung beigezogen werden. Über die Ergebnisse wird in geeigneter
-Form Bericht erstattet.
-SRSZ 1.2.2008
+Der Bewährungsdienst kann von den Untersuchungs-, Gerichts- und Strafvollzugsbehörden für die Abklärung einer sozialen Situation oder eine notwendige
+Betreuung beigezogen werden. Über die Ergebnisse wird in geeigneter Form
+Bericht erstattet.
+SRSZ 1.2.2009
 
 13
 
 250.311
-§ 48
+§ 48 29
 
 Bezugspersonensystem
 
@@ -752,41 +748,41 @@ Für jeden Betreuungsfall wird während der Bewährungszeit eine Bezugsperson
 bestimmt, welche für die Betreuung zuständig ist.
 2
 Als Bezugspersonen können im Einverständnis mit der Vollzugsbehörde bei
-Eignung auch freiwillige Mitarbeitende bezeichnet werden. Diese Bezugspersonen unterstehen der Aufsicht der Dienststelle Bewährungshilfe. Diese unterrichten die freiwilligen Mitarbeitenden über ihre Rechte und Pflichten und ist für
-eine angemessene Einführung, fachliche Begleitung und Fortbildung besorgt.
+Eignung auch freiwillige Mitarbeitende bezeichnet werden. Diese Bezugspersonen unterstehen der Aufsicht des Bewährungsdienstes. Diese unterrichten die
+freiwilligen Mitarbeitenden über ihre Rechte und Pflichten und ist für eine angemessene Einführung, fachliche Begleitung und Fortbildung besorgt.
 3
 Die Führung der Bewährungshilfe kann im Patronat an einen anderen Kanton
 übertragen werden.
 
-§ 49
+§ 49 30
 
 Akteneinsicht
 
-Die Strafverfolgungs-, Gerichts- und Strafvollzugsbehörden gewähren der Dienststelle Bewährungshilfe im Rahmen ihrer Aufgabe Akteneinsicht.
-§ 50
+Die Strafverfolgungs-, Gerichts- und Strafvollzugsbehörden gewähren dem Bewährungsdienst im Rahmen ihrer Aufgabe Akteneinsicht.
+§ 50 31
 
 Besuchsrecht
 
-Mitarbeitende der Dienststelle und die von ihr bezeichneten freiwilligen Bezugspersonen können Klienten in den Vollzugsanstalten besuchen; vorbehalten bleiben Weisungen während der Untersuchungshaft und die Regelungen der Hausordnung.
+Mitarbeitende des Bewährungsdienstes und die von ihm bezeichneten freiwilligen Bezugspersonen können Klienten in den Vollzugsanstalten besuchen; vorbehalten bleiben Weisungen während der Untersuchungshaft und die Regelungen
+der Hausordnung.
 § 51
 
 Entschädigung
 
 Freiwillige Mitarbeitende leisten ihre Betreuungsarbeit ehrenamtlich, haben
 jedoch Anspruch auf Spesenentschädigung nach den kantonalen Ansätzen.
-§ 52
+§ 52 32
 
 Ausschreibung
 
 Ist der Aufenthalt einer zu betreuenden Person unbekannt oder entzieht sie sich
 beharrlich der Bewährungshilfe und besteht die Gefahr, dass sie straffällig wird,
-kann die Dienststelle Bewährungshilfe eine polizeiliche Ausschreibung veranlassen.
-§ 53
+kann der Bewährungsdienst eine polizeiliche Ausschreibung veranlassen.
+§ 53 33
 
 Betreuungsbericht
 
-Die Auftraggeber der Dienststelle werden über den Verlauf einer Betreuung wie
-folgt informiert:
+Die Auftraggeber des Bewährungsdienstes werden über den Verlauf einer Betreuung wie folgt informiert:
 a) bei Nichtbewährung, namentlich wenn die Bezugsperson Kenntnis von strafbaren Handlungen erhält oder die Gefahr dazu besteht;
 b) wenn eine soziale Betreuung nicht mehr möglich ist;
 c) bei Wechsel des Wohnsitzes;
@@ -811,40 +807,102 @@ Anderweitige laufende Verfahren werden nach bisherigem Recht zu Ende geführt, w
 Aufhebung bisheriger Erlasse
 
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-a) Gefängnisordnung, vom 18. August 1981;6
-b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987;7
+a) Gefängnisordnung, vom 18. August 1981;34
+b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987;35
 c) Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige
-Arbeit, vom 30. Juni 1992;8
+Arbeit, vom 30. Juni 1992;36
 d) Verordnung über die Bewährungshilfe im Kanton Schwyz, vom 5. Dezember
-1989.9
+1989.37
 § 56
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.10 Sie wird im Amtsblatt
-veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.38 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
-GS 21-106 mit Änderung vom 18. Dezember 2007 (VzBG über die Ausländerinnen und Ausländer und zum Asylgesetz; GS 21-169a)
+GS 21-106 mit Änderungen vom 18. Dezember 2007 (VzBG über die Ausländerinnen und
+Ausländer und zum Asylgesetz; GS 21-169a) und vom 17. Juni 2008 (GS 22-22i).
 2
 Ingress in der Fassung vom 18. Dezember 2007.
 3
 SRSZ 250.210 und 250.210.1; www.prison.ch/int/handbuch.html.
 4
-SR 321.0 und 322.2.
+Fassung vom 17. Juni 2008; Abs. 4 aufgehoben.
 5
-SRSZ 233.411.
+SR 321.0 und 322.2.
 6
-SRSZ 250.311; GS 17-311.
+Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
 7
-SRSZ 250.411; GS 17-673.
+Bst. d und e in der Fassung vom 17. Juni 2008.
 8
-SRSZ 250.412; GS 18-263.
+Abs. 1 in der Fassung vom 17. Juni 2008.
 9
-SRSZ 250.511; GS 17-870.
+Abs. 1 Bst. b in der Fassung vom 17. Juni 2008.
 10
-Änderung vom 18. Dezember 2007 ist am 1. Januar 2008 (Abl 2008 33) in Kraft getreten.
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+11
+SRSZ 233.411.
+12
+Abs. 1 und 3 in der Fassung vom 17. Juni 2008.
+13
+Abs. 1, 2 und 4 in der Fassung vom 17. Juni 2008.
+14
+Abs. 1 in der Fassung vom 17. Juni 2008.
+15
+Fassung vom 17. Juni 2008.
+16
+Abs. 2 in der Fassung vom 17. Juni 2008.
+17
+Abs. 2 in der Fassung vom 17. Juni 2008.
+18
+Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+19
+Fassung vom 17. Juni 2008.
+20
+Abs. 1, 2 und 4 in der Fassung vom 17. Juni 2008.
+21
+Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 15
+
+250.311
+22
+
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+24
+Fassung vom 17. Juni 2008.
+25
+Abs. 1 in der Fassung vom 17. Juni 2008.
+26
+Abs. 2 in der Fassung vom 17. Juni 2008.
+27
+Abs. 1 in der Fassung vom 17. Juni 2008.
+28
+Fassung vom 17. Juni 2008.
+29
+Abs. 2 in der Fassung vom 17. Juni 2008.
+30
+Fassung vom 17. Juni 2008.
+31
+Fassung vom 17. Juni 2008.
+32
+Fassung vom 17. Juni 2008.
+33
+Fassung vom 17. Juni 2008.
+34
+SRSZ 250.311; GS 17-311.
+35
+SRSZ 250.411; GS 17-673.
+36
+SRSZ 250.412; GS 18-263.
+37
+SRSZ 250.511; GS 17-870.
+38
+Änderungen vom 18. Dezember 2007 sind am 1. Januar 2008 (Abl 2008 33) und vom 17.
+Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+23
+
+16
