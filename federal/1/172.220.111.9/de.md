@@ -5,17 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)"
 short: "PVFMH"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20060101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.220.111.9
 Verordnung
-über das Personal für die Friedensförderung, die
-Stärkung der Menschenrechte und die humanitäre Hilfe
+über das Personal für die Friedensförderung,
+die Stärkung der Menschenrechte und
+die humanitäre Hilfe
+
+172.220.111.9
+
 (PVFMH)
-vom 2. Dezember 2005 (Stand am 20. Dezember 2005)
+vom 2. Dezember 2005 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes
@@ -61,14 +64,15 @@ SR 510.10
 4
 SR 974.0
 5
-SR 974.1
+[AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]. Siehe heute: das BG
+vom 24. März 2006 (SR 974.1).
 6
 SR 193.9
 
 1
 
 172.220.111.9
-Art. 2
+Art. 27
 
 Bundespersonal
 
@@ -76,12 +80,8 @@ Anwendbares Recht
 
 1 Zusätzlich zu dieser Verordnung gelten sinngemäss die Artikel 3, 9, 25, 27, 29–31,
 
-36, 44, 51, 56–63, 77, 91–103, 110, 112 und 113 der Bundespersonalverordnung
-vom 3. Juli 20017 (BPV) sowie die Ausführungsbestimmungen zu diesen Artikeln.
-2 Ebenfalls Anwendung findet die Verordnung vom 18. Dezember 20028 über die
-Versicherung der Angestellten der Bundesverwaltung in der Pensionskasse des
-Bundes PUBLICA (VVAP).
-3 Regeln eine Internationale Organisation oder Dritte das Arbeitsverhältnis, so legt
+36, 44, 51, 56–63, 77, 88a, 88b, 91–103, 110, 112 und 113 der Bundespersonalverordnung vom 3. Juli 20018 (BPV).
+2 Regeln eine Internationale Organisation oder Dritte das Arbeitsverhältnis, so legt
 
 die zuständige Stelle das anwendbare Recht im Arbeitsvertrag fest.
 Art. 3
@@ -129,26 +129,26 @@ Zollpersonal.
 2 Das EDA koordiniert die aussenpolitischen Belange sämtlicher Einsätze und wirkt
 
 bei der Behandlung der Fragen des Völkerrechts und der internationalen Rahmenbedingungen mit.
-
-7
-8
-
-2
-
-SR 172.220.111.3
-SR 172.222.020
-
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
-
 Art. 5
-
-172.220.111.9
 
 Delegation von Aufgaben
 
 Das EDA kann Ausführungsaufgaben im Zusammenhang mit zivilen Einsätzen an
 juristische Personen des öffentlichen oder privaten Rechts oder an natürliche Personen delegieren.
+7
+8
+
+2
+
+Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+SR 172.220.111.3
+
+Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+
 Art. 6
+
+172.220.111.9
 
 Abschluss von völkerrechtlichen Verträgen
 
@@ -202,6 +202,9 @@ Auftrag und die Partnerorganisation. Sie muss von den Kandidaten und Kandidatinn
 3 Bei der Ausbildung des Personals durch andere Departemente wirkt das EDA bei
 
 Bedarf mit.
+4 Die Ausbildung wird in der Schweiz oder im Ausland absolviert.
+5 Die zuständige Stelle bestimmt die Entschädigung für die Ausbildung.
+
 9
 
 SR 974.01
@@ -209,13 +212,9 @@ SR 974.01
 3
 
 172.220.111.9
+Art. 8
 
 Bundespersonal
-
-4 Die Ausbildung wird in der Schweiz oder im Ausland absolviert.
-5 Die zuständige Stelle bestimmt die Entschädigung für die Ausbildung.
-
-Art. 8
 
 Reise- und Ausweispapiere
 
@@ -285,6 +284,11 @@ Verordnung vom 3. Juli 200110 über den Schutz von Personaldaten in der Bundesve
 4 Sie kann die Daten andern zuständigen Stellen im Abrufverfahren bekannt geben
 
 und ihnen das Recht einräumen, Daten einzugeben, sofern es sich nicht um besonders schützenswerte Personendaten und um Persönlichkeitsprofile handelt.
+5 Im Übrigen gilt die Verordnung vom 3. Juli 2001 über den Schutz von Personal-
+
+daten in der Bundesverwaltung, insbesondere betreffend das Auskunftsrecht und die
+Datenberichtigung, die Bekanntgabe von Daten, Daten über Stellenbewerberinnen
+und Stellenbewerber, in Papierform gesammelte Daten und Gesundheitsdaten.
 
 10
 
@@ -294,21 +298,16 @@ SR 172.220.111.4
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
-172.220.111.9
-
-5 Im Übrigen gilt die Verordnung vom 3. Juli 2001 über den Schutz von Personal-
-
-daten in der Bundesverwaltung, insbesondere betreffend das Auskunftsrecht und die
-Datenberichtigung, die Bekanntgabe von Daten, Daten über Stellenbewerberinnen
-und Stellenbewerber, in Papierform gesammelte Daten und Gesundheitsdaten.
 Art. 11
+
+172.220.111.9
 
 Ärztliche Untersuchung
 
 Eine anzustellende Person muss ein medizinisches Frageblatt ausfüllen. Sie muss
 sich ärztlich untersuchen lassen sowie Vorsorge- oder Behandlungsmassnahmen
-vornehmen, falls MedicalService oder die für den Einsatz zuständige Stelle dies als
-notwendig erachten.
+vornehmen, falls der ärztliche Dienst der Bundesverwaltung11 oder die für den
+Einsatz zuständige Stelle dies als notwendig erachten.
 
 3. Kapitel: Entstehung des Arbeitsverhältnisses
 Art. 12
@@ -348,6 +347,13 @@ Aufgabenkreises sowie das Mass der dienstlichen Anforderungen, Verantwortlichkei
 2 Jede Funktion wird durch das zuständige Departement einem Funktionsband und
 
 einer Lohnklasse gemäss Anhang 2 dieser Verordnung zugewiesen. Für Bewertungen der Lohnklassen 32 und höher ist die Zustimmung des EFD erforderlich.
+3 Das zuständige Departement erstattet dem EFD jährlich Bericht über die Anzahl
+
+Personen pro Lohnklasse.
+
+11
+
+MedicalService (AeD)
 
 5
 
@@ -355,9 +361,6 @@ einer Lohnklasse gemäss Anhang 2 dieser Verordnung zugewiesen. Für Bewertungen
 
 Bundespersonal
 
-3 Das zuständige Departement erstattet dem EFD jährlich Bericht über die Anzahl
-
-Personen pro Lohnklasse.
 4 Für Personen, die befristet und zu Ausbildungszwecken eingesetzt werden, gelten
 
 die einschlägigen Ausführungsbestimmungen des EFD für Praktikantinnen und
@@ -373,7 +376,7 @@ Lebenserfahrung der anzustellenden Person sowie die Lage auf dem Arbeitsmarkt.
 2 Erhält die Person von einem anderen Arbeitgeber weiterhin ihren Lohn, so kann
 
 die zuständige Stelle dem Arbeitgeber den Lohn zurückerstatten, welcher der angestellten Person zustehen würde, höchstens jedoch den vom andern Arbeitgeber
-bezahlten Lohn..
+bezahlten Lohn.
 3 Verzögert sich der Beginn eines Einsatzes oder wird dieser ohne Verschulden der
 
 Person vorzeitig beendet, so ist die zuständige Stelle berechtigt, der Person andere
@@ -387,7 +390,7 @@ Lohnerhöhungen
 oder bei der Übernahme einer höher bewerteten Funktion vornehmen.
 2 Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung bei Leistungen
 
-der Beurteilungsstufe A nach Artikel 39 Absatz 2 BPV11. Bei Übernahme einer
+der Beurteilungsstufe A nach Artikel 39 Absatz 2 BPV12. Bei Übernahme einer
 höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der Lohn im Verhältnis zum Funktionswert zu tief liegt.
 3 Angestellte des Bundes nach Artikel 12 Absatz 2 erhalten eine Lohnerhöhung nach
 
@@ -412,7 +415,7 @@ Funktionszulagen entsprechen höchstens dem Unterschied zwischen dem
 Höchstbetrag der Lohnklasse nach Arbeitsvertrag oder dem individuellen Lohn und
 dem Höchstbetrag der höher bewerteten Funktion.
 
-11
+12
 
 6
 
@@ -459,28 +462,29 @@ Zulagen Dritter
 Bezahlen ein Staat, eine internationale Organisation oder Dritte Zulagen, so muss
 dies der zuständigen Stelle unverzüglich gemeldet werden. Solche anderweitigen
 Zulagen werden an die Zulagen nach dieser Verordnung und nach den Artikeln 44
-und 51 BPV12 angerechnet.
+und 51 BPV13 angerechnet.
 
 3. Abschnitt: Sozialleistungen
-Art. 21
+Art. 2114
 
 Pensionskasse
 
 1 Das Personal wird während des Arbeitsverhältnisses bei der Pensionskasse des
 
-Bundes PUBLICA nach Massgabe der Verordnung vom 25. April 200113 über die
-Versicherung im Kernplan der Pensionskasse des Bundes (PKBV 1) und der Verordnung vom 25. April 200114 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) versichert.
-2 Ist der massgebende Jahreslohn einer Person nach Artikel 12 Absatz 2 während des
+Bundes PUBLICA nach den Bestimmungen des Vorsorgereglements vom 15. Juni
+200715 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund
+versichert.
+2 Ändert sich wegen eines Einsatzes einer beim Bund angestellten Person der mass-
 
-Einsatzes höher als der letzte Jahreslohn vor dem Beginn des Einsatzes, so wird die
-Differenz unabhängig von der Einsatzdauer im Ergänzungsplan PKBV 2 versichert.
-12
+gebende Jahreslohn, so wird unabhängig von der Einsatzdauer der versicherte Verdienst neu festgelegt.
 13
 14
+15
 
 SR 172.220.111.3
-SR 172.222.034.1
-SR 172.222.034.2
+Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+Noch nicht veröffentlicht.
 
 7
 
@@ -488,24 +492,18 @@ SR 172.222.034.2
 
 Bundespersonal
 
-3 Ist der massgebende Jahreslohn einer Person nach Artikel 12 Absatz 2 während des
-
-Einsatzes tiefer als der letzte Jahreslohn vor dem Beginn des Einsatzes, so wird
-unabhängig von der Einsatzdauer das Vorsorgeverhältnis nach Artikel 13 Absatz 3
-PKBV 1 oder Artikel 12 Absatz 1 PKBV 2 angepasst.
-4 Ist der Einsatz auf maximal drei Monate befristet und ist die anzustellende Person
+3 Ist der Einsatz auf maximal drei Monate befristet und ist die anzustellende Person
 
 bei einer anderen Vorsorgeeinrichtung versichert, so überweist die zuständige Stelle
 die Arbeitgeberbeiträge an die andere Vorsorgeeinrichtung, sofern deren Reglement
-dies zulässt, höchstens jedoch den Betrag, den sie der PUBLICA für die Person
-schulden würde.
-5 Zulagen Dritter nach Artikel 20 sind nicht bei der PUBLICA versichert.
+dies zulässt, höchstens jedoch den Betrag, den sie PUBLICA für die Person schulden würde.
+4 Zulagen Dritter nach Artikel 20 sind nicht bei PUBLICA versichert.
 
 Art. 22
 
 Versicherung
 
-1 Das Personal ist nach dem Bundesgesetz vom 19. Juni 199215 über die Militär-
+1 Das Personal ist nach dem Bundesgesetz vom 19. Juni 199216 über die Militär-
 
 versicherung gegen Krankheit und Unfall versichert.
 2 Das EDA koordiniert im Einvernehmen mit dem EFD den Abschluss allfälliger
@@ -523,12 +521,10 @@ Art. 24
 
 Ferien
 
-1 Das
+1 Das Personal hat Anspruch auf sechs Wochen Ferien pro Jahr. Wenn es die Um-
 
-Personal hat Anspruch auf sechs Wochen Ferien pro Jahr. Wenn es die
-Umstände gebieten, kann die zuständige Stelle ausnahmsweise ab dem vollendeten
+stände gebieten, kann die zuständige Stelle ausnahmsweise ab dem vollendeten
 50. Altersjahr eine zusätzliche Ferienwoche gewähren.
-
 2 Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen
 Schweizer Feiertage, die auf einen Werktag fallen, können durch Freizeit kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
 3 Gewähren ein anderer Staat, eine internationale Organisation oder Dritte weniger
@@ -538,8 +534,15 @@ Ferien als in Absatz 1 erwähnt, so gleicht die zuständige Stelle die Differenz
 
 durch Geldleistungen oder andere Vergünstigungen abgegolten. Die zuständige
 Stelle kann in begründeten Fällen Ausnahmen bewilligen.
+Art. 25
+1 Das
 
-15
+Ferienreise
+
+Personal hat Anspruch auf zwei bezahlte Ferienreisen pro zwölf Monate
+Auslandeinsatz. Die erste Reise kann frühestens nach drei vollendeten Einsatzmonaten bezogen werden.
+
+16
 
 8
 
@@ -547,16 +550,7 @@ SR 833.1
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
-Art. 25
-
 172.220.111.9
-
-Ferienreise
-
-1 Das
-
-Personal hat Anspruch auf zwei bezahlte Ferienreisen pro zwölf Monate
-Auslandeinsatz. Die erste Reise kann frühestens nach drei vollendeten Einsatzmonaten bezogen werden.
 
 2 Bei Einsätzen ohne besonders belastende Arbeits- und Lebensbedingungen kann
 
@@ -618,16 +612,16 @@ g.
 die erforderliche Zeit bei Vorladung durch Behörden, sofern es sich nicht
 um eine private Angelegenheit handelt;
 
-9
-
-172.220.111.9
 h.
-
-Bundespersonal
 
 die Anzahl Urlaubstage, die von internationalen Organisationen am Einsatzort zur Erholung bei besonders schwierigen und anstrengenden Arbeitsbedingungen gewährt werden.
 
+9
+
+172.220.111.9
 Art. 27
+
+Bundespersonal
 
 Urlaubsreisen
 
@@ -659,7 +653,7 @@ Reisekosten
 1 Die zuständige Stelle übernimmt die Reisekosten für den direkten Hin- und Rück-
 
 weg. Diese werden nach den Artikeln 45, 46 und 47 Absatz 1 der Verordnung des
-EFD vom 6. Dezember 200116 zur Bundespersonalverordnung (VBPV) berechnet.
+EFD vom 6. Dezember 200117 zur Bundespersonalverordnung (VBPV) berechnet.
 2 Übersteigen
 
 die tatsächlichen Kosten der bewilligten Reise mit dem privaten
@@ -680,7 +674,13 @@ begleitetes Gepäck, Übergepäck oder Fracht transportiert werden.
 2 Die zuständige Stelle organisiert den Transport und übernimmt die tatsächlichen
 
 Kosten des Transports der Effekten der angestellten Person und, sofern der Familiennachzug ausdrücklich im Arbeitsvertrag erwähnt ist, der Familienangehörigen.
-16
+3 Art und Umfang des Transports richten sich nach dem Anhang 1 dieser Verord-
+
+nung.
+4 Wenn ein Teil des Gepäcks am Einsatzort sofort gebraucht wird, kann er bis
+
+höchstens 50 kg als Übergepäck mitgenommen werden.
+17
 
 10
 
@@ -688,15 +688,9 @@ SR 172.220.111.31
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
-172.220.111.9
-
-3 Art und Umfang des Transports richten sich nach dem Anhang 1 dieser Verord-
-
-nung.
-4 Wenn ein Teil des Gepäcks am Einsatzort sofort gebraucht wird, kann er bis
-
-höchstens 50 kg als Übergepäck mitgenommen werden.
 Art. 31
+
+172.220.111.9
 
 Kosten für Unterkunft und Mahlzeiten
 
@@ -726,8 +720,8 @@ Ausbildungskosten der Kinder
 
 Kinder bis zum Höchstbetrag von 24 000 Franken pro Jahr und Kind, sofern der
 Familiennachzug an den Einsatzort ausdrücklich im Arbeitsvertrag erwähnt ist und
-eine Betreuungszulage nach Artikel 51 BPV17 ausgerichtet wird.
-2 Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 200218 zur
+eine Betreuungszulage nach Artikel 51 BPV18 ausgerichtet wird.
+2 Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 200219 zur
 
 Bundespersonalverordnung (VBPV-EDA) gelten sinngemäss.
 Art. 34
@@ -745,8 +739,18 @@ Andere Entschädigungen
 1 Wird im Einsatz persönliches Eigentum einer angestellten Person ohne ihr Ver-
 
 schulden beschädigt, gestohlen oder geht es verloren, so kann die zuständige Stelle
-eine Entschädigung bis zu 5000 Franken ausrichten, sofern nicht die Militärversiche17
+eine Entschädigung bis zu 5000 Franken ausrichten, sofern nicht die Militärversicherung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden
+aufkommt.
+2 Gelangen private Motorfahrzeuge zum Einsatz, so gelten die Richtlinien des EFD
+
+vom 12. März 2001 für die dienstliche Benützung privater Fahrzeuge.
+3 Die
+
+zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes
+weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie
+
 18
+19
 
 SR 172.220.111.3
 SR 172.220.111.343.3
@@ -757,15 +761,6 @@ SR 172.220.111.343.3
 
 Bundespersonal
 
-rung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden
-aufkommt.
-2 Gelangen private Motorfahrzeuge zum Einsatz, so gelten die Richtlinien des EFD
-
-vom 12. März 2001 für die dienstliche Benützung privater Fahrzeuge.
-3 Die
-
-zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes
-weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie
 bestimmt im Einzelfall den monatlichen Betrag. Dieser darf 5000 Franken nicht
 übersteigen und wird höchstens während eines Jahres gewährt.
 Art. 36
@@ -783,7 +778,7 @@ Verantwortlichkeit
 
 Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für
 Personen in militärischen Einsätzen nach dem Militärgesetz vom 3. Februar 1995
-und dem Militärstrafgesetz19, in den andern Einsätzen nach dem Verantwortlichkeitsgesetz vom 14. März 195820.
+und dem Militärstrafgesetz20, in den andern Einsätzen nach dem Verantwortlichkeitsgesetz vom 14. März 195821.
 Art. 38
 
 Amtsgeheimnis
@@ -804,8 +799,8 @@ Wehrpflichtersatzabgabe
 In militärischen Einsätzen übernimmt die zuständige Stelle die Bezahlung der
 Wehrpflichtersatzabgabe von Personen, die nicht militärdienstpflichtig sind für:
 
-19
 20
+21
 
 12
 
@@ -835,25 +830,25 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. April 199621 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
+Die Verordnung vom 24. April 199622 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
 Art. 42
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Bundespersonalverordnung vom 3. Juli 200122 (BPV):
+1. Bundespersonalverordnung vom 3. Juli 200123 (BPV):
 Art. 1 Abs. 2 Bst. f
-...
-2. Verordnung vom 18. Dezember 200223 über die Versicherung der Angestellten
+…
+2. Verordnung vom 18. Dezember 200224 über die Versicherung der Angestellten
 der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA (VVAP):
 Art. 1 Abs. 2 Bst. d
-...
+…
 Anhang 1 Bst. a
-...
+…
 Anhang 2 Bst. e, k, l, m und n
-...
+…
 Anhang 3 Bst. i
-...
+…
 Art. 43
 
 Übergangsbestimmungen
@@ -866,13 +861,14 @@ altem Recht weiter.
 worden ist, unterstehen ab dem 1. Juli 2006 dem neuen Recht. Die nach dem neuen
 Recht zuständige Stelle unterbreitet diesen Personen rechtzeitig einen schriftlichen
 
-21
 22
 23
+24
 
 [AS 1996 1343, 1999 2449, 2001 121]
 SR 172.220.111.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.222.020. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 2003 241, 2005 3 9 4595 Anhang Ziff. 5 5607 Art. 42 Ziff. 2, 2007 7017 Art. 5.
+AS 2007 2871 Anhang Ziff. I 2].
 
 13
 
@@ -1071,16 +1067,15 @@ Ausbildung, denen qualifizierte Fach- oder Führungsaufgaben auf militärischem,
 wissenschaftlichem, technischem, logistischem oder administrativem Gebiet übertragen werden, die sie in einem internationalen Umfeld selbständig erfüllen.
 Darunter fallen z.B. Wahlbeobachter/-beobachterin, Polizeiberater/-beraterin, Zollexperte/-expertin, Supervisor/Supervisorin Minenräumung 1, Reparaturoffizier/
 -offizierin, Motorfahreroffizier/-offizierin.
-
+Funktionsband 5
+Referenz-Lohnklassen 22–25
+Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die als Experte/Expertin oder als Vorgesetzter/Vorgesetzte
 16
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
 172.220.111.9
 
-Funktionsband 5
-Referenz-Lohnklassen 22–25
-Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die als Experte/Expertin oder als Vorgesetzter/Vorgesetzte
 eines nationalen oder internationalen Teams eingesetzt werden und auf ihrem Spezialgebiet anspruchsvolle technische, wissenschaftliche, administrative oder militärische Aufgaben erfüllen. Diese können Beobachtung, Beratung, Analyse, Planung
 und Strategie, Verhandlungen mit nationalen und internationalen Behörden und
 Organisationen etc. beinhalten.
@@ -1103,13 +1098,12 @@ politische, fachliche, personelle und organisatorische Verantwortung über einen
 grossen und gewichtigen Bereich innerhalb einer internationalen Organisation oder
 Mission übertragen wird, oder die als hochqualifizierte, international anerkannte
 Spezialisten/Spezialistinnen eingesetzt werden.
+Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekretärs, Wissenschaftler/Wissenschaftlerin, Polizeiexperte/-expertin, Polizeiführer/führerin, Zollexperte/-expertin.
 
 17
 
 172.220.111.9
 
-Bundespersonal
-
-Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekretärs, Wissenschaftler/Wissenschaftlerin, Polizeiexperte/-expertin, Polizeiführer/führerin, Zollexperte/-expertin.
-
 18
+
+Bundespersonal
