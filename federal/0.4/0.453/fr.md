@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (avec annexes I à IV)"
 lang: "fr"
-version: "2007-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20070913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20070913-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19741
 Instrument de ratification déposé par la Suisse le 9 juillet 1974
 Entrée en vigueur pour la Suisse le 1er juillet 1975
 
-(Etat le 13 septembre 2007)
+(Etat le 15 mai 2009)
 
 Les Etats contractants
 Reconnaissant que la faune et la flore sauvages constituent de par leur beauté et leur
@@ -50,8 +50,6 @@ ii) dans le cas d’un animal: pour les espèces inscrites aux Annexes I et II,
 toute partie ou tout produit obtenu à partir de l’animal, facilement identifiable, et, pour les espèces inscrites à l’Annexe III, toute partie ou tout
 produit obtenu à partir de l’animal, facilement identifiable, lorsqu’ils
 sont mentionnés à ladite Annexe;
-iii) dans le cas d’une plante: pour les espèces inscrites à l’Annexe I, toute
-partie ou tout produit obtenu à partir de la plante, facilement identifia-
 
 RO 1975 1136; FF 1973 II 1005
 1
@@ -63,7 +61,8 @@ RO 1975 1134
 
 Protection de la nature et du paysage
 
-ble, et, pour les espèces inscrites aux Annexes II et III, toute partie ou
+iii) dans le cas d’une plante: pour les espèces inscrites à l’Annexe I, toute
+partie ou tout produit obtenu à partir de la plante, facilement identifiable, et, pour les espèces inscrites aux Annexes II et III, toute partie ou
 tout produit obtenu à partir de la plante, facilement identifiable, lorsqu’ils sont mentionnés auxdites Annexes;
 c)
 
@@ -118,20 +117,20 @@ restreindre leur exploitation, et nécessitant la coopération des autres Partie
 contrôle du commerce.
 4. Les Parties ne permettent le commerce des spécimens des espèces inscrites aux
 Annexes I, II et III qu’en conformité avec les dispositions de la présente Convention.
-Art. III
-
-Réglementation du commerce des spécimens d’espèces inscrites à
-l’Annexe I
-
-1. Tout commerce de spécimens d’une espèce inscrite à l’Annexe I doit être conforme aux dispositions du présent Article.
 
 2
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
+Art. III
+
 0.453
 
+Réglementation du commerce des spécimens d’espèces inscrites à
+l’Annexe I
+
+1. Tout commerce de spécimens d’une espèce inscrite à l’Annexe I doit être conforme aux dispositions du présent Article.
 2. L’exportation d’un spécimen d’une espèce inscrite à l’Annexe I nécessite la délivrance et la présentation préalables d’un permis d’exportation. Ce permis doit satisfaire aux conditions suivantes:
 a)
 
@@ -192,6 +191,12 @@ c)
 un organe de gestion de l’Etat de réexportation a la preuve qu’un permis
 d’importation a été accordé pour tout spécimen vivant.
 
+3
+
+0.453
+
+Protection de la nature et du paysage
+
 5. L’introduction en provenance de la mer d’un spécimen d’une espèce inscrite à
 l’Annexe I nécessite la délivrance préalable d’un certificat par l’organe de gestion de
 l’Etat dans lequel le spécimen a été introduit. Ledit certificat doit satisfaire aux conditions suivantes:
@@ -199,11 +204,6 @@ a)
 
 une autorité scientifique de l’Etat dans lequel le spécimen a été introduit a
 émis l’avis que l’introduction ne nuit pas à la survie de ladite espèce;
-3
-
-0.453
-
-Protection de la nature et du paysage
 
 b)
 
@@ -247,22 +247,23 @@ nettement supérieur à celui qui entraînerait l’inscription de cette espèce
 elle informe l’organe de gestion compétent des mesures appropriées qui doivent être
 prises pour limiter la délivrance de permis d’exportation pour le commerce des spécimens de ladite espèce.
 4. L’importation d’un spécimen d’une espèce inscrite à l’Annexe II nécessite la présentation préalable soit d’un permis d’exportation, soit d’un certificat de réexportation.
+
+4
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+0.453
+
 5. La réexportation d’un spécimen d’une espèce inscrite à l’Annexe II nécessite la
 délivrance et la présentation préalables d’un certificat de réexportation. Ce certificat
 doit satisfaire aux conditions suivantes:
 a)
 
-4
-
 un organe de gestion de l’Etat de réexportation a la preuve que le spécimen a
 été importé dans cet Etat conformément aux dispositions de la présente Convention;
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
 b)
-
-0.453
 
 un organe de gestion de l’Etat de réexportation a la preuve que tout spécimen
 vivant sera mis en état et transporté de façon à éviter les risques de blessures,
@@ -312,11 +313,6 @@ de maladie ou de traitement rigoureux.
 3. Sauf dans les cas prévus au par. 4 du présent Article, l’importation de tout spécimen d’une espèce inscrite à l’Annexe III nécessite la présentation préalable d’un
 certificat d’origine et, dans le cas d’une importation en provenance d’un Etat qui a
 inscrit ladite espèce à l’Annexe III, d’un permis d’exportation.
-4. Lorsqu’il s’agit d’une réexportation, un certificat délivré par l’organe de gestion
-de l’Etat de réexportation précisant que le spécimen a été transformé dans cet Etat,
-ou qu’il va être réexporté en l’état, fera preuve pour l’Etat d’importation que les
-dispositions de la présente Convention ont été respectées pour les spécimens en
-question.
 
 5
 
@@ -324,6 +320,11 @@ question.
 
 Protection de la nature et du paysage
 
+4. Lorsqu’il s’agit d’une réexportation, un certificat délivré par l’organe de gestion
+de l’Etat de réexportation précisant que le spécimen a été transformé dans cet Etat,
+ou qu’il va être réexporté en l’état, fera preuve pour l’Etat d’importation que les
+dispositions de la présente Convention ont été respectées pour les spécimens en
+question.
 Art. VI
 
 Permis et certificats
@@ -364,6 +365,11 @@ s’appliquent pas:
 
 6
 
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+0.453
+
 a)
 
 s’il s’agit de spécimens d’une espèce inscrite à l’Annexe I, lorsqu’ils ont été
@@ -373,20 +379,13 @@ sont importés dans cet Etat;
 b)
 
 s’il s’agit de spécimens d’une espèce inscrite à l’Annexe II,
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-0.453
-
-i)
-
-lorsqu’ils ont été acquis par leur propriétaire, lors d’un séjour hors de
+i) lorsqu’ils ont été acquis par leur propriétaire, lors d’un séjour hors de
 son Etat de résidence habituelle, dans un Etat dans le milieu sauvage
 duquel a eu lieu la capture ou la récolte;
 ii) lorsqu’ils sont importés dans l’Etat de résidence habituelle du propriétaire;
 iii) et lorsque l’Etat dans lequel a eu lieu la capture ou la récolte exige la
 délivrance préalable d’un permis d’exportation;
+
 à moins qu’un organe de gestion n’ait la preuve que ces spécimens ont été acquis
 avant que les dispositions de la présente Convention ne s’appliquent aux spécimens
 en question.
@@ -423,18 +422,18 @@ l’organe de gestion ait la preuve que tout spécimen vivant sera transporté e
 traité de façon à éviter les risques de blessures, de maladie ou de traitement
 rigoureux.
 
-Art. VIII
-
-Mesures à prendre par les Parties
-
-1. Les Parties prennent les mesures appropriées en vue de la mise en application des
-dispositions de la présente Convention ainsi que pour interdire le commerce de spécimens en violation de ses dispositions. Ces mesures comprennent:
 7
 
 0.453
 
 Protection de la nature et du paysage
 
+Art. VIII
+
+Mesures à prendre par les Parties
+
+1. Les Parties prennent les mesures appropriées en vue de la mise en application des
+dispositions de la présente Convention ainsi que pour interdire le commerce de spécimens en violation de ses dispositions. Ces mesures comprennent:
 a)
 
 des sanctions pénales frappant soit le commerce, soit la détention de tels
@@ -477,6 +476,9 @@ décision visée à l’al. b) ci-dessus, y compris le choix d’un centre de sa
 désignée par un organe de gestion pour prendre soin des spécimens vivants, particulièrement de ceux qui ont été confisqués.
 6. Sur le commerce des spécimens des espèces inscrites aux Annexes I, II et III,
 chaque Partie tient un registre qui comprend:
+
+8
+
 a)
 
 le nom et l’adresse des exportateurs et des importateurs;
@@ -486,21 +488,19 @@ b)
 le nombre et la nature de permis et de certificats délivrés; les Etats avec lesquels le commerce a eu lieu; le nombre ou les quantités et types de spécimens, les noms des espèces telles qu’inscrites aux Annexes I, II et III et, le
 cas échéant, la taille et le sexe desdits spécimens.
 
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+0.453
+
 7. Chaque Partie établit des rapports périodiques sur la mise en application, par cette
 Partie, de la présente Convention, et transmettra au Secrétariat:
 a)
 
-8
-
 un rapport annuel contenant un résumé des informations mentionnées à
 l’al. b) du par. 6 du présent Article;
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
 b)
-
-0.453
 
 un rapport bisannuel sur les mesures législatives, réglementaires et administratives prises pour l’application de la présente Convention.
 
@@ -547,16 +547,15 @@ deux ans après l’entrée en vigueur de la présente Convention.
 moins une fois tous les deux ans, à moins que la Conférence n’en décide autrement,
 et des sessions extraordinaires lorsque la demande écrite en a été faite par au moins
 un tiers des parties.
-3. Lors des sessions ordinaires ou extraordinaires de cette Conférence, les parties
-procèdent à un examen d’ensemble de l’application de la présente Convention et
-peuvent:
-
 9
 
 0.453
 
 Protection de la nature et du paysage
 
+3. Lors des sessions ordinaires ou extraordinaires de cette Conférence, les parties
+procèdent à un examen d’ensemble de l’application de la présente Convention et
+peuvent:
 a)2 prendre toute disposition nécessaire pour permettre au Secrétariat de remplir
 ses fonctions et adopter des dispositions financières;
 b)
@@ -605,9 +604,7 @@ Le Secrétariat
 
 1. Dès l’entrée en vigueur de la présente Convention, un Secrétariat sera fourni par
 le Directeur général du Programme des Nations Unies pour l’Environnement. Dans
-la mesure où il le juge opportun, ce dernier peut bénéficier du concours d’organismes internationaux ou nationaux appropriés, gouvernementaux et non gouvernementaux, compétents en matière de protection, de conservation et de gestion de la faune
-et de la flore sauvages.
-2
+la mesure où il le juge opportun, ce dernier peut bénéficier du concours d’organis2
 
 10
 
@@ -620,6 +617,8 @@ et de flore sauvages menacées d'extinction – conv.
 
 0.453
 
+mes internationaux ou nationaux appropriés, gouvernementaux et non gouvernementaux, compétents en matière de protection, de conservation et de gestion de la faune
+et de la flore sauvages.
 2. Les attributions du Secrétariat sont les suivantes:
 a)
 
@@ -683,16 +682,17 @@ le permet, le Secrétariat de tous les faits qui s’y rapportent et, le cas éc
 des mesures correctives. Quand la partie estime qu’il y a lieu de procéder à une
 enquête, celle-ci peut être effectuée par une ou plusieurs personnes expressément
 agréées par ladite Partie.
-3. Les renseignements fournis par la Partie ou résultant de toute enquête prévue au
-par. 2 du présent Article sont examinés lors de la session suivante de la Conférence
-des Parties, laquelle peut adresser à ladite Partie toute recommandation qu’elle juge
-appropriée.
+
 11
 
 0.453
 
 Protection de la nature et du paysage
 
+3. Les renseignements fournis par la Partie ou résultant de toute enquête prévue au
+par. 2 du présent Article sont examinés lors de la session suivante de la Conférence
+des Parties, laquelle peut adresser à ladite Partie toute recommandation qu’elle juge
+appropriée.
 Art. XIV
 
 Incidences de la Convention sur les législations internes et
@@ -734,18 +734,17 @@ attestant que le spécimen a été pris conformément aux dispositions des autre
 conventions ou accords internationaux en question.
 6. Aucune disposition de la présente Convention ne préjuge la codification et l’élaboration du droit de la mer par la Conférence des Nations Unies sur le Droit de la
 mer convoquée en vertu de la Résolution no 2750 C (XXV) de l’Assemblée générale
-des Nations Unies, ni les revendications et positions juridiques, présentes ou futures,
-de tout Etat touchant le droit de la mer, et la nature et l’étendue de sa juridiction
-côtière et de la juridiction qu’il exerce sur les navires battant son pavillon.
-
 12
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Art. XV
-
 0.453
+
+des Nations Unies, ni les revendications et positions juridiques, présentes ou futures,
+de tout Etat touchant le droit de la mer, et la nature et l’étendue de sa juridiction
+côtière et de la juridiction qu’il exerce sur les navires battant son pavillon.
+Art. XV
 
 Amendements aux Annexes I et II
 
@@ -796,6 +795,12 @@ Pour les espèces autres que les espèces marines, le Secrétariat, dès récept
 du texte de la proposition d’amendement, le communique aux Parties. Par la
 suite, il leur transmet ses propres recommandations dans les meilleurs délais.
 
+13
+
+0.453
+
+Protection de la nature et du paysage
+
 d)
 
 Toute Partie peut, dans un délai de 60 jours à partir de la date à laquelle le
@@ -806,11 +811,6 @@ sujet de la proposition d’amendement ainsi que toutes données et tous renseig
 e)
 
 Le Secrétariat communique aux Parties, dans les meilleurs délais, les réponses qu’il a reçues, accompagnées de ses propres recommandations.
-13
-
-0.453
-
-Protection de la nature et du paysage
 
 f)
 
@@ -864,14 +864,6 @@ déclare avoir fait l’objet, dans les limites de sa compétence, d’une régl
 aux fins visées au par. 3 de l’Art. II. L’Annexe III comprend le nom de la Partie qui
 a fait inscrire l’espèce, les noms scientifiques desdites espèces, les parties d’animaux
 et de plantes concernés et les produits obtenus à partir de ceux-ci, qui sont expressément mentionnés, conformément aux dispositions de l’al. b) de l’Art. I.
-2. Chaque liste soumise en application des dispositions du paragraphe 1 du présent
-Article est communiquée aux Parties aussitôt après sa réception, par le Secrétariat.
-La liste entrera en vigueur, en tant que partie intégrante de l’Annexe III, 90 jours
-après la date de communication. Après communication de ladite liste, toute Partie
-peut, par notification écrite adressée au gouvernement dépositaire, formuler une
-réserve au sujet de toute espèce, de toute partie ou de tout produit obtenu à partir des
-animaux ou plantes concernés, et, tant que cette réserve n’a pas été retirée, l’Etat est
-
 14
 
 Commerce international des espèces de faune
@@ -879,6 +871,13 @@ et de flore sauvages menacées d'extinction – conv.
 
 0.453
 
+2. Chaque liste soumise en application des dispositions du paragraphe 1 du présent
+Article est communiquée aux Parties aussitôt après sa réception, par le Secrétariat.
+La liste entrera en vigueur, en tant que partie intégrante de l’Annexe III, 90 jours
+après la date de communication. Après communication de ladite liste, toute Partie
+peut, par notification écrite adressée au gouvernement dépositaire, formuler une
+réserve au sujet de toute espèce, de toute partie ou de tout produit obtenu à partir des
+animaux ou plantes concernés, et, tant que cette réserve n’a pas été retirée, l’Etat est
 considéré comme un Etat non Partie à la présente Convention en ce qui concerne le
 commerce de l’espèce ou de la partie ou du produit obtenu à partir des animaux ou
 plantes concernés.
@@ -909,6 +908,13 @@ Règlement des différends
 1. Tout différend survenant entre deux ou plusieurs Parties à la présente Convention
 relativement à l’interprétation ou l’application des dispositions de ladite Convention
 fera l’objet de négociations entre les Parties concernées.
+
+15
+
+0.453
+
+Protection de la nature et du paysage
+
 2. Si ce différend ne peut être réglé de la façon prévue au par. 1 ci-dessus, les Parties peuvent, d’un commun accord, soumettre le différend à l’arbitrage, notamment à
 celui de la Cour permanente d’Arbitrage de La Haye, et les Parties ayant soumis le
 différend seront liées par la décision arbitrale.
@@ -918,12 +924,6 @@ Signature
 
 La présente Convention sera ouverte à la signature à Washington jusqu’au 30 avril
 1973 et après cette date, à Berne jusqu’au 31 décembre 1974.
-15
-
-0.453
-
-Protection de la nature et du paysage
-
 Art. XX
 
 Ratification, acceptation, approbation
@@ -956,6 +956,9 @@ Réserves
 réserves spéciales peuvent être formulées conformément aux dispositions du présent
 article et de celles des Art. XV et XVI.
 2. Tout Etat peut, en déposant son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, formuler une réserve spéciale concernant:
+
+16
+
 a)
 
 toute espèce inscrite aux Annexes I, II ou III; ou
@@ -964,6 +967,11 @@ b)
 
 toutes parties ou tous produits obtenus à partir d’un animal ou d’une plante
 d’une espèce inscrite à l’Annexe III.
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+0.453
 
 3. Tant qu’un Etat Partie à la présente Convention ne retire pas sa réserve formulée
 en vertu des dispositions du présent Article, cet Etat est considéré comme un Etat
@@ -977,15 +985,7 @@ Dénonciation
 Toute Partie pourra dénoncer la présente Convention par notification écrite adressée
 au gouvernement dépositaire. La dénonciation prendra effet douze mois après la
 réception de cette notification par le gouvernement dépositaire.
-
-16
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
 Art. XXV
-
-0.453
 
 Dépositaire
 
@@ -1014,7 +1014,7 @@ Protection de la nature et du paysage
 
 Annexes I, II et III4
 Interprétation
-1. Les espèces figurant aux présentes Annexes sont indiqués:
+1. Les espèces figurant aux présentes Annexes sont indiquées:
 a.
 
 par le nom de l’espèce; ou
@@ -1022,7 +1022,7 @@ par le nom de l’espèce; ou
 b.
 
 par l’ensemble des espèces appartenant à un taxon supérieur ou à une partie
-désignée dudit taxon.
+désigné dudit taxon.
 
 2. L’abréviation «spp.» sert à désigner toutes les espèces d’un taxon supérieur.
 3. Les autres références à des taxons supérieurs à l’espèce sont données uniquement
@@ -1035,976 +1035,65 @@ a.
 
 b.
 
-«var.» sert à désigner une ou des variétés.
+«var(s).» sert à désigner une ou des variétés.
 
-5. L’abréviation «pe.» sert, le cas échéant, à désigner les espèces disparues.
-6. Un astérisque (*) placé après le nom d’une espèce ou d’un taxon supérieur indique qu’une ou plusieurs populations géographiquement isolées, sous-espèces ou
-espèces, de ladite espèce ou dudit taxon, figurent à l’Annexe I et que ces populations, sous-espèces ou espèces sont exclues de l’Annexe II.
-7. Deux astérisques (**) placés après le nom d’une espèce ou d’un taxon supérieur
-indiquent qu’une ou plusieurs populations géographiquement isolées, sous-espèces
-ou espèces, de ladite espèce ou dudit taxon, figurent à l’Annexe II et que ces populations, sous-espèces ou espèces sont exclues de l’Annexe I.
-8. Le signe (=) suivi d’un nombre placé après le nom d’une espèce ou d’un taxon
-supérieur signifie que la dénomination de ladite espèce ou dudit taxon doit être
-interprétée comme suit:
-= 101
-
-précédemment inclus dans la famille Thylacomyidae
-
-= 102
-
-aussi appelé Phalanger maculatus
-
-= 103
-
-précédemment inclus dans la famille Macropodidae
-
-= 104
-
-appelé aussi Vampyrops lineatus
-
-= 105
-
-précédemment inclus dans l’ordre des primates
-
-= 106
-
-précédemment inclus dans la famille Lemuridae
-
-= 107
-
-précédemment inclus dans la famille Callimiconidae
-
-= 108
-
-précédemment inclus en tant que sous-espèce de Callithrix jacchus
-
-= 109
-
-comprend le synonyme générique Leontideus
-
-= 110
-
-précédemment inclus en tant que synonyme de Saguinus oedipus
-
-= 111
-
-précédemment inclus en tant que synonyme de Alouatta palliata
-
+5. L’abréviation «p.e.» sert, le cas échéant, à désigner les espèces disparues.
+6. Conformément aux dispositions de l’Art. I, par. b), al. iii), de la Convention, le
+signe (#) suivi d’un nombre placé après le nom d’une espèce ou d’un taxon supérieur
+inscrit à l’Annexe II sert à désigner des parties ou produits obtenus à partir de ladite
+espèce ou dudit taxon et qui sont mentionnés comme suit aux fins de la Convention:
+#1 sert à désigner toutes les parties et tous les produits, sauf:
+a) les graines, les spores et le pollen (y compris les pollinies),
+b) les semis et les cultures de tissus obtenus in vitro, en milieu solide ou
+liquide, transportés dans des conteneurs stériles,
+c) les fleurs coupées provenant de plantes reproduites artificiellement, et
+d) les fruits et leurs parties et produits provenant de plantes reproduites
+artificiellement du genre Vanilla;
+#2 sert à désigner toutes les parties et tous les produits, sauf:
+a) les graines et le pollen, et
+b) les produits finis conditionnés et prêts pour la vente au détail;
+#3 sert à désigner les racines entières et coupées, ainsi que les parties de racines;
+#4 sert à désigner toutes les parties et tous les produits, sauf:
+a) les graines, sauf celles des cactus mexicains provenant du Mexique, et
+le pollen,
+b) les cultures de plantules ou de tissus obtenues in vitro en milieu solide
+ou liquide et transportées en conteneurs stériles,
+c) les fleurs coupées des plantes reproduites artificiellement,
 4
 
 18
 
-Nouvelle teneur selon la modification entrée en vigueur le 13 sept. 2007 (RO 2007 5293).
+Nouvelle teneur selon la modification entrée en vigueur le 1er juillet 2008
+(RO 2009 2655).
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-= 112
-
-comprend le synonyme Cercopithecus diana roloway
-
-= 113
-
-comprend le synonyme générique Papio
-
-= 114
-
-précédemment inclus dans la sous-famille Colobinae
-
-= 115
-
-comprend le synonyme générique Simias
-
-= 116
-
-aussi appelé Colbus pennantii kirkii;
-comprend le synonyme Colobus badius kirkii
-
-= 117
-
-aussi appelé Colobus rufomitratus;
-comprend le synonyme Colobus badius rufomitratus
-
-= 118
-
-comprend le synonyme générique Rhinopithecus
-
-= 119
-
-aussi appelé Presbytis entellus
-
-= 120
-
-aussi appelé Presbytis geei et Semnopithecus geei
-
-= 121
-
-aussi appelé Presbytis pileatus et Semnopithecus pileatus
-
-= 122
-
-précédemment inclus dans la famille Pongidae
-
-= 123
-
-comprend le synonyme Tamandua tetradactyla
-
-= 124
-
-comprend les synonymes Bradypus boliviensis et Bradypus griseus
-
-= 125
-
-comprend le synonyme Cabassous gymnurus
-
-= 126
-
-comprend le synonyme Priodontes giganteus
-
-= 127
-
-comprend le synonyme générique Coendou
-
-= 128
-
-précédemment inclus dans la famille Dasyproctidae;
-comprend le synonyme générique Cuniculus
-
-= 129
-
-comprend le synonyme Physeter macrocephalus
-
-= 130
-
-comprend le synonyme Eschrichtius glaucus
-
-= 131
-
-précédemment inclus dans l’espèce Balaenoptera acutorostrata
-
-= 132
-
-précédemment inclus dans le genre Balaena
-
-= 133
-
-précédemment inclus dans la famille Balaenidae
-
-= 134
-
-comprend le synonyme générique Dusicyon
-
-= 135
-
-comprend le synonyme Dusicyon fulvipes
-
-= 136
-
-comprend le synonyme Vulpes vulpes leucopus
-
-= 137
-
-comprend le synonyme générique Fennecus
-
-= 138
-
-précédemment inclus dans la famille Procyonidae
-
-= 139
-
-comprend le synonyme Selenarctos thibetanus
-
-= 140
-
-comprend le synonyme Nasua nasua
-
-= 141
-
-aussi appelé Aonyx microdon ou Paraonyx microdon
-
-= 142
-
-comprend le synonyme générique Lutra
+d)
+e)
 
 0.453
 
-19
-
-0.453
-
-Protection de la nature et du paysage
-
-= 143
-
-comprend les synonymes Lutra annectens, Lutra enudris, Lutra incarum et
-Lutra platensis
-
-= 144
-
-comprend le synonyme Galictis allamandi
-
-= 145
-
-comprend le synonyme générique Viverra
-
-= 146
-
-comprend le synonyme Eupleres major
-
-= 147
-
-comprend le synonyme Viverra megaspila
-
-= 148
-
-aussi appelé Herpestes fuscus
-
-= 149
-
-aussi appelé Herpestes auropunctatus
-
-= 150
-
-inclus précédemment dans la famille Protelidae
-
-= 151
-
-aussi appelé Lynx caracal ou Felis caracal
-
-= 152
-
-comprend le synonyme générique Felis
-
-= 153
-
-aussi appelé Felis pardinus ou Felis Iynx pardina
-
-= 154
-
-comprend le synonyme générique Panthera
-
-= 156
-
-aussi appelé Equus hemionus khur
-
-= 157
-
-aussi appelé Equus caballus przewalskii
-
-= 158
-
-aussi appelé Choeropsis liberiensis
-
-= 159
-
-inclus précédemment dans la famille Cervidae
-
-= 160
-
-comprend les synonymes génériques Cervus et Hyelaphus;
-apparaît aussi en tant que sous-espèce Cervus porcinus calamianensis
-
-= 161
-
-comprend les synonymes génériques Cervus et Hyelaphus;
-apparaît aussi en tant que sous-espèce Cervus porcinus kuhlii
-
-= 162
-
-comprend les synonymes génériques Cervus et Hyelaphus
-
-= 163
-
-aussi appelé Cervus dama mesopotamicus
-
-= 164
-
-précédemment inclus dans la sous-famille Hippotraginae
-
-= 165
-
-précédemment inclus dans la sous-famille Caprinae
-
-= 166
-
-comprend le synonyme générique Novibos
-
-= 167
-
-comprend le synonyme générique Anoa
-
-= 168
-
-précédemment inclus dans la sous-famille Cephalophinae
-
-= 169
-
-aussi appelé Damaliscus dorcas dorcas
-
-= 170
-
-précédemment inclus dans la sous-famille Antilopinae
-
-= 171
-
-aussi appelé Capricornia sumatraensis
-
-= 172
-
-comprend le synonyme Oryx tao
-
-= 173
-
-comprend le synonyme Ovis aries ophion
-
-= 174
-
-aussi appelé Rupicapra rupicapra ornata
-
-= 175
-
-aussi appelé Herpailurus yaguarondi
-
-20
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-0.453
-
-= 201
-
-comprend le synonyme générique Pterocnemia
-
-= 202
-
-aussi appelé Sula abotti
-
-= 205
-
-aussi appelé Ciconia ciconia boyciana
-
-= 208
-
-comprend les synonymes Anas chlorotis et Anas nesiotis
-
-= 209
-
-aussi appelé Anas platyrhynchos laysanensis
-
-= 210
-
-probablement un hybride entre Anas platyrhynchos et Anas superciliosa
-
-= 211
-
-comprend le synonyme Dendrocygna fulva
-
-= 212
-
-aussi appelé Aquila heliaca adalberti
-
-= 213
-
-aussi appelé Chondrohierax wilsoni
-
-= 214
-
-aussi appelé Falco peregrinus babylonicus
-et Falco peregrinus pelegrinoides
-
-= 215
-
-aussi appelé Mitu mitu mitu et Crax mitu mitu
-
-= 216
-
-aussi appelé Crax pauxi
-
-= 217
-
-comprend le synonyme générique Aburria
-
-= 218
-
-comprend le synonyme générique Aburria; aussi appelé
-Pipile pipile pipile
-
-= 219
-
-inclus précédemment dans la famille Meleagrididae
-
-= 220
-
-aussi appelé Arborophila brunnopectus
-
-= 221
-
-précédemment inclus dans l’espèce Crossoptilon crossoptilon
-
-= 222
-
-précédemment inclus dans l’espèce Polyplectron malacense
-
-= 223
-
-comprend le synonyme Rheinartia nigrescens
-
-= 224
-
-inclus précédemment dans la familleTetraonidae
-
-= 225
-
-aussi appelé Tricholimnas sylvestris
-
-= 226
-
-aussi appelé Choriotis nigriceps
-
-= 227
-
-aussi appelé Houbaropsis bengalensis
-
-= 228
-
-aussi appelé Nesoenas mayeri
-
-= 229
-
-inclus précédemment dans la famille Psittacidae
-
-= 230
-
-aussi appelé Amazona dufresniana rhodocorytha
-
-= 231
-
-souvent commercialisé sous le nom incorrect d’Ara caninde
-
-= 232
-
-aussi appelé Cyanoramphus auriceps forbesi
-
-= 234
-
-aussi appelé Opopsitta diophtalma coxeni
-
-= 235
-
-comprend les espèces Eunymphicus cornutus cornutus et Eunymphicus
-cornutus uvaeensis
-
-= 236
-
-aussi appelé Geopsittacus occidentalis et Pezoporus occidentalis
-21
-
-0.453
-
-Protection de la nature et du paysage
-
-= 237
-
-aussi mentionné dans le genre Aratinga
-
-= 238
-
-aussi mentionné dans le genre Ara
-
-= 239
-
-aussi appelé Psittacula krameri echo
-
-= 240
-
-précédemment inclus dans le genre Gallirex; aussi appelé
-Tauraco porphyreolophus
-
-= 241
-
-aussi appelé Otus gurneyi
-
-= 242
-
-aussi appelé Ninox novaeseelandiae royana
-
-= 243
-
-précédemment inclus dans le genre Ramphodon
-
-= 244
-
-comprend le synonyme générique Ptilolaemus
-
-= 245
-
-précédemment inclus dans le genre Rhinoplax
-
-= 246
-
-aussi appelé Pitta brachyura nympha
-
-= 247
-
-aussi appelé Musicapa ruecki ou Niltava ruecki
-
-= 248
-
-aussi appelé Dasyornis brachypterus longirostris
-
-= 249
-
-aussi appelé Tchitrea bourbonnensis
-
-= 250
-
-aussi appelé Meliphaga cassidix
-
-= 251
-
-comprend le synonyme générique Xanthopsar
-
-= 252
-
-précédemment inclus dans le genre Spinus
-
-= 301
-
-précédemment inclus en tant que Kachuga tecta tecta
-
-= 302
-
-comprend les synonymes génériques Nicoria et Geoemyda
-
-= 303
-
-aussi appelé Geochelone elephantopus; aussi mentionné dans le genre
-Testudo
-
-= 304
-
-aussi mentionné dans le genre Testudo
-
-= 305
-
-aussi mentionné dans le genre Trionyx; Apalone spinifera atra aussi
-appelé Apalone ater, Trionyx ater
-
-= 306
-
-précédemment inclus dans le genre Podocnemis
-
-= 307
-
-comprend les familles Alligatoridae, Crocodylidae et Gavialidae
-
-= 308
-
-aussi appelé en tant que sous-espèce Crocodylus novaeguineae
-mindorensis
-
-= 309
-
-aussi mentionné dans le genre Nactus
-
-= 310
-
-comprend le synonyme générique Rhoptropella
-
-= 311
-
-précédemment inclus dans le genre Chamaeleo
-
-= 312
-
-comprend le synonyme générique Pseudocordylus
-
-= 313
-
-comprend le synonyme Crocodilurus lacertinus
-
-= 314
-
-Tupinambis merinae était inscrit comme Tupinambis teguixin jusqu’au
-1er août 2000 (Répartition: nord de l’Argentine, Uruguay, Paraguay,
-
-22
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-0.453
-
-sud du Brésil).
-Tupinambis teguixin était inscrit comme Tupinambis nigropunctatus
-jusqu’au 1er août 2000 (Répartition: Colombie, Venezuela, Guyanes,
-bassin amazonien de l’Equateur, du Pérou, de la Bolivie et du Brésil).
-= 315
-
-précédemment inclus dans la famille Boidae
-
-= 316
-
-comprend le synonyme Python molurus pimbura
-
-= 317
-
-aussi appelé Constrictor constrictor occidentalis
-
-= 318
-
-comprend le synonyme Sanzinia manditra
-
-= 319
-
-comprend le synonyme Pseudoboa clelia
-
-= 320
-
-aussi appelé Hydrodynastes gigas
-
-= 321
-
-précédemment inclus dans le genre Natrix
-
-= 322
-
-précédemment inclus dans l’espèce Naja naja
-
-= 323
-
-aussi appelé Vipera russellii
-
-= 401
-
-aussi appelé Atelopus varuis zeteki
-
-= 402
-
-comprend les synonymes génériques Allobates et Phobobates
-
-= 403
-
-précédemment inclus dans la famille Ranidae
-
-= 404
-
-précédemment inclus dans le genre Rana
-
-= 405
-
-comprend le synonyme générique Megalobatrachus
-
-= 501
-
-précédemment inclus dans la famille Schilbeidae
-
-= 502
-
-aussi mentionné dans le genre Cynoscion
-
-= 503
-
-précédemment inclus dans la famille Coelacanthidae
-
-= 601
-
-comprend les synonymes Pandinus africanus et Heterometrus roeseli
-
-= 602
-
-précédemment inclus dans le genre Brachypelma
-
-= 603
-
-comprend l’espèce Brachypelmides klaasi
-
-= 604
-
-aussi appelé Conchodromus dromas
-
-= 605
-
-aussi mentionné dans les genres Dysnomia et Plagiola
-
-= 606
-
-comprend le synonyme générique Proptera
-
-= 607
-
-aussi mentionné dans le genre Carunculina
-
-= 608
-
-aussi appelé Megalonaias nickliana
-
-= 609
-
-aussi appelé Cyrtonaias tampicoensis tecomatensis et Lampsilis
-tampicoensis tecomatensis
-
-= 610
-
-comprend le synonyme générique Micromya
-
-= 611
-
-comprend le synonyme générique Papuina
-
-= 701
-
-aussi appelé Podophyllum emodi et Sinopodophyllum hexandrum
-
-= 702
-
-comprend les synonymes génériques Neogomesia et Roseocactus
-23
-
-0.453
-
-Protection de la nature et du paysage
-
-= 703
-
-aussi appelé Echinocereus lindsayi
-
-= 704
-
-aussi appelé Wilcoxia schmollii
-
-= 705
-
-aussi appelé Coryphantha minima ou Escobaria nellieae
-
-= 706
-
-aussi appelé Coryphantha sneedii;
-comprend la sous-espèce Escobaria sneedii ssp. leei; qui est aussi appelée
-Escobaria leei et Coryphantha sneedii var. leei
-
-= 707
-
-aussi appelé Solisia pectinata
-
-= 708
-
-aussi appelé Backebergia militaris ou Pachycereus chrysomallus
-
-= 709
-
-comprend les sous-espèces Pediocactus bradyi ssp. despainii et
-Pediocactus bradyi ssp. winkleri; qui sont aussi appelées Pediocactus
-despainii ou Pediocactus winkleri
-
-= 710
-
-aussi appelé Pilocanthus paradinei
-
-= 711
-
-aussi appelé Navajoa peeblesiana;
-comprend la sous-espèce Pediocactus peeblesianus ssp. fickeisenii
-
-= 712
-
-aussi appelé Utahia sileri
-
-= 713
-
-comprend Encephalocarpus strobiliformis
-
-= 714
-
-aussi appelé Ancistrocactus tobuschii ou Ferocactus tobuschii
-
-= 715
-
-aussi appelé Neolloydia erectocentra ou Echinomastus erectocentrus;
-comprend Echinomastus acunensis, Echinomastus krausei et Echinomastus
-pallidus
-
-= 716
-
-aussi appelé Ferocactus glaucus, Sclerocactus brevispinus, Sclerocactus
-wetlandicus, Sclerocactus wetlandicus ssp. ilseae et Sclerocactus franklinii
-
-= 717
-
-aussi appelé Echinomastus mariposensis et Neolloydia mariposensis
-
-= 718
-
-aussi appelé Coloradoa mesae-verdae
-
-= 719
-
-aussi appelé Pediocactus papyracanthus ou Toumeya papyracantha
-
-= 720
-
-ne comprend pas Sclerocactus pubispinus vars. sileri und spinosior
-
-= 721
-
-certaines espèces sont aussi appelées Gymnocactus, Normanbokea,
-Rapicactus, Neolloydia, Thelocactus, Kadenicarpus, Bravocatus, Lodia et
-Solisia
-
-= 722
-
-aussi appelé Saussurea lappa
-
-= 723
-
-comprend les genres Alsophila, Nephelea, Sphaeropteris, Trichipteris
-
-= 724
-
-aussi appelé Euphorbia decaryi var. capsaintemariensis
-
-= 725
-
-comprend Euphorbia cremersii fa. viridifolia et Euphorbia cremersii var.
-rakotozafyi
-
-= 726
-
-comprend Euphorbia cylindrifolia ssp. tubifera
-
-= 727
-
-comprend Euphorbia decaryi vars. ampanihyensis, robinsonii et
-spirosticha
-
-24
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-= 728
-
-comprend Euphorbia moratiii vars. antsingiensis, bemarahensis et
-multiflora
-
-= 729
-
-aussi appelé Euphorbia capsaintemariensis var. tulearensis
-
-= 730
-
-aussi appelé Idria columnaris
-
-= 731
-
-aussi appelé Engelhardia pterocarpa
-
-= 732
-
-comprend Aloe compressa vars. rugosquamosa, schistophila et
-paucituberculata
-
-= 733
-
-comprend Aloe haworthioides var. aurantiaca
-
-= 734
-
-comprend Aloe laeta var. maniaensis
-
-= 735
-
-comprend les familles Apostasiaceae et Cypripediaceae;
-ainsi que les sous-familles Apostasioideae et Cypripedioideae
-
-= 736
-
-Anacampseros australiana et Anacampseros kurtzii;
-sont aussi appelées Grahamia australiana et Grahamia kurtzii
-
-= 737
-
-précédemment inclus dans le genre Anacampseros ssp.
-
-= 738
-
-aussi appelé Sarracenia rubra alabamensis
-
-= 739
-
-aussi appelé Sarracenia jonesii
-
-= 740
-
-précédemment inclus dans la famille des Zamiaceae spp.
-
-= 741
-
-aussi appelé Stangeria paradoxa
-
-= 742
-
-aussi appelé Taxus baccata ssp. wallichiana
-
-= 743
-
-aussi appelé Welwitschia bainesii
-
-= 744
-
-comprend outre les taxons incrits dans l’Annexe I, les genres Dioon,
-Lepidozamia, Macrozamia et Zamia.
-
-0.453
-
-9. Conformément aux dispositions de l’Art. I, par. b), al. iii), de la Convention, le
-signe (#) suivi d’un nombre placé après le nom d’une espèce ou d’un taxon supérieur
-inscrit à l’Annexe II sert à désigner des parties ou produits obtenus à partir de ladite
-espèce ou dudit taxon et qui sont mentionnés comme suit aux fins de la Convention:
-#1 sert à désigner toutes les parties et tous les produits sauf:
-a) les graines, les spores et le pollen (y compris les pollinies);
-b) les semis et les cultures de tissus obtenus in vitro, en milieu solide ou
-liquide, transportés dans des conteneurs stériles;
-c) les fleurs coupées provenant de plantes reproduites artificiellement; et
-d) les fruits et leurs parties et produits provenant de plantes reproduites
-artificiellement du genre Vanilla;
-#2 sert à désigner toutes les parties et tous les produits sauf:
-a) les graines et le pollen; et
-b) les produits finis conditionnés et prêts pour la vente au détail;
-
-25
-
-0.453
-
-Protection de la nature et du paysage
-
-#3 sert à désigner les racines entières et coupées, ainsi que les parties de racines;
-#4 sert à désigner toutes les parties et tous les produits, sauf:
-a) les graines, sauf celles des cactus mexicains provenant du Mexique, et
-le pollen;
-b) les cultures de plantules ou de tissus obtenues in vitro en milieu solide
-ou liquide et transportées en conteneurs stériles;
-c) les fleurs coupées des plantes reproduites artificiellement;
-d) les fruits, et leurs parties et produits, des plantes acclimatées ou reproduites artificiellement; et
-e) les éléments de troncs (raquettes), et leurs parties et produits, de plantes
+les fruits, et leurs parties et produits, des plantes acclimatées ou reproduites artificiellement, et
+les éléments de troncs (raquettes), et leurs parties et produits, de plantes
 du genre Opuntia sous-genre Opuntia acclimatées ou reproduites artificiellement;
+
 #5 sert à désigner les grumes, les bois sciés et les placages;
 #6 sert à désigner les grumes, les bois sciés, les placages et les contreplaqués;
 #7 sert à désigner les grumes, les copeaux, la poudre et les extraits;
-#8 sert à désigner toutes les parties souterraines (les racines, les rhizomes):
-entières, en morceaux ou en poudre;
+#8 sert à désigner toutes les parties souterraines (c’est-à-dire les racines et les
+rhizomes): entières, en morceaux ou en poudre;
 #9 sert à désigner toutes les parties et tous les produits sauf ceux portant le label
-«Produced from Hoodia spp. material obtained through controlled harvesting and production in collaboration with the CITES Management Authorities of Botswana/Namibia/Afrique du Sud under agreement no. BW/NA/ZA
+«Produced from Hoodia spp. material obtained through controlled harvesting and production in collaboration with the CITES Management Authorities of Botswana/Namibia/Afrique du Sud under agreement no. BW/ NA/ZA
 xxxxxx» (Produit issu de matériels d’Hoodia spp. obtenus par prélèvement
 et production contrôlés, en collaboration avec les organes de gestion CITES
 de l’Afrique du Sud, du Botswana ou de la Namibie selon l’accord no
 BW/NA/ZA xxxxxx); et
 #10 sert à désigner les grumes, les bois sciés, les placages, y compris les articles
-en bois non finis utilisés dans la fabrication des archets d’instruments de musique à cordes.
+en bois non finis utilisés dans la fabrication des archets d’instruments de musique à cordes;
 #11 sert à désigner les grumes, les bois sciés, les placages et les contreplaqués, la
 poudre et les extraits.
-10. Aucune des espèces ou aucun des taxons supérieurs de FLORA inscrits à
+7. Aucune des espèces ou aucun des taxons supérieurs de FLORA inscrits à
 l’Annexe I n’est annoté de manière à ce que ses hybrides soient traités conformément aux dispositions de l’Art. III de la Convention. Par conséquent, les hybrides
 reproduits artificiellement issus d’une ou de plusieurs de ces espèces ou d’un ou de
 plusieurs de ces taxons peuvent être commercialisés sous couvert d’un certificat de
@@ -2012,29 +1101,21 @@ reproduction artificielle. En outre les graines et le pollen (y compris les poll
 les fleurs coupées, les cultures de plantules ou de tissus obtenus in vitro, en milieu
 solide ou liquide, et transportées en conteneurs stériles de ces hybrides ne sont pas
 soumis aux dispositions de la Convention.
-
-26
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-0.453
-
-11. Réserves faites par la Suisse:
+8. Réserves faites par la Suisse:
 signifie que la Suisse traite le taxon en question selon l’Annexe II;
 signifie que la Suisse considère que le taxon en question n’est pas visé
 par la Convention.
 
-27
+19
 
-28
+20
 
 5
 
 Bison bison athabascae
 Bison des forêts
 
-Ammotragus lervia = 165
+Ammotragus lervia
 Mouflon à manchettes, Aoudad
 
 Annexe II
@@ -2049,7 +1130,7 @@ Les spécimens de la forme domestiquée, appelée Bos frontalis, ne sont pas sou
 Bos gaurus5
 Gaur
 
-Addax nasomaculatus = 164
+Addax nasomaculatus
 Addax
 
 Bovidae Bovidés
@@ -2066,7 +1147,7 @@ Mammalia Mammifères
 
 Chordata
 
-Fauna
+Fauna (animaux)
 
 Annexe I
 
@@ -2074,15 +1155,12 @@ Protection de la nature et du paysage
 
 0.453
 
-29
+21
 
 6
 7
 
-Cephalophus dorsalis = 168
-Céphalophe à bande dorsale noire
-
-Budorcas taxicolor = 165
+Budorcas taxicolor
 Takin
 
 Annexe II
@@ -2095,22 +1173,25 @@ Annexe III
 Les spécimens de la forme domestiquée, appelée Bos grunniens, ne sont pas soumis aux dispositions de la Convention.
 Les spécimens de la forme domestiquée, appelée Bubalus bubalis, ne sont pas soumis aux dispositions de la Convention.
 
-Cephalophus jentinki = 168
-Céphalophe de Jentink
+Capricornis rubidus
+Saro rouge
 
-Capra falconeri = 165
+Capricornis milneedwardsii
+Saro d’Indochine
+
+Capra falconeri
 Markhor
 
-Bubalus quarlesi = 167
+Bubalus quarlesi
 Anoa des montagnes
 
-Bubalus mindorensis = 167
+Bubalus mindorensis
 Tamarau
 
-Bubalus depressicornis = 167
+Bubalus depressicornis
 Anoa des plaines
 
-Bos sauveli = 166
+Bos sauveli
 Kouprey
 
 Bos mutus6
@@ -2123,87 +1204,91 @@ et de flore sauvages menacées d'extinction – conv.
 
 0.453
 
-30
-
-Hippotragus niger variani = 164
-Hippotrague noir géant
-
-Gazella leptoceros = 170
-Gazelle à cornes grêles d’Afrique
-
-Gazella dama = 170
-Gazelle Dama
+22
 
 Gazella cuvieri
-Gazelle de Cuvier, Edmi
+Gazelle de Cuvier
+
+Cephalophus jentinki
+Céphalophe de Jentink
+
+Capricornis thar
+Saro de l’Himalaya
+
+Capricornis sumatraensis
+Saro du Sumatra
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Kobus leche = 164
-Cobe lechwe
-
-Cephalophus zebra = 168
-Céphalophe rayé
-Damaliscus pygargus pygargus = 164, = 169
+Damaliscus pygargus pygargus
 Bontebok
 
-Cephalophus silvicultor = 168
-Céphalophe géant
+Cephalophus zebra
+Céphalophe zèbre
 
-Cephalophus ogilbyi = 168
+Cephalophus silvicultor
+Céphalophe à dos jaune
+
+Cephalophus ogilbyi
 Céphalophe d’Ogilby
 
-Cephalophus monticola = 168
-Céphalophe bleu
+Cephalophus dorsalis
+Céphalophe à bande dorsale noire
+
+Cephalophus brookei
+Brooke-Ducker
+Céphalophe géant
 
 Annexe II
 
-Gazella dorcas = 170 (Tunisie)
+Gazella dorcas (Algérie, Tunisie)
 Gazelle dorcas
 
 Annexe III
 
 0.453
 
-31
+23
 
-Ovis ammon nigrimontana = 165
-Argali de Karatau
-
-Ovis ammon hodgsonii = 165
-Mouflon de l’Himalaya
-
-Oryx leucoryx = 164
+Oryx leucoryx
 Oryx blanc
 
-Oryx dammah = 164, = 172
+Oryx dammah
 Oryx algazelle
 
-Naemorhedus sumatraensis = 165, = 171
-Capricorne
+Nanger dama
+Gazelle dama
 
-Naemorhedus goral = 165
+Naemorhedus griseus
+Goral de Chine
+
+Naemorhedus goral
 Goral
 
-Naemorhedus caudatus = 165
+Naemorhedus caudatus
 Goral à queue longue
 
-Naemorhedus baileyi = 165
-Goral rouge
+Naemorhedus baileyi
+Goral roux (Bouquetin du Népal)
+
+Hippotragus niger variani
+Hippotrague noir géant
+
+Gazella leptoceros
+Gazelle leptocère, gazelle des sables
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Ovis canadensis = 165
-(Seulement la population du Mexique)
-Mouflon d’Amérique
-
-Ovis ammon* = 165
+Ovis ammon
 Mouflon d’Asie
+
+Kobus leche
+Cobe de Lechwe
 
 Annexe II
 
@@ -2211,42 +1296,65 @@ Annexe III
 
 0.453
 
-32
+24
 
-Vicugna vicugna**
-(Sauf les populations de l’Argentine
-[populations des provinces de Jujuy et
-de Catamarca et populations semi-captives des
-
-Camelidae Camélidés
-
-Rupicapra pyrenaica ornata = 165, = 174
+Rupicapra pyrenaica ornata
 Chamois des Abruzzes
 
 Pseudoryx nghetinhensis
-Saola
+Soala
 
-Pantholops hodgsonii = 165
+Pantholops hodgsonii
 Antilope du Tibet
 
-Ovis vignei vignei = 165
+Ovis vignei vignei
 Urial de Ladak
 
-Ovis orientalis ophion = 165, = 173
+Ovis orientalis ophion
 Mouflon de Chypre
+
+Ovis ammon nigrimontana
+Argali de Karatau
+
+Ovis ammon hodgsonii
+Mouflon de l’Himalaya
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Lama guanicoe
+Saiga borealis
+Saïga de Mongolie
+
+Philantomba monticola
+Céphalophe bleu
+
+Ovis vignei
+Urial
+
+Ovis canadensis
+(Seulement la population du Mexique)
+Mouflon d’Amérique
+
+Annexe II
+
+Annexe III
+
+0.453
+
+25
+
+8
+
+Vicugna vicugna
+(Seulement les populations de l’Argentine8
+[populations des provinces de Jujuy et de
+
+Lama glama guanicoe
 Guanaco
 
-Saiga tartarica = 165
-Saiga
-
-Ovis vignei* = 165
-Urial
+Saiga tartarica
+Saïga
 
 Annexe II
 
@@ -2257,56 +1365,40 @@ Annexe III
 
 0.453
 
-33
-
-9
-
-8
-
-Vicugna vicugna*
-(Seulement les populations de l’Argentine8
-[populations des provinces de Jujuy et de
-Catamarca, et populations semi-captives des
-provinces de Jujuy, Salta, Catamarca, La Rioja
-et San Juan], de la Bolivie9 [toute la population];
-
-Annexe II
-
-Annexe III
-
-0.453
-
 Population de l’Argentine (inscrite à l’Annexe II):
 A seule fin de permettre le commerce international de la laine obtenue par la tonte de vigognes vivantes, des tissus, et des produits qui en dérivent et autres
 articles artisanaux. L’envers des tissus doit porter le logo adopté par les Etats de l’aire de répartition de l’espèce, signataires du Convenio para la Conservación
 y Manejo de la Vicuña, et les lisières les mots «VICUÑA-ARGENTINA». Les autres produits doivent porter une étiquette incluant le logo et les mots
-«VICUÑA-ARGENTINA-ARTESANÍA».
-Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
-Population de la Bolivie (inscrite à l’Annexe II)
-A seule fin de permettre le commerce international de la laine obtenue par la tonte des vigognes vivantes, ainsi que des tissus et des articles qui en dérivent, y
-compris les articles artisanaux de luxe et les articles tricotés. L’envers des tissus doit porter le logo adopté par les Etats de l’aire de répartition de l’espèce, signataires du Convenio para la Conservación y Manejo de la Vicuña, et les lisières les mots «VICUÑA-BOLIVIA». Les autres produits doivent porter une étiquette incluant le logo et les mots «VICUÑA-BOLIVIA-ARTESANÍA».
-Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
 
+Vicugna vicugna
+(Sauf les populations de l’Argentine
+[populations des provinces de Jujuy et
+de Catamarca et populations semi-captives des
 provinces de Jujuy, Salta, Catamarca, La Rioja
 et San Juan], de la Bolivie [toute la population],
 du Chili [population de Primera Región],
 et du Pérou [toute la population])
 Vicogne
 
+Camelidae Camélidés
+
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-34
+26
 
 11
 
 10
 
-du Chili10 [population de Primera Región] et du
-Pérou [toute la population]) Región]; Peru11
-[toute la population ])
+9
+
+Catamarca, et populations semi-captives des
+provinces de Jujuy, Salta, Catamarca, La Rioja
+et San Juan], de la Bolivie9 [toute la population], du Chili10 [population de Primera Región]
+et du Pérou11 [toute la population])
 Vigogne
 
 Annexe II
@@ -2315,6 +1407,14 @@ Annexe III
 
 0.453
 
+«VICUÑA-ARGENTINA-ARTESANÍA».
+Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
+Population de la Bolivie (inscrite à l’Annexe II)
+A seule fin de permettre le commerce international de la laine obtenue par la tonte des vigognes vivantes, ainsi que des tissus et des articles qui en dérivent,
+y compris les articles artisanaux de luxe et les articles tricotés. L’envers des tissus doit porter le logo adopté par les Etats de l’aire de répartition de l’espèce,
+signataires du Convenio para la Conservación y Manejo de la Vicuña, et les lisières les mots «VICUÑA-BOLIVIA». Les autres produits doivent porter une
+étiquette incluant le logo et les mots «VICUÑA-BOLIVIA-ARTESANÍA».
+Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
 Population du Chili (inscrite à l’Annexe II)
 Population de la Primera Región, à seule fin de permettre le commerce international de la laine obtenue par la tonte de vigognes vivantes, ainsi que des tissus et
 des articles qui en dérivent, y compris les articles artisanaux de luxe et les articles tricotés. L’envers des tissus doit porter le logo adopté par les Etats de l’aire
@@ -2329,17 +1429,7 @@ para la Conservación y Manejo de la Vicuña, et les lisières les mots «VICUÑ
 mots «VICUÑA-PERÚ-ARTESANÍA».
 Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
 
-Blastocerus dichotomus
-Cerf des marais
-
-Axis porcinus annamiticus = 162
-Cerf-cochon de Thaïlande
-
-Axis kuhlii = 161
-Cerf-cochon de Kuhl
-
-Axis calamianensis = 160
-Cerf-cochon calamien
+Axis calamianensis
 
 Cervidae Cervidés
 
@@ -2347,10 +1437,9 @@ Annexe I
 
 Protection de la nature et du paysage
 
-35
+27
 
 Muntiacus vuquangensis
-Muntjac géant
 
 Muntiacus crinifrons
 Muntjac noir
@@ -2358,17 +1447,22 @@ Muntjac noir
 Hippocamelus spp.
 Cerfs des Andes
 
-Dama mesopotamica = 163
+Dama dama mesopotamica
 Daim de Mésopotamie
 
-Cervus eldii
-Cerf d’Eld
-
 Cervus elaphus hanglu
-Hangul
+Cerf élaphe du Cachemire
 
-Cervus duvaucelii
-Barashinga
+Blastocerus dichotomus
+Cerf des marais
+
+Axis porcinus annamiticus
+Cerf-cochon de Thaïlande
+
+Axis kuhlii
+Cerf-cochon de Kuhl
+
+Cerf-cochon calamien
 
 Annexe I
 
@@ -2380,51 +1474,49 @@ Cerf du Turkestan
 
 Annexe II
 
-Odocoileus virginianus mayensis
-(Guatemala)
+Mazama temama cerasina (Guatemala)
+Daguet rouge du Guatemala
 
-Mazama americana cerasina (Guatemala)
-Daguet rouge de Guatemala
-
-Cervus elaphus barbarus (Tunisie)
+Cervus elaphus barbarus (Algérie, Tunisie)
 Cerf de Barbarie
 
 Annexe III
 
 0.453
 
-36
+28
 
-Moschus spp.** = 159
+Moschus spp.
 (Seulement les populations de l’Afghanistan,
 du Bhoutan, de l’Inde, du Myanmar, du Népal
 et du Pakistan)
-Porte-musc
 
 Moschidae Chevrotains porte-musc
 
 Hippopotamidae Hippopotamidés
 
+Rucervus eldii
+Cerf d’Eld ou Thamin
+
+Rucervus duvaucelii
+Barasingha ou cerf des marais
+
 Pudu puda
 Pudu du Sud
 
 Ozotoceros bezoarticus
-Cerf des Pampas
+Cerf des pampas
+
+Muntjac géant
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Moschus spp.* = 159
-(Sauf les populations de l’Afghanistan, du
-Bhoutan, de l’Inde, du Myanmar, du Népal
-et du Pakistan
-Porte-musc
-
 Hippopotamus amphibius
 Hippoptame
 
-Hexaprotodon liberiensis = 158
+Hexaprotodon liberiensis
 Hippopotame nain
 
 Pudu mephistophiles
@@ -2432,52 +1524,93 @@ Pudu du Nord
 
 Annexe II
 
+Odocoileus virginianus mayensis (Guatemala)
 Cerf de Virginie (sous-espèce)
 
 Annexe III
 
 0.453
 
-37
+29
 
 12
 
-Canis lupus*
-(Sauf les populations du Bhoutan, de l’Inde,
-du Népal et du Pakistan)
+Tayassuidae spp.12
 
-Tayassuidae spp.12*
+Moschus spp.
+(Sauf les populations de l’Afghanistan, du
+Bhoutan, de l’Inde, du Myanmar, du Népal
+et du Pakistan
+Chevrotains porte-musc
 
 Annexe II
 
 Sauf les populations de Pecari tajacu des Etats-Unis d’Amérique et du Mexique.
-
-Canis lupus**
-(Seulement les populations du Bhoutan,
-de l’Inde, du Népal et du Pakistan)
-Loup
-
-Canidae Canidés
-
-Carnivora Carnivores
-
-Catagonus wagneri
-Pécari du Chaco
 
 Tayassuidae Pécaris
 
 Sus salvanius
 Sanglier nain
 
-Babyrousa babirussa
+Babyroussa togeanensis
+Babiroussa de l’Ile Togian
+
+Babyroussa celebensis
+Babiroussa des Célèbes
+
+Babyroussa bolabatuensis
+
+Babyrousa babyrussa
 Babiroussa
 
 Suidae Suidés
+
+Porte-musc
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
+
+Annexe III
+
+0.453
+
+30
+
+Canis lupus
+(Seulement les populations du Bhoutan,
+de l’Inde, du Népal et du Pakistan)
+Loup
+
+Canidae Canidés
+
+Ailurus fulgens
+Petit panda
+
+Ailuridae Pandas rouges
+
+Carnivora Carnivores
+
+Catagonus wagneri
+Pécari du Chaco
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Chrysocyon brachyurus
+Loup à crinière
+
+Cerdocyon thous
+Renard crabier
+
+Canis lupus
+(Sauf les populations du Bhoutan, de l’Inde,du
+Népal et du Pakistan)
+Loup
+
+Annexe II
 
 Canis aureus (Inde)
 Chacal commun
@@ -2486,43 +1619,42 @@ Annexe III
 
 0.453
 
-38
+31
 
 Speothos venaticus
 Chien des buissons
 
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Vulpes zerda
+Fennec
 
 Vulpes cana
 Renard de Blanford
 
-Pseudalopex gymnocercus = 134
+Lycalopex gymnocercus
 Renard d’Azara
 
-Pseudalopex griseus = 134, = 135
+Lycalopex griseus
 Renard gris de l’Argentine
 
-Pseudalopex culpaeus = 134
-Renard colfeo
+Lycalopex fulvipes
+Renard de Darwin
+
+Lycalopex culpaeus
+Renard culpeo
 
 Cuon alpinus
 Cuon d’Asie
-
-Chrysocyon brachyurus
-Loup à crinière
-
-Cerdocyon thous = 134
-Renard crabier
-
-Loup
 
 Annexe II
 
 Vulpes vulpes griffithi (Inde)
 Vulpes vulpes montana (Inde)
-Vulpes vulpes pusilla = 136 (Inde)
+Vulpes vulpes pusilla (Inde)
 Sous-espèces du renard commun
 
 Vulpes bengalensis (Inde)
@@ -2532,15 +1664,21 @@ Annexe III
 
 0.453
 
-39
+32
 
 13
 14
 
-Felidae spp.13 *
+Felidae spp.13
 
-Vulpes zerda = 137
-Fennec
+Fossa fossana
+Civette malgache
+
+Eupleres goudotii
+Falanouc
+
+Cryptoprocta ferox
+Fossa
 
 Annexe II
 
@@ -2554,43 +1692,100 @@ Des quotas annuels d’exportation d’animaux vivants et de trophées de chasse
 50
 Le commerce de ces spécimens est soumis aux dispositions de l’Art. III de la Convention.
 
-Leopardus tigrinus = 152
-Chat tigre
-
-Leopardus pardalis = 152
-Ocelot
-
 Felis nigripes
-Chat à pieds noirs
 
-Catopuma temminckii = 152
+Catopuma temminckii
 Chat doré d’Asie
 
-Caracal caracal** = 151
+Caracal caracal
 (Seulement la population d’Asie)
 Caracal
 
-Acinonyx jubatus14
 Guépard
 
+Acinonyx jubatus14
+
 Felidae Félidés
+
+Eupleridae Carnivores malgaches
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Annexe III
+
+0.453
+
+33
+
+Panthera onca
+Jaguar
+
+Panthera leo persica
+Lion d’Asie
+
+Neofelis nebulosa
+Panthère longibande
+
+Lynx pardinus
+Lynx méditerranéen
+
+Leopardus wiedii
+Margay
+
+Leopardus tigrinus
+Chat tigre
+
+Leopardus pardalis
+Ocelot
+
+Leopardus jacobitus
+Chat des Andes
+
+Leopardus geoffroyi
+Chat de Geoffroy
+
+Chat à pieds noirs
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
+Annexe II
+
 Annexe III
 
 0.453
 
-40
+34
 
-Prionailurus bengalensis bengalensis**
+Puma yagouaroundi
+(Seulement les populations d’Amérique du Nord
+
+Puma concolor couguar
+Puma oriental
+
+Puma concolor costaricensis
+Puma d’Amérique centrale
+
+Puma concolor coryi
+Puma de Floride
+
+Prionailurus rubiginosus
+(Seulement la population de l’Inde)
+Chat rougeâtre
+
+Prionailurus planiceps
+Chat à tête plate
+
+Prionailurus bengalensis bengalensis
 (Seulement les populations du Bangladesh,
-de l’Inde et de la Thaïlande) = 152
+de l’Inde et de la Thaïlande)
+Chat léopard du Bengale
 
-Pardofelis marmorata = 152
+Pardofelis marmorata
 Chat marbré
 
 Panthera tigris
@@ -2599,27 +1794,6 @@ Tigre
 Panthera pardus
 Léopard
 
-Panthera onca
-Jaguar
-
-Panthera leo persica
-Lion d’Asie
-
-Oreailurus jacobita = 152
-Chat des Andes
-
-Oncifelis geoffroyi = 152
-Chat de Geoffroy
-
-Neofelis nebulosa
-Panthère longibande
-
-Lynx pardinus = 153
-Lynx méditerranéen
-
-Leopardus wiedii = 152
-Margay
-
 Annexe I
 
 Protection de la nature et du paysage
@@ -2630,35 +1804,17 @@ Annexe III
 
 0.453
 
-41
+35
+
+Hyaenidae Protèle
 
 Herpestidae Herpestidés
 
-Uncia uncia = 154
+Uncia uncia
 Panthère des neiges
 
-Puma yagouaroundi** = 152, = 175
-(seulement les populations d’Amérique du Nord
 et d’Amérique centrale)
-Jagouarondi
-
-Puma concolor couguar = 152
-Puma oriental
-
-Puma concolor costaricensis = 152
-Puma d’Amérique centrale
-
-Puma concolor coryi = 152
-Puma de Floride
-
-Prionailurus rubiginosus**
-(Seulement la population de l’Inde) = 152
-Chat rougeâtre
-
-Prionailurus planiceps = 152
-Chat à tête plate
-
-Chat léopard du Bengale
+Jaguarondi
 
 Annexe I
 
@@ -2667,41 +1823,8 @@ et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
 
-Herpestes edwardsi (Inde)
-
-Herpestes brachyurus fuscus = 148 (Inde)
-Mangouste brune (de l’Inde)
-
-Annexe III
-
-0.453
-
-42
-
-Enhydra lutris nereis
-Loutre de mer méridionale
-
-Aonyx congicus**
-(Seulement les populations du Cameroun
-et du Nigéria) = 141
-Loutre à joues blanches
-
-Lutrinae Loutres
-
-Mustelidae Mustélidés
-
-Hyaenidae Protèle
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Lutrinae spp.*
-
-Annexe II
-
-Proteles cristatus = 150 (Botswana)
-Loup fouisseur
+Proteles cristata (Botswana)
+Protèle ou loup fouisseur
 
 Herpestes vitticollis (Inde)
 Mangouste à cou rayé
@@ -2713,63 +1836,120 @@ Herpestes smithii (Inde)
 Mangouste vermeil
 
 Herpestes javanicus auropunctatus
-= 149 (Inde)
 Mangouste tachetée (de l’Inde)
 
+Herpestes fuscus (Inde)
+Mangouste brune (de l’Inde)
+
+Herpestes edwardsi (Inde)
 Mangouste d’Edwards ou Mungo indien
 
 Annexe III
 
 0.453
 
-43
+36
 
-Mustelinae Tayra, Grison, Martres, Belettes,
-Hermine
-
-Mephitinae Moufette de Patagonie
-
-Mellivorinae Ratel
-
-Pteronura brasiliensis
-Loutre géante
+Lutra nippon
+Loutre japonaise
 
 Lutra lutra
 Loutre d’Europe
 
-Lontra provocax = 142
+Lontra provocax
 Loutre du Chili
 
-Lontra longicaudis = 142, = 143
+Lontra longicaudis
 Loutre d’Amérique du Sud
 
-Lontra felina = 142
-Loutre de mer
+Lontra felina
+Loutre marine, chat de mer, chungungo
+
+Enhydra lutris nereis
+Loutre de mer de Californie
+
+Aonyx capensis microdon
+(Seulement les populations du Cameroun
+et du Nigéria)
+Loutre à joues blanches
+
+Lutrinae Loutres
+
+Mustelidae Martres
+
+Mephitidae Moufettes
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
+
+Lutrinae spp.
 
 Conepatus humboldtii
 Moufette de Patagonie
 
 Annexe II
 
-Galictis vittata = 144 (Costa Rica)
-Grison d’Allamand
+Annexe III
+
+0.453
+
+37
+
+Mustelinae Martres
+
+Pteronura brasiliensis
+Loutre géante
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Annexe II
+
+Mustela kathiah (Inde)
+Belette à ventre jaune
+
+Mustela erminea ferghanae (Inde)
+Hermine (sous-espèce)
+
+Mustela altaica (Inde)
+Belette de l’Altai
+
+Mellivora capensis (Botswana)
+Ratel ou zorille du Cap
+
+Martes gwatkinsii (Inde)
+Martre de l’Inde du Sud
+
+Martes foina intermedia (Inde)
+Sous-espèce de la fouine
+
+Martes flavigula (Inde)
+Martre de l’Inde
+
+Galictis vittata (Costa Rica)
+Grison d’Allemand
 
 Eira barbara (Honduras)
 Tayra
-
-Mellivora capensis (Botswana)
-Ratel
 
 Annexe III
 
 0.453
 
-44
+38
+
+Procyonidae Procyonidés
+
+Monachus spp.
+Phoques-moines
+
+Phocidae Phoques
+
+Arctocephalus townsendi
+Otarie à fourrure de Guadeloupe
 
 Otariidae Otaries
 
@@ -2782,73 +1962,13 @@ Annexe I
 
 Protection de la nature et du paysage
 
-Arctocephalus spp.*
-Arctocéphales, Otaries à fourrure
-
-Annexe II
-
-Odobenus rosmarus (Canada)
-Morses
-
-Mustela sibirica (Inde)
-Belette de Sibérie
-
-Mustela kathiah (Inde)
-Belette à ventre jaune
-
-Mustela erminea ferghanae (Inde)
-Hermine (sous-espèce)
-
-Mustela altaica (Inde)
-Belette de l’Altai
-
-Martes gwatkinsii (Inde)
-Martre de l’Inde du Sud
-
-Martes foina intermedia (Inde)
-Sous-espèce de la fouine
-
-Martes flavigula (Inde)
-Martre de l’Inde
-
-Annexe III
-
-0.453
-
-45
-
-Ursidae Ours
-
-Procyonidae Procyonidés
-
-Monachus spp.
-Phoques-moines
-
-Phocidae Phoques
-
-Arctocephalus townsendi
-Otarie à fourrure de Guadeloupe
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Ursidae spp.*
-
 Mirounga leonina
 Eléphant de mer du Sud
 
+Arctocephalus spp.
+Arctocéphales, otaries à fourrure
+
 Annexe II
-
-Potos flavus (Honduras)
-Potos, Kinkajou
-
-Nasua nasua solitaria (Uruguay)
-Coati roux-(sous-espèce)
-
-Nasua narica = 140 (Honduras)
-Coati roux
 
 Bassariscus sumichrasti (Costa Rica)
 Bassarisque d’Amérique centrale
@@ -2856,21 +1976,21 @@ Bassarisque d’Amérique centrale
 Bassaricyon gabbii (Costa Rica)
 Olingo
 
+Odobenus rosmarus (Canada)
+Morse
+
+Mustela sibirica (Inde)
+Belette de Sibérie
+
 Annexe III
 
 0.453
 
-46
-
-Viverridae Viverridés
-
-Ursus thibetanus = 139
-Ours à collier
+39
 
 Ursus arctos isabellinus
-Ours isabelle
 
-Ursus arctos**
+Ursus arctos
 (Seulement les populations du Bhoutan,
 de la Chine, du Mexique et de la Mongolie)
 Ours brun
@@ -2884,60 +2004,59 @@ Ours de l’Inde
 Helarctos malayanus
 Ours de cocotiers
 
-Ailurus fulgens = 138
-Petit panda
-
 Ailuropoda melanoleuca
 Panda géant
 
-Annexe I
-
-Protection de la nature et du paysage
-
-Annexe II
-
-Civettictis civetta = 145 (Botswana)
-Civette d’Afrique
-
-Arctictis binturong (Inde)
-Binturong
-
-Annexe III
-
-0.453
-
-47
-
-Prionodon pardicolor
-Linsang tacheté
+Ursidae Ours
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
+Ursidae spp.
+
+Annexe II
+
+Potos flavus (Honduras)
+Potos, kinkajou
+
+Nasua nasua solitaria (Uruguay)
+Coati roux (sous-espèce)
+
+Nasua narica (Honduras)
+Coati roux
+
+Annexe III
+
+0.453
+
+40
+
+Prionodon pardicolor
+Linsang tacheté
+
+Viverridae Viverridés
+
+Ursus thibetanus
+Ours à collier
+
+Ours Isabelle
+
+Annexe I
+
+Protection de la nature et du paysage
+
 Prionodon linsang
-Civette à bandes
+Linsang à bandes
 
 Hemigalus derbyanus
 Civette palmiste à bandes de Derby
 
-Fossa fossana
-Civette fossane
-
-Eupleres goudotii = 146
-Euplère
-
 Cynogale bennettii
 Civette loutre
 
-Cryptoprocta ferox
-Foussa
-
 Annexe II
-
-Viverra civettina = 147 (Inde)
-Civette à grandes taches
 
 Paradoxurus jerdoni (Inde)
 Civette palmiste de Jerdon
@@ -2948,44 +2067,47 @@ Civette palmiste commune
 Paguma larvata (Inde)
 Civette palmiste à masque
 
+Civettictis civetta (Botswana)
+Civette d’Afrique
+
+Arctictis binturong (Inde)
+Binturong
+
 Annexe III
 
 0.453
 
-48
+41
 
 15
 
-CETACEA spp.15*
+CETACEA spp.15
 
 Annexe II
 
 Viverricula indica (Inde)
-Civette de l’Inde
+Petite civette de l’Inde
 
 Viverra zibetha (Inde)
-Grande civette de l’Inde
+Zibeth ou grande civette de l’Inde
+
+Viverra civettina (Inde)
+Civette à grandes taches
 
 Annexe III
 
-0.453
+Un quota d’exportation annuel zéro a été établi pour Tursiops truncatus pour les spécimens provenant de la mer Noire et prélevés dans la nature pour des
+transactions principalement commerciales.
 
-Un quota d’exportation annuel zéro a été établi pour Tursiops truncatus pour les spécimens vivants provenant de la mer Noire et prélevés dans la nature pour
-des transactions principalement commerciales.
+Balaenoptera bonaerensis
 
-Balaenoptera borealis
-Baleine boréale
-
-Balaenoptera bonaerensis = 131
-Petit rorqual du Sud
-
-Balaenoptera acutorostrata**
+Balaenoptera acutorostrata
 (Sauf la population du Groenland occidental)
 Petit rorqual du Nord
 
 Balaenopteridae Baleinoptéridés
 
-Eubalaena spp. = 132
+Eubalaena spp.
 Baleines franches
 
 Balaena mysticetus
@@ -2997,16 +2119,17 @@ Cetacea Baleines
 
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
-49
+0.453
 
-Caperea marginata = 133
-Baleine naine
+42
 
-Neobalaenidae Baleine pygmée
+Iniidae
+Lipotes vexillifer
 
-Eschrichtius robustus = 130
+Eschrichtius robustus
 Baleine grise
 
 Eschrichtiidae Eschrichtidés
@@ -3018,26 +2141,30 @@ Sotalia spp.
 Sotalies de l’Amérique du Sud
 
 Orcaella brevirostris
-Orcelle
+Dauphin de l’Irrawaddy
 
-Delphinidae Dauphins
+Delphinidae
 
 Megaptera novaeangliae
-Baleine à bosse
+Rorqual à bosse
 
 Balaenoptera physalus
 Rorqual commun
 
 Balaenoptera musculus
-Baleine bleue
+Rorqual bleu
 
 Balaenoptera edeni
-Balénoptère de Bryde
+Rorqual ou roqual tropical de Bryde
+
+Balaenoptera borealis
+Rorqual boréal
+
+Petit rorqual du Sud
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Annexe II
 
@@ -3045,25 +2172,22 @@ Annexe III
 
 0.453
 
-50
+43
 
 Hyperoodon spp.
 Baleines à bec
 
 Berardius spp.
-Bérards
+Bérardies
 
 Ziphiidae Ziphiidés
 
 Platanista spp.
 Dauphins d’eau douce de l’Inde
 
-Lipotes vexillifer
-Dauphin d’eau douce de Chine
-
 Platanistidae Dauphins de rivière
 
-Physeter catodon = 129
+Physeter catodon
 Cachalot macrocéphale
 
 Physeteridae Cachalots
@@ -3076,9 +2200,17 @@ Marsouin de l’Inde
 
 Phocoenidae Marsouins
 
+Caperea marginata
+Baleine pygmée
+
+Neobalaenidae Baleine pygmée
+
+Dauphin d’eau douce de Chine
+
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
 
@@ -3086,22 +2218,22 @@ Annexe III
 
 0.453
 
-51
+44
 
-Pteropus phaeocephalus
-Roussette de l’île Mortlock
+Pteropus pelewensis
+Roussette des Palaos
 
 Pteropus molossinus
-Roussette de Ponapé
+Roussette de Ponape
 
 Pteropus mariannus
-Roussette des îles Mariannes
+Roussette des îles Marianne
+
+Pteropus loochoensis
+Roussette d’Okinawa
 
 Pteropus insularis
-Roussettes des îles Truk
-
-Acerodon lucifer p.e.
-Roussette de Panay
+Roussette des îles Truk
 
 Acerodon jubatus
 Roussette à capuchon
@@ -3114,24 +2246,75 @@ Chiroptera Chiroptères
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
-Pteropus spp. *
+Pteropus spp.
 Renards volants, Roussettes
 
-Acerodon spp. *
+Acerodon spp.
 Roussettes
 
 Annexe II
 
-Platyrrhinus lineatus = 104 (Uruguay)
+Platyrrhinus lineatus (Uruguay)
 
 Annexe III
 
 0.453
 
-52
+45
+
+16
+
+Chaetophractus nationi16
+Tatou à neuf bandes
+
+Annexe II
+
+Cabassous tatouay (Uruguay)
+Tatou gumnure
+
+Cabassous centralis (Costa Rica)
+Tatou d’Amérique centrale
+
+Annexe III
+
+0.453
+
+Un quota d’exportation annuel zéro a été établi; tous les spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I, et leur commerce est
+réglementé en conséquence
+
+Dasypodidae, Tatous
+
+Cingulata Tatous,
+
+Pteropus yapensis
+Roussette de Yap
+
+Pteropus ualanus
+Roussette de Kosrae
+
+Pteropus tonganus
+Roussette des îles Tonga
+
+Pteropus samoensis
+Roussette des îles Samoa
+
+Pteropus pilosus
+Roussette des îles Palau
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+46
+
+Lagostrophus fasciatus
+Wallaby-lièvre rayé
+
+Lagorchestes hirsutus
+Wallaby-lièvre roux
 
 Macropodidae Kangourous
 
@@ -3152,14 +2335,8 @@ Dasyuridae Dasyuridés
 
 Dasyuromorphia
 
-Pteropus tonganus
-Roussette de Tonga
-
-Pteropus samoensis
-Roussette de Samoa
-
-Pteropus pilosus
-Roussette des îles Palaos
+Priodontes maximus
+Tatou géant
 
 Annexe I
 
@@ -3177,20 +2354,15 @@ Annexe III
 
 0.453
 
-53
+47
 
-Lasiorhinus krefftii
-Wombat à nez poilu de Queensland
-
-Vombatidae Wombats
-
-Caloprymnus campestris p.e. = 103
+Caloprymnus campestris p.e.
 Kangourou-rat du Désert
 
-Bettongia spp. =103
+Bettongia spp.
 Kangourous-rats
 
-Potoroidae Rats-kangourous
+Potoroidae Rats-kangourou
 
 Phalangeridae Phalangers
 
@@ -3200,22 +2372,28 @@ Onychogale à croissant
 Onychogalea fraenata
 Onychogale bridé
 
-Lagostrophus fasciatus
-Wallaby-lièvre rayé
-
-Lagorchestes hirsutus
-Wallaby-lièvre roux
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Spilocuscus maculatus =102
-Couscous tacheté, Phalanger tacheté
+Spilocuscus papuensis
+Couscous Waigeou
+
+Spilocuscus maculatus
+Couscous tacheté, phalanger tacheté
+
+Spilocuscus kraemeri
+Couscous de l’île de l’Amirauté
 
 Phalanger orientalis
-Couscous de la Sonde, Couscous gris
+Couscous de la Sonde, couscous gris
+
+Phalanger mimicus
+Couscous commun du Sud
+
+Phalanger intercastellanus
+Couscous commun de l’Est
 
 Annexe II
 
@@ -3223,19 +2401,17 @@ Annexe III
 
 0.453
 
-54
+48
 
-Macrotis leucura = 101
-Bandicoot-lapin à queue blanche,, Bandicootlapin mineur
+Perameles bougainville
+Bandicoot de Bougainville
 
-Macrotis lagotis = 101
-Bandicoot-lapin,
-Grand bandicoot-lapin
+Peramelidae Bandicoot
 
 Chaeropus ecaudatus p.e.
 Bandicoot à pied de porc
 
-Peramelidae Bandicoots
+Chaeropodidae Bandicoots
 
 Peramelemorphia
 
@@ -3253,6 +2429,11 @@ Leporidae Lièvres
 
 Lagomorpha Lagomorphes
 
+Lasiorhinus krefftii
+Wombat à nez poilu du Queensland
+
+Vombatidae Wombats
+
 Annexe I
 
 Protection de la nature et du paysage
@@ -3266,28 +2447,23 @@ Annexe III
 
 0.453
 
-55
+49
 
-16
-
-Equus onager*
+17
 
 Equus kiang
 Kiang (Hémonie de Tibet)
 
-Equus hemionus*
+Equus hemionus
 Hémione
 
 Annexe II
 
 Annexe III
 
-Les spécimens de forme domestiquée, appelée Equus asinus, ne sont pas soumis aux dispositions de la Convention.
+Les spécimens de la forme domestiquée, appelée Equus asinus, ne sont pas soumis aux dispositions de la Convention.
 
-Equus przewalskii = 157
-Cheval de Przewalski
-
-Equus onager khur = 156
+Equus hemionus khur
 Hémione de l’Inde
 
 Equus hemionus hemionus
@@ -3296,15 +2472,20 @@ Hémione de Mongolie
 Equus grevyi
 Zèbre de Grévy
 
-Equus africanus16
-Ane sauvage d’Afrique
+Equus africanus17
+Âne sauvage d’Afrique
 
 Equidae Equidés
 
 Perissodactyla Périssodactyles
 
-Perameles bougainville
-Bandicoot de Bougainville
+Macrotis leucura
+Bandicoot-lapin à queue blanche
+
+Macrotis lagotis
+Bandicoot-lapin
+
+Thylacomyiadae Bandicoots
 
 Annexe I
 
@@ -3313,21 +2494,17 @@ et de flore sauvages menacées d'extinction – conv.
 
 0.453
 
-56
+50
 
 18
-
-17
-
-Manis spp.18
 
 Tapirus terrestris
 Tapir d’Amérique du Sud
 
-Ceratotherium simum simum17*
-(Seulement les populations d’Afrique du Sud
-et du Swaziland)
-Rhinocéros blanc
+Ceratotherium simum simum18
+(Seulement les populations d’Afrique du Sud et
+du Swaziland)
+Rhinocéros blanc du Sud
 
 Equus zebra hartmannae
 Zèbre de Hartmann
@@ -3340,68 +2517,338 @@ Annexe III
 
 A seule fin de permettre le commerce international d’animaux vivants vers des destinataires appropriés et acceptables et de trophées de chasse. Tous les autres
 spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
-Un quota d’exportation annuel zéro a été établi pour Manis crassicaudata, Manis javanica et Manis pentadactyla pour les spécimens prélevés dans la nature
-pour des transactions principalement commerciales.
 
-Manidae Manidés
-
-Pholidota Pangolins
-
-Tapiridae spp.**
+Tapiridae spp.
 
 Tapiridae Tapirs
 
-Rhinocerotidae spp.**
+Rhinocerotidae spp.
 
 Rhinocerotidae Rhinocéros
 
 Equus zebra zebra
 Zèbre de montagne du Cap
 
+Equus przewalskii
+Cheval de Przewalski
+
 Annexe I
 
 Protection de la nature et du paysage
 
-57
+51
 
-Alouatta coibensis = 111
+19
 
-Cebidae Cébidés
+PRIMATES spp.
 
-Saguinus oedipus
-Tamarin pinché
+Grand fourmiller, tamanoir
 
-Saguinus leucopus
-Tamarin à pieds blancs
+Myrmecophaga tridactyla
 
-Saguinus geoffroyi = 110
-Tamarin de Geoffroy
+Bradypus variegatus
+Paresseux tridactyle de Bolivie
 
-Saguinus bicolor
-Tamarin bicolore
+Manis spp.19
 
-Leontopithecus spp. = 109
-Singes-lions
+Annexe II
 
-Callithrix flaviceps = 108
-Ouistiti à tête jaune
+Tamandua mexicana (Guatemala)
+Tamandua
 
-Callithrix aurita = 108
-Marmoset à oreilles blanches
+Choloepus hoffmanni (Costa Rica)
+Unau ou paresseux d’Hoffmann
 
-Callimico goeldii = 107
-Tamarin de Goeldi
+Annexe III
 
-Callitrichidae Ouistitis
+0.453
+
+Un quota d’exportation annuel zéro a été établi pour Manis crassicaudata, Manis javanica et Manis pentadactyla pour les spécimens prélevés dans la nature
+pour des transactions principalement commerciales.
 
 Primates Primates (Singes)
+
+Myrmecophagidae Tamanoirs
+
+Megalonychidae Unau d’Hoffmann
+
+Bradypodidae Paresseux tridactyle
+
+Pilosa
+
+Manidae Pangolins
+
+Pholidota
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-PRIMATES spp*
+Annexe II
+
+52
+
+Callithrix aurita
+Marmouset à oreilles blanches
+
+Callimico goeldii
+Tamarin de Goeldi
+
+Cebidae Ouistitis, tamarins, singes du Nouveau Monde
+
+Oreonax flavicauda
+Singe laineux à queue jaune
+
+Brachyteles hypoxanthus
+Singe araignée, muriqui
+
+Brachyteles arachnoides
+Atèle arachnoïde
+
+Ateles goeffroyi panamensis
+Atèle de Geoffroy du Panama
+
+Ateles geoffroyi frontatus
+Atèle de Geoffroy
+
+Alouatta pigra
+Hurleur du Guatemala
+
+Alouatta palliata
+Hurleur à pélerine
+
+Alouatta coibensis
+Hurleur de l’île Coïba
+
+Atelidae Hurleurs, atèles
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Annexe III
+
+0.453
+
+53
+
+Cercopithecus roloway
+
+Cercopithecus diana
+Cercopithèque Diane
+
+Cercocebus galeritus
+Cercocèbe à crête, mangabé
+
+Cercopithecidae Singes de l’Ancien Monde
+
+Saimiri oerstedii
+Saimiri à dos roux
+
+Saguinus oedipus
+Tamarin pinché ou pinché à crête blanche
+
+Saguinus martinsi
+Tamarin à face nue de Martin
+
+Saguinus leucopus
+Tamarin à pieds blancs
+
+Saguinus geoffroyi
+Tamarin de Geoffroy
+
+Saguinus bicolor
+Tamarin bicolore
+
+Leontopithecus spp.
+Singes-lions ou tamarins dorés
+
+Callithrix flaviceps
+Ouistiti à tête jaune
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Annexe II
+
+Annexe III
+
+0.453
+
+54
+
+Semnopithecus dussumieri
+Langur gris des plaines méridionales
+
+Semnopithecus ajax
+Langur gris cachemire
+
+Rhinopithecus spp.
+Rhinopithèques
+
+Pygathrix spp.
+Douc
+
+Presbytis potenziani
+Semnopithèque de Mentawi
+
+Piliocolobus rufomitratus
+Colobe bai
+
+Piliocolobus kirkii
+Colobe de Zanzibar
+
+Nasalis larvatus
+Nasique
+
+Mandrillus sphinx
+Mandrill
+
+Mandrillus leucophaeus
+Drill
+
+Macaca silenus
+Macaque à queue de lion
+
+Cercopithèque deRoloway
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Annexe II
+
+Annexe III
+
+0.453
+
+55
+
+Cheirogaleidae spp.
+
+Cheirogaleidae Chirogales et microcèbes
+
+Trachypithecus shortridgei
+Langur de Shortridge
+
+Trachypithecus pileatus
+Entelle pileuse, langur à capuchon
+
+Trachypithecus geei
+Entelle dorée ou langur doré
+
+Simias concolor
+Entelle de Pagi
+
+Semnopithecus schistaceus
+Langur gris du Népal
+
+Semnopithecus priam
+Langur gris tuffé
+
+Semnopithecus hypoleucos
+Langur gris aux pieds noirs
+
+Semnopithecus hector
+Langur gris Tarai
+
+Semnopithecus entellus
+Entelle ou Houleman
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Annexe II
+
+Annexe III
+
+0.453
+
+56
+
+Indriidae spp.
+
+Indriidae Indris
+
+Hylobatidae spp.
+
+Hylobatidae Gibbons
+
+Pongo pygmaeus
+Orang-outan
+
+Pongo abelii
+Orang-outan de Sumatra
+
+Pan spp.
+Bonobo, chimpanzé
+
+Gorilla gorilla
+Gorille
+
+Gorilla beringei
+Gorille de montagne
+
+Hominidae Singes anthropoïdes
+
+Daubentonia madagascariensis
+Aye-Aye
+
+Daubentoniidae Aye-Aye
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Annexe II
+
+Annexe III
+
+0.453
+
+57
+
+Loxodonta africana
+(Sauf les populations de l’Afrique du Sud, du
+Botswana, de la Namibie et du Zimbabwe)
+
+Elephas maximus
+Eléphant d’Asie
+
+Elephantidae Eléphants
+
+Proboscidea
+
+Chiropotes albinasus
+Saki à nez blanc
+
+Cacajao spp.
+Ouakaris
+
+Pithecidae Titis, sakis et ouakaris
+
+Nycticebus spp.
+Loris paresseux
+
+Lorisidae Loris
+
+Lepilemuridae spp.
+
+Lepilemuridae Mégalapidés
+
+Lemuridae spp.
+
+Lemuridae Lémuridés
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
 
@@ -3411,187 +2858,12 @@ Annexe III
 
 58
 
-Cercopithecus diana
-Cercopithèque diane
+20
 
-Cercocebus galeritus galeritus
-Mangabey du Tana River
-
-Cercopithecidae Cercopithécidés
-
-Saimiri oerstedii
-Saimiri à dos roux
-
-Lagothrix flavicauda
-Singe laineux à queue jaune
-
-Chiropotes albinasus
-Saki à nez blanc
-
-Cacajao spp.
-Ouakaris
-
-Brachyteles arachnoides
-Atèle arachnoïde
-
-Ateles geoffroyi panamensis
-Atèle du Panama
-
-Ateles geoffroyi frontatus
-Atèle de Geoffroy (sous-espèce)
-
-Alouatta pigra = 111
-Hurleur du Guatemala
-
-Alouatta palliata
-Singe hurleur à manteau
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Annexe II
-
-Annexe III
-
-0.453
-
-59
-
-Semnopithecus entellus = 114, = 119
-Houleman
-
-Pygathrix spp. = 114, = 118
-Douc, Rhinopithèques
-
-Procolobus rufomitratus = 114, = 117
-Colobe bai
-
-Procolobus pennantii kirkii = 114, = 116
-Colobe de Zanzibar
-
-Presbytis potenziani = 114
-Semnopithèque de Mentawi
-
-Nasalis larvatus = 114
-Nasique
-
-Nasalis concolor = 114, = 115
-Entelle de Pagi, Pagi, Langur à queue de cochon
-
-Mandrillus sphinx = 113
-Mandrill
-
-Mandrillus leucophaeus = 113
-Drill
-
-Macaca silenus
-Macaque Ouanderou
-
-Cercopithecus roloway = 112
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Annexe II
-
-Annexe III
-
-0.453
-
-60
-
-Indridae spp.
-
-Indridae Indris
-
-Hylobatidae spp.
-
-Hylobatidae Gibbons
-
-Pongo pygmaeus = 122
-Orang-outan
-
-Pan spp. = 122
-Bonobo, Chimpanzés
-
-Gorilla gorilla = 122
-Gorilla
-
-Hominidae Singes anthropoïdes
-
-Daubentonia madagascariensis
-Aye-Aye
-
-Daubentoniidae Aye-Ayes
-
-Cheirogaleidae spp.
-
-Cheirogaleidae Chirogales
-
-Trachypithecus pileatus = 114, = 121
-Entelle pileuse, Langur à capuchon
-
-Trachypithecus geei = 114, = 120
-Semnopithèque de Gee
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Annexe II
-
-Annexe III
-
-0.453
-
-61
-
-Loxodonta africana**
-(Sauf les populations de l’Afrique du Sud, du
-Botswana, de la Namibie et du Zimbabwe)
-Eléphant d’Afrique
-
-Elephas maximus
-Eléphant d’Asie
-
-Elephantidae Eléphants
-
-Proboscidea Proboscidiens
-
-Nycticebus spp.
-
-Lorisidae Loris
-
-Lepilemuridae spp. p.e. = 106
-
-Lepilemuridae Lépilémurs
-
-Lemuridae spp.
-
-Lemuridae Lémuriens
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Annexe II
-
-Annexe III
-
-0.453
-
-62
-
-19
-
-Loxodonta africana*
+Loxodonta africana
 (Seulement les populations du Botswana,
 de la Namibie, de l’Afrique du Sud et
-du Zimbabwe)19
+du Zimbabwe)20
 Eléphant d’Afrique
 
 Annexe II
@@ -3602,67 +2874,76 @@ Annexe III
 
 A seule fin de permettre:
 a) les transactions non commerciales portant sur des trophées de chasse;
-b) le commerce des animaux vivants vers des destinataires appropriés et acceptables selon la définition donnée dans la résolution Conf. 11.20 pour le Zimbabwe et le Botswana, et pour des programmes de conservation in situ pour l’Afrique du Sud et la Namibie;
+b) le commerce des animaux vivants vers des destinataires appropriés et acceptables selon la définition donnée dans la résolution Conf. 11.20 pour le
+Zimbabwe et le Botswana, et pour des programmes de conservation in situ pour l’Afrique du Sud et la Namibie;
 c) le commerce des peaux;
 d) le commerce des poils;
 e) les transactions commerciales ou non commerciales portant sur des articles en cuir pour l’Afrique du Sud, le Botswana et la Namibie, et non commerciales
 pour le Zimbabwe;
-f) les transactions non commerciales portant sur des ékipas marqués et certifiés individuellement, et sertis dans des bijoux finis pour la Namibie, et les sculptures en ivoire à des fins non commerciales pour le Zimbabwe;
-g) le commerce d’ivoire brut enregistré (pour l’Afrique du Sud, le Botswana, la Namibie et le Zimbabwe, les défenses entières et les morceaux) aux conditions suivantes:
-i) seulement les stocks enregistrés appartenant au gouvernement, provenant de l’Etat (à l’exclusion de l’ivoire saisi et de l’ivoire d’origine inconnue);
-ii) uniquement avec des partenaires commerciaux dont le Secrétariat a vérifié, en consultation avec le Comité permanent, qu’ils ont une législation nationale et des mesures de contrôle du commerce intérieur suffisantes pour garantir que l’ivoire importé ne sera pas réexporté et sera géré conformément
-aux dispositions de la résolution Conf. 10.10 (Rev. CoP14) concernant la manufacture et le commerce intérieurs;
+f) les transactions non commerciales portant sur des ékipas marqués et certifiés individuellement, et sertis dans des bijoux finis pour la Namibie, et les
+sculptures en ivoire à des fins non commerciales pour le Zimbabwe;
+g) le commerce d’ivoire brut enregistré (pour l’Afrique du Sud, le Botswana, la Namibie et le Zimbabwe, les défenses entières et les morceaux) aux
+conditions suivantes:
+seulement les stocks enregistrés appartenant au gouvernement, provenant de l’Etat (à l’exclusion de l’ivoire saisi et de l’ivoire d’origine inconnue);
+i)
+ii) uniquement avec des partenaires commerciaux dont le Secrétariat a vérifié, en consultation avec le Comité permanent, qu’ils ont une législation
+nationale et des mesures de contrôle du commerce intérieur suffisantes pour garantir que l’ivoire importé ne sera pas réexporté et sera géré
+conformément aux dispositions de la résolution Conf. 10.10 (Rev. CoP14) concernant la manufacture et le commerce intérieurs;
 iii) pas avant que le Secrétariat n’ait vérifié les pays d’importation prospectifs et les stocks enregistrés appartenant au gouvernement;
-iv) l’ivoire brut exporté conformément à la vente sous conditions de stocks d’ivoire enregistrés appartenant au gouvernement approuvée à la CoP14, à
-savoir 30 000 kg pour l’Afrique du Sud, 20 000 kg pour le Botswana et 10 000 kg pour la Namibie;
-v) en plus des quantités agréées à la CoP12, l’ivoire appartenant au gouvernement provenant de l’Afrique du Sud, du Botswana, de la Namibie et du Zimbabwe, enregistré d’ici au 31 janvier 2007 et vérifié par le Secrétariat peut être commercialisé et expédié, avec l’ivoire indiqué au point g) iv), en une
-seule fois par destination, sous la stricte supervision du Secrétariat;
-vi) les produits de la vente sont utilisés exclusivement pour la conservation de l’éléphant et les programmes de développement communautaire dans l’aire
-de répartition de l’éléphant ou à proximité; et
+iv) l’ivoire brut exporté conformément à la vente sous conditions de stocks d’ivoire enregistrés appartenant au gouvernement approuvée à la CoP14,
+à savoir 30 000 kg pour l’Afrique du Sud, 20 000 kg pour le Botswana et 10 000 kg pour la Namibie;
+v) en plus des quantités agréées à la CoP12, l’ivoire appartenant au gouvernement provenant de l’Afrique du Sud, du Botswana, de la Namibie et du
+Zimbabwe, enregistré d’ici au 31 janvier 2007 et vérifié par le Secrétariat peut être commercialisé et expédié, avec l’ivoire indiqué au point g) iv),
+en une seule fois par destination, sous la stricte supervision du Secrétariat;
+vi) les produits de la vente sont utilisés exclusivement pour la conservation de l’éléphant et les programmes de développement communautaire dans
+l’aire de répartition de l’éléphant ou à proximité; et
+
+Eléphant d’Afrique
 
 Annexe I
 
 Protection de la nature et du paysage
 
-63
+59
 
-20
+21
 
 Annexe II
 
-Sphiggurus mexicanus = 127 (Honduras)
-Coendou d’Amérique centrale
+Sphiggurus mexicanus (Honduras)
+Porc-épic préhensible
 
 Dasyprocta punctata (Honduras)
-Agouti pointillé
+Agouti ponctué
 
-Agouti paca = 128 (Honduras)
+Cuniculus paca (Honduras)
 Paca
 
 Annexe III
 
 0.453
 
-vii) les quantités supplémentaires précisées au point g v) ne sont commercialisées que lorsque le Comité permanent a décidé que les conditions énoncées
+vii) les quantités supplémentaires précisées au point g) v) ne sont commercialisées que lorsque le Comité permanent a décidé que les conditions énoncées
 ci-dessus sont remplies; et
 h) Aucune autre proposition d’autorisation du commerce d’ivoire d’éléphants de populations déjà inscrites à l’Annexe II n’est soumise à la Conférence des
-Parties pendant une période commençant à la CoP14 et s’achevant neuf ans à partir de la date de la vente d’ivoire en une fois devant avoir lieu conformément aux dispositions prévues aux points g) i), g) ii), g) iii), g) vi) et g) vii). De plus, de telles propositions sont traitées conformément aux décisions 14.77
-et 14.88.
-Sur proposition du Secrétariat, le Comité permanent peut décider de faire cesser partiellement ou complètement ce commerce en cas de non-respect par les pays
-d’exportation ou d’importation, ou en cas d’effets préjudiciables avérés du commerce sur les autres populations d’éléphants.
+Parties pendant une période commençant à la CoP14 et s’achevant neuf ans à partir de la date de la vente d’ivoire en une fois devant avoir lieu
+conformément aux dispositions prévues aux points g) i), g) ii), g) iii), g) vi) et g) vii). De plus, de telles propositions sont traitées conformément aux
+décisions 14.77 et 14.88.
+Sur proposition du Secrétariat, le Comité permanent peut décider de faire cesser partiellement ou complètement ce commerce en cas de non-respect par les
+pays d’exportation ou d’importation, ou en cas d’effets préjudiciables avérés du commerce sur les autres populations d’éléphants.
 Tous les autres spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est réglementé en conséquence.
 Les spécimens de la forme domestiquée ne sont pas soumis aux dispositions de la Convention.
 
-Erethizontidae Porcs-épics d’Amérique
+Erethizontidae Porcs-épics du Nouveau Monde
 
 Dasyproctidae Agouti ponctué
 
-Chinchilla spp.20
+Cuniculidae Agouti
+
+Chinchilla spp.21
 Chinchillas
 
 Chinchillidae Chinchillas
-
-Agoutidae Agouti
 
 Rodentia Rongeurs
 
@@ -3671,12 +2952,13 @@ Annexe I
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-64
+60
 
 Cynomys mexicanus
 Chien de prairie du Mexique
 
-Sciuridae Ecureuils
+Sciuridae Ecureuils terrestres, écureuils
+arboricoles
 
 Zyzomys pedunculatus
 Rat à grosse queue
@@ -3684,13 +2966,13 @@ Rat à grosse queue
 Xeromys myoides
 Faux rat d’eau
 
-Pseudomys praeconis
-Fausse souris de la baie de Shark
+Pseudomys fieldi praeconis
+Souris de la baie de Shark
 
 Leporillus conditor
 Rat architecte
 
-Muridae Muridés
+Muridae Souris, rats
 
 Annexe I
 
@@ -3710,18 +2992,22 @@ Marmotte de l’Himalaya
 Marmota caudata (Inde)
 Marmotte à longue queue
 
-Sphiggurus spinosus = 127 (Uruguay)
+Sphiggurus spinosus (Uruguay)
 Coendou épineux
 
 Annexe III
 
 0.453
 
-65
+61
 
-Bradypodidae Paresseux tridactyles
+Anas aucklandica
 
-Xenarthra Xénarthres
+Anatidae Canards, oies, cygnes, etc.
+
+Anseriformes Ansériformes
+
+Aves Oiseaux
 
 Trichechus manatus
 Lamantin d’Amérique du Nord
@@ -3732,9 +3018,9 @@ Lamantin de l’Amazone
 Trichechidae Lamantins
 
 Dugong dugon
-Dugongs
+Dugong
 
-Dugongidae Dugongs
+Dugongidae Dugong
 
 Sirenia Sirènes
 
@@ -3747,14 +3033,11 @@ Annexe I
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Bradypus variegates = 124
-Paresseux tridactyle de Bolivie
-
 Trichechus senegalensis
 Lamantin d’Afrique
 
-Tupaiidae spp. = 105
-Tupaies
+Tupaiidae spp.
+Tupaïes
 
 Annexe II
 
@@ -3762,97 +3045,54 @@ Annexe III
 
 0.453
 
-66
+62
 
-21
+Cairina scutulata
 
-Myrmecophaga tridactyla
-Grand fourmilier
+Branta sandvicensis
+Bernache de Hawaii ou bernade néné
 
-Chaetophractus nationi21
-Tatou velu des Andes
+Branta canadensis leucopareia
+Bernache des Aléoutiennes ou bernache du
+Canada aléoute
 
-Annexe II
+Anas oustaleti
+Canard d’Oustalet ou canard des Mariannes
 
-Tamandua mexicana = 123 (Guatemala)
-Fourmilier arboricole
+Anas nesiotis
+Sarcelle de l’île Campbell
 
-Choloepus hoffmanni (Costa Rica)
-Paresseux de Hoffmann
+Anas laysanensis
+Canard de Laysan
 
-Cabassous tatouay = 125 (Uruguay)
-Tatou à queue nue
+Anas chlorotis
+Sarcelle de Nouvelle-Zélande
 
-Cabassous centralis (Costa Rica)
-Tatou à queue nue
-
-Annexe III
-
-0.453
-
-Un quota annuel d’exportation zéro a été établi. Tous les spécimens sont considérés comme des spécimens d’espèces inscrites à l’Annexe I et leur commerce est
-réglementé en conséquence.
-
-Myrmecophagidae Fourmiliers
-
-Megalonychidae Mégalonychidés
-
-Priodontes maximus = 126
-Tatou géant
-
-Dasypodidae Tatous
+Sarcelle terrestre des îles Auckland
 
 Annexe I
 
 Protection de la nature et du paysage
 
-67
-
-Branta sandvicensis
-Bernache de Hawaii
-
-Branta canadensis leucopareia
-Bernache des Aléoutiennes
-
-Anas oustaleti = 210
-Canard d’Oustalet
-
-Anas laysanensis = 209
-Canard de Laysan
-
-Anas aucklandica = 208
-Sarcelle terrestre des îles Auckland
-
-Anatidae Canards et oies
-
-Anseriformes Ansériformes
-
-Aves Oiseaux
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
 Branta ruficollis
 Bernache à cou roux
 
 Anas formosa
-Canard formose
+Sarcelle élégante ou formose
 
 Anas bernieri
-Sarcelle malgache de Bernier
+Sarcelle malgache ou de Bernier
 
 Annexe II
 
 Cairina moschata (Honduras)
-Canard musqué
+Canard musqué (forme sauvage)
 
 Annexe III
 
 0.453
 
-68
+63
 
 Trochilidae Colibris
 
@@ -3861,14 +3101,14 @@ Apodiformes Apodiformes
 Rhodonessa caryophyllacea p.e.
 Canard à tête rose
 
-Cairina scutulata
 Canard à ailes blanches
 
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
-Trochilidae spp.*
+Trochilidae spp.
 
 Sarkidiornis melanotos
 Sarcidiorne à crête
@@ -3877,9 +3117,9 @@ Oxyura leucocephala
 Erismature à tête blanche
 
 Dendrocygna arborea
-Dendrocygne à bec noir
+Dendrocygne à bec noir ou des Antilles
 
-Cygnus melanocorypha
+Cygnus melanocoryphus
 Cygne à cou noir
 
 Coscoroba coscoroba
@@ -3887,24 +3127,24 @@ Cygne coscoroba
 
 Annexe II
 
-Dendrocygna bicolor = 211 (Honduras)
+Dendrocygna bicolor (Honduras)
 Dendrocygne fauve
 
 Dendrocygna autumnalis (Honduras)
-Dendrocygne siffleur
+Dendrocygne à bec rouge
 
 Annexe III
 
 0.453
 
-69
+64
 
-Balaenicipitidae Becs-en-sabot
+Balaenicipitidae Bec-en-sabot
 
-Ciconiiformes Echassier
+Ciconiiformes Echassiers
 
 Tringa guttifer
-Chevalier maculé
+Chevalier à gouttelette
 
 Numenius tenuirostris
 Courlis à bec grêle
@@ -3917,19 +3157,18 @@ Scolopacidae Scolopacidés
 Larus relictus
 Goéland de Mongolie
 
-Laridae Goélands
+Laridae Goélands, mouettes, sternes
 
 Burhinidae Oedicnèmes
 
 Charadriiformes Oiseaux de marais et de plage
 
-Glaucis dohrnii = 243
+Glaucis dohrnii
 Colibri à bec incurvé
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Balaeniceps rex
 Bec-en-sabot
@@ -3943,7 +3182,7 @@ Annexe III
 
 0.453
 
-70
+65
 
 Nipponia nippon
 Ibis blanc du Japon
@@ -3951,27 +3190,25 @@ Ibis blanc du Japon
 Geronticus eremita
 Ibis chauve
 
-Threskiornithidae Ibis
+Threskiornithidae Ibis, spatules
 
 Phoenicopteridae Flamants
 
 Mycteria cinerea
-Tantale gris
+Tantale blanc
 
 Jabiru mycteria
-Jabiru
+Jabiru américain
 
-Ciconia boyciana = 205
-Cigogne blanche du Japon
+Ciconia boyciana
+Cigogne blanche du Japon ou cygogne orientale
 
 Ciconiidae Cigognes
 
 Annexe I
 
-Protection de la nature et du paysage
-
-Platalea leucorodia
-Spatule blanche
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Geronticus calvus
 Ibis chauve de l’Afrique du Sud
@@ -3990,10 +3227,7 @@ Annexe III
 
 0.453
 
-71
-
-Aceros subruficollis
-Calao de Blyth
+66
 
 Aceros nipalensis
 Calao à cou roux
@@ -4006,71 +3240,74 @@ Ducula mindorensis
 Carpophage de Mindoro
 
 Caloenas nicobarica
-Pigeon chauve
+Pigeon de Nicobar ou à camail
 
-Columbidae Pigeons
+Columbidae Colombidés
 
 Columbiformes Colombiformes
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Anorrhinus spp.
+
+Aceros spp.
+
+Goura spp.
+Gouras ou pigeons couronnés
+
+Gallicolumba luzonica
+Colombe poignardée
+
+Platalea leucorodia
+Spatule blanche
+
+Annexe II
+
+Nesoenas mayeri (île Maurice)
+Pigeon des mares
+
+Annexe III
+
+0.453
+
+67
+
+Musophagidae Touracos
+
+Cuculiformes Cuculiformes
+
+Rhyticeros subruficollis
+Calao à poche unie
+
+Rhinoplax vigil
+Calao à casque
+
+Buceros bicornis
+Calao de l’île Homray
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Aceros spp.*
-
-Goura spp.
-Gouras
-
-Gallicolumba luzonica
-Colombe poignardée
-
-Annexe II
-
-Columba mayeri = 228 (Maurice)
-Pigeon rose
-
-Annexe III
-
-0.453
-
-72
-
-Accipitridae Accipitridés
-
-Falconiformes Rapaces
-
-Musophagidae Touracos
-
-Cuculiformes Cuculiformes
-
-Buceros vigil = 245
-Calao à casque
-
-Buceros bicornis
-D Calao bicorne
-
-Annexe I
-
-Protection de la nature et du paysage
-
-FALCONIFORMES spp.*
-(toutes les espèces à l’exception
-des Cathartidés*)
-
-Tauraco spp.
-
-Musophaga porphyreolopha = 240
-Touraco à huppe pourprée
+Rhyticeros spp.
+Calaos
 
 Penelopides spp.
+Calaos à canelure de Célèbes
 
-Buceros spp.*
+Buceros spp.
+Calao roux de Luzon ou calao rhinocéros
+
+Berenicornis spp.
 Calaos
 
 Anthracoceros spp.
+Calaos pics
 
-Anorrhinus spp. = 244
+Calaos à huppe touffue
 
 Annexe II
 
@@ -4078,15 +3315,7 @@ Annexe III
 
 0.453
 
-73
-
-Falco araea
-Faucon crécerelle des Seychelles
-
-Falconidae Faucons
-
-Vultur gryphus
-Condor des Andes
+68
 
 Gymnogyps californianus
 Condor de Californie
@@ -4094,22 +3323,72 @@ Condor de Californie
 Cathartidae Cathartidés
 
 Pithecophaga jefferyi
-Aigle des Singes
+Aigle des singes
 
 Harpia harpyja
-Harpye
+Harpie
 
 Haliaeetus albicilla
 Pygargue à queue blanche
 
-Chondrohierax uncinatus wilsonii = 213
+Chondrohierax uncinatus wilsonii
 Busard de Wilson
 
 Aquila heliaca
 Aigle impérial
 
-Aquila adalberti = 212
-Aigle impérial d’Espagne
+Aquila adalberti
+Aigle ibérique
+
+Accipitridae
+
+Falconiformes Rapaces
+
+Annexe I
+
+Protection de la nature et du paysage
+
+FALCONIFORMES spp.
+(toutes les espèces à l’exception
+des Cathartidés)
+
+Tauraco spp.
+Touracos
+
+Annexe II
+
+Annexe III
+
+0.453
+
+69
+
+Falco rusticolus
+Faucon gerfaut
+
+Falco punctatus
+Faucon crécerelle de l’île Maurice
+
+Falco peregrinus
+Faucon pèlerin
+
+Falco pelegrinoides
+Faucon de Barbarie
+
+Falco newtoni
+(Seulement la population des Seychelles)
+Faucon de Newton d’Aldabra
+
+Falco jugger
+Faucon laggar
+
+Falco araeus
+Faucon crécerelle des Seychelles
+
+Falconidae Faucons
+
+Vultur gryphus
+Condor des Andes
 
 Annexe I
 
@@ -4125,7 +3404,15 @@ Annexe III
 
 0.453
 
-74
+70
+
+Penelope albipennis
+
+Oreophasis derbianus
+Pénélope cornue ou de Derby
+
+Mitu mitu
+Hocco mitou
 
 Crax blumenbachii
 Hocco à bec rouge
@@ -4134,30 +3421,24 @@ Cracidae Hoccos
 
 Galliformes Galliformes
 
-Falco rusticolus
-Faucon gerfaut
-
-Falco punctatus
-Faucon crécerelle de l’île MauriceMaurice
-
-Falco peregrinus
-Faucon pèlerin
-
-Falco pelegrinoides = 214
-Faucon de Barbarie
-
-Falco newtoni
-(Seulement la population des Seychelles)
-Faucon crécerelle de l’île Aldabra
-
-Falco jugger
-Faucon laggar
-
 Annexe I
 
 Protection de la nature et du paysage
 
 Annexe II
+
+Pauxi pauxi (Colombie)
+Hocco à pierre
+
+Ortalis vetula (Guatemala, Honduras)
+Ortalide du Mexique
+
+Crax rubra (Colombie, Costa Rica, Guatemala,
+Honduras)
+Grand hocco
+
+Crax globulosa (Colombie)
+Hocco caronculé
 
 Crax daubentoni (Colombie)
 Hocco d’Aubenton
@@ -4169,103 +3450,61 @@ Annexe III
 
 0.453
 
-75
+71
 
-Pipile jacutinga = 217
-Pénélope à plastron
+Catreus wallichii
 
-Penelope albipennis
+Phasianidae Phasianidés
+
+Macrocephalon maleo
+Maléo
+
+Megapodiidae Mégapodes
+
+Pipile pipile
+Pénélope siffleuse de la Trinité
+
+Pipile jacutinga
+Pénélope à siffleuse ou à front noir
+
 Pénélope à ailes blanches
-
-Oreophasis derbianus
-Pénélope cornue
-
-Mitu mitu = 215
-Hocco mitu
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Annexe II
-
-Penelopina nigra (Guatemala)
-Chachalaca noir
-
-Penelope purpurascens (Honduras)
-Penelope pourprée
-
-Pauxi pauxi = 216 (Colombie)
-Hocco à pierre
-
-Ortalis vetula (Guatemala, Honduras)
-Ortalide du Mexique
-
-Crax rubra (Colombie, Costa Rica,
-Guatemala, Honduras)
-Grand Hocco
-
-Crax globulosa (Colombie)
-Hocco caronculé
-
-Annexe III
-
-0.453
-
-76
-
-Crossoptilon crossoptilon
-Hoki blanc
-
-Colinus virginianus ridgwayi
-Colin de Virginie masqué
-
-Catreus wallichii
-Faisan de Wallich
-
-Phasianidae Phasianidés
-
-Macrocephalon maleo
-Mégapode maléo
-
-Megapodiidae Mégapodes
-
-Pipile pipile = 218
-Pénélope siffleuse de la Trinité
-
-Annexe I
-
-Protection de la nature et du paysage
-
 Argusianus argus
 Argus géant
 
 Annexe II
 
-Caloperdix oculea (Malaisie)
-Perdrix oculée
-
-Arborophila orientalis = 220 (Malaisie)
-Perdrix percheuse à poitrine brune
+Caloperdix oculeus (Malaisie)
+Perdrix oculée ou rouloul ocellé
 
 Arborophila charltonii (Malaisie)
-Perdrix percheuse de Charlton
+Torquéole à poitrine châtaine
 
-Agriocharis ocellata = 219 (Guatemala)
-Dindon ocellé
+Arborophila campbelli (Malaisie)
+Perdrix à poitrine grise
+
+Penelopina nigra (Guatemala)
+Pénélope noire
+
+Penelope purpurascens (Honduras)
+Pénélope huppée
 
 Annexe III
 
 0.453
 
-77
+72
 
 Lophura edwardsi
 Faisan d’Edwards
 
 Lophophorus sclateri
-Lophophore de Sclater, Monal biman
+Lophophore de Sclater
 
 Lophophorus lhuysii
 Lophophore de Lhuys, Monal chinois
@@ -4277,16 +3516,20 @@ l’Himalaya
 Crossoptilon mantchuricum
 Hoki brun
 
-Crossoptilon harmani = 221
-Hoki du Tibet
+Crossoptilon crossoptilon
+Hoki blanc
+
+Colinus virginianus ridgwayi
+Colin de Ridgway
+
+Faisan de Wallich
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Ithaginis cruentus
-Faisan sanguin
+Ithagine ensanglantée
 
 Gallus sonneratii
 Coq de Sonnerat
@@ -4294,22 +3537,18 @@ Coq de Sonnerat
 Annexe II
 
 Lophura ignita (Malaisie)
-Faisan noble
 
 Lophura erythrophthalma (Malaisie)
-Faisan à queue jaune
+Faisan à queue rousse
 
 Annexe III
 
 0.453
 
-78
+73
 
-Rheinardia ocellata = 223
-Rheinarte ocellé
-
-Polyplectron emphanum
-Eperonnier de Palawan
+Polyplectron napoleonis
+Eperonnier de Palawan ou de Napoléon
 
 Lophura swinhoii
 Faisan de Swinhoe
@@ -4319,10 +3558,10 @@ Faisan impérial
 
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
-Polyplectron schleiermacheri = 222
-Eperonnier de Borneo
+Polyplectron schleiermacheri
 
 Polyplectron malacense
 Eperonnier de Malaisie
@@ -4341,29 +3580,30 @@ Annexe II
 Polyplectron inopinatum (Malaisie)
 Eperonnier de Rothschild
 
-Melanoperdix nigra (Malaisie)
-Perdrix noire
+Meleagris ocellata (Guatemala)
+Dindon ocellé
+
+Melanoperdix niger (Malaisie)
+Perdrix noire, ou rouloul noir
+
+Faisan noble
 
 Annexe III
 
 0.453
 
-79
-
-Tragopan melanocephalus
-Tragopan occidental
+74
 
 Tragopan caboti
-Tragopan arlequin
 
 Tragopan blythii
-Tragopan oriental
+Tragopan de Blyth
 
 Tetraogallus tibetanus
-Perdrix des neiges du Tibet
+Tétraogalle du Tibet
 
 Tetraogallus caspius
-Perdrix des neiges caspienne
+Tétraogalle de Perse
 
 Syrmaticus mikado
 Faisan mikado
@@ -4374,27 +3614,100 @@ Faisan de Hume
 Syrmaticus ellioti
 Faisan d’Elliot
 
+Rheinardia ocellata
+Rheinarte ocellé
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Eperonnier de Bornéo
+
+Annexe II
+
+Rollulus rouloul (Malaisie)
+Rouloul couronné
+
+Rhizothera longirostris (Malaisie)
+Ruoloul à long bec
+
+Rhizothera dulitensis (Malaisie)
+Perdrix dulita
+
+Annexe III
+
+0.453
+
+75
+
+Grus monacha
+
+Grus leucogeranus
+Grue blanche d’Asie
+
+Grus japonensis
+Grue de Mandchourie ou grue blanche du Japon
+
+Grus canadensis pulla
+Grue canadienne du Mississippi
+
+Grus canadensis nesiotes
+Gruecanadienne de Cuba
+
+Grus americana
+Grue blanche d’Amérique
+
+Gruidae Grues
+
+Gruiformes Gruiformes
+
+Tympanuchus cupido attwateri
+Tétras cupidon d’Attwater
+
+Tragopan melanocephalus
+Tragopan de Hastings
+
+Tragopan de Cabot
+
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
+
+Gruidae spp.
 
 Annexe II
 
 Tragopan satyra (Népal)
 Tragopan satyre
 
-Rollulus rouloul (Malaisie)
-Roulroul
-
-Rhizothera longirostris (Malaisie)
-Perdrix à long bec
-
 Annexe III
 
 0.453
 
-80
+76
+
+Rhynochetos jubatus
+Kagou
+
+Rhynochetidae Kagous
+
+Gallirallus sylvestris
+Râle de l’ile de Lord Howe
+
+Rallidae Rallidés
+
+Houbaropsis bengalensis
+Outarde du Bengale
+
+Chlamydotis undulata
+Outarde houbara
+
+Chlamydotis macqueenii
+Outarde de Macqueen
+
+Ardeotis nigriceps
+Outarde à tête noire
 
 Otididae Outardes
 
@@ -4404,36 +3717,13 @@ Grue à cou blanc
 Grus nigricollis
 Grue à cou noir
 
-Grus monacha
 Grue moine
-
-Grus leucogeranus
-Grue blanche d’Asie
-
-Grus japonensis
-Grue de Mandchourie
-
-Grus canadensis pulla
-Grue canadienne du Mississippi
-
-Grus canadensis nesiotes
-Grue canadienne de Cuba
-
-Grus americana
-Grue blanche d’Amérique
-
-Gruidae Grues
-
-Gruiformes Gruiformes
-
-Tympanuchus cupido attwateri = 224
-Tétras cupidon d’Attwater
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Gruidae spp.*
+Otididae spp.
 
 Annexe II
 
@@ -4441,79 +3731,31 @@ Annexe III
 
 0.453
 
-81
+77
+
+Emberizidae Bruyants
+
+Xipholena atropurpurea
+Cotinga à ailes blanches
+
+Cotinga maculata
+Cotinga cordon-bleu
 
 Cotingidae Cotingas
 
 Atrichornis clamosus
-Oiseau bruyant de buissons
+Atrichorne bruyant
 
-Atrichornithidae Oiseaux bruyants
+Atrichornithidae Oiseaux bruyant
 
 Passeriformes Oiseaux chanteurs
-
-Rhynochetos jubatus
-Kagous
-
-Rhynochetidae Kagous
-
-Gallirallus sylvestris = 225
-Râle de l’ile de Lord Howe
-
-Rallidae Rallidés
-
-Eupodotis bengalensis = 227
-Outarde du Bengale
-
-Chlamydotis undulata
-Outarde houbara
-
-Ardeotis nigriceps = 226
-Grande outarde de l’Inde
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Otididae spp.*
-
-Annexe II
-
-Cephalopterus ornatus (Colombie)
-Céphaloptère orné
-
-Annexe III
-
-0.453
-
-82
-
-Estrildidae Estrildidés
-
-Emberizidae Bruants
-
-Xipholena atropurpurea
-Cotinga à ailes blanches
-
-Cotinga maculata
-Cotinga maculé
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Padda oryzivora
-Padda
-
-Amandava formosa
-Bengali rouge
-
-Tangara fastuosa
-Tangara superbe
-
 Paroaria coronata
-Cardinal à huppe rouge
 
 Paroaria capitata
 Cardinal à bec jaune
@@ -4522,28 +3764,26 @@ Gubernatrix cristata
 Cardinal vert
 
 Rupicola spp.
-Coqs de rocher
+Coqs de roche
 
 Annexe II
 
 Cephalopterus penduliger (Colombie)
-Céphaloptère à pendule
+Coracine casquée
+
+Cephalopterus ornatus (Colombie)
+Coracine ornée
 
 Annexe III
 
 0.453
 
-83
-
-Muscicapidae Gobe-mouches
-
-Lichenostomus melanops cassidix = 250
-Méliphage casqué
+78
 
 Meliphagidae Méliphages
 
-Agelaius flavus = 251
-Ictéride à tête jaune
+Xanthopsar flavus
+Ictéride à tête jaune, ou carouge safran
 
 Icteridae Ictérides
 
@@ -4552,92 +3792,87 @@ Hirondelle à lunettes
 
 Hirundinidae Hirondelles
 
-Carduelis cucullata = 252
+Carduelis cucullata
 Chardonneret rouge
 
 Fringillidae Fringillidés
+
+Estrildidae Estrildidés
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Carduelis yarrellii
+Chardonneret de Yarrell
+
+Poephila cincta cincta
+Diamant à bavette (sous-espèce)
+
+Lonchura oryzivora
+Padda
+
+Amandava formosa
+Bengali vert
+
+Tangara fastuosa
+Tangara superbe
+
+Cardinal à huppe rouge
+
+Annexe II
+
+Annexe III
+
+0.453
+
+79
+
+Picathartes gymnocephalus
+Picatharte à cou blanc, picatharte chauve
+
+Dasyornis longirostris
+Dasyorne à long bec
+
+Dasyornis broadbenti litoralis p.e.
+Dasyorne rousse de l’Ouest
+
+Muscicapidae Gobe-mouches
+
+Lichenostomus melanops cassidix
+Méliphage casqué
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Cyornis ruckii = 247
-Gobe-mouches de Rueck
-
-Carduelis yarrellii = 252
-Chardonneret de Yarrell
-
-Poephila cincta cincta
-Diamant à bavette (sous-espèce)
-
-Annexe II
-
-Bebrornis rodericanus (Maurice)
-Fauvette de Maurice
-
-Annexe III
-
-0.453
-
-84
-
-Pittidae Brèves
-
-Paradisaeidae Oiseaux du paradis
-
-Picathartes oreas
-Picatharte à cou gris, Picatharte à tête rouge
-
-Picathartes gymnocephalus
-Picatharte à cou blanc, Picatharte chauve
-
-Dasyornis longirostris = 248
-Fauvettes des herbes à long bec
-
-Dasyornis broadbenti litoralis p.e.
-Fauvette rousse de l’Ouest
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Paradisaeidae spp.
-
 Liocichla omeiensis
-Timalie du Mt. Omei
+Garrulaxe de l’Omei
 
 Leiothrix lutea
-Léiothrix jaune, Rossignol du Japon
+Léiothrix jaune, rossignol du Japon
 
 Leiothrix argentauris
-Mésia à joues argentées
+Leiothrix à joues argentées ou mesia
 
 Garrulax canorus
 Garrulaxe hoamy
 
+Cyornis ruckii
+Gobe-mouches bleu de Rueck
+
 Annexe II
 
-Terpsiphone bourbonnensis = 249 (Maurice)
-Gobe-mouche de paradis de Maurice
+Acrocephalus rodericanus (Maurice)
+Fauvette de Maurice ou rousserolle de
+Rodrigues
 
 Annexe III
 
 0.453
 
-85
-
-Fregatidae Frégates
-
-Pelecaniformes Pélécaniformes
-
-Zosterops albogularis
-Oiseau-lunettes à poitrine blanche
-
-Zosteropidae Oiseaux-lunettes
-
-Leucopsar rothschildi
-Mainate de Rothschild
+80
 
 Sturnidae Etourneaux
 
@@ -4649,10 +3884,16 @@ Brève de Koch
 Pitta gurneyi
 Brève de Gurney
 
+Pittidae Brèves
+
+Paradisaeidae Oiseaux du paradis
+
+Picathartes oreas
+Picatharte à cou gris
+
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Gracula religiosa
 Mainate religieux
@@ -4660,27 +3901,24 @@ Mainate religieux
 Pycnonotus zeylanicus
 Bulbul à tête jaune
 
-Pitta nympha = 246
+Pitta nympha
 Brève du Japon
 
 Pitta guajana
-Brève rayée, Brève zébrée
+Brève rayée, brève zébrée
+
+Paradisaeidae spp.
 
 Annexe II
+
+Terpsiphone bourbonnensis (Maurice)
+Gobe-mouche de paradis de Maurice
 
 Annexe III
 
 0.453
 
-86
-
-Ramphastidae Toucans
-
-Dryocopus javensis richardsi
-Pic à ventre blanc de Corée
-
-Campephilus imperialis
-Pic impérial
+81
 
 Picidae Pics vrais
 
@@ -4688,7 +3926,7 @@ Capitonidae Capitonidés
 
 Piciformes Piciformes
 
-Papasula abbotti = 202
+Papasula abbotti
 Fou d’Abbott
 
 Sulidae Fous
@@ -4701,16 +3939,24 @@ Pelecanidae Pélicans
 Fregata andrewsi
 Frégate de l’île Christmas
 
+Fregatidae Frégates
+
+Pelecaniformes Pélécaniformes
+
+Zosterops albogularis
+Zostérops à gorge blance de l’île de Norfolk
+
+Zosteropidae Oiseaux-lunettes
+
+Leucopsar rothschildi
+Mainate de Rothschild
+
 Annexe I
 
-Protection de la nature et du paysage
-
-Pteroglossus aracari
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
-
-Baillonius bailloni (Argentine)
-Toucan de Baillon
 
 Semnornis ramphastinus (Colombie)
 Barbu toucan
@@ -4719,7 +3965,68 @@ Annexe III
 
 0.453
 
-87
+82
+
+Ramphastidae Toucans
+
+Dryocopus javensis richardsi
+Pic à ventre blanc de Corée
+
+Campephilus imperialis
+Pic impérial
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Ramphastos vitellinus
+Toucan à bec cannelé
+
+Ramphastos tucanus
+Toucan à bec rouge
+
+Ramphastos toco
+Toucan toco
+
+Ramphastos sulfuratus
+Toucan à carène
+
+Pteroglossus viridis
+Arasari vert
+
+Pteroglossus aracari
+Arasari à cou noir
+
+Annexe II
+
+Ramphastos dicolorus (Argentine)
+Toucan à poitrine rouge
+
+Pteroglossus castanotis (Argentine)
+Arasari fascié brun
+
+Baillonius bailloni (Argentine)
+Toucan de Baillon
+
+Annexe III
+
+0.453
+
+83
+
+Cacatua goffini
+Cacatoès de Goffin
+
+Cacatuidae Cacatoès
+
+Psittaciformes Psittaciformes
+
+Phoebastria albatrus
+Albatros à queue courte
+
+Diomedeidae Albatros
+
+Procellariiformes Procellariiformes
 
 Podilymbus gigas
 Grèbe du lac Atitlan
@@ -4733,118 +4040,54 @@ Annexe I
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Ramphastos vitellinus
-Toucan à bec cannelé
+Cacatua galerita
+Grand cacatoès à huppe jaune
 
-Ramphastos tucanus
-Toucan rouge
+(Sauf les espèces Agapornis roseicollis,
+Melopsittacus undulatus, Nymphicus
+hollandicus et Psittacula krameri)
 
-Ramphastos toco
-Grand toucan
-
-Ramphastos sulfuratus
-Toucan à bec vert
-
-Pteroglossus viridis
-Arasari vert
-
-Arasari à cou noir
+PSITTACIFORMES spp.
 
 Annexe II
 
 Selenidera maculirostris (Argentine)
 Toucan à bec tacheté
 
-Ramphastos dicolorus (Argentine)
-Toucan à poitrine rouge
-
-Pteroglossus castanotis (Argentine)
-Arasari fascié brun
-
 Annexe III
 
 0.453
 
-88
-
-Cacatua sulphurea = 229
-Cacatoès soufré, Petit cacatoès à huppe jaune
-
-Cacatua moluccensis = 229
-Cacatoès des Moluques
-
-Cacatua haematuropygia = 229
-Cacatoès des Philippines
-
-Cacatua goffini = 229
-Cacatoès de Goffin
-
-Cacatuidae Cacatoès
-
-Psittaciformes Psittaciformes
-
-Diomedea albatrus
-Albatros à queue courte
-
-Diomedeidae Albatros
-
-Procellariiformes Procellariiformes
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Eolophus roseicapillus
-Cacatoès rosalbin
-
-Cacatua galerita
-Grand cacatoès à huppe jaune
-
-PSITTACIFORMES spp.*
-(Sauf les espèces Agapornis roseicollis,
-Melopsittacus undulatus, Nymphicus
-hollandicus et Psittacula krameri)
-
-Annexe II
-
-Annexe III
-
-0.453
-
-89
-
-Amazona guildingii
-Amazone à couronne lilas
-
-Amazona finschi
-Amazone de St. Vincent
-
-Amazona brasiliensis
-Amazone à queue rouge
-
-Amazona barbadensis
-Amazone de la Barbade
+84
 
 Amazona arausiaca
 Amazone à tête bleue
 
-Psittacidae Perroquets
+Psittacidae Perroquets et perruches
 
 Vini ultramarina
 Lori ultramarin
 
 Eos histrio
-Ruutuluri
+Lori arlequin
 
 Loriidae Lories
 
-Probosciger aterrimus = 229
+Probosciger aterrimus
 Microglosse noir
+
+Cacatua sulphurea
+Cacatoès soufré, petit cacatoès à huppe jaune
+
+Cacatua moluccensis
+Cacatoès des Moluques
+
+Cacatua haematuropygia
+Cacatoès des Philippines
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Amazona aestiva
 Amazone à front bleu
@@ -4852,34 +4095,21 @@ Amazone à front bleu
 Agapornis spp.
 Inséparables
 
+Eolophus roseicapillus
+Cacatoès rosalbin
+
 Annexe II
 
 Annexe III
 
 0.453
 
-90
+85
 
 Amazona pretrei
-Amazone à face rouge
 
-Amazona ochrocephala tresmariae
-Amazone à front jaune
-
-Amazona ochrocephala parvipes
-Amazone à nuque d’or
-
-Amazona ochrocephala oratrix
+Amazona oratrix
 Amazone à tête jaune
-
-Amazona ochrocephala caribaea
-Amazone à front jaune
-
-Amazona ochrocephala belizensis
-Amazone à front jaune
-
-Amazona ochrocephala auropalliata
-Amazone à nuque d’or
 
 Amazona leucocephala
 Amazone à tête blanche
@@ -4887,13 +4117,31 @@ Amazone à tête blanche
 Amazona imperialis
 Amazone impériale
 
+Amazona guildingii
+Amazone de Guilding
+
+Amazona finschi
+Amazone de Finsch
+
+Amazona brasiliensis
+Amazone à queue rouge
+
+Amazona barbadensis
+Amazone de la Barbade
+
+Amazona auropalliata
+Amazone à nuque jaune
+
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Amazona ochrocephala panamensis
+Amazone de Panama
 
 Amazona ochrocephala ochrocephala
+Amazone à front jaune
 
 Annexe II
 
@@ -4901,7 +4149,7 @@ Annexe III
 
 0.453
 
-91
+86
 
 Ara militaris
 Ara militaire
@@ -4909,10 +4157,10 @@ Ara militaire
 Ara macao
 Ara macao
 
-Ara glaucogularis = 231
+Ara glaucogularis
 Ara Caninde
 
-Ara ambigua
+Ara ambiguus
 Ara de Buffon
 
 Anodorhynchus spp.
@@ -4933,13 +4181,14 @@ Amazone versicolore
 Amazona tucumana
 Amazone de Tucuman
 
-Amazona rhodocorytha = 230
+Amazona rhodocorytha
 Amazone à joues bleues
+
+Amazone à face rouge
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Annexe II
 
@@ -4947,25 +4196,28 @@ Annexe III
 
 0.453
 
-92
+87
 
-Guarouba guarouba = 237
-Perruche dorée
-
-Geopsittacus occidentalis p.e. = 236
+Geopsittacus occidentalis p.e.
 Perruche nocturne
 
-Eunymphicus cornutus = 235
+Eunymphicus cornutus
 Nymphique cornue
 
-Cyclopsitta diphthalma coxeni = 234
+Cyclopsitta diphthalma coxeni
 Perroquet masqué de Coxen
+
+Cyanoramphus saisseti
+Perruche à front rouge
 
 Cyanoramphus novaezelandiae
 Perruche de Nouvelle-Zélande
 
-Cyanoramphus forbesi = 232
+Cyanoramphus forbesi
 Perruche à tête d’or de Forbes
+
+Cyanoramphus cookii
+Perruche de l’île de Norfolk
 
 Cyanopsitta spixii
 Ara de Spix
@@ -4975,15 +4227,13 @@ Ara à front rouge
 
 Annexe I
 
-Protection de la nature et du paysage
-
-Myiopsitta monachus
-Perruche-souris
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Cyanoliseus patagonus
 Perruche des rocs
 
-Aratinga spp.*
+Aratinga spp.
 Aratingas
 
 Annexe II
@@ -4992,25 +4242,21 @@ Annexe III
 
 0.453
 
-93
-
-Psephotus dissimilis
-Perruche à capuchon noir
+88
 
 Psephotus chrysopterygius
-Perruche à ailes d’or
 
-Propyrrhura maracana = 238
+Primolius maracana
 Maracana
 
-Propyrrhura couloni = 238
+Primolius couloni
 Ara de Coulon
 
 Pionopsitta pileata
 Perroquet à oreilles
 
 Pezoporus wallicus
-Perruche de terre
+Perruche terrestre
 
 Ognorhynchus icterotis
 Perruche aux oreilles jaunes
@@ -5018,13 +4264,15 @@ Perruche aux oreilles jaunes
 Neophema chrysogaster
 Perruche à ventre orange
 
+Guarouba guarouba
+Perruche dorée
+
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Poicephalus senegalus
-Youyou, Perroquet à tête grise
+Youyou, perroquet à tête grise
 
 Platycercus eximius
 Perruche omnicolore
@@ -5032,15 +4280,18 @@ Perruche omnicolore
 Nandayus nenday
 Perruche Nanday
 
+Myiopsitta monachus
+Perruche-souris
+
 Annexe II
 
 Annexe III
 
 0.453
 
-94
+89
 
-Rhea pennata** = 201
+Pterocnemia pennata
 (Sauf la population de l’Argentine)
 Nandou de Darwin
 
@@ -5057,20 +4308,23 @@ Perroquets à gros bec
 Pyrrhura cruentata
 Conure à gorge bleue
 
-Psittacula echo = 239
-Perruche à collier de Maurice
+Psittacula echo
+Grosse cateau verte de Maurice
 
 Psephotus pulcherrimus p.e.
 Perruche du paradis
 
+Psephotus dissimilis
+Perruche à capuchon noir
+
+Perruche à épaules dorées
+
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
-Rhea americana
-Nandou
-
-Pyrrhura spp.*
+Pyrrhura spp.
 Cornure
 
 Psittacula cyanocephala
@@ -5082,21 +4336,18 @@ Annexe III
 
 0.453
 
-95
+90
 
-Ninox squamipila natalis
-Chouette de l’île Christmas
+Ninox natalis
+Ninoxe ou chouette des mollusques
 
-Ninox novaeseelandiae undulata = 242
-Chouette coucou (sous-espèce)
+Mimizuku gurneyi
+Petit-duc de Guerney ou hibou de Tweeddale
 
-Mimizuku gurneyi = 241
-Hibou de Guerney
+Heteroglaux blewitti
+Chevêche forestière
 
-Athene blewitti
-Chouette des forêts
-
-Strigidae Chouettes
+Strigidae Chouettes, hiboux
 
 Strigiformes Strigiformes
 
@@ -5109,15 +4360,17 @@ Sphenisciformes Manchots
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
-STRIGIFORMES spp.*
+STRIGIFORMES spp.
 
 Spheniscus demersus
 Manchot du Cap
 
-Rhea pennata pennata* = 201
+Rhea americana
+Nandou américain ou nandou gris
+
+Pterocnemia pennata pennata
 (Sauf la population de l’Argentine)
 Nandou de Darwin
 
@@ -5127,27 +4380,19 @@ Annexe III
 
 0.453
 
-96
-
-Pharomachrus mocinno
-Quetzal
-
-Trogonidae Trogons
-
-Trogoniformes Trogoniformes
+91
 
 Tinamus solitarius
 Tinamou solitaire
 
-Tinamidae Tinamous
+Tinamidae Tinamidés
 
 Tinamiformes Tinamiformes
 
 Struthio camelus
 (Seulement les populations des pays suivants:
-Algérie, Burkina Faso, Cameroun, Mali,
-Mauritanie, Maroc, Niger, Nigéria, République
-centrafricaine, Sénégal, Soudan et Tchad)
+Algérie, Burkina Faso, Cameroun, Mali, Maroc,
+Mauritanie, Niger, Nigéria, République centrafricaine, Sénégal, Soudan et Tchad)
 Autruche
 
 Struthionidae Autruches
@@ -5155,13 +4400,18 @@ Struthionidae Autruches
 Struthioniformes Ratites
 
 Tyto soumagnei
-Effraie de Madagascar
+Effraie rousse de Madagascar
 
 Tytonidae Chouettes effraies
 
+Ninox novaeseelandiae undulata
+Chouette boobok de l’île de Norfolk
+(sous-espèce)
+
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
 
@@ -5169,11 +4419,48 @@ Annexe III
 
 0.453
 
-97
+92
+
+Caiman latirostris
+(Sauf la population de l’Argentine)
+Caïman à museau large
+
+Caïman du Rio Apaporis
+
+Caiman crocodilus apaporiensis
+
+Alligator de Chine
+
+Alligator sinensis
+
+Alligatoridae Alligators
+
+Crocodylia Crocodiles
+
+Reptilia Reptiles
+
+Pharomachrus mocinno
+Quetzal resplendissant
+
+Trogonidae Trogons
+
+Trogoniformes Trogoniformes
+
+Annexe I
+
+Protection de la nature et du paysage
+
+CROCODYLIA spp.
+
+Annexe II
+
+Annexe III
+
+0.453
+
+93
 
 22
-
-CROCODYLIA spp.* = 307
 
 Annexe II
 
@@ -5184,63 +4471,10 @@ Annexe III
 Un quota d’exportation annuel zéro a été établi pour la population de l’Equateur inscrite à l’Annexe II, jusqu’à ce qu’un quota d’exportation annuel ait été
 approuvé par le Secrétariat CITES et le Groupe UICN/CSE de spécialistes des crocodiles.
 
-Crocodylus acutus**
-(Sauf la population de Cuba)
-Crocodile américain
-
-Crocodylidae Crocodiles vrais
-
-Melanosuchus niger22**
-(Sauf la population de l’Equateur et du Brésil)
-Caïman noir
-
-Caiman latirostris**
-(Sauf la population de l’Argentine)
-Caïman à museau large
-
-Caiman crocodilus apaporiensis
-Caïman du Rio Apaporis
-
-Alligator sinensis
-Alligator de Chine
-
-Alligatoridae Alligators
-
-Crocodylia Crocodiles
-
-Reptilia Reptiles
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-98
-
-Crocodylus porosus**
-(Sauf les populations de l’Australie, de
-l’Indonésie et de la Papouasie-Nouvelle-Guinée)
-Crocodile marin
-
-Crocodylus palustris
-Crocodile des marais
-
-Crocodylus niloticus**
-(Sauf les populations des pays suivants:
-Afrique du Sud, Botswana, Ethiopie, Kenya,
-Madagascar, Malawi, Mozambique, Namibie,
-Ouganda et République-Unie de Tanzanie
-(soumise à un quota d’exportation annuel de pas
-plus de 1600 spécimens sauvages, y compris les
-trophées de chasse, en plus des spécimens de
-ranchs), Zambie et Zimbabwe, qui sont inscrites
-à l’Annexe II)
-Crocodile du Nil
-
 Crocodylus moreletii
 Crocodile de Morelet
 
-Crocodylus mindorensis = 308
+Crocodylus mindorensis
 Crocodile de Mindoro
 
 Crocodylus intermedius
@@ -5248,6 +4482,54 @@ Crocodile de l’Orénoque
 
 Crocodylus cataphractus
 Faux-gavial d’Afrique
+
+Crocodylus acutus
+(Sauf la population de Cuba)
+Crocodile américain
+
+Crocodylidae Crocodiles vrais
+
+Melanosuchus niger22
+(Sauf la population de l’Equateur et du Brésil)
+Caïman noir
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+94
+
+Tomistoma schlegelii
+Faux-gavial malais
+
+Osteolaemus tetraspis
+Crocodile à museau court
+
+Crocodylus siamensis
+Crocodile de Siam
+
+Crocodylus rhombifer
+Crocodile de Cuba
+
+Crocodylus porosus
+(Sauf les populations de l’Australie, de
+l’Indonésie et de la Papouasie-Nouvelle-Guinée)
+Crocodile marin
+
+Crocodylus palustris
+Crocodile des marais
+
+Crocodylus niloticus
+(Sauf les populations des pays suivants:
+Afrique du Sud, Botswana, Ethiopie, Kenya,
+Madagascar, Malawi, Mozambique, Namibie,
+Ouganda et République-Unie de Tanzanie
+(soumise à un quota d’exportation annuel de pas
+plus de 1600 spécimens sauvages, y compris les
+trophées de chasse, en plus des spécimens élevés
+en ranchs), Zambie et Zimbabwe)
+Crocodile du Nil
 
 Annexe I
 
@@ -5259,7 +4541,10 @@ Annexe III
 
 0.453
 
-99
+95
+
+Brookesia perarmata
+Brookésie d’Antsingy
 
 Chamaeleonidae Caméléons
 
@@ -5278,27 +4563,19 @@ Gavial du Gange
 
 Gavialidae Gavials
 
-Tomistoma schlegelii
-Faux-gavial malais
-
-Osteolaemus tetraspis
-Crocodile à museau court
-
-Crocodylus siamensis
-Crocodile de Siam
-
-Crocodylus rhombifer
-Crocodile de Cuba
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Bradypodion spp. = 311
+Brookesia spp.
+Brookésies
+
+Bradypodion spp.
+Caméléons nains
 
 Uromastyx spp.
-Fouette-queues
+Fouette-queue
 
 Annexe II
 
@@ -5306,69 +4583,61 @@ Annexe III
 
 0.453
 
-100
+96
 
 Gekkonidae Geckos
 
-Cordylidae Cordylidés
-
-Brookesia perarmata
-Brookésie d’Antsingy
+Cordylidae Cordyles
 
 Annexe I
 
 Protection de la nature et du paysage
 
 Uroplatus spp.
+Geckos à queue plate
 
-Phelsuma spp. = 310
+Phelsuma spp.
 Phelsumes
 
-Cyrtodactylus serpensinsula = 309
-Gecko de l’Ile Serpent
+Cyrtodactylus serpensinsula
+Gecko de l’île Serpent
 
-Cordylus spp. = 312
-Crocodilure lézardet
+Cordylus spp.
+Cordyles
 
-Furcifer spp. = 311
+Furcifer spp.
 
 Chamaeleo spp.
-Caméléons
+Caméléons vrais
 
-Calumma spp. = 311
-
-Brookesia spp.*
-Brookésies
-
+Calumma spp.
 Caméléons nains
 
 Annexe II
 
-Hoplodactylus spp. (Nouvelle-Zélande)
 Naultinus spp. (Nouvelle-Zélande)
+
+Hoplodactylus spp. (Nouvelle-Zélande)
 
 Annexe III
 
 0.453
 
-101
-
-Gallotia simonyi
-
-Lacertidae Lézards vrais
+97
 
 Sauromalus varius
 Chuckvalla de San Esteban
 
 Cyclura spp.
-Iguane cornu, Iguanes terrestres
+Iguane cornu
 
 Brachylophus spp.
-Brachylophes
+Iguanes des Fidji
 
 Iguanidae Iguanes
 
 Heloderma horridum charlesbogerti
+Lézard perlé du Guatemala
 
 Helodermatidae Hélodermes
 
@@ -5398,41 +4667,39 @@ Annexe III
 
 0.453
 
-102
-
-Varanus griseus
-
-Varanus flavescens
-Varan jaune
+98
 
 Varanus bengalensis
 Varan du Bengale
 
 Varanidae Varans
 
-Teiidae Lézards-caïmans
+Teiidae Lézards-caïmans, téjus
 
 Scincidae Scinques
 
+Gallotia simonyi
 Lézard géant de l’île de Hierro
+
+Lacertidae Lézards vrais
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Varanus spp.*
+Varanus spp.
 
-Tupinambis spp. = 314
+Tupinambis spp.
 Téjus de grande taille
 
 Dracaena spp.
 Dracènes
 
-Crocodilurus amazonicus = 313
-Crocodilure lézardet
+Crocodilurus amazonicus
+Crocodile lézardet
 
 Corucia zebrata
-Scinque des îles Salomon
+Scinque géant des îles Salomon
 
 Podarcis pityusensis
 Lézard des Pityuses
@@ -5446,45 +4713,44 @@ Annexe III
 
 0.453
 
-103
-
-Epicrates subflavus
-Boa de la Jamaïque
-
-Epicrates monensis
-Boa de l’ile Mona
+99
 
 Epicrates inornatus
 Boa de Porto Rico
 
-Boa constrictor occidentalis = 317
-Boa constrictor d’Argentine
+Boa constrictor occidentalis
+Boa constrictor occidental
 
 Acrantophis spp.
-Boa de Madagascar
+Boa des savannes de Madagascar
 
 Boidae Boïdés
 
 Serpentes Serpents
 
-Xenosauridae Shinisaures
+Xenosauridae
 
 Varanus nebulosus
+Varan nébuleux
 
 Varanus komodoensis
 Dragon de Komodo
 
+Varanus griseus
 Varan du désert
+
+Varanus flavescens
+Varan jaune
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Boidae spp.*
+Boidae spp.
 
 Shinisaurus crocodilurus
-Shinisaure crocodilure
+Lézard crocodile de Chine
 
 Annexe II
 
@@ -5492,42 +4758,40 @@ Annexe III
 
 0.453
 
-104
+100
 
 Colubridae Colubridés
 
-Casarea dussumieri = 315
-Boa de l’Ile Ronde/de Dussumier
+Casarea dussumieri
+Boa de l’île Rondede Dussumier
 
-Bolyeria multocarinata = 315
-Boa de Maurice
+Bolyeria multocarinata
+Boa de fouisseur de l’île Maurice
 
 Bolyeriidae Boas de l’île Ronde
 
-Sanzinia madagascariensis = 318
-Boa canin de Madagascar
+Sanzinia madagascariensis
+Boa des forêts de Madagascar
+
+Epicrates subflavus
+Boa de Jamaïque
+
+Epicrates monensis
+Boa de l’ile Mona
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Ptyas mucosus
-Grand serpent-ratier de I’Inde
+Cyclagras gigas
+Faux cobra aquatique du Brésil
 
-Elachistodon westermanni
-Mangeurs d’oeufs
-
-Cyclagras gigas = 320
-Faux cobra
-
-Clelia clelia = 319
+Clelia clelia
 Mussurana
 
-Bolyeriidae spp.* = 315
+Bolyeriidae spp.
 
 Annexe II
-
-Xenochrophis piscator = 321 (Inde)
 
 Cerberus rhynchops (Inde)
 Serpent d’eau à ventre blanc
@@ -5539,7 +4803,7 @@ Annexe III
 
 0.453
 
-105
+101
 
 Elapidae Elapidés
 
@@ -5548,23 +4812,26 @@ Annexe I
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Naja sagittifera = 322
-
-Naja philippinensis = 322
-
-Naja oxiana = 322
-
 Naja naja
-Cobra indien, Serpent à lunettes
+Cobra à lunettes
 
-Naja mandalayensis = 322
+Naja mandalayensis
+Cobra de Mandalay
 
-Naja kaouthia = 322
+Naja kaouthia
+Cobra à monocle
 
-Naja atra = 322
+Naja atra
+Cobra cracheur chinois
 
 Hoplocephalus bungaroides
 Holocéphale de Schlegel
+
+Ptyas mucosus
+Serpent ratier oriental
+
+Elachistodon westermanni
+Mangeur d’oeufs indien de Westermann
 
 Annexe II
 
@@ -5574,69 +4841,61 @@ Micrure à bandes noires
 Micrurus diastema (Honduras)
 Micrure distancé
 
+Xenochrophis piscator (Inde)
 Couleuvre pêcheuse
 
 Annexe III
 
 0.453
 
-106
-
-Viperidae Vipères
-
-Tropidophiidae
-
-Python molurus molurus = 315, = 316
-Python de l’Inde
+102
 
 Pythonidae Pythons
 
-Loxocemidae Loxocéminés
+Loxocemidae Loxocèmes ou pythons mexicains
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Tropidophiidae spp.
+Pythonidae spp.
 
-Pythonidae spp.* = 315
-
-Loxocemidae spp. = 315
+Loxocemidae
+Loxocèmes ou pythons mexicains
 
 Ophiophagus hannah
-Cobra Hannah
+Cobra royal
 
-Naja sumatrana = 322
+Naja sumatrana
+Cobra cracheur doré
 
-Naja sputatrix = 322
+Naja sputatrix
+Cobra cracheur du sud de l’Indonésie
 
-Naja siamensis = 322
+Naja siamensis
+Cobra cracheur indochinois
 
-Naja samarensis = 322
+Naja samarensis
+Cobra cracheur du sud-est des Philippines
+
+Naja sagittifera
+Cobra des îles Andaman
+
+Naja philippinensis
+Cobra cracheur des Philippines
+
+Naja oxiana
+Cobra d’Asie centrale
 
 Annexe II
-
-Crotalus durissus (Honduras)
-Crotale des tropiques, Cascabel
 
 Annexe III
 
 0.453
 
-107
+103
 
-Chelydridae Tortues hargneuses
-
-Cheloniidae spp.
-
-Cheloniidae Tortues de mer
-
-Pseudemydura umbrina
-Tortue à col de serpent de l’Ouest
-
-Chelidae Tortues à col de serpent
-
-Carettochelyidae
+Carettochelyidae Tortues à nez de cochon
 
 Testudines Tortues
 
@@ -5646,22 +4905,216 @@ celles de l’ancienne Union des Républiques
 socialistes soviétiques)
 Vipère d’Orsini
 
+Viperidae Vipères
+
+Tropidophiidae Boas terrestres
+
+Python molurus molurus
+Python molure de l’Inde
+
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Chelodina mccordi
-
 Carettochelys insculpta
+Tortue à nez de cochon
 
 Vipera wagneri
 Vipère de Wagner
 
+Tropidophiidae spp.
+
 Annexe II
 
-Daboia russelii = 323 (Inde)
+Daboia russelii (Inde)
 Vipère de Russell
+
+Crotalus durissus (Honduras)
+Crotale des tropiques, cascabel
+
+Annexe III
+
+0.453
+
+104
+
+Glyptemys muhlenbergii
+Clemmyde de Muhlenberg
+
+Emydidae Tortues-boîtes, tortues d’eau douce
+
+Dermochelys coriacea
+Tortue luth
+
+Dermochelyidae Tortues luth
+
+Dermatemydidae Tortues de Tabasco
+
+Chelydridae Tortues hargneuses
+
+Cheloniidae spp.
+
+Cheloniidae Tortues de mer
+
+Pseudemydura umbrina
+Tortue des étangs de Perth
+
+Chelidae Tortues à col court
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Glyptemys insculpta
+Clemmyde sculptée
+
+Dermatemys mawii
+Tortue de Tabasco
+
+Chelodina mccordi
+Tortue à cou de serpent
+
+Annexe II
+
+Macroclemys temminckii (USA)
+Tortue alligator
+
+Annexe III
+
+0.453
+
+105
+
+Geoclemys hamiltonii
+Géoclemmyde de Hamilton
+
+Batagur baska
+Emyde fluviale indienne
+
+Geomydidae
+
+Terrapene coahuila
+Tortue-boîte de Coahuila
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Heosemys grandis
+
+Heosemys depressa
+Héosémyde de l’Arakan
+
+Heosemys annandalii
+Hiérémyde d’Annandal
+
+Cuora spp.
+Tortues-boîte d’Asie
+
+Callagur borneoensis
+Tortue peinte de Bornéo
+
+Terrapene spp.
+Tortues-boîtes
+
+Annexe II
+
+Geoemyda spengleri (Chine)
+
+Graptemys spp. (USA)
+
+Annexe III
+
+0.453
+
+106
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Mauremys mutica
+Emyde mutique
+
+Mauremys annamensis
+Emyde d’Annam
+
+Malayemys subtrijuga
+Emyde des rizières
+
+Malayemys macrocephala
+Platémyde à grosse tête
+
+Leucocephalon yuwonoi
+Géoémyde des Célèbes
+
+Kachuga spp.
+Tortues à toit
+
+Heosemys spinosa
+Héosémyde épineuse
+
+Héosémyde géante
+
+Annexe II
+
+Mauremys pritchardi (Chine)
+Emyde de Pritchard
+
+Mauremys nigricans (Chine)
+Emyde chinoise à cou rouge
+
+Mauremys megalocephala (Chine)
+Emyde chinoise à grosse tête
+
+Mauremys iversoni (Chine)
+Emyde d’Iverson
+
+Annexe III
+
+0.453
+
+107
+
+Pangshura tecta
+Kachuga à dos en toit
+
+Morenia ocellata
+Emyde ocellée de Birmanie
+
+Melanochelys tricarinata
+Emyde indienne à trois carènes
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Pangshura spp.
+Pangsuras
+
+Orlitia borneensis
+Emyde géante de Bornéo
+
+Notochelys platynota
+Emyde plate malaise
+
+Annexe II
+
+Sacalia bealei (Chine)
+Emyde chinoise à trois ocelles
+
+Ocadia philippeni (Chine)
+
+Ocadia glyphistoma (Chine)
+
+Mauremys sinensis (Chine)
+Emyde commune à cou rayé
+
+Mauremys reevesii (Chine)
+Emyde chinoise de Reeves
 
 Annexe III
 
@@ -5669,42 +5122,41 @@ Annexe III
 
 108
 
-Batagur baska
-Tortue fluviale indienne
+Podocnemididae Péloméduses, péluses
 
-Emydidae Tortues des marais
-
-Dermochelys coriacea
-
-Dermochelyidae Tortues-cuir
-
-Dermatemydidae Dermatémydidés
+Platysternidae Tortues à grosse tête
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Clemmys insculpta
-Clemmyde de LeConte
+Podocnemis spp.
+Podocnémides
 
-Callagur borneoensis
-Tortue Callagur
+Peltocephalus dumerilianus
+Podocnémide de Duméril
 
-Annamemys annamensis
-Emyde d’Annam
+Erymnochelys madagascariensis
+Podocnémide de Madagascar, réré
 
-Dermatemys mawii
-Tortue de Tabasco
+Platysterne à grosse tête
+
+Platysternon megacephalum
+
+Héosémyde de Leyte
+
+Siebenrockiella leytensis
+
+Siebenrockiella crassicollis
+Emyde dentelée à trois carènes
 
 Annexe II
 
-Chinemys reevesii (Chine)
+Sacalia quadriocellata (Chine)
+Emyde chinoise à quatre ocelles
 
-Chinemys nigricans (Chine)
-
-Chinemys megalocephala (Chine)
-
-Macroclemys temminckii (USA)
+Sacalia pseudocellata (Chine)
+Emyde dentelée à trois carènes
 
 Annexe III
 
@@ -5712,136 +5164,9 @@ Annexe III
 
 109
 
-Geoclemys hamiltonii
-Tortue de Hamilton
-
-Clemmys muhlenbergi
-Tortue de Muhlenberg
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Kachuga spp.*
-Kachugas
-
-Hieremys annandalii
-
-Heosemys spinosa
-Héosémyde épineuse
-
-Heosemys leytensis
-Héosémyde de Leyte
-
-Heosemys grandis
-Héosémyde géante
-
-Heosemys depressa
-Héosémyde de l’Arakan
-
-Cuora spp.
-Tortues-boîte
-
-Annexe II
-
-Graptemys spp. (USA)
-
-Geoemyda spengleri (Chine)
-
-Annexe III
-
-0.453
-
-110
-
-Morenia ocellata
-
-Melanochelys tricarinata = 302
-
-Kachuga tecta = 301
-Tortue à toit de l’Inde
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Notochelys platynota
-
-Mauremys mutica
-
-Malayemys subtrijuga
-
-Leucocephalon yuwonoi
-Géoémyde de Célèbes
-
-Annexe II
-
-Ocadia sinensis (Chine)
-
-Ocadia philippeni (Chine)
-
-Ocadia glyphistoma (Chine)
-
-Mauremys pritchardi (Chine)
-
-Mauremys iversoni (Chine)
-
-Annexe III
-
-0.453
-
-111
-
-Pelomedusidae Pélomédusidés
-
-Terrapene coahuila
-Tortue-boîte aquatique
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Podocnemis spp.
-
-Peltocephalus dumeriliana = 306
-Podocnémide de Duméril
-
-Erymnochelys madagascariensis = 306
-Podocnémide de Madagascar, Réré
-
-Terrapene spp.*
-Tortues-boîte
-
-Siebenrockiella crassicollis
-
-Pyxidea mouhotii
-
-Orlitia borneensis
-
-Annexe II
-
-Sacalia quadriocellata (Chine)
-
-Sacalia pseudocellata (Chine)
-
-Sacalia bealei (Chine)
-
-Annexe III
-
-0.453
-
-112
-
 23
 
-Testudinidae spp.23*
-
-Platysternon megacephalum
-Platysterne à grosse tête
-
-Tortues fluviatiles
+Testudinidae spp.23
 
 Annexe II
 
@@ -5850,110 +5175,109 @@ Annexe III
 Un quota d’exportation annuel zéro a été établi pour Geochelone sulcata pour les spécimens prélevés dans la nature pour des transactions principalement
 commerciales.
 
+Testudo kleinmanni
+Tortue de Kleinmann
+
 Pyxis planicauda
+Pyxide à dos plat
 
 Pyxis arachnoides
-Pyxide arachnoide
+Pyxide arachnoide ou tortue araignée
 
-Psammobates geometricus = 304
+Psammobates geometricus
 Tortue géométrique
 
 Gopherus flavomarginatus
 Gophère
 
-Geochelone yniphora = 304
-Tortue à éperon
-
-Geochelone radiata = 304
-Tortue rayonnée
-
-Geochelone nigra = 303
+Chelonoidis nigra
 Tortue géante des Galapagos
 
+Astrochelys yniphora
+Tortue à éperon
+
+Astrochelys radiata
+Tortue rayonnée
+
 Testudinidae Tortues de terre
-
-Platysternidae Tortue à grosse tête
-
-Annexe I
-
-Protection de la nature et du paysage
-
-0.453
-
-113
-
-Aspideretes nigricans = 305
-Trionyx sombre
-
-Aspideretes hurum = 305
-Trionyx paon
-
-Aspideretes gangeticus = 305
-Trionyx du Gange
-
-Apalone spinifera atra = 305
-Trionyx noir
-
-Trionychidae Trionychidés
-
-Testudo werneri
-
-Testudo kleinmanni
-Tortue d’Egypte
-
-Pyxide à dos plat
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
+0.453
+
+110
+
+Aspideretes nigricans
+Trionyx noirâtre ou tortue molle du Bengale
+
+Aspideretes hurum
+Trionyx molle ocellée
+
+Aspideretes gangeticus
+Trionyx du Gange
+
+Apalone spinifera atra
+Trionyx noir
+
+Trionychidae Tortues à carapace molle
+
+Annexe I
+
+Protection de la nature et du paysage
+
 Pelochelys spp.
+Pélochélides
+
+Lissemys scutata
 
 Lissemys punctata
-Tortue de l’Inde
+Tortue molle à clapet de l’Inde ou lyssémyde
+ponctuée
 
 Chitra spp.
+Trionchychinés
 
 Amyda cartilaginea
+Trionyx cartilagineux
 
 Annexe II
 
 Palea steindachneri (Chine)
+Trionyx à cou caronculé
 
 Annexe III
 
 0.453
 
-114
-
-Spinophrynoides spp.
-
-Nimbaphrynoides spp.
+111
 
 Nectophrynoides spp.
-Crapauds vivipares
 
 Bufo superciliaris
 Crapaud du Cameroun
 
 Bufo periglenes
-Crapaud de Monteverde
+Crapaud de Monteverde ou crapaud doré
 
-Atelopus zeteki = 401
-Grenouille dorée du Panama
+Atelopus zeteki
+Grenouille dorée ou atélope variable du Panama
 
 Altiphrynoides spp.
+Crapauds vivipares
 
 Bufonidae Crapauds
 
-Anura Anoure
+Anura Anoures
 
 Amphibia
 
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Annexe II
 
@@ -5969,46 +5293,41 @@ Annexe III
 
 0.453
 
-115
-
-Ranidae Grenouilles
-
-Myobatrachidae Grenouilles méridionales
-
-Dyscophus antongilii
-Grenouille tomate
-
-Microhylidae Microhylidés
+112
 
 Mantellidae Mantelles
 
-Dendrobatidae Dendrobatidés
+Dendrobatidae Dendrobates
+
+Spinophrynoides spp.
+Nectophrynoïdes d’Ethiopie
+
+Nimbaphrynoides spp.
+Crapauds vivipares du mont Nimba
+
+Crapauds vivipares
 
 Annexe I
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
-Euphlyctis hexadactylus = 404
-Grenouille à six orteils
-
-Rheobatrachus spp.
-Grenouilles à incubation gastrique
-
-Scaphiophryne gottlebei
-
-Mantella spp. = 403
+Mantella spp.
 Mantelles
 
 Phyllobates spp.
 Phyllobates
 
-Minyobates spp.
-
 Epipedobates spp.
 
-Dendrobates spp. = 402
+Dendrobates spp.
 Dendrobates
+
+Cryptophyllobates azureiventris
+Epipedobate au ventre bleu
+
+Allobates zaparo
+
+Allobates femoralis
 
 Annexe II
 
@@ -6016,7 +5335,62 @@ Annexe III
 
 0.453
 
-116
+Scaphiophryne gottlebei
+Grenouille rouge
+
+Annexe II
+
+113
+
+Ambystomatidae Ambystomes
+
+Caudata
+
+Ranidae Grenouilles
+
+Ambystoma mexicanum
+Ambystone du Mexique
+
+Ambystoma dumerilii
+Salamandre du lac Patzcuaro
+
+Hoplobatrachus tigerinus
+Grenouille-tigre
+
+Euphlyctis hexadactylus
+Grenouille du Bengale
+
+Rheobatrachus spp.
+Grenouille à incubation gastrique
+
+Myobatrachidae Grenouilles à incubation gastrique
+
+Dyscophus antongilii
+Grenouille tomate
+
+Microhylidae Grenouilles tomates
+
+Annexe I
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Annexe III
+
+0.453
+
+114
+
+Pristidae spp.
+(Sauf Pristis microdon)
+
+Pristidae
+
+Rajiformes
+
+Rhincodontidae Requin baleine
+
+Orectolobiformes
 
 Lamnidae Grand requin blanc
 
@@ -6024,35 +5398,25 @@ Cetorhinidae Requin pèlerin
 
 Lamniformes
 
-Elasmobranchii Requins
+Elasmobranchii Requins et raies
 
-Andrias spp. = 405
+Andrias spp.
 Salamandres géantes
 
 Cryptobranchidae Salamandres géantes
-
-Ambystomidae Ambystomes
-
-Caudata
 
 Annexe I
 
 Protection de la nature et du paysage
 
+Rhincodon typus
+Requin baleine
+
 Carcharodon carcharias
-Requin blanc
+Grand requin blanc
 
 Cetorhinus maximus
-Pèlerin, Poisson à voiles
-
-Ambystoma mexicanum
-Salamandre du Mexique
-
-Ambystoma dumerilii
-Salamandre du lac Patzcuaro
-
-Hoplobatrachus tigerinus = 404
-Grenouille-tigre
+Requin pélerin
 
 Annexe II
 
@@ -6060,24 +5424,29 @@ Annexe III
 
 0.453
 
-117
+115
 
 24
 
-ACIPENSERIFORMES spp.*
+Anguilla anguilla
+(Entrée en vigueur au 13 mars 2009)
+Anguille européenne
+
+ACIPENSERIFORMES spp.
 
 Pristis microdon24
-
-Rhincodon typus
-Chagrin, Requin baleine
+Poisson-scie grandent
 
 Annexe II
 
 Annexe III
 
-0.453
+A seule fin de permettre le commerce international d’animaux vivants à destination d’aquariums appropriés et acceptables, principalement à des fins
+de conservation.
 
-A seule fin de permettre le commerce international d’animaux vivants à destination d’aquariums appropriés et acceptables, principalement à des fins de conservation
+Anguillidae
+
+Anguilliformes
 
 Acipenser sturio
 Esturgeon commun
@@ -6091,97 +5460,91 @@ Acipenseriformes Esturgeons
 
 Actinopterygii Actinoptérygiens
 
-Pristidae spp.
-(Sauf Pristis microdon)
-
-Pristidae
-
-Rajiformes
-
-Rhincodontidae Requin-baleine
-
-Orectolobiformes
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-118
+0.453
+
+Caecobarbus geertsi
+Barbeau aveugle africain
+
+Annexe II
+
+116
+
+Labridae Labres, girelles, vieilles
+
+Perciformes Perches
 
 Scleropages formosus
 Scléropage d’Asie
 
 Osteoglossidae Ostéoglossidés
 
-Osteoglossiformes
+Cheilinus undulatus
+Napoléon
+
+Arapaima gigas
+Arapaïma
+
+Osteoglossiformes Arapaïmas, scléropages d’Asie
 
 Probarbus jullieni
-Plaa eesok ou Ikan temoleh
+Barbu de Julien
 
 Cyprinidae Carpes
 
 Chasmistes cujus
 Cui-ui
 
-Catostomidae
+Catostomidae Cui-ui
 
 Cypriniformes
-
-Anguillidae
-
-Anguilliformes
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Arapaima gigas
-Arapaima
-
-Caecobarbus geertsi
-Barbeau aveugle du Congo
-
-Anguilla anguilla(Entrée en vigueur au 13 mars
-2009)
-
-Annexe II
-
 Annexe III
 
 0.453
 
-119
+117
+
+Ceratodontidae Cératodes
+
+Ceratodontiformes
+
+Sarcopterygii Sarcoptérygiens
 
 Syngnathidae Hippocampes
 
 Syngnathiformes
 
-Pangasianodon gigas = 501
+Pangasianodon gigas
 Silure de verre géant
 
 Pangasiidae Silure de verre géant
 
 Siluriformes Silures
 
-Totoaba macdonaldi = 502
+Totoaba macdonaldi
 Acoupa de MacDonald
 
 Sciaenidae
-
-Labridae Napoléons
-
-Perciformes Perches
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Hippocampus spp.
-Chevaux de mer, Hippocampes
+Neoceratodus forsteri
+Dipneuste
 
-Cheilinus undulates
+Hippocampus spp.
+Hippocampes
 
 Annexe II
 
@@ -6189,7 +5552,15 @@ Annexe III
 
 0.453
 
-120
+118
+
+Theraphosidae Mygales
+
+Araneae Araignées
+
+Arachnida
+
+Arthropoda
 
 Stichopodidae Concombres de mer
 
@@ -6199,36 +5570,30 @@ Holothuroidea
 
 Echinodermata
 
-Latimeria spp. = 503
+Latimeria spp.
 Cœlacanthes
 
 Latimeriidae Cœlacanthes
 
 Coelacanthiformes
 
-Ceratodontidae Cératodes
-
-Ceratodontiformes
-
-Sarcopterygii Sarcopterygiens
-
 Annexe I
 
 Protection de la nature et du paysage
 
-Neoceratodus forsteri
-Dipneuste
+Aphonopelma albiceps
+Tarentule
 
 Annexe II
 
 Isostichopus fuscus (Equateur)
-Concombre de mer
+Concombre de mer ou holothurie des Galapagos
 
 Annexe III
 
 0.453
 
-121
+119
 
 Lucanidae Lucanes
 
@@ -6240,73 +5605,25 @@ Scorpionidae Scorpions
 
 Scorpiones Scorpions
 
-Theraphosidae Mygales
-
-Araneae Araignées
-
-Arachnida
-
-Arthropoda
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Pandinus imperator = 601
+Pandinus imperator
 Scorpion empereur
 
 Pandinus gambiensis
-Grand Scorpion du Sénégal
+Grand scorpion, ou scorpion de Gambie
 
 Pandinus dictator
-Scorpion géant
+Scorpion dictateur
 
-Brachypelma spp. = 603
+Brachypelma spp.
+Mygales
 
-Aphonopelma pallidum = 602
-
-Aphonopelma albiceps = 602
-
-Annexe II
-
-Annexe III
-
-0.453
-
-122
-
-Papilio hospiton
-
-Papilio homerus
-
-Papilio chikae
-
-Ornithoptera alexandrae
-
-Papilionidae Papillons
-
-Lepidoptera Papillons
-
-Annexe I
-
-Protection de la nature et du paysage
-
-Troides spp.
-
-Trogonoptera spp.
-
-Teinopalpus spp.
-
-Parnassius apollo
-
-Ornithoptera spp.*
-
-Bhutanitis spp.
-
-Atrophaneura pandiyana
-
-Atrophaneura jophon
+Aphonopelma pallidum
+Tarentule rose-thé
 
 Annexe II
 
@@ -6316,15 +5633,50 @@ Annexe III
 
 0.453
 
-123
+120
 
-Dromus dromas = 604
+Papilio hospiton
+Porte-queue de Corse
 
-Conradilla caelata
+Papilio homerus
+Porte-queue Homerus
 
-Unionidae Moules d’eau douce
+Papilio chikae
+Machaons de Luzon
 
-Unionida Moules d’eau douce
+Ornithoptera alexandrae
+Ornithoptère de la reine Alexandra
+
+Teinopalpus spp.
+
+Parnassius apollo
+Appollon
+
+Ornithoptera spp.
+Ornithoptères
+
+Bhutanitis spp.
+Machaons
+
+Atrophaneura pandiyana
+
+Atrophaneura jophon
+
+Annexe II
+
+Papilionidae Papillons, machaons, ornithoptères
+
+Lepidoptera Papillons
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Annexe III
+
+0.453
+
+121
 
 Mytilidae Moules marines
 
@@ -6347,12 +5699,15 @@ Annexe I
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Cyprogenia aberti
-
 Lithophaga lithophaga
+Datte de mer
 
 Hirudo medicinalis
 Sangsue médicinale
+
+Troides spp.
+
+Trogonoptera spp.
 
 Annexe II
 
@@ -6360,9 +5715,43 @@ Annexe III
 
 0.453
 
-124
+122
 
-Pleurobema plenum
+Epioblasma torulosa torulosa
+
+Epioblasma torulosa gubernaculum
+
+Epioblasma sulcata perobliqua
+
+Epioblasma sampsoni
+
+Epioblasma florentina
+
+Epioblasma curtisi
+
+Dromus dromas
+
+Conradilla caelata
+
+Unionidae Moules d’eau douce
+
+Unionida Moules d’eau douce
+
+Annexe I
+
+Protection de la nature et du paysage
+
+Epioblasma torulosa rangiana
+
+Cyprogenia aberti
+
+Annexe II
+
+Annexe III
+
+0.453
+
+123
 
 Plethobasus cooperianus
 
@@ -6380,29 +5769,50 @@ Fusconaia edgariana
 
 Fusconaia cuneolus
 
-Epioblasma walkeri = 605
+Epioblasma walkeri
 
-Epioblasma turgidula = 605
+Epioblasma turgidula
 
-Epioblasma torulosa torulosa = 605
+Annexe I
 
-Epioblasma torulosa gubernaculum = 605
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
-Epioblasma sulcata perobliqua = 605
+Pleurobema clava
 
-Epioblasma sampsoni = 605
+Annexe II
 
-Epioblasma florentina = 605
+Annexe III
 
-Epioblasma curtisi = 605
+0.453
+
+124
+
+Tridacnidae Bénitiers
+
+Veneroida
+
+Villosa trabalis
+
+Unio tampicoensis tecomatensis
+
+Unio nickliniana
+
+Toxolasma cylindrella
+
+Quadrula sparsa
+
+Quadrula intermedia
+
+Potamilus capax
+
+Pleurobema plenum
 
 Annexe I
 
 Protection de la nature et du paysage
 
-Pleurobema clava
-
-Epioblasma torulosa rangiana = 605
+Tridacnidae spp.
 
 Annexe II
 
@@ -6412,43 +5822,33 @@ Annexe III
 
 125
 
-Strombidae Strombe géant
+Camaenidae
+
+Achatinella spp.
+
+Achatinellidae Achatinidés
+
+Stylommatophora
+
+Strombidae Strombes
 
 Mesogastropoda
 
-Haliotidae Abalone
+Haliotidae Abalones
 
 Archaeogastropoda
 
 Gastropoda
-
-Tridacnidae Bénitiers
-
-Veneroida
-
-Villosa trabalis = 610
-
-Unio tampicoensis tecomatensis = 609
-
-Unio nickliniana = 608
-
-Toxolasma cylindrella = 607
-
-Quadrula sparsa
-
-Quadrula intermedia
-
-Potamilus capax = 606
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
+Papustyla pulcherrima
+
 Strombus gigas
 Strombe géant
-
-Tridacnidae spp.
 
 Annexe II
 
@@ -6462,41 +5862,43 @@ Annexe III
 
 25
 
-SCLERACTINIA spp.21
-
 Helioporidae spp.25
+Corail bleu
 
 ANTIPATHARIA spp.
-
-Papustyla pulcherrima = 611
+Coraux noirs
 
 Annexe II
 
-Les fossiles ne sont pas soumis aux dispositions de la Convention.
+Corallium secundum (Chine)
 
-Scleractinia Coraux durs
+Corallium konjoi (Chine)
 
-Helioporacea Corail bleu
+Corallium japonicum (Chine)
 
-Antipatharia Corails noirs
+Corallium elatius (Chine)
 
-Anthozoa
+Annexe III
+
+Ne comprend que l’espèce Heliopora coerulea. Les coraux fossiles ne sont pas soumis aux dispositions de la Convention.
+
+Helioporidae Coraux bleus
+
+Helioporacea
+
+Corallidae
+
+Gorgonacea
+
+Antipatharia Coraux noirs
+
+Anthozoa Coraux
 
 Cnidaria
-
-Camaenidae
-
-Achatinella spp.
-
-Achatinellidae Achatinidés
-
-Stylommatophora
 
 Annexe I
 
 Protection de la nature et du paysage
-
-Annexe III
 
 0.453
 
@@ -6507,12 +5909,16 @@ Annexe III
 Stylasteridae spp.22
 
 Milleporidae spp.22
+Coraux de feu
 
-Tubiporidae spp.26
+Tubiporidae spp.22
+Corail orgue
+
+SCLERACTINIA spp.26
 
 Annexe II
 
-Les fossiles ne sont pas soumis aux dispositions de la Convention.
+Les coraux fossiles ne sont pas soumis aux dispositions de la Convention.
 
 Stylasteridae
 
@@ -6528,6 +5934,8 @@ Tubiporidae Orgues de mer
 
 Stolonifera
 
+Scleractinia Coraux durs
+
 Annexe I
 
 Commerce international des espèces de faune
@@ -6539,26 +5947,31 @@ Annexe III
 
 128
 
+Pachypodium ambongense
+
 Apocynaceae Pachypodes, hoodias
 
-Amaryllidaceae Perce-neige, Crocus
-d’automne
+Amaryllidaceae Perce-neige, Crocus d’automne
 
 Agave parviflora
 
 Agavaceae Agaves
 
-Flora (Plants)
+Flora (Plantes)
 
 Annexe I
 
 Protection de la nature et du paysage
 
+Pachypodium spp. #1
+
 Hoodia spp. #9
 
 Sternbergia spp. #1
+Crocus d’automne
 
 Galanthus spp. #1
+Perce-neige
 
 Nolina interrata
 (y compris tous les parties et produits, notamment les graines)
@@ -6573,8 +5986,11 @@ Annexe III
 
 129
 
-Araucaria araucana Désespoir des singes, pin
-du Chili, araucaria du Chili
+Berberidaceae Podophylle
+
+Araucaria araucana
+Désespoir des singes, pin du Chili, araucaria du
+Chili
 
 Araucariaceae Araucariacées
 
@@ -6582,14 +5998,15 @@ Araliaceae Ginseng
 
 Pachypodium decaryi
 
-Pachypodium baronii (aussi P. windsorii)
-
-Pachypodium ambongense
+Pachypodium baronii (comprend la var. P.
+windsorii)
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
+
+Podophyllum hexandrum #2
 
 Panax quinquefolius #3
 
@@ -6598,8 +6015,6 @@ Panax ginseng #3
 de Russie)
 
 Rauvolfia serpentina #2
-
-Pachypodium spp.* #1
 
 Annexe II
 
@@ -6610,8 +6025,6 @@ Annexe III
 130
 
 Bromeliaceae Tillandsias aériens
-
-Berberidaceae Podophylle
 
 Annexe I
 
@@ -6631,8 +6044,6 @@ Tillandsia kammii #1
 
 Tillandsia harrisii #1
 
-Podophyllum hexandrum = 701 #2
-
 Annexe II
 
 Annexe III
@@ -6643,14 +6054,16 @@ Annexe III
 
 27
 
-CACTACEAE spp.27 #4*, exceptés Pereskia
-spp., Pereskiopsis spp. et Quiabentia spp.,
+CACTACEAE spp.27 #4, exceptés Pereskia spp.,
+Pereskiopsis spp. et Quiabentia spp.,
 comprend entre autres Peyote (Lophophora
 williamsii), San Pedro (Echinopsis pachanoi),
 Princesse de la nuit (Selenicereus grandiflorus),
 Figuier de Barbarie (Opuntia spp.), Pitaya
-(Hylocereus spp., Selenicereus spp.), «palos de
-agua», «bâtons de pluie» ou «rainsticks» (Corryocactus spp., Echinopsis spp., Eulychnia spp.)
+(Hylocereus spp., Selenicereus spp.), «palos
+de agua», «bâtons de pluie» ou «rainsticks»
+(Corryocactus spp., Echinopsis spp., Eulychnia
+spp.)
 
 Annexe II
 
@@ -6665,12 +6078,13 @@ Les spécimens reproduits artificiellement des hybrides et/ou cultivars suivants
 – Schlumbergera orssichiana x Schlumbergera truncata
 – Schlumbergera opuntioides x Schlumbergera truncata
 – Schlumbergera truncata (cultivars)
-– Cactaceae spp. mutants colorés manquant de chlorophylle, greffés sur les porte-greffes suivants: Harrisia «Jusbertii», Hylocerus trigonus ou Hylocerus undatus
+– Cactaceae spp. mutants colorés manquant de chlorophylle, greffés sur les porte-greffes suivants: Harrisia «Jusbertii», Hylocerus trigonus ou Hylocerus
+undatus
 – Opuntia microdasys (cultivars)
 
 Astrophytum asterias
 
-Ariocarpus spp. = 702
+Ariocarpus spp.
 
 Cactaceae Cactus
 
@@ -6685,15 +6099,15 @@ Melocactus conoideus
 
 Mammillaria solisioides
 
-Mammillaria pectinifera = 707
+Mammillaria pectinifera
 
-Escobaria sneedii = 706
+Escobaria sneedii
 
-Escobaria minima = 705
+Escobaria minima
 
-Echinocereus schmollii = 704
+Echinocereus schmollii
 
-Echinocereus ferreirianus ssp. lindsayi = 703
+Echinocereus ferreirianus ssp. Lindsayi
 
 Discocactus horstii
 
@@ -6715,19 +6129,19 @@ Annexe III
 
 133
 
-Pelecyphora spp. = 713
+Pelecyphora spp.
 
-Pediocactus sileri = 712
+Pediocactus sileri
 
-Pediocactus peeblesianus = 711
+Pediocactus peeblesianus
 
-Pediocactus paradinei = 710
+Pediocactus paradinei
 
 Pediocactus knowltonii
 
-Pediocactus bradyi = 709
+Pediocactus bradyi
 
-Pachycereus militaris = 708
+Pachycereus militaris
 
 Obregonia denegrii
 
@@ -6750,27 +6164,27 @@ Annexe III
 
 134
 
-Turbinicarpus spp. = 721
+Turbinicarpus spp.
 
 Strombocactus spp.
 
 Sclerocactus wrightiae
 
-Sclerocactus pubispinus = 720
+Sclerocactus pubispinus
 
-Sclerocactus papyracanthus = 719
+Sclerocactus papyracanthus
 
 Sclerocactus nyensis
 
-Sclerocactus mesae-verdae = 718
+Sclerocactus mesae-verdae
 
-Sclerocactus mariposensis = 717
+Sclerocactus mariposensis
 
-Sclerocactus glaucus = 716
+Sclerocactus glaucus
 
-Sclerocactus erectocentrus = 715
+Sclerocactus erectocentrus
 
-Sclerocactus brevihamatus ssp. tobuschii = 714
+Sclerocactus brevihamatus ssp. tobuschii
 
 Annexe I
 
@@ -6788,11 +6202,11 @@ Pilgerodendron uviferum
 
 Fitzroya cupressoides
 
-Cupressaceae Fleur du Saint-Esprit, Cyprès
+Cupressaceae Cyprès
 
-Crassulaceae Dudleyas
+Crassulaceae Dudleyas, crassulas
 
-Saussurea costus = 722
+Saussurea costus
 
 Compositae (Asteraceae) Saussuréa, Kuth
 
@@ -6820,6 +6234,8 @@ Annexe III
 
 136
 
+Dioscoreaceae Dioscorée
+
 Didiereaceae Didiéréacéees
 
 Dicksoniaceae Fougères arborescentes
@@ -6834,6 +6250,8 @@ Annexe I
 
 Protection de la nature et du paysage
 
+Dioscorea deltoidea #1
+
 DIDIEREACEAE spp. #1
 
 Dicksonia spp. #1
@@ -6841,9 +6259,10 @@ Dicksonia spp. #1
 
 Cibotium barometz #1
 
-CYCADACEAE spp.* #1
+CYCADACEAE spp. #1
 
-Cyathea spp. = 723 #1
+Cyathea spp. #1
+Fougères arborescentes
 
 Annexe II
 
@@ -6855,15 +6274,13 @@ Annexe III
 
 28
 
-Euphorbia spp.28* #1
-(Seulement les espèces succulentes figurant dans
-l’édition actuelle de «The CITES Checklist of
-Succulent Euphorbia Taxa») comprend entre
+Euphorbia spp.28 #1
+(Seulement les espèces succulentes figurant
+dans l’édition actuelle de «The CITES Checklist
+of Succulent Euphorbia Taxa») comprend entre
 autres la cire de candelilla (E. antisyphilitica)
 
 Dionaea muscipula #1
-
-Dioscorea deltoidea #1
 
 Annexe II
 
@@ -6875,11 +6292,15 @@ Les spécimens reproduits artificiellement des hybrides, cultivars et mutants su
 – Euphorbia «Milii» (cultivars); (inclu E. x lomi = E. milii x E. lophogona), lorsqu’ils sont commercialisés en envois de 100 plants ou plus et facilement
 reconnaissables comme étant des spécimens reproduits artificiellement.
 
+Euphorbia cremersii (comprend la forme viridifolia et la var. rakotozafyi)
+
+Euphorbia capsaintemariensis
+
+Euphorbia ambovombensis
+
 Euphorbiaceae Euphorbes
 
 Droseraceae Attrape-mouches
-
-Dioscoreaceae Dioscorée
 
 Annexe I
 
@@ -6890,25 +6311,32 @@ et de flore sauvages menacées d'extinction – conv.
 
 138
 
+Fouquieria fascicolata
+
+Fouquieriaceae Fouquerias
+
+Euphorbia tulearensis
+
+Euphorbia quartziticola
+
 Euphorbia parvicyathophora
 
-Euphorbia moratii = 728
+Euphorbia moratii (comprend les variétés
+antsingiensis, bemarahensis et multiflora)
 
 Euphorbia francoisii
 
-Euphorbia decaryi = 727
+Euphorbia decaryi (comprend les variétés
+ampanihyensis, robinsonii, et spirosticha)
 
-Euphorbia cylindrifolia = 726
-
-Euphorbia cremersii = 725
-
-Euphorbia capsaintemariensis = 724
-
-Euphorbia ambovombensis
+Euphorbia cylindrifolia (comprend ssp.
+tuberifera)
 
 Annexe I
 
 Protection de la nature et du paysage
+
+Fouquieria columnaris #1
 
 Annexe II
 
@@ -6918,30 +6346,38 @@ Annexe III
 
 139
 
+Dalbergia nigra
+Palissandre de Rio, Palissandre du Brésil,
+Jaracanda
+
+Leguminosae (Fabaceae) Palissandre
+
 Juglandaceae
 
 Gnetaceae
 
 Fouquieria purpusii
 
-Fouquieria fascicolata
-
-Fouquieriaceae Fouquerias
-
-Euphorbia tulearensis = 729
-
-Euphorbia quartziticola
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Oreomunnea pterocarpa = 731 #1
+Caesalpinia echineta #10
+bois de pernambouc, pau-brasil ou Brazilwood
 
-Fouquieria columnaris = 730 #1
+Oreomunnea pterocarpa #1
 
 Annexe II
+
+Dipteryx panamensis (Costa Rica, Nicaragua)
+
+Dalbergia stevensonii #5 Population du Guatemala (Guatemala)
+Palissandre du Honduras
+
+Dalbergia retusa #5 Population du Guatemala
+(Guatemala)
+Cocobolo
 
 Gnetum montanum #1 (Népal)
 
@@ -6951,38 +6387,38 @@ Annexe III
 
 140
 
+Aloe bellatula
+
+Aloe bakeri
+
+Aloe alfredii
+
 Aloe albiflora
 
 Aloe albida
 
 Liliaceae (Aloaceae) Aloès
 
-Dalbergia nigra
-
-Leguminosae (Fabaceae) Palissandre
-
 Annexe I
 
 Protection de la nature et du paysage
 
-Aloe spp.* #1
+Aloe spp. #1
 (Sauf Aloe vera, aussi appelé Aloe barbadensis)
 comprend entre autres: Kap-Aloe ou Aloès
 féroce (Aloe ferox)
 
 Pterocarpus santalinus #7
+Santal rouge
 
 Platymiscium pleiostachyum #1
 
 Pericopsis elata #5
-
-Caesalpinia echineta #10
-bois de pernambouc, pau-brasil ou Brazilwood
+Afrormosia, assemala
 
 Annexe II
 
-Dipteryx panamensis (Costa Rica, Nicaragua)
-Almendro de montaña
+Amandier des montagnes
 
 Annexe III
 
@@ -6990,9 +6426,16 @@ Annexe III
 
 141
 
+Aloe parvula
+
+Aloe parallelifolia
+
+Aloe laeta (comprend la var. maniaensis)
+
 Aloe helenae
 
-Aloe haworthioides = 733
+Aloe haworthioides (comprend la var.
+aurantiaca)
 
 Aloe fragilis
 
@@ -7000,15 +6443,9 @@ Aloe descoingsii
 
 Aloe delphinensis
 
-Aloe compressa = 732
+Aloe compressa (comprend les variétés paucituberculata, rugosquamosa et schistophila)
 
 Aloe calcairophila
-
-Aloe bellatula
-
-Aloe bakeri
-
-Aloe alfredii
 
 Annexe I
 
@@ -7023,6 +6460,10 @@ Annexe III
 
 142
 
+Meliaceae Acajous
+
+Magnoliaceae Magnolia
+
 Aloe vossii
 
 Aloe versicolor
@@ -7035,17 +6476,18 @@ Aloe polyphylla
 
 Aloe pillansii
 
-Aloe parvula
-
-Aloe parallelifolia
-
-Aloe laeta = 734
-
 Annexe I
 
 Protection de la nature et du paysage
 
 Annexe II
+
+Cedrela odorata #5
+Populations du Guatemala, de Colombie et
+du Pérou
+Cedrela, Cedro, Cedrela odorata
+
+Magnolia liliifera var. obovata #1 (Népal)
 
 Annexe III
 
@@ -7059,31 +6501,24 @@ Nepenthes khasiana
 
 Nepenthaceae Népenthès
 
-Meliaceae Acajous
-
-Magnoliaceae Magnolia
-
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-Nepenthes spp.* #1
+Nepenthes spp. #1
 
 Swietenia mahagoni #5
+Acajou de Cuba, acajou des Antilles
 
 Swietenia macrophylla #6
-(seulement les populations neotropicales)
+(seulement les populations néotropicales)
+Acajou à grandes feuilles
 
 Swietenia humilis #1
+Acajou de Tabasco
 
 Annexe II
-
-Cedrela odorata #5
-Populations de Colombie et du Pérou
-Cedrela, Cedro, Cedrela odorata
-
-Magnolia liliifera var. obovata #1 (Népal)
 
 Annexe III
 
@@ -7095,7 +6530,7 @@ Annexe III
 
 29
 
-ORCHIDACEAE spp.29 = 735 #1
+ORCHIDACEAE spp.29 #1
 comprend entre autres Salep
 
 Annexe II
@@ -7107,12 +6542,17 @@ Annexe III
 Les hybrides reproduits artificiellement des genres Cymbidium, Dendrobium, Phalaenopsis et Vanda ne sont pas soumis aux dispositions de la Convention si
 les conditions indiquées sous a) et b) sont remplies:
 a) Les spécimens sont facilement reconnaissables comme ayant été reproduits artificiellement et ne présentent pas de signes d’une origine sauvage, tels que
-des dégâts mécaniques ou une forte déshydratation résultant du prélèvement, une croissance irrégulière et une taille et une forme hétérogènes par rapport au
-taxon et à l’envoi, des algues ou autres organismes épiphylles adhérant aux feuilles, ou des dégâts causés par les insectes ou autres ravageurs; et
-b) i) lorsqu’ils sont expédiés alors qu’ils ne sont pas en fleur, les spécimens doivent être commercialisés dans des envois composés de conteneurs individuels (cartons, boîtes, caisses ou étagères individuelles des CC Containers) contenant chacun 20 plants ou plus du même hybride; les plants de chaque
-conteneur doivent présenter une grande uniformité et un bon état de santé, et les envois doivent être assortis de documents, comme une facture, indiquant clairement le nombre de plants de chaque hybride; ou
-ii) lorsqu’ils sont expédiés en fleur, c’est-à-dire avec au moins une fleur ouverte par spécimen, un nombre minimal de spécimens par envoi n’est pas requis mais les spécimens doivent avoir été traités professionnellement pour le commerce de détail, c’est-à-dire être étiquetés au moyen d’une étiquette
-imprimée ou présentés dans un emballage imprimé indiquant le nom de l’hybride et le pays de traitement final. Ces indications devraient être bien visibles et permettre une vérification facile.
+des dégâts mécaniques ou une forte déshydratation résultant du prélèvement, une croissance irrégulière et une taille et une forme hétérogènes par rapport
+au taxon et à l’envoi, des algues ou autres organismes épiphylles adhérant aux feuilles, ou des dégâts causés par les insectes ou autres ravageurs; et
+b) i)
+lorsqu’ils sont expédiés alors qu’ils ne sont pas en fleur, les spécimens doivent être commercialisés dans des envois composés de conteneurs
+individuels (cartons, boîtes, caisses ou étagères individuelles des CC Containers) contenant chacun 20 plants ou plus du même hybride; les plants de
+chaque conteneur doivent présenter une grande uniformité et un bon état de santé, et les envois doivent être assortis de documents, comme une
+facture, indiquant clairement le nombre de plants de chaque hybride; ou
+ii) lorsqu’ils sont expédiés en fleur, c’est-à-dire avec au moins une fleur ouverte par spécimen, un nombre minimal de spécimens par envoi n’est pas
+requis mais les spécimens doivent avoir été traités professionnellement pour le commerce de détail, c’est-à-dire être étiquetés au moyen d’une
+étiquette imprimée ou présentés dans un emballage imprimé indiquant le nom de l’hybride et le pays de traitement final. Ces indications devraient
+être bien visibles et permettre une vérification facile.
 Les plants qui, à l’évidence, ne remplissent pas les conditions requises pour bénéficier de la dérogation, doivent être assortis des documents CITES appropriés.
 Les cultures de plantules ou de tissus obtenues in vitro en milieu solide ou liquide et transportées en conteneurs stériles ne sont pas soumises aux dispositions de
 la Convention.
@@ -7136,6 +6576,7 @@ Protection de la nature et du paysage
 Beccariophoenix madagascariensis #1
 
 Cistanche deserticola #1
+Cistanche du désert
 
 Annexe II
 
@@ -7146,15 +6587,17 @@ Annexe III
 Les cultures de plantules ou de tissus obtenues in vitro en milieu solide ou liquide et transportées en conteneurs stériles ne sont pas soumises aux dispositions de
 la Convention.
 
+Chrysalidocarpus decipiens
+
 Palmae (Arecaceae) Palmiers
 
-Orobanchaceae Cistanche du désert
+Orobanchaceae
 
 Renanthera imschootiana27
 
 Phragmipedium spp.27
 
-Peristeria elata
+Peristeria elata27
 
 Paphiopedilum spp.27
 
@@ -7168,12 +6611,11 @@ et de flore sauvages menacées d'extinction – conv.
 146
 
 Abies guatemalensis
+Sapin du Guatemala
 
-Pinaceae Sapin du Guatemala
+Pinaceae Pinacées
 
-Papaveraceae Coquelicot de l’Himalaya
-
-Chrysalidocarpus decipiens
+Papaveraceae
 
 Annexe I
 
@@ -7195,7 +6637,8 @@ Lemurophoenix halleuxii
 
 Annexe II
 
-Meconopsis regia #1 (Népal)
+Meconopsis regia #1 (Népal) Coquelicot de
+l’Himalaya
 
 Annexe III
 
@@ -7205,13 +6648,15 @@ Annexe III
 
 32
 
+Orothamnus zeyheri #1
+
 Cyclamen32 spp. #1
 
 Lewisia serrata #1
 
-Avonia spp. = 737 #1
+Avonia spp. #1
 
-Anacampseros spp. = 736 #1
+Anacampseros spp. #1
 
 Annexe II
 
@@ -7221,6 +6666,8 @@ Annexe III
 
 Les spécimens reproduits artificiellement des cultivars de Cyclamen persicum ne sont pas soumis aux dispositions de la Convention. La dérogation ne
 s’applique cependant pas aux spécimens commercialisés sous forme de tubercules dormants.
+
+Proteaceae Protées
 
 Primulaceae Cyclamens
 
@@ -7239,30 +6686,37 @@ et de flore sauvages menacées d'extinction – conv.
 
 148
 
+Sarracenia rubra ssp. alabamensis
+
+Sarracenia oreophila
+
+Sarraceniaceae Sarracéniacées
+
 Balmea stormiae
 Ayuque
 
-Rubiaceae
+Rubiaceae Rubiacées
 
-Rosaceae Prunier d’Afrique
+Rosaceae Rosacées
 
-Ranunculaceae Adonis
-
-Proteaceae Protées
+Ranunculaceae Renoncules
 
 Annexe I
 
 Protection de la nature et du paysage
 
+Sarracenia spp. #1
+
 Prunus africana #1
+Prunier d’Afrique
 
 Hydrastis canadensis #8
+Hydraste du Canada
 
 Adonis vernalis #2
+Adonide de printemps
 
 Protea odorata #1
-
-Orothamnus zeyheri #1
 
 Annexe II
 
@@ -7272,59 +6726,21 @@ Annexe III
 
 149
 
-Stangeria eriopus = 741
+33
 
-Stangeriaceae
+Taxus fuana
 
-Scrophulariaceae Kutki
+Taxus cuspidata
+et les taxons infraspécifiques de cette
+espèce33 #2
 
-Sarracenia rubra ssp. jonesii = 739
+Taxus chinensis
+et les taxons infraspécifiques de cette espèce #2
 
-Sarracenia rubra ssp. alabamensis = 738
-
-Sarracenia oreophila
-
-Sarraceniaceae Sarracéniacées
-
-Annexe I
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Bowenia spp. = 740 #1
+Bowenia spp. #1
 
 Picrorhiza kurrooa #2
 (ne comprend pas Picrorhiza scrophulariiflora)
-
-Sarracenia spp.* #1
-
-Annexe II
-
-Annexe III
-
-0.453
-
-150
-
-33
-
-Taxus wallichiana = 742 #2
-
-Taxus sumatrana
-et les taxons infraspécifiques
-de cette espèce #2
-
-Taxus fuana
-et les taxons infraspécifiques
-de cette espèce #2
-
-Taxus cuspidata
-et les taxons infraspécifiques
-de cette espèce 33 #2
-
-Taxus chinensis
-et les taxons infraspécifiques
-de cette espèce #2
 
 Annexe II
 
@@ -7333,44 +6749,58 @@ Annexe III
 0.453
 
 Les hybrides et cultivars de Taxus cuspidata (entre autres Taxus x media) reproduits artificiellement, en pots ou autres conteneurs de petite taille, chaque envoi
-étant accompagné d’une étiquette ou d’un document indiquant le nom du ou des taxons et la mention ’reproduit artificiellement’, ne sont pas soumis aux dispositions de la Convention.
+étant accompagné d’une étiquette ou d’un document indiquant le nom du ou des taxons et la mention ’reproduit artificiellement’, ne sont pas soumis aux
+dispositions de la Convention.
 
 Taxaceae
 
-Annexe I
+Stangeria eriopus
 
-Protection de la nature et du paysage
+Stangeriaceae Cycadales
 
-151
+Scrophulariaceae Kutki
 
-Zamiaceae
-
-Welwitschiaceae Welwitschia de Baines
-
-Valerianaceae Jatamansi
-
-Thymelaeaceae (Aquilariaceae) Bois d’Agar
-
-Trochodendraceae (Tetracentraceae)
+Sarracenia rubra ssp. jonesii
 
 Annexe I
 
 Commerce international des espèces de faune
 et de flore sauvages menacées d'extinction – conv.
 
-ZAMIACEAE spp. = 744 #1
+Taxus wallichiana #2
 
-Welwitschia mirabilis = 743 #1
+Taxus sumatrana
+et les taxons infraspécifiques de cette espèce #2
+
+et les taxons infraspécifiques de cette espèce #2
+
+Annexe II
+
+150
+
+Welwitschiaceae Welwitschia de Baines
+
+Valerianaceae Jatamansi
+
+Trochodendraceae (Tetracentraceae)
+
+Welwitschia mirabilis #1
 
 Nardostachys grandiflora #2
 
 Gyrinops spp. #1
 
 Gonystylus spp. #1
+Ramin
 
 Aquilaria spp. #1
+Bois d’aigle de Malacca
 
-Annexe II
+Thymelaeaceae (Aquilariaceae) Bois d’Agar, ramin
+
+Annexe I
+
+Protection de la nature et du paysage
 
 Tetracentron sinense #1 (Népal)
 
@@ -7378,9 +6808,9 @@ Annexe III
 
 0.453
 
-152
+151
 
-Zygophyllaceae Lignum-vitae, Gaïac
+Zygophyllaceae
 
 Zingiberaceae
 
@@ -7392,13 +6822,20 @@ Chigua spp.
 
 Ceratozamia spp.
 
+Zamiaceae
+
 Annexe I
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Guaiacum spp. #2
+Gaïac
 
 Hedychium philippinense #1
+
+ZAMIACEAE spp. #1
+Cycadales
 
 Annexe II
 
@@ -7408,10 +6845,9 @@ Annexe III
 
 0.453
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
 0.453
+
+Protection de la nature et du paysage
 
 Annexe IV
 
@@ -7454,14 +6890,15 @@ délivrant le permis d’exportation)
 *
 **
 
+152
+
 Indiquer le type de produit.
 Rayer la mention inutile.
 
-153
-
 0.453
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Description du (des) spécimen(s) ou partie(s) ou produit(s) du (des) spécimen(s), y
 compris toute marque apposée:
@@ -7502,8 +6939,6 @@ Cachets des autorités ayant procédé à l’inspection:
 a)
 *
 
-154
-
 à l’exportation
 
 b)
@@ -7513,12 +6948,13 @@ b)
 Ce cachet rend ce permis inutilisable à toute fin commerciale ultérieure et ce permis sera
 remis à l’organe de gestion
 
+153
+
 0.453
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
-Champ d’application de la convention le 8 septembre 200634
+Champ d’application de la convention le 15 mai 200934
 Etats parties
 
 Ratification
@@ -7534,6 +6970,7 @@ Allemagne*
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
+Arménie
 Australie
 Autriche*
 Azerbaïdjan
@@ -7546,6 +6983,7 @@ Belize
 Bénin
 Bhoutan
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
 Brunéi
@@ -7561,8 +6999,6 @@ Chine
 Hong Konga
 Macaob
 Chypre
-Colombie
-Comores
 
 30 octobre
 15 juillet
@@ -7572,6 +7008,7 @@ Comores
 8 juillet
 12 mars
 8 janvier
+23 octobre
 29 juillet
 27 janvier
 23 novembre
@@ -7584,6 +7021,7 @@ Comores
 28 février
 15 août
 6 juillet
+21 janvier
 14 novembre
 6 août
 4 mai
@@ -7599,10 +7037,10 @@ Comores
 9 juin
 6 décembre
 18 octobre
-31 août
-23 novembre
 
 34
+
+154
 
 Entrée en vigueur
 
@@ -7614,6 +7052,7 @@ Entrée en vigueur
 1997 A
 1996 A
 1981
+2008 A
 1976
 1982 A
 1998 A
@@ -7626,6 +7065,7 @@ Entrée en vigueur
 1984 A
 2002 A
 1979
+2009 A
 1977 A
 1975
 1990 A
@@ -7641,8 +7081,6 @@ Entrée en vigueur
 1997
 1999
 1974
-1981
-1994 A
 
 28 janvier
 13 octobre
@@ -7652,6 +7090,7 @@ Entrée en vigueur
 6 octobre
 10 juin
 8 avril
+21 janvier
 27 octobre
 27 avril
 21 février
@@ -7664,6 +7103,7 @@ Entrée en vigueur
 28 mai
 13 novembre
 4 octobre
+21 avril
 12 février
 4 novembre
 2 août
@@ -7679,8 +7119,9 @@ Entrée en vigueur
 1er juillet
 20 décembre
 1er juillet
-29 novembre
-21 février
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 1986
 1975
@@ -7690,6 +7131,7 @@ Entrée en vigueur
 1997
 1996
 1981
+2009
 1976
 1982
 1999
@@ -7702,6 +7144,7 @@ Entrée en vigueur
 1984
 2002
 1979
+2009
 1978
 1975
 1990
@@ -7717,17 +7160,11 @@ Entrée en vigueur
 1997
 1999
 1975
-1981
-1995
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-155
 
 0.453
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
 
 Etats parties
 
@@ -7736,6 +7173,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)*
@@ -7775,12 +7214,9 @@ Honduras
 Hongrie
 Inde
 Indonésie*
-Iran
-Irlande*
-Islande*
-Israël
-Italie*
 
+31 août
+23 novembre
 31 janvier
 20 juillet
 9 juillet
@@ -7820,16 +7256,11 @@ Italie*
 29 mai
 20 juillet
 28 décembre
-3 août
-8 janvier
-3 janvier
-18 décembre
-2 octobre
-
-156
 
 Entrée en vigueur
 
+1981
+1994 A
 1983 A
 1976 A
 1993 A
@@ -7869,12 +7300,9 @@ Entrée en vigueur
 1985 A
 1976
 1978 A
-1976
-2002
-2000 A
-1979
-1979
 
+29 novembre
+21 février
 1er mai
 18 octobre
 7 octobre
@@ -7914,12 +7342,9 @@ Entrée en vigueur
 27 août
 18 octobre
 28 mars
-1er novembre
-8 avril
-2 avril
-17 mars
-31 décembre
 
+1981
+1995
 1983
 1976
 1993
@@ -7959,16 +7384,12 @@ Entrée en vigueur
 1985
 1976
 1979
-1976
-2002
-2000
-1980
-1979
+
+155
 
 0.453
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Etats parties
 
@@ -7977,11 +7398,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iran
+Irlande*
+Islande*
+Israël
+Italie*
 Jamaïque
 Japon*
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Koweït*
 Laos
 Lesotho
@@ -8004,6 +7431,7 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie*
@@ -8012,20 +7440,18 @@ Nicaragua
 Niger
 Nigéria
 Norvège*
-Nouvelle-Zélandec
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos*
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+3 août
+8 janvier
+3 janvier
+18 décembre
+2 octobre
 23 avril
 6 août
 14 décembre
 20 janvier
 13 décembre
+4 juin
 12 août
 1er mars
 1er octobre
@@ -8048,6 +7474,7 @@ Paraguay
 29 mars
 19 avril
 5 janvier
+26 mars
 25 mars
 13 juin
 18 décembre
@@ -8056,22 +7483,22 @@ Paraguay
 8 septembre
 9 mai
 27 juillet
-10 mai
-18 juillet
-10 juillet
-20 avril
-16 avril
-17 août
-12 décembre
-15 novembre
+
+156
 
 Entrée en vigueur
 
+1976
+2002
+2000 A
+1979
+1979
 1997 A
 1980
 1978 A
 2000 A
 1978
+2007 A
 2002
 2004 A
 2003
@@ -8094,6 +7521,7 @@ Entrée en vigueur
 2001 A
 1978 A
 1996 A
+2007 S
 1981 A
 1997 A
 1990 A
@@ -8102,20 +7530,18 @@ Entrée en vigueur
 1975
 1974
 1976
-1989 A
-1991 A
-1997 A
-1976 A
-2004 A
-1978
-1975 A
-1976
 
+1er novembre
+8 avril
+2 avril
+17 mars
+31 décembre
 22 juillet
 4 novembre
 14 mars
 19 avril
 13 mars
+2 septembre
 10 novembre
 30 mai
 30 décembre
@@ -8138,6 +7564,7 @@ Entrée en vigueur
 27 juin
 18 juillet
 4 avril
+3 juin
 23 juin
 11 septembre
 18 mars
@@ -8146,20 +7573,18 @@ Entrée en vigueur
 7 décembre
 1er juillet
 25 octobre
-8 août
-16 octobre
-8 octobre
-19 juillet
-15 juillet
-15 novembre
-11 mars
-13 février
 
+1976
+2002
+2000
+1980
+1979
 1997
 1980
 1979
 2000
 1979
+2007
 2002
 2004
 2003
@@ -8182,6 +7607,7 @@ Entrée en vigueur
 2001
 1978
 1996
+2006
 1981
 1997
 1991
@@ -8190,27 +7616,39 @@ Entrée en vigueur
 1975
 1975
 1976
-1989
-1991
-1997
-1976
-2004
-1978
-1976
-1977
-157
 
 0.453
 
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
 Etats parties
 
-Protection de la nature et du paysage
+Entrée en vigueur
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Nouvelle-Zélandec
+10 mai
+Oman
+19 mars
+Ouganda
+18 juillet
+Ouzbékistan
+10 juillet
+Pakistan
+20 avril
+Palaos*
+16 avril
+Panama
+17 août
+Papouasie-Nouvelle-Guinée
+12 décembre
+Paraguay
+15 novembre
 Pays-Bas*
 Antilles néerlandaises
 7 avril
@@ -8266,32 +7704,36 @@ l’Océan Indien
 2 août
 Russie*
 9 septembre
-Rwanda
-20 octobre
-Saint-Kitts-et-Nevis
-14 février
-Sainte-Lucie
-15 décembre
-Saint-Marin
-22 juillet
-Saint-Vincent-et-les
-Grenadines*
-30 novembre
-Samoa
-9 novembre
-Sao Tomé-et-Principe
-9 août
-Sénégal
-5 août
-Serbie
-27 février
-Seychelles
-8 février
-Sierra Leone
-28 octobre
-158
 
-Entrée en vigueur
+1989 A
+2008 A
+1991 A
+1997 A
+1976 A
+2004 A
+1978
+1975 A
+1976
+
+8 août
+17 juin
+16 octobre
+8 octobre
+19 juillet
+15 juillet
+15 novembre
+11 mars
+13 février
+
+1989
+2008
+1991
+1997
+1976
+2004
+1978
+1976
+1977
 
 1999
 1994
@@ -8376,53 +7818,18 @@ Entrée en vigueur
 
 1976 A
 1976
-1980 A
-1994 A
-1982 A
-2005 A
 
 31 octobre
 9 décembre
-18 janvier
-15 mai
-15 mars
-20 octobre
 
 1976
 1976
-1981
-1994
-1983
-2005
 
-1988 A
-2004 A
-2001 A
-1977 A
-2002 A
-1977 A
-1994 A
-
-28 février
-7 février
-7 novembre
-3 novembre
-28 mai
-9 mai
-26 janvier
-
-1989
-2005
-2001
-1977
-2002
-1977
-1995
+157
 
 0.453
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 Etats parties
 
@@ -8431,6 +7838,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Rwanda
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Marin
+Saint-Vincent-et-les
+Grenadines*
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
 Singapour
 Slovaquie*
 Slovénie
@@ -8454,10 +7874,35 @@ Uruguay
 Vanuatu
 Venezuela
 Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+20 octobre
+14 février
+15 décembre
+22 juillet
+
+1980 A
+1994 A
+1982 A
+2005 A
+
+18 janvier
+15 mai
+15 mars
+20 octobre
+
+1981
+1994
+1983
+2005
+
+30 novembre
+26 mars
+9 novembre
+9 août
+5 août
+27 février
+8 février
+28 octobre
 30 novembre
 2 mars
 24 janvier
@@ -8481,20 +7926,15 @@ Zimbabwe
 17 juillet
 24 octobre
 20 janvier
-5 mai
-24 novembre
-19 mai
 
-*
-
-a
-
-b
-
-c
-
-Entrée en vigueur
-
+1988 A
+2007 A
+2004 A
+2001 A
+1977 A
+2002 A
+1977 A
+1994 A
 1986 A
 1993 S
 2000 A
@@ -8518,10 +7958,15 @@ Entrée en vigueur
 1989 A
 1977
 1994 A
-1997 A
-1980 A
-1981 A
 
+28 février
+24 juin
+7 février
+7 novembre
+3 novembre
+28 mai
+9 mai
+26 janvier
 28 février
 1er janvier
 23 avril
@@ -8545,10 +7990,15 @@ Entrée en vigueur
 15 octobre
 22 janvier
 20 avril
-3 août
-22 février
-17 août
 
+1989
+2007
+2005
+2001
+1977
+2002
+1977
+1995
 1987
 1993
 2000
@@ -8572,6 +8022,49 @@ Entrée en vigueur
 1989
 1978
 1994
+
+158
+
+Entrée en vigueur
+
+0.453
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Yémen
+Zambie
+Zimbabwe
+
+5 mai
+24 novembre
+19 mai
+
+*
+
+a
+
+b
+
+c
+
+Entrée en vigueur
+
+1997 A
+1980 A
+1981 A
+
+3 août
+22 février
+17 août
+
 1997
 1981
 1981
@@ -8593,14 +8086,8 @@ En vertu de la déclaration chinoise du 22 nov. 1999, la convention est égaleme
 à la RAS Macao à partir du 20 déc. 1999.
 La convention n’est pas applicable à Tokelau.
 
-159
-
-0.453
-
-Protection de la nature et du paysage
-
 Champ d’application de l’amendement à la convention
-le 30 mai 2005
+le 15 mai 2009
 Etats parties
 
 Ratification
@@ -8614,6 +8101,7 @@ Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -8621,7 +8109,91 @@ Barbade
 Bélarus
 Belgique
 Belize
+Bosnie et Herzégovine
 Botswana
+
+1er octobre
+27 juin
+7 mai
+8 juillet
+12 mars
+17 mai
+23 octobre
+1er juillet
+16 mars
+23 novembre
+9 décembre
+10 août
+3 octobre
+19 août
+21 janvier
+19 novembre
+
+Entrée en vigueur
+
+1982
+2003
+1980
+1997
+1996
+2001
+2008
+1986
+1984
+1998
+1992
+1995
+1983
+1986
+2009
+1980
+
+13 avril
+25 septembre
+13 avril
+6 octobre
+10 juin
+16 juillet
+21 janvier
+13 avril
+13 avril
+21 février
+9 mars
+8 novembre
+13 avril
+13 avril
+21 avril
+13 avril
+
+1987
+2003
+1987
+1997
+1996
+2001
+2009
+1987
+1987
+1999
+1993
+1995
+1987
+1987
+2009
+1987
+159
+
+0.453
+
+Protection de la nature et du paysage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Bhoutan
 Brésil
 Brunéi
@@ -8635,6 +8207,8 @@ Chine
 Hong Kong
 Macao
 Chypre
+Cap-Vert
+Colombie
 Comores
 Corée (Sud)
 Croatie
@@ -8648,187 +8222,6 @@ El Salvador
 Emirats arabes unis
 Equateur
 Erythrée
-
-1er octobre
-27 juin
-7 mai
-8 juillet
-12 mars
-17 mai
-1er juillet
-16 mars
-23 novembre
-9 décembre
-10 août
-3 octobre
-19 août
-19 novembre
-15 août
-21 novembre
-4 mai
-16 janvier
-13 octobre
-8 août
-4 juillet
-30 janvier
-18 novembre
-5 décembre
-9 juin
-6 décembre
-20 août
-23 novembre
-9 juillet
-14 mars
-21 novembre
-20 avril
-25 février
-7 février
-4 août
-28 mars
-30 avril
-8 février
-13 mai
-24 octobre
-
-160
-
-Entrée en vigueur
-
-1982
-2003
-1980
-1997
-1996
-2001
-1986
-1984
-1998
-1992
-1995
-1983
-1986
-1980
-2002
-1985
-1990
-1991
-1989
-1988
-1997
-1980
-1982
-1997
-1997
-1999
-1986
-1994
-1993
-2000
-1994
-1990
-1981
-1992
-1995
-1983
-1987
-1990
-1988
-1994
-
-13 avril
-25 septembre
-13 avril
-6 octobre
-10 juin
-16 juillet
-13 avril
-13 avril
-21 février
-9 mars
-8 novembre
-13 avril
-13 avril
-13 avril
-13 novembre
-13 avril
-2 août
-16 avril
-11 janvier
-6 novembre
-2 octobre
-13 avril
-13 avril
-3 février
-1er juillet
-20 décembre
-13 avril
-21 février
-7 octobre
-12 juin
-19 février
-19 juillet
-13 avril
-7 mai
-2 novembre
-13 avril
-29 juillet
-9 mai
-12 juillet
-22 janvier
-
-1987
-2003
-1987
-1997
-1996
-2001
-1987
-1987
-1999
-1993
-1995
-1987
-1987
-1987
-2002
-1987
-1990
-1991
-1990
-1988
-1997
-1987
-1987
-1998
-1997
-1999
-1987
-1995
-1993
-2000
-1995
-1990
-1987
-1992
-1995
-1987
-1987
-1990
-1988
-1995
-
-0.453
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
 Estonie
 Etats-Unis
 Ethiopie
@@ -8845,6 +8238,203 @@ Guyane
 Hongrie
 Inde
 Indonésie
+
+15 août
+21 novembre
+4 mai
+16 janvier
+13 octobre
+8 août
+4 juillet
+30 janvier
+18 novembre
+5 décembre
+9 juin
+6 décembre
+20 août
+10 août
+22 décembre
+23 novembre
+9 juillet
+14 mars
+21 novembre
+20 avril
+25 février
+7 février
+4 août
+28 mars
+30 avril
+8 février
+13 mai
+24 octobre
+22 juillet
+23 octobre
+5 avril
+30 septembre
+5 avril
+18 août
+13 février
+13 septembre
+8 octobre
+30 août
+16 mai
+10 mars
+22 avril
+19 avril
+5 février
+12 février
+
+160
+
+Entrée en vigueur
+
+2002
+1985
+1990
+1991
+1989
+1988
+1997
+1980
+1982
+1997
+1997
+1999
+1986
+2005
+2006
+1994
+1993
+2000
+1994
+1990
+1981
+1992
+1995
+1983
+1987
+1990
+1988
+1994
+1992
+1980
+1989
+1997
+1983
+1989
+1989
+1996
+1992
+1999
+1990
+1992
+1987
+2005
+1980
+1987
+
+13 novembre
+13 avril
+2 août
+16 avril
+11 janvier
+6 novembre
+2 octobre
+13 avril
+13 avril
+3 février
+1er juillet
+20 décembre
+13 avril
+8 novembre
+21 novembre
+21 février
+7 octobre
+12 juin
+19 février
+19 juillet
+13 avril
+7 mai
+2 novembre
+13 avril
+29 juillet
+9 mai
+12 juillet
+22 janvier
+20 octobre
+13 avril
+4 juillet
+29 décembre
+13 avril
+17 octobre
+14 mai
+12 décembre
+6 janvier
+28 novembre
+14 août
+8 juin
+21 juin
+18 juin
+13 avril
+13 avril
+
+2002
+1987
+1990
+1991
+1990
+1988
+1997
+1987
+1987
+1998
+1997
+1999
+1987
+2005
+2006
+1995
+1993
+2000
+1995
+1990
+1987
+1992
+1995
+1987
+1987
+1990
+1988
+1995
+1992
+1987
+1989
+1997
+1987
+1989
+1989
+1996
+1993
+1999
+1990
+1992
+1987
+2005
+1987
+1987
+
+0.453
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Iran
 Irlande
 Islande
@@ -8854,6 +8444,7 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Koweït
 Laos
 Lesotho
@@ -8872,23 +8463,22 @@ Mauritanie
 Mexique
 Moldova
 Monaco
+Mongolie
+Monténégro
+Myanmar
+Namibie
+Népal
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
 
-22 juillet
-23 octobre
-5 avril
-30 septembre
-5 avril
-18 août
-13 février
-13 septembre
-8 octobre
-30 août
-16 mai
-10 mars
-22 avril
-19 avril
-5 février
-12 février
 13 septembre
 8 janvier
 3 janvier
@@ -8898,6 +8488,7 @@ Monaco
 15 septembre
 20 janvier
 25 novembre
+4 juin
 12 août
 1er mars
 1er octobre
@@ -8916,25 +8507,24 @@ Monaco
 2 juillet
 29 mars
 23 mars
+5 janvier
+26 mars
+13 juin
+18 décembre
+21 octobre
+8 avril
+11 mars
+18 décembre
+10 mai
+19 mars
+18 juillet
+10 juillet
+2 juillet
+16 avril
+28 octobre
 
 Entrée en vigueur
 
-1992
-1980
-1989
-1997
-1983
-1989
-1989
-1996
-1992
-1999
-1990
-1992
-1987
-2005
-1980
-1987
 1988
 2002
 2000
@@ -8944,6 +8534,7 @@ Entrée en vigueur
 1982
 2000
 1982
+2007
 2002
 2004
 2003
@@ -8962,23 +8553,22 @@ Entrée en vigueur
 1991
 2001
 1987
+1996
+2007 S
+1997
+1990
+1982
+1983
+1985
+1979
+1989
+2008
+1991
+1997
+1981
+2004
+1983
 
-20 octobre
-13 avril
-4 juillet
-29 décembre
-13 avril
-17 octobre
-14 mai
-12 décembre
-6 janvier
-28 novembre
-14 août
-8 juin
-21 juin
-18 juin
-13 avril
-13 avril
 12 novembre
 8 avril
 2 avril
@@ -8988,6 +8578,7 @@ Entrée en vigueur
 13 avril
 19 avril
 13 avril
+2 septembre
 10 novembre
 30 mai
 30 décembre
@@ -9006,23 +8597,22 @@ Entrée en vigueur
 30 septembre
 27 juin
 22 mai
+4 avril
+3 juin
+11 septembre
+18 mars
+13 avril
+13 avril
+13 avril
+13 avril
+8 août
+17 juin
+16 octobre
+8 octobre
+13 avril
+15 juillet
+13 avril
 
-1992
-1987
-1989
-1997
-1987
-1989
-1989
-1996
-1993
-1999
-1990
-1992
-1987
-2005
-1987
-1987
 1988
 2002
 2000
@@ -9032,6 +8622,7 @@ Entrée en vigueur
 1987
 2000
 1987
+2007
 2002
 2004
 2003
@@ -9050,6 +8641,21 @@ Entrée en vigueur
 1991
 2001
 1987
+1996
+2006
+1997
+1991
+1987
+1987
+1987
+1987
+1989
+2008
+1991
+1997
+1987
+2004
+1987
 161
 
 0.453
@@ -9063,19 +8669,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mongolie
-Myanmar
-Namibie
-Népal
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
@@ -9091,7 +8684,9 @@ Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Marin
 Saint-Vincent-et-Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -9107,20 +8702,16 @@ Swaziland
 Syrie
 Tchad
 Togo
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
+Uruguay
+Vanuatu
+Vietnam
+Yémen
+Zimbabwe
 
-5 janvier
-13 juin
-18 décembre
-21 octobre
-8 avril
-11 mars
-18 décembre
-10 mai
-18 juillet
-10 juillet
-2 juillet
-16 avril
-28 octobre
 27 août
 1er juillet
 19 avril
@@ -9136,7 +8727,9 @@ Togo
 25 juin
 14 février
 9 février
+22 juillet
 30 novembre
+26 mars
 9 novembre
 9 août
 29 janvier
@@ -9152,24 +8745,20 @@ Togo
 30 avril
 2 février
 5 janvier
+17 mai
+23 novembre
+23 septembre
+30 décembre
+21 décembre
+17 juillet
+20 janvier
+5 mai
+14 juillet
 
 162
 
 Entrée en vigueur
 
-1996
-1997
-1990
-1982
-1983
-1985
-1979
-1989
-1991
-1997
-1981
-2004
-1983
 1987
 1988
 1984
@@ -9185,7 +8774,9 @@ Entrée en vigueur
 1987
 1994
 1999
+2005
 1988
+2007
 2004
 2001
 1987
@@ -9201,20 +8792,16 @@ Entrée en vigueur
 2003
 1989
 1981
+1984
+1982
+1996
+1999
+1984
+1989
+1994
+1997
+1981
 
-4 avril
-11 septembre
-18 mars
-13 avril
-13 avril
-13 avril
-13 avril
-8 août
-16 octobre
-8 octobre
-13 avril
-15 juillet
-13 avril
 26 octobre
 30 août
 13 avril
@@ -9230,7 +8817,9 @@ Entrée en vigueur
 24 août
 15 mai
 10 avril
+20 octobre
 28 février
+24 juin
 7 février
 7 novembre
 13 avril
@@ -9246,20 +8835,16 @@ Entrée en vigueur
 29 juillet
 3 mai
 13 avril
+13 avril
+13 avril
+22 décembre
+29 mars
+13 avril
+15 octobre
+20 avril
+3 août
+13 avril
 
-1996
-1997
-1991
-1987
-1987
-1987
-1987
-1989
-1991
-1997
-1987
-2004
-1987
 1987
 1988
 1987
@@ -9275,7 +8860,9 @@ Entrée en vigueur
 1987
 1994
 1999
+2005
 1989
+2007
 2005
 2001
 1987
@@ -9291,61 +8878,6 @@ Entrée en vigueur
 2003
 1989
 1987
-
-0.453
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
-Uruguay
-Vanuatu
-Vietnam
-Yémen
-Zimbabwe
-
-17 mai
-23 novembre
-23 septembre
-30 décembre
-21 décembre
-17 juillet
-20 janvier
-5 mai
-14 juillet
-
-Entrée en vigueur
-
-1984
-1982
-1996
-1999
-1984
-1989
-1994
-1997
-1981
-
-13 avril
-13 avril
-22 décembre
-29 mars
-13 avril
-15 octobre
-20 avril
-3 août
-13 avril
-
 1987
 1987
 1996
@@ -9356,15 +8888,15 @@ Entrée en vigueur
 1997
 1987
 
-163
-
 0.453
 
-Protection de la nature et du paysage
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+Réserves
 
 Annexe I
 
-Réserves
 FAUNA
 Mammalia
 CARNIVORA
@@ -9437,14 +8969,15 @@ Amphibia
 ANURA
 Microhylidae
 
+1
+
 Le taxon concerné est traité selon l’annexe II.
 
-164
+163
 
 0.453
 
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
+Protection de la nature et du paysage
 
 FLORA
 CACTACEAE
@@ -9476,12 +9009,6 @@ Suisse
 Le taxon concerné est traité selon l’annexe II.
 Cette réserve ne vaut cependant pas pour l’espèce Discocactus horstii.
 
-165
-
-0.453
-
-Protection de la nature et du paysage
-
 Annexe II
 Suisse
 Par lettre du 23 décembre 2004, la Suisse a formulé une réserve à l’égard de l’espèce
@@ -9499,6 +9026,8 @@ Suisse
 
 PSITTACIFORMES
 Psittacidae
+
+164
 
 Toutes les espèces – 110,
 à l’exception de:
@@ -9527,6 +9056,15 @@ Suisse
 Suisse
 Suisse
 Suisse
+Suisse
+
+0.453
+
+Commerce international des espèces de faune
+et de flore sauvages menacées d'extinction – conv.
+
+APODIFORMES
+Trochilidae
 
 Trochilidae spp.*
 
@@ -9544,28 +9082,6 @@ Phyllobates spp.
 Suisse
 Suisse
 
-Suisse
-
-APODIFORMES
-Trochilidae
-Reptilia
-SAURIA
-Lacertidae
-Amphibia
-ANURA
-Dendrobatidae
-
-166
-
-0.453
-
-Commerce international des espèces de faune
-et de flore sauvages menacées d'extinction – conv.
-
-Pisces
-CYPRINIFORMES
-Cyprinidae
-
 Caecobarbus geertsi
 
 Suisse
@@ -9574,14 +9090,18 @@ Taxus wallichiana = 436 # 8
 
 Suisse
 
+Reptilia
+SAURIA
+Lacertidae
+Amphibia
+ANURA
+Dendrobatidae
+Pisces
+CYPRINIFORMES
+Cyprinidae
+
 Flora
 Taxaceae
-
-167
-
-0.453
-
-Protection de la nature et du paysage
 
 Annexe III
 
@@ -9589,4 +9109,10 @@ Suisse
 Par note du 26 février 1987, la Suisse a formulé une réserve à l’égard de l’espèce
 Psittacula krameri (Annexe III/Ghana). Cette réserve a pris effet le 20 mars 1987.
 
-168
+165
+
+0.453
+
+166
+
+Protection de la nature et du paysage
