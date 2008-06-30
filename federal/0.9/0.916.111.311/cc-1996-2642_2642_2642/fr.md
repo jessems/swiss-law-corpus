@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20070701-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2007)
+(Etat le 1er juillet 2008)
 
 Préambule
 Les signataires du présent Accord,
@@ -914,7 +914,7 @@ Ac. international sur les céréales
 
 Annexe de la Convention sur le commerce des céréales de 1995
 
-Voix des membres conformément à l'art. 11
+Voix des membres conformément à l’art. 11
 (du 1er juillet 1995 au 30 juin 1998)
 Section A
 Afrique du sud
@@ -2219,8 +2219,9 @@ de toute nouvelle convention.
 
 RO 1996 2643
 Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
-13/14 juin 2005 (RO 2005 2597) et jusqu’au 30 juin 2008 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349).
+13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2008 par la D du Conseil
+international des céréales du 11 juin 2007 (RO 2007 3349) et jusqu’au 30 juin 2009 par la
+D du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763).
 
 Ac. international sur les céréales
 
