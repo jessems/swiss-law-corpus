@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Bundesgesetz vom 9. Oktober 1992 über den Schutz von Topographien von Halbleitererzeugnissen (Topographiengesetz, ToG)"
 short: "ToG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20070101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Halbleitererzeugnissen
 231.2
 
 (Topographiengesetz, ToG)
-vom 9. Oktober 1992 (Stand am 13. Juni 2006)
+vom 9. Oktober 1992 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,
@@ -102,7 +102,7 @@ die Topographie nachzubilden, gleichviel mit welchen Mitteln oder in welcher For
 b.
 
 die Topographie oder nachgebildete Ausführungen der Topographie in Verkehr zu bringen, anzubieten, zu veräussern, zu vermieten, zu verleihen oder
-sonst wie zu verbreiten oder zu diesen Zwecken einzuführen.
+sonstwie zu verbreiten oder zu diesen Zwecken ein-, aus- oder durchzuführen.3
 
 Art. 6
 
@@ -127,16 +127,22 @@ Gutgläubiger Erwerb
 1 In gutem Glauben erworbene Halbleitererzeugnisse, die eine unrechtmässig nach-
 
 gebildete Topographie enthalten, dürfen weiterverbreitet werden.
-2 Der Hersteller oder die Herstellerin hat Anspruch auf eine angemessene Vergü-
 
-tung. Im Streitfall entscheidet das Gericht über das Bestehen des Anspruchs und die
-Höhe der Vergütung.
+3
 
 2
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
 
 Topographiengesetz
 
 231.2
+
+2 Der Hersteller oder die Herstellerin hat Anspruch auf eine angemessene Vergü-
+
+tung. Im Streitfall entscheidet das Gericht über das Bestehen des Anspruchs und die
+Höhe der Vergütung.
 
 4. Abschnitt: Schutzdauer
 Art. 9
@@ -160,17 +166,21 @@ Zivilrechtlicher Schutz
 
 1 Der zivilrechtliche Schutz der Topographie richtet sich nach den Artikeln 61–66
 
-des Urheberrechtsgesetzes vom 9. Oktober 19923.
+des Urheberrechtsgesetzes vom 9. Oktober 19924.
 2 Die Einziehung nach Artikel 63 des vorgenannten Gesetzes gilt nicht für gutgläu-
 
 big erworbene Halbleitererzeugnisse (Art. 8).
 Art. 11
 
-Strafbestimmungen4
+Strafbestimmungen
 
-1 Auf Antrag der in ihren Rechten verletzten Person wird mit Gefängnis bis zu
+1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
 
-einem Jahr oder mit Busse bestraft, wer vorsätzlich und unrechtmässig;
+einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:5
+
+4
+5
+
 a.
 
 mit irgendwelchen Mitteln oder in irgendwelcher Form eine Topographie
@@ -181,41 +191,39 @@ b.
 eine Topographie oder nachgebildete Ausführungen einer Topographie in
 Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonst wie verbreitet oder zu diesen Zwecken einführt;
 
-c.
-
-sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz
-befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten Gegenstände anzugeben.
-
-2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird vom Amtes wegen
-
-verfolgt. Die Strafe ist Gefängnis und Busse bis zu 100 000 Franken.
-
-3
-4
-
 SR 231.1
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
 
 3
 
 231.2
-Art. 12
 
 Urheberrecht
 
+c.
+
+sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz
+befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr
+gebracht worden sind, anzugeben.6
+
+2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
+
+verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
+Freiheitsstrafe ist eine Geldstrafe zu verbinden.7
+Art. 128
+
 Hilfeleistung durch die Zollverwaltung
 
-Die Hilfeleistung durch die Zollverwaltung richtet sich nach den Artikeln 75–77 des
-Urheberrechtsgesetzes vom 9. Oktober 19925.
+Die Hilfeleistung durch die Zollverwaltung richtet sich nach den Artikeln 75–77h
+des Urheberrechtsgesetzes vom 9. Oktober 19929.
 
 2. Kapitel: Das Register
 Art. 13
 
 Zuständigkeit
 
-Das Eidgenössische Institut für Geistiges Eigentum (Institut)6 führt das Register
+Das Eidgenössische Institut für Geistiges Eigentum (Institut)10 führt das Register
 über die Topographien.
 Art. 14
 
@@ -245,7 +253,31 @@ ergibt.
 3 Eine Topographie gilt als angemeldet, sobald die Anmeldegebühr bezahlt ist und
 
 alle Unterlagen nach Absatz 1 eingereicht worden sind.
+
+6
+7
+8
+9
+10
+
+4
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551 2567; BBl 2006 1).
+SR 231.1
+Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03). Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+
+Topographiengesetz
+
 Art. 15
+
+231.2
 
 Eintragung und Löschung
 
@@ -268,22 +300,7 @@ Art. 16
 
 Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen
 Einsicht nehmen und über den Inhalt der Dokumente Auskünfte einholen.
-
-5
-6
-
-4
-
-SR 231.1
-Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03). Diese Änd. ist im ganzen Erlass
-berücksichtigt.
-
-Topographiengesetz
-
-Art. 16a7
-
-231.2
+Art. 16a11
 
 Elektronischer Behördenverkehr
 
@@ -302,12 +319,26 @@ Institut kann seine Datenbestände insbesondere im elektronischen Abrufverfahren
 
 elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich
 elektronisch veröffentlicht werden.
-Art. 178
+Art. 1712
 
 3. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 18
 Der Bundesrat erlässt die Ausführungsbestimmungen.
+
+11
+12
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+5
+
+231.2
+
+Urheberrecht
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 19
@@ -334,30 +365,16 @@ bisherigen Recht wirksam.
 nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
 Rechte, die durch dieses Gesetz geschaffen werden.
 
-7
-8
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
-Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-
-5
-
-231.2
-
-Urheberrecht
-
 3. Abschnitt: Referendum und Inkrafttreten
 Art. 21
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 19929 in Kraft.
+2 Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 199213 in Kraft.
 
-Datum des Inkrafttretens:10 1. Juli 1993
+Datum des Inkrafttretens:14 1. Juli 1993
 Art. 17: 1. Januar 1994
 
-9
-10
+13
+14
 
 6
 
