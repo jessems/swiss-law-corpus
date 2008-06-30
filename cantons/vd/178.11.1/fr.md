@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "178.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 juin 2004 sur le notariat"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/98876/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/98885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19355"
 format: "pdf"
 ---
 
-Adopté le 16.12.2004, entrée en vigueur le 01.01.2005 - Etat au 01.06.2006 (en vigueur)
+Adopté le 16.12.2004, entrée en vigueur le 01.01.2005 - Etat au 01.07.2008 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 29 juin 2004 sur le notariat
@@ -94,11 +94,11 @@ Le candidat à l'entrée en stage doit produire en personne auprès du départem
 – un extrait du registre des poursuites de son domicile;
 – une déclaration d'un notaire habilité à former des stagiaires certifiant son entrée en stage;
 – une licence en droit (« master ») délivrée par une université suisse;
-– une attestation démontrant que le candidat a accompli une formation dans les matières prévues par l'article 6 du présent
-règlement;
-– une attestation établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une faculté de droit d'une
-université suisse ou qu'il a exercé une activité juridique agréée par le département pendant deux ans dans les cinq ans
-précédant l'entrée en stage.
+– une attestation démontrant que le candidat a accompli une formation dans les matières prévues par l'article 6 du
+présent règlement;
+– une attestation établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une faculté de droit
+d'une université suisse ou qu'il a exercé une activité juridique agréée par le département pendant deux ans dans
+les cinq ans précédant l'entrée en stage.
 2
 
 Le département vérifie que le candidat remplit les conditions posées par la loi Aet le règlement. Il délivre un certificat
@@ -109,14 +109,13 @@ d'entrée en stage.
 R. d'applic. LNo
 
 Art. 5
-Activités juridiques agréées (art. 21 LNo) 1
+Activités juridiques agréées (art. 21 LNo) 1, 2
 1
 Les activités juridiques qui figurent sur la liste tenue par le département permettent l'entrée en stage.
 2
 
-Pour les activités ne figurant pas sur la liste, le candidat peut soumettre une demande d'agrément motivée au département.
-Celui-ci consulte l'Association des notaires vaudois. Seules les activités présentant un lien étroit avec le notariat peuvent
-être agréées.
+Le département peut agréer une activité ne figurant pas sur la liste sur requête d'un candidat au moment du dépôt de la
+demande d'entrée en stage ou préalablement à celle-ci. Le département informe l'Association des notaires vaudois.
 3
 
 Une activité juridique agréée ne sera prise en compte que si elle est exercée au moins à mi-temps. Si l'activité n'est pas
@@ -124,34 +123,35 @@ exercée à plein temps, elle sera comptée prorata temporis pour correspondre �
 l'article 21 de la loi A. La totalité de l'activité doit dans tous les cas avoir été exercée dans les cinq ans précédant l'entrée en
 stage.
 Art. 6
-Matières utiles à la profession (art. 21, al. 2 LNo)
+Matières utiles à la profession (art. 21, al. 2 LNo) 2
 1
-La licence en droit (" master " selon la terminologie de Bologne) autorisant l'entrée en stage doit couvrir une formation
-dans les matières suivantes du droit suisse :
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-droit des personnes et de la famille (84 heures d'enseignement par année au moins) ;
-droit des successions (42 heures au moins) ;
-droit commercial (84 heures au moins) ;
-droits réels immobiliers (42 heures au moins) ;
-droit administratif général (84 heures au moins) ;
-droit fiscal (56 heures au moins) ;
-droit international privé (56 heures au moins) ;
-droit notarial (28 heures) ;
-comptabilité (28 heures au moins).
-
+Le candidat au stage doit justifier à la fois d'un baccalauréat universitaire (bachelor) en droit suisse et d'une maîtrise
+universitaire (master) en droit suisse.
 2
 
-Ces matières doivent avoir fait l'objet d'examens universitaires, ce dont le candidat au stage doit justifier auprès du
-département.
+Le baccalauréat universitaire en droit suisse doit couvrir les matières suivantes :
+
+– droit des personnes et de la famille (84 heures d'enseignement par année au moins) ;
+– droit des successions (42 heures au moins) ;
+– droit commercial (84 heures au moins) ;
+– droits réels immobiliers (42 heures au moins) ;
+– droit administratif général (84 heures au moins) ;
+– droit fiscal (56 heures au moins) ;
+– droit international privé (56 heures au moins) ;
+– comptabilité (28 heures au moins).
+3
+La maîtrise universitaire en droit suisse doit couvrir toutes les disciplines figurant dans le programme de maîtrise en droit
+avec mention droit privé et fiscal du patrimoine, de la Faculté de droit et des sciences criminelles de l'Université de
+Lausanne.
+4
+
+Le candidat doit justifier auprès du département avoir subi des examens universitaires dans l'ensemble de ces matières.
+
+5
+
+Le département requiert le préavis de la Faculté de droit et des sciences criminelles de l'Université de Lausanne lorsque le
+candidat n'a pas subi des examens dans l'ensemble des disciplines incluses dans la maîtrise en droit avec mention droit
+privé et fiscal du patrimoine.
 Art. 7
 Programme complémentaire (art. 21, al. 3 LNo)
 1
@@ -186,25 +186,31 @@ chaque épreuve.
 – pratique du notariat;
 – devoirs généraux du notaire.
 Art. 10
-Inscription
+Inscription 2
 1
 Le président de la commission fait connaître par un avis dans la Feuille des avis officiels, au moins trois mois à l'avance,
 le jour où les examens commenceront. Il fixe le délai d'inscription.
 2
 
 Chaque candidat doit produire auprès du département les documents suivants dans le délai :
+–
+–
 
-– un certificat d'entrée en stage ;
-– une attestation sur la durée du stage délivrée par son ou ses patrons de stage ;
-– une attestation constatant qu'il a suivi les cours pratiques et théoriques organisés par l'Association des notaires vaudois
-(art. 22, al. 3 LNo A).
-3
-Le candidat doit payer le montant de la taxe d'examen, fixé à 500 francs. Le non-paiement de la taxe d'examen dans le
-délai imparti vaut retrait de l'inscription.
+un certificat d'entrée en stage ;
+une attestation sur la durée du stage satisfaisant aux exigences légales au jour de sa délivrance, par son ou ses
+patrons de stage ;
 
 178.11.1
 
 Notaires
+
+–
+
+une attestation constatant qu'il a suivi les cours pratiques et théoriques organisés par l'Association des notaires
+vaudois (art. 22, al.3 LNo A).
+3
+Le candidat doit payer le montant de la taxe d'examen, fixé à 500 francs. Le non-paiement de la taxe d'examen dans le
+délai imparti vaut retrait de l'inscription.
 4
 
 Le département transmet à la commission d'examens les candidatures remplissant les conditions fixées par la loi et le
@@ -239,7 +245,7 @@ La commission notifie la décision de réussite ou d'échec aux examens professi
 session. La décision comprend l'appréciation de chaque épreuve pour chaque candidat; elle indique la voie de recours.
 2
 
-La réussite de chaque examen est notifiée au département en vue de l'¿ventuelle délivrance d'une patente.
+La réussite de chaque examen est notifiée au département en vue de l'éventuelle délivrance d'une patente.
 
 Art. 14
 Rémunération des membres de la commission
@@ -259,8 +265,8 @@ Demande de patente
 1
 La demande de patente est adressée au département accompagnée des pièces suivantes :
 1. l'acte de capacité pour l'exercice du notariat;
-2. une attestation d'assurance responsabilité civile conclue en application de l'article 109 de la loi Aet des articles 39 à 41
-du présent règlement;
+2. une attestation d'assurance responsabilité civile conclue en application de l'article 109 de la loi Aet des articles
+39 à 41 du présent règlement;
 3. la garantie prévue à l'article 109 de la loi et à l'article 43 du présent règlement;
 4. un curriculum vitae;
 5. une indication du lieu où le notaire se propose d'ouvrir son étude principale.
@@ -292,6 +298,11 @@ Suppléance (art. 33 LNo)
 Le notaire suppléant est choisi en règle générale parmi les notaires qui ont leur étude principale dans le même district. Le
 département prend l'avis du préfet du district où se situe l'étude principale du notaire suppléé; le préfet consulte le notaire
 suppléé ou ses proches.
+
+178.11.1
+
+R. d'applic. LNo
+
 2
 
 La nomination du notaire suppléant est communiquée au préfet, qui l'annonce au notaire suppléé ou à ses proches et au
@@ -300,16 +311,9 @@ Art. 19
 Fin de la suppléance (art. 35 LNo)
 1
 Le département examine le rapport que lui remet le notaire suppléant une fois sa mission terminée.
-
-178.11.1
-
-R. d'applic. LNo
-
 2
 
-A
-
-S'il constate que le notaire suppléant s'en est acquitté conformément à la loi , il le relève de sa mission. Il publie cette
+S'il constate que le notaire suppléant s'en est acquitté conformément à la loi A, il le relève de sa mission. Il publie cette
 décision dans la Feuille des avis officiels.
 Art. 20
 Notaire successeur (art. 37 LNo)
@@ -394,6 +398,10 @@ peuvent leur être adressées arrivent à destination.
 
 Pour les mandataires, seule l'indication de la localité de domicile est obligatoire.
 
+178.11.1
+
+Notaires
+
 Art. 28
 En-tête des minutes, domicile des mandataires
 1
@@ -403,10 +411,6 @@ désignation fiscale.
 2
 
 Les expéditions électroniques y sont indiquées comme telles.
-
-178.11.1
-
-Notaires
 
 TITRE VII
 
@@ -427,7 +431,8 @@ Pièces officielles pour la légalisation (art. 64 LNo) 1
 Les autres pièces officielles permettant la légalisation par comparaison de signatures au sens de l'article 64 LNo Asont :
 a. le passeport ou la carte d'identité suisses ou étrangers;
 b. le permis de conduire suisse;
-c. la liste imprimée ou électronique des signatures autorisées des établissements soumis à la loi fédérale sur les banques;
+c. la liste imprimée ou électronique des signatures autorisées des établissements soumis à la loi fédérale sur les
+banques;
 d. tout autre document dont le caractère officiel est reconnu par le département.
 Art. 30
 Autorisations et documents non annexés à l'acte (art. 72 LNo)
@@ -485,6 +490,11 @@ Inspection du Préfet
 1
 Le préfet informe le notaire de la date et de l'heure de son inspection au moins dix jours à l'avance. Le notaire doit y
 assister personnellement. En cas de maladie ou d'empêchement majeur, le notaire peut demander le renvoi de l'inspection.
+
+178.11.1
+
+R. d'applic. LNo
+
 2
 
 S'agissant des études secondaires, le préfet du district où est située l'étude secondaire peut procéder à des inspections
@@ -498,11 +508,6 @@ membres.
 
 Elle statue en principe à huis clos. Sauf en matière disciplinaire, la Chambre peut prendre ses décisions par voie de
 circulation.
-
-178.11.1
-
-R. d'applic. LNo
-
 Art. 37
 Modération
 1
@@ -584,6 +589,10 @@ des lésés.
 
 L'office procède à un appel public aux créanciers par une publication dans la Feuille des avis officiels. Il leur impartit un
 délai de soixante jours pour annoncer leurs prétentions et produire leurs titres.
+
+178.11.1
+
+Notaires
 6
 
 A l'expiration de ce délai, il statue sur les interventions et dresse un état de collocation. Avis public est donné du dépôt de
@@ -597,10 +606,6 @@ sont irrecevables après l'échéance du délai légal.
 2
 
 Avis public est donné du dépôt de l'état de collocation rectifié.
-
-178.11.1
-
-Notaires
 
 Art. 46
 Action en contestation de l'état de collocation
@@ -650,7 +655,7 @@ TITRE X
 DISPOSITIONS TRANSITOIRES ET FINALES
 
 Art. 51
-Dispositions transitoires
+Dispositions transitoires 2
 1
 Les notaires qui sont au bénéfice d'une autorisation d'avoir un bureau de consultation au sens de l'article 33 de la loi du 10
 décembre 1956 sur le notariat Apeuvent en poursuivre l'usage et en demander la transformation en étude secondaire aux
@@ -669,8 +674,9 @@ Le candidat au stage peut se prévaloir d'une activité juridique agréée au se
 partiellement avant l'entrée en vigueur du présent règlement.
 5
 
-Une licence en droit délivrée par une université suisse avant l'entrée en vigueur de la réforme de Bologne peut être prise
-en considération pour l'entrée en stage pour autant qu'elle satisfasse aux exigences prévues par l'article 6.
+La modification de l'article 6 du 21 mai 2008 est applicable aux candidats à l'entrée en stage dès le 1er janvier 2011. Le
+candidat titulaire d'une maîtrise en droit suisse ou d'une licence en droit suisse délivrée avant la modifaction de
+l'article 6 du 21 mai 2008 doit démontrer qu'il satisfait aux exigences posées par cet article.
 6
 
 Les notaires disposent d'un délai d'un an pour se conformer à l'article 29. Pendant ce délai, ils peuvent utiliser le papier
@@ -685,47 +691,194 @@ Entrée en vigueur
 Le Département des institutions et des relations extérieures est chargé de l'exécution du présent règlement qui entre en
 vigueur le 1er janvier 2005.
 
-Retour
+PLAN COMPTABLE DE BASE
 
-Table des matières > Aucun résultat
+Comptes de bilan
+1. ACTIF
 
-Aucun résultat
+Actif
+circulant
+Caisse & ccp
+Caisse
+Ccp
+Comptes bancaires
+Etude
+c/c Banque I Etude
+c/c Banque II Etude
+Comptes bancaires
+clients
+c/c Banque I dépôts
+clients
+c/c Banque II dépôts
+clients
+Débiteurs et
+exigibles
+Débiteurs-clients
+TVA sur marchandises
+& prestations de services
+TVA sur investissements
+& charges
+Actifs transitoires
+divers
+Actifs transitoires
 
-Tableau des modifications (RLNo)
+1
+
+Actif
+immobilisé
+Mobilier, matériel,
+véhicule &
+installations
+Matériel, mobilier
+Véhicule
+Informatique
+Aménagements locaux
+2. PASSIF
+
+Fonds
+étrangers
+Créanciers divers
+& fournisseurs
+Créanciers divers &
+fournisseurs
+Autres créanciers
+(créanciers-prêteurs,
+avances, etc.)
+TVA due
+Décompte TVA du
+trimestre
+Passifs transitoires
+divers
+Passifs transitoires
+Provisions et
+consignations
+Provisions clients
+Consignations clients
+Provisions
+Provisions débiteurs
+douteux
+Provisions autres risques
+
+2
+
+Fonds
+propres
+Prélèvements privés (un
+ou plusieurs comptes)
+Capital
+
+Comptes
+d’exploitation
+
+3. CHARGES
+D’EXPLOITATION
+
+Charges notariat
+Timbres & estampilles
+Registre Foncier
+Registre du Commerce
+Notaires, actes de
+collaboration
+4. FRAIS
+GÉNÉRAUX
+
+Frais de personnel
+& charges sociales
+Salaires
+Charges sociales (AVS
+– LAA – LPP – etc.
+pour le personnel)
+AVS & assurances Me X
+Loyer & frais de
+locaux
+Loyer
+Eau & électricité
+Entretien & réparations
+
+3
+
+Charges
+financières
+Intérêts & frais bancaires
+Amortissements
+Amortissements (ou
+plusieurs comptes)
+Frais généraux
+TVA (si système de
+dette fiscale nette)
+Assurances (ECA,
+assurance RC, dégâts
+d’eau, etc.)
+Frais de bureau &
+informatique
+Frais de téléphones,
+taxes ccp &
+affranchissement (ou
+plusieurs comptes)
+Documentation,
+séminaires & formation
+permanente
+Abonnements,
+cotisations, dons
+Frais de représentation
+Frais de véhicule
+Frais généraux divers
+5. PRODUITS
+
+Honoraires &
+débours
+Honoraires & débours
+(soumis à la TVA)
+Honoraires & débours
+(non soumis à la TVA)
+
+4
+
+Revenus de
+capitaux
+Intérêts sur disponibilités
+Autres revenus
+Indemnités d’assurances
+(par ex. perte de gain)
+Recettes diverses
+Dans le bilan annuel et les situations intermédiaires, aucune compensation n’est
+admissible entre actifs et passifs, notamment dans les comptes "débiteurs-clients",
+"dépôts ou provisions clients" et créanciers.
+D’autres comptes peuvent être créés dans chaque catégorie, selon l’importance et les
+nécessités de chaque étude.
+
+5
+
+Tableau des modifications ( RLNo )
 
 178.11.1
 
 en vigueur
-Etat au 01.06.2006
+Etat au 01.07.2008
 
-lien vers actes liés
-
-Règlement d'application de la loi du 29 juin 2004 sur le notariat (RLNo)
-lien vers acte en vigueur
-
+Règlement d'application de la loi du 29 juin 2004 sur le
+notariat (RLNo)
 du 16.12.2004
 
 (RA/FAO 2004 975)
 
+ev le 01.01.2005
+
 (RA/FAO 2004 975)
-
-Entrée en vigueur le 01.01.2005
-
-lien vers version 0
-Remplace le règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat
-
-178.11.1-01
-
-modif. en bloc le 24.05.2006
-
-(RA/FAO 30.05.2006)
 
 ev le 01.06.2006
 
 (RA/FAO 30.05.2006)
 
-lien vers version 1
+Remplace le règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat
 
+178.11.1-01
+
+modif. en
+
+(RA/FAO 30.05.2006)
+
+bloc le 24.05.2006
 Art.
 5
 29a
@@ -740,10 +893,25 @@ En vigueur le
 
 178.11.1-02
 
-modif. en bloc le 21.05.2008
+modif. en
 
-lien vers version 2
+Etat
+Modification
+Introduction
+Introduction
 
+(RA/FAO 30.05.2008)
+
+historique
+historique
+historique
+
+ev le 01.07.2008
+
+(RA/FAO 30.05.2008)
+
+bloc le 21.05.2008
+Actes liés
 Art.
 5
 6
@@ -762,32 +930,16 @@ En vigueur le
 
 Etat
 Modification
-Introduction
-Introduction
-
-(RA/FAO 30.05.2008)
-lien vers texte FAO
-
-Etat
-Modification
 Modification
 Introduction
 Modification
 Modification
 
-historique article
-historique article
-historique article
-
-ev le 01.07.2008
-
-(RA/FAO 30.05.2008)
-
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 178.11.1
 
@@ -800,108 +952,113 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 29 juin 2004 sur le notariat (RLNo)
 du 16.12.2004
 Préambule
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 3
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 19.12.2003 sur les services de certiﬁcation dans le domaine de la signature
+électronique (RS 943.03)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 21
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 29a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 32
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 34
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 38
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
 
 Art. 44
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
 
 Art. 49
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
+poursuite pour dettes et la faillite ( RSV 280.05)
 
 Art. 51
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Cet article dispose "Le notaire qui désire donner des consultations dans une localité autre que
+celle de son étude, sans y avoir de bureau ni d'employé permanents, en demande l'autorisation
+au département"
+Comm. B : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. C : Règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat ( RSV
+178.11.1.0)
