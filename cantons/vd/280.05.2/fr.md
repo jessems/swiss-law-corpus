@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "280.05.2"
 title: "RÈGLEMENT concernant les épreuves pour l'obtention du brevet de capacité de préposé aux poursuites et aux faillites"
 lang: "fr"
-version: "2006-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55127709-234d-46d6-9651-2187f49a887f/html"
+version: "2008-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/280.05.2?id=577a84b5-f39e-4285-9ff6-82d79f6f045c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21845"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 2[^2]
 
-<sup>1</sup> La Commission d'examens est présidée par un juge cantonal (art. 49 du règlement organique du Tribunal cantonal du 7 juillet 1992). Elle se compose, en outre, d'un professeur à la Faculté de droit de l'Université de Lausanne ou d'un avocat, de deux préposés ou substituts aux poursuites et aux faillites et, pour les épreuves de comptabilité, d'un spécialiste en matière comptable.
+<sup>1</sup> La commission d'examens est présidée par le président de la Cour des poursuites et faillites. Il peut se faire remplacer par un autre juge cantonal de la même section. Elle se compose, en outre, d'un professeur à la Faculté de droit de l'Université de Lausanne ou d'un avocat, de deux préposés ou substituts aux poursuites et aux faillites et, pour les épreuves de comptabilité, d'un spécialiste en matière comptable.
 
 ###### Art. 3
 
@@ -42,9 +42,9 @@ arrête
 <sup>1</sup> Pour être admis aux examens, le candidat doit :
 
 - a. avoir l'exercice des droits civils ;
-- b. s'il est de nationalité étrangère, être porteur du permis C et bénéficier d'un contrat de travail de durée indéterminée en qualité de collaborateur dans un office de poursuites ou de faillites du Canton de Vaud ;
-- c. être porteur du certificat fédéral de capacité de commerce (3 ans) ou d'un titre jugé équivalent ou remplir les conditions de promotion selon la décision du Conseil d'Etat du 26.06.1992 (Directive Lpers no 28.11) ;
-- d. être porteur de l'attestation de perfectionnement.
+- b. s'il est de nationalité étrangère, être porteur du permis C ;
+- c. être porteur du certificat fédéral de capacité d'employé de commerce (3 ans) ou d'un titre jugé équivalent ;
+- d. être porteur de l'attestation de perfectionnement ou avoir suivi les cours de préparation au brevet, organisés par le Canton de Vaud.
 
 ###### Art. 5
 
@@ -78,7 +78,7 @@ arrête
 
 ###### Art. 8
 
-<sup>1</sup> Le candidat a à sa disposition, pour les épreuves écrites, l'édition annotée du Code civil et du Code des obligations, l'édition annotée de la loi fédérale sur la poursuite pour dettes et la faillite, ainsi que toutes autres lois spéciales qu'il pourrait demander, dans leur texte officiel.
+<sup>1</sup> Le candidat a à sa disposition, pour les épreuves écrites, l'édition annotée du Code civil[^6] et du Code des obligations[^7], l'édition annotée de la loi fédérale sur la poursuite pour dettes et la faillite[^8], ainsi que toutes autres lois spéciales qu'il pourrait demander, dans leur texte officiel.
 
 ###### Art. 9
 
@@ -101,7 +101,7 @@ arrête
 
 <sup>5</sup> Les notes fixées par la commission et les propositions faites par elle ne lient pas le Tribunal cantonal.
 
-###### Art. 11[^6]
+###### Art. 11[^9]
 
 <sup>1</sup> Le rapport est rédigé par les membres de la commission responsables des épreuves de poursuites et de faillite et signé par les autres membres de la commission. Il est mis en circulation auprès du Tribunal cantonal.
 
@@ -123,7 +123,7 @@ arrête
 
 <sup>1</sup> Les candidats qui ont échoué à la session d'examens prévue à l'article premier peuvent demander au Tribunal cantonal d'organiser dans l'année qui suit une session de rattrapage. La session de rattrapage porte sur toutes les branches prévues aux articles 6 et 9.
 
-###### Art. 16[^7]
+###### Art. 16[^10]
 
 <sup>1</sup> Un troisième échec aux examens est définitif.
 
@@ -131,11 +131,11 @@ arrête
 
 <sup>1</sup> Le Tribunal cantonal statue de cas en cas sur l'admission à la session de rattrapage d'un candidat empêché de se présenter à la session d'examens pour cas de force majeure.
 
-###### Art. 18[^8]
+###### Art. 18[^11]
 
 <sup>1</sup> La taxe d'examen est de 500 francs.
 
-<sup>2</sup> Les membres de la commission d'examens qui ne font pas partie du Tribunal cantonal sont indemnisés conformément à l'arrêté fixant les indemnités des membres des commissions[^9] .
+<sup>2</sup> Les membres de la commission d'examens qui ne font pas partie du Tribunal cantonal sont indemnisés conformément à l'arrêté fixant les indemnités des membres des commissions[^12] .
 
 ###### Art. 19
 
@@ -146,10 +146,10 @@ arrête
 [^3]: Historique: Modif. 3 du 07.03.2006 (Modification Al. 1 b-d; entrée en vigueur au 01.04.2006) / Modif. 4 du 24.06.2008 (Modification Al. 1 b-d; entrée en vigueur au 01.07.2008)
 [^4]: Historique: Modif. 1 du 23.02.1993 (Introduction Art. 5a; entrée en vigueur au 23.04.1993)
 [^5]: Historique: Modif. 1 du 23.02.1993 (Modification Al. 1 d; entrée en vigueur au 23.04.1993) / Modif. 3 du 07.03.2006 (Modification Al. 1 d; entrée en vigueur au 01.04.2006)
-[^6]: Historique: Modif. 1 du 23.02.1993 (Modification Art. 11; entrée en vigueur au 23.04.1993) / Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
-[^7]: Historique: Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
-[^8]: Historique: Modif. 2 du 27.04.2004 (Modification Al. 1; entrée en vigueur au 27.04.2004) / Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
-[^9]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^10]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^11]: Code des obligations du 30 mars 1911, RS 220
-[^12]: Code civil suisse du 10 décembre 1907, RS 210
+[^6]: Code civil suisse du 10 décembre 1907, RS 210
+[^7]: Code des obligations du 30 mars 1911, RS 220
+[^8]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^9]: Historique: Modif. 1 du 23.02.1993 (Modification Art. 11; entrée en vigueur au 23.04.1993) / Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
+[^10]: Historique: Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
+[^11]: Historique: Modif. 2 du 27.04.2004 (Modification Al. 1; entrée en vigueur au 27.04.2004) / Modif. 3 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.04.2006)
+[^12]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
