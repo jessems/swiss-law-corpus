@@ -5,193 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Ordonnance du 4 octobre 1999 sur le service de vol au Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Ordonnance sur le service de vol, OSVo)"
 short: "OSVo"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20061201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20080701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-461-20080701-fr-xml-11.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le service de vol au Département fédéral
-de l’environnement, des transports, de l’énergie et
-de la communication
-
 172.217.2
+
+Ordonnance <br>sur le service de vol au Département fédéral de l’environnement, des transports, de l’énergie et de la communication
 
 (Ordonnance sur le service de vol, OSVo)
-du 4 octobre 1999 (Etat le 28 novembre 2006)
+
+du 4 octobre 1999 (État le 1<sup>er</sup> juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 37, al. 1, de la loi fédérale du 24 mars 2000 sur le personnel
-de la Confédération1,2
+
+vu l’art. 37, al. 1, de la loi fédérale du 24 mars 2000 sur le personnel<br>de la Confédération[^1],[^2]
+
 arrête:
-Art. 1
 
-Champ d’application
+###### Art. 1 Champ d’application
 
-La présente ordonnance régit le service de vol à l’Office fédéral de l’aviation civile
-(OFAC) et au Bureau d’enquêtes sur les accidents d’aviation (BEAA).
-Art. 2
+La présente ordonnance régit le service de vol à l’Office fédéral de l’aviation civile (OFAC) et au Bureau d’enquêtes sur les accidents d’aviation (BEAA).
 
-Attribution au service de vol
+###### Art. 2 Attribution au service de vol
 
-1 Les collaborateurs de l’OFAC et du BEAA sont attribués au service de vol afin
+<sup>1</sup>
 
-d’effectuer des vols de service:
-a.
+Les collaborateurs de l’OFAC et du BEAA sont attribués au service de vol afin d’effectuer des vols de service:
 
-s’ils doivent exercer une activité de vol ou disposer d’une expérience de vol
-actualisée pour accomplir leurs tâches, et
+- a. s’ils doivent exercer une activité de vol ou disposer d’une expérience de vol actualisée pour accomplir leurs tâches, et
+- b. s’ils ont accompli une formation aéronautique de base complète.
 
-b.
+<sup>2</sup>
 
-s’ils ont accompli une formation aéronautique de base complète.
+Ils quittent le service de vol à la fin de l’année civile:
 
-2 Ils quittent le service de vol à la fin de l’année civile:
+- a. lorsqu’ils ne remplissent plus les conditions du premier alinéa;
+- b. lorsqu’ils perdent définitivement leur licence de pilote.
 
-a.
-
-lorsqu’ils ne remplissent plus les conditions du premier alinéa;
-
-b.
-
-lorsqu’ils perdent définitivement leur licence de pilote.
-
-Art. 3
-
-Vols de service
+###### Art. 3 Vols de service
 
 Sont considérés comme des vols de service:
-a.
 
-les vols requis par une mission à accomplir dans le cadre du travail;
+- a. les vols requis par une mission à accomplir dans le cadre du travail;
+- b. les vols requis pour faire passer les examens officiels du personnel navigant;
+- c. les vols servant aux examens officiels du matériel aéronautique;
+- d. les vols à effectuer pour les voyages de service, ainsi que les vols d’entraînement ou d’instruction visant à maintenir ou à améliorer le niveau de la formation requis par l’activité professionnelle.
 
-b.
+###### Art. 4 Formation et perfectionnement professionnels
 
-les vols requis pour faire passer les examens officiels du personnel navigant;
+<sup>1</sup> L’OFAC est habilité à confier à ses propres instructeurs de vol le soin de former et de perfectionner son personnel et celui du BEAA.
 
-c.
+<sup>2</sup> La formation et le perfectionnement du personnel sont fonction des exigences requises pour accomplir les tâches.
 
-les vols servant aux examens officiels du matériel aéronautique;
+###### Art. 5 Remboursement des frais de formation
 
-d.
+Le collaborateur qui résilie ses rapports de service de son plein gré ou qui est licencié par sa faute est tenu de rembourser les frais de formation, conformément à la réglementation en vigueur dans l’administration générale de la Confédération.
 
-les vols à effectuer pour les voyages de service, ainsi que les vols d’entraînement ou d’instruction visant à maintenir ou à améliorer le niveau de la
-formation requis par l’activité professionnelle.
+###### Art. 6[^3] Résiliation du contrat de travail
 
-RO 1999 3016
-1
-RS 172.220.1
-2
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006 (RO 2006 4653).
+Lorsqu’un pilote dont la part prépondérante de l’activité aéronautique consiste à effectuer des vols de service au sens de l’art. 3, let. a et b, doit quitter le service de vol pour des raisons médico-aéronautiques, et qu’aucune tâche raisonnablement exigible ne peut lui être confiée, les art. 51 à 59, 62, 63 et 65 à 79 du règlement de prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération[^4] sont applicables.
 
-1
+###### Art. 7 Indemnités et prise en charge de frais
 
-172.217.2
-Art. 4
+<sup>1</sup> Le DETEC règle l’octroi d’indemnités dans les limites des dispositions régissant le personnel, avec l’accord du Département fédéral des finances.
 
-Chancellerie fédérale et départements fédéraux
+<sup>2</sup> Aucune taxe ne sera perçue des membres du service de vol pour l’établissement et le renouvellement de leurs licences; les frais découlant des examens de médecine aéronautique incombent à l’employeur.
 
-Formation et perfectionnement professionnels
+###### Art. 8 Matériel aéronautique
 
-1 L’OFAC est habilité à confier à ses propres instructeurs de vol le soin de former et
+<sup>1</sup> La Confédération fournit le matériel aéronautique requis pour les vols de service. La responsabilité de l’exploitant incombe à l’OFAC; elle peut être transférée au BEAA pour certains aéronefs.
 
-de perfectionner son personnel et celui du BEAA.
-2 La formation et le perfectionnement du personnel sont fonction des exigences
+<sup>2</sup> L’OFAC et le BEAA établissent une planification pluriannuelle afin que la flotte des aéronefs reste moderne et conforme aux besoins.
 
-requises pour accomplir les tâches.
-Art. 5
+<sup>3</sup> L’OFAC et le BEAA peuvent louer auprès de tiers le matériel aéronautique qui fait défaut momentanément
 
-Remboursement des frais de formation
+###### Art. 9 Règlement sur le service de vol
 
-Le collaborateur qui résilie ses rapports de service de son plein gré ou qui est licencié par sa faute est tenu de rembourser les frais de formation, conformément à la
-réglementation en vigueur dans l’administration générale de la Confédération.
-Art. 63
+L’OFAC et le BEAA édictent un règlement commun sur le service de vol. Le règlement régit l’organisation du service, les opérations de vol, l’engagement des moyens, les conditions d’admission de passagers à bord, l’attribution des crédits de formation et de perfectionnement ainsi que les contrôles du service de vol.
 
-Résiliation du contrat de travail
+###### Art. 10 Abrogation du droit en vigueur
 
-Lorsqu’un pilote dont la part prépondérante de l’activité aéronautique consiste à
-effectuer des vols de service au sens de l’art. 3, let. a et b, doit quitter le service de
-vol pour des raisons médico-aéronautiques, et qu’aucune autre tâche raisonnablement exigible ne peut lui être confiée, les art. 45 ss de l’ordonnance du 25 avril 2001
-relative à l’assurance dans le plan de base de la Caisse fédérale de pensions4 ainsi
-que les art. 40 ss de l’ordonnance du 25 avril 2001 relative à l’assurance dans le plan
-complémentaire de la Caisse fédérale de pensions5 sont applicables.
-Art. 7
+L’arrêté du Conseil fédéral du 19 mai 1971 sur le service de vol au Département fédéral des transports, des communications et de l’énergie[^5] est abrogé.
 
-Indemnités et prise en charge de frais
+###### Art. 11 Modification du droit en vigueur
 
-1 Le DETEC règle l’octroi d’indemnités dans les limites des dispositions régissant le
+...[^6]
 
-personnel, avec l’accord du Département fédéral des finances.
-2 Aucune taxe ne sera perçue des membres du service de vol pour l’établissement et
+###### Art. 12 Entrée en vigueur
 
-le renouvellement de leurs licences; les frais découlant des examens de médecine
-aéronautique incombent à l’employeur.
-Art. 8
+La présente ordonnance entre en vigueur avec effet rétroactif le 1<sup>er</sup> octobre 1999.
 
-Matériel aéronautique
-
-1 La Confédération fournit le matériel aéronautique requis pour les vols de service.
-
-La responsabilité de l’exploitant incombe à l’OFAC; elle peut être transférée au
-BEAA pour certains aéronefs.
-2 L’OFAC et le BEAA établissent une planification pluriannuelle afin que la flotte
-
-des aéronefs reste moderne et conforme aux besoins.
-3 L’OFAC et le BEAA peuvent louer auprès de tiers le matériel aéronautique qui fait
-
-défaut momentanément
-
-3
-4
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006 (RO 2006 4653).
-RS 172.222.034.1
-RS 172.222.034.2
-
-Ordonnance sur le service de vol
-
-Art. 9
-
-172.217.2
-
-Règlement sur le service de vol
-
-L’OFAC et le BEAA édictent un règlement commun sur le service de vol. Le règlement régit l’organisation du service, les opérations de vol, l’engagement des
-moyens, les conditions d’admission de passagers à bord, l’attribution des crédits de
-formation et de perfectionnement ainsi que les contrôles du service de vol.
-Art. 10
-
-Abrogation du droit en vigueur
-
-L’arrêté du Conseil fédéral du 19 mai 1971 sur le service de vol au Département
-fédéral des transports, des communications et de l’énergie6 est abrogé.
-Art. 11
-
-Modification du droit en vigueur
-
-L’ordonnance du 2 décembre 1991 régissant le versement de prestations en cas de
-retraite anticipée des agents soumis à des rapports de service particuliers7 est modifiée comme suit:
-Art. 1, let. g
-...
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur avec effet rétroactif le 1er octobre 1999.
-
-6
-7
-
-Non publié au RO
-RS 510.24. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-3
-
-172.217.2
-
-4
-
-Chancellerie fédérale et départements fédéraux
+[^1]: RS 172.220.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er déc. 2006 (RO 2006 4653).
+[^3]: Nouvelle teneur selon le ch. II 2 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juil. 2008 (RO 2008 2181).
+[^4]: RS 172.220.141.1.
+[^5]: Non publié au RO
+[^6]: La mod. peut être consultée au RO 1999 3016.
