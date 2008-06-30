@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99843/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/99853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -106,9 +106,9 @@ ou assises au plus;
 
 g
 
-les locaux d'associations non tenues de s'inscrire au registre du commerce, dans la mesure où
-seuls leurs membres et les personnes les accompagnant sont admis, et où le local est géré pour
-le compte de l'association;
+les locaux d’associations, pour autant qu’ils soient annoncés à l’autorité qui délivre les
+autorisations et qu’ils respectent les restrictions définies dans l’ordonnance sur l’hôtellerie et la
+restauration; [Teneur du 21. 11. 2007]
 
 h
 
@@ -331,25 +331,16 @@ cantonales.
 3 Les communes fixent les nuits libres locales.
 4 Il est possible d'autoriser une prolongation de l'horaire au lieu d'une nuit libre.
 
-Art. 14
-Dépassement de l'horaire
-1 L'autorité compétente peut autoriser une prolongation de l'horaire jusqu'à 03.30 heures du lendemain au
+Art. 14 [Teneur du 21. 11. 2007]
+Dépassement de l’horaire
+1 L’autorité compétente peut autoriser une prolongation de l’horaire jusqu’à 3 h 30 heures du lendemain
 
-plus tard
-a
-
-pour 24 manifestations au plus à choisir librement, ou
-
-b
-
-de façon permanente.
-
-2 Elle peut délivrer des autorisations uniques supplémentaires pour des manifestations spéciales.
-3 Les autorisations de prolongations à choisir librement
+au plus tard pour 24 manifestations au plus par an, à choisir librement.
+2 Les autorisations de manifestations à choisir librement
 
 a
 
-doivent être payées d'avance;
+doivent être payées d’avance;
 
 b
 
@@ -359,6 +350,10 @@ c
 
 ne peuvent pas être transmises à un autre établissement.
 
+3 L’autorité compétente peut autoriser une prolongation de l’horaire jusqu’à 5 heures du lendemain au
+
+plus tard au moyen d’autorisations uniques supplémentaires pour des manifestations spéciales ou au
+moyen d’autorisations générales de dépassement de l’horaire.
 Art. 15
 Exceptions
 1 Une autorisation de dépassement d'horaire n'est pas nécessaire pour
@@ -384,10 +379,8 @@ personnellement.
 
 des chemins de fer peuvent fixer librement leur horaire d'exploitation dans les limites de la législation
 fédérale.
+3 ... [Abrogé le 21. 11. 2007]
 
-3 Les manifestations spéciales peuvent bénéficier à titre exceptionnel d'une prolongation au delà de 03.30
-
-heures.
 IV. Cas spéciaux
 Art. 16
 Dégustations
@@ -466,11 +459,11 @@ la transmission de l'autorisation à la personne responsable.
 
 Art. 20
 Formation
-
 1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] reconnaît les
 
 diplômes d'associations professionnelles bernoises comme certificats bernois de capacité d'hôtellerie et de
 restauration, dans la mesure où ils sanctionnent l'acquisition des connaissances de base généralement
+
 reconnues permettre de gérer un établissement d'hôtellerie et de restauration et de l'éthique
 professionnelle, notamment celles figurant dans les règlements et directives des associations suisses de la
 profession.
@@ -538,9 +531,9 @@ Protection de la jeunesse
 1 Les jeunes de moins de 16 ans ne peuvent être servis après 21.00 heures ou hébergés que si la
 
 personne responsable peut supposer qu'ils sont autorisés par leur représentant légal ou leur
-
 représentante légale à fréquenter l'établissement.
 2 L'accès des dancings est interdit aux jeunes de moins de 16 ans.
+
 3 L'accès des boîtes de nuit est interdit aux jeunes de moins de 18 ans.
 
 Art. 27
@@ -571,24 +564,30 @@ d
 
 des boissons alcooliques dans des distributeurs automatiques accessibles au public.
 
-2 Il n'est pas permis d'inciter la clientèle à consommer des boissons alcooliques; il est interdit en
+2 Il est en outre interdit [Teneur du 21. 11. 2007]
 
-particulier
 a
 
-d'employer des entraîneurs et des entraîneuses ou de les tolérer dans l'établissement;
+d’organiser des jeux de boissons;
 
 b
 
-d'obliger le personnel à boire avec la clientèle ou de le rémunérer pour le faire, et
+de proposer des boissons alcoolisées gratuites ou à prix fixe quelle que soit la quantité remise.
 
-c
+3 Les clients et les clientes ne doivent pas être obligés de consommer des boissons alcoolisées; il est
 
-d'augmenter la vente de boissons alcooliques par des jeux ou des concours.
+notamment interdit [Teneur du 21. 11. 2007]
+a
 
-3 La vente et la consommation de boissons alcooliques sont interdites dans les établissements d'hôtellerie
+d’employer des hôtes ou des hôtesses ou de les tolérer dans un établissement;
 
-et de restauration sans alcool.
+b
+
+d’obliger le personnel à boire avec le client ou de le rémunérer à cet effet.
+
+4 La vente et la consommation de boissons alcooliques sont interdites dans les établissements d'hôtellerie
+
+et de restauration sans alcool. [Ancien alinéa 3]
 Art. 29a [Introduit le 12. 6. 2006]
 Interdiction de faire de la publicité
 L’interdiction de faire de la publicité est réglée par la loi du 4 novembre 1992 sur le commerce et
@@ -609,8 +608,8 @@ demandes avec son préavis à l'autorité qui délivre les autorisations. [Teneu
 3 ... [Abrogé le 10. 4. 2000]
 
 Art. 32
-Transmission [Teneur du 10. 4. 2000]
 
+Transmission [Teneur du 10. 4. 2000]
 1 L'autorité qui délivre les autorisations transmet l'autorisation d'exploiter à la personne responsable si
 
 celle-ci satisfait aux exigences prévues à l'article 19 et si les prescriptions de la police du feu, de la police
@@ -619,8 +618,9 @@ des denrées alimentaires et de la police de l'hôtellerie et de la restauration
 2 Si la personne responsable n'a pas encore accompli la formation prescrite à l'article 20, l'autorité qui
 
 délivre les autorisations lui impartit un délai d'une année au plus pour l'acquérir. [Teneur du 10. 4. 2000]
-3 ... [Abrogé le 10. 4. 2000]
+3 L’autorité qui délivre les autorisations peut refuser d’impartir un délai selon l’alinéa 2 si un tel délai a déjà
 
+été octroyé pour le même établissement au cours des cinq dernières années. [Teneur du 21. 11. 2007]
 VII. Surveillance et mesures administratives
 Art. 37
 Surveillance
@@ -658,72 +658,65 @@ f
 
 lorsque les redevances selon l'article 41 n'ont pas été payées en dépit d'une sommation écrite.
 
-2 Les recours contre les décisions de fermeture n'ont pas d'effet suspensif, sauf si la décision en cause le
+2 Elle peut en outre ordonner la fermeture temporaire de l’établissement jusqu’à trois mois lorsque la
 
-prévoit.
+personne responsable ne remplit qu’insuffisamment ses obligations. [Teneur du 21. 11. 2007]
+3 La décision doit indiquer si la fermeture est ordonnée en vertu de l’alinéa 1 ou de l’alinéa 2. [Introduit le
+
+21. 11. 2007]
+4 Les recours contre des décisions de fermeture selon l’alinéa 1 n’ont pas d’effet suspensif, sauf si la
+
+décision en cause le prévoit. [Introduit le 21. 11. 2007]
 Art. 39
 Fermeture temporaire
-1 L'autorité qui délivre les autorisations ou les organes de contrôle peuvent ordonner la fermeture
+1 La commune [Teneur du 21. 11. 2007] ou les organes de contrôle peuvent ordonner par voie de décision
 
-temporaire d'un établissement s'il y a danger imminent ou que la tranquillité et l'ordre soient sérieusement
-troublés.
-2 L'organe de contrôle informe immédiatement l'autorité qui délivre les autorisations de la fermeture d'un
+[Teneur du 21. 11. 2007] la fermeture temporaire d'un établissement s'il y a danger imminent ou que la
+tranquillité et l'ordre soient sérieusement troublés.
+2 L’autorité qui délivre les autorisations doit être immédiatement informée. [Teneur du 21. 11. 2007]
+3 Celle-ci lève la mesure ou édicte une décision selon l’article 38 ou 40. [Teneur du 21. 11. 2007]
 
-établissement qu'il a ordonnée.
-3 Cette autorité décide si l'établissement reste fermé.
-
-Art. 40
-Mesures administratives
-1 L'autorité qui délivre les autorisations peut dans les limites de l'article premier, 2e alinéa ordonner une
-
-mesure administrative, en particulier,
+Art. 40 [Teneur du 21. 11. 2007]
+Mesures de contrainte administratives [Teneur du 21. 11. 2007]
+L’autorité qui délivre les autorisations peut, dans les limites de l’article premier, alinéa 2, ordonner une
+mesure administrative, en particulier
 a
 
 des charges comme la fermeture de fenêtres ou la réduction de la puissance des amplificateurs
-de son;
+de son,
 
 b
 
-la limitation ou l'interdiction de servir des boissons alcooliques;
+la limitation ou l’interdiction de servir des boissons alcoolisées,
 
 c
 
-l'interdiction de spectacles;
+l’interdiction de spectacles,
 
 d
 
-la limitation ou la suppression de la possibilité des prolongations d'horaire à choisir librement;
+la limitation ou la suppression de la possibilité des prolongations d’horaire à choisir librement,
 
 e
 
-l'avancement de l'heure de fermeture;
+l’avancement de l’heure de fermeture,
 
 f
 
-la limitation de l'offre;
+la limitation de l’offre,
 
 g
 
-la mise à disposition de places de stationnement supplémentaires ou l'organisation d'un service
-de parking;
+la mise à disposition de places de stationnement supplémentaires ou l’organisation d’un service
+de parking,
 
 h
 
-l'acquisition d'une formation selon l'article 20 ou la fréquentation de cours spécialisés.
+l’acquisition d’une formation selon l’article 20 ou la fréquentation de cours spécialisés,
 
-2 Si les troubles sont imputables à la personne responsable, l'autorité peut en outre prononcer
+i
 
-a
-
-un avertissement,
-
-b
-
-la fermeture provisoire de l'établissement jusqu'à trois mois, ou
-
-c
-
-la fermeture définitive de l'établissement.
+la mise à disposition d’un service d’ordre.
 
 VIII. Redevances
 Art. 41
@@ -845,7 +838,7 @@ de restauration.
 procédure et la juridiction administratives (LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2000]
 Art. 49
 Dispositions pénales
-1 Sera puni d'une amende de 20 [Teneur du 10. 4. 2000] à 20 000 francs quiconque
+1 Sera puni d'une amende de 200 [Teneur du 21. 11. 2007] à 20 000 francs quiconque
 
 a
 
@@ -871,27 +864,25 @@ valable de dépasser l'horaire, ou
 
 f
 
-n'a pas en tant que client ou cliente quitté un établissement d'hôtellerie et de restauration à
-l'heure de fermeture.
+... [Abrogée le 21. 11. 2007]
 
-2 Dans les cas graves, l’amende peut aller jusqu’à 50 000 francs. [Teneur du 14. 12. 2004]
-3 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
+2 Sera puni d'une amende de 20 à 2000 francs quiconque, en tant que client ou cliente, n’a pas quitté un
+
+établissement d’hôtellerie et de restauration à l’heure de fermeture. [Teneur du 21. 11. 2007]
+3 ... [Abrogé le 21. 11. 2007]
 
 Art. 50
-Infraction dans la gestion d'une société
-1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
-
-d'une société en commandite, celle-ci répond solidairement de l'amende, des frais et des redevances.
-2 La société peut exercer les droits de partie dans la procédure pénale.
-
+... [Abrogé le 21. 11. 2007]
 Art. 51
 Communications
 1 Tous les jugements pénaux rendus en vertu de la présente loi sont communiqués à la préfecture
 
 compétente à raison du lieu.
-2 Les données obtenues lors de l'exécution de la présente loi peuvent être communiquées aux autorités
+2 Les données obtenues lors de l’exécution de la présente législation peuvent être communiquées aux
 
-suivantes, dans la mesure où elles leur sont nécessaires pour remplir leurs tâches légales:
+autorités suivantes, dans la mesure où elles leur sont nécessaires pour remplir leurs tâches légales:
+[Teneur du 21. 11. 2007]
+
 a
 
 d'autres autorités chargées de l'exécution de la présente loi,
@@ -906,11 +897,12 @@ la Régie fédérale des alcools,
 
 d
 
-l'Office cantonal de l'industrie, des arts et métiers et du travail,
+les services cantonaux chargés de l’exécution du droit du travail et des étrangers, [Teneur du 21.
+11. 2007]
 
 e
 
-l'Office cantonal de la formation professionnelle,
+les services cantonaux chargés de la formation professionnelle, [Teneur du 21. 11. 2007]
 
 f
 
@@ -921,9 +913,12 @@ g
 
 les autorités de poursuite pénale.
 
-3 L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur
+3 L’ouverture ou la reprise d’un établissement ainsi que l’organisation d’une manifestation peuvent en
 
-l'alcool [RS 680].
+outre être communiquées aux autorités fiscales. [Teneur du 21. 11. 2007]
+4 L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur
+
+l'alcool [RS 680]. [Ancien alinéa 3]
 X. Dispositions transitoires et finales
 Art. 52
 Validité
@@ -961,7 +956,7 @@ Les actes législatifs ci-après sont modifiés comme suit:
 1. Loi du 12 février sur l'encouragement du tourisme (RSB 935.211) [Abrogée par L du 20. 6. 2005
 sur le développement du tourisme (LDT); RSB 935.211]
 
-2. Loi du 3 décembre 1961 sur les uvres sociales (RSB 860.1)
+2. Loi du 3 décembre 1961 sur les œuvres sociales (RSB 860.1)
 Art. 57
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
@@ -990,3 +985,5 @@ ROB 00–74; en vigueur dès le 1. 12. 2000
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
+21.11.2007 L
+ROB 08–51; en vigueur dès le 1. 7. 2008
