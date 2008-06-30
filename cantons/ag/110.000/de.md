@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -751,12 +751,16 @@ und des Gesetzes,
 i) weitere durch das Gesetz bezeichnete Behörden und Beamte.
 2
 Der Grosse Rat, der Verfassungsrat und die Einwohnerräte werden nach
-dem gleichen Verhältniswahlverfahren, alle andern Behörden im
-Mehrheitswahlverfahren bestellt.
+dem gleichen Verhältniswahlverfahren gewählt. Für die Wahl des Grossen
+Rates und des Verfassungsrates kann durch Gesetz ein Quorum festgelegt
+werden. 1)
+3
+Alle andern Behörden werden im Mehrheitswahlverfahren bestellt. 2)
 § 62
+1
 Der Volksabstimmung unterliegen in jedem Fall:
 a) Verfassungsänderungen,
-b) 1) Gesetze, wenn sie nicht von der absoluten Mehrheit aller Mitglieder
+b) 3) Gesetze, wenn sie nicht von der absoluten Mehrheit aller Mitglieder
 des Grossen Rates angenommen worden sind; ist dieses Quorum
 erreicht, kann ein Viertel aller Mitglieder des Grossen Rates das
 Gesetz gleichwohl der Volksabstimmung unterstellen,
@@ -765,18 +769,18 @@ der Totalrevision der Verfassung,
 d) Volksinitiativbegehren auf Erlass, Änderung und Aufhebung von
 Verfassungsbestimmungen oder Gesetzen, sofern der Grosse Rat
 ihnen keine Folge geben will oder ihnen Gegenvorschläge gegenüberstellt,
-e) 2) Grossratsbeschlüsse gemäss § 63 Abs. 1 lit. b–d und f dieser
+e) 4) Grossratsbeschlüsse gemäss § 63 Abs. 1 lit. b–d und f dieser
 Verfassung, wenn sie nicht von der absoluten Mehrheit aller Mitglieder des Grossen Rates angenommen worden sind; ist dieses Quorum
-erreicht, kann ein Viertel aller Mitglieder des Grossen Rates den
-Grossratsbeschluss gleichwohl der Volksabstimmung unterstellen.
-2
-Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach Massgabe von Gesetz und Gemeindeordnung der obligatorischen Volksabstimmung.
-1
+1) Fassung gemäss Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008
 
-1) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2008 S. 69).
+2) Eingefügt durch Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008
+
+(AGS 2008 S. 69).
+3) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 335).
-2) Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+4) Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 335).
 
@@ -786,12 +790,17 @@ Verfassung des Kantons Aargau
 
 110.000
 
+erreicht, kann ein Viertel aller Mitglieder des Grossen Rates den
+Grossratsbeschluss gleichwohl der Volksabstimmung unterstellen.
+2
+Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach Massgabe von Gesetz und Gemeindeordnung der obligatorischen Volksabstimmung.
 § 63
 1
 Auf Begehren von 3'000 Stimmberechtigten werden der Volksabstim- Fakultative
 Volksmung unterbreitet:
 abstimmungen
-a) 1) Gesetze,
+1)
+a) Gesetze,
 b) 2) die vom Gesetz bezeichneten grundlegenden Pläne der staatlichen
 Tätigkeit, wenn sie verbindlich sind,
 c) 3) die vom Grossen Rat genehmigten internationalen und interkantonalen Verträge,
@@ -811,8 +820,6 @@ c) bei Baubeiträgen die Objekte bezeichnet sind. 7)
 3
 Der Grosse Rat darf ermächtigt werden, für einen besonderen Zweck
 fremde Gelder aufzunehmen, sofern deren Höhe durch Gesetz oder durch
-einen Beschluss des Grossen Rates, welcher der Volksabstimmung untersteht, festgelegt ist. 8)
-
 1) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 335).
@@ -834,9 +841,6 @@ einen Beschluss des Grossen Rates, welcher der Volksabstimmung untersteht, festg
 7) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 335).
-8) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-
-(AGS 2002 S. 335).
 
 15
 
@@ -844,11 +848,10 @@ einen Beschluss des Grossen Rates, welcher der Volksabstimmung untersteht, festg
 
 Verfassung des Kantons Aargau
 
+einen Beschluss des Grossen Rates, welcher der Volksabstimmung untersteht, festgelegt ist. 1)
+4
 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach Massgabe von Gesetz und Gemeindeordnung der fakultativen
 Volksabstimmung.
-
-4
-
 § 64
 3'000 Stimmberechtigte können das Begehren auf Totalrevision der
 Verfassung oder auf Erlass, Änderung und Aufhebung einzelner Verfassungsbestimmungen oder eines Gesetzes stellen.
@@ -873,13 +876,6 @@ Anhörungen
 
 1
 
-Politische
-Parteien
-
-1
-
-16
-
 § 65
 Der Grosse Rat prüft vorweg, ob ein Volksinitiativbegehren den Formvorschriften nachkommt, dem Bundesrecht nicht widerspricht und, sofern
 es sich auf Gesetzesrecht bezieht, dem kantonalen Verfassungsrecht
@@ -899,14 +895,21 @@ Regierungsrat die politischen Kantonalparteien und interessierte Organisationen 
 2
 Unterliegen Vorlagen der obligatorischen oder fakultativen Volksabstimmung, darf auf eine Anhörung nicht verzichtet werden. Jedermann
 kann Vorschläge unterbreiten.
-§ 67
-Politische Parteien wirken bei der Meinungs- und Willensbildung der
-Stimmberechtigten mit.
+1) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+
+(AGS 2002 S. 335).
+
+16
 
 Verfassung des Kantons Aargau
 
 110.000
 
+§ 67
+1
+Politische Parteien wirken bei der Meinungs- und Willensbildung der Politische
+Parteien
+Stimmberechtigten mit.
 2
 Kantonalparteien, deren Ziele und innere Ordnung demokratischen
 Grundsätzen entsprechen, können durch Gesetz Beiträge zugesprochen
@@ -945,24 +948,23 @@ Gesetz.
 5
 Mitglieder von Behörden und Beamte haben sich bei Geschäften, die sie
 unmittelbar betreffen, in den Ausstand zu begeben.
-§ 70
-1
-Amtsdauer und
-Die Amtsdauer der Behörden beträgt vier Jahre.
-Anstellungs2
-Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen verhältnisse 1)
-und Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt
-werden. 1)
-
-1) Fassung gemäss Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS
-
-2002 S. 137).
 
 17
 
 110.000
 
 Verfassung des Kantons Aargau
+
+Amtsdauer und
+Anstellungsverhältnisse 1)
+
+§ 70
+1
+Die Amtsdauer der Behörden beträgt vier Jahre.
+2
+Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen
+und Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt
+werden. 2)
 
 Amtssitz
 
@@ -972,6 +974,17 @@ Aarau.
 
 Öffentlichkeit
 
+1
+
+§ 72
+Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen. 3)
+Die Verhandlungen des Grossen Rates und der Gerichte sind
+öffentlich. 4)
+3
+Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen
+gebotenen Ausnahmen.
+2
+
 Informationswesen
 
 Verpflichtung
@@ -980,16 +993,6 @@ und Gesetz
 
 Verantwortlichkeiten
 
-§ 72
-1
-Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich.
-2
-Jeder Stimmberechtigte ist befugt, Einsicht in die Akten zu nehmen, die
-sich auf eine der obligatorischen oder fakultativen Volksabstimmung
-unterliegende Vorlage beziehen.
-3
-Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen
-gebotenen Ausnahmen.
 § 73
 Die Öffentlichkeit wird laufend über die Tätigkeit der Behörden
 informiert.
@@ -1003,7 +1006,27 @@ auf Verfassung und Gesetz verpflichtet.
 § 75
 Der Kanton und die Gemeinden haften für den Schaden, den ihre
 Behörden oder Beamten in Ausübung der amtlichen Tätigkeit widerrechtlich verursachen.
-2
+1
+
+1) Fassung gemäss Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS
+
+2002 S. 137).
+2) Eingefügt durch Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS
+
+2002 S. 137).
+3) Fassung gemäss Änderung vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
+
+(AGS 2008 S. 45).
+4) Fassung gemäss Änderung vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
+
+(AGS 2008 S. 45).
+
+18
+
+Verfassung des Kantons Aargau
+
+110.000
+
 Sie haften auch für Schäden, die ihre Behörden oder Beamten rechtmässig verursacht haben, wenn Einzelne davon schwer betroffen sind und
 ihnen nicht zugemutet werden kann, den Schaden selbst zu tragen.
 3
@@ -1013,17 +1036,7 @@ und Beamten gegenüber dem Kanton und den Gemeinden.
 Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die
 Mitglieder des Grossen Rates rechtlich nicht verantwortlich. Der Grosse
 Rat ist jedoch befugt, hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
-1
-
-1) Eingefügt durch Änderung vom 16. Mai 2000, in Kraft seit 1. Juli 2002 (AGS
-
-2002 S. 137).
-
-18
-
-Verfassung des Kantons Aargau
-
-110.000
+2
 
 B. Der Grosse Rat
 § 76
@@ -1031,48 +1044,36 @@ B. Der Grosse Rat
 Der Grosse Rat ist die gesetzgebende und die oberste Aufsicht führende 1. Stellung und
 ZusammenBehörde des Kantons.
 setzung
-1)
 2
-Er besteht aus hundertvierzig Mitgliedern.
+Er besteht aus hundertvierzig Mitgliedern. 1)
 § 77
 1
 2. Wahl
 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
 2
-Wahlkreise sind die Bezirke. Diese können durch Gesetz zu
-Wahlkreisverbänden zusammengefasst werden. 2)
+Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen
+Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. 2)
 3
-Die Sitze werden auf die Wahlkreise nach Massgabe der Wohnbevölkerung verteilt.
+Die Mandate werden nach Massgabe der Wohnbevölkerung auf die
+Wahlkreise verteilt. 3)
 § 78
-1
 Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestim- 3. Die Zuständigdes
 mungen, insbesondere diejenigen, welche die Rechte und Pflichten der keiten
 Grossen Rates
 Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden a) Rechtssetzung
 festlegen. Er regelt den Vollzug des Bundesrechts durch Gesetz, soweit
-das Bundesrecht, diese Verfassung oder Gesetze nichts anderes bestimmen. 3)
-2
-Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die
-Gesetze ihn dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner
-Volksabstimmung.
-3
-Gesetze bedürfen der zweimaligen Beratung.
-4
-Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in
-Kraft gesetzt werden, wenn die absolute Mehrheit aller Mitglieder des
-Grossen Rates die Dringlichkeit beschliesst. Diese Gesetze unterstehen
-der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63
-Abs. 1 lit. a dieser Verfassung. 4)
+das Bundesrecht, diese Verfassung oder Gesetze nichts anderes bestimmen. 4)
+1
 
 1) Fassung gemäss Änderung vom 18. Mai 2003, in Kraft seit 1. September 2004
 
 (AGS 2004 S. 107).
-2) Fassung gemäss Änderung vom 18. Mai 2003, in Kraft seit 1. September 2004
+2) Fassung gemäss Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008
 
-(AGS 2004 S. 107).
-3) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
+(AGS 2008 S. 69).
+3) Fassung gemäss Änderung vom 18. September 2007, in Kraft seit 1. Juli 2008
 
-(AGS 2002 S. 335).
+(AGS 2008 S. 69).
 4) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
 (AGS 2002 S. 335).
@@ -1083,11 +1084,22 @@ Abs. 1 lit. a dieser Verfassung. 4)
 
 Verfassung des Kantons Aargau
 
+Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die
+Gesetze ihn dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner
+Volksabstimmung.
+3
+Gesetze bedürfen der zweimaligen Beratung.
+4
+Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in
+Kraft gesetzt werden, wenn die absolute Mehrheit aller Mitglieder des
+Grossen Rates die Dringlichkeit beschliesst. Diese Gesetze unterstehen
+der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63
+Abs. 1 lit. a dieser Verfassung. 1)
+5
 Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen
 vorsehen. Es regelt die Voraussetzungen und Grenzen der
-Anwendbarkeit. 1)
-
-5
+Anwendbarkeit. 2)
+2
 
 b) Planung
 
@@ -1095,12 +1107,9 @@ c) Parlamentarische
 Oberaufsicht
 
 d) Budgetierung
-und Berichterstattung 3)
+und Berichterstattung 4)
 
-e) Weitere
-Zuständigkeiten
-
-§ 79 2)
+§ 79 3)
 1
 Der Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen Tätigkeiten.
 2
@@ -1112,32 +1121,24 @@ die kantonale Aufgaben wahrnehmen.
 § 81
 1
 Der Grosse Rat setzt das Budget fest und genehmigt den Jahresbericht
-mit der Jahresrechnung. 4)
+mit der Jahresrechnung. 5)
 2
 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue
 Ausgaben und die Aufnahme fremder Gelder.
-§ 82
-Der Grosse Rat
-a) genehmigt die internationalen und interkantonalen Verträge, soweit
-nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss als
-zuständig erklärt wird,
-b) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 45, 141 und 160),
-c) kann zu den Vernehmlassungen, die der Regierungsrat an Bundesbehörden richtet, Stellung nehmen,
-d) entscheidet Zuständigkeitskonflikte zwischen kantonalen Behörden,
-e) regelt die vom Kanton ausgerichteten Besoldungen, Pensionen,
-Ruhegehälter und allfällige Invaliden- und Hinterbliebenenrenten,
-1
 
-1) Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
+1) Fassung gemäss Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
-(AGS 2005 S. 195).
-2) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
+(AGS 2002 S. 335).
+2) Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
 3) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
 4) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 195).
+5) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
 
@@ -1147,9 +1148,20 @@ Verfassung des Kantons Aargau
 
 110.000
 
-f)
-
-setzt die dem Kanton und seinen Anstalten zukommenden Gebühren
+§ 82
+1
+e) Weitere
+Der Grosse Rat
+Zuständigkeiten
+a) genehmigt die internationalen und interkantonalen Verträge, soweit
+nicht der Regierungsrat durch Gesetz zum endgültigen Abschluss als
+zuständig erklärt wird,
+b) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 45, 141 und 160),
+c) kann zu den Vernehmlassungen, die der Regierungsrat an Bundesbehörden richtet, Stellung nehmen,
+d) entscheidet Zuständigkeitskonflikte zwischen kantonalen Behörden,
+e) regelt die vom Kanton ausgerichteten Besoldungen, Pensionen,
+Ruhegehälter und allfällige Invaliden- und Hinterbliebenenrenten,
+f) setzt die dem Kanton und seinen Anstalten zukommenden Gebühren
 fest, soweit Gesetze nichts anderes vorsehen,
 g) erlässt allgemein verbindliche Raumnutzungspläne des Kantons,
 h) wählt die Mitglieder und Präsidenten kantonaler Gerichte,
@@ -1174,21 +1186,10 @@ aus seiner Mitte bilden.
 Durch Gesetz können diesen Kommissionen bestimmte Entscheidungsbefugnisse aus den Zuständigkeiten des Grossen Rates übertragen
 werden. Dem Grossen Rat muss jedoch die Möglichkeit gewahrt bleiben,
 ein einzelnes Geschäft an sich zu ziehen.
-3
-Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen
-werden Beiträge ausgerichtet.
-§ 85 3)
-Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unter- c) Vorschlagsbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissio- recht
-nen des Grossen Rates, der Regierungsrat und das Leitungsorgan der
-Gerichte.
-
 1) Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
 2) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
-
-(AGS 2005 S. 195).
-3) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
 
@@ -1196,18 +1197,28 @@ Gerichte.
 
 110.000
 
-5. Organisationsrecht
-
 Verfassung des Kantons Aargau
 
+Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen
+werden Beiträge ausgerichtet.
+
+3
+
+c) Vorschlagsrecht
+
+5. Organisationsrecht
+
+§ 85 1)
+Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates, der Regierungsrat und das Leitungsorgan der
+Gerichte.
 § 86
-1
 Soweit die Verfassung keine Bestimmungen enthält, werden die
 Grundzüge der Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und dem Regierungsrat sowie dem Obergericht
 durch Gesetz geregelt.
 2
 Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse
 Rat in einer Geschäftsordnung.
+1
 
 C. Der Regierungsrat
 
@@ -1219,11 +1230,6 @@ Zusammensetzung
 3. Die Zuständigkeiten des
 Regierungsrates
 a) Regierungstätigkeiten
-
-b) Leitung der
-Verwaltung
-
-22
 
 § 87
 1
@@ -1244,23 +1250,37 @@ Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen
 Tätigkeiten.
 2
 Dem Regierungsrat obliegt weiter:
-a) die Wahrung der öffentlichen Ordnung und Sicherheit,
-b) die Vertretung des Kantons nach innen und nach aussen,
-c) die Pflege der Beziehungen mit den Behörden des Bundes und anderer Kantone,
-d) der endgültige Abschluss internationaler und interkantonaler Verträge, soweit ihn Gesetze für zuständig erklären,
-e) die Vornahme von Wahlen, soweit diese nicht anderen Organen
-übertragen sind.
 1
 
-§ 90
-1
-Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt
-die andern Träger von öffentlichen Aufgaben.
+1) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
+
+(AGS 2005 S. 195).
+
+22
 
 Verfassung des Kantons Aargau
 
+a)
+b)
+c)
+d)
+e)
+
 110.000
 
+die Wahrung der öffentlichen Ordnung und Sicherheit,
+die Vertretung des Kantons nach innen und nach aussen,
+die Pflege der Beziehungen mit den Behörden des Bundes und anderer Kantone,
+der endgültige Abschluss internationaler und interkantonaler Verträge, soweit ihn Gesetze für zuständig erklären,
+die Vornahme von Wahlen, soweit diese nicht anderen Organen
+übertragen sind.
+
+§ 90
+1
+Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt b) Leitung der
+Verwaltung
+die andern Träger von öffentlichen Aufgaben.
+2
 Er sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung
 und bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige
 Organisation.
@@ -1271,8 +1291,6 @@ die Budgets der ihm zugewiesenen Steuerungsbereiche fest. 1)
 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. 2)
 5
 Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungs- oder Gesetzesrecht widersprechen. 3)
-2
-
 § 91
 Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsände- c) Rechtssetzung
 rungen, Gesetzen und Dekreten vor.
@@ -1286,17 +1304,7 @@ a) soweit das Bundesrecht den Inhalt des Ausführungsrechts im Sinne
 von Absatz 2 festlegt,
 b) in den übrigen Fällen sofern zeitliche Dringlichkeit besteht; die
 Verordnungsbestimmungen verlieren spätestens zwei Jahre nach
-ihrem Inkrafttreten die Gültigkeit. 4)
-3
-Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Verordnungen, soweit nicht kantonale Gesetze erforderlich
-sind.
-4
-Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit
-sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen
-spätestens zwei Jahre nach ihrem Inkrafttreten dahin.
-5
-Die Zuständigkeit des Regierungsrates zu Rechtssetzung darf nicht
-übertragen werden.
+ihrem Inkrafttreten die Gültigkeit. 1)
 1
 
 1) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
@@ -1308,13 +1316,23 @@ Die Zuständigkeit des Regierungsrates zu Rechtssetzung darf nicht
 3) Eingefügt durch Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 195).
-4) Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
-
-(AGS 2002 S. 335).
 
 23
 
 110.000
+
+Verfassung des Kantons Aargau
+
+Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Verordnungen, soweit nicht kantonale Gesetze erforderlich
+sind.
+4
+Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit
+sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen
+spätestens zwei Jahre nach ihrem Inkrafttreten dahin.
+5
+Die Zuständigkeit des Regierungsrates zu Rechtssetzung darf nicht
+übertragen werden.
+3
 
 4. Kollegialsystem
 
@@ -1323,10 +1341,7 @@ Verwaltung
 
 6. Organisationsund Anstaltsrecht
 
-Verfassung des Kantons Aargau
-
 § 92
-1
 Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
 2
 Er wählt den Landammann und den Landstatthalter auf die Dauer eines
@@ -1334,6 +1349,8 @@ Jahres. Eine Wiederwahl für das nächstfolgende Jahr ist ausgeschlossen.
 3
 Der Staatsschreiber leitet die Staatskanzlei, die dem Regierungsrat als
 allgemeine Stabsstelle dient.
+1
+
 § 93
 1
 Die kantonale Verwaltung wird in Departemente gegliedert. Es können
@@ -1357,30 +1374,32 @@ erlassen.
 Selbstständige Anstalten legen im Rahmen des Gesetzes ihre Organisation und die ihnen zukommenden Gebühren fest.
 1
 
-D. Die Gerichte
+1) Eingefügt durch Änderung vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
 
-1. Richterliche
-Unabhängigkeit
+(AGS 2002 S. 335).
 
 24
-
-§ 95
-1
-Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
-2
-Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht
-oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 
 Verfassung des Kantons Aargau
 
 110.000
 
+D. Die Gerichte
+§ 95
+1
+1. Richterliche
+Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
+Unabhängigkeit
+2
+Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht
+oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 § 96
 1
 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der 2. JustizZuständigkeit anderer Behörden plant das Leitungsorgan der Gerichte die verwaltung
 und Leitung
 Tätigkeiten der Gerichte und setzt deren Budgets fest. Es vertritt die der Gerichte 1)
-Gerichte im Verkehr mit anderen Behörden. 2)
+2)
+Gerichte im Verkehr mit anderen Behörden.
 2
 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
 § 97
@@ -1402,16 +1421,11 @@ Das Leitungsorgan der Gerichte kann in der Form des Reglements
 Bestimmungen über die betriebliche Organisation der Gerichte erlassen.
 Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret festgelegt sein. 3)
 § 98
-b) Zivilgerichte
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 a) die Friedensrichter,
-b) die Bezirksgerichtspräsidenten,
-c) die Bezirksgerichte,
-d) das Obergericht.
-2
-Arbeitsrechtliche, handelsrechtliche und mietrechtliche Streitigkeiten
-können besonderen Gerichten zugewiesen werden.
 1
+
+b) Zivilgerichte
 
 1) Fassung gemäss Änderung vom 11. Januar 2005, in Kraft seit 1. August 2005
 
@@ -1427,11 +1441,18 @@ können besonderen Gerichten zugewiesen werden.
 
 110.000
 
+Verfassung des Kantons Aargau
+
+b) die Bezirksgerichtspräsidenten,
+c) die Bezirksgerichte,
+d) das Obergericht.
+2
+Arbeitsrechtliche, handelsrechtliche und mietrechtliche Streitigkeiten
+können besonderen Gerichten zugewiesen werden.
+
 c) Strafgerichte
 
 d) Verwaltungsgerichte
-
-Verfassung des Kantons Aargau
 
 § 99
 1
