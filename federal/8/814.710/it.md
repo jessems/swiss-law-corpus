@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI)"
 short: "ORNI"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
