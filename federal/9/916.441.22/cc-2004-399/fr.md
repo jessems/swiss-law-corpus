@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/399"
 title: "Ordonnance du 23 juin 2004 concernant l'élimination des sous-produits animaux (OESPA)"
 short: "OESPA"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20080401-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/399/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-399-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’élimination des sous-produits animaux
 (OESPA)
-du 23 juin 2004 (Etat le 1er avril 2008)
+du 23 juin 2004 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53 de la loi du 1er juillet 1966 sur les
@@ -54,7 +54,7 @@ Objet et champ d’application
 
 a.
 
-...3
+…3
 
 b.
 
@@ -82,7 +82,7 @@ RS 916.40
 2
 RS 814.01
 3
-Abrogée par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Abrogée par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 1
 
@@ -106,7 +106,7 @@ s’ils sont destinés à la consommation animale, ou
 c.
 
 s’ils sont destinés à être utilisés dans une installation ou une usine de production de biogaz ou de compostage, à moins qu’ils ne proviennent d’un
-ménage privé et qu'ils soient remis à la collecte publique des déchets verts.6
+ménage privé et qu’ils soient remis à la collecte publique des déchets verts.6
 
 3 Les sous-produits animaux qui sont des organismes génétiquement modifiés ou des
 
@@ -154,10 +154,10 @@ l’annexe 4.9
 Nouvelle teneur selon le ch. II 9 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements
 de déchets, en vigueur depuis le 1er janv. 2006 (RS 814.610).
 RS 814.610
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 RS 814.912
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
@@ -220,8 +220,8 @@ e.
 les matières solides séparées des eaux résiduaires produites dans les abattoirs
 de bovins, d’ovins ou de caprins;
 
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 RS 916.401
 [RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l’O du DFI du 23 nov. 2005
 sur les denrées alimentaires d’origine animale (RS 817.022.108).
@@ -299,7 +299,7 @@ d.
 
 les sous-produits animaux issus de matières premières propres à la consommation résultant de la fabrication de denrées alimentaires;
 
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
@@ -377,8 +377,8 @@ d.
 
 la collecte et l’entreposage par l’abattoir de ses propres sous-produits animaux;
 
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 5
 
@@ -439,11 +439,11 @@ l’art. 9, al. 2.
 
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Introduite par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Introduite par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
@@ -507,8 +507,8 @@ charognards, pour autant qu’ils ne présentent pas de signes d’une maladie t
 24
 25
 
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 7
 
@@ -579,7 +579,7 @@ l’annexe 4.
 [RO 2001 17. RO 2005 6043 art. 85 ch. 1]. Voir actuellement l’O du DFI du 23 nov. 2005
 sur les denrées alimentaires d’origine animale (RS 817.022.108).
 RS 817.021.23
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
@@ -662,7 +662,7 @@ les engrais33.
 32
 33
 
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 RS 814.600
 RS 814.610
 RS 814.81
@@ -730,7 +730,7 @@ i.
 les aliments pour animaux qui contiennent des composants visés aux let. a à
 h.
 
-3 ...35
+3 …35
 
 Art. 18a36
 
@@ -755,7 +755,7 @@ b.
 le sang provient d’abattoirs qui n’abattent pas de ruminants ou dans lesquels
 l’abattage de ruminants est séparé dans l’espace;
 
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Abrogé par le ch. 6 de l’annexe à l’O du 15 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 5217).
 Introduit par le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
@@ -839,10 +839,10 @@ de farine de poisson.
 38
 39
 
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Introduit par le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 11
 
@@ -876,7 +876,7 @@ a.41 les sous-produits animaux de catégorie 3 crus ou transformés conformémen
 à l’annexe 4;
 b.
 
-...42
+…42
 
 c.43
 
@@ -918,14 +918,14 @@ vertu de l’art. 13, al. 2.45
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Abrogée par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Abrogée par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
 Introduit par le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
@@ -940,7 +940,7 @@ Art. 22
 
 Alimentation des poissons
 
-1 ...46
+1 …46
 2 L’art. 21, al. 1, let. a, et 2, est applicable par analogie à l’alimentation des poissons.
 
 Section 5
@@ -951,7 +951,7 @@ Art. 23
 
 Conditions
 
-1 ...47
+1 …47
 2 Une autorisation du canton est requise pour exploiter une usine ou une installation
 
 servant à l’élimination de sous-produits animaux.48
@@ -985,7 +985,7 @@ usines ou des installations sont fixées aux annexes 2 et 3.
 47
 48
 
-Abrogé par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Abrogé par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Abrogé par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
 (RO 2007 2711).
 Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
@@ -1054,18 +1054,18 @@ fournisseurs et destinataires, soit communiquée à l’autorité cantonale au p
 
 a.
 
-...54
+…54
 
 b.
 
 des charges qui lui sont liées ne sont pas respectées;
 
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Abrogés par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
 (RO 2007 2711).
 Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Introduit par le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
 (RO 2007 2711).
 Abrogée par le ch. II 2 de l’O du 16 mai 2007, avec effet au 1er juillet 2007
@@ -1136,11 +1136,12 @@ quelles mesures de précaution particulières doivent être prises.
 
 constances inhabituelles non prévisibles, l’élimination des sous-produits animaux
 des catégories 1 et 2 n’est plus possible dans les usines ou les installations prévues à
-
+cet effet, le vétérinaire cantonal peut autoriser l’élimination dans une usine ou une
+installation agréée pour la catégorie 3. Si cette usine ou cette installation élimine de
 55
 56
 
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 Diffusion: Office vétérinaire fédéral, 3003 Berne.
 
 15
@@ -1149,8 +1150,6 @@ Diffusion: Office vétérinaire fédéral, 3003 Berne.
 
 Agriculture
 
-cet effet, le vétérinaire cantonal peut autoriser l’élimination dans une usine ou une
-installation agréée pour la catégorie 3. Si cette usine ou cette installation élimine de
 nouveau exclusivement des sous-produits animaux de catégorie 3, elle doit renouveler son autorisation d’exploiter au sens de l’art. 28.
 Art. 32
 
@@ -1199,24 +1198,25 @@ Contrôles officiels
 1 Les cantons surveillent l’élimination des sous-produits animaux. Ils contrôlent au
 
 moins une fois par an les usines ou les installations.57
-
-57
-
-16
-
-Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2711).
-
-Elimination des sous-produits animaux
-
-916.441.22
-
 2 L’office fédéral édicte des dispositions d’exécution de caractère technique sur la
 
 surveillance du traitement thermique des sous-produits animaux.
 3 Le contrôle de la production et de la mise en circulation des aliments pour animaux
 
 est régi en outre par l’ordonnance du 26 mai 1999 sur les aliments pour animaux58.59
+
+57
+58
+59
+
+16
+
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+RS 916.307
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+
+Elimination des sous-produits animaux
 
 Section 7
 
@@ -1225,6 +1225,8 @@ Responsabilité de l’élimination
 Art. 35
 
 Elimination par le détenteur
+
+916.441.22
 
 1 Quiconque pratique l’abattage d’animaux ou transforme de la viande à titre profes-
 
@@ -1257,12 +1259,6 @@ Art. 37
 Infrastructure cantonale
 
 Le canton veille:
-
-58
-59
-60
-61
-
 a.
 
 à ce qu’une infrastructure appropriée pour la collecte et l’entreposage des
@@ -1273,17 +1269,7 @@ b.
 à ce que des emplacements appropriés pour l’enfouissement éventuel de
 cadavres d’animaux soient prévus.
 
-RS 916.307
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-
-17
-
-916.441.22
 Art. 38
-
-Agriculture
 
 Infrastructure nécessaire au transport
 
@@ -1291,7 +1277,19 @@ Les cantons collaborent pour assurer l’infrastructure nécessaire au transport
 veillent à disposer au moins des conteneurs standard (containers) et des véhicules
 nécessaires au transport des cadavres d’animaux contaminés. La capacité requise est
 d’une tonne pour 8000 unités de gros bétail (UGB).
+
+60
+61
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+
+17
+
+916.441.22
 Art. 39
+
+Agriculture
 
 Exportation de sous-produits animaux
 
@@ -1327,26 +1325,8 @@ entre les détenteurs de sous-produits animaux pour lesquels il a assumé l’é
 l’intérêt général ou qu’il en résulterait des dépenses administratives disproportionnées.
 4 Les cantons règlent la participation financière des communes à l’élimination.
 5 Les réglementations cantonales dérogatoires sont réservées.
-62
-63
-64
-
-18
-
-Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
-[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
-3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
-2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
-2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
-RO 2007 1847 art. 50]. Voir actuellement l’O du 18 avril 2007 (RS 916.443.10).
-
-Elimination des sous-produits animaux
 
 Art. 41
-
-916.441.22
 
 Indemnisation des entreprises d’élimination par les cantons
 
@@ -1355,6 +1335,25 @@ Indemnisation des entreprises d’élimination par les cantons
 cantons remboursent aux entreprises d’élimination les frais d’élimination
 effectifs des sous-produits animaux pris en charge à leur demande, dans la mesure
 où ces frais ne sont pas couverts par le produit de la valorisation.
+
+62
+63
+64
+
+18
+
+Nouvelle teneur selon le ch. II 2 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2711).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
+RO 2007 1847 art. 50]. Voir actuellement l’O du 18 avril 2007 (RS 916.443.10).
+
+Elimination des sous-produits animaux
+
+916.441.22
 
 2 Les remboursements plus élevés ne sont admis que dans la mesure où ils sont
 
@@ -1401,7 +1400,10 @@ est abrogée.
 Aux art. 9, 30, 33, 38, 40 et dans les annexes 1.2, ch. 2, et 1.3, le terme
 «déchets animaux» est remplacé par le terme «sous-produits animaux».
 Art. 4, al. 6, let. b
-...
+…
+Art. 24, al. 1
+…
+
 65
 66
 
@@ -1416,19 +1418,17 @@ Art. 4, al. 6, let. b
 
 Agriculture
 
-Art. 24, al. 1
-...
 Annexe 1.1, ch. 9 et 10
-...
+…
 Disposition transitoire de la modification du 23 juin 2004
-...
+…
 2. Ordonnance du 10 décembre 1990 sur le traitement des déchets67:
 Art. 16, al. 2
-...
+…
 Art. 30
-...
+…
 Art. 32, al. 2, let. d
-...
+…
 Art. 44
 
 Dispositions transitoires
@@ -1451,6 +1451,11 @@ ou aux installations (art. 24) et aux dispositions relatives à l’autocontrôl
 
 installations qui produisent des aliments liquides doivent être adaptées dans un délai
 de 12 mois, celles des installations ou usines de production de biogaz et de compostage dans un délai de 24 mois (annexe 2, ch. 241).70
+Art. 45
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juillet 2004.
 
 67
 68
@@ -1464,24 +1469,11 @@ ordonnance.
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5217).
 RO 2008 1189
-Introduit par le ch. I de l'O du 7 mars 2008 (RO 2008 1189).
+Introduit par le ch. I de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
-Art. 45
-
 916.441.22
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2004.
-
-21
-
-916.441.22
-
-Agriculture
-
 Annexe 171
 (art. 10, 11 et 21)
 
@@ -1500,16 +1492,44 @@ et de transport.
 12
 
 Pendant le transport, une étiquette apposée sur le véhicule, le conteneur, la
-caisse ou autre emballage doit indiquer clairement la catégorie de sous-produits animaux. Cette étiquette doit comporter les textes suivants:
-a. «exclusivement pour l’incinération» dans le cas de sous-produits animaux de catégorie 1;
-b. «impropre à la consommation animale» dans le cas de sous-produits
-animaux de catégorie 2;
-c. «destiné à l’alimentation de (nom du(des) groupe(s) d’animaux spécifique(s) au(x)quel(s) les matières sont destinées)» dans le cas de sousproduits animaux de catégorie 1 admis pour alimenter des carnivores
-(art. 13, al. 2);
-d. «impropre à la consommation humaine» dans le cas de sous-produits
-animaux de catégorie 3.
+caisse ou toute autre forme d’emballage doit indiquer clairement la catégorie
+de sous-produits animaux. La couleur des étiquettes et la mention qui y
+figure sont les suivantes:
+a. couleur rouge et mention «exclusivement pour l’incinération» dans le
+cas de sous-produits animaux de catégorie 1;
+b. couleur jaune et mention «impropre à la consommation animale» dans
+le cas de sous-produits animaux de catégorie 2;
+c. couleur rouge et mention «destiné à l’alimentation de (nom du ou des
+groupes d’animaux spécifiques auxquels les matières sont destinées)»
+dans le cas de sous-produits animaux de catégorie 1 admis pour alimenter des carnivores (art. 13, al. 2);
+d. couleur verte et mention «impropre à la consommation humaine» dans
+le cas de sous-produits animaux de catégorie 3.
+
+13
+
+Les matières des catégories 1 et 2, soumises à une stérilisation sous pression,
+doivent être marquées en cours de transformation avec du triheptanoate de
+glycérol (THG) dans le respect des conditions suivantes:
+a. le THG doit être ajouté après hygiénisation du matériel par traitement
+thermique à 80 °C au moins;
+b. une répartition uniforme du THG doit être garantie;
+c. la concentration minimale dans les matières transformées doit atteindre
+250 mg THG/kg de matière grasse.
+Si, après la stérilisation sous pression, les matières transformées sont directement incinérées dans la même installation ou conduites à l’incinération au
+moyen d’un système fermé, le marquage au THG n’est pas nécessaire.
+
+71
+
+Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217) et le ch. IV
+al. 2 de l’O du 7 mars 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 1189).
+
+21
+
+916.441.22
 
 2
+
+Agriculture
 
 Véhicules et conteneurs
 
@@ -1532,17 +1552,6 @@ d’un type particulier de sous-produits animaux transformés.
 
 Les conteneurs pour sous-produits animaux ne doivent pas être utilisés pour
 des carcasses et des abats destinés à être utilisés comme denrées alimentaires.
-
-71
-
-22
-
-Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5217).
-
-Elimination des sous-produits animaux
-
-916.441.22
 
 25
 
@@ -1575,6 +1584,12 @@ g. le nom, l’adresse et le numéro de contrôle du transporteur;
 h. le nom, l’adresse et le numéro de contrôle du destinataire;
 i. le cas échéant, la nature et le mode de transformation.
 
+22
+
+Elimination des sous-produits animaux
+
+916.441.22
+
 32
 
 La fiche d’accompagnement doit être établie au moins en triple exemplaire
@@ -1592,14 +1607,8 @@ d. le poids des matières;
 e. l’utilisation visée;
 f. le nom, l’adresse et le numéro du destinataire.
 
-23
-
-916.441.22
-
 4
 41
-
-Agriculture
 
 Centres de collecte
 Conception du site
@@ -1644,6 +1653,12 @@ Les centres de collecte doivent disposer d’équipements adéquats pour nettoye
 
 Les centres de collecte doivent être maintenus propres et être désinfectés
 régulièrement.
+
+23
+
+916.441.22
+
+Agriculture
 
 433
 
@@ -1721,7 +1736,7 @@ de systèmes garantissant que les particules de tissus organiques qui parviennen
 
 72
 
-Mise à jour selon le ch. II de l'O du 7 mars 2008 (RO 2008 1189).
+Mise à jour selon le ch. II de l’O du 7 mars 2008 (RO 2008 1189).
 
 25
 
@@ -1941,7 +1956,7 @@ subir un processus de prétraitement conformément à l’annexe 2, ch. 124
 28
 
 Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217) et le ch. II
-de l'O du 7 mars 2008 (RO 2008 1189)..
+de l’O du 7 mars 2008 (RO 2008 1189)..
 
 Elimination des sous-produits animaux
 
@@ -2068,7 +2083,7 @@ n’excèdent pas 0,15 % du poids.
 30
 
 Mise à jour selon le ch. 6 de l’annexe à l’O du 15 nov. 2006 (RO 2006 5217) et le ch. II
-de l'O du 7 mars 2008 (RO 2008 1189).
+de l’O du 7 mars 2008 (RO 2008 1189).
 
 Elimination des sous-produits animaux
 
