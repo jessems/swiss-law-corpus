@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/78924/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/78926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "pdf"
 ---
 
 128.213
 Juristische Prüfungsverordnung (JPV)
-RRB vom 4. Juli 2000 (Stand 1. September 2007)
+RRB vom 4. Juli 2000 (Stand 1. Juli 2008)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 7 Absatz 4, 8 Absatz 3 und 22 Absatz 2 des Gesetzes über
@@ -84,10 +84,12 @@ Zur Gerichtsschreiberprüfung wird zugelassen, wer sich ausweist über:
 a) Arbeit von 3 Jahren auf solothurnischen Gerichten, davon mindestens
 je ein Jahr bei einem Zivil- und einem Strafgericht und in der Regel 6
 Monate beim Obergericht;
+b) den erfolgreichen Abschluss der juristischen Grundausbildung oder einer gleichwertigen Ausbildung in allen Rechtsgebieten, die in § 2 der
 1
-b) den Besuch der juristischen Grundausbildung ) von mindestens 4 Seme2
-stern oder eines gleichwertigen Unterrichts; )
-c) den Besuch des Gerichtsschreiberseminars.
+2
+Verordnung über die juristische Grundausbildung ) aufgezählt sind; )
+c) die Empfehlungen in fachlicher Hinsicht durch die Gerichte, bei wel3
+chen die Arbeit im Sinne von Buchstabe a geleistet wurde. )
 § 4.
 Notariatsprüfung
 Zur Notariatsprüfung wird zugelassen, wer sich ausweist über:
@@ -98,16 +100,16 @@ c) Arbeit von 3 Jahren auf einer solothurnischen Amtschreiberei (Notariat, Grund
 Konkursamt);
 d) den lückenlosen Besuch der Ausbildung gemäss der Verordnung über
 Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung
-3 4
+4 5
 auf die solothurnische Notariatsprüfung vom 7. Juni 2005 ); )
-e) die Empfehlung in fachlicher Hinsicht durch die Konferenz der Fach5
+e) die Empfehlung in fachlicher Hinsicht durch die Konferenz der Fach6
 lehrkräfte. )
 2
 Zur Notariatsprüfung wird ferner zugelassen, wer sich ausweist über:
 a) das Schweizer Bürgerrecht;
 b) Wohnsitz im Kanton Solothurn während mindestens zwei Jahren seit
 Vollendung des 18. Altersjahres;
-c) ein an einer schweizerischen Universität mit dem Master oder dem Li6
+c) ein an einer schweizerischen Universität mit dem Master oder dem Li7
 zentiat abgeschlossenes juristisches Studium; )
 d) ein nach § 7 Absatz 4 dieser Verordnung absolviertes Rechtspraktikum.
 1
@@ -118,41 +120,43 @@ Verfahren
 Die Zulassung wird vom Departement auf schriftliches Gesuch hin verfügt. Dem Gesuch um Zulassung zur Gerichtsschreiber- oder zur Notariatsprüfung sind eine kurze Beschreibung des Lebenslaufs sowie ein Auszug
 aus dem eidgenössischen Strafregister beizulegen; das gilt nicht für Personen, die nach § 6 zum Rechtspraktikum zugelassen worden sind.
 2
-Die mündliche Anwaltsprüfung ist innert vier Jahren seit Beendigung des
-Rechtspraktikums abzulegen. Wer sich nicht rechtzeitig zur Prüfung stellt,
-ist ausgeschlossen. Das Gleiche gilt für die mündliche Notariatsprüfung
-nach § 19 Absatz 3 dieser Verordnung.
-3
-Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen
-erstrecken; das Gesuch ist vor Ablauf der Frist zu stellen.
-________________
+Die mündliche Anwaltsprüfung und die mündliche Notariatsprüfung
+nach § 19 Absatz 3 dieser Verordnung sind innert vier Jahren seit Beendigung des Rechtspraktikums abzulegen, die mündliche Notariatsprüfung
+nach § 18 Absatz 3 dieser Verordnung und die mündliche Gerichtsschrei________________
 1
 
 )
-
-2
-
 )
 )
+4
 )
 5
 )
 6
 )
+7
+)
+2
 3
-4
 
 2
 
-Verordnung über die juristische Grundausbildung vom 7. Juni 2005, BGS
-128.111.
-§ 3 Buchstabe b Fassung vom 26. September 2006.
+BGS 128.111.
+§ 3 Buchstabe b Fassung vom 22. April 2008.
+§ 3 Buchstabe c Fassung vom 22. April 2008.
 BGS 128.121.
 § 4 Absatz 1 Buchstabe d Fassung vom 26. September 2006.
 § 4 Absatz 1 Buchstabe e angefügt am 26. September 2006.
 § 4 Absatz 2 Buchstabe c Fassung vom 26. September 2006.
 
 128.213
+berprüfung innert drei Jahren seit Zulassung zur Prüfung. Wer sich nicht
+1
+rechtzeitig zur Prüfung stellt, ist ausgeschlossen. )
+3
+Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen
+erstrecken; das Gesuch ist vor Ablauf der Frist zu stellen.
+
 C. Das Rechtspraktikum
 § 6.
 Voraussetzungen
@@ -162,26 +166,26 @@ a) über ein an einer schweizerischen Universität mit dem Bachelor, dem
 Master oder dem Lizentiat abgeschlossenes juristisches Studium; für die
 Zulassung zum Rechtspraktikum nach § 7 Absatz 4 dieser Verordnung
 wird ein Abschluss mit dem Master oder dem Lizentiat vorausgesetzt;
-der Abschluss an einer ausländischen Universität ist gleichgestellt, so1
+der Abschluss an einer ausländischen Universität ist gleichgestellt, so2
 weit vom Bundesrecht geboten; )
 b) Wohnsitz im Kanton Solothurn während mindestens zwei Jahren seit
 Vollendung des 18. Altersjahres.
 2
 Dem schriftlichen Zulassungsgesuch sind eine kurze Beschreibung des Lebenslaufs und ein Auszug aus dem Zentralstrafregister beizulegen.
 3
-Die Zulassung wird vom Departement verfügt. Mit der Verfügung werden die Praktikumsstellen festgelegt. Das Departement verfügt die Zulassung von Personen mit Bachelor-Diplom nur, wenn die betreffenden Praktikumsstellen (§ 7 Abs. 2 und 3) im Einzelfall dem Praktikum vorgängig zu2
+Die Zulassung wird vom Departement verfügt. Mit der Verfügung werden die Praktikumsstellen festgelegt. Das Departement verfügt die Zulassung von Personen mit Bachelor-Diplom nur, wenn die betreffenden Praktikumsstellen (§ 7 Abs. 2 und 3) im Einzelfall dem Praktikum vorgängig zu3
 stimmen ).
 § 7.
 Dauer und Praktikumsstellen
 1
 Das Rechtspraktikum dauert 12 Monate. Es ist innert längstens 24 Monaten ab Beginn des Praktikums zu beenden. Für Personen mit BachelorDiplom kann das Departement diese Frist ausnahmsweise verlängern, aber
-3
+4
 insgesamt höchstens um 12 Monate. )
 2
 Davon müssen mindestens 6 Monate bei einem Rechtsanwalt oder einer
 Rechtsanwältin, der oder die im kantonalen Anwaltsregister eingetragen
 ist, absolviert werden. Das Departement führt eine Liste der Rechtsanwälte
-und Rechtsanwältinnen, welche Praktikumsstellen anbieten und kann die4
+und Rechtsanwältinnen, welche Praktikumsstellen anbieten und kann die5
 se in elektronischen Medien veröffentlichen ). Das Departement kann das
 Rechtspraktikum bei einem oder einer im Anwaltsregister eines andern
 Kantons eingetragenen Anwalt oder Anwältin bewilligen; die Bewilligung
@@ -190,14 +194,6 @@ muss vor Antritt eines solchen Rechtspraktikums erteilt sein.
 Im Übrigen kann das Rechtspraktikum auf einem solothurnischen Gericht,
 bei der Staatsanwaltschaft, der Jugendanwaltschaft, bei einem Rechtsdienst der kantonalen Verwaltung, mit Einschluss selbständiger Anstalten,
 oder auf einer solothurnischen Amtschreiberei (Notariat, Grundbuchamt,
-Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt) absolviert
-5
-werden. )
-4
-Das Rechtspraktikum nach § 4 Absatz 2 litera d dieser Verordnung dauert
-6 Monate. Es muss auf einer solothurnischen Amtschreiberei (Notariat,
-Grundbuchamt, Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt) absolviert werden. Ein Rechtspraktikum nach § 7 Absatz 3 wird
-nicht angerechnet.
 
 ________________
 1
@@ -212,17 +208,24 @@ ________________
 2
 3
 
+§ 5 Absatz 2 Fassung vom 22. April 2008.
 § 6 Absatz 1 Buchstabe a Fassung vom 26. September 2006.
 § 6 Absatz 3 Satz 3 angefügt am 26. September 2006.
 § 7 Absatz 1 Fassung vom 26. September 2006.
 § 7 Absatz 2 Satz 2 eingefügt am 26. September 2006.
-§ 7 Absatz 3 Fassung vom 26. September 2006.
 
 3
 
 128.213
+Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt) absolviert
+1
+werden. )
+4
+Das Rechtspraktikum nach § 4 Absatz 2 litera d dieser Verordnung dauert
+6 Monate. Es muss auf einer solothurnischen Amtschreiberei (Notariat,
+Grundbuchamt, Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt) absolviert werden. Ein Rechtspraktikum nach § 7 Absatz 3 wird
+nicht angerechnet.
 5
-
 Abwesenheiten wegen Schwangerschaft, Ferien, Krankheit, Unfall, Militärdienst usw. werden an die Dauer des Rechtspraktikums nicht angerechnet.
 6
 Das Departement kann auf Gesuch hin ausnahmsweise praktische juristische Arbeit vor dem Rechtspraktikum, die der Gesuchsteller oder die Gesuchstellerin im Vollzeitpensum während mindestens einem Jahr oder im
@@ -231,12 +234,12 @@ Stelle ausgeübt hat, teilweise an die Praktikumsdauer nach § 7 Absatz 1
 anrechnen. Der Gesuchsteller oder die Gesuchstellerin hat den Nachweis
 zu erbringen, dass die Arbeit einen wesentlichen Beitrag für die praktische
 juristische Ausbildung und die Prüfungsvorbereitung leisten konnte. Eine
-1
-Anrechnung ist bis maximal 3 Monate insgesamt möglich. )
 2
+Anrechnung ist bis maximal 3 Monate insgesamt möglich. )
+3
 
 § 8. ... )
-§9
+§ 9.
 Praktische Ausbildung
 Die Leitung der Praktikumsstelle ist für die praktische Ausbildung der
 Rechtspraktikanten und Rechtspraktikantinnen verantwortlich.
@@ -255,6 +258,24 @@ Der Verfasser oder die Verfasserin der Prüfungsaufgabe bestimmt die
 zulässigen Hilfsmittel.
 4
 Die mündliche Prüfung dauert pro Prüfungsfach 20 Minuten; sie ist öffentlich und wird im Amtsblatt ausgekündigt.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+4
+
+§ 7 Absatz 3 Fassung vom 26. September 2006.
+§ 7 Absatz 6 angefügt am 26. August 2003.
+§ 8 aufgehoben am 25. Juni 2007.
+
+128.213
 § 11. Bewertung
 1
 Die Juristische Prüfungskommission bewertet die Leistungen mit den
@@ -263,21 +284,6 @@ Prädikaten: sehr gut, gut, befriedigend, genügend, ungenügend; Abstufungen si
 Das Schlussprädikat ist das Mittel aus den Prädikaten der einzelnen
 schriftlichen Prüfungen und der mündlichen Prüfung. Es wird im Anschluss
 an die mündliche Prüfung sofort eröffnet.
-
-________________
-1
-
-)
-)
-
-2
-
-4
-
-§ 7 Absatz 6 angefügt am 26. August 2003.
-§ 8 aufgehoben am 25. Juni 2007.
-
-128.213
 § 12. Zulassung zur mündlichen Prüfung und Abnahme der Prüfung
 1
 Nach Bewertung aller schriftlichen Arbeiten entscheidet die Juristische
@@ -313,15 +319,16 @@ c) in einem Fall aus dem Staats- oder Verwaltungsrecht, mit Einschluss
 von prozessrechtlichen Fragen.
 2
 Pro Prüfungsfach stehen 8 Stunden zur Verfügung.
-3
-Die mündliche Anwaltsprüfung umfasst:
-a) Zivilprozessrecht sowie Grundzüge des Zivilrechts;
-b) Strafprozessrecht sowie Grundzüge des Strafrechts ;
-c) Staats- und Verwaltungsrecht.
 
 5
 
 128.213
+3
+
+Die mündliche Anwaltsprüfung umfasst:
+a) Zivilprozessrecht sowie Grundzüge des Zivilrechts;
+b) Strafprozessrecht sowie Grundzüge des Strafrechts ;
+c) Staats- und Verwaltungsrecht.
 § 16. Eignungsprüfung aufgrund von Bundesrecht
 Die Juristische Prüfungskommission legt im Einzelfall im Rahmen des Bundesrechts den Gegenstand der Eignungsprüfung oder des Prüfungsgesprächs für ausländische Anwälte und Anwältinnen fest.
 b) Gerichtsschreiberprüfung
@@ -356,15 +363,16 @@ b) Notariatsrecht und Notariatspraxis mit Einschluss des ehelichen Güterrechts 
 c) Zivilrecht I (Zivilgesetzbuch, ohne eheliches Güterrecht und Erbrecht);
 d) Zivilrecht II (Obligationenrecht);
 e) Grundzüge des Staats- und Verwaltungsrechts.
+
+6
+
+128.213
 § 19. Für Hochschulabsolventen
 1
 Die schriftliche Notariatsprüfung für Personen, die ein juristisches Studium an einer schweizerischen Hochschule abgeschlossen haben, umfasst die
 Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen
 Schriftsatzes im Sachenrecht, insbesondere Grundbuchrecht mit Einschluss
 der Rechtsgrundausweise, im Schuldbetreibungs- und Konkursrecht, im
-6
-
-128.213
 ehelichen Güterrecht, im Erb- oder im Gesellschaftsrecht oder aus der übrigen Notariatspraxis.
 2
 Für die Prüfung stehen 8 Stunden zur Verfügung.
@@ -399,11 +407,6 @@ c) sie legen die Prüfungen nach der vorliegenden Verordnung ab; während der er
 die schriftlichen und mündlichen Prüfungen noch das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar
 2
 1975 ).
-2
-Schriftliche Prüfungen, die nach dem Prüfungsreglement von 1975 abgelegt worden sind, gelten als Prüfungen nach der vorliegenden Verordnung. Wer eine unter altem Recht abgelegte schriftliche Prüfung unter
-neuem Recht erstmals wiederholt, kann sie ein weiteres Mal wiederholen.
-3
-Wer eine unter altem Recht abgelegte mündliche Prüfung nicht bestanden hat, kann sie unter neuem Recht ein Mal wiederholen.
 ________________
 1
 
@@ -418,6 +421,12 @@ BGS 128.212.
 7
 
 128.213
+2
+
+Schriftliche Prüfungen, die nach dem Prüfungsreglement von 1975 abgelegt worden sind, gelten als Prüfungen nach der vorliegenden Verordnung. Wer eine unter altem Recht abgelegte schriftliche Prüfung unter
+neuem Recht erstmals wiederholt, kann sie ein weiteres Mal wiederholen.
+3
+Wer eine unter altem Recht abgelegte mündliche Prüfung nicht bestanden hat, kann sie unter neuem Recht ein Mal wiederholen.
 § 23. Übergangsbestimmung: Rechtspraktikum
 Bis am 31. Dezember 2003 können 6 Monate des Praktikums ausnahmsweise auf einem solothurnischen Gericht anstatt bei einem Rechtsanwalt oder
 einer Rechtsanwältin, der oder die im kantonalen Anwaltsregister eingetragen ist (§ 7 Abs. 2), absolviert werden.
@@ -444,13 +453,6 @@ lauten die Ziffern 3. – 3.2. neu:
 3. In Rechtsanwalts- und Notariatssachen:
 3.1. Verfügungen nach der Juristischen Prüfungsverordnung;
 3.2. Genehmigung der Berufshaftpflichtversicherung von Notaren.
-5
-
-§ 26. Inkrafttreten )
-Diese Verordnung tritt zusammen mit dem Anwaltsgesetz am 1. Januar
-2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-Die Einspruchsfrist ist am 15. September 2000 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 22. September 2000.
 
 ________________
 1
@@ -471,15 +473,28 @@ BGS 126.375.32; GS 86,574.
 BGS 128.212; GS 86,577.
 GS 93, 734; BGS 122.218.
 
+2
+
+8
+
+128.213
+1
+
+§ 26. Inkrafttreten )
+Diese Verordnung tritt zusammen mit dem Anwaltsgesetz am 1. Januar
+2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+Die Einspruchsfrist ist am 15. September 2000 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 22. September 2000.
+
+________________
+1
+
 )
 
 Inkrafttreten der Änderungen vom:
 - 26. August 2003 am 1. Januar 2004;
 - 26. September 2006 am 1. Januar 2007;
-- 25. Juni 2007 am 1. September 2007.
+- 25. Juni 2007 am 1. September 2007;
+- 22. April 2008 am 1. Juli 2008.
 
-2
-
-5
-
-8
+9
