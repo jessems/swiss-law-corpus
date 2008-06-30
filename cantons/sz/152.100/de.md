@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "152.100"
 title: "Gesetz über die Organisation der Gemeinden und Bezirke"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/84288/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17063"
 format: "pdf-layout"
 ---
@@ -73,7 +73,7 @@ beschliesst:
 
 - a) Sie kann eine Gemeindeordnung erlassen.
 - b) Sie erlässt Rechtssätze, soweit nicht nach kantonalem Recht ein anderes Organ zuständig ist.
-- c) Sie wählt den Gemeindepräsidenten, die übrigen Mitglieder des Gemeinderates, den Gemeindeschreiber, den Vermittler und seinen Stellvertreter so- wie die Rechnungsprüfer.
+- c) Sie wählt den Gemeindepräsidenten, die übrigen Mitglieder des Gemeinderates, den Gemeindeschreiber, den Vermittler und seinen Stellvertreter sowie die Rechnungsprüfer.
 - d) Sie wählt den Säckelmeister, sofern der Gemeinderat nicht ermächtigt ist, die Finanzverwaltung einem andern Mitglied des Gemeinderates zu übertragen.
 - e) Sie setzt den Voranschlag, die Nachkredite und den Steuerfuss fest.
 - f) Sie genehmigt die Rechnung.
@@ -227,6 +227,16 @@ Der Gemeindepräsident stimmt in der offenen Abstimmung nur bei Stimmengleichhei
 
 <sup>3</sup> Bei Stimmengleichheit entscheidet das Los.
 
+###### § 29a[^13] h) Geheime Wahlen- und Abstimmungen
+
+<sup>1</sup> Die Gemeindeversammlung trifft Wahlen und fasst Beschlüsse im offenen Handmehr, sofern nicht die Mehrheit der Stimmenden auf Antrag eines Stimmberechtigten oder des Versammlungsleiters im Einzelfall geheime Wahl oder Abstimmung beschliesst.
+
+<sup>2</sup> Ist geheime Wahl oder Abstimmung beschlossen, so erhält jeder Stimmberechtigte einen amtlichen Wahl- oder Stimmzettel. Diese werden durch die Stimmenzähler eingesammelt oder sind in Urnen im Versammlungslokal einzuwerfen.
+
+<sup>3</sup> Das erforderliche Wahl- und Abstimmungsmaterial ist jederzeit zur Verfügung zu halten.
+
+<sup>4</sup> Der Versammlungsleiter nimmt an geheimen Wahlen und Abstimmungen teil. Ergibt sich bei Wahlen Stimmengleichheit, so zieht er das Los.
+
 ###### § 30 9. Protokoll der Gemeindeversammlung
 
 <sup>1</sup> Der Gemeindeschreiber führt das Protokoll der Gemeindeversammlung. Es muss folgendes enthalten:
@@ -252,7 +262,7 @@ Der Gemeindepräsident stimmt in der offenen Abstimmung nur bei Stimmengleichhei
 
 <sup>3</sup> Der Gemeindepräsident führt mit dem Gemeindeschreiber namens des Gemeinderates die rechtsverbindliche Unterschrift.
 
-###### § 32[^13] 2. Bestellung des Gemeinderates – a) Wählbarkeit
+###### § 32[^14] 2. Bestellung des Gemeinderates – a) Wählbarkeit
 
 <sup>1</sup> Als Gemeinderat ist jede im Kanton stimmberechtigte Person wählbar.
 
@@ -263,7 +273,7 @@ Der Gemeindepräsident stimmt in der offenen Abstimmung nur bei Stimmengleichhei
 
 <sup>3</sup> Sind bei einer Erneuerungswahl gleichzeitig Gemeinderatssitze mit vier- und zweijähriger Amtsdauer zu besetzen, gilt für die Gewählten jene Amtsdauer, für die sie sich mit der Unterzeichnung ihres Wahlvorschlags zur Verfügung gestellt haben. Reichen die Sitze mit entsprechender Amtsdauer hiefür nicht aus, ist die höhere Stimmenzahl unter diesen Gewählten massgebend; verbleiben hingegen Sitze für beide Amtsdauern, werden unter den weitern Gewählten solche mit vierjähriger Amtsdauer in der Reihenfolge ihrer Stimmenzahl verteilt. Bei Stimmengleichheit entscheidet das Los.
 
-###### § 33[^14] b) Ersatzwahlen
+###### § 33[^15] b) Ersatzwahlen
 
 <sup>1</sup> Während einer Amtsdauer freiwerdende Gemeinderatssitze sind innert sechs Monaten neu zu besetzen.
 
@@ -361,7 +371,7 @@ Der Gemeinderat bestimmt die Mitgliederzahl der Kommissionen, soweit sie nicht s
 
 <sup>2</sup> Im Übrigen konstituieren die Kommissionen sich selbst.
 
-###### § 47[^15] e) Geschäftsbehandlung
+###### § 47[^16] e) Geschäftsbehandlung
 
 <sup>1</sup> Die Kommissionen haben, soweit ihnen nicht durch Bundesrecht oder kantonales Recht Entscheidungsbefugnisse eingeräumt sind, dem Gemeinderat Bericht und Antrag zu stellen.
 
@@ -391,11 +401,11 @@ Der Gemeindepräsident und der Säckelmeister haben das Recht, an allen Sitzunge
 
 Der Gemeindepräsident leitet die Gemeindegeschäfte, vollzieht die Beschlüsse des Gemeinderates und erfüllt die ihm durch kantonales Recht übertragenen Aufgaben.
 
-###### § 52[^16] b) Stellvertretung
+###### § 52[^17] b) Stellvertretung
 
 Der Gemeinderat wählt aus seiner Mitte den Vizepräsidenten, der bei Abwesenheit oder Verhinderung den Gemeindepräsidenten in dessen amtlichen Obliegenheiten vertritt. Ist auch der Vizepräsident verhindert, so tritt das vom Gemeinderat bestimmte Mitglied des Gemeinderates an seine Stelle.
 
-###### § 53[^17] c) vorsorgliche Verfügungen
+###### § 53[^18] c) vorsorgliche Verfügungen
 
 <sup>1</sup> Kann der Gemeinderat nicht rechtzeitig einberufen werden, so ist der Gemeindepräsident zu vorsorglichen Verfügungen und Anordnungen verpflichtet. Für die Stellvertretung gilt § 52 dieses Gesetzes.
 
@@ -403,7 +413,7 @@ Der Gemeinderat wählt aus seiner Mitte den Vizepräsidenten, der bei Abwesenhei
 
 <sup>3</sup> Die gleiche Regelung gilt für vorsorgliche Verfügungen der Präsidenten von Kommissionen, welche selbständigen Befugnisse zukommen.
 
-###### § 54[^18] 2. Säckelmeister
+###### § 54[^19] 2. Säckelmeister
 
 <sup>1</sup> Der Säckelmeister steht der Finanzverwaltung und dem Rechnungswesen der Gemeinde vor.
 
@@ -439,7 +449,7 @@ Der Gemeinderat wählt den Stellvertreter des Gemeindeschreibers.
 
 ## F. Andere Beamte und Angestellte
 
-###### § 59[^19] 1. Beamte und Angestellte
+###### § 59[^20] 1. Beamte und Angestellte
 
 <sup>1</sup> Der Gemeinderat wählt die zur Gemeindeverwaltung erforderlichen Beamten und Angestellten.
 
@@ -447,7 +457,7 @@ Der Gemeinderat wählt den Stellvertreter des Gemeindeschreibers.
 
 <sup>3</sup> Soweit die Dienst- und Gehaltsordnung der Gemeinde keine Bestimmungen enthält, richtet sich das Arbeitsverhältnis der Beamten und Angestellten der Gemeinde in Bezug auf Begründung, Dauer und Beendigung sowie allgemeine Rechte und Pflichten nach den Vorschriften für die Mitarbeiter des Kantons.
 
-###### § 60[^20] 2. Lehrer
+###### § 60[^21] 2. Lehrer
 
 <sup>1</sup> Der Gemeinderat stellt die Lehrer an. Er hört vorher den Schulrat an.
 
@@ -475,13 +485,13 @@ Die Ausstandspflicht von Mitgliedern und Schreibern des Gemeinderates oder einer
 
 Die Gemeinderäte sind befugt, im Rahmen des Voranschlags Sitzungs- und Taggelder sowie Pauschalvergütungen für die Tätigkeit des Gemeinderates und der Kommissionen festzusetzen.
 
-###### § 64[^21] 4. Datenschutz
+###### § 64[^22] 4. Datenschutz
 
 <sup>1</sup> Behörden, Kommissionen, Verwaltungsstellen und Anstalten der Gemeinden, Zweckverbände sowie Dritte, soweit ihnen von der Gemeinde öffentliche Aufgaben übertragen wurden, sind verpflichtet, bei der Bearbeitung von Daten die zum Schutze der Grundrechte der betroffenen Person notwendigen Massnahmen zu treffen.
 
 <sup>2</sup> Der Kantonsrat erlässt auf dem Verordnungsweg Vorschriften über den Datenschutz in den Gemeinden.
 
-###### § 65[^22] Wirkungsorientierte Verwaltungsführung
+###### § 65[^23] Wirkungsorientierte Verwaltungsführung
 
 <sup>1</sup> Durch Beschluss der Gemeindeversammlung können die Gemeindeverwaltung oder Teile davon versuchsweise den Grundsätzen der wirkungsorientierten Verwaltungsführung unterstellt werden.
 
@@ -491,7 +501,7 @@ Die Gemeinderäte sind befugt, im Rahmen des Voranschlags Sitzungs- und Taggelde
 - b) die Pflicht zur Einholung von Nachkrediten;
 - c) die Delegation von Kompetenzen des Gemeinderates.
 
-###### §§ 66-87[^23]
+###### §§ 66-87[^24]
 
 # V. Die Aufsicht über die Gemeinden
 
@@ -519,7 +529,7 @@ Die Gemeindeordnung und die durch das kantonale Recht vorgeschriebenen Reglement
 
 <sup>2</sup> Gemeindeordnungen und Reglemente mit erheblichen Mängeln weist er an die Gemeinde zurück; unwesentliche Mängel kann er im Genehmigungsbeschluss durch Abänderung des Reglementes beheben.
 
-###### § 92[^24] cc) Veröffentlichung
+###### § 92[^25] cc) Veröffentlichung
 
 <sup>1</sup> Die Gemeindeordnungen und Reglemente können auf der Gemeindekanzlei eingesehen und bezogen werden.
 
@@ -543,7 +553,7 @@ Die Gemeindeordnung und die durch das kantonale Recht vorgeschriebenen Reglement
 
 <sup>2</sup> Die gleiche Befugnis hat auch der Gemeinderat.
 
-###### § 96[^25] b) Verfahren
+###### § 96[^26] b) Verfahren
 
 Beschwerden gegen Wahlen und Abstimmungen des Volkes sind innert zehn Tagen seit dem Wahl- und Abstimmungstag beim Verwaltungsgericht einzureichen.
 
@@ -553,7 +563,7 @@ Beschwerden gegen Wahlen und Abstimmungen des Volkes sind innert zehn Tagen seit
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
-###### § 98[^26]
+###### § 98[^27]
 
 # VII. Schlussbestimmungen
 
@@ -563,15 +573,21 @@ Beschwerden gegen Wahlen und Abstimmungen des Volkes sind innert zehn Tagen seit
 
 <sup>2</sup> Namentlich sind aufgehoben:
 
-- a) das Gesetz über die Verwaltung der Gemeinde- und Bezirksgüter und über das Rechnungswesen der Gemeinden und Bezirke, vom 13. Februar 1906;[^27]
-- b) die Verordnung über den Kommunaluntersuch, vom 31. März 1921;[^28]
-- c) die Verordnung über die Genehmigung von Statuten und Reglementen durch den Regierungsrat, vom 18. November 1933;[^29]
-- d) die §§ 49, 50, 51, 52, 54 und 58 der Abstimmungsverordnung, vom 27. Juni 1922;[^30]
-- e) § 81 der Organisation des Volksschulwesens für den Kanton Schwyz, vom 26. Oktober 1877.[^31]
+- a) das Gesetz über die Verwaltung der Gemeinde- und Bezirksgüter und über das Rechnungswesen der Gemeinden und Bezirke, vom 13. Februar 1906;[^28]
+- b) die Verordnung über den Kommunaluntersuch, vom 31. März 1921;[^29]
+- c) die Verordnung über die Genehmigung von Statuten und Reglementen durch den Regierungsrat, vom 18. November 1933;[^30]
+- d) die §§ 49, 50, 51, 52, 54 und 58 der Abstimmungsverordnung, vom 27. Juni 1922;[^31]
+- e) § 81 der Organisation des Volksschulwesens für den Kanton Schwyz, vom 26. Oktober 1877.[^32]
 
-###### § 100 2. Anpassung bisherigen Rechts
+###### § 100[^33] 2. Anpassung bisherigen Rechts
 
-Der Kantonsrat wird ermächtigt, weitere Erlasse des bisherigen Rechts abzuändern, soweit sie mit diesem Gesetz in Widerspruch stehen.
+<sup>1</sup> Der Kantonsrat wird ermächtigt, weitere Erlasse des bisherigen Rechts abzuändern, soweit sie mit diesem Gesetz in Widerspruch stehen.
+
+<sup>2</sup> Das Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970[^34] wird wie folgt geändert:
+
+§ 1 Abs. 2
+
+<sup>2</sup> Für Abstimmungen und Wahlen, die in den Bezirken und Gemeinden offen durchgeführt werden, gelten die Bestimmungen der §§ 3-7 und 54, für geheime Wahlen und Abstimmungen an Bezirksgemeinden und Gemeindeversammlungen überdies §§ 37 Abs. 1 Bst. b-g und 49 Abs. 1.
 
 ###### § 101 3. Vollzug
 
@@ -579,13 +595,13 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.
 
 ###### § 102 4. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird zusammen mit dem Kantonsratsbeschluss über eine Abänderung der Kantonsverfassung, vom 29. Oktober 1969,[^32] dem Volk unterbreitet.
+<sup>1</sup> Dieses Gesetz wird zusammen mit dem Kantonsratsbeschluss über eine Abänderung der Kantonsverfassung, vom 29. Oktober 1969,[^35] dem Volk unterbreitet.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^33]
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^36]
 
-[^1]: GS 15-683 mit Änderungen vom 6. Juni 1974 (GS 16-455), vom 27. November 1986 (GS 17-658), vom 13. Mai 1987 (GS 17-683), vom 27. Januar 1993 (GS 18-338), vom 27. Januar 1994 (GS 18-507), vom 26. Juni 1997 (GS 19-194), vom 10. Februar 1999 (mit WAG, GS 19-365), vom 7. Februar 2001 (GS 20-48), vom 27. Juni 2002 (mit PBV für die Lehrpersonen, GS 20-317), vom 24. Juni 2004 (GS 21-27) und vom 23. November 2005 (mit WAG, GS 21-39).
+[^1]: GS 15-683 mit Änderungen vom 6. Juni 1974 (GS 16-455), vom 27. November 1986 (GS 17-658), vom 13. Mai 1987 (GS 17-683), vom 27. Januar 1993 (GS 18-338), vom 27. Januar 1994 (GS 18-507), vom 26. Juni 1997 (GS 19-194), vom 10. Februar 1999 (mit WAG, GS 19-365), vom 7. Februar 2001 (GS 20-48), vom 27. Juni 2002 (mit PBV für die Lehrpersonen, GS 20-317), vom 24. Juni 2004 (GS 21-27), vom 23. November 2005 (mit WAG, GS 21-39) und vom 13. Dezember 2006 (GS 21-120).
 [^2]: Angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6390 Ja gegen 4106 Nein (AbI 1970 484).
-[^3]: Änderung vom 24. Juni 2004 angenommen in der Volksabstimmung vom 26. September 2004 mit 25 376 Ja gegen 18 621 Nein (Abl 2004 1662).
+[^3]: Änderungen vom 24. Juni 2004 angenommen in der Volksabstimmung vom 26. September 2004 mit 25 376 Ja gegen 18 621 Nein (Abl 2004 1662) und vom 13. Dezember 2006 am 17. Juni 2007 mit 19 206 Ja gegen 11 525 Nein (Abl 2007 1084).
 [^4]: Fassung vom 26. Juni 1997.
 [^5]: Fassung vom 26. Juni 1997.
 [^6]: Fassung vom 26. Juni 1997.
@@ -595,24 +611,27 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.
 [^10]: Abs. 2 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 3 wird zu Abs. 2.
 [^11]: Fassung vom 10. Februar 1999.
 [^12]: Abs. 2 am 10. Februar 1999 aufgehoben; Überschrift in der Fassung vom 10. Februar 1999.
-[^13]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 10. Februar 1999.
-[^14]: Abs. 1 in der Fassung vom 23. November 2005; Abs. 2 neu eingefügt am 10. Februar 1999.
-[^15]: Abs. 2 neu eingefügt am 6. Juni 1974.
-[^16]: Fassung vom 7. Februar 2001.
-[^17]: Abs. 1 in der Fassung vom 7. Februar 2001.
-[^18]: Abs. 3 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 4 wird zu Abs. 3.
-[^19]: Abs. 3 neu eingefügt am 7. Februar 2001.
-[^20]: Fassung vom 27. Juni 2002.
-[^21]: Neu eingefügt am 7. Februar 2001.
-[^22]: Neu eingefügt am 24. Juni 2004.
-[^23]: Aufgehoben am 26. Juni 1997.
-[^24]: Fassung vom 13. Mai 1987.
-[^25]: Fassung vom 6. Juni 1974.
-[^26]: Aufgehoben am 26. Juni 1997 (mit Titel Abschnitt VI).
-[^27]: GS 5-255.
-[^28]: GS 9-623.
-[^29]: GS 11-193.
-[^30]: GS 10-30.
-[^31]: RGS I 645.
-[^32]: GS 15-683.
-[^33]: 31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 sind am 1. Januar 1999 (AbI 1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002 2118), vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979) und vom 23. November 2005 am 1. April 2006 (Abl 2006 466) in Kraft getreten.
+[^13]: Neu eingefügt am 13. Dezember 2006.
+[^14]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 10. Februar 1999.
+[^15]: Abs. 1 in der Fassung vom 23. November 2005; Abs. 2 neu eingefügt am 10. Februar 1999.
+[^16]: Abs. 2 neu eingefügt am 6. Juni 1974.
+[^17]: Fassung vom 7. Februar 2001.
+[^18]: Abs. 1 in der Fassung vom 7. Februar 2001.
+[^19]: Abs. 3 in der Fassung vom 7. Februar 2001 aufgehoben. Der bisherige Abs. 4 wird zu Abs. 3.
+[^20]: Abs. 3 neu eingefügt am 7. Februar 2001.
+[^21]: Fassung vom 27. Juni 2002.
+[^22]: Neu eingefügt am 7. Februar 2001.
+[^23]: Neu eingefügt am 24. Juni 2004.
+[^24]: Aufgehoben am 26. Juni 1997.
+[^25]: Fassung vom 13. Mai 1987.
+[^26]: Fassung vom 6. Juni 1974.
+[^27]: Aufgehoben am 26. Juni 1997 (mit Titel Abschnitt VI).
+[^28]: GS 5-255.
+[^29]: GS 9-623.
+[^30]: GS 11-193.
+[^31]: GS 10-30.
+[^32]: RGS I 645.
+[^33]: Abs. 2 neu eingefügt am 13. Dezember 2006.
+[^34]: SRSZ 120.100; GS 15-797.
+[^35]: GS 15-683.
+[^36]: 31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 sind am 1. Januar 1999 (AbI 1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002 2118), vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979), vom 23. November 2005 am 1. April 2006 (Abl 2006 466) und vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) in Kraft getreten.
