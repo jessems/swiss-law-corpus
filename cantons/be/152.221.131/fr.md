@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/127209/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/127211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -228,7 +228,11 @@ Commission cantonale de la jeunesse (CCJ),
 
 g
 
-Commission consultative pour la loi sur les allocations pour enfants.
+la Commission cantonale de la protection de l’enfant (CPE), [Teneur du 9. 4. 2008]
+
+h
+
+la Commission consultative pour l’application de la loi sur les allocations pour enfants. [Introduite le 9. 4. 2008]
 
 2 La Commission cantonale de la jeunesse a le droit de faire des propositions sur toutes les questions se rapportant à la politique
 
@@ -414,8 +418,8 @@ avec une motivation à la Cour suprême. Le Service d'informatique effectue de s
 l'administration décentralisée de la justice et des tribunaux. [Teneur du 18. 10. 2000]
 Art. 12
 Office des affaires communales et de l'organisation du territoire (OACOT)
-L'Office des affaires communales et de l'organisation du territoire
 
+L'Office des affaires communales et de l'organisation du territoire
 a
 
 coordonne les affaires communales dans l'administration cantonale et s'occupe des affaires concernant l'organisation des
@@ -460,7 +464,7 @@ relatifs. [Ancienne lettre [h]]
 
 Art. 13
 Office des mineurs du canton de Berne (OM)
-L'Office des mineurs du canton de Berne
+L’Office cantonal des mineurs [Teneur du 9. 4. 2008]
 a
 
 promeut les institutions et coordonne les activités de l'aide à la jeunesse et à la famille, qu'elle soit publique ou privée,
@@ -477,16 +481,14 @@ ou dans des foyers conformément à l'article 316 CCS [RS 210]; [Teneur du 3. 12
 
 d
 
-est l'autorité cantonale unique au sens de l'article 316, alinéa 1bis CCS chargée de délivrer l'autorisation d'accueillir des
-enfants en vue de leur adoption et d'instruire les procédures d'adoption; [Teneur du 3. 12. 2003]
+est l’autorité cantonale unique au sens de l’article 316, alinéa 1bis CCS chargée de délivrer l’autorisation d’accueillir des
+enfants en vue de leur adoption, d’instruire les procédures d’adoption et de conduire la procédure de recherche de ses
+parents biologiques initiée par un enfant adopté au sens de l’article 268c CCS; [Teneur du 9. 4. 2008]
 
 e
 
-exerce la surveillance sur l'administration de la justice par les tribunaux des mineurs et sur l'exécution des sanctions
-prononcées en vertu du régime applicable aux mineurs délinquants, approuve les conventions d'entretien conclues en vertu
-de l'article 88, 2e alinéa de la loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants [RSB 322.1] et
-autorise les placements à l'étranger en vertu de l'article 8 de l'ordonnance du 1er septembre 1993 sur le régime applicable
-aux mineurs délinquants [Abrogée par O du 20. 12. 2006 sur le régime applicable aux mineurs délinquants (ORM); RSB 322.111]
+exerce la surveillance sur l’administration des tribunaux des mineurs et sur l’exécution des sanctions prononcées par ces
+derniers; [Teneur du 9. 4. 2008]
 
 f
 
@@ -506,8 +508,8 @@ transmet les requêtes relatives à la convention sur le recouvrement des alimen
 
 k
 
-assume le secrétariat de la Commission cantonale de la jeunesse et de l'Association cantonale de la formation des parents
-(VEB);
+assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l’enfant
+et de l’Association cantonale de la formation des parents; [Teneur du 9. 4. 2008]
 
 l
 
@@ -694,3 +696,5 @@ ROB 03–94 (II.); O portant exécution de la loi fédérale sur l'aide aux vict
 ROB 04–3 (II.); O réglant le placement d'enfants; en vigueur dès le 1. 3. 2004
 25.5.2005 O
 ROB 05–58; en vigueur dès le 1. 8. 2005
+9.4.2008 O
+ROB 08–45; en vigueur dès le 1. 7. 2008
