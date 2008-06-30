@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/82309/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Weisungen über die Unterrichtsorganisation an der Volksschule
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 11, 12, 13, 16 und 27 der Verordnung über die Volksschule vom
-2
-19. Oktober 2005,
+19. Oktober 2005,2
 
 beschliesst:
 I. Allgemeines
@@ -28,7 +27,6 @@ I. Allgemeines
 Geltungsbereich
 
 1
-
 Diese Weisungen gelten für alle Schularten der öffentlichen Volksschule mit
 Ausnahme der Sonderschule.
 2
@@ -36,41 +34,41 @@ Sie regeln den Kindergarten, die Primarstufe mit Primarschule und Einführungskl
 Stammklassen A und B.
 3
 Das sonderpädagogische Angebot wird in einem separaten Erlass geregelt.
+
 §2
 
 Jährliche Unterrichtszeit
 
 1
-
 Die jährliche Unterrichtszeit an der öffentlichen Volksschule beträgt 326 bis
 334 Schulhalbtage. Falls das Minimum in einem Schuljahr nicht erreicht wird,
 sind die fehlenden Halbtage im folgenden Schuljahr nachzuholen.
 2
 Die Schulferien haben dem vom Erziehungsrat zu erlassenden Rahmenferienplan zu entsprechen.
+
 §3
 
 Lehrpläne
 
 Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrpläne
 und ergänzenden Vorgaben.
-§4
+§43
 
 Lehrmittel, Materialien
-
-1
 
 Der Erziehungsrat legt für einzelne Fächer und Klassen die obligatorischen
 Lehrmittel fest. Diese sind im Unterricht gemäss Lehrplananforderungen einzusetzen. Als Ergänzung und in den übrigen Fächern können zusätzliche geeignete
 Lehrmittel eingesetzt werden.
 2
-Das Amt für Volksschulen veröffentlicht periodisch eine Lehrmittelliste mit den
-obligatorischen und weiteren empfohlenen Lehrmitteln.
+Das Amt für Volksschulen und Sport veröffentlicht periodisch eine Lehrmittelliste mit den obligatorischen und weiteren empfohlenen Lehrmitteln.
 3
 Der Erziehungsrat erlässt minimale Vorgaben zum allgemeinen Verbrauchsmaterial und zu den speziellen Krediten für Technisches Gestalten und Hauswirtschaft sowie für den Kindergarten.
 4
 Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
 und Verbrauchsmaterialien.
-SRSZ 1.2.2007
+1
+
+SRSZ 1.2.2009
 
 1
 
@@ -81,7 +79,6 @@ II. Kindergarten
 Eintritt
 
 1
-
 Jedes Kind, das am 31. Juli das 5. Altersjahr zurückgelegt hat, besucht im
 nächsten Schuljahr den obligatorischen Kindergarten.
 2
@@ -91,11 +88,10 @@ ein Jahr vorverlegt wird.
 3
 Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich.
 Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
+
 §6
 
 Unterrichtszeit, Alternieren
-
-1
 
 Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage
 zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Verordnung.
@@ -106,22 +102,23 @@ Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren.
 4
 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
 Betreuung zu organisieren.
+1
+
 §7
 
 Empfangs- und Entlassungszeit
 
-1
-
 Für die Kindergartenkinder sind Empfangs- und Entlassungszeiten von höchstens 20 Minuten pro Halbtag erlaubt. Diese zählen zur Unterrichtszeit.
 2
 Der Schulrat entscheidet über die Aufteilung der Empfangs- und Entlassungszeit.
+1
 
 III. Primarstufe
 §8
-1
 
 a) Unterrichtszeit
 
+1
 Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in
 fünf Blöcken mit entsprechenden Fachbereichen erteilt:
 Block A
@@ -142,9 +139,12 @@ Die Lehrperson bestimmt für die Blöcke A, B, und C die Unterrichtszeit innerha
 2
 
 613.111
-
 Block
 A
+
+E
+
+B
 
 Fachbereiche
 
@@ -168,21 +168,20 @@ Schrift
 
 2
 
-2
-
-2
-
-2
-
-2
-
-2
-
 Englisch
-E
+
+2
 
 Französisch
 Bildnerisches Gestalten
+
+2
+
+2
+
+2
+
+2
 
 2
 
@@ -272,8 +271,6 @@ Religion
 
 31
 
-B
-
 Verbindliche Lektionenzahl 24-25
 
 * Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den
@@ -283,23 +280,24 @@ Landeskirchen organisiert und finanziert.
 
 b) Verteilung der Unterrichtszeit
 
-1
-
 Am Vormittag gilt die Blockzeitenregelung gemäss Verordnung. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
 2
-An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für Schulaufsicht eine Genehmigung einzuholen.
+An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei
+Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus
+organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für
+Schulaufsicht eine Genehmigung einzuholen.
 3
 Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren
 in der ersten und zweiten Primarklasse.
 4
 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
 Betreuung zu organisieren.
+1
+
 § 10
 
 Einführungsklasse
 a) Ziel und Inhalt
-
-1
 
 In die Einführungsklassen werden Kinder der ersten Primarklasse aufgenommen, bei denen eine Rückstellung nicht angezeigt ist. Sie werden in kleineren
 Gruppen individueller unterrichtet, weil Schwierigkeiten in der Bewältigung des
@@ -307,15 +305,16 @@ Lerninhaltes der ersten Klasse voraussehbar sind.
 2
 Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei
 Schuljahren.
-§ 11
+1
+
+§ 11 4
 
 b) Zuweisung
 
 Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach
 Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt
-keine Einigung über die Zuweisung zustande, ist eine Abklärung durch den
-schulpsychologischen Beratungsdienst vorzunehmen.
-SRSZ 1.2.2007
+keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
+SRSZ 1.2.2009
 
 3
 
@@ -325,29 +324,27 @@ SRSZ 1.2.2007
 c) Lehrplan und Unterrichtszeit
 
 1
-
 Der Unterricht in den Einführungsklassen richtet sich nach dem Lehrplan für
 die erste Primarklasse.
 2
 Für die Unterrichtszeit der Einführungsklassen gelten die gleichen Bestimmungen wie für die erste Klasse der Primarschule.
+
 § 13
 
 d) Übertritte
 
 1
-
 Nach den zwei Jahren Einführungsklasse, welche als ein Schuljahr zählen,
 erfolgt der Übertritt in die zweite Primarklasse.
 2
 Andere Übertritte können vom Schulrat nach Anhören der Lehrperson und der
 Erziehungsberechtigten und in Beachtung der diesbezüglichen Vorschriften
 bewilligt werden.
+
 IV. Sekundarstufe I
 § 14
 
 Organisationsform: Zwei Modelle
-
-1
 
 Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule
 mit höheren Ansprüchen, Realschule mit mittleren Ansprüchen und Werkschule
@@ -355,6 +352,7 @@ mit Grundansprüchen.
 2
 Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A,
 B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
+1
 
 Stammkl. B
 
@@ -400,7 +398,6 @@ Englisch B
 
 Stütz- und Förderkurse
 3
-
 Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum
 sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen
 geregelt.
@@ -412,8 +409,6 @@ geregelt.
 
 Durchlässigkeit
 
-1
-
 Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler
 können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere
 Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau
@@ -422,22 +417,23 @@ abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maxima
 Die dreiteilige Sekundarstufe I strebt Durchlässigkeit an. Schülerinnen und
 Schüler können in der 1. Klasse ohne Zeitverlust in den nächst höheren Schultyp aufsteigen. Dafür kann ein Förderpool eingesetzt werden, der maximal 80
 Lektionen pro Schulort und Schuljahr umfasst.
-§ 16
+1
 
-3
+§ 16 5
 
 Unterrichtszeit
 
-1
-
 Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss
 nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
+
+1
+
+Fachbereiche
+
 7. Schuljahr
 Sek
 Real
 KOS
-
-Fachbereiche
 
 8. Schuljahr
 Sek
@@ -474,7 +470,7 @@ Verbindliche Lektionenzahl
 KOS
 Obl
 KL-Stunde
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 =
 =
@@ -509,8 +505,10 @@ SRSZ 1.2.2007
 WF
 
 Obl
-7
 
+WF
+
+7
 3-4
 3-4
 3
@@ -523,9 +521,6 @@ Obl
 7
 
 2
-
-2
-
 1
 1
 2
@@ -605,7 +600,7 @@ Klassenlehrerstunde
 2
 4
 
-WF
+2
 
 2
 
@@ -636,27 +631,25 @@ WF
 5
 
 613.111
-2
-
-Die Fachstelle Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+Die Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und
+kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
 3
 Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
 Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
 Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
-§ 17
+2
+
+§ 17 6
 
 Verteilung der Unterrichtszeit
 
 Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche
 Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw.
-mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten
-Fällen kann die Fachstelle Schulaufsicht Ausnahmen bewilligen.
+mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Schulaufsicht Ausnahmen bewilligen.
 § 18
 
 Einführung der kooperativen Sekundarstufe I
-
-1
 
 Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 2
@@ -665,11 +658,11 @@ den gestaffelten, jahrgangsweisen Wechsel. Die Leitungsperson und die Mitglieder
 3
 Ist die kooperative Sekundarstufe I eingeführt, gilt sie mindestens für sechs
 Jahre.
+1
+
 § 19
 
 Abschlussjahr
-
-1
 
 Das Abschlussjahr der obligatorischen Schulzeit ist ein Übergangsjahr zwischen
 der Volksschule und der weiteren beruflichen oder schulischen Laufbahn der
@@ -681,6 +674,8 @@ Die Wahlfächer und die Wahlpflichtfächer können bei beiden Modellen typenübe
 Im Rahmen der geltenden Lektionentafel können bis 15% der Unterrichtszeit
 für den interessenspezifischen Projektunterricht eingesetzt werden. Dieser wird
 in der Regel mit einer Abschlussarbeit beendet.
+1
+
 V. Schlussbestimmungen
 § 20
 1
@@ -688,48 +683,50 @@ V. Schlussbestimmungen
 6
 
 Inkrafttreten
-4
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.7
 
 613.111
-2
-
 Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
-5
-− Weisungen über die Führung von Kindergärten vom 3. April 1974
-6
-− Weisungen über die Einführungsklassen vom 3. Februar 1988
+− Weisungen über die Führung von Kindergärten vom 3. April 19748
+− Weisungen über die Einführungsklassen vom 3. Februar 19889
 − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
-7
-vom 18. März 1993
-8
-− Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974
-9
-− Weisungen zur Orientierungsschule vom 5. Juni 2002
+vom 18. März 199310
+− Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember
+197411
+− Weisungen zur Orientierungsschule vom 5. Juni 200212
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
-1
-
-GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123).
-SRSZ 611.210.
-3
-Berichtigte Fassung vom 23. November 2006.
-4
-1. August 2006 (Abl 2006 1111).
-5
-GS 16-407.
-6
-GS 17-763.
-7
-GS 18-333.
-8
-GS 16-613.
-9
-GS 20-229.
 2
 
-SRSZ 1.2.2007
+1
+GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123) und Änderung vom 2.
+Juli 2008 (GS 22-23c).
+2
+SRSZ 611.210.
+3
+Abs. 2 in der Fassung vom 2. Juli 2008.
+4
+Fassung vom 2. Juli 2008.
+5
+Berichtigte Fassung vom 23. November 2006; Abs. 2 in der Fassung vom 2. Juli 2008.
+6
+Fassung vom 2. Juli 2008.
+7
+1. August 2006 (Abl 2006 1111); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008
+1512) in Kraft getreten.
+8
+GS 16-407.
+9
+GS 17-763.
+10
+GS 18-333.
+11
+GS 16-613.
+12
+GS 20-229.
+
+SRSZ 1.2.2009
 
 7
