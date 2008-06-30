@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18792/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Ecoles publiques
 1 Les écoles publiques cantonales du degré secondaire supérieur sont :
 a) les collèges Saint-Michel, de Gambach, Sainte-Croix et du Sud ;
 b) ...
-c) l’Ecole cantonale de degré diplôme.
+c) l’Ecole de culture générale de Fribourg.
 2 Le Conseil d’Etat peut ouvrir d’autres écoles, ou des classes dans
 d’autres écoles, lorsque les circonstances le justifient.
 Art. 4
@@ -174,7 +174,7 @@ Formation générale préparatoire
 dans certains domaines.
 2 Cette formation conduit à un diplôme. Le Conseil d’Etat détermine
 l’organisation de l’école.
-3 La formation est donnée par l’Ecole cantonale de degré diplôme.
+3 La formation est donnée par les écoles de culture générale.
 Art. 16
 Voies de formation complémentaires
 Le Conseil d’Etat peut, au besoin, organiser des voies de formation
