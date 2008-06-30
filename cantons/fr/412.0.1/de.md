@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18792/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Art. 3
 a) die Kollegien St. Michael, Gambach und Heilig Kreuz sowie das
 Kollegium des Südens;
 b) ...
-c) die Kantonale Diplommittelschule.
+c) die Fachmittelschule Freiburg.
 2 Der Staatsrat kann, wenn es die Umstände rechtfertigen, weitere Schulen
 oder Klassen in anderen Schulen eröffnen.
 Art. 4
@@ -170,8 +170,14 @@ eine berufliche Ausbildung oder auf ein Studium in bestimmten Bereichen
 vorzubereiten.
 2 Dieser Bildungsgang führt zur Erlangung eines Diploms. Der Staatsrat
 bestimmt die Organisation der Schule.
-3 Die allgemeine Vorbereitungsausbildung erfolgt an der Kantonalen
-Diplommittelschule.
+3
+Die
+allgemeine
+Vorbereitungsausbildung
+erfolgt
+an
+den
+Fachmittelschulen.
 Art. 16
 Zusätzliche Bildungsgänge
 Bei Bedarf kann der Staatsrat für Inhaber eines Mittelschuldiploms
