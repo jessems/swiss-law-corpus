@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "461.11"
 title: "Ausführungsreglement zur Bundesgesetzgebung über die Förderung von Turnen und Sport in den Schulen"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/21198/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/21201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4838"
 format: "pdf"
 ---
@@ -23,17 +23,16 @@ gestützt auf die Verordnung des Bundesrates vom 26. Juni 1972 zum
 Bundesgesetz über die Förderung von Turnen und Sport;
 gestützt auf die Verordnung des Bundesrates vom 20. Dezember 1972 über
 die Beiträge an Anlagen für sportliche Ausbildung;
-gestützt auf die Verordnung des eidgenössischen Militärdepartementes
-vom 21. Dezember 1972 über Turnen und Sport in der Schule;
-gestützt auf die Verordnung des eidgenössischen Militärdepartementes
-vom 21. Dezember 1972 über Bundesleistungen an zivile Turn- und
+gestützt auf die Verordnung des eidgenössischen Militärdepartementes vom
+21. Dezember 1972 über Turnen und Sport in der Schule;
+gestützt auf die Verordnung des eidgenössischen Militärdepartementes vom
+21. Dezember 1972 über Bundesleistungen an zivile Turn- und
 Sportverbände und weitere Sportorganisationen;
-gestützt auf die Verordnung des eidgenössischen Militärdepartementes
-vom 27. Februar 1973 über Gesuche für Beiträge an Anlagen für sportliche
+gestützt auf die Verordnung des eidgenössischen Militärdepartementes vom
+27. Februar 1973 über Gesuche für Beiträge an Anlagen für sportliche
 Ausbildung;
-gestützt auf die Verordnung des eidgenössischen Militärdepartementes
-vom 9. März 1973 über Bundesbeiträge für Leiter des freiwilligen
-Schulsportes.
+gestützt auf die Verordnung des eidgenössischen Militärdepartementes vom
+9. März 1973 über Bundesbeiträge für Leiter des freiwilligen Schulsportes.
 Auf Antrag der Erziehungs- und Kultusdirektion,
 
 beschliesst:
@@ -42,35 +41,37 @@ Art. 1
 Zweck
 Das vorliegende Reglement soll Turnen und Sport in den Schulen des
 Kantons organisieren und fördern.
+
 1
 
 Turnen und Sport in den Schulen – R
 
+Art. 2
+
 461.11
 
-Art. 2
 Oberaufsicht
-Die Direktion für Erziehung, Kultur und Sport (die Direktion)
-beaufsichtigt durch das Amt für Sport die Anwendung der
-Bundesgesetzgebung betreffend Turnen und Sport auf dem Gebiete:
+
+Die Direktion für Erziehung, Kultur und Sport (die Direktion) beaufsichtigt
+durch das Amt für Sport die Anwendung der Bundesgesetzgebung
+betreffend Turnen und Sport auf dem Gebiete:
 a) des obligatorischen Turnunterrichts und der Sportlager in den
 öffentlichen und privaten Schulen sowie in den Berufsschulen, die ihr
 unterstehen;
 b) des freiwilligen Schulsports;
 c) der Aus- und Fortbildung des Lehrpersonals;
-d) der
-für
-den
-Turnund
-Sportunterricht
-notwendigen
-Schuleinrichtungen, sowohl was ihre Anlage, ihre Erweiterung, ihre
-Ausstattung als auch ihre Finanzierung anbelangt.
+d) der für den Turn- und Sportunterricht notwendigen Schuleinrichtungen,
+sowohl was ihre Anlage, ihre Erweiterung, ihre Ausstattung als auch
+ihre Finanzierung anbelangt.
 Art. 3 und 4
 ...
 Art. 5
+
 Kantonaler Inspektor
-1 Der kantonale Inspektor für Turn- und Sportunterricht (der kantonale
+
+1
+
+Der kantonale Inspektor für Turn- und Sportunterricht (der kantonale
 Inspektor) hat, unter Vorbehalt der Kompetenzen anderer Behörden des
 Kantons oder der Gemeinden, folgende unmittelbare Aufsichts-,
 Organisations-, Koordinations- und Verwaltungsbefugnisse:
@@ -84,7 +85,8 @@ d) Aufsicht über den freiwilligen Schulsport;
 e) Zusammenarbeit mit der eidgenössischen Turn- und Sportkommission,
 der eidgenössischen Turn- und Sportschule und den Universitäten;
 f) ...
-g) Zusammenarbeit mit den Organen, die mit der Information in Turnund Sportangelegenheiten betraut sind;
+g) Zusammenarbeit mit den Organen, die mit der Information in Turn- und
+Sportangelegenheiten betraut sind;
 h) periodische Erstellung der in Artikel 6 Abs. 3 des Bundesgesetzes vom
 17. März 1972 über die Förderung von Turnen und Sport vorgesehenen
 Berichte.
@@ -100,18 +102,17 @@ Turnen und Sport in den Schulen – R
 Der kantonale Inspektor nimmt an den Sitzungen der kantonalen
 Sportkommission und der kantonalen Kommission für Schulbauten als
 Mitglied teil.
-
 II. Obligatorischer Turnunterricht
 Art. 6
 Sporthalbtage oder Sporttage
 1 Der Turnunterricht ist für die Schüler beider Geschlechter obligatorisch.
 2 In den Kindergärten, den Primar- und Orientierungsschulen sowie in den
-Gymnasien und Lehrerseminarien sind pro Woche mindestens drei
-Stunden Turnunterricht zu erteilen.
-2bis Als Übergangslösung, jedoch längstens bis zum Beginn des
-Schuljahres 2009/10, wird für die 3. Klassen der Orientierungsschulen, die
-nicht über die nötige Infrastruktur verfügen, die Kürzung von einer
-Lektion pro Woche beibehalten.
+Gymnasien und der Pädagogischen Hochschule sind pro Woche mindestens
+drei Stunden Turnunterricht zu erteilen.
+2bis Als Übergangslösung, jedoch längstens bis zum Beginn des Schuljahres
+2009/10, wird für die 3. Klassen der Orientierungsschulen, die nicht über
+die nötige Infrastruktur verfügen, die Kürzung von einer Lektion pro
+Woche beibehalten.
 2ter In den Kindergärten ist der Unterricht auf die Woche verteilt und
 umfasst den Unterricht von Turnen, Rhythmik und Bewegung.
 2quater Übergangsweise wird für die Klassen der Sekundarstufe II in den
@@ -126,15 +127,19 @@ Vorzug im Freien.
 Wettkämpfe, während dieser Sporthalbtage oder Sporttage durchgeführt.
 5 ...
 Art. 7
+
 Sportlager
+
 1 Sofern es die lokalen Umstände rechtfertigen, organisieren die Schulen
+
 die in Artikel 1 Abs. 2 der Verordnung vom 26. Juni 1972 zum
 Bundesgesetz über die Förderung von Turnen und Sport vorgesehenen
 Sportlager.
 2 Die Sportlager werden im Einvernehmen mit dem Lehrpersonal, den
-lokalen Behörden, dem Schulinspektor oder dem Schuldirektor
-veranstaltet. Das Programm muss vom kantonalen Inspektor geprüft und
-genehmigt werden.
+lokalen Behörden, dem Schulinspektor oder dem Schuldirektor veranstaltet.
+Das Programm muss vom kantonalen Inspektor geprüft und genehmigt
+werden.
+
 3
 
 Turnen und Sport in den Schulen – R
@@ -157,14 +162,17 @@ Leistungsprüfung ablegen.
 2
 
 Art. 9
+
 Dispensen
-Wird die Befreiung von Turnstunden, Leistungsprüfungen
-Sportlagern verlangt, kann ein ärztliches Zeugnis eingeholt werden.
 
-oder
-
+Wird die Befreiung von Turnstunden, Leistungsprüfungen oder Sportlagern
+verlangt, kann ein ärztliches Zeugnis eingeholt werden.
 Art. 10
+
 Freiwilliger Schulsport
+
+1
+
 Die Schulen können während der obligatorischen Schulwochen, aber
 ausserhalb der Unterrichtsstunden, den freiwilligen Schulsport
 organisieren.
@@ -173,53 +181,60 @@ organisieren.
 gemäss den in den Primarschulen und in der Orientierungsstufe geltenden
 Bestimmungen betreffend die Übernahme der Besoldungen der
 Lehrerschaft verteilt. Der Staat übernimmt den gesamten Restbetrag der
-Entschädigungen, die den Leitern der Gymnasien und der
-Lehrerseminarien ausbezahlt werden.
+Entschädigungen, die den Leitern der Gymnasien und der Pädagogischen
+Hochschule ausbezahlt werden.
 3 Die als freiwilliger Schulsport angemeldeten Kurse gelangen nicht in den
 Genuss der Entschädigungen von Jugend und Sport.
-1
-
 III. Ausbildung des Lehrpersonals
 Art. 11
+
 Praktische, theoretische und didaktische Ausbildung
-Die praktische Ausbildung der Schüler der Lehrerseminarien beträgt
-grundsätzlich 3 Stunden pro Woche. Während der zwei letzten Schuljahre
-ist gewöhnlich eine zusätzliche Unterrichtsstunde der theoretischen und
-didaktischen Ausbildung der Schüler zu widmen.
+
+Die praktische Ausbildung der Schüler der Pädagogischen Hochschule
+beträgt grundsätzlich 3 Stunden pro Woche. Während der zwei letzten
+Schuljahre ist gewöhnlich eine zusätzliche Unterrichtsstunde der
+theoretischen und didaktischen Ausbildung der Schüler zu widmen.
 Art. 12
 Prüfung
 Das Reglement betreffend die Primarlehrerpatentprüfungen enthält die
 Bestimmungen für die Prüfung gemäss Artikel 13 der Verordnung des
+eidgenössischen Militärdepartementes vom 21. Dezember 1972 über
+Turnen und Sport in der Schule.
 
 4
 
 Turnen und Sport in den Schulen – R
 
+Art. 13
+
 461.11
 
-eidgenössischen Militärdepartementes vom 21. Dezember 1972 über
-Turnen und Sport in der Schule.
-Art. 13
 Zuteilung des Unterrichts
+
 1 In den Primarschulklassen wird in der Regel das Lehrpersonal mit dem
+
 Turn- und Sportunterricht betraut; die von der Direktion genehmigten
 Dispensen bleiben vorbehalten.
 2 In der Orientierungsstufe und in den Mittelschulen wird dieser Unterricht
-von Lehrern erteilt, die im Besitze eines eidgenössischen oder eines von
-der Direktion anerkannten Diploms sind.
+von Lehrern erteilt, die im Besitze eines eidgenössischen oder eines von der
+Direktion anerkannten Diploms sind.
 Art. 14
+
 Fortbildungskurse
-Der kantonale Inspektor sieht für das Lehrpersonal regelmässig
-Fortbildungskurse vor.
-2 Diese Kurse werden grundsätzlich von der freiburgischen Vereinigung
-für Turn- und Sportunterricht organisiert.
+
 1
 
+Der kantonale Inspektor sieht für das Lehrpersonal regelmässig
+Fortbildungskurse vor.
+2 Diese Kurse werden grundsätzlich von der freiburgischen Vereinigung für
+Turn- und Sportunterricht organisiert.
 IV. Schlussbestimmung
 Art. 15–18
 …
 Art. 19
+
 Inkrafttreten
+
 Das vorliegende Reglement tritt bei seiner Veröffentlichung in Kraft. Es ist
 im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben. 1)
