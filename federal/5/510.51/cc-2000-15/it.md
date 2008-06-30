@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/15"
 title: "Ordinanza del 13 dicembre 1999 concernente la procedura di approvazione dei piani per costruzioni e impianti militari (Ordinanza concernente l'approvazione dei piani di costruzioni militari, OAPCM)"
 short: "OAPCM"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-15-20000101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/15/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-15-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,10 +18,10 @@ per costruzioni e impianti militari
 
 (Ordinanza concernente l’approvazione dei piani di costruzioni
 militari, OAPCM)
-del 13 dicembre 1999 (Stato 18 gennaio 2000)
+del 13 dicembre 1999 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
-visti gli articoli 126-130 e 151 capoverso 4 della legge militare del 3 febbraio 1995 1
+visti gli articoli 126-130 e 151 capoverso 4 della legge militare del 3 febbraio 19951
 (LM),
 ordina:
 
@@ -43,7 +43,8 @@ servono direttamente all’impiego o alla condotta del combattimento dell’eser
 b.
 
 consentono di preparare, realizzare e sostenere l’impiego o la condotta del
-combattimento dell’esercito, ossia tutte le costruzioni e tutti gli impianti gestiti segnatamente ai fini del sostegno, del servizio sanitario, delle trasmissioni, del servizio dei trasporti e del servizio territoriale dell’esercito;
+combattimento dell’esercito, ossia tutte le costruzioni e tutti gli impianti
+gestiti segnatamente ai fini del sostegno, del servizio sanitario, delle trasmissioni, del servizio dei trasporti e del servizio territoriale dell’esercito;
 
 c.
 
@@ -52,7 +53,7 @@ servono all’istruzione militare;
 d.
 
 sono direttamente necessari all’esercizio normale e conforme alla legge delle
-costruzioni e degli impianti secondo le lettere a-c.
+costruzioni e degli impianti secondo le lettere a–c.
 
 Art. 2
 
@@ -68,9 +69,8 @@ Generi di procedura e diritto applicabile
 
 contemplare anche parti della procedura d’espropriazione (procedura combinata).
 RU 2000 69
-RS 510.10
-
 1
+RS 510.10
 
 1
 
@@ -79,15 +79,16 @@ RS 510.10
 Organizzazione e amministrazione
 
 2 La procedura semplificata di approvazione dei piani si applica ai casi previsti
-
 dall’articolo 128 capoversi 1 e 2 LM.
-3 Le prescrizioni della legge sulla procedura amministrativa2 sono applicabili sussi-
+3 Le prescrizioni della legge del 20 dicembre 19682
 
-diariamente.
+sulla procedura amministrativa
+
+sono applicabili sussidiariamente.
 4 Nella misura in cui l’utilizzazione civile sottostà alla procedura di approvazione
-
 dei piani militare, sono applicabili le disposizioni materiali del diritto di pianificazione del territorio, segnatamente gli articoli 22 e 24 della legge del 22 giugno 19793
 sulla pianificazione del territorio.
+
 Art. 4
 
 Protezione di impianti militari
@@ -96,7 +97,7 @@ Protezione di impianti militari
 
 per analogia, fatte salve le prescrizioni concernenti la tutela del segreto. I Cantoni, i
 Comuni e i terzi sono consultati soltanto se necessario.
-2 L’autorità di approvazione dei piani può stabilire oneri e co ndizioni.
+2 L’autorità di approvazione dei piani può stabilire oneri e condizioni.
 
 Art. 5
 
@@ -129,17 +130,16 @@ Piano settoriale Militare
 
 1 Il DDPS assicura la pianificazione e la coordinazione di massima di progetti mili-
 
-tari che incidono considerevolmente sull’assetto del territorio e sull’ambiente mediante il piano settoriale Militare. Sono eccettuati i progetti cui è applicabile la legge
-federale del 23 giugno 1950 4 concernente la protezione delle opere militari.
+tari che incidono considerevolmente sull’assetto del territorio e sull’ambiente
+mediante il piano settoriale Militare. Sono eccettuati i progetti cui è applicabile la
+legge federale del 23 giugno 19504 concernente la protezione delle opere militari.
 2 L’inserimento di un progetto nella categoria “dati acquisiti” del piano settoriale
 
 Militare deve avere luogo, di principio, prima di presentare la domanda di approvazione dei piani.
 3 L’approvazione dei piani di un progetto rilevante in materia di piano settoriale pre-
 
 suppone il suo inserimento nella categoria “dati acquisiti” del piano settoriale Militare.
-4 Per i progetti di piano settoriale, per i quali contemporaneamente viene eseguito un
 
-esame dell’impatto sull’ambiente, la procedura concernente il piano settoriale deve
 2
 3
 4
@@ -154,8 +154,11 @@ Approvazione dei piani di costruzioni militari
 
 510.51
 
+4 Per i progetti di piano settoriale, per i quali contemporaneamente viene eseguito un
+esame dell’impatto sull’ambiente, la procedura concernente il piano settoriale deve
 essere avviata, di principio, soltanto dopo la presentazione dei risultati dell’indagine
-preliminare nel senso dell’articolo 8 dell’ordinanza del 19 ottobre 19885 concernente l’esame dell’impatto sull’ambiente.
+preliminare nel senso dell’articolo 8 dell’ordinanza del 19 ottobre 19885 concernente
+l’esame dell’impatto sull’ambiente.
 5 L’autorità competente per l’approvazione dei piani provvede alla coordinazione
 
 della procedura concernente il piano settoriale e della procedura d’approvazione dei
@@ -169,7 +172,8 @@ Art. 7
 torità competente per l’approvazione dei piani. Essa contiene segnatamente:
 a.
 
-una descrizione approssimativa del progetto con la giustificazione delle necessità e dell’ubicazione vincolata;
+una descrizione approssimativa del progetto con la giustificazione delle
+necessità e dell’ubicazione vincolata;
 
 b.
 
@@ -284,7 +288,7 @@ il rapporto dell’esame dell’impatto nel senso dell’ordinanza del 19 ottobr
 19886 concernente l’esame dell’impatto sull’ambiente, oppure il rapporto
 concernente l’impatto della costruzione e dell’esercizio sull’assetto territoriale e sull’ambiente nonché le misure previste in merito, inclusi eventuali
 risultati dell’esame concernenti i siti contaminati, l’inquinamento fonico, del
-suolo, atmosferico e delle acque, nonché l’analisi dei rischi secondo l’ordinanza del 27 febbraio 1991 7 sulla protezione contro gli incidenti rilevanti;
+suolo, atmosferico e delle acque, nonché l’analisi dei rischi secondo l’ordinanza del 27 febbraio 19917 sulla protezione contro gli incidenti rilevanti;
 
 h.
 
@@ -316,7 +320,7 @@ Approvazione dei piani di costruzioni militari
 510.51
 
 m. le domande di dissodamento con le indicazioni secondo le direttive giusta
-l’articolo 5 dell’ordinanza del 30 novembre 1992 8 sulle foreste;
+l’articolo 5 dell’ordinanza del 30 novembre 19928 sulle foreste;
 n.
 
 l’inserimento nel piano settoriale Militare;
@@ -344,7 +348,6 @@ ciate (punti d’intersezione con gli spigoli superiori dei puntoni) e l’incli
 tetto; nel caso di tetti piani, l’altezza del parapetto. L’altezza dello spigolo superiore
 del pavimento al pianterreno va segnalata con una traversa.
 3 Le domande intese a facilitare il picchettamento o l’indicazione dei profili devono
-
 essere presentate il più tardi in occasione del deposito della pertinente documentazione.
 4 Il
 
@@ -364,9 +367,9 @@ Art. 12
 Deposito ufficiale dei piani
 
 1 Il Comune deposita ufficialmente la documentazione relativa alla domanda.
-2 Il deposito è annunciato dall’autorità competente per l’approvazione dei piani ne-
+2 Il deposito è annunciato dall’autorità competente per l’approvazione dei piani negli
 
-gli organi ufficiali del Cantone e dei Comuni, nonché nel Foglio federale. Occorre
+organi ufficiali del Cantone e dei Comuni, nonché nel Foglio federale. Occorre
 indicare esplicitamente la possibilità di partecipare durante il termine di esposizione.
 3 I costi della pubblicazione sono a carico del DDPS.
 
@@ -387,12 +390,12 @@ RS 921.01
 
 Organizzazione e amministrazione
 
-2 L’autorità competente per l’approvazione dei piani può rinunciare all’esecuzione
+2 L’autorità competente per l’approvazione dei piani può rinunciare all’esecuzione di
 
-di una procedura di partecipazione, se il richiedente prova che la popolazione interessata ha potuto partecipare già prima in modo adeguato e che nel frattempo le condizioni non si sono modificate considerevolmente.
+una procedura di partecipazione, se il richiedente prova che la popolazione interessata ha potuto partecipare già prima in modo adeguato e che nel frattempo le condizioni non si sono modificate considerevolmente.
 3 Nell’ambito della procedura semplificata di approvazione dei piani non ha luogo
-
 alcuna procedura di partecipazione.
+
 Art. 14
 
 Opposizioni
@@ -430,8 +433,8 @@ Art. 17
 
 Consultazione del richiedente
 
-L’autorità competente per l’approvazione dei piani sottopone al richiedente i pareri
-e le opposizioni, nonché le proposte della popolazione e lo consulta.
+L’autorità competente per l’approvazione dei piani sottopone al richiedente i pareri e
+le opposizioni, nonché le proposte della popolazione e lo consulta.
 Art. 18
 
 Consultazione delle autorità specializzate della Confederazione
@@ -440,9 +443,6 @@ Consultazione delle autorità specializzate della Confederazione
 
 fondano sugli articoli 62a e 62b della legge del 21 marzo 19979 sull’organizzazione
 del Governo e dell’Amministrazione.
-2 L’autorità competente per l’approvazione dei piani sottopone alle autorità specia-
-
-lizzate della Confederazione i pareri dei Cantoni e dei Comuni, nonché le opposi-
 
 9
 
@@ -454,7 +454,9 @@ Approvazione dei piani di costruzioni militari
 
 510.51
 
-zioni e le proposte della popolazione. Le autorità specializzate si esprimono in modo
+2 L’autorità competente per l’approvazione dei piani sottopone alle autorità specia-
+
+lizzate della Confederazione i pareri dei Cantoni e dei Comuni, nonché le opposizioni e le proposte della popolazione. Le autorità specializzate si esprimono in modo
 definitivo entro un mese.
 Art. 19
 
@@ -469,7 +471,9 @@ concernente l’esame dell’impatto sull’ambiente.
 
 Sezione 4: Procedura d’istruzione e di conciliazione
 Art. 20
-1 L’autorità competente per l’approvazione dei piani accerta i fatti. Essa può segnatamente ordinare ispezioni oculari.
+1 L’autorità competente per l’approvazione dei piani accerta i fatti. Essa può segna-
+
+tamente ordinare ispezioni oculari.
 2 Essa può convocare le parti a udienze di conciliazione. Funge da mediatore fra le
 
 stesse.
@@ -490,10 +494,7 @@ preché ne siano interessate, il più tardi in occasione della notificazione del
 Capitolo 3: Procedura semplificata di approvazione dei piani
 Art. 22
 1 La procedura semplificata di approvazione dei piani si fonda sull’articolo 128 LM.
-2 Gli adattamenti importanti del progetto durante la procedura di approvazione dei
 
-piani devono essere annunciati agli interessati prima della decisione di approvazione
-dei piani.
 10
 
 RS 814.011
@@ -503,6 +504,10 @@ RS 814.011
 510.51
 
 Organizzazione e amministrazione
+
+2 Gli adattamenti importanti del progetto durante la procedura di approvazione dei
+piani devono essere annunciati agli interessati prima della decisione di approvazione
+dei piani.
 
 Capitolo 4: Procedura combinata
 Art. 23
@@ -514,10 +519,10 @@ Avvio della procedura
 competente per l’approvazione dei piani esegue la procedura legale d’espropriazione
 nell’ambito della procedura di approvazione dei piani sino alla decisione sull’opposizione compresa secondo l’articolo 55 della legge federale del 20 giugno 193011
 sull’espropriazione (LEspr).
-2 Il richiedente trasmette all’autorità competente per l’approvazione dei piani la do-
+2 Il richiedente trasmette all’autorità competente per l’approvazione dei piani la
+documentazione necessaria secondo l’articolo 27 LEspr. Dopo averla esaminata, se
+del caso, l’autorità citata chiede di completare la documentazione.
 
-cumentazione necessaria secondo l’articolo 27 LEspr. Dopo averla esaminata, se del
-caso, l’autorità citata chiede di completare la documentazione.
 Art. 24
 
 Picchettamento
@@ -542,7 +547,7 @@ le richieste che mirano a una modifica dei piani;
 
 c.
 
-le richieste secondo gli articoli 7-10 LEspr 12;
+le richieste secondo gli articoli 7-10 LEspr12;
 
 d.
 
@@ -553,31 +558,29 @@ Art. 26
 Procedura abbreviata
 
 L’autorità competente per l’approvazione dei piani può autorizzare una procedura
-abbreviata conformemente agli articoli 33-34 LEspr13.
-Art. 27
-
-Procedura di conciliazione
-
-La procedura di conciliazione secondo l’articolo 45 LEspr14 è eseguita dall’autorità
-competente per l’approvazione dei piani.
+abbreviata conformemente agli articoli 33–34 LEspr13.
 
 11
 12
 13
-14
 
 8
 
 RS 711
 RS 711
 RS 711
-RS 711
 
 Approvazione dei piani di costruzioni militari
 
-Art. 28
+Art. 27
 
 510.51
+
+Procedura di conciliazione
+
+La procedura di conciliazione secondo l’articolo 45 LEspr14 è eseguita dall’autorità
+competente per l’approvazione dei piani.
+Art. 28
 
 Pretese
 
@@ -604,12 +607,14 @@ eventualmente la decisione sull’impatto ambientale;
 b.
 
 le decisioni sulle opposizioni contro espropriazioni rimaste contestate nella
-procedura di conciliazione, nonché sulle richieste di modifica di piani e richieste secondo gli articoli 7-10 LEspr 15;
+procedura di conciliazione, nonché sulle richieste di modifica di piani e
+richieste secondo gli articoli 7-10 LEspr15;
 
 c.
 
 le condizioni e gli oneri che risultano da consultazioni o udienze di conciliazione, in particolare per quanto riguarda gli aspetti tecnici, le misure per la
-protezione della salute e della sicurezza dei lavoratori, l’esecuzione dei lavori, le misure di protezione durante i lavori e il ripristino dei luoghi nello
+protezione della salute e della sicurezza dei lavoratori, l’esecuzione dei
+lavori, le misure di protezione durante i lavori e il ripristino dei luoghi nello
 stato originale;
 
 d.
@@ -618,12 +623,25 @@ le condizioni concernenti il controllo dei lavori di costruzione e l’esercizio
 
 e.
 
-le indicazioni di come sono state considerate le proposte della popolazi one.
+le indicazioni di come sono state considerate le proposte della popolazione.
 
 4 La decisione di approvazione dei piani avviene, di regola, entro tre mesi dalla
 
 chiusura della procedura di eliminazione delle divergenze. Se questo termine non
 può essere rispettato, l’autorità competente per l’approvazione comunica al richiedente, con l’indicazione dei motivi, quando prenderà detta decisione.
+
+14
+15
+
+RS 711
+RS 711
+
+9
+
+510.51
+
+Organizzazione e amministrazione
+
 Art. 30
 
 Notificazione
@@ -631,8 +649,6 @@ Notificazione
 1 La decisione è notificata con invio raccomandato:
 
 a.
-
-15
 
 al richiedente;
 
@@ -643,14 +659,6 @@ ai Cantoni e ai Comuni interessati;
 c.
 
 agli opponenti.
-
-RS 711
-
-9
-
-510.51
-
-Organizzazione e amministrazione
 
 2 L’autorità competente per l’approvazione dei piani comunica le sue decisioni per
 
@@ -664,11 +672,9 @@ Inizio dei lavori
 1 La realizzazione di un progetto soggetto all’approvazione può iniziare soltanto
 
 quando la decisione di approvazione dei piani è esecutiva.
-2 L’autorità
+2 L’autorità competente per l’approvazione dei piani può consentire eccezioni quan-
 
-competente per l’approvazione dei piani può consentire eccezioni
-
-quando:
+do:
 a.
 
 gli interessati hanno acconsentito ad anticipare l’inizio dei lavori;
@@ -687,15 +693,34 @@ Adattamenti ulteriori al progetto
 
 Gli adattamenti ulteriori del progetto devono essere sottoposti all’autorità competente per l’approvazione dei piani. Essa ordina una nuova procedura di approvazione
 dei piani qualora si tratti di adattamenti importanti.
+Art. 32a16
+
+Comunicazione della conclusione dei lavori
+
+L’organo competente del DDPS informa entro 30 giorni dalla conclusione dei lavori
+il servizio cantonale competente per la vigilanza sulla misurazione ufficiale in merito a modifiche che rendono necessaria una tenuta a giorno della misurazione ufficiale.
 
 Capitolo 6: Disposizioni finali
 Art. 33
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 199516 concernente la procedura d’autorizzazione per
+L’ordinanza del 25 settembre 199517 concernente la procedura d’autorizzazione per
 costruzioni e impianti militari è abrogata.
+16
+17
+
+10
+
+Introdotto dal n. 2 dell'all. all'O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2745).
+[RU 1995 4784]
+
+Approvazione dei piani di costruzioni militari
+
 Art. 34
+
+510.51
 
 Disposizione transitoria
 
@@ -708,8 +733,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-16
+11
 
-10
+510.51
 
-[RU 1995 4784]
+12
+
+Organizzazione e amministrazione
