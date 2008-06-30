@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "454.110"
 title: "Verordnung über den öffentlichen Strandboden und Materialentnahmen aus öffentlichen Gewässern"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/83386/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16882"
 format: "pdf-layout"
 ---
@@ -37,7 +37,7 @@ Wo ein Gewässer nicht Eigentum des Hoheitsträgers ist, bedarf die Entnahme von
 
 <sup>1</sup> Konzessionen und Bewilligungen sind nur zulässig, wenn die Interessen der Wasserverbauung, des Gewässerschutzes, des Natur- und Heimatschutzes und der Fischerei nicht entgegenstehen, oder wenn das öffentliche Interesse an der Ausbeutung überwiegt.
 
-<sup>2</sup> Sind für Materialentnahmen weitere Bewilligungen erforderlich, so sind diese gleichzeitig einzuholen und zu koordinieren.
+<sup>2</sup> Das Bewilligungsverfahren für Materialentnahmen richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 ###### § 4
 
@@ -120,10 +120,10 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 <sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^7]
 
-[^1]: GS 16-681 mit Änderungen vom 8. Mai 1996 (Abl 1996 1411).
+[^1]: GS 16-681 mit Änderungen vom 8. Mai 1996 (GS 19-126) und vom 19. September 2007 (PBG, GS 21-146f).
 [^2]: SRSZ 451.100.
-[^3]: Abs. in der Fassung vom 8. Mai 1996; in Kraft getreten am 1. Januar 1997 (Abl 1996 1738).
+[^3]: Abs. 2 in der Fassung vom 19. September 2008.
 [^4]: Aufgehoben am 8. Mai 1996.
 [^5]: RGS II 383.
 [^6]: GS 15-743.
-[^7]: 27. März 1975 (Abl 1975 337).
+[^7]: 27. März 1975 (Abl 1975 337). Änderungen vom 8. Mai 1996 sind am 1. Januar 1997 (Abl 1996 1738) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
