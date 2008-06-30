@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.432"
 title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Strassen- und Flussbau festlegt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/95466/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/95468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ vom 17. Dezember 1997
 ______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 25 und 26 des Dekretes vom 12. November 1982 betreffend die Besoldung der Beamten und Angestellten des Staates Wallis;
+eingesehen die Artikel 25 und 26 des Dekretes vom 12. November 1982
+betreffend die Besoldung der Beamten und Angestellten des Staates Wallis;
 auf Antrag des Departements für Verkehr, Bau und Umwelt und Finanz- und
 Volkswirtschaftsdepartementes,
 beschliesst:
@@ -90,16 +91,22 @@ Anhang zum Spesenreglement vom 9. September 1987 festgesetzten Mahlzeitentschäd
 
 172.432
 -3Art. 4
+
 Überstunden und Nachtarbeit
+
 1
+
 Überstunden, welche die ordentliche Arbeitsdauer überschreiten und zwischen 6 Uhr und 20 Uhr, Samstag bis 18 Uhr inbegriffen, ausgeführt werden,
 werden durch 100 Prozent Freizeit ausgeglichen.
 2
 Die Nachtarbeit von 20 Uhr bis 6 Uhr, die Arbeit am Samstag ab 18 Uhr, am
 Sonntag oder an Feiertagen wird durch 125 Prozent Freizeit ausgeglichen.
-Art. 52,3
+Art. 52,3,4
+
 Pikettdienst
+
 1
+
 Der Pikettdienst kann vom Arbeitsort oder, wenn es die Lage erlaubt, vom
 Wohnort des Verantwortlichen gewährleistet werden.
 2
@@ -116,34 +123,38 @@ Die Entschädigung wird auf sechs Franken pro Stunde festgelegt.
 2. Ein Wartedienst
 Der Arbeiter muss sich an seinem Wohnsitz oder in dessen Umgebung zur
 Verfügung halten und muss erreichbar sein.
-Die Zeit der Reise und der Intervention wird durch 125 Prozent Freizeit
-ausgeglichen.
-Die Entschädigung wird auf 1,25 Franken pro Stunde festgelegt. Bei einer
-Intervention wird diese Entschädigung hinfällig.
 4
-Wenn es die Lage erfordert, wird für die Strassenwärter pro Sektor ein Warte- oder Überwachungsdienst am Wohnsitz, im Schichtbetrieb, organisiert,
-gemäss Plan des Strassenmeisters des Kreises.
+Wenn es die Lage erfordert, wird für die Strassenwärter pro Sektor ein Warte- oder Überwachungsdienst am Wohnsitz organisiert, im Rotationssystem
+gemäss Plan des Vorgesetzten.
 5
-Eine Pauschalentschädigung von 12,50 Franken wird dem Strassenwärter,
-welcher den Wartedienst am Wohnsitz gewährleistet, überwiesen, für eine
-Dauer von mehr als acht Stunden und dies während der Nacht zwischen
-20 Uhr und 6 Uhr.
-Eine Wartedienst-Entschädigung von 1,25 Franken pro Stunde wird am Samstag ab 6 Uhr und an Sonn- und Feiertagen bis zum nachfolgenden Werktag
-um 6 Uhr entrichtet.
+Für den Bereitschaftsdienst am Wohnsitz oder in dessen Umgebung erhalten
+die Arbeiter und Strassenwärter eine Pauschalentschädigung von 30 Franken
+pro ordentlichen Arbeitstag (während der Woche) und von 48 Franken für
+einen ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro
+Stunde.
 6
-Die Kumulierung von Stundenkompensierungen und der in Artikel 5 vorgesehenen Entschädigungen ist nicht zulässig.
+Die Reise- und Einsatzzeit wird zu 125 Prozent durch Freizeit ausgeglichen.
+Die Entschädigung für den Wartedienst wird im Falle eines Einsatzes während
+des Pikettdienstes ebenfalls verrechnet.
 Art. 6
+
 Nachtverpflegung
+
 Das Arbeitspersonal sowie die Strassenwärter, welche besondere Arbeiten
 ausführen (Schneeräumung, Sanden, Salzen, Erdrutsche und andere), zwischen 20 Uhr und 6 Uhr sowie ausserhalb eines Pikettdienstes, erhalten eine
 einmalige Pauschalentschädigung von sechs Franken (mindestens drei aufeinanderfolgende Arbeitsstunden).
 
 172.432
--4Art. 7
+-44
+
+Art. 7
 Bekleidung
 1
 Der Staat liefert den Arbeitern und den Strassenwärtern unentgeltlich die
-nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben.
+nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben. Der Arbeiter oder
+Strassenwärter erhält eine jährliche Pauschalentschädigung von 100 Franken
+für vorschriftsgemässe Sicherheitsschuhe (S3). Dieser Betrag wird alljährlich
+im Oktober vom Begünstigten auf seiner Spesenabrechnung erfasst. Spezialfälle und Ausnahmen werden von der Direktion der Dienststelle für Strassenund Flussbau behandelt.
 2
 Der Unterhalt der Arbeitsbekleidung geht zu Lasten der Arbeiter und Strassenwärter.
 Art. 8
@@ -177,6 +188,8 @@ festlegt vom 17. Dezember 1997
 3
 Änderung vom 15. Oktober 2003 / 24. November
 2004: n.W.: Art. 5
+4
+Änderung vom 23. April 2008: n.W.: Art. 5, 7
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -191,6 +204,8 @@ GS/VS 2001, 189
 1.7.1999
 1.1.2001
 
-Abl. Nr. 49/2004
+GS/VS 2001, 285
+Abl. Nr. 26/2008
 
 1.1.2005
+1.7.2008
