@@ -5,1194 +5,609 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Ordonnance du 18 novembre 1992 sur la mensuration officielle (OMO)"
 short: "OMO"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20030401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20080701/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20080701-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la mensuration officielle
-
 211.432.2
+
+Ordonnance <br>sur la mensuration officielle
 
 (OMO)
-du 18 novembre 1992 (Etat le 25 mars 2003)
+
+du 18 novembre 1992 (Etat le 1<sup>er</sup> juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 950, al. 2, du code civil suisse (CC)1;
-vu les art. 38, al. 1, et 42, al. 1, du titre final du code civil suisse;
-vu l’art. 2, al. 2, de la loi fédérale du 21 juin 19352
-concernant l’établissement de nouvelles cartes nationales;
-vu l’art. 7 de l’arrêté fédéral du 20 mars 19923
-concernant les indemnités fédérales dans le domaine de la mensuration officielle,
+
+vu l’art. 48*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^1],<br>vu l’art. 38, al. 1, du titre final du code civil (CC)[^2], <br>vu les art. 5, al. 2, 6, al. 1, 7, 9, al. 2, 12, al. 2, 14, al. 2, 29, al. 3, 31, al. 3, 32, al. 2,<br>33, al. 3, et 46, al. 4, de la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^3],[^4]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1[^5] Définition et but
 
-Art. 1
+<sup>1</sup> La mensuration officielle au sens de l’art. 950 CC désigne les mensurations approuvées par le canton et reconnues par la Confédération qui sont exécutées en vue de l’établissement et de la tenue du registre foncier.
 
-Définition et but
+<sup>2</sup> Les données de la mensuration officielle sont des géodonnées de référence utilisées par des autorités fédérales, cantonales et communales, des milieux économiques, des milieux scientifiques et des tiers pour obtenir des géoinformations.
 
-1 La mensuration officielle au sens du CC désigne les mensurations exécutées en vue
+###### Art. 1a[^6] Relation avec le droit général de la géoinformation
 
-de l’établissement et de la tenue du registre foncier et reconnues par la Confédération.
-2 Les données de la mensuration officielle doivent servir à la constitution et à l’exploitation de systèmes d’information du territoire et doivent pouvoir être utilisées à
-des fins tant publiques que privées.
+La mensuration officielle est régie par l’ordonnance du 21 mai 2008 sur la géoinformation[^7], sauf disposition particulière de la présente ordonnance.
 
-Art. 2
+###### Art. 2[^8]
 
-Obligation de saisir les données
+###### Art. 3[^9] Planification et mise en œuvre
 
-1 La mensuration officielle s’applique à l’ensemble du territoire de la Confédération.
-2 Lors de remaniements parcellaires et dans les régions nécessitant un remaniement
-agricole ou sylvicole que les services cantonaux compétents considèrent comme irréalisable dans un proche avenir, les travaux techniques de saisie des données pour
-la couche d’information «biens-fonds» seront exécutés selon une méthode simplifiée. Le Département fédéral de la défense, de la protection de la population et des
-sports (département) définit les principes de cette méthode, de façon que les résultats
-des travaux puissent être utilisés pour la mensuration officielle.4
+<sup>1</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) fixe la planification stratégique de la mensuration officielle après avoir entendu les autorités cantonales compétentes.
 
-RO 1992 2446
-1
-RS 210
-2
-RS 510.62
-3
-RS 211.432.27
-4
-Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
+<sup>2</sup> Les cantons établissent des plans de mise en œuvre qui servent de base pour conclure les conventions-programmes visées à l’art. 31, al. 2, LGéo.
 
-1
+<sup>3</sup> En cas de remaniement parcellaire et dans les régions où un remaniement agricole ou sylvicole est nécessaire, mais impossible à réaliser dans un proche avenir, les travaux techniques visant à saisir les données de la couche d’information «biens-fonds» sont exécutés selon une méthode simplifiée. Le DDPS fixe les exigences techniques applicables.
 
-211.432.2
+###### Art. 4 Installations militaires
 
-Art. 35
+Les dispositions relatives à la mensuration des installations militaires qui dérogent à la présente ordonnance sont réservées.
 
-Dispositions complémentaires et d'exécution du CC
+# Chapitre 2 Contenu de la mensuration officielle
 
-Plan de réalisation
-
-La Confédération fixe la stratégie pour les travaux de mensuration après consultation
-des cantons et convient avec eux d’un plan de réalisation à moyen et à long termes.
-Les cantons veillent à l’application de ce plan.
-Art. 4
-
-Installations militaires
-
-Les dispositions relatives à la mensuration des installations militaires qui dérogent à
-la présente ordonnance sont réservées.
-
-Chapitre 2
-
-Contenu de la mensuration officielle
-
-Art. 5
-
-Eléments de la mensuration officielle
+###### Art. 5 Éléments de la mensuration officielle
 
 La mensuration officielle comprend:
-a.
 
-les points de repère et les signes de démarcation;
+- a. les points de repère et les signes de démarcation;
+- b.[^10] les données selon le modèle de données de la mensuration officielle;
+- c.[^11] le plan du registre foncier et les autres extraits des données de la mensuration officielle établis en vue de la tenue du registre foncier;
+- d. les documents techniques à établir;
+- e. les éléments et les documents de l’ancienne mensuration officielle;
+- f.[^12] le plan de base de la mensuration officielle.
 
-b.6 les données selon le modèle de données de la mensuration officielle;
-c.7 le plan du registre foncier et les autres extraits des données de la mensuration officielle établis en vue de la tenue du registre foncier;
-d.
+###### Art. 6[^13] Modèle de données de la mensuration officielle
 
-les documents techniques à établir;
+<sup>1</sup> Le modèle de données décrit le contenu, selon un catalogue d’objets et la structure des données dans un langage normalisé de description des données.
 
-e.
+<sup>2</sup>
 
-les éléments et les documents de l’ancienne mensuration officielle.
+Le catalogue des objets comprend les couches d’information suivantes:
 
-Art. 68
+- a. points fixes;
+- b. couverture du sol;
+- c. objets divers;
+- d. altimétrie;
+- e. nomenclature;
+- f. biens-fonds;
+- g. conduites;
+- h.[^14] limites territoriales;
+- i.[^15] territoires en mouvement permanent;
+- j.[^16] adresses de bâtiments;
+- k.[^17] divisions administratives.
 
-Modèle de données de la mensuration officielle
+<sup>3</sup> La couche d’information «biens-fonds» comprend les immeubles visés à l’art. 655, al. 2, CC, pour autant qu’ils puissent être différenciés par la surface, à l’exception des parts de copropriété.[^18]
 
-1 Le modèle de données décrit le contenu, selon un catalogue d’objets et la structure
+###### Art. 6a[^19] Compétence du DDPS
 
-des données dans un langage normalisé de description des données.
-2 Le catalogue des objets comprend les couches d’information suivantes:
+<sup>1</sup> Le DDPS décrit le catalogue des objets et fixe les données à saisir, leur degré de précision et de fiabilité, ainsi que les autres exigences qui s’y rapportent. Il est autorisé à déroger aux art. 3, 10 et 17 de l’ordonnance du 21 mai 2008 sur la géoinformation[^20] lorsque des raisons objectives l’exigent.
 
-5
-6
-7
-8
+<sup>2</sup> Il fixe l’interface de la mensuration officielle (IMO).
 
-2
+<sup>3</sup> Il définit le contenu, la mise à jour et la gestion des extraits des données de la mensuration officielle, ainsi que la documentation technique à établir.
 
-a.
+###### Art. 6<sup>bis</sup>[^21]
 
-points fixes;
+###### Art. 7[^22] Plan du registre foncier
 
-b.
+<sup>1</sup> Le plan du registre foncier est un produit graphique établi sous forme analogique ou numérique à partir des données de la mensuration officielle et qui, en tant qu’élément constitutif du registre foncier, délimite les biens-fonds, ainsi que les droits distincts et permanents et les mines différenciés par la surface; il acquiert la force juridique des inscriptions au registre foncier.[^23]
 
-couverture du sol;
+<sup>2</sup> Il comprend le contenu des couches d’information «points fixes», «couverture du sol», «objets divers», «nomenclature», «biens-fonds», «conduites», «limites territoriales», «adresses de bâtiments» et «divisions administratives».[^24]
 
-c.
+<sup>3</sup> Les cantons peuvent en outre prescrire que soient représentées également les limites de servitudes, pour autant qu’elles soient définies clairement sur le terrain.
 
-objets divers;
+<sup>4</sup> La Direction fédérale des mensurations cadastrales définit le modèle de représentation du plan du registre foncier.[^25]
 
-d.
+###### Art. 8 et 9[^26]
 
-altimétrie;
+###### Art. 10[^27] Extensions cantonales du modèle de données de la Confédération
 
-e.
+Les cantons peuvent élargir le contenu de la mensuration officielle prévu par le droit fédéral dans les limites fixées par le DDPS[^28] et prescrire des exigences supplémentaires en matière de mensuration.
 
-nomenclature;
+# Chapitre 3 Abornement
 
-f.
+## Section 1 Dispositions générales
 
-biens-fonds;
+###### Art. 11 Définition et étendue
 
-g.
+<sup>1</sup> L’abornement comprend la détermination des limites et la pose des signes de démarcation.
 
-conduites;
+<sup>2</sup> Sont abornées les limites territoriales, les limites de biens-fonds et les limites de droits distincts et permanents, pour autant qu’ils puissent être différenciés par la surface.[^29]
 
-h.
+###### Art. 12 Droit cantonal
 
-divisions administratives.
+Les cantons édictent les dispositions relatives à l’abornement dans les limites de la présente ordonnance.
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
+## Section 2 Détermination des limites
 
-Mensuration officielle
+###### Art. 13 Méthode
 
-211.432.2
+<sup>1</sup> En règle générale, les limites sont déterminées sur place.
 
-3 La couche d’information «biens-fonds» comprend également les droits distincts et
+<sup>2</sup>
 
-permanents et les mines, pour autant qu’ils puissent être différenciés par la surface.
-Art. 6bis9
+Les cantons peuvent prescrire que les limites soient déterminées sur la base de plans, de photos aériennes ou de tout autre document approprié:
 
-Compétences du département
+- a.[^30] dans les régions agricoles ou forestières en zone de montagne ou d’estivage selon le cadastre de la production agricole[^31] ainsi que dans les régions improductives;
+- b. lors d’une mise à jour, si les propriétaires concernés y consentent.
 
-1 Le département décrit le catalogue des objets et fixe les données à saisir, leur degré
+###### Art. 14[^32] Tracé des limites
 
-de précision et de fiabilité ainsi que les autres exigences y relatives.
-2 Pour assurer à long terme la disponibilité des données de la mensuration officielle
+<sup>1</sup> Le tracé des limites n’utilise que la ligne droite ou un arc de cercle entre deux points limites.
 
-et leur compatibilité avec d’autres systèmes d’information, il fixe le langage normalisé de description des données et l’interface de la mensuration officielle.
-3 Le département définit le contenu des autres extraits des données de la mensuration
+<sup>2</sup> Une simplification du tracé des limites doit être visée lors du premier relevé, du renouvellement et de la mise à jour de la couche d’information «biens-fonds». Le tracé des limites existantes doit si possible être rectifié.
 
-officielle ainsi que les autres documents techniques à établir; il règle leur mise à jour
-et leur entretien.
-Art. 710
+###### Art. 14a[^33] Correction de contradictions
 
-Plan du registre foncier
+Des contradictions relevées entre les plans de la mensuration officielle et la réalité ou entre ces plans sont corrigées d’office.
 
-1 Le plan du registre foncier est un produit graphique qui, établi à partir des données
+## Section 3 Pose des signes de démarcation
 
-de la mensuration officielle et en tant qu’élément constitutif du registre foncier, délimite les biens-fonds et les droits distincts et permanents ainsi que les mines différenciés par la surface; en tant qu’élément constitutif du registre foncier, il acquiert la
-force juridique au sens du CC.
-2 Doit figurer dans le plan du registre foncier le contenu des couches d’information
+###### Art. 15 Principe
 
-«points fixes», «couverture du sol», «objets divers», «nomenclature», «biens-fonds»,
-«conduites» et des parties des «divisions administratives»
-3 Les cantons peuvent en outre prescrire que soient représentées également les limites de servitudes, pour autant qu’elles soient définies clairement sur le terrain.
-4 La Direction fédérale des mensurations cadastrales (D+M) définit le mode de re-
+Les signes de démarcation sont posés de telle sorte que les limites soient toujours reconnaissables sur le terrain ou puissent être retrouvées par des moyens simples.
 
-présentation du plan du registre foncier.
-Art. 8 et 911
-Art. 1012
+###### Art. 16 Moment de la pose
 
-Extensions cantonales du modèle de données de la Confédération
+<sup>1</sup> En règle générale, les signes de démarcation sont posés avant la première saisie des données de la couche d’information «biens-fonds».
 
-Les cantons peuvent élargir le contenu de la mensuration officielle prévu par le droit
-fédéral dans les limites fixées par le département et prescrire des exigences supplémentaires en matière de mensuration.
+<sup>2</sup>
 
-9
-10
-11
-12
+Des signes de démarcation isolés peuvent être posés après la saisie des données au sens de l’al. 1:
 
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Abrogés par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+- a. lors d’une mise à jour, lorsque les limites n’ont pas été déterminées sur<br> place;
+- b. si, pour un motif important, il n’est pas possible ou judicieux de faire ce travail avant la saisie.
 
-3
+<sup>3</sup> Les signes de démarcation manquants au sens de l’al. 2 sont posés dès que les circonstances le permettent.
 
-211.432.2
+###### Art. 17 Renonciation
 
-Dispositions complémentaires et d'exécution du CC
+<sup>1</sup> En règle générale, on renonce à poser des signes de démarcation lorsque les limites sont matérialisées par des éléments naturels ou artificiels et sont clairement reconnaissables en tout temps.
 
-Chapitre 3
-Section 1
+<sup>2</sup>
 
-Abornement
-Dispositions générales
+Les cantons peuvent prévoir d’autres exceptions, notamment:
 
-Art. 11
+- a. dans les régions où des biens-fonds et des droits distincts et permanents différenciés par la surface devraient faire l’objet d’un remaniement parcellaire;
+- b.[^34] pour les biens-fonds ainsi que les droits distincts et permanents différenciés par la surface pour lesquels les signes de démarcation sont constamment menacés par l’utilisation agricole ou par d’autres atteintes;
+- c.[^35] dans les régions agricoles et sylvicoles en zone de montagne et en zone d’estivage selon le cadastre de la production agricole, ainsi que dans les régions improductives;
 
-Définition et étendue
+# Chapitre 4 Premier relevé, renouvellement et mise à jour
 
-1 L’abornement comprend la détermination des limites et la pose des signes de dé-
+## Section 1 Dispositions générales
 
-marcation.
-2 Sont abornées les limites de territoire, les limites de biens-fonds et les limites de
+###### Art. 18 Définitions
 
-droits distincts et permanents, pour autant qu’ils puissent être différenciés par la surface.
-Art. 12
+<sup>1</sup> Un premier relevé consiste à saisir les éléments de la mensuration officielle dans les régions dépourvues d’une mensuration officielle approuvée définitivement, ainsi que dans les régions visées à l’art. 51, al. 3 et 4.
 
-Droit cantonal
+<sup>2</sup> Un renouvellement consiste à modifier et compléter les éléments d’une mensuration officielle approuvée définitivement pour les adapter aux exigences des présentes dispositions.
 
-Les cantons édictent les dispositions relatives à l’abornement dans les limites de la
-présente ordonnance.
+<sup>3</sup> Une mise à jour consiste à adapter les éléments de la mensuration officielle lorsque les conditions juridiques ou réelles ont changé.
 
-Section 2
+###### Art. 19 Méthode
 
-Détermination des limites
+La Direction fédérale des mensurations cadastrales peut édicter des directives sur la manière de procéder aux premiers relevés, aux renouvellements et aux mises à jour.
 
-Art. 13
+###### Art. 20[^36] Système de référence géodésique
 
-Méthode
+Les références planimétrique et altimétrique de la mensuration officielle sont fixées par les art. 4 et 5 de l’ordonnance du 21 mai 2008 sur la géoinformation[^37].
 
-1 En règle générale, les limites sont déterminées sur place.
-2 Les cantons peuvent prescrire que les limites soient déterminées sur la base de
+###### Art. 21[^38] Date d’exécution
 
-plans, de photos aériennes ou de tout autre document approprié:
-a.13 dans les régions agricoles ou forestières en zone de montagne ou d’estivage
-selon le cadastre de la production agricole14 ainsi que dans les régions improductives;
-b.
+<sup>1</sup> La Direction fédérale des mensurations cadastrales et le service compétent du canton planifient l’exécution de la mensuration officielle sur la base de la convention-programme.
 
-lors d’une mise à jour, si les propriétaires concernés y consentent.
+<sup>2</sup> Le canton fixe la date d’exécution des différents travaux de mensuration. Il règle la procédure d’audition.
 
-Art. 14
+<sup>3</sup> Il peut prescrire l’exécution par étapes du premier relevé et du renouvellement. Chaque étape doit comprendre au moins une couche d’information complète et couvrir une région d’un seul tenant et d’une certaine ampleur; la couche d’information «points fixes» doit être saisie pendant la première étape. Si un autre mode opératoire semble techniquement opportun, il le soumet à la Direction fédérale des mensurations cadastrales pour approbation.
 
-Tracé des limites
+## Section 2 Mise à jour
 
-1 La révision des limites doit tendre à une simplification du tracé des limites.
-2 Le tracé des limites n’utilise que la ligne droite ou l’arc de cercle entre deux points
-
-limites.
-
-Section 3
-
-Pose des signes de démarcation
-
-Art. 15
-
-Principe
-
-Les signes de démarcation sont posés de telle sorte que les limites soient toujours
-reconnaissables sur le terrain ou puissent être retrouvées par des moyens simples.
-
-13
-14
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-RS 912.1
-
-Mensuration officielle
-
-Art. 16
-
-211.432.2
-
-Moment de la pose
-
-1 En règle générale, les signes de démarcation sont posés avant la première saisie des
-
-données de la couche d’information «biens-fonds».
-2 Des signes de démarcation isolés peuvent être posés après la saisie des données au
-
-sens de l’al. 1:
-a.
-
-lors d’une mise à jour, lorsque les limites n’ont pas été déterminées sur
-place;
-
-b.
-
-si, pour un motif important, il n’est pas possible ou judicieux de faire ce travail avant la saisie.
-
-3 Les signes de démarcation manquants au sens de l’al. 2 sont posés dès que les cir-
-
-constances le permettent.
-Art. 17
-
-Renonciation
-
-1 En règle générale, on renonce à poser des signes de démarcation lorsque les limites
-
-sont matérialisées par des éléments naturels ou artificiels et sont clairement reconnaissables en tout temps.
-2 Les cantons peuvent prévoir d’autres exceptions, notamment:
-
-a.
-
-dans les régions où des biens-fonds et des droits distincts et permanents différenciés par la surface devraient faire l’objet d’un remaniement parcellaire;
-
-b.15 pour les biens-fonds ainsi que les droits distincts et permanents différenciés
-par la surface pour lesquels les signes de démarcation sont constamment menacés par l’utilisation agricole ou par d’autres atteintes;
-c.16 dans les régions agricoles et sylvicoles en zone de montagne et en zone
-d’estivage selon le cadastre de la production agricole, ainsi que dans les régions improductives;
-
-Chapitre 4
-Section 1
-
-Premier relevé, renouvellement et mise à jour
-Dispositions générales
-
-Art. 18
-
-Définitions
-
-1 Un premier relevé consiste à saisir les éléments de la mensuration officielle dans
-
-les régions dépourvues d’une mensuration officielle approuvée définitivement, ainsi
-que dans les régions visées à l’art. 51, al. 3 et 4.
-2 Un renouvellement consiste à modifier et compléter les éléments d’une mensura-
-
-tion officielle approuvée définitivement pour les adapter aux exigences des présentes
-dispositions.
-
-15
-16
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-
-5
-
-211.432.2
-
-Dispositions complémentaires et d'exécution du CC
-
-3 Une mise à jour consiste à adapter les éléments de la mensuration officielle lorsque
-les conditions juridiques ou réelles ont changé.
-
-Art. 19
-
-Méthode
-
-La Direction fédérale des mensurations cadastrales peut édicter des directives sur la
-manière de procéder aux premiers relevés, aux renouvellements et aux mises à jour.
-Art. 2017
-
-Système de référence géodésique
-
-1 La mensuration officielle se fonde sur le système de référence CH1903 de la men-
-
-suration nationale suisse.
-2 Ce dernier est défini par:
-
-a.
-
-le point fondamental du centre méridien passant par l’ancien observatoire de
-Berne;
-
-b.
-
-la projection cylindrique conforme à axe oblique sur l’ellipsoïde de Bessel
-1841;
-
-c.
-
-le système de coordonnées planes rectangulaires avec les coordonnées Y =
-600 000.000 m et X = 200 000.000 m pour le point fondamental;
-
-d.
-
-le «repère Pierre du Niton» à Genève comme point d’origine du système des
-altitudes usuelles avec la cote 373,600 m.
-
-3 Les coordonnées et les altitudes des points fixes de la mensuration nationale dans
-
-le système de référence CH1903 constituent les cadres de référence officiels de la
-mensuration nationale 1903 (MN03) pour la planimétrie et du nivellement national
-1902 (NF02) pour l’altimétrie.
-4 Dans les cas fondés, le département peut autoriser l’utilisation d’un nouveau cadre
-
-de référence pour la mensuration nationale.
-Art. 21
-
-Date d’exécution
-
-1 Dans
-
-le cadre de leur plan de réalisation, les cantons déterminent la date
-d’exécution des différents travaux de mensuration.18
-2 Ils peuvent prescrire que le premier relevé et le renouvellement soient réalisés par
-
-étapes. Chaque étape doit comprendre pour le moins une couche d’information
-complète conformément au modèle de données et couvrir un large territoire formant
-un tout; la couche d’information «points fixes» doit être saisie pendant la première
-étape. La D+M peut exceptionnellement autoriser une autre procédure si elle semble
-techniquement appropriée.19
-3 Les cantons ordonnent l’exécution du premier relevé ou du renouvellement après
-avoir entendu les communes.
-
-17
-18
-19
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-
-Mensuration officielle
-
-Section 2
-
-Mise à jour
-
-Art. 22
-
-Principe de la mise à jour
-
-211.432.2
+###### Art. 22 Principe de la mise à jour
 
 Tous les éléments de la mensuration officielle sont sujets à la mise à jour.
-Art. 23
 
-Mise à jour permanente
+###### Art. 23 Mise à jour permanente
 
-1 Les éléments de la mensuration officielle pour la modification desquels un système
+<sup>1</sup> Les éléments de la mensuration officielle pour la mise à jour desquels un système d’annonces peut être organisé doivent être mis à jour dans un délai d’un an à compter de l’instant où survient une modification.[^39]
 
-d’annonces peut être organisé doivent être mis à jour sans retard.
-2 Les cantons règlent le système d’annonces et fixent les délais de mise à jour.
+<sup>2</sup> Les cantons règlent le système d’annonces et fixent les délais de mise à jour.
 
-Art. 24
+###### Art. 24 Mise à jour périodique
 
-Mise à jour périodique
+<sup>1</sup> Toutes les données qui ne sont pas soumises à une mise à jour permanente sont mises à jour périodiquement.
 
-1 Toutes les données qui ne sont pas soumises à une mise à jour permanente sont
+<sup>2</sup> Toute mise à jour périodique doit couvrir un large territoire formant un tout.
 
-mises à jour périodiquement.
-2 Toute mise à jour périodique doit couvrir un large territoire formant un tout.
-3 En règle générale, le cycle de mise à jour ne doit pas dépasser dix ans.
+<sup>3</sup> Le cycle de mise à jour est si possible calqué sur celui de la mensuration nationale. Il ne doit pas excéder douze ans.[^40]
 
-Art. 25
+###### Art. 25 Mise à jour et registre foncier
 
-Mise à jour et registre foncier
+<sup>1</sup> Le conservateur du registre foncier ne doit inscrire au registre le partage ou la réunion de biens-fonds et de droits distincts et permanents différenciés par la surface que sur présentation d’un document signé par l’ingénieur géomètre compétent inscrit au registre des géomètres.[^41]
 
-1 Le conservateur du registre foncier ne doit inscrire au registre le partage ou la réu-
+<sup>2</sup> Les cantons règlent au demeurant les relations entre la mensuration officielle et le registre foncier.
 
-nion de biens-fonds et de droits distincts et permanents différenciés par la surface
-que sur présentation d’un document signé par l’ingénieur géomètre breveté compétent.20
-2 Les cantons règlent au demeurant les relations entre la mensuration officielle et le
-registre foncier.
+## Section 3 Vérification
 
-Section 3
+###### Art. 26
 
-Vérification
+<sup>1</sup> Tous les éléments de la mensuration officielle sont examinés quant à leur qualité et leur intégralité par le service cantonal du cadastre, conformément aux directives de la Direction fédérale des mensurations cadastrales. L’al. 2 est réservé.
 
-Art. 26
-1 Tous les éléments de la mensuration officielle sont examinés quant à leur qualité et
+<sup>2</sup> La vérification des points fixes planimétriques 2 et des points fixes altimétriques 2 incombe à l’Office fédéral de topographie. Le DDPS définit les termes «point fixe planimétrique» et «point fixe altimétrique».
 
-leur intégralité par le service cantonal du cadastre, conformément aux directives de
-la Direction fédérale des mensurations cadastrales. L’al. 2 est réservé.
-2 La vérification des points fixes planimétriques 2 et des points fixes altimétriques 2
+## Section 4 Procédure d’opposition, approbation et indemnisation
 
-incombe à l’Office fédéral de topographie. Le département21 définit les termes
-«point fixe planimétrique» et «point fixe altimétrique».
+###### Art. 27 Examen préalable
 
-20
-21
+<sup>1</sup> Une fois la vérification achevée, la Direction fédérale des mensurations cadastrales[^42] examine si les exigences fédérales ont été respectées. Elle détermine les documents à transmettre.[^43]
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle expression selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Il a été tenu compte de cette modification dans tout le présent texte.
+<sup>2</sup> Elle communique au canton le résultat de son examen dans un rapport et lui garantit le versement des indemnités pour autant que les défauts relevés soient corrigés.
 
-7
+<sup>3</sup> Les défauts éventuellement relevés dans le rapport doivent être corrigés avant l’enquête publique.[^44]
 
-211.432.2
+<sup>4</sup> La Confédération et le canton peuvent convenir de renoncer à l’examen préalable.[^45]
 
-Dispositions complémentaires et d'exécution du CC
+###### Art. 28[^46] Enquête publique
 
-Section 4
+<sup>1</sup> Au terme d’un premier relevé ou d’un renouvellement de la mensuration officielle, ainsi qu’après la correction des contradictions visée à l’art. 14*a*, une enquête publique assortie d’une procédure d’opposition est organisée lorsque les droits réels de propriétaires fonciers sont touchés.
 
-Procédure d’opposition, approbation et indemnisation
+<sup>2</sup> L’enquête publique porte sur le plan du registre foncier du secteur concerné, ainsi que sur d’autres extraits des données de la mensuration officielle produits en vue de la tenue du registre foncier.
 
-Art. 27
+<sup>3</sup>
 
-Examen préalable
+Les cantons règlent la procédure, en respectant les principes suivants:
 
-1 Une fois la vérification achevée, la D+M examine si les exigences fédérales ont été
+- a. l’enquête publique dure 30 jours;
+- b. elle fait l’objet d’une publication officielle;
+- c. les propriétaires fonciers dont l’adresse est connue sont en outre informés par courrier simple de l’ouverture de l’enquête et des voies de recours à leur disposition;
+- d. une copie d’un extrait du plan du registre foncier est remise au propriétaire foncier qui en fait la demande;
+- e. la décision prise lors de la procédure d’opposition peut faire l’objet d’un recours devant une autorité cantonale; cette dernière examine librement la décision;
+- f. la décision peut faire l’objet d’un recours en dernière instance cantonale devant un tribunal au sens de l’art. 75, al. 2, de la loi du 17 juin 2005 sur le Tribunal fédéral[^47].
 
-respectées. Elle détermine les documents à transmettre.22
-2 Elle communique au canton le résultat de son examen dans un rapport et lui garan-
+###### Art. 29[^48] Approbation
 
-tit le versement des indemnités pour autant que les défauts relevés soient corrigés.
-3 Les défauts éventuellement relevés dans le rapport doivent être corrigés avant le
+<sup>1</sup>
 
-dépôt public.
-4 La Confédération et le canton peuvent convenir de renoncer à l’examen préala-
+Au terme de l’enquête publique et après le règlement des oppositions formées auprès de la première instance, l’autorité cantonale compétente approuve, indépendamment des litiges à régler par voie judiciaire, les données de la mensuration officielle et les extraits produits sur cette base, notamment le plan du registre foncier, dès lors:
 
-ble.23
-Art. 28
+- a. que les données répondent aux exigences qualitatives et techniques prévues par le droit fédéral;
+- b. qu’un éventuel examen préalable a donné un résultat favorable, et
+- c. que les défauts relevés par un examen préalable ont été corrigés.[^49]
 
-Dépôt public
+<sup>2</sup> L’approbation confère à ces éléments de la mensuration le caractère de documents officiels.
 
-1 Après achèvement d’un premier relevé ou d’un renouvellement, lorsque les droits
+###### Art. 30[^50] Reconnaissance par la Confédération
 
-des propriétaires fonciers sont touchés, il faut organiser un dépôt public assorti
-d’une procédure d’opposition.
-2 Le dépôt public doit permettre aux propriétaires fonciers de se renseigner sur les
+La Direction fédérale des mensurations cadastrales reconnaît les travaux de mensuration lorsque:
 
-travaux de mensuration afin que puissent être éliminés les défauts manifestes concernant le tracé des limites.
-3 Les cantons règlent la procédure, compte tenu des principes suivants:
+- a. les données répondent aux exigences qualitatives et techniques prévues par le droit fédéral, et que
+- b. les travaux de mensuration ont été approuvés par le canton.
 
-a.
+###### Art. 30<sup>bis</sup>[^51]
 
-le dépôt public dure trente jours;
+# Chapitre 5[^52] Gestion de la mensuration officielle
 
-b.24 le plan du registre foncier et les autres extraits des données de la mensuration officielle en vue de la tenue du registre foncier sont mis à l’enquête publique;
+###### Art. 31 Entretien
 
-22
-23
-24
+<sup>1</sup> Les éléments de la mensuration officielle doivent être gérés de manière à garantir en permanence leur état et leur qualité.
 
-8
+<sup>2</sup> Le DDPS fixe les exigences d’ordre technique et organisationnel en matière de gestion, en particulier en ce qui concerne la sécurité des données, l’archivage et l’établissement de leur historique.
 
-c.
+###### Art. 32[^53]
 
-chaque propriétaire foncier est informé de l’ouverture du dépôt public par
-une lettre recommandée indiquant également les numéros des parcelles concernées et leur surface;
+###### Art. 33
 
-d.
+Abrogé
 
-le propriétaire qui le demande pour obtenir une copie d’un extrait du plan
-concernant certains de ses biens-fonds ou de ses droits distincts et permanents différenciés par la surface;
+# Chapitre 6[^54] Accès et utilisation
 
-e.
+###### Art. 34 Principe
 
-un recours contre une décision prise lors de la procédure d’opposition doit
-pouvoir être déposé au moins devant une autorité cantonale examinant librement cette décision.
+<sup>1</sup> L’accès aux données de la mensuration officielle est ouvert à toute personne qui en fait la demande, conformément aux règles énoncées aux art. 10 à 13 LGéo.
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Introduit par le ch. I de l’O du 28 janv. 1998 (RO 1998 270). Nouvelle teneur selon le
-ch. I de l'O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+<sup>2</sup> Le canton désigne le service qui décide de l’accès et de l’utilisation des données et qui est responsable de la remise d’extraits et de restitutions.
 
-Mensuration officielle
+###### Art. 35 Description des extraits et des restitutions
 
-Art. 2925
+Les géométadonnées font aussi partie des données remises avec les extraits et les restitutions de la mensuration officielle, pour autant qu’elles soient disponibles. Les informations relatives à l’actualité, à la qualité et à l’intégralité des données doivent au moins être remises dans tous les cas.
 
-211.432.2
+###### Art. 36 Interface de la mensuration officielle
 
-Approbation
+L’accès aux données de la mensuration officielle doit au moins être garanti comme service de téléchargement via l’IMO.
 
-1 Une fois la procédure de dépôt public achevée, y compris le règlement des opposi-
+###### Art. 37 Extraits certifiés conformes
 
-tions formées auprès de la première instance, l’autorité cantonale compétente approuve les données de la mensuration officielle et les extraits établis sur leur base,
-en particulier le plan du registre foncier, pour autant que le résultat de l’éventuel
-examen préalable soit positif et que les défauts constatés aient été corrigés, et indépendamment des litiges à régler par voie judiciaire.
-2 L’approbation confère à ces éléments de la mensuration le caractère de documents
-officiels.
+<sup>1</sup> Les extraits certifiés conformes sont des extraits des géodonnées de base de la mensuration officielle, produits sous forme analogique ou numérique, dont la conformité avec les données en vigueur de la mensuration officielle a été certifiée par un ingénieur géomètre inscrit au registre des géomètres.
 
-Art. 3026
+<sup>2</sup> Les extraits certifiés conformes constituent des documents officiels au sens de l’art. 9 CC.
 
-Reconnaissance par la Confédération
+<sup>3</sup> Le DDPS réglemente la délivrance sous forme électronique des extraits certifiés conformes.
 
-Les travaux de mensuration sont reconnus comme étant conformes au droit fédéral
-comme mensuration officielle (art. 1, al. 1) lorsque:
-a.
+###### Art. 38 Émoluments perçus pour l’établissement du certificat de conformité
 
-la mensuration satisfait aux exigences de l’éventuel rapport de la D+M conformément à l’art. 27, al. 2;
+<sup>1</sup> Un émolument uniforme est perçu pour l’établissement du certificat de conformité, en plus des émoluments perçus pour la remise des extraits de données. Cet émolument est fixé par le DDPS.
 
-b.
+<sup>2</sup> Lorsque le certificat de conformité n’est pas établi lors de la remise des données, l’émolument est calculé au prorata du temps consacré.
 
-la procédure de dépôt n’a entraîné aucune modification contraire au droit fédéral;
+###### Art. 39 Remise à des autorités fédérales
 
-c.
+Le contrat visé à l’art. 14, al. 3, LGéo, doit prévoir que seuls les frais liés au mandat et au temps qui y est consacré sont facturés aux autorités fédérales pour la remise de données de la mensuration officielle.
 
-la mensuration a été approuvée par le canton.
+# Chapitre 7 Organisation et exécution
 
-Art. 30bis27
+## Section 1 Direction générale et haute surveillance
 
-Indemnisation par la Confédération
+###### Art. 40 Service spécialisé de la Confédération
 
-1 La Confédération et les cantons conviennent des indemnisations versées par celle-
+<sup>1</sup> La Direction fédérale des mensurations cadastrales est le service spécialisé de la Confédération. Elle est dirigée par un ingénieur géomètre inscrit au registre des géomètres.[^55]
 
-ci en fonction des coûts effectifs ou forfaitaires et fixent les modalités de paiement.
-2 Le montant de l’indemnisation de la Confédération est fixé définitivement lors de
+<sup>2</sup> Elle est chargée de la direction générale et de la haute surveillance en matière de mensuration officielle.
 
-la reconnaissance.
+<sup>3</sup> Elle veille à la mise en œuvre et à l’application des prescriptions relatives aux exigences qualitatives et techniques qui s’appliquent à la mensuration officielle.[^56]
 
-Chapitre 5
+<sup>4</sup> Elle assure en outre la coordination entre la mensuration officielle et les autres projets de mensuration de la Confédération, elle conseille les services fédéraux lors de l’acquisition de données de la mensuration officielle et représente les intérêts de la Confédération vis-à-vis des cantons et des tiers.[^57]
 
-Conservation de la mensuration officielle
+<sup>5</sup> En collaboration avec les organes cantonaux chargés de la surveillance de la mensuration officielle, elle est habilitée, dans les limites de sa tâche, à tenir un registre de données concernant les différents travaux de mensuration et les adjudicataires mandatés à cet effet.[^58]
 
-Art. 31
+<sup>6</sup>
 
-Entretien
+Dans le cadre des conventions-programmes, elle fixe:
 
-1 Les éléments de la mensuration officielle doivent être entretenus de manière à con-
+- a. les travaux de mensuration considérés comme des adaptations particulières qui présentent un intérêt national exceptionnellement élevé;
+- b. les travaux de mensuration considérés comme des mises à jour périodiques.[^59]
 
-server constamment leur intégralité et leur qualité.28
-2 Le département édicte des instructions sur les exigences d’ordre technique et orga-
+###### Art. 41[^60]
 
-nisationnel concernant l’entretien de la mensuration officielle, et notamment sur la
-sécurité des données.
+## Section 2 Surveillance cantonale
 
-25
-26
-27
-28
+###### Art. 42
 
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
+<sup>1</sup> Le canton désigne le service compétent pour la surveillance de la mensuration officielle (service du cadastre). Ce service est placé sous la direction d’un ingénieur géomètre inscrit au registre des géomètres.[^61]
 
-9
+<sup>2</sup> Le service du cadastre dirige, surveille et vérifie les travaux de la mensuration officielle. Il veille à la coordination entre la mensuration officielle et d’autres projets de mensuration et systèmes de géoinformation.[^62]
 
-211.432.2
+<sup>3</sup> Un canton qui n’est pas en mesure de remplir ses tâches de surveillance de la mensuration peut en déléguer tout ou partie à la Direction fédérale des mensurations cadastrales contre paiement des frais.
 
-Dispositions complémentaires et d'exécution du CC
+###### Art. 42a[^63] Convention administrative avec le Liechtenstein
 
-Art. 3229
+Le DDPS peut conclure avec la Principauté du Liechtenstein un traité de droit public, résiliable et à durée déterminée, relatif au transfert partiel ou total de la surveillance de la mensuration du Liechtenstein à la Direction fédérale des mensurations cadastrales.
 
-Chapitre 6
-Diffusion d’extraits et de restitutions de la mensuration officielle
-Section 1: Caractère public de la mensuration officielle
-Art. 33
-Les données de la mensuration officielle sont publiques.
+## Section 3 Exécution de la mensuration officielle
 
-Section 2
+###### Art. 43[^64] Compétence
 
-Consultation et diffusion
+<sup>1</sup> L’exécution de la mensuration officielle relève de la compétence du canton.
 
-Art. 34
+<sup>2</sup> Le canton désigne le service compétent pour les données originales et en vigueur de la mensuration officielle.
 
-Principe
+###### Art. 44[^65] Habilitation à l’exécution de travaux
 
-1 Quiconque en fait la demande peut consulter les données de la mensuration offi-
+<sup>1</sup> Les cantons règlent l’exécution des travaux par des ingénieurs géomètres inscrits au registre des géomètres et d’autres spécialistes en mensuration qualifiés au moyen de contrats d’entreprise ou de règlements de service. L’art. 46 est réservé.
 
-cielle ou en obtenir des extraits ou restitutions.
-2 Les cantons peuvent lier la consultation ou la remise des données à des obligations
+<sup>2</sup>
 
-et conditions, si l’intérêt public l’exige.
-2bis Ils peuvent notamment subordonner la remise d’extraits à la condition que le re-
+L’exécution des travaux concernant les couches d’information «points fixes», «biens-fonds», «nomenclature», «limites territoriales», «territoires en mouvement permanent» et «divisions administratives», de même que la mise à jour et la gestion de la mensuration officielle, ne peuvent être confiées qu’à:
 
-quérant:
-a.
+- a. des communes ou d’autres collectivités de droit public ou personnes morales de droit public, si celles-ci disposent d’un propre service de mensuration dirigé par un ingénieur géomètre inscrit au registre des géomètres;
+- b. des ingénieurs géomètres inscrits au registre des géomètres.
 
-respecte les obligations qui lui incombaient jusqu’à présent en vertu de la
-présente ordonnance ainsi que de l’ordonnance du 9 septembre 199830 sur la
-reproduction de données de la mensuration officielle (ORDMO); et
+###### Art. 45[^66] Adjudication de travaux
 
-b.
+<sup>1</sup> L’adjudication de travaux tels que l’abornement, le premier relevé, le renouvellement, la mise à jour périodique et la numérisation préalable doit respecter les prescriptions applicables au canton concerné en matière de marchés publics.
 
-fournisse des assurances appropriées en vue de remplir les obligations découlant de l’ORDMO qui pourraient résulter à l’étranger suite à la reproduction des données remises.31
+<sup>2</sup> Les travaux de la mensuration officielle mis en adjudication pour une exécution exclusive dans une zone géographique donnée doivent faire l’objet d’une publication officielle.
 
-3 Les cantons déterminent qui est autorisé à remettre des extraits et restitutions de la
-mensuration officielle.
+###### Art. 46 Travaux sur le domaine ferroviaire
 
-Art. 35
+<sup>1</sup> D’entente avec le service cantonal du cadastre, les entreprises ferroviaires assujetties à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^67] sont habilitées à effectuer certains travaux de mensuration officielle sur leur domaine, pour autant qu’elles disposent d’un propre service de mensuration dirigé par un ingénieur géomètre inscrit au registre des géomètres.[^68]
 
-Informations complémentaires
+<sup>2</sup> Pour les projets de premiers relevés, de renouvellements et de mises à jour sur le domaine ferroviaire, les entreprises ferroviaires au sens de l’al. 1 doivent être entendues. Les données des couches d’information «points fixes», «couverture du sol», «objets divers» et «altimétrie», saisies conformément aux principes et aux exigences de la mensuration officielle par les entreprises ferroviaires, doivent être reprises par la mensuration officielle.[^69]
 
-L’utilisateur qui reçoit un extrait ou une restitution de la mensuration officielle doit
-être renseigné, compte tenu de l’utilisation prévue, notamment sur:
+<sup>3</sup> Les cantons et les entreprises ferroviaires conviennent de l’indemnisation des prestations pour les cas prévus aux al. 1 et 2.
 
-29
-30
-31
+# Chapitre 8 Indemnités de la Confédération et frais restants
 
-10
+## Section 1 Indemnités de la Confédération
 
-a.
+###### Art. 47 Frais pris en compte
 
-l’actualité et la qualité des données utilisées;
+<sup>1</sup> Ne sont pris en compte pour l’indemnisation par la Confédération que les frais résultant d’une exécution des tâches économique et conforme aux prescriptions.
 
-b.
+<sup>2</sup>
 
-l’intégralité et le degré de généralisation de ces données.
+Sont notamment exclus du calcul:
 
-Abrogé par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
-RS 510.622
-Introduit par l’art. 28 de l’O du 9 sept. 1998 sur la reproduction de données de la
-mensuration officielle (RS 510.622).
+- a.[^70] les frais de mise à jour permanente et de gestion;
+- b.[^71] les frais occasionnés par des extensions cantonales;
+- c. les frais du service cantonal du cadastre;
+- d. les indemnités payées à des organes cantonaux et communaux pour leur collaboration à des travaux d’abornement et de mensuration;
+- e.[^72] les frais de la vérification cantonale et de l’enquête publique;
+- f. les indemnités pour les dommages causés aux cultures lors de travaux de mensuration;
+- g. les intérêts pour des avances faites sur le coût des travaux d’abornement et de mensuration;
+- h. les frais supplémentaires résultant de la non-observation, par les parties contractantes, des clauses contractuelles ou des prescriptions applicables;
+- i.[^73] l’établissement de l’adressage des bâtiments;
+- j.[^74] les frais occasionnés par la correction de contradictions visée à l’art. 14*a*.
 
-Mensuration officielle
+###### Art. 48 Calcul des frais pris en compte
 
-Art. 36
+<sup>1</sup> S’agissant des travaux adjugés par soumission, les frais pris en compte correspondent au prix fixé, sous réserve de l’art. 47.
 
-211.432.2
+<sup>2</sup> S’agissant des travaux qui ne sont pas adjugés par soumission, le canton fixe l’indemnité prise en compte sur la base des montants du marché.[^75]
 
-Accès direct
+<sup>3</sup> Les indemnisations fixées par les cantons au sens de l’al. 2 sont soumises à l’approbation de la Confédération.
 
-1 Les cantons règlent eux-mêmes l’accès direct par ordinateur aux données de la
+###### Art. 48a[^76] Indemnités forfaitaires
 
-mensuration officielle. Cet accès est au moins garanti par l’interface de la mensuration officielle définie par la Confédération. Les cantons se prononcent sur chaque
-cas par le biais d’une décision.
-2 En cas d’accès direct par ordinateur, l’utilisateur doit obtenir lui-même les informations concernant l’actualité, la qualité et l’intégralité des données.
+Les principes énoncés à l’art. 47 s’appliquent par analogie aux conventions passées entre la Confédération et le canton en matière d’indemnités forfaitaires.
 
-Art. 37
+## Section 2: Frais restants
 
-Attestation d’exactitude
+###### Art. 49[^77]
 
-1 Les personnes autorisées à remettre des extraits du plan du registre foncier y appo-
+Les cantons fixent la répartition des frais restants après déduction de l’indemnité fédérale.
 
-sent la date et en attestent l’exactitude par leur signature.
-2 Si l’utilisateur l’exige, elles attestent l’exactitude des autres extraits et restitutions
+# Chapitre 9 Dispositions finales
 
-de la mensuration officielle.
-3 En cas d’accès direct par ordinateur, l’utilisateur doit obtenir lui-même l’attestation
-d’exactitude.
+## Section 1 Abrogation du droit en vigueur
 
-Art. 38
-
-Emoluments
-
-1 Un émolument est en principe perçu sur la remise des extraits et restitutions de la
-
-mensuration officielle.
-2 Le canton fixe le montant de l’émolument ainsi que les modalités de paiement; il
-peut préciser l’usage prévu pour lequel l’émolument est payé.32
-2bis Le calcul de l’émolument peut tenir compte, de manière appropriée et en fonction de l’usage prévu des extraits et restitutions, de prestations préalables destinées à
-réduire les frais liés au mandat et au temps consacré.33
-3 Seuls les frais liés au mandat et au temps consacré à ce mandat peuvent être facturés aux services de l’administration fédérale générale.34
-
-Art. 3935
-
-Reproduction
-
-1 La reproduction de données de la mensuration officielle est régie par l’ORDMO36.
-2 N’y sont pas soumises les reproductions:
-
-32
-33
-34
-35
-36
-
-a.
-
-qui ne visent ni la publication ni des fins professionnelles, ou
-
-b.
-
-qui interviennent dans le cadre de l’usage prévu fixé en vertu de l’art. 38,
-al. 2.
-
-Nouvelle teneur selon l’art. 28 de l’O du 9 sept. 1998 sur la reproduction de données de
-la mensuration officielle (RS 510.622).
-Introduit par l’art. 28 de l’O du 9 sept. 1998 sur la reproduction de données de la
-mensuration officielle (RS 510.622).
-Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon l’art. 28 de l’O du 9 sept. 1998 sur la reproduction de données de
-la mensuration officielle (RS 510.622).
-RS 510.622
-
-11
-
-211.432.2
-
-Dispositions complémentaires et d'exécution du CC
-
-Chapitre 7
-Section 1
-
-Organisation et exécution
-Direction générale et haute surveillance
-
-Art. 40
-
-Service spécialisé de la Confédération
-
-1 La D+M est le service spécialisé de la Confédération. Elle est dirigée par un ingé-
-
-nieur géomètre breveté.37
-2 Elle est chargée de la direction générale et de la haute surveillance en matière de
-mensuration officielle.
-3 Elle veille à la mise en œuvre et à l’exécution des normes et standards techniques
-prévus dans le domaine des données à référence spatiale de la Confédération.38
-4 Elle assure en outre la coordination entre la mensuration officielle et les autres
-projets de mensuration de la Confédération, elle conseille les services fédéraux lors
-de l’acquisition de données de la mensuration officielle et représente les intérêts de
-la Confédération vis-à-vis des cantons et des tiers.39
-5 En collaboration avec les organes cantonaux chargés de la surveillance de la men-
-
-suration officielle, elle est habilitée, dans les limites de sa tâche, à tenir un registre
-de données concernant les différents travaux de mensuration et les adjudicataires
-mandatés à cet effet.40
-Art. 4141
-
-Service de vol
-
-Le service de vol de l’Office fédéral de topographie est à disposition pour effectuer
-les prises de vue aériennes photogrammétriques de la mensuration officielle.
-
-Section 2
-
-Surveillance cantonale
-
-Art. 42
-1 Les cantons désignent un service du cadastre dirigé par un ingénieur géomètre bre-
-
-veté.
-2 Ce service dirige, surveille et vérifie les travaux de la mensuration officielle; il
-
-veille à la coordination entre la mensuration officielle et d’autres projets de mensuration et systèmes d’information du territoire.
-3 Un canton qui n’est pas en mesure de remplir ses tâches de surveillance de la men-
-
-suration peut en déléguer tout ou partie à la Direction fédérale des mensurations cadastrales contre paiement des frais.
-
-37
-38
-39
-40
-41
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-
-Mensuration officielle
-
-Section 3
-
-Exécution de la mensuration officielle
-
-Art. 43
-
-Exécution
-
-211.432.2
-
-L’exécution de la mensuration officielle incombe au canton.
-Art. 44
-
-Droit d’exécuter les travaux
-
-1 Les cantons règlent l’exécution des travaux par des ingénieurs géomètres brevetés
-
-et d’autres spécialistes en mensuration au moyen de contrats d’entreprise ou de règlements de service. L’art. 46 est réservé.42
-2 Le canton ne peut confier l’exécution des travaux concernant les couches
-d’information «points fixes», «biens-fonds», «nomenclature», «divisions administratives», ainsi que l’entretien de la mensuration officielle qu’à:
-
-a.
-
-des communes ou d’autres collectivités de droit public ou personnes morales
-de droit public, si celles-ci disposent d’un propre service de mensuration dirigé par un ingénieur géomètre breveté;
-
-b.
-
-des ingénieurs géomètres brevetés.43
-
-3 Les contrats et les règlements de service sont soumis à l’approbation de la Direction fédérale des mensurations cadastrales, s’il s’agit:
-
-a.
-
-de travaux d’abornement pour lesquels la Confédération accorde des indemnités;
-
-b.
-
-de premiers relevés, de renouvellements, de mises à jour périodiques ou de
-numérisations préalables.
-
-4 La Confédération et le canton peuvent convenir de renoncer à l’approbation des
-
-contrats et règlements de service.44
-Art. 45
-
-Adjudication des travaux
-
-1 L’adjudication des travaux d’abornement, de premier relevé, de renouvellement et
-
-de numérisation préalable à un entrepreneur privé s’effectue en règle générale par
-soumission.
-2 Les cantons règlent la procédure de soumission.
-
-Art. 46
-
-Travaux sur le domaine ferroviaire
-
-1 D’entente avec le service cantonal du cadastre, les entreprises ferroviaires assujet-
-
-ties à la loi fédérale du 20 décembre 195745 sur les chemins de fer sont habilitées à
-effectuer certains travaux de mensuration officielle sur leur domaine, pour autant
-
-42
-43
-44
-45
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Introduit par le ch. I de l’O du 28 janv. 1998 (RO 1998 270). Nouvelle teneur selon le ch.
-I de l'O du 7 mars 2003 (RO 2003 507).
-RS 742.101
-
-13
-
-211.432.2
-
-Dispositions complémentaires et d'exécution du CC
-
-qu’elles disposent d’un propre service de mensuration dirigé par un ingénieur géomètre breveté.
-2 Pour les projets de premiers relevés, de renouvellements et de mises à jour sur le
-
-domaine ferroviaire, les entreprises ferroviaires au sens de l’al. 1 doivent être entendues. Les données des couches d’information «points fixes», «couverture du sol»,
-«objets divers» et «altimétrie», saisies conformément aux principes et aux exigences
-de la mensuration officielle par les entreprises ferroviaires, doivent être reprises par
-la mensuration officielle.46
-3 Les cantons et les entreprises ferroviaires conviennent de l’indemnisation des
-prestations pour les cas prévus aux al. 1 et 2.
-
-Chapitre 8
-Section 1
-
-Indemnités de la Confédération et frais restants
-Indemnités de la Confédération
-
-Art. 47
-
-Frais pris en compte
-
-1 Ne sont pris en compte pour l’indemnisation par la Confédération que les frais ré-
-
-sultant d’une exécution des tâches économique et conforme aux prescriptions.
-2 Sont notamment exclus du calcul:
-
-a.
-
-les frais d’entretien;
-
-b.47 les frais occasionnés par des extensions cantonales;
-c.
-
-les frais du service cantonal du cadastre;
-
-d.
-
-les indemnités payées à des organes cantonaux et communaux pour leur
-collaboration à des travaux d’abornement et de mensuration;
-
-e.
-
-les frais de la vérification cantonale et du dépôt public;
-
-f.
-
-les indemnités pour les dommages causés aux cultures lors de travaux de
-mensuration;
-
-g.
-
-les intérêts pour des avances faites sur le coût des travaux d’abornement et
-de mensuration;
-
-h.
-
-les frais supplémentaires résultant de la non-observation, par les parties contractantes, des clauses contractuelles ou des prescriptions applicables.
-
-Art. 48
-
-Calcul des frais pris en compte
-
-1 S’agissant des travaux adjugés par soumission, les frais pris en compte correspon-
-
-dent au prix fixé, sous réserve de l’art. 47.
-2 Les cantons fixent les indemnisations pour les travaux exécutés par eux-mêmes,
-
-par un service de mensuration d’une commune ou par une entreprise publique, ainsi
-
-46
-47
-
-14
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-
-Mensuration officielle
-
-211.432.2
-
-que pour les travaux qui, pour une raison importante, n’ont pas pu être adjugés par
-voie de soumission.
-3 Les indemnisations fixées par les cantons au sens de l’al. 2 sont soumises à l’approbation de la Confédération.
-
-Art. 48bis48
-
-Indemnités forfaitaires
-
-Les principes énoncés à l’art. 47 s’appliquent par analogie aux conventions passées
-entre la Confédération et le canton en matière d’indemnités forfaitaires.
-
-Section 2: Frais restants
-Art. 4949
-Les cantons fixent la répartition des frais restants après déduction de l’indemnité
-fédérale.
-
-Chapitre 9
-Section 1
-
-Dispositions finales
-Abrogation du droit en vigueur
-
-Art. 50
-
-Abrogation
+###### Art. 50 Abrogation
 
 Sont abrogés:
 
-48
-49
-50
-51
-52
-53
+- 1. l’instruction du 10 juin 1919[^78] pour la triangulation de IV<sup>e</sup> ordre;
+- 2. l’instruction du 10 juin 1919[^79] pour l’abornement et la mensuration parcellaire;
+- 3. l’arrêté du Conseil fédéral du 6 janvier 1920[^80] abrogeant celui du 17 novembre 1911 sur la participation de la Confédération aux frais de repérage des points de polygones;
+- 4. l’ordonnance du 12 mai 1971[^81] sur la mensuration cadastrale.
 
-1.
+## Section 2 Dispositions transitoires
 
-l’instruction du 10 juin 191950 pour la triangulation de IVe ordre;
+###### Art. 51 Adaptation des mensurations existantes
 
-2.
+<sup>1</sup> Les mensurations approuvées provisoirement font l’objet d’un premier relevé effectué d’après les présentes dispositions.
 
-l’instruction du 10 juin 191951 pour l’abornement et la mensuration parcellaire;
+<sup>2</sup> Les mensurations approuvées définitivement selon les anciennes dispositions font l’objet d’un renouvellement, sous réserve de l’al. 3.
 
-3.
+<sup>3</sup> Le DDPS détermine, parmi les mensurations approuvées définitivement et établies selon les dispositions antérieures au 10 juin 1919, celles qui doivent faire l’objet d’un premier relevé selon les présentes dispositions.
 
-l’arrêté du Conseil fédéral du 6 janvier 192052 abrogeant celui du 17 novembre 1911 sur la participation de la Confédération aux frais de repérage
-des points de polygones;
+<sup>4</sup> Pour les mensurations approuvées définitivement, dont le réseau des points fixes n’a pas été établi dans le système de coordonnées nationales, les travaux d’adaptation de ce réseau aux nouvelles dispositions équivalent à un premier relevé.
 
-4.
+<sup>5</sup> Les mensurations approuvées selon les dispositions de la présente ordonnance sont considérées comme des mensurations selon les nouvelles dispositions.[^82]
 
-l’ordonnance du 12 mai 197153 sur la mensuration cadastrale.
+###### Art. 52 Premiers relevés, renouvellements, mensurations en cours <br>d’exécution
 
-Introduit par le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-[RS 2 551]
-[RS 2 575; RO 1980 106]
-[RS 2 646]
-[RO 1971 704; RS 172.068 annexe ch. 2]
+<sup>1</sup> Le service cantonal du cadastre détermine si les premiers relevés et renouvellements commencés moins de deux ans après l’entrée en vigueur de la présente ordonnance doivent être exécutés selon les anciennes ou les nouvelles dispositions.
 
-15
+<sup>2</sup> Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations en cours d’exécution au moment de l’entrée en vigueur de la présente ordonnance doivent être achevées conformément aux nouvelles dispositions.
 
-211.432.2
+###### Art. 53 Mise à jour d’anciennes mensurations
 
-Dispositions complémentaires et d'exécution du CC
+Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des mensurations cadastrales, si et dans quelle mesure les mensurations conformes aux anciennes dispositions doivent être mises à jour selon les nouvelles dispositions.
 
-Section 2
+###### Art. 54 Validité des anciennes dispositions
 
-Dispositions transitoires
+Pour les travaux exécutés ou poursuivis conformément aux anciennes dispositions en vertu d’une décision cantonale au sens des art. 52 et 53, l’instruction du 10 juin 1919[^83] pour l’abornement et la mensuration parcellaire et l’ordonnance du 12 mai 1971[^84] sur la mensuration cadastrale restent applicables.
 
-Art. 51
+###### Art. 55[^85] Plan d’ensemble
 
-Adaptation des mensurations existantes
+<sup>1</sup> Les cantons peuvent décider que les plans d’ensemble originaux ou leurs reproductions continuent à être établis jusqu’à ce que les données provenant de la mensuration officielle, et nécessaires à leur remplacement, soient disponibles.
 
-1 Les mensurations approuvées provisoirement font l’objet d’un premier relevé ef-
+<sup>2</sup> Les plans d’ensemble existants continuent à être mis à jour dans les régions ou secteurs où les données provenant de la mensuration officielle, et nécessaires à leur remplacement, ne sont pas encore disponibles.
 
-fectué d’après les présentes dispositions.
-2 Les mensurations approuvées définitivement selon les anciennes dispositions font
-l’objet d’un renouvellement, sous réserve de l’al. 3.
-3 Le département détermine, parmi les mensurations approuvées définitivement et
+<sup>3</sup> La Confédération ne participe aux frais que dans la mesure où il n’existe pas de mensuration officielle selon les nouvelles dispositions.
 
-établies selon les dispositions antérieures au 10 juin 1919, celles qui doivent faire
-l’objet d’un premier relevé selon les présentes dispositions.
-4 Pour les mensurations approuvées définitivement, dont le réseau des points fixes
+###### Art. 56 Mesures particulières en vue du maintien des mensurations <br>parcellaires
 
-n’a pas été établi dans le système de coordonnées nationales, les travaux d’adaptation de ce réseau aux nouvelles dispositions équivalent à un premier relevé.
-Art. 52
+<sup>1</sup> Par mesures particulières en vue du maintien des mensurations parcellaires au sens de l’art. 5, al. 3, de l’arrêté fédéral du 20 mars 1992 concernant les indemnités dans le domaine de la mensuration officielle[^86], on entend la numérisation préalable.[^87]
 
-Premiers relevés, renouvellements, mensurations en cours
-d’exécution
+<sup>2</sup> La numérisation préalable est la transformation d’une ancienne mensuration officielle approuvée provisoirement ou définitivement en une mensuration complètement numérique qui ne remplit pas toutes les nouvelles exigences d’une mensuration officielle conforme aux présentes dispositions.
 
-1 Le service cantonal du cadastre détermine si les premiers relevés et renouvelle-
+<sup>3</sup> Les numérisations préalables sont régies par les anciennes dispositions de la mensuration.
 
-ments commencés moins de deux ans après l’entrée en vigueur de la présente ordonnance doivent être exécutés selon les anciennes ou les nouvelles dispositions.
-2 Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des
+<sup>4</sup> Le DDPS fixe les exigences relatives à la numérisation préalable.
 
-mensurations cadastrales, si et dans quelle mesure les mensurations en cours d’exécution au moment de l’entrée en vigueur de la présente ordonnance doivent être
-achevées conformément aux nouvelles dispositions.
-Art. 53
+###### Art. 57[^88] Dispositions transitoires relatives à la modification du 21 mai 2008
 
-Mise à jour d’anciennes mensurations
+<sup>1</sup> Jusqu’à l’entrée en vigueur du contrat visé à l’art. 14, al. 3, LGéo, seuls les frais liés au mandat et au temps qui y est consacré peuvent être facturés aux autorités fédérales pour la remise de données de la mensuration officielle.
 
-Le service cantonal du cadastre décide, d’entente avec la Direction fédérale des
-mensurations cadastrales, si et dans quelle mesure les mensurations conformes aux
-anciennes dispositions doivent être mises à jour selon les nouvelles dispositions.
-Art. 54
+<sup>2</sup> Les cantons définissent, pour la période transitoire courant jusqu’au 31 décembre 2016, un système de référence planimétrique homogène et un cadre de référence planimétrique pour la mensuration officielle applicables à l’ensemble de leur territoire cantonal.
 
-Validité des anciennes dispositions
+## Section 3 Entrée en vigueur
 
-Pour les travaux exécutés ou poursuivis conformément aux anciennes dispositions
-en vertu d’une décision cantonale au sens des art. 52 et 53, l’instruction du 10 juin
-191954 pour l’abornement et la mensuration parcellaire et l’ordonnance du 12 mai
-197155 sur la mensuration cadastrale restent applicables.
+###### Art. 58
 
-54
-55
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1993
 
-16
-
-[RS 2 575; RO 1980 106]
-[RO 1971 704, 1991 370 annexe ch. 2]
-
-Mensuration officielle
-
-Art. 5556
-
-211.432.2
-
-Plan d’ensemble
-
-1 Les cantons peuvent décider que les plans d’ensemble originaux ou leurs repro-
-
-ductions continuent à être établis jusqu’à ce que les données provenant de la mensuration officielle, et nécessaires à leur remplacement, soient disponibles.
-2 Les plans d’ensemble existants continuent à être mis à jour dans les régions ou
-
-secteurs où les données provenant de la mensuration officielle, et nécessaires à leur
-remplacement, ne sont pas encore disponibles.
-3 La Confédération ne participe aux frais que dans la mesure où il n’existe pas de
-mensuration officielle selon les nouvelles dispositions.
-
-Art. 56
-
-Mesures particulières en vue du maintien des mensurations
-parcellaires
-
-1 Par mesures particulières en vue du maintien des mensurations parcellaires au sens
-
-de l’art. 5, al. 3, de l’arrêté fédéral du 20 mars 1992 concernant les indemnités dans
-le domaine de la mensuration officielle57, on entend la numérisation préalable.58
-2 La numérisation préalable est la transformation d’une ancienne mensuration officielle approuvée provisoirement ou définitivement en une mensuration complètement numérique qui ne remplit pas toutes les nouvelles exigences d’une mensuration
-officielle conforme aux présentes dispositions.
-3 Les numérisations préalables sont régies par les anciennes dispositions de la men-
-
-suration.
-4 Le département fixe les exigences relatives à la numérisation préalable.
-
-Art. 5759
-
-Section 3
-
-Entrée en vigueur
-
-Art. 58
-La présente ordonnance entre en vigueur le 1er janvier 1993
-
-56
-57
-58
-59
-
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-RS 211.432.27
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2003 (RO 2003 507).
-Abrogé par l’art. 25 al. 2 de l’O du 6 déc. 1993 sur l’utilisation commerciale des données
-de la mensuration officielle [RO 1994 85].
-
-17
-
-211.432.2
-
-18
-
-Dispositions complémentaires et d'exécution du CC
+[^1]: RS 172.010
+[^2]: RS 210
+[^3]: RS 510.62
+[^4]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^6]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^7]: RS 510.620
+[^8]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2745).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^10]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^11]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^12]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^13]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^15]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^16]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^17]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^19]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^20]: RS 510.620
+[^21]: Introduit par le ch. I de l'O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2745).
+[^22]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^26]: Abrogés par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^27]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^28]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745). Il a été tenu compte de cette modification dans tout le présent texte.
+[^29]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^30]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^31]: RS 912.1
+[^32]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^33]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^34]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^35]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^37]: RS 510.620
+[^38]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^42]: Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^43]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^45]: Introduit par le ch. I de l’O du 28 janv. 1998 (RO 1998 270). Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^47]: RS 173.110
+[^48]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^51]: Introduit par le ch. I de l'O du 7 mars 2003 (RO 2003 507). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2745).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^53]: Abrogé par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^57]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^58]: Introduit par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^59]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^60]: Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2745).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^63]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^67]: RS 742.101
+[^68]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^69]: Nouvelle teneur de la phrase selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^71]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^73]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^74]: Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^76]: Anciennement art. 48bis. Introduit par le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^77]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^78]: [RS 2 551]
+[^79]: [RS 2 575; RO 1980 106]
+[^80]: [RS 2 646]
+[^81]: [RO 1971 704; RO 1991 370 annexe ch. 2]
+[^82]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
+[^83]: [RS 2 575; RO 1980 106]
+[^84]: [RO 1971 704, 1991 370 annexe ch. 2]
+[^85]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^86]: [RO 1992 2461, 1994 1612. RO 2007 5819 art. 6]. Voir actuellement l'O de l'Ass. féd. du 6 oct. 2006 sur le financement de la mensuration officielle (RS 211.432.27).
+[^87]: Nouvelle teneur selon le ch. I de l'O du 7 mars 2003 (RO 2003 507).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2745).
