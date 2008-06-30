@@ -1,0 +1,4080 @@
+---
+jurisdiction: "CH"
+sr: "510.620"
+eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
+title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
+short: "OGI"
+lang: "it"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20080701-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+sulla geoinformazione
+
+510.620
+
+(OGI)
+del 21 maggio 2008 (Stato 1° luglio 2008)
+
+Il Consiglio federale svizzero,
+visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
+capoversi 1–4, 14 capoverso 2, 15 capoverso 3 nonché 46 capoversi 1 e 4
+della legge federale del 5 ottobre 20071 sulla geoinformazione (LGI),
+ordina:
+
+Sezione 1: Disposizioni generali
+Art. 1
+
+Campo di applicazione
+
+1 La presente ordinanza si applica ai geodati di base di diritto federale (geodati di
+
+base).
+2 L’allegato 1 contiene il Catalogo dei geodati di base.
+3 Sono fatti salvi disciplinamenti tecnici specifici del diritto federale.
+
+Art. 2
+
+Definizioni
+
+Ai sensi della presente ordinanza si intende per:
+a.
+
+aggiornamento: adeguamento permanente o periodico dei geodati di base
+all’evoluzione dell’ubicazione, dell’estensione e delle caratteristiche degli
+spazi e degli oggetti rilevati;
+
+b.
+
+storicizzazione: registrazione del genere, dell’entità e del momento delle
+modifiche di geodati di base;
+
+c.
+
+archiviazione: allestimento periodico di copie dell’insieme dei dati e conservazione durevole e sicura di dette copie;
+
+d.
+
+utilizzazione per uso privato: utilizzazione di geodati di base:
+1. nell’ambito privato e nella cerchia di persone unite da stretti vincoli,
+quali parenti o amici,
+2. da parte di un docente e dei suoi allievi a fini didattici,
+3. per informazione interna o documentazione in imprese, amministrazioni
+pubbliche, istituti, commissioni e enti analoghi;
+
+RU 2008 2809
+1
+RS 510.62
+
+1
+
+510.620
+
+Organizzazione e amministrazione
+
+e.
+
+utilizzazione commerciale: qualsiasi utilizzazione di geodati di base che non
+sia un’utilizzazione degli stessi per uso privato;
+
+f.
+
+intensità dell’utilizzazione: entità dell’utilizzazione parallela e ripetuta da
+parte degli utenti;
+
+g.
+
+prestazioni commerciali: servizi (prodotti e prestazioni analoghe) forniti da
+unità organizzative dell’amministrazione pubblica al di fuori della propria
+attività ufficiale in condizioni di concorrenza con offerenti privati;
+
+h.
+
+servizio di ricerca: servizio in Internet che consente di cercare geoservizi e,
+sulla base di corrispondenti geometadati, raccolte di geodati;
+
+i.
+
+servizio di rappresentazione: servizio in Internet che consente di visualizzare, ingrandire, rimpicciolire e trasferire raccolte di geodati rappresentabili,
+di sovrapporre dati, di visualizzare contenuti di geometadati rilevanti per i
+dati e di navigare all’interno dei geodati;
+
+j.
+
+servizio di telecaricamento: servizio in Internet che consente di telecaricare
+copie di raccolte complete di geodati o di parti di raccolte di geodati e, se
+eseguibile, di accedervi direttamente;
+
+l.
+
+servizio di trasformazione: servizio in Internet per la trasformazione di raccolte di geodati.
+
+Art. 3
+
+Qualità dei dati
+
+1 L’Ufficio federale di topografia stabilisce, in collaborazione con gli ulteriori servi-
+
+zi specializzati competenti della Confederazione, le norme vincolanti per i geodati di
+base e i geometadati. A tal proposito, considera lo stato della tecnica e le normative
+a livello internazionale.
+2 Altri requisiti in materia di qualità possono essere stabiliti esclusivamente per i
+
+geodati di base e i geometadati unicamente se lo prevede un’ordinanza del Consiglio
+federale.
+
+Sezione 2:
+Sistemi di riferimento geodetici e quadri di riferimento geodetici
+Art. 4
+
+Riferimento planimetrico ufficiale
+
+1 Il riferimento planimetrico dei geodati di base è fondato, tenuto conto dei termini
+
+transitori stabiliti nell’articolo 53 capoverso 2, su una delle seguenti descrizioni
+geodetiche ufficiali:
+a.
+
+sistema di riferimento planimetrico CH1903 con quadro di riferimento planimetrico MN03; o
+
+b.
+
+sistema di riferimento planimetrico CH1903+ con quadro di riferimento
+planimetrico MN95.
+
+2 L’Ufficio federale di topografia stabilisce le definizioni geodetiche e disciplina i
+
+dettagli tecnici.
+2
+
+Geoinformazione. O
+
+Art. 5
+
+510.620
+
+Riferimento altimetrico ufficiale
+
+1 Il riferimento altimetrico ufficiale dei geodati di base è fondato sulla livellazione
+
+federale 1902 (LF02). Quest’ultima è costituita dalle quote usuali LF02 dei punti
+fissi altimetrici della misurazione nazionale.
+2 Il punto di origine della misura dell’altezza è la «Pierre du Niton» a Ginevra.
+
+L’altezza di quest’ultimo è fissata a 373,60 metri.
+3 L’Ufficio federale di topografia disciplina i dettagli tecnici.
+
+Art. 6
+
+Altri sistemi di riferimento geodetici e quadri di riferimento
+geodetici
+
+1 Se per determinati geodati di base o per determinate forme di rilevamento, aggior-
+
+namento e gestione di geodati di base sono stabiliti o autorizzati altri sistemi di
+riferimento geodetici e quadri di riferimento geodetici, segnatamente di carattere
+globale o cinematico, deve essere garantita la trasformazione verso i sistemi di
+riferimento e i quadri di riferimento di cui agli articoli 4 e 5.
+2 L’Ufficio federale di topografia stabilisce le definizioni geodetiche e disciplina i
+
+dettagli tecnici.
+Art. 7
+
+Trasformazione di altri sistemi di riferimento
+
+Chi utilizza per geodati di base altri sistemi di riferimento spaziali, deve garantire la
+trasformazione verso i sistemi di riferimento e i quadri di riferimento di cui agli
+articoli 4 e 5.
+
+Sezione 3: Modelli di geodati
+Art. 8
+
+Principio
+
+Ai geodati di base è attribuito almeno un modello di geodati.
+Art. 9
+
+Competenza per la modellizzazione
+
+1 Il servizio specializzato della Confederazione competente nel caso specifico stabi-
+
+lisce un modello di geodati minimo. Esso stabilisce in detto modello la struttura e il
+grado di dettaglio del contenuto.
+2 Un modello di geodati è determinato, nel quadro delle leggi tecniche:
+
+a.
+
+dai requisiti tecnici;
+
+b.
+
+dallo stato della tecnica.
+
+Art. 10
+
+Linguaggio di descrizione
+
+1 Il linguaggio di descrizione dei modelli di geodati deve corrispondere a una norma
+
+riconosciuta.
+3
+
+510.620
+
+Organizzazione e amministrazione
+
+2 L’Ufficio federale di topografia stabilisce il linguaggio di descrizione generale per
+
+i geodati di base. A tal proposito, considera lo stato della tecnica e le normative a
+livello internazionale.
+3 Può essere utilizzato in maniera esclusiva un altro linguaggio di descrizione uni-
+
+camente se lo prevede un’ordinanza del Consiglio federale.
+
+Sezione 4: Modelli di rappresentazione
+Art. 11
+1 Il servizio specializzato della Confederazione competente nel caso specifico può
+
+stabilire e descrivere uno o più modelli di rappresentazione nel proprio settore
+specialistico. Nella descrizione sono stabiliti segnatamente il grado di dettaglio, i
+segni convenzionali e le legende.
+2 Un modello di rappresentazione è determinato, nel quadro delle leggi tecniche:
+
+a.
+
+dal modello di geodati;
+
+b.
+
+dai requisiti tecnici;
+
+c.
+
+dallo stato della tecnica.
+
+Sezione 5: Aggiornamento e storicizzazione
+Art. 12
+
+Aggiornamento
+
+Se le prescrizioni delle leggi tecniche non contengono disposizioni concernenti il
+momento e il genere degli aggiornamenti, il servizio specializzato della Confederazione competente nel caso specifico stabilisce un concetto minimo di aggiornamento. Quest’ultimo tiene conto:
+a.
+
+dei requisiti tecnici;
+
+b.
+
+delle esigenze degli utenti;
+
+c.
+
+dello stato della tecnica;
+
+d.
+
+dei costi dell’aggiornamento.
+
+Art. 13
+
+Storicizzazione
+
+1 I geodati di base che rappresentano decisioni vincolanti per i proprietari o per le
+
+autorità sono storicizzati in modo da poter ricostruire ogni singola situazione giuridica in tempo utile con sufficiente sicurezza e un onere ragionevole.
+2 Il metodo di storicizzazione è documentato.
+
+4
+
+Geoinformazione. O
+
+510.620
+
+Sezione 6: Garanzia della disponibilità
+Art. 14
+
+Disponibilità duratura
+
+1 Il servizio di cui all’articolo 8 capoverso 1 LGI conserva i geodati di base in modo
+
+da preservarli e da garantirne inalterata la qualità.
+2 Esso garantisce la salvaguardia dei geodati di base secondo norme riconosciute e lo
+
+stato della tecnica. In particolare, provvede a trasferire periodicamente i dati in
+adeguati formati di dati e a una conservazione sicura dei dati trasferiti.
+3 L’Ufficio federale di topografia può stabilire la durata minima della gestione dei
+
+geodati di base da parte del servizio di cui all’articolo 8 capoverso 1 LGI.
+Art. 15
+
+Archiviazione
+
+1 Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della
+
+Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19982
+sull’archiviazione e sulle relative prescrizioni di esecuzione.
+2 Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legislati-
+
+vo il servizio competente per l’archiviazione.
+3 L’Ufficio federale di topografia può stabilire la durata minima della conservazione.
+
+Art. 16
+
+Concezione in materia di archiviazione
+
+1 Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della
+
+Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 19983
+sull’archiviazione e sulle relative prescrizioni di esecuzione.
+2 Se la competenza spetta ai Cantoni, il servizio competente per l’archiviazione
+
+elabora una concezione in materia di archiviazione per tutti i geodati di base interessati. Quest’ultimo stabilisce in maniera vincolante almeno quanto segue:
+
+2
+3
+
+a.
+
+il momento dell’archiviazione;
+
+b.
+
+il luogo dell’archiviazione;
+
+c.
+
+le modalità di trasferimento dei dati al servizio di archiviazione;
+
+d.
+
+la durata della conservazione;
+
+e.
+
+il metodo e la periodicità della salvaguardia dei dati;
+
+f.
+
+il trasferimento periodico in adeguati formati di dati;
+
+g.
+
+i diritti di utilizzazione e di valorizzazione dei dati;
+
+h.
+
+le modalità di cancellazione e distruzione dei dati.
+
+RS 152.1
+RS 152.1
+
+5
+
+510.620
+
+Organizzazione e amministrazione
+
+Sezione 7: Geometadati
+Art. 17
+
+Principio
+
+1 Tutti i geodati di base sono descritti mediante geometadati.
+2 L’Ufficio federale di topografia stabilisce la norma applicabile ai geometadati dei
+
+geodati di base. Al riguardo, considera lo stato della tecnica e le normative a livello
+internazionale.
+3 Può essere utilizzata in maniera esclusiva un’altra norma unicamente se lo prevede
+
+un’ordinanza del Consiglio federale.
+Art. 18
+
+Accesso
+
+1 I pertinenti geometadati sono resi pubblicamente accessibili unitamente ai geodati
+
+di base che descrivono.
+2 L’accesso può essere limitato unicamente se lo prevede un’ordinanza del Consiglio
+
+federale.
+3 Il
+
+servizio specializzato competente nel caso specifico garantisce l’accesso ai
+geometadati.
+
+4 L’Ufficio federale di topografia garantisce l’interconnessione dei geometadati.
+
+Art. 19
+
+Aggiornamento e archiviazione
+
+I geometadati sono aggiornati e archiviati unitamente ai geodati di base che descrivono.
+
+Sezione 8: Accesso e utilizzazione
+Art. 20
+
+Campo di applicazione della sezione
+
+La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
+LGI né all’utilizzazione da parte di autorità nel quadro del loro mandato legale. È
+fatto salvo l’articolo 41.
+Art. 21
+
+Livelli di autorizzazione all’accesso
+
+1 Ai geodati di base sono attribuiti i seguenti livelli di autorizzazione all’accesso:
+
+6
+
+a.
+
+geodati di base pubblicamente accessibili: livello di autorizzazione all’accesso A;
+
+b.
+
+geodati di base pubblicamente accessibili in misura limitata: livello di autorizzazione all’accesso B;
+
+c.
+
+geodati di base non pubblicamente accessibili: livello di autorizzazione
+all’accesso C.
+
+Geoinformazione. O
+
+510.620
+
+2 I livelli di autorizzazione all’accesso ai geodati di base sono stabiliti nell’allegato 1.
+
+Art. 22
+
+Accesso ai geodati di base di livello A
+
+1 È concesso l’accesso ai geodati di base che presentano il livello di autorizzazione
+
+all’accesso A.
+2 In singoli casi oppure in generale l’accesso a parti di una raccolta di dati è limitato,
+
+differito o negato se può:
+a.
+
+perturbare l’esecuzione appropriata di misure concrete di un’autorità;
+
+b.
+
+compromettere la sicurezza interna o esterna della Svizzera;
+
+c.
+
+compromettere gli interessi di politica estera o le relazioni internazionali della Svizzera o di un Cantone;
+
+d.
+
+compromettere i rapporti tra la Confederazione e i Cantoni o tra i Cantoni;
+
+e.
+
+compromettere gli interessi della politica economica o monetaria della Svizzera;
+
+f.
+
+comportare la rivelazione di segreti professionali, di fabbricazione o d’affari;
+
+g.
+
+comportare la violazione di obblighi di serbare il segreto previsti da leggi
+specifiche.
+
+Art. 23
+
+Accesso ai geodati di base di livello B
+
+1 Non è concesso l’accesso ai geodati di base che presentano il livello di autorizza-
+
+zione all’accesso B.
+2 In singoli casi oppure in generale è concesso l’accesso a un’intera raccolta di dati o
+
+a parti di una raccolta di dati se:
+a.
+
+questo non è contrario agli interessi di mantenimento del segreto; o
+
+b.
+
+gli interessi di mantenimento del segreto possono essere salvaguardati
+mediante misure giuridiche, organizzative o tecniche.
+
+Art. 24
+
+Accesso ai geodati di base di livello C
+
+Non è concesso l’accesso ai geodati di base che presentano il livello di autorizzazione all’accesso C.
+Art. 25
+
+Autorizzazione di utilizzare i dati
+
+1 L’autorizzazione di utilizzare i dati per uso privato è concessa se:
+
+a.
+
+può essere concesso l’accesso;
+
+b.
+
+l’utente ha dichiarato che si tratta esclusivamente di un’utilizzazione per uso
+privato;
+
+c.
+
+l’emolumento è stabilito mediante decisione formale o contratto oppure è
+riscosso anticipatamente.
+7
+
+510.620
+
+Organizzazione e amministrazione
+
+2 L’autorizzazione di utilizzare i dati per uso commerciale è concessa se:
+
+a.
+
+può essere concesso l’accesso;
+
+b.
+
+l’utente è registrato;
+
+c.
+
+l’utente ha dichiarato lo scopo, l’intensità e la durata dell’utilizzazione commerciale;
+
+d.
+
+l’emolumento è stabilito mediante decisione formale o contratto oppure è
+riscosso anticipatamente;
+
+e.
+
+dati che presentano il livello di autorizzazione all’accesso B possono essere
+resi accessibili anche ai terzi ai quali è prevista la comunicazione di dati.
+
+3 L’autorizzazione di utilizzare i dati può essere limitata nel tempo se il venir meno
+
+della loro attualità può risultare pregiudizievole.
+4 L’autorizzazione può essere limitata per quanto concerne lo scopo, l’intensità o la
+
+durata dell’utilizzazione se l’entità dell’emolumento dipende da tali fattori.
+5 Per
+
+determinati geodati di base, il servizio specializzato competente nel caso
+specifico può ammettere l’utilizzazione senza previa autorizzazione.
+Art. 26
+
+Autorizzazione negata
+
+1 L’autorizzazione è negata mediante decisione formale.
+2 Se la conclusione di un contratto o l’autorizzazione sono negate mediante controlli
+
+organizzativi o tecnici dell’accesso, la persona interessata può chiedere che sia presa
+una decisione formale.
+Art. 27
+
+Autorizzazione a posteriori
+
+In caso di utilizzazione illecita di geodati di base, la procedura per la concessione
+dell’autorizzazione è eseguita d’ufficio a posteriori.
+Art. 28
+
+Utilizzazione per uso privato
+
+All’utilizzazione per uso privato si applicano per analogia le pertinenti disposizioni
+della legge del 9 ottobre 19924 sul diritto d’autore.
+Art. 29
+
+Protezione dei dati
+
+1 Gli utenti sono responsabili dell’osservanza delle prescrizioni in materia di prote-
+
+zione dei dati.
+2 Sono tenuti a informare in ogni momento il servizio di cui all’articolo 8 capo-
+
+verso 1 LGI e l’incaricato federale della protezione dei dati e della trasparenza sulle
+misure adottate per garantire l’osservanza delle prescrizioni in materia di protezione
+dei dati.
+
+4
+
+8
+
+RS 231.1
+
+Geoinformazione. O
+
+Art. 30
+
+510.620
+
+Indicazione della fonte
+
+I geodati di base possono essere comunicati unicamente con l’indicazione della
+fonte.
+Art. 31
+
+Utilizzazione da parte di terzi
+
+In caso di trasmissione di geodati di base, gli obblighi degli utenti si applicano anche
+ai terzi destinatari.
+Art. 32
+
+Disposizioni contrattuali
+
+Le disposizioni contrattuali concernenti l’accesso a geodati di base nonché l’utilizzazione e la trasmissione di geodati di base possono derogare alle disposizioni degli
+articoli 28–31 se:
+a.
+
+comprendono prescrizioni in materia di protezione almeno equivalenti; e
+
+b.
+
+assicurano la parità di trattamento dei soggetti operanti in condizioni di concorrenza.
+
+Art. 33
+
+Distruzione di dati utilizzati illecitamente
+
+1 Qualora
+
+l’autorizzazione a posteriori non possa essere concessa in ragione di
+un’utilizzazione illecita di geodati di base, il servizio di cui all’articolo 8 capoverso 1 LGI ordina la distruzione dei dati o la confisca dei supporti di dati presso
+l’utente.
+
+2 Esso ordina la distruzione o la confisca indipendentemente da un eventuale perse-
+
+guimento penale.
+
+Sezione 9: Geoservizi
+Art. 34
+
+Servizi relativi ai geodati di base
+
+1 I geodati di base sono resi accessibili e utilizzabili mediante i seguenti geoservizi:
+
+a.
+
+mediante servizi di rappresentazione: tutti i geodati di base che presentano il
+livello di autorizzazione all’accesso A;
+
+b.
+
+mediante servizi di telecaricamento: i geodati di base designati in modo corrispondente nell’allegato 1.
+
+2 In funzione di un’interconnessione ottimale, l’Ufficio federale di topografia può
+
+emanare per questi geoservizi prescrizioni in materia di requisiti qualitativi e tecnici.
+A tale scopo, considera lo stato della tecnica e le normative a livello internazionale.
+3 Il servizio specializzato della Confederazione competente nel caso specifico può
+
+emanare istruzioni complementari nel proprio settore specialistico.
+
+9
+
+510.620
+Art. 35
+
+Organizzazione e amministrazione
+
+Servizi di geometadati
+
+1 I geometadati dei geodati di base sono resi accessibili mediante servizi di ricerca.
+2 In funzione di un’interconnessione ottimale, l’Ufficio federale di topografia può
+
+emanare per questi geoservizi prescrizioni in materia di requisiti qualitativi e tecnici.
+A tale scopo, considera lo stato della tecnica e le normative a livello internazionale.
+Art. 36
+
+Geoservizi intersettoriali
+
+L’Ufficio federale di topografia gestisce i seguenti geoservizi intersettoriali:
+a.
+
+servizio di ricerca interconnesso per i geometadati di tutti i geodati di base;
+
+b.
+
+servizio di ricerca interconnesso per i geoservizi di cui all’articolo 34;
+
+c.
+
+servizio per la trasformazione tra i quadri di riferimento ufficiali (art. 4);
+
+d.
+
+servizio per la trasformazione tra i sistemi e i quadri di riferimento ufficiali
+(art. 4 e 5) e altri sistemi e quadri di riferimento geodetici (art. 6);
+
+e.
+
+accesso interconnesso ai geodati di base.
+
+Sezione 10: Scambio di dati tra autorità
+Art. 37
+
+Concessione dell’accesso
+
+1 Su richiesta, il servizio di cui all’articolo 8 capoverso 1 LGI concede ad altri ser-
+
+vizi della Confederazione o dei Cantoni l’accesso ai geodati di base.
+2 Esso garantisce l’accesso mediante un servizio di telecaricamento. Laddove questo
+
+non sia possibile, trasmette i dati in un’altra forma.
+Art. 38
+
+Negazione dell’accesso
+
+Il servizio di cui all’articolo 8 capoverso 1 LGI nega l’accesso ai geodati di base se:
+a.
+
+i geodati di base presentano il livello di autorizzazione all’accesso B o C e il
+servizio richiedente non può far valere alcun interesse pubblico all’accesso;
+
+b.
+
+la concessione dell’accesso potrebbe compromettere la sicurezza interna o
+esterna.
+
+Art. 39
+
+Protezione dei dati e tutela del segreto
+
+1 Il servizio ricevente è responsabile dell’osservanza delle prescrizioni in materia di
+
+protezione dei dati e di tutela del segreto.
+2 Il
+
+servizio mittente informa il servizio ricevente dell’esistenza di prescrizioni
+particolari.
+
+10
+
+Geoinformazione. O
+
+Art. 40
+
+510.620
+
+Comunicazione a terzi
+
+1 Un’autorità può concedere a terzi l’accesso a geodati di base a cui essa stessa ha
+
+accesso in virtù della sezione 8 e autorizzarne l’utilizzazione, a prescindere dal fatto
+che siano elaborati o no, se:
+a.
+
+applica per la regolamentazione dell’accesso e dell’utilizzazione le medesime prescrizioni applicate dal servizio competente di cui all’articolo 8 capoverso 1 LGI;
+
+b.
+
+fornisce indicazioni riguardo allo stato di aggiornamento;
+
+c.
+
+riscuote gli emolumenti prescritti e li trasmette al servizio di cui all’articolo 8 capoverso 1 LGI.
+
+2 Se comunica i geodati di base gratuitamente, si assume l’onere degli emolumenti
+
+prescritti.
+Art. 41
+
+Prestazioni commerciali di autorità e amministrazioni
+
+Prestazioni commerciali proprie di autorità sono disciplinate dalle sezioni 8 e 11
+anche se fondate su un mandato legale.
+Art. 42
+
+Indennità forfettaria
+
+L’indennità forfettaria è stabilita in considerazione dei seguenti elementi:
+a.
+
+quantitativo e genere stimati delle unità d’informazione scambiate;
+
+b.
+
+indennità e sussidi finanziari concessi dalla Confederazione;
+
+c.
+
+entità stimata delle riscossioni di emolumenti.
+
+Sezione 11:
+Principi su cui si fonda la riscossione dell’emolumento
+da parte della Confederazione
+Art. 43
+
+Campo di applicazione della sezione
+
+La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
+LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
+È fatto salvo l’articolo 41.
+Art. 44
+
+Emolumento
+
+1 L’emolumento per l’utilizzazione di geodati di base della Confederazione è deter-
+
+minato in base al quantitativo e al genere delle unità d’informazione.
+2 L’emolumento si compone:
+
+a.
+
+in caso di utilizzazione per uso privato: al massimo dei costi marginali e di
+un contributo adeguato all’infrastruttura;
+
+11
+
+510.620
+b.
+
+Organizzazione e amministrazione
+
+in caso di utilizzazione commerciale: dei costi marginali e di un contributo
+adeguato, in considerazione dell’utilizzazione, all’infrastruttura e ai costi di
+investimento e di aggiornamento.
+
+Art. 45
+
+Sconti
+
+Sulla base dell’emolumento ai sensi dell’articolo 44, il disciplinamento può prevedere sconti in considerazione:
+a.
+
+dell’intensità dell’utilizzazione;
+
+b.
+
+della durata dell’utilizzazione;
+
+c.
+
+delle particolari caratteristiche dell’utente.
+
+Art. 46
+
+Emolumento forfettario
+
+1 In luogo del calcolo per il caso specifico, il disciplinamento può prevedere emolu-
+
+menti forfettari.
+2 Detti emolumenti forfettari sono stabiliti in considerazione dei principi di cui agli
+
+articoli 44 e 45.
+Art. 47
+
+Esenzione dagli emolumenti
+
+1 Sono esentati dagli emolumenti per l’utilizzazione dei geodati di base della Con-
+
+federazione, fatta eccezione per i costi di approntamento e di distribuzione:
+a.
+
+gli istituti di formazione pubblici della Confederazione, dei Cantoni e dei
+Comuni: in caso di utilizzazione per uso privato;
+
+b.
+
+gli istituti di ricerca della Confederazione e dei Cantoni: in caso di utilizzazione per uso privato;
+
+c.
+
+le organizzazioni di utilità pubblica esentate dall’obbligo fiscale: per tutte le
+utilizzazioni, ad eccezione della trasmissione a terzi.
+
+2 Nei casi di cui al capoverso 1 può essere riscosso un emolumento se le domande di
+
+accesso e di utilizzazione:
+
+12
+
+a.
+
+sono manifestamente insensate, abusive o di contenuto querulomane;
+
+b.
+
+necessitano di un onere di elaborazione straordinario, ad esempio perché
+implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
+
+Geoinformazione. O
+
+510.620
+
+Sezione 12: Coordinamento e partecipazione
+Art. 48
+
+Organo di coordinamento
+
+1 Per il coordinamento nel settore della geoinformazione della Confederazione è
+
+istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del
+21 marzo 19975 sull’organizzazione del Governo e dell’Amministrazione.
+2 L’organo di coordinamento ha i compiti seguenti:
+
+a.
+
+coordinamento delle attività dell’Amministrazione federale;
+
+b.
+
+sviluppo di strategie della Confederazione;
+
+c.
+
+partecipazione allo sviluppo di norme tecniche;
+
+d.
+
+gestione di un centro di competenze;
+
+e.
+
+consulenza a servizi cantonali.
+
+3 Esso ha la facoltà di impartire istruzioni ai servizi della Confederazione.
+4 L’organo di coordinamento è composto da almeno un rappresentante di ogni dipar-
+
+timento, della Cancelleria federale, del settore dei Politecnici federali e dell’Ufficio
+federale di topografia. Ogni autorità designa autonomamente i propri rappresentanti.
+5 L’organo di coordinamento è assegnato amministrativamente all’Ufficio federale
+
+di topografia e dispone di un proprio segretariato.
+Art. 49
+
+Identificatore
+
+A tutti i geodati di base è attribuito un identificatore numerico univoco. L’identificatore è stabilito nell’allegato 1.
+Art. 50
+
+Partecipazione dei Cantoni e consultazione di organizzazioni
+
+Nel quadro della preparazione di norme tecniche e di altri criteri stabiliti dalla Confederazione rientranti nel campo d’applicazione della presente ordinanza e non
+concernenti esclusivamente l’Amministrazione federale, la Confederazione assicura
+in maniera adeguata la partecipazione dei Cantoni e la consultazione delle organizzazioni partner.
+
+Sezione 13: Inosservanza di prescrizioni d’ordine
+Art. 51
+
+Infrazioni e perseguimento penale
+
+1 È punito con la multa fino a 5000 franchi chi:
+
+5
+
+a.
+
+procura illecitamente a se stesso o a terzi l’accesso a geodati di base;
+
+b.
+
+utilizza senza previa autorizzazione geodati di base o geoservizi;
+
+RS 172.010
+
+13
+
+510.620
+
+Organizzazione e amministrazione
+
+c.
+
+comunica senza previa autorizzazione geodati di base;
+
+d.
+
+viola prescrizioni in materia di utilizzazione, segnatamente in materia di
+indicazione della fonte.
+
+2 Il perseguimento penale incombe ai Cantoni.
+
+Sezione 14: Disposizioni finali
+Art. 52
+
+Modifica del diritto vigente
+
+La modifica del diritto vigente è disciplinata nell’allegato 2.
+Art. 53
+
+Disposizioni transitorie
+
+1 Per l’applicazione degli articoli 3, 8–19 e 34–36 è concesso ai Cantoni un termine
+
+di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
+della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
+cui dette norme e direttive sono comunicate ai Cantoni.
+2 Per
+
+il passaggio del sistema e del quadro di riferimento planimetrici da
+CH1903/MN03 a CH1903+/MN95 sono stabiliti i seguenti termini transitori:
+a.
+
+per il passaggio nell’ambito dei dati di riferimento: entro il 31 dicembre
+2016;
+
+b.
+
+per il passaggio nell’ambito dei rimanenti geodati di base: entro il 31 dicembre 2020.
+
+3 L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
+
+Art. 54
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° luglio 2008.
+
+14
+
+510.620
+
+Geoinformazione. O
+
+Allegato 1
+(art. 1 cpv. 2)
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Convenzione per la
+protezione del patrimonio
+mondiale culturale e
+naturale
+Convenzione sulle zone
+umide d’importanza
+internazionale segnatamente come habitat degli
+uccelli acquatici e palustri
+(Convenzione di Ramsar)
+Convenzione delle alpi
+Carte aeronautiche
+
+RS 0.451.41
+
+UFAM
+
+A
+
+X
+
+1
+
+RS 0.451.45
+
+UFAM
+
+A
+
+X
+
+2
+
+ARE
+UFAC
+
+A
+A
+
+X
+
+3
+4
+
+UFAC
+
+A
+
+5
+
+UFAC
+
+A
+
+6
+
+Cantoni
+[UFG]
+
+A
+
+7
+
+Cantoni
+[UFG]
+
+B
+
+8
+
+UST
+
+B
+
+RS 0.700.1
+RS 0.748.0
+art. 37,
+allegati 4, 11, 14
+e 15
+Dati della navigazione
+RS 0.748.0
+aerea
+art. 37,
+allegati 11 e 15
+Dati elettronici sugli
+RS 0.748.0
+ostacoli e sul terreno
+art. 37,
+allegato 15
+Registro fondiario: inforRS 210 art. 949a
+mazioni pubblicamente
+cpv. 3, 970
+accessibili
+RS 211.432.1
+art. 106a
+Registro fondiario: ulteRS 210 art. 949a
+riori dati conformemente a cpv. 3, 970
+eGRISDM
+RS 211.432.1
+art. 6 segg.
+Registro federale degli
+RS 431.01
+edifici e delle abitazioni
+art. 10
+RS 431.841
+art. 1 segg.
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Catalogo dei geodati di base del diritto federale
+
+X
+
+9
+
+15
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Registro delle imprese e
+degli stabilimenti
+
+RS 431.01
+art. 10
+RS 431.903
+art. 1 segg.
+RS 431.012.1
+allegato
+RS 431.012.1
+allegato
+RS 431.012.1
+allegato
+
+UST
+
+B
+
+X
+
+10
+
+UST
+
+B
+
+X
+
+11
+
+UST
+
+A
+
+X
+
+12
+
+USTRA
+
+A
+
+X
+
+13
+
+RS 431.012.1
+allegato
+
+Cantoni
+[USTRA]
+
+A
+
+X
+
+14
+
+UST
+
+B
+
+X
+
+15
+
+USTRA
+
+A
+
+X
+
+16
+
+Cantoni
+[USTRA]
+
+A
+
+X
+
+17
+
+UFAM
+
+A
+
+X
+
+18
+
+UFAM
+
+A
+
+X
+
+19
+
+UFAM
+
+A
+
+X
+
+20
+
+Censimenti federali delle
+aziende
+Statistica della superficie
+della Svizzera
+Censimento della circolazione stradale sulla rete
+superiore
+Censimento della circolazione stradale sulla rete
+regionale e locale
+Censimenti federali della
+popolazione
+Inventario delle vie di
+comunicazione storiche in
+Svizzera (nazionale)
+
+RS 431.112
+art. 1 segg.
+RS 451 art. 5
+RS 451.1 art. 23
+cpv. 1 lett. c
+RS 172.217.1
+art. 10 cpv. 3
+lett. a
+Inventario delle vie di
+RS 451 art. 5
+comunicazione storiche in RS 451.1 art. 23
+Svizzera (regionale e
+cpv. 1 lett. c
+locale)
+RS 172.217.1
+art. 10 cpv. 3
+lett. a
+Inventario federale dei
+RS 451 art. 5
+paesaggi, siti e monumenti RS 451.11
+naturali d’importanza
+art. 1 segg.
+nazionale (IFP)
+Inventario federale delle
+RS 451 art. 18a
+zone golenali
+RS 451.31
+d’importanza nazionale
+art. 1 segg.
+Inventario federale delle
+RS 451 art. 18a
+torbiere alte e delle
+RS 451.32
+torbiere di transizione di
+art. 1 segg.
+importanza nazionale
+
+16
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Inventario federale delle
+paludi di importanza
+nazionale
+
+RS 451 art. 18a
+RS 451.33
+art. 1 segg.
+RS 451 art. 18a
+RS 451.34
+art. 1 segg.
+RS 451 art. 18b
+RS 451.1 art. 18
+
+UFAM
+
+A
+
+X
+
+21
+
+UFAM
+
+A
+
+X
+
+22
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+23
+
+RS 451 art. 23b
+RS 451.35
+art. 1 segg.
+
+UFAM
+
+A
+
+X
+
+24
+
+RS 451.12
+art. 1 segg.
+
+UFC
+
+A
+
+RS 451.31 art. 3
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+26
+
+RS 451.32 art. 3
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+27
+
+RS 451.33 art. 3
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+28
+
+RS 451.34 art. 5
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+29
+
+RS 451.35 art. 3
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+30
+
+RS 454
+art. 1 segg.
+RS 510.51 art. 6
+RS 700.1
+art. 14 segg.
+
+UFAM
+
+A
+
+X
+
+31
+
+DDPS
+
+A
+
+X
+
+32
+
+Inventario federale dei siti
+di riproduzione di anfibi
+di importanza nazionale
+Biotopi d’importanza
+regionale e locale
+Inventario federale dei
+paesaggi palustri di
+particolare bellezza e di
+importanza nazionale
+Inventario federale degli
+abitati meritevoli di
+protezione d’importanza
+nazionale (OIAMP)
+Inventario cantonale delle
+zone golenali di importanza nazionale e regionale
+Inventario cantonale delle
+torbiere alte e delle
+torbiere di transizione di
+importanza nazionale e
+regionale
+Inventario cantonale delle
+paludi di importanza
+nazionale e regionale
+Inventario cantonale dei
+siti di riproduzione di
+anfibi di importanza
+nazionale e regionale
+Inventario cantonale dei
+paesaggi palustri di
+particolare bellezza e di
+importanza nazionale
+Parco Nazionale Svizzero
+Piano settoriale militare
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Geoinformazione. O
+
+25
+
+17
+
+510.620
+
+18
+
+Identificatore
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Servizio di telecaricamento
+
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 1 segg., 7
+RS 510.620
+art. 4 seg.
+Quadri di riferimento
+RS 510.62
+geodetici (dati concernenti art. 22 segg.
+i punti fissi e la rete
+RS 510.626
+permanente della misura- art. 1 segg., 7
+zione nazionale)
+RS 510.620
+art. 4 seg.
+Ortofoto (misurazione
+RS 510.62
+nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+Foto aeree (misurazione
+RS 510.62
+nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+Foto satellitari
+RS 510.62
+(misurazione nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+Modello topografico del
+RS 510.62
+paesaggio (misurazione
+art. 22 segg.
+nazionale)
+RS 510.626
+art. 7
+Confini giurisdizionali
+RS 510.62
+(misurazione nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+Nomi geografici
+RS 510.62
+(misurazione nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+Dati altimetrici
+RS 510.62
+(misurazione nazionale)
+art. 22 segg.
+RS 510.626
+art. 7
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Sistemi di riferimento
+geodetici (misurazione
+nazionale)
+
+Base giuridica
+
+swisstopo
+
+X
+
+A
+
+X
+
+33
+
+swisstopo
+
+X
+
+A
+
+X
+
+34
+
+swisstopo
+
+X
+
+A
+
+X
+
+35
+
+swisstopo
+
+X
+
+A
+
+swisstopo
+
+X
+
+A
+
+X
+
+37
+
+swisstopo
+
+X
+
+A
+
+X
+
+38
+
+swisstopo
+
+X
+
+A
+
+X
+
+39
+
+swisstopo
+
+X
+
+A
+
+X
+
+40
+
+swisstopo
+
+X
+
+A
+
+X
+
+41
+
+Geodati di riferimento
+
+Denominazione
+
+Organizzazione e amministrazione
+
+36
+
+510.620
+
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 8
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 segg.,
+27 seg.
+RS 510.626
+art. 23
+RS 510.624
+art. 10
+RS 510.62
+art. 22 segg.
+RS 510.626.1
+art. 10
+RS 510.62
+art. 27 seg.
+RS 510.624
+art. 5 lett. a
+
+swisstopo
+
+Atlante della Svizzera
+
+Atlante idrologico
+
+Atlante climatico della
+Svizzera
+
+Carte geologiche
+
+Carte geofisiche
+
+Carte geotecniche
+
+Carte storiche
+
+Geologia nazionale
+(dati di base)
+
+X
+
+Identificatore
+
+Carte nazionali
+1:25 000–1:1 mio.
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
+
+Geodati di riferimento
+
+Geoinformazione. O
+
+A
+
+X
+
+42
+
+swisstopo
+
+A
+
+43
+
+UFAM
+
+A
+
+44
+
+Meteo
+Svizzera
+
+A
+
+45
+
+swisstopo
+
+A
+
+swisstopo
+
+A
+
+47
+
+swisstopo
+
+A
+
+48
+
+A
+
+49
+
+A
+
+50
+
+swisstopo
+
+swisstopo
+
+X
+
+X
+
+46
+
+19
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Piano per il registro
+fondiario (misurazione
+ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 5
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 5
+RS 510.62
+art. 29 segg.
+RS 510.626
+art. 2
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+51
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+52
+
+swisstopo
+
+X
+
+A
+
+X
+
+53
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+54
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+55
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+56
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+57
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+58
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+59
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+60
+
+Piano di base–MU–CH
+(misurazione ufficiale)
+
+Punti fissi PFP1, PFA1
+(misurazione nazionale)
+
+Punti fissi PFP2, PFA2,
+PFP3, PFA3 (misurazione
+ufficiale)
+Copertura del suolo
+(misurazione ufficiale)
+
+Oggetti singoli
+(misurazione ufficiale)
+
+Altimetria (misurazione
+ufficiale)
+
+Nomenclatura
+(misurazione ufficiale)
+
+Beni immobili
+(misurazione ufficiale)
+
+Indirizzi di edifici
+(misurazione ufficiale)
+
+20
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Spostamenti di terreno
+permanenti (misurazione
+ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 746.1 art. 1
+RS 520.31 art. 3
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+61
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+62
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+63
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+64
+
+UFPP
+
+A
+
+65
+
+RS 531.32
+art. 8
+
+Cantoni
+[UFAM]
+
+C
+
+66
+
+RS 700 art. 3
+cpv. 3 lett. c,
+art. 6 cpv. 3
+RS 172.217.1
+art. 10 cpv. 3
+lett. a
+RS 700 art. 6
+cpv. 2 lett. a
+RS 700.1
+art. 26 segg.
+RS 700.1 art. 28
+cpv. 2
+RS 700
+art. 6 segg.
+RS 700.1
+art. 4 segg.
+
+Cantoni
+[USTRA]
+
+A
+
+X
+
+67
+
+Cantoni
+[ARE]
+
+A
+
+X
+
+68
+
+Cantoni
+[ARE]
+
+A
+
+Confini giurisdizionali
+(misurazione ufficiale)
+
+Suddivisioni amministrative (misurazione
+ufficiale)
+Condotte sotterranee
+(misurazione ufficiale)
+
+Inventario svizzero dei
+beni culturali d’importanza nazionale e regionale
+Inventario dell’approvvigionamento con acqua
+potabile in situazioni di
+emergenza
+Rete delle piste ciclabili
+
+Superfici per l’avvicendamento delle colture
+conformemente al Piano
+settoriale delle superfici
+per l’avvicendamento
+delle colture
+Piani direttori cantonali
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Geoinformazione. O
+
+69
+
+21
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Piano settoriale dei
+trasporti, parte programmatica (traffico complessivo)
+Piano settoriale dei
+trasporti, parte Ferrovia
+/Trasporti pubblici
+
+RS 700 art. 13
+RS 700.1
+art. 14 segg.
+
+ARE
+
+A
+
+X
+
+70
+
+RS 700 art. 13
+RS 700.1
+art. 14 segg.
+RS 742.104
+RS 700 art. 13
+
+UFT
+
+A
+
+X
+
+71
+
+USTRA
+
+A
+
+RS 700 art. 14,
+26
+RS 700 art. 19
+RS 700.1
+art. 31 seg.
+RS 700 art. 20
+
+Cantoni
+[ARE]
+Cantoni
+[ARE]
+
+A
+
+X
+
+73
+
+A
+
+X
+
+74
+
+Cantoni
+[ARE]
+Cantoni
+[ARE]
+UFAG
+UFE
+
+A
+
+X
+
+75
+
+A
+
+X
+
+76
+
+A
+A
+
+X
+X
+
+77
+78
+
+Cantoni
+[USTRA]
+UFAM
+
+A
+
+X
+
+79
+
+A
+
+X
+
+80
+
+Cantoni
+[UFAM]
+
+A
+
+UFE
+
+A
+
+X
+
+82
+
+Cantoni
+[UFE]
+Cantoni
+[UFE]
+
+A
+
+X
+
+83
+
+Piano settoriale dei
+trasporti, parte Strade
+Piani di utilizzazione
+(cantonali/comunali)
+Stato dell’urbanizzazione
+
+Perimetri della ricomposizione particellare
+Zone di pianificazione
+Agricoltura (dati di base)
+Piano settoriale di
+depositi in strati geologici
+profondi
+Reti di percorsi pedonali e
+sentieri
+Protezione e sicurezza
+contro le piene (dati di
+base)
+
+RS 700 art. 27
+RS 700.1 art. 14
+RS 700.1
+art. 14 segg.
+RS 732.11 art. 5
+RS 704 art. 4, 16
+
+RS 721.100
+art. 13
+RS 721.100.1
+art. 26
+Protezione e sicurezza
+RS 721.100
+contro le piene (ulteriori
+art. 14
+rilevamenti)
+RS 721.100.1
+art. 27
+Compendio degli impianti RS 721.80
+idroelettrici (WASTA)
+art. 29a
+Compendio dei prelievi
+RS 721.80
+d’acqua
+art. 29a
+Registro dei diritti d’acqua RS 721.80
+art. 31
+
+22
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
+B
+
+72
+
+81
+
+84
+
+510.620
+
+RS 721.821
+art. 5
+RS 725.11 art. 9
+
+UFE
+
+Pianificazione delle strade
+nazionali
+Zone di progettazione
+riservate per le strade
+nazionali
+Determinazione degli
+allineamenti per le strade
+nazionali
+Piano di espropriazione
+per le strade nazionali
+Rete delle strade principali
+Centrali nucleari
+Piani d’opera delle linee
+elettriche in cavo
+Piano generale degli
+impianti elettrici
+
+Piano settoriale degli
+elettrodotti
+
+Ubicazioni di infortuni
+della circolazione stradale
+Zone di progettazione per
+gli impianti ferroviari
+Linee di costruzione per
+gli impianti ferroviari
+Linee e stazioni
+ferroviarie
+Funivie
+
+USTRA
+
+X
+
+Identificatore
+
+Zone tutelate dall’OIFI
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all’accesso
+
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
+
+Geodati di riferimento
+
+Geoinformazione. O
+
+A
+
+X
+
+85
+
+A
+
+X
+
+86
+
+RS 725.11
+art. 14
+
+USTRA
+
+A
+
+87
+
+RS 725.11
+art. 22
+
+USTRA
+
+A
+
+88
+
+RS 725.11
+art. 39
+RS 725.116.21
+art. 16,
+allegato 2
+RS 732.1
+art. 1 segg.
+RS 734.0 art. 3
+RS 734.31
+art. 62
+
+USTRA
+
+B
+
+89
+
+A
+
+90
+
+RS 734.0
+art. 3, 16
+RS 734.25
+art. 14
+RS 734.0 art. 16
+cpv. 5
+RS 700.1
+art. 14 segg.
+RS 741.51
+art. 128
+RS 742.101
+art. 18n
+RS 742.101
+art. 18q
+RS 742.121
+art. 5
+RS 743.011
+art. 10
+
+USTRA
+
+X
+
+UFE
+
+B
+
+X
+
+Gestori
+degli
+impianti
+[UFE]
+Gestori
+degli
+impianti
+[UFE]
+
+B
+
+92
+
+B
+
+93
+
+UFE
+
+A
+
+USTRA
+
+B
+
+UFT
+
+A
+
+X
+
+96
+
+UFT
+
+A
+
+X
+
+97
+
+UFT
+
+A
+
+X
+
+98
+
+UFT
+
+A
+
+X
+
+99
+
+X
+
+91
+
+94
+
+95
+
+23
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Rete della navigazione
+nelle acque e rete
+idrografica
+Piano settoriale delle
+idrovie
+Piano settoriale dei
+trasporti, parte Aviazione
+(Piano settoriale
+dell’infrastruttura aeronautica)
+
+RS 747.201
+art. 3, 5
+
+Cantoni
+[UFT]
+
+A
+
+X
+
+100
+
+RS 747.219.1
+art. 5
+RS 748.0
+art. 37a cpv. 5
+RS 748.131.1
+art. 3a
+RS 700.1
+art. 14 segg.
+RS 748.0
+art. 37n–p
+RS 748.0
+art. 37q–s
+RS 748.131.1
+art. 60, 61
+
+ARE
+
+A
+
+X
+
+101
+
+UFAC
+
+A
+
+102
+
+UFAC
+
+A
+
+103
+
+UFAC
+
+A
+
+104
+
+UFAC
+
+A
+
+105
+
+RS 748.131.1
+art. 62
+
+UFAC
+
+B
+
+106
+
+RS 748.131.1
+art. 62a
+RS 748.131.1
+art. 71–73
+RS 784.10
+art. 13, 24 seg.
+RS 784.10
+art. 13a
+RS 784.102.1
+art. 13, 17
+RS 784.10
+art. 24 seg.
+
+UFAC
+
+B
+
+107
+
+UFAC
+
+A
+
+108
+
+UFCOM
+
+A
+
+109
+
+UFCOM
+
+B
+
+110
+
+UFCOM
+
+A
+
+111
+
+UFAM
+
+C
+
+112
+
+Zone di progettazione per
+gli impianti aeroportuali
+Linee di costruzione per
+gli impianti aeroportuali
+Carta ed elenco degli
+ostacoli alla navigazione
+aerea
+Catasto delle superfici di
+limitazione degli ostacoli
+(Forze aeree)
+Catasto delle superfici
+soggette a misurazione
+Piano delle zone di
+sicurezza degli aeroporti
+Piani delle reti emittenti
+radiofoniche e televisive
+Ubicazioni degli impianti
+di radiocomunicazione
+(dati di esercizio)
+
+Catasto delle antenne
+degli impianti delle reti
+pubbliche di telefonia
+mobile e delle stazioni di
+radiodiffusione
+Catasto dei rischi (raccolta RS 814.01
+di dati dell’Ufficio
+art. 10
+federale)
+RS 814.012
+art. 17
+
+24
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Organizzazione e amministrazione
+
+510.620
+
+Geoinformazione. O
+
+Cantoni
+[UFAM]
+
+C
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+114
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+115
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+116
+
+DDPS
+[UFAM]
+
+A
+
+X
+
+117
+
+UFAC
+[UFAM]
+
+A
+
+X
+
+118
+
+UFT
+[UFAM]
+
+A
+
+X
+
+119
+
+UFAM
+
+A
+
+RS 814.01
+UFAM
+art. 44
+RS 814.318.142.1
+art. 39
+RS 814.01
+Cantoni
+art. 44
+[UFAM]
+RS 814.318.142.1
+art. 27
+
+A
+
+X
+
+121
+
+A
+
+X
+
+122
+
+Impianti di trattamento
+dei rifiuti
+
+Inventario delle discariche
+
+Catasto dei siti inquinati
+
+Catasto dei siti inquinati
+nel settore militare
+
+Catasto dei siti inquinati
+nel settore degli aeroporti
+civili
+Catasto dei siti inquinati
+nel settore dei trasporti
+pubblici
+Carte dell’inquinamento
+fonico – panoramica
+nazionale
+Rete nazionale
+d’osservazione degli
+inquinanti atmosferici
+(NABEL)
+Rilevamenti cantonali
+dell’inquinamento
+atmosferico (reti di rilevamento)
+
+Identificatore
+
+RS 814.01
+art. 10
+RS 814.012
+art. 16
+RS 814.01
+art. 31
+RS 814.600
+art. 17, 18
+RS 814.01
+art. 31
+RS 814.600
+art. 23
+RS 814.01
+art. 32c
+RS 814.680
+art. 5
+RS 814.01
+art. 32c
+RS 814.680
+art. 5
+RS 814.01
+art. 32c
+RS 814.680
+art. 5
+RS 814.01
+art. 32c
+RS 814.680
+art. 5
+RS 814.01
+art. 44
+
+Servizio di telecaricamento
+
+Catasto dei rischi
+(rilevamenti dei Cantoni)
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+113
+
+120
+
+25
+
+510.620
+
+Organizzazione e amministrazione
+
+UFAM
+
+A
+
+123
+
+UFAM
+
+A
+
+124
+
+Cantoni
+[UFAM]
+
+A
+
+125
+
+RS 814.01
+art. 44
+RS 814.41
+art. 37, 45
+Registro delle emissioni di RS 814.01
+sostanze inquinanti e dei
+art. 46 cpv. 2
+trasferimenti di rifiuti e di RS 814.017
+sostanze inquinanti nelle
+art. 8
+acque di scarico
+Pianificazione regionale
+RS 814.20 art. 7
+dello smaltimento delle
+RS 814.201
+acque di scarico
+art. 4
+Pianificazione comunale
+RS 814.20 art. 7
+dello smaltimento delle
+RS 814.201
+acque di scarico
+art. 5
+Settori di protezione delle RS 814.20
+acque
+art. 19
+RS 814.201
+art. 29, 30,
+allegato 4
+Zone di protezione delle
+RS 814.20
+acque sotterranee
+art. 20
+RS 814.201
+art. 29, 30,
+allegato 4
+Aree di protezione delle
+RS 814.20
+acque sotterranee
+art. 21
+RS 814.201
+art. 29, 30,
+allegato 4
+
+UFT
+[UFAM]
+
+A
+
+X
+
+126
+
+UFAM
+
+A
+
+X
+
+127
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+128
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+129
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+130
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+131
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+132
+
+Risultati della sorveglianza cantonale del
+deterioramento del suolo
+(servizi specializzati
+protezione del suolo)
+Catasto dei rumori –
+impianti ferroviari
+
+26
+
+Identificatore
+
+RS 814.01
+art. 44
+RS 814.01
+art. 44
+RS 814.12 art. 3
+RS 814.01
+art. 44
+RS 814.12
+art. 4
+
+Servizio di telecaricamento
+
+Carte nazionali dell’inquinamento atmosferico
+Risultati dell’osservazione
+nazionale del deterioramento del suolo (NABO)
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
+Qualità delle acque
+(rilevamenti di interesse
+nazionale)
+Qualità delle acque
+(ulteriori rilevamenti)
+Condizioni idrologiche
+(rilevamenti di interesse
+nazionale)
+
+RS 814.20
+art. 57
+
+UFAM
+
+A
+
+X
+
+133
+
+RS 814.20
+art. 58
+RS 814.20
+art. 57
+RS 721.100
+art. 13
+Condizioni idrologiche
+RS 814.20
+(ulteriori rilevamenti)
+art. 58
+RS 721.100
+art. 14
+Approvvigionamento in
+RS 814.20
+acqua potabile (rilevamen- art. 57
+ti di interesse nazionale)
+Approvvigionamento in
+RS 814.20
+acqua potabile (ulteriori
+art. 58
+rilevamenti)
+Inventario delle falde
+RS 814.20
+freatiche e degli impianti
+art. 58
+adibiti all’approvvigionamento idrico
+Inventario dei prelievi
+RS 814.20
+d’acqua esistenti
+art. 82
+RS 814.201
+art. 36, 40
+Affioramenti, captazioni e RS 814.201
+impianti di ravvenamento art. 30
+della falda freatica
+Catasto dei rumori –
+RS 814.41
+strade nazionali
+art. 37, 45
+RS 814.01
+art. 41
+Catasto dei rumori –
+RS 814.41
+aerodromi militari
+art. 37, 45
+RS 814.01
+art. 44
+
+Cantoni
+[UFAM]
+UFAM
+
+B
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all’accesso
+
+Geoinformazione. O
+
+A
+
+Cantoni
+[UFAM]
+
+A
+
+UFAM
+
+A
+
+Cantoni
+[UFAM]
+
+B
+
+Cantoni
+[UFAM]
+
+A
+
+Cantoni
+[UFAM]
+
+A
+
+Cantoni
+[UFAM]
+
+A
+
+USTRA
+[UFAM]
+
+A
+
+DDPS
+[UFAM]
+
+A
+
+134
+X
+
+135
+
+136
+
+X
+
+137
+138
+
+X
+
+139
+
+140
+
+X
+
+141
+142
+
+X
+
+143
+
+27
+
+510.620
+
+Catasto dei rumori –
+strade principali e altre
+strade
+
+RS 814.41
+art. 37, 45
+RS 814.01
+art. 44
+Gradi di sensibilità al
+RS 814.41
+rumore (in zone d’utilizza- art. 43
+zione)
+Schede dei dati sulle
+RS 814.710
+ubicazioni delle stazioni di art. 11
+base delle reti pubbliche
+di telefonia mobile (dati
+della pianificazione)
+Elenco di tutte le emissio- RS 814.911
+ni sperimentali autorizzate art. 35 cpv. 1
+Elenco degli organismi
+RS 814.911
+geneticamente modificati art. 35 cpv. 2
+direttamente emessi
+nell’ambiente la cui messa
+in commercio è stata
+autorizzata
+Catasto della produzione
+RS 910.1 art. 4
+agricola
+RS 912.1
+art. 1, 5
+Registro delle denominaRS 910.1 art. 16
+zioni d’origine protetta
+RS 910.12
+(DOP) e delle indicazioni art. 13
+geografiche (IGP)
+Catasto viticolo
+RS 910.1
+art. 61, 63
+RS 916.140
+art. 11, 13
+Zone declive e zone in
+RS 910.13
+forte pendenza
+art. 36, 38, 39
+Superfici agricole
+RS 910.13
+art. 40,
+allegato 1.2
+Sorveglianza del territorio RS 916.20
+(organismi nocivi)
+art. 28,
+allegato 2
+Epizoozie soggette
+RS 916.401
+all’obbligo di notifica
+art. 65
+
+28
+
+Identificatore
+
+Servizio di telecaricamento
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Organizzazione e amministrazione
+
+Cantoni
+[UFAM]
+
+A
+
+144
+
+Cantoni
+[UFAM]
+
+A
+
+Cantoni
+[UFAM]
+
+B
+
+146
+
+UFAM
+
+A
+
+147
+
+UFAM
+
+A
+
+148
+
+UFAG
+
+A
+
+UFAG
+
+A
+
+150
+
+Cantoni
+[UFAG]
+
+A
+
+151
+
+Cantoni
+[UFAG]
+Cantoni
+[UFAG]
+
+A
+A
+
+153
+
+Cantoni
+[UFAG]
+
+C
+
+154
+
+UFV
+
+A
+
+155
+
+X
+
+X
+
+X
+
+145
+
+149
+
+152
+
+510.620
+
+Geoinformazione. O
+
+Cantoni
+[UFAM]
+
+A
+
+156
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+A
+
+157
+
+A
+
+X
+
+158
+
+RS 921.0
+art. 17
+RS 921.0 art. 20
+cpv. 4
+RS 921.01
+art. 41
+Pianificazione forestale
+RS 921.0 art. 20
+(condizioni delle ubicaRS 921.01
+zioni, funzioni forestali)
+art. 18 cpv. 2
+Censimenti forestali
+RS 921.0
+cantonali (dati di base)
+art. 33, 34
+Inventario forestale
+RS 921.0
+nazionale svizzero (basi)
+art. 33, 34
+RS 921.01
+art. 37a
+Inventario forestale
+RS 921.0
+nazionale svizzero
+art. 33, 34
+(rapporto conclusivo)
+RS 921.01
+art. 37a
+Ricerca ecologica di lungo RS 921.0
+termine in ecosistemi
+art. 33, 34
+forestali e inventario
+RS 921.01
+Sanasilva
+art. 37a
+Carte dei pericoli
+RS 921.0 art. 36
+RS 721.100
+art. 6
+RS 921.01
+art. 15 segg.
+RS 721.100.1
+art. 21, 27
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+A
+
+X
+
+159
+
+A
+
+X
+
+160
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+161
+
+Cantoni
+[UFAM]
+FNP
+[UFAM]
+
+A
+
+162
+
+B
+
+163
+
+FNP
+[UFAM]
+
+A
+
+164
+
+FNP
+[UFAM]
+
+B
+
+165
+
+Cantoni
+[UFAM]
+
+A
+
+166
+
+Margini delle foreste
+(in zone edificabili)
+Zone forestali con limitazioni dell’accesso
+(aree protette)
+Linee di distanza dalle
+foreste
+Riserve forestali
+
+Identificatore
+
+RS 921.0 art. 10
+RS 921.01
+art. 12
+RS 921.0
+art. 13
+RS 921.0
+art. 14
+
+Servizio di telecaricamento
+
+Accertamenti del carattere
+forestale
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+29
+
+510.620
+
+Organizzazione e amministrazione
+
+Cantoni
+[UFAM]
+
+A
+
+Cantoni
+[UFAM]
+UFAM
+
+A
+
+X
+
+168
+
+A
+
+X
+
+169
+
+UFAM
+
+A
+
+X
+
+170
+
+UFAM
+
+A
+
+X
+
+171
+
+RS 922.0 art. 11
+cpv. 4
+RS 922.0 art. 12
+RS 922.01
+art. 9
+RS 923 art. 4
+cpv. 3
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+A
+
+X
+
+172
+
+Cantoni
+[UFAM]
+
+A
+
+Zone di caccia e bandite
+di caccia (cantonali)
+Colonie di stambecchi
+
+Inventario federale delle
+bandite di caccia federali
+Inventario federale delle
+riserve d’importanza
+internazionale e nazionale
+d’uccelli acquatici e
+migratori
+Riserve d’uccelli
+(cantonali)
+Zone per le misure di
+autodifesa contro i danni
+causati dalla selvaggina
+Zone di protezione ittica
+
+30
+
+Identificatore
+
+RS 921.0 art. 36
+RS 721.100
+art. 6
+RS 921.01
+art. 15 segg.
+RS 721.100.1
+art. 21, 27
+RS 922.0
+art. 3, 11
+RS 922.0 art. 7
+cpv. 3
+RS 922.27
+art. 1, 2
+RS 922.0 art. 11
+RS 922.31
+art. 1 segg.
+RS 922.0 art. 11
+RS 922.32
+art. 1 segg.
+
+Servizio di telecaricamento
+
+Catasto dei pericoli
+
+Livello di autorizzazione
+all’accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+167
+
+A
+
+173
+
+X
+
+174
+
+510.620
+
+Geoinformazione. O
+
+Allegato 2
+(art. 52)
+
+Modifica del diritto vigente
+Le seguenti ordinanze sono modificate come segue:
+
+1. Ordinanza del 7 marzo 20036 sull’organizzazione
+del Dipartimento federale della difesa, della protezione
+della popolazione e dello sport
+Art. 13 lett. c
+…
+
+2. Ordinanza del 16 gennaio 19917 sulla protezione della natura e
+del paesaggio
+Art. 27b
+…
+
+3. Ordinanza del 26 novembre 19868 sui percorsi pedonali ed i sentieri
+Art. 10 cpv. 3
+…
+
+4. Ordinanza del 2 novembre 19949 sulla sistemazione dei
+corsi d’acqua
+Art. 20a
+…
+Art. 27 cpv. 3
+…
+
+6
+7
+8
+9
+
+RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
+RS 451.1. La modifica qui appresso é inserita nell’O menzionata.
+RS 704.1. La modifica qui appresso é inserita nell’O menzionata.
+RS 721.100.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+31
+
+510.620
+
+Organizzazione e amministrazione
+
+5. Ordinanza del 27 febbraio 199110 sulla protezione contro gli
+incidenti rilevanti
+Art. 23 cpv. 3
+…
+
+6. Ordinanza del 1° luglio 199811 contro il deterioramento del suolo
+Art. 13 cpv. 3
+…
+
+7. Ordinanza del 28 ottobre 199812 sulla protezione delle acque
+Art. 49a
+…
+
+8. Ordinanza del 16 dicembre 198513 contro l’inquinamento atmosferico
+Art. 39a
+…
+
+9. Ordinanza del 15 dicembre 198614 contro l’inquinamento fonico
+Art. 45 rubrica
+…
+Art. 46
+…
+
+10
+11
+12
+13
+14
+
+32
+
+RS 814.012. La modifica qui appresso é inserita nell’O menzionata.
+RS 814.12. La modifica qui appresso é inserita nell’O menzionata.
+RS 814.201. La modifica qui appresso é inserita nell’O menzionata.
+RS 814.318.142.1. La modifica qui appresso é inserita nell’O menzionata.
+RS 814.41. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Geoinformazione. O
+
+510.620
+
+10. Ordinanza tecnica del 10 dicembre 199015 sui rifiuti
+Art. 46 rubrica
+…
+Art. 46a
+…
+
+11. Ordinanza del 26 agosto 199816 sul risanamento dei siti inquinati
+Art. 25a
+…
+
+12. Ordinanza del 23 dicembre 199917 sulla protezione dalle
+radiazioni non ionizzanti
+Art. 19a
+…
+
+13. Ordinanza del 30 novembre 199218 sulle foreste
+Art. 15 cpv. 4
+…
+Art. 16 cpv. 3
+…
+Titolo prima dell’articolo 32
+…
+Titolo prima dell’articolo 37a
+…
+
+15
+16
+17
+18
+
+RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 814.680. La modifica qui appresso é inserita nell’O menzionata.
+RS 814.710. La modifica qui appresso é inserita nell’O menzionata.
+RS 921.01. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+33
+
+510.620
+
+Organizzazione e amministrazione
+
+Art. 37a
+…
+Art. 66a
+…
+
+14. Ordinanza del 29 febbraio 198819 sulla caccia
+Art. 18 cpv. 3
+…
+
+15. Ordinanza del 24 novembre 199320 concernente la legge federale
+sulla pesca
+Art. 17a cpv. 6
+…
+
+19
+20
+
+34
+
+RS 922.01. La modifica qui appresso é inserita nell’O menzionata.
+RS 923.01. La modifica qui appresso é inserita nell’O menzionata.
