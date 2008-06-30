@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SZ"
 number: "100.000"
-title: "Verfassung des eidgenössischen Standes Schwyz"
+title: "Verfassung des eidgenössischen Standes Schwyz --> 100.100"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/84928/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17212"
 format: "pdf-layout"
 ---
@@ -419,15 +419,15 @@ Bezirke und Gemeinden sind selbständige Körperschaften des öffentlichen Recht
 
 <sup>2</sup> Das Gesetz regelt die Voraussetzungen und die Aufsicht über die Zweckverbände.
 
-###### § 72
+###### § 72[^37]
 
-<sup>1</sup> Wahlen und Abstimmungen werden an der Bezirksgemeinde und an der Gemeindeversammlung mit offenem Handmehr vorgenommen.
+<sup>1</sup> Wahlen und Abstimmungen werden an der Bezirksgemeinde und an der Gemeindeversammlung mit offenem Handmehr vorgenommen. Die Bezirksgemeinde oder Gemeindeversammlung kann geheime Wahl oder Abstimmung beschliessen.
 
 <sup>2</sup> Den Bezirken und Gemeinden steht es frei, für die Wahlen das Urnensystem einzuführen.
 
 <sup>3</sup> Für die Sachgeschäfte der Bezirksgemeinde oder der Gemeindeversammlung, ausgenommen Voranschlag und Rechnung sowie Erteilung des Ehrenbürgerrechts durch die Gemeindeversammlung, kann das Urnensystem allgemein oder für besondere Fälle eingeführt werden.
 
-<sup>4</sup> Das Gesetz regelt das Verfahren für die Urnenabstimmungen.
+<sup>4</sup> Das Gesetz regelt das Verfahren für die geheimen Wahlen und Abstimmungen sowie für die Urnenabstimmungen.
 
 ###### § 73
 
@@ -453,7 +453,7 @@ Bezirke und Gemeinden sind selbständige Körperschaften des öffentlichen Recht
 
 <sup>3</sup> Die Bezirks- oder Gemeindeordnung regelt die Bestellung, die Befugnisse und das Verfahren des Bezirks- oder Gemeindeparlaments.
 
-<sup>4</sup> Für die Wahlen in das Bezirksparlament bildet jede Gemeinde des Bezirkes einen Wahlkreis und hat Anspruch auf mindestens einen Sitz; im übrigen gelten § 26 Abs. 1 und 4 dieser Verfassung sinngemäss.
+<sup>4</sup> Für die Wahlen in das Bezirksparlament bildet jede Gemeinde des Bezirkes einen Wahlkreis und hat Anspruch auf mindestens einen Sitz; im Übrigen gelten § 26 Abs. 1 und 4 dieser Verfassung sinngemäss.
 
 ###### § 76
 
@@ -471,7 +471,7 @@ Die übrigen Behörden und die Beamten der Bezirke und Gemeinden werden nach dem
 
 Die Mitglieder der Behörden und die Beamten der Bezirke und Gemeinden sind wieder wählbar, ausgenommen der Bezirksammann und der Bezirksstatthalter, die nur für eine weitere Amtsdauer wieder wählbar sind.
 
-###### § 79[^37]
+###### § 79[^38]
 
 Die Bezirks- und Gemeindebehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend sind.
 
@@ -491,7 +491,7 @@ Das Verfahren für die Verhandlungen der Bezirks- und Gemeindeorgane regelt das 
 
 In den Bezirken Gersau, Küssnacht und Einsiedeln erfüllen die Bezirksorgane gleichzeitig die der politischen oder Einheitsgemeinde obliegenden Aufgaben.
 
-###### § 83[^38]
+###### § 83[^39]
 
 Der Bezirksgemeinde obliegen:
 
@@ -512,15 +512,15 @@ Der Bezirksgemeinde obliegen:
 
 <sup>3</sup> Ihm stehen alle Befugnisse zu, die nicht durch kantonales Recht einem anderen Bezirksorgan zugewiesen sind.
 
-###### § 85[^39]
+###### § 85[^40]
 
 Das Bezirksgericht besteht aus dem Präsidenten und 6 weiteren Mitgliedern sowie 7 Ersatzmännern.
 
 ## C. Gemeinden
 
-###### § 86[^40]
+###### § 86[^41]
 
-###### § 87[^41]
+###### § 87[^42]
 
 Die Gemeinde erfüllt die sich aus ihrer Autonomie ergebenden örtlichen Obliegenheiten sowie die Aufgaben, die ihr durch Rechtssatz übertragen sind.
 
@@ -548,15 +548,15 @@ Der Gemeindeversammlung obliegen:
 
 Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 
-# IV. Titel[^42] Staat und Kirchen[^43]
+# IV. Titel[^43] Staat und Kirchen[^44]
 
-###### § 91[^44]
+###### § 91[^45]
 
 <sup>1</sup> Die römisch-katholische und die evangelisch-reformierte Kirche werden als Kantonalkirchen anerkannt. Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 
 <sup>2</sup> Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 
-###### § 92[^45]
+###### § 92[^46]
 
 <sup>1</sup> Die Kantonalkirchen organisieren sich im Rahmen von Verfassung und Gesetz nach demokratischen Grundsätzen selbständig.
 
@@ -564,7 +564,7 @@ Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 
 <sup>3</sup> Die Kantonalkirchen unterstehen der Oberaufsicht des Kantons.
 
-###### § 93[^46]
+###### § 93[^47]
 
 <sup>1</sup> Kantonseinwohner gehören der Kantonalkirche ihrer Konfession an, wenn sie die im Organisationsstatut genannten Erfordernisse erfüllen.
 
@@ -572,7 +572,7 @@ Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 
 <sup>3</sup> Das Stimm- und Wahlrecht wird durch das Organisationsstatut geregelt.
 
-###### § 94[^47]
+###### § 94[^48]
 
 <sup>1</sup> Die Kantonalkirchen gliedern sich für den ganzen Kanton nach den Bestimmungen des Organisationsstatuts in Kirchgemeinden.
 
@@ -580,7 +580,7 @@ Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 
 <sup>3</sup> Die Kirchgemeinden wählen nach demokratischen Grundsätzen ihre Organe; ausserdem obliegen mindestens der Erlass von Rechtssätzen, die Genehmigung der Jahresrechnung, die Festsetzung des jährlichen Voranschlags und der Kirchgemeindesteuern den Stimmberechtigten.
 
-###### § 95[^48]
+###### § 95[^49]
 
 <sup>1</sup> Für die Erfüllung kirchlicher Aufgaben, die im Organisationsstatut aufgezählt sind, können die Kirchgemeinden Steuern erheben.
 
@@ -592,17 +592,17 @@ Der Vermittler ist Sühnebeamter in den vom Gesetz bezeichneten Streitigkeiten.
 
 <sup>5</sup> Die Kantonalkirchen und die Kirchgemeinden verwalten ihr Vermögen und ihre Einkünfte nach den staatlichen Grundsätzen einer geordneten Haushaltführung.
 
-###### § 96[^49]
+###### § 96[^50]
 
 <sup>1</sup> Die Kantonalkirchen sind für einen genügenden Rechtsschutz der Konfessionsangehörigen und der Kirchgemeinden besorgt.
 
 <sup>2</sup> Letztinstanzliche Entscheide der kantonalkirchlichen Behörden sind nach Massgabe des kantonalen Rechts an das Verwaltungsgericht weiterziehbar. Diesem steht die Rechtskontrolle zu.
 
-###### §§ 97-101[^50]
+###### §§ 97-101[^51]
 
-###### § 101a[^51]
+###### § 101a[^52]
 
-# V. Titel[^52] Revision der Verfassung
+# V. Titel[^53] Revision der Verfassung
 
 ###### § 102
 
@@ -660,16 +660,16 @@ Der Regierungsrat ist mit der Vollziehung und Veröffentlichung beauftragt.
 
 <sup>1</sup> Die Ausarbeitung des Organisationsstatuts erfolgt durch einen aus Vertretern der Kirch- und Einheitsgemeinden zusammengesetzten Rat. Die Mitglieder werden von den der jeweiligen Konfession angehörigen Stimmberechtigten gewählt. Der Regierungsrat legt das Wahlverfahren sowie die Geschäftsordnung fest.
 
-<sup>2</sup> Das Organisationsstatut gilt als angenommen, wenn ihm die Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten der jeweiligen Konfession zustimmt.[^53]
+<sup>2</sup> Das Organisationsstatut gilt als angenommen, wenn ihm die Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten der jeweiligen Konfession zustimmt.[^54]
 
-<sup>3</sup> Kommt innert fünf Jahren nach der Annahme dieser Verfassungsvorlage die Gründung der Kantonalkirchen nicht zustande, erlässt der Kantonsrat auf Antrag des Regierungsrates das erforderliche Organisationsstatut.[^54]
+<sup>3</sup> Kommt innert fünf Jahren nach der Annahme dieser Verfassungsvorlage die Gründung der Kantonalkirchen nicht zustande, erlässt der Kantonsrat auf Antrag des Regierungsrates das erforderliche Organisationsstatut.[^55]
 
 <sup>4</sup> Mit dem Inkrafttreten des Organisationsstatuts der römisch-katholischen Kantonalkirche gelten die noch vorhandenen Einheitsgemeinden als aufgelöst. Der Regierungsrat erlässt die erforderlichen Übergangsbestimmungen.
 
 [^1]: GS 3-161.
 [^2]: Datum der Volksabstimmung über die Verfassungsvorlage.
 [^3]: Angenommen in der Volksabstimmung vom 23. Oktober 1898 mit 6440 Ja gegen 632 Nein (AbI 1898 576, 698). Von der Bundesversammlung am 21. Dezember 1899 gewährleistet.
-[^4]: Abänderung der Verfassung: 1. Kantonsratsbeschluss vom 28. November 1906 (GS 5-310), angenommen in der Volksabstimmung vom 21. April 1907 mit 2616 Ja gegen 2089 Nein (AbI 1907 274). Von der Bundesversammlung am 6. April 1908 gewährleistet. 2. Kantonsratsbeschluss vom 12. März 1908 (GS 5-600), angenommen in der Volksabstimmung vom 13. September 1908 mit 2933 Ja gegen 1251 Nein (AbI 1908 683). Von der Bundesversammlung am 22. Dezember 1908 gewährleistet. 3. Steuergesetz vom 23. August 1946 (GS 12-515), angenommen in der Volksabstimmung vom 10. November 1946 mit 5427 Ja gegen 5131 Nein (AbI 1946 885). Von der Bundesversammlung am 18. Dezember 1946 gewährleistet. 4. Kantonsratsbeschluss vom 26. März 1958 (GS 14-107), angenommen in der Volksabstimmung vom 7. September 1958 mit 1804 Ja gegen 1200 Nein (AbI 1958 717). Von der Bundesversammlung am 19. Dezember 1958 gewährleistet. 5. Kantonsratsbeschluss vom 26. April 1963 (GS 14-800), angenommen in der Volksabstimmung vom 1. September 1963 mit 4097 Ja gegen 3277 Nein (AbI 1963 766). Von der Bundesversammlung am 19. Dezember 1963 gewährleistet. 6. Kantonsratsbeschluss vom 29. Oktober 1969 (GS 15-677), angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6390 Ja gegen 4106 Nein (AbI 1970 484). Von der Bundesversammlung am 17. Dezember 1970 gewährleistet. 7. Kantonsratsbeschluss vom 20. Februar 1970 (GS 15-740), angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486). Von der Bundesversammlung am 17. Dezember 1970 gewährleistet. 8. Kantonsratsbeschluss vom 23. April 1971 (GS 16-49), angenommen in der Volksabstimmung vom 5. März 1972 mit 8535 Ja gegen 3987 Nein (AbI 1972 264). Von der Bundesversammlung am 11. Dezember 1972 gewährleistet. 9. Kantonsratsbeschluss vom 18. Mai 1972 (GS 16-138), angenommen in der Volksabstimmung vom 24. September 1972 mit 9264 Ja gegen 3620 Nein (AbI 1972 1007). Von der Bundesversammlung am 11. Dezember 1972 gewährleistet. 10. Kantonsratsbeschluss vom 25. März 1992 (GS 18-297), angenommen in der Volksabstimmung vom 27. September 1992 mit 21 618 Ja gegen 11 652 Nein (AbI 1992 1221). Von der Bundesversammlung am 14. Dezember 1993 gewährleistet. 11. Kantonsratsbeschluss vom 22. März 2006 (GS 21-63), angenommen in der Volksabstimmung vom 21. Mai 2006 mit 20 868 Ja gegen 7268 Nein (Abl 2006 883). Am 4. Juni 2007 vom Ständerat und am 18. Juni 2007 vom Nationalrat gewährleistet. In Kraft getreten am 1. April 2008 (Abl 2008 659).
+[^4]: Abänderung der Verfassung: 1. Kantonsratsbeschluss vom 28. November 1906 (GS 5-310), angenommen in der Volksabstimmung vom 21. April 1907 mit 2616 Ja gegen 2089 Nein (AbI 1907 274). Von der Bundesversammlung am 6. April 1908 gewährleistet. 2. Kantonsratsbeschluss vom 12. März 1908 (GS 5-600), angenommen in der Volksabstimmung vom 13. September 1908 mit 2933 Ja gegen 1251 Nein (AbI 1908 683). Von der Bundesversammlung am 22. Dezember 1908 gewährleistet. 3. Steuergesetz vom 23. August 1946 (GS 12-515), angenommen in der Volksabstimmung vom 10. November 1946 mit 5427 Ja gegen 5131 Nein (AbI 1946 885). Von der Bundesversammlung am 18. Dezember 1946 gewährleistet. 4. Kantonsratsbeschluss vom 26. März 1958 (GS 14-107), angenommen in der Volksabstimmung vom 7. September 1958 mit 1804 Ja gegen 1200 Nein (AbI 1958 717). Von der Bundesversammlung am 19. Dezember 1958 gewährleistet. 5. Kantonsratsbeschluss vom 26. April 1963 (GS 14-800), angenommen in der Volksabstimmung vom 1. September 1963 mit 4097 Ja gegen 3277 Nein (AbI 1963 766). Von der Bundesversammlung am 19. Dezember 1963 gewährleistet. 6. Kantonsratsbeschluss vom 29. Oktober 1969 (GS 15-677), angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6390 Ja gegen 4106 Nein (AbI 1970 484). Von der Bundesversammlung am 17. Dezember 1970 gewährleistet. 7. Kantonsratsbeschluss vom 20. Februar 1970 (GS 15-740), angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486). Von der Bundesversammlung am 17. Dezember 1970 gewährleistet. 8. Kantonsratsbeschluss vom 23. April 1971 (GS 16-49), angenommen in der Volksabstimmung vom 5. März 1972 mit 8535 Ja gegen 3987 Nein (AbI 1972 264). Von der Bundesversammlung am 11. Dezember 1972 gewährleistet. 9. Kantonsratsbeschluss vom 18. Mai 1972 (GS 16-138), angenommen in der Volksabstimmung vom 24. September 1972 mit 9264 Ja gegen 3620 Nein (AbI 1972 1007). Von der Bundesversammlung am 11. Dezember 1972 gewährleistet. 10. Kantonsratsbeschluss vom 25. März 1992 (GS 18-297), angenommen in der Volksabstimmung vom 27. September 1992 mit 21 618 Ja gegen 11 652 Nein (AbI 1992 1221). Von der Bundesversammlung am 14. Dezember 1993 gewährleistet. 11. Kantonsratsbeschluss vom 22. März 2006 (GS 21-63), angenommen in der Volksabstimmung vom 21. Mai 2006 mit 20 868 Ja gegen 7268 Nein (Abl 2006 883). Von der Bundesversammlung am 18. Juni 2007 gewährleistet. In Kraft getreten am 1. April 2008 (Abl 2008 659). 12. Kantonsratsbeschluss vom 13. Dezember 2006 (GS 21-119), angenommen in der Volksabstimmung vom 17. Juni 2007 mit 19 308 Ja gegen 11 514 Nein (Abl 2007 1083). Von der Bundesversammlung am 6. März 2008 gewährleistet. In Kraft getreten am 1. Juli 2008 (Abl 2008 802).
 [^5]: Kantonsratsbeschluss vom 11. August 1898.
 [^6]: RGS I 33.
 [^7]: Fassung vom 25. März 1992.
@@ -702,21 +702,22 @@ Der Regierungsrat ist mit der Vollziehung und Veröffentlichung beauftragt.
 [^34]: Fassung vom 22. März 2006.
 [^35]: Aufgehoben am 18. Mai 1972.
 [^36]: §§ 70-94 in der Fassung vom 29. Oktober 1969.
-[^37]: Fassung vom 18. Mai 1972.
-[^38]: Bst. d in der Fassung vom 22. März 2006.
-[^39]: Fassung vom 18. Mai 1972.
-[^40]: Aufgehoben am 25. März 1992.
-[^41]: Fassung vom 25. März 1992.
-[^42]: Neu eingefügt am 25. März 1992.
+[^37]: Abs. 1 und 4 in der Fassung vom 13. Dezember 2006.
+[^38]: Fassung vom 18. Mai 1972.
+[^39]: Bst. d in der Fassung vom 22. März 2006.
+[^40]: Fassung vom 18. Mai 1972.
+[^41]: Aufgehoben am 25. März 1992.
+[^42]: Fassung vom 25. März 1992.
 [^43]: Neu eingefügt am 25. März 1992.
-[^44]: Fassung vom 25. März 1992.
+[^44]: Neu eingefügt am 25. März 1992.
 [^45]: Fassung vom 25. März 1992.
 [^46]: Fassung vom 25. März 1992.
 [^47]: Fassung vom 25. März 1992.
 [^48]: Fassung vom 25. März 1992.
 [^49]: Fassung vom 25. März 1992.
-[^50]: Aufgehoben am 29. Oktober 1969.
-[^51]: Aufgehoben am 18. Mai 1972.
-[^52]: Fassung vom 25. März 1992.
-[^53]: Von den evangelisch-reformierten Stimmberechtigten an der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein angenommen; für die Evangelisch-reformierte Kantonalkirche auf den 1. Januar 1998 in Kraft gesetzt (AbI 1997 1862 und 1870).
-[^54]: Für die Römisch-katholische Kantonalkirche vom Kantonsrat am 8. April 1998 erlassen (AbI 1998 508) mit sofortiger Inkraftsetzung der §§ 4, 38, 39, 41 Abs. 3, 5, 6 und 7 und 42 Abs. 2 sowie der Anhänge I bis IV; im Übrigen auf den 1. Januar 1999 in Kraft gesetzt.
+[^50]: Fassung vom 25. März 1992.
+[^51]: Aufgehoben am 29. Oktober 1969.
+[^52]: Aufgehoben am 18. Mai 1972.
+[^53]: Fassung vom 25. März 1992.
+[^54]: Von den evangelisch-reformierten Stimmberechtigten an der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein angenommen; für die Evangelisch-reformierte Kantonalkirche auf den 1. Januar 1998 in Kraft gesetzt (AbI 1997 1862 und 1870).
+[^55]: Für die Römisch-katholische Kantonalkirche vom Kantonsrat am 8. April 1998 erlassen (AbI 1998 508) mit sofortiger Inkraftsetzung der §§ 4, 38, 39, 41 Abs. 3, 5, 6 und 7 und 42 Abs. 2 sowie der Anhänge I bis IV; im Übrigen auf den 1. Januar 1999 in Kraft gesetzt.
