@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "822.111"
 title: "Abfallverordnung"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/104462/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/104465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20044"
 format: "pdf"
 ---
@@ -35,8 +35,7 @@ l'engorgement des installations.
 2. Elimination des déchets
 2.1 Planification cantonale de la gestion des déchets
 Art. 3
-Base
-Le plan de la gestion des déchets se base sur la mensuration officielle.
+... [Abrogé le 16. 4. 2008]
 Art. 4
 Adaptation
 La planification de la gestion des déchets doit être révisée périodiquement et être adaptée si nécessaire.
@@ -59,8 +58,8 @@ la distance à parcourir vers une autre installation se traduirait par des coût
 
 2.2 Obligation d'éliminer les déchets
 Art. 7
-
 Elimination des déchets urbains
+
 Les communes peuvent prescrire que les déchets urbains doivent être remis au service de ramassage
 communal; il en va de même des déchets de composition analogue en provenance d'entreprises
 industrielles, artisanales, commerciales, de services, etc.
@@ -87,8 +86,8 @@ en quantités analogues à celles d'un ménage normal.
 
 Art. 10
 Postes de reprise
-Les postes de reprise sont des entreprises spécialisées de vente désignées par le canton, auxquelles il est
-possible de rapporter de petites quantités de déchets spéciaux du ménage.
+Les postes de reprise sont des entreprises spécialisées de vente désignées par le canton, auxquelles il
+est possible de rapporter de petites quantités de déchets spéciaux du ménage.
 Art. 11
 Elimination par la commune
 1 Sont réputées petites entreprises artisanales les entreprises qui n’occupent, abstraction faite de
@@ -155,7 +154,7 @@ normalisés, ils sont considérés comme des déchets.
 granulat d’asphalte, les graves de recyclage P, A et B, le granulat de béton ainsi que le granulat non trié.
 3 La directive pour la valorisation des déchets de chantier minéraux publiée par l'Office fédéral de
 
-l'environnement, des forêts et du paysage en juillet 1997 fait foi pour définir la composition, la qualité et les
+l’environnement en 2006 [Teneur du 16. 4. 2008] fait foi pour définir la composition, la qualité et les
 utilisations admises des différents matériaux de récupération.
 4 Si la qualité requise d'un granulat n'est pas atteinte, ce dernier sera à nouveau traité – et la qualité du
 
@@ -237,9 +236,15 @@ d'origine.
 [RSB 721.1] est applicable.
 
 2.4 Installations de traitement des déchets
-Art. 20
-Installations de traitement exemptées d'autorisation
-Sont exemptées d'autorisation les installations de traitement des déchets suivantes:
+Art. 20 [Teneur du 16. 4. 2008]
+Parties d’installations soumises à l’autorisation d’exploiter [Teneur du 16. 4. 2008]
+Sont également considérées comme des installations de traitement des déchets, au sens de l’article 17
+de la loi sur les déchets, les parties d’installations qui éliminent des déchets sans être des installations de
+traitement des déchets au sens strict (p. ex. des cimenteries). Seules ces parties d’installations sont
+soumises à l’autorisation cantonale d’exploiter.
+Art. 20a [Introduit le 16. 4. 2008]
+Installations de traitement exemptées d’autorisation
+Sont exemptées de l’autorisation cantonale les installations de traitement des déchets suivantes:
 a
 
 les installations de valorisation de déchets compostables ou fermentescibles dont la capacité de
@@ -252,11 +257,38 @@ chantier minéraux,
 
 c
 
-les postes de reprise au sens de l'article 13, alinéa 1 LD [RSB 822.1],
+les entreprises et les postes de collecte au sens de l’article 8, alinéa 2 de l’ordonnance fédérale
+du 22 juin 2005 sur les mouvements de déchets (OMoD) [RS 814.610],
 
 d
 
-les postes de collecte communaux.
+les postes de collecte communaux,
+
+e
+
+les sites d’extraction de matériaux qui reprennent des matériaux d’excavation aux fins de
+remblayage,
+
+f
+
+les ateliers qui trient les vêtements usagés,
+
+g
+
+les entreprises qui ne font que stocker temporairement des déchets de chantier,
+
+h
+
+les entreprises qui ne traitent que leurs propres déchets de production,
+
+i
+
+les stations publiques de transbordement de déchets,
+
+k
+
+les entreprises qui ne traitent que des sous-produits animaux au sens de l’ordonnance fédérale
+du 23 juin 2004 concernant l’élimination des sous-produits animaux (OESPA) [RS 916.441.22].
 
 Art. 21
 Procédure
@@ -267,6 +299,7 @@ régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la jur
 2 Lorsque l'installation de traitement des déchets nécessite d'autres autorisations, la procédure est
 
 également régie par les dispositions de la loi de coordination du 21 mars 1994 (LCoord) [RSB 724.1].
+
 Art. 22
 Dépôt de la demande
 1 La demande d'autorisation d'exploiter une installation doit être adressée à l'OPED.
@@ -283,9 +316,9 @@ l'évaluation du procédé de traitement.
 avec les associations professionnelles de la branche concernée.
 3. Bâtiments et installations sur les sites pollués
 Art. 24
-
 Procédure
-En principe, les articles 17 et 18 réglementent la procédure relative à la déclaration des voies d'élimination.
+En principe, les articles 17 et 18 réglementent la procédure relative à la déclaration des voies
+d'élimination.
 Art. 25
 Déclaration des voies d'élimination
 En plus des données requises à l'article 17, alinéa 2, la déclaration des voies d'élimination doit comporter
@@ -362,7 +395,6 @@ de la gestion des déchets.
 2 Elle peut prévoir dans ces contrats une indemnité pour le prélèvement de la taxe sur les déchets.
 
 Art. 30
-
 Statistiques et facturation
 1 Les exploitants et exploitantes d'installations assujetties à la taxe sur les déchets communiquent à
 
@@ -425,6 +457,7 @@ effectives et juridiques.
 déchets, et font rétablir l'état conforme à la loi. La compétence de l'OPED au sens de l'article 11, lettre b
 LD [RSB 822.1] est réservée.
 Art. 33
+
 OPED
 1. Fonction
 L'OPED est le service spécialisé du canton chargé de la gestion des déchets.
@@ -500,6 +533,25 @@ d'assurer en tout temps le libre accès des autorités à toutes les installatio
 déchets ainsi qu'à d'autres installations qu'il serait nécessaire de visiter pour assurer la gestion
 des déchets.
 
+Art. 36a [Introduit le 16. 4. 2008]
+Publication de la liste des installations de traitement des déchets
+1 L’OPED peut publier sur internet une liste des installations de traitement des déchets et des installations
+
+qui réceptionnent des déchets.
+2 Cette liste contient les indications suivantes:
+
+a
+
+nom et adresse de l’installation,
+
+b
+
+genre de déchets réceptionnés ou traités,
+
+c
+
+type de traitement.
+
 6. Mesures
 Art. 37
 Rétablissement de l'état conforme à la loi
@@ -556,5 +608,9 @@ le chancelier: Nuspliger
 Approuvée par le Département fédéral de l'environnement, des transports, de l'énergie et de la
 communication le 5 avril 2004
 Appendice
+
 11.2.2004 O
 ROB 04–21; en vigueur dès le 1. 6. 2004
+Modification
+16.4.2008 O
+ROB 08–52; en vigueur dès le 1. 7. 2008
