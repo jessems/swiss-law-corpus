@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83527/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf-layout"
 ---
@@ -231,13 +231,13 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 <sup>3</sup> Lieferanten von wassergefährdenden Flüssigkeiten und Revisionsunternehmen sind verpflichtet, die kantonale Gewässerschutzfachstelle über Anlagen mit Mängeln und mit abgelaufener Sanierungs- oder Revisionsfrist zu informieren.
 
-###### § 28 4. Erhaltung natürlicher Oberflächengewässer
+###### § 28[^9] 4. Erhaltung natürlicher Oberflächengewässer
 
 <sup>1</sup> Die Oberflächengewässer, deren Verlauf sowie deren Ufer müssen möglichst natürlich beibehalten werden.
 
 <sup>2</sup> Die Bezirke sind zuständig, ausnahmsweise Abweichungen vom natürlichen Gewässerverlauf in überbauten Gebieten (Art. 37 Abs. 3 GSchG) sowie das Überdecken oder Eindolen von Fliessgewässern (Art. 38 GSchG) zu bewilligen.
 
-<sup>3</sup> Vor der Verbauung von Oberflächengewässern sind die interessierten Amtsstellen und einspracheberechtigten Organisationen im Bewilligungsverfahren anzuhören.
+<sup>3</sup> Im Übrigen gelten für bauliche Veränderungen oder technische Eingriffe an Bächen und Flüssen die Bestimmungen des Planungs- und Baugesetzes.
 
 ###### § 29 5. Erhaltung des Grundwassers
 
@@ -337,9 +337,9 @@ Alle durch Massnahmen zum Schutz der Gewässer entstehenden Kosten sind in der R
 
 # VI. Verfahrensbestimmungen
 
-###### § 39 1. Allgemeines
+###### § 39[^10] 1. Allgemeines
 
-<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^9]
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 <sup>2</sup> Die für Gewässerschutzmassnahmen zuständigen Behörden koordinieren ihre Anordnungen mit anderen Behörden und interessierten Stellen.
 
@@ -431,9 +431,9 @@ Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursa
 
 ###### § 53 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^10] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^11] aufgehoben.
 
-<sup>2</sup> Das Wasserrechtsgesetz[^11] wird wie folgt geändert:
+<sup>2</sup> Das Wasserrechtsgesetz[^12] wird wie folgt geändert:
 
 § 9 Abs. 3 wird aufgehoben
 
@@ -463,9 +463,9 @@ Der bisherige Absatz wird zu Absatz 2.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 19-580 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115h).
+[^1]: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h) und vom 19. September 2007 (PBG, GS 21-146c).
 [^2]: SR 814.20.
 [^3]: SRSZ 100.000.
 [^4]: Abs. 2 in der Fassung vom 28. März 2007.
@@ -473,7 +473,8 @@ Der bisherige Absatz wird zu Absatz 2.
 [^6]: SRSZ 400.100.
 [^7]: SRSZ 530.110.
 [^8]: SRSZ 513.111.
-[^9]: SRSZ 234.110.
-[^10]: GS 16-347.
-[^11]: SRSZ 451.100.
-[^12]: 1. Januar 2001 (Abl 2000 1900). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
+[^9]: Abs. 3 in der Fassung vom 19. September 2007.
+[^10]: Abs. 1 in der Fassung vom 19. September 2007.
+[^11]: GS 16-347.
+[^12]: SRSZ 451.100.
+[^13]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
