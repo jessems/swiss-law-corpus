@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordonnance du 5 décembre 2003 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20070101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection civile
 520.11
 
 (OPCi)
-du 5 décembre 2003 (Etat le 5 décembre 2006)
+du 5 décembre 2003 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -211,13 +211,17 @@ demande doit être motivée. Nul ne peut exiger un congé.
 3 Le responsable du service de protection civile statue sur les demandes écrites qui
 
 parviennent en cours de service.
-Art. 11
+Art. 113
 
 Prestations de service en faveur de l’employeur
 
-Aucun service ne peut être accompli dans la protection civile en faveur de
-l’employeur, exception faite du personnel à titre principal des offices cantonaux ou
-communaux responsables de la protection civile.
+1 Les personnes astreintes ne peuvent pas accomplir de service de protection civile
+
+en faveur de leur employeur, exception faite du personnel à titre principal des offices
+cantonaux ou communaux responsables de la protection civile.
+2 Les personnes astreintes ne peuvent en aucun cas être engagées en faveur de leur
+
+employeur dans le cadre d’interventions au profit de la collectivité.
 Art. 12
 
 Service dans l’administration de la protection civile
@@ -253,14 +257,18 @@ Celui-ci édicte des instructions en la matière.
 2 Les cantons règlent la distribution aux communes du matériel acquis par la Confé-
 
 dération.
-3 Le matériel financé et livré par la Confédération est propriété du destinataire.
+3
 
 4
+
+Nouvelle teneur selon l’art. 15 de l’O du 6 juin 2008 sur les interventions de la protection
+civile au profit de la collectivité, en vigueur depuis le 1er juiller 2008 (RS 520.14).
 
 520.11
 
 Ordonnance
 
+3 Le matériel financé et livré par la Confédération est propriété du destinataire.
 4 L’office fédéral peut conclure des accords avec tous les cantons ou avec certains
 
 d’entre eux concernant la fourniture de prestations relevant de leur compétence.
@@ -411,7 +419,8 @@ Contributions de remplacement
 truction.
 2 Elles correspondent aux frais supplémentaires moyens de construction des abris
 
-évalués par la Confédération sur la base des données recueillies périodiquement auprès des offices cantonaux responsables de la protection civile.
+évalués par la Confédération sur la base des données recueillies périodiquement
+auprès des offices cantonaux responsables de la protection civile.
 3 Les cantons publient annuellement le montant des contributions de remplacement.
 
 Art. 22
@@ -586,7 +595,7 @@ cières pour les unités d’hôpital protégées et les centres sanitaires prot
 atteindre un taux d’équipement correspondant au maximum à 0,8 % de la population.
 3 Dans des cas dûment motivés, notamment lorsque le fractionnement administratif
 du canton ou la situation topographique ou logistique de l’objet l’exigent, la Confédération peut aussi fournir des contributions financières pour un taux d’équipement
-supérieur à 0,8 % de la population.3
+supérieur à 0,8 % de la population.4
 
 Art. 32
 
@@ -596,7 +605,7 @@ cantonaux
 Les constructions protégées combinées destinées aux gouvernements cantonaux sont
 soumises aux mêmes dispositions techniques et financières que les autres constructions protégées.
 
-3
+4
 
 Introduit par l’art. 15 de l’O du 27 avril 2005 sur le service sanitaire coordonné,
 en vigueur depuis le 1er juin 2005 (RS 501.31).
@@ -639,7 +648,7 @@ d.
 si les conditions et les charges n’ont pas été respectées; le non-respect doit
 être établi par une décision exécutoire.
 
-4 et 5 ...4
+4 et 5 …5
 6 Le droit à la prise en charge des frais supplémentaires par la Confédération s’éteint
 
 lorsque la réalisation du projet de construction ne commence pas dans les deux ans
@@ -668,7 +677,7 @@ Contrôles périodiques des constructions protégées
 l’entretien des constructions protégées conformément aux instructions techniques de
 l’office fédéral qui décrivent la procédure y relative.
 
-4
+5
 
 10
 
@@ -710,7 +719,7 @@ c.
 si les conditions et les charges ne sont pas respectées; le non-respect doit être
 établi par une décision exécutoire.
 
-4 et 5 ...5
+4 et 5 …6
 
 Section 3
 Art. 37
@@ -744,7 +753,7 @@ l’al. 1, let. a, peuvent être réduites.
 
 concernant l’équipement des ouvrages de protection.
 
-5
+6
 
 Abrogés par le ch. II 41 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
@@ -810,19 +819,19 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-6
 7
+8
 
 12
 
 a.
 
-l’ordonnance du 19 octobre 1994 sur la protection civile6;
+l’ordonnance du 19 octobre 1994 sur la protection civile7;
 
 b.
 
 l’ordonnance du 29 novembre 1996 concernant le personnel de réserve de la
-protection civile7;
+protection civile8;
 
 [RO 1994 2646, 1997 2779 ch. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 al.1,
 2002 723 appendice 2 ch. 6]
@@ -835,33 +844,33 @@ Ordonnance
 c.
 
 l’ordonnance du 19 octobre 1994 sur le calcul forfaitaire des subventions
-fédérales en matière de protection civile8;
+fédérales en matière de protection civile9;
 
 d.
 
 l’ordonnance du 27 novembre 1978 sur les constructions de protection
-civile9;
+civile10;
 
 e.
 
-l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile10;
+l’ordonnance du 19 octobre 1994 sur les normes d’efficacité des constructions de protection civile11;
 
 f.
 
 l’ordonnance du 19 octobre 1994 concernant les degrés de fonction et les
-montants de la solde dans la protection civile11;
+montants de la solde dans la protection civile12;
 
 g.
 
-l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile12;
+l’ordonnance du 19 octobre 1994 sur les contrôles de la protection civile13;
 
 h.
 
-l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile13;
+l’ordonnance du 19 octobre 1994 concernant l’exemption du service de protection civile14;
 
 i.
 
-l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile14.
+l’ordonnance du 19 octobre 1994 concernant la liste du matériel de la protection civile15.
 
 Art. 43
 
@@ -869,13 +878,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-8
 9
 10
 11
 12
 13
 14
+15
 
 [RO 1994 2739, 1996 208 art. 3 let. a, 1998 2831]
 [RO 1978 1896, 1985 1672, 1992 1198, 1994 2671]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Ordinanza del 5 dicembre 2003 sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20070101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sulla protezione civile
 520.11
 
 (OPCi)
-del 5 dicembre 2003 (Stato 5 dicembre 2006)
+del 5 dicembre 2003 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
-protezione della popolazione e sulla protezione civile (legge, LPPC),
+visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
+sulla protezione della popolazione e sulla protezione civile (legge, LPPC),
 ordina:
 
 Capitolo 1: Obbligo di prestare servizio di protezione civile
@@ -207,12 +207,18 @@ convocazione. La domanda deve essere motivata. Non vi è diritto al congedo.
 3 Il responsabile del servizio decide in merito alle domande di congedo inoltrate per
 
 iscritto durante il servizio.
-Art. 11
+Art. 113
 
 Prestazioni di servizio a favore del datore di lavoro
 
-Non sono ammesse prestazioni di servizio a favore del datore di lavoro. Fa eccezione il personale professionista impiegato presso gli uffici cantonali e comunali
-responsabili della protezione civile.
+1 I militi della protezione civile non possono essere impiegati per fornire prestazioni
+
+di servizio a favore del loro datore di lavoro; è fatto salvo l’impiego del personale
+impiegato a titolo di attività professionale principale presso gli uffici cantonali e
+comunali responsabili della protezione civile.
+2 Nell’ambito degli interventi di pubblica utilità della protezione civile i militi non
+
+possono in nessun caso essere impiegati a favore del loro datore di lavoro.
 Art. 12
 
 Servizio nell’amministrazione della protezione civile
@@ -242,19 +248,23 @@ Acquisizione, distribuzione e proprietà
 1 L’Ufficio federale è responsabile per l’acquisizione e la sostituzione del materiale
 
 giusta l’articolo 43 della legge per catastrofi particolari e situazioni d’emergenza
+3
+
+4
+
+Nuovo testo giusta l’art. 15 del’O del 6 giu. 2008 sugli interventi di pubblica utilità della
+protezione civile, in vigore dal 1° lug. 2008 (RS 520.14).
+
+520.11
+
+Ordinanza
+
 nell’ambito di competenze della Confederazione, nonché in caso di conflitti armati.
 Esso emana le rispettive istruzioni.
 2 I Cantoni disciplinano la distribuzione ai comuni del materiale acquisito dalla
 
 Confederazione.
 3 Il materiale finanziato e fornito dall’Ufficio federale è di proprietà del destinatario.
-
-4
-
-520.11
-
-Ordinanza
-
 4 L’Ufficio
 
 federale può prendere accordi con tutti o alcuni Cantoni in merito
@@ -306,6 +316,13 @@ frazioni risultanti dal calcolo dei posti protetti.
 
 capoverso 1 vengono dedotti i posti protetti eccedenti in rifugi che soddisfano le
 esigenze minime in edifici situati su un terreno appartenente allo stesso proprietario.
+
+5
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 4 Per il calcolo del numero di posti protetti su un terreno appartenente allo stesso
 
 proprietario si accertano:
@@ -323,12 +340,7 @@ cinque percento il costo totale della costruzione, il numero dei posti protetti 
 proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di
 cinque, il proprietario dell’immobile deve versare contributi sostitutivi secondo
 l’articolo 47 capoverso 2 della legge.
-5
-
-520.11
 Art. 18
-
-Protezione della popolazione e protezione civile
 
 Eccezioni
 
@@ -386,6 +398,13 @@ valutazione per l’attribuzione della popolazione ai rifugi e la gestione degli
 valutazione sono disponibili, per tutta la popolazione con dimora fissa, posti protetti
 in rifugi conformi alle esigenze minime definite nell’articolo 37. I posti protetti
 disponibili secondo l’articolo 17 capoverso 1 lettera b non vengono dedotti dal
+
+6
+
+520.11
+
+Ordinanza
+
 numero di posti protetti da realizzare. L’Ufficio federale determina quali altri posti
 protetti non vengono considerati nel calcolo.
 Art. 21
@@ -398,12 +417,6 @@ Contributi sostitutivi
 calcolati periodicamente dalla Confederazione in base ai dati raccolti presso gli
 uffici cantonali responsabili della protezione civile.
 3 I Cantoni pubblicano annualmente l’ammontare dei contributi sostitutivi.
-
-6
-
-520.11
-
-Ordinanza
 
 Art. 22
 
@@ -458,6 +471,13 @@ Prescrizione del diritto di riscossione di contributi sostitutivi
 
 anni dall’entrata in vigore della rispettiva decisione di riscossione.
 2 La sospensione e l’interruzione si basano sull’articolo 23 capoversi 2 e 3.
+
+7
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 3 Le richieste di versamento relative a contributi sostitutivi si prescrivono in ogni
 
 caso a quindici anni dall’entrata in vigore della rispettiva decisione di riscossione.
@@ -478,13 +498,9 @@ Equipaggiamento dei rifugi
 1 I proprietari devono equipaggiare i loro rifugi con il materiale che permette di
 
 soggiornarvi per un periodo prolungato; è fatto salvo il capoverso 3.
-7
+2 L’equipaggiamento dei rifugi realizzati dopo il 1° gennaio 1987 deve essere dispo-
 
-520.11
-
-Protezione della popolazione e protezione civile
-
-2 L’equipaggiamento dei rifugi realizzati dopo il 1° gennaio 1987 deve essere disponibile in occasione del controllo finale.
+nibile in occasione del controllo finale.
 3 Il Dipartimento può ordinare l’equipaggiamento dei rifugi realizzati prima del
 
 1° gennaio 1987 e conformi alle esigenze minime.
@@ -523,6 +539,13 @@ esigenze minime.
 2 I rifugi conformi alle esigenze minime possono essere soppressi secondo le dispo-
 
 sizioni dell’Ufficio federale se:
+
+8
+
+520.11
+
+Ordinanza
+
 a.
 
 ostacolano eccessivamente o impediscono la ristrutturazione di edifici esistenti;
@@ -542,12 +565,6 @@ nenti alla Confederazione e di rifugi per beni culturali.
 ragionevole entro il quale il proprietario deve risistemarlo. Se il tempo messo a
 disposizione non viene sfruttato, il Cantone dispone la risistemazione a spese del
 proprietario.
-
-8
-
-520.11
-
-Ordinanza
 
 Sezione 2: Impianti di protezione
 Art. 30
@@ -573,19 +590,33 @@ protetti e centri sanitari protetti fino a coprire al massimo lo 0,8 % della pop
 3 In casi debitamente motivati, segnatamente quando è necessario a causa della
 
 suddivisione amministrativa del Cantone oppure della situazione topografica o
-logistica dell’oggetto, la Confederazione può erogare sussidi per un tasso di copertura superiore allo 0,8 % della popolazione.3
+logistica dell’oggetto, la Confederazione può erogare sussidi per un tasso di copertura superiore allo 0,8 % della popolazione.4
 Art. 32
 
 Impianti di protezione combinati per i governi cantonali
 
 Gli impianti di protezione combinati destinati ai governi cantonali sottostanno alle
 stesse disposizioni tecniche e finanziarie degli altri impianti di protezione.
+
+4
+
+Introdotto dall’art. 15 dell’O del 27 apr. 2005 sul servizio sanitario coordinato, in vigore
+dal 1° giu. 2005 (RS 501.31).
+
+9
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 Art. 33
 
 Approvazione dei progetti
 (art. 51 LPPC)
 
-1 I Cantoni esaminano il progetto e inoltrano all’Ufficio federale la domanda
+1I
+
+Cantoni esaminano il progetto e inoltrano all’Ufficio federale la domanda
 d’approvazione unitamente alla domanda di assunzione delle spese suppletive.
 2 L’Ufficio
 
@@ -594,8 +625,6 @@ rimodernamenti, modifiche, cambi di destinazione e soppressioni di impianti di
 protezione.
 
 3 Esso può rifiutare di assumere una parte o la totalità delle spese suppletive se:
-
-3
 
 a.
 
@@ -610,20 +639,12 @@ c.
 per lo stesso oggetto è già stato richiesto e approvato un indennizzo in base
 ad un’altra norma di legge;
 
-Introdotto dall’art. 15 dell’O del 27 apr. 2005 sul servizio sanitario coordinato, in vigore
-dal 1° giu. 2005 (RS 501.31).
-
-9
-
-520.11
 d.
-
-Protezione della popolazione e protezione civile
 
 le condizioni non sono state rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 e 5 ...4
+4 e 5 …5
 6 Il diritto all’assunzione delle spese suppletive da parte della Confederazione deca-
 
 de se i lavori di costruzione non sono iniziati entro due anni dall’accettazione della
@@ -653,6 +674,19 @@ federale che descrivono il relativo procedimento.
 
 al governo cantonale ed assicurano la sua prontezza operativa. L’Ufficio federale
 esegue dei controlli periodici.
+
+5
+
+10
+
+Abrogati dal n. II 41 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+520.11
+
+Ordinanza
+
 Art. 36
 
 Sussidi forfettari
@@ -679,23 +713,7 @@ c.
 le condizioni non vengono rispettate; l’inosservanza dev’essere constatata
 mediante decisione passata in giudicato.
 
-4 e 5 ...5
-4
-
-5
-
-10
-
-Abrogati dal n. II 41 dell'O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. II 41 dell'O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-520.11
-
-Ordinanza
+4 e 5 …6
 
 Sezione 3: Disposizioni comuni
 Art. 37
@@ -731,6 +749,19 @@ Manutenzione
 (art. 57 LPPC)
 
 I proprietari provvedono alla manutenzione delle costruzioni di protezione conformemente alle disposizioni dell’Ufficio federale.
+
+6
+
+Abrogati dal n. II 41 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+11
+
+520.11
+
+Protezione della popolazione e protezione civile
+
 Art. 39
 
 Utilizzazione estranea alla protezione civile
@@ -749,12 +780,6 @@ Ripartizione dei costi
 
 lo 60 capoverso 2 della legge.
 2 I Cantoni regolano la ripartizione dei costi tra loro e i Comuni.
-
-11
-
-520.11
-
-Protezione della popolazione e protezione civile
 
 Capitolo 6: Disposizioni finali
 Art. 41
@@ -778,78 +803,80 @@ Diritto previgente: abrogazione
 
 Sono abrogate:
 
-6
 7
 8
 9
 10
-11
-12
-13
-14
 
 12
 
 a.
 
-l’ordinanza del 19 ottobre 19946 sulla protezione civile;
+l’ordinanza del 19 ottobre 19947 sulla protezione civile;
 
 b.
 
-l’ordinanza del 29 novembre 19967 concernente il personale di riserva della
+l’ordinanza del 29 novembre 19968 concernente il personale di riserva della
 protezione civile;
 
 c.
 
-l’ordinanza del 19 ottobre 19948 concernente il calcolo forfettario dei sussidi
+l’ordinanza del 19 ottobre 19949 concernente il calcolo forfettario dei sussidi
 federali per la protezione civile;
 
 d.
 
-l’ordinanza del 27 novembre 19789 sull’edilizia di protezione civile;
-
-e.
-
-l’ordinanza del 19 ottobre 199410 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
-
-f.
-
-l’ordinanza del 19 ottobre 199411 concernente le classi di funzione e il soldo
-nella protezione civile;
-
-g.
-
-l’ordinanza del 19 ottobre 199412 sui controlli nella protezione civile;
-
-h.
-
-l’ordinanza del 19 ottobre 199413 concernente l’esonero dal servizio di protezione civile;
-
-i.
-
-l’ordinanza del 19 ottobre 199414 sull’elenco del materiale della protezione
-civile.
+l’ordinanza del 27 novembre 197810 sull’edilizia di protezione civile;
 
 [RU 1994 2646, 1997 2779 n. II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1,
 2002 723 all. 2 n. 6]
 [RU 1997 199, 1999 1380]
 [RU 1994 2739, 1996 208 art. 3 lett. a, 1998 2831]
 [RU 1978 1896, 1985 1672, 1992 1198, 1994 2671]
-[RU 1994 2676]
-[RU 1994 2683, 1998 2624, 1999 1235]
-[RU 1994 2688, 1998 2678]
-[RU 1994 2741, 1995 787, 1998 220]
-[RU 1994 2763, 1998 2832, 2001 1899]
 
 520.11
 
 Ordinanza
+
+e.
+
+l’ordinanza del 19 ottobre 199411 concernente il campo e il grado di protezione delle costruzioni di protezione civile;
+
+f.
+
+l’ordinanza del 19 ottobre 199412 concernente le classi di funzione e il soldo
+nella protezione civile;
+
+g.
+
+l’ordinanza del 19 ottobre 199413 sui controlli nella protezione civile;
+
+h.
+
+l’ordinanza del 19 ottobre 199414 concernente l’esonero dal servizio di protezione civile;
+
+i.
+
+l’ordinanza del 19 ottobre 199415 sull’elenco del materiale della protezione
+civile.
 
 Art. 43
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+11
+12
+13
+14
+15
+
+[RU 1994 2676]
+[RU 1994 2683, 1998 2624, 1999 1235]
+[RU 1994 2688, 1998 2678]
+[RU 1994 2741, 1995 787, 1998 220]
+[RU 1994 2763, 1998 2832, 2001 1899]
 
 13
 
