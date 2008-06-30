@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.311"
 title: "Verordnung über den Einsatz sowie das Stationieren und Anlegen von Schiffen"
 lang: "de"
-version: "1980-01-01"
-source: "https://www.lexfind.ch/tolv/82704/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16764"
 format: "pdf-layout"
 ---
@@ -53,11 +53,9 @@ Als Wasserungsstellen, die dem Einbringen von Schiffen in ein Gewässer dienen, 
 
 <sup>2</sup> Das Schiffsinspektorat überprüft den Nachweis des Abstellplatzes anlässlich des Immatrikulationsverfahrens.
 
-###### § 7 5. Bewilligungsverfahren
+###### § 7[^3] 5. Bewilligungsverfahren
 
-<sup>1</sup> Zur Erteilung der Bewilligung von Anlagen für die Schiffahrt ist das Polizeidepartement zuständig. Vorbehalten bleibt das Baubewilligungsverfahren der Gemeinden.
-
-<sup>2</sup> Die Bewilligungsgesuche mit den Situations- und Projektplänen sind in vierfacher Ausfertigung dem Polizeidepartement einzureichen. Die Unterlagen werden dem zuständigen Gemeinderat, der Fischereiverwaltung, dem Schiffsinspektorat sowie dem Justizdepartement zur Vernehmlassung unterbreitet
+Das Errichten oder Ändern von Anlagen für die Schifffahrt erfordert eine Stellungnahme des kantonalen Schiffsinspektorats. Im Übrigen richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 ###### § 8 6. Öffentliches Interesse
 
@@ -83,9 +81,9 @@ Die bewilligten Anlagen für die Schiffahrt werden mit einem numerierten Schild 
 
 Die Befestigungsanlagen müssen bei jedem Pegelstand über die Wasserlinie hinausragen. Ausnahmen kann das kantonale Schiffsinspektorat bewilligen.
 
-###### § 13 11. Beseitigung der Anlagen
+###### § 13[^4] 11. Beseitigung der Anlagen
 
-Das Polizeidepartement beseitigt unbenützte, unbewilligte oder gegen die Auflagen verstossende Anlagen für die Schiffahrt nach vergeblicher Mahnung auf Kosten der Inhaber.
+Das Baudepartement beseitigt unbenützte, unbewilligte oder gegen die Auflagen verstossende Anlagen für die Schiffahrt nach vergeblicher Mahnung auf Kosten der Inhaber.
 
 ###### § 14 12. Kontrolle
 
@@ -93,9 +91,9 @@ Das Polizeidepartement beseitigt unbenützte, unbewilligte oder gegen die Auflag
 
 <sup>2</sup> Es lässt nach Bedarf die Anlagen für die Schiffahrt kontrollieren.
 
-###### § 15 13. Oberaufsicht
+###### § 15[^5] 13. Oberaufsicht
 
-Dem Polizeidepartement steht die Oberaufsicht über alle Anlagen der Schiffahrt zu.
+Dem Baudepartement steht die Oberaufsicht über alle Anlagen der Schiffahrt zu.
 
 ###### § 16 14. Gebühren
 
@@ -103,16 +101,20 @@ Die Anlagen für die Schiffahrt sind gebührenpflichtig. Das Schiffsinspektorat 
 
 ###### § 17 15. Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über das Stationieren von Schiffen vom 4. Juni 1973[^3] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über das Stationieren von Schiffen vom 4. Juni 1973[^6] aufgehoben.
 
 ###### § 18 16. Inkraftsetzung
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1980 in Kraft.
+<sup>2</sup> Sie tritt auf den 1. Januar 1980 in Kraft.[^7]
 
 <sup>3</sup> Bisher vom Regierungsrat oder vom Polizeidepartement erteilte Bewilligungen behalten ihre Geltung im Rahmen dieser Verordnung.
 
-[^1]: GS 17-199.
+[^1]: GS 17-199 mit Änderung vom 17. Juni 2008 (GS 22-22ai) und vom 18. Juni 2008 (GS 22-19k).
 [^2]: SRSZ 784.210.
-[^3]: GS 16-283.
+[^3]: Fassung vom 18. Juni 2008; Abs. 2 aufgehoben.
+[^4]: Fassung vom 17. Juni 2008.
+[^5]: Fassung vom 17. Juni 2008.
+[^6]: GS 16-283.
+[^7]: Änderungen vom 17. und 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
