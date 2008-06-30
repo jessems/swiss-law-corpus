@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/121614/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/121619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -350,14 +350,14 @@ Einsetzung
 Für die gerichtliche Beurteilung der Rekurse wird als einzige kantonale Gerichtsinstanz eine
 Rekurskommission eingesetzt.
 Art. 36
-Zusammensetzung, Wahl [Randtitel Fassung vom 14. 3. 1995]
-1 Die Rekurskommission besteht aus der Präsidentin oder dem Präsidenten, drei Vizepräsidentinnen oder
+Zusammensetzung, Wahl [Fassung vom 14. 3. 1995]
+1 Die Rekurskommission besteht aus der Präsidentin oder dem Präsidenten, vier Vizepräsidentinnen oder
 
-Vizepräsidenten und 12 bis 15 Fachrichterinnen oder Fachrichtern. [Fassung vom 18. 4. 2003]
+Vizepräsidenten [Fassung vom 22. 11. 2007] und 12 bis 15 Fachrichterinnen oder Fachrichtern. [Fassung
+vom 18. 4. 2003]
 2 Die Mitglieder der Rekurskommission sind nebenamtlich tätig.
 
 Art. 37
-
 Präsidium
 Das Obergericht bezeichnet aus seinen Mitgliedern und Ersatzmitgliedern den Präsidenten oder die
 Präsidentin und die Vizepräsidenten oder Vizepräsidentinnen der Rekurskommission.
@@ -415,6 +415,7 @@ des Grossen Rates bestimmt werden.
 Art. 43
 Dringliche Behandlung, Erledigung durch den Vorsitzenden oder die Vorsitzende
 1 Die Rekurse sind dringlich zu behandeln.
+
 2 Der oder die Vorsitzende erledigt als Einzelrichter oder als Einzelrichterin Rekurse, die zurückgezogen
 
 oder gegenstandslos werden oder auf die offensichtlich nicht eingetreten werden kann.
@@ -472,7 +473,6 @@ Art. 50
 2 Vermag sie für die Kosten nicht aufzukommen, so werden diese vom sozialhilfepflichtigen
 
 Gemeinwesen übernommen. [Fassung vom 11. 6. 2001]
-
 3 Die vom Gemeinwesen in Anwendung von Absatz 2 übernommenen Kosten gelten als wirtschaftliche
 
 Hilfe, welche dem Lastenausgleich nach Sozialhilfegesetzgebung unterliegt. [Fassung vom 11. 6. 2001]
@@ -533,11 +533,11 @@ Inkrafttreten
 Dieses Gesetz tritt nach seiner Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu
 bestimmenden Zeitpunkt in Kraft.
 Bern, 22. November 1989
+
 Im Namen des Grossen Rates
 Der Präsident: Krebs
 Der Staatsschreiber: Nuspliger
 Vom Bundesrat genehmigt am 25. Juni 1990
-
 RRB Nr. 3269 vom 12. September 1990:
 Inkraftsetzung auf den 1. Januar 1991
 Anhang
@@ -561,3 +561,5 @@ BAG 04–8, in Kraft am 1. 3. 2004
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+22.11.2007 G
+BAG 08–48, in Kraft am 1. 7. 2008
