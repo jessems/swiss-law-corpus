@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.110"
 title: "Kantonale Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83959/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf-layout"
 ---
@@ -403,7 +403,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 ###### § 41[^21] Errichten von Fütterungsstellen
 
-<sup>1</sup> Für die Errichtung von Fütterungsstellen für das Wild ist eine Bewilligung der Jagdverwaltung einzuholen. Sind noch andere Bewilligungen erforderlich, so koordiniert die Jagdverwaltung die entsprechenden Bewilligungsverfahren.
+<sup>1</sup> Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewilligung einzuholen. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 <sup>2</sup> Eine bewilligte Fütterungsstelle kann aberkannt werden, wenn der Entwicklungszustand des Waldes dies erfordert.
 
@@ -421,7 +421,7 @@ Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder durch
 
 <sup>1</sup> Der Strasseneigentümer hat durch Wildwechsel gefährdete Strassenstrecken zu signalisieren und im Einvernehmen mit dem zuständigen Departement Wildspiegel, Blendfolien, genormte Wildzäune oder ähnliche Vorrichtungen anzubringen, um Zusammenstösse mit Motorfahrzeugen möglichst zu vermeiden.
 
-<sup>2</sup> Bestehende Wildtierkorridore, die als überregional und regional eingestuft werden, sind zu erhalten und bereits zerschnittene nach Möglichkeit wiederherzustellen. Insbesondere bei der Sanierung und beim Ausbau dieser Verkehrsträger ist die Wiederherstellung in die Planung miteinzubeziehen.
+<sup>2</sup> Bestehende Wildtierkorridore, die als überregional und regional eingestuft werden, sind zu erhalten und bereits zerschnittene nach Möglichkeit wiederherzustellen. Insbesondere bei der Sanierung und beim Ausbau dieser Verkehrsträger ist die Wiederherstellung in die Planung mit einzubeziehen.
 
 ###### § 44 Grundsatz
 
@@ -561,7 +561,7 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 
 <sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^24] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^25] wird auf diesen Zeitpunkt hin aufgehoben.
 
-[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449) und vom 28. März 2007 (Umsetzung NFA, GS 21-115j).
+[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j) und vom 19. September 2007 (GS 21-146d).
 [^2]: SRSZ 100.000.
 [^3]: SR 922.0.
 [^4]: SR 922.01.
@@ -581,8 +581,8 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 [^18]: Fassung vom 26. November 2003.
 [^19]: Abs. 2 in der Fassung vom 26. November 2003.
 [^20]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
-[^21]: Abs. 1 in der Fassung vom 8. Mai 1996.
+[^21]: Abs. 1 in der Fassung vom 19. September 2007.
 [^22]: Abs. 2 neu eingefügt am 26. November 2003.
 [^23]: Vom Bundesrat am 19. Juni 1990 genehmigt.
-[^24]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
+[^24]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
 [^25]: GS 16-257.
