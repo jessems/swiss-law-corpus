@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "783.211"
 title: "Verordnung über den Bau und Betrieb von Luftseilbahnen"
 lang: "de"
-version: "1944-05-22"
-source: "https://www.lexfind.ch/tolv/82468/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16725"
 format: "pdf"
 ---
@@ -27,8 +27,6 @@ I. Luftseilbahnen mit eidgenössischer Bewilligung
 
 Gewerbs- und regelmässige Personenbeförderung
 
-1
-
 Für den Bau und gewerbsmässigen Betrieb einer Luftseilbahn, die der regelmässigen Beförderung von Personen dient, ist gemäss dem Postverkehrsgesetz
 vom 2. Oktober 1924 eine Bewilligung des Bundes notwendig.
 2
@@ -37,23 +35,22 @@ Eisenbahndepartementes über den Bau von Luftseilbahnen für Personenbeförderun
 3
 Das Gesuch ist dem eidgenössischen Post- und Eisenbahndepartement mit den
 in den Vorschriften vom 1. Januar 1933 vorgesehenen Unterlagen einzureichen.
+1
+
 II. Luftseilbahnen ohne Bewilligung
-§2
-
-2
-
+§22
 §3
 
 Verbot der Personenbeförderung
 
 1
-
 Eine solche Seilbahn darf für die Beförderung von Personen nicht benutzt
 werden.
 2
 Zuwiderhandlungen gegen dieses Verbot werden gemäss Art. 62 des Postverkehrsgesetzes gebüsst.
 3
 Das Verbot ist an den Haltestellen der Bahn in gut sichtbarer Weise anzuschlagen.
+
 §4
 
 Berührung öffentlicher Interessen
@@ -62,7 +59,7 @@ Werden durch den Bau und Betrieb einer Luftseilbahn für Warenbeförderung
 öffentliche Interessen berührt (werden z. B. die Haltestellen an einer öffentlichen Strasse gebaut oder wird durch die Seilbahn öffentliches Grundeigentum
 überquert), so ist für eine solche Seilbahn eine Bewilligung des Regierungsrates
 notwendig.
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 1
 
@@ -73,7 +70,6 @@ III. Luftseilbahnen mit kantonaler Bewilligung
 Waren- und beschränkte Personenbeförderung
 
 1
-
 Der Bau und Betrieb einer Luftseilbahn, die land- und forstwirtschaftlichen
 Zwecken dient und ausser Waren auch Personen - gleichzeitig jedoch höchstens
 deren vier - befördern kann, ohne dass das Unternehmen zur Personenbeförderung verpflichtet und ohne dass es an einen Fahrplan gebunden ist, bedarf
@@ -83,9 +79,8 @@ des Regierungsrates.
 Eine solche Anlage ist an den Haltestellen durch besondern, gut sichtbaren
 Anschlag als solche zu bezeichnen mit der Inschrift: «Luftseilbahn für Warenbeförderung. Vom Regierungsrat des Kantons Schwyz auch zur Beförderung von
 höchstens vier Personen für jede Fahrt zugelassen.»
-§6
 
-3
+§63
 
 Luftseilbahnen mit Bundesbeitrag
 
@@ -94,9 +89,7 @@ für Personenbeförderung mit einem Bundesbeitrag erstellt werden will, so sind
 für ihren Bau und Betrieb die Vorschriften des Bundesratsbeschlusses vom
 3. Juli 1934 massgebend, sofern der Bundesrat und der Regierungsrat nichts
 anderes bestimmen.
-§7
-
-4
+§74
 
 Luftseilbahnen ohne Bundesbeitrag
 
@@ -105,7 +98,6 @@ Luftseilbahnen mit Personenbeförderung im Sinne des Bundesratsbeschlusses
 vom 13. Oktober 1932 gelten, auch wenn für ihre Erstellung kein Bundesbeitrag
 verlangt wird, die Vorschriften des Bundesratsbeschluss 3. Juli 1934 gleichwohl, soweit der Regierungsrat im Einzelfall nichts anderes beschliesst.
 §8
-1
 
 Verfahren für Bewilligungsgesuch, Unterlagen
 
@@ -121,18 +113,19 @@ einem kleineren Massstabe, mit genau eingezeichneter Luftseilbahn einschliesslic
 2. einen Längsschnitt im Massstab von 1:1000 mit eingezeichneten Haltestellen, Zwischenstützen und den grössten Seildurchhängen beim normalen Betrieb;
 3. eine genaue Beschreibung der Luftseilbahn mit Durchmessern und Macharten der Seile, des Triebwerkes mit Einschluss des Motors und der Bremsen,
 der Beförderungsbehälter, ihrer Laufwerke und Fangbremsen.
+1
+
 2
 
 783.211
+Mit dem Bau der Luftseilbahn darf erst begonnen werden, wenn das Baubegehren vom Regierungsrat oder, soweit nötig, vom Bundesrat genehmigt ist.
 4
 
-Mit dem Bau der Luftseilbahn darf erst begonnen werden, wenn das Baubegehren vom Regierungsrat oder, soweit nötig, vom Bundesrat genehmigt ist.
 §9
 
 Vernehmlassung, Einsprachen
 
 1
-
 Zur Prüfung des Gesuches um eine Bewilligung zum Bau und Betrieb einer
 Luftseilbahn holt der Regierungsrat die Vernehmlassung der Gemeinderäte jener
 Gemeinden ein, in deren Gebiet die Luftseilbahn zu liegen kommt oder für deren
@@ -145,13 +138,13 @@ zuhanden des Regierungsrates binnen 14 Tagen einzureichen. Der Gemeinderat
 leitet die Einsprachen mit seiner Vernehmlassung beförderlich an den Regierungsrat weiter.
 4
 Für privatrechtliche Einsprachen bleibt der Entscheid des Richters vorbehalten.
+
 § 10
 
 Weiterleitung an Bundesrat für Bundesbeitrag
 
 Wird für den Bau einer Luftseilbahn ein Bundesbeitrag verlangt, so leitet der
 Regierungsrat das Gesuch zur Genehmigung und zur Erwirkung des Bundesbeitrages an den Bundesrat weiter.
-
 IV. Luftseilbahnen mit nicht gewerbsmässigem Betrieb
 § 11
 
@@ -163,7 +156,6 @@ industriellen Betrieb (Kiesgrube und dergleichen) oder vorübergehend für die
 Ausführung eines Baues dient und für deren Benützung keine Gebühren erhoben
 werden, kann der Regierungsrat auf das Gutachten des Aufsichtsbeamten hin
 Erleichterungen vorstehender Vorschriften gewähren.
-
 V. Allgemeine Bestimmungen
 § 12
 
@@ -175,26 +167,27 @@ Für den Personenverkehr sind Umlaufseilbahnen verboten.
 Kosten
 
 Die Kosten des Bewilligungsverfahrens trägt der Gesuchsteller.
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 3
 
 783.211
-§ 14
+§ 14 5
 
-Aufsichtsbeamter
+Aufsicht
 
-Aufsichtsbeamter für die Seilbahnen ist der Kantonsingenieur. Er kann nötigenfalls einen Fachmann für Luftseilbahnen beiziehen.
+Die Aufsicht für die Seilbahnen hat das Amt für öffentlichen Verkehr inne. Es
+kann nötigenfalls einen Fachmann für Luftseilbahnen beiziehen.
 § 15
 
 Haftung
 
 1
-
 Durch den Bau und Betrieb von Luftseilbahnen darf die Sicherheit ihrer Benützer und Dritter nicht gefährdet werden. Die zivil- und strafrechtliche Gesetzgebung über die Haftung des Eigentümers und des Betriebsinhabers von Luftseilbahnen bleibt vorbehalten.
 2
 Der Kanton übernimmt keine Haftung für den Zustand der Luftseilbahnanlagen
 und für die Sicherheit ihrer Benützung.
+
 § 16
 
 Standseilbahnen
@@ -206,18 +199,21 @@ Vorschriften wie die Luftseilbahnen.
 
 Veröffentlichung
 
-Diese Verordnung tritt sofort in Kraft. Sie wird im Amtsblatt veröffentlicht und in
-die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt sofort in Kraft.6 Sie wird im Amtsblatt veröffentlicht und
+in die Gesetzsammlung aufgenommen.
 
 1
-
-GS 11-268 mit Abänderungen vom 18. Dezember 1939 (GS 12-139) und vom 22. Mai 1944
-(GS 12-369).
+GS 11-268 mit Abänderungen vom 18. Dezember 1939 (GS 12-139), vom 22. Mai 1944 (GS
+12-369) und vom 17. Juni 2008 (GS 22-22ah).
 2
 Aufgehoben durch Regierungsratsbeschluss vom 22. Mai 1944.
 3
 Fassung vom 18. Dezember 1939.
 4
 Fassung vom 18. Dezember 1939.
+5
+Fassung vom 17. Juni 2008.
+6
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
 
 4
