@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/94904/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/94907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ Ausführungsreglement
 zum Jagdgesetz
 vom 12. Dezember 1991
 ______________________________________________________________
-
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 53 Ziffer 2 der Kantonsverfassung;
 eingesehen den Artikel 53 Absatz 2 des Jagdgesetzes vom 30. Januar 1991;
@@ -395,13 +394,14 @@ Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder
 Nachtrag, gilt der Montag, Mittwoch und Freitag als Schontag.
 2
 Für die Jagd auf Raub- und Wasserwild gibt es keine Schontage.
-Art. 353,4 Jagd während der Nacht
+Art. 353,4,5 Jagd während der Nacht
 1
 Ausgenommen für die Raubwildjagd, ist die Jagd zur Nachtzeit verboten:
 – im September von 20 Uhr 30 bis 6 Uhr 30;
 – vom 1. bis 15. Oktober von 19 Uhr 30 bis 7 Uhr;
 – vom 16. bis 31. Oktober von 19 Uhr bis 7 Uhr 30;
-– vom 1. November bis 15. Februar von 18 Uhr bis 8 Uhr.
+– vom 1. November bis 30. November von 18 Uhr bis 7 Uhr;
+– vom 1. Dezember bis 15. Februar von 18 Uhr bis 8 Uhr.
 2
 Das Departement kann die Ausübung gewisser Jagdarten während der Nacht
 erlauben.
@@ -409,10 +409,10 @@ Art. 363
 Jagd bei Neuschnee
 Liegt nach Neuschneefall eine geschlossene Schneedecke von mehr als 15 cm
 vor, ist die Jagd verboten. Diese Bestimmung findet keine Anwendung für die
-Jagd auf Gämsen, Hirsche, Rehe, Murmeltiere, Wildschweine und Wildkaninchen.
 
 922.100
--9Art. 373
+-9Jagd auf Gämsen, Hirsche, Rehe, Murmeltiere, Wildschweine und Wildkaninchen.
+Art. 373
 Jagd in den Kulturen
 1
 Die Jagd in den Weinbergen ist vom 1. November an gestattet. Diese Bestimmung gilt nicht für einzelne Weinberge inmitten anderer Kulturen, insofern die Weinlese stattgefunden hat.
@@ -450,12 +450,13 @@ f) bei einer melken oder führenden Bache: Pauschalbetrag von 250 Franken;
 g) in allen anderen Fällen wird für den Abschuss eines geschützten oder nicht
 erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staatsrat festgesetzten Fleischwert;
 h) sofern bereits ein anderer männlicher Hirsch erlegt wurde, wird der Abschuss eines zu langen Spiessers wie folgt sanktioniert: Busse: jeweils 100
-Franken pro 5 cm Überlänge plus den vom Staatsrat festgesetzten Fleischwert des Tieres;
-i) bei den mit Busse geahndeten Fällen wird die Trophäe beim Vorzeigen des
-Wildes direkt konfisziert;
+Franken pro 5 cm Überlänge plus den vom Staatsrat festgesetzten Fleisch-
 
 922.100
-- 10 j) der Jäger ist verpflichtet das von ihm erlegte Tier zu den vorgenannten
+- 10 wert des Tieres;
+i) bei den mit Busse geahndeten Fällen wird die Trophäe beim Vorzeigen des
+Wildes direkt konfisziert;
+j) der Jäger ist verpflichtet das von ihm erlegte Tier zu den vorgenannten
 Bedingungen zu übernehmen.
 Art. 41
 Murmeltiere im Saastal
@@ -498,11 +499,12 @@ erlegte Wild abzugeben. Zu diesem Zweck erhält er ein Kontrollbüchlein.
 2
 Sobald ein Jäger ein Stück Wild erlegt hat, ist er verpflichtet, sofort und vor
 dem Transport mit Kugelschreiber alle verlangten Angaben in sein Kontrollbüchlein einzutragen. Alle Schmierereien oder Radierungen, welche die Eintragungen unleserlich machen, sind untersagt .
-3
-Das Kontrollbüchlein gilt als Bestandteil des Patentes. Sein Verlust verpflichtet den Jäger, unverzüglich jegliche Jagd abzubrechen und bei der Ausgabestelle des Patentes gegen eine Gebühr ein Duplikat zu besorgen. Das neue
 
 922.100
-- 11 Kontrollbüchlein muss nachgeführt werden.
+- 11 3
+
+Das Kontrollbüchlein gilt als Bestandteil des Patentes. Sein Verlust verpflichtet den Jäger, unverzüglich jegliche Jagd abzubrechen und bei der Ausgabestelle des Patentes gegen eine Gebühr ein Duplikat zu besorgen. Das neue
+Kontrollbüchlein muss nachgeführt werden.
 4
 Nach Abschluss der Jagd ist das betreffende Kontrollbüchlein vom Jäger
 unterschrieben innert zehn Tagen der Ausgabestelle des Patentes abzugeben.
@@ -551,11 +553,12 @@ b) von der unkorrekten Anwendung der Vorbeugungsmittel;
 c) vom ungenügenden Unterhalt der Vorbeugungsmittel;
 d) von der nach Kenntnis des Schadens getroffenen Massnahmen, um dessen
 Ausmass zu senken.
-2
-Die Herabsetzung beträgt im Prinzip mindestens 20 und höchstens 80 Prozent.
 
 922.100
-- 12 Art. 51
+- 12 2
+
+Die Herabsetzung beträgt im Prinzip mindestens 20 und höchstens 80 Prozent.
+Art. 51
 Aufhebung der Entschädigung
 1
 Wer durch grobes Verschulden nicht die angemessenen Vorbeugungsmassnahmen trifft, erhält keine Entschädigung.
@@ -599,11 +602,12 @@ Der Jagddienst ist berechtigt, den Abschusspreis der erlegten Tiere zu senken, w
 Das Departement kann in Ausnahmefällen eine unentgeltliche Sonderbewilligung erteilen. Der Entscheid über die Vergabe von Trophäen aus Regulierungs- oder Hegeabschüssen fällt in die Zuständigkeit der Dienststelle.
 Art. 55
 Beschlagnahme der Gegenstände und Fahrzeuge
-Die Berufswildhüter richten sich nach den Bestimmungen der Strafprozessordnung um Gegenstände und Fahrzeuge zu beschlagnahmen, die zur Begehung einer Zuwiderhandlung gedient haben oder deren Produkt sind, sowie
-aller anderen Gegenstände, die als Beweisstücke gebraucht werden können.
+Die Berufswildhüter richten sich nach den Bestimmungen der Strafprozess-
 
 922.100
-- 13 Art. 56
+- 13 ordnung um Gegenstände und Fahrzeuge zu beschlagnahmen, die zur Begehung einer Zuwiderhandlung gedient haben oder deren Produkt sind, sowie
+aller anderen Gegenstände, die als Beweisstücke gebraucht werden können.
+Art. 56
 Einziehung von verbotenen Waffen
 1
 Die Einziehung von verbotenen Waffen ist im Schweizerischen Strafgesetzbuch und im kantonalen Einführungsgesetz geregelt.
@@ -649,11 +653,11 @@ c) das Eintragen von nicht selbst erlegtem Wild;
 d) das Eintragen lassen von selbst erlegtem Wild durch andere Jäger;
 e) das Überschreiten der maximalen Schussdistanzen;
 f) das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
-g) Drohungen oder tätliche Angriffe gegenüber anderen Jägern während der
-Jagdausübung;
 
 922.100
-- 14 h) der nicht den erforderlichen Sicherheitsanforderungen entsprechende Umgang mit Jagdwaffen während der Jagdausübung, insbesondere betreffend
+- 14 g) Drohungen oder tätliche Angriffe gegenüber anderen Jägern während der
+Jagdausübung;
+h) der nicht den erforderlichen Sicherheitsanforderungen entsprechende Umgang mit Jagdwaffen während der Jagdausübung, insbesondere betreffend
 Kugelfang, Sichtbereich und Identifikation des Jagdobjekts.
 Art. 59
 Aufhebungen bisherigen Rechts
@@ -686,6 +690,9 @@ Abl. Nr. 26/2006
 4
 Änderung vom 13. Juni 2007: n.W.: Art. 35
 Abl. Nr. 25/2007
+5
+Änderung vom 18. Juni 2008: n.W.: Art. 35
+Abl. Nr. 26/2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -694,3 +701,4 @@ In Kraft
 15.7.2002
 1.7.2006
 1.7.2007
+1.7.2008
