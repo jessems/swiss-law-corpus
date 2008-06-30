@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° gennaio 2008)
+del 24 ottobre 2007 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -1748,7 +1748,7 @@ Art. 75
 Gravi motivi familiari per un ricongiungimento differito dei figli
 (art. 47 cpv. 4 LStr)
 
-Sussistono gravi motivi familiari secondo l'articolo 47 capoverso 4 LStr e gli articoli 73 capoverso 3 e 74 capoverso 4 se il benessere del figlio può essere assicurato
+Sussistono gravi motivi familiari secondo l’articolo 47 capoverso 4 LStr e gli articoli 73 capoverso 3 e 74 capoverso 4 se il benessere del figlio può essere assicurato
 unicamente dal ricongiungimento in Svizzera.
 
 12
@@ -2184,6 +2184,28 @@ l’ordinanza del 19 gennaio 196521 concernente l’assicurazione d’un permess
 
 l’ordinanza del 6 ottobre 198622 che limita l’effettivo degli stranieri.
 
+Art. 91a23
+
+Disposizione transitoria della modifica del 18 giugno 2008
+
+1 A decorrere dalla firma del protocollo del 27 maggio 200824 relativo all’estensione
+
+dell’Accordo sulla libera circolazione delle persone alla Bulgaria e alla Romania e
+fino alla sua entrata in vigore, sono riservati per la Confederazione, in un primo
+tempo fino al 31 dicembre 2008, contingenti supplementari per il rilascio, ai cittadini
+bulgari e rumeni, di permessi di soggiorno di breve durata ai sensi dell’articolo 19 e
+di permessi di dimora ai sensi dell’articolo 20.
+2 Per i cittadini degli Stati menzionati al capoverso 1 vigono pro rata temporis i
+
+contingenti annuali seguenti:
+a.
+
+permessi di dimora (art. 20): 282;
+
+b.
+
+permessi di soggiorno di breve durata (art. 19): 1006.
+
 Art. 92
 
 Entrata in vigore
@@ -2194,6 +2216,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 21
 22
 
+23
+24
+
 32
 
 [RU 1971 69, 1996 2243 n. I 33]
@@ -2202,6 +2227,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 1778 3571 4167 n. II, 2004 4389 5397, 2005 4841, 2006 1945 all. 3
 n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
+Introdotto dal n. I dell'O del 18 giu. 2008, in vigore dal 1° lug. 2008 (RU 2008 2737).
+RS 0.142.112.681.1; FF 2008 1823
 
 142.201
 
@@ -2277,12 +2304,12 @@ Giura
 Contingente a disposizione della Confederazione: 3500
 
 2. I contingenti sono validi dal 1° gennaio al 31 dicembre 2008.
-3. I contingenti liberati in virtù della modifica del 24 ottobre 200723 dell’ordinanza
-del Consiglio federale del 6 ottobre 198624 che limita l’effettivo degli stranieri, ma
+3. I contingenti liberati in virtù della modifica del 24 ottobre 200725 dell’ordinanza
+del Consiglio federale del 6 ottobre 198626 che limita l’effettivo degli stranieri, ma
 non ancora esauriti, possono continuare a essere utilizzati. Sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
-23
-24
+25
+26
 
 RU 2007 4967
 RU 1986 1791
@@ -2362,12 +2389,12 @@ Giura
 Contingente a disposizione della Confederazione: 2000
 
 2. I contingenti sono validi dal 1° gennaio al 31 dicembre 2008.
-3. I contingenti liberati in virtù della modifica del 24 ottobre 200725 dell’ordinanza
-del Consiglio federale del 6 ottobre 198626 che limita l’effettivo degli stranieri, ma
+3. I contingenti liberati in virtù della modifica del 24 ottobre 200727 dell’ordinanza
+del Consiglio federale del 6 ottobre 198628 che limita l’effettivo degli stranieri, ma
 non ancora esauriti, possono continuare a essere utilizzati. Sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
-25
-26
+27
+28
 
 34
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Januar 2008)
+vom 24. Oktober 2007 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -2058,18 +2058,17 @@ Cabaret-Tänzerinnen und -Tänzer (Art. 34).
 kantonalen Entscheid für die Überprüfung der bundesrechtlichen Voraussetzungen
 zur Zustimmung unterbreiten.
 
-Art. 86
-
-Zustimmungsverfahren
-
-1 Das BFM kann die Zustimmung verweigern oder mit Bedingungen verbinden.
-
 30
 
 Zulassung, Aufenthalt und Erwerbstätigkeit
 
+Art. 86
+
 142.201
 
+Zustimmungsverfahren
+
+1 Das BFM kann die Zustimmung verweigern oder mit Bedingungen verbinden.
 2 Es verweigert die Zustimmung zur:
 
 a.
@@ -2110,6 +2109,9 @@ Datenerhebung zur Identifikation
 
 ders können die zuständigen Behörden bei der Prüfung der Einreisevoraussetzungen
 sowie bei ausländerrechtlichen Verfahren folgende biometrischen Daten erheben:
+
+15
+
 a.
 
 Fingerabdrücke;
@@ -2123,17 +2125,7 @@ c.
 DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 200415
 über genetische Untersuchungen beim Menschen.
 
-2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
-
-zugehörigen Personendaten richten sich nach den Artikeln 4 Buchstaben b, e, und f,
-8 Buchstabe e, 12, 13 Absatz 1 und 17 Absatz 2 der Verordnung vom 21. November
-200116 über die Bearbeitung erkennungsdienstlicher Daten.
-
-15
-16
-
 SR 810.12
-SR 361.3
 
 31
 
@@ -2141,6 +2133,11 @@ SR 361.3
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
+
+zugehörigen Personendaten richten sich nach den Artikeln 4 Buchstaben b, e, und f,
+8 Buchstabe e, 12, 13 Absatz 1 und 17 Absatz 2 der Verordnung vom 21. November
+200116 über die Bearbeitung erkennungsdienstlicher Daten.
 3 Für die Bearbeitung, Bekanntgabe und Speicherung der Daten und für die Daten-
 
 sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
@@ -2176,12 +2173,11 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
+16
 17
 18
 
 19
-20
-21
 
 32
 
@@ -2193,6 +2189,18 @@ Vollziehungsverordnung vom 1. März 194918 zum Bundesgesetz über Aufenthalt und
 
 Verordnung vom 20. April 198319 über das Zustimmungsverfahren im Ausländerrecht;
 
+SR 361.3
+SR 142.513
+[AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
+Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang Ziff. 2
+4705 Anhang Ziff. II 2]
+[AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
+2006 1945 Anhang 3 Ziff. I]
+
+Zulassung, Aufenthalt und Erwerbstätigkeit
+
+142.201
+
 3.
 
 Verordnung vom 20. Januar 197120 über die Meldung wegziehender Ausländer;
@@ -2201,34 +2209,52 @@ Verordnung vom 20. Januar 197120 über die Meldung wegziehender Ausländer;
 
 Verordnung vom 19. Januar 196521 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
 
-SR 142.513
-[AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
-Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang Ziff. 2
-4705 Anhang Ziff. II 2]
-[AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
-2006 1945 Anhang 3 Ziff. I]
-[AS 1971 69, 1996 2243 Ziff. I 33]
-[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
-
-Zulassung, Aufenthalt und Erwerbstätigkeit
-
 5.
+
+Verordnung vom 6. Oktober 198622 über die Begrenzung der Zahl der Ausländer.
+
+Art. 91a23
+
+Übergangsbestimmung zur Änderung vom 18. Juni 2008
+
+1 Ab Unterzeichnung des Protokolls vom 27. Mai 200824 zur Ausdehnung des Frei-
+
+zügigkeitsabkommens auf Bulgarien und Rumänien bis zu dessen Inkrafttreten und
+vorerst bis 31. Dezember 2008 werden für die Erteilung von Kurzaufenthaltsbewilligungen nach Artikel 19 und Aufenthaltsbewilligungen nach Artikel 20 an Staatsangehörige von Bulgarien und Rumänien zusätzliche Kontingente für den Bund
+reserviert.
+2 Für Angehörige der in Absatz 1 genannten Staaten gelten pro rata temporis fol-
+
+gende jährlichen Höchstzahlen für den Bund:
+a.
+
+Aufenthaltsbewilligungen (Art. 20): 282;
+
+b.
+
+Kurzaufenthaltsbewilligungen (Art. 19): 1006.
 
 Art. 92
 
-142.201
-
-Verordnung vom 6. Oktober 198622 über die Begrenzung der Zahl der Ausländer.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
+20
+21
 22
 
+23
+24
+
+[AS 1971 69, 1996 2243 Ziff. I 33]
+[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
 [AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
 Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
+Eingefügt durch Ziff. I der V vom 18. Juni 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2737).
+SR 0.142.112.681.1; BBl 2008 2135
 
 33
 
@@ -2306,11 +2332,11 @@ Höchstzahl für den Bund: 3500
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2008 bis zum 31. Dezember
 2008.
-3. Die durch die Änderung vom 24. Oktober 200723 der Verordnung des Bundesrates vom 6. Oktober 198624 über die Begrenzung der Zahl der Ausländer freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 24. Oktober 200725 der Verordnung des Bundesrates vom 6. Oktober 198626 über die Begrenzung der Zahl der Ausländer freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
-23
-24
+25
+26
 
 34
 
@@ -2391,11 +2417,11 @@ Höchstzahl für den Bund: 2000
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2008 bis zum 31. Dezember
 2008.
-3. Die durch die Änderung vom 24. Oktober 200725 der Verordnung des Bundesrates vom 6. Oktober 198626 über die Begrenzung der Zahl der Ausländer freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 24. Oktober 200727 der Verordnung des Bundesrates vom 6. Oktober 198628 über die Begrenzung der Zahl der Ausländer freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
-25
-26
+27
+28
 
 AS 2007 4967
 AS 1986 1791
