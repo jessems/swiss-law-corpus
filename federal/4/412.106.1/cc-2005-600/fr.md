@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ formation professionnelle
 412.106.1
 
 (Ordonnance sur l’IFFP)
-du 14 septembre 2005 (Etat le 1er mai 2007)
+du 14 septembre 2005 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 de la loi fédérale du 13 décembre 2002 sur la formation
@@ -142,7 +142,7 @@ prestations, les doctorats et les examens.
 RS 414.205.1
 RS 414.205.1
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 Chapitre 3
 
@@ -154,7 +154,7 @@ Organes
 
 412.106.1
 
-1 La haute école comprend les organes suivants:
+1 L’institut4 comprend les organes suivants:
 
 a.
 
@@ -184,6 +184,8 @@ dans leurs fonctions.
 de base, les indemnités journalières et les autres indemnités. Il nomme le président et
 le vice-président.
 3 Le conseil de l’institut est chargé des tâches suivantes:
+
+4
 
 a.
 
@@ -230,20 +232,23 @@ j.
 nommer, à la requête du directeur, les autres membres de la direction de
 l’institut;
 
-k.
-
-exécuter d’autres tâches conformément aux prescriptions du règlement
-interne.
+Nouvelle expression selon selon le ch. II 6 de l’O du 21 mai 2008 modifiant le droit
+fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur
+depuis le 1er juillet 2008 (RO 2008 2181).
 
 3
 
 412.106.1
+k.
 
 Formation spéciale
 
+exécuter d’autres tâches conformément aux prescriptions du règlement
+interne.
+
 4 Le conseil de l’institut est en outre chargé des tâches définies aux art. 9, 15, 16,
 
-18a, 21, 26, 33 et 34.4
+18a, 21, 26, 33 et 34.5
 Art. 12
 
 Directeur
@@ -284,8 +289,8 @@ Groupes de personnes affiliées à l’institut
 Par groupes de personnes affiliées à l’institut on entend les groupes de personnes
 suivants:
 
-4
 5
+6
 
 4
 
@@ -295,7 +300,7 @@ les membres de la direction de l’institut;
 
 b.
 
-les enseignants5;
+les enseignants6;
 
 c.
 
@@ -318,7 +323,7 @@ caisse de prévoyance de la Confédération (RS 172.220.141).
 Selon l’erratum publié au RO 2006 4867, il a été tenu compte de cette modification dans
 tout le présent texte.
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 Art. 15
 
@@ -342,7 +347,7 @@ Rapports de travail et engagements contractuels
 
 a.
 
-par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)6;
+par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)7;
 
 b.
 
@@ -356,7 +361,7 @@ mentaires relatives aux rapports de travail, dans le cadre de la LPers et de la 
 ordonnance, sous réserve de l’approbation du Conseil fédéral.
 3 Le conseil de l’institut est l’autorité compétente au sens de l’art. 2 de l’ordonnance
 
-du 3 juillet 2001 sur le personnel de la Confédération (OPers)7. Il est également
+du 3 juillet 2001 sur le personnel de la Confédération (OPers)8. Il est également
 compétent pour prendre les décisions relatives à l’évaluation des fonctions et à la
 classification visées aux art. 52 à 54 OPers et pour fixer les indemnités conformément à l’art. 72 OPers.
 4 Les chargés de cours sont engagés sur la base d’un mandat, sous réserve d’un autre
@@ -368,26 +373,31 @@ Mobilité du personnel scientifique
 
 L’institut encourage la mobilité du personnel scientifique au moyen d’une politique
 du personnel et d’une politique salariale appropriées.
-Art. 18
+Art. 189
 
 Prévoyance professionnelle
 
 Les personnes ayant des rapports de travail avec l’institut sont assurées auprès de la
-Caisse de pensions de la Confédération, conformément à la législation en la matière.
-L’institut est l’employeur selon l’art. 3, let. c, de la loi du 23 juin 2000 sur la CPF8.
+Caisse fédérale de pensions PUBLICA conformément à la législation applicable en
+la matière. L’institut est l’employeur au sens de l’art. 32b, al. 2, LPers10.
 
-6
 7
 8
+9
+
+10
 
 RS 172.220.1
 RS 172.220.111.3
-RS 172.222.0
+Nouvelle teneur selon le ch. II 6 de l’O du 21 mai 2008 modifiant le droit fédéral à la
+suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2181).
+RS 172.220.1
 
 5
 
 412.106.1
-Art. 18a9
+Art. 18a11
 
 Formation spéciale
 
@@ -448,14 +458,14 @@ Activités hors de l’institut
 nom une activité professionnelle à titre d’experts, à leur compte et sous leur propre
 responsabilité.
 
-9
+11
 
 6
 
 Introduit par le ch. 4 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
 prévoyance de la Confédération (RS 172.220.141).
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 412.106.1
 
@@ -547,7 +557,7 @@ Données statistiques
 
 L’institut fournit au département ou aux services désignés par ce dernier tous les
 documents et toutes les données nécessaires à l’exécution de la loi du 9 octobre 1992
-sur la statistique fédérale10.
+sur la statistique fédérale12.
 Art. 28
 
 Biens immobiliers
@@ -591,13 +601,13 @@ contribution financière versée par la Confédération permet à l’institut
 d’accomplir son mandat de prestations. Elle doit tenir compte de manière appropriée
 des possibilités d’autofinancement de l’institut.
 
-10
+12
 
 8
 
 RS 431.01
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 412.106.1
 
@@ -630,7 +640,7 @@ financière et les résultats financiers de celui-ci.
 2 Elle est régie par les principes généraux de l’importance, de l’intelligibilité, de la
 
 continuité et du produit brut et doit être conforme aux normes de l’établissement des
-comptes énoncées dans la loi du 6 octobre 1989 sur les finances de la Confédération11.
+comptes énoncées dans la loi du 6 octobre 1989 sur les finances de la Confédération13.
 Art. 32
 
 Réserves
@@ -648,17 +658,14 @@ Art. 33
 Emoluments
 
 1 L’institut perçoit des émoluments pour les prestations qu’il fournit.
-2 Le conseil de l’institut peut dispenser du régime des émoluments les formations et
 
-les formations continues:
+13
 
-11
-
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch.
-11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001
-707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6
-1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du 7 oct. 2005
-(RS 611.0).
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
+7 oct. 2005 (RS 611.0).
 
 9
 
@@ -666,6 +673,9 @@ les formations continues:
 
 Formation spéciale
 
+2 Le conseil de l’institut peut dispenser du régime des émoluments les formations et
+
+les formations continues:
 a.
 
 qui sont importantes pour le pilotage de la formation professionnelle;
@@ -690,7 +700,7 @@ d’études relatives aux filières mentionnées aux art. 6 et 8.
 
 4 Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur
 
-les émoluments (OGEmol)12 sont applicables.
+les émoluments (OGEmol)14 sont applicables.
 
 Chapitre 7
 
@@ -734,13 +744,13 @@ de se défendre, seul ou aidée d’une personne la représentant.
 
 mentionne les voies de droit.
 
-12
+14
 
 10
 
 RS 172.041.1
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 Chapitre 8
 Section 1
@@ -755,7 +765,7 @@ Abrogation du droit en vigueur
 412.106.1
 
 L’ordonnance du 7 septembre 1983 concernant l’Institut suisse de pédagogie pour la
-formation professionnelle13 est abrogée.
+formation professionnelle15 est abrogée.
 Art. 36
 
 Modification du droit en vigueur
@@ -781,7 +791,8 @@ requises, sont exempts de tout impôt et émolument.
 
 a.
 
-il avalise l’inventaire des actifs, des passifs, des droits et des obligations ainsi que les obligations, les conditions et les servitudes qui y sont obligatoirement liées;
+il avalise l’inventaire des actifs, des passifs, des droits et des obligations
+ainsi que les obligations, les conditions et les servitudes qui y sont obligatoirement liées;
 
 b.
 
@@ -796,16 +807,12 @@ Art. 38
 
 Transfert des rapports de travail
 
-1
+1 Les rapports de travail du personnel de l’ISPFP sont transférés à l’institut dès
 
-Les rapports de travail du personnel de l’ISPFP sont transférés à l’institut dès
 l’entrée en vigueur de la présente ordonnance. Est réservée la nomination du directeur visée à l’art. 10, al. 2.
+2 Les éventuels déficits de la caisse de pension sont pris en charge par l’institut.
 
-2
-
-Les éventuels déficits de la caisse de pension sont pris en charge par l’institut.
-
-13
+15
 
 [RO 1983 1251, 1993 879 annexe 3 ch. 6, 1998 1822 art. 24 al. 1 let. b, 2001 979]
 
@@ -856,7 +863,7 @@ liés à la création de l’institut.
 
 12
 
-Ordonnance sur l'IFFP
+Ordonnance sur l’IFFP
 
 412.106.1
 Annexe
@@ -866,19 +873,19 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 14 juin 1999 sur l’organisation du
-Département fédéral de l’économie14
+Département fédéral de l’économie16
 Art. 6, al. 4
-...
+…
 Art. 15a
-...
+…
 
-2. Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le
-personnel de la Confédération15
+2. Ordonnance-cadre du 20 décembre 2000 relative à la loi
+sur le personnel de la Confédération17
 Art. 2, al. 4
-...
+…
 
-14
-15
+16
+17
 
 RS 172.216.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.

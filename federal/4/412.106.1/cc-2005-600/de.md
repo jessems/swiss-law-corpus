@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Berufsbildung
 412.106.1
 
 (EHB-Verordnung)
-vom 14. September 2005 (Stand am 1. Mai 2007)
+vom 14. September 2005 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Berufsbildungsgesetzes vom
@@ -149,7 +149,7 @@ Art. 10
 
 Organe
 
-1 Die Organe der Hochschule sind:
+1 Die Organe des Hochschulinstituts4 sind:
 
 a.
 
@@ -176,6 +176,8 @@ gewählt. Wiederwahl ist möglich.
 
 und Spesen. Er bestimmt die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten.
 3 Der EHB-Rat:
+
+4
 
 a.
 
@@ -211,15 +213,19 @@ h.
 
 erlässt Ausführungsbestimmungen über das Rechnungswesen unter Vorbehalt der Genehmigung des Bundesrates;
 
-i.
-
-beantragt dem Bundesrat die Wahl der Direktorin oder des Direktors;
+Ausdruck gemäss Ziff. II 6 der V vom 21. Mai 2008 über Veränderungen des
+Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
+(AS 2008 2181). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 3
 
 412.106.1
 
 Spezialausbildung
+
+i.
+
+beantragt dem Bundesrat die Wahl der Direktorin oder des Direktors;
 
 j.
 
@@ -231,7 +237,7 @@ erfüllt weitere Aufgaben nach Massgabe der Geschäftsordnung.
 
 4 Im Übrigen erfüllt der EHB-Rat die Aufgaben nach den Artikeln 9, 15, 16, 18a, 21,
 
-26, 33 und 34.4
+26, 33 und 34.5
 Art. 12
 
 Direktorin oder Direktor
@@ -270,7 +276,7 @@ Hochschulangehörige
 
 Angehörige des Hochschulinstituts sind:
 
-4
+5
 
 4
 
@@ -323,11 +329,11 @@ Art. 16
 
 Arbeits- und Auftragsverhältnisse
 
-1 Die Arbeitsverhältnisse an der Hochschule richten sich:
+1 Die Arbeitsverhältnisse am Hochschulinstitut richten sich:
 
 a.
 
-nach dem Bundespersonalgesetz vom 24. März 20005 (BPG) und
+nach dem Bundespersonalgesetz vom 24. März 20006 (BPG) und
 
 b.
 
@@ -341,7 +347,7 @@ BPG und dieser Verordnung weitere Ausführungsbestimmungen unter Vorbehalt der
 Genehmigung durch den Bundesrat.
 3 Der EHB-Rat ist zuständige Stelle nach Artikel 2 der Bundespersonalverordnung
 
-vom 3. Juli 20016 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
+vom 3. Juli 20017 (BPV). Er ist ebenfalls zuständig für alle Entscheide betreffend
 Funktionsbewertung und Einreihung nach den Artikeln 52–54 BPV sowie für die
 Regelung der Vergütungen nach Artikel 72 BPV.
 4 Wenn nichts anderes vereinbart ist, besteht mit den Lehrbeauftragten ein Auftrags-
@@ -353,25 +359,29 @@ Mobilität des wissenschaftlichen Personals
 
 Das Hochschulinstitut fördert die Mobilität des wissenschaftlichen Personals durch
 eine geeignete Personal- und Lohnpolitik.
-Art. 18
+Art. 188
 
 Berufliche Vorsorge
 
-Personen, die zur Hochschule in einem Arbeitsverhältnis stehen, sind bei der Pensionskasse des Bundes nach deren Gesetzgebung versichert. Das Hochschulinstitut
-ist Arbeitgeber nach Artikel 3 Buchstabe c des PKB-Gesetzes vom 23. Juni 20007.
+Personen, die zum Hochschulinstitut in einem Arbeitsverhältnis stehen, sind bei der
+Pensionskasse des Bundes PUBLICA nach deren Gesetzgebung versichert. Das
+Hochschulinstitut ist Arbeitgeber nach Artikel 32b Absatz 2 BPG9.
 
-5
 6
 7
+8
+9
 
 SR 172.220.1
 SR 172.220.111.3
-SR 172.222.0
+Fassung gemäss Ziff. II 6 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+SR 172.220.1
 
 5
 
 412.106.1
-Art. 18a8
+Art. 18a10
 
 Spezialausbildung
 
@@ -426,7 +436,7 @@ Tätigkeiten ausserhalb des Hochschulinstituts
 1 Die Dozentinnen und Dozenten können sich ausserhalb ihrer Anstellung in eige-
 
 nem Namen, auf eigene Rechnung und auf eigene Verantwortung beruflich betätigen, namentlich als Sachverständige.
-8
+10
 
 6
 
@@ -444,8 +454,9 @@ Bewilligung wird erteilt, wenn die Tätigkeit den Hochschulinteressen nicht entg
 3 Benützen
 
 die Dozentinnen und Dozenten für entgeltliche Tätigkeiten nach
-Absatz 1 Mittel der Hochschule wie Personal, IT-Anlagen, Bibliothek oder Sekretariat, so haben sie das Hochschulinstitut zu entschädigen. Der EHB-Rat erlässt
-entsprechende Vorschriften.
+Absatz 1 Mittel des Hochschulinstituts wie Personal, IT-Anlagen, Bibliothek oder
+Sekretariat, so haben sie das Hochschulinstitut zu entschädigen. Der EHB-Rat
+erlässt entsprechende Vorschriften.
 Art. 22
 
 Anstellungsvoraussetzungen
@@ -514,7 +525,7 @@ Art. 27
 
 Statistische Angaben
 
-Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 19929 erforderlich sind.
+Das Hochschulinstitut liefert dem Departement oder den vom Departement bezeichneten Stellen sämtliche Unterlagen und Angaben, die für den Vollzug des Bundesstatistikgesetzes vom 9. Oktober 199211 erforderlich sind.
 Art. 28
 
 Immobilien
@@ -553,10 +564,8 @@ Zuwendungen.
 
 das Institut seinen Leistungsauftrag erfüllen kann. Bei der Bemessung werden die
 Möglichkeiten zur Eigenfinanzierung angemessen berücksichtigt.
-3 Der Bundesrat beantragt dem Parlament einen Zahlungsrahmen für die Dauer des
 
-Leistungsauftrags.
-9
+11
 
 8
 
@@ -566,6 +575,9 @@ EHB-Verordnung
 
 412.106.1
 
+3 Der Bundesrat beantragt dem Parlament einen Zahlungsrahmen für die Dauer des
+
+Leistungsauftrags.
 4 Das Hochschulinstitut bemüht sich aktiv um Einnahmen und Drittmittel.
 
 Art. 30
@@ -589,7 +601,7 @@ Rechnungslegung
 Ertragslage vollständig dar.
 2 Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, der Verständlichkeit,
 
-der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 198910 genannten Rechnungslegungsstandards.
+der Stetigkeit und der Bruttodarstellung und richtet sich nach den im Finanzhaushaltsgesetz vom 6. Oktober 198912 genannten Rechnungslegungsstandards.
 Art. 32
 
 Reserven
@@ -610,6 +622,9 @@ Gebühren
 2 Der EHB-Rat kann von der Gebührenpflicht Aus- und Weiterbildungsangebote
 
 ausnehmen, die:
+
+12
+
 a.
 
 für die Steuerung der Berufsbildung von Bedeutung sind;
@@ -618,33 +633,33 @@ b.
 
 mit Blick auf die Ausübung einer im öffentlichen Interesse liegenden Tätigkeit absolviert werden.
 
-3 Der EHB-Rat:
-
-a.
-
-10
-
-legt im Gebührenreglement die Gebührentarife fest unter Vorbehalt der
-Genehmigung durch den Bundesrat;
 [AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
-1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001
-707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633
-Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute: das BG vom
-7. Okt. 2005 (SR 611.0).
+1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
+2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
+das BG vom 7. Okt. 2005 (SR 611.0).
 
 9
 
 412.106.1
-b.
 
 Spezialausbildung
+
+3 Der EHB-Rat:
+
+a.
+
+legt im Gebührenreglement die Gebührentarife fest unter Vorbehalt der
+Genehmigung durch den Bundesrat;
+
+b.
 
 bestimmt im Gebührenreglement, in welchen Fällen von der Erhebung kostendeckender Gebühren abgesehen wird unter Vorbehalt der Genehmigung
 durch den Bundesrat; dies betrifft namentlich die Studiengebühren der Bildungsgänge nach den Artikeln 6 und 8.
 
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200411 (AllgGV).
+8. September 200413 (AllgGV).
 
 7. Kapitel: Disziplinarrecht
 Art. 34
@@ -686,7 +701,15 @@ sich selbst oder mit Hilfe einer Vertreterin oder eines Vertreters zu verteidige
 Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu
 begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-11
+8. Kapitel: Schlussbestimmungen
+1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
+Art. 35
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 7. September 198314 über das Schweizerische Institut für
+Berufspädagogik wird aufgehoben.
+13
 
 10
 
@@ -694,17 +717,9 @@ SR 172.041.1
 
 EHB-Verordnung
 
-412.106.1
-
-8. Kapitel: Schlussbestimmungen
-1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
-Art. 35
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 7. September 198312 über das Schweizerische Institut für
-Berufspädagogik wird aufgehoben.
 Art. 36
+
+412.106.1
 
 Änderung bisherigen Rechts
 
@@ -751,17 +766,7 @@ die Ernennung der Direktorin oder des Direktors nach Artikel 10 Absatz 2.
 2 Allfällige Fehlbeträge in der Pensionskasse werden vom Hochschulinstitut über-
 
 nommen.
-
-12
-
-[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
-
-11
-
-412.106.1
 Art. 39
-
-Spezialausbildung
 
 Nachqualifikation des Personals
 
@@ -776,7 +781,17 @@ Art. 40
 
 Wer einen Studiengang vor dem Inkrafttreten des 2. Kapitels dieser Verordnung
 begonnen hat, kann ihn bis Ende 2009 nach bisherigem Recht abschliessen.
+
+14
+
+[AS 1983 1251, 1993 879 Anhang 3 Ziff. 6, 1998 1822 Art. 24 Abs. 1 Bst. b, 2001 979]
+
+11
+
+412.106.1
 Art. 41
+
+Spezialausbildung
 
 Immobilien
 
@@ -806,20 +821,20 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 14. Juni 199913 für das
+1. Organisationsverordnung vom 14. Juni 199915 für das
 Eidgenössische Volkswirtschaftsdepartement
 Art. 6 Abs. 4
-...
+…
 Art. 15a
-...
+…
 
-2. Rahmenverordnung vom 20. Dezember 200014 zum
+2. Rahmenverordnung vom 20. Dezember 200016 zum
 Bundespersonalgesetz
 Art. 2 Abs. 4
-...
+…
 
-13
-14
+15
+16
 
 SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.

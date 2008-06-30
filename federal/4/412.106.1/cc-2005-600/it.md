@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formazione professionale
 412.106.1
 
 (Ordinanza IUFFP)
-del 14 settembre 2005 (Stato 1° maggio 2007)
+del 14 settembre 2005 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 4 della legge federale del 13 dicembre 20021
@@ -305,7 +305,7 @@ f.
 
 gli studenti.
 
-Nuovo testo giusta il n. 4 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico
+Nuovo testo giusta il n. 4 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
 della cassa di previdenza della Confederazione (RS 172.220.141).
 
 Ordinanza IUFFP
@@ -357,27 +357,30 @@ Mobilità del personale scientifico
 
 L’Istituto universitario promuove la mobilità del personale scientifico mediante
 un’adeguata politica del personale e degli stipendi.
-Art. 18
+Art. 187
 
 Previdenza professionale
 
-Le persone aventi un rapporto di lavoro con l’Istituto universitario sono assicurate
-presso la Cassa pensioni della Confederazione secondo la legislazione in materia.
-L’Istituto universitario è un datore di lavoro conformemente all’articolo 3 lettera c
-della legge del 23 giugno 20007 sulla CPC.
+Le persone che hanno un rapporto di lavoro con l’Istituto universitario sono assicurate presso la Cassa pensioni PUBLICA della Confederazione secondo la legislazione in materia. L’Istituto universitario è datore di lavoro ai sensi dell’articolo 32b
+capoverso 2 LPers8.
 
 5
 6
 7
 
+8
+
 RS 172.220.1
 RS 172.220.111.3
-RS 172.222.0
+Nuovo testo giusta il n. II 6 dell’O del 21 mag. 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2181).
+RS 172.220.1
 
 5
 
 412.106.1
-Art. 18a8
+Art. 18a9
 
 Istruzione speciale
 
@@ -432,11 +435,11 @@ Attività esterne all’Istituto universitario
 sionale esterna a nome proprio, per proprio conto e sulla propria responsabilità,
 segnatamente come periti.
 
-8
+9
 
 6
 
-Introdotto dal n. 4 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
+Introdotto dal n. 4 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione (RS 172.220.141).
 
 Ordinanza IUFFP
@@ -496,15 +499,16 @@ e i criteri in base ai quali verificare il raggiungimento degli obiettivi.
 3 Esso è conforme al limite di spesa della Confederazione tanto nei tempi quanto nei
 
 contenuti.
-4 Il Dipartimento consulta la Commissione federale della formazione professionale
-
-per quanto concerne gli obiettivi determinanti per le prestazioni.
 7
 
 412.106.1
-Art. 26
 
 Istruzione speciale
+
+4 Il Dipartimento consulta la Commissione federale della formazione professionale
+
+per quanto concerne gli obiettivi determinanti per le prestazioni.
+Art. 26
 
 Resoconto
 
@@ -527,7 +531,7 @@ Art. 27
 Dati statistici
 
 L’Istituto universitario fornisce al Dipartimento o ai servizi designati dal medesimo
-tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 19929
+tutti i documenti e i dati necessari all’esecuzione della legge del 9 ottobre 199210
 sulla statistica federale.
 Art. 28
 
@@ -569,13 +573,8 @@ donazioni.
 
 versitario di adempiere il suo mandato di prestazioni. Nel determinarne l’entità si
 tiene conto in modo adeguato delle possibilità di autofinanziamento.
-3 Il Consiglio federale propone al Parlamento un limite di spesa per la durata del
 
-mandato di prestazioni.
-4 L’Istituto universitario si impegna attivamente per l’ottenimento di entrate e di
-
-mezzi di terzi.
-9
+10
 
 8
 
@@ -583,9 +582,15 @@ RS 431.01
 
 Ordinanza IUFFP
 
-Art. 30
-
 412.106.1
+
+3 Il Consiglio federale propone al Parlamento un limite di spesa per la durata del
+
+mandato di prestazioni.
+4 L’Istituto universitario si impegna attivamente per l’ottenimento di entrate e di
+
+mezzi di terzi.
+Art. 30
 
 Tesoreria
 
@@ -610,7 +615,7 @@ situazione patrimoniale, finanziaria e di reddito.
 2 Essa segue i principi generali dell’importanza, della comprensibilità, della conti-
 
 nuità e dell’espressione al lordo e si basa sugli standard per la compilazione dei
-conti menzionati nella legge federale del 6 ottobre 198910 sulle finanze della Confederazione.
+conti menzionati nella legge federale del 6 ottobre 198911 sulle finanze della Confederazione.
 Art. 32
 
 Riserve
@@ -633,6 +638,20 @@ Emolumenti
 2 Il Consiglio dello IUFFP può escludere dall’assoggettamento a emolumenti le
 
 offerte di formazione e di perfezionamento:
+
+11
+
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+
+9
+
+412.106.1
+
+Istruzione speciale
+
 a.
 
 importanti per il controllo della formazione professionale;
@@ -645,21 +664,9 @@ effettuate in previsione dell’esercizio di un’attività d’interesse pubbli
 
 a.
 
-10
-
 fissa, con riserva dell’approvazione del Consiglio federale, il relativo tariffario nel regolamento sugli emolumenti;
 
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi
-ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
-
-9
-
-412.106.1
 b.
-
-Istruzione speciale
 
 stabilisce nel regolamento sugli emolumenti, con riserva dell’approvazione
 del Consiglio federale, i casi in cui si rinuncia alla riscossione di emolumenti
@@ -668,7 +675,7 @@ cicli di formazione di cui agli articoli 6 e 8.
 
 4 In tutti gli altri casi si applicano le disposizioni dell’ordinanza generale dell’8
 
-settembre 200411 sugli emolumenti (OgeEm).
+settembre 200412 sugli emolumenti (OgeEm).
 
 Capitolo 7: Diritto disciplinare
 Art. 34
@@ -710,28 +717,25 @@ difendersi, da solo o con l’ausilio di un rappresentante.
 
 debitamente motivata, con l’indicazione dei rimedi giuridici.
 
+12
+
+10
+
+RS 172.041.1
+
+Ordinanza IUFFP
+
+412.106.1
+
 Capitolo 8: Disposizioni finali
 Sezione 1: Abrogazione e modifica del diritto vigente
 Art. 35
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 settembre 198312 concernente l’Istituto pedagogico svizzero di
+L’ordinanza del 7 settembre 198313 concernente l’Istituto pedagogico svizzero di
 formazione professionale è abrogata.
-
-11
-12
-
-10
-
-RS 172.041.1
-[RU 1983 1251, 1993 879 all. 3 n. 6, 1998 1822 art. 24 cpv. 1 lett. b, 2001 979]
-
-Ordinanza IUFFP
-
 Art. 36
-
-412.106.1
 
 Modifica del diritto vigente
 
@@ -786,8 +790,16 @@ Riqualificazione del personale
 assunzione di cui all’articolo 22 della presente ordinanza recupera le qualifiche
 mancanti entro cinque anni dopo il passaggio.
 2 Il Consiglio dello IUFFP stabilisce le modalità di riqualificazione.
+13
 
+[RU 1983 1251, 1993 879 all. 3 n. 6, 1998 1822 art. 24 cpv. 1 lett. b, 2001 979]
+
+11
+
+412.106.1
 Art. 40
+
+Istruzione speciale
 
 Passaggio dei cicli di formazione
 
@@ -800,11 +812,6 @@ Beni immobili
 
 Fino al 2011 la Confederazione mette a disposizione dell’Istituto universitario i beni
 immobili finora utilizzati a Zollikofen, Lugano e Losanna.
-11
-
-412.106.1
-
-Istruzione speciale
 
 Sezione 3: Entrata in vigore
 Art. 42
@@ -831,20 +838,20 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 14 giugno 199913 sull’organizzazione del
+1. Ordinanza del 14 giugno 199914 sull’organizzazione del
 Dipartimento federale dell’economia
 Art. 6 cpv. 4
-...
+…
 Art. 15a
-...
+…
 
-2. Ordinanza quadro del 20 dicembre 200014 relativa alla legge
+2. Ordinanza quadro del 20 dicembre 200015 relativa alla legge
 sul personale federale
 Art. 2 cpv. 4
-...
+…
 
-13
 14
+15
 
 RS 172.216.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 172.220.11. La modifica qui appresso é inserita nell’O menzionata.
