@@ -4,8 +4,8 @@ sr: "172.220.111.342.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/763"
 title: "Ordonnance du DDPS du 11 novembre 2005 concernant les mesures salariales en faveur du personnel militaire durant les années 2006 à 2010"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20060101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DDPS
 concernant les mesures salariales en faveur du personnel
 militaire durant les années 2006 à 2010
-du 11 novembre 2005 (Etat le 20 décembre 2005)
+du 11 novembre 2005 (Etat le 1er juillet 2008)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -114,7 +114,12 @@ postes civils;
 
 i.
 
-les militaires de carrière dont le rapport de travail est de durée déterminée.
+les militaires de carrière dont le rapport de travail est de durée déterminée;
+
+j.4
+
+les militaires de carrière au bénéfice d’une retraite anticipée au sens de
+l’art. 34 OPers.
 
 Art. 3
 
@@ -151,7 +156,19 @@ augmentation du salaire initial.
 salaire initial (état 2005) des militaires contractuels est augmenté de
 1800 francs au 1er janvier 2006.
 
+4
+
+2
+
+Introduite par le ch. I de l'O du DDPS du 16 juin 2008, en vigueur depuis le
+1er juillet 2008 (RO 2008 2743).
+
+Mesures salariales en faveur du personnel militaire
+durant les années 2006 à 2010
+
 Art. 6
+
+172.220.111.342.2
 
 Exécution
 
@@ -160,15 +177,7 @@ Exécution
 
 des cas limites. Les décisions y afférentes requièrent l’approbation du Secrétariat
 général du DDPS.
-
-2
-
-Mesures salariales en faveur du personnel militaire
-durant les années 2006 à 2010
-
 Art. 7
-
-172.220.111.342.2
 
 Entrée en vigueur et validité
 
