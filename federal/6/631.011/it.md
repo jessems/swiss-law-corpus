@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° maggio 2007)
+del 4 aprile 2007 (Stato 1° luglio 2008)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
 74 capoverso 4 e 97 capoverso 3 della legge del 18 marzo 20051 sulle dogane (LD);
 visti gli articoli 66 capoverso 3, 68 capoverso 3, 119 capoverso 2, 187,
-188 capoverso 2, 218 e 221 capoverso 3 dell’ordinanza del 1° novembre 20062 sulle
-dogane (OD);
+188 capoverso 2, 218 e 221 capoverso 3 dell’ordinanza del 1° novembre 20062
+sulle dogane (OD);
 visti gli articoli 20 capoverso 2 e 20a dell’ordinanza dell’11 dicembre 20003
 sull’organizzazione del Dipartimento federale delle finanze (Org-DFF),
 ordina:
@@ -104,7 +104,8 @@ animali esteri: animali stazionati abitualmente in territorio doganale estero;
 
 d.
 
-pascolo transfrontaliero: permanenza al pascolo per oltre un giorno di animali svizzeri in territorio doganale estero o di animali esteri in territorio doganale svizzero;
+pascolo transfrontaliero: permanenza al pascolo per oltre un giorno di animali svizzeri in territorio doganale estero o di animali esteri in territorio
+doganale svizzero;
 
 e.
 
@@ -589,7 +590,7 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Ordinamento generale
 
-Allegato 1
+Allegato 18
 (art. 2)
 
 Tariffa doganale per il traffico turistico
@@ -631,6 +632,8 @@ pollame;
 6
 
 7
+
+8
 
 10
 
@@ -677,6 +680,9 @@ Ortaggi, freschi o congelati:
 
 esenti
 3.70 il kg
+
+Aggiornato dal n. III dell’O del DFF del 3 mar. 2008, in vigore dal 1° lug. 2008
+(RU 2008 693).
 
 631.011
 
@@ -809,8 +815,7 @@ Aliquota forfetaria
 
 18
 
-Benzina, olio diesel, destinati ad essere utilizzati
-come carburante
+Carburanti
 
 –.75 il l
 
@@ -940,7 +945,6 @@ Allegato 3
 Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 
-8
 9
 10
 11
@@ -948,44 +952,44 @@ I seguenti atti normativi sono abrogati:
 13
 14
 15
+16
 
 1.
 
-Ordinanza del DFF del 5 ottobre 19598 concernente la regione di Samnaun e
+Ordinanza del DFF del 5 ottobre 19599 concernente la regione di Samnaun e
 di Sampuoir esclusa dal territorio doganale svizzero;
 
 2.
 
-Ordinanza del 24 agosto 19739 concernente la riduzione del dazio sui veicoli
-a motore importati come masserizie di trasloco;
+Ordinanza del 24 agosto 197310 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
 
 3.
 
-Ordinanza del DFF del 1° marzo 196810 concernente il deposito in transito
+Ordinanza del DFF del 1° marzo 196811 concernente il deposito in transito
 nei porti renani;
 
 4.
 
-Ordinanza del DFF del 31 dicembre 196411 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+Ordinanza del DFF del 31 dicembre 196412 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
 
 5.
 
-Ordinanza del 4 aprile 197212 concernente il trattamento doganale del
+Ordinanza del 4 aprile 197213 concernente il trattamento doganale del
 bestiame destinato all’alpeggio e allo svernamento;
 
 6.
 
-Ordinanza del DFF del 1° febbraio 200213 concernente la tariffa doganale
+Ordinanza del DFF del 1° febbraio 200214 concernente la tariffa doganale
 per il traffico viaggiatori;
 
 7.
 
-Ordinanza del DFF del 10 dicembre 200214 sulle competenze penali
+Ordinanza del DFF del 10 dicembre 200215 sulle competenze penali
 dell’Amministrazione delle dogane;
 
 8.
 
-Regolamento del 2 dicembre 197115 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
+Regolamento del 2 dicembre 197116 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
 [RU 1959 895]
 [RU 1973 1389]
