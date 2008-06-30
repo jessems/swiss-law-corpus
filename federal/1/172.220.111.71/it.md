@@ -4,17 +4,17 @@ sr: "172.220.111.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/265"
 title: "Ordinanza del DFF del 22 maggio 2002 sul personale addetto alle pulizie di manutenzione"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.111.71
 Ordinanza
-del DFF sulla valutazione del personale e sullo stipendio del
-personale dei servizi di pulizia
+del DFF sulla valutazione del personale e sullo stipendio
+del personale dei servizi di pulizia
 (Ordinanza DFF sul personale di pulizia)
-del 22 maggio 2002 (Stato 1° gennaio 2008)
+del 22 maggio 2002 (Stato 1° luglio 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 3 e 4 dell’ordinanza del 30 novembre 20011 sul personale dei servizi
@@ -27,12 +27,11 @@ Campo d’applicazione
 1 La presente ordinanza è applicabile al personale di pulizia delle unità amministra-
 
 tive dell’Amministrazione federale menzionate nell’allegato dell’ordinanza del
-25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione
-(OLOGA).3
+25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione.3
 2 Per quanto la presente ordinanza non preveda disciplinamenti speciali, sono appli-
 
 cabili le disposizioni dell’ordinanza del DFF del 6 dicembre 20014 concernente
-l’ordinanza sul personale federale (O-OPers).
+l’ordinanza sul personale federale.
 Art. 2
 
 Valutazione del personale
@@ -64,6 +63,7 @@ Stipendio
 1 Lo stipendio iniziale del personale di pulizia ammonta a 40 000 franchi per un
 
 tasso di occupazione del 100 per cento.
+
 RU 2002 1760
 1
 RS 172.220.111.7
@@ -83,7 +83,8 @@ Personale federale
 
 2 Lo stipendio massimo corrisponde all’importo massimo della classe di stipendio 1,
 
-livello di valutazione A, di cui all’articolo 36 OPers5.
+livello di valutazione A, di cui all’articolo 36 dell'O del 3 luglio 20015 sul personale
+federale.
 3 Lo stipendio ai sensi dei capoversi 1 e 2 è aumentato di volta in volta della com-
 
 pensazione del rincaro.
@@ -120,49 +121,9 @@ Art. 6
 
 Disposizioni transitorie
 
-1 Per il personale di pulizia assunto prima del 30 giugno 1990:
-
-a.
-
-i diritti alle rendite secondo l’articolo 18c del regolamento del 12 gennaio
-1973 sul personale addetto alla pulizia nella versione del 15 dicembre 19766
-rimangono garantiti;
-
-b.
-
-le prestazioni d’invalidità corrispondono alle prestazioni di vecchiaia;
-
-c.
-
-le prestazioni per i superstiti sono determinate secondo le disposizioni
-dell’ordinanza del 24 agosto 19947 concernente la Cassa pensioni della Confederazione (Statuti della CPC);
-
-d.
-
-gli anni di servizio contano come anni di contribuzione ai sensi degli articoli 43 e 45 degli Statuti della CPC.
-
+1 …6
 2 Le rendite in corso rimangono invariate.
-3 Le disposizioni transitorie di cui al capoverso 1 si applicano fino al momento del
-
-passaggio nella Cassa pensioni della Confederazione PUBLICA.
-4 Per il personale di pulizia impiegato in modo regolare, che nel corso dell’anno
-
-2002 ha ricevuto un aumento di stipendio giusta l’ordinanza del DFF del 6 aprile
-19908, l’aumento viene calcolato proporzionalmente con effetto al 1° gennaio 2003.
-5
-6
-7
-
-2
-
-RS 172.220.111.3
-Non pubblicata nella RU.
-[RU 1995 533 3705, 1999 2451. RU 2004 301 art. 1].
-
-Personale dei servizi di pulizia - O del DFF
-
-172.220.111.71
-
+3 …7
 5 Se supera lo stipendio massimo di cui all’articolo 3 capoverso 2, lo stipendio non
 
 viene più aumentato secondo l’articolo 4 e neppure adeguato al rincaro. La compensazione del rincaro viene nuovamente versata non appena lo stipendio non supera
@@ -171,19 +132,35 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFF del 6 aprile 19909 per il personale del servizio di pulizia
+L’ordinanza del DFF del 6 aprile 19908 per il personale del servizio di pulizia
 dell’Amministrazione generale della Confederazione è abrogata.
+5
+6
+
+7
+
+8
+
+2
+
+RS 172.220.111.3
+Abrogato dal n. I 2 dell’O del DFF del 16 giu 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA con effetto dal
+1° lug. 2008 (RU 2008 2739).
+Abrogato dal n. I 2 dell’O del DFF del 16 giu 2008 concernente modifiche del diritto
+federale in seguito al cambiamento di primato presso PUBLICA con effetto dal
+1° lug. 2008 (RU 2008 2739).
+Non pubblicata nella RU.
+
+Personale dei servizi di pulizia – O del DFF
+
 Art. 8
+
+172.220.111.71
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
-
-8
-9
-
-Non pubblicata nella RU.
-Non pubblicata nella RU.
 
 3
 
