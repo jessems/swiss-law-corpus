@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.111"
 title: "Verordnung über Abgeltungen und Bewirtschaftungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84998/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17228"
 format: "pdf-layout"
 ---
@@ -51,27 +51,29 @@ beschliesst:
 
 <sup>1</sup> Für Streue- und Trockenstandorte wird der Bewirtschaftungsbeitrag zusätzlich zu den Beiträgen nach der Landwirtschaftsgesetzgebung ausgerichtet. Gestützt auf die Bonitierung, die Nutzungsart und die Zonen nach Landwirtschaftsrecht berechnet er sich wie folgt (Fr./Are/Jahr):
 
-| Erschwernis | Ansätze bei ordentlicher Nutzung |
-|---|---|
+Erschwernis Ansätze bei ordentlicher Nutzung
 
-Bonitierung Ackerbauzone; Hügelzone Bergzonen Bergzonen 3 und 4;
+| Bonitierung Ackerbauzone; Hügelzone | Bergzonen | Bergzonen 3 und 4; |
+|---|---|---|
+| Punkte Übergangszonen | 1 und 2 | Sömmerungsgebiet |
+| 0 - 5 -.-- -.-- | -.-- | -.-- |
+| 6 - 7 -.50 -.50 | 1.-- | 1.-- |
+| 8 1.-- 1.-- | 2.-- | 2.-- |
 
-| Punkte Übergangszonen | 1 und 2 Sömmerungsgebiet |
-|---|---|
-| 0 - 5 -.-- -.-- | -.-- -.-- |
-| 6 - 7 -.50 -.50 | 1.-- 1.-- |
-| 8 1.-- 1.-- | 2.-- 2.-- |
-| 9 1.-- 1.-- | 3.-- 4.-- |
-
-10 1.-- 1.50 4.-- 5.-- 11 1.50 1.50 5.-- 6.-- 12 1.50 2.-- 6.-- 8.--
+9 1.-- 1.-- 3.-- 4.-- 10 1.-- 1.50 4.-- 5.-- 11 1.50 1.50 5.-- 6.-- 12 1.50 2.-- 6.-- 8.--
 
 | 13 - 14 | 2.-- | 2.50 | 7.-- | 9.-- |
 |---|---|---|---|---|
-| 15 - 17 | 2.-- | 3.-- | 8.-- | 10.-- |
+
+15 - 17 2.-- 3.-- 8.-- 10.--
+
 | 18 - 19 | 2.50 | 4.50 | 9.-- | 11.-- |
-| 20 - 25 | 3.-- | 5.-- | 9.-- | 12.-- |
-| Zuschläge: a) | 15.-- | 13.-- | 9.-- | 7.-- |
-|  | b) 9.-- 6.-- 4.-- 2.-- |  |  |  |
+|---|---|---|---|---|
+
+20 - 25 3.-- 5.-- 9.-- 12.--
+
+| Zuschläge: a) | 15.-- 13.-- 9.-- 7.-- b) 9.-- 6.-- 4.-- 2.-- |
+|---|---|
 
 <sup>2</sup> Zuschläge gemäss Absatz 1 werden für Flächen ausbezahlt, bei denen kein Anspruch auf Ökobeiträge nach der Verordnung über Direktzahlungen an die Landwirtschaft (DZV) vom 7. Dezember 1998 besteht:
 
@@ -137,19 +139,19 @@ Zu Unrecht bezogene Abgeltungen und Beiträge sind zurückzuerstatten.
 
 Auf das Verfahren finden die Vorschriften der Verordnung über die Verwaltungsrechtspflege Anwendung.
 
-###### § 14 Vollzug
+###### § 14[^12] Vollzug
 
-Für den Vollzug dieser Verordnung wird das Justizdepartement als zuständig erklärt.
+Für den Vollzug dieser Verordnung wird das Umweltdepartement als zuständig erklärt.
 
 ###### § 15 Veröffentlichung, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^12]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^13]
 
-<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^13] aufgehoben.
+<sup>3</sup> Mit ihrem Inkrafttreten wird die Verordnung über Bewirtschaftungsbeiträge und Abgeltungen in Naturschutzgebieten vom 2. Juli 1985[^14] aufgehoben.
 
-[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20-226) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d).
+[^1]: GS 18-294 mit Änderungen vom 22. Februar 2000 (GS 19-557), vom 4. Juni 2002 (GS 20-226), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159d) und vom 17. Juni 2008 (GS 22-22ae).
 [^2]: Erlasstitel in der Fassung vom 4. Juni 2002.
 [^3]: SRSZ 721.110.
 [^4]: Abs. 1 in der Fassung vom 4. Juni 2002.
@@ -160,5 +162,6 @@ Für den Vollzug dieser Verordnung wird das Justizdepartement als zuständig erk
 [^9]: Abs. 2 aufgehoben am 11. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
 [^10]: Neu eingefügt am 11. Dezember 2007.
 [^11]: Fassung vom 4. Juni 2002.
-[^12]: In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402).
-[^13]: GS 17-550.
+[^12]: Fassung vom 17. Juni 2008.
+[^13]: In Kraft getreten am 18. Dezember 1992; Änderungen vom 22. Februar 2000 am 3. März 2000 (Abl 2000 303), vom 4. Juni 2002 am 1. Januar 2002 (Abl 2002 956) vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
+[^14]: GS 17-550.
