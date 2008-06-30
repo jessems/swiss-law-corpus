@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/758"
 title: "Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20070101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/758/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-758-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.11
 
 (Zivilschutzverordnung, ZSV)
-vom 5. Dezember 2003 (Stand am 5. Dezember 2006)
+vom 5. Dezember 2003 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -60,9 +60,6 @@ b.
 für den Einsatz bei Katastrophen und in Notlagen unentbehrliche weitere
 Angehörige der Partnerorganisationen.
 
-2 Das Gesuch um vorzeitige Entlassung ist gemäss den Weisungen des Bundesamtes
-
-für Bevölkerungsschutz (Bundesamt), welche die berechtigten Berufsgruppen
 AS 2003 5147
 1
 SR 520.1
@@ -75,6 +72,9 @@ SR 511.11
 
 Bevölkerungs- und Zivilschutz
 
+2 Das Gesuch um vorzeitige Entlassung ist gemäss den Weisungen des Bundesamtes
+
+für Bevölkerungsschutz (Bundesamt), welche die berechtigten Berufsgruppen
 umschreiben, von den Partnerorganisationen bei der für den Zivilschutz zuständigen
 Stelle des Kantons einzureichen. Dem Gesuch ist das Einverständnis des Schutzdienstpflichtigen beizulegen.
 3 Wer von den Partnerorganisationen nicht mehr benötigt wird, wird wieder in den
@@ -133,9 +133,6 @@ Tag ihrer Entlassung soldberechtigt.
 genden Stunden werden bei der letzten Dienstleistung im Kalenderjahr vergütet; je
 acht Stunden oder ein Rest von mindestens zwei Stunden geben Anrecht auf einen
 Tagessold.
-5 Beurlaubte gemäss Artikel 10 und über das Wochenende Beurlaubte sind sold-
-
-berechtigt.
 
 2
 
@@ -143,6 +140,9 @@ Zivilschutzverordnung
 
 520.11
 
+5 Beurlaubte gemäss Artikel 10 und über das Wochenende Beurlaubte sind sold-
+
+berechtigt.
 6 Während des Urlaubs Entlassene sind bis und mit dem Tag des Urlaubsantritts
 
 soldberechtigt.
@@ -188,7 +188,12 @@ dem Einrücken ein schriftliches Gesuch um Verschiebung der Dienstleistung einre
 2 Die aufbietende Stelle entscheidet über das Gesuch.
 3 Solange das Gesuch nicht bewilligt ist, besteht die Einrückungspflicht weiter.
 
+3
+
+520.11
 Art. 10
+
+Bevölkerungs- und Zivilschutz
 
 Urlaub
 
@@ -197,22 +202,20 @@ Urlaub
 dem Einrücken ein schriftliches Gesuch um Urlaub einreichen. Das Gesuch ist zu
 begründen. Ein Anspruch auf Urlaub besteht nicht.
 2 Die aufbietende Stelle entscheidet über das Gesuch.
-
-3
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
 3 Über schriftliche Gesuche, die während des Dienstes eingereicht werden, entscheidet der Leiter des Dienstanlasses.
 
-Art. 11
+Art. 113
 
 Dienstleistungen zugunsten des Arbeitgebers
 
-Zugunsten des Arbeitgebers kann kein Schutzdienst geleistet werden; ausgenommen
-ist das hauptberufliche Personal der für den Zivilschutz zuständigen kantonalen und
-kommunalen Stellen.
+1 Schutzdienstpflichtige
+
+dürfen nicht zu Schutzdienstleistungen zugunsten ihres
+eigenen Arbeitgebers eingesetzt werden; ausgenommen ist der Einsatz des hauptberuflichen Personals der für den Zivilschutz zuständigen kantonalen und kommunalen Stellen.
+
+2 Im Rahmen von Einsätzen des Zivilschutzes zugunsten der Gemeinschaft dürfen
+
+Schutzdienstpflichtige in keinem Falle zugunsten ihres eigenen Arbeitgebers eingesetzt werden.
 Art. 12
 
 Dienst in der Zivilschutzverwaltung
@@ -243,6 +246,17 @@ Beschaffung, Verteilung und Eigentum
 
 für besondere Katastrophen und Notlagen, welche im Verantwortungsbereich des
 Bundes liegen, sowie für den Fall bewaffneter Konflikte, ist das Bundesamt zuständig. Es erlässt dazu Weisungen.
+3
+
+4
+
+Fassung gemäss Art. 15 der V vom 6. Juni 2008 über Einsätze des Zivilschutzes
+zugunsten der Gemeinschaft, in Kraft seit 1. Juli 2008 (SR 520.14).
+
+Zivilschutzverordnung
+
+520.11
+
 2 Die Kantone regeln die Verteilung des vom Bund beschafften Materials an die
 
 Gemeinden.
@@ -256,14 +270,7 @@ liegen.
 5 Das Bundesamt beschafft und verwaltet das Material gemäss Artikel 43 des Geset-
 
 zes, welches für Ausbildungszwecke den Kantonen ausgeliehen wird.
-
-4
-
-Zivilschutzverordnung
-
 Art. 15
-
-520.11
 
 Requisition
 
@@ -313,6 +320,11 @@ b.
 
 die Anzahl der Schutzplätze, für welche Ersatzbeiträge geleistet worden
 sind.
+5
+
+520.11
+
+Bevölkerungs- und Zivilschutz
 
 5 Übersteigen die anerkannten Mehrkosten des vorgeschriebenen Schutzraums fünf
 
@@ -328,11 +340,6 @@ erstellt werden. Dies gilt insbesondere für:
 a.
 
 Gebäude in besonders stark gefährdeten Gebieten, namentlich in dicht überbauten oder stark brandgefährdeten Gebieten;
-5
-
-520.11
-
-Bevölkerungs- und Zivilschutz
 
 b.
 
@@ -377,7 +384,14 @@ darin für die gesamte ständige Wohnbevölkerung Schutzplätze in Schutzräumen
 vorhanden sind, welche den Mindestanforderungen nach Artikel 37 entsprechen. Die
 vorhandenen Schutzplätze nach Artikel 17 Absatz 1 Buchstabe b werden nicht
 angerechnet. Das Bundesamt legt fest, welche weiteren Schutzplätze nicht angerechnet werden.
+
+6
+
+Zivilschutzverordnung
+
 Art. 21
+
+520.11
 
 Ersatzbeiträge
 (Art. 47 BZG)
@@ -389,13 +403,7 @@ vom Bund bei den für den Zivilschutz zuständigen Stellen der Kantone periodisc
 ermittelt werden.
 3 Die Kantone veröffentlichen jährlich die Höhe der Ersatzbeiträge.
 
-6
-
-Zivilschutzverordnung
-
 Art. 22
-
-520.11
 
 Verwendung der Ersatzbeiträge
 (Art. 47 BZG)
@@ -451,7 +459,13 @@ Verfügung rechtskräftig geworden ist.
 3 Ersatzbeitragsforderungen sind in jedem Fall 15 Jahre, nachdem deren Verfügung
 
 rechtskräftig geworden ist, verjährt.
+
+7
+
+520.11
 Art. 25
+
+Bevölkerungs- und Zivilschutz
 
 Projektgenehmigung
 
@@ -459,20 +473,12 @@ Projektgenehmigung
 2 Die Projektgenehmigung für Schutzräume in bundeseigenen Gebäuden sowie für
 
 die Kulturgüterschutzräume obliegt dem Bundesamt.
-
-7
-
-520.11
-
-Bevölkerungs- und Zivilschutz
-
 Art. 26
 
 Ausrüstung der Schutzräume
 (Art. 46 Abs. 1 BZG)
 
 1 Die Eigentümer und Eigentümerinnen haben unter Vorbehalt von Absatz 3 ihre
-
 Schutzräume mit dem für einen längeren Schutzraumaufenthalt erforderlichen
 Material auszurüsten.
 2 Die Ausrüstung der seit dem 1. Januar 1987 erstellten Schutzräume muss ab der
@@ -515,6 +521,9 @@ rungen nicht mehr entsprechen, bewilligen.
 2 Schutzräume, die den Mindestanforderungen entsprechen, können nach Vorgaben
 
 des Bundesamtes aufgehoben werden, sofern:
+
+8
+
 a.
 
 ein Umbau in bestehenden Gebäuden durch den Schutzraum unverhältnismässig erschwert oder verunmöglicht würde;
@@ -522,6 +531,10 @@ ein Umbau in bestehenden Gebäuden durch den Schutzraum unverhältnismässig ers
 b.
 
 der Schutzraum in einem stark gefährdeten Gebiet liegt.
+
+Zivilschutzverordnung
+
+520.11
 
 3 Werden
 
@@ -531,13 +544,6 @@ entsprechen, so sind die für deren Bau empfangenen Bundesbeiträge zurückzuers
 4 Das Bundesamt entscheidet über Aufhebungen von Schutzräumen in bundeseige-
 
 nen Gebäuden sowie von Kulturgüterschutzräumen.
-
-8
-
-Zivilschutzverordnung
-
-520.11
-
 5 Wird ein Schutzraum ohne Bewilligung aufgehoben, so setzt der Kanton dem
 
 Eigentümer eine angemessene Frist zur Wiederherstellung. Wird die Frist nicht
@@ -567,7 +573,7 @@ Spitäler und geschützte Sanitätsstellen bis zu einem Versorgungsgrad von höc
 3 In begründeten Fällen, namentlich wenn dies auf Grund der verwaltungsmässigen
 
 Gliederung des Kantons oder der topographischen oder logistischen Situation des
-Objekts nötig ist, kann der Bund finanzielle Leistungen auch bei einem Versorgungsgrad von über 0,8 Prozent erbringen.3
+Objekts nötig ist, kann der Bund finanzielle Leistungen auch bei einem Versorgungsgrad von über 0,8 Prozent erbringen.4
 Art. 32
 
 Kombinierte Schutzanlagen für Kantonsregierungen
@@ -582,17 +588,9 @@ Projektgenehmigung
 1 Die Kantone prüfen das Projekt und reichen beim Bundesamt mit dem Gesuch zur
 
 Genehmigung gleichzeitig das Gesuch um Übernahme der Mehrkosten ein.
-2 Das Bundesamt genehmigt die Projekte für Neubauten, Erneuerungen, Änderun-
 
-gen, Umnutzungen oder Aufhebungen von Schutzanlagen.
-3 Es kann die Mehrkosten nur teilweise bewilligen oder deren Übernahme ganz
+4
 
-verweigern, wenn:
-a.
-3
-
-das Gesuch um Übernahme der Mehrkosten unrichtige oder unvollständige
-Angaben enthält;
 Eingefügt durch Art. 15 der V vom 27. April 2005 über den Koordinierten Sanitätsdienst,
 in Kraft seit 1. Juni 2005 (SR 501.31).
 
@@ -601,6 +599,17 @@ in Kraft seit 1. Juni 2005 (SR 501.31).
 520.11
 
 Bevölkerungs- und Zivilschutz
+
+2 Das Bundesamt genehmigt die Projekte für Neubauten, Erneuerungen, Änderun-
+
+gen, Umnutzungen oder Aufhebungen von Schutzanlagen.
+3 Es kann die Mehrkosten nur teilweise bewilligen oder deren Übernahme ganz
+
+verweigern, wenn:
+a.
+
+das Gesuch um Übernahme der Mehrkosten unrichtige oder unvollständige
+Angaben enthält;
 
 b.
 
@@ -615,7 +624,7 @@ d.
 
 Bedingungen und Auflagen nicht eingehalten worden sind; die Nichteinhaltung muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 und 5 ...4
+4 und 5 ...5
 6 Der Anspruch auf Übernahme der Mehrkosten durch den Bund ist verwirkt, wenn
 
 die Realisierung des Bauvorhabens nicht innerhalb von zwei Jahren seit der Zusicherung der Kostenübernahme begonnen wird.
@@ -656,11 +665,19 @@ Betriebsbereitschaft der Schutzanlagen für den Fall bewaffneter Konflikte fest.
 die periodische Anlagekontrolle Mängel, so kann die Ausrichtung des
 Pauschalbeitrags bis zur Behebung der Mängel ausgesetzt werden.
 
-3 Das Bundesamt kann den Pauschalbeitrag verweigern, wenn:
-
-4
+5
 
 10
+
+Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+Zivilschutzverordnung
+
+520.11
+
+3 Das Bundesamt kann den Pauschalbeitrag verweigern, wenn:
 
 a.
 
@@ -671,20 +688,12 @@ b.
 die Eigentümer und Eigentümerinnen ihren Verpflichtungen nach Artikel 38
 nicht nachkommen;
 
-Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-
-Zivilschutzverordnung
-
 c.
-
-520.11
 
 Bedingungen und Auflagen nicht eingehalten werden; die Nichteinhaltung
 muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-4 und 5 ...5
+4 und 5 …6
 
 3. Abschnitt: Gemeinsame Bestimmungen
 Art. 37
@@ -729,7 +738,7 @@ Schutzbauten dürfen nur so weit zivilschutzfremd genutzt werden, als sie späte
 unmittelbar nach einem Entscheid zur Verstärkung des Bevölkerungsschutzes im
 Hinblick auf einen bewaffneten Konflikt betriebsbereit gemacht werden können.
 
-5
+6
 
 Aufgehoben durch Ziff. II 41 der V vom 8. Nov. 2006 über die Anpassung von
 Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
@@ -774,39 +783,39 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-6
 7
 8
 9
 10
 11
+12
 
 12
 
 a.
 
-die Zivilschutzverordnung vom 19. Oktober 19946;
+die Zivilschutzverordnung vom 19. Oktober 19947;
 
 b.
 
-die Verordnung vom 29. November 19967 über die Personalreserve im
+die Verordnung vom 29. November 19968 über die Personalreserve im
 Zivilschutz;
 
 c.
 
-die Verordnung vom 19. Oktober 19948 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
+die Verordnung vom 19. Oktober 19949 über die Pauschalierung von Bundesbeiträgen im Zivilschutz;
 
 d.
 
-die Schutzbautenverordnung vom 27. November 19789;
+die Schutzbautenverordnung vom 27. November 197810;
 
 e.
 
-die Verordnung vom 19. Oktober 199410 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
+die Verordnung vom 19. Oktober 199411 über Schutzumfang und Schutzgrad der Zivilschutzbauten;
 
 f.
 
-die Verordnung vom 19. Oktober 199411 über die Funktionsstufen und Soldansätze im Zivilschutz;
+die Verordnung vom 19. Oktober 199412 über die Funktionsstufen und Soldansätze im Zivilschutz;
 
 [AS 1994 2646, 1997 2779 Ziff. II 33 2833 Art. 67, 1998 2677, 1999 4 Art. 28 Abs. 1,
 2002 723 Anhang 2 Ziff. 6]
@@ -822,15 +831,15 @@ Zivilschutzverordnung
 
 g.
 
-die Verordnung vom 19. Oktober 199412 über das Kontrollwesen im Zivilschutz;
+die Verordnung vom 19. Oktober 199413 über das Kontrollwesen im Zivilschutz;
 
 h.
 
-die Verordnung vom 19. Oktober 199413 über die Befreiung von der Schutzdienstleistung;
+die Verordnung vom 19. Oktober 199414 über die Befreiung von der Schutzdienstleistung;
 
 i.
 
-die Verordnung vom 19. Oktober 199414 über die Materialliste des Zivilschutzes.
+die Verordnung vom 19. Oktober 199415 über die Materialliste des Zivilschutzes.
 
 Art. 43
 
@@ -838,9 +847,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-12
 13
 14
+15
 
 [AS 1994 2688, 1998 2678]
 [AS 1994 2741, 1995 787, 1998 220]
