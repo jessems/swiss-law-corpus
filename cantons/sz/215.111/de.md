@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "215.111"
 title: "Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/82181/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16673"
 format: "pdf-layout"
 ---
@@ -35,22 +35,22 @@ Der Regierungsrat:
 - b) entscheidet über den Rückkauf einer Konzession (§ 20 VBNU);
 - c) erklärt, ob der Kanton das Heimfallsrecht (§ 21 VBNU) beanspruchen will.
 
-###### § 3 Justizdepartement
+###### § 3[^3] Volkswirtschaftsdepartement
 
-Das Justizdepartement:
+Das Volkswirtschaftsdepartement:
 
 - a) erlässt kantonale Nutzungspläne (§ 31 VBNU);
 - b) erteilt die Rahmenkonzession (§ 35 VBNU).
 
-###### § 4 Amt für Raumplanung
+###### § 4[^4] Amt für Raumentwicklung
 
-<sup>1</sup> Das Amt für Raumplanung:
+<sup>1</sup> Das Amt für Raumentwicklung:
 
 - a) erteilt die Konzession oder die Bewilligung für die Nutzung des Bergregals oder des Untergrundes;
 - b) erteilt das Enteignungsrecht (§ 11 VBNU);
 - c) ist Aufsichtsbehörde im Sinne von § 37 VBNU.
 
-<sup>2</sup> Das Amt für Raumplanung ist im Übrigen in den weiteren Belangen zuständig, in denen nicht eine andere Instanz hiefür bezeichnet ist.
+<sup>2</sup> Das Amt für Raumentwicklung ist im Übrigen in den weiteren Belangen zuständig, in denen nicht eine andere Instanz hiefür bezeichnet ist.
 
 # III. Verfahren und Koordination
 
@@ -99,53 +99,53 @@ Das Justizdepartement:
 
 Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
-###### § 9 2. Einreichung
+###### § 9[^5] 2. Einreichung
 
 <sup>1</sup> Das Gesuch für die Nutzung des Bergregals oder des Untergrundes ist der Standortgemeinde einzureichen.
 
-<sup>2</sup> Diese entscheidet nach Anhören des Amtes für Raumplanung, ob für das Vorhaben ein kommunales Nutzungsplanverfahren erforderlich ist.
+<sup>2</sup> Diese entscheidet nach Anhören des Amtes für Raumentwicklung, ob für das Vorhaben ein kommunales Nutzungsplanverfahren erforderlich ist.
 
 <sup>3</sup> Die Standortgemeinde leitet das Gesuch mit einer ersten Stellungnahme an die zuständige Behörde weiter, wenn weder ein kommunales Nutzungsplan- noch ein Baubewilligungsverfahren erforderlich ist oder wenn der Erlass eines kantonalen Nutzungsplanes verlangt wird.
 
-###### § 10 3. Auflage und Publikation
+###### § 10[^6] 3. Auflage und Publikation
 
 <sup>1</sup> Das Gesuch für die Nutzung des Bergregals oder des Untergrundes wird gleichzeitig und am gleichen Ort mit dem Nutzungsplanentwurf oder dem Baugesuch von der dafür zuständigen Behörde öffentlich aufgelegt. Die Auflagedauer richtet sich nach dem massgebenden Verfahren (§ 34 VBNU).
 
 <sup>2</sup> Gleichzeitig mit der Publikation des Nutzungsplanentwurfes oder des Baugesuches wird die Auflage des Gesuchs für die Nutzung des Bergregals oder des Untergrundes gesondert im Amtsblatt publiziert. Diese Publikation muss auf die Einsprachemöglichkeit hinweisen und die zuständige Behörde bezeichnen, bei welcher eine allfällige Einsprache einzureichen ist.
 
-<sup>3</sup> Ist für das Konzessions- oder Bewilligungsgesuch kein Baubewilligungsverfahren erforderlich, so legt das Amt für Raumplanung das Konzessions- oder Bewilligungsgesuch während 20 Tagen öffentlich auf und gibt die Auflage im Amtsblatt bekannt.
+<sup>3</sup> Ist für das Konzessions- oder Bewilligungsgesuch kein Baubewilligungsverfahren erforderlich, so legt das Amt für Raumentwicklung das Konzessions- oder Bewilligungsgesuch während 20 Tagen öffentlich auf und gibt die Auflage im Amtsblatt bekannt.
 
 ###### § 11 4. Einsprache
 
-<sup>1</sup> Gegen das Rahmenkonzessionsgesuch kann während der Auflagefrist bei der für den Erlass des Nutzungsplanes zuständigen Behörde Einsprache erhoben werden. Wird das Rahmenkonzessionsgesuch zusammen mit einem kantonalen Nutzungsplan aufgelegt, richtet sich die Einsprachebefugnis nach § 11 des Planungs- und Baugesetzes.[^3] Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des Planungs- und Baugesetzes.[^4]
+<sup>1</sup> Gegen das Rahmenkonzessionsgesuch kann während der Auflagefrist bei der für den Erlass des Nutzungsplanes zuständigen Behörde Einsprache erhoben werden. Wird das Rahmenkonzessionsgesuch zusammen mit einem kantonalen Nutzungsplan aufgelegt, richtet sich die Einsprachebefugnis nach § 11 des Planungs- und Baugesetzes.[^7] Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des Planungs- und Baugesetzes.[^8]
 
-<sup>2</sup> Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege[^5] bei der für das massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche Einsprachen nach Massgabe der Zivilprozessordnung[^6] beim zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
+<sup>2</sup> Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege[^9] bei der für das massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche Einsprachen nach Massgabe der Zivilprozessordnung[^10] beim zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
 
 <sup>3</sup> Die für die Erteilung der Rahmenkonzession, der Konzession oder der Bewilligung zuständige Behörde beurteilt öffentlich-rechtliche Einsprachen gegen das Gesuch für die Nutzung des Bergregals oder des Untergrundes, der Einzelrichter im beschleunigten Verfahren privatrechtliche Einsprachen gegen das Konzessions- oder Bewilligungsgesuch.
 
-###### § 12 5. Koordination – a) Grundsatz
+###### § 12[^11] 5. Koordination – a) Grundsatz
 
-<sup>1</sup> Im kantonalen Nutzungsplanverfahren ist das Justizdepartement, im kommunalen Nutzungsplanverfahren der Gemeinderat für die Koordination nach den Grundsätzen von §§ 13-15 verantwortlich.
+<sup>1</sup> Im kantonalen Nutzungsplanverfahren ist das Volkswirtschaftsdepartement, im kommunalen Nutzungsplanverfahren der Gemeinderat für die Koordination nach den Grundsätzen von §§ 13-15 verantwortlich.
 
-<sup>2</sup> Ist für die konzessions- oder bewilligungspflichtige Tätigkeit gleichzeitig ein Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes[^7] und der Vollzugsverordnung zum Planungs- und Baugesetz.[^8]
+<sup>2</sup> Ist für die konzessions- oder bewilligungspflichtige Tätigkeit gleichzeitig ein Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes[^12] und der Vollzugsverordnung zum Planungs- und Baugesetz.[^13]
 
-<sup>3</sup> Ist kein Baubewilligungsverfahren erforderlich, so koordiniert das Amt für Raumplanung nach den Grundsätzen von §§ 13-15.
+<sup>3</sup> Ist kein Baubewilligungsverfahren erforderlich, so koordiniert das Amt für Raumentwicklung nach den Grundsätzen von §§ 13-15.
 
-###### § 13 b) Verfahren
+###### § 13[^14] b) Verfahren
 
 <sup>1</sup> Bedarf das Vorhaben zur Nutzung des Bergregals oder des Untergrundes der Bewilligung oder Zustimmung weiterer Instanzen des Bundes, Kantons, Bezirkes oder der Gemeinde, so leitet die koordinierende Behörde das Gesuch zusammen mit allfälligen Einsprachen und der Stellungnahme der Gesuchsteller zu diesen an die zuständigen Instanzen weiter. Die koordinierende Behörde sorgt für eine beförderliche und koordinierte Behandlung des Gesuchs durch sämtliche zuständigen Instanzen. Diese stellen ihre Verfügung oder Stellungnahme der koordinierenden Behörde zur Eröffnung an die Parteien zu.
 
-<sup>2</sup> Im kommunalen Nutzungsplanverfahren leitet der Gemeinderat die gegen das Rahmenkonzessionsgesuch erhobenen Einsprachen an das Justizdepartement weiter.
+<sup>2</sup> Im kommunalen Nutzungsplanverfahren leitet der Gemeinderat die gegen das Rahmenkonzessionsgesuch erhobenen Einsprachen an das Volkswirtschaftsdepartement weiter.
 
 <sup>3</sup> Die koordinierende Behörde berücksichtigt bei ihren Entscheiden die Entscheide der anderen zuständigen Instanzen.
 
-###### § 14 c) Entscheid
+###### § 14[^15] c) Entscheid
 
 <sup>1</sup> Über das Gesuch für die Nutzung des Bergregals oder des Untergrundes und allfällige öffentlich-rechtliche Einsprachen entscheidet die zuständige Behörde gleichzeitig.
 
-<sup>2</sup> Im kantonalen Nutzungsplanverfahren entscheidet das Justizdepartement gleichzeitig über das Rahmenkonzessionsgesuch und die dagegen erhobenen Einsprachen sowie über den Erlass des Nutzungsplanes und allfällige Einsprachen.
+<sup>2</sup> Im kantonalen Nutzungsplanverfahren entscheidet das Volkswirtschaftsdepartement gleichzeitig über das Rahmenkonzessionsgesuch und die dagegen erhobenen Einsprachen sowie über den Erlass des Nutzungsplanes und allfällige Einsprachen.
 
-<sup>3</sup> Im kommunalen Nutzungsplanverfahren stellt das Justizdepartement seinen Entscheid über das Rahmenkonzessionsgesuch zusammen mit einem allfälligen Einspracheentscheid dem Gemeinderat zur Eröffnung an die Parteien zu.
+<sup>3</sup> Im kommunalen Nutzungsplanverfahren stellt das Volkswirtschaftsdepartement seinen Entscheid über das Rahmenkonzessionsgesuch zusammen mit einem allfälligen Einspracheentscheid dem Gemeinderat zur Eröffnung an die Parteien zu.
 
 ###### § 15 d) Eröffnung
 
@@ -153,7 +153,7 @@ Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
 <sup>2</sup> Sämtliche Entscheide sind den Parteien gleichzeitig zuzustellen.
 
-<sup>3</sup> Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^9] Beschwerde erhoben werden.
+<sup>3</sup> Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^16] Beschwerde erhoben werden.
 
 ###### § 16 6. Publikation des Entscheides
 
@@ -197,7 +197,7 @@ Mit der Eröffnung ist die Erteilung der Rahmenkonzession oder der Konzession im
 
 ###### § 20 1. Gebühren
 
-Für die Festsetzung der Gebühren ist die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^10] massgebend.
+Für die Festsetzung der Gebühren ist die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^17] massgebend.
 
 ###### § 21 2. Einmalige Abgabe
 
@@ -218,25 +218,34 @@ Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von § 43
 
 # V. Schluss- und Übergangsbestimmungen
 
-###### § 23 1. Geplante und bestehende Nutzungen
+###### § 23[^18] 1. Geplante und bestehende Nutzungen
 
-<sup>1</sup> Ist bei Inkrafttreten dieser Verordnung das Verfahren für den Erlass eines kantonalen oder kommunalen Nutzungsplanes bereits eingeleitet oder abgeschlossen, so ist das Rahmenkonzessionsgesuch direkt beim Justizdepartement einzureichen.
+<sup>1</sup> Ist bei Inkrafttreten dieser Verordnung das Verfahren für den Erlass eines kantonalen oder kommunalen Nutzungsplanes bereits eingeleitet oder abgeschlossen, so ist das Rahmenkonzessionsgesuch direkt beim Volkswirtschaftsdepartement einzureichen.
 
-<sup>2</sup> Das Konzessions- oder Bewilligungsgesuch für eine bereits bestehende Nutzung des Bergregals oder des Untergrundes ist beim Amt für Raumplanung einzureichen.
+<sup>2</sup> Das Konzessions- oder Bewilligungsgesuch für eine bereits bestehende Nutzung des Bergregals oder des Untergrundes ist beim Amt für Raumentwicklung einzureichen.
 
 ###### § 24 2. Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2000 in Kraft.[^19]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2000 846.
+[^1]: GS 19-615 mit Änderung vom 18. Juni 2008 (VVzPBG, GS 22-19b).
 [^2]: SRSZ 215.110.
-[^3]: SRSZ 400.100.
-[^4]: SRSZ 400.100.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 232.110.
+[^3]: Fassung vom 18. Juni 2008.
+[^4]: Fassung vom 18. Juni 2008.
+[^5]: Abs. 2 in der Fassung vom 18. Juni 2008.
+[^6]: Abs. 3 in der Fassung vom 18. Juni 2008.
 [^7]: SRSZ 400.100.
-[^8]: SRSZ 400.111.
+[^8]: SRSZ 400.100.
 [^9]: SRSZ 234.110.
-[^10]: SRSZ 173.111.
+[^10]: SRSZ 232.110.
+[^11]: Abs. 1 und 3 in der Fassung vom 18. Juni 2008.
+[^12]: SRSZ 400.100.
+[^13]: SRSZ 400.111.
+[^14]: Abs. 2 in der Fassung vom 18. Juni 2008.
+[^15]: Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
+[^16]: SRSZ 234.110.
+[^17]: SRSZ 173.111.
+[^18]: Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
+[^19]: Abl 2000 851; Änderung vom 18. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
