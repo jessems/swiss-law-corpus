@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Verordnung vom 2. November 1994 über den Wasserbau (Wasserbauverordnung, WBV)"
 short: "WBV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 721.100.1
 
 (Wasserbauverordnung, WBV)
-vom 2. November 1994 (Stand am 1. Januar 2008)
+vom 2. November 1994 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 21. Juni 19911 über den Wasserbau
@@ -107,7 +107,8 @@ Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 2 ausnahms
 
 a.
 
-Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich gefährdeten Gebieten erforderlich sind;
+Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich
+gefährdeten Gebieten erforderlich sind;
 
 b.
 
@@ -145,8 +146,8 @@ Kanton ausgehandelt.
 
 2
 
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan.
-2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 Wasserbauverordnung
 
@@ -534,8 +535,15 @@ c.
 
 die Erstellung der Abrechnung über die Abgeltungen und Finanzhilfen.
 
+Art. 20a22
+
+Geoinformation
+
+Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200823 als Fachstelle des Bundes bezeichnet ist.
+
 2. Abschnitt: Vollzug durch die Kantone
-Art. 2122
+Art. 2124
 
 Gefahrengebiete und Raumbedarf der Gewässer
 
@@ -568,7 +576,24 @@ Art. 25
 
 Ausführungsbestimmungen
 
-Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Gesetzes.
+Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach
+Inkrafttreten des Gesetzes.
+
+22
+23
+24
+
+8
+
+Eingefügt durch Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (SR 510.620).
+SR 510.620
+Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998,
+in Kraft seit 1. Jan. 1999 (SR 814.201).
+
+Wasserbauverordnung
+
+721.100.1
 
 4. Kapitel: Grundlagenbeschaffung
 Art. 26
@@ -578,23 +603,11 @@ Grundlagenbeschaffung durch den Bund
 1 Das Bundesamt führt die Erhebungen durch über die Belange des Hochwasser-
 
 schutzes. Insbesondere nimmt es Profile an Gewässern auf.
-
-22
-
-8
-
-Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (SR 814.201).
-
-Wasserbauverordnung
-
-721.100.1
-
 2 Das Bundesamt erhebt die hydrologischen Grundlagen; es errichtet und betreibt die
 
 dazu erforderlichen Messstationen. Es kann hydrologische Arbeiten für Behörden,
 Gesellschaften und Private gegen Verrechnung der Kosten vornehmen, soweit dies
-der Geschäftsgang erlaubt.23
+der Geschäftsgang erlaubt.25
 3 Das Bundesamt koordiniert die Inventare der Kantone über Bauten und Anlagen,
 
 welche für die Hochwassersicherheit von Bedeutung sind.
@@ -635,34 +648,40 @@ ein und betreiben sie.
 2 Sie berücksichtigen die vom Bund erhobenen Grundlagen und seine technischen
 
 Richtlinien.
-3 Sie stellen die Daten den Fachstellen des Bundes zur Verfügung.
+3 Sie stellen die Daten dem Bundesamt auf Verlangen zur Verfügung und machen
+
+sie der Öffentlichkeit in geeigneter Form zugänglich.26
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 8. März 187924 zum Bundesgesetz vom 22. Juni
+Die Vollziehungsverordnung vom 8. März 187927 zum Bundesgesetz vom 22. Juni
 1877 betreffend die Wasserbaupolizei im Hochgebirge wird aufgehoben.
+25
+
+26
+
+Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(SR 172.217.1).
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (SR 510.620).
+
+9
+
+721.100.1
 Art. 29
+
+Öffentliche Werke
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 1994 in Kraft.
 
-23
-
-24
-
-Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1).
-[BS 4 935; AS 1985 685 Ziff. I 7, 1979 3 Anhang Ziff. 2]
-
-9
-
-721.100.1
+27
 
 10
 
-Öffentliche Werke
+[BS 4 935; AS 1985 685 Ziff. I 7, 1979 3 Anhang Ziff. 2]
