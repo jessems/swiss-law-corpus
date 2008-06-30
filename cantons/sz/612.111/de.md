@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82759/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Schulbetriebspool
 Dem Schulträger steht für alle mit der Schule zusammenhängenden betrieblichen Aufgaben ein Schulbetriebspool zur Verfügung. Der Pool umfasst höchstens eine Lektion pro Klasse und pro Schulträger einen Sockel von vier Lektionen.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -165,12 +165,12 @@ II. Nebenbeschäftigung
 
 Unerlaubte Nebenbeschäftigung
 
-1
 Die Lehrperson darf keine Nebenbeschäftigung ausüben, die mit der Erfüllung
 des schulischen Gesamtauftrages nicht vereinbart werden kann.
 2
 Unvereinbar ist insbesondere eine Nebenbeschäftigung, welche die Vertrauenswürdigkeit und Vorbildwirkung der Lehrperson in ihrer schulischen Tätigkeit
 beeinträchtigen kann.
+1
 
 § 10
 
@@ -189,7 +189,7 @@ Die Nebenbeschäftigung kann bewilligt werden, wenn der ordentliche Schulbetrieb
 Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der
 Lehrperson ein besoldeter Urlaub von höchstens 15 Tagen pro Schuljahr gewährt
 werden.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -288,14 +288,14 @@ der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind
 damit abgegolten.
 1
 
-§ 17
+§ 17 6
 
 c) Vertrag
 
 Die Schulträger haben mit den Stellvertretern einen öffentlich-rechtlichen
 Vertrag abzuschliessen. Bei Langzeitstellvertretungen muss sich der Arbeitsvertrag darüber aussprechen, ob die Lehrperson im Monatslohn oder nach Lektionenansatz entschädigt wird. Fehlt hierzu eine Vereinbarung, so erfolgt die Entschädigung nach dem Lektionenansatz.
 2
-Ein Vertragsexemplar ist dem Erziehungsdepartement einzureichen. Werden die
+Ein Vertragsexemplar ist dem Bildungsdepartement einzureichen. Werden die
 Personal- und Besoldungsvorschriften nicht eingehalten, können die Beitragsleistungen gekürzt oder verweigert werden.
 1
 
@@ -306,7 +306,7 @@ Besoldung der Lehrpersonen, die nicht auf der ihrem Ausbildungsabschluss entspre
 Lehrpersonen, die in einer Schulart unterrichten, für die sie den erforderlichen
 Ausbildungsabschluss nicht besitzen, erhalten eine Besoldungszulage, die 50 %
 der Differenz zwischen den Besoldungen der beiden Schularten entspricht.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -364,7 +364,7 @@ wird, entspricht der Besoldung für eine Lektion gemäss Jahresbesoldung nach
 2
 Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
 
-§ 23 6
+§ 23 7
 
 Treueprämie
 
@@ -380,7 +380,7 @@ massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 6
 
 612.111
-§ 24 7
+§ 24 8
 
 Familienzulage
 a) Voraussetzungen
@@ -397,7 +397,7 @@ Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge
 voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr
 betragen.
 
-§ 25 8
+§ 25 9
 
 b) Höhe
 
@@ -405,7 +405,7 @@ Die Familienzulage beträgt:
 a) Fr. 170.- pro Monat, wenn die Lehrperson mindestens ein halbes Pensum
 während eines Semesters unterrichtet;
 b) Fr. 85.- pro Monat bei einem tieferen Pensum.
-§ 26 9
+§ 26 10
 
 c) Anspruchskonkurrenz
 
@@ -424,7 +424,7 @@ erhält jedoch maximal Fr. 170.-- pro Monat. Die Schulträger richten die Famili
 Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die
 Familienzulagen.
 
-§ 27 10
+§ 27 11
 
 Unfallversicherung
 
@@ -439,7 +439,7 @@ von Nichtberufsunfällen können teilweise auf die Lehrpersonen überwälzt werd
 Leistung im Todesfall
 
 Stirbt eine Lehrperson, wird die Besoldung mit den Zulagen für den Sterbemonat und die zwei nachfolgenden Monate ausgerichtet.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -467,7 +467,7 @@ Krankheit oder Unfall während der Schulferien
 
 Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 als Ferientage geltend gemacht werden.
-§ 31 11
+§ 31 12
 
 Lohnfortzahlung bei Krankheit und Unfall
 
@@ -489,7 +489,7 @@ dem Schulträger zu. Dieser kann verlangen, dass ihm Leistungen der Sozialversic
 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die
 Anstellungsbehörde den Anspruch kürzen.
 
-§ 31a 12
+§ 31a 13
 
 Teil- und volle Arbeitsleistungen
 
@@ -504,7 +504,7 @@ In Härtefällen kann die Anstellungsbehörde die Anspruchsfrist verlängern.
 8
 
 612.111
-§ 32 13
+§ 32 14
 
 Mutterschaftsurlaub
 
@@ -564,7 +564,7 @@ zusammen länger als 15 Unterrichtstage gedauert hat;
 c) die übrigen Abwesenheiten nach § 33 Buchstabe d bis g während des Schuljahres zusammen länger als zehn Unerrichtstage gedauert haben.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
@@ -595,10 +595,10 @@ Aufhebung und Änderung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften
 über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom
-25. Februar 196914 aufgehoben.
+25. Februar 196915 aufgehoben.
 2
 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die
-Volksschulen (Volksschul-Statut) vom 18. Februar 197415 wird wie folgt geändert:
+Volksschulen (Volksschul-Statut) vom 18. Februar 197416 wird wie folgt geändert:
 1
 
 §3
@@ -635,7 +635,7 @@ Inkrafttreten
 1
 Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21
 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr
-2003/2004 (1. August 2003) in Kraft.16
+2003/2004 (1. August 2003) in Kraft.17
 2
 Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
@@ -674,7 +674,7 @@ Lehramt
 − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren
 Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
 in der Real- und/oder Werkschule vorweisen.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
 
@@ -703,8 +703,8 @@ in der Sekundarschule vorweisen.
 1
 GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004
 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom
-7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105) und vom 4. Dezember
-2007 (GS 21-156).
+7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007
+(GS 21-156) und vom 17. Juni 2008 (GS 22-22x).
 2
 SRSZ 612.110.
 3
@@ -714,31 +714,33 @@ Neu eingefügt am 14. Juni 2006.
 5
 Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
 6
-Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
+Abs. 2 in der Fassung vom 17. Juni 2008.
 7
-Abs. 1 in der Fassung vom 4. Dezember 2007.
+Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
 8
-Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+Abs. 1 in der Fassung vom 4. Dezember 2007.
 9
-Fassung vom 4. Dezember 2007; Abs. 4 neu.
+Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
 10
-Abs. 2 in der Fassung vom 4. Dezember 2007.
+Fassung vom 4. Dezember 2007; Abs. 4 neu.
 11
-Fassung vom 4. Dezember 2007.
+Abs. 2 in der Fassung vom 4. Dezember 2007.
 12
-Neu eingefügt am 4. Dezember 2007.
+Fassung vom 4. Dezember 2007.
 13
+Neu eingefügt am 4. Dezember 2007.
+14
 Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember
 2006.
-14
-GS 15-591.
 15
-SRSZ 611.211.
+GS 15-591.
 16
+SRSZ 611.211.
+17
 Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember
 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9.
 August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006
-(Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218) und vom 4. Dezember 2007 am 1. Januar
-2008 (Abl 2007 2368).
+(Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008
+(Abl 2007 2368) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
 
 12
