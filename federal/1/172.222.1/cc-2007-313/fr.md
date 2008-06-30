@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
 title: "Loi fédérale du 20 décembre 2006 régissant la Caisse fédérale de pensions (Loi relative à Publica, LPublica)"
 short: "LPublica"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la Caisse fédérale de pensions∗
 172.222.1
 
 (Loi relative à PUBLICA, LPUBLICA)
-du 20 décembre 2006 (Etat le 1er mai 2007)
+du 20 décembre 2006 (Etat le 1er juillet 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 113, al. 1, et 173, al. 2, de la Constitution1,
@@ -413,7 +413,8 @@ de rentes (art. 24, al. 1), en fonction de leur part dans la fortune globale de 
 caisses de prévoyance.
 3 L’organe paritaire de chaque caisse de prévoyance détermine l’affectation des
 
-revenus dont la caisse dispose après alimentation de ses provisions et réserves réglementaires.
+revenus dont la caisse dispose après alimentation de ses provisions et réserves
+réglementaires.
 Art. 16
 
 Bilan
@@ -703,8 +704,8 @@ La modification du droit en vigueur est réglée en annexe.
 
 10
 
-RS 172.222.0
-RS 172.222.0
+[RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
+[RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821]
 
 Loi relative à PUBLICA
 
@@ -717,13 +718,14 @@ Entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:
-art. 26 ainsi qu’annexe (art. 32e, al. 3, et 41a, al. 1, LPers): le 1er mai 200718
-les autres dispositions: ultérieurement
+Date de l’entrée en vigueur: 1er juillet 200818
+art. 26 ainsi qu’annexe (art. 32e, al. 3, et 41a, al. 1, LPers): 1er mai 200719
 
 18
+19
 
-ACF du 2 mai 2007 (RO 2007 2249)
+O du 7 déc. 2007 (RO 2008 577).
+ACF du 2 mai 2007 (RO 2007 2249).
 
 11
 
@@ -735,16 +737,17 @@ Annexe
 (art. 28)
 
 Modification du droit en vigueur
-La loi du 24 mars 2000 sur le personnel de la Confédération19 est modifiée comme
+La loi du 24 mars 2000 sur le personnel de la Confédération20 est modifiée comme
 suit:
 Titre suivant l’art. 32
-...
-Art. 32a à 32m
-...
-Art. 41a
-...
 
-19
+…
+Art. 32a à 32m
+…
+Art. 41a
+…
+
+20
 
 12
 

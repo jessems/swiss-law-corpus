@@ -4,8 +4,8 @@ sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
 title: "Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des Bundes (Publica-Gesetz)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 172.222.1
 
 (PUBLICA-Gesetz)
-vom 20. Dezember 2006 (Stand am 1. Mai 2007)
+vom 20. Dezember 2006 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 113 Absatz 1 und 173 Absatz 2 der Bundesverfassung1,
@@ -157,7 +157,8 @@ Vorsorgewerk bilden.
 3 Vorsorgewerke
 
 können auch gebildet oder weitergeführt werden, wenn einem
-Arbeitgeber nur Rentenbeziehende zugeordnet sind. Will ein angeschlossener Arbeitgeber ein Vorsorgewerk ohne Arbeitnehmende weiterführen, so ist ein neuer
+Arbeitgeber nur Rentenbeziehende zugeordnet sind. Will ein angeschlossener
+Arbeitgeber ein Vorsorgewerk ohne Arbeitnehmende weiterführen, so ist ein neuer
 Anschlussvertrag abzuschliessen.
 Art. 8
 
@@ -352,9 +353,11 @@ Arbeitgeber zusammen. Sie wählt die Vertretung der Arbeitnehmenden in die Kasse
 2 Sie kann zu allen Belangen von PUBLICA Anträge an die Kassenkommission
 
 stellen.
-3 Sie wird jährlich von der Kassenkommission und der Direktion über den Ge-
+3 Sie
 
-schäftsverlauf von PUBLICA orientiert.
+wird jährlich von der Kassenkommission und der Direktion über den
+Geschäftsverlauf von PUBLICA orientiert.
+
 4 Die Delegiertenversammlung hat 80 Mitglieder. Die Anzahl der Delegierten pro
 
 Vorsorgewerk richtet sich nach dem Anteil des Deckungskapitals der einzelnen
@@ -404,9 +407,11 @@ Art. 16
 
 Bilanzierung
 
-1 PUBLICA führt die Vorsorgwerke nach dem Grundsatz der Bilanzierung in ge-
+1 PUBLICA
 
-schlossener Kasse.
+führt die Vorsorgwerke nach dem Grundsatz der Bilanzierung in
+geschlossener Kasse.
+
 2 Vom Grundsatz der Bilanzierung in geschlossener Kasse kann ein einzelnes Vor-
 
 sorgewerk abweichen, wenn der Bund, ein Kanton oder eine Gemeinde die Garantie
@@ -423,6 +428,14 @@ nach Arbeitgebern getrennt Rechnung führen. Die Arbeitgeber tragen die Mehrkost
 
 zugeordnet.
 
+5. Abschnitt: Übergangsbestimmungen
+Art. 18
+
+Übergang der Vorsorgeverhältnisse
+
+1 Die Freizügigkeitsleistung nach dem FZG11 wird den Versicherten auf den Zeit-
+
+punkt des Inkrafttretens dieses Gesetzes als Einmaleinlage gutgeschrieben.
 10
 
 6
@@ -433,14 +446,6 @@ PUBLICA-Gesetz
 
 172.222.1
 
-5. Abschnitt: Übergangsbestimmungen
-Art. 18
-
-Übergang der Vorsorgeverhältnisse
-
-1 Die Freizügigkeitsleistung nach dem FZG11 wird den Versicherten auf den Zeit-
-
-punkt des Inkrafttretens dieses Gesetzes als Einmaleinlage gutgeschrieben.
 2 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird für PUBLICA und jedes
 
 Vorsorgewerk je eine Eröffnungsbilanz erstellt. Diese gibt Auskunft über die Vermögenswerte, Verpflichtungen, Reserven und Rückstellungen sowie die freien
@@ -480,6 +485,9 @@ wenn die Bezahlung für die betreffende Organisation eine schwerwiegende finanzi
 rend der Geltungsdauer der PKB-Statuten kein eingefrorener Fehlbetragsanteil
 festgelegt wurde, schulden über den beim Austritt gestützt auf Artikel 59 Absatz 3
 der PKB-Statuten berechneten und fällig gewordenen Fehlbetrag hinaus keinen
+zusätzlichen Fehlbetrag. Vorbehalten bleiben spezialrechtliche Normen, welche die
+Übernahme des fehlenden Deckungskapitals durch den Arbeitgeber vorsehen.
+
 11
 12
 13
@@ -491,12 +499,9 @@ SR 831.42
 7
 
 172.222.1
+Art. 20
 
 Bundespersonal
-
-zusätzlichen Fehlbetrag. Vorbehalten bleiben spezialrechtliche Normen, welche die
-Übernahme des fehlenden Deckungskapitals durch den Arbeitgeber vorsehen.
-Art. 20
 
 Begleichung und Verzinsung der Fehlbetragsschulden
 
@@ -552,6 +557,7 @@ Tragweite gilt ein Urteil, das auf Grund seines präjudiziellen Charakters die A
 fehlenden Deckungskapitalien oder wegen des für PUBLICA aus der Anpassung der
 Versicherungsverhältnisse entstehenden Bearbeitungsaufwandes ausserordentlich
 hohe Kosten verursacht.
+
 14
 
 8
@@ -573,11 +579,13 @@ Art. 23
 
 Einmaliger Bundesbeitrag für den Rentnerbestand
 
-1 Der Bund bezahlt PUBLICA mittels einer Einmaleinlage den erforderlichen Be-
+1 Der
 
-trag, um den zusätzlichen Deckungskapitalbedarf auszugleichen, der sich aus der
+Bund bezahlt PUBLICA mittels einer Einmaleinlage den erforderlichen
+Betrag, um den zusätzlichen Deckungskapitalbedarf auszugleichen, der sich aus der
 Senkung des technischen Zinssatzes nach Absatz 3 auf dem in Absatz 2 definierten
 Rentnerbestand am Tag des Inkrafttretens dieses Gesetzes ergibt.
+
 2 Als Rentnerbestand gelten die Alters-, Invaliden- und Hinterlassenenrentnerinnen
 
 und -rentner, deren Renten spätestens am Tag vor dem Inkrafttreten dieses Gesetzes
@@ -680,8 +688,8 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 10
 
-SR 172.222.0
-SR 172.222.0
+[AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
+[AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821]
 
 PUBLICA-Gesetz
 
@@ -694,12 +702,13 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:
-Artikel 26 sowie Anhang (Art. 32e Abs. 3 und 41a Abs. 1 BPG): 1. Mai 200718
-Die übrigen Bestimmungen werden zu einem späteren Zeitpunkt in Kraft gesetzt
+Datum des Inkrafttretens: 1. Juli 200818
+Artikel 26 sowie Anhang (Art. 32e Abs. 3 und 41a Abs. 1 BPG): 1. Mai 200719
 
 18
+19
 
+V vom 7. Dez. 2007 (AS 2008 577)
 BRB vom 2. Mai 2007 (AS 2007 2249)
 
 11
@@ -712,15 +721,16 @@ Anhang
 (Art. 28)
 
 Änderung bisherigen Rechts
-Das Bundespersonalgesetz vom 24. März 200019 wird wie folgt geändert:
+Das Bundespersonalgesetz vom 24. März 200020 wird wie folgt geändert:
 Gliederungstitel nach Art. 32
-...
-Art. 32a-32m
-...
-Art. 41a
-...
 
-19
+…
+Art. 32a–32m
+…
+Art. 41a
+…
+
+20
 
 12
 
