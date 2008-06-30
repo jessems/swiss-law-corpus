@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/916.22-060.html"
+version: "2008-07-01"
+source: "https://zh.odat.ch/cc/916.22-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -199,13 +199,15 @@ Bei Selbstverschulden können die Kosten für tierseuchenpolizeiliche Massnahmen
 - 6. Für Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen Zootiere Fr. –.40
 - 7. Für Bienen, pro Volk Fr. 1.—
 
-<sup>2</sup> Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
+<sup>2</sup> In Jahren, in denen gegen die Blauzungenkrankheit geimpft wird, erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2, 3 und 5 um Fr. 5.[^10]
 
-<sup>3</sup> Berechnungsgrundlage für Klauentiere bildet die Stückzahl am Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes gemäss Art. 7 TSV[^3] berechnet.
+<sup>3</sup> Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
 
-<sup>4</sup> Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern Rechnung. Im Einverständnis mit der Tierhalterin oder dem Tierhalter werden die Beiträge von den landwirtschaftlichen Direktzahlungen abgezogen. Die Unkosten, die durch nicht fristgerecht bezahlte Beiträge entstehen, werden zusätzlich verrechnet.
+<sup>4</sup> Berechnungsgrundlage für Klauentiere bildet die Stückzahl am Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes gemäss Art. 7 TSV[^3] berechnet.
 
-<sup>5</sup> Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
+<sup>5</sup> Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern Rechnung. Im Einverständnis mit der Tierhalterin oder dem Tierhalter werden die Beiträge von den landwirtschaftlichen Direktzahlungen abgezogen. Die Unkosten, die durch nicht fristgerecht bezahlte Beiträge entstehen, werden zusätzlich verrechnet.
+
+<sup>6</sup> Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
 
 # V. Schlussbestimmungen[^6]
 
@@ -228,3 +230,4 @@ Die Gesundheitsdirektion regelt die Entschädigung der nebenamtlichen Vollzugsor
 [^7]: LS 916.21.
 [^8]: Eingefügt durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In Kraft seit 1. April 2008.
 [^9]: Fassung gemäss RRB vom 18. Juli 2001 (OS 56, 619). In Kraft seit 1. September 2001.
+[^10]: Eingefügt durch RRB vom 28. Mai 2008 (OS 63, 246; ABl 2008, 846). In Kraft seit 1. Juli 2008.
