@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.110"
 title: "Kantonale Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83959/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ n) den Erlass aller weiteren Vorkehren, Bewilligungen und Massnahmen, die
 angetan sind, einen weidmännischen Jagdbetrieb unter Berücksichtigung
 der Artenvielfalt und der Lebensräume der wildlebenden Säugetiere und Vögel zu gewährleisten (Art. 3 Abs. 1 JSG);
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -117,8 +117,7 @@ l) die Erteilung der Bewilligung für die Haltung und Pflege geschützter Tiere
 
 Jagdkommission
 
-Die Jagdkommission besteht aus neun Mitgliedern. Es gehören ihr der Vorsteher des zuständigen Departements, je zwei Vertreter der kantonalen Jagdverwaltung, des kantonalen Forstdienstes und des Schwyzer kantonalen Patentjägerverbandes sowie je ein Vertreter der Waldeigentümer und der kantonalen
-Schutzverbände an. Der Departementsvorsteher führt den Vorsitz.
+Die Jagdkommission besteht aus neun Mitgliedern. Es gehören ihr der Vorsteher des zuständigen Departements, je zwei Vertreter der kantonalen Jagdverwaltung, des kantonalen Forstdienstes und des Schwyzer kantonalen Patentjägerverbandes sowie je ein Vertreter der Waldeigentümer und der kantonalen Schutzverbände an. Der Departementsvorsteher führt den Vorsitz.
 2
 Der Jagdkommission obliegen insbesondere:
 a) die Beratung des Departementes und des Regierungsrates;
@@ -165,7 +164,7 @@ a) wenn die Jagd während mehr als zehn Jahren nicht mehr ausgeübt worden
 ist, wobei die Tätigkeit als Wildhutorgan der Jagdausübung gleichgestellt ist;
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -198,6 +197,7 @@ müssen jährlich erneuert werden.
 
 Patentarten
 
+1
 Es werden folgende Patente ausgestellt:
 Patent I
 Hochwildjagd auf jagdbares Rot- und Gemswild, Murmeltiere, Füchse
@@ -207,7 +207,6 @@ Patent III Winterjagd auf Wasserwild;
 Patent IV Haarraubwildjagd;
 2
 Die Patente III und IV werden nur Inhabern des Patentes I oder II erteilt.
-1
 
 § 11 10
 
@@ -283,6 +282,7 @@ Bestandesregulierungsgebühren
 Für Bestandesregulierungen von Schalenwild ausserhalb der ordentlichen Jagd
 erhebt das Departement Gebühren. Sie werden unter Berücksichtigung des
 Aufwandes und des Wertes des Tieres festgesetzt.
+
 § 16
 
 Verpflichtungen des Jagdpatentinhabers
@@ -296,6 +296,11 @@ Bekämpfung von Tierseuchen, bei der Wildschadenverhütung und bei andern
 hegerischen Massnahmen mitzuhelfen.
 1
 
+SRSZ 1.2.2009
+
+5
+
+761.110
 § 17
 
 Vorweispflicht
@@ -303,11 +308,6 @@ Vorweispflicht
 Das Jagdpatent ist bei der Ausübung der Jagd stets mitzuführen und auf Verlangen den Jagdpolizeiorganen, den patentierten Jägern, den Grundeigentümern
 und Besitzern, auf deren Gebiet die Jagd ausgeübt wird sowie Personen, die
 durch die Jagdausübung geschädigt werden, vorzuweisen.
-SRSZ 1.2.2008
-
-5
-
-761.110
 § 18
 
 Patentverweigerungsgründe
@@ -330,16 +330,13 @@ h) Bewerber, welche die Vorschriften über die Vorweis- und Kontrollpflicht
 gemäss § 32 JV sowie die jährlichen Jagdvorschriften missachtet haben oder
 falsche Angaben machten;
 auf die Dauer von mindestens zwei Jahren:
-i)
-
-Bewerber, welche die Jagdvorschriften innerhalb der letzten fünf Jahre in
+i) Bewerber, welche die Jagdvorschriften innerhalb der letzten fünf Jahre in
 offensichtlicher Einsichtslosigkeit oder Missachtung der weidmännischen
 Regeln wiederholt übertreten haben;
 k) Bewerber, die wegen unsachgemässem Umgang mit Waffen einen Unfall
 verursacht haben und deswegen verurteilt wurden, soweit nicht Art. 20 JSG
 zur Anwendung gelangt;
 l) Bewerber, die wegen Tierquälerei verurteilt worden sind.
-
 IIIa. Bewilligungen für Jagdgäste 13
 § 18a 14
 
@@ -349,15 +346,17 @@ a) Berechtigung und Voraussetzung
 Die Gästekarte erlaubt die Teilnahme an der ordentlichen Jagd mit einem
 Inhaber des entsprechenden Jagdpatentes sowie unter dessen Verantwortung.
 Sie berechtigt zum Abschuss von Gäms- und Rehwild, für das der Jagdpatentinhaber seine Marke zur Verfügung stellt, sowie von Haarraubwild.
-2
-Die Gästekarte kann Bewerbern erteilt werden, welche die Voraussetzungen
-gemäss § 7 Abs. 1 erfüllen. Sie enthält die genauen Personalien des Inhabers,
-die Berechtigungen sowie die Gültigkeitsdauer.
+
 1
 
 6
 
 761.110
+Die Gästekarte kann Bewerbern erteilt werden, welche die Voraussetzungen
+gemäss § 7 Abs. 1 erfüllen. Sie enthält die genauen Personalien des Inhabers,
+die Berechtigungen sowie die Gültigkeitsdauer.
+2
+
 § 18b 15
 
 b) Erwerb und Gebühr
@@ -374,13 +373,13 @@ IV. Jagdausübung
 
 Jagdzeiten
 
+1
 Die Jagdzeiten werden im Rahmen des JSG in den jährlichen Jagdvorschriften
 festgelegt.
 2
 Der Regierungsrat legt die Jagd- und Schussabgabezeiten in den jährlichen
 Jagdvorschriften fest und bestimmt die jagdbaren Tiere. Vorbehalten bleiben die
 Jagdzeiten für Bestandesregulierungen geschützter oder schadenstiftender Tiere.
-1
 
 § 20
 
@@ -399,6 +398,7 @@ Jagdgebiet mit der Jagdwaffe zu betreten oder darin Waffen oder Waffenbestandtei
 
 Jagdwaffen und Fanggeräte
 
+1
 Auf der Hochwildjagd dürfen nur Büchsen, Jagdstutzer, zu Jagdwaffen umgeschäftete Armeewaffen und Repetierstutzer verwendet werden. Kugelläufe mit
 kleinerem Kaliber als 7 mm sind verboten.
 2
@@ -407,24 +407,23 @@ zwei Läufen sowie Selbstlade- und halbautomatische Nachladeflinten.
 3
 Während der Haarraubwildjagd ist der Gebrauch von Kastenfallen gestattet.
 Auf der Pass- und Lusserjagd dürfen kombinierte Waffen (Büchs-, Bockbüchsflinten, Drillinge) verwendet werden.
-1
 
+SRSZ 1.2.2009
+
+7
+
+761.110
 § 22
 
 Jagdmunition
 
+1
 Die Verwendung von Jagdkugelpatronen mit geringerer Auftreffenergie als
 200 mkg auf eine Distanz von 200 m sowie von Vollmantelgeschossen ist verboten.
 2
 Für die Erlegung des Niederwildes muss die richtige Schrotgrösse der Jagdpatrone gewählt werden. Das Mittragen und der Gebrauch von Übungspatronen auf
 der Jagd sind untersagt.
-1
 
-SRSZ 1.2.2008
-
-7
-
-761.110
 § 23
 
 Ausnahmen
@@ -463,6 +462,7 @@ sind sie ausserhalb des Jagdbetriebes abzulegen.
 
 Jagdgebrauchshunde
 
+1
 Es sind zulässig:
 a) auf der Niederwildjagd spurlaute Jagdgebrauchs- und Vorstehhunde;
 b) auf der Haarraubwildjagd Erd- und Schliefhunde;
@@ -475,8 +475,10 @@ Innerhalb einer Zone von 100 m längs der Grenzen der Schutzgebiete dürfen
 Jagdhunde nicht ab der Leine gelassen werden.
 4
 Der Regierungsrat regelt das Anlernen von Jagdgebrauchshunden in den jährlichen Jagdvorschriften.
-1
 
+8
+
+761.110
 § 28
 
 Patenteintragungspflicht
@@ -494,9 +496,6 @@ Verbotene Jagdausübung
 
 Neben den Beschränkungen gemäss Art. 2 JSV sind nachfolgende Hilfsmittel
 und Methoden bei der Jagdausübung untersagt:
-8
-
-761.110
 a) Durchführung von Treib- und Drückjagden durch Personen, die nicht im
 Besitze eines Jagdpatentes sind;
 b) Ausübung der Jagd auf Skiern;
@@ -537,6 +536,11 @@ gestattet. Bei nachfolgender Wiederaufnahme der Jagd ist das Motorfahrzeug auf
 den vorherigen Standort zurückzuführen und die Jagd von dort aus aufzunehmen.
 1
 
+SRSZ 1.2.2009
+
+9
+
+761.110
 § 32
 
 Abschusskontrolle und Vorweispflicht
@@ -551,11 +555,6 @@ Der Regierungsrat kann für einzelne Wildarten die Vorweis- und Kontrollpflicht
 anordnen.
 1
 
-SRSZ 1.2.2008
-
-9
-
-761.110
 § 33
 
 Schutz des Grundeigentums
@@ -579,7 +578,6 @@ V. Schutz der Wildarten und ihrer Lebensräume
 
 Geschützte Tiere
 
-1
 Der Regierungsrat kann in Ergänzung zu den bundesrechtlichen Bestimmungen Tiere unter Schutz stellen.
 2
 Offensichtlich kranke geschützte Tiere dürfen während der Jagdzeit durch
@@ -587,20 +585,25 @@ Jagdberechtigte erlegt werden. Sie sind unverzüglich dem zuständigen Wildhüte
 abzuliefern und bleiben Eigentum des Kantons.
 3
 Ausserhalb der Jagdzeit sind nur die Wildhutorgane bzw. die von ihnen Beauftragten berechtigt, kranke und verletzte Tiere zu erlegen.
+1
 
 § 36
 
 Bestandesregulierung
 
-1
 Der Wildbestand ist mittels Abschusszahlen so zu regulieren, dass er für den
 Lebensraum und für die Land- und Forstwirtschaft tragbar ist. Die nachhaltige
 Bewirtschaftung der Wälder und die natürliche Verjüngung mit standortgemässen Baumarten sollen sichergestellt sein.
-2
+1
+
+10
+
+761.110
 Die Abschussplanung des Schalenwildes ist insbesondere auf Grund der Wildzählungen, Jagdstrecken, Fallwildzahlen, nachgewiesenen Wildschäden sowie
 des Gesundheitszustandes des Wildes jährlich festzulegen. Sie muss zum Ziel
 haben, einen natürlichen Alters- und Geschlechtsaufbau sowie eine gebietsweise
 ausgeglichene Bestandesdichte zu erhalten.
+2
 
 § 37
 
@@ -608,9 +611,6 @@ Arterhaltung
 
 Gefährdete Wild- und Vogelarten sind durch Jagdverbot gebietsmässig oder
 durch Beschränkung der Abschusszahlen zu schützen.
-10
-
-761.110
 § 38
 
 Schutz des Lebensraumes
@@ -651,18 +651,22 @@ auf Grund der Tierschutzgesetzgebung erforderlich.
 
 Errichten von Fütterungsstellen
 
-Für die Errichtung von Fütterungsstellen für das Wild ist eine Bewilligung der
-Jagdverwaltung einzuholen. Sind noch andere Bewilligungen erforderlich, so
-koordiniert die Jagdverwaltung die entsprechenden Bewilligungsverfahren.
-2
-Eine bewilligte Fütterungsstelle kann aberkannt werden, wenn der Entwicklungszustand des Waldes dies erfordert.
+Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewilligung einzuholen. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
+
 1
+
+SRSZ 1.2.2009
+
+11
+
+761.110
+Eine bewilligte Fütterungsstelle kann aberkannt werden, wenn der Entwicklungszustand des Waldes dies erfordert.
+2
 
 § 42
 
 Jagende Hunde und streunende Katzen
 
-1
 Lautjagende Hunde, die ausserhalb der Jagdzeit dem Wild nachstellen und in
 Wäldern, abgelegenen Weiden und Gebieten herumstreichen, dürfen von den
 Wildhutorganen nur nach vorheriger schriftlicher und fruchtloser Warnung des
@@ -672,29 +676,25 @@ Stilljagende Hunde, die dem Wild nachstellen und ohne Maulkorb in Wäldern,
 abgelegenen Weiden und Alpgebieten herumstreichen, dürfen von den Wildhutorganen und Jagdberechtigten erlegt werden.
 3
 Jeder Abschuss ist der Jagdverwaltung umgehend anzuzeigen.
+1
 
-SRSZ 1.2.2008
-
-11
-
-761.110
 VI. Wildschaden
 § 43 22
 
 Wildschutz im Strassenverkehr
 
-Der Strasseneigentümer hat durch Wildwechsel gefährdete Strassenstrecken zu
-signalisieren und im Einvernehmen mit dem zuständigen Departement Wildspiegel, Blendfolien, genormte Wildzäune oder ähnliche Vorrichtungen anzubringen,
-um Zusammenstösse mit Motorfahrzeugen möglichst zu vermeiden.
+Der Strasseneigentümer hat durch Wildwechsel gefährdete Strassenstrecken
+zu signalisieren und im Einvernehmen mit dem zuständigen Departement Wildspiegel, Blendfolien, genormte Wildzäune oder ähnliche Vorrichtungen anzubringen, um Zusammenstösse mit Motorfahrzeugen möglichst zu vermeiden.
 2
-Bestehende Wildtierkorridore, die als überregional und regional eingestuft werden, sind zu erhalten und bereits zerschnittene nach Möglichkeit wiederherzustellen. Insbesondere bei der Sanierung und beim Ausbau dieser Verkehrsträger
-ist die Wiederherstellung in die Planung miteinzubeziehen.
+Bestehende Wildtierkorridore, die als überregional und regional eingestuft
+werden, sind zu erhalten und bereits zerschnittene nach Möglichkeit wiederherzustellen. Insbesondere bei der Sanierung und beim Ausbau dieser Verkehrsträger ist die Wiederherstellung in die Planung mit einzubeziehen.
 1
 
 § 44
 
 Grundsatz
 
+1
 Der Kanton sorgt durch die Jagd sowie durch die Pflege und Nutzung der
 Lebensräume für Wildbestände, die an Wald und landwirtschaftlichen Kulturen
 keine übermässigen Schäden verursachen.
@@ -708,13 +708,15 @@ Die Entschädigung wird nur insoweit geleistet, als der Geschädigte die zumutba
 4
 An Schäden von Tieren, gegen die Selbsthilfemassnahmen ergriffen werden
 können sowie an Bagatellfälle werden keine Entschädigungen ausgerichtet.
-1
 
 § 45
 
 Wildschadenreglement
 
 Der Regierungsrat erlässt ein Wildschadenreglement, in dem die Verfahrensvorschriften, die beitragswürdigen Schäden und Massnahmen sowie die Vergütungsansätze enthalten sind.
+12
+
+761.110
 VII. Jägerprüfung
 § 46
 
@@ -735,17 +737,13 @@ erfüllt oder älter ist.
 2
 Die Jägerprüfung besteht aus einer Eintrittsprüfung, einer Schiessprüfung,
 dem Jagdlehrgang und einer Prüfung über die theoretischen Kenntnisse.
-1
-
-12
-
-761.110
+3
 Wer eine Teilprüfung nicht besteht, gilt als durchgefallen und wird von den
 weiteren Prüfungen ausgeschlossen.
 4
 Voraussetzung für die Zulassung zur Prüfung über die theoretischen Kenntnisse ist neben dem Bestehen der Eintritts- und Schiessprüfung die erfolgreiche
 Absolvierung des Jagdlehrganges gemäss dem einschlägigen Reglement.
-3
+1
 
 VIII. Information
 § 48
@@ -775,10 +773,16 @@ und den Inhalt von Rucksäcken, Weidtaschen, Transportmitteln und Motorfahrzeuge
 1
 2
 
+SRSZ 1.2.2009
+
+13
+
+761.110
 § 51
 
 Wildhut
 
+1
 Die Wildhut obliegt der Jagdverwaltung und den Wildhütern. Ihr Tätigkeitsbereich wird in Wildhutkreise eingeteilt. Jeder Wildhüter steht einem solchen Kreis
 vor.
 2
@@ -788,7 +792,6 @@ Die Wildhüter werden auf Kosten des Kantons ausgerüstet, aus- und weitergebild
 vereidigt.
 4
 Ihre Rechte und Pflichten werden in einem Dienstreglement umschrieben.
-1
 
 § 52
 
@@ -798,12 +801,7 @@ Irrtumsabschuss
 Wer geschütztes Rot-, Gems- oder Rehwild irrtümlich erlegt, wird strafrechtlich
 nicht verfolgt, sofern er umgehend das Tier einem Kontrollorgan vorweist und
 den Sachverhalt wahrheitsgetreu schildert.
-
-SRSZ 1.2.2008
-
-13
-
-761.110
+2
 Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit
 schliessen, ist der Erleger zu verzeigen. Wird der Tatbestand bestritten, so ist
 das erlegte Wild zu beschlagnahmen.
@@ -811,7 +809,6 @@ das erlegte Wild zu beschlagnahmen.
 Kann Irrtumsabschuss angenommen werden, so hat der Erleger eine vom Regierungsrat festzusetzende lrrtumsabschussgebühr zu bezahlen.
 4
 Trifft weder Irrtum noch grobe Fahrlässigkeit zu, so kann das zuständige Departement anstelle einer Verzeigung die Bezahlung des Wertersatzes des erlegten Tieres verfügen.
-2
 
 § 53
 
@@ -837,11 +834,16 @@ X. Strafbestimmungen
 Mit Busse wird bestraft, wer vorsätzlich
 a) diese Verordnung oder die regierungsrätlichen Jagdvorschriften übertritt;
 b) ein Jagdpatent bezieht, ohne dazu berechtigt zu sein.
-2
-Handelt der Täter fahrlässig, so ist die Strafe Busse bis Fr. 2000.-.
-3
-Versuch und Gehilfenschaft sind strafbar.
 1
+
+14
+
+761.110
+2
+3
+
+Handelt der Täter fahrlässig, so ist die Strafe Busse bis Fr. 2000.-.
+Versuch und Gehilfenschaft sind strafbar.
 
 § 56
 
@@ -862,9 +864,6 @@ des Kantons einziehen.
 Urteilsmitteilung
 
 Vom Richter verfügte Entzüge der Jagdberechtigung sind dem Bundesamt mitzuteilen.
-14
-
-761.110
 XI. Schadenersatz
 § 58
 
@@ -886,23 +885,26 @@ zehn Jahre entzogen, wenn der Träger der Berechtigung
 a) vorweisungspflichtiges Wild in Umgehung der Kontrollpflicht als Täter oder
 Gehilfe liegen lässt, wegschafft, verheimlicht oder verwertet oder den Versuch dazu unternimmt;
 b) innert fünf Jahren wiederholt ein in Art. 17 JSG genanntes Vergehen fahrlässig begeht.
-
 XIII. Schlussbestimmungen
 § 60
 
 Referendum, Genehmigung
 
+1
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Der Regierungsrat holt die Genehmigung des Bundesrates ein.23
-1
 
+SRSZ 1.2.2009
+
+15
+
+761.110
 § 61
 
 Veröffentlichung, Inkraftsetzung
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 2
 Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.24 Die kantonale
@@ -910,8 +912,11 @@ Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum
 Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 197325 wird auf diesen
 Zeitpunkt hin aufgehoben.
 1
+
+1
 GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334),
-vom 26. November 2003 (GS 20-449) und vom 28. März 2007 (Umsetzung NFA, GS 21-115j).
+vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j) und
+vom 19. September 2007 (GS 21-146d).
 2
 SRSZ 100.000.
 3
@@ -922,15 +927,9 @@ SR 922.01.
 SRSZ 761.100.
 6
 Abs. 1 Bst. o neu eingefügt am 28. März 2007.
-
-SRSZ 1.2.2008
-
-15
-
-761.110
 7
-
 Fassung vom 21. Oktober 1998.
+8
 Aufgehoben am 21. Oktober 1998.
 9
 Abs. 1 Bst. a, b und c in der Fassung vom 26. November 2003.
@@ -958,7 +957,7 @@ Abs. 2 in der Fassung vom 26. November 2003.
 Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden
 zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
 21
-Abs. 1 in der Fassung vom 8. Mai 1996.
+Abs. 1 in der Fassung vom 19. September 2007.
 22
 Abs. 2 neu eingefügt am 26. November 2003.
 23
@@ -967,10 +966,9 @@ Vom Bundesrat am 19. Juni 1990 genehmigt.
 Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1.
 Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom
 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005
-(§ 7 Abs. 1 Bst. c) (Abl. 2004 141) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007
-2398).
+(§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398)
+und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
 25
 GS 16-257.
-8
 
 16
