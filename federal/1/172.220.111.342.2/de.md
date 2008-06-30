@@ -4,8 +4,8 @@ sr: "172.220.111.342.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/763"
 title: "Verordnung des VBS vom 11. November 2005 über Lohnmassnahmen zu Gunsten des militärischen Personals in den Jahren 20062010"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20060101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des VBS
 über Lohnmassnahmen zu Gunsten des militärischen
 Personals in den Jahren 2006–2010
-vom 11. November 2005 (Stand am 20. Dezember 2005)
+vom 11. November 2005 (Stand am 1. Juli 2008)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -109,7 +109,11 @@ der Armee, deren Stellen in zivile Stellen umgewandelt werden;
 
 i.
 
-die Berufsmilitärs in einem befristeten Arbeitsverhältnis.
+die Berufsmilitärs in einem befristeten Arbeitsverhältnis;
+
+j.4
+
+die Berufsmilitärs im Vorruhestand nach Artikel 34 BPV.
 
 Art. 3
 
@@ -152,7 +156,12 @@ Vollzug
 
 nahmen gemacht werden. Solche Entscheide bedürfen der Zustimmung des Generalsekretariates VBS.
 
+4
+
 2
+
+Eingefügt durch Ziff. I der V des VBS vom 16. Juni 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2743).
 
 Lohnmassnahmen zu Gunsten des militärischen Personals
 in den Jahren 2006–2010

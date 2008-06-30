@@ -4,8 +4,8 @@ sr: "172.220.111.342.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/763"
 title: "Ordinanza del DDPS dell' 11 novembre 2005 concernente le misure salariali a favore del personale militare negli anni 20062010"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20060101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/763/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-763-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,10 +13,10 @@ format: "pdf"
 Ordinanza del DDPS
 concernente le misure salariali a favore del personale
 militare negli anni 2006–2010
-dell’11 novembre 2005 (Stato 20 dicembre 2005)
+dell’11 novembre 2005 (Stato 1° luglio 2008)
 
-Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport (DDPS),
+Il Dipartimento federale della difesa, della protezione della popolazione e
+dello sport (DDPS),
 d’intesa con il Dipartimento federale delle finanze,
 visti gli articoli 48 capoverso 2 e 115 lettera e dell’ordinanza del 3 luglio 20011
 sul personale federale (OPers),
@@ -44,9 +44,9 @@ Diritto a un’indennità
 
 a.
 
-gli ufficiali e i sottufficiali di professione di cui agli articoli 5 e 7
-dell’ordinanza del DDPS del 9 dicembre 20032 concernente il personale
-militare (OPers mil) impiegati in un’unità amministrativa del settore dipartimentale Difesa con un rapporto di lavoro di durata indeterminata;
+gli ufficiali e i sottufficiali di professione di cui agli articoli 5 e 7 dell’ordinanza del DDPS del 9 dicembre 20032 concernente il personale militare
+(OPers mil) impiegati in un’unità amministrativa del settore dipartimentale
+Difesa con un rapporto di lavoro di durata indeterminata;
 
 b.
 
@@ -111,7 +111,11 @@ posti civili;
 
 i.
 
-i militari di professione con un rapporto di lavoro di durata determinata.
+i militari di professione con un rapporto di lavoro di durata determinata;
+
+j.4
+
+i militari di professione in prepensionamento ai sensi dell’articolo 34 OPers.
 
 Art. 3
 
@@ -121,8 +125,7 @@ Importo dell’indennità
 
 a.
 
-3000 franchi l’anno per gli ufficiali e sottufficiali di professione di cui
-all’articolo 2 capoverso 1 lettera a;
+3000 franchi l’anno per gli ufficiali e sottufficiali di professione di cui all’articolo 2 capoverso 1 lettera a;
 
 b.
 
@@ -151,18 +154,23 @@ Art. 6
 Esecuzione
 
 1 Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
-2 In casi limite sono possibili eccezioni per quanto riguarda il diritto all’indennità e il
-calcolo. Le pertinenti decisioni necessitano il consenso della Segreteria generale del
-DDPS.
+4
 
 2
+
+Introdotta dal n. I dell’O del DDPS del 16 giu. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2743).
 
 Misure salariali a favore del personale militare
 negli anni 2006–2010
 
-Art. 7
-
 172.220.111.342.2
+
+2 In casi limite sono possibili eccezioni per quanto riguarda il diritto all’indennità e il
+calcolo. Le pertinenti decisioni necessitano il consenso della Segreteria generale del
+DDPS.
+
+Art. 7
 
 Entrata in vigore e durata di validità
 
