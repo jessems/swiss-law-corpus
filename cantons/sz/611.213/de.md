@@ -3,15 +3,15 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/85594/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf-layout"
 ---
 
 # Weisungen für geleitete Volksschulen[^1]
 
-# (Vom 7. März 2006)
+(Vom 7. März 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
 
@@ -39,24 +39,24 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 # II. Organisation der geleiteten Schule
 
-###### § 4 Schulrat
+###### § 4[^3] Schulrat
 
 <sup>1</sup> Der Schulrat nimmt strategische Führungsaufgaben wahr. Er führt mit Zielen und ermöglicht der Schule eine nachhaltige Entwicklung.
 
 <sup>2</sup> Die Aufgaben des Schulrates sind im Wesentlichen in § 63 der Verordnung über die Volksschule geregelt.
 
-<sup>3</sup> Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Fachstelle Schulaufsicht erfolgt.
+<sup>3</sup> Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Schulaufsicht erfolgt.
 
 <sup>4</sup> Die Schulleitung des Schulträgers ist mit einem Mitglied im Schulrat in beratender Funktion vertreten und hat in allen das Schulwesen betreffenden Angelegenheiten Antragsrecht.
 
-###### § 5 Schulleitung – a) Aufgaben
+###### § 5[^4] Schulleitung – a) Aufgaben
 
 <sup>1</sup> Die Schulleitung nimmt die operativen Führungsaufgaben wahr. Im Rahmen ihrer Aufgaben und Kompetenzen hat die Schulleitung Weisungsbefugnis. Die Führungsspanne der Personalführung soll 20 Lehrpersonen nicht übersteigen.
 
 <sup>2</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 der Verordnung über die Volksschule geregelt. Daneben nimmt sie folgende Aufgaben wahr:
 
 - − jährliche Unterrichtsbesuche bei- und jährliche förderorientierte Mitarbeitergespräche mit allen Lehrpersonen und den vom Schulträger angestellten Fachpersonen;
-- − jährliche schriftliche Berichterstattung an den Schulrat und an die Fachstelle Schulaufsicht.
+- − jährliche schriftliche Berichterstattung an den Schulrat und an die Schulaufsicht.
 
 ###### § 6 b) Organe der Schulleitung
 
@@ -83,7 +83,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 # III. Instrumente
 
-###### § 8 Organisationsstatut
+###### § 8[^5] Organisationsstatut
 
 <sup>1</sup> Der Schulrat erlässt ein Organisationsstatut. Es legt im Rahmen der Rechtsordnung die Aufgaben und Kompetenzen des Schulrats, der Schulleitung, der Lehrpersonen und der Elternorganisation fest und regelt die interne und externe Zusammenarbeit.
 
@@ -95,7 +95,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>3</sup> Innerhalb der gesetzlichen Vorgaben können der Schulträger, der Schulrat und die Schulleitung Aufgaben und Kompetenzen delegieren.
 
-<sup>4</sup> Das Organisationsstatut ist durch das Amt für Volksschulen zu genehmigen.
+<sup>4</sup> Das Organisationsstatut ist durch das Amt für Volksschulen und Sport zu genehmigen.
 
 ###### § 9 Schulentwicklungsplanung
 
@@ -116,7 +116,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>5</sup> Leitbild, Schul- und Jahresprogramm sind durch den Schulrat zu genehmigen.
 
-###### § 10 Qualitätskonzept mit Selbst- und Fremdbeurteilung, interner und externer Evaluation
+###### § 10[^6] Qualitätskonzept mit Selbst- und Fremdbeurteilung, interner und externer Evaluation
 
 <sup>1</sup> Die Schule erarbeitet ein lokales Qualitätskonzept. Dieses dient der Schule zur Überprüfung der Schulqualität – mit Formen und Instrumenten der Selbst- und Fremdbeurteilung sowie der internen und externen Evaluation.
 
@@ -131,15 +131,15 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 - − Administration;
 - − Schulklima.
 
-<sup>4</sup> Das lokale Qualitätskonzept ist durch den Schulrat und durch das Amt für Volksschulen zu genehmigen.
+<sup>4</sup> Das lokale Qualitätskonzept ist durch den Schulrat und durch das Amt für Volksschulen und Sport zu genehmigen.
 
 # IV. Unterstützung durch den Kanton
 
-###### § 11 Fachliche Unterstützung
+###### § 11[^7] Fachliche Unterstützung
 
-<sup>1</sup> Die Schulen werden durch die zuständigen Fachstellen des Amtes für Volksschulen unterstützt.
+<sup>1</sup> Die Schulen werden durch die zuständigen Fachstellen des Amtes für Volksschulen und Sport unterstützt.
 
-<sup>2</sup> Die Schulen können eine externe Prozessbegleitung und –beratung auf eigene Kosten in Anspruch nehmen. Das Amt für Volksschulen führt eine Beraterliste.
+<sup>2</sup> Die Schulen können eine externe Prozessbegleitung und –beratung auf eigene Kosten in Anspruch nehmen. Das Amt für Volksschulen und Sport führt eine Beraterliste.
 
 ###### § 12 Zeitliche Ressourcen
 
@@ -165,25 +165,31 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>3</sup> Die Schulen haben eine Übergangsfrist bis Ende Schuljahr 2010/11, um alle Bestandteile der geleiteten Schule zu planen, zu erarbeiten und umzusetzen.
 
-###### § 15 Projektvereinbarung
+###### § 15[^8] Projektvereinbarung
 
 <sup>1</sup> Die Schule regelt die Einführung der geleiteten Schule mit einer Projektvereinbarung, dabei sind die kantonalen Stellen beizuziehen.
 
 <sup>2</sup> Die Projektvereinbarung legt die Ziele der dreijährigen Hauptprojektphase auf Grund einer Standortbestimmung fest und erläutert Zielsetzungen, Organigramm, Rahmenbedingungen, Ablaufplan, Kostenplanung und Information.
 
-<sup>3</sup> Sie ist vom Schulträger, vom Schulrat sowie einer Vertretung der Lehrerschaft zu unterzeichnen und durch das Amt für Volksschulen zu genehmigen.
+<sup>3</sup> Sie ist vom Schulträger, vom Schulrat sowie einer Vertretung der Lehrerschaft zu unterzeichnen und durch das Amt für Volksschulen und Sport zu genehmigen.
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^3]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^9]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^4] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^5] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^6] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^10] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^11] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^12] aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-71.
+[^1]: GS 21-71 mit Änderung vom 2. Juli 2008 (GS 22-23e).
 [^2]: SRSZ 611.210.
-[^3]: 1. August 2006 (Abl 2006 1125).
-[^4]: GS 16-751.
-[^5]: Nicht in GS.
-[^6]: Nicht in GS.
+[^3]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^5]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^6]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^7]: Abs. 1 und 2 In der Fassung vom 2. Juli 2008.
+[^8]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^9]: 1. August 2006 (Abl 2006 1125); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1512) in Kraft getreten.
+[^10]: GS 16-751.
+[^11]: Nicht in GS.
+[^12]: Nicht in GS.
