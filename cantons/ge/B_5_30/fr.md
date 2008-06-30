@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170838/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/170839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30987"
 format: "pdf"
 ---
@@ -168,8 +168,8 @@ moins 22% de la pension de base, jusqu’à 21 818 F
 
 9 et 10
 
-b) Bénéficiaires de pensions de veuve
-Les normes ci-après ne sont valables que si la pension de veuve n’excède pas 50% de la pension maximale à laquelle aurait eu droit l’époux décédé.
+b) Bénéficiaires de pensions de conjoint ou partenaire enregistré survivant
+Les normes ci-après ne sont valables que si la pension n’excède pas 50% de la pension maximale à laquelle aurait eu droit l’époux ou le partenaire enregistré décédé. (4)
 Catégories Pourcentage de la pension de base
 
 Montant fixe
@@ -338,6 +338,7 @@ Chapitre IV Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 La loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963, est abrogée.
 Art. 15 Entrée en vigueur
+
 La présente loi entre en vigueur le 1 er janvier 1978.
 
 RSG
@@ -362,12 +363,15 @@ vigueur
 09.11.1990
 28.04.1994
 28.02.2006
+24.01.2008
 
 12.01.1991
 25.06.1994
 28.02.2006
+01.07.2008
 
 Modifications :
 1. n.t. : 1/e
 2. n.t. : dénomination du département (1/a)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : 5/2b phr. 1
