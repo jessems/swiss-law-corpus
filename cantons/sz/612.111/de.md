@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82759/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -172,11 +172,11 @@ Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der Lehr
 
 <sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
-###### § 17 c) Vertrag
+###### § 17[^6] c) Vertrag
 
 <sup>1</sup> Die Schulträger haben mit den Stellvertretern einen öffentlich-rechtlichen Vertrag abzuschliessen. Bei Langzeitstellvertretungen muss sich der Arbeitsvertrag darüber aussprechen, ob die Lehrperson im Monatslohn oder nach Lektionenansatz entschädigt wird. Fehlt hierzu eine Vereinbarung, so erfolgt die Entschädigung nach dem Lektionenansatz.
 
-<sup>2</sup> Ein Vertragsexemplar ist dem Erziehungsdepartement einzureichen. Werden die Personal- und Besoldungsvorschriften nicht eingehalten, können die Beitragsleistungen gekürzt oder verweigert werden.
+<sup>2</sup> Ein Vertragsexemplar ist dem Bildungsdepartement einzureichen. Werden die Personal- und Besoldungsvorschriften nicht eingehalten, können die Beitragsleistungen gekürzt oder verweigert werden.
 
 ###### § 18 Besoldung der Lehrpersonen, die nicht auf der ihrem Ausbildungsabschluss entsprechenden Schulart unterrichten
 
@@ -212,13 +212,13 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
 
-###### § 23[^6] Treueprämie
+###### § 23[^7] Treueprämie
 
 <sup>1</sup> Die Treueprämie wird auf der Grundlage der Besoldung im Erfüllungsmonat und dem durchschnittlichen Pensum während der letzten fünf Jahre vor dem Erfüllungsmonat berechnet. Keine Berücksichtigung finden Sozialzulagen und andere Vergütungen, die in diesem Berechnungszeitraum ausgerichtet werden.
 
 <sup>2</sup> Für die Treueprämie sind sämtliche Anstellungsjahre beim gleichen Schulträger massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 
-###### § 24[^7] Familienzulage – a) Voraussetzungen
+###### § 24[^8] Familienzulage – a) Voraussetzungen
 
 <sup>1</sup> Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens ein 20 Prozent-Pensum während eines Semesters unterrichtet und eine der folgenden Voraussetzungen erfüllt:
 
@@ -227,14 +227,14 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr betragen.
 
-###### § 25[^8] b) Höhe
+###### § 25[^9] b) Höhe
 
 Die Familienzulage beträgt:
 
 - a) Fr. 170.- pro Monat, wenn die Lehrperson mindestens ein halbes Pensum während eines Semesters unterrichtet;
 - b) Fr. 85.- pro Monat bei einem tieferen Pensum.
 
-###### § 26[^9] c) Anspruchskonkurrenz
+###### § 26[^10] c) Anspruchskonkurrenz
 
 <sup>1</sup> Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht der Anspruch der Lehrperson mit dem höheren Beschäftigungsgrad zu.
 
@@ -244,7 +244,7 @@ Die Familienzulage beträgt:
 
 <sup>4</sup> Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die Familienzulagen.
 
-###### § 27[^10] Unfallversicherung
+###### § 27[^11] Unfallversicherung
 
 <sup>1</sup> Die Schulträger versichern die Lehrpersonen nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten.
 
@@ -268,7 +268,7 @@ Stirbt eine Lehrperson, wird die Besoldung mit den Zulagen für den Sterbemonat 
 
 Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht als Ferientage geltend gemacht werden.
 
-###### § 31[^11] Lohnfortzahlung bei Krankheit und Unfall
+###### § 31[^12] Lohnfortzahlung bei Krankheit und Unfall
 
 <sup>1</sup> Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
 
@@ -278,7 +278,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>4</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die Anstellungsbehörde den Anspruch kürzen.
 
-###### § 31a[^12] Teil- und volle Arbeitsleistungen
+###### § 31a[^13] Teil- und volle Arbeitsleistungen
 
 <sup>1</sup> Teilarbeitsleistungen verlängern die Anspruchsfrist nicht.
 
@@ -286,7 +286,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>3</sup> In Härtefällen kann die Anstellungsbehörde die Anspruchsfrist verlängern.
 
-###### § 32[^13] Mutterschaftsurlaub
+###### § 32[^14] Mutterschaftsurlaub
 
 <sup>1</sup> Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Sie hat während des Mutterschaftsurlaubs Anspruch auf 80% der Besoldung.
 
@@ -340,9 +340,9 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 ###### § 37 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^14] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^15] aufgehoben.
 
-<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^15] wird wie folgt geändert:
+<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^16] wird wie folgt geändert:
 
 | § 3 | Administratives Schuljahr |
 |---|---|
@@ -369,7 +369,7 @@ Abs. 1 und 2 werden aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^16]
+<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^17]
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -425,19 +425,20 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 - − Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
 - − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
 
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105) und vom 4. Dezember 2007 (GS 21-156).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156) und vom 17. Juni 2008 (GS 22-22x).
 [^2]: SRSZ 612.110.
 [^3]: Neu eingefügt am 14. Juni 2006.
 [^4]: Neu eingefügt am 14. Juni 2006.
 [^5]: Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
-[^6]: Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
-[^7]: Abs. 1 in der Fassung vom 4. Dezember 2007.
-[^8]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
-[^9]: Fassung vom 4. Dezember 2007; Abs. 4 neu.
-[^10]: Abs. 2 in der Fassung vom 4. Dezember 2007.
-[^11]: Fassung vom 4. Dezember 2007.
-[^12]: Neu eingefügt am 4. Dezember 2007.
-[^13]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember 2006.
-[^14]: GS 15-591.
-[^15]: SRSZ 611.211.
-[^16]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218) und vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368).
+[^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^7]: Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
+[^8]: Abs. 1 in der Fassung vom 4. Dezember 2007.
+[^9]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+[^10]: Fassung vom 4. Dezember 2007; Abs. 4 neu.
+[^11]: Abs. 2 in der Fassung vom 4. Dezember 2007.
+[^12]: Fassung vom 4. Dezember 2007.
+[^13]: Neu eingefügt am 4. Dezember 2007.
+[^14]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember 2006.
+[^15]: GS 15-591.
+[^16]: SRSZ 611.211.
+[^17]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
