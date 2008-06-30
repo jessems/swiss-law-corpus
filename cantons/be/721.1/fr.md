@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108213/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/108219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -1385,6 +1385,9 @@ enfants) ne doivent pas être orientées au nord.
 
 bâtiments industriels, les grands magasins, les hôpitaux et autres où l'éclairage et l'aération naturels ne
 sont pas possibles ou seulement au prix de dépenses excessives.
+4 Les locaux de débit des établissements d’hôtellerie et de restauration seront équipés d’une installation
+
+mécanique suffisante d’aération et d’évacuation de l’air. [Introduit le 9. 4. 2008]
 Art. 65
 3.2 Chauffage et isolation thermique
 1 Les locaux d'habitation et de travail doivent être pourvus d'une installation de chauffage ou offrir la
@@ -1431,23 +1434,33 @@ avec cuisine commune sont réservés.
 2 Les articles 64, 1er alinéa, 65, 66 et 67, 1er et 2e alinéas s'appliquent également aux cuisines. Le 3e
 
 alinéa ci-après est réservé.
+
 3 Les cuisines ne doivent pas être aménagées dans une pièce borgne. Les coins-cuisines doivent recevoir
 
 suffisamment de lumière naturelle du reste de la pièce et être équipés d'une bonne aération artificielle; leur
-
 surface au plancher doit être ajoutée à celle de la pièce voisine pour le calcul des dimensions requises des
 fenêtres.
 Art. 69
 5. Installations sanitaires
 1 Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
-2 Tout appartement, atelier ou magasin indépendant doit être équipé de toilettes séparées satisfaisant aux
+2 Tout appartement et tout lieu de travail doit être équipé d’un local de toilettes au moins satisfaisant aux
 
-conditions d'hygiène; il en est de même pour les pièces indépendantes situées dans les maisons locatives,
-lorsque leur nombre est supérieur à deux.
-3 Les salles de bain et les toilettes peuvent être équipées d'un éclairage et d'une aération exclusivement
+conditions d’hygiène; il en est de même pour les pièces indépendantes situées dans les maisons locatives,
+lorsque leur nombre est supérieur à deux. [Teneur du 9. 4. 2008]
+3 Les établissements d’hôtellerie et de restauration comptant plus de 50 places assises doivent disposer
 
-artificiels. Les dispositions relatives au chauffage, à l'isolation thermique et à la protection contre l'humidité
-dans les locaux d'habitation sont applicables.
+de toilettes séparées pour hommes et femmes. [Teneur du 9. 4. 2008]
+4 Les salles de bains et les toilettes peuvent être équipées d’un éclairage et d’une aération exclusivement
+
+artificiels. Les dispositions relatives au chauffage, à l’isolation thermique et à la protection contre l’humidité
+dans les locaux d’habitation sont applicables. [Introduit le 9. 4. 2008]
+Art. 69a [Introduit le 9. 4. 2008]
+6. Boîtes de nuit
+1 Les boîtes de nuit doivent disposer de vestiaires avec toilettes et douches séparées pour hommes et
+
+femmes et réservés aux artistes de variétés.
+2 Il doit être aménagé un accès direct de la scène aux vestiaires.
+
 XI. Mesures d'hygiène et prévention des accidents sur les chantiers
 Art. 70
 1. Généralités
@@ -1485,6 +1498,7 @@ aux logements d'ouvriers sur les chantiers.
 être assurés contre l'incendie.
 Art. 72
 2.2 Locaux de séjour
+
 1 Lorsque les travaux de construction (bâtiments et génie civil) durent plus de 15 journées de travail, des
 
 baraquements ou des locaux de séjour doivent être mis à la disposition des ouvriers près du chantier.
@@ -1579,6 +1593,7 @@ clôturés.
 par une palissade de 2 m de haut, à la demande de l'autorité de police des constructions. Si nécessaire,
 un toit de 1,2 m de large au moins, incliné vers le chantier, doit être installé à 4,2 m au moins au dessus
 de cette palissade pour retenir les objets qui pourraient tomber sur la voie publique.
+
 3 L'accès des chantiers est interdit aux personnes non autorisées. Cette interdiction doit être signalée par
 
 l'apposition de panneaux en nombre voulu.
@@ -1590,7 +1605,6 @@ empiètent sur la voie publique et l'espace sus-jacent, l'autorisation du propri
 2 L'autorisation doit être accordée uniquement si la sécurité de tous les usagers du trafic reste assurée et
 
 que le trafic ne soit pas trop fortement entravé.
-
 3 Lorsque l'autorisation est accordée, les règles suivantes sont applicables:
 
 a
@@ -1659,6 +1673,7 @@ continuer d'y travailler.
 maniement de grues et autres) ne doivent absorber aucune boisson alcoolique avant et pendant ces
 travaux.
 Art. 79
+
 5.2 Utilisation de machines de chantier
 1 Lorsque des grues, des engins de levage et d'autres machines de chantier sont utilisés, il faut veiller
 
@@ -1671,7 +1686,6 @@ bennes et autres relevés, ceux-ci doivent être étayés pour empêcher qu'ils 
 3 Il est interdit de monter sur une machine en mouvement ou d'en descendre.
 
 Art. 80
-
 5.3 Echafaudages, coffrages, garde-corps
 1 Tous les échafaudages, coffrages et étais doivent être construits en fonction de la charge à supporter,
 
@@ -1730,6 +1744,7 @@ ont été prises.
 3 Une autorisation spéciale doit être demandée à l'autorité de police des constructions pour les travaux au
 
 mouton ou à l'explosif.
+
 Art. 84
 5.7 Poussière et courants d'air
 1 Le dégagement de poussière pendant les travaux de construction doit être évité du mieux possible par
@@ -1741,7 +1756,6 @@ suffisamment aspergés d'eau.
 les courants d'air durant la saison froide.
 XII. Mesures à prendre pour les handicapés
 Art. 85
-
 1. Généralités
 1 Les bâtiments et installations doivent être du mieux possible aménagés de manière à être facilement
 
@@ -1821,7 +1835,6 @@ Art. 88
 1 Les chemins pour piétons et les trottoirs doivent si possible être conçus de manière à être praticables en
 
 fauteuil roulant.
-
 2 La traversée des routes doit être facilitée par les mesures suivantes:
 
 a
@@ -1884,6 +1897,7 @@ habitation/artisanat.
 
 Art. 91
 2.2 Secteur jouxtant les zones d'habitation
+
 1 Seules peuvent être implantées ou agrandies dans le secteur jouxtant les zones d'habitation les
 
 entreprises qui ne sont pas susceptibles de produire sur la zone d'habitation des effets plus amples que
@@ -1895,7 +1909,6 @@ XIV. Notions de la législation sur les constructions et sur l'aménagement du t
 Art. 92
 1. Degré de l'affectation
 1.1 Généralités
-
 1 Le degré de l'affectation autorisée en matière de construction est déterminé, à défaut de prescriptions
 
 spéciales au sens du 2e alinéa, par les mesures de police des constructions (distances, dimensions des
@@ -2069,7 +2082,6 @@ que le terrain initial.
 le mesurage de la hauteur des bâtiments.
 Art. 98
 3. Distances entre les bâtiments; mesurage
-
 1 Pour déterminer les distances entre les bâtiments, on mesure l'écart entre les surfaces extérieures des
 
 ouvrages de maçonnerie brute et, en cas d'isolation extérieure, l'écart entre les surfaces extérieures du
@@ -2122,6 +2134,7 @@ territoire [Teneur du 10. 11. 1993] tranche. [Ancien alinéa 2]
 
 Art. 101a
 2. Approbation d'octroi du permis de construire dans une zone réservée cantonale
+
 Dans les zones réservées cantonales, l'octroi du permis de construire nécessite l'approbation de l'office
 cantonal qui a créé une telle zone (art. 62, 2e al. LC).
 Art. 102 [Teneur du 29. 10. 1997]
@@ -2221,7 +2234,6 @@ construction ne peut débuter que si l'autorité compétente (4e al.) a donné s
 
 remplies pour les ayants cause également; au besoin, elle entend préalablement les éventuels intéressés.
 [Teneur du 26. 10. 1994]
-
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
 l'octroi du permis de construire. [Teneur du 26. 10. 1994]
@@ -2374,7 +2386,6 @@ l'approbation.
 directeur et le rapport technique en six exemplaires chacun à l'Office des affaires communales et de
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
 Art. 113
-
 2.2 Plans directeurs régionaux
 1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
 
@@ -2415,6 +2426,7 @@ le plan directeur l’état de la coordination et publie régulièrement la mise
 à l’article 104 de la loi sur les constructions [RSB 721.0]. La Direction de la justice, des affaires
 communales et des affaires ecclésiastiques requiert au besoin l’approbation du Conseil fédéral. [Teneur du
 25. 5. 2005]
+
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques introduit la procédure
 
 de réexamen intégral et de remaniement du plan directeur (art. 9, 3e al., LAT). L'article 104 de la loi sur les
@@ -2438,7 +2450,6 @@ l'ombragement et l'utilisation.
 
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
-
 des exemplaires supplémentaires des documents à lui adresser.
 4 Il examine
 
@@ -2564,6 +2575,7 @@ régionaux. Au surplus, les alinéas 1 à 4 sont applicables par analogie. [Tene
 
 d'opposition au sens de l'article 60 de la loi sur les constructions [RSB 721.0] doit être menée, avec
 mention de la volonté de procéder à la modification selon la procédure applicable pour la modification
+
 mineure de plans d'affectation. [Ancien alinéa 5]
 Art. 122a [Teneur du 10. 6. 1998]
 5. Renonciation à un plan de quartier après un concours de projets (art. 93,1er al., lit. b LC)
@@ -2589,7 +2601,6 @@ résultat du concours.
 6 La décision relative à la renonciation définitive est notifiée en même temps que celle qui concerne le
 
 permis de construire et peut être attaquée conjointement avec cette dernière par voie de recours.
-
 Art. 122b [Introduit le 26. 10. 1994]
 6. Plan de quartier ayant valeur de permis de construire
 Pour qu'un plan de quartier ait valeur de permis de construire général ou ordinaire au sens de l'article 1,
@@ -2716,6 +2727,7 @@ Appendice
 6.3.1985 O
 BL 1985/112; en vigueur dès le 1. 1. 1986
 Modifications
+
 11.2.1987 O
 BL 1987/83; en vigueur dès le 16. 4. 1987
 2.12.1992 O
@@ -2730,7 +2742,6 @@ les plans de mesures de protection de l'air; en vigueur dès le 1. 1. 1994
 26.10.1994 O
 ROB 94–127; en vigueur dès le 1. 1. 1995
 Dispositions transitoires
-
 1. Reconnaissance des inventaires existants
 Les inventaires des objets particulièrement dignes de protection dressés avant le 1er janvier 1995
 peuvent être reconnus par le service spécialisé à titre d'inventaires au sens de l'article 10, 2e
@@ -2765,6 +2776,7 @@ l'article 29a, alinéa 2.
 25.10.2000 O
 ROB 00–113 (art. 43); O sur la protection du patrimoine; en vigueur dès le 1. 1. 2001
 Dispositions transitoires
+
 1. Reconnaissance des recensements architecturaux existants.
 Les inventaires de monuments historiques dressés avant le 1er janvier 1995 peuvent être
 reconnus par voie de décision par le service cantonal spécialisé comme des inventaires au sens
@@ -2785,7 +2797,6 @@ désignés au sens de l'article 152 de la loi sur les constructions.
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 11.2.2004 O
-
 ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 26.1.2005 O
 ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
@@ -2797,3 +2808,5 @@ ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des tr
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 24.10.2007 O
 ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
+9.4.2008 O
+ROB 08–42 (II.); O sur l'hôtellerie et la restauration (OHR); en vigueur dès le 1. 7. 2008
