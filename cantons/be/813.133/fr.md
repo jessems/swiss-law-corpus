@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105161/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/105167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -33,44 +33,54 @@ personnes dépendantes.
 Art. 2
 Composition
 1 La Commission compte dix-sept membres au maximum.
-2 Elle est composée des personnes suivantes:
+2 Elle est composée des personnes suivantes: [Alinéa 2 selon teneur du 2. 4. 2008]
 
 a
 
-deux médecins,
+le directeur ou la directrice de la santé publique et de la prévoyance sociale en tant que président
+ou présidente,
 
 b
 
-un pharmacien ou une pharmacienne,
+deux médecins,
 
 c
 
-respectivement un représentant ou une représentante des organisations de prévention des
-dépendances, des centres de consultation et de thérapie ambulatoires et des institutions
-résidentielles d’aide aux toxicomanes,
+un pharmacien ou une pharmacienne,
 
 d
+
+respectivement un représentant ou une représentante des organisations de promotion de la
+santé/prévention des dépendances, des centres de consultation et de thérapie ambulatoires et
+des institutions résidentielles d’aide aux toxicomanes,
+
+e
 
 respectivement un représentant ou une représentante de la Direction de la police et des affaires
 militaires et de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 
-e
+f
 
-quatre députés au Grand Conseil appartenant à des partis différents.
+quatre députés au Grand Conseil appartenant à des partis différents,
+
+g
+
+le chef ou la cheffe de l’Office des affaires sociales.
 
 3 Les autres membres de la Commission sont issus de milieux directement concernés par la promotion de
 
 la santé et la lutte contre les dépendances.
-Art. 3
-Nomination
+Art. 3 [Teneur du 2. 4. 2008]
+Nomination et constitution [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif nomme, sur proposition de la Direction de la santé publique et de la prévoyance
 
-sociale, le président ou la présidente et les membres de la Commission pour un mandat de quatre ans.
-2 La présidence peut être exercée conjointement par deux personnes.
-3 Le vice-président ou la vice-présidente est désignée par la Commission.
+sociale, les membres de la Commission pour un mandat de quatre ans.
+2 La Commission se constitue elle-même.
+3 La vice-présidence peut être exercée conjointement par deux personnes.
 
 Art. 4
 Séances
+
 1 Le président ou la présidente convoque la Commission aussi souvent que les affaires l’exigent, mais au
 
 moins quatre fois par an.
@@ -174,3 +184,6 @@ le chancelier: Nuspliger
 Appendice
 19.9.2007 O
 ROB 07–98; en vigueur dès le 1. 1. 2008
+Modification
+2.4.2008 O
+ROB 08–41; en vigueur dès le 1. 7. 2008
