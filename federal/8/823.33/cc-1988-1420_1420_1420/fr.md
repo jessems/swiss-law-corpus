@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Loi fédérale du 20 décembre 1985 sur la constitution de réserves de crise bénéficiant d'allégements fiscaux (LCRC)"
 short: "LCRC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20070101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de crise bénéficiant d’allégements fiscaux
 823.33
 
 (LCRC)
-du 20 décembre 1985 (Etat le 13 juin 2006)
+du 20 décembre 1985 (Etat le 1er juillet 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 31quinquies, al. 1, 2 et 4 de la constitution1,
@@ -170,6 +170,7 @@ Sont notamment considérées comme mesures de relance, celles qui sont propres �
 promouvoir un taux d’occupation équilibré ou à renforcer à long terme la compétitivité de l’entreprise, en particulier:
 
 4
+
 5
 
 a.
@@ -193,7 +194,8 @@ e.
 
 le recyclage et le perfectionnement professionnels des travailleurs.
 
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
 Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
 l’organisation du Département fédéral de l’économie - RS 172.216.1) (voir RO 2000 187
@@ -410,14 +412,19 @@ Art. 5a
 ...
 Art. 12, titre médian et al. 113
 ...
-Art. 27
+Art. 26a14
 
-Référendum et entrée en vigueur
+Disposition transitoire
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+1 Des réserves de crise au sens de la présente loi ne peuvent être constituées que
 
-Date de l’entrée en vigueur: 1er octobre 198814
+jusqu’à l’entrée en vigueur de la présente disposition.
+2 Le Conseil fédéral règle la dissolution des réserves existantes. Ce faisant, il peut
+
+déroger à l’art. 13.
+3 Il est habilité à abroger la présente loi dès que les réserves au sens de la présente loi
+
+sont dissoutes.
 
 11
 12
@@ -427,12 +434,25 @@ Date de l’entrée en vigueur: 1er octobre 198814
 RS 642.21. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 RS 823.32. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 Cet article est abrogé.
-ACF du 9 août 1988 (RO 1988 1427)
+Introduit par le ch. II 5 de la loi du 23 mars 2007 sur la réforme de l’imposition des
+entreprises II, en vigueur depuis le 1er juillet 2008 (RO 2008 2893 2901; FF 2005 4469).
 
 7
 
 823.33
+Art. 27
+
+Marché du travail et possibilités de travail
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er octobre 198815
+
+15
 
 8
 
-Marché du travail et possibilités de travail
+ACF du 9 août 1988 (RO 1988 1427)
