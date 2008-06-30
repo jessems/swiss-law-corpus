@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.113"
 title: "Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96972/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/96973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19088"
 format: "pdf"
 ---
@@ -13,11 +13,9 @@ format: "pdf"
 -1-
 
 Règlement
-fixant les frais et les indemnités à verser
-aux membres du corps de la Police cantonale
-valaisanne
+fixant les frais et les indemnités à verser aux membres du corps de la Police cantonale valaisanne
 du 21 septembre 1994
-
+______________________________________________________________
 Le Conseil d'Etat du Canton du Valais
 vu l'article 10 lettre f et l'article 32 du règlement d'exécution de la loi sur la
 Police cantonale du 1er octobre 1986;
@@ -87,27 +85,31 @@ Toutefois, l’agent est tenu d’occuper l’éventuel logement mis à sa dispo
 3
 A défaut d’un logement de service, l’indemnité à servir fera l’objet d’un
 examen particulier.
-Art. 61,2
-Service de nuit et de piquet
+Art. 61,2,3 Service de nuit et de piquet
 1
 Le service de nuit comprend le travail exécuté entre 20 heures et 6 heures.
 Les agents commandés pour un service de nuit touchent une indemnité compensatoire de six francs à l’heure.
 2
-Les membres de la Police cantonale de piquet «à domicile» reçoivent une
-indemnité pour le service d’attente de 1,25 franc par heure, avec un maximum
-de 15 francs par jour de travail ordinaire (service de huit heures et plus), et de
-30 francs par jour entier (24 heures/service d’attente).
+Les membres de la Police cantonale reçoivent pour le service d’attente à
+domicile ou dans les environs de celui-ci, une indemnité forfaitaire de 30
+francs par jour de travail ordinaire et de 48 francs par jour entier (24 heures)
+durant le week-end et les jours fériés ou chômés. Pour les heures isolées,
+l’indemnité est de 2 francs par heure.
 3
-Les diverses indemnités et compensations concernant le service de piquet ne
-sont pas cumulables entre elles, ni avec les indemnités prévues par le présent
-article.
-Art. 7
+Les diverses indemnités concernant le service de piquet sont comptabilisées
+également en cas d’intervention pendant le service de piquet.
+4
+Le temps d’intervention, y compris le temps de déplacement, est compensé
+en congé à raison de 125 pour cent dans la mesure où les besoins du service le
+permettent. Si tel n’est pas le cas, ce temps est indemnisé à 125 pour cent du
+traitement.
+
+550.113
+-3Art. 7
 Service des samedis, des dimanches, des fêtes et des jours chômés
 Pour le service des samedis, des dimanches, des fêtes et des jours chômés
 officiels, il est octroyé aux membres de la Police cantonale une indemnité de:
-
-550.113
--312,50 francs par demi-journée et de
+12,50 francs par demi-journée et de
 25
 francs par journée de travail (service de plus de huit heures)
 2,50 francs à l’heure, pour les heures isolées.
@@ -154,11 +156,11 @@ Décomptes et contrôles
 Le bien-fondé de ces frais et indemnités est examiné et les pièces justificatives sont contrôlées par les supérieurs hiérarchiques et transmises mensuellement au service de l’administration générale.
 2
 Lors de services spéciaux causant des frais extraordinaires, la liste des frais
-effectifs s’y rapportant est établie immédiatement et jointe au rapport
-d’exécution avec pièces justificatives à l’appui.
 
 550.113
--4Art. 13
+-4effectifs s’y rapportant est établie immédiatement et jointe au rapport
+d’exécution avec pièces justificatives à l’appui.
+Art. 13
 Réadaptation des indemnités
 Les indemnités prévues dans le présent règlement seront réadaptées en même
 temps que celles des autres fonctionnaires et employés d’Etat.
@@ -238,7 +240,10 @@ RO/VS 2001, 187
 2
 modification du 15 octobre 2003 / 24 novembre
 2004: n.: art. 8; n.t.: art. 6
-BO No 49/2004
+RO/VS 2004, 274
+3
+modification du 23 avril 2008: n.t.: art. 6
+BO No 26/2008
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -247,3 +252,4 @@ vigueur
 1.1.1995
 1.2.2001
 1.1.2005
+1.7.2008

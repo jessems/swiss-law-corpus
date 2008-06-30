@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.113"
 title: "Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96972/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/96973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19088"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 betreffend die Entschädigungen an die Mitglieder
 der Kantonspolizei Wallis
 vom 21. September 1994
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 10 Buchstabe f und Artikel 32 des Ausführungsreglements
 zum Gesetz über die Kantonspolizei vom 1. Oktober 1986;
@@ -47,11 +47,10 @@ Mahlzeitenentschädigungen sowie der im Rahmen der Dienstreise verursachten Ausl
 3
 Die Berechnung der Mahlzeitenentschädigung berücksichtigt eine Beteiligung des Beamten.
 4
-Die Entschädigungen für Mahlzeiten und Übernachten können nur in Rechnung gestellt werden, wenn tatsächlich Auslagen für Mahlzeiten und Über-
+Die Entschädigungen für Mahlzeiten und Übernachten können nur in Rechnung gestellt werden, wenn tatsächlich Auslagen für Mahlzeiten und Übernachtungen ausserhalb des Wohnsitzes oder des eigentlichen Arbeitsortes
 
 550.113
--2nachtungen ausserhalb des Wohnsitzes oder des eigentlichen Arbeitsortes
-entstanden sind. Drittpersonen offerierte Mahlzeiten werden nicht vergütet.
+-2entstanden sind. Drittpersonen offerierte Mahlzeiten werden nicht vergütet.
 Der Kommandant kann ausnahmsweise und den Bedürfnissen des Dienstes
 Rechnung tragend, die Entrichtung der Entschädigung für am Wohnort
 und/oder am Arbeitsort eingenommene Mahlzeiten bewilligen.
@@ -83,18 +82,22 @@ gestellte Unterkunft zu beziehen.
 3
 Die zu bezahlende Vergütung wird einer besonderen Prüfung unterzogen,
 wenn keine Dienstunterkunft zur Verfügung steht.
-Art. 61,2
-Nacht- und Bereitschaftsdienst
+Art. 61,2,3 Nacht- und Bereitschaftsdienst
 1
 Der Nachtdienst erstreckt sich vom 20 bis 6 Uhr. Für Arbeitsverrichtungen
 während dieser Zeit hat der Beamte Anrecht auf sechs Franken pro Stunde.
 2
-Die Mitglieder der Kantonspolizei erhalten für einen Bereitschaftsdienst «zu
-Hause» eine Entschädigung von 1,25 Franken pro Stunde, mit einem Maximum von 15 Franken pro gewöhnlichen Arbeitstag (für einen acht Stunden
-oder mehr dauernden Dienst) und von 30 Franken pro ganzen Tag (24 Stunden Bereitschaftsdienst).
+Die Mitglieder der Kantonspolizei erhalten für den Bereit schaftsdienst am
+Wohnort oder in dessen Umgebung eine Pauschalentschädigung von 30 Franken pro ordentlichen Arbeitstag und von 48 Franken für einen ganzen Tag (24
+Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die
+Vergütung für einzelne Stunden beträgt zwei Franken pro Stunde.
 3
-Die verschiedenen Entschädigungen und Vergütungen betreffend den Bereitschaftsdienst sind nicht kumulierbar, weder untereinander noch mit den in
-diesem Artikel vorgesehenen Entschädigungen.
+Die verschiedenen Entschädigungen für Pikettdienst werden auch im Falle
+eines Einsatzes während des Pikettdienstes verrechnet.
+4
+Die Einsatzzeit, einschliesslich der Reisezeit, wird zu 125 Prozent durch die
+Freizeit ausgeglichen, soweit die Bedürfnisse der Dienststelle es erlauben.
+Andernfalls wird diese Zeit zu 125 Prozent der Besoldung vergütet.
 Art. 7
 
 Dienst an Samstagen, Sonntagen, Feiertagen und arbeitsfreien
@@ -218,22 +221,26 @@ Fr.
 
 550.113
 -5Titel und Änderungen
-
-Publikation
-
 R betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis vom 21. September 1994
 1
 Änderung vom 21. März 2001: a.: Art. 8; n.W.:
 Art. 6, Anhang
-GS/VS 2001, 191
 2
 Änderung vom 15. Oktober 2003 / 24. November
-Abl. Nr. 49/2004
 2004: n.: Art. 8; n.W.: Art. 6
+3
+Änderung vom 23. April 2008: n.W.: Art. 6
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
 
 In Kraft
 
 1.1.1995
 1.2.2001
+GS/VS 2001, 191
+GS/VS 2004, 285
+Abl. Nr. 26/2008
+
 1.1.2005
+1.7.2008
