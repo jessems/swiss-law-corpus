@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 1° gennaio 2008)
+del 16 dicembre 1985 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -928,8 +928,8 @@ doganali e all’autorità cantonale competente per l’azione penale.34
 
 Nuovo testo giusta il n. II 13 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3561).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
@@ -955,14 +955,22 @@ mento atmosferico sull’insieme del territorio svizzero.
 
 incarico dell’Ufficio federale, la Rete nazionale d’osservazione degli inquinanti
 atmosferici (NABEL).
+Art. 39a35
+
+Geoinformazione
+
+L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
+minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
+quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
+del 21 maggio 200836 sulla geoinformazione.
 
 Sezione 2: Modificazione e abrogazione del diritto vigente
-Art. 4035
+Art. 4037
 Art. 41
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 10 dicembre 198436 sulla lotta contro l’inquinamento atmosferico
+L’ordinanza del 10 dicembre 198438 sulla lotta contro l’inquinamento atmosferico
 dovuto ai riscaldamenti è abrogata.
 
 Sezione 3: Disposizione transitoria
@@ -980,16 +988,16 @@ in ogni caso però per i casi più urgenti.
 
 già in atto devono essere allestiti entro 3 anni dall’entrata in vigore della presente
 ordinanza.
-
-Sezione 4: Entrata in vigore
-Art. 43
-La presente ordinanza entra in vigore il 1° marzo 1986.
-
 35
 36
+37
+38
 
 14
 
+Introdotto dal n. 8 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+RS 510.620
 Abrogato dal n. IV 30 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1984 1516]
@@ -998,10 +1006,14 @@ Inquinamento atmosferico
 
 814.318.142.1
 
-Disposizioni finali della modifica del 20 novembre 199137
-Disposizioni finali della modifica del 15 dicembre 199738
-Disposizioni finali della modifica del 25 agosto 199939
-Disposizioni finali della modifica del 30 aprile 200340
+Sezione 4: Entrata in vigore
+Art. 43
+La presente ordinanza entra in vigore il 1° marzo 1986.
+
+Disposizioni finali della modifica del 20 novembre 199139
+Disposizioni finali della modifica del 15 dicembre 199740
+Disposizioni finali della modifica del 25 agosto 199941
+Disposizioni finali della modifica del 30 aprile 200342
 1 Gli impianti per i quali è necessario un permesso di costruzione o un’approvazione
 
 dei piani, e per i quali non è stata ancora presa una decisione giuridicamente vincolante al momento dell’entrata in vigore della presente modifica devono adempiere le
@@ -1012,27 +1024,21 @@ già i limiti preventivi delle emissioni ai sensi delle disposizioni vigenti
 dell’ordinanza, Sono fatte salve le disposizioni dell’articolo 10 capoverso 2 lettere a
 e c.
 
-Disposizioni finali della modifica del 23 giugno 200441
+Disposizioni finali della modifica del 23 giugno 200443
 1 Per gli impianti che in virtù della modifica del 23 giugno 2004 devono essere
 
 risanati, ma che adempiono già alle limitazioni preventive delle emissioni previste
 dalle disposizioni anteriori, l’autorità concede, in deroga all’articolo 10, un termine
 di risanamento da sei a dieci anni. Sono fatte salve le disposizioni dell’articolo 10
 capoverso 2 lettere a e c.
-2 Gli impianti ai sensi dell’articolo 20 che hanno superato la prova di omologazione
-
-sulla base delle disposizioni anteriori della presente ordinanza42, possono ancora
-essere messi in commercio.
-
-37
-
-38
-
 39
 
 40
+
 41
+
 42
+43
 
 RU 1991 124. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
@@ -1045,7 +1051,6 @@ l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
 RU 2003 1345
 RU 2004 3561
-RU 1998 223
 
 15
 
@@ -1053,12 +1058,16 @@ RU 1998 223
 
 Protezione dell'equilibrio ecologico
 
+2 Gli impianti ai sensi dell’articolo 20 che hanno superato la prova di omologazione
+
+sulla base delle disposizioni anteriori della presente ordinanza44, possono ancora
+essere messi in commercio.
 3 La benzina per motori e l’olio diesel che soddisfano le esigenze anteriori
 
-dell’allegato 5 della presente ordinanza43 possono essere messi in commercio a partire
+dell’allegato 5 della presente ordinanza45 possono essere messi in commercio a partire
 dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre 2008.
 
-Disposizioni finali della modifica del 4 luglio 200744
+Disposizioni finali della modifica del 4 luglio 200746
 1 Per gli impianti che conformemente alla modifica del 4 luglio 2007 devono essere
 
 risanati, ma che adempiono già le limitazioni preventive delle emissioni previste
@@ -1075,18 +1084,20 @@ le esigenze di cui all’allegato 4. Tali esigenze sono considerate soddisfatte,
 impianti in questione è stato conferito il marchio di qualità di Energia legno Svizzera
 per impianti a combustione alimentati con legna dopo il 31 dicembre 2003.
 
-43
 44
+45
+46
 
 16
 
+RU 1998 223
 RU 1999 2498
 RU 2007 3875
 
 Inquinamento atmosferico
 
 814.318.142.1
-Allegato 145
+Allegato 147
 (art. 3 cpv. 1)
 
 Limitazione preventiva generale delle emissioni
@@ -1125,7 +1136,7 @@ Emissioni
 
 L’entità delle emissioni è espressa in:
 
-45
+47
 
 a.
 
@@ -1688,11 +1699,11 @@ per la somma di dette sostanze.
 rispettate le esigenze secondo i capoversi 1 e 2, ma, se il flusso di massa totale è pari
 o superiore a 3,0 kg/h, la somma di dette sostanze non deve superare il valore limite
 di 150 mg/m3.
-5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno46,
+5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno48,
 
 ma che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a.
-6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200547
+6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200549
 sulla riduzione dei rischi inerenti ai prodotti chimici, riducono lo strato di ozono e
 che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a. Restano salve le
@@ -1770,9 +1781,9 @@ C4H8O
 
 Alcooli alchilici
 Aldeide butirrica
-46
+48
 
-47
+49
 
 3
 
@@ -2438,10 +2449,10 @@ Sostanze cancerogene
 Definizione
 
 Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco dei
-valori limite d’esposizione sui posti di lavoro48 dell’Istituto nazionale svizzero di
+valori limite d’esposizione sui posti di lavoro50 dell’Istituto nazionale svizzero di
 assicurazione contro gli infortuni (INSAI).
 
-48
+50
 
 28
 
@@ -2749,7 +2760,7 @@ C6H9NO
 
 Protezione dell'equilibrio ecologico
 
-Allegato 249
+Allegato 251
 (art. 3 cpv. 2 lett. a)
 
 Limitazioni completive o derogatorie delle emissioni
@@ -2844,7 +2855,7 @@ Impianti per la produzione di alluminio
 
 Impianti per la rifusione di metalli non ferrosi
 
-49
+51
 
 32
 
@@ -3490,7 +3501,7 @@ loro funzionamento normale;
 b.
 
 durante l’operazione di rifornimento degli autoveicoli muniti di bocchettone
-normalizzato50 del serbatoio vengano emesse al massimo il 10 per cento
+normalizzato52 del serbatoio vengano emesse al massimo il 10 per cento
 delle sostanze organiche contenute nell’aria compressa; tale esigenza è considerata adempita quando i risultati delle misurazioni effettuate da un organo
 ufficiale lo attestano e quando il sistema di ricupero dei vapori è stato installato e funziona conformemente alle norme.
 
@@ -3498,7 +3509,7 @@ ufficiale lo attestano e quando il sistema di ricupero dei vapori è stato insta
 
 mediante piccoli apparecchi di distribuzione.
 
-50
+52
 
 Norma US SAE 1140
 Fonte: SAE European Office, 27-29 Knowl Piece, Wilbury Way, Hitchin, Herts SG4
@@ -3741,7 +3752,7 @@ Distanze minime
 1 Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abi-
 
 tate, conformemente alle regole riconosciute in zootecnia. Come tali valgono in particolare le raccomandazioni della Stazione di ricerche d’economia aziendale e di
-genio rurale51.
+genio rurale53.
 2 Le distanze minime possono essere ridotte, se l’aria di scarico maleodorante viene
 
 purificata.
@@ -3752,7 +3763,7 @@ Impianti di ventilazione
 
 Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute
 in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle
-Norme svizzere sul clima nelle stalle52.
+Norme svizzere sul clima nelle stalle54.
 
 52
 521
@@ -3781,8 +3792,8 @@ a.
 b.
 c.
 
-51
-52
+53
+54
 
 46
 
@@ -4074,7 +4085,7 @@ rifiuti ai sensi dell’allegato 5 cifra 3 capoverso 2 lettera b.
 
 3 Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti
 
-emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200553 sul traffico di
+emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200555 sul traffico di
 rifiuti (OTRif).
 
 712
@@ -4111,7 +4122,7 @@ insieme a rifiuti liquidi o gassosi.
 
 un periodo d’esercizio di parecchie ore.
 
-53
+55
 
 50
 
@@ -4187,7 +4198,7 @@ Monossido di carbonio
 l.
 
 Diossine e furani, indicati come totale degli equivalenti
-di tossicità secondo EN 1948-154
+di tossicità secondo EN 1948-156
 
 0,1 ng/m3
 
@@ -4210,7 +4221,7 @@ Sorveglianza
 
 1 Si devono continuamente misurare e registrare:
 
-54
+56
 
 a.
 
@@ -4850,7 +4861,7 @@ dei gas di scarico. L’Ufficio federale emana direttive.
 
 Inquinamento atmosferico
 
-Allegato 355
+Allegato 357
 (art. 3 cpv. 2 lett. b)
 
 Limitazioni completive o derogatorie delle emissioni
@@ -4898,7 +4909,7 @@ Controllo degli impianti a combustione
 I seguenti impianti a combustione non sottostanno alla misurazione periodica ai
 sensi dell’articolo 13 capoverso 3:
 
-55
+57
 
 a.
 
@@ -5866,7 +5877,7 @@ G1, G2 ... Gn
 
 =
 
-valore limite d’emissione dei diversi combustibili56
+valore limite d’emissione dei diversi combustibili58
 
 E1, E2 ... En
 
@@ -5892,7 +5903,7 @@ combustibili).
 
 analogia secondo il capoverso 2.
 
-56
+58
 
 Osservazione:
 Come valori limite d’emissione per gli ossidi di zolfo valgono:
@@ -5909,7 +5920,7 @@ G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cen
 
 Protezione dell'equilibrio ecologico
 
-Allegato 457
+Allegato 459
 (art. 3 cpv. 2 lett. c)
 
 Esigenze per gli impianti a combustione
@@ -5932,7 +5943,7 @@ come pure i valori limite delle emissioni previsti nella tabella seguente.
 Tipo d’impianto
 
 Norma europea
-determinante58
+determinante60
 
 Bruciatore ad aria soffiata alimentato con EN 267
 olio da riscaldamento «extra leggero»
@@ -5946,9 +5957,9 @@ olio da riscaldamento «extra leggero»
 Caldaia con bruciatori ad aria soffiata per EN 303 e 304
 combustibili gassosi (art. 20 cpv. 1 lett. c)
 
-57
+59
 
-58
+60
 
 72
 
@@ -5989,7 +6000,7 @@ Inquinamento atmosferico
 Tipo d’impianto
 
 Norma europea
-determinante58
+determinante60
 
 Caldaia e generatore di calore a circolazio- EN 297, EN 483
 ne per combustibili gassosi con bruciatore EN 625, EN 656
@@ -6046,7 +6057,7 @@ devono soddisfare le esigenze d’igiene dell’aria previste dalle norme europe
 Tipo di impianto
 
 Norma europea
-determinante59
+determinante61
 
 Caldaia per impianti alimentati con EN 303-5 o
 legna in pezzi e con carbone, con EN 12809
@@ -6062,7 +6073,7 @@ EN 12809
 Stufa a combustibile solido
 EN 13240
 
-59
+61
 
 Esigenze particolari (valori limite d’emissione)a
 per il monossido di carbonio (CO) e per le particelle solide (polvere)
@@ -6171,7 +6182,7 @@ altri tipi di caldaie
 Inquinamento atmosferico
 
 814.318.142.1
-Allegato 560
+Allegato 562
 (art. 21 e 24)
 
 Esigenze in materia di combustibili e carburanti
@@ -6209,7 +6220,7 @@ Definizione
 
 Sono considerati altri combustibili liquidi i composti organici liquidi che bruciano
 come l’olio da riscaldamento «extra leggero» e che soddisfano le esigenze della cifra
-15261.
+15263.
 
 132
 
@@ -6220,9 +6231,9 @@ Esigenze
 elevate né emissioni di altre sostanze nocive rispetto alle emissioni prodotte dalla
 combustione dell’olio da riscaldamento «extra leggero».
 
-60
+62
 
-61
+63
 
 Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. I dell’O del
 25 ago. 1999 (RU 1999 2498), il n. II delle O del 23 giu. 2004 (RU 2004 3561) e del
@@ -6263,7 +6274,7 @@ Idrocarburi aromatici policlorurati
 Applicabilità dell’allegato 2, cifra 71
 
 Gli altri composti organici liquidi che non soddisfano le esigenze secondo la cifra
-15262 sono considerati rifiuti speciali.
+15264 sono considerati rifiuti speciali.
 
 2
 
@@ -6298,7 +6309,7 @@ getto né ricoperti con un rivestimento contenente composti organo-alogenati.
 
 a.
 
-62
+64
 
 76
 
@@ -6614,7 +6625,7 @@ messo in commercio soltanto se il tenore di zolfo ammonta a un massimo di
 
 Protezione dell'equilibrio ecologico
 
-Allegato 663
+Allegato 665
 (art. 6 cpv. 3)
 
 Altezza minima dei camini industriali
@@ -6659,7 +6670,7 @@ Determinazione di H0 nei singoli casi
 
 sciute per l’altezza dei camini e la diffusione dei gas di scarico, se:
 
-63
+65
 
 80
 
@@ -6902,7 +6913,7 @@ H1 = altezza minima del camino in zona piana senza ostacoli (cifra 4)
 
 Protezione dell'equilibrio ecologico
 
-Allegato 764
+Allegato 766
 (art. 2 cpv. 5)
 
 Valori limite d’immissione
@@ -6995,7 +7006,7 @@ di polvere
 
 100 µg/m2 × giorno
 
-64
+66
 
 86
 
