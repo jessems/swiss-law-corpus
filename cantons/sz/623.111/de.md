@@ -3,25 +3,21 @@ jurisdiction: "SZ"
 number: "623.111"
 title: "Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen"
 lang: "de"
-version: "1994-12-01"
-source: "https://www.lexfind.ch/tolv/82792/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf"
 ---
 
 623.111
-Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittel1
-schulen (Mittelschulstatut)
+Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) 1
 (Vom 1. Oktober 1973)
 
 Der Regierungsrat des Kantons Schwyz,
 in Ausführung des Gesetzes vom 23. März 1972 über die Mittelschulen im
-2
-3
-Kanton Schwyz und der Verordnung vom 9. Mai 1973 über die Mittelschulen,
+Kanton Schwyz 2 und der Verordnung vom 9. Mai 1973 über die Mittelschulen,3
 
 beschliesst:
-
 I. Schulbehörden
 §1
 
@@ -52,7 +48,7 @@ und den Vertretern der Konkordatspartner;
 b) in der Kantonsschule «Kollegium Schwyz» aus sieben Mitgliedern, wovon
 zwei vom Verein Kollegium Maria Hilf bestimmt werden;
 c) in der kantonalen Mittelschule Pfäffikon aus fünf Mitgliedern.
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 1
 
@@ -91,13 +87,13 @@ Der Schulrat tritt zusammen, so oft er vom Präsidenten einberufen wird, mindest
 d) Beratende Teilnahme
 
 1
-
 Der Rektor nimmt an den Sitzungen des Schulrates mit beratender Stimme
 teil. Der Internatsleiter und der Verwalter nehmen teil, wenn Belange ihres Aufgabenkreises behandelt werden. Der Schulrat kann zudem Vertreter der Lehrerschaft zu den Sitzungen einladen; er ist zur Einladung verpflichtet, wenn die
 Lehrerschaft ein Anliegen vorzutragen wünscht.
 2
 Durch Reglement kann der Schulrat mit Genehmigung des Regierungsrates die
 beratende Teilnahme von Vertretern der Eltern und der Schüler umschreiben.
+
 §6
 
 e) Rechte und Pflichten der Mitglieder
@@ -112,7 +108,6 @@ Tagesinternat zu besuchen.
 f) Honorierung der Mitglieder
 
 1
-
 Die Mitglieder des Schulrates werden nach den für die Mitglieder kantonaler
 Kommissionen geltenden Ansätzen honoriert und beziehen die entsprechenden
 Spesenvergütungen.
@@ -124,8 +119,6 @@ II. Leitung und Verwaltung der kantonalen Mittelschulen
 
 1. Rektor
 
-1
-
 Dem Rektor obliegt die unmittelbare Leitung der Schule.
 Er trifft alle Massnahmen und Entscheide, für die keine andere Instanz der
 Schule zuständig ist.
@@ -136,8 +129,8 @@ die Fächer zu.
 Er entscheidet unter Vorbehalt von § 3 Buchstabe f über die Aufnahme von
 Schülern in die Schule, das Internat oder das Tagesinternat.
 5
-In der Verwaltung stellt er auf Antrag des Verwalters das Hauspersonal an (§ 14
-der Verordnung), regelt die Kompetenzen in dessen Bereich, sorgt für einen
+In der Verwaltung stellt er auf Antrag des Verwalters das Hauspersonal an (§
+14 der Verordnung), regelt die Kompetenzen in dessen Bereich, sorgt für einen
 ordnungsgemässen Geschäftsgang und visiert die Rechnungen.
 6
 Im Bereich des Internates oder des Tagesinternates sorgt er für die Koordination mit Schule und Verwaltung und ist befugt, dem Internatsleiter und dem
@@ -150,6 +143,7 @@ Verhaltens der Schüler im Internat getroffen werden müssen, steht dem Internat
 8
 Der Rektor kann mit Zustimmung des Schulrates einzelne seiner Befugnisse
 einem Stellvertreter oder Leitern von Schulabteilungen abtreten.
+1
 2
 
 §9
@@ -157,17 +151,17 @@ einem Stellvertreter oder Leitern von Schulabteilungen abtreten.
 2. Internatsleiter
 
 1
-
 Der Internatsleiter führt das Internat nach den Weisungen des Schulrates (§ 9
 der Verordnung) und des Rektors.
 2
 Er kann mit Zustimmung des Schulrates und des Rektors einzelne seiner Befugnisse Abteilungspräfekten übertragen.
+
 § 10
 
 3. Verwalter
 
 Der Verwalter führt das Rechnungswesen und besorgt die Liegenschaftsverwaltung und den Einkauf nach den Vorschriften über den kantonalen Finanzhaushalt und den besonderen Weisungen des Rektors und der Aufsichtsbehörden.
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 3
 
@@ -177,32 +171,32 @@ III. Lehrer
 
 1. Rechte und Pflichten
 
-1
-
 Die Lehrer der kantonalen Mittelschulen sind befugt und verpflichtet, den
 Unterricht nach Massgabe der mit der Wahl oder Anstellung verbundenen Aufträge und nach den Anordnungen des Rektors zu erteilen. Der Rektor und die
 Aufsichtsbehörden haben sie bei der Erfüllung dieser Aufgabe zu unterstützen.
 2
 Der Regierungsrat setzt mit besonderen Beschlüssen die wöchentlichen
 Pflichtstunden sowie deren Kompensation fest.
-§ 12
+1
+
+§ 12 4
 
 2. Fortbildung
 
-1
-
-Das Erziehungsdepartement organisiert Fortbildungskurse für Mittelschullehrer
-in Zusammenarbeit mit dem kantonalen Mittelschullehrerverband oder ermöglicht diesen die Teilnahme an ausserkantonalen Kursen. Es kann sie zur Teilnahme verpflichten.
+Das Bildungsdepartement organisiert Fortbildungskurse für Mittelschullehrer in
+Zusammenarbeit mit dem kantonalen Mittelschullehrerverband oder ermöglicht
+diesen die Teilnahme an ausserkantonalen Kursen. Es kann sie zur Teilnahme
+verpflichten.
 2
 Den Lehrern kantonaler Mittelschulen werden die Kurskosten sowie die Kosten
 für Fahrt, Unterkunft und Verpflegung nach den für das Kantonspersonal geltenden Richtlinien vergütet.
 3
 Über die Beurlaubung von Lehrern zur Fortbildung entscheidet der Regierungsrat von Fall zu Fall.
+1
+
 § 13
 
 3. Teilnahme an Leitung und Verwaltung
-
-1
 
 Die Lehrer der kantonalen Mittelschulen oder ihre Vertreter sind durch periodische Konferenzen mit dem Rektor und dem Verwalter über die Probleme der
 Schule und der Verwaltung zu informieren.
@@ -210,18 +204,19 @@ Schule und der Verwaltung zu informieren.
 Die Lehrer oder ihre Vertreter sind, dringliche Fälle vorbehalten, vor dem Erlass
 von Weisungen und Entscheiden, welche sie oder ihren Wirkungskreis betreffen,
 von den zuständigen Instanzen anzuhören.
+1
+
 § 14
 
 4. Anwendung des Beamtenrechts
 
-1
-
 Im übrigen richten sich Rechte und Pflichten der Lehrer nach den Dienstvorschriften des Staatspersonals.
 2
 Der Ferienanspruch richtet sich nach der Dauer des Schuljahres.
+1
+
 IV. Schüler
 § 15
-1
 
 1. Allgemein
 
@@ -231,6 +226,8 @@ nicht durch Gesetz, Verordnung oder Mittelschulstatut geregelt sind, der Erziehu
 Vorbehalten bleiben besondere Vorschriften über das Internat (§ 17 Abs. 2 der
 Verordnung) sowie die Teilnahme von Vertretern der Eltern und Schüler an den
 Sitzungen des Schulrates, die vom Schulrat zu erlassen sind.
+1
+
 4
 
 623.111
@@ -239,43 +236,24 @@ Sitzungen des Schulrates, die vom Schulrat zu erlassen sind.
 2. Schulgeld
 
 Der Regierungsrat setzt das Schul- und Internatsgeld für die kantonalen Mittelschulen für jedes Schuljahr fest (§ 16 Abs. 1 der Verordnung).
-§ 17
-
-4
-
-3. Kostenausgleich gemäss § 6 des Gesetzes
-
-1
-
-Der Regierungsrat setzt für jedes Schuljahr Ansätze fest, die Schülern, welche
-im Sinne von § 6 des Gesetzes ausgleichsberechtigt sind, ausgerichtet werden
-und umschreibt den Kreis der Bezugsberechtigten.
-2
-Die Ansätze beziehen sich auf die Unterkunft, die Verpflegung und die Reisespesen.
-3
-Den Entscheid über die Entschädigung und deren Ausmass trifft das Erziehungsdepartement.
-4
-Soweit die Kosten nicht aus Stipendienkrediten bestritten werden können,
-werden sie der Staatsrechung belastet.
-5
-Das Erziehungsdepartement erlässt die erforderlichen administrativen Weisungen.
+§ 17 5
 V. Verwaltungs- und Hauspersonal
 § 18
 
 Rechte und Pflichten
 
 1
-
 Rechte und Pflichten des Verwaltungs- und Hauspersonals der kantonalen
 Mittelschulen umschreibt der Schulrat in Reglementen oder Pflichtenheften.
 2
 Für das vom Regierungsrat gewählte Personal gelten im übrigen die Vorschriften über das Dienstverhältnis des Staatspersonals.
+
 VI. Schlussbestimmungen
 § 19
 
 1. Inkrafttreten
 
-Dieses Statut tritt mit der Veröffentlichung in Kraft.
+Dieses Statut tritt mit der Veröffentlichung in Kraft.6
 § 20
 
 2. Veröffentlichung
@@ -283,15 +261,19 @@ Dieses Statut tritt mit der Veröffentlichung in Kraft.
 Dieses Statut wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
-
-GS 16-339 mit Änderung vom 14. November 1994 (GS 18-491).
+GS 16-339 mit Änderungen vom 14. November 1994 (GS 18-491) und vom 17. Juni 2008
+(GS 22-22aa).
+2
 SRSZ 623.100.
 3
 SRSZ 623.110.
 4
-Abs. 2 in der Fassung vom 14. November 1994; in Kraft getreten am 1. Dezember 1994.
-2
+Abs. 1 in der Fassung vom 17. Juni 2008.
+5
+Aufgehoben am 17. Juni 2008.
+6
+Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 5
