@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/182000/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/182001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 - 1-
 
 Ordonnance
-concernant le traitement des fonctionnaires
-et employés de l'Etat du Valais
+concernant le traitement des fonctionnaires et employés de l'Etat du Valais
 du 10 juillet 1997
 ______________________________________________________________
 Le Conseil d'Etat du canton du Valais
@@ -440,27 +439,26 @@ En cas de service de présence, le personnel doit se tenir dans un lieu de trava
 Le service de piquet est autorisé dans les unités d'organisation mentionnées à
 l'article 29, ainsi que dans les autres unités d'organisation désignées par le
 Conseil d'Etat.
-Art. 29ter3 Service de piquet - Indemnités et compensation
+Art. 29ter3,14 Service de piquet - Indemnités et compensation
 1
-L'indemnité pour le service d'attente est de 1,25 franc par heure, avec un
-maximum de 15 francs par jour de travail ordinaire (semaine), et de 30 francs
-par jour entier (24 heures) durant le week-end et les jours fériés ou chômés.
-L'indemnité pour le service de présence est de 4 francs par heure.
+L'indemnité forfaitaire pour le service d'attente est de 30 francs par jour de
+travail ordinaire (semaine) et de 48 francs par jour entier (24 heures) durant le
+week-end et les jours fériés ou chômés. Pour les heures isolées, l’indemnité
+est de 2 francs par heure. L'indemnité pour le service de présence est de six
+francs par heure.
 2
 Le temps d'intervention, y compris le temps de déplacement, est compensé
 en congé à raison de 125 pour cent dans la mesure où les besoins du service le
 permettent. Si tel n'est pas le cas, ce temps est indemnisé à 125 pour cent du
-traitement.
 
 172.410
-- 10 3
-
-Les diverses indemnités et compensations concernant le service de piquet ne
-sont pas cumulables entre elles, ni avec les indemnités prévues par l'article 29
-de la présente ordonnance.
+- 10 traitement.
+3
+Les diverses indemnités concernant le service de piquet sont comptabilisées
+également en cas d’intervention pendant le service de piquet.
 4
-Les modalités de paiement des indemnités sont arrêtées par le département
-des finances et de l'économie.
+Les modalités de paiement des indemnités sont arrêtées par le Département
+en charge des finances cantonales.
 5
 Les indemnités pour le personnel d'entretien du service des routes et des
 cours d'eau sont fixées par un règlement spécial du Conseil d'Etat.
@@ -509,12 +507,12 @@ cours d'enseignement peut se faire au bureau pendant l'horaire normal de travail
 est rémunéré sur la base du tarif prévu à l'alinéa 2. Les services concernés
 fixeront dès lors de cas en cas, sur préavis de la direction de l'école, la durée
 en heures relative à la préparation et aux corrections.
-4
-Les fonctionnaires donnant des conférences découlant de leur fonction en
-dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revan-
 
 172.410
-- 11che, ils pourront compenser le temps consacré à ces conférences, dans une
+- 114
+
+Les fonctionnaires donnant des conférences découlant de leur fonction en
+dehors de l'horaire normal de travail, ne touchent pas d'honoraires. En revanche, ils pourront compenser le temps consacré à ces conférences, dans une
 mesure compatible avec la bonne marche du service.
 5
 Les intéressés sont mis au bénéfice des dispositions concernant les indemnités de déplacement servies habituellement.
@@ -558,10 +556,10 @@ titulaire, voire répondre à un intérêt de l'Etat;
 b) le temps d'absence du titulaire ne doit en aucun cas perturber la bonne
 marche du travail; il est à compenser par du temps pris sur les vacances,
 voire sur les heures supplémentaires;
-c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
 
 172.410
-- 12 d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
+- 12 c) les honoraires perçus ne dépassant pas 3000 francs par an demeurent acquis au titulaire;
+d) toute autorisation est valable pour une période administrative et renouvelable d'année en année.
 
 Chapitre 7: Vacances, congés spéciaux, reconnaissance de la
 fidélité et départs à la retraite
@@ -614,13 +612,13 @@ deux jours ouvrables
 beau-père ou belle-mère
 deux jours ouvrables
 b) En cas de décès, si l'ensevelissement a lieu un jour ouvrable
-petits-enfants
+
+172.410
+- 13petits-enfants
 un jour
 grand-père ou grand-mère
 un jour
-
-172.410
-- 13beau-frère ou belle-sœur
+beau-frère ou belle-sœur
 un jour
 oncle ou tante
 un jour
@@ -679,11 +677,12 @@ de dite charge en dehors des heures ordinaires de travail.
 2
 Est considérée comme charge publique celle faisant l'objet d'une élection, et
 non d'une nomination.
-3
-Le congé est subordonné à l'autorisation du chef de service, respectivement
 
 172.410
-- 14 du chef de département.
+- 14 3
+
+Le congé est subordonné à l'autorisation du chef de service, respectivement
+du chef de département.
 4
 Lorsque la limite maximale de dix jours est atteinte, les éventuelles absences
 supplémentaires sont prises en compte comme vacances, ou font l'objet de
@@ -730,10 +729,10 @@ d'une commission de feu locale.
 Art. 419
 Congés non payés
 Le chef de service, sur demande motivée, et préavis du service du personnel et
-de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
 
 172.410
-- 15une durée maximale de trois mois, pour autant que l'activité du service ne soit
+- 15de l'organisation, peut accorder à un fonctionnaire un congé non payé pour
+une durée maximale de trois mois, pour autant que l'activité du service ne soit
 pas perturbée de façon considérable. Au-delà de cette durée la compétence de
 décision appartient au chef de département.
 Art. 4210 Reconnaissance de la fidélité et départs à la retraite
@@ -774,14 +773,12 @@ Art. 44
 Dispositions particulières
 Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispositions particulières concernant la procédure d'appréciation des prestations et du
 comportement.
-Art. 45
-Entrée en vigueur
-1
-La présente ordonnance sera publiée au Bulletin officiel.
 
 172.410
-- 16 2
-
+- 16 Art. 45 Entrée en vigueur
+1
+La présente ordonnance sera publiée au Bulletin officiel.
+2
 Elle entre en vigueur au 1er janvier 1998, à l'exception des articles 14 à 23
 concernant le correctif, l'augmentation progressive liée à la prestation, la
 prime de performance, et les paliers d'attente, pour lesquels l'entrée en vigueur
@@ -826,6 +823,8 @@ modification du 24 janvier 2007: n.: art. 37bis;
 n.t.: art. 28, 36, 37, 38bis, 39
 13
 modification du 29 janvier 2008: n.t.: art. 25
+14
+modification du 23 avril 2008 : n.t.: art. 29ter
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -868,9 +867,11 @@ RO/VS 2004, 182
 BO No 49/2006
 BO No 6/2007
 BO No 17/2008
+BO No 26/2008
 
 1.1.2007
 1.1.2008
 1.1.2007
 1.1.2008
 1.5.2008
+1.7.2008
