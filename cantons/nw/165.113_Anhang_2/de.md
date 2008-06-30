@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113_Anhang_2"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 2: Lohnbänder)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/182257/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/182258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32205"
 format: "pdf"
 ---
@@ -12,167 +12,169 @@ format: "pdf"
 165.113_Anhang_2: Lohnbänder 1
 Band
 Funktionslohn
-(5/8 des
-maximalen
+(5/8 des maximalen
 Funktions- und
 Leistungslohnes)
 
 Maximaler
 Leistungslohn
-
-Funktions- und Funktionswert
-Leistungslohn im
-Maximum
-
-(3/8 des
-maximalen
+(3/8 des maximalen
 Funktions- und
 Leistungslohnes)
 
+Funktions- und
+Leistungslohn im
+Maximum
+
+Funktionswert
+
 1
 
-43680
-3'360
+44850
+3450
 
-26208
+26910
 
-69888
-5376
+71760
+5520
 
-<18
+< 18
 
 2
 
-47970
-3690
+49270
+3790
 
-28782
+29562
 
-76852
-5904
+78832
+6064
 
 1820
 
 3
 
-52780
-4060
+54210
+4170
 
-31668
+32526
 
-84448
-6'496
+86736
+6672
 
 2122
 
 4
 
-57'980
-4460
+59670
+4590
 
-34788
+35802
 
-92768
-7136
+95472
+7344
 
 2324
 
 5
 
-63830
-4910
+65650
+5050
 
-38298
+39390
 
-102128
-7856
+105040
+8080
 
 2526
 
 6
 
-70200
-5400
+72280
+5560
 
-42120
+43368
 
-112320
-8640
+115648
+8896
 
 2728
 
 7
 
-77220
-5940
+80210
+6170
 
-46332
+48126
 
-123552
-9'504
+128336
+9872
 
 2930
 
 8
 
-84890
-6530
+88270
+6790
 
-50934
+52962
 
-135824
-10448
+141232
+10864
 
 3132
 
 9
 
-93340
-7180
+97110
+7470
 
-56004
+58266
 
-149344
-11488
+155376
+11952
 
 3334
 
 10
 
-102700
-7900
+106860
 
-61620
+64116
 
-164320
-12'640
+170976
 
 3536
 
+8220
+
+13152
+
 11
 
-112840
-8680
+117520
+9040
 
-67704
+70512
 
-180544
-13'888
+188032
+14464
 
 3739
 
 12
 
-124150
-9'550
+129220
+9940
 
-74490
+77532
 
-198640
-15280
+206752
+15904
 
 4042
 
 Endnoten
-1 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1881; in Kraft seit 1.
-Januar 2008
+1
+
+Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1557; in Kraft seit: 1. Juli 2008
