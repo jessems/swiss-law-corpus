@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "740.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Tierschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81971/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16632"
 format: "pdf-layout"
 ---
@@ -27,9 +27,9 @@ beschliesst:
 
 <sup>2</sup> Er wählt die Mitglieder der Tierversuchskommission.
 
-###### § 2[^4] Volkswirtschaftsdepartement
+###### § 2[^4] Departement des Innern
 
-<sup>1</sup> Das Volkswirtschaftsdepartement übt die Aufsicht über den Vollzug der Tierschutzgesetzgebung aus.
+<sup>1</sup> Das Departement des Innern übt die Aufsicht über den Vollzug der Tierschutzgesetzgebung aus.
 
 <sup>2</sup> Es ist zuständig für die Bewilligung von Tierversuchen (Art. 18 Abs. 1 TSchG).
 
@@ -66,17 +66,17 @@ Die Kantonspolizei ist Meldestelle für Findeltiere (Art. 720a Abs. 2 ZGB).
 
 <sup>2</sup> Sie unterstehen dem Kantonstierarzt.
 
-###### § 6 Meliorationsamt
+###### § 6[^8] Amt für Landwirtschaft
 
-Die Erteilung von Baubewilligungen für Bauten zur Haltung von Nutztieren bedarf der Zustimmung des Meliorationsamtes.
+Das Errichten oder Ändern von Bauten zur Haltung von Nutztieren erfordert eine Stellungnahme des Amtes für Landwirtschaft. Im Übrigen richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 # II. Verfahren
 
 ###### § 7 Verfahren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (VRP).[^8]
+<sup>1</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (VRP).[^9]
 
-<sup>2</sup> Die Gebühren richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^9]
+<sup>2</sup> Die Gebühren richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^10]
 
 ###### § 8 Strafentscheide
 
@@ -86,23 +86,24 @@ Strafentscheide, die Widerhandlungen gegen die Tierschutzgesetzgebung betreffen,
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-Die Kantonale Vollzugsverordnung zum Tierschutzgesetz vom 14. November 1983[^10] wird aufgehoben.
+Die Kantonale Vollzugsverordnung zum Tierschutzgesetz vom 14. November 1983[^11] wird aufgehoben.
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^11] auf den Zeitpunkt der Veröffentlichung im Amtsblatt in Kraft.[^12]
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^12] auf den Zeitpunkt der Veröffentlichung im Amtsblatt in Kraft.[^13]
 
 <sup>2</sup> Sie wird in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 1997 1375 mit Änderung vom 8. März 2005 (Abl 2005 442).
+[^1]: GS 19-206 mit Änderungen vom 8. März 2005 (GS 21-13), vom 17. Juni 2008 (GS 22-22ag) und vom 18. Juni 2008 (GS 22-19j).
 [^2]: SR 455.
 [^3]: SRSZ 100.000.
-[^4]: Abs. 2 in der Fassung vom 8. März 2005.
+[^4]: Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 2 in der Fassung vom 8. März 2005.
 [^5]: Abs. 3 Bst. a und b in der Fassung vom und Bst. h neu eingefügt am 8. März 2005.
 [^6]: SR 451.
 [^7]: Neu eingefügt am 8. März 2005.
-[^8]: SRSZ 234.110.
-[^9]: SRSZ 173.111.
-[^10]: GS 17-491.
-[^11]: Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 12. September 1997.
-[^12]: 19. September 1997 (Abl 1997 1375); Änderung vom 8. März 2005 ist am 1. Januar 2005 in Kraft getreten (Abl 2005 442).
+[^8]: Fassung vom 18. Juni 2008.
+[^9]: SRSZ 234.110.
+[^10]: SRSZ 173.111.
+[^11]: GS 17-491.
+[^12]: Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 12. September 1997.
+[^13]: 19. September 1997 (Abl 1997 1375); Änderungen vom 8. März 2005 sind am 1. Januar 2005 (Abl 2005 442) und vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
