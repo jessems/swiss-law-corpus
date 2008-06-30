@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "512.111"
 title: "Vollzugsverordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/81519/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16543"
 format: "pdf-layout"
 ---
@@ -43,13 +43,14 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 - d) die Verpflichtung der Eigentümer zur Erstellung von Schutzanlagen in den Gemeinden und in Spitälern (§ 21 GBZ; Art. 52 und 53 BZG);
 - e) die Bezeichnung der auf dem Kantonsgebiet liegenden Kulturgüter (Art. 4 Abs. 1 KGSG)
 - f) die Verpflichtung der Eigentümer und Besitzer unbeweglicher oder beweglicher Kulturgüter, bauliche Massnahmen zu deren Schutz zu treffen oder zu dulden (Art. 14 KGSG; Art. 46 Abs. 3 BZG);
-- g) die Gewährung von Beiträgen an die Schutzmassnahmen für Kulturgüter (Art. 23 Abs. 1 KGSG).
 
-###### § 4 Departemente
+### g) die Gewährung von Beiträgen an die Schutzmassnahmen für Kulturgüter (Art. 23 Abs. 1 KGSG).
 
-Dem Militär- und Polizeidepartement obliegt die Aufsicht über den Vollzug der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, dem Justizdepartement diejenige über den Vollzug der Gesetzgebung über den Kulturgüterschutz und dem Departement des Innern diejenige über den sanitätsdienstlichen Bereich.
+###### § 4[^7] Departemente
 
-###### § 5 Amt für Militär, Feuer- und Zivilschutz
+Dem Sicherheitsdepartement obliegt die Aufsicht über den Vollzug der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, dem Bildungsdepartement diejenige über den Vollzug der Gesetzgebung über den Kulturgüterschutz und dem Departement des Innern diejenige über den sanitätsdienstlichen Bereich.
+
+###### § 5[^8] Amt für Militär, Feuer- und Zivilschutz
 
 <sup>1</sup> So weit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären, vollzieht das Amt für Militär, Feuer- und Zivilschutz die Vorschriften über den Bevölkerungsschutz und den Zivilschutz.
 
@@ -65,6 +66,8 @@ Dem Militär- und Polizeidepartement obliegt die Aufsicht über den Vollzug der 
 - h) die Projektgenehmigung der Schutzräume und die Projektprüfung von Schutzanlagen (§ 21 Abs. 1 GBZ; Art. 25 und 33 ZSV);
 - i) die Schlusskontrolle der neuen und erneuerten Schutzräume, Schutzanlagen und Kulturgüterschutzräume sowie die periodische Kontrolle der Betriebsbereitschaft und des Unterhalts der bestehenden Schutzbauten (§ 21 Abs. 1 GBZ; Art. 27 ff. und Art. 34 ff. ZSV);
 - j) den Erlass der notwendigen Fachweisungen und Reglemente.
+
+<sup>3</sup> Im Übrigen richtet sich bei der Erstellung von Bauten und Anlagen das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 ###### § 6 Amt für Kulturpflege
 
@@ -121,9 +124,7 @@ Dem Militär- und Polizeidepartement obliegt die Aufsicht über den Vollzug der 
 
 <sup>2</sup> Für besondere Fachbereiche können Angehörige des Zivilschutzes beigezogen werden.
 
-###### § 11 2. Aufgaben
-
-- a) Im Normalfall
+###### § 11 2. Aufgaben – a) Im Normalfall
 
 Der kantonale Führungsstab trifft und koordiniert alle Vorbereitungen, die zum Schutz der Bevölkerung bei Katastrophen, Notlagen und in bewaffneten Konflikten erforderlich sind (§ 11 Abs. 4 GBZ). Ihm obliegen insbesondere:
 
@@ -197,9 +198,7 @@ Die Weiterbildung der Führungsorgane erfolgt vorab im Rahmen von Stabsübungen 
 - b) dem zuständigen Departementsvorsteher für verlängerte Einsätze bis zu sieben weiteren Tagen;
 - c) dem Regierungsrat für länger dauernde Einsätze.
 
-###### § 18 Unterstützungsbegehren
-
-- a) für Einsatzfälle der Gemeinden
+###### § 18 Unterstützungsbegehren – a) für Einsatzfälle der Gemeinden
 
 <sup>1</sup> Unterstützungsbegehren der Gemeinden für materielle oder personelle Mittel der Einsatzkompanien oder anderweitige Mittel sind an den kantonalen Führungsstab zu richten.
 
@@ -213,15 +212,13 @@ Die Weiterbildung der Führungsorgane erfolgt vorab im Rahmen von Stabsübungen 
 
 ###### § 20 c) für Einsätze zu Gunsten der Gemeinschaft
 
-<sup>1</sup> Für Unterstützungsbegehren für Einsätze zu Gunsten der Gemeinschaft gilt die Verordnung über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft (VEZG).[^7] Sie sind an das Amt für Militär, Feuer- und Zivilschutz zu richten. Dieses prüft die Voraussetzungen und stellt dem Regierungsrat Antrag.
+<sup>1</sup> Für Unterstützungsbegehren für Einsätze zu Gunsten der Gemeinschaft gilt die Verordnung über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft (VEZG).[^9] Sie sind an das Amt für Militär, Feuer- und Zivilschutz zu richten. Dieses prüft die Voraussetzungen und stellt dem Regierungsrat Antrag.
 
 <sup>2</sup> Der Regierungsrat entscheidet über das Begehren und legt die Kostenaufteilung fest. Das Amt für Militär, Feuer- und Zivilschutz vollzieht den Entscheid.
 
 # VI. Schutzbauten
 
-###### § 21 1. Schutzräume
-
-- a) Steuerung des Schutzraumbaus
+###### § 21 1. Schutzräume – a) Steuerung des Schutzraumbaus
 
 <sup>1</sup> Die Steuerung des Schutzraumbaus und die Erstellung, Ausrüstung und der Unterhalt der Schutzräume obliegt den Gemeinden. Sie erarbeiten die erforderlichen Unterlagen und führen sie laufend nach.
 
@@ -239,9 +236,7 @@ Die Weiterbildung der Führungsorgane erfolgt vorab im Rahmen von Stabsübungen 
 
 Werden öffentliche Schutzräume, die den Mindestanforderungen entsprechen, aufgehoben, so sind die für den Bau ausgerichteten Bundes- und Kantonsbeiträge zurückzuerstatten.
 
-###### § 24 d) Ersatzbeiträge
-
-- aa) Ansätze
+###### § 24 d) Ersatzbeiträge – aa) Ansätze
 
 Der Regierungsrat legt die Ansätze für die Ersatzbeiträge nach den Vorgaben des Bundes periodisch fest und veröffentlicht sie (§ 26 Abs. 2 Bst. f GBZ; Art. 47 Abs. 4 und 5 BZG; Art. 21 ZSV).
 
@@ -293,22 +288,24 @@ Der Regierungsrat legt die Ansätze für die Ersatzbeiträge nach den Vorgaben d
 
 Mit dem Inkrafttreten dieser Vollzugsverordnung werden aufgehoben:
 
-- a) Vollzugsverordnung zum Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz, über die baulichen Massnahmen im Zivilschutz und über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 25. November 1997;[^8]
-- b) Vollzugsverordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen vom 17. Mai 1994.[^9]
+- a) Vollzugsverordnung zum Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz, über die baulichen Massnahmen im Zivilschutz und über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 25. November 1997;[^10]
+- b) Vollzugsverordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen vom 17. Mai 1994.[^11]
 
 ###### § 30 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 2006 in Kraft.[^10]
+<sup>2</sup> Sie tritt auf den 1. Januar 2006 in Kraft.[^12]
 
-[^1]: GS 21-45.
+[^1]: GS 21-45 mit Änderungen vom 17. Juni 2008 (GS 22-22t) und vom 18. Juni 2008 (VVzPBG, GS 22-19g).
 [^2]: GS 21-18.
 [^3]: SR 520.1.
 [^4]: SR 520.11.
 [^5]: SR 520.3.
 [^6]: SR 520.31.
-[^7]: SR 520.14.
-[^8]: GS 19-240.
-[^9]: GS 18-441.
-[^10]: Abl 2005 2020.
+[^7]: Fassung vom 17. Juni 2008.
+[^8]: Abs. 3 neu eingefügt am 18. Juni 2008.
+[^9]: SR 520.14.
+[^10]: GS 19-240.
+[^11]: GS 18-441.
+[^12]: Abl 2005 2020; Änderungen vom 17. und 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
