@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/19342/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/19345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -95,7 +95,7 @@ Art. 4
 1 Um sich an Sitzungen oder gesetzliche Inspektionen der Friedensgerichte
 zu begeben, haben die nicht ständigen Mitglieder der Gerichtsbehörden für
 die Hin- und Rückreise von ihrem Wohnort an den Ort, an welchem die
-Behörde ihren Sitz hat, Anspruch auf eine Reiseentschädigung von 65 Rp.
+Behörde ihren Sitz hat, Anspruch auf eine Reiseentschädigung von 70 Rp.
 je zurückgelegten Kilometer, berechnet nach dem kürzesten
 Verbindungsweg.
 2 Hingegen werden die Dienstreisen, die im Verlauf von Zivil-, Straf- oder

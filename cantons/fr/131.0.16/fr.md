@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/19342/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/19345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Autorités judiciaires, indemnités des membres – A
 
 131.0.16
 
-a) les juges suppléants, les assesseur-e-s et les assesseur-e-s suppléants du
+a) les juges suppléants, les assesseurs et les assesseurs suppléants du
 Tribunal cantonal ;
 b) …
 c) les juges et les juges suppléants des tribunaux d’arrondissement, y
@@ -93,7 +93,7 @@ indemnité lorsqu’ils remplacent le président dans ses diverses attributions.
 Art. 4
 1 Les membres non permanents des autorités judiciaires ont droit, pour se
 rendre aux séances ou en inspections légales des justices de paix, à une
-indemnité de route de 65 centimes par kilomètre parcouru de leur lieu de
+indemnité de route de 70 centimes par kilomètre parcouru de leur lieu de
 domicile au siège de l’autorité et retour, sur le trajet le plus direct.
 2 Toutefois, les déplacements faits en cours de procédures civile, pénale ou
 de juridiction administrative sont indemnisés conformément aux tarifs des
