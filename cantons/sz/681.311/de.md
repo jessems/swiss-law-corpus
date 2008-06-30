@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.311"
 title: "Weisungen über Turnen und Sport in der Volks- und Mittelschule"
 lang: "de"
-version: "1975-11-28"
-source: "https://www.lexfind.ch/tolv/85138/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17267"
 format: "pdf-layout"
 ---
@@ -27,29 +27,27 @@ beschliesst:
 
 <sup>2</sup> Die Lehrpläne der Volks- und Mittelschulen sind dieser Bestimmung anzupassen.
 
-###### § 2 2. Ausnahmen – a) Lehrerseminarien
+###### § 2[^4]
 
-In den Lehrerseminarien sind in der Woche vier Lektionen Turn- und Sportunterricht zu erteilen. Die theoretische und didaktische Ausbildung ist darin inbegriffen.
+###### § 3[^5]
 
-###### § 3 b) Kindergarten
+###### § 4[^6]
 
-In den Kindergärten sind täglich Bewegungs- und Rhythmikübungen durchzuführen.
+###### § 5[^7] 2. Besondere Verhältnisse
 
-###### § 4 c) Behinderte Kinder
+<sup>1</sup> Zusätzliche Schulsportangebote können an den Unterricht nach § 1 Abs. 1 höchstens zur Hälfte angerechnet werden.
 
-<sup>1</sup> Den geistig und körperlich behinderten Schülern ist durch geeignete Lehrkräfte regelmässig ein ihrer Behinderung angemessener Turn- und Sportunterricht zu erteilen.
+<sup>2</sup> Pro Tag können dabei höchstens vier Lektionen angerechnet werden.
 
-<sup>2</sup> Das Erziehungsdepartement erteilt den Schulträgern Weisungen über die Durchführung des Turn- und Sportunterrichtes für geistig und körperlich behinderte Schüler. Benachbarte Schulträger sind zur Zusammenarbeit verpflichtet (§ 2 der Verordnung über die Volksschulen).
+<sup>3</sup> Können die drei Lektionen nach § 1 Abs. 1 ausnahmsweise nur durchschnittlich erteilt werden, bezieht sich der Durchschnitt auf der Sekundarstufe I auf zwei Jahre, auf der Sekundarstufe II auf drei Jahre. In jedem Fall sind mindestens zwei Lektionen pro Woche zu unterrichten.
 
-###### § 5 d) Besondere Verhältnisse
+<sup>4</sup> Zusätzliche Schulsportangebote können nur angerechnet werden, wenn sie vorgängig für alle Schülerinnen und Schüler obligatorisch erklärt worden sind. Sie sind in der Stundentafel auszuweisen.
 
-Können die Turnlektionen nicht gehalten werden, sind sie durch Sporttage zu ersetzen.
-
-###### § 6 3. Allgemeine Schulsporttage
+###### § 6[^8] 3. Allgemeine Schulsporttage
 
 <sup>1</sup> Der Schulrat kann allgemeine obligatorische Schulsporttage anordnen.
 
-<sup>2</sup> Im Vordergrund stehen dabei folgende Disziplinen: Leichtathletik, Orientierungslauf, Skifahren, Skilanglauf, Skiwandern, Schwimmen, Spiele, Wandern und Geländesport.
+<sup>2</sup> Im Vordergrund stehen dabei folgende Disziplinen: Leichtathletik. Orientierungslauf, Schneesport, Schwimmen, Spiele, Wandern und Geländesport.
 
 ###### § 7 4. Sportwoche, Sportlager
 
@@ -57,9 +55,9 @@ Können die Turnlektionen nicht gehalten werden, sind sie durch Sporttage zu ers
 
 <sup>2</sup> Die Schulträger sorgen dafür, dass der Beitrag der Schüler an die Kosten für Unterkunft und Verpflegung im Rahmen des üblichen Lebensunterhaltes gehalten werden kann.
 
-###### § 8 5. Haltungsturnen
+###### § 8 9 – 5. Haltungs- und Gesundheitsturnen
 
-Während des Schulunterrichtes ist täglich mindestens eine Gymnastikpause vorzusehen.
+Während des Schulunterrichts ist täglich mindestens eine Bewegungspause vorzusehen. Für den Kindergarten und die Primarschule wird die Teilnahme am Projekt „schule.bewegt“ und „J+S-KIDS“ empfohlen.
 
 # II. Freiwilliger Turn- und Sportunterricht
 
@@ -79,13 +77,13 @@ Lehrpersonen mit «Jugend und Sport»-Leiteranerkennung können ausserhalb des o
 
 # III. Organisation des Turn- und Sportunterrichtes
 
-###### § 11 1. Turnabteilung
+###### § 11[^10] 1. Turnabteilung
 
 <sup>1</sup> Die Schulklasse bildet in der Regel eine Turnabteilung. Bis und mit der 4. Primarklasse können Knaben und Mädchen im Klassenverband gemeinsam turnen.
 
-<sup>2</sup> Ab 5. Primarklasse sind im Turn- und Sportunterricht nach Möglichkeit für Knaben und Mädchen zweier Parallelklassen getrennte Turnabteilungen zu bilden.
+<sup>2</sup> Ab der 5. Primarklasse ist der Turn- und Sportunterricht nach Möglichkeit geschlechtergetrennt durchzuführen.
 
-###### § 12[^4] 2. Schwimmunterricht
+###### § 12[^11] 2. Schwimmunterricht
 
 <sup>1</sup> Dort, wo die Möglichkeit besteht, kann der Schwimmunterricht als dritte Turnlektion erteilt werden.
 
@@ -95,39 +93,25 @@ Lehrpersonen mit «Jugend und Sport»-Leiteranerkennung können ausserhalb des o
 
 Im Turn- und Sportunterricht, namentlich bei Berg- und Skitouren sowie beim Schwimmunterricht, sind die erforderlichen Sicherheitsmassnahmen zu treffen und allenfalls kundige Begleitpersonen beizuziehen.
 
-###### § 14 4. Prüfung vor Ablauf der Schulpflicht
+###### § 14[^12] 4. Prüfung vor Ablauf der Schulpflicht
 
-Für Schülerinnen und Schüler des 8. Schuljahres ist die Prüfung vor Ablauf der Schulpflicht gemäss den eidgenössischen und kantonalen Weisungen durchzuführen. Die Einzelheiten über die Durchführung dieser Prüfung werden von der Schulturn-Kommission festgelegt und in Zusammenarbeit mit dem zuständigen Inspektorat durch das kantonale Turn- und Sportamt bekannt gegeben.
+Die Schülerinnen und Schüler des zweiten Schuljahres der Sekundarstufe I haben den Schwyzer Sporttest zu absolvieren. Die Einzelheiten über die Durchführung dieses Sporttests werden von der Schulturnkommission festgelegt und durch die Abteilung Sport bekannt gegeben.
 
 ###### § 15 5. Turnkleid und Hygiene
 
 Die Lehrpersonen und Schüler tragen ein zweckmässiges Turn- und Sportkleid.
 
-###### § 16 6. Dispens
+###### § 16[^13] 6. Qualität
 
-<sup>1</sup> Für vereinzelte Dispense von Turn- und Sportlektionen sind die Lehrkräfte zuständig, die den Turn- und Sportunterricht durchführen.
-
-<sup>2</sup> Dauerdispense von Turn- und Sportunterricht und Dispense von der Teilnahme an obligatorischen Sportlagern sind in den Volksschulen unter Beilage eines ärztlichen Zeugnisses beim Schulrat und für die Mittelschulen beim Rektorat einzuholen.
-
-<sup>3</sup> Die Lehrkräfte haben Gesundheitsstörungen der Schüler, die sie im Turn- und Sportunterricht beobachten, den Eltern und dem Schularzt zu melden. Beobachtungen über Mittelschüler gehen an das Rektorat.
+Für die Qualität im Turn- und Sportunterricht ist die Schulleitung verantwortlich.
 
 # IV. Lehrkräfte
 
-###### § 17 1. Volksschullehrer
+###### § 17[^14] 1. Volksschullehrpersonen
 
-<sup>1</sup> In den Volksschulen wird der Turn- und Sportunterricht von Lehrkräften erteilt, die im Fach Turnen eine Lehrer-Diplomprüfung abgelegt haben.
+In den Volksschulen wird der Sportunterricht von Lehrpersonen erteilt, die dafür eine Lehrberechtigung erworben haben.
 
-<sup>2</sup> In der Regel erteilt der Klassenlehrer den Turn- und Sportunterricht. In begründeten Ausnahmefällen kann der Schulrat unter Berücksichtigung der Präsenzpflichten der Volksschullehrer die Übernahme der Turn- und Sportlektionen durch andere Lehrkräfte oder Fachlehrer bewilligen.
-
-###### § 18 2. Turn- und Sportlehrer
-
-<sup>1</sup> Die Voraussetzungen für die Anstellung von Turnlehrern an der Volksschule werden vom Erziehungsrat festgelegt.
-
-<sup>2</sup> An Mittelschulen sind nach Möglichkeit Turnlehrer mit eidgenössischem Turn- und Sportlehrerdiplom II einzusetzen.
-
-<sup>3</sup> Turnlehrer an Lehrerseminarien haben sich über das eidgenössische Turn- und Sportlehrerdiplom II sowie über eine ausreichende Erfahrung im Turnunterricht an Volksschulen auszuweisen.
-
-<sup>4</sup> Ausnahmen bewilligt der Erziehungsrat nach Anhören der Schulturnkommis- - sion.
+###### § 18[^15]
 
 ###### § 19 3. Lehrplan, Lehrmittel
 
@@ -135,19 +119,19 @@ Die Lehrpersonen haben nach den vom Erziehungsrat erlassenen Lehrplänen und Leh
 
 # V. Turn- und Sportanlagen
 
-###### § 20 1. Bau
+###### § 20[^16] 1. Bau
 
 <sup>1</sup> Für Bau und Ausstattung von Turn- und Sportanlagen gilt die Verordnung über die Schulbauten.
 
-<sup>2</sup> Bei der Projektierung ist das Turn- und Sportamt beizuziehen.
+<sup>2</sup> Bei der Projektierung ist die Abteilung Sport beizuziehen.
 
 ###### § 21 2. Turnmaterial
 
 Für den Turn- und Sportunterricht haben die Schulträger das erforderliche Turnmaterial nach den eidgenössischen Normalien und den Weisungen des Erziehungsrates bereitzustellen.
 
-###### § 22 3. Ausserschulische Benützung
+###### § 22[^17] 3. Ausserschulische Benützung
 
-<sup>1</sup> Turn- und Sportanlagen, an deren Erstellung der Kanton Beiträge geleistet hat, sind ausserhalb des Schulturnunterrichtes unter Beachtung des vom Schulträger erlassenen Benützungsreglementes dem Jugend- und Erwachsenensport und für Kurse der Lehrerfortbildung zur Verfügung zu stellen.
+<sup>1</sup> Turn- und Sportanlagen, an deren Erstellung der Kanton Beiträge geleistet hat, sind ausserhalb des Schulunterrichts unter Beachtung des vom Schulträger erlassenen Benützungsreglements dem Jugend- und Erwachsenensport und für Kurse der Lehrerweiterbildung zur Verfügung zu stellen.
 
 <sup>2</sup> Vom Kanton durchgeführte Kurse sind unentgeltlich aufzunehmen.
 
@@ -155,48 +139,63 @@ Für den Turn- und Sportunterricht haben die Schulträger das erforderliche Turn
 
 Die Schulträger sorgen für einen sachgerechten Unterhalt von Turnanlagen und -geräten.
 
-# VI. Aufsicht
+# VI. Organisation[^18]
 
-###### § 24 1. Inspektionen
+###### § 24[^19] 1. Abteilung Sport
 
-Die Aufsicht über den Turn- und Sportunterricht wird vom Erziehungsrat geregelt.
+Der Abteilung Sport werden folgende Aufgaben übertragen:
 
-###### § 25 2. Kommission
-
-Der Erziehungsrat wählt eine Schulturnkommission von höchstens 9 Mitgliedern und legt deren Aufgaben fest.
-
-###### § 26 3. Turn- und Sportamt
-
-Dem Turn- und Sportamt werden folgende Aufgaben übertragen:
-
-- a) die Aufsicht über das gesamte Schulturnen im Kanton nach Weisung des Erziehungsdepartementes,
-- b) die Leitung von «Jugend und Sport»,
-- c) die Begutachtung von Turn- und Sportanlagen,
+- a) die Beratung und Unterstützung der kantonalen Fachstellen und der Schulen im Bereich des Schulsports;
+- b) die Leitung von „Jugend und Sport“,
+- c) die Begutachtung von Turn- und Sportanlagen;
 - d) die Führung der Geschäftsstelle der Sport-Toto-Kommission.
+
+###### § 25[^20] 2. Schulturnkommission
+
+Der Erziehungsrat wählt eine Schulturnkommission von höchstens neun Mitgliedern und legt deren Aufgaben fest. Die Leitung der Kommission obliegt der Abteilung Sport.
+
+###### § 26[^21]
 
 # VII. Schlussbestimmungen
 
 ###### § 27 Inkraftsetzung, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Weisungen treten mit der Veröffentlichung in Kraft.[^5] Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Diese Weisungen treten mit der Veröffentlichung in Kraft.[^22] Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 <sup>2</sup> Mit dem Inkrafttreten dieser Weisungen werden alle ihnen widersprechenden frühern Erlasse aufgehoben, insbesondere:
 
-- a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947;[^6]
-- b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949;[^7]
-- c) die Verordnung über Strafbestimmungen für unentschuldigtes Fernbleiben von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944;[^8]
-- d) die Verordnung über den obligatorischen Turnunterricht für die Mädchen, vom 28. September 1949;[^9]
-- e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung der Lehrkräfte im Schulturnen;[^10]
-- f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.[^11]
+- a) die Verordnung über den Turnunterricht in der Schule, vom 17. Juli 1947;[^23]
+- b) die Verfügung über die Prüfung am Ende der Schulpflicht, vom 28. September 1949;[^24]
+- c) die Verordnung über Strafbestimmungen für unentschuldigtes Fernbleiben von der Turnprüfung am Ende der Schulpflicht, vom 25. Mai 1944;[^25]
+- d) die Verordnung über den obligatorischen Turnunterricht für die Mädchen, vom 28. September 1949;[^26]
+- e) der Erziehungsratsbeschluss vom 28. September 1949 über die Ausbildung der Lehrkräfte im Schulturnen;[^27]
+- f) die Instruktion für das Turn- und Sportamt, vom 18. Mai 1961.[^28]
 
-[^1]: GS 16-685.
+[^1]: GS 16-685 mit Änderung vom 2. Juli 2008 (GS 22-25).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 623.110.
-[^4]: Abs. 2: Erst ab Schuljahresbeginn 1979/80 verbindlich (Abl 1977 350).
-[^5]: 28. November 1975.
-[^6]: GS 12-679, 14-500.
-[^7]: GS 13-278.
-[^8]: GS 12-370.
-[^9]: GS 13-125.
-[^10]: GS 13-129.
-[^11]: GS 14-501.
+[^4]: Aufgehoben am 2. Juli 2008.
+[^5]: Aufgehoben am 2. Juli 2008.
+[^6]: Aufgehoben am 2. Juli 2008.
+[^7]: Fassung vom 2. Juli 2008 (Abs. 2 bis 4 neu).
+[^8]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^9]: Fassung vom 2. Juli 2008.
+[^10]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^11]: Abs. 2: Erst ab Schuljahresbeginn 1979/80 verbindlich (Abl 1977 350).
+[^12]: Fassung vom 2. Juli 2008.
+[^13]: Fassung vom 2. Juli 2008.
+[^14]: Fassung vom 2. Juli 2008; Abs. 2 aufgehoben.
+[^15]: Aufgehoben am 2. Juli 2008.
+[^16]: Abs. 2 in der Fassung vom 2. Juli 2008.
+[^17]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^18]: Fassung vom 2. Juli 2008.
+[^19]: Fassung vom 2. Juli 2008.
+[^20]: Fassung vom 2. Juli 2008.
+[^21]: Aufgehoben am 2. Juli 2008.
+[^22]: 28. November 1975; Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1508) in Kraft getreten.
+[^23]: GS 12-679, 14-500.
+[^24]: GS 13-278.
+[^25]: GS 12-370.
+[^26]: GS 13-125.
+[^27]: GS 13-129.
+[^28]: GS 14-501.
