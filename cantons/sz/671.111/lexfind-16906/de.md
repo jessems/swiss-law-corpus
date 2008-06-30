@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/83481/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf-layout"
 ---
@@ -90,19 +90,19 @@ Beiträge können ausgerichtet werden an Personen und Institutionen, die Wohnsit
 
 <sup>3</sup> Er entscheidet über die Auszeichnung von Personen und Institutionen.
 
-###### § 9 6. Erziehungsdepartement
+###### § 9[^3] 6. Bildungsdepartement
 
-<sup>1</sup> Das Erziehungsdepartement entscheidet über Ausgaben bis zum Betrag von Fr. 2000.-.
+<sup>1</sup> Das Bildungsdepartement entscheidet über Ausgaben bis zum Betrag von Fr. 2000.-.
 
-<sup>2</sup> Das Sekretariat des Erziehungsdepartementes ist die Geschäftsstelle der Kulturkommission.
+<sup>2</sup> Das Sekretariat des Bildungsdepartementes ist die Geschäftsstelle der Kulturkommission.
 
-###### § 10 7. Kulturkommission – a) Zusammensetzung
+###### § 10[^4] 7. Kulturkommission – a) Zusammensetzung
 
 <sup>1</sup> Die Kulturkommission besteht aus sieben Mitgliedern.
 
-<sup>2</sup> Der Vorsteher des Erziehungsdepartementes ist Präsident der Kulturkommission.
+<sup>2</sup> Der Vorsteher des Bildungsdepartementes ist Präsident der Kulturkommission.
 
-<sup>3</sup> Die Geschäftsstelle und der Vertreter des Amtes für Kulturpflege haben beratende Stimme.
+<sup>3</sup> Die Geschäftsstelle und der Vertreter des Amtes für Kultur haben beratende Stimme.
 
 ###### § 11 b) Aufgaben
 
@@ -120,12 +120,15 @@ Der Aufwand der Kulturkommission wird dem Fonds belastet.
 
 ###### § 13 8. Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966[^3] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966[^5] wird aufgehoben.
 
-<sup>2</sup> Dieses Reglement tritt am 1. Januar 1997 in Kraft.
+<sup>2</sup> Dieses Reglement tritt am 1. Januar 1997 in Kraft.[^6]
 
 <sup>3</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 1996 979.
+[^1]: GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab).
 [^2]: SRSZ 144.110.
-[^3]: GS 15-284.
+[^3]: Fassung vom 17. Juni 2008.
+[^4]: Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+[^5]: GS 15-284.
+[^6]: Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
