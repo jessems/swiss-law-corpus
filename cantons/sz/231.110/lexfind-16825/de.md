@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/83093/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf"
 ---
@@ -826,12 +826,12 @@ Das Verwaltungsgericht beaufsichtigt die Schatzungskommissionen für Expropriati
 
 Berichterstattung
 
-1
 Das kantonale Strafgericht und die Bezirksgerichte erstatten dem Kantonsgericht jährlich Bericht über ihre Tätigkeit und diejenige der Einzelrichter und der
 unter der Aufsicht der Bezirksgerichte und der Bezirksgerichtspräsidenten stehenden Ämter.
 2
 Die Schatzungskommissionen für Expropriationen der Bezirke und des Kantons
 erstatten dem Verwaltungsgericht jährlich Bericht über ihre Tätigkeit.
+1
 
 § 65 54
 
@@ -847,15 +847,14 @@ Sie instruieren die Vermittler.
 
 Amtseinweisungen
 
-1
 Es werden vor der Aufnahme der Funktion in ihr Amt eingewiesen und vereidigt:
 a) die Präsidenten des Kantons-, Verwaltungs- und Strafgerichtes sowie der
 Staatsanwalt und dessen Vertreter durch den Kantonsratspräsidenten;
+1
 
 14
 
 231.110
-
 b) die Mitglieder und Gerichtsschreiber des Kantonsgerichtes sowie die Bezirksgerichtspräsidenten durch den Kantonsgerichtspräsidenten;
 c) die Mitglieder und der Gerichtsschreiber des Verwaltungsgerichtes, des
 kantonalen Strafgerichtes und der Bezirksgerichte durch deren Präsidenten;
@@ -874,6 +873,7 @@ B. Beschwerde
 
 Zuständigkeit
 
+1
 Wegen Rechtsverweigerung und Rechtsverzögerung sowie wegen anderen Verletzungen von Amtspflichten kann bei der übergeordneten Aufsichtsbehörde
 Beschwerde geführt werden.
 2
@@ -881,7 +881,6 @@ Die Beschwerden gegen Einzelrichter und Gerichtspräsidenten sind beim Kantonsge
 3
 Vorbehalten bleibt die Pflicht der Aufsichtsbehörde, gegen Missstände von
 Amtes wegen einzuschreiten.
-1
 
 § 68 56
 
@@ -1201,6 +1200,7 @@ Dauert die Abwesenheit eines Richters länger als einen Monat, so ist beim Geric
 
 Gerichtsschreiber
 
+1
 An den Verhandlungen und Beratungen nimmt der Gerichtsschreiber mit beratender Stimme und Antragsrecht teil.
 2
 Die Durchführung von Vergleichsverhandlungen kann ihm übertragen werden.
@@ -1208,7 +1208,6 @@ Die Durchführung von Vergleichsverhandlungen kann ihm übertragen werden.
 Auf den Beizug eines Gerichtsschreibers kann verzichtet werden, wenn seine
 Mitwirkung für die Protokollführung nicht erforderlich ist. Vorbehalten bleibt
 § 9.
-1
 
 20
 
@@ -1260,9 +1259,8 @@ Für das Verwaltungs- und Verwaltungsgerichtsverfahren gelten lediglich die
 Gerichtsferien gemäss Abs. 1 lit. a und c.
 3
 Vorbehalten bleiben Verhandlungen in dringenden Fällen und vorsorgliche
-Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Bausachen sowie nach Steuergesetz, das Submissionsverfahren,
-das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen
-mit den Parteien.
+Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Planungs-, Bau-, Beitrags- und Enteignungssachen, das öffentliche
+Beschaffungswesen, das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
 1
 
 § 95
@@ -1328,6 +1326,7 @@ unterzeichnen.
 
 Form des Protokolls
 
+1
 Der Protokollführer führt in den Verhandlungen das Protokoll und unterzeichnet es.
 2
 Zur Unterstützung der Protokollführung kann das Gericht Aufzeichnungsgeräte
@@ -1336,7 +1335,6 @@ verwenden.
 Die Rechtsmittelinstanz und, bei Tragung der Kosten, jede Partei können
 verlangen, dass das Protokoll in Reinschrift niedergeschrieben und in Abschrift
 ausgehändigt wird.
-1
 
 22
 
@@ -2037,7 +2035,8 @@ GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983
 März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439),
 vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom
 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung
-Partnerschaftsgesetz, GS 21-98c) und vom 24. Oktober 2007 (GS 21-147).
+Partnerschaftsgesetz, GS 21-98c), vom 19. September 2007 (PBG, GS 21-146a) und vom 24.
+Oktober 2007 (GS 21-147).
 2
 SRSZ 100.000.
 3
@@ -2104,13 +2103,13 @@ Fassung vom 24. Oktober 2007; bisherige Abs. 2 und 3 aufgehoben.
 Fassung vom 24. Oktober 2007.
 33
 Fassung vom 24. Oktober 2007.
-34
-Fassung vom 14. Dezember 1995.
 
 34
 
 231.110
-35
+34
+
+Fassung vom 14. Dezember 1995.
 Abs. 2 neu eingefügt am 1. Dezember 1988, Abs. 3 am 14. Dezember 1995 und Abs. 4 am
 24. Oktober 2007.
 36
@@ -2190,7 +2189,7 @@ Abs. 2 in der Fassung vom 15. Februar 2006 und Abs. 3 in der Fassung vom 9. Febr
 69
 Fassung vom 1. Dezember 1988.
 70
-Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 9. Februar 2000.
+Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 19. September 2007.
 71
 Neu eingefügt am 16. Oktober 2002.
 72
@@ -2198,15 +2197,17 @@ Abs. 3 in der Fassung vom 1. Dezember 1988 und Abs. 4 neu eingefügt am 15. Febr
 2006.
 73
 Fassung vom 1. Dezember 1988.
-74
-Fassung vom 1. Dezember 1988.
 SRSZ 1.2.2009
+35
 35
 
 231.110
-75
+
+74
 
 Fassung vom 1. Dezember 1988.
+Fassung vom 1. Dezember 1988.
+76
 Abs. 1 in der Fassung vom 1. Dezember 1988.
 77
 Abs. 2 in der Fassung vom 1. Dezember 1988.
@@ -2241,15 +2242,15 @@ Neu eingefügt am 24. Oktober 2007.
 Aufgehoben am 1. Dezember 1988.
 92
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1.
-Ja-nuar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom
+Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom
 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS
 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000
 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002
 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1.
 Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090),
-vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51) und vom 24. November 2007 am 1.
-April 2008 ausgenommen § 2 am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008
-659).
-76
+vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 19. September 2007 am 1.
+Juli 2008 (Abl 2008 1314) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2
+am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659).
+75
 
 36
