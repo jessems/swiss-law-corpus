@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "J 6 05"
-title: "Loi sur l'office de la jeunesse"
+title: "Loi sur l’office de la jeunesse"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/173239/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/173240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
 
-Loi sur l'office de la jeunesse
+Loi sur l’office de la jeunesse
 (LOJeun)
 
 J 6 05
@@ -23,127 +23,126 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Objet
-L'office de la jeunesse a pour but de favoriser l'éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il
+L’office de la jeunesse a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il
 assure, par ses services, la protection de la santé physique et morale de la jeunesse.
 Art. 1A (3) Direction
-La direction de l'office de la jeunesse est confiée à un directeur dont les fonctions consistent principalement :
-a) à étudier les problèmes intéressant l'ensemble de l'office ou plusieurs de ses services;
-b) à coordonner et à encourager l'activité des divers services;
+La direction de l’office de la jeunesse est confiée à un directeur dont les fonctions consistent principalement :
+a) à étudier les problèmes intéressant l’ensemble de l’office ou plusieurs de ses services;
+b) à coordonner et à encourager l’activité des divers services;
 c) à établir et à développer les liaisons souhaitables entre le secteur public et les institutions privées.
 Art. 2 Composition
-1 L'office de la jeunesse comprend les services suivants :
+1 L’office de la jeunesse comprend les services suivants :
 a) service de santé de la jeunesse;
 b) service médico-pédagogique;
 c) service social de la jeunesse;
 d) service de protection de la jeunesse;
-e) service du tuteur général et d'entraide de la jeunesse;
+e) service du tuteur général et d’entraide de la jeunesse;
 f) service des loisirs de la jeunesse;
-g) service d'études, de documentation et d'information.(2)
+g) service d’études, de documentation et d’information.(2)
 2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la
 jeunesse.(12)
 Art. 3 Appartenance
-1 L'office dépend du département chargé de l'instruction publique (ci-après : département).
-2 Dans son activité découlant de l'application du code civil, le service du tuteur général et d'entraide de la jeunesse dépend, en outre, des autorités de tutelle.
+1 L’office dépend du département chargé de l’instruction publique (ci-après : département).
+2 Dans son activité découlant de l’application du code civil, le service du tuteur général et d’entraide de la jeunesse dépend, en outre, des autorités de tutelle.
 Art. 4 Conférence des chefs de service
-1 Les chefs de service de l'office se réunissent régulièrement en conférence sous la présidence du chef du département.
-2 Le directeur général de l'office pour l'orientation, la formation professionnelle et continue assiste avec voix délibérative à la conférence des chefs de service. (6)
-3 La conférence délibère sur les objets présentant un intérêt commun à tous les services ou à certains d'entre eux. Elle facilite entre les services une collaboration favorable au
+1 Les chefs de service de l’office se réunissent régulièrement en conférence sous la présidence du chef du département.
+2 Le directeur général de l’office pour l’orientation, la formation professionnelle et continue assiste avec voix délibérative à la conférence des chefs de service. (6)
+3 La conférence délibère sur les objets présentant un intérêt commun à tous les services ou à certains d’entre eux. Elle facilite entre les services une collaboration favorable au
 développement harmonieux de leur activité.
 Art. 5 Nominations
-1 Les fonctionnaires de l'office sont nommés par le Conseil d'Etat; pour le tuteur général, un préavis est donné par l'autorité tutélaire.
+1 Les fonctionnaires de l’office sont nommés par le Conseil d’Etat; pour le tuteur général, un préavis est donné par l’autorité tutélaire.
 2 Le médecin directeur et les médecins inspecteurs du service de santé de la jeunesse, le médecin-dentiste directeur et les médecins-dentistes de la clinique dentaire de la jeunesse,
-les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l'indemnité qui leur est allouée est fixée par le budget.
+les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l’indemnité qui leur est allouée est fixée par le budget.
 Art. 6 Qualification professionnelle
-1 Les chefs de service de l'office, ainsi que ceux de leurs collaborateurs qui sont en rapport direct avec les mineurs, doivent avoir la formation théorique et pratique appropriée à leur
-fonction. Le Conseil d'Etat précise pour chaque cas ces exigences par un cahier des charges.
+1 Les chefs de service de l’office, ainsi que ceux de leurs collaborateurs qui sont en rapport direct avec les mineurs, doivent avoir la formation théorique et pratique appropriée à leur
+fonction. Le Conseil d’Etat précise pour chaque cas ces exigences par un cahier des charges.
 2 Les services peuvent participer à la formation de personnel spécialisé.
 Art. 7 Sauvegarde du secret
-1 En vertu du secret de fonction auquel sont tenus les fonctionnaires et employés de l'office, les renseignements qui leur sont confiés ou dont ils ont connaissance ne peuvent être
+1 En vertu du secret de fonction auquel sont tenus les fonctionnaires et employés de l’office, les renseignements qui leur sont confiés ou dont ils ont connaissance ne peuvent être
 divulgués. Le secret médical est également réservé.
-2 Toutefois, lorsque le bien du mineur le justifie et qu'il n'en résulte aucun inconvénient dans l'action sociale, juridique ou médicale des services de l'office, le service intéressé fournit,
-de son propre chef ou sur demande motivée, les renseignements utiles aux autorités et services appelés à s'occuper de la situation de mineurs.
-3 De plus, les services peuvent échanger avec des médecins, des ecclésiastiques et, s'il y a lieu, avec d'autres personnes tenues au secret de fonction ou au secret professionnel, des
-informations utiles aux mineurs. Enfin, des indications non confidentielles peuvent être échangées avec des institutions privées qui collaborent avec l'office.
+2 Toutefois, lorsque le bien du mineur le justifie et qu’il n’en résulte aucun inconvénient dans l’action sociale, juridique ou médicale des services de l’office, le service intéressé fournit,
+de son propre chef ou sur demande motivée, les renseignements utiles aux autorités et services appelés à s’occuper de la situation de mineurs.
+3 De plus, les services peuvent échanger avec des médecins, des ecclésiastiques et, s’il y a lieu, avec d’autres personnes tenues au secret de fonction ou au secret professionnel, des
+informations utiles aux mineurs. Enfin, des indications non confidentielles peuvent être échangées avec des institutions privées qui collaborent avec l’office.
 
 Chapitre II Les services
 Art. 8 Service de santé de la jeunesse
-1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l'hygiène et la santé des mineurs, en particulier de ceux
-qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l'exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste.
+1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l’hygiène et la santé des mineurs, en particulier de ceux
+qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l’exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste.
 2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007. (12)
 Art. 9 Service médico-pédagogique
-1 Le service médico-pédagogique est compétent dans les questions concernant l'hygiène et la santé mentale des mineurs.
-2 Il s'occupe d'enfants et d'adolescents présentant des troubles psychologiques, des défauts de langage, certaines affections nerveuses, sensorielles ou motrices et qui peuvent
-bénéficier soit d'une éducation, d'une instruction et d'une formation professionnelle adaptée à leurs difficultés, soit d'une action curative.
+1 Le service médico-pédagogique est compétent dans les questions concernant l’hygiène et la santé mentale des mineurs.
+2 Il s’occupe d’enfants et d’adolescents présentant des troubles psychologiques, des défauts de langage, certaines affections nerveuses, sensorielles ou motrices et qui peuvent
+bénéficier soit d’une éducation, d’une instruction et d’une formation professionnelle adaptée à leurs difficultés, soit d’une action curative.
 3 Il contribue à assurer, par les méthodes appropriées, la prophylaxie, le dépistage, le diagnostic et le traitement médico-pédagogique de ces troubles. A cet effet, il collabore avec les
-parents, les médecins traitants et, d'une façon générale, avec les personnes et institutions s'occupant, sur le plan officiel ou privé, de l'enfance et de l'adolescence inadaptées.
+parents, les médecins traitants et, d’une façon générale, avec les personnes et institutions s’occupant, sur le plan officiel ou privé, de l’enfance et de l’adolescence inadaptées.
 4 Il participe à la direction des classes et des établissements spécialisés officiels.
-5 Il assure, par la présence de psychologues détachés dans les établissements du cycle d'orientation, rassemblés en un groupe spécifique, les fonctions de prévention, d'assistance
-psychologique et psychothérapeutique et d'orientation. Par ces aides, les psychologues du service médico-pédagogique offrent un soutien à la scolarisation des élèves du cycle
-d'orientation et soutiennent la mission de ce dernier.(9)
+5 Il assure, par la présence de psychologues détachés dans les établissements du cycle d’orientation, rassemblés en un groupe spécifique, les fonctions de prévention, d’assistance
+psychologique et psychothérapeutique et d’orientation. Par ces aides, les psychologues du service médico-pédagogique offrent un soutien à la scolarisation des élèves du cycle
+d’orientation et soutiennent la mission de ce dernier. (9)
 Art. 10(1)
 Art. 11 Service social de la jeunesse
-1 Le service social de la jeunesse assure, d'office ou sur demande des autres services, les appuis matériels qui peuvent être nécessaires aux mineurs.
-2 Il intervient auprès des parents, des autorités et des institutions d'assistance publiques et privées. Il fournit les compléments indispensables; il administre un fonds social et un
+1 Le service social de la jeunesse assure, d’office ou sur demande des autres services, les appuis matériels qui peuvent être nécessaires aux mineurs.
+2 Il intervient auprès des parents, des autorités et des institutions d’assistance publiques et privées. Il fournit les compléments indispensables; il administre un fonds social et un
 vestiaire.
-3 Il accueille et centralise, s'il y a lieu, les inscriptions pour les actions sociales publiques ou privées telles que colonies de vacances ou séjours à la montagne.
-4 Il tient un fichier général des interventions de l'office.
-5 Il peut être chargé d'autres tâches particulières.
+3 Il accueille et centralise, s’il y a lieu, les inscriptions pour les actions sociales publiques ou privées telles que colonies de vacances ou séjours à la montagne.
+4 Il tient un fichier général des interventions de l’office.
+5 Il peut être chargé d’autres tâches particulières.
 Art. 12 Service de protection de la jeunesse
-1 Le service de protection de la jeunesse assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
+1 Le service de protection de la jeunesse assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s’il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
 surveillance des mineurs placés hors du domicile de leurs parents.
-2 De plus, lorsqu'il y a lieu de statuer sur le sort des enfants ou de modifier une décision antérieure, le service est saisi de toute procédure tendant à des mesures protectrices de l'union
+2 (13)
 
-conjugale, à la séparation de corps et au divorce.
-3 Le directeur du service ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s'oppose à son enlèvement. Il peut ordonner le retrait de la garde et la
-suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection de la jeunesse reste
-compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.(10)
-4 Le directeur du service ou l'un de ses adjoints exerce les compétences qui lui sont confiées par la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973. (5)
+3 Le directeur du service ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s’oppose à son enlèvement. Il peut ordonner le retrait de la garde et la
+suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection de la jeunesse reste
+compétent pour toute autre mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire. (10)
+4 Le directeur du service ou l’un de ses adjoints exerce les compétences qui lui sont confiées par la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973. (5)
 5 Le Tribunal de la jeunesse peut lui confier des patronages. (5)
-Art. 13 Service du tuteur général et d'entraide de la jeunesse
-1 Le tuteur général et ses collaborateurs spécialisés exercent, dans les limites de leur mandat, un rôle d'ordre essentiellement éducatif et social. Ils s'inspirent dans leur action des
+Art. 13 Service du tuteur général et d’entraide de la jeunesse
+1 Le tuteur général et ses collaborateurs spécialisés exercent, dans les limites de leur mandat, un rôle d’ordre essentiellement éducatif et social. Ils s’inspirent dans leur action des
 méthodes individualisées du travail social et cherchent en particulier à réintégrer les mineurs qui leur sont confiés dans le cadre familial et social qui leur est le plus favorable.
-2 Par leur collaboration avec des organisations officielles et privées, ils stimulent le développement de l'équipement éducatif et social pour mineurs inadaptés.
-3 Le tuteur général et ses adjoints facilitent à l'autorité tutélaire l'application des décisions légales concernant la nomination des tuteurs et curateurs. Ils peuvent être désignés dans tous
+2 Par leur collaboration avec des organisations officielles et privées, ils stimulent le développement de l’équipement éducatif et social pour mineurs inadaptés.
+3 Le tuteur général et ses adjoints facilitent à l’autorité tutélaire l’application des décisions légales concernant la nomination des tuteurs et curateurs. Ils peuvent être désignés dans tous
 les cas de tutelle, de garde ou de curatelle prévus par le code civil lorsque les dispositions des articles 380 et 381 de ce code ne peuvent être appliquées. Ils peuvent être également
-nommés par le Tribunal de la jeunesse pour assister ce dernier dans l'application de ses décisions.(5)
-4 Le tuteur général et ses adjoints n'ont pas le droit d'invoquer les motifs de dispense prévus par l'article 383, chiffres 1, 3 et 4, du code civil.
+nommés par le Tribunal de la jeunesse pour assister ce dernier dans l’application de ses décisions. (5)
+4 Le tuteur général et ses adjoints n’ont pas le droit d’invoquer les motifs de dispense prévus par l’article 383, chiffres 1, 3 et 4, du code civil.
 5 Leur responsabilité, sous réserve des règles administratives, est régie par le code civil.
-6 Le Tribunal tutélaire(7) peut, avec l'accord du tuteur général, confier nominativement des mandats tutélaires aux tuteurs généraux adjoints.
-7 En cas de péril pour un enfant sur lequel le Tuteur général exerce un mandat, ce dernier ou son suppléant ordonne le déplacement immédiat du mineur ou s'oppose à son
-enlèvement. Il peut ordonner le retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des mesures
-prises. Le Tuteur général reste compétent pour toute mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.(10)
+6 Le Tribunal tutélaire(7) peut, avec l’accord du tuteur général, confier nominativement des mandats tutélaires aux tuteurs généraux adjoints.
+7 En cas de péril pour un enfant sur lequel le Tuteur général exerce un mandat, ce dernier ou son suppléant ordonne le déplacement immédiat du mineur ou s’oppose à son
+enlèvement. Il peut ordonner le retrait de la garde et la suspension d’un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des mesures
+prises. Le Tuteur général reste compétent pour toute mesure à prendre en ce domaine jusqu’à la décision du Tribunal tutélaire. (10)
 Art. 13A(8) Service des loisirs de la jeunesse
-1 Le service des loisirs de la jeunesse participe à l'élaboration, la promotion et l'organisation de loisirs éducatifs pour les mineurs.
+1 Le service des loisirs de la jeunesse participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
 2 En outre, il est chargé :
-a) de l'organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d'enseignement concernés;
-b) de l'aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des
+a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
+b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des
 mineurs;
-c) de l'application des dispositions relatives à la surveillance des spectacles et des divertissements s'adressant aux jeunes selon la loi sur les spectacles et les divertissements,
+c) de l’application des dispositions relatives à la surveillance des spectacles et des divertissements s’adressant aux jeunes selon la loi sur les spectacles et les divertissements,
 du 4 décembre 1992;
-d) de la gestion cantonale de jeunesse et sport et de l'aide aux activités sportives selon la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972, et de la
-gestion des subventions en faveur de la formation sportive des jeunes, selon la loi sur l'encouragement aux sports, du 13 septembre 1984;
-e) subsidiairement aux autres organismes publics et aux organismes privés, de l'organisation et du développement d'activités de loisirs en dehors du temps scolaire.
-Art. 14 Service d'études, de documentation et d'information
-1 Le services d'études, de documentation et d'information étudie les problèmes de la jeunesse et peut présenter des propositions d'action ou d'intervention à la conférence des chef de
+d) de la gestion cantonale de jeunesse et sport et de l’aide aux activités sportives selon la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972, et de la
+gestion des subventions en faveur de la formation sportive des jeunes, selon la loi sur l’encouragement aux sports, du 13 septembre 1984;
+e) subsidiairement aux autres organismes publics et aux organismes privés, de l’organisation et du développement d’activités de loisirs en dehors du temps scolaire.
+Art. 14 Service d’études, de documentation et d’information
+1 Le services d’études, de documentation et d’information étudie les problèmes de la jeunesse et peut présenter des propositions d’action ou d’intervention à la conférence des chefs de
 service.
-2 Il peut être chargé par le chef du département ou la conférence des chefs de service de toute étude, enquête ou expertise intéressant l'ensemble de l'office ou l'un de ses services.
+2 Il peut être chargé par le chef du département ou la conférence des chefs de service de toute étude, enquête ou expertise intéressant l’ensemble de l’office ou l’un de ses services.
 3 A cet effet, il constitue et tient à jour une documentation relative à la jeunesse sur les plans international, national et local.
-4 Il fonctionne en outre comme centre d'information et de renseignements généraux.
+4 Il fonctionne en outre comme centre d’information et de renseignements généraux.
 
 Chapitre III Dispositions diverses
 Art. 15 Convocations
-Les enfants et leurs représentants légaux sont tenus de se rendre aux convocations des services de l'office. En cas de refus après convocations réitérées, les services peuvent
+Les enfants et leurs représentants légaux sont tenus de se rendre aux convocations des services de l’office. En cas de refus après convocations réitérées, les services peuvent
 demander, au chef du département, des sanctions et le recours à la force publique.
-Art. 16 Concours d'organisations privées
+Art. 16 Concours d’organisations privées
 Pour compléter leur action, les services sociaux peuvent faire appel à des organisations privées.
 Art. 17(11) Amende
-1 Celui qui, intentionnellement ou par négligence, entrave l'action des fonctionnaires de l'office dans l'exercice de leur mandat sera puni de l'amende.
+1 Celui qui, intentionnellement ou par négligence, entrave l’action des fonctionnaires de l’office dans l’exercice de leur mandat sera puni de l'amende.
 2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
-Art. 18 Règlement d'application
-Le Conseil d'Etat est chargé d'édicter le règlement d'application de la présente loi.
+Art. 18 Règlement d’application
+Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 Art. 19 Clause abrogatoire
-La loi du 2 juillet 1937 sur l'office de l'enfance est abrogée.
+La loi du 2 juillet 1937 sur l’office de l’enfance est abrogée.
 
 RSG
 
@@ -173,6 +172,7 @@ Entrée en vigueur
 16.12.1999
 17.11.2006
 15.06.2007
+24.01.2008
 
 14.08.1959
 22.01.1965
@@ -186,6 +186,7 @@ Entrée en vigueur
 01.01.2000
 27.01.2007
 01.01.2008
+01.07.2008
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -200,3 +201,4 @@ Modifications :
 10. n. : 13/7; n.t. : 12/3
 11. n.t. : 17
 12. n.t. : 2/2, 8/2
+13. a. : 12/2
