@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82341/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ dem Kanton zu.
 Die Hoheitsträger sind Eigentümer der öffentlichen Gewässer, soweit diese
 vermessen und als selbständige Grundstücke ins Grundbuch aufgenommen sind.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -191,7 +191,7 @@ Nach Erledigung der öffentlichrechtlichen Einsprachen entscheidet der Regierung
 Dem Konzessionär wird eine Konzessionsurkunde ausgestellt, welche Art und
 Umfang der Nutzungsrechte, das zu nutzende Gewässer, den Ort der Wasserentnahme und -Rückgabe, die nutzbare Wassermenge, Bestimmungen über Dauer,
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -316,7 +316,7 @@ Der Regierungsrat kann Wasserversorgungen, die öffentliche Zwecke erfüllen,
 zur Errichtung oder Erweiterungen ihrer Anlagen das Enteignungsrecht gewähren.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -444,7 +444,7 @@ Mitbeteiligungsrecht ausüben, erfolgt die Beteiligung, wenn auf dem Verhandlung
 Die Eigentümer elektrischer Starkstromanlagen auf Kantonsgebiet haben dem
 Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwie1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -524,7 +524,6 @@ erhoben.
 
 c) Anteile
 
-1
 Vom Wasserzins, den ein Bezirk erhebt, steht ein Drittel dem Kanton zu. Zwei
 Neuntel fallen an die Gemeinden, in denen die Gewässer von einem Kraftwerk
 genutzt werden. Vier Neuntel verbleiben dem Bezirk.
@@ -533,9 +532,10 @@ Der Kanton verteilt bis zu einem Drittel seines Anteils am Wasserzins eines
 Kraftwerkes an Gemeinden, in denen die Gewässer zwar nicht genutzt werden,
 von deren Gebiet sie aber herkommen, oder an Gemeinden, die durch eine Wasserkraftnutzung besondere, nicht durch das Kraftwerk zu vergütende Nachteile
 erleiden. Der Regierungsrat entscheidet endgültig über die Höhe der Gemeindeanteile.
+1
 
 4. Gewässerverbauung
-§ 41
+§ 41 7
 
 1. Zuständigkeit
 a) Bezirksrat
@@ -543,14 +543,17 @@ a) Bezirksrat
 1
 Die Aufsicht über die Wasserbaupolizei an Bächen und Flüssen ist nach Massgabe der nachfolgenden Bestimmungen Sache des Bezirksrates.
 2
-Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an.
+Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an. Im Übrigen
+richtet sich bei baulichen Veränderungen oder technischen Eingriffen an Bächen
+und Flüssen das Verfahren nach den Bestimmungen des Planungs- und Baugesetzes.
 3
 Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbauoder Perimeterkommission.
 
-§ 42 7
+§ 42 8
 
 b) Regierungsrat
 
+1
 Der Regierungsrat übt die Oberaufsicht über das gesamte Wasserbauwesen
 aus.
 2
@@ -559,40 +562,39 @@ Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls
 unter Kostenfolge für die Säumigen.
 3
 Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem
-Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 19918
+Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 19919
 zuständig.
-1
 
-§ 43 9
+§ 43 10
 
 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen
 dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische
-Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
 451.100
+Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
+2
 Kanton und Bezirke unterstützen und fördern Massnahmen, die der Revitalisierung eines Fliessgewässers dienen oder einen naturnahen Hochwasserschutz
 darstellen.
-2
 
 § 44
 
 3. Sicherungsmassnahmen
 
+1
 Wo die Beibehaltung des natürlichen Zustandes von privaten und öffentlichen
 Gewässern die Gefahr von Überschwemmungen, Erdrutschen oder andern Schäden für die Allgemeinheit mit sich bringt, sind sie durch Korrektion, Verbauung
 oder Aufforstung zu sichern.
 2
 Dabei ist dem öffentlichen Interesse an der Erhaltung der natürlichen Wasservorräte und des Gleichgewichts des Wasserhaushaltes sowie dem Schutz des
 Landschaftsbildes und des Fischbestandes angemessen Rechnung zu tragen.
-1
 
 § 45
 
@@ -602,19 +604,19 @@ a) Grundsatz
 Die Ausführung von Massnahmen im Sinne von § 44 dieses Gesetzes und der
 Unterhalt obliegen bei öffentlichen und privaten Gewässern grundsätzlich den
 bisher pflichtigen Grundeigentümern oder Belasteten.
+
 § 46
 
 b) Ausdehnung des Pflichtenkreises
 
-Übersteigen die Aufwendungen für den Unterhalt und die Verbauung von Bächen und Flüssen die Kräfte der Pflichtigen oder stehen sie in keinem Verhältnis
-zum Wert oder Ertrag der belasteten Grundstücke. so kann der Pflichtenkreis auf
-weitere Grundeigentümer und die Träger von privaten oder öffentlichen Werken
-und Anlagen, für welche die Verbauung mittelbar oder unmittelbar von Vorteil
-oder Interesse ist, ausgedehnt werden.
+1
+Übersteigen die Aufwendungen für den Unterhalt und die Verbauung von
+Bächen und Flüssen die Kräfte der Pflichtigen oder stehen sie in keinem Verhältnis zum Wert oder Ertrag der belasteten Grundstücke, so kann der Pflichtenkreis auf weitere Grundeigentümer und die Träger von privaten oder öffentlichen
+Werken und Anlagen, für welche die Verbauung mittelbar oder unmittelbar von
+Vorteil oder Interesse ist, ausgedehnt werden.
 2
 In den Pflichtenkreis sind insbesondere jene Liegenschaften einzubeziehen,
 von denen dem zu verbauenden Gewässer Wasser zufliesst.
-1
 
 § 47
 
@@ -622,13 +624,17 @@ c) Verteilungsgrundsätze
 
 1
 Bei der Verteilung der Lasten innerhalb des Pflichtenkreises sind der Wert der
-belasteten Sache, die bestehenden Wuhrpflichten, die Gefahren sowie die Vorteile und Interessen zu berücksichtigen.
+belasteten Sache, die bestehenden Wuhrpflichten, die Gefahren sowie die
+Vorteile und Interessen zu berücksichtigen.
 2
 Für ein Grundstück, das in mehrere Bachperimeter einbezogen ist und deshalb
 im Verhältnis zu seinem Wert oder Ertrag unzumutbar belastet wird, ist die
 Schatzung in jedem Perimeter angemessen, jedoch höchstens auf die Hälfte,
 herabzusetzen.
 
+10
+
+451.100
 § 48
 
 5. Verfahren
@@ -636,10 +642,7 @@ a) Technische Voruntersuchung
 
 Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des
 Pflichtenkreises ordnet der Regierungsrat auf Antrag des Bezirksrates eine technische Voruntersuchung an. Die Kosten trägt der Kanton.
-10
-
-451.100
-§ 49 10
+§ 49 11
 
 b) Entscheid über die Verbauung
 
@@ -654,15 +657,15 @@ mit dem Bund sind, bewilligen und dafür finanzielle Beiträge zusichern.
 
 c) Festlegung des Pflichtenkreises, Veranlagung
 
-1
 Die Festlegung des Pflichtenkreises, die Ausmittlung des einzubeziehenden
 Perimeterkapitals sowie die Veranlagung der Pflichtigen obliegen dem Bezirksrat. Er kann die Veranlagung der Wasserbau- oder Perimeterkommission übertragen.
 2
 Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als
 auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben.
 Der Einspracheentscheid kann nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weitergezogen werden.
+1
 
-§ 51 11
+§ 51 12
 
 6. Wuhrkorporationen
 a) Errichtung
@@ -682,7 +685,12 @@ Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsa
 1
 2
 
-§ 53 12
+SRSZ 1.2.2009
+
+11
+
+451.100
+§ 53 13
 
 c) Ersatzvornahme
 
@@ -693,16 +701,10 @@ und die Abrechnung.
 2
 Sämtliche dadurch dem Bezirk entstehende Kosten, einschliesslich der Bauzinsen und des Verwaltungsaufwands, gehen zu Lasten der Perimeterpflichtigen
 und werden vom Bezirksrat auf Grund des Lastenverzeichnisses eingezogen.
-1
-
-SRSZ 1.2.2008
-
-11
-
-451.100
+3
 Die Wuhrkorporationen sind verpflichtet, dem Regierungsrat die für die Programmvereinbarung erforderlichen Grundlagen vorzulegen. Bei Verletzung der
 Mitwirkungspflicht können Subventionen teilweise oder ganz gestrichen werden.
-3
+1
 
 § 54
 
@@ -716,17 +718,17 @@ Die gleichen Befugnisse hat der Bezirksrat im Einvernehmen mit dem Regierungsrat
 Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels
 einem Unternehmen zufallenden Verbauungs- oder Unterhaltspflichten werden
 durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
-§ 56 13
+§ 56 14
 
 8. Enteignung
 
+1
 Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in
 Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 2
 Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
-1
 
-§ 57 14
+§ 57 15
 
 9. Bundes- und Kantonsbeiträge
 a) an Wasserverbauungen und Behebung von Unwetterschäden
@@ -739,25 +741,26 @@ ebenfalls einen Beitrag von 20 bis 26 % leistet.
 3
 Bei der Festlegung der Beitragshöhe ist der Bedeutung und dem Umfang des
 Projektes, der Grösse des Pflichtenkreises und der Zumutbarkeit der Restbelastung der Perimeterpflichtigen angemessen Rechnung zu tragen.
-4
-Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
 1
 2
 
-§ 58 15
+12
+
+451.100
+Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
+4
+
+§ 58 16
 
 b) an Renaturierungen
 
-1
 Allfällige Bundesbeiträge werden an die Subventionsberechtigten weitergeleitet.
 2
 Der Regierungsrat gewährt im Rahmen des Voranschlagskredites an die Renaturierung von Oberflächengewässern und an die Öffnung eingedolter Gewässer
 Kantonsbeiträge von 20 bis 26 % der Baukosten, sofern der Bezirk ebenfalls
 einen Beitrag in gleicher Höhe leistet.
+1
 
-12
-
-451.100
 5. Schlussbestimmungen
 § 59
 
@@ -769,18 +772,23 @@ Der Kantonsrat regelt durch Verordnung die Nutzung des öffentlichen Strandboden
 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
-a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen; 16
-b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes; 17
-c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte; 18
-d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung; 19
+a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen; 17
+b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes; 18
+c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte; 19
+d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung; 20
 e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum
-eidgenössischen Wasserbaupolizeigesetz; 20
-f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879; 21
+eidgenössischen Wasserbaupolizeigesetz; 21
+f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879; 22
 g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser
-den Kanton; 22
-h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen; 23
+den Kanton; 23
+h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen; 24
 i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für
-die Erstellung von grösseren Wasserwerken. 24
+die Erstellung von grösseren Wasserwerken. 25
+SRSZ 1.2.2009
+
+13
+
+451.100
 § 61
 
 3. Delegation
@@ -798,24 +806,22 @@ Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzun
 Dieses Gesetz wird der Volksabstimmung unterstellt.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens. 25
+Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens. 26
 1
 2
 
-SRSZ 1.2.2008
-
-13
-
-451.100
 1
 GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April
-1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591)
-und vom 28. März 2007 (Umsetzung NFA, GS 21-121c).
+1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591),
+vom 28. März 2007 (Umsetzung NFA, GS 21-121c) und vom 19. September 2007 (PBG, GS
+21-146i).
 2
 Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997
 Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26.
-November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140) und vom 28. März 2007 in
-der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085).
+November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der
+Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und
+vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja
+gegen 4429 Nein (Abl 2007 2188).
 3
 Abs. 3 aufgehoben am 19. April 2000.
 4
@@ -825,43 +831,52 @@ Fassung vom 26. April 1989.
 6
 Fassung vom 26. April 1989.
 7
-Abs. 3 neu eingefügt am 28. März 2007.
+Abs. 2 in der Fassung vom 19. September 2007.
 8
-SR 721.100.
-9
-Fassung vom 19. April 2000.
-10
-Abs. 1 und 2 in der Fassung vom 28. März 2007.
-11
-Abs. 2 in der Fassung vom 14. September 1978.
-12
 Abs. 3 neu eingefügt am 28. März 2007.
+9
+SR 721.100.
+10
+Fassung vom 19. April 2000.
+11
+Abs. 1 und 2 in der Fassung vom 28. März 2007.
+12
+Abs. 2 in der Fassung vom 14. September 1978.
 13
-Abs. 1 in der Fassung vom 19. April 2000.
+Abs. 3 neu eingefügt am 28. März 2007.
 14
-Fassung vom 28. März 2007; Abs. 3 und 4 neu.
+Abs. 1 in der Fassung vom 19. April 2000.
 15
-Fassung vom 28. März 2007.
+Fassung vom 28. März 2007; Abs. 3 und 4 neu.
 16
-GS 5-594, 9-131, 14-480.
+Fassung vom 28. März 2007.
 17
-GS 13-116.
+GS 5-594, 9-131, 14-480.
 18
-GS 9-272.
+GS 13-116.
 19
-GS 14-351.
+GS 9-272.
 20
-RGS II 323, GS 2-432.
+GS 14-351.
 21
-GS 3-51, 11-272.
+RGS II 323, GS 2-432.
 22
-GS 6-335.
+GS 3-51, 11-272.
 23
-GS 5-603.
+GS 6-335.
 24
-GS 10-251.
+GS 5-603.
 25
-In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900) und vom
-28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
+GS 10-251.
 
 14
+
+451.100
+26
+In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28.
+März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008
+(Abl 2008 1314).
+
+SRSZ 1.2.2009
+
+15
