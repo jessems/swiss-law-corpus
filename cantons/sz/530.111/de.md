@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.111"
 title: "Vollzugsverordnung zur Verordnung über die Schadenwehr"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81843/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf-layout"
 ---
@@ -50,25 +50,25 @@ Gebäude, Anlagen und Einrichtungen im Sinne von § 6 Abs. 2 der Verordnung sind
 - m) Flüssiggas-Lager und Abfüllanlagen;
 - n) Indoorfeuerwerke.
 
-###### § 3 3. Verfahren
+###### § 3[^4] 3. Verfahren
 
-Feuerpolizeiliche Bewilligungsgesuche sind der Gemeinde einzureichen. Gesuche gemäss § 2 sind mit den Unterlagen an die kantonale Baukontrolle zuhanden des Amtes für Feuer- und Zivilschutz weiterzuleiten.
+Feuerpolizeiliche Bewilligungsgesuche sind der Gemeinde einzureichen. Gesuche gemäss § 2 sind mit den Unterlagen an die kantonale Baukontrolle zuhanden des Amtes für Militär, Feuer- und Zivilschutz weiterzuleiten.
 
 ## B. Brandschutzkontrolle
 
-###### § 4 1. Organisation
+###### § 4[^5] 1. Organisation
 
-<sup>1</sup> Die Brandschutzkontrolle wird durch die von der feuerpolizeilichen Bewilligungsinstanz bezeichneten Feuerschauer, bzw. Brandschutzsachverständigen durchgeführt. Sie haben die vom Amt für Feuer- und Zivilschutz vorgeschriebenen Kurse zu besuchen und erfolgreich abzuschliessen.
+<sup>1</sup> Die Brandschutzkontrolle wird durch die von der feuerpolizeilichen Bewilligungsinstanz bezeichneten Feuerschauer, bzw. Brandschutzsachverständigen durchgeführt. Sie haben die vom Amt für Militär, Feuer- und Zivilschutz vorgeschriebenen Kurse zu besuchen und erfolgreich abzuschliessen.
 
-<sup>2</sup> Die Gemeinden erstatten dem Amt für Feuer- und Zivilschutz jährlich einen Bericht über die durchgeführten Brandschutzkontrollen.
+<sup>2</sup> Die Gemeinden erstatten dem Amt für Militär, Feuer- und Zivilschutz jährlich einen Bericht über die durchgeführten Brandschutzkontrollen.
 
-###### § 5 2. Durchführung
+###### § 5[^6] 2. Durchführung
 
 <sup>1</sup> Bei Neu- und Umbauten ist die Brandschutzkontrolle nach Fertigstellung durchzuführen. Für bestehende Bauten und Anlagen kann sie stichprobenweise angeordnet werden.
 
 <sup>2</sup> Das Ergebnis der Brandschutzkontrolle ist in einem Rapport festzuhalten.
 
-<sup>3</sup> Das Militär- und Polizeidepartement kann nähere Weisungen über die Durchführung der Kontrollen erlassen.
+<sup>3</sup> Das Sicherheitsdepartement kann nähere Weisungen über die Durchführung der Kontrollen erlassen.
 
 ###### § 6 3. Mitwirkung der Anlageeigentümer
 
@@ -80,13 +80,13 @@ Die Kosten für die angeordneten Kontrollen, inklusive Nachkontrollen, sind vom 
 
 ## C. Reinigung und Kontrolle der Feuerungsanlagen
 
-###### § 8 1. Pflichten der Anlageeigentümer
+###### § 8[^7] 1. Pflichten der Anlageeigentümer
 
 <sup>1</sup> Die Anlageeigentümer haben die in Gebrauch stehenden Feuerungsanlagen, die mit festen oder flüssigen Brennstoffen betrieben werden, mindestens einmal jährlich durch einen ausgebildeten Kaminfeger kontrollieren und sofern notwendig reinigen zu lassen.
 
 <sup>2</sup> Feuerungsanlagen, die mit gasförmigen Brennstoffen betrieben werden, sind mindestens alle zwei Jahre durch einen Fachmann kontrollieren und sofern notwendig reinigen zu lassen.
 
-<sup>3</sup> Das Militär und Polizeidepartement kann für spezielle Gruppen von Feuerungsanlagen die Reinigungsintervalle verkürzen oder verlängern.
+<sup>3</sup> Das Sicherheitsdepartement kann für spezielle Gruppen von Feuerungsanlagen die Reinigungsintervalle verkürzen oder verlängern.
 
 <sup>4</sup> Die Anlageeigentümer haben der Bewilligungsinstanz den Reinigungsnachweis nach Absatz 1 vorzulegen.
 
@@ -124,7 +124,7 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>2</sup> Der Standortvorteil wird angemessen in Abzug gebracht.
 
-###### § 14[^4] 3. Kostentragung bei Einsätzen
+###### § 14[^8] 3. Kostentragung bei Einsätzen
 
 <sup>1</sup> Leisten die Stützpunktfeuerwehren den Feuerwehren anderer Gemeinden Hilfe, können sie den Einsatzgemeinden für die Kosten der Verpflegung und des Verbrauchsmaterials Rechnung stellen. Die übrigen Einsatzkosten sind durch die Beitragsleistungen des Kantons nach § 13 und § 17 Abs. 2 Buchstabe c abgegolten.
 
@@ -144,7 +144,7 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 
 <sup>2</sup> Kleingeräte, Unterhalt und Betrieb sind nicht beitragsberechtigt.
 
-###### § 17[^5] 3. Beitragshöhe
+###### § 17[^9] 3. Beitragshöhe
 
 <sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden beträgt 25 % der Normkosten.
 
@@ -154,49 +154,49 @@ Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schw
 - b) 20 % für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
 - c) 25 % für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
 
-###### § 18 4. Beitragsverfahren – a) Gesuch
+###### § 18[^10] 4. Beitragsverfahren – a) Gesuch
 
-<sup>1</sup> Die Gesuche um Kantonsbeiträge sind dem Amt für Feuer- und Zivilschutz einzureichen.
+<sup>1</sup> Die Gesuche um Kantonsbeiträge sind dem Amt für Militär, Feuer- und Zivilschutz einzureichen.
 
-<sup>2</sup> Das Amt für Feuer- und Zivilschutz prüft die Gesuche und kann dazu die erforderlichen Unterlagen verlangen.
+<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz prüft die Gesuche und kann dazu die erforderlichen Unterlagen verlangen.
 
 <sup>3</sup> Eingabefrist für Beitragszusicherungen für das Folgejahr ist jeweils der 31. März.
 
-###### § 19 b) Beitragszusicherung
+###### § 19[^11] b) Beitragszusicherung
 
-<sup>1</sup> Nach der Prüfung stellt das Militär- und Polizeidepartement Antrag. Der Regierungsrat sichert die Kantonsbeiträge zu.
+<sup>1</sup> Nach der Prüfung stellt das Sicherheitsdepartement Antrag. Der Regierungsrat sichert die Kantonsbeiträge zu.
 
 <sup>2</sup> Mit dem Bau darf erst begonnen und Beschaffungen dürfen erst vorgenommen werden, wenn die Zusicherung des Regierungsrates erfolgt ist. Wird diese Bedingung nicht eingehalten, entfällt die Beitragsberechtigung.
 
-###### § 20 c) Auszahlung
+###### § 20[^12] c) Auszahlung
 
-<sup>1</sup> Das Amt für Feuer- und Zivilschutz weist nach der Inbetriebnahme des Baus, der Fahrzeuge oder Geräte die Auszahlung der Kantonsbeiträge an. Es kann zuvor eine Bauabnahme durchführen oder die Einhaltung von technischen Anforderungen kontrollieren.
+<sup>1</sup> Das Amt für Militär, Feuer- und Zivilschutz weist nach der Inbetriebnahme des Baus, der Fahrzeuge oder Geräte die Auszahlung der Kantonsbeiträge an. Es kann zuvor eine Bauabnahme durchführen oder die Einhaltung von technischen Anforderungen kontrollieren.
 
 <sup>2</sup> Die Auszahlung kann in Teilbeträgen erfolgen und richtet sich nach den verfügbaren Voranschlagskrediten.
 
 <sup>3</sup> Zur Auszahlung gelangt der zugesicherte Kantonsbeitrag unabhängig davon, ob Mehr- oder Minderkosten entstanden sind.
 
-###### § 21 d) Auflagen
+###### § 21[^13] d) Auflagen
 
 <sup>1</sup> Fahrzeuge und Geräte, an die Kantonsbeiträge ausgerichtet worden sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung gestellt werden.
 
-<sup>2</sup> Das Amt für Feuer- und Zivilschutz darf Einblick in die Schlussabrechnungen von Bauten und Beschaffungen verlangen.
+<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz darf Einblick in die Schlussabrechnungen von Bauten und Beschaffungen verlangen.
 
 # IV. Anerkennung von technischen Vorschriften
 
-###### § 22[^6] Brandschutznorm
+###### § 22[^14] Brandschutznorm
 
 Die von der Interkantonalen Vereinigung zum Abbau technischer Handelshemmnisse (IVTH) beschlossenen Brandschutzvorschriften, Ausgabe vom 10. Juni 2004, werden als grundsätzlich verbindlich erklärt.
 
 # V. Zuständigkeit
 
-###### § 23 1. Departement
+###### § 23[^15] 1. Departement
 
-Das Militär- und Polizeidepartement ist zuständiges Departement.
+Das Sicherheitsdepartement ist zuständiges Departement.
 
-###### § 24 2. Amt
+###### § 24[^16] 2. Amt
 
-Das Amt für Feuer- und Zivilschutz ist zuständiges Amt.
+Das Amt für Militär, Feuer- und Zivilschutz ist zuständiges Amt.
 
 # Vl. Übergangs- und Schlussbestimmungen
 
@@ -212,15 +212,25 @@ Das Amt für Feuer- und Zivilschutz ist zuständiges Amt.
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.[^7]
+<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.[^17]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 24. Februar 1975[^8] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 24. Februar 1975[^18] aufgehoben.
 
-[^1]: Abl 1995 255 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (Abl 2002 1891) und vom 3. November 2004 (Abl 2004 1883).
+[^1]: GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20-337), vom 3. November 2004 (GS 20-602) und vom 17. Juni 2008 (GS 22-22u).
 [^2]: SRSZ 530.110.
 [^3]: Bst. a und b in der Fassung vom und Bst. n neu eingefügt am 3. November 2004; bisherige Bst. b bis l wurden zu Bst. c bis m.
-[^4]: Fassung vom 5. November 2002.
-[^5]: Fassung vom 5. November 2002.
-[^6]: Fassung vom 3. November 2004.
-[^7]: Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am 15. November 2002 (Abl 2002 1892) und vom 3. November 2004 am 1. Januar 2005 in Kraft getreten.
-[^8]: GS 16-663.
+[^4]: Fassung vom 17. Juni 2008.
+[^5]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^6]: Abs. 3 in der Fassung vom 17. Juni 2008.
+[^7]: Abs. 3 in der Fassung vom 17. Juni 2008.
+[^8]: Fassung vom 5. November 2002.
+[^9]: Fassung vom 5. November 2002.
+[^10]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+[^11]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^12]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^13]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^14]: Fassung vom 3. November 2004.
+[^15]: Fassung vom 17. Juni 2008.
+[^16]: Fassung vom 17. Juni 2008.
+[^17]: Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am 15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005 und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^18]: GS 16-663.
