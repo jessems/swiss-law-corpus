@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA)"
 short: "OTrA"
 lang: "it"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20050905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20050905-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto aereo
 748.411
 
 (OTrA)
-del 17 agosto 2005 (Stato 30 agosto 2005)
+del 17 agosto 2005 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 75 della legge federale del 21 dicembre 19481 sulla
@@ -45,12 +45,6 @@ di esercizio.
 2 Il capoverso 1 si applica anche ai trasporti effettuati dalla Confederazione o da altre
 
 persone giuridiche di diritto pubblico. I trasporti interni effettuati dalla Confederazione non rientrano invece sotto la presente ordinanza.
-3 Essa non si applica:
-
-a.
-
-ai trasporti disciplinati dalla legislazione sul servizio postale, da accordi internazionali sul servizio postale o da accordi speciali conclusi fra La Posta
-svizzera e le imprese di trasporto aereo;
 
 RU 2005 4243
 1
@@ -72,9 +66,18 @@ cancellazione del volo e di ritardo prolungato e che abroga il regolamento (CEE)
 1
 
 748.411
-b.
 
 Aviazione
+
+3 Essa non si applica:
+
+a.
+
+ai trasporti disciplinati dalla legislazione sul servizio postale, da accordi
+internazionali sul servizio postale o da accordi speciali conclusi fra La Posta
+svizzera e le imprese di trasporto aereo;
+
+b.
 
 agli alianti da pendio e ai paracaduti.
 
@@ -105,6 +108,9 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
+
+2
+
 a.
 
 bagagli: i bagagli registrati e quelli non registrati;
@@ -143,6 +149,10 @@ g.
 vettore: chiunque accetta di trasportare persone, bagagli o merci mediante
 aeromobile.
 
+748.411
+
+Trasporto aereo
+
 Art. 4
 
 Condizioni di trasporto
@@ -151,13 +161,6 @@ Condizioni di trasporto
 
 concessione sono soggette all’approvazione dell’Ufficio federale dell’aviazione civile
 (Ufficio).
-
-2
-
-748.411
-
-Trasporto aereo
-
 2 Esse sono approvate se non sono in contraddizione con le disposizioni tassative del
 
 diritto svizzero e delle convenzioni internazionali cui la Svizzera è vincolata.
@@ -214,6 +217,12 @@ c.
 
 l’indicazione del peso complessivo della merce trasportata.
 
+3
+
+748.411
+
+Aviazione
+
 3 La lettera di trasporto aereo è emessa in tre esemplari originali:
 
 a.
@@ -229,12 +238,6 @@ c.
 
 il terzo originale è firmato dal vettore e da questo consegnato al mittente dopo
 aver preso in consegna la merce.
-
-3
-
-748.411
-
-Aviazione
 
 4 La firma del vettore e quella del mittente possono essere stampate o sostituite da un
 
@@ -288,6 +291,13 @@ Distruzione, perdita o deterioramento dei bagagli
 mento dei bagagli consegnati se il danno si è verificato a bordo dell’aeromobile
 oppure nel corso di qualsiasi periodo durante il quale il vettore aveva in custodia i
 bagagli consegnati.
+
+4
+
+748.411
+
+Trasporto aereo
+
 2 La responsabilità del vettore è esclusa se il danno deriva dalla natura o da un vizio
 
 proprio dei bagagli.
@@ -298,13 +308,6 @@ confronti del vettore i diritti che gli derivano dal contratto di trasporto.
 4 Per i bagagli non consegnati e gli effetti personali, il vettore è responsabile qualora il
 
 danno derivi da sua colpa ovvero da colpa dei suoi dipendenti o incaricati.
-
-4
-
-748.411
-
-Trasporto aereo
-
 5 La responsabilità del vettore in caso di distruzione , perdita o deterioramento dei
 
 bagagli e degli effetti personali è limitata alla somma di 1000 diritti speciali di
@@ -356,7 +359,13 @@ un atto dell’autorità pubblica compiuto in relazione all’entrata, uscita o 
 4 Il trasporto aereo ai sensi del capoverso 1 comprende il periodo nel corso del quale la
 
 merce si trova sotto la custodia del vettore. L’articolo 18 paragrafo 4 della Convenzione di Montreal si applica per analogia al periodo del trasporto.
+
+5
+
+748.411
 Art. 10
+
+Aviazione
 
 Ritardo
 
@@ -370,18 +379,13 @@ a.
 alla somma di 4150 diritti speciali di prelievo per passeggero in caso di ritardo
 nel trasporto di passeggeri;
 
-5
-
-748.411
-
-Aviazione
-
 b.
 
 alla somma di 1000 diritti speciali di prelievo per passeggero in caso di ritardo
 nel trasporto di bagagli, a meno che al momento della consegna il passeggero
 abbia dichiarato un valore più elevato e pagato un’eventuale tassa supplementare; in tal caso il vettore sarà tenuto al risarcimento sino a concorrenza
-della somma dichiarata, a meno che egli non dimostri che tale somma è superiore all’interesse reale del passeggero alla consegna a destinazione;
+della somma dichiarata, a meno che egli non dimostri che tale somma è
+superiore all’interesse reale del passeggero alla consegna a destinazione;
 
 c.
 
@@ -421,14 +425,6 @@ superiore a 100 000 diritti speciali di prelievo, il giudice riduce le indennit�
 
 complementare le disposizioni del Codice delle obbligazioni sul contratto di
 trasporto.
-Art. 12
-
-Liberazione dalla responsabilità
-
-1 Il vettore, qualora dimostri che la persona che chiede il risarcimento o il suo avente
-
-causa ha provocato il danno o vi ha contributo per negligenza, atto illecito o omissione, è esonerato in tutto o in parte dalle proprie responsabilità nei confronti
-
 4
 
 6
@@ -439,6 +435,13 @@ RS 220
 
 Trasporto aereo
 
+Art. 12
+
+Liberazione dalla responsabilità
+
+1 Il vettore, qualora dimostri che la persona che chiede il risarcimento o il suo avente
+
+causa ha provocato il danno o vi ha contributo per negligenza, atto illecito o omissione, è esonerato in tutto o in parte dalle proprie responsabilità nei confronti
 dell’istante, nella misura in cui la negligenza o l’atto illecito o l’omissione ha provocato il danno o vi ha contribuito.
 2 Allorché la richiesta di risarcimento viene presentata da persona diversa dal pas-
 
@@ -487,15 +490,15 @@ speciali di prelievo.
 3 Gli anticipi non equivalgono a un riconoscimento della responsabilità. Essi possono
 
 essere dedotti dagli importi versati successivamente a titolo d’indennizzo.
-4 Il presente articolo si applica anche al campo d’applicazione della Convenzione di
-
-Montreal.
-
 7
 
 748.411
 
 Aviazione
+
+4 Il presente articolo si applica anche al campo d’applicazione della Convenzione di
+
+Montreal.
 
 Sezione 4: Casi particolari
 Art. 16
@@ -517,6 +520,64 @@ trasporti nel singolo caso e, se del caso, per una durata determinata. Per voli 
 
 sensi delle disposizioni menzionate al capoverso 1 è di competenza della Divisione
 principale per la sicurezza degli impianti nucleari.
+Art. 16a7
+
+Formazione in materia di trasporto di merci pericolose
+
+1 I compiti in relazione al trasporto aereo di merci pericolose che rientrano in una delle
+
+12 categorie di cui al capitolo 1–4 delle prescrizioni tecniche dell’allegato 18 alla
+Convenzione del 7 dicembre 19448 relativa all’aviazione civile internazionale possono essere eseguiti soltanto da personale che ha seguito:
+a.
+
+una formazione corrispondente alle proprie responsabilità; e
+
+b.
+
+un corso di ripetizione almeno ogni 24 mesi.
+
+2 Tutte le persone che formano personale delle categorie 1–5 e 7–12 devono essere
+
+titolari di un certificato della categoria 6.
+3 Tutte le persone che formano personale della categoria 6 devono disporre, oltre che
+
+di un certificato valido della categoria 6, di un’autorizzazione di formazione. L’autorizzazione è rilasciata dall’Ufficio se il richiedente supera un esame di idoneità e
+dimostra esperienza nel trasporto aereo di merci pericolose. L’autorizzazione è valida
+quattro anni.
+
+5
+6
+
+7
+8
+
+8
+
+RS 0.748.0. Questo all. non viene pubblicato nella RU né nella RS. Può essere richiesto o
+consultato presso l’Ufficio.
+Le norme e le prescrizioni tecniche non vengono pubblicate nella RU né nella RS. Possono
+essere consultate in lingua francese o inglese presso l’Ufficio e i servizi d’informazione
+degli aeroporti nazionali; esse non sono tradotte né in tedesco né in italiano.
+Introdotto dal n. I dell’O del 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2301).
+RS 0.748.0
+
+748.411
+
+Trasporto aereo
+
+4 La durata dei corsi di formazione della categoria 6 è di almeno cinque giorni per il
+
+corso di base e di almeno tre giorni per il corso di ripetizione.
+5 Il titolare dell’autorizzazione di formazione rilascia i certificati della categoria 6
+
+trasmettendone una copia all’Ufficio. Quest’ultimo tiene un elenco delle persone
+titolari di un’autorizzazione di formazione e di quelle titolari di un certificato della
+categoria 6.
+6 Le formazioni destinate al personale di tutte le categorie devono basarsi su pro-
+
+grammi la cui ultima versione è stata approvata dall’Ufficio. I programmi devono
+essere elaborati in conformità con le norme di cui all’articolo 16 capoverso 1, e
+adattati a ogni modifica di queste ultime.
 Art. 17
 
 Trasporto di animali
@@ -529,7 +590,7 @@ Trasporto di cadaveri
 
 Per il trasporto di cadaveri tra uno Stato estero e la Svizzera o in transito attraverso la
 Svizzera, sono riservate le disposizioni della Convenzione internazionale del
-10 febbraio 19377 concernente il trasporto dei cadaveri.
+10 febbraio 19379 concernente il trasporto dei cadaveri.
 Art. 19
 
 Trasporto intermodale
@@ -540,26 +601,6 @@ l’impiego di qualsiasi altro mezzo di trasporto, le disposizioni della present
 2 Sono riservate le disposizioni della Convenzione di Montreal relative al trasporto
 
 intermodale delle merci.
-
-5
-6
-
-7
-
-8
-
-RS 0.748.0. Questo all. non viene pubblicato nella RU né nella RS. Può essere richiesto o
-consultato presso l’Ufficio.
-Le norme e le prescrizioni tecniche non vengono pubblicate nella RU né nella RS. Possono
-essere consultate in lingua francese o inglese presso l’Ufficio e i servizi d’informazione
-degli aeroporti nazionali; esse non sono tradotte né in tedesco né in italiano.
-RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme
-(RS 0.818.62).
-
-748.411
-
-Trasporto aereo
-
 Art. 20
 
 Vettore contrattuale e vettore effettivo
@@ -577,6 +618,17 @@ o in parte il trasporto per conto di un vettore contrattuale.
 
 aereo effettuato da una persona diversa dal vettore contrattuale.
 
+9
+
+RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme
+(RS 0.818.62).
+
+9
+
+748.411
+
+Aviazione
+
 Sezione 5: Disposizioni finali
 Art. 21
 
@@ -589,40 +641,53 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 settembre 2005.
 
-9
+Disposizione transitoria della modifica del 14 maggio 200810
+Le autorizzazioni di formazione della categoria 6 rilasciate dall’Ufficio in virtù del
+diritto vigente prima dell’entrata in vigore della modifica del 14 maggio 2008 mantengono la loro validità al più tardi fino al 30 settembre 2008.
+
+10
+
+10
+
+RU 2008 2301
+
+Trasporto aereo
 
 748.411
-
-Aviazione
-
 Allegato
 (art. 21)
 
 Abrogazione e modifica del diritto previgente
 I
-Il regolamento di trasporto aereo del 3 ottobre 19528 (RTrA) è abrogato.
+Il regolamento di trasporto aereo del 3 ottobre 195211 (RTrA) è abrogato.
 II
-L’ordinanza del 14 novembre 1973 9 sulla navigazione aerea (ONA) è modificata
+L’ordinanza del 14 novembre 197312 sulla navigazione aerea (ONA) è modificata
 come segue:
 Art. 106 cpv. 1
-...
+…
 Art. 108 cpv. 1 lett. f
-...
+…
 Art. 125 cpv. 1 e 2
-...
+…
 Art. 130
 Abrogato
 71a
-...
+…
 Art. 132a
-...
+…
 Art. 137 cpv. 1
-...
+…
 
-8
-9
-
-10
+11
+12
 
 [RU 1952 1090, 1953 25, 1963 699, 1994 3028 n. II 2, 1997 2779 n. II 54]
-RS 748.01. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+RS 748.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+11
+
+748.411
+
+12
+
+Aviazione
