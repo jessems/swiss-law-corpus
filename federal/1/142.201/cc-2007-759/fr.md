@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er janvier 2008)
+du 24 octobre 2007 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -35,7 +35,7 @@ Activité salariée
 
 dont le siège est en Suisse ou à l’étranger, indépendamment du fait que le salaire soit
 payé en Suisse ou à l’étranger et que l’activité soit exercée à l’heure, à la journée ou
-à titre temporaire;
+à titre temporaire.
 2 Est également considérée comme activité salariée toute activité exercée en qualité
 d’apprenti, de stagiaire, de volontaire, de sportif, de travailleur social, de missionnaire, d’artiste ou d’employé au pair.
 
@@ -391,9 +391,9 @@ Nombres maximums d’autorisations pour des séjours de courte durée
 
 séjours limités en vue de l’exercice d’une activité lucrative d’un an au plus, dans les
 limites des nombres maximums fixés à l’annexe 1, ch. 1, let. a.
-2 Le nombre maximum dont dispose la Confédération figure à l’annexe 1, ch. 1, let.
+2 Le nombre maximum dont dispose la Confédération figure à l’annexe 1, ch. 1,
 
-b. Il sert au rééquilibrage des besoins de l’économie et du marché du travail des
+let. b. Il sert au rééquilibrage des besoins de l’économie et du marché du travail des
 cantons.
 3 L’ODM peut, sur demande, répartir entre les cantons le nombre maximum dont
 
@@ -2248,6 +2248,27 @@ séjour pour prise d’emploi22;
 
 l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers23.
 
+Art. 91a24
+
+Disposition transitoire de la modification du 18 juin 2008
+
+1 A compter de la signature du protocole du 27 mai 2008 relatif à l’extension de
+
+l’accord sur la libre circulation des personnes à la Bulgarie et à la Roumanie25
+jusqu’à son entrée en vigueur, des contingents supplémentaires sont réservés à la
+Confédération, dans un premier temps jusqu’au 31 décembre 2008, en vue de
+l’octroi d’autorisations de séjour de courte durée au sens de l’art. 19 et d’autorisations de séjour au sens de l’art. 20 aux ressortissants bulgares et roumains.
+2 Pour les ressortissants des Etats visés à l’al. 1, la Confédération dispose pro rata
+
+temporis des nombres maximums suivants:
+a.
+
+autorisations de séjour (art. 20): 282;
+
+b.
+
+autorisations de séjour de courte durée (art. 19): 1006.
+
 Art. 92
 
 Entrée en vigueur
@@ -2257,6 +2278,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 22
 23
 
+24
+25
+
 32
 
 [RO 1965 62, 1996 2243 ch. I 34, 2002 1741 art. 35 ch. 1]
@@ -2264,6 +2288,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
 2002 1769 1778 3571 4167 ch. II, 2004 4389 5397, 2005 4841, 2006 1945 annexe 3
 ch. 12 4705 ch.II 87 4739 ch. I 4 4869 ch.I 6, 2007 4967]
+Introduit par le ch. I de l'O du 18 juin 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2737).
+RS 0.142.112.681.1; FF 2008 1927
 
 142.201
 
@@ -2341,12 +2368,12 @@ Nombre maximum pour la Confédération: 3500
 
 2. Les nombres maximums sont valables du 1er janvier au 31 décembre 2008.
 3. S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
-modification du 24 octobre 200724 de l’ordonnance du Conseil fédéral du 6 octobre
-1986 limitant les nombre des étrangers25 pourront être utilisés ultérieurement. Ils
+modification du 24 octobre 200726 de l’ordonnance du Conseil fédéral du 6 octobre
+1986 limitant les nombre des étrangers27 pourront être utilisés ultérieurement. Ils
 seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 
-24
-25
+26
+27
 
 RO 2007 4967
 RO 1986 1791
@@ -2361,7 +2388,6 @@ Annexe 2
 (art. 20)
 
 Nombres maximums pour des autorisations de séjour
-de courte durée
 1. Le nombre maximum d’autorisations de séjour permettant d’exercer une activité
 lucrative est fixé à 4000 au total:
 a.
@@ -2429,12 +2455,12 @@ Nombre maximum pour la Confédération: 2000
 
 2. Les nombres maximums sont valables du 1er janvier au 31 décembre 2008.
 3. S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
-modification du 24 octobre 200726 de l’ordonnance du Conseil fédéral du 6 octobre
-1986 limitant les nombre des étrangers27 pourront être utilisés ultérieurement. Ils
+modification du 24 octobre 200728 de l’ordonnance du Conseil fédéral du 6 octobre
+1986 limitant les nombre des étrangers29 pourront être utilisés ultérieurement. Ils
 seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 
-26
-27
+28
+29
 
 34
 
