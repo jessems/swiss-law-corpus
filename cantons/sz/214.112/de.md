@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.112"
 title: "Verordnung über die Benützung von Daten der amtlichen Vermessung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/82213/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/82214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16680"
 format: "pdf-layout"
 ---
@@ -46,9 +46,9 @@ Die Verordnung will den Zugang zu den Daten der amtlichen Vermessung sowie die A
 - c) Einsiedeln für die Gemeinden Oberiberg, Unteriberg, Alpthal und den Bezirk Einsiedeln sowie in Richterswil für den Bezirk Höfe;
 - d) Siebnen für den Bezirk March.
 
-<sup>4</sup> Abgabestelle für den Übersichtsplan und andere kantonale Daten der amtlichen Vermessung ist die Dienststelle Vermessung und Geoinformation des Baudepartementes.
+<sup>4</sup> Abgabestelle für den Übersichtsplan und andere kantonale Daten der amtlichen Vermessung ist das Amt für Vermessung und Geoinformation des Umweltdepartementes.
 
-<sup>5</sup> Die Dienststelle Vermessung und Geoinformation stellt den elektronischen Zugriff auf Daten der amtlichen Vermessung über einen Internet-Server sicher.
+<sup>5</sup> Das Amt für Vermessung und Geoinformation stellt den elektronischen Zugriff auf Daten der amtlichen Vermessung über einen Internet-Server sicher.
 
 ###### § 4[^9] Benützungsumfang
 
@@ -56,7 +56,7 @@ Die Verordnung will den Zugang zu den Daten der amtlichen Vermessung sowie die A
 
 <sup>2</sup> Beauftragte, Projektverfasser sowie Personen in vergleichbarer Stellung beziehen Auszüge und Auswertungen in Vertretung ihrer Auftraggeber und dürfen sie nicht für sich selbst, für Dritte oder für andere Zwecke verwenden.
 
-<sup>3</sup> Die Weitergabe der Daten an Dritte bedarf einer Bewilligung der Dienststelle Vermessung und Geoinformation. Diese erhebt beim Dritten die Benützungsgebühr.
+<sup>3</sup> Die Weitergabe der Daten an Dritte bedarf einer Bewilligung des Amtes für Vermessung und Geoinformation. Diese erhebt beim Dritten die Benützungsgebühr.
 
 ###### § 5 Flächenangaben
 
@@ -90,18 +90,18 @@ Die Daten der amtlichen Vermessung können bei den Abgabestellen nach § 3 Abs. 
 
 <sup>3</sup> Die Abgabe in numerischer Form erfolgt in den Formaten der amtlichen Vermessungsschnittstelle AVS (INTERLIS, Graphikdaten und Attribute) und in DXF-GEOBAU (nur Graphikdaten). Die Abgabe weiterer Formate kann gegen Vergütung allfälliger Mehrkosten mit der Abgabestelle vereinbart werden.
 
-<sup>4</sup> Die Bestellung von Daten der amtlichen Vermessung über den Internet-Server erfolgt mittels eines Passwortes. Folgepasswörter bedürfen einer Bewilligung der Dienststelle Vermessung und Geoinformation.
+<sup>4</sup> Die Bestellung von Daten der amtlichen Vermessung über den Internet-Server erfolgt mittels eines Passwortes. Folgepasswörter bedürfen einer Bewilligung des Amtes für Vermessung und Geoinformation.
 
 ###### § 11[^15] Direkter Zugriff
 
-<sup>1</sup> Wer den direkten Zugriff mit Informatikhilfsmitteln auf die Daten der amtlichen Vermessung erhalten will, stellt der Dienststelle Vermessung und Geoinformation ein Gesuch.
+<sup>1</sup> Wer den direkten Zugriff mit Informatikhilfsmitteln auf die Daten der amtlichen Vermessung erhalten will, stellt das Amt für Vermessung und Geoinformation ein Gesuch.
 
-<sup>2</sup> Die Dienststelle Vermessung und Geoinformation erteilt die Bewilligung, wenn
+<sup>2</sup> Das Amt für Vermessung und Geoinformation erteilt die Bewilligung, wenn
 
 - a) die technischen Voraussetzungen erfüllt sind und
 - b) Datenabgabestelle und Datenbezüger nachweisen, dass das EDV-System der Abgabestelle und die zu übertragenden Daten gegen Verfälschung und Fremdeinwirkung geschützt sind.
 
-<sup>3</sup> Mit dem Bewilligungsnehmer schliesst die Dienststelle Vermessung und Geoinformation einen öffentlichrechtlichen Dauerbenützungsvertrag.
+<sup>3</sup> Mit dem Bewilligungsnehmer schliesst das Amt für Vermessung und Geoinformation einen öffentlichrechtlichen Dauerbenützungsvertrag.
 
 <sup>4</sup> Der Bewilligungsnehmer trägt die Kosten für die erforderlichen Hilfsmittel zum direkten Datenbezug.
 
@@ -186,7 +186,7 @@ Fr.
 
 ###### § 15a[^20] Terrain- und Oberflächenmodelle
 
-<sup>1</sup> Terrain- und Oberflächenmodelle (DTM-AV und DOM) können bei der Dienststelle Vermessung und Geoinformation bezogen werden, sofern sich das Bundesamt für Landestopografie die Datenlieferung nicht vorbehalten hat. Für die Aufbereitung und Ausgabe werden pro Auftrag verrechnet:
+<sup>1</sup> Terrain- und Oberflächenmodelle (DTM-AV und DOM) können beim Amt für Vermessung und Geoinformation bezogen werden, sofern sich das Bundesamt für Landestopografie die Datenlieferung nicht vorbehalten hat. Für die Aufbereitung und Ausgabe werden pro Auftrag verrechnet:
 
 - a) 1. Kachel Fr. 300.--;
 - b) ab der 2. Kachel zusätzlich Fr. 10.-- pro Kachel.
@@ -320,7 +320,7 @@ Die Gebühr für den Bezug von Daten des Übersichtsplans im Rasterformat beträ
 
 ###### § 24b[^33] Bewilligungspflicht
 
-<sup>1</sup> Die Benützung von Daten der amtlichen Vermessung für Internet-Dienste (Darstellungsdienst) von Gemeinden, Bezirken, Körperschaften oder Dritten bedarf einer Bewilligung der Dienststelle Vermessung und Geoinformation.
+<sup>1</sup> Die Benützung von Daten der amtlichen Vermessung für Internet-Dienste (Darstellungsdienst) von Gemeinden, Bezirken, Körperschaften oder Dritten bedarf einer Bewilligung des Amtes für Vermessung und Geoinformation.
 
 <sup>2</sup> Die Gebühr pro Internetdienst beträgt Fr. 140.--. Darin ist der administrative Aufwand berücksichtigt.
 
@@ -334,7 +334,7 @@ Die Gebühr für den Bezug von Daten des Übersichtsplans im Rasterformat beträ
 
 <sup>1</sup> Dauerbenützer ist, wer das Recht zum dauernden Bezug von Daten während mindestens fünf Jahren auf einer Fläche von mindestens 50 ha erwirbt oder wer eine Bewilligung für den direkten Zugriff nach § 11 besitzt.
 
-<sup>2</sup> Das Benützungsverhältnis wird mit der Dienststelle Vermessung und Geoinformation vereinbart.
+<sup>2</sup> Das Benützungsverhältnis wird mit dem Amt für Vermessung und Geoinformation vereinbart.
 
 ###### § 26[^35] Entgelt für die Datenabgabe
 
@@ -380,15 +380,15 @@ Fr./ha
 
 Die Abgabestellen nach § 3 Abs. 3 und 4:
 
-- a) melden der Dienststelle Vermessung und Geoinformation den Bezug von gebührenpflichtigen Daten nach § 18;
+- a) melden dem Amt für Vermessung und Geoinformation den Bezug von gebührenpflichtigen Daten nach § 18;
 - b) stellen das Entgelt für den Arbeitsaufwand gemäss den §§ 12 bis 17 den Bezügern im eigenen Namen mittels Verfügung in Rechnung;
 - c) eröffnen bei gebührenpflichtigen Daten beide Rechnungsverfügungen nach Bst. a) und b) gemeinsam;
 - d) führen eine separate detaillierte Rechnung pro Gemeinde für die Datenabgabe;
-- e) haben der Dienststelle Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
+- e) haben dem Amt für Vermessung und Geoinformation und der Finanzkontrolle auf Verlangen die notwendigen Unterlagen vorzulegen und die erforderlichen Auskünfte zu erteilen.
 
-###### § 29a[^37] Dienststelle Vermessung und Geoinformation
+###### § 29a[^37] Amt für Vermessung und Geoinformation
 
-Die Dienststelle Vermessung und Geoinformation:
+Das Amt für Vermessung und Geoinformation:
 
 - a) erstellt die Rechnung für die gemeldeten Datenbezüge nach § 29 Bst. a und übermittelt diese der Abgabestelle zur Eröffnung;
 - b) berechnet die Gebühren der Dauerbenützer gemäss § 27 und eröffnet die Rechnung in Form einer Verfügung direkt;
@@ -402,7 +402,7 @@ Die Dienststelle Vermessung und Geoinformation:
 - b) je hälftig dem Kanton und der Gemeinde für die Benützung der Daten gemäss Datenmodell der amtlichen Vermessung ohne Ebene Höhen;
 - c) dem Kanton für die Benützung des Übersichtsplanes, Ebene Höhen, und für andere kantonale Daten der amtlichen Vermessung.
 
-<sup>2</sup> Das Baudepartement nimmt die Aufteilung der Gebühren vor und teilt dies der Finanzverwaltung und den betroffenen Gemeinden jeweils bis spätestens 31. Januar des folgenden Jahres mit.
+<sup>2</sup> Das Umweltdepartement nimmt die Aufteilung der Gebühren vor und teilt dies der Finanzverwaltung und den betroffenen Gemeinden jeweils bis spätestens 31. Januar des folgenden Jahres mit.
 
 # VIII. Übergangs- und Schlussbestimmungen
 
@@ -424,26 +424,26 @@ Die für die gewerbliche Nutzung zu erhebenden Gebühren richten sich nach Bunde
 
 <sup>2</sup> Sie tritt am 1. Oktober 1999 in Kraft.[^41]
 
-[^1]: GS 19-415 mit Änderungen vom 22. März 2005 (GS 21-17), vom 11. April 2006 (GS 21-64) und vom 1. April 2008 (GS 22-5).
+[^1]: GS 19-415 mit Änderungen vom 22. März 2005 (GS 21-17), vom 11. April 2006 (GS 21-64), vom 1. April 2008 (GS 22-5) und vom 17. Juni 2008 (GS 22-22g).
 [^2]: Erlasstitel in der Fassung vom 22. März 2005.
 [^3]: SR 211.432.2.
 [^4]: SR 211.432.21.
 [^5]: SRSZ 214.110.
 [^6]: Ingress in der Fassung vom 22. März 2005.
 [^7]: SR 510.622.
-[^8]: Abs. 4 in der Fassung vom und Abs. 5 neu eingefügt am 22. März 2005.
-[^9]: Abs. 3 in der Fassung vom 22. März 2005.
+[^8]: Abs. 4 und 5 in der Fassung vom 17. Juni 2008.
+[^9]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^10]: Fassung vom 22. März 2005.
-[^11]: Nicht publiziert; kann bei der Dienststelle Vermessung und Geoinformation bezogen werden.
+[^11]: Nicht publiziert; kann beim Amt für Vermessung und Geoinformation bezogen werden.
 [^12]: Fassung vom 22. März 2005.
 [^13]: Fassung vom 22. März 2005.
-[^14]: Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 22. März 2005; Abs. 4 in der Fassung vom 1. April 2008.
-[^15]: Abs. 1, 2 und 3 in der Fassung vom 22. März 2005.
+[^14]: Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 22. März 2005; Abs. 4 in der Fassung vom 17. Juni 2008.
+[^15]: Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
 [^16]: Abs. 3 und 4 neu eingefügt am 22. März 2005.
 [^17]: Abs. 1 und 2 in der Fassung vom 1. April 2008.
 [^18]: Fassung vom 22. März 2005.
 [^19]: Überschrift und Abs. 1 bis 4 in der Fassung vom 22. März 2005.
-[^20]: Neu eingefügt am 1. April 2008.
+[^20]: Abs. 1 in der Fassung vom 17. Juni 2008.
 [^21]: Abs. 2 in der Fassung vom 22. März 2005.
 [^22]: Neu eingefügt am 22. März 2005.
 [^23]: Abs. 1 in der Fassung vom 1. April 2008.
@@ -456,12 +456,12 @@ Die für die gewerbliche Nutzung zu erhebenden Gebühren richten sich nach Bunde
 [^30]: Aufgehoben am 11. April 2006.
 [^31]: Neu eingefügt am 22. März 2005.
 [^32]: Neu eingefügt am 1. April 2008.
-[^33]: Neu eingefügt am 1. April 2008.
-[^34]: Abs. 2 in der Fassung vom 22. März 2005.
+[^33]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^34]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^35]: Fassung vom 22. März 2005.
-[^36]: Fassung vom 22. März 2005; Abs. 2 bis 7 aufgehoben.
-[^37]: Neu eingefügt am 22. März 2005; Bst. c in der Fassung vom 1. April 2008.
-[^38]: Abs. 1 Bst. b und c in der Fassung vom 1. April 2008.
+[^36]: Bst. a und e in der Fassung vom 17. Juni 2008.
+[^37]: Bst. c in der Fassung vom 1. April 2008; Überschrift und Einleitungssatz in der Fassung vom 17. Juni 2008.
+[^38]: Abs. 1 Bst. b und c in der Fassung vom 1. April 2008 und Abs. 2 in der Fassung vom 17. Juni 2008.
 [^39]: Abl 1997 6.
 [^40]: Neu eingefügt am 1. April 2008.
-[^41]: Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 517), vom 11. April 2006 am 21. April 2006 (Abl 2006 674) und vom 1. April 2008 am 1. Mai 2008 (Abl 2008 805) in Kraft getreten.
+[^41]: Änderungen vom 22. März 2005 sind am 1. April 2005 (Abl 2005 517), vom 11. April 2006 am 21. April 2006 (Abl 2006 674), vom 1. April 2008 am 1. Mai 2008 (Abl 2008 805) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
