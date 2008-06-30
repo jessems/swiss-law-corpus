@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Ordinanza del 2 novembre 1994 sulla sistemazione dei corsi d'acqua (OSCA)"
 short: "OSCA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sistemazione dei corsi d’acqua
 721.100.1
 
 (OSCA)
-del 2 novembre 1994 (Stato 1° gennaio 2008)
+del 2 novembre 1994 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 21 giugno 19911 sulla sistemazione dei
@@ -555,8 +555,17 @@ c.
 
 allestimento del conteggio riguardante indennità e aiuti finanziari.
 
+Art. 20a22
+
+Geoinformazione
+
+L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
+minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
+quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
+del 21 maggio 200823 sulla geoinformazione.
+
 Sezione 2: Esecuzione da parte dei Cantoni
-Art. 2122
+Art. 2124
 
 Regioni pericolose e spazio riservato alle acque
 
@@ -585,7 +594,24 @@ Sistemi d’allarme
 
 I Cantoni provvedono alla realizzazione e all’esercizio dei sistemi d’allarme necessari per garantire la sicurezza di centri abitati e vie di comunicazione dai pericoli
 delle acque.
+
+22
+23
+24
+
+8
+
+Introdotto dal n. 4 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RS 510.620).
+RS 510.620
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 28 nov. 1998 sulla protezione delle acque,
+in vigore dal 1° gen. 1999 (RS 814.201).
+
+Sistemazione dei corsi d'acqua
+
 Art. 25
+
+721.100.1
 
 Disposizioni esecutive
 
@@ -600,22 +626,11 @@ Studi di base della Confederazione
 1 L’Ufficio federale rileva i dati riguardanti la protezione delle piene. In particolare
 
 rileva i profili dei corsi d’acqua.
-22
-
-8
-
-Nuovo testo giusta il n. 2 dell’all. 5 all’O del 28 nov. 1998 sulla protezione delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201).
-
-Sistemazione dei corsi d'acqua
-
-721.100.1
-
 2 L’Ufficio
 
 federale rileva i dati idrologici fondamentali; appronta e gestisce le
 necessarie stazioni di misurazione. Per quanto consentito dalla sua attività, esso può
-effettuare lavori idrologici per conto di autorità, società e privati fatturando i costi.23
+effettuare lavori idrologici per conto di autorità, società e privati fatturando i costi.25
 
 3 L’Ufficio federale coordina gli inventari dei Cantoni riguardanti opere e installa-
 
@@ -656,14 +671,32 @@ approntano e gestiscono le stazioni di misurazione necessarie nell’interesse
 della protezione contro le piene.
 
 2 Tengono conto dei lavori e delle direttive tecniche realizzati dalla Confederazione.
-3 Mettono i dati a disposizione dei servizi specializzati della Confederazione.
+3 Su richiesta, mettono i dati a disposizione dell’Ufficio federale e li rendono acces-
+
+sibili al pubblico in forma adeguata.26
+
+25
+
+26
+
+Nuovo testo giusta il n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
+(RS 172.217.1).
+Nuovo testo giusta il n. 4 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione,
+in vigore dal 1° lug. 2008 (RS 510.620).
+
+9
+
+721.100.1
+
+Lavori pubblici
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione del diritto vigente
 
-Il regolamento d’esecuzione dell’8 marzo 187924 per la legge federale del 22 giugno
+Il regolamento d’esecuzione dell’8 marzo 187927 per la legge federale del 22 giugno
 1877 sulla polizia delle acque nelle regioni elevate è abrogato.
 Art. 29
 
@@ -671,19 +704,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 1994.
 
-23
-
-24
-
-Nuovo testo giusta il n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RS 172.217.1).
-[RU 1979 3, 1985 685 n. I 17 all. n. 2]
-
-9
-
-721.100.1
+27
 
 10
 
-Lavori pubblici
+[RU 1979 3, 1985 685 n. I 17 all. n. 2]
