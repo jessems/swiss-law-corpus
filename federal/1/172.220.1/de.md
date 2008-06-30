@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 1. Mai 2007)
+vom 24. März 2000 (Stand am 1. Juli 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -934,9 +934,8 @@ Gesundheitsdaten
 vertraulich; er bewahrt die diesbezüglichen Akten auf.
 2 Er darf den interessierten Stellen über die Schlussfolgerungen aus ärztlichen Fest-
 
-stellungen nur so weit Auskunft erteilen, als das für die Beurteilung der Anstellungs-, Versicherungs- oder Arbeitstauglichkeit von Bewerberinnen und Bewerbern
-oder für die Stellungnahme zu Ansprüchen aus dem Arbeitsverhältnis erforderlich
-ist.
+stellungen nur so weit Auskunft erteilen, als das für die Beurteilung der Anstellungs-, Versicherungs- oder Arbeitstauglichkeit von Bewerberinnen und Bewerbern oder
+für die Stellungnahme zu Ansprüchen aus dem Arbeitsverhältnis erforderlich ist.
 3 Im Übrigen darf er Gesundheitsdaten und medizinische Akten nur mit schriftlicher
 
 Zustimmung der betroffenen Person weitergeben; wird die Zustimmung verweigert,
@@ -986,16 +985,19 @@ haften, tritt der Arbeitgeber im Zeitpunkt des Ereignisses bis zur Höhe seiner 
 
 Partnerin oder den eingetragenen Partner der angestellten Person, ihre Verwandten
 in auf- und absteigender Linie oder mit ihr in häuslicher Gemeinschaft lebende
+Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig
+herbeigeführt haben.25
+25
+
+Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
 
 13
 
 172.220.1
+Art. 31
 
 Bundespersonal
-
-Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig
-herbeigeführt haben.25
-Art. 31
 
 Sozialmassnahmen und Sozialleistungen
 
@@ -1023,8 +1025,6 @@ Art. 32
 Weitere Massnahmen und Leistungen
 
 Die Ausführungsbestimmungen können zusätzlich vorsehen:
-
-25
 
 14
 
@@ -1056,9 +1056,6 @@ sowie die Unterstützung beim Kauf und bei der Miete von Wohnraum;
 g.
 
 Vergünstigungen auf Leistungen und Erzeugnissen des Bundes.
-
-Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
 
 172.220.1
 
@@ -1116,9 +1113,9 @@ Genehmigung durch den Bundesrat.
 27
 28
 
-Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai
-2007 für Art. 32e Abs. 3 ( SR 172.222.1). Das Inkrafttreten der übrigen Bestimmungen
-wird zu einem späteren Zeitpunkt festgesetzt.
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
+1. Mai 2008 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen
+(SR 172.222.1; AS 2008 577).
 SR 172.222.1
 SR 172.222.1
 
@@ -1584,15 +1581,15 @@ Art. 40
 1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196845
 wird wie folgt geändert:
 Ingress
-...
+…
 Art. 71c Abs. 4
-...
+…
 2. Das Bundesgesetz vom 6. Oktober 198946 über Besoldung und berufliche
 Vorsorge der Magistratspersonen wird wie folgt geändert:
 Ingress
-...
+…
 Art. 1 Abs. 1 und 4
-1 ...
+1…
 4 Aufgehoben
 
 44
@@ -1613,23 +1610,35 @@ Bundespersonal
 
 3. Das Bundesrechtspflegegesetz vom 16. Dezember 194347 wird wie folgt geändert:
 Ingress
-...
+…
 Art. 100 Abs. 1 Bst. e
-...
+…
 Art. 104 Bst. c Ziff. 2
 Aufgehoben
 4. Das Bundesgesetz vom 4. Oktober 197448 über Massnahmen zur Verbesserung
 des Bundeshaushaltes wird wie folgt geändert:
 Ingress
-...
+…
 Art. 2 und 2a
 Aufgehoben
+Art. 41
+
+Übergangsbestimmungen
+
+1 Bis zum Inkrafttreten der zum Vollzug dieses Gesetzes erforderlichen Ausfüh-
+
+rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
+Arbeitsverhältnis:
+a.
 
 47
 
 48
+49
 
 24
+
+bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195949;
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -1645,22 +1654,16 @@ Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang
 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-172.220.1
+[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
+1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
+1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
+1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
+1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang 2958.
+AS 2001 2197 Anhang Ziff. I 4]
 
 Gesetz
 
-Art. 41
-
-Übergangsbestimmungen
-
-1 Bis zum Inkrafttreten der zum Vollzug dieses Gesetzes erforderlichen Ausfüh-
-
-rungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das
-Arbeitsverhältnis:
-a.
-
-bei den Departementen, der Bundeskanzlei, den eidgenössischen Schiedsund Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 195949;
+172.220.1
 
 b.
 
@@ -1695,38 +1698,10 @@ Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
 sorgereglemente vor:
 a.
 
-49
-
-50
-51
-52
-
-53
-
-54
-
 dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in
 Pension gehen, der für das Alter 65 angewendete Umwandlungssatz gilt;
-[AS 1959 1181, 1962 289 1237, 1968 130 1674, 1971 101, 1972 192, 1973 157,
-1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197 2097,
-1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397 1642,
-1992 6, 1993 820 Anhang Ziff. 2 1565 Art. 13 Abs. 3 2819 2936, 1994 6 279 366,
-1995 9 3867 Anhang Ziff. 10 5099, 1997 237 305 804, 1998 732, 2000 457 Anhang 2958.
-AS 2001 2197 Anhang Ziff. I 4]
-[AS 1993 2915. AS 2003 4209]
-SR 781.611/.637
-SR 172.221.10. Das Beamtengesetz ist aufgehoben. Die Art. 6 Abs. 3, 14a und 36 Abs. 2
-des Beamtengesetzes bleiben weiterhin in Kraft (Art. 2 und 3 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli. 2001 – SR 172.220.111.2).
-Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai
-2007 für Abs. 1 ( SR 172.222.1). Das Inkrafttreten der übrigen Abs. wird zu einem späteren Zeitpunkt festgesetzt.
-SR 172.222.1
 
-25
-
-172.220.1
 b.
-
-Bundespersonal
 
 dass die Projektion der Altersguthaben zur Ermittlung der Leistungen
 bei Invalidität und Tod für Männer und Frauen bis zum vollendeten
@@ -1738,7 +1713,30 @@ des Gesetzes das 45., aber noch nicht das 55. Altersjahr vollendet haben, vor, d
 die Arbeitgeber während 5–10 Jahren diese Versicherten je nach Alter zwischen 1
 und höchstens 2 Prozent von ihren Beiträgen entlasten. Dabei dürfen die Beitragsbandbreiten nach Artikel 32g Absatz 1 und die Gesamtsumme der reglementarischen
 Altersgutschriften nicht überschritten werden.
+
+50
+51
+52
+
+53
+
+54
+
+[AS 1993 2915. AS 2003 4209]
+SR 781.611/.637
+SR 172.221.10. Das Beamtengesetz ist aufgehoben. Die Art. 6 Abs. 3, 14a und 36 Abs. 2
+des Beamtengesetzes bleiben weiterhin in Kraft (Art. 2 und 3 der Inkraftsetzungsverordnung BPG für die Bundesverwaltung vom 3. Juli. 2001 – SR 172.220.111.2).
+Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
+1. Mai 2008 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (SR 172.222.1;
+AS 2008 577).
+SR 172.222.1
+
+25
+
+172.220.1
 Art. 42
+
+Bundespersonal
 
 Inkrafttreten
 
@@ -1758,6 +1756,6 @@ Post57: 1. Januar 2002
 
 26
 
-Art. 1 Abs. 1 der V vom 20. Dez. 2000 (SR 172.220.112).
-Art. 1 Abs. 1 der V vom 3. Juli 2001 (SR 172.220.111.2).
+Art. 1 Abs. 1 der V vom 20. Dez. 2000 (AS 2001 917).
+Art. 1 Abs. 1 der V vom 3. Juli 2001 (AS 2001 2197).
 Art. 1 Abs. 1 der V vom 21. Nov. 2001 (SR 172.220.116).
