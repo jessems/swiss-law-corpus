@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/83093/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -759,7 +759,7 @@ Die Gerichte können Entscheide auf dem Zirkularweg fassen, sofern sämtliche Ri
 
 <sup>2</sup> Für das Verwaltungs- und Verwaltungsgerichtsverfahren gelten lediglich die Gerichtsferien gemäss Abs. 1 lit. a und c.
 
-<sup>3</sup> Vorbehalten bleiben Verhandlungen in dringenden Fällen und vorsorgliche Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Bausachen sowie nach Steuergesetz, das Submissionsverfahren, das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
+<sup>3</sup> Vorbehalten bleiben Verhandlungen in dringenden Fällen und vorsorgliche Massnahmen, das summarische Verfahren, das Einsprache- und Rechtsmittelverfahren in Planungs-, Bau-, Beitrags- und Enteignungssachen, das öffentliche Beschaffungswesen, das Strafverfahren sowie Verhandlungen und Fristansetzungen im Einvernehmen mit den Parteien.
 
 ###### § 95 Gerichtsfreie Tage
 
@@ -1223,7 +1223,7 @@ Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richt
 
 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnungen eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98c) und vom 24. Oktober 2007 (GS 21-147).
+[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98c), vom 19. September 2007 (PBG, GS 21-146a) und vom 24. Oktober 2007 (GS 21-147).
 [^2]: SRSZ 100.000.
 [^3]: Fassung vom 24. Oktober 2007; bisherige Abs. 4 und 5 aufgehoben.
 [^4]: Neu eingefügt am 24. Oktober 2007.
@@ -1292,7 +1292,7 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^67]: Abs. 3 in der Fassung vom 1. Dezember 1988.
 [^68]: Abs. 2 in der Fassung vom 15. Februar 2006 und Abs. 3 in der Fassung vom 9. Februar 2000.
 [^69]: Fassung vom 1. Dezember 1988.
-[^70]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 9. Februar 2000.
+[^70]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 14. Dezember 1995 und Abs. 3 in der Fassung vom 19. September 2007.
 [^71]: Neu eingefügt am 16. Oktober 2002.
 [^72]: Abs. 3 in der Fassung vom 1. Dezember 1988 und Abs. 4 neu eingefügt am 15. Februar 2006.
 [^73]: Fassung vom 1. Dezember 1988.
@@ -1314,4 +1314,4 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^89]: Neu eingefügt am 15. Februar 2006.
 [^90]: Neu eingefügt am 24. Oktober 2007.
 [^91]: Aufgehoben am 1. Dezember 1988.
-[^92]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Ja-nuar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2 am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659).
+[^92]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2 am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659).
