@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordonnance du 17 août 2005 sur le transport aérien (OTrA)"
 short: "OTrA"
 lang: "fr"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20050905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20050905-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport aérien
 748.411
 
 (OTrA)
-du 17 août 2005 (Etat le 30 août 2005)
+du 17 août 2005 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 6a et 75 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)1,
@@ -48,13 +48,6 @@ gratuitement par une entreprise de transport aérien titulaire d’une autorisat
 
 d’autres personnes juridiques de droit public. Les transports internes effectués par la
 Confédération ne sont par contre pas couverts par la présente ordonnance.
-3 La présente ordonnance ne s’applique pas:
-
-a.
-
-aux transports régis par la législation postale, par des conventions postales
-internationales ou par des arrangements spéciaux conclus entre La Poste
-Suisse et les transporteurs aériens;
 
 RO 2005 4243
 1
@@ -71,15 +64,24 @@ applicables aux transporteurs aériens et aux exploitants d’aéronefs (JO L 13
 30.4.2004, p. 1), et le Règlement (CE) no 261/2004 du Parlement européen et du Conseil
 du 11 fév. 2004 établissant des règles communes en matière d’indemnisation et
 d’assistance de passagers en cas de refus d’embarquement et d’annulation ou de retard
-important d’un vol, et abrogeant le règlement (CEE) n° 295/91 (JO L 46 du 17.2.2004,
+important d’un vol, et abrogeant le règlement (CEE) no 295/91 (JO L 46 du 17.2.2004,
 p.1).
 
 1
 
 748.411
-b.
 
 Aviation
+
+3 La présente ordonnance ne s’applique pas:
+
+a.
+
+aux transports régis par la législation postale, par des conventions postales
+internationales ou par des arrangements spéciaux conclus entre La Poste
+Suisse et les transporteurs aériens;
+
+b.
 
 aux planeurs de pente et aux parachutes.
 
@@ -143,19 +145,18 @@ le territoire d’un autre Etat;
 
 f.
 
-transport interne: tout transport dans lequel, d’après les stipulations des
-parties, le point de départ et le point de destination sont situés en Suisse
+transport interne: tout transport dans lequel, d’après les stipulations des parties, le point de départ et le point de destination sont situés en Suisse
 ou à l’aéroport de Bâle-Mulhouse, sans qu’un atterrissage intermédiaire à
 l’étranger soit prévu;
+
+748.411
+
+Transport aérien
 
 g.
 
 transporteur: quiconque accepte de transporter par aéronef des personnes,
 des bagages ou des marchandises.
-
-748.411
-
-Transport aérien
 
 Art. 4
 
@@ -222,17 +223,17 @@ de ces escales;
 c.
 
 la mention du poids total des marchandises expédiées.
+3
+
+748.411
+
+Aviation
 
 3 La lettre de transport aérien est établie en trois exemplaires originaux:
 
 a.
 
 le premier, signé par l’expéditeur, doit porter la mention «pour le transporteur»;
-3
-
-748.411
-
-Aviation
 
 b.
 
@@ -301,8 +302,6 @@ Destruction, perte ou avarie de bagages
 perte ou d’avarie de bagages enregistrés si le dommage s’est produit à bord de
 l’aéronef ou au cours de toute période durant laquelle le transporteur avait la garde
 des bagages enregistrés.
-2 Le transporteur n’est pas responsable si le dommage résulte de la nature ou du vice
-propre des bagages.
 
 4
 
@@ -310,6 +309,8 @@ propre des bagages.
 
 Transport aérien
 
+2 Le transporteur n’est pas responsable si le dommage résulte de la nature ou du vice
+propre des bagages.
 3 Si les bagages enregistrés sont reconnus comme perdus par le transporteur ou s’ils
 
 ne sont pas arrivés à destination dans les 21 jours qui suivent la date à laquelle ils
@@ -363,16 +364,16 @@ d.
 un acte de l’autorité publique accompli en relation avec l’entrée, la sortie ou
 le transit des marchandises.
 
-4 Le transport aérien au sens de l’al. 1 comprend la période pendant laquelle la
-
-marchandise se trouve sous la garde du transporteur. L’art. 18, al. 4, de la Convention de Montréal s’applique par analogie à la période du transport aérien.
-
 5
 
 748.411
-Art. 10
 
 Aviation
+
+4 Le transport aérien au sens de l’al. 1 comprend la période pendant laquelle la
+
+marchandise se trouve sous la garde du transporteur. L’art. 18, al. 4, de la Convention de Montréal s’applique par analogie à la période du transport aérien.
+Art. 10
 
 Retard
 
@@ -426,10 +427,6 @@ Dommages-intérêts et réparation morale
 
 forme et le mode de calcul des dommages-intérêts et de la réparation morale sont
 déterminés par les dispositions du code des obligations4.
-2 Si, en cas de décès ou de lésion corporelle du même voyageur, plusieurs ayants
-
-droit peuvent prétendre à des indemnités et que le total de ces indemnités dépasse le
-maximum de 100 000 droits de tirage spéciaux, le juge les réduit proportionnellement à ce maximum.
 4
 
 6
@@ -440,6 +437,10 @@ RS 220
 
 Transport aérien
 
+2 Si, en cas de décès ou de lésion corporelle du même voyageur, plusieurs ayants
+
+droit peuvent prétendre à des indemnités et que le total de ces indemnités dépasse le
+maximum de 100 000 droits de tirage spéciaux, le juge les réduit proportionnellement à ce maximum.
 3 Pour le calcul de la réparation, en cas de dommage matériel, les dispositions du
 
 code des obligations sur le contrat de transport sont applicables à titre complémentaire.
@@ -487,7 +488,13 @@ Délai d’action en responsabilité
 L’action en responsabilité doit être intentée, sous peine de déchéance, dans un délai
 de deux ans à compter de l’arrivée à destination, ou du jour où l’aéronef aurait dû
 arriver, ou de l’arrêt du transport.
+
+7
+
+748.411
 Art. 15
+
+Aviation
 
 Paiements anticipés
 
@@ -496,12 +503,6 @@ Paiements anticipés
 corporelles, le transporteur verse des avances aux personnes physiques ayant droit à
 une indemnisation à titre de couverture des besoins économiques immédiats. Ces
 avances doivent être versées dans un délai de quinze jours à compter de l’identification des personnes physiques ayant droit à une indemnisation.
-7
-
-748.411
-
-Aviation
-
 2 En cas de décès, l’avance ne peut être inférieure à la somme de 16 000 droits de
 
 tirage spéciaux
@@ -537,12 +538,6 @@ doit avoir obtenu l’accord des Etats devant être survolés.
 
 de matières radioactives au sens des normes mentionnées à l’al. 1 est la Division
 principale de la sécurité des installations nucléaires.
-Art. 17
-
-Transport d’animaux
-
-Pour le transport d’animaux entre un Etat étranger et la Suisse ou en transit par la
-Suisse, les prescriptions concernant la police des épizooties sont réservées.
 
 5
 6
@@ -560,13 +555,71 @@ ni en italien.
 
 Transport aérien
 
+Art. 16a7
+
+Formation en matière de transport de marchandises dangereuses
+
+1 Les tâches qui sont liées au transport aérien de marchandises dangereuses et qui
+
+tombent dans l’une des douze catégories définies au chap. 1 à 4 des instructions
+techniques de l’annexe 18 de la Convention du 7 décembre 1944 relative à l’aviation
+civile internationale8 ne peuvent être accomplies que par du personnel ayant suivi:
+a.
+
+une formation correspondant à ses responsabilités et
+
+b.
+
+un cours de répétition tous les 24 mois au moins.
+
+2 Toute personne qui forme du personnel des catégories 1 à 5 et 7 à 12 doit être
+
+titulaire d’un certificat de la catégorie 6.
+3 Toute personne qui forme du personnel de la catégorie 6 doit disposer, en plus du
+
+certificat de la catégorie 6, d’une autorisation de formation. L’autorisation est délivrée par l’office si le requérant réussit un examen d’aptitude et s’il apporte la preuve
+qu’il dispose d’une expérience dans le transport aérien de marchandises dangereuses. L’autorisation est valable quatre ans.
+4 La durée de la formation de la catégorie 6 est de cinq jours au moins pour le cours
+
+de base et de trois jours au moins pour le cours de répétition.
+5 Le titulaire de l’autorisation de formation délivre les certificats de la catégorie 6 et
+
+en adresse une copie à l’office. Ce dernier tient à jour une liste des personnes titulaires d’une autorisation de formation et des personnes titulaires d’un certificat de la
+catégorie 6.
+6 Les formations destinées au personnel de toutes les catégories doivent reposer sur
+
+des programmes dont la dernière version doit avoir été approuvée par l’office. Les
+programmes doivent être établis dans le respect des normes visées à l’art. 16, al. 1, et
+adaptés à chaque modification de ces dernières.
+Art. 17
+
+Transport d’animaux
+
+Pour le transport d’animaux entre un Etat étranger et la Suisse ou en transit par la
+Suisse, les prescriptions concernant la police des épizooties sont réservées.
 Art. 18
 
 Transport de cadavres
 
 Pour le transport de cadavres entre un Etat étranger et la Suisse ou en transit par la
-Suisse, les dispositions de l’Arrangement international du 10 février 1937 concernant le transport des corps7 sont réservées.
+Suisse, les dispositions de l’Arrangement international du 10 février 1937 concernant le transport des corps9 sont réservées.
+
+7
+8
+9
+
+Introduit par le ch. I de l’O du 14 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2301).
+RS 0.748.0
+RS 0.818.61. Voir aussi l’Ac. du 26 oct. 1973 sur le transfert des corps des personnes
+décédées (RS 0.818.62).
+
+9
+
+748.411
 Art. 19
+
+Aviation
 
 Transport intermodal
 
@@ -611,45 +664,54 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 septembre 2005.
 
-7
+Disposition transitoire de la modification du 14 mai 200810
+Les autorisations de formation de la catégorie 6 qui ont été délivrées par l’office en
+vertu de l’ancien droit avant l’entrée en vigueur de la modification du 14 mai 2008
+restent valables jusqu’au 30 septembre 2008 au plus tard.
 
-RS 0.818.61. Voir aussi l’Ac. du 26 oct. 1973 sur le transfert des corps des personnes
-décédées (RS 0.818.62).
+10
 
-9
+10
+
+RO 2008 2301
+
+Transport aérien
 
 748.411
-
-Aviation
-
 Annexe
 (art. 21)
 
 Abrogation et modification du droit en vigueur
 I
-Le règlement de transport aérien du 3 octobre 19528 est abrogé
+Le règlement de transport aérien du 3 octobre 195211 est abrogé
 II
-L’ordonnance du 14 novembre 1973 sur l’aviation9 est modifiée comme suit:
+L’ordonnance du 14 novembre 1973 sur l’aviation12 est modifiée comme suit:
 Art. 106, al. 1
-...
+…
 Art. 108, al. 1, let. f
-...
+…
 Art. 125, al. 1 et 2
-...
+…
 Art. 130
 Abrogé
 71a
-...
+…
 Art. 132a
-...
+…
 Art. 137, al. 1
-...
+…
 
-8
-9
-
-10
+11
+12
 
 [RO 1952 1087, 1953 25, 1963 676, 1994 3028 ch. II 2, 1997 2779 ch. II 54]
 RS 748.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+
+11
+
+748.411
+
+12
+
+Aviation

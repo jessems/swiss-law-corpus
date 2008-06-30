@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Verordnung vom 17. August 2005 über den Lufttransport (LTrV)"
 short: "LTrV"
 lang: "de"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20050905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20050905-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.411
 
 (LTrV)
-vom 17. August 2005 (Stand am 30. August 2005)
+vom 17. August 2005 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 75 des Luftfahrtgesetzes vom 21. Dezember 19481
@@ -185,10 +185,8 @@ a.
 
 einen Einzel- oder Sammelbeförderungsschein, der Folgendes enthält:
 1. die Angabe des Abgangs- und des Bestimmungsorts,
-2. falls Abgangs- und Bestimmungsort im Hoheitsgebiet der Schweiz
-liegen, jedoch eine oder mehrere Zwischenlandungen im Hoheitsgebiet
-eines anderen Staates vorgesehen sind: die Angabe eines dieser
-Zwischenlandepunkte;
+2. falls Abgangs- und Bestimmungsort im Hoheitsgebiet der Schweiz liegen, jedoch eine oder mehrere Zwischenlandungen im Hoheitsgebiet
+eines anderen Staates vorgesehen sind: die Angabe eines dieser Zwischenlandepunkte;
 
 b.
 
@@ -206,18 +204,18 @@ Schriftstück mit den in Absatz 1 Buchstabe a aufgeführten Angaben aus.
 
 Nichtbeachtung der Bestimmungen der Absätze 1–3 berührt weder den
 Bestand noch die Wirksamkeit des Beförderungsvertrags.
+
+3
+
+748.411
 Art. 6
+
+Luftfahrt
 
 Güter
 
 1 Bei der Beförderung von Gütern ist ein Luftfrachtbrief auszuhändigen.
 2 Der Luftfrachtbrief enthält Folgendes:
-
-3
-
-748.411
-
-Luftfahrt
 
 a.
 
@@ -283,24 +281,26 @@ rechten je Reisenden nicht übersteigen, weder ausschliessen noch beschränken.
 3 Er haftet nicht für Schäden, die 100 000 Sonderziehungsrechte je Reisenden über-
 
 steigen, wenn er nachweist, dass:
-a.
 
 4
-
-der Schaden nicht auf eine Pflichtverletzung oder eine andere widerrechtliche Handlung oder Unterlassung des Luftfrachtführers, seiner Angestellten
-oder seiner Beauftragten zurückzuführen ist; oder
 
 748.411
 
 Lufttransport
 
-b.
+a.
 
-Art. 8
+der Schaden nicht auf eine Pflichtverletzung oder eine andere widerrechtliche Handlung oder Unterlassung des Luftfrachtführers, seiner Angestellten
+oder seiner Beauftragten zurückzuführen ist; oder
+
+b.
 
 der Schaden ausschliesslich auf eine Pflichtverletzung oder eine andere
 widerrechtliche Handlung oder Unterlassung eines Dritten zurückzuführen
 ist.
+
+Art. 8
+
 Zerstörung, Verlust oder Beschädigung von Reisegepäck
 
 1 Der Luftfrachtführer haftet für Zerstörung, Verlust oder Beschädigung von aufge-
@@ -343,8 +343,6 @@ wenn der Schaden während der Luftbeförderung entstanden ist.
 ziehungsrechten pro Kilogramm, der Absender habe bei der Übergabe der Güter an
 den Luftfrachtführer einen höheren Wert deklariert und gegebenenfalls den dafür
 verlangten Zuschlag entrichtet. In diesem Fall hat der Luftfrachtführer bis zur Höhe
-des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser
-Betrag das tatsächliche Interesse des Absenders an der Lieferung übersteigt.
 
 5
 
@@ -352,6 +350,8 @@ Betrag das tatsächliche Interesse des Absenders an der Lieferung übersteigt.
 
 Luftfahrt
 
+des angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser
+Betrag das tatsächliche Interesse des Absenders an der Lieferung übersteigt.
 3 Der Luftfrachtführer haftet nicht, wenn er nachweist, dass die Zerstörung, der
 
 Verlust oder die Beschädigung der Güter durch einen oder mehrere der folgenden
@@ -381,9 +381,9 @@ Art. 10
 
 Verspätung
 
-1 Der Luftfrachtführer haftet für den Schaden, der durch Verspätung bei der Luftbe-
+1 Der Luftfrachtführer haftet für den Schaden, der durch Verspätung bei der Luft-
 
-förderung von Reisenden, Reisegepäck oder Gütern entsteht.
+beförderung von Reisenden, Reisegepäck oder Gütern entsteht.
 2 Er haftet:
 
 a.
@@ -418,13 +418,13 @@ des Schadens getroffen haben oder dass es ihnen nicht möglich war, solche Massn
 
 dass der Schaden durch eine Handlung oder Unterlassung des Luftfrachtführers,
 seiner Angestellten oder seiner Beauftragten verursacht worden ist, die entweder in
-der Absicht, Schaden herbeizuführen, oder leichtfertig und im Bewusstsein begangen wurde, dass wahrscheinlich ein Schaden eintreten wird; im Fall einer Handlung
 6
 
 748.411
 
 Lufttransport
 
+der Absicht, Schaden herbeizuführen, oder leichtfertig und im Bewusstsein begangen wurde, dass wahrscheinlich ein Schaden eintreten wird; im Fall einer Handlung
 oder Unterlassung der Angestellten oder der Beauftragten ist ausserdem nachzuweisen, dass diese in Ausübung ihrer Funktion gehandelt haben.
 5 Vorbehalten bleiben die in der Schweiz anwendbaren völkerrechtlichen Bestim-
 
@@ -473,9 +473,7 @@ dem Beförderungsschein abgeliefert worden sind.
 
 muss der Empfänger dem Luftfrachtführer unverzüglich nach Entdeckung des Schadens und bei aufgegebenem Reisegepäck binnen sieben, bei Gütern binnen 14 Tagen
 nach ihrer Annahme schriftlich Schadensanzeige erstatten.
-3 Im Falle einer Verspätung der Beförderung von aufgegebenem Reisegepäck oder
 
-von Gütern muss der Empfänger dem Luftfrachtführer binnen 21 Tagen, nachdem
 4
 
 SR 220
@@ -486,6 +484,9 @@ SR 220
 
 Luftfahrt
 
+3 Im Falle einer Verspätung der Beförderung von aufgegebenem Reisegepäck oder
+
+von Gütern muss der Empfänger dem Luftfrachtführer binnen 21 Tagen, nachdem
 das Reisegepäck oder die Güter dem Empfänger übergeben worden sind, schriftlich
 Schadensanzeige erstatten.
 4 Wird
@@ -528,9 +529,6 @@ Beförderung gefährlicher Güter
 
 internationalen Flügen sind die in Anhang 18 zum Übereinkommen vom 7. Dezember 19445 über die Internationale Zivilluftfahrt enthaltenen Normen der Internationalen Zivilluftfahrt-Organisation sowie die zugehörigen technischen Vorschriften
 unmittelbar anwendbar6. Vorbehalten sind die nach Artikel 38 dieses Übereinkommens gemeldeten Abweichungen.
-2 Dieser Artikel gilt auch für unentgeltlich durchgeführte nichtgewerbliche Beför-
-
-derungen.
 
 5
 6
@@ -539,8 +537,8 @@ derungen.
 
 SR 0.748.0. Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Er kann
 beim Bundesamt eingesehen oder bezogen werden.
-Die technischen Vorschriften werden weder in der AS noch in der SR veröffentlicht. Sie
-können beim Bundesamt und bei den Informationsstellen der Landesflughäfen in
+Die technischen Vorschriften werden weder in der AS noch in der SR veröffentlicht.
+Sie können beim Bundesamt und bei den Informationsstellen der Landesflughäfen in
 französischer und englischer Sprache eingesehen werden; sie werden nicht ins Deutsche
 und Italienische übersetzt.
 
@@ -548,16 +546,68 @@ und Italienische übersetzt.
 
 Lufttransport
 
-3 Das Bundesamt, wenn besondere Umstände vorliegen, für besondere Arten von
+2 Dieser Artikel gilt auch für unentgeltlich durchgeführte nichtgewerbliche Beför-
 
-Beförderungen im Einzelfall und gegebenenfalls für eine beschränkte Dauer
+derungen.
+3 Das Bundesamt kann, wenn besondere Umstände vorliegen, für besondere Arten
+
+von Beförderungen im Einzelfall und gegebenenfalls für eine beschränkte Dauer
 Ausnahmen bewilligen. Bei internationalen Flügen hat der Gesuchsteller die
 Zustimmung der zu überfliegenden Staaten einzuholen.
 4 Für die Genehmigung von Versandstückmustern sowie des Versands radioaktiver
 
 Stoffe im Sinne der in Absatz 1 angeführten Normen ist die Hauptabteilung für die
 Sicherheit der Kernanlagen zuständig.
+Art. 16a7
+
+Schulung für die Beförderung gefährlicher Güter
+
+1 Die Aufgaben in Zusammenhang mit der Beförderung gefährlicher Güter in der
+
+Luft, die unter eine der 12 Kategorien fallen, welche im Kapitel 1–4 der Technischen Vorschriften des Anhangs 18 zum Übereinkommen vom 7. Dezember 19448
+über die internationale Zivilluftfahrt aufgeführt sind, dürfen nur von Personen wahrgenommen werden, welche die folgenden Voraussetzungen erfüllen:
+a.
+
+Sie haben eine ihrer Verantwortung entsprechende Ausbildung absolviert.
+
+b.
+
+Sie absolvieren mindestens alle 24 Monate einen Wiederholungskurs.
+
+2 Wer Personal der Kategorien 1–5 und 7–12 ausbildet, muss Inhaber oder Inhaberin
+
+eines Zertifikats der Kategorie 6 sein.
+3 Wer Personal der Kategorie 6 ausbildet, muss nebst einem Zertifikat der Kategorie
+
+6 über eine Ausbildungsbewilligung verfügen. Das Bundesamt erteilt diese Bewilligung, wenn die gesuchstellende Person eine Fähigkeitsprüfung besteht und Erfahrungen mit dem Lufttransport gefährlicher Güter nachweist. Die Bewilligung hat
+eine Gültigkeitsdauer von vier Jahren.
+4 Für die Kategorie 6 dauert die Grundausbildung mindestens fünf Tage
+
+und der
+
+Wiederholungskurs mindestens drei Tage.
+5 Der Inhaber oder die Inhaberin der Ausbildungsbewilligung stellt die Zertifikate
+
+der Kategorie 6 aus und stellt dem Bundesamt eine Kopie zu. Dieses führt Listen der
+Inhaber und Inhaberinnen einer Ausbildungsbewilligung und derjenigen eines Zertifikates der Kategorie 6.
+6 Die Schulungen für das Personal sämtlicher Kategorien müssen auf Schulungspro-
+
+grammen beruhen, welche das Bundesamt in der jeweils aktuellen Fassung genehmigt hat. Die Schulungsprogramme müssen in Übereinstimmung mit den in Artikel 16 Absatz 1 aufgeführten Normen erstellt und an deren jeweilige Änderungen
+angepasst werden.
+
+7
+8
+
+Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2301).
+SR 0.748.0
+
+9
+
+748.411
 Art. 17
+
+Luftfahrt
 
 Beförderung von Tieren
 
@@ -570,7 +620,7 @@ Beförderung von Leichen
 
 Für die Beförderung von Leichen zwischen einem ausländischen Staat und der
 Schweiz oder durch die Schweiz bleiben die Bestimmungen des Internationalen
-Abkommens vom 10. Februar 19377 über Leichenbeförderung vorbehalten.
+Abkommens vom 10. Februar 19379 über Leichenbeförderung vorbehalten.
 Art. 19
 
 Gemischte Beförderung
@@ -605,67 +655,72 @@ Beförderung ganz oder teilweise für einen vertraglichen Luftfrachtführer ausf
 bleiben die Bestimmungen des Übereinkommens von Montreal
 bezüglich der Luftbeförderung durch einen anderen als den vertraglichen Luftfrachtführer.
 
-7
-
-SR 0.818.61. Siehe auch das Übereink. vom 26. Okt. 1973 über die Leichenbeförderung
-(SR 0.818.62).
-
-9
-
-748.411
-
-Luftfahrt
-
 5. Abschnitt: Schlussbestimmungen
 Art. 21
 
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
+
+9
+
+10
+
+SR 0.818.61. Siehe auch das Übereink. vom 26. Okt. 1973 über die Leichenbeförderung
+(SR 0.818.62).
+
+748.411
+
+Lufttransport
+
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. September 2005 in Kraft.
 
+Übergangsbestimmung der Änderung vom 14. Mai 200810
+Die Ausbildungsbewilligungen für Kategorie 6, welche das Bundesamt vor dem
+Inkrafttreten der Änderung vom 14. Mai 2008 gestützt auf das alte Recht erteilt hat,
+bleiben längstens bis am 30. September 2008 gültig.
+
 10
 
-Lufttransport
-
-748.411
-Anhang
-(Art. 21)
-
-Aufhebung und Änderung bisherigen Rechts
-I
-Das Lufttransportreglement vom 3. Oktober 19528 wird aufgehoben.
-II
-Die Verordnung vom 14. November 19739 über die Luftfahrt wird wie folgt geändert:
-Art. 106 Abs. 1
-...
-Art. 108 Abs. 1 Bst. f
-...
-Art. 125 Abs. 1 und 2
-...
-Art. 130
-Aufgehoben
-71a
-...
-Art. 132a
-...
-Art. 137 Abs. 1
-...
-
-8
-9
-
-[AS 1952 1060, 1963 679, 1994 3028 Ziff. II 2, 1997 2779 Ziff. II 54]
-SR 748.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+AS 2008 2301
 
 11
 
 748.411
 
+Luftfahrt
+
+Anhang
+(Art. 21)
+
+Aufhebung und Änderung bisherigen Rechts
+I
+Das Lufttransportreglement vom 3. Oktober 195211 wird aufgehoben.
+II
+Die Verordnung vom 14. November 197312 über die Luftfahrt wird wie folgt geändert:
+Art. 106 Abs. 1
+…
+Art. 108 Abs. 1 Bst. f
+…
+Art. 125 Abs. 1 und 2
+…
+Art. 130
+Aufgehoben
+71a
+…
+Art. 132a
+…
+Art. 137 Abs. 1
+…
+
+11
 12
 
-Luftfahrt
+12
+
+[AS 1952 1060, 1963 679, 1994 3028 Ziff. II 2, 1997 2779 Ziff. II 54]
+SR 748.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
