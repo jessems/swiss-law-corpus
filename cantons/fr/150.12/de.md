@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29421/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ d) Reiseentschädigungen
 Die Reiseentschädigungen werden nach den einschlägigen
 Bestimmungen für die Mitglieder der betreffenden Behörde berechnet.
 2 Die Reiseentschädigungen der Mitglieder des Kantonsgerichts werden zu
-65 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
+70 Rappen pro Kilometer der kürzesten Strecke berechnet, wenn der
 Berechtigte sein Privatauto benützt, oder nach den tatsächlichen Kosten,
 wenn er ein anderes Verkehrsmittel benützt.
 Art. 7
