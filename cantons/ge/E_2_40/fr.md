@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/176071/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/176072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
@@ -107,20 +107,24 @@ Art. 11(26) Pension d’invalidité
 2 La pension d’invalidité est calculée sur la base du dernier traitement assuré déterminant, du degré d’invalidité et du taux de pension de retraite auquel le magistrat aurait eu droit s’il
 était resté en activité jusqu’à l’âge de 65 ans. Elle est toutefois égale au moins à 40% du dernier traitement déterminant. (30)
 3 Le droit à la pension est différé aussi longtemps que le magistrat reçoit un traitement.
-Art. 12(26) Pension de conjoint survivant
-1 Le conjoint survivant d’un magistrat décédé en charge ou pensionné a droit à une pension pour autant qu’il remplisse l’une des 3 conditions suivantes :
-a) être âgé au moins de 40 ans et compter 3 ans de mariage;
+Art. 12(26) Pension de conjoint ou de partenaire enregistré survivant (34)
+1 Le conjoint ou le partenaire enregistré survivant d’un magistrat décédé en charge ou pensionné a droit à une pension pour autant qu’il remplisse l’une des 3 conditions suivantes : (34)
+a) être âgé au moins de 40 ans et compter 3 ans de mariage ou de partenariat enregistré; (34)
 b) ou être invalide, au sens de l’assurance-invalidité fédérale;
 c) ou avoir un ou plusieurs enfants à charge.
-2 Le conjoint survivant divorcé est assimilé au conjoint survivant à condition que le mariage ait duré 10 ans au moins. Il n’a toutefois droit à des prestations que dans la mesure où le
-décès de l’assuré le prive de prestations d’entretien dont il bénéficiait en vertu du jugement de divorce. La pension de conjoint survivant divorcé est égale au plus au tiers de la pension
-de conjoint survivant. Elle est réduite ou supprimée dans la mesure où, ajoutée aux prestations des autres assurances, en particulier celles de l’AVS et de l’AI, elle dépasse en montant
-ou en durée les prétentions découlant du jugement de divorce.
-3 Lors du décès d’un magistrat en charge, la pension de conjoint survivant s’élève à 40% du dernier traitement déterminant du défunt. Lors du décès d’un magistrat pensionné (retraité
-ou invalide), la pension de conjoint survivant s’élève à 40% du dernier traitement déterminant adapté du défunt sans pouvoir excéder le montant de la pension du défunt. Le dernier
-traitement déterminant adapté du défunt est égal au rapport entre la pension totale du défunt et le taux de la pension du défunt.(30)
-4 Le conjoint survivant qui n’a pas droit à une pension ou qui se remarie touche une allocation unique égale à 3 pensions annuelles.
-5 Si le conjoint survivant est plus jeune que le défunt, la pension est réduite de 2% par année ou fraction d’année dépassant 10 ans de différence d’âge.
+2 Le conjoint survivant divorcé est assimilé au conjoint survivant à condition que le mariage ait duré 10 ans au moins. Le partenaire enregistré survivant dont le partenariat est dissous
+est assimilé au partenaire enregistré survivant à condition que le partenariat ait duré 10 ans au moins. Le conjoint survivant divorcé et le partenaire enregistré survivant dont le
+partenariat est dissous n’ont toutefois droit à des prestations que dans la mesure où le décès de l’assuré les prive de prestations d’entretien dont ils bénéficiaient en vertu du jugement
+de divorce ou de dissolution du partenariat. La pension de conjoint survivant divorcé ou de partenaire enregistré survivant dont le partenariat est dissous est égale au plus au tiers de la
+pension de conjoint ou de partenaire enregistré survivant. Elle est réduite ou supprimée dans la mesure où, ajoutée aux prestations des autres assurances, en particulier celle de l’AVS
+et de l’AI, elle dépasse, en montant ou en durée, les prétentions découlant du jugement de divorce ou de dissolution du partenariat.(34)
+3 Lors du décès d’un magistrat en charge, la pension de conjoint ou de partenaire enregistré survivant s’élève à 40% du dernier traitement déterminant du défunt. Lors du décès d’un
+magistrat pensionné (retraité ou invalide), la pension de conjoint ou de partenaire enregistré survivant s’élève à 40% du dernier traitement déterminant adapté du défunt sans pouvoir
+excéder le montant de la pension du défunt. Le dernier traitement déterminant adapté du défunt est égal au rapport entre la pension totale du défunt et le taux de la pension du
+défunt.(34)
+4 Le conjoint ou le partenaire enregistré survivant qui n’a pas droit à une pension ou qui se remarie ou fait enregistrer un nouveau partenariat touche une allocation unique égale à 3
+pensions annuelles.(34)
+5 Si le conjoint ou le partenaire enregistré survivant est plus jeune que le défunt, la pension est réduite de 2% par année ou fraction d’année dépassant 10 ans de différence d’âge. (34)
 Art. 13(26) Pension d’orphelin
 1 Les enfants du magistrat décédé en charge ou pensionné ont droit à une pension d’orphelin. Il en va de même des enfants recueillis lorsque le défunt était tenu de pourvoir à leur
 entretien.
@@ -131,14 +135,14 @@ entretien.
 sens de l’assurance-invalidité fédérale, n’est pas encore capable d’exercer une activité lucrative ou jusqu’à l’âge de 25 ans au plus, tant que l’orphelin fait un apprentissage ou des
 études.
 Cumul(30)
-5 Les pensions de conjoint survivant et d’orphelin ne peuvent, au total, excéder 64% du dernier traitement déterminant du défunt; si celui-ci était pensionné (retraité ou invalide),
-l’échelle des traitements en vigueur lors du décès est prise en compte pour le calcul du cumul.(30)
+5 Les pensions de conjoint ou de partenaire enregistré survivant et d’orphelin ne peuvent, au total, excéder 64% du dernier traitement déterminant du défunt; si celui-ci était pensionné
+(retraité ou invalide), l’échelle des traitements en vigueur lors du décès est prise en compte pour le calcul du cumul. (34)
 Art. 14(26) Responsabilité d’un tiers
 Lorsqu’un événement assuré engage la responsabilité d’un tiers, le membre ou ses ayants droit sont tenus de céder, avec effet à la date de survenance de l’événement assuré, leurs
 droits à la caisse de prévoyance, à concurrence de ses prestations.
 Art. 15(26) Indemnité en cas de non-réélection ou de suppression de charge
 1 Le magistrat dont le mandat n’est pas renouvelé, bien qu’il ait fait acte de candidature, ou dont la charge est supprimée, a droit, s’il ne bénéficie pas d’une pension, à une indemnité
-calculée selon l’article 23 de la loi relative au personnel de l’administration cantonale (B 5 05). (31)
+calculée selon l’article 23 de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(31)
 2 En cas de réélection, le magistrat qui a touché l’indemnité mentionnée à l’alinéa 1 doit la rembourser, avec intérêts composés à 4,5% l’an, s’il entend bénéficier d’une pension calculée
 sur la totalité de ses années de magistrature.(28)
 Art. 16(26) Prestation de libre-passage
@@ -147,8 +151,8 @@ Art. 16(26) Prestation de libre-passage
 2 La prestation de libre-passage est versée aux conditions prévues par la loi fédérale.
 3 Les rachats éventuels sont remboursés avec intérêts composés à 4,5% l’an.
 Art. 16A(26) Capital décès
-1 Lorsqu’un magistrat décède sans que cela entraîne le versement d’une pension de conjoint survivant ou d’une indemnité au sens de l’article 12, alinéa 4, la caisse de prévoyance
-verse le capital.
+1 Lorsqu’un magistrat décède sans que cela entraîne le versement d’une pension de conjoint ou de partenaire enregistré survivant ou d’une indemnité au sens de l’article 12, alinéa 4,
+la caisse de prévoyance verse le capital.(34)
 2 Ce capital correspond à 4,5% du dernier traitement annuel du magistrat, multiplié par le nombre d’années ou fractions d’années de magistrature sous déduction des créances de la
 caisse de prévoyance et de l’Etat.
 3 Le capital-décès revient en premier lieu :
@@ -168,12 +172,13 @@ Art. 17(26) Dispositions communes
 1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année
 entamée étant comptée pour une année entière.
 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de
+
 vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation.
 3 Lorsque le bénéficiaire d’une pension de retraite ou d’invalidité reçoit également une pension d’une corporation de droit public autre que l’Etat de Genève ou d’une institution de
 prévoyance dépendant directement ou indirectement d’une corporation de droit public autre que l’Etat de Genève et que le montant cumulé des pensions dépasse 100% du traitement
-le plus élevé, pondéré par le taux moyen d’activité, la pension allouée par la caisse de prévoyance est diminuée de l’excédent. S’il s’agit d’un conjoint survivant, le taux-limite ci-dessus
-
-est ramené à 50%. Les dispositions de la loi fédérale sur la surindemnisation et la coordination avec d’autres assurances sociales sont en outre applicables.(30)
+le plus élevé, pondéré par le taux moyen d’activité, la pension allouée par la caisse de prévoyance est diminuée de l’excédent. S’il s’agit d’un conjoint ou d’un partenaire enregistré
+survivant, le taux-limite ci-dessus est ramené à 50%. Les dispositions de la loi fédérale sur la surindemnisation et la coordination avec d’autres assurances sociales, sont en outre
+applicables. (37)
 4 Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l’ouverture du droit à la pension.
 5 L’indexation des pensions au coût de la vie suit les règles de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
 établissements hospitaliers, du 21 décembre 1973.(28)
@@ -280,6 +285,7 @@ Entrée en vigueur
 01.06.2002
 01.08.2003
 01.01.2003
+01.07.2008
 
 Modifications :
 1. n.t. : 1/7°
@@ -317,10 +323,12 @@ n.t. : intitulé de la loi, restructuration de la loi en chapitres et remaniemen
 29. n.t. : 4/1a-b
 30. n. : 7 (note), 9/3-5, 13/5 (sous-note);
 n.t. : 3/2, 7/1, 9/2, 10/1, 10/5, 11/2, 12/3, 13/2, 13/5, 17/3
-31. n.t. : 9/2, 9/5, 15/1
+31. n.t. : 9/2, 9/5, 15/1;
 n. : 2/3; n.t. : 2/1b, 2/2; a. : 2/1c, 3
 32. n.t. : 2/1b, 4/1
-33. n. : 18/1 (sous-note), 18/3-4 ; n.t. : 1, 2/2-3
+33. n. : 18/1 (sous-note), 18/3-4; n.t. : 1, 2/2-3
+34. n.t. : 12 (note), 12/1 phr. 1, 12/1a, 12/2, 12/3, 12/4, 12/5, 13/5, 16A/1, 17/3
 
 14.11.2002
 29.08.2003
+24.01.2008
