@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.111"
 title: "Vollzugsverordnung zum Wasserrechtsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/83613/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16930"
 format: "pdf-layout"
 ---
@@ -19,11 +19,11 @@ gestützt auf § 61 Abs. 2 des Wasserrechtsgesetzes vom 11. September 1973,[^2]
 
 beschliesst:
 
-###### § 1 1. Zuständigkeit
+###### § 1[^3] 1. Zuständigkeit
 
-Das in den §§ 6 Abs. 3, 9 Abs. 2 und 3 und 31 Abs. 1 und 3 des Gesetzes bezeichnete Departement ist das Baudepartement.
+Das in den §§ 6 Abs. 3, 9 Abs. 2 und 3 und 31 Abs. 1 und 3 des Gesetzes bezeichnete Departement ist das Umweltdepartement.
 
-###### § 2[^3] 2. Wassernutzung mit Wärmepumpen
+###### § 2[^4] 2. Wassernutzung mit Wärmepumpen
 
 <sup>1</sup> Die Nutzung öffentlicher Gewässer durch Wärmepumpen bedarf einer Bewilligung oder Konzession nach Massgabe der §§ 9 ff. des Gesetzes.
 
@@ -35,19 +35,19 @@ Das in den §§ 6 Abs. 3, 9 Abs. 2 und 3 und 31 Abs. 1 und 3 des Gesetzes bezeic
 
 Die Vorschriften über die Gewässerverbauungen (§§ 41 bis 58 des Gesetzes) gelten für sämtliche öffentlichen und privaten Flüsse und Bäche des Kantons.
 
-###### § 4[^4] 4. Bewilligungspflicht und Sicherungsmassnahmen
+###### § 4[^5] 4. Bewilligungspflicht und Sicherungsmassnahmen
 
 <sup>1</sup> Die in § 3 bezeichneten Gewässer dürfen nicht überdeckt oder eingedolt werden. Ausnahmen davon sowie andere bauliche Veränderungen oder technische Eingriffe bedürfen einer Bewilligung des Bezirksrates.
 
-<sup>2</sup> Sind für Veränderungen und Eingriffe noch andere raum- und umweltrelevante Bewilligungen erforderlich, so koordiniert die Dienststelle Wasserbau die entsprechenden Bewilligungsverfahren.
+<sup>2</sup> Sind für Veränderungen und Eingriffe noch andere raum- und umweltrelevante Bewilligungen erforderlich, so richtet sich das Verfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 <sup>3</sup> Obliegt der Unterhalt eines Gewässers einer Wuhrkorporation, so ist diese ins Verfahren einzubeziehen.
 
-###### § 5
+###### § 5[^6]
 
 <sup>1</sup> Sicherungsmassnahmen im Sinne von § 44 des Gesetzes ordnet, soweit nicht ein Verfahren nach den §§ 48 und 49 des Gesetzes durchzuführen ist, der Bezirksrat an. Er bestimmt die auszuführenden Arbeiten, setzt dafür Frist an und regelt die Verteilung der Kosten.
 
-<sup>2</sup> Ordnet der Bezirksrat notwendige Massnahmen nicht an, oder sind die angeordneten Massnahmen nicht zweckmässig, so verfügt auf Antrag des Baudepartements der Regierungsrat das Erforderliche.
+<sup>2</sup> Ordnet der Bezirksrat notwendige Massnahmen nicht an, oder sind die angeordneten Massnahmen nicht zweckmässig, so verfügt auf Antrag des Umweltdepartements der Regierungsrat das Erforderliche.
 
 <sup>3</sup> Den Betroffenen ist, soweit nicht eine unmittelbare Gefahr droht, vor dem Entscheid Gelegenheit zu geben, sich schriftlich oder mündlich zur beabsichtigten Anordnung zu äussern. Im Entscheid ist festzuhalten, dass die Anhörungspflicht erfüllt wurde.
 
@@ -85,15 +85,16 @@ Die in den Pflichtenkreis einzubeziehenden Objekte werden zur Belastung mit den 
 - b) bisherige Belastung mit dem Unterhalt des Gewässers und Sicherungsmassnahmen im Sinne von § 44 des Gesetzes;
 - c) Gefahren für das Objekt, Vorteile und Interessen des Grundeigentümers am Verbauungswerk.
 
-###### § 11[^5]
+###### § 11[^7]
 
 <sup>1</sup> Grundlage für die Schatzung der Objekte bildet in der Regel die steueramtliche Schatzung. Wo eine steueramtliche Schatzung nicht vorliegt, oder wo sie für die Veranlagung zum Perimeter nicht geeignet ist, nimmt die zuständige Behörde eine eigene Schatzung vor; dabei hat sie auf eine gleichmässige Belastung der im Pflichtenkreis liegenden Grundstücke Bedacht zu nehmen.
 
 <sup>2</sup> Die Einschätzung von privaten und öffentlichen Werken und Anlagen erfolgt aufgrund des Realwertes. Dabei gelten folgende Ansätze:
 
-| Autobahnen (Gesamtfläche inklusive Nebenanlagen) | Fr. 100.-/m<sup>2</sup> |
+Fr. 100.-/m<sup>2</sup> Autobahnen (Gesamtfläche inklusive Nebenanlagen) Hauptstrassen und Verbindungsstrassen
+
+| (Gesamtfläche inklusive Nebenanlagen) | Fr. 70.-/m<sup>2</sup> |
 |---|---|
-| Hauptstrassen und Verbindungsstrassen (Gesamtfläche inklusive Nebenanlagen) | Fr. 70.-/m<sup>2</sup> |
 | Nebenstrassen, Parkplätze, Abstellflächen und dergleichen | Fr. 50.-/m<sup>2</sup> |
 | Wald- und Erschliessungsstrassen | Fr. 20.-/m<sup>2</sup> |
 | Bahngeleiseanlagen inklusive Leitungen Nebenanlagen, ausser Bahnhofgebäude | Fr. 2000.-/m[^1] |
@@ -125,7 +126,7 @@ Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
 
 <sup>4</sup> In der Regel sollen nicht mehr als drei Zonen gebildet werden.
 
-###### § 13a[^6] 7. Beiträge an Gewässerverbauungen und Renaturierungen – a) Beitragssätze und Stellungnahmen
+###### § 13a[^8] 7. Beiträge an Gewässerverbauungen und Renaturierungen – a) Beitragssätze und Stellungnahmen
 
 <sup>1</sup> Die Kantons- respektive Bezirksbeiträge an Gewässerverbauungen gemäss § 57 des Gesetzes werden wie folgt abgestuft:
 
@@ -141,63 +142,65 @@ Militärische Bauten und Anlagen: Gemäss separater Vereinbarung mit dem EMD.
 
 <sup>3</sup> Zusätzliche Beiträge des Bundes für besonders wirksame Projekte werden an die Beitragsempfänger weitergeleitet, soweit die besonderen Leistungen durch den Beitragsempfänger erbracht wurden und der Maximalansatz von 56 % nicht überschritten wird.
 
-<sup>4</sup> Die Dienststelle Wasserbau klärt die Beitragsvoraussetzungen ab und holt dazu die Stellungnahmen des Amtes für Umweltschutz und bei Bedarf weiterer interessierter Amtsstellen ein.
+<sup>4</sup> Das Amt für Wasserbau klärt die Beitragsvoraussetzungen ab und holt dazu die Stellungnahmen des Amtes für Umweltschutz und bei Bedarf weiterer interessierter Amtsstellen ein.
 
-###### § 13b[^7] b) Koordination im Beitragsverfahren
+###### § 13b[^9] b) Koordination im Beitragsverfahren
 
-Die Dienststelle Wasserbau koordiniert die Aufgaben im Zusammenhang mit den Programmvereinbarungen und den Einzelprojekten in den Bereichen Schutzbauten und Renaturierungen von Gewässern im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991.[^8]
+Das Amt für Wasserbau koordiniert die Aufgaben im Zusammenhang mit den Programmvereinbarungen und den Einzelprojekten in den Bereichen Schutzbauten und Renaturierungen von Gewässern im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991.[^10]
 
-###### § 13c[^9] c) Aufgaben der Dienststelle Wasserbau
+###### § 13c[^11] c) Aufgaben des Amtes für Wasserbau
 
-<sup>1</sup> Die Dienststelle Wasserbau stellt dem Bundesamt Antrag für Verhandlungen über den Inhalt der Programmvereinbarung.
+<sup>1</sup> Das Amt für Wasserbau stellt dem Bundesamt Antrag für Verhandlungen über den Inhalt der Programmvereinbarung.
 
-<sup>2</sup> Sie führt die Verhandlungen mit dem Bund durch.
+<sup>2</sup> Es führt die Verhandlungen mit dem Bund durch.
 
-###### § 13d[^10] d) Aufgaben der Beitragsempfänger
+###### § 13d[^12] d) Aufgaben der Beitragsempfänger
 
-<sup>1</sup> Die Wuhrkorporationen und die Bauherren sind verpflichtet, der Dienststelle Wasserbau auf deren Aufforderung hin die erforderlichen und vollständigen Grundlagen für Einzelprojekte sowie für Projekte, welche in das Grundangebot aufgenommen werden sollen, einzureichen.
+<sup>1</sup> Die Wuhrkorporationen und die Bauherren sind verpflichtet, dem Amt für Wasserbau auf deren Aufforderung hin die erforderlichen und vollständigen Grundlagen für Einzelprojekte sowie für Projekte, welche in das Grundangebot aufgenommen werden sollen, einzureichen.
 
-<sup>2</sup> Sie haben der Dienststelle Wasserbau ein Beitragsgesuch einzureichen.
+<sup>2</sup> Sie haben dem Amt für Wasserbau ein Beitragsgesuch einzureichen.
 
 <sup>3</sup> Dieses hat neben dem vollständigen Projektdossier in der Regel auch die rechtskräftige Baubewilligung zu enthalten.
 
-<sup>4</sup> Die Beitragsempfänger haben die Dienststelle Wasserbau laufend über den Stand der Arbeiten zu informieren und die für den Controllingbericht des Kantons zuhanden des Bundes erforderlichen Angaben bereit zu stellen.
+<sup>4</sup> Die Beitragsempfänger haben dem Amt für Wasserbau laufend über den Stand der Arbeiten zu informieren und die für den Controllingbericht des Kantons zuhanden des Bundes erforderlichen Angaben bereit zu stellen.
 
-###### § 13e[^11] e) Mindestanforderungen Hochwasserschutzprojekte
+###### § 13e[^13] e) Mindestanforderungen Hochwasserschutzprojekte
 
 Für die Gewährung von Beiträgen haben die Hochwasserschutzprojekte die Mindestanforderungen des Bundes zu erfüllen.
 
-###### § 13f[^12] 8. Grundlagenbeschaffung
+###### § 13f[^14] 8. Grundlagenbeschaffung
 
-<sup>1</sup> Die Dienststelle Wasserbau zusammen mit den Bezirken erhebt die Grundlagen für den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau vom 2. November 1994.[^13]
+<sup>1</sup> Das Amt für Wasserbau zusammen mit den Bezirken erhebt die Grundlagen für den Hochwasserschutz gemäss Art. 27 der Verordnung über den Wasserbau vom 2. November 1994.[^15]
 
 <sup>2</sup> Es beantragt den für die Richt- und Nutzungsplanung zuständigen Behörden die Berücksichtigung der Gefahrengebiete und des Raumbedarfs der Gewässer.
 
-###### § 14[^14] 9. Sanktionen
+###### § 14[^16] 9. Sanktionen
 
-<sup>1</sup> Wer Bestimmungen des Wasserrechtsgesetzes oder dieser Verordnung zuwiderhandelt, wird, soweit nicht andere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft.
+<sup>1</sup> Wer Bestimmungen des Wasserrechtsgesetzes oder dieser Verordnung zuwiderhandelt, wird, soweit nicht andere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
 <sup>2</sup> Der Fehlbare kann verhalten werden, Schäden, die durch pflichtwidriges Handeln oder Unterlassen entstanden sind, auf seine Kosten zu beheben. Die zuständige Behörde ist nötigenfalls zur Ersatzvornahme berechtigt.
 
-###### § 15[^15] 10. Schlussbestimmungen
+###### § 15[^17] 10. Schlussbestimmungen
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^16]
+<sup>2</sup> Sie tritt mit der Veröffentlichung in Kraft.[^18]
 
-[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, GS 20-197) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159b).
+[^1]: GS 16-799 mit Änderungen vom 11. Februar 1980 (GS 17-217), 26. Januar 1993 (GS 18-323), vom 3. Juli 2001 (GschG-VV, GS 20-132), vom 7. Januar 2002 (mit VV über Aufgaben und Gliederung der Departemente, GS 20-197), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159b), vom 17. Juni 2008 (GS 22-22s) und vom 18. Juni 2008 (VVzPBG, GS 22-19f).
 [^2]: SRSZ 451.100.
-[^3]: Abs. 2 in der Fassung vom 7. Januar 2002 und Abs. 3 in der Fassung vom 11. Februar 1980.
-[^4]: Fassung vom 26. Januar 1993.
-[^5]: Abs. 2 in der Fassung vom 26. Januar 1993.
-[^6]: Fassung vom 11. Dezember 200, Abs. 4 neu.
-[^7]: Fassung vom 11. Dezember 2007, Abs. 2 aufgehoben.
-[^8]: SR 721.100.
-[^9]: Neu eingefügt am 11. Dezember 2007.
-[^10]: Neu eingefügt am 11. Dezember 2007.
-[^11]: Neu eingefügt am 11. Dezember 2007.
-[^12]: Neu eingefügt am 11. Dezember 2007.
-[^13]: SR 721.100.1.
-[^14]: Überschrift in der Fassung vom 11. Dezember 2007.
-[^15]: Überschrift in der Fassung vom 11. Dezember 2007.
-[^16]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
+[^3]: Fassung vom 17. Juni 2008.
+[^4]: Abs. 2 in der Fassung vom 7. Januar 2002 und Abs. 3 in der Fassung vom 11. Februar 1980.
+[^5]: Abs. 1 und 3 in der Fassung vom 26. Januar 1993; Abs. 2 in der Fassung vom 18. Juni 2008.
+[^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^7]: Abs. 2 in der Fassung vom 26. Januar 1993.
+[^8]: Abs. 1 bis 3 in der Fassung vom 11. Dezember 2007 und Abs. 4 in der Fassung vom 17. Juni 2008.
+[^9]: Fassung vom 17. Juni 2008.
+[^10]: SR 721.100.
+[^11]: Fassung vom 17. Juni 2008.
+[^12]: Abs. 1, 2 und 4 in der Fassung vom 17. Juni 2008.
+[^13]: Neu eingefügt am 11. Dezember 2007.
+[^14]: Abs. 1 in der Fassung vom 17. Juni 2008.
+[^15]: SR 721.100.1.
+[^16]: Überschrift in der Fassung vom 11. Dezember 2007 und Abs. 1 in der Fassung vom 17. Juni 2008.
+[^17]: Überschrift in der Fassung vom 11. Dezember 2007.
+[^18]: 24. September 1976; Änderungen vom 26. Januar 1993 sind am 1. Januar 1993, vom 3. Juli 2001 am 1. Juli 2001 (Abl 2001 1174), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1339) in Kraft getreten.
