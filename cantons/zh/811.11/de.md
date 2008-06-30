@@ -1,252 +1,415 @@
 ---
 jurisdiction: "ZH"
 number: "811.11"
-title: "Ärzteverordnung"
+title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/129335/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/129340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
-Ärzteverordnung4
-(vom 6. Mai 1998)1
-I. Zulassung zur ärztlichen Tätigkeit4
-A. Praxisberechtigung4
-§ 1. Einer Bewilligung der Gesundheitsdirektion zur selbststän- Bewilligungspflicht
-digen ärztlichen Tätigkeit bedürfen:
-a) die Ärztinnen und Ärzte mit privater Praxis,
-b) die verantwortlichen Ärztinnen und Ärzte der Betriebe der ambulanten gemeinnützigen Institute,
-c) die Leitenden Ärztinnen und Ärzte der öffentlichen und privaten
-Krankenhäuser, der Pflegeheime und der Polikliniken,
-d) alle anderen Ärztinnen und Ärzte, die Kranke untersuchen oder
-behandeln, ohne dabei im Namen einer praxisberechtigten Person
-tätig zu sein.
-Die Bewilligung zur selbstständigen Tätigkeit wird Inhaberinnen
-und Inhabern des eidgenössischen oder eines eidgenössisch anerkannten ausländischen Arztdiploms erteilt, die zusätzlich einen eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel erworben haben.4
-Die Bewilligung zur selbstständigen Berufsausübung wird befristet
-bis zum Ablauf des 70. Altersjahres. Auf Gesuch wird die Bewilligung
-für jeweils drei Jahre erneuert, wenn die Voraussetzungen nach § 8 des
-Gesundheitsgesetzes2 fortbestehen.
-§ 1 a.3 Beabsichtigen Inhaberinnen und Inhaber einer ausserkan- Anzeigepflicht
-tonalen oder ausländischen Berufsausübungsbewilligung ihren Beruf bei zeitlich
-im Sinne von Art. 5 des bilateralen Abkommens vom 21. Juni 1999 begrenzter
-selbstständiger
-über die Freizügigkeit an nicht mehr als 90 Arbeitstagen pro Kalender- Tätigkeit
-jahr im Kanton Zürich auszuüben, zeigen sie dies der Gesundheitsdirektion rechtzeitig vor Aufnahme schriftlich an.
-Sind die Voraussetzungen für die zeitlich begrenzte selbstständige
-Berufsausübung erfüllt, bescheinigt dies die Gesundheitsdirektion
-innert dreier Arbeitstage.
-Sind die Unterlagen unvollständig oder die Zulassungsvoraussetzungen nicht erfüllt, teilt die Gesundheitsdirektion dies der Ärztin
-oder dem Arzt innert derselben Frist mit.
+Verordnung
+über die universitären Medizinalberufe (MedBV)
+(vom 28. Mai 2008)1
+Der Regierungsrat,
+gestützt auf Art. 37 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (MedBG)3, Art. 27 a der Arzneimittelverordnung vom 17. Oktober 2001 (VAM)4 sowie §§ 3 Abs. 2, 6 Abs. 2
+und 3, 34, 45 und 61 Abs. 6 des Gesundheitsgesetzes vom 2. April 2007
+(GesG)2,
+beschliesst:
 
-1. 7. 02 - 37
+1. Teil: Geltungsbereich
+§ 1. Diese Verordnung regelt:
+a. die Bewilligung von selbstständig tätigen universitären Medizinalpersonen im Sinne von § 10 GesG2 (selbstständig tätige Personen),
+b. die Bewilligung von universitären und die Beschäftigung von nichtuniversitären Medizinalpersonen, die Tätigkeiten gemäss § 3 GesG2
+vornehmen, durch selbstständig tätige Personen,
+c. die Berufsausübung von selbstständig tätigen Personen,
+d. die Institutionen des Gesundheitswesens.
+
+2. Teil: Allgemeine Bestimmungen
+1. Abschnitt: Bewilligungspflichtige Berufstätigkeiten
+A. Selbstständige Tätigkeit
+§ 2. Die Bewilligungsvoraussetzungen von selbstständig tätigen BewilligungsvorausPersonen richten sich nach Art. 15, 21, 34 und 36 MedBG3.
+setzungen
+
+§ 3. Die Bewilligung wird jeweils für die Dauer von zehn Jahren Befristung
+erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewilligung
+Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
+die Dauer von längstens drei Jahren erteilt.
+
+1. 7. 08 - 61
 
 1
 
 811.11
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
 B. Vertretung
-Zweck
-
-§ 2. Die Gesundheitsdirektion erteilt Bewilligungen zur befristeten ärztlichen Tätigkeit:
-a) zur Vertretung einer praxisberechtigten Person, welche vorübergehend an der persönlichen Berufsausübung verhindert ist,
-b) zur übergangsweisen Fortführung der Praxis bei dauernder Arbeitsunfähigkeit auf Rechnung der arbeitsunfähigen Person oder
-bei Tod der praxisberechtigten Person auf Rechnung der Erbberechtigten, um die Übernahme der Praxis durch eine praxisberechtigte Nachfolgerin oder einen praxisberechtigten Nachfolger zu ermöglichen.
-
-Fachliche
-Anforderungen
-
-§ 3.4 Als Vertreterinnen und Vertreter werden Personen mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Arztdiplom zugelassen.
-
-Verfahren
-
-§ 4. Die Bewilligung zur Vertretung ist von der praxisberechtigten
-Person, bei deren Tod von den Erbberechtigten einzuholen.
-Das Arztdiplom der Vertreterin oder des Vertreters muss dem Gesuch beigelegt werden. Die Gesundheitsdirektion kann auf die Vorlage
-der Ausweise verzichten, sofern ihr die Vertreterin oder der Vertreter
-bekannt ist.4
-Praxisberechtigten Personen, die ihre Praxis nicht mindestens drei
-Monate geführt haben, kann die Bewilligung für eine Vertretung verweigert werden.
-Die Bewilligung kann von der Gesundheitsdirektion aus wichtigen
-Gründen verweigert oder entzogen werden.
-
-Befristung
-
-§ 5.4 Die Bewilligungen werden für höchstens sechs Monate ausgestellt. Sie können aus wichtigen Gründen verlängert werden.
-
-Vorübergehende
+Mittel- und
+langfristige
 Abwesenheit
 
-§ 6. Während Arbeitsunterbrüchen infolge Ferien, Fortbildung
-oder Erfüllung gesetzlicher Pflichten von höchstens acht Wochen pro
-Jahr oder bei Abwesenheit von nicht mehr als einem Tag pro Woche ist
-die Vertretung durch eine für die entsprechende Praxis als Assistenzärztin oder Assistenzarzt bewilligte Person mit mindestens zweijähriger Berufserfahrung ohne besondere Bewilligung zulässig.
+§ 4. 1 Bewilligungen für Vertretungen im Sinne von § 8 GesG2
+werden für längstens sechs Monate erteilt. Sie können aus wichtigen
+Gründen verlängert werden.
+2 Eine selbstständig tätige Person kann sich für Abwesenheiten von
+2 bis 14 Wochen innerhalb von zwölf Monaten durch eine ihr bereits
+als Assistenz bewilligte universitäre Medizinalperson vertreten lassen,
+sofern diese über die nach der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)5 erforderliche praktische Weiterbildung
+verfügt.
+3 Sind der selbstständig tätigen Person mehrere universitäre Medizinalpersonen zur Assistenz bewilligt, ist die fachliche Verantwortlichkeit zu dokumentieren.
+
+C. Unselbstständige Tätigkeit
+Beschäftigung
+unselbstständig
+Tätiger
+a. Im
+Allgemeinen
+
+§ 5. 1 Unselbstständig Tätige sind Assistentinnen und Assistenten
+oder Praktikantinnen und Praktikanten.
+2 Die Beschäftigung universitärer Medizinalpersonen ist bewilligungspflichtig. Nicht-universitäre Medizinalpersonen dürfen bewilligungsfrei beschäftigt werden.
+3 Bewilligungen sind in jedem Einzelfall von der selbstständig tätigen Person bei der zuständigen Stelle zu beantragen.
+4 Bewilligungen werden nur für den Standort erteilt, an dem die
+selbstständige Tätigkeit hauptsächlich ausgeübt wird (Hauptstandort).
+5 Bewilligungen können mit Einschränkungen fachlicher, zeitlicher
+und räumlicher Art sowie mit Auflagen verbunden werden.
+
+b. Assistenz
+
+§ 6. 1 Universitäre Medizinalpersonen werden zur Assistenz bewilligt, wenn sie die Bewilligungsvoraussetzungen nach Art. 15 und 36
+Abs. 1 und 3 MedBG3 erfüllen.
+2 Nicht-universitäre Medizinalpersonen dürfen zur Assistenz beschäftigt werden, wenn sie über das für die selbstständige Tätigkeit
+erforderliche Diplom verfügen.
+3 Einer selbstständig tätigen Person werden bei einem Vollzeitpensum universitäre Medizinalpersonen im Umfang von höchstens
+200 Stellenprozenten zur Assistenz bewilligt.
+4 Die unselbstständig tätigen universitären Medizinalpersonen sind
+in den Notfalldienst einzubinden.
 
 2
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
-C. Assistenz
-§ 7. Die Gesundheitsdirektion erteilt Bewilligungen zur unselbst- Bewilligungspflicht und
-ständigen ärztlichen Tätigkeit.
-Verantwortung
-Die praxisberechtigte Person ist für die Tätigkeit der Assistenzärztinnen und Assistenzärzte sowie der Medizinstudentinnen und Medizinstudenten verantwortlich.
-Medizinstudentinnen und Medizinstudenten dürfen nur unter unmittelbarer Aufsicht der praxisberechtigten Person oder ihrer Vertreterin bzw. ihres Vertreters tätig sein.
-§ 8.4 Öffentliche und private Krankenhäuser, Pflegeheime und Tätigkeit
-in öffentlichen
-Polikliniken dürfen ohne Bewilligung beschäftigen:
-und privaten
-a) Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch Krankenanerkanntem ausländischem Diplom als Assistenzärztinnen und häusern,
-Pflegeheimen,
-Assistenzärzte,
-Polikliniken
-b) Studierende eines humanmedizinischen Studiums mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
-Staatliche Krankenhäuser, Pflegeheime und Polikliniken dürfen
-mit Bewilligung der Gesundheitsdirektion auch andere Ärztinnen und
-Ärzte sowie andere Studierende eines humanmedizinischen Studiums
-beschäftigen.
-Die Bewilligung wird befristet und in der Regel nur dann erteilt,
-wenn sich keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt
-oder wenn ein Personalaustausch zu Ausbildungszwecken erfolgt.
-§ 9. Ambulante gemeinnützige Institute dürfen neben der ver- Tätigkeit in
-antwortlichen Ärztin oder dem verantwortlichen Arzt höchstens acht ambulanten
-Assistenzärztinnen bzw. Assistenzärzte mit eidgenössischem oder eid- gemeinnützigen
-Instituten
-genössisch anerkanntem ausländischem Arztdiplom beschäftigen.4
-Die Anstellungen haben sich gesamthaft (einschliesslich ärztlicher
-Leitung) auf 500 Stellenprozente zu beschränken, wobei die zeitlichen
-Grenzen der Anstellungsbedingungen der kantonalen Krankenhäuser
-nicht überschritten werden dürfen.
-Zusätzlich dürfen zwei Studierende eines humanmedizinischen
-Studiums mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss beschäftigt werden.4
-Jede Anstellung muss separat bewilligt werden.
-Die Bewilligungen sind von der Trägerschaft der Institutsbewilligung einzuholen.
-
-1. 7. 02 - 37
+§ 7. 1 Personen, die sich zu einem universitären Medizinalberuf c. Praktikum
+ausbilden lassen, dürfen als unselbstständig tätige Praktikantinnen
+oder Praktikanten beschäftigt werden, wenn sie
+a. an einer eidgenössischen oder einer gleichwertigen ausländischen
+Hochschule einen Bachelorabschluss erlangt haben,
+b. für den betreffenden Masterstudiengang immatrikuliert sind und
+c. seit der Immatrikulation für den Masterstudiengang die gemäss geltender Studienordnung erforderliche Anzahl Kreditpunkte geleistet haben.
+2 Die Beschäftigung einer Praktikantin oder eines Praktikanten
+während längstens sechs innerhalb von zwölf Monaten ist ohne Bewilligung zulässig. Der Beginn des Praktikums ist der zuständigen Stelle
+zu melden.
+3 Längerdauernde Praktika bedürfen der Bewilligung der zuständigen Stelle. Die Bewilligung wird für längstens ein Jahr erteilt. Sie kann
+aus wichtigen Gründen verlängert werden.
+4 Praktikantinnen und Praktikanten von Ausbildungsgängen zu
+nicht-universitären Medizinalberufen dürfen im Rahmen schulexterner Praktika beschäftigt werden. Die Gesundheitsdirektion regelt Einzelheiten in Weisungen an die Schulleitung.
+§ 8. 1 Bei kurzfristiger Abwesenheit der selbstständig tätigen Per- d. Kurzfristige
+son von weniger als zwei Wochen darf der Betrieb im Namen und auf Abwesenheit
+Rechnung sowie unter der fachlichen Verantwortung der selbstständig
+tätigen Person durch eine ihr zur Assistenz bewilligte universitäre
+Medizinalperson aufrecht erhalten werden.
+2 Bei regelmässiger kurzfristiger Abwesenheit der selbstständig
+tätigen Person darf der Betrieb im Namen und auf Rechnung sowie
+unter der fachlichen Verantwortung der selbstständig tätigen Person
+durch eine ihr zur Assistenz bewilligte universitäre Medizinalperson
+wie folgt aufrechterhalten werden:
+a. bei einer Arbeitswoche der selbstständig tätigen Person von vier
+oder fünf Tagen während eines Tages pro Woche,
+b. bei einer Arbeitswoche von sechs Tagen während zweier Tage pro
+Woche,
+c. bei einer Arbeitswoche von sieben Tagen während dreier Tage pro
+Woche.
+§ 9. 1 Die selbstständig tätige Person beaufsichtigt die Tätigkeit e. Beaufsichtigung
+ihrer unselbstständig tätigen Medizinalpersonen.
+2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
+die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
+1. 7. 08 - 61
 
 3
 
 811.11
-Tätigkeit in
-Privatpraxen
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
-§ 10. Die praxisberechtigte Person darf höchstens vier Ärztinnen
-und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem
-ausländischem Diplom als Assistenzärztinnen und Assistenzärzte beschäftigen.4 Die Anstellungen haben sich gesamthaft auf 200 Stellenprozente zu beschränken, wobei die zeitlichen Grenzen der Anstellungsbedingungen der kantonalen Krankenhäuser nicht überschritten
-werden dürfen.
-Zusätzlich darf eine Studentin oder ein Student eines humanmedizinischen Studiums mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss beschäftigt werden.4
-Jede Anstellung muss separat bewilligt werden.
-Die Bewilligungen sind von der praxisberechtigten Person einzuholen.
-Für Zweitpraxen werden keine Bewilligungen erteilt.
+3 Praktikantinnen und Praktikanten im Sinne von § 7 dürfen nur
+unter ständiger Aufsicht einer universitären Medizinalperson Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
 
-D. Berufsverbot
-Berufsverbot
+2. Abschnitt: Berufsausübung
+Berufspflichten
 
-§ 11. Die Gesundheitsdirektion kann aus schwerwiegenden Gründen die Berufsausübung einschränken oder verbieten.
+§ 10. Die Berufspflichten von selbstständig tätigen Personen richten sich nach Art. 40 MedBG3 und § 25 Abs. 3 GesG2. Bei Verletzung
+der Berufspflichten findet Art. 43 MedBG3 Anwendung.
 
-II. Praxisführung
+Umgang mit
+Heilmitteln
+
+§ 11. Selbstständig tätige Personen sind berechtigt, die in ihrem
+Beruf notwendigen Heilmittel zu beziehen und anzuwenden. Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und
+Chiropraktoren sowie Tierärztinnen und Tierärzte dürfen diese auch
+verschreiben.
+
 Meldepflicht
 
-§ 12.4 Eröffnung, Verlegung und Aufgabe einer Praxis, Namenswechsel der praxisberechtigten Person, Mutationen betreffend Assistenzärztinnen und Assistenzärzte, die Ausübung der Praxistätigkeit an
-mehr als einem Standort und die regelmässige selbstständige Berufsausübung in fremden Praxisräumlichkeiten sind der Gesundheitsdirektion schriftlich zu melden.
-Die belegärztliche Tätigkeit im Krankenhaus ist nicht meldepflichtig.
+§ 12. Die selbstständig tätige Person meldet der zuständigen Stelle
+schriftlich:
+a. Aufnahme, Verlegung und Aufgabe der Tätigkeit,
+b. Ausübung der Tätigkeit an mehr als einem Standort,
+c. Namenswechsel,
+d. Mutationen betreffend der zur Assistenz bewilligten universitären
+Medizinalpersonen.
 
-Praxis- und
-Wohnort
+Bekanntmachung
 
-§ 13. Die Gesundheitsdirektion kann verlangen, dass die praxisberechtigte Person nicht weiter von ihrer Praxis entfernt wohnt, als es
-mit deren ordnungsgemässer Führung vereinbar ist.
-
-Notfalldienst
-
-§ 14. Die praxisberechtigen Personen müssen für die Betreuung
-ihrer Patientinnen und Patienten in Notfällen besorgt sein. Bei anderen Personen sind sie verpflichtet, in dringenden Fällen Beistand zu
-leisten. Dazu können sie sich auch mit anderen praxisberechtigten Personen zu einem Notfalldienst zusammenschliessen.
+§ 13. 1 Bei Bekanntmachungen sind die selbstständig tätigen Personen namentlich zu nennen.
+2 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können,
+dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
+3 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialistin oder Spezialist sowie die Bezeichnung als Fach- oder Spezialpraxis für eine bestimmte Fachrichtung setzen einen eidgenössischen
+oder eidgenössisch anerkannten ausländischen Weiterbildungstitel
+oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands voraus.
+4 Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus.
 
 4
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
-§ 15. Die Räume, Einrichtungen und Ausrüstungen haben den Praxiseinrichtung
-Anforderungen an eine sorgfältige Berufsausübung zu entsprechen.
+§ 14. 1 Ist eine selbstständig tätige universitäre Medizinalperson Notfalldienst
+aus objektiven Gründen verhindert, Notfalldienst zu leisten, kann sie
+die zuständige Stelle auf Gesuch hin von der Pflicht zur Notfalldienstleistung nach Art. 40 lit. g MedBG3 und § 17 GesG2 befreien. In diesen
+Fällen ist eine Ersatzabgabe von Fr. 5000 pro Jahr zu leisten. Bei einem
+Teilzeitpensum wird die Ersatzabgabe angemessen herabgesetzt.
+2 Die Ersatzabgaben werden zur Organisation und Sicherstellung
+des Notfalldienstes verwendet und können hierfür vollumfänglich den
+jeweiligen Berufsverbänden zugesprochen werden. Die Gesundheitsdirektion kann das Inkasso den Berufsverbänden übertragen.
+3 Die Gesundheitsdirektion regelt die Einzelheiten.
+§ 15. 1 Selbstständig tätige Personen können sich zu einer Kollek- Praxisgemeintiv- oder einfachen Gesellschaft zusammenschliessen oder sich als schaften
+Komplementäre an einer Kommanditgesellschaft beteiligen.
+2 Gegenüber der zuständigen Stelle ist jede selbstständig tätige Person für ihr Verhalten selbst verantwortlich.
 
-III. Aufzeichnungspflicht und Berufsgeheimnis
-§ 16. Über die beruflichen Verrichtungen sind Aufzeichnungen Aufzeichnungen
-zu machen und nach Abschluss der Behandlung während zehn Jahren
-aufzubewahren.
-Die Patientinnen und Patienten haben Anspruch auf Herausgabe
-der Krankengeschichte und der dazugehörigen Unterlagen in Kopie.
-§ 17. Die Gesundheitsdirektion ist zuständig, Ärztinnen und Schweigepflicht
-Ärzte sowie ihre Hilfspersonen von der Schweigepflicht zu entbinden.
-Vorbehalten bleiben die Entbindung durch den Berechtigten oder
-die Berechtigte selbst sowie die Auskunftsrechte und -pflichten auf
-Grund besonderer Rechtsvorschriften.
-Die Ärztinnen und Ärzte sind ohne Entbindung von der Schweigepflicht befugt, den Ermittlungsbehörden bei der Identifikation von
-Leichen behilflich zu sein.
+3. Abschnitt: Institutionen des Gesundheitswesens
+§ 16. 1 Öffentliche Apotheken und tierärztliche Praxisbetriebe Öffentliche
+nach § 35 lit. g und h GesG2 können als juristische Person geführt wer- Apotheken
+und tierärztliche
+den.
+Praxisbetriebe
+2 In öffentlichen Apotheken dürfen neben unselbstständig tätigen
+auch fachlich eigenverantwortliche Apothekerinnen und Apotheker
+beschäftigt werden. In tierärztlichen Praxisbetrieben dürfen neben
+unselbstständig tätigen auch fachlich eigenverantwortliche Tierärztinnen und Tierärzte beschäftigt werden.
+3 Die Beschränkungen für Assistenzbewilligungen nach § 5 Abs. 4
+und § 6 Abs. 3 finden keine Anwendung.
+4 Die nach § 36 Abs. 1 lit. d GesG2 bezeichnete Person ist gegenüber der zuständigen Stelle insbesondere verantwortlich für:
+a. die Erstellung eines Pflichtenhefts mit Zuständigkeiten aller selbstständig tätigen Personen,
+b. die Führung eines Journals, aus dem hervorgeht, wer an welchem
+Tag für welche der zur Assistenz bewilligten, universitären Medizinalpersonen fachlich verantwortlich ist,
+c. die Gewährleistung der Qualität der Leistungserbringung,
+d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
+Leitung,
 
-IV. Auskündungen
-§ 18.4 Die Ausübung der ärztlichen Tätigkeit im Kanton Zürich Befugnis
-dürfen nur im Kanton Zürich praxisberechtigte Personen, von ihnen
-ärztlich geleitete Krankenhäuser, Pflegeheime, Polikliniken sowie ambulante gemeinnützige Institute auskünden.
-§ 19. Die Auskündungen müssen den Namen der praxisberechtig- Inhalt
-ten Person enthalten, dürfen nicht aufdringlich sein und zu keinen
-Täuschungen Anlass geben.
-Insbesondere sind verboten:
-a) der Gebrauch von Phantasie- oder andern unpersönlichen Bezeichnungen sowie die Bezeichnung einer privaten Praxis zur ambulanten Behandlung Kranker als Klinik oder Institut,
-b) die Auskündung einer unbefugten oder kurpfuscherischen Ausübung der Heilkunde oder das Führen von Berufsbezeichnungen,
-die darauf hinweisen,
-c) das Führen von Titeln und andere Auskündungen, die zu Täuschungen über die medizinische Ausbildung oder über die Berechtigung zur Heiltätigkeit Anlass geben können.
-1. 7. 02 - 37
+1. 7. 08 - 61
 
 5
 
 811.11
-Weiterbildungstitel
 
-Ärzteverordnung
+Verordnung über die universitären Medizinalberufe (MedBV)
 
-§ 20.4 Die Bezeichnung als Fachärztin oder Facharzt oder die
-Bezeichnung als Spezialpraxis für eine bestimmte Fachrichtung ist nur
-Ärztinnen und Ärzten gestattet, die einen eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel besitzen.
+e. die Meldung von Neueröffnung, Verlegung und Schliessung von
+Standorten,
+f. die Meldung des Namenswechsels der öffentlichen Apotheke bzw.
+des tierärztlichen Praxisbetriebs.
+5 Betriebsbewilligungen werden jeweils befristet auf zehn Jahre
+erteilt und werden erneuert, wenn die Voraussetzungen fortbestehen.
+Ambulante
+ärztliche
+Institutionen
 
-V. Schlussbestimmungen
+§ 17. 1 Betriebsbewilligungen gemäss § 35 Abs. 2 lit. e GesG2 werden erteilt, wenn:
+a. in der Institution Ärztinnen und Ärzte in einem Netzwerk mit
+Angehörigen weiterer Medizinalberufe Patientinnen und Patienten im Rahmen besonderer Vereinbarungen mit einer oder mehreren Krankenversicherungen interdisziplinär ambulant behandeln (interdisziplinäre Versorgungsnetzwerke),
+b. Institutionen medizinische Dienstleistungen ausschliesslich für andere Leistungserbringer im diagnostischen oder Behandlungsbereich
+anbieten, namentlich im Bereich der Anästhesie, der diagnostischen
+Radiologie oder der Pathologie.
+2 § 16 Abs. 1, 3, 4 lit. c–f sowie 5 gelten sinngemäss.
+
+3. Teil: Besondere Bestimmungen
+1. Abschnitt: Ärztinnen und Ärzte
+Tätigkeitsbereich
+
+§ 18. Bewilligungen der zuständigen Stelle berechtigen zur ärztlichen Tätigkeit an Menschen im Umfang von § 3 Abs. 1 lit. a und c–e
+GesG2.
+
+Tätigkeit
+in Institutionen
+des Gesundheitswesens
+
+§ 19. 1 Spitäler, Altersheime, Alters- und Pflegeheime, Pflegeheime
+und Polikliniken dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
+a. Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom,
+b. Studierende der Humanmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
+2 Die Beschäftigung anderer Ärztinnen und Ärzte sowie anderer
+Studierender der Humanmedizin ist bewilligungspflichtig. Die Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich keine
+geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn ein
+Personalaustausch zu Ausbildungszwecken erfolgt.
+
+6
+
+Verordnung über die universitären Medizinalberufe (MedBV)
+
+811.11
+
+2. Abschnitt: Zahnärztinnen und Zahnärzte
+§ 20. Bewilligungen der zuständigen Stelle berechtigen zur zahn- Tätigkeitsmedizinischen Tätigkeit zugunsten des Kausystems, unter Berücksich- bereich
+tigung der Beziehungen zu Allgemeinerkrankungen und zur Gesundheit des Gesamtorganismus.
+§ 21. 1 Die Kliniken der zahnmedizinischen Fakultät der Univer- Tätigkeit
+in Kliniken
+sität Zürich dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
+der zahnmedizia. Zahnärztinnen und Zahnärzte mit eidgenössischem oder eidgenös- nischen Fakultät
+sisch anerkanntem ausländischem Diplom,
+b. Studierende der Zahnmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
+2 Die Beschäftigung anderer Zahnärztinnen und Zahnärzte sowie
+anderer Studierender der Zahnmedizin ist bewilligungspflichtig. Die
+Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
+keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
+ein Personalaustausch zu Ausbildungszwecken erfolgt.
+
+3. Abschnitt: Chiropraktorinnen und Chiropraktoren
+§ 22. Bewilligungen der zuständigen Stelle berechtigen zu dia- Tätigkeitsgnostischen und therapeutischen Verrichtungen im berufsspezifischen bereich
+Bereich des Bewegungsapparates, unter Berücksichtigung der Interaktionen zwischen Bewegungsapparat und Gesamtorganismus einerseits und der Möglichkeiten und Grenzen der Chiropraktik anderseits.
+§ 23. Für die Beschäftigung von Chiropraktorinnen und Chiro- Tätigkeit
+praktoren in Spitälern, Altersheimen, Alters- und Pflegeheimen, Pflege- in Institutionen
+des Gesundheimen und Polikliniken gilt § 19 sinngemäss.
+heitswesens
+
+4. Abschnitt: Apothekerinnen und Apotheker
+§ 24. 1 Bewilligungen der zuständigen Stelle berechtigen Heilmit- Tätigkeitsbereich
+tel in Verkehr zu bringen.
+2 Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur
+Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
+Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
+Wissenschaften auszuführen.
+
+1. 7. 08 - 61
+
+7
+
+811.11
+
+Verordnung über die universitären Medizinalberufe (MedBV)
+
+3 Apothekerinnen und Apotheker sind im Sinne von Art. 27 a VAM4
+im Rahmen ihrer Berufsausübung zur Anwendung von Arzneimitteln
+berechtigt.
+
+Tätigkeit
+in Institutionen
+des Gesundheitswesens
+
+§ 25. Für die Beschäftigung von Apothekerinnen und Apothekern
+in Spitälern, Altersheimen, Alters- und Pflegeheimen, Pflegeheimen
+und Polikliniken gilt § 19 sinngemäss.
+
+5. Abschnitt: Tierärztinnen und Tierärzte
+Tätigkeitsbereich
+
+§ 26. Bewilligungen der zuständigen Stelle berechtigen zur tierärztlichen Tätigkeit im Umfang von § 3 Abs. 1 lit. a und c–e GesG2.
+
+Tätigkeit
+in Kliniken
+der VetsuisseFakultät
+
+§ 27. 1 Die Kliniken der Vetsuisse-Fakultät am Standort Zürich
+dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
+a. Tierärztinnen und Tierärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom,
+b. Studierende der Veterinärmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
+2 Die Beschäftigung anderer Tierärztinnen und Tierärzte sowie anderer Studierender der Veterinärmedizin ist bewilligungspflichtig. Die
+Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
+keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
+ein Personalaustausch zu Ausbildungszwecken erfolgt.
+
+4. Teil: Schlussbestimmungen
 Vollzug
 
-§ 21. Die Gesundheitsdirektion sorgt für den Vollzug dieser Verordnung. Sie ist befugt, jederzeit unangemeldet Kontrollen und Inspektionen durchzuführen, Beweismittel zu erheben, nicht bewilligte
-Praxen zu schliessen sowie die Beseitigung unerlaubter Behandlungsmittel und rechtswidriger Auskündungen zu veranlassen.
+§ 28. Vorbehältlich abweichender Zuständigkeitsregelungen sind
+folgende Stellen für den Vollzug der Gesundheitsgesetzgebung zuständig:
+a. der Kantonsärztliche Dienst gegenüber Ärztinnen und Ärzten sowie
+gegenüber Chiropraktorinnen und Chiropraktoren,
+b. der Kantonszahnärztliche Dienst gegenüber Zahnärztinnen und
+Zahnärzten,
+c. die Kantonale Heilmittelkontrolle gegenüber Apothekerinnen
+und Apothekern,
+d. das Veterinäramt gegenüber Tierärztinnen und Tierärzten.
 
-Übergangsrecht
+8
 
-§ 22. Die Praxisbewilligungen von Ärztinnen und Ärzten, welche
-bei Inkrafttreten der Verordnung das 70. Altersjahr erreicht haben
-oder das 70. Altersjahr bis zum 31. Dezember 1998 erreicht haben werden, gelten bis 31. Dezember 2001 als verlängert.
+Verordnung über die universitären Medizinalberufe (MedBV)
+
+811.11
+
+§ 29. 1 Für die Erteilung von Berufsausübungs- und Betriebs- Gebühren
+bewilligungen sowie für Bescheinigungen werden folgende Gebühren
+erhoben:
+a. Fr. 1000 für erstmalige Bewilligungen der selbstständigen Tätigkeit
+und Fr. 250 für deren Erneuerungen,
+b. Fr. 80 für Bewilligungen für Vertretungen und für deren Verlängerungen,
+c. Fr. 400 für unbefristete Assistenzbewilligungen,
+d. Fr. 200 für befristete Assistenzbewilligungen sowie für Praktikumsbewilligungen und Fr. 80 für deren Verlängerungen,
+e. Fr. 1000 bis 10 000 für erstmalige Betriebsbewilligungen und Fr. 250
+bis 2500 für deren Erneuerungen,
+f. Fr. 100 bis 300 für Bescheinigungen.
+2 Innerhalb eines Gebührenrahmens wird die Gebühr nach Aufwand und nach der Bedeutung der Sache bestimmt.
+§ 30. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
+Strafa. sich durch eine zur Assistenz bewilligte universitäre Medizinal- bestimmungen
+person vertreten lässt, ohne dass diese über die erforderliche praktische Weiterbildung verfügt,
+b. gegen Einschränkungen und Auflagen nach § 5 Abs. 5 verstösst,
+c. Praktikantinnen und Praktikanten beschäftigt, ohne dass diese die
+Voraussetzungen nach § 7 erfüllen.
+2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
+3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
+4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+§ 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung Übergangsbereits unselbstständig tätig sind und deren Tätigkeit neu bewilli- bestimmungen
+gungspflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser
+Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
+2 Bis zur vollständigen Ablösung der altrechtlichen Studiengänge
+dürfen weiterhin auch Studierende in universitären Medizinalberufen
+mit eidgenössischem oder eidgenössisch anerkanntem Abschluss nach
+Absolvieren des zweiten klinischen Studienjahrs nach altem Curriculum für ein Praktikum nach § 7 beschäftigt werden.
+
+1. 7. 08 - 61
+
+9
+
+811.11
+
+Verordnung über die universitären Medizinalberufe (MedBV)
+
+3 Wer bei Inkrafttreten dieser Verordnung Inhaberin oder Inhaber
+eines Apothekerassistentendiploms nach alter Studienordnung ist
+oder wer vor Inkrafttreten dieser Verordnung zur Assistenz nach bisherigem Recht bewilligt worden ist, wird auf entsprechendes Gesuch
+weiterhin zur Assistenz bewilligt.
+4 Bekanntmachungen sind innert eines Jahres seit Inkrafttreten
+dieser Verordnung anzupassen.
+
+§ 32. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 Inkrafttreten
 
-§ 23. Diese Verordnung tritt am 1. Juni 1998 in Kraft. Auf den
-gleichen Zeitpunkt wird die Verordnung über die Ärzte vom 28. November 1963 aufgehoben.
-
 1
 
-OS 54, 578.
-810.1.
-3 Eingefügt durch RRB vom 6. Februar 2002 (OS 57, 169). In Kraft seit 1. Juni
-2002.
-4 Fassung gemäss RRB vom 6. Februar 2002 (OS 57, 169). In Kraft seit 1. Juni
-2002.
+OS 63, 248; Begründung siehe ABl 2008, 797.
+LS 810.1.
+3 SR 811.11.
+4 SR 812.212.21.
+5 SR 832.102.
 2
 
-6
+10
