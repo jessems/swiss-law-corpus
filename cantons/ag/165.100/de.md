@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.100"
 title: "Gesetz über die Grundzüge des Personalrechts"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/828/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/234"
 format: "pdf"
 ---
@@ -248,20 +248,32 @@ Anspruch auf Auskunft, Einsicht und Berichtigung im Rahmen der
 Datenschutzgesetzgebung. Die Daten dürfen nicht an Dritte oder an
 andere Behörden herausgegeben werden.
 4
-Der Regierungsrat erlässt Weisungen über den Umgang mit Personendaten.
-§ 15
-1
-Der Kanton schützt seine Mitarbeiterinnen und Mitarbeiter vor unge- Schutz vor
-rechtfertigten Angriffen und Ansprüchen, die im Zusammenhang mit ihrer ungerechtfertigte
-n Angriffen
-Aufgabenerfüllung gegen sie erhoben werden.
-2
-Der Regierungsrat regelt die Übernahme der Kosten für den Rechtsschutz, wenn sich zur Wahrung der Rechte der Mitarbeiterinnen und Mitarbeiter die Beschreitung des Rechtsweges als notwendig erweist.
+Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes
+über die Information der Öffentlichkeit, den Datenschutz und das
+Archivwesen (IDAG) vom 24. Oktober 2006 1). 2)
+
+1) SAR 150.700
+2) Fassung gemäss Ziff. II./5. des Gesetzes über die Information der Öffentlichkeit,
+
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 67).
+
 5
 
 165.100
 
+Schutz vor
+ungerechtfertigte
+n Angriffen
+
 Personalgesetz
+
+§ 15
+1
+Der Kanton schützt seine Mitarbeiterinnen und Mitarbeiter vor ungerechtfertigten Angriffen und Ansprüchen, die im Zusammenhang mit ihrer
+Aufgabenerfüllung gegen sie erhoben werden.
+2
+Der Regierungsrat regelt die Übernahme der Kosten für den Rechtsschutz, wenn sich zur Wahrung der Rechte der Mitarbeiterinnen und Mitarbeiter die Beschreitung des Rechtsweges als notwendig erweist.
 
 Lohn
 
@@ -270,13 +282,19 @@ Der Anspruch auf Lohn, Lohnfortzahlungen, Entschädigungen und Vorsorgeleistunge
 
 Arbeitszeugnis
 
+1
+
 Mitarbeiterinnenund Mitarbeitergespräch
 
 Betriebliche
 Bildung
 
+Einschränkung
+von verfassungsmässigen Rechten
+
+6
+
 § 17
-1
 Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis verlangen, das sich über Art und Dauer des Arbeitsverhältnisses sowie über
 Leistung und Verhalten ausspricht.
 2
@@ -299,18 +317,16 @@ Die betriebliche Bildung fördert nebst den funktionsbezogenen Fähigkeiten und 
 
 § 20
 1
-Einschränkung
 Wenn es deren Tätigkeit erfordert, kann der Regierungsrat für bestimmte
-von verfassungsmässigen Rechten Mitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abweichung vom Recht auf freien Wohnsitz ausnahmsweise eine Wohnsitzpflicht festlegen.
-2
-Soweit es zur Aufrechterhaltung der öffentlichen Ordnung oder lebenswichtiger Dienstleistungen geboten ist, kann der Regierungsrat das Streikrecht beschränken oder aufheben.
-
-6
+Mitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abwei-
 
 Personalgesetz
 
 165.100
 
+chung vom Recht auf freien Wohnsitz ausnahmsweise eine Wohnsitzpflicht festlegen.
+2
+Soweit es zur Aufrechterhaltung der öffentlichen Ordnung oder lebenswichtiger Dienstleistungen geboten ist, kann der Regierungsrat das Streikrecht beschränken oder aufheben.
 § 21
 1
 Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern für Schaden, Haftung des
@@ -345,13 +361,16 @@ Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende Missst
 1
 Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder Annahme von
 andere Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhält- Geschenken
-nis stehen oder stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
-2
-Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 
 7
 
 165.100
+
+Personalgesetz
+
+nis stehen oder stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
+2
+Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 
 Arbeitsund Freizeit;
 Betriebszeit
@@ -361,15 +380,9 @@ anderer Arbeit
 
 Nebenbeschäftigungen
 
-Öffentliche
-Ämter
-
 8
 
-Personalgesetz
-
 § 25
-1
 Der Regierungsrat regelt die Arbeitszeit, Ferien, Ruhe- und Freizeit der
 Mitarbeiterinnen und Mitarbeiter sowie die Betriebszeit.
 2
@@ -386,6 +399,8 @@ ist.
 4
 Vorbehalten bleiben die bundesrechtlichen Minimalbestimmungen zum
 Schutz der Arbeitnehmerinnen und Arbeitnehmer.
+1
+
 § 26
 Den Mitarbeiterinnen und Mitarbeitern kann vorübergehend eine ihren
 Fähigkeiten entsprechende, zumutbare Arbeit zugewiesen werden, auch
@@ -402,16 +417,17 @@ Beschäftigung beim Kanton mehr als ein Vollpensum ergibt oder
 c) dafür Arbeitszeit in Anspruch genommen wird.
 1
 
-§ 28
-1
-Die Bewerbung für ein öffentliches Amt bedarf der Bewilligung des zuständigen Departementes beziehungsweise des Obergerichtes beziehungsweise des zuständigen Organs der selbstständigen Anstalt.
-2
-Die Bewilligung wird verbunden mit einer Regelung bezüglich Inanspruchnahme von Arbeitszeit, Kompensation beanspruchter Arbeitszeit
-
 Personalgesetz
 
 165.100
 
+§ 28
+1
+Die Bewerbung für ein öffentliches Amt bedarf der Bewilligung des zu- Öffentliche
+ständigen Departementes beziehungsweise des Obergerichtes beziehungs- Ämter
+weise des zuständigen Organs der selbstständigen Anstalt.
+2
+Die Bewilligung wird verbunden mit einer Regelung bezüglich Inanspruchnahme von Arbeitszeit, Kompensation beanspruchter Arbeitszeit
 und Verwendung von Nebeneinnahmen. Der Regierungsrat erlässt hiezu
 Richtlinien.
 3
@@ -442,14 +458,6 @@ lich, den sie dem Kanton absichtlich oder grobfahrlässig zufügen.
 2
 Haben mehrere Personen den Schaden verursacht, werden die Ersatzansprüche nach Massgabe des Verschuldens anteilmässig geltend
 gemacht.
-3
-Auf eine Schadenersatzforderung kann verzichtet werden, insbesondere
-wenn diese die Mitarbeiterin oder den Mitarbeiter unverhältnismässig hart
-treffen würde.
-4
-Schadenersatzansprüche verjähren 5 Jahre nach der schädigenden
-Handlung. Wird der Anspruch aus einer strafbaren Handlung hergeleitet,
-gelten die strafrechtlichen Verjährungsfristen, sofern diese länger sind.
 
 1) SR 231.1
 
@@ -458,6 +466,15 @@ gelten die strafrechtlichen Verjährungsfristen, sofern diese länger sind.
 165.100
 
 Personalgesetz
+
+Auf eine Schadenersatzforderung kann verzichtet werden, insbesondere
+wenn diese die Mitarbeiterin oder den Mitarbeiter unverhältnismässig hart
+treffen würde.
+4
+Schadenersatzansprüche verjähren 5 Jahre nach der schädigenden
+Handlung. Wird der Anspruch aus einer strafbaren Handlung hergeleitet,
+gelten die strafrechtlichen Verjährungsfristen, sofern diese länger sind.
+3
 
 V. Abweichende oder zusätzliche Bestimmungen für
 Beamtinnen und Beamte
@@ -474,8 +491,6 @@ auf Gesuch
 Beendigung
 aus wichtigen
 Gründen
-
-Disziplinarmassnahmen
 
 10
 
@@ -503,9 +518,14 @@ Die Aufsichtsbehörde kann das Arbeitsverhältnis in folgenden Fällen vor
 Ablauf der Amtsperiode auflösen:
 a) mit Ansetzung einer Übergangsfrist bei Wegfall der Stelle,
 b) fristlos bei Vorliegen eines wichtigen Grundes gemäss Schweizerischem Obligationenrecht.
+
+Personalgesetz
+
+165.100
+
 § 36
 1
-Bei pflicht- oder vorschriftswidrigem Verhalten oder wenn eine vorausgegangene Mahnung erfolglos war, stehen der Aufsichtsbehörde folgende
+Bei pflicht- oder vorschriftswidrigem Verhalten oder wenn eine voraus- Disziplinargegangene Mahnung erfolglos war, stehen der Aufsichtsbehörde folgende massnahmen
 Disziplinarmassnahmen zur Verfügung:
 a) der Verweis,
 b) die Versetzung ins Provisorium und
@@ -513,15 +533,10 @@ c) die Entlassung aus dem Amt.
 2
 Mit den Disziplinarmassnahmen kann eine angemessene Lohnkürzung
 verbunden werden.
-
-Personalgesetz
-
-165.100
-
+3
 Ist ein Disziplinarverfahren eingeleitet, kann in schwerwiegenden Fällen
 während dessen Dauer eine vorsorgliche Sistierung in der Amtstätigkeit
 angeordnet werden.
-3
 
 VI. Rechtsschutz
 § 37 1)
@@ -547,13 +562,6 @@ Die Schlichtungskommission besteht aus mindestens einer unabhängigen, nicht bei
 und zwei weiteren Mitgliedern sowie zwei bis sechs Ersatzpersonen. Sie
 wird im Einvernehmen mit dem Obergericht und nach Anhörung der
 Personalverbände und der Arbeitgeber gewählt. Beide Geschlechter
-müssen genügend vertreten sein. Der Regierungsrat regelt das
-Verfahren. 5)
-§ 38 6)
-Gegen Verfügungen in Personal- und Lohnfragen kann nach durch- Verwaltungsgeführtem Schlichtungsverfahren beim Regierungsrat beziehungsweise internes
-Beschwerdebei der Verwaltungskommission des Obergerichtes Beschwerde geführt verfahren
-werden. Der Regierungsrat kann die Entscheidungskompetenz durch Verordnung an die Departemente delegieren.
-1
 
 1) Inkrafttreten: 1. November 2000
 2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
@@ -563,10 +571,6 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
 4) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
-5) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
-
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
-6) Inkrafttreten: 1. November 2000
 
 11
 
@@ -574,39 +578,64 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
 
 Personalgesetz
 
-Gegen den Entscheid der Behörde nach Absatz 1 stehen die Mittel des
-gerichtlichen Rechtsschutzes zur Verfügung.
-2
+müssen genügend vertreten sein. Der Regierungsrat regelt das
+Verfahren. 1)
+
+Verwaltungsinternes
+Beschwerdeverfahren
 
 Gerichtliche
 Klage
 
-§ 39 1)
+§ 38 2)
+1
+Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem Schlichtungsverfahren beim Regierungsrat beziehungsweise
+bei der Verwaltungskommission des Obergerichtes Beschwerde geführt
+werden. Der Regierungsrat kann die Entscheidungskompetenz durch Verordnung an die Departemente delegieren.
+2
+Gegen den Entscheid der Behörde nach Absatz 1 stehen die Mittel des
+gerichtlichen Rechtsschutzes zur Verfügung.
+§ 39 3)
 Das Rekursgericht in Personal- und Lohnfragen (Personalrekursgericht)
 beurteilt im Klageverfahren
 a) vertragliche Streitigkeiten aus dem Arbeitsverhältnis,
 b) Schadenersatzforderungen des Kantons gegen seine Mitarbeiterinnen
 und Mitarbeiter und dieser gegen den Kanton,
 c) Rückgriffsansprüche nach dem Verantwortlichkeitsgesetz vom
-21. Dezember 1939 2).
+21. Dezember 1939 4).
 
 Gerichtliche
 Beschwerde
 
-§ 40 3)
+§ 40 5)
 Gegen Entscheide über Verwaltungsbeschwerden nach § 38 kann innert
 20 Tagen nach Zustellung beim Personalrekursgericht Beschwerde erhoben werden.
 
 Verfahrenskosten
 
-§ 41 4)
-Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 5).
+§ 41 6)
+Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 7).
 
-Personalrekursgericht
+1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
-§ 42 6)
-Der Grosse Rat wählt das Personalrekursgericht. Es besteht aus einer
-Präsidentin oder einem Präsidenten, zwei Mitgliedern und zwei Ersatzpersonen.
+Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
+2) Inkrafttreten: 1. November 2000
+3) Inkrafttreten: 1. November 2000
+4) SAR 150.100
+5) Inkrafttreten: 1. November 2000
+6) Inkrafttreten: 1. November 2000
+7) SAR 271.100
+
+12
+
+Personalgesetz
+
+165.100
+
+§ 42 1)
+1
+Der Grosse Rat wählt das Personalrekursgericht. Es besteht aus einer PersonalPräsidentin oder einem Präsidenten, zwei Mitgliedern und zwei Ersatz- rekursgericht
+personen.
 2
 Für die Organisation und das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine abweichenden
 Vorschriften bestehen.
@@ -616,20 +645,6 @@ Person vertreten sein.
 4
 Die Entscheide des Rekursgerichts sind endgültig im Sinne der letzten
 kantonalen Instanz.
-1
-
-1) Inkrafttreten: 1. November 2000
-2) SAR 150.100
-3) Inkrafttreten: 1. November 2000
-4) Inkrafttreten: 1. November 2000
-5) SAR 271.100
-6) Inkrafttreten: 1. November 2000
-
-12
-
-Personalgesetz
-
-165.100
 
 VII. Mitwirkungsrechte
 § 43
@@ -649,26 +664,14 @@ Das Personal kann eine Personalkommission bilden, in der das Personal Personalde
 der selbstständigen Anstalten gleichmässig vertreten sein soll. Für die
 Zusammenarbeit zwischen Personalkommission und Kanton gelten die
 entsprechenden Bestimmungen des Bundesgesetzes über die Information
-und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 1) sinngemäss.
+und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 2) sinngemäss.
 2
 Die Personalkommission nimmt gegenüber dem Kanton die gemeinsamen Interessen der Mitarbeiterinnen und Mitarbeiter wahr. Besondere
 Mitwirkungsrechte stehen ihr in Fragen der Arbeitssicherheit und des
 Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art.
-335d–335g des Schweizerischen Obligationenrechts (Stand 1. Januar
-1998; vgl. Anhang) zu.
-3
-Grösse, Zusammensetzung und Wahlverfahren richten sich nach den
-Bestimmungen des Mitwirkungsgesetzes.
-§ 45
-1
-Der Regierungsrat anerkennt Personal- oder Berufsverbände, die einen Personalverbände
-erheblichen Teil des kantonalen Personals oder ihrer Berufsgruppe dauernd vertreten, als Verhandlungspartner in personalpolitischen Fragen.
-2
-Den Verbänden sind die gleichen Vernehmlassungsmöglichkeiten wie
-dem Personal (§ 43 Abs. 1) zu gewähren. Zudem sind sie vor wichtigen
-Veränderungen in der Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig zu informieren.
 
-1) SR 822.14
+1) Inkrafttreten: 1. November 2000
+2) SR 822.14
 
 13
 
@@ -676,8 +679,24 @@ Veränderungen in der Verwaltungsorganisation und bei grossen Stellenverschiebun
 
 Personalgesetz
 
-Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren berechtigt.
+335d–335g des Schweizerischen Obligationenrechts (Stand 1. Januar
+1998; vgl. Anhang) zu.
 3
+Grösse, Zusammensetzung und Wahlverfahren richten sich nach den
+Bestimmungen des Mitwirkungsgesetzes.
+
+Personalverbände
+
+§ 45
+1
+Der Regierungsrat anerkennt Personal- oder Berufsverbände, die einen
+erheblichen Teil des kantonalen Personals oder ihrer Berufsgruppe dauernd vertreten, als Verhandlungspartner in personalpolitischen Fragen.
+2
+Den Verbänden sind die gleichen Vernehmlassungsmöglichkeiten wie
+dem Personal (§ 43 Abs. 1) zu gewähren. Zudem sind sie vor wichtigen
+Veränderungen in der Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig zu informieren.
+3
+Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren berechtigt.
 
 VIII. Besondere Bestimmungen
 
@@ -689,12 +708,6 @@ Weitere
 diesem Gesetz
 unterstehende
 Personen
-
-Rechtsschutz
-für Personal von
-Gemeinden und
-anderen öffentlich-rechtlichen
-Körperschaften
 
 § 46
 1
@@ -713,20 +726,6 @@ Andere Mitarbeiterinnen und Mitarbeiter von Gemeinden oder anderen
 entlöhnt werden, unterstehen diesem Gesetz insoweit, als es zur
 Anwendung des Lohnrechts notwendig ist und nicht Spezialgesetze
 besondere Vorschriften enthalten. 1)
-§ 48
-Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis
-zwischen Gemeinden, Gemeindeverbänden oder anderen öffentlich-rechtlichen Körperschaften und ihren Mitarbeiterinnen und Mitarbeitern gelten
-die Bestimmungen über das gerichtliche Klage- und Beschwerdeverfahren
-gemäss §§ 39 und 40. Das Schlichtungsverfahren nach § 37 entfällt.
-2
-Die Frist für die Beschwerde an das Personalrekursgericht beträgt 20
-Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen
-Organs der Gemeinde beziehungsweise der Körperschaft.
-3
-Handelt es sich um Rechtsmittel gegen letztinstanzliche Entscheide von
-landeskirchlichen Behörden, gilt die Einschränkung der Überprüfungsbefugnis gemäss § 114 der Kantonsverfassung.
-1
-
 1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
@@ -736,6 +735,23 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
 Personalgesetz
 
 165.100
+
+§ 48
+1
+Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis Rechtsschutz
+Personal von
+zwischen Gemeinden, Gemeindeverbänden oder anderen öffentlich-recht- für
+Gemeinden und
+lichen Körperschaften und ihren Mitarbeiterinnen und Mitarbeitern gelten anderen öffentdie Bestimmungen über das gerichtliche Klage- und Beschwerdeverfahren lich-rechtlichen
+Körperschaften
+gemäss §§ 39 und 40. Das Schlichtungsverfahren nach § 37 entfällt.
+2
+Die Frist für die Beschwerde an das Personalrekursgericht beträgt 20
+Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen
+Organs der Gemeinde beziehungsweise der Körperschaft.
+3
+Handelt es sich um Rechtsmittel gegen letztinstanzliche Entscheide von
+landeskirchlichen Behörden, gilt die Einschränkung der Überprüfungsbefugnis gemäss § 114 der Kantonsverfassung.
 
 IX. Schluss- und Übergangsbestimmungen
 § 49
@@ -757,17 +773,6 @@ d) § 3 des Gesetzes über die Organisation der Kantonspolizei vom
 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
 2
 
-Text im betreffenden Erlass eingefügt.
-3
-Das Gerichtsorganisationsgesetz (Gesetz über die Organisation der
-ordentlichen richterlichen Behörden, GOG) vom 11. Dezember 1984 6)
-wird wie folgt geändert:
-
-Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom
-19. Dezember 1978 7) wird wie folgt geändert:
-4
-
 1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
@@ -776,12 +781,6 @@ Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
 3) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142;
 1997 S. 283; 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
 4) AGS Bd. 4 S. 260; Bd. 8 S. 196 (SAR 531.100)
-5) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
-S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120 (SAR
-271.100)
-6) AGS Bd. 12 S. 273; 1997 S. 352 (SAR 155.100)
-7) AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508;
-1997 S. 349 (SAR 171.100)
 
 15
 
@@ -790,7 +789,18 @@ S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120 (SAR
 Personalgesetz
 
 Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934 1) wird wie folgt geändert:
+Das Gerichtsorganisationsgesetz (Gesetz über die Organisation der
+ordentlichen richterlichen Behörden, GOG) vom 11. Dezember 1984 2)
+wird wie folgt geändert:
+3
+
+Text im betreffenden Erlass eingefügt.
+Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom
+19. Dezember 1978 3) wird wie folgt geändert:
+4
+
+Text im betreffenden Erlass eingefügt.
+Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934 4) wird wie folgt geändert:
 5
 
 Text im betreffenden Erlass eingefügt.
@@ -805,32 +815,27 @@ Rahmen des Vollzugs haben innerhalb von 6 Monaten zu erfolgen.
 Im Zeitpunkt des Inkrafttretens bestehende und nach diesem Gesetz
 nicht mehr vorgesehene Beamtenverhältnisse laufen am 31. März 2001
 aus. Sie werden auf den 1. April 2001 durch Anstellungsverhältnisse nach
-diesem Gesetz abgelöst. 2)
+diesem Gesetz abgelöst. 5)
 2
 Soweit die bestehenden durch neue Beamtenverhältnisse abgelöst werden, gilt zunächst für die bisherigen Amtsinhaberinnen und -inhaber eine
 Verlängerung der Amtsperiode bis 30. September 2001. Anschliessend
 beginnt die erste ordentliche Amtsperiode nach neuem Recht.
 3
-Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse werden vom neuen Recht nicht betroffen. 3)
+Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse werden vom neuen Recht nicht betroffen. 6)
 4
 Im Zeitpunkt des Inkrafttretens bestehende Anstellungsverhältnisse
-sowie andere besondere Arbeitsverhältnisse nach altem Recht sind spätestens bis 1. April 2001 durch Anstellungsverträge nach neuem Recht zu
-ersetzen. 4)
-5
-Für die Übergangszeit bis 30. September 2001 gelten für altrechtliche
-Beamtenverhältnisse die bisherigen §§ 1–17 und § 34 des Dekrets über
-das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 5).
+sowie andere besondere Arbeitsverhältnisse nach altem Recht sind spä-
 
-Angenommen in der Volksabstimmung vom 24. September 2000.
-Inkrafttreten: 1. April 2001
-1) AGS Bd. 2 S. 509; Bd. 13 S. 251; 1996 S. 327; 1998 S. 202 (SAR 673.100)
-2) Inkrafttreten: 1. November 2000
-3) Inkrafttreten: 1. November 2000
-4) Inkrafttreten: 1. November 2000
-5) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+5) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
 
-Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
-161.110)
+S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120 (SAR
+271.100)
+2) AGS Bd. 12 S. 273; 1997 S. 352 (SAR 155.100)
+3) AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508;
+1997 S. 349 (SAR 171.100)
+4) AGS Bd. 2 S. 509; Bd. 13 S. 251; 1996 S. 327; 1998 S. 202 (SAR 673.100)
+5) Inkrafttreten: 1. November 2000
+6) Inkrafttreten: 1. November 2000
 
 16
 
@@ -838,9 +843,24 @@ Personalgesetz
 
 165.100
 
+testens bis 1. April 2001 durch Anstellungsverträge nach neuem Recht zu
+ersetzen. 1)
+5
+Für die Übergangszeit bis 30. September 2001 gelten für altrechtliche
+Beamtenverhältnisse die bisherigen §§ 1–17 und § 34 des Dekrets über
+das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2).
+
+Angenommen in der Volksabstimmung vom 24. September 2000.
+Inkrafttreten: 1. April 2001
 §§ 1, 3, 6–8, 37–42, 50 Abs. 2 (Änderung von § 18 Abs. 3 und
 § 60 Ziff. 1 und 3 VRPG), 50 Abs. 3 (Änderung der §§ 40 und
 62 GOG) sowie 51 Abs. 1, 3 und 4: 1. November 2000
+
+1) Inkrafttreten: 1. November 2000
+2) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+
+Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
+161.110)
 
 17
 
