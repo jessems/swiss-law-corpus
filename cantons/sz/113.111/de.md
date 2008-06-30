@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "113.111"
 title: "Verordnung über die Ausstellung von Ausweisschriften"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/84406/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17086"
 format: "pdf-layout"
 ---
@@ -97,7 +97,7 @@ Der Ausweis wird auf dem vom Eidgenössischen Justiz- und Polizeidepartement vor
 
 ###### § 15[^20] Ausstellende Behörde
 
-Die kantonale Fremdenpolizei ist die einzige ausstellende Behörde für die Ausweise im Kanton Schwyz.
+Das Amt für Migration ist die einzige ausstellende Behörde für die Ausweise im Kanton Schwyz.
 
 ###### § 16[^21] Antragsverfahren
 
@@ -149,7 +149,7 @@ Die Bestätigung des Bürgerrechts, die der Schweizerbürger im Ausland zur Auss
 
 Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^32] Mit ihrem Inkrafttreten wird die Verordnung vom 11. März 1932[^33] über die Ausstellung von Ausweisschriften mit sämtlichen seitherigen Abänderungen[^34] aufgehoben.
 
-[^1]: GS 14-279 mit Änderungen vom 10. September 1970 (GS 15-792), vom 14. März 1977 (GS 16-825), vom 9. Juni 1981 (GS 17-320), vom 22. Dezember 1981 (GS 17-347), vom 23. GS 19-81) vom 15. Dezember 1998 (GS 19-351), vom 17. Dezember 2002 (Abl 2002 2130) und vom 12. November 2003 (Zivilstandsverordnung, Abl 2003 1837).
+[^1]: GS 14-279 mit Änderungen vom 10. September 1970 (GS 15-792), vom 14. März 1977 (GS 16-825), vom 9. Juni 1981 (GS 17-320), vom 22. Dezember 1981 (GS 17-347), vom 23. GS 19-81) vom 15. Dezember 1998 (GS 19-351), vom 17. Dezember 2002 (GS 20-354), vom 12. November 2003 (Zivilstandsverordnung, GS 20438) und vom 17. Juni 2008 (GS 22-22b).
 [^2]: Fassung vom 17. Dezember 2002.
 [^3]: SR 143.12.
 [^4]: SRSZ 111.110.
@@ -168,7 +168,7 @@ Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^32] Mit ihrem Inkraf
 [^17]: Fassung vom 17. Dezember 2002.
 [^18]: Fassung vom 17. Dezember 2002.
 [^19]: Fassung vom 17. Dezember 2002.
-[^20]: Fassung vom 17. Dezember 2002.
+[^20]: Fassung vom 17. Juni 2008.
 [^21]: Fassung vom 17. Dezember 2002.
 [^22]: Fassung vom 17. Dezember 2002.
 [^23]: Aufgehoben am 17. Dezember 2002.
@@ -180,6 +180,6 @@ Diese Verordnung tritt mit der Veröffentlichung in Kraft.[^32] Mit ihrem Inkraf
 [^29]: Fassung vom 17. Dezember 2002.
 [^30]: Aufgehoben am 17. Dezember 2002.
 [^31]: Bisheriger Titel IV. aufgehoben und neu nummeriert am 17. Dezember 2002.
-[^32]: Änderungen vom 9. Juni 1981 am 1. Juli 1981, vom 19. Dezember 1995 am 1. Januar 1996, vom 15. Dezember 1998 am 1. Januar 1999, vom 17. Dezember 2002 am 1. Januar 2003 (Abl 2002 2133) und vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838) in Kraft getreten.
+[^32]: Änderungen vom 9. Juni 1981 am 1. Juli 1981, vom 19. Dezember 1995 am 1. Januar 1996, vom 15. Dezember 1998 am 1. Januar 1999, vom 17. Dezember 2002 am 1. Januar 2003 (Abl 2002 2133), vom 12. November 2003 am 1. Januar 2004 (Abl 2003 1838) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1330) in Kraft getreten.
 [^33]: GS 11-94.
 [^34]: GS 13-523, 579 und 800 (Abl 1959 612).
