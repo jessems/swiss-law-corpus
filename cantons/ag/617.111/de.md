@@ -3,361 +3,243 @@ jurisdiction: "AG"
 number: "617.111"
 title: "Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/521/de"
+version: "2008-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/617.111/versions/659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/116"
-format: "pdf"
+format: "lexwork"
 ---
 
 617.111
 
-Verordnung
-über den Finanzhaushalt der Gemeinden
-und der Gemeindeverbände
+Verordnung<br>über den Finanzhaushalt der Gemeinden und der Gemeindeverbände
+
 (Finanzverordnung)
-Vom 9. Juli 1984
+
+Vom 09.07.1984 (Stand 01.07.2008)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 118 des Gemeindegesetzes vom 19. Dezember 1978 1), § 19
-des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 2),
-das Finanzdekret vom 17. März 1981 3), das Finanzausgleichsgesetz vom
-29. Juni 1983 4) sowie das Dekret über den Finanzausgleich vom 29. Mai
-1984 5),
+
+gestützt auf § 118 des Gemeindegesetzes vom 19. Dezember 1978[^1], § 19 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978[^2], das Finanzdekret vom 17. März 1981[^3], das Finanzausgleichsgesetz vom 29. Juni 1983[^4] sowie das Dekret über den Finanzausgleich vom 29. Mai 1984[^5],
+
 beschliesst:
-§ 1
-1
-Soweit Gemeindegelder nicht für die Finanzierung eigener Vorhaben Geldanlagen
-eingesetzt werden können, sind sie Ertrag bringend und sicher anzulegen.
-Über die Anlage entscheidet der Gemeinderat im Rahmen der
-nachfolgenden Bestimmungen.
-2
-Die Gemeindegelder sind so anzulegen, dass sie in der Regel einen
-Ertrag abwerfen, der mindestens dem landesüblichen Zins von Sparheftguthaben entspricht. Davon ausgenommen sind die Anlagen in Grundstücken.
-3
-Als sichere Anlage gelten:
-a) festverzinsliche Wertpapiere wie Depositen-, Spar- und Anlagehefte
-sowie Festgeldanlagen und Kassaobligationen von Geldinstituten, die
-dem eidgenössischen Bankengesetz unterstehen und öffentlich
-Rechnung ablegen;
 
-1) SAR 171.100
-2) SAR 171.200
-3) SAR 617.110
-4) SAR 615.100
-5) SAR 615.110
+###### § 1 Geldanlagen
 
-1
+<sup>1</sup> Soweit Gemeindegelder nicht für die Finanzierung eigener Vorhaben eingesetzt werden können, sind sie Ertrag bringend und sicher anzulegen. Über die Anlage entscheidet der Gemeinderat im Rahmen der nachfolgenden Bestimmungen.
 
-617.111
+<sup>2</sup> Die Gemeindegelder sind so anzulegen, dass sie in der Regel einen Ertrag abwerfen, der mindestens dem landesüblichen Zins von Sparheftguthaben entspricht. Davon ausgenommen sind die Anlagen in Grundstücken.
 
-Finanzverordnung
+<sup>3</sup> Als sichere Anlage gelten:
 
-b)
+- a) festverzinsliche Wertpapiere wie Depositen-, Spar- und Anlagehefte sowie Festgeldanlagen und Kassaobligationen von Geldinstituten, die dem eidgenössischen Bankengesetz unterstehen und öffentlich Rechnung ablegen;
+- b) Obligationen des Bundes, der Kantone und Gemeinden, von Kraftwerkunternehmungen in der Schweiz sowie Anleihensobligationen der Emissionszentralen der Schweizer Städte und Gemeinden;
+- c) Darlehen an andere Gemeinden des Kantons Aargau, an den Kanton Aargau oder an eigene Anstalten mit einer Laufzeit bis zu zehn Jahren;
+- d) Grundpfanddarlehen auf Wohnbauten in der eigenen Gemeinde bis zu zwei Drittel des Realwertes;
+- e) Grundstücke in aargauischen Gemeinden.
 
-Obligationen des Bundes, der Kantone und Gemeinden, von Kraftwerkunternehmungen in der Schweiz sowie Anleihensobligationen
-der Emissionszentralen der Schweizer Städte und Gemeinden;
-c) Darlehen an andere Gemeinden des Kantons Aargau, an den Kanton
-Aargau oder an eigene Anstalten mit einer Laufzeit bis zu zehn
-Jahren;
-d) Grundpfanddarlehen auf Wohnbauten in der eigenen Gemeinde bis
-zu zwei Drittel des Realwertes;
-e) Grundstücke in aargauischen Gemeinden.
-4
-Weitere Anlagen sind im Einvernehmen mit dem Departement Volkswirtschaft und Inneres gestattet. Für solche Anlagen übernimmt der Kanton keine Verpflichtungen. 1)
+<sup>4</sup> Weitere Anlagen sind im Einvernehmen mit dem Departement Volkswirtschaft und Inneres gestattet. Für solche Anlagen übernimmt der Kanton keine Verpflichtungen. \*
 
-Abschreibungsmethode
+###### § 2 Abschreibungsmethode
 
-§ 2
-Die Einwohner- und Ortsbürgergemeinden schreiben vom massgebenden
-Restbuchwert des Verwaltungsvermögens ab.
-2
-Der massgebende Restbuchwert des Verwaltungsvermögens errechnet
-sich wie folgt: Verwaltungsvermögen zu Beginn des Rechnungsjahres
-zuzüglich Investitionsausgaben abzüglich Investitionseinnahmen des
-Rechnungsjahres vermindert um das Eigenkapital, die passivierten
-Abschreibungen und die von der Gemeinde beschlossenen Einlagen in
-Spezialfonds. Darlehen und Beteiligungen im Rahmen der öffentlichen
-Aufgabenerfüllung werden in der Regel nicht abgeschrieben.
-3
-Sind über die vorgeschriebene Abschreibung hinaus noch Mittel verfügbar, sind diese vorab zu zusätzlichen Abschreibungen auf dem Bilanzfehlbetrag zu verwenden. Sind weitere Mittel verfügbar, sind zusätzliche
-Abschreibungen mindestens im Ausmass des budgetierten Betrages vorzunehmen. Darüber hinaus können Reserven als Eigenkapital gebildet
-werden.
-4
-Die Eigenwirtschaftsbetriebe schreiben von den jährlichen Nettoinvestitionsquoten oder vom Restbuchwert ab. Die Abschreibungsmethode
-wird für alle kommunalen Betriebe einheitlich vom Gemeinderat
-bestimmt. Die Änderung der Abschreibungsmethode bedarf der Zustimmung des Departements Volkswirtschaft und Inneres. 2)
-1
+<sup>1</sup> Die Einwohner- und Ortsbürgergemeinden schreiben vom massgebenden Restbuchwert des Verwaltungsvermögens ab.
 
-1) Fassung
+<sup>2</sup> Der massgebende Restbuchwert des Verwaltungsvermögens errechnet sich wie folgt: Verwaltungsvermögen zu Beginn des Rechnungsjahres zuzüglich Investitionsausgaben abzüglich Investitionseinnahmen des Rechnungsjahres vermindert um das Eigenkapital, die passivierten Abschreibungen und die von der Gemeinde beschlossenen Einlagen in Spezialfonds. Darlehen und Beteiligungen im Rahmen der öffentlichen Aufgabenerfüllung werden in der Regel nicht abgeschrieben.
 
-gemäss Ziffer 24 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 762).
-2) Fassung gemäss Ziffer 24 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 762).
+<sup>3</sup> Sind über die vorgeschriebene Abschreibung hinaus noch Mittel verfügbar, sind diese vorab zu zusätzlichen Abschreibungen auf dem Bilanzfehlbetrag zu verwenden. Sind weitere Mittel verfügbar, sind zusätzliche Abschreibungen mindestens im Ausmass des budgetierten Betrages vorzunehmen. Darüber hinaus können Reserven als Eigenkapital gebildet werden.
 
-2
+<sup>4</sup> Die Eigenwirtschaftsbetriebe schreiben von den jährlichen Nettoinvestitionsquoten oder vom Restbuchwert ab. Die Abschreibungsmethode wird für alle kommunalen Betriebe einheitlich vom Gemeinderat bestimmt. Die Änderung der Abschreibungsmethode bedarf der Zustimmung des Departements Volkswirtschaft und Inneres. \*
 
-617.111
+###### § 3 \* Abschreibungssätze, Kapitaldienst
 
-Finanzverordnung
+<sup>1</sup> Die vorgeschriebenen Abschreibungen betragen 10 % vom massgebenden Restbuchwert des Verwaltungsvermögens Ende Jahr und 20 % des Bilanzfehlbetrages anfangs Jahr.
 
-§ 3 1)
-1
-Die vorgeschriebenen Abschreibungen betragen 10 % vom massgeben- AbschreibungsKapitalden Restbuchwert des Verwaltungsvermögens Ende Jahr und 20 % des sätze,
-dienst 1)
-Bilanzfehlbetrages anfangs Jahr.
-2
-Als angemessene Amortisation der Schulden gemäss § 87 Abs. 2 des
-Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 2) gelten für eine erforderliche Selbstfinanzierung die vorgeschriebenen Abschreibungen. Als Verzinsung gelten die Nettozinsen.
-3
-… 3)
-§ 4 4)
-§ 5
-1
-Die Bestandesrechnung gliedert sich in Kontenklassen, Bilanzabtei- Bestandesrechnung
-lungen, Kontengruppen, Sammelkonten und Einzelkonten.
-2
-Die Bestandesrechnung gliedert sich wie folgt:
-Kontenklassen:
+<sup>2</sup> Als angemessene Amortisation der Schulden gemäss § 87 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^6] gelten für eine erforderliche Selbstfinanzierung die vorgeschriebenen Abschreibungen. Als Verzinsung gelten die Nettozinsen.
 
-AKTIVEN
+<sup>3</sup> … \*
 
-PASSIVEN
+###### § 4 \* …
 
-Bilanzabteilungen:
+###### § 5 Bestandesrechnung
 
-Finanzvermögen
-Fremdkapital
-Verwaltungsvermögen
-Spezialfinanzierungen
-Spezialfinanzierungen
-(Vorschüsse)
-(Verpflichtungen)
-Bilanzfehlbetrag
-Eigenkapital
-3
-Die Kontengruppen, Sammelkonten und Einzelkonten werden vom
-Departement Volkswirtschaft und Inneres im Detail-Kontenplan
-bestimmt. 5)
-4
-Im Anhang zur Bilanz sind aufzuführen: 6)
+<sup>1</sup> Die Bestandesrechnung gliedert sich in Kontenklassen, Bilanzabteilungen, Kontengruppen, Sammelkonten und Einzelkonten.
 
-1) Fassung gemäss Verordnung vom 22. September 1993, in Kraft seit 1. Januar
+<sup>2</sup> Die Bestandesrechnung gliedert sich wie folgt:
 
-1994 (AGS Bd. 14 S. 474).
-2) SAR 171.100
-3) Aufgehoben durch Verordnung vom 16. November 2005, in Kraft seit 1. Januar
+- a) Bilanzabteilungen der Kontenklasse AKTIVEN:
+  -  Finanzvermögen
+  -  Verwaltungsvermögen
+  -  Spezialfinanzierungen (Vorschüsse)
+  -  Bilanzfehlbetrag
+- b) Bilanzabteilungen der Kontenklasse PASSIVEN:
+  -  Fremdkapital
+  -  Spezialfinanzierungen (Verpflichtungen)
+  -  Eigenkapital
 
-2006 (AGS 2005 S. 712).
-4) Aufgehoben durch Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+<sup>3</sup> Die Kontengruppen, Sammelkonten und Einzelkonten werden vom Departement Volkswirtschaft und Inneres im Detail-Kontenplan bestimmt. \*
 
-2008 (AGS 2007 S. 531).
-gemäss Ziffer 24 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 762).
-6) Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Juli 2008
-(AGS 2007 S. 531).
-5) Fassung
+<sup>4</sup> Im Anhang zur Bilanz sind aufzuführen: \*
 
-3
+- a) Eventualverpflichtungen wie Bürgschaften oder Sicherheitsleistungen und Defizitgarantien gegenüber Gemeindeverbänden, öffentlich rechtlichen Körperschaften und Dritten,
+- b) nicht bilanzierte Leasingverbindlichkeiten,
+- c) Eventualguthaben,
+- d) Anmerkungen zur Bewertung von Aktiv- und Passivkonten
 
-617.111
+###### § 6 Liegenschaften
 
-Finanzverordnung
+<sup>1</sup> Liegenschaften des Finanzvermögens sind Grundstücke und darauf errichtete Bauten und Anlagen (Art. 655 ZGB), die als Kapitalanlage oder im Rahmen der Bodenpolitik der Gemeinde für einen allfälligen Wiederverkauf erworben werden (Förderung des Wohnungsbaus, Industrieansiedlung, Realersatz), sowie der vorsorgliche Landerwerb und Grundstücke, die im Baurecht für nicht öffentliche Zwecke genutzt werden.
 
-a)
+<sup>2</sup> Zum Verwaltungsvermögen gehören:
 
-b)
-c)
-d)
+- a) Grundstücke, die mit Bauten und Anlagen für öffentliche Zwecke überbaut sind,
+- b) Grundstücke in der Zone für öffentliche Bauten und Anlagen,
+- c) Grundstücke in der Grünzone,
+- d) Waldungen und dem Forstbetrieb dienende Gebäude und Anlagen.
 
-Liegenschaften
+<sup>3</sup> Liegenschaften des Finanzvermögens werden zu Verwaltungsvermögen im Zeitpunkt der Erlangung der Rechtskraft eines Überbauungsbeschlusses mit Verwaltungsliegenschaften oder der Umteilung in die Zone für öffentliche Bauten und Anlagen oder in die Grünzone.
 
-Investitionsbegriff
-a) Ausgaben
+<sup>4</sup> Liegenschaften des Verwaltungsvermögens, die nicht mehr der öffentlichen Aufgabenerfüllung dienen, sind dem Finanzvermögen zuzuteilen.
 
-4
+###### § 7 Investitionsbegriff a) Ausgaben
 
-Eventualverpflichtungen wie Bürgschaften oder Sicherheitsleistungen und Defizitgarantien gegenüber Gemeindeverbänden, öffentlich rechtlichen Körperschaften und Dritten,
-nicht bilanzierte Leasingverbindlichkeiten,
-Eventualguthaben,
-Anmerkungen zur Bewertung von Aktiv- und Passivkonten
+<sup>1</sup> Investitionen sind Ausgaben für den Erwerb, die Erstellung und die Verbesserung dauerhafter Vermögenswerte, die zum Verwaltungsvermögen gehören, insbesondere Ausgaben für bauliche Eigeninvestitionen, Investitionsbeiträge an Dritte, die Anschaffung von Mobilien, Entschädigungen für materielle Enteignungen, die Gewährung von Darlehen und der Erwerb von Beteiligungen im Rahmen der öffentlichen Aufgabenerfüllung sowie die Übertragung von Liegenschaften des Finanzvermögens ins Verwaltungsvermögen.
 
-§ 6
-Liegenschaften des Finanzvermögens sind Grundstücke und darauf
-errichtete Bauten und Anlagen (Art. 655 ZGB), die als Kapitalanlage oder
-im Rahmen der Bodenpolitik der Gemeinde für einen allfälligen
-Wiederverkauf erworben werden (Förderung des Wohnungsbaus, Industrieansiedlung, Realersatz), sowie der vorsorgliche Landerwerb und
-Grundstücke, die im Baurecht für nicht öffentliche Zwecke genutzt
-werden.
-2
-Zum Verwaltungsvermögen gehören:
-a) Grundstücke, die mit Bauten und Anlagen für öffentliche Zwecke
-überbaut sind,
-b) Grundstücke in der Zone für öffentliche Bauten und Anlagen,
-c) Grundstücke in der Grünzone,
-d) Waldungen und dem Forstbetrieb dienende Gebäude und Anlagen.
-3
-Liegenschaften des Finanzvermögens werden zu Verwaltungsvermögen
-im Zeitpunkt der Erlangung der Rechtskraft eines Überbauungsbeschlusses mit Verwaltungsliegenschaften oder der Umteilung in die Zone für
-öffentliche Bauten und Anlagen oder in die Grünzone.
-4
-Liegenschaften des Verwaltungsvermögens, die nicht mehr der öffentlichen Aufgabenerfüllung dienen, sind dem Finanzvermögen zuzuteilen.
-1
+<sup>2</sup> Folgende Ausgaben fallen unter den Investitionsbegriff, sofern die Bruttokosten pro Einzelprojekt Fr. 10'000.– oder 1 % der budgetierten Gemeindesteuererträge bzw. Fr. 100'000.– übersteigen: \*
 
-§ 7
-1
-Investitionen sind Ausgaben für den Erwerb, die Erstellung und die
-Verbesserung dauerhafter Vermögenswerte, die zum Verwaltungsvermögen gehören, insbesondere Ausgaben für bauliche Eigeninvestitionen,
-Investitionsbeiträge an Dritte, die Anschaffung von Mobilien, Entschädigungen für materielle Enteignungen, die Gewährung von Darlehen und
-der Erwerb von Beteiligungen im Rahmen der öffentlichen Aufgabenerfüllung sowie die Übertragung von Liegenschaften des Finanzvermögens ins Verwaltungsvermögen.
-2
-Folgende Ausgaben fallen unter den Investitionsbegriff, sofern die
-Bruttokosten pro Einzelprojekt Fr. 10'000.– oder 1 % der budgetierten
-Gemeindesteuererträge bzw. Fr. 100'000.– übersteigen:
-a) Bauliche Eigeninvestitionen;
-b) Anschaffung von Mobilien;
+- a) Bauliche Eigeninvestitionen;
+- b) Anschaffung von Mobilien;
+- c) Kosten für Planprojekte;
+- d) Instandstellungs- und Unterhaltskosten an Sachgütern.
 
-Finanzverordnung
+<sup>3</sup> Investitions- und andere Beiträge werden der Investitionsrechnung belastet, sofern sie zusammen die Investitionslimite des beitragsempfangenden Dritten übersteigen. \*
 
-617.111
+<sup>4</sup> Die Anschaffung von Messgeräten in den kommunalen Versorgungsbetrieben fällt unter den Investitionsbegriff, wenn die Ausgaben im Jahr mehr als 5 % der Verbrauchsgebühren betragen.
 
-c) Kosten für Planprojekte;
-d) Instandstellungs- und Unterhaltskosten an Sachgütern. 1)
-3
-Investitions- und andere Beiträge werden der Investitionsrechnung
-belastet, sofern sie zusammen die Investitionslimite des beitragsempfangenden Dritten übersteigen. 1)
-4
-Die Anschaffung von Messgeräten in den kommunalen Versorgungsbetrieben fällt unter den Investitionsbegriff, wenn die Ausgaben im Jahr
-mehr als 5 % der Verbrauchsgebühren betragen.
-5
-Liegen die Ausgaben unter den vorstehenden Limiten, sind sie als Aufwand zu verbuchen. 2)
-6
-Die Höchst- und Mindestlimiten gemäss Absatz 2 entsprechen dem Landesindex für Konsumentenpreise von 100 Punkten im Dezember 1982.
-Der Indexstand vom Monat Mai gilt für die Festsetzung der Limiten des
-kommenden Jahres. Sie sind auf die nächsten 1'000 Franken aufzurunden. 2)
-§ 8
-b) Einnahmen
-Unter den Investitionsbegriff fallen folgende Einnahmen:
-a) Nutzungsabgaben und Vorteilsentgelte wie Anschlussgebühren, Klär, Bau-, Perimeter- und andere Grundeigentümerbeiträge;
-b) Rückerstattungen für Hoch- und Tiefbauten;
-c) Rückzahlung früher geleisteter Investitionsbeiträge;
-d) Bundes-, Kantons- und andere Beiträge an Investitionen sowie freiwillige Zuwendungen, sofern sie die in § 7 Abs. 2 genannten Limiten
-übersteigen;
-e) Übertragungen von Liegenschaften des Verwaltungsvermögens ins
-Finanzvermögen.
-§ 9
-1
-Liegenschaftskäufe des Finanzvermögens und Erschliessungsausgaben Ausnahmen
-Investitionsauf solchen Grundstücken sind in der Bestandesrechnung zu verbuchen. 3) vom
-begriff
-2
-Zahlungen der Einwohnergemeinden an öffentlich-rechtliche Pensionsversicherungen zur Ausfinanzierung von Unterdeckungen sowie zur
-Finanzierung von Besitzstandansprüchen ihrer Versicherten beim Wech-
+<sup>5</sup> Liegen die Ausgaben unter den vorstehenden Limiten, sind sie als Aufwand zu verbuchen. \*
 
-1) Fassung gemäss Verordnung vom 22. September 1993, in Kraft seit 1. Januar
+<sup>6</sup> Die Höchst- und Mindestlimiten gemäss Absatz 2 entsprechen dem Landesindex für Konsumentenpreise von 100 Punkten im Dezember 1982. Der Indexstand vom Monat Mai gilt für die Festsetzung der Limiten des kommenden Jahres. Sie sind auf die nächsten 1'000 Franken aufzurunden. \*
 
-1994 (AGS Bd. 14 S. 474).
-2) Eingefügt durch Verordnung vom 22. September 1993, in Kraft seit 1. Januar
+###### § 8 b) Einnahmen
 
-1994 (AGS Bd. 14 S. 474).
-3) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Juli 2008
+<sup>1</sup> Unter den Investitionsbegriff fallen folgende Einnahmen:
 
-(AGS 2007 S. 531).
+- a) Nutzungsabgaben und Vorteilsentgelte wie Anschlussgebühren, Klär-, Bau-, Perimeter- und andere Grundeigentümerbeiträge;
+- b) Rückerstattungen für Hoch- und Tiefbauten;
+- c) Rückzahlung früher geleisteter Investitionsbeiträge;
+- d) Bundes-, Kantons- und andere Beiträge an Investitionen sowie freiwillige Zuwendungen, sofern sie die in § 7 Abs. 2 genannten Limiten übersteigen;
+- e) Übertragungen von Liegenschaften des Verwaltungsvermögens ins Finanzvermögen.
 
-5
+###### § 9 Ausnahmen vom Investitionsbegriff
 
-617.111
+<sup>1</sup> Liegenschaftskäufe des Finanzvermögens und Erschliessungsausgaben auf solchen Grundstücken sind in der Bestandesrechnung zu verbuchen. \*
 
-Finanzverordnung
+<sup>2</sup> Zahlungen der Einwohnergemeinden an öffentlich-rechtliche Pensionsversicherungen zur Ausfinanzierung von Unterdeckungen sowie zur Finanzierung von Besitzstandansprüchen ihrer Versicherten beim Wechsel vom Leistungs- zum Beitragsprimat sind in der Investitionsrechnung zu verbuchen. \*
 
-sel vom Leistungs- zum Beitragsprimat sind in der Investitionsrechnung
-zu verbuchen. 1)
+###### § 10 Getrennte Verbuchung
 
-Getrennte
-Verbuchung
+<sup>1</sup> Die laufenden Ausgaben und Einnahmen (Aufwand und Ertrag) sind von den Investitionsausgaben und Investitionseinnahmen getrennt zu verbuchen.
 
-Voranschlagskredite
+###### § 11 \* Voranschlagskredite
 
-Abstimmung
-über Voranschlag
-und Rechnung
+<sup>1</sup> Ausgaben für die Erfüllung von bestehenden Aufgaben dürfen mit dem Voranschlag bewilligt werden, wenn sie im gleichen Rechnungsjahr abgerechnet werden können und 2 % der budgetierten Gemeindesteuererträge nicht übersteigen.
 
-Zahlungskredite
+<sup>2</sup> Andere Ausgaben dürfen mit dem Voranschlag nur bewilligt werden, wenn sie Fr. 1'000.– oder 0,2 % der budgetierten Gemeindesteuererträge nicht übersteigen.
 
-§ 10
-Die laufenden Ausgaben und Einnahmen (Aufwand und Ertrag) sind von
-den Investitionsausgaben und Investitionseinnahmen getrennt zu verbuchen.
-§ 11 2)
-1
-Ausgaben für die Erfüllung von bestehenden Aufgaben dürfen mit dem
-Voranschlag bewilligt werden, wenn sie im gleichen Rechnungsjahr
-abgerechnet werden können und 2 % der budgetierten Gemeindesteuererträge nicht übersteigen.
-2
-Andere Ausgaben dürfen mit dem Voranschlag nur bewilligt werden,
-wenn sie Fr. 1'000.– oder 0,2 % der budgetierten Gemeindesteuererträge
-nicht übersteigen.
-3
-Voranschlagskredite verfallen Ende Rechnungsjahr.
-4
-Beträge, die diese Limiten übersteigen, bedürfen eines Verpflichtungskredites.
-§ 12
-1
-Das zuständige Organ berät und beschliesst über den Voranschlag der
-Verwaltungsrechnung und bewilligt die Zahlungskredite der laufenden
-und investiven Ausgaben.
-2
-Das zuständige Organ genehmigt die Verwaltungsrechnung und die
-Bestandesrechnung.
-§ 13
-Zahlungskredite sind die im Voranschlag bewilligten Jahreskredite für
-laufende und investive Ausgaben.
-2
-Zahlungskredite dürfen nur so weit in Anspruch genommen werden, als
-es für die öffentliche Aufgabenerfüllung unbedingt erforderlich ist.
-3
-Der Gemeinderat ist ermächtigt, Zahlungskredite für Investitionsausgaben im Rahmen des Verpflichtungskredites zu erhöhen.
-1
+<sup>3</sup> Voranschlagskredite verfallen Ende Rechnungsjahr.
 
-1) Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Juli 2008
+<sup>4</sup> Beträge, die diese Limiten übersteigen, bedürfen eines Verpflichtungskredites.
 
-(AGS 2007 S. 531).
-2) Fassung gemäss Verordnung vom 22. September 1993, in Kraft seit 1. Januar
+###### § 12 Abstimmung über Voranschlag und Rechnung
 
-1994 (AGS Bd. 14 S. 474).
+<sup>1</sup> Das zuständige Organ berät und beschliesst über den Voranschlag der Verwaltungsrechnung und bewilligt die Zahlungskredite der laufenden und investiven Ausgaben.
 
-6
+<sup>2</sup> Das zuständige Organ genehmigt die Verwaltungsrechnung und die Bestandesrechnung.
 
-Finanzverordnung
+###### § 13 Zahlungskredite
 
-617.111
+<sup>1</sup> Zahlungskredite sind die im Voranschlag bewilligten Jahreskredite für laufende und investive Ausgaben.
 
-§ 14
-Kreditabrechnungen sind für jene Ausgaben zu erstellen, deren Rech- Kreditnungsverkehr sich über mehrere Jahre erstreckt und die unter den Inves- abrechnungen
-titionsbegriff fallen.
-§ 14a 1)
-1
-Die Datensätze zum Budget sind bis zum 31. Dezember des Vorjahres an Übermittlung der
-Statistikdaten
-das Departement Volkswirtschaft und Inneres zu übermitteln.
-2
-Die Datensätze zum Rechnungsabschluss sind bis zum 20. März des
-Folgejahres dem Departement Volkswirtschaft und Inneres zu übermitteln.
-§ 15
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Schlussbestimmungen
-am 1. Juli 1984 in Kraft.
-2
-Die Vorschriften über den Investitionsbegriff sind ab Rechnungsjahr
-1985 anzuwenden.
-3
-Die Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 6. Juli 1981 2) ist aufgehoben.
+<sup>2</sup> Zahlungskredite dürfen nur so weit in Anspruch genommen werden, als es für die öffentliche Aufgabenerfüllung unbedingt erforderlich ist.
 
-1) Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Juli 2008
+<sup>3</sup> Der Gemeinderat ist ermächtigt, Zahlungskredite für Investitionsausgaben im Rahmen des Verpflichtungskredites zu erhöhen.
 
-(AGS 2007 S. 531).
-2) AGS Bd. 10 S. 409
+###### § 14 Kreditabrechnungen
 
-7
+<sup>1</sup> Kreditabrechnungen sind für jene Ausgaben zu erstellen, deren Rechnungsverkehr sich über mehrere Jahre erstreckt und die unter den Investitionsbegriff fallen.
+
+###### § 14a \* Übermittlung der Statistikdaten
+
+<sup>1</sup> Die Datensätze zum Budget sind bis zum 31. Dezember des Vorjahres an das Departement Volkswirtschaft und Inneres zu übermitteln.
+
+<sup>2</sup> Die Datensätze zum Rechnungsabschluss sind bis zum 20. März des Folgejahres dem Departement Volkswirtschaft und Inneres zu übermitteln.
+
+###### § 15 Schlussbestimmungen
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 1984 in Kraft.
+
+<sup>2</sup> Die Vorschriften über den Investitionsbegriff sind ab Rechnungsjahr 1985 anzuwenden.
+
+<sup>3</sup> Die Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 6. Juli 1981[^7] ist aufgehoben.
+
+Aarau, den 9. Juli 1984
+
+Regierungsrat Aargau
+
+Landammann
+
+Lareida
+
+Staatsschreiber
+
+Sieber
+
+Bd. 11 S. 337
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 09.07.1984 | 01.07.1984 | Erlass | Erstfassung | Bd. 11 S. 337 |
+| 22.09.1993 | 01.01.1994 | § 3 | totalrevidiert | Bd. 14 S. 474 |
+| 22.09.1993 | 01.01.1994 | § 7 Abs. 2 | geändert | Bd. 14 S. 474 |
+| 22.09.1993 | 01.01.1994 | § 7 Abs. 3 | geändert | Bd. 14 S. 474 |
+| 22.09.1993 | 01.01.1994 | § 7 Abs. 5 | eingefügt | Bd. 14 S. 474 |
+| 22.09.1993 | 01.01.1994 | § 7 Abs. 6 | eingefügt | Bd. 14 S. 474 |
+| 22.09.1993 | 01.01.1994 | § 11 | totalrevidiert | Bd. 14 S. 474 |
+| 16.11.2005 | 01.01.2006 | § 3 Abs. 3 | aufgehoben | 2005 S. 712 |
+| 23.11.2005 | 01.01.2006 | § 1 Abs. 4 | geändert | 2005 S. 762 |
+| 23.11.2005 | 01.01.2006 | § 2 Abs. 4 | geändert | 2005 S. 762 |
+| 23.11.2005 | 01.01.2006 | § 5 Abs. 3 | geändert | 2005 S. 762 |
+| 14.11.2007 | 01.01.2008 | § 4 | aufgehoben | 2007 S. 531 |
+| 14.11.2007 | 01.07.2008 | § 5 Abs. 4 | eingefügt | 2007 S. 531 |
+| 14.11.2007 | 01.07.2008 | § 9 Abs. 1 | geändert | 2007 S. 531 |
+| 14.11.2007 | 01.07.2008 | § 9 Abs. 2 | eingefügt | 2007 S. 531 |
+| 14.11.2007 | 01.07.2008 | § 14a | eingefügt | 2007 S. 531 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.07.1984 | 01.07.1984 | Erstfassung | Bd. 11 S. 337 |
+| § 1 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 762 |
+| § 2 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 762 |
+| § 3 | 22.09.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 474 |
+| § 3 Abs. 3 | 16.11.2005 | 01.01.2006 | aufgehoben | 2005 S. 712 |
+| § 4 | 14.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 531 |
+| § 5 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 762 |
+| § 5 Abs. 4 | 14.11.2007 | 01.07.2008 | eingefügt | 2007 S. 531 |
+| § 7 Abs. 2 | 22.09.1993 | 01.01.1994 | geändert | Bd. 14 S. 474 |
+| § 7 Abs. 3 | 22.09.1993 | 01.01.1994 | geändert | Bd. 14 S. 474 |
+| § 7 Abs. 5 | 22.09.1993 | 01.01.1994 | eingefügt | Bd. 14 S. 474 |
+| § 7 Abs. 6 | 22.09.1993 | 01.01.1994 | eingefügt | Bd. 14 S. 474 |
+| § 9 Abs. 1 | 14.11.2007 | 01.07.2008 | geändert | 2007 S. 531 |
+| § 9 Abs. 2 | 14.11.2007 | 01.07.2008 | eingefügt | 2007 S. 531 |
+| § 11 | 22.09.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 474 |
+| § 14a | 14.11.2007 | 01.07.2008 | eingefügt | 2007 S. 531 |
+
+[^1]: SAR 171.100
+[^2]: SAR 171.200
+[^3]: SAR 617.110
+[^4]: SAR 615.100
+[^5]: SAR 615.110
+[^6]: SAR 171.100
+[^7]: AGS Bd. 10 S. 409
