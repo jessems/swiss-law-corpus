@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/126815/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/126818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Bedarf Personen und Organe für Spezialaufgaben ein.8
 tierseuchenpolizeilichen Organe die Tierseuchengesetzgebung. Es
 kann den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -inspektoren Weisungen erteilen.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 1
 
@@ -136,7 +136,7 @@ nur in gereinigten und desinfizierten Tiertransportfahrzeugen erfolgen.
 det werden, sofern die Alptierhalterin oder der Alptierhalter auf dem und Tierlisten
 Dokument bestätigt, dass
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 3
 
@@ -226,7 +226,7 @@ oder für einzelne Seuchen generell, ob auch die Kosten für die Untersuchung vo
 zur Untersuchung auf Tierseuchenerreger einzusenden sind, soweit es
 die Kosten der Untersuchungen trägt.
 
-1. 4. 08 - 60
+1. 7. 08 - 61
 
 5
 
@@ -277,11 +277,9 @@ Paarhufer, ausgenommen Zootiere
 Fr. –.40
 7. Für Bienen, pro Volk
 Fr. 1.—
-2 Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
-3 Berechnungsgrundlage für Klauentiere bildet die Stückzahl am
-Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere
-halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes
-gemäss Art. 7 TSV3 berechnet.
+2 In Jahren, in denen gegen die Blauzungenkrankheit geimpft wird,
+erhöhen sich die Beiträge gemäss Abs. 1 Ziff. 1, 2, 3 und 5 um Fr. 5.10
+3 Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
 
 6
 
@@ -289,11 +287,15 @@ Kantonale Tierseuchenverordnung
 
 916.22
 
-4 Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern
+4 Berechnungsgrundlage für Klauentiere bildet die Stückzahl am
+Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere
+halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes
+gemäss Art. 7 TSV3 berechnet.
+5 Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern
 Rechnung. Im Einverständnis mit der Tierhalterin oder dem Tierhalter
 werden die Beiträge von den landwirtschaftlichen Direktzahlungen
 abgezogen. Die Unkosten, die durch nicht fristgerecht bezahlte Beiträge entstehen, werden zusätzlich verrechnet.
-5 Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
+6 Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
 
 V. Schlussbestimmungen6
 § 22. Die Gesundheitsdirektion regelt die Entschädigung der Ausführungsbestimmungen
@@ -313,7 +315,18 @@ LS 916.21.
 4 Fassung gemäss RRB vom 18. Juli 2001 (OS 56, 619). In Kraft seit 1. September 2001.
 5 Eingefügt durch RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
 seit 1. August 2007.
-6 Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
+2
+
+1. 7. 08 - 61
+
+7
+
+916.22
+6
+
+Kantonale Tierseuchenverordnung
+
+Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
 seit 1. August 2007.
 7 Eingefügt durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In Kraft
 seit 1. April 2008.
@@ -321,8 +334,7 @@ seit 1. April 2008.
 seit 1. April 2008.
 9 Aufgehoben durch RRB vom 5. März 2008 (OS 63, 99; ABl 2008, 421). In
 Kraft seit 1. April 2008.
-2
+10 Eingefügt durch RRB vom 28. Mai 2008 (OS 63, 246; ABl 2008, 846). In Kraft
+seit 1. Juli 2008.
 
-1. 4. 08 - 60
-
-7
+8
