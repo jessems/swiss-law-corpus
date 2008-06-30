@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.111"
 title: "Verordnung zum Schutze des Frauenwinkels"
 lang: "de"
-version: "2002-09-27"
-source: "https://www.lexfind.ch/tolv/81665/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/81668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16567"
 format: "pdf-layout"
 ---
@@ -152,7 +152,7 @@ Für den Wassergraben Steinfabrik gelten namentlich die folgenden Bestimmungen:
 
 <sup>2</sup> Können Wegrechte durch bauliche Umgestaltungen oder andere Nutzungen nicht mehr benutzt werden, so ist für deren Verlegung oder Ersatz zu sorgen.
 
-<sup>3</sup> Einigen sich die betroffenen Grundeigentümer nicht über deren Verlegung oder Ersatz, legt das Justizdepartement die notwendigen Rechte mittels Verfügung fest.
+<sup>3</sup> Einigen sich die betroffenen Grundeigentümer nicht über deren Verlegung oder Ersatz, legt das Umweltdepartement die notwendigen Rechte mittels Verfügung fest.
 
 # III. Schlussbestimmungen
 
@@ -196,7 +196,7 @@ Solange der im Schutzplan bezeichnete Seezugang (Z) nicht erstellt ist, bleibt d
 
 # Anhang
 
-[^1]: GS 17-224 mit Änderung vom 19. September 2002 (Abl 2002 1568).
+[^1]: GS 17-224 mit Änderungen vom 19. September 2002 (GS 20-253) und vom 17. Juni 2008 (GS 22-22af).
 [^2]: Ingress in der Fassung vom 19. September 2002
 [^3]: SRSZ 400.100.
 [^4]: SR 747.201.
@@ -217,10 +217,10 @@ Solange der im Schutzplan bezeichnete Seezugang (Z) nicht erstellt ist, bleibt d
 [^19]: Neu eingefügt am 19. September 2002.
 [^20]: Neu eingefügt am 19. September 2002.
 [^21]: Neu eingefügt am 19. September 2002.
-[^22]: Neu eingefügt am 19. September 2002.
+[^22]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^23]: Fassung vom 19. September 2002.
 [^24]: Fassung vom 19. September 2002.
 [^25]: Fassung vom 19. September 2002.
 [^26]: Neu eingefügt am 19. September 2002.
-[^27]: In Kraft getreten am 16. Mai 1980; Änderungen vom 19. September 2002 am 27. September 2002 (Abl 2002 1572).
+[^27]: In Kraft getreten am 16. Mai 1980; Änderungen vom 19. September 2002 am 27. September 2002 (Abl 2002 1572) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339).
 [^28]: GS 16-147.
