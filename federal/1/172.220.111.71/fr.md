@@ -4,17 +4,19 @@ sr: "172.220.111.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/265"
 title: "Ordonnance du DFF du 22 mai 2002 sur le personnel chargé des nettoyages d'entretien"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.220.111.71
 Ordonnance du DFF
-sur l’évaluation personnelle et le salaire du personnel
-des services de nettoyage
+sur l’évaluation personnelle et le salaire
+du personnel des services de nettoyage
+
+172.220.111.71
+
 (Ordonnance du DFF sur le personnel des services de nettoyage)
-du 22 mai 2002 (Etat le 1er janvier 2008)
+du 22 mai 2002 (Etat le 1er juillet 2008)
 
 Le Département fédéral des finances,
 vu les art. 3 et 4 de l’ordonnance du 30 novembre 2001 sur le personnel des services
@@ -27,12 +29,11 @@ Champ d’application
 1 La présente ordonnance s’applique au personnel des services de nettoyage des
 
 unités de l’administration fédérale citées dans l’annexe de l’ordonnance du
-25 novembre 1998 sur l’organisation du gouvernement et de l’administration
-(OLOGA)2.3
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration2.3
 2 Pour autant que la présente ordonnance ne prévoie pas de réglementations spécia-
 
 les, les dispositions de l’ordonnance du DFF du 6 décembre 2001 concernant
-l’ordonnance sur le personnel de la Confédération (O-OPers)4 s’appliquent.
+l’ordonnance sur le personnel de la Confédération4 s’appliquent.
 Art. 2
 
 Evaluation personnelle
@@ -82,7 +83,8 @@ Salaire
 40 000 francs pour un taux d’occupation de 100 %.
 2 Le salaire maximum correspond au montant maximal de la classe de salaire 1,
 
-échelon d’évaluation A, fixé à l’art. 36 OPers5.
+échelon d’évaluation A, fixé à l’art. 36 de l'ordonnance du 3 juillet 2001 sur le
+personnel de la Confédération5.
 3 Au salaire mentionné aux al. 1 et 2 s’ajoute dans chaque cas la compensation du
 
 renchérissement.
@@ -90,10 +92,11 @@ Art. 4
 
 Evolution du salaire
 
-1 Le salaire des membres du personnel des services de nettoyage employés de ma-
+1 Le
 
-nière régulière augmente chaque année jusqu’au salaire maximal fixé à l’art. 3, al. 2,
-en fonction des résultats de l’évaluation personnelle:
+salaire des membres du personnel des services de nettoyage employés de
+manière régulière augmente chaque année jusqu’au salaire maximal fixé à l’art. 3,
+al. 2, en fonction des résultats de l’évaluation personnelle:
 a.
 
 pour l’échelon d’évaluation A, il augmente de 750 francs;
@@ -106,9 +109,11 @@ c.
 
 pour l’échelon d’évaluation C, il n’augmente pas.
 
-2 Le salaire des membres du personnel des services de nettoyage employés de ma-
+2 Le
 
-nière irrégulière augmente de 750 francs pour chaque année effectivement accomplie jusqu’à ce qu’il atteigne le salaire maximal.
+salaire des membres du personnel des services de nettoyage employés de
+manière irrégulière augmente de 750 francs pour chaque année effectivement
+accomplie jusqu’à ce qu’il atteigne le salaire maximal.
 Art. 5
 
 Prévoyance professionnelle
@@ -121,53 +126,34 @@ Art. 6
 
 Dispositions transitoires
 
-1 Pour les membres du personnel des services de nettoyage engagés avant le 30 juin
-
-1990:
-a.
-
-les droits aux rentes au sens de l’art. 18c du règlement du 12 janvier 1973
-pour les nettoyeuses dans sa version du 15 décembre 19766 demeurent
-garantis;
-
-b.
-
-les prestations d’invalidité correspondent aux prestations de vieillesse;
-
-c.
-
-les prestations de survivants sont régies par les statuts de la CFP du 24 août
-19947;
-
-d.
-
-les années de service comptent comme années de cotisation au sens des
-art. 43 et 45 des statuts de la CFP.
-
+1 …6
 2 Les rentes versées actuellement restent inchangées.
+3 …7
+4 Pour les membres du personnel des services de nettoyage employés de manière
+
+régulière qui ont reçu une augmentation de salaire dans le courant de l’année 2002
+en application de l’ordonnance du DFF du 6 avril 1990 concernant le personnel des
+
 5
 6
+
 7
 
 2
 
 RS 172.220.111.3
-Non publié dans le RO.
-[RO 1995 533 3705, 1999 2451. RO 2004 301 art. 1].
+Abrogé par le ch. I 2 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
+1er juillet 2008 (RO 2008 2739).
+Abrogé par le ch. I 2 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
+1er juillet 2008 (RO 2008 2739).
 
-Personnel des services de nettoyage - O du DFF
+Personnel des services de nettoyage – O du DFF
 
 172.220.111.71
 
-3 Les dispositions transitoires mentionnées à l’al. 1 sont applicables jusqu’au trans-
-
-fert de la Caisse fédérale de pensions dans PUBLICA.
-4 Pour les membres du personnel des services de nettoyage employés de manière
-
-régulière qui ont reçu une augmentation de salaire dans le courant de l’année 2002
-en application de l’ordonnance du DFF du 6 avril 1990 concernant le personnel des
-services de nettoyage de l’administration générale de la Confédération8,
-l’augmentation de salaire au 1er janvier 2003 est calculée au prorata.
+services de nettoyage de l’administration générale de la Confédération8, l’augmentation de salaire au 1er janvier 2003 est calculée au prorata.
 5 Lorsque le salaire dépasse le salaire maximal fixé à l’art. 3, al. 2, il n’est plus aug-
 
 menté conformément à l’art. 4 et n’est pas indexé au renchérissement. Dès que le
