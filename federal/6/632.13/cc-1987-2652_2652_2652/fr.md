@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20070701-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 1er juillet 2007)
+du 4 novembre 1987 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 2, de la loi du 9 octobre 1986 sur le tarif des douanes1,
@@ -193,8 +193,11 @@ Annexe13
 4
 
 Nouvelle teneur selon le ch. II 5 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995).
-Mise à jour selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes
-(RS 631.01) et l'art. 2 de l'O du 8 juin 2007 (RO 2007 2885).
+Mise à jour selon le ch. 18 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+(RS 631.01) et l’art. 2 des O du 8 juin 2007 (RO 2007 2885) et du 16 mai 2007 sur la
+modification du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que
+d’autres actes législatifs traitant de l’épeautre, en vigueur depuis le 1er juillet 2008
+(RO 2007 2271).
 
 632.13
 
@@ -328,7 +331,7 @@ de tare
 0910.1000/3000
 0910.9100/9900
 1001.1011/1101.0041
-1101.0049
+1101.0043/0048
 1101.0051/0090
 1102.1041/1051
 1102.1059/1090
@@ -347,7 +350,7 @@ de tare
 1104.1911/1919
 1104.1921/2290
 1104.2310/2390
-1104.2911/2919
+1104.2911/2918
 1104.2921/3099
 1105.1011/1019
 1105.2011/2019
