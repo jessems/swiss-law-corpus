@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per gli agenti terapeutici
 
 812.215.4
 
-del 28 settembre 2001 (Stato 1° maggio 2007)
+del 28 settembre 2001 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 2 della legge federale del 15 dicembre 20001
@@ -109,14 +109,7 @@ Direttore e assume, su proposta del Direttore, gli altri membri della Direzione.
 3 Il Direttore assume il personale. Può delegare totalmente o parzialmente tale com-
 
 petenza ad altri collaboratori dell’Istituto.
-Art. 7
 
-Durata
-
-1 Il rapporto di lavoro è di regola di durata indeterminata.
-2 I rapporti di lavoro di durata determinata possono essere conclusi al massimo per
-
-un periodo di tre anni. Se la durata è superiore, i rapporti sono considerati di durata
 2
 
 2
@@ -125,8 +118,16 @@ RS 220
 
 Personale dell’Istituto svizzero degli agenti terapeutici
 
+Art. 7
+
 812.215.4
 
+Durata
+
+1 Il rapporto di lavoro è di regola di durata indeterminata.
+2 I rapporti di lavoro di durata determinata possono essere conclusi al massimo per
+
+un periodo di tre anni. Se la durata è superiore, i rapporti sono considerati di durata
 indeterminata. I rapporti di lavoro di durata determinata che si succedono sono considerati di durata indeterminata dopo tre anni.
 Art. 8
 
@@ -137,10 +138,7 @@ Fine
 rapporto di lavoro.
 2 Il rapporto di lavoro cessa senza disdetta:
 
-a.
-
-con il raggiungimento dell’età dell’AVS;
-
+a.3 con il raggiungimento dell’età ordinaria di pensionamento;
 b.
 
 in caso di decesso della persona impiegata;
@@ -149,6 +147,10 @@ c.
 
 alla scadenza della durata del contratto.
 
+3 L’Istituto può, in singoli casi, prolungare il rapporto di lavoro, di comune intesa
+
+con l’interessato, oltre l’età ordinaria di pensionamento fino al massimo al 70° anno
+d’età.4
 Art. 9
 
 Periodo di prova: durata e disdetta
@@ -177,11 +179,24 @@ preavviso di tre mesi per la fine di un mese.
 2 In casi fondati possono essere pattuiti contrattualmente termini di preavviso più
 
 lunghi.
-3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi og-
+3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi
 
-gettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
+oggettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
 L’Istituto comunica al collaboratore i motivi della disdetta per scritto.
+
+3
+4
+
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1919).
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1919).
+
+3
+
+812.215.4
 Art. 11
+
+Sostanze terapeutiche
 
 Misure in caso di ristrutturazioni
 
@@ -196,13 +211,6 @@ almeno 50 anni.
 
 allo stipendio di un anno. Può essere versata in contanti o sotto forma di contributo
 al finanziamento di provvedimenti atti a evitare la disoccupazione. L’Istituto disciplina i dettagli.
-
-3
-
-812.215.4
-
-Sostanze terapeutiche
-
 4 L’Istituto può versare un’indennità secondo il capoverso 3 anche a persone che non
 
 soddisfano le condizioni di cui al capoverso 2, nella misura in cui in questo modo si
@@ -210,21 +218,22 @@ possano evitare casi di rigore.
 5 Se devono essere disdetti i contratti di lavoro di un’ingente quantità di persone,
 l’Istituto, d’intesa con gli interlocutori sociali, emana un piano sociale.
 
-Art. 12
+Art. 125
 
-Prestazioni in caso di pensionamento anticipato dovuto a
-ristrutturazioni
+Prestazioni in caso di pensionamento anticipato
+dovuto a ristrutturazioni
 
-1 In caso di ristrutturazioni, ai collaboratori che hanno compiuto i 55 anni può essere
+1 In caso di pensionamento anticipato dovuto a ristrutturazioni, ai collaboratori che
 
-versata eccezionalmente una rendita e una pensione transitoria non rimborsabile
-secondo le disposizioni della legge federale del 23 giugno 20003 sulla Cassa pensioni della Confederazione.
-2 Per il calcolo delle prestazioni si tiene conto della durata dell’assicurazione che
+hanno compiuto i 55 anni può essere versata una pensione di vecchiaia secondo il
+capoverso 2 e una pensione transitoria, integralmente finanziata dall’Istituto, secondo l’articolo 61 del regolamento della previdenza per gli impiegati e i beneficiari di
+pensioni della cassa di previdenza di Swissmedic6 (regolamento di previdenza
+Swissmedic).
+2 La pensione di vecchiaia è calcolata come la pensione di invalidità di cui
+all’articolo 57 del regolamento di previdenza Swissmedic.
+3 L’Istituto versa alla Cassa pensioni della Confederazione PUBLICA il capitale di
 
-l’impiegato avrebbe raggiunto fino al pensionamento regolamentare.
-3 L’Istituto paga alla Cassa pensioni della Confederazione il disavanzo di copertura
-
-dovuto al pensionamento anticipato.
+copertura necessario per il finanziamento della pensione di vecchiaia e della pensione transitoria.
 Art. 13
 
 Disdetta abusiva
@@ -234,14 +243,23 @@ Disdetta abusiva
 controparte può fare opposizione per scritto presso l’altra entro la scadenza del termine di disdetta.
 2 La disdetta è segnatamente abusiva se pronunciata:
 
-3
+a.
+
+5
+6
 
 4
 
-a.
-
 per ragioni intrinseche alla personalità dell’impiegato, sempre che tali ragioni non siano connesse con il rapporto di lavoro e non lo pregiudichino in
 modo essenziale;
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1919).
+Anschlussvertrag für das Vorsorgewerk Swissmedic vom 7. Dez. (contratto di affiliazione
+per la cassa di previdenza di Swissmedic del 7 dic. 2007, disponibile solo in tedesco)
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
 
 b.
 
@@ -269,12 +287,6 @@ f.
 perché la controparte fa valere in buona fede pretese derivanti dal rapporto
 di lavoro.
 
-RS 172.222.0
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
-812.215.4
-
 3 Se le parti non si accordano, il destinatario della disdetta può richiedere in via giu-
 
 diziaria il versamento di un’indennità. Essa corrisponde al massimo all’equivalente
@@ -294,12 +306,15 @@ nel quale giunge a scadenza il termine di disdetta protratto.
 a.
 
 in caso di adempimento di obblighi legali, nonché di servizio volontario
-svizzero, militare o di protezione civile, o della Croce Rossa: durante il periodo dell’impedimento al lavoro nonché, qualora tale periodo duri più di
+svizzero, militare o di protezione civile, o della Croce Rossa: durante il
+periodo dell’impedimento al lavoro nonché, qualora tale periodo duri più di
 due settimane lavorative, nelle quattro settimane precedenti e seguenti;
 
 b.
 
-in caso di malattia o d’infortunio non imputabile a colpa dell’impiegato: durante tre mesi sino al quinto anno d’impiego compreso, e per sei mesi in seguito;
+in caso di malattia o d’infortunio non imputabile a colpa dell’impiegato:
+durante tre mesi sino al quinto anno d’impiego compreso, e per sei mesi in
+seguito;
 
 c.
 
@@ -321,29 +336,32 @@ lavoro per cause gravi. La risoluzione immediata deve essere motivata per scritt
 2 È considerata causa grave, in particolare, ogni circostanza che non permetta per
 
 ragioni di buona fede di esigere da chi dà la disdetta che abbia a continuare nel contratto.
-3 Nel caso di risoluzione immediata ingiustificata:
-
-a.
-
-l’Istituto che ha dato la disdetta è tenuto a versare lo stipendio dovuto sino
-alla scadenza ordinaria del termine di disdetta, dedotte le entrate che
-l’impiegato ha conseguito o ha intenzionalmente omesso di conseguire in altro modo;
-
-b.
-
-l’impiegato che ha dato la disdetta deve il pieno risarcimento del danno cagionato dalla disdetta e comprovato dall’Istituto.
-
-4 Chi è stato licenziato senza preavviso in modo ingiustificato può inoltre chiedere
-
-per via giudiziaria il versamento di un’indennità che ammonti al massimo ad uno
-stipendio annuo.
-5 Sono fatte salve le pretese di risarcimento dei danni fondate su altri titoli.
 
 5
 
 812.215.4
 
 Sostanze terapeutiche
+
+3 Nel caso di risoluzione immediata ingiustificata:
+
+a.
+
+l’Istituto che ha dato la disdetta è tenuto a versare lo stipendio dovuto sino
+alla scadenza ordinaria del termine di disdetta, dedotte le entrate che
+l’impiegato ha conseguito o ha intenzionalmente omesso di conseguire in
+altro modo;
+
+b.
+
+l’impiegato che ha dato la disdetta deve il pieno risarcimento del danno
+cagionato dalla disdetta e comprovato dall’Istituto.
+
+4 Chi è stato licenziato senza preavviso in modo ingiustificato può inoltre chiedere
+
+per via giudiziaria il versamento di un’indennità che ammonti al massimo ad uno
+stipendio annuo.
+5 Sono fatte salve le pretese di risarcimento dei danni fondate su altri titoli.
 
 Capitolo 3: Diritti dei collaboratori
 Sezione 1: Stipendio, assegni e prestazioni sociali
@@ -376,13 +394,18 @@ secondo una procedura di valutazione uniforme.
 
 elevato, se per la stessa sul mercato del lavoro sono assegnati stipendi sostanzialmente maggiori.
 Art. 18
+1 La
 
 Componente dello stipendio indipendente dalla prestazione
 
-1 La
-
 componente dello stipendio indipendente dalla prestazione è determinata
 dall’età del collaboratore.
+
+6
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
 
 2 La componente dello stipendio indipendente dalla prestazione è adeguata ogni
 
@@ -401,14 +424,7 @@ base del colloquio con il personale di cui all’articolo 26 e ammonta al massim
 3 Una volta assegnata, la componente dello stipendio legata alla prestazione diviene
 
 parte integrante dello stipendio dell’anno successivo.
-
-6
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
 Art. 20
-
-812.215.4
 
 Assegni di custodia
 
@@ -448,7 +464,13 @@ Può prevedere regolamentazioni differenziate a seconda delle fasce di stipendio
 3 Prima di decidere sulla compensazione del rincaro e su altre misure salariali, la
 
 Direzione consulta le associazioni del personale.
+
+7
+
+812.215.4
 Art. 23
+
+Sostanze terapeutiche
 
 Continuazione del versamento dello stipendio
 
@@ -468,33 +490,50 @@ custodia.
 
 mesi. Il congedo maternità inizia al più presto quattro settimane prima della data
 prevista per il parto. Le restanti settimane sono prese immediatamente dopo il parto.
-7
-
-812.215.4
-
-Sostanze terapeutiche
-
 5 Le prestazioni assicurative sono computate alla continuazione del versamento dello
 
 stipendio.
-Art. 24
+Art. 23a7
+
+Misure in caso di impedimento al lavoro
+
+1 In caso di impedimento al lavoro per malattia o infortunio di un collaboratore,
+
+l’Istituto esamina tutte le possibilità sensate e ragionevolmente esigibili per reintegrare l’interessato nel processo di lavoro.
+2 L’Istituto coinvolge i servizi competenti nei suoi accertamenti.
+
+Art. 248
 
 Previdenza professionale
 
-1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confede-
+1 I collaboratori sono assicurati secondo le disposizioni della legge del 20 dicembre
 
-razione conformemente alle disposizioni della legge del 23 giugno 20004 sulla CPC.
-2 Lo stipendio determinante per l’assicurazione corrisponde allo stipendio di cui
+20069 su PUBLICA e la sezione 4b della legge del 24 marzo 200010 sul personale
+federale contro le conseguenze economiche di età, invalidità e decesso.
+2 Lo stipendio determinante per l’assicurazione corrisponde allo stipendio secondo
 
-all’articolo 16.
-3 I collaboratori sono assicurati secondo le disposizioni dell’ordinanza del 25 aprile
+gli articoli 16–19 e la compensazione del rincaro secondo l’articolo 22. Non sono
+assicurati gli assegni di custodia di cui all’articolo 20, i premi di cui all’articolo 21 e
+le indennità di cui all’articolo 36.
 
-20015 concernente l’assicurazione nel piano di base della Cassa pensioni della
-Confederazione (OCPC 1) con il sistema del primato di prestazioni ed eventualmente secondo le disposizioni dell’ordinanza del 25 aprile 20016 concernente
-l’assicurazione nel piano complementare della Cassa pensioni della Confederazione
-(OCPC 2) con il sistema del primato dei contributi. Le persone impiegate a tempo
-determinato possono essere assicurate con il sistema del primato dei contributi.
-Art. 24a7
+7
+8
+9
+10
+
+8
+
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1919).
+Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
+(RU 2008 1919).
+RS 172.222.1
+RS 172.220.1
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+Art. 24a11
+
+812.215.4
 
 Organo paritetico della cassa di previdenza
 
@@ -508,6 +547,27 @@ lingue ufficiali devono essere rappresentati in modo adeguato.
 3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
 
 sione della Cassa di PUBLICA.
+Art. 24b12
+
+Pensione transitoria
+
+1 Se un collaboratore riceve una pensione transitoria intera o mezza pensione transi-
+
+toria, l’Istituto assume una parte dei costi per il finanziamento della pensione transitoria effettivamente ricevuta, se il rapporto di lavoro è durato almeno cinque anni
+prima del pensionamento.
+2 L’importo della partecipazione del datore di lavoro ammonta:
+
+a.
+
+al 50 per cento, se lo stipendio determinante di cui all’articolo 24 capoverso 2 è inferiore a 80 000 franchi;
+
+b.
+
+al 25 per cento, se lo stipendio determinante di cui all’articolo 24 capoverso 2 è compreso tra 80 000 e 120 000 franchi;
+
+c.
+
+al 10 per cento, se lo stipendio determinante di cui all’articolo 24 capoverso 2 è superiore a 120 000 franchi.
 
 Sezione 2: Vacanze e colloquio con il personale
 Art. 25
@@ -522,28 +582,23 @@ mane di vacanze per anno civile.
 
 tivi: Capodanno, 2 gennaio, venerdì santo, lunedì di Pasqua, Ascensione, lunedì di
 Pentecoste, 1° agosto, dal 24 al 26 dicembre e 31 dicembre.
-
-4
-5
-6
-7
-
-8
-
-RS 172.222.0
-RS 172.222.034.1
-RS 172.222.034.2
-Introdotto dal n. 2 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RS 172.220.141).
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
-812.215.4
-
 4 L’Istituto disciplina la concessione di congedi pagati e non pagati, segnatamente in
 
 relazione con le responsabilità genitoriali e altri obblighi familiari.
+
+11
+12
+
+Introdotto dal n. 2 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1919).
+
+9
+
+812.215.4
 Art. 26
+
+Sostanze terapeutiche
 
 Colloquio con il personale
 
@@ -604,16 +659,16 @@ tenuti in una determinata collezione di dati. Le informazioni sono fornite gratu
 2 Mediante procura scritta, possono conferire la facoltà a un mandatario di consul-
 
 tare i loro atti o di domandare informazioni relative a dati trattati che li concernono.
-9
-
-812.215.4
-
-Sostanze terapeutiche
-
 3 Qualora risulti che dati siano inesatti o incompleti o che non corrispondono allo
 
 scopo del trattamento, il detentore della collezione di dati è tenuto a rettificarli o
 distruggerli immediatamente.
+10
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
+
 4 Sono salve le disposizioni della legislazione sulla protezione dei dati relativa al
 
 diritto d’informazione.
@@ -669,27 +724,30 @@ persona interessata non ha dato il consenso scritto per una proroga del termine 
 
 5 In singoli casi motivati e su domanda del servizio competente, il Consiglio
 d’Istituto può prorogare i termini di cui al capoverso 4.
+6 Una volta scaduto il termine di conservazione, è applicabile la procedura di cui
 
-10
+all’articolo 21 della legge federale del 19 giugno 199213 sulla protezione dei dati
+(LPD).
+13
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+RS 235.1
+
+11
 
 812.215.4
 
-6 Una volta scaduto il termine di conservazione, è applicabile la procedura di cui
+Sostanze terapeutiche
 
-all’articolo 21 della legge federale del 19 giugno 19928 sulla protezione dei dati
-(LPD).
 7 I dati relativi alle candidature respinte, ad eccezione della lettera di candidatura,
 
 sono restituiti ai candidati al termine della procedura di selezione, sempre che non
 sia stato convenuto altrimenti. Possono essere conservati più a lungo se sono necessari al trattamento dei ricorsi secondo l’articolo 13 capoverso 2 della legge federale
-del 24 marzo 19959 sulla parità dei sessi.
+del 24 marzo 199514 sulla parità dei sessi.
 Art. 31
 
 Accesso ai dati con la procedura di richiamo
 
-Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD10 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
+Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD15 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
 può essere previsto l’accesso ai dati con la procedura di richiamo per:
 a.
 
@@ -730,23 +788,20 @@ non può essere connesso con nessun altro sistema elettronico di trattamento di 
 
 contenuto degli incarti medici è trasmesso al servizio del personale o a terzi soltanto
 se la persona interessata ha dato il suo consenso. Se manca il consenso della persona
+interessata, l’autorizzazione per la trasmissione di dati concernenti la salute può
+essere rilasciata dall’Istituto.
 
-8
-9
-10
+14
+15
 
-RS 235.1
+12
+
 RS 151.1
 RS 235.1
 
-11
+Personale dell’Istituto svizzero degli agenti terapeutici
 
 812.215.4
-
-Sostanze terapeutiche
-
-interessata, l’autorizzazione per la trasmissione di dati concernenti la salute può
-essere rilasciata dall’Istituto.
 
 Capitolo 4: Obblighi del personale
 Art. 34
@@ -796,13 +851,7 @@ tempo di lavoro è moltiplicato per il fattore 1,25; esso è compensato con temp
 libero.
 2 Per lavoro notturno s’intende il lavoro prestato tra le 22.00 e le 06.00.
 
-12
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
 Art. 38
-
-812.215.4
 
 Segreto professionale, di affari e d’ufficio
 
@@ -813,6 +862,13 @@ obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
 2 Su tali affari gli impiegati possono deporre come testimoni, parti o periti giudiziari,
 
 solo previa autorizzazione del servizio competente.
+
+13
+
+812.215.4
+
+Sostanze terapeutiche
+
 3 L’autorizzazione può essere negata soltanto per interessi pubblici o privati prepon-
 
 deranti.
@@ -859,7 +915,8 @@ direttamente interessata dalla decisione;
 
 c.
 
-hanno svolto attività in favore di una parte direttamente interessata dalla decisione nell’affare in questione;
+hanno svolto attività in favore di una parte direttamente interessata dalla
+decisione nell’affare in questione;
 
 d.
 
@@ -868,33 +925,37 @@ potrebbero essere prevenuti nell’affare per altri motivi.
 2 Chi ha l’obbligo di ricusazione è tenuto a indicare di propria iniziativa le sue rela-
 
 zioni d’interesse e di rimettere, se del caso, la pratica al proprio diretto superiore.
-
-13
-
-812.215.4
 Art. 42
-
-Sostanze terapeutiche
 
 Responsabilità e perseguimento penale
 
 1 La responsabilità e il perseguimento penale sono retti dalla legge del 14 marzo
 
-195811 sulla responsabilità.
+195816 sulla responsabilità.
 2 Qualora
 
 l’Istituto sia obbligato a sporgere denuncia penale, richiede l’autorizzazione necessaria al Dipartimento federale di giustizia e polizia.
 
+16
+
+14
+
+RS 170.32
+
+Personale dell’Istituto svizzero degli agenti terapeutici
+
+812.215.4
+
 Capitolo 5: Protezione giuridica
 Art. 43
 
-Procedura12
+Procedura17
 
 1 Se in caso di lite le parti non si accordano l’Istituto emette una decisione formale in
 
 merito. La competenza spetta al direttore, per i membri della Direzione al Consiglio
 d’Istituto.
-2 e 3 ...13
+2 e 3 …18
 
 Art. 44
 
@@ -930,24 +991,6 @@ Disposizioni transitorie
 1 I collaboratori che si trasferiscono all’Istituto secondo l’articolo 92 capoverso 3
 
 LATer e il cui stipendio nominale nell’anno 2001 è superiore allo stipendio stabilito
-11
-12
-
-13
-
-14
-
-RS 170.32
-Nuovo testo giusta il n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
-812.215.4
-
 dalle nuove disposizioni, hanno diritto durante due anni, a partire dall’entrata in
 vigore della presente ordinanza, allo stipendio precedente. L’Istituto può prorogare
 questo termine per le persone che hanno raggiunto una certa età o per evitare casi di
@@ -955,16 +998,41 @@ rigore.
 2 Per il versamento di premi di fedeltà gli anni di servizio riconosciuti secondo il
 
 diritto anteriore sono computati come anni d’impiego presso l’Istituto.
+
+17
+
+18
+
+Nuovo testo giusta il n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+15
+
+812.215.4
+Art. 46a19
+
+Sostanze terapeutiche
+
+Disposizione transitoria della modifica del 9 aprile 2008
+
+Durante un periodo transitorio di cinque anni dall’entrata in vigore integrale della
+legge del 20 dicembre 200620 su PUBLICA l’Istituto assume, indipendentemente
+dallo stipendio determinante, la metà dei costi per il finanziamento della pensione
+transitoria di cui all’articolo 24b.
 Art. 47
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-15
-
-812.215.4
+19
+20
 
 16
 
-Sostanze terapeutiche
+Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1919).
+RS 172.222.1
