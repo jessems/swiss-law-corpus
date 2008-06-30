@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/173949/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/173950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ du 21 avril 2005
 (Entrée en vigueur : 1 er juillet 2005)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre 1952 (ciaprès loi fédérale),
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : loi
+fédérale),
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -33,7 +34,7 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 analogie.
 Art. 3 Personnes assujetties et tenues de cotiser
 1 Sont assujetties à la présente loi et tenues de verser des cotisations pour assurer le financement de l’assurance en cas de maternité et d'adoption :
-a) les personnes salariées obligatoirement assurées selon la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946 (ci-après loi sur l’assurance-vieillesse et
+a) les personnes salariées obligatoirement assurées selon la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946 (ci-après : loi sur l’assurance-vieillesse et
 survivants), qui travaillent dans le canton de Genève au service d'un employeur assujetti à la loi selon la lettre d du présent alinéa;
 b) les personnes indépendantes obligatoirement assurées selon la loi sur l’assurance-vieillesse et survivants, qui déploient une activité lucrative stable dans le canton de Genève;
 c) les personnes domiciliées dans le canton qui payent des cotisations à l’assurance-vieillesse et survivants (ci-après : AVS) en tant que salariées d’un employeur non tenu de
@@ -48,12 +49,12 @@ découlant de l’application de la présente loi. Il s'élève au maximum à 0,
 Art. 4 Bénéficiaires
 1 Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
 a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue
-de son adoption,
+de son adoption;
 ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
 c) à la date de l'accouchement ou du placement de l'enfant en vue de son adoption :
-1. sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève;
-2. exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève;
-3. travaillent dans l'entreprise de leur conjoint dans le canton de Genève et ont un salaire en espèce.
+1° sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
+2° exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève,
+3° travaillent dans l’entreprise de leur conjoint ou de leur partenaire enregistré dans le canton de Genève et ont un salaire en espèces. (3)
 2 La durée d'assurance prévue à l'alinéa 1, lettre a, est réduite en conséquence si l'accouchement intervient avant la fin du 9 e mois de grossesse.
 3 Pour les ressortissants suisses, d'un Etat membre de l'Union européenne auquel l'Accord sur la libre circulation des personnes s'applique, ou d'un Etat membre de l'Association
 européenne de libre-échange, il est tenu compte des périodes d'assurance et d'activité lucrative correspondantes, accomplies sur le territoire d'un autre canton suisse, d'un Etat
@@ -96,8 +97,8 @@ a) indemnités journalières versées par l’assurance-maladie sociale ou par u
 b) indemnités journalières de l’assurance-chômage fédérale;
 c) indemnités journalières de l’assurance-invalidité;
 d) indemnités journalières de l’assurance-accidents;
-e) indemnités journalières de l’assurance-militaire;
 
+e) indemnités journalières de l’assurance-militaire;
 f) allocations d'adoption versées par le canton ou le pays de domicile.
 
 Chapitre IV Calcul des prestations et montant
@@ -180,7 +181,6 @@ Art. 23 Assistance juridique gratuite
 judiciaire, du 22 novembre 1941.
 
 Chapitre VIII Dispositions finales et transitoires
-
 Art. 24 Dispositions d’application
 Le Conseil d’Etat est chargé de l’application de la loi. Il édicte le règlement d’exécution.
 Art. 25 Clause abrogatoire
@@ -239,10 +239,13 @@ Entrée en vigueur
 
 28.02.2006
 17.11.2006
+24.01.2008
 
 28.02.2006
 27.01.2007
+01.07.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (17)
 2. n.t. : 17
+3. n.t. : 4/1c 3°
