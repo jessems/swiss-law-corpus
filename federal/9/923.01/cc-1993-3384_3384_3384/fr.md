@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la pêche
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er janvier 2008)
+du 24 novembre 1993 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -417,6 +417,14 @@ poissons et des écrevisses ayant un statut de menace de 1 à 3.
 
 immersions et aux captures de poissons et d’écrevisses effectuées pendant l’année
 précédente. Les données doivent être classées de la manière suivante:
+
+24
+25
+
+26
+
+6
+
 a.
 
 lacs et cours d’eau;
@@ -428,20 +436,13 @@ espèces de poissons et d’écrevisses;
 c.
 
 pêche professionnelle et pêche sportive.
-
-3 En outre, ils communiquent à l’Office fédéral les résultats des relevés relatifs à la
-
-composition des cheptels de poissons et d’écrevisses.
-
-24
-25
-26
-
-6
-
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
-RS 916.443.11
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5, 1995 2050 ch. III 3716 art. 314 ch. 2,
+1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19, 2001 1337 annexe ch. 5
+3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113, 2005 5493 ch. II 4,
+2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60. RO 2007 1847 art. 50].
+Voir actuellement l'O du 18 avril 2007 (RS 916.443.10).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
@@ -449,6 +450,9 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Ordonnance
 
+3 En outre, ils communiquent à l’Office fédéral les résultats des relevés relatifs à la
+
+composition des cheptels de poissons et d’écrevisses.
 Art. 11
 
 Relevés des cheptels de poissons et d’écrevisses
@@ -527,21 +531,20 @@ b.
 ayant un statut de menace de 0 à 2, qui servent à améliorer leurs biotopes ou
 qui ont un caractère de projet-pilote;
 
-c.
-
-25 % pour les projets qui concernent les espèces de poissons et d’écrevisses
-ayant un statut de menace de 3 à 4 ou qui servent à informer la population.
-
 RS 455
-Nouvelle teneur selon le ch. I 24 de l'O du 7 nov. 2007 sur la réforme de la péréquation
+Nouvelle teneur selon le ch. I 24 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823).
 
 7
 
 923.01
+c.
 
 Pêche
+
+25 % pour les projets qui concernent les espèces de poissons et d’écrevisses
+ayant un statut de menace de 3 à 4 ou qui servent à informer la population.
 
 3 La Confédération ne verse aucune indemnité:
 
@@ -757,12 +760,17 @@ fédéral.
 5 Le Département est chargé de la surveillance de l’application des accords sur la
 
 pêche.
+6 L’Office fédéral prescrit les modèles de géodonnées et les modèles de représen-
 
-Section 541
+tation minimaux pour les géodonnées de base visées par la présente ordonnance,
+lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1
+de l’ordonnance du 21 mai 2008 sur la géoinformation41.42
+
+Section 543
 
 Dispositions finales
 
-Art. 1842
+Art. 1844
 
 Abrogation et modification du droit en vigueur
 
@@ -770,31 +778,25 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 8 décembre 197543 relative à la loi fédérale sur la pêche;
+l’ordonnance du 8 décembre 197545 relative à la loi fédérale sur la pêche;
 
 b.
 
-l’ordonnance du 27 septembre 197644 réglant l’immersion de poissons herbivores dans les eaux suisses;
+l’ordonnance du 27 septembre 197646 réglant l’immersion de poissons herbivores dans les eaux suisses;
 
 c.
 
-l’ordonnance du DFI du 11 novembre 197645 concernant l’amélioration de la
+l’ordonnance du DFI du 11 novembre 197647 concernant l’amélioration de la
 formation des pêcheurs professionnels;
 
 d.
 
-l’ordonnance du DFI du 7 novembre 197746 sur la pêche au moyen
+l’ordonnance du DFI du 7 novembre 197748 sur la pêche au moyen
 d’appareils électriques.
 
 2 Les modifications du droit fédéral en vigueur sont mentionnées à l’annexe 4 de la
 
 présente ordonnance.
-Art. 1947
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1994.
-
 41
 42
 43
@@ -802,22 +804,40 @@ La présente ordonnance entre en vigueur le 1er janvier 1994.
 45
 46
 47
+48
 
+RS 510.620
+Introduit par le ch. 15 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
 Anciennement Section 4.
 Anciennement art. 13.
 [RO 1975 2360, 1980 691, 1985 670 ch. I 10]
 [RO 1976 1988]
 [RO 1976 2558]
 [RO 1977 1974, 1980 1010]
-Anciennement art. 14.
 
 11
 
 923.01
+Art. 1949
 
 Pêche
 
-Annexe 148
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1994.
+
+49
+
+12
+
+Anciennement art. 14.
+
+923.01
+
+Ordonnance
+
+Annexe 150
 (art. 2a, 5, 5b, 6 à 8)
 
 Espèces indigènes de poissons et d’écrevisses
@@ -995,9 +1015,7 @@ Loche d’étang
 Cottidae:
 Chabot
 
-48
-
-12
+50
 
 2, E
 3, E
@@ -1005,9 +1023,11 @@ Chabot
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
+13
+
 923.01
 
-Ordonnance
+Pêche
 
 Nom français/local
 
@@ -1152,6 +1172,8 @@ Silure glâne
 
 Silurus glanis
 
+14
+
 Lacs au pied du Jura, lac de
 Constance, Aar, Haut-Rhin
 
@@ -1166,13 +1188,11 @@ NM
 3, E
 4, E
 
-13
-
 923.01
 
-Nom français/local
+Ordonnance
 
-Pêche
+Nom français/local
 
 Dénomination scientifique
 
@@ -1185,7 +1205,6 @@ Austropotamobius pallipes
 blanches
 Ecrevisse des torrents Austropotamobius
 torrentium
-a
 
 Bassins versantsa
 
@@ -1202,6 +1221,8 @@ Rhin
 2, E
 2, E
 
+a
+
 Les indications «Rhin», «Rhône», «Doubs», «Tessin» et «Inn» se réfèrent aux bassins
 versants suisses des cours d’eau mentionnés. Les bassins versants de l’Adda et de l’Adige
 ne sont pas mentionnés séparément, mais sont compris sous «Tessin».
@@ -1210,13 +1231,13 @@ b Statut de menace de l’espèce: 0 = éteinte, 1 = menacée d’extinction, 2 
 européenne selon la Convention de Berne, S = strictement protégée à l’échelle européenne
 selon la Convention de Berne.
 
-14
+15
 
 923.01
 
-Ordonnance
+Pêche
 
-Annexe 249
+Annexe 251
 (art. 7 et 8)
 
 Poissons pour lesquels l’obligation de requérir une autorisation
@@ -1266,7 +1287,9 @@ Ide dorée
 Cyprinus carpio
 (formes d’élevage)
 
-49
+51
+
+16
 
 Salvelinus fontinalis
 
@@ -1294,13 +1317,11 @@ d’eau artificiels
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
-15
-
 923.01
 
-Pêche
+Ordonnance
 
-Annexe 350
+Annexe 352
 (art. 7 et 8)
 
 Espèces, races et variétés de poissons et d’écrevisses
@@ -1334,22 +1355,23 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia sauf Astacus astacus, Austropotamobius pallipes et Austropotamobius torrentium
 
-50
-
-16
+52
 
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
-Ordonnance
+17
 
 923.01
-Annexe 451
+
+Pêche
+
+Annexe 453
 (art. 18)
 
 Modification d’autres prescriptions
 1. à 5. ...
-6. Ordonnance du 20 avril 198852 concernant l’importation,
+6. Ordonnance du 20 avril 198854 concernant l’importation,
 le transit et l’exportation d’animaux et de produits animaux
 Art. 1, ch. 1, let. n
 ...
@@ -1358,8 +1380,10 @@ Art. 25, al. 1, let. c, et al. 3, let. e
 Art. 50, al. 2, let. c
 ...
 
-51
-52
+53
+54
+
+18
 
 Mise à jour selon le ch. II de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
 (RO 1997 2278).
@@ -1367,11 +1391,3 @@ Mise à jour selon le ch. II de l’O du 10 sept. 1997, en vigueur depuis le 15 
 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19, 2001 1337 annexe ch. 5
 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113, 2005 5493 ch. II 4, 2006
 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60. RO 2007 1847 art. 50].
-
-17
-
-923.01
-
-18
-
-Pêche
