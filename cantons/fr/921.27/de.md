@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18266/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ d) die Gruppenleiterinnen und -leiter, die mit dem Personen- oder
 Gütertransport beauftragt sind.
 Art. 4
 Betrag und Ausrichtung
-1 Die Entschädigung beträgt 1379 Franken im Jahr für die Berechtigten
-nach Artikel 3 Bst. a, b und c und 80 Rappen pro Kilometer für die
+1 Die Entschädigung beträgt 1465 Franken im Jahr für die Berechtigten
+nach Artikel 3 Bst. a, b und c und 85 Rappen pro Kilometer für die
 Berechtigten nach Artikel 3 Bst. d.
 2 Die Entschädigung wird wie folgt ausgerichtet:
 a) den Berechtigten nach Artikel 3 Bst. a, b und c am Ende des Jahres,
@@ -198,11 +198,13 @@ den tatsächlichen Kosten gemäss SUVA. Sie wird jedes Jahr dem Betrag in
 der Broschüre «Persönliche Schutzausrüstung für das Forstpersonal», die
 jährlich von der SUVA herausgegeben wird, angepasst.
 2 Die Entschädigung nach Artikel 2 entspricht dem Landesindex der
-Konsumentenpreise, Stand November 2007 und die Entschädigung nach
-Artikel 6 dem Landesindex der Konsumentenpreise, Stand November
-2006. Die übrigen Entschädigungen dieses Reglements entsprechen dem
-Landesindex der Konsumentenpreise, Stand November 1996. Sie werden
-gemäss Artikel 132 StPR angepasst, der sinngemäss gilt.
+Konsumentenpreise, Stand November 2007, die Entschädigungen nach
+Artikel 4 Abs. 1 und 11a Abs. 5 entsprechen den per 1. Juli 2008
+berechneten Kosten, und die Entschädigung nach Artikel 6 entspricht dem
+Landesindex der Konsumentenpreise, Stand November 2006. Die übrigen
+Entschädigungen dieses Reglements entsprechen dem Landesindex der
+Konsumentenpreise, Stand November 1996. Sie werden gemäss Artikel
+132 StPR angepasst, der sinngemäss gilt.
 6a. Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und
 die Fischerei
 Art. 11a
@@ -227,8 +229,6 @@ b) von 18.30 Uhr bis 21 Uhr.
 die im Rahmen ihrer Tätigkeit einen Teil ihres Wohnraums für dienstliche
 Zwecke (Büroarbeit) oder die Aufbewahrung ihrer Ausrüstung verwenden,
 erhalten eine Entschädigung nach Artikel 10 dieses Reglements.
-4 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
-die im Rahmen ihrer Tätigkeit ihre persönliche Informatikausrüstung für
 
 5
 
@@ -236,6 +236,9 @@ Forstpersonal, besondere Entschädigungen – R
 
 921.27
 
+4 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
+
+die im Rahmen ihrer Tätigkeit ihre persönliche Informatikausrüstung für
 dienstliche Zwecke (Büroarbeit) benützen, erhalten eine Entschädigung
 nach Artikel 10b dieses Reglements.
 5 Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher,
@@ -243,7 +246,7 @@ die ihr Privatfahrzeug im Rahmen ihrer Tätigkeit für notwendige Fahrten
 verwenden, erhalten eine Kilometerentschädigung gemäss der Tabelle im
 Anhang II des StPR, zuzüglich 10 Rappen. Für Schwertransporte (zum
 Beispiel: Elektrofischfanggeräte, Fischbehälter) oder für Fahrten mit einem
-Anhänger beträgt die Kilometerentschädigung 80 Rappen.
+Anhänger beträgt die Kilometerentschädigung 85 Rappen.
 Art. 11b Hilfsaufseherinnen und Hilfsaufseher
 Nehmen Hilfsaufseherinnen und Hilfsaufseher besondere Aufgaben wahr,
 die ihnen von der Koordinatorin oder vom Koordinator der
