@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20060101-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione contro gli incidenti rilevanti
 814.012
 
 (OPIR)
-del 27 febbraio 1991 (Stato 23 agosto 2005)
+del 27 febbraio 1991 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 e 39 capoverso 1 della legge federale del
@@ -55,8 +55,8 @@ Nuovo testo del comma 2 giusta il n. IV 2 dell’O del 27 ott. 1993, in vigore d
 1° dic. 1993 (RU 1993 3022).
 5
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 6
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
 in vigore dal 1° nov. 1999 (RS 814.912). Vedi anche l’art. 30 cpv. 2 della detta O.
@@ -64,8 +64,8 @@ in vigore dal 1° nov. 1999 (RS 814.912). Vedi anche l’art. 30 cpv. 2 della de
 RS 814.912
 8
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 9
 RS 742.401.6
 
@@ -95,8 +95,7 @@ a.13 aziende con sostanze, preparati o rifiuti speciali;
 b.
 
 aziende in cui viene eseguita un’attività mediante microrganismi geneticamente modificati o patogeni la quale, in virtù dell’ordinanza sull’impiego
-confinato, dev’essere assegnata alla classe 2, dopo consultazione della
-Commissione federale di esperti per la sicurezza biologica;
+confinato, dev’essere assegnata alla classe 2, dopo consultazione della Commissione federale di esperti per la sicurezza biologica;
 
 c.
 
@@ -203,8 +202,8 @@ enunciati nell’allegato 2.
 17
 
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 
 3
 
@@ -282,8 +281,8 @@ cate in modo sostanziale o qualora egli sia in possesso di nuove conoscenze di r
 4
 
 Nuovo testo giusta il n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
+dal 1° ago. 2005 (RU 2005 2695).
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato,
 in vigore dal 1° nov. 1999 (RS 814.912).
 RS 814.912
@@ -393,8 +392,8 @@ su richiesta, tutte le altre indicazioni sui trasporti effettuati, come il momen
 zione e dello sport24 che trasportano merci pericolose secondo lo SDR o secondo
 l’ordinanza del 1° giugno 198325 sulla circolazione stradale militare, le indicazioni ai
 sensi del capoverso 2 sono rilevate dalla Direzione dell’Amministrazione militare
-federale, su richiesta dell’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale).
-4 L’imprenditore di trasporti che trasporta merci pericolose secondo l’ADNR26 deve
+federale, su richiesta dell’Ufficio federale dell’ambiente26 (Ufficio federale).
+4 L’imprenditore di trasporti che trasporta merci pericolose secondo l’ADNR27 deve
 comunicare all’autorità esecutiva:
 
 a.
@@ -416,6 +415,7 @@ Art. 11
 24
 25
 26
+27
 
 6
 
@@ -427,6 +427,8 @@ RS 741.621
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 [RU 1983 627, 1985 890, 1986 22, 1991 95, 1992 1737. RU 1994 2211 art. 63 n. 1].
 Vedi ora l’O dell’11 feb. 2004 (RS 510.710).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 RS 747.224.141
 
 Incidenti rilevanti
@@ -570,12 +572,12 @@ Commissioni di esperti
 
 1 Per consigliare l’Ufficio federale, il Dipartimento federale dell’ambiente, dei tra-
 
-sporti, dell’energia e delle comunicazioni27 può nominare commissioni di esperti
+sporti, dell’energia e delle comunicazioni28 può nominare commissioni di esperti
 nelle quali siano equamente rappresentate le cerchie interessate.
 2 L’organo consultivo per le aziende in cui vengono eseguite attività con microrga-
 
 nismi geneticamente modificati o patogeni è la Commissione federale di esperti per
-la sicurezza biologica.28
+la sicurezza biologica.29
 Art. 22
 
 Direttive
@@ -584,7 +586,7 @@ Se necessario, l’Ufficio federale pubblica direttive per commentare le disposi
 principali della presente ordinanza; si tratta segnatamente delle disposizioni concernenti il campo d’applicazione, le misure di sicurezza, la redazione del breve rapporto, la determinazione dei rischi nonché il loro esame e la loro valutazione.
 
 Sezione 6: Disposizioni finali
-Art. 2329
+Art. 2330
 
 Esecuzione
 
@@ -596,42 +598,49 @@ alla Confederazione.
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
 dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 LPAmb; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
-Art. 24
+3 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 
-Modificazione del diritto vigente
+minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
+quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
+del 21 maggio 200831 sulla geoinformazione.32
 
-1. L’ordinanza del 19 dicembre 198330 sulla prevenzione degli infortuni e delle
-malattie professionali (OPI) è modificata come segue:
-Art. 101 cpv. 2 lett. e
-...
-
-27
 28
 29
-
 30
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+31
+32
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotto dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato, in vigore dal
 1° nov. 1999 (RS 814.912).
 Nuovo testo giusta il n. II 8 dell’O del 2 feb. 2000 relativa alla legge federale sul
 coordinamento e la semplificazione delle procedure d’approvazione dei piani
 (RU 2000 703).
-RS 832.30. La modificazione qui appresso è inserita nell’O menzionata.
+RS 510.620
+Introdotto dal n. 5 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RS 510.620).
 
 9
 
 814.012
+Art. 24
 
 Protezione dell'equilibrio ecologico
 
-2. L’ordinanza dell’11 settembre 196831 sugli impianti di trasporto in condotta è
+Modificazione del diritto vigente
+
+1. L’ordinanza del 19 dicembre 198333 sulla prevenzione degli infortuni e delle
+malattie professionali (OPI) è modificata come segue:
+Art. 101 cpv. 2 lett. e
+…
+2. L’ordinanza dell’11 settembre 196834 sugli impianti di trasporto in condotta è
 modificata come segue:
 Art. 14 n. 16
-...
+…
 Art. 26 cpv. 1 n. 9 e cpv. 3
-...
+…
 Art. 25
 
 Disposizioni transitorie
@@ -644,12 +653,12 @@ per le aziende entro il 1° aprile 1993;
 
 b.
 
-per gli impianti ferroviari che servono il traffico di transito nazionale e internazionale, come le ferrovie principali ai sensi dell’articolo 2 della legge federale del 20 dicembre 195732 sulle ferrovie, entro il 1° aprile 1993; per gli altri
+per gli impianti ferroviari che servono il traffico di transito nazionale e internazionale, come le ferrovie principali ai sensi dell’articolo 2 della legge federale del 20 dicembre 195735 sulle ferrovie, entro il 1° aprile 1993; per gli altri
 impianti ferroviari, entro il 1° aprile 1994;
 
 c.
 
-per le strade europee, le autostrade e le semiautostrade ai sensi dell’ordinanza del 6 giugno 198333 concernente le strade di grande transito, entro il
+per le strade europee, le autostrade e le semiautostrade ai sensi dell’ordinanza del 6 giugno 198336 concernente le strade di grande transito, entro il
 1° aprile 1993; per le altre strade di grande transito, entro il 1° aprile 1994;
 
 d.
@@ -669,12 +678,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1991.
 
-31
-32
 33
+34
+35
+36
 
 10
 
+RS 832.30. La modificazione qui appresso è inserita nell’O menzionata.
 [RU 1968 1079, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 n. 2,
 1993 879 all. 3 ch. 15 2609, 1996 2418. RU 2000 746 art. 37].
 RS 742.101
@@ -688,13 +699,13 @@ Allegato 1
 
 Campo d’applicazione e rapporto
 
-Allegato 1.134
+Allegato 1.137
 (art. 1 e 5)
 
 Quantitativi soglia per sostanze, preparati o rifiuti speciali
 1
 
-...
+…
 
 2
 21
@@ -719,7 +730,7 @@ stabiliti.
 per un settore, se riesce a dimostrare in modo credibile che i dati possono essere
 acquisiti soltanto con un impegno sproporzionato.
 
-34
+37
 
 Aggiornato dal n. II 8 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
 in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005 2695) e dal
@@ -738,7 +749,7 @@ Rifiuti speciali
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce i quantitativi soglia per i rifiuti speciali designati come tali
 nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno
-200535 sul traffico di rifiuti. Tiene segnatamente conto della loro:
+200538 sul traffico di rifiuti. Tiene segnatamente conto della loro:
 a.
 
 tossicità;
@@ -805,7 +816,7 @@ Metilsocianato
 17
 18
 19
-35
+38
 
 12
 
@@ -1052,14 +1063,14 @@ Concentrazione letale media.
 
 14
 
-...
+…
 
 Incidenti rilevanti
 
 814.012
-Allegato 1.236
+Allegato 1.239
 
-36
+39
 
 Abrogato dal n. 2 dell’all. 5 dell’O del 25 ago. 1999 sull’impiego confinato (RS 814.912).
 
@@ -1073,7 +1084,7 @@ Allegato 2
 
 Principi per prendere le misure generali di sicurezza
 
-Allegato 2.137
+Allegato 2.140
 (art. 3)
 
 Aziende con sostanze, preparati o rifiuti speciali
@@ -1132,7 +1143,7 @@ raccogliere, attualizzare e trasmettere al personale interessato le informazioni
 disponibili sui processi e metodi ad alto rischio nell’azienda;
 
 m. impiegare personale idoneo e sufficiente ed istruirlo sulle modalità di prevenzione, di circoscrizione e di lotta contro gli incidenti rilevanti;
-37
+40
 
 16
 
@@ -1159,14 +1170,14 @@ concordare le modalità con l’organizzazione di catastrofe.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 2.238
+Allegato 2.241
 (art. 3)
 
 Aziende che utilizzano microrganismi
 Il detentore di un’azienda in cui vengono eseguite attività con microrganismi geneticamente modificati o patogeni deve:
 
-38
-39
+41
+42
 
 18
 
@@ -1182,7 +1193,7 @@ pericolosi;
 c.
 
 adottare le misure di sicurezza definite nell’allegato 4 dell’ordinanza del
-25 agosto 199939 sull’impiego confinato;
+25 agosto 199942 sull’impiego confinato;
 
 d.
 
@@ -1263,13 +1274,13 @@ Allegato 3
 
 Misure particolari di sicurezza
 
-Allegato 3.140
+Allegato 3.143
 (art. 4)
 
 Aziende con sostanze, preparati o rifiuti speciali
 Il detentore di un’azienda con sostanze, prodotti o rifiuti speciali deve:
 
-40
+43
 
 20
 
@@ -1319,13 +1330,13 @@ in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigo
 Incidenti rilevanti
 
 814.012
-Allegato 3.241
+Allegato 3.244
 (art. 4)
 
 Aziende con microrganismi
 Il detentore di un’azienda in cui vengono eseguite attività con microrganismi geneticamente modificati o patogeni deve:
 
-41
+44
 
 a.
 
@@ -1371,7 +1382,7 @@ Allegato 4
 
 Analisi dei rischi
 
-Allegato 4.142
+Allegato 4.145
 (art. 6)
 
 Aziende con sostanze, preparati o rifiuti speciali
@@ -1399,7 +1410,7 @@ devono essere tenuti a disposizione dell’autorità esecutiva.
 2
 21
 
-42
+45
 
 22
 
@@ -1599,7 +1610,7 @@ Valutazione dei rischi esistenti nell’intera azienda
 Incidenti rilevanti
 
 814.012
-Allegato 4.243
+Allegato 4.246
 (art. 6)
 
 Aziende con microrganismi
@@ -1645,8 +1656,8 @@ Informazioni sulle adiacenze con piano della situazione
 
 22
 
-43
-44
+46
+47
 
 Designazione dell’azienda con piano topografico, comprese eventuali autorizzazioni, approvazioni di piani o concessioni
 
@@ -1654,7 +1665,7 @@ Attività con microrganismi
 –
 
 Valutazione dei rischi secondo l’articolo 8 dell’ordinanza del 25 agosto
-199944 sull’impiego confinato, segnatamente identità e proprietà dei microrganismi nonché tipo e portata dell’attività.
+199947 sull’impiego confinato, segnatamente identità e proprietà dei microrganismi nonché tipo e portata dell’attività.
 
 –
 
@@ -1684,11 +1695,11 @@ Descrizione delle parti dell’impianto
 
 –
 
-...
+…
 
 *
 
-...
+…
 
 *
 
@@ -1700,7 +1711,7 @@ che lavorano direttamente con i microrganismi
 Rifiuti, acque reflue e aria di scarico
 –
 
-...
+…
 
 –
 
@@ -1716,7 +1727,7 @@ Forma finale e destinazione dei rifiuti disattivati
 Misure di sicurezza
 –
 
-Classe dell’attività secondo l’ordinanza del 25 agosto 199945 sull’impiego
+Classe dell’attività secondo l’ordinanza del 25 agosto 199948 sull’impiego
 confinato.
 
 –
@@ -1745,7 +1756,7 @@ Descrizione dei metodi impiegati
 Potenziale dei pericoli
 –
 
-45
+48
 
 26
 
