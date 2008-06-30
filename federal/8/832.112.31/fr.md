@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er janvier 2008)
+du 29 septembre 1995 (Etat le 1er juillet 2008)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75,
@@ -996,28 +996,28 @@ implant cochléaire ou une malformation de la base du crâne, ou avant une
 splénectomie ou la pose d’un implant
 cochléaire, selon le «Plan de vaccination suisse 2007» établi par l’OFSP et
 la CFV.
-
-15
-
-832.112.31
-
-Mesure
-
-Assurance-maladie
-
-Conditions
-
 2. Avec le vaccin conjugué: enfants de
 moins de deux ans et enfants de
 moins de cinq ans atteints de maladies chroniques, selon le «Plan de
 vaccination suisse 2007» établi par
 l’OFSP et la CFV.
+
 h.
 
 Vaccination contre les méningocoques
 
 Selon le «Plan de vaccination suisse
 2007» établi par l’OFSP et la CFV.
+
+15
+
+832.112.31
+
+Assurance-maladie
+
+Mesure
+
+Conditions
 
 i.
 
@@ -2944,9 +2944,9 @@ charge par l’assurance obligatoire des soins que lorsqu’elles sont pratiqué
 par des fournisseurs de prestations qualifiés.
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 9 nov. 2005 (RO 2006 23). Mise à
-jour selon le ch. II de l’O du DFI du 3 juillet 2006 (RO 2006 2957), le ch. II al. 1 de l’O
-du DFI du 20 déc. 2006 (RO 2006 5769), 28 juin 2007 (RO 2007 3581) et du 21 nov.
-2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
+jour selon le ch. II de l’O du DFI du 3 juillet 2006 (RO 2006 2957), le ch. II al. 1 des O
+du DFI du 20 déc. 2006 (RO 2006 5769), 28 juin 2007 (RO 2007 3581), du 21 nov. 2007
+(RO 2007 6839) et du 26 juin 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 3553).
 
 45
 
@@ -3198,9 +3198,14 @@ Oui
 Sont inclus les frais d’opération du
 isolée
 donneur, y compris le traitement des
-complications éventuelles et une indemnité adéquate pour la perte de gain effective. La responsabilité de l’assureur du
-receveur en cas de décès éventuel du
-donneur est exclue.
+complications éventuelles ainsi que les
+prestations visées à l’art. 14, al. 1 et 2, de
+la loi fédérale du 8 octobre 2004 sur la
+transplantation167 et à l’art. 12 de
+l’ordonnance du 16 mars 2007 sur la
+transplantation168.
+La responsabilité de l’assureur du receveur en cas de décès éventuel du donneur
+est exclue.
 Transplantation
 Oui
 En cas d’affections cardiaques graves
@@ -3222,21 +3227,21 @@ registre de SwissTransplant.
 Transplantation
 Non
 cœur-poumon
-Transplantation isolée
-Oui
-Exécution dans un centre qui dispose de
-du foie
-l’infrastructure nécessaire et de l’expérience adéquate («fréquence minimale»:
-en moyenne dix transplantations de foie
-par année).
+
+167
+168
 
 48
+
+RS 810.21
+RS 810.211
 
 1.7.2002
 1.1.2004
 
-25.3.1971
-23.3.1972
+25.3.1971/
+23.3.1972/
+1.8.2008
 
 31.8.1989
 
@@ -3244,8 +3249,6 @@ par année).
 
 31.8.1989/
 1.4.1994
-31.8.1989/
-1.3.1995
 
 832.112.31
 
@@ -3263,17 +3266,18 @@ Décision
 valable à
 partir du
 
+Transplantation isolée
+du foie
+
+Oui
+
+31.8.1989/
+1.3.1995
+
 Transplantation du foie
 d’un donneur vivant
 
 Oui
-
-1.7.2002/
-1.1.2003/
-1.1.2005/
-1.7.2005
-jusqu’au
-30.6.2008
 
 Transplantation
 simultanée du
@@ -3286,26 +3290,25 @@ du pancréas
 
 Non
 
+Exécution dans un centre qui dispose de
+l’infrastructure nécessaire et de l’expérience adéquate («fréquence minimale»:
+en moyenne dix transplantations de foie
+par année).
 En cours d’évaluation
-Prise en charge seulement si l’assureur
-a donné préalablement une garantie
-spéciale et avec l’autorisation expresse
-du médecin-conseil.
+Prise en charge seulement si l’assureur a
+donné préalablement une garantie spéciale et avec l’autorisation expresse du
+médecin-conseil.
 Réalisation dans les centres suivants:
 Hôpital universitaire de Zurich, Hôpital
 cantonal universitaire de Genève.
 Sont inclus les frais d’opération du
 donneur, y compris le traitement des
-complications éventuelles et une indemnité adéquate pour la perte de gain effective. La responsabilité de l’assureur du
-receveur en cas de décès éventuel du
-donneur est exclue.
-Les fournisseurs de prestations doivent
-tenir un registre d’évaluation uniformisé,
-incluant un rapport annuel établi à
-l’attention de l’OFSP (monitoring: nombre de cas, indication, déroulement pour
-le receveur/le donneur, coûts totaux pour
-le receveur et le donneur, calculés
-séparément).
+complications éventuelles ainsi que les
+prestations visées à l’art. 14, al. 1 et 2, de
+la loi sur la transplantation et à l’art. 12
+de l’ordonnance sur la transplantation.
+La responsabilité de l’assureur du receveur en cas de décès éventuel du donneur
+est exclue.
 Aux centres suivants: Hôpital universitaire de Zurich, Hôpital cantonal universitaire de Genève, si le centre participe
 au registre de SwissTransplant.
 En cours d’évaluation
@@ -3365,6 +3368,14 @@ la surface corporelle totale.
 
 1.1.1997/
 1.1.2001
+
+1.7.2002/
+1.1.2003/
+1.1.2005/
+1.7.2005/
+1.7.2008
+jusqu’au
+31.12.2011
 
 1.1.2003
 
@@ -6381,28 +6392,28 @@ médecin-conseil.
 
 Assurance-maladie
 
-Annexe 2167
+Annexe 2169
 (art. 20a)
 
 Liste des moyens et appareils (LiMA)
 
-Annexe 3168
+Annexe 3170
 (art. 28)
 
 Liste des analyses
 
-Annexe 4169
+Annexe 4171
 (art. 29)
 
 Liste des médicaments avec tarif
 
-167
+169
 
 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er août 2007
 (voir RO 2007 3581 ch. II al. 2).
-168 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janvier 2008
+170 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janvier 2008
 (voir RO 2007 6839 ch. II al. 2).
-169 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er juillet 2005
+171 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er juillet 2005
 (voir RO 2005 2875 ch. II al. 2).
 
 82
