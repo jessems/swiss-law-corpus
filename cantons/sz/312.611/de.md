@@ -3,24 +3,20 @@ jurisdiction: "SZ"
 number: "312.611"
 title: "Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels"
 lang: "de"
-version: "1989-02-01"
-source: "https://www.lexfind.ch/tolv/83172/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/83173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16839"
 format: "pdf"
 ---
 
 312.611
-Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels
-
-1
-
+Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels 1
 (Vom 13. März 1944)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 4 des Kantonsratsbeschlusses vom 25. Januar 1944 über den
 Beitritt des Kantons Schwyz zur interkantonalen Übereinkunft betreffend den
-2
-Viehhandel,
+Viehhandel,2
 
 beschliesst:
 §1
@@ -33,40 +29,40 @@ gelten der Verkauf der im Betriebe nachgewachsenen oder abgehenden Tiere
 und der Ankauf von allfälligen Ersatztieren sowie ein weiterer Umsatz von sechs
 Stück Pferden oder Grossvieh und zehn Stück Kleinvieh, wenn der Betriebsinhaber Pferde oder Grossvieh und Kleinvieh besitzt, und zehn Stück Kleinvieh,
 wenn er nur Kleinvieh besitzt.
-§3
-
-3
-
-1
-
-Der Vollzug dieser Verordnung wird dem Volkswirtschaftsdepartement übertragen.
-2
+§33
+Der Vollzug dieser Verordnung wird dem Departement des Innern übertragen.
 Gegen dessen Verfügungen kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden.
 3
 Mit der direkten Überwachung des Viehhandels werden der Kantonstierarzt, die
 Bezirkstierärzte und die Viehinspektoren, die Fleischschauer und das Polizeikorps beauftragt.
-§4
 1
-
-Gesuche um Erteilung des Viehhandelspatentes sind dem Volkswirtschaftsdepartement unter Beilage der in § 8 des Viehhandelskonkordates verlangten Ausweise einzureichen.
 2
-Das Volkswirtschaftsdepartement organisiert die Einführungskurse für Viehhändler (Art. 7 der Verordnung des Bundesrates über seuchenpolizeiliche Massnahmen im Viehhandel und Art. 5, 6 der Verfügung des Eidgenössischen Volkswirtschaftsdepartements in gleicher Sache vom 29. November 1943).
+
+§44
+1
+Gesuche um Erteilung des Viehhandelspatentes sind dem Departement des
+Innern unter Beilage der in § 8 des Viehhandelskonkordates verlangten Ausweise
+einzureichen.
+2
+Das Departement des Innern organisiert die Einführungskurse für Viehhändler
+(Art. 7 der Verordnung des Bundesrates über seuchenpolizeiliche Massnahmen
+im Viehhandel und Art. 5, 6 der Verfügung des Eidgenössischen Volkswirtschaftsdepartements in gleicher Sache vom 29. November 1943).
 3
 Die Kurskosten gehen zulasten der Kursteilnehmer.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2009
 
 1
 
 312.611
-§5
+§55
 Patent-Erneuerungsgesuche sind alljährlich bis zum 1. Dezember auf amtlichem
 Formular und unter Beilage einer Photo des Bewerbers dem Sekretariat des
-Volkswirtschaftsdepartements einzureichen.
-§6
+Departements des Innern einzureichen.
+§66
 1
-
 Die Viehhändler sind verpflichtet, die Viehhandelskontrollen gewissenhaft zu
-führen und sie jeweilen bis zum 31. Januar des folgenden Jahres dem Sekretariat des Volkswirtschaftsdepartements einzusenden.
+führen und sie jeweilen bis zum 31. Januar des folgenden Jahres dem Sekretariat des Departements des Innern einzusenden.
 2
 Ergibt die Überprüfung, dass die Kontrollen unrichtig oder unvollständig sind,
 so kann dem Händler das Patent entzogen oder es kann ihm die Erneuerung
@@ -74,53 +70,65 @@ verweigert werden.
 3
 Die Umsatzgebühren für die in der Kontrolle nicht aufgeführten Tiere werden
 um die Hälfte erhöht.
-§7
-Die Viehinspektoren haben bis Mitte Januar des folgenden Jahres dem Sekretariat des Volkswirtschaftsdepartements die Viehhandelskontrollen abzuliefern.
-Innert der gleichen Frist haben die Fleischschauer die Gesundheitsscheine der
-an die Schlachtbank gelieferten Tiere dem Sekretariat des Volkswirtschaftsdepartements einzusenden.
+
+§77
+Die Viehinspektoren haben bis Mitte Januar des folgenden Jahres dem Sekretariat des Departements des Innern die Viehhandelskontrollen abzuliefern. Innert
+der gleichen Frist haben die Fleischschauer die Gesundheitsscheine der an die
+Schlachtbank gelieferten Tiere dem Sekretariat des Departements des Innern
+einzusenden.
 §8
 1
-
-Die Organe der Seuchenpolizei (§ 3 Abs. 3) haben dem zuständigen Bezirksamte von allen Widerhandlungen gegen die Vorschriften über den Viehhandel
-Anzeige zu erstatten.
+Die Organe der Seuchenpolizei (§ 3 Abs. 3) haben dem zuständigen Bezirksamte von allen Widerhandlungen gegen die Vorschriften über den Viehhandel Anzeige zu erstatten.
 2
 Zuständig zur Ahndung von Übertretungen des Viehhandelskonkordates (§ 26
 Abs. 2) sind die Bezirksämter.
-§9
-1
 
+§9
 Ausfällung und der Einzug der Strafen erfolgen durch die Bezirksämter gemäss
 den Vorschriften über die Verhängung von Geldbussen.
 2
 Die Geldbussen fallen je zur Hälfte in die Bezirkskasse und in den Viehkassafonds.
-§ 10
 1
 
+§ 10 8
+1
 Die Bezirksämter haben jeden Monat die ausgefällten Bussen dem kantonalen
-Volkswirtschaftsdepartement anzuzeigen.
+Departement des Innern anzuzeigen.
 2
-Wird eine Busse von Betroffenen bestritten, so ist das Volkswirtschaftsdepartement befugt, Einsicht in den Strafuntersuch zu nehmen, Aktenergänzungen zu
-verlangen und sich bei den Gerichtsverhandlungen vertreten zu lassen.
+Wird eine Busse von Betroffenen bestritten, so ist das Departement des Innern
+befugt, Einsicht in den Strafuntersuch zu nehmen, Aktenergänzungen zu verlangen und sich bei den Gerichtsverhandlungen vertreten zu lassen.
+
 2
 
 312.611
 § 11
 Das Verzeichnis der ausgestellten Viehhandelspatente ist im Amtsblatt zu veröffentlichen.
 § 12
-Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirt4
-schaftsdepartement, rückwirkend auf den 1. Januar 1944 in Kraft.
+Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirtschaftsdepartement,9 rückwirkend auf den 1. Januar 1944 in Kraft.10
 
 1
-
-GS 12-358 mit Änderung vom 17. März 1988 (GS 17-776).
+GS 12-358 mit Änderungen vom 17. März 1988 (GS 17-776) und vom 17. Juni 2008 (GS 2222l).
+2
 SRSZ 312.610.
 3
-Abs. 2 in der Fassung vom 17. März 1988; in Kraft getreten am 1. Februar 1989.
+Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 2 in der Fassung vom 17. März 1988.
 4
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+5
+Fassung vom 17. Juni 2008.
+6
+Abs. 1 in der Fassung vom 17. Juni 2008.
+7
+Fassung vom 17. Juni 2008.
+8
+Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+9
 Das Eidgenössische Volkswirtschaftsdepartement erklärte nachträglich, dass diese Verordnung
 ohne seine Genehmigung in Kraft treten könne.
-2
+10
+Änderungen vom 17. März 1988 sind am 1. Februar 1989 und vom 17. Juni 2008 am 1. Juli
+2008 (Abl 2008 1339) in Kraft getreten
 
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 3
