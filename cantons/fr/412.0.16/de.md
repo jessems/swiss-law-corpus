@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Beschluss über das Schulgeld an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/29323/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Art. 1
 Geltungsbereich
 Dieser Beschluss gilt für folgende Schulen: die Kollegien St. Michael,
 Heilig Kreuz, Gambach und das Kollegium des Südens sowie die
-Kantonale Diplommittelschule.
+Fachmittelschule Freiburg.
 
 1
 
@@ -89,7 +89,6 @@ Befreiung
 Bei ausserordentlichen Umständen kann die Direktion für Erziehung,
 Kultur und Sport die vollständige oder teilweise Befreiung von der
 Schulgeldpflicht gewähren.
-
 2
 
 Schulen der Sekundarstufe 2, Schulgeld – B

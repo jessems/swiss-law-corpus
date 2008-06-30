@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Beschluss über das Schulgeld an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/29323/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ Arrête :
 Art. 1
 Champ d’application
 Le présent arrêté s’applique aux écoles suivantes : les Collèges cantonaux
-Saint-Michel, Sainte-Croix, de Gambach et du Sud ainsi que l’Ecole
-cantonale de degré diplôme.
+Saint-Michel, Sainte-Croix, de Gambach et du Sud ainsi que l’Ecole de
+culture générale de Fribourg.
 
 1
 
