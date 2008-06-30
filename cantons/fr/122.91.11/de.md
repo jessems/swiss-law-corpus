@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26197/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/26201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -851,38 +851,13 @@ Art. 45
 Entscheid des Auftraggebers
 
 3. KAPITEL
-Zentrales Vergaberegister
-Archivierung
-Art. 46
-Registerführung
-1 Die Bau-, Liefer- und Dienstleistungsaufträge, die nach der
-Interkantonalen Vereinbarung und dem vorliegenden Reglement vergeben
-werden, werden in einem zentralen Vergaberegister vermerkt.
-2 Das Register wird von der Raumplanungs-, Umwelt- und Baudirektion
-geführt.
-Art. 47
-Mitteilung
-Die Auftraggeber übermitteln der Raumplanungs-, Umwelt- und
-Baudirektion unverzüglich eine Kopie jedes Vergabeentscheides zur
-Eintragung in das Register.
-2 Der Vergabeentscheid von Lieferaufträgen ist der Raumplanungs-,
-Umwelt- und Baudirektion nur mitzuteilen, wenn die Aufträge an ein und
-dasselbe Unternehmen im Jahr 10 000 Franken übersteigen.
-3 Aufträge, die durch einen interkantonalen Pool vergeben werden, werden
-nicht im zentralen Vergaberegister aufgeführt.
-1
-
+Statistik und Archivierung
+Art. 46 und 47
+…
 Art. 47a Statistik (Art. 4 Abs. 2 Bst. e IVöB)
 Die Raumplanungs-, Umwelt- und Baudirektion übermittelt dem
 Interkantonalen Organ auf dessen Aufforderung die jährliche Statistik über
 die Aufträge im Staatsvertragsbereich zuhanden des Bundes.
-
-18
-
-Öffentliches Beschaffungswesen – R
-
-122.91.11
-
 Art. 47b Archivierung (Art. 13 Bst. i IVöB)
 1 Soweit nicht weitergehende Bestimmungen bestehen, werden die
 Vergabeakten während mindestens drei Jahren nach dem rechtsgültigen
@@ -896,10 +871,17 @@ e) Verfügungen im Rahmen des Vergabeverfahrens;
 f) das berücksichtigte Angebot;
 g) Berichte über die im Staatsvertragsbereich freihändig vergebenen
 Aufträge (Art. 9 Abs. 2).
+
+18
+
+Öffentliches Beschaffungswesen – R
+
+122.91.11
+
 4. KAPITEL
 Wettbewerb
 Art. 48
-Für den Bau eines Gebäudes oder eines Kunstbauwerkes findet
+1 Für den Bau eines Gebäudes oder eines Kunstbauwerkes findet
 grundsätzlich ein Wettbewerb statt.
 2 Der Auftraggeber kann jedoch auf den Wettbewerb verzichten, wenn der
 Wert tiefer liegt als:
@@ -914,18 +896,10 @@ des
 Schweizerischen
 Ingenieurund
 Architektenvereins.
-1
-
-19
-
-Öffentliches Beschaffungswesen – R
-
-122.91.11
-
 5. KAPITEL
 Strafbestimmung
 Art. 49
-1 Schwer wiegende Widerhandlungen gegen die Vergabebestimmungen
+Schwer wiegende Widerhandlungen gegen die Vergabebestimmungen
 werden durch Verwarnung, Entzug des erteilten Auftrags, Auferlegung
 einer Busse von bis zu 10 % der bereinigten Angebotssumme oder
 Ausschluss von künftigen Vergaben für die Dauer bis zu fünf Jahren
@@ -934,11 +908,19 @@ geahndet.
 werden.
 3 Diese Sanktionsmöglichkeiten gelten unbeschadet weiterer rechtlicher
 Schritte gegen den fehlbaren Anbieter.
+1
+
 6. KAPITEL
 Schlussbestimmungen
 Art. 50
 Aufhebung bisherigen Rechts
 Es werden aufgehoben:
+19
+
+122.91.11
+
+Öffentliches Beschaffungswesen – R
+
 a) das Reglement vom 16. April 1974 über die Ausschreibung und
 Vergebung von Arbeiten und Lieferungen für den Staat (SGF
 122.91.41);
@@ -955,13 +937,6 @@ Inkrafttreten
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
 ———————
-
-20
-
-122.91.11
-
-Öffentliches Beschaffungswesen – R
-
 Anhang 1
 Bauaufträge
 
@@ -999,6 +974,12 @@ Referenznummer
 Anhang 2
 Nachweise
 1. Handelsregisterauszug
+20
+
+Öffentliches Beschaffungswesen – R
+
+122.91.11
+
 2. Betreibungsregisterauszug
 3. Erklärung über Anzahl und Funktion der in den drei Jahren vor der
 Ausschreibung im Unternehmen beschäftigten Personen
@@ -1026,12 +1007,6 @@ wichtigsten Leistungen
 8. Referenzen, bei denen der Auftraggeber die ordnungsgemässe
 Erbringung dieser Leistungen überprüfen und insbesondere folgende
 Auskünfte einholen kann: Wert der Leistung; Zeit und Ort der
-21
-
-Öffentliches Beschaffungswesen – R
-
-122.91.11
-
 Leistungserbringung; Stellungnahme (des damaligen Auftraggebers),
 ob die Leistung den anerkannten Regeln der Technik entsprach und ob
 sie ordnungsgemäss erbracht wurde
@@ -1057,5 +1032,10 @@ gewährt werden
 die Ausführung des ausgeschriebenen Auftrags vorgesehenen
 verantwortlichen Personen
 17. Nachweis der Bezahlung von Sozialabgaben und Steuern
+21
+
+Öffentliches Beschaffungswesen – R
+
+122.91.11
 
 22
