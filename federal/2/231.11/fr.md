@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordonnance du 26 avril 1993 sur le droit d'auteur et les droits voisins (Ordonnance sur le droit d'auteur, ODAu)"
 short: "ODAu"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20070501-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ sur le droit d’auteur et les droits voisins
 231.11
 
 (Ordonnance sur le droit d’auteur, ODAu)
-du 26 avril 1993 (Etat le 1er mai 2007)
+du 26 avril 1993 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 52, al. 2, 55, al. 2, et 78 de la loi fédérale du 9 octobre 1992 sur le droit
-d’auteur et les droits voisins (loi sur le droit d’auteur, LDA)1,
-vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle (LIPI)2,
-vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
-à améliorer les finances fédérales3,4
+vu les art. 39b, 55, al. 2, et 78 de la loi du 9 octobre 1992 sur le droit d’auteur
+(LDA)1,
+vu l’art. 2, al. 2, de la loi fédérale du 24 mars 1995 sur le statut et les tâches de
+l’Institut Fédéral de la Propriété Intellectuelle2,
+vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
+et de l’administration3,4
 arrête:
 
 Chapitre 1
@@ -37,13 +38,16 @@ Nomination
 
 1 Lors de la nomination des membres de la Commission arbitrale fédérale pour la
 
-gestion de droits d’auteur et de droits voisins (Commission arbitrale), le Conseil fédéral veille à ce que celle-ci soit composée de manière équilibrée et représente
-équitablement les milieux concernés, les quatre communautés linguistiques, les régions du pays ainsi que les deux sexes.
+gestion de droits d’auteur et de droits voisins (Commission arbitrale), le Conseil
+fédéral veille à ce que celle-ci soit composée de manière équilibrée et représente
+équitablement les milieux concernés, les quatre communautés linguistiques, les
+régions du pays ainsi que les deux sexes.
 2 Le Conseil fédéral désigne le président, les membres assesseurs et leurs rempla-
 
 çants ainsi que les autres membres. Le vice-président est choisi parmi les membres
 assesseurs.
 3 Le Département fédéral de justice et police (département) fait publier dans la
+
 Feuille fédérale les nom, prénom et domicile des membres nommés pour la première
 fois.
 4 Le département soumet des propositions au Conseil fédéral pour les nominations et
@@ -56,26 +60,24 @@ RS 231.1
 2
 RS 172.010.31
 3
-RS 611.010
+RS 172.010
 4
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2427).
 
 1
 
 231.11
 Art. 2
 
-Droit d'auteur
+Droit d’auteur
 
 Statut
 
-1 La durée du mandat et les modalités de démission des membres de la Commission
+1 La durée du mandat, les modalités de démission et le calcul des indemnités des
 
-arbitrale sont réglées par l’ordonnance du 2 mars 1977 réglant les fonctions de commissions extra-parlementaires, d’autorités et de délégations de la Confédération5; les
-indemnités sont calculées conformément à l’ordonnance du 1er octobre 1973 sur les
-indemnités versées aux membres des commissions, aux experts et aux personnes
-chargées d’assumer un autre mandat6.
+membres de la Commission arbitrale sont réglées par l’ordonnance du 3 juin 1996
+sur les commissions5.6
 2 Les membres de la Commission arbitrale sont soumis au secret de fonction.
 
 Art. 3
@@ -95,8 +97,8 @@ Secrétariat
 
 président de ladite commission; le secrétariat est dirigé par un secrétaire-juriste. Le
 département met à la disposition de la Commission arbitrale l’infrastructure nécessaire.7
-1bis Les rapports de service des employés du secrétariat sont régis par le statut des
-fonctionnaires du 30 juin 19278 et par ses ordonnances d’exécution.9
+1bis Les rapports de travail du personnel du secrétariat sont régis par la législation sur
+le personnel de la Confédération.8
 2 Dans l’exercice de ses fonctions, le secrétariat est indépendant des autorités admi-
 
 nistratives et n’est lié qu’aux directives du président.
@@ -125,32 +127,30 @@ bal.
 7
 8
 
-9
-
 2
 
-[RO 1977 549, 1983 842. RO 1996 1651 art. 21 let. a]. Voir actuellement l’O du 3 juin
-1996 sur les commissions (RS 172.31).
-[RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b].
+RS 172.31
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2427).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
-RS 172.221.10. Le statut est abrogé. Seuls les art. 6, al. 3, 14a et 36, al. 2 restent en
-vigueur. Voir actuellement la loi du 24 mars 2000 sur le personnel de la Confédération
-(RS 172.220.1).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Nouvelle teneur selon le
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2427).
 
-Droit d'auteur – O
+Droit d’auteur – O
 
-Art. 5
+Art. 59
 
 231.11
 
 Information
 
-La Commission arbitrale informe le public de sa jurisprudence. Elle publie notamment des décisions de principe dans la «Jurisprudence des autorités administratives
-de la Confédération» ou, d’entente avec la Chancellerie fédérale, dans d’autres organes officiels ou non officiels qui diffusent des informations relatives à la juridiction
-administrative.
+1 La Commission arbitrale publie ses décisions de principe dans des organes officiels
+
+ou non officiels qui diffusent les informations relatives à l’administration de la
+justice par la juridiction administrative.
+2 Elle peut publier ses décisions dans une base de données sur son site Internet.
+
 Art. 6
 
 Siège
@@ -189,14 +189,18 @@ Art. 10
 
 Ouverture de la procédure
 
-1 Le président ouvre la procédure d’approbation en désignant, conformément à l’art.
+1 Le
 
-57 LDA, les membres de la Chambre arbitrale et en faisant circuler parmi eux les
-exemplaires des demandes avec les annexes et autres documents éventuels.
+président ouvre la procédure d’approbation en désignant, conformément à
+l’art. 57 LDA, les membres de la Chambre arbitrale et en faisant circuler parmi eux
+les exemplaires des demandes avec les annexes et autres documents éventuels.
 
+9
 10
 11
 
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2427).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
 Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152).
@@ -205,15 +209,16 @@ Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152).
 
 231.11
 
-Droit d'auteur
+Droit d’auteur
 
 2 Le président remet la demande d’approbation d’un tarif aux associations représen-
 
-tatives des utilisateurs qui participent aux négociations avec les sociétés de gestion et
-leur fixe un délai équitable pour lui faire part, sous forme écrite, de leurs observations.
+tatives des utilisateurs qui participent aux négociations avec les sociétés de gestion
+et leur fixe un délai équitable pour lui faire part, sous forme écrite, de leurs observations.
 3 S’il ressort nettement de la demande d’approbation que les négociations avec les
 
-associations représentatives des utilisateurs (art. 46, al. 2, LDA) ont abouti à un accord, il n’est pas nécessaire de requérir des observations.
+associations représentatives des utilisateurs (art. 46, al. 2, LDA) ont abouti à un
+accord, il n’est pas nécessaire de requérir des observations.
 Art. 1112
 
 Décision par voie de circulation
@@ -252,7 +257,8 @@ Adaptation des projets de tarif
 
 1 Lorsque la Chambre arbitrale juge qu’un tarif ou certaines dispositions d’un tarif
 
-ne peuvent être approuvés, elle donne alors l’occasion à la société de gestion de modifier son projet de tarif avant de prendre sa décision, de telle sorte qu’une approbation soit possible.
+ne peuvent être approuvés, elle donne alors l’occasion à la société de gestion de
+modifier son projet de tarif avant de prendre sa décision, de telle sorte qu’une approbation soit possible.
 2 Si la société de gestion ne fait pas usage de cette possibilité, la Chambre arbitrale
 
 peut alors apporter elle-même les modifications nécessaires (art. 59, al. 2, LDA).
@@ -264,7 +270,7 @@ peut alors apporter elle-même les modifications nécessaires (art. 59, al. 2, L
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5152).
 
-Droit d'auteur – O
+Droit d’auteur – O
 
 Art. 16
 
@@ -287,6 +293,147 @@ délai de recours.15
 mentionnés nommément; la signature du secrétaire-juriste figure à côté de celle du
 président.
 
+Section 316
+
+Taxes
+
+Art. 16a
+
+Taxes et débours
+
+1 Les art. 1, let. a, 2 et 14 à 18 de l’ordonnance du 10 septembre 1969 sur les frais et
+
+indemnités en procédure administrative17 s’appliquent par analogie aux taxes pour
+l’examen et l’approbation des tarifs des sociétés de gestion (art. 55 à 60 LDA).
+2 Les débours de la Commission arbitrale sont facturés séparément. Ils comprennent
+
+notamment:
+a.
+
+les indemnités journalières et les autres indemnités;
+
+b.
+
+les frais occasionnés par l’administration des preuves, les enquêtes scientifiques, les examens particuliers et l’obtention des informations et des pièces
+nécessaires;
+
+c.
+
+les frais occasionnés par les travaux que la Commission arbitrale fait exécuter par des tiers;
+
+d.
+
+les frais de transmission et de communication.
+
+Art. 16b
+
+Obligation de paiement
+
+1 La société de gestion qui soumet le tarif à approbation paie les taxes et les débours.
+2 Lorsque plusieurs sociétés de gestion sont astreintes au paiement des mêmes frais,
+
+elles en répondent solidairement.
+13
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5152).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5152).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5152).
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2427).
+RS 172.041.0
+
+5
+
+231.11
+
+Droit d’auteur
+
+3 Dans les cas où cela paraît justifié, la Commission arbitrale peut astreindre les
+
+associations représentatives des utilisateurs participant à la procédure au paiement
+d’une partie des frais.
+Art. 16c
+
+Echéance
+
+Les taxes et les débours sont exigibles dès la notification de la décision motivée par
+écrit.
+Art. 16d
+
+Applicabilité de l’ordonnance générale sur les émoluments
+
+Dans la mesure où la présente ordonnance ne contient pas de règle particulière, les
+dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments18
+sont applicables.
+
+Chapitre 1a19
+Art. 16e
+
+Observatoire des mesures techniques
+
+Organisation
+
+1 L’observateur des mesures techniques assume les tâches de l’observatoire au sens
+
+de l’art. 39b, al. 1, LDA. Le Conseil fédéral nomme l’observateur.
+2 L’observateur s’acquitte de ses tâches de manière autonome et est rattaché admi-
+
+nistrativement à l’Institut Fédéral de la Propriété Intellectuelle.
+3 L’observateur dispose d’un secrétariat qui est dirigé par l’Institut Fédéral de la
+
+Propriété Intellectuelle. Ce dernier supporte les coûts de l’observatoire.
+4 L’observatoire ne prélève pas de taxes pour ses activités.
+
+Art. 16f
+
+Accomplissement des tâches
+
+1 L’observatoire clarifie, sur la base de ses propres observations (art. 39b, al. 1,
+
+let. a, LDA) ou sur celle d’annonces (art. 16g), s’il existe des indices d’une utilisation abusive de mesures techniques.
+2 S’il constate de tels indices, il s’efforce, en tant que médiateur (art. 39b, al. 1,
+
+let. b, LDA), de parvenir à un règlement amiable avec les parties concernées.
+3 Il rend périodiquement compte au Conseil fédéral et informe de manière appro-
+
+priée la collectivité publique sur son activité; il n’a pas le pouvoir de prendre des
+décisions, ni de donner des instructions.
+4 Pour exercer ses attributions, il peut aussi faire appel à des mandataires qui ne font
+
+pas partie de l’Administration fédérale; ces personnes sont tenues au secret.
+
+18
+19
+
+6
+
+RS 172.041.1
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2427).
+
+231.11
+
+Droit d’auteur – O
+
+Art. 16g
+
+Annonces
+
+1 Quiconque suppose que des mesures techniques sont utilisées de manière abusive
+
+peut l’annoncer par écrit à l’observatoire.
+2 L’observatoire confirme la réception de l’annonce et l’examine conformément à
+
+l’art. 16f, al. 1.
+3 Il informe les parties concernées du résultat de sa vérification.
+
 Chapitre 2
 
 Protection des logiciels
@@ -303,7 +450,8 @@ la création d’un exemplaire de travail nécessaire à ces activités;
 b.
 
 le contrôle du fonctionnement du programme ainsi que son examen ou ses
-tests dans le but de rechercher des idées et des principes à la base d’un élément de programme lorsque cela s’effectue dans le cadre d’opérations découlant d’une utilisation conforme.
+tests dans le but de rechercher des idées et des principes à la base d’un élément de programme lorsque cela s’effectue dans le cadre d’opérations
+découlant d’une utilisation conforme.
 
 2 Aux termes de l’art. 21, al. 1, LDA, les informations nécessaires sur les interfaces
 
@@ -314,240 +462,160 @@ librement accessibles à l’utilisateur du programme.
 LDA, notamment lorsque les informations des interfaces obtenues lors du décryptage sont utilisées pour le développement, l’élaboration et la commercialisation d’un
 programme dont l’expression est fondamentalement similaire.
 
-13
-14
-15
+Chapitre 2a20
 
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
+…
 
-5
+Art. 17a
+
+20
+
+Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés
+(RS 151.31). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008
+(RO 2008 2427).
+
+7
 
 231.11
 
-Droit d'auteur
-
-Chapitre 2a16
-
-Extension de la surveillance fédérale
-
-Art. 17a
-1 En complément de l’art. 40, al. 1, LDA, la gestion des droits exclusifs de repro-
-
-duction et de mise en circulation d’œuvres littéraires, scientifiques et autres œuvres
-recourant à la langue est soumise à la surveillance de la Confédération dans la mesure où:
-a.
-
-la reproduction et la mise en circulation servent exclusivement à rendre
-l’œuvre accessible aux personnes handicapées au sens de la loi du 13 décembre 2002 sur l’égalité pour les handicapés17;
-
-b.
-
-il s’agit d’œuvres publiées;
-
-c.
-
-ces droits ne sont pas exercés dans un but lucratif.
-
-2 L’al. 1 ne s’applique pas si l’œuvre est déjà disponible sous une forme accessible
-
-aux personnes handicapées et à un prix convenable.
+Droit d’auteur
 
 Chapitre 3
 
 Intervention de l’Administration des douanes
 
-Art. 1818
+Art. 1821
 
-Etendue
+Domaine d’application
 
-L’intervention de l’Administration des douanes s’étend à l’importation et à
-l’exportation de produits lorsqu’il y a lieu de soupçonner que la mise en circulation
-de ces produits contrevient à la législation en vigueur en Suisse dans le domaine du
-droit d’auteur ou des droits voisins. Elle s’étend également à l’entreposage de tels
-produits dans un entrepôt douanier ouvert, dans un entrepôt de marchandises de
-grande consommation ou dans un dépôt franc sous douane.
+L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
+territoire douanier suisse et de sortie dudit territoire de produits lorsqu’il y a lieu de
+soupçonner que la mise en circulation de ces produits contrevient à la législation
+suisse régissant le droit d’auteur ou les droits voisins.
 Art. 19
 
 Demande d’intervention
 
-1 Les ayants droit doivent déposer leur demande d’intervention auprès de la Direc-
+1 Le titulaire des droits d’auteur ou des droits voisins, ou le preneur de licence ayant
 
-tion générale des douanes. Dans les cas urgents, la demande peut être déposée directement auprès du bureau de douane par lequel les produits suspects doivent être
-importés ou exportés.19
+qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction
+générale des douanes.22
 2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
 
 plus courte. Elle peut être renouvelée.
-
-16
-17
-18
-19
-
-6
-
-Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.31).
-RS 151.3
-Nouvelle teneur selon le ch. 1 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1778).
-
-Droit d'auteur – O
-
 Art. 20
-
-231.11
 
 Rétention
 
 1 Lorsque le bureau de douane retient des produits, il en assume la garde moyennant
 
 le paiement d’une taxe ou confie cette tâche à un tiers aux frais du requérant.
-2 Le requérant est autorisé à examiner les produits retenus. La personne en droit de
+2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
 
-disposer des produits peut assister à l’examen.
+propriétaire, une description précise et la quantité des produits retenus ainsi que le
+nom de l’expéditeur en Suisse ou à l’étranger desdits produits.23
 3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2bis,
 
 LDA, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les
-produits sont immédiatement libérés.20
-Art. 21
+produits sont immédiatement libérés.24
+Art. 20a25
 
-Taxes
+Echantillons
 
-Les taxes perçues pour une demande d’intervention ainsi que pour l’entreposage des
-produits retenus sont régies par l’ordonnance du 22 août 1984 sur les taxes de l’Administration des douanes21.
+1 Le
 
-Chapitre 422 Taxes
-Section 1
-Taxes de la Commission arbitrale
-Art. 21a
+requérant peut présenter une demande pour solliciter la remise ou l’envoi
+d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu
+d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
 
-Taxes et débours
+2 Le requérant peut présenter cette demande à la Direction générale des douanes en
 
-1 Les émoluments d’arrêté et les émoluments d’écritures pour l’examen et l’approba-
-
-tion des tarifs des sociétés de gestion (art. 55 et s. LDA) sont réglés par les art. 1 à 3
-de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure
-administrative23; les art. 14 à 20 de cette même ordonnance sont applicables aux
-frais de chancellerie.
-2 Les débours de la Commission arbitrale sont facturés séparément. Ces débours
-
-comprennent notamment:
-
-20
+même temps que la demande d’intervention ou, pendant la rétention des produits,
+directement au bureau de douane qui retient les produits.
 21
 22
 23
 24
-
-a.
-
-les indemnités journalières et les autres indemnités selon l’ordonnance du
-1er octobre 1973 sur les indemnités versées aux membres des commissions,
-aux experts et aux personnes chargées d’assumer un autre mandat24;
-
-b.
-
-les frais occasionnés par l’administration des preuves, les enquêtes scientifiques, les examens particuliers ou l’obtention des informations et des pièces
-nécessaires;
-
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
-(RO 1995 1778).
-[RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avril 2007
-sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5152).
-RS 172.041.0
-Voir actuellement l’O du 3 juin 1996 sur les commissions (RS 172.31).
-
-7
-
-231.11
-
-Droit d'auteur
-
-c.
-
-les frais occasionnés par les travaux que la Commission arbitrale fait exécuter par des tiers;
-
-d.
-
-les frais de transmission tels que frais de port, de téléphone et de télécopie.
-
-Art. 21b
-
-Personnes astreintes au paiement
-
-Les émoluments d’arrêté et d’écritures ainsi que le remboursement des débours sont
-dus par la société de gestion dont le tarif est soumis à l’approbation. Lorsque plusieurs sociétés de gestion sont astreintes au paiement des mêmes frais, elles en répondent solidairement. Dans les cas où cela paraît justifié, la Commission arbitrale
-peut astreindre les associations représentatives des utilisateurs participant à la procédure au paiement d’une partie des frais.
-Art. 21c
-
-Echéance et délai de paiement
-
-1 Les émoluments d’arrêté et d’écritures ainsi que le remboursement des débours
-
-sont exigibles dès la notification de la décision motivée par écrit.
-2 Le délai de paiement est de 30 jours dès l’échéance des taxes.
-
-Section 2
-
-Taxes de l’autorité de surveillance
-
-Art. 21d
-
-Principe
-
-1 Les sociétés de gestion qui bénéficient d’une autorisation de perception des droits
-
-d’auteur ou des droits voisins dont l’exercice est soumis à la surveillance de la
-Confédération doivent s’acquitter, en faveur de l’autorité de surveillance, de taxes
-calculées en fonction du travail effectué.
-2 Les taxes sont fixées de manière à ce qu’elles couvrent la totalité des frais occa-
-
-sionnés par l’activité de surveillance.
-Art. 21e
-
-Calcul des taxes et personnes astreintes au paiement
-
-1 Pour l’octroi, le renouvellement ou la modification d’autorisation, pour l’examen et
-
-l’approbation des rapports d’activité et des règlements de répartition ainsi que pour
-les activités particulières de l’autorité de surveillance, l’heure de travail est facturée
-entre 200 et 300 francs, en fonction du degré de difficulté.
-2 Ces taxes sont dues par la société de gestion à laquelle se rapporte la prestation de
-
-l’autorité de surveillance. Lorsque plusieurs sociétés de gestion sont astreintes au
-paiement pour la même prestation, elles en répondent solidairement. Dans les cas où
-cela paraît justifié, les tiers participant à la procédure peuvent être astreints au paiement d’une partie des frais.
-3 Les frais occasionnés par le recours à des experts externes, par des examens parti-
-
-culiers ou par l’obtention des informations et des pièces nécessaires sont facturés
-séparément.
+25
 
 8
 
-Droit d'auteur – O
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+(RO 1995 1778).
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
 
-Art. 21f
+Droit d’auteur – O
+
+Art. 20b26
 
 231.11
 
-Avance de frais et délai de paiement
+Protection des secrets de fabrication et d’affaires
 
-1 Les personnes qui sont astreintes au paiement de taxes peuvent être tenues de ver-
+1 L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire
 
-ser une avance de frais équitable.
-2 Les taxes doivent être payées jusqu’à la date indiquée par l’autorité de surveil-
+des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter
+cette demande.
+2 Si
 
-lance.
+l’Administration des douanes autorise le requérant à inspecter les produits
+retenus, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou
+du propriétaire, d’autre part.
+Art. 20c27
 
-Chapitre 525 Dispositions finales
+Conservation des moyens de preuve en cas de destruction
+des produits
+
+1 L’Administration des douanes conserve les échantillons prélevés durant un an à
+
+compter de la communication adressée au déclarant, au possesseur ou au propriétaire
+conformément à l’art. 77, al. 1, LDA. Après expiration de ce délai, elle invite le
+déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou
+à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
+2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
+
+photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+Art. 2128
+
+Emoluments
+
+Les émoluments perçus pour l’intervention de l’Administration des douanes sont
+fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
+fédérale des douanes29.
+
+Chapitre 430 …
+Art. 21a à 21f
+
+26
+27
+28
+29
+30
+
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 2541).
+RS 631.035
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du
+21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2427).
+
+9
+
+231.11
+
+Droit d’auteur
+
+Chapitre 531 Dispositions finales
 Art. 22
 
 Abrogation du droit en vigueur
@@ -555,17 +623,18 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-le règlement d’exécution du 7 février 194126 de la loi fédérale concernant la
-perception de droits d’auteur;
+le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la
+perception de droits d’auteur32;
 
 b.
 
-l’ordonnance du DFJP du 8 avril 198227 concernant l’octroi d’autorisations
-pour la perception de droits d’auteur;
+l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations
+pour la perception de droits d’auteur33;
 
 c.
 
-le règlement du 22 mai 195828 de la Commission arbitrale fédérale en matière de perception de droits d’auteur.
+le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière
+de perception de droits d’auteur34.
 
 Art. 23
 
@@ -573,20 +642,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1993.
 
-25
-26
-27
-28
+31
+32
+33
+34
+
+10
 
 Anciennement chap. 4.
 [RS 2 827; RO 1956 1802, 1978 1692, 1982 523]
 [RO 1982 525]
 [RO 1958 279]
-
-9
-
-231.11
-
-10
-
-Droit d'auteur
