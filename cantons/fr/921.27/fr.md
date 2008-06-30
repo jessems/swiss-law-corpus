@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.27"
 title: "Reglement über die besonderen Entschädigungen für das Personal des Amts für Wald, Wild und Fischerei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18266/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/18269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4269"
 format: "pdf"
 ---
@@ -70,9 +70,9 @@ Art. 4
 
 Montant et versement
 
-1 L’indemnité est égale à 1379 francs par année pour les ayants droit de
+1 L’indemnité est égale à 1465 francs par année pour les ayants droit de
 
-l’article 3 let. a, b et c et à 80 centimes par kilomètre pour les ayants droit
+l’article 3 let. a, b et c et à 85 centimes par kilomètre pour les ayants droit
 de l’article 3 let. d.
 2 L’indemnité est versée comme il suit :
 a) à la fin de l’année et en proportion du temps d’activité déployée pour
@@ -192,11 +192,13 @@ réel de l’équipement selon la SUVA. Elle est adaptée chaque année par
 rapport au montant figurant dans la brochure «Equipement de protection
 individuel du personnel forestier» éditée annuellement par la SUVA.
 2 Le montant de l’indemnité fixé à l’article 2 correspond à l’indice des prix
-à la consommation de novembre 2007 et le montant de l’indemnité fixé à
-l’article 6, à l’indice de novembre 2006. Les montants des autres
-indemnités fixés dans le présent règlement correspondent à l’indice des
-prix à la consommation de novembre 1996. Tous ces montants sont
-adaptés conformément à l’article 132 RPers, applicable par analogie.
+à la consommation de novembre 2007, les montants des indemnités fixés
+aux articles 4 al. 1 et 11a al. 5 correspondent au coût calculé au 1er juillet
+2008 et le montant de l’indemnité fixé à l’article 6, à l’indice de novembre
+2006. Les montants des autres indemnités fixés dans le présent règlement
+correspondent à l’indice des prix à la consommation de novembre 1996.
+Tous ces montants sont adaptés conformément à l’article 132 RPers,
+applicable par analogie.
 6a. Surveillance de la faune, de la flore, de la chasse et de la pêche
 Art. 11a Gardes-faune
 1 Les gardes-faune qui ne peuvent pas prendre un repas principal à leur
@@ -218,18 +220,20 @@ règlement.
 matériel informatique personnel pour exercer leur activité (travail de
 bureau) bénéficient de l’indemnité fixée à l’article 10b du présent
 règlement.
-5 Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
-déplacements nécessaires à l’accomplissement de leur travail touchent une
 5
 
 Personnel forestier, indemnités spéciales – R
 
 921.27
 
+5
+
+Les gardes-faune qui utilisent leur véhicule privé pour effectuer les
+déplacements nécessaires à l’accomplissement de leur travail touchent une
 indemnité kilométrique calculée selon le barème figurant dans l’annexe 2
 du RPers, augmentée de 10 centimes. Pour les transports lourds (p. ex.
 appareils de pêche électrique, bacs à poissons) ou lorsque le véhicule tracte
-une remorque, l’indemnité kilométrique est de 80 centimes.
+une remorque, l’indemnité kilométrique est de 85 centimes.
 Art. 11b Gardes auxiliaires
 Lorsqu’ils sont appelés à assumer des tâches spéciales ordonnées par le
 coordinateur ou la coordinatrice de région ou par le ou la garde-faune
