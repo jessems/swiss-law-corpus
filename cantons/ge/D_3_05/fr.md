@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/170854/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/170855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -1432,12 +1432,16 @@ Art. 288 Conseil d’Etat, pouvoir de transiger
 Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encourues pour droits d’enregistrement, de succession et de timbre.
 
 Titre IV Centimes additionnels cantonaux
-Art. 289 Fixation annuelle
-Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus
-et en fixe la quotité.
+Art. 289 (223) Fixation annuelle
+1 Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être
+perçus et en fixe la quotité.
+2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa
+2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans.
+3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 2e partie Impôts communaux
 Titre I Dispositions générales
+
 Art. 291 Droit fiscal des communes
 Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres
 ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants :
@@ -1530,10 +1534,10 @@ Art. 300 Perception par le canton
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
 Art. 300A(168) Informations
 Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de
+
 revenus.
 
 Titre III(90) Taxe professionnelle communale
-
 Art. 301 (150) Assujettissement
 1 Les communes peuvent prélever une taxe annuelle, dénommée taxe professionnelle communale, auprès de toutes les personnes physiques ou morales dès qu’elles remplissent les
 conditions d’assujettissement ci-dessous :
@@ -1619,13 +1623,13 @@ Intensité de rendement
 
 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la
 moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré.
+
 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération
 les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable.
 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification.
 Echelonnement des coefficients
 
 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en
-
 tenant compte des maxima fixés par l’article 307A, alinéa 1.
 Règlement
 
@@ -1711,11 +1715,11 @@ Art. 313 (150) Secret fiscal et devoirs de fonction
 1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder
 le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et
+
 exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181)
 3 Les membres de la commission de réclamation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de garder le secret le plus absolu sur toutes les
 déclarations et communications dont ils ont eu connaissance, ainsi que sur leurs délibérations.(181)
 4 Tout membre de la commission de réclamation qui enfreint le secret peut être révoqué de ses fonctions par le Conseil d’Etat et n’est pas rééligible. (181)
-
 Art. 314 (150) Réclamation
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation.
 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation à l’intention de la commission de réclamation, dans un délai de 30 jours à compter de la réception
@@ -1785,12 +1789,12 @@ Art. 360 (190) Echéance
 Art. 361 (190) Autorité et modalités de perception
 1 Tous les impôts cantonaux et communaux sont perçus par le département, qui prend les mesures nécessaires pour que les bordereaux de perception soient remis gratuitement et
 sous enveloppe fermée à chaque contribuable.
+
 2 Il doit être fourni aux contribuables la faculté de payer leurs impôts au moyen de chèques postaux.
 3 Il peut être perçu en cours d’année des acomptes provisionnels, calculés sur la base des impôts de l’année précédente, ainsi que des majorations ne dépassant pas 3% en cas de
 retard dans le versement de ces acomptes; le Conseil d’Etat en fixe les modalités par règlement.
 4 Le montant résultant de la différence entre le total des acomptes provisionnels versés et l’impôt échu, supérieur au total des acomptes provisionnels, porte intérêt au taux légal dès le
 premier jour qui suit la période fiscale.
-
 Art. 362 (190) Contenu des bordereaux
 Les bordereaux de perception doivent être datés. Ils contiennent notamment l’énumération des taxes, impôts, majorations, amendes, intérêts et centimes additionnels à payer par le
 contribuable et portent l’avertissement d’avoir à effectuer le paiement dans un délai qui y est indiqué.
@@ -1864,11 +1868,11 @@ impôts dus sont payés ou qu’ils ont fait l’objet de sûretés.
 Titre VII Recouvrement d’avances
 Art. 372 Recouvrement d’avances
 1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé
+
 par le recouvrement des contributions directes.
 2 Les frais faits d’office par les communes pour l’entretien ou la correction des chemins privés sont privilégiés sur l’immeuble et recouvrés conformément à l’article 365.
 
 Titre VIII Dispositions abrogatoires
-
 Art. 373 Clause abrogatoire
 Sont abrogés :
 a) la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale du 18 juin 1870, sur les contributions publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur
@@ -1948,10 +1952,10 @@ année à l’autre.
 2 Tout propriétaire ou tout détenteur de chien a l’obligation de le munir de cette marque, même lorsque la propriété ou la détention ne commence qu’au cours de l’année.
 3 Tout contrevenant au présent article est passible des pénalités prévues à l’article 395.
 Art. 393 (220) Date du paiement
+
 La date du paiement de l'impôt est fixée par voie réglementaire.
 Art. 394 (212) Puce électronique
 Tout chien doit être porteur, pour être identifié, d'une puce électronique compatible avec les systèmes de lecture en vigueur en Suisse.
-
 Art. 395 Fourrière
 1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son
 propriétaire ne le réclame pas.(212)
@@ -2032,6 +2036,7 @@ Chapitre I Principe
 Art. 411 Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui utilisent la voie publique.
 Art. 412 (166)
+
 Art. 413 Débiteur
 L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
 Art. 414 (209) Perception
@@ -2170,10 +2175,10 @@ Art. 422 (95) Remorques
 6 Les remorques attelées à un motocycle sont frappées d’un impôt de 15 F. (209)
 
 Chapitre III Dispositions communes
+
 Art. 423 (209) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 1 er janvier.
 2 Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.
-
 Art. 424 Dégrèvement
 Dès que les plaques de contrôle sont déposées en mains du service des automobiles et de la navigation, l’impôt cesse d’être dû et le montant correspondant à la période non courue
 est restitué au détenteur.
@@ -2252,8 +2257,6 @@ bateau à voile de plus de 15 m 2 de surface vélique :
 
 e)
 
-f)
-
 20 F
 
 35 F
@@ -2283,12 +2286,13 @@ chaland, barques à marchandises, engins de travail et assimilés :
 
 5F
 
-plaque professionnelle
+f)
 
-Art. 435 (115) Exemption, réduction de l’impôt
+plaque professionnelle
 
 150 F
 
+Art. 435 (115) Exemption, réduction de l’impôt
 1 Sont exemptés de l’impôt les bateaux dont le détenteur est une autorité fédérale, cantonale ou communale, ainsi que ceux des sociétés de sauvetage reconnues.
 2 Les bateaux de location et ceux servant au transport professionnel de personnes bénéficient d’une réduction de 50%.
 Art. 436 (209) Non-paiement de l’impôt
@@ -2357,10 +2361,10 @@ contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F d
 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 Art. 456 (167) Obligation des compagnies d’assurance
 Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances, (184) le montant de la somme assurée l’année précédente.
+
 Art. 457 (81) Répartition
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
-
 b) 15% à la Ville de Genève; (193)
 c) 25% aux autres communes, au prorata du nombre d’habitants de chacune d’elles; ce montant est toutefois affecté, en premier lieu, à la couverture des dépenses du poste
 permanent, qui leur incombe aux termes de la convention passée entre l’Etat et la Ville de Genève, d’entente avec l’Association des communes genevoises;(193)
@@ -2974,6 +2978,7 @@ a. : 134/3, 451
 220. n. : 391/7; n.t. : 391/1, 393
 221. n.t. : 87, 370/3
 222. n.t. : 416/2, 416/3
+223. n.t. : 289
 
 30.11.1989 01.01.1990
 25.01.1990 01.08.1990
@@ -3040,3 +3045,4 @@ a. : 134/3, 451
 17.06.2007 01.01.2008
 30.11.2007 01.01.2008
 16.12.2007 01.01.2008
+16.12.2007 01.07.2008
