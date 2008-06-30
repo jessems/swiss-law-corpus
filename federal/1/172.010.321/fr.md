@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI)"
 short: "Oper-IPI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de la Propriété intellectuelle
 172.010.321
 
 (OPer-IPI)
-du 30 septembre 1996 (Etat le 1er janvier 2008)
+du 30 septembre 1996 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 8, al. 1, de la loi fédérale du 24 mars 19951 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle (LIPI),
+vu l’art. 8, al. 1, de la loi fédérale du 24 mars 1995 sur le statut et les tâches de
+l’Institut fédéral de la Propriété intellectuelle (LIPI)1,
 arrête:
 
 Chapitre 1
@@ -98,7 +98,7 @@ i.
 
 les modalités de résiliation des rapports de service.
 
-2 ...2
+2 …2
 3 En l’absence de réglementation dans le contrat d’engagement ou dans la présente
 
 ordonnance, le code des obligations3 est réputé droit public de la Confédération.
@@ -134,9 +134,10 @@ en vertu de l’art. 9, al. 2.4
 
 professionnelles concernées et de la pratique régionale. L’Institut peut y déroger en
 faveur de l’apprenti.
-4 En ce qui concerne les allocations familiales, les dispositions de la Confédération
+4 En ce qui concerne l’allocation pour charge d’assistance, les dispositions de la
 
-sont applicables par analogie. L’Institut peut verser des allocations plus élevées.
+Confédération s’appliquent par analogie. L’Institut peut verser des allocations plus
+élevées.5
 Art. 5
 
 Elément de base
@@ -148,10 +149,10 @@ cernée.
 
 concernés. Elle veille à ce que les fonctions équivalentes soient évaluées de la même
 manière.
-
 2
 3
 4
+5
 
 2
 
@@ -160,6 +161,8 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RS 220
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 1889).
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
 
 Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
 
@@ -185,7 +188,7 @@ Elément lié à la prestation
 
 1 L’élément lié à la prestation est fondé sur les prestations individuelles ou celles de
 
-l’unité d’organisation concernée ou les deux à la fois. Il est versé au cours du premier trimestre qui suit la clôture de l’exercice annuel.5
+l’unité d’organisation concernée ou les deux à la fois. Il est versé au cours du premier trimestre qui suit la clôture de l’exercice annuel.6
 2 La direction désigne la personne habilitée à fixer l’élément lié à la prestation dans
 
 chaque cas particulier. Elle veille à ce que les prestations équivalentes soient évaluées de la même manière, en tenant équitablement compte de tous les échelons.
@@ -215,7 +218,7 @@ Elément lié à la fonction
 
 1 Un élément lié à la fonction peut être convenu et versé à l’employé qui assume, à
 
-titre provisoire, des tâches supplémentaires.6
+titre provisoire, des tâches supplémentaires.7
 2 Son montant se fonde sur le profil objectif des exigences et les qualifications per-
 
 sonnelles de l’employé pour la fonction supplémentaire concernée.
@@ -223,8 +226,8 @@ sonnelles de l’employé pour la fonction supplémentaire concernée.
 
 chaque cas particulier. Elle veille à ce que les fonctions et qualifications équivalentes soient évaluées de la même manière.
 
-5
 6
+7
 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 1889).
@@ -263,25 +266,78 @@ Assurances sociales
 
 Art. 10
 
-Prévoyance professionnelle7
+Prévoyance professionnelle8
 
-1 Le personnel de l’Institut est assuré auprès de la Caisse fédérale de pensions.
-2 Si les conditions d’activité de l’Institut l’exigent, la direction peut, avec l’approbation du Conseil fédéral et de la majorité des deux tiers des voix du personnel exprimées par scrutin écrit, rattacher l’Institut à une autre caisse de pension.
+1 Le personnel de l’Institut est assuré auprès de la Caisse fédérale de pensions
 
-Art. 10a8
+PUBLICA conformément aux dispositions du règlement de prévoyance pour les
+employés et les bénéficiaires de rente de la Caisse de prévoyance de l’IPI.9
+1bis On entend par salaire assurable les éléments du salaire énumérés à l’art. 4, al. 1,
+y compris les adaptations au renchérissement visées à l’art. 9, al. 2. Ni les indemnités visées à l’art. 18, al. 2, ni les gratifications pour ancienneté de service ne sont
+assurées.10
+2 Si les conditions d’activité de l’Institut l’exigent, la direction peut, avec l’approba-
+
+tion du Conseil fédéral et de la majorité des deux tiers des voix du personnel exprimées par scrutin écrit, rattacher l’Institut à une autre caisse de pension.
+Art. 10a11
 
 Organe paritaire de la caisse de prévoyance
 
 1 L’institut règle la composition, la procédure d’élection et l’organisation de l’organe
 
 paritaire de sa caisse de prévoyance. Dans le cas des caisses de prévoyance communes, les employeurs doivent se concerter sur leurs réglementations.
-2 Seules peuvent être élues membres de l’organe paritaire des personnes compétentes
+2 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
 
-et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible, les
-sexes et les langues officielles doivent être représentés équitablement.
+tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
+les sexes et les langues officielles doivent être représentés équitablement.
 3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
 
 mission de la caisse de PUBLICA.
+
+8
+9
+10
+11
+
+4
+
+Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
+Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RS 172.220.141).
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+Art. 10b12
+
+172.010.321
+
+Rente transitoire
+
+1 Lorsqu’une
+
+personne reçoit une rente transitoire complète ou une demi-rente
+transitoire, l’Institut assume la moitié des coûts de financement de la rente transitoire
+effectivement perçue si:
+a.
+
+la personne concernée a 62 ans révolus;
+
+b.
+
+le salaire annuel déterminant pour une activité à plein temps ne dépasse pas
+120 000 francs; et
+
+c.
+
+les rapports de travail ont duré au moins cinq ans avant le départ à la retraite.
+
+2 Lorsque les conditions visées à l’al. 1, let. a ou b, ne sont pas remplies, la partici-
+
+pation de l’Institut aux coûts s’élève à 10 %.
 
 Section 4
 
@@ -297,21 +353,7 @@ délai convenu ou par la résiliation volontaire, la retraite, la résiliation p
 d’invalidité ou le décès de l’employé.
 2 La résiliation doit être motivée par écrit.
 
-7
-8
-
-4
-
-Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-Introduit par le ch. 1 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RS 172.220.141).
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 12
-
-172.010.321
 
 Résiliation ordinaire
 
@@ -344,6 +386,18 @@ Résiliation extraordinaire
 de justes motifs. Sont réputées justes motifs les circonstances qui, selon les règles de
 la bonne foi, ne permettent pas d’exiger de la partie qui a donné le congé le maintien
 des rapports de service.
+
+12
+
+Introduit par le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
+
+5
+
+172.010.321
+
+Organisation de l’administration fédérale
+
 2 En cas de résiliation injustifiée des rapports de service,
 
 a.
@@ -381,12 +435,6 @@ infraction pour laquelle un délai de prescription plus long est prévu.
 
 droit ne les a pas fait valoir dans les six mois suivant la fin des rapports de service.
 
-5
-
-172.010.321
-
-Organisation de l’administration fédérale
-
 Chapitre 3
 Section 1
 
@@ -419,6 +467,13 @@ l’armée suisse, le service facultatif dans la protection civile ou le service
 Croix-Rouge, ou l’exercice d’une fonction publique. Les durées d’empêchement au
 cours d’une année civile sont additionnées, à l’exception de l’accomplissement du
 service militaire suisse.
+
+6
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+172.010.321
+
 3 Le salaire versé à l’employé durant l’empêchement sans faute de sa part comprend
 
 l’élément de base et l’élément lié à la qualification; en principe l’élément lié à la
@@ -457,13 +512,7 @@ Travail de nuit et le dimanche
 pensé par un congé.
 2 Est réputé travail de nuit le travail fourni entre 22 heures et 6 heures.
 
-6
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 20
-
-172.010.321
 
 Vacances
 
@@ -475,13 +524,24 @@ année civile.
 20e année et dès l’année civile où il accomplit sa 50e année, le droit aux vacances est
 de cinq semaines; dès l’année civile où il accomplit sa 60e année, ce droit est de six
 semaines par année civile.
-Art. 219
+Art. 2113
 
 Congé de maternité
 
-L’employée a droit à un congé payé de maternité de 98 jours, ou de quatre mois dès
-la 3e année de service; la date de l’accouchement est déterminante. Le congé ne peut
-débuter qu’un mois au plus avant l’accouchement.
+L’employée a droit à un congé de maternité payé de quatre mois; la date de
+l’accouchement est déterminante. Elle peut, si elle le souhaite, cesser de travailler
+deux semaines au plus avant la date présumée de l’accouchement.
+
+13
+
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
+
+7
+
+172.010.321
+
+Organisation de l’administration fédérale
 
 Section 3
 
@@ -496,13 +556,11 @@ Résiliation abusive
 de celle qui a donné le congé, jusqu’à l’expiration du délai de résiliation.
 2 La résiliation est abusive notamment lorsqu’elle intervient:
 
-9
-
 a.
 
 pour des raisons inhérentes à la personnalité de l’employé, pour autant que
-ces raisons n’aient aucun lien avec les rapports de service et ne portent aucun
-préjudice essentiel à ces derniers;
+ces raisons n’aient aucun lien avec les rapports de service et ne portent
+aucun préjudice essentiel à ces derniers;
 
 b.
 
@@ -537,15 +595,6 @@ g.
 parce que l’autre partie fait valoir de bonne foi des prétentions résultant des
 rapports de service.
 
-Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-
-7
-
-172.010.321
-
-Organisation de l’administration fédérale
-
 3 A défaut d’accord entre les parties, celle qui a reçu le congé peut exiger une
 
 indemnité par voie de droit. Son montant ne peut dépasser le salaire annuel dû pour
@@ -564,11 +613,17 @@ fin du mois où il expire.
 
 a.
 
+8
+
 en cas d’accomplissement d’une obligation légale, d’un service militaire
 facultatif dans l’armée suisse, d’un service facultatif dans la protection civile
 ou d’un service pour la Croix-Rouge, la période durant laquelle l’employé
 est empêché de travailler, ainsi que les quatre semaines qui précèdent et qui
 suivent ce service si celui-ci a duré plus de deux semaines ouvrables;
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
+
+172.010.321
 
 b.
 
@@ -595,9 +650,6 @@ Art. 24
 Personnalité de l’employé
 
 L’Institut encourage le développement de la personnalité de ses employés notamment par les moyens suivants:
-
-8
-
 a.
 
 il aménage les conditions de travail en s’inspirant autant que possible des
@@ -620,11 +672,7 @@ e.
 il veille autant que possible à la réadaptation professionnelle des employés
 atteints passagèrement d’une incapacité de travail partielle ou totale.
 
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
 Art. 25
-
-172.010.321
 
 Appréciation des prestations
 
@@ -634,28 +682,34 @@ année.
 2 La direction détermine la procédure.
 3 En cas de divergences, l’employé peut saisir la direction.
 
+9
+
+172.010.321
+
+Organisation de l’administration fédérale
+
 Chapitre 4
 Rapports vis-à-vis de la Confédération et des tiers;
 représentation du personnel
 Section 1
 Rapports des employés vis-à-vis de la Confédération et des tiers
-Art. 2610
+Art. 2614
 
 Obligation de garder le secret et devoir de fidélité
 
 En vertu de son contrat d’engagement, l’employé est tenu de servir fidèlement la
 Confédération et de garder le secret professionnel, conformément aux art. 20, 21,
-al. 3, et 22 de la loi du 24 mars 2000 sur le personnel de la Confédération11.
+al. 3, et 22 de la loi du 24 mars 2000 sur le personnel de la Confédération15.
 Art. 27
 
 Responsabilité civile et poursuite pénale
 
 1 La responsabilité civile et la poursuite pénale sont réglées par la loi du 14 mars
 
-1958 sur la responsabilité12.
+1958 sur la responsabilité16.
 2 Lorsque l’Institut est tenu de déposer une plainte pénale, il doit requérir l’autorisa-
 
-tion nécessaire auprès du Département compétent.13
+tion nécessaire auprès du Département compétent.17
 
 Section 2
 
@@ -663,24 +717,6 @@ Rapport annuel de l’Institut
 
 Art. 28
 Le Rapport annuel prescrit à l’art. 5, al. 2, LIPI, contient un chapitre spécial consacré au personnel.
-
-10
-11
-12
-13
-
-Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-RS 172.220.1
-RS 170.32
-Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-
-9
-
-172.010.321
-
-Organisation de l’administration fédérale
 
 Section 3
 
@@ -698,9 +734,27 @@ composition et ses tâches.
 des personnes ayant droit de vote. Le conseil se compose de trois représentants désignés par le personnel et de trois représentants désignés par la direction; le conseil
 choisit un président en son sein.
 3 Le règlement en vigueur est applicable jusqu’à l’entrée en vigueur d’un règlement
-révisé.14
+
+révisé.18
+14
+15
+16
+17
+
+10
+
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+RS 172.220.1
+RS 170.32
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+
+Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
 
 Art. 30
+
+172.010.321
 
 Organisations du personnel
 
@@ -710,9 +764,8 @@ vis-à-vis de l’Institut; ce dernier peut créer un organisme dans ce but.
 2 Les organisations du personnel sont habilitées à représenter leurs membres pour la
 
 défense des intérêts individuels.
-3 ...15
+3 …19
 4 Les organisations du personnel doivent être consultées si, en raison de la marche
-
 des affaires ou pour d’autres raisons, l’élément de base ne peut être adapté au renchérissement.
 
 Chapitre 5
@@ -726,13 +779,32 @@ une décision. La direction est compétente pour le personnel, le Conseil de l�
 pour les membres de la direction.
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.16
+procédure fédérale.20
 
-14
-15
-16
+Chapitre 6
 
-10
+Dispositions finales
+
+Art. 3221
+
+Disposition transitoire concernant la modification du 9 avril 2008
+
+Au cours d’une période transitoire de cinq ans à compter de l’entrée en vigueur
+intégrale de la loi du 20 décembre 2006 relative à PUBLICA22, l’Institut assume la
+moitié des coûts liés au financement de la rente transitoire (art. 10b) dès que la
+personne concernée atteint 60 ans et quel que soit son salaire annuel déterminant.
+Art. 33
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1997.
+
+18
+19
+20
+
+21
+22
 
 Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
 du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
@@ -741,26 +813,9 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Nouvelle teneur selon le ch. II 9 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
-
-Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
-
-Chapitre 6
-
-172.010.321
-
-Dispositions finales
-
-Art. 3217
-Art. 33
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1997.
-
-17
-
-Abrogé par le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Nouvelle teneur selon le ch. I de l’O du 9 avril 2008, en vigueur depuis le 1er juillet 2008
+(RO 2008 1891).
+RS 172.222.1
 
 11
 
