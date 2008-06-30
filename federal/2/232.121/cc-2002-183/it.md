@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione del design
 232.121
 
 (Ordinanza sul design, ODes)
-dell’8 marzo 2002 (Stato 1° maggio 2007)
+dell’8 marzo 2002 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoverso 2, 23 capoverso 2, 24 capoversi 2 e 4, 27 capoversi 2
@@ -308,8 +308,8 @@ b.
 
 eventualmente dell’emolumento per la pubblicazione;
 
-c. e d ...6
-3 ...7
+c. e d …6
+3 …7
 4 Qualora la registrazione debba essere pubblicata dopo la scadenza del differimento,
 
 prima della pubblicazione va pagato l’emolumento per la pubblicazione.8
@@ -401,7 +401,7 @@ registrazione e tutte le iscrizioni nel registro.
 
 oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente su domanda. Tale fatto è
 menzionato nel fascicolo.12
-3 ...13
+3 …13
 
 11
 12
@@ -448,7 +448,7 @@ differita, chiunque può consultare il fascicolo.
 4 Circa la consultazione dei documenti di prova conservati separatamente giusta l’ar-
 
 ticolo 22 capoverso 2 decide l’Istituto dopo aver sentito il titolare del diritto.
-5 ...14
+5 …14
 
 Art. 24
 
@@ -461,7 +461,7 @@ degli atti di iscrizioni nel registro completamente cancellate.
 
 merito, l’originale o la copia degli atti delle domande di registrazione che sono state
 ritirate o respinte o sulle quali l’Istituto non è entrato nel merito.
-3 ...15
+3 …15
 4 Su domanda, l’Istituto restituisce al titolare del diritto, una volta scaduto il termine
 
 di conservazione, le raffigurazioni e gli esemplari del design presentati. La domanda
@@ -534,7 +534,8 @@ la data di pubblicazione.
 
 a.
 
-indicazioni sulla rivendicazione di una priorità giusta gli articoli 22 e 23 della legge sul design;
+indicazioni sulla rivendicazione di una priorità giusta gli articoli 22 e 23
+della legge sul design;
 
 b.
 
@@ -580,7 +581,7 @@ g.
 le modifiche concernenti le indicazioni registrate.
 
 4 L’Istituto vi può iscrivere altre indicazioni d’interesse pubblico.
-5 ...17
+5 …17
 
 Art. 26
 
@@ -603,7 +604,7 @@ Design – O
 2 Su domanda, l’Istituto fornisce informazioni sul contenuto del registro e ne rilascia
 
 estratti.
-3 ...18
+3 …18
 
 Sezione 3: Modifiche nella registrazione del design
 Art. 27
@@ -700,14 +701,14 @@ Rettifiche
 2 Se l’errore è imputabile a una svista dell’Istituto, la rettifica avviene d’ufficio.
 
 Art. 32
-1 ...19
-2 e 3 ...20
+1 …19
+2 e 3 …20
 
 Art. 3321
 
 Sezione 4: Cancellazione del design
 Art. 34
-1 ...22
+1 …22
 2 Se la domanda di cancellazione del design si fonda su una sentenza giudiziaria,
 
 occorre allegare una copia della sentenza con un attestato secondo il quale essa è
@@ -774,73 +775,122 @@ Organo di pubblicazione
 pubblicati esclusivamente in forma elettronica.
 
 Capitolo 5: Intervento dell’Amministrazione delle dogane
-Art. 37
+Art. 3725
 
 Campo d’applicazione
 
-L’intervento dell’Amministrazione federale delle dogane si estende:
-a.
-
-all’importazione, esportazione e transito di oggetti prodotti illecitamente;
-
-b.25 al deposito di tali oggetti in un deposito doganale aperto, in un deposito di
-merci di gran consumo o in un deposito franco doganale.
-Art. 38
+L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di oggetti prodotti illecitamente.
+Art. 3826
 
 Domanda d’intervento
 
-1 Il titolare del diritto o della licenza (richiedente) deve presentare la domanda
+1 Il titolare del diritto o il titolare della licenza legittimato ad agire (richiedente) deve
 
-d’intervento alla Direzione generale delle dogane. In casi urgenti la domanda può
-essere presentata direttamente all’ufficio doganale presso il quale gli oggetti prodotti
-illecitamente dovrebbero essere importati, esportati o sdoganati in transito.
-2 Il
-
-richiedente deve comprovare la sua legittimazione mediante un estratto del
-registro e esporre il suo interesse al diritto di protezione.
-
-3 La domanda rimane valida per due anni, qualora non sia stata posta per una durata
+presentare la domanda d’intervento alla Direzione generale delle dogane.
+2 La domanda rimane valida per due anni, qualora non sia stata posta per una durata
 
 di validità più breve. Può essere rinnovata.
-24
-25
-
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
-Nuovo testo giusta il n. 4 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-
-11
-
-232.121
 Art. 39
-
-Proprietà industriale
 
 Trattenuta degli oggetti
 
 1 In caso di trattenuta, l’ufficio doganale custodisce esso stesso gli oggetti contro
 
 pagamento di una tassa oppure li fa custodire da terzi a spese del richiedente.
-2 Il richiedente è autorizzato a prendere visione degli oggetti trattenuti. La persona
+24
+25
+26
 
-abilitata a disporre degli oggetti può partecipare al sopralluogo.
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5023).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2549).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2549).
+
+11
+
+232.121
+
+Proprietà industriale
+
+2 Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del
+
+proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o
+all’estero degli oggetti ritenuti.27
 3 Se già prima della scadenza del termine giusta l’articolo 48 capoverso 2 o 3 della
 
 legge sul design è chiaro che il richiedente non può ottenere provvedimenti cautelari,
 gli oggetti sono immediatamente liberati.
-Art. 40
+Art. 39a28
 
-Tasse
+Campioni
 
-Le tasse per il trattamento della domanda d’intervento e per la custodia delle merci
-trattenute sono rette dall’ordinanza del 22 agosto 198426 sulle tasse dell’Amministrazione delle dogane.
+1 Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame
+
+oppure può chiedere di ispezionare la merce ritenuta. Invece di campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie degli oggetti ritenuti,
+se queste ne consentono l’esame.
+2 La richiesta può essere presentata insieme alla domanda d’intervento alla Direzio-
+
+ne generale delle dogane o, durante la ritenzione degli oggetti, direttamente
+all’ufficio doganale che trattiene gli oggetti.
+Art. 39b29
+
+Tutela dei segreti di fabbricazione e di affari
+
+1 L’Amministrazione delle dogane informa il depositante, il detentore o il proprieta-
+
+rio degli oggetti della possibilità di presentare una richiesta motivata per rifiutare il
+prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
+2 Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare gli
+
+oggetti ritenuti, per stabilire il momento dell’esame tiene conto in maniera adeguata
+degli interessi del richiedente e del depositante, del detentore o del proprietario.
+Art. 39c30
+
+Conservazione dei mezzi di prova in caso di distruzione degli oggetti
+
+1 L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un
+
+anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 48 capoverso 1 della legge sul design. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere
+in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore.
+Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in
+custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se
+non si esprime entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
+2 Invece di prelevare campioni essa può fotografare gli oggetti distrutti, a condizione
+
+che ciò consenta di garantire la conservazione dei mezzi di prova.
+
+27
+28
+29
+30
+
+12
+
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2549).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+
+232.121
+
+Design – O
+
+Art. 4031
+
+Emolumenti
+
+Gli emolumenti per l’intervento dell’Amministrazione delle dogane sono retti
+dall’ordinanza del 4 aprile 200732 sugli emolumenti dell’Amministrazione federale
+delle dogane.
 
 Capitolo 6: Disposizioni finali
 Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 luglio 190027 sui disegni e modelli industriali è abrogata.
+L’ordinanza del 27 luglio 190033 sui disegni e modelli industriali è abrogata.
 Art. 42
 
 Modifica del diritto vigente
@@ -852,64 +902,25 @@ Disposizione transitoria sui termini in corso
 
 I termini fissati dall’Istituto e in corso il giorno dell’entrata in vigore della presente
 ordinanza restano immutati.
-Art. 43a28
-
-Disposizione transitoria relativa alla modifica del 18 ottobre 2006
-
-Nel caso di una richiesta concernente la consultazione degli atti, l’Istituto continua a
-separare d’ufficio fino al 30 giugno 2007 i documenti di prova che rendono pubblici
-segreti di fabbricazione o d’affari oppure contengono altre indicazioni sulle quali il
-depositante ha un legittimo interesse alla tutela del segreto.
+Art. 43a34
 Art. 44
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-26
-27
-28
+31
+32
+33
+34
 
-12
-
-[RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli
-emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
+Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2549).
+RS 631.035
 [CS 2 885; RU 1956 874, 1962 481, 1968 619, 1972 2277, 1977 1994, 1995 1789 5161,
 1996 1340]
-Introdotto n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-
-Design – O
-
-232.121
-Allegato
-(art. 42)
-
-Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza del 26 aprile 199329 sulla protezione delle topografie di
-prodotti a semiconduttori (Ordinanza sulle topografie, OTo)
-Art. 7 lett. g
-...
-Art. 11
-...
-
-2. Ordinanza del 19 ottobre 197730 relativa ai brevetti d’invenzione
-(Ordinanza sui brevetti, OBI)
-Art. 6
-...
-Art. 108 cpv. 1
-...
-Art. 109 cpv. 1, secondo periodo
-...
-Art. 121 cpv. 2, secondo periodo
-...
-
-29
-30
-
-RS 231.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
+Introdotto n. I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dal n. I dell’O
+del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
 
 13
 
@@ -917,12 +928,54 @@ RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Proprietà industriale
 
-3. Ordinanza dell’11 maggio 197731 sulla protezione delle varietà
-Art. 40 cpv. 1, frase introduttiva, nonché cpv. 2 e 3
-...
+Allegato
+(art. 42)
 
-31
+Modifica del diritto vigente
+Le ordinanze qui appresso sono modificate come segue:
+
+1. Ordinanza del 26 aprile 199335 sulla protezione delle topografie di
+prodotti a semiconduttori (Ordinanza sulle topografie, OTo)
+Art. 7 lett. g
+…
+Art. 11
+…
+
+2. Ordinanza del 19 ottobre 197736 relativa ai brevetti d’invenzione
+(Ordinanza sui brevetti, OBI)
+Art. 6
+…
+Art. 108 cpv. 1
+…
+Art. 109 cpv. 1, secondo periodo
+…
+Art. 121 cpv. 2, secondo periodo
+…
+
+35
+36
 
 14
 
+RS 231.21. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 232.141. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+Design – O
+
+232.121
+
+3. Ordinanza dell’11 maggio 197737 sulla protezione delle varietà
+Art. 40 cpv. 1, frase introduttiva, nonché cpv. 2 e 3
+…
+
+37
+
 RS 232.161. La modifica qui appresso è inserita nell’O menzionata.
+
+15
+
+232.121
+
+16
+
+Proprietà industriale
