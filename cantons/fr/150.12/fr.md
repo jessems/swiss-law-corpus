@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29421/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/29423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ d) Indemnités de déplacement
 dispositions applicables en la matière aux membres de l’autorité
 concernée.
 2 Pour les membres du Tribunal cantonal, les indemnités de déplacement
-sont calculées à raison de 65 centimes par kilomètre parcouru par le trajet
+sont calculées à raison de 70 centimes par kilomètre parcouru par le trajet
 le plus direct si l’intéressé utilise sa voiture privée ou selon les frais
 effectifs s’il utilise un autre moyen de transport.
 Art. 7
