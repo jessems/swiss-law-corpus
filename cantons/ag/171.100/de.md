@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2421/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/2424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -156,9 +156,10 @@ Grossen Rat.
 Die Bildung neuer Ortsbürgergemeinden als Folge der Bildung neuer
 Einwohnergemeinden ist nicht zulässig.
 
-1) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
+1) Eingefügt
 
-2003 S. 300).
+durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
 
 3
 
@@ -538,11 +539,11 @@ Mit der Wahlannahme verpflichten sich jedes Mitglied des Gemeinderates, der Geme
 Amtes während der ganzen Amtsdauer. Ein vorzeitiger Rücktritt ist nur
 aus wichtigen Gründen zulässig und bedarf der Zustimmung des Departementes des Innern 3).
 
-1) Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR
+1) Heute:
 
-131.100)
+Gesetz über die politischen Rechte vom (GPR) 10. März 1992
+(SAR 131.100)
 2) Fassung gemäss § 10 des Unvereinbarkeitsgesetzes vom 29. November 1983, in
-
 Kraft seit 1. Juli 1984 (AGS Bd. 11 S. 216).
 3) Heute: Departement Volkswirtschaft und Inneres
 
@@ -642,10 +643,10 @@ S. 508).
 4) Fassung gemäss § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 384).
-5) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 300).
-6) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 300).
+5) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
+6) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
 
 12
 
@@ -683,15 +684,13 @@ Die Sitzungen des Gemeinderates sind nicht öffentlich.
 Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und b) Vorsitz
 Abstimmungen den Stichentscheid.
 
-1) Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
+1) Fassung
 
-2003 S. 300).
-2) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-
-2003 S. 300).
-3) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personal-
-
-rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
+gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
+2) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
+3) Fassung gemäss § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 245).
 4) Aufgehoben durch § 50 Abs. 4 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 245).
@@ -866,7 +865,7 @@ Der Gesamtheit der Stimmberechtigten müssen zum Entscheid durch die
 Urne vorgelegt werden:
 a) Änderung der Gemeindeordnung;
 b) Beschlüsse über Änderungen im Bestand von Gemeinden;
-c) 1)
+c) … 1)
 d) gültig zu Stande gekommene Referendums- und Initiativbegehren;
 e) Begehren auf Abschaffung der Organisation mit Einwohnerrat;
 1) Aufgehoben durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003
@@ -1090,9 +1089,9 @@ nächste Budgetperiode übertragen.
 3
 Die Globalbudgets müssen folgende Anforderungen erfüllen:
 a) Budgetierung nach Produktegruppen und Saldovorgaben;
-1) Fassung gemäss Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS
+1) Fassung gemäss Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006
 
-2005 S. 690).
+(AGS 2005 S. 690).
 2) Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS
 
 2005 S. 690).
@@ -1366,12 +1365,12 @@ durch den Kanton
 a) Aus- und Weiterbildungsmassnahmen;
 b) Initialisierung von Vorhaben der Gemeindezusammenarbeit;
 c) teilweise oder vollumfängliche Übernahme der Kosten von Projektierung und Einführung selbsttragender Zusammenarbeitsvorhaben;
-1) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
+1) Eingefügt
 
-2002 S. 400).
-2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-
-2002 S. 400).
+durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 400).
+2) Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 400).
 
 25
 
@@ -1537,11 +1536,24 @@ Der Gemeinderat kann von sich aus oder auf Antrag der Finanzkommission zur Über
 Hinsicht die Einsetzung von besonderen Revisionsstellen oder Sachverständigen beschliessen. Diese können auch für laufende Kontrollaufgaben
 eingesetzt werden.
 § 97
+1
 Die Rechnungen sind zusammen mit den Berichten des Gemeinderates 2. Öffentliche
 und der Prüfungsorgane während 10 Tagen öffentlich aufzulegen und Auflage,
 Genehmigung
 jeweils bis zum 30. Juni dem zur Beschlussfassung zuständigen Organ zu
 unterbreiten.
+2
+Zur Auflage gehören: 1)
+– Rechnungsband der Verwaltungs- und Bestandesrechnung inklusive
+Detailkontoblätter und Nebenrechnungen
+– Belegbände mit Buchungs- und Geldbelegen
+– Anhang zu Bilanz
+– Liegenschafts- und Mobilienverzeichnis
+– Steuerbuchhaltung
+– Debitoren- und Kreditorenbuchhaltung
+– Lohnbuchhaltung
+– Prüfungsbericht der Finanzkommission
+– Berichte des Gemeinderates
 § 98
 1
 Die Rechnung gilt als zurückgewiesen, wenn einzelne Positionen abge- 3. Rückweisung
@@ -1550,26 +1562,12 @@ lehnt oder die ganze Rechnung nicht angenommen wird.
 Die zurückgewiesene Rechnung ist innert 30 Tagen durch den Gemeinderat und die Finanzkommission neu zu überprüfen und mit Anträgen
 dem zur Beschlussfassung zuständigen Organ zu unterbreiten.
 3
-Weist dasselbe die Rechnung wiederum zurück, ist sie an das Departement des Innern 1) zuhanden des Regierungsrates weiterzuleiten, der endgültig entscheidet.
-4
-Die Bestimmungen von Absatz 1–3 gelten sinngemäss auch für den
-Voranschlag und den Steuerfuss.
-§ 99
-1
-Sämtliche Rechnungen derjenigen Körperschaften, die der Staatsaufsicht 4. Prüfung und
-unterstehen, sind nach Genehmigung durch die zuständigen Organe dem Genehmigung
-durch das
-Departement des
-Departement des Innern 3) zur Verfügung zu halten.
-Innern 2)
-4)
-2
-Das Departement des Innern prüft, ob die Rechnungen den Vorschriften, namentlich dem Finanzdekret, entsprechen. Mangelhafte und unor-
+Weist dasselbe die Rechnung wiederum zurück, ist sie an das Departement des Innern 2) zuhanden des Regierungsrates weiterzuleiten, der endgültig entscheidet.
+1) Eingefügt durch Ziff. II./4. des Gesetzes über die Information der Öffentlichkeit,
 
-1) Heute: Departement Volkswirtschaft und Inneres
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 66).
 2) Heute: Departement Volkswirtschaft und Inneres
-3) Heute: Departement Volkswirtschaft und Inneres
-4) Heute: Departement Volkswirtschaft und Inneres
 
 29
 
@@ -1577,10 +1575,26 @@ Das Departement des Innern prüft, ob die Rechnungen den Vorschriften, namentlic
 
 Gemeindegesetz
 
-dentliche Rechnungen weist es zur Neuerstellung oder Richtigstellung
+Die Bestimmungen von Absatz 1–3 gelten sinngemäss auch für den
+Voranschlag und den Steuerfuss.
+4
+
+4. Prüfung und
+Genehmigung
+durch das
+Departement des
+Innern 1)
+
+§ 99
+1
+Sämtliche Rechnungen derjenigen Körperschaften, die der Staatsaufsicht
+unterstehen, sind nach Genehmigung durch die zuständigen Organe dem
+Departement des Innern 2) zur Verfügung zu halten.
+2
+Das Departement des Innern 3) prüft, ob die Rechnungen den Vorschriften, namentlich dem Finanzdekret, entsprechen. Mangelhafte und unordentliche Rechnungen weist es zur Neuerstellung oder Richtigstellung
 zurück.
 3
-Das Departement des Innern 1) genehmigt die geprüften und in Ordnung
+Das Departement des Innern 4) genehmigt die geprüften und in Ordnung
 befundenen Rechnungen. Gegebenenfalls erlässt es die notwendigen
 Verfügungen.
 
@@ -1590,6 +1604,8 @@ Staatliche Aufsicht
 
 I. Grundsatz,
 Aufsichtsbehörden
+
+II. Umfang
 
 § 100
 1
@@ -1605,19 +1621,26 @@ der unter Staatsaufsicht stehenden Körperschaften vorschriftsgemäss
 geführt wird.
 2
 Der Regierungsrat erlässt Vorschriften über die Zuständigkeit der Aufsichtsbehörden.
-
-II. Umfang
-
 1
 
-III. Massnahmen
-1. Behebung von
-Mängeln
+1) Heute: Departement Volkswirtschaft und Inneres
+2) Heute: Departement Volkswirtschaft und Inneres
+3) Heute: Departement Volkswirtschaft und Inneres
+4) Heute: Departement Volkswirtschaft und Inneres
 
-1
+30
+
+Gemeindegesetz
+
+171.100
 
 § 102
-Werden in der Verwaltung oder im Finanzhaushalt einer der Staatsaufsicht unterstehenden Körperschaft vorschriftswidrige Zustände festgestellt, so hat das zuständige Departement dem Regierungsrat ohne
+1
+Werden in der Verwaltung oder im Finanzhaushalt einer der Staatsauf- III. Massnahmen
+Behebung von
+sicht unterstehenden Körperschaft vorschriftswidrige Zustände fest- 1.
+Mängeln
+gestellt, so hat das zuständige Departement dem Regierungsrat ohne
 Verzug Kenntnis zu geben.
 2
 Der Regierungsrat lässt den Sachverhalt unter Anhören der verantwortlichen Behörden untersuchen und fordert unter angemessener Fristsetzung
@@ -1626,15 +1649,6 @@ Regierungsrat die Ersatzvornahme und in dringenden Fällen vorläufige
 Massnahmen an.
 3
 Über die Tragung der Kosten entscheidet der Regierungsrat.
-
-1) Heute: Departement Volkswirtschaft und Inneres
-
-30
-
-Gemeindegesetz
-
-171.100
-
 § 103
 Der Regierungsrat kann Mitglieder von Behörden, die Aufforderungen 2. Disziplinarvon Aufsichtsbehörden missachten, mahnen, bei schwerer Pflichtver- massnahmen
 säumnis entlassen und bei Strafuntersuchungen wegen eines schweren
@@ -1656,28 +1670,23 @@ Auf die Sachwalter finden die Vorschriften über das Personal des Kantons und de
 sie verwalteten Körperschaft entschädigt. Der Regierungsrat legt die
 Entschädigung fest. 1)
 
-Sechster Teil
-
-Rechtsmittel
-§ 105
-1
-Verfügungen und Entscheide der Organe von Gemeinden, Gemeinde- I. Verwaltungsverbänden, öffentlich-rechtlichen Waldkorporationen, Gerechtigkeits- beschwerde
-genossenschaften und ähnlichen Körperschaften können innert 20 Tagen
-seit Eröffnung mit Verwaltungsbeschwerde angefochten werden.
-2
-Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 2), insbesondere betreffend Legitimation, Beschwerdeschrift und
-Beschwerdegründe.
-
 1) Fassung
 
 gemäss § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 384).
-2) SAR 271.100
 
 31
 
 171.100
+
+Gemeindegesetz
+
+Sechster Teil
+
+Rechtsmittel
+
+I. Verwaltungsbeschwerde
 
 II. Gemeindebeschwerde,
 1. Grundsatz,
@@ -1687,10 +1696,14 @@ Beschwerdegründe
 weitere
 Bestimmungen
 
-Gemeindegesetz
-
-§ 106
+§ 105
 1
+Verfügungen und Entscheide der Organe von Gemeinden, Gemeindeverbänden, öffentlich-rechtlichen Waldkorporationen, Gerechtigkeitsgenossenschaften und ähnlichen Körperschaften können innert 20 Tagen
+seit Eröffnung mit Verwaltungsbeschwerde angefochten werden.
+2
+Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1), insbesondere betreffend Legitimation, Beschwerdeschrift und
+Beschwerdegründe.
+§ 106
 Allgemein verbindliche Erlasse von Gemeinden, Gemeindeverbänden
 und anderen öffentlich-rechtlichen Körperschaften, sowie Verwaltungsakte, die nicht in persönliche Verhältnisse eingreifen, können innert 20
 Tagen seit Veröffentlichung mit Gemeindebeschwerde angefochten
@@ -1698,6 +1711,8 @@ werden.
 2
 Die Gemeindebeschwerde ist nur zulässig bei Rechtsverletzungen im
 Verfahren, sofern kein anderer Rechtsbehelf gegeben ist.
+1
+
 § 107
 1
 Zur Beschwerdeführung sind befugt:
@@ -1718,25 +1733,7 @@ besonderer Natur vereinbar ist.
 4
 Für Beschwerden gegen nach den Bestimmungen des Gesetzes über
 Wahlen und Abstimmungen 1) durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
-§ 108 2)
-
-2. Übrige
-Verwaltungsbeschwerden und
-Gemeindebeschwerden
-
-§ 109
-Zur Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden ist das Departement des Innern 3) zuständig, sofern nicht
-nach Gesetz die Zuständigkeit eines andern Departementes oder einer
-anderen Instanz gegeben ist.
-1
-
-1) Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR
-
-131.100)
-2) Aufgehoben durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-
-2003 S. 301).
-3) Heute: Departement Volkswirtschaft und Inneres
+1) SAR 271.100
 
 32
 
@@ -1744,6 +1741,13 @@ Gemeindegesetz
 
 171.100
 
+§ 108 2)
+§ 109
+1
+Zur Beurteilung von Verwaltungsbeschwerden und Gemeinde- 2. Übrige
+beschwerden ist das Departement des Innern 3) zuständig, sofern nicht Verwaltungsbeschwerden und
+nach Gesetz die Zuständigkeit eines andern Departementes oder einer Gemeindebeschwerden
+anderen Instanz gegeben ist.
 2
 Beschwerdeentscheide von Departementen können an den Regierungsrat
 weitergezogen werden. Zum Weiterzug von Gemeindebeschwerden ist
@@ -1753,7 +1757,6 @@ Der doppelte Instanzenzug über Departement und Regierungsrat findet
 auch dann statt, wenn letztinstanzlich noch der Weiterzug an das Verwaltungsgericht möglich ist, sofern nicht der Regierungsrat gemäss § 47 des
 Gesetzes über die Verwaltungsrechtspflege seine Entscheidkompetenz an
 das Departement delegiert hat.
-
 § 110
 Letztinstanzliche Entscheide der Verwaltungsbehörden können nach IV. VerwaltungsMassgabe des Gesetzes über die Verwaltungsrechtspflege mit Verwal- gerichtsbeschwerde
 tungsgerichtsbeschwerde an das Verwaltungsgericht weitergezogen werden.
@@ -1770,31 +1773,34 @@ Gegen einen Strafbefehl kann der Gebüsste beim Gemeinderat unter VI. Rechtsmitt
 Strafsachen;
 Ausschluss der Verwaltungsbeschwerde innert 20 Tagen schriftliche in
 ErsatzfreiheitsEinsprache erheben. Dadurch wird der Strafbefehl aufgehoben.
-strafe 1)
-2
-Der Einsprecher ist zu einer Verhandlung vor den Gemeinderat oder ein
-von ihm bestimmtes Mitglied vorzuladen. Der Gemeinderat fällt einen
-begründeten Entscheid.
-3
-Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit
-schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dieser entscheidet endgültig. 2)
-4
-Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
-der aargauischen Strafprozessordnung. 1)
+strafe 4)
+1) Heute:
 
-1) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
-2) Fassung gemäss Ziff. III des Gesetzes über die Strafrechtspflege
-(Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 379).
+Gesetz über die politischen Rechte (GPR) vom 10. März 1992
+(SAR 131.100)
+2) Aufgehoben durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 301).
+3) Heute: Departement Volkswirtschaft und Inneres
+4) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
 
 33
 
 171.100
 
 Gemeindegesetz
+
+Der Einsprecher ist zu einer Verhandlung vor den Gemeinderat oder ein
+von ihm bestimmtes Mitglied vorzuladen. Der Gemeinderat fällt einen
+begründeten Entscheid.
+3
+Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit
+schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dieser entscheidet endgültig. 1)
+4
+Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
+der aargauischen Strafprozessordnung. 2)
+2
 
 Siebenter Teil
 
@@ -1819,32 +1825,25 @@ mit Einwohnerrat hat innert 2 Jahren zu erfolgen.
 § 114
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte
-vom 26. November 1841 2), unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz
+vom 26. November 1841 3), unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz
 2;
 b) das Gesetz über die ausserordentliche Gemeindeorganisation vom
-15. Mai 1962 3);
+15. Mai 1962 4);
 c) das Gesetz über die Verwendung der Gemeindegüter vom
-30. November 1866 4);
-d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom
-16. März 1854 5);
-e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung
-gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des
-Gesetzes über Wahlen und Abstimmungen vom 6. September 1937 6);
-f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen
-und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 7);
-g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919 1) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 2);
+30. November 1866 5);
 1
 
-1) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
+1) Fassung
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
-2) AGS Bd. 1 S. 57
-3) AGS Bd. 5 S. 359
-4) AGS Bd. 1 S. 232
-5) AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-6) AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-7) AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+gemäss Ziff. III des Gesetzes über die Strafrechtspflege
+(Strafprozessordnung, StPO) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 379).
+2) Fassung gemäss Ziffer I./3. der Übergangsverordnung über die Umsetzung der
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
+22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+3) AGS Bd. 1 S. 57
+4) AGS Bd. 5 S. 359
+5) AGS Bd. 1 S. 232
 
 34
 
@@ -1852,13 +1851,21 @@ Gemeindegesetz
 
 171.100
 
-h)
+d)
 
-§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936 3);
+§ 25 des Gesetzes über die Einrichtung der Bezirksämter vom
+16. März 1854 1);
+e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung
+gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des
+Gesetzes über Wahlen und Abstimmungen vom 6. September 1937 2);
+f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen
+und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 3);
+g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919 4) sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz 5);
+h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936 6);
 i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz
-über die ausserordentliche Gemeindeorganisation 4);
+über die ausserordentliche Gemeindeorganisation 7);
 k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des
-Gesetzes über Wahlen und Abstimmungen 5).
+Gesetzes über Wahlen und Abstimmungen 8).
 2
 Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz III. Vorschriften
 Ortsbürgerüber die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 für
@@ -1866,43 +1873,28 @@ gemeinden
 und 26–36 des Gesetzes über die Organisation der Gemeinden und
 Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden
 weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über
-die Gemeinderäte den Finanzhaushalt und die Aufsicht. 6)
+die Gemeinderäte den Finanzhaushalt und die Aufsicht. 9)
 § 115
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom IV. Änderung
 bisherigen Rechts
-27. März 1911 7) wird wie folgt geändert:
+27. März 1911 10) wird wie folgt geändert:
 1. EinführungsText im betreffenden Erlass eingefügt.
 
 gesetz zum
 Zivilgesetzbuch
 
-§ 116
-Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 8) wird wie folgt 2. Bürgerrechtsgesetz
-geändert:
-§ 117
-Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafver- 3. Bestimmungen
-gemeindefahren gelten für alle dem Gemeinderat zur Erledigung zugewiesenen über
-rätliche StrafStraftatbestände. Anders lautende Bestimmungen anderer Gesetze sind verfahren
-aufgehoben.
-§ 117a 9)
-Das Finanzausgleichsgesetz vom 29. Juni 1983 10) wird wie folgt geändert: 4. Finanz-
-
-ausgleichsgesetz
-
-1) AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-2) AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-3) AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-4) AGS Bd. 6 S. 139
-5) AGS Bd. 6 S. 475
-6) Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden
+1) AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+2) AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+3) AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+4) AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+5) AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+6) AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+7) AGS Bd. 6 S. 139
+8) AGS Bd. 6 S. 475
+9) Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden
 
 vom 19. Dezember 1978 (SAR 171.200).
-7) SAR 210.100
-8) AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-9) Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-
-2003 S. 300).
-10) AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+10) SAR 210.100
 
 35
 
@@ -1910,18 +1902,41 @@ vom 19. Dezember 1978 (SAR 171.200).
 
 Gemeindegesetz
 
-Text im betreffenden Erlass eingefügt.
+§ 116
+2. Bürgerrechtsgesetz
+
+Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 1) wird wie folgt
+geändert:
+
+3. Bestimmungen
+über gemeinderätliche Strafverfahren
+
+§ 117
+Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafverfahren gelten für alle dem Gemeinderat zur Erledigung zugewiesenen
+Straftatbestände. Anders lautende Bestimmungen anderer Gesetze sind
+aufgehoben.
+§ 117a 2)
+
+4. Finanzausgleichsgesetz
 
 V. Vollzug
 
+Das Finanzausgleichsgesetz vom 29. Juni 1983 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 § 118
 Dem Regierungsrat obliegt der Vollzug dieses Gesetzes. Er erlässt die
 erforderlichen Vorschriften.
 
 Angenommen in der Volksabstimmung vom 2. März 1980.
-Inkrafttreten: 1. Juli 1981 1)
+Inkrafttreten: 1. Juli 1981 4)
 
-1) RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+1) AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+2) Eingefügt
+
+durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004
+(AGS 2003 S. 300).
+3) AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+4) RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
 
 36
 
