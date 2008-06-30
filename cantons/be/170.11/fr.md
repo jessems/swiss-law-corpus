@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/122830/fr"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/122841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -525,7 +525,9 @@ La force de la minorité est calculée en fonction des suffrages de parti pour l
 et en fonction des suffrages nominatifs pour les élections au scrutin ouvert.
 Art. 43
 2. Calcul
-1 Le nombre de sièges auquel la minorité a droit se calcule, pour chaque organe, selon la formule M × SE.
+1 Le nombre de sièges auquel la minorité a droit se calcule, pour chaque organe, selon la formule
+
+(M × S) : E.
 2 Cette formule est appliquée de la manière suivante:
 
 a
@@ -677,7 +679,6 @@ appartient au corps électoral ou, le cas échéant, au parlement communal.
 3 Si la commune doit adapter sa législation au droit supérieur et qu'elle ne dispose d'aucune latitude pour
 
 le faire, le conseil communal peut arrêter lui-même la modification.
-
 Art. 53
 Délégation
 1 Le corps électoral peut déléguer de ses compétences législatives au parlement ou au conseil
@@ -734,8 +735,8 @@ Art. 59
 2 Si la personne frappée de l'amende forme opposition dans les dix jours à compter de la notification de la
 
 décision, le service communal compétent transmet le dossier au ou à la juge d'instruction.
-Art. 60
 
+Art. 60
 3. Procédure pénale
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
 2 Le montant de l'amende est versé à la caisse communale.
@@ -806,8 +807,8 @@ les principes relatifs au financement.
 
 gestion financière des communes.
 Art. 67
-Participation à des institutions de droit privé
 
+Participation à des institutions de droit privé
 Les communes peuvent faire partie d'institutions de droit privé.
 Art. 68
 Mandats à des tiers
@@ -874,8 +875,8 @@ résulte peut vraisemblablement être compensé conformément à l'article 74.
 
 Art. 74
 Découvert du bilan
-1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 
+1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
 3 Si la commune budgète un excédent de charges qui ne peut pas être couvert par ses fonds propres, le
 
@@ -949,8 +950,8 @@ sont motivées par de nouvelles formes de gestion administrative.
 Art. 79
 Apurement du compte annuel
 L'approbation (apurement) du compte annuel des communes ressortit au préfet ou à la préfète en tant
-qu'autorité de surveillance.
 
+qu'autorité de surveillance.
 7. Responsabilités
 Art. 80
 Obligations des membres d'organes communaux et du personnel
@@ -1021,8 +1022,8 @@ de révocation est rejetée.
 Art. 84
 Responsabilité civile
 Les prescriptions relatives à la responsabilité du canton s'appliquent par analogie aux communes.
-8. Surveillance
 
+8. Surveillance
 Art. 85
 Principe
 Les communes sont placées sous la surveillance du canton.
@@ -1099,10 +1100,10 @@ prendre toute autre mesure nécessaire.
 
 Art. 91
 5. Frais
+
 1 Lorsqu'une enquête de l'autorité de surveillance révèle une situation illicite, les frais de l'enquête et, le
 
 cas échéant, des autres mesures sont en règle générale mis à la charge de la commune.
-
 2 Si la situation illicite est imputable à des membres d'organes ou du personnel de la commune qui ont agi
 
 intentionnellement ou fait preuve de négligence grave, la commune peut mettre tout ou partie des frais à
@@ -1168,9 +1169,9 @@ Art. 97
 3 Dans le cas d'arrêtés ou d'élections relevant de la compétence du corps électoral, le délai commence à
 
 courir le jour qui suit l'assemblée communale ou le vote aux urnes, et pour tous les autres arrêtés,
+
 décisions et élections, le jour de leur notification ou de leur publication.
 Art. 98
-
 6. Obligation de contester
 1 Toute violation de prescriptions fixant une compétence ou une procédure lors d'une assemblée
 
@@ -1229,9 +1230,9 @@ Art. 105
 Dépens
 En procédure de recours en matière communale, la commune n'a en règle générale pas droit au
 remboursement de ses dépens.
+
 Art. 106
 Dispositions complémentaires
-
 Pour le surplus, les prescriptions de la loi sur la procédure et la juridiction administratives [RSB 155.21]
 sont applicables.
 Art. 107
@@ -1293,7 +1294,6 @@ commune qui ont le droit de vote en matière cantonale.
 
 bourgeois et bourgeoises qui résident hors de la commune.
 Art. 114
-
 3. Fortune
 1 Dans la gestion et l'administration de sa fortune ainsi que des revenus de cette dernière, la commune
 
@@ -1353,7 +1353,6 @@ l'assemblée bourgeoise.
 restent propriété de la bourgeoisie aussi longtemps que cette dernière ne décide pas leur transfert à la
 commune mixte.
 Art. 121
-
 Assemblée bourgeoise 1. Composition
 1 L'assemblée bourgeoise de la commune mixte se compose des bourgeois et bourgeoises domiciliés
 
@@ -1419,7 +1418,6 @@ n'en dispose autrement.
 
 Art. 127
 Droit de vote
-
 1 Le droit de vote est régi par les prescriptions dont se dotent les Eglises nationales.
 2 Si les Eglises nationales ne règlent pas le droit de vote dans leurs affaires intérieures, les dispositions
 
@@ -1485,6 +1483,7 @@ sur la création d'un syndicat de communes ou l'affiliation à un tel syndicat.
 
 composent.
 Art. 133
+
 Organisation
 1 Les organes indispensables du syndicat de communes sont un exécutif [Teneur du 23. 6. 2004] et les
 
@@ -1560,10 +1559,10 @@ lorsque plusieurs communes le demandent. Il statue définitivement sur l'organis
 3 La conférence régionale décide sa dissolution lors d'une votation populaire régionale qu'elle a
 
 préalablement ordonnée.
+
 4 La création et la dissolution d'une conférence régionale requièrent la majorité des votants et celle des
 
 communes concernées.
-
 5 La procédure de votation est régie par les dispositions de la législation sur les droits politiques
 
 applicables par analogie. Le droit de vote appartient aux personnes domiciliées dans le périmètre
@@ -1730,9 +1729,9 @@ l'édiction ou la modification du règlement d'organisation (art. 144, al. 4).
 3 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
 
 autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale.
+
 Art. 147 [Introduit le 17. 6. 2007]
 Commissions
-
 1 L'assemblée régionale peut instituer des commissions.
 2 Elle en fixe les tâches, les compétences, l'organisation et la composition. Les dispositions de la
 
@@ -1824,7 +1823,6 @@ l'édiction ou la modification du règlement d'organisation.
 2 Sauf réglementation contraire des communes, le conseil communal est compétent en matière de
 
 référendum des autorités.
-
 Art. 151 [Introduit le 17. 6. 2007]
 Initiative populaire et initiative des autorités
 1 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent exiger par le biais d'une
@@ -1897,10 +1895,10 @@ Finances
 
 communes.
 2 Le directoire est responsable de la gestion financière.
+
 3 Les comptes sont vérifiés par un organe de contrôle indépendant.
 
 Art. 155 [Introduit le 17. 6. 2007]
-
 Financement et répartition des coûts
 1 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes
 
@@ -1968,6 +1966,7 @@ Surveillance
 9. Dispositions transitoires et dispositions finales [Introduit le 17. 6. 2007]
 Art. 159 [Anciens articles 137 à 142]
 Equilibre des finances
+
 1 Le délai d'amortissement du découvert au sens de l'article 74 commence à courir dès l'entrée en vigueur
 
 de la présente loi.
@@ -2041,6 +2040,7 @@ survivants et invalidité (LPCC) [RSB 841.31]
 Art. 163 [Anciens articles 137 à 142]
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 a
 
 loi du 20 mai 1973 sur les communes,
@@ -2086,7 +2086,7 @@ ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 200
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 17.6.2007 L
-ROB 07–103; en vigueur dès le 1. 1. 2008
+ROB 07–103; en vigueur dès le 1. 1. 2008 et le 1. 7. 2008 (art. 141, al. 1, lettre c
 ACE no 1764 du 24 octobre 2007:
 1. Les modifications de la Constitution cantonale du 6 juin 1993 (ConstC, RSB 101.1) et de la loi du
 16 mars 1998 sur les communes (LCo, RSB 170.11) décidées par le corps électoral du canton
@@ -2096,3 +2096,5 @@ investissements dans les régions de montagne (LCIM, RSB 902.1) entreront en vig
 date ultérieure, sur la base d’un arrêté du Conseil-exécutif distinct.
 3. Le Conseil-exécutif peut, par voie d’arrêté, déclarer l’article 141, alinéa 1, lettre c LCo et l’article
 5a LCIM applicables de manière anticipée à une conférence régionale précise.
+ACE no 1214 du 2 juillet 2008:
+Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008

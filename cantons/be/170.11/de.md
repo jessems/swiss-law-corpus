@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/122830/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/122841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -548,14 +548,15 @@ Die Stärke der Minderheiten wird bei geheimen Wahlen aufgrund der Parteistimmen
 aufgrund der Kandidatenstimmen berechnet.
 Art. 43
 2. Berechnung
-1 Der Anspruch der Minderheit berechnet sich für jedes zu besetzende Organ gemäss der FormelM x SW
+1 Der Anspruch der Minderheit berechnet sich für jedes zu besetzende Organ gemäss der Formel
+
+(M x S) : W.
 2 Diese Formel wird wie folgt angewendet:
 
 a
 
 Bei geheimen Wahlen bedeuten
-M
-die Zahl der von der Minderheit erzielten Parteistimmen,
+M die Zahl der von der Minderheit erzielten Parteistimmen,
 
 S
 
@@ -2097,7 +2098,7 @@ Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
 17.6.2007 G
-BAG 07–103, in Kraft am 1. 1. 2008
+BAG 07–103, in Kraft am 1. 1. 2008 bzw. am 1. 7. 2008
 RRB Nr. 1764 vom 24. Oktober 2007:
 2. Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a des kantonalen Gesetzes vom 16. Juni 1997
 über Investitionshilfen für Berggebiete (KIHG; BSG 902.1) werden zu einem späteren Zeitpunkt
@@ -2105,3 +2106,5 @@ mit separatem Regierungsratsbeschluss in Kraft gesetzt.
 3. Der Regierungsrat kann Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a KIHG für eine
 bestimmte Regionalkonferenz schon zu einem früheren Zeitpunkt mit separatem
 Regierungsratsbeschluss für anwendbar erklären.
+RRB Nr. 1214 vom 2. Juli 2008:
+Artikel 141 Absatz 1 Buchstabe c tritt am 1. Juli 2008 in Kraft.
