@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Organisationsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/3065/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/3067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -221,11 +221,11 @@ Organisationsgesetz
 153.100
 
 § 11 1)
-§ 12
-Der Regierungsrat sorgt für die sachgerechte laufende Information und Information
-regelt die Wahrung des Amtsgeheimnisses.
+§ 12 2)
+Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschrif- Information
+ten des Gesetzes über die Information der Öffentlichkeit, den Datenschutz
+und das Archivwesen (IDAG) vom 24. Oktober 2006 3) zu informieren.
 § 13
-1
 Der Regierungsrat erledigt jene Geschäfte selber, die auf Grund von Vollzug und
 Verfassung und Gesetz oder wegen ihrer Bedeutung nicht nachgeordneten Rechtspflege
 Stellen zugewiesen werden können.
@@ -234,39 +234,54 @@ Er überträgt den Departementen durch Verordnung jene Aufgaben, die
 diese allein erfüllen können. Der Weiterzug mittels Verwaltungsbeschwerde bleibt vorbehalten.
 3
 Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung sicher und regelt den Erlass von Richtlinien und
-Weisungen. 2)
+Weisungen. 4)
 4
-Der Regierungsrat regelt Behandlung, Archivierung und Schutz von
-Daten und Akten der kantonalen Verwaltung. Er verpflichtet die übrigen
-Träger öffentlicher Aufgaben zur dauerhaften Sicherstellung aller Dokumente, die für den Staat und die Geschichtswissenschaft von Bedeutung
-sind.
+Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die
+Information der Öffentlichkeit, den Datenschutz und das Archivwesen
+(IDAG). 5)
+1
 
 II. Der Regierungsrat als Kollegium
 § 14
 1
 Bei der Erfüllung der Regierungstätigkeit kommt der Kollegiumsarbeit Regierungstätigkeit
 Vorrang zu.
-2
-Der Regierungsrat sorgt für eine frühzeitige und wirksame Abstimmung
-der Tätigkeiten zwischen den Departementen.
-§ 15
-Der Regierungsrat tritt periodisch zusammen. Der Landammann kann ihn Sitzungen
-zu ausserordentlichen Sitzungen einberufen.
 
 1) Aufgehoben
 
 durch § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
 seit 1. August 2005 (AGS 2005 S. 226).
-2) Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
+2) Fassung gemäss Ziff. II./3. des Gesetzes über die Information der Öffentlichkeit,
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 66).
+3) SAR 150.700
+4) Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
 seit 1. August 2005 (AGS 2005 S. 226).
+5) Fassung gemäss Ziff. II./3. des Gesetzes über die Information der Öffentlichkeit,
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 66).
 
 5
 
 153.100
 
+Organisationsgesetz
+
+Der Regierungsrat sorgt für eine frühzeitige und wirksame Abstimmung
+der Tätigkeiten zwischen den Departementen.
+2
+
+Sitzungen
+
+§ 15
+Der Regierungsrat tritt periodisch zusammen. Der Landammann kann ihn
+zu ausserordentlichen Sitzungen einberufen.
+
 Landammann
+
+1
 
 Protokoll
 
@@ -276,12 +291,7 @@ Ausstand
 
 Unterzeichnung
 
-Präsidialentscheide
-
-Organisationsgesetz
-
 § 16
-1
 Der Landammann leitet die Verhandlungen des Regierungsrates. Er
 sorgt für die speditive Vorlage und Erledigung der Geschäfte und stellt
 die Verbindung zum Grossen Rat sicher.
@@ -314,12 +324,6 @@ Amtes wegen angehören, nicht in den Ausstand zu begeben.
 § 20
 Der Regierungsrat regelt die Unterzeichnungsbefugnis. Die Staatskanzlei
 führt darüber ein öffentliches Register.
-§ 21
-In Fällen besonderer Dringlichkeit ist der Landammann berechtigt, die
-Entscheide zu fällen.
-2
-Diese sind dem Regierungsrat in der nächsten Sitzung zur Kenntnisnahme vorzulegen.
-1
 
 1) SAR 271.100
 
@@ -328,6 +332,13 @@ Diese sind dem Regierungsrat in der nächsten Sitzung zur Kenntnisnahme vorzuleg
 Organisationsgesetz
 
 153.100
+
+§ 21
+1
+In Fällen besonderer Dringlichkeit ist der Landammann berechtigt, die Präsidialentscheide
+Entscheide zu fällen.
+2
+Diese sind dem Regierungsrat in der nächsten Sitzung zur Kenntnisnahme vorzulegen.
 
 B. Stabsstellen
 § 22
@@ -354,27 +365,12 @@ Der Regierungsrat kann unter dem Vorbehalt der Budgethoheit des Gros- Weitere
 Stabsstellen
 sen Rates weitere Stabsstellen schaffen; er regelt deren Unterstellung.
 
-C. Die Departemente
-§ 25 3)
-Die Verwaltung wird in 5 Departemente und die Staatskanzlei gegliedert.
-
-Gliederung
-
-§ 26
-1
-Jedes Mitglied des Regierungsrates leitet ein Departement.
-
-Vorsteher
-
 1) Fassung
 
 gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
 seit 1. August 2005 (AGS 2005 S. 227).
 2) Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
-Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
-seit 1. August 2005 (AGS 2005 S. 227).
-3) Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
 seit 1. August 2005 (AGS 2005 S. 227).
 
@@ -384,9 +380,11 @@ seit 1. August 2005 (AGS 2005 S. 227).
 
 Organisationsgesetz
 
-Der Regierungsrat entscheidet über die Departementsverteilung zu
-Beginn jeder Amtsperiode und nach Ersatzwahlen. Er regelt die Stellvertretung unter den einzelnen Mitgliedern.
-2
+C. Die Departemente
+
+Gliederung
+
+Vorsteher
 
 Zuteilung der
 Aufgaben
@@ -395,16 +393,23 @@ Vorbereitung
 
 Departementsleitung
 
-Generalsekretariate
+§ 25 1)
+Die Verwaltung wird in 5 Departemente und die Staatskanzlei gegliedert.
+§ 26
+Jedes Mitglied des Regierungsrates leitet ein Departement.
+2
+Der Regierungsrat entscheidet über die Departementsverteilung zu
+Beginn jeder Amtsperiode und nach Ersatzwahlen. Er regelt die Stellvertretung unter den einzelnen Mitgliedern.
+1
 
 § 27
 1
 Der Regierungsrat teilt die Aufgaben durch Verordnung den 5
-Departementen, der Staatskanzlei sowie seinen weiteren Stabsstellen zu. 1)
+Departementen, der Staatskanzlei sowie seinen weiteren Stabsstellen zu. 2)
 2
 Sachlich zusammengehörige Aufgaben teilt er möglichst der gleichen
 Stelle zu. Er strebt dabei eine gleichmässige Belastung und die
-Vermeidung von Interessenkollisionen an. 2)
+Vermeidung von Interessenkollisionen an. 3)
 3
 Freie Aufgaben, die sachlich zusammengehören, sind so weit als
 möglich dem gleichen Departement zuzuweisen. Dabei sind eine gleichmässige Belastung und die Vermeidung von Interessenkollisionen anzustreben.
@@ -415,15 +420,7 @@ Bericht zu erstatten und Antrag zu stellen.
 § 29
 Der Vorsteher leitet sein Departement nach den Grundsätzen einer
 rechtmässigen und rationellen Verwaltungsführung im Rahmen der vom
-Regierungsrat beschlossenen Zielsetzungen. Er informiert den Regierungsrat über alle wichtigen Vorgänge in seinem Departement.
-§ 30 3)
-1
-Die allgemeinen Geschäfte eines Departements werden durch dessen
-Generalsekretariat geführt.
-2
-Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder
-der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der
-Führung mitwirkt.
+
 1) Fassung
 
 gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
@@ -442,14 +439,24 @@ Organisationsgesetz
 
 153.100
 
-§ 31 1)
+Regierungsrat beschlossenen Zielsetzungen. Er informiert den Regierungsrat über alle wichtigen Vorgänge in seinem Departement.
+§ 30 1)
 1
+Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariate
+Generalsekretariat geführt.
+2
+Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder
+der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der
+Führung mitwirkt.
+§ 31 2)
 Der Vorsteher oder die Vorsteherin des Departements und der Vertretung und
 Generalsekretär oder die Generalsekretärin unterzeichnen die Ver- Kompetenzaufteilung
 fügungen und Entscheide des Departements.
 2
 Die Departemente können weitere Personen für deren Aufgabenkreise
 zur Unterzeichnung ermächtigen.
+1
+
 § 32
 1
 Der Regierungsrat gliedert die Departemente hierarchisch in Abteilun- Gliederung
@@ -467,23 +474,12 @@ die unteren Führungsstufen.
 1
 Die gesetzlich vorgesehenen, dem Regierungsrat unterstehenden Kommissionen
 Kommissionen sind den einzelnen Departementen zuzuordnen.
-2
-In der Regel darf ein Mitglied derselben Kommission nur während 12
-Jahren und bis zum vollendeten 70. Altersjahr angehören.
-3
-Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen
-oder für die Überwachung einzelner Verwaltungszweige Kommissionen
-einzusetzen.
-§ 35
-1
-Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen Verwaltungsräte
-während höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
-2
-Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
-
 1) Fassung
 
 gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
+Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
+seit 1. August 2005 (AGS 2005 S. 227).
+2) Fassung gemäss § 40 Abs. 1 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
 seit 1. August 2005 (AGS 2005 S. 227).
 
@@ -493,6 +489,23 @@ seit 1. August 2005 (AGS 2005 S. 227).
 
 Organisationsgesetz
 
+In der Regel darf ein Mitglied derselben Kommission nur während 12
+Jahren und bis zum vollendeten 70. Altersjahr angehören.
+3
+Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen
+oder für die Überwachung einzelner Verwaltungszweige Kommissionen
+einzusetzen.
+2
+
+Verwaltungsräte
+
+§ 35
+Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen
+während höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
+2
+Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
+1
+
 D. Bezirksorganisation
 
 Bezirke; Bestand,
@@ -500,6 +513,8 @@ Bezirke; Bestand,
 Bezirkshauptorte
 
 Kreise
+
+Bezirksverwaltung
 
 § 36
 1
@@ -538,28 +553,8 @@ Rat zu.
 § 38
 In jedem Bezirk besteht ein Bezirksamt. Der Grosse Rat legt die Anzahl
 der Grundbuchämter und der Nachführungsgeometer fest. 1)
-2
-Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung
-übertragenen Aufgaben.
-
-Bezirksverwaltung
-
 1
 
-Organisation
-der Bezirksverwaltungsstellen
-
-1
-
-§ 39
-Jeder Bezirk hat einen Bezirksamtmann, der das Bezirksamt führt, und
-einen Stellvertreter.
-2
-Der Bezirksamtmann sorgt als Vertreter des Regierungsrates insbesondere für die Wahrung der öffentlichen Ordnung und Sicherheit. Er kann
-dafür die Kantonspolizei in Anspruch nehmen und bei den zuständigen
-Gemeindebehörden Gemeindepolizei anfordern.
-3
-Im Übrigen regelt der Regierungsrat die Organisation der Bezirksverwaltungsstellen.
 1) Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen des Finanzpakets 1998
 
 vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 115).
@@ -570,6 +565,21 @@ Organisationsgesetz
 
 153.100
 
+Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung
+übertragenen Aufgaben.
+2
+
+§ 39
+1
+Jeder Bezirk hat einen Bezirksamtmann, der das Bezirksamt führt, und Organisation
+der Bezirkseinen Stellvertreter.
+verwaltungs2
+Der Bezirksamtmann sorgt als Vertreter des Regierungsrates insbeson- stellen
+dere für die Wahrung der öffentlichen Ordnung und Sicherheit. Er kann
+dafür die Kantonspolizei in Anspruch nehmen und bei den zuständigen
+Gemeindebehörden Gemeindepolizei anfordern.
+3
+Im Übrigen regelt der Regierungsrat die Organisation der Bezirksverwaltungsstellen.
 § 40
 1
 Sitz der BezirksDas Bezirksamt hat seinen Sitz am Bezirkshauptort.
@@ -601,64 +611,73 @@ stellen
 In die Koordinationsstellen können auch Mitglieder berufen werden, die
 der Verwaltung nicht angehören.
 
-F. Übergangs- und Schlussbestimmungen
-§ 44
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie Verwaltungsrechtspflegefolgt ergänzt:
-gesetz
-Text im betreffenden Erlass eingefügt.
-
-1) SAR 271.100
-
 11
 
 153.100
 
 Organisationsgesetz
 
+F. Übergangs- und Schlussbestimmungen
+§ 44
+Verwaltungsrechtspflegegesetz
+
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie
+folgt ergänzt:
+Text im betreffenden Erlass eingefügt.
+
 Inkrafttreten,
 Vollzug
-
-§ 45
-Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur
-Ausführung dieses Gesetzes erforderlichen Bestimmungen.
 
 Aufhebung
 bisherigen Rechts
 
+§ 45
+Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die zur
+Ausführung dieses Gesetzes erforderlichen Bestimmungen.
 § 46
 1
 Die §§ 1 und 3 des Gesetzes über die Bezirks- und Kreiseinteilung vom
-6. Mai 1840 1) sind aufgehoben. § 2 des genannten Gesetzes wird auf den
+6. Mai 1840 2) sind aufgehoben. § 2 des genannten Gesetzes wird auf den
 Zeitpunkt des Inkrafttretens der gestützt auf § 37 des vorliegenden
 Gesetzes durch den Regierungsrat zu erlassenden Verordnung aufgehoben.
 2
-Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 2)
+Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854 3)
 ist aufgehoben.
 3
 Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates
-zur Bundesversammlung vom 25. Februar 1969 3) ist aufgehoben.
+zur Bundesversammlung vom 25. Februar 1969 4) ist aufgehoben.
 4
 Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März
-1969 4) sind mit Ausnahme von § 23 5) aufgehoben.
+1969 5) sind mit Ausnahme von § 23 6) aufgehoben.
 5
 Die Verordnung über die Finanzverwaltung der Landeskirchen und der
-Kirchgemeinden vom 9. Januar 1929 6) ist aufgehoben.
-§ 47 7)
+Kirchgemeinden vom 9. Januar 1929 7) ist aufgehoben.
 
-Angenommen in der Volksabstimmung vom 22. September 1985.
-Inkrafttreten: 1. Januar 1986 8)
-
-1) SAR 117.100
-2) AGS Bd. 1 S. 121
-3) AGS Bd. 7 S. 171
-4) AGS Bd. 7 S. 229, 795
-5) § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons
+1) SAR 271.100
+2) SAR 117.100
+3) AGS Bd. 1 S. 121
+4) AGS Bd. 7 S. 171
+5) AGS Bd. 7 S. 229, 795
+6) § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons
 
 Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit
 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
-6) AGS Bd. 2 S. 407
-7) Aufgehoben durch Gesetz vom 26. Februar 2002, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 351).
-8) RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+7) AGS Bd. 2 S. 407
 
 12
+
+Organisationsgesetz
+
+153.100
+
+§ 47 1)
+
+Angenommen in der Volksabstimmung vom 22. September 1985.
+Inkrafttreten: 1. Januar 1986 2)
+
+1) Aufgehoben durch Gesetz vom 26. Februar 2002, in Kraft seit 1. Januar 2003
+
+(AGS 2002 S. 351).
+2) RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+
+13
