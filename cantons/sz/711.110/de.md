@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/84936/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/84937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf-layout"
 ---
@@ -240,9 +240,9 @@ Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung.[^4]
 
 # V. Verfahrensbestimmungen
 
-###### § 30 1. Allgemeines
+###### § 30[^5] 1. Allgemeines
 
-<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^5]
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
 <sup>2</sup> Die zuständigen Behörden koordinieren ihre Massnahmen zum Schutze der Umwelt mit den anderen Behörden und interessierten Stellen.
 
@@ -316,12 +316,12 @@ Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zu
 
 <sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^8] den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: Abl 2000 809.
+[^1]: GS 19-603 mit Änderung vom 19. September 2007 (PBG, GS 21-146b).
 [^2]: SR 814.01.
 [^3]: SRSZ 100.000.
 [^4]: SR 814.49.
-[^5]: SRSZ 234.110.
+[^5]: Abs. 1 in der Fassung vom 19. September 2007.
 [^6]: SRSZ 210.100.
 [^7]: GS 17-707.
 [^8]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
-[^9]: 1. Januar 2001 (Abl 2000 1900).
+[^9]: 1. Januar 2001 (Abl 2000 1900). Änderung vom 19. September 2007 ist am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
