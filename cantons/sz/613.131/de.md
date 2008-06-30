@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/85413/de"
+version: "2008-07-01"
+source: "https://www.lexfind.ch/tolv/85414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf"
 ---
@@ -18,36 +18,32 @@ Weisungen über das sonderpädagogische Angebot
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 28 und 29 der Verordnung über die Volksschule vom 19. Oktober
-2
-2005 und die Vollzugsverordnung zur Verordnung über die Volksschule vom
-3
-14. Juni 2006,
+20052 und die Vollzugsverordnung zur Verordnung über die Volksschule vom
+14. Juni 2006,3
 
 beschliesst:
 I. Allgemeines
-§1
+§14
 
 Grundsatz
 
 1
-
 Die Schulträger entwickeln im Rahmen der kantonalen Vorgaben ein Konzept
 zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen
 Bedürfnissen. Dieses beschreibt das Angebot und die Zuständigkeiten auf der
 lokalen Ebene.
 2
-Der Schulträger legt das Konzept dem Amt für Volksschulen zur Genehmigung
-vor.
+Der Schulträger legt das Konzept dem Amt für Volksschulen und Sport zur
+Genehmigung vor.
 3
 Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und
 Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die
 Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement
 gelten wegleitend.
+
 §2
 
 Arten und Umfang
-
-1
 
 Die Arten und der Umfang des sonderpädagogischen Angebots werden in der
 Vollzugsverordnung zur Verordnung über die Volksschule festgelegt.
@@ -60,30 +56,29 @@ c) besondere Klassen.
 3
 Schulträger, welche diese Angebote oder Teile davon nicht selber führen, stellen entsprechende Fördermöglichkeiten durch Vereinbarungen mit anderen
 Schulträgern bereit.
+1
+
 II. Integrative Förderung
 §3
 
 Grundsätze
 
-1
-
 Die integrative Förderung dient der Entwicklung der Selbst-, Sozial- und Sachkompetenz von Schülerinnen und Schülern mit Lern-, Leistungs- und Verhaltensproblemen in der Regelklasse.
 
-SRSZ 1.2.2007
+1
+
+SRSZ 1.2.2009
 
 1
 
 613.131
-2
-
 Die Förderung erfolgt in Zusammenarbeit zwischen der Klassenlehrperson und
 der Fachperson für integrative Förderung.
+2
 
 §4
 
 Formen und Massnahmen
-
-1
 
 Die integrative Förderung wird mit folgenden Formen umgesetzt:
 a) Integrative Förderung in der Regelklasse;
@@ -98,23 +93,25 @@ werden können.
 3
 Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt.
 Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
-§5
+1
+
+§55
 
 Förderbedürfnis
-
-1
 
 Grundlage für die Ermittlung der besonderen Förderbedürfnisse einer Schülerin
 oder eines Schülers bildet die förderdiagnostische Planung durch die Klassenlehrperson und die Fachperson für integrative Förderung.
 2
 Für eine integrative Förderung, die länger als ein halbes Jahr dauert, ist eine
-Abklärung durch den Schulpsychologischen Beratungsdienst Voraussetzung.
-Spätestens nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich.
+Abklärung durch die Abteilung Schulpsychologie Voraussetzung. Spätestens
+nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen
+Beratungsdienst erforderlich.
 3
 Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet
-im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie der Schulpsychologische Beratungsdienst können beigezogen werden.
-§6
+im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
 1
+
+§6
 
 Aufgaben der Beteiligten
 
@@ -126,6 +123,8 @@ Regelmässiges Überprüfen der Förderplanung;
 Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit der Fachperson an die Schulaufsicht und Information an die
 Schulleitung;
 − Orientierung der Erziehungsberechtigten über die längerfristigen Konsequenzen einer Notenbefreiung.
+1
+
 −
 −
 −
@@ -135,8 +134,6 @@ Schulleitung;
 2
 
 613.131
-2
-
 Der Fachperson für integrierte Förderung obliegen folgende Aufgaben:
 Zusammenarbeit mit der Klassenlehrperson;
 Ganzheitliche Erfassung, Unterstützung und Förderung der einzelnen Schülerinnen und Schüler;
@@ -147,6 +144,8 @@ Klassenlehrperson und weiteren Bezugs- oder Fachpersonen;
 Massnahmen;
 − Erstellung des Jahresberichts der integrativen Förderung an die Schulleitung
 und die Schulaufsicht.
+2
+
 −
 −
 
@@ -155,30 +154,29 @@ III. Therapie
 
 Psychomotorik
 
-1
-
 Die Psychomotoriktherapie dient der Förderung von Kindern, die in ihrem Bewegungs- und Beziehungsverhalten und damit in ihren Entwicklungsmöglichkeiten eingeschränkt sind.
 2
 Die Schulträger können Psychomotoriktherapie als freiwilliges sonderpädagogisches Angebot anbieten. Wird das Angebot geführt, haben die Schulträger entsprechende Räume einzurichten.
 3
 Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine
 Kosten.
-§8
+1
+
+§86
 
 Abklärung
 
 1
-
 Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch
-die Erziehungsberechtigten, die Klassenlehrperson, den Schulpsychologischen
-Beratungsdienst oder einen Arzt oder eine Ärztin an die Schulleitung. Diese
-leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
+die Erziehungsberechtigten, die Klassenlehrperson, die Abteilung Schulpsychologie oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle
+weiter.
 2
 Die Fachperson für Psychomotorik erfasst die psychomotorischen Störungen
 mittels klinischer Beobachtungsverfahren und informiert die Schulleitung über
 ihre Abklärungsbefunde.
 3
 Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung.
+
 §9
 
 Aufgaben der Fachperson für Psychomotorik
@@ -187,17 +185,15 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 − Zusammenarbeit mit den Lehrpersonen sowie mit weiteren an der Förderung
 des Kindes beteiligten Personen;
 − Erstellung eines Jahresberichts an die Schulleitung und die Schulaufsicht.
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 3
 
 613.131
 IV. Besondere Klassen
-§ 10
+§ 10 7
 
 Grundsätze
-
-1
 
 Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die
 dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
@@ -207,10 +203,13 @@ oder Kleinklassen. Auf der Sekundarstufe I entsprechen diese den Werkschulklasse
 3
 Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss
 Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im
-gleichen Verfahren über die Rückgliederung in die Regelklasse. Der Schulpsychologische Beratungsdienst und die Fachstelle Schulaufsicht können beigezogen werden.
+gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung
+Schulpsychologie und die Schulaufsicht können beigezogen werden.
 4
 Die individuell angepassten Lernziele werden durch die Klassenlehrperson in
 Form einer Förderplanung festgelegt.
+1
+
 § 11
 
 Formen
@@ -250,17 +249,17 @@ Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen
 und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse
 verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die
 sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
-§ 15
+§ 15 8
 
 d) Unterrichtszeit
-
-1
 
 Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden
 Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse
 und Woche.
 2
 Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
+1
+
 Klassen des 7.-9. Schuljahres
 Sprachen
 Deutsch, Französisch, Englisch
@@ -287,14 +286,13 @@ Maximum
 8
 
 12
-
 32 – 34
 
 3
-
 Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 4
-Die Fachstelle Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
+Die Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
+
 § 16
 
 Lerngruppen
@@ -307,19 +305,16 @@ Schülerinnen und Schüler in die Regelklasse.
 b) Deutsch als Zweitsprache
 
 1
-
 Zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler kann
 Deutsch als Zweitsprache in Form von Lerngruppen angeboten werden. Je nach
 Grad der vorhandenen Deutschkenntnisse kann Deutsch als Zweitsprache in
 Form von Intensivkursen oder Stützkursen erfolgen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2009
 
 5
 
 613.131
-2
-
 Der Intensivkurs ist für Schülerinnen und Schüler gedacht, welche während des
 Schuljahres in die Schule eintreten. Er dauert einige Wochen bis maximal ein
 halbes Jahr und findet während der regulären Unterrichtszeit statt. In der Regel
@@ -330,6 +325,8 @@ Der Stützkurs dauert inklusive allfällig vorangehendem Intensivkurs so lange,
 bis die sprachliche Integration eine erfolgreiche Mitarbeit in der Regelklasse
 ermöglicht. In der Regel dauert er höchstens zwei Schuljahre. Die Schulleitung
 kann in begründeten Einzelfällen eine Verlängerung bewilligen. Pro Woche werden bis vier Lektionen angeboten. Der zusätzliche Deutschunterricht kann während oder nach dem Unterricht in der Regelklasse erfolgen.
+2
+
 V. Übergangs- und Schlussbestimmungen
 § 18
 
@@ -342,27 +339,34 @@ drei Jahren nach Inkrafttreten der Volksschulverordnung.
 
 Inkrafttreten
 
-1
-
-4
-
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.
-Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschu5
-len vom 26. Januar 1978 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.9
+Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 197810 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 3
-Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-Gesetzsammlung aufgenommen.
+Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in
+die Gesetzsammlung aufgenommen.
+1
 2
 
 1
 
-GS 21-84.
+GS 21-84 mit Änderung vom 2. Juli 2008 (GS 22-23a).
 SRSZ 611.210.
 3
 SRSZ 611.211.
 4
-1. August 2006 (Abl 2006 1227).
+Abs. 2 in der Fassung vom 2. Juli 2008.
 5
+Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+6
+Abs. 1 in der Fassung vom 2. Juli 2008.
+7
+Abs. 3 in der Fassung vom 2. Juli 2008.
+8
+Abs. 4 in der Fassung vom 2. Juli 2008.
+9
+1. August 2006 (Abl 2006 1227); Änderung vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
+1512).
+10
 GS 17-17.
 2
 
