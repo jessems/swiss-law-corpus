@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/266"
 title: "Verordnung vom 4. April 2007 über Sicherheitsvorschriften für Rohrleitungsanlagen (Rohrleitungssicherheitsverordnung, RLSV)"
 short: "RLSV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20070501-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Sicherheitsvorschriften für Rohrleitungsanlagen
 (RLSV)
-vom 4. April 2007 (Stand am 1. Mai 2007)
+vom 4. April 2007 (Stand am 1. Juli 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52 Absatz 2 Ziffer 2 des Rohrleitungsgesetzes vom
@@ -54,9 +54,9 @@ tung dienen. Die technische Aufsichtsbehörde legt im Einzelnen fest, welche Ein
 6 Alle Distanzangaben bezeichnen die kürzeste Entfernung zwischen dem äussersten
 
 Rand eines Objektes und der Rohraussenseite (lichte Weite).
-7 Sicherheit bedeutet den Schutz der Rohrleitung vor innerer und äusserer Beschä-
+7 Sicherheit bedeutet den Schutz der Rohrleitung vor innerer und äusserer Beschädi-
 
-digung, soweit der Begriff in einem besonderen Zusammenhang nicht anders definiert
+gung, soweit der Begriff in einem besonderen Zusammenhang nicht anders definiert
 wird.
 
 AS 2007 1823
@@ -439,9 +439,9 @@ Art. 26
 
 Systeme mit verschiedenen Drücken
 
-1 Anlagen mit verschiedenen zulässigen Drücken müssen über Sicherheitseinrich-
+1 Anlagen mit verschiedenen zulässigen Drücken müssen über Sicherheitseinrichtun-
 
-tungen verfügen, welche das Überschreiten des jeweils maximalen zulässigen Drucks
+gen verfügen, welche das Überschreiten des jeweils maximalen zulässigen Drucks
 wirksam verhindern.
 2 Druckreduktionen dürfen nicht zu Vereisung von Armaturen oder Rohrleitungstei-
 
@@ -452,7 +452,8 @@ Brand- und Explosionsschutz
 
 1 Gebäude für Nebenanlagen sind aus nicht brennbarem Material zu erstellen. Sie
 
-müssen ausreichend belüftet werden und Feuerlöscheinrichtungen aufweisen. Zusätzlich sind Massnahmen zur Druckentlastung zu treffen.
+müssen ausreichend belüftet werden und Feuerlöscheinrichtungen aufweisen.
+Zusätzlich sind Massnahmen zur Druckentlastung zu treffen.
 2 Bei Nebenanlagen sind die notwendigen Fluchtwege vorzusehen.
 3 Die Nebenanlagen müssen für Feuerwehrfahrzeuge auf befestigten Wegen oder
 
@@ -460,13 +461,14 @@ Strassen leicht erreichbar sein.
 4 In den explosionsgefährdeten Zonen sind wirksame Zündquellen zu vermeiden oder
 
 Schutzmassnahmen zu treffen, die eine Zündgefahr ausschliessen. Die elektrischen
-Anlagen müssen explosionsgeschützt ausgeführt werden und die elektrischen Be7
+Anlagen müssen explosionsgeschützt ausgeführt werden und die elektrischen
+7
 
 746.12
 
 Rohrleitungsanlagen
 
-triebsmittel müssen mindestens der Gerätekategorie entsprechen, welche für die
+Betriebsmittel müssen mindestens der Gerätekategorie entsprechen, welche für die
 Verwendung in der jeweiligen Zone vorgeschrieben ist. Die Zonen sind im Einvernehmen mit dem ERI festzulegen.
 Art. 28
 
@@ -653,13 +655,14 @@ Eisenbahnen und Gewässern ist die Lage der Rohrleitung genau zu markieren.
 
 Sicherheitsvorschriften
 
-Art. 41
+Art. 414
 
 746.12
 
 Einmessen der Rohrleitung
 
-Die Rohrleitungsanlage ist durch ausgebildete Vermessungsfachleute in Landeskoordinaten einzumessen und im Grundbuch sowie in den Grundbuchplänen einzutragen.
+Die Rohrleitungsanlage ist durch qualifizierte Vermessungsfachleute in Landeskoordinaten einzumessen und im Grundbuch sowie in den Daten der amtlichen
+Vermessung einzutragen.
 Art. 42
 
 Bau- und Prüfverfahren
@@ -701,6 +704,11 @@ Art. 45
 Abblas- und Entleerungsoperationen
 
 Abblas- und Entleerungsoperationen dürfen nur unter Überwachung vor Ort ausgeführt werden.
+
+4
+
+Fassung gemäss Anhang Ziff. 5 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
 
 11
 
@@ -790,9 +798,9 @@ Art. 53
 
 Tankanlagen und Behälter
 
-1 Tankanlagen von Ölleitungen sind nach den einschlägigen Vorschriften zu revi-
+1 Tankanlagen von Ölleitungen sind nach den einschlägigen Vorschriften zu revidie-
 
-dieren. Der Revisionsbericht ist dem ERI vorzulegen.
+ren. Der Revisionsbericht ist dem ERI vorzulegen.
 2 Druckbehälter
 
 von Rohrleitungsanlagen sind mindestens alle acht Jahre einer
@@ -890,11 +898,12 @@ b.
 
 unbefugte Handlungen an einer Rohrleitung vornimmt.
 
-2 Das Bundesgesetz vom 22. März 1974 4 über das Verwaltungsstrafrecht ist an-
+2 Das
 
-wendbar. Verfolgende und beurteilende Behörde ist das BFE.
+Bundesgesetz vom 22. März 1974 5 über das Verwaltungsstrafrecht ist
+anwendbar. Verfolgende und beurteilende Behörde ist das BFE.
 
-4
+5
 
 14
 
@@ -909,12 +918,12 @@ Art. 62
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. April 1983 5 über Sicherheitsvorschriften für Rohrleitungsanlagen wird aufgehoben.
+Die Verordnung vom 20. April 1983 6 über Sicherheitsvorschriften für Rohrleitungsanlagen wird aufgehoben.
 Art. 63
 
 Änderung bisherigen Rechts
 
-Anhang 19 der Leitungsverordnung vom 30. März 19946 wird gemäss Beilage ersetzt.
+Anhang 19 der Leitungsverordnung vom 30. März 19947 wird gemäss Beilage ersetzt.
 Art. 64
 
 Übergangsbestimmungen
@@ -939,8 +948,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-5
 6
+7
 
 [AS 1983 579, 1996 2422]
 SR 734.31. Die Änd. ist eingefügt in der genannten V.

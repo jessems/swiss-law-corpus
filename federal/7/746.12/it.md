@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/266"
 title: "Ordinanza del 4 aprile 2007 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)"
 short: "OSITC"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/266/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-266-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di trasporto in condotta
 746.12
 
 (OSITC)
-del 4 aprile 2007 (Stato 1° maggio 2007)
+del 4 aprile 2007 (Stato 1° luglio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52 capoverso 2 numero 2 della legge del 4 ottobre 19631
@@ -681,12 +681,13 @@ linee ferroviarie e corsi d’acqua.
 4 La segnalazione deve essere realizzata mediante contrassegni aerei di colore aran-
 
 cione.
-Art. 41
+Art. 414
 
 Rilevamento della condotta
 
-La posizione dell’impianto di trasporto in condotta deve essere definita in coordinate
-nazionali da agrimensori diplomati e iscritta nel registro fondiario e nei piani catastali.
+La posizione dell’impianto di trasporto in condotta dev’essere definita in coordinate
+nazionali da agrimensori qualificati e iscritta nel registro fondiario, nonché nei dati
+della misurazione ufficiale.
 Art. 42
 
 Tecniche di costruzione e di collaudo
@@ -713,6 +714,10 @@ anche se l’area in cui si trova la condotta diventa zona edificabile successiv
 all’attuale pianificazione direttrice e dell’utilizzo del territorio, alla prevista modifica
 di tali piani e ai progetti di costruzione che potrebbero compromettere l’esistenza o
 l’esercizio dell’impianto di trasporto in condotta.
+4
+
+Nuovo testo giusta il n. 5 dell’all. all’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+(RU 2008 2745).
 
 11
 
@@ -928,7 +933,7 @@ b.
 
 chiunque manometta illecitamente una condotta.
 
-2 La legge federale del 22 marzo 19744 sul diritto penale amministrativo (DPA) è
+2 La legge federale del 22 marzo 19745 sul diritto penale amministrativo (DPA) è
 
 applicabile. Il perseguimento e il giudizio delle infrazioni competono all’UFE.
 
@@ -937,13 +942,13 @@ Art. 62
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 aprile 19835 sulle prescrizioni di sicurezza degli impianti di
+L’ordinanza del 20 aprile 19836 sulle prescrizioni di sicurezza degli impianti di
 trasporto in condotta è abrogata.
 Art. 63
 
 Modifica del diritto vigente
 
-L’appendice 19 dell’ordinanza del 30 marzo 19946 sulle linee elettriche (OLEI) è
+L’appendice 19 dell’ordinanza del 30 marzo 19947 sulle linee elettriche (OLEI) è
 sostituita dalla versione qui annessa.
 Art. 64
 
@@ -964,9 +969,9 @@ controllo sono applicabili a tutti gli impianti esistenti.
 devono essere effettuate a posteriori entro 5 anni dall’entrata in vigore della presente
 ordinanza.
 
-4
 5
 6
+7
 
 RS 313.0
 [RU 1983 579, 1996 2422]
