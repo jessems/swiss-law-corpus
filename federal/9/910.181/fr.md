@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080101-fr-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1004,7 +1004,7 @@ Mise à jour selon le ch. I de l’ O du DFE du 7 déc. 1998 (RO 1999 292), le c
 de l’O du DFE du 14 déc. 2000 (RO 2001 252), l’art. 9 de l’O du DFE du 28 fév. 2001
 sur le Livre des engrais (RO 2001 722), le ch. I de l’O du DFE du 13 mars 2001
 (RO 2001 1322) et l’annexe 3 de l’O du DFE du 16 nov. 2007 sur le Livre des engrais, en
-vigueur depuis le 1er janv. 2008 (RS 916.171.1; RO 2008 4447).
+vigueur depuis le 1er janv. 2008 (RS 916.171.1).
 Les dispositions de l’O du 10 janv. 2001 sur les engrais (RS 916.171) et de l’O du 16 nov.
 2007 sur le Livre des engrais (RS 916.171.1) sont réservées.
 
@@ -1154,10 +1154,7 @@ aqueuses acides et/ou basiques; ou
 c. fermentation.
 Bois non traité chimiquement
 Bois non traité chimiquement
-Bois non traité chimiquement, ainsi que
-seules les cendres produites dans
-l’exploitation ou avec une autorisation
-selon l’ordonnance sur les engrais***
+Bois non traité chimiquement
 
 2.3 Oligo-éléments
 Oligo-éléments*
@@ -1197,14 +1194,14 @@ chevaline.
 dépasse pas 25 % du poids de
 tous les composants****, les
 substrats ci-dessous ne provenant
-18
+pas d’exploitations biologiques,
+si les substrats équivalents provenant d’exploitations biologi18
 
 Agriculture biologique - O du DFE
 
 Dénomination
 
-pas d’exploitations biologiques,
-si les substrats équivalents provenant d’exploitations biologiques ne sont pas disponibles et si
+ques ne sont pas disponibles et si
 le besoin en est reconnu par
 l’organisme de certification
 Fumier
@@ -1813,7 +1810,7 @@ Cellulose
 Autorisé
 
 Terre à diatomées
-Terre d’infusoires
+Terre d'infusoires
 Perlite
 
 Autorisé

@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080101-de-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20080701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -434,11 +434,13 @@ Kontrollbescheinigung:
 
 a.
 
-alle Kontrollunterlagen und Beförderungs- und Handelspapiere des betreffenden Produktes geprüft haben;
+alle Kontrollunterlagen und Beförderungs- und Handelspapiere des
+betreffenden Produktes geprüft haben;
 
 b.
 
-eine Warenuntersuchung der betreffenden Sendung vorgenommen haben oder eine ausdrückliche Erklärung des Exporteurs erhalten haben, aus der
+eine Warenuntersuchung der betreffenden Sendung vorgenommen haben
+oder eine ausdrückliche Erklärung des Exporteurs erhalten haben, aus der
 hervorgeht, dass die Sendung gemäss den Bestimmungen der Bio-Verordnung oder der Verordnung (EWG) Nr. 2092/91 des Rates vom 24. Juni
 199119 über den ökologischen Landbau und die entsprechende Kennzeich-
 
@@ -541,9 +543,10 @@ Prüfung der Kontrollbescheinigung und der Sendung
 rungsstelle vorlegen. Diese prüft die Sendung und füllt Feld 17 der Kontrollbescheinigung aus.22
 2 Nach Annahme der Sendung bestätigt der erste Empfänger mit der Erklärung in
 
-Feld 18 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss Anhang 1 Abschnitt B Ziffer 3 der Bio-Verordnung vorgenommen hat. Anschliessend
-sendet er das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang
-aufbewahren.
+Feld 18 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss
+Anhang 1 Abschnitt B Ziffer 3 der Bio-Verordnung vorgenommen hat. Anschliessend sendet er das Original an den in Feld 11 der Kontrollbescheinigung genannten
+Importeur. Der Importeur muss die Kontrollbescheinigung mindestens zwei Jahre
+lang aufbewahren.
 Art. 16e
 
 Aufbereitung einer Sendung vor der Verzollung
@@ -622,7 +625,8 @@ sich verpflichtet, alle in Artikel 16h verlangten Angaben zugänglich zu machen 
 
 d.
 
-sich verpflichtet, den Betreiber des Informationssystems unverzüglich zu unterrichten, wenn eine der eingetragenen Sorten nicht mehr verfügbar ist.
+sich verpflichtet, den Betreiber des Informationssystems unverzüglich zu
+unterrichten, wenn eine der eingetragenen Sorten nicht mehr verfügbar ist.
 
 3 Der Betreiber des Informationssystems kann eine Eintragung löschen, wenn der
 
@@ -643,7 +647,8 @@ den wissenschaftlichen Namen der Art und die Sortenbezeichnung;
 
 b.
 
-den Namen und Angaben zur Erreichbarkeit des Anbieters oder seines Vertreters;
+den Namen und Angaben zur Erreichbarkeit des Anbieters oder seines
+Vertreters;
 
 c.
 
@@ -689,14 +694,16 @@ Jährlicher Bericht
 1 Der Betreiber des Informationssystems muss alle Meldungen gemäss Artikel 13a
 
 Absatz 3 der Verordnung vom 22. September 1997 erfassen und die diesbezüglichen
-Angaben in einem jährlichen Bericht an das Bundesamt für Landwirtschaft weiterleiten.
+Angaben in einem jährlichen Bericht an das Bundesamt für Landwirtschaft
+weiterleiten.
 2 Zu
 
 jeder Art, die von einem Nachweisdokument gemäss Artikel 16k Absatz 1
 betroffen ist, muss der Bericht folgende Angaben enthalten:
 a.
 
-den wissenschaftlichen Name der Art, die Untergruppe der Art und die Sortenbezeichnung;
+den wissenschaftlichen Name der Art, die Untergruppe der Art und die
+Sortenbezeichnung;
 
 b.
 
@@ -704,12 +711,14 @@ die Gesamtzahl der eingegangenen Meldungen;
 
 c.
 
-die Gesamtmenge an nicht biologischem Saatgut oder vegetativem Vermehrungsmaterial, das von den Bezügern von Nachweisdokumenten verwendet
-worden ist;
+die Gesamtmenge an nicht biologischem Saatgut oder vegetativem
+Vermehrungsmaterial, das von den Bezügern von Nachweisdokumenten
+verwendet worden ist;
 
 d.
 
-die chemische Behandlung aus Gründen der Pflanzengesundheit nach Artikel 13a Absatz 6 der Bio-Verordnung.
+die chemische Behandlung aus Gründen der Pflanzengesundheit nach
+Artikel 13a Absatz 6 der Bio-Verordnung.
 
 3. Abschnitt:24 Schlussbestimmungen
 Art. 1725
@@ -736,9 +745,10 @@ Ursprünglich Art. 5.
 Landwirtschaft
 
 Übergangsbestimmungen der Änderung vom 2. November 200627
-Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben werden.
-Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer Erschöpfung
-abgegeben werden.
+Biologische Produkte dürfen noch bis zum 31. Dezember 2007 gemäss den
+bisherigen Bestimmungen von Anhang 3 Teil A und B hergestellt und abgegeben
+werden. Am 31. Dezember 2007 vorhandene Bestände dürfen noch bis zu ihrer
+Erschöpfung abgegeben werden.
 
 27
 
@@ -756,7 +766,8 @@ Zugelassene Pflanzenschutzmittel
 1. Biologische und biotechnische Massnahmen
 –
 
-Insektenabwehr mit Fallen und/oder Dispensern mit naturidentischen Pheromonen wie z. B. die Verwirrungstechnik, Markierungspheromone
+Insektenabwehr mit Fallen und/oder Dispensern mit naturidentischen
+Pheromonen wie z. B. die Verwirrungstechnik, Markierungspheromone
 
 –
 
@@ -764,11 +775,14 @@ Repellents pflanzlicher und tierischer Herkunft
 
 –
 
-natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen, Gallmücken, Marienkäfer, Nematoden
+natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen,
+Gallmücken, Marienkäfer, Nematoden
 
 –
 
-natürliche Mikroorganismen wie z.B. Bacillus thuringiensis, Granulosis virus und insektenpathogene Pilze (keine gentechnisch veränderten Organismen) sowie deren Folgeprodukte
+natürliche Mikroorganismen wie z.B. Bacillus thuringiensis, Granulosis
+virus und insektenpathogene Pilze (keine gentechnisch veränderten
+Organismen) sowie deren Folgeprodukte
 
 –
 
@@ -937,18 +951,21 @@ Kalimangel.
 Kaliumsulfat*
 Aus Kalirohsalz gewonnen. Nur bei aufgrund von Bodenproben nachgewiesenem
 Kalimangel.
-Calciumcarbonat natürlichen Urrsprungs (z. B. Kreide, Mergel, Kalksteinmehl, Algenkalk, Phosphatkreide
-usw.)
-
+Calciumcarbonat natürlichen
+Ursprungs (z. B. Kreide, Mergel,
+Kalksteinmehl, Algenkalk,
+Phosphatkreide usw.)
+Calcium- und Magnesiumcarbonat
+(z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
 29
 
 30
 
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292), Ziff. I Abs. 1
 der V des EVD vom 14. Dez. 2000 (AS 2001 252), Art. 9 der Düngerbuch-Verordnung
-des EVD vom 28. Febr. 2001 (AS 2001 722) und Ziff. I der V des EVD vom 13. März
-2001 (AS 2001 1322). Bereinigt und berichtigt gemäss Anhang 3 der Düngerbuch-Verordnung EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 916.171.1; AS 2008
-4447).
+des EVD vom 28. Febr. 2001 (AS 2001 722), Ziff. I der V des EVD vom 13. März 2001
+(AS 2001 1322) und Anhang 3 der Düngerbuch-Verordnung EVD vom 16. Nov. 2007, in
+Kraft seit 1. Jan. 2008 (SR 916.171.1).
 Die Bestimmungen der Dünger-Verordnung vom 10. Januar 2001 (SR 916.171) und der
 Düngerbuch-Verordnung EVD vom 16. Nov. 2007 (SR 916.171.1) bleiben vorbehalten.
 
@@ -958,8 +975,6 @@ Düngerbuch-Verordnung EVD vom 16. Nov. 2007 (SR 916.171.1) bleiben vorbehalten.
 
 Bezeichnung
 
-Calcium- und Magnesiumcarbonat
-(z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
 Industriekalk aus der Zuckerproduktion (Ricokalk)*
 Magnesiumsulfat (z. B. Kieserit)*
 Calciumchloridlösung*
@@ -990,18 +1005,23 @@ Tierarten müssen angegeben werden.
 Getrockneter Stallmist und
 Tierarten müssen angegeben werden.
 getrockneter Geflügelmist*
-Tierarten müssen angegeben werden.
 kompostierter Stallmist aus tierischen
+Tierarten müssen angegeben werden.
 Exkrementen, einschliesslich
 Geflügelmist*
 Flüssige tierische Exkremente (Gülle,
-Verwendung nach kontrollierter FermenJauche)*
-tation und/oder geeigneter Verdünnung.
-Kompost oder Gärgut aus Haushaltmittels Kompostierung oder bei der Verabfällen*
-gärung unter Luftabschluss in der Biogasproduktion entstanden. Nur pflanzliche
-und tierische Abfälle. Aus geschlossenen
-und überwachten Sammelsystemen.
-Höchstgehalt der Trockenmasse in mg/kg:
+Verwendung nach kontrollierter
+Jauche)*
+Fermentation und/oder geeigneter
+Verdünnung.
+Kompost oder Gärgut aus Haushaltmittels Kompostierung oder bei der
+abfällen*
+Vergärung unter Luftabschluss in der
+Biogasproduktion entstanden. Nur
+pflanzliche und tierische Abfälle. Aus
+geschlossenen und überwachten
+Sammelsystemen. Höchstgehalt der
+Trockenmasse in mg/kg:
 Cadmium: 0,7; Kupfer: 70; Nickel: 25;
 Blei: 45; Zink: 200; Quecksilber: 0,4;
 Chrom (insgesamt): 70; Chrom (VI): 0**.
@@ -1011,29 +1031,28 @@ Substrat von Champignonkulturen
 Das Ausgangssubstrat darf nur aus den
 nach dieser Liste zulässigen Stoffen
 bestehen.
-Exkremente von Würmern (Wurmkompost) und Insekten
+Exkremente von Würmern
+(Wurmkompost) und Insekten
+Guano*
+Auf die Tierart und Herkunft ist
 16
 
-Biologische Landwirtschaft – V des EVD
-
 910.181
+
+Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Guano*
-
-Auf die Tierart und Herkunft ist hinzuweisen.
-Mischungen aus pflanzlichem Material,
-kompostiert oder bei der Vergärung unter
-Luftabschluss in der Biogasproduktion
-entstanden.
-
+hinzuweisen.
 kompostierte oder fermentierte
-Mischungen aus pflanzlichem Material*
-Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
+Mischungen aus pflanzlichem
+Material*
+Folgende Produkte oder
+Nebenprodukte tierischen
+Ursprungs*:
 – Blutmehl***
 – Knochenmehl***
 – Fleischmehl***
@@ -1047,7 +1066,8 @@ Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
 – Fellteile (Ledermehl)
 – Haare und Borsten
 – Milcherzeugnisse
-Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
+Produkte und Nebenprodukte
+pflanzlichen Ursprungs wie z. B.:
 – Filterkuchen von Ölfrüchten
 – Kakaoschalen
 – Malzwurzeln
@@ -1057,7 +1077,12 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 Schlempe und Schlempeextrakt
 Algen und Algenerzeugnisse*
 
-Sägemehl und Holzspäne
+Rindenkompost
+
+Mischungen aus pflanzlichem Material,
+kompostiert oder bei der Vergärung unter
+Luftabschluss in der Biogasproduktion
+entstanden.
 
 Maximale Konzentration in mg/kg
 Trockensubstanz von Chrom (VI): 0**
@@ -1085,16 +1110,11 @@ Bezeichnung
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Rindenkompost
-
-Von Holz, das nicht chemisch behandelt
-wurde.
-
 Holzasche
 
 Von Holz, das nicht chemisch behandelt
 wurde, sowie nur hofeigene Asche oder
-mit Bewilligung nach der Dünger-Verordnung***
+mit Bewilligung nach der DüngerVerordnung***
 
 2.3 Spurennährstoffe
 Spurennährstoffe*
@@ -1120,46 +1140,50 @@ Torfanteil max. 70 Vol. %.
 5. Substrate für die Pilzproduktion
 Für die Pilzerzeugung dürfen Substrate verwendet werden, sofern sich diese
 ausschliesslich aus folgenden Bestandteilen zusammensetzen:
-5.1 Stallmist und tierische ExkreAus Biobetrieben
-mente
+5.1 Stallmist und tierische
+Aus Biobetrieben
+Exkremente
 Stallmist von Tieren der Pferdea. Stroh aus biologischem Anbau ein
 gattung kann eingesetzt werden,
 setzt.
 sofern der Halter:
 b. Die Fütterungsrichtlinien der BioVerordnung einhält.
-c. Der Zertifizierungsstelle ein Kontrollrecht seiner Pferdehaltung gewährt.
-
+c. Der Zertifizierungsstelle ein
+Kontrollrecht seiner Pferdehaltung
+gewährt.
+5.2 Folgende Substrate, die nicht aus
+Biobetrieben stammen, bis zu
+einem Anteil von 25 Prozent des
+Gewichts aller
+Substratbestandteile****, sofern
+dieselben Substrate aus
+Biobetrieben nicht verfügbar sind
+und sofern der Bedarf von der
+Zertifizierungsstelle anerkannt
 18
+
+910.181
 
 Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
-5.2 Folgende Substrate, die nicht aus
-Biobetrieben stammen, bis zu einem Anteil von 25 Prozent des
-Gewichts aller Substratbestandteile****, sofern dieselben Substrate aus Biobetrieben nicht verfügbar sind und sofern der Bedarf von der Zertifizierungsstelle
-anerkannt ist:
+ist:
 Stallmist
-
-5.3
-5.4
-5.5
-5.6
-
 Getrockneter Stallmist und
 getrockneter Geflügelmist
 kompostierter Stallmist aus
-tierischen Exkrementen, einschliesslich Geflügelmist
+tierischen Exkrementen,
+einschliesslich Geflügelmist
 Flüssige tierische Exkremente
 (Gülle, Jauche)
-Weitere Erzeugnisse landwirtschaftlichen Ursprungs (z.B.
-Stroh)
-Torf, Holz
-Erzeugnisse mineralischen
+5.3 Weitere Erzeugnisse
+landwirtschaftlichen Ursprungs
+(z.B. Stroh)
+5.4 Torf, Holz
+5.5 Erzeugnisse mineralischen
 Ursprungs
-Wasser, Erde
-
-910.181
+5.6 Wasser, Erde
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
@@ -1168,7 +1192,9 @@ Gemisch aus tierischen Exkrementen und
 pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
 Tierarten müssen angegeben werden.
 Tierarten müssen angegeben werden.
-Verwendung nach kontrollierter Fermentation und/oder geeigneter Verdünnung.
+Verwendung nach kontrollierter
+Fermentation und/oder geeigneter
+Verdünnung.
 Aus Biobetrieben.
 Nicht chemisch behandelt.
 Gemäss Ziffer 2.1 dieses Anhangs.
@@ -1200,7 +1226,8 @@ a.
 
 einzelne landwirtschaftliche Erzeugnisse sowie Erzeugnisse, die daraus unter
 Einsatz geeigneter Wasch-, Reinigungs-, thermischer und/oder mechanischer
-und/oder physikalischer Verfahren gewonnen werden, die zu einer Herabsetzung des Feuchtigkeitsgehalts der Erzeugnisse führen;
+und/oder physikalischer Verfahren gewonnen werden, die zu einer
+Herabsetzung des Feuchtigkeitsgehalts der Erzeugnisse führen;
 
 b.
 
@@ -1236,7 +1263,8 @@ Teil A:
 Zutaten nicht landwirtschaftlichen Ursprungs
 A.1. Lebensmittelzusatzstoffe, einschliesslich Träger
 Tabelle
-Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen gemäss Zusatzstoffverordnung vom 23. November 200532.
+Sämtliche Zusatzstoffe unterliegen den Anwendungseinschränkungen gemäss
+Zusatzstoffverordnung vom 23. November 200532.
 Zulässige Zusatzstoffe
 Code
 
@@ -1275,7 +1303,9 @@ Fermentierung:
 Aufbereitung von Lebensmitteln
 tierischen Ursprungs
 
-Nur für geaschten Ziegenkäse und traditionelle Käsespezialitäten zulässig
+Nur für geaschten
+Ziegenkäse und
+traditionelle Käsespezialitäten zulässig
 Nur für Red Leicester-Käse,
 Double Gloucester-Käse,
 Cheddar und MimoletteKäse zulässig
@@ -1291,8 +1321,9 @@ E 224
 Kaliummetabisulfit
 
 Höchstwerte beziehen sich
-auf die in allen Bestandteilen enthaltene Gesamtmenge, ausgedrückt in
-mg/l SO2
+auf die in allen Bestandteilen enthaltene
+Gesamtmenge,
+ausgedrückt in mg/l SO2
 * Als Obstwein gilt in
 diesem Zusammenhang
 Wein aus anderem Obst
@@ -1303,7 +1334,6 @@ Obstweine* ohne Zuckerzusatz (einschl. Apfel- und
 Birnenwein), sowie Met:
 50 mga
 Bei Apfel- und Birnenwein
-unter Zusatz von Zucker oder
 
 [AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute die V vom 22 Juni 2007
 (SR 817.022.31).
@@ -1324,14 +1354,16 @@ pflanzlichen Ursprungs
 Aufbereitung von Lebensmitteln
 tierischen Ursprungs
 
+unter Zusatz von Zucker oder
 Fruchtsaftkonzentrat nach der
 Fermentierung:
 100 mga
 a
 
 Höchstwerte beziehen sich
-auf die in allen Bestandteilen enthaltene Gesamtmenge, ausgedrückt in
-mg/l SO2
+auf die in allen Bestandteilen enthaltene
+Gesamtmenge,
+ausgedrückt in mg/l SO2
 * Als Obstwein gilt in
 diesem Zusammenhang
 Wein aus anderem Obst
@@ -1371,11 +1403,9 @@ Natriumlactat
 
 E 330
 E 331
-E 333
 
 Zitronensäure
 Natriumcitrat
-Calciumcitrat
 
 22
 
@@ -1386,16 +1416,18 @@ Zulässig
 
 Nur für Fleischerzeugnisse
 zulässig
-Richtwert für die Zugabemenge, ausgedrückt in
-NaNO2: 80 mg/kg
+Richtwert für die
+Zugabemenge, ausgedrückt
+in NaNO2: 80 mg/kg
 Restmenge bei der Abgabe
 an den Letztverbraucher,
 ausgedrückt als NaNO2:
 50 mg/kg
 Nur für Fleischerzeugnisse
 zulässig
-Richtwert für die Zugabemenge, ausgedrückt in
-NaNO3: 80 mg/kg
+Richtwert für die
+Zugabemenge, ausgedrückt
+in NaNO3: 80 mg/kg
 Restmenge bei der Abgabe
 an den Letztverbraucher,
 ausgedrückt als NaNO3:
@@ -1418,7 +1450,6 @@ zulässig
 Nur für Milch- und Fleischerzeugnisse zulässig
 Zulässig
 Zulässig
-Zulässig
 
 Biologische Landwirtschaft – V des EVD
 
@@ -1429,11 +1460,13 @@ Name
 Aufbereitung von Lebensmitteln
 pflanzlichen Ursprungs
 
+E 333
 E 334
 E 335
 E 336
 E 341
 
+Calciumcitrat
 Weinsäure (L(+)–)
 Natriumtartrat
 Kaliumtartrat
@@ -1443,6 +1476,7 @@ E 400
 
 Alginsäure
 
+Zulässig
 Zulässig
 Zulässig
 Zulässig
@@ -1543,14 +1577,11 @@ Zulässig
 E 938
 E 939
 E 941
-E 948
 
 Argon
 Helium
 Stickstoff
-Sauerstoff
 
-Zulässig
 Zulässig
 Zulässig
 Zulässig
@@ -1589,7 +1620,6 @@ Fleischerzeugnisse zulässig
 Zulässig
 Zulässig
 Zulässig
-Zulässig
 
 23
 
@@ -1607,6 +1637,10 @@ pflanzlichen Ursprungs
 Aufbereitung von Lebensmitteln
 tierischen Ursprungs
 
+E 948
+Sauerstoff
+Zulässig
+Zulässig
 Aromen: Stoffe und Erzeugnisse nach der Definition in Anhang 3 Ziffer 24 Buchstaben a und
 d der Verordnung des EDI vom 23. November 200533 über die Kennzeichnung und
 Anpreisung von Lebensmitteln (LKV), die nach Artikel 6 Absatz 8 Buchstabe a
@@ -2035,7 +2069,8 @@ Zertifizierungsstellen:
 
 4.
 
-Kontrollbescheinigungserteilende Stelle: Ministerio de Agricultura y Ganaderia
+Kontrollbescheinigungserteilende Stelle: Ministerio de Agricultura y
+Ganaderia
 
 5.
 
@@ -2104,8 +2139,8 @@ solche Erzeugnisse enthalten, nach Artikel 1 der Bio-Verordnung.
 
 2.
 
-Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen
-solche Erzeugnisse enthalten, müssen in Indien angebaut worden sein.
+Herkunft: Die pflanzlichen Erzeugnisse und die aus der biologischen
+Landwirtschaft stammenden Bestandteile der Lebensmittel, die im wesentlichen solche Erzeugnisse enthalten, müssen in Indien angebaut worden sein.
 
 3.
 
@@ -2128,10 +2163,11 @@ Landbau und die entsprechende Kennzeichnung der landwirtschaftlichen Erzeugnisse
 Lebensmittel, ABl. L 198 vom 22.7.1991, S. 1; zuletzt geändert durch die Verordnung
 (EG) Nr. 1991/2006 des Rates vom 21. Dezember 2006, ABl. L 411 vom 30.12.2006,
 S. 18, berichtigt in ABl. L 27 vom 2.2.2007, S. 11
-Verordnung (EG) Nr. 345/2008 der Kommission vom 17. April 2008 mit Durchführungsbestimmungen zur Regelung der Einfuhren aus Drittländern gemäss der Verordnung
-(EWG) Nr. 2092/91 des Rates über den ökologischen Landbau und die entsprechende
-Kennzeichnung der landwirtschaftlichen Erzeugnisse und Lebensmittel, ABl. L 108 vom
-18.4.2008, S. 8
+Verordnung (EG) Nr. 345/2008 der Kommission vom 17. April 2008 mit
+Durchführungsbestimmungen zur Regelung der Einfuhren aus Drittländern gemäss der
+Verordnung (EWG) Nr. 2092/91 des Rates über den ökologischen Landbau und die
+entsprechende Kennzeichnung der landwirtschaftlichen Erzeugnisse und Lebensmittel,
+ABl. L 108 vom 18.4.2008, S. 8
 
 31
 
@@ -2152,7 +2188,8 @@ Israel
 Produkte:
 a. Nicht verarbeitete pflanzliche Agrarerzeugnisse im Sinne von Artikel 1
 Absatz 1 Buchstabe a der Bio-Verordnung;
-b. Verarbeitete, für den menschlichen Verzehr bestimmte, pflanzliche Agrarerzeugnisse und Erzeugnisse, die im Wesentlichen solche Bestandteile enthalten, im Sinne von Artikel 1 Absatz 1 Buchstabe b der
+b. Verarbeitete, für den menschlichen Verzehr bestimmte, pflanzliche
+Agrarerzeugnisse und Erzeugnisse, die im Wesentlichen solche Bestandteile enthalten, im Sinne von Artikel 1 Absatz 1 Buchstabe b der
 Bio-Verordnung.
 
 2.
@@ -2409,8 +2446,11 @@ die vorgenannten Kategorien genannten Zwecke verwendet werden.
 
 7.
 
-Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
-und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
+Futtermittel,
+Futtermittel-Ausgangserzeugnisse,
+Mischfuttermittel,
+Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter
+Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
 36
 
@@ -2878,7 +2918,8 @@ natürliche Pflanzenessenzen
 
 –
 
-Zitronensäure, Peressigsäure, Ameisensäure, Milchsäure, Oxalsäure und Essigsäure
+Zitronensäure, Peressigsäure, Ameisensäure, Milchsäure, Oxalsäure und
+Essigsäure
 
 –
 
