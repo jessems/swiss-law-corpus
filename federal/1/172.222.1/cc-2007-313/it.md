@@ -4,8 +4,8 @@ sr: "172.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/313"
 title: "Legge federale del 20 dicembre 2006 sulla Cassa pensioni della Confederazione (Legge su Publica)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20070501-it-pdf-a.pdf"
+version: "2008-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/313/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-313-20080701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla Cassa pensioni della Confederazione
 172.222.1
 
 (Legge su PUBLICA)
-del 20 dicembre 2006 (Stato 1° maggio 2007)
+del 20 dicembre 2006 (Stato 1° luglio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 113 capoverso 1 e 173 capoverso 2 della Costituzione federale1;
@@ -184,9 +184,9 @@ Organo paritetico
 
 sentanti del datore di lavoro e degli impiegati. Per le casse di previdenza composte
 soltanto di aventi diritto alle rendite si può rinunciare all’organo paritetico se la Confederazione, un Cantone o un Comune garantiscono il versamento delle prestazioni.
-2 La conclusione, la modifica e lo scioglimento del contratto d’affiliazione richiedo-
+2 La conclusione, la modifica e lo scioglimento del contratto d’affiliazione richie-
 
-no la partecipazione e il consenso dell’organo paritetico.
+dono la partecipazione e il consenso dell’organo paritetico.
 3 L’organo paritetico adempie tutti i compiti e assume tutte le competenze attribuiti-
 
 gli dalla presente legge, dal regolamento interno e organizzativo di PUBLICA e dal
@@ -475,17 +475,17 @@ tale assunzione.
 
 stata determinata nessuna quota congelata di disavanzo durante il periodo di validità
 degli Statuti della CPC non devono alcun disavanzo supplementare oltre a quello
-calcolato e divenuto esigibile al momento dell’uscita in base all’articolo 59 capoverso 3 degli Statuti della CPC. Restano salve le norme speciali che prevedono l’assunzione del capitale di copertura mancante da parte del datore di lavoro.
+calcolato e divenuto esigibile al momento dell’uscita in base all’articolo 59 capoverso 3 degli Statuti della CPC. Restano salve le norme speciali che prevedono
+l’assunzione del capitale di copertura mancante da parte del datore di lavoro.
 Art. 20
 
 Pagamento e interessi del debito risultante dal disavanzo
 
-1 La
+1 La Confederazione paga il proprio debito risultante dal disavanzo ai sensi dell’arti-
 
-Confederazione paga il proprio debito risultante dal disavanzo ai sensi
-dell’articolo 19 capoverso 1 entro il 31 maggio 2008.
-
+colo 19 capoverso 1 entro il 31 maggio 2008.
 2 I debiti risultanti dal disavanzo delle organizzazioni affiliate a PUBLICA devono
+
 essere estinti entro un termine da stabilire contrattualmente con PUBLICA, comunque entro otto anni dall’entrata in vigore della presente legge.
 
 12
@@ -669,8 +669,8 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 10
 
-RS 172.222.0
-RS 172.222.0
+[RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
+[RU 2001 707, 2004 5265, 2006 2197 all. n. 13, 2007 2821]
 
 172.222.1
 
@@ -683,12 +683,13 @@ Entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:
-art. 26 e all. (art. 32e, cpv. 3, 41a cpv. 1, LPers): 1° maggio 200718
-le disposizioni rimanenti: ulteriormente
+Data dell’entrata in vigore: 1° luglio 200818
+art. 26 e all. (art. 32e cpv. 3, 41a cpv. 1 LPers): 1° maggio 200719
 
 18
+19
 
+O del 7 dic. 2007 (RU 2008 577).
 DCF del 2 mag. 2007 (RU 2007 2249).
 
 11
@@ -701,16 +702,16 @@ Allegato
 (art. 28)
 
 Modifica del diritto vigente
-La legge del 24 marzo 200019 sul personale federale è modificata come segue:
+La legge del 24 marzo 200020 sul personale federale è modificata come segue:
 Titolo dopo l’art. 32
 
-...
+…
 Art. 32a a 32m
-...
+…
 Art. 41a
-...
+…
 
-19
+20
 
 12
 
